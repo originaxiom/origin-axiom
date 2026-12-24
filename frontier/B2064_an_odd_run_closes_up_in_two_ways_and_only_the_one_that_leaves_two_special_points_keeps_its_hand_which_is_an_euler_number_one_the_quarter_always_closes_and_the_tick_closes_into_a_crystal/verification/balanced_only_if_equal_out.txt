@@ -1,0 +1,2 @@
+fifteen states: rank 14, hands without an anomaly: [[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]]
+and then the condition with gravity holds too: True

@@ -38,9 +38,11 @@ three times, so this is about the smallest space only (P-901); both hang on the 
 every one-handed range. Matter has one hand on every odd run that does not turn the cube by a half, the tick itself among them, all sixteen states of a generation, and
 keeps it however often the run is repeated. The split 3 + 2 can stand already on add, add, swap. One copy is enough there, so a three is not forced (P-904). It is also the only
 phase the matter itself can bear on every repetition. The five can still be the records' own space, if its group is gauged: what the moves do to it is then a field that can be still, and
-the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stands. **Next:** how
-the open end of a run closes, and what is kept when it does (P-902); whether the forces can make the matter after all if they carry the same state (P-905): both answered under
-seal and asked blind; and where a three could come from on that road.
+the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stands. **How it closes (B2064):** the open end of an odd run closes in two ways. Along
+the loop round both records they commute and the state cannot follow. Along the turn done twice two special points stay, and with them the hand; at the quarter every run that has a hand closes so. On the
+closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The
+tick closes into a cubic crystal. **Next:** a hostile reading of that; whether the forces can make the matter if they carry the same state (P-905, under seal, asked blind); and what gives three:
+six special points, or matter that carries a direction (P-904).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -67,24 +69,25 @@ seal and asked blind; and where a three could come from on that road.
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1760 |
-| … PROVED | 1250 |
+| arcs with a verdict file | 1761 |
+| … PROVED | 1251 |
 | … NEGATIVE | 391 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 907 |
-| … “QUEUED” | 320 |
+| … “QUEUED” | 319 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 567 |
+| … “DONE” | 568 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2191 |
+| harvest rows (the last number) | 2196 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2064 | PROVED | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and th…” |
 | B2063 | PROVED | “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet…” |
 | B2062 | PROVED | “THE HAND AT EVERY FINITE STATE (PROVED, the builder's; data-free; no run picked): no turning run gives a state a hand at any phase if and only if the part of the state on which the puncture's loop is -1 has an involutio…” |
 | B2061 | PROVED | “IF THE MATTER'S PHASE ACTS THROUGH THE FIVE, THE LEAST THE TICK CAN KEEP ON THE SPACE OF THREE TICKS IS THREE COPIES IN A RING, THREE GENERATIONS OF ONE HAND; THE SAME FACT IS A WALL ON LONGER RUNS; ALL THE UNTURNED RUN…” |
@@ -96,7 +99,6 @@ seal and asked blind; and where a three could come from on that road.
 | B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
 | B2054 | PROVED | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(…” |
 | B2053 | PROVED | “AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run,…” |
-| B2052 | PROVED | “THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the squares of the cusp's sign sums in the family 1'…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -147,6 +149,7 @@ seal and asked blind; and where a three could come from on that road.
 
 ## The last landings (CHANGELOG)
 
+- “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
 - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
 - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
 - “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
@@ -154,11 +157,10 @@ seal and asked blind; and where a three could come from on that road.
 - “S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)”
 - “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
 - “S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)”
-- “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S309a: B2063 has stood its hostile reading; two answers are under seal and out blind).** agy-002 tried to break the road on which swapping twice is nothing, on six points, with its own construction, and it stands; what it puts in is counted better. The builder found that the common point is singled out a second time: there the quarter is not a choice. Main, stepping back at the author's word, has an answer to how a run's open end closes and what is kept (P-902), and to whether the forces can make the matter if they carry the same undisturbed state (P-905). Both are sealed, both are asked blind, and neither is a result before that and a hostile reading. The same evening t…”
+“LATEST (2026-12-24, S309b, with B2064 (PROVED), no run picked).** How the open end of an odd history closes. Along the loop round both records: then the two cancel, and the undisturbed state cannot follow. Or along the turn done twice: then two special points stay, places that are their own mirror image, and the hand is kept, half at each. At the quarter every history with a hand closes so; a phase that acts by hypercharge never does with a whole generation. On the closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The simplest history closes…”
 
 ## Completeness (nothing skipped silently)
 

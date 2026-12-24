@@ -1,0 +1,10 @@
+point group of order 24
+kernel: 49 Schreier generators, 54 relators
+left: generators [31, 39, 44], relators [(-44, 31, 31, -39, -31, 44, -31, 39), (-44, 31, 39, -31, -39, -31, 44, 31), (-44, 31, -39, -31, 44, -31, 39, 31), (-44, 31, 39, -31, -39, -31, 44, -31, 39, 31, -39, 31), (-44, 31, 39, -31, -39, 31, -39, -31, 44, -31, 39, 31)]
+the motions obey the relations: True
+   generator 31 is the shift [0.0, 1.0, 0.0]
+   generator 39 is the shift [1.0, 0.0, 0.0]
+   generator 44 is the shift [0.0, 1.0, -1.0]
+determinant of the three shifts: 1.0
+all shifts of the kernel are whole numbers: True ; do they give every whole shift: True
+points kept by an element that turns the hand over: 8 in a cell, 2 kinds, with [4, 4] positions each, own groups of order [6, 6]

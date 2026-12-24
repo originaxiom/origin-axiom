@@ -1,0 +1,28 @@
+{
+ "id": "B2064",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2053",
+  "B2063"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy's page of thought (harvest row 2194): the closing along the turn done twice, the two points, the half at each, the quarter and not the hypercharge phase, three ticks by hand; found by itself and public before this page",
+  "the SM seat's page on what the cusp has to carry off (row 2192), and its own answer to the six questions, kept back by hashes (row 2195)",
+  "sm3's third thought (row 2190): one class to each parity, and the run turning them as it turns the cube"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the common point's doublet with spin on the space of a closed run with an odd number of swaps, its end closed off with special points and an axis allowed",
+  "object": "the ways to close the end, over which of them the state goes, and the net hand of what results",
+  "reach": "class",
+  "hypotheses": "the tick as an act (GM5c's branch, OPEN there); a wave with spin; special points allowed in place of the open end; for the hand as the hand of matter, four more dimensions and a field that is its own conjugate; for sections 4 and 7, the states carrying every relation of the moves with no extra sign (B2063); that the state's connection may go over into the space's own is used in a proof only"
+ },
+ "claim_one_line": "AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and then they commute and the undisturbed state cannot live there, whatever the axis; or along the turn of orientation done twice, and then two special points stay, the state goes over exactly when n (2 theta +- 2 b) = 1/2 modulo 1 for an axis of order n, and the net hand is kept, half of it at each point (1728 closings, two index formulas, the same). At the quarter every run that has a hand closes so, with n = 1, 2, 3 for no turn, a quarter, a third of the cube; a phase that acts by hypercharge with a whole generation of one hand never does. On the closed space the state is the space's own spin with another connection, the three parities are its three directions, matter is a field of forms, and the net hand is the Euler number, one. The tick closes into the space of the cubic crystal group P a -3, where the wave is a constant.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps; the tick is shown because it is the least)"
+}

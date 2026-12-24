@@ -1,0 +1,11 @@
+LP      theta 0.25 parity (0, 0): |f| / |psi|^2 from 1.000000 to 1.000000; its phase wanders by 3.4e-15; f(T P) / f(P) = +1.0000 (to 6e-06)
+LP      theta 0.28 parity (0, 0): |f| / |psi|^2 from 0.949434 to 0.998527; its phase wanders by 6.6e-01; f(T P) / f(P) = +0.9298 (to 4e-01)
+LLP     theta 0.25 parity (0, 0): |f| / |psi|^2 from 1.000000 to 1.000000; its phase wanders by 2.3e-15; f(T P) / f(P) = +1.0000 (to 4e-06)
+LLP     theta 0.20 parity (0, 0): |f| / |psi|^2 from 0.965368 to 0.995634; its phase wanders by 1.0e+00; f(T P) / f(P) = +0.8090 (to 6e-01)
+LLP     theta 0.25 parity (1, 1): |f| / |psi|^2 from 1.000000 to 1.000000; its phase wanders by 2.4e-15; f(T P) / f(P) = +1.0000 (to 4e-06)
+        Q with u: a constant field without the doublet's index gives |f'| <= 2.2e-15 everywhere; with it |g'| >= 1.000000, phase wanders 2.4e-15
+LLLP    theta 0.25 parity (0, 0): |f| / |psi|^2 from 1.000000 to 1.000000; its phase wanders by 3.3e-15; f(T P) / f(P) = +1.0000 (to 6e-06)
+LPLPLP  theta 0.25 parity (0, 0): |f| / |psi|^2 from 1.000000 to 1.000000; its phase wanders by 3.1e-15; f(T P) / f(P) = +1.0000 (to 5e-06)
+LPLPLP  theta 0.20 parity (0, 0): |f| / |psi|^2 from 0.983955 to 0.999517; its phase wanders by 9.9e-01; f(T P) / f(P) = +0.8090 (to 6e-01)
+LPLPLP  theta 0.25 parity (1, 0): |f| / |psi|^2 from 1.000000 to 1.000000; its phase wanders by 3.7e-15; f(T P) / f(P) = +1.0000 (to 5e-06)
+        Q with u: a constant field without the doublet's index gives |f'| <= 2.3e-15 everywhere; with it |g'| >= 1.000000, phase wanders 3.3e-15

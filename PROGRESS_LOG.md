@@ -22465,3 +22465,15 @@ counted that is only a way of writing.
 **And two red lights nobody saw.** A small check had been failing for days in a place no one looks. It is mended, and it is now looked at every time.
 
 0 of 19.
+
+## 2026-12-24 — The end closes, and what we had called matter is what is the same everywhere (S309b)
+
+**The open end.** All the hands we had found were there only as long as the space of a history stays open at one end. One of us had seen that, and it troubled us. There are two ways to close it. In the first the two records come to agree, and then our state, which lives on their not agreeing, is gone. In the second we close it where the turn of the history, done twice, comes to rest. Then two points stay that are their own mirror image. The hand stays with them, half at each.
+
+**Which road can close.** On the road where exchanging twice is nothing, every history that has a hand can be closed so. On the older road none can. We had not asked for that. It is a second reason for the simpler road, and it comes from the other end.
+
+**What the simplest history is.** Closed in this way, one tick is a crystal: flat space with a pattern that repeats, cubic, its two kinds of points standing like the two kinds of atoms in salt. In it our state is nothing foreign. It is the space's own way of turning. And the wave we had solved on a computer is a constant: the same everywhere.
+
+**Why one.** Something can be the same everywhere. Something that has to change its sign on the way round cannot. That is the hand. And the number is half the number of the special points: two points, so one. For three we would need six, or a matter that also points somewhere. We do not know yet why either should be.
+
+0 of 19.

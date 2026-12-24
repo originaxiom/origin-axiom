@@ -1,0 +1,6 @@
+T six times: -1 on the spin and -1 on the state, +1 on both together: the axis of order three closes
+spin lift +1: constants kept by A and B: 1, the vector [-0.0, 1.0, -1.0, 0.0]; T on it: -1
+spin lift -1: constants kept by A and B: 1, the vector [-0.0, 1.0, -1.0, 0.0]; T on it: +1
+so of the two hands in four dimensions, on which T acts with opposite signs, one keeps the constant and the other has nothing: one wave, one hand
+with a parity on the state too: one constant for each of the four; as 2 x 2 matrices they are the identity (a number) and the three units (the three directions)
+the constant wave paired with itself by a field that is the same everywhere: 1.000000 of its own square

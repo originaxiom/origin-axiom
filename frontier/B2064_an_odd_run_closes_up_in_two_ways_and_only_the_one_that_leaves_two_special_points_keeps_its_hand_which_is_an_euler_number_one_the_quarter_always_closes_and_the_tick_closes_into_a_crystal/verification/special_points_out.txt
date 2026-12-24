@@ -1,0 +1,2 @@
+closings (turn of the cube, axis to order 24, phase): 1728; the special points give S/2, sign and all, in all but 0, the furthest off by 3e-14; values met: {'none': [-1, 1], 'a quarter': [-1, 0, 1], 'a third': [-1, 0, 1], 'a half': [0]}
+at the quarter with the least axis, each point by itself: {'none': 0.5, 'a quarter': 0.5, 'a third': 0.5}

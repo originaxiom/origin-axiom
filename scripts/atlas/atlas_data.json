@@ -19737,7 +19737,7 @@
     "B955"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 14,
+   "obstacle_conf": 15,
    "status": "banked",
    "domain": "topology"
   },
@@ -19843,6 +19843,26 @@
    "obstacle_conf": 10,
    "status": "dead",
    "domain": "arithmetic"
+  },
+  "B2064": {
+   "slug": "an odd run closes up in two ways and only the one that leaves two special points keeps its hand which is an euler number one the quarter always closes and the tick closes into a crystal",
+   "motifs": [
+    "closing",
+    "coupling",
+    "figure_eight",
+    "kappa",
+    "golden",
+    "z3_generation",
+    "amphichiral_cp",
+    "wrt_quantum"
+   ],
+   "refs": [
+    "P008"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 13,
+   "status": "banked",
+   "domain": "topology"
   },
   "B206": {
    "slug": "golden spin cover e8",

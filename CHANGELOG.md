@@ -1,5 +1,14 @@
 # Changelog
 
+## S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)
+
+- **B2064** (PROVED; no run picked; under seal before any seat saw it): the end of an odd run closes along l, and then the state cannot follow, or along T T, with two special points and the hand kept (1728 closings by two index formulas, the same). The quarter closes on every run with a hand, a hypercharge phase never. On the closed space the state is the space's own spin, the three parities its directions, matter a field of forms, the hand the Euler number: one. The tick closes into P a -3. Something that is the same everywhere can give the wave its mass. The premises of the line, each once: nine, none a number. A plate.
+- **P-902** closed; the pages that asked for an open end (B2051, B2053, B2058, B2063) say what has changed for each. **P-904** has a formula to ask with.
+- **The SM seat** on the same end from the other side (row 2192): only fifteen equal hands balance.
+- **The web seat** on P-907 (A158, row 2193): with nothing chosen comparison does not grow into the records; with one tie it does. Its table made again by main another way.
+- **agy** found the closing by itself (row 2194), in public before the page, and asks for no axis: then only the runs that leave the cube unturned close, the least of them three ticks.
+- The harvest: rows 2192 to 2196; six pins moved; heard lines H95 and H96. Notes M95 (sm), M30 (sm3), M148 (the web seat), M124 (agy-002, a hostile card on B2064), M60 (agy), M100 (agy-exp).
+
 ## S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)
 
 - **B2063** read hostilely by agy-002 (M122, expectations first): it stands on all six points. Entered: what is put in is two yes-or-no choices, with Pin+ no premise beside them; the condition on the conjugate still decides between one copy and two; Spin(10) or SU(5) is a trade.

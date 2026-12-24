@@ -1,0 +1,6 @@
+odd runs up to 8 adds, one for each class: 42; dimension of the motions, origin apart, and the step of l along the axis of the turn:
+   the cube turned by none     :   2 runs, dimension 3
+   the cube turned by a quarter:  14 runs, dimension 1
+   the cube turned by a third  :  12 runs, dimension 1
+   the cube turned by a half   :  14 runs, dimension 1
+the tick: turn [[0, 0, -1], [-1, 0, 0], [0, 1, 0]] ; one free length; l steps along [2, -2, -2]

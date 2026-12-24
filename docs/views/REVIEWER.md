@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1760** |
-| words of findings prose | **1,640,196** |
+| research arcs with findings | **1761** |
+| words of findings prose | **1,644,169** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1760** (100.0 %) |
+| arcs carrying an authored verdict | **1761** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1250 |
+| PROVED | 1251 |
 | NEGATIVE | 391 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2063`** (3266 words, 0 locks)  
-“IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet carries every relation of the moves without an extra sign in one way up to signs, and then on every run with an odd number of swaps the phase is +-1/4, the middle of each one-handed range, so that every state has one hand on every odd run that does not turn the cube by a half, the tick among them, and keeps one on every odd repetition; with the swap's square -1 no state has a hand on any; a self-conjugate field falls into two halves of opposite hand, for Spin(10) its two spinors; the split 3 + 2 can stand on runs that turn the cube by a quarter as well, the smallest L L P, with all sixteen states of one hand; the wave equation agrees on four runs; the ring of three of B2061 is then not needed”  
-`B2063_if_swapping_twice_is_nothing_the_phase_is_a_quarter_and_not_free_and_matter_has_one_hand_on_every_odd_run_but_those_that_turn_the_cube_by_a_half/FINDINGS.md`
+**PROVED — `B2064`** (3855 words, 0 locks)  
+“AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and then they commute and the undisturbed state cannot live there, whatever the axis; or along the turn of orientation done twice, and then two special points stay, the state goes over exactly when n (2 theta +- 2 b) = 1/2 modulo 1 for an axis of order n, and the net hand is kept, half of it at each point (1728 closings, two index formulas, the same). At the quarter every run that has a hand closes so, with n = 1, 2, 3 for no turn, a quarter, a third of the cube; a phase that acts by hypercharge with a whole generation of one hand never does. On the closed space the state is the space's own spin with another connection, the three parities are its three directions, matter is a field of forms, and the net hand is the Euler number, one. The tick closes into the space of the cubic crystal group P a -3, where the wave is a constant.”  
+`B2064_an_odd_run_closes_up_in_two_ways_and_only_the_one_that_leaves_two_special_points_keeps_its_hand_which_is_an_euler_number_one_the_quarter_always_closes_and_the_tick_closes_into_a_crystal/FINDINGS.md`
 
 **NEGATIVE — `B2059`** (1127 words, 0 locks)  
 “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input”  

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 620" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Left, a cube of points of two kinds that alternate, with one axis through them; right, a table of four closed spaces with their special points and waves">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#c9c9d0;--s1:#1f5fbf;--s2:#c2410c;--soft:#eef0f4}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#44444c;--s1:#6ea8ff;--s2:#fb923c;--soft:#1c1c21}}</style>
+<rect width="1040" height="620" fill="var(--bg)"/>
+<text x="520.0" y="36.0" font-size="19" fill="var(--text)" text-anchor="middle" font-weight="600">The simplest history, closed, is the space of a crystal</text>
+<text x="520.0" y="59.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">Two kinds of special points, standing like the two kinds of atoms in rock salt</text>
+<line x1="125.8" y1="424.0" x2="349.8" y2="424.0" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="125.8" y1="424.0" x2="228.8" y2="363.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="125.8" y1="424.0" x2="125.8" y2="200.0" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="125.8" y1="312.0" x2="349.8" y2="312.0" stroke="var(--line)" stroke-width="1"/>
+<line x1="125.8" y1="312.0" x2="228.8" y2="251.5" stroke="var(--line)" stroke-width="1"/>
+<line x1="177.3" y1="393.8" x2="177.3" y2="169.8" stroke="var(--line)" stroke-width="1"/>
+<line x1="125.8" y1="200.0" x2="349.8" y2="200.0" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="125.8" y1="200.0" x2="228.8" y2="139.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="228.8" y1="363.5" x2="228.8" y2="139.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="177.3" y1="393.8" x2="401.3" y2="393.8" stroke="var(--line)" stroke-width="1"/>
+<line x1="237.8" y1="424.0" x2="340.8" y2="363.5" stroke="var(--line)" stroke-width="1"/>
+<line x1="237.8" y1="424.0" x2="237.8" y2="200.0" stroke="var(--line)" stroke-width="1"/>
+<line x1="177.3" y1="281.8" x2="401.3" y2="281.8" stroke="var(--line)" stroke-width="1"/>
+<line x1="237.8" y1="312.0" x2="340.8" y2="251.5" stroke="var(--line)" stroke-width="1"/>
+<line x1="289.3" y1="393.8" x2="289.3" y2="169.8" stroke="var(--line)" stroke-width="1"/>
+<line x1="177.3" y1="169.8" x2="401.3" y2="169.8" stroke="var(--line)" stroke-width="1"/>
+<line x1="237.8" y1="200.0" x2="340.8" y2="139.5" stroke="var(--line)" stroke-width="1"/>
+<line x1="340.8" y1="363.5" x2="340.8" y2="139.5" stroke="var(--line)" stroke-width="1"/>
+<line x1="228.8" y1="363.5" x2="452.8" y2="363.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="349.8" y1="424.0" x2="452.8" y2="363.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="349.8" y1="424.0" x2="349.8" y2="200.0" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="228.8" y1="251.5" x2="452.8" y2="251.5" stroke="var(--line)" stroke-width="1"/>
+<line x1="349.8" y1="312.0" x2="452.8" y2="251.5" stroke="var(--line)" stroke-width="1"/>
+<line x1="401.3" y1="393.8" x2="401.3" y2="169.8" stroke="var(--line)" stroke-width="1"/>
+<line x1="228.8" y1="139.5" x2="452.8" y2="139.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="349.8" y1="200.0" x2="452.8" y2="139.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="452.8" y1="363.5" x2="452.8" y2="139.5" stroke="var(--line)" stroke-width="2.2"/>
+<line x1="89.8" y1="455.3" x2="492.0" y2="105.4" stroke="var(--text)" stroke-width="2.4" stroke-dasharray="7 5"/>
+<circle cx="228.8" cy="363.5" r="8.2" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="340.8" cy="363.5" r="8.2" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="452.8" cy="363.5" r="8.2" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="228.8" cy="251.5" r="8.2" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="340.8" cy="251.5" r="8.2" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="452.8" cy="251.5" r="8.2" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="228.8" cy="139.5" r="8.2" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="340.8" cy="139.5" r="8.2" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="452.8" cy="139.5" r="8.2" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="177.3" cy="393.8" r="9.6" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="289.3" cy="393.8" r="9.6" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="401.3" cy="393.8" r="9.6" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="177.3" cy="281.8" r="9.6" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="289.3" cy="281.8" r="9.6" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="401.3" cy="281.8" r="9.6" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="177.3" cy="169.8" r="9.6" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="289.3" cy="169.8" r="9.6" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="401.3" cy="169.8" r="9.6" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="125.8" cy="424.0" r="11.0" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="237.8" cy="424.0" r="11.0" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="349.8" cy="424.0" r="11.0" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="125.8" cy="312.0" r="11.0" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="237.8" cy="312.0" r="11.0" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="349.8" cy="312.0" r="11.0" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="125.8" cy="200.0" r="11.0" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="237.8" cy="200.0" r="11.0" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="349.8" cy="200.0" r="11.0" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="498.0" y="107.4" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">an axis:</text>
+<text x="498.0" y="123.4" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">a third of a turn</text>
+<text x="498.0" y="139.4" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">and turned over</text>
+<text x="257.8" y="458.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">one cell, repeated without end</text>
+<circle cx="72" cy="506" r="9" fill="var(--s1)"/><circle cx="72" cy="530" r="9" fill="var(--s2)"/>
+<text x="90.0" y="510.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">special points: there, space and its mirror image are one.</text>
+<text x="90.0" y="534.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">The tick has two kinds. Each carries half a hand.</text>
+<text x="690.0" y="128.0" font-size="14" fill="var(--text)" text-anchor="start" font-weight="600">Waves that are the same everywhere</text>
+<text x="690.0" y="162.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">closed space</text>
+<text x="906.0" y="162.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">kinds of</text>
+<text x="906.0" y="176.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">special points</text>
+<text x="992.0" y="162.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">waves of</text>
+<text x="992.0" y="176.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">one hand</text>
+<rect x="678" y="188" width="346" height="50" rx="6" fill="var(--soft)"/>
+<text x="690.0" y="212.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="400">three ticks, all four</text>
+<text x="690.0" y="228.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="400">parities at once</text>
+<text x="906.0" y="219.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="400">8</text>
+<text x="992.0" y="219.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="600">4</text>
+<rect x="678" y="250" width="346" height="50" rx="6" fill="var(--soft)"/>
+<text x="690.0" y="274.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="400">three ticks, two</text>
+<text x="690.0" y="290.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="400">parities at once</text>
+<text x="906.0" y="281.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="400">4</text>
+<text x="992.0" y="281.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="600">2</text>
+<rect x="678" y="312" width="346" height="50" rx="6" fill="var(--soft)"/>
+<text x="690.0" y="342.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="400">three ticks</text>
+<text x="906.0" y="343.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="400">2</text>
+<text x="992.0" y="343.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="600">1</text>
+<rect x="678" y="374" width="346" height="50" rx="6" fill="var(--soft)"/>
+<text x="690.0" y="404.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">the tick</text>
+<text x="906.0" y="405.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="400">2</text>
+<text x="992.0" y="405.0" font-size="17" fill="var(--text)" text-anchor="middle" font-weight="600">1</text>
+<text x="678.0" y="472.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">Always half the number of special points.</text>
+<text x="678.0" y="492.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">There is one because space is in one piece</text>
+<text x="678.0" y="508.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">and one history has two such points.</text>
+<text x="520.0" y="584.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">The turn done six times is nothing: with that alone, the tick's own moves are the motions of the cubic crystal group P a -3, exactly.</text>
+<text x="520.0" y="604.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2064; exact; no data. 0 of 19.</text>
+</svg>

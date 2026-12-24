@@ -1,0 +1,6 @@
+FFF        volume 6.0896, length of T T 3.0000; closed: -0.0000 (contains degenerate tetrahedra), homology Z/4 + Z/4
+LLLLFFF    volume 9.2831, length of T T 3.5627; closed: 0.0000 (unrecognized solution type), homology Z/12 + Z/12
+LLFLLFLLF  volume 14.4415, length of T T 6.0667; closed: 9.1036 (contains negatively oriented tetrahedra), homology Z/36 + Z/36
+LLFFLFLFF  volume 15.1723, length of T T 6.2637; closed: 9.8672 (contains negatively oriented tetrahedra), homology Z/44 + Z/44
+LFFLFFFFF  volume 16.9207, length of T T 7.5107; closed: 12.7460 (all tetrahedra positively oriented), homology Z/60 + Z/60
+FFFFFFFFF  volume 18.2689, length of T T 9.0000; closed: 14.7474 (all tetrahedra positively oriented), homology Z/76 + Z/76

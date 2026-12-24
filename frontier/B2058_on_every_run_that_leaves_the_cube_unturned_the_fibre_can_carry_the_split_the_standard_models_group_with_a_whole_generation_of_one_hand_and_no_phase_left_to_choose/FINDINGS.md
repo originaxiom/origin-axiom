@@ -9,7 +9,7 @@ together with the generation?
 
 ## What is put in
 
-- **What B2056 puts in, as corrected on 2026-12-24:** level five; the exterior algebra; determinant one; that the tick, add then exchange, is an act (the branch of GM5c on which this line stands; its status there is OPEN); the common point; a wave with spin; B2051's premises for the hand of matter (three, and since 2026-12-24 a fourth: that the cusp stays open, the SM seat's NOTE_3); that the field is its own conjugate (without it there are two
+- **What B2056 puts in, as corrected on 2026-12-24:** level five; the exterior algebra; determinant one; that the tick, add then exchange, is an act (the branch of GM5c on which this line stands; its status there is OPEN); the common point; a wave with spin; B2051's premises for the hand of matter (three, and since 2026-12-24 a fourth: that the cusp stays open, the SM seat's NOTE_3; on this page's phases it cannot be given up, since no closing keeps a whole generation here, B2064); that the field is its own conjugate (without it there are two
   generations of the same hand, agy-002's M116). **All of SU(5) gauged.**
 - T in SU(5)'s centre, a choice among four: two are consistent, and they are mirror images. (They are also where the leading energy at the cusp is lowest, B2057; nothing here rests on that.)
 - One of the three parities, on the fibre. On larger runs there are other backgrounds with the same outcome (section 6).

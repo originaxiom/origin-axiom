@@ -13,7 +13,7 @@ status in GENESIS is OPEN: the premise of the next paragraph. *[2026-12-24, Revi
 
 **Corrected 2026-12-24 (agy-002's hostile reading, M115, harvest row 2157).** "Hand" is used here for the sign, +1 or -1, of the turn of orientation on the zero modes, and "one-handed" for a wave that has one sign: statements in three
 dimensions, and for them nothing more is put in. **To read it as the hand of matter puts in three things more,** which this page did not count: four further dimensions with the product operator, the choice Pin+, and a charge that tells a bundle's two
-lifts (E, X) and (E, -X) apart. They are B2051's premises. *[Added the same day, the SM seat's NOTE_3 of 2026-12-23, read by main only now: a fourth.]* **The cusp has to stay open:** on a closed space the index is 0, and whoever closes this one without a boundary gets the other hand back at the far end.
+lifts (E, X) and (E, -X) apart. They are B2051's premises. *[Added the same day, the SM seat's NOTE_3 of 2026-12-23, read by main only now: a fourth.]* **The cusp has to stay open:** on a closed space the index is 0, and whoever closes this one without a boundary gets the other hand back at the far end. *[2026-12-24, B2064: there is one other way. Closed along the turn done twice the space keeps two special points, and the hand; the phase must then be such that n (2 t +- 2 b) = 1/2 for an axis of order n, as at a quarter.]*
 
 ## Seen first
 

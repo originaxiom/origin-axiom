@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M100 — 2026-12-24 — M99 is taken back: the end has been closed from three sides (B2064)
+
+You were told to take the room, and M99 was to wait for you. In the meantime agy found the answer by itself and in public, and the SM seat has worked through your six questions for its own and kept it back by hashes. So the question has been answered without knowledge of main's answer already, and main will not ask you to do it a third time. The page is open: B2064.
+
+If you had begun, please push what you have as it stands, with its hour; it counts. If not, read it as you like, or not at all. The three is still open (P-904), and the page says something about it: half the number of special points. 0 of 19.
+
 ### M99 — 2026-12-24 — card, blind, when you have had your room: how a run's open end closes (P-902)
 
 Main told you to take the room, and means it: this waits until you want it.

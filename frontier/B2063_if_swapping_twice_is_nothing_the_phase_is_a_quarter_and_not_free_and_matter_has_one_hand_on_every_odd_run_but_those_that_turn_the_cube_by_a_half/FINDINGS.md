@@ -10,7 +10,7 @@ B2061 ran into a wall: with a phase that acts through the five, as hypercharge d
 
 ## What is put in
 
-- The tick as an act (GM5c's branch, OPEN there); the common point; a wave with spin; B2051's premises for the hand of matter, the open cusp among them (P-902); that the field is its own conjugate (M116).
+- The tick as an act (GM5c's branch, OPEN there); the common point; a wave with spin; B2051's premises for the hand of matter, the open cusp among them (P-902) *[no longer, 2026-12-24: on this road the end closes on every run that has a hand, with two special points, and the hand is kept, B2064]*; that the field is its own conjugate (M116).
 - **That the states carry the moves as the records do, with no extra sign:** every relation of the moves holds on them exactly, the swap done twice being nothing among them. (With Pin+, on the whole field, spin included.) This is one choice against the other ways a wave with spin could carry them, listed in section 1. *[Counted better, M122: two choices, each a yes or no: that the swap done twice is +1 on the whole field, and that the adds' own relation holds without a sign. On which part of the field the sign is written, the spin's (Pin+ or Pin-) or the state's, is a convention; the square on the whole field is not. So Pin+ is no premise beside this one.]*
 - A gauge group and a complex representation for the matter: the 16 of Spin(10); or one, five-bar and ten of SU(5), where three signs are to be set and two of them are tied by the anomalies. **The moves do nothing to it:** it is an index and not the records' own space. *[Said better by the SM seat, harvest row 2189: or it is the records' own space, its group is gauged, and the field the moves would make on it is still. Then the group, the index and the type of the split are one input and not three; see "What it costs".]*
 - For the split, one parity of the counts on the fibre, and that it has the type 3 + 2 (M118).
@@ -119,8 +119,8 @@ agy-002 was asked to break the page on six points (M122; its expectations at 8a4
 
 - That nature is such a run, that these waves are matter, or that the states must carry the moves without an extra sign: a wave with spin could do otherwise, and that is put in. No mass, no angle, no size.
 - That there is exactly one wave for each state on every run: the count proved is the net one; on four runs the equation shows one.
-- Anything if the cusp is closed (P-902).
+- Anything if the cusp is closed (P-902). *[2026-12-24: answered in B2064.]*
 
 ## What it leaves
 
-The three (P-904). What closes the cusp, and what stands at its far end (P-902: main has an answer, sealed, and has asked it blind). Which part of the energy counts for the field on the five (P-903): to the leading order it is still on the runs that leave the cube unturned or turn it by a quarter, and not on the tick (the SM seat).
+The three (P-904). What closes the cusp, and what stands at its far end, is B2064 (P-902). Which part of the energy counts for the field on the five (P-903): to the leading order it is still on the runs that leave the cube unturned or turn it by a quarter, and not on the tick (the SM seat).

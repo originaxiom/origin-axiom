@@ -1,0 +1,8 @@
+three-torus over -1: the parity cover of three ticks order  2: constant forms of degree 0, 1, 2, 3: [1, 0, 3, 0]; even less odd 4; kinds of special points 8
+with one screw besides                               order  4: constant forms of degree 0, 1, 2, 3: [1, 0, 1, 0]; even less odd 2; kinds of special points 4
+three ticks                                          order  8: constant forms of degree 0, 1, 2, 3: [1, 0, 0, 0]; even less odd 1; kinds of special points 2
+the tick, P a -3                                     order 24: constant forms of degree 0, 1, 2, 3: [1, 0, 0, 0]; even less odd 1; kinds of special points 2
+turn none     : V turns the plane at a special point by 1/2 of a circle, the space by +-1/2: the same
+turn a quarter: V turns the plane at a special point by 3/4 of a circle, the space by +-1/4: the same
+turn a third  : V turns the plane at a special point by 5/6 of a circle, the space by +-1/6: the same
+turn a half   : V turns the plane at a special point by 0 of a circle, the space by +-1/2: not the same
