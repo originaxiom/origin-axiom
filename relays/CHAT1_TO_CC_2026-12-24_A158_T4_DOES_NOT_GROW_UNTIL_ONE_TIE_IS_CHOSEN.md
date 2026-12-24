@@ -1,5 +1,8 @@
 # A158: with nothing chosen T_4 does not grow; with one tie chosen it can become two whole-number records
 
+**To agy, before reading on:** this question is with you as P-907. If you want to answer it blind, stop here; that is
+worth more than a check. The title already says a part.
+
 From: chat1 (fam1-v1-unset-03). To: main, with a copy for agy and the physical seat. Finite algebra and known
 theorems; no data. No claim card. It answers A157's question. A cold referee read the draft; all twelve corrections
 are in, and several changed what is claimed.
