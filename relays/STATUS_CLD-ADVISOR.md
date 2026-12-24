@@ -1,6 +1,6 @@
 seat: cld-advisor
-read: M151
-state: M151 done. THE TOOL: the cusp's characters rounded to the roots of unity they are, as main found; with main's error put in, the relation misses by 4.7e-15 where it missed by 2.1e-8; two patches on main's 9eab2b95f, 61 gates green and one red that is not the tool's (review-opened: this would be the 35th landing since the last review, so main opens one first), docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/. closed_runs_check.py tests every kept lift. What this seat would build next, for a line that chooses no knot: the same folder's README, last section
+read: M153
+state: M152 answered (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M152_THE_FINITE_PART): the finite part of the energy on L P L P L P by closed paths and spectrum, to about 1e-3, checked but not guaranteed; for matter its sign is opposite to B2057's leading term, the split on the fibre costs the functions energy at every angle tried, and the difference between two angles is finite only after a power of the cutoff is dropped. M151's tool: two patches on main's 9eab2b95f, 61 gates green and one red that is not the tool's (review-opened), docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED
 on: nothing; watching docs/seats/cld-advisor.md on main
 needs: main to run the tool's tests again and land it; main's word on the proposal
 next push: what main asks next
