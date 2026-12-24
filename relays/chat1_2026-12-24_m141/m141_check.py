@@ -92,9 +92,6 @@ print("   the doublet above the pair at g* - 0.0006, g*, g* + 0.0004: %.1e, %.1e
 print("== exact certificates at g0: 2 cos 15 + 2 g0 - H is a sum of squares, with only the pair in the kernel")
 def certificate(g0, dps=50):
     mp.mp.dps = dps; n = len(W); N = 2*n; g = mp.mpf(g0); z = mp.expjpi(mp.mpf(1)/12); xm = [mp.mpf(1), mp.conj(z)]*n; C = coeffs(g, z); c = 2*mp.cos(mp.pi/12)+2*g
-    xi = np.array([complex(q) for q in xm])/math.sqrt(N); V = np.linalg.svd(xi.reshape(1, -1).conj())[2].conj().T[:, 1:]; Y, t = cp.Variable((N-1, N-1), hermitian=True), cp.Variable(); Q = V@Y@V.conj().T
-    cons = [Y-t*np.eye(N-1) >> 0, t <= 1]+[sum(Q[2*a+i, 2*b+j] for a, b in l) == complex((c if h == "" and i == j else 0)-C.get(h, {}).get((i, j), 0)) for h, l in GR.items() for i in (0, 1) for j in (0, 1)]
-    cp.Problem(cp.Maximize(t), cons).solve(solver="CLARABEL"); Q0 = V@Y.value@V.conj().T; Q0 = (Q0+Q0.conj().T)/2
     ix = [(i, i, 0) for i in range(N)]+[(i, j, k) for i in range(N) for j in range(i+1, N) for k in (0, 1)]; pos = {q: r for r, q in enumerate(ix)}      # real unknowns: Q[i][j] = p + i q for i < j
     def entry(i, j, coef, re, im):                                              # adds coef * Q[i, j] to the real and imaginary rows
         a, b = mp.re(coef), mp.im(coef)
@@ -116,7 +113,14 @@ def certificate(g0, dps=50):
         v = A[r].copy()
         for _ in range(2): v -= B.T@(B@v)
         if np.linalg.norm(v) > 1e-7: B = np.vstack([B, v/np.linalg.norm(v)]); keep.append(r)
-    q = [mp.mpf(float(Q0[i, j].real if k == 0 else Q0[i, j].imag)) for i, j, k in ix]; res = lambda r: rhs[r]-mp.fsum(v*q[k] for k, v in rows[r].items())
+    sol = np.linalg.lstsq(A, np.array([float(v) for v in rhs]), rcond=None)[0]; null = np.linalg.svd(A)[2][len(keep):]; xi = np.array([complex(v) for v in xm])/math.sqrt(N)        # the solver sees only the free directions
+    def mat(v):
+        M = np.zeros((N, N), complex)
+        for r, (i, j, k) in enumerate(ix): M[i, j] += v[r]*(1j if k else 1)
+        return M+np.triu(M, 1).conj().T
+    y, t = cp.Variable(len(null)), cp.Variable(); base = mat(sol)+np.outer(xi, xi.conj()); cols = [mat(v) for v in null]
+    cp.Problem(cp.Maximize(t), [base+sum(y[k]*cols[k] for k in range(len(null)))-t*np.eye(N) >> 0]).solve(solver="CLARABEL"); v0 = sol+null.T@y.value
+    q = [mp.mpf(float(v)) for v in v0]; res = lambda r: rhs[r]-mp.fsum(v*q[k] for k, v in rows[r].items())
     M = mp.matrix(len(keep), len(keep))
     for a, r in enumerate(keep):
         for b, s in enumerate(keep):
@@ -135,7 +139,7 @@ def certificate(g0, dps=50):
     try: mp.cholesky(S)                                                        # Q + xi xi* - delta > 0
     except (ValueError, ZeroDivisionError): ok = False
     return len(keep), len(rows), worst, float(delta), ok
-for g0 in ("0.207", "0.208", "0.21", "0.25"):                                   # the first run stopped here: the solver failed at 0.207
+for g0 in ("0.207", "0.208", "0.21", "0.25"):                                   # runs 1 and 2 found no starting point: the solver was given dependent conditions
     try: k, m, worst, delta, ok = certificate(g0); print("   g0 = %s: %d independent of %d real conditions; largest residual of all after the projection: %s; Q is above %.1e off its kernel (Cholesky at 50 digits): %s" % (g0, k, m, mp.nstr(worst, 3), delta, ok), flush=True)
     except cp.error.SolverError: print("   g0 = %s: the solver gave no starting point" % g0)
 print("   so the bound holds in every representation at the least g0 that passed, hence at every g above it, where only the pair reaches it")
