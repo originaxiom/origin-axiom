@@ -1,0 +1,24 @@
+K1 eta's phases on L, R in 24ths of a turn: 1, 23 (exact: True): rule B; to the ninth power: rule B
+K2 exp(iS) on Gaussian states: braid relation, same state True, amplitude ratio (1+0j); fourth power, same state True, amplitude (-1-0j): rule B
+K3 the volume action: exp(-sigma Vol) is a positive weight, its phase part (Chern-Simons) is zero on record: no phase, no cancelling rule
+K4 lifts of quarter turns at the common point: (braid sign, fourth power) over all choices of lift: [(-1, 1), (1, 1)]: the braid sign is the choice of R's lift, the fourth power never fails
+K5 rules on histories of L and T: 4 classes; (swap twice, braid, fourth power) -> rule on L, R: {(0, 0, 0): 'trivial', (0, 12, 0): 'A', (12, 0, 0): 'trivial', (12, 12, 0): 'A'}
+   rule (0, 12, 0), strength of the tick 0.25: largest 2.4330 of 2.50, first in dimension 2; distinct sectors there 1: |tr L|, |tr T| = [(0.0, 1.73)]
+   rule (0, 12, 0), strength of the tick 0.50: largest 2.8660 of 3.00, first in dimension 2; distinct sectors there 1: |tr L|, |tr T| = [(0.0, 1.73)]
+   rule (0, 12, 0), strength of the tick 1.00: largest 3.7321 of 4.00, first in dimension 2; distinct sectors there 1: |tr L|, |tr T| = [(0.0, 1.73)]
+   rule (0, 12, 0), strength of the tick 2.00: largest 5.4641 of 6.00, first in dimension 2; distinct sectors there 1: |tr L|, |tr T| = [(0.0, 1.73)]
+   rule (0, 12, 0), strength of the tick 4.00: largest 9.1652 of 10.00, first in dimension 3; distinct sectors there 2: |tr L|, |tr T| = [(0.2, 0.8)]
+   rule (12, 0, 0), strength of the tick 0.25: largest 2.0615 of 2.50, first in dimension 2; distinct sectors there 2: |tr L|, |tr T| = [(0.0, 0.0), (0.42, 1.68)]
+   rule (12, 0, 0), strength of the tick 0.50: largest 2.2361 of 3.00, first in dimension 2; distinct sectors there 2: |tr L|, |tr T| = [(0.0, 0.0), (0.77, 1.55)]
+   rule (12, 0, 0), strength of the tick 1.00: largest 2.8284 of 4.00, first in dimension 2; distinct sectors there 2: |tr L|, |tr T| = [(0.0, 0.0), (1.22, 1.22)]
+   rule (12, 0, 0), strength of the tick 2.00: largest 4.4721 of 6.00, first in dimension 2; distinct sectors there 2: |tr L|, |tr T| = [(0.0, 0.0), (1.55, 0.77)]
+   rule (12, 0, 0), strength of the tick 4.00: largest 8.2462 of 10.00, first in dimension 2; distinct sectors there 2: |tr L|, |tr T| = [(0.0, 0.0), (1.68, 0.42)]
+   rule (12, 12, 0), strength of the tick 0.25: largest 2.0615 of 2.50, first in dimension 3; distinct sectors there 4: |tr L|, |tr T| = [(0.97, 0.03)]
+   rule (12, 12, 0), strength of the tick 0.50: largest 2.2361 of 3.00, first in dimension 3; distinct sectors there 4: |tr L|, |tr T| = [(0.89, 0.11)]
+   rule (12, 12, 0), strength of the tick 1.00: largest 2.8284 of 4.00, first in dimension 3; distinct sectors there 7: |tr L|, |tr T| = [(0.71, 0.29), (0.71, 1.71)]
+   rule (12, 12, 0), strength of the tick 2.00: largest 4.4721 of 6.00, first in dimension 3; distinct sectors there 5: |tr L|, |tr T| = [(0.45, 0.55), (0.45, 1.45)]
+   rule (12, 12, 0), strength of the tick 4.00: largest 8.2462 of 10.00, first in dimension 3; distinct sectors there 8: |tr L|, |tr T| = [(0.24, 0.76), (0.24, 1.24)]
+
+real	0m17.795s
+user	0m12.892s
+sys	0m0.072s
