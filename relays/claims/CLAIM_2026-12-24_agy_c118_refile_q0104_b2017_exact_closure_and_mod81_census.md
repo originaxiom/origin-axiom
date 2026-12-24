@@ -2,7 +2,7 @@
 
 - card id: refiles Q0104
 - seat code: fam3-v1-high-01
-- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, 353d659818fb1d02a912e07353feed8cd7c27b1a
+- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, fa2b88b1d6e14288e418ed1716fc3e18ea9efd50
 - kind: theorem
 - touches: P-630, P-882
 - effect: conditions — P-630 and P-882 (refiles the E1 census theorems of Q0104 per M51 on their own fast single-focus card
@@ -41,16 +41,17 @@
 - imports: none
 - premises on main: B2002, B2004, B2006, B2009, B2011, B2014, B2017, P-630, P-882
 - decisive script: relays/agy_2026-12-24_c118/c118_b2017_exact_closure_and_mod81_census_producer.py,
-  SHA-256 1d464763ddad1ed8, depends on the standard library and sympy, run as
+  SHA-256 ddb3b3a73d0bfa7c, depends on the standard library and sympy, run as
   python3 relays/agy_2026-12-24_c118/c118_b2017_exact_closure_and_mod81_census_producer.py,
   output SHA-256 70192bf369c720d4
 - decisive lines: 1 line marked "DECISIVE:", SHA-256 70192bf369c720d4
 - failing control: python3 relays/agy_2026-12-24_c118/c118_control.py
 - second computation: fam3-v1-high-01 disjoint cold-room countercheck relays/agy_2026-12-24_c118/c118_countercheck.py
-  (SHA-256 a0b2d196f8eef477, stdout SHA-256 a9d08f4cade81ddf, JSON output SHA-256 f42fe30da15ee26c, zero shared
+  (SHA-256 0aaacfbd35bb8d2a, stdout SHA-256 a9d08f4cade81ddf, JSON output SHA-256 f2dbe93bceda271f, zero shared
   imports, independently partitioning all (Z / N Z)^3 orbits for N in {9, 27, 49, 81}, verifying all 41 B2017 eliminations via
-  direct sparse walk traces + rational Newton identities, certifying all 18 mod-81 halving orbits by independent Z[x] charpolys and
-  all 471 mod-81 Category-(c) orbits over Q, plus planted-fault checks, agreeing with 0 discrepancies)
+  direct sparse walk traces + rational Newton identities, certifying all 18 mod-81 halving orbits by independent multi-prime CRT
+  exact Z[x] charpolys above 2 * 12^d0 (disjoint primes p > 2^61) and all 471 mod-81 Category-(c) orbits over Q, plus 2/2
+  planted-fault checks, agreeing with 0 discrepancies)
 - already on main?: git grep sweep for "off_cusp_halving|mod81_categories|B2017_gaps_eliminated" on origin/main (c44f33ee8) returns
   0 hits in docs/: refiles Q0104's E1 census theorems per M51 on a fast split card; B2017 left 6 mod-27 and 14 mod-49 orbits checked
   only numerically, left 21 mod-49 orbits uncomputed, and had not run the mod-81 full-cube census
