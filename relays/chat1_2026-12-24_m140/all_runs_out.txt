@@ -38,3 +38,13 @@
    for large t the sum behaves as one term lambda exp(-t lambda^2): lambda^2 = 0.79381, with the factor 0.9996 in front; a multiplicity must be a whole number, which tests the constant in section 3
    the integral to t = 2 and the tail of that term: -0.55029 + -0.07476 = -0.62505
    the family: L = cos A + n1 sin A, R^-1 = cos A + n2 sin A, the axes n1, n2 at the angle that the braid relation asks for; the swap turns n1 into -n2. The common point is A = pi/4; the other sign of L is A = 3 pi/4
+   A = 1/5   pi: S(1) = -0.40046, S(2) = -0.30097, S(3) = -0.22387; integral to 2: -0.47344; last term: lambda^2 = 0.2951, factor 1.000; with its tail -0.75073
+   A = 1/4   pi: S(1) = -0.40092, S(2) = -0.18206, S(3) = -0.08229; integral to 2: -0.55029; last term: lambda^2 = 0.7938, factor 1.000; with its tail -0.62505
+   A = 3/10  pi: S(1) = -0.29955, S(2) = -0.07740, S(3) = -0.01995; integral to 2: -0.52377; last term: lambda^2 = 1.3554, factor 1.000; with its tail -0.54366
+   A = 1/3   pi: S(1) = -0.22727, S(2) = -0.03898, S(3) = -0.00668; integral to 2: -0.49210; last term: lambda^2 = 1.7642, factor 1.000; with its tail -0.50000
+   A = 2/5   pi: S(1) = -0.11367, S(2) = -0.00792, S(3) = -0.00056; integral to 2: -0.42511; last term: lambda^2 = 2.6638, factor 1.000; with its tail -0.42621
+   A = 1/2   pi: S(1) = -0.03020, S(2) = -0.00044, S(3) = -0.00001; integral to 2: -0.33329; last term: lambda^2 = 4.2197, factor 1.000; with its tail -0.33333
+   A = 3/5   pi: S(1) = -0.00586, S(2) = -0.00001, S(3) = -0.00000; integral to 2: -0.25000; last term: lambda^2 = 6.0379, factor 0.999; with its tail -0.25000
+   A = 2/3   pi: S(1) = -0.00163, S(2) = -0.00000, S(3) = -0.00001; integral to 2: -0.19591; last term: lambda^2 = 7.3639, factor 0.912; with its tail -0.19591
+   A = 3/4   pi: S(1) = -0.00024, S(2) = -0.00000, S(3) = +0.00000; integral to 2: -0.12500; last term: lambda^2 = 14.3413, factor 2016.550; with its tail -0.12500
+   A = 4/5   pi: S(1) = -0.00005, S(2) = +0.00000, S(3) = +0.00001; integral to 2: -0.07379; last term: lambda^2 = 2.6370, factor 0.000; with its tail -0.07263
