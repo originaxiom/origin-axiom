@@ -1,4 +1,4 @@
-From 345b18a3c41b5582744261a42fc5917da0731067 Mon Sep 17 00:00:00 2001
+From d8712681c1ea5c9c1c9de8aa851dd3b7149a14ba Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
 Subject: [PATCH 2/2] M141: the zero modes over a level:
@@ -8,27 +8,27 @@ Subject: [PATCH 2/2] M141: the zero modes over a level:
  (P-885, P-891)
 
 ---
- CHANGELOG.md                   |  15 ++
+ CHANGELOG.md                   |  16 ++
  PROGRESS_LOG.md                |   9 +
  README.md                      |   2 +-
  docs/views/CONTEXT_RECOVERY.md |   2 +-
  docs/views/THE_SPINE.md        |   3 +-
- scripts/waves/bundles.py       | 324 +++++++++++++++++++++++++++++++++
- scripts/waves/zero_modes.py    | 294 ++++++++++++++++++++++++++++++
- tests/test_wave_census_m141.py | 226 +++++++++++++++++++++++
- 8 files changed, 872 insertions(+), 3 deletions(-)
+ scripts/waves/bundles.py       | 339 +++++++++++++++++++++++++++++++++
+ scripts/waves/zero_modes.py    | 294 ++++++++++++++++++++++++++++
+ tests/test_wave_census_m141.py | 240 +++++++++++++++++++++++
+ 8 files changed, 902 insertions(+), 3 deletions(-)
  create mode 100644 scripts/waves/bundles.py
  create mode 100644 scripts/waves/zero_modes.py
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index b0971dbe7..f472f8177 100644
+index 2803a9a64..5cb3e8e42 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,20 @@
+@@ -1,5 +1,21 @@
  # Changelog
  
-+## S307x THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142 and M150) (2026-12-23)
++## S307y THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142, M150 and M151) (2026-12-23)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
@@ -38,24 +38,25 @@ index b0971dbe7..f472f8177 100644
 +- **Main's M142, two faults mended:** the class operator is now solved as a hermitian matrix, and a representation is refused by
 +  the knot's relation, its character and irreducibility, not by a level for rounding; the census starts its processes afresh
 +  ("spawn"), and none for one job. And main's M150: the character table is squared once in the class algebra, so rounding in the
-+  eigenvectors no longer reaches the matrices (the knot's relation misses by 6e-14, with main's noise put in too). Level 8's values on 22 bundles are unchanged to 6e-10.
++  eigenvectors no longer reaches the matrices and main's M151: the cusp's characters
++  are rounded to the roots of unity they are (the knot's relation misses by 5e-15, with main's noise put in too). Level 8's values on 22 bundles are unchanged to 6e-10.
 +- **The spine's page** no longer ends a line without a headline in a space (its generator; 270 lines, in the patch before).
 +- **The census at level 8** is B2046's. The expectations were committed first.
-+- **Tests:** `tests/test_wave_census_m141.py`, fourteen; level 8's census itself is not run there.
++- **Tests:** `tests/test_wave_census_m141.py`, fifteen; level 8's census itself is not run there.
 +
- ## S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)
+ ## S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)
  
- - **P-893, the author's direction in plain words**: no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves, and listens to what they leave standing; every new line lowers the number of choices put in, and says the number. The path page carries it first; the floor raised. Of the arcs B2035 to B2051, 16 of 17 were on one thread.
+ - **B2053** (PROVED; no thread chosen): at the common point, a closed run with an odd number of swaps carries a one-handed wave or none, by the turn it gives the cube: on all, half, a third or none of the circle of the free phase for no turn, a quarter, a third, a half. The index theorem of B2050 for every such run is the builder's (M150); agy-exp found the shares blind (M90), the same as main's sealed answer; main's own solver of the wave equation agrees at 96 of 96 turns on the six runs of sizes 1 to 4.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index af4a8ad66..4364995c8 100644
+index 6e8cdcecc..f1e13f1a4 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22369,3 +22369,12 @@
- **Why it matters.** A single knot cannot tell us how many of anything there are. Picking one was a choice, and this work is meant to have fewer choices, not more.
+@@ -22377,3 +22377,12 @@
+ **Why it matters.** Matter in nature is one-handed, and until now we got a hand only from one knot that we had picked. Here none is picked. What is put in is short, and its weakest piece is known: that changing the records' places is an allowed move is still an open question.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307x)
++## 2026-12-23 — A tool to hear the next level (S307y)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
@@ -64,12 +65,12 @@ index af4a8ad66..4364995c8 100644
 +
 +0 of 19.
 diff --git a/README.md b/README.md
-index 708b10145..6d174782d 100644
+index 179be86b1..320e0b2a7 100644
 --- a/README.md
 +++ b/README.md
 @@ -24,7 +24,7 @@
- | arcs with a verdict | 1749: 1240 PROVED, 390 NEGATIVE, 106 OPEN, 13 RETRACTED |
- | points in the register | 893: 318 open (queued work, leads, and questions not yet decided), 575 closed |
+ | arcs with a verdict | 1752: 1243 PROVED, 390 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | points in the register | 894: 319 open (queued work, leads, and questions not yet decided), 575 closed |
  | the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
 -| the last landing | 2026-12-24; its entry heads `CHANGELOG.md` (the working record) |
 +| the last landing | 2026-12-23; its entry heads `CHANGELOG.md` (the working record) |
@@ -77,22 +78,22 @@ index 708b10145..6d174782d 100644
  
  ## Start here
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index a50975f33..db9c85ed5 100644
+index 8d3790cce..2008b8416 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -124,6 +124,7 @@
+@@ -128,6 +128,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307x THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142 and M150) (2026-12-23)”
++- “S307y THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142, M150 and M151) (2026-12-23)”
+ - “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
  - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
  - “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
- - “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
-@@ -131,7 +132,6 @@
+@@ -135,7 +136,6 @@
+ - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
  - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
  - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
- - “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
--- “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
+-- “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
  
  ## The latest campaign line
  
@@ -117,10 +118,10 @@ index 8f3c7938f..2ccf4e103 100644
  - — `test_wave_flow_m139.py`
 diff --git a/scripts/waves/bundles.py b/scripts/waves/bundles.py
 new file mode 100644
-index 000000000..7b4b8f43f
+index 000000000..fb25ee9c0
 --- /dev/null
 +++ b/scripts/waves/bundles.py
-@@ -0,0 +1,324 @@
+@@ -0,0 +1,339 @@
 +#!/usr/bin/env python3
 +"""The flat bundles of the figure-eight through its finite quotients, by character theory (main's M141; register row P-885).
 +
@@ -287,8 +288,23 @@ index 000000000..7b4b8f43f
 +        for s in gens:
 +            mix[np.searchsorted(self.key(h), self.key(self.times(s, h))), np.arange(len(h))] += rng.normal() + 1j * rng.normal()
 +        _, v = np.linalg.eig(mix)
-+        lam = (v / v[np.searchsorted(self.key(h), self.key(self.one))]).T.conj()
++        lam = self._roots(h, (v / v[np.searchsorted(self.key(h), self.key(self.one))]).T.conj())
 +        self._h = (h, lam, np.stack([self.cls[self.index(self.times(self.el, k))] for k in h], 1))
++
++    def _roots(self, h, lam):
++        """the characters of the abelian group h, exactly: each value is a root of unity of its element's order, so the nearest one is
++        taken [2026-12-24, main's M151: from the eigenvectors they were off by up to 3e-7 on main's machine]"""
++        order, power = np.zeros(len(h), int), h
++        for k in range(1, len(h) + 1):
++            order[(order == 0) & (self.key(power) == self.key(self.one))] = k
++            if order.all():
++                break
++            power = self.times(power, h)
++        turn = np.round(np.angle(lam) / (2 * np.pi) * order)
++        exact = np.exp(2j * np.pi * turn / order)
++        if abs(exact - lam).max() > 1e-3 / order.max() or abs(exact @ exact.conj().T / len(h) - np.eye(len(h))).max() > 1e-9:
++            raise ArithmeticError("the cusp's characters are not told apart")
++        return exact
 +
 +    def irrep(self, i):
 +        """the i-th irreducible representation, {"a", "b"}, unitary to rounding"""
@@ -747,10 +763,10 @@ index 000000000..78abf1bc2
 +    sys.exit(main(sys.argv[1:]))
 diff --git a/tests/test_wave_census_m141.py b/tests/test_wave_census_m141.py
 new file mode 100644
-index 000000000..9779aba53
+index 000000000..df955613e
 --- /dev/null
 +++ b/tests/test_wave_census_m141.py
-@@ -0,0 +1,226 @@
+@@ -0,0 +1,240 @@
 +"""2026-12-23 (main's M141; register row P-885): scripts/waves/bundles.py and zero_modes.py, the bundles of the figure-eight's
 +finite quotients by character theory, and their zero modes.
 +
@@ -859,6 +875,20 @@ index 000000000..9779aba53
 +    assert max(relation) < 1e-11
 +    gram = (q.chi * q.sizes) @ q.chi.conj().T / q.order
 +    assert abs(gram - np.eye(len(q.dims))).max() < 1e-11
++
++
++def test_the_cusp_s_characters_are_roots_of_unity_whatever_the_eigenvectors_carry(level):
++    """main's M151: they were off by up to 3e-7 on main's machine, and that came out as 5e-8 in the knot's relation"""
++    q, irreps = level(8)
++    q.irrep(0)
++    h, lam, _ = q._h
++    rng = np.random.default_rng(4)
++    off = lam * (1 + 4e-7 * (rng.normal(size=lam.shape) + 1j * rng.normal(size=lam.shape)))
++    assert abs(off - lam).max() > 1e-6 and abs(q._roots(h, off) - lam).max() < 1e-14
++    products = lam[:, [int(k) for k in np.searchsorted(q.key(h), q.key(q.times(h, h[1])))]]
++    assert abs(products - lam * lam[:, [1]]).max() < 1e-13                                    # they are characters
++    with pytest.raises(ArithmeticError, match="told apart"):
++        q._roots(h, lam * np.exp(0.02j))
 +
 +
 +def test_the_families_of_2t_have_the_record_s_names(names):

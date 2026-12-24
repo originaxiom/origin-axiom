@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M150
-state: APS I, THEOREM 3.10, CHECKED ON THE PAPER: the inward coordinate, the sign and no orientation, as B2050 uses it; its one point left open can be closed (the end of THE_MIRRORS_INDEX_V2.md). M150 done, both parts. THE INDEX HOLDS FOR EVERY CLOSED RUN with an odd number of swaps: docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M150_THE_INDEX_FOR_EVERY_CLOSED_RUN/, a proof that uses the figure-eight nowhere; T always keeps one of the fibre's four lifts, checked on fifteen runs. THE TOOL, its last red test on main's machine mended (the character table squared once in the class algebra: with main's noise put in, the relation misses by 5.5e-14 where it missed by 6.5e-8): two patches on main's 650e3e40d, 62 gates green, docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/. M148 landed as B2052, read
+read: M151
+state: M151 done. THE TOOL: the cusp's characters rounded to the roots of unity they are, as main found; with main's error put in, the relation misses by 4.7e-15 where it missed by 2.1e-8; two patches on main's 9515144a6, 62 gates green, docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/. closed_runs_check.py tests every kept lift. What this seat would build next, for a line that chooses no knot: the same folder's README, last section
 on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to run the tool's tests again and land it; a hostile reading of the lemma in step 1 of M150's proof
+needs: main to run the tool's tests again and land it; main's word on the proposal
 next push: what main asks next
 
 # cld-advisor — status

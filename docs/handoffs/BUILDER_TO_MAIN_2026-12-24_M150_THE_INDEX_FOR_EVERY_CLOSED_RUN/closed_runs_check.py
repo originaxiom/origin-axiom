@@ -108,7 +108,8 @@ def look(word):
     kept = [s for s in SIGNS if abs(moved(phi, v * s) - (v * s).conj()).max() < 1e-7]
     # the matrix K of T on a kept lift: K conj(rho(g)) K^-1 = rho(phi g), then T T
     m, lam = at_the_cusp(v * kept[0]) if kept else (None, None)
-    out = {"kept": kept, "mod 2": len({tuple(map(tuple, np.linalg.matrix_power(hom, k) % 2)) for k in range(1, 7)}), "shimizu": best[0], "traces": v * kept[0] if kept else v}
+    out = {"kept": kept, "mod 2": len({tuple(map(tuple, np.linalg.matrix_power(hom, k) % 2)) for k in range(1, 7)}), "shimizu": best[0], "traces": v * kept[0] if kept else v,
+           "positive": any((np.real(v * s) > 0).all() for s in kept)}
     if kept:
         eq = np.vstack([np.kron(np.eye(2), m[g].conj().T.copy()) - np.kron(of(phi[g], m), np.eye(2)) for g in "ab"])      # K conj(g) - rho(phi g) K = 0, rows of K
         _, s, vh = np.linalg.svd(eq)
@@ -138,7 +139,7 @@ def main():
                 print("%-8s no hyperbolic representation found" % word)
                 bad += 1
                 continue
-            plus = (np.array(o["traces"]).real > 0).all()
+            plus = o["positive"]
             ok = plus and "g" in o and abs(o["trace l"] + 2) < 1e-7 and abs(o["trace TT"] - 2) < 1e-7 and abs(o["size of the turn"] - 1) < 1e-7 and abs(o["shape"].real) < 1e-7
             bad += not ok
             print("%-8s trace %d, order %d modulo 2: T keeps %d of the 4 lifts, one with x, y, z of positive real part; tr l = %+.3f, tr TT = %+.3f, (TT)/l = %.4f i; %s" % (
