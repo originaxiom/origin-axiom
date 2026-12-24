@@ -1,0 +1,10 @@
+  report: RRRLLL: {'trace': '54.08118089', 'straight': '16.648269', 'curved': '8.82e-69'}
+  report: orbits: {'Golden': {'steps': 3, 'positive': True, 'points': 31}, 'Silver': {'steps': 3, 'positive': True, 'points': 48}, 'Bronze': {'steps': 3, 'positive': True, 'points': 60}}
+  report: fit, Golden {'D1': '-8.53e-18', 'D2': 390147065, 'missed': '5.71e-27', 'without': '5.04e+5', 'D2_third_order': '390147337.0771', 'D1_third_order': '6.2e-25'}
+  report: fit, Silver {'D1': '6.28e-21', 'D2': 3840331693, 'missed': '1.52e-33', 'without': '3.56e+6', 'D2_third_order': '3840331624.015', 'D1_third_order': '-1.0e-29'}
+  report: fit, Bronze {'D1': '5.2e-22', 'D2': 557577467, 'missed': '6.74e-36', 'without': '8.25e+5', 'D2_third_order': '557577454.6756', 'D1_third_order': '-6.0e-32'}
+DECISIVE: N1 holds: True
+DECISIVE: N2 holds: True
+DECISIVE: N3 holds: True
+DECISIVE: N4 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (N1 to N4): True
