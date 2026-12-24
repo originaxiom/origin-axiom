@@ -1,0 +1,12 @@
+  report: N = 9: 24 orbits, 0 left by the screen, halving: {'a': [], "a'": [], 'b': []}
+  report: N = 27: 118 orbits, 3 left by the screen, halving: {'a': [(3, 3, 3), (3, 3, 12)], "a'": [(3, 3, 15)], 'b': []}
+  report:    primes used and bits needed, at most: (2, 105)
+  report: N = 49: 149 orbits, 3 left by the screen, halving: {'a': [], "a'": [], 'b': []}
+  report: N = 81: 489 orbits, 39 left by the screen, halving: {'a': [(3, 3, 3), (3, 3, 12), (3, 3, 24), (3, 3, 30), (3, 3, 33), (3, 3, 39)], "a'": [(3, 3, 15), (3, 3, 21), (3, 3, 42), (3, 9, 9), (6, 9, 9), (9, 9, 12), (9, 9, 15), (9, 9, 21), (9, 9, 24), (9, 9, 30), (9, 9, 33), (9, 9, 39)], 'b': []}
+  report:    primes used and bits needed, at most: (15, 873)
+  report: N = 81: in (c), and of these with at most 2400 points: (471, 408) | in the core, off the leaf 0, orbits modulo 27 below the nine: (True, 15, 3)
+DECISIVE: E1 holds: True
+DECISIVE: E2 holds: True
+DECISIVE: E3 holds: True
+DECISIVE: E4 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (E1 to E4): True

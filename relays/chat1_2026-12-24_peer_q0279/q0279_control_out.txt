@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'x^2 - 4': True, 'the screen alone': True, 'a wrong move': True, 'w = 1': True}
