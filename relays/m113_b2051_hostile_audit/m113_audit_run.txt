@@ -1,0 +1,37 @@
+================================================================================
+ITEM 0: M/T DOUBLED SELF-CONJUGATE BUNDLE E~_+ (+) E~_- CHIRALITY CHECK
+================================================================================
+  ||J_tot^* J_tot + I_4|| = 0.00e+00 (symplectic!)
+  ||J_tot X_tot^* J_tot^-1 - X_tot|| = 0.00e+00 (commutes with g5 m!)
+  U(1) = diag(e^+i*th, e^-i*th): ||[U, X_tot]|| = 0.00e+00, ||[U, C7]|| = 0.00e+00
+  -> CONFIRMED: main is RIGHT! E~_+ (charge +1, hand R) and E~_- (charge -1, hand L) form a
+     conjugate pair on M/T, giving 1 chiral 4D Weyl fermion of U(1) charge -1 under C7!
+
+================================================================================
+ITEM 1: CUSP LINKING FORMULA & R-SYMMETRY ON ALL 24 PROTECTED + TRIVIAL BUNDLE
+================================================================================
+  Linking formula direct check: 594 pairs checked (all walls match), 425/425 open S exact!
+  Protected-vs-protected open pairs: 382 checked, 0 nonzero (ALL 0!)
+  R-symmetry word for R b0 R^-1: ('BaaBAba', 1)
+  U-subspace sign balance (c = -1 consequence): 24/24 protected bundles balanced at every angle!
+
+  Rank-4 bundle (1 x H8s1_7_2): det(a)=1.0000-0.0000j, det(b0)=1.0000-0.0000j, det(X)=1.0000-0.0000j
+    Hands (-S/2) on 1 x 19 reps: 4: -1.0 (nz=0), 6: +0.0 (nz=0), 10: +0.0 (nz=0), 15+1: +0.0 (nz=0)
+    6 of SU(4) invariants: on M dim=1 (X eigenvalue on it = -1.0000), on M/T dim=0
+
+================================================================================
+ITEM 3: INDEPENDENT ROOT-SYSTEM TABLE FOR G2, F4, E6, E7, E8 (1 x 19 & 2 x 0)
+================================================================================
+--- Regular SU(4) embeddings for 1 x 19 ---
+  E6 (SU4)      : H has rank 3,   4 roots | with 4: dim  4, with 4_bar: dim  4, with 6: dim  4 | 4-partner self-conj in H? False
+                  -> CHIRAL! Grav anomaly |sum w| = 0.00e+00, Cubic anomaly max|T_abc| = 8.66e-01 -> ANOMALOUS
+  E7 (SU4)      : H has rank 4,  14 roots | with 4: dim  8, with 4_bar: dim  8, with 6: dim  6 | 4-partner self-conj in H? False
+                  -> CHIRAL! Grav anomaly |sum w| = 3.57e-16, Cubic anomaly max|T_abc| = 1.00e+00 -> ANOMALOUS
+  E8 (SU4)      : H has rank 5,  40 roots | with 4: dim 16, with 4_bar: dim 16, with 6: dim 10 | 4-partner self-conj in H? False
+                  -> CHIRAL! Grav anomaly |sum w| = 4.58e-16, Cubic anomaly max|T_abc| = 2.22e-16 -> ANOMALY-FREE!
+  F4 (long A3)  : H has rank 1,   2 roots | with 4: dim  0, with 4_bar: dim  0, with 6: dim  0 | 4-partner self-conj in H? True
+  F4 (short A3) : H has rank 1,   2 roots | with 4: dim  0, with 4_bar: dim  0, with 6: dim  0 | 4-partner self-conj in H? True
+  G2 (rank 2): cannot contain SU(4) (rank 3).
+
+--- Regular SU(2) in E8 for 2 x 0: centralizer E7 has 126 roots, doublet partner has dim 56 (56 of E7) ---
+    Order-4 lifts g in E7 with g^2 = -1 on 56: SU(8) w/ 28 (cubic A=4!=0, ANOMALOUS); E6 x U(1) w/ 27+1 (grav=28!=0, ANOMALOUS).
