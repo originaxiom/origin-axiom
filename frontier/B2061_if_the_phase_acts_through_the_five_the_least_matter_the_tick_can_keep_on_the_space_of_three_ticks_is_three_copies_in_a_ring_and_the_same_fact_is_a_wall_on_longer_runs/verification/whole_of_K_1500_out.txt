@@ -1,0 +1,11 @@
+sequences to trace 1500: 474728, of them in K: 20046
+  B2055 again, one doublet (5/8): T = 2  +0.62501
+  B2055 again, one doublet (5/8): T = 3  +0.62500
+  one line, no phase              : +0.5220  +0.5041  +0.5008   lowest square 0.75   sign expected +1
+  one line, 1/20 along an axis    : +0.5206  +0.5016  +0.4988   lowest square 0.69   sign expected +1
+  one line, 0.08, 0.05, -0.03     : +0.5217  +0.4971  +0.4945   lowest square 0.54   sign expected +1
+  one line, 0.1, 0.1, 0.1         : +0.6227  +0.5222  +0.5033   lowest square 0.26   sign expected +1
+  one line, 2/5 along an axis     : -0.5214  -0.4967  -0.4942   lowest square 0.53   sign expected -1
+  one line, 0.45, 0.05, 0         : -0.5200  -0.4997  -0.4971   lowest square 0.64   sign expected -1
+  one line, 0.55, 0.45, 0.05      : +0.5205  +0.4982  +0.4957   lowest square 0.59   sign expected +1
+  one line, 1/5 along an axis (near a wall): +nan  +nan  +1.1844   lowest square -0.02   sign expected +1

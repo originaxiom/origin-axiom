@@ -1,0 +1,10 @@
+orbits of the tick on the 1000 copies: Counter({3: 330, 1: 10})
+one copy kept by the tick, consistent on all four starts, with something on the tick's own run: 0
+two: 0
+three: 56 ; net number on the tick's own run: Counter({3: 56}) ; all of them rings: True
+   phases on the other three starts, up to sign (0, 0, 1)  net number on the four starts (3, 1, 1, 1) : 16 rings
+   phases on the other three starts, up to sign (0, 2, 2)  net number on the four starts (3, 0, 0, 0) : 8 rings
+   phases on the other three starts, up to sign (1, 1, 1)  net number on the four starts (3, 1, 1, 1) : 12 rings
+   phases on the other three starts, up to sign (1, 1, 1)  net number on the four starts (3, 3, 3, 3) : 4 rings
+   phases on the other three starts, up to sign (1, 2, 2)  net number on the four starts (3, 1, 1, 1) : 16 rings
+four: 248 ; net number on the tick's own run: {3: 112, 4: 56, 2: 48, 1: 32}

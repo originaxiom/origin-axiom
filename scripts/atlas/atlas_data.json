@@ -19799,6 +19799,21 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2061": {
+   "slug": "if the phase acts through the five the least matter the tick can keep on the space of three ticks is three copies in a ring and the same fact is a wall on longer runs",
+   "motifs": [
+    "coupling",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B298"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 18,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B206": {
    "slug": "golden spin cover e8",
    "motifs": [

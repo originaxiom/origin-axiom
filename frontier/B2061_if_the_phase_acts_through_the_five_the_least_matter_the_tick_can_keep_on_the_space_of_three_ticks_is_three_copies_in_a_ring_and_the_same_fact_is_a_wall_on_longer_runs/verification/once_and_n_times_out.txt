@@ -1,0 +1,12 @@
+whole once and whole  2 times over: never                                          with a fifth of a turn: no
+whole once and whole  3 times over: never                                          with a fifth of a turn: no
+whole once and whole  4 times over: yes, first between 3/16 and 5/24               with a fifth of a turn: yes
+whole once and whole  5 times over: yes, first between 7/30 and 1/4                with a fifth of a turn: no
+whole once and whole  6 times over: yes, first between 7/36 and 5/24               with a fifth of a turn: yes
+whole once and whole  7 times over: yes, first between 1/6 and 5/28                with a fifth of a turn: no
+whole once and whole  8 times over: yes, first between 7/32 and 11/48              with a fifth of a turn: no
+whole once and whole  9 times over: yes, first between 7/36 and 11/54              with a fifth of a turn: yes
+whole once and whole 10 times over: yes, first between 7/40 and 11/60              with a fifth of a turn: no
+whole once and whole 11 times over: yes, first between 13/66 and 9/44              with a fifth of a turn: yes
+whole once and whole 12 times over: yes, first between 13/72 and 3/16              with a fifth of a turn: no
+collections kept by all 24 rotations: 55 orbits; the most that stands, net, on the tick's own run: 0

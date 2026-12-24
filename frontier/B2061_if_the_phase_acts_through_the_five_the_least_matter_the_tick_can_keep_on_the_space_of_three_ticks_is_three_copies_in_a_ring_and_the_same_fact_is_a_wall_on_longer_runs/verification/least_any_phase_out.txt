@@ -1,0 +1,6 @@
+net numbers from -3 to 3 free of anomalies: [(-3, -3, -3, -3, -3), (-2, -2, -2, -2, -2), (-1, -1, -1, -1, -1), (0, 0, 0, 0, 0), (1, 1, 1, 1, 1), (2, 2, 2, 2, 2), (3, 3, 3, 3, 3)]
+cells and walls: 96 phases, 95 different contents
+one copy kept by the tick: []
+two copies kept by the tick, each by itself: 0
+three copies each kept by itself: 0 {}
+a ring of three at phi = 1/5 along an axis: other starts (0, 0, 0, 0, 0) + (1, 1, 1, 1, 1) ; its own run (3, 3, 3, 3, 3)

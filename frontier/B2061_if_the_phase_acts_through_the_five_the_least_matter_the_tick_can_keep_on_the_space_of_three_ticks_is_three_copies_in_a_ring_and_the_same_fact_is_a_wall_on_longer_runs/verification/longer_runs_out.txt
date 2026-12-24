@@ -1,0 +1,10 @@
+size 3 swaps 3 : {(1, 1, 1): 1}   e.g. LPLPLP
+size 7 swaps 3 : {(1, 1, 3): 1}   e.g. LLLLLPLPLP
+size 9 swaps 3 : {(1, 1, 1): 1}   e.g. LLLPLLLPLLLP
+size 9 swaps 5 : {(1, 1, 3): 1}   e.g. LLLPLPLLPLLPLP
+size 9 swaps 7 : {(1, 3, 3): 1}   e.g. LLPLPLLPLPLPLPLP
+size 11 swaps 3 : {(1, 3, 3): 1, (1, 1, 5): 1}   e.g. LLLLLPLLLLLPLP
+size 11 swaps 5 : {(1, 1, 1): 1, (1, 1, 3): 2, (1, 3, 3): 1}   e.g. LLLPLLPLLPLLLPLP
+size 11 swaps 7 : {(1, 1, 3): 1}   e.g. LLPLLPLLPLLPLPLPLP
+all together, by class up to sign and order: {(1, 1, 1): 3, (1, 1, 3): 5, (1, 1, 5): 1, (1, 3, 3): 3}
+of the 80 directions these runs take, one copy along an axis is consistent on 56, the ring of three on 44

@@ -65,6 +65,9 @@ The sums and the signs stand. What they decide is less than this page first said
 2. The trace 3 is right for flat space, at the leading order; in the curved cusp the parts of the vector do not share one kernel. It assumes that T acts on SU(5) from within, as V does, and not together with charge conjugation.
 3. nu does not feel phi, so differences between two values of phi are sound for the charged fields; the total energy with a neutral wave without a gap is not defined.
 
+**Added 2026-12-24: the finite part** (the builder's M152, harvest row 2171; read by main, not computed again). On the space of three ticks it is computed for matter and for functions, by closed paths and spectrum, to about 1e-3 and without a guaranteed bound. For matter it has the opposite sign: 1/5 is its highest point and the edge a low one. The one-forms are not computed. And the
+difference between two angles is finite only after a power of the cutoff is dropped that depends on the angle. **So energy does not choose the turn of hypercharge until it is said which part counts, and that would be a premise.**
+
 ## Blind
 
 agy-exp was asked without this answer (M92; its expectations at c845dc508, before any code; its answer at 1d7745666, harvest row 2158). **The same on all four points,** over 40 configurations of its own: eight shapes of the cusp and five sets of weights and dimensions, six dimensions among them. It also says why B2036's sum could not

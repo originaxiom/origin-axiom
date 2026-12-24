@@ -1,0 +1,29 @@
+{
+ "id": "B2061",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2053",
+  "B2055",
+  "B2056",
+  "B2058"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's M96 (harvest row 2169): the same question answered blind, the same on every point asked",
+  "agy-002's M119 (harvest row 2166): one parity on the space of three ticks is the triplet on the space of one"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "one phase, a homomorphism, over the group of all closed runs that leave the cube unturned, acting through hypercharge or SU(5)'s centre, on copies of the exterior algebra in the common point's doublet",
+  "object": "the least collection of copies that the tick keeps and that is consistent on the space of three ticks from every start; and the count of all these runs together",
+  "reach": "class",
+  "hypotheses": "B2058's premises without the triplet; that a copy carries one phase over all the unturned runs; that this phase acts through the five (hypercharge or SU(5)'s centre), on which both the three and the wall hang; that the tick, and not every move, keeps the matter; consistency on the space of three ticks only; for all the runs together, B2055's identity"
+ },
+ "claim_one_line": "IF THE MATTER'S PHASE ACTS THROUGH THE FIVE, THE LEAST THE TICK CAN KEEP ON THE SPACE OF THREE TICKS IS THREE COPIES IN A RING, THREE GENERATIONS OF ONE HAND; THE SAME FACT IS A WALL ON LONGER RUNS; ALL THE UNTURNED RUNS TOGETHER COUNT ONE, NOT THREE (PROVED; exact; data-free; no thread chosen; P-900 passed by marks sealed before any code): the runs that leave the cube unturned have a first homology of rank three on which the moves act as the cube's rotations, the tick done three times lying at its corners; with one phase laid over all of them there are exactly three ways, and their mirror images, to have a whole generation on all four shortest runs, and the tick turns them in a ring; asking only consistency there, the tick can keep no one copy and no two, and any three it keeps are a ring with net number three on its own run, because a generation whole once is never whole three times over (it can be from four times on); the same fact forbids the run repeated three times, so this is about the smallest space only; and all the unturned runs at once, by length, count one half for each line at every phase",
+ "weave_or_thread": "weave (every closed run that leaves the cube unturned, nothing chosen)"
+}

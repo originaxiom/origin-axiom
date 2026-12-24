@@ -22421,3 +22421,17 @@ The steps that changed this work most did not come from a list of tasks. They ca
 That leaves the question of where the three comes from. We have written an answer down and sealed it, and asked someone else without showing it.
 
 0 of 19.
+
+## 2026-12-24 — A three that nobody put in, and the wall behind it (S308e)
+
+**What we asked.** We have been putting three generations in by hand. Is there anything in the two records and their moves that makes a three?
+
+**What did not work.** We took all the histories that bring the cube back, all together, and counted. The answer is one.
+
+**What did.** Those histories make a space of their own, and it has three dimensions, with the cube sitting in it: three ticks lead to a corner. Give the matter one phase over all of them, one that acts the way hypercharge does. On the smallest history, three ticks long, the tick cannot carry a single copy of the matter, and it cannot carry two. The least it can carry is three, handed on in a ring, and they are three whole generations.
+
+**Why.** A generation that is whole once is never whole three times over. The tick needs exactly three steps to bring the cube back. Had it needed four, one copy would have been enough.
+
+**The wall.** The same small fact forbids that history done three times over: nothing can stand there. So this holds on the smallest space only. And both the three and the wall come from the way we let the phase act. That may be the thing to change. We have put that before everyone who works on this, and asked them nothing.
+
+0 of 19.

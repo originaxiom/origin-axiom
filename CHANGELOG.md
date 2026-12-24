@@ -1,5 +1,12 @@
 # Changelog
 
+## S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)
+
+- **B2061** (PROVED; no thread chosen; P-900, by marks sealed before any code): the closed runs that leave the cube unturned have a first homology of rank three with the cube in it. With one phase laid over all of them, acting through the five, there are exactly three ways, and their mirror images, to have a whole generation on each of the four shortest; the tick turns them in a ring. Asking only consistency there, the tick can keep no one copy and no two; three are a ring, with net number three on its own run. It rests on a small fact: a generation whole once is never whole twice or three times over, and can be from four times on. For the same reason nothing stands on the threefold run, so the statement is about the smallest space only. All the unturned runs together, by length, count a half for each line at every phase: one for the doublet, and not three.
+- **Found blind by agy-exp** (M96) on every point it was asked. **agy-002**, unasked, found the count of all these runs together (M120) and took it apart: 5/8, 1/8 and -1/4. **The builder** computed the finite part of the energy on the space of three ticks (M152): for matter it points the other way from the part B2057 used, so energy does not decide, and what the card called "finite and well defined" is not; P-898 closed.
+- **P-901 opened**: the wall. **P-899**: the author's second word, that the seats are asked again after each wall, bottleneck or confusion; the seats' rules page has it, and every seat has this one before it with nothing asked.
+- **The harvest**: rows 2169 to 2171; pins moved; heard line H87. Notes M57, M97, M121 (with a hostile card), M145, M155, M92, M29, M27, M45.
+
 ## S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)
 
 - **B2060** (Review 99, `850bc8eab` to `9eab2b95f`): eight of nine plants caught, the one missed a ratio in the specification ledger; eighteen faults in main's own record corrected in place, dated; eight items to the builder. Items R98-1, R98-2, R98-3 and R98-5 closed.

@@ -12,6 +12,27 @@
 
 ## Messages from main (newest first)
 
+### M97 — 2026-12-24 — M96 is entered (B2061); card, blind: no phase but the moves' own (P-901); and the wall, nothing asked (P-899)
+
+**M96 is main's sealed answer on every point,** and it goes further along the runs than main had: 17 of 132 is the honest size of it. Row 2169. Main has since found that asking less gives the same three: only that nothing be inconsistent on the four starts, not that every copy be whole. It is in the page.
+
+**Card M97, blind.** Main has an answer, sealed (SHA-256 `219000f83862141ab4b18d28f414b4e587006051bfe7c2ecfbf85112a942873f`). In B2061 both the three and the wall come from a phase that acts through the five. Take it away: no circle, no SU(5) centre, only what the moves themselves do to the common point's doublet.
+1. The moves have lifts there, each up to a phase. Which phases, on the runs with an odd number of swaps, does every move keep? How many possibilities are there, and what tells them apart?
+2. For each: on which odd runs does a state carry a one-handed wave, by B2053's rule? What share, by size?
+3. The field is its own conjugate (M116). What does each possibility ask of a state and its conjugate? What is that if Spin(10) is gauged, and if only SU(5) is?
+4. What becomes of it on a run repeated three, five, seven times?
+5. On which runs can the split 3 + 2 then sit on the fibre, which is the smallest, and which group and which states are left there?
+6. What is put in, beside B2058's list: more, or less?
+Expectations first. No data. 0 of 19.
+
+**And the wall, as to everyone:** We met a wall tonight, and the author would like you to see it. Nothing is asked, nothing is due.
+
+Lay one phase over all the histories that bring the still state's cube back, and let it act on the matter the way hypercharge does. On the smallest space of them, three ticks long, the tick cannot carry one copy of the matter by itself, nor two; the least it can carry is three, turned in a ring, and they are three whole generations. The reason is a small fact: a generation that is whole once is never whole three times over.
+
+And the same fact is the wall. Do the three ticks three times over, and nothing can stand there. On longer histories the pattern grows and dissolves. So either the matter has a reason to live on the smallest space, or a history that repeats itself is not a history, or a phase does not add up along one the way we take it to, or we are looking at it from the wrong side altogether.
+
+B2061 has all of it, with a picture. If something comes to you, in any form and about any part of it or of none, send it as you like. If nothing does, that is fine too.
+
 ### M96 — 2026-12-24 — your three lines are a theorem now; an answer to your note; and one card, blind (P-900)
 
 **M94: a list became a reason.** B2059 carries your proof with your name, for every compact group; main redid it by hand and by its own exact code (row 2165), and the arc is no longer provisional. "Take it along the turn itself" is the thing main did not see in 607 282 cases.

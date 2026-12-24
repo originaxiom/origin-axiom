@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="The cube of histories seen along the tick's diagonal, with three axes turned into one another by one tick">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#c9c9cf;--s1:#1f5fbf;--s2:#c2410c;--s3:#047857}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#3f3f46;--s1:#6ea8ff;--s2:#fb923c;--s3:#34d399}}</style>
+<defs><marker id="ms1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--s1)"/></marker><marker id="ms2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--s2)"/></marker><marker id="ms3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--s3)"/></marker><marker id="mmuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+<rect width="720" height="600" fill="var(--bg)"/>
+<text x="360.0" y="34.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">Three ways, and one tick turns each into the next</text>
+<text x="360.0" y="56.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">The histories that bring the cube back, seen along the diagonal the tick turns about</text>
+<line x1="360.0" y1="292.0" x2="360.0" y2="128.7" stroke="var(--line)" stroke-width="1.5" />
+<line x1="360.0" y1="292.0" x2="501.4" y2="373.6" stroke="var(--line)" stroke-width="1.5" />
+<line x1="360.0" y1="292.0" x2="218.6" y2="373.6" stroke="var(--line)" stroke-width="1.5" />
+<line x1="360.0" y1="128.7" x2="501.4" y2="210.4" stroke="var(--line)" stroke-width="1.5" />
+<line x1="360.0" y1="128.7" x2="218.6" y2="210.4" stroke="var(--line)" stroke-width="1.5" />
+<line x1="501.4" y1="373.6" x2="501.4" y2="210.4" stroke="var(--line)" stroke-width="1.5" />
+<line x1="501.4" y1="373.6" x2="360.0" y2="455.3" stroke="var(--line)" stroke-width="1.5" />
+<line x1="501.4" y1="210.4" x2="360.0" y2="292.0" stroke="var(--line)" stroke-width="1.5" />
+<line x1="218.6" y1="373.6" x2="218.6" y2="210.4" stroke="var(--line)" stroke-width="1.5" />
+<line x1="218.6" y1="373.6" x2="360.0" y2="455.3" stroke="var(--line)" stroke-width="1.5" />
+<line x1="218.6" y1="210.4" x2="360.0" y2="292.0" stroke="var(--line)" stroke-width="1.5" />
+<line x1="360.0" y1="455.3" x2="360.0" y2="292.0" stroke="var(--line)" stroke-width="1.5" />
+<line x1="360.0" y1="292.0" x2="246.9" y2="357.3" stroke="var(--s1)" stroke-width="4" marker-end="url(#ms1)" stroke-linecap="round"/>
+<line x1="360.0" y1="292.0" x2="473.1" y2="357.3" stroke="var(--s2)" stroke-width="4" marker-end="url(#ms2)" stroke-linecap="round"/>
+<line x1="360.0" y1="292.0" x2="360.0" y2="161.4" stroke="var(--s3)" stroke-width="4" marker-end="url(#ms3)" stroke-linecap="round"/>
+<circle cx="501.4" cy="210.4" r="9" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="218.6" cy="373.6" r="5" fill="var(--bg)" stroke="var(--muted)" stroke-width="2"/>
+<text x="522.2" y="203.4" font-size="16" fill="var(--s1)" text-anchor="middle" font-weight="600">a</text>
+<circle cx="218.6" cy="210.4" r="9" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="501.4" cy="373.6" r="5" fill="var(--bg)" stroke="var(--muted)" stroke-width="2"/>
+<text x="197.8" y="203.4" font-size="16" fill="var(--s2)" text-anchor="middle" font-weight="600">b</text>
+<circle cx="360.0" cy="455.3" r="9" fill="var(--s3)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="360.0" cy="128.7" r="5" fill="var(--bg)" stroke="var(--muted)" stroke-width="2"/>
+<text x="360.0" y="484.3" font-size="16" fill="var(--s3)" text-anchor="middle" font-weight="600">c</text>
+<circle cx="360" cy="292" r="11" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
+<path d="M518.9 151.6A212 212 0 0 0 201.1 151.6" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#mmuted)"/>
+<path d="M159.0 224.6A212 212 0 0 0 317.9 499.8" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#mmuted)"/>
+<path d="M402.1 499.8A212 212 0 0 0 561.0 224.6" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#mmuted)"/>
+<text x="360.0" y="528.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">The dot in the middle is the tick done three times, seen end on. a, b and c are the same three ticks,</text>
+<text x="360.0" y="545.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">begun from the cube's other positions. Each arrow is a way to lay one phase so that a whole generation</text>
+<text x="360.0" y="562.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">stands on all four; its colour is that of the odd one out. There are no others but their mirror images.</text>
+<text x="360.0" y="590.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">Dashed: one tick.  B2061, four_paths.py and count_three.py; exact; no data; 0 of 19</text>
+</svg>

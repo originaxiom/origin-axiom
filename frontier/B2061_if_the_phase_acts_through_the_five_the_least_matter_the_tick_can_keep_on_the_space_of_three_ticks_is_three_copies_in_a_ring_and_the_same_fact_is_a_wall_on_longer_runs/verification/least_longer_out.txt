@@ -1,0 +1,4 @@
+tick three times   conditions  2; least copies for each net number on the tick's own run (up to four orbits): {1: 4, 2: 4, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8}
+and size 7         conditions  6; least copies for each net number on the tick's own run (up to four orbits): {1: 10, 2: 10, 3: 6, 4: 10, 5: 7, 6: 6, 8: 10, 9: 9}
+and size 9         conditions 10; least copies for each net number on the tick's own run (up to four orbits): {12: 12}
+and size 11        conditions 14; least copies for each net number on the tick's own run (up to four orbits): {}

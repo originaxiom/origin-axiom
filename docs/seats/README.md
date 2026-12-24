@@ -167,6 +167,7 @@ differently. Every seat has that time, by itself and from time to time. Nobody a
 wants to share from it, it writes in its own way, on its own branch, wherever it likes: none of the rules for cards apply (no expectations first, no labels, no
 grade), and main reads it as thought and not as a claim. What the seat wants tested it may turn into a card itself. One rule stays: no comparison with measured
 numbers without the author's word.
+**After a wall (at the author's word, the same day).** When the work meets a wall, a bottleneck or a confusion, main shows every seat plainly what was met, and gives the same time again: nothing is asked and nothing is steered. Where a card is still out blind on the same thing, that waits for its answer.
 
 - Choose its method.
 - Propose a card for anything, in the plan or not.

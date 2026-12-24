@@ -24,12 +24,16 @@ since 2026-11-11, and open in the foundations; no bare swap is used); the state 
 (B2056):** that matter is one half and not both no longer decides whether it has a hand, only whether there is one copy or two; the moves alone give a hand to the weak doublets only; with a turn of
 hypercharge between 1/6 and 1/4 of the circle one whole generation has one hand, and the moves' own value is the edge, 1/4. At the leading
 order toward the cusp the fields' energy, if all of SU(5)'s forces are there, carries the turn to 1/5, SU(5)'s own fifth root of unity, where the
-generation is whole (B2057; the finite part is not known, P-898). **There the split can stand too (B2058):** on every run that leaves the cube unturned the
+generation is whole (B2057; the finite part, computed on the smallest such space, points the other way, so energy
+does not decide, P-898). **There the split can stand too (B2058):** on every run that leaves the cube unturned the
 fibre can carry it by one of the three parities of the counts, and the Standard Model's group and one whole generation of one hand stand together with no
 continuous phase. The smallest such run is the tick done three times. Two things in it were not counted at first and are now: that what sits on
 the fibre is the split 3 + 2 and no other, and that only such runs are taken. Three generations are still put in, and so is matter itself: no compact group's own
-fermions can be it (B2059, a theorem). **Next:** where a three could come from with no run picked (P-900, sealed and asked blind); the finite part of the energy; what a
-history has to bring back to count as closed.
+fermions can be it (B2059, a theorem). **Where a three can come from (B2061):** lay one phase over all
+the runs that bring the cube back, and let it act through the five, as hypercharge does. On the space of three ticks the tick can keep no one copy of the matter and no two; the least it keeps is three, in a ring, and
+they are three generations of one hand, because a generation whole once is never whole three times over. For the same reason nothing stands on that run repeated
+three times, so this is about the smallest space only (P-901); both hang on the phase acting through the five. Taken all together, these runs count one, not three.
+**Next:** a hostile reading of that; what stands if the phase does not act through the five (asked blind); what a history has to bring back to count as closed.
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -56,24 +60,25 @@ history has to bring back to count as closed.
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1757 |
-| … PROVED | 1247 |
+| arcs with a verdict file | 1758 |
+| … PROVED | 1248 |
 | … NEGATIVE | 391 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 900 |
-| … “QUEUED” | 316 |
+| register points | 901 |
+| … “QUEUED” | 315 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 564 |
+| … “DONE” | 566 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2168 |
+| harvest rows (the last number) | 2171 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2061 | PROVED | “IF THE MATTER'S PHASE ACTS THROUGH THE FIVE, THE LEAST THE TICK CAN KEEP ON THE SPACE OF THREE TICKS IS THREE COPIES IN A RING, THREE GENERATIONS OF ONE HAND; THE SAME FACT IS A WALL ON LONGER RUNS; ALL THE UNTURNED RUN…” |
 | B2060 | PROVED | “REVIEW 99 ENTERED: EIGHT OF NINE PLANTS CAUGHT, AND EIGHTEEN FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 850bc8eab..9eab2b95f; the plant missed is a ratio in the specification ledger; most of…” |
 | B2059 | NEGATIVE | “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the se…” |
 | B2058 | PROVED | “ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-…” |
@@ -85,15 +90,13 @@ history has to bring back to count as closed.
 | B2052 | PROVED | “THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the squares of the cusp's sign sums in the family 1'…” |
 | B2051 | PROVED | “THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none…” |
 | B2050 | PROVED | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cus…” |
-| B2049 | NEGATIVE | “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.10…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 120)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 119)
 
-- **P-900** (LEAD, 2026-12-24) — “WHERE CAN A THREE COME FROM? The author's question of this date, in plain words: the source of the three generations. On the new line: a phase laid over all the runs that leave the cube unturned at o…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
@@ -133,9 +136,11 @@ history has to bring back to count as closed.
 - **P-704** (LEAD, 2026-11-05) — “A LEAD FOR THE BANG PROGRAMME (P-694) FROM THE AGY EXPLORER's NARRATIVE, the one part with ground on record: B1813's two clocks — the discrete move clock (s = 0, avoiding the cusp) and the smooth geo…”
 - **P-694** (LEAD, 2026-11-05) — “THE BANG AS THE PROGRAMME'S OWN PROCESS (the owner, 2026-11-05: 'Id like to know how what we wrongly call "bigbank" emerges from our program … the dance of notnothing the core principle to our realit…”
 - **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
+- **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
 
 ## The last landings (CHANGELOG)
 
+- “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
 - “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
 - “S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)”
 - “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
@@ -143,11 +148,10 @@ history has to bring back to count as closed.
 - “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
 - “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
 - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
-- “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S308d, with B2060, Review 99).** Eight of nine planted faults caught; eighteen faults in main's own record mended, most of them a correction that had not reached the pages that quote it. B2058 has been read hostilely and stands, with two more things on its list of what is put in. B2059 is a theorem now: no compact group's own fermions can be the matter, in three lines found by a second seat. Every seat has been given time to think on its own, and two have sent what came of it: one parity on the space of three ticks is the triplet on the space of one. Next on the line that picks no knot: where a three can come from (P-900, sealed and asked blind).”
+“LATEST (2026-12-24, S308e, with B2061 (PROVED), no thread chosen).** Where a three can come from: the histories that bring the still state's cube back make a space of three dimensions with the cube in it. Lay one phase over all of them, let it act through the five as hypercharge does, and ask that the matter be consistent on the space of three ticks wherever the cube starts: the tick can keep no one copy and no two; the least it keeps is three, turned in a ring, and they are three whole generations of one hand. The reason is that a generation whole once is never whole three times over, and the same reason forbids the threefold run: the statement is about the smallest space only, and why the…”
 
 ## Completeness (nothing skipped silently)
 

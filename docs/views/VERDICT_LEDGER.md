@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1757 of 1757 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1758 of 1758 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1247)
+## PROVED (1248)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1259,6 +1259,7 @@
 | `B2057` | “AT THE LEADING ORDER TOWARD THE CUSP THE FIELDS' ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY [scoped 2026-12-24, agy-002's M117: the finite part, which the usual regularisation keeps, is not computed] (PROVED for its exact statements, the lowest points computed; data-free; no thread chosen; P-895 in part by its sealed marks; found blind by agy-exp): matter's energy is the same at phi and 1/2 - phi, so the edge 1/4 is at rest, a highest point, and matter with the Standard Model's bosons is lowest at 1/5 and 3/10 alike; SU(5)'s twelve other bosons slope into the range, and with them the lowest points are 1/5 and 4/5 for the six shapes of the cusp and six weights computed (1/5 is at rest for all), where Q, u, d, e and L have one hand; the group left there is SU(5), so the split 3 + 2 is given up” |  | 0 |
 | `B2058` | “ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-exp): with T a fifth root of unity on the five and the parity on the fibre by any one of the three parities of the counts, the group left of SU(5) is S(U(3) x U(2)), the cusp does not see it, and Q, u, d, e and L all have one hand, net, for phi = 1/5 and 4/5; a run of trace n has n - c such backgrounds for each T, at least three; on the smallest run, the tick done three times, 20 flat backgrounds in all, three of them these; with the generations on the weave's triplet each piece has net number three, the three being put in; the unturned runs are one class, the kernel of the moves' action on the common point, on the projective plane with three punctures” |  | 0 |
 | `B2060` | “REVIEW 99 ENTERED: EIGHT OF NINE PLANTS CAUGHT, AND EIGHTEEN FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 850bc8eab..9eab2b95f; the plant missed is a ratio in the specification ledger; most of main's own faults are one fault, a correction that did not travel to the pages that quote it; four of them are titles or one-line claims that outlived their correction; eight items to the builder. 0 of 19.” |  | 0 |
+| `B2061` | “IF THE MATTER'S PHASE ACTS THROUGH THE FIVE, THE LEAST THE TICK CAN KEEP ON THE SPACE OF THREE TICKS IS THREE COPIES IN A RING, THREE GENERATIONS OF ONE HAND; THE SAME FACT IS A WALL ON LONGER RUNS; ALL THE UNTURNED RUNS TOGETHER COUNT ONE, NOT THREE (PROVED; exact; data-free; no thread chosen; P-900 passed by marks sealed before any code): the runs that leave the cube unturned have a first homology of rank three on which the moves act as the cube's rotations, the tick done three times lying at its corners; with one phase laid over all of them there are exactly three ways, and their mirror images, to have a whole generation on all four shortest runs, and the tick turns them in a ring; asking only consistency there, the tick can keep no one copy and no two, and any three it keeps are a ring with net number three on its own run, because a generation whole once is never whole three times over (it can be from four times on); the same fact forbids the run repeated three times, so this is about the smallest space only; and all the unturned runs at once, by length, count one half for each line at every phase” |  | 0 |
 
 ## NEGATIVE (391)
 

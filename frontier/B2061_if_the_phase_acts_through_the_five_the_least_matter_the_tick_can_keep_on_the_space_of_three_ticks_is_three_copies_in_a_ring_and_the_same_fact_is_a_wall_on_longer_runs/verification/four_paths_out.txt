@@ -1,0 +1,13 @@
+composition 0 : the rotation depends on the matrix only: True ; matrices seen 382 ; rotations 24
+composition 1 : the rotation depends on the matrix only: True ; matrices seen 382 ; rotations 24
+the 24 rotations: 24
+relations hold in GL(2,Z)/+-1: [('PP', True), ('PLPr', True), ('LrLLrL', True), ('LrLRlR', True)]
+rank of the first homology of K: 3
+the tick done three times, started from each of the 24 positions of the cube: 8 different classes, each from [3, 3, 3, 3, 3, 3, 3, 3] positions
+  their sum: (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)) ; rank 3
+L four times : 6 classes; +- pairs: 6
+  the sums of two of the four are exactly these classes: False 0
+L four times     : [(-2, 0, 0), (0, -2, 0), (0, 0, -2), (0, 0, 2), (0, 2, 0), (2, 0, 0)]
+the tick 3 times : [(-1, -1, -1), (-1, -1, 1), (-1, 1, -1), (-1, 1, 1), (1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)]
+L acts on this space by ((1, 0, 0), (0, 0, 1), (0, -1, 0)) trace 1 ; on the cube by trace 1
+P acts on this space by ((0, 0, 1), (0, -1, 0), (1, 0, 0)) trace -1 ; on the cube by trace -1

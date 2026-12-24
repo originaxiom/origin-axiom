@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1757** |
-| words of findings prose | **1,631,968** |
+| research arcs with findings | **1758** |
+| words of findings prose | **1,634,356** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1757** (100.0 %) |
+| arcs carrying an authored verdict | **1758** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1247 |
+| PROVED | 1248 |
 | NEGATIVE | 391 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2060`** (932 words, 0 locks)  
-“REVIEW 99 ENTERED: EIGHT OF NINE PLANTS CAUGHT, AND EIGHTEEN FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 850bc8eab..9eab2b95f; the plant missed is a ratio in the specification ledger; most of main's own faults are one fault, a correction that did not travel to the pages that quote it; four of them are titles or one-line claims that outlived their correction; eight items to the builder. 0 of 19.”  
-`B2060_review_99_entered_eight_of_nine_plants_caught_and_eighteen_faults_in_mains_own_record/FINDINGS.md`
+**PROVED — `B2061`** (2277 words, 0 locks)  
+“IF THE MATTER'S PHASE ACTS THROUGH THE FIVE, THE LEAST THE TICK CAN KEEP ON THE SPACE OF THREE TICKS IS THREE COPIES IN A RING, THREE GENERATIONS OF ONE HAND; THE SAME FACT IS A WALL ON LONGER RUNS; ALL THE UNTURNED RUNS TOGETHER COUNT ONE, NOT THREE (PROVED; exact; data-free; no thread chosen; P-900 passed by marks sealed before any code): the runs that leave the cube unturned have a first homology of rank three on which the moves act as the cube's rotations, the tick done three times lying at its corners; with one phase laid over all of them there are exactly three ways, and their mirror images, to have a whole generation on all four shortest runs, and the tick turns them in a ring; asking only consistency there, the tick can keep no one copy and no two, and any three it keeps are a ring with net number three on its own run, because a generation whole once is never whole three times over (it can be from four times on); the same fact forbids the run repeated three times, so this is about the smallest space only; and all the unturned runs at once, by length, count one half for each line at every phase”  
+`B2061_if_the_phase_acts_through_the_five_the_least_matter_the_tick_can_keep_on_the_space_of_three_ticks_is_three_copies_in_a_ring_and_the_same_fact_is_a_wall_on_longer_runs/FINDINGS.md`
 
 **NEGATIVE — `B2059`** (1085 words, 0 locks)  
 “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input”  

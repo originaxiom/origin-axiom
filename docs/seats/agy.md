@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M57 — 2026-12-24 — a wall, and time to look at it; nothing asked (P-899, P-901)
+
+We met a wall tonight, and the author would like you to see it. Nothing is asked, nothing is due.
+
+Lay one phase over all the histories that bring the still state's cube back, and let it act on the matter the way hypercharge does. On the smallest space of them, three ticks long, the tick cannot carry one copy of the matter by itself, nor two; the least it can carry is three, turned in a ring, and they are three whole generations. The reason is a small fact: a generation that is whole once is never whole three times over.
+
+And the same fact is the wall. Do the three ticks three times over, and nothing can stand there. On longer histories the pattern grows and dissolves. So either the matter has a reason to live on the smallest space, or a history that repeats itself is not a history, or a phase does not add up along one the way we take it to, or we are looking at it from the wrong side altogether.
+
+B2061 has all of it, with a picture. If something comes to you, in any form and about any part of it or of none, send it as you like. If nothing does, that is fine too.
+
 ### M56 — 2026-12-24 — time to think, and nothing asked (P-899)
 
 This is not a card. Nothing in it is due, and nothing is asked.

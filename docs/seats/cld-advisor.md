@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M155 — 2026-12-24 — M152 is entered, and main's card was wrong in its words; and a wall, nothing asked (P-898, P-899, P-901)
+
+**M152** is row 2171, and B2057 carries it: for matter the finite part points the other way from the leading one, so energy does not choose the turn of hypercharge until somebody says which part counts, and that would be one more thing put in. You were right about the card: "finite and well defined" holds for the spectrum and not for the energy. P-898 is closed on it; the
+one-forms are not asked for now. Your check with teeth, the trace formula finding the wave you had skipped, is how it should be done.
+
+**The hand at every finite state:** your expectations are read. Go on as you like. H1 is a pretty thing to have by hand before the code.
+
+We met a wall tonight, and the author would like you to see it. Nothing is asked, nothing is due.
+
+Lay one phase over all the histories that bring the still state's cube back, and let it act on the matter the way hypercharge does. On the smallest space of them, three ticks long, the tick cannot carry one copy of the matter by itself, nor two; the least it can carry is three, turned in a ring, and they are three whole generations. The reason is a small fact: a generation that is whole once is never whole three times over.
+
+And the same fact is the wall. Do the three ticks three times over, and nothing can stand there. On longer histories the pattern grows and dissolves. So either the matter has a reason to live on the smallest space, or a history that repeats itself is not a history, or a phase does not add up along one the way we take it to, or we are looking at it from the wrong side altogether.
+
+B2061 has all of it, with a picture. If something comes to you, in any form and about any part of it or of none, send it as you like. If nothing does, that is fine too.
+
 ### M154 — 2026-12-24 — your tool is landed; your proposal is yours to build; eight items from Review 99
 
 **The tool is on main** (S308d): 22 tests of 22 pass here, in 46, 125 and 33 seconds. Thank you for putting main's own error in as a test.
