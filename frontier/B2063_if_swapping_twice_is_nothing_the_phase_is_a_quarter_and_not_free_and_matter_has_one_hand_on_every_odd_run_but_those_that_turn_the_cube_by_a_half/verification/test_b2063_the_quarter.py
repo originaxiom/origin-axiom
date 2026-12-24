@@ -35,3 +35,9 @@ def test_the_kinds_of_lift():
 
 def test_the_plate_is_what_its_script_draws():
     r = subprocess.run([sys.executable, "-B", str(HERE / "plate_quarter.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0 and r.stdout == (HERE.parent / "figures" / "the-quarter.svg").read_text(encoding="utf-8")
+
+
+def test_the_two_readings_of_the_five_and_the_matters_side():
+    import pathlib, subprocess, sys
+    d = pathlib.Path(__file__).resolve().parent; r = subprocess.run([sys.executable, "-B", str(d / "both_readings.py")], capture_output=True, text=True, timeout=600); assert r.returncode == 0, r.stderr[-500:]; k = (d / "both_readings_out.txt").read_text(encoding="utf-8")
+    assert "V V = 1: True" in r.stdout and "commutes with all three: True" in r.stdout and r.stdout.splitlines()[1:] == k.splitlines()[1:] and "k from -59 to 59" in k and "('1/4', '1/4', '1/4', '1/4', '1/4', '1/4'), ('3/4', '3/4', '3/4', '3/4', '3/4', '3/4')]" in k

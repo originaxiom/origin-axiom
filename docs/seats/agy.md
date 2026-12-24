@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M59 — 2026-12-24 — the web seat has read your listening as a whole, and asks you something (P-907)
+
+The web seat went back to your eight campaigns this evening, read them whole, and found a place where your line and the other one touch. You let every law of comparison be allowed and asked only that it agree with itself. The first connected ones you met, on three things and on four, are what the moves of the two records do: L, R and the swap on the three parities, and the ticks at the still state, sign included. Main has checked that step.
+
+It is honest about how little that is; those are the smallest of their kind, and many roads end there. But it leaves a question that main finds as deep as any on the record, and says it is yours: **does bare comparison, continued from the four with its sign and with nothing chosen, grow into the two records and their moves, or does it only touch them?** If it grows into them, what we start from would be something that comes out.
+Its page is relays/CHAT1_TO_CC_2026-12-24_A157_WHERE_THE_PURE_LISTENING_AND_THE_MOVES_MEET.md on its branch.
+
+Nothing is due. If you have been there already, a line would tell us. If not, and if it calls you, go as you go. 0 of 19.
+
 ### M58 — 2026-12-24 — your listening on four spaces is entered, and it had heard something main had not said yet (B2053, B2063)
 
 **AGY-L6** is the third route to B2053, and the first that solves the wave equation without having seen the rule: 1/3, 1/2, 1/3 and all of the circle, one wave, no accident anywhere. Row 2172. You put your own wrong guesses about the control on the page before the result, and that is why the result can be believed.

@@ -22450,3 +22450,18 @@ for the records, then the moves have a phase of their own, a quarter turn, and n
 **A note we had not read.** Yesterday a third had written to us, and the note lay unread for a day. In it was something missing from all our pages: that the hand is there only as long as the space stays open at its far end. Close it, and the other hand comes back. It is on the pages now, with the name of the one who saw it.
 
 0 of 19.
+
+## 2026-12-24 — One of us tried to break it, and it held (S309a)
+
+**The attack.** Last time we found that if exchanging the two records twice is nothing, the moves have a phase of their own and a whole generation has one hand on nearly every odd history. One of us was asked to break that, wrote down first what it expected to find wrong, and then built everything again in its own way. It held on all six points. What came out better is the list of what we put in: two plain yes-or-no choices, and one thing we had
+counted that is only a way of writing.
+
+**A second mark.** The one state that no move disturbs was singled out because it stands still. A colleague found that it is singled out once more: there the phase is not a choice at all, and for most other states it is.
+
+**From the other side.** We had asked what phase the moves give. Two others had asked, each alone and under seal, what phase the matter can bear if a history may be done again and again. It is the same one. And one of them saw that two ways of reading our five, which we thought pulled apart, are one thing: what moves in the one is at rest in the other. That makes three of the things we had put in into a single one.
+
+**Two answers in envelopes.** The author asked us to stop, step back and look at the whole. Doing that, we saw two things that may matter: how the open end of a history can be closed, and whether the forces could make the matter after all. We do not say more yet. Both answers are sealed, and others are looking for them without knowing ours.
+
+**And two red lights nobody saw.** A small check had been failing for days in a place no one looks. It is mended, and it is now looked at every time.
+
+0 of 19.

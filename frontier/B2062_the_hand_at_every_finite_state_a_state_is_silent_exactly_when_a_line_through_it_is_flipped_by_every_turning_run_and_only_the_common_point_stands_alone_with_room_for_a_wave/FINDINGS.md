@@ -62,6 +62,11 @@ The common point is singled out by standing still, and not by having a wave: the
 - Anything on orders above 96 outside two dimensions, or that the order of the list means anything.
 - That these hands are the hand of matter (B2053's premises), or any number of nature.
 
+## Singled out a second time (the builder's, added 2026-12-24, harvest row 2186)
+
+Let the states of an orbit carry the moves exactly, as in B2063. What is then left of the phase is a character of the group of runs that bring a state back; for the orbit of order n in two dimensions that is the group of matrices that keep a vector of order n. Its first homology has no free part for n = 1 to 8 and 10, one free circle for n = 9 and 11, two for 12 and 13, and it does not stop. So at the common
+point the quarter is not a choice, and from order nine on (ten apart) it is one among a circle of them. The common point stands still, and it leaves nothing to choose; that second mark it shares with eight other orbits. *Checked by main:* the free ranks for n = 1 to 13, by another road (`verification/free_circles.py`), the same.
+
 ## What it leaves
 
 Whether the common point is the only state alone with room for a wave at every order. What the line of section 1 is on the older roads' states.

@@ -22,7 +22,7 @@ nothing in this block is typed by hand.*
 | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
 | the foundations | `GENESIS.md` (v1.70) of 2026-12-23 |
 | arcs with a verdict | 1760: 1250 PROVED, 391 NEGATIVE, 106 OPEN, 13 RETRACTED |
-| points in the register | 904: 321 open (queued work, leads, and questions not yet decided), 583 closed |
+| points in the register | 907: 324 open (queued work, leads, and questions not yet decided), 583 closed |
 | the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
 | the last landing | 2026-12-24; its entry heads `CHANGELOG.md` (the working record) |
 <!-- STATE:END -->

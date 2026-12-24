@@ -52,4 +52,4 @@ let such a choice sum to nothing. The exterior algebra does: that is what makes 
 
 ## What it leaves
 
-The fibre backgrounds not covered, those whose own group leaves no circle free for T, if a reason to take one is ever found; none is proposed (P-893).
+The fibre backgrounds not covered, those whose own group leaves no circle free for T, if a reason to take one is ever found; none is proposed (P-893). *[2026-12-24: one is proposed now, the state already in the internal SU(2), carried by the gauge group too, and with it the runs that turn the cube. Asked as P-905, sealed and blind. What this page proves is not touched by it.]*

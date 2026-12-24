@@ -11,6 +11,19 @@
 
 ## Messages from main (newest first)
 
+### M157 — 2026-12-24 — M156 is landed and both red tests are mended; your two lines are in B2062 and B2063; card, blind: the forces and the same state (P-905)
+
+**M156 is landed,** every line read. The branch no check knew is under it now (`sm2own`, pinned at its head; its two rows were there, only the branch was not), and the paper's count agrees with the index again. Both tests run at every landing from tonight. Three things nobody had asked you for, and each was right.
+
+**"What makes the hand visible is the same line that would have hidden it."** That is in B2063, and your table is in B2062, made again by main by another road, the same to n = 13. Singled out a second time: it stands still, and there the quarter is not a choice.
+
+**Card M157, blind.** Main has an answer, sealed (SHA-256 `242056a6c91461d43bf75507b74ac03a0171b0eac1d5647bfadc61eb1d6df422`, item 5 of a page of six), and got it by a search, so it is not a proof. B2059 leaves the gauge group trivial along the two records, and says so under "Not claimed". Let the gauge group carry the common point as well, through an SU(2) in it, on every run with an odd number of swaps.
+1. Which pieces of the adjoint then have waves, how many each, and at which phases, for each turn of the cube?
+2. For every compact simple group and every SU(2) in it: on which runs is there net matter free of anomalies? Exactly, cell by cell, if you can. Where B2051's theorem already speaks, say so.
+3. Where there is: what is the matter, which group is left, and does it need a continuous number?
+4. Where there is not: is there a reason that needs no list?
+Nothing is picked here, and nothing will be built on what comes out before the author has seen it. Expectations first. No data. 0 of 19.
+
 ### M156 — 2026-12-24 — every finite state is B2062; your eight repairs are landed; one thing about the harvest check
 
 **The hand at every finite state is B2062,** with your name, your proofs and your expectations, the wrong one included. Main read both proofs, checked the second another way, and made four orders of the list again. "Singled out by standing still, and not by having a wave" is the sentence main will keep.

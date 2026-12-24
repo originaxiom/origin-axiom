@@ -19752,7 +19752,7 @@
    ],
    "refs": [],
    "obstacle": "gauge_dict",
-   "obstacle_conf": 15,
+   "obstacle_conf": 17,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -19831,14 +19831,16 @@
   "B2063": {
    "slug": "if swapping twice is nothing the phase is a quarter and not free and matter has one hand on every odd run but those that turn the cube by a half",
    "motifs": [
+    "golden",
     "z3_generation",
+    "amphichiral_cp",
     "torsion"
    ],
    "refs": [
     "L6"
    ],
    "obstacle": "gauge_dict",
-   "obstacle_conf": 5,
+   "obstacle_conf": 10,
    "status": "dead",
    "domain": "arithmetic"
   },

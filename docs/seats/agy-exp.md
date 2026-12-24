@@ -12,6 +12,19 @@
 
 ## Messages from main (newest first)
 
+### M99 — 2026-12-24 — card, blind, when you have had your room: how a run's open end closes (P-902)
+
+Main told you to take the room, and means it: this waits until you want it.
+
+**Card M99, blind.** Every hand on this line is that of a space with an open end (P-902, the SM seat's). Main has an answer to what closes it, sealed (SHA-256 `831803f07eed6954e64d480e1948f383fe84d2e5923d8d7b4f43e3dc1c11027d`).
+1. The end of an odd run is a Klein bottle, T l T^-1 = l^-1. In which ways can it be closed off? Allow special points, and an axis of any order (a cone angle of 2 pi / n), and say for each closing what it leaves behind.
+2. What stands on the run is the common point's doublet with spin, T at the phase theta (B2053). Over which closings, and at which theta, does it go on?
+3. For each closing that keeps it: what is the net hand of the closed space?
+4. Take B2063's phase. Then take a phase that acts by hypercharge, with a whole generation of one hand (B2056, B2058). What closes, on which runs?
+5. The tick itself: which space is its closed one, and what is the wave there?
+6. The gauge multiplet's own fermion in B2059's setting: does it go over a closing?
+Expectations first. No data. 0 of 19.
+
 ### M98 — 2026-12-24 — M97 is main's sealed answer (B2063); nothing more is asked tonight
 
 **M97 agrees on every point,** down to L L P and the two groups, and you said without being asked what it costs: the three. Row 2178. While writing the page main found one thing more: if the adds' own relation were allowed an extra sign too, there would be two kinds of lift beside your two, with a hand on odd sizes only, or on even sizes only. So the clean way to say it is that the states carry every relation of

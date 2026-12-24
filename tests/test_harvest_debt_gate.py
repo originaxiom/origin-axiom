@@ -129,3 +129,95 @@ def test_the_gates_sentence_names_every_seat_past_its_pin():
     assert g.harvest_sentence(out.replace("+9", "+0").replace("+1 commit)", "+0 commits)")) == "ok (no seat's branch is past its pin in this clone)"
     assert "harvest-debt" in g.PRINTS_ITS_SENTENCE
     assert g.result_line("harvest-debt", True, s).startswith("  PASS  harvest-debt: ok within the 21 days -- UNREAD: chat1")
+
+
+# ---- main's M156 (2026-12-24): a banking seat's files that are not the queue's
+
+
+def _gates():
+    spec = importlib.util.spec_from_file_location("gates_for_m156", ROOT / "scripts" / "gates" / "gates.py")
+    g = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(g)
+    return g
+
+
+def test_m156_what_is_routine_on_a_banking_branch_and_what_is_an_item():
+    m = _mod()
+    routine = ["relays/claims/banking/VERDICT_Q0001.json", "relays/claims/CLAIM_x.md", "relays/sm3_bank/Q0163/own.py", "relays/STATUS_SM3.md"]
+    others = ["relays/sm3_thoughts/A.md", "relays/STATUS_SM3.md/README.md", "relays/STATUS_SM.md", "relays/sm_bank/x.py", "docs/a.md"]
+    assert all(m.bank_routine(p, "sm3") for p in routine) and not any(m.bank_routine(p, "sm3") for p in others)
+    ages = {p: 5 for p in routine + others}
+    blobs = {p: "b" for p in ages if p != "docs/a.md"}                  # docs/a.md was deleted since: still an item
+    assert set(m.bank_items(ages, "sm3", blobs, lambda p, b: False)) == set(others)
+    assert set(m.bank_items(ages, "sm3", blobs, lambda p, b: p.startswith("relays/sm3_thoughts/"))) == set(others[1:])
+    assert {s["key"]: s["bank"] for s in m.SEATS if s.get("bank")} == {"sm2": "sm2", "smbank": "sm", "sm3": "sm3"}
+
+
+def test_m156_the_live_run_on_a_repository_of_its_own(tmp_path, monkeypatch):
+    """a banking branch with routine files, a note to main, main merged in, and an older copy of a file of main's"""
+    m = _mod()
+
+    def g(*a, day="2026-12-01"):
+        env = dict(os.environ, GIT_AUTHOR_DATE=day + "T12:00:00Z", GIT_COMMITTER_DATE=day + "T12:00:00Z")
+        r = subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@example.invalid", *a],
+                           capture_output=True, text=True, env=env)
+        assert r.returncode == 0, r.stderr
+        return r.stdout.strip()
+
+    def put(path, text):
+        (tmp_path / path).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / path).write_text(text)
+        g("add", "-A")
+    g("init", "-q", "-b", "main")
+    put("data/frozen.md", "first\n")
+    g("commit", "-q", "-m", "main")
+    g("checkout", "-q", "-b", "bank")
+    pin = g("rev-parse", "HEAD")
+    put("relays/claims/banking/SEAL_Q0001.txt", "x")
+    put("relays/STATUS_SM3.md", "read: M1")
+    g("commit", "-q", "-m", "banking")
+    routine = g("rev-parse", "HEAD")
+    g("checkout", "-q", "main")
+    put("data/frozen.md", "second\n")
+    put("docs/of_main.md", "main's own\n")
+    g("commit", "-q", "-m", "main goes on")
+    g("checkout", "-q", "bank")
+    g("merge", "-q", "--no-edit", "main")
+    put("data/frozen.md", "first\n")
+    put("relays/sm3_thoughts/run.py", "1")
+    put("relays/sm3_thoughts/z\u00e9ro.md", "a note to main")
+    g("commit", "-q", "-m", "a note", day="2026-12-02")
+    note = g("rev-parse", "HEAD")
+    ledger = tmp_path / "L.md"
+    ledger.write_text("## Pins\n\n| seat | branch | pin | read |\n|---|---|---|---|\n| sm3 | b | `%s` | x |\n" % pin[:9])
+    monkeypatch.setattr(m, "ROOT", tmp_path)
+    monkeypatch.setattr(m, "LEDGER", ledger)
+    monkeypatch.setattr(m, "RELAY_LEDGER", tmp_path / "none.md")
+    monkeypatch.setattr(m, "SEATS", [s for s in m.SEATS if s["key"] == "sm3"])
+    g("remote", "add", "origin", str(tmp_path))
+    g("update-ref", "refs/remotes/origin/main", "main")
+
+    def look(head, today):
+        g("update-ref", "refs/remotes/origin/sm3/banking", head)
+        monkeypatch.setattr(m, "_today", lambda: m.datetime.date.fromisoformat(today))
+        return m.run()
+    r = look(routine, "2026-12-03")
+    assert r["integrity"] == [] and r["seats"]["sm3"]["bank_items"] == [] and r["summary"]["new_unrowed"] == 0, r
+    r = look(note, "2026-12-03")
+    assert r["seats"]["sm3"]["bank_items"] == ["relays/sm3_thoughts/z\u00e9ro.md", "relays/sm3_thoughts/run.py"], r["seats"]["sm3"]
+    assert r["summary"]["new_unrowed"] == 2 and r["summary"]["aged"] == 0
+    assert look(note, "2026-12-23")["summary"]["aged"] == 0 and look(note, "2026-12-24")["summary"]["aged"] == 2
+
+
+def test_m156_the_sentence_names_the_files_and_keeps_routine_quiet():
+    g = _gates()
+    out = ("    chat1    head 8ff3f7e5 pin 8718d467 (+9 commits) index 105\n"
+           "    sm2      head a6898ff2 pin 9e18d39a (+640 commits) index 0\n             sm2 BANKING FILES ONLY\n"
+           "    smbank   head ce7e5aa6 pin f27d66a9 (+68 commits) index 0\n"
+           "             smbank NOT THE QUEUE'S (13): %s\n" % ", ".join("n%d.md" % i for i in range(13)))
+    s = g.harvest_sentence(out)
+    assert "UNREAD: chat1 +9 commit(s) past its pin, smbank: 13 file(s) that are not the queue's: n0.md, " in s, s
+    assert "n11.md and 1 more" in s and "n12.md" not in s and "banking files only, which the queue's runner reads: sm2)" in s
+    quiet = g.harvest_sentence("\n".join(out.splitlines()[1:3]))
+    assert quiet == ("ok (no seat's branch is past its pin in this clone with anything to read; banking files only, which the "
+                     "queue's runner reads: sm2)")

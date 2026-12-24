@@ -1,5 +1,16 @@
 # Changelog
 
+## S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)
+
+- **B2063** read hostilely by agy-002 (M122, expectations first): it stands on all six points. Entered: what is put in is two yes-or-no choices, with Pin+ no premise beside them; the condition on the conjugate still decides between one copy and two; Spin(10) or SU(5) is a trade.
+- **B2062**: the common point is singled out a second time (the builder's page of thought): with the moves carried exactly the quarter is not a choice there; from the orbit of order nine on, ten apart, it is. The table made again by main. In **B2063**, the builder's two lines: conjugation is the line that silences a field with its conjugate.
+- **P-902** (how a run's open end closes, and what is kept): main's answer sealed, asked blind of agy-exp (M99). **P-905** opened: the forces and the same state; main's answer sealed, asked blind of the builder (M157). B2059 names the case it leaves out.
+- **The harvest check** (the builder's M156) names a banking seat's files that are not the queue's; a branch no check knew, sm2's own, is registered and pinned.
+- **Two tests had been red on main unseen** (the paper's count of corrected statements; the unregistered branch): mended, both in every landing's checks from now on, entered in the error ledger.
+- **The quarter from the side of the matter** (the web seat's A155 and the SM seat's door, each under seal): asking only that Q, u, d, e and L stay one set on every odd repetition leaves one phase, a quarter on all sixteen. **The two readings of the five are one** (the SM seat, P-903): with the group gauged the moves' action on the five is a field that can be off; five stays the least level for a hand; the split's 3 + 2 is the count's own sign; three inputs become one. In B2063, checked by main.
+- **P-906** opened: is the wave with spin forced, or put in (the web seat's A156)? **P-907** opened: does bare comparison grow into the two records and their moves (its A157, on the agy lane's listening)?
+- The harvest: rows 2184 to 2191; heard lines H92 to H94; six pins moved. Notes M99 (agy-exp), M157 (the builder), M123 (agy-002), M94 (sm), M147 (the web seat), M29 (sm3), M59 (agy).
+
 ## S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2026-12-24)
 
 - **B2063** (PROVED; no run and no phase chosen; P-901, by marks sealed before any code; agy-exp's blind M97 the same on every point): the common point's doublet carries every relation of the moves without an extra sign in one way, and then every odd run has the phase of a quarter; every state has one hand on every odd run that does not turn the cube by a half, the tick among them, repeated or not; with the swap's square -1 none has one anywhere. A self-conjugate field falls into two halves of opposite hand; for Spin(10) they are its two spinors. The split 3 + 2 can stand on runs that turn the cube by a quarter as well, the smallest add, add, swap, with all sixteen states of one hand. The wave equation agrees on four runs. It costs the ring of three.

@@ -15,3 +15,7 @@ def test_two_dimensions_by_mains_own_route():
     for n in (1, 2, 3, 4, 5, 6):
         t, b, c = D.table(n); mean = sum(D.share[k] * v for k, v in c.items()) / b; assert Q(t, b) == D.states(n) and mean == (0 if n % 4 == 2 else Q(1, 4) if n % 4 == 0 else Q(5, 18)), n
     assert "as in the builder's table, at every n tried" in (HERE / "dimension_two_out.txt").read_text(encoding="utf-8")
+
+
+def test_free_circles_by_mains_own_route():
+    got = run(HERE, "free_circles.py"); assert got == (HERE / "free_circles_out.txt").read_text(encoding="utf-8") and "8: 0 (48), 9: 1 (72), 10: 0 (72), 11: 1 (120), 12: 2 (96), 13: 2 (168)" in got

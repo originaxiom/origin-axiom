@@ -1,0 +1,4 @@
+1. swaps on the five: a space of 2; V L = R V, V R = L V, V V = 1: True ; determinants of L, R, V: [1.0, 1.0, 1.0] ; the sign j -> -j: +1 on 3, -1 on 2, determinant 1, commutes with all three: True
+2. blocks off the diagonal only, 400 random fields: the largest net hand is 0
+3. one hand on Q, u, d, e, L and the neutral state for phi = k / 1440, k from -59 to 59 (1/24 is 60 / 1440) ; no gap inside: True
+4. phases through hypercharge and B - L, orders to 48, that keep Q, u, d, e, L one set on every odd repetition: the angles of the sixteen are [('1/4', '1/4', '1/4', '1/4', '1/4', '1/4'), ('3/4', '3/4', '3/4', '3/4', '3/4', '3/4')]

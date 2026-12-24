@@ -36,9 +36,11 @@ they are three generations of one hand, because a generation whole once is never
 three times, so this is about the smallest space only (P-901); both hang on the phase acting through the five. Taken all together, these runs count one, not three.
 **The simpler road (B2063):** let the states carry the moves exactly, so that swapping twice is nothing. Then no phase is free: it is a quarter, the middle of
 every one-handed range. Matter has one hand on every odd run that does not turn the cube by a half, the tick itself among them, all sixteen states of a generation, and
-keeps it however often the run is repeated. The split 3 + 2 can stand already on add, add, swap. One copy is enough there, so a three is not forced (P-904), and the
-reason for level five that comes with the swap is lost (P-903). **Next:** a hostile reading of B2063; where a three could come from on that road; what closes the cusp,
-and what stands at its far end (P-902).
+keeps it however often the run is repeated. The split 3 + 2 can stand already on add, add, swap. One copy is enough there, so a three is not forced (P-904). It is also the only
+phase the matter itself can bear on every repetition. The five can still be the records' own space, if its group is gauged: what the moves do to it is then a field that can be still, and
+the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stands. **Next:** how
+the open end of a run closes, and what is kept when it does (P-902); whether the forces can make the matter after all if they carry the same state (P-905): both answered under
+seal and asked blind; and where a three could come from on that road.
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -70,13 +72,13 @@ and what stands at its far end (P-902).
 | … NEGATIVE | 391 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 904 |
-| … “QUEUED” | 317 |
+| register points | 907 |
+| … “QUEUED” | 320 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 567 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2183 |
+| harvest rows (the last number) | 2191 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -100,8 +102,11 @@ and what stands at its far end (P-902).
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 120)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 123)
 
+- **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
+- **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
+- **P-905** (LEAD, 2026-12-24) — “THE FORCES AND THE SAME STATE (main, reading its own no again at the author's word to step back): B2059's theorem leaves the gauge group trivial along the two records, and says so under "Not claimed"…”
 - **P-904** (LEAD, 2026-12-24) — “THE THREE, AGAIN (the author's question of 2026-12-24, after B2063): on the road where the phase is the moves' own, every move keeps one copy of the matter, so nothing asks for three. The triplet of…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
@@ -139,12 +144,10 @@ and what stands at its far end (P-902).
 - **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
 - **P-715** (LEAD, 2026-11-05) — “THE SCALE (wave 1, item 4; with P-574): which of the object's scales (B286's 2π/n, the horoball areas — E4's 4 — , Weil–Petersson's π²/12) fixes an energy scale and not only a ratio, under a rule wri…”
 - **P-714** (LEAD, 2026-11-05) — “WHAT PLACES τ (wave 1, item 3; the menu's largest cost, A01): candidate principles stated before computing (a thread selected by the action or the critical measure; a stationary point of an object-na…”
-- **P-704** (LEAD, 2026-11-05) — “A LEAD FOR THE BANG PROGRAMME (P-694) FROM THE AGY EXPLORER's NARRATIVE, the one part with ground on record: B1813's two clocks — the discrete move clock (s = 0, avoiding the cusp) and the smooth geo…”
-- **P-694** (LEAD, 2026-11-05) — “THE BANG AS THE PROGRAMME'S OWN PROCESS (the owner, 2026-11-05: 'Id like to know how what we wrongly call "bigbank" emerges from our program … the dance of notnothing the core principle to our realit…”
-- **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
 
 ## The last landings (CHANGELOG)
 
+- “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
 - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
 - “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
 - “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
@@ -152,11 +155,10 @@ and what stands at its far end (P-902).
 - “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
 - “S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)”
 - “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
-- “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S308f, with B2062 (the builder's) and B2063 (PROVED), no run and no phase chosen).** Let the states of the common point carry the moves exactly as the records do, so that swapping twice is nothing. There is one way to do it, and in it the phase of every odd history is a quarter: not free, and the middle of every range on which a wave has one hand. So a whole generation, all sixteen states, has one hand on every odd history that does not turn the cube by a half, the tick itself among them, and keeps it when the history is repeated; the split between strong and weak can stand already on add, add, swap. Sealed first, and found blind by a second seat; a third had heard it on…”
+“LATEST (2026-12-24, S309a: B2063 has stood its hostile reading; two answers are under seal and out blind).** agy-002 tried to break the road on which swapping twice is nothing, on six points, with its own construction, and it stands; what it puts in is counted better. The builder found that the common point is singled out a second time: there the quarter is not a choice. Main, stepping back at the author's word, has an answer to how a run's open end closes and what is kept (P-902), and to whether the forces can make the matter if they carry the same undisturbed state (P-905). Both are sealed, both are asked blind, and neither is a result before that and a hostile reading. The same evening t…”
 
 ## Completeness (nothing skipped silently)
 

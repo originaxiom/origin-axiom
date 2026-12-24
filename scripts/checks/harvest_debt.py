@@ -31,6 +31,11 @@ missing/malformed, ledger unparseable) or a --selftest control failing.
 of its own, REGISTERED when the queue's branch holds a record for its branch and path (or a row of the seat names it), and
 a relay on the seat's branch that delivers cards the queue holds is answered with no RELAY_LEDGER row (relay_debt.py).]
 
+[ADDED 2026-12-24 (main's M156): on a banking seat's branch (`bank` in SEATS) a file changed past the pin that is not the
+queue's is an item of its own, NEW unrowed until main has read it and moved the pin, and it is printed by name. The queue's
+are `relays/claims/`, the seat's bank folder and its status. Four notes of the SM seat to main had stood behind "+68
+commit(s) past its pin" for days, among banking files that the runner reads.]
+
 The check grades nothing. It counts. Reading and grading is the harvest arcs' work.
 """
 from __future__ import annotations
@@ -227,10 +232,10 @@ SEATS = [
     # but left out here, so the lane survey found it outside the gate. Named by its full path, since banking seat V1's will
     # be `sm/banking`, with the same last segment.
     dict(key="sm2", label="banking seat V2 (sm2)", branch="sm2/banking",
-         remotes=("origin",), cell=("sm2",)),
+         remotes=("origin",), cell=("sm2",), bank="sm2"),
     # ADDED 2026-11-27 (S306p; P-885; harvest row 2045): banking seat V1's branch `sm/banking`, opened that day (M58)
     dict(key="smbank", label="banking seat V1 (sm, on sm/banking)", branch="sm/banking",
-         remotes=("origin",), cell=("sm-derivation", "sm seat", "sm-seat")),
+         remotes=("origin",), cell=("sm-derivation", "sm seat", "sm-seat"), bank="sm"),
     # ADDED 2026-11-27 (S306p; P-885; harvest row 2054): the SM seat's branch `sm/cards` for its producer cards (M63), cut
     # from main and pushed that day; its rows name it in their seat cell as "sm (producer, on sm/cards)"
     dict(key="smcards", label="the SM seat's producer cards (sm, on sm/cards)", branch="sm/cards",
@@ -238,7 +243,7 @@ SEATS = [
     # ADDED 2026-12-02 (S306p; P-885): the substitute banking seat's branch `sm3/banking` (M114), opened 2026-12-01 and left
     # out here; Review 95's lane test found it outside the gate
     dict(key="sm3", label="banking seat substitute (sm3, on sm3/banking)", branch="sm3/banking",
-         remotes=("origin",), cell=("sm3",)),
+         remotes=("origin",), cell=("sm3",), bank="sm3"),
     # ADDED 2026-12-22 (S306q; P-887): two branches that appeared while main was away (2026-12-03 to 2026-12-22). The agy
     # seat's pure-listening campaigns QHC-1 to QHC-8, cut from main at accc41a68 (no status file of its own), and a one-off
     # assistant session run for the author on 2026-12-20 that calls itself "a relay for main to harvest or reject" (its
@@ -247,6 +252,11 @@ SEATS = [
          branch="agy/qhc-listening-2026-12", remotes=("origin",), cell=("agyqhc",)),
     dict(key="kappa", label="the author's assistant session of 2026-12-20 (on kappa-obstruction-attack-2026-12-20)",
          branch="kappa-obstruction-attack-2026-12-20", remotes=("origin",), cell=("kappa",)),
+    # ADDED 2026-12-24 (S309a; P-885; found by the builder, M156): sm2's own branch outside its banking, where it wrote, at the
+    # author's word, the three readings of "cascade" and their tests. Main read it to its head and rowed it (2125, 2155) and
+    # never listed it here; the lane survey (test_b1426) had been saying so
+    dict(key="sm2own", label="sm2 outside its banking (on cld/determined-meitner-tnwuj1)",
+         branch="determined-meitner-tnwuj1", remotes=("origin",), cell=("sm2 (outside its banking)",)),
     # NOTED 2026-11-18 (the web seat's W-H1, G3; P-865): the branches `review-82/read` and `review-83/read` are not listed
     # here, by decision and not by oversight.  They are main's own reading copies, cut by main at a review's opening with
     # planted faults and never written to by a seat; a later push to either would be main's own act, recorded in that
@@ -711,6 +721,42 @@ def relays_answered(paths, show, on_head, places, branch):
     return [p for p in paths if relay_debt.answered_by_queue(show(p), places, branch, exists=lambda c: c in on_head)]
 
 
+# ---------------------------------------------------------------- a banking seat's branch (main's M156)
+def bank_routine(path, seat_name):
+    """true for the files on a banking seat's branch that are the queue's or say where the seat is: `relays/claims/`, the
+    seat's bank folder `relays/<seat>_bank/`, and its status `relays/STATUS_<SEAT>.md`"""
+    return path.startswith(("relays/claims/", "relays/%s_bank/" % seat_name)) or path == "relays/STATUS_%s.md" % seat_name.upper()
+
+
+def bank_items(age_by_path, seat_name, blob_at_head, held_by_main):
+    """{path: newest change time} of the files that are neither routine nor main's own: `held_by_main(path, blob)` says
+    whether main holds the file as it stands, or held it so once (sm2 took main's frozen data for a rerun, and main has
+    changed its README since). A file deleted since is kept: it was pushed, and main has not read it"""
+    return {p: ct for p, ct in age_by_path.items() if not bank_routine(p, seat_name)
+            and not (blob_at_head.get(p) and held_by_main(p, blob_at_head[p]))}
+
+
+def _held(ref):
+    """held_by_main for `ref`: the file's blob now, or at any commit of the ref that changed the path"""
+    def held(path, blob):
+        if _blobs(ref, [path]).get(path) == blob:
+            return True
+        rc, out = _git("rev-list", ref, "--", path)
+        return rc == 0 and any(_blobs(c, [path]).get(path) == blob for c in out.split())
+    return held
+
+
+def _blobs(ref, paths):
+    """{path: blob} of the paths that `ref` holds"""
+    out, paths = {}, sorted(paths)
+    for i in range(0, len(paths), 200):
+        rc, text = _git("ls-tree", "-r", ref, "--", *paths[i:i + 200])
+        for line in text.splitlines() if rc == 0 else []:
+            meta, _, name = line.partition("\t")
+            out[name] = meta.split()[2]
+    return out
+
+
 # ---------------------------------------------------------------- the live run
 def run(fetch=False, strict=False):
     t0 = time.time()
@@ -836,6 +882,26 @@ def run(fetch=False, strict=False):
         rec["aged"] += ["card:" + p for p in unreg if cards_new[p] > STALE_DAYS]
         new_age.update({"card:" + p: cards_new[p] for p in unreg})
         s["cards_registered_by_queue"] = len(by_queue)
+        if seat.get("bank"):                        # ADDED 2026-12-24 (main's M156)
+            # quotepath off, so that a name with other letters is printed as it is; commits of main itself, merged in, left out
+            rc, log = _git("-c", "core.quotepath=off", "log", "--format=%x1e%ct", "--name-only", f"{pin}..{head}", f"^{main_ref}")
+            if rc != 0:
+                report["integrity"].append(f"{k}: the banking branch's changes could not be listed")
+            own = {}
+            for block in log.split("\x1e") if rc == 0 else []:
+                lines = [l for l in block.strip().splitlines() if l.strip()]
+                for p in lines[1:]:
+                    own[p] = max(own.get(p, 0), int(lines[0]))
+            # a relay by its name's form is counted with the relays, below
+            own = {p: ct for p, ct in own.items() if not RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)
+                   and not bank_routine(p, seat["bank"])}
+            items = bank_items(own, seat["bank"], _blobs(head, own), _held(main_ref))
+            ages = {"file:" + p: (today - datetime.date.fromtimestamp(ct)).days for p, ct in items.items()}
+            rec["new_unrowed"] += sorted(ages)
+            rec["aged"] += sorted(i for i, a in ages.items() if a > STALE_DAYS)
+            new_age.update(ages)
+            unmapped = [p for p in unmapped if p not in items and not bank_routine(p, seat["bank"])]
+            s["bank_items"] = sorted(items, key=lambda p: (not p.endswith(".md"), p))        # what is written to be read, first
         # P-541: the pin is at or past every commit the seat's rows cite on its line
         rc, after = _git("rev-list", f"{pin}..{head}")
         lag = pin_lag([c for r in srows for c in CITED_RE.findall(r["path"])], set(after.split()) if rc == 0 else set())
@@ -896,6 +962,9 @@ def print_report(rep, verbose=True):
               f"NEW unrowed {len(s['new_unrowed'])} rowed {len(s['new_rowed'])} | backlog {len(s['backlog'])} | stale {len(s['stale_rows'])} | "
               f"relays unrowed {len(s['relays_unrowed'])}/{s['relays_on_branch']} (named on main without a row: {len(s.get('relays_unrowed_named_on_main', []))}) | scheduled rows {s.get('scheduled_rows', 0)}"
               + (f" | {s['mirror_lag']}" if s.get("mirror_lag") else ""))
+        if "bank_items" in s and s["commits_since_pin"]:                # main's M156: by name, in the quiet form too
+            print(f"             {k} NOT THE QUEUE'S ({len(s['bank_items'])}): " + ", ".join(s["bank_items"]) if s["bank_items"]
+                  else f"             {k} BANKING FILES ONLY")
         if verbose:
             if s["new_unrowed"]:
                 print(f"             NEW unrowed: " + ", ".join(f"{i} ({s['new_age'][i]}d)" for i in s["new_unrowed"]))
@@ -951,7 +1020,9 @@ def main():
     if grown:
         return 1
     if t["aged"]:
-        print(f"  harvest-debt: {t['aged']} unrowed seat item(s) older than {STALE_DAYS} days — read the branch or row the item")
+        which = [f"{k} {i}" for k, s in rep["seats"].items() for i in s.get("aged", [])]     # named: main's M156
+        print(f"  harvest-debt: {t['aged']} unrowed seat item(s) older than {STALE_DAYS} days — read the branch or row the item: "
+              + ", ".join(which[:6]) + (f" and {len(which) - 6} more" if len(which) > 6 else ""))
         return 2
     return 0
 

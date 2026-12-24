@@ -2362,7 +2362,8 @@ def gate_harvest_debt():
     (MASTERPLAN v3.1 section 1a rule 3). Plain mode = instrument integrity + ageing; `review-due` runs it --strict."""
     rc, out = _debt_checker("harvest_debt.py", "--quiet")
     if rc != 0:
-        return False, out.replace("\n", " | ")[:500]
+        # CHANGED 2026-12-24 (main's M156): the tool says why in its last lines, and a refusal showed its first 500 characters
+        return False, out.replace("\n", " | ")[-500:]
     # A seat whose branch has moved past its pin is not a failure for 21 days, and the gate said a bare "ok" meanwhile: on
     # 2026-11-11 the advisor seat's third re-audit sat fetched and unread for eight hours while main landed twice (B1880).  The
     # sentence now names every seat past its pin, and the runner prints it at every push.
@@ -2373,9 +2374,25 @@ def harvest_sentence(tool_output):
     """the harvest gate's sentence from the tool's own lines: which seats have commits past their pin, and how many"""
     past = re.findall(r"^\s+(\S+)\s+head \S+ pin \S+ \(\+(\d+) commits?\)", tool_output, re.M)
     past = [(seat, int(n)) for seat, n in past if int(n) > 0]
+    # CHANGED 2026-12-24 (main's M156): "smbank +68 commit(s) past its pin" was printed at every landing and passed, with four
+    # notes to main among the banking files. A banking seat's files that are not the queue's are named; a banking branch that
+    # moved by the queue's files alone is not UNREAD, since the queue's runner reads those
+    named = {seat: (int(n), files.split(", ")) for seat, n, files in
+             re.findall(r"^\s+(\S+) NOT THE QUEUE'S \((\d+)\): (.+)$", tool_output, re.M)}
+    routine = set(re.findall(r"^\s+(\S+) BANKING FILES ONLY$", tool_output, re.M))
+    quiet = [seat for seat, _ in past if seat in routine]
+    past = [p for p in past if p[0] not in routine]
+    tail = "; banking files only, which the queue's runner reads: %s" % ", ".join(quiet) if quiet else ""
     if not past:
-        return "ok (no seat's branch is past its pin in this clone)"
-    return "ok within the 21 days -- UNREAD: " + ", ".join("%s +%d commit(s) past its pin" % p for p in past) + " (read them at this landing)"
+        return "ok (no seat's branch is past its pin in this clone%s)" % (" with anything to read" + tail if quiet else "")
+
+    def words(seat, n):
+        if seat not in named:
+            return "%s +%d commit(s) past its pin" % (seat, n)
+        k, files = named[seat]
+        return "%s: %d file(s) that are not the queue's: %s%s" % (
+            seat, k, ", ".join(files[:12]), " and %d more" % (k - 12) if k > 12 else "")
+    return "ok within the 21 days -- UNREAD: " + ", ".join(words(*p) for p in past) + " (read them at this landing%s)" % tail
 
 
 def gate_lead_debt():

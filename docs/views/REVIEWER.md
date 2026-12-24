@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1760** |
-| words of findings prose | **1,639,035** |
+| words of findings prose | **1,640,196** |
 | test lock files referenced | **951** |
 | arcs carrying an authored verdict | **1760** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
@@ -65,11 +65,11 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2063`** (2313 words, 0 locks)  
+**PROVED — `B2063`** (3266 words, 0 locks)  
 “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet carries every relation of the moves without an extra sign in one way up to signs, and then on every run with an odd number of swaps the phase is +-1/4, the middle of each one-handed range, so that every state has one hand on every odd run that does not turn the cube by a half, the tick among them, and keeps one on every odd repetition; with the swap's square -1 no state has a hand on any; a self-conjugate field falls into two halves of opposite hand, for Spin(10) its two spinors; the split 3 + 2 can stand on runs that turn the cube by a quarter as well, the smallest L L P, with all sixteen states of one hand; the wave equation agrees on four runs; the ring of three of B2061 is then not needed”  
 `B2063_if_swapping_twice_is_nothing_the_phase_is_a_quarter_and_not_free_and_matter_has_one_hand_on_every_odd_run_but_those_that_turn_the_cube_by_a_half/FINDINGS.md`
 
-**NEGATIVE — `B2059`** (1085 words, 0 locks)  
+**NEGATIVE — `B2059`** (1127 words, 0 locks)  
 “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input”  
 `B2059_matter_is_not_the_forces_own_with_the_common_point_as_the_internal_bundle_of_the_seven_dimensional_gauge_multiplet_no_simple_group_carries_one_handed_matter_free_of_anomalies/FINDINGS.md`
 
