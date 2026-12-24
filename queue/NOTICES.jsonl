@@ -2599,3 +2599,11 @@
 {"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0272", "text": "Q0272 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-24T13:53:00Z", "branch": null, "card": "Q0268", "text": "Q0268 at banking: seals sighted: V1 at 2026-12-24T13:53:00Z, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-24T13:53:00Z", "branch": null, "card": "Q0272", "text": "Q0272 at banking: seals sighted: V1 at 2026-12-24T13:53:00Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0267", "text": "Q0267 PEERED (extended, post hoc, graded post hoc: the peer's own sealed check failed on its side and its support was written after; the note does not move the card in the banking order)"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0270", "text": "Q0270 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0267", "text": "Q0267 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0267.md on the queue's branch"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0270", "text": "Q0270 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0270.md on the queue's branch"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0267", "text": "Q0267 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0267", "text": "Q0267 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0270", "text": "Q0270 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-24T14:39:31Z", "branch": null, "card": "Q0270", "text": "Q0270 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

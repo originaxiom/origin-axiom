@@ -5,7 +5,7 @@
  "commit": "56247d7688be052b27a6578bdd0d9f83bb4a7c3e",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c114_refile_q0030_exact_hensel_weil_and_symbolic_moser.md",
  "title": "Klein-four Hensel section, Legendre divided-power gap law, and mod-2187 plateau for B2007, diagonal Weil quantum bundles (+6 chiral index), and exact symbolic Golden/Silver curved-Moser secular cancellation (Q0030 theorem split) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-24T14:39:31Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at cf3159664: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-24T14:39:31Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "6f2d77c69c52e3242deb77a79624712e82e94084476ba184b7460c705585726b"
