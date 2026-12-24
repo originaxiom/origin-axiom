@@ -1,0 +1,22 @@
+{
+ "card": "Q0266",
+ "card_commit": "b974b652132c1fb659f1e0d03bce0444a0ef3658",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Main returned Q0260 on sm3's ground: the effect conditioned something that P-882 does not hold. P-882 is now gone from touches, effect and premises, and the clause for P-845 says what main asked for. This seat had accepted Q0260 with a remark where a return was due, so it reads this effect line clause by clause (K9). P-845 asks in so many words whether a principle puts the object at level 30. The card says that its own 30 is only the least common multiple of three conditions put in, and that is what the run shows: the conditions, tested from their stated forms on every N from 2 to 120, are 2 | N, 3 | N and 5 | N; the levels are 30, 60, 90, 120; dropping each condition in turn gives 15, 10, 6. So the row is borne on and rightly named, and no other row is claimed. The rest of the effect is told as what the card shows. What rests on the Fock-space reading is said under that hypothesis, named as unproved; the invariance is said to be that of determinant 1, testing neither Weil_5 nor the object. Each of these clauses holds in this seat's own code. SL_2(F_5) is perfect, so every representation has determinant 1; Weil_5(r), r = 1, 2, has 120 elements, and its two generators have determinant 1 exactly, in Z[zeta_5]. 6Y = (I - 5P)/2 gives the stated charges, with both traces 0. 0 of 1000 linear triples conserve 6Y, for the reason given: 6Y is 3 times the 5-ality mod 5, and three of 5 and 5* have 5-ality +-1 or +-3. C_up goes to det(g) C_up and C_down to det(g)^2 C_down, an identity checked in exact integers on random matrices and on the elementary ones, which generate SL(5). The ranks are [3, 3, 2], and |SL_2(Z/30)| = 17280. The premises read as the card says: B1953 and B1955 with their correction of 2026-11-17, and B1976, which says that nothing in it derives that the object picks level 30. Disclosed (K1): this seat had read sm3's opened verdict on Q0260 and main's settlement, and the runner's notice gave the peer's grade on Q0266 in a word; nothing else filed on it. The control (P replaced by rho(T)) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0266_own.py",
+  "sha256": "a1494b5870ec66c9",
+  "run_as": "python3 relays/claims/banking/q0266_own.py",
+  "control": "python3 relays/claims/banking/q0266_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "d7f3933f0b3d9b59"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
