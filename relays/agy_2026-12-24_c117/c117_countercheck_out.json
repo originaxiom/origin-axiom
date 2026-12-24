@@ -3,5 +3,10 @@
   "discrepancies": [],
   "discrepancies_count": 0,
   "refiles": "Q0104",
+  "rpf_caught_count": 2,
+  "rpf_gates": {
+    "RPF1_ceiling_32_fails": true,
+    "RPF2_const_180360_breaks_witness": true
+  },
   "verdict": "PASS"
 }

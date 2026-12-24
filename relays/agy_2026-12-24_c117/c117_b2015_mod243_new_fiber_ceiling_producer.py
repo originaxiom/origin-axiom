@@ -10,15 +10,12 @@ closed-walk trace ceiling Delta_64 < 35^32 < (20 + 16 cos(pi/9))^32.
 
 import ast
 import collections
-import fractions
 import json
-import math
 import pathlib
 import sys
-import time
 
 import sympy as sp
-from sympy.polys.domains import GF, ZZ
+from sympy.polys.domains import ZZ
 from sympy.polys.matrices import DomainMatrix
 
 

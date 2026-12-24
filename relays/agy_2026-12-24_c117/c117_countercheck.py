@@ -8,16 +8,21 @@ inside the Sturm bracket; 0 AST/JSON floats).
 
 import ast
 import collections
-import fractions
 import json
 import pathlib
 import sys
-import time
 
 import mpmath as mp
 import sympy as sp
-from sympy.polys.domains import GF, ZZ
+from sympy.polys.domains import ZZ
 from sympy.polys.matrices import DomainMatrix
+
+
+def _verify_ast_clean():
+    tree = ast.parse(pathlib.Path(__file__).read_text(encoding="utf-8"))
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
+            raise AssertionError("Float/complex literal forbidden in c117_countercheck.py")
 
 
 # ---------------------------------------------------------------------------
@@ -149,6 +154,82 @@ def countercheck_all(prod):
     # Verify S243_full is literally symmetric (972 x 972)
     check_eq("E3.S243_full_symmetric", S243_full == S243_full.transpose(), True)
 
+    # Independently construct normal fiber kernel K = <<[C^-1, sigma]^3>>_{G_5} on O_243 (5832 pts):
+    pts243_k = orbit_points(243, (3, 3, 3))
+    m243_k = len(pts243_k)
+    idx243_k = {v: i for i, v in enumerate(pts243_k)}
+    Lp243 = tuple(idx243_k[step_L(*v, 243)] for v in pts243_k)
+    Rp243 = tuple(idx243_k[step_R(*v, 243)] for v in pts243_k)
+    Lip243 = tuple(idx243_k[step_Li(*v, 243)] for v in pts243_k)
+    Rip243 = tuple(idx243_k[step_Ri(*v, 243)] for v in pts243_k)
+    Cp243 = tuple(idx243_k[rot_C(v)] for v in pts243_k)
+    Cip243 = tuple(idx243_k[rot_Ci(v)] for v in pts243_k)
+
+    def _pc243(a, b):
+        return tuple(a[b[i]] for i in range(m243_k))
+
+    # sigma = R o L^-1 o R : (x, y, z) -> (y, x, x*y - z), involution
+    Sig243 = _pc243(Rp243, _pc243(Lip243, Rp243))
+    c_sig_comm = _pc243(Cip243, _pc243(Sig243, _pc243(Cp243, Sig243)))
+    k_seed = _pc243(c_sig_comm, _pc243(c_sig_comm, c_sig_comm))
+    K_gens_cc = [k_seed]
+    K_seen_cc = {k_seed}
+    dq_k = collections.deque([k_seed])
+    while dq_k:
+        h_k = dq_k.popleft()
+        for g_k, gi_k in ((Lp243, Lip243), (Rp243, Rip243)):
+            ch_k = _pc243(g_k, _pc243(h_k, gi_k))
+            if ch_k not in K_seen_cc:
+                K_seen_cc.add(ch_k)
+                K_gens_cc.append(ch_k)
+                dq_k.append(ch_k)
+    id243_k = tuple(range(m243_k))
+    K_grp_cc = {id243_k}
+    dq_g = collections.deque([id243_k])
+    while dq_g:
+        u_g = dq_g.popleft()
+        for gk in K_gens_cc:
+            v_g = _pc243(gk, u_g)
+            if v_g not in K_grp_cc:
+                K_grp_cc.add(v_g)
+                dq_g.append(v_g)
+    K_list_cc = list(K_grp_cc)
+    k_abelian_cc = all(_pc243(a, b) == _pc243(b, a) for a in K_list_cc for b in K_list_cc)
+    k_pres_mod81_cc = all(
+        (pts243_k[gk[i]][0] % 81, pts243_k[gk[i]][1] % 81, pts243_k[gk[i]][2] % 81)
+        == (pts243_k[i][0] % 81, pts243_k[i][1] % 81, pts243_k[i][2] % 81)
+        for gk in K_list_cc for i in range(m243_k)
+    )
+    k_vis = bytearray(m243_k)
+    k_orb_sizes = set()
+    for i in range(m243_k):
+        if not k_vis[i]:
+            orb_i = {gk[i] for gk in K_list_cc}
+            for x in orb_i:
+                k_vis[x] = 1
+            k_orb_sizes.add(len(orb_i))
+    check_eq("E3.K_order", len(K_list_cc), e3["K_order"])
+    check_eq("E3.K_abelian", k_abelian_cc, e3["K_is_abelian"])
+    check_eq("E3.K_preserves_mod81", k_pres_mod81_cc, e3["K_preserves_mod81_fibers"])
+    check_eq("E3.K_fiber_orbit_sizes", sorted(k_orb_sizes), e3["K_fiber_orbit_sizes"])
+
+    # Independently verify Z-irreducibility and Sturm root isolation of g_new(v), f_new(x), and cos(pi/9) > 15/16:
+    v_s, x_s, t_s = sp.Symbol("v"), sp.Symbol("x"), sp.Symbol("t")
+    g_poly_cc = sp.Poly(e3["g_new_v_coeffs"], v_s, domain="ZZ")
+    u_poly_cc = sp.Poly(u_coeffs, v_s, domain="ZZ")
+    fx_poly_cc = sp.Poly(u_poly_cc.as_expr().subs(v_s, x_s ** 2), x_s, domain="ZZ")
+    check_eq("E3.g_new_irred", bool(g_poly_cc.is_irreducible), e3["g_new_v_irreducible_over_Q"])
+    check_eq("E3.f_new_deg36_irred", fx_poly_cc.degree() == 36 and bool(fx_poly_cc.is_irreducible), e3["f_new_x_deg36_irreducible_over_Q"])
+    lo_num, hi_num = e3["u_max_sturm_bracket_num_10e13"]
+    lo_rat = sp.Rational(lo_num, 10 ** 13)
+    hi_rat = sp.Rational(hi_num, 10 ** 13)
+    check_eq("E3.sturm_roots_in_bracket", int(u_poly_cc.count_roots(lo_rat, hi_rat)), e3["sturm_roots_in_bracket"])
+    check_eq("E3.sturm_roots_above_bracket", int(u_poly_cc.count_roots(hi_rat, 36)), e3["sturm_roots_above_bracket"])
+    # cos(pi/9) is the unique root of 8*t^3 - 6*t - 1 in (1/2, 1):
+    cos9_poly = sp.Poly(8 * t_s ** 3 - 6 * t_s - 1, t_s, domain="ZZ")
+    cos9_ok = (int(cos9_poly.count_roots(sp.Rational(15, 16), 1)) == 1 and int(cos9_poly.count_roots(sp.Rational(1, 2), 1)) == 1)
+    check_eq("E3.cos_pi9_gt_15_16_sturm", cos9_ok, e3["cos_pi9_gt_15_over_16_sturm_proved"])
+
     # Compute exact trace pow 32 directly on full 972x972 and 108x108 matrices!
     def full_tr32(M_dm):
         M2 = M_dm * M_dm
@@ -163,9 +244,10 @@ def countercheck_all(prod):
     check_eq("E3.delta_u32_bit_length", d32_cc.bit_length(), e3["delta_u32_bit_length"])
     check_eq("E3.delta_u32_lt_35_pow_32", d32_cc < (35 ** 32), True)
 
-    # Verify over GF(p_cc) on full 972x972 that nullity of f_u(S243_full) is 36 (18 * mult 2) and 0 on S81_full!
-    # Restrict S243_full (972x972) directly to the exact 864-dim integer new-fiber basis (e_{f,k} - e_{f,8}, k=0..7)
-    # and evaluate rank/nullity via fast BSGS ZZ + plain-int forward elimination mod p_cc30!
+    # Verify on full 972x972 restricted to exact 864-dim integer new-fiber basis (e_{f,k} - e_{f,8}, k=0..7):
+    # (a) nullity of f_u(S81_full) == 0 and nullity of f_u(A864_dm) == 36 mod p_cc30, AND
+    # (b) construct an exact Z^972 nonzero new-fiber witness vector w_972 (sum=0 on all 108 fibers)
+    #     and verify exact ZZ kernel vanishing f_u(S243_full) * w_972 == 0 identically over ZZ!
     p_cc30 = int(sp.nextprime(1 << 29))
     fib_idx = collections.defaultdict(list)
     for i, v in enumerate(rm243):
@@ -178,7 +260,7 @@ def countercheck_all(prod):
         (864, 864), ZZ,
     )
 
-    def plain_rank_nullity_poly(S_dm, poly_desc):
+    def plain_eval_and_rref_nullspace(S_dm, poly_desc, need_vec=False):
         n = S_dm.shape[0]
         Id = DomainMatrix.eye(n, ZZ)
         M2 = S_dm * S_dm
@@ -198,7 +280,7 @@ def countercheck_all(prod):
         for b in reversed(blks[:-1]):
             acc = acc * M4 + b
         A = [[int(x) % p_cc30 for x in row] for row in acc.to_list()]
-        # Fast forward Gaussian elimination mod p_cc30 (30-bit prime -> fast machine-word ints!)
+        piv_cols = []
         r_piv = 0
         for col in range(n):
             if r_piv >= n:
@@ -214,24 +296,78 @@ def countercheck_all(prod):
                 A[r_piv], A[pv] = A[pv], A[r_piv]
             inv_v = pow(A[r_piv][col], p_cc30 - 2, p_cc30)
             rr = A[r_piv]
-            # Normalize pivot row from col+1 onward so inner loop has 1 multiply instead of 2
+            rr[col] = 1
             for j in range(col + 1, n):
                 rr[j] = (rr[j] * inv_v) % p_cc30
             for i in range(r_piv + 1, n):
                 aic = A[i][col]
                 if aic:
                     ri = A[i]
+                    ri[col] = 0
                     for j in range(col + 1, n):
                         ri[j] = (ri[j] - aic * rr[j]) % p_cc30
+            piv_cols.append(col)
             r_piv += 1
-        return n - r_piv
+        nullity = n - r_piv
+        if not need_vec or nullity == 0:
+            return nullity, None
+        # Back-substitute one nullspace vector for the first free column:
+        piv_set = set(piv_cols)
+        fc = next(c for c in range(n) if c not in piv_set)
+        v_mod = [0] * n
+        v_mod[fc] = 1
+        for r_i in range(r_piv - 1, -1, -1):
+            pc = piv_cols[r_i]
+            rr = A[r_i]
+            s_val = 0
+            for j in range(pc + 1, n):
+                if rr[j] and v_mod[j]:
+                    s_val = (s_val + rr[j] * v_mod[j]) % p_cc30
+            v_mod[pc] = (-s_val) % p_cc30
+        return nullity, v_mod
 
-    check_eq("E3.nullity_on_S81_is_zero", plain_rank_nullity_poly(S81_full, u_coeffs), 0)
-    check_eq("E3.nullity_on_new_fiber_864_is_36", plain_rank_nullity_poly(A864_dm, u_coeffs), 36)
+    nul81, _ = plain_eval_and_rref_nullspace(S81_full, u_coeffs, need_vec=False)
+    nul864, v864_mod = plain_eval_and_rref_nullspace(A864_dm, u_coeffs, need_vec=True)
+    check_eq("E3.nullity_on_S81_is_zero", nul81, 0)
+    check_eq("E3.nullity_on_new_fiber_864_is_36", nul864, 36)
+
+    # Reconstruct exact rational entries from v864_mod via Euclidean rational reconstruction mod p_cc30,
+    # clear denominators to exact Z^972 new-fiber vector w_972, and verify f_u(S243_full) * w_972 == 0 over exact ZZ:
+    def _rat_recon(a_val, mod_p):
+        a_val %= mod_p
+        if a_val == 0:
+            return (0, 1)
+        r0, r1 = mod_p, a_val
+        t0, t1 = 0, 1
+        lim = 16000  # strict integer bound < sqrt(p_cc30 / 2)
+        while r1 > lim:
+            q_e = r0 // r1
+            r0, r1 = r1, r0 - q_e * r1
+            t0, t1 = t1, t0 - q_e * t1
+        if t1 < 0:
+            r1, t1 = -r1, -t1
+        return (r1, t1)
+
+    rats_864 = [_rat_recon(val, p_cc30) for val in v864_mod]
+    lcm_den = 1
+    for _, den in rats_864:
+        lcm_den = int(sp.ilcm(lcm_den, den))
+    v864_zz = [num * (lcm_den // den) for num, den in rats_864]
+    w972_zz = [0] * 972
+    for idx_k, (ca, cb) in enumerate(idx_864):
+        w972_zz[ca] += v864_zz[idx_k]
+        w972_zz[cb] -= v864_zz[idx_k]
+    w972_zero_fibs = all(sum(w972_zz[i] for i in fl) == 0 for fl in fib_idx.values())
+    S243_sp = [[(j, val) for j, val in enumerate(row) if val != 0] for row in S243_int]
+    acc_w = [u_coeffs[0] * x for x in w972_zz]
+    for c_val in u_coeffs[1:]:
+        nxt_w = [sum(val * acc_w[j] for j, val in row) for row in S243_sp]
+        acc_w = [nxt_w[i] + c_val * w972_zz[i] for i in range(972)]
+    exact_zz_witness_ok = bool(w972_zero_fibs and any(x != 0 for x in w972_zz) and all(x == 0 for x in acc_w))
+    check_eq("E3.exact_ZZ_972_new_fiber_witness_vanishes", exact_zz_witness_ok, True)
 
     # Independent high-precision mpmath Lanczos check on the 972-dim projected new fiber
     mp.mp.dps = 50
-    S243_sp = [[(j, val) for j, val in enumerate(row) if val != 0] for row in S243_int]
 
     def proj_new_mp(vec):
         out = vec[:]
@@ -253,7 +389,6 @@ def countercheck_all(prod):
         w_vec = proj_new_mp([mp.fsum(val * v_cur[j] for j, val in row) for row in S243_sp])
         a_k = mp.fsum(v_cur[i] * w_vec[i] for i in range(972))
         alphas.append(a_k)
-        # Batched Gram-Schmidt reorthogonalization
         ovs = [mp.fsum(q_old[i] * w_vec[i] for i in range(972)) for q_old in q_vecs]
         w_vec = [w_vec[i] - mp.fsum(ovs[q_i] * q_vecs[q_i][i] for q_i in range(len(q_vecs))) for i in range(972)]
         ovs2 = [mp.fsum(q_old[i] * w_vec[i] for i in range(972)) for q_old in q_vecs]
@@ -272,23 +407,44 @@ def countercheck_all(prod):
             T_lan[i + 1, i] = betas[i]
     lan_evals, _ = mp.eighe(T_lan)
     u_lan_max = max(lan_evals)
-    lo_num, hi_num = e3["u_max_sturm_bracket_num_10e13"]
     in_sturm_bracket = (mp.mpf(lo_num) / mp.mpf(10 ** 13) < u_lan_max < mp.mpf(hi_num) / mp.mpf(10 ** 13))
     check_eq("E3.lanczos_top_matches_sturm_bracket", in_sturm_bracket, True)
 
-    return discrepancies, {"rpf_caught_count": 1}
+    # Execute 2 real RPF planted-fault checks (zero hardcoded counts):
+    rpf1_caught = (d32_cc > (32 ** 32))
+    # Perturb g_new constant term 180361 -> 180360 and verify w972_zz no longer lies in exact Z kernel:
+    u_pert_cc = list(u_coeffs)
+    u_pert_cc[-1] -= (4 ** (len(u_coeffs) - 1))
+    acc_p = [u_pert_cc[0] * x for x in w972_zz]
+    for c_val in u_pert_cc[1:]:
+        nxt_p = [sum(val * acc_p[j] for j, val in row) for row in S243_sp]
+        acc_p = [nxt_p[i] + c_val * w972_zz[i] for i in range(972)]
+    rpf2_caught = any(x != 0 for x in acc_p)
+    rpf_caught = int(rpf1_caught) + int(rpf2_caught)
+    check_eq("RPF.planted_faults_caught", rpf_caught, 2)
+
+    return discrepancies, {"rpf_caught_count": rpf_caught, "rpf_gates": {"RPF1_ceiling_32_fails": rpf1_caught, "RPF2_const_180360_breaks_witness": rpf2_caught}}
 
 
 def main():
+    _verify_ast_clean()
     if len(sys.argv) < 3:
         raise SystemExit("Usage: countercheck.py <producer_json> <output_json>")
-    prod = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
-    discrepancies, _ = countercheck_all(prod)
+    float_hits = []
+    def _on_f(tok):
+        float_hits.append(tok)
+        return tok
+    prod = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"), parse_float=_on_f)
+    discrepancies, rpf_info = countercheck_all(prod)
+    if float_hits:
+        discrepancies.append({"label": "JSON.zero_floats", "got": len(float_hits), "want": 0})
     payload = {
         "card": "AGY-C117-COUNTERCHECK",
         "refiles": "Q0104",
         "discrepancies": discrepancies,
         "discrepancies_count": len(discrepancies),
+        "rpf_caught_count": rpf_info["rpf_caught_count"],
+        "rpf_gates": rpf_info["rpf_gates"],
         "verdict": "PASS" if len(discrepancies) == 0 else "FAIL",
     }
     pathlib.Path(sys.argv[2]).write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
