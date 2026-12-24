@@ -1,0 +1,17 @@
+Q1, P^2 = +1: braid relation holds, (L R^-1 L)^4 = -1 on both members, P^2 as set, T^2 = P^2 L R, all unitary: True
+Q1, P^2 = -1: braid relation holds, (L R^-1 L)^4 = -1 on both members, P^2 as set, T^2 = P^2 L R, all unitary: True
+Q2, for the action's kernels, P^2 = +1 for five random phases of P: True; P carries L (z -> z + 1) to z/(1 + z): True
+Q3, P^2 = +1, g = 0.25: by member dimension {1: np.float64(2.43185), 2: np.float64(2.43185), 3: np.float64(2.43185), 4: np.float64(2.43185)}; largest 2.43185, first at 1, distinct there 1; 2 cos 15 + 2g = 2.43185; no sector of any dimension above 2.47542; group on it, phases aside: [24]
+Q3, P^2 = +1, g = 0.50: by member dimension {1: np.float64(2.93185), 2: np.float64(2.93185), 3: np.float64(2.93185), 4: np.float64(2.93185)}; largest 2.93185, first at 1, distinct there 1; 2 cos 15 + 2g = 2.93185; no sector of any dimension above 2.96379; group on it, phases aside: [24]
+Q3, P^2 = +1, g = 1.00: by member dimension {1: np.float64(3.93185), 2: np.float64(3.93185), 3: np.float64(3.93185), 4: np.float64(3.93185)}; largest 3.93185, first at 1, distinct there 1; 2 cos 15 + 2g = 3.93185; no sector of any dimension above 3.95266; group on it, phases aside: [24]
+Q3, P^2 = +1, g = 2.00: by member dimension {1: np.float64(5.93185), 2: np.float64(5.93185), 3: np.float64(5.93185), 4: np.float64(5.93185)}; largest 5.93185, first at 1, distinct there 1; 2 cos 15 + 2g = 5.93185; no sector of any dimension above 5.94410; group on it, phases aside: [24]
+Q3, P^2 = +1, g = 4.00: by member dimension {1: np.float64(9.93185), 2: np.float64(9.93185), 3: np.float64(9.93185), 4: np.float64(9.93185)}; largest 9.93185, first at 1, distinct there 1; 2 cos 15 + 2g = 9.93185; no sector of any dimension above 9.93857; group on it, phases aside: [24]
+Q3, P^2 = -1, g = 0.25: by member dimension {1: np.float64(1.93185), 2: np.float64(2.04531), 3: np.float64(2.06155)}; largest 2.06155, first at 3, distinct there 2; group on it, phases aside: [4095]
+Q3, P^2 = -1, g = 0.50: by member dimension {1: np.float64(1.93185), 2: np.float64(2.1762), 3: np.float64(2.23607)}; largest 2.23607, first at 3, distinct there 1; group on it, phases aside: [4095]
+Q3, P^2 = -1, g = 1.00: by member dimension {1: np.float64(1.93185), 2: np.float64(2.63919), 3: np.float64(2.82843)}; largest 2.82843, first at 3, distinct there 1; group on it, phases aside: [4095]
+Q3, P^2 = -1, g = 2.00: by member dimension {1: np.float64(1.93185), 2: np.float64(3.9932), 3: np.float64(4.47214)}; largest 4.47214, first at 3, distinct there 1; group on it, phases aside: [4095]
+Q3, P^2 = -1, g = 4.00: by member dimension {1: np.float64(1.93185), 2: np.float64(7.20671), 3: np.float64(8.24621)}; largest 8.24621, first at 3, distinct there 2; group on it, phases aside: [4095]
+
+real	0m7.519s
+user	0m10.381s
+sys	0m0.206s

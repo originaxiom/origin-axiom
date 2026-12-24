@@ -1,0 +1,15 @@
+P^2 = +1, g = 0.25: no sector of any dimension above 2.431852; the pair (eta, its conjugate) has 2.431852, gap 8.7e-15
+P^2 = +1, g = 0.50: no sector of any dimension above 2.931852; the pair (eta, its conjugate) has 2.931852, gap -2.2e-16
+P^2 = +1, g = 1.00: no sector of any dimension above 3.931852; the pair (eta, its conjugate) has 3.931852, gap 4.4e-15
+P^2 = +1, g = 2.00: no sector of any dimension above 5.931852; the pair (eta, its conjugate) has 5.931852, gap 2.8e-11
+P^2 = +1, g = 4.00: no sector of any dimension above 9.931852; the pair (eta, its conjugate) has 9.931852, gap 3.3e-13
+P^2 = -1, g = 0.25: no sector of any dimension above 2.061553; 2 sqrt(1 + g^2) = 2.061553, 2 cos 15 = 1.931852
+P^2 = -1, g = 0.50: no sector of any dimension above 2.236068; 2 sqrt(1 + g^2) = 2.236068, 2 cos 15 = 1.931852
+P^2 = -1, g = 1.00: no sector of any dimension above 2.828427; 2 sqrt(1 + g^2) = 2.828427, 2 cos 15 = 1.931852
+P^2 = -1, g = 2.00: no sector of any dimension above 4.472136; 2 sqrt(1 + g^2) = 4.472136, 2 cos 15 = 1.931852
+P^2 = -1, g = 4.00: no sector of any dimension above 8.246211; 2 sqrt(1 + g^2) = 8.246211, 2 cos 15 = 1.931852
+search at P^2 = +1, g = 1, members of dimension 5 and 6: {5: 3.93185, 6: 3.93185}
+
+real	0m2.922s
+user	0m7.695s
+sys	0m0.064s
