@@ -39,6 +39,11 @@ From memory, to be looked up: Venkov, Hejhal II, Millson 1978 on closed geodesic
 | T4 | every reflection has trace 0 on the doublet, so for odd test functions h the sum over D's eigenvalues of h equals a sum over odd runs only, with no other term | 0.8 |
 | T5 | the weight of a run is l_0(g) tr rho(g) / cosh(l(g)/2) up to one constant | 0.8 |
 | T6 | the sum is not zero for every h, so all the runs together have a hand; its sign is one overall convention | 0.75 |
+| T7 | the regularised sum of the signs of D's eigenvalues, computed from the runs alone (all odd runs to length 13), is a rational number of small denominator | 0.6 |
+
+T7 needs no eigenvalue: with h(k) = k exp(-t k^2) the runs give the sum over the eigenvalues of lambda exp(-t
+lambda^2) for every t, and its integral against t^(-1/2) / sqrt(pi) is the eta invariant. As a control the same sum is
+made for the other doublets of small level that no cusp opens.
 
 ## What would make it fail
 

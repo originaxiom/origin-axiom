@@ -62,7 +62,7 @@ And: dropping the row frees no value (0.95).
 
 0 of 19.
 
-## Addendum, 2026-12-24, 08:55 UTC, at main's M140 (P-893), before its script
+## Addendum, 2026-12-24, 08:40 UTC, at main's M140 (P-893), before its script (the time first given here, 08:55, was a guess)
 
 M140 keeps M138 and adds: say also what dropping **SE1** breaks (the torsion-free row, which picks one closed run).
 Without SE1 and SE2 every closed run of the moves is allowed: every hyperbolic class g of GL(2, Z), the swap being a

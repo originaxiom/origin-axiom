@@ -1,0 +1,41 @@
+== 1. the test on known groups: Thom spectra of cL - c over BO(1)
+   Pin+ (c = 3). Known: Z2, 0, Z2, Z2, Z16, 0, 0, 0, Z32 (+ Z2 from the next summand)
+      stem 0: classes at filtration {0: 1}; h0-links []
+      stem 1: classes at filtration {}; h0-links []
+      stem 2: classes at filtration {1: 1}; h0-links []
+      stem 3: classes at filtration {2: 1}; h0-links []
+      stem 4: classes at filtration {0: 1, 1: 1, 2: 1, 3: 1}; h0-links ['(0) -> (1)', '(1) -> (2)', '(2) -> (3)']
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {}; h0-links []
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {0: 1, 1: 1, 2: 1, 3: 1, 4: 1}; h0-links ['(0) -> (1)', '(1) -> (2)', '(2) -> (3)', '(3) -> (4)']
+   Pin- (c = 1). Known: Z2, Z2, Z8, 0, 0, 0, Z16, 0, Z2 (+ Z2 from the next summand)
+      stem 0: classes at filtration {0: 1}; h0-links []
+      stem 1: classes at filtration {1: 1}; h0-links []
+      stem 2: classes at filtration {0: 1, 1: 1, 2: 1}; h0-links ['(0) -> (1)', '(1) -> (2)']
+      stem 3: classes at filtration {}; h0-links []
+      stem 4: classes at filtration {}; h0-links []
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {0: 1, 1: 1, 2: 1, 3: 1}; h0-links ['(0) -> (1)', '(1) -> (2)', '(2) -> (3)']
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {4: 1}; h0-links []
+== 2. K(Z, 4) to degree 11
+   reduced Pin+ bordism of K(Z, 4)
+      stem 4: classes at filtration {0: 1}; h0-links []
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {0: 1}; h0-links []
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {0: 2, 1: 1}; h0-links ['(0) -> (1)']
+   reduced Pin- bordism of K(Z, 4), for comparison
+      stem 4: classes at filtration {0: 1}; h0-links []
+      stem 5: classes at filtration {}; h0-links []
+      stem 6: classes at filtration {0: 1}; h0-links []
+      stem 7: classes at filtration {}; h0-links []
+      stem 8: classes at filtration {0: 2, 1: 1}; h0-links []
+== 3. what follows for the reduced Pin+ group G in dimension 8
+   Its order is at most 8, and G/2G has rank at most 2: two classes at filtration 0, one at filtration 1 that is twice one of them. All torsion here is 2-primary.
+   Filtration 0 is seen by mod 2 characteristic numbers. On Pin+ manifolds v_4 = w_4 + w_1^4, so a^2 = a w_4 + a w_1^4.
+   S^4 x RP^4, instanton number 1   (a w_4, a w_1^4) = (1, 1), a^2 = 0
+   HP^2, a = u                      (a w_4, a w_1^4) = (1, 0), a^2 = 1
+   Independent, so the two manifolds generate G. A phase on G is fixed by its two values. The fermion's (1/2 and 1/2, anomaly7.py) are those of a w_4 / 2. So the formula holds on all of G.
+   The other part, Z2 x Z32 (no bundle): 248 eta vanishes on every element of order 2, since 248 is even, and is 3/4 on RP^8, which generates the Z32. So the formula is complete.
