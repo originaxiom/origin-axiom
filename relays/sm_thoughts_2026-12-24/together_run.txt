@@ -1,0 +1,6 @@
+1. the swap acts on one copy, exactly: [5, 13, 17, 25, 29] | only up to a phase: [2, 10, 26] | N to 30; odd N with -1 a square: [5, 13, 17, 25, 29]
+2. a turn that exchanges the space with its conjugate, 3000 random fields: the largest net hand is 0
+3. at five: V L = R V, V R = L V, V V = 1: True | det L, R, V: [1.0, 1.0, 1.0] | the count's own sign j -> -j: +1 on 3, -1 on 2, and it commutes with all three: True
+4. the quarter turn and a hypercharge field phi (Q's angle), no turn of the cube, phi in steps of 1/1440: whole on the run for |phi| <= 59/1440 (by hand < 1/24 = 60/1440); on its threefold run too: |phi| <= 19; on the ninefold too: |phi| <= 6; at a third of a turn, once: |phi| <= 19 (by hand < 1/72 = 20/1440)
+5. the exact lift (swap twice = 1, L R^-1 L = R^-1 L R^-1: True): on odd runs that leave the cube unturned it is ['-1j', '1j'] | at an end, L four times: -1.0 | the 2 sign twists that every move keeps: what the states see at the three ends: {(-1, -1, -1)} | the other 6: {(-1, 1, 1)}
+6. two fives inside E8, the moves on the second only; net number of tens and of five-bars on the 5760 odd pairs: equal and not 0 {(-2, -2): 24, (2, 2): 24} | both 0: 3348 | unequal: 2364
