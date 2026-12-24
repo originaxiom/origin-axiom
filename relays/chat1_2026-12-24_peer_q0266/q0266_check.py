@@ -153,8 +153,8 @@ def generic(plant=False):
     return bool(good)
 
 
-def only():
-    """the invariants of SL(5) on the two products, modulo PR"""
+def only(plant=False):
+    """the invariants of SL(5) on the two products, modulo PR; the plant keeps the shears inside the blocks 3 + 2"""
     ring, rng = Ring(True), np.random.default_rng(266)
 
     def eliminate(M):
@@ -177,6 +177,8 @@ def only():
         A = np.eye(5, dtype=int)
         for _ in range(40):                                                  # a product of 40 random shears has determinant 1
             i, j = rng.permutation(5)[:2]
+            if plant and (i < 3) != (j < 3):
+                continue
             A[i] = (A[i] + int(rng.integers(1, PR)) * A[j]) % PR
         return A
     gs, out = [unit(), unit()], []
@@ -302,6 +304,7 @@ def main():
     if "--control" in sys.argv:
         got = {p: not run(p)[k] for p, k in (("gauss", "N1"), ("charge", "N2"), ("tensor", "N4"))}
         got["determinant 2 called 1"] = not generic(plant=True)
+        got["blocks 3 + 2 called SL(5)"] = only(plant=True) != [1, 1]
         print("CONTROL: each planted fault fails its line:", all(got.values()), got)
         return 1 if all(got.values()) else 0
     r = run()

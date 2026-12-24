@@ -1,0 +1,14 @@
+  report: tensors that SL(5) keeps, dimensions [1, 1]; largest distance of a determinant from 1: below 1e-13: True
+  report: prime 1000081; invariants by charges, up {(-4, 1, 3): 1, (-4, 6, -2): 1, (1, -4, 3): 1, (1, 1, -2): 2, (6, -4, -2): 1} ; down/lepton {(-4, 2, 2): 1, (1, -3, 2): 1, (1, 2, -3): 1, (6, -3, -3): 1} ; the same for r = 2: True ; ranks with one Higgs direction [3, 3, 1]
+DECISIVE: N1 holds: True
+DECISIVE: N2 holds: True
+DECISIVE: N3 holds: True
+DECISIVE: N4 holds: True
+DECISIVE: N5 holds: True
+DECISIVE: N6 holds: True
+DECISIVE: N8 holds: True
+DECISIVE: N9 holds: True
+DECISIVE: N10 holds: True
+DECISIVE: N11 holds: True
+DECISIVE: N7 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (N1 to N6, N8 to N11): True; this seat's own question (N7) as expected: True
