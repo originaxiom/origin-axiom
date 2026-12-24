@@ -62,6 +62,9 @@ hand, or a pair that the mirror exchanges. For readings whose end loop is a numb
 - **If a mirror pair counts as one outcome,** as PF5 is written, there are endlessly many. In 2 x 2 there is still
   only one, so there the size does have to be put in. And in 2 x 2 there is no pair, so again no hand.
 
+Orbits here are under the swap only. If whole orbits under L and R counted as one outcome too, there would be
+endlessly many in 2 x 2 as well. B1988 asks that a reading be returned by every history, so that is not meant.
+
 **So one outcome and an outcome with a hand exclude each other here.** A hand needs a pair, a pair needs size three or
 more, and from there on nothing stops at one. A hand found with an open end (P-902) is not touched by this: it is not
 in the outcome.
