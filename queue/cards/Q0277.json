@@ -5,7 +5,7 @@
  "commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c121_refile_q0271_bronze_moser_and_seeded_neck_asymptotics.md",
  "title": "High-precision 52-digit Bronze curved-Moser secular cancellation and explicitly seeded 5-term neck-spliced volume asymptotics across Golden, Silver, and Bronze (P-775, Q0030 computation split) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-24T20:42:37Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at f13885515: extended, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-24T20:42:37Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "c31ccd33c215cbaf96d4320f133269b9d6d37043f670b8914ef8ba93f5f7dd51"

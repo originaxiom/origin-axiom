@@ -5,7 +5,7 @@
  "commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c122_refile_q0273_b2015_mod243_new_fiber_ceiling.md",
  "title": "Exact algebraic proof of B2015 R2 at mod 243: abelian order-9 fiber kernel K, irreducible degree-36 new-fiber minimal polynomial, {-1, 0, +1} witness vector, and exact trace ceiling Delta_64 < 35^32 (Q0104 E3 split) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-24T20:42:37Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at f13885515: extended, post hoc, graded post hoc (covering none stated of the card's 1 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-24T20:42:37Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "7c045eb023c4db1531a90ac0d5858cde7cf693944868b92eb4d3f599e6f8ad24"
