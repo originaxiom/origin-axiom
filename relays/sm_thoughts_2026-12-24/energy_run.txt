@@ -1,0 +1,23 @@
+turn of the cube: none; at field off the generation has one hand
+   weight 16    (the count of states): lowest at {'off': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 0.8   (matter 20 times weaker): lowest at {'off': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 320   (matter 20 times stronger): lowest at {'off': [0.25, 0.289, 1.0, 4.0]} for M/L
+turn of the cube: a quarter; at field off the generation has one hand
+   weight 16    (the count of states): lowest at {'off': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 0.8   (matter 20 times weaker): lowest at {'off': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 320   (matter 20 times stronger): lowest at {'off': [0.25, 0.289, 1.0, 4.0]} for M/L
+turn of the cube: a third (the tick); at field off the generation has one hand
+   weight 16    (the count of states): lowest at {'centre +2/5 and centre -2/5': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 0.8   (matter 20 times weaker): lowest at {'centre +2/5 and centre -2/5': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 320   (matter 20 times stronger): lowest at {'centre +2/5 and centre -2/5': [0.25, 0.289, 1.0, 4.0]} for M/L
+turn of the cube: a half; at field off the generation has no hand
+   weight 16    (the count of states): lowest at {'centre +2/5 and centre -2/5': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 0.8   (matter 20 times weaker): lowest at {'centre +2/5 and centre -2/5': [0.25, 0.289, 1.0, 4.0]} for M/L
+   weight 320   (matter 20 times stronger): lowest at {'centre +2/5 and centre -2/5': [0.25, 0.289, 1.0, 4.0]} for M/L
+one state of matter alone, turn none: lowest at theta in [(0.25,)] | highest at [(0.0, 0.5)] (0 to 1/2, six shapes)
+one state of matter alone, turn a quarter: lowest at theta in [(0.0, 0.25, 0.5)] | highest at [(0.125, 0.375)] (0 to 1/2, six shapes)
+one state of matter alone, turn a third (the tick): lowest at theta in [(0.0, 0.5)] | highest at [(0.25,)] (0 to 1/2, six shapes)
+one state of matter alone, turn a half: lowest at theta in [(0.0, 0.5)] | highest at [(0.25,)] (0 to 1/2, six shapes)
+the tick, its own shape: energy at the centre's elements 0, 1, 2 fifths, less that at 0: [0.0, -1509915.17, -2050207.17]
+   hands on the tick at 1/5: tens 0, five-bar 0, the neutral state 1
+   hands on the tick at 2/5: tens 0, five-bar 0, the neutral state 1
