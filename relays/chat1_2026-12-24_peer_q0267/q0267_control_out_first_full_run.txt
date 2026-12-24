@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: False {'K_cusp^3 for L^12': True, 'block (0, 0) active': True, 'block (1, 0) active': True, '[A, A] left out': False}

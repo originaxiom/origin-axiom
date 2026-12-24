@@ -1,0 +1,18 @@
+  report: block (0, 0): sectors [26, 23, 23], tr H_1 [174, 129, 129], tr H_2 [174, 129, 129], tr K_skew^2 [0, 0, 0], tr K_skew^3 [0, 0, 0]
+  report: block (0, 1): sectors [24, 24, 24], tr H_1 [144, 144, 144], tr H_2 [144, 144, 144], tr K_skew^2 [0, 0, 0], tr K_skew^3 [0, 0, 0]
+  report: block (0, 2): sectors [24, 24, 24], tr H_1 [144, 144, 144], tr H_2 [144, 144, 144], tr K_skew^2 [0, 0, 0], tr K_skew^3 [0, 0, 0]
+  report: block (1, 0): sectors [24, 24, 24], tr H_1 [144, 144, 144], tr H_2 [144, 144, 144], tr K_skew^2 [0, 69984, 69984], tr K_skew^3 [0, 104976, -104976]
+  report: block (1, 1): sectors [24, 24, 24], tr H_1 [144, 144, 144], tr H_2 [144, 144, 144], tr K_skew^2 [0, 58320, 58320], tr K_skew^3 [0, -839808, 839808]
+  report: block (1, 2): sectors [26, 23, 23], tr H_1 [165, 138, 129], tr H_2 [165, 138, 129], tr K_skew^2 [0, 55404, 43740], tr K_skew^3 [0, -839808, 308367]
+  report: block (2, 0): sectors [24, 24, 24], tr H_1 [144, 144, 144], tr H_2 [144, 144, 144], tr K_skew^2 [0, 69984, 69984], tr K_skew^3 [0, 104976, -104976]
+  report: block (2, 1): sectors [26, 23, 23], tr H_1 [165, 129, 138], tr H_2 [165, 129, 138], tr K_skew^2 [0, 43740, 55404], tr K_skew^3 [0, -308367, 839808]
+  report: block (2, 2): sectors [24, 24, 24], tr H_1 [144, 144, 144], tr H_2 [144, 144, 144], tr K_skew^2 [0, 58320, 58320], tr K_skew^3 [0, -839808, 839808]
+  report: modulo 729: {'H': (2187, 27, [3, 3, 9]), 'Z': 59049, 'DA': 3, 'CZ': 729, 'Q': 6561, 'core': [3, 3, 9], 'lin': 243, 'fixed': 3, 'meet': 1, 'meetQ': 27}
+  report: the core: {'trivial': [74, 71, 71], 'fixed_points': (3, 3), 'le3': 27, 'nine': 54, 'types': {((23, 23, 26), (24, 24, 24), (24, 24, 24)): 9, ((23, 24, 25), (23, 24, 25), (23, 24, 25)): 18}, 'agree': True}
+DECISIVE: M1 holds: True
+DECISIVE: M2 holds: True
+DECISIVE: M3 holds: True
+DECISIVE: M4 holds: True
+DECISIVE: M5 holds: True
+DECISIVE: M6 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (M1 to M6): True

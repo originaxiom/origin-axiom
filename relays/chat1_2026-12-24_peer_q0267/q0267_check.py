@@ -27,8 +27,8 @@ THE CONDITION, written before the first run. The card holds where this seat chec
       order in its three 72-dimensional summands; the other 54 have three summands of type [23, 24, 25]; for the trivial one the sum is
       [74, 71, 71]. And C's trace on the whole bundle, from its fixed points on O_729, equals its trace on the core (this seat's cross-check of
       "C-free" for the other two parts).
-PLANTS: K_cusp^3 in place of L^12 (M2), the block (0, 0) called active (M4), the block (1, 0) called active (M4), [A, A] left out of the
-divisor in M5.
+PLANTS: K_cusp^3 in place of L^12 (M2), the block (0, 0) called active (M4), the block (1, 0) called active (M4), [C, A] left out of the
+divisor in M5. (The first full control left out [A, A] instead; that changes nothing, since [A, A] <= [C, Z(A)], so it was not caught.)
 """
 import itertools
 import os
@@ -280,7 +280,7 @@ def part_b(plant=None):
     ZA = Sub(T, E)
     CZ = Sub(T, [T.com(C, z) for z in ZA.basis])
     inside = all(CZ.has(d) for d in DA.basis)
-    Q = Sub(T, (DA.basis if plant != "noDA" else []) + CA)
+    Q = Sub(T, DA.basis + (CA if plant != "noCA" else []))
     while True:                                                               # <[A, A], [C, A]> is normal in A
         more = [o(g, d, inv(g)) for g in basis for d in Q.basis]
         if all(Q.has(q) for q in more):
@@ -300,7 +300,7 @@ def part_b(plant=None):
         core_inv == [3, 3, 9] and lin == 243 and fixed == 3 and HA.order // DH.order == 27 and meetQ == DH.order and meet <= DH.order and \
         HA.order * Sub(T, DA.basis + DH.basis).order // HD.order == DH.order and (52488 - 72 * lin, 72 * (lin - fixed), 72 * fixed) == (34992, 17280, 216)
     r["report"] = dict(H=r_h, Z=ZA.order, DA=DA.order, CZ=CZ.order, Q=Q.order, core=core_inv, lin=lin, fixed=fixed, meet=meet, meetQ=meetQ)
-    if plant == "noDA":
+    if plant == "noCA":
         return r
     # M6: the 81 characters of A / Q, each with three choices on C: 72-dimensional summands; the C-trace from the C-fixed points of O_27
     red = T3.perm(T.pts % 27)
@@ -452,7 +452,7 @@ class Cyclic:
 def main():
     if "--control" in sys.argv:
         got = {"K_cusp^3 for L^12": not part_a("collinear")["M2"], "block (0, 0) active": not part_a("flat")["M4"],
-               "block (1, 0) active": not part_a("inactive")["M4"], "[A, A] left out": not part_b("noDA")["M5"]}
+               "block (1, 0) active": not part_a("inactive")["M4"], "[C, A] left out": not part_b("noCA")["M5"]}
         print("CONTROL: each planted fault fails its line:", all(got.values()), got)
         return 1 if all(got.values()) else 0
     a, b = part_a(), part_b()
