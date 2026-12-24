@@ -1,0 +1,519 @@
+From f3d1d6fba4b615edb703feabe7cf09a214598fab Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Thu, 24 Dec 2026 20:14:11 +0000
+Subject: [PATCH] M154: Review 99's eight items on the queue's code (R99-1 to
+ R99-8), each with a test red before it
+
+---
+ CHANGELOG.md                     |  12 +++
+ PROGRESS_LOG.md                  |   7 ++
+ docs/views/CONTEXT_RECOVERY.md   |   2 +-
+ docs/views/THE_SPINE.md          |   3 +-
+ queue/README.md                  |   8 +-
+ scripts/queue/banking.py         |  18 ++++-
+ scripts/queue/baseline.py        |   4 +-
+ scripts/queue/land.py            |   4 +-
+ scripts/queue/offers.py          |   4 +-
+ scripts/queue/plants.py          |  10 ++-
+ scripts/seats/listen.py          |  38 ++++++---
+ tests/test_queue_banking_m105.py |   8 +-
+ tests/test_queue_review99.py     | 128 +++++++++++++++++++++++++++++++
+ tests/test_queue_settlements.py  |   4 +-
+ 14 files changed, 224 insertions(+), 26 deletions(-)
+ create mode 100644 tests/test_queue_review99.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 1450fa1fe..2524f7c90 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,17 @@
+ # Changelog
+ 
++## S308d REVIEW 99'S EIGHT ITEMS ON THE QUEUE'S CODE (B2060; R99-1 to R99-8; P-885; main's M154) (2026-12-24)
++
++- **R99-1** (`banking.py`): a verdict's check whose run could not happen (HEAVY: no sandbox, past the time limit, the hand-over of its directory failed) carries no
++  key, so the next round makes it again.
++- **R99-2** (`plants.py`): a peer-stage plant answered "extended, post hoc" counts, as not caught.
++- **R99-3, R99-4** (`banking.py`, `queue/README.md`): "below" stands before a bound and nothing else; a rounding alone, named in the correction's reason, is enough.
++- **R99-5** (`tests/test_queue_settlements.py`): the note is tested whatever the list holds.
++- **R99-6** (`listen.py`): the worklist's reminder comes six hours after it was last shown, a wake by the page alone counted as a showing.
++- **R99-7** (`land.py`, `offers.py`, `plants.py`, `baseline.py`): a flag that follows a flag is not taken as its value.
++- **R99-8** (`plants.py`): the runner's round comes every hour.
++- Test: `tests/test_queue_review99.py`, one per item, each red on the code before it.
++
+ ## S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)
+ 
+ - **B2060** (Review 99, `850bc8eab` to `9eab2b95f`): eight of nine plants caught, the one missed a ratio in the specification ledger; eighteen faults in main's own record corrected in place, dated; eight items to the builder. Items R98-1, R98-2, R98-3 and R98-5 closed.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 8c5ace3eb..d4dc146a0 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22421,3 +22421,10 @@
+ That leaves the question of where the three comes from. We have written an answer down and sealed it, and asked someone else without showing it.
+ 
+ 0 of 19.
++
++## 2026-12-24 — Eight small faults in the queue's code (S308d)
++
++**What happened.** The last review found eight faults in the programs that pass claims from one seat to another. The most telling: when a check could not
++be run at all, the queue remembered that as its answer and never tried again.
++
++**What changed.** All eight are mended, each with a test that failed before. No result about the object moved.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index d06b77fb9..02078ff82 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -136,6 +136,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S308d REVIEW 99'S EIGHT ITEMS ON THE QUEUE'S CODE (B2060; R99-1 to R99-8; P-885; main's M154) (2026-12-24)”
+ - “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
+ - “S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)”
+ - “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
+@@ -143,7 +144,6 @@
+ - “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
+ - “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
+ - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
+-- “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 4fd439e4e..f6658798f 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1626 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1627 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2034,4 +2034,5 @@
+ 
+ ## 2026-12-24
+ 
++- — `test_queue_review99.py`
+ - — `test_wave_census_m141.py`
+diff --git a/queue/README.md b/queue/README.md
+index b3d7f51a7..770f131f9 100644
+--- a/queue/README.md
++++ b/queue/README.md
+@@ -98,6 +98,8 @@
+ run whose absolute value is below the number the new line prints at that place; the bound is below 1 and is a number the
+ sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
+ the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
++*[2026-12-24, Review 99, R99-4: "at least one residual is bounded" was the rule before the next paragraph but one; since M107
++a correction may also round a tested number and bound nothing.]*
+ 
+ **The runner's lines kept (main's M110).** A rerun that fails on its decisive lines' count or hash keeps the lines the
+ runner printed (`decisive_lines`, under the rerun in `queue/checks/<card>.json`), and a residual-bound comparison keeps the
+@@ -109,8 +111,10 @@
+ run's own value rounds to it. A residual the sealed script printed and never tested may be printed as a bound the new
+ script tests: accepted when the sealed run's value lies below it. The reason names the printed value or the tolerance, or
+ the bound. The lines are compared as printed, their spaces squeezed, so the precision a number is printed to counts; the
+-word "below" may stand before a bound; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
+-or a name given a literal and compared), not one it merely prints. Everything else token for token.
++word "below" may stand before a bound, and before nothing else; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
++or a name given a literal and compared), not one it merely prints. Everything else token for token. **A rounding alone is
++enough** (Review 99, R99-4): a correction that rounds one tested number, named in its reason, and bounds no residual is
++accepted; one that changes nothing is not.
+ 
+ ## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
+ 
+diff --git a/scripts/queue/banking.py b/scripts/queue/banking.py
+index 8cb4729ff..d404151e3 100644
+--- a/scripts/queue/banking.py
++++ b/scripts/queue/banking.py
+@@ -202,7 +202,8 @@
+     except (main's M105) a number below a bound printed in its place that the sealed script tests (`tested`), and
+     (main's M107) a number the sealed script tests against a tolerance, printed to that tolerance's precision and rounding
+     to it, or a residual below a bound printed in its place that the new script tests (`added`); each of these two
+-    named in the correction's `reason`. The word "below" may stand before a bound. `tested` None reads no guard."""
++    named in the correction's `reason`. The word "below" may stand before a bound, and before nothing else (Review 99, R99-3).
++    A correction may round alone and bound nothing (R99-4). `tested` None reads no guard."""
+     if len(sealed_run) != n_sealed:
+         return ["the sealed script prints %d decisive lines on the runner; the verdict seals %d"
+                 % (len(sealed_run), n_sealed)], []
+@@ -217,6 +218,8 @@
+         below = False
+         for ta, tb in zip(a, b):
+             if ta == tb:
++                if below:                                       # Review 99 (R99-3): "n = 3" printed as "n = below 3"
++                    bad.append("line %d: \"below\" stands before %s, which is not printed as a bound" % (i, tb.strip()))
+                 below = False
+                 continue
+             if tb == ta + BELOW and _number(ta) is None:        # "worst " and "worst below ": the bound follows
+@@ -256,8 +259,10 @@
+                     bad.append("line %d: %s is printed as %s: not below it as a bound, and not its value to a tested "
+                                "tolerance's precision" % (i, ta, tb))
+             below = False
++        if below:                                               # the same fault at the line's end
++            bad.append("line %d: \"below\" stands before nothing" % i)
+     if not bad and not done:
+-        bad.append("no residual is printed as its bound: the new lines are the sealed script's own")
++        bad.append("no residual is printed as its bound and no number is rounded: the new lines are the sealed script's own")
+     return bad, done
+ 
+ 
+@@ -564,7 +569,8 @@
+                   allow_static=False, cached=None, run=True):
+     """{ok, verdict, reasons, rerun, key}: one banking seat's verdict on one card. `cached` is the check a past round made;
+     it is kept, and nothing is rerun, while the verdict, the seal, the expectation and the other seal's sighting are the
+-    same (main's M71 point 3: a filed seat's script runs once, not every round)"""
++    same (main's M71 point 3: a filed seat's script runs once, not every round). A check whose run could not happen (HEAVY)
++    carries no key, so the next round makes it again (Review 99, R99-1)"""
+     out = {"ok": False, "verdict": None, "reasons": [], "rerun": None}
+     ref, p = "origin/" + s["branch"], paths(cid)
+     found = {k: _at(root, ref, path) for k, path in p.items()}
+@@ -653,6 +659,8 @@
+         why = out["corrected"]["reason"]
+         a = RR.rerun(root, found["verdict"][0], PN._as_card({"script": sealed["script"], "decisive": sealed["decisive"]}),
+                      limit=limit, prefix=prefix, allow_static=allow_static, accept=lambda lines: [])
++        if a["status"] == "HEAVY":
++            out.pop("key", None)                  # Review 99 (R99-1): the sealed script's run could not happen here
+         if a["status"] != "REPRODUCED":
+             return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), the "
+                                       "sealed script cannot be rerun on the runner to compare with: %s" % (
+@@ -669,6 +677,10 @@
+         elif b.get("decisive_lines") is not None:
+             return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), it does "
+                                       "not hold: %s" % ("; ".join(first["reasons"]), "; ".join(b["reasons"]))])
++    # ADDED 2026-12-24 (Review 99, R99-1): a run that could not happen (no sandbox, past the time limit, the hand-over of its
++    # directory failed) says nothing of the verdict, and the key says only "sandbox"; it was kept, and never run again
++    if res["status"] == "HEAVY":
++        out.pop("key", None)
+     if res["status"] != "REPRODUCED":
+         # CHANGED 2026-11-29 (main's M99): a run that exited non-zero is refused with the rule it broke, said
+         e = next((EXITED.search(r) for r in res["reasons"] if EXITED.search(r)), None)
+diff --git a/scripts/queue/baseline.py b/scripts/queue/baseline.py
+index 50cee4f01..5e647457b 100644
+--- a/scripts/queue/baseline.py
++++ b/scripts/queue/baseline.py
+@@ -160,7 +160,9 @@
+ 
+ def main(argv):
+     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    # CHANGED 2026-12-24 (Review 99, R99-7): a value that is another flag is no value, as intake.py has it since Review 91
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
++        and not argv[argv.index(k) + 1].startswith("--") else None
+     missing = [k for k in ['--compare', '--draft', '--gates'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+     if missing:
+         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index 6898e16a6..143995790 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -658,7 +658,9 @@
+ 
+ def main(argv):
+     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    # CHANGED 2026-12-24 (Review 99, R99-7): a value that is another flag is no value, as intake.py has it since Review 91
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
++        and not argv[argv.index(k) + 1].startswith("--") else None
+     missing = [k for k in ['--at', '--landing', '--lock', '--queue-dir', '--source', '--suite', '--work'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+     if missing:
+         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+diff --git a/scripts/queue/offers.py b/scripts/queue/offers.py
+index 28c804a50..fd456139d 100644
+--- a/scripts/queue/offers.py
++++ b/scripts/queue/offers.py
+@@ -169,7 +169,9 @@
+ 
+ def main(argv, root=ROOT, moved=None):
+     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    # CHANGED 2026-12-24 (Review 99, R99-7): a value that is another flag is no value, as intake.py has it since Review 91
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
++        and not argv[argv.index(k) + 1].startswith("--") else None
+     missing = [k for k in ['--at', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+     if missing:
+         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+diff --git a/scripts/queue/plants.py b/scripts/queue/plants.py
+index 2241833b6..820175c9e 100644
+--- a/scripts/queue/plants.py
++++ b/scripts/queue/plants.py
+@@ -7,7 +7,7 @@
+ the format and the checks, never a plant: the builder does not see the ledger's contents (main's M54).
+ 
+ THE WORD "ROUND" (main's M76 point 3). The ledger's round is a batch of cards, not one run of the runner, which the queue's
+-README also calls a round and which comes every three hours. A ledger's round ends when every card it names has ended (its
++README also calls a round and which comes every hour. A ledger's round ends when every card it names has ended (its
+ status final: VERIFIED, RETURNED, REFUSED, WITHDRAWN, NOT_BANKED, RETURNED_AT_INTAKE); only then is its ledger opened.
+ 
+ EACH ROUND, in this order, all on main:
+@@ -251,7 +251,9 @@
+     return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+ 
+ 
+-PEERED = re.compile(r"the peer note on (\S+) at [0-9a-f]+: (reproduced|fault|extended), graded")
++# CHANGED 2026-12-24 (Review 99, R99-2): "extended, post hoc" (main's M106) added; a peer-stage plant answered so counted
++# neither way, and is a plant not caught. The pattern as it stood: (reproduced|fault|extended), graded
++PEERED = re.compile(r"the peer note on (\S+) at [0-9a-f]+: (reproduced|fault|extended(?:, post hoc)?), graded")
+ 
+ 
+ def _json(f):
+@@ -348,7 +350,9 @@
+ 
+ def main(argv):
+     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
+-    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
++    # CHANGED 2026-12-24 (Review 99, R99-7): a value that is another flag is no value, as intake.py has it since Review 91
++    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
++        and not argv[argv.index(k) + 1].startswith("--") else None
+     missing = [k for k in ['--measure', '--seal'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
+     if missing:
+         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)
+diff --git a/scripts/seats/listen.py b/scripts/seats/listen.py
+index 2dc6e6ec5..d27c7db9b 100644
+--- a/scripts/seats/listen.py
++++ b/scripts/seats/listen.py
+@@ -374,15 +374,22 @@
+     return items
+ 
+ 
+-def worklist_asks(items, now):
+-    """{key: line}: what the worklist adds to what wakes the seat: the set of things it owes, keyed so that a change wakes
+-    it, and so that the same set wakes it again once every REMIND_HOURS"""
++def worklist_asks(items, now, last=None):
++    """{key: line}: what the worklist adds to what wakes the seat: the set of things it owes. A change wakes it, and the
++    same set wakes it again REMIND_HOURS after it was last shown. `last` is what the listener remembers of that:
++    {"key": the set's key, "at": when it was shown}"""
+     owe = sorted((cid, kind) for cid, _v, kind, _w in items if kind != "nothing")
+     if not owe:
+         return {}
+     import hashlib
+     h = hashlib.sha256(json.dumps(owe).encode("utf-8")).hexdigest()[:16]
+-    return {"worklist:%s:%d" % (h, int(now // (REMIND_HOURS * 3600))):
++    # CHANGED 2026-12-24 (Review 99, R99-6): the key held the number of the fixed six-hour span `now` lies in, so a set shown
++    # just before a mark was shown again just after it. The key as it stood: "worklist:%s:%d" % (h, now // the hours)
++    key = "worklist:%s" % h
++    if isinstance(last, dict) and last.get("key") == key and isinstance(last.get("at"), (int, float)) \
++            and 0 <= now - last["at"] < REMIND_HOURS * 3600:
++        return {}
++    return {key:
+             "you owe %d thing(s) at banking: your worklist is below" % len(owe)}
+ 
+ 
+@@ -464,7 +471,7 @@
+         except (ValueError, AttributeError):
+             return {}
+     items = worklist(cards, entries, code, banking, routes, check_of)
+-    asks.update(worklist_asks(items, time.time()))
++    now = time.time()
+     mem = memory(cwd)
+     state_file = mem / ("%s.queue.json" % seat)
+     state, why = recall(state_file, {"shown": []})
+@@ -473,14 +480,25 @@
+     shown = state.get("shown")
+     if not isinstance(shown, list):
+         return 2, "the listener's memory cannot be read (%s): what it holds as shown is not a list" % state_file, None
+-    new = [k for k in sorted(asks) if k not in shown]
++    # CHANGED 2026-12-24 (Review 99, R99-6): when the worklist was last shown is remembered beside what was shown, and a wake
++    # by the page alone, which prints it too, counts as showing it
++    last = state.get("worklist")
++    due, key = worklist_asks(items, now, last), next(iter(worklist_asks(items, now)), None)
++    asks.update(due)
++    new = [k for k in sorted(asks) if k in due or k not in shown]
++
++    def remembers(keys):
++        keep = {"shown": sorted(k for k in keys if not k.startswith("worklist:"))}
++        if key or last:
++            keep["worklist"] = {"key": key, "at": now} if key else last
++        text = json.dumps(keep)
++        return None if peek else (lambda: state_file.write_text(text, encoding="utf-8"))
+     if not new:                                     # main's M105: the worklist goes with a wake the page alone makes
+-        return 3, (worklist_text(items) if items else ""), None
++        return 3, (worklist_text(items) if items else ""), (remembers(shown) if key else None)
+     rc, head, _ = git("rev-parse", "--short=9", ref, cwd=cwd)
+     text = "THE QUEUE ASKS SOMETHING OF YOU (%s, your code %s, the queue's branch at %s):\n" % (seat, code, head) + \
+         "\n".join("  " + asks[k] for k in new) + ("\n" + worklist_text(items) if items else "")
+-    remembered = json.dumps({"shown": sorted(set(shown) | set(asks))})
+-    return 0, text, (None if peek else (lambda: state_file.write_text(remembered, encoding="utf-8")))
++    return 0, text, remembers(set(shown) | set(asks))
+ 
+ 
+ def look_seat_and_queue(seat, cwd, remote, peek):
+@@ -496,7 +514,7 @@
+     # CHANGED 2026-12-01 (main's M105 point 1): a wake by the page alone carries the seat's banking worklist too. The line
+     # as it stood: text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2 if s2 == 0 else "") if x)
+     text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2) if x)
+-    both = [r for r in (r1 if s1 == 0 else None, r2 if s2 == 0 else None) if r]
++    both = [r for r in (r1 if s1 == 0 else None, r2) if r]      # r2 with the worklist's own showing too (Review 99, R99-6)
+     return 0, text, ((lambda: [r() for r in both]) if both else None)
+ 
+ 
+diff --git a/tests/test_queue_banking_m105.py b/tests/test_queue_banking_m105.py
+index 6a44f46dc..5264491de 100644
+--- a/tests/test_queue_banking_m105.py
++++ b/tests/test_queue_banking_m105.py
+@@ -181,8 +181,12 @@
+ def test_the_worklist_wakes_again_after_its_hours_and_rides_with_a_page_wake(tmp_path):
+     items = [("Q0003", "V1", "verdict", "its verdict, to open now"), ("Q0004", "V1", "nothing", "nothing now")]
+     h = L.REMIND_HOURS * 3600
+-    k1, k2, k3 = (set(L.worklist_asks(items, t)) for t in (10 * h + 1, 10 * h + h - 1, 11 * h + 1))
+-    assert k1 == k2 and k1 != k3 and len(k1) == 1                # the same within its hours, again after them
++    # CHANGED 2026-12-24 (Review 99, R99-6): the hours run from when the set was last shown, not from fixed marks. As it stood:
++    # k1, k2, k3 = the keys at 10 h + 1, 11 h - 1, 11 h + 1; k1 == k2 and k1 != k3
++    (key,) = L.worklist_asks(items, 11 * h - 1)
++    last = {"key": key, "at": 11 * h - 1}
++    assert L.worklist_asks(items, 11 * h + 1, last) == {}        # two seconds later, across a mark: nothing
++    assert L.worklist_asks(items, 12 * h - 2, last) == {} and set(L.worklist_asks(items, 12 * h - 1, last)) == {key}
+     assert L.worklist_asks([items[1]], 10 * h) == {}            # nothing owed wakes nothing
+     text = L.worklist_text(items)
+     assert text.splitlines()[0].endswith("(2 card(s); 1 owe something):")
+diff --git a/tests/test_queue_review99.py b/tests/test_queue_review99.py
+new file mode 100644
+index 000000000..2846ceec3
+--- /dev/null
++++ b/tests/test_queue_review99.py
+@@ -0,0 +1,128 @@
++"""Review 99's eight items on the queue's code (main's M154, B2060): R99-1 to R99-8, each red on the code before it."""
++import importlib.util
++import json
++import pathlib
++import re
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    return m
++
++
++TB, TP = _load("t_banking_r99", "tests/test_queue_banking.py"), _load("t_plants_r99", "tests/test_queue_plants.py")
++LQ = _load("t_listener_r99", "tests/test_seat_listener_queue.py")
++BK, P, L = TB.BK, TP.P, _load("listen_r99", "scripts/seats/listen.py")
++
++
++def _one_filed(tmp_path):
++    """a card at banking with both seals in and V1's verdict filed"""
++    repo, q, cid, g, seats = TB._at_banking(tmp_path)
++    commit, p = TB.IN.read_queue_dir(q)[0][cid]["commit"], BK.paths(cid)
++    for v, s in TB.SEATS.items():
++        data = TB._verdict(cid, commit, s["code"])
++        TB._put(repo, g, s["branch"], {p["seal"]: TB.hashlib.sha256(data).hexdigest() + "\n", p["expect"]: "twelve\n",
++                                       "bank/own.py": TB.OWN})
++    TB._round(repo, q, seats, "2026-11-26T15:00:00Z")
++    TB._put(repo, g, "seat/v1", {p["verdict"]: TB._verdict(cid, commit, TB.SEATS["V1"]["code"])})
++    return repo, q, cid, seats
++
++
++def test_r99_1_a_run_that_could_not_happen_is_not_kept(tmp_path, monkeypatch):
++    repo, q, cid, seats = _one_filed(tmp_path)
++    real, runs = BK.RR.rerun, []
++
++    def heavy_once(*a, **k):
++        runs.append(1)
++        return {"status": "HEAVY", "reasons": ["no sandbox can be made here"]} if len(runs) == 1 else real(*a, **k)
++    monkeypatch.setattr(BK.RR, "rerun", heavy_once)
++    got = [TB._round(repo, q, seats, at)[2][cid]["banking"]["V1"] for at in
++           ("2026-11-26T18:00:00Z", "2026-11-26T21:00:00Z", "2026-11-27T00:00:00Z")]
++    assert not got[0]["ok"] and "key" not in got[0] and "no sandbox" in got[0]["reasons"][0]
++    assert got[1]["ok"] and got[2]["ok"] and len(runs) == 2        # made again once, and the check that held is kept
++
++
++def test_r99_2_a_peer_stage_plant_answered_extended_post_hoc_counts_as_not_caught(tmp_path):
++    note = "the peer note on seat/p at 0123abc: %s, graded %s"
++    assert [P.PEERED.match(note % x).group(2) for x in (("fault", "re-derived"), ("extended", "reran"),
++                                                         ("extended, post hoc", "post hoc"))] == [
++        "fault", "extended", "extended, post hoc"]
++    assert P.PEERED.match(note % ("extended, later", "reran")) is None
++    # and in the measure: the peer has one plant and no catch
++    g = TP._repo(tmp_path / "r")
++    led = TP._ledger()
++    for plant in led["plants"]:
++        plant["stage"] = "peer"
++    raw = TP._seal(tmp_path / "r", g, led, at="2026-11-28T12:00:00+00:00")
++    TP._open(tmp_path / "r", g, led, raw, at="2026-11-28T18:00:00+00:00")
++    (tmp_path / "r" / "queue" / "SEAT_CODES.json").write_text(json.dumps({"codes": {"seat/p": "fam3-v1-high-01"}}))
++    q = TP._queue(tmp_path)
++    f = q / "cards" / "Q0001.json"
++    f.write_text(f.read_text().replace("fault, graded re-derived", "extended, post hoc, graded post hoc"))
++    assert P.measure(q, root=tmp_path / "r")["seats"] == {"fam3-v1-high-01": [0, 1]}
++
++
++def test_r99_3_below_stands_before_a_bound_and_nothing_else():
++    a = ["DECISIVE: worst change 1.3e-15, n = 3"]
++    f = lambda line: BK.bound_problems(a, [line], 1, {1e-12})[0]
++    assert f("DECISIVE: worst change below 1e-12, n = 3") == []
++    assert f("DECISIVE: worst change below 1e-12, n = below 3") == [
++        "line 1: \"below\" stands before 3, which is not printed as a bound"]
++    assert any("which is not printed as a bound" in w for w in f("DECISIVE: worst change below 1.3e-15, n = 3"))
++
++
++def test_r99_4_a_rounding_alone_is_accepted_when_disclosed_and_the_readme_says_so():
++    a, b = ["DECISIVE: top 32.172564245815, n = 4"], ["DECISIVE: top 32.172564246, n = 4"]
++    bad, done = BK.bound_problems(a, b, 1, {1e-9}, set(), "top printed to 9 decimals, the tolerance 1e-9")
++    assert bad == [] and len(done) == 1 and "rounds to" in done[0]
++    assert BK.bound_problems(a, b, 1, {1e-9}, set(), "tidied")[0] != []
++    assert BK.bound_problems(a, a, 1, {1e-9}, set(), "tidied")[0] != []
++    readme = re.sub(r"\s+", " ", (ROOT / "queue" / "README.md").read_text(encoding="utf-8"))
++    assert "**A rounding alone is enough** (Review 99, R99-4)" in readme
++
++
++def test_r99_5_the_settlements_note_is_tested_whatever_the_list_holds():
++    text = (ROOT / "tests" / "test_queue_settlements.py").read_text(encoding="utf-8")
++    assert not re.search(r'assert isinstance\(d\["note"\], str\) and .* or ', text)
++
++
++def test_r99_6_the_reminder_comes_its_hours_after_the_worklist_was_last_shown(tmp_path, monkeypatch, capsys):
++    origin, clone = LQ._setup(tmp_path)
++    LQ._write_queue(origin, {"Q0003": LQ._card("Q0003", "AT_BANKING", LQ.OTHER, [
++        ("FILED", ""), ("PEERED", ""), ("AT_BANKING", "to banking")])})
++    h, clock = L.REMIND_HOURS * 3600, [0.0]
++    monkeypatch.setattr(L.time, "time", lambda: clock[0])
++
++    def look(t):
++        clock[0] = t
++        rc = L.main(["--seat", "x", "--once", "--repo", str(clone)])
++        return rc, capsys.readouterr().out
++    assert look(100 * h - 60)[0] == 0                              # the page and the worklist, just before a fixed mark
++    assert look(100 * h + 60)[0] == 3                              # across the mark: silent; it was shown again before
++    (origin / "docs" / "seats" / "x.md").write_text("# x\n\n## Messages from main\n\n### M2 — a day — again\n\nmore\n",
++                                                    encoding="utf-8")
++    LQ._git(origin, "commit", "-q", "-am", "M2")
++    rc, out = look(100 * h + 3600)                                 # the page alone wakes it, and shows the worklist too
++    assert rc == 0 and "YOUR BANKING WORKLIST" in out
++    assert look(101 * h + 60)[0] == 3                              # so the hours run from that showing
++    rc, out = look(101 * h + 3600)
++    assert rc == 0 and "you owe 1 thing(s) at banking" in out
++    assert look(101 * h + 3700)[0] == 3
++
++
++def test_r99_7_a_flag_that_follows_a_flag_is_not_its_value(capsys):
++    for rel, argv in (("land", ["--landing", "--at"]), ("offers", ["--queue-dir", "--all"]), ("plants", ["--seal", "--check"]),
++                      ("baseline", ["--compare", "--check"])):
++        assert _load("cmd_r99_" + rel, "scripts/queue/%s.py" % rel).main(argv) == 2, (rel, argv)
++        assert "%s needs a value" % argv[0] in capsys.readouterr().err, rel
++
++
++def test_r99_8_the_plant_ledger_says_how_often_the_runner_runs():
++    cron = re.search(r'cron: "(\S+) (\S+) ', (ROOT / ".github" / "workflows" / "intake.yml").read_text(encoding="utf-8"))
++    assert cron.group(2) == "*" and "which comes every hour" in re.sub(r"\s+", " ", P.__doc__)
+diff --git a/tests/test_queue_settlements.py b/tests/test_queue_settlements.py
+index 6b3062169..91c5e13f5 100644
+--- a/tests/test_queue_settlements.py
++++ b/tests/test_queue_settlements.py
+@@ -109,5 +109,7 @@
+ 
+ def test_main_s_file_is_on_main_in_its_form():
+     d = json.loads((ROOT / "queue" / "SETTLEMENTS.json").read_text(encoding="utf-8"))
+-    assert isinstance(d["note"], str) and d["settlements"] == [] or all(tuple(sorted(s)) == IN.SETTLE_KEYS for s in d["settlements"])
++    # CHANGED 2026-12-24 (Review 99, R99-5): `A and B or C` never tested the note once the list was not empty
++    assert isinstance(d["note"], str)
++    assert all(tuple(sorted(s)) == IN.SETTLE_KEYS for s in d["settlements"])
+     assert IN.read_settlements(ROOT / "queue" / "SETTLEMENTS.json")[1] == []
+-- 
+2.43.0
+
