@@ -1,0 +1,50 @@
+{
+  "E3_mod243_new_fiber_exact_ceiling": {
+    "K_fiber_orbit_sizes": [
+      9
+    ],
+    "K_is_abelian": true,
+    "K_order": 9,
+    "K_preserves_mod81_fibers": true,
+    "cos_pi9_gt_15_over_16_sturm_proved": true,
+    "delta_u32_bit_length": 164,
+    "delta_u32_lt_35_pow_32": true,
+    "f_new_x_deg36_irreducible_over_Q": true,
+    "g_new_v_coeffs": [
+      1,
+      -63,
+      1809,
+      -31359,
+      366453,
+      -3053187,
+      18711432,
+      -85809456,
+      296843940,
+      -775628381,
+      1524253446,
+      -2231533503,
+      2396964081,
+      -1846648809,
+      986438304,
+      -346325130,
+      72709677,
+      -7444224,
+      180361
+    ],
+    "g_new_v_irreducible_over_Q": true,
+    "sturm_roots_above_bracket": 0,
+    "sturm_roots_in_bracket": 1,
+    "u_max_sturm_bracket_num_10e13": [
+      321725642458145,
+      321725642458146
+    ],
+    "witness_exact_Z_kernel_vanishes": true,
+    "witness_z0_max_abs": 1,
+    "witness_z0_nnz_in_tau_plus": 38,
+    "witness_z0_nonzero": true,
+    "witness_z0_zero_on_all_108_mod81_fibers": true
+  },
+  "card": "AGY-C117",
+  "refiles": "Q0104",
+  "score": "0 of 19"
+}
