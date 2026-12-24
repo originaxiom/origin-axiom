@@ -1,0 +1,12 @@
+  report: order of K: 9 | classes and swap blocks: (972, 974, 108, 110, 513, 459)
+  report: D has 164 bits; D^(1/32) = 34.6291
+  report: factors (degree, power) of g_new and f_new; roots between the bounds and above: ([[(18, 1)], [(36, 1)]], (1, 0))
+  report: the kernel in the 513 block (the card says 18): {'kernel': 36, 'exact': True, 'witness': True, 'classes': 108}
+  report: the new part in floating point: {'dimension': 5184, 'error': '7e-13', 'multiplicity': 2, 'next_below': 0.0227, 'cube_root_sectors_below': 2.836}
+DECISIVE: C1 holds: True
+DECISIVE: C2 holds: True
+DECISIVE: C3 holds: True
+DECISIVE: C4 holds: True
+DECISIVE: C5 holds: True
+DECISIVE: C6 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (C1 to C6): True

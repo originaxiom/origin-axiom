@@ -25,6 +25,9 @@ THE CONDITION (definitions are the card's; u = x^2 = 4 v). The card holds where 
       but for its multiplicity; the new parts on which C is a cube root of unity stay below 3.
 THE FIRST RUN is kept: C5 failed there by a slip of this script, which scaled every row of the kernel by 12, so that the reduced vectors were 12 times too
 long. Mended after that run; so the note is graded post hoc.
+  C7. (Added after the second run, which is kept.) The same exactly, for the functions fixed by C: the kernel makes the root a double eigenvalue of S, and the
+      256th powers of the other 828 new eigenvalues, by an exact trace less twice the power sum of the roots of 4 g_new, add up to less than the
+      root's own. So every other new eigenvalue of S is smaller. (The card's bound D < 35^32 leaves room for one between 32.18 and 34.6.)
 REPORTED, no condition: the dimension of the kernel of g_new(S/4) in the 513 block, which the card gives as 18.
 PLANTS: the last coefficient 180360 (C4 or C5); the cube left out in K (C1); the ceiling 32 for 35 (C3); C's cube root sectors called half as large (C6).
 NOT CHECKED: the card's code, control, countercheck and seals; what B2015 says.
@@ -133,20 +136,21 @@ def primes_below(n, k):
     return out
 
 
-def trace32(S):
-    """tr S^32 exactly: S has entries >= 0 and row sums 36, so 0 <= tr < 972 x 36^32 < 2^176; nine primes below 2^21, products in float64 exact"""
-    ps = primes_below(1 << 21, 9)
+def trace32(S, e=5):
+    """tr S^(2^e) exactly: S has entries >= 0 and row sums 36, so 0 <= tr < 972 x 36^(2^e); primes just below 2^21, products in float64 exact"""
+    bits = 10 + int(5.17 * 2 ** e) + 1
+    ps = primes_below(1 << 21, bits // 20 + 1)
     res = []
     for p in ps:
         A = (S % p).astype(np.float64)
-        for _ in range(5):
+        for _ in range(e):
             A = np.mod(A @ A, p)                                             # 972 x (2^21)^2 < 2^52
         res.append(int(np.trace(A)) % p)
     x, m = 0, 1
     for p, r in zip(ps, res):
         x += m * ((r - x) * pow(m, -1, p) % p)
         m *= p
-    assert m > 1 << 176
+    assert m > 1 << bits
     return x
 
 
@@ -178,6 +182,19 @@ def c4(G):
     lo, hi = F(LOW, 4 * DEN), F(HIGH, 4 * DEN)
     counts = (changes(lo) - changes(hi), changes(hi) - changes(None))
     return ok and counts == (1, 0), (irr, counts)
+
+
+def c7(X5, X4, kernel):
+    """exact: what the other new eigenvalues of S add up to, in 256th powers, against the root's"""
+    e = 8
+    n = 2 ** e
+    D = trace32(X5.S, e) - trace32(X4.S, e)
+    c = [G[i] * 4 ** i for i in range(19)]                                   # the monic polynomial of u = 4 v
+    p = [18]
+    for k in range(1, n + 1):                                                # Newton's identities
+        p.append(-(sum(c[i] * p[k - i] for i in range(1, min(k, 19))) + (k * c[k] if k <= 18 else 0)))
+    rest = D - 2 * p[n]
+    return kernel == 36 and 0 <= rest * DEN ** n < LOW ** n, round(rest * DEN ** n * 10 ** 6 // LOW ** n / 10 ** 6, 4)
 
 
 def block(X):
@@ -305,11 +322,13 @@ def main():
     print("  report: factors (degree, power) of g_new and f_new; roots between the bounds and above:", a4[1])
     print("  report: the kernel in the 513 block (the card says 18):", a5[1])
     print("  report: the new part in floating point:", a6[1])
+    a7 = c7(X5, X4, a5[1]["kernel"])
+    print("  report: the other new eigenvalues' 256th powers, over the root's:", a7[1])
     print("  time: %d s" % (time.time() - t0), file=sys.stderr)
-    r = {"C1": a1[0], "C2": a2[0], "C3": 32 ** 32 < D < 35 ** 32 and D.bit_length() == 164, "C4": a4[0], "C5": a5[0], "C6": a6[0]}
+    r = {"C1": a1[0], "C2": a2[0], "C3": 32 ** 32 < D < 35 ** 32 and D.bit_length() == 164, "C4": a4[0], "C5": a5[0], "C6": a6[0], "C7": a7[0]}
     for k, v in r.items():
         print("DECISIVE: %s holds: %s" % (k, bool(v)))
-    print("DECISIVE: VERDICT: the card holds where this seat checks it (C1 to C6): %s" % all(r.values()))
+    print("DECISIVE: VERDICT: the card holds where this seat checks it (C1 to C7): %s" % all(r.values()))
     return 0
 
 
