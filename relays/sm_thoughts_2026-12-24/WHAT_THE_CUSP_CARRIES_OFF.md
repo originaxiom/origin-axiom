@@ -44,4 +44,4 @@ That changes in two cases. If Spin(10) is gauged, the sixteen hold no singlet wi
 
 ## What I do not know
 
-Whether this cusp has a silent end, and what it looks like. One picture, not computed: a wall on which the doublet's own direction winds once around, as at the core of a monopole. And nothing here says three.
+Whether this cusp has a silent end, and what it looks like. *[Added 23:04 UTC: it has one, two special points: B2064, and this seat's own answer in `m99_opened/HOW_THE_END_CLOSES.md`. There the numbers of the single states are spoiled at the points themselves, by fields that do not feel each other; no force between them is needed.]* One picture, not computed: a wall on which the doublet's own direction winds once around, as at the core of a monopole. And nothing here says three.

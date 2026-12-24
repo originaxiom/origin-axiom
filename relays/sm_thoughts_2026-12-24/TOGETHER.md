@@ -40,7 +40,7 @@ Three inputs of B2063 (which group, that the five is an index, that the sign is 
 That is not derived. On a single run it need not be off exactly. Take the quarter turn and a hypercharge field that turns Q by phi, on a run that leaves the cube unturned. The five hands are the signs of cos 2 pi k phi for k = 1, 2, 3, 4 and 6. They are never all negative, and they are all positive just for |phi| < 1/24. Done
 three times, the run needs |3 phi| < 1/24, so each threefold repetition divides the room by three, and only phi = 0 is whole on all of them. (By hand; the script agrees.)
 
-Whether the energy also prefers the field to be off I have not computed. That is the question I would seal next: along the path from the moves' own matrices to 1, where is the energy lowest? *[Added 21:58 UTC: I take this question back; see section 6.]* *[Added 22:15 UTC: what the forces left over can bear is a better answer than energy, and it covers every field of SU(5): `WHAT_THE_CUSP_CARRIES_OFF.md`, section 2.]*
+Whether the energy also prefers the field to be off I have not computed. That is the question I would seal next: along the path from the moves' own matrices to 1, where is the energy lowest? *[Added 21:58 UTC: I take this question back; see section 6.]* *[Added 22:15 UTC: what the forces left over can bear is a better answer than energy, and it covers every field of SU(5): `WHAT_THE_CUSP_CARRIES_OFF.md`, section 2.]* *[Added 23:04 UTC: and with the end closed by the least axis, off is the only field that leaves the hands balanced: `THE_TABLE_READ.md`.]*
 
 ## 5. Another way, tried and dropped
 

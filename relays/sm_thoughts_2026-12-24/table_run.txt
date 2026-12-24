@@ -1,0 +1,18 @@
+1. no turn   least axis 1: closes at ['1/4', '3/4']; with a hand at ['1/4', '3/4'] | with three times that axis a hand also at ['1/12', '1/4', '5/12']
+1. a quarter least axis 2: closes at ['0', '1/4', '1/2', '3/4']; with a hand at ['1/4', '3/4'] | with three times that axis a hand also at ['1/6', '1/4', '1/3']
+1. a third   least axis 3: closes at ['1/12', '1/4', '5/12', '7/12', '3/4', '11/12']; with a hand at ['1/4', '3/4'] | with three times that axis a hand also at ['7/36', '1/4', '11/36']
+2. l not +-1: T has no diagonal, its trace at both points is at most 0.0e+00; l = +1: the two points have opposite signs (spin's l is -1), sum 0; l = -1: equal signs, sum 2 (units of a half)
+   states of two records in SU(2) with trace of l equal to -2, on a grid of traces: [(0.0, 0.0, 0.0)]
+3. LP       turn of order 3; group with T off: order 1, abelian part 1; parities kept: 0
+3. LLP      turn of order 4; group with T off: order 2, abelian part 2; parities kept: 1
+3. LPLPLP   turn of order 1; group with T off: order 8, abelian part 4; parities kept: 3
+3. LLLP     turn of order 3; group with T off: order 3, abelian part 3; parities kept: 0
+3. LPLPLLP  turn of order 4; group with T off: order 6, abelian part 6; parities kept: 1
+3. LLLLP    turn of order 2; group with T off: order 4, abelian part 4; parities kept: 1
+   one parity: the five splits as [(5, 0), (3, 2), (1, 4)] | all three parities (three ticks), pieces of the five on 1 and on the three parities, by type: {(0, 3, 1, 1): 3, (1, 4, 0, 0): 3, (1, 2, 2, 0): 3, (2, 1, 1, 1): 1, (3, 2, 0, 0): 3, (5, 0, 0, 0): 1}
+4. no turn   axis 1: classes of fields that close 3; whole 1; empty 0; whole ones: [('0', '0', '0', '0', '0')]
+4. no turn   axis 3: classes of fields that close 42; whole 2; empty 0; whole ones: [('0', '0', '0', '0', '0'), ('0', '0', '0', '1/6', '5/6')]
+4. a quarter axis 2: classes of fields that close 14; whole 1; empty 0; whole ones: [('0', '0', '0', '0', '0')]
+4. a quarter axis 6: classes of fields that close 364; whole 2; empty 0; whole ones: [('0', '0', '0', '0', '0'), ('0', '0', '0', '1/12', '11/12')]
+4. a third   axis 3: classes of fields that close 42; whole 1; empty 0; whole ones: [('0', '0', '0', '0', '0')]
+4. a third   axis 9: classes of fields that close 1463; whole 2; empty 0; whole ones: [('0', '0', '0', '0', '0'), ('0', '0', '0', '1/18', '17/18')]
