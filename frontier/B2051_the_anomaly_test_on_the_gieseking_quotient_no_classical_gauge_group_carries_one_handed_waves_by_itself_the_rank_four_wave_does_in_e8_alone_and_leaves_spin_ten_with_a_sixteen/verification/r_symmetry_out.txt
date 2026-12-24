@@ -1,0 +1,26 @@
+on the exact holonomy: R b R^-1 = abABaaB off by 2e-15; R R l = +-1 off by 4e-15
+  2''|2   rank  2  kept by R; c = -1 (off by 3e-15); on U (dim 0) |VX + XV| = 0e+00
+  2'|3    rank  2  kept by R; c = -1 (off by 3e-15); on U (dim 0) |VX + XV| = 0e+00
+  2|0     rank  2  kept by R; c = -1 (off by 3e-15); on U (dim 0) |VX + XV| = 0e+00
+  1''|13  rank  4  kept by R; c = -1 (off by 1e-09); on U (dim 2) |VX + XV| = 2e-10
+  1''|14  rank  4  kept by R; c = -1 (off by 2e-09); on U (dim 2) |VX + XV| = 8e-10
+  1'|14   rank  4  kept by R; c = -1 (off by 2e-09); on U (dim 2) |VX + XV| = 8e-10
+  1'|8    rank  4  kept by R; c = -1 (off by 5e-12); on U (dim 2) |VX + XV| = 4e-13
+  1|19    rank  4  kept by R; c = -1 (off by 2e-09); on U (dim 2) |VX + XV| = 9e-10
+  2''|59  rank 10  kept by R; c = -1 (off by 4e-09); on U (dim 0) |VX + XV| = 0e+00
+  2''|62  rank 10  kept by R; c = -1 (off by 9e-09); on U (dim 8) |VX + XV| = 4e-09
+  2''|63  rank 10  kept by R; c = -1 (off by 5e-09); on U (dim 0) |VX + XV| = 0e+00
+  2'|66   rank 10  kept by R; c = -1 (off by 5e-09); on U (dim 0) |VX + XV| = 0e+00
+  2'|69   rank 10  kept by R; c = -1 (off by 1e-08); on U (dim 8) |VX + XV| = 5e-09
+  2'|70   rank 10  kept by R; c = -1 (off by 5e-09); on U (dim 0) |VX + XV| = 0e+00
+  2|23    rank 10  kept by R; c = -1 (off by 8e-09); on U (dim 0) |VX + XV| = 0e+00
+  2|24    rank 10  kept by R; c = -1 (off by 3e-13); on U (dim 0) |VX + XV| = 0e+00
+  2|25    rank 10  kept by R; c = -1 (off by 1e-09); on U (dim 8) |VX + XV| = 4e-10
+  3|19    rank 12  kept by R; c = -1 (off by 2e-09); on U (dim 6) |VX + XV| = 1e-09
+  1''|143 rank 20  kept by R; c = -1 (off by 4e-09); on U (dim 2) |VX + XV| = 1e-11
+  1''|146 rank 20  kept by R; c = -1 (off by 9e-09); on U (dim 2) |VX + XV| = 8e-10
+  1'|130  rank 20  kept by R; c = -1 (off by 3e-08); on U (dim 2) |VX + XV| = 8e-09
+  1'|146  rank 20  kept by R; c = -1 (off by 9e-09); on U (dim 2) |VX + XV| = 8e-10
+  1|163   rank 20  kept by R; c = -1 (off by 9e-09); on U (dim 2) |VX + XV| = 4e-09
+  3|163 = Sym^2(2|0) x (1|163) (characters off by 2e-15), so its c is c(2|0)^2 c(1|163) = -1
+23 bundles checked directly, all with c = -1 and the two lifts anticommuting on U: yes

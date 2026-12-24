@@ -1,0 +1,1 @@
+small: 46 ordered pairs with 3|163: walls counted alike on 46; S alike on 18 of the 18 without a wall; largest W 408, smallest gap 1.00; 60 s

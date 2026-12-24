@@ -61,4 +61,5 @@ chirality test rests on this theorem and on a premise it puts in, and agy-002 fo
 
 ## What it leaves
 
-What selects one level (card W-G5); fork FK2, the author's, on which the chirality reading bears.
+What selects one level (card W-G5); fork FK2, on which the chirality reading bears. *[2026-12-24: this line first called FK2
+the author's. GENESIS has carried both manifolds since v1.65, and the fork is decided by computation (P-892).]*

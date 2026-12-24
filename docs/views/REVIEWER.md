@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1747** |
-| words of findings prose | **1,614,210** |
+| research arcs with findings | **1748** |
+| words of findings prose | **1,616,492** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1747** (100.0 %) |
+| arcs carrying an authored verdict | **1748** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1238 |
+| PROVED | 1239 |
 | NEGATIVE | 390 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2050`** (880 words, 0 locks)  
-“THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cusp's signs, by the index theorem on the Gieseking quotient; so the protected waves are where the characters say, at least 24 at level 8 and 48 at level 16 with no solver”  
-`B2050_the_mirrors_index_is_a_theorem_on_the_figure_eight_the_mirrors_trace_on_the_zero_modes_is_minus_half_the_cusps_sign_sum_so_the_protected_waves_are_where_the_characters_say/FINDINGS.md`
+**PROVED — `B2051`** (2261 words, 0 locks)  
+“THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none between them; for SU(N), SO(N) and Sp(N) of any rank, adjoint zero modes free of gauge and gauge-gravity anomalies are never one-handed; with the rank-4 wave of level 8 as an SU(4) background exactly one simple group gives matter that is one-handed and consistent, E8, leaving Spin(10) with a 16, where the figure-eight itself leaves Spin(11) with both hands; the first wave gives none in any simple group of rank up to 8; no family is identified and no number compared”  
+`B2051_the_anomaly_test_on_the_gieseking_quotient_no_classical_gauge_group_carries_one_handed_waves_by_itself_the_rank_four_wave_does_in_e8_alone_and_leaves_spin_ten_with_a_sixteen/FINDINGS.md`
 
 **NEGATIVE — `B2049`** (727 words, 0 locks)  
 “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons have no hierarchy of their own at levels 5 to 30”  

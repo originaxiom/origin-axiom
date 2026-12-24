@@ -22353,3 +22353,11 @@ check those flows by two routes.
 **Why it matters.** The count is as solid as a count can be. The open question has moved to what the hands mean for charges, and a test of internal consistency, with no data in it, can decide it.
 
 0 of 19.
+
+## 2026-12-24 — Can the one-handed waves carry charges? (S307w)
+
+**What happened.** On the smaller, unorientable partner of the knot's space each steady wave has one hand. We asked whether such waves can carry charges without the theory contradicting itself. With the ordinary families of symmetry groups, of any size, they never can. With one exceptional group, E8, and one particular wave, they can, and what is left has the charges of one family of matter. The group was put in by hand; the knot does not supply it.
+
+**Why it matters.** It says exactly what would have to be added, and that the choice between the two spaces is not idle: on the knot's own space the same wave comes with both hands.
+
+0 of 19.

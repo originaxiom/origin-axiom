@@ -1,0 +1,28 @@
+{
+ "id": "B2051",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2046",
+  "B2050"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the builder's chirality test (harvest row 2142): the quotient's hands, and this test named as the next step",
+  "agy-exp's M88 (harvest row 2144): the second symmetry R and its sign -1 on every protected bundle, from which the balance on U is proved here; and its M87 (row 2141), the conjugate pairs",
+  "agy-002's M112 (harvest row 2143): the conjugate lift's turn of S and conj(X) = -X on the self-conjugate bundles, by its own level-8 engine; the symplectic reality condition of seven dimensions; and its M108 (row 2137)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the Gieseking quotient of the figure-eight; a compact simple gauge group put in by hand in seven dimensions, the fermion in its adjoint, one wave as the flat background",
+  "object": "the net hands and the four-dimensional gauge and gauge-gravity anomalies of the zero modes",
+  "reach": "class",
+  "hypotheses": "the builder's seven-dimensional premise and a reflection squaring to +1; T-MIRRORS-INDEX, no wall; the exceptional table for the standard SU(4) of 1 x 19 and the standard SU(2) of 2 x 0 only; the seven-dimensional theory's own anomaly not examined"
+ },
+ "claim_one_line": "THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none between them; for SU(N), SO(N) and Sp(N) of any rank, adjoint zero modes free of gauge and gauge-gravity anomalies are never one-handed; with the rank-4 wave of level 8 as an SU(4) background exactly one simple group gives matter that is one-handed and consistent, E8, leaving Spin(10) with a 16, where the figure-eight itself leaves Spin(11) with both hands; the first wave gives none in any simple group of rank up to 8; no family is identified and no number compared",
+ "weave_or_thread": "thread (m004)"
+}

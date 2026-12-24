@@ -1,5 +1,11 @@
 # Changelog
 
+## S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)
+
+- **B2051** (PROVED, conditional on what it puts in: seven dimensions, a simple gauge group, adjoint matter, one wave as background; data-free). A lemma: the net hand between two bundles is a linking number of their cusps' angles; two protected waves have none between them. A theorem: for SU(N), SO(N) and Sp(N) of any rank and any flat background, adjoint zero modes free of gauge and gauge-gravity anomalies come in both hands. A table: with the rank-4 wave 1 x 19 as an SU(4) background, E8 alone among the simple groups gives one-handed, consistent matter, a 16 of Spin(10); E6, E7 and F4 do not; the first wave gives none up to rank 8. On the figure-eight itself the same background leaves Spin(11) and both hands. No family identified, no number compared, not yet checked by another seat.
+- Registry rows T-CUSP-LINKING and T-CLASSICAL-BOTH-HANDS; the law map's row; P-892 (b) annotated; B2050's line on FK2 put right. Notes M113 (agy-002: break it), M139 (the web seat: the seven-dimensional theory's own anomaly), M149 (the builder), M89 (agy-exp: the bundles on the other side of the sign).
+- **agy-002's M112** (harvest row 2143) and **agy-exp's M88** (row 2144) registered, pins moved: the reality condition of seven dimensions; the two free mirrors, and the sign that proves the lemma's second half. Main's line in M88 and M112 that a self-conjugate bundle carries no asymmetry of charge is corrected: it holds on the figure-eight and not on the quotient.
+
 ## S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)
 
 - **agy's AGY-L5** (harvest row 2140): blind to B2045 and M141, all 1,148 irreducible bundles of the level-8 group times 2T evaluated; the 18 mirror-fixed bundles pinned at zero under every turn match B2046's 18 new protected waves by rank and self-conjugacy, checked by main in the seat's results file: a fourth route to the count.

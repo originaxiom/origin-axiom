@@ -38,8 +38,8 @@
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1747 |
-| … PROVED | 1238 |
+| arcs with a verdict file | 1748 |
+| … PROVED | 1239 |
 | … NEGATIVE | 390 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -49,13 +49,14 @@
 | … “OWNER” | 0 |
 | … “DONE” | 559 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2142 |
+| harvest rows (the last number) | 2144 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2051 | PROVED | “THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none…” |
 | B2050 | PROVED | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cus…” |
 | B2049 | NEGATIVE | “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.10…” |
 | B2048 | NEGATIVE | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a…” |
@@ -67,7 +68,6 @@
 | B2042 | PROVED | “THE WAVES OF SQRT2 AND SQRT6 EXIST, AND FOUR WAVES AT LEVEL 4 COME FROM NO HECKE CHARACTER (PROVED for its checks; numerical; data-free): theta series of Hecke characters of K(sqrt2) and K(sqrt-2) with conductor 4 obey…” |
 | B2041 | PROVED | “AT THE NEXT LEVEL OF THE PRIME 2, EIGHT OF 140 SMALL BUNDLES CARRY WAVES, TEN IN ALL (PROVED for its checks, numerical; data-free): the figure-eight's group maps onto a group of order 320 in SL(2, Z[w]/4), with 20 irred…” |
 | B2040 | PROVED | “THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks; data-free): the zero mode of the figure-eight's Dirac operator in the doublet of 2T with the meridian's sign has the coefficient ∣kappa∣^…” |
-| B2039 | PROVED | “ON A SPACE WITH NO MIRROR, DIRAC EIGENVALUES COME WITHOUT THEIR PARTNERS (PROVED for its checks, numerical; data-free; the agy lane's result, recomputed on m015): +1.56475, +3.05757 and -3.67180 in one spin structure an…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -118,6 +118,7 @@
 
 ## The last landings (CHANGELOG)
 
+- “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
 - “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
 - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
 - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
@@ -125,11 +126,10 @@
 - “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
 - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
 - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
-- “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S307v).** agy's blind level-8 census finds B2046's 18 protected waves by rank and self-conjugacy (a fourth route to the count); agy-exp's M87 tables their hands (9 conjugate pairs, 6 self-conjugate, four signs the knot's group leaves free); the web seat finds nothing on the record that selects a level (A148). P-892 opens the Gieseking branch's hands, to be decided by computation: the anomaly test, what dropping SE2 breaks, the other mirrors, growth over the tower.”
+“LATEST (2026-12-24, S307w, with B2051 (PROVED, conditional on a gauge group put in)).** The anomaly test on the Gieseking quotient: no classical gauge group of any rank carries one-handed adjoint waves by itself; with the rank-4 wave of level 8 as background exactly one simple group does, E8, leaving Spin(10) with a 16; the first wave gives none up to rank 8. Not checked by another seat yet (M113); the seven-dimensional theory's own anomaly is carded (M139).”
 
 ## Completeness (nothing skipped silently)
 

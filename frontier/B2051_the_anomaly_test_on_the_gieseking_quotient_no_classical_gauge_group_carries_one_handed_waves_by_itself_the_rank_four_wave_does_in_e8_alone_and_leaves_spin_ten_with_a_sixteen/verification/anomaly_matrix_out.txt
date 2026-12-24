@@ -1,0 +1,52 @@
+bundles kept by the mirror: 24 (and the trivial one)
+self-conjugate: trivial, 2|0, 1|19, 2|25, 3|19, 1|163, 3|163
+conjugate pairs: 2''|2~2'|3, 1''|13~1'|8, 1''|14~1'|14, 2''|59~2'|66, 2''|62~2'|69, 2''|63~2'|70, 2|23~2|24, 1''|143~1'|130, 1''|146~1'|146
+  2''|2    ~ 2'|3    : X(E-bar) = -1 conj(X(E)) (off by 2e-15); S(E) = -2, S(E-bar with conj(X)) = +2
+  1''|13   ~ 1'|8    : X(E-bar) = +1 conj(X(E)) (off by 4e-10); S(E) = -2, S(E-bar with conj(X)) = +2
+  1''|14   ~ 1'|14   : X(E-bar) = +1 conj(X(E)) (off by 6e-10); S(E) = +2, S(E-bar with conj(X)) = -2
+  2''|59   ~ 2'|66   : X(E-bar) = +1 conj(X(E)) (off by 1e-09); S(E) = +2, S(E-bar with conj(X)) = -2
+  2''|62   ~ 2'|69   : X(E-bar) = -1 conj(X(E)) (off by 9e-09); S(E) = -2, S(E-bar with conj(X)) = +2
+  2''|63   ~ 2'|70   : X(E-bar) = -1 conj(X(E)) (off by 2e-09); S(E) = -2, S(E-bar with conj(X)) = +2
+  2|23     ~ 2|24    : X(E-bar) = -1 conj(X(E)) (off by 8e-10); S(E) = +2, S(E-bar with conj(X)) = -2
+  1''|143  ~ 1'|130  : X(E-bar) = -1 conj(X(E)) (off by 3e-09); S(E) = -2, S(E-bar with conj(X)) = +2
+  1''|146  ~ 1'|146  : X(E-bar) = -1 conj(X(E)) (off by 2e-09); S(E) = -2, S(E-bar with conj(X)) = +2
+
+I antisymmetric off walls: largest |I + I^T| = 0; walls in 194 of 625 ordered pairs (all on the diagonal block? see below)
+the trivial row: I(trivial, j) = S_j/2 for every j? True
+
+          0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24
+trivial   0  -1  -1  -1  -1   1  -1   1  -1   1  -1  -1  -1  -1  -1   1   1   1   1  -1  -1  -1  -1  -1   1    0
+2''|2     1   0   0   0   0   0   0   .   0   0   0   0   0   0   0   0   0   .   0   0   0   .   0   0   0    1
+2'|3      1   0   0   0   .   0   0   0   0   0   0   0   0   0   0   0   0   .   0   .   0   0   0   0   0    2
+2|0       1   0   0   0   0   .   .   0   0   0   .   0   0   .   0   0   0   0   0   0   .   0   .   0   0    3
+1''|13    1   0   .   0   0   .   0   0   0   0   0   0   .   .   .   0   0   0   .   0   .   0   0   0   .    4
+1''|14   -1   0   0   .   .   0   0   0   0   0   0   0   0   0   0   .   .   .   0   .   0   0   0   0   0    5
+1'|14     1   0   0   .   0   0   0   .   0   0   0   0   0   0   0   .   .   .   0   0   0   .   0   0   0    6
+1'|8     -1   .   0   0   0   0   .   0   0   .   .   .   0   0   0   0   0   0   .   0   0   0   .   0   .    7
+1|19      1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0    8
+2''|59   -1   0   0   0   0   0   0   .   0   .   0   0   0   0   .   0   .   .   0   0   0   .   .   .   .    9
+2''|62    1   0   0   .   0   0   0   .   0   0   0   0   0   0   0   .   .   .   0   0   0   .   0   0   0   10
+2''|63    1   0   0   0   0   0   0   .   0   0   0   .   .   0   0   .   0   .   0   0   0   .   .   .   .   11
+2'|66     1   0   0   0   .   0   0   0   0   0   0   .   .   0   0   .   0   .   0   .   .   0   0   .   .   12
+2'|69     1   0   0   .   .   0   0   0   0   0   0   0   0   0   0   .   .   .   0   .   0   0   0   0   0   13
+2'|70     1   0   0   0   .   0   0   0   0   .   0   0   0   0   .   0   .   .   0   .   .   0   0   .   .   14
+2|23     -1   0   0   0   0   .   .   0   0   0   .   .   .   .   0   .   0   0   0   .   .   .   .   0   .   15
+2|24     -1   0   0   0   0   .   .   0   0   .   .   0   0   .   .   0   .   0   0   .   .   .   .   0   .   16
+2|25     -1   .   .   0   0   .   .   0   0   .   .   .   .   .   .   0   0   0   .   0   .   0   .   0   .   17
+3|19     -1   0   0   0   .   0   0   .   0   0   0   0   0   0   0   0   0   .   0   .   0   .   0   0   0   18
+1''|143   1   0   .   0   0   .   0   0   0   0   0   0   .   .   .   .   .   0   .   .   .   0   0   0   .   19
+1''|146   1   0   0   .   .   0   0   0   0   0   0   0   .   0   .   .   .   .   0   .   .   0   0   0   .   20
+1'|130    1   .   0   0   0   0   .   0   0   .   .   .   0   0   0   .   .   0   .   0   0   .   .   0   .   21
+1'|146    1   0   0   .   0   0   0   .   0   .   0   .   0   0   0   .   .   .   0   0   0   .   .   0   .   22
+1|163     1   0   0   0   0   0   0   0   0   .   0   .   .   0   .   0   0   0   0   0   0   0   0   .   .   23
+3|163    -1   0   0   0   .   0   0   .   0   .   0   .   .   0   .   .   .   .   0   .   .   .   .   .   .   24
+('.' = a wall: the net hand there is not fixed by the cusps)
+
+chiral pairs off walls: 24 of 300 unordered pairs; walls: 91
+rank of I with walls set to 0: 2
+
+What the anomaly conditions ask (frame A: the centralizer of the background in a seven-dimensional U(N)):
+  SU(n_i)^3:           sum_j n_j I(i, j) = 0 for each stack with n_i >= 3
+  U(1)_i SU(n_k)^2:    proportional to n_i I(k, i), one bifundamental's net hand, nothing to cancel it
+  so every chiral pair (k, i) with n_k >= 2 leaves U(1)_i anomalous. Off walls there are 24 chiral pairs.
+  the trivial stack's SU(n_0)^3 vanishes exactly when sum_j n_j S_j = 0 (its row is S/2).

@@ -1,0 +1,7 @@
+1 x 19: rank 4; lift residual 1e-09; |det R(a) - 1| = 1e-07, |det R(b) - 1| = 1e-07, |det X - 1| = 6e-08, |det(-X) - 1| = 6e-08
+invariants under the knot's group alone:   4: 0, 6: 1, 15: 0
+invariants with the lift (the quotient's): 4: 0, 6: 0, 15: 0
+  4    S = -2, net hand +1, walls 0
+  4bar S = +2, net hand -1, walls 0
+  6    S = +0, net hand +0, walls 0
+  10   S = +0, net hand +0, walls 0

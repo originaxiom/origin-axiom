@@ -1,0 +1,30 @@
+longitude BabAAbaB on the exact holonomy: off by 1.8e-15; the relation AbaBa = bAbaB: off by 5.6e-16
+2''|2      rank  2  lift: null 1e-15 gap 0.58 residual 3e-15  |W| 2 |U| 0  S = -2  (W alphas 0.083- 0.750-)
+2'|3       rank  2  lift: null 3e-16 gap 0.58 residual 7e-16  |W| 2 |U| 0  S = -2  (W alphas 0.250- 0.917-)
+2|0        rank  2  lift: null 2e-13 gap 0.58 residual 5e-13  |W| 2 |U| 0  S = -2  (W alphas 0.167- 0.833-)
+1''|13     rank  4  lift: null 3e-10 gap 0.33 residual 7e-10  |W| 2 |U| 2  S = -2  (W alphas 0.167- 0.667-)
+1''|14     rank  4  lift: null 7e-10 gap 0.33 residual 1e-09  |W| 2 |U| 2  S = +2  (W alphas 0.417+ 0.917+)
+1'|14      rank  4  lift: null 7e-10 gap 0.33 residual 1e-09  |W| 2 |U| 2  S = -2  (W alphas 0.083- 0.583-)
+1'|8       rank  4  lift: null 9e-13 gap 0.33 residual 1e-12  |W| 2 |U| 2  S = +2  (W alphas 0.333+ 0.833+)
+1|19       rank  4  lift: null 6e-10 gap 0.33 residual 1e-09  |W| 2 |U| 2  S = -2  (W alphas 0.250- 0.750-)
+1|47       rank  5  not kept by the mirror (lift null 3e-01, residual 2e+08): left out
+2''|59     rank 10  lift: null 8e-10 gap 0.23 residual 2e-09  |W| 2 |U| 0  S = +2  (W alphas 0.083+ 0.750+)
+2''|62     rank 10  lift: null 6e-09 gap 0.31 residual 2e-08  |W| 2 |U| 8  S = -2  (W alphas 0.083- 0.750-)
+2''|63     rank 10  lift: null 1e-09 gap 0.23 residual 2e-09  |W| 2 |U| 0  S = -2  (W alphas 0.083- 0.750-)
+2'|66      rank 10  lift: null 6e-10 gap 0.23 residual 1e-09  |W| 2 |U| 0  S = -2  (W alphas 0.250- 0.917-)
+2'|69      rank 10  lift: null 2e-09 gap 0.31 residual 5e-09  |W| 2 |U| 8  S = -2  (W alphas 0.250- 0.917-)
+2'|70      rank 10  lift: null 7e-10 gap 0.23 residual 2e-09  |W| 2 |U| 0  S = -2  (W alphas 0.250- 0.917-)
+2|23       rank 10  lift: null 2e-09 gap 0.23 residual 3e-09  |W| 2 |U| 0  S = +2  (W alphas 0.167+ 0.833+)
+2|24       rank 10  lift: null 5e-14 gap 0.23 residual 1e-13  |W| 2 |U| 0  S = +2  (W alphas 0.167+ 0.833+)
+2|25       rank 10  lift: null 3e-10 gap 0.31 residual 6e-10  |W| 2 |U| 8  S = +2  (W alphas 0.167+ 0.833+)
+3|19       rank 12  lift: null 6e-10 gap 0.31 residual 1e-09  |W| 6 |U| 6  S = +2  (W alphas 0.083+ 0.250+ 0.417- 0.583- 0.750+ 0.917+)
+1''|143    rank 20  lift: null 1e-09 gap 0.23 residual 2e-09  |W| 2 |U| 2  S = -2  (W alphas 0.167- 0.667-)
+1''|146    rank 20  lift: null 1e-09 gap 0.23 residual 3e-09  |W| 2 |U| 2  S = -2  (W alphas 0.417- 0.917-)
+1'|130     rank 20  lift: null 2e-09 gap 0.23 residual 2e-08  |W| 2 |U| 2  S = -2  (W alphas 0.333- 0.833-)
+1'|146     rank 20  lift: null 1e-09 gap 0.23 residual 3e-09  |W| 2 |U| 2  S = -2  (W alphas 0.083- 0.583-)
+1|163      rank 20  lift: null 1e-09 gap 0.23 residual 3e-09  |W| 2 |U| 2  S = -2  (W alphas 0.250- 0.750-)
+2|98       rank 20  not kept by the mirror (lift null 3e-01, residual 9e+08): left out
+3|163      rank 60  lift: null 1e-09 gap 0.22 residual 3e-09  |W| 6 |U| 6  S = +2  (W alphas 0.083+ 0.250+ 0.417- 0.583- 0.750+ 0.917+)
+
+the linking formula against S computed on the tensor product, ranks <= 20 (23 bundles, 529 ordered pairs):
+  529 pairs: 165 with a wall (counted alike by both: yes), 0 mismatches

@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1747 of 1747 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1748 of 1748 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1238)
+## PROVED (1239)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1250,6 +1250,7 @@
 | `B2046` | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the count is at least 23 (24 by the builder's census, in 8 families); by the rule sealed first, the reading of the waves as particles now stands only if level 16 adds none” |  | 0 |
 | `B2047` | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime tested and Waldspurger's identity with 24a's central L-values (L(E/K, 1) = 0.5247171448501, a Tate-Shafarevich group of order 9 at 127), the doublets' of the curve and the triplet's pair of its twists by sqrt-3; main's answer sealed before agy-002's blind card, which found the same” |  | 0 |
 | `B2050` | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cusp's signs, by the index theorem on the Gieseking quotient; so the protected waves are where the characters say, at least 24 at level 8 and 48 at level 16 with no solver” |  | 0 |
+| `B2051` | “THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none between them; for SU(N), SO(N) and Sp(N) of any rank, adjoint zero modes free of gauge and gauge-gravity anomalies are never one-handed; with the rank-4 wave of level 8 as an SU(4) background exactly one simple group gives matter that is one-handed and consistent, E8, leaving Spin(10) with a 16, where the figure-eight itself leaves Spin(11) with both hands; the first wave gives none in any simple group of rank up to 8; no family is identified and no number compared” |  | 0 |
 
 ## NEGATIVE (390)
 

@@ -1,0 +1,1 @@
+classical groups: 948 choices of multiplicities; 34 with an anomaly-free combination of net hands, vector-like in every one; counterexamples 0

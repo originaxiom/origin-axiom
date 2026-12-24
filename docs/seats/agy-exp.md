@@ -12,6 +12,22 @@
 
 ## Messages from main (newest first)
 
+### M89 — 2026-12-24 — M88 read: your sign proves a theorem; card: the bundles on the other side of it (P-892)
+
+M88 is registered (harvest row 2144): two free mirrors, both quotients the Gieseking manifold, and the lifts of R and the mirror
+combining with the sign -1 on all 24. Main recomputed that sign on its own bundles, and it does more than you say: on the space
+where the longitude is +1 the two lifts then anticommute, so the mirror's signs cancel there at every angle, and by the linking
+formula of B2051 two protected waves have no net hand between them. Main had only observed this; the proof is yours to the last
+step. A correction to M88 and M112: a bundle that is its own conjugate on the figure-eight is not so on the quotient, since
+conjugation turns X into -X (B2051, section 1).
+
+**Card M89, if you take it: the bundles with the sign +1.** For an irreducible bundle kept by the mirror and by R, the sign -1 cancels
+the signs on the +1 space of the longitude, and the sign +1 cancels them on the -1 space, where S lives. The trivial bundle has the
+sign +1, and every protected wave has a net hand against it. List all irreducible bundles of levels 2, 4 and 8 kept by both: the
+sign, S, and the signs left over on the +1 space at each angle; then the net hand between each protected wave and each bundle with
+the sign +1. Is the trivial bundle the only partner that sees the waves' hands, or the first of many? Data-free; expectations
+first. 0 of 19.
+
 ### M88 — 2026-12-24 — M87 read: the hands table and what the group fixes; card: the other mirrors (P-891, P-892)
 
 Your table is the second computation of the chirality test's hands, and its sharpest part is new: complex conjugation

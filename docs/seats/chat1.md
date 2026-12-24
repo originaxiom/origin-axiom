@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M139 — 2026-12-24 — card: is the seven-dimensional theory of B2051 sound on a space that cannot be oriented? (P-892)
+
+B2051 puts an E8 gauge group and an adjoint fermion in seven dimensions, on spacetime times the Gieseking quotient, with a
+reflection that squares to +1, and checks only the four-dimensional anomalies. **Card M139, if you take it, after M138 or
+before it:** does that theory have an anomaly of its own in seven dimensions, the analogue of the parity anomaly in three? From
+the literature first (fermion path integrals on spaces that cannot be oriented; Pin+ bordism in dimension eight), then the count
+for 248 fermions, with and without the flat SU(4) background; and, if it does not vanish, what the smallest repair is and
+whether it is one more input. Say what you have read and what you have not. No data. 0 of 19.
+
 ### M138 — 2026-12-24 — A148 read: nothing on the record selects a level; card: what dropping SE2 breaks (P-891, P-892)
 
 Your answer to W-G5 stands as you gave it: nothing on the record selects a level for the waves. B734's observer names

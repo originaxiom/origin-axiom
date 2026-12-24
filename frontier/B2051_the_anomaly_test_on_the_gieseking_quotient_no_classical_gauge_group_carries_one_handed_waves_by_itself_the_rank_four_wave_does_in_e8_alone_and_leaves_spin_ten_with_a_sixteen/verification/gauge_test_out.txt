@@ -1,0 +1,50 @@
+THE RANK-4 WAVE 1 x 19, holonomy and lift in SU(4); I(4) = 1, I(10) = 0
+  E6: leaves A1+A1+U(1)^1   the 4 comes with a  4  chiral yes consistent NO
+  E7: leaves A3+A1          the 4 comes with a  8  chiral yes consistent NO
+  E8: leaves D5             the 4 comes with a 16  chiral yes consistent yes
+  F4: leaves A1             the 4 comes with a  0, the 10 with a 2  chiral no  consistent yes
+  F4: leaves A1             the 4 comes with a  2  chiral no  consistent yes
+  every other group of rank <= 8 (A, B, C, D): chiral and consistent in none
+  PASSED: [('E8', 'D5', 16)]
+
+THE RANK-4 WAVE WITH A SIGN TWIST g (g^2 = 1) ON THE TURN OF ORIENTATION, exceptional groups, every g
+  E6:  2 types of twist; chiral and consistent: none
+  E7:  4 types of twist; chiral and consistent: none
+  E8:  3 types of twist; chiral and consistent: [('D5', 'D5')]
+  F4:  2 types of twist; chiral and consistent: none
+  G2:  0 types of twist; chiral and consistent: none
+  PASSED: [('E8', 'D5', 'D5')]
+
+THE FIRST WAVE 2 x 0, holonomy in SU(2), every compensating twist g
+  A1:  1 backgrounds,  0 chiral, of these consistent: none
+  A2:  1 backgrounds,  1 chiral, of these consistent: none
+  A3:  2 backgrounds,  2 chiral, of these consistent: none
+  A4:  2 backgrounds,  2 chiral, of these consistent: none
+  A5:  3 backgrounds,  3 chiral, of these consistent: none
+  A6:  3 backgrounds,  3 chiral, of these consistent: none
+  A7:  4 backgrounds,  4 chiral, of these consistent: none
+  A8:  4 backgrounds,  4 chiral, of these consistent: none
+  B2:  3 backgrounds,  1 chiral, of these consistent: none
+  B3:  5 backgrounds,  2 chiral, of these consistent: none
+  B4:  7 backgrounds,  3 chiral, of these consistent: none
+  B5:  9 backgrounds,  4 chiral, of these consistent: none
+  B6: 11 backgrounds,  5 chiral, of these consistent: none
+  B7: 13 backgrounds,  6 chiral, of these consistent: none
+  B8: 15 backgrounds,  7 chiral, of these consistent: none
+  C3:  1 backgrounds,  1 chiral, of these consistent: none
+  C4:  3 backgrounds,  3 chiral, of these consistent: none
+  C5:  4 backgrounds,  4 chiral, of these consistent: none
+  C6:  5 backgrounds,  5 chiral, of these consistent: none
+  C7:  5 backgrounds,  5 chiral, of these consistent: none
+  C8:  6 backgrounds,  6 chiral, of these consistent: none
+  D4:  2 backgrounds,  2 chiral, of these consistent: none
+  D5:  3 backgrounds,  3 chiral, of these consistent: none
+  D6:  4 backgrounds,  4 chiral, of these consistent: none
+  D7:  4 backgrounds,  4 chiral, of these consistent: none
+  D8:  5 backgrounds,  5 chiral, of these consistent: none
+  E6:  2 backgrounds,  2 chiral, of these consistent: none
+  E7:  3 backgrounds,  3 chiral, of these consistent: none
+  E8:  2 backgrounds,  2 chiral, of these consistent: none
+  F4:  3 backgrounds,  3 chiral, of these consistent: none
+  G2:  2 backgrounds,  2 chiral, of these consistent: none  [an SU(2) quartet occurs, not counted]
+  PASSED: []

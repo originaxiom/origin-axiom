@@ -1,0 +1,28 @@
+2''|2    rank  2  S = -2  W: 0.0833- 0.7500-                          U: (none)                                                     U balanced at every angle: yes
+2'|3     rank  2  S = -2  W: 0.2500- 0.9167-                          U: (none)                                                     U balanced at every angle: yes
+2|0      rank  2  S = -2  W: 0.1667- 0.8333-                          U: (none)                                                     U balanced at every angle: yes
+1''|13   rank  4  S = -2  W: 0.1667- 0.6667-                          U: 0.9167+ 0.9167-                                            U balanced at every angle: yes
+1''|14   rank  4  S = +2  W: 0.4167+ 0.9167+                          U: 0.1667- 0.1667+                                            U balanced at every angle: yes
+1'|14    rank  4  S = -2  W: 0.0833- 0.5833-                          U: 0.8333- 0.8333+                                            U balanced at every angle: yes
+1'|8     rank  4  S = +2  W: 0.3333+ 0.8333+                          U: 0.0833- 0.0833+                                            U balanced at every angle: yes
+1|19     rank  4  S = -2  W: 0.2500- 0.7500-                          U: 0.0000- 0.0000+                                            U balanced at every angle: yes
+1|47     rank  5  not kept by the mirror: left out
+2''|59   rank 10  S = +2  W: 0.0833+ 0.7500+                          U: (none)                                                     U balanced at every angle: yes
+2''|62   rank 10  S = -2  W: 0.0833- 0.7500-                          U: 0.0000- 0.0000+ 0.3333+ 0.3333- 0.5000- 0.5000+ 0.8333+ 0.8333- U balanced at every angle: yes
+2''|63   rank 10  S = -2  W: 0.0833- 0.7500-                          U: (none)                                                     U balanced at every angle: yes
+2'|66    rank 10  S = -2  W: 0.2500- 0.9167-                          U: (none)                                                     U balanced at every angle: yes
+2'|69    rank 10  S = -2  W: 0.2500- 0.9167-                          U: 0.0000+ 0.0000- 0.1667+ 0.1667- 0.5000- 0.5000+ 0.6667+ 0.6667- U balanced at every angle: yes
+2'|70    rank 10  S = -2  W: 0.2500- 0.9167-                          U: (none)                                                     U balanced at every angle: yes
+2|23     rank 10  S = +2  W: 0.1667+ 0.8333+                          U: (none)                                                     U balanced at every angle: yes
+2|24     rank 10  S = +2  W: 0.1667+ 0.8333+                          U: (none)                                                     U balanced at every angle: yes
+2|25     rank 10  S = +2  W: 0.1667+ 0.8333+                          U: 0.0833- 0.0833+ 0.4167+ 0.4167- 0.5833- 0.5833+ 0.9167+ 0.9167- U balanced at every angle: yes
+3|19     rank 12  S = +2  W: 0.0833+ 0.2500+ 0.4167- 0.5833- 0.7500+ 0.9167+ U: 0.0000- 0.0000+ 0.3333- 0.3333+ 0.6667+ 0.6667-            U balanced at every angle: yes
+1''|143  rank 20  S = -2  W: 0.1667- 0.6667-                          U: 0.9167- 0.9167+                                            U balanced at every angle: yes
+1''|146  rank 20  S = -2  W: 0.4167- 0.9167-                          U: 0.1667- 0.1667+                                            U balanced at every angle: yes
+1'|130   rank 20  S = -2  W: 0.3333- 0.8333-                          U: 0.0833+ 0.0833-                                            U balanced at every angle: yes
+1'|146   rank 20  S = -2  W: 0.0833- 0.5833-                          U: 0.8333- 0.8333+                                            U balanced at every angle: yes
+1|163    rank 20  S = -2  W: 0.2500- 0.7500-                          U: 0.0000- 0.0000+                                            U balanced at every angle: yes
+2|98     rank 20  not kept by the mirror: left out
+3|163    rank 60  S = +2  W: 0.0833+ 0.2500+ 0.4167- 0.5833- 0.7500+ 0.9167+ U: 0.0000- 0.0000+ 0.3333- 0.3333+ 0.6667- 0.6667+            U balanced at every angle: yes
+
+24 bundles kept by the mirror; |S| = 2 on every one: see above; U balanced at every angle on 24 of 24

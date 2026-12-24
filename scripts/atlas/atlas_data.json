@@ -19616,6 +19616,24 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2051": {
+   "slug": "the anomaly test on the gieseking quotient no classical gauge group carries one handed waves by itself the rank four wave does in e8 alone and leaves spin ten with a sixteen",
+   "motifs": [
+    "coupling",
+    "action",
+    "figure_eight",
+    "eisenstein",
+    "golden",
+    "z3_generation",
+    "amphichiral_cp",
+    "symplectic"
+   ],
+   "refs": [],
+   "obstacle": "gauge_dict",
+   "obstacle_conf": 20,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B205": {
    "slug": "metallic quantum trace map",
    "motifs": [
