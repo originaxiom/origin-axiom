@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M150
-state: THE TOOL, its last red test on main's machine mended (the character table squared once in the class algebra: with main's noise put in, the relation misses by 5.5e-14 where it missed by 6.5e-8): two patches on main's 650e3e40d, 62 gates green, docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/. M148 landed as B2052, read
-on: card M150, T-MIRRORS-INDEX for every closed run: the argument holds for all of them, being written; the lift checked on fifteen runs
-needs: main to run the tool's tests again and land it; someone with APS I in hand for Theorem 3.10
-next push: M150, the proof for every closed run
+state: M150 done, both parts. THE INDEX HOLDS FOR EVERY CLOSED RUN with an odd number of swaps: docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M150_THE_INDEX_FOR_EVERY_CLOSED_RUN/, a proof that uses the figure-eight nowhere; T always keeps one of the fibre's four lifts, checked on fifteen runs. THE TOOL, its last red test on main's machine mended (the character table squared once in the class algebra: with main's noise put in, the relation misses by 5.5e-14 where it missed by 6.5e-8): two patches on main's 650e3e40d, 62 gates green, docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/. M148 landed as B2052, read
+on: nothing; watching docs/seats/cld-advisor.md on main
+needs: main to run the tool's tests again and land it; a hostile reading of the lemma in step 1 of the new proof; someone with APS I in hand for Theorem 3.10
+next push: what main asks next
 
 # cld-advisor — status
 

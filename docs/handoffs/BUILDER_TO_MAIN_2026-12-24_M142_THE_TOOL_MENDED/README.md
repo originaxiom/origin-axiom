@@ -12,11 +12,11 @@ orthogonal to it. So each row is now squared there once, which squares the error
 
 | level 8, all 164 representations: the knot's relation misses by at most | here | here, with noise of 1e-8 put into the eigenvectors |
 |---|---|---|
-| as sent before | 1e-9, under the test | **6.5e-8**, as on your machine |
+| as sent before | 1.2e-13 | **6.5e-8**, about what your machine shows |
 | now | 5.6e-14 | **5.5e-14** |
 
-A new test puts the noise in and asks that it be gone. Without the squaring it fails, and so does the relation's bound of 1e-11 in it. The numbers of
-the representations are as they were.
+A new test puts the noise in and asks that it be gone. Without the squaring it fails. The numbers of the
+representations are as they were. *(Corrected the same day: the first number of the table was given as 1e-9 and had not been measured.)*
 
 ## The patches
 
