@@ -1,0 +1,419 @@
+{
+  "sanity_controls": {
+    "Spin10_16": true,
+    "SU5_10_5bar": true,
+    "SU5_10_5": false,
+    "SU5_10": false
+  },
+  "all_29_simple_groups": [
+    {
+      "group": "A_1",
+      "rank": 1,
+      "n_pos_roots": 1,
+      "n_alcove_faces": 3,
+      "tested_nonempty": 1000,
+      "max_A3_minus_quarter_A1": -4.571039394896412e-05,
+      "solutions_found": 0
+    },
+    {
+      "group": "A_2",
+      "rank": 2,
+      "n_pos_roots": 3,
+      "n_alcove_faces": 7,
+      "tested_nonempty": 1001,
+      "max_A3_minus_quarter_A1": -0.012379415472989118,
+      "solutions_found": 0
+    },
+    {
+      "group": "A_3",
+      "rank": 3,
+      "n_pos_roots": 6,
+      "n_alcove_faces": 15,
+      "tested_nonempty": 1005,
+      "max_A3_minus_quarter_A1": -0.01306160884829625,
+      "solutions_found": 0
+    },
+    {
+      "group": "A_4",
+      "rank": 4,
+      "n_pos_roots": 10,
+      "n_alcove_faces": 31,
+      "tested_nonempty": 1016,
+      "max_A3_minus_quarter_A1": -0.15826227930270376,
+      "solutions_found": 0
+    },
+    {
+      "group": "A_5",
+      "rank": 5,
+      "n_pos_roots": 15,
+      "n_alcove_faces": 63,
+      "tested_nonempty": 1042,
+      "max_A3_minus_quarter_A1": -0.2341915444209188,
+      "solutions_found": 0
+    },
+    {
+      "group": "A_6",
+      "rank": 6,
+      "n_pos_roots": 21,
+      "n_alcove_faces": 127,
+      "tested_nonempty": 1099,
+      "max_A3_minus_quarter_A1": -0.31633835537678817,
+      "solutions_found": 0
+    },
+    {
+      "group": "A_7",
+      "rank": 7,
+      "n_pos_roots": 28,
+      "n_alcove_faces": 255,
+      "tested_nonempty": 1219,
+      "max_A3_minus_quarter_A1": -0.6851851851851851,
+      "solutions_found": 0
+    },
+    {
+      "group": "A_8",
+      "rank": 8,
+      "n_pos_roots": 36,
+      "n_alcove_faces": 511,
+      "tested_nonempty": 1466,
+      "max_A3_minus_quarter_A1": -0.7777777777777777,
+      "solutions_found": 0
+    },
+    {
+      "group": "B_2",
+      "rank": 2,
+      "n_pos_roots": 4,
+      "n_alcove_faces": 7,
+      "tested_nonempty": 1003,
+      "max_A3_minus_quarter_A1": -0.004520147391188883,
+      "solutions_found": 0
+    },
+    {
+      "group": "B_3",
+      "rank": 3,
+      "n_pos_roots": 9,
+      "n_alcove_faces": 15,
+      "tested_nonempty": 1010,
+      "max_A3_minus_quarter_A1": -0.06632241633197103,
+      "solutions_found": 0
+    },
+    {
+      "group": "B_4",
+      "rank": 4,
+      "n_pos_roots": 16,
+      "n_alcove_faces": 31,
+      "tested_nonempty": 1025,
+      "max_A3_minus_quarter_A1": -0.18749999999999997,
+      "solutions_found": 0
+    },
+    {
+      "group": "B_5",
+      "rank": 5,
+      "n_pos_roots": 25,
+      "n_alcove_faces": 63,
+      "tested_nonempty": 1056,
+      "max_A3_minus_quarter_A1": -0.234375,
+      "solutions_found": 0
+    },
+    {
+      "group": "B_6",
+      "rank": 6,
+      "n_pos_roots": 36,
+      "n_alcove_faces": 127,
+      "tested_nonempty": 1119,
+      "max_A3_minus_quarter_A1": -0.28125,
+      "solutions_found": 0
+    },
+    {
+      "group": "B_7",
+      "rank": 7,
+      "n_pos_roots": 49,
+      "n_alcove_faces": 255,
+      "tested_nonempty": 1246,
+      "max_A3_minus_quarter_A1": -0.32812500000000006,
+      "solutions_found": 0
+    },
+    {
+      "group": "B_8",
+      "rank": 8,
+      "n_pos_roots": 64,
+      "n_alcove_faces": 511,
+      "tested_nonempty": 1501,
+      "max_A3_minus_quarter_A1": -0.375,
+      "solutions_found": 0
+    },
+    {
+      "group": "C_3",
+      "rank": 3,
+      "n_pos_roots": 9,
+      "n_alcove_faces": 15,
+      "tested_nonempty": 1010,
+      "max_A3_minus_quarter_A1": -0.06557077962893847,
+      "solutions_found": 0
+    },
+    {
+      "group": "C_4",
+      "rank": 4,
+      "n_pos_roots": 16,
+      "n_alcove_faces": 31,
+      "tested_nonempty": 1025,
+      "max_A3_minus_quarter_A1": -0.1662832852946846,
+      "solutions_found": 0
+    },
+    {
+      "group": "C_5",
+      "rank": 5,
+      "n_pos_roots": 25,
+      "n_alcove_faces": 63,
+      "tested_nonempty": 1056,
+      "max_A3_minus_quarter_A1": -0.375,
+      "solutions_found": 0
+    },
+    {
+      "group": "C_6",
+      "rank": 6,
+      "n_pos_roots": 36,
+      "n_alcove_faces": 127,
+      "tested_nonempty": 1119,
+      "max_A3_minus_quarter_A1": -0.46875,
+      "solutions_found": 0
+    },
+    {
+      "group": "C_7",
+      "rank": 7,
+      "n_pos_roots": 49,
+      "n_alcove_faces": 255,
+      "tested_nonempty": 1246,
+      "max_A3_minus_quarter_A1": -0.5625,
+      "solutions_found": 0
+    },
+    {
+      "group": "C_8",
+      "rank": 8,
+      "n_pos_roots": 64,
+      "n_alcove_faces": 511,
+      "tested_nonempty": 1501,
+      "max_A3_minus_quarter_A1": -0.65625,
+      "solutions_found": 0
+    },
+    {
+      "group": "D_4",
+      "rank": 4,
+      "n_pos_roots": 12,
+      "n_alcove_faces": 31,
+      "tested_nonempty": 1020,
+      "max_A3_minus_quarter_A1": -0.07602180443846121,
+      "solutions_found": 0
+    },
+    {
+      "group": "D_5",
+      "rank": 5,
+      "n_pos_roots": 20,
+      "n_alcove_faces": 63,
+      "tested_nonempty": 1051,
+      "max_A3_minus_quarter_A1": -0.31572310541323695,
+      "solutions_found": 0
+    },
+    {
+      "group": "D_6",
+      "rank": 6,
+      "n_pos_roots": 30,
+      "n_alcove_faces": 127,
+      "tested_nonempty": 1114,
+      "max_A3_minus_quarter_A1": -0.47222222222222215,
+      "solutions_found": 0
+    },
+    {
+      "group": "D_7",
+      "rank": 7,
+      "n_pos_roots": 42,
+      "n_alcove_faces": 255,
+      "tested_nonempty": 1241,
+      "max_A3_minus_quarter_A1": -0.5462962962962963,
+      "solutions_found": 0
+    },
+    {
+      "group": "D_8",
+      "rank": 8,
+      "n_pos_roots": 56,
+      "n_alcove_faces": 511,
+      "tested_nonempty": 1496,
+      "max_A3_minus_quarter_A1": -0.6203703703703703,
+      "solutions_found": 0
+    },
+    {
+      "group": "G_2",
+      "rank": 2,
+      "n_pos_roots": 6,
+      "n_alcove_faces": 7,
+      "tested_nonempty": 1005,
+      "max_A3_minus_quarter_A1": -0.03359862294101732,
+      "solutions_found": 0
+    },
+    {
+      "group": "F_4",
+      "rank": 4,
+      "n_pos_roots": 24,
+      "n_alcove_faces": 31,
+      "tested_nonempty": 1028,
+      "max_A3_minus_quarter_A1": -0.3670957535164756,
+      "solutions_found": 0
+    },
+    {
+      "group": "E_6",
+      "rank": 6,
+      "n_pos_roots": 36,
+      "n_alcove_faces": 127,
+      "tested_nonempty": 1118,
+      "max_A3_minus_quarter_A1": -0.6708585421864022,
+      "solutions_found": 0
+    },
+    {
+      "group": "E_7",
+      "rank": 7,
+      "n_pos_roots": 63,
+      "n_alcove_faces": 255,
+      "tested_nonempty": 1249,
+      "max_A3_minus_quarter_A1": -1.1851851851851831,
+      "solutions_found": 0
+    },
+    {
+      "group": "E_8",
+      "rank": 8,
+      "n_pos_roots": 120,
+      "n_alcove_faces": 511,
+      "tested_nonempty": 1508,
+      "max_A3_minus_quarter_A1": -2.625,
+      "solutions_found": 0
+    }
+  ],
+  "disconnected_components": {
+    "order2_An": [
+      {
+        "group": "A_2",
+        "fixed_rank": 1,
+        "n_fixed_pos_roots": 1,
+        "etas": [
+          -1
+        ],
+        "solutions": 0
+      },
+      {
+        "group": "A_3",
+        "fixed_rank": 2,
+        "n_fixed_pos_roots": 2,
+        "etas": [
+          1,
+          1
+        ],
+        "solutions": 0
+      },
+      {
+        "group": "A_4",
+        "fixed_rank": 2,
+        "n_fixed_pos_roots": 2,
+        "etas": [
+          -1,
+          -1
+        ],
+        "solutions": 0
+      },
+      {
+        "group": "A_5",
+        "fixed_rank": 3,
+        "n_fixed_pos_roots": 3,
+        "etas": [
+          1,
+          1,
+          1
+        ],
+        "solutions": 0
+      },
+      {
+        "group": "A_6",
+        "fixed_rank": 3,
+        "n_fixed_pos_roots": 3,
+        "etas": [
+          -1,
+          -1,
+          -1
+        ],
+        "solutions": 0
+      },
+      {
+        "group": "A_7",
+        "fixed_rank": 4,
+        "n_fixed_pos_roots": 4,
+        "etas": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "solutions": 0
+      },
+      {
+        "group": "A_8",
+        "fixed_rank": 4,
+        "n_fixed_pos_roots": 4,
+        "etas": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "solutions": 0
+      }
+    ],
+    "order2_Dn": [
+      {
+        "group": "D_4",
+        "fixed_rank": 3,
+        "fixed_system": "D_3",
+        "all_eta_plus1": true,
+        "solutions": 0
+      },
+      {
+        "group": "D_5",
+        "fixed_rank": 4,
+        "fixed_system": "D_4",
+        "all_eta_plus1": true,
+        "solutions": 0
+      },
+      {
+        "group": "D_6",
+        "fixed_rank": 5,
+        "fixed_system": "D_5",
+        "all_eta_plus1": true,
+        "solutions": 0
+      },
+      {
+        "group": "D_7",
+        "fixed_rank": 6,
+        "fixed_system": "D_6",
+        "all_eta_plus1": true,
+        "solutions": 0
+      },
+      {
+        "group": "D_8",
+        "fixed_rank": 7,
+        "fixed_system": "D_7",
+        "all_eta_plus1": true,
+        "solutions": 0
+      }
+    ],
+    "order2_E6": {
+      "group": "E_6",
+      "fixed_rank": 4,
+      "fixed_system": "D_4 (long roots of F_4)",
+      "all_eta_plus1": true,
+      "solutions": 0
+    },
+    "order3_D4_triality": {
+      "group": "D_4 (order-3 triality)",
+      "fixed_subalgebra": "G_2 (rank 2)",
+      "distinct_chamber_sign_patterns_found": 48,
+      "algebraically_anomaly_free_nonzero_sign_patterns_of_729": [],
+      "realizable_solutions": []
+    }
+  }
+}

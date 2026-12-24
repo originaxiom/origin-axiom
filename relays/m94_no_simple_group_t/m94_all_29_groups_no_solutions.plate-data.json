@@ -1,0 +1,136 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m94_no_simple_group_t/m94_no_simple_group_t.py",
+  "report": "relays/m94_no_simple_group_t/FINDINGS_M94.md"
+ },
+ "x": {
+  "label": "Rank r"
+ },
+ "y": {
+  "label": "Number of positive roots |Phi^+| (all 29 groups have 0 solutions)"
+ },
+ "series": [
+  {
+   "name": "A_r (SU(r+1), 0 solutions)",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     15
+    ],
+    [
+     6,
+     21
+    ],
+    [
+     7,
+     28
+    ],
+    [
+     8,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "B_r / C_r (0 solutions)",
+   "points": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     5,
+     25
+    ],
+    [
+     6,
+     36
+    ],
+    [
+     7,
+     49
+    ],
+    [
+     8,
+     64
+    ]
+   ]
+  },
+  {
+   "name": "D_r (Spin(2r), 0 solutions)",
+   "points": [
+    [
+     4,
+     12
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     7,
+     42
+    ],
+    [
+     8,
+     56
+    ]
+   ]
+  },
+  {
+   "name": "Exceptional (G_2, F_4, E_6, E_7, E_8: 0 solutions)",
+   "points": [
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     6,
+     36
+    ],
+    [
+     7,
+     63
+    ],
+    [
+     8,
+     120
+    ]
+   ]
+  }
+ ]
+}
