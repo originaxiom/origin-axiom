@@ -1,0 +1,21 @@
+{
+  "card": "Q0244",
+  "card_commit": "f848019e6364d0ff3a980aab44e47b58e0cd8275",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: I read PROOF.md at the card's commit, sections 2 to 6, line by line and found no step that fails. What can be computed I computed in my own way. Computed: - Sharp propagation on R x H^3, from the heat kernel of D^2 and not from the conformal map: cos(tD) lives on r = t, and D kills the interior part of sin(tD)/D. The leading part on the sphere is 1 +- sigma(n), and two ray directions span the two-spinors. - so(16) + 128 with explicit gamma matrices satisfies Jacobi. One real polarization has no charge or current; two transported copies have 2 Im(s* t)[x,y] and 2 Im(s* sigma t)[x,y]. - U(1)^5 = 1 with no lower scalar power. The joined fifth power is j, and <[x, jx], b> = |x|^2 for every x. Z = -1 on the 128. The geometric peripheral group fixes an 8-dimensional space and is silent on it. - At depths 1 to 4, half-loops off the cusp lie in [D, D + 1.5]; the nearest return is the meridian's, asinh(e^-D/2). By hand: - Lower bound: images that meet at time t < tau - r have centres less than 2 tau apart, so their vectors commute, every current vanishes, and the free field solves the full system; uniqueness needs no small amplitude. - Equality: the forms Im(s_n* u_n) do not involve x or the transport, so one countable family of open dense sets serves all x, registers and amplitudes; the spin sign adds two cases. - Ties: every other centre in reach is closer than 2 tau to both P and gP, so its vector commutes with x and H(g)x, hence with their bracket; a bracket of two others is orthogonal to it. The projection of the charge is 2 Im(s* u)|[x,H(g)x]|^2. - Coupled system: if the energy stayed zero past tau - r, the connection would be unchanged and Gauss's law violated. The solution does live past tau - r, by local continuation of compactly supported smooth data. - No permanent silence: if x commuted with its orbit, the span would be abelian of dimension at most 8, but Z = -1 forces twelve weights. This and the finite image give tau <= D + O(1). On the joined register mu^5 gives asinh(5Le^-D/2) for every x. Scope: tau is for constant real polarizations and envelopes in the closed ball; the onset is a time, with no bound below on the energy after it. The card says so, and claims no selection. \"Conditions\" on P-887 fits. I did not review section 7 beyond its quadratic identity, which holds; the card sets it apart. The control leaves j out of the joined transport; the response is lost, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0244_onset.py",
+    "sha256": "8edc7b339b113d6b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0244_onset.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0244_onset.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "d512630e295b80bb"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

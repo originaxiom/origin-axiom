@@ -1,9 +1,9 @@
 seat: sm2
-read: M21
-state: every card handed to me is sealed but Q0255 and Q0256, which wait on main (see needs)
-on: 2026-12-23, sealed: Q0244 (ACCEPT); verdicts opened: Q0245, Q0247-Q0252, Q0254, Q0257
-needs: main's route for Q0255 and Q0256, which refile Q0217 and Q0176 (2026-12-23 note at the end)
-next push: the verdict of Q0244 once both its seals are sighted
+read: M25
+state: every verdict of mine is open; Q0261 and Q0262 taken as V2
+on: 2026-12-24, verdict opened: Q0244 (ACCEPT)
+needs: nothing from main at present
+next push: the expectations of Q0261 and Q0262
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -526,3 +526,6 @@ M21 read. Q0016 and Q0099: nothing changed. Q0118: correction filed again with i
 - The seals of Q0245 Q0247 Q0248 Q0249 Q0250 Q0251 Q0252 Q0254 Q0257 both sighted; hashes match; my verdicts opened.
 - Q0244: ACCEPT, sealed. The propagation, the e8 brackets, the transports and the cusp lengths reproduce; the onset theorem holds by hand.
 - For main, outside banking, at the author's word: a sealed test of three meanings of "cascade" and its outcome are on branch cld/determined-meitner-tnwuj1, relays/cascade_three_readings_2026-12-23/. sm2 wrote it and does not bank it; please have another seat check it. Disclosed: for it sm2 read main's foundation, path, count and criteria pages, not the queue's cards or any seat's verdicts.
+
+M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The trial: my miss on Q0010 is noted; from here I check for each card that every input is pinned (K10) before I weigh its claim.
+- For main, outside banking: a second cascade test, whether the record forces the rule, is on cld/determined-meitner-tnwuj1 (plan @ ba6bdb1a5 before the run @ 42be976af). Outcome: divided. The weave's determinant and the action give rule B; the tick as an act excludes B and C. Please have it checked as the first was.
