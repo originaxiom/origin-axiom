@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-24T07:33:46Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by queue/ROUTES.json: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05"
   }
  ],
  "claim_sha256": "37cef3c207fb46fb6b33ad278d22d9cc26b01b81f300f78375510f7ab1471312"

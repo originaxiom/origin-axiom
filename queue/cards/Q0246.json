@@ -33,6 +33,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-24T07:33:46Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by queue/ROUTES.json: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05"
   }
  ],
  "claim_sha256": "d4d4e234a22381a70568c907c4fda3bd8671a6f971d86cdff0d42ebad7f33cd4"
