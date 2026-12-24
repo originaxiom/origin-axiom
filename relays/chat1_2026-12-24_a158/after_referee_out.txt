@@ -1,0 +1,8 @@
+length 2: 1 classes hold in T_4; whole-number records: [2]; none: 0
+length 3: 1 classes hold in T_4; whole-number records: [2]; none: 0
+length 4: 2 classes hold in T_4; whole-number records: [2, 4]; none: 0
+length 5: 3 classes hold in T_4; whole-number records: [4, 5]; none: 1
+length 6: 17 classes hold in T_4; whole-number records: [4, 4, 4, 4, 5, 5, 6, 6, 6]; none: 8
+length 7: 50 classes hold in T_4; whole-number records: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7]; none: 14
+the 8 read from the other side: each row undoable: False | triples that fail: 192 of 512
+three things under T_4's equations generate 16

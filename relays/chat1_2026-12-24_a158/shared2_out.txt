@@ -1,0 +1,6 @@
+control, R_3's and T_4's own equations: aa > b = b with the first tie: 3 | aaa > b = b with it, sign kept: 8
+first tie alone: does not close below the limit | the rule alone: does not close below the limit
+first tie with the rule done: 4
+first tie with the rule undone: 8
+the rule done with the rule undone: 4
+the rule with the rule twice: 8 | first tie with the rule twice: 4
