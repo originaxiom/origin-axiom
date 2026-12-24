@@ -1,0 +1,12 @@
+1. phases of (Q, u, d, e, L, nu), with (hypercharge angle, B - L angle):
+   ('1/4', '1/4', '1/4', '1/4', '1/4', '1/4') [('1/2', '3/4'), ('1/6', '1/12'), ('5/6', '5/12')]
+   ('3/4', '3/4', '3/4', '3/4', '3/4', '3/4') [('1/2', '1/4'), ('1/6', '7/12'), ('5/6', '11/12')]
+2. matrices modulo 8 up to sign: 384 | of unturned runs: 16 | phases: 8
+   at the punctures: ['1', '-1', '1'] {'L': 'changes', 'R': 'keeps', 'P': 'changes', 'LP': 'changes'} on the tick's own run: i
+   at the punctures: ['-1', '1', '1'] {'L': 'keeps', 'R': 'changes', 'P': 'changes', 'LP': 'changes'} on the tick's own run: i
+   at the punctures: ['1', '1', '-1'] {'L': 'changes', 'R': 'changes', 'P': 'reverses', 'LP': 'changes'} on the tick's own run: -i
+   at the punctures: ['-1', '-1', '-1'] {'L': 'reverses', 'R': 'reverses', 'P': 'reverses', 'LP': 'keeps'} on the tick's own run: -i
+   at the punctures: ['-1', '-1', '-1'] {'L': 'reverses', 'R': 'reverses', 'P': 'reverses', 'LP': 'keeps'} on the tick's own run: i
+   at the punctures: ['1', '1', '-1'] {'L': 'changes', 'R': 'changes', 'P': 'reverses', 'LP': 'changes'} on the tick's own run: i
+   at the punctures: ['-1', '1', '1'] {'L': 'keeps', 'R': 'changes', 'P': 'changes', 'LP': 'changes'} on the tick's own run: -i
+   at the punctures: ['1', '-1', '1'] {'L': 'changes', 'R': 'keeps', 'P': 'changes', 'LP': 'changes'} on the tick's own run: -i
