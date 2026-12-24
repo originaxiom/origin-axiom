@@ -1,0 +1,4 @@
+1. K and M commute with the moves, between their weights: True
+2. the mirror exchanges K_k and M_{-k}: True
+3. pairs (k, k + 2) kept by the mirror, k from -9 to 9: [-1]
+4. s1 keeps s1, turns s2 (as the mirror turns its coordinate), turns s3: True True True
