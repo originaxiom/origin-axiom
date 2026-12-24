@@ -2597,3 +2597,5 @@
 {"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0268", "text": "Q0268 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0272", "text": "Q0272 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0272", "text": "Q0272 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-24T13:53:00Z", "branch": null, "card": "Q0268", "text": "Q0268 at banking: seals sighted: V1 at 2026-12-24T13:53:00Z, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-24T13:53:00Z", "branch": null, "card": "Q0272", "text": "Q0272 at banking: seals sighted: V1 at 2026-12-24T13:53:00Z, V2 not yet; no verdict may be opened yet (K1)"}
