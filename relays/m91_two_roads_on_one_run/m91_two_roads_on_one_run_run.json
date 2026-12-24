@@ -1,0 +1,257 @@
+{
+  "q1_primes": [
+    {
+      "p": 3,
+      "p_mod_4": 3,
+      "swap_acts_linearly": false,
+      "intertwiner_dim": 0
+    },
+    {
+      "p": 5,
+      "p_mod_4": 1,
+      "swap_acts_linearly": true,
+      "intertwiner_dim": 2
+    },
+    {
+      "p": 7,
+      "p_mod_4": 3,
+      "swap_acts_linearly": false,
+      "intertwiner_dim": 0
+    },
+    {
+      "p": 11,
+      "p_mod_4": 3,
+      "swap_acts_linearly": false,
+      "intertwiner_dim": 0
+    },
+    {
+      "p": 13,
+      "p_mod_4": 1,
+      "swap_acts_linearly": true,
+      "intertwiner_dim": 2
+    },
+    {
+      "p": 17,
+      "p_mod_4": 1,
+      "swap_acts_linearly": true,
+      "intertwiner_dim": 2
+    },
+    {
+      "p": 19,
+      "p_mod_4": 3,
+      "swap_acts_linearly": false,
+      "intertwiner_dim": 0
+    },
+    {
+      "p": 23,
+      "p_mod_4": 3,
+      "swap_acts_linearly": false,
+      "intertwiner_dim": 0
+    },
+    {
+      "p": 29,
+      "p_mod_4": 1,
+      "swap_acts_linearly": true,
+      "intertwiner_dim": 2
+    },
+    {
+      "p": 31,
+      "p_mod_4": 3,
+      "swap_acts_linearly": false,
+      "intertwiner_dim": 0
+    }
+  ],
+  "q1_p5_involution_eigs": {
+    "V_plus": [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "V_minus": [
+      -1.0,
+      1.0
+    ]
+  },
+  "q2_conjugate": {
+    "det_plus1_opposite_hands": true,
+    "det_minus1_same_hands": true
+  },
+  "q3_moves_own_action": [
+    {
+      "sign_Vplus": 1,
+      "sign_Vminus": 1,
+      "det_Vsigma": -1,
+      "total_group_order": 5760,
+      "odd_swap_classes": 2880,
+      "unanimous_all15_QudeL": 0,
+      "max_same_hand_of_15": 8,
+      "best_breakdown_ord_pos_neg_zero_wall": [
+        4,
+        8,
+        0,
+        7,
+        0
+      ],
+      "ord1_classes_unanimous_after_6Y_twist": 2
+    },
+    {
+      "sign_Vplus": 1,
+      "sign_Vminus": -1,
+      "det_Vsigma": -1,
+      "total_group_order": 5760,
+      "odd_swap_classes": 2880,
+      "unanimous_all15_QudeL": 0,
+      "max_same_hand_of_15": 8,
+      "best_breakdown_ord_pos_neg_zero_wall": [
+        4,
+        0,
+        8,
+        7,
+        0
+      ],
+      "ord1_classes_unanimous_after_6Y_twist": 2
+    },
+    {
+      "sign_Vplus": -1,
+      "sign_Vminus": 1,
+      "det_Vsigma": 1,
+      "total_group_order": 5760,
+      "odd_swap_classes": 2880,
+      "unanimous_all15_QudeL": 0,
+      "max_same_hand_of_15": 8,
+      "best_breakdown_ord_pos_neg_zero_wall": [
+        4,
+        0,
+        8,
+        7,
+        0
+      ],
+      "ord1_classes_unanimous_after_6Y_twist": 2
+    },
+    {
+      "sign_Vplus": -1,
+      "sign_Vminus": -1,
+      "det_Vsigma": 1,
+      "total_group_order": 5760,
+      "odd_swap_classes": 2880,
+      "unanimous_all15_QudeL": 0,
+      "max_same_hand_of_15": 8,
+      "best_breakdown_ord_pos_neg_zero_wall": [
+        4,
+        8,
+        0,
+        7,
+        0
+      ],
+      "ord1_classes_unanimous_after_6Y_twist": 2
+    }
+  ],
+  "q4_center_6Y": {
+    "order_1": {
+      "share_S_nonzero": "1",
+      "phi_measure_all5_same_hand": 0.16666666666666666,
+      "intervals": [
+        [
+          0.166667,
+          0.25
+        ],
+        [
+          0.75,
+          0.833333
+        ]
+      ]
+    },
+    "order_4": {
+      "share_S_nonzero": "1/2",
+      "phi_measure_all5_same_hand": 0.0,
+      "intervals": []
+    },
+    "order_3": {
+      "share_S_nonzero": "1/3",
+      "phi_measure_all5_same_hand": 0.0,
+      "intervals": []
+    },
+    "order_2": {
+      "share_S_nonzero": "0",
+      "phi_measure_all5_same_hand": 0.0,
+      "intervals": []
+    }
+  },
+  "q5_T2_eq_P0": {
+    "sols_V2_eq_plusP0": [
+      0.25,
+      0.75
+    ],
+    "sols_V2_eq_minusP0": [],
+    "hands_table": {
+      "phi=0.25": {
+        "order_1": {
+          "Q": 2,
+          "L": 2,
+          "u": "WALL",
+          "d": "WALL",
+          "e": "WALL",
+          "nu": "WALL"
+        },
+        "order_4": {
+          "Q": 2,
+          "L": 2,
+          "u": 0,
+          "d": 0,
+          "e": 0,
+          "nu": 0
+        },
+        "order_3": {
+          "Q": 2,
+          "L": 2,
+          "u": 0,
+          "d": 0,
+          "e": 0,
+          "nu": 0
+        },
+        "order_2": {
+          "Q": "WALL",
+          "L": "WALL",
+          "u": 0,
+          "d": 0,
+          "e": 0,
+          "nu": 0
+        }
+      },
+      "phi=0.75": {
+        "order_1": {
+          "Q": -2,
+          "L": -2,
+          "u": "WALL",
+          "d": "WALL",
+          "e": "WALL",
+          "nu": "WALL"
+        },
+        "order_4": {
+          "Q": -2,
+          "L": -2,
+          "u": 0,
+          "d": 0,
+          "e": 0,
+          "nu": 0
+        },
+        "order_3": {
+          "Q": -2,
+          "L": -2,
+          "u": 0,
+          "d": 0,
+          "e": 0,
+          "nu": 0
+        },
+        "order_2": {
+          "Q": "WALL",
+          "L": "WALL",
+          "u": 0,
+          "d": 0,
+          "e": 0,
+          "nu": 0
+        }
+      }
+    }
+  }
+}
