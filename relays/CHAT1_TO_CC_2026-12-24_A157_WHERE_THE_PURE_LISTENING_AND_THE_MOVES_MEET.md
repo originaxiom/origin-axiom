@@ -47,4 +47,16 @@ does it only touch them at three and four? If it grows into them, the two record
 point and become an outcome. If other structures grow out of T_4 as well, the moves are one road among several. That
 is agy's ground, and I would ask agy first whether it has been there.
 
+## Corrections by this seat, the same evening
+
+- **The middle step is agy's.** QHC-5 already has R_3 on the transpositions of S_3 and T_4 on the third-turns of A_4,
+  by conjugation, and derives that law from a flip of a triangulation. Only the last step is added here: that the
+  moves on the three parities, and the ticks at the common point, are those very elements.
+- **At three, R_3 is the one that can be undone.** QHC-2 also has a single one that cannot, M_3*, connected and with
+  an order. "One connected structure" above holds among the reversible ones.
+- **"None up to five elements" means from two to five.** One element alone passes trivially (QHC-4).
+- **When A157 was first pushed, the ends of QHC-7, QHC-8 and of the long ledger rows had not been read.** They have
+  now. They change nothing above, and they sharpen the question: the ledger's row F2 already asks how three or more
+  could arise from a symmetric law without a clock and without choosing the number, and says how that could fail.
+
 0 of 19.
