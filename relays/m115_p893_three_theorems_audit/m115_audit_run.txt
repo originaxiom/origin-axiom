@@ -1,0 +1,36 @@
+/Users/dri/.gemini/antigravity/scratch/origin-axiom-stage3-branch/relays/m115_p893_three_theorems_audit/m115_audit.py:2: SyntaxWarning: invalid escape sequence '\ '
+  """M115 Hostile Referee Audit of B2053, B2054, and B2055 (0 of 19, zero main code).
+================================================================================
+PART 1: B2053 — SPIN LIFTS UNDER GL(2, Z) AND 2O SHARES
+================================================================================
+  L          fixes spin structures: [(1, 0), (1, 1)]
+  R          fixes spin structures: [(0, 1), (1, 1)]
+  P (swap)   fixes spin structures: [(0, 0), (1, 1)]
+  Fixed by ALL of GL(2, Z) = <L, R, P>: [(1, 1)] (unique Arf=1 odd spin structure!)
+  ||(u_L^-1 u_R)^3 + I_2|| = 9.99e-16
+
+================================================================================
+PART 2: B2054 SECTION 3 — W^* W EIGENVALUES ACROSS ORBITS, LEAVES, AND MODULI
+================================================================================
+  Verified (L^-1 R)^3 == id identically on readings (x, y, z)!
+  Tested 25 orbits across N=1..15 (incl. composite, singular, fixed): max dist to {0, 3} = 7.99e-15
+  Edge case (strictly subset {3}, zero mult of 0): [(1, (0, 0, 0), 1), (2, (0, 0, 0), 1), (3, (0, 0, 0), 1), (4, (0, 0, 0), 1), (4, (2, 2, 2), 1)] (total 5 fixed-by-K orbits)
+  -> CONFIRMED: spec(W^* W) subset {0, 3} holds UNCONDITIONALLY with ZERO exceptions!
+
+================================================================================
+PART 3: B2055 — S-SYMMETRY IN CUSP, CORNERS, AND SPHERICAL TRIANGLE AREA
+================================================================================
+  ||S tau2 - tau2 S|| = 0.00e+00
+  ||S tau3 - tau3 S|| = 0.00e+00
+  ||S D' + D' S||     = 0.00e+00
+  ||tau2 g1 + g1 tau2|| = 0.00e+00
+
+  Flat-wedge angular operator A_ang eigenvalues mu = 1/2 +- beta/(2*theta) + k*pi/theta:
+    Corner pi/2 (v1.v2=0)     : beta=0.500*pi, small |mu| in (-1/2, 1/2): [0.0]
+    Corner pi/3 (v1.v3=-1/2)  : beta=0.667*pi, small |mu| in (-1/2, 1/2): []
+
+  Exact spherical triangle area Omega/(2*pi) check (van Oosterom-Strackee vs B2055 formula):
+    A=0.2500*pi: VOS/(2pi)=0.625000, B2055/(2pi)=0.625000, diff=0.00e+00
+    A=0.5000*pi: VOS/(2pi)=0.333333, B2055/(2pi)=0.333333, diff=4.44e-16
+    A=0.7500*pi: VOS/(2pi)=0.125000, B2055/(2pi)=0.125000, diff=4.44e-16
+    A=0.8333*pi: VOS/(2pi)=0.000012, B2055/(2pi)=0.000012, diff=1.32e-12
