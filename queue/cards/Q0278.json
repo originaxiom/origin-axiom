@@ -1,0 +1,35 @@
+{
+ "id": "Q0278",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "card_path": "relays/claims/CLAIM_2026-12-24_agy_c122_refile_q0273_b2015_mod243_new_fiber_ceiling.md",
+ "title": "Exact algebraic proof of B2015 R2 at mod 243: abelian order-9 fiber kernel K, irreducible degree-36 new-fiber minimal polynomial, {-1, 0, +1} witness vector, and exact trace ceiling Delta_64 < 35^32 (Q0104 E3 split) (0 of 19)",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0273"
+ ],
+ "history": [
+  {
+   "at": "2026-12-24T19:24:11Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0273"
+  },
+  {
+   "at": "2026-12-24T19:24:11Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 1 decisive lines, hash cf47fad82d3ecf54; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]"
+  },
+  {
+   "at": "2026-12-24T19:24:11Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "7c045eb023c4db1531a90ac0d5858cde7cf693944868b92eb4d3f599e6f8ad24"
+}
