@@ -1,0 +1,23 @@
+{
+ "id": "Q0275",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "57390d10a524dbe321d18d7c44023b9d9297f5d8",
+ "card_path": "relays/claims/CLAIM_2026-12-24_agy_c119_refile_q0186_kempner_k9_inline_slp.md",
+ "title": "Kempner 3-adic congruence tower law d_3..d_9 = [2, 2, 3, 7, 7, 7, 12] through mod 19683 = 3^9 with fast inline group-SLP and sparse GF(3)-RREF layer certificate stated on the card (B2007, B2014) (P-630, P-882) (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0186"
+ ],
+ "history": [
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0186"
+  }
+ ],
+ "claim_sha256": "c0bd1115ed79e7b7126844d2d0ff9adcccf3205e310cda14450bbd044bdf72a4"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "Q0272",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "1aeefaa5cfeab616faaf2b166f3bb99244e68c36",
+ "card_path": "relays/claims/CLAIM_2026-12-24_agy_c116_refile_q0104_b2016_subgroups_and_b2015_honeycomb.md",
+ "title": "Exact B2016 subgroup-lattice intertwining theorems for G_3 and G_4 and B2015 maximal honeycomb-abelian cusp-cone quotient law with mod-625 exact Z[u] division (Q0104 E2+E4 split) (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0104"
+ ],
+ "history": [
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0104"
+  }
+ ],
+ "claim_sha256": "62a8742d42e60e5c99fbf1a38eb4d705ecfc1944500c5391a973715ed351e617"
+}

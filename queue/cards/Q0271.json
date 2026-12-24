@@ -1,0 +1,23 @@
+{
+ "id": "Q0271",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "f001f0b7829d652fae85fe7b7c8b34cc4617bad5",
+ "card_path": "relays/claims/CLAIM_2026-12-24_agy_c115_refile_q0030_bronze_moser_and_seeded_neck_asymptotics.md",
+ "title": "High-precision 52-digit Bronze curved-Moser secular cancellation and explicitly seeded 5-term neck-spliced volume asymptotics across Golden, Silver, and Bronze (P-775, Q0030 computation split) (0 of 19)",
+ "status": "FILED",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0030"
+ ],
+ "history": [
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0030"
+  }
+ ],
+ "claim_sha256": "24a556bed698aa31b1b4d2f6f15633b83cbb75be31f44741d3e89257c74375bd"
+}

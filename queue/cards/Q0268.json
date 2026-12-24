@@ -1,0 +1,35 @@
+{
+ "id": "Q0268",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "1824eaea14a2d02ff013f945cb7758b3222f9a3a",
+ "card_path": "relays/claims/CLAIM_2026-12-24_agy_c112_refile_q0153_twisted_epstein_cusp_laurent_and_critical_census.md",
+ "title": "Prime-level P^1(F_p) twisted Epstein sublattice/Hecke decomposition, exact cusp Laurent [y^s] laws, P^1(F_5) shear vs systole fixed-line split, dyadic -31/32 and -31/1024 spin identity, and unbiased Wirtinger-Maass interior + mirror-arc cen",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [
+  "Q0153"
+ ],
+ "history": [
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0153"
+  },
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 4 decisive lines, hash 6ba433b01d85be24; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/tmp\", \"/usr/local/.ghcup\", \"/usr/local/bin\", \"/usr/local/share/vcpkg\", \"/usr/local/lib/android/sdk\", \"/usr/local/lib/node_modules\", \"/usr/share\", \"/usr/lib/jvm\", \"/run/cloud-init/tmp\", \"/run/screen\", \"/run/lock\", \"/opt\", \"/dev/mqueue\", \"/dev/shm\", \"/snap/core22/3177/run/lock\", \"/snap/core22/3177/tmp\", \"/snap/core22/3177/var/tmp\", \"/var/tmp\", \"/var/crash\"]"
+  },
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "3f47fbe216f4b194cf275514ce6f0a3194f22b422576c65bef02569bdae11ccb"
+}

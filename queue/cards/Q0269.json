@@ -1,0 +1,29 @@
+{
+ "id": "Q0269",
+ "seat_code": "fam3-v1-high-01",
+ "branch": "agy/cusp-action-2026-11-20",
+ "commit": "795ffeb8710393e11a3c1cd262283f7e3495662d",
+ "card_path": "relays/claims/CLAIM_2026-12-24_agy_c113_refile_q0029_exact_cyclotomic_weil_markoff_jacobian_and_seeded_p775.md",
+ "title": "Exact cyclotomic non-commutative two-counts Weil unfolding (mod-4 mirror dichotomy and all-3^k chiral index +2), universal Markoff tree Jacobian cubic, and resultant/Ptolemy proof of P-775 across metallic grounds with explicit orbit seeds (",
+ "status": "RETURNED_AT_INTAKE",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [
+  "Q0029"
+ ],
+ "history": [
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch; refiles Q0029"
+  },
+  {
+   "at": "2026-12-24T12:02:17Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the rerun: the script imports what is not allowed: importlib"
+  }
+ ],
+ "claim_sha256": "5be672896330ee545f42fc4bf52d7d8c639d7c3594b75a8b67a8b2263d6d1316"
+}

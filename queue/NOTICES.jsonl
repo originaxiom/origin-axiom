@@ -2551,3 +2551,31 @@
 {"at": "2026-12-24T10:22:29Z", "branch": null, "card": "Q0262", "text": "Q0262 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-24T10:22:29Z", "branch": null, "card": "Q0266", "text": "Q0266 at banking: both seals first sighted by 2026-12-24T10:22:29Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-24T10:51:42Z", "branch": null, "card": "Q0266", "text": "Q0266 at banking: V2: no verdict opened yet"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0267", "text": "Q0267: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c111_q216_clifford_mackey_72dim_blocks_and_mod729_216core_construction.md (found on its branch)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0268", "text": "Q0268: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c112_refile_q0153_twisted_epstein_cusp_laurent_and_critical_census.md (found on its branch; refiles Q0153)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0153", "text": "Q0153 is refiled by Q0268, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0269", "text": "Q0269: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c113_refile_q0029_exact_cyclotomic_weil_markoff_jacobian_and_seeded_p775.md (found on its branch; refiles Q0029)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0029", "text": "Q0029 is refiled by Q0269, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0270", "text": "Q0270: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c114_refile_q0030_exact_hensel_weil_and_symbolic_moser.md (found on its branch; refiles Q0030)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0030", "text": "Q0030 is refiled by Q0270, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0271", "text": "Q0271: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c115_refile_q0030_bronze_moser_and_seeded_neck_asymptotics.md (found on its branch; refiles Q0030)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0030", "text": "Q0030 is refiled by Q0271, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0272", "text": "Q0272: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c116_refile_q0104_b2016_subgroups_and_b2015_honeycomb.md (found on its branch; refiles Q0104)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0104", "text": "Q0104 is refiled by Q0272, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0273", "text": "Q0273: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c117_refile_q0104_b2015_mod243_new_fiber_ceiling.md (found on its branch; refiles Q0104)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0104", "text": "Q0104 is refiled by Q0273, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0274", "text": "Q0274: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c118_refile_q0104_b2017_exact_closure_and_mod81_census.md (found on its branch; refiles Q0104)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0104", "text": "Q0104 is refiled by Q0274, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0275", "text": "Q0275: origin/agy/cusp-action-2026-11-20 relays/claims/CLAIM_2026-12-24_agy_c119_refile_q0186_kempner_k9_inline_slp.md (found on its branch; refiles Q0186)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0186", "text": "Q0186 is refiled by Q0275, and is not taken further"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0267", "text": "Q0267 REPRODUCED (deciding: True)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0268", "text": "Q0268 REPRODUCED (deciding: True)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0269", "text": "Q0269 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0270", "text": "Q0270 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0271", "text": "Q0271 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0272", "text": "Q0272 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0273", "text": "Q0273 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0274", "text": "Q0274 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0275", "text": "Q0275 left for the next round (3 cards rerun in this one)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0267", "text": "Q0267 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0268", "text": "Q0268 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
