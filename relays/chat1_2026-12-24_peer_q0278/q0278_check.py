@@ -23,10 +23,13 @@ THE CONDITION (definitions are the card's; u = x^2 = 4 v). The card holds where 
   C6. The root is the largest eigenvalue on the whole new part, of dimension 5184: in floating point, with the residual and the loss of orthogonality bounded,
       the top of the new part fixed by C is within 1e-9 of the root's, and all the rest of it lies more than 0.01 below,
       but for its multiplicity; the new parts on which C is a cube root of unity stay below 3.
+THE FIRST RUN is kept: C5 failed there by a slip of this script, which scaled every row of the kernel by 12, so that the reduced vectors were 12 times too
+long. Mended after that run; so the note is graded post hoc.
 REPORTED, no condition: the dimension of the kernel of g_new(S/4) in the 513 block, which the card gives as 18.
 PLANTS: the last coefficient 180360 (C4 or C5); the cube left out in K (C1); the ceiling 32 for 35 (C3); C's cube root sectors called half as large (C6).
 NOT CHECKED: the card's code, control, countercheck and seals; what B2015 says.
 """
+import math
 import sys
 import time
 
@@ -210,7 +213,8 @@ def c5(X5, X4, G):
         for j in range(n):
             x = int(E[i, j]) * 12 % p
             row.append(x if x < p // 2 else x - p)
-        rows.append(row)
+        d = math.gcd(*row)                                                   # each row by its own denominator (the first run left all at 12)
+        rows.append([x // d for x in row])
     if max(abs(c) for r in rows for c in r) > 10 ** 6:
         return False, dict(kernel=dim, small=False)
     L = flint.fmpz_mat(rows).lll()
@@ -278,7 +282,7 @@ def c6(X5, X4, half=False):
     top1 = out[1][-1] * (2.2 if half else 1)
     rest = e[~near]
     ok = dim == 5184 and err < 1e-9 and near.any() and rest.max() < root - 0.01 and top1 < 3 and abs(e.min() + root) < 1e-9
-    return bool(ok), dict(dimension=dim, error="%.0e" % err, multiplicity=int(near.sum()), next_below=round(root - rest.max(), 4), cube_root_sectors_below=round(float(out[1][-1]), 4))
+    return bool(ok), dict(dimension=dim, error="%.0e" % err, multiplicity=int(near.sum()), next_below=round(float(root - rest.max()), 4), cube_root_sectors_below=round(float(out[1][-1]), 4))
 
 
 def main():

@@ -1,0 +1,2 @@
+  report: kernel with 180360: {'kernel': 0}
+CONTROL: each planted fault fails its line: True {'180360': True, 'no cube': True, 'ceiling 32': True, 'sectors larger': True}
