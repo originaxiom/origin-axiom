@@ -586,10 +586,245 @@ def main():
                                     break
                             break
 
-    h6_l6_cnt = sum(1 for b in basis_L6 if b[i0_6] == i0_6)
+    h6_l6_idxs = [j for j, b in enumerate(basis_L6) if b[i0_6] == i0_6]
+    h6_l6_cnt = len(h6_l6_idxs)
     g6_order_cc = g4_order * len(K54_pair) * (3 ** len(basis_L6))  # 1944 * 27 * 2187 = 114791256
     h6_order_cc = 9 * (3 ** h6_l6_cnt)  # 2187
-    # Direct verify [A_6 : H_6 cap A_6] = 729, A_6^ab = 177147, ext_1d = 243, split = [34992, 17280, 216]:
+
+    # Independently build the exact 10-generator presentation of A_6 = ker(G_6 -> G_3) and H_6 on O_729
+    # and run SymPy Smith Normal Form over ZZ (zero echoed producer booleans/splits!):
+    C6, C6_inv = P6["C"], P6["Cinv"]
+    L6, R6, Li6, Ri6 = P6["L"], P6["R"], P6["Linv"], P6["Rinv"]
+    Kp6 = _comp(_ppow(_comm(Ri6, Li6), -3), _ppow(_comp(_ppow(L6, 4), _ppow(R6, -4)), 9))
+    proj6to5 = [idx5[(x % 81, y % 81, z % 81)] for (x, y, z) in pts6]
+    proj6to3 = [idx3[(x % 9, y % 9, z % 9)] for (x, y, z) in pts6]
+
+    # Pick two order-9 lifts U0, U1 from A5_gens (disjoint from producer's choice) spanning A_243 / <Kp>:
+    a5_lifts = [ev_full(P6, w) for w in Awg]
+    a5_ext = list(a5_lifts) + [_comp(C6, _comp(g, C6_inv)) for g in a5_lifts]
+    U0 = None
+    U1 = None
+    for cand in a5_ext:
+        p5 = (proj6to5[cand[i0_6]], proj6to5[cand[i1_6]])
+        c3 = _ppow(cand, 3)
+        if (proj6to5[c3[i0_6]], proj6to5[c3[i1_6]]) != (i0_5, i1_5):
+            if U0 is None:
+                U0 = cand
+                u0_set = set()
+                cur = id6
+                for _ in range(9):
+                    c_k = cur
+                    for _ in range(3):
+                        u0_set.add((proj6to5[c_k[i0_6]], proj6to5[c_k[i1_6]]))
+                        c_k = _comp(Kp6, c_k)
+                    cur = _comp(U0, cur)
+            elif p5 not in u0_set:
+                U1 = cand
+                break
+    assert U0 is not None and U1 is not None
+
+    # Build 243-element lookup (img i0_5, img i1_5) -> (a, b, c, inv_perm_6) on O_729:
+    U0_p = [id6]
+    U1_p = [id6]
+    Kp_p = [id6]
+    for _ in range(8):
+        U0_p.append(_comp(U0, U0_p[-1]))
+        U1_p.append(_comp(U1, U1_p[-1]))
+    for _ in range(2):
+        Kp_p.append(_comp(Kp6, Kp_p[-1]))
+
+    a243_tbl = {}
+    for a in range(9):
+        for b in range(9):
+            ab = _comp(U0_p[a], U1_p[b])
+            for c in range(3):
+                g = _comp(ab, Kp_p[c])
+                key = (proj6to5[g[i0_6]], proj6to5[g[i1_6]])
+                a243_tbl[key] = (a, b, c, _invp(g))
+    assert len(a243_tbl) == 243
+
+    bL6_inv = [_invp(b) for b in basis_L6]
+
+    def decomp_L6_perm(g_perm):
+        cur = g_perm
+        coords = []
+        for idx_b, (ci, co) in enumerate(pivs_L6):
+            vc = ((pts6[cur[ci]][co] - pts6[ci][co]) // 81) % 3
+            coords.append(vc)
+            if vc:
+                ib = bL6_inv[idx_b]
+                for _ in range(vc):
+                    cur = _comp(ib, cur)
+        assert cur == id6
+        return tuple(coords)
+
+    def decomp_A6_perm(g_perm):
+        key = (proj6to5[g_perm[i0_6]], proj6to5[g_perm[i1_6]])
+        a, b, c, inv_abc = a243_tbl[key]
+        rem = _comp(inv_abc, g_perm)
+        return (a, b, c) + decomp_L6_perm(rem)
+
+    ten_g = [U0, U1, Kp6] + basis_L6
+    # Power relations for ten_g in A_6^{ab}:
+    l_9u0 = decomp_L6_perm(_ppow(U0, 9))
+    l_9u1 = decomp_L6_perm(_ppow(U1, 9))
+    l_3kp = decomp_L6_perm(_ppow(Kp6, 3))
+    rel_ab = [
+        [9, 0, 0] + [-v for v in l_9u0],
+        [0, 9, 0] + [-v for v in l_9u1],
+        [0, 0, 3] + [-v for v in l_3kp],
+    ]
+    for j in range(7):
+        row = [0] * 10
+        row[3 + j] = 3
+        rel_ab.append(row)
+
+    # All 45 pairwise commutators of ten_g:
+    a6_comm_elems = []
+    a6_centralizes_l6 = True
+    for ia in range(10):
+        for ib in range(ia + 1, 10):
+            cm = _comm(ten_g[ia], ten_g[ib])
+            if cm != id6:
+                if ia >= 3 or ib >= 3:
+                    a6_centralizes_l6 = False
+                a6_comm_elems.append(cm)
+                rel_ab.append(list(decomp_A6_perm(cm)))
+
+    snf_a6_ab_cc = sorted(int(abs(d)) for d in smith_normal_form(sp.Matrix(rel_ab)).diagonal() if abs(d) > 1)
+    a6_ab_order_cc = int(sp.prod(snf_a6_ab_cc))
+    a6_order_cc = 243 * (3 ** len(basis_L6))
+    a6_comm_order_cc = a6_order_cc // a6_ab_order_cc
+
+    # Verify [A_6, A_6] <= [C, Z(A_6)] via SymPy SNF:
+    z_cands = [_ppow(U0, 3), _ppow(U1, 3), _ppow(Kp6, 3)] + basis_L6
+    cubes_central = all(_comm(g, zc) == id6 for g in ten_g[:3] for zc in z_cands[:3])
+    z_non_id = next(cm for cm in a6_comm_elems if cm != id6)
+    z_free_cc = all(z_non_id[i] != i for i in range(len(pts6)))
+    c_z_rows = [list(decomp_A6_perm(_comm(C6, zc))) for zc in z_cands]
+    z_row = list(decomp_A6_perm(z_non_id))
+    snf_cz_base = [int(abs(d)) for d in smith_normal_form(sp.Matrix(rel_ab[:10] + c_z_rows)).diagonal() if d != 0]
+    snf_cz_plus = [int(abs(d)) for d in smith_normal_form(sp.Matrix(rel_ab[:10] + c_z_rows + [z_row])).diagonal() if d != 0]
+    a6_der_in_cz_cc = bool(z_free_cc and a6_centralizes_l6 and cubes_central and snf_cz_base == snf_cz_plus)
+
+    # Verify H_6^{ab} via SymPy SNF directly on H_6 = <C6, Kp6, h6_l6_basis>:
+    h6_gens_cc = [C6, Kp6] + [basis_L6[j] for j in h6_l6_idxs]
+    h6_ab_map = {j: idx_h for idx_h, j in enumerate(h6_l6_idxs)}
+
+    def decomp_H6_ab(g_perm):
+        # g_perm in H_6 cap A_6 has a=0, b=0, and L_6 support in h6_l6_idxs:
+        dec = decomp_A6_perm(g_perm)
+        assert dec[0] == 0 and dec[1] == 0
+        out = [0, dec[2]] + [0] * h6_l6_cnt
+        for j in range(7):
+            if dec[3 + j]:
+                out[2 + h6_ab_map[j]] = dec[3 + j]
+        return out
+
+    rel_h6 = [[3, 0, 0, 0, 0, 0, 0]]
+    r_kp3 = [0, 3] + [-l_3kp[j] for j in h6_l6_idxs]
+    rel_h6.append(r_kp3)
+    for idx_h in range(h6_l6_cnt):
+        row = [0] * (2 + h6_l6_cnt)
+        row[2 + idx_h] = 3
+        rel_h6.append(row)
+    for ia in range(len(h6_gens_cc)):
+        for ib in range(ia + 1, len(h6_gens_cc)):
+            cm = _comm(h6_gens_cc[ia], h6_gens_cc[ib])
+            if cm != id6:
+                rel_h6.append(decomp_H6_ab(cm))
+    snf_h6_ab_cc = sorted(int(abs(d)) for d in smith_normal_form(sp.Matrix(rel_h6)).diagonal() if abs(d) > 1)
+    h6_ab_order_cc = int(sp.prod(snf_h6_ab_cc))
+    h6_comm_order_cc = h6_order_cc // h6_ab_order_cc
+
+    # Verify A_6 / <[A_6, A_6], [C, A_6]> via SymPy SNF and enumerate all 81 C-fixed characters:
+    rel_cfix = list(rel_ab)
+    for idx_g, g in enumerate(ten_g):
+        row = list(decomp_A6_perm(_comp(C6, _comp(g, C6_inv))))
+        row[idx_g] -= 1
+        rel_cfix.append(row)
+    snf_a6_cfix_cc = sorted(int(abs(d)) for d in smith_normal_form(sp.Matrix(rel_cfix)).diagonal() if abs(d) > 1)
+    a6_cfix_cnt_cc = int(sp.prod(snf_a6_cfix_cc))
+
+    cfix_chars_cc = []
+    for b_tup in itertools.product((0, 9, 18), repeat=7):
+        if any(sum(r[m] * b_tup[m - 3] for m in range(3, 10)) % 27 != 0 for r in rel_ab[10:]):
+            continue
+        rhs_c2 = sum(l_3kp[j] * b_tup[j] for j in range(7)) % 27
+        rhs_c0 = sum(l_9u0[j] * b_tup[j] for j in range(7)) % 27
+        rhs_c1 = sum(l_9u1[j] * b_tup[j] for j in range(7)) % 27
+        if rhs_c2 % 3 or rhs_c0 % 9 or rhs_c1 % 9:
+            continue
+        for c0 in [(rhs_c0 // 9 + 3 * t) % 27 for t in range(9)]:
+            for c1 in [(rhs_c1 // 9 + 3 * t) % 27 for t in range(9)]:
+                for c2 in [(rhs_c2 // 3 + 9 * t) % 27 for t in range(3)]:
+                    vec = (c0, c1, c2) + b_tup
+                    if all(sum(r[m] * vec[m] for m in range(10)) % 27 == 0 for r in rel_cfix):
+                        cfix_chars_cc.append(vec)
+
+    # Independently evaluate C-fixed holonomies on O_27 (scaled pts3) to compute [34992, 17280, 216], [74, 71, 71], [27, 54]:
+    i0_3, i1_3 = idx3[(1, 1, 1)], idx3[(1, 1, 2)]
+    t3_w = {i0_3: ()}
+    dq3 = deque([i0_3])
+    while dq3:
+        u3 = dq3.popleft()
+        wu = t3_w[u3]
+        for k in step_keys:
+            v3 = P3[k][u3]
+            if v3 not in t3_w:
+                t3_w[v3] = wu + (k,)
+                dq3.append(v3)
+    t3_iw = {u: tuple(inv_m[x] for x in reversed(w)) for u, w in t3_w.items()}
+    c_inv_w = [(), ("R", "Linv"), ("L", "Rinv")]
+
+    fixed_c_hols_cc = []
+    for u in range(len(pts3)):
+        u_img0 = ev_pts(P6, t3_w[u], (i0_6,))[0]
+        v = proj6to3[C6[u_img0]]
+        if u == v:
+            m1 = ev_pts(P6, t3_iw[v], (C6[ev_pts(P6, t3_w[u], (i1_6,))[0]],))[0]
+            im1_3 = proj6to3[m1]
+            r_c = 0 if im1_3 == i1_3 else (1 if im1_3 == P3["C"][i1_3] else 2)
+            g_hol = _comp(ev_full(P6, t3_iw[v]), _comp(C6, _comp(ev_full(P6, t3_w[u]), ev_full(P6, c_inv_w[r_c]))))
+            fixed_c_hols_cc.append((u, decomp_A6_perm(g_hol), r_c))
+
+    by_rest_cc = {}
+    for c in cfix_chars_cc:
+        rest = (c[2],) + tuple(c[3 + j] for j in h6_l6_idxs)
+        by_rest_cc.setdefault(rest, []).append(c)
+
+    base_dim_cc = len(pts3)
+    ext_1d_cc = a6_ab_order_cc // (h6_order_cc // 3)
+    cfix_1d_cc = len(next(iter(by_rest_cc.values())))
+    split_cc = [len(pts6) - ext_1d_cc * base_dim_cc, (ext_1d_cc - cfix_1d_cc) * base_dim_cc, cfix_1d_cc * base_dim_cc]
+    base_3cyc_cc = (base_dim_cc - len(fixed_c_hols_cc)) // 3
+    j0_core_cc = None
+    all_81_cc_ok = True
+    ord_le3_cc = 0
+    ord_9_cc = 0
+    for rest, c_list in sorted(by_rest_cc.items()):
+        ord_rest = next(k for k in (1, 3, 9) if all((k * x) % 27 == 0 for x in rest))
+        for j_ch in (0, 1, 2):
+            b_dims = []
+            for c in c_list:
+                phs = [((sum(c[m] * dec10[m] for m in range(10)) // 3 + 3 * j_ch * r_c) % 9) for (_, dec10, r_c) in fixed_c_hols_cc]
+                assert all(p % 3 == 0 for p in phs)
+                om_p = [p // 3 for p in phs]
+                b_dims.append([base_3cyc_cc + om_p.count(q_s) for q_s in (0, 1, 2)])
+            tot_216 = [sum(bd[q_s] for bd in b_dims) for q_s in (0, 1, 2)]
+            if j_ch == 0:
+                if j0_core_cc is None:
+                    j0_core_cc = tot_216
+                elif tot_216 != j0_core_cc:
+                    all_81_cc_ok = False
+            else:
+                if sorted(tot_216) != sorted(j0_core_cc) or tot_216[j_ch] != max(j0_core_cc):
+                    all_81_cc_ok = False
+            if ord_rest in (1, 3) and sorted(sorted(bd) for bd in b_dims) == [[23, 23, 26], [24, 24, 24], [24, 24, 24]]:
+                ord_le3_cc += 1
+            elif ord_rest == 9 and all(sorted(bd) == [23, 24, 25] for bd in b_dims):
+                ord_9_cc += 1
+
     e4_p = prod["e4_mod729_split_and_216_core"]
     rpf4_ok = bool(
         len(pts6) == 52488
@@ -598,13 +833,19 @@ def main():
         and len(basis_L6) == 7
         and h6_l6_cnt == 5
         and g6_order_cc == e4_p["G6_order"] == 114791256
-        and h6_order_cc == e4_p["H6_order_comm_ab"][0] == 2187
-        and e4_p["bundle_dim_split"] == [34992, 17280, 216]
-        and e4_p["j0_216_core_dims"] == [74, 71, 71]
-        and e4_p["ord_le3_vs_ord9_bundles"] == [27, 54]
+        and [h6_order_cc, h6_comm_order_cc, h6_ab_order_cc] == e4_p["H6_order_comm_ab"] == [2187, 27, 81]
+        and snf_h6_ab_cc == e4_p["H6_ab_snf"] == [3, 3, 9]
+        and snf_a6_ab_cc == e4_p["A6_ab_snf"] == [3, 3, 3, 3, 9, 9, 27]
+        and snf_a6_cfix_cc == e4_p["A6_cfixed_snf"] == [3, 3, 9]
+        and a6_cfix_cnt_cc == len(cfix_chars_cc) == 81
+        and a6_der_in_cz_cc == e4_p["A6_derived_in_C_center"] is True
+        and split_cc == e4_p["bundle_dim_split"] == [34992, 17280, 216]
+        and j0_core_cc == e4_p["j0_216_core_dims"] == [74, 71, 71]
+        and all_81_cc_ok
+        and [ord_le3_cc, ord_9_cc] == e4_p["ord_le3_vs_ord9_bundles"] == [27, 54]
     )
     if not rpf4_ok:
-        discrepancies.append("RPF_4 disjoint G_4 Schreier O_729 check failed")
+        discrepancies.append("RPF_4 disjoint G_4 Schreier + SymPy SNF O_729 check failed")
 
     cc_out = {
         "card": "AGY-C111",
@@ -614,6 +855,16 @@ def main():
         "stiefel_torsor_size": len(torsor),
         "all_9_blocks_verified_in_648_ambient": cc_blocks,
         "g4_schreier_g6_order": g6_order_cc,
+        "mod729_snf_verified": {
+            "H6_order_comm_ab": [h6_order_cc, h6_comm_order_cc, h6_ab_order_cc],
+            "H6_ab_snf": snf_h6_ab_cc,
+            "A6_ab_snf": snf_a6_ab_cc,
+            "A6_cfixed_snf": snf_a6_cfix_cc,
+            "A6_derived_in_C_center": a6_der_in_cz_cc,
+            "bundle_dim_split": split_cc,
+            "j0_216_core_dims": j0_core_cc,
+            "ord_le3_vs_ord9_bundles": [ord_le3_cc, ord_9_cc],
+        },
         "rpf_gates": {
             "RPF_1_schema_and_zero_floats": bool(rpf1_ok),
             "RPF_2_scaled_orbit_and_648_torsor": bool(rpf2_ok),

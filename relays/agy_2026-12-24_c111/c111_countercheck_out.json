@@ -294,6 +294,47 @@
   "discrepancies": 0,
   "discrepancy_list": [],
   "g4_schreier_g6_order": 114791256,
+  "mod729_snf_verified": {
+    "A6_ab_snf": [
+      3,
+      3,
+      3,
+      3,
+      9,
+      9,
+      27
+    ],
+    "A6_cfixed_snf": [
+      3,
+      3,
+      9
+    ],
+    "A6_derived_in_C_center": true,
+    "H6_ab_snf": [
+      3,
+      3,
+      9
+    ],
+    "H6_order_comm_ab": [
+      2187,
+      27,
+      81
+    ],
+    "bundle_dim_split": [
+      34992,
+      17280,
+      216
+    ],
+    "j0_216_core_dims": [
+      74,
+      71,
+      71
+    ],
+    "ord_le3_vs_ord9_bundles": [
+      27,
+      54
+    ]
+  },
   "rpf_gates": {
     "RPF_1_schema_and_zero_floats": true,
     "RPF_2_scaled_orbit_and_648_torsor": true,
