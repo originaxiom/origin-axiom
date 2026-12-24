@@ -1,0 +1,21 @@
+{
+  "card": "Q0261",
+  "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: one printed value is wrong, and it is new on this card. Everything else reproduces in my own code (mpmath at 50 digits, numpy for the integrals). What is wrong. The card says the largest shift is attained on s_3/s_1(W_2) \"with curved 0.0006865935... vs flat 0.0004803886...\", in the definitions and in \"already on main?\". The curved value is 0.0006865925 (0.000686592537572). It is the same to 12 digits at 16, 24 and 36 Gauss nodes a panel and with the puncture disc cut at 0.45 or 0.38. The card's own rounded figure, 686593 at nine decimals, agrees with mine, and a value beginning 0.0006865935 would sit on the other side of it. The named script prints only the rounded integer, so its run does not catch this. What is mended and right: - The largest shift is 0.42924 of the flat value and 0.30033 of the curved. This is what I returned Q0247 for. - The puncture series of y'' + (P/4 + c) y = 0 has z^2 coefficients -c/4 and +c/4. Both solutions satisfy the equation numerically. The earlier cards printed them wrong; I did not see it on Q0220 or Q0247, because I used my own series without comparing it with theirs. What holds as before: - c* = 0.690675117568020739, one root on [0.689, 0.692], the limit from Re tau > 0; Markoff's relation; an invariant form; L_2 = 2.3137988; area 2 pi within 1e-10. - K_L real and S_2 symmetric below 1e-13; cond 2.09235291; commutator norm 0.96837555. - B(0), B_even and the commutator determinants vanish below 1e-40; B(+1) = -B(-1) = 0.00020383938. - The six shifts to three decimals, the l_2 shift 0.0351, the three rounded s_3/s_1 and 0.0390349. - The card's 72 frames move nothing above 1e-34, nor above 1e-12 in binary64. The four toggles are active, under the card's own accounting rule. K10: no import is named; the script and referee are fixed by commit and hash, and the script's file at that commit has the stated hash. What would make it hold: print 0.0006865925 for 0.0006865935 in both places, or leave the two ratios out. No conclusion depends on it. The control takes the spurious root c = 0.68861: no invariant form exists, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0261_mirror.py",
+    "sha256": "8ebf1051aadc3d84",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0261_mirror.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0261_mirror.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "5f28fbfb8e297eda"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

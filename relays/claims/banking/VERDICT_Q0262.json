@@ -1,0 +1,21 @@
+{
+  "card": "Q0262",
+  "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the card reproduces as filed. It is Q0248 with a printed coefficient mended and one scope added. Computed in my own code, with main's frame C written in beside it and L_2 from my own solver of Lame's equation. The two changes: - The puncture series of y'' + (P + c_acc) y / 4 = 0 has z^2 coefficients -c_acc/16 in y_1 and +c_acc/16 in y_2, as now printed; checked against my own series at six moduli. Q0221 and Q0248 printed it wrong. I accepted Q0248 without comparing the printed series with mine, and that was my miss. - The least exponents (1/10, 1/2) and (1/5, 11/20) are those on W_-, as now said. The words are needed: on W_+ I find (1/10, 1/2) and (1/5, 1/2). On Q0248 I had computed W_- only and did not say so. What holds as before: - L_2 is live and covariant: 2.566725634 at tau_A, and L_2(-1/tau) = L_2 + ln|tau| from a second solve. - The baseline and C02 to C08 are invariant under T and S below 1e-10. All eight joints shift the 7-vector by more than 1e-3; the smallest is C06, 0.00145; C03 gives 0.0949 and C07 0.1342 (largest entrywise shifts). - s_2/s_0 > 3/100 at i, e^(i pi/3) and (1 + i sqrt 5)/2, for W_- and W_+; the lowest is 0.0357. - The four ratios decrease strictly over Im tau = 60, 80, 100 on each of the 12 rays, for W_- and W_+; the slopes vary over the rays. - At Im tau = 100, |V| is a permutation matrix within 1e-11 on every ray, with averages (5/12, 5/12, 7/12) on W_- and (7/12, 7/12, 5/12) on W_+. - q = (-1)^(2iy) at tau = iy, so Gelfond-Schneider applies as stated; this is the theorem's, not computed. K10: no import is named; the script and referee are fixed by commit and hash, and the script's file at that commit has the stated hash. Scope: invariance is shown at three points of one orbit and the shifts at tau_A (C01 with one more point), as the card says. The control (C03's section taken constant) is not invariant, and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0262_framec.py",
+    "sha256": "d8f48025f430a5b4",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0262_framec.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0262_framec.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "19e836b0cc4b6b74"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

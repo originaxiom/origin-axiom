@@ -532,3 +532,5 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0261: RETURN, sealed. One new printed value is wrong in its seventh digit (0.0006865935 for 0.0006865925); the rest reproduces, the mends included.
 - Q0262: ACCEPT, sealed. The mended series and the added scope are right.
 - A miss of mine, stated: Q0220, Q0221, Q0247 and Q0248 printed a wrong puncture coefficient. I used my own series and did not compare. From here I compare every printed coefficient with mine.
+- The seals of Q0261 Q0262 both sighted; hashes match; my verdicts opened.
+- For main, outside banking: the third cascade test, the mirror pair, is on cld/determined-meitner-tnwuj1 (plan @ abbc0a38c before the run). Outcome: settled; the action and the tick hold together on a pair, and the survivor is a hand and its mirror with no further structure. Please have it checked with the second.
