@@ -25,7 +25,8 @@ G6 the half-period factor: sum over k >= 1 of (-1)^k k^-6 is -(31/32) zeta(6), a
 G7 above the census: for y from 3 to 12 (40 heights, 9 values of x in [0, 1/2]) the y-derivative of every one of the 8 potentials is positive.
    With the card's 72 points and this seat's grid below y = 3 (reported), no further critical point is seen. This is no proof.
 
-PLANTS: G0 (tau + j)/p for (tau - j)/p. G1 p^(-s) for p^(1 - s). G2 and G5 the old rule chi(a m - b n, -c m + d n). G3 the normaliser +31/32.
+PLANTS: G0 (tau + j)/p for (tau - j)/p. G1 p^(-s) for p^(1 - s). G2 the rule chi(a m + b n, c m + d n). G5 the old rule chi(a m - b n, -c m + d n)
+(in the first run G2 had the old rule too; it gives the same two fixed lines, so it was not caught). G3 the normaliser +31/32.
 G4 V_p without its mean. G6 2^(-2s) for 2^(1 - 2s). G7 the potential's reciprocal.
 
 NOT CHECKED: 'provably global' for V_3 and V_5 (the card itself says 'below the sampled points'); the card's 10^(-75) and 10^(-140) precisions
@@ -175,7 +176,9 @@ def act(g, p, ell, plant=None):
     """the line gamma^* maps ell to, by the card's rule, found by testing the transformed indicator on F_p^2"""
     a, b, c, d = g
     pts = [(m, n) for m in range(p) for n in range(p)]
-    if plant in ("G2", "G5"):
+    if plant == "G2":
+        image = {(m, n) for m, n in pts if in_line(p, ell, a * m + b * n, c * m + d * n)}
+    elif plant == "G5":
         image = {(m, n) for m, n in pts if in_line(p, ell, a * m - b * n, -c * m + d * n)}
     else:
         image = {(m, n) for m, n in pts if in_line(p, ell, d * m + b * n, c * m + a * n)}
@@ -382,7 +385,7 @@ def main():
     r = {k: res[k][1] for k in PLANTS}
     print("DECISIVE: G0 closed forms at i %s; brute force against the sublattice formulas, failures %d: %s"
           % (r["G0"]["closed"], r["G0"]["nbad"], v["G0"]))
-    print("DECISIVE: G1 [y^s]/zeta(2s) (inf, ell_j, sum) %s; ell_0 at p = 2, s = 3 is -31/32 %s; at tau = 4i %s: %s"
+    print("DECISIVE: G1 [y^s]/zeta(2s) (inf, ell_j, sum) %s; ell_0 at p = 2, s = 3 is -31/32 %s; at tau = 20i %s: %s"
           % (r["G1"]["table"], r["G1"]["dy"], r["G1"]["num"], v["G1"]))
     print("DECISIVE: G2 P^1(F_5) orbit sizes and fixed lines, L %s, L R %s: %s" % (r["G2"]["L"], r["G2"]["LR"],
                                                                                     v["G2"]))
