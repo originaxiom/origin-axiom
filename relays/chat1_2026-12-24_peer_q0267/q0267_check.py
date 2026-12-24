@@ -31,13 +31,11 @@ PLANTS: K_cusp^3 in place of L^12 (M2), the block (0, 0) called active (M4), the
 divisor in M5. (The first full control left out [A, A] instead; that changes nothing, since [A, A] <= [C, Z(A)], so it was not caught.)
 """
 import itertools
-import os
 import sys
 
 import numpy as np
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tower import Filtered, Tower, kernel  # noqa: E402
+from tower import Filtered, Tower, kernel
 
 RNG = np.random.default_rng(267)
 

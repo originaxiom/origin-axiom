@@ -26,17 +26,16 @@ PLANTS: the undivided valuation 2 d + 1 (H3); the third power of L in place of a
 index (H5); the normal form's second-order term left out on RRLL (H6).
 NOT CHECKED: "bijective Lazard cubing" beyond ranks; the trace moments (their values are not on the card); the card's countercheck and seals.
 """
+import functools
 import itertools
 import math
-import os
 import sys
 
 import mpmath as mp
 import numpy as np
 import sympy as sp
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tower import Filtered, Tower, kernel  # noqa: E402
+from tower import Filtered, Tower, kernel
 
 mp.mp.dps = 60
 
@@ -180,7 +179,7 @@ def h5(plant=None):
         L, Ld, S, Sd = weil(N, 1, zs, lambda x: pow(int(x) % p, -1, p), None)
         L, Ld, S, Sd = (np.array(M, dtype=object) % p for M in (L, Ld, S, Sd))
         L, Ld, S, Sd = (M.astype(np.int64) for M in (L, Ld, S, Sd))
-        mul = lambda *Ms: __import__("functools").reduce(lambda A, B: A @ B % p, Ms)
+        mul = lambda *Ms: functools.reduce(lambda A, B: A @ B % p, Ms)
         R, Rd = mul(S, Ld, Sd), mul(S, L, Sd)
         g = mul(S, S, Rd, L)
         gi = mul(g, g)
