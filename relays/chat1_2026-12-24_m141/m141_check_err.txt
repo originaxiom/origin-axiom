@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "<path>/m141_check.py", line 155, in <module>
-    else: print("   g0 = %s: %d independent of %d real conditions; largest residual of all after the projection: %s; Q is above %.1e off its kernel (Cholesky at 50 digits): %s" % (g0, c_[0], c_[1], mp.nstr(c_[2], 3), c_[3], c_[4]), flush=True)
-                                                                                                                                                                                        ~~^^^
-TypeError: 'NoneType' object is not subscriptable
