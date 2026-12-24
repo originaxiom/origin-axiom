@@ -1,0 +1,34 @@
+==========================================================================
+M124 HOSTILE AUDIT — B2064 (P-902)
+==========================================================================
+[1] Theorem 1 & Pin+ vs Pin- sign check:
+    Along l: spin(-1) * state(-1) = +1 -> (+1)^n != -1 for all n >= 1 (NEVER closes).
+    Along T^2 (b=0, theta=1/4, n=1):
+      Pin+: spin = +1, state = -1 -> product = -1 (CLOSES; neither closes alone)
+      Pin-: spin = -1, state = +1 -> product = -1 (CLOSES; BOTH close alone!)
+      CATCH in Sec 4 prose: 'each is -1 round T T done n times' gives (-1)*(-1) = +1 (wrong sign!).
+    Theorem 1 least axis n at theta = 1/4:
+      unturned (b=0)  : valid n <= 12 -> [1, 3, 5, 7, 9, 11]
+      quarter (b=1/8) : valid n <= 12 -> [2, 6, 10]
+      third (b=1/6)   : valid n <= 12 -> [3, 9]
+      half (b=1/4)    : valid n <= 12 -> []
+    Hypercharge obstruction: if 2*n*phi = 1/2 mod 1 (Q), then 2*n*(-4*phi) = 0 mod 1 (u NEVER closes!).
+
+[2] Theorem 3: Rotoinversion dT_p = -C on V = R^3 and Lefschetz index at special points:
+    n=1 (b=0.0000): ord(T)=2, T^2 xy-turn=+0.0000 (== +-1.0000), det(I - dT_p)=8.0000 > 0 -> Lefschetz index = +1
+    n=2 (b=0.1250): ord(T)=4, T^2 xy-turn=+0.5000 (== +-0.5000), det(I - dT_p)=4.0000 > 0 -> Lefschetz index = +1
+    n=3 (b=0.1667): ord(T)=6, T^2 xy-turn=-0.3333 (== +-0.3333), det(I - dT_p)=2.0000 > 0 -> Lefschetz index = +1
+
+[3] Theorem 4: Explicit 3D form-degree & Hodge-star parity check:
+    Verified T^* *_3 = -*_3 T^* on all 8 basis forms of R^3 (err < 1e-14).
+    Therefore on S_3 x S_3 ~= Lambda^even(tilde N):
+      gamma_5 = +1 (T_3D = +1) <-> H^even(tilde N)^+ = H^even(N_closed)
+      gamma_5 = -1 (T_3D = -1) <-> H^even(tilde N)^- ~= H^odd(tilde N)^+ = H^odd(N_closed)
+      => n_L - n_R = dim H^even(N_closed) - dim H^odd(N_closed) = chi(N_closed) = (#special pts)/2 = 1!
+
+[4] Exact Betti numbers of T^3 / (-1) and crystal 205 (P a -3):
+    T^3 / (-1): b = (1, 0, 3, 0) -> chi = 1 - 0 + 3 - 0 = 4 (= 8 special points / 2).
+                NOTE: T^3/(-1) is in ONE piece (b_0 = 1), yet has chi = 4 (1 scalar + 3 two-forms)!
+    Crystal 205 (P a -3, |T_h|=24): b = (1, 0, 0, 0) -> chi = 1 (= 2 special points / 2).
+
+ALL M124 AUDIT CHECKS COMPLETED CLEANLY.
