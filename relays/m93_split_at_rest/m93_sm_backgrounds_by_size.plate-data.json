@@ -1,0 +1,103 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m93_split_at_rest/m93_split_at_rest.py",
+  "report": "relays/m93_split_at_rest/FINDINGS_M93.md"
+ },
+ "x": {
+  "label": "Run size N (odd, cube-unturned runs)"
+ },
+ "y": {
+  "label": "Count"
+ },
+ "series": [
+  {
+   "name": "Cube-unturned cyclic runs at size N",
+   "points": [
+    [
+     3,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     13,
+     28
+    ],
+    [
+     15,
+     91
+    ]
+   ]
+  },
+  {
+   "name": "Min SM backgrounds per central T (always >= 3)",
+   "points": [
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     35
+    ],
+    [
+     11,
+     15
+    ],
+    [
+     13,
+     75
+    ],
+    [
+     15,
+     27
+    ]
+   ]
+  },
+  {
+   "name": "Max SM backgrounds per central T (tr(M_w) - c_5)",
+   "points": [
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     75
+    ],
+    [
+     11,
+     135
+    ],
+    [
+     13,
+     307
+    ],
+    [
+     15,
+     1363
+    ]
+   ]
+  }
+ ]
+}

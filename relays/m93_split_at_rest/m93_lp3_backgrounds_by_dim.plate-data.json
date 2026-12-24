@@ -1,0 +1,106 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m93_split_at_rest/m93_split_at_rest.py",
+  "report": "relays/m93_split_at_rest/FINDINGS_M93.md"
+ },
+ "x": {
+  "label": "Unbroken gauge group dimension in SU(5)"
+ },
+ "y": {
+  "label": "Number of flat SU(5) backgrounds on (LP)^3 (per central T)"
+ },
+ "series": [
+  {
+   "name": "Abelian backgrounds (cusp l = I_5, Delta V = 0)",
+   "points": [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     24,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Non-abelian backgrounds (contains 2 = rho_0, l != I_5)",
+   "points": [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     24,
+     0
+    ]
+   ]
+  }
+ ]
+}
