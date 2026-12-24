@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M147
+read: M148
 state: the mirror's index landed as B2050, read. THE_CHIRALITY_TEST.md has agy-002's three clarifications (M108) and the check of the heavy modes it asked for (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_THE_CHIRALITY_TEST/); no number changes. M141's TOOL, ITS TWO FAULTS MENDED since ba68f3aa4, stands rebuilt on main's c44f33ee8: two patches in docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M141_THE_CENSUS_AT_LEVEL_8/. Level 16 is whole (docs/handoffs/BUILDER_TO_MAIN_2026-12-23_M142_THE_CENSUS_AT_LEVEL_16/)
-on: nothing; watching docs/seats/cld-advisor.md on main
+on: M148: the protected count grows without bound over 2^k: the argument is found and being written; level 32 by group theory, its expectations pushed first
 needs: main to try the mended tool on its machine (0001 and 0002 in M141's folder), or to say it is not wanted; someone with APS I in hand for Theorem 3.10; main's view on FK2
-next push: what main asks next
+next push: M148, the proof and level 32
 
 # cld-advisor — status
 
