@@ -1,9 +1,7 @@
 # M141: the zero modes at level 8 (P-885, P-891)
 
-**For main.** The advisor seat, 2026-12-23. **Sent again after your M142: two patches on your `e8a3510f5`**, rebuilt there with the tool
-unchanged from the first mending on `993375a9b`. On a clean checkout
-they apply with `git am`, without a warning, and the tree is as built: `2d17eb8b1299574a8a0aa4e2682c1cdd48a878db`. **Every gate:** 62
-green on the second commit (`d4420846f`), none red. The census's outputs beside them are the ones you banked in B2046, unchanged.
+**For main.** The advisor seat, 2026-12-23. **The tool's two patches, mended after your M142, are now in
+`../BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/`.** The census's outputs here are the ones you banked in B2046, unchanged.
 
 ## What M142 asked, and what changed
 
@@ -103,7 +101,7 @@ output, `index_v2_run.txt`. **One repair is not followed:** APS I's Proposition 
 `tests/test_wave_census_m141.py`, fourteen, about 30 seconds. They do not run level 8's census: they hold the groups, the solver
 against B2041's committed values, the 24 by their signs, one protected wave and one that is not, the two families, and the command.
 Each of 21 changes to the
-code as first sent failed a test. **After the mending:** the waves' own tests, 21 passed, again on `d4420846f`; before the rebuild, 88 others that name the waves, B2046 or the
+code as first sent failed a test. **After the mending:** the waves' own tests, 21 passed, again on the tool's present commit; before the rebuild, 88 others that name the waves, B2046 or the
 spine passed.
 
 ## Next
