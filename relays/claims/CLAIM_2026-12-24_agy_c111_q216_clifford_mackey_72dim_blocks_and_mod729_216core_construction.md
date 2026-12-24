@@ -2,7 +2,7 @@
 
 - card id: new
 - seat code: fam3-v1-high-01
-- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, c1fd3ac6412cd39986ff153d82480e8bdeb86a62
+- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, 6b62e9de3237e92b826eef1995b0269353e6d6d8
 - kind: theorem
 - touches: P-630, P-882
 - effect: conditions — P-630 and P-882 (constructs explicitly the shared M51 finite-group and Clifford-Mackey objects unblocking
@@ -70,12 +70,14 @@
 - decisive lines: 4 lines marked "DECISIVE:", SHA-256 47d432f4330b9a92
 - failing control: python3 relays/agy_2026-12-24_c111/c111_control.py
 - second computation: fam3-v1-high-01 disjoint cold-room countercheck relays/agy_2026-12-24_c111/c111_countercheck.py
-  (SHA-256 3f2b50ccc329a9e1, stdout SHA-256 1c31bb4dfc9b1ac6, JSON output SHA-256 e5c6aa9495e934f0, zero shared
+  (SHA-256 76f7d107ffc17317, stdout SHA-256 1c31bb4dfc9b1ac6, JSON output SHA-256 050cc34bebf3b887, zero shared
   imports and zero echoed producer booleans, using scaled coordinates a_i = x_i / 3 mod 3^(k - 1) seeded from (1, 1, 2), constructing
   the ambient 648-point right-coset Stiefel torsor T_648 = G_5 / (K_27 * <C>) directly on O_243^2 without any Schreier transversal or
   holonomy table, verifying right-action commutation of K_p and L^12, L^12 centrality, and L/R inversion of K_p mod K_27, extracting
   all 9 blocks' C-sector dims and exact Z[omega] traces of H_1, H_2, K_skew, K_skew^2, K_skew^3 via ambient 648-dim Fourier traces
-  (zero 72-dim matrices), and verifying O_729 via disjoint G_4 (order 1944) Schreier expansion with 0 discrepancies and 4/4 RPF gates)
+  (zero 72-dim matrices), and independently verifying O_729 via disjoint G_4 (order 1944) Schreier expansion + SymPy Smith normal form
+  for H_6^{ab}, A_6^{ab}, [A_6, A_6] <= [C, Z(A_6)], and all 81 C-fixed core bundles giving [34992, 17280, 216], [74, 71, 71], and
+  [27, 54] with 0 discrepancies and 4/4 RPF gates)
 - already on main?: git grep sweep for "Q_216|B_\{0, 1\}\^act|34992|17280" on origin/main (c44f33ee8) returns 0 hits: filed per M51
   as the single standalone construction card defining (m, c_2), Q_216, the nine 72-dim Clifford-Mackey blocks and their holonomies,
   B_{0, 1}^act with Y_a and C_sym, and the mod-729 [34992, 17280, 216] split and 216-dim C-fixed core, on which Q0077, Q0102, Q0127,
