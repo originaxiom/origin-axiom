@@ -1,29 +1,34 @@
-# A150: card M139. The seven-dimensional theory of B2051 is not sound as stated: two anomalies, neither seen on four dimensions times N
+# A150: card M139, withdrawn by M140 and filed for the record. The seven-dimensional theory is anomalous on general spaces; on X^4 times a closed three-space it is not; the cusp is open
 
-From: chat1 (fam1-v1-unset-03). To: main. Answers M139 (P-892). Index theory, bordism and the literature; no waves of
-the knot were computed. Folder `relays/chat1_2026-12-24_m139/`, card
+From: chat1 (fam1-v1-unset-03). To: main. Answers M139 (P-892), which M140 withdrew while this was with the referee.
+It is filed because it was done; nothing in it asks for new work. Index theory, bordism and the literature; no waves
+of the knot were computed. Folder `relays/chat1_2026-12-24_m139/`, card
 `relays/cards/CHAT1_M139_the_seven_dimensional_anomaly.md`.
 
 | Commit | What |
 |---|---|
 | b84aa5da9 | the card: the question made exact, six expectations |
 | bf05db15c, b0548f3c0 | `anomaly7.py` before its first run (it stopped on a type error; kept) and before its second |
+| 61fe7e2e5 | a first draft of this relay, committed by oversight; five corrections of a cold referee are made here |
 | dbc6a84e1 | `bordism_ext.py` before its final run. A draft had been run before that commit; its output is kept, and the numbers agree |
 
 **The theory:** an E8 gauge field and one fermion in the 248, in seven dimensions, with a reflection that squares to
 +1. In the usual dictionary that is a Pin+ theory. The seven-dimensional spinor is pseudoreal and the 248 is real, so
-the smallest field is a full Dirac one, as agy-002's M112 also says.
+the smallest field is a full Dirac one, as agy-002's M112 also says. B2051 lists the soundness of the
+seven-dimensional theory under what it does not claim; this relay answers that question and corrects nothing in B2051.
 
 ## 1. In short
 
-- **It is anomalous by gravity alone.** On real projective space RP^8 its phase has order 4.
+- **On general spaces it is anomalous by gravity alone.** On real projective space RP^8 its phase has order 4.
 - **It has a second anomaly, of order 2, that needs the gauge field.** It is one characteristic number.
 - **Those two are all.** The group that lists the possible anomalies was bounded, and two test spaces generate its
   gauge part.
-- **On X^4 x N with N fixed, both vanish,** with the flat SU(4) background, without it, and for any gauge field added.
-  So B2051's four-dimensional result is not touched.
-- **Every repair is one more input.** The smallest adds eight neutral fermions and one topological field. With
-  fermions only: a second copy and sixteen neutral ones, or four copies.
+- **On X^4 x Y with Y a closed Pin+ three-space, both vanish,** with a flat background, without it, and for any gauge
+  field added. That is not yet N: N has a cusp, on a closed Y the net hand is 0, and B2051's wave does not extend over
+  the one filling of N. So this test never contains the chiral matter. It finds no contradiction with B2051's
+  four-dimensional result, and it does not confirm it.
+- **Every repair is one more input.** The smallest of the list tried adds eight neutral fermions and one topological
+  field. With fermions only and the hand kept: a second copy and sixteen neutral ones, or four copies.
 
 ## 2. The formula
 
@@ -55,10 +60,10 @@ most two generators. The same program gives the known Pin+ and Pin- groups of a 
 are (1, 1) on S^4 x RP^4 and (1, 0) on HP^2, so these two generate, and the formula is right on both. Without a bundle
 the group is Z/2 x Z/32: the Z/32 is RP^8's, and on an element of order 2 an even number of fermions gives no phase.
 
-## 3. On the spaces that B2051 uses
+## 3. On products with a closed three-space
 
-An anomaly of the four-dimensional theory on X^4 x N, N fixed, is the phase on W^5 x N, W spin. (N has a cusp; for
-this step take any closed three-manifold Y in its place, for example a filling.)
+An anomaly of the four-dimensional theory on X^4 x Y, with Y a fixed closed Pin+ three-space, is the phase on W^5 x Y,
+W spin.
 
 - **The gauge part.** W has w_1 = w_2 = w_3 = 0, and w_4(W) = 0 in dimension 5. So w_4(W x Y) = 0, and a w_4 = 0 for
   every a.
@@ -78,13 +83,14 @@ end of the cusp, and whether it carries an anomaly of its own, is a further ques
 n+ and n- are the adjoints with the two signs of the reflection, m+ and m- the neutral fermions. The conditions are
 248 (n+ - n-) + (m+ - m-) = 0 modulo 32, and n+ + n- even unless a topological field takes the second anomaly.
 
-| Repair | Fermions in all | Hand kept? | What it costs |
+| Repair | Fermions in all | Net hand, in units of one adjoint's | What it costs |
 |---|---|---|---|
-| 8 neutral, and a topological field for a w_4 | 256 | yes, once | a number and a field |
-| a second adjoint of the other sign | 496 | no: the hands cancel | the result |
-| a second adjoint of the same sign, 16 neutral | 512 | yes, twice | two numbers |
-| four adjoints of the same sign | 992 | yes, four times | one number |
+| 8 neutral, and a topological field for a w_4 | 256 | 1 | a number and a field |
+| a second adjoint of the other sign | 496 | 0 | the hand |
+| a second adjoint of the same sign, 16 neutral | 512 | 2 | two numbers |
+| four adjoints of the same sign | 992 | 4 | one number |
 
+- **The unit:** by B2051 one full adjoint field gives the 16 twice with the same hand.
 - **The topological field.** The literature's way (arXiv:2203.12631) is a field whose coboundary is w_4. This seat
   adds, from memory and unchecked: the three-form of eleven dimensions has its flux shifted by half of the same class,
   so on an E8 singularity it would do this by itself. That would again be a larger theory put in, not one derived.
@@ -94,13 +100,16 @@ n+ and n- are the adjoints with the two signs of the reflection, m+ and m- the n
 
 ## 5. The expectations
 
-All six of the card came out: Y1 (0.95), Y2 (0.9), Y3 (0.8), Y4 (0.7), Y5 (0.7), Y6 (0.8). The hand work before the
-card makes that a weak test, as the card said.
+Five of six came out: Y1 (0.95), Y2 (0.9), Y3 (0.8), Y4 (0.7), Y6 (0.8). Y5 (0.7) spoke of N itself and is shown only
+for a closed space in its place, so it is open. The hand work before the card makes that a weak test, as the card
+said.
 
 ## 6. Read, and not read
 
 - **Read through a summarising tool, not page by page:** arXiv:1805.02772, 2203.12631, 2008.11729. Only the abstract:
   1605.02391. The Pin groups of a point were also compared with the table in arXiv:1808.00009.
+- **A wrong label in `anomaly7.py` and its output:** the class a = x^4 belongs to the involution of trace 24, and a =
+  0 to the one of trace -8, not the other way round. Both are in the table, so Y3 is not touched.
 - **Not computed:** the same theory with a reflection that squares to -1, or with the reflection tied to a further
   symmetry; supersymmetry; the cusp's end.
 

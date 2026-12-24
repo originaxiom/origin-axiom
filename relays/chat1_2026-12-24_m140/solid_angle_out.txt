@@ -1,0 +1,12 @@
+the angles between the three vectors, from the representation itself, at the common point:
+   corner pi/2  0.500000 pi
+   corner pi/3  0.666667 pi
+   cusp         0.750000 pi
+the area formula at the common point, A = pi/4: 0.625000; at the other sign of L, A = 3 pi/4: 0.125000
+the test
+   A = 2/7   pi: from the runs 0.56450, from the area 0.56450, difference +3.3e-07
+   A = 5/12  pi: from the runs 0.40962, from the area 0.40962, difference -6.0e-08
+   A = 9/20  pi: from the runs 0.37796, from the area 0.37796, difference -8.0e-08
+   A = 8/15  pi: from the runs 0.30492, from the area 0.30492, difference +1.4e-06
+   A = 7/10  pi: from the runs 0.16841, from the area 0.16841, difference +2.8e-08
+   A = 3/13  pi: from the runs 0.66504, from the area 0.66503, difference +1.0e-05
