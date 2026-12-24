@@ -1,0 +1,13 @@
+ties up to names and undoing (small letter = done, capital = undone; read from the right)
+length 2: 2 classes, 1 hold in T_4, 1 of those with two whole-number records: ab (1, -1, 1)
+length 3: 2 classes, 1 hold in T_4, 1 of those with two whole-number records: aaB (1, -1, -1)
+length 4: 10 classes, 2 hold in T_4, 1 of those with two whole-number records: aabb (1, 0, -1, 0, 1); aBAb (1, -3, 1)
+length 5: 20 classes, 3 hold in T_4, 0 of those with two whole-number records: 
+length 6: 70 classes, 17 hold in T_4, 0 of those with two whole-number records: 
+world (trace, determinant): [(-1, -1), (1, -1), (3, 1)]
+world (trace, determinant): [(1, 1)]
+sixfold        b = ab > a :  x0 = x1 x2'
+golden         b = aaB > a :  x0 = x1' x2
+golden twice   b = aBAb > a :  x0 = x0' x-1 x0' x1
+halves         b = aB > a :  x0 = x0' x1
+three records  b = aab > a :  x0 = x2 x3'

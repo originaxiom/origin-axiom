@@ -1,0 +1,8 @@
+S1: group of the differences under both ties, order and finished: (8, True) | both ties hold for one pair among the 8: ((0, 2), (0, 1))
+length 2: reach b 1, reach the other thing above b 1 ['AB']
+length 3: reach b 2, reach the other thing above b 2 ['aaB', 'Abb']
+length 4: reach b 2, reach the other thing above b 2 ['aabb', 'aBAb']
+length 5: reach b 6, reach the other thing above b 6 ['abbAb', 'aBaab', 'aBABB', 'AAAAB']
+length 6: reach b 31, reach the other thing above b 31 ['aaaaaB', 'aaabAB', 'aaaBAB', 'aaBBBB']
+length 7: reach b 100, reach the other thing above b 100 ['aaaaabb', 'aaaaBAb', 'aaabaaB', 'aaabbAB']
+length 8: reach b 276, reach the other thing above b 276 ['aaaabbAb', 'aaaaBaab', 'aaaaBABB', 'aaabaabb']
