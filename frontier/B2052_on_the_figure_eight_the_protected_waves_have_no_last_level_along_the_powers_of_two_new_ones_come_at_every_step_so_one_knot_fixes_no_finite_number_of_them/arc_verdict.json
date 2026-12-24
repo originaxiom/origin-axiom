@@ -1,0 +1,27 @@
+{
+ "id": "B2052",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2046",
+  "B2048",
+  "B2050"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the builder's M148 (harvest row 2145): the theorem, its proof and the tables to level 32, read line by line, its finite facts recomputed by main's own code"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the figure-eight's flat bundles through SL(2, Z[w]/2^k) times 2T, k >= 3, kept by the mirror",
+  "object": "the number of bundles whose zero mode the mirror protects",
+  "reach": "single",
+  "hypotheses": "T-MIRRORS-INDEX; levels that are powers of two; one thread"
+ },
+ "claim_one_line": "THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the squares of the cusp's sign sums in the family 1' add to exactly 2N, so at every step along the powers of two a new protected wave appears and their number is infinite; one knot fixes no finite number of them, and only something put in, a fixed gauge group for one, ends the tower",
+ "weave_or_thread": "thread (m004)"
+}

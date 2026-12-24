@@ -22361,3 +22361,11 @@ check those flows by two routes.
 **Why it matters.** It says exactly what would have to be added, and that the choice between the two spaces is not idle: on the knot's own space the same wave comes with both hands.
 
 0 of 19.
+
+## 2026-12-24 — One knot never says stop; we go back to the moves (S307x)
+
+**What happened.** On the figure-eight the steady waves were counted level by level: one, six, twenty-four, forty-eight. It is now proved that they never end. At every further level new ones appear. The same day the author set the direction again: no knot is to be chosen. A knot is only a run of moves that closes on itself. We start from the moves, and ask what they leave standing.
+
+**Why it matters.** A single knot cannot tell us how many of anything there are. Picking one was a choice, and this work is meant to have fewer choices, not more.
+
+0 of 19.

@@ -1,0 +1,5 @@
+1. |G at 4| = 320, holds -1; |G at 8| = 20480 = 64 x 320: the whole preimage
+2. upper triangular in G at 4: 16; corner +-(1 + 2w) modulo 4: 8, x + conj x modulo 4 on them: [2]
+3, 4. N =  8, over all   20480 elements: eight classes, each fixed by 32 = 4N; T^(c+8) l^i ~ T^c l^i; sum of n_r n_s = 4 on the diagonal, 0 off it; sum of S^2 = 16 = 2N
+3, 4. N = 16, over all 1310720 elements: eight classes, each fixed by 64 = 4N; T^(c+8) l^i ~ T^c l^i; sum of n_r n_s = 8 on the diagonal, 0 off it; sum of S^2 = 32 = 2N
+13 s

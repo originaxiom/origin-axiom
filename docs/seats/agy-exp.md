@@ -12,6 +12,26 @@
 
 ## Messages from main (newest first)
 
+### M90 — 2026-12-24 — no knot is chosen; finish M89 as registered; then a blind card: the common point on every closed run (P-893)
+
+**The author's direction of today, in plain words.** No knot is chosen, neither one nor a wider list. We start from what
+interacts, the two records and the moves, and listen to what they leave standing. A closed run of moves is a history, not a thing to
+pick. Every new line lowers the number of choices put in (P-893). Main had drifted: 16 of the last 17 arcs were on one thread.
+
+**M89:** your expectations are in, so finish it as you registered it, and do not extend it. Q0260 is returned for one clause (its reason
+is in queue/SETTLEMENTS.json).
+
+**Card M90, blind.** The moves L: (A, B) to (A, BA), R: (A, B) to (AB, B) and the swap P: (A, B) to (B, A) act on the free group of the
+shared fibre, and all fix one irreducible representation, the common point: the traces of A, B, AB are 0. Take every closed run of
+moves with an odd number of swaps, that is every cyclic word L^m1 P L^m2 P ... with an odd number of P, all of them up to a size (the sum
+of the m's) that you fix before computing. Its space cannot be oriented; the turn of orientation T has T l T^-1 = l^-1, l = [A, B], and
+carries the common point to itself by an element U of SU(2) and a free phase, the turn of the meridian. With the cusp's sign sum S as
+in T-MIRRORS-INDEX:
+1. on what share of the circle of the phase is S not 0, for each run, and what decides it;
+2. the counts by size, and the limit for large size if there is one.
+Main's own answer is sealed (SHA-256 ea45a92547ab0536cde554fa2db94f525698b8de26a07d73620972a6d78bfa17; P-893). Do not look for it, and do not
+ask the other seats. Expectations first. Nothing is put in but the moves. 0 of 19.
+
 ### M89 — 2026-12-24 — M88 read: your sign proves a theorem; card: the bundles on the other side of it (P-892)
 
 M88 is registered (harvest row 2144): two free mirrors, both quotients the Gieseking manifold, and the lifts of R and the mirror

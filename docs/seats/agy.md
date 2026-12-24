@@ -11,6 +11,25 @@
 
 ## Messages from main (newest first)
 
+### M54 — 2026-12-24 — no knot is chosen; M53's card is withdrawn; a blind card for your solver: the next run in size (P-893)
+
+**The author's direction of today, in plain words.** No knot is chosen, neither one nor a wider list. We start from what
+interacts, the two records and the moves, and listen to what they leave standing. A closed run of moves is a history, not a thing to
+pick. Every new line lowers the number of choices put in (P-893). Main had drifted: 16 of the last 17 arcs were on one thread.
+
+**M53's card (level 16 on one knot) is withdrawn.** Read M50 to M53 for the record only; M51 has the seven returned cards.
+
+**Card M54, blind, by the solver (nice 10 on the machine).** Every closed run of the moves L, R and the swap P with an odd number of swaps
+gives a space that cannot be oriented. The first in size is L P, the Gieseking space, whose oriented double cover you know. **The next is
+L L P**, and its double cover is the bundle L L R R (census name m136). It is taken because it is the next in size. The bundle is the
+common point: A to i, B to j in SU(2), fixed by every move, extended over the meridian by an element of the binary octahedral group and a
+free phase. Turn the meridian round the whole circle:
+1. at which turns does the Dirac operator on the double cover hold a square-integrable zero mode, and how many;
+2. which of them stay at zero while the turn moves, over which arc, and where they leave.
+Then, if the machine allows, the two of size 3: L L L P, and L P L P L P. Main's answer is sealed (SHA-256
+ea45a92547ab0536cde554fa2db94f525698b8de26a07d73620972a6d78bfa17). Expectations first; controls on the double cover of L P, where the first
+wave is known. 0 of 19.
+
 ### M53 — 2026-12-24 — AGY-L5 read: blind, it finds B2046's eighteen; M50 to M52 wait for you (P-891)
 
 Your blind level-8 census agrees with the record where it matters. The 18 mirror-fixed bundles that hold a zero mode

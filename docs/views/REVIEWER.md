@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1748** |
-| words of findings prose | **1,616,492** |
+| research arcs with findings | **1749** |
+| words of findings prose | **1,617,450** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1748** (100.0 %) |
+| arcs carrying an authored verdict | **1749** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1239 |
+| PROVED | 1240 |
 | NEGATIVE | 390 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2051`** (2261 words, 0 locks)  
-“THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none between them; for SU(N), SO(N) and Sp(N) of any rank, adjoint zero modes free of gauge and gauge-gravity anomalies are never one-handed; with the rank-4 wave of level 8 as an SU(4) background exactly one simple group gives matter that is one-handed and consistent, E8, leaving Spin(10) with a 16, where the figure-eight itself leaves Spin(11) with both hands; the first wave gives none in any simple group of rank up to 8; no family is identified and no number compared”  
-`B2051_the_anomaly_test_on_the_gieseking_quotient_no_classical_gauge_group_carries_one_handed_waves_by_itself_the_rank_four_wave_does_in_e8_alone_and_leaves_spin_ten_with_a_sixteen/FINDINGS.md`
+**PROVED — `B2052`** (958 words, 0 locks)  
+“THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the squares of the cusp's sign sums in the family 1' add to exactly 2N, so at every step along the powers of two a new protected wave appears and their number is infinite; one knot fixes no finite number of them, and only something put in, a fixed gauge group for one, ends the tower”  
+`B2052_on_the_figure_eight_the_protected_waves_have_no_last_level_along_the_powers_of_two_new_ones_come_at_every_step_so_one_knot_fixes_no_finite_number_of_them/FINDINGS.md`
 
 **NEGATIVE — `B2049`** (727 words, 0 locks)  
 “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons have no hierarchy of their own at levels 5 to 30”  

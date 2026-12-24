@@ -1,0 +1,30 @@
+N = 8: 24 representations kept by the mirror; least gap 6e-02, characters miss by 7e-14
+   n0 .. n3 are whole, and the sums of n_r n_s are N/2 on the diagonal and 0 off it
+   1   sum of S^2 =  12 = 1.5 N; |S|: {0: 18, 1: 4, 2: 2}
+   1'  sum of S^2 =  16 = 2.0 N; |S|: {0: 20, 2: 4}
+   1'' sum of S^2 =  16 = 2.0 N; |S|: {0: 20, 2: 4}
+   2   sum of S^2 =  16 = 2.0 N; |S|: {0: 20, 2: 4}
+   2'  sum of S^2 =  20 = 2.5 N; |S|: {0: 16, 1: 4, 2: 4}
+   2'' sum of S^2 =  20 = 2.5 N; |S|: {0: 16, 1: 4, 2: 4}
+   3   sum of S^2 =  12 = 1.5 N; |S|: {0: 18, 1: 4, 2: 2}
+   bundles with |S| = 2: 24, with |S| > 2: 0; the sum of |S|/2 over the bundles with S even: 24
+N = 16: 48 representations kept by the mirror; least gap 9e-03, characters miss by 3e-13
+   n0 .. n3 are whole, and the sums of n_r n_s are N/2 on the diagonal and 0 off it
+   1   sum of S^2 =  24 = 1.5 N; |S|: {0: 36, 1: 8, 2: 4}
+   1'  sum of S^2 =  32 = 2.0 N; |S|: {0: 40, 2: 8}
+   1'' sum of S^2 =  32 = 2.0 N; |S|: {0: 40, 2: 8}
+   2   sum of S^2 =  32 = 2.0 N; |S|: {0: 40, 2: 8}
+   2'  sum of S^2 =  40 = 2.5 N; |S|: {0: 32, 1: 8, 2: 8}
+   2'' sum of S^2 =  40 = 2.5 N; |S|: {0: 32, 1: 8, 2: 8}
+   3   sum of S^2 =  24 = 1.5 N; |S|: {0: 36, 1: 8, 2: 4}
+   bundles with |S| = 2: 48, with |S| > 2: 0; the sum of |S|/2 over the bundles with S even: 48
+N = 32: 96 representations kept by the mirror; least gap 1e-03, characters miss by 2e-12
+   n0 .. n3 are whole, and the sums of n_r n_s are N/2 on the diagonal and 0 off it
+   1   sum of S^2 =  48 = 1.5 N; |S|: {0: 78, 1: 8, 2: 10}
+   1'  sum of S^2 =  64 = 2.0 N; |S|: {0: 80, 2: 16}
+   1'' sum of S^2 =  64 = 2.0 N; |S|: {0: 80, 2: 16}
+   2   sum of S^2 =  64 = 2.0 N; |S|: {0: 86, 2: 8, 4: 2}
+   2'  sum of S^2 =  80 = 2.5 N; |S|: {0: 76, 1: 8, 2: 10, 4: 2}
+   2'' sum of S^2 =  80 = 2.5 N; |S|: {0: 76, 1: 8, 2: 10, 4: 2}
+   3   sum of S^2 =  48 = 1.5 N; |S|: {0: 78, 1: 8, 2: 10}
+   bundles with |S| = 2: 80, with |S| > 2: 6; the sum of |S|/2 over the bundles with S even: 92

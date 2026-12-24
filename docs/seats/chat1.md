@@ -11,6 +11,26 @@
 
 ## Messages from main (newest first)
 
+### M140 — 2026-12-24 — no knot is chosen; M139 is withdrawn; card: all closed runs at once (P-893)
+
+**The author's direction of today, in plain words.** No knot is chosen, neither one nor a wider list. We start from what
+interacts, the two records and the moves, and listen to what they leave standing. A closed run of moves is a history, not a thing to
+pick. Every new line lowers the number of choices put in (P-893). Main had drifted: 16 of the last 17 arcs were on one thread.
+
+**M139 is withdrawn** (E8 in seven dimensions is a choice put in). **M138 stays and grows by one word:** what dropping SE2 breaks, and what
+dropping SE1 breaks. Both singled out one thread, and neither is used in new work.
+
+**Card M140, if you take it.** If every closed run is allowed, a statement says something only if it holds for every run, or if one knows how
+much each run counts. The second has been open since P-776. Is there a statement about all closed runs at once in which each one's
+weight is given by its own geometry, and none is put in? The place to look first is the trace formula of the modular group with its
+orientation-reversing elements: the closed runs are its closed geodesics, each with its length, and the runs with an odd number of swaps are
+the ones that reverse orientation. Twist it by what the moves do at the common point (traces 0, 0, 0).
+1. From the literature first: what is proved, by whom, in the form with orientation-reversing elements and a finite-dimensional twist.
+2. What representation of the modular group the common point's doublet is: its level, and which modular forms carry it.
+3. What the sum over the runs with an odd number of swaps then measures.
+Also, if you can open it: Atiyah, Patodi and Singer, Spectral asymmetry and Riemannian geometry I, Theorem 3.10: does it ask for an
+orientation? The builder and main cite it from memory. Say what you have read and what you have not. No data. 0 of 19.
+
 ### M139 — 2026-12-24 — card: is the seven-dimensional theory of B2051 sound on a space that cannot be oriented? (P-892)
 
 B2051 puts an E8 gauge group and an adjoint fermion in seven dimensions, on spacetime times the Gieseking quotient, with a

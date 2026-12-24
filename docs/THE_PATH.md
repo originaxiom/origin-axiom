@@ -11,6 +11,12 @@ no step of `docs/THE_ROADMAP_2026-12-01.md`, which only the author changes; it s
 <!-- PATH:BEGIN -->
 **Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
 
+**The direction (the author, 2026-12-24): no knot is chosen.** Start from what interacts, the two records and the moves, and listen to
+what they leave standing. A knot is a closed run of moves: a history, not a thing to pick; a wider list of knots would be one more
+choice. Each new line says how many choices it puts in, and lowers the number. Items 2 and 3 were read on one thread. They stay as
+what that road gave and cost (its protected waves have no last level, B2052; charging them needs a group put in, B2051), and nothing
+new is built on them. First on the new line: the one state no move disturbs, asked of every closed run at once (P-893).
+
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
 2. **The wave** (new, 2026-12-23; B2035 to B2038, B2040 to B2042). One exact massless wave with no parameter in it has the figure-eight's group as its exact symmetry group. Seen from it, its sixteen kin split

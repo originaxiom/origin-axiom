@@ -19634,6 +19634,20 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2052": {
+   "slug": "on the figure eight the protected waves have no last level along the powers of two new ones come at every step so one knot fixes no finite number of them",
+   "motifs": [
+    "figure_eight",
+    "metallic",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B205": {
    "slug": "metallic quantum trace map",
    "motifs": [

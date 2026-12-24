@@ -1,0 +1,4 @@
+modulo 2: orbits of the Z not scalar modulo 2 (63 of them): sizes [1, 5]
+modulo 4: orbits of the Z not scalar modulo 2 (4032 of them): sizes [5, 10, 32, 160]
+modulo 8: orbits of the Z not scalar modulo 2 (258048 of them): sizes [40, 80, 160, 512, 2560]
+so a representation new at level 16 or 32 has dimension at least the least orbit modulo 4, at level 64 or 128 the least modulo 8
