@@ -19700,9 +19700,25 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 13,
+   "obstacle_conf": 14,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2057": {
+   "slug": "the fields leading energy moves the turn of hypercharge off the edge to su5s own fifth root of unity where a whole generation has one hand if su5s other bosons are there",
+   "motifs": [
+    "figure_eight",
+    "golden",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B955"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 10,
+   "status": "banked",
+   "domain": "topology"
   },
   "B205": {
    "slug": "metallic quantum trace map",

@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1753 of 1753 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1754 of 1754 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1244)
+## PROVED (1245)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1255,7 +1255,8 @@
 | `B2053` | “AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run, and a wave stands on all, half, a third or none of the circle of the one free phase as the run turns the cube by nothing, a quarter, a third or a half; odd sizes never give a quarter turn and even sizes only quarter and half turns; found blind by agy-exp, and the wave equation agrees at 96 of 96 turns on the six runs of sizes 1 to 4” |  | 0 |
 | `B2054` | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(1/sqrt2); counted by the readings each run leaves in place it is a trace whose two halves are complex conjugate; and on the side where a full turn is -1 the unfolding's stretch has only the eigenvalues 0 and 3 on every orbit at every level, so the slowest rate is exactly sqrt3/2 everywhere” |  | 0 |
 | `B2055` | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues is Omega/(2 pi), Omega the area of the spherical triangle of the three directions by which the mirrors act: 5/8 at the common point, 1/8 with the other sign of L; the web seat's theorem, its proof read by main, main's own sum over the runs agreeing at twelve angles” |  | 0 |
-| `B2056` | “THE HAND THAT COMES WITH THE SWAP DOES AWAY WITH THE CHOICE OF ONE HALF; THE MOVES ALONE GIVE IT TO THE WEAK DOUBLETS ONLY; A TURN OF HYPERCHARGE IN AN OPEN RANGE GIVES ONE WHOLE GENERATION (PROVED; data-free; no thread chosen; P-894 in part by its sealed marks; found blind by agy-exp): the swap acts on the five because -1 is a square modulo 5; a state and its conjugate have opposite hands; with no phase put in, u, d, e and nu have net hand 0 on every closed run with an odd number of swaps and the two members of L have one; with T = exp(2 pi i phi 6Y), Q, u, d, e and L all have one hand exactly for 1/6 < phi < 1/4 or its mirror on the runs that leave the cube unturned; T T = parity is phi = 1/4, the edge; the wave equation agrees on three runs” |  | 0 |
+| `B2056` | “ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of one half'; the bit now decides between one copy and two]; THE MOVES ALONE GIVE IT TO THE WEAK DOUBLETS ONLY; A TURN OF HYPERCHARGE IN AN OPEN RANGE GIVES ONE WHOLE GENERATION, NET (PROVED; data-free; no thread chosen; P-894 in part by its sealed marks; found blind by agy-exp): the swap acts on the five because -1 is a square modulo 5; a state and its conjugate have opposite hands; with no phase put in, u, d, e and nu have net hand 0 on every closed run with an odd number of swaps and the two members of L have one; with T = exp(2 pi i phi 6Y), Q, u, d, e and L all have one hand exactly for 1/6 < phi < 1/4 or its mirror on the runs that leave the cube unturned; T T = parity is phi = 1/4, the edge; the wave equation agrees on three runs” |  | 0 |
+| `B2057` | “THE FIELDS' LEADING ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY (PROVED for its exact statements, the lowest points computed; data-free; no thread chosen; P-895 in part by its sealed marks; found blind by agy-exp): matter's energy is the same at phi and 1/2 - phi, so the edge 1/4 is at rest, a highest point, and matter with the Standard Model's bosons is lowest at 1/5 and 3/10 alike; SU(5)'s twelve other bosons slope into the range, and with them the lowest points are 1/5 and 4/5 for every shape of the cusp and every weight, where Q, u, d, e and L have one hand; the group left there is SU(5), so the split 3 + 2 is given up” |  | 0 |
 
 ## NEGATIVE (390)
 

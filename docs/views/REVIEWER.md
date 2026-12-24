@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1753** |
-| words of findings prose | **1,625,159** |
+| research arcs with findings | **1754** |
+| words of findings prose | **1,627,057** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1753** (100.0 %) |
+| arcs carrying an authored verdict | **1754** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1244 |
+| PROVED | 1245 |
 | NEGATIVE | 390 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2056`** (2392 words, 0 locks)  
-“THE HAND THAT COMES WITH THE SWAP DOES AWAY WITH THE CHOICE OF ONE HALF; THE MOVES ALONE GIVE IT TO THE WEAK DOUBLETS ONLY; A TURN OF HYPERCHARGE IN AN OPEN RANGE GIVES ONE WHOLE GENERATION (PROVED; data-free; no thread chosen; P-894 in part by its sealed marks; found blind by agy-exp): the swap acts on the five because -1 is a square modulo 5; a state and its conjugate have opposite hands; with no phase put in, u, d, e and nu have net hand 0 on every closed run with an odd number of swaps and the two members of L have one; with T = exp(2 pi i phi 6Y), Q, u, d, e and L all have one hand exactly for 1/6 < phi < 1/4 or its mirror on the runs that leave the cube unturned; T T = parity is phi = 1/4, the edge; the wave equation agrees on three runs”  
-`B2056_the_hand_that_comes_with_the_swap_does_away_with_the_choice_of_one_half_the_moves_alone_give_it_to_the_weak_doublets_only_and_a_turn_of_hypercharge_in_an_open_range_gives_one_generation/FINDINGS.md`
+**PROVED — `B2057`** (1348 words, 0 locks)  
+“THE FIELDS' LEADING ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY (PROVED for its exact statements, the lowest points computed; data-free; no thread chosen; P-895 in part by its sealed marks; found blind by agy-exp): matter's energy is the same at phi and 1/2 - phi, so the edge 1/4 is at rest, a highest point, and matter with the Standard Model's bosons is lowest at 1/5 and 3/10 alike; SU(5)'s twelve other bosons slope into the range, and with them the lowest points are 1/5 and 4/5 for every shape of the cusp and every weight, where Q, u, d, e and L have one hand; the group left there is SU(5), so the split 3 + 2 is given up”  
+`B2057_the_fields_leading_energy_moves_the_turn_of_hypercharge_off_the_edge_to_su5s_own_fifth_root_of_unity_where_a_whole_generation_has_one_hand_if_su5s_other_bosons_are_there/FINDINGS.md`
 
 **NEGATIVE — `B2049`** (727 words, 0 locks)  
 “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons have no hierarchy of their own at levels 5 to 30”  

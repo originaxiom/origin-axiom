@@ -1,0 +1,2 @@
+LP order 1 abelian invariants [] 0.0 s
+LPLPLP order 8 abelian invariants [2, 2] 0.1 s

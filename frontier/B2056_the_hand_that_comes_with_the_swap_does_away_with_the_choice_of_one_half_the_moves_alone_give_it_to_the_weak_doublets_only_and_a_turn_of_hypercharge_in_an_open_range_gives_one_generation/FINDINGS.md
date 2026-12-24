@@ -14,8 +14,8 @@ of the one phase that leaves; *fail*, if neither.
 
 ## What is put in
 
-- **From the older road:** level five (a postulate); that its symmetries are gauged; determinant one; that matter's states are the exterior algebra. **Not** put in: one half.
-- **From the new line:** that the swap is a legal move (GM5c, open); the common point; a wave with spin on the run's space.
+- **From the older road:** level five (a postulate); that its symmetries are gauged; determinant one; that matter's states are the exterior algebra. **Not** put in: one half, for the hands; but see section 2 for the count.
+- **From the new line:** that the tick, add then exchange, is an act (GENESIS v1.65; no bare swap is used); the common point; a wave with spin on the run's space.
 - **To read its hand as the hand of matter** (B2051's premises, counted out by agy-002's M115): four more dimensions beside the run's space, the choice Pin+, and a charge that tells a bundle's two lifts apart. A neutral
   state has none, so nu has no hand to speak of.
 - **For statement 4 only:** a run that leaves the cube unturned, and one phase in an open range.
@@ -49,10 +49,13 @@ on the 2.
 
 So five is the least odd prime at which all the moves, the swap among them, act on one copy of the space. That is a fact about 5, not a derivation of the level.
 
-## 2. The half need not be chosen
+## 2. The half no longer decides whether matter has a hand
 
-A state and its conjugate have angles theta and -theta, and S is odd. **So they always have opposite hands, and are one and the same one-handed field.** The whole exterior algebra, 32 states and its own conjugate, gives
-one-handed matter wherever a hand stands. *Matter is one half and not both* is then an outcome and not an input.
+A state and its conjugate have angles theta and -theta, and S is odd. **So they always have opposite hands,** and a field of one charge and one hand is the same as a field of the opposite charge and the other hand. So both halves together are not a mirror pair that cancels: both give the same one-handed matter.
+
+*[Corrected 2026-12-24, agy-002's M116. This section said that the half need not be chosen, and that "one half and not both" is an outcome and not an input. That is too strong.]* **The bit has not gone; it has changed its work.** On the older road, taking both halves left no hand at all. Here it leaves two copies of the
+same hand. One copy asks either for one half, or for the whole with the condition that the field is its own conjugate, which is the same thing said without naming a half: the common point's doublet is its own conjugate up to a sign, the 32 states are their own conjugate, and so the condition can be imposed in seven
+dimensions and is kept by the turn of orientation (M116, computed). It is a premise, and is counted from here on.
 
 ## 3. The moves alone: the weak doublets have a hand, the weak singlets have none
 
@@ -82,8 +85,9 @@ The older road keeps the gauge group whole by using the centre alone. Then V = e
 *Proof.* All five angles must lie in (b, 1/2 - b), or all in its mirror image. For b = 0: Q asks 0 < phi < 1/2, d then phi < 1/4, L phi > 1/6, and u and e agree there. For b = 1/8, Q, d and e ask 1/8 < phi < 3/16 and phi > 3/16. For b = 1/6, Q
 asks phi > 1/6 and d phi < 1/6. For b = 1/4 S is 0. QED
 
-**In that range the content is one generation, no more and no less:** Q, u, d, e and L once each, all of one hand, with the Standard Model's group unbroken, and no protected wave for nu, which stands on a wall. Its anomalies
-cancel. It is stable: nothing changes while phi stays in the range. SU(5)'s own centre, phi = 1/5, lies inside it; of the centre's other elements 4/5 gives the other hand, and 2/5 and 3/5 give 10 and 5bar opposite hands,
+**In that range the net content is one generation** (two if the field is not its own conjugate, section 2): Q, u, d, e and L once each, all of one hand, with the Standard Model's group unbroken. Its anomalies
+cancel. *[Corrected 2026-12-24, M116: this read "one generation, no more and no less". (a) The theorem counts the net hand; pairs of waves of both hands are not excluded by it, and that there is exactly one wave for each piece is shown by the equation on one run only, L P L P L P.
+(b) nu stands on a wall, where the theorem does not speak and its waves have energies down to 0, spread along the cusp: a neutral companion without a gap, and not nothing.]* It is stable: nothing changes while phi stays in the range. SU(5)'s own centre, phi = 1/5, lies inside it; of the centre's other elements 4/5 gives the other hand, and 2/5 and 3/5 give 10 and 5bar opposite hands,
 which is not consistent.
 
 **Which runs leave the cube unturned?** None of even size. Of odd size, one in twelve in the limit; the first is L P L P L P, of size 3.
@@ -118,7 +122,7 @@ every run but the half turns and u, d, e, nu without a hand or on the wall. It a
 
 ## What it means
 
-- **One bit less on the older road.** Three of its four bits stay. In place of "one half and not both" stands a phase in an open range: not a number to tune, but still something the moves do not supply.
+- **On the older road one bit has changed its work** *[corrected 2026-12-24, M116; this read "one bit less"]*: "one half and not both" no longer decides whether matter has a hand, only whether there is one copy or two. What is new beside it is a phase in an open range: not a number to tune, but still something the moves do not supply.
 - **Without any phase the moves single out the weak doublets:** they alone carry a hand. That set by itself is not consistent, since its colour anomaly does not cancel.
 - **The moves' own value is the edge of the range.** That is the sharpest thing here, and it is not understood.
 
@@ -130,4 +134,4 @@ every run but the half turns and u, d, e, nu without a hand or on the wall. It a
 
 ## What it leaves
 
-What, if anything, moves phi off the edge, and to which side (P-895, sealed and asked blind). Whether the waves at the wall, which the sign sum does not see, change the count at phi = 1/4 itself. A hostile reading (M116).
+What moves phi off the edge is answered in B2057: the fields' leading energy, to 1/5. Whether the waves at the wall, which the sign sum does not see, change the count at phi = 1/4 itself. Whether pairs of waves of both hands can stand on other unturned runs.

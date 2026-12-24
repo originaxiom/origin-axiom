@@ -22385,3 +22385,11 @@ check those flows by two routes.
 **What was wrong.** Another seat read the last three pages to break them. They stand, but it found that we had counted too few inputs: calling the sign we compute the hand of matter takes three assumptions more. That is now said where it belongs. It also found a step we had taken on trust, and that step is now proved.
 
 0 of 19.
+
+## 2026-12-24 — The edge is not a resting place (S308a)
+
+**What happened.** The moves put the turn of hypercharge exactly on an edge: on one side of it all the pieces of a generation have the same hand, on the other side they do not. We asked whether the energy of the fields leaves it there. It does not. The matter alone would let it fall to either side. If the forces that would join the strong to the weak are there too, they pull it to the good side, and it stops at one fifth of the circle, which is the level's own number. The price is that at that point the strong and the weak force are one. A second seat found the same without seeing our answer.
+
+**What we corrected.** We had said that one choice of the older road was gone. A reader showed that it is not: it no longer decides whether matter has a hand, but it still decides whether there is one copy of a generation or two. And we had kept calling it open whether the two records may change places. In our runs they only do so after an add, and that was settled in November.
+
+0 of 19.

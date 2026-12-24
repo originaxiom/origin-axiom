@@ -1,0 +1,27 @@
+{
+ "id": "B2057",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2036",
+  "B2051",
+  "B2056"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's M92 (harvest row 2158): the same question answered blind, the same on all four points; its argument that 1/5 is exact is taken"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "massless fields on four flat dimensions times the space of a closed run that leaves the cube unturned, at the leading order of their one-loop energy toward the cusp",
+  "object": "the energy as a function of the turn of hypercharge",
+  "reach": "class",
+  "hypotheses": "B2056's premises as corrected on 2026-12-24; matter once; that the leading term at the cusp may stand for the whole energy; for the choice of side, all of SU(5) gauged"
+ },
+ "claim_one_line": "THE FIELDS' LEADING ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY (PROVED for its exact statements, the lowest points computed; data-free; no thread chosen; P-895 in part by its sealed marks; found blind by agy-exp): matter's energy is the same at phi and 1/2 - phi, so the edge 1/4 is at rest, a highest point, and matter with the Standard Model's bosons is lowest at 1/5 and 3/10 alike; SU(5)'s twelve other bosons slope into the range, and with them the lowest points are 1/5 and 4/5 for every shape of the cusp and every weight, where Q, u, d, e and L have one hand; the group left there is SU(5), so the split 3 + 2 is given up",
+ "weave_or_thread": "weave (every closed run that leaves the cube unturned, nothing chosen)"
+}

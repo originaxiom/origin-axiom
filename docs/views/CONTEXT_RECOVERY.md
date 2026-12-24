@@ -19,11 +19,12 @@ choice. Each new line says how many choices it puts in, and lowers the number. I
 what that road gave and cost (its protected waves have no last level, B2052; charging them needs a group put in, B2051), and nothing
 new is built on them. **Answered first on the new line:** at the one state no move disturbs, every closed run with an odd number of swaps
 carries a one-handed wave or none, by the turn it gives a cube (B2053). Size by size their hands nearly cancel (B2054). Each weighed by its
-own length, all of them together have a hand, and its size is an area (B2055). Put in: that the swap is allowed, which is open; the state looked
-at; a wave with spin; two signs; and, to read the hand as the hand of matter, the step to four dimensions (B2051's premises). **Put on item 1's structure
-(B2056):** the choice that matter is one half and not both falls away; the moves alone give a hand to the weak doublets only; with a turn of
-hypercharge between 1/6 and 1/4 of the circle one whole generation has one hand, and the moves' own value is the edge, 1/4. **Next:** whether anything
-moves the turn off the edge (P-895).
+own length, all of them together have a hand, and its size is an area (B2055). Put in: that the tick, add then exchange, is an act (carried
+since 2026-11-11; no bare swap is used); the state looked at; a wave with spin; two signs; and, to read the hand as the hand of matter, the step to four dimensions (B2051's premises). **Put on item 1's structure
+(B2056):** that matter is one half and not both no longer decides whether it has a hand, only whether there is one copy or two; the moves alone give a hand to the weak doublets only; with a turn of
+hypercharge between 1/6 and 1/4 of the circle one whole generation has one hand, and the moves' own value is the edge, 1/4. The edge is no
+resting place: if all of SU(5)'s forces are there, the fields' leading energy carries the turn to 1/5, SU(5)'s own fifth root of unity, where the
+generation is whole and the split 3 + 2 is lost (B2057). **Next:** whether the split can stand there too (P-896).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -50,25 +51,26 @@ moves the turn off the edge (P-895).
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1753 |
-| … PROVED | 1244 |
+| arcs with a verdict file | 1754 |
+| … PROVED | 1245 |
 | … NEGATIVE | 390 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 895 |
+| register points | 896 |
 | … “QUEUED” | 315 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 560 |
+| … “DONE” | 561 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2157 |
+| harvest rows (the last number) | 2159 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2056 | PROVED | “THE HAND THAT COMES WITH THE SWAP DOES AWAY WITH THE CHOICE OF ONE HALF; THE MOVES ALONE GIVE IT TO THE WEAK DOUBLETS ONLY; A TURN OF HYPERCHARGE IN AN OPEN RANGE GIVES ONE WHOLE GENERATION (PROVED; data-free; no thread…” |
+| B2057 | PROVED | “THE FIELDS' LEADING ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY (PROVED for its exact statements, the lowest points computed; data-free; no thread chosen; P-895 in part by its s…” |
+| B2056 | PROVED | “ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of one half'; the bit now decides between one copy a…” |
 | B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
 | B2054 | PROVED | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(…” |
 | B2053 | PROVED | “AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run,…” |
@@ -79,7 +81,6 @@ moves the turn off the edge (P-895).
 | B2048 | NEGATIVE | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a…” |
 | B2047 | PROVED | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime…” |
 | B2046 | PROVED | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the…” |
-| B2045 | PROVED | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two r…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -87,7 +88,7 @@ moves the turn off the edge (P-895).
 
 ## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 120)
 
-- **P-895** (LEAD, 2026-12-24) — “WHAT MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, IF ANYTHING? (B2056): on a run that leaves the cube unturned one whole generation has one hand for 1/6 < phi < 1/4, and the moves' own value is phi =…”
+- **P-896** (LEAD, 2026-12-24) — “CAN THE SPLIT 3 + 2 STAND TOGETHER WITH A WHOLE GENERATION WHERE THE FIELDS COME TO REST? (B2057): at phi = 1/5 the turn of orientation acts by SU(5)'s centre, a generation of one hand stands, and th…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
@@ -130,6 +131,7 @@ moves the turn off the edge (P-895).
 
 ## The last landings (CHANGELOG)
 
+- “S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)”
 - “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
 - “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
 - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
@@ -137,11 +139,10 @@ moves the turn off the edge (P-895).
 - “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
 - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
 - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
-- “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S307z, with B2056 (PROVED, no thread chosen)).** The hand that comes with the swap, put on the older road's states: a state and its conjugate get opposite hands, so that matter is one half and not both need not be put in; by the moves alone only the weak doublets keep a hand; with a turn of hypercharge between 1/6 and 1/4 of the circle, on runs that leave the cube unturned, one whole generation has one hand, and the moves' own value is the edge. Sealed first, found blind by a second seat, solved directly on three runs. B2053 to B2055 read hostilely: they stand, one list of inputs was three short, and a step that was only assumed is proved. Next, sealed and asked blind: w…”
+“LATEST (2026-12-24, S308a, with B2057 (PROVED for its exact statements)).** The edge on which the moves put the turn of hypercharge is no resting place: matter alone cannot tell its two sides apart, and if all of SU(5)'s bosons are there the leading energy carries the turn to 1/5, SU(5)'s own fifth root of unity, where a whole generation has one hand and the split 3 + 2 is given up. Sealed first, found blind by a second seat. B2056 corrected after a hostile reading: the half of the exterior algebra no longer decides whether matter has a hand, but it still decides between one copy and two. The premise of the line is put right: no bare swap is used, only the tick, an act since 2026-11-11. Nex…”
 
 ## Completeness (nothing skipped silently)
 

@@ -1,0 +1,18 @@
+The older road's matter once, on runs that leave the cube unturned. Every shape M/L of the cusp's Klein bottle tried; powers p = 7 and p = 4.
+p = 7, M/L = 0.25: matter alone: slope at 1/4 +0e+00, second derivative -746.9, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +28.452 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 4/5
+p = 7, M/L = 0.5 : matter alone: slope at 1/4 +0e+00, second derivative -755.3, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +29.773 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 4/5
+p = 7, M/L = 1.0 : matter alone: slope at 1/4 +0e+00, second derivative -780.0, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +30.359 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 4/5
+p = 7, M/L = 2.0 : matter alone: slope at 1/4 +0e+00, second derivative -787.4, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +30.444 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 4/5
+p = 7, M/L = 4.0 : matter alone: slope at 1/4 +0e+00, second derivative -787.5, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +30.445 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 4/5
+p = 7, M/L = 8.0 : matter alone: slope at 1/4 +0e+00, second derivative -787.3, lowest at 1/5 1/5 1/5 215/717 3/10 214/713 499/713 7/10 502/717 4/5 4/5 4/5 | SU(5)'s other bosons: slope at 1/4 +30.445 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 4/5
+p = 4, M/L = 0.25: matter alone: slope at 1/4 +6e-14, second derivative -2093.5, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +0.000 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 3/10 7/10 4/5
+p = 4, M/L = 0.5 : matter alone: slope at 1/4 +2e-13, second derivative -2623.6, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +0.000 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 3/10 7/10 4/5
+p = 4, M/L = 1.0 : matter alone: slope at 1/4 +0e+00, second derivative -3156.3, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +0.000 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 3/10 7/10 4/5
+p = 4, M/L = 2.0 : matter alone: slope at 1/4 +0e+00, second derivative -3118.7, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +0.000 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 3/10 7/10 4/5
+p = 4, M/L = 4.0 : matter alone: slope at 1/4 -1e-13, second derivative -2888.9, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 +0.000 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 3/10 7/10 4/5
+p = 4, M/L = 8.0 : matter alone: slope at 1/4 +0e+00, second derivative -2532.7, lowest at 1/5 3/10 7/10 4/5 | SU(5)'s other bosons: slope at 1/4 -0.000 | together, six weights of matter to bosons from 0.05 to 50: lowest at 1/5 3/10 7/10 4/5
+phi = 1/4 : Q +, u wall, d wall, e wall, L +
+phi = 1/5 : Q +, u +, d +, e +, L +
+phi = 3/10: Q +, u -, d -, e -, L +
+phi = 2/5 : Q +, u +, d -, e +, L -
+VECLIB_MAXIMUM_THREADS=2 nice -n 5 python3 -B edge_energy.py  4.05s user 1.10s system 108% cpu 4.731 total

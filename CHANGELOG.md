@@ -1,5 +1,13 @@
 # Changelog
 
+## S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)
+
+- **B2057** (PROVED for its exact statements, the lowest points computed; P-895 answered IN PART by marks sealed before any code): at the leading order toward the cusp matter's energy is the same on both sides of the edge, which is at rest and a highest point; SU(5)'s twelve other bosons slope into the range where a generation is whole; the lowest points are 1/5 and 4/5 for every shape of the cusp and every weight. There the group is SU(5). agy-exp's blind answer (M92) is the same, and proves that 1/5 is exact. B2036, which closed the question whether energy chooses 3 + 2, stands.
+- **B2056 corrected** after agy-002's hostile reading (M116): the choice of one half has not gone, it now decides between one copy and two; the content is a net count, with exactly one wave shown on one run; the neutral state has energies down to 0. **B2055's** added proof is confirmed to close its gap.
+- **The premise put right in B2053 to B2056:** no bare swap is used; each follows an add, so the runs are words in L and the tick, which is carried as an act since GENESIS v1.65; with undoing adopted (GM5b) the swap follows. The pages had called this open.
+- **P-896 opened**: whether the split 3 + 2 can stand together with a whole generation at the resting place. Main's result is sealed (SHA-256 be2354e0fde4984058f775a96dca95599685c25b45a5f9fca1d07e471e7327b1) and the question is asked blind of agy-exp (M93).
+- **The harvest**: rows 2158 and 2159; pins moved; heard line H84. Notes M93 (agy-exp), M117 (agy-002).
+
 ## S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)
 
 - **B2056** (PROVED; no thread chosen; P-894 answered IN PART by marks sealed before any code): a state and its conjugate get opposite hands, so "matter is one half and not both" need not be put in; by the moves alone the net hands of nu, e, u and d are 0 on every closed run with an odd number of swaps and only the weak doublets keep one; with the turn of orientation acting by hypercharge, one whole generation has one hand for 1/6 < phi < 1/4 on the runs that leave the cube unturned, and the moves' own value, phi = 1/4, is the edge. agy-exp's blind answer (M91) is the same on all five points; the wave equation, solved on three runs, agrees, each hand read off the solution.

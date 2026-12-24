@@ -5,7 +5,7 @@ twelve angles; data-free). Main, 2026-12-24. A weave result: every closed run, n
 
 ## What is put in: five things
 
-1. that the swap is a legal move (GM5c, open);
+1. that the swap is a legal move *[put right 2026-12-24, S308a: it follows from the tick as an act, carried in GENESIS since v1.65, and from undoing an act, GM5b, adopted: P = L^-1 (L P)]*;
 2. that one looks at the common point, the one state but the trivial one that every move keeps;
 3. that the question is put to a wave with spin: the first-order operator D on the triangle that the moves and the swap leave of the half plane;
 4. the sign of L's lift, one bit, which changes the size;
@@ -84,8 +84,10 @@ After the turn, the operators D_A have one domain and differ by a term B_A of or
 2. *So the family is analytic.* B_A - B_A' is at most C |A - A'| y, small against D for A' near A: D_A is self-adjoint on the one domain and analytic in A (Kato, type A). Its eigenvalues can be numbered so that each is analytic, with derivative
    (psi_n, D' psi_n), and |lambda_n'| <= C (|lambda_n| + 1). Over a short interval of A no |lambda_n| + 1 changes by more than a fixed factor.
 3. *So the sums may be differentiated term by term:* d/dA of the sum of lambda exp(-t lambda^2) is the sum of lambda' (1 - 2 t lambda^2) exp(-t lambda^2), which converges uniformly in A, and equals (1 + 2 t d/dt) h(t), h(t) = Tr D' exp(-t D^2).
-4. *Then eta.* With no eigenvalue 0, integrating t^((s-1)/2) (1 + 2 t d/dt) h by parts gives d eta(s)/dA = -s / Gamma((s+1)/2) times the integral of t^((s-1)/2) h(t). Step 2 of the proof says h = c t^(-1/2) plus smaller powers: from the mirrors
+4. *Then eta.* For Re s > 2, and then by continuation to s = 0: with no eigenvalue 0, integrating t^((s-1)/2) (1 + 2 t d/dt) h by parts gives d eta(s)/dA = -s / Gamma((s+1)/2) times the integral of t^((s-1)/2) h(t). Step 2 of the proof says h = c t^(-1/2) plus smaller powers: from the mirrors
    below the cusp c; from the corners 0; from the cusp 0 up to exp(-c'/t), the growth of D' being paid by exp(-c'' t y^2). At s = 0 this is -2 c / sqrt(pi). QED
+
+**Read hostilely by agy-002 (M116, harvest row 2159): it closes the gap.** Two details it asks for: in step 1 a smooth cutoff in the height, so that a gives no term at the lower end; in step 4 the range of s, now said.
 
 ## Checked: the runs themselves
 
@@ -123,5 +125,5 @@ which is largest there. The web seat's referee also has both numbers from the sp
 
 ## What it leaves
 
-A reading of the added section by another seat (M116). Venkov and Hejhal. Whether this hand can stand in for one that the older road to the Standard Model's group puts in: main's
+Venkov and Hejhal. Whether this hand can stand in for one that the older road to the Standard Model's group puts in: main's
 expectation is sealed and the question is asked blind (P-893).
