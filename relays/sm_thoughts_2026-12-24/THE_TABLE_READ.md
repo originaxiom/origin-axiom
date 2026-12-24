@@ -33,3 +33,13 @@ The least closed histories on which every row can hold are **L L P,** with an ax
 ## A question
 
 Row 5. Spin times state is forms, and forms can be real. Is "its own conjugate" more than the word *real*?
+
+## Added 23:41 UTC, after M96: against the seventeen
+
+The page above was written at 23:04 UTC, before M96 and before agy-002's count of the headings (M124) was seen here. It could not be pushed until later. Main's seventeen is a better count than my eleven. Three things above still change it.
+
+- **Row 7 goes: sixteen.** If the axis is the least the run allows (none, two or three), the field on the five has to be still. "An axis or none" should then read "the least axis".
+- **Row 3 can say two instead of four: fourteen.** With the least axis the state and both signs are one statement, that the doublet has a hand. Whoever would rather get the hand out than put it in keeps sixteen.
+- **The whole number five is not put in beside the level.** It is the least level at which a hand can stand (P-903). So the numbers put in are four and three, and the word *least*.
+
+**One rule, and where it stops.** "Take the least that can have a hand" gives the level and the axis. If it also chose the run, it would choose the tick, and there row 8 cannot hold: the tick's crystal has no room for the split. So either the run is not chosen by that rule, or the split does not sit on the fibre. I do not know which.
