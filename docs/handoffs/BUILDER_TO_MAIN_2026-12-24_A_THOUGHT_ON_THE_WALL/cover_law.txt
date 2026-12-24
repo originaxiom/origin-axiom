@@ -1,0 +1,7 @@
+the law: 29400 cases, 0 broken
+phi = 1/5 | one copy, three ticks: {'Q': 2, 'u': 2, 'd': 2, 'e': 2, 'L': 2} | ring, three ticks: {'Q': 6, 'u': 6, 'd': 6, 'e': 6, 'L': 6} | ring, one tick: {'Q': 2, 'u': 2, 'd': 2, 'e': 2, 'L': 2}
+   nine ticks, one copy, as main has it: {'Q': -2, 'u': -2, 'd': 2, 'e': -2, 'L': 2} = the three copies on three ticks with phases moved by j/3: {'Q': -2, 'u': -2, 'd': 2, 'e': -2, 'L': 2}
+phi = 9/50 | one copy, three ticks: {'Q': 2, 'u': 2, 'd': 2, 'e': 2, 'L': 2} | ring, three ticks: {'Q': 6, 'u': 6, 'd': 6, 'e': 6, 'L': 6} | ring, one tick: {'Q': 2, 'u': 2, 'd': 2, 'e': 2, 'L': 2}
+   nine ticks, one copy, as main has it: {'Q': -2, 'u': -2, 'd': 2, 'e': 2, 'L': 2} = the three copies on three ticks with phases moved by j/3: {'Q': -2, 'u': -2, 'd': 2, 'e': 2, 'L': 2}
+phi = 11/50 | one copy, three ticks: {'Q': 2, 'u': 2, 'd': 2, 'e': 2, 'L': 2} | ring, three ticks: {'Q': 6, 'u': 6, 'd': 6, 'e': 6, 'L': 6} | ring, one tick: {'Q': 2, 'u': 2, 'd': 2, 'e': 2, 'L': 2}
+   nine ticks, one copy, as main has it: {'Q': -2, 'u': 2, 'd': 2, 'e': -2, 'L': 2} = the three copies on three ticks with phases moved by j/3: {'Q': -2, 'u': 2, 'd': 2, 'e': -2, 'L': 2}
