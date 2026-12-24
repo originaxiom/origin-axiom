@@ -8,9 +8,12 @@ the record; no waves were computed. Folder `relays/chat1_2026-12-24_m138/`, card
 |---|---|
 | b84aa5da9 | the card: three verdicts defined, the walls dated, expectations |
 | 3bc442a97, 57e4ba94e, bf05db15c | `walls_on_n.py` before its first run, before its second, and the second's output; both outputs kept |
-| dbc6a84e1 | `circle.py`, before its run: the closed form of a family the second run found |
-| bdd5fb5e2 | the card's addendum on SE1 and `without_se1.py`, before its run |
-| 61fe7e2e5 | a first draft of this relay, committed by oversight; a cold referee then asked for 13 corrections, all made here |
+| 941ef06d7 | `circle.py`, before its run: the closed form of a family the second run found |
+| 824f1391f | the card's addendum on SE1 and `without_se1.py`, before its run |
+| 6a82c83ea | a first draft of this relay, committed by oversight; a cold referee then asked for 13 corrections, all made here |
+
+The commits after bf05db15c were rewritten once before the push, only to take a machine path out of three error files;
+order, dates and contents are otherwise unchanged.
 
 N is the Gieseking manifold, M the figure-eight's space that covers it twice, T the turn of orientation in the group
 of N (T T = a), w the orientation character, omega the cube root of 1. "Not statable" means that a quantity in the

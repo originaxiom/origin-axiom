@@ -6,9 +6,12 @@ chosen, no wave is solved for, no data.
 
 | Commit | What |
 |---|---|
-| 35c8c2134, 61fe7e2e5 | the card; its seventh expectation, and the script, before the first run |
-| b07a8a718, af1890957 | before the second run (a check had a box error; the tail beyond t = 2, the whole-number test and the family of doublets were added then, after the first output had been seen) and before the third (a control had a wrong sign, and its own test stopped it); both older outputs kept |
-| ec965f0e6 | a formula read off the third run's control table, and its test on six new points, before that test |
+| 8837e8fa8, 6a82c83ea | the card; its seventh expectation, and the script, before the first run |
+| 180a47d23, 080baafd8 | before the second run (a check had a box error; the tail beyond t = 2, the whole-number test and the family of doublets were added then, after the first output had been seen) and before the third (a control had a wrong sign, and its own test stopped it); both older outputs kept |
+| 0e60827c9 | a formula read off the third run's control table, and its test on six new points, before that test |
+
+The commits after bf05db15c were rewritten once before the push, only to take a machine path out of three error files;
+order, dates and contents are otherwise unchanged.
 
 ## 1. In short
 

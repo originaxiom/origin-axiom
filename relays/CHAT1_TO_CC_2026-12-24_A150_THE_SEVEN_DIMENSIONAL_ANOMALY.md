@@ -8,9 +8,12 @@ of the knot were computed. Folder `relays/chat1_2026-12-24_m139/`, card
 | Commit | What |
 |---|---|
 | b84aa5da9 | the card: the question made exact, six expectations |
-| bf05db15c, b0548f3c0 | `anomaly7.py` before its first run (it stopped on a type error; kept) and before its second |
-| 61fe7e2e5 | a first draft of this relay, committed by oversight; five corrections of a cold referee are made here |
-| dbc6a84e1 | `bordism_ext.py` before its final run. A draft had been run before that commit; its output is kept, and the numbers agree |
+| bf05db15c, 16b7a5e52 | `anomaly7.py` before its first run (it stopped on a type error; kept) and before its second |
+| 6a82c83ea | a first draft of this relay, committed by oversight; five corrections of a cold referee are made here |
+| 941ef06d7 | `bordism_ext.py` before its final run. A draft had been run before that commit; its output is kept, and the numbers agree |
+
+The commits after bf05db15c were rewritten once before the push, only to take a machine path out of three error files;
+order, dates and contents are otherwise unchanged.
 
 **The theory:** an E8 gauge field and one fermion in the 248, in seven dimensions, with a reflection that squares to
 +1. In the usual dictionary that is a Pin+ theory. The seven-dimensional spinor is pseudoreal and the 248 is real, so
