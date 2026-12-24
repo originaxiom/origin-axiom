@@ -1,4 +1,4 @@
-From 044278e6e54fa2b79ce8c1e171741a275732dbb5 Mon Sep 17 00:00:00 2001
+From 345b18a3c41b5582744261a42fc5917da0731067 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
 Subject: [PATCH 2/2] M141: the zero modes over a level:
@@ -8,27 +8,27 @@ Subject: [PATCH 2/2] M141: the zero modes over a level:
  (P-885, P-891)
 
 ---
- CHANGELOG.md                   |  14 ++
+ CHANGELOG.md                   |  15 ++
  PROGRESS_LOG.md                |   9 +
  README.md                      |   2 +-
  docs/views/CONTEXT_RECOVERY.md |   2 +-
  docs/views/THE_SPINE.md        |   3 +-
- scripts/waves/bundles.py       | 314 +++++++++++++++++++++++++++++++++
+ scripts/waves/bundles.py       | 324 +++++++++++++++++++++++++++++++++
  scripts/waves/zero_modes.py    | 294 ++++++++++++++++++++++++++++++
- tests/test_wave_census_m141.py | 218 +++++++++++++++++++++++
- 8 files changed, 853 insertions(+), 3 deletions(-)
+ tests/test_wave_census_m141.py | 226 +++++++++++++++++++++++
+ 8 files changed, 872 insertions(+), 3 deletions(-)
  create mode 100644 scripts/waves/bundles.py
  create mode 100644 scripts/waves/zero_modes.py
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 9947f9fa1..0629270f6 100644
+index b0971dbe7..f472f8177 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,19 @@
+@@ -1,5 +1,20 @@
  # Changelog
  
-+## S307w THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)
++## S307x THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142 and M150) (2026-12-23)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
@@ -37,24 +37,25 @@ index 9947f9fa1..0629270f6 100644
 +  within reach, and the census over a level with its flows, turns and walls. It gives B2041's 140 bundles to 5e-10.
 +- **Main's M142, two faults mended:** the class operator is now solved as a hermitian matrix, and a representation is refused by
 +  the knot's relation, its character and irreducibility, not by a level for rounding; the census starts its processes afresh
-+  ("spawn"), and none for one job. Level 8's values on 22 bundles are unchanged to 6e-10.
++  ("spawn"), and none for one job. And main's M150: the character table is squared once in the class algebra, so rounding in the
++  eigenvectors no longer reaches the matrices (the knot's relation misses by 6e-14, with main's noise put in too). Level 8's values on 22 bundles are unchanged to 6e-10.
 +- **The spine's page** no longer ends a line without a headline in a space (its generator; 270 lines, in the patch before).
 +- **The census at level 8** is B2046's. The expectations were committed first.
 +- **Tests:** `tests/test_wave_census_m141.py`, fourteen; level 8's census itself is not run there.
 +
- ## S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)
+ ## S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)
  
- - **B2051** (PROVED, conditional on what it puts in: seven dimensions, a simple gauge group, adjoint matter, one wave as background; data-free). A lemma: the net hand between two bundles is a linking number of their cusps' angles; two protected waves have none between them. A theorem: for SU(N), SO(N) and Sp(N) of any rank and any flat background, adjoint zero modes free of gauge and gauge-gravity anomalies come in both hands. A table: with the rank-4 wave 1 x 19 as an SU(4) background, E8 alone among the simple groups gives one-handed, consistent matter, a 16 of Spin(10); E6, E7 and F4 do not; the first wave gives none up to rank 8. On the figure-eight itself the same background leaves Spin(11) and both hands. No family identified, no number compared, not yet checked by another seat.
+ - **P-893, the author's direction in plain words**: no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves, and listens to what they leave standing; every new line lowers the number of choices put in, and says the number. The path page carries it first; the floor raised. Of the arcs B2035 to B2051, 16 of 17 were on one thread.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 9bffb80fd..6dd4be6dd 100644
+index af4a8ad66..4364995c8 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22361,3 +22361,12 @@
- **Why it matters.** It says exactly what would have to be added, and that the choice between the two spaces is not idle: on the knot's own space the same wave comes with both hands.
+@@ -22369,3 +22369,12 @@
+ **Why it matters.** A single knot cannot tell us how many of anything there are. Picking one was a choice, and this work is meant to have fewer choices, not more.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307w)
++## 2026-12-23 — A tool to hear the next level (S307x)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
@@ -63,12 +64,12 @@ index 9bffb80fd..6dd4be6dd 100644
 +
 +0 of 19.
 diff --git a/README.md b/README.md
-index 6227d12e1..857963848 100644
+index 708b10145..6d174782d 100644
 --- a/README.md
 +++ b/README.md
 @@ -24,7 +24,7 @@
- | arcs with a verdict | 1748: 1239 PROVED, 390 NEGATIVE, 106 OPEN, 13 RETRACTED |
- | points in the register | 892: 317 open (queued work, leads, and questions not yet decided), 575 closed |
+ | arcs with a verdict | 1749: 1240 PROVED, 390 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | points in the register | 893: 318 open (queued work, leads, and questions not yet decided), 575 closed |
  | the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
 -| the last landing | 2026-12-24; its entry heads `CHANGELOG.md` (the working record) |
 +| the last landing | 2026-12-23; its entry heads `CHANGELOG.md` (the working record) |
@@ -76,22 +77,22 @@ index 6227d12e1..857963848 100644
  
  ## Start here
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 8d8f82e51..66a645bd4 100644
+index a50975f33..db9c85ed5 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -118,6 +118,7 @@
+@@ -124,6 +124,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307w THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141 and M142) (2026-12-23)”
++- “S307x THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142 and M150) (2026-12-23)”
+ - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
  - “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
  - “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
- - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
-@@ -125,7 +126,6 @@
+@@ -131,7 +132,6 @@
+ - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
  - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
  - “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
- - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
--- “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
+-- “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
  
  ## The latest campaign line
  
@@ -116,10 +117,10 @@ index 8f3c7938f..2ccf4e103 100644
  - — `test_wave_flow_m139.py`
 diff --git a/scripts/waves/bundles.py b/scripts/waves/bundles.py
 new file mode 100644
-index 000000000..23c25c655
+index 000000000..7b4b8f43f
 --- /dev/null
 +++ b/scripts/waves/bundles.py
-@@ -0,0 +1,314 @@
+@@ -0,0 +1,324 @@
 +#!/usr/bin/env python3
 +"""The flat bundles of the figure-eight through its finite quotients, by character theory (main's M141; register row P-885).
 +
@@ -245,7 +246,7 @@ index 000000000..23c25c655
 +        _, v = np.linalg.eigh(h)
 +        v = v / root[:, None]
 +        one = self.cls[self.index(self.one)]
-+        x = (v / v[one]).T                                                  # chi(g) / chi(1), on the classes
++        x = self._sharpen((v / v[one]).T, one)                              # chi(g) / chi(1), on the classes
 +        d = np.sqrt(self.order / ((abs(x) ** 2) @ self.sizes))
 +        chi, d = x * d[:, None], np.round(d).astype(int)
 +        minus = self.key((-self.one) % self.n)
@@ -256,6 +257,16 @@ index 000000000..23c25c655
 +                          tuple(np.round(chi[i].imag, 4)))
 +        o = sorted(range(m), key=rank)
 +        self.chi, self.dims, self.minus = chi[o], d[o], [sign(i) for i in o]
++
++    def _sharpen(self, x, one):
++        """each row convolved with itself and scaled to 1 at the identity. A character is, up to its scale, its own square in the class
++        algebra and orthogonal to the others, so an error e in a row, a mixture of the others, becomes e squared [2026-12-24, main's
++        M150: the eigenvectors' 1e-8 on main's machine came out as 5e-8 in the knot's relation]"""
++        m, inv, out = len(self.sizes), self.inverse(self.el), np.empty_like(x)
++        for k in range(m):
++            pairs = np.bincount(self.cls * m + self.cls[self.index(self.times(inv, self.reps[k]))], minlength=m * m).reshape(m, m)
++            out[:, k] = ((x @ pairs) * x).sum(1)
++        return out / out[:, [one]]
 +
 +    def character(self, i, words):
 +        return self.chi[i, self.cls[self.index(np.array([self.element(w) for w in words]))]]
@@ -736,10 +747,10 @@ index 000000000..78abf1bc2
 +    sys.exit(main(sys.argv[1:]))
 diff --git a/tests/test_wave_census_m141.py b/tests/test_wave_census_m141.py
 new file mode 100644
-index 000000000..c2b4932b7
+index 000000000..9779aba53
 --- /dev/null
 +++ b/tests/test_wave_census_m141.py
-@@ -0,0 +1,218 @@
+@@ -0,0 +1,226 @@
 +"""2026-12-23 (main's M141; register row P-885): scripts/waves/bundles.py and zero_modes.py, the bundles of the figure-eight's
 +finite quotients by character theory, and their zero modes.
 +
@@ -833,11 +844,19 @@ index 000000000..c2b4932b7
 +        pass
 +
 +
-+def test_the_characters_are_good_to_a_billionth(level):
-+    """main's M142: the class operator is hermitian, so what is left is rounding over the gap between two eigenvalues (1.5e-10
-+    here); it was 1e-8 on main's machine. The rows are orthonormal to rounding whatever the gap"""
-+    q, _ = level(8)
-+    assert abs(q.chi[:, q.cls[q.index(q.one)]] - q.dims).max() < 1e-9
++def test_the_characters_are_sharp_whatever_the_eigenvectors_carry(level):
++    """main's M142 and M150: rounding over the gap between two eigenvalues left 1e-8 in the table on main's machine, and 5e-8 in the
++    knot's relation. A mixture of 1e-8 of the other rows put into every row falls below 1e-11 after one square"""
++    q, irreps = level(8)
++    one = q.cls[q.index(q.one)]
++    assert abs(q.chi[:, one] - q.dims).max() < 1e-11
++    x, rng = q.chi / q.dims[:, None], np.random.default_rng(3)
++    mixed = x + 1e-8 * (rng.normal(size=(len(x),) * 2) + 1j * rng.normal(size=(len(x),) * 2)) @ x
++    mixed = mixed / mixed[:, [one]]
++    assert abs(mixed - x).max() > 1e-8
++    assert abs(q._sharpen(mixed, one) - x).max() < 1e-11
++    relation = [abs(F.word(B.RELATION[0], B.images(r)) - F.word(B.RELATION[1], B.images(r))).max() for r in irreps]
++    assert max(relation) < 1e-11
 +    gram = (q.chi * q.sizes) @ q.chi.conj().T / q.order
 +    assert abs(gram - np.eye(len(q.dims))).max() < 1e-11
 +

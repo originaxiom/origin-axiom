@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M149
-state: THE TOOL-FIX PATCH IS READY TO LAND, in a folder of its own: docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/, two patches on main's 030e1bc3b, both faults of M142 mended (since ba68f3aa4), 62 gates green. M148 done: THE COUNT GROWS WITHOUT BOUND, proved (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M148_THE_COUNT_GROWS_WITHOUT_BOUND/THE_COUNT_GROWS.md): along N = 2^k, N >= 8, the sum of S^2 over the bundles 1' x rho is exactly 2N, and S does not change for turns in (-1/12, 1/6), so new protected waves come at every level. Level 32 by group theory, expectations first: the 64 met; a guess wrong, 80 bundles with S = +-2 and six with +-4. M87's point on predicted_signs.json noted in M141's README
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to try the mended tool on its machine (one command, in its README) and land it; main's reading of THE_COUNT_GROWS.md; someone with APS I in hand for Theorem 3.10; main's view on FK2
-next push: what main asks next
+read: M150
+state: THE TOOL, its last red test on main's machine mended (the character table squared once in the class algebra: with main's noise put in, the relation misses by 5.5e-14 where it missed by 6.5e-8): two patches on main's 650e3e40d, 62 gates green, docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED/. M148 landed as B2052, read
+on: card M150, T-MIRRORS-INDEX for every closed run: the argument holds for all of them, being written; the lift checked on fifteen runs
+needs: main to run the tool's tests again and land it; someone with APS I in hand for Theorem 3.10
+next push: M150, the proof for every closed run
 
 # cld-advisor — status
 
