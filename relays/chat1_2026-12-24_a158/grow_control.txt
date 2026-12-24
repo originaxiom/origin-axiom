@@ -1,0 +1,28 @@
+== way 1: by its own sign
+ok   T_4 and R_3: both are comparison structures and one world each
+ok   C1: unfolded once and for all, T_4 has 8 things and R_3 has 3
+== way 2: by all its equations
+ok   C2: two things under all of T_4's equations generate 4 things
+== way 3: by one tie
+length  ties  hold in T_4  hold in R_3  two whole-number records  of these: sixfold golden undone twice  other two-record polynomials
+     1     0            0            0                         0                  0      0      0     0  {}
+     2     4            2            4                         2                  2      0      0     0  {}
+     3     8            4            0                         4                  0      2      2     0  {}
+     4    28            4            8                         2                  0      0      0     2  {}
+     5    80           12           32                         0                  0      0      0     0  {}
+     6   244           62           60                         0                  0      0      0     0  {}
+     7   728          200          256                        40                 16     10     10     4  {}
+ok   C3a: the ties of length 2 that hold in T_4: a b, a' b' (the second is the first with the names exchanged)
+FAIL C5: each tie with two whole-number records holds in T_4 (808 other ties do not, so the test can fail)
+     first appearance: {'sixfold': (2, 'a b'), 'golden': (3, "a a b'"), 'golden undone': (3, "a' a' b"), 'golden twice': (4, "a b' a' b")}
+ok   C6: golden first at length 3; two records in 4 of 8 ties of length 3
+     C7, share with two whole-number records: {2: '2/4', 3: '4/8', 4: '2/28', 5: '0/80', 6: '0/244', 7: '40/728'} under a tenth at length 6: True
+== the shortest tie: pairs of coprime numbers
+ok   C3b: modulo 2 it is R_3; modulo 3 without sign it is T_4; with sign it has 8 things and is one world
+ok   the moves: on coprime pairs with entries up to 9: the tie holds exactly between pairs of determinant 1 or -1 (or equal ones); comparing by (1,0) is L, by (0,1) undone is R, and P carries one into the other
+== the golden tie in letters
+ok   letters: with one comparison acting as x1 -> x1 x0, x0 -> x1, the tie b = a a b' > a holds in the group
+== records: which whole-number maps t have t and t - 1 invertible
+ok   C4: one record: none; two: [(1, -3, 1), (1, -1, -1), (1, -1, 1), (1, 1, -1)]; three, entries up to 2: 33 polynomials, parities [(0, 1), (1, 0)]
+
+RESULT: failed: C5
