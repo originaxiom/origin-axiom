@@ -1,0 +1,26 @@
+{
+ "card": "Q0265",
+ "card_commit": "d9c4ff37158a9eb72aeff8aa25072b9d5e1133d6",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. Main returned Q0256 for three rows of its effect line, A01, A03 and P-374, and wrote that nothing else needed to change; the three are gone from touches, effect and premises, and each row that stays has its clause. Read against the rows on main (K9): P-882's listening line holds the unfolding's spectra and orbit census up the 3-tower, and P-630's notes the settled rate at mod 81, 243 and 729, on which a ceiling for the new functions at mod 243 bears; for P-845 the bearing is thinner, the row's note that level 5 is the golden thread's own prime, beside the card's result that among quadratic characters the golden kernel occurs at p = 5 alone. The clause's words \"level-5 quadratic Legendre sector\" are not the row's, and I say so, but main's settlement let the row stand. The mathematics agrees with my own code throughout (standard library, numpy, python-flint). A: over 53 odd primes and 437 pairs (p, d), kernels only at (5, d = 2), (23, d = 1) and (31, d = 5); nullities over Q at p = 5, 7, 23, 31: [4, 0, 0, 8]. B: every orbit at the nine levels, none skipped: all in (c) at 5, 7, 9, 11, 13 and 25; [2, 1, 0, 115] at 27; [0, 0, 0, 149] at 49; [6, 12, 0, 471] at 81, with (a) on the leaves 0 and 54 and (a') on 9, 27, 36 and 63. C: P_81 divides P_243; the quotient, of degree 864, has 12 distinct irreducible factors and, as the card now adds, 52 with multiplicity; 2 roots, with multiplicity, in [321725642458145 / 10^13, 36] and none in [321725642458146 / 10^13, 36]; the mirror's split 18 + 45 at N = 81 and 54 + 459 at N = 243. Disclosed: I computed all of this for Q0176 and Q0256, so the numbers were known to me; what is new here is the count of factors with multiplicity and the reading of the rows, which I missed on Q0256. The control plants L = (x, z, xz + y) and C = LR, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0265/check.py",
+  "sha256": "0c1f9fb057f3ca62",
+  "run_as": "python3 relays/sm3_bank/Q0265/check.py",
+  "control": "python3 relays/sm3_bank/Q0265/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "python-flint"
+  ]
+ },
+ "decisive": {
+  "lines": 20,
+  "sha256": "f60abb3f5eb7b405"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

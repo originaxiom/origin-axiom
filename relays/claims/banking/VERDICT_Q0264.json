@@ -1,0 +1,26 @@
+{
+ "card": "Q0264",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. The covariance is now right as displayed, which is the one thing main asked for on Q0250, and every number agrees with my own code (standard library, mpmath, numpy; from main's census file, nothing of the producer's). With z = b - a tau and tau' = (s tau + q)/(r tau + p), z' = z/(r tau + p), by hand, and at generic characters for five matrices to 1e-40. On the 66 cusps, my q-product for D equals the card's theta formula; the three 2-torsion values multiply to 4 to 1e-25; at the best 2-torsion point the Hessian is negative definite on 53 and has a positive eigenvalue on the card's 13, none closer to zero than 0.0017; 10 of the 13 have |Re tau| >= 0.4499, and m141, m170 and m185 have 0.413978, 0.394545 and 0.350753; the locked cusps above that value are m015, m035 and m038. Newton reaches a strict maximum off the 2-torsion points on all 13, and on none of the 66 does a 24 x 24 grid find a higher value, which agrees with the globality the card takes from Lin and Wang. m003 has sqrt(3) at (1/3, 2/3); s772, at (+-1 + i sqrt 7)/2, has 2.01466533; m004's cusp is 2 i sqrt 3. On the 14 manifolds, with a dual spine and Fox complex of my own, J d_0 = 0 to 1e-40, Ad^3 has right-nullity 4, rank 3r - 4 and b_1 = 1; there are 36 spin lifts and none has a harmonic 0- or 1-cochain; no singular value moves by 1e-12 under a unitary change of basis. K9, disclosed: the effect line names P-887 and S01 and then lists results, with no clause saying what is conditioned on either, the fault for which Q0257 was returned. I expected to return this card for it. I do not, because main settled this same card as Q0250, with the same rows and the same words, and wrote that with the covariance corrected nothing else needs to change; S01 is the flat bundle, and the card is about flat bundles. If main reads K9 otherwise here, one clause for each row mends it. The control reads the covariance as Q0250 printed it and doubles a letter of a relator, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0264/check.py",
+  "sha256": "95e00e848533a250",
+  "run_as": "python3 relays/sm3_bank/Q0264/check.py",
+  "control": "python3 relays/sm3_bank/Q0264/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "93daf9d8569e326d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

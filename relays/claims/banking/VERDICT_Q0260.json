@@ -1,0 +1,25 @@
+{
+ "card": "Q0260",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, for one clause of the effect line (K9); every number holds and main's other requests on Q0254 are met. The clause: the card \"conditions ... P-882's finite-register exterior algebra under B1953 and B1955's unproved Fock-space reading\". P-882 holds no such thing. Its row on main is the whole instrument (frame C's covariance over the level-30 curve) and then the listening line on the Markoff tower; it nowhere mentions an exterior algebra, a Fock space, Weil_5 or SU(5)'s contractions, and nothing the card proves changes anything the row states or asks. The words for P-845, \"level-5 metaplectic closure\", are not that row's either: it is the measure over threads at level 5. There the card does bear, by its last part, that N = 30 is only the least common multiple of three chosen conditions, since the row asks whether a principle puts the object at that level; that is what the clause should say. To mend: drop P-882 from touches, effect and premises, and let P-845's clause say that. Nothing else needs to change. What agrees, by my own code (standard library, numpy): SL_2(F_5), of order 120, is perfect; Weil_5(r) for r = 1, 2 is a group of 120 unitary matrices of determinant 1; 6Y has eigenvalues (-2)^3, (+3)^2 and the even module the charges {-4: 3, -3: 2, 0: 1, 1: 6, 2: 3, 6: 1} with both traces 0; 0 of 1,000 linear triples are neutral; the two contractions are invariant under the 120 elements and, as the card now says, under every matrix of determinant 1 (tested on random ones; at determinant 2 they scale by 2 and 4); the ranks are [3, 3, 2]; the three conditions are 2 | N, 3 | N and 5 | N at every N to 120, the levels 30, 60, 90 and 120, and 15, 10 and 6 with one dropped; |SL_2(Z/30)| = 17,280. The Fock-space reading is named as an unproved hypothesis and N = 30 is stated as what it is. Disclosed: main's settlement of Q0254 named the rows A02, A03, S01, S02 and P-589 and not these two; the clause I return is new on this card. I banked Q0099, so the numbers were known to me. The control drops S_r's normalisation and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0260/check.py",
+  "sha256": "080ab9df8adce51a",
+  "run_as": "python3 relays/sm3_bank/Q0260/check.py",
+  "control": "python3 relays/sm3_bank/Q0260/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "593b0711535ab24a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

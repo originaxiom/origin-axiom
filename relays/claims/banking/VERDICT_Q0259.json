@@ -1,0 +1,26 @@
+{
+ "card": "Q0259",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. The one sentence for which I returned Q0255 is replaced by a right one, and every line tested agrees with my own code (standard library, numpy, python-flint). New here: of the 8 characters of L_m / H_m, C moves 6 in two 3-cycles and fixes omega^(+-(d1 - d2)), by hand and on K_m itself for m = 4, 5, 6; for each of the 8 one of the two commutators, both in L_m, has chi != 1. The cocycle d on the 5,184 pairs (y mod 9, character of order 9) exists with d(C.) = d + 1 and d(S.) = d, and C fixes none of them; with functions moved by f -> f o C the card's signs D C D^-1 = omega^-1 C and 6 Q_1 S Q_1 = -2 W_6 are right; the linearisation needs 2(m - 3) >= m - 1, that is m >= 5, as stated, and m = 4 and 5 halve directly by polynomials modulo a prime (192 and 192; 1,728 and 1,728). The cubing lift from n = 4, for b_4 and for y_3^3, is right. One remark, which changes nothing: the 8 are the characters over the point (3, 3, 3) only. Over the whole orbit K_m shows 8, 22 and 120 characters for m = 4, 5, 6, and at m = 5 and 6 C fixes 2 and 4 more, of which the card does not speak; the same two commutators shift them too, none lies over a point C fixes, and the equal multiplicity on the new functions follows in one line from the card's own |Fix(C)| = 3 at every level. As before: |G_2| = 24, the step ranks [2, 2, 3, 7, 7, 7, 12], |G_9| = 24 * 3^40; the constant and affine dimensions and the 2 further modes at k = 9; K_6 on all 52,488 points; [17498, 17495]; Phi_3 with kernel of order 12; W_6 = 0 on 2 (x) omega; the commutators' rank 2 for m = 4 to 9; [J_k, V^2] = 0 for k = 4, 5, 6. The effect names P-882 alone, whose row carries this tower, its layer's steps and the halving (B1996 to B2017), and the clause says what is conditioned. Disclosed: I banked Q0217 and Q0255, so the old numbers were known to me. The control plants S = (y, x, xy + z), off the surface, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0259/check.py",
+  "sha256": "33236c1924f3a536",
+  "run_as": "python3 relays/sm3_bank/Q0259/check.py",
+  "control": "python3 relays/sm3_bank/Q0259/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "python-flint"
+  ]
+ },
+ "decisive": {
+  "lines": 13,
+  "sha256": "f60cc540d360051d"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

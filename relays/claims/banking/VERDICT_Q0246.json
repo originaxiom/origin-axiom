@@ -1,0 +1,26 @@
+{
+ "card": "Q0246",
+ "card_commit": "911af8ef2b6c278bf3b64e7e2fa4945aeed3f956",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. I did not open the proof files the card names; I derived the statement from the card and Q0008's definitions, and computed its numbers with my own code (standard library, numpy, scipy). The character: on the 13, U(v) has weights Tr(2 v x^2); its lift of order 5 to the spin module of dimension 64, built with gamma matrices, has trace 64, -1 or 4 on m meridians and n longitudes exactly as chi is written, and -I lifts to -1 (diag(2, 3) is a product of six reflections whose square is -1), which the bounding longitude's spin sign cancels. The constant: sign D has kernel -i sigma.x/(pi^2 r^4), and tr j^m (i j) = -2 i sin(pi m/2), so the relative current is -2 eta S/(pi^2 l^3); I checked the constant and the sign against a mode sum with a cut removed. S = -0.7500 with a tail below 0.004, so S < -11/180 and 1.29 < -2 S = 1.500 < 1.71. The twists: on the plane where the spinor's half angle is 2 pi m/5 the insertion multiplies chi by tan(2 pi m/5), as in G; on the whole torus of angles, with gradient and tail bounds, |G| exceeds 0.78 wherever the spectator sum is at most 0.033, so the card's 0.240 holds with much to spare. The end, by hand: as l -> 0 the end rescaled by l is the flat torus times a line, and the modes constant along the torus add only the order of l^-2, so the limit is the image sum. A trace-class change of occupation has an integrable diagonal, while l^-3 against the end's volume e^(-2t) dt is not integrable. Averaged over the torus the source forces a field component growing as e^(2t) in coordinates, whose square is not integrable, so no F_1 of finite energy solves the equation. Disclosed: the two analytic steps (the uniform limit and the zero modes' order) are my argument in outline, not a second written proof. The effect names P-887 and says what is conditioned; it bears on the roadmap's step 3 (one stationary boundary response). The label \"step 7\" does not match that step's title, the dimension gate, on which the card says nothing (time stays supplied); the banked Q0245 carries the same label, so I do not return the card for it, but a later edit should drop it. The control removes the sheet's action, S becomes 0, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0246/check.py",
+  "sha256": "4c64674ebd54fa54",
+  "run_as": "python3 relays/sm3_bank/Q0246/check.py",
+  "control": "python3 relays/sm3_bank/Q0246/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy"
+  ]
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "3396e83881fe40bb"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

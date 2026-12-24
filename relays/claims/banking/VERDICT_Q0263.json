@@ -1,0 +1,26 @@
+{
+ "card": "Q0263",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, for one clause of the effect line (K9); every result holds in my own code. Main returned Q0257 asking, for each row that stays, one clause saying what is conditioned. The clause given for P-882 is \"P-882's identification-free hyperbolic invariant census\". P-882 has no such census: its row on main is the whole instrument (frame C's covariance) and then the listening line on the Markoff tower, whose one census is of orbits of moves modulo N. It speaks of no hyperbolic manifold, canonical decomposition, chirality of a manifold or fibring, and nothing on this card changes what the row states or asks. The clause for S02 is right: the row is the orientable, amphichiral member, and the card counts which members of the census are amphicheiral. P-887's is loose but has a bearing, since the roadmap's step 4 compares roots with their fibredness; naming that step would be better. To mend: drop P-882 from touches, effect and premises. Nothing else needs to change. What agrees (standard library, mpmath, python-flint; from main's census file, nothing of the producer's). The list of 20 is complete, which I tested on all 1,199: 1,158 have a cusp torus with no mirror symmetry; 20 more have a canonical decomposition into tetrahedra with no orientation-reversing self-map; one, s594, has larger canonical cells whose trace on the cusp has no mirror; the other 20 are the card's, 2, 4 and 14 at 2, 4 and 6 tetrahedra, each with a self-map taking every shape to its conjugate to 1e-35. Of the 20 stored triangulations 18 are strictly convex, the least determinant 3 sqrt(3) = 5.19615, each with a mirror. s725 and s726 have two concave faces at -11.742058; four 2-3 moves lead each to 10 tetrahedra and 20 faces with least determinant 2.429249 and 4 mirror self-maps; stored, s725 has none and s726 one. The determinant is independent of the base vector and of a boost to 1e-38. Of the 158 presentations with three generators s789 has b_1 = 2, 112 are monic and 45 not; within two Nielsen moves both ends collapse on all 112 (103 at one presentation, 9 at two) and neither end on any of the 45; the criterion does give invertibility over the Novikov ring at each end, by hand. The control plants unequal horoballs on s725 and cuts the relators, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0263/check.py",
+  "sha256": "6ff8c70d59478c06",
+  "run_as": "python3 relays/sm3_bank/Q0263/check.py",
+  "control": "python3 relays/sm3_bank/Q0263/check.py --control",
+  "depends": [
+   "the standard library",
+   "mpmath",
+   "python-flint"
+  ]
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "efe09ab98cf72ed9"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
