@@ -1,0 +1,12 @@
+  report: points: 9565938 | test points: 72 | compositions of the replay, as counted here: 378
+  report: generators whose shift is not the card's vector: [] | ranks: {3: 2, 4: 2, 5: 3, 6: 7, 7: 7, 8: 7, 9: 12} | order: 291783971017366291224
+  report: sifted: {'Schreier': 96, 'conjugates': 160, 'cubes': 40, 'commutators': 780} | not sifted to the identity: {'Schreier': 0, 'conjugates': 0, 'cubes': 0, 'commutators': 0}
+  report: ranks of cubing, k = 3 to 8: [2, 2, 3, 7, 7, 7] | polynomial against permutation: [('g3', True), ('g9', True), ('g16', True), ('g25', True), ('g31', True), ('g39', True), ('a3', True)]
+DECISIVE: S1 holds: True
+DECISIVE: S2 holds: True
+DECISIVE: S3 holds: True
+DECISIVE: S4 holds: True
+DECISIVE: S5 holds: True
+DECISIVE: S6 holds: True
+DECISIVE: S7 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (S1 to S7): True
