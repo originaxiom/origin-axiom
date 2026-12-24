@@ -1,0 +1,10 @@
+R1 forms a x + b y + c x y kept by the turn of order three: [(0, 0, 0), (1, 1, 1)] | kept by all six maps: [(0, 0, 0), (1, 1, 1)]
+R3 t = 2: trace of a -3/2, of the commutator 129/16; a number: False; span 9 of 9; kept by ['L', 'R', 'both undone']; the swap gives 1/t: True; with its dual kept by ['L', 'R', 'swap', 'both undone']
+R3 t = 3: trace of a -7/3, of the commutator 1459/81; a number: False; span 9 of 9; kept by ['L', 'R', 'both undone']; the swap gives 1/t: True; with its dual kept by ['L', 'R', 'swap', 'both undone']
+R3 t = 1: trace of a -1, of the commutator 3; a number: True; span 3 of 9; kept by ['L', 'R', 'swap', 'both undone']; the swap gives 1/t: True; with its dual kept by ['L', 'R', 'swap', 'both undone']
+R3 t = -1: trace of a 3, of the commutator 3; a number: True; span 3 of 9; kept by ['L', 'R', 'swap', 'both undone']; the swap gives 1/t: True; with its dual kept by ['L', 'R', 'swap', 'both undone']
+   t = 1: a, b, ab have order two and commute: True True
+   t = -1: a unipotent: ((Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1), Fraction(1, 1))) ((Fraction(2, 1), Fraction(1, 1), Fraction(-1, 1)), (Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(1, 1), Fraction(0, 1)))
+R6 products of comparisons on the 8 things: 24 | families of acts that commute: [4, 4, 4, 6, 6, 6, 6] | two of them share only 1 and the sign: True
+   permutations that commute with every step of order four: 8 | of these made by comparison: 2
+R5 the sum over a group that holds -1 is zero: each act is there with its negative: True

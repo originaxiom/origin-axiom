@@ -1,0 +1,4 @@
+s1: a -> a, b -> bA
+s2: a -> b, b -> bAb
+s3: a -> a, b -> Ab
+t = 2: span of the 3 x 3 reading 9 of 9 | span of it with its dual 65 = 1 + 64, so its part without the constant spans all 8 x 8 matrices: True
