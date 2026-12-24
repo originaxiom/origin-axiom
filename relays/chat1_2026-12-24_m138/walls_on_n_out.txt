@@ -17,4 +17,7 @@ W4. kappa = tr[a, b] = 1-1w; at the conjugate element T[a, b]T^-1, which is also
   m = 3: fixed points of the tick: [(-1, -1, z), (-1, -1, 1/2), (0, 0, 0), (2, 2, 2)]; kappa there: [z*(z - 1), -1/4, -2, 2]; a curve among them: True
   the point x = y = z = 0 of m = 1: tr A = tr B = tr AB = 0 is the quaternion group; the tick permutes i, j, k in a 3-cycle, so N maps onto the binary tetrahedral group there
   the twisted fixed points, tick(X) = conj X, which the holonomy of N needs: 6 real equations in 6 real unknowns
-  a pair of fibre generators with tick(X) = conj X (up to the signs of the lift): None
+  fibre generators B and A = T(B) with T(A) = +- one of A B, B A, A^-1 B, B A^-1: B = aB, the form B A^-1, traces (3/2 - sqrt(3)*I/2, 3/2 + sqrt(3)*I/2, 3/2 + sqrt(3)*I/2); their tick [3/2 + sqrt(3)*I/2, 3/2 - sqrt(3)*I/2, 3/2 - sqrt(3)*I/2]; equal to the conjugates up to sign: [True, True, True]
+  rank of the real Jacobian at the holonomy: 5 of 6, so the twisted points form a real family of dimension 1 near it
+  kappa on that family: value -2 at the holonomy, derivative along it 6*sqrt(3), so it moves: kappa is free there, in a real interval
+(first run kept as walls_on_n_out_first_run.txt: it had not found the fibre's generators)
