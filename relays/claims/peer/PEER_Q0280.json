@@ -1,0 +1,21 @@
+{
+ "card": "Q0280",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-24_peer_q0280/q0280_check.py",
+  "sha256": "bb8d4a874c89a836",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-24_peer_q0280/q0280_check.py",
+  "control": "python3 relays/chat1_2026-12-24_peer_q0280/q0280_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "bae0b342b3f33774"
+ },
+ "note": "Extended: the card holds where checked, in own code (numpy; cert.py beside the script is the card's printed certificate); nothing of the producer's read or run, no code of B2013 to B2017. The card composes truncated power series and permutes points only modulo 729. Here every element is a permutation of all 9565938 points of O_19683 modulo the four sign changes. S1: the certificate's hash, its 24 cosets, its 40 generators. S2: replayed, each generator is trivial below its layer and its shift is the card's vector, taken as finite differences of values. S3: ranks 2, 2, 3, 7, 7, 7, 12, so |G_9| >= 24 x 3^40 = 291783971017366291224. S4: the 96 Schreier words, 160 conjugates, 40 cubes and 780 commutators all sift to the identity, so equality. S5: cubing has ranks 2, 2, 3, 7, 7, 7. S6: the layer 4 consists of translations. BY HAND, the lemma: a_3 solves a quadric whose derivative is a unit, so it is an integral power series in 3t; such series compose; so modulo 3^m only degree <= m counts and the values at i + j <= m decide. S7 confirms it on all points for six generators and a_3. RUNS: one, 44 s, all lines held, no exploring before but the parsing. REMARKS. (1) The 456 compositions: this script needs 378 for the same replay; the card does not say what it counts. (2) 'Refuting constant-rank saturation' is shown at one step, 7 to 12; whether the ranks grow without bound, so that the limit is no 3-adic Lie group, is not shown here or there. (3) Effect line: neither P-630 nor P-882 names these groups' ranks; the card should say what it changes there, or 'none'. Not checked: k = 10 and 11; what B2007 and B2014 say; the card's code, control, countercheck and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

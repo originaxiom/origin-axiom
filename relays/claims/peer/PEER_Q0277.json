@@ -1,0 +1,21 @@
+{
+ "card": "Q0277",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-24_peer_q0277/q0277_check.py",
+  "sha256": "50ffec1f15780ee8",
+  "depends": [
+   "the standard library",
+   "mpmath"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-24_peer_q0277/q0277_check.py",
+  "control": "python3 relays/chat1_2026-12-24_peer_q0277/q0277_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "44dd7ab9c520c1d0"
+ },
+ "note": "Extended: the card holds where checked, in own code (mpmath, 70 digits; neck.py beside the script); nothing of the producer's read or run. N1: at the fixed point of F_L^3 F_R^3 with all shapes in the upper half plane, the octic and the quartic (tr J = 54.0812) hold, and with unit eigenvectors the larger mixed second derivative of the volume is 16.65 along the straight coordinates and below 1e-68 along the curved ones. N2: from each printed seed 3 Newton steps to 1e-38; every orbit to k = 14, 11, 9 has positive shapes, so by rigidity each volume is that of the once-punctured torus bundle of its word, whatever the seed. N3: the five-term fits give |D_1| < 1e-17, the last value within 6e-27, and the card's three integers 390147065, 3840331693, 557577467. N4: without k lambda^(-2k) the miss grows 5e5, 3.6e6 and 8e5 times. RUNS: one, 5 s, all lines held; N2 to N4 were explored before. REMARK 1, what the integers are: they belong to this fit and not to the coefficient. With the third order added (lambda^(-3k) times 1, k, k^2; eight values of k) D_2 10^12 is 390147337.08, 3840331624.02 and 557577454.68, so of the card's digits about six (Golden), eight (Silver) and seven (Bronze) belong to D_2. The card should say 'the fit's D_2'. With these terms |D_1| falls to 6e-25, 1e-29 and 6e-32, which speaks for D_1 = 0 more strongly than the card does. REMARK 2: this is evidence and no proof; P-775 asks first for a proof of the rate, and the effect line should say that the card gives the form of the approach. For P-882 it names nothing. Not checked: why D_1 = 0 and D_2 is not; the card's code, control, countercheck and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

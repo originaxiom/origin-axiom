@@ -1,0 +1,23 @@
+{
+ "card": "Q0279",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-24_peer_q0279/q0279_check.py",
+  "sha256": "bd1f8c1ff43100aa",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-24_peer_q0279/q0279_check.py",
+  "control": "python3 relays/chat1_2026-12-24_peer_q0279/q0279_check.py --control"
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "73ef9c75993247bf"
+ },
+ "note": "Extended: the card holds where checked, in own code (numpy, scipy, python-flint); nothing of the producer's read or run, no code of B2013 to B2017. METHOD: for every orbit of the cube at once, the traces of W_6^m and C W_6^m by the fixed points of all 6^m words (m up to 4 at 81); an orbit whose numbers cannot be the power sums of a monic integer polynomial of degree |Fix(C)| does not halve. For those left, p_neu(2x) = 2^d_0 q(x) S(x) is tested modulo primes; a proof when their product exceeds twice the coefficients' bound (15 primes, 873 bits). E1: 24, 118, 149, 489 orbits; 63 of more than 2400 points. E2: no halving at 9 and at 49; at 27 exactly the orbits of (3,3,3) and (3,3,12) in (a) and (3,3,15) in (a'); so every other orbit at 27 and 49 is in (c), and the card's 41 are among them, since B2017's text has these three as its exact ones. E3: at 81 exactly the card's 18, at its points and on its leaves; no strict (b); 471 in (c), 408 of them small. E4: all 18 in the core, 15 off the leaf 0; the nine of 216 points lie over three orbits of 24 points on the leaf 9 modulo 27, all in (c). RUNS: one, 8 s, all lines held; the screen was explored before. NOTE: the traces alone do not decide: 39 orbits at 81 and 3 at 49 pass them to m = 4 and 21 and 3 of these fail exactly. REMARK, on the effect line: it names P-630 and P-882, and neither row speaks of halving. What the card changes is B2017: there the halving was found on the cusp's leaf only, and at 81 it holds on 15 orbits off it. What survives is the core: all coordinates divisible by 3. The card should name B2017 as what it narrows. Not checked: why the nine new ones halve though they lie over orbits that do not; the card's code, control, countercheck and seals. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0278",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended, post hoc",
+ "script": {
+  "path": "relays/chat1_2026-12-24_peer_q0278/q0278_check.py",
+  "sha256": "e185b17cfd444a33",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "python-flint"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-24_peer_q0278/q0278_check.py",
+  "control": "python3 relays/chat1_2026-12-24_peer_q0278/q0278_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "ba84fa99cf593915"
+ },
+ "note": "Extended, post hoc: the card holds where checked, in own code (numpy, python-flint; tower.py beside the script); nothing of the producer's read or run, no code of B2013 to B2017. Post hoc because the sealed script's first run failed line C5 by a slip of its own (kernel rows all scaled by 12); mended, both runs kept. C1: K has order 9, is abelian, fixes every point modulo 81, one free orbit on each fibre. C2: classes 972 and 974 (108 and 110), blocks 513 + 459. C3: Delta_64 exactly: 164 bits, Delta^(1/32) = 34.63, between 32 and 35. C4: both polynomials irreducible; one root between the bounds, none above. C5: a vector of 38 entries +-1, sum 0 on every fibre, sent to 0 over the integers (found here; the card does not print its own). C6: on the whole new part (5184) nothing is larger, in floating point with error below 1e-12; where C is a cube root of unity the top is 2.836. FAULT in a side statement: the card gives the nullity in the 513 block as 18; it is 36, exactly, so the root is a double eigenvalue. The theorem does not rest on it. GAP: Delta_64 < 35^32 and the witness do not show that the root is the LARGEST new eigenvalue: they leave room for another between 32.18 and 34.6, and say nothing where C is not 1. C7, added after the second run, closes the first exactly: the 256th powers of the other 828 new eigenvalues add up to 0.333 of the root's. The second rests here on C6. REMARK: the card does not say what it does for P-630; this: new functions at 243 stay below the old second eigenvalue 20 + 16 cos(pi/9), so the slowest rate is the same at 81 and 243. For P-882 it names nothing. RUNS: three, 95 s. Not checked: the card's code, control, countercheck and seals; B2015's text. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

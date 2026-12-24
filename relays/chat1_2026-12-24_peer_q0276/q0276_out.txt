@@ -1,0 +1,16 @@
+  report: W2: {3: [1, 2, 0], 5: [1, 2, 2], 7: [3, 2, 2], 9: [3, 4, 2], 15: [5, 6, 4], 27: [9, 10, 8]}
+  report: W3: [5, 13, 17]
+  report: W4: [[1, 2, 0], [3, 4, 2], [9, 10, 8]]
+  report: W5: 65
+  report: W6: {'F_L': ['R_tr'], 'F_R': ['L_tr']}
+  report: W7: RRRLLL
+  report: W8: [('LLLLLLR', 'LR', 2, '7.53e-9', '1.57144626'), ('LLRRLLR', 'LR', 2, '-2.47e-8', '2.35924829'), ('LLLRRRRLLLR', 'LR', 2, '-5.65e-8', '4.2998743'), ('LLLR', 'LLRR', 2, '-3.99e-9', '3.14291864'), ('LLLLRR', 'LLLRRR', 3, '-1.35e-10', '4.51024091')]
+DECISIVE: W1 holds: True
+DECISIVE: W2 holds: True
+DECISIVE: W3 holds: True
+DECISIVE: W4 holds: True
+DECISIVE: W5 holds: True
+DECISIVE: W6 holds: True
+DECISIVE: W7 holds: True
+DECISIVE: W8 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (W1 to W8): True

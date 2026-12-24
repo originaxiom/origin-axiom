@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'R for L': True, '1621': True, 'r = 2': True, '5 xyz': True, '192360': True, 'wrong lambda': True}
