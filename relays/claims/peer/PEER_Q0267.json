@@ -5,7 +5,7 @@
  "finding": "extended, post hoc",
  "script": {
   "path": "relays/chat1_2026-12-24_peer_q0267/q0267_check.py",
-  "sha256": "175777c4f079d239",
+  "sha256": "e28da488d3684306",
   "depends": [
    "the standard library",
    "numpy"

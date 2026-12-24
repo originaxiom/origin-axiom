@@ -5,7 +5,7 @@
  "finding": "extended",
  "script": {
   "path": "relays/chat1_2026-12-24_peer_q0270/q0270_check.py",
-  "sha256": "2d3b8bab8dd4211b",
+  "sha256": "fd995da83ca2a87b",
   "depends": [
    "the standard library",
    "numpy",
