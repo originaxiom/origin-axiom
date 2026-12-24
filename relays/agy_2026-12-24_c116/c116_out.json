@@ -1,0 +1,261 @@
+{
+  "E2_subgroup_lattice_and_intertwining": {
+    "levels": {
+      "27": {
+        "a_iff_interval_C_to_M6_mismatches": 0,
+        "a_iff_over_C_and_6_div_index_mismatches": 0,
+        "ap_iff_H_in_ker_rho_mismatches": 0,
+        "categories": {
+          "a": 4,
+          "a'": 10,
+          "c": 31
+        },
+        "group_order": 216,
+        "overgroups_of_C": [
+          {
+            "H_order": 3,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 72
+          },
+          {
+            "H_order": 9,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 24
+          },
+          {
+            "H_order": 12,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 18
+          },
+          {
+            "H_order": 27,
+            "category": "c",
+            "fixed_C": 2,
+            "index": 8
+          },
+          {
+            "H_order": 36,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 6
+          },
+          {
+            "H_order": 54,
+            "category": "c",
+            "fixed_C": 1,
+            "index": 4
+          },
+          {
+            "H_order": 108,
+            "category": "c",
+            "fixed_C": 2,
+            "index": 2
+          },
+          {
+            "H_order": 216,
+            "category": "c",
+            "fixed_C": 1,
+            "index": 1
+          }
+        ],
+        "strict_b_count": 0,
+        "subgroup_classes_count": 45,
+        "unique_index6_overgroup_class_count": 1
+      },
+      "81": {
+        "a_iff_interval_C_to_M6_mismatches": 0,
+        "a_iff_over_C_and_6_div_index_mismatches": 0,
+        "ap_iff_H_in_ker_rho_mismatches": 0,
+        "categories": {
+          "a": 8,
+          "a'": 28,
+          "c": 64
+        },
+        "group_order": 1944,
+        "overgroups_of_C": [
+          {
+            "H_order": 3,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 648
+          },
+          {
+            "H_order": 9,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 216
+          },
+          {
+            "H_order": 12,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 162
+          },
+          {
+            "H_order": 27,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 72
+          },
+          {
+            "H_order": 36,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 54
+          },
+          {
+            "H_order": 81,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 24
+          },
+          {
+            "H_order": 108,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 18
+          },
+          {
+            "H_order": 243,
+            "category": "c",
+            "fixed_C": 2,
+            "index": 8
+          },
+          {
+            "H_order": 324,
+            "category": "a",
+            "fixed_C": 3,
+            "index": 6
+          },
+          {
+            "H_order": 486,
+            "category": "c",
+            "fixed_C": 1,
+            "index": 4
+          },
+          {
+            "H_order": 972,
+            "category": "c",
+            "fixed_C": 2,
+            "index": 2
+          },
+          {
+            "H_order": 1944,
+            "category": "c",
+            "fixed_C": 1,
+            "index": 1
+          }
+        ],
+        "strict_b_count": 0,
+        "subgroup_classes_count": 100,
+        "unique_index6_overgroup_class_count": 1
+      }
+    },
+    "symbolic_intertwining_2Wchg_minus_Wneu_is_zero": true
+  },
+  "E4_honeycomb_quotient_and_cusp_bridge": {
+    "all_six_levels_match_M_ab": true,
+    "continuum_cusp_gap_coeff_pi2_over_M2": "2/3",
+    "continuum_cusp_gap_coeff_pi4_over_M4": "-1/54",
+    "mod625_600pt_quotient_proves_B2015_R1_over_Z": true,
+    "quotient_rows": [
+      {
+        "M_ab": 3,
+        "N": 27,
+        "abelian_quotient_size": 72,
+        "k": 3,
+        "matches_rate_law_M": true,
+        "orbit_size": 72,
+        "ord_L2_raw": 6,
+        "ord_ab_L2": 6,
+        "ord_comm_L2_R2": 1,
+        "p": 3,
+        "quotient_fiber_sizes": [
+          1
+        ]
+      },
+      {
+        "M_ab": 9,
+        "N": 81,
+        "abelian_quotient_size": 648,
+        "k": 4,
+        "matches_rate_law_M": true,
+        "orbit_size": 648,
+        "ord_L2_raw": 18,
+        "ord_ab_L2": 18,
+        "ord_comm_L2_R2": 1,
+        "p": 3,
+        "quotient_fiber_sizes": [
+          1
+        ]
+      },
+      {
+        "M_ab": 9,
+        "N": 243,
+        "abelian_quotient_size": 648,
+        "k": 5,
+        "matches_rate_law_M": true,
+        "orbit_size": 5832,
+        "ord_L2_raw": 54,
+        "ord_ab_L2": 18,
+        "ord_comm_L2_R2": 3,
+        "p": 3,
+        "quotient_fiber_sizes": [
+          9
+        ]
+      },
+      {
+        "M_ab": 5,
+        "N": 125,
+        "abelian_quotient_size": 120,
+        "k": 3,
+        "matches_rate_law_M": true,
+        "orbit_size": 120,
+        "ord_L2_raw": 10,
+        "ord_ab_L2": 10,
+        "ord_comm_L2_R2": 1,
+        "p": 5,
+        "quotient_fiber_sizes": [
+          1
+        ]
+      },
+      {
+        "M_ab": 25,
+        "N": 625,
+        "abelian_quotient_size": 600,
+        "k": 4,
+        "matches_rate_law_M": true,
+        "orbit_size": 3000,
+        "ord_L2_raw": 50,
+        "ord_ab_L2": 50,
+        "ord_comm_L2_R2": 5,
+        "p": 5,
+        "quotient_fiber_sizes": [
+          5
+        ]
+      },
+      {
+        "M_ab": 7,
+        "N": 343,
+        "abelian_quotient_size": 1176,
+        "k": 3,
+        "matches_rate_law_M": true,
+        "orbit_size": 1176,
+        "ord_L2_raw": 14,
+        "ord_ab_L2": 14,
+        "ord_comm_L2_R2": 1,
+        "p": 7,
+        "quotient_fiber_sizes": [
+          1
+        ]
+      }
+    ]
+  },
+  "card": "AGY-C116",
+  "controls_ok": true,
+  "refiles": "Q0104",
+  "score": "0 of 19"
+}
