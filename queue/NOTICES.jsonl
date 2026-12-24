@@ -2506,3 +2506,7 @@
 {"at": "2026-12-23T22:47:06Z", "branch": null, "card": "Q0263", "text": "Q0263 at banking: seals sighted: V1 at 2026-12-23T22:47:06Z, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-23T22:47:06Z", "branch": null, "card": "Q0264", "text": "Q0264 at banking: seals sighted: V1 at 2026-12-23T22:47:06Z, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-23T23:17:02Z", "branch": null, "card": "Q0256", "text": "Q0256 RETURNED (settled by main in queue/SETTLEMENTS.json at c44f33ee8)"}
+{"at": "2026-12-24T00:07:08Z", "branch": null, "card": "Q0265", "text": "Q0265 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-24T00:07:08Z", "branch": null, "card": "Q0265", "text": "Q0265 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0265.md on the queue's branch"}
+{"at": "2026-12-24T00:07:08Z", "branch": null, "card": "Q0265", "text": "Q0265 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-24T00:07:08Z", "branch": null, "card": "Q0265", "text": "Q0265 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
