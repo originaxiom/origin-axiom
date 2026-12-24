@@ -1,0 +1,12 @@
+This seat's own answer to the question of P-900, kept back so that nothing of it reaches the seat that is asked blind.
+Written on 2026-12-24 without sight of main's sealed statement. To be opened once main has opened its seal. The files by SHA-256:
+
+527f31ec6ede2e52c825acc5d80dccba48e7314185cac356f824018ae6e0dc45  MY_EXPECTATION.txt
+f237e3b91a9e9f5ba8963ca325027dd69f7acd0b865f7b7a20510a696df21637  ANSWER.md
+cc58b8a0aec1d3fbe8e061c834df414141e94bc0a495eeb62a08377669613618  prep.py
+6c9acc8fb929111fdfa039389f03685c4e8e7480a3d0bd2fc3bad79dc1da3731  tables.h
+7200ee5d070095ee9d0b63747c9399ad2a9544168646b344225301429508a9bd  runs.c
+78bac9f5f29cc3b4b8137ff690c9754314719a2de4f924fb00387940ef0eeb47  drive.py
+52ef1dd646f51e77eaff57e97c3cce8d93f5ff28706b4297423a7cb8b9edb4b2  fit.py
+d7b5910f7ced21fbcded5350434df0f9d35b27c2a11d95ea1a066c748aabe59c  input.txt
+3faaefd3b39d8904ec5b2b2e48a5b55f25ed09e57b2d9f360c365a62b4ca6a55  far.txt

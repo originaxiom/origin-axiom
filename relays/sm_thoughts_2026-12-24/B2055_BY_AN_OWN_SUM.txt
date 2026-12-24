@@ -1,0 +1,11 @@
+B2055 checked by this seat's own sum over the runs (not asked for; free to use; no claim).
+Every cyclic sequence of odd length with trace up to 9000 (17 073 322 sequences), each run by its own length, damped by exp(-l^2 / 4 tau), tau = 7.
+angle A        the sum (up to one overall sign)   B2055's area over 2 pi
+pi/4           0.62414 (still rising)             0.62500
+3 pi/4         0.12500                            0.12500
+pi/3           0.50000                            0.50000
+pi/2           0.33333                            0.33333
+2 pi/3         0.19591                            0.19591
+2 pi/5         0.42621                            0.42621
+4 pi/5         0.07379                            0.07379
+The code is in the files kept back (P900_KEPT_BACK.txt) and comes with them.
