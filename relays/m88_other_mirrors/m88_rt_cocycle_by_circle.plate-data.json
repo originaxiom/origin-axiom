@@ -1,0 +1,127 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m88_other_mirrors/m88_other_mirrors.py",
+  "report": "relays/m88_other_mirrors/FINDINGS_M88.md"
+ },
+ "x": {
+  "label": "Turn family (Circle index 0 to 7)"
+ },
+ "y": {
+  "label": "Count / projective cocycle"
+ },
+ "series": [
+  {
+   "name": "T-kept & T_2-kept waves per circle",
+   "points": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "R-T cocycle +1 members",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "R-T cocycle -1 members",
+   "points": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     1
+    ]
+   ]
+  }
+ ]
+}

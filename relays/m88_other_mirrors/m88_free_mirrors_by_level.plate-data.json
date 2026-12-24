@@ -1,0 +1,84 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m88_other_mirrors/m88_other_mirrors.py",
+  "report": "relays/m88_other_mirrors/FINDINGS_M88.md"
+ },
+ "x": {
+  "label": "Level N"
+ },
+ "y": {
+  "label": "Protected wave count"
+ },
+ "series": [
+  {
+   "name": "T-kept protected (M/<T> = Gieseking)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     8,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "T_2-kept protected (M/<T_2> = Gieseking)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     8,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "Chiral conjugate pairs (1R+1L per pair, both T and T_2)",
+   "points": [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     8,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Self-conjugate bundles (charge-symmetric, both T and T_2)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     8,
+     6
+    ]
+   ]
+  }
+ ]
+}

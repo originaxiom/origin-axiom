@@ -1,0 +1,1689 @@
+{
+  "isom_d4": [
+    {
+      "name": "1",
+      "orient": 1,
+      "eps": 1,
+      "ord": 1,
+      "wa": "a",
+      "wb": "b",
+      "wL": "+L",
+      "free": true,
+      "fixed_witness": null,
+      "c_re": 0.0,
+      "c_im_over_sqrt3": 0.0
+    },
+    {
+      "name": "R",
+      "orient": 1,
+      "eps": 1,
+      "ord": 2,
+      "wa": "a",
+      "wb": "abABaaB",
+      "wL": "+L",
+      "free": false,
+      "fixed_witness": "R * (aB) has order 2, tr = 0 (fixed geodesic)",
+      "c_re": 0.0,
+      "c_im_over_sqrt3": 1.0
+    },
+    {
+      "name": "H",
+      "orient": 1,
+      "eps": -1,
+      "ord": 2,
+      "wa": "A",
+      "wb": "B",
+      "wL": "-L",
+      "free": false,
+      "fixed_witness": "H itself has order 2, tr = 0 (strong inversion)",
+      "c_re": 0.0,
+      "c_im_over_sqrt3": 0.0
+    },
+    {
+      "name": "HR",
+      "orient": 1,
+      "eps": -1,
+      "ord": 2,
+      "wa": "A",
+      "wb": "bAAbaBA",
+      "wL": "-L",
+      "free": false,
+      "fixed_witness": "HR itself has order 2, tr = 0 (strong inversion)",
+      "c_re": 0.0,
+      "c_im_over_sqrt3": 1.0
+    },
+    {
+      "name": "T",
+      "orient": -1,
+      "eps": 1,
+      "ord": 2,
+      "wa": "a",
+      "wb": "baB",
+      "wL": "-L",
+      "free": true,
+      "fixed_witness": null,
+      "c_re": 0.5,
+      "c_im_over_sqrt3": 0.5
+    },
+    {
+      "name": "T_2",
+      "orient": -1,
+      "eps": 1,
+      "ord": 2,
+      "wa": "a",
+      "wb": "abABaaBabAAbaBA",
+      "wL": "-L",
+      "free": true,
+      "fixed_witness": null,
+      "c_re": 0.5,
+      "c_im_over_sqrt3": 1.5000000000000002
+    },
+    {
+      "name": "S_1",
+      "orient": -1,
+      "eps": -1,
+      "ord": 4,
+      "wa": "A",
+      "wb": "bAB",
+      "wL": "+L",
+      "free": false,
+      "fixed_witness": "(S_1 * B)^4 = I, (S_1 * B)^2 = R a B (order-4 rotary reflection)",
+      "c_re": 0.5,
+      "c_im_over_sqrt3": 0.5
+    },
+    {
+      "name": "S_2",
+      "orient": -1,
+      "eps": -1,
+      "ord": 4,
+      "wa": "A",
+      "wb": "abABaaBAbAAbaBA",
+      "wL": "+L",
+      "free": false,
+      "fixed_witness": "(b * S_2)^4 = I, inverse of S_1 * B (order-4 rotary reflection)",
+      "c_re": 0.5,
+      "c_im_over_sqrt3": 1.5000000000000002
+    }
+  ],
+  "summary": {
+    "all_24_R_fixed": true,
+    "all_24_H_eq_conj": true,
+    "all_24_T2_kept": true,
+    "cocycle_RT_plus1": 0,
+    "cocycle_RT_minus1": 24
+  },
+  "rows": [
+    {
+      "circle": 0,
+      "circle_size": 3,
+      "family_2t": "2",
+      "irrep_l8": 0,
+      "irrep_l4": 0,
+      "first_level": 2,
+      "rank": 2,
+      "dim_2t": 2,
+      "dim_s": 1,
+      "turn24": 0,
+      "turns24": [
+        0
+      ],
+      "walls24": [
+        -4,
+        4
+      ],
+      "lines": 2,
+      "alphas24": [
+        4,
+        20
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -1.0,
+        0.0
+      ],
+      "tr_s_a": [
+        -1.0,
+        -0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        0.0
+      ],
+      "s_phases8": [
+        4
+      ],
+      "conjugate": "2 x 0",
+      "self_conjugate": true,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "2 x 0",
+      "R_fixed": true,
+      "H_image": "2 x 0",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 0,
+      "circle_size": 3,
+      "family_2t": "2'",
+      "irrep_l8": 3,
+      "irrep_l4": 3,
+      "first_level": 4,
+      "rank": 2,
+      "dim_2t": 2,
+      "dim_s": 1,
+      "turn24": 2,
+      "turns24": [
+        2
+      ],
+      "walls24": [
+        -6,
+        2
+      ],
+      "lines": 2,
+      "alphas24": [
+        6,
+        22
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        0.5
+      ],
+      "s_phases8": [
+        2
+      ],
+      "conjugate": "2'' x 2",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "2' x 3",
+      "R_fixed": true,
+      "H_image": "2'' x 2",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 0,
+      "circle_size": 3,
+      "family_2t": "2''",
+      "irrep_l8": 2,
+      "irrep_l4": 2,
+      "first_level": 4,
+      "rank": 2,
+      "dim_2t": 2,
+      "dim_s": 1,
+      "turn24": -2,
+      "turns24": [
+        -2
+      ],
+      "walls24": [
+        -2,
+        6
+      ],
+      "lines": 2,
+      "alphas24": [
+        2,
+        18
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        -1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        -0.5
+      ],
+      "s_phases8": [
+        6
+      ],
+      "conjugate": "2' x 3",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "2'' x 2",
+      "R_fixed": true,
+      "H_image": "2' x 3",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 1,
+      "circle_size": 5,
+      "family_2t": "1",
+      "irrep_l8": 19,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 4,
+      "dim_2t": 1,
+      "dim_s": 4,
+      "turn24": 0,
+      "turns24": [
+        0
+      ],
+      "walls24": [
+        -6,
+        6
+      ],
+      "lines": 2,
+      "alphas24": [
+        6,
+        18
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        1.0,
+        0.0
+      ],
+      "tr_s_a": [
+        2.0,
+        -0.0
+      ],
+      "tr_E_a": [
+        2.0,
+        -0.0
+      ],
+      "s_phases8": [
+        0,
+        0,
+        2,
+        6
+      ],
+      "conjugate": "1 x 19",
+      "self_conjugate": true,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "1 x 19",
+      "R_fixed": true,
+      "H_image": "1 x 19",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 1,
+      "circle_size": 5,
+      "family_2t": "1'",
+      "irrep_l8": 8,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 4,
+      "dim_2t": 1,
+      "dim_s": 4,
+      "turn24": 2,
+      "turns24": [
+        2
+      ],
+      "walls24": [
+        -8,
+        4
+      ],
+      "lines": 2,
+      "alphas24": [
+        8,
+        20
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        -0.0,
+        -2.0
+      ],
+      "tr_E_a": [
+        1.732051,
+        1.0
+      ],
+      "s_phases8": [
+        0,
+        4,
+        6,
+        6
+      ],
+      "conjugate": "1'' x 13",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "1' x 8",
+      "R_fixed": true,
+      "H_image": "1'' x 13",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 1,
+      "circle_size": 5,
+      "family_2t": "1''",
+      "irrep_l8": 13,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 4,
+      "dim_2t": 1,
+      "dim_s": 4,
+      "turn24": -2,
+      "turns24": [
+        -2
+      ],
+      "walls24": [
+        -4,
+        8
+      ],
+      "lines": 2,
+      "alphas24": [
+        4,
+        16
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        -0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        2.0
+      ],
+      "tr_E_a": [
+        1.732051,
+        -1.0
+      ],
+      "s_phases8": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "conjugate": "1' x 8",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "1'' x 13",
+      "R_fixed": true,
+      "H_image": "1' x 8",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 1,
+      "circle_size": 5,
+      "family_2t": "1''",
+      "irrep_l8": 14,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 4,
+      "dim_2t": 1,
+      "dim_s": 4,
+      "turn24": 4,
+      "turns24": [
+        4
+      ],
+      "walls24": [
+        -10,
+        2
+      ],
+      "lines": 2,
+      "alphas24": [
+        10,
+        22
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        -0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        -2.0,
+        0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        1.732051
+      ],
+      "s_phases8": [
+        2,
+        4,
+        4,
+        6
+      ],
+      "conjugate": "1' x 14",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "1'' x 14",
+      "R_fixed": true,
+      "H_image": "1' x 14",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 1,
+      "circle_size": 5,
+      "family_2t": "1'",
+      "irrep_l8": 14,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 4,
+      "dim_2t": 1,
+      "dim_s": 4,
+      "turn24": -4,
+      "turns24": [
+        -4
+      ],
+      "walls24": [
+        -2,
+        10
+      ],
+      "lines": 2,
+      "alphas24": [
+        2,
+        14
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        -2.0,
+        0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        -1.732051
+      ],
+      "s_phases8": [
+        2,
+        4,
+        4,
+        6
+      ],
+      "conjugate": "1'' x 14",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "1' x 14",
+      "R_fixed": true,
+      "H_image": "1'' x 14",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 2,
+      "circle_size": 3,
+      "family_2t": "2",
+      "irrep_l8": 23,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": 0,
+      "turns24": [
+        0
+      ],
+      "walls24": [
+        -4,
+        4
+      ],
+      "lines": 2,
+      "alphas24": [
+        4,
+        20
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -1.0,
+        0.0
+      ],
+      "tr_s_a": [
+        -1.0,
+        0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        -0.0
+      ],
+      "s_phases8": [
+        1,
+        1,
+        4,
+        5,
+        5
+      ],
+      "conjugate": "2 x 24",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "2 x 23",
+      "R_fixed": true,
+      "H_image": "2 x 24",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 2,
+      "circle_size": 3,
+      "family_2t": "2'",
+      "irrep_l8": 70,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": 2,
+      "turns24": [
+        2
+      ],
+      "walls24": [
+        -6,
+        2
+      ],
+      "lines": 2,
+      "alphas24": [
+        6,
+        22
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        0.5
+      ],
+      "s_phases8": [
+        2,
+        3,
+        3,
+        7,
+        7
+      ],
+      "conjugate": "2'' x 63",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "2' x 70",
+      "R_fixed": true,
+      "H_image": "2'' x 63",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 2,
+      "circle_size": 3,
+      "family_2t": "2''",
+      "irrep_l8": 59,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": -2,
+      "turns24": [
+        -2
+      ],
+      "walls24": [
+        -2,
+        6
+      ],
+      "lines": 2,
+      "alphas24": [
+        2,
+        18
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        -1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        -0.5
+      ],
+      "s_phases8": [
+        3,
+        3,
+        6,
+        7,
+        7
+      ],
+      "conjugate": "2' x 66",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "2'' x 59",
+      "R_fixed": true,
+      "H_image": "2' x 66",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 3,
+      "circle_size": 3,
+      "family_2t": "2",
+      "irrep_l8": 24,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": 0,
+      "turns24": [
+        0
+      ],
+      "walls24": [
+        -4,
+        4
+      ],
+      "lines": 2,
+      "alphas24": [
+        4,
+        20
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -1.0,
+        0.0
+      ],
+      "tr_s_a": [
+        -1.0,
+        0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        -0.0
+      ],
+      "s_phases8": [
+        3,
+        3,
+        4,
+        7,
+        7
+      ],
+      "conjugate": "2 x 23",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "2 x 24",
+      "R_fixed": true,
+      "H_image": "2 x 23",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 3,
+      "circle_size": 3,
+      "family_2t": "2'",
+      "irrep_l8": 66,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": 2,
+      "turns24": [
+        2
+      ],
+      "walls24": [
+        -6,
+        2
+      ],
+      "lines": 2,
+      "alphas24": [
+        6,
+        22
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        0.5
+      ],
+      "s_phases8": [
+        1,
+        1,
+        2,
+        5,
+        5
+      ],
+      "conjugate": "2'' x 59",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "2' x 66",
+      "R_fixed": true,
+      "H_image": "2'' x 59",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 3,
+      "circle_size": 3,
+      "family_2t": "2''",
+      "irrep_l8": 63,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": -2,
+      "turns24": [
+        -2
+      ],
+      "walls24": [
+        -2,
+        6
+      ],
+      "lines": 2,
+      "alphas24": [
+        2,
+        18
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        -1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        -0.5
+      ],
+      "s_phases8": [
+        1,
+        1,
+        5,
+        5,
+        6
+      ],
+      "conjugate": "2' x 70",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "2'' x 63",
+      "R_fixed": true,
+      "H_image": "2' x 70",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 4,
+      "circle_size": 3,
+      "family_2t": "2",
+      "irrep_l8": 25,
+      "irrep_l4": 9,
+      "first_level": 4,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": 0,
+      "turns24": [
+        0
+      ],
+      "walls24": [
+        -4,
+        4
+      ],
+      "lines": 2,
+      "alphas24": [
+        4,
+        20
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -1.0,
+        0.0
+      ],
+      "tr_s_a": [
+        -1.0,
+        0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        -0.0
+      ],
+      "s_phases8": [
+        2,
+        2,
+        4,
+        6,
+        6
+      ],
+      "conjugate": "2 x 25",
+      "self_conjugate": true,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "2 x 25",
+      "R_fixed": true,
+      "H_image": "2 x 25",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 4,
+      "circle_size": 3,
+      "family_2t": "2'",
+      "irrep_l8": 69,
+      "irrep_l4": 18,
+      "first_level": 4,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": 2,
+      "turns24": [
+        2
+      ],
+      "walls24": [
+        -6,
+        2
+      ],
+      "lines": 2,
+      "alphas24": [
+        6,
+        22
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        -0.0,
+        1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        0.5
+      ],
+      "s_phases8": [
+        0,
+        0,
+        2,
+        4,
+        4
+      ],
+      "conjugate": "2'' x 62",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "2' x 69",
+      "R_fixed": true,
+      "H_image": "2'' x 62",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 4,
+      "circle_size": 3,
+      "family_2t": "2''",
+      "irrep_l8": 62,
+      "irrep_l4": 15,
+      "first_level": 4,
+      "rank": 10,
+      "dim_2t": 2,
+      "dim_s": 5,
+      "turn24": -2,
+      "turns24": [
+        -2
+      ],
+      "walls24": [
+        -2,
+        6
+      ],
+      "lines": 2,
+      "alphas24": [
+        2,
+        18
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        -0.0,
+        -1.0
+      ],
+      "tr_E_a": [
+        0.866025,
+        -0.5
+      ],
+      "s_phases8": [
+        0,
+        0,
+        4,
+        4,
+        6
+      ],
+      "conjugate": "2' x 69",
+      "self_conjugate": false,
+      "turn_transport_S": 2,
+      "turn_transport_hand": "L",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "2'' x 62",
+      "R_fixed": true,
+      "H_image": "2' x 69",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 5,
+      "circle_size": 1,
+      "family_2t": "3",
+      "irrep_l8": 19,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 12,
+      "dim_2t": 3,
+      "dim_s": 4,
+      "turn24": 0,
+      "turns24": [
+        0,
+        8,
+        -8
+      ],
+      "walls24": [
+        -2,
+        2
+      ],
+      "lines": 6,
+      "alphas24": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        -0.0,
+        0.0
+      ],
+      "tr_s_a": [
+        2.0,
+        -0.0
+      ],
+      "tr_E_a": [
+        -0.0,
+        0.0
+      ],
+      "s_phases8": [
+        0,
+        0,
+        2,
+        6
+      ],
+      "conjugate": "3 x 19",
+      "self_conjugate": true,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "3 x 19",
+      "R_fixed": true,
+      "H_image": "3 x 19",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 6,
+      "circle_size": 5,
+      "family_2t": "1",
+      "irrep_l8": 163,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 20,
+      "dim_2t": 1,
+      "dim_s": 20,
+      "turn24": 0,
+      "turns24": [
+        0
+      ],
+      "walls24": [
+        -6,
+        6
+      ],
+      "lines": 2,
+      "alphas24": [
+        6,
+        18
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        1.0,
+        0.0
+      ],
+      "tr_s_a": [
+        2.0,
+        -0.0
+      ],
+      "tr_E_a": [
+        2.0,
+        -0.0
+      ],
+      "s_phases8": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "conjugate": "1 x 163",
+      "self_conjugate": true,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "1 x 163",
+      "R_fixed": true,
+      "H_image": "1 x 163",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 6,
+      "circle_size": 5,
+      "family_2t": "1'",
+      "irrep_l8": 130,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 20,
+      "dim_2t": 1,
+      "dim_s": 20,
+      "turn24": 2,
+      "turns24": [
+        2
+      ],
+      "walls24": [
+        -8,
+        4
+      ],
+      "lines": 2,
+      "alphas24": [
+        8,
+        20
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        -0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        -0.0,
+        -2.0
+      ],
+      "tr_E_a": [
+        1.732051,
+        1.0
+      ],
+      "s_phases8": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "conjugate": "1'' x 143",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "1' x 130",
+      "R_fixed": true,
+      "H_image": "1'' x 143",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 6,
+      "circle_size": 5,
+      "family_2t": "1''",
+      "irrep_l8": 143,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 20,
+      "dim_2t": 1,
+      "dim_s": 20,
+      "turn24": -2,
+      "turns24": [
+        -2
+      ],
+      "walls24": [
+        -4,
+        8
+      ],
+      "lines": 2,
+      "alphas24": [
+        4,
+        16
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        0.0,
+        2.0
+      ],
+      "tr_E_a": [
+        1.732051,
+        -1.0
+      ],
+      "s_phases8": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        7,
+        7,
+        7,
+        7
+      ],
+      "conjugate": "1' x 130",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "1'' x 143",
+      "R_fixed": true,
+      "H_image": "1' x 130",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 6,
+      "circle_size": 5,
+      "family_2t": "1''",
+      "irrep_l8": 146,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 20,
+      "dim_2t": 1,
+      "dim_s": 20,
+      "turn24": 4,
+      "turns24": [
+        4
+      ],
+      "walls24": [
+        -10,
+        2
+      ],
+      "lines": 2,
+      "alphas24": [
+        10,
+        22
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        -0.5,
+        -0.866025
+      ],
+      "tr_s_a": [
+        -2.0,
+        0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        1.732051
+      ],
+      "s_phases8": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "conjugate": "1' x 146",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "1'' x 146",
+      "R_fixed": true,
+      "H_image": "1' x 146",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "L"
+    },
+    {
+      "circle": 6,
+      "circle_size": 5,
+      "family_2t": "1'",
+      "irrep_l8": 146,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 20,
+      "dim_2t": 1,
+      "dim_s": 20,
+      "turn24": -4,
+      "turns24": [
+        -4
+      ],
+      "walls24": [
+        -2,
+        10
+      ],
+      "lines": 2,
+      "alphas24": [
+        2,
+        14
+      ],
+      "builder_S": 2,
+      "builder_hand": "L",
+      "builder_tr_m": -1,
+      "tr_2t_a": [
+        -0.5,
+        0.866025
+      ],
+      "tr_s_a": [
+        -2.0,
+        0.0
+      ],
+      "tr_E_a": [
+        1.0,
+        -1.732051
+      ],
+      "s_phases8": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "conjugate": "1'' x 146",
+      "self_conjugate": false,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": 2,
+      "conj_lift_hand": "L",
+      "R_image": "1' x 146",
+      "R_fixed": true,
+      "H_image": "1'' x 146",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    },
+    {
+      "circle": 7,
+      "circle_size": 1,
+      "family_2t": "3",
+      "irrep_l8": 163,
+      "irrep_l4": null,
+      "first_level": 8,
+      "rank": 60,
+      "dim_2t": 3,
+      "dim_s": 20,
+      "turn24": 0,
+      "turns24": [
+        0,
+        8,
+        -8
+      ],
+      "walls24": [
+        -2,
+        2
+      ],
+      "lines": 6,
+      "alphas24": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22
+      ],
+      "builder_S": -2,
+      "builder_hand": "R",
+      "builder_tr_m": 1,
+      "tr_2t_a": [
+        -0.0,
+        0.0
+      ],
+      "tr_s_a": [
+        2.0,
+        -0.0
+      ],
+      "tr_E_a": [
+        -0.0,
+        0.0
+      ],
+      "s_phases8": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "conjugate": "3 x 163",
+      "self_conjugate": true,
+      "turn_transport_S": -2,
+      "turn_transport_hand": "R",
+      "conj_lift_S": -2,
+      "conj_lift_hand": "R",
+      "R_image": "3 x 163",
+      "R_fixed": true,
+      "H_image": "3 x 163",
+      "H_eq_conj": true,
+      "T2_kept": true,
+      "T2_abs_S": 2,
+      "H_pullback_S_eq_T2_S": true,
+      "T2_conj_lift_opposite": true,
+      "cocycle_RT": -1,
+      "T2_H_transported_hand": "R"
+    }
+  ]
+}
