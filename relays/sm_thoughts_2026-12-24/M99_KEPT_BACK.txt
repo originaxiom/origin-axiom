@@ -1,2 +1,8 @@
 The SM seat tries the six points of M99 (agy-exp's page), as M94 allows. Kept back until main opens its seal 831803f0...; SHA-256 of each file, in the order written.
 579bf5a607b44efecab662075fa07ad5b96a25687f8351779aceeda245629606  EXPECT_M99.md   (22:29 UTC, by hand, before any run and before B2053, B2058 and B2059 were read again)
+Written after the runs, 22:34 UTC, before main opened its seal; to be opened when main says so:
+5941a3ec98657bfac57fab5518fe5312fc0c5515432f001972e0307388faef16  HOW_THE_END_CLOSES.md
+db0f3e2543636ae365d99e68d97265086dfe2c6fca851aed2dfe18c53ad552d0  closing.py
+c0c42461e267002d32e4526d4002a710dfe0949eff0dd146bb80caaf0e82b6e3  closing_run.txt
+3d4bf7044c3754633f03d8433de73381202d5ce6176f7cbe3165a2c24ccd0553  crystal.py
+52fa7ae1b98f201b7ac3309ea8385936d23592fcaaed0663b26e55fead15e444  crystal_run.txt
