@@ -1,0 +1,127 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m92_turn_off_the_edge/m92_turn_off_the_edge.py",
+  "report": "relays/m92_turn_off_the_edge/FINDINGS_M92.md"
+ },
+ "x": {
+  "label": "Cusp aspect ratio M/L"
+ },
+ "y": {
+  "label": "Lowest-energy phase phi_min in [0, 1/2]"
+ },
+ "series": [
+  {
+   "name": "(ii) Whole SU(5): pinned to exact 1/5 = 0.2000",
+   "points": [
+    [
+     0.1,
+     0.2
+    ],
+    [
+     0.25,
+     0.2
+    ],
+    [
+     0.5,
+     0.2
+    ],
+    [
+     0.57735,
+     0.2
+    ],
+    [
+     1.0,
+     0.2
+    ],
+    [
+     2.0,
+     0.2
+    ],
+    [
+     4.0,
+     0.2
+    ],
+    [
+     10.0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "(i) SM alone: left minimum in (1/6, 1/4)",
+   "points": [
+    [
+     0.1,
+     0.2
+    ],
+    [
+     0.25,
+     0.2
+    ],
+    [
+     0.5,
+     0.2
+    ],
+    [
+     0.57735,
+     0.2
+    ],
+    [
+     1.0,
+     0.2
+    ],
+    [
+     2.0,
+     0.2
+    ],
+    [
+     4.0,
+     0.2
+    ],
+    [
+     10.0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "(i) SM alone: degenerate right minimum in (1/4, 1/3)",
+   "points": [
+    [
+     0.1,
+     0.3
+    ],
+    [
+     0.25,
+     0.3
+    ],
+    [
+     0.5,
+     0.3
+    ],
+    [
+     0.57735,
+     0.3
+    ],
+    [
+     1.0,
+     0.3
+    ],
+    [
+     2.0,
+     0.3
+    ],
+    [
+     4.0,
+     0.3
+    ],
+    [
+     10.0,
+     0.3
+    ]
+   ]
+  }
+ ]
+}
