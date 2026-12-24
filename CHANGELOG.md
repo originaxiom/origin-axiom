@@ -1,5 +1,10 @@
 # Changelog
 
+## S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)
+
+- **P-899, the author's direction in plain words**: every seat takes time, on its own and from time to time, to stop and see the work whole. Nobody directs it, and nothing has to come of it. The seats' rules page has it (section 10), and every seat's page an open note that is not a card: M56 (agy), M95 (agy-exp), M119 (agy-002), M143 (the web seat), M153 (the builder), M91, M27 and M26 (the banking seats), M44 (the physical lane).
+- **The harvest**: rows 2162 (the web seat's A153: the cascade's value holds and the pair is alone at it, but below a tick of 0.2066 another sector wins; a sentence of B2055's to be mended) and 2163 (the builder's M151); pins moved.
+
 ## S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)
 
 - **B2058** (PROVED; no thread chosen; P-896): on every closed run with an odd number of swaps that leaves the cube unturned, the parity can sit on the shared fibre by any one of the three parities of the two records' counts; with the turn of orientation a fifth root of unity on the five, the group left of SU(5) is the Standard Model's, the cusp does not see it, and Q, u, d, e and L have one hand, net, with no continuous phase. On the smallest such run, the tick done three times, there are 20 flat backgrounds and exactly three of these. With the generations on the weave's triplet, an identification nobody has earned, each piece has net number three. The unturned runs are one class that the moves define, on the projective plane with three punctures. Main's result was sealed first; agy-exp's blind answer (M93) is the same and adds the count on every run.

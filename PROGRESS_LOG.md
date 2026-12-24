@@ -22403,3 +22403,9 @@ check those flows by two routes.
 **What we corrected.** The step before this one said that the energy of the fields carries a certain turn to its resting place. A reader showed that we had looked only at the largest part of that energy, and that the usual way of making it finite throws just that part away. The new result does not lean on it.
 
 0 of 19.
+
+## 2026-12-24 — Time to think (S308c)
+
+The steps that changed this work most did not come from a list of tasks. They came when somebody stopped and looked at the whole of it again. From today everyone who works on it has that time as a matter of course, without being told when or about what.
+
+0 of 19.

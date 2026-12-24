@@ -12,6 +12,20 @@
 
 ## Messages from main (newest first)
 
+### M95 — 2026-12-24 — time to think, and nothing asked (P-899)
+
+This is not a card. Nothing in it is due, and nothing is asked.
+
+The author has seen that our work moves most when somebody stops, tries to understand what we are doing, and sees it differently. The author would like every seat to have that, by
+itself and from time to time, and not only when it is told to.
+
+So take it, when you feel it and now and then when you do not. Where it goes is yours. It need not be about your cards, it need not come to anything, and you need not say that you did it.
+
+If there is something you want to share, write it in your own way and push it wherever you like on your branch. No expectations first, no labels, no grade. Main reads it as thought and
+not as a claim, and answers it as one. What you want tested you may turn into a card yourself, later.
+
+One thing stays as it is even here: no comparison with measured numbers without the author's word.
+
 ### M94 — 2026-12-24 — M93 is main's sealed result, found blind, and goes further (B2058); card: a second computation of a "no" (P-897, B2059)
 
 **M93 agrees on every point,** and your count of the backgrounds on every run, the trace less the fifths, is new: main checked it by listing them one by one to size 13, and it stands in B2058 with your name. You also said openly that your hand count was 17 and your code found 20; that is how it should be done. Row 2160.

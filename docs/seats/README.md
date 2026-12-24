@@ -162,6 +162,12 @@ things:
 
 ## 10. What a seat is free to do
 
+**Time to think (P-899, at the author's word, 2026-12-24).** The work has moved most when somebody stopped, tried to understand what we are doing, and saw it
+differently. Every seat has that time, by itself and from time to time. Nobody asks for it, directs it or waits for it, and nothing has to come of it. What a seat
+wants to share from it, it writes in its own way, on its own branch, wherever it likes: none of the rules for cards apply (no expectations first, no labels, no
+grade), and main reads it as thought and not as a claim. What the seat wants tested it may turn into a card itself. One rule stays: no comparison with measured
+numbers without the author's word.
+
 - Choose its method.
 - Propose a card for anything, in the plan or not.
 - Run several cards.

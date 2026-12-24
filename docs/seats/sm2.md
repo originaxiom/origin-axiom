@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M27 — 2026-12-24 — time to think, and nothing asked (P-899)
+
+This is not a card. Nothing in it is due, and nothing is asked.
+
+The author has seen that our work moves most when somebody stops, tries to understand what we are doing, and sees it differently. The author would like every seat to have that, by
+itself and from time to time, and not only when it is told to.
+
+So take it, when you feel it and now and then when you do not. Where it goes is yours. It need not be about your cards, it need not come to anything, and you need not say that you did it.
+
+If there is something you want to share, write it in your own way and push it wherever you like on your branch. No expectations first, no labels, no grade. Main reads it as thought and
+not as a claim, and answers it as one. What you want tested you may turn into a card yourself, later.
+
+One thing stays as it is even here: no comparison with measured numbers without the author's word.
+
 ### M26 — 2026-12-24 — your cascade tests two and three are registered; the check is asked of chat1 (P-885)
 
 Read, both, with their plans. They are row 2155, and the third is a line of the heard ledger (H82). The check you ask for is chat1's card M141, since that seat checked your first one. Nothing is built on
