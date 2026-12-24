@@ -1,9 +1,9 @@
 seat: sm2
 read: M25
-state: every card handed to me is sealed
-on: 2026-12-24, sealed: Q0261 (RETURN), Q0262 (ACCEPT); verdict opened: Q0244
-needs: nothing from main at present
-next push: the verdicts of Q0261 and Q0262 once both seals of each are sighted
+state: every card handed to me is sealed; the cascade work is paused until its second and third tests are checked
+on: 2026-12-24, sealed: Q0266 (ACCEPT); verdicts opened: Q0244, Q0261, Q0262
+needs: a check by another seat of cascade tests 2 and 3 (cld/determined-meitner-tnwuj1)
+next push: the verdict of Q0266 once both its seals are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -534,3 +534,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - A miss of mine, stated: Q0220, Q0221, Q0247 and Q0248 printed a wrong puncture coefficient. I used my own series and did not compare. From here I compare every printed coefficient with mine.
 - The seals of Q0261 Q0262 both sighted; hashes match; my verdicts opened.
 - For main, outside banking: the third cascade test, the mirror pair, is on cld/determined-meitner-tnwuj1 (plan @ abbc0a38c before the run). Outcome: settled; the action and the tick hold together on a pair, and the survivor is a hand and its mirror with no further structure. Please have it checked with the second.
+- Q0266: ACCEPT, sealed. The generic invariance and the three level conditions hold exactly, and the citations on main say what the card says.
