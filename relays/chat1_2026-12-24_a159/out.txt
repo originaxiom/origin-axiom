@@ -1,0 +1,27 @@
+Q1. maps of the free group on two letters onto a group: order, maps, kernels, kernels kept by L, R and P
+     S_3 (6, 18, 3, 0)
+     D_4 (8, 24, 3, 0)
+     Q_8 (8, 24, 1, 1)
+     D_5 (10, 60, 3, 0)
+     D_6 (12, 36, 3, 0)
+     Dic_3 (12, 72, 6, 0)
+     A_4 (12, 96, 4, 0)
+     H(3), order 27 (27, 432, 1, 1)
+FAIL C1: as written in the card
+ok   C1': Q_8 is the only one of the non-abelian groups up to order 12 with a kernel every move keeps
+Q2. order matters by a number z: a b = z b a
+ok   C2: at 3 and 5 the swap turns z into its inverse, a different number; L and R keep z; at 2, z = -1 is its own inverse
+Q3. a comparison written as a sum over the displacements
+ok   C3: the 16 other elements of 2T are the 16 sums (+-1 +- i +- j +- k)/2; at 3 and 5, (order, one world or not, possibilities added, always with one size): count = {(3, 'one world', 9): 15, (3, 'not', 3): 8, (3, 'not', 1): 1, (5, 'one world', 25): 95, (5, 'not', 5): 24, (5, 'not', 1): 1}
+     at the common point, sums and what they do to i, j, k: {'(1, 1, 1, 1)': ['j', 'k', 'i'], '(1, 1, 0, 0)': ['i', 'k', '-j'], '(0, 1, 1, 0)': ['j', 'i', '-k']}
+Q4. ready-made lists
+ok   C4: a ready-made list exists: {'one copy, 2': True, 'one copy, 3': True, 'one copy, 5': True, 'two copies, 2 (order 32)': False, 'two copies, 3 (order 243)': True}
+ok   C5: left and right on the 8 things: 32 acts, the two sides commute and share the sign, no list
+     the square of nine, products along rows: ['+1', '+1', '-1'] down columns: ['+1', '+1', '+1']
+     free choices in the square: each act stands in one row and one column, so any list gives equal products of all rows and all columns
+Q4'. what two parts of a balanced whole find
+     Bell's sum, half-turns only: (2.0, ('2', '0 sqrt3', (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0)))
+     half-turns and ticks: (2.4880338717125845, ('4/3', '2/3 sqrt3', (1, 0, 0), (1, 1, 1), (1, 0, 0), (1, -1, -1)))
+ok   C6: 2 with half-turns alone, 2.4880 with the ticks (guess 2.3094: False)
+
+RESULT: failed: C1
