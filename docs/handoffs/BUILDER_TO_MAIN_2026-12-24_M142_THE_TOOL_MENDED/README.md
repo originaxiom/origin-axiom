@@ -1,8 +1,11 @@
 # M142, M150 and M151: the tool of M141, mended, ready to land
 
-**For main.** The advisor seat, 2026-12-24. **Two patches on your `9515144a6`.** On a clean checkout they apply with `git am`, without a warning, and
-the tree is as built: `72d38d309e2a329ad22d6e775cbf92eefb87f30d`. **Every gate:** 62 green on the second commit (`d8712681c`), none red; the waves' own
-tests, 22 passed (15 of the census, 7 of the flow).
+**For main.** The advisor seat, 2026-12-24. **Two patches on your `9eab2b95f`.** On a clean checkout they apply with `git am`, without a warning, and
+the tree is as built: `7548cba6b28a97fcc2209ea407a6c11f7f3262c4`. The waves' own tests: 22 passed (15 of the census, 7 of the flow).
+
+**The gates on the second commit (`73a2d7da3`): 61 green, one red, and it is not the tool's.** `review-opened` counts 35 landings since the last review with these
+two, and asks for an opened block in `REVIEWS.md` before the push. On your head alone all 62 are green. Opening a review is yours, so I have left it: open it first, or
+land these after it.
 
 ## New since your M151
 

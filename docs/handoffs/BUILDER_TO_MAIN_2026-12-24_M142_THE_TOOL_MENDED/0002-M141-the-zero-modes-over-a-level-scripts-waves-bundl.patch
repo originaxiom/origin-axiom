@@ -1,4 +1,4 @@
-From d8712681c1ea5c9c1c9de8aa851dd3b7149a14ba Mon Sep 17 00:00:00 2001
+From 73a2d7da3a5a406c98b3ccf701acb135174371e3 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Wed, 23 Dec 2026 11:39:58 +0000
 Subject: [PATCH 2/2] M141: the zero modes over a level:
@@ -10,25 +10,24 @@ Subject: [PATCH 2/2] M141: the zero modes over a level:
 ---
  CHANGELOG.md                   |  16 ++
  PROGRESS_LOG.md                |   9 +
- README.md                      |   2 +-
  docs/views/CONTEXT_RECOVERY.md |   2 +-
  docs/views/THE_SPINE.md        |   3 +-
  scripts/waves/bundles.py       | 339 +++++++++++++++++++++++++++++++++
  scripts/waves/zero_modes.py    | 294 ++++++++++++++++++++++++++++
  tests/test_wave_census_m141.py | 240 +++++++++++++++++++++++
- 8 files changed, 902 insertions(+), 3 deletions(-)
+ 7 files changed, 901 insertions(+), 2 deletions(-)
  create mode 100644 scripts/waves/bundles.py
  create mode 100644 scripts/waves/zero_modes.py
  create mode 100644 tests/test_wave_census_m141.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 2803a9a64..5cb3e8e42 100644
+index 14d9bca87..793140784 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,21 @@
  # Changelog
  
-+## S307y THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142, M150 and M151) (2026-12-23)
++## S308a THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142, M150 and M151) (2026-12-24)
 +
 +- **`scripts/waves/bundles.py`:** the flat bundles through the figure-eight's image in SL(2, O/N), by character theory: at N = 8,
 +  order 20480 and 164 representations, in seconds. Also 2T's seven under the record's names, the mirror that keeps the
@@ -44,19 +43,19 @@ index 2803a9a64..5cb3e8e42 100644
 +- **The census at level 8** is B2046's. The expectations were committed first.
 +- **Tests:** `tests/test_wave_census_m141.py`, fifteen; level 8's census itself is not run there.
 +
- ## S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)
+ ## S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)
  
- - **B2053** (PROVED; no thread chosen): at the common point, a closed run with an odd number of swaps carries a one-handed wave or none, by the turn it gives the cube: on all, half, a third or none of the circle of the free phase for no turn, a quarter, a third, a half. The index theorem of B2050 for every such run is the builder's (M150); agy-exp found the shares blind (M90), the same as main's sealed answer; main's own solver of the wave equation agrees at 96 of 96 turns on the six runs of sizes 1 to 4.
+ - **B2057** (PROVED for its exact statements, the lowest points computed; P-895 answered IN PART by marks sealed before any code): at the leading order toward the cusp matter's energy is the same on both sides of the edge, which is at rest and a highest point; SU(5)'s twelve other bosons slope into the range where a generation is whole; the lowest points are 1/5 and 4/5 for every shape of the cusp and every weight. There the group is SU(5). agy-exp's blind answer (M92) is the same, and proves that 1/5 is exact. B2036, which closed the question whether energy chooses 3 + 2, stands.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 6e8cdcecc..f1e13f1a4 100644
+index 15fc827a4..45ee76ba1 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22377,3 +22377,12 @@
- **Why it matters.** Matter in nature is one-handed, and until now we got a hand only from one knot that we had picked. Here none is picked. What is put in is short, and its weakest piece is known: that changing the records' places is an allowed move is still an open question.
+@@ -22393,3 +22393,12 @@
+ **What we corrected.** We had said that one choice of the older road was gone. A reader showed that it is not: it no longer decides whether matter has a hand, but it still decides whether there is one copy of a generation or two. And we had kept calling it open whether the two records may change places. In our runs they only do so after an add, and that was settled in November.
  
  0 of 19.
 +
-+## 2026-12-23 — A tool to hear the next level (S307y)
++## 2026-12-24 — A tool to hear the next level (S308a)
 +
 +**What happened.** Main asked how many of the object's zero-energy waves survive a small turn at the next level of detail,
 +where there are 1148 cases to hear in place of 140. The builder wrote a tool that lists them all in seconds and hears them in
@@ -64,36 +63,23 @@ index 6e8cdcecc..f1e13f1a4 100644
 +and banked it (B2046), but the tool itself failed on main's machine in two places. Both are mended here.
 +
 +0 of 19.
-diff --git a/README.md b/README.md
-index 179be86b1..320e0b2a7 100644
---- a/README.md
-+++ b/README.md
-@@ -24,7 +24,7 @@
- | arcs with a verdict | 1752: 1243 PROVED, 390 NEGATIVE, 106 OPEN, 13 RETRACTED |
- | points in the register | 894: 319 open (queued work, leads, and questions not yet decided), 575 closed |
- | the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
--| the last landing | 2026-12-24; its entry heads `CHANGELOG.md` (the working record) |
-+| the last landing | 2026-12-23; its entry heads `CHANGELOG.md` (the working record) |
- <!-- STATE:END -->
- 
- ## Start here
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 8d3790cce..2008b8416 100644
+index 5c3ce13a9..d3f435a0d 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -128,6 +128,7 @@
+@@ -131,6 +131,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S307y THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142, M150 and M151) (2026-12-23)”
++- “S308a THE ZERO MODES AT LEVEL 8: A TOOL, AND ITS CENSUS (P-885, P-891; main's M141, M142, M150 and M151) (2026-12-24)”
+ - “S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)”
+ - “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
  - “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
- - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
+@@ -138,7 +139,6 @@
  - “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
-@@ -135,7 +136,6 @@
+ - “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
  - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
- - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
- - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
--- “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
+-- “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
  
  ## The latest campaign line
  
