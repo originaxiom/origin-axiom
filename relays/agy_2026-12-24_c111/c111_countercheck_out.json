@@ -1,0 +1,304 @@
+{
+  "all_9_blocks_verified_in_648_ambient": {
+    "(0,0)": {
+      "c_sector_dims": [
+        26,
+        23,
+        23
+      ],
+      "tr_H1_sectors": [
+        174,
+        129,
+        129
+      ],
+      "tr_H2_sectors": [
+        174,
+        129,
+        129
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        0,
+        0
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        0,
+        0
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(0,1)": {
+      "c_sector_dims": [
+        24,
+        24,
+        24
+      ],
+      "tr_H1_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_H2_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        0,
+        0
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        0,
+        0
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(0,2)": {
+      "c_sector_dims": [
+        24,
+        24,
+        24
+      ],
+      "tr_H1_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_H2_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        0,
+        0
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        0,
+        0
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(1,0)": {
+      "c_sector_dims": [
+        24,
+        24,
+        24
+      ],
+      "tr_H1_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_H2_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        69984,
+        69984
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        104976,
+        -104976
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(1,1)": {
+      "c_sector_dims": [
+        24,
+        24,
+        24
+      ],
+      "tr_H1_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_H2_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        58320,
+        58320
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        -839808,
+        839808
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(1,2)": {
+      "c_sector_dims": [
+        26,
+        23,
+        23
+      ],
+      "tr_H1_sectors": [
+        165,
+        138,
+        129
+      ],
+      "tr_H2_sectors": [
+        165,
+        138,
+        129
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        55404,
+        43740
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        -839808,
+        308367
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(2,0)": {
+      "c_sector_dims": [
+        24,
+        24,
+        24
+      ],
+      "tr_H1_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_H2_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        69984,
+        69984
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        104976,
+        -104976
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(2,1)": {
+      "c_sector_dims": [
+        26,
+        23,
+        23
+      ],
+      "tr_H1_sectors": [
+        165,
+        129,
+        138
+      ],
+      "tr_H2_sectors": [
+        165,
+        129,
+        138
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        43740,
+        55404
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        -308367,
+        839808
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "(2,2)": {
+      "c_sector_dims": [
+        24,
+        24,
+        24
+      ],
+      "tr_H1_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_H2_sectors": [
+        144,
+        144,
+        144
+      ],
+      "tr_Kskew2_sectors": [
+        0,
+        58320,
+        58320
+      ],
+      "tr_Kskew3_sectors": [
+        0,
+        -839808,
+        839808
+      ],
+      "tr_Kskew_sectors": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "card": "AGY-C111",
+  "countercheck_verdict": "PASS",
+  "discrepancies": 0,
+  "discrepancy_list": [],
+  "g4_schreier_g6_order": 114791256,
+  "rpf_gates": {
+    "RPF_1_schema_and_zero_floats": true,
+    "RPF_2_scaled_orbit_and_648_torsor": true,
+    "RPF_3_ambient_648_fourier_traces_all_9_blocks": true,
+    "RPF_4_disjoint_G4_schreier_O729_core": true
+  },
+  "stiefel_torsor_size": 648
+}

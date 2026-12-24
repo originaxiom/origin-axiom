@@ -1,0 +1,456 @@
+{
+  "all_controls_passed": true,
+  "card": "AGY-C111",
+  "e1_q216_and_canonical_basis": {
+    "A243_order": 243,
+    "G3_order": 216,
+    "G5_mod_K27_order": 1944,
+    "G5_order": 52488,
+    "K27_order": 27,
+    "Kp_on_336": [
+      165,
+      84,
+      6
+    ],
+    "Q216_size": 216,
+    "canonical_basis_words": [
+      "K_p = K_cusp^(-3) o (L^4 o R^(-4))^9",
+      "g_2 = L^12"
+    ],
+    "canonical_mod_K27_coords": {
+      "(LR)^3": [
+        0,
+        2,
+        0
+      ],
+      "(L^4 R^(-4))^3": [
+        0,
+        0,
+        2
+      ],
+      "K_cusp^3": [
+        0,
+        2,
+        0
+      ],
+      "R^12": [
+        0,
+        0,
+        2
+      ]
+    },
+    "e1_holds": true,
+    "orbit_sizes_k2_k3_k5": [
+      8,
+      72,
+      5832
+    ]
+  },
+  "e2_nine_72dim_blocks_and_holonomies": {
+    "active_26_23_23_coords": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "block_dim": 72,
+    "blocks": {
+      "(0,0)": {
+        "c_sector_dims": [
+          26,
+          23,
+          23
+        ],
+        "kskew_identically_zero": true,
+        "net_tr_Kskew3": 0,
+        "tr_H1_sectors": [
+          174,
+          129,
+          129
+        ],
+        "tr_H2_sectors": [
+          174,
+          129,
+          129
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          0,
+          0
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          0,
+          0
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(0,1)": {
+        "c_sector_dims": [
+          24,
+          24,
+          24
+        ],
+        "kskew_identically_zero": true,
+        "net_tr_Kskew3": 0,
+        "tr_H1_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_H2_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          0,
+          0
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          0,
+          0
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(0,2)": {
+        "c_sector_dims": [
+          24,
+          24,
+          24
+        ],
+        "kskew_identically_zero": true,
+        "net_tr_Kskew3": 0,
+        "tr_H1_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_H2_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          0,
+          0
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          0,
+          0
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(1,0)": {
+        "c_sector_dims": [
+          24,
+          24,
+          24
+        ],
+        "kskew_identically_zero": false,
+        "net_tr_Kskew3": 0,
+        "tr_H1_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_H2_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          69984,
+          69984
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          104976,
+          -104976
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(1,1)": {
+        "c_sector_dims": [
+          24,
+          24,
+          24
+        ],
+        "kskew_identically_zero": false,
+        "net_tr_Kskew3": 0,
+        "tr_H1_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_H2_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          58320,
+          58320
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          -839808,
+          839808
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(1,2)": {
+        "c_sector_dims": [
+          26,
+          23,
+          23
+        ],
+        "kskew_identically_zero": false,
+        "net_tr_Kskew3": -531441,
+        "tr_H1_sectors": [
+          165,
+          138,
+          129
+        ],
+        "tr_H2_sectors": [
+          165,
+          138,
+          129
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          55404,
+          43740
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          -839808,
+          308367
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(2,0)": {
+        "c_sector_dims": [
+          24,
+          24,
+          24
+        ],
+        "kskew_identically_zero": false,
+        "net_tr_Kskew3": 0,
+        "tr_H1_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_H2_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          69984,
+          69984
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          104976,
+          -104976
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(2,1)": {
+        "c_sector_dims": [
+          26,
+          23,
+          23
+        ],
+        "kskew_identically_zero": false,
+        "net_tr_Kskew3": 531441,
+        "tr_H1_sectors": [
+          165,
+          129,
+          138
+        ],
+        "tr_H2_sectors": [
+          165,
+          129,
+          138
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          43740,
+          55404
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          -308367,
+          839808
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      },
+      "(2,2)": {
+        "c_sector_dims": [
+          24,
+          24,
+          24
+        ],
+        "kskew_identically_zero": false,
+        "net_tr_Kskew3": 0,
+        "tr_H1_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_H2_sectors": [
+          144,
+          144,
+          144
+        ],
+        "tr_Kskew2_sectors": [
+          0,
+          58320,
+          58320
+        ],
+        "tr_Kskew3_sectors": [
+          0,
+          -839808,
+          839808
+        ],
+        "tr_Kskew_sectors": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "c_fixed_holonomy_in_KpL12_ok": true,
+    "e2_holds": true,
+    "gauge_invariance_ok": true,
+    "relations_and_unitarity_ok": true,
+    "total_blocks": 9
+  },
+  "e3_active_block_Ya_Csym_Kskew": {
+    "active_block_coord": [
+      1,
+      2
+    ],
+    "e3_holds": true,
+    "net_tr_Kskew3_m1_m2": [
+      -531441,
+      531441
+    ],
+    "tr_H1_sectors": [
+      165,
+      138,
+      129
+    ],
+    "tr_H2_sectors": [
+      165,
+      138,
+      129
+    ],
+    "tr_Kskew2_sectors": [
+      0,
+      55404,
+      43740
+    ],
+    "tr_Kskew3_sectors": [
+      0,
+      -839808,
+      308367
+    ]
+  },
+  "e4_mod729_split_and_216_core": {
+    "A6_ab_snf": [
+      3,
+      3,
+      3,
+      3,
+      9,
+      9,
+      27
+    ],
+    "A6_cfixed_snf": [
+      3,
+      3,
+      9
+    ],
+    "A6_derived_in_C_center": true,
+    "G6_order": 114791256,
+    "H6_ab_snf": [
+      3,
+      3,
+      9
+    ],
+    "H6_order_comm_ab": [
+      2187,
+      27,
+      81
+    ],
+    "O729_size": 52488,
+    "bundle_dim_split": [
+      34992,
+      17280,
+      216
+    ],
+    "e4_holds": true,
+    "j0_216_core_dims": [
+      74,
+      71,
+      71
+    ],
+    "ord_le3_vs_ord9_bundles": [
+      27,
+      54
+    ]
+  },
+  "purpose": "Shared Q_216 Clifford-Mackey 72-dim blocks, B_{0,1}^act (Y_a, C_sym), and mod-729 216-core construction (M51)",
+  "zero_of_nineteen": true
+}
