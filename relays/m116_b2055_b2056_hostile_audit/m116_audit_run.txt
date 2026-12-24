@@ -1,0 +1,17 @@
+================================================================================
+PART 1: B2055 UNBOUNDED d_A eta — MELLIN IBP & RESIDUE CHECK
+================================================================================
+  s=3.0: |LHS - RHS(IBP)| = 3.9443e-31
+  s=2.5: |LHS - RHS(IBP)| = 5.9165e-31
+  s=1e-15: RHS = -1.545879458920853, -2c/sqrt(pi) = -1.545879458920852, diff = 7.8472e-16
+
+================================================================================
+PART 2: B2056 SECTION 2 (7D SYMPLECTIC REALITY) & SECTION 4 (HYPERCHARGE RANGE)
+================================================================================
+  SU(2) reality intertwiner ||C_cp U^* C_cp^-1 - U|| (10 random SU(2)): max = 0.00e+00
+  E_cp (x) (R (+) R_bar): ||C7^2 - I|| = 0.00e+00, ||C7 (g5 m) - (g5 m) C7|| = 0.00e+00
+  b=0 (unturned)  : all-same-hand (+) = [0.1670, 0.2490]  , (-) = [0.7510, 0.8330]  
+  b=1/8 (quarter) : all-same-hand (+) = EMPTY             , (-) = EMPTY             
+  b=1/6 (third)   : all-same-hand (+) = EMPTY             , (-) = EMPTY             
+  b=1/4 (half)    : all-same-hand (+) = EMPTY             , (-) = EMPTY             
+  nu (6Y = 0) at b = 0: S_fn(0, 0) = None (WALL! n_zero = 2 > 0 -> continuous spectrum + T-MIRRORS-INDEX inapplicable)
