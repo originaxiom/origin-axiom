@@ -38,6 +38,10 @@ by a number z, L and R keep every z, and the swap turns z into 1/z, so with the 
 bears on B1680's "the remaining choice is the prime", if the swap is legal (GM5c) and if it is the character that must
 be kept. If only the kernel must be kept, the choice stays.
 
+**Credit, added the same night.** That the swap sends the point of size three to its conjugate, and so leaves only the
+sign, is the Standard Model seat's (its W30, row 21 of THREE_GENERATIONS_AND_THE_WEAVE). I had not looked there. A160
+tests section 3 further.
+
 ## 3. In larger readings a continuous family is kept: a point for PF5
 
 [E, `family.py`; the referee found it] The free group on a, b sits inside the braid group on four strands as a normal

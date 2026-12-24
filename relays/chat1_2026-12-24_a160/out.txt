@@ -1,0 +1,15 @@
+the end loop of the 3 x 3 family
+ok   C1: trace and second trace are those of t^2, t^2, t^-4 at 30 rational t (both sides have low degree in t, so always); all three are equal exactly when t^6 = 1
+     t = 1: span 3 of 9, one eigenvalue True, the end loop a number True, trace of a = 0: False, kept by ['L', 'R', 'swap'] | 8 x 8: span 4 of 64, one eigenvalue True, kept by -
+     t = -1: span 3 of 9, one eigenvalue True, the end loop a number True, trace of a = 0: False, kept by ['L', 'R', 'swap'] | 8 x 8: span 6 of 64, one eigenvalue True, kept by -
+     t a primitive sixth root: span 9 of 9, one eigenvalue True, the end loop a number True, trace of a = 0: True, kept by ['L', 'R'] | 8 x 8: span 8 of 64, one eigenvalue True, kept by -
+     t a primitive cube root: span 9 of 9, one eigenvalue True, the end loop a number False, trace of a = 0: False, kept by ['L', 'R'] | 8 x 8: span 64 of 64, one eigenvalue True, kept by ['L', 'R', 'swap']
+     t = 5, no root: span 9 of 9, one eigenvalue False, the end loop a number False, trace of a = 0: False, kept by ['L', 'R'] | 8 x 8: span 64 of 64, one eigenvalue False, kept by ['L', 'R', 'swap']
+ok   C2: at 1 and -1 order does not matter; at a sixth root the end loop is a number, clock and shift
+ok   C3a: at a cube root: irreducible, a cusp, the end loop not a number (so not unitary for any positive form)
+ok   C4: the 8 x 8 reading at a cube root is irreducible, has a cusp and is kept by L, R and the swap
+positive forms on the unit circle
+ok   C5: corner determinants of the one kept form: at (3+4i)/5 [1.0, 0.6875, 0.375], at (-3+4i)/5 [1.0, -0.25, -1.5]
+clock and shift, size n: which z = exp(2 pi i k / n) of full order the swap keeps: {1: [1], 2: [1], 3: [], 4: [], 5: [], 6: [], 7: [], 8: []}
+
+RESULT: all hold
