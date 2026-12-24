@@ -1,1 +1,1 @@
-CONTROL: each planted fault fails its line: True {'gauss': True, 'charge': True, 'tensor': True, 'determinant 2 called 1': True}
+CONTROL: each planted fault fails its line: True {'gauss': True, 'charge': True, 'tensor': True, 'determinant 2 called 1': True, 'blocks 3 + 2 called SL(5)': True}
