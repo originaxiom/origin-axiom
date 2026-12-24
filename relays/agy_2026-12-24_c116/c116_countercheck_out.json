@@ -3,5 +3,10 @@
   "discrepancies": [],
   "discrepancies_count": 0,
   "refiles": "Q0104",
+  "rpf_caught_count": 2,
+  "rpf_gates": {
+    "RPF1_wrong_rho_sigma": true,
+    "RPF2_raw_mod243_ord": true
+  },
   "verdict": "PASS"
 }

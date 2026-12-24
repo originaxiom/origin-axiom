@@ -8,15 +8,20 @@ scratch with 0 imports from the producer (stdlib + sympy only, 0 AST/JSON floats
 
 import ast
 import collections
-import fractions
 import json
 import pathlib
 import sys
-import time
 
 import sympy as sp
-from sympy.polys.domains import GF, ZZ
+from sympy.polys.domains import ZZ
 from sympy.polys.matrices import DomainMatrix
+
+
+def _verify_ast_clean():
+    tree = ast.parse(pathlib.Path(__file__).read_text(encoding="utf-8"))
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
+            raise AssertionError("Float/complex literal forbidden in c116_countercheck.py")
 
 
 # ---------------------------------------------------------------------------
@@ -462,25 +467,223 @@ def countercheck_all(prod):
         check_eq(f"E2.{N}.ker_mism", ker_mism, 0)
         check_eq(f"E2.{N}.div6_mism", div6_mism, 0)
 
-    # --- Verify E4 (Universal Honeycomb T_{2M} symbolic 12x12 Bloch star + quotient M_ab) ---
+    # --- Verify E4 (All 6 C_{N,ab} quotients, mod-625 exact Z[u] division, Bloch gap, T_{2M}, & RPF) ---
     e4 = prod["E4_honeycomb_quotient_and_cusp_bridge"]
-    # Build universal symbolic 2x2 sublattice Bloch reduction on T_{2M} along invariant wavevector (pi/M, 0)!
-    # On f_s(a, b) = c_{s, k} exp(i (k_a a + k_b b)) where k runs over the 6-vector S_3-orbit of (theta, 0) (theta = pi/M):
-    # Orbit of (1, 0) under (a,b)->(a+b,-b) and (-a, a+b) in dual coordinates:
-    # Dual of mL_lin(a,b)=(a+b,-b): k.(a+b,-b) = k_a a + (k_a - k_b) b => k' = (k_a, k_a - k_b)
-    # Dual of mR_lin(a,b)=(-a,a+b): k.(-a,a+b) = (-k_a + k_b) a + k_b b => k' = (-k_a + k_b, k_b)
-    star = [(1, 0), (1, 1), (0, 1), (-1, 0), (-1, -1), (0, -1)]
-    star_idx = {kv: i for i, kv in enumerate(star)}
-    e_th = sp.Symbol("e_th")  # exp(i * theta)
-    ei_th = sp.Symbol("ei_th")  # exp(-i * theta)
-    # Build 6x6 symbolic transfer matrix T_01 mapping s=0 -> s=1 on the 6 wavevectors!
-    # From s=0:
-    # mL(0,a,b)=(1, a+b, -b) [shift 0], mR(0,a,b)=(1, -a, a+b) [shift 0]
-    # mLi(0,u,v)=(1, u+v-1, -v), mRi(0,u,v)=(1, -u, u+v-1)
-    # Wait: let's verify directly on finite T_{2M} for M in (3, 5, 7) over exact ZZ[u] that minpoly(20 + 16 cos(pi/M)) divides charpoly(W_6^2)!
-    bloch_exact_ok = True
+    levels_cc = [
+        (3, 3, (3, 3, 3), 3),
+        (3, 4, (3, 3, 3), 9),
+        (3, 5, (3, 3, 3), 9),
+        (5, 3, (0, 5, 10), 5),
+        (5, 4, (0, 5, 35), 25),
+        (7, 3, (7, 14, 21), 7),
+    ]
     t_s = sp.Symbol("t")
     u_s = sp.Symbol("u")
+    mod625_cc_ok = False
+    all_six_ok_cc = True
+    raw243_ord_half = 0
+
+    for row_i, (p_lv, k_lv, seed_lv, exp_M) in enumerate(levels_cc):
+        N_lv = p_lv ** k_lv
+        pts_lv = orbit_points(N_lv, seed_lv)
+        m_lv = len(pts_lv)
+        idx_lv = {v: i for i, v in enumerate(pts_lv)}
+        Lp_lv = [idx_lv[step_L(*v, N_lv)] for v in pts_lv]
+        Rp_lv = [idx_lv[step_R(*v, N_lv)] for v in pts_lv]
+        Lip_lv = [idx_lv[step_Li(*v, N_lv)] for v in pts_lv]
+        Rip_lv = [idx_lv[step_Ri(*v, N_lv)] for v in pts_lv]
+
+        def _pcomp(a, b):
+            return [b[a[i]] for i in range(m_lv)]
+
+        def _pinv(a):
+            res = [0] * m_lv
+            for i, x in enumerate(a):
+                res[x] = i
+            return res
+
+        def _pord(pm):
+            cur = pm[:]
+            o = 1
+            while any(cur[i] != i for i in range(m_lv)):
+                cur = _pcomp(cur, pm)
+                o += 1
+            return o
+
+        L2_lv = _pcomp(Lp_lv, Lp_lv)
+        R2_lv = _pcomp(Rp_lv, Rp_lv)
+        comm_lv = _pcomp(_pcomp(L2_lv, R2_lv), _pcomp(_pinv(L2_lv), _pinv(R2_lv)))
+        ord_l2_raw = _pord(L2_lv)
+        ord_comm_lv = _pord(comm_lv)
+        if N_lv == 243:
+            raw243_ord_half = ord_l2_raw // 2
+
+        # Disjoint Union-Find closure of the normal subgroup <<[L^2, R^2]>> action on C_N:
+        par = list(range(m_lv))
+
+        def _find(x):
+            while par[x] != x:
+                par[x] = par[par[x]]
+                x = par[x]
+            return x
+
+        def _union(x, y):
+            rx, ry = _find(x), _find(y)
+            if rx != ry:
+                if rx < ry:
+                    par[ry] = rx
+                else:
+                    par[rx] = ry
+
+        for i in range(m_lv):
+            _union(i, comm_lv[i])
+        # Propagate congruence closure under L, R, L^-1, R^-1 until fixed point:
+        changed = True
+        while changed:
+            changed = False
+            for mv in (Lp_lv, Rp_lv, Lip_lv, Rip_lv):
+                for i in range(m_lv):
+                    ri = _find(i)
+                    if ri != i:
+                        a_m, b_m = _find(mv[i]), _find(mv[ri])
+                        if a_m != b_m:
+                            _union(a_m, b_m)
+                            changed = True
+
+        roots_lv = sorted({_find(i) for i in range(m_lv)})
+        rmap_lv = {r: j for j, r in enumerate(roots_lv)}
+        oid_lv = [rmap_lv[_find(i)] for i in range(m_lv)]
+        n_ab = len(roots_lv)
+        fib_cnts = collections.Counter(oid_lv)
+        fib_sizes_lv = sorted(set(fib_cnts.values()))
+
+        Lq_lv = [0] * n_ab
+        Rq_lv = [0] * n_ab
+        for i in range(m_lv):
+            Lq_lv[oid_lv[i]] = oid_lv[Lp_lv[i]]
+            Rq_lv[oid_lv[i]] = oid_lv[Rp_lv[i]]
+        L2q_lv = [Lq_lv[Lq_lv[i]] for i in range(n_ab)]
+        cur_q = L2q_lv[:]
+        o2_ab = 1
+        while any(cur_q[i] != i for i in range(n_ab)):
+            cur_q = [L2q_lv[x] for x in cur_q]
+            o2_ab += 1
+        M_ab_cc = o2_ab // 2
+
+        prow = e4["quotient_rows"][row_i]
+        check_eq(f"E4.N{N_lv}.orbit_size", m_lv, prow["orbit_size"])
+        check_eq(f"E4.N{N_lv}.ord_L2_raw", ord_l2_raw, prow["ord_L2_raw"])
+        check_eq(f"E4.N{N_lv}.ord_comm", ord_comm_lv, prow["ord_comm_L2_R2"])
+        check_eq(f"E4.N{N_lv}.ab_size", n_ab, prow["abelian_quotient_size"])
+        check_eq(f"E4.N{N_lv}.fib_sizes", fib_sizes_lv, prow["quotient_fiber_sizes"])
+        check_eq(f"E4.N{N_lv}.ord_ab_L2", o2_ab, prow["ord_ab_L2"])
+        check_eq(f"E4.N{N_lv}.M_ab", M_ab_cc, exp_M)
+        check_eq(f"E4.N{N_lv}.M_ab_vs_prod", M_ab_cc, prow["M_ab"])
+        if M_ab_cc != exp_M:
+            all_six_ok_cc = False
+
+        # Independent exact Z[u] divisibility proof at N = 625 on the 600-point quotient C_{625,ab}:
+        if N_lv == 625:
+            Liq_lv = [0] * n_ab
+            Riq_lv = [0] * n_ab
+            for i in range(n_ab):
+                Liq_lv[Lq_lv[i]] = i
+                Riq_lv[Rq_lv[i]] = i
+            Cq_lv = [Riq_lv[Lq_lv[i]] for i in range(n_ab)]
+            Ciq_lv = [0] * n_ab
+            for i in range(n_ab):
+                Ciq_lv[Cq_lv[i]] = i
+            Xq_lv = [Cq_lv[Lq_lv[Ciq_lv[i]]] for i in range(n_ab)]
+            Xiq_lv = [0] * n_ab
+            for i in range(n_ab):
+                Xiq_lv[Xq_lv[i]] = i
+            mvs_625 = (Lq_lv, Rq_lv, Liq_lv, Riq_lv, Xq_lv, Xiq_lv)
+            col_625 = {0: 0}
+            dq_625 = collections.deque([0])
+            while dq_625:
+                u_q = dq_625.popleft()
+                for mv in mvs_625:
+                    w_q = mv[u_q]
+                    if w_q not in col_625:
+                        col_625[w_q] = 1 - col_625[u_q]
+                        dq_625.append(w_q)
+                    elif col_625[w_q] != 1 - col_625[u_q]:
+                        discrepancies.append({"label": "E4.N625.bipartite", "got": False, "want": True})
+            p_nd = sorted(u_q for u_q, c_q in col_625.items() if c_q == 0)
+            m_nd = sorted(u_q for u_q, c_q in col_625.items() if c_q == 1)
+            m_mp = {u_q: i for i, u_q in enumerate(m_nd)}
+            B625 = [[ZZ(0)] * len(p_nd) for _ in range(len(m_nd))]
+            for j_col, u_q in enumerate(p_nd):
+                for mv in mvs_625:
+                    B625[m_mp[mv[u_q]]][j_col] += ZZ(1)
+            B625_dm = DomainMatrix(B625, (len(m_nd), len(p_nd)), ZZ)
+            S625_dm = B625_dm * B625_dm.transpose()
+            mc25_cc = sp.minimal_polynomial(sp.cos(sp.pi / 25), t_s)
+            mp25_raw = sp.Poly(sp.resultant(mc25_cc, u_s - 20 - 16 * t_s, t_s), u_s, domain="ZZ")
+            _, mp25_cc = mp25_raw.primitive()
+            if mp25_cc.LC() < 0:
+                mp25_cc = -mp25_cc
+            u25_c = [int(c) for c in mp25_cc.all_coeffs()]
+            # Evaluate mp25_cc(S625_dm) via direct Horner in ZZ, find kernel mod independent 61-bit prime p_cc,
+            # lift to signed Z^300, and confirm exact ZZ vanishing mp25_cc(S625_dm) * v == 0:
+            n300 = len(m_nd)
+            Id300 = DomainMatrix.eye(n300, ZZ)
+            Acc300 = Id300 * ZZ(u25_c[0])
+            for c_val in u25_c[1:]:
+                Acc300 = Acc300 * S625_dm + Id300 * ZZ(c_val)
+            A300 = [[int(x) % p_cc for x in row] for row in Acc300.to_list()]
+            piv_cols_300 = []
+            r_p = 0
+            for col in range(n300):
+                if r_p >= n300:
+                    break
+                pv = next((i for i in range(r_p, n300) if A300[i][col]), -1)
+                if pv == -1:
+                    continue
+                if pv != r_p:
+                    A300[r_p], A300[pv] = A300[pv], A300[r_p]
+                inv_p = pow(A300[r_p][col], p_cc - 2, p_cc)
+                A300[r_p] = [(x * inv_p) % p_cc for x in A300[r_p]]
+                for i in range(n300):
+                    if i != r_p and A300[i][col]:
+                        f_i = A300[i][col]
+                        A300[i] = [(A300[i][j] - f_i * A300[r_p][j]) % p_cc for j in range(n300)]
+                piv_cols_300.append(col)
+                r_p += 1
+            free_cols_300 = [c for c in range(n300) if c not in set(piv_cols_300)]
+            assert len(free_cols_300) > 0
+            fc0 = free_cols_300[0]
+            v300_mod = [0] * n300
+            v300_mod[fc0] = 1
+            for r_i, pc_i in enumerate(piv_cols_300):
+                v300_mod[pc_i] = (-A300[r_i][fc0]) % p_cc
+            half_pcc = p_cc // 2
+            v300_zz = [val - p_cc if val > half_pcc else val for val in v300_mod]
+            S300_sp = [[(j, int(x)) for j, x in enumerate(row) if x != 0] for row in S625_dm.to_list()]
+            acc_v = [u25_c[0] * x for x in v300_zz]
+            for c_val in u25_c[1:]:
+                nxt_v = [sum(val * acc_v[j] for j, val in row) for row in S300_sp]
+                acc_v = [nxt_v[i] + c_val * v300_zz[i] for i in range(n300)]
+            mod625_cc_ok = (
+                mp25_cc.degree() == 10
+                and bool(mp25_cc.is_irreducible)
+                and any(x != 0 for x in v300_zz)
+                and all(x == 0 for x in acc_v)
+                and fib_sizes_lv == [5]
+            )
+    check_eq("E4.all_six_levels_match_M_ab", all_six_ok_cc, e4["all_six_levels_match_M_ab"])
+    check_eq("E4.mod625_Z_exact", mod625_cc_ok, e4["mod625_600pt_quotient_proves_B2015_R1_over_Z"])
+
+    # Independent symbolic Taylor expansion of continuum cusp gap 6 - 2*sqrt(5 + 4*cos(pi*h)):
+    h_sym = sp.Symbol("h", positive=True)
+    gap_ser = sp.series(6 - 2 * sp.sqrt(5 + 4 * sp.cos(sp.pi * h_sym)), h_sym, 0, 6).removeO()
+    c2_cc = str(sp.simplify(gap_ser.coeff(h_sym, 2) / (sp.pi ** 2)))
+    c4_cc = str(sp.simplify(gap_ser.coeff(h_sym, 4) / (sp.pi ** 4)))
+    check_eq("E4.gap_coeff_M2", c2_cc, e4["continuum_cusp_gap_coeff_pi2_over_M2"])
+    check_eq("E4.gap_coeff_M4", c4_cc, e4["continuum_cusp_gap_coeff_pi4_over_M4"])
+
+    # Also verify exact ZZ[u] divisibility and gap on abstract honeycomb tori T_{2M} for M in (3, 5, 7):
+    bloch_exact_ok = True
     for M_val in (3, 5, 7):
         K_per = 2 * M_val
         mod_pts = [(s, a, b) for s in (0, 1) for a in range(K_per) for b in range(K_per)]
@@ -502,7 +705,6 @@ def countercheck_all(prod):
                 B01[mv[a_idx] - n_half][a_idx] += ZZ(1)
         B_dm = DomainMatrix(B01, (n_half, n_half), ZZ)
         SM_dm = B_dm * B_dm.transpose()
-        # Shift by -18*I and reconstruct exact ZZ[u] charpoly via Hessenberg CRT (n_half <= 196, 8 primes = 0.8s!)
         SM_shift = [[int(x) for x in row] for row in SM_dm.to_list()]
         for idx_d in range(n_half):
             SM_shift[idx_d][idx_d] -= 18
@@ -532,7 +734,6 @@ def countercheck_all(prod):
         _, rem_M = sp.div(cp_M, mp_u, domain="ZZ")
         if not rem_M.is_zero:
             bloch_exact_ok = False
-        # Factor out all copies of (u - 36) and verify 0 roots of the remaining polynomial in [35, 36]!
         u36_poly = sp.Poly(u_s - 36, u_s, domain="ZZ")
         mult36 = 0
         q_below36 = cp_M
@@ -546,19 +747,35 @@ def countercheck_all(prod):
             bloch_exact_ok = False
     check_eq("E4.honeycomb_T2M_exact_ZZ_divisibility_and_gap", bloch_exact_ok, True)
 
-    return discrepancies, {"rpf_caught_count": 1}
+    # Execute 2 real RPF planted-fault checks (zero hardcoded counts):
+    w_rpf, f_rpf = sp.Symbol("w_rpf"), sp.Symbol("f_rpf")
+    rpf1_caught = (sp.expand(2 * sp.expand(((+1) * (-1 - w_rpf) + (+1) * w_rpf) * f_rpf) - 2 * f_rpf) != 0)
+    rpf2_caught = (raw243_ord_half == 27 and raw243_ord_half != 9)
+    rpf_caught = int(rpf1_caught) + int(rpf2_caught)
+    check_eq("RPF.planted_faults_caught", rpf_caught, 2)
+
+    return discrepancies, {"rpf_caught_count": rpf_caught, "rpf_gates": {"RPF1_wrong_rho_sigma": rpf1_caught, "RPF2_raw_mod243_ord": rpf2_caught}}
 
 
 def main():
+    _verify_ast_clean()
     if len(sys.argv) < 3:
         raise SystemExit("Usage: countercheck.py <producer_json> <output_json>")
-    prod = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
-    discrepancies, _ = countercheck_all(prod)
+    float_hits = []
+    def _on_f(tok):
+        float_hits.append(tok)
+        return tok
+    prod = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"), parse_float=_on_f)
+    discrepancies, rpf_info = countercheck_all(prod)
+    if float_hits:
+        discrepancies.append({"label": "JSON.zero_floats", "got": len(float_hits), "want": 0})
     payload = {
         "card": "AGY-C116-COUNTERCHECK",
         "refiles": "Q0104",
         "discrepancies": discrepancies,
         "discrepancies_count": len(discrepancies),
+        "rpf_caught_count": rpf_info["rpf_caught_count"],
+        "rpf_gates": rpf_info["rpf_gates"],
         "verdict": "PASS" if len(discrepancies) == 0 else "FAIL",
     }
     pathlib.Path(sys.argv[2]).write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")

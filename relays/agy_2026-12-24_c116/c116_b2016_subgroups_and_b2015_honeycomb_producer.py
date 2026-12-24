@@ -18,10 +18,9 @@ import json
 import math
 import pathlib
 import sys
-import time
 
 import sympy as sp
-from sympy.polys.domains import GF, ZZ
+from sympy.polys.domains import ZZ
 from sympy.polys.matrices import DomainMatrix
 
 
@@ -968,17 +967,6 @@ def run_e2_subgroups():
 
 
 # ---------------------------------------------------------------------------
-# E3: Exact Algebraic Proof of B2015 R2 at mod 243
-# ---------------------------------------------------------------------------
-
-G_NEW_V_COEFFS = [
-    1, -63, 1809, -31359, 366453, -3053187, 18711432, -85809456,
-    296843940, -775628381, 1524253446, -2231533503, 2396964081,
-    -1846648809, 986438304, -346325130, 72709677, -7444224, 180361,
-]
-
-
-# ---------------------------------------------------------------------------
 # E4: Maximal Honeycomb Quotient M_ab, Exact Z[x] mod-625 Proof, & Bloch Law
 # ---------------------------------------------------------------------------
 
@@ -1208,7 +1196,7 @@ def main():
         "score": "0 of 19",
         "E2_subgroup_lattice_and_intertwining": e2,
         "E4_honeycomb_quotient_and_cusp_bridge": e4,
-        "controls_ok": True,
+        "controls_ok": bool(pf3 and pf5),
     }
     ast_floats, json_floats, _ = ast_and_json_audit(pathlib.Path(__file__), payload)
     assert ast_floats == 0 and json_floats == 0
