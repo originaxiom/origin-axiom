@@ -13,6 +13,9 @@ together with the generation?
   generations of the same hand, agy-002's M116). **All of SU(5) gauged.**
 - T in SU(5)'s centre, a choice among four: two are consistent, and they are mirror images. (They are also where the leading energy at the cusp is lowest, B2057; nothing here rests on that.)
 - One of the three parities, on the fibre. On larger runs there are other backgrounds with the same outcome (section 6).
+- *[Added 2026-12-24, agy-002's M118, harvest row 2164: the list was two short.]* **That what sits on the fibre has the type 3 + 2.** With T in the centre nothing in the background remembers level five's own parity, and SU(5) has two other classes of order two with determinant one: none at all, and 4 + 1. On the smallest run 17 of the 20 backgrounds are others. This page
+  takes level five's own parity (B1951) and puts it there; the older road did not have to say so.
+- *[Added the same day.]* **That only runs which leave the cube unturned are taken.** Section 7 said that this is not derived; it belongs in this list.
 - **No continuous number.** For section 5 only: the generations on the weave's triplet (I-31, unearned).
 
 ## Seen first
@@ -53,7 +56,10 @@ At the cusp are T and the longitude [a, b], and chi of a commutator is 1. So the
 ## 5. If the generations are placed on the weave's triplet
 
 The triplet is the three quaternion units, on which the fibre acts by the three parities together (I-31 reads it as the three generations, unearned). The doublet times each of them is the doublet again. **So each of Q, u, d, e and L then has three protected waves, all of one hand: the index is three,** with the parity on the fibre or without.
-The three is put in with the triplet. What is found is that nothing cancels.
+The three is put in with the triplet. What is found is that nothing cancels. *[Added 2026-12-24, M118: that holds because T acts on the three with one sign. On the run's own space the triplet is three separate bundles, and signs that differ would leave one, net. The moves' own action gives equal signs: a run that leaves the cube unturned acts on the triplet as 1.]*
+
+**One parity is the triplet, seen from one tick** (agy-002's thought, M119; exact, and new to main). On the space of three ticks a single parity is a bundle of its own. Seen from the space of one tick, which turns the three parities in a ring, it is the triplet, and three ticks act on that as 1 and in no other way. So the parity that splits strong from weak and the triplet
+are one thing at two sizes; and choosing one parity for the split makes the three unlike: one goes with it, two do not.
 
 ## 6. How many such backgrounds there are
 
@@ -93,6 +99,11 @@ premises above.
 - Anything on the neutral state. It stands on a wall, where its waves spread along the cusp down to energy 0 (M116): a neutral companion without a gap, and not nothing.
 - That there is exactly one wave for each piece on every run. The count proved is the net one; on the smallest run the wave equation shows exactly one.
 
+## The hostile reading (agy-002, M118, harvest row 2164)
+
+The theorem stands, by the seat's own construction, and its two missing inputs are in the list above. **The field that is its own conjugate** survives the parity on the fibre, on Q and L too, because the parity is real and has determinant one; it survives on the triplet as well. **In seven dimensions** nothing is left to cancel inside or on the fibre: every coefficient is even, and
+the run's space has no fixed point. **At the cusp** the question is open for the neutral state alone, which has no gap there. One condition is worth keeping: a parity with determinant -1 would break the condition on the field, so the 3 has to be the untouched part.
+
 ## What it leaves
 
-A hostile reading (M118). What the finite energy does. Whether a history has to bring the still state's frame back to count as closed.
+What the finite energy does. Whether a history has to bring the still state's frame back to count as closed.

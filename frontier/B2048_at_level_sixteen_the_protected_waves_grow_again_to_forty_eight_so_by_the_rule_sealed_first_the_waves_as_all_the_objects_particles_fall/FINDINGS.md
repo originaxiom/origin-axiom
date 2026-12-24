@@ -39,7 +39,7 @@ of rank 10, two of rank 30, twelve of rank 40. The builder finds one zero mode i
   through level 8, and t(a)^16 = 1 to 1e-11. The singlet comes from main's own table (B2038), not the builder's.
 - **The turn, by the record's solver** (`verification/turn16.py`, `turn16.json`; B2035's `dirac.smallest`, B2045's
   settings, cut 11 at rank 10): the smallest singular value at eigenvalue 0 is at most 8.5e-5 at x = 0, +-0.02 and
-  +-0.04 in all ten, the solver's floor at this rank, and the next is 0.73 to 0.76. Every one holds.
+  +-0.04 in all ten, the solver's floor at this rank, and the next is 0.71 to 0.77 *[2026-12-24, Review 99: this read 0.73 to 0.76; the kept values run from 0.709 to 0.769]*. Every one holds.
 
 ## What falls, and what stands
 
@@ -48,7 +48,7 @@ of rank 10, two of rank 30, twelve of rank 40. The builder finds one zero mode i
   both readings of the rule's third line, since the other reading counts more.
 - **Stands: the protected waves, and the law that finds them.** The mirror's sign rule picked the 24 at level 16 before
   any was solved, by two seats, and every one of the ten main recomputed holds. The rule is observed at levels 4, 8 and
-  16 and proved at none; the builder's index of the mirror is its proposed proof, and its hostile reading is out (M107).
+  16 and proved at none; the builder's index of the mirror is its proposed proof, and its hostile reading is in (M107, row 2133; since proved in B2050) *[Review 99: this read "is out"]*.
 - **Not claimed:** anything about the builder's chirality test on the Gieseking quotient, which rests on that index and
   is not main's; anything at level 16 beyond the ten; anything about data.
 

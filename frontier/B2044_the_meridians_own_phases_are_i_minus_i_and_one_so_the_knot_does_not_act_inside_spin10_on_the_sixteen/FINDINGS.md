@@ -1,5 +1,7 @@
 # B2044 — The meridian's own phases are i, -i and 1, so the knot's group does not act inside Spin(10) on the sixteen
 
+*[2026-12-24, Review 99: the title says it of every matching; this arc tested one, B2036's. The web seat's A139 (harvest row 2115, VERIFIED by main) has since shown it for every matching.]*
+
 **Verdict: PROVED for its checks** (the phases exact, from B2035's Weil representation; a fit over Spin(10)'s torus, with
 a control; data-free). Main, 2026-12-23. It answers the web seat's A136, section 4. **0 of 19.**
 

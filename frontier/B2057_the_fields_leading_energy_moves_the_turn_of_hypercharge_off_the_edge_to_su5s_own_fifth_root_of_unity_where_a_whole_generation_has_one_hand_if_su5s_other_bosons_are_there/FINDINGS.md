@@ -1,6 +1,6 @@
 # B2057 — The fields' leading energy moves the turn of hypercharge off the edge, to SU(5)'s own fifth root of unity, where a whole generation has one hand; the side is told only by SU(5)'s other bosons
 
-**Verdict: PROVED** for its exact statements (sections 1 and 2, and that 1/5 is at rest) and computed for the lowest points (section 3; every shape of the cusp tried, two powers); data-free. Main, 2026-12-24; found blind by agy-exp. **The question of P-895, by the marks sealed before any
+**Verdict: PROVED** for its exact statements (sections 1 and 2, and that 1/5 is at rest) and computed for the lowest points (section 3; six shapes of the cusp and six weights, two powers); data-free. Main, 2026-12-24; found blind by agy-exp. **The question of P-895, by the marks sealed before any
 code: IN PART.** A weave result: every run that leaves the cube unturned, none chosen. **0 of 19.**
 
 ## The question
@@ -48,7 +48,7 @@ With the power 4 the same trace is 0, and the sides stay alike. So the choice of
 | fields | lowest at |
 |---|---|
 | matter, with or without the Standard Model's bosons | 1/5 and 3/10, and their mirrors 4/5 and 7/10, equally |
-| with SU(5)'s other bosons (power 7), any weight of matter to bosons from 0.05 to 50 | **1/5 and 4/5** |
+| with SU(5)'s other bosons (power 7), six weights of matter to bosons from 0.05 to 50 | **1/5 and 4/5** |
 
 for M/L = 1/4, 1/2, 1, 2, 4 and 8 alike (`verification/edge_energy.py`). By the marks: **in part.**
 

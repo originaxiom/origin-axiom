@@ -6,7 +6,7 @@ confirmed by agy-002 (M115, harvest row 2157: 25 orbits of its own, no exception
 ## What is put in
 
 The moves L, R and the swap P on two records, and nothing else. A closed run is counted once, or by the number of readings it leaves in place, which the
-moves give themselves. That the swap is a move is still open in GENESIS (GM5c). Two signs are free and touch no comparison: one for P,
+moves give themselves. One premise is assumed; the next paragraph says which *[2026-12-24, Review 99]*. Two signs are free and touch no comparison: one for P,
 one for L and R together.
 
 **The premise, put right 2026-12-24 (S308a).** No bare swap is used: in every run each swap follows an add, so the runs are words in L and the tick F = L P, add then exchange. That the tick is an act is carried in GENESIS since v1.65 (the author's word of 2026-11-11, P-771), and that an act may be undone is adopted there (GM5b, v1.48); together they give the swap itself, P = L^-1 F. So what is assumed is the tick as an act, which is the principle's own rule a -> ab, b -> a. *[Corrected the same day, agy-002's M117, harvest row 2161: this does not close GM5c. Its status there is OPEN and both branches are carried; this line stands on the branch in which the tick is an act. The seat also shows that every run of the family is, up to exchanging L with R, a positive word in L and F with an odd number of F.]*
@@ -54,7 +54,7 @@ real swings. QED
 ## 3. The slowest rate is the same at every level
 
 **On every orbit of readings, on every leaf, modulo every N, W* W has only the eigenvalues 0 and 3** (on a reading that L^-1 R fixes, only 3: M115)**.** So W is sqrt3 times a partial isometry, its slowest
-rate per move is exactly sqrt3/2, and the constant reading carries it, with the turn of section 1.
+rate per move is exactly sqrt3/2, and the reading that is constant on the orbit, which every orbit has, carries it, with the turn of section 1.
 
 *Proof.* W* W = 2 + K + K*, with K the action of L^-1 R. As a matrix L^-1 R has cube -1: on readings that is nothing, and on the doublet it is -1. So
 K K K = -1, the eigenvalues of K are -1 and e(+-1/6), and K + K* is -2 or 1. The constant reading times the doublet has the eigenvalues sqrt2 +- i, of

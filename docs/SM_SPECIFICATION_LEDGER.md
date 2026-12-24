@@ -910,8 +910,9 @@ ledger's rows.*
   group. Its sixteen kin read as a generation cost one more choice (B2036, B2044). The protected waves read as the particles fell (B2048), and their number has no last level
   (B2052): no number of generations comes from them.
 - **Matter of one hand (table A2: every field a left-handed Weyl fermion).** This is the row the last arcs bear on. With a gauge group put in by hand, one-handed waves
-  of one knot stand free of anomalies in E8 alone (B2051, with three qualifications). With no knot picked, a closed run of moves with an odd number of swaps carries a one-handed wave
-  or none (B2053), and all runs together, each by its own length, have a hand (B2055), given that the swap is a legal move. None of these waves is shown to be matter. Whether that
-  hand can stand in for the choice of one half of the exterior algebra (B1952) is asked (P-894).
+  of one knot stand free of anomalies in E8 alone (B2051, with three qualifications) [2026-12-24, Review 99: for one wave as background, and for embeddings by roots of one length]. With no knot picked, a closed run of moves with an odd number of swaps carries a one-handed wave
+  or none (B2053), and all runs together, each by its own length, have a hand (B2055), given that the tick, add then exchange, is an act [2026-12-24, Review 99: this read "that the swap is a legal move"; no bare swap is used, and the status of GM5c stays OPEN]. None of these waves is shown to be matter. Whether that
+  hand can stand in for the choice of one half of the exterior algebra (B1952) was asked (P-894) [2026-12-24, Review 99: and answered in part, B2056: the bit decides between one copy and two. On the runs that leave the cube unturned the Standard Model's group and one whole
+  generation of one hand, net, stand together (B2058), with the matter put in; it cannot be the forces' own (B2059)].
 - **Reviews 94 to 98 (B2024, B2026–B2028, B2043)** and the listening arc B2025 change no row.
 - **What this does not supply.** Any of the nineteen, still.

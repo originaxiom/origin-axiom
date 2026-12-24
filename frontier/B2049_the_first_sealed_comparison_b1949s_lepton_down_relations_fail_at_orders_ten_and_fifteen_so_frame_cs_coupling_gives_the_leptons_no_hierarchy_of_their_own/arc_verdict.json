@@ -22,6 +22,6 @@
   "reach": "single",
   "hypotheses": "the rule as sealed (a band of a factor of 2 with the data's uncertainty in quadrature); m_s/m_d read as the Review's printed range 17 to 22; no held-out target read"
  },
- "claim_one_line": "THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons have no hierarchy of their own at levels 5 to 30",
+ "claim_one_line": "THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons do not get the hierarchy the data show at levels 5 to 30 [2026-12-24, Review 99: this read 'have no hierarchy of their own'; at levels divisible by 3 they have one, and it fails]",
  "weave_or_thread": "the weave (the points of a level, as B1949)"
 }

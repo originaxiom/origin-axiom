@@ -1,8 +1,8 @@
 # B2051 — The anomaly test on the Gieseking quotient: no classical gauge group carries one-handed waves by itself; the rank-four wave does in E8 alone, and leaves Spin(10) with a 16
 
 **Verdict: PROVED** (a lemma, a theorem on the classical groups, and a finite table for the exceptional ones; all of it
-conditional on what the next section puts in; data-free). Main, 2026-12-24. The tables and the theorem of section 2 are not
-yet checked by another seat (card M113); what is, is named under Checked. **0 of 19.**
+conditional on what the next section puts in; data-free). Main, 2026-12-24. The tables and the theorem of section 2 were
+recomputed by agy-002 with its own code (M113; the foot of this page) *[2026-12-24, Review 99: this read "not yet checked by another seat"]*. **0 of 19.**
 
 This is P-892 (b), the step the builder named after its chirality test (harvest row 2142): say which gauge group acts and
 why, then ask which waves cancel.
@@ -142,7 +142,7 @@ with the same hand. Counted as the builder counts, one field to one bundle, it c
 
 ## What it leaves
 
-A hostile reading and a second computation (agy-002, M113); the seven-dimensional question (the web seat, M139); the backgrounds
+The hostile reading (M113) and the seven-dimensional question (A150) are in, at the foot of this page *[Review 99]*. Open: the backgrounds
 in E8 not covered here; and what, if anything, on the object's side stands for the gauge group.
 
 ## Added 2026-12-24: the hostile reading, and the seven-dimensional question

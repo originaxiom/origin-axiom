@@ -34,3 +34,10 @@ def test_the_signs_at_random_places():
 def test_the_output():
     t = (HERE / "forces_own_out.txt").read_text(); assert len(re.findall(r"free of anomalies: 0$", t, re.M)) == 30 and "29 groups, 607282 positions, free of anomalies: 0" in t
     assert "the 16 of Spin(10) yes, 10 + 5bar of SU(5) yes, 10 + 5 of SU(5) no, 10 alone no" in t
+
+
+def test_the_three_lines_for_every_rank():
+    """agy-exp's M94: beta(t) (beta(t)^2 - 1/4) is negative for every field that stands, so the two sums cannot both vanish; main's own code, exact"""
+    import subprocess, sys, pathlib
+    here = pathlib.Path(__file__).resolve().parent; r = subprocess.run([sys.executable, "-B", str(here / "any_rank.py")], capture_output=True, text=True, timeout=300)
+    assert r.returncode == 0 and r.stdout == (here / "any_rank_out.txt").read_text(encoding="utf-8") and "0 have both sums 0" in r.stdout and "the sum is negative at each" in r.stdout

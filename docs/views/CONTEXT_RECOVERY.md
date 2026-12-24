@@ -26,8 +26,10 @@ hypercharge between 1/6 and 1/4 of the circle one whole generation has one hand,
 order toward the cusp the fields' energy, if all of SU(5)'s forces are there, carries the turn to 1/5, SU(5)'s own fifth root of unity, where the
 generation is whole (B2057; the finite part is not known, P-898). **There the split can stand too (B2058):** on every run that leaves the cube unturned the
 fibre can carry it by one of the three parities of the counts, and the Standard Model's group and one whole generation of one hand stand together with no
-continuous phase. The smallest such run is the tick done three times. Three generations are still put in, and so is matter itself (B2059). **Next:** a hostile
-reading of B2058, and what a history has to bring back to count as closed.
+continuous phase. The smallest such run is the tick done three times. Two things in it were not counted at first and are now: that what sits on
+the fibre is the split 3 + 2 and no other, and that only such runs are taken. Three generations are still put in, and so is matter itself: no compact group's own
+fermions can be it (B2059, a theorem). **Next:** where a three could come from with no run picked (P-900, sealed and asked blind); the finite part of the energy; what a
+history has to bring back to count as closed.
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -35,14 +37,14 @@ reading of B2058, and what a history has to bring back to count as closed.
    1 + 5 + 10. Given one reading, that these are a generation's states, keeping the wave and commuting with the meridian's bare permutation leaves the Standard Model's group.
    With the meridian's own phases it is not in Spin(10) under that reading, so the step costs one more choice (B2044); in fact no matching puts the knot's true action there, and the true meridian has five different eigenvalues on the five, so only a torus commutes with it (A139, verified). The other reading, that the protected waves are the particles, stood at level four by a rule fixed first (B2045: six protected waves, two families of three) and fell at level
    sixteen by the same rule: the count goes one, six, twenty-four, forty-eight (B2046, B2048), so the protected waves
-   are not, all together, the particles; they sit where the mirror's sign rule puts them, a law seen at three levels and
-   proved at none; only with it could it stand in place of the level's postulate and most of the four bits. The independent, blind computation is made and agrees, the flow's size included (its first value carried a sign slip of its own); the hostile reading is made (above). Next: what, if anything, selects one level; and the mirror's sign rule as a theorem. A second wave, in the family doublet, is known in closed form too
+   are not, all together, the particles; they sit where the mirror's sign rule puts them, a law seen at three levels
+   and since proved (B2050); it could not stand in place of the level's postulate, since the waves have no last level (B2052). The independent, blind computation is made and agrees, the flow's size included (its first value carried a sign slip of its own); the hostile reading is made (above). Nothing more is asked on this one knot (the direction above). A second wave, in the family doublet, is known in closed form too
    (B2040); three kinds beside the neutral one are possible, and all three exist (B2042). At the next level eight of 140 bundles carry waves, ten in all,
    six of them of the two known kinds. The waves of sqrt2 and sqrt6 exist too, at deeper levels, and four of the level-4 waves, the
    family triplet's two among them, come from no Hecke character of any extension a level of 2 and 3 allows (B2041, B2042): they are half-integral-weight
-   lifts of the elliptic curve 24a over Q(sqrt-3), whose central L-values sit in their coefficients (B2047, found blind too). Then the couplings between the waves on the figure-eight itself, where no modulus enters.
-3. **The action** (roadmap step 3). In the one case solved exactly, the wave's, one charge cannot rest on a flat background and a balanced set, such as a full generation, can (B2037). Next: the magnetic
-   equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
+   lifts of the elliptic curve 24a over Q(sqrt-3), whose central L-values sit in their coefficients (B2047, found blind too). The couplings between the waves on one knot are left where they are.
+3. **The action** (roadmap step 3). In the one case solved exactly, the wave's, one charge cannot rest on a flat background and a balanced set, such as a full generation, can (B2037). What comes next here waits for a
+   space that nobody picked; until then it is the magnetic equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
 4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
    operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
 5. **The sizes:** find what fixes the height of the modulus, or a number that needs none (item 2), or prove that nothing in the stated class does.
@@ -54,25 +56,26 @@ reading of B2058, and what a history has to bring back to count as closed.
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1756 |
-| … PROVED | 1246 |
+| arcs with a verdict file | 1757 |
+| … PROVED | 1247 |
 | … NEGATIVE | 391 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 899 |
-| … “QUEUED” | 315 |
+| register points | 900 |
+| … “QUEUED” | 316 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 564 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2163 |
+| harvest rows (the last number) | 2168 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2059 | NEGATIVE | “MATTER IS NOT THE FORCES' OWN (NEGATIVE, PROVISIONAL until a second computation is in; exact; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net…” |
+| B2060 | PROVED | “REVIEW 99 ENTERED: EIGHT OF NINE PLANTS CAUGHT, AND EIGHTEEN FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 850bc8eab..9eab2b95f; the plant missed is a ratio in the specification ledger; most of…” |
+| B2059 | NEGATIVE | “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the se…” |
 | B2058 | PROVED | “ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-…” |
 | B2057 | PROVED | “AT THE LEADING ORDER TOWARD THE CUSP THE FIELDS' ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY [scoped 2026-12-24, agy-002's M117: the finite part, which the usual regularisation…” |
 | B2056 | PROVED | “ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of one half'; the bit now decides between one copy a…” |
@@ -83,14 +86,14 @@ reading of B2058, and what a history has to bring back to count as closed.
 | B2051 | PROVED | “THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their cusps' angles, and two protected waves have none…” |
 | B2050 | PROVED | “THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on the zero modes has trace -S/2, S the sum of the cus…” |
 | B2049 | NEGATIVE | “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.10…” |
-| B2048 | NEGATIVE | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 119)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 120)
 
+- **P-900** (LEAD, 2026-12-24) — “WHERE CAN A THREE COME FROM? The author's question of this date, in plain words: the source of the three generations. On the new line: a phase laid over all the runs that leave the cube unturned at o…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
@@ -130,10 +133,10 @@ reading of B2058, and what a history has to bring back to count as closed.
 - **P-704** (LEAD, 2026-11-05) — “A LEAD FOR THE BANG PROGRAMME (P-694) FROM THE AGY EXPLORER's NARRATIVE, the one part with ground on record: B1813's two clocks — the discrete move clock (s = 0, avoiding the cusp) and the smooth geo…”
 - **P-694** (LEAD, 2026-11-05) — “THE BANG AS THE PROGRAMME'S OWN PROCESS (the owner, 2026-11-05: 'Id like to know how what we wrongly call "bigbank" emerges from our program … the dance of notnothing the core principle to our realit…”
 - **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
-- **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
 
 ## The last landings (CHANGELOG)
 
+- “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
 - “S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)”
 - “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
 - “S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)”
@@ -141,11 +144,10 @@ reading of B2058, and what a history has to bring back to count as closed.
 - “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
 - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
 - “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
-- “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S308b, with B2058 (PROVED) and B2059 (NEGATIVE), no thread chosen).** On every closed run with an odd number of swaps that leaves the cube unturned, the shared fibre can carry the split 3 + 2 by one of the three parities of the counts: the Standard Model's group and one whole generation of one hand stand together, with no continuous phase, and the cusp does not see the split. The smallest such run is the tick done three times. Sealed first; found blind by a second seat, which adds the exact count on every run. Put in: level five, all of SU(5) gauged, the exterior algebra, the tick as an act (open in the foundations), the common point, a wave with spin, the step to four d…”
+“LATEST (2026-12-24, S308d, with B2060, Review 99).** Eight of nine planted faults caught; eighteen faults in main's own record mended, most of them a correction that had not reached the pages that quote it. B2058 has been read hostilely and stands, with two more things on its list of what is put in. B2059 is a theorem now: no compact group's own fermions can be the matter, in three lines found by a second seat. Every seat has been given time to think on its own, and two have sent what came of it: one parity on the space of three ticks is the triplet on the space of one. Next on the line that picks no knot: where a three can come from (P-900, sealed and asked blind).”
 
 ## Completeness (nothing skipped silently)
 

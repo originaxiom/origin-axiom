@@ -890,3 +890,15 @@ Touched at Review 98 (its anchor `850bc8eab`). **The window (`9731bb07e` to `850
   all corrected and dated.
 
 Nothing is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-24 (Review 99)
+
+Touched at Review 99 (its anchor `9eab2b95f`). **The window (`850bc8eab` to `9eab2b95f`) holds:**
+- the end of the one-knot line: the waves of the figure-eight counted to level 16, read as particles, and that reading fallen by its own rule (B2045 to B2048); the mirror's index as a theorem (B2050); one group, E8, for one wave (B2051); and that the waves have no last level (B2052);
+- the first comparison with data, its rule sealed before the look: failed, as foreseen (B2049);
+- the author's direction of 2026-12-24, that no knot is chosen (P-893), and what came of it in one day: the hand that comes with the swap on every closed run (B2053), size by size (B2054) and all together (B2055), on the older road's states (B2056), and the fields' leading energy (B2057);
+- **Review 99 (B2060):** three cold readers caught eight of nine planted faults and found eighteen in the recent record, most of them one fault, a correction that had not reached the pages that quote it.
+
+After the window: the Standard Model's group and one whole generation of one hand stand together on the runs that leave the cube unturned (B2058), and matter is not the forces' own, in any compact group (B2059).
+
+Nothing beyond that one sealed comparison is compared with data. 0 of 19.

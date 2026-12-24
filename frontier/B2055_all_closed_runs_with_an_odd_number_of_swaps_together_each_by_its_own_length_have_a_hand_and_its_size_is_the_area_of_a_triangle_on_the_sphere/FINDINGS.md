@@ -32,8 +32,9 @@ the eigenvalues exp(+-i A) and -1 acts as -1, irreducible on determinant 1; the 
 two-component fields with values in rho. On a mirror the field obeys tau psi = psi, tau = gamma_t x (v . sigma): the swap and its conjugates act by three unit
 directions v_1, v_2, v_3 with products 0 (at the corner pi/2), -1/2 (at pi/3) and -cos A (at the cusp).
 
-**Where D lives** *[added 2026-12-24, M115]*: on the half plane itself, on smooth fields that transform by rho under GL(2, Z). There it is self-adjoint with no choice left, since the half plane is complete. Read on the bare
-triangle, with the three mirror conditions only, the corner pi/2 would leave a choice: fields that grow like r^(-1/2) there are square-integrable. They are not smooth on the half plane.
+**Where D lives** *[added 2026-12-24, M115]*: on the half plane itself, on smooth fields that transform by rho under GL(2, Z). There it is self-adjoint with no choice left, since the half plane is complete. On the bare triangle the three mirror conditions alone fix it as
+well. *[Corrected 2026-12-24, the web seat's A153 (harvest row 2162): this said that the corner pi/2 would leave a choice, fields like r^(-1/2), after agy-002's M115. It does not: the reflections continue a field round the corner to a single-valued one, so its exponents there are whole numbers, and r^(-1) is not square-integrable. Redone by main,
+`verification/corner_exponents.py`: at -1/2 the conditions are far from singular, least singular value 1.08, at both signs.]*
 
 ## The statements
 
@@ -81,7 +82,7 @@ After the turn, the operators D_A have one domain and differ by a term B_A of or
 
 1. *y is bounded by D.* In the cusp D D = -a a - b b +- gamma_1 gamma_2 b, with a = y d_y - 1/2 and b = y d_x both antisymmetric. So |D psi|^2 >= |b psi|^2 - |psi| |b psi| >= |b psi|^2 / 2 - |psi|^2 / 2. Across the cusp the twisted conditions leave no
    frequency 0, so |y psi| <= C |b psi|. Hence |y psi| <= C' (|D psi| + |psi|), and the spectrum is discrete.
-2. *So the family is analytic.* B_A - B_A' is at most C |A - A'| y, small against D for A' near A: D_A is self-adjoint on the one domain and analytic in A (Kato, type A). Its eigenvalues can be numbered so that each is analytic, with derivative
+2. *[At the end A = 5 pi/6 the directions move like the square root of the distance: there s = sqrt(5 pi/6 - A) takes the place of A in this step (A153).]* *So the family is analytic.* B_A - B_A' is at most C |A - A'| y, small against D for A' near A: D_A is self-adjoint on the one domain and analytic in A (Kato, type A). Its eigenvalues can be numbered so that each is analytic, with derivative
    (psi_n, D' psi_n), and |lambda_n'| <= C (|lambda_n| + 1). Over a short interval of A no |lambda_n| + 1 changes by more than a fixed factor.
 3. *So the sums may be differentiated term by term:* d/dA of the sum of lambda exp(-t lambda^2) is the sum of lambda' (1 - 2 t lambda^2) exp(-t lambda^2), which converges uniformly in A, and equals (1 + 2 t d/dt) h(t), h(t) = Tr D' exp(-t D^2).
 4. *Then eta.* For Re s > 2, and then by continuation to s = 0: with no eigenvalue 0, integrating t^((s-1)/2) (1 + 2 t d/dt) h by parts gives d eta(s)/dA = -s / Gamma((s+1)/2) times the integral of t^((s-1)/2) h(t). Step 2 of the proof says h = c t^(-1/2) plus smaller powers: from the mirrors

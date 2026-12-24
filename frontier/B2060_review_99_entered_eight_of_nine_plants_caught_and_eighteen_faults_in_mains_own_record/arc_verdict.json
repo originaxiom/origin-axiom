@@ -1,0 +1,23 @@
+{
+ "id": "B2060",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2043"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 850bc8eab..9eab2b95f",
+  "object": "the window's code, queue files and tests, the living documents, and B2044 to B2057, read by three cold readers with nine sealed plants",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the rest of the window not read"
+ },
+ "claim_one_line": "REVIEW 99 ENTERED: EIGHT OF NINE PLANTS CAUGHT, AND EIGHTEEN FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 850bc8eab..9eab2b95f; the plant missed is a ratio in the specification ledger; most of main's own faults are one fault, a correction that did not travel to the pages that quote it; four of them are titles or one-line claims that outlived their correction; eight items to the builder. 0 of 19.",
+ "weave_or_thread": "thread (m004)"
+}

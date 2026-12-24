@@ -1,5 +1,7 @@
 # B2049 — The first sealed comparison: B1949's lepton–down relations fail at orders ten and fifteen, so frame C's coupling gives the leptons no hierarchy of their own
 
+*[2026-12-24, Review 99: read the title's last clause as "does not give the leptons the hierarchy they have". At levels divisible by 3 the coupling does give them one of their own, and it is the wrong one; see "What the wall teaches".]*
+
 **Verdict: NEGATIVE** (a comparison with data, by a rule sealed before the look; the record's first under P-862's step 3).
 At the author's word of 2026-12-23 the comparison step was brought forward. Its rule was written by main without reading
 any measured number, accepted by the author, sealed in S307q (`36c3e4a4b`, SHA-256 `ad47f180…aad0d2`) and published in
@@ -43,9 +45,9 @@ is read, and each factor is a ratio within one sector, so no scale is chosen.
 
 ## What the wall teaches
 
-Within frame C's coupling, the leptons cannot have a hierarchy of their own at any level studied: at levels not divisible
+Within frame C's coupling, the leptons do not get the hierarchy the data show at any level studied *[2026-12-24, Review 99: this read "cannot have a hierarchy of their own", which is false at levels divisible by 3]*. At levels not divisible
 by 3 they share the down quarks' exponents exactly and the level changes only an order-one factor (B1949), and none of
-those factors comes near the split the data show. The lepton–down split asks for a different coupling, which is the
+those factors comes near the split the data show; at levels divisible by 3 they are more hierarchical than the down quarks, and at order 15 that misses by more than any of the others. The lepton–down split asks for a different coupling, which is the
 dictionary question; B2034 found the same from another side. The record's first comparison closes a door it expected to
 be closed, and it shows the procedure holding: the rule fixed and accepted first, the held-out targets untouched, the
 look made by a seat that did not write the rule.

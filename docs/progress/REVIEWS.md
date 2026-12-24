@@ -9947,11 +9947,11 @@ The plant ledger is not read.
   numerical"), left as found.
 
 ### Action items (Review 98)
-- [ ] R98-1: harvest_debt's check of disabled remotes is run by its test, not by the gate's own run: wire it in, or say it is the test's only (owner: the builder, then cc to land; source: B2043, reader A)
-- [ ] R98-2: style.log_ticks gives 9 ticks over 14 decades against LOG_TICKS = 8 (owner: the builder, then cc to land; source: B2043, reader A)
-- [ ] R98-3: test_review97_m131's last assertion's comment says it reads an entry from the file, and it does not (owner: the builder, then cc to land; source: B2043, reader A)
+- [x] R98-1: [done: the builder's M134, landed at S307g, 2026-12-23; CHANGELOG, "R98-1"; closed at Review 99] harvest_debt's check of disabled remotes is run by its test, not by the gate's own run: wire it in, or say it is the test's only (owner: the builder, then cc to land; source: B2043, reader A)
+- [x] R98-2: [done with it; CHANGELOG, "R98-2"; closed at Review 99] style.log_ticks gives 9 ticks over 14 decades against LOG_TICKS = 8 (owner: the builder, then cc to land; source: B2043, reader A)
+- [x] R98-3: [done with it; CHANGELOG, "R98-3"; closed at Review 99] test_review97_m131's last assertion's comment says it reads an entry from the file, and it does not (owner: the builder, then cc to land; source: B2043, reader A)
 - [x] R98-4: main's corrections to its own record, twenty, each dated (owner: cc; source: B2043, readers A, B and C)
-- [ ] R98-5: queue/SETTLEMENTS.json keeps an entry that names main as the settler of its own card Q0006, withdrawn at 0722beb49; it moves nothing and stays as found unless the file's rule says otherwise (owner: cc; source: B2043, reader A)
+- [x] R98-5: [decided at Review 99: it stays as found. The card was withdrawn, so the entry moves nothing; the file's own note keeps the rule that main does not settle its own cards] queue/SETTLEMENTS.json keeps an entry that names main as the settler of its own card Q0006, withdrawn at 0722beb49; it moves nothing and stays as found unless the file's rule says otherwise (owner: cc; source: B2043, reader A)
 
 **anchor-commit: `850bc8eab`**
 
@@ -9977,3 +9977,34 @@ Opened at the gate's refusal, the 34th landing since Review 98's anchor `850bc8e
 - C: B2044 to B2057, the window's arcs, with the seeded sample to be read in full.
 
 The plant ledger is not read.
+
+## Review 99 (entered 2026-12-24; B2060)
+
+- **held head:** `9eab2b95f`
+- **plants, SHA-256:** `76f019885c72c9432c9dc4506ac4333cced187343b110dbc185818def6b71eaf`
+
+## In one minute
+- **Late:** opened when the gate refused a push, at the 34th landing since Review 98's anchor.
+- **The readers:** three sessions of main's own model family that wrote none of it read a git-archive copy of `9eab2b95f` in three folders, with nine planted faults. **Eight of nine were caught.** The one missed is a ratio in the specification ledger, in a note its reader had named among the parts compared and found right.
+- **Main's own, corrected (eighteen):** the path page's stale steps on one knot; the specification ledger's newest note; the count's draft against its own bracket; B2053's theorem without its restriction, B2051's without its range, and B2042's precision in the registry and the law map; B2049's "at any level"; B2056's title, verdict and one sum; B2057's "every shape" and "every weight"; B2048's
+  range and a reading called out that was in; B2044's title; B2051's "not yet checked", twice; the premise in the verdicts of B2053 to B2055, and two pages with the old sentence beside the new; an output of main's that was not kept.
+- **What they are:** mostly one fault, a correction that did not travel to the pages that quote it. Four of them are titles or one-line claims that outlived their correction.
+- **To the builder (M154):** R99-1 to R99-8.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `850bc8eab` to the held head, 33 commits on the first-parent line;
+- arcs with a verdict: 15 (B2043 to B2057); the seeded sample, B2047, B2048, B2052, B2056 and B2057, read in full by reader C among the fourteen it read;
+- 62 gates, each named by a test; no seal of the window with a defect; no hit for a claim of outside verification in 4427 added lines.
+
+### Action items (Review 99)
+- [ ] R99-1: banking.py keeps a verdict whose rerun could not happen (HEAVY) and never runs it again (owner: the builder, then cc to land; source: B2060, reader A)
+- [ ] R99-2: plants.py's pattern for a peer note misses "extended, post hoc" (owner: the builder, then cc to land; source: B2060, reader A)
+- [ ] R99-3: banking.py lets "below" stand before a number that is not a bound (owner: the builder, then cc to land; source: B2060, reader A)
+- [ ] R99-4: a correction that only rounds is accepted; the README asks for one bound at least, main means it to be allowed (owner: the builder, then cc to land; source: B2060, reader A)
+- [ ] R99-5: test_queue_settlements' last test never checks the note once the list has an entry (owner: the builder, then cc to land; source: B2060, reader A)
+- [ ] R99-6: listen.py's reminder falls on fixed marks and not after it was last shown (owner: the builder, then cc to land; source: B2060, reader A)
+- [ ] R99-7: four queue tools take a following flag as a flag's value (owner: the builder, then cc to land; source: B2060, reader A)
+- [ ] R99-8: plants.py's docstring gives the round's old interval (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-9: main's corrections to its own record, eighteen, each dated (owner: cc; source: B2060, readers B and C)
+
+**anchor-commit: `9eab2b95f`**

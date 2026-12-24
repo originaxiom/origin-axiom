@@ -22409,3 +22409,15 @@ check those flows by two routes.
 The steps that changed this work most did not come from a list of tasks. They came when somebody stopped and looked at the whole of it again. From today everyone who works on it has that time as a matter of course, without being told when or about what.
 
 0 of 19.
+
+## 2026-12-24 — Three readers, and two seats that stopped to think (S308d)
+
+**The readers.** Three readers who had written none of it went through our last thirty steps. We had hidden nine mistakes for them; they found eight, and eighteen of our own. Nearly all of ours were the same mistake: we had corrected something in one place and left the old sentence standing where it was quoted.
+
+**A list that became a reason.** We had tried 607 282 cases to see whether matter could come from the forces themselves, and it never could. Another seat found why, in three lines, for forces of any kind. It is now a theorem.
+
+**Two pages of thought.** We asked nobody for anything, only gave everyone time. Within minutes one of them saw that two things we kept on separate pages are one: the odds and evens that part the strong force from the weak, and the family of three we had been putting in by hand, are the same thing looked at over three ticks and over one.
+
+That leaves the question of where the three comes from. We have written an answer down and sealed it, and asked someone else without showing it.
+
+0 of 19.

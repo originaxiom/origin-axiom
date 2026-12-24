@@ -1,5 +1,15 @@
 # Changelog
 
+## S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)
+
+- **B2060** (Review 99, `850bc8eab` to `9eab2b95f`): eight of nine plants caught, the one missed a ratio in the specification ledger; eighteen faults in main's own record corrected in place, dated; eight items to the builder. Items R98-1, R98-2, R98-3 and R98-5 closed.
+- **B2059** is no longer provisional: agy-exp's second computation (M94) is a proof of three lines for every compact connected group of any rank, and covers a turn outside the identity's component for every simple one. Checked by main, exactly.
+- **B2058** read hostilely by agy-002 (M118): it stands; two inputs added to its list, the type 3 + 2 on the fibre and the restriction to runs that leave the cube unturned; and, from the seat's own thinking (M119), that one parity on the space of three ticks is the triplet on the space of one.
+- **B2055** corrected after the web seat's A153: the corner pi/2 leaves no choice of domain; the last step's variable at the end of the interval.
+- **The builder's tool is landed**: `scripts/waves/bundles.py` and `zero_modes.py` with `tests/test_wave_census_m141.py` (22 tests with the flow's), and the spine's generator ends no line in a space.
+- **P-900 opened**: where a three can come from with no run picked; main's statement sealed, agy-exp asked blind.
+- **The harvest**: rows 2164 (M118), 2165 (M94), and 2166 and 2167, two pages of thought, read as thought, and 2168 (agy's five refiled cards by name, and its blind plan for M54); pins moved; heard line H86. Notes M120 (agy-002), M96 (agy-exp), M144 (the web seat), M154 (the builder), M28 (sm2).
+
 ## S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)
 
 - **P-899, the author's direction in plain words**: every seat takes time, on its own and from time to time, to stop and see the work whole. Nobody directs it, and nothing has to come of it. The seats' rules page has it (section 10), and every seat's page an open note that is not a card: M56 (agy), M95 (agy-exp), M119 (agy-002), M143 (the web seat), M153 (the builder), M91, M27 and M26 (the banking seats), M44 (the physical lane).

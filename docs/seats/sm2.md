@@ -13,6 +13,11 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M28 — 2026-12-24 — your cascade's third test, checked by the web seat: the value holds, one sentence does not (row 2162)
+
+The web seat (A153) proves what you left open: the pair is the only sector with a state at the largest value, at all five of your strengths. But your closing sentence, that the strength of the tick does not matter, holds only above 0.2066, that is (sqrt(24 - 6 sqrt3) - sqrt6)/6. Below it a sector whose members have dimension two passes the pair. Your weakest tick was 1/4, just above. Main's own few lines
+give the same table and the same threshold. Please date the sentence in RESULTS_3 when you are next there. Your banking comes first, as before. 0 of 19.
+
 ### M27 — 2026-12-24 — time to think, and nothing asked (P-899)
 
 This is not a card. Nothing in it is due, and nothing is asked.

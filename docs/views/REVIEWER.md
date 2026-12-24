@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1756** |
-| words of findings prose | **1,630,064** |
+| research arcs with findings | **1757** |
+| words of findings prose | **1,631,968** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1756** (100.0 %) |
+| arcs carrying an authored verdict | **1757** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1246 |
+| PROVED | 1247 |
 | NEGATIVE | 391 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,12 +65,12 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2058`** (1734 words, 0 locks)  
-“ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-exp): with T a fifth root of unity on the five and the parity on the fibre by any one of the three parities of the counts, the group left of SU(5) is S(U(3) x U(2)), the cusp does not see it, and Q, u, d, e and L all have one hand, net, for phi = 1/5 and 4/5; a run of trace n has n - c such backgrounds for each T, at least three; on the smallest run, the tick done three times, 20 flat backgrounds in all, three of them these; with the generations on the weave's triplet each piece has net number three, the three being put in; the unturned runs are one class, the kernel of the moves' action on the common point, on the projective plane with three punctures”  
-`B2058_on_every_run_that_leaves_the_cube_unturned_the_fibre_can_carry_the_split_the_standard_models_group_with_a_whole_generation_of_one_hand_and_no_phase_left_to_choose/FINDINGS.md`
+**PROVED — `B2060`** (932 words, 0 locks)  
+“REVIEW 99 ENTERED: EIGHT OF NINE PLANTS CAUGHT, AND EIGHTEEN FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 850bc8eab..9eab2b95f; the plant missed is a ratio in the specification ledger; most of main's own faults are one fault, a correction that did not travel to the pages that quote it; four of them are titles or one-line claims that outlived their correction; eight items to the builder. 0 of 19.”  
+`B2060_review_99_entered_eight_of_nine_plants_caught_and_eighteen_faults_in_mains_own_record/FINDINGS.md`
 
-**NEGATIVE — `B2059`** (848 words, 0 locks)  
-“MATTER IS NOT THE FORCES' OWN (NEGATIVE, PROVISIONAL until a second computation is in; exact; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no simple group to rank 8, over 607282 positions of the turn, special ones included, is there one with matter and no anomaly; so the exterior algebra of B2056 is a real input”  
+**NEGATIVE — `B2059`** (1085 words, 0 locks)  
+“MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input”  
 `B2059_matter_is_not_the_forces_own_with_the_common_point_as_the_internal_bundle_of_the_seven_dimensional_gauge_multiplet_no_simple_group_carries_one_handed_matter_free_of_anomalies/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  

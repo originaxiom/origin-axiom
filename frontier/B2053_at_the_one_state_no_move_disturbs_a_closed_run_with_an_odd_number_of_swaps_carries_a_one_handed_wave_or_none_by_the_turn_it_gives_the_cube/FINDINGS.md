@@ -6,8 +6,8 @@ seat; the wave equation is solved directly on the six runs of sizes 1 to 4; data
 ## What is put in
 
 The moves L, R and the swap P on two records, and for each closed run the space it makes. No knot, no level, no group, no extra
-dimension, no weight. One phase is free, the turn of the meridian, and the whole circle of it is taken. One thing is still open in
-GENESIS: whether the swap is a legal move (GM5c). This arc says what holds if it is.
+dimension, no weight. One phase is free, the turn of the meridian, and the whole circle of it is taken. One thing is assumed, and its
+status in GENESIS is OPEN: the premise of the next paragraph. *[2026-12-24, Review 99: the older sentence, "whether the swap is a legal move", stood here beside its correction.]*
 
 **The premise, put right 2026-12-24 (S308a).** No bare swap is used: in every run each swap follows an add, so the runs are words in L and the tick F = L P, add then exchange. That the tick is an act is carried in GENESIS since v1.65 (the author's word of 2026-11-11, P-771), and that an act may be undone is adopted there (GM5b, v1.48); together they give the swap itself, P = L^-1 F. So what is assumed is the tick as an act, which is the principle's own rule a -> ab, b -> a. *[Corrected the same day, agy-002's M117, harvest row 2161: this does not close GM5c. Its status there is OPEN and both branches are carried; this line stands on the branch in which the tick is an act. The seat also shows that every run of the family is, up to exchanging L with R, a positive word in L and F with an odd number of F.]*
 
@@ -79,7 +79,7 @@ there is exactly one. Sizes 5 and 6 were started and stopped for want of memory;
 **The geometry each step needs** (`verification/members.py`): of the 42 closed runs up to size 8 the lift that T keeps, with T T of trace +2, is found on 40, to
 1e-13 or better; on two the search found no geometric solution. The builder's own check of fifteen runs, run again here, calls one of them, L P L L P L P,
 failed: two of its four lifts are kept, the script tests the first it lands on, and the other is the one with positive traces (the test says so; sent
-back to the builder).
+back to the builder, who has since mended it). *[2026-12-24, Review 99: main's run is kept now, `verification/builder_check_run_again_by_main.txt`; on the builder's machine all fifteen pass.]*
 
 ## Blind
 

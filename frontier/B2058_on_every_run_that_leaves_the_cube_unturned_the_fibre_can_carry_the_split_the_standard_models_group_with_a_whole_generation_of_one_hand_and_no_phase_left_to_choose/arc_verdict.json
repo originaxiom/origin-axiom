@@ -12,7 +12,8 @@
  ],
  "rests_on_seat": [],
  "cites_seat": [
-  "agy-exp's M93 (harvest row 2160): the same question answered blind, the same on every point; its count of the backgrounds on every run is taken, and checked by listing them"
+  "agy-exp's M93 (harvest row 2160): the same question answered blind, the same on every point; its count of the backgrounds on every run is taken, and checked by listing them",
+  "agy-002's M118 (harvest row 2164): the hostile reading; the theorem stands, two inputs added"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -21,7 +22,7 @@
   "frame": "flat SU(5) backgrounds, with the turn of orientation in SU(5)'s centre, on the space of every closed run with an odd number of swaps that leaves the cube unturned",
   "object": "the group they leave and the net hand of each piece of a generation",
   "reach": "class",
-  "hypotheses": "B2056's premises as corrected on 2026-12-24 (the tick as an act, GM5c's branch, OPEN there; for one copy the field its own conjugate; B2051's premises for the hand of matter); all of SU(5) gauged; for the count of three, the generations on the weave's triplet (I-31, unearned)"
+  "hypotheses": "B2056's premises as corrected on 2026-12-24 (the tick as an act, GM5c's branch, OPEN there; for one copy the field its own conjugate; B2051's premises for the hand of matter); all of SU(5) gauged; for the count of three, the generations on the weave's triplet (I-31, unearned); [added 2026-12-24, agy-002's M118] that what sits on the fibre has the type 3 + 2, level five's own parity, and not 4 + 1 or none; that only runs which leave the cube unturned are taken"
  },
  "claim_one_line": "ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-exp): with T a fifth root of unity on the five and the parity on the fibre by any one of the three parities of the counts, the group left of SU(5) is S(U(3) x U(2)), the cusp does not see it, and Q, u, d, e and L all have one hand, net, for phi = 1/5 and 4/5; a run of trace n has n - c such backgrounds for each T, at least three; on the smallest run, the tick done three times, 20 flat backgrounds in all, three of them these; with the generations on the weave's triplet each piece has net number three, the three being put in; the unturned runs are one class, the kernel of the moves' action on the common point, on the projective plane with three punctures",
  "weave_or_thread": "weave (every closed run that leaves the cube unturned, nothing chosen)"

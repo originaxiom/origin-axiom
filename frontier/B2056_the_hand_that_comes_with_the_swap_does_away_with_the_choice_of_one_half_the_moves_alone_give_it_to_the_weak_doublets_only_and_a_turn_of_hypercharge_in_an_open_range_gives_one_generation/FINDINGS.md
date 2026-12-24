@@ -1,4 +1,4 @@
-# B2056 — The hand that comes with the swap does away with the choice of one half; the moves alone give a hand to the weak doublets only; a turn of hypercharge in an open range gives one whole generation
+# B2056 — The hand that comes with the swap does away with the choice of one half [too strong, M116: the choice now decides between one copy and two]; the moves alone give a hand to the weak doublets only; a turn of hypercharge in an open range gives one whole generation
 
 **Verdict: PROVED** (four statements about every closed run with an odd number of swaps, exact; the wave equation solved on one of them, each hand read off the
 solution; data-free). Main, 2026-12-24. **The question of P-894, by the marks sealed before any code: IN PART.** A weave result: no thread is chosen. **0 of 19.**
@@ -69,7 +69,7 @@ Why the two differ: the 3 is real for these moves and the 2 is not; it is its ow
 the five), 5760 with an odd number of swaps: L has a net hand on 524, Q on 2124, the four singlets on none.
 
 **And with any one common phase:** e's T is minus nu's and d's is minus u's, on every run, because the determinant of V on the 2 is -1 for each swap. So e and nu, and d and u, have opposite hands or none. **No run gives a
-generation of one hand by the moves' own action.** All runs together (B2055's count) give nu 5/8 and e -5/8, or 1/8 and -1/8, and u and d opposite counts: the even half adds to 0.
+generation of one hand by the moves' own action.** All runs together (B2055's count) give nu 5/8 and e -5/8, or 1/8 and -1/8, and u and d opposite counts: the four singlets of the even half add to 0 *[2026-12-24, Review 99: this read "the even half adds to 0", which leaves out Q and L. The counts are B2055's 5/8 and 1/8 carried over; no script of this arc computes them]*.
 
 *The first paragraph of this section was found after the seal was opened; the second is the seal's.*
 

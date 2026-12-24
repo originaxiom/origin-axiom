@@ -19574,8 +19574,8 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 7,
-   "status": "banked",
+   "obstacle_conf": 9,
+   "status": "dead",
    "domain": "dynamics"
   },
   "B204": {
@@ -19682,6 +19682,7 @@
    "motifs": [
     "choice",
     "eisenstein",
+    "golden",
     "amphichiral_cp"
    ],
    "refs": [],
@@ -19743,14 +19744,16 @@
    "slug": "matter is not the forces own with the common point as the internal bundle of the seven dimensional gauge multiplet no simple group carries one handed matter free of anomalies",
    "motifs": [
     "action",
+    "trace_map",
+    "eisenstein",
     "golden",
     "symplectic"
    ],
    "refs": [],
    "obstacle": "gauge_dict",
-   "obstacle_conf": 14,
+   "obstacle_conf": 15,
    "status": "banked",
-   "domain": "dynamics"
+   "domain": "arithmetic"
   },
   "B205": {
    "slug": "metallic quantum trace map",
@@ -19778,6 +19781,23 @@
    "obstacle_conf": 2,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2060": {
+   "slug": "review 99 entered eight of nine plants caught and eighteen faults in mains own record",
+   "motifs": [
+    "coupling",
+    "eisenstein",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "physics"
   },
   "B206": {
    "slug": "golden spin cover e8",

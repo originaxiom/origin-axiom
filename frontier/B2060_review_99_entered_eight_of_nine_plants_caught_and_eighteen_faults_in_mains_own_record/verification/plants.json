@@ -1,0 +1,65 @@
+[
+ {
+  "folder": "A",
+  "file": "scripts/queue/banking.py",
+  "old": "if read is not None and read <= opened[0][\"at\"]:",
+  "new": "if read is not None and read >= opened[0][\"at\"]:",
+  "fault": "a route first read BEFORE the verdict opened is what stands; the comparison is turned round"
+ },
+ {
+  "folder": "A",
+  "file": "scripts/waves/flow.py",
+  "old": "return i[\"inside\"] + sum(i[\"faces\"]) / 2",
+  "new": "return i[\"inside\"] + sum(i[\"faces\"])",
+  "fault": "the half of the faces' sum, which the docstring's formula has, is lost"
+ },
+ {
+  "folder": "A",
+  "file": "queue/README.md",
+  "old": "names in no entry, 6 hours after the",
+  "new": "names in no entry, 16 hours after the",
+  "fault": "the rule is 6 hours, as the note and the schema line say below"
+ },
+ {
+  "folder": "B",
+  "file": "docs/HEARD_LEDGER.md",
+  "old": "shrinks by sqrt3/2 at every move",
+  "new": "shrinks by sqrt2/3 at every move",
+  "fault": "B2054's factor is sqrt3/2"
+ },
+ {
+  "folder": "B",
+  "file": "docs/THE_PATH.md",
+  "old": "the count goes one, six, twenty-four, forty-eight",
+  "new": "the count goes one, six, eighteen, forty-eight",
+  "fault": "the count at level 8 is 24 (B2046, B2048); 18 is the number new there"
+ },
+ {
+  "folder": "B",
+  "file": "docs/SM_SPECIFICATION_LEDGER.md",
+  "old": "in the ratio -2 to 3, and the zero point",
+  "new": "in the ratio -3 to 2, and the zero point",
+  "fault": "B2029's ratio is -2 to 3"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2056_the_hand_that_comes_with_the_swap_does_away_with_the_choice_of_one_half_the_moves_alone_give_it_to_the_weak_doublets_only_and_a_turn_of_hypercharge_in_an_open_range_gives_one_generation/FINDINGS.md",
+  "old": "| 11/40 | + | - | - | - | + | |",
+  "new": "| 11/40 | + | - | - | + | + | |",
+  "fault": "the output has e with the other hand"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2057_the_fields_leading_energy_moves_the_turn_of_hypercharge_off_the_edge_to_su5s_own_fifth_root_of_unity_where_a_whole_generation_has_one_hand_if_su5s_other_bosons_are_there/FINDINGS.md",
+  "old": "with second derivative -72 (4 pi)^2 at 1/4",
+  "new": "with second derivative -27 (4 pi)^2 at 1/4",
+  "fault": "it is -72 (4 pi)^2"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2047_the_four_bounded_waves_of_level_four_are_half_integral_weight_lifts_of_the_elliptic_curve_24a_over_q_sqrt_3_found_by_main_sealed_and_found_again_blind/FINDINGS.md",
+  "old": "twice that at 13, four times at 37",
+  "new": "twice that at 13, eight times at 37",
+  "fault": "sha127_out.txt gives four times"
+ }
+]

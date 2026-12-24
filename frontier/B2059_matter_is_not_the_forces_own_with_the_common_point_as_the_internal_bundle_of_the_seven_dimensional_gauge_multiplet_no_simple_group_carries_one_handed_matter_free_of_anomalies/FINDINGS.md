@@ -1,6 +1,6 @@
 # B2059 — Matter is not the forces' own: with the common point as the internal bundle of the seven-dimensional gauge multiplet, no simple group carries one-handed matter free of anomalies
 
-**Verdict: NEGATIVE, PROVISIONAL** until a second computation is in (asked of agy-exp, M94). Exact in every simple group to rank 8, over every position of the turn; data-free. Main, 2026-12-24. A weave result: every closed run with an odd number of swaps that leaves the cube unturned, none chosen. **0 of 19.**
+**Verdict: NEGATIVE,** a theorem since 2026-12-24: for every compact connected group of any rank, in three lines (agy-exp's, M94, harvest row 2165; checked by main), and outside the identity's component for every simple group. Main's own list, every simple group to rank 8 over every position of the turn, agrees; data-free. *[It was PROVISIONAL until that second computation.]* Main, 2026-12-24. A weave result: every closed run with an odd number of swaps that leaves the cube unturned, none chosen. **0 of 19.**
 
 ## The question (P-897), and why it was worth asking
 
@@ -27,6 +27,14 @@ theorem, whose proof uses only that the net hands are odd.
 
 The check passes the 16 of Spin(10) and the 10 + 5bar of SU(5), and refuses 10 + 5 and 10 alone.
 
+## Why, in three lines (agy-exp, M94)
+
+Move t into the closed alcove: every positive root then has 0 <= alpha(t) <= 1. A field that stands is a root beta with beta(t) between 0 and 1/2, or a negative root with beta(t) between -1 and -1/2. **Take the two sums along t itself:** the sum of beta(t)^3 less a quarter of the sum of beta(t) is the sum of beta(t) (beta(t)^2 - 1/4), and **every term of it is negative.** So the two
+cannot both vanish while anything stands. QED
+
+No list is needed, no rank and no simplicity: the one circle that T lies on, which is always gauged, is enough. **Outside the identity's component** (T with an outer automorphism): in a ring of two the hands cancel, and the roots left alone are orthogonal in SU(n), and a root system of the same kind, with the same three lines, in Spin(2n) and E6; in a ring of three, triality, none of
+the 728 patterns of signs has both sums zero. *Checked by main* (`verification/any_rank.py`): the inequality exactly at 2397 positions with matter in 47 groups to rank 12, and the 728 patterns again.
+
 ## What it means
 
 Here the forces cannot make the matter. **What B2056 puts in as matter stays put in:** it is a real input and not a doubling of something the theory has. The doublet and the condition on the field may still be seen as belonging to seven dimensions; the 32 states may not.
@@ -39,9 +47,9 @@ let such a choice sum to nothing. The exterior algebra does: that is what makes 
 ## Not claimed
 
 - Anything for a background on the fibre that does not commute with a maximal torus: there fewer fields are gauged, and the test is weaker (B2051's wave in E8 is such a case).
-- Anything for a T outside the identity's component, for runs that turn the cube, or for a group that is not simple.
+- Anything for runs that turn the cube. *[2026-12-24: T outside the identity's component and groups that are not simple stood here; M94 settles both, the first for simple groups.]*
 - That supersymmetry is or is not there. Only the fields of the multiplet were used.
 
 ## What it leaves
 
-A second computation (one short card). The fibre backgrounds not covered, if a reason to take one is ever found; none is proposed (P-893).
+The fibre backgrounds not covered, those whose own group leaves no circle free for T, if a reason to take one is ever found; none is proposed (P-893).

@@ -1,0 +1,3 @@
+identity component: 47 groups to rank 12, 2730 points of the alcove, 2397 with matter; the sum is negative at each; nearest to 0: -1.71e-02
+triality: of 728 patterns of signs, 0 have both sums 0
+an orbit of three has net hand eps(3x), an orbit of two none: checked at 997 angles

@@ -59,7 +59,7 @@ def main(write=True):
             day = date
         tag = f"**{arc}**" if arc else "—"
         vt = f" `{verd}`" if verd else ""
-        lines.append(f"- {tag}{vt} `{tf}` {('— ' + quoted(head)) if head else ''}")
+        lines.append((f"- {tag}{vt} `{tf}` {('— ' + quoted(head)) if head else ''}").rstrip())
     if not write:
         return "\n".join(lines) + "\n"
     open(os.path.join(ROOT, "docs", "views", "THE_SPINE.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
