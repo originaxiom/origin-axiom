@@ -12,9 +12,9 @@
 == 2. the elements that turn the orientation and have no length: determinant -1, trace 0. Two classes, the swap and diag(1, -1)
    84 such matrices with entries to 6; largest |trace| of rho on them: 2.7e-15
 == 3. one glide reflection of length l, by separation of variables: D_p = -i sigma_1 d/dr + sigma_2 p / cosh r, and the turn of the orientation is sigma_2 with r -> -r
-   p = 0.3: trace of (turn) h(D_p) = 0.25781783; integral of h(k) / cosh(pi (p - k)) = 0.21498809
-   p = 1.0: trace of (turn) h(D_p) = 0.63232694; integral of h(k) / cosh(pi (p - k)) = 0.48990281
-   p = 2.0: trace of (turn) h(D_p) = 0.56655285; integral of h(k) / cosh(pi (p - k)) = 0.28394447
+   p = 0.3: trace of (turn) h(D_p) = 0.21498806; integral of h(k) / cosh(pi (p - k)) = 0.21498809
+   p = 1.0: trace of (turn) h(D_p) = 0.48990274; integral of h(k) / cosh(pi (p - k)) = 0.48990281
+   p = 2.0: trace of (turn) h(D_p) = 0.28394433; integral of h(k) / cosh(pi (p - k)) = 0.28394447
    so a run of length l, repeating one of length l_0, gives trace rho . l_0 / cosh(l/2) . (1/2 pi) integral of h(k) exp(i k l) dk, constant 1 (Fourier transform of 1/cosh(pi k) is 1/cosh(l/2))
 == 4. the odd runs: cyclic words a_1 ... a_n, n odd, for the product of the L^a P
    word (3,)           |trace| 3  length 2.389526  trace of rho = -1.0000 i
@@ -34,3 +34,7 @@
    the integral to t = 1.2: -0.4575989   (to length 12 only: -0.4575989)
    the integral to t = 1.6: -0.5140792   (to length 12 only: -0.5140792)
    the integral to t = 2.0: -0.5502857   (to length 12 only: -0.5502857)
+== 6. the whole integral, and a control along a family of doublets
+   for large t the sum behaves as one term lambda exp(-t lambda^2): lambda^2 = 0.79381, with the factor 0.9996 in front; a multiplicity must be a whole number, which tests the constant in section 3
+   the integral to t = 2 and the tail of that term: -0.55029 + -0.07476 = -0.62505
+   the family: L = cos A + n1 sin A, R^-1 = cos A + n2 sin A, the axes n1, n2 at the angle that the braid relation asks for; the swap turns n1 into -n2. The common point is A = pi/4; the other sign of L is A = 3 pi/4

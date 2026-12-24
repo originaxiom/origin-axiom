@@ -75,7 +75,7 @@ e2, lam2, mult = whole(data); print("   for large t the sum behaves as one term 
 print("   the integral to t = 2 and the tail of that term: %.5f + %.5f = %.5f" % (e2, math.copysign(erfc(math.sqrt(2*lam2)), e2), e2+math.copysign(erfc(math.sqrt(2*lam2)), e2)))
 print("   the family: L = cos A + n1 sin A, R^-1 = cos A + n2 sin A, the axes n1, n2 at the angle that the braid relation asks for; the swap turns n1 into -n2. The common point is A = pi/4; the other sign of L is A = 3 pi/4")
 def fam(A):
-    ct = 1-1/(2*math.sin(A)**2); n1 = I; n2 = ct*I-math.sqrt(1-ct*ct)*J; X = math.cos(A)*E+math.sin(A)*n1; Y = math.cos(A)*E+math.sin(A)*n2; assert np.allclose(X@Y@X, Y@X@Y) and np.allclose(X@Y@X@X@Y@X, -E)
+    ct = 1/(2*math.sin(A)**2)-1; n1 = I; n2 = ct*I-math.sqrt(1-ct*ct)*J; X = math.cos(A)*E+math.sin(A)*n1; Y = math.cos(A)*E+math.sin(A)*n2; assert np.allclose(X@Y@X, Y@X@Y) and np.allclose(X@Y@X@X@Y@X, -E)
     u = (n1-n2)/math.sqrt(2-2*ct); assert np.allclose(u@X@Ai(u), Ai(Y)); return X, 1j*u
 base = [(w, t) for w, t in R if t <= int(2*math.sinh(6.0))]
 def total(A):
