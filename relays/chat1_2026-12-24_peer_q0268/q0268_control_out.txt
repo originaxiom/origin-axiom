@@ -1,1 +1,1 @@
-CONTROL: plants ['G0', 'G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7']; each planted check fails: False ({'G0': True, 'G1': True, 'G2': False, 'G3': True, 'G4': True, 'G5': True, 'G6': True, 'G7': True})
+CONTROL: plants ['G0', 'G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7']; each planted check fails: True ({'G0': True, 'G1': True, 'G2': True, 'G3': True, 'G4': True, 'G5': True, 'G6': True, 'G7': True})
