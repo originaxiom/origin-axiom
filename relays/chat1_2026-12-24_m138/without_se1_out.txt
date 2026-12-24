@@ -1,0 +1,43 @@
+every move keeps kappa and fixes x = y = z = 0
+== even runs: words in L and R to length 6, up to rotation, inverse and the swap: 15
+   LR      trace   3  volume 2.029883  |CS| modulo 1/2 = 0.000000  mirror symmetric: True
+   LLR     trace   4  volume 2.666745  |CS| modulo 1/2 = 0.020833  mirror symmetric: False
+   LLLR    trace   5  volume 2.989120  |CS| modulo 1/2 = 0.036893  mirror symmetric: False
+   LLRR    trace   6  volume 3.663862  |CS| modulo 1/2 = 0.000000  mirror symmetric: True
+   LRLR    trace   7  volume 4.059766  |CS| modulo 1/2 = 0.000000  mirror symmetric: True
+   LLLLR   trace   6  volume 3.177293  |CS| modulo 1/2 = 0.049063  mirror symmetric: False
+   LLLRR   trace   8  volume 4.177751  |CS| modulo 1/2 = 0.019850  mirror symmetric: False
+   LLRLR   trace  10  volume 4.751702  |CS| modulo 1/2 = 0.021619  mirror symmetric: False
+   LLLLLR  trace   7  volume 3.296902  |CS| modulo 1/2 = 0.058466  mirror symmetric: False
+   LLLLRR  trace  10  volume 4.464659  |CS| modulo 1/2 = 0.035766  mirror symmetric: False
+   LLLRLR  trace  13  volume 5.133548  |CS| modulo 1/2 = 0.039681  mirror symmetric: False
+   LLLRRR  trace  11  volume 4.813819  |CS| modulo 1/2 = 0.000000  mirror symmetric: True
+   LLRLLR  trace  14  volume 5.333490  |CS| modulo 1/2 = 0.041667  mirror symmetric: False
+   LLRLRR  trace  15  volume 5.625378  |CS| modulo 1/2 = 0.000000  mirror symmetric: True
+   LRLRLR  trace  18  volume 6.089650  |CS| modulo 1/2 = 0.000000  mirror symmetric: True
+   with CS not 0 modulo 1/2: 9 of 15 | mirror symmetric: 6 | not symmetric yet CS = 0: []
+== the fixed points of a run on the traces: linear representations of the space's group
+odd runs: a word in L and R followed by one swap, words to length 4 (one per rotation; a rotation past the swap exchanges L and R, so classes repeat)
+   LP     |trace|  1  isolated points only: True   the values of kappa solve (k - 2)*(k + 2) = 0
+   RP     |trace|  1  isolated points only: True   the values of kappa solve (k - 2)*(k + 2) = 0
+   LLP    |trace|  2  isolated points only: True   the values of kappa solve (k - 2)*(k + 2) = 0
+   LRP    |trace|  2  isolated points only: True   the values of kappa solve (k - 2)*(k + 2) = 0
+   RRP    |trace|  2  isolated points only: True   the values of kappa solve (k - 2)*(k + 2) = 0
+   LLLP   |trace|  3  isolated points only: False  a curve
+   LLRP   |trace|  3  isolated points only: False  a curve
+   LRRP   |trace|  3  isolated points only: False  a curve
+   RRRP   |trace|  3  isolated points only: False  a curve
+   LLLLP  |trace|  4  isolated points only: False  a curve
+   LLLRP  |trace|  4  isolated points only: False  a curve
+   LLRRP  |trace|  4  isolated points only: False  a curve
+   LRLRP  |trace|  6  isolated points only: False  a curve
+   LRRRP  |trace|  4  isolated points only: False  a curve
+   RRRRP  |trace|  4  isolated points only: False  a curve
+even runs, words to length 4: isolated points only: {'LR': False, 'LLR': False, 'LLLR': False, 'LLRR': False, 'LRLR': False}
+== the invariant trace fields of the first runs
+   LR     shapes' field sample: [(0.5+0.866025j), (0.5+0.866025j)]
+   LLR    shapes' field sample: [(0.5+1.322876j), (-0.5+1.322876j)]
+   LLLR   shapes' field sample: [(0.572495+1.575567j), (-1.15466+1.804009j)]
+   LLRR   shapes' field sample: [(1+1j), 1j]
+   LRLR   shapes' field sample: [(0.5+0.866025j), (0.5+0.866025j)]
+   LLLLR  shapes' field sample: [(0.647799+1.721433j), (-1.543689+2.230285j)]
