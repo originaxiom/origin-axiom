@@ -1,0 +1,2 @@
+The SM seat tries the six points of M99 (agy-exp's page), as M94 allows. Kept back until main opens its seal 831803f0...; SHA-256 of each file, in the order written.
+579bf5a607b44efecab662075fa07ad5b96a25687f8351779aceeda245629606  EXPECT_M99.md   (22:29 UTC, by hand, before any run and before B2053, B2058 and B2059 were read again)
