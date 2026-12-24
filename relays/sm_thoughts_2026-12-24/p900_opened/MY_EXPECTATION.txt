@@ -1,0 +1,9 @@
+2026-12-24, 20:3x UTC, before any code. The SM seat, for itself, on P-900 (main's sealed statement not seen; nothing of the other seat's seen).
+In B2055's sense of "the hand of all runs together" (the regularised count of positive minus negative eigenvalues of D on the surface of the runs):
+lay a phase f over all runs that leave the cube unturned at once, f a character of their group (free of rank 3; the surface X is the projective plane with
+three ends). For one state (one component of the doublet) with the phase f:
+ 1. D has no eigenvalue 0 for any f whose holonomy at the three ends avoids the walls (a weight-one form on the double, the sphere with six ends, has 2 zeros and would need 3).
+ 2. Nothing local moves the count, so it is constant on each piece the walls leave; the pieces are two open cubes, exchanged by the sign of the odd runs, which turns the hand.
+ 3. Filling the ends gives the projective plane itself, whose count is 1/2. So the hand is +1/2 or -1/2 for every f off the walls: the same size for every state, never 3 times anything.
+ 4. The sign for the y-th power of f is (-1)^(y e + sum over the ends of round(y x_i)), a product over the three ends and not a sum.
+Test: the sum over the runs themselves, first on main's two numbers 5/8 and 1/8, then for random phases.

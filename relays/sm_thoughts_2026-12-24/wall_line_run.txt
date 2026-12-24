@@ -1,0 +1,2 @@
+consistent means that the five net numbers are equal (entries to 2)
+20000 random collections of 1 to 9 copies: L(1) = -Q(3) and e(1) = d(3) in all; 71 consistent on the run and on the run done three times, and nothing stands on any of them

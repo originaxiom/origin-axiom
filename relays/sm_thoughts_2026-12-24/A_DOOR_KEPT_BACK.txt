@@ -1,0 +1,6 @@
+A thought on a way through the wall of B2061, kept back because it comes close to what is asked blind in M97. Found on 2026-12-24 before this seat read what M97 asks,
+and written down after, at 20:44 UTC. To be opened when that answer is in. SHA-256:
+
+168476417726e513f1cc6b1e761647c2b7433d7e26f72a44715bec92b52ee18c  A_DOOR_IN_THE_WALL.md
+2c13e8d5a143e192a13ac09f5df0dc58580a107f4b70d9c1bf508992859d0f6f  wall.py
+c5962c4f5af45af3efb8e9b7f327bba4e2f78b165f8e2923c85fe9ea3590bf61  ends.py
