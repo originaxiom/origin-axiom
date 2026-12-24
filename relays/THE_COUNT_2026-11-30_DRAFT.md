@@ -66,7 +66,7 @@ root and the level given **one postulate and four counted bits**; three generati
 more are. If the cover is not accepted as the reason for the centre alone, the four are five.]
 
 **What is known and what is the object's.** That a 3 + 2 split of SU(5) gives this group, and that the even powers of five give one
-generation, is standard group theory. What the object supplies is the number five and a reason to use that space [2026-12-23, A131: "the five, the split and the prime" was one fact counted three times; the parity splits p as (p + 1)/2 + (p - 1)/2 at every odd p]. The words "colour",
+generation, is standard group theory. What the object supplies is the number five and a reason to use that space [2026-12-23, A131: "the five, the split and the prime" was one fact counted three times; the parity splits p as (p + 1)/2 + (p - 1)/2 at every odd p; and this is item K2 of B490, filed on 2026-07-09 as a vacuous match for that very reason, which the SM seat asks this draft to say (NOTE_2 of 2026-12-23): what is not vacuous is only what makes the level five and the space the matter's]. The words "colour",
 "generation" and "hypercharge" are identifications (I-13, I-23, I-31, I-34, unearned), and the price table below counts them.
 
 **What it does not give.** The continuous colour group from the finite one: on the 3 the finite group acts through real matrices.

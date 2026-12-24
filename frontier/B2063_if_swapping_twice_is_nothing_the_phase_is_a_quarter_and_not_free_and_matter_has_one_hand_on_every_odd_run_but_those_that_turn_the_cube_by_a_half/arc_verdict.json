@@ -1,0 +1,28 @@
+{
+ "id": "B2063",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2053",
+  "B2058",
+  "B2061"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's M97 (harvest row 2178): the same question answered blind, the same on every point",
+  "agy's AGY-L6 (harvest row 2172): the moves' own product at the middle of the wave's arc on four spaces, heard before the rule was said"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the common point's doublet carrying the moves, on the space of every closed run with an odd number of swaps",
+  "object": "the phases that every move keeps and the hand each state of matter then has",
+  "reach": "class",
+  "hypotheses": "the tick as an act (GM5c's branch, OPEN there); a wave with spin; B2051's premises for the hand of matter with the open cusp (P-902); the field its own conjugate; that the states carry every relation of the moves with no extra sign, the swap done twice being +1; a gauge group and a complex representation on which the moves do nothing; for the split, a parity of the type 3 + 2 on the fibre"
+ },
+ "claim_one_line": "IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet carries every relation of the moves without an extra sign in one way up to signs, and then on every run with an odd number of swaps the phase is +-1/4, the middle of each one-handed range, so that every state has one hand on every odd run that does not turn the cube by a half, the tick among them, and keeps one on every odd repetition; with the swap's square -1 no state has a hand on any; a self-conjugate field falls into two halves of opposite hand, for Spin(10) its two spinors; the split 3 + 2 can stand on runs that turn the cube by a quarter as well, the smallest L L P, with all sixteen states of one hand; the wave equation agrees on four runs; the ring of three of B2061 is then not needed",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, nothing chosen)"
+}

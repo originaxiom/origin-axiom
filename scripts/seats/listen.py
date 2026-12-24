@@ -374,15 +374,22 @@ def worklist(cards, log_entries, code, banking, routes=None, check_of=None):
     return items
 
 
-def worklist_asks(items, now):
-    """{key: line}: what the worklist adds to what wakes the seat: the set of things it owes, keyed so that a change wakes
-    it, and so that the same set wakes it again once every REMIND_HOURS"""
+def worklist_asks(items, now, last=None):
+    """{key: line}: what the worklist adds to what wakes the seat: the set of things it owes. A change wakes it, and the
+    same set wakes it again REMIND_HOURS after it was last shown. `last` is what the listener remembers of that:
+    {"key": the set's key, "at": when it was shown}"""
     owe = sorted((cid, kind) for cid, _v, kind, _w in items if kind != "nothing")
     if not owe:
         return {}
     import hashlib
     h = hashlib.sha256(json.dumps(owe).encode("utf-8")).hexdigest()[:16]
-    return {"worklist:%s:%d" % (h, int(now // (REMIND_HOURS * 3600))):
+    # CHANGED 2026-12-24 (Review 99, R99-6): the key held the number of the fixed six-hour span `now` lies in, so a set shown
+    # just before a mark was shown again just after it. The key as it stood: "worklist:%s:%d" % (h, now // the hours)
+    key = "worklist:%s" % h
+    if isinstance(last, dict) and last.get("key") == key and isinstance(last.get("at"), (int, float)) \
+            and 0 <= now - last["at"] < REMIND_HOURS * 3600:
+        return {}
+    return {key:
             "you owe %d thing(s) at banking: your worklist is below" % len(owe)}
 
 
@@ -464,7 +471,7 @@ def look_queue(seat, cwd, remote, peek):
         except (ValueError, AttributeError):
             return {}
     items = worklist(cards, entries, code, banking, routes, check_of)
-    asks.update(worklist_asks(items, time.time()))
+    now = time.time()
     mem = memory(cwd)
     state_file = mem / ("%s.queue.json" % seat)
     state, why = recall(state_file, {"shown": []})
@@ -473,14 +480,25 @@ def look_queue(seat, cwd, remote, peek):
     shown = state.get("shown")
     if not isinstance(shown, list):
         return 2, "the listener's memory cannot be read (%s): what it holds as shown is not a list" % state_file, None
-    new = [k for k in sorted(asks) if k not in shown]
+    # CHANGED 2026-12-24 (Review 99, R99-6): when the worklist was last shown is remembered beside what was shown, and a wake
+    # by the page alone, which prints it too, counts as showing it
+    last = state.get("worklist")
+    due, key = worklist_asks(items, now, last), next(iter(worklist_asks(items, now)), None)
+    asks.update(due)
+    new = [k for k in sorted(asks) if k in due or k not in shown]
+
+    def remembers(keys):
+        keep = {"shown": sorted(k for k in keys if not k.startswith("worklist:"))}
+        if key or last:
+            keep["worklist"] = {"key": key, "at": now} if key else last
+        text = json.dumps(keep)
+        return None if peek else (lambda: state_file.write_text(text, encoding="utf-8"))
     if not new:                                     # main's M105: the worklist goes with a wake the page alone makes
-        return 3, (worklist_text(items) if items else ""), None
+        return 3, (worklist_text(items) if items else ""), (remembers(shown) if key else None)
     rc, head, _ = git("rev-parse", "--short=9", ref, cwd=cwd)
     text = "THE QUEUE ASKS SOMETHING OF YOU (%s, your code %s, the queue's branch at %s):\n" % (seat, code, head) + \
         "\n".join("  " + asks[k] for k in new) + ("\n" + worklist_text(items) if items else "")
-    remembered = json.dumps({"shown": sorted(set(shown) | set(asks))})
-    return 0, text, (None if peek else (lambda: state_file.write_text(remembered, encoding="utf-8")))
+    return 0, text, remembers(set(shown) | set(asks))
 
 
 def look_seat_and_queue(seat, cwd, remote, peek):
@@ -496,7 +514,7 @@ def look_seat_and_queue(seat, cwd, remote, peek):
     # CHANGED 2026-12-01 (main's M105 point 1): a wake by the page alone carries the seat's banking worklist too. The line
     # as it stood: text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2 if s2 == 0 else "") if x)
     text = "\n\n".join(x for x in (t1 if s1 == 0 else "", t2) if x)
-    both = [r for r in (r1 if s1 == 0 else None, r2 if s2 == 0 else None) if r]
+    both = [r for r in (r1 if s1 == 0 else None, r2) if r]      # r2 with the worklist's own showing too (Review 99, R99-6)
     return 0, text, ((lambda: [r() for r in both]) if both else None)
 
 

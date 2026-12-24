@@ -658,7 +658,9 @@ def land(landing, source=None, work=None, queue_dir=None, at=None, suite=SUITE, 
 
 def main(argv):
     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    # CHANGED 2026-12-24 (Review 99, R99-7): a value that is another flag is no value, as intake.py has it since Review 91
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
+        and not argv[argv.index(k) + 1].startswith("--") else None
     missing = [k for k in ['--at', '--landing', '--lock', '--queue-dir', '--source', '--suite', '--work'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
     if missing:
         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)

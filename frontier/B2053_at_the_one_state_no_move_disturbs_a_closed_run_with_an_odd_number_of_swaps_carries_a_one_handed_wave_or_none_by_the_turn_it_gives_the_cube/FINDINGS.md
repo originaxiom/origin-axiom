@@ -13,7 +13,7 @@ status in GENESIS is OPEN: the premise of the next paragraph. *[2026-12-24, Revi
 
 **Corrected 2026-12-24 (agy-002's hostile reading, M115, harvest row 2157).** "Hand" is used here for the sign, +1 or -1, of the turn of orientation on the zero modes, and "one-handed" for a wave that has one sign: statements in three
 dimensions, and for them nothing more is put in. **To read it as the hand of matter puts in three things more,** which this page did not count: four further dimensions with the product operator, the choice Pin+, and a charge that tells a bundle's two
-lifts (E, X) and (E, -X) apart. They are B2051's premises.
+lifts (E, X) and (E, -X) apart. They are B2051's premises. *[Added the same day, the SM seat's NOTE_3 of 2026-12-23, read by main only now: a fourth.]* **The cusp has to stay open:** on a closed space the index is 0, and whoever closes this one without a boundary gets the other hand back at the far end.
 
 ## Seen first
 
@@ -86,6 +86,11 @@ back to the builder, who has since mended it). *[2026-12-24, Review 99: main's r
 Main's answer was written first and sealed (SHA-256 ea45a92547ab0536cde554fa2db94f525698b8de26a07d73620972a6d78bfa17, named in S307x). agy-exp was asked without it
 (M90; expectations at bb5ef2f96, before any code). Its answer (harvest row 2149) is the same: the four shares, the parity rule, both limits, and the counts at every
 size up to 14, where main stopped. The sealed file is `verification/sealed/COMMON_POINT_ANSWER.md`, byte for byte.
+
+**A third route, blind: agy's own solver** (M54, AGY-L6; its plan at 8821ab5f9, committed alone before any code and with this page unread; its answer at 78aa42d25, harvest row 2172). On the two-sided covers of the runs L P, L L P, L L L P and L P L P L P, at 72 angles round the circle and close to each wall, a zero-energy wave stands on 1/3, 1/2, 1/3 and all of the circle, exactly one,
+between exactly the walls of the rule, with a gap of 0.67 or more to the next, and there is no accidental wave anywhere. A second program of its own, sharing nothing with the first, gives the same at 19 of 19 points.
+
+**Found by the SM seat as well:** half of the index theorem, with a proof of its own, and that one tick gives each protected wave one hand (NOTE_3, 2026-12-23, 19:04 UTC; harvest row 2177). The builder had both a few hours before (its pages of 16:14 and 16:19). Neither main nor the builder had read the note.
 
 ## What it means
 

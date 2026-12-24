@@ -1,0 +1,6 @@
+1. the covering law: 11520 cases, 0 exceptions
+   a whole generation, phase 1/5, on the threefold run: {'Q': -1, 'u': -1, 'd': 1, 'e': -1, 'L': 1} ; its three sheets: [{'Q': 1, 'u': 1, 'd': 1, 'e': 1, 'L': 1}, {'Q': -1, 'u': -1, 'd': -1, 'e': -1, 'L': -1}, {'Q': -1, 'u': -1, 'd': 1, 'e': -1, 'L': 1}]
+2. chat1       LPLPLPLLPLPLLPLLLLLP: adds 13, swaps 7, leaves the cube unturned: True, class (3, -3, 3), repeats itself: False
+2. the builder LLLLLPLPLPLPLLPLPLLP: adds 13, swaps 7, leaves the cube unturned: True, class (3, -3, 3), repeats itself: False
+2. the builder LLLLLPLLPLPLLPLPLPLP: adds 13, swaps 7, leaves the cube unturned: True, class (3, -3, 3), repeats itself: False
+3. one generation with n colours is free of anomalies with these charges (n = 2 to 5); L = -n Q for every n; e = n d for n in [3]

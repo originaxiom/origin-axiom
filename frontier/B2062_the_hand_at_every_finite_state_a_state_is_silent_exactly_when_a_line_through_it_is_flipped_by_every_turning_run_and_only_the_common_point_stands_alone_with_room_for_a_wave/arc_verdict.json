@@ -1,0 +1,25 @@
+{
+ "id": "B2062",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2053"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the builder's page THE_HAND_AT_EVERY_STATE (harvest row 2173): the question, both theorems with their proofs, and the list; the proofs read step by step by main, the second checked another way, four orders of the list made again"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the states of the two records with a finite image, in orbits under the moves, and the closed runs with an odd number of swaps that bring them back",
+  "object": "which of them carry a one-handed wave, and at what share of the free phase",
+  "reach": "class",
+  "hypotheses": "B2053's index theorem for every closed run; for the list, every image of order up to 96, in the order of the groups' orders"
+ },
+ "claim_one_line": "THE HAND AT EVERY FINITE STATE (PROVED, the builder's; data-free; no run picked): no turning run gives a state a hand at any phase if and only if the part of the state on which the puncture's loop is -1 has an involution that the even runs keep and every turning run flips; in two dimensions the states with room for a wave are the common point times a character, one orbit for each order n, with the common point's own table for odd n, silence for n = 2, 6, 10, ... and a table of their own for n divisible by 4; and of 847 orbits of image up to order 96, 63 have room, 24 carry waves and 36 are silent, and the common point is the only state that stands alone with room for a wave",
+ "weave_or_thread": "weave (every closed run, every finite state in one order, none picked)"
+}

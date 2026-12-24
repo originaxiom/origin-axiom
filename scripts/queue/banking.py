@@ -202,7 +202,8 @@ def bound_problems(sealed_run, new_run, n_sealed, tested=None, added=None, reaso
     except (main's M105) a number below a bound printed in its place that the sealed script tests (`tested`), and
     (main's M107) a number the sealed script tests against a tolerance, printed to that tolerance's precision and rounding
     to it, or a residual below a bound printed in its place that the new script tests (`added`); each of these two
-    named in the correction's `reason`. The word "below" may stand before a bound. `tested` None reads no guard."""
+    named in the correction's `reason`. The word "below" may stand before a bound, and before nothing else (Review 99, R99-3).
+    A correction may round alone and bound nothing (R99-4). `tested` None reads no guard."""
     if len(sealed_run) != n_sealed:
         return ["the sealed script prints %d decisive lines on the runner; the verdict seals %d"
                 % (len(sealed_run), n_sealed)], []
@@ -217,6 +218,8 @@ def bound_problems(sealed_run, new_run, n_sealed, tested=None, added=None, reaso
         below = False
         for ta, tb in zip(a, b):
             if ta == tb:
+                if below:                                       # Review 99 (R99-3): "n = 3" printed as "n = below 3"
+                    bad.append("line %d: \"below\" stands before %s, which is not printed as a bound" % (i, tb.strip()))
                 below = False
                 continue
             if tb == ta + BELOW and _number(ta) is None:        # "worst " and "worst below ": the bound follows
@@ -256,8 +259,10 @@ def bound_problems(sealed_run, new_run, n_sealed, tested=None, added=None, reaso
                     bad.append("line %d: %s is printed as %s: not below it as a bound, and not its value to a tested "
                                "tolerance's precision" % (i, ta, tb))
             below = False
+        if below:                                               # the same fault at the line's end
+            bad.append("line %d: \"below\" stands before nothing" % i)
     if not bad and not done:
-        bad.append("no residual is printed as its bound: the new lines are the sealed script's own")
+        bad.append("no residual is printed as its bound and no number is rounded: the new lines are the sealed script's own")
     return bad, done
 
 
@@ -564,7 +569,8 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
                   allow_static=False, cached=None, run=True):
     """{ok, verdict, reasons, rerun, key}: one banking seat's verdict on one card. `cached` is the check a past round made;
     it is kept, and nothing is rerun, while the verdict, the seal, the expectation and the other seal's sighting are the
-    same (main's M71 point 3: a filed seat's script runs once, not every round)"""
+    same (main's M71 point 3: a filed seat's script runs once, not every round). A check whose run could not happen (HEAVY)
+    carries no key, so the next round makes it again (Review 99, R99-1)"""
     out = {"ok": False, "verdict": None, "reasons": [], "rerun": None}
     ref, p = "origin/" + s["branch"], paths(cid)
     found = {k: _at(root, ref, path) for k, path in p.items()}
@@ -653,6 +659,8 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
         why = out["corrected"]["reason"]
         a = RR.rerun(root, found["verdict"][0], PN._as_card({"script": sealed["script"], "decisive": sealed["decisive"]}),
                      limit=limit, prefix=prefix, allow_static=allow_static, accept=lambda lines: [])
+        if a["status"] == "HEAVY":
+            out.pop("key", None)                  # Review 99 (R99-1): the sealed script's run could not happen here
         if a["status"] != "REPRODUCED":
             return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), the "
                                       "sealed script cannot be rerun on the runner to compare with: %s" % (
@@ -669,6 +677,10 @@ def check_verdict(root, cid, rec, card_text, s, entries, other_seal_at, limit=RR
         elif b.get("decisive_lines") is not None:
             return dict(out, reasons=["the seat's own run: %s; read as a residual-bound correction (main's M105), it does "
                                       "not hold: %s" % ("; ".join(first["reasons"]), "; ".join(b["reasons"]))])
+    # ADDED 2026-12-24 (Review 99, R99-1): a run that could not happen (no sandbox, past the time limit, the hand-over of its
+    # directory failed) says nothing of the verdict, and the key says only "sandbox"; it was kept, and never run again
+    if res["status"] == "HEAVY":
+        out.pop("key", None)
     if res["status"] != "REPRODUCED":
         # CHANGED 2026-11-29 (main's M99): a run that exited non-zero is refused with the rule it broke, said
         e = next((EXITED.search(r) for r in res["reasons"] if EXITED.search(r)), None)

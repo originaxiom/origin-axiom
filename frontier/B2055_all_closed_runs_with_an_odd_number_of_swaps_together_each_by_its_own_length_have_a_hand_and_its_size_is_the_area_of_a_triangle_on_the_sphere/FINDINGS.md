@@ -109,6 +109,8 @@ After the turn, the operators D_A have one domain and differ by a term B_A of or
 | **0.75** | **0.125000** | **0.125000** | 6e-12 |
 | 0.80 | 0.073792 | 0.073792 | 1e-11 |
 
+**The SM seat's own sum** (harvest row 2176; unasked): 17 073 322 cyclic sequences of trace up to 9000 give the area at seven angles, to 1e-5 at six of them and 0.62414, still rising, for 5/8.
+
 The two sides share no step: one is the identity summed over runs, the other the area. The larger differences at the low end are the estimate of what lies beyond t = 2,
 which is largest there. The web seat's referee also has both numbers from the spectrum itself (A152's table).
 

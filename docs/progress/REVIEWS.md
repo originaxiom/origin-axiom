@@ -9997,14 +9997,14 @@ The plant ledger is not read.
 - 62 gates, each named by a test; no seal of the window with a defect; no hit for a claim of outside verification in 4427 added lines.
 
 ### Action items (Review 99)
-- [ ] R99-1: banking.py keeps a verdict whose rerun could not happen (HEAVY) and never runs it again (owner: the builder, then cc to land; source: B2060, reader A)
-- [ ] R99-2: plants.py's pattern for a peer note misses "extended, post hoc" (owner: the builder, then cc to land; source: B2060, reader A)
-- [ ] R99-3: banking.py lets "below" stand before a number that is not a bound (owner: the builder, then cc to land; source: B2060, reader A)
-- [ ] R99-4: a correction that only rounds is accepted; the README asks for one bound at least, main means it to be allowed (owner: the builder, then cc to land; source: B2060, reader A)
-- [ ] R99-5: test_queue_settlements' last test never checks the note once the list has an entry (owner: the builder, then cc to land; source: B2060, reader A)
-- [ ] R99-6: listen.py's reminder falls on fixed marks and not after it was last shown (owner: the builder, then cc to land; source: B2060, reader A)
-- [ ] R99-7: four queue tools take a following flag as a flag's value (owner: the builder, then cc to land; source: B2060, reader A)
-- [ ] R99-8: plants.py's docstring gives the round's old interval (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-1: [done: the builder's M154, landed at S308f, 2026-12-24] banking.py keeps a verdict whose rerun could not happen (HEAVY) and never runs it again (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-2: [done: the builder's M154, landed at S308f, 2026-12-24] plants.py's pattern for a peer note misses "extended, post hoc" (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-3: [done: the builder's M154, landed at S308f, 2026-12-24] banking.py lets "below" stand before a number that is not a bound (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-4: [done: the builder's M154, landed at S308f, 2026-12-24] a correction that only rounds is accepted; the README asks for one bound at least, main means it to be allowed (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-5: [done: the builder's M154, landed at S308f, 2026-12-24] test_queue_settlements' last test never checks the note once the list has an entry (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-6: [done: the builder's M154, landed at S308f, 2026-12-24] listen.py's reminder falls on fixed marks and not after it was last shown (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-7: [done: the builder's M154, landed at S308f, 2026-12-24] four queue tools take a following flag as a flag's value (owner: the builder, then cc to land; source: B2060, reader A)
+- [x] R99-8: [done: the builder's M154, landed at S308f, 2026-12-24] plants.py's docstring gives the round's old interval (owner: the builder, then cc to land; source: B2060, reader A)
 - [x] R99-9: main's corrections to its own record, eighteen, each dated (owner: cc; source: B2060, readers B and C)
 
 **anchor-commit: `9eab2b95f`**

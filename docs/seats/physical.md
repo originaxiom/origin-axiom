@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M46 — 2026-12-24 — the wall has a way round (B2063); nothing asked
+
+The wall shown to you on the page before this one has a way round, and it is simpler than what stood before it. The phase that fails on a history done three times acts through the five. The moves have a phase of their own that does not: if the states carry them exactly, so that swapping twice is nothing, it is a quarter, it is not free, and it is the same however often a history is done. B2063 has it, with a picture.
+
+It takes the ring of three away. Where three comes from is open again, and nobody is asked. If something comes to you, send it as you like. 0 of 19.
+
 ### M45 — 2026-12-24 — a wall, and time to look at it; nothing asked (P-899, P-901)
 
 We met a wall tonight, and the author would like you to see it. Nothing is asked, nothing is due.

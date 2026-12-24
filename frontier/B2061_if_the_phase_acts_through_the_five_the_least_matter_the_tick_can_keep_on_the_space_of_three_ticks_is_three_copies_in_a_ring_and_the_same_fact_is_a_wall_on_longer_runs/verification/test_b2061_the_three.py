@@ -41,3 +41,14 @@ def test_the_count_taken_apart():
 
 def test_the_plate_is_what_its_script_draws():
     assert run("plate_ring.py") == (HERE.parent / "figures" / "the-ring-of-three.svg").read_text(encoding="utf-8")
+
+
+def test_no_way_round_the_wall():
+    """agy-002's M121: h(L, t) = -h(Q, 3t) and h(e, t) = h(d, 3t) at every phase, walls included; exact"""
+    from fractions import Fraction as Q
+    h = lambda x: 0 if x % 1 in (0, Q(1, 2)) else 1 if x % 1 < Q(1, 2) else -1; Y = {"Q": 1, "u": -4, "d": 2, "e": 6, "L": -3}
+    for k in range(2880): t = Q(k, 2880); assert h(Y["L"] * t) == -h(Y["Q"] * 3 * t) and h(Y["e"] * t) == h(Y["d"] * 3 * t)
+
+
+def test_the_wall_from_four_sides():
+    a = run("the_wall_from_four_sides.py"); assert a == kept("the_wall_from_four_sides_out.txt") and "11520 cases, 0 exceptions" in a and a.count("class (3, -3, 3), repeats itself: False") == 3 and "e = n d for n in [3]" in a

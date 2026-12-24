@@ -98,6 +98,8 @@ commit and compares the two runs' decisive lines, token by token. Every token is
 run whose absolute value is below the number the new line prints at that place; the bound is below 1 and is a number the
 sealed script writes (the builder's two guards, so that only a residual is bounded); at least one residual is bounded;
 the count of lines is the sealed count. The verdict's word stays as sealed. The check names each residual bounded.
+*[2026-12-24, Review 99, R99-4: "at least one residual is bounded" was the rule before the next paragraph but one; since M107
+a correction may also round a tested number and bound nothing.]*
 
 **The runner's lines kept (main's M110).** A rerun that fails on its decisive lines' count or hash keeps the lines the
 runner printed (`decisive_lines`, under the rerun in `queue/checks/<card>.json`), and a residual-bound comparison keeps the
@@ -109,8 +111,10 @@ tests against a tolerance may be printed to that tolerance's precision (to 9 dec
 run's own value rounds to it. A residual the sealed script printed and never tested may be printed as a bound the new
 script tests: accepted when the sealed run's value lies below it. The reason names the printed value or the tolerance, or
 the bound. The lines are compared as printed, their spaces squeezed, so the precision a number is printed to counts; the
-word "below" may stand before a bound; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
-or a name given a literal and compared), not one it merely prints. Everything else token for token.
+word "below" may stand before a bound, and before nothing else; and a bound is one a script tests (a literal in a comparison, a tolerance keyword,
+or a name given a literal and compared), not one it merely prints. Everything else token for token. **A rounding alone is
+enough** (Review 99, R99-4): a correction that rounds one tested number, named in its reason, and bounds no residual is
+accepted; one that changes nothing is not.
 
 ## The roadmap's rule 4: what a card bears on, and the count by effect field (main's M103)
 

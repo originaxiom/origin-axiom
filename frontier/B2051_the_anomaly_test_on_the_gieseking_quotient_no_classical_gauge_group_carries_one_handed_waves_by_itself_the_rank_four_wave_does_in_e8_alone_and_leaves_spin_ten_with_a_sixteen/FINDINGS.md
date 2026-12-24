@@ -15,7 +15,8 @@ here, by hand:
 2. a compact simple gauge group G in seven dimensions, the fermion in its adjoint;
 3. one wave as the flat background, by its standard embedding (SU(4) for the rank-4 wave 1 x 19, SU(2) for the first
    wave 2 x 0);
-4. the sign of the lift, which chooses the hand.
+4. the sign of the lift, which chooses the hand;
+5. *[added 2026-12-24, from the SM seat's NOTE_3 of 2026-12-23, harvest row 2177]* **that the cusp stays open.** On a closed space of this kind the index is 0: closed up without a boundary, the space gives the other hand back at the far end of the cusp. The hands counted here are those of the open space.
 
 "Consistent" means here: the zero modes' own gauge and gauge-gravity anomalies vanish in four dimensions.
 

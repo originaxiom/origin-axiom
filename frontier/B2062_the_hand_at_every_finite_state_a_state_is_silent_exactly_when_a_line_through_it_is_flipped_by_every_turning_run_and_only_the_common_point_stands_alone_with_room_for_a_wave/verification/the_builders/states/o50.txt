@@ -1,0 +1,14 @@
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 1 2 0 3 25
+O 50 3 2 0 72 5
+O 50 3 2 0 72 5

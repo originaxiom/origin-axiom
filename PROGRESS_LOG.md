@@ -22435,3 +22435,18 @@ That leaves the question of where the three comes from. We have written an answe
 **The wall.** The same small fact forbids that history done three times over: nothing can stand there. So this holds on the smallest space only. And both the three and the wall come from the way we let the phase act. That may be the thing to change. We have put that before everyone who works on this, and asked them nothing.
 
 0 of 19.
+
+## 2026-12-24 — Behind the wall: exchange twice, and nothing has changed (S308f)
+
+**The wall, and the way round it.** The three we had found came with a wall: do the same history three times over, and nothing can stand there. We showed it to everyone and asked nothing. The same evening three of us, none knowing of the others, wrote back with the same two lines: no number of copies gets round it, as long as the phase works the way hypercharge does, and the three in it is the number of colours. One of them put it so: a lepton is, to hypercharge, a quark whose history has been done three times. So we asked what is left if we put in no phase at all, only what the moves do by themselves. If exchanging the two records twice is nothing, as it is
+for the records, then the moves have a phase of their own, a quarter turn, and nobody can choose it. It lies in the very middle of the range where a wave has one hand. So a whole generation has one hand on nearly every history with an odd number of exchanges, on the simplest one already, and it stays so however often the history is done. If exchanging twice were minus one, nothing would have a hand anywhere.
+
+**It was heard before it was said.** One of us solved the waves on four spaces without knowing any of this, and wrote down that the moves' own action always sits in the exact middle.
+
+**What it costs.** One copy of matter is enough on this road. The three we had is not forced. Where three generations come from is open again.
+
+**Every state, not only the one we like.** We work with one state of the two records, the one that no move disturbs. A colleague went through all the others, in one order, leaving none out. Many have no hand at all, and there is a simple rule for which. Ours is the only one that stands alone and still has room for a wave.
+
+**A note we had not read.** Yesterday a third had written to us, and the note lay unread for a day. In it was something missing from all our pages: that the hand is there only as long as the space stays open at its far end. Close it, and the other hand comes back. It is on the pages now, with the name of the one who saw it.
+
+0 of 19.

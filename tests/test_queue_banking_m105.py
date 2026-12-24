@@ -181,8 +181,12 @@ def test_the_listener_carries_the_whole_worklist_and_wakes_when_it_changes_or_is
 def test_the_worklist_wakes_again_after_its_hours_and_rides_with_a_page_wake(tmp_path):
     items = [("Q0003", "V1", "verdict", "its verdict, to open now"), ("Q0004", "V1", "nothing", "nothing now")]
     h = L.REMIND_HOURS * 3600
-    k1, k2, k3 = (set(L.worklist_asks(items, t)) for t in (10 * h + 1, 10 * h + h - 1, 11 * h + 1))
-    assert k1 == k2 and k1 != k3 and len(k1) == 1                # the same within its hours, again after them
+    # CHANGED 2026-12-24 (Review 99, R99-6): the hours run from when the set was last shown, not from fixed marks. As it stood:
+    # k1, k2, k3 = the keys at 10 h + 1, 11 h - 1, 11 h + 1; k1 == k2 and k1 != k3
+    (key,) = L.worklist_asks(items, 11 * h - 1)
+    last = {"key": key, "at": 11 * h - 1}
+    assert L.worklist_asks(items, 11 * h + 1, last) == {}        # two seconds later, across a mark: nothing
+    assert L.worklist_asks(items, 12 * h - 2, last) == {} and set(L.worklist_asks(items, 12 * h - 1, last)) == {key}
     assert L.worklist_asks([items[1]], 10 * h) == {}            # nothing owed wakes nothing
     text = L.worklist_text(items)
     assert text.splitlines()[0].endswith("(2 card(s); 1 owe something):")

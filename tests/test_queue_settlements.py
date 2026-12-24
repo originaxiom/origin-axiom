@@ -109,5 +109,7 @@ def test_a_settlement_that_does_not_match_its_card_or_its_form_moves_nothing_m87
 
 def test_main_s_file_is_on_main_in_its_form():
     d = json.loads((ROOT / "queue" / "SETTLEMENTS.json").read_text(encoding="utf-8"))
-    assert isinstance(d["note"], str) and d["settlements"] == [] or all(tuple(sorted(s)) == IN.SETTLE_KEYS for s in d["settlements"])
+    # CHANGED 2026-12-24 (Review 99, R99-5): `A and B or C` never tested the note once the list was not empty
+    assert isinstance(d["note"], str)
+    assert all(tuple(sorted(s)) == IN.SETTLE_KEYS for s in d["settlements"])
     assert IN.read_settlements(ROOT / "queue" / "SETTLEMENTS.json")[1] == []

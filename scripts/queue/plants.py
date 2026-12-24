@@ -7,7 +7,7 @@ into the peer stage and banking, unknown to the seats. Which cards are planted, 
 the format and the checks, never a plant: the builder does not see the ledger's contents (main's M54).
 
 THE WORD "ROUND" (main's M76 point 3). The ledger's round is a batch of cards, not one run of the runner, which the queue's
-README also calls a round and which comes every three hours. A ledger's round ends when every card it names has ended (its
+README also calls a round and which comes every hour. A ledger's round ends when every card it names has ended (its
 status final: VERIFIED, RETURNED, REFUSED, WITHDRAWN, NOT_BANKED, RETURNED_AT_INTAKE); only then is its ledger opened.
 
 EACH ROUND, in this order, all on main:
@@ -251,7 +251,9 @@ def _commit_time(root, commit):
     return t.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-PEERED = re.compile(r"the peer note on (\S+) at [0-9a-f]+: (reproduced|fault|extended), graded")
+# CHANGED 2026-12-24 (Review 99, R99-2): "extended, post hoc" (main's M106) added; a peer-stage plant answered so counted
+# neither way, and is a plant not caught. The pattern as it stood: (reproduced|fault|extended), graded
+PEERED = re.compile(r"the peer note on (\S+) at [0-9a-f]+: (reproduced|fault|extended(?:, post hoc)?), graded")
 
 
 def _json(f):
@@ -348,7 +350,9 @@ def measure(qdir, root=ROOT):
 
 def main(argv):
     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    # CHANGED 2026-12-24 (Review 99, R99-7): a value that is another flag is no value, as intake.py has it since Review 91
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
+        and not argv[argv.index(k) + 1].startswith("--") else None
     missing = [k for k in ['--measure', '--seal'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
     if missing:
         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)

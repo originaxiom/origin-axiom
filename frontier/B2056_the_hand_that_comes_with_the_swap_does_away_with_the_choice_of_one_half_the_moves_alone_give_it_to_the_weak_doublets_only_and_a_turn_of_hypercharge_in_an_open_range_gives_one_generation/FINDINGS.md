@@ -47,7 +47,8 @@ the swap exchanges the space with its conjugate instead. At 5 it is rho(P/2) up 
 Its square is rho(-1), the parity, so P P = 1 asks for a factor +-1 on the 3 and **+-i on the 2.** Determinant one fixes the first as -1. **So V has the eigenvalues 1, 1, -1 on the 3 and 1, -1 on the 2,** and one sign is left,
 on the 2.
 
-So five is the least odd prime at which all the moves, the swap among them, act on one copy of the space. That is a fact about 5, not a derivation of the level.
+So five is the least odd prime at which all the moves, the swap among them, act on one copy of the space. That is a fact about 5, not a derivation of the level. *[2026-12-24, the SM seat's thoughts, harvest row 2175; its small checks run again by main:]* the same holds for every level and not only for primes, 5, 13, 17, 25, 29, ..., and for no even one; and where the swap can act only by
+exchanging the space with its conjugate, every hand cancels, on every run. So if the five is the records' own space, a hand can stand only at those levels, and five is the least of them (P-903).
 
 ## 2. The half no longer decides whether matter has a hand
 

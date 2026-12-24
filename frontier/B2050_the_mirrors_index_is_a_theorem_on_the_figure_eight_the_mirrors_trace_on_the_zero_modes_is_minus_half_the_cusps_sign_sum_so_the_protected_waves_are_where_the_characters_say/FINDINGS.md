@@ -18,6 +18,7 @@ meridian short of a wall removes, its number of zero modes has the parity of S/2
 - **Swept:** `VERDICT topic-sweep /level (16|sixteen)\b.*(zero mode|wave|protected)|(zero modes?|waves?|protected).{0,60}level (16|sixteen)\b/`
   (B2048's sweep) and the record's index arcs: no arc computes an index of the mirror on the figure-eight. B2045, B2046
   and B2048 observed the sign rule this theorem proves.
+- **The SM seat proved half of this independently** (NOTE_3, 2026-12-23, 19:04 UTC, between the builder's two versions; harvest row 2177; read by main only on 2026-12-24).
 - **The seats:** the builder wrote the argument (M141's THE_MIRRORS_INDEX.md, then version 2 in M145, harvest rows 2126
   and 2138); agy-002 read it hostile (M107, harvest row 2133), found the formula true and five gaps, each now closed; its
   blind census by the index (harvest row 2135) and its reading of the chirality test (M108, row 2137) rest on it.

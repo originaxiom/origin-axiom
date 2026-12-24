@@ -1,0 +1,12 @@
+n =  1:    1 states (turning lifts     48, coming back    48 = 1 in 1); turns of those: {'half': '3/8', 'none': '1/24', 'quarter': '1/4', 'third': '1/3'}; mean share 5/18
+n =  2:    3 states (turning lifts    384, coming back   128 = 1 in 3); turns of those: {'half': '1'}; mean share 0
+n =  3:    8 states (turning lifts   1152, coming back   144 = 1 in 8); turns of those: {'half': '3/8', 'none': '1/24', 'quarter': '1/4', 'third': '1/3'}; mean share 5/18
+n =  4:   12 states (turning lifts   3072, coming back   256 = 1 in 12); turns of those: {'half': '5/8', 'none': '1/8', 'quarter': '1/4'}; mean share 1/4
+n =  5:   24 states (turning lifts   5760, coming back   240 = 1 in 24); turns of those: {'half': '3/8', 'none': '1/24', 'quarter': '1/4', 'third': '1/3'}; mean share 5/18
+n =  6:   24 states (turning lifts   9216, coming back   384 = 1 in 24); turns of those: {'half': '1'}; mean share 0
+n =  7:   48 states (turning lifts  16128, coming back   336 = 1 in 48); turns of those: {'half': '3/8', 'none': '1/24', 'quarter': '1/4', 'third': '1/3'}; mean share 5/18
+n =  8:   48 states (turning lifts  24576, coming back   512 = 1 in 48); turns of those: {'half': '5/8', 'none': '1/8', 'quarter': '1/4'}; mean share 1/4
+n =  9:   72 states (turning lifts  31104, coming back   432 = 1 in 72); turns of those: {'half': '3/8', 'none': '1/24', 'quarter': '1/4', 'third': '1/3'}; mean share 5/18
+n = 10:   72 states (turning lifts  46080, coming back   640 = 1 in 72); turns of those: {'half': '1'}; mean share 0
+n = 12:   96 states (turning lifts  73728, coming back   768 = 1 in 96); turns of those: {'half': '5/8', 'none': '1/8', 'quarter': '1/4'}; mean share 1/4
+as in the builder's table, at every n tried

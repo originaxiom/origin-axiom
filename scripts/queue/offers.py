@@ -169,7 +169,9 @@ def peers_now(root, at, order, codes, banking, moved=None):
 
 def main(argv, root=ROOT, moved=None):
     # CHANGED 2026-11-29 (Review 90): a flag given last, with no value, is read as not given; it was an IndexError
-    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) else None
+    # CHANGED 2026-12-24 (Review 99, R99-7): a value that is another flag is no value, as intake.py has it since Review 91
+    arg = lambda k: argv[argv.index(k) + 1] if k in argv and argv.index(k) + 1 < len(argv) \
+        and not argv[argv.index(k) + 1].startswith("--") else None
     missing = [k for k in ['--at', '--queue-dir'] if k in argv and arg(k) is None]   # Review 90: a flag given last, with no value
     if missing:
         print("refused: %s needs a value" % ", ".join(missing), file=sys.stderr)

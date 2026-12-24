@@ -19657,6 +19657,7 @@
     "amphichiral_cp"
    ],
    "refs": [
+    "L6",
     "S4"
    ],
    "obstacle": "particle_dict",
@@ -19802,6 +19803,7 @@
   "B2061": {
    "slug": "if the phase acts through the five the least matter the tick can keep on the space of three ticks is three copies in a ring and the same fact is a wall on longer runs",
    "motifs": [
+    "closing",
     "coupling",
     "z3_generation",
     "amphichiral_cp"
@@ -19810,9 +19812,35 @@
     "B298"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 18,
+   "obstacle_conf": 22,
    "status": "banked",
-   "domain": "physics"
+   "domain": "topology"
+  },
+  "B2062": {
+   "slug": "the hand at every finite state a state is silent exactly when a line through it is flipped by every turning run and only the common point stands alone with room for a wave",
+   "motifs": [
+    "trace_map",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2063": {
+   "slug": "if swapping twice is nothing the phase is a quarter and not free and matter has one hand on every odd run but those that turn the cube by a half",
+   "motifs": [
+    "z3_generation",
+    "torsion"
+   ],
+   "refs": [
+    "L6"
+   ],
+   "obstacle": "gauge_dict",
+   "obstacle_conf": 5,
+   "status": "dead",
+   "domain": "arithmetic"
   },
   "B206": {
    "slug": "golden spin cover e8",

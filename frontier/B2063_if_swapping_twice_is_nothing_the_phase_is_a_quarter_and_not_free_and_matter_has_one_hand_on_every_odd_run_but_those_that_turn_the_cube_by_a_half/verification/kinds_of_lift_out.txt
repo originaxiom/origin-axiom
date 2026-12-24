@@ -1,0 +1,7 @@
+the adds' own relation exact: 8 pairs; phases of L in 48ths [0, 24], of P [0, 12, 24, 36]
+   swap twice = -1: runs with a hand, up to seven adds, odd and even size: ('0 of 85', '0 of 42'); 4 pairs
+   swap twice = +1: runs with a hand, up to seven adds, odd and even size: ('66 of 85', '20 of 42'); 4 pairs
+a sign allowed there too: 16 pairs; phases of L [0, 12, 24, 36], of P [0, 12, 24, 36]
+   the new ones, swap twice = -1: hands on ('66 of 85', '0 of 42'); 4 pairs
+   the new ones, swap twice = +1: hands on ('0 of 85', '20 of 42'); 4 pairs
+every relation exact, a true representation of GL(2, Z): 4 pairs [(0, 12), (0, 36), (24, 12), (24, 36)]; the half turn (L R^-1 L)^2 is [-1]; the phase of a run with an odd number of swaps, up to seven adds: [0.25, 0.75] of a turn

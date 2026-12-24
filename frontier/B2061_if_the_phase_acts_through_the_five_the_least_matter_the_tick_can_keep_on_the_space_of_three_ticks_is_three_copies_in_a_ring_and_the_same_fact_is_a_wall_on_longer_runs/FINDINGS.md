@@ -1,4 +1,4 @@
-# B2061 — If the matter's phase acts through the five, the least the tick can keep on the space of three ticks is three copies in a ring, three generations of one hand; the same fact is a wall on longer runs; and all the unturned runs together count one, not three
+# B2061 — If the matter's phase acts through the five, the least the tick can keep on the space of three ticks [said better, M121: on its four starts, and on no longer run] is three copies in a ring, three generations of one hand; the same fact is a wall on longer runs; and all the unturned runs together count one, not three
 
 **Verdict: PROVED** for its statements (finite and exact; the count over all runs together by a short argument, checked against the runs); data-free. Main, 2026-12-24. **The question of P-900, by the marks sealed before any code: PASS,** and the version first told to the author, "count the waves on all these runs together", **fails**: it gives one. A weave result: no thread is
 chosen. **0 of 19.**
@@ -14,6 +14,7 @@ Three generations have been put in by hand so far: as three copies placed on the
 - **And, taken over from B2056 and B2058 and doing all the work here: the phase acts through the five,** by hypercharge or by SU(5)'s centre, so that the ten and the five-bar feel it differently. **Both the three and the wall of section 5 come from this premise.** What stands if the phase does not act through the five is asked separately, blind (M97), and is not in this page.
 - **New: the tick keeps the matter,** as a collection. The tick, and not every move: a collection that L alone keeps as well is kept by the rotation that turns the tick's diagonal round, so it is its own mirror image, and nothing stands (`verification/once_and_n_times.py`).
 - **New: it is consistent (no anomaly) on the space of three ticks wherever the cube starts.** Not on longer runs: section 5.
+- *[Added 2026-12-24, agy-002's M121, harvest row 2179:]* **the reading that a copy is a generation** (FK14), which stood only under "Seen first". And one cost that was not said: the tick has an axis, one of the cube's four diagonals. To ask that this tick keep the matter is to single that one out; what turns the four into one another does not keep it.
 - **Not put in:** the number three; the triplet.
 
 ## Seen first
@@ -62,19 +63,31 @@ It is the tick's own three: it takes three ticks to bring the cube back. The pat
 
 At the edge, 1/4, one copy can be kept; that is where the moves alone put the phase, and there the singlets have no hand (B2056).
 
-It fits agy-002's thought (M119, in B2058): one parity on the space of three ticks is the triplet on the space of one. A copy is to the tick what a parity is.
+It fits agy-002's thought (M119, in B2058): one parity on the space of three ticks is the triplet on the space of one. A copy is to the tick what a parity is. *[Only so far, M121: three copies placed on the three parities are unlike once the split is on the fibre, one against two; the three of this page are exactly alike on the space of three ticks, split or no split, and differ only on the other starts.]*
 
 ## 5. What it does not do, and the wall
 
-- **Longer runs: the same fact, turned against it.** "Three ticks, done three times" is an unturned run too. What is whole once is not whole three times over. With fifth roots nothing can then stand on the tick's own run, however many copies are taken: a copy with c is whole on three ticks and not consistent on nine, one with 2c is not consistent on three, and nothing makes up for either (`longer_lattice.py`). With other phases this was not looked at. On the way there the least collection grows: with the next unturned run, of seven moves and class (1, 1, 3), six copies, with net number 3 or 6;
+- **Longer runs: the same fact, turned against it.** "Three ticks, done three times" is an unturned run too. What is whole once is not whole three times over. With fifth roots nothing can then stand on the tick's own run, however many copies are taken: a copy with c is whole on three ticks and not consistent on nine, one with 2c is not consistent on three, and nothing makes up for either (`longer_lattice.py`). *[2026-12-24: and with any phases, agy-002's M121, a theorem in three lines, redone by main.]* **There is no way round it.** L has -3 times the hypercharge of Q, and e has 3 times that of d. So a copy with the phase t shows L on the run as it shows Q on the threefold run, with the other sign, and e as it shows d there, with the same sign. If a collection, of any size, with any phases and signs, is
+consistent on both runs, its net number on the run is minus that on the threefold run, and also equal to it: so both are 0.
+
+  **Found by three seats in one evening,** none knowing of the others: agy-002 (M121), the web seat (A154, harvest row 2180) and the SM seat (row 2182). The web seat says what it is: *"A lepton is, to hypercharge, a quark whose history has been done three times."* **The three in the wall is the number of colours.** With n colours a generation's charges are 1, -(n + 1), n - 1, 2n and -n; L is
+  -n times Q for every n, and e is n times d for n = 3 alone. So the ring of three of this page is the three of the tick meeting the three of colour.
+
+  **Leaving out runs that repeat themselves does not help** (the web seat and the builder, each by itself): there are unturned runs of thirteen adds that repeat nothing and lie in the class (3, 3, 3), and the phase knows only the class.
+
+  **A run done three times is a covering** (the builder, row 2181, and sm3, row 2183): what it counts at the phase 3t is what the run counts at t, t + 1/3 and t + 2/3 together. So the ring, which the tick keeps, is one whole generation on the space of a single tick, and three on three ticks: "The three is the number of sheets" (sm3). On the threefold run the generation is still there, whole; what does not agree are the
+  waves that tell the three repetitions apart. All four statements are checked by main (`verification/the_wall_from_four_sides.py`). On the way there the least collection grows: with the next unturned run, of seven moves and class (1, 1, 3), six copies, with net number 3 or 6;
   with those of nine moves twelve, and 12 (`least_longer.py`). **So the statement is about the smallest space only.** The fact that asks for a ring of three is the fact that forbids the threefold run. Why the matter should live on the smallest space is not answered.
 - **A single run has no need of a three.** On the space of three ticks taken alone, one copy is fine (B2058). The three comes from laying one phase over all the unturned runs. On that space the three are exactly alike, with the split on the fibre or without; what tells them apart is what they do on the other starts.
 - **On the space of a single tick** two unlike copies already make one whole generation (fifth roots 1 and 3), but on three ticks they do not agree with each other.
 
+**The SM seat saw this wall by itself** (its page of thoughts, harvest row 2175, committed at 19:18:16 UTC, thirteen seconds after main had sealed section 2's statement): "let the same run happen three times: the twist is now its cube, and there the ten and the five-bar have opposite hands". It asks what else could carry the twist for all runs at once. It also names three waves of
+weight one on this surface's double, one for each parity, each vanishing at its own parity's ends and at no others; they stand on the threshold, and for the doublet there are none.
+
 ## 6. All of them together count one (sealed)
 
 Taken all at once, each run by its own length (B2055's count), the unturned runs give **one half for each line and one for the common point's doublet, whatever the phase.** The surface has no mirror and no corner, so the count cannot move with the phase except at a puncture whose phase passes 1; the two pieces that leaves differ by the sign of the odd runs; and with the phase -1 at each
-puncture the surface closes up to the projective plane, whose count is 2 (1 - 2 + 3 - ...) = 1/2. From the runs themselves, to trace 1500 (`verification/whole_of_K.py`): +-0.50 at seven phases, to 0.006 or better, with the sign predicted. **So counting waves does not make a three.** What the surface does have three of is ways round for something that feels no phase (the rank of the
+puncture the surface closes up to the projective plane, whose count is 2 (1 - 2 + 3 - ...) = 1/2. *[M121: closing it up shows this modulo 2 only, since eigenvalues could pass 0 on the way; the runs' own sum below leaves no room for a shift by 2.]* From the runs themselves, to trace 1500 (`verification/whole_of_K.py`): +-0.50 at seven phases, to 0.006 or better, with the sign predicted. **So counting waves does not make a three.** What the surface does have three of is ways round for something that feels no phase (the rank of the
 homology); what feels one has two.
 
 **Found by agy-002 as well, unasked** (M120, harvest row 2170; nobody had told it that main had sealed this): it follows the same surface, closes the same three punctures, and gets the same one, modulo two. And it takes the count apart over the cube's rotations: 4 e(2) + 4 e(2') + 8 e(4), with B2055's two numbers e(2) = 5/8 and e(2') = 1/8. Main's own sum over the runs gives the third,
@@ -94,4 +107,4 @@ weaker question, nor for the fact in section 4, nor section 6.
 
 ## What it leaves
 
-A hostile reading (agy-002, M121). Whether anything makes the matter live on the smallest space, or lets a history repeated three times drop out. Whether the phase over all runs can be had for a reason, and whether it acts through the five.
+The hostile reading is in (agy-002, M121): the theorem and its limits stand; what it found is entered above at each place. **And the wall is gone if the phase does not act through the five: B2063.** Then one copy is enough, and this page's three is not forced.
