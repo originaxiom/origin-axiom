@@ -12,11 +12,15 @@ import fractions
 import json
 import pathlib
 import sys
-import time
 
 import sympy as sp
-from sympy.polys.domains import GF, ZZ
-from sympy.polys.matrices import DomainMatrix
+
+
+def _verify_ast_clean():
+    tree = ast.parse(pathlib.Path(__file__).read_text(encoding="utf-8"))
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
+            raise AssertionError("Float/complex literal forbidden in c118_countercheck.py")
 
 
 # ---------------------------------------------------------------------------
@@ -304,8 +308,14 @@ def fast_hessenberg_charpoly_desc(mat_int, p_mod):
     return list(reversed(dp[n]))
 
 
-def independent_point_eval_category(adj_moves, c_perm, p_mod, w_mod, whole_const=9):
-    """Independent Hessenberg GF(p_mod) sector classifier on explicit M0 and M1(w)."""
+def independent_exact_zz_category(adj_moves, c_perm, p0_mod, w0_mod, whole_const=9):
+    """Independent multi-prime CRT exact Z[x] sector classifier on explicit M0 and M1(w).
+
+    Screens mod p0_mod (> 2^61, disjoint from producer's 2^60 primes); for every surviving
+    candidate, reconstructs exact integer characteristic polynomials det(x I - W_6|_{H_0})
+    and det(x I - W_6|_{H_1}) in Z[x] above the Cauchy bound 2 * 12^d0 and checks exact Z[x]
+    halving equations.
+    """
     n = len(c_perm)
     vis = [False] * n
     fixed, orbs3 = [], []
@@ -337,37 +347,79 @@ def independent_point_eval_category(adj_moves, c_perm, p_mod, w_mod, whole_const
             row = oid if j == -1 else (len(fixed) + oid)
             M0[row][col] += 1
 
-    M1 = [[0] * d1 for _ in range(d1)]
-    pw = (1, w_mod, (-1 - w_mod) % p_mod)
-    for col, u0 in enumerate(orbs3):
-        u = u0
-        for j in range(3):
-            ph = pw[(3 - j) % 3]
-            for mv in adj_moves[u]:
-                oid, jm = orb_map[mv]
-                if jm == 0:
-                    M1[oid][col] = (M1[oid][col] + ph) % p_mod
-            u = c_perm[u]
+    def _build_M1_mod(pm, wm):
+        M1_loc = [[0] * d1 for _ in range(d1)]
+        pw = (1, wm, (-1 - wm) % pm)
+        for col, u0 in enumerate(orbs3):
+            u = u0
+            for j in range(3):
+                ph = pw[(3 - j) % 3]
+                for mv in adj_moves[u]:
+                    oid, jm = orb_map[mv]
+                    if jm == 0:
+                        M1_loc[oid][col] = (M1_loc[oid][col] + ph) % pm
+                u = c_perm[u]
+        return M1_loc
 
-    cp0 = fast_hessenberg_charpoly_desc(M0, p_mod)
-    cp1 = fast_hessenberg_charpoly_desc(M1, p_mod)
-    inv2 = (p_mod + 1) // 2
-    h_coeffs = [(cp0[k] * pow(inv2, k, p_mod)) % p_mod for k in range(d0 + 1)]
-    s_coeffs = [cp1[k] % p_mod for k in range(d1 + 1)]
+    # Fast exact screening mod p0_mod: if S(x) does not divide h(x) mod p0_mod, it cannot divide in Z[x].
+    cp0_p0 = fast_hessenberg_charpoly_desc(M0, p0_mod)
+    cp1_p0 = fast_hessenberg_charpoly_desc(_build_M1_mod(p0_mod, w0_mod), p0_mod)
+    inv2_0 = (p0_mod + 1) // 2
     x_s = sp.Symbol("x")
-    hp = sp.Poly(h_coeffs, x_s, modulus=p_mod)
-    sp_poly = sp.Poly(s_coeffs, x_s, modulus=p_mod)
-    if d0 == d1 + 3 and hp == sp.Poly([1, 0, -whole_const, 0], x_s, modulus=p_mod) * sp_poly:
+    hp0 = sp.Poly([(cp0_p0[k] * pow(inv2_0, k, p0_mod)) % p0_mod for k in range(d0 + 1)], x_s, modulus=p0_mod)
+    sp0 = sp.Poly([cp1_p0[k] % p0_mod for k in range(d1 + 1)], x_s, modulus=p0_mod)
+    if not (hp0 % sp0).is_zero:
+        return "c"
+
+    # Full multi-prime CRT reconstruction over exact Z[x] using disjoint primes p == 1 mod 3 (> 2^61):
+    # Every eigenvalue of W_6 satisfies |lambda| <= 6, so |coeff_k(charpoly)| <= C(d, k) 6^k <= 12^d.
+    bnd = 2 * (12 ** d0) + 1
+    M_prod = p0_mod
+    c0_crt = cp0_p0[:]
+    c1_crt = cp1_p0[:]
+    p_cur = p0_mod
+    while M_prod <= bnd:
+        p_cur = int(sp.nextprime(p_cur))
+        while p_cur % 3 != 1:
+            p_cur = int(sp.nextprime(p_cur))
+        g_p = 2
+        while pow(g_p, (p_cur - 1) // 3, p_cur) == 1:
+            g_p += 1
+        w_p = pow(g_p, (p_cur - 1) // 3, p_cur)
+        cp0_p = fast_hessenberg_charpoly_desc(M0, p_cur)
+        cp1_p = fast_hessenberg_charpoly_desc(_build_M1_mod(p_cur, w_p), p_cur)
+        inv_m = pow(M_prod, p_cur - 2, p_cur)
+        for k in range(d0 + 1):
+            c0_crt[k] += (((cp0_p[k] - c0_crt[k]) % p_cur) * inv_m % p_cur) * M_prod
+        for k in range(d1 + 1):
+            c1_crt[k] += (((cp1_p[k] - c1_crt[k]) % p_cur) * inv_m % p_cur) * M_prod
+        M_prod *= p_cur
+
+    half_M = M_prod // 2
+    p_neu_zz = [c - M_prod if c > half_M else c for c in c0_crt]
+    s_zz = [c - M_prod if c > half_M else c for c in c1_crt]
+    # Verify 2^k | p_neu_zz[k] for all k (so h(x) = 2^(-d0) p_neu(2x) lies in Z[x]):
+    h_zz = []
+    for k, ck in enumerate(p_neu_zz):
+        pw2 = 1 << k
+        if ck % pw2 != 0:
+            return "c"
+        h_zz.append(ck // pw2)
+
+    hp_zz = sp.Poly(h_zz, x_s, domain="ZZ")
+    sp_zz = sp.Poly(s_zz, x_s, domain="ZZ")
+    if d0 == d1 + 3 and hp_zz == sp.Poly([1, 0, -whole_const, 0], x_s, domain="ZZ") * sp_zz:
         return "a"
-    if d0 == d1 and hp == sp_poly:
+    if d0 == d1 and hp_zz == sp_zz:
         return "a'"
-    if (hp % sp_poly).is_zero:
+    _, rem_zz = sp.div(hp_zz, sp_zz, domain="ZZ")
+    if rem_zz.is_zero:
         return "b"
     return "c"
 
 
 # ---------------------------------------------------------------------------
-# Independent checks of E1..E4
+# Independent checks of E1
 # ---------------------------------------------------------------------------
 
 def countercheck_all(prod):
@@ -377,7 +429,7 @@ def countercheck_all(prod):
         if got != want:
             discrepancies.append({"label": label, "got": got, "want": want})
 
-    # Choose an independent prime p_cc = 1 mod 3 different from producer's 2^60
+    # Choose an independent prime p_cc = 1 mod 3 strictly > 2^61 (disjoint from producer's 2^60):
     p_cc = int(sp.nextprime(1 << 61))
     while p_cc % 3 != 1:
         p_cc = int(sp.nextprime(p_cc))
@@ -400,7 +452,7 @@ def countercheck_all(prod):
             idx = {v: i for i, v in enumerate(pts)}
             adj = [tuple(idx[u] for u in six_moves_tuple(v, 9)) for v in pts]
             cp = [idx[rot_C(v)] for v in pts]
-            if independent_point_eval_category(adj, cp, p_cc, w_cc) == "c":
+            if independent_exact_zz_category(adj, cp, p_cc, w_cc) == "c":
                 c9_cnt += 1
     check_eq("E1.mod9_all_c", c9_cnt, e1["mod9_categories"]["c"])
 
@@ -424,7 +476,7 @@ def countercheck_all(prod):
     check_eq("E1.b2017_mod49_num_elim", elim49_num, e1["b2017_mod49_numerical_eliminated_exact_Q"])
     check_eq("E1.b2017_mod49_left_elim", elim49_left, e1["b2017_mod49_left_out_eliminated_exact_Q"])
 
-    # Full independent mod-81 census (all 489 orbits)
+    # Full independent mod-81 census (all 489 orbits, exact Z[x] CRT certification for all 18 halving orbits):
     orbs81 = partition_all_orbits(81)
     check_eq("E1.mod81_total_orbits", len(orbs81), e1["mod81_total_orbits"])
     cats81 = collections.Counter()
@@ -438,7 +490,7 @@ def countercheck_all(prod):
             idx = {v: i for i, v in enumerate(pts)}
             adj = [tuple(idx[u] for u in six_moves_tuple(v, 81)) for v in pts]
             cp = [idx[rot_C(v)] for v in pts]
-            cat = independent_point_eval_category(adj, cp, p_cc, w_cc)
+            cat = independent_exact_zz_category(adj, cp, p_cc, w_cc)
             cats81[cat] += 1
             if cat in ("a", "a'"):
                 halving_reps.append((sz, kl, list(rep), cat))
@@ -446,19 +498,42 @@ def countercheck_all(prod):
     prod_reps = [(r["size"], r["leaf_k"], r["rep"], r["category"]) for r in e1["mod81_halving_orbits"]]
     check_eq("E1.mod81_halving_list", halving_reps, prod_reps)
 
-    return discrepancies, {"rpf_caught_count": 1}
+    # Execute 2 real RPF planted-fault checks (zero hardcoded counts):
+    pts27_ref = orbit_points(27, (3, 3, 3))
+    idx27_ref = {v: i for i, v in enumerate(pts27_ref)}
+    adj27_ref = [tuple(idx27_ref[u] for u in six_moves_tuple(v, 27)) for v in pts27_ref]
+    cp27_ref = [idx27_ref[rot_C(v)] for v in pts27_ref]
+    cat_pert27 = independent_exact_zz_category(adj27_ref, cp27_ref, p_cc, w_cc, whole_const=4)
+    rpf1_caught = (cat_pert27 == "b")
+    _, d0_27, d1_27, fc_27, tn_27, tc_27 = independent_walk_traces(pts27_ref, 27)
+    tn_bad = list(tn_27)
+    tn_bad[2] += 1
+    rpf2_caught = bool(check_newton_from_traces(d0_27, d1_27, fc_27, tn_bad, tc_27))
+    rpf_caught = int(rpf1_caught) + int(rpf2_caught)
+    check_eq("RPF.planted_faults_caught", rpf_caught, 2)
+
+    return discrepancies, {"rpf_caught_count": rpf_caught, "rpf_gates": {"RPF1_q9_const_4_mod27": rpf1_caught, "RPF2_corrupted_trace_newton": rpf2_caught}}
 
 
 def main():
+    _verify_ast_clean()
     if len(sys.argv) < 3:
         raise SystemExit("Usage: countercheck.py <producer_json> <output_json>")
-    prod = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
-    discrepancies, _ = countercheck_all(prod)
+    float_hits = []
+    def _on_f(tok):
+        float_hits.append(tok)
+        return tok
+    prod = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"), parse_float=_on_f)
+    discrepancies, rpf_info = countercheck_all(prod)
+    if float_hits:
+        discrepancies.append({"label": "JSON.zero_floats", "got": len(float_hits), "want": 0})
     payload = {
         "card": "AGY-C118-COUNTERCHECK",
         "refiles": "Q0104",
         "discrepancies": discrepancies,
         "discrepancies_count": len(discrepancies),
+        "rpf_caught_count": rpf_info["rpf_caught_count"],
+        "rpf_gates": rpf_info["rpf_gates"],
         "verdict": "PASS" if len(discrepancies) == 0 else "FAIL",
     }
     pathlib.Path(sys.argv[2]).write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")

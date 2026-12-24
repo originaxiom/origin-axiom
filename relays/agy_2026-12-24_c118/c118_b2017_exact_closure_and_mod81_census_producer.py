@@ -15,11 +15,8 @@ import json
 import math
 import pathlib
 import sys
-import time
 
 import sympy as sp
-from sympy.polys.domains import GF, ZZ
-from sympy.polys.matrices import DomainMatrix
 
 
 # ---------------------------------------------------------------------------
@@ -726,17 +723,6 @@ def run_e1_census():
         "mod81_all_halving_divisible_by_3": all(r["all_coords_div_3"] for r in halving_81),
         "mod81_halving_orbits": halving_81,
     }
-
-
-# ---------------------------------------------------------------------------
-# E3: Exact Algebraic Proof of B2015 R2 at mod 243
-# ---------------------------------------------------------------------------
-
-G_NEW_V_COEFFS = [
-    1, -63, 1809, -31359, 366453, -3053187, 18711432, -85809456,
-    296843940, -775628381, 1524253446, -2231533503, 2396964081,
-    -1846648809, 986438304, -346325130, 72709677, -7444224, 180361,
-]
 
 
 # ---------------------------------------------------------------------------

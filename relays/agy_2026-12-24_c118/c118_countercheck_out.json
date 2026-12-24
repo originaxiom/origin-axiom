@@ -3,5 +3,10 @@
   "discrepancies": [],
   "discrepancies_count": 0,
   "refiles": "Q0104",
+  "rpf_caught_count": 2,
+  "rpf_gates": {
+    "RPF1_q9_const_4_mod27": true,
+    "RPF2_corrupted_trace_newton": true
+  },
   "verdict": "PASS"
 }
