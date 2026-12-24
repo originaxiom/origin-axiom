@@ -4,7 +4,7 @@ T acts by e(theta) times the lift in SU(2). theta = 1/4, 3/4: the swap squares t
 import importlib.util, multiprocessing as mp, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
 def load():
-    f = sorted(H.parents[1].glob("B2058_*/verification/wave_with_parity.py")) + sorted(pathlib.Path("/Users/dri/origin-axiom/frontier").glob("B2058_*/verification/wave_with_parity.py"))
+    f = sorted(H.parents[1].glob("B2058_*/verification/wave_with_parity.py"))
     s = importlib.util.spec_from_file_location("b2058_wave_with_parity", f[0]); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 CASES = [("LP", (0, 0)), ("LLP", (0, 0)), ("LLP", (1, 0)), ("LLP", (0, 1)), ("LLP", (1, 1)), ("LLLP", (0, 0)), ("LPLPLP", (0, 0)), ("LPLPLP", (1, 0))]; TH = (0.25, 0.75, 0.0, 0.5)
 def one(a):

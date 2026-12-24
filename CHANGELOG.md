@@ -1,5 +1,11 @@
 # Changelog
 
+## S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)
+
+- **B2064** read hostilely by agy-002 (M124, expectations first): the four theorems, the match at the axis and the points, and the crystal stand. Mended: a sentence on signs that mixed two frames; "none of the premises is a number" (they are nine headings, seventeen choices of yes or no, and the whole numbers four, five and three; nothing continuous); "because the space is in one piece" (the reason is the two special points); what the page says about three. The plate drawn again.
+- **Eight more tests had been red on main unseen,** found by the repository's own wider selection run in a copy: three negatives routed to the kill graph, a machine path out of four verification scripts, a seat's working name out of a living page, the heard ledger's plate drawn again; the lock of GENESIS 1.70 asked of the builder. The mended ones run at every landing now.
+- The harvest: row 2197. Notes M125 (agy-002), M96 (sm), M158 (the builder). Entered in the error ledger.
+
 ## S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)
 
 - **B2064** (PROVED; no run picked; under seal before any seat saw it): the end of an odd run closes along l, and then the state cannot follow, or along T T, with two special points and the hand kept (1728 closings by two index formulas, the same). The quarter closes on every run with a hand, a hypercharge phase never. On the closed space the state is the space's own spin, the three parities its directions, matter a field of forms, the hand the Euler number: one. The tick closes into P a -3. Something that is the same everywhere can give the wave its mass. The premises of the line, each once: nine, none a number. A plate.

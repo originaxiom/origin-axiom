@@ -4876,7 +4876,7 @@ Touched at Review 96 (its anchor `b74683c31`). **The window (`ad85611a8` to `b74
   at this review, finds that none of H46 to H51 opens or moves a wall, and that H8's conditional move falls;
 - Listening 33: on the SU(2) leaves, R o L is regular near the quaternion point, and its exponent rises smoothly toward
   the cat map's at the pillowcase. No leaf stands out;
-- chat1's quantization voice pushed to N = 17. The modules are silent past N = 9; two regularities are new (the split of
+- the web seat's quantization voice pushed to N = 17. The modules are silent past N = 9; two regularities are new (the split of
   the odd layers, and compactness that depends on the embedding);
 - **Review 96 (B2027):** three cold readers caught nine of nine planted faults. Plate captions that misread their data,
   S_4 overstated in three places, and an answer given twice in different words are corrected.

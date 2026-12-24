@@ -27,6 +27,6 @@ tx, ty = 690, 128; o += [text(tx, ty, "Waves that are the same everywhere", 14, 
 for i, (n1, n2, p, w) in enumerate((("three ticks, all four", "parities at once", 8, 4), ("three ticks, two", "parities at once", 4, 2), ("three ticks", "", 2, 1), ("the tick", "", 2, 1))):
     yy = ty + 84 + 62 * i; o.append('<rect x="%d" y="%d" width="346" height="50" rx="6" fill="var(--soft)"/>' % (tx - 12, yy - 24)); o.append(text(tx, yy + (0 if n2 else 6), n1, 13, w=600 if n1 == "the tick" else 400)); n2 and o.append(text(tx, yy + 16, n2, 13))
     o += [text(tx + 216, yy + 7, str(p), 17, anchor="middle"), text(tx + 302, yy + 7, str(w), 17, anchor="middle", w=600)]
-o += [text(tx - 12, ty + 344, "Always half the number of special points.", 13, w=600), text(tx - 12, ty + 364, "There is one because space is in one piece", 12, "muted"), text(tx - 12, ty + 380, "and one history has two such points.", 12, "muted")]
+o += [text(tx - 12, ty + 344, "Always half the number of special points.", 13, w=600), text(tx - 12, ty + 364, "One history of two records has one end,", 12, "muted"), text(tx - 12, ty + 380, "closed it has two such points, and so one.", 12, "muted")]
 o += [text(W / 2, 584, "The turn done six times is nothing: with that alone, the tick's own moves are the motions of the cubic crystal group P a -3, exactly.", 12, "muted", "middle"), text(W / 2, 604, "B2064; exact; no data. 0 of 19.", 10, "muted", "middle"), '</svg>']
 print("\n".join(o))

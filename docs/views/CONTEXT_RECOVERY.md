@@ -80,7 +80,7 @@ six special points, or matter that carries a direction (P-904).
 | … “OWNER” | 0 |
 | … “DONE” | 568 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2196 |
+| harvest rows (the last number) | 2197 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -149,6 +149,7 @@ six special points, or matter that carries a direction (P-904).
 
 ## The last landings (CHANGELOG)
 
+- “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
 - “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
 - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
 - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
@@ -156,11 +157,10 @@ six special points, or matter that carries a direction (P-904).
 - “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
 - “S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)”
 - “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
-- “S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S309b, with B2064 (PROVED), no run picked).** How the open end of an odd history closes. Along the loop round both records: then the two cancel, and the undisturbed state cannot follow. Or along the turn done twice: then two special points stay, places that are their own mirror image, and the hand is kept, half at each. At the quarter every history with a hand closes so; a phase that acts by hypercharge never does with a whole generation. On the closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The simplest history closes…”
+“LATEST (2026-12-25, S309c: B2064 has stood its hostile reading, and says less where it said too much).** agy-002, with its own construction: an odd history closes in two ways, the hand is kept at two special points and is an Euler number, the state is the space's own spin, the tick is a crystal; all of it stands. Mended: the premises of the line are nine headings with seventeen choices of yes or no under them, and three whole numbers, four, five and three; no continuous one. And there is one because the closed space has two special points; being in one piece is not enough.”
 
 ## Completeness (nothing skipped silently)
 

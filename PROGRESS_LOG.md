@@ -22477,3 +22477,13 @@ counted that is only a way of writing.
 **Why one.** Something can be the same everywhere. Something that has to change its sign on the way round cannot. That is the hand. And the number is half the number of the special points: two points, so one. For three we would need six, or a matter that also points somewhere. We do not know yet why either should be.
 
 0 of 19.
+
+## 2026-12-25 — It held, and we had said too much (S309c)
+
+**The attack.** The page on how a history closes had been public for twelve minutes when the one whose task it is to break things had built it again in its own way. The mathematics held, all of it. Our sentences did not.
+
+**What we had said too loudly.** That none of the things we put in is a number: there are three whole numbers among them, four, five and three. That there are nine of them: some of the nine were several, and counted one by one there are seventeen, each a yes or a no. And that there is one because space is in one piece: another space on the same page is in one piece too, and has four. The reason is the two special points.
+
+**What is left.** Nothing in the list can be turned like a knob. That is true, and it is enough.
+
+0 of 19.

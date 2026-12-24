@@ -4,12 +4,12 @@ import importlib.util, pathlib
 import numpy as np
 H = pathlib.Path(__file__).resolve().parent
 def load():
-    f = sorted(H.parents[1].glob("B2053_*/verification/common_point.py")) + sorted(pathlib.Path("/Users/dri/origin-axiom/frontier").glob("B2053_*/verification/common_point.py"))
+    f = sorted(H.parents[1].glob("B2053_*/verification/common_point.py"))
     s = importlib.util.spec_from_file_location("b2053_common_point", f[0]); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 cp = load(); qi, qj, I = cp.qi, cp.qj, np.eye(2); U = cp.lift("LP"); chi = {'none': (1, 1), 'of a': (-1, 1), 'of b': (1, -1), 'of both': (-1, -1)}
 def kept(ms):                                                        # the common fixed vectors
     M = np.vstack([m - np.eye(len(m)) for m in ms]); _, s, v = np.linalg.svd(M); return v[np.sum(s > 1e-9):].conj()
-assert np.allclose(np.linalg.matrix_power(1j * U, 6), -np.eye(2)); print('T six times: -1 on the spin and -1 on the state, +1 on both together: the axis of order three closes')
+assert np.allclose(np.linalg.matrix_power(1j * U, 6), -np.eye(2)); print('T six times, in the crystal\'s own frame, which does not turn: -1 on the spin and -1 on the state, +1 on both together: the axis of order three closes')
 for sign in (1, -1):
     A, B, T = np.kron(qi, qi), np.kron(qj, qj), np.kron(sign * 1j * U, 1j * U); f = kept([A, B]); v = f[0]; t = np.vdot(v, T @ v)
     assert np.allclose(T @ A @ np.linalg.inv(T), B @ A) and np.allclose(T @ B @ np.linalg.inv(T), A); print('spin lift %+d: constants kept by A and B: %d, the vector %s; T on it: %+d' % (sign, len(f), np.round(v / v[1], 6).real.tolist(), round(t.real)))

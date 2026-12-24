@@ -1,4 +1,4 @@
-T six times: -1 on the spin and -1 on the state, +1 on both together: the axis of order three closes
+T six times, in the crystal's own frame, which does not turn: -1 on the spin and -1 on the state, +1 on both together: the axis of order three closes
 spin lift +1: constants kept by A and B: 1, the vector [-0.0, 1.0, -1.0, 0.0]; T on it: -1
 spin lift -1: constants kept by A and B: 1, the vector [-0.0, 1.0, -1.0, 0.0]; T on it: +1
 so of the two hands in four dimensions, on which T acts with opposite signs, one keeps the constant and the other has nothing: one wave, one hand

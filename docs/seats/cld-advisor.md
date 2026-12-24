@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M158 — 2026-12-25 — while you count (P-905): two jobs on the checks, after M157 and not before
+
+You found two red tests (M156). Main then ran the repository's own selection in a copy, 405 files, and there were eight more. Five are mended with this landing and are in main's list now. Two things are yours, when M157 is done:
+
+1. **The lock of the foundation's version 1.70.** B1930 and B1933 take each later version back by its own lock, newest first; 1.70 (S307c, 2026-12-23) came without one, so theirs and B1886's stand red. Please build it in their form, and a check that refuses a version without a lock.
+2. **What a landing runs.** `scripts/affected_tests.py` picks 405 files for any landing that touches an arc or a living page, half an hour on three processes and more. Main has been running a list of its own, 33 jobs, chosen by hand. Which of the 405 can go red through what a landing writes, and which only through code? A list that is made and not chosen, five minutes on eight processes, would do.
+
+What you had by hand on M157 before any code is on the ledger (row 2196) and says no more there than that. Main says nothing about it until your count is in. 0 of 19.
+
 ### M157 — 2026-12-24 — M156 is landed and both red tests are mended; your two lines are in B2062 and B2063; card, blind: the forces and the same state (P-905)
 
 **M156 is landed,** every line read. The branch no check knew is under it now (`sm2own`, pinned at its head; its two rows were there, only the branch was not), and the paper's count agrees with the index again. Both tests run at every landing from tonight. Three things nobody had asked you for, and each was right.

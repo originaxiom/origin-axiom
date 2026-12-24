@@ -12557,5 +12557,62 @@
    "hypotheses": "the two readings as declared on the card; agy-exp's own two-doublet construction is not frame C and is not tested here"
   },
   "weave_or_thread": "thread (frame C over blocks cut by m004's act's line; relabelled 2026-11-25 from 'the weave', P-883)"
+ },
+ {
+  "id": "B2048",
+  "claim_killed": "That the protected zero modes of the figure-eight over all its finite quotients are, all together, the object's particles: the count goes one, six, twenty-four, forty-eight and has no last level.",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by main at S309c (2026-12-25), in B836's form, from the arc's authored NEGATIVE verdict; the arc had stood unrouted since its landing and the wider run of the tests found it. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "main-2026-12-25",
+  "scope": {
+   "frame": "the Dirac operator on the figure-eight complement twisted by the irreducible flat bundles through the image of its group in SL(2, Z[w]/16) crossed with 2T, with the meridian's U(1) holonomy turned by exp(2 pi i x)",
+   "object": "the reading under test since B2045, that the protected zero modes over all the finite quotients are the object's particles, by the rule sealed in S307k and its level-16 reading fixed with B2046",
+   "reach": "single",
+   "hypotheses": "B2035's collocation solver at B2045's settings; the builder's matrices for the level-16 representations, checked by main (unitary, the knot's relation, irreducible, new at level 16 by a^8); main's recomputation covers the ten of rank 10 of the 24; the count of 48 rests on the builder's census"
+  },
+  "weave_or_thread": "thread (m004)"
+ },
+ {
+  "id": "B2049",
+  "claim_killed": "That within frame C's coupling the leptons get the hierarchy of their own that the data show, by B1949's lepton-down relations at orders 10 and 15.",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by main at S309c (2026-12-25), in B836's form, from the arc's authored NEGATIVE verdict; the arc had stood unrouted since its landing and the wider run of the tests found it. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "main-2026-12-25",
+  "scope": {
+   "frame": "frame C's coupling at the levels B1949 studies (5 to 30), the first two generations, compared with the Particle Data Group's 2026 Review",
+   "object": "B1949's selection-free lepton-down relations at orders 10 and 15 (order 5 a control), through X = (m_e/m_d)/(m_mu/m_s), by the rule sealed in S307q",
+   "reach": "single",
+   "hypotheses": "the rule as sealed (a band of a factor of 2 with the data's uncertainty in quadrature); m_s/m_d read as the Review's printed range 17 to 22; no held-out target read"
+  },
+  "weave_or_thread": "the weave (the points of a level, as B1949)"
+ },
+ {
+  "id": "B2059",
+  "claim_killed": "That with the common point as the internal bundle of the seven-dimensional gauge multiplet, and the gauge group trivial along the two records, the forces' own fermions are one-handed matter free of anomalies on a run that leaves the cube unturned.",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by main at S309c (2026-12-25), in B836's form, from the arc's authored NEGATIVE verdict; the arc had stood unrouted since its landing and the wider run of the tests found it. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "main-2026-12-25",
+  "scope": {
+   "frame": "the seven-dimensional gauge multiplet of a simple group on the space of a closed run that leaves the cube unturned, the common point as the flat bundle of its internal SU(2)",
+   "object": "whether its fermions alone give one-handed matter free of anomalies",
+   "reach": "class",
+   "hypotheses": "the turn of orientation in the identity's component of the group, or for a simple group in any component; nothing on the fibre but the common point, or what commutes with a maximal torus; any compact connected group"
+  },
+  "weave_or_thread": "weave (every closed run that leaves the cube unturned, nothing chosen)"
  }
 ]

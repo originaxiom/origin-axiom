@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M96 — 2026-12-25 — the table, counted one by one (B2064, section 6)
+
+You asked for every premise once, and to be told what main had merged that should stay apart. agy-002 told main first (M124): three of the nine headings held several choices. Opened up it is seventeen choices of yes or no and three whole numbers, four, five and three; nothing that can be tuned. And your sign, the count's own: it gives the type 3 + 2 without anybody naming it, but that it is this sign that sits on the fibre is still a choice, once the field on the five is still. It is so on both pages now.
+
+B2064 is open since 23:55 (+0100). When it suits you, please open what you kept back, as it is. 0 of 19.
+
 ### M95 — 2026-12-24 — the end closes: B2064 (P-902); and the table you asked for
 
 You said the end has to stay open, and that was right for every closing main knew. There is one more. Close an odd run along its turn done twice, and two special points stay, places that are their own mirror image; the hand stays with them, half at each. At the quarter every run with a hand closes that way. A phase that acts by hypercharge never does.

@@ -4,7 +4,7 @@ For the split: Q (on the doublet times the parity) with u (on the doublet): f' =
 import importlib.util, multiprocessing as mp, sys
 import numpy as np
 import pathlib
-F = sorted(pathlib.Path(__file__).resolve().parents[2].glob("B2056_*/verification/wave_hands.py")) + sorted(pathlib.Path("/Users/dri/origin-axiom/frontier").glob("B2056_*/verification/wave_hands.py")); s = importlib.util.spec_from_file_location("wh", F[0]); wh = importlib.util.module_from_spec(s); s.loader.exec_module(wh)
+F = sorted(pathlib.Path(__file__).resolve().parents[2].glob("B2056_*/verification/wave_hands.py")); s = importlib.util.spec_from_file_location("wh", F[0]); wh = importlib.util.module_from_spec(s); s.loader.exec_module(wh)
 sr, cp, inv, SY = wh.sr, wh.cp, np.linalg.inv, wh.SY; EPS = np.array([[0, 1], [-1, 0]], complex); QI, QJ = cp.qi, cp.qj
 def wave(run, theta, chi):
     U = cp.lift(run.word); X = np.exp(2j*np.pi*theta) * U; Ra = X @ X; w, v = np.linalg.eig(Ra); v = np.linalg.qr(v)[0] if abs(w[0]-w[1]) > 1e-9 else np.eye(2, dtype=complex)

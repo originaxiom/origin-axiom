@@ -5,7 +5,7 @@ import importlib.util, itertools, pathlib
 import numpy as np, sympy as sp
 H = pathlib.Path(__file__).resolve().parent
 def load():
-    f = sorted(H.parents[1].glob("B2053_*/verification/common_point.py")) + sorted(pathlib.Path("/Users/dri/origin-axiom/frontier").glob("B2053_*/verification/common_point.py"))
+    f = sorted(H.parents[1].glob("B2053_*/verification/common_point.py"))
     s = importlib.util.spec_from_file_location("b2053_common_point", f[0]); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 cp = load(); PAULI = [np.array([[0, 1], [1, 0]], complex), np.array([[0, -1j], [1j, 0]]), np.array([[1, 0], [0, -1]], complex)]
 def rot(U): return sp.Matrix(3, 3, lambda r, c: int(round((np.trace(PAULI[r] @ U @ PAULI[c] @ np.linalg.inv(U)) / 2).real)))
