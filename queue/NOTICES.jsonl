@@ -2534,3 +2534,11 @@
 {"at": "2026-12-24T08:20:24Z", "branch": null, "card": "Q0265", "text": "Q0265 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-24T08:20:24Z", "branch": null, "card": "Q0260", "text": "Q0260 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-24T08:20:24Z", "branch": null, "card": "Q0260", "text": "Q0260: by the author's rule the round returns it from 2026-12-24T14:20:24Z, 6 hours after its split, unless main settles it first"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0266", "text": "Q0266: origin/agy/self-consistent-loop-2026-11-11 relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md (found on its branch; refiles Q0260, Q0099)"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0260", "text": "Q0260 is refiled by Q0266, and is not taken further"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0099", "text": "Q0099 is refiled by Q0266, and is not taken further"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0266", "text": "Q0266 REPRODUCED (deciding: True)"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0266", "text": "Q0266 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0261", "text": "Q0261 at banking: V2: no verdict opened yet"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0262", "text": "Q0262 at banking: V2: no verdict opened yet"}
+{"at": "2026-12-24T09:00:10Z", "branch": null, "card": "Q0260", "text": "Q0260 RETURNED (settled by main in queue/SETTLEMENTS.json at 650e3e40d)"}

@@ -5,7 +5,7 @@
  "commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md",
  "title": "SL_2(GF(5)) perfection, generic SL(5) exterior contractions on Ext^even(Weil_5) conditional on the Fock-space reading (ranks [3, 3, 2] vs 0/1000 on linear 5+5*), and lcm level N = 30 = 2 x 3 x 5 of three chosen conditions (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -54,6 +54,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-24T09:00:10Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 650e3e40d: RETURNED: the returning verdict's point holds (K9), as on Q0256 and Q0257. The mathematics stands in both seats' own code, and what main asked on Q0254 is done. The effect says it conditions P-882's finite-register exterior algebra; P-882's row holds none: it is the whole instrument and the listening line, and names no exterior algebra, no Fock space and no Weil representation. Refile without P-882 in touches, effect and premises, and let the clause for P-845 say what the card bears on there: that N = 30 is only the least common multiple of three chosen conditions. Nothing else needs to change."
   }
  ],
  "claim_sha256": "3bb1d2226aaea047b9572d6a084fd2c8315520cb684a0d335a1b8f99a38a40c6"
