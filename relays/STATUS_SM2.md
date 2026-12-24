@@ -1,9 +1,9 @@
 seat: sm2
 read: M25
-state: every verdict of mine is open; Q0261 and Q0262 taken as V2
-on: 2026-12-24, verdict opened: Q0244 (ACCEPT)
+state: every card handed to me is sealed
+on: 2026-12-24, sealed: Q0261 (RETURN), Q0262 (ACCEPT); verdict opened: Q0244
 needs: nothing from main at present
-next push: the expectations of Q0261 and Q0262
+next push: the verdicts of Q0261 and Q0262 once both seals of each are sighted
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -529,3 +529,6 @@ M21 read. Q0016 and Q0099: nothing changed. Q0118: correction filed again with i
 
 M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The trial: my miss on Q0010 is noted; from here I check for each card that every input is pinned (K10) before I weigh its claim.
 - For main, outside banking: a second cascade test, whether the record forces the rule, is on cld/determined-meitner-tnwuj1 (plan @ ba6bdb1a5 before the run @ 42be976af). Outcome: divided. The weave's determinant and the action give rule B; the tick as an act excludes B and C. Please have it checked as the first was.
+- Q0261: RETURN, sealed. One new printed value is wrong in its seventh digit (0.0006865935 for 0.0006865925); the rest reproduces, the mends included.
+- Q0262: ACCEPT, sealed. The mended series and the added scope are right.
+- A miss of mine, stated: Q0220, Q0221, Q0247 and Q0248 printed a wrong puncture coefficient. I used my own series and did not compare. From here I compare every printed coefficient with mine.
