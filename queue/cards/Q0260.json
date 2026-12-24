@@ -5,7 +5,7 @@
  "commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
  "card_path": "relays/claims/CLAIM_2026-11-29_ul11_weil5_exterior_up_down_unification_and_minimal_level30.md",
  "title": "SL_2(GF(5)) perfection, generic SL(5) exterior contractions on Ext^even(Weil_5) conditional on the Fock-space reading (ranks [3, 3, 2] vs 0/1000 on linear 5+5*), and lcm level N = 30 = 2 x 3 x 5 of three chosen conditions (0 of 19)",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -48,6 +48,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by queue/ROUTES.json: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05"
+  },
+  {
+   "at": "2026-12-24T08:20:24Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "3bb1d2226aaea047b9572d6a084fd2c8315520cb684a0d335a1b8f99a38a40c6"

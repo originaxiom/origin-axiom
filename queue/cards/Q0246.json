@@ -5,7 +5,7 @@
  "commit": "911af8ef2b6c278bf3b64e7e2fa4945aeed3f956",
  "card_path": "relays/claims/CLAIM_2026-12-20_physical_ground_current.md",
  "title": "No commuting spectator twist cancels the full free ground current on this end",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by queue/ROUTES.json: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05"
+  },
+  {
+   "at": "2026-12-24T08:20:24Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "d4d4e234a22381a70568c907c4fda3bd8671a6f971d86cdff0d42ebad7f33cd4"

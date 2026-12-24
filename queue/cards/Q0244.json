@@ -5,7 +5,7 @@
  "commit": "f848019e6364d0ff3a980aab44e47b58e0cd8275",
  "card_path": "relays/claims/CLAIM_2026-12-20_physical_meridian_pulse.md",
  "title": "The first gauge energy from an initially neutral pulse distinguishes the two flat registers in a supplied classical theory",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -33,6 +33,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-24T08:20:24Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "065ffac4e6ff14945354caa8dbf960cba21009db5d4014a027f0143db20a9b91"

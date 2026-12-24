@@ -5,7 +5,7 @@
  "commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
  "card_path": "relays/claims/CLAIM_2026-11-26_exhaustive_pure_listening_pro3_tower_chirality_and_boundary.md",
  "title": "Live zero-certificate pro-3 Markoff congruence step filtration (2, 2, 3, 7, 7, 7, 12), degree-2 wake at 3^9, and all-3^k Clifford character halving (0 of 19)",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -48,6 +48,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by queue/ROUTES.json: V2 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-05"
+  },
+  {
+   "at": "2026-12-24T08:20:24Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "3209d51d34dbf872ba3cff0febb7956a36a71aa266f79bb7a26c628bb3a38c2e"
