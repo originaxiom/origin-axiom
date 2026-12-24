@@ -1,15 +1,15 @@
 == S1. the sum over the mirrors against the derivative of the area
-   A = 0.1826 pi: sum over the mirrors +3.859621034, dOmega/dA -10.611622303
-   A = 0.2531 pi: sum over the mirrors +2.101221474, dOmega/dA -3.736620129
-   A = 0.3237 pi: sum over the mirrors +1.854358847, dOmega/dA -2.540542153
-   A = 0.3942 pi: sum over the mirrors +1.767511782, dOmega/dA -2.052886140
-   A = 0.4647 pi: sum over the mirrors +1.735635054, dOmega/dA -1.807559520
-   A = 0.5353 pi: sum over the mirrors +1.735635054, dOmega/dA -1.678032770
-   A = 0.6058 pi: sum over the mirrors +1.767511782, dOmega/dA -1.622558441
-   A = 0.6763 pi: sum over the mirrors +1.854358847, dOmega/dA -1.641273544
-   A = 0.7469 pi: sum over the mirrors +2.101221474, dOmega/dA -1.812783814
-   A = 0.8174 pi: sum over the mirrors +3.859621035, dOmega/dA -3.272305065
-   largest difference in size: 6.8e+00
+   A = 0.1826 pi: sum over the mirrors +10.611622294, dOmega/dA -10.611622303
+   A = 0.2531 pi: sum over the mirrors +3.736620129, dOmega/dA -3.736620129
+   A = 0.3237 pi: sum over the mirrors +2.540542153, dOmega/dA -2.540542153
+   A = 0.3942 pi: sum over the mirrors +2.052886140, dOmega/dA -2.052886140
+   A = 0.4647 pi: sum over the mirrors +1.807559520, dOmega/dA -1.807559520
+   A = 0.5353 pi: sum over the mirrors +1.678032770, dOmega/dA -1.678032770
+   A = 0.6058 pi: sum over the mirrors +1.622558441, dOmega/dA -1.622558441
+   A = 0.6763 pi: sum over the mirrors +1.641273544, dOmega/dA -1.641273544
+   A = 0.7469 pi: sum over the mirrors +1.812783814, dOmega/dA -1.812783814
+   A = 0.8174 pi: sum over the mirrors +3.272305064, dOmega/dA -3.272305065
+   largest difference in size: 9.5e-09
 == S2. the boundary coefficient, on a half plane cut off at R: modes cos and sin, B = gamma_t x (w . sigma), tau = gamma_t x (v . sigma)
    t = 0.010: the strip's trace -14.768648072 (two mirrors of the same kind), the formula twice -14.768648072
    t = 0.003: the strip's trace 1.695038918 (two mirrors of the same kind), the formula twice 1.695038918
