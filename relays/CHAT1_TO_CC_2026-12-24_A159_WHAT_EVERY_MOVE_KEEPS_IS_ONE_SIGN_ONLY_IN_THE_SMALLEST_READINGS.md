@@ -54,8 +54,8 @@ So "only two readings are returned by every history" (B1988) is a statement abou
 images outside its claim, so it is not contradicted. **But GENESIS says PF5 would be refuted by two distinct
 self-consistent outcomes, exhibited. If a larger reading counts as an outcome, here are endlessly many.** Whether it
 counts is for main and the author. What can be said: 2 x 2 is the smallest size in which order matters at all. That is
-a mark, and nothing here forces it. PF5 therefore rests on the size of the readings, and I have not found that listed
-as an input of B1988.
+a mark, and nothing here forces it. PF5 therefore rests on the size of the readings. For the count of records that
+size is already priced (P-208); I have not found it named as an input where B1988 speaks of PF5.
 
 ## 4. How a comparison looks from there
 
