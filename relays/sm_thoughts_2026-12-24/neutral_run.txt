@@ -1,0 +1,6 @@
+rotations leave alone: psi^T C psi, forms 1, C^T = +1 C; psi-bar psi, forms 1
+in the doublet, with eps:  C x eps is antisymmetric, so the term is not 0 for a field with spin: True
+with the quarter (swap twice = 1): a turn of orientation takes psi^T C eps psi to [1] times itself
+without it (swap twice = -1): a turn of orientation takes psi^T C eps psi to [-1] times itself
+terms psi-bar A psi that the fibre keeps: A in a space of dimension 1 (the multiples of 1), and 1 cannot go to -1: none is left
+SU(5) singlets in pairs (so a term psi^T C psi without breaking the group): {'one x one': 1, 'one x five-bar': 0, 'one x ten': 0, 'five-bar x five-bar': 0, 'five-bar x ten': 0, 'ten x ten': 0}

@@ -1,0 +1,5 @@
+1. fifteen charged states, cubic condition: rank 14, solutions of dimension 1: [[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]] | the linear condition holds on it: True
+   with the Standard Model's group only: hands with no anomaly: [{L: Q, d: Q, e: Q, u: Q}]
+2. the field on, as the moves have it, without the quarter: {'empty': 3060, 'not balanced': 2700}
+2. the field on, as the moves have it, with the quarter: {'empty': 2160, 'not balanced': 3600}
+3. 800000 fields: whole with every sign + on 318818, with every sign - on 0; the region found by hand is the same set: True; whole on the threefold run too: 25268, and there the largest |a_i| is 0.0833 (by hand < 1/12 = 0.0833)
