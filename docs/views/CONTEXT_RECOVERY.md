@@ -20,8 +20,10 @@ what that road gave and cost (its protected waves have no last level, B2052; cha
 new is built on them. **Answered first on the new line:** at the one state no move disturbs, every closed run with an odd number of swaps
 carries a one-handed wave or none, by the turn it gives a cube (B2053). Size by size their hands nearly cancel (B2054). Each weighed by its
 own length, all of them together have a hand, and its size is an area (B2055). Put in: that the swap is allowed, which is open; the state looked
-at; a wave with spin; two signs. **Next:** whether this hand can stand in for one that item 1's structure puts in by choice, that matter is one half and not
-both (P-894).
+at; a wave with spin; two signs; and, to read the hand as the hand of matter, the step to four dimensions (B2051's premises). **Put on item 1's structure
+(B2056):** the choice that matter is one half and not both falls away; the moves alone give a hand to the weak doublets only; with a turn of
+hypercharge between 1/6 and 1/4 of the circle one whole generation has one hand, and the moves' own value is the edge, 1/4. **Next:** whether anything
+moves the turn off the edge (P-895).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -48,24 +50,25 @@ both (P-894).
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1752 |
-| … PROVED | 1243 |
+| arcs with a verdict file | 1753 |
+| … PROVED | 1244 |
 | … NEGATIVE | 390 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 894 |
+| register points | 895 |
 | … “QUEUED” | 315 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 559 |
+| … “DONE” | 560 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2155 |
+| harvest rows (the last number) | 2157 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2056 | PROVED | “THE HAND THAT COMES WITH THE SWAP DOES AWAY WITH THE CHOICE OF ONE HALF; THE MOVES ALONE GIVE IT TO THE WEAK DOUBLETS ONLY; A TURN OF HYPERCHARGE IN AN OPEN RANGE GIVES ONE WHOLE GENERATION (PROVED; data-free; no thread…” |
 | B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
 | B2054 | PROVED | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(…” |
 | B2053 | PROVED | “AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run,…” |
@@ -77,7 +80,6 @@ both (P-894).
 | B2047 | PROVED | “THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3) (PROVED for its checks; numerical; data-free): their coefficients obey Shimura's two-value law at every prime…” |
 | B2046 | PROVED | “AT LEVEL EIGHT THE PROTECTED WAVES GROW PAST LEVEL FOUR'S SIX (PROVED for its checks; data-free): 17 waves in bundles new at level 8, of rank 4 to 20, stay at eigenvalue 0 under every turn by the record's solver, so the…” |
 | B2045 | PROVED | “THE SINGLE WAVES STAY AT ZERO WHEN THE KNOT'S HOLONOMY TURNS, AND THE PAIRS DO NOT (PROVED for its checks; data-free): at level 4 the first wave's pair (flows +-1.3874) and the family triplet's pair (+-0.18901164, two r…” |
-| B2044 | PROVED | “THE MERIDIAN'S OWN PHASES ARE i, -i AND 1, SO THE KNOT'S GROUP DOES NOT ACT INSIDE SPIN(10) ON THE SIXTEEN (PROVED for its checks; data-free): on the five odd lines other than the wave the meridian fixes one with phase…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -85,7 +87,7 @@ both (P-894).
 
 ## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 120)
 
-- **P-894** (LEAD, 2026-12-24) — “DOES THE HAND THAT COMES WITH THE SWAP STAND IN FOR ONE THE OLDER ROAD PUTS IN? (main's proposal, taken by the author): the older road to the Standard Model's group (B1951, B1952) counts four bits, o…”
+- **P-895** (LEAD, 2026-12-24) — “WHAT MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, IF ANYTHING? (B2056): on a run that leaves the cube unturned one whole generation has one hand for 1/6 < phi < 1/4, and the moves' own value is phi =…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
@@ -128,6 +130,7 @@ both (P-894).
 
 ## The last landings (CHANGELOG)
 
+- “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
 - “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
 - “S307x THE INTERACTION, NOT A KNOT (THE AUTHOR'S DIRECTION); B2052: THE PROTECTED WAVES OF ONE KNOT HAVE NO LAST LEVEL (P-892, P-893) (2026-12-24)”
 - “S307w B2051: THE ANOMALY TEST ON THE GIESEKING QUOTIENT: NO CLASSICAL GAUGE GROUP CARRIES ONE-HANDED WAVES BY ITSELF; THE RANK-FOUR WAVE DOES IN E8 ALONE (P-892) (2026-12-24)”
@@ -135,11 +138,10 @@ both (P-894).
 - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
 - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
 - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
-- “S307s B2048: AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, TO FORTY-EIGHT; BY THE RULE SEALED FIRST, THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (P-891) (2026-12-23)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-24, S307y, with B2053, B2054 and B2055 (PROVED, no thread chosen)).** Three theorems about every closed run of moves at once. At the one state no move disturbs, a run with an odd number of swaps carries a one-handed wave or none, by the turn it gives a cube (B2053; sealed, and found blind by a second seat). Size by size the hands nearly cancel, by the same factor at every level (B2054). Each weighed by its own length, all the runs together have a hand, and its size is an area (B2055, the web seat's theorem). Put in: the swap as a legal move, which is open; the state looked at; a wave with spin; two signs. Next, sealed and asked blind: whether that hand can stand in for one t…”
+“LATEST (2026-12-24, S307z, with B2056 (PROVED, no thread chosen)).** The hand that comes with the swap, put on the older road's states: a state and its conjugate get opposite hands, so that matter is one half and not both need not be put in; by the moves alone only the weak doublets keep a hand; with a turn of hypercharge between 1/6 and 1/4 of the circle, on runs that leave the cube unturned, one whole generation has one hand, and the moves' own value is the edge. Sealed first, found blind by a second seat, solved directly on three runs. B2053 to B2055 read hostilely: they stand, one list of inputs was three short, and a step that was only assumed is proved. Next, sealed and asked blind: w…”
 
 ## Completeness (nothing skipped silently)
 

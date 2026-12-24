@@ -22377,3 +22377,11 @@ check those flows by two routes.
 **Why it matters.** Matter in nature is one-handed, and until now we got a hand only from one knot that we had picked. Here none is picked. What is put in is short, and its weakest piece is known: that changing the records' places is an allowed move is still an open question.
 
 0 of 19.
+
+## 2026-12-24 — One choice less, and an edge we do not understand (S307z)
+
+**What happened.** We put the hand that comes with the swap together with the older result, the one that gives the Standard Model's group and the charges of one generation. There we had always had to say that matter is one half of a set and not both. That is no longer needed: a state and its partner of opposite charge always come out with opposite hands. With nothing else put in, only the pieces that feel the weak force keep a hand. If the run also turns hypercharge by a certain amount, anywhere between a sixth and a quarter of the circle, all five pieces of a generation get the same hand. The moves' own value is exactly a quarter, the edge. A second seat found all of this without seeing our answer.
+
+**What was wrong.** Another seat read the last three pages to break them. They stand, but it found that we had counted too few inputs: calling the sign we compute the hand of matter takes three assumptions more. That is now said where it belongs. It also found a step we had taken on trust, and that step is now proved.
+
+0 of 19.

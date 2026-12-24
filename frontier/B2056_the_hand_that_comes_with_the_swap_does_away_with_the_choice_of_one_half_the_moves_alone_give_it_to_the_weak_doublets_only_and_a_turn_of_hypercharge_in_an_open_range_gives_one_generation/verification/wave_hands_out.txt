@@ -1,0 +1,10 @@
+the run LPLPLP: the cube turned by b = 0.0000 (least of the two angles)
+round the circle, at 16 angles: + + + + + + + + - - - - - - - -   (+ and - the hand of the one wave there, . no wave)
+one wave wherever there is one: the next angle is at least 0.79; m psi = +-psi to 3e-07
+phi = 1/5   : Q +, u +, d +, e +, L +   one hand on all five
+phi = 7/40  : Q +, u +, d +, e +, L +   one hand on all five
+phi = 9/40  : Q +, u +, d +, e +, L +   one hand on all five
+phi = 3/20  : Q +, u +, d +, e -, L -   not one hand
+phi = 11/40 : Q +, u -, d -, e -, L +   not one hand
+phi = 2/5   : Q +, u +, d -, e +, L -   not one hand
+phi = 4/5   : Q -, u -, d -, e -, L -   one hand on all five

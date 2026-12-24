@@ -1,0 +1,30 @@
+{
+ "id": "B2056",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B1951",
+  "B1952",
+  "B1955",
+  "B2051",
+  "B2053",
+  "B2055"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's M91 (harvest row 2156): the same question answered blind, the same on all five points"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the common point's doublet times the exterior algebra of the level-5 Weil space, on the space of every closed run with an odd number of swaps",
+  "object": "the net hand of each piece of a generation",
+  "reach": "class",
+  "hypotheses": "the swap is a legal move (GM5c, open); level five, its symmetries gauged, determinant one, the exterior algebra (B1951, B1952); B2051's premises for a hand in four dimensions; no wall"
+ },
+ "claim_one_line": "THE HAND THAT COMES WITH THE SWAP DOES AWAY WITH THE CHOICE OF ONE HALF; THE MOVES ALONE GIVE IT TO THE WEAK DOUBLETS ONLY; A TURN OF HYPERCHARGE IN AN OPEN RANGE GIVES ONE WHOLE GENERATION (PROVED; data-free; no thread chosen; P-894 in part by its sealed marks; found blind by agy-exp): the swap acts on the five because -1 is a square modulo 5; a state and its conjugate have opposite hands; with no phase put in, u, d, e and nu have net hand 0 on every closed run with an odd number of swaps and the two members of L have one; with T = exp(2 pi i phi 6Y), Q, u, d, e and L all have one hand exactly for 1/6 < phi < 1/4 or its mirror on the runs that leave the cube unturned; T T = parity is phi = 1/4, the edge; the wave equation agrees on three runs",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, nothing chosen)"
+}

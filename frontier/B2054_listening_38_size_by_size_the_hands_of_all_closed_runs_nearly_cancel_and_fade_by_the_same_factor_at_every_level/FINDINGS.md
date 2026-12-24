@@ -1,7 +1,7 @@
 # B2054 — Listening 38: size by size, the hands of all closed runs nearly cancel, and they fade by the same factor at every level
 
-**Verdict: PROVED** (three theorems and their checks; data-free). Main, 2026-12-24. A weave result: every closed run, none chosen. No other seat
-has checked it yet (card M115). It says what the runs of one size do together. **With each run weighed by its own length the hands do not cancel: B2055.** **0 of 19.**
+**Verdict: PROVED** (three theorems and their checks; data-free). Main, 2026-12-24. A weave result: every closed run, none chosen. Section 3 attacked and
+confirmed by agy-002 (M115, harvest row 2157: 25 orbits of its own, no exception possible). It says what the runs of one size do together. **With each run weighed by its own length the hands do not cancel: B2055.** **0 of 19.**
 
 ## What is put in
 
@@ -51,7 +51,7 @@ real swings. QED
 
 ## 3. The slowest rate is the same at every level
 
-**On every orbit of readings, on every leaf, modulo every N, W* W has only the eigenvalues 0 and 3.** So W is sqrt3 times a partial isometry, its slowest
+**On every orbit of readings, on every leaf, modulo every N, W* W has only the eigenvalues 0 and 3** (on a reading that L^-1 R fixes, only 3: M115)**.** So W is sqrt3 times a partial isometry, its slowest
 rate per move is exactly sqrt3/2, and the constant reading carries it, with the turn of section 1.
 
 *Proof.* W* W = 2 + K + K*, with K the action of L^-1 R. As a matrix L^-1 R has cube -1: on readings that is nothing, and on the doublet it is -1. So
@@ -83,4 +83,4 @@ size is the natural count: B2055 counts by length, which the runs also carry the
 
 ## What it leaves
 
-A check by another seat (M115). What stands on this side besides the constant.
+What stands on this side besides the constant.

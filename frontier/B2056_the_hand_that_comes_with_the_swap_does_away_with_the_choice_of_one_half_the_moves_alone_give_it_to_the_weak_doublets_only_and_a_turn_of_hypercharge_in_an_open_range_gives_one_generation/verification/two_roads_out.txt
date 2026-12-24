@@ -1,0 +1,27 @@
+1. Does the swap act on the functions on F_p as the moves do?
+   p =  3: -1 is not a square; independent solutions: 0
+   p =  5: -1 is a square; independent solutions: 2
+   p =  7: -1 is not a square; independent solutions: 0
+   p = 11: -1 is not a square; independent solutions: 0
+   p = 13: -1 is a square; independent solutions: 2
+   p = 17: -1 is a square; independent solutions: 2
+   on the 3, with V V = 1: eigenvalues [-1, -1, 1], up to one sign; determinant +1
+   on the 2, with V V = 1: eigenvalues [-1, 1], up to one sign; determinant -1
+2. S(-theta) = -S(theta) for the four turns of the cube at 5000 angles: fails 0 times. A state and its conjugate have opposite hands.
+3. The moves' own action, sign +1 on the 2: a group of 11520 pairs, 5760 with an odd number of swaps, 63 classes; one common phase at 720 values each. d = -u and e = -nu at all 45360; one hand for Q, u, d, e, L at 0; a hand somewhere at 36240; pairs that act on the five by its centre: 96
+   and with no phase put in at all (determinant one on both factors), over the 5760 pairs: the net hand of nu, e, u, d is 0 on 5760/5760/5760/5760 of them; the two members of L have one hand, or none, on 5760; L has a net hand on 524, Q on 2124; a wall somewhere on 2260
+3. The moves' own action, sign -1 on the 2: a group of 11520 pairs, 5760 with an odd number of swaps, 63 classes; one common phase at 720 values each. d = -u and e = -nu at all 45360; one hand for Q, u, d, e, L at 0; a hand somewhere at 36240; pairs that act on the five by its centre: 96
+   and with no phase put in at all (determinant one on both factors), over the 5760 pairs: the net hand of nu, e, u, d is 0 on 5760/5760/5760/5760 of them; the two members of L have one hand, or none, on 5760; L has a net hand on 524, Q on 2124; a wall somewhere on 2260
+4. V = exp(2 pi i phi 6Y), in the centre of the gauge group: where Q, u, d, e and L all have one hand
+   the cube turned by nothing  : 1/6 < phi < 1/4 (S = +2; nu: a wall); 3/4 < phi < 5/6 (S = -2; nu: a wall); share of the circle 1/6
+   the cube turned by a quarter: nowhere; share of the circle 0
+   the cube turned by a third  : nowhere; share of the circle 0
+   the cube turned by a half   : nowhere; share of the circle 0
+5. T T = P asks for phi = 1/4 or 3/4:
+   phi = 1/4, the cube turned by nothing  : nu a wall, e a wall, u a wall, d a wall, Q +2, L +2
+   phi = 1/4, the cube turned by a quarter: nu none, e none, u none, d none, Q +2, L +2
+   phi = 1/4, the cube turned by a third  : nu none, e none, u none, d none, Q +2, L +2
+   phi = 3/4, the cube turned by nothing  : nu a wall, e a wall, u a wall, d a wall, Q -2, L -2
+   phi = 3/4, the cube turned by a quarter: nu none, e none, u none, d none, Q -2, L -2
+   phi = 3/4, the cube turned by a third  : nu none, e none, u none, d none, Q -2, L -2
+   beside it, SU(5)'s own centre, the cube turned by nothing: phi = 1/5: nu a wall, e +2, u +2, d +2, Q +2, L +2; phi = 2/5: nu a wall, e +2, u +2, d -2, Q +2, L -2; phi = 3/5: nu a wall, e -2, u -2, d +2, Q -2, L +2; phi = 4/5: nu a wall, e -2, u -2, d -2, Q -2, L -2

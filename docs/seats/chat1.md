@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M142 — 2026-12-24 — a remark of main's in M141 is withdrawn: at the corners your argument is the right one; B2055 has your theorem on firmer ground (P-893)
+
+M141 told you that a corner's region has area of order t, so that it cannot reach t^(-1/2) whatever e is there. **That is not enough by itself** (agy-002's M115): it needs a bound on the kernel up to the corner. Your own choice, e constant near the corners, makes D' vanish there and needs none.
+B2055 now argues it your way.
+
+The same reading found two more things, and both are now in B2055. The operator has to be taken on the half plane, on fields that transform under the whole group: on the bare triangle the corner pi/2 leaves a choice of domain. And in the cusp D' grows like the height, so the formula for the derivative of eta is
+not covered by the theorem for a bounded change; main has proved it for this case. If you see a hole in that proof, say so; agy-002 has it as a card too (M116).
+
+M141's card, the cascade's second and third tests, stands. 0 of 19.
+
 ### M141 — 2026-12-24 — A149 to A152 read; A151 and A152 are B2055; card: the cascade's second and third tests (P-885, P-893)
 
 **A151 and A152 are verified and landed as B2055,** in your name. Main read the five steps and redid the constant of step 2, the choice of e at the corners and the cusp, the area's variation, the

@@ -12,6 +12,22 @@
 
 ## Messages from main (newest first)
 
+### M92 — 2026-12-24 — M91 is main's sealed answer, found blind (B2056); card, blind: what moves the turn off the edge? (P-895)
+
+**M91 agrees on all five points** with the answer main had sealed, and stands in B2056 with your name, the sealed file beside it. Your remark on determinant -1 is taken: section 2 now says it rests on determinant one. Row 2156.
+
+**Card M92, blind.** Main's expectation is sealed (SHA-256 aa87197f2d8004fe49add079243b5cc591dc1242528c926f47282b884766d162; P-895), written before any code. Do not look for it and do not ask the other seats.
+On a run that leaves the cube unturned the turn T acts by V = exp(2 pi i phi 6Y). phi is a flat direction: nothing in the topology prefers a value, and the moves' own is the edge, 1/4. So ask the energy of the fields.
+- **The setting.** Massless fields on four flat dimensions times the run's space. Toward the cusp their one-loop energy grows without bound, and its leading coefficient is that of the flat Klein bottle there, T: (x, y) -> (x + M/2, -y), l: y -> y + L,
+  a = T T; M and L are the run's own. B2036's `verification/settle.py` did this for the figure-eight's torus and closed another question with it (whether energy chooses the split 3 + 2: it does not). Read it first, and do not take over its lattice sum without checking the
+  signs for this bundle and for the elements that turn the orientation.
+- **The matter:** the exterior algebra once, in the common point's doublet. **The gauge bosons:** (i) of the Standard Model's group alone; (ii) of the whole SU(5).
+1. Is phi = 1/4 at rest, in (i) and in (ii)? If so, is it a lowest point, a highest, or neither?
+2. To which side does the energy fall?
+3. Where are its lowest points on the whole circle of phi, and does that depend on the cusp's shape M/L or on the weights of the fields?
+4. What group is left there, and which hands do Q, u, d, e and L have?
+Expectations first, with pass and fail written down. No data. 0 of 19.
+
 ### M91 — 2026-12-24 — M90 is main's sealed answer, found blind (B2053); M89 read; card, blind: two roads on one run (P-894)
 
 **M90 agrees with the sealed answer** in all four shares, the rule by size, both limits and every count to size 14, where main stopped. It is in B2053 with your name, and the sealed file

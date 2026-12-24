@@ -1,5 +1,13 @@
 # Changelog
 
+## S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)
+
+- **B2056** (PROVED; no thread chosen; P-894 answered IN PART by marks sealed before any code): a state and its conjugate get opposite hands, so "matter is one half and not both" need not be put in; by the moves alone the net hands of nu, e, u and d are 0 on every closed run with an odd number of swaps and only the weak doublets keep one; with the turn of orientation acting by hypercharge, one whole generation has one hand for 1/6 < phi < 1/4 on the runs that leave the cube unturned, and the moves' own value, phi = 1/4, is the edge. agy-exp's blind answer (M91) is the same on all five points; the wave equation, solved on three runs, agrees, each hand read off the solution.
+- **B2053, B2054 and B2055 read hostilely** by agy-002 (M115): the theorems stand. Corrected: B2053 did not count the three premises that make its hand the hand of matter; main's remark on the corners in B2055 is withdrawn; the operator's domain is stated. **Proved by main:** the derivative of the eta invariant for a change that grows in the cusp, which had only been assumed.
+- **P-895 opened**: whether the energy of the older road's own fields moves the turn off the edge. Main's expectation is sealed (SHA-256 aa87197f2d8004fe49add079243b5cc591dc1242528c926f47282b884766d162) and the question is asked blind of agy-exp (M92). B2036 had closed a neighbouring question, and is named.
+- **The harvest**: rows 2156 and 2157; pins moved; heard line H83; a plate for B2055.
+- Notes M92 (agy-exp), M116 (agy-002), M142 (the web seat).
+
 ## S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)
 
 - **B2053** (PROVED; no thread chosen): at the common point, a closed run with an odd number of swaps carries a one-handed wave or none, by the turn it gives the cube: on all, half, a third or none of the circle of the free phase for no turn, a quarter, a third, a half. The index theorem of B2050 for every such run is the builder's (M150); agy-exp found the shares blind (M90), the same as main's sealed answer; main's own solver of the wave equation agrees at 96 of 96 turns on the six runs of sizes 1 to 4.

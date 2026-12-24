@@ -1,0 +1,29 @@
+{
+ "plate": "total-hand-is-an-area",
+ "title": "All closed runs together have a hand, and its size is an area",
+ "caption": "Every closed run with an odd number of swaps, each weighed by its own length, summed at twelve angles A of the move L in its doublet (103 359 sequences of trace up to 700), against the area of the spherical triangle over 2 pi. The two agree to 1e-4 at the left end and to 1e-9 or better from 0.4 on, so the second set of points covers the first. The common point is A = 0.25, where the hand is 5/8; 0.75 is L with its other sign, 1/8. Main's sum; the theorem is the web seat's (B2055).",
+ "line": "every closed run at once",
+ "data": "verification/total_hand_out.txt",
+ "kind": "scatter",
+ "x": {
+  "label": "the angle A of the move L, in units of pi",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "the hand of all runs together",
+  "scale": "linear"
+ },
+ "series": [
+  {
+   "name": "summed over the runs",
+   "pattern": "A = (?P<x>[0-9.]+) pi: from the runs \\+(?P<y>[0-9.]+)"
+  },
+  {
+   "name": "the area over 2 pi",
+   "pattern": "A = (?P<x>[0-9.]+) pi: from the runs [+-][0-9.]+\\s+from the area (?P<y>[0-9.]+)"
+  }
+ ],
+ "heard": [
+  "H81"
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "caption": "Every closed run with an odd number of swaps, each weighed by its own length, summed at twelve angles A of the move L in its doublet (103 359 sequences of trace up to 700), against the area of the spherical triangle over 2 pi. The two agree to 1e-4 at the left end and to 1e-9 or better from 0.4 on, so the second set of points covers the first. The common point is A = 0.25, where the hand is 5/8; 0.75 is L with its other sign, 1/8. Main's sum; the theorem is the web seat's (B2055).",
+ "kind": "scatter",
+ "owner": "B2055",
+ "plate": "total-hand-is-an-area",
+ "reference_lines": [],
+ "series": [
+  {
+   "name": "summed over the runs",
+   "points": [
+    [
+     0.22,
+     0.691085
+    ],
+    [
+     0.25,
+     0.625011
+    ],
+    [
+     0.3,
+     0.543659
+    ],
+    [
+     0.35,
+     0.480167
+    ],
+    [
+     0.4,
+     0.426208
+    ],
+    [
+     0.45,
+     0.377963
+    ],
+    [
+     0.55,
+     0.290999
+    ],
+    [
+     0.6,
+     0.25
+    ],
+    [
+     0.65,
+     0.209479
+    ],
+    [
+     0.7,
+     0.168412
+    ],
+    [
+     0.75,
+     0.125
+    ],
+    [
+     0.8,
+     0.073792
+    ]
+   ]
+  },
+  {
+   "name": "the area over 2 pi",
+   "points": [
+    [
+     0.22,
+     0.691004
+    ],
+    [
+     0.25,
+     0.625
+    ],
+    [
+     0.3,
+     0.543659
+    ],
+    [
+     0.35,
+     0.480167
+    ],
+    [
+     0.4,
+     0.426208
+    ],
+    [
+     0.45,
+     0.377963
+    ],
+    [
+     0.55,
+     0.290999
+    ],
+    [
+     0.6,
+     0.25
+    ],
+    [
+     0.65,
+     0.209479
+    ],
+    [
+     0.7,
+     0.168412
+    ],
+    [
+     0.75,
+     0.125
+    ],
+    [
+     0.8,
+     0.073792
+    ]
+   ]
+  }
+ ],
+ "source": {
+  "commit": "9515144a6de3a49da920031e235140e4d040b9e6",
+  "file": "frontier/B2055_all_closed_runs_with_an_odd_number_of_swaps_together_each_by_its_own_length_have_a_hand_and_its_size_is_the_area_of_a_triangle_on_the_sphere/verification/total_hand_out.txt",
+  "sha256": "972c10673a1c8080b573a72a9134ef08d16ede965ae28c475281b58bd04df45a"
+ },
+ "title": "All closed runs together have a hand, and its size is an area",
+ "x": {
+  "label": "the angle A of the move L, in units of pi",
+  "scale": "linear"
+ },
+ "y": {
+  "label": "the hand of all runs together",
+  "scale": "linear"
+ }
+}

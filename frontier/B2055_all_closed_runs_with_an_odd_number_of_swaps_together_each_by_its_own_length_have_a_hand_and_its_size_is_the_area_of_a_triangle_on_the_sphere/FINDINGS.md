@@ -1,7 +1,7 @@
 # B2055 — All closed runs with an odd number of swaps together, each by its own length, have a hand, and its size is the area of a triangle on the sphere
 
 **Verdict: PROVED** (the web seat's theorem, A151 and A152; its proof read step by step by main and no gap found; main's own sum over the runs agrees with it at
-twelve angles; data-free). Main, 2026-12-24. A weave result: every closed run, none chosen. A hostile reading by another seat is asked for (M115). **0 of 19.**
+twelve angles; data-free). Main, 2026-12-24. A weave result: every closed run, none chosen. Read hostilely by agy-002 (M115): two gaps found, both closed below. **0 of 19.**
 
 ## What is put in: five things
 
@@ -32,6 +32,9 @@ the eigenvalues exp(+-i A) and -1 acts as -1, irreducible on determinant 1; the 
 two-component fields with values in rho. On a mirror the field obeys tau psi = psi, tau = gamma_t x (v . sigma): the swap and its conjugates act by three unit
 directions v_1, v_2, v_3 with products 0 (at the corner pi/2), -1/2 (at pi/3) and -cos A (at the cusp).
 
+**Where D lives** *[added 2026-12-24, M115]*: on the half plane itself, on smooth fields that transform by rho under GL(2, Z). There it is self-adjoint with no choice left, since the half plane is complete. Read on the bare
+triangle, with the three mirror conditions only, the corner pi/2 would leave a choice: fields that grow like r^(-1/2) there are square-integrable. They are not smooth on the half plane.
+
 ## The statements
 
 **The identity** (A151). For odd test functions h,
@@ -51,10 +54,12 @@ At the common point Omega = 5 pi/4: **eta = 5/8.** With the other sign of L, Ome
 The web seat's five steps (A152, section 2), and what main redid by hand:
 
 1. **How eta moves with A.** Turn the conditions back by a rotation g of the doublet, velocity e: the operator changes by D' = -(1/2) gamma^a x (d_a e . sigma), and the
-   derivative of eta is -2/sqrt(pi) times the coefficient of t^(-1/2) in the trace of D' exp(-t D^2). *Standard, taken as such.*
+   derivative of eta is -2/sqrt(pi) times the coefficient of t^(-1/2) in the trace of D' exp(-t D^2). *[2026-12-24, M115: in the cusp D' grows like the height, and the standard
+   theorem is for a bounded change. Proved for this case below.]*
 2. **Where the coefficient comes from.** Inside, nothing: D' has trace 0. On a mirror the kernel is the free one plus tau times its image, which gives tr(D' tau) / (8 sqrt(pi t)) per
-   length, and tr(D' tau) = -2 v . d_t e; so d eta = (1/2 pi) sum over the mirrors of the integral of v . d_t e. *Redone: the constant is right.* A corner's
-   region has area of order t, so it cannot reach t^(-1/2). *Main's remark; the relay argues it by the choice of e.* At the cusp a region of area sqrt t does reach that order, so a reason is
+   length, and tr(D' tau) = -2 v . d_t e; so d eta = (1/2 pi) sum over the mirrors of the integral of v . d_t e. *Redone: the constant is right.* At a corner
+   nothing: e is constant near it, so D' is 0 there. *[Corrected 2026-12-24, M115: main had argued by the area of a corner's region alone, which is not enough without a bound on the kernel there; the
+   web seat's choice of e needs none.]* At the cusp a region of area sqrt t does reach that order, so a reason is
    needed: with m the axis of the plane of v_2 and v_3 and e changing along m only, S = gamma_3 x (m . sigma) keeps the conditions, commutes with D^2 and turns the sign
    of D'. *Redone. Such an e exists: on each mirror e is free along v, at a corner the angle does not move, and at the cusp the part of the difference in the plane of v_2 and v_3 can be
    taken away.*
@@ -68,8 +73,19 @@ The web seat's five steps (A152, section 2), and what main redid by hand:
 
 The closed form of Omega follows from the three products by the formula for the solid angle. *Redone.*
 
-**What is taken as standard:** the small-time expansion of the heat trace for this operator with mirrors, corners of finite order and a closed cusp, and the formula for the
-derivative of eta.
+**What is taken as standard:** the local small-time expansion of the heat kernel at a smooth mirror with these conditions.
+
+## The derivative of eta when the change is unbounded *(added 2026-12-24; M115 found the step open)*
+
+After the turn, the operators D_A have one domain and differ by a term B_A of order zero, which in the cusp is of the size of the height y.
+
+1. *y is bounded by D.* In the cusp D D = -a a - b b +- gamma_1 gamma_2 b, with a = y d_y - 1/2 and b = y d_x both antisymmetric. So |D psi|^2 >= |b psi|^2 - |psi| |b psi| >= |b psi|^2 / 2 - |psi|^2 / 2. Across the cusp the twisted conditions leave no
+   frequency 0, so |y psi| <= C |b psi|. Hence |y psi| <= C' (|D psi| + |psi|), and the spectrum is discrete.
+2. *So the family is analytic.* B_A - B_A' is at most C |A - A'| y, small against D for A' near A: D_A is self-adjoint on the one domain and analytic in A (Kato, type A). Its eigenvalues can be numbered so that each is analytic, with derivative
+   (psi_n, D' psi_n), and |lambda_n'| <= C (|lambda_n| + 1). Over a short interval of A no |lambda_n| + 1 changes by more than a fixed factor.
+3. *So the sums may be differentiated term by term:* d/dA of the sum of lambda exp(-t lambda^2) is the sum of lambda' (1 - 2 t lambda^2) exp(-t lambda^2), which converges uniformly in A, and equals (1 + 2 t d/dt) h(t), h(t) = Tr D' exp(-t D^2).
+4. *Then eta.* With no eigenvalue 0, integrating t^((s-1)/2) (1 + 2 t d/dt) h by parts gives d eta(s)/dA = -s / Gamma((s+1)/2) times the integral of t^((s-1)/2) h(t). Step 2 of the proof says h = c t^(-1/2) plus smaller powers: from the mirrors
+   below the cusp c; from the corners 0; from the cusp 0 up to exp(-c'/t), the growth of D' being paid by exp(-c'' t y^2). At s = 0 this is -2 c / sqrt(pi). QED
 
 ## Checked: the runs themselves
 
@@ -107,5 +123,5 @@ which is largest there. The web seat's referee also has both numbers from the sp
 
 ## What it leaves
 
-A hostile reading of steps 1 and 2 (M115). Venkov and Hejhal. Whether this hand can stand in for one that the older road to the Standard Model's group puts in: main's
+A reading of the added section by another seat (M116). Venkov and Hejhal. Whether this hand can stand in for one that the older road to the Standard Model's group puts in: main's
 expectation is sealed and the question is asked blind (P-893).

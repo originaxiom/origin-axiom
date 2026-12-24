@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 554" width="100%" role="img" aria-label="All closed runs together have a hand, and its size is an area">
+<style>:root{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--grid:#e4e4e7;--axis:#8e8e93;--ref:#3f3f46;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#7c3aed;--s4:#a16207;--s5:#be185d;}@media (prefers-color-scheme: dark){:root{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--grid:#2e2e33;--axis:#71717a;--ref:#d4d4d8;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#c4b5fd;--s4:#facc15;--s5:#f9a8d4;}}text{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;fill:var(--text)}.m{fill:var(--muted)}</style>
+<rect width="720" height="554" fill="var(--bg)"/>
+<text x="76" y="30" font-size="17" font-weight="600">All closed runs together have a hand, and its size is an area</text>
+<line x1="76" x2="696" y1="368.00" y2="368.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="372.00" font-size="12" text-anchor="end" class="m">0</text>
+<line x1="76" x2="696" y1="292.00" y2="292.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="296.00" font-size="12" text-anchor="end" class="m">0.2</text>
+<line x1="76" x2="696" y1="216.00" y2="216.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="220.00" font-size="12" text-anchor="end" class="m">0.4</text>
+<line x1="76" x2="696" y1="140.00" y2="140.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="144.00" font-size="12" text-anchor="end" class="m">0.6</text>
+<line x1="76" x2="696" y1="64.00" y2="64.00" stroke="var(--grid)" stroke-width="1"/>
+<text x="68" y="68.00" font-size="12" text-anchor="end" class="m">0.8</text>
+<line x1="76.00" x2="76.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="76.00" y="388" font-size="12" text-anchor="middle" class="m">0.2</text>
+<line x1="282.67" x2="282.67" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="282.67" y="388" font-size="12" text-anchor="middle" class="m">0.4</text>
+<line x1="489.33" x2="489.33" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="489.33" y="388" font-size="12" text-anchor="middle" class="m">0.6</text>
+<line x1="696.00" x2="696.00" y1="368" y2="373" stroke="var(--axis)" stroke-width="1"/>
+<text x="696.00" y="388" font-size="12" text-anchor="middle" class="m">0.8</text>
+<line x1="76" x2="696" y1="368" y2="368" stroke="var(--axis)" stroke-width="1"/>
+<text x="386.00" y="408" font-size="13" text-anchor="middle">the angle A of the move L, in units of pi</text>
+<text x="18" y="216.00" font-size="13" text-anchor="middle" transform="rotate(-90 18 216.00)">the hand of all runs together</text>
+<circle cx="96.67" cy="105.39" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="127.67" cy="130.50" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="179.33" cy="161.41" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="185.54" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="206.04" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="334.33" cy="224.37" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="437.67" cy="257.42" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="273.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="288.40" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="304.00" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="644.33" cy="320.50" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="339.96" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="96.67" cy="105.42" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="127.67" cy="130.50" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="179.33" cy="161.41" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="231.00" cy="185.54" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="282.67" cy="206.04" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="334.33" cy="224.37" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="437.67" cy="257.42" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="489.33" cy="273.00" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="541.00" cy="288.40" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="592.67" cy="304.00" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="644.33" cy="320.50" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="696.00" cy="339.96" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<rect x="76" y="40" width="12" height="12" rx="2" fill="var(--s0)"/>
+<text x="94" y="50" font-size="13">summed over the runs</text>
+<rect x="278" y="40" width="12" height="12" rx="2" fill="var(--s1)"/>
+<text x="296" y="50" font-size="13">the area over 2 pi</text>
+<text x="76" y="430" font-size="12">Every closed run with an odd number of swaps, each weighed by its own length, summed at twelve angles A</text>
+<text x="76" y="446" font-size="12">of the move L in its doublet (103 359 sequences of trace up to 700), against the area of the spherical</text>
+<text x="76" y="462" font-size="12">triangle over 2 pi. The two agree to 1e-4 at the left end and to 1e-9 or better from 0.4 on, so the</text>
+<text x="76" y="478" font-size="12">second set of points covers the first. The common point is A = 0.25, where the hand is 5/8; 0.75 is L</text>
+<text x="76" y="494" font-size="12">with its other sign, 1/8. Main's sum; the theorem is the web seat's (B2055).</text>
+<text x="76" y="510" font-size="10" class="m">B2055;</text>
+<text x="76" y="523" font-size="10" class="m">frontier/B2055_all_closed_runs_with_an_odd_number_of_swaps_together_each_by_its_own_length_have_a_hand_and_its_size_is_the_area_of_a_triangle_on_the_sphere/verification/total_hand_out.txt</text>
+<text x="76" y="536" font-size="10" class="m">SHA-256 972c10673a1c8080b573a72a9134ef08d16ede965ae28c475281b58bd04df45a</text>
+<text x="76" y="549" font-size="10" class="m">commit 9515144a6de3. Nothing compared with data.</text>
+</svg>

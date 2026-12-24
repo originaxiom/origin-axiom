@@ -9,6 +9,10 @@ The moves L, R and the swap P on two records, and for each closed run the space 
 dimension, no weight. One phase is free, the turn of the meridian, and the whole circle of it is taken. One thing is still open in
 GENESIS: whether the swap is a legal move (GM5c). This arc says what holds if it is.
 
+**Corrected 2026-12-24 (agy-002's hostile reading, M115, harvest row 2157).** "Hand" is used here for the sign, +1 or -1, of the turn of orientation on the zero modes, and "one-handed" for a wave that has one sign: statements in three
+dimensions, and for them nothing more is put in. **To read it as the hand of matter puts in three things more,** which this page did not count: four further dimensions with the product operator, the choice Pin+, and a charge that tells a bundle's two
+lifts (E, X) and (E, -X) apart. They are B2051's premises.
+
 ## Seen first
 
 - **Swept:** `VERDICT topic-sweep /common point.{0,120}(wave|zero mode|hand|spin|doublet|dirac)|(sum|all).{0,30}(closed runs|hands)|sqrt\(?3\)?/2.{0,60}per move/: 2 of 1793 arcs on main match (PROVED 2); 2 register rows match (DONE 1, QUEUED 1)` — neither asks this.
@@ -85,6 +89,11 @@ size up to 14, where main stopped. The sealed file is `verification/sealed/COMMO
 
 The hand does not belong to one knot. It comes with the swap, and it is read off a finite group of 24 rotations. The figure-eight's protected wave is the
 first of them. B2014 ended on "an orientation is the ingredient the whole does not supply"; a run with an odd number of swaps does supply one, for itself.
+
+## The hostile reading (agy-002, M115)
+
+The theorem stands: with its own code the seat finds that one spin structure of the punctured torus, the odd one, is kept by L, R and the swap, and only that one; and the four shares. Its one objection is the word "hand", corrected above. A precision it asks for: the traces that
+are positive are those of a hyperbolic metric on the fibre; on the run's own space they are complex, and the lift is the one that restricts to it.
 
 ## Not claimed
 

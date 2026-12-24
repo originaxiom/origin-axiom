@@ -122,6 +122,7 @@ the seat's own referees; much of it restates known mathematics, marked "known")
 | H80 | main (B2054) | Size by size the hands of all the runs nearly cancel; the balance swings to and fro and shrinks by sqrt3/2 at every move. On the side where a full turn is -1 that rate is the same at every level; on the other side the rates move with the level. | — (for the next wall reading) | P-893 |
 | H81 | the web seat (A151, A152), read and recomputed by main (B2055) | Weighed each by its own length, all the odd runs together have a hand. Its size is the area of a triangle on the sphere over 2 pi: 5/8, or 1/8 when L takes its other sign. | — (for the next wall reading) | P-893 |
 | H82 | sm2 (the cascade's third test; not yet checked) | When a history carries the action's phase and the swap exchanges a state with its mirror, what the sum over histories favours is a hand and its mirror together; it does not pick one. | — (for the next wall reading) | P-885 |
+| H83 | main (B2056; sealed first) and agy-exp blind (M91) | On the older road's 32 states the moves, the swap among them, give a hand to the weak doublets alone. With hypercharge turned by between 1/6 and 1/4 of the circle, on runs that leave the cube unturned, all of one generation has one hand; the moves' own value is 1/4, the edge. | — (for the next wall reading) | P-894 |
 
 ## The first wall reading (2026-12-02; a cold reader, a session of main's model family that neither listened nor wrote this ledger; it read only this page, the ledger of walls and the closed doors)
 

@@ -19685,8 +19685,22 @@
     "amphichiral_cp"
    ],
    "refs": [],
-   "obstacle": "cancellation",
-   "obstacle_conf": 1,
+   "obstacle": "units_scale",
+   "obstacle_conf": 9,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2056": {
+   "slug": "the hand that comes with the swap does away with the choice of one half the moves alone give it to the weak doublets only and a turn of hypercharge in an open range gives one generation",
+   "motifs": [
+    "choice",
+    "golden",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 13,
    "status": "banked",
    "domain": "arithmetic"
   },
