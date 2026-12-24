@@ -5,7 +5,7 @@
  "commit": "1824eaea14a2d02ff013f945cb7758b3222f9a3a",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c112_refile_q0153_twisted_epstein_cusp_laurent_and_critical_census.md",
  "title": "Prime-level P^1(F_p) twisted Epstein sublattice/Hecke decomposition, exact cusp Laurent [y^s] laws, P^1(F_5) shear vs systole fixed-line split, dyadic -31/32 and -31/1024 spin identity, and unbiased Wirtinger-Maass interior + mirror-arc cen",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-24T13:24:04Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 5eea7f903: extended, graded re-derived in part (covering none stated of the card's 4 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-24T13:24:04Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "3f47fbe216f4b194cf275514ce6f0a3194f22b422576c65bef02569bdae11ccb"

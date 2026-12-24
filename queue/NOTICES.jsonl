@@ -2587,3 +2587,13 @@
 {"at": "2026-12-24T12:10:35Z", "branch": null, "card": "Q0273", "text": "Q0273 RETURNED_AT_INTAKE (rerun)"}
 {"at": "2026-12-24T12:10:35Z", "branch": null, "card": "Q0274", "text": "Q0274 RETURNED_AT_INTAKE (rerun)"}
 {"at": "2026-12-24T12:10:35Z", "branch": null, "card": "Q0275", "text": "Q0275 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0267", "text": "Q0267: the peer note on origin/chat1/web-seat is refused: the peer's run: relays/chat1_2026-12-24_peer_q0267/q0267_check.py changes sys.path"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0268", "text": "Q0268 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0270", "text": "Q0270: the peer note on origin/chat1/web-seat is refused: the peer's run: relays/chat1_2026-12-24_peer_q0270/q0270_check.py changes sys.path; relays/chat1_2026-12-24_peer_q0270/q0270_check.py calls __import__, which the guard cannot read; relays/chat1_2026-12-24_peer_q0270/q0270_check.py uses __import__"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0272", "text": "Q0272 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0268", "text": "Q0268 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0268.md on the queue's branch"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0272", "text": "Q0272 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0272.md on the queue's branch"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0268", "text": "Q0268 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0268", "text": "Q0268 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0272", "text": "Q0272 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-24T13:24:04Z", "branch": null, "card": "Q0272", "text": "Q0272 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

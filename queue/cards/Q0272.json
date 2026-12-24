@@ -5,7 +5,7 @@
  "commit": "1aeefaa5cfeab616faaf2b166f3bb99244e68c36",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c116_refile_q0104_b2016_subgroups_and_b2015_honeycomb.md",
  "title": "Exact B2016 subgroup-lattice intertwining theorems for G_3 and G_4 and B2015 maximal honeycomb-abelian cusp-cone quotient law with mod-625 exact Z[u] division (Q0104 E2+E4 split) (0 of 19)",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam1-v1-unset-03 on chat1/web-seat (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-24T13:24:04Z",
+   "status": "PEERED",
+   "by": "runner",
+   "note": "the peer note on chat1/web-seat at 5eea7f903: extended, graded re-derived in part (covering none stated of the card's 2 decisive lines); a check from another family"
+  },
+  {
+   "at": "2026-12-24T13:24:04Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "to banking after the peer's note"
   }
  ],
  "claim_sha256": "62a8742d42e60e5c99fbf1a38eb4d705ecfc1944500c5391a973715ed351e617"
