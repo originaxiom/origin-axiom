@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Card AGY-C64 Cold-Room Zero-Shared-Code Countercheck (Guardrail 6).
+"""Card AGY-C116 Cold-Room Zero-Shared-Code Countercheck (Refiles Q0104 E2+E4; Guardrail 6).
 
-Independently reconstructs all operators, orbits, subgroup lattices, polynomials,
-and bounds from scratch (0 imports from the producer, stdlib + sympy + mpmath only,
-0 AST float/complex literals, 0 JSON floats) and cross-verifies every claim of
-c64_out.json, plus 5 independent referee planted-fault (RPF1..RPF5) controls.
+Independently verifies E2 (G_3 and G_4 subgroup lattices + symbolic intertwining) and
+E4 (all 6 cusp-cone levels + mod-625 600-pt quotient + Bloch gap coefficients) from
+scratch with 0 imports from the producer (stdlib + sympy only, 0 AST/JSON floats).
 """
 
 import ast
@@ -15,7 +14,6 @@ import pathlib
 import sys
 import time
 
-import mpmath as mp
 import sympy as sp
 from sympy.polys.domains import GF, ZZ
 from sympy.polys.matrices import DomainMatrix
@@ -61,39 +59,6 @@ def six_moves_tuple(v, N):
     )
 
 
-def partition_all_orbits(N):
-    total = N ** 3
-    seen = bytearray(total)
-    out = []
-    for i in range(total):
-        if seen[i]:
-            continue
-        seen[i] = 1
-        a0, rem = divmod(i, N * N)
-        b0, c0 = divmod(rem, N)
-        stack = [(a0, b0, c0)]
-        mn = (a0, b0, c0)
-        sz = 0
-        while stack:
-            x, y, z = stack.pop()
-            sz += 1
-            if (x, y, z) < mn:
-                mn = (x, y, z)
-            for nx, ny, nz in (
-                step_L(x, y, z, N),
-                step_R(x, y, z, N),
-                step_Li(x, y, z, N),
-                step_Ri(x, y, z, N),
-            ):
-                code = (nx * N + ny) * N + nz
-                if not seen[code]:
-                    seen[code] = 1
-                    stack.append((nx, ny, nz))
-        leaf = (mn[0] ** 2 + mn[1] ** 2 + mn[2] ** 2 - mn[0] * mn[1] * mn[2]) % N
-        out.append((sz, leaf, mn))
-    return sorted(out)
-
-
 def orbit_points(N, seed):
     s = (seed[0] % N, seed[1] % N, seed[2] % N)
     vis = {s}
@@ -105,156 +70,6 @@ def orbit_points(N, seed):
                 vis.add(u)
                 st.append(u)
     return sorted(vis)
-
-
-def independent_walk_traces(pts, N):
-    """Compute exact tr(W_6^m) on full space and tr(W_6^m * C) on pts for m=1..4!
-
-    Notice the pure representation-theoretic trace decomposition WITHOUT building Q or Ca:
-      Since P_0 = (I + C + C^2)/3 and P_1 + P_2 = (2I - C - C^2)/3 with P_1 ~ P_2 (conjugate):
-      tr(W_6^m | neutral) = (tr(W_6^m) + 2 * tr(W_6^m * C)) / 3
-      tr(W_6^m | q=1 chg) = (tr(W_6^m) - tr(W_6^m * C)) / 3 !!
-    Completely zero shared algorithm with Q/Ca sector matrices!
-    """
-    idx = {v: i for i, v in enumerate(pts)}
-    n = len(pts)
-    adj = [tuple(idx[u] for u in six_moves_tuple(v, N)) for v in pts]
-    c_perm = [idx[rot_C(v)] for v in pts]
-    fix_c = sum(1 for i in range(n) if c_perm[i] == i)
-
-    # Sparse adjacency dicts of W_6
-    W_sp = []
-    for i in range(n):
-        cnt = {}
-        for j in adj[i]:
-            cnt[j] = cnt.get(j, 0) + 1
-        W_sp.append(cnt)
-
-    d1 = (n - fix_c) // 3
-    d0 = d1 + fix_c
-    if d1 == 0:
-        return n, d0, d1, fix_c, [0, 0, 0, 0], [0, 0, 0, 0]
-
-    # Short-circuit m = 1 and m = 2 in O(6 * n) BEFORE building W^2!
-    tf1 = sum(W_sp[i].get(i, 0) for i in range(n))
-    tr1 = sum(W_sp[i].get(c_perm[i], 0) for i in range(n))
-    tn1 = (tf1 + 2 * tr1) // 3
-    tc1 = (tf1 - tr1) // 3
-    if tn1 % 2 != 0 or abs((tn1 // 2) - tc1) > 3 * fix_c:
-        return n, d0, d1, fix_c, [tn1, 0, 0, 0], [tc1, 0, 0, 0]
-
-    tf2 = sum(v1 * v1 for i in range(n) for v1 in W_sp[i].values())
-    tr2 = sum(v1 * W_sp[c_perm[i]].get(k, 0) for i in range(n) for k, v1 in W_sp[i].items())
-    tn2 = (tf2 + 2 * tr2) // 3
-    tc2 = (tf2 - tr2) // 3
-    p1 = (tn1 // 2) - tc1
-    if tn2 % 4 != 0:
-        return n, d0, d1, fix_c, [tn1, tn2, 0, 0], [tc1, tc2, 0, 0]
-    p2 = (tn2 // 4) - tc2
-    if p2 < 0 or p2 > 9 * fix_c or p1 * p1 > fix_c * p2 or (p1 * p1 - p2) % 2 != 0:
-        return n, d0, d1, fix_c, [tn1, tn2, 0, 0], [tc1, tc2, 0, 0]
-    if fix_c < 2 and (p1 * p1 - p2) != 0:
-        return n, d0, d1, fix_c, [tn1, tn2, 0, 0], [tc1, tc2, 0, 0]
-
-    # Only on m=1,2 survivors (~18 small orbits!), build W^2 and compute m=3,4!
-    W2_sp = []
-    for i in range(n):
-        row = {}
-        for k, v1 in W_sp[i].items():
-            for j, v2 in W_sp[k].items():
-                row[j] = row.get(j, 0) + v1 * v2
-        W2_sp.append(row)
-
-    tr_full = [tf1, tf2, 0, 0]
-    tr_rot = [tr1, tr2, 0, 0]
-    for i in range(n):
-        ci = c_perm[i]
-        r2 = W2_sp[i]
-        d_tgt_i = W_sp[i]
-        d_tgt_ci = W_sp[ci]
-        s3_i = 0
-        s3_ci = 0
-        for k, v2 in r2.items():
-            if k in d_tgt_i:
-                s3_i += v2 * d_tgt_i[k]
-            if k in d_tgt_ci:
-                s3_ci += v2 * d_tgt_ci[k]
-        tr_full[2] += s3_i
-        tr_rot[2] += s3_ci
-        r2_ci = W2_sp[ci]
-        s4_i = 0
-        s4_ci = 0
-        for k, v2 in r2.items():
-            s4_i += v2 * v2
-            if k in r2_ci:
-                s4_ci += v2 * r2_ci[k]
-        tr_full[3] += s4_i
-        tr_rot[3] += s4_ci
-
-    tr_neu = []
-    tr_chg = []
-    for m in range(4):
-        num0 = tr_full[m] + 2 * tr_rot[m]
-        num1 = tr_full[m] - tr_rot[m]
-        assert num0 % 3 == 0 and num1 % 3 == 0
-        tr_neu.append(num0 // 3)
-        tr_chg.append(num1 // 3)
-    # If fix_c == 0 and m=1..4 all match, also check m=5 and m=7 so k==4 mod 27 orbits eliminate without Hessenberg!
-    if fix_c == 0 and all(tr_neu[m] == (2 ** (m + 1)) * tr_chg[m] for m in range(4)):
-        # Compute W^3 = W^2 * W sparse rows
-        W3_sp = []
-        for i in range(n):
-            row = {}
-            for k, v2 in W2_sp[i].items():
-                for j, v1 in W_sp[k].items():
-                    row[j] = row.get(j, 0) + v2 * v1
-            W3_sp.append(row)
-        # m = 5: sum_k W3[i,k] * W2[target, k]
-        tf5 = sum(v3 * W2_sp[i].get(k, 0) for i in range(n) for k, v3 in W3_sp[i].items())
-        tr5 = sum(v3 * W2_sp[c_perm[i]].get(k, 0) for i in range(n) for k, v3 in W3_sp[i].items())
-        tn5 = (tf5 + 2 * tr5) // 3
-        tc5 = (tf5 - tr5) // 3
-        if tn5 != 32 * tc5:
-            return n, d0, d1, fix_c, [1, 0, 0, 0], [0, 0, 0, 0]
-        # m = 7: build W^4 = W^2 * W^2 and dot with W^3!
-        W4_sp = []
-        for i in range(n):
-            row = {}
-            for k, v2 in W2_sp[i].items():
-                for j, v2b in W2_sp[k].items():
-                    row[j] = row.get(j, 0) + v2 * v2b
-            W4_sp.append(row)
-        tf7 = sum(v4 * W3_sp[i].get(k, 0) for i in range(n) for k, v4 in W4_sp[i].items())
-        tr7 = sum(v4 * W3_sp[c_perm[i]].get(k, 0) for i in range(n) for k, v4 in W4_sp[i].items())
-        tn7 = (tf7 + 2 * tr7) // 3
-        tc7 = (tf7 - tr7) // 3
-        if tn7 != 128 * tc7:
-            return n, d0, d1, fix_c, [1, 0, 0, 0], [0, 0, 0, 0]
-    return n, d0, d1, fix_c, tr_neu, tr_chg
-
-
-def check_newton_from_traces(d0, d1, fix_c, tr_neu, tr_chg):
-    if d1 == 0:
-        return True
-    ps = [fractions.Fraction(tr_neu[m], 2 ** (m + 1)) - tr_chg[m] for m in range(4)]
-    if any(x.denominator != 1 for x in ps):
-        return True
-    p_int = [int(x) for x in ps]
-    p1, p2, p3, p4 = p_int
-    if p2 < 0 or p2 > 9 * fix_c or p4 < 0 or p4 > 81 * fix_c:
-        return True
-    if p1 * p1 > fix_c * p2 or p2 * p2 > fix_c * p4:
-        return True
-    ev = [1]
-    for k_i in range(1, 5):
-        rhs = sum((1 if j % 2 == 1 else -1) * ev[k_i - j] * p_int[j - 1] for j in range(1, k_i + 1))
-        if rhs % k_i != 0:
-            return True
-        ek = rhs // k_i
-        if k_i > fix_c and ek != 0:
-            return True
-        ev.append(ek)
-    return False
 
 
 def fast_hessenberg_charpoly_desc(mat_int, p_mod):
