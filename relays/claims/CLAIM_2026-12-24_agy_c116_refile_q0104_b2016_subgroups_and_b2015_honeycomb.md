@@ -2,7 +2,7 @@
 
 - card id: refiles Q0104
 - seat code: fam3-v1-high-01
-- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, eb44968159c767d32e6e14fae8275d37027fb796
+- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, 8d1ea56085992e2ffa595ce674b51ba0c8fca96f
 - kind: theorem
 - touches: P-630, P-882
 - effect: conditions — P-630 and P-882 (refiles the E2 and E4 theorems of Q0104 per M51 on their own fast single-focus card
@@ -42,16 +42,17 @@
 - imports: none
 - premises on main: B2002, B2004, B2006, B2009, B2011, B2014, B2015, B2016, P-630, P-882
 - decisive script: relays/agy_2026-12-24_c116/c116_b2016_subgroups_and_b2015_honeycomb_producer.py,
-  SHA-256 a95254faa215000d, depends on the standard library and sympy, run as
+  SHA-256 ca8246c2e5317960, depends on the standard library and sympy, run as
   python3 relays/agy_2026-12-24_c116/c116_b2016_subgroups_and_b2015_honeycomb_producer.py,
   output SHA-256 1225e594268543dd
 - decisive lines: 2 lines marked "DECISIVE:", SHA-256 1225e594268543dd
 - failing control: python3 relays/agy_2026-12-24_c116/c116_control.py
 - second computation: fam3-v1-high-01 disjoint cold-room countercheck relays/agy_2026-12-24_c116/c116_countercheck.py
-  (SHA-256 2a7b0326269c5dd1, stdout SHA-256 a9d08f4cade81ddf, JSON output SHA-256 9063c1d3d613e5a1, zero shared
+  (SHA-256 67eb88a1f3ca94d7, stdout SHA-256 a9d08f4cade81ddf, JSON output SHA-256 c1a3a13c011408b1, zero shared
   imports, independently rebuilding G_3 (45 classes) and G_4 (100 classes) subgroup lattices, symbolic intertwining, all six
-  C_{N, ab} quotients, and exact Z[u] mod-625 resultant/division plus independent planted-fault controls, agreeing with 0
-  discrepancies)
+  C_{N, ab} quotients via Union-Find congruence closure, exact Z[u] mod-625 300x300 Schur witness verification, continuum
+  cusp-gap Taylor expansion (2/3, -1/54), T_{2M} (M in {3, 5, 7}) exact ZZ[u] divisibility, and 2/2 planted-fault controls,
+  agreeing with 0 discrepancies)
 - already on main?: git grep sweep for "ord_ab_L2|intertwining_2Wchg" on origin/main (c44f33ee8) returns 0 hits in docs/: refiles
   Q0104's E2 and E4 theorems per M51 on a fast split card; B2016 conflated Category (a') with non-halving on coset row (b) without
   classifying all 45 G_3 / 100 G_4 classes, and B2015 R1 checked mod 625 only modulo 3 primes without proving exact Z[u] division or
