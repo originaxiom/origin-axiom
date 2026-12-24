@@ -1,0 +1,101 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m89_plus_one_bundles/m89_plus_one_bundles.py",
+  "report": "relays/m89_plus_one_bundles/FINDINGS_M89.md"
+ },
+ "x": {
+  "label": "Level N"
+ },
+ "y": {
+  "label": "Cumulative (T, R)-kept bundle count"
+ },
+ "series": [
+  {
+   "name": "All (T, R)-kept bundles",
+   "points": [
+    [
+     2,
+     14
+    ],
+    [
+     4,
+     56
+    ],
+    [
+     8,
+     168
+    ]
+   ]
+  },
+  {
+   "name": "c = +1 bundles",
+   "points": [
+    [
+     2,
+     8
+    ],
+    [
+     4,
+     32
+    ],
+    [
+     8,
+     88
+    ]
+   ]
+  },
+  {
+   "name": "c = +1 bundles seeing >= 1 protected wave",
+   "points": [
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     26
+    ],
+    [
+     8,
+     74
+    ]
+   ]
+  },
+  {
+   "name": "c = +1 bundles seeing all 24 protected waves",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     8,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "c = -1 protected waves (|S| = 2)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     8,
+     24
+    ]
+   ]
+  }
+ ]
+}
