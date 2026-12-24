@@ -111,7 +111,8 @@ signs +, + and -. They add up to the one sign +. So S is the same on both sides,
 - **No zero mode was computed on any space but the figure-eight's.** The proof covers the others; the solver has not been there.
 - Nothing on which runs have bundles with S not 0, or how many. B2052 is for the figure-eight.
 - Runs with an even number of swaps. Their spaces have an orientation, and this m has no place there unless they have a mirror of their own.
-- From memory: that lifts are spin structures (Culler, 1986), and APS I, Theorem 3.10, as in B2050.
+- From memory: that lifts are spin structures (Culler, 1986). **APS I, Theorem 3.10, is now checked on the paper** (2026-12-24): u is the inward coordinate, the sign is the one
+  used, and no orientation is asked for. The details are at the end of `THE_MIRRORS_INDEX_V2.md`, in M141's folder.
 
 **Where to attack it:** the lemma, at the step from one metric to another; and that T's action on lifts is the action on spin structures when T turns the
 orientation. The fifteen runs test both.

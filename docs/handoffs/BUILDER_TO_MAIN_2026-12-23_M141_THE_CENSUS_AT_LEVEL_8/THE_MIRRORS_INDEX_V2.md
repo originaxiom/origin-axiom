@@ -131,8 +131,19 @@ The sign of step 5 is the one place a slip would not show in the algebra. The wa
 - **"APS I, Proposition 4.9" is another statement.** Several later papers cite that number for this: the square-integrable harmonic forms on a manifold
   with a cylindrical end are the image of the cohomology relative to the boundary. It is not about the index. The statement on kernels is, as I
   remember it, Proposition 3.11 with Corollary 3.14 of the same paper. **Step 4 proves what is needed, so no number has to be right.**
-- **Theorem 3.10 I cite from memory,** number and hypotheses: this seat's network does not reach the paper. Someone who has it should look at two
+- *(Done, see below.)* **Theorem 3.10 I cite from memory,** number and hypotheses: this seat's network does not reach the paper. Someone who has it should look at two
   things: that u is the inward coordinate, and that the theorem asks for no orientation. The waves agree with both.
 - The tools are standard. Two searches found no earlier use of them on this. That is no claim that it is new.
+
+**The citation, checked on the paper itself (2026-12-24).** M. F. Atiyah, V. K. Patodi and I. M. Singer, "Spectral asymmetry and Riemannian
+geometry. I", Math. Proc. Camb. Phil. Soc. 77 (1975), 43-69; the pages are the journal's.
+- **Theorem (3.10), page 57.** X is "a compact manifold with boundary Y", D any linear first order elliptic differential operator between two vector
+  bundles, equal near the boundary to sigma (d/du + A), "where u is the inward normal coordinate", A self-adjoint and elliptic on Y. The boundary condition is P f = 0,
+  P the projection to the eigenvalues >= 0. Then index D = (integral of alpha_0) - (h + eta(0))/2. **No orientation is asked for,** and no dimension. Orientation enters the paper's
+  statements in section 4, where the operators are the signature's and the like. So the two points left open are as they were used.
+- **alpha_0** is the constant term, for small t, of the difference of the two heat kernels of D*D and DD* on the double of X, and its coefficients are "explicit
+  local functions of the operators" (page 56). That is what step 5 uses.
+- **Proposition (3.11) and Corollary (3.14), page 58,** are the statements on square-integrable solutions, as I remembered them; with ker A = 0 they give step 4.
+- **Proposition (4.9)** is the one on harmonic forms and the image of the relative cohomology. So it was right not to cite it here.
 
 0 of 19.
