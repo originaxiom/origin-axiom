@@ -2,7 +2,7 @@
 
 - card id: refiles Q0104
 - seat code: fam3-v1-high-01
-- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, 31d7f70b17e6ee82b92e4092f7fe7fa652a0d178
+- seat, branch, commit: fam3-v1-high-01, agy/cusp-action-2026-11-20, 28b79ba042c2cca295f465f39701f3fe95fe38ff
 - kind: theorem
 - touches: P-630, P-882
 - effect: conditions — P-630 and P-882 (refiles the E3 theorem of Q0104 per M51 on its own fast single-focus card completing well
@@ -39,23 +39,24 @@
 - imports: none
 - premises on main: B2004, B2006, B2009, B2011, B2014, B2015, P-630, P-882
 - decisive script: relays/agy_2026-12-24_c117/c117_b2015_mod243_new_fiber_ceiling_producer.py,
-  SHA-256 a31e8c63347ff1d8, depends on the standard library and sympy, run as
+  SHA-256 6ee36bd7020caa95, depends on the standard library and sympy, run as
   python3 relays/agy_2026-12-24_c117/c117_b2015_mod243_new_fiber_ceiling_producer.py,
   output SHA-256 cf47fad82d3ecf54
 - decisive lines: 1 line marked "DECISIVE:", SHA-256 cf47fad82d3ecf54
 - failing control: python3 relays/agy_2026-12-24_c117/c117_control.py
 - second computation: fam3-v1-high-01 disjoint cold-room countercheck relays/agy_2026-12-24_c117/c117_countercheck.py
-  (SHA-256 e3c187f77347dcda, stdout SHA-256 a9d08f4cade81ddf, JSON output SHA-256 0757eba2274e8d1e, zero shared
-  imports, independently rebuilding O_243 and O_81 from scratch, verifying K = <<[C^(-1), sigma]^3>>_{G_5} has order 9, is abelian,
-  and acts freely on all 648 fibers, computing Delta_64 by independent sparse walk power traces, verifying exact Z-irreducibility
-  and Sturm root bracket of g_new(v) and f_new(x), plus an independent 50-digit mpmath Lanczos eigenvalue computation on the
-  972-dim new-fiber subspace confirming u_max lies strictly inside (321725642458145 / 10^13, 321725642458146 / 10^13) with 0
-  discrepancies)
+  (SHA-256 b23238981329040e, stdout SHA-256 a9d08f4cade81ddf, JSON output SHA-256 35a272279504a17f, zero shared
+  imports, independently rebuilding O_243 and O_81 from scratch, constructing K = <<[C^(-1), sigma]^3>>_{G_5} and verifying
+  |K| = 9, abelian, and free on all 648 fibers, computing Delta_64 by independent full 972 x 972 and 108 x 108 DomainMatrix
+  repeated squaring, verifying exact Z-irreducibility and Sturm root isolation of g_new(v), f_new(x), and cos(pi / 9) > 15 / 16,
+  reconstructing an exact nonzero Z^972 new-fiber witness w_972 satisfying f_u(S_243) w_972 == 0 identically over ZZ, running an
+  independent 50-digit mpmath Lanczos eigenvalue check inside (321725642458145 / 10^13, 321725642458146 / 10^13), and verifying
+  2/2 planted-fault checks with 0 discrepancies)
 - already on main?: git grep sweep for "321725642458145|g_new_v|Delta_64" on origin/main (c44f33ee8) returns 0 hits: refiles
   Q0104's E3 theorem per M51 on a fast split card; B2015 R2 gave only a double-precision numerical ceiling at mod 243 without the
   order-9 abelian kernel K, the irreducible degree-36 minimal polynomial, the Z^513 witness, or the exact integer Delta_64 < 35^32
   proof
 - what would make it fail: |K| != 9 or K non-abelian or non-free on mod-81 fibers, g_new(v) or f_new(x) reducible over Q, the
   witness z_0 failing exact Z-kernel vanishing or failing to vanish on any mod-81 fiber, Sturm bracket failing to isolate the unique
-  top root of g_new(v), or Delta_64 >= 35^32; standalone pure-stdlib c117_control.py confirms tightening the ceiling 35 -> 32 fails
-  against the exact trace (32^32 < Delta_64 < 35^32), exiting 1
+  top root of g_new(v), or Delta_64 >= 35^32; c117_control.py confirms tightening the ceiling 35 -> 32 fails against the exact trace
+  (32^32 < Delta_64 < 35^32) and perturbing 180361 -> 180360 collapses tau_+ nullity from 18 to 0, exiting 1
