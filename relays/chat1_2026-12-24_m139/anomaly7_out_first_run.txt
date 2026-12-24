@@ -1,0 +1,13 @@
+== 1. one fermion on real projective space, by a sum
+On the sphere S^2m in R^(2m+1), with spinors read in C^(2^m), the eigenspaces of the Dirac operator are the monogenic polynomials P_k of degree k (eigenvalue m + k) and x P_k (eigenvalue -(m + k)). Under x -> -x the first has parity k, the second k + 1. So RP^2m keeps one sign for each k, (-1)^k.
+   eta(RP^2) = 1/4 
+   eta(RP^4) = 1/8 (dimension 4: order 8 for a Dirac fermion, 16 for a Majorana one, as known)
+   eta(RP^6) = 1/16 
+   eta(RP^8) = 1/32 (dimension 8: order 32, as in the literature)
+
+== 2. the adjoint of E8: roots, involutions, indices
+   traces of the involutions exp(i pi v) on the 248 (v a root, or a sum of two orthogonal roots): {24.0: 240, -8.0: 126} | the identity: 248 | modulo 32: {24.0} 24
+   the 248 under the SU(2) of a root: 1 of weight 2, 56 doublets, the rest singlets -> sum of (weight)^2/2 over the 248 = 60  and of (weight)^4/24 = 6
+   ch(248) = 248 + 60 a + 6 a^2 + ...
+
+== 3. the phase -2 pi i eta on test spaces (X, a); eta modulo 1

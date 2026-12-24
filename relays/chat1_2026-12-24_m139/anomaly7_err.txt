@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<path>/anomaly7.py", line 33, in <module>
+    for t, nm in [(248, "a = 0")]+[(t, "a = x^4, holonomy of trace %d" % t if t == -8 else "holonomy of trace %d" % t) for t in sorted(inv)]: rows.append(("RP^8, %s" % nm, mod1(t*e8), None, 0, None))
+                                                                                                                                                                            ~~~~^^^^^^
+  File "<path>/anomaly7.py", line 7, in <lambda>
+    mod1 = lambda x: x-(x.numerator//x.denominator)
+                        ^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'numerator'

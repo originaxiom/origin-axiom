@@ -18,7 +18,7 @@ e8 = eta_rp(4); e4 = eta_rp(2)
 print("\n== 2. the adjoint of E8: roots, involutions, indices")
 R = [tuple(F(s[0]) if i == p[0] else F(s[1]) if i == p[1] else F(0) for i in range(8)) for p in itertools.combinations(range(8), 2) for s in itertools.product((1, -1), repeat=2)]+[tuple(F(s, 2) for s in t) for t in itertools.product((1, -1), repeat=8) if sum(x < 0 for x in t) % 2 == 0]; assert len(R) == 240
 dot = lambda u, v: sum(p*q for p, q in zip(u, v)); inv = Counter()
-for v in R+[tuple(p+q for p, q in zip(R[0], s)) for s in R if dot(R[0], s) == 0]: inv[8+sum((-1)**int(dot(v, r)) for r in R)] += 1            # g = exp(i pi v), v in the root lattice
+for v in R+[tuple(p+q for p, q in zip(R[0], s)) for s in R if dot(R[0], s) == 0]: inv[8+sum(1-2*(int(dot(v, r)) % 2) for r in R)] += 1            # g = exp(i pi v), v in the root lattice
 print("   traces of the involutions exp(i pi v) on the 248 (v a root, or a sum of two orthogonal roots):", dict(inv), "| the identity: 248 | modulo 32:", {t % 32 for t in inv}, 248 % 32)
 al = R[0]; br = Counter(int(dot(al, r)) for r in R); print("   the 248 under the SU(2) of a root: %d of weight 2, %d doublets, the rest singlets" % (br[2], br[1]//1), "-> sum of (weight)^2/2 over the 248 =", sum(int(dot(al, r))**2 for r in R)//2, " and of (weight)^4/24 =", F(sum(int(dot(al, r))**4 for r in R), 24))
 c2, c4 = F(sum(int(dot(al, r))**2 for r in R), 2), F(sum(int(dot(al, r))**4 for r in R), 24)       # ch = 248 + c2 a + c4 a^2, a = x^2 the generator of H^4
