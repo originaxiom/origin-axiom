@@ -61,3 +61,23 @@ And: dropping the row frees no value (0.95).
 - A new bit or tool that N needs and this card's answer leaves out.
 
 0 of 19.
+
+## Addendum, 2026-12-24, 08:55 UTC, at main's M140 (P-893), before its script
+
+M140 keeps M138 and adds: say also what dropping **SE1** breaks (the torsion-free row, which picks one closed run).
+Without SE1 and SE2 every closed run of the moves is allowed: every hyperbolic class g of GL(2, Z), the swap being a
+move (GM3c). Even runs (determinant 1) give spaces that can be oriented, odd runs give spaces that cannot. The verdicts
+and the walls are those above, now asked of all runs. Script: `without_se1.py`, SnapPy and exact algebra, words to
+length 6.
+
+**Seen by hand first.** A reflection of the plane has determinant -1 and is itself a product of moves, so g and its
+mirror image are one class of GL(2, Z). Every move fixes x = y = z = 0 on the trace surface.
+
+| No. | Expected for all runs | Probability |
+|---|---|---|
+| Z1 | W2 is false: some even run has a Chern-Simons number that is not 0 modulo 1/2 | 0.97 |
+| Z2 | but no class of runs has a sign for it, so W1a, W4 and W6 return for the whole as "a sign must be put in" | 0.85 |
+| Z3 | W1b, W5's conclusion and W7 stand | 0.85 |
+| Z4 | W8: for every even run kappa is free on a curve; for odd runs the linear representations are isolated for some runs and fill a curve for others | 0.8 |
+| Z5 | what every run shares is the common point alone among irreducible linear representations of the fibre | 0.75 |
+| Z6 | dropping SE1 costs the field: the runs do not share an invariant trace field | 0.95 |

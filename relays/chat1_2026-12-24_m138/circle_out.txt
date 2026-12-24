@@ -1,0 +1,9 @@
+the tick, as walls_on_n.py defines it: def tick(m, X):
+signs (1, 1) : x = u - I*v , z = u + I*v ; what is left: real part -u**2 + 2*u - v**2 = 0, imaginary part 0 = 0 ; kappa = -u**3 + 3*u**2 - u*v**2 - 3*v**2 - 2 + i * -v*(u**2 - 2*u + v**2)
+signs (1, -1) : x = -u + I*v , z = -u - I*v ; what is left: real part u**2 - 2*u + v**2 = 0, imaginary part 0 = 0 ; kappa = -u**3 + 3*u**2 - u*v**2 - 3*v**2 - 2 + i * -v*(u**2 - 2*u + v**2)
+signs (-1, 1) : x = u - I*v , z = -u - I*v ; what is left: real part -u**2 - 2*u - v**2 = 0, imaginary part 0 = 0 ; kappa = u**3 + 3*u**2 + u*v**2 - 3*v**2 - 2 + i * v*(u**2 + 2*u + v**2)
+signs (-1, -1) : x = -u + I*v , z = u + I*v ; what is left: real part u**2 + 2*u + v**2 = 0, imaginary part 0 = 0 ; kappa = u**3 + 3*u**2 + u*v**2 - 3*v**2 - 2 + i * v*(u**2 + 2*u + v**2)
+signs (1, 1): u^2 + v^2 = 2u, the circle |y - 1| = 1, with x = conj y, z = y. Put s = |y|^2 = 2u, 0 <= s <= 4:
+   kappa - (s^2 - 3 s - 2) = 0
+   range of kappa: from -17/4 at s = 3/2 to 2 at s = 4 | kappa = -2 (the cusp stays a cusp) at s = [0, 3]
+   s = 3: y = 3/2 +- i sqrt(3)/2, the knot's holonomy (walls_on_n.py). s = 0: x = y = z = 0, the quaternion group and 2T. s = 4: x = y = z = 2, the trivial traces.
