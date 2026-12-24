@@ -1,0 +1,27 @@
+{
+ "card": "Q0262",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT. The one fault for which Q0248 was returned is corrected, and every statement of the card comes out by my own frame C and my own L_2, reading none of the producer's files. The Frobenius pair as now printed, -c_acc/16 in y_1 and +c_acc/16 in y_2, solves y'' + (1/4)(wp + c_acc) y = 0 at order z^(1/2) and is what solutions transported by the equation show. The Higgs triplet is c^(1) to 1e-20; the baseline 7-vector and C02 to C08 are invariant at tau_A, tau_A + 1 and -1/tau_A below 1e-10; the shifts are C01 0.1028, C02 0.0609, C03 0.0949, C04 0.0651, C05 0.1162, C06 0.0015, C07 0.1342, C08 0.4714, all above 1e-3. C05 can be read two ways, the Ford height replacing tilde L_2 alone or L_2 throughout; both are invariant and both shift the vector by more than 1e-3 (0.1477 and 0.1162), so nothing turns on it. s_2/s_0 is above 3/100 at i, e^(i pi/3) and (1 + i sqrt(5))/2 (least 0.0357). L_2 tends to pi + ln pi - 3 ln 2 like 1/Im tau. At Re tau = 13/100 each of the four ratios falls strictly from Im tau = 60 to 80 to 100 on each of the 12 rays; the least slopes on W_-, the world the card now names, are within 2e-3 of (1/10, 1/2) and (1/5, 11/20); the slopes of s_1/s_0 follow B1788's closed form ray by ray. At Im tau = 100 every |V| is within 1e-11 of a permutation matrix, |V_22| is below 1e-11 in the card's ascending order, and the averages are (5/12, 5/12, 7/12) on W_- and (7/12, 7/12, 5/12) on W_+ to 1e-11. q = e^(-2 pi y) is transcendental for algebraic y > 0 by Gelfond-Schneider. A remark, not a condition: the effect line's 9.4% for C03 is the shift 0.0949 cut, not rounded, and is an absolute shift of the vector, as the definitions say. Not tested: the slopes of s_2/s_0 ray by ray against a closed form, for which I compared the least values only. Disclosed: the listener's line had shown me the grade of the peer's note on this card (extended, re-derived in part); I have not opened it. The control drops the E_2 term from the second Serre derivative; C03 then loses its invariance and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0262/check.py",
+  "sha256": "e74cf0c3e7268c76",
+  "run_as": "python3 relays/sm3_bank/Q0262/check.py",
+  "control": "python3 relays/sm3_bank/Q0262/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 10,
+  "sha256": "c940b74a11662a88"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

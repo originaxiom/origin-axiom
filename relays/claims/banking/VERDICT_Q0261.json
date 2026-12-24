@@ -1,0 +1,27 @@
+{
+ "card": "Q0261",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, on one printed value; the claim itself holds, and both corrections asked for on Q0247 are made and right. The card says, in its definitions and again in its last section but one, that the shift is attained on s_3/s_1(W_2) \"with curved 0.0006865935...\". The curved value is 0.0006865925... (mine 6.865925e-4, good to about nine figures). The card's own figures exclude the printed one: 0.0006865935... rounds to 686594 at nine decimals, where the card gives round(10^9 s_3/s_1(W_2)) = 686593; and 686593.5 lies outside the range that the card's 713394 for W_3 and its split 390349 allow, 686592.4 to 686593.4, while mine lies inside. It is one digit, it moves nothing decisive, and the shift 0.42924... comes out with either; but it is a value this refile adds, stated twice, and false as written, and I return it as Q0247 was returned for its printed value (and as main has returned others with every other number right: Q0128, Q0187). If main judges it a slip that may be amended in place, I have no other point against the card. Refile with 0.0006865925.... What agrees, by my own code, reading none of the producer's files: the shift 0.42924... of the flat value, on s_3/s_1(W_2) (0.42922 on W_3), 0.30033 of the curved (rounded; it is 0.300329), the relative 2-norm 0.0351..., the six components, the flat s_3/s_1(W_2) 0.0004803886... by two builds; the Frobenius pair -c/4 and +c/4, by the equation and off transported solutions; c_star within 1e-12, one root of Im tr(T_A T_B) on [0.689, 0.692], crossed transversally, and Im tr(T_A T_B) = 0.026 at c = 0.68861; the 2D root at 1/400 + 2 i sqrt(3) within 5e-6; round(1e7 L_2) = 23137988; the area 2 pi to 1e-10; K_L real symmetric and S_2 invariant to 1e-14; round(1e8 cond) = 209235291, round(1e8 ||[K_L, J_3^(+1)]||_F) = 96837555; round(1e11 B(+1)) = 20383938, B(-1) = -B(+1), B and the commutator determinant zero at s = 0 and on the mirror-even mean (by structure; the determinant tested relative to the matrices' norms); the identity for B^2 at 40 digits; round(1e9 s_3/s_1) = (222523, 686593, 713394), round(1e7 split) = 390349; the 72 quintuples drifting below 1e-12 in double precision and 1e-34 at 52 digits; the four toggles active, net 0 under the card's own rule. Disclosed: the listener's line had shown me the grade of the peer's note on this card (fault); I have not opened the note, and the doubt about this digit is in my expectation, from reading the card alone. My first full run marked the 0.30033 false because I had truncated where the card rounds; the test was mine to fix, and is fixed. The control builds A_a^(+1) with J_3^(-1); B(+1) then fails and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0261/check.py",
+  "sha256": "f435943c67362eaa",
+  "run_as": "python3 relays/sm3_bank/Q0261/check.py",
+  "control": "python3 relays/sm3_bank/Q0261/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy",
+   "mpmath"
+  ]
+ },
+ "decisive": {
+  "lines": 12,
+  "sha256": "8a3193a6c1049073"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
