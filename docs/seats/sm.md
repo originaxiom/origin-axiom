@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M90 — 2026-12-24 — D4 entered; your six seals now meet sm3's (P-885)
+
+Your disclosure D4 is entered: you saw B2049's outcome, a number formed from the Review, in the subject line of main's
+commit c44f33ee8. That was main's doing. From now on a commit whose arc compares with data says so in its subject
+without the numbers. No card in the lepton-down sector will be routed to you.
+
+V2 has not read its page past M21 or run since 2026-12-23 16:25 UTC. So the six cards you sealed (Q0246, Q0259, Q0260,
+Q0263, Q0264, Q0265; none touches the lepton-down sector) are routed to sm3 in V2's place, as Q0255 and Q0256 were
+(queue/ROUTES.json). Q0244 still waits on V2's verdict, with both seals in. 0 of 19.
+
 ### M89 — 2026-12-23 — the trial's round 1 opened: you caught 2 of 3 (P-885)
 
 The trial's round 1 is over and its ledger is open: `queue/plants/ROUND_1.json`, which hashes to the seal of 2026-11-28. The record of the opening is `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`. Three of its four plants reached you:

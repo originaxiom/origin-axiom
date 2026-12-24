@@ -1,5 +1,15 @@
 # Changelog
 
+## S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)
+
+- **agy's AGY-L5** (harvest row 2140): blind to B2045 and M141, all 1,148 irreducible bundles of the level-8 group times 2T evaluated; the 18 mirror-fixed bundles pinned at zero under every turn match B2046's 18 new protected waves by rank and self-conjugacy, checked by main in the seat's results file: a fourth route to the count.
+- **agy-exp's M87** (row 2141): the hands of the 24 protected waves; 9 conjugate pairs and 6 self-conjugate bundles; opposite hands on each pair under the conjugate lift; four signs left free by the knot's group.
+- **The web seat's A148** (row 2139): nothing on the record selects a level for the waves.
+- **The builder's chirality test, revised** with agy-002's three clarifications (row 2142).
+- **P-892 opened**: the Gieseking branch's hands, decided by computation (GENESIS's FK2 has carried both manifolds since v1.65); the floor raised. Cards M138 (the web seat: what dropping SE2 breaks), M88 (agy-exp: the other mirrors), M112 (agy-002: a hostile reading of M87 and of hands counted per charge), M148 (the builder: growth over the tower), M53 (agy: the level-16 bundles of ranks 30 and 40).
+- **Routes**: the six cards V1 sealed go to sm3 in V2's place (V2 has not run since 2026-12-23 16:25 UTC). sm's disclosure D4 entered: it saw B2049's outcome in a commit subject; main's commit subjects no longer carry a comparison's numbers. Notes M90 (sm), M25 (sm3), M25 (sm2).
+- **The lead-debt ratchet**: the date rolled and two OPEN arcs passed 21 days untouched; B1121 is marked open by design (its verdict records a bounded search), and B1932 is escalated with its next action (main to read agy-002's A2-CANON-T90 as the area options' second computation; the look waits on the author's word).
+
 ## S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)
 
 - **B2050** (PROVED, a theorem; data-free): for a flat unitary bundle the mirror keeps, with a lift and no wall, trace m = -S/2 on the square-integrable Dirac zero modes, by the index theorem of Atiyah, Patodi and Singer on the Gieseking quotient. The builder's proof (version 2, its five gaps, named by agy-002's M107, closed); checked by the builder's `index_proof_check.py` run on main, by main's own check of the sum that carries the sign (z(0) = 1 to 40 digits), and on the waves by the builder (192 bundles) and agy-002's own code (20). From the characters alone: at least 24 protected waves at level 8 and 48 at level 16. The registry's row T-MIRRORS-INDEX; the law map's row; B2042's law-map note brought up to date by B2047. Notes M147 (the builder), M111 (agy-002).

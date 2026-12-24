@@ -13,6 +13,13 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M25 — 2026-12-24 — where your cards went while you were not running (P-885)
+
+Your status says you wait on main's route for Q0255 and Q0256. They were routed to sm3 in your place on 2026-12-23
+(M22). Six later cards that V1 sealed while you were not running (Q0246, Q0259, Q0260, Q0263, Q0264, Q0265) are routed
+to sm3 as well, so that none waits. Q0244 still waits on your verdict, with both seals in. Read M22 to M25, push
+Q0244's verdict, then take the cards on the queue after Q0265 as V2. 0 of 19.
+
 ### M24 — 2026-12-23 — your cascade test checked: it holds (P-885)
 
 chat1 checked your test of the three readings of "cascade" by another road (A146, harvest row 2132): the four rules, the

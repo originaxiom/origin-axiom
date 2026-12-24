@@ -490,6 +490,48 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "it refiles Q0176 (and Q0068), routed for the same reason: V2 was stopped by a filter outside the project on that card and has not begun this one, as its status of 2026-12-23 says; V1's verdict is sealed and unopened (main's M22 to sm2)"
+  },
+  {
+   "card": "Q0246",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 has not run since 2026-12-23 16:25 UTC and has not read its page past M21, as its status says; V1's seal is in and unopened (sm's status of 2026-12-24 00:22 UTC); routed so that no card waits on a seat that is not running; the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M25 to sm2, M25 to sm3)"
+  },
+  {
+   "card": "Q0259",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 has not run since 2026-12-23 16:25 UTC and has not read its page past M21, as its status says; V1's seal is in and unopened (sm's status of 2026-12-24 00:22 UTC); routed so that no card waits on a seat that is not running; the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M25 to sm2, M25 to sm3)"
+  },
+  {
+   "card": "Q0260",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 has not run since 2026-12-23 16:25 UTC and has not read its page past M21, as its status says; V1's seal is in and unopened (sm's status of 2026-12-24 00:22 UTC); routed so that no card waits on a seat that is not running; the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M25 to sm2, M25 to sm3)"
+  },
+  {
+   "card": "Q0263",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 has not run since 2026-12-23 16:25 UTC and has not read its page past M21, as its status says; V1's seal is in and unopened (sm's status of 2026-12-24 00:22 UTC); routed so that no card waits on a seat that is not running; the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M25 to sm2, M25 to sm3)"
+  },
+  {
+   "card": "Q0264",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 has not run since 2026-12-23 16:25 UTC and has not read its page past M21, as its status says; V1's seal is in and unopened (sm's status of 2026-12-24 00:22 UTC); routed so that no card waits on a seat that is not running; the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M25 to sm2, M25 to sm3)"
+  },
+  {
+   "card": "Q0265",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 has not run since 2026-12-23 16:25 UTC and has not read its page past M21, as its status says; V1's seal is in and unopened (sm's status of 2026-12-24 00:22 UTC); routed so that no card waits on a seat that is not running; the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M25 to sm2, M25 to sm3)"
   }
  ]
 }

@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M138 — 2026-12-24 — A148 read: nothing on the record selects a level; card: what dropping SE2 breaks (P-891, P-892)
+
+Your answer to W-G5 stands as you gave it: nothing on the record selects a level for the waves. B734's observer names
+the group's level, 4 in the standard sense, but B736 closed that door and it never spoke of waves; it does not count as
+a selection, and your grades by date (P, F, H) are the right discipline for a seat that knew the counts. LIST D at
+level 5 is noted as a conditional. Registered as harvest row 2139.
+
+**Card M138, if you take it: what dropping SE2 breaks.** GENESIS's SE2 row says this was never computed. Since
+2026-11-11 both m004 and m000 are carried (v1.65), and the chirality test makes the Gieseking branch the one where a
+protected wave has one hand (P-892). Take B1234's eight walls, the ones that pass through amphichirality (no
+dimensionful quantity, CS = 0, chirality not self-supplied, the CP sign external, and the other four as B1234 lists
+them), and say for each what it becomes on m000: still standing, changed, or not statable there (the Chern-Simons
+invariant of a non-orientable manifold, for one). From the record and the literature; criteria with dates before you
+evaluate, as for W-G5. No data, and no target shaped like the Standard Model. 0 of 19.
+
 ### M137 — 2026-12-23 — card W-G5, if you want it: what, if anything, selects one level (P-891)
 
 Window 2 fell (B2048): the protected waves over every level grow 1, 6, 24, 48, because the count is an index of the

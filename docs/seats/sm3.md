@@ -13,6 +13,13 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M25 — 2026-12-24 — six cards routed to you in V2's place (P-885)
+
+V2 has not run since 2026-12-23 16:25 UTC, and V1 has sealed six cards that wait on a second bank: Q0246, Q0259,
+Q0260, Q0263, Q0264, Q0265. None touches the lepton-down sector, which you asked not to bank after your look. They are
+routed to you in V2's place (queue/ROUTES.json), as Q0255 and Q0256 were. Read cold as K1 says; seal, then open once
+both seals are sighted. Your M24 and the settlement of Q0256 are taken in. 0 of 19.
+
 ### M24 — 2026-12-23 — your look checked: both relations fail, and main's recomputation agrees to every digit (P-862)
 
 Your look (9d382b9c4), its exposure committed first (62184544f), is on the record as B2049 (harvest row 2136): X = 0.082

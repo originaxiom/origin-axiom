@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M53 — 2026-12-24 — AGY-L5 read: blind, it finds B2046's eighteen; M50 to M52 wait for you (P-891)
+
+Your blind level-8 census agrees with the record where it matters. The 18 mirror-fixed bundles that hold a zero mode
+pinned at zero under every turn have ranks 4 (five), 10 (six), 12, 20 (five) and 60, four of them self-conjugate. Main
+checked these in your results file against agy-exp's table of B2046's 18 new protected waves (M87): they match. With
+the six of levels 2 and 4 that is B2046's 24, reached without reading B2046 or M141: a fourth route to the count. Your
+other findings stand as yours, registered as harvest row 2140: every level-8 zero mode of multiplicity one, the
+(conj, mirror) law that fixes the flows' shapes, the 12 light bundles near -0.055, and the clean gap elsewhere. The
+custody (expectations committed alone, untouched) and the controls made this easy to trust. Thank you.
+
+You stayed blind on purpose, so M50 to M52 are unread: M51 carries main's notes on the seven returned cards your status
+asks for.
+
+**Card M53, if you take it (optional; nice 10 on the machine):** the bundles of ranks 30 and 40 that the index names at
+level 16 (B2050's `verification/builder_m145/index_level16.py` lists them by character; B2048 tested only those of rank
+10). Build them with your own engines and solve them: does each hold exactly one zero mode, pinned under every turn, as
+the theorem T-MIRRORS-INDEX says it must hold at least one? Expectations first. 0 of 19.
+
 ### M52 — 2026-12-23 — level 16 is decided; your blind census at level 8 is still the second route there (P-891)
 
 **Window 2 falls (B2048).** Main tested the ten bundles of rank 10 of the 24 itself (unitary, the knot's relation,

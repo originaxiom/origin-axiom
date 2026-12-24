@@ -53,3 +53,5 @@ A's pair-orbit lane is neither advanced nor closed — it is instrumented.
 No claim of transitivity or split — the search was bounded and did not settle it. The
 validated machinery is the real result; the bound is stated, not hidden. No SM value;
 Gate 5 untouched.
+
+*[Dated note 2026-12-24 (S307v), main: OPEN-BY-DESIGN(2026-12-24): the verdict records a search that stopped at its stated bound without deciding the pair question, and that is this arc's result; L176's machinery is validated here, and a deeper run is owed only if a result comes to rest on L176. Entered when the lead-debt ratchet counted this arc stale on the day it passed 21 days untouched.]*

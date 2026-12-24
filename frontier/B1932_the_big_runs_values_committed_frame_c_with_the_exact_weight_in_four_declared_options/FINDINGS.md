@@ -72,3 +72,5 @@ build returns the other row. Taking the other row moves those four grid values b
 more than 200 times below the read-out's own sampling error (3.6e-4 to 1.9e-3), so B1932's committed move-count values
 stand. The grid's dependence on a tie is a fact of its construction. A reader rebuilding it with another build gets
 other values at those four points, and the same read-out.
+
+*[Dated note 2026-12-24 (S307v), main: ESCALATED(2026-12-24: next action: main reads agy-002's A2-CANON-T90 (harvest row 1835, registered by its commit lines and not yet read) as the second computation of the area options; the move-count options' is agy-exp's X-EXACT-W (B1937); the look itself waits on the author's explicit word, which no one has asked for, and the listening turn of 2026-11-25 puts no SM-shaped test first). Entered when the lead-debt ratchet counted this arc stale on the day it passed 21 days untouched.]*

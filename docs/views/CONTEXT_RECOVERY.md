@@ -43,13 +43,13 @@
 | … NEGATIVE | 390 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 891 |
-| … “QUEUED” | 312 |
+| register points | 892 |
+| … “QUEUED” | 313 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 559 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2138 |
+| harvest rows (the last number) | 2142 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -73,8 +73,9 @@
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 117)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 118)
 
+- **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
@@ -114,10 +115,10 @@
 - **P-675** (LEAD, 2026-11-04) — “P-639's AMPHICHIRAL HALF: whether m004's orientation-reversing involution (beyond the frame's mirror) acts on the sectors' twist data so as to single out the lepton–down pair”
 - **P-663** (LEAD, 2026-11-04) — “THE CHEAPEST JOINTS TO EARN ON THE SCOREBOARD (B1834 § 2): B08, the L₂ number the agy lane uses at its cell, against B1667's L₂(τ) (a match takes one borrowed joint out of 16 rows); B47, the torsion…”
 - **P-638** (LEAD, 2026-11-04) — “U_e AND THE PMNS IN B1656's FRAME — A CANDIDATE SECOND HELD-OUT QUANTITY (the chronicle archive (web era), 2026-07-15: U_e never computed; L189 item (1), starred as one of the record's two genuine ph…”
-- **P-637** (LEAD, 2026-11-04) — “THE LOOP LIFT OF THE RANK-≤2 YUKAWA (the chronicle archive (web era), 2026-07-01: a radiative flavour ladder — third generation at tree, second at one loop, first at two — run in chat; its result and…”
 
 ## The last landings (CHANGELOG)
 
+- “S307v THE NIGHT'S HARVEST: AGY'S BLIND LEVEL-8 CENSUS FINDS B2046'S EIGHTEEN; THE HANDS COME IN CONJUGATE PAIRS; NOTHING SELECTS A LEVEL; P-892 OPENED (P-885, P-891, P-892) (2026-12-24)”
 - “S307u B2050: THE MIRROR'S INDEX IS A THEOREM: ON THE FIGURE-EIGHT THE MIRROR'S TRACE ON THE ZERO MODES IS MINUS HALF THE CUSP'S SIGN SUM (P-891) (2026-12-23)”
 - “S307u B2049: THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS TEN AND FIFTEEN, SO FRAME C'S COUPLING GIVES THE LEPTONS NO HIERARCHY OF THEIR OWN (P-862, P-891) (2026-12-23)”
 - “S307t THE ACCELERATION THE AUTHOR APPROVED: CARDS ON WHAT SELECTS ONE LEVEL AND ON THE HANDS OF THE PROTECTED WAVES (P-891) (2026-12-23)”
@@ -125,11 +126,10 @@
 - “S307r THE COMPARISON STEP BROUGHT FORWARD AT THE AUTHOR'S WORD: THE SEALED RULE PUBLISHED, THE LOOK TO SM3 (P-862, P-887) (2026-12-23)”
 - “S307q SEAL: THE COMPARISON OF B1949'S RELATIONS WITH DATA, FIXED BEFORE ANY LOOK (2026-12-23)”
 - “S307p B2047: THE FOUR BOUNDED WAVES OF LEVEL FOUR ARE HALF-INTEGRAL-WEIGHT LIFTS OF THE ELLIPTIC CURVE 24a OVER Q(sqrt-3), FOUND BY MAIN, SEALED, AND FOUND AGAIN BLIND (P-885, P-889, P-891) (2026-12-…”
-- “S307o B2046: AT LEVEL EIGHT THE PROTECTED WAVES GROW FROM SIX TO TWENTY-FOUR, IN NEW FAMILIES; BY THE RULE SEALED FIRST, THE WAVES AS PARTICLES NOW STAND OR FALL AT LEVEL SIXTEEN (P-885, P-891) (2026…”
 
 ## The latest campaign line
 
-“LATEST (2026-12-23, S307u, with B2050 (PROVED, a theorem)).** The mirror's index: on the figure-eight the mirror's trace on the Dirac zero modes is minus half the cusp's sign sum, by the index theorem on the Gieseking quotient. The law that found the protected waves at levels 4, 8 and 16 before any was solved is proved; B2048's fall of window 2 now rests on it too.”
+“LATEST (2026-12-24, S307v).** agy's blind level-8 census finds B2046's 18 protected waves by rank and self-conjugacy (a fourth route to the count); agy-exp's M87 tables their hands (9 conjugate pairs, 6 self-conjugate, four signs the knot's group leaves free); the web seat finds nothing on the record that selects a level (A148). P-892 opens the Gieseking branch's hands, to be decided by computation: the anomaly test, what dropping SE2 breaks, the other mirrors, growth over the tower.”
 
 ## Completeness (nothing skipped silently)
 

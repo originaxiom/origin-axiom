@@ -22345,3 +22345,11 @@ check those flows by two routes.
 **Why it matters.** The record now knows why the waves are where they are, not only that they are there.
 
 0 of 19.
+
+## 2026-12-24 — A fourth route to the count, and the hands in pairs (S307v)
+
+**What happened.** Overnight one checker solved the wave equation on every bundle of the eighth level, without reading the record's answer, and found the same eighteen protected waves, by size and by kind. Another tabled the hands of all twenty-four: they come as nine mirror-image pairs and six singles, and the knot itself leaves four signs free. A third searched the record for anything that picks out one level, and found nothing.
+
+**Why it matters.** The count is as solid as a count can be. The open question has moved to what the hands mean for charges, and a test of internal consistency, with no data in it, can decide it.
+
+0 of 19.
