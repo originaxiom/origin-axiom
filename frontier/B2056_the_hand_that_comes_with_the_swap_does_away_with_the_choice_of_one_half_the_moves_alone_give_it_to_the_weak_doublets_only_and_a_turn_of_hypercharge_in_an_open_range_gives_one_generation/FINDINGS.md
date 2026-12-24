@@ -15,7 +15,7 @@ of the one phase that leaves; *fail*, if neither.
 ## What is put in
 
 - **From the older road:** level five (a postulate); that its symmetries are gauged; determinant one; that matter's states are the exterior algebra. **Not** put in: one half, for the hands; but see section 2 for the count.
-- **From the new line:** that the tick, add then exchange, is an act (GENESIS v1.65; no bare swap is used); the common point; a wave with spin on the run's space.
+- **From the new line:** that the tick, add then exchange, is an act (GENESIS v1.65, where it is carried and GM5c stays OPEN, M117; no bare swap is used, but for section 1, which uses P as an element of the group); the common point; a wave with spin on the run's space.
 - **To read its hand as the hand of matter** (B2051's premises, counted out by agy-002's M115): four more dimensions beside the run's space, the choice Pin+, and a charge that tells a bundle's two lifts apart. A neutral
   state has none, so nu has no hand to speak of.
 - **For statement 4 only:** a run that leaves the cube unturned, and one phase in an open range.

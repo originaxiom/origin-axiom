@@ -22393,3 +22393,13 @@ check those flows by two routes.
 **What we corrected.** We had said that one choice of the older road was gone. A reader showed that it is not: it no longer decides whether matter has a hand, but it still decides whether there is one copy of a generation or two. And we had kept calling it open whether the two records may change places. In our runs they only do so after an add, and that was settled in November.
 
 0 of 19.
+
+## 2026-12-24 — Three ticks, and the pieces stand together (S308b)
+
+**What happened.** We knew two things apart: how to get the Standard Model's forces, and how to get one whole generation in which every piece has the same hand. When we brought them together the forces merged into one larger force. Now we have found where the split between them can sit. The two records have counts, and each count is odd or even. On some closed histories those odds and evens come back exactly as they were, and there they can split the strong force from the weak without disturbing anything else. The smallest such history is the tick, done three times. A second seat was given the question without our answer and found the same.
+
+**What it is not.** It is a structure and not yet nature. A list of things is put in to get it, the matter among them: we checked whether matter could come from the forces themselves, and it cannot. There is one generation, unless three are placed by hand. There is no mass in it.
+
+**What we corrected.** The step before this one said that the energy of the fields carries a certain turn to its resting place. A reader showed that we had looked only at the largest part of that energy, and that the usual way of making it finite throws just that part away. The new result does not lean on it.
+
+0 of 19.

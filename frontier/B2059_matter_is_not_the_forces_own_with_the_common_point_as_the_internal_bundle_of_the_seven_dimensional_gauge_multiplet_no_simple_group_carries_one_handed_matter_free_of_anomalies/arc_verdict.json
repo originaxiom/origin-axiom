@@ -1,0 +1,25 @@
+{
+ "id": "B2059",
+ "verdict": "NEGATIVE",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2051",
+  "B2053",
+  "B2056"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the seven-dimensional gauge multiplet of a simple group on the space of a closed run that leaves the cube unturned, the common point as the flat bundle of its internal SU(2)",
+  "object": "whether its fermions alone give one-handed matter free of anomalies",
+  "reach": "class",
+  "hypotheses": "the turn of orientation in the identity's component of the group; nothing on the fibre but the common point, or what commutes with a maximal torus; simple groups to rank 8, the classical ones of any rank by B2051's theorem"
+ },
+ "claim_one_line": "MATTER IS NOT THE FORCES' OWN (NEGATIVE, PROVISIONAL until a second computation is in; exact; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no simple group to rank 8, over 607282 positions of the turn, special ones included, is there one with matter and no anomaly; so the exterior algebra of B2056 is a real input",
+ "weave_or_thread": "weave (every closed run that leaves the cube unturned, nothing chosen)"
+}

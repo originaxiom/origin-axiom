@@ -1,0 +1,31 @@
+controls, free of anomalies: the 16 of Spin(10) yes, 10 + 5bar of SU(5) yes, 10 + 5 of SU(5) no, 10 alone no
+A1    2 roots:      6 positions of T, special ones included;      2 with a net hand; free of anomalies: 0
+A2    6 roots:     28 positions of T, special ones included;     16 with a net hand; free of anomalies: 0
+A3   12 roots:    120 positions of T, special ones included;     88 with a net hand; free of anomalies: 0
+A4   20 roots:    496 positions of T, special ones included;    416 with a net hand; free of anomalies: 0
+A5   30 roots:   2016 positions of T, special ones included;   1824 with a net hand; free of anomalies: 0
+A6   42 roots:   8128 positions of T, special ones included;   7680 with a net hand; free of anomalies: 0
+A7   56 roots:  32640 positions of T, special ones included;  31616 with a net hand; free of anomalies: 0
+A8   72 roots: 130816 positions of T, special ones included; 128512 with a net hand; free of anomalies: 0
+B2    8 roots:     28 positions of T, special ones included;     20 with a net hand; free of anomalies: 0
+B3   18 roots:    120 positions of T, special ones included;    104 with a net hand; free of anomalies: 0
+B4   32 roots:    496 positions of T, special ones included;    464 with a net hand; free of anomalies: 0
+B5   50 roots:   2016 positions of T, special ones included;   1952 with a net hand; free of anomalies: 0
+B6   72 roots:   8128 positions of T, special ones included;   8000 with a net hand; free of anomalies: 0
+B7   98 roots:  32640 positions of T, special ones included;  32384 with a net hand; free of anomalies: 0
+C3   18 roots:    120 positions of T, special ones included;    104 with a net hand; free of anomalies: 0
+C4   32 roots:    496 positions of T, special ones included;    464 with a net hand; free of anomalies: 0
+C5   50 roots:   2016 positions of T, special ones included;   1952 with a net hand; free of anomalies: 0
+C6   72 roots:   8128 positions of T, special ones included;   8000 with a net hand; free of anomalies: 0
+C7   98 roots:  32640 positions of T, special ones included;  32384 with a net hand; free of anomalies: 0
+D4   24 roots:    496 positions of T, special ones included;    432 with a net hand; free of anomalies: 0
+D5   40 roots:   2016 positions of T, special ones included;   1888 with a net hand; free of anomalies: 0
+D6   60 roots:   8128 positions of T, special ones included;   7872 with a net hand; free of anomalies: 0
+D7   84 roots:  32640 positions of T, special ones included;  32128 with a net hand; free of anomalies: 0
+D8  112 roots: 130816 positions of T, special ones included; 129792 with a net hand; free of anomalies: 0
+G2   12 roots:     28 positions of T, special ones included;     24 with a net hand; free of anomalies: 0
+F4   48 roots:    496 positions of T, special ones included;    480 with a net hand; free of anomalies: 0
+E6   72 roots:   8128 positions of T, special ones included;   7936 with a net hand; free of anomalies: 0
+E7  126 roots:  32640 positions of T, special ones included;  32384 with a net hand; free of anomalies: 0
+E8  240 roots: 130816 positions of T, special ones included; 130560 with a net hand; free of anomalies: 0
+29 groups, 607282 positions, free of anomalies: 0

@@ -19720,6 +19720,38 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2058": {
+   "slug": "on every run that leaves the cube unturned the fibre can carry the split the standard models group with a whole generation of one hand and no phase left to choose",
+   "motifs": [
+    "closing",
+    "figure_eight",
+    "golden",
+    "z3_generation",
+    "amphichiral_cp",
+    "wrt_quantum"
+   ],
+   "refs": [
+    "B298",
+    "B955"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 14,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2059": {
+   "slug": "matter is not the forces own with the common point as the internal bundle of the seven dimensional gauge multiplet no simple group carries one handed matter free of anomalies",
+   "motifs": [
+    "action",
+    "golden",
+    "symplectic"
+   ],
+   "refs": [],
+   "obstacle": "gauge_dict",
+   "obstacle_conf": 14,
+   "status": "banked",
+   "domain": "dynamics"
+  },
   "B205": {
    "slug": "metallic quantum trace map",
    "motifs": [

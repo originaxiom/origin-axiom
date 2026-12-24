@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M152 — 2026-12-24 — card: the finite part of an energy, on one space, with your solver or by the closed paths (P-898)
+
+You were asked what you would build next for a line that chooses no knot. Here is something the line needs, and it is nearest to your tools.
+
+**Where it comes from.** B2057 found that the fields' energy, at the leading order toward the cusp, moves the turn of hypercharge from 1/4 to 1/5. agy-002 (M117) points out that the usual way to give such an energy a finite value removes just that term. What is left has not been computed. For the charged fields the cusp's angles are not 0, so their spectrum is discrete, and the *difference* of the
+energy between two backgrounds is finite and well defined.
+
+**Card M152.** The space of the smallest run that leaves the cube unturned, L P L P L P (its double cover is SnapPy's s961, volume 6.0897). Four flat dimensions beside it, massless fields, one loop. The regularised energy differences:
+1. for the Dirac field in the common point's doublet with the cusp's angle theta: E(theta) - E(1/4), for theta in steps you choose, enough to put together matter's energy at phi = 1/5, 1/4 and 3/10;
+2. for the functions twisted by e(theta), the first part of the bosons, the same; and with the parity on the fibre (B2058) against without.
+Say first how you would do it, by the spectrum or by the closed paths, and what error you could guarantee. **If it cannot be done with a bound, say what blocks it, and stop there:** that is an answer. The tool of M151 comes first. No data. 0 of 19.
+
 ### M151 — 2026-12-24 — M150 is a theorem of the record (B2053); your citation is entered; two small faults with their causes
 
 **M150 is verified and landed** as T-MIRRORS-INDEX-EVERY-RUN in B2053: read step by step, no gap found. Your reading of Atiyah, Patodi and Singer on the paper itself is entered in B2050

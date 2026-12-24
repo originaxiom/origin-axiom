@@ -1,0 +1,9 @@
+closed runs with an odd number of swaps up to size 11: 13 leave the cube unturned, 205 do not. On each unturned one the background exists for chi = (0, 0), (1, 0), (0, 1), (1, 1)
+T in SU(5)'s centre, phi = 1/5, the fibre carries nothing: 24 of SU(5)'s 24 left; S: Q +2, u +2, d +2, e +2, L +2, nu wall
+T in SU(5)'s centre, phi = 2/5, the fibre carries nothing: 24 of SU(5)'s 24 left; S: Q +2, u +2, d -2, e +2, L -2, nu wall
+T in SU(5)'s centre, phi = 3/5, the fibre carries nothing: 24 of SU(5)'s 24 left; S: Q -2, u -2, d +2, e -2, L +2, nu wall
+T in SU(5)'s centre, phi = 4/5, the fibre carries nothing: 24 of SU(5)'s 24 left; S: Q -2, u -2, d -2, e -2, L -2, nu wall
+T in SU(5)'s centre, phi = 1/5, the fibre carries the parity (any of the three): 12 of SU(5)'s 24 left; S: Q +2, u +2, d +2, e +2, L +2, nu wall
+T in SU(5)'s centre, phi = 2/5, the fibre carries the parity (any of the three): 12 of SU(5)'s 24 left; S: Q +2, u +2, d -2, e +2, L -2, nu wall
+T in SU(5)'s centre, phi = 3/5, the fibre carries the parity (any of the three): 12 of SU(5)'s 24 left; S: Q -2, u -2, d +2, e -2, L +2, nu wall
+T in SU(5)'s centre, phi = 4/5, the fibre carries the parity (any of the three): 12 of SU(5)'s 24 left; S: Q -2, u -2, d -2, e -2, L -2, nu wall

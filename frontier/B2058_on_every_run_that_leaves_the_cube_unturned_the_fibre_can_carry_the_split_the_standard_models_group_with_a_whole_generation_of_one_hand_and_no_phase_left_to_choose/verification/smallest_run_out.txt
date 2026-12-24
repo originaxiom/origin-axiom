@@ -1,0 +1,4 @@
+L P L P L P: the group has 8 elements; the common point's holonomies are 8 of them, so it is the quaternion group
+flat SU(5) backgrounds with T in the centre: 20; those that leave S(U(3) x U(2)), dimension 12: [(3, 0, 0, 2, 0), (3, 0, 2, 0, 0), (3, 2, 0, 0, 0)]   (order: trivial, the three parities, the doublet)
+in each the 3 is untouched and the 2 carries one parity; the 2 untouched and the 3 carrying a parity has determinant -1 and is not among them
+all, by the group left: ([1, 1, 1, 1], 3): 1; ([2, 1, 1, 1], 6): 1; ([2, 1, 1], 5): 3; ([2, 1], 4): 1; ([2, 2, 1], 8): 3; ([3, 1, 1], 10): 3; ([3, 1], 9): 1; ([3, 2], 12): 3; ([4, 1], 16): 3; ([5], 24): 1

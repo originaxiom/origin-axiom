@@ -1,0 +1,4 @@
+the moves turn the cube in 24 ways; the matrix modulo 4 and the determinant decide which
+unturned: modulo 4, up to sign: (1, 0, 0, 1) with determinant +1, (1, 2, 2, 3) with determinant -1
+the surface: 24 triangles of the moves and the swap; punctures: 6 cycles of L of length 4, two sheets of one puncture each: 3; no cone point and no mirror (both kinds tried); Euler number -2
+not orientable, 3 punctures, Euler number -2: the projective plane with three punctures; over the parities: [(0, 1), (1, 0), (1, 1)]

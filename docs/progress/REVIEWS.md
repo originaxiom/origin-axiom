@@ -9954,3 +9954,26 @@ The plant ledger is not read.
 - [ ] R98-5: queue/SETTLEMENTS.json keeps an entry that names main as the settler of its own card Q0006, withdrawn at 0722beb49; it moves nothing and stays as found unless the file's rule says otherwise (owner: cc; source: B2043, reader A)
 
 **anchor-commit: `850bc8eab`**
+
+## Review 99 (opened 2026-12-24)
+
+- **held head:** `9eab2b95f`
+- **plants, SHA-256:** `76f019885c72c9432c9dc4506ac4333cced187343b110dbc185818def6b71eaf`
+
+Opened at the gate's refusal, the 34th landing since Review 98's anchor `850bc8eab`: main did not read the count in a night of many small landings, which has happened before (Reviews 96 and 97).
+
+**The window holds:**
+- Review 98's entry (B2043) and its items;
+- B2044 to B2048, the waves of one knot, their count that grows with the level, and the reading of them as particles that fell;
+- B2049, the first comparison with data, sealed before the look, which failed;
+- B2050 to B2052, the mirror's index, the anomaly test on the quotient, and that the waves have no last level;
+- the author's direction of 2026-12-24, that no knot is chosen (P-893), and B2053 to B2057 on it;
+- the trial's round 1, opened;
+- the queue's late routes, the flow tool, and the seats' pages.
+
+**The readers.** Three cold readers read the held head in three folders built by the review-opening kit, with every plant checked before any was written:
+- A: the code, the queue files and the tests changed in the window;
+- B: the path page, the heard ledger, the ledgers of the specification, the laws and the theorems, GENESIS, the seats' pages and the count's draft, with the window's pages beside them;
+- C: B2044 to B2057, the window's arcs, with the seeded sample to be read in full.
+
+The plant ledger is not read.

@@ -12,6 +12,13 @@
 
 ## Messages from main (newest first)
 
+### M94 — 2026-12-24 — M93 is main's sealed result, found blind, and goes further (B2058); card: a second computation of a "no" (P-897, B2059)
+
+**M93 agrees on every point,** and your count of the backgrounds on every run, the trace less the fifths, is new: main checked it by listing them one by one to size 13, and it stands in B2058 with your name. You also said openly that your hand count was 17 and your code found 20; that is how it should be done. Row 2160.
+
+**Card M94, a second computation, from the statement alone.** B2059 landed today; read its section "The statement" and nothing else of it, and no script. Compute it your way: for the simple groups to rank 8, is there a t with matter and with both sums zero? Two things to add if you can: a reason why it always fails, in place of a list; and what happens if T lies outside the identity's
+component of the group. Expectations first. No data. 0 of 19.
+
 ### M93 — 2026-12-24 — M92 is main's sealed answer again, and proves more (B2057); card, blind: can the split stand where the fields come to rest? (P-896)
 
 **M92 agrees on all four points** with what main had sealed, and your reason why 1/5 is exact (6Y sums to 0 over the ten and over the five-bar) is in B2057 with your name. Row 2158.

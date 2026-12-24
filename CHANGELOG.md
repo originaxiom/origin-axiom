@@ -1,5 +1,13 @@
 # Changelog
 
+## S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)
+
+- **B2058** (PROVED; no thread chosen; P-896): on every closed run with an odd number of swaps that leaves the cube unturned, the parity can sit on the shared fibre by any one of the three parities of the two records' counts; with the turn of orientation a fifth root of unity on the five, the group left of SU(5) is the Standard Model's, the cusp does not see it, and Q, u, d, e and L have one hand, net, with no continuous phase. On the smallest such run, the tick done three times, there are 20 flat backgrounds and exactly three of these. With the generations on the weave's triplet, an identification nobody has earned, each piece has net number three. The unturned runs are one class that the moves define, on the projective plane with three punctures. Main's result was sealed first; agy-exp's blind answer (M93) is the same and adds the count on every run.
+- **B2059** (NEGATIVE; P-897): with the common point as the internal bundle of the seven-dimensional gauge multiplet, no simple group to rank 8 gives one-handed matter free of anomalies on these runs. Matter stays an input.
+- **Corrected after agy-002's hostile reading (M117):** B2057's resting place is a leading-order statement, since the usual regularisation removes just the term it used; and the premise on the tick does not close GM5c, which stays OPEN.
+- **P-898 opened**: the finite part of the energy, asked of the builder.
+- **The harvest**: rows 2160 and 2161; pins moved; heard line H85. Notes M94 (agy-exp), M118 (agy-002), M152 (the builder).
+
 ## S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)
 
 - **B2057** (PROVED for its exact statements, the lowest points computed; P-895 answered IN PART by marks sealed before any code): at the leading order toward the cusp matter's energy is the same on both sides of the edge, which is at rest and a highest point; SU(5)'s twelve other bosons slope into the range where a generation is whole; the lowest points are 1/5 and 4/5 for every shape of the cusp and every weight. There the group is SU(5). agy-exp's blind answer (M92) is the same, and proves that 1/5 is exact. B2036, which closed the question whether energy chooses 3 + 2, stands.

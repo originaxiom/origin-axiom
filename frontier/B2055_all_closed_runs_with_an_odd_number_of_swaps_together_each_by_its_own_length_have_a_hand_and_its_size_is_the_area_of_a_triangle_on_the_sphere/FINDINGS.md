@@ -5,7 +5,7 @@ twelve angles; data-free). Main, 2026-12-24. A weave result: every closed run, n
 
 ## What is put in: five things
 
-1. that the swap is a legal move *[put right 2026-12-24, S308a: it follows from the tick as an act, carried in GENESIS since v1.65, and from undoing an act, GM5b, adopted: P = L^-1 (L P)]*;
+1. that the swap is a legal move *[put right 2026-12-24, S308a: it follows from the tick as an act, carried in GENESIS since v1.65, and from undoing an act, GM5b, adopted: P = L^-1 (L P); GM5c itself stays OPEN there, and this is one of its two branches, M117]*;
 2. that one looks at the common point, the one state but the trivial one that every move keeps;
 3. that the question is put to a wave with spin: the first-order operator D on the triangle that the moves and the swap leave of the half plane;
 4. the sign of L's lift, one bit, which changes the size;

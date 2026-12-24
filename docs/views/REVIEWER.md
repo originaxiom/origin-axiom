@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1754** |
-| words of findings prose | **1,627,057** |
+| research arcs with findings | **1756** |
+| words of findings prose | **1,630,064** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1754** (100.0 %) |
+| arcs carrying an authored verdict | **1756** (100.0 %) |
 | recorded closures | **864** (692 classified, 172 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,8 +33,8 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1245 |
-| NEGATIVE | 390 |
+| PROVED | 1246 |
+| NEGATIVE | 391 |
 | OPEN | 106 |
 | RETRACTED | 13 |
 
@@ -65,13 +65,13 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2057`** (1348 words, 0 locks)  
-“THE FIELDS' LEADING ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY (PROVED for its exact statements, the lowest points computed; data-free; no thread chosen; P-895 in part by its sealed marks; found blind by agy-exp): matter's energy is the same at phi and 1/2 - phi, so the edge 1/4 is at rest, a highest point, and matter with the Standard Model's bosons is lowest at 1/5 and 3/10 alike; SU(5)'s twelve other bosons slope into the range, and with them the lowest points are 1/5 and 4/5 for every shape of the cusp and every weight, where Q, u, d, e and L have one hand; the group left there is SU(5), so the split 3 + 2 is given up”  
-`B2057_the_fields_leading_energy_moves_the_turn_of_hypercharge_off_the_edge_to_su5s_own_fifth_root_of_unity_where_a_whole_generation_has_one_hand_if_su5s_other_bosons_are_there/FINDINGS.md`
+**PROVED — `B2058`** (1734 words, 0 locks)  
+“ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-exp): with T a fifth root of unity on the five and the parity on the fibre by any one of the three parities of the counts, the group left of SU(5) is S(U(3) x U(2)), the cusp does not see it, and Q, u, d, e and L all have one hand, net, for phi = 1/5 and 4/5; a run of trace n has n - c such backgrounds for each T, at least three; on the smallest run, the tick done three times, 20 flat backgrounds in all, three of them these; with the generations on the weave's triplet each piece has net number three, the three being put in; the unturned runs are one class, the kernel of the moves' action on the common point, on the projective plane with three punctures”  
+`B2058_on_every_run_that_leaves_the_cube_unturned_the_fibre_can_carry_the_split_the_standard_models_group_with_a_whole_generation_of_one_hand_and_no_phase_left_to_choose/FINDINGS.md`
 
-**NEGATIVE — `B2049`** (727 words, 0 locks)  
-“THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons have no hierarchy of their own at levels 5 to 30”  
-`B2049_the_first_sealed_comparison_b1949s_lepton_down_relations_fail_at_orders_ten_and_fifteen_so_frame_cs_coupling_gives_the_leptons_no_hierarchy_of_their_own/FINDINGS.md`
+**NEGATIVE — `B2059`** (848 words, 0 locks)  
+“MATTER IS NOT THE FORCES' OWN (NEGATIVE, PROVISIONAL until a second computation is in; exact; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no simple group to rank 8, over 607282 positions of the turn, special ones included, is there one with matter and no anomaly; so the exterior algebra of B2056 is a real input”  
+`B2059_matter_is_not_the_forces_own_with_the_common_point_as_the_internal_bundle_of_the_seven_dimensional_gauge_multiplet_no_simple_group_carries_one_handed_matter_free_of_anomalies/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  
 “[RETRACTED 2026-11-13, the same day, by main: the channel norm IS a Kronecker limit, of the shifted lattice at the kernel's shift (B1919); the conclusion below went beyond its fits and is withdrawn; the numbers stand] B1656'S CHANNEL NORM IS NOT THE L-FUNCTION'S KRONECKER COEFFICIENT (SM-C7 step 3, run by main): at three points of the golden geodesic the norm is not alpha log|theta[c](0)| + beta a^2 Im tau + gamma(tau) over 30 characteristics (residual 22-25 on a spread of about 100, while a planted exact relation is recovered to 5e-15), nor log|g| of the Siegel function at c, c+1/2, Jc or Jc+1/2; its geodesic average is not affine in the averaged log|g| (residual 29 on 177). Outcome D: B1917 stands; B1737 section 4's reading fails for the frame's norm; P-384 is not paid by this route. Lead: the analytic torsion of the twisted torus is the Kronecker function, so a determinant-defined channel weight would be supplied by the arithmetic. 0 of 19.”  

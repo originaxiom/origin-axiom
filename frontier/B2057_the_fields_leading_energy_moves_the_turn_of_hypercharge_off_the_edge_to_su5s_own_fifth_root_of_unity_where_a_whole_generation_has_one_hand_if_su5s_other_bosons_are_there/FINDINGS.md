@@ -26,8 +26,8 @@ common point's doublet; for the last step, that all of SU(5) is gauged and not o
 
 ## The setting
 
-Toward the cusp the cross-section shrinks, the energy of massless fields grows without bound, and its leading coefficient is that of the flat Klein bottle: T: (x, y) -> (x + M/2, -y), l: y -> y + L, a = T T. A field adds minus the sum over the elements g other than 1 of (trace of g on the field) over |displacement|^7,
-fermions with the other sign. Seven is four dimensions beside the run's three; the power 4 is time alone. M/L is the run's own, and nothing below depends on it.
+Toward the cusp the cross-section shrinks, the energy of massless fields grows without bound, and its leading coefficient is that of the flat Klein bottle: T: (x, y) -> (x + M/2, -y), l: y -> y + L, a = T T. A field adds minus the sum over the elements g other than 1 of (trace of g on the field) over |displacement|^7, averaged over the cross-section,
+fermions with the other sign. *[Said better, M117: for an element that turns the orientation the displacement depends on the place, and the average falls like the power 6 and does not depend on L. The script takes the average.]* Seven is four dimensions beside the run's three; the power 4 is time alone. M/L is the run's own, and nothing below depends on it.
 
 ## 1. Matter alone cannot tell the two sides of the edge apart
 
@@ -57,6 +57,14 @@ for M/L = 1/4, 1/2, 1, 2, 4 and 8 alike (`verification/edge_energy.py`). By the 
 **At 1/5 V is SU(5)'s own centre, a fifth root of unity on the whole five:** the level's own number. Q, u, d, e and L have one hand there; at 2/5 and 3/5, the centre's other pair, the energy is higher and the content is not consistent. So among the centre's elements the
 energy prefers the two that carry a consistent generation.
 
+## The hostile reading (agy-002, M117, harvest row 2161)
+
+The sums and the signs stand. What they decide is less than this page first said:
+1. **The leading term may not be the one that counts.** On a space with a cusp the usual way to give the energy a finite value takes away just the term that grows, and leaves the finite part, which nobody has computed. So "lowest at 1/5" holds if the energy is cut off at one height in the cusp that does not depend on phi, and is not shown otherwise. Matter's own
+   symmetry, phi against 1/2 - phi, is exact and not only leading: with matter and the Standard Model's bosons the edge is at rest at every order, and whether it is a highest point is a leading statement.
+2. The trace 3 is right for flat space, at the leading order; in the curved cusp the parts of the vector do not share one kernel. It assumes that T acts on SU(5) from within, as V does, and not together with charge conjugation.
+3. nu does not feel phi, so differences between two values of phi are sound for the charged fields; the total energy with a neutral wave without a gap is not defined.
+
 ## Blind
 
 agy-exp was asked without this answer (M92; its expectations at c845dc508, before any code; its answer at 1d7745666, harvest row 2158). **The same on all four points,** over 40 configurations of its own: eight shapes of the cusp and five sets of weights and dimensions, six dimensions among them. It also says why B2036's sum could not
@@ -68,7 +76,7 @@ At 1/5 V commutes with all of SU(5): **the group left is SU(5) and not the Stand
 
 ## What it means
 
-The edge is not a resting place. What the moves put on the edge, the fields carry off it; if SU(5)'s forces are all there, they carry it into the range where a generation is whole, and it stops at the level's own root of unity. No phase is left to choose, only the hand. Then the split has to come from somewhere
+At the leading order toward the cusp the edge is not a resting place: the fields carry the turn off it, and if SU(5)'s forces are all there, into the range where a generation is whole, to the level's own root of unity *[2026-12-24, M117: this read as if the whole energy did so]*. If that order decides, no phase is left to choose, only the hand. Then the split has to come from somewhere
 else.
 
 ## Not claimed
@@ -78,4 +86,4 @@ else.
 
 ## What it leaves
 
-Whether the split can stand together with a whole generation at the resting place (P-896, sealed and asked blind). The finite part of the energy. A hostile reading (M117).
+Whether the split can stand together with a whole generation there: yes, B2058. The finite part of the energy (P-898).

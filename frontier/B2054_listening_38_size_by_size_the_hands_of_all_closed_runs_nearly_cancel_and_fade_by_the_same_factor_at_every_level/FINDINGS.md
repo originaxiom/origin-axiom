@@ -9,7 +9,7 @@ The moves L, R and the swap P on two records, and nothing else. A closed run is 
 moves give themselves. That the swap is a move is still open in GENESIS (GM5c). Two signs are free and touch no comparison: one for P,
 one for L and R together.
 
-**The premise, put right 2026-12-24 (S308a).** No bare swap is used: in every run each swap follows an add, so the runs are words in L and the tick F = L P, add then exchange. That the tick is an act is carried in GENESIS since v1.65 (the author's word of 2026-11-11, P-771), and that an act may be undone is adopted there (GM5b, v1.48); together they give the swap itself, P = L^-1 F. So what is assumed is the tick as an act, which is the principle's own rule a -> ab, b -> a.
+**The premise, put right 2026-12-24 (S308a).** No bare swap is used: in every run each swap follows an add, so the runs are words in L and the tick F = L P, add then exchange. That the tick is an act is carried in GENESIS since v1.65 (the author's word of 2026-11-11, P-771), and that an act may be undone is adopted there (GM5b, v1.48); together they give the swap itself, P = L^-1 F. So what is assumed is the tick as an act, which is the principle's own rule a -> ab, b -> a. *[Corrected the same day, agy-002's M117, harvest row 2161: this does not close GM5c. Its status there is OPEN and both branches are carried; this line stands on the branch in which the tick is an act. The seat also shows that every run of the family is, up to exchanging L with R, a positive word in L and F with an odd number of F.]*
 
 ## Seen first
 

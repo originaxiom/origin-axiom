@@ -1,0 +1,6 @@
+LPLPLP, chi = (0, 0): theta = 0.2: + (angle 8e-06, next 0.82); theta = 0.4: + (angle 7e-06, next 0.82); theta = 0.6: - (angle 7e-06, next 0.82); theta = 0.8: - (angle 8e-06, next 0.82)
+LPLPLP, chi = (1, 0): theta = 0.2: + (angle 8e-06, next 0.82); theta = 0.4: + (angle 7e-06, next 0.82); theta = 0.6: - (angle 7e-06, next 0.82); theta = 0.8: - (angle 8e-06, next 0.82)
+LPLPLP, chi = (0, 1): theta = 0.2: + (angle 8e-06, next 0.82); theta = 0.4: + (angle 7e-06, next 0.82); theta = 0.6: - (angle 7e-06, next 0.82); theta = 0.8: - (angle 8e-06, next 0.82)
+LPLPLP, chi = (1, 1): theta = 0.2: + (angle 8e-06, next 0.82); theta = 0.4: + (angle 7e-06, next 0.82); theta = 0.6: - (angle 7e-06, next 0.82); theta = 0.8: - (angle 8e-06, next 0.82)
+LPLPLP, chi = a -> i, which the run does not keep (a control): theta = 0.2: no wave (angle 8e-01, next 0.79); theta = 0.4: no wave (angle 7e-01, next 0.74); theta = 0.6: no wave (angle 7e-01, next 0.74); theta = 0.8: no wave (angle 8e-01, next 0.79)
+m psi = +-psi to 3e-07

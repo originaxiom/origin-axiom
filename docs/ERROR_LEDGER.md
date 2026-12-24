@@ -305,3 +305,11 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   slow control or a heavy import skips the checks; a card's seat code is not tied to its branch; main's alias moves main's
   own card. Main reproduced each on the live tree; none had run on a seat's card, since the runner had not landed. A gate
   or a runner is verified by probing what it admits, with inputs made to pass it wrongly, as well as by mutating its tests.
+
+- **Instances of E9 and E1, four in one evening, each found by a hostile reader and none by main (main's own, 2026-12-24; agy-002's M115, M116 and M117):**
+  (1) B2056 said that a choice of the older road was gone, "matter is one half and not both". It had changed its work: without it there are two copies and not one, and the condition that gives one copy is the same choice in other words. *When a choice is said
+  to be gone, count what comes out with it and without it; if the counts differ it is still there.* (2) B2053 listed what it puts in for the computation and not for its title: "hand" and "matter" carry three premises that the theorem does not need. *The list of
+  inputs is made for the words that are printed.* (3) B2057 let the leading term of an energy without bound speak for the energy; the usual regularisation removes just that term. *Before a term decides, ask what the usual treatment does with it.* (4) A dated note in
+  B2053 to B2056 reworded an OPEN item of GENESIS so that it read as settled. *A sentence about an item of GENESIS quotes its status.* All four are corrected in the arcs.
+  **What let them through:** each page had been sealed first and then found blind by a second seat, and that seat agreed on every number and repeated the first overstatement (M91). A blind second computation tests the computation. It does not test the words. A
+  page whose title claims something about nature, a choice or a premise needs a hostile reading before it is told to anyone, and not only a blind one.
