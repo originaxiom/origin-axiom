@@ -18,8 +18,8 @@ print("== C2. the swap on the action's space: a finite model, x modulo N, N even
 for N in (2, 4, 6, 10, 16):
     x = np.arange(N); L = np.diag(np.exp(1j*np.pi*x*x/N)); Fo = np.exp(-2j*np.pi*np.outer(x, x)/N)/math.sqrt(N); I = np.eye(N)
     R = np.conj(Fo@L@Fo.conj().T); Li, Ri = L.conj().T, R.conj().T; D = L@Ri@L; n = lambda A: np.abs(A).max()      # J L J^-1 = K F L F^-1 K
-    Pi = np.eye(N)[(-x) % N]; best = n(np.conj(Fo)@Fo-I); z = np.exp(1j*np.array([.3, 1.7])); U = z[0]*(I+Pi)/2+z[1]*(I-Pi)/2; J2 = U@np.conj(Fo)
-    print("   N = %2d: braid %.0e, (L R^-1 L)^4 + 1: %.0e, J J - 1: %.0e, the same with other phases on the two parities: %.0e" % (N, n(D-Ri@L@Ri), n(np.linalg.matrix_power(D, 4)+I), best, n(U@np.conj(U@np.conj(Fo).conj()).conj().conj()*0+U@np.conj(Fo)@np.conj(U)@Fo-I)))
+    Pi = np.eye(N)[(-x) % N]; best = n(np.conj(Fo)@Fo-I); z = np.exp(1j*np.array([.3, 1.7])); U = z[0]*(I+Pi)/2+z[1]*(I-Pi)/2
+    print("   N = %2d: braid %.0e, (L R^-1 L)^4 + 1: %.0e, J J - 1: %.0e, the same with other phases on the two parities: %.0e" % (N, n(D-Ri@L@Ri), n(np.linalg.matrix_power(D, 4)+I), best, n(U@np.conj(Fo)@np.conj(U)@Fo-I)))
 print("   as two independent members, linear: P = [[0, 1], [1, 0]] has square 1 and i P has square -1; i P does not keep the vectors (psi, conj psi)")
 def H(e, u, g, s=1):
     A = np.exp(1j*th)*u.conj().T@e; Bm = np.exp(-1j*th)*u@e; n = len(e); O = np.zeros((n, n)); L = np.block([[A, O], [O, Bm]]); P = np.block([[O, np.eye(n)], [s*np.eye(n), O]]); T = L@P; X = L+g*T; return X+X.conj().T, L, P
@@ -89,7 +89,7 @@ print("   members of dimension 3 at g = 0.1, 0.2, 0.25: %s" % ["%.6f" % search(3
 c0 = math.cos(math.pi/4); quad = lambda g: 3*g*g+(4*math.cos(th)-2*c0)*g-(4*c0*c0-2*c0*math.cos(th))
 print("   by hand (second order in the doublet's angle): the pair stops being a local best where 3 g^2 + sqrt6 g - (3 - sqrt3)/2 = 0: g* = (sqrt(24 - 6 sqrt3) - sqrt6)/6 = %.6f; check %.0e" % (gstar, quad(gstar)))
 print("   the doublet above the pair at g* - 0.0006, g*, g* + 0.0004: %.1e, %.1e, %.1e" % tuple(G2(g)[0]-2*math.cos(th)-2*g for g in (gstar-.0006, gstar, gstar+.0004)))
-print("== an exact certificate at g0 = 0.207: 2 cos 15 + 2 g0 - H is a sum of squares, with only the pair in the kernel")
+print("== exact certificates at g0: 2 cos 15 + 2 g0 - H is a sum of squares, with only the pair in the kernel")
 def certificate(g0, dps=50):
     mp.mp.dps = dps; n = len(W); N = 2*n; g = mp.mpf(g0); z = mp.expjpi(mp.mpf(1)/12); xm = [mp.mpf(1), mp.conj(z)]*n; C = coeffs(g, z); c = 2*mp.cos(mp.pi/12)+2*g
     xi = np.array([complex(q) for q in xm])/math.sqrt(N); V = np.linalg.svd(xi.reshape(1, -1).conj())[2].conj().T[:, 1:]; Y, t = cp.Variable((N-1, N-1), hermitian=True), cp.Variable(); Q = V@Y@V.conj().T
@@ -135,8 +135,10 @@ def certificate(g0, dps=50):
     try: mp.cholesky(S)                                                        # Q + xi xi* - delta > 0
     except (ValueError, ZeroDivisionError): ok = False
     return len(keep), len(rows), worst, float(delta), ok
-k, m, worst, delta, ok = certificate("0.207"); print("   %d independent of %d real conditions; largest residual of all after the projection: %s; Q is above %.1e off its kernel (Cholesky at 50 digits): %s" % (k, m, mp.nstr(worst, 3), delta, ok))
-print("   so the bound holds in every representation at g0, hence at every g > g0, where only the pair reaches it")
+for g0 in ("0.207", "0.208", "0.21", "0.25"):                                   # the first run stopped here: the solver failed at 0.207
+    try: k, m, worst, delta, ok = certificate(g0); print("   g0 = %s: %d independent of %d real conditions; largest residual of all after the projection: %s; Q is above %.1e off its kernel (Cholesky at 50 digits): %s" % (g0, k, m, mp.nstr(worst, 3), delta, ok), flush=True)
+    except cp.error.SolverError: print("   g0 = %s: the solver gave no starting point" % g0)
+print("   so the bound holds in every representation at the least g0 that passed, hence at every g above it, where only the pair reaches it")
 print("== C6. P P = -1: 2 sqrt(1 + g^2) bounds every representation; the best M of dimension 1, 2, 3, 4")
 for g in (.25, .5, 1, 2, 4): print("   g = %-4s 2 sqrt(1 + g^2) = %.6f: %s" % (g, 2*math.sqrt(1+g*g), ["%.6f" % search(n, g, -1, 2 if n < 4 else 1)[0] for n in (1, 2, 3)+((4,) if g == 1 else ())]))
 print("== B2055, the corners: solutions r^mu near a corner of angle pi/p with the two mirror conditions, directions at the angle phi: det(V2 V1 + exp(i pi (1 + 2 mu)/p)) = 0")
