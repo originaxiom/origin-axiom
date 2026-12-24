@@ -1,0 +1,58 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m96_phase_over_kernel_k/m96_phase_over_kernel_k.py",
+  "report": "relays/m96_phase_over_kernel_k/FINDINGS_M96.md"
+ },
+ "x": {
+  "label": "Run size N (odd, cube-unturned runs in K)"
+ },
+ "y": {
+  "label": "Fraction of runs where all 3 tick-orbit copies remain whole"
+ },
+ "series": [
+  {
+   "name": "All 3 copies whole (x, y, z in {+-1} mod 5)",
+   "points": [
+    [
+     3,
+     1.0
+    ],
+    [
+     7,
+     0.0
+    ],
+    [
+     9,
+     0.25
+    ],
+    [
+     11,
+     0.14285714285714285
+    ],
+    [
+     13,
+     0.17857142857142858
+    ],
+    [
+     15,
+     0.0989010989010989
+    ]
+   ]
+  },
+  {
+   "name": "Asymptotic uniform mod-5 fraction (2/5)^3 = 8/125 = 0.064",
+   "points": [
+    [
+     3,
+     0.064
+    ],
+    [
+     15,
+     0.064
+    ]
+   ]
+  }
+ ]
+}

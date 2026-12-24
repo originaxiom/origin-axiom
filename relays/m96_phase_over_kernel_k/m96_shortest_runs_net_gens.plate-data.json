@@ -1,0 +1,58 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m96_phase_over_kernel_k/m96_phase_over_kernel_k.py",
+  "report": "relays/m96_phase_over_kernel_k/FINDINGS_M96.md"
+ },
+ "x": {
+  "label": "Shortest odd run index (1 = (LP)^3, 2..4 = other 3 body diagonals)"
+ },
+ "y": {
+  "label": "Net generations from minimal 3-copy tick-invariant orbit"
+ },
+ "series": [
+  {
+   "name": "Orbit O_+ = {(2,0,0), (0,2,0), (0,0,2)}",
+   "points": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     -1
+    ],
+    [
+     3,
+     -1
+    ],
+    [
+     4,
+     -1
+    ]
+   ]
+  },
+  {
+   "name": "Orbit O_- = {(3,0,0), (0,3,0), (0,0,3)}",
+   "points": [
+    [
+     1,
+     -3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  }
+ ]
+}
