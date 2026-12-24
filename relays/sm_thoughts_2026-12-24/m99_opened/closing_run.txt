@@ -1,0 +1,16 @@
+closings that shrink l: the whole turn along l is (-1)(-1) = 1; its n-th power is -1 for n in []
+1. T-hat^(2n) = 1 just where 4n(theta + b) and 4n(theta - b) are odd: exceptions 0 (n to 12, theta in steps of 1/24n)
+   turn none     : closes for n in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]; smallest 1, theta in ['1/4', '3/4']; at the quarter for n in [1, 3, 5, 7, 9, 11]
+   turn a quarter: closes for n in [2, 4, 6, 8, 10, 12]; smallest 2, theta in ['0', '1/4', '1/2', '3/4']; at the quarter for n in [2, 6, 10]
+   turn a third  : closes for n in [3, 6, 9, 12]; smallest 3, theta in ['1/12', '1/4', '5/12', '7/12', '3/4', '11/12']; at the quarter for n in [3, 9]
+   turn a half   : closes for n in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]; smallest 1, theta in ['0', '1/2']; at the quarter for n in []
+2. net hand of the closed space less S/2 of the open run, 456 cases: largest difference 1.8e-14; how often each hand: {('none', 1): 78, ('none', -1): 78, ('a half', 0): 156, ('a quarter', 0): 42, ('a quarter', 1): 21, ('a quarter', -1): 21, ('a third', 0): 40, ('a third', 1): 10, ('a third', -1): 10}
+3. hypercharge alone, turn none     : closings of all fifteen states (n to 40): 0 {}
+3. hypercharge alone, turn a quarter: closings of all fifteen states (n to 40): 400 {'empty': 36, 'not balanced': 364}
+3. hypercharge alone, turn a third  : closings of all fifteen states (n to 40): 0 {}
+3. hypercharge alone, turn a half   : closings of all fifteen states (n to 40): 800 {'empty': 800}
+4. the quarter with a field T of SU(5), turn none     , n = 1: fields that close (classes) {'whole': 1, 'not balanced': 2}; the whole ones: {('0', '0', '0', '0', '0')}
+4. the quarter with a field T of SU(5), turn a quarter, n = 2: fields that close (classes) {'whole': 1, 'not balanced': 13}; the whole ones: {('0', '0', '0', '0', '0')}
+4. the quarter with a field T of SU(5), turn a third  , n = 3: fields that close (classes) {'whole': 1, 'not balanced': 41}; the whole ones: {('0', '0', '0', '0', '0')}
+   without a turn, a hypercharge field that is not off and keeps the generation whole closes first at (n, phi) = [(13, '1/26')]
+5. theta = 0 and 1/2 go over for n in {'none': ([], []), 'a quarter': ([2, 6, 10], [2, 6, 10]), 'a third': ([], []), 'a half': ([1, 3, 5, 7, 9, 11], [1, 3, 5, 7, 9, 11])} | hand there: {'none': 0, 'a quarter': 0, 'a third': 0, 'a half': 0}

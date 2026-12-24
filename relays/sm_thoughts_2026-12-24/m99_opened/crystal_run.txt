@@ -1,0 +1,14 @@
+every odd run to size 7 turns l round exactly: True | shifts beyond a change of origin, with T = minus the turn and with T = plus the turn, by the order of the turn: {1: {(3, 0): 8}, 2: {(1, 2): 41}, 3: {(1, 0): 58}, 4: {(1, 0): 20}}
+the tick: T is [[0, -1, 0], [0, 0, 1], [1, 0, 0]] of order 6 about its fixed point; free scales: 1 | a: half-turn about x, shift ['1/2', '1/2', '0'] | b: half-turn about y, shift ['0', '-1/2', '1/2']
+   relations T a = ba T, T b = a T: True True | l = [a, b] is the shift ['1', '1', '-1'] with no turn: True | T moves l to minus itself: True
+   pure shifts: lattice with basis [[1, 0, 0], [0, 1, 0], [0, 0, 1]] from 3910 elements
+   operations modulo the lattice: 24 | with determinant +1: 12
+   the same group as Pa-3 (International Tables, no. 205: P2_1 3 with the inversion), after a change of axes and origin: True | ways: 48 | the part with determinant +1 is P2_1 3 (198): True
+   special points in a cell, by class (members, size of the group that keeps one): [([['0', '0', '1/2'], ['0', '1/2', '0'], ['1/2', '0', '0'], ['1/2', '1/2', '1/2']], 6), ([['0', '0', '0'], ['0', '1/2', '1/2'], ['1/2', '0', '1/2'], ['1/2', '1/2', '0']], 6)]
+   T stands still at ['0', '0', '0'] and T l at ['-1/2', '-1/2', '1/2'] : classes 1 0 | half of l apart: True | T T is a turn of order 3 that keeps the direction of l: True
+   T T acts by a -> (1, 2, 1) , b -> (2, 1) (1 = a, 2 = b): a = aba and b = ba leave only the trivial group
+the wave on the tick: constants the fibre leaves alone: 1; T-hat on it at theta = {'1/12': (0.5-0.866025j), '1/4': (1-0j), '5/12': (0.5+0.866025j), '3/4': (-1+0j)}
+the wave on three ticks: constants the fibre leaves alone: 1; T-hat on it at theta = {'1/12': (0.5-0.866025j), '1/4': (1-0j), '5/12': (0.5+0.866025j), '3/4': (-1+0j)}
+the wave on add, add, swap (its flat shadow): constants the fibre leaves alone: 1; T-hat on it at theta = {'1/12': (0.5-0.866025j), '1/4': (1-0j), '5/12': (0.5+0.866025j), '3/4': (-1+0j)}
+three ticks: T is [[-1, 0, 0], [0, -1, 0], [0, 0, -1]] ; free scales: 3 | a, b shifts ['1/2', '-1/2', '0'] ['0', '1/2', '1/2']
+   8 operations; the same group as Pbca (no. 61): True
