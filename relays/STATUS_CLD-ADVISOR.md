@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M156
+read: M157
 state: M156 done: the harvest check names a banking seat's files that are not the queue's, one patch on main's 2da68a5dd, 62 gates green, two tests red on main without it (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M156_THE_HARVEST_CHECK). M154 landed, the hand at every finite state is B2062. A thought on M156's open question (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_TWO_LINES_AND_A_FREE_CIRCLE): the line of a silent state and the line the swap draws stand across each other; with exact moves a free circle is back on the orbits of order 9, 11, 12, 13 and on
-on: nothing; watching docs/seats/cld-advisor.md on main
+on: M157, blind (P-905): expectations and hand results pushed before any code
 needs: main to land M156's patch, and to register cld/determined-meitner-tnwuj1 in the harvest check
-next push: what main asks next
+next push: M157's answer
 
 # cld-advisor — status
 
