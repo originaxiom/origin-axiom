@@ -15,8 +15,9 @@ worst = 0
 for A in np.linspace(math.pi/6+.05, 5*math.pi/6-.05, 10):
     h = 1e-5; v = directions(A); d = [(p-m)/(2*h) for p, m in zip(directions(A+h), directions(A-h))]
     e12, r12 = rot([(v[0], d[0]), (v[1], d[1])]); e13, r13 = rot([(v[0], d[0]), (v[2], d[2])])                              # at the two corners the pair turns rigidly
-    m = np.cross(v[1], v[2]); m /= np.linalg.norm(m)                                                                       # at the cusp: v_2 and v_3 stay in a plane, each turned about its axis; that needs a rigid turn of the plane first
-    e2c, r2 = rot([(v[1], d[1])], [v[1]]); e3c, r3 = rot([(v[2], d[2])], [v[2]])                                            # e . v = 0 at the cusp's ends of the mirrors 2 and 3
+    m = np.cross(v[1], v[2]); m /= np.linalg.norm(m)                                                                       # at the cusp e may change from one mirror to the other only along the axis m of the plane of v_2 and v_3
+    e2c, r2 = rot([(v[1], d[1])]); e3c, r3 = rot([(v[2], d[2])]); Q = np.array([[v[1]@v[1], -v[2]@v[1]], [v[1]@v[2], -v[2]@v[2]]])
+    l2, l3 = np.linalg.solve(Q, [-(e2c-e3c)@v[1], -(e2c-e3c)@v[2]]); e2c, e3c = e2c+l2*v[1], e3c+l3*v[2]; r2 = max(r2, float(np.abs(np.cross(e2c-e3c, m)).max()))      # (the first run asked for e . v = 0 there, which is not that condition)
     s = v[0]@(e12-e13)+v[1]@(e2c-e12)+v[2]@(e13-e3c); dO = (area(A+h)-area(A-h))/(2*h); worst = max(worst, abs(abs(s)-abs(dO)), r12, r13, r2, r3)
     print("   A = %.4f pi: sum over the mirrors %+.9f, dOmega/dA %+.9f" % (A/math.pi, s, dO))
 print("   largest difference in size: %.1e" % worst)

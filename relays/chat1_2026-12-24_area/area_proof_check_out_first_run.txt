@@ -1,0 +1,23 @@
+== S1. the sum over the mirrors against the derivative of the area
+   A = 0.1826 pi: sum over the mirrors +3.859621034, dOmega/dA -10.611622303
+   A = 0.2531 pi: sum over the mirrors +2.101221474, dOmega/dA -3.736620129
+   A = 0.3237 pi: sum over the mirrors +1.854358847, dOmega/dA -2.540542153
+   A = 0.3942 pi: sum over the mirrors +1.767511782, dOmega/dA -2.052886140
+   A = 0.4647 pi: sum over the mirrors +1.735635054, dOmega/dA -1.807559520
+   A = 0.5353 pi: sum over the mirrors +1.735635054, dOmega/dA -1.678032770
+   A = 0.6058 pi: sum over the mirrors +1.767511782, dOmega/dA -1.622558441
+   A = 0.6763 pi: sum over the mirrors +1.854358847, dOmega/dA -1.641273544
+   A = 0.7469 pi: sum over the mirrors +2.101221474, dOmega/dA -1.812783814
+   A = 0.8174 pi: sum over the mirrors +3.859621035, dOmega/dA -3.272305065
+   largest difference in size: 6.8e+00
+== S2. the boundary coefficient, on a half plane cut off at R: modes cos and sin, B = gamma_t x (w . sigma), tau = gamma_t x (v . sigma)
+   t = 0.010: the strip's trace -14.768648072 (two mirrors of the same kind), the formula twice -14.768648072
+   t = 0.003: the strip's trace 1.695038918 (two mirrors of the same kind), the formula twice 1.695038918
+== S3. the least eigenvalue from the runs (all_runs.py of A151), near the two ends
+   A = 0.17 pi: lambda^2 = 0.0285 (one-term fit at t = 3.00, 3.60); area/(2 pi) = 0.91761
+   A = 0.18 pi: lambda^2 = 0.1148 (one-term fit at t = 3.00, 3.60); area/(2 pi) = 0.83764
+   A = 0.19 pi: lambda^2 = 0.2040 (one-term fit at t = 3.00, 3.60); area/(2 pi) = 0.78814
+   A = 0.21 pi: lambda^2 = 0.3906 (one-term fit at t = 3.00, 3.60); area/(2 pi) = 0.71834
+   A = 0.23 pi: lambda^2 = 0.5870 (one-term fit at t = 3.00, 3.60); area/(2 pi) = 0.66679
+   A = 0.80 pi: lambda^2 = 10.0701 (one-term fit at t = 0.35, 0.50); area/(2 pi) = 0.07379
+   A = 0.82 pi: lambda^2 = 10.5058 (one-term fit at t = 0.35, 0.50); area/(2 pi) = 0.04530
