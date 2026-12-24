@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'undivided valuation': True, 'no cube': True, 'r = 2 called 1': True, 'no second-order term': True}

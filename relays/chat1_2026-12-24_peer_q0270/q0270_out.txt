@@ -1,0 +1,10 @@
+  report: layers: points, |G_2|, ranks, |G_7|, cubing ranks: (472392, 24, {3: 2, 4: 2, 5: 3, 6: 7, 7: 7}, 251048476872, 2, 7)
+  report: Weil bundles (k, N): sector dimensions: {'(3, 3)': [72, 75, 69], '(3, 9)': [216, 219, 213], '(3, 27)': [648, 651, 645], '(4, 3)': [648, 651, 645], '(4, 9)': [1944, 1947, 1941], '(4, 27)': [5832, 5835, 5829], '(5, 3)': [5832, 5835, 5829], '(5, 9)': [17496, 17499, 17493], '(5, 27)': [52488, 52491, 52485]} | N = 5: [118, 121, 121] | commuting: {3: True, 5: True, 9: True} | r = 2: {3: [72, 69, 75], 9: [216, 213, 219]}
+  report: normal form: {'RL': {'read': 'RL', 'linear': ('(-1.11739383019e-120 + 3.36671748028e-60j)', '(-1.2446e-60 + 3.749e-60j)'), 'curved': ('1.08e-60', '3.95e-60')}, 'RRLL': {'read': 'RRLL', 'linear': ('(276.0 - 52.0j)', '(-6.92e-58 - 1.15e-57j)'), 'curved': ('5.94e-58', '1.34e-57')}}
+DECISIVE: H1 holds: True
+DECISIVE: H2 holds: True
+DECISIVE: H3 holds: True
+DECISIVE: H4 holds: True
+DECISIVE: H5 holds: True
+DECISIVE: H6 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (H1 to H6): True
