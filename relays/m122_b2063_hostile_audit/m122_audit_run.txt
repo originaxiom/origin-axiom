@@ -1,0 +1,32 @@
+==========================================================================
+M122 HOSTILE AUDIT — B2063 (P-901)
+==========================================================================
+[1.1] Exact 2O lifts u(L), u(R), u(P) in SU(2) verified:
+      u(P)^2 = -I_2 (err 3.16e-16)
+      (uL uR^-1 uL)^2 = -I_2 (err 1.10e-15)
+      With T_int(P) = i M u(P) and Pin+ (T_spin^2 = +I): T_tot(P)^2 = (+1)(-1)(+1)(-1) = +1 (exact).
+      Convention check: switching Pin+ -> Pin- (T_spin -> i T_spin) and T_int -> -i T_int keeps T_tot identical!
+
+[2.1] Exact C_7 check on i*M (M = +1 on 16, -1 on 16bar):
+      ||star5 * conj(i M) * star5^-1 - (i M)|| = 0.00e+00  (EXACT COMMUTATION!)
+      J_2 conj(u(g)) J_2^-1 = u(g) verified for uL, uP, uLLP (err < 1e-14).
+      Without C_7 Psi = Psi: 16 (M=+1, phase +1/4 -> 16_L) + 16bar (M=-1, phase -1/4 -> 16bar_R) = 2x 16_L!
+      With    C_7 Psi = Psi: 16bar_R is identified with (16_L)^c -> 1x 16_L (1 generation).
+
+[3.1] Explicit matrix verification of the 3+2 split on L L P:
+      L L P = [[2, 1], [1, 0]], det = -1, tr = 2
+      L L P mod 2 = [[0, 1], [1, 0]] -> fixes ONLY chi_ab (swaps chi_a <-> chi_b)!
+      u(L L P) = 
+[[-0.7071-0.7071j  0.    +0.j    ]
+ [ 0.    +0.j     -0.7071+0.7071j]]
+      ||[u(LLP), q_ab]|| = 0.00e+00, ||{u(LLP), q_ab}|| = 2.83e+00
+      ||[u(LLP), q_a ]|| = 2.00e+00, ||[u(LLP), q_b ]|| = 2.00e+00
+      u(LLP) R(a) u(LLP)^-1 = -Rb
+      u(LLP) R(b) u(LLP)^-1 = +Ra
+      Eigen-angles of i*u(LLP): [0.625, 0.875] -> S = -2
+      After intertwining by q_ab: S = -2
+      ||star5 conj(P_SM) star5^-1 - P_SM|| = 0.00e+00, ||q_ab^T J_2 q_ab - J_2|| = 0.00e+00
+
+[4.1] Centralizer of P_SM in so(10): dim = 21/45 (= 15 + 6 = SU(4) x SU(2) x SU(2), Pati-Salam!)
+
+ALL M122 AUDIT CHECKS COMPLETED CLEANLY.
