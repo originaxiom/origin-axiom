@@ -6,8 +6,44 @@ On the sphere S^2m in R^(2m+1), with spinors read in C^(2^m), the eigenspaces of
    eta(RP^8) = 1/32 (dimension 8: order 32, as in the literature)
 
 == 2. the adjoint of E8: roots, involutions, indices
-   traces of the involutions exp(i pi v) on the 248 (v a root, or a sum of two orthogonal roots): {24.0: 240, -8.0: 126} | the identity: 248 | modulo 32: {24.0} 24
+   traces of the involutions exp(i pi v) on the 248 (v a root, or a sum of two orthogonal roots): {24: 240, -8: 126} | the identity: 248 | modulo 32: {24} 24
    the 248 under the SU(2) of a root: 1 of weight 2, 56 doublets, the rest singlets -> sum of (weight)^2/2 over the 248 = 60  and of (weight)^4/24 = 6
    ch(248) = 248 + 60 a + 6 a^2 + ...
 
 == 3. the phase -2 pi i eta on test spaces (X, a); eta modulo 1
+   HP^2, a = 0 u                                eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   HP^2, a = 1 u                                eta = 1/2    a w_4 = 1  -> formula (24 eta_1 + a w_4 / 2): True
+   HP^2, a = 2 u                                eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   HP^2, a = 3 u                                eta = 1/2    a w_4 = 1  -> formula (24 eta_1 + a w_4 / 2): True
+   Bott manifold, a = 0                         eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   Gr(2, 4), a = (1, 0)                         eta = 1/2    a w_4 = 1  -> formula (24 eta_1 + a w_4 / 2): True
+   Gr(2, 4), a = (1, 1)                         eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   Gr(2, 4), a = (0, 1)                         eta = 1/2    a w_4 = 1  -> formula (24 eta_1 + a w_4 / 2): True
+   Gr(2, 4), a = (2, 1)                         eta = 1/2    a w_4 = 1  -> formula (24 eta_1 + a w_4 / 2): True
+   S^4 x S^4, a = (1, 1)                        eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   S^4 x S^4, a = (1, 0)                        eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   S^4 x S^4, a = (2, 3)                        eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   RP^8, a = 0                                  eta = 3/4    a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   RP^8, a = x^4, holonomy of trace -8          eta = 3/4    a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   RP^8, holonomy of trace 24                   eta = 3/4    a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   S^4 x RP^4, instanton number 0               eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   S^4 x RP^4, instanton number 1               eta = 1/2    a w_4 = 1  -> formula (24 eta_1 + a w_4 / 2): True
+   S^4 x RP^4, instanton number 2               eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   K3 x RP^4, instanton number 0                eta = 0      a w_4 = 0  -> formula (24 eta_1 + a w_4 / 2): True
+   K3 x RP^4, instanton number 1                eta = 1/2    a w_4 = 1  -> formula (24 eta_1 + a w_4 / 2): True
+   w_4(RP^8) = C(9, 4) = 126 = 0 mod 2; Pin+: w_2(RP^8) = C(9, 2) = 36, w_2(RP^4) = C(5, 2) = 10, both 0 mod 2
+
+== 4. repairs: n+ and n- adjoints, m+ and m- neutral fermions, for the two signs of the reflection. Conditions: 248 (n+ - n-) + (m+ - m-) = 0 mod 32, n+ + n- even (or a topological field for a w_4)
+   fields needed, smallest first: (count of seven-dimensional fermions, n+, n-, m+, m-, a w_4 cancelled too, net hands in units of one adjoint's)
+      (256, 1, 0, 8, 0, False, 1)
+      (272, 1, 0, 0, 24, False, 1)
+      (496, 1, 1, 0, 0, True, 0)
+      (512, 2, 0, 0, 16, True, 2)
+      (512, 2, 0, 16, 0, True, 2)
+      (528, 1, 1, 0, 32, True, 0)
+      (528, 1, 1, 32, 0, True, 0)
+      (752, 2, 1, 8, 0, False, 1)
+      (752, 3, 0, 0, 8, False, 3)
+   with both cancelled and a hand left: (512, 2, 0, 0, 16, True, 2) | with adjoints alone: (992, 4, 0, 0, 0, True, 4)
+
+== 5. X^4 x N: a mapping torus is W^5 x Y^3 with W spin. w_4(W x Y) = w_4(W) = 0, since w_1(W) = w_2(W) = w_3(W) = 0 and w_4(W^5) = v_4 = 0 (4 > 5/2); W bounds, as the spin bordism group in dimension 5 is 0. So both parts are trivial there.
