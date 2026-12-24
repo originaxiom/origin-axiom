@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'rho(sigma) = +1': True, '[L^3, R^2]': True, 'cos(pi/24)': True}

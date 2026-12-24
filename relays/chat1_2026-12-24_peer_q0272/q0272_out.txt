@@ -1,0 +1,9 @@
+  report: G_3: {'order': 216, 'inside': True, 'well': True, 'classes': 45, 'subgroups': 270, 'm6': 1, 'cats': {'a': 4, "a'": 10, 'b': 0, 'c': 31}, 'over': 8, 'ok': True, 'indices_a': [6, 18, 24, 72]}
+  report: G_4: {'order': 1944, 'inside': True, 'well': True, 'classes': 100, 'subgroups': 1810, 'm6': 1, 'cats': {'a': 8, "a'": 28, 'b': 0, 'c': 64}, 'over': 12, 'ok': True, 'indices_a': [6, 18, 24, 54, 72, 162, 216, 648]}
+  report: N: (|C_N|, |C_N,ab|, ord L^2): {27: (72, 72, 6), 81: (648, 648, 18), 243: (5832, 648, 18), 125: (120, 120, 10), 625: (3000, 600, 50), 343: (1176, 1176, 14)}
+  report: C_625,ab: points, halves, bipartite, degree, divides: (600, 300, 300, True, 10, True)
+DECISIVE: P1 holds: True
+DECISIVE: P2 holds: True
+DECISIVE: P3 holds: True
+DECISIVE: P4 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (P1 to P4): True
