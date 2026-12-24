@@ -88,11 +88,11 @@ class Filtered:
     """a subgroup of the kernel of reduction modulo 3^lo, given by generators: a basis for each layer, found by sifting; closed under
     cubes, commutators and conjugation by the given elements, so its order is 3^(number of basis elements)"""
 
-    def __init__(s, T, gens, lo, conj=()):
+    def __init__(s, T, gens, lo, conj=(), target=None):
         s.T, s.lo = T, lo
         s.basis = []                                                         # (layer j, element, reduced vector, pivot, history)
-        todo = [g for g in gens]
-        while todo:
+        todo = [g for g in gens]                                             # target: the known order of a group that holds all the generators; reached, nothing is left to add
+        while todo and (target is None or 3 ** len(s.basis) < target):
             g = todo.pop()
             r = s.sift(g)[0]
             j = T.level(r)

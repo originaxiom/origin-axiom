@@ -203,7 +203,7 @@ def part_a(plant=None):
             C2 = Cm @ Cm
             sym = lambda Q: Q + Cm @ Q @ C2 + C2 @ Q @ Cm
             Ks = sym(M["K"])
-            Y1, Y2 = sym(M["L"] + M["X"] + M["Ri"]) + Ks, sym(M["R"] + M["Li"] + M["Xi"]) + Ks
+            Y1, Y2 = M["L"] + M["X"] + M["Ri"] + Ks, M["R"] + M["Li"] + M["Xi"] + Ks
             H1, H2 = Y1 @ Y1.dag(), Y2 @ Y2.dag()
             S = (H1 @ H2 - H2 @ H1).times(1, 2)
             res.append((tr3(Cm, one), tr3(Cm, H1), tr3(Cm, H2), tr3(Cm, S @ S), tr3(Cm, S @ S @ S)))
@@ -221,8 +221,9 @@ def part_a(plant=None):
 class Sub:
     """a subgroup of the filtered group F given by generators, by sifting inside F's filtration (cubes and commutators closed)"""
 
-    def __init__(s, T, gens):
-        s.f = Filtered(T, uniq(gens), 0)
+    def __init__(s, T, gens, target=None):
+        gens = uniq(gens)
+        s.f = Filtered(T, [gens[i] for i in RNG.permutation(len(gens))] if target else gens, 0, target=target)
         s.order, s.basis = s.f.order, [b[1] for b in s.f.basis]
         s.has = s.f.has
 
@@ -256,11 +257,8 @@ def part_b(plant=None):
                 todo.append(y)
             else:
                 sg.append((y, g))
-    st = [o(inv(t[y]), g) for y, g in sg[::7]]                              # a sample first; closed up below until the order is right
-    HA = Sub(T, st)
-    if HA.order * len(t) != A.order:
-        HA = Sub(T, [o(inv(t[y]), g) for y, g in sg])
-    H = Sub(T, HA.basis)                                                     # H_6 = HA extended by C, handled by hand below
+    HA = Sub(T, [o(inv(t[y]), g) for y, g in sg], A.order // len(t))         # the order is known: orbit times stabiliser
+    assert HA.order * len(t) == A.order
     hord = 3 * HA.order
     assert all(HA.has(o(C, b, inv(C))) for b in HA.basis) and all((b[p0] == p0) for b in HA.basis)
     # [H, H] is generated, as a normal subgroup, by the commutators of generators
@@ -297,9 +295,10 @@ def part_b(plant=None):
     # a character of H restricted to HA must be trivial on HA n [A, A] for this; and the 27 restrictions are those trivial on [H, H]
     meet = HA.order * DA.order // HD.order
     meetQ = HA.order * Q.order // HQ.order
+    # modular law, [H, H] being in HA: HA n ([A, A] [H, H]) = (HA n [A, A]) [H, H], so its order says whether HA n [A, A] lies in [H, H]
     r["M5"] = T.size == 52488 and n3 * A.order == 114791256 and A.order == 3 ** 12 and r_h == (2187, 27, [3, 3, 9]) and dn and inside and \
         core_inv == [3, 3, 9] and lin == 243 and fixed == 3 and HA.order // DH.order == 27 and meetQ == DH.order and meet <= DH.order and \
-        all(DH.has(d) for d in intersection(T, HA, DA)) and (52488 - 72 * lin, 72 * (lin - fixed), 72 * fixed) == (34992, 17280, 216)
+        HA.order * Sub(T, DA.basis + DH.basis).order // HD.order == DH.order and (52488 - 72 * lin, 72 * (lin - fixed), 72 * fixed) == (34992, 17280, 216)
     r["report"] = dict(H=r_h, Z=ZA.order, DA=DA.order, CZ=CZ.order, Q=Q.order, core=core_inv, lin=lin, fixed=fixed, meet=meet, meetQ=meetQ)
     if plant == "noDA":
         return r
@@ -415,25 +414,11 @@ def central(T, A):
                     todo.append((y, h))
                 else:
                     gens.append(T.o(T.inv(t[q]), h))
-        cur = Sub(T, gens).basis
+        order = 3 ** len(Sub(T, cur).basis) // len(t)
+        got = Sub(T, gens, order)
+        assert got.order == order
+        cur = got.basis
     return cur
-
-
-def intersection(T, U, V):
-    """generators of U n V for a normal V: U acts on the cosets of V; elements of U in V, by Schreier generators"""
-    reps, gens = [T.id], []
-    todo = [T.id]
-    while todo:
-        g = todo.pop()
-        for u in U.basis:
-            h = T.o(u, g)
-            q = next((x for x in reps if V.has(T.o(T.inv(x), h))), None)
-            if q is None:
-                reps.append(h)
-                todo.append(h)
-            else:
-                gens.append(T.o(T.inv(q), h))
-    return Sub(T, gens).basis
 
 
 class Cyclic:
