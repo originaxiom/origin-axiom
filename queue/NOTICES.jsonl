@@ -2584,3 +2584,6 @@
 {"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0272", "text": "Q0272 REPRODUCED (deciding: True)"}
 {"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0270", "text": "Q0270 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0272", "text": "Q0272 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-24T12:10:35Z", "branch": null, "card": "Q0273", "text": "Q0273 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-24T12:10:35Z", "branch": null, "card": "Q0274", "text": "Q0274 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-24T12:10:35Z", "branch": null, "card": "Q0275", "text": "Q0275 RETURNED_AT_INTAKE (rerun)"}

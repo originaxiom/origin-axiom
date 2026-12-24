@@ -5,7 +5,7 @@
  "commit": "7a62c5926c4803e1fa591b86f19ae9d91b9a767f",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c118_refile_q0104_b2017_exact_closure_and_mod81_census.md",
  "title": "Exact Q-closure of all 41 remaining B2017 orbits at mod 27 and mod 49, exact mod-9 census, and complete exact mod-81 489-orbit census finding 15 off-cusp-leaf halving orbits inside the 3-adic core (Q0104 E1 split) (0 of 19)",
- "status": "FILED",
+ "status": "RETURNED_AT_INTAKE",
  "deciding": null,
  "heavy": false,
  "refiles": [
@@ -17,6 +17,12 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0104"
+  },
+  {
+   "at": "2026-12-24T12:10:35Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the rerun: the script imports what is not allowed: importlib"
   }
  ],
  "claim_sha256": "8a001c3c32aa0c9f8f4ac034f99632e19cb41e2e57da9411cfccf1bf9493e170"

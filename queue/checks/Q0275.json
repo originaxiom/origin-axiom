@@ -116,5 +116,32 @@
  "deciding": true,
  "waits_on": [],
  "premises_refiled": [],
- "firewall": []
+ "firewall": [],
+ "rerun": {
+  "status": "RETURNED_AT_INTAKE",
+  "reasons": [
+   "the decisive lines are 2 with hash 50e7b3a3c2501f72; the card says 2 with 4604a5d28ba68d69"
+  ],
+  "commit": "57390d10a524dbe321d18d7c44023b9d9297f5d8",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 3.8,
+  "output_sha256": "4604a5d28ba68d69",
+  "decisive": {
+   "lines": 2,
+   "sha256": "50e7b3a3c2501f72"
+  },
+  "decisive_lines": [
+   "DECISIVE: E1 inline SLP & O_729 check: cert_sha=c0a5b8b05c44cab7 slp_ops=456 o729_ranks=[2, 2, 3, 7] ker_g6=26 rref_ok=True",
+   "DECISIVE: E2 Hall polycyclic tower k=3..9: dims=[2, 2, 3, 7, 7, 7, 12] cubing=[2, 2, 3, 7, 7, 7] log3K9=40 G9=291783971017366291224 comms=780 unsifted=0"
+  ]
+ }
 }

@@ -5,7 +5,7 @@
  "commit": "59ca07fdb0881b5426d9b2f077b9afff351be4e0",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c117_refile_q0104_b2015_mod243_new_fiber_ceiling.md",
  "title": "Exact algebraic proof of B2015 R2 at mod 243: abelian order-9 fiber kernel K, irreducible degree-36 new-fiber minimal polynomial, {-1, 0, +1} witness vector, and exact trace ceiling Delta_64 < 35^32 (Q0104 E3 split) (0 of 19)",
- "status": "FILED",
+ "status": "RETURNED_AT_INTAKE",
  "deciding": null,
  "heavy": false,
  "refiles": [
@@ -17,6 +17,12 @@
    "status": "FILED",
    "by": "runner",
    "note": "found on its branch; refiles Q0104"
+  },
+  {
+   "at": "2026-12-24T12:10:35Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the rerun: the script imports what is not allowed: importlib"
   }
  ],
  "claim_sha256": "04beec90b6fb39cbd9655b49a664e11d295181761c7ff346752a73af91e372b8"
