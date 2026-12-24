@@ -2579,3 +2579,8 @@
 {"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0275", "text": "Q0275 left for the next round (3 cards rerun in this one)"}
 {"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0267", "text": "Q0267 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
 {"at": "2026-12-24T12:02:17Z", "branch": null, "card": "Q0268", "text": "Q0268 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0270", "text": "Q0270 REPRODUCED (deciding: True)"}
+{"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0271", "text": "Q0271 RETURNED_AT_INTAKE (rerun)"}
+{"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0272", "text": "Q0272 REPRODUCED (deciding: True)"}
+{"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0270", "text": "Q0270 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-24T12:06:17Z", "branch": null, "card": "Q0272", "text": "Q0272 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
