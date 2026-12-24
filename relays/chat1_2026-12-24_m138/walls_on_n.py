@@ -34,15 +34,22 @@ for m in (1, 2, 3):
     Y2 = tick(m, Y); gb = sp.groebner([sp.expand(p-q) for p, q in zip(Y2, X)], x, y, z, order="lex") if m == 1 else None
     if gb: print("       of its square (the figure-eight's side): dimension zero? %s; so a curve: kappa is free there, as B130 says" % gb.is_zero_dimensional)
 print("  the point x = y = z = 0 of m = 1: tr A = tr B = tr AB = 0 is the quaternion group; the tick permutes i, j, k in a 3-cycle, so N maps onto the binary tetrahedral group there")
-t = sp.symbols("t", real=True); u, v = sp.symbols("u v", real=True); X = (u+sp.I*v, sp.Symbol("p", real=True)+sp.I*sp.Symbol("q", real=True), sp.Symbol("r", real=True)+sp.I*sp.Symbol("s", real=True)); Y = tick(1, X)
+t = sp.symbols("t", real=True); u, v = sp.symbols("u v", real=True); SG = sp.Symbol("SG"); X = (u+sp.I*v, sp.Symbol("p", real=True)+sp.I*sp.Symbol("q", real=True), sp.Symbol("r", real=True)+sp.I*sp.Symbol("s", real=True)); Y = tick(1, X)
 eq = [sp.expand(sp.re(sp.expand(A-sp.conjugate(B)))) for A, B in zip(Y, X)]+[sp.expand(sp.im(sp.expand(A-sp.conjugate(B)))) for A, B in zip(Y, X)]; var = sorted(set().union(*[e.free_symbols for e in eq]), key=str); J = sp.Matrix(eq).jacobian(var)
 print("  the twisted fixed points, tick(X) = conj X, which the holonomy of N needs: 6 real equations in 6 real unknowns")
 s3 = sp.sqrt(3); W = lambda e: sp.Rational(2*e[0]-e[1], 2)+sp.I*s3*sp.Rational(e[1], 2)
-best = None                                                                 # two generators of the fibre's group, found by their traces
-F = [w for n in (2, 4, 6) for w in map("".join, itertools.product("abAB", repeat=n)) if w.count("a")+w.count("b") == w.count("A")+w.count("B")]
-for w1, w2 in itertools.product([w for w in F if len(w) == 2], repeat=2):
-    A, B = word(w1), word(w2); X0 = tuple(W(tr(g)) for g in (A, B, mul(A, B))); Y0 = tick(1, X0)
-    if tr(mul(mul(A, B), mul(inv(A), inv(B)))) in ((-2, 0),) and any(all(sp.simplify(p-e*sp.conjugate(q)) == 0 for p, q, e in zip(Y0, X0, es)) for es in itertools.product((1, -1), repeat=3) if es[0]*es[1]*es[2] == 1): best = (w1, w2, X0); break
-print("  a pair of fibre generators with tick(X) = conj X (up to the signs of the lift):", best)
+best = None                                                                 # two generators of the fibre's group on which T acts as the tick: A = T(B), T(A) = A B; T T = a
+F = [w for n in (2, 4) for w in map("".join, itertools.product("abAB", repeat=n)) if w.count("a")+w.count("b") == w.count("A")+w.count("B")]
+for w1 in F:
+    B = word(w1); A = T(B)
+    if B == ONE: continue
+    forms = {"A B": (A, mul(A, B)), "B A": (A, mul(B, A)), "A^-1 B": (inv(A), mul(inv(A), B)), "B A^-1": (inv(A), mul(B, inv(A)))}                       # the last two are the tick after A -> A^-1
+    hit = next((k for k, (A1, C) in forms.items() if T(A) in (C, neg(C))), None)
+    if hit is None: continue
+    A = forms[hit][0]; X0 = tuple(W(tr(q)) for q in (A, B, mul(A, B))); Y0 = tick(1, X0); best = (w1, hit, X0, [sp.simplify(q) for q in Y0], [any(sp.simplify(q-e*sp.conjugate(z0)) == 0 for e in (1, -1)) for q, z0 in zip(Y0, X0)]); break
+print("  fibre generators B and A = T(B) with T(A) = +- one of A B, B A, A^-1 B, B A^-1: B = %s, the form %s, traces %s; their tick %s; equal to the conjugates up to sign: %s" % best if best else "  none found")
 if best:
     val = {}; [val.update({s_: c}) for s_, c in zip((u, v, sp.Symbol("p", real=True), sp.Symbol("q", real=True), sp.Symbol("r", real=True), sp.Symbol("s", real=True)), [f(e) for e in best[2] for f in (sp.re, sp.im)])]; print("  rank of the real Jacobian at the holonomy: %d of 6, so the twisted points form a real family of dimension %d near it" % (sp.simplify(J.subs(val)).rank(), 6-sp.simplify(J.subs(val)).rank()))
+if best:
+    N0 = J.subs(val).applyfunc(sp.simplify).nullspace()[0]; K = kap(X); dK = sum(sp.diff(sp.expand(sp.re(sp.expand(K))), q).subs(val)*c for q, c in zip(var, N0)); print("  kappa on that family: value %s at the holonomy, derivative along it %s, so it moves: kappa is free there, in a real interval" % (sp.simplify(sp.expand(K).subs(val)), sp.simplify(dK)))
+    print("(first run kept as walls_on_n_out_first_run.txt: it had not found the fibre's generators)")
