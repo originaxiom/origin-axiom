@@ -1,0 +1,22 @@
+{
+ "card": "Q0263",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned on one row of the effect line (K9); every number and definition holds. Main's settlement of Q0257 asked, for each row that stays, one clause saying what is conditioned. S02's clause does that: the choice of the orientable, amphichiral member leaves these 20 of the census's 1199, and the list is complete. P-882's clause does not. It says the card conditions \"P-882's identification-free hyperbolic invariant census\", and P-882 has no such census: the row, read whole, is frame C's covariance and the listening line on the moves' orbits, it names no hyperbolic manifold, and its one census (B2017) is of 417 orbits. This seat found nothing there that a result on this card limits; the two can be joined only by a reading of its own, and a verdict does not rest on that. P-887's clause also names something the roadmap does not have, a \"manifold-domain classification\" across the census, but that row is borne on all the same: section 3's entry on the root prices the restriction to the census. Step 4 is not: its three manifolds, m004, m015 and s447, have 2 generators each. What would make it hold: drop P-882; state P-887's clause as section 3's entry on the root; keep S02's as it is. Nothing else needs to change, and this seat has no other ground. Recomputed by its own code from main's frozen census: Delta(F), the same for five base vertices and in a boosted frame, positive on 18 of the 20 (least 5.196) and -11742058e-6 twice on s725 and on s726; four 2-3 moves take each to 10 tetrahedra, 20 faces, least 2429249e-6, 4 orientation-reversing automorphisms; tetrahedra [2, 4, 14] at 2, 4, 6. New here, and only read on Q0257: the explicit mirrors. On all 20 a matrix C and words w_j with C conj(g_j) C^-1 = +-w_j(g) for every face-pairing generator, 128 in all, below 1e-42, and again after a change of basis. The list of 20 is complete by the horoball patterns of the 41 cusps with a mirror lattice. The collapse criterion: 112 of 112 monic, 103 at one presentation and 9 at two, 0 of 45 others; b_1 = 2 on s789 alone. Read, not computed: the theorems of Sikorav, Bieri-Neumann-Strebel and Stallings. Disclosed (K1): this seat had read the other seat's opened verdict on Q0257, and nothing filed on Q0263. The control (s725's stored triangulation given a mirror) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0263_own.py",
+  "sha256": "93292648a9a0cf10",
+  "run_as": "python3 relays/claims/banking/q0263_own.py",
+  "control": "python3 relays/claims/banking/q0263_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "4a73f23976eea37b"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

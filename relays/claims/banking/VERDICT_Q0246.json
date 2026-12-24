@@ -1,0 +1,22 @@
+{
+ "card": "Q0246",
+ "card_commit": "911af8ef2b6c278bf3b64e7e2fa4945aeed3f956",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. This seat committed its expectation, then read PROOF.md and ALL_TWISTS.md in full and followed each step; both close. Recomputed by this seat's own code, sharing nothing with the producer's: on the real 128 itself, the character of the 64 is 64, -1 or 4 by the card's norm rule on all 25 residues; the sheet's insertion is -2 chi sin(m theta + n phi) and the insertion of the plane of label one is -chi tan(2 pi m/5) cos(m theta + n phi); with the ground projector and the vertex the spin trace is exactly +m/q at every height. The spinor heat kernel solves its equation, and the part of sign D from heat times below one lies under 1/(pi^2 r^3) and tends to it. At meridian lengths 0.4 to 0.05 the cusp group's part of the current times pi^2 l^3 closes on -2 S; -2 S lies between 1.47 and 1.53 with this seat's own tail, inside the card's 1.29 to 1.71; the hand bound S < -11/180 was redone in exact fractions. For the twists: the remainders are below 0.260 and 0.424 and the axis cubic is above 0.457 where |cos theta| < 1/2, by its exact minimum and not by Bernstein coefficients, so the stated alternative holds at every pair of angles; on a grid of 361 by 90 angles the larger of the two sums never falls below 0.36, so the claim has room. Followed by hand and found sound: the split at heat time one, without which the sum over the whole group would not converge; the bound of the late part and of every choice on the kernel by the heat kernel at time one, of order 1/l^2 over the cusp group (checked here at three lengths) and smaller than any power over the rest, since such images lie at twice the depth; dominated convergence of the early part; the primitive basis; the ground condition's filling; the trace-class statement; and the weak test that excludes a square-integrable first response, whose exponents were recomputed. At exceptional angles, where the spectrum may reach zero, these bounds use no gap. Read and not computed: self-adjointness, and the free fermion algebra as supplied. K9: the effect names P-887 alone, says what is conditioned, and claims no physical input; the state principle, the matter and the action are supplied, and the card says so. A remark, not a fault: the class is a commuting spectator on one matter field; the card rightly does not say that several fields cannot cancel. The control (the sheet left out of the joined transport) empties the spectator sum and fails.",
+ "script": {
+  "path": "relays/claims/banking/q0246_own.py",
+  "sha256": "f61132cc98c47cd3",
+  "run_as": "python3 relays/claims/banking/q0246_own.py",
+  "control": "python3 relays/claims/banking/q0246_own.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "757f431b7e5c1371"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

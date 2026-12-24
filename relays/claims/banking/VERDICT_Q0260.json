@@ -1,0 +1,22 @@
+{
+ "card": "Q0260",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted, with the scope below. The refile does what the return of Q0254 asked: \"resolves\" and the rows A02, A03, S01, S02 and P-589 are gone, the Fock-space reading is named as an unproved hypothesis, the invariance is stated as that of determinant 1, and N = 30 as the least common multiple of three chosen conditions. Recomputed by this seat's own code: SL_2(F_5) is perfect; Weil_5(r), r = 1, 2, has 120 elements, and its generators have determinant 1 exactly, in Z[zeta_5]; the charges, with Tr = Tr^3 = 0. New here: (1) \"invariant under every 5x5 matrix of determinant 1\" is proved as a polynomial identity in exact integers: C_up goes to det(g) C_up and C_down to det(g)^2 C_down, on random matrices, a singular one among them, and on 1 + t E_ij for all 20 pairs at 11 values of t against a degree of at most 10; these generate SL(5). (2) The reason given for 0 of 1000 is right: 6Y is 3 times the 5-ality mod 5 on both 5 and 5*, and three of them have 5-ality +-1 or +-3. (3) The ranks [3, 3, 2], also with the third slot left whole; the three conditions, tested from their stated forms, are 2 | N, 3 | N and 5 | N on every N from 2 to 120; dropping each gives 15, 10, 6; |SL_2(Z/30)| = 17280. The premises read as the card says: B1953 and B1955 state the top-wedge coupling with the correction of 2026-11-17, and B1976 says that nothing there derives level 30. Scope as verified (K9): the effect's first clause names items that are not on its two rows. The exterior algebra and its closure at level 5 are B1953's and B1955's, and stand on P-863 and P-866. What bears on P-845 and P-882 is the clause on N = 30: P-845 asks whether a principle puts the object at level 30, P-882 reads the level-30 curve, and the card says this level is put in by its conditions. For these rows the card verifies that and nothing more. Disclosed (K1): this seat had read the other seats' opened verdicts on Q0254 and Q0099, and nothing filed on Q0260. The control (P replaced by rho(T)) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0260_own.py",
+  "sha256": "b238e7ad777cd589",
+  "run_as": "python3 relays/claims/banking/q0260_own.py",
+  "control": "python3 relays/claims/banking/q0260_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "d7f3933f0b3d9b59"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

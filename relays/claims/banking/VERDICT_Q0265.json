@@ -1,0 +1,22 @@
+{
+ "card": "Q0265",
+ "card_commit": "d9c4ff37158a9eb72aeff8aa25072b9d5e1133d6",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The return of Q0256 is answered: A01, A03 and P-374 are gone from touches, effect and premises, each row that stays has its clause, and the 12 irreducible factors of P_new are now called distinct, 52 with multiplicity. The mathematics is recomputed by this seat's own code, this time with every decision exact, so its reservation on Q0256 (468 of 489 orbits at N = 81 put in (c) by a numerical screen) falls away. (1) Golden kernels: W - phi^2 and W - phi^-2 reduced at a prime q = 1 mod 5 d, for all 437 pairs of a prime 3 <= p <= 251 and d | p - 1. Full rank there proves that there is no kernel in characteristic 0. What is left is (5, 2), (23, 1) and (31, 5), so d = 2 only at p = 5; over Z the nullities on the rays beyond the lines are [4, 0, 0, 8], and 4 on the lines at p = 23. (2) The census. If S_1 divides h, the quotient has as its degree the number c of points that C fixes, so the differences of the power sums, counted as closed walks in integers, obey Newton's identities for c numbers. One identity that fails, on walks of length at most 6, proves (c) for 451 of the 489 orbits at N = 81; the rest are decided by their polynomials over Z. Result: (0, 0, 0, 149) at 49, (2, 1, 0, 115) at 27, (6, 12, 0, 471) at 81, all orbits in (c) at 5, 7, 9, 11, 13, 25. C fixes 3 points on each of the six (a) orbits (leaves 0, 54) and none on the twelve (a') orbits (leaves 9, 27, 36, 63), as the card says. (3) O_81 and O_243 have 648 and 5832 points and one colouring; the mirror fixes 18 and 54 C-orbits and swaps 45 and 459 pairs; P_81 divides P_243 exactly; P_new has degree 864; the exact Sturm counts are [2, 0]. Effect (K9), row by row: P-882 holds the halving and its census on the leaves. P-845 calls level 5 the golden thread's private prime, and the card says how far that goes on the two-counts walk. P-630 records that the slowest rate on the 3-tower settles at mod 81, and the ceiling 32.17 of the new modes at 243 lies below its square, 35.03, a root of P_81. All three are borne out. A remark, not a fault: \"orbit classification\" on P-630 and \"quadratic Legendre sector\" on P-845 are the card's names for what it adds, not items of those rows. Disclosed (K1): this seat had read the verdict sm3 opened on Q0256, and the runner's notice gave the peer's grade on Q0265 in a word; nothing else filed on it. The control (R replaced by L in part A) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0265_own.py",
+  "sha256": "4671c717d374ce2a",
+  "run_as": "python3 relays/claims/banking/q0265_own.py",
+  "control": "python3 relays/claims/banking/q0265_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "66692d842bb0732a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

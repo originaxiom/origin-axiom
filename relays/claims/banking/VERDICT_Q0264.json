@@ -1,0 +1,22 @@
+{
+ "card": "Q0264",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The one line that returned Q0250 is corrected and holds as displayed: with (a, b) M = (a p + b r, a q + b s) and tau' = (s tau + q)/(r tau + p), b' - a' tau' = (b - a tau)/(r tau + p) for p s - q r = 1, in symbols, and D((a, b) M | tau') = D(a, b | tau) to 25 digits for S, T, TS, TST and 12 random products at random points. What is drawn from it holds too: the 2-torsion values, the inertia of the Hessian and the maximum agree in three bases on m141, m015 and s772. New here is a direct look for the maximum without the cited theorem, on a 200 x 200 grid for each of the 66 cusps. D is nowhere above the stated maximum; the only local maximum of the grid on each of the 53 is the 2-torsion point; on the 13 every one leads by Newton's method to the stated maximum or its antipode, or sits on a 2-torsion saddle. Lin and Wang's bound of 5 critical points is read and not proved here, and the card names it as a hypothesis; with it and this seat's count by index (all three 2-torsion points nondegenerate, one maximum and two saddles on the 53, three saddles on the 13) the maxima are the ones the card gives. Reproduced again by this seat's own code from main's frozen census: Jacobi's product on 66 cusps; 53 negative definite and 13 indefinite, the card's list; |Re tau_M| at least 0.4499 on ten of the 13, and 0.413978, 0.394545, 0.350753 on m141, m170, m185; the maxima sqrt(3) on m003 at a 3-torsion point and 201466533e-8 on s772; on the 14 manifolds J d_0 = 0, the singular values of J, d_0 and [d_0, J^H] unchanged by a unitary change of basis, Ad nullity 4, dim H^1(Ad) = 1, and 36 spin lifts, none with a harmonic mode in degree 0 or 1. Effect (K9): S01 is the flat bundle, and the card says where the determinant of a flat character on the cusp is largest; P-887's step 4 compares m004, m015 and s447 with their spin data, and all three are in both cohorts. Both rows are borne out. Disclosed (K1): this seat had read the other seat's opened verdicts on Q0250 and Q0223, and nothing filed on Q0264. The control (all 66 asserted locked) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0264_own.py",
+  "sha256": "843a0aa7da51ca21",
+  "run_as": "python3 relays/claims/banking/q0264_own.py",
+  "control": "python3 relays/claims/banking/q0264_own.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "e3fa268672cbf000"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

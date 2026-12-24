@@ -1,0 +1,22 @@
+{
+ "card": "Q0259",
+ "card_commit": "42c3aa9cafca1c0d3ca276334983ad9fe3123470",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The two grounds of Q0255's return are mended: A01 and A03 are gone, and the false sentence is replaced by the argument in two cases. Every clause recomputed by this seat's own code. (1) The two cases. C fixes two of the eight non-trivial characters of L_m / H_m, omega^(+-(d_1 - d_2)), and moves six in two 3-cycles. New against Q0255, on whole maps for m = 4..9: both commutators lie in L_m, and both g commute with L_m, so g keeps the space of a fixed character and shifts C's eigenvalues there. On the fixed characters [C, L^12] is always 1, so L^4 R^4 carries that case alone. (2) All m by cubing. The leading digits of g and C g C^-1 cancel, so the displacement is needed to two digits; the card's condition 2(n - 2) >= n is the one for that. Checked: the two-digit fields of L^12 and of (L^4 R^4)^3 do not change under cubing from K_4 to K_8, and the literal commutators at (3, 3, 3) give the same two independent displacements for m = 5..12. (3) The new statement, W_6 halving exactly on every new level. Of the 72 x 72 = 5,184 pairs C fixes none, and a labelling d with d(C .) = d + 1, d(S .) = d exists on all; with one digit instead of two none exists, so the test can fail. The fibres of O_(3^m) over O_(3^(m-2)) are torsors of the tangent plane mod 9 on which S and C act by the derivative (every point at m = 5, 6; in general by Taylor's formula). D built from d on l^2(O_243) and l^2(O_729) does what the card says: it commutes with S, D C D^-1 = omega^-1 C, and W_6 D = -(1/2) D W_6 from neutral to charged; the sign of abc mod 3 makes the new spectrum symmetric. So the proof closes for every m >= 5. At m = 4, which the labelling does not reach, the characteristic polynomials of the two new parts (192 and 192) agree exactly, by 28 primes against a coefficient bound. Kept and reproduced again: step ranks [2, 2, 3, 7, 7, 7, 12], |G_9| = 24 * 3^40, abelianisation Z/6, the jet dimensions, K_6 on 52488 points, |Fix(C)| = 3, [17498, 17495], Phi onto S_3 x Z_3, pi(W_6) = 0, [J_k, V^2] = 0. Effect (K9): P-882 records the halving on the 3-tower and owes its proof for every level, so the row is borne out. A remark, not a fault: the effect line credits the labelling with every level m >= 4; it proves m >= 5, and the definitions say so. The control (no Vieta product) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0259_own.py",
+  "sha256": "d94b0da169aa8755",
+  "run_as": "python3 relays/claims/banking/q0259_own.py",
+  "control": "python3 relays/claims/banking/q0259_own.py --control"
+ },
+ "decisive": {
+  "lines": 17,
+  "sha256": "891d33c83f3d5c56"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
