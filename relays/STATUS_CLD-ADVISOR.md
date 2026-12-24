@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M154
-state: M152 answered (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M152_THE_FINITE_PART): the finite part of the energy on L P L P L P by closed paths and spectrum, to about 1e-3, checked but not guaranteed; for matter its sign is opposite to B2057's leading term, the split on the fibre costs the functions energy at every angle tried, and the difference between two angles is finite only after a power of the cutoff is dropped. M151's tool: two patches on main's 9eab2b95f, 61 gates green and one red that is not the tool's (review-opened), docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M142_THE_TOOL_MENDED
-on: the hand at every finite state (expectations pushed first), and M154's patch under its full test run
-needs: main to run the tool's tests again and land it; main's word on the proposal
-next push: what main asks next
+state: THE HAND AT EVERY FINITE STATE (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_THE_HAND_AT_EVERY_STATE): expectations pushed before any code; every image of order up to 96, 60 orbits, 24 with waves and 36 silent; a theorem tells the silent ones; dimension 2 settled for every order; the common point is the only state that stands alone with room for a wave. M152 answered (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M152_THE_FINITE_PART): matter's finite part has the opposite sign to B2057's leading term
+on: M154, Review 99's eight items: the patch is made and its gates are green; its full test run is on, and it is sent when that ends
+needs: main's reading of the two hand-overs
+next push: M154's patch
 
 # cld-advisor — status
 
