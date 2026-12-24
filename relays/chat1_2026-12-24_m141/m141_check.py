@@ -150,8 +150,8 @@ def certificate(g0, dps=50):
 passed = []
 for g0 in ("0.2", "0.20657", "0.207", "0.21", "0.25"):                                   # runs 1 to 3 found no starting point: the package's solver failed; this seat's own barrier method replaces it here
     c_ = certificate(g0)
-    if c_ is None: print("   g0 = %s: none found" % g0)
     if c_ and c_[4] and c_[2] < 1e-40: passed.append(g0)
+    if c_ is None: print("   g0 = %s: none found" % g0)
     else: print("   g0 = %s: %d independent of %d real conditions; largest residual of all after the projection: %s; Q is above %.1e off its kernel (Cholesky at 50 digits): %s" % (g0, c_[0], c_[1], mp.nstr(c_[2], 3), c_[3], c_[4]), flush=True)
 print("   passed at %s: the bound holds in every representation from g0 = %s up" % (passed, min(passed, key=float)) if passed else "   none passed")
 print("== C6. P P = -1: 2 sqrt(1 + g^2) bounds every representation; the best M of dimension 1, 2, 3, 4")

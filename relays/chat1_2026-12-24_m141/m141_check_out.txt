@@ -26,17 +26,3 @@
    the doublet above the pair at g* - 0.0006, g*, g* + 0.0004: 7.6e-07, -3.9e-16, 8.3e-16
 == exact certificates at g0: 2 cos 15 + 2 g0 - H is a sum of squares, with only the pair in the kernel
    g0 = 0.2: none found
-   g0 = 0.207: 116 independent of 208 real conditions; largest residual of all after the projection: 1.84e-51; Q is above 4.8e-05 off its kernel (Cholesky at 50 digits): True
-   g0 = 0.21: 116 independent of 208 real conditions; largest residual of all after the projection: 1.65e-51; Q is above 3.8e-04 off its kernel (Cholesky at 50 digits): True
-   g0 = 0.25: 116 independent of 208 real conditions; largest residual of all after the projection: 2.53e-51; Q is above 4.7e-03 off its kernel (Cholesky at 50 digits): True
-   so the bound holds in every representation at the least g0 that passed, hence at every g above it, where only the pair reaches it
-== C6. P P = -1: 2 sqrt(1 + g^2) bounds every representation; the best M of dimension 1, 2, 3, 4
-   g = 0.25 2 sqrt(1 + g^2) = 2.061553: ['1.931852', '2.045310', '2.061553']
-   g = 0.5  2 sqrt(1 + g^2) = 2.236068: ['1.931852', '2.176199', '2.236068']
-   g = 1    2 sqrt(1 + g^2) = 2.828427: ['1.931852', '2.639194', '2.828427', '2.828427']
-   g = 2    2 sqrt(1 + g^2) = 4.472136: ['1.931852', '3.993205', '4.472136']
-   g = 4    2 sqrt(1 + g^2) = 8.246211: ['1.931852', '7.206712', '8.246211']
-== B2055, the corners: solutions r^mu near a corner of angle pi/p with the two mirror conditions, directions at the angle phi: det(V2 V1 + exp(i pi (1 + 2 mu)/p)) = 0
-   p = 2: exponents between -3 and 3: [-3.0, -2.0, -1.0, -0.0, 1.0, 2.0, 3.0]; the smallest singular value at mu = -1/2: 1.082
-   p = 3: exponents between -3 and 3: [-3.0, -1.0, -0.0, 2.0, 3.0]; the smallest singular value at mu = -1/2: 0.732
-   r^-1 is not square-integrable on a corner, r^0 and higher are; so the conditions leave no choice of domain at either corner
