@@ -1,0 +1,1 @@
+conditions 208, unknowns 256; rank 116; rank with the right-hand sides (three columns, for cos 15, sin 15 and g) added: 116; consistent for every g: True
