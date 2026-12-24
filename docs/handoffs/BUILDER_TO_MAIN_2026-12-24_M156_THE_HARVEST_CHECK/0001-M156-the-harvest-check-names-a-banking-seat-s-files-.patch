@@ -1,0 +1,343 @@
+From 56422a2dd207b9b5c70512cf4e4f8199385ae198 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Thu, 24 Dec 2026 21:26:43 +0000
+Subject: [PATCH] M156: the harvest check names a banking seat's files that are
+ not the queue's
+
+---
+ CHANGELOG.md                    |  9 ++++
+ PROGRESS_LOG.md                 |  7 +++
+ docs/views/CONTEXT_RECOVERY.md  |  2 +-
+ scripts/checks/harvest_debt.py  | 74 ++++++++++++++++++++++++--
+ scripts/gates/gates.py          | 23 +++++++--
+ tests/test_harvest_debt_gate.py | 92 +++++++++++++++++++++++++++++++++
+ 6 files changed, 199 insertions(+), 8 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index d8dba5815..33eb64a75 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,14 @@
+ # Changelog
+ 
++## S308f THE HARVEST CHECK NAMES A BANKING SEAT'S FILES THAT ARE NOT THE QUEUE'S (P-885, P-899; main's M156) (2026-12-24)
++
++- **`scripts/checks/harvest_debt.py`:** on the three banking branches a file changed past the pin that is not under `relays/claims/`, not in the seat's bank folder, not its
++  status, and not main's own (as main holds it now or held it once) is an unrowed item, aged like any other, printed by name, what is written before what is run.
++- **`gate_harvest_debt`:** its sentence names those files; a banking branch that moved by the queue's files alone is no longer UNREAD. A refusal shows the tool's last lines, where the reason
++  is, and names the aged items.
++- Played again on `9f2d163c7`, the landing at which the SM seat's four notes stood behind "+72 commit(s)": the four are its first four names.
++- Test: three in `tests/test_harvest_debt_gate.py`, one on a small repository of its own.
++
+ ## S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2026-12-24)
+ 
+ - **B2063** (PROVED; no run and no phase chosen; P-901, by marks sealed before any code; agy-exp's blind M97 the same on every point): the common point's doublet carries every relation of the moves without an extra sign in one way, and then every odd run has the phase of a quarter; every state has one hand on every odd run that does not turn the cube by a half, the tick among them, repeated or not; with the swap's square -1 none has one anywhere. A self-conjugate field falls into two halves of opposite hand; for Spin(10) they are its two spinors. The split 3 + 2 can stand on runs that turn the cube by a quarter as well, the smallest add, add, swap, with all sixteen states of one hand. The wave equation agrees on four runs. It costs the ring of three.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 072a8c516..cffcc479e 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22450,3 +22450,10 @@
+ **A note we had not read.** Yesterday a third had written to us, and the note lay unread for a day. In it was something missing from all our pages: that the hand is there only as long as the space stays open at its far end. Close it, and the other hand comes back. It is on the pages now, with the name of the one who saw it.
+ 
+ 0 of 19.
++
++## 2026-12-24 — A note is no longer hidden in a heap (S308f)
++
++**What happened.** One of the seats that check claims had written four notes to main. The check that says what is unread did see its branch move, but only said "68 changes", and most of those
++are routine. So nobody opened it.
++
++**What changed.** The check now sets the routine files aside and prints the names of the others, notes first. Tried on the day it went wrong, the four notes are the first four names it says.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 0230f48f6..a0c9ba67c 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -145,6 +145,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S308f THE HARVEST CHECK NAMES A BANKING SEAT'S FILES THAT ARE NOT THE QUEUE'S (P-885, P-899; main's M156) (2026-12-24)”
+ - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
+ - “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
+ - “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
+@@ -152,7 +153,6 @@
+ - “S308b THE STANDARD MODEL'S GROUP AND A WHOLE GENERATION OF ONE HAND, TOGETHER (B2058); MATTER IS NOT THE FORCES' OWN (B2059) (P-895 to P-898) (2026-12-24)”
+ - “S308a THE EDGE IS NOT A RESTING PLACE (B2057); B2056 CORRECTED; THE PREMISE ON THE SWAP PUT RIGHT (P-894, P-895, P-896) (2026-12-24)”
+ - “S307z THE SWAP'S HAND ON THE OLDER ROAD'S STATES: ONE CHOICE LESS, AND A GENERATION IN A RANGE (B2056; P-894, P-895) (2026-12-24)”
+-- “S307y THREE THEOREMS ABOUT EVERY CLOSED RUN AT ONCE: THE HAND COMES WITH THE SWAP (B2053, B2054, B2055; P-893, P-894) (2026-12-24)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/checks/harvest_debt.py b/scripts/checks/harvest_debt.py
+index 9dc08471a..ca5e78196 100644
+--- a/scripts/checks/harvest_debt.py
++++ b/scripts/checks/harvest_debt.py
+@@ -31,6 +31,11 @@
+ of its own, REGISTERED when the queue's branch holds a record for its branch and path (or a row of the seat names it), and
+ a relay on the seat's branch that delivers cards the queue holds is answered with no RELAY_LEDGER row (relay_debt.py).]
+ 
++[ADDED 2026-12-24 (main's M156): on a banking seat's branch (`bank` in SEATS) a file changed past the pin that is not the
++queue's is an item of its own, NEW unrowed until main has read it and moved the pin, and it is printed by name. The queue's
++are `relays/claims/`, the seat's bank folder and its status. Four notes of the SM seat to main had stood behind "+68
++commit(s) past its pin" for days, among banking files that the runner reads.]
++
+ The check grades nothing. It counts. Reading and grading is the harvest arcs' work.
+ """
+ from __future__ import annotations
+@@ -227,10 +232,10 @@
+     # but left out here, so the lane survey found it outside the gate. Named by its full path, since banking seat V1's will
+     # be `sm/banking`, with the same last segment.
+     dict(key="sm2", label="banking seat V2 (sm2)", branch="sm2/banking",
+-         remotes=("origin",), cell=("sm2",)),
++         remotes=("origin",), cell=("sm2",), bank="sm2"),
+     # ADDED 2026-11-27 (S306p; P-885; harvest row 2045): banking seat V1's branch `sm/banking`, opened that day (M58)
+     dict(key="smbank", label="banking seat V1 (sm, on sm/banking)", branch="sm/banking",
+-         remotes=("origin",), cell=("sm-derivation", "sm seat", "sm-seat")),
++         remotes=("origin",), cell=("sm-derivation", "sm seat", "sm-seat"), bank="sm"),
+     # ADDED 2026-11-27 (S306p; P-885; harvest row 2054): the SM seat's branch `sm/cards` for its producer cards (M63), cut
+     # from main and pushed that day; its rows name it in their seat cell as "sm (producer, on sm/cards)"
+     dict(key="smcards", label="the SM seat's producer cards (sm, on sm/cards)", branch="sm/cards",
+@@ -238,7 +243,7 @@
+     # ADDED 2026-12-02 (S306p; P-885): the substitute banking seat's branch `sm3/banking` (M114), opened 2026-12-01 and left
+     # out here; Review 95's lane test found it outside the gate
+     dict(key="sm3", label="banking seat substitute (sm3, on sm3/banking)", branch="sm3/banking",
+-         remotes=("origin",), cell=("sm3",)),
++         remotes=("origin",), cell=("sm3",), bank="sm3"),
+     # ADDED 2026-12-22 (S306q; P-887): two branches that appeared while main was away (2026-12-03 to 2026-12-22). The agy
+     # seat's pure-listening campaigns QHC-1 to QHC-8, cut from main at accc41a68 (no status file of its own), and a one-off
+     # assistant session run for the author on 2026-12-20 that calls itself "a relay for main to harvest or reject" (its
+@@ -711,6 +716,42 @@
+     return [p for p in paths if relay_debt.answered_by_queue(show(p), places, branch, exists=lambda c: c in on_head)]
+ 
+ 
++# ---------------------------------------------------------------- a banking seat's branch (main's M156)
++def bank_routine(path, seat_name):
++    """true for the files on a banking seat's branch that are the queue's or say where the seat is: `relays/claims/`, the
++    seat's bank folder `relays/<seat>_bank/`, and its status `relays/STATUS_<SEAT>.md`"""
++    return path.startswith(("relays/claims/", "relays/%s_bank/" % seat_name)) or path == "relays/STATUS_%s.md" % seat_name.upper()
++
++
++def bank_items(age_by_path, seat_name, blob_at_head, held_by_main):
++    """{path: newest change time} of the files that are neither routine nor main's own: `held_by_main(path, blob)` says
++    whether main holds the file as it stands, or held it so once (sm2 took main's frozen data for a rerun, and main has
++    changed its README since). A file deleted since is kept: it was pushed, and main has not read it"""
++    return {p: ct for p, ct in age_by_path.items() if not bank_routine(p, seat_name)
++            and not (blob_at_head.get(p) and held_by_main(p, blob_at_head[p]))}
++
++
++def _held(ref):
++    """held_by_main for `ref`: the file's blob now, or at any commit of the ref that changed the path"""
++    def held(path, blob):
++        if _blobs(ref, [path]).get(path) == blob:
++            return True
++        rc, out = _git("rev-list", ref, "--", path)
++        return rc == 0 and any(_blobs(c, [path]).get(path) == blob for c in out.split())
++    return held
++
++
++def _blobs(ref, paths):
++    """{path: blob} of the paths that `ref` holds"""
++    out, paths = {}, sorted(paths)
++    for i in range(0, len(paths), 200):
++        rc, text = _git("ls-tree", "-r", ref, "--", *paths[i:i + 200])
++        for line in text.splitlines() if rc == 0 else []:
++            meta, _, name = line.partition("\t")
++            out[name] = meta.split()[2]
++    return out
++
++
+ # ---------------------------------------------------------------- the live run
+ def run(fetch=False, strict=False):
+     t0 = time.time()
+@@ -836,6 +877,26 @@
+         rec["aged"] += ["card:" + p for p in unreg if cards_new[p] > STALE_DAYS]
+         new_age.update({"card:" + p: cards_new[p] for p in unreg})
+         s["cards_registered_by_queue"] = len(by_queue)
++        if seat.get("bank"):                        # ADDED 2026-12-24 (main's M156)
++            # quotepath off, so that a name with other letters is printed as it is; commits of main itself, merged in, left out
++            rc, log = _git("-c", "core.quotepath=off", "log", "--format=%x1e%ct", "--name-only", f"{pin}..{head}", f"^{main_ref}")
++            if rc != 0:
++                report["integrity"].append(f"{k}: the banking branch's changes could not be listed")
++            own = {}
++            for block in log.split("\x1e") if rc == 0 else []:
++                lines = [l for l in block.strip().splitlines() if l.strip()]
++                for p in lines[1:]:
++                    own[p] = max(own.get(p, 0), int(lines[0]))
++            # a relay by its name's form is counted with the relays, below
++            own = {p: ct for p, ct in own.items() if not RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)
++                   and not bank_routine(p, seat["bank"])}
++            items = bank_items(own, seat["bank"], _blobs(head, own), _held(main_ref))
++            ages = {"file:" + p: (today - datetime.date.fromtimestamp(ct)).days for p, ct in items.items()}
++            rec["new_unrowed"] += sorted(ages)
++            rec["aged"] += sorted(i for i, a in ages.items() if a > STALE_DAYS)
++            new_age.update(ages)
++            unmapped = [p for p in unmapped if p not in items and not bank_routine(p, seat["bank"])]
++            s["bank_items"] = sorted(items, key=lambda p: (not p.endswith(".md"), p))        # what is written to be read, first
+         # P-541: the pin is at or past every commit the seat's rows cite on its line
+         rc, after = _git("rev-list", f"{pin}..{head}")
+         lag = pin_lag([c for r in srows for c in CITED_RE.findall(r["path"])], set(after.split()) if rc == 0 else set())
+@@ -896,6 +957,9 @@
+               f"NEW unrowed {len(s['new_unrowed'])} rowed {len(s['new_rowed'])} | backlog {len(s['backlog'])} | stale {len(s['stale_rows'])} | "
+               f"relays unrowed {len(s['relays_unrowed'])}/{s['relays_on_branch']} (named on main without a row: {len(s.get('relays_unrowed_named_on_main', []))}) | scheduled rows {s.get('scheduled_rows', 0)}"
+               + (f" | {s['mirror_lag']}" if s.get("mirror_lag") else ""))
++        if "bank_items" in s and s["commits_since_pin"]:                # main's M156: by name, in the quiet form too
++            print(f"             {k} NOT THE QUEUE'S ({len(s['bank_items'])}): " + ", ".join(s["bank_items"]) if s["bank_items"]
++                  else f"             {k} BANKING FILES ONLY")
+         if verbose:
+             if s["new_unrowed"]:
+                 print(f"             NEW unrowed: " + ", ".join(f"{i} ({s['new_age'][i]}d)" for i in s["new_unrowed"]))
+@@ -951,7 +1015,9 @@
+     if grown:
+         return 1
+     if t["aged"]:
+-        print(f"  harvest-debt: {t['aged']} unrowed seat item(s) older than {STALE_DAYS} days — read the branch or row the item")
++        which = [f"{k} {i}" for k, s in rep["seats"].items() for i in s.get("aged", [])]     # named: main's M156
++        print(f"  harvest-debt: {t['aged']} unrowed seat item(s) older than {STALE_DAYS} days — read the branch or row the item: "
++              + ", ".join(which[:6]) + (f" and {len(which) - 6} more" if len(which) > 6 else ""))
+         return 2
+     return 0
+ 
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 3185e64cd..46bee58e5 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -2362,7 +2362,8 @@
+     (MASTERPLAN v3.1 section 1a rule 3). Plain mode = instrument integrity + ageing; `review-due` runs it --strict."""
+     rc, out = _debt_checker("harvest_debt.py", "--quiet")
+     if rc != 0:
+-        return False, out.replace("\n", " | ")[:500]
++        # CHANGED 2026-12-24 (main's M156): the tool says why in its last lines, and a refusal showed its first 500 characters
++        return False, out.replace("\n", " | ")[-500:]
+     # A seat whose branch has moved past its pin is not a failure for 21 days, and the gate said a bare "ok" meanwhile: on
+     # 2026-11-11 the advisor seat's third re-audit sat fetched and unread for eight hours while main landed twice (B1880).  The
+     # sentence now names every seat past its pin, and the runner prints it at every push.
+@@ -2373,9 +2374,25 @@
+     """the harvest gate's sentence from the tool's own lines: which seats have commits past their pin, and how many"""
+     past = re.findall(r"^\s+(\S+)\s+head \S+ pin \S+ \(\+(\d+) commits?\)", tool_output, re.M)
+     past = [(seat, int(n)) for seat, n in past if int(n) > 0]
++    # CHANGED 2026-12-24 (main's M156): "smbank +68 commit(s) past its pin" was printed at every landing and passed, with four
++    # notes to main among the banking files. A banking seat's files that are not the queue's are named; a banking branch that
++    # moved by the queue's files alone is not UNREAD, since the queue's runner reads those
++    named = {seat: (int(n), files.split(", ")) for seat, n, files in
++             re.findall(r"^\s+(\S+) NOT THE QUEUE'S \((\d+)\): (.+)$", tool_output, re.M)}
++    routine = set(re.findall(r"^\s+(\S+) BANKING FILES ONLY$", tool_output, re.M))
++    quiet = [seat for seat, _ in past if seat in routine]
++    past = [p for p in past if p[0] not in routine]
++    tail = "; banking files only, which the queue's runner reads: %s" % ", ".join(quiet) if quiet else ""
+     if not past:
+-        return "ok (no seat's branch is past its pin in this clone)"
+-    return "ok within the 21 days -- UNREAD: " + ", ".join("%s +%d commit(s) past its pin" % p for p in past) + " (read them at this landing)"
++        return "ok (no seat's branch is past its pin in this clone%s)" % (" with anything to read" + tail if quiet else "")
++
++    def words(seat, n):
++        if seat not in named:
++            return "%s +%d commit(s) past its pin" % (seat, n)
++        k, files = named[seat]
++        return "%s: %d file(s) that are not the queue's: %s%s" % (
++            seat, k, ", ".join(files[:12]), " and %d more" % (k - 12) if k > 12 else "")
++    return "ok within the 21 days -- UNREAD: " + ", ".join(words(*p) for p in past) + " (read them at this landing%s)" % tail
+ 
+ 
+ def gate_lead_debt():
+diff --git a/tests/test_harvest_debt_gate.py b/tests/test_harvest_debt_gate.py
+index b1b6e039f..7a9147a56 100644
+--- a/tests/test_harvest_debt_gate.py
++++ b/tests/test_harvest_debt_gate.py
+@@ -129,3 +129,95 @@
+     assert g.harvest_sentence(out.replace("+9", "+0").replace("+1 commit)", "+0 commits)")) == "ok (no seat's branch is past its pin in this clone)"
+     assert "harvest-debt" in g.PRINTS_ITS_SENTENCE
+     assert g.result_line("harvest-debt", True, s).startswith("  PASS  harvest-debt: ok within the 21 days -- UNREAD: chat1")
++
++
++# ---- main's M156 (2026-12-24): a banking seat's files that are not the queue's
++
++
++def _gates():
++    spec = importlib.util.spec_from_file_location("gates_for_m156", ROOT / "scripts" / "gates" / "gates.py")
++    g = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(g)
++    return g
++
++
++def test_m156_what_is_routine_on_a_banking_branch_and_what_is_an_item():
++    m = _mod()
++    routine = ["relays/claims/banking/VERDICT_Q0001.json", "relays/claims/CLAIM_x.md", "relays/sm3_bank/Q0163/own.py", "relays/STATUS_SM3.md"]
++    others = ["relays/sm3_thoughts/A.md", "relays/STATUS_SM3.md/README.md", "relays/STATUS_SM.md", "relays/sm_bank/x.py", "docs/a.md"]
++    assert all(m.bank_routine(p, "sm3") for p in routine) and not any(m.bank_routine(p, "sm3") for p in others)
++    ages = {p: 5 for p in routine + others}
++    blobs = {p: "b" for p in ages if p != "docs/a.md"}                  # docs/a.md was deleted since: still an item
++    assert set(m.bank_items(ages, "sm3", blobs, lambda p, b: False)) == set(others)
++    assert set(m.bank_items(ages, "sm3", blobs, lambda p, b: p.startswith("relays/sm3_thoughts/"))) == set(others[1:])
++    assert {s["key"]: s["bank"] for s in m.SEATS if s.get("bank")} == {"sm2": "sm2", "smbank": "sm", "sm3": "sm3"}
++
++
++def test_m156_the_live_run_on_a_repository_of_its_own(tmp_path, monkeypatch):
++    """a banking branch with routine files, a note to main, main merged in, and an older copy of a file of main's"""
++    m = _mod()
++
++    def g(*a, day="2026-12-01"):
++        env = dict(os.environ, GIT_AUTHOR_DATE=day + "T12:00:00Z", GIT_COMMITTER_DATE=day + "T12:00:00Z")
++        r = subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@example.invalid", *a],
++                           capture_output=True, text=True, env=env)
++        assert r.returncode == 0, r.stderr
++        return r.stdout.strip()
++
++    def put(path, text):
++        (tmp_path / path).parent.mkdir(parents=True, exist_ok=True)
++        (tmp_path / path).write_text(text)
++        g("add", "-A")
++    g("init", "-q", "-b", "main")
++    put("data/frozen.md", "first\n")
++    g("commit", "-q", "-m", "main")
++    g("checkout", "-q", "-b", "bank")
++    pin = g("rev-parse", "HEAD")
++    put("relays/claims/banking/SEAL_Q0001.txt", "x")
++    put("relays/STATUS_SM3.md", "read: M1")
++    g("commit", "-q", "-m", "banking")
++    routine = g("rev-parse", "HEAD")
++    g("checkout", "-q", "main")
++    put("data/frozen.md", "second\n")
++    put("docs/of_main.md", "main's own\n")
++    g("commit", "-q", "-m", "main goes on")
++    g("checkout", "-q", "bank")
++    g("merge", "-q", "--no-edit", "main")
++    put("data/frozen.md", "first\n")
++    put("relays/sm3_thoughts/run.py", "1")
++    put("relays/sm3_thoughts/z\u00e9ro.md", "a note to main")
++    g("commit", "-q", "-m", "a note", day="2026-12-02")
++    note = g("rev-parse", "HEAD")
++    ledger = tmp_path / "L.md"
++    ledger.write_text("## Pins\n\n| seat | branch | pin | read |\n|---|---|---|---|\n| sm3 | b | `%s` | x |\n" % pin[:9])
++    monkeypatch.setattr(m, "ROOT", tmp_path)
++    monkeypatch.setattr(m, "LEDGER", ledger)
++    monkeypatch.setattr(m, "RELAY_LEDGER", tmp_path / "none.md")
++    monkeypatch.setattr(m, "SEATS", [s for s in m.SEATS if s["key"] == "sm3"])
++    g("remote", "add", "origin", str(tmp_path))
++    g("update-ref", "refs/remotes/origin/main", "main")
++
++    def look(head, today):
++        g("update-ref", "refs/remotes/origin/sm3/banking", head)
++        monkeypatch.setattr(m, "_today", lambda: m.datetime.date.fromisoformat(today))
++        return m.run()
++    r = look(routine, "2026-12-03")
++    assert r["integrity"] == [] and r["seats"]["sm3"]["bank_items"] == [] and r["summary"]["new_unrowed"] == 0, r
++    r = look(note, "2026-12-03")
++    assert r["seats"]["sm3"]["bank_items"] == ["relays/sm3_thoughts/z\u00e9ro.md", "relays/sm3_thoughts/run.py"], r["seats"]["sm3"]
++    assert r["summary"]["new_unrowed"] == 2 and r["summary"]["aged"] == 0
++    assert look(note, "2026-12-23")["summary"]["aged"] == 0 and look(note, "2026-12-24")["summary"]["aged"] == 2
++
++
++def test_m156_the_sentence_names_the_files_and_keeps_routine_quiet():
++    g = _gates()
++    out = ("    chat1    head 8ff3f7e5 pin 8718d467 (+9 commits) index 105\n"
++           "    sm2      head a6898ff2 pin 9e18d39a (+640 commits) index 0\n             sm2 BANKING FILES ONLY\n"
++           "    smbank   head ce7e5aa6 pin f27d66a9 (+68 commits) index 0\n"
++           "             smbank NOT THE QUEUE'S (13): %s\n" % ", ".join("n%d.md" % i for i in range(13)))
++    s = g.harvest_sentence(out)
++    assert "UNREAD: chat1 +9 commit(s) past its pin, smbank: 13 file(s) that are not the queue's: n0.md, " in s, s
++    assert "n11.md and 1 more" in s and "n12.md" not in s and "banking files only, which the queue's runner reads: sm2)" in s
++    quiet = g.harvest_sentence("\n".join(out.splitlines()[1:3]))
++    assert quiet == ("ok (no seat's branch is past its pin in this clone with anything to read; banking files only, which the "
++                     "queue's runner reads: sm2)")
+-- 
+2.43.0
+
