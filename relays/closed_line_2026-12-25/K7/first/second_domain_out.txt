@@ -1,0 +1,13 @@
+The spectrum up to 2.0 from Dirichlet domains centred at a displaced point (three_lengths.DISPLACEMENT), beside that of the default domains.
+
+FFFFFFFFF   geodesics shorter than 2.0: 18 and 18 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 1.096966, 1.096966, 1.096966
+FFFFFLFFL   geodesics shorter than 2.0: 14 and 14 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.550048, 0.550048, 1.386878
+FFLFLFFLL   geodesics shorter than 2.0: 10 and 10 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.264114, 0.621884, 0.621884
+FLLFLLFLL   geodesics shorter than 2.0: 6 and 6 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.533736, 0.533736, 0.533736
+FFFFLFLFLFL geodesics shorter than 2.0: 22 and 22 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.731285, 0.948822, 0.731285
+FFFFLLLFLLL geodesics shorter than 2.0: 10 and 10 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.259123, 0.748978, 0.259123
+FFFLFLLLFLL geodesics shorter than 2.0: 12 and 12 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.503958, 0.344569, 1.400303
+FFFLLFLLLFL geodesics shorter than 2.0: 12 and 12 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.503958, 1.400303, 0.344569
+FFLLFLFLFLL geodesics shorter than 2.0: 14 and 14 (the two triangulations, second domain); the named lists are those of the default domain: yes; the unnamed lists too: yes; least lengths in the classes of a, b, a b: 0.383811, 0.383811, 1.620544
+
+the second domain gives the same lists on every run: yes

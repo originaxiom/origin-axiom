@@ -1,0 +1,21 @@
+classes of odd runs of up to 12 adds: 390; unturned (the lift is plus or minus one): 13
+by adds, classes / unturned: 1: 1 / 0, 2: 1 / 0, 3: 2 / 1, 4: 2 / 0, 5: 4 / 0, 6: 6 / 0, 7: 10 / 1, 8: 16 / 0, 9: 30 / 4, 10: 52 / 0, 11: 94 / 7, 12: 172 / 0
+the unturned runs have 3, 7, 9, 9, 9, 9 and seven times 11 adds, 13 in all: yes
+
+FFF         (in the record's spelling FFF        ) adds  3, ticks 3; the power 3 of F, which turns the cube by a third; its own reverse: yes; first homology of N: Z/4 + Z/4, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 14, 20
+FFFLLLL     (in the record's spelling LLLLFFF    ) adds  7, ticks 3; not a power; its own reverse: yes; first homology of N: Z/12 + Z/12, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 132, 206
+FFFFFFFFF   (in the record's spelling FFFFFFFFF  ) adds  9, ticks 9; the power 9 of F, which turns the cube by a third; its own reverse: yes; first homology of N: Z/76 + Z/76, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 4182, 6764
+FFFFFLFFL   (in the record's spelling LFFLFFFFF  ) adds  9, ticks 7; not a power; its own reverse: yes; first homology of N: Z/60 + Z/60, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 2940, 4742
+FFLFLFFLL   (in the record's spelling LLFFLFLFF  ) adds  9, ticks 5; not a power; its own reverse: yes; first homology of N: Z/44 + Z/44, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 1628, 2774
+FLLFLLFLL   (in the record's spelling LLFLLFLLF  ) adds  9, ticks 3; the power 3 of FLL, which turns the cube by a third; its own reverse: yes; first homology of N: Z/36 + Z/36, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 1188, 1550
+FFFFLFLFLFL (in the record's spelling LFLFLFLFFFF) adds 11, ticks 7; not a power; its own reverse: yes; first homology of N: Z/140 + Z/140, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 15540, 25342
+FFFFLLLFLLL (in the record's spelling LLLFLLLFFFF) adds 11, ticks 5; not a power; its own reverse: yes; first homology of N: Z/68 + Z/68, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 4012, 6598
+FFFLFLLLFLL (in the record's spelling LLLFLLFFFLF) adds 11, ticks 5; not a power; its own reverse: no; first homology of N: Z/84 + Z/84, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 5964, 9494
+FFFLLFLLLFL (in the record's spelling LLLFLFFFLLF) adds 11, ticks 5; not a power; its own reverse: no; first homology of N: Z/84 + Z/84, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 5628, 8822
+FFFLLLLLLLL (in the record's spelling LLLLLLLLFFF) adds 11, ticks 3; not a power; its own reverse: yes; first homology of N: Z/20 + Z/20, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 380, 582
+FFLLFLFLFLL (in the record's spelling LLFLFLFLLFF) adds 11, ticks 5; not a power; its own reverse: yes; first homology of N: Z/92 + Z/92, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 6900, 12238
+FFLLLLFLLLL (in the record's spelling LLLLFLLLLFF) adds 11, ticks 3; not a power; its own reverse: yes; first homology of N: Z/36 + Z/36, both factors even: yes; psi keeps each class modulo 2: yes; the lift carries psi: yes; lengths of the two relators: 1116, 2054
+
+neither a power nor their own reverse: FFFLFLLLFLL, FFFLLFLLLFL; each is the other's reverse: yes
+powers: FFF = (F)^3, FFFFFFFFF = (F)^9, FLLFLLFLL = (FLL)^3
+how the names of the classes move when the cyclic word is read from its next letter: a first letter L sends a -> a, b -> a b, a b -> b; a first letter F sends a -> b, b -> a b, a b -> a

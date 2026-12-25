@@ -1,0 +1,80 @@
+SnapPy's length spectrum up to 3.0 from a Dirichlet domain, at high precision; lengths and twists to 6 places.
+
+FFF         not hyperbolic: flat (a Seifert space over the projective plane, cone points 2, 2); no lengths
+FFFLLLL     not hyperbolic: H2 x R (a Seifert space over the projective plane, cone points 6, 6); no lengths
+FFFFFFFFF   volume 14.747406; closed geodesics up to the cutoff: 37 on the bundle's own triangulation, 37 on the kept one; matchings of the classes under which the two split spectra agree: 6
+     class of a   least length 1.096966, twist +/- 1.980600, geodesics of that length: 6; in the class up to the cutoff: 12; the next length 2.623398
+     class of b   least length 1.096966, twist +/- 1.980600, geodesics of that length: 6; in the class up to the cutoff: 12; the next length 2.623398
+     class of a b least length 1.096966, twist +/- 1.980600, geodesics of that length: 6; in the class up to the cutoff: 12; the next length 2.623398
+     class of 0   least length 2.081712, twist 0.000000, geodesics of that length: 1; in the class up to the cutoff: 1
+     all three equal; largest ratio of two of the three 1.000000
+     read as FFFFFFFFF (the record's spelling), where the names are moved by a -> a, b -> b, a b -> a b: least lengths in the classes of a, b, a b: 1.096966, 1.096966, 1.096966
+FFFFFLFFL   volume 12.745984; closed geodesics up to the cutoff: 37 on the bundle's own triangulation, 37 on the kept one; matchings of the classes under which the two split spectra agree: 2
+     class of a   least length 0.550048, twist +/- 1.599735, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 1.049710
+     class of b   least length 0.550048, twist +/- 1.599735, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 1.049710
+     class of a b least length 1.386878, twist +/- 2.158842, geodesics of that length: 4; in the class up to the cutoff: 12; the next length 1.691170
+     class of 0   least length 2.550979, twist 0.000000, geodesics of that length: 1; in the class up to the cutoff: 1
+     a = b, a b differs; largest ratio of two of the three 2.521376
+     read as LFFLFFFFF (the record's spelling), where the names are moved by a -> a b, b -> a, a b -> b: least lengths in the classes of a, b, a b: 0.550048, 1.386878, 0.550048
+FFLFLFFLL   volume 9.867177; closed geodesics up to the cutoff: 30 on the bundle's own triangulation, 30 on the kept one; matchings of the classes under which the two split spectra agree: 2
+     class of a   least length 0.264114, twist +/- 1.295424, geodesics of that length: 2; in the class up to the cutoff: 8; the next length 2.112900
+     class of b   least length 0.621884, twist +/- 1.800258, geodesics of that length: 2; in the class up to the cutoff: 10; the next length 1.991898
+     class of a b least length 0.621884, twist +/- 1.800258, geodesics of that length: 2; in the class up to the cutoff: 10; the next length 1.991898
+     class of 0   least length 2.752785, twist 0.000000, geodesics of that length: 2; in the class up to the cutoff: 2
+     b = a b, a differs; largest ratio of two of the three 2.354604
+     read as LLFFLFLFF (the record's spelling), where the names are moved by a -> a, b -> b, a b -> a b: least lengths in the classes of a, b, a b: 0.264114, 0.621884, 0.621884
+FLLFLLFLL   volume 9.103608; closed geodesics up to the cutoff: 36 on the bundle's own triangulation, 36 on the kept one; matchings of the classes under which the two split spectra agree: 6
+     class of a   least length 0.533736, twist +/- 1.741743, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 2.131477
+     class of b   least length 0.533736, twist +/- 1.741743, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 2.131477
+     class of a b least length 0.533736, twist +/- 1.741743, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 2.131477
+     class of 0   no closed geodesic up to the cutoff
+     all three equal; largest ratio of two of the three 1.000000
+     read as LLFLLFLLF (the record's spelling), where the names are moved by a -> b, b -> a b, a b -> a: least lengths in the classes of a, b, a b: 0.533736, 0.533736, 0.533736
+FFFFLFLFLFL volume 17.178330; closed geodesics up to the cutoff: 41 on the bundle's own triangulation, 41 on the kept one; matchings of the classes under which the two split spectra agree: 2
+     class of a   least length 0.731285, twist +/- 1.680172, geodesics of that length: 2; in the class up to the cutoff: 14; the next length 0.896812
+     class of b   least length 0.948822, twist +/- 1.829429, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 1.585155
+     class of a b least length 0.731285, twist +/- 1.680172, geodesics of that length: 2; in the class up to the cutoff: 14; the next length 0.896812
+     class of 0   least length 2.055885, twist 0.000000, geodesics of that length: 1; in the class up to the cutoff: 1
+     a = a b, b differs; largest ratio of two of the three 1.297472
+     read as LFLFLFLFFFF (the record's spelling), where the names are moved by a -> b, b -> a b, a b -> a: least lengths in the classes of a, b, a b: 0.731285, 0.731285, 0.948822
+FFFFLLLFLLL volume 10.911459; closed geodesics up to the cutoff: 30 on the bundle's own triangulation, 30 on the kept one; matchings of the classes under which the two split spectra agree: 2
+     class of a   least length 0.259123, twist +/- 1.244105, geodesics of that length: 2; in the class up to the cutoff: 10; the next length 1.990501
+     class of b   least length 0.748978, twist +/- 1.888080, geodesics of that length: 2; in the class up to the cutoff: 10; the next length 2.406230
+     class of a b least length 0.259123, twist +/- 1.244105, geodesics of that length: 2; in the class up to the cutoff: 10; the next length 1.990501
+     class of 0   no closed geodesic up to the cutoff
+     a = a b, b differs; largest ratio of two of the three 2.890437
+     read as LLLFLLLFFFF (the record's spelling), where the names are moved by a -> b, b -> a b, a b -> a: least lengths in the classes of a, b, a b: 0.259123, 0.259123, 0.748978
+FFFLFLLLFLL volume 13.371995; closed geodesics up to the cutoff: 35 on the bundle's own triangulation, 35 on the kept one; matchings of the classes under which the two split spectra agree: 1
+     class of a   least length 0.503958, twist +/- 1.522480, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 0.935957
+     class of b   least length 0.344569, twist +/- 1.306957, geodesics of that length: 2; in the class up to the cutoff: 8; the next length 1.117718
+     class of a b least length 1.400303, twist +/- 2.159787, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 1.651467
+     class of 0   least length 2.700508, twist 0.000000, geodesics of that length: 1; in the class up to the cutoff: 3; the next length 2.963646
+     all three different; largest ratio of two of the three 4.063922
+     read as LLLFLLFFFLF (the record's spelling), where the names are moved by a -> b, b -> a, a b -> a b: least lengths in the classes of a, b, a b: 0.344569, 0.503958, 1.400303
+FFFLLFLLLFL volume 13.371995; closed geodesics up to the cutoff: 35 on the bundle's own triangulation, 35 on the kept one; matchings of the classes under which the two split spectra agree: 1
+     class of a   least length 0.503958, twist +/- 1.522480, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 0.935957
+     class of b   least length 1.400303, twist +/- 2.159787, geodesics of that length: 2; in the class up to the cutoff: 12; the next length 1.651467
+     class of a b least length 0.344569, twist +/- 1.306957, geodesics of that length: 2; in the class up to the cutoff: 8; the next length 1.117718
+     class of 0   least length 2.700508, twist 0.000000, geodesics of that length: 1; in the class up to the cutoff: 3; the next length 2.963646
+     all three different; largest ratio of two of the three 4.063922
+     read as LLLFLFFFLLF (the record's spelling), where the names are moved by a -> b, b -> a b, a b -> a: least lengths in the classes of a, b, a b: 0.344569, 0.503958, 1.400303
+FFFLLLLLLLL not hyperbolic: H2 x R (a Seifert space over the projective plane, cone points 10, 10); no lengths
+FFLLFLFLFLL volume 13.728123; closed geodesics up to the cutoff: 33 on the bundle's own triangulation, 33 on the kept one; matchings of the classes under which the two split spectra agree: 2
+     class of a   least length 0.383811, twist +/- 1.358881, geodesics of that length: 2; in the class up to the cutoff: 10; the next length 0.983948
+     class of b   least length 0.383811, twist +/- 1.358881, geodesics of that length: 2; in the class up to the cutoff: 10; the next length 0.983948
+     class of a b least length 1.620544, twist +/- 2.244899, geodesics of that length: 4; in the class up to the cutoff: 12; the next length 1.935141
+     class of 0   least length 2.735835, twist 0.000000, geodesics of that length: 1; in the class up to the cutoff: 1
+     a = b, a b differs; largest ratio of two of the three 4.222250
+     read as LLFLFLFLLFF (the record's spelling), where the names are moved by a -> a b, b -> a, a b -> b: least lengths in the classes of a, b, a b: 0.383811, 1.620544, 0.383811
+FFLLLLFLLLL not hyperbolic: no single geometry (two Seifert pieces over the disc, cone points 6, 6 each); no lengths
+
+on each of the 9 hyperbolic closings every one of the three classes has a closed geodesic shorter than 2.0, the cutoff being 3.0: yes
+the spectrum up to the cutoff on the bundle's own triangulation and on the kept positively oriented one, split by class, are the same to 6 places under a matching of the classes, on 9 of 9: yes
+each least length comes with both signs of one twist: yes
+where an exact symmetry of the group sends one class to another, the two classes have the same list of lengths and twists up to the cutoff: yes
+computed again from the start on the record's spelling of each run (L before F), the lists are the same, with the names moved as the letters passed over say: yes
+expectation 2, all three equal on the powers of a run that turns the cube by a third (FFFFFFFFF, FLLFLLFLL): holds
+expectation 3, two equal and one different on the runs that are their own reverse and not a power (FFFFFLFFL, FFLFLFFLL, FFFFLFLFLFL, FFFFLLLFLLL, FFLLFLFLFLL): holds
+on those runs the class whose length differs is the class the reversing symmetry keeps: yes
+expectation 4, all three different on the two runs that are neither (FFFLFLLLFLL, FFFLLFLLLFL), the least difference of two being 0.159389; and the two share one triple, class by class under the exact map kappa: holds
+the plan's first two conditions of failure (two lengths within 1e-6 on a run that is neither; all three different on a run that is its own reverse): neither occurs

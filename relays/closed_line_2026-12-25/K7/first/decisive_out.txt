@@ -1,0 +1,27 @@
+DECISIVE: unturned runs of up to 12 adds (the lift is plus or minus one), one for each class under rotation: 13, of 3, 7, 9, 9, 9, 9, 11, 11, 11, 11, 11, 11, 11 adds; on each psi keeps the three classes modulo 2 and both factors of the first homology of N are even
+DECISIVE: powers of a shorter word: FFF, FFFFFFFFF, FLLFLLFLL, each of a word that turns the cube by a third; their own reverse: 11 of 13; neither: FFFLFLLLFLL, FFFLLFLLLFL, each the other's reverse
+DECISIVE: by free reduction, on 13 of 13 runs: minus one commutes with psi^2; tau o psi_w^2 o tau = psi_u^-2 for the reversed word u; each root commutes with psi^2 and turns the three classes in a ring; each run that is its own reverse has sigma with sigma o psi^2 = psi^-2 o sigma: yes
+DECISIVE: the classes are permuted by the symmetries found in a group of order 6 on the powers, 2 on the other runs that are their own reverse (two classes exchanged, one kept), 1 on the two that are neither
+DECISIVE: kappa carries G1(FFFLFLLLFLL) onto G1(FFFLLFLLLFL) exactly, moving the names by a -> a, b -> a b, a b -> b
+DECISIVE: Krawczyk's test in complex balls encloses a solution with every tetrahedron positively oriented on the kept triangulation of 9 of 9 closings; volumes FFFFFFFFF 14.747406, FFFFFLFFL 12.745984, FFLFLFFLL 9.867177, FLLFLLFLL 9.103608, FFFFLFLFLFL 17.178330, FFFFLLLFLLL 10.911459, FFFLFLLLFLL 13.371995, FFFLLFLLLFL 13.371995, FFLLFLFLFLL 13.728123
+DECISIVE: SnapPy's group of N maps onto G1 with every relator sent to the identity by free reduction, the filled curve to S or S^-1 and two words to a and b: on 17 of 17 presentations (9 closings, 8 of them in two spellings); relators tested: 201
+DECISIVE: FFFFFFFFF   volume 14.747406; least length in the class of a: 1.096966 (twist +/- 1.980600), of b: 1.096966 (twist +/- 1.980600), of a b: 1.096966 (twist +/- 1.980600); all three equal
+DECISIVE: FFFFFLFFL   volume 12.745984; least length in the class of a: 0.550048 (twist +/- 1.599735), of b: 0.550048 (twist +/- 1.599735), of a b: 1.386878 (twist +/- 2.158842); a = b, a b differs
+DECISIVE: FFLFLFFLL   volume 9.867177; least length in the class of a: 0.264114 (twist +/- 1.295424), of b: 0.621884 (twist +/- 1.800258), of a b: 0.621884 (twist +/- 1.800258); b = a b, a differs
+DECISIVE: FLLFLLFLL   volume 9.103608; least length in the class of a: 0.533736 (twist +/- 1.741743), of b: 0.533736 (twist +/- 1.741743), of a b: 0.533736 (twist +/- 1.741743); all three equal
+DECISIVE: FFFFLFLFLFL volume 17.178330; least length in the class of a: 0.731285 (twist +/- 1.680172), of b: 0.948822 (twist +/- 1.829429), of a b: 0.731285 (twist +/- 1.680172); a = a b, b differs
+DECISIVE: FFFFLLLFLLL volume 10.911459; least length in the class of a: 0.259123 (twist +/- 1.244105), of b: 0.748978 (twist +/- 1.888080), of a b: 0.259123 (twist +/- 1.244105); a = a b, b differs
+DECISIVE: FFFLFLLLFLL volume 13.371995; least length in the class of a: 0.503958 (twist +/- 1.522480), of b: 0.344569 (twist +/- 1.306957), of a b: 1.400303 (twist +/- 2.159787); all three different
+DECISIVE: FFFLLFLLLFL volume 13.371995; least length in the class of a: 0.503958 (twist +/- 1.522480), of b: 1.400303 (twist +/- 2.159787), of a b: 0.344569 (twist +/- 1.306957); all three different
+DECISIVE: FFLLFLFLFLL volume 13.728123; least length in the class of a: 0.383811 (twist +/- 1.358881), of b: 0.383811 (twist +/- 1.358881), of a b: 1.620544 (twist +/- 2.244899); a = b, a b differs
+DECISIVE: on each of the 9 hyperbolic closings every one of the three classes has a closed geodesic shorter than 2.0, the cutoff being 3.0: yes
+DECISIVE: the spectrum up to the cutoff on the bundle's own triangulation and on the kept positively oriented one, split by class, are the same to 6 places under a matching of the classes, on 9 of 9: yes
+DECISIVE: each least length comes with both signs of one twist: yes
+DECISIVE: where an exact symmetry of the group sends one class to another, the two classes have the same list of lengths and twists up to the cutoff: yes
+DECISIVE: computed again from the start on the record's spelling of each run (L before F), the lists are the same, with the names moved as the letters passed over say: yes
+DECISIVE: expectation 2, all three equal on the powers of a run that turns the cube by a third (FFFFFFFFF, FLLFLLFLL): holds
+DECISIVE: expectation 3, two equal and one different on the runs that are their own reverse and not a power (FFFFFLFFL, FFLFLFFLL, FFFFLFLFLFL, FFFFLLLFLLL, FFLLFLFLFLL): holds
+DECISIVE: on those runs the class whose length differs is the class the reversing symmetry keeps: yes
+DECISIVE: expectation 4, all three different on the two runs that are neither (FFFLFLLLFLL, FFFLLFLLLFL), the least difference of two being 0.159389; and the two share one triple, class by class under the exact map kappa: holds
+DECISIVE: the plan's first two conditions of failure (two lengths within 1e-6 on a run that is neither; all three different on a run that is its own reverse): neither occurs
+DECISIVE: every check holds: yes

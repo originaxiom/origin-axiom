@@ -1,0 +1,74 @@
+For every unturned run of up to 12 adds, by free reduction:
+  the turn psi keeps each class; iota o psi^2 = psi^2 o iota; tau o psi_w^2 o tau = psi_u^-2 for u the reversed word (letters L and P).
+
+FFF         the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the root F (power 3, turns the cube by a third): commutes with psi^2: yes; classes: a -> b, b -> a b, a b -> a
+     the reverse, rotation by  1 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the reverse, rotation by  3 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a b, b -> b, a b -> a; kept: b
+     the reverse, rotation by  5 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the classes are permuted by these in a group of order 6: all six permutations
+FFFLLLL     the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by  3 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+FFFFFFFFF   the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the root F (power 9, turns the cube by a third): commutes with psi^2: yes; classes: a -> b, b -> a b, a b -> a
+     the reverse, rotation by  1 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the reverse, rotation by  3 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a b, b -> b, a b -> a; kept: b
+     the reverse, rotation by  5 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the reverse, rotation by  7 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the reverse, rotation by  9 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a b, b -> b, a b -> a; kept: b
+     the reverse, rotation by 11 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the reverse, rotation by 13 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the reverse, rotation by 15 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a b, b -> b, a b -> a; kept: b
+     the reverse, rotation by 17 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the classes are permuted by these in a group of order 6: all six permutations
+FFFFFLFFL   the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by  5 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+FFLFLFFLL   the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by  1 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+FLLFLLFLL   the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the root FLL (power 3, turns the cube by a third): commutes with psi^2: yes; classes: a -> b, b -> a b, a b -> a
+     the reverse, rotation by  1 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the reverse, rotation by  5 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the reverse, rotation by  9 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a b, b -> b, a b -> a; kept: b
+     the classes are permuted by these in a group of order 6: all six permutations
+FFFFLFLFLFL the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by  9 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a b, b -> b, a b -> a; kept: b
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+FFFFLLLFLLL the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by  7 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a b, b -> b, a b -> a; kept: b
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+FFFLFLLLFLL the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     not its own reverse: no reversing automorphism of this kind
+     the classes are permuted by these in a group of order 1: no two classes are exchanged
+FFFLLFLLLFL the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     not its own reverse: no reversing automorphism of this kind
+     the classes are permuted by these in a group of order 1: no two classes are exchanged
+FFFLLLLLLLL the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by  7 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> a, b -> a b, a b -> b; kept: a
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+FFLLFLFLFLL the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by 11 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+FFLLLLFLLLL the turn: classes kept; minus one commutes with psi^2: yes, classes kept: yes; tau reverses: yes
+     the reverse, rotation by  9 letters: sigma o psi^2 = psi^-2 o sigma: yes; classes: a -> b, b -> a, a b -> a b; kept: a b
+     the classes are permuted by these in a group of order 2: two classes are exchanged and the third is kept
+
+tau o psi_w^2 o tau = psi_u^-2, u the reversed word, on 390 of 390 classes of odd runs of up to 12 adds (turned or not)
+
+The two runs that are neither a power nor their own reverse: FFFLFLLLFLL, FFFLLFLLLFL
+     kappa from G1(FFFLFLLLFLL) onto G1(FFFLLFLLLFL), rotation by 9 letters: kappa o psi_w^2 = psi_w'^-2 o kappa: yes; names of the classes: a -> a, b -> a b, a b -> b
+     kappa from G1(FFFLLFLLLFL) onto G1(FFFLFLLLFLL), rotation by 9 letters: kappa o psi_w^2 = psi_w'^-2 o kappa: yes; names of the classes: a -> a, b -> a b, a b -> b
+
+The rule for the kept class of a run that is its own reverse and not a power: tau is the identity modulo 2, so
+sigma acts on the classes as the product of the first k letters of the reversed word, L exchanging b with a b, P exchanging a with b.
+     FFFLLLL     kept: a   exchanged: b and a b
+     FFFFFLFFL   kept: a b exchanged: a and b
+     FFLFLFFLL   kept: a   exchanged: b and a b
+     FFFFLFLFLFL kept: b   exchanged: a and a b
+     FFFFLLLFLLL kept: b   exchanged: a and a b
+     FFFLLLLLLLL kept: a   exchanged: b and a b
+     FFLLFLFLFLL kept: a b exchanged: a and b
+     FFLLLLFLLLL kept: a b exchanged: a and b

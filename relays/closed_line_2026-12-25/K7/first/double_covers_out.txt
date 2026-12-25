@@ -1,0 +1,15 @@
+FFF         H_1(N) = Z/4 + Z/4; the double cover in which the class of a, of b, of a b lifts: Z + Z/2 + Z/2; Z + Z/2 + Z/2; Z + Z/2 + Z/2; all three Z + Z/2 + Z/2: yes
+FFFLLLL     H_1(N) = Z/12 + Z/12; the double cover in which the class of a, of b, of a b lifts: Z + Z/6 + Z/6; Z + Z/6 + Z/6; Z + Z/6 + Z/6; all three Z + Z/6 + Z/6: yes
+FFFFFFFFF   H_1(N) = Z/76 + Z/76; the double cover in which the class of a, of b, of a b lifts: Z + Z/38 + Z/38; Z + Z/38 + Z/38; Z + Z/38 + Z/38; all three Z + Z/38 + Z/38: yes
+FFFFFLFFL   H_1(N) = Z/60 + Z/60; the double cover in which the class of a, of b, of a b lifts: Z + Z/30 + Z/30; Z + Z/30 + Z/30; Z + Z/30 + Z/30; all three Z + Z/30 + Z/30: yes
+FFLFLFFLL   H_1(N) = Z/44 + Z/44; the double cover in which the class of a, of b, of a b lifts: Z + Z/22 + Z/22; Z + Z/22 + Z/22; Z + Z/22 + Z/22; all three Z + Z/22 + Z/22: yes
+FLLFLLFLL   H_1(N) = Z/36 + Z/36; the double cover in which the class of a, of b, of a b lifts: Z + Z/18 + Z/18; Z + Z/18 + Z/18; Z + Z/18 + Z/18; all three Z + Z/18 + Z/18: yes
+FFFFLFLFLFL H_1(N) = Z/140 + Z/140; the double cover in which the class of a, of b, of a b lifts: Z + Z/70 + Z/70; Z + Z/70 + Z/70; Z + Z/70 + Z/70; all three Z + Z/70 + Z/70: yes
+FFFFLLLFLLL H_1(N) = Z/68 + Z/68; the double cover in which the class of a, of b, of a b lifts: Z + Z/34 + Z/34; Z + Z/34 + Z/34; Z + Z/34 + Z/34; all three Z + Z/34 + Z/34: yes
+FFFLFLLLFLL H_1(N) = Z/84 + Z/84; the double cover in which the class of a, of b, of a b lifts: Z + Z/42 + Z/42; Z + Z/42 + Z/42; Z + Z/42 + Z/42; all three Z + Z/42 + Z/42: yes
+FFFLLFLLLFL H_1(N) = Z/84 + Z/84; the double cover in which the class of a, of b, of a b lifts: Z + Z/42 + Z/42; Z + Z/42 + Z/42; Z + Z/42 + Z/42; all three Z + Z/42 + Z/42: yes
+FFFLLLLLLLL H_1(N) = Z/20 + Z/20; the double cover in which the class of a, of b, of a b lifts: Z + Z/10 + Z/10; Z + Z/10 + Z/10; Z + Z/10 + Z/10; all three Z + Z/10 + Z/10: yes
+FFLLFLFLFLL H_1(N) = Z/92 + Z/92; the double cover in which the class of a, of b, of a b lifts: Z + Z/46 + Z/46; Z + Z/46 + Z/46; Z + Z/46 + Z/46; all three Z + Z/46 + Z/46: yes
+FFLLLLFLLLL H_1(N) = Z/36 + Z/36; the double cover in which the class of a, of b, of a b lifts: Z + Z/18 + Z/18; Z + Z/18 + Z/18; Z + Z/18 + Z/18; all three Z + Z/18 + Z/18: yes
+
+on every unturned run of up to 12 adds the three double covers have the same first homology, of rank 1: yes

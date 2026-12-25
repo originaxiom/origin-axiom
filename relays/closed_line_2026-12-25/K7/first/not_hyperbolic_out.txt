@@ -1,0 +1,6 @@
+FFF         first homology Z/4 + Z/4; Regina: a Seifert space over the projective plane with cone points of orders 2, 2; the fibre invariants add up to 0; the base has characteristic 0: the geometry of flat space
+FFFLLLL     first homology Z/12 + Z/12; Regina: a Seifert space over the projective plane with cone points of orders 6, 6; the fibre invariants add up to 0; the base has characteristic -2/3: the geometry of H2 x R
+FFFLLLLLLLL first homology Z/20 + Z/20; Regina: a Seifert space over the projective plane with cone points of orders 10, 10; the fibre invariants add up to 0; the base has characteristic -4/5: the geometry of H2 x R
+FFLLLLFLLLL first homology Z/36 + Z/36; Regina: 2 Seifert pieces glued along tori: over the disc with cone points of orders 6, 6; over the disc with cone points of orders 6, 6; no single geometry
+
+not hyperbolic, each named: yes

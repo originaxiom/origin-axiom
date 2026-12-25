@@ -1,0 +1,14 @@
+run	record_spelling	adds	power	own_reverse	closing	volume	length_a	twist_a	length_b	twist_b	length_ab	twist_ab	equal	largest_ratio	record_spelling_length_a	record_spelling_length_b	record_spelling_length_ab
+FFF	FFF	3	(F)^3	yes	not hyperbolic: flat (a Seifert space over the projective plane, cone points 2, 2)	-	-	-	-	-	-	-	-	-	-	-	-
+FFFLLLL	LLLLFFF	7	no	yes	not hyperbolic: H2 x R (a Seifert space over the projective plane, cone points 6, 6)	-	-	-	-	-	-	-	-	-	-	-	-
+FFFFFFFFF	FFFFFFFFF	9	(F)^9	yes	hyperbolic	14.747406	1.096966	1.980600	1.096966	1.980600	1.096966	1.980600	all three equal	1.000000	1.096966	1.096966	1.096966
+FFFFFLFFL	LFFLFFFFF	9	no	yes	hyperbolic	12.745984	0.550048	1.599735	0.550048	1.599735	1.386878	2.158842	a = b, a b differs	2.521376	0.550048	1.386878	0.550048
+FFLFLFFLL	LLFFLFLFF	9	no	yes	hyperbolic	9.867177	0.264114	1.295424	0.621884	1.800258	0.621884	1.800258	b = a b, a differs	2.354604	0.264114	0.621884	0.621884
+FLLFLLFLL	LLFLLFLLF	9	(FLL)^3	yes	hyperbolic	9.103608	0.533736	1.741743	0.533736	1.741743	0.533736	1.741743	all three equal	1.000000	0.533736	0.533736	0.533736
+FFFFLFLFLFL	LFLFLFLFFFF	11	no	yes	hyperbolic	17.178330	0.731285	1.680172	0.948822	1.829429	0.731285	1.680172	a = a b, b differs	1.297472	0.731285	0.731285	0.948822
+FFFFLLLFLLL	LLLFLLLFFFF	11	no	yes	hyperbolic	10.911459	0.259123	1.244105	0.748978	1.888080	0.259123	1.244105	a = a b, b differs	2.890437	0.259123	0.259123	0.748978
+FFFLFLLLFLL	LLLFLLFFFLF	11	no	no	hyperbolic	13.371995	0.503958	1.522480	0.344569	1.306957	1.400303	2.159787	all three different	4.063922	0.344569	0.503958	1.400303
+FFFLLFLLLFL	LLLFLFFFLLF	11	no	no	hyperbolic	13.371995	0.503958	1.522480	1.400303	2.159787	0.344569	1.306957	all three different	4.063922	0.344569	0.503958	1.400303
+FFFLLLLLLLL	LLLLLLLLFFF	11	no	yes	not hyperbolic: H2 x R (a Seifert space over the projective plane, cone points 10, 10)	-	-	-	-	-	-	-	-	-	-	-	-
+FFLLFLFLFLL	LLFLFLFLLFF	11	no	yes	hyperbolic	13.728123	0.383811	1.358881	0.383811	1.358881	1.620544	2.244899	a = b, a b differs	4.222250	0.383811	1.620544	0.383811
+FFLLLLFLLLL	LLLLFLLLLFF	11	no	yes	not hyperbolic: no single geometry (two Seifert pieces over the disc, cone points 6, 6 each)	-	-	-	-	-	-	-	-	-	-	-	-

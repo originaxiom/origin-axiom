@@ -1,0 +1,13 @@
+SnapPy's second algorithm (no Dirichlet domain) at 100 bits on the kept triangulations, beside the Dirichlet domain's list.
+
+FFFFFFFFF   up to 1.116966: 18 closed geodesics by the second algorithm, 18 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 1.096966, 1.096966, 1.096966
+FFFFFLFFL   up to 1.406878: 12 closed geodesics by the second algorithm, 12 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.550048, 0.550048, 1.386878 (on another positively oriented triangulation than the kept one; its structure is enclosed and SnapPy finds it isometric to the closing: yes)
+FFLFLFFLL   up to 0.641884: 6 closed geodesics by the second algorithm, 6 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.264114, 0.621884, 0.621884
+FLLFLLFLL   up to 0.553736: 6 closed geodesics by the second algorithm, 6 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.533736, 0.533736, 0.533736
+FFFFLFLFLFL up to 0.968822: 10 closed geodesics by the second algorithm, 10 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.731285, 0.731285, 0.948822
+FFFFLLLFLLL up to 0.768978: 6 closed geodesics by the second algorithm, 6 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.259123, 0.259123, 0.748978
+FFFLFLLLFLL up to 1.420303: 10 closed geodesics by the second algorithm, 10 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.344569, 0.503958, 1.400303
+FFFLLFLLLFL up to 1.420303: 10 closed geodesics by the second algorithm, 10 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.344569, 0.503958, 1.400303
+FFLLFLFLFLL up to 1.640544: 12 closed geodesics by the second algorithm, 12 by the Dirichlet domain; the same lengths and twists to 6 places, class by class: yes; least length in each of the three classes: 0.383811, 0.383811, 1.620544
+
+the two algorithms give the same lists on every run: yes
