@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M167 — 2026-12-25 — M165 is in, inside the hour; and what M164 still needs is in M166
+
+Landed (S309q), read line by line, and tried again with main's own probes: the root found by walking up is refused in every shape main had, os.pardir too, and nothing harmless is caught. That the condition is read as well, so that a finding names one place, main had not asked for and is glad of.
+
+The sign of a nothing in B2074 is taken away, as you say.
+
+M164: you had built it again before M166 could reach you. M166 stands: S01 counted in, E and not D, the list held and not only the count, *weave* on the map, and the number four out (B2075). Nothing else is waiting. 0 of 19.
+
 ### M166 — 2026-12-25 — M164 read: four decisions, and one number less (P-915, B2075)
 
 Read whole, with its test, and not landed yet, since the list has changed under it. Your four questions:

@@ -16,7 +16,9 @@ that name in a folder of its own and runs the script there. An ignored FILE in a
 lock's own directory `tracked-deps` refuses that already.
 
 WHAT IT CANNOT SEE: a path that comes whole from outside the code (a file's contents, the command line, the environment); one handed
-through a call it does not follow (`map`, a method, a function of another file); and what a program that is not Python does.
+through a call it does not follow (`map`, a method, a function of another file); and what a program that is not Python does. Nor, of
+the ways main tried on 2026-12-25 (M165), these, which the record does not use: `__file__` cut or replaced as a string; a path split
+into its parts and joined again; string.Template; a line of shell that goes into the folder first.
 
     python3 scripts/checks/ignored_reach.py             # every lock; exit 1 if one reaches into an ignored folder
     python3 scripts/checks/ignored_reach.py --scripts   # the other scripts that reach into one, for information
@@ -42,7 +44,7 @@ READS = {"open", "Path", "PurePath", "glob", "iglob", "rglob", "listdir", "scand
 BARE = {"listdir", "scandir", "walk", "chdir", "isdir", "Path", "PurePath"}      # and these take a folder's name alone
 SHELL = {"run", "check_output", "check_call", "call", "Popen", "system"}         # a line of shell is read word by word
 LOADS = {"spec_from_file_location", "SourceFileLoader", "run_path", "load_source", "exec", "compile"}      # load a file in the same process
-THROUGH = {"sorted", "list", "tuple", "set", "reversed", "enumerate", "iter"}    # what goes in comes out
+THROUGH = {"sorted", "list", "tuple", "set", "reversed", "enumerate", "iter", "next", "filter", "min", "max", "chain"}      # what goes in comes out
 
 
 def _name(f):
@@ -61,6 +63,7 @@ class Reader(ast.NodeVisitor):
         self.rel, self.names, self.found, self.texts, self.modules, self.made = "/" + rel, {}, set(), set(), set(), set()
         self.loads = set()                                 # the files it loads in its own process (bare_imports.py asks)
         self.scope, self.outer = {}, {None: None}          # the function each name stands in, and the one around that
+        self.returns, self.busy = {}, set()
         self.functions, self.words, self.known = {}, set(), None               # the plain strings; each expression's values, once the names are settled
         paths, calls, binds = self.walk(tree)
         for _ in range(3):                                 # names are assigned from names: three rounds settle what the record writes
@@ -118,6 +121,8 @@ class Reader(ast.NodeVisitor):
                 self.modules |= {a.name.split(".")[0] for a in n.names}
             elif k is ast.ImportFrom and n.module and not n.level:
                 self.modules.add(n.module.split(".")[0])
+            elif k is ast.Return and n.value is not None and inside is not None:
+                self.returns.setdefault(inside, []).append(n.value)
             elif k in (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda):
                 self.outer[id(n)] = inside
                 if k is not ast.Lambda:
@@ -198,6 +203,32 @@ class Reader(ast.NodeVisitor):
             out |= {a + x[at:] for a in whole}
         return out
 
+    @staticmethod
+    def above(paths):
+        """every folder above these paths"""
+        return {"/" + "/".join(q[:i]) for v in paths if v[:1] == "/" for q in (v.strip("/").split("/"),) for i in range(len(q))}
+
+    def chosen(self, n):
+        """what `x for x in SEVERAL if ...` gives. Four hundred files find the repository's root so, `next(p for p in HERE.parents if (p /
+        "GENESIS.md").is_file())`: where the condition asks for a file or a folder by name, or for the name itself, those are taken for
+        which it holds in this checkout; all of them where it holds for none"""
+        out, g = self.values(n.elt), n.generators[0]
+        if not (isinstance(g.target, ast.Name) and isinstance(n.elt, ast.Name) and n.elt.id == g.target.id):
+            return out
+        for c in (c for i in g.ifs for c in ast.walk(i)):
+            keep = out
+            if isinstance(c, ast.Call) and _name(c.func) in ("is_file", "is_dir", "exists") and isinstance(c.func, ast.Attribute):
+                x, parts = c.func.value, []
+                while isinstance(x, ast.BinOp) and isinstance(x.op, ast.Div) and isinstance(x.right, ast.Constant) and isinstance(x.right.value, str):
+                    parts.insert(0, x.right.value)
+                    x = x.left
+                if parts and isinstance(x, ast.Name) and x.id == g.target.id:
+                    keep = {v for v in out if v[:1] == "/" and OPEN not in v and ROOT.joinpath(v.lstrip("/"), *parts).exists()}
+            elif isinstance(c, ast.Compare) and isinstance(c.left, ast.Attribute) and c.left.attr == "name" and len(c.ops) == 1 and isinstance(c.ops[0], ast.Eq):
+                keep = {v for v in out if os.path.basename(v) in self.values(c.comparators[0])}
+            out = keep or out
+        return out
+
     def _values(self, n):
         if isinstance(n, ast.Constant):
             return {n.value} if isinstance(n.value, str) else set()
@@ -220,6 +251,8 @@ class Reader(ast.NodeVisitor):
             if isinstance(n.op, ast.Div):
                 return set(sorted(_join(x, y) for x in a for y in b)[:MOST])
             if isinstance(n.op, ast.Add):
+                if any(isinstance(x, (ast.List, ast.Tuple, ast.ListComp)) or isinstance(x, ast.Call) and _name(x.func) in THROUGH for x in (n.left, n.right)):
+                    return set(sorted(a | self.values(n.right))[:MOST])          # two lists put together, and not two names
                 return set(sorted(x + y for x in a for y in b)[:MOST])
             if isinstance(n.op, ast.Mod):
                 into = n.right.elts if isinstance(n.right, ast.Tuple) else [n.right]
@@ -227,29 +260,42 @@ class Reader(ast.NodeVisitor):
             return set()
         if isinstance(n, (ast.List, ast.Tuple, ast.Set)):      # any one of what it holds
             return set(sorted(set().union(*(self.values(e) for e in n.elts)))[:MOST]) if len(n.elts) <= 4 * MOST else set()
+        if isinstance(n, ast.Starred):
+            return self.values(n.value)
+        if isinstance(n, (ast.GeneratorExp, ast.ListComp, ast.SetComp)):
+            return self.chosen(n)
         if isinstance(n, ast.IfExp):
             return self.values(n.body) | self.values(n.orelse)
         if isinstance(n, ast.BoolOp):
             return set().union(*(self.values(v) for v in n.values))
-        if isinstance(n, ast.Attribute) and n.attr == "sep":
-            return {"/"}
+        if isinstance(n, ast.Attribute) and n.attr in ("sep", "pardir"):
+            return {"/" if n.attr == "sep" else ".."}
+        if isinstance(n, ast.Attribute) and n.attr == "parents":
+            return self.above(self.values(n.value))
         if isinstance(n, ast.Attribute):
             return {os.path.dirname(v) or "/" for v in self.values(n.value) if v.startswith("/")} if n.attr == "parent" else set()
         if isinstance(n, ast.Subscript):
             if isinstance(n.value, ast.Attribute) and n.value.attr == "parents":
                 out = self.values(n.value.value)
                 if not (isinstance(n.slice, ast.Constant) and isinstance(n.slice.value, int)):      # one of them, not known which
-                    return {"/" + "/".join(q[:i]) for v in out if v[:1] == "/" for q in (v.strip("/").split("/"),) for i in range(len(q))}
+                    return self.above(out)
                 for _ in range(n.slice.value + 1):
                     out = {os.path.dirname(v) or "/" for v in out if v.startswith("/")}
                 return out
+            if isinstance(n.value, (ast.List, ast.Tuple, ast.ListComp)) or isinstance(n.value, ast.Call) and _name(n.value.func) in THROUGH:
+                return self.values(n.value)                # one of a list
             return set()
         if isinstance(n, ast.Call):
             f = _name(n.func)
             on = self.values(n.func.value) if isinstance(n.func, ast.Attribute) else set()
             args = [self.values(a) for a in n.args]
             if f in THROUGH and args and not on:
-                return args[0]
+                return set(sorted(set().union(*args))[:MOST])
+            if isinstance(n.func, ast.Name) and f in self.functions and f not in self.busy:         # what a function of this file gives back
+                self.busy.add(f)
+                out = set().union(*(self.values(v) for v in self.returns.get(id(self.functions[f]), ())))
+                self.busy.discard(f)
+                return set(sorted(out)[:MOST])
             if f == "join" and "/" in on and n.args and isinstance(n.args[0], (ast.List, ast.Tuple)):
                 out = {""}
                 for e in n.args[0].elts:

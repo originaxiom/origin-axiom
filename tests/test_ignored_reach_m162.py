@@ -46,6 +46,16 @@ REACHES = {
     "the folder's name alone": 'os.chdir("%s")\n',
     "a line of shell": 'import subprocess\nsubprocess.run("cat %s/claims/a.json | wc", shell=True)\n',
     "a parent not known": 'n = int(sys.argv[1])\nx = (V.parents[n] / "%s" / "a.json").read_text()\n',
+    # ADDED 2026-12-25 (main's M165): the root found by walking up, as four hundred files of the record do
+    "a root walked up to": 'R = next(p for p in V.parents if (p / "GENESIS.md").is_file())\nx = open(R / "%s" / "a.json")\n',
+    "by two conditions": 'R = next(p for p in Path(__file__).resolve().parents if (p / "frontier").is_dir() and (p / "GENESIS.md").is_file())\nx = open(R / "%s" / "a.json")\n',
+    "as a string": 'R = str(next(p for p in __import__("pathlib").Path(__file__).resolve().parents if (p / "GENESIS.md").is_file())) + "/"\nx = open(R + "%s/a.json")\n',
+    "from a list with another": 'R = next((q for q in [*V.parents, Path.cwd()] if (q / "GENESIS.md").is_file()))\nx = open(R / "%s" / "a.json")\n',
+    "from two lists": 'R = next(q for q in [V] + list(V.parents) if (q / "GENESIS.md").is_file())\nx = open(R / "%s" / "a.json")\n',
+    "by the folder's name": 'F = next(p for p in V.parents if p.name == "frontier")\nx = open(F.parent / "%s" / "a.json")\n',
+    "in a loop": 'for p in V.parents:\n    if (p / "GENESIS.md").is_file():\n        break\nx = open(p / "%s" / "a.json")\n',
+    "by a function": 'def root():\n    for p in V.parents:\n        if (p / "GENESIS.md").is_file():\n            return p\nx = open(root() / "%s" / "a.json")\n',
+    "os.pardir": 'x = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.pardir, os.pardir, os.pardir, "%s", "a.json"))\n',
     "one deeper": 'x = (V / "%s" / "a.json").read_text()\n',
 }
 TWINS = {
@@ -53,6 +63,8 @@ TWINS = {
     "a word and no path": 'x = {"%s": 1}["%s"]\n' .replace("%s", A),
     "a branch's name": 'BRANCH = "origin/%s/physical"\nprint(BRANCH)\n' % A,
     "a branch handed to git": 'import subprocess\nsubprocess.run(["git", "show", "origin/%s/physical:docs/a.md"])\n' % A,
+    "a root walked up to, and a tracked folder": 'R = next(p for p in V.parents if (p / "GENESIS.md").is_file())\nx = (R / "docs" / "a.md").read_text()\n',
+    "a function that calls itself": 'def f(p):\n    return p if p.is_dir() else f(p.parent)\nx = open(f(V) / "a.json")\n',
     "a file of that name": 'x = (ROOT / "docs" / "%s.md").read_text()\n' % A,
     "made by itself": 'D = V / "build"\nD.mkdir(exist_ok=True)\n(D / "a.json").write_text("{}")\n',
     "another function's name": 'def f():\n    d = "%s"\n    return d\ndef g(d):\n    return (ROOT / d / "a.md").read_text()\n' % A,
@@ -94,6 +106,14 @@ def test_a_script_the_lock_runs_is_read_too(how):
     # the lock makes the folder in a place of its own, and runs the script there
     own = 'def test(tmp_path):\n    work = tmp_path / "w"\n    (work / "%s" / "drafts").mkdir(parents=True)\n' % A
     assert _scan({**files, LOCK: HEAD + RUNS[how] + own}) == []
+
+
+def test_the_condition_says_which_folder_above_is_meant():
+    """not every folder above: the one where GENESIS.md is, so that a finding names one place"""
+    r = IR.Reader(LOCK, IR.ast.parse(HEAD + 'R = next(p for p in V.parents if (p / "GENESIS.md").is_file())\n'))
+    assert r.names[None, "R"] == {"/"}
+    r = IR.Reader(LOCK, IR.ast.parse(HEAD + 'R = next(p for p in V.parents if (p / "no_such_file").is_file())\n'))
+    assert r.names[None, "R"] == {"/", "/frontier", "/frontier/B9999_planted"}                 # it holds for none: any of them
 
 
 def test_a_folder_that_holds_a_tracked_file_is_there_in_every_clone():

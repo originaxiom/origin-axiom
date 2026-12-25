@@ -14,6 +14,6 @@ for n, a in runs.items():
 two = snappy.Link(braid_closure=[1, -2, 1, -2]); print('two ticks, an even run: the braid done once is', [str(x) for x in two.exterior().identify()][:4]); print('the open history of the tick, two-sided, is', [str(x) for x in snappy.Manifold('b++LR').identify()][:4])
 # the Borromean rings, each with a half-turn about it, and the figure-eight knot with a third of a turn: volumes 0 (flat)
 B = snappy.Link(braid_closure=[1, -2]*3).exterior(); [B.dehn_fill((2, 0), i) for i in range(3)]; E = snappy.Manifold('4_1'); vols = []
-for k in (3, 4, 5, 6): F = E.copy(); F.dehn_fill((k, 0)); vols.append((k, F.solution_type(), round(float(F.volume()), 5)))
-print('the Borromean rings with a half-turn about each:', B.solution_type(), round(float(B.volume()), 5)); print('the figure-eight knot with a k-th of a turn about it:', vols)
+for k in (3, 4, 5, 6): F = E.copy(); F.dehn_fill((k, 0)); vols.append((k, F.solution_type(), round(float(F.volume()), 5) + 0.0))
+print('the Borromean rings with a half-turn about each:', B.solution_type(), round(float(B.volume()), 5) + 0.0); print('the figure-eight knot with a k-th of a turn about it:', vols)
 C = B.covers(2) if False else None

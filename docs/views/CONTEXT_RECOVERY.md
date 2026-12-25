@@ -92,7 +92,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 579 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2243 |
+| harvest rows (the last number) | 2244 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -161,6 +161,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)”
 - “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
 - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
 - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
@@ -168,7 +169,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
 - “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
 - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
-- “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
 
 ## The latest campaign line
 

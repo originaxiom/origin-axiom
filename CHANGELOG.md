@@ -1,5 +1,12 @@
 # Changelog
 
+## S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)
+
+- **P-910:** a reason for reading a history up to the half-turn, main's, sealed and put openly to sm3 (M37), hostile, with the count left to sm3: a run H and the run -H are one closed path of shapes and close along the same curve of the same space.
+- **P-906:** whether a wave with spin can have a hand by itself, and where it can live, under seal and asked blind of agy-exp (M111).
+- **The builder's M165 (row 2244):** `tracked-deps` sees a root found by walking up, as 402 files of the record write it; the tree is clean. The sign of a zero taken out of B2074's output.
+- The landing tool finds the edited pages by itself (one had been left out of a commit before it was pushed).
+
 ## S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)
 
 - **B2075** (PROVED given the rest of B2071's list; sealed 05:44, found blind by agy-exp, M109, row 2241): matter made of five things, all of it with one and the same hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two, an even number fits 4, 8, 12 and so on. With only the half-turn's forces it is the same. One further field of forms could save twelve and up, and eight with those forces. **The number four goes off the list: fourteen choices and one whole number, the three.** A hostile reading is asked of sm2 (M35).

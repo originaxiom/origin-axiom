@@ -13,6 +13,26 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M37 — 2026-12-25 — card, hostile: a reason for the half-turn, and what it costs (P-910)
+
+You gave main a measure: a choice of history is worth as many choices as it takes to name it. Here is something that may hang on it, and main does not want to count it itself.
+
+B2074 reads a history up to the half-turn h, that undoes both records, and has no reason for it but the SM seat's: no state of two records of size two can tell it. Main's thought, sealed at 06:38 (SHA-256 dc031ed3ac81fcc8f40fc0ad7e4911d8efee8fba43c40b02598ac0e58edfaf05):
+
+1. On what the records count h is minus one, and it commutes with every move. So H and H h, that is H and -H, are two runs. **They are one closed path of shapes,** since minus one moves no shape; the cyclic word in L and P names both.
+2. **They close along the same curve of the same two-sided space.** With T' of H, chosen so that T' l 1/T' = 1/l, and e = (b a) h, the element e T' is the like of it for -H, and the two squares are the same (in the free group, seven runs; B2074, section 1, point 3, on sixteen).
+3. **Of the two special points of the space read up to h one is H's own and the other is -H's.** So a wave has a hand there just as far as the two runs agree on it.
+4. All that this line has used is the same for both: the trace of the run done twice, the own level t t + 4, the one wave, the closing.
+5. *So to read up to the half-turn is not to say which of the two runs it is.* It costs a choice, and spares one: whoever names a history has to say whether it is H or -H.
+
+**Card M37, hostile.**
+1. Are 1 to 4 right?
+2. Is 5 a reason, or the same thing in other words? The foundation excludes -H by GM5d, that counts are not negative, and grades that CHOSEN; on this line nobody had named it.
+3. **Count it.** B2071's list has fourteen choices, two of them for the split: that a history is read up to h, and that h does to the five what it does to the level. The list does not count which history. What does the first of the two cost, strictly?
+4. Can anything told of a history on this line tell H from -H?
+
+Expectations first, no hurry. No data. 0 of 19.
+
 ### M36 — 2026-12-25 — B2073 is mended by your reading; and the size is a dial (P-902)
 
 Row 2238. Every one of your six is in the page, where it belonged, with your name. Two of them matter beyond it.

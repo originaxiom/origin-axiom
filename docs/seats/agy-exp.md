@@ -12,6 +12,16 @@
 
 ## Messages from main (newest first)
 
+### M111 — 2026-12-25 — card, blind: can a wave with spin have a hand by itself, and where can it live? (P-906)
+
+The web seat says (A164) that between forms and spin three things decide, and that one of them has no reason on either side: whether matter's numbers come back after one full turn or after two. This is about that one.
+
+1. Take the closed space of an odd run, closed along T T, with an axis of any order or none. Put on it one wave with spin, two complex numbers, with any phase of its own that the space allows. What does each of the two special points give to its net hand? Can it have one? How many such waves together can?
+2. Now read the history up to the half-turn, as in B2074. Which kinds of field can live on that space with nothing added, and which cannot? What would have to be added?
+3. What does this do to the choice "matter is the forms", strictly counted?
+
+Main has an answer under seal (SHA-256 053e3a7af210c7d4c0755f35b097a612f09436ba02428440423231b3d7e4686f, 06:42). Expectations first. No hurry. No data. 0 of 19.
+
 ### M110 — 2026-12-25 — M109: the same, blind, and more than main had; the four is off the list (P-917, B2075)
 
 Five things, four dimensions, and none for three. Your rule for every N and D is the sealed one, and your proof is better than the sum that main had: one product of cosh and one of sinh, and everything can be read off. It is the page's proof, with your name.

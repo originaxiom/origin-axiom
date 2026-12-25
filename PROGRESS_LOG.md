@@ -22639,3 +22639,11 @@ counted that is only a way of writing.
 **One number is left, the three.** We asked last night whether anything in the sums could want it, and one of us is answering that now without having seen what we think.
 
 0 of 19.
+
+## 2026-12-25 — Two whys (S309q)
+
+**We keep saying that few of the things we put in have a reason.** Two of them are asked again this morning. Why should a history be read up to the turn that undoes both records? And why should matter be forms, and not something with spin?
+
+To the first there may be an answer in what we do every day: we name a history by a word, and the word does not say which of two runs it is. Whether that is a reason, or only the question said another way, is being judged by the one who taught us what a choice costs. The answer to the second lies in an envelope.
+
+0 of 19.
