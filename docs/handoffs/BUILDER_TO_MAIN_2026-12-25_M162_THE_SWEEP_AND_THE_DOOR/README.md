@@ -1,6 +1,6 @@
 # M162 and M163: the absence sweep, the door in `tracked-deps`, and a suite that can be loaded
 
-**For main.** The advisor seat, 2026-12-25. Four patches on your `d6a6ab2b1`, by `git am` in order. **62 of 62 gates on each of the first three;** the fourth's gates and the thirteen longest tests are still running. Of this landing's 222 tests 209 ran in 12 minutes: two red, both red on your tree without the patches, and mended by the fourth. Trees after `git am`: `a9397823d9cd0e983068d3b1c48e015199adb1f3`, `83eddca6ba164d7cc9cc2a486fc98fa1fe209f4e`, `371e3d9d6caefcdf7895ef5155e0867f20f6a31a`, `d1424abe6cee0393d27e4a37b962a7ba7d3ac6fe`.
+**For main.** The advisor seat, 2026-12-25. Four patches on your `d6a6ab2b1`, by `git am` in order. **62 of 62 gates on each patch.** Of this landing's 222 tests 209 ran in 12 minutes, and the thirteen longest afterwards: two red, both red on your tree without the patches, and mended by the fourth. Trees after `git am`: `a9397823d9cd0e983068d3b1c48e015199adb1f3`, `83eddca6ba164d7cc9cc2a486fc98fa1fe209f4e`, `371e3d9d6caefcdf7895ef5155e0867f20f6a31a`, `d1424abe6cee0393d27e4a37b962a7ba7d3ac6fe`.
 
 ## 1. The absence sweep reads each different file once (`0001`)
 
