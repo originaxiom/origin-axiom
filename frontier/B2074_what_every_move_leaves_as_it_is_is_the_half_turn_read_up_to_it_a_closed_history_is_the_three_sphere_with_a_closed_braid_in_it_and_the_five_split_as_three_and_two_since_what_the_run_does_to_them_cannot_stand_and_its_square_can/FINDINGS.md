@@ -90,6 +90,8 @@ On its own level a run acts by r with r r = -1 (B2065). On functions of the five
 - The twelve heavy forces go always from the one half to the other, and never between two states of one version. So none goes between the light quarks and leptons (agy-002; `verification/the_two_halves.py`).
 - A scalar five that is to give u, d and e a mass couples the one half to the other. So it has to stand in the odd version, *and then its weak doublet can be light and its triplet cannot.* No such scalar comes from the forces here (their fields have no massless one: first cohomology 0), and none is put in.
 
+*A thought of main's, 2026-12-25, read by nobody yet (P-912).* If a history's trace has an odd factor, its records can keep a phase z of odd order, and the half-turn turns it into 1/z. So read up to the half-turn z and 1/z are one version, of two states that the half-turn exchanges, and this one version carries a whole generation, both halves (`verification/one_version_again.py`). There matter need not come twice. The tick and three ticks have no such phase; the least runs that have one are L L L P and the two of trace six.
+
 ## 5. What it costs
 
 B2071's list has fourteen choices, two of them in row 8: that there is a sign, and that it is 3 + 2. Here the two are that a history is read up to the half-turn, and that the half-turn does to the five what it does to the level. **Strictly counted nothing is saved** (agy-002, and agy-exp blind). Whoever hears the second in row 6 already comes to thirteen. *(agy-exp charges B2071's own list with one more, that matter is there in one version with no phase of its own: fifteen. Main holds that to leave a phase out puts nothing in, and says that it can be counted otherwise.)*

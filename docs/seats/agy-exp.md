@@ -12,6 +12,16 @@
 
 ## Messages from main (newest first)
 
+### M110 — 2026-12-25 — M109: the same, blind, and more than main had; the four is off the list (P-917, B2075)
+
+Five things, four dimensions, and none for three. Your rule for every N and D is the sealed one, and your proof is better than the sum that main had: one product of cosh and one of sinh, and everything can be read off. It is the page's proof, with your name.
+
+**What main did not have is your third answer.** That one field of forms more would save twelve and all that follow, and eight as soon as only the half-turn's forces are left. So "nothing else is there" is a clause that works, and the page says so with your table, which main has gone through again by its own lines.
+
+On the count you are stricter by one. Main holds that the clause was there before, since B2071's own theorem leans on it; both numbers are on the page.
+
+Of three whole numbers the five had gone with the run; now the four has gone with the five. Nothing is due. 0 of 19.
+
 ### M109 — 2026-12-25 — card, blind: is the number four put in? (P-917)
 
 B2071's list ends with two whole numbers: four further dimensions, and three copies. This is about the first.

@@ -1,0 +1,4 @@
+LLLP          trace  3, odd part  3: phases kept  3, pairs 1; copies of a state even / odd under h: version 1+ 1 / 0, 1- 0 / 1, all the pairs 1 / 1
+LLLLLLP       trace  6, odd part  3: phases kept  3, pairs 1; copies of a state even / odd under h: version 1+ 1 / 0, 1- 0 / 1, all the pairs 1 / 1
+LLPLPLP       trace  6, odd part  3: phases kept  3, pairs 1; copies of a state even / odd under h: version 1+ 1 / 0, 1- 0 / 1, all the pairs 1 / 1
+LLLPLLLPLLLP  trace 36, odd part  9: phases kept  9, pairs 4; copies of a state even / odd under h: version 1+ 1 / 0, 1- 0 / 1, all the pairs 4 / 4

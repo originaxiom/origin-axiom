@@ -1,0 +1,12 @@
+1. sum of (6 Y)^m over one generation, m = 1 to 13: {1: 0, 2: 120, 3: 0, 4: 2280, 5: 4320, 6: 60600, 7: 226800, 8: 1890120, 9: 9253440, 10: 63733080, 11: 349866000, 12: 2228189160, 13: 12856203360}
+   it is 0 for m = [1, 3] only (to 400; for even m every term is positive, for odd m > 3 the 6^m outweighs 3 4^m + 2 3^m), so D = 2 (m - 1) = [4]
+2.  3 things: free of anomalies for m = []                 that is in dimensions []
+2.  4 things: free of anomalies for m = [3, 5, 7, 9, 11, 13, 15] that is in dimensions [4, 8, 12, 16, 20, 24, 28]
+2.  5 things: free of anomalies for m = [3]                that is in dimensions [4]
+2.  6 things: free of anomalies for m = [3, 5, 7, 9, 11, 13, 15] that is in dimensions [4, 8, 12, 16, 20, 24, 28]
+2.  7 things: free of anomalies for m = [3, 5]             that is in dimensions [4, 8]
+2.  9 things: free of anomalies for m = [3, 5, 7]          that is in dimensions [4, 8, 12]
+2. 11 things: free of anomalies for m = [3, 5, 7, 9]       that is in dimensions [4, 8, 12, 16]
+2. 13 things: free of anomalies for m = [3, 5, 7, 9, 11]   that is in dimensions [4, 8, 12, 16, 20]
+3. what no further field could cancel, for m = 2 to 5 (SU(5) has invariants of its own up to 5): {2: 4, 3: 0, 4: -2, 5: -12} ; the general condition 2^(m - 1) = 5 + (-1)^m holds for m = [3]
+   checked on a charge: m = 2: 4 Tr F^2; m = 3: 0; m = 4: -2 Tr F^4 + 3 (Tr F^2)^2; m = 5: -12 Tr F^5 + 10 Tr F^2 Tr F^3

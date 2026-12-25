@@ -1,0 +1,28 @@
+{
+ "id": "B2075",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2065",
+  "B2071"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind answer (M109, row 2241; expectations committed first): the same rule for every number of things and of dimensions, the proof given here, and what a further field could do",
+  "agy-002's hostile reading of the SM seat's one algebra (M139, row 2242): the same field and equation, and no choice saved",
+  "the SM seat, whose sentence section 5 is (row 2236)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "matter the even half of the exterior algebra of N things, every state with one and the same hand in D further dimensions, the group SU(N) of the things gauged, nothing else there",
+  "object": "for which N and D it is free of anomalies, large N and D included; what one further field of forms could save; what this takes off B2071's list",
+  "reach": "class",
+  "hypotheses": "that there are further dimensions with a hand; that the hand is the same for all states (B2071, theorem 1); that no further field is there"
+ },
+ "claim_one_line": "THE FOUR COMES WITH THE FIVE (PROVED given the rest of B2071's list and that nothing else is there; sealed, then found blind by agy-exp too; exact; data-free): the even half of the exterior algebra of N things, every state with one and the same hand in D further dimensions and SU(N) gauged, is free of anomalies never for D = 2, 6, 10 and so on, always for D = 4, 8, 12 and so on if N is even, and for odd N from three on just when D is at most 2 N - 6; so five things have one number of dimensions, by this consistency condition, and it is four, also with only the forces left that cannot tell the half-turn; one further field of forms could save twelve, sixteen and so on, and eight with those forces; of the two whole numbers on the list one is left, the three, beside fourteen choices, or fifteen for whoever charges that nothing else is there; the SM seat's one sentence for the same matter saves nothing by a strict count.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked)"
+}

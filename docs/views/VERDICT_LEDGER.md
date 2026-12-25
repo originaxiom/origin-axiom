@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1771 of 1771 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1772 of 1772 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1260)
+## PROVED (1261)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1272,6 +1272,7 @@
 | `B2072` | “THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straight lines, no sense, an irreducible field of tensors has a linear law of first order that every change of names leaves as it is, a consistency condition on the changes of second order, just if it is a form of a degree below the dimension, and then the law takes its differences; so a wave with spin has to be given lengths, a direction a rule for carrying it, and forms nothing; the moves alone, being linear, do not force forms (P-906); it is no reason why matter should be the forms, since a closed history brings lengths of its own and the theorem allows one degree at a time (read hostilely, M136; the web seat's A163).” |  | 0 |
 | `B2073` | “ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with the least axis, into hyperbolic spaces, whose shape cannot be changed, and the five others are named, the tick with only its unit free, three ticks with two lengths beside it; and on every such run, of any length, the undisturbed state, the still field on the five and a split 3 + 2 on the fibre, where there is room for one, cannot be moved, by the consistency condition of the first cohomology; so among flat fields nothing is left to turn, and what remains is the size, measured in anything else that has a length, and which run.” |  | 0 |
 | `B2074` | “WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; exact; data-free): the half-turn that undoes both records is half of the loop round them and exchanges the two special points of every closed odd history, which read up to it is the three-sphere with a closed braid of three strands in it, turned over; with matter in any number of versions fields along the five can stand, by a consistency condition, just if no two charged states have opposite numbers; so what a run does to the five places of its own level cannot stand, and its square, the half-turn's 3 + 2, can, on every closed odd history, the tick too; and matter then stands in two halves, u, d, e and the neutral one, and Q and L, as often the one as the other, since neither alone is free of anomalies; no choice is saved by a strict count, and the three is not touched.” |  | 0 |
+| `B2075` | “THE FOUR COMES WITH THE FIVE (PROVED given the rest of B2071's list and that nothing else is there; sealed, then found blind by agy-exp too; exact; data-free): the even half of the exterior algebra of N things, every state with one and the same hand in D further dimensions and SU(N) gauged, is free of anomalies never for D = 2, 6, 10 and so on, always for D = 4, 8, 12 and so on if N is even, and for odd N from three on just when D is at most 2 N - 6; so five things have one number of dimensions, by this consistency condition, and it is four, also with only the forces left that cannot tell the half-turn; one further field of forms could save twelve, sixteen and so on, and eight with those forces; of the two whole numbers on the list one is left, the three, beside fourteen choices, or fifteen for whoever charges that nothing else is there; the SM seat's one sentence for the same matter saves nothing by a strict count.” |  | 0 |
 
 ## NEGATIVE (392)
 

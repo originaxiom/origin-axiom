@@ -1,0 +1,4 @@
+for the whole SU(5): {'D = 12: x1...x5 times the sum of squares over 24': True, 'every D = 12, 16, 20: x1...x5 divides it': True}
+  D = 8: only x1...x5 itself, which is no product of lower invariants of SU(5): the coefficient of Tr F^5 is not 0 (the_four.py, 3)
+  D = 2, 6, 10, 14, ...: the coefficient of gravity's own p_k, which is no product: ['-1/24', '-1/1440', '-1/60480', '-1/2419200', '-1/95800320', '-691/2615348736000']
+for the forces that cannot tell the half-turn, the three places and the two apart: D = 8 is a product as well, the three's own cubic times the two's own square: True

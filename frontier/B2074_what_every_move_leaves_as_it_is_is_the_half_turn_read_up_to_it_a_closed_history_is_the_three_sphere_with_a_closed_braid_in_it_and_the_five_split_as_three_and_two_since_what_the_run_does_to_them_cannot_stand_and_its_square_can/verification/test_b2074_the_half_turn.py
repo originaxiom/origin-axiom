@@ -66,3 +66,8 @@ def test_the_lines_of_the_history_itself_are_the_runs_cycles_on_the_three_pariti
 def test_the_other_reading_of_the_runs_action_hangs_on_how_it_is_made_a_move_of_determinant_one():
     r = subprocess.run([sys.executable, "-B", str(HERE / "weil_reading.py")], capture_output=True, text=True, timeout=600); out = r.stdout; assert r.returncode == 0 and out.count("with the quarter turn: stands alone False, with h False") == 6 and out.count("with h True") == 6
     assert [l.split()[0] for l in out.splitlines() if "| as 3H" in l and "stands alone True" in l] == ["LLLLP", "LPLPLP", "LLLP"] and out.count("a five of its own: True") == out.count("closes when 5 divides the axis") == 4
+
+
+def test_a_phase_of_odd_order_and_its_opposite_are_one_version_with_both_halves():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "one_version_again.py")], capture_output=True, text=True, timeout=600); assert r.stdout == (HERE / "one_version_again_out.txt").read_text(encoding="utf-8")
+    l = r.stdout.splitlines(); assert len(l) == 4 and all("1+ 1 / 0, 1- 0 / 1" in x for x in l) and [x.split()[-3:] for x in l] == [["1", "/", "1"]]*3 + [["4", "/", "4"]]

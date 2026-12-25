@@ -22627,3 +22627,15 @@ counted that is only a way of writing.
 **A reason, at last, why the forms come all together:** if matter may use the lengths of its space, nothing smaller has a law that brings it back to itself. It is a reason with seven conditions, and the one who found it counted them.
 
 0 of 19.
+
+## 2026-12-25 — The four goes with the five (S309p)
+
+**At the end of our list of things put in by hand there were two numbers,** four and three: four more dimensions, three of everything. There had been a five as well, until we saw that the tick brings it. This morning the four went after it.
+
+**It was in the five all the time.** If matter is made of five things in the way we say, and all of it has one hand, as a closed history wants, then it can only stand where the sums come out: in four dimensions, and in no other number of them. Made of three things it could stand nowhere, of seven in two places. Five is the one that leaves no choice.
+
+**Somebody else found the same without knowing,** and found where the door is left open: let one more kind of field in, and other numbers can be had. So we say it with that clause: if nothing else is there.
+
+**One number is left, the three.** We asked last night whether anything in the sums could want it, and one of us is answering that now without having seen what we think.
+
+0 of 19.

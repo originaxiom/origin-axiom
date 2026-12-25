@@ -20025,9 +20025,20 @@
     "B353"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 9,
+   "obstacle_conf": 10,
    "status": "banked",
    "domain": "topology"
+  },
+  "B2075": {
+   "slug": "matter made of five things with one hand is free of anomalies in four further dimensions and in no other number of them so the four comes with the five and one whole number is left",
+   "motifs": [
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B207": {
    "slug": "golden breaking and scale",

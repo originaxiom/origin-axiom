@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1771** |
-| words of findings prose | **1,664,972** |
+| research arcs with findings | **1772** |
+| words of findings prose | **1,666,798** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1771** (100.0 %) |
+| arcs carrying an authored verdict | **1772** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1260 |
+| PROVED | 1261 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2074`** (3193 words, 0 locks)  
-“WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; exact; data-free): the half-turn that undoes both records is half of the loop round them and exchanges the two special points of every closed odd history, which read up to it is the three-sphere with a closed braid of three strands in it, turned over; with matter in any number of versions fields along the five can stand, by a consistency condition, just if no two charged states have opposite numbers; so what a run does to the five places of its own level cannot stand, and its square, the half-turn's 3 + 2, can, on every closed odd history, the tick too; and matter then stands in two halves, u, d, e and the neutral one, and Q and L, as often the one as the other, since neither alone is free of anomalies; no choice is saved by a strict count, and the three is not touched.”  
-`B2074_what_every_move_leaves_as_it_is_is_the_half_turn_read_up_to_it_a_closed_history_is_the_three_sphere_with_a_closed_braid_in_it_and_the_five_split_as_three_and_two_since_what_the_run_does_to_them_cannot_stand_and_its_square_can/FINDINGS.md`
+**PROVED — `B2075`** (1653 words, 0 locks)  
+“THE FOUR COMES WITH THE FIVE (PROVED given the rest of B2071's list and that nothing else is there; sealed, then found blind by agy-exp too; exact; data-free): the even half of the exterior algebra of N things, every state with one and the same hand in D further dimensions and SU(N) gauged, is free of anomalies never for D = 2, 6, 10 and so on, always for D = 4, 8, 12 and so on if N is even, and for odd N from three on just when D is at most 2 N - 6; so five things have one number of dimensions, by this consistency condition, and it is four, also with only the forces left that cannot tell the half-turn; one further field of forms could save twelve, sixteen and so on, and eight with those forces; of the two whole numbers on the list one is left, the three, beside fourteen choices, or fifteen for whoever charges that nothing else is there; the SM seat's one sentence for the same matter saves nothing by a strict count.”  
+`B2075_matter_made_of_five_things_with_one_hand_is_free_of_anomalies_in_four_further_dimensions_and_in_no_other_number_of_them_so_the_four_comes_with_the_five_and_one_whole_number_is_left/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1746 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

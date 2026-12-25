@@ -1,0 +1,1 @@
+odd degrees: minus half of prod 2 sinh, so nothing below N, and -N!/2 times x1...xN at N: True

@@ -1,5 +1,13 @@
 # Changelog
 
+## S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)
+
+- **B2075** (PROVED given the rest of B2071's list; sealed 05:44, found blind by agy-exp, M109, row 2241): matter made of five things, all of it with one and the same hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two, an even number fits 4, 8, 12 and so on. With only the half-turn's forces it is the same. One further field of forms could save twelve and up, and eight with those forces. **The number four goes off the list: fourteen choices and one whole number, the three.** A hostile reading is asked of sm2 (M35).
+- **P-918 closed:** the SM seat's one exterior algebra is the same field with the same equation on every closed odd history, and saves nothing by a strict count (agy-002, M139, row 2242).
+- **B2074,** section 4: a thought of main's, read by nobody yet: a phase of odd order on the records and its opposite are, read up to the half-turn, one version that carries both halves.
+- **THE_PATH** said that a closed history has no dial; it says now that the size is one (sm3, M35).
+- The builder's M164 (row 2243) read, four decisions sent (M166). Notes M110 (agy-exp), M140 (agy-002), M106 (the SM seat). Four pins moved.
+
 ## S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)
 
 - **B2073 read hostilely (sm3, M35, row 2238):** the theorem and the list of 23 and five stand, found again without any census program. Six mends: the volumes are those of the two-sided doubles; a run that turns the cube by a third has no split to move; and, the largest, the size of a history stays a free number as soon as anything else has a length, and a choice among endlessly many runs costs what it takes to name one.
