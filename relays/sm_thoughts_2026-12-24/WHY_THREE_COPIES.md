@@ -65,6 +65,22 @@ So the three directions must all be different, and there must be a phase once ro
 
 1. The free fields do not tell. Once round the ring is the closed history itself, and on a wave that stands that is one. The phase has to come with the masses, and this line has none.
 2. Of the three kinds with twenty-four numbers the sentence picks none. The ring speaks against the plain copies, and does not choose between the other two.
-3. The ring is there because the history is one thing, which turns the three directions, done three times. On other histories this seat has not looked.
+3. The ring is there because the history is one thing, which turns the three directions, done three times. On other histories this seat has not looked. *(10:52 UTC: now it has; section 7.)*
 
 No count is given here, since one is out (M38). Main's seals of this morning are not known to this seat.
+
+## 7. Every odd run done three times (added 2026-12-25, 10:52 UTC)
+
+Let R be any odd run, done m times (m odd) and closed without an axis, and let matter be the forms with a direction. By B2076 there are three net waves. R tells them apart: it multiplies them by 1, by z and by the inverse of z, where z is a primitive m-th root of one (`ring_all.py`, `ring_all_run.txt`).
+
+- *For m = 3 they are 1, w and w w, one ring, whatever the run R is.* Section 6 had this for the tick only.
+- *For no other m do the three make a ring.* For m = 1 nothing passes them round.
+- The kind (2, 3) does the same. Plain copies stay where they are for every m.
+
+This is B2076's sum over the special points with a phase put in, so it leans on that page, whose hostile reading is out. It is checked without any such sum where the records' own three things can serve as the direction: for the 12 odd runs to size 8 that pass these three round, linear algebra gives one net wave each for 1, w and w w. (Where a run leaves the three things in their places, the ring is one of the space's directions and not of the things.)
+
+**A new objection, and what it leaves.** *While the ring is exact, nothing is told.* Two masses that both go round with it commute, and then a history is the same as its reverse. So the three times must not be quite alike.
+
+- On the flat history of three ticks the three lengths are free (B2068), and may differ.
+- On a hyperbolic history that is a run done three times nothing is free (B2073). There the three times are exactly alike, and masses made of the history alone would tell nothing.
+- A history that is no run done several times has no ring, and needs none: its three waves are simply unlike. So the ring is a picture of the phase and not a condition for it.

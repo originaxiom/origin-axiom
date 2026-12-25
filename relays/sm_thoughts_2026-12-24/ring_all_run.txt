@@ -1,0 +1,11 @@
+A. a run done m times, no axis: how many net waves the run multiplies by e(0/m), e(1/m), ... (a ring of three: m = 3 and one of each)
+   forms             {1: [1], 3: [1, 0, 0], 5: [1, 0, 0, 0, 0], 7: [1, 0, 0, 0, 0, 0, 0], 9: [1, 0, 0, 0, 0, 0, 0, 0, 0]}
+   with a direction  {1: [-3], 3: [-1, -1, -1], 5: [-1, 0, -1, -1, 0], 7: [-1, 0, 0, -1, -1, 0, 0], 9: [-1, 0, 0, 0, -1, -1, 0, 0, 0]}
+   (1, 2)            {1: [2], 3: [0, 1, 1], 5: [0, 0, 1, 1, 0], 7: [0, 0, 0, 1, 1, 0, 0], 9: [0, 0, 0, 0, 1, 1, 0, 0, 0]}
+   (2, 3)            {1: [3], 3: [1, 1, 1], 5: [1, 1, 0, 0, 1], 7: [1, 1, 0, 0, 0, 0, 1], 9: [1, 1, 0, 0, 0, 0, 0, 0, 1]}
+   (done an even number of times an odd run is even and has no hand: the net numbers for m = 2, 4, 6 add up to [0, 0, 0, 0, 0, 0, 0, 0, 0] )
+B. 42 odd runs to size 8 (up to rotation), by the order in which R passes the records' three things: net waves with R = 1, w, w^2, for the forms with that direction and for the plain forms
+   order 1 {((-3, 0, 0), (1, 0, 0)): 2, ((1, 0, 0), (1, 0, 0)): 3}
+   order 2 {'this direction does not close with an axis of order 3': 14, ((1, 0, 0), (1, 0, 0)): 11}
+   order 3 {((-1, -1, -1), (1, 0, 0)): 12}
+C. two masses that go round with the ring commute: True
