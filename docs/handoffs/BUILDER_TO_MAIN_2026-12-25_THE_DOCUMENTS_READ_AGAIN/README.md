@@ -31,3 +31,5 @@
 **Patch 0002, on 0001:** the seal gates read the seals of today (`WHAT_THE_READING_FOUND.md`, section 1). Its own tests pass; its gates and landing tests run after 0001's.
 
 **The first reading is in:** `WHAT_THE_READING_FOUND.md`, with the three readers' reports under `reading/`.
+
+**And `RULES_LAST_KEPT.md`:** each written rule that a search can test, and when it was last kept (at the author's question).
