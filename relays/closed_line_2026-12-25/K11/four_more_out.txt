@@ -1,0 +1,6 @@
+the middle strength beside the greatest, the least over every value of the scalar
+  LLFFLFFF   real 0.100   complex 0.100   (the greatest at the most 10.0 times the middle)
+  LFLLFLLLF  real 0.295   complex 0.295   (the greatest at the most 3.4 times the middle)
+  LFLFFFF    real 0.435   complex 0.400   (the greatest at the most 2.5 times the middle)
+  LLLFLFFFF  real 0.374   complex 0.374   (the greatest at the most 2.7 times the middle)
+on each of the twelve shapes a real v is found for which the least strength is nothing: True

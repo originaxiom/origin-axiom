@@ -1,0 +1,6 @@
+split 0.05: zeta(0) = -1, zeta'(0) = 1.4538
+split 0.08: zeta(0) = -1, zeta'(0) = 1.4538
+split 0.12: zeta(0) = -1, zeta'(0) = 1.4538
+with a cut e, heavy levels only (always positive): ['0.0247', '1.4', '12.4']
+with zeta and the light wave, q = 0.1, 1, 10 over the edge: ['6.06', '1.45', '-3.15']
+light waves, forces' own waves counted, n whole generations: -11 + 4n/3, -22/3 + 4n/3, 4n/3; n = 3: -7.00 -3.33 4.00
