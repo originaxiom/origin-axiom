@@ -1,0 +1,162 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m114_all_histories_of_one_level/m114_all_histories_of_one_level.py",
+  "report": "relays/m114_all_histories_of_one_level/FINDINGS_M114.md"
+ },
+ "x": {
+  "label": "Counting / filtering criterion index (1..17, from strictest to loosest)"
+ },
+ "y": {
+  "label": "Number of level-5 closed odd histories"
+ },
+ "series": [
+  {
+   "name": "Count of level-5 histories (spreads across 0, 1, 2, 3, 4, 5, 10)",
+   "points": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     16,
+     5
+    ],
+    [
+     17,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Target = 3 (only trace-collapse OR irreducible-keeping-covers)",
+   "points": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     3
+    ]
+   ]
+  }
+ ]
+}

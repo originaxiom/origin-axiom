@@ -1,0 +1,964 @@
+{
+  "card": "M114",
+  "scope": "0 of 19 (blind, P-904, P-920)",
+  "q1_trace_multiplicity": {
+    "max_t_scanned": 50000,
+    "possible_v2_of_t2_plus_4": [
+      0,
+      2,
+      3
+    ],
+    "max_traces_per_level": 3,
+    "levels_with_3_traces": [
+      {
+        "N": 5,
+        "traces": [
+          1,
+          4,
+          6
+        ]
+      }
+    ],
+    "levels_with_2_traces_first15": [
+      {
+        "N": 1,
+        "traces": [
+          0,
+          2
+        ],
+        "v2_pair": [
+          2,
+          3
+        ]
+      },
+      {
+        "N": 13,
+        "traces": [
+          3,
+          10
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 85,
+        "traces": [
+          9,
+          26
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 145,
+        "traces": [
+          24,
+          34
+        ],
+        "v2_pair": [
+          2,
+          3
+        ]
+      },
+      {
+        "N": 365,
+        "traces": [
+          19,
+          54
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 2813,
+        "traces": [
+          53,
+          150
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 4901,
+        "traces": [
+          140,
+          198
+        ],
+        "v2_pair": [
+          2,
+          3
+        ]
+      },
+      {
+        "N": 12325,
+        "traces": [
+          111,
+          314
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 95485,
+        "traces": [
+          309,
+          874
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 166465,
+        "traces": [
+          816,
+          1154
+        ],
+        "v2_pair": [
+          2,
+          3
+        ]
+      },
+      {
+        "N": 418613,
+        "traces": [
+          647,
+          1830
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 3243605,
+        "traces": [
+          1801,
+          5094
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 5654885,
+        "traces": [
+          4756,
+          6726
+        ],
+        "v2_pair": [
+          2,
+          3
+        ]
+      },
+      {
+        "N": 14220445,
+        "traces": [
+          3771,
+          10666
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      },
+      {
+        "N": 110187013,
+        "traces": [
+          10497,
+          29690
+        ],
+        "v2_pair": [
+          0,
+          3
+        ]
+      }
+    ],
+    "by_level_up_to_150": {
+      "1": [
+        0,
+        2
+      ],
+      "5": [
+        1,
+        4,
+        6
+      ],
+      "13": [
+        3,
+        10
+      ],
+      "17": [
+        8
+      ],
+      "25": [
+        14
+      ],
+      "29": [
+        5
+      ],
+      "37": [
+        12
+      ],
+      "41": [
+        18
+      ],
+      "53": [
+        7
+      ],
+      "61": [
+        22
+      ],
+      "65": [
+        16
+      ],
+      "85": [
+        9,
+        26
+      ],
+      "101": [
+        20
+      ],
+      "113": [
+        30
+      ],
+      "125": [
+        11
+      ],
+      "145": [
+        24,
+        34
+      ]
+    }
+  },
+  "q2_q3_five_level5_histories": [
+    {
+      "comp": [
+        1
+      ],
+      "word_LP": "LP",
+      "word_H2_LR": "LR",
+      "braid_H2": [
+        1,
+        -2
+      ],
+      "trace": 1,
+      "M": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "is_primitive": true,
+      "is_palindromic_cyclic": true,
+      "cube_turn": {
+        "s4_order": 3,
+        "angle_deg": 120.0,
+        "description": "corner third-turn (120 deg, 3-cycle in S_4)"
+      },
+      "h_cone_circles_X1": [
+        3
+      ],
+      "n_link_components_tilde": 1,
+      "linking_matrix": [
+        [
+          0
+        ]
+      ],
+      "link_det": 1,
+      "burau_delta_q": "1/q",
+      "link_ext_id": [],
+      "link_ext_vol": -0.0,
+      "ptb_name": "b++LR",
+      "ptb_open_vol": 2.029883,
+      "ptb_open_id": [
+        "m004(0,0)",
+        "4_1(0,0)",
+        "K2_1(0,0)",
+        "K4a1(0,0)"
+      ],
+      "closed_tilde_X1_H1": "0",
+      "closed_tilde_X1_pi1": {
+        "generators": [],
+        "relators": []
+      },
+      "closed_tilde_X1_cert": {
+        "kind": "S^3 (trivial pi_1)",
+        "thurston_geometry": "S^3"
+      },
+      "orbifold_fillings_0_n": {
+        "1": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 2.029883,
+          "H1": "0"
+        },
+        "2": {
+          "solution_type": "unrecognized solution type",
+          "volume": 0.0,
+          "H1": "Z/2"
+        },
+        "3": {
+          "solution_type": "unrecognized solution type",
+          "volume": 0.0,
+          "H1": "Z/3"
+        },
+        "4": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 0.507471,
+          "H1": "Z/4"
+        },
+        "5": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 0.937207,
+          "H1": "Z/5"
+        }
+      },
+      "h1_X1_orb_torsion_factors": [
+        2
+      ],
+      "forms_n1_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "forms_n1_net_hand": 1
+    },
+    {
+      "comp": [
+        4
+      ],
+      "word_LP": "LLLLP",
+      "word_H2_LR": "LLLLRRRR",
+      "braid_H2": [
+        1,
+        1,
+        1,
+        1,
+        -2,
+        -2,
+        -2,
+        -2
+      ],
+      "trace": 4,
+      "M": [
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "is_primitive": true,
+      "is_palindromic_cyclic": true,
+      "cube_turn": {
+        "s4_order": 2,
+        "angle_deg": 180.0,
+        "description": "edge half-turn (180 deg, transposition in S_4)"
+      },
+      "h_cone_circles_X1": [
+        1,
+        2
+      ],
+      "n_link_components_tilde": 3,
+      "linking_matrix": [
+        [
+          0,
+          -2,
+          0
+        ],
+        [
+          -2,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "link_det": 16,
+      "burau_delta_q": "-(q - 1)**2*(q**2 + 1)**2/q**4",
+      "link_ext_id": [],
+      "link_ext_vol": 8e-06,
+      "ptb_name": "b++LLLLRRRR",
+      "ptb_open_vol": 5.573609,
+      "ptb_open_id": [
+        "t03910(0,0)"
+      ],
+      "closed_tilde_X1_H1": "Z/4 + Z/4",
+      "closed_tilde_X1_pi1": {
+        "generators": [
+          "a",
+          "b"
+        ],
+        "relators": [
+          "bbbb",
+          "aaaa"
+        ]
+      },
+      "closed_tilde_X1_cert": {
+        "kind": "L(4, 1) # L(4, -1) (pi_1 = Z/4 * Z/4)",
+        "thurston_geometry": "reducible (S^3 # S^3)"
+      },
+      "orbifold_fillings_0_n": {
+        "1": {
+          "solution_type": "contains degenerate tetrahedra",
+          "volume": 0.771787,
+          "H1": "Z/4 + Z/4"
+        },
+        "2": {
+          "solution_type": "contains degenerate tetrahedra",
+          "volume": 0.000125,
+          "H1": "Z/2 + Z/4 + Z/4"
+        },
+        "3": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 3.733022,
+          "H1": "Z/4 + Z/12"
+        },
+        "4": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 4.567237,
+          "H1": "Z/4 + Z/4 + Z/4"
+        },
+        "5": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 4.935173,
+          "H1": "Z/4 + Z/20"
+        }
+      },
+      "h1_X1_orb_torsion_factors": [
+        2,
+        4
+      ],
+      "forms_n1_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "forms_n1_net_hand": 1
+    },
+    {
+      "comp": [
+        6
+      ],
+      "word_LP": "LLLLLLP",
+      "word_H2_LR": "LLLLLLRRRRRR",
+      "braid_H2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2
+      ],
+      "trace": 6,
+      "M": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "is_primitive": true,
+      "is_palindromic_cyclic": true,
+      "cube_turn": {
+        "s4_order": 4,
+        "angle_deg": 90.0,
+        "description": "face quarter-turn (90 deg, 4-cycle in S_4)"
+      },
+      "h_cone_circles_X1": [
+        1,
+        2
+      ],
+      "n_link_components_tilde": 3,
+      "linking_matrix": [
+        [
+          0,
+          -3,
+          0
+        ],
+        [
+          -3,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "link_det": 36,
+      "burau_delta_q": "-(q - 1)**2*(q**2 - q + 1)**2*(q**2 + q + 1)**2/q**6",
+      "link_ext_id": [],
+      "link_ext_vol": 0.0,
+      "ptb_name": "b++LLLLLLRRRRRR",
+      "ptb_open_vol": 6.391391,
+      "ptb_open_id": [],
+      "closed_tilde_X1_H1": "Z/6 + Z/6",
+      "closed_tilde_X1_pi1": {
+        "generators": [
+          "a",
+          "b"
+        ],
+        "relators": [
+          "bbbbbb",
+          "aaaaaa"
+        ]
+      },
+      "closed_tilde_X1_cert": {
+        "kind": "L(6, 1) # L(6, -1) (pi_1 = Z/6 * Z/6)",
+        "thurston_geometry": "reducible (S^3 # S^3)"
+      },
+      "orbifold_fillings_0_n": {
+        "1": {
+          "solution_type": "contains degenerate tetrahedra",
+          "volume": 0.880023,
+          "H1": "Z/6 + Z/6"
+        },
+        "2": {
+          "solution_type": "contains degenerate tetrahedra",
+          "volume": 0.000163,
+          "H1": "Z/2 + Z/6 + Z/6"
+        },
+        "3": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 4.346028,
+          "H1": "Z/3 + Z/6 + Z/6"
+        },
+        "4": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 5.300298,
+          "H1": "Z/2 + Z/6 + Z/12"
+        },
+        "5": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 5.70727,
+          "H1": "Z/6 + Z/30"
+        }
+      },
+      "h1_X1_orb_torsion_factors": [
+        2,
+        6
+      ],
+      "forms_n1_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "forms_n1_net_hand": 1
+    },
+    {
+      "comp": [
+        1,
+        1,
+        1
+      ],
+      "word_LP": "LPLPLP",
+      "word_H2_LR": "LRLRLR",
+      "braid_H2": [
+        1,
+        -2,
+        1,
+        -2,
+        1,
+        -2
+      ],
+      "trace": 4,
+      "M": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "is_primitive": false,
+      "is_palindromic_cyclic": true,
+      "cube_turn": {
+        "s4_order": 1,
+        "angle_deg": 0.0,
+        "description": "unturned (identity, 0 deg)"
+      },
+      "h_cone_circles_X1": [
+        1,
+        1,
+        1
+      ],
+      "n_link_components_tilde": 3,
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "link_det": 16,
+      "burau_delta_q": "(q - 1)**4/q**3",
+      "link_ext_id": [
+        "t12067(0,0)(0,0)(0,0)",
+        "6^3_2(0,0)(0,0)(0,0)",
+        "L6a4(0,0)(0,0)(0,0)",
+        "ooct02_00005(0,0)(0,0)(0,0)"
+      ],
+      "link_ext_vol": 7.327725,
+      "ptb_name": "b++LRLRLR",
+      "ptb_open_vol": 6.08965,
+      "ptb_open_id": [
+        "s961(0,0)",
+        "otet06_00003(0,0)"
+      ],
+      "closed_tilde_X1_H1": "Z/4 + Z/4",
+      "closed_tilde_X1_pi1": {
+        "generators": [
+          "a",
+          "b"
+        ],
+        "relators": [
+          "aaBaab",
+          "abbAbb"
+        ]
+      },
+      "closed_tilde_X1_cert": {
+        "kind": "Hantzsche-Wendt flat 3-manifold (unique 4-fold T^3 cover)",
+        "thurston_geometry": "E^3 (flat)",
+        "t3_cover_pi1_rels": [
+          "acAC",
+          "bCBc",
+          "aBAb"
+        ]
+      },
+      "orbifold_fillings_0_n": {
+        "1": {
+          "solution_type": "contains degenerate tetrahedra",
+          "volume": 0.0,
+          "H1": "Z/4 + Z/4"
+        },
+        "2": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 3.663862,
+          "H1": "Z/2 + Z/4 + Z/4"
+        },
+        "3": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 4.915802,
+          "H1": "Z/4 + Z/12"
+        },
+        "4": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 5.4079,
+          "H1": "Z/4 + Z/4 + Z/4"
+        },
+        "5": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 5.646571,
+          "H1": "Z/4 + Z/20"
+        }
+      },
+      "h1_X1_orb_torsion_factors": [
+        2,
+        2,
+        2
+      ],
+      "forms_n1_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "forms_n1_net_hand": 1
+    },
+    {
+      "comp": [
+        2,
+        1,
+        1
+      ],
+      "word_LP": "LLPLPLP",
+      "word_H2_LR": "LLRLRRLR",
+      "braid_H2": [
+        1,
+        1,
+        -2,
+        1,
+        -2,
+        -2,
+        1,
+        -2
+      ],
+      "trace": 6,
+      "M": [
+        [
+          5,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "is_primitive": true,
+      "is_palindromic_cyclic": true,
+      "cube_turn": {
+        "s4_order": 4,
+        "angle_deg": 90.0,
+        "description": "face quarter-turn (90 deg, 4-cycle in S_4)"
+      },
+      "h_cone_circles_X1": [
+        1,
+        2
+      ],
+      "n_link_components_tilde": 3,
+      "linking_matrix": [
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "link_det": 36,
+      "burau_delta_q": "-(q - 1)**2*(q**2 - q + 1)**2/q**4",
+      "link_ext_id": [
+        "8^3_6(0,0)(0,0)(0,0)",
+        "L8a19(0,0)(0,0)(0,0)"
+      ],
+      "link_ext_vol": 10.666979,
+      "ptb_name": "b++LLRLRRLR",
+      "ptb_open_vol": 7.555015,
+      "ptb_open_id": [
+        "t12548(0,0)"
+      ],
+      "closed_tilde_X1_H1": "Z/6 + Z/6",
+      "closed_tilde_X1_pi1": {
+        "generators": [
+          "a",
+          "b"
+        ],
+        "relators": [
+          "abbbAbbb",
+          "aabaabaaBB"
+        ]
+      },
+      "closed_tilde_X1_cert": {
+        "kind": "Seifert(RP^2; (3, 1), (3, -1)), e = 0 (2-fold cover SFS over S^2(3,3,3,3); 6-fold cover Sigma_2 x S^1)",
+        "thurston_geometry": "H^2 x R",
+        "deg2_cover_pi1_rels": [
+          "accbaCbaCb",
+          "bbbccc",
+          "cccAAA"
+        ],
+        "deg6_sigma2xS1_pi1_rels": [
+          "bEBe",
+          "aEAe",
+          "cECe",
+          "aBdcbCAD",
+          "dEDe"
+        ]
+      },
+      "orbifold_fillings_0_n": {
+        "1": {
+          "solution_type": "unrecognized solution type",
+          "volume": -0.0,
+          "H1": "Z/6 + Z/6"
+        },
+        "2": {
+          "solution_type": "contains negatively oriented tetrahedra",
+          "volume": 5.33349,
+          "H1": "Z/2 + Z/6 + Z/6"
+        },
+        "3": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 6.526224,
+          "H1": "Z/3 + Z/6 + Z/6"
+        },
+        "4": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 6.967011,
+          "H1": "Z/2 + Z/6 + Z/12"
+        },
+        "5": {
+          "solution_type": "all tetrahedra positively oriented",
+          "volume": 7.17578,
+          "H1": "Z/6 + Z/30"
+        }
+      },
+      "h1_X1_orb_torsion_factors": [
+        2,
+        6
+      ],
+      "forms_n1_betti": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "forms_n1_net_hand": 1
+    }
+  ],
+  "q2_sphere_splittings": {
+    "LLLLP": {
+      "H_of_A": "B A^4",
+      "H_of_B": "A",
+      "pi1_tilde_X1": "<A, B | A^4 = 1, B^4 = 1> = Z/4 * Z/4",
+      "pi1_orb_X1": "<A, T | A^4 = 1, T^2 = 1> = Z/4 * Z/2",
+      "T_action_on_free_product": "T(A) = B, T(B) = A (swaps L(2k,1) <-> L(2k,-1); both special points sit ON separating S^2 in X~_1, and BOTH go into Sigma RP^2 in X_1 = L(2k,1) # Sigma RP^2!)",
+      "tilde_X1_decomposition": "L(4, 1) # L(4, -1)",
+      "X1_decomposition": "L(4, 1) # Sigma RP^2 (= L(4, 1) # X_1(LP))"
+    },
+    "LLLLLLP": {
+      "H_of_A": "B A^6",
+      "H_of_B": "A",
+      "pi1_tilde_X1": "<A, B | A^6 = 1, B^6 = 1> = Z/6 * Z/6",
+      "pi1_orb_X1": "<A, T | A^6 = 1, T^2 = 1> = Z/6 * Z/2",
+      "T_action_on_free_product": "T(A) = B, T(B) = A (swaps L(2k,1) <-> L(2k,-1); both special points sit ON separating S^2 in X~_1, and BOTH go into Sigma RP^2 in X_1 = L(2k,1) # Sigma RP^2!)",
+      "tilde_X1_decomposition": "L(6, 1) # L(6, -1)",
+      "X1_decomposition": "L(6, 1) # Sigma RP^2 (= L(6, 1) # X_1(LP))"
+    }
+  },
+  "q4_counts_by_criterion": [
+    {
+      "criterion": "Unreduced positive words in {L, P} (allowing P^2)",
+      "count": "infinity",
+      "unwelcome": true
+    },
+    {
+      "criterion": "Signed traces (t in {+-1, +-4, +-6}, distinguishing +t from -t)",
+      "count": 10,
+      "unwelcome": true
+    },
+    {
+      "criterion": "All GL(2, Z) conjugacy classes (= SL(2, Z) classes = homeomorphism types of X_1 or M_H)",
+      "count": 5,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Primitive histories only (excluding 3-fold cover (LP)^3)",
+      "count": 4,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Histories admitting a Row-8 Z_2 fibre sign (all except LP)",
+      "count": 4,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Distinct Thurston geometric types of X~_1 (S^3, E^3, H^2 x R, reducible -- ZERO hyperbolic!)",
+      "count": 4,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Distinct unsigned traces t in {1, 4, 6} (= H_1(X~_1) = link det t^2)",
+      "count": 3,
+      "unwelcome": false
+    },
+    {
+      "criterion": "Irreducible / prime closed spaces X_1 at n=1 (dropping L^4 P, L^6 P; KEEPING cover (LP)^3)",
+      "count": 3,
+      "unwelcome": false
+    },
+    {
+      "criterion": "Distinct S_4 cube-turn conjugacy classes (identity, edge half-turn, corner third-turn, face quarter-turn)",
+      "count": 4,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Distinct mod-2 cone-circle partition types on X_1 ([3], [1,2], [1,1,1])",
+      "count": 3,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Distinct link-component counts in S^3 (1 component for LP vs 3 components for the other 4)",
+      "count": 2,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Distinct H_1^{orb}(X_1(H), Z) isomorphism classes (Z/2, Z/2+Z/4, Z/2+Z/6, (Z/2)^3)",
+      "count": 4,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Seifert-fibered closed spaces X~_1 at n=1 (LP = S^3 and L^2 P L P L P = SFS(RP^2; 3,3); Hantzsche-Wendt is NOT Seifert!)",
+      "count": 2,
+      "unwelcome": true
+    },
+    {
+      "criterion": "BOTH primitive AND irreducible/prime at n=1 (LP and L^2 P L P L P)",
+      "count": 2,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Irreducible at n=1 AND admitting a fibre sign ((LP)^3 and L^2 P L P L P)",
+      "count": 2,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Cube-unturned only (S_4 order 1: (LP)^3 only, B2058)",
+      "count": 1,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Own level N (all 5 share N = 5) / Forms net hand (all 5 have +1)",
+      "count": 1,
+      "unwelcome": true
+    },
+    {
+      "criterion": "Hyperbolic closed spaces X~_1 at n=1 (NONE of the 5 is hyperbolic at T^2 = 1!)",
+      "count": 0,
+      "unwelcome": true
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m114_all_histories_of_one_level/m114_all_histories_of_one_level.py",
+  "report": "relays/m114_all_histories_of_one_level/FINDINGS_M114.md"
+ },
+ "x": {
+  "label": "Odd level N = odd(t^2 + 4)  (N <= 150)"
+ },
+ "y": {
+  "label": "Number of non-negative traces t with level N"
+ },
+ "series": [
+  {
+   "name": "3 traces (STRICTLY UNIQUE: N = 5, t in {1, 4, 6})",
+   "points": [
+    [
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "2 traces (Pell families: N = 1, 13, 85, 145, ...)",
+   "points": [
+    [
+     1,
+     2
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     85,
+     2
+    ],
+    [
+     145,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "1 trace (generic levels)",
+   "points": [
+    [
+     17,
+     1
+    ],
+    [
+     25,
+     1
+    ],
+    [
+     29,
+     1
+    ],
+    [
+     37,
+     1
+    ],
+    [
+     41,
+     1
+    ],
+    [
+     53,
+     1
+    ],
+    [
+     61,
+     1
+    ],
+    [
+     65,
+     1
+    ],
+    [
+     101,
+     1
+    ],
+    [
+     113,
+     1
+    ],
+    [
+     125,
+     1
+    ]
+   ]
+  }
+ ]
+}
