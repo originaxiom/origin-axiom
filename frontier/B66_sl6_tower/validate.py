@@ -12,6 +12,7 @@ Run:  python frontier/B66_sl6_tower/validate.py
 
 from __future__ import annotations
 
+import importlib.util
 import sys
 from pathlib import Path
 
@@ -19,8 +20,12 @@ import mpmath as mp
 import numpy as np
 import scipy.linalg as sla
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import probe as PR  # audited primitives: expm_mp, svd_pinv, _extrap0, _trace, _eig_vals, _near_count
+# CHANGED 2026-12-25 (main's M163): the line was `import probe as PR`. In a run of the whole suite tests/test_b466.py has loaded B71's
+# probe.py by then, and this file was given that one; its two tests use none of it, and passed. It is loaded by its path now.
+_spec = importlib.util.spec_from_file_location("b66_probe", Path(__file__).resolve().parent / "probe.py")
+PR = importlib.util.module_from_spec(_spec)  # audited primitives: expm_mp, svd_pinv, _extrap0, _trace, _eig_vals, _near_count
+sys.modules[_spec.name] = PR
+_spec.loader.exec_module(PR)
 
 
 # --------------------------------------------------------------------------- #

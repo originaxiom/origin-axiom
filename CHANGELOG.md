@@ -1,5 +1,13 @@
 # Changelog
 
+## S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)
+
+- **B2073 read hostilely (sm3, M35, row 2238):** the theorem and the list of 23 and five stand, found again without any census program. Six mends: the volumes are those of the two-sided doubles; a run that turns the cube by a third has no split to move; and, the largest, the size of a history stays a free number as soon as anything else has a length, and a choice among endlessly many runs costs what it takes to name one.
+- **The web seat's A164 (row 2239):** if a history's lengths may be used, the least field that a linear first-order law takes back to itself, with no lift, failing in no direction and with nothing of order zero, is all the forms. It does not choose between forms and spin (P-906).
+- **P-919** opened under seal and asked blind (M156): can any consistency condition ask for three copies?
+- **The builder's M162 and M163 (row 2240), four patches:** the absence sweep reads each different file once (34 seconds for 187); `scripts/checks/ignored_reach.py`, by which `tracked-deps` refuses a lock that reaches into an ignored folder, however the path is put together; `scripts/checks/suite_collects.py`, that the whole suite can be loaded, and in `lock-own-modules` a name that two files mean differently; two tests that had turned red on good news.
+- B1867's kept run renewed; a sentence on B1825's page; three pins moved; notes M36 (sm3) and M165 (the builder).
+
 ## S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)
 
 - **P-917** opened under seal and asked blind (M109): does anything on B2071's list fix the number of further dimensions?

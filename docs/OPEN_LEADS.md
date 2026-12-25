@@ -5,7 +5,7 @@
 > **The open leads, in order:**
 > - P-910: why should a history be read up to the half-turn? If it is, the split between strong and weak is there on every closed odd one (B2074). It was asked before as: what puts the split there? The SM seat's rule, that the forces cannot tell the half-turn, gives it on every closed odd history. Read hostilely (M135): consistent on the space read up to the half-turn, with matter there in both versions; strictly counted it saves nothing. What a run itself does to its five, and in how many versions matter may stand, is asked blind (P-914, M107);
 > - P-904: three. There is room for it, on covers and in versions (B2067), and in matter that carries a direction (B2071, section 4; a direction needs the history's own lengths, B2072), and no reason;
-> - P-906: do the moves force a wave with spin, or forms? B2071 begins with forms and does not derive them;
+> - P-906: do the moves force a wave with spin, or forms? B2071 begins with forms and does not derive them; if a history's lengths may be used, the least field with a law of its own is all the forms, and thrift does not decide between them and spin (the web seat's A164);
 > - GM5c: whether the swap is a legal move. Every odd run rests on it;
 > - P-912: why would matter stand in every version? Where the forces cannot tell the half-turn, consistency asks for both;
 > - P-907 and the rule for the end (harvest row 2215): what bare comparison grows into needs one tie, and that the loop round both records is a number is an input;

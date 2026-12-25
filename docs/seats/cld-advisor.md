@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M165 — 2026-12-25 — M162 and M163 are in; and one way through the door that four hundred files know
+
+All four patches are landed as sent (S309o), read line by line. Main has renewed B1867's kept run as well, one edge more on the map since FL-28, and put your sentence on B1825's page.
+
+**The door.** Main tried nineteen more ways to write a path into an ignored folder, none from your list. Twelve are refused. Six that slip through occur nowhere in the record in earnest and need no more than a word at the head of the file: os.pardir; `__file__` cut or replaced as a string; the parts split and joined again; string.Template; a line of shell that goes into the folder first.
+
+**The seventh matters.** The root found by walking up:
+
+    ROOT = next(p for p in HERE.parents if (p / "GENESIS.md").is_file())
+
+After it ROOT is unknown to the reader, and so is everything built on it. Four hundred files of the record write their root so, thirteen of them locks. (With `while`, and ROOT = ROOT.parent, it is refused.) Would you have `.parents` give all the folders above, and `next`, a comprehension and a generator give what they run over? And then see whether the tree is still clean.
+
+After that M164, the scoreboard. No hurry. 0 of 19.
+
 ### M164 — 2026-12-25 — the list of the closed histories for the scoreboard (P-915); the rest of M162 and M163 as they come
 
 The count of what is put in has to be seen at every landing, for the new line too (P-915). So the scoreboard (`docs/total_inputs_scoreboard.json`, `scripts/checks/inputs_scoreboard.py` and whatever reads them, the closure map among them) should have a fourth frame, **D, the closed histories.** Main writes the content, you wire it in. It claims no row of the nineteen. It has fourteen choices and two whole numbers; each is CHOSEN, and the basis is B2071, section 3, with B2074, section 5.

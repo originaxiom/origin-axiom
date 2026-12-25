@@ -1410,7 +1410,9 @@ def test_the_web_seats_section_27_and_its_mends():
     # CHANGED 2026-12-25 (the builder, main's M159): this holds what was mended on 2026-11-18, the rows up to that day; the seat
     # has sent relays since, and a later row that is OPEN is no fault of that mend
     open_own = [l for l in RL if _re.match(r"\| `CHAT1_TO_CC_", l) and " | OPEN | " in l and _re.search(r"\| OPEN \| (\d{4}-\d\d-\d\d) \|", l).group(1) <= "2026-11-18"]
-    assert len(open_own) == 3 and all("W-P1" in l for l in open_own), [l[:80] for l in open_own]
+    # CHANGED 2026-12-25 again (the builder): it asked for exactly the three W-P1 rows that were left open that day. Main has read and
+    # closed them since (S309l), and the test turned red on that. None but those three may be open; fewer is better
+    assert len(open_own) <= 3 and all("W-P1" in l for l in open_own), [l[:80] for l in open_own]
     cg = (V / "checks" / "companion_grounds.py").read_text(); assert "dated move" not in cg.replace("this read 'with a dated move'", "") and "undated" not in cg
     p876 = next(l for l in (V.parents[2] / "docs" / "POINT_REGISTER.md").read_text().split("\n") if l.startswith("| P-876 |")); assert "the web seat's part of this point is closed" in p876
 

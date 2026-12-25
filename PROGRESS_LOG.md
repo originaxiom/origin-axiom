@@ -22617,3 +22617,13 @@ counted that is only a way of writing.
 **The other came from one of us in one sentence.** We had said two things about what matter is along a history and two about what it is among the five, and they are the same two things said twice. Whether that makes the list shorter is being counted by the one who has always counted against us.
 
 0 of 19.
+
+## 2026-12-25 — One dial that we had not seen (S309o)
+
+**We had said that nothing is left to turn on a closed history.** Somebody read the page against us and found the theorem sound and the sentence after it wrong. A space by itself has no size: whether it is large or small cannot be told from inside. But we had put other things beside it that have lengths, and measured against them it has a size, and nothing sets it.
+
+**And a choice is worth what it takes to name it.** To say "this history" out of an endless list is not one choice. Up to sixteen steps there are two thousand six hundred of them; who may pick freely has eleven yes-or-no choices in hand, enough to hit a number by luck.
+
+**A reason, at last, why the forms come all together:** if matter may use the lengths of its space, nothing smaller has a law that brings it back to itself. It is a reason with seven conditions, and the one who found it counted them.
+
+0 of 19.

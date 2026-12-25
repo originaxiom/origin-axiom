@@ -25,3 +25,9 @@ def test_five_are_not_hyperbolic_and_lie_below_six():
 
 def test_the_plate_is_drawn_from_its_script():
     assert run("plate_no_dial.py") == (HERE.parent / "figures" / "no-dial-left.svg").read_text(encoding="utf-8")
+
+
+def test_how_many_histories_there_are_and_the_size_is_not_forgotten():
+    assert run("how_many_runs.py") == (HERE / "how_many_runs_out.txt").read_text(encoding="utf-8")
+    n = {int(a): int(b) for a, b in re.findall(r"up to +(\d+) adds: +\d+ odd runs, +(\d+) with a hand", (HERE / "how_many_runs_out.txt").read_text(encoding="utf-8"))}; assert n == {4: 5, 8: 28, 12: 233, 16: 2604}
+    third = sum(1 for r in ROWS if r["n"] == "3"); assert third == 12 and "12 of the 28, the tick among them" in PAGE and "**The size is left.**" in PAGE

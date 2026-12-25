@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1771** |
-| words of findings prose | **1,664,268** |
+| words of findings prose | **1,664,972** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1771** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |

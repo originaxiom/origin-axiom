@@ -19985,12 +19985,14 @@
   },
   "B2072": {
    "slug": "on a space to which nothing is added the only linear law of first order is the difference of forms so a wave with spin has to be given lengths and forms have to be given nothing",
-   "motifs": [],
+   "motifs": [
+    "amphichiral_cp"
+   ],
    "refs": [],
    "obstacle": "spacetime_3p1",
    "obstacle_conf": 3,
    "status": "banked",
-   "domain": "dynamics"
+   "domain": "topology"
   },
   "B2073": {
    "slug": "on a closed history there is no dial left twenty three of the twenty eight shortest close into spaces that cannot be bent five are named and on every one the state the still field and the split cannot be moved",
@@ -20004,7 +20006,7 @@
     "K3",
     "K7"
    ],
-   "obstacle": "particle_dict",
+   "obstacle": "measure",
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "topology"

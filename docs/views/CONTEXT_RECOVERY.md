@@ -85,13 +85,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 918 |
-| … “QUEUED” | 321 |
+| register points | 919 |
+| … “QUEUED” | 322 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 577 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2237 |
+| harvest rows (the last number) | 2240 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -115,8 +115,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 126)
 
+- **P-919** (LEAD, 2026-12-25) — “CAN A CONSISTENCY CONDITION ASK FOR THREE COPIES? (main, after P-904): the three is put in. Matter is the forms on a closed odd history with the even half of the exterior algebra of the five for its…”
 - **P-918** (LEAD, 2026-12-25) — “ONE EXTERIOR ALGEBRA AND ONE RULE (the SM seat's ONE_ALGEBRA, row 2236): B2071's matter, forms on the history with the hand by the parity and the even half of the exterior algebra of the five for its…”
 - **P-917** (LEAD, 2026-12-25) — “IS THE NUMBER FOUR PUT IN? (main, going through B2071's list once more): the list ends with two whole numbers, four further dimensions and three copies. Does anything already on the list fix the firs…”
 - **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
@@ -156,10 +157,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-721** (LEAD, 2026-11-06) — “THE OBJECT-NATIVE LEVEL (the owner, 2026-11-06: 'Seek object-native', keeping 'stop choosing' strict): the object's own dynamics on the fibre torus is the monodromy as a linear symplectic map (B1341'…”
 - **P-719** (LEAD, 2026-11-06) — “THE SCALE WALL TESTED (R75-7; the owner, 2026-11-06, choosing 'Test the wall' over restating the goal): main re-read B151 and B660 in full. (1) An ABSOLUTE energy cannot come from the object — topolo…”
 - **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
-- **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
 
 ## The last landings (CHANGELOG)
 
+- “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
 - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
 - “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
 - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
@@ -167,7 +168,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
 - “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
 - “S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)”
-- “S309g THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (B2067; P-911, P-912) (2026-12-25)”
 
 ## The latest campaign line
 

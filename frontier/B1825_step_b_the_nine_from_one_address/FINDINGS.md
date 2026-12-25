@@ -18,7 +18,8 @@
     three below 300); its least node χ²_nine (82.90) and χ²_six (1.53) agree with the run's continuous 82.60 and 1.36;
     the clause: 247 node rows have χ²_six ≤ 15.22, every one with the mixing defined, and their least χ²_4 is 1190.5
     against 13.28; a fresh evaluation at the address by B1821's evaluator gives 291.4867, the run's value, and the least
-    of a 5 × 5 grid around it. No finding.
+    of a 5 × 5 grid around it. No finding. *The referee's two scripts, `node_pulls.py` and `node_scan.py`, read the refined census from a folder that is not shared; its files are
+    pinned by `scripts/census/REFINED_CENSUS_MANIFEST.json` (the builder, M162, 2026-12-25).*
 - cc (main), 2026-10-31. **0 of 19.**
 
 ## 1. The question (the preregistration, in full in `PREREGISTRATION.md`)

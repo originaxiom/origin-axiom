@@ -21,6 +21,7 @@ exist on any branch" may be written only with this tool's output beside it.
 THIS INSTRUMENT REPORTS PRESENCE; IT NEVER DECIDES RELEVANCE. A hit is a place to look, not a bank.
 Run `git fetch --all` first: an un-fetched remote is a population you have not enumerated.
 """
+import concurrent.futures
 import pathlib
 import subprocess
 import sys
@@ -46,13 +47,47 @@ def heads():
     return res
 
 
+# CHANGED 2026-12-25 (main's M162): the sweep ran `git grep` over the whole tree of every head, and most heads hold the same
+# files, so each file was read once for every head that holds it. Now each different file is read once, by the same `git grep`, and
+# every head that holds it is given the answer. The answers are the same, line for line: tests/test_absence_sweep_m162.py holds the
+# two ways side by side, and a run of both on all heads is kept with the builder's hand-over of that day.
+_TREES = {}                                                # a head's commit -> [(blob, or "" for what git grep does not read; path)]
+CHUNK, JOBS = 6000, 4                                      # files asked about in one command; commands at a time
+
+
+def _tree(sha):
+    if sha not in _TREES:
+        out = []
+        for line in _git("ls-tree", "-r", sha).splitlines():
+            meta, path = line.split("\t", 1)
+            mode, _, blob = meta.split(" ")
+            out.append((blob if mode.startswith("100") else "", path))      # a link or a submodule has a name and no text of its own
+        _TREES[sha] = out
+    return _TREES[sha]
+
+
+def _hits(term, flag, blobs):
+    """which of these files hold the term"""
+    blobs = sorted(blobs)
+
+    def ask(some):
+        r = subprocess.run(["git", "grep", "-l", "-I", "-i", flag, "-e", term, *some, "--"], cwd=str(ROOT), capture_output=True, text=True)
+        if r.returncode not in (0, 1):                     # 1: none holds it. Anything else is no answer, and must not read as ABSENT
+            raise RuntimeError("git grep failed: " + r.stderr.strip()[:300])
+        return r.stdout.split()
+    with concurrent.futures.ThreadPoolExecutor(JOBS) as pool:
+        return {b for got in pool.map(ask, [blobs[i:i + CHUNK] for i in range(0, len(blobs), CHUNK)]) for b in got}
+
+
 def sweep(term, regex=False):
     """Returns a dict: per-head content/filename hits, deleted-in-history hits, working-tree hits."""
     flag = "-E" if regex else "-F"
     report = {"term": term, "heads": [], "deleted": [], "worktree": []}
-    for name, sha in heads():
-        content = [l for l in _git("grep", "-l", "-I", "-i", flag, "-e", term, sha, "--").splitlines()]
-        names = [l for l in _git("ls-tree", "-r", "--name-only", sha).splitlines() if _match(term, l, regex)]
+    every = heads()
+    hits = _hits(term, flag, {b for _, sha in every for b, _ in _tree(sha) if b})
+    for name, sha in every:
+        content = ["%s:%s" % (sha, p) for b, p in _tree(sha) if b in hits]
+        names = [p for _, p in _tree(sha) if _match(term, p, regex)]
         report["heads"].append({"head": name, "sha": sha, "content": content, "filenames": names})
     # files whose PATH matches and that were deleted somewhere in history (any ref)
     report["deleted"] = sorted({d for d in _deleted_paths() if d and _match(term, d, regex)})

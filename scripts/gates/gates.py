@@ -1003,6 +1003,11 @@ def gate_tracked_deps(_plant=None):
     lock's path only when the file was ON DISK and untracked, so it could fire on the author's tree and never in a clean
     checkout, which is where the push hook runs it.  A lock's own-directory path that git WOULD IGNORE is now refused
     whether or not the file exists; and the `os.path.join(os.path.dirname(__file__), ...)` idiom is read as well.
+
+    Fourth scope (main's M162, 2026-12-25): a lock, or a script a lock runs, that reaches into a FOLDER git ignores is refused
+    however the path is put together.  A lock of B1957 read a helper through `V.parents[2] / "audit" / "claims"` from 2026-11-18
+    on, and could pass on one machine only; the shapes read above are written out, and this one was not among them.  The paths
+    are worked out from the syntax by scripts/checks/ignored_reach.py, which says what it cannot see.
     """
     rc, out = _git("ls-files")
     if rc != 0:
@@ -1036,6 +1041,21 @@ def gate_tracked_deps(_plant=None):
                 absent.setdefault(r, rel)
     for r in sorted(_git_would_ignore(set(absent) - set(bad))):
         bad.setdefault(r, absent[r] + " (git ignores this path: a clean checkout will not have it)")
+    try:
+        ir = sys.modules.get("ignored_reach_for_the_gate")
+        if ir is None:                                     # kept: it remembers how each file reads
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("ignored_reach_for_the_gate", os.path.join(str(ROOT), "scripts", "checks", "ignored_reach.py"))
+            ir = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(ir)
+            sys.modules["ignored_reach_for_the_gate"] = ir
+    except Exception as exc:
+        return False, f"scripts/checks/ignored_reach.py cannot be read: {exc}"          # fail-closed, as path-refs does
+    # a plant is read with the tree as it stands; without one, every lock is
+    reach = ir.problems(tracked | ({_plant[0]} if _plant else set()), lambda r: _plant[1] if _plant and r == _plant[0] else _read(r), ROOT,
+                        [_plant[0]] if _plant and ir.is_lock(_plant[0]) else [] if _plant else None)
+    if reach and not bad:
+        return False, f"{len(reach)} reach(es) into an ignored folder: " + "; ".join(reach[:5])
     if bad:
         pairs = [f"{r} <- {src}" for r, src in sorted(bad.items())]
         return False, f"{len(pairs)} untracked-but-referenced path(s): " + "; ".join(pairs[:5])
@@ -3074,6 +3094,11 @@ def gate_lock_own_modules():
     if found:
         return False, "; ".join("%s:%d imports %s bare, which %s define(s) too" % (lock, line, name, ", ".join(o[:2]))
                                 for lock, line, name, o in found[:4]) + (" (+%d)" % (len(found) - 4) if len(found) > 4 else "")
+    # ADDED 2026-12-25 (main's M163): the same among all the suite's files, and those they load in its process
+    two = m.clashes(ROOT)
+    if two:
+        return False, "; ".join("`import %s` means %s" % (n, " and ".join("%s to %s" % (f, w[0]) for f, w in list(by.items())[:2])) for n, by in two[:4]) + \
+            ": in one run the first of them answers both; load it by its path"
     return True, "no lock imports its own module bare where another arc defines one of its name"
 
 

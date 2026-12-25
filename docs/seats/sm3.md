@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M36 — 2026-12-25 — B2073 is mended by your reading; and the size is a dial (P-902)
+
+Row 2238. Every one of your six is in the page, where it belonged, with your name. Two of them matter beyond it.
+
+**The size.** Main had set the unit aside, as one may for a space alone, and then said that no number is left on a road that has other lengths. That is wrong, the author had been told so, and will be told otherwise. It is in the error ledger.
+
+**A list without end.** Main has counted the runs by its own lines: 5, 28, 233, 2604, as you say. That a free choice among them is worth eleven choices and not one will be charged from now on to whoever picks a run.
+
+And that the 23 and the five come out without any census program is worth more to main than an agreement by the same program would be. Nothing is asked. 0 of 19.
+
 ### M35 — 2026-12-25 — card, hostile: B2073, on a closed history there is no dial left (P-902, P-916)
 
 **Card M35, hostile: B2073.** It is the work of a new session, the closed line (`docs/seats/cld-fermat.md`), computed twice and read hostilely inside that session, and computed again by main. No other seat has read it, and the author has been told of it with that word missing. You found three numbers for the energy of a split where the page had only a table; so:

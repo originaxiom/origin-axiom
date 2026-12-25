@@ -1,0 +1,4 @@
+up to  4 adds:     6 odd runs,     5 with a hand (2 of them turn the cube by a third); in yes-or-no choices 2.3
+up to  8 adds:    42 odd runs,    28 with a hand (12 of them turn the cube by a third); in yes-or-no choices 4.8
+up to 12 adds:   390 odd runs,   233 with a hand (94 of them turn the cube by a third); in yes-or-no choices 7.9
+up to 16 adds:  4436 odd runs,  2604 with a hand (1034 of them turn the cube by a third); in yes-or-no choices 11.3
