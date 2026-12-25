@@ -1,0 +1,86 @@
+FFFFF: volume 4.6860, 40 motions of N onto itself, the one that moves nothing among them
+   4 x  turns space over,           order 10   on the plane of the two waves: trace -1.62, determinant  1   fixed points: 2, traces on space-time there: 1.618 1.618, minus half the sum -1.62
+   4 x  turns space over,           order 10   on the plane of the two waves: trace  0.62, determinant  1   fixed points: 2, traces on space-time there: -0.618 -0.618, minus half the sum 0.62
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   10 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order 10   on the plane of the two waves: trace -1.62, determinant  1
+   2 x  keeps the sense of space,   order 10   on the plane of the two waves: trace  0.62, determinant  1
+   10 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  5   on the plane of the two waves: trace -1.62, determinant  1
+   2 x  keeps the sense of space,   order  5   on the plane of the two waves: trace  0.62, determinant  1
+LFLFLF: volume 5.3335, 24 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   6 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   4 x  turns space over,           order  6   on the plane of the two waves: trace -1.00, determinant  1   fixed points: 2, traces on space-time there: 1 1, minus half the sum -1.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   6 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  3   on the plane of the two waves: trace -1.00, determinant  1
+   2 x  keeps the sense of space,   order  6   on the plane of the two waves: trace -1.00, determinant  1
+LLFLFLF: volume 6.3122, 8 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   2 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+LLFFFFF: volume 6.6086, 8 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   2 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+LLLLFLFLF: volume 6.9118, 8 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   2 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+LFFLFFF: volume 7.4335, 8 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   2 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+LLFLLFLF: volume 7.5177, 8 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   2 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+LFLLFFFF: volume 9.0808, 4 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+LLFLFFFF: volume 9.0808, 4 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+FFFFFFF: volume 9.8823, 56 motions of N onto itself, the one that moves nothing among them
+   4 x  turns space over,           order 14   on the plane of the two waves: trace -0.45, determinant  1   fixed points: 2, traces on space-time there: 0.445 0.445, minus half the sum -0.45
+   4 x  turns space over,           order 14   on the plane of the two waves: trace -1.80, determinant  1   fixed points: 2, traces on space-time there: 1.802 1.802, minus half the sum -1.80
+   4 x  turns space over,           order 14   on the plane of the two waves: trace  1.25, determinant  1   fixed points: 2, traces on space-time there: -1.247 -1.247, minus half the sum 1.25
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   14 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order 14   on the plane of the two waves: trace -0.45, determinant  1
+   2 x  keeps the sense of space,   order 14   on the plane of the two waves: trace -1.80, determinant  1
+   2 x  keeps the sense of space,   order 14   on the plane of the two waves: trace  1.25, determinant  1
+   14 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  7   on the plane of the two waves: trace -0.45, determinant  1
+   2 x  keeps the sense of space,   order  7   on the plane of the two waves: trace -1.80, determinant  1
+   2 x  keeps the sense of space,   order  7   on the plane of the two waves: trace  1.25, determinant  1
+LFLFLFFF: volume 10.4547, 8 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   2 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1
+LFFFFFFF: volume 11.4049, 8 motions of N onto itself, the one that moves nothing among them
+   2 x  turns space over,           order  2   on the plane of the two waves: trace  2.00, determinant  1   fixed points: 2, traces on space-time there: -2 -2, minus half the sum 2.00
+   2 x  turns space over,           order  4   on the plane of the two waves: trace  0.00, determinant -1   fixed points: 2, traces on space-time there: 0 0, minus half the sum 0.00
+   1 x  keeps the sense of space,   order  1   on the plane of the two waves: trace  2.00, determinant  1
+   2 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  0.00, determinant -1
+   1 x  keeps the sense of space,   order  2   on the plane of the two waves: trace  2.00, determinant  1

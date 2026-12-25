@@ -1,0 +1,3 @@
+LLFLFLF    greatest c 0.1340 = 0.98 of 1/(3 sqrt6);  W of that wave 1.2984, the bound 0.1551;  c is 0.86 of its bound
+LLFFFFF    greatest c 0.1339 = 0.98 of 1/(3 sqrt6);  W of that wave 1.4505, the bound 0.1639;  c is 0.82 of its bound
+LFLFLF     greatest c 0.1211 = 0.89 of 1/(3 sqrt6);  W of that wave 1.1113, the bound 0.1435;  c is 0.84 of its bound

@@ -1,0 +1,10 @@
+The second program (K10/second/main.py), unchanged, run by the reader on the four histories that its page does not have; its finest setting with plane waves, and its point sources.  Six places are kept.
+run        volume     waves used        A          B          3 beta - alpha, up to sign
+LFLLFFFF   9.080799   plane 1200       0.100805   0.032197   1.29552
+LFLLFFFF   9.080799   point 1000       0.100805   0.032197   1.29551
+LLFLFFFF   9.080799   plane 1200       0.100805   0.032197   1.29552
+LLFLFFFF   9.080799   point 1000       0.100805   0.032197   1.29551
+LFLFLFFF   10.454666   plane 1200       0.092230   0.035623   3.14159
+LFLFLFFF   10.454666   point 1000       0.092230   0.035623   3.14159
+LFFFFFFF   11.404930   plane 1200       0.045000   0.044928   0.00000
+LFFFFFFF   11.404930   point 1000       0.045001   0.044928   0.00000

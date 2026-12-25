@@ -1,0 +1,7 @@
+run         V two-sided   two waves, the third a hundred times worse   A        B        angle 3 beta - alpha, up to sign
+FFFFF       4.6860       True                                         0.0000   0.0000   -
+LFLFLF      5.3335       True                                         0.1211   0.0000   -
+LLFLFLF     6.3122       True                                         0.1081   0.0260   0.000
+LFFLFFF     7.4335       True                                         0.0254   0.1141   3.142
+LFLLFFFF    9.0808       True                                         0.1008   0.0322   1.296
+LLFLFFFF    9.0808       True                                         0.1008   0.0322   1.296
