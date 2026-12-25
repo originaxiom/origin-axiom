@@ -1,0 +1,15 @@
+ways to couple three tensors on a strand: 14, and 20 without the mirror: True
+one strand, no symmetry, a scalar with a bending in it: nine places of nine: True
+the same with the scalar along the size: five: True
+three ticks: one strand and any scalar 9, scalar along the size 5, the same on all three strands 8: True; (9, 5, 8)
+a run done 3 times, scalar along the size, all 20 terms with up to two differences on each: diagonal, rank 3: True; 108 terms
+the same with a bending in the scalar: places of nine: True; (the fourteen, every one with differences) = (6, 9); the expectation had said 7 and 9 for both
+a run done 5 times, scalar along the size, all 20 terms with up to two differences on each: diagonal, rank 3: True; 108 terms
+the same with a bending in the scalar: places of nine: True; (the fourteen, every one with differences) = (4, 7); the expectation had said 7 and 9 for both
+a run done 7 times, scalar along the size, all 20 terms with up to two differences on each: diagonal, rank 3: True; 108 terms
+the same with a bending in the scalar: places of nine: True; (the fourteen, every one with differences) = (4, 7); the expectation had said 7 and 9 for both
+ten numbers of quarks: free with nine places, and with the seven of a fifth power: True; (10, 10)
+weights of the 24 at the first point 5, 5, 5 and at the second 1, -1, -5: True
+four numbers of a boson even and three odd do not cancel at a point: True; 25/6, an eighth of it at each
+the forces' own terms: with no 24 they are alike, with one two numbers, with two three: True
+d and e: one number with no 24, two with one: True
