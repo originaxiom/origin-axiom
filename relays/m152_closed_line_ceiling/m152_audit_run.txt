@@ -1,0 +1,56 @@
+
+==============================================================================
+TEST 1: SU(5) P_{3+2} PARITIES, B2074 DOUBLING, AND P-912 RANK-2 BUNDLE
+==============================================================================
+Adjoint 24 under P_{3+2}: 12 even (G_SM: 8+3+1), 12 odd (X,Y)
+Lambda^even P=+1 (8 states, zero modes of Psi_+): {'nu^c (1)': 1, 'u^c (3bar,1)': 3, 'e^c (1,1)': 1, 'd^c (3bar,1)': 3}
+Lambda^even P=-1 (8 states, zero modes of Psi_-): {'Q (3,2)': 6, 'L (1,2)': 2}
+H_- (5_H with overall h=-1) total h-parities: [-1, -1, -1, 1, 1] (H_3 odd, H_2 even)
+SU(5) invariance errors (B2074 doubling): O_u=1.12e-14, O_d=6.78e-15, O_e=5.69e-15
+VERIFIED: Under B2074 doubling (Psi_+ (+) Psi_-), O_d = 10_- 5bar_+ 5bar_H* (gives Q d^c H_2*)
+          and O_e = 10_+ 5bar_- 5bar_H* (gives L e^c H_2*) are INDEPENDENT SU(5) bulk operators!
+          => kappa_d and kappa_e are INDEPENDENT even in the 7D bulk (m_b / m_tau is NOT fixed!).
+VERIFIED (P-912 trap): Antisymmetric rho_2 invariant contracted with symmetric N''(v) on 10*10*5_H = 5.94e-14 (IDENTICALLY ZERO!)
+VERIFIED: theta_bar_QCD = theta_bare + 3*arg(kappa_u * kappa_d) is rephasing-invariant (err=0.00e+00)
+
+==============================================================================
+TEST 2: 4D SPECIAL POINTS (T, Th), theta-TERM T-PARITY, AND 5D STRAND YUKAWA RANK
+==============================================================================
+VERIFIED: Tr(F Ftilde) delta^(3)(y-p_*) is STRICTLY T-EVEN (ratio = 1.000000000000)
+VERIFIED: At Fix(T) special points (disjoint from Fix(h)), stabilizer {1, T} acts by I_5 -> gauge group SU(5).
+          At Fix(Th) special points (B2084 §2), stabilizer {1, Th} acts by P_{3+2} -> gauge group G_SM!
+Sym^2(R^3) on 5D h-strand under h=diag(+1,-1,-1): h-parities = [1, 1, 1, 1, -1, -1] (4 even, 2 odd)
+VERIFIED: On a single 5D h-strand, there are 20 linearly independent SO(2)_perp cubic Yukawa invariants
+          (14 O(2)_perp parity-even) PER sector (u, d, e)!
+Rank of 1-strand Yukawa map -> 3x3 matrix Y_IJ (exact trace e1 + 2 trace-free bending waves):
+  O(2)_perp parity-even (14 couplings): rank = 9 / 9
+  SO(2)_perp full (20 couplings):       rank = 9 / 9
+VERIFIED: Even on ONE 5D h-strand with exact (trace + 2 trace-free) waves, unforbidden O(2)_perp
+          strand Yukawa couplings span the FULL 9-dim space of arbitrary 3x3 matrices Y_u, Y_d, Y_e!
+
+==============================================================================
+TEST 3: HAAR UNITARY BASIS-SCRAMBLING (GUARDRAIL 3) & EXACT JACOBIAN RANKS (19 SM PARAMS)
+==============================================================================
+Guardrail 3 Haar basis-scrambling invariance of 13 flavor observables: max_err = 2.66e-15
+Raw SM flavor rank: 13/13 flavor observables (14/14 incl. arg det Yu Yd) -> 0 fixed
+Plain SU(5) flavor rank (Yu=Yu^T, Ye=Yd^T): 10/13 flavor (11/14 incl. arg det) -> 3 fixed (m_d/m_e, m_s/m_mu, m_b/m_tau)
+Plain SU(5) FULL 19-param rank (UV scale):            14/19 free -> 5 of 19 FIXED
+Plain SU(5) FULL 19-param rank (1-loop RG, M_GUT free): 15/19 free -> 4 of 19 FIXED
+Found B2084 real self-returning unit vector v_hat = [-0.36412   0.639673  0.676931] (tangential grad err = 1.59e-16)
+B2084 bulk-only (real discrete v_hat): ratios = (0.5164, 0.6604) IDENTICAL in u, d, e;
+  V_CKM = I_3 (|V_us|=2.48e-16, |V_cb|=5.24e-16, |V_ub|=3.38e-16, J=1.34e-47)
+B2084 bulk-only + B2074 doubling (real v_hat): 3/13 flavor free (y_t, y_b, y_tau),
+  4/14 incl. arg det(Yu Yd) (proves theta_bar is FREE even without 4D special-point theta_bare!)
+B2084 complex-v theorem VERIFIED: N''(v) and N''(v^*)=N''(v)^* STILL force identical singular-value ratios
+  across u, d, e (max diff < 1e-15), while giving symmetric unitary V_CKM with
+  |V_us|=0.8169, |V_cb|=0.4963, |V_ub|=0.5223, J=4.5517e-02!
+Board E14 (3 literal copies of B2083) + B2074 doubling, bulk-only: Yu, Yd, Ye are 3 arbitrary
+  3x3 matrices => 13/13 flavor + theta_bar FREE even in bulk -> ONLY 2 gauge ratios (or 1 w/ RG) fixed!
+
+==============================================================================
+TEST 4: DIMENSIONAL ANALYSIS / UNIT-SCALING INVARIANCE (GUARDRAIL 5)
+==============================================================================
+Under L -> 3.7*L with g_4 fixed (err=0.00e+00): v_EW scales by 0.270270 (= 1/3.7)
+VERIFIED: Even if v_EW * L were fixed discretely, free L makes v_EW strictly FREE (1-for-1 trade).
+
+ALL M152 STANDALONE VERIFICATION CHECKS PASSED (< 1e-12).
