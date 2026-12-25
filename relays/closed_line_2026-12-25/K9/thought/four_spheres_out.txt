@@ -1,0 +1,6 @@
+ways to fill up the four spheres to a lattice that is its own dual: 3; each has words of two halves, of square -1: True
+vectors of square -1 in each: [8] (the lattice of four plain axes has 8)
+vectors of square -2 over four plain axes: 24, the roots of SO(8)
+SU(3) has room: True; SU(4): True; SU(5): False
+SU(3) and beside it SU(2), with no crossing: False
+SU(5) would need a lattice of volume 5, which is no square: 5 = index x index is impossible in a lattice that is its own dual

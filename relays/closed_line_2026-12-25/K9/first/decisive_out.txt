@@ -1,0 +1,48 @@
+DECISIVE: no field along the history, N things, the D (up to 2 N + 6) in which matter stands:
+   N =  1: none
+   N =  2: none
+   N =  3: none
+   N =  4: [4, 8, 12]
+   N =  5: [4]
+   N =  6: [4, 8, 12, 16]
+   N =  7: [4, 8]
+   N =  8: [4, 8, 12, 16, 20]
+   N =  9: [4, 8, 12]
+   N = 10: [4, 8, 12, 16, 20, 24]
+   N = 11: [4, 8, 12, 16]
+   N = 12: [4, 8, 12, 16, 20, 24, 28]
+   N = 13: [4, 8, 12, 16, 20]
+   N = 14: [4, 8, 12, 16, 20, 24, 28, 32]
+   N = 15: [4, 8, 12, 16, 20, 24]
+   N = 16: [4, 8, 12, 16, 20, 24, 28, 32, 36]
+DECISIVE: exactly one D for N = [5], and it is [[4]]
+DECISIVE: four dimensions, no axis, T with k minus signs: the k that stand:
+   N =  1: none
+   N =  2: none
+   N =  3: none
+   N =  4: [0, 2, 4]
+   N =  5: [0]
+   N =  6: [0, 2, 4, 6]
+   N =  7: [0, 2]
+   N =  8: [0, 2, 4, 6, 8]
+   N =  9: [0, 2, 4]
+   N = 10: [0, 2, 4, 6, 8, 10]
+   N = 11: [0, 2, 4, 6]
+   N = 12: [0, 2, 4, 6, 8, 10, 12]
+   N = 13: [0, 2, 4, 6, 8]
+   N = 14: [0, 2, 4, 6, 8, 10, 12, 14]
+   N = 15: [0, 2, 4, 6, 8, 10]
+   N = 16: [0, 2, 4, 6, 8, 10, 12, 14, 16]
+DECISIVE: exactly one field for N = [5], and it has [[0]] minus signs
+own levels of runs, the first: [5, 13, 17, 25, 29, 37, 41, 53, 61, 65, 85, 101, 113, 125]
+DECISIVE: the run's own motion j -> r j on the N places of its own level, four dimensions, over all N-th roots that make its determinant 1:
+   N =  5: cycles 1 and 1 of length 4; roots that stand: none
+   N = 13: cycles 1 and 3 of length 4; roots that stand: none
+   N = 17: cycles 1 and 4 of length 4; roots that stand: [0]
+   N = 25: cycles 1 and 6 of length 4; roots that stand: [0] (only the real one tried)
+   N = 29: cycles 1 and 7 of length 4; roots that stand: [0] (only the real one tried)
+   N = 37: cycles 1 and 9 of length 4; roots that stand: [0] (only the real one tried)
+   N = 41: cycles 1 and 10 of length 4; roots that stand: [0] (only the real one tried)
+DECISIVE: it cannot stand at N = [5, 13], and stands at N = [17, 25, 29, 37, 41]
+DECISIVE: matter of five things on the nine rigid spaces, own levels [325, 1445, 485, 901, 1157, 2117, 4901, 1765, 1765]: no field stands and nothing else, on 9 of 9
+DECISIVE: all as stated: yes
