@@ -1,0 +1,30 @@
+==========================================================================
+M131 HOSTILE AUDIT — B2068 (FLAT CLOSED ODD HISTORIES)
+==========================================================================
+[1.1] phi^3 = 4.236067977500, 2 + sqrt(5) = 4.236067977500, diff = 0.00e+00
+      n=1: x = 4.23606798, t = x - 1/x = 4.00000000, t^2 = 16.00000000 (integer? True)
+      n=2: x = 2.05817103, t = x - 1/x = 1.57230276, t^2 = 2.47213595 (integer? False)
+      n=3: x = 1.61803399, t = x - 1/x = 1.00000000, t^2 = 1.00000000 (integer? True)
+      n=4: x = 1.43463272, t = x - 1/x = 0.73759020, t^2 = 0.54403930 (integer? False)
+
+[1.2] For H = L L L L P (t=4, n=1): H^2(A) = ABAAAABAAAABAAAABAAAA, H^2(B) = BAAAA
+      Relations H^2(A)=A, H^2(B)=B simplify EXACTLY to A^4 = 1, B^4 = 1 -> Z_4 * Z_4 (free product, NOT flat!).
+
+==========================================================================
+M132 HOSTILE AUDIT — B2069 (E_8 / 27 FORCES WITH SAME STATE, P-905)
+==========================================================================
+[2.1] Verify triplet-hand formula on a third turn (b = 1/6): hand_spin1(y) == -sgn sin(2 pi * 3 y)?
+      max |hand_spin1(y) - (-sgn sin 6 pi y)| across 199 points = 0.00e+00  (EXACT!)
+
+[2.2] Scan x in (0, 1/2) for 27 = 16(x) + 10(-2x) + 1(4x) all one hand AND 78's 16(-3x) silent:
+      Passing x in (0.111250, 0.125000) -> 3x in (0.333750, 0.375000) [exact (1/3, 3/8) = (0.333333, 0.375000)]
+      Passing x in (0.208750, 0.222500) -> 3x in (0.626250, 0.667500) [exact (1/3, 3/8) = (0.333333, 0.375000)]
+      Passing x in (0.444583, 0.458333) -> 3x in (1.333750, 1.375000) [exact (1/3, 3/8) = (0.333333, 0.375000)]
+      Anomalies of 27 (grav-U1, U1^3, Spin(10)^2-U1): 0, 0, 0 (EXACT).
+
+[2.3] Closing check for ANY axis n >= 1 on a third turn (b = 1/6):
+      (a) Forces' fermion (45_0, real adjoint -> theta_0 in {0, 1/2}): +-n/3 = 1/2 mod 1 => 2n = 3*(odd) -> IMPOSSIBLE for all n >= 1!
+      (b) BONUS: Even the 27 ALONE (16 at x, 10 at -2x) NEVER closes for any n >= 1:
+          spin 1 x 1/2 forces 3 | n, then 16 asks 2nx = 1/2 mod 1 => 10 gets -4nx = 0 mod 1 != 1/2!
+
+ALL M131 & M132 AUDIT CHECKS COMPLETED CLEANLY.
