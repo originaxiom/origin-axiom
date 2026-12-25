@@ -5,8 +5,8 @@
 
 # The closed-door map (generated)
 
-**868 recorded closures — of which 692 are CLASSIFIED by mechanism and
-176 are merely ROUTED**, carrying an authored NEGATIVE verdict but no read of the
+**869 recorded closures — of which 692 are CLASSIFIED by mechanism and
+177 are merely ROUTED**, carrying an authored NEGATIVE verdict but no read of the
 arc yet: their `kill_form`, `fact_computed` and revival fields are deliberately UNSET
 rather than guessed (B836). Indexed by the mechanism that shut them rather than by arc
 number. A programme whose firewall works is mostly negatives; this is the shape of them.
@@ -14,7 +14,7 @@ number. A programme whose firewall works is mostly negatives; this is the shape 
 | mechanism | doors | facts not computed |
 |---|---|---|
 | `“other”` | 359 | 343 |
-| `“unrouted-unclassified”` | 176 | 176 |
+| `“unrouted-unclassified”` | 177 | 177 |
 | `“kind-mismatch”` | 51 | 4 |
 | `“genericity”` | 38 | 1 |
 | `“no-landing-site”` | 30 | 1 |
@@ -143,7 +143,7 @@ number. A programme whose firewall works is mostly negatives; this is the shape 
 | `“Sealed (fa25925fc) and run once (64a2a3d4e): least chi2_ten 291.4 against 23.21 (fresh 291.5; an independent scan of every stored node agrees); the six alone reach 1.36 and the four alone 0.35, never together (the CKM clause fails rigorously); K's C_ten -197 (bits_CKM -194). NOT FOUND within the census's reach; nothing excluded beyond it.”` | 1 |  |
 | `“Sealed (c70b356f0) and run once (output committed unread at 1d218f158): P1 holds (least chi2_six 4.61 at delta 0.15, apex 162, (2/5, 4/5)), but 2.43% of 10^6 random hierarchies are as low once apex, line, reading, c and the level are re-made per target (r97.5 2.46% > 1%); D FAILS -- the 23 levels' look-elsewhere costs the screen. NEGATIVE as sealed; the small-cut ansatz end retired.”` | 1 |  |
 
-## Closures whose discriminating fact was not computed (538)
+## Closures whose discriminating fact was not computed (539)
 
 The standing rule is that a negative is only as sound as the in-sandbox computation of
 its discriminating fact. **B799 resolved all of these** — see `frontier/B799_uncomputed_doors/`.
@@ -688,3 +688,4 @@ its discriminating fact. **B799 resolved all of these** — see `frontier/B799_u
 | `B2049` | “That within frame C's coupling the leptons get the hierarchy of their own that the data show, by B1949's lepto” | `“unrouted-unclassified”` |
 | `B2059` | “That with the common point as the internal bundle of the seven-dimensional gauge multiplet, and the gauge grou” | `“unrouted-unclassified”` |
 | `B2066` | “That on the least closed history with room for it the energy of the line's own fields, at one loop, puts the s” | `“unrouted-unclassified”` |
+| `B2086` | “That a law on a closed odd history, with the half-turn for the split and every term in it that nothing on the ” | `“unrouted-unclassified”` |

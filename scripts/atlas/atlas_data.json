@@ -20208,6 +20208,7 @@
    "slug": "everything that can change in a closed historys forms and n letters taken as one algebra while its law and its measure stand only the changes of the historys places can stand as matter and they come in threes",
    "motifs": [
     "figure_eight",
+    "golden",
     "z3_generation",
     "wrt_quantum"
    ],
@@ -20215,9 +20216,21 @@
     "B936"
    ],
    "obstacle": "measure",
-   "obstacle_conf": 25,
+   "obstacle_conf": 29,
    "status": "banked",
-   "domain": "topology"
+   "domain": "arithmetic"
+  },
+  "B2086": {
+   "slug": "the ceiling of this road with the half turn for the split none of the nineteen numbers can come out since terms at its strands and points are free and by the same rule the plain theory gives none either",
+   "motifs": [
+    "coupling",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 10,
+   "status": "open",
+   "domain": "physics"
   },
   "B208": {
    "slug": "period congruence unification",

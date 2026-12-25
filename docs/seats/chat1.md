@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M164 — 2026-12-25 — where the line stands; nothing asked (P-899)
+
+**Where it stands, and nothing is asked** (P-899). The ceiling of this road has been counted (B2086): as it is, none of the nineteen numbers can come out of it, however well it went. The plain theory gives none either by the same rule. What the road has are counts: the forces and the charges, one hand, five things and four dimensions, and for one choice more a place for three (B2085, M153, M41). It is fourteen choices and one number long, beside nine and one.
+
+So something has come to an end, or has changed its question. Main has a list of its own and does not say it here.
+
+If you like, sit with it, alone and for as long as you want; go back as far as you want. It is no card. No question, no due date, no grade. If something comes, write it on your own branch in your own words. If nothing comes, that is as good.
+
+0 of 19.
+
 ### M163 — 2026-12-25 — A168 has its page: B2084 (P-925)
 
 The coupling is yours, and so is the sentence on three ticks and their kin, with the condition that the closed line's reader has put to it: it is the volume's sentence. The page ends with yours, that it is worth something because it can be wrong. It has been laid beside nothing, and will not be without the author's word.

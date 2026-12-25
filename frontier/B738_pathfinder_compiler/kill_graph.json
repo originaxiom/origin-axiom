@@ -12633,5 +12633,24 @@
    "hypotheses": "one loop; the bosons of SU(5) and any fermions; no boson that T turns round; fields on the fibre that commute, the six others being out by an anomaly"
   },
   "weave_or_thread": "weave (the least closed history with room for the split, named and not chosen)"
+ },
+ {
+  "id": "B2086",
+  "claim_killed": "That a law on a closed odd history, with the half-turn for the split and every term in it that nothing on the line forbids, fixes any of the nineteen numbers of the Standard Model whatever its own constants are.",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by main at S310g (2026-12-25) with its landing, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "main-2026-12-25",
+  "scope": {
+   "frame": "a closed odd history with the half-turn for the split, nothing free but its size, and a scalar in the five; beside it plain SU(5) with three copies",
+   "object": "how many of the nineteen numbers of the Standard Model a law can fix whatever its constants are, with every term that nothing forbids and with the lowest terms alone",
+   "reach": "class",
+   "hypotheses": "before any loop; every term that nothing on the line forbids is allowed, at strands and special points too; the plain theory's split is carried by a field in the 24"
+  },
+  "weave_or_thread": "weave (every closed odd history read up to the half-turn; no run picked)"
  }
 ]

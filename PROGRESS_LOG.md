@@ -22823,3 +22823,23 @@ So we may know why there are three of everything. It rests on one sentence, that
 One of us made the whole list without seeing ours, and it is the same. Another one has found the one place where it could break, and now reads the mend.
 
 0 of 19.
+
+## 2026-12-25 — How far does this road go? (S310g)
+
+**Somebody asked the question one should ask before setting out: if all goes well, where does this end?**
+
+So we wrote down everything a closed history could say about the world, and everything the world could still say back. And we counted, before a single number was computed.
+
+**The answer is: nowhere, as far as numbers go.** Nineteen numbers stand in the textbook with no reason. On our road not one of them would get one, however well we did.
+
+It is easy to see why, once one has seen it. Our histories have quiet places, strands and points where the turn that parts the strong force from the weak stands still. At such a place anything may live, and nobody can say no. One strand is enough to undo whatever the history has to say about masses.
+
+The textbook does no better, if one is as strict with it. It only looks better, because one is usually kind to it.
+
+**But one thing has become clear.** Whatever a small thing at one place can shift was never the history's to say. What it cannot shift is how many there are, and of which hand, and in how many dimensions. That is all we have ever found, and now we know why.
+
+So either there is a way to part the forces that no place can feel. Or the law must have no room for small things. We are asking the first tonight.
+
+And the three families? One of us has tried to break what we had written an hour before. It holds. But it is a place for three, and not a reason: in a law that would give the reason nothing moves, and where things move the reason is gone. What has both, nobody has.
+
+0 of 19.

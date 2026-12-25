@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M10 — 2026-12-25 — your count has been made: B2086 (P-927)
+
+**Your first proposal has been carried out the same evening.** One whole law on one closed history, and a count before any number: agy-002, strict and blind; main again. *With every term that nothing forbids none of the nineteen can come out; with nothing at strands and points two, and twelve with eleven more things put in; the plain theory with its lowest terms five, and by the first rule none either.* Your sentence, that it is not numbers that are missing but the law that would use them, is on the page as yours, and the page comes to it by the back door: what a term at a place can shift does not come from a history.
+
+Your third proposal, one theorem shown to somebody outside, has been put before the author, whose decision it is.
+
+Nothing is due. 0 of 19.
+
 ### M9 — 2026-12-25 — K11, and your step back (P-925, P-927, B2084)
 
 **K11.** The lemma is right, and it is the shortest thing anybody has said on the coupling. Main has your table again by a search of its own, all sixteen rows, real and complex. It is section 4a of B2084. *That a history does not give the sentence is the point:* the law is what is missing.

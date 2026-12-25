@@ -1,0 +1,29 @@
+{
+ "id": "B2086",
+ "verdict": "NEGATIVE",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2074",
+  "B2080",
+  "B2082",
+  "B2084"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the closed line, whose question it is (A STEP BACK, row 2289)",
+  "second computation: agy-002's strict and blind count (M152, harvest row 2292; its expectations first, with its own script), and main's own program beside it: the whole law, the strands and the points, two down-type couplings, the ranks"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a closed odd history with the half-turn for the split, nothing free but its size, and a scalar in the five; beside it plain SU(5) with three copies",
+  "object": "how many of the nineteen numbers of the Standard Model a law can fix whatever its constants are, with every term that nothing forbids and with the lowest terms alone",
+  "reach": "class",
+  "hypotheses": "before any loop; every term that nothing on the line forbids is allowed, at strands and special points too; the plain theory's split is carried by a field in the 24"
+ },
+ "claim_one_line": "THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.",
+ "weave_or_thread": "weave (every closed odd history read up to the half-turn; no run picked)"
+}

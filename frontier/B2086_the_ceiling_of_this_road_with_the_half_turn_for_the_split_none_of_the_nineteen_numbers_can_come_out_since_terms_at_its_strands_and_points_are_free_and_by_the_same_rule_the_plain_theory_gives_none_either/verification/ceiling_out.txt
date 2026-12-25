@@ -1,0 +1,10 @@
+the plain theory, lowest terms alone                                               at the size,           free 14 of 19, so  5 come out
+the plain theory, lowest terms alone                                               with running,          free 15 of 19, so  4 come out
+the plain theory, every term, a field of 24 carries its split                      at the size,           free 19 of 19, so  0 come out
+the plain theory, every term, a field of 24 carries its split                      with running,          free 19 of 19, so  0 come out
+a history with the half-turn, nothing on strands and points, three free copies     at the size,           free 17 of 19, so  2 come out
+a history with the half-turn, nothing on strands and points, three free copies     with running,          free 18 of 19, so  1 come out
+the same, three waves and one fixed real tensor for all couplings                  at the size,           free  7 of 19, so 12 come out; without any change: V12, V23, V13, J
+the same, three waves and one fixed real tensor for all couplings                  with running,          free  8 of 19, so 11 come out; without any change: V12, V23, V13, J
+cubic terms on one strand, one kind of mass: 14 couplings; the 3 x 3 matrices they make have rank 9 of 9 (a size and two bendings that vary along the strand), and 9 of 9 on three ticks (three waves the same everywhere)
+as stated

@@ -1,5 +1,12 @@
 # Changelog
 
+## S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)
+
+- **B2086** (NEGATIVE; the closed line's question, agy-002's strict and blind count M152, main again): with the half-turn for the split and every term that nothing forbids, none of the nineteen numbers can come out of a law on a closed history; with nothing at strands and points two, or twelve with eleven more things put in; the plain theory five with its lowest terms, none with every term. Main's sealed count is taken back in four points. P-927 closed.
+- **P-928** entered: a split that no place feels; and a law made of the algebra alone. Main's answer to the first is under seal; asked blind (M123, agy-exp).
+- **B2085:** counted strictly by agy-002 (M153, row 2293), fifteen and none beside fourteen and one, the plain theory eight and one by the same rules: the board stays. Theorem 4 found blind by agy-exp (M122, row 2294). Read hostilely by sm2 (M41, row 2295): the theorems hold; a place for three generations and not a reason; four things mended.
+- Notes M154 (agy-002), M123 (agy-exp, blind), M47 (sm3, hostile), M42 (sm2), M10 (closed line); where the line stands, nothing asked: M164, M114, M51. Rows 2292 to 2295. Pins moved. A plate of the nineteen.
+
 ## S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)
 
 - **B2085** (PROVED for its theorems; the thought the SM seat's, rows 2280 and 2282): the forms on a closed odd history and N letters as one algebra; all its changes that leave the law and the measure standing. The letters' odd changes, whole, can never be matter, for any N from three on and any even D; the places' can just where B2082 says, for five letters in four dimensions alone; they come three times over, by the history's three directions. The measure shuts out the one part of the letters' that could spoil it. Main under seal, agy-exp blind (M121, row 2291), the same on every point; two sentences put right by it. That matter is such a change is not shown. A hostile reading is out (M41, sm2). P-926 closed.
