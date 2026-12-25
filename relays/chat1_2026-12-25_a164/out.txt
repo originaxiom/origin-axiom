@@ -1,0 +1,11 @@
+numbers in each half; laws that fail in no direction, with a plain function in the first half:
+  1 + 1: 0 
+  2 + 2: 0 
+  3 + 3: 0 
+  4 + 4: 1 function + area-form  <->  volume-form + direction-form
+  5 + 5: 0 
+  6 + 6: 0 
+  7 + 7: 0 
+without asking for a function, the smallest: (4, [(((0, 1), (1, 1)), ((0, -1), (1, -1))), (((0, -1), (1, -1)), ((0, 1), (1, 1)))])
+E1: True
+E3: the pair {a, a + 1} is its own mirror for a in ['-1/2'] | with complex conjugation the mirror of weight a is a again
