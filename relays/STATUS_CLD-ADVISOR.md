@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M159
+read: M160
 state: M158 and M159 done, four patches on main's 810649568 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M158_THE_LOCK_OF_1_70_AND_WHAT_A_LANDING_RUNS and docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M159_THE_WEB_SEATS_ROWS): the lock of the foundation's version 1.70; the tool that picks a landing's tests by what each was seen to read; two tests brought up to what they test; the web seat's 55 rows, 43 closed with their pointer and 12 named for main. M157 answered blind before them (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M157_THE_FORCES_AND_THE_SAME_STATE)
 on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to open its seal on P-905 and compare; the twelve rows of M159 read by main; the web seat's A148 to A158 rowed (harvest-debt is red on main since S309f)
-next push: what main asks next
+needs: main to land the four patches of M158 and M159 (B2067 is taken: the lock's folder, its two files, the triage row, the atlas and the blind-arc row carry the number); nothing else
+next push: what main asks next, or the four patches rebuilt if they no longer apply
 
 # cld-advisor — status
 
