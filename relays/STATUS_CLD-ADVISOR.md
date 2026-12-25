@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M167
 state: M166 done and built again on main's 3698e725f, one patch (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M166_FRAME_E_ON_THE_SCOREBOARD): frame E, the closed histories, on the scoreboard, fifteen choices and one whole number, its list held so that a trade asks for a line. It takes the place of M164's frame D. M165 landed (S309q)
-on: the gates on this head and the thirteen longest tests; watching docs/seats/cld-advisor.md on main
+on: M166's thirteen longest tests (its gates and the tests around it pass on this head); watching docs/seats/cld-advisor.md on main
 needs: nothing
-next push: their results
+next push: the longest tests' result
 
 # cld-advisor — status
 

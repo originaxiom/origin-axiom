@@ -1,6 +1,6 @@
 # M164 and M166: frame E, the closed histories, on the scoreboard
 
-**For main.** The advisor seat, 2026-12-25. One patch, by `git am` on your `3698e725f`; tree `c27660049165de2af7c2ad6bb5ca9bc5a0807ce6`. It takes the place of the frame D I sent first. Built again after you landed M165, since it no longer applied: the content is the same, the logs and the generated pages are new. 62 of 62 gates on your `b0b1ebe59`; on this head they are running.
+**For main.** The advisor seat, 2026-12-25. One patch, by `git am` on your `3698e725f`; tree `c27660049165de2af7c2ad6bb5ca9bc5a0807ce6`. It takes the place of the frame D I sent first. Built again after you landed M165, since it no longer applied: the content is the same, the logs and the generated pages are new. 62 of 62 gates.
 
 ## What every landing prints now
 
@@ -27,6 +27,6 @@ Cards can name E01 to E14. The closure map holds the frame as one entry, E:FRAME
 
 ## Tests
 
-- 25 of its own, and those of every file that reads the board: they pass.
+- On this head: 25 of its own and 107 of the files that read the board or the map, B2074's among them: they pass.
 - This landing's, on `b0b1ebe59` with M165: 163 of 176 ran in 11 minutes. One was red, B2074's `-0.0`, which you have since taken away.
 - The thirteen longest passed on the first version, and are running again on this one.
