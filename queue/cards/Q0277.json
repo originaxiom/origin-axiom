@@ -5,7 +5,7 @@
  "commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c121_refile_q0271_bronze_moser_and_seeded_neck_asymptotics.md",
  "title": "High-precision 52-digit Bronze curved-Moser secular cancellation and explicitly seeded 5-term neck-spliced volume asymptotics across Golden, Silver, and Bronze (P-775, Q0030 computation split) (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-25T03:25:38Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 5314da062: RETURNED: the returning verdict's point holds (K9), as on Q0260. The computation stands to the last printed digit in both seats' own code, and the printed seeds mend what Q0030 was returned for. The effect names P-882, which is the listening line and frame C's covariance; nothing computed on this card limits anything it says. P-775 is borne on. Refile without P-882 in touches, effect and premises. Nothing else needs to change; a word on which terms the comparison without D_2 keeps would help a reader."
   }
  ],
  "claim_sha256": "c31ccd33c215cbaf96d4320f133269b9d6d37043f670b8914ef8ba93f5f7dd51"
