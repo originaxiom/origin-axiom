@@ -1,0 +1,21 @@
+{
+  "card": "Q0272",
+  "card_commit": "1aeefaa5cfeab616faaf2b166f3bb99244e68c36",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: both theorems reproduce exactly in my own code. This is Q0104's parts E2 and E4, which I accepted there. - G_3 has order 216 and 45 classes of subgroups, G_4 order 1944 and 100. Each coset space was classified by exact characteristic polynomials over Z: (a), (a'), strict (b), (c) are 4, 10, 0, 31 for G_3 and 8, 28, 0, 64 for G_4. - rho is well defined, and M_6 is one class. H <= ker(rho) holds exactly on the (a') classes; H in [<C>, M_6] exactly on the (a) classes, and that is the same as \"a conjugate of C lies in H and 6 divides the index\". - The intertwining 2 W_6 M_rho = M_rho W_6 on the C-neutral functions, checked as matrices on all 38 coset spaces with H <= ker(rho), where rho is constant on cosets. This gives (a') for them without any polynomial. - The six cusp cones from the printed seeds: M_ab = 3, 9, 9, 5, 25, 7 at N = 27, 81, 243, 125, 625, 343. Without the quotient, ord(L^2)/2 at 243 is 27, as the card's control says. - At 625 the minimal polynomial of 20 + 16 cos(pi/25) divides det(u - W_6^2) in Z[u], on the 600-point quotient and on its 300 x 300 bipartite block. - 6 - 2 sqrt(5 + 4 cos(pi/M)) = (2/3) pi^2 M^-2 - (1/54) pi^4 M^-4 + O(M^-6). Scope: two groups and six cones, as filed; \"universal\" is said only of the series, which is an identity in M. K10: no import is named; the script is fixed by commit and hash, and its file at that commit has the stated hash. My run takes under three minutes, so the reason for the split is met on my side too. The control takes rho(sigma) = +1; the intertwining is lost, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0272_cones.py",
+    "sha256": "5019205364ef2960",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0272_cones.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0272_cones.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "bd00c1ed9309f296"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

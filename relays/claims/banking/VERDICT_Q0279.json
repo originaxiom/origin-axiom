@@ -1,0 +1,21 @@
+{
+  "card": "Q0279",
+  "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the census reproduces exactly in my own code, in 17 seconds. This is Q0104's part E1, which I accepted there with a slower script. Method: the traces of W_6^m on H_0 and H_1 for m = 1 to 8, in exact integers. If S divides h, the quotient has degree |Fix(C)|, integer coefficients and power sums 2^-m tr_0 - tr_1; failure at any m proves (c). What passes is decided by exact characteristic polynomials over Z. - Mod 9: 24 orbits, all (c). - B2017's 41 orbits: 6 mod 27 (above 1200 points), 14 mod 49 (1200 to 2400) and 21 mod 49 (above 2400). |Fix(C)| is 0 or 1 on each, and all are (c). - Mod 81: 489 orbits over all 531,441 points; 6 (a), 12 (a'), 471 (c), of which 63 have more than 2400 points and 408 fewer. No strict (b) at any of the four levels. - The 18 halving orbits match the card's list entry by entry: representative, size, d_0, d_1, |Fix(C)|, leaf and category. Six (a) of size 648 on k = 0 and 54; three (a') of size 648 on k = 27; nine (a') of size 216 on k = 9, 36 and 63. - All 18 lie in 3 | x, y, z, and 15 lie off k = 0. The nine of size 216 each reduce mod 27 onto a whole 24-point orbit, (c), on k = 9. Scope: four levels, as filed. That the halving at 81 stays in the 3-adic core is a fact of this census and not claimed beyond it. K10: no import is named; the script's file at the commit has the stated hash. The control replaces x^2 - 9 by x^2 - 4; the six (a) orbits are lost, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0279_census.py",
+    "sha256": "d36752709719b028",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0279_census.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0279_census.py --control"
+  },
+  "decisive": {
+    "lines": 3,
+    "sha256": "2fa9f2afccbf3bdd"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

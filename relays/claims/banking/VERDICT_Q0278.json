@@ -1,0 +1,21 @@
+{
+  "card": "Q0278",
+  "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: the theorem reproduces in full; one printed number is wrong. What is wrong. In \"what would make it fail\" the card says that perturbing 180361 to 180360 \"collapses tau_+ nullity from 18 to 0\". The nullity of g_new(S_243/4) on the 513-dimensional tau_+ block is 36. This is exact: 4^18 g_new(u/4) divides the characteristic polynomial of the tau_+ block twice and that of the tau_- block not at all, and the kernel mod a 61-bit prime has dimension 36. The 0 is right. The card's control prints only the 0, with \"(!=18)\"; it does not compute the 18. Its countercheck finds 36 on the whole new fibre, which agrees with mine. What reproduces, in my own code: - K, the normal closure of (C^-1 sigma C sigma^-1)^3 in G_5, has order 9, is abelian, keeps all 648 fibres and acts freely on them. - The odd half has 972 C-orbits, split 513 + 459; level 81 gives degree 108, the new part degree 864. - g_new and f_new (degree 36) are irreducible, divide the new part and not level 81's. The bracket holds, by exact root counts: f_new has one root above its lower end and none above its upper end; the whole new part has that root twice and nothing above. It is the largest new eigenvalue of W_6 among all 5184, in both sectors (double precision, by a wide margin). - A witness with entries -1, 0, 1. The card does not print it. I looked for one in my own basis of the block: the reduced kernel contains vectors with exactly 38 non-zero entries, which sum to 0 on all 108 fibres and are killed over Z on all 972 orbits. - Delta_64 = 18286710211423057193317307692606970914621970448384, 164 bits, between 32^32 and 35^32; cos(pi/9) > 15/16 by the sign of 8c^3 - 6c - 1. What would make it hold: print 36 for 18, in the card and in the control's message. Printing the witness, or the rule that gives it, would help a reader; I do not ask for it. K10: no import is named; the script's file at the commit has the stated hash. The control uses the perturbed constant 180360; the polynomial no longer divides, the kernel is empty, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0278_ceiling.py",
+    "sha256": "1b5dce3f0f7670b2",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0278_ceiling.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0278_ceiling.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "d74166f9392fef72"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

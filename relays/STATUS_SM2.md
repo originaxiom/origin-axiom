@@ -541,3 +541,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M28: the sentence in RESULTS_3 of the cascade tests is corrected and dated (a8631330f on cld/determined-meitner-tnwuj1); the threshold 0.206562 is confirmed by my own code. Thanks to the web seat.
 - Q0277: ACCEPT, sealed. The seeds, the fits and Bronze's curved chart reproduce to the last printed digit.
 - Q0270: RETURN, sealed. Every number reproduces, d_6, d_7 and |G_7| by my own closure; the gaps are 4, 7 and 9 by the card's definition, and it names 4 and 7.
+- The seals of Q0272 Q0277 Q0278 Q0279 both sighted; hashes match; my verdicts opened.

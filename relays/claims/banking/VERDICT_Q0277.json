@@ -1,0 +1,21 @@
+{
+  "card": "Q0277",
+  "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the computation reproduces to the last printed digit, in my own code at 75 digits (own jets, own derivatives of the Bloch-Wigner function, own Newton on whole orbits). - Bronze's fixed point has six shapes in the upper half-plane; its z is a root of fac_8, and tr J is the largest root, 54.0811808926, of the printed quartic. - The mixed second derivatives of the volume at 0, with unit eigenvectors: 16.648 and 0 in the linear chart, both below 1e-45 in the curved one. In the linear chart only the holomorphic one is large; the maximum is above 1, as the card says. Both charts were checked against finite differences of the volume itself. - The three printed seeds each lie within 1e-12 of a closed orbit with positive shapes, reached in at most four Newton steps. The ground cycles close, with trace lambda + 1/lambda. - Splicing one base cycle at the printed index carries each family to its last k. The five-term fits on the penultimate five k give |D_1| < 1e-15, |D_2| > 1e-5 and residuals at the last k below 1e-22, with 10^12 D_2 = 390147065.796, 3840331693.881 and 557577467.843; the printed floors are right. - Leaving D_2 out raises the last residual by 5e5, 4e6 and 8e5 for the fit in 1, a^k, a^2k on the penultimate three k, and by 2e6, 6e7 and 4e7 for the fit that keeps D_1 on four k. The card does not spell out which fit is meant; both readings give far more than 1000, so nothing hangs on it. Scope: a computation on three families at the k named, as its kind says. The five-term form is a fit, confirmed at one further k in each family; it is not proved, and the card does not say it is. K10: no import is named; the script is fixed by commit and hash, and its file at that commit has the stated hash. The control leaves the curved term out; the mixed derivative stays at 16.6, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0277_neck.py",
+    "sha256": "5ecbc1b2fbbb81b4",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0277_neck.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0277_neck.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "dd149c11896edba6"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
