@@ -39,8 +39,32 @@ So the three would come with the two that everything starts from, as the five co
 
 ## 5. What speaks against it
 
-1. It says what three copies are good for, and not what makes them. Nothing here ties a copy to a thing (P-904, M130).
+1. It says what three copies are good for, and not what makes them. Nothing here ties a copy to a thing (P-904, M130). *(09:49 UTC: B2076 has a field that would; section 6.)*
 2. By itself it gives *at least* three.
 3. If the neutral state has a mass of its own (the quarter allows it: WHAT_THE_CUSP_CARRIES_OFF.md), two copies are enough for a difference there. The statement is about masses that join the even to the odd half.
 4. The state of section 2 cannot lie on the history's own two records. An odd history takes it to its mirror image, so both would have to stand, and their hands cancel. It would have to live in the masses, and this line has none.
 5. That a history must not be the same as its reverse is a reading of the principle. It is the author's to accept or not.
+
+## 6. After B2076 (added 2026-12-25, 09:49 UTC)
+
+B2076 was not known to this seat when the page was written. It has a field in which a copy is tied to a thing: *the forms with a direction.* If matter is that field, point 1 of section 5 is answered. Exact, on the history of three ticks (`ring.py`, `ring_run.txt`):
+
+- *Its three waves stand in a ring.* One sits on each direction. The tick passes each to the next, and after three ticks each is back. The tick undone passes them the other way round. So once through the history is once round the copies.
+- The kind (2, 3) of B2076 does the same. *Three copies of the forms do not:* there the tick leaves every copy where it is.
+- So the two questions of section 2 have a home there. *Which one* is the direction, and *the next one* is the tick.
+
+**What it takes for this history to be told from its reverse.** Let one mass have the numbers l1, l2, l3 on the three directions, and let the other pass each copy to the next with a number c. The least trace that tells is
+
+    2i (l1 - l2)(l2 - l3)(l3 - l1) Im(c c c).
+
+So the three directions must all be different, and there must be a phase once round the ring. Between two things there is no such phase, since there and back is c times its own conjugate.
+
+**B2076's rule and section 3 make one sentence.** *The least field that has a hand has eight numbers. The least whose hand can be more than a name has twenty-four.* P-904 asks now why matter should carry a direction. This is a candidate: with less, a history and its reverse are the same for every state. It stands and falls with the reading in section 3.
+
+**Against it, still:**
+
+1. The free fields do not tell. Once round the ring is the closed history itself, and on a wave that stands that is one. The phase has to come with the masses, and this line has none.
+2. Of the three kinds with twenty-four numbers the sentence picks none. The ring speaks against the plain copies, and does not choose between the other two.
+3. The ring is there because the history is one thing, which turns the three directions, done three times. On other histories this seat has not looked.
+
+No count is given here, since one is out (M38). Main's seals of this morning are not known to this seat.

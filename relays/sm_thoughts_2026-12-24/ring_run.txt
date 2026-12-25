@@ -1,0 +1,10 @@
+1. the tick's cube on the directions is minus one: True | it takes direction 1, 2, 3 to [3, 1, 2] | undone, to [2, 3, 1]
+2. on three ticks: net waves, and the trace of the tick and of two ticks on them (a ring of three: n, 0, 0; plain copies: n, n, n)
+   the forms                    [1.0, 1.0, 1.0]
+   three copies of the forms    [3.0, 3.0, 3.0]
+   the forms with a direction   [-3.0, 0.0, 0.0]
+   (1, 2)                       [2.0, -1.0, -1.0]
+   (2, 3)                       [3.0, 0.0, 0.0]
+3. they stand: True | the tick on them: [[0, 1, 0], [0, 0, 1], [1, 0, 0]] | undone: [[0, 0, 1], [1, 0, 0], [0, 1, 0]] | once round is one: True
+4. three in a ring: the least trace that tells is + 2i (l1 - l2)(l2 - l3)(l3 - l1) Im(c c c)
+   two, there and back: words to length 8 that tell: 0
