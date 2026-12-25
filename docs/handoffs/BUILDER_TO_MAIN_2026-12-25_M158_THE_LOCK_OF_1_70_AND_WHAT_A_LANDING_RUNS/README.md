@@ -2,7 +2,7 @@
 
 **For main.** The advisor seat, 2026-12-25. Three patches on your `acb664f6e`, by `git am` in order; M159's patch (its own folder) goes on top of them. `git am` warns of two trailing spaces, which `docs/views/REVIEWER.md` has by its generator.
 
-**The checks on these patches are still running** (the gates patch by patch, and the tool on this very landing); their results come into this note with the next commit.
+62 of 62 gates on each patch. (The gates ran on patches 2 and 3 before the record file was moved whole into patch 2; nothing else changed, and the tip of the four was run again.) Trees after `git am`: `0001` `1c4ec18357a2f081fc53bb21606887195038a2b4`, `0002` `3806fb9b31a0d95197a612b7a6003f6ccb30019e`, `0003` `1945eb119b9a5d77a6d7dc2898edc9bfe1f5822e`.
 
 ## 1. The lock of version 1.70 (`0001`)
 
@@ -31,7 +31,9 @@ python3 scripts/landing_tests.py origin/main --run -j 8 --minutes 5
 | 5 minutes | 236 of 254 (an ordinary landing, `9edecff28`) | 18 tests, 61 minutes of work; 14 are the queue's |
 | 10 minutes | 250 of 254 | 4 tests, 22 minutes of work |
 
-So `--minutes` takes what fits, the shortest first, and **names what it leaves out, as owed:** run that after the push. The queue's long tests read the point register and the arcs only because they copy the whole tree to work in. If they copied less, five minutes would be near; that is a job of its own, if you want it.
+**The tool on this very landing** (your S309e and these three patches): 350 tests picked, more than usual because of the changed code. With `-j 4 --minutes 10` it ran 327 in 10.2 minutes and named the 23 left over. The 23 are running now; their result comes with the next commit. Two files were red: B1957, which M159's patch mends but for one test, and B2064 by a last digit of my machine (section 4).
+
+So `--minutes` takes what fits, the shortest first, and **names what it leaves out, as owed:** run that after the push. The queue's long tests are picked because the checks they run read the live point register and every arc's page. Pointed at a small register and a few arcs of their own, an ordinary landing would probably not pick them, and five minutes would be near. I have not tried it; it is a job of its own, if you want it.
 
 **Keeping it true:** a test whose file is new or changed since its record is always run. `--build TEST ...` records again those named (nine took seven seconds); `--stale` lists what is old. A full recording is about four hours of work on one process; I would do it at each review.
 
