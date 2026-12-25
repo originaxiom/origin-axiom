@@ -2672,3 +2672,4 @@
 {"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0277", "text": "Q0277: by the author's rule the round returns it from 2026-12-25T08:24:13Z, 6 hours after its split, unless main settles it first"}
 {"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0278", "text": "Q0278 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0278", "text": "Q0278: by the author's rule the round returns it from 2026-12-25T08:24:13Z, 6 hours after its split, unless main settles it first"}
+{"at": "2026-12-25T02:34:56Z", "branch": null, "card": "Q0267", "text": "Q0267 at banking: both seals first sighted by 2026-12-25T02:34:56Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
