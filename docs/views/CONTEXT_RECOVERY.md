@@ -88,8 +88,8 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 922 |
-| … “QUEUED” | 320 |
+| register points | 923 |
+| … “QUEUED” | 321 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 582 |
@@ -118,8 +118,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 126)
 
+- **P-923** (LEAD, 2026-12-25) — “WHAT DOES THE PLAIN THEORY PUT IN, BY THE SAME COUNT? (main, after agy-002's M147): the board says sixteen choices and one whole number for the closed histories, and nobody has said what plain SU(5),…”
 - **P-921** (LEAD, 2026-12-25) — “SIX FURTHER DIMENSIONS? (agy-002's M142, and main): with one field of forms beside and a history closed without an axis the two things that have no reason in four dimensions have one in six: exactly…”
 - **P-920** (LEAD, 2026-12-25) — “WHICH HISTORY? (main, going through its own list; the measure is sm3's, M35): the list of what the line of closed histories puts in is for every closed odd history, and each has the group of its own…”
 - **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
@@ -159,10 +160,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-721** (LEAD, 2026-11-06) — “THE OBJECT-NATIVE LEVEL (the owner, 2026-11-06: 'Seek object-native', keeping 'stop choosing' strict): the object's own dynamics on the fibre torus is the monodromy as a linear symplectic map (B1341'…”
 - **P-719** (LEAD, 2026-11-06) — “THE SCALE WALL TESTED (R75-7; the owner, 2026-11-06, choosing 'Test the wall' over restating the goal): main re-read B151 and B660 in full. (1) An ABSOLUTE energy cannot come from the object — topolo…”
 - **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
-- **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
 
 ## The last landings (CHANGELOG)
 
+- “S309z THE SAME COUNT FOR THE PLAIN THEORY, ASKED BLIND TWICE (P-923) (2026-12-25)”
 - “S309y A STRICT COUNT, NO SHORTER (M147); WHAT IT TAKES TO TELL A HISTORY FROM ITS REVERSE (B2081); B2079 READ HOSTILELY (M146) (P-904, P-916, P-920) (2026-12-25)”
 - “S309x THE THREE WAVES WITH A DIRECTION ARE THE WAYS A HISTORY CAN CHANGE (B2080); Q0268 SETTLED (P-904, P-920, P-922) (2026-12-25)”
 - “S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)”
@@ -170,7 +171,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309u WHICH HISTORY: ONE MORE ON THE LIST (P-920; B2075, SECTION 4a; FRAME E, E15) (2026-12-25)”
 - “S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)”
 - “S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)”
-- “S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)”
 
 ## The latest campaign line
 

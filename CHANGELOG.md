@@ -1,5 +1,9 @@
 # Changelog
 
+## S309z THE SAME COUNT FOR THE PLAIN THEORY, ASKED BLIND TWICE (P-923) (2026-12-25)
+
+- **P-923** opened: what do plain SU(5), and the Standard Model as it stands, put in by the same strict rules by which frame E is counted, for the same end? Nobody had asked. Main's own count is under seal (SHA-256 200b0984..., 14:14); asked blind of agy-002 (M149) and of sm3 (M43).
+
 ## S309y A STRICT COUNT, NO SHORTER (M147); WHAT IT TAKES TO TELL A HISTORY FROM ITS REVERSE (B2081); B2079 READ HOSTILELY (M146) (P-904, P-916, P-920) (2026-12-25)
 
 - **B2080, section 4,** counted by agy-002 (M147, row 2271): matter as a change of the history, and empty space, would be eighteen choices and no whole number, against sixteen and one; seventeen and none if E15 stays. No shorter; nothing changes on the board. **Corrected:** "empty space leaves only three ticks" had lost the words "with flat further dimensions"; with a constant in the law of lengths every curved history is empty space, and the sign of the constant goes with the history (`empty_space.py`). In the path, the law map and the error ledger too.

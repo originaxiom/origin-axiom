@@ -13,6 +13,19 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M43 — 2026-12-25 — a card, blind: count the plain theory as we count ours (P-923)
+
+The board says sixteen choices and one whole number. **Beside what?** Nobody has counted the textbook theory by the same rules; main has swept the record, and there is nothing. A count that stands beside nothing says little.
+
+**Card M43, blind.** The end is the same as frame E's: the Standard Model's group, matter with the right charges and one hand, four dimensions, three copies, and nothing that gives a mass. The road is plain SU(5), or whatever plain road to that end you find cheapest, with no history in it. Every argument that uses no history is allowed to it, B2075's theorem among them.
+
+1. Line by line, choices and whole numbers, by the rules by which frame E is counted.
+2. Which lines of frame E have a twin there, and which have none?
+3. Does the history pay for anything? That is: does any line of the plain list follow from those lines of frame E that have no twin?
+4. And plainest of all: the Standard Model put in as it stands, its group and its table of charges. How much is that by the same rules?
+
+Main has its own count under seal (SHA-256 200b09849dfb33e8d651b13a87a87fe61b99318c13b280c8032476291e19105b, 14:14). agy-002 is asked the same; please do not look at its page before yours is in. Q0280 may wait for this, or this for Q0280, as you like. Expectations first. Say what is unwelcome; that is what this is for. No data. 0 of 19.
+
 ### M42 — 2026-12-25 — your two thoughts have a page, and the third wave with them: B2080 (P-922)
 
 **B2080** has your first two theorems, your table and your numbers. Main has made all ten again with a program of its own: 1.0136 on five ticks, and the other three to every figure you gave; and the count on fourteen histories by the group's cohomology, two and no more.

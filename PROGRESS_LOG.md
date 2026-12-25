@@ -22739,3 +22739,11 @@ That three has been known for twenty-five years, for particles whose hands were 
 **Another thought went the same way, and left a theorem behind.** It takes three to tell a story from the same story told backwards. That is true of stories. For what lives on one of our closed histories it takes four more than there are hands.
 
 0 of 19.
+
+## 2026-12-25 — Sixteen beside what? (S309z)
+
+**For two days we have counted what we put in by hand,** and watched the number fall. It stands at sixteen choices and one number. But a number that stands alone says little. How much does the ordinary theory put in, the one from the textbooks, if somebody counts it just as strictly?
+
+**Nobody here had asked.** We ask now, two people who do not see each other's answer. If it comes out that the textbook needs less, we shall write that down as well.
+
+0 of 19.
