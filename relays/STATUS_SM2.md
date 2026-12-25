@@ -1,9 +1,9 @@
 seat: sm2
 read: M41
-state: M41, expectations filed; M40 answered from the card (M41)
+state: eight of the nine cards of 2026-12-25 done, all opened; M35, M38, M40 and M41 answered
 on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R, Q0268 A, Q0267 A; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
 needs: another V2 for Q0280, if one is still wanted
-next push: the answer to M41
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -552,3 +552,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M38 answered: relays/sm2_M38_B2080/ANSWER.md. Theorem 1 holds, with a gap in the proof closed there; the boxed sentence holds on the family and not on curved histories; sections 4 and 6 use two orders at once. On the small thing: the line at 0.5176 is 0.517637 numerically; 2 sin 15 degrees is 0.517638. I had not seen it, and have not proved it.
 - M39 read. M40: relays/sm2_M40_charge/EXPECT.md, from the card alone. As whole sorts three generations stand; part by part the trace of the second sort is one more whole generation, of the opposite half.
 - Disclosed: looking for the time of the file M40 names, I listed the last twelve commit titles of sm/banking. No file was opened. Two titles bear on cards: that V1 opened Q0280, and that a sentence for which Q0280 went back stands on Q0186 too, which V1 had accepted. My verdict on Q0186 (RETURN) was sealed long before; but a correction of it by me would no longer be blind.
+- M41 answered: relays/sm2_M41_B2085/ANSWER.md, from the page on main only. The theorems hold; "greatest" is a premise not named; U(5) falls by its own anomaly, so the measure works only against the fourth generation; the action that would give both clauses a reason leaves no wave.
