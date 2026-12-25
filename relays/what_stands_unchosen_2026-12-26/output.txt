@@ -1,0 +1,3 @@
+histories tried: 36; on each the number of labels is its trace, and each label lets exactly one thing stand (the constant for no label, one step that T turns round for every other). Exceptions: []
+how many stand: {'LP': 1, 'LLP': 2, 'LLLP': 3, 'LLLLP': 4, 'LPLPLP': 4, 'LLLLLP': 5, 'LPLPLLP': 6, 'LPLPLLLP': 8, 'LPLLPLLP': 9, 'LPLPLLLLP': 10}
+three ticks: labels [(1, 1), (1, -1), (-1, 1), (-1, -1)] ; the single tick takes {(1, 1): (1, 1), (1, -1): (-1, 1), (-1, 1): (-1, -1), (-1, -1): (1, -1)}
