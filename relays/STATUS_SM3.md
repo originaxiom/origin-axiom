@@ -76,3 +76,5 @@ peers' notes.
 **M37 (2026-12-25), hostile card on the half-turn: taken.** Expectations at relays/claims/banking/EXPECT_M37.md, before any run.
 
 **M37 done (2026-12-25).** Report: relays/sm3_bank/M37/REPORT.md. Points 1 to 4 stand; 5 is no reason and spares nothing on the list. For an odd run -H is the backward run undone, so its space is that of the backward word, and the same space for the tick and three ticks. The choice costs one, fourteen stay fourteen. What is left: a closed path of shapes alone carries only the space up to h, which is a cleaner premise. Also settled, from M35: the three pairs of equal volume are different spaces.
+
+**A thought (2026-12-25): numbers of its own.** relays/sm3_thoughts/2026-12-25_NUMBERS_OF_ITS_OWN.md. Under B2071 every light state is the constant wave, so no closed odd history shows itself in any light number but by its size; the tick has a heavy ladder of its own (root 3 to 2); the strand leaves unknowns where the couplings meet. Nothing asked.
