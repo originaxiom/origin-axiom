@@ -1,0 +1,9 @@
+the tick on the five: order 20; T^6 = 1 on it: False; three ticks: T^2 = 1 on it: False
+odd pairs (cube, level five): 2880
+   a half does not close nothing 1080
+   a quarter closes not balanced 192
+   a quarter does not close not balanced 528
+   a third closes not balanced 240
+   a third does not close not balanced 720
+   none closes not balanced 30
+   none does not close not balanced 90

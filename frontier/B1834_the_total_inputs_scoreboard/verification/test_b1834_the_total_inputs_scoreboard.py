@@ -11,7 +11,7 @@ def _run(*a):
 
 def test_the_page_is_current_and_the_selftest_catches_its_planted_defects():
     r = _run("--check"); assert r.returncode == 0, r.stdout + r.stderr
-    s = _run("--selftest"); assert s.returncode == 0 and "4 planted defects caught" in s.stdout, s.stdout + s.stderr
+    s = _run("--selftest"); assert s.returncode == 0 and int(s.stdout.split(" planted defects caught")[0].split()[-1]) >= 4, s.stdout + s.stderr      # four when the arc landed; the self-test has grown since (mended 2026-12-25)
 
 
 def test_the_headline_counts_are_the_checkers():

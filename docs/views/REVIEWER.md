@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1761** |
-| words of findings prose | **1,644,657** |
+| research arcs with findings | **1762** |
+| words of findings prose | **1,646,648** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1761** (100.0 %) |
+| arcs carrying an authored verdict | **1762** (100.0 %) |
 | recorded closures | **867** (692 classified, 175 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1251 |
+| PROVED | 1252 |
 | NEGATIVE | 391 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2064`** (4317 words, 0 locks)  
-“AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and then they commute and the undisturbed state cannot live there, whatever the axis; or along the turn of orientation done twice, and then two special points stay, the state goes over exactly when n (2 theta +- 2 b) = 1/2 modulo 1 for an axis of order n, and the net hand is kept, half of it at each point (1728 closings, two index formulas, the same). At the quarter every run that has a hand closes so, with n = 1, 2, 3 for no turn, a quarter, a third of the cube; a phase that acts by hypercharge with a whole generation of one hand never does. On the closed space the state is the space's own spin with another connection, the three parities are its three directions, matter is a field of forms, and the net hand is the Euler number, one. The tick closes into the space of the cubic crystal group P a -3, where the wave is a constant.”  
-`B2064_an_odd_run_closes_up_in_two_ways_and_only_the_one_that_leaves_two_special_points_keeps_its_hand_which_is_an_euler_number_one_the_quarter_always_closes_and_the_tick_closes_into_a_crystal/FINDINGS.md`
+**PROVED — `B2065`** (1897 words, 0 locks)  
+“ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.”  
+`B2065_on_a_closed_history_little_is_left_to_choose_no_field_on_the_five_can_stand_but_none_and_then_one_whole_generation_does_every_odd_run_brings_its_own_level_and_three_ticks_is_the_least_with_five_and_room_for_the_split/FINDINGS.md`
 
 **NEGATIVE — `B2059`** (1127 words, 0 locks)  
 “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input”  

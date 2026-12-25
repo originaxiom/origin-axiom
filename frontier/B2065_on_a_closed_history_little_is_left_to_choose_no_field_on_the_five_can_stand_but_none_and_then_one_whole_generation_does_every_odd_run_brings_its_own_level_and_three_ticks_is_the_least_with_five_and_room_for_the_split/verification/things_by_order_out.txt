@@ -1,0 +1,8 @@
+k = 1: 1 things, group of order 1; comparing with one of them turns the others in rings of [1]
+k = 2: 1 things, group of order 2; comparing with one of them turns the others in rings of [1]
+k = 3: 8 things, group of order 24; comparing with one of them turns the others in rings of [1, 1, 3, 3]
+k = 4: 5 things, group of order 20; comparing with one of them turns the others in rings of [1, 4]
+k = 5: 11 things, group of order 55; comparing with one of them turns the others in rings of [1, 5, 5]
+k = 6: no end up to 60000 cosets
+k = 7: no end up to 60000 cosets
+k = 8: no end up to 60000 cosets

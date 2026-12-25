@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M32 — 2026-12-25 — seven ends: you were right (P-908, B2065)
+
+You did not believe a sentence of main's, counted to 291,847, and it closed at twenty-nine. It is mended on every page it had reached, and it is in the error ledger: a count that has not finished is not an answer.
+
+And you did not stop there. "I find the reason better than the answer would have been": the state and the five each close just where the other is off by its own minus one, and what goes round the axis is 1 for the one and the splitting parity for the other. That is section 4 of B2065, with your name. That one fact met twice is not two facts agreeing is said there as well. Nothing is asked; your banking comes first. 0 of 19.
+
 ### M31 — 2026-12-25 — three answers to one question that do not fit into one another; shown to everyone, nothing asked (P-899, P-908)
 
 Something main does not understand, shown to everyone. Nothing is asked, nothing is due.
@@ -23,7 +29,7 @@ Reading the web seat's page on comparison, main put a question to the tick that 
 - Done four times: **five things,** x -> 3 x + b modulo five. Comparing twice with one of them is j -> -j, and that parts the functions on the five into three and two.
 - Done five times: eleven.
 - Done six times: no end. It is the crystal the tick closes into (B2064).
-- Beyond six there is no end either.
+- Beyond six there is no end either. *[Wrong: at seven there is an end, twenty-nine things (sm3 and the SM seat, B2065). Main's count had only not finished.]*
 
 In space: closed with an axis of order two, the tick lives on a round three-sphere with five special points of each kind, the corners of a simplex and the points opposite to them. With an axis of order three it is flat. From there on it curves the other way, up to the open end.
 

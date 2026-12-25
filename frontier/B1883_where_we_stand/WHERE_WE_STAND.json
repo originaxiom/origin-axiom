@@ -235,11 +235,11 @@
  "register": {
   "by_kind": {
    "DEBT": 82,
-   "LEAD": 157,
+   "LEAD": 154,
    "PROCESS": 85,
    "UNTYPED": 1
   },
-  "open": 325,
+  "open": 322,
   "owner_calls_open": [],
   "points": 909
  },

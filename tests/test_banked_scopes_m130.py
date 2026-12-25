@@ -140,7 +140,7 @@ def test_a_card_with_two_entries_shows_neither_and_a_file_out_of_form_is_refused
 def test_main_s_first_entry_is_q0125_s_from_the_relay_ledger():
     d = json.loads((ROOT / "queue" / "SCOPES.json").read_text(encoding="utf-8"))
     scopes, bad = BQ.read_scopes(ROOT, None)
-    assert bad == [] and list(scopes) == ["Q0125"]
+    assert bad == [] and list(scopes)[0] == "Q0125"                      # main's first entry; others have followed since (Q0010, the trial's plant, 2026-12-23)
     e = scopes["Q0125"]
     assert e["source"] == {"kind": "relay", "path": "docs/RELAY_LEDGER.md"} and d["scopes"][0] == e
     for words in ("primitive-fibre roster", "declared modulus and collar only", "global conclusion about flat bundles"):

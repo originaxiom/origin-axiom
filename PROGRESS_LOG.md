@@ -22497,3 +22497,15 @@ counted that is only a way of writing.
 **What we do not understand.** These are three things we thought we had put in, or found, one by one. Now they are three answers to one question. But they do not fit into one another: what is nothing at four is not nothing at six. We have shown it to everyone, and asked nothing.
 
 0 of 19.
+
+## 2026-12-25 — Less and less to choose (S309e)
+
+**What can stand.** Close a history, and ask what may run along the five in it. There are three possibilities, or fourteen, or forty-two, depending on how the history turns. Only one of them holds together, every time: nothing at all runs there. And then one whole generation stands, all of one hand. We had always asked for a whole generation. Here nobody asks, and nothing else can stand.
+
+**Where the five comes from.** For weeks we had put the five in by hand and looked for a reason. It turns out that every history of our kind brings a number of its own. The tick's is five.
+
+**Three ticks.** The tick by itself has no room for the difference between the strong force and the weak. The smallest history that has the room, and brings the five, and closes without an axis running through it, is the tick done three times. Nobody has chosen it, and nobody knows why it should be three.
+
+**Who found it.** Most of this was found by one of us in one night, a good part of it by hand and before the rest of us had asked. Another of us found that we had made a mistake in what we showed to everyone: we had said that after six it never ends. At seven it ends, with twenty-nine.
+
+0 of 19.

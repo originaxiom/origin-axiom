@@ -1,0 +1,6 @@
+turn none      axis 1:   3 fields that close: {'a whole generation': 1, 'not balanced': 2}; whole at [('0', '0', '0', '0', '0')]
+turn none      axis 3:  42 fields that close: {'a whole generation': 2, 'not balanced': 40}; whole at [('0', '0', '0', '0', '0'), ('0', '0', '0', '1/6', '5/6')]
+turn a quarter axis 2:  14 fields that close: {'a whole generation': 1, 'not balanced': 13}; whole at [('0', '0', '0', '0', '0')]
+turn a quarter axis 6: 364 fields that close: {'a whole generation': 2, 'not balanced': 362}; whole at [('0', '0', '0', '0', '0'), ('0', '0', '0', '1/12', '11/12')]
+turn a third   axis 3:  42 fields that close: {'a whole generation': 1, 'not balanced': 41}; whole at [('0', '0', '0', '0', '0')]
+turn a third   axis 9: 1463 fields that close: {'a whole generation': 2, 'not balanced': 1461}; whole at [('0', '0', '0', '0', '0'), ('0', '0', '0', '1/18', '17/18')]

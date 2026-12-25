@@ -1,0 +1,16 @@
+traces 1 to 79, odd N to 399: "r r = -1 for a root" and "N divides t t + 4" part ways in 0 cases
+run              trace  cube       least axis      own level parities kept
+LP                   1  a third    3               5         0
+LLP                  2  a quarter  2               none      1
+LLLP                 3  a third    3               13        0
+LPLPLP               4  none       1               5         3
+LLLLP                4  a half     does not close  5         1
+LLPLPLP              6  a quarter  2               5         1
+LLLLLP               5  a third    3               29        0
+LLLPLPLP             8  a half     does not close  17        3
+LLPLLPLP             9  a third    3               85        0
+LPLPLPLPLP          11  a third    3               125       0
+LLLLLLP              6  a quarter  2               5         1
+LLLLPLPLP           10  a quarter  2               13        1
+odd runs up to 7 adds, one for each class: 26; that close, bring a level divisible by five and keep a parity: [('LPLPLP', 'trace 4', 'axis 1', 'level 5'), ('LLPLPLP', 'trace 6', 'axis 2', 'level 5'), ('LLLLLLP', 'trace 6', 'axis 2', 'level 5'), ('LLPLLPLLP', 'trace 14', 'axis 2', 'level 25')]
+of these without an axis: ['LPLPLP']

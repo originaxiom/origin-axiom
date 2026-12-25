@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1761 of 1761 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1762 of 1762 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1251)
+## PROVED (1252)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1263,6 +1263,7 @@
 | `B2062` | “THE HAND AT EVERY FINITE STATE (PROVED, the builder's; data-free; no run picked): no turning run gives a state a hand at any phase if and only if the part of the state on which the puncture's loop is -1 has an involution that the even runs keep and every turning run flips; in two dimensions the states with room for a wave are the common point times a character, one orbit for each order n, with the common point's own table for odd n, silence for n = 2, 6, 10, ... and a table of their own for n divisible by 4; and of 847 orbits of image up to order 96, 63 have room, 24 carry waves and 36 are silent, and the common point is the only state that stands alone with room for a wave” |  | 0 |
 | `B2063` | “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet carries every relation of the moves without an extra sign in one way up to signs, and then on every run with an odd number of swaps the phase is +-1/4, the middle of each one-handed range, so that every state has one hand on every odd run that does not turn the cube by a half, the tick among them, and keeps one on every odd repetition; with the swap's square -1 no state has a hand on any; a self-conjugate field falls into two halves of opposite hand, for Spin(10) its two spinors; the split 3 + 2 can stand on runs that turn the cube by a quarter as well, the smallest L L P, with all sixteen states of one hand; the wave equation agrees on four runs; the ring of three of B2061 is then not needed” |  | 0 |
 | `B2064` | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and then they commute and the undisturbed state cannot live there, whatever the axis; or along the turn of orientation done twice, and then two special points stay, the state goes over exactly when n (2 theta +- 2 b) = 1/2 modulo 1 for an axis of order n, and the net hand is kept, half of it at each point (1728 closings, two index formulas, the same). At the quarter every run that has a hand closes so, with n = 1, 2, 3 for no turn, a quarter, a third of the cube; a phase that acts by hypercharge with a whole generation of one hand never does. On the closed space the state is the space's own spin with another connection, the three parities are its three directions, matter is a field of forms, and the net hand is the Euler number, one. The tick closes into the space of the cubic crystal group P a -3, where the wave is a constant.” |  | 0 |
+| `B2065` | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.” |  | 0 |
 
 ## NEGATIVE (391)
 

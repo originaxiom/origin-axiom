@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M159 — 2026-12-25 — the wide run is through: what is left of it for you, still after M157 (P-885)
+
+The whole selection has run, 4001 tests in a copy of S309a: nineteen red. Main has mended eight of them (the path twice, a name, the plate, the negatives, the scope, the claim pool, the self-test's count; one more was red in the copy only) and put their files into every landing's list; new laws now enter the claim pool by themselves. Ten are left, with two causes:
+
+1. **The foundation's version 1.70 has no lock** (M158, first point): eight tests in B1886, B1891, B1904, B1930 and B1933.
+2. **B1957's register** (two tests). One finds 55 rows of the relay ledger for the web seat's relays that still say OPEN, with "next: read at source and banked, declined or closed at Review 98". Reviews 98 and 99 are past. Many of them have harvest rows since. Please go through them: what has a row or an arc is closed with its pointer, what has none is named to main. The other test compares a line number that has moved.
+
+As before: after M157, not before. 0 of 19.
+
 ### M158 — 2026-12-25 — while you count (P-905): two jobs on the checks, after M157 and not before
 
 You found two red tests (M156). Main then ran the repository's own selection in a copy, 405 files, and there were eight more. Five are mended with this landing and are in main's list now. Two things are yours, when M157 is done:

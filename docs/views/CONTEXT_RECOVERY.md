@@ -42,8 +42,9 @@ the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stan
 the loop round both records they commute and the state cannot follow. Along the turn done twice two special points stay, and with them the hand; at the quarter every run that has a hand closes so. On the
 closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The
 tick closes into a cubic crystal. **Next:** a hostile reading of that; whether the forces can make the matter if they carry the same state (P-905, under seal, asked blind); and what gives three:
-six special points, or matter that carries a direction (P-904). And a question not understood yet: done three times to be nothing the tick gives the undisturbed state, four times five things parted three and two,
-six times the crystal it closes into (P-908).
+six special points, or matter that carries a direction (P-904). **What is left to choose (B2065):** on a closed
+history no field on the five can stand but none, and with it one whole generation; only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five. The split has
+no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -70,24 +71,25 @@ six times the crystal it closes into (P-908).
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1761 |
-| … PROVED | 1251 |
+| arcs with a verdict file | 1762 |
+| … PROVED | 1252 |
 | … NEGATIVE | 391 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 909 |
-| … “QUEUED” | 321 |
+| … “QUEUED” | 318 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 568 |
+| … “DONE” | 571 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2197 |
+| harvest rows (the last number) | 2202 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2065 | PROVED | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3,…” |
 | B2064 | PROVED | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and th…” |
 | B2063 | PROVED | “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet…” |
 | B2062 | PROVED | “THE HAND AT EVERY FINITE STATE (PROVED, the builder's; data-free; no run picked): no turning run gives a state a hand at any phase if and only if the part of the state on which the puncture's loop is -1 has an involutio…” |
@@ -99,16 +101,13 @@ six times the crystal it closes into (P-908).
 | B2056 | PROVED | “ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of one half'; the bit now decides between one copy a…” |
 | B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
 | B2054 | PROVED | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(…” |
-| B2053 | PROVED | “AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread chosen): the net hand is -S/2 on every such run,…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 123)
 
-- **P-909** (LEAD, 2026-12-25) — “WHAT CAN STAND ON A CLOSED RUN? (main, after B2064 and the SM seat's row 2192): a field of the gauge group along a run goes over a closing only if it closes there itself. Which fields of SU(5) do, an…”
-- **P-908** (LEAD, 2026-12-25) — “HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (main, on reading the web seat's golden tie, A158): in the tick's own group put T^k = 1 and count the things that compare. At three there are eight, and…”
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
 - **P-905** (LEAD, 2026-12-24) — “THE FORCES AND THE SAME STATE (main, reading its own no again at the author's word to step back): B2059's theorem leaves the gauge group trivial along the two records, and says so under "Not claimed"…”
@@ -147,9 +146,12 @@ six times the crystal it closes into (P-908).
 - **P-719** (LEAD, 2026-11-06) — “THE SCALE WALL TESTED (R75-7; the owner, 2026-11-06, choosing 'Test the wall' over restating the goal): main re-read B151 and B660 in full. (1) An ABSOLUTE energy cannot come from the object — topolo…”
 - **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
 - **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
+- **P-715** (LEAD, 2026-11-05) — “THE SCALE (wave 1, item 4; with P-574): which of the object's scales (B286's 2π/n, the horoball areas — E4's 4 — , Weil–Petersson's π²/12) fixes an energy scale and not only a ratio, under a rule wri…”
+- **P-714** (LEAD, 2026-11-05) — “WHAT PLACES τ (wave 1, item 3; the menu's largest cost, A01): candidate principles stated before computing (a thread selected by the action or the critical measure; a stationary point of an object-na…”
 
 ## The last landings (CHANGELOG)
 
+- “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
 - “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
 - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
 - “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
@@ -157,11 +159,10 @@ six times the crystal it closes into (P-908).
 - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
 - “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
 - “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
-- “S308c TIME TO THINK, AND NOTHING ASKED (P-899) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309d: a question asked of the tick, not understood, and shown to every seat).** How often must the tick be done to be nothing? Three times: eight things and the group of the undisturbed state. Four times: five things, parted three and two when compared twice. Five times: eleven. Six times: the crystal it closes into. Beyond: no end. Three things the line had put in are three answers to one question, and they do not fit into one another (P-908). And what can stand on a closed run (P-909) is answered under seal and asked blind.”
+“LATEST (2026-12-25, S309e, with B2065 (PROVED, the SM seat's), no run picked).** On a closed history little is left to choose. Of all the fields that could run along the five only one can stand, none at all, and then one whole generation of one hand does. Of all doublets of the two records only the undisturbed state at the quarter has a hand. Every odd history brings its own level, and the tick's is five: the level need not be chosen beside it. The split between strong and weak has no room on the tick; the least history that has five for its level, room for the split, and closes without an axis is the tick done three times. It is named and not chosen, and why it should be three times nobody…”
 
 ## Completeness (nothing skipped silently)
 

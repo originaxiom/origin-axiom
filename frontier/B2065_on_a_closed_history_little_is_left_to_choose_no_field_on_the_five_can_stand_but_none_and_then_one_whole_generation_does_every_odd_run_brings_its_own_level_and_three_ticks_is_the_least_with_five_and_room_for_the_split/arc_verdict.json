@@ -1,0 +1,28 @@
+{
+ "id": "B2065",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2063",
+  "B2056"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat's pages (harvest rows 2199 to 2201): sections 1, 2, 3 and 5 are its own, section 1 found by main as well under seal; every statement made again by main's code",
+  "agy-002's and sm3's thoughts on P-908 (rows 2198, 2202): the even against odd of section 4, and the parity between the state and the five; sm3's and the SM seat's correction at seven"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the closed space of a closed run with an odd number of swaps, with the least axis the state allows (B2064), SU(5) gauged on the five and matter its exterior algebra carrying the moves exactly",
+  "object": "which fields on the five, which doublets, which levels and which runs are left",
+  "reach": "class",
+  "hypotheses": "B2064's table, rows 1 to 6 and 8; the least axis; freedom from anomalies; on the fibre nothing of SU(5) or a sign, and fields that commute with it"
+ },
+ "claim_one_line": "ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked; three ticks is named and not chosen)"
+}

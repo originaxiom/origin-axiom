@@ -19864,6 +19864,22 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2065": {
+   "slug": "on a closed history little is left to choose no field on the five can stand but none and then one whole generation does every odd run brings its own level and three ticks is the least with five and room for the split",
+   "motifs": [
+    "closing",
+    "figure_eight",
+    "eisenstein",
+    "golden",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 6,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B206": {
    "slug": "golden spin cover e8",
    "motifs": [

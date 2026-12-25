@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (130) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 762 arcs.**
+**POOL = declared-law (144) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 776 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -20,7 +20,7 @@ discriminates, so it is not noise. Had it not, the rebuild would have reported i
 synthesis surface · **V** reached only by the law-vocabulary criterion (the arcs the old base
 could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an editorial call.
 
-## §3 forced — the chain and its landing (72)
+## §3 forced — the chain and its landing (73)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1100` | PROVED | L | | THE LANDING'S MATTER CONTENT (R47-5; the audit seat's B959 flag promoted the reality check first-class BEFORE the run): the joint weight table at the A2 landing computed … |
 | `B1102` | PROVED | L | | THE EXACT HYPERCHARGE SOLVE AT THE LANDING (B1100's named residual, owner-elected): the banked 6Y multiset IS carried exactly by the A2 landing's rank-4 Cartan -- 18 isol… |
 | `B1656` | PROVED | L | | THE ELECTRON'S ZERO (sealed 27e7e7482, sha256 c4cfc3c0; PROVED -- every cell holds as sealed; the output committed unread at ad26e995d): on W59's eighteen Higgs lines at … |
+| `B2057` | PROVED | L | | AT THE LEADING ORDER TOWARD THE CUSP THE FIELDS' ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY [scoped 2026-12-24, agy-002's M117:… |
 | `B935` | NEGATIVE | V | | THE COMPOSITION HUNT -- RIGIDITY WITH A STRUCTURAL REASON (blind; the map question's first well-posed form, answered NO): the closed whitelist of four forced compositions… |
 | `B968` | PROVED | V | | THE SM VERDICT CRYSTALLISED (owner directive, before the programme turns to cosmology, gravity and other unexplained phenomena). docs/THE_SM_VERDICT.md supersedes every s… |
 | `B979` | NEGATIVE | V | | L131 -- IS A7 DISCHARGE-ABLE? NO: A7 IS LOAD-BEARING, and the answer was already banked in section 5 of the SAME DOCUMENT whose section 4 B949 was reading when it registe… |
@@ -97,7 +98,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1789` | NEGATIVE | S | | THE LEPTON FACTOR c = 3 IS NOT DERIVED IN B1656'S FRAME (main's plan, step 2; data-free): on the six's slope family the frame's second-generation lepton/down ratio R2 -> … |
 | `B1793` | NEGATIVE | S | | THE CURVATURE ROUTE FOR THE LEPTON FACTOR (P-397; data-free; NEGATIVE as scoped): in B1656's frame a zero-net hypercharge curvature leaves every holomorphic datum unchang… |
 
-## §5 withheld — the value wall and the rank wall (180)
+## §5 withheld — the value wall and the rank wall (182)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -128,6 +129,8 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1815` | PROVED | L | | THE RECORD'S WALK HAS MINKOWSKI'S EXIT LAW, EXACTLY (the owner-approved clock plan T1-T4; data-free; refereed hostile, PASS WITH CORRECTIONS): the walk model of B1662/B16… |
 | `B1816` | PROVED | L | | THE CANONICAL END'S ACCESSORY PARAMETER IS A WEIL-PETERSSON PRIMITIVE (P-481; data-free; refereed hostile, PASS WITH CORRECTIONS): on its uniformising branch B1667's acce… |
 | `B1846` | PROVED | L | | THE METRIC'S READ-OUT (the owner's goal of 2026-11-06, FL-05; data-free): the hyperbolic metric fixes, with no choice, a clock on the fibration circle -- harmonic time th… |
+| `B2054` | PROVED | L | | LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrink… |
+| `B2055` | PROVED | L | | ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length t… |
 | `B185` | NEGATIVE | V | | Cusp-gluing selects continuum to discrete but never to a forced-unique value, and 1-cusp metallic units cap all-unit interaction at pairs.… |
 | `B190` | NEGATIVE | V | | Iterated trace-ring gluing never converges to a forced-unique value: open forks grow, closed-loop genuine fixed points are non-monotone, the lone unique is trivial.… |
 | `B879` | PROVED | V | | The cc3 selection-cochain harvest (packet sha256 e59df18a, 38 files, preserved verbatim; cc3's own reconciliation addendum CHECKED AND CONFIRMED accurate): six claims ver… |
@@ -282,7 +285,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1839` | NEGATIVE | S | | THE END CARD (P-421's decider; sealed c70b356f0; output committed unread at 1d218f158): with the end the exact horoball norm at one free level L_max + delta, the six reac… |
 | `B1841` | PROVED | S | | THE PRINCIPLED-ENDS CARD (sealed 29b0e5b39; output committed unread at aba2bddd6): at B1840's principled entry E4 = L_2 - pi/2 (the area-4 horocycle) the six reach chi2_s… |
 
-## §6 the observer — one bit, priced (220)
+## §6 the observer — one bit, priced (229)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -512,6 +515,15 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1952` | PROVED | L | | THE WEIL SPACE IS THE MODULE OF THE RECORD'S LINES AND OF THE FIBRE'S FLUX-5 ZERO MODES; COLOUR AND FAMILIES SIT AT COPRIME LEVELS; POSTULATE D BECOMES FOUR COUNTED BITS … |
 | `B1953` | PROVED | L | | FRAME C'S DOWN COUPLING IS THE SYMBOL OF ONE COVARIANT OPERATOR ON FAMILIES TIMES THE WEIL SPACE; IT SPLITS 3 + 2; ITS HYPERCHARGE COMPONENT IS A COVARIANT SUM OVER THE 2… |
 | `B1955` | PROVED | L | | [CORRECTED 2026-11-17, the web seat's harvest review, sections 3.3 and 5.4: the top wedge's invariance at level 5 is generic (any representation of determinant 1, both cl… |
+| `B2050` | PROVED | L | | THE MIRROR'S INDEX IS A THEOREM (PROVED; data-free): on the figure-eight, for a flat unitary bundle the mirror keeps, with a lift and no wall, the mirror's operator on th… |
+| `B2051` | PROVED | L | | THE ANOMALY TEST ON THE GIESEKING QUOTIENT (PROVED, conditional on a gauge group put in by hand; data-free): the net hand between two bundles is a linking number of their… |
+| `B2052` | PROVED | L | | THE PROTECTED WAVES OF THE FIGURE-EIGHT HAVE NO LAST LEVEL (PROVED; data-free; one thread): over the representations of level N = 2^k, N >= 8, that the mirror keeps, the … |
+| `B2056` | PROVED | L | | ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of … |
+| `B2058` | PROVED | L | | ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED;… |
+| `B2061` | PROVED | L | | IF THE MATTER'S PHASE ACTS THROUGH THE FIVE, THE LEAST THE TICK CAN KEEP ON THE SPACE OF THREE TICKS IS THREE COPIES IN A RING, THREE GENERATIONS OF ONE HAND; THE SAME FA… |
+| `B2062` | PROVED | L | | THE HAND AT EVERY FINITE STATE (PROVED, the builder's; data-free; no run picked): no turning run gives a state a hand at any phase if and only if the part of the state on… |
+| `B2063` | PROVED | L | | IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; fou… |
+| `B2064` | PROVED | L | | AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the… |
 
 ## §2 the object — arithmetic and geometry (66)
 
@@ -643,7 +655,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1825` | NEGATIVE | S | | THE NINE FROM ONE ADDRESS (THE FINAL ATTACK's Step B, P-495; sealed fa25925fc; NEGATIVE as sealed: NO SUPPORT): within the refined census's reach (266 lines of orders 1-1… |
 | `B1829` | PROVED | S | | GENESIS v1.61 (the owner's ruling on P-577, 2026-11-03, 'agreed' to the owner's own tiered-bar proposal as main assessed it): where the joint look count applies, level 1 … |
 
-## UNASSIGNED — needs an editorial call (170)
+## UNASSIGNED — needs an editorial call (172)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -663,6 +675,8 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1675` | PROVED | L | | NO THREAD KEEPS A RECORD, VERIFIED ON MAIN (re-banks the SM seat's W34; rule 1915fe928 before script ddd62c4ee before output 47a86fa8b; the table reproduced with main's i… |
 | `B1677` | PROVED | L | | THE COMMON POINT AND THE COUNT OF RECORDS (sealed 33a40692b before the run; output 2b04ffa80 committed unread; every cell holds): among the characters of F_n in SU(2) wit… |
 | `B1678` | PROVED | L | | THE LIFTED REGISTER, VERIFIED ON MAIN (re-banks the audit lane's word-architecture audit, 41 commits c5c467891..17cdad33a, re-implemented by main's reading pass; and P-20… |
+| `B2053` | PROVED | L | | AT THE ONE STATE NO MOVE DISTURBS, A CLOSED RUN WITH AN ODD NUMBER OF SWAPS CARRIES A ONE-HANDED WAVE OR NONE, BY THE TURN IT GIVES THE CUBE (PROVED; data-free; no thread… |
+| `B2065` | PROVED | L | | ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) … |
 | `B875` | PROVED | V | | The solo seat's TRIALITY-TILING THEOREM verified on this seat's fully independent build, three legs in one reproducer: (1) skeleton at 30 digits -- kernels (46,46,46) at … |
 | `B1336` | NEGATIVE | V | | I-26'S UNTOUCHED HALF PAID, AND THE ANSWER IS ABELIAN OR NOTHING. The identification ledger records that naming the surviving gauge group -- the centralizer of rho(pi_1) … |
 | `B24` | NEGATIVE | S | | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived.… |

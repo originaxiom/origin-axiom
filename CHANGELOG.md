@@ -1,8 +1,16 @@
 # Changelog
 
+## S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)
+
+- **B2065** (PROVED; the SM seat's, section 1 found by main as well under seal; no run picked): with the least axis exactly one field on the five leaves the matter free of anomalies, none, and there one whole generation of one hand stands; only the undisturbed state at the quarter has a hand; every odd run brings its own level, the odd part of t t + 4, the tick's five; the tick's own group done k times to be nothing is the Fibonacci group F(2, k); the state and the five close at odd and even axes; the split has no room on the tick, and three ticks is the least history with five, room, and no axis. Fourteen choices left of seventeen.
+- **P-903, P-908 and P-909** closed. The blind card M101 taken back: the SM seat had the answer before it was asked.
+- **Corrected:** "from seven on no end" (P-908) was a count that had not finished; at seven there are 29 things (sm3, the SM seat). Mended on every page it had reached (the progress log only grows: there the new entry says it); entered in the error ledger.
+- **The wide run of the tests is through:** nineteen red of 4001, eight mended, ten with the builder (M159); thirteen laws entered in the claim pool, which is now filled at every landing.
+- The harvest: rows 2198 to 2202; three pins moved. Notes M98 (sm), M32 (sm3), M127 (agy-002, a hostile card), M102 (agy-exp), M150 (the web seat), M159 (the builder).
+
 ## S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)
 
-- **P-908** opened: in the tick's own group with T^k = 1 the things that compare are 8 at k = 3 (the group of the undisturbed state), 5 at k = 4 (comparing twice is +1 on three functions and -1 on two), 11 at k = 5, the crystal of B2064 at k = 6, and without end beyond. Exact, small, and not understood: the three do not fit into one another. Shown to every seat with nothing asked (P-899).
+- **P-908** opened: in the tick's own group with T^k = 1 the things that compare are 8 at k = 3 (the group of the undisturbed state), 5 at k = 4 (comparing twice is +1 on three functions and -1 on two), 11 at k = 5, the crystal of B2064 at k = 6, and without end beyond *[wrong at k = 7: 29 things, B2065]*. Exact, small, and not understood: the three do not fit into one another. Shown to every seat with nothing asked (P-899).
 - **P-909** opened: which fields of SU(5) go over the closing of a run, and which leave the matter free of anomalies. Main's answer sealed; asked blind of agy-exp (M101).
 - Heard line H97. Notes M61 (agy), M31 (sm2), M31 (sm3), M47 (physical), M149 (the web seat), M97 (sm), M126 (agy-002), M101 (agy-exp).
 

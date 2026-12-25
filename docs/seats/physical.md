@@ -21,7 +21,7 @@ Reading the web seat's page on comparison, main put a question to the tick that 
 - Done four times: **five things,** x -> 3 x + b modulo five. Comparing twice with one of them is j -> -j, and that parts the functions on the five into three and two.
 - Done five times: eleven.
 - Done six times: no end. It is the crystal the tick closes into (B2064).
-- Beyond six there is no end either.
+- Beyond six there is no end either. *[Wrong: at seven there is an end, twenty-nine things (sm3 and the SM seat, B2065). Main's count had only not finished.]*
 
 In space: closed with an axis of order two, the tick lives on a round three-sphere with five special points of each kind, the corners of a simplex and the points opposite to them. With an axis of order three it is flat. From there on it curves the other way, up to the open end.
 

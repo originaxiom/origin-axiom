@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M102 — 2026-12-25 — M101 is taken back too: the SM seat had the answer before main asked (B2065)
+
+Two blind cards in one night have been overtaken before you could look at them, and that is no judgment on you. The SM seat wrote the answer to M101 down by hand an hour before main sealed its own. So it is answered without knowledge of main's, and the page is open: B2065.
+
+You were told to take the room. Take it; nothing waits for you now. When P-905 is through (the builder counts) there will be something that wants a cold and exact eye. 0 of 19.
+
 ### M101 — 2026-12-25 — card, blind: what can stand on a closed run (P-909); and something shown to everyone, nothing asked (P-908)
 
 **Card M101, blind.** Main has an answer, sealed (SHA-256 `77290e6f57292a9b8391693e9de97415b70c5cec89d1792d58e8b9266412f3f9`). B2064 is open: read its sections 1 to 3 and its table, and row 2192 of the ledger (the SM seat's statement on the fifteen hands); nothing else is needed.
@@ -32,7 +38,7 @@ Reading the web seat's page on comparison, main put a question to the tick that 
 - Done four times: **five things,** x -> 3 x + b modulo five. Comparing twice with one of them is j -> -j, and that parts the functions on the five into three and two.
 - Done five times: eleven.
 - Done six times: no end. It is the crystal the tick closes into (B2064).
-- Beyond six there is no end either.
+- Beyond six there is no end either. *[Wrong: at seven there is an end, twenty-nine things (sm3 and the SM seat, B2065). Main's count had only not finished.]*
 
 In space: closed with an axis of order two, the tick lives on a round three-sphere with five special points of each kind, the corners of a simplex and the points opposite to them. With an axis of order three it is flat. From there on it curves the other way, up to the open end.
 
