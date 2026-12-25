@@ -1,0 +1,115 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m105_forms_on_closed_history/m105_forms_on_closed_history.py",
+  "report": "relays/m105_forms_on_closed_history/FINDINGS_M105.md"
+ },
+ "x": {
+  "label": "Sector (1:t>=1 lam=+1, 2:lam=-1, 3:lam!=+-1, 4:P t=0, 5:even LR, 6:LLP chi, 7:(LP)^3 chi)"
+ },
+ "y": {
+  "label": "Massless form waves (d + d^*)"
+ },
+ "series": [
+  {
+   "name": "Left-handed (even forms b_0 + b_2)",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Right-handed (odd forms b_1 + b_3)",
+   "points": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Net hand chi = n_L - n_R",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     -1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ]
+   ]
+  }
+ ]
+}
