@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="The size of the two light waves together from place to place on ten closed histories, from 0.58 to 2.55 of the mean, where a wave that is the same everywhere has 1">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s1:#1f5fbf;--s2:#c2410c}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s1:#6ea8ff;--s2:#fb923c}}</style>
+<rect width="720" height="480" fill="var(--bg)"/>
+<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">Two of the three light waves can see their history</text>
+<text x="360.0" y="54.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">Size of the two together, from the least place to the greatest, as a part of the mean</text>
+<text x="690.0" y="92.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">its number</text>
+<line x1="176.0" y1="100" x2="176.0" y2="424" stroke="var(--line)" stroke-width="1"/>
+<text x="176.0" y="442.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">0.5</text>
+<line x1="270.1" y1="100" x2="270.1" y2="424" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="270.1" y="442.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
+<line x1="364.2" y1="100" x2="364.2" y2="424" stroke="var(--line)" stroke-width="1"/>
+<text x="364.2" y="442.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">1.5</text>
+<line x1="458.3" y1="100" x2="458.3" y2="424" stroke="var(--line)" stroke-width="1"/>
+<text x="458.3" y="442.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
+<line x1="552.4" y1="100" x2="552.4" y2="424" stroke="var(--line)" stroke-width="1"/>
+<text x="552.4" y="442.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">2.5</text>
+<text x="270.1" y="92.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">the same everywhere</text>
+<text x="154.0" y="122.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">F F F F F</text>
+<line x1="251.6" y1="118.0" x2="311.5" y2="118.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="122.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0066</text>
+<circle cx="251.6" cy="118.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="311.5" cy="118.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="151.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L F F L F F F</text>
+<line x1="229.8" y1="147.0" x2="308.7" y2="147.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="151.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0091</text>
+<circle cx="229.8" cy="147.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="308.7" cy="147.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="180.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L F L F L F</text>
+<line x1="240.7" y1="176.0" x2="316.2" y2="176.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="180.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0104</text>
+<circle cx="240.7" cy="176.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="316.2" cy="176.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="209.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L L F L F L F</text>
+<line x1="238.7" y1="205.0" x2="332.6" y2="205.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="209.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0107</text>
+<circle cx="238.7" cy="205.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="332.6" cy="205.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="238.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L L F L L F L F</text>
+<line x1="225.9" y1="234.0" x2="330.1" y2="234.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="238.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0131</text>
+<circle cx="225.9" cy="234.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="330.1" cy="234.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="267.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L L F F F F F</text>
+<line x1="238.3" y1="263.0" x2="402.0" y2="263.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="267.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0206</text>
+<circle cx="238.3" cy="263.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="402.0" cy="263.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="296.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L F L F L F F F</text>
+<line x1="191.2" y1="292.0" x2="364.0" y2="292.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="296.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0344</text>
+<circle cx="191.2" cy="292.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="364.0" cy="292.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="325.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">F F F F F F F</text>
+<line x1="217.8" y1="321.0" x2="398.8" y2="321.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="325.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0614</text>
+<circle cx="217.8" cy="321.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="398.8" cy="321.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="354.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L F F F F F F F</text>
+<line x1="202.2" y1="350.0" x2="405.0" y2="350.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="354.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0645</text>
+<circle cx="202.2" cy="350.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="405.0" cy="350.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="154.0" y="383.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">L L L L F L F L F</text>
+<line x1="229.6" y1="379.0" x2="562.5" y2="379.0" stroke="var(--s1)" stroke-width="4" stroke-linecap="round"/>
+<text x="690.0" y="383.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">1.0696</text>
+<circle cx="229.6" cy="379.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="562.5" cy="379.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="383.0" y="458.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">size at a place against the mean</text>
+<text x="360.0" y="474.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2080, two_waves.py; floating point; F the tick; compared with no data; 0 of 19</text>
+</svg>

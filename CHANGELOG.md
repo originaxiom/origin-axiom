@@ -1,5 +1,16 @@
 # Changelog
 
+## S309x THE THREE WAVES WITH A DIRECTION ARE THE WAYS A HISTORY CAN CHANGE (B2080); Q0268 SETTLED (P-904, P-920, P-922) (2026-12-25)
+
+- **B2080** (PROVED for what the waves are; numbers in floating point): for every m from 2 on, L^(m-2) F F F closed with no axis is a line times a disc with a mirror edge, a half-turn and an m-th turn; it has exactly three free lengths, and the forms with a direction have exactly three waves on it, the changes of these lengths; its level is five for m = 2 and 3 only. On hyperbolic histories the three are the size and sm3's two tensors without trace and curl, two net on every one, two and no more on fourteen, with a pure number each (1.0136 on five ticks). Which closed history is curved is read off its letters on all of up to ten adds (eleven by agy-exp).
+- **Asked blind and the same** (agy-exp, M116, row 2267), with a theorem of its own for adds at two places. Six of main's notes opened from their seals.
+- **A candidate for the board, not counted by main:** "matter is a change of the history's lengths" for E04 and "the whole is empty space" for E15, with the three copies and the whole number out. Strict count M147 (agy-002), hostile reading M38 (sm2).
+- **Q0268** settled RETURNED for one inference of its effect line; its mathematics stands in both seats' own code.
+- **The builder's M170** (row 2266): the board's tests stand on a made-up line. **sm2's sixth test of the cascade** (row 2265): no gain, and the series ends. Q0280 routed to sm3.
+- **The SM seat against its own page** (rows 2268, 2269): on a closed odd history a word is told from its reverse only by a state with four places more than hands; a lemma on commutators of rank two, verified by main; hostile reading M117 (agy-exp).
+- Notes M117 (agy-exp), M42 (sm3), M108 (sm), M160 (the web seat), M66 (agy), M5 (cld-fermat), M172 (the builder).
+- Six pins moved.
+
 ## S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)
 
 - **B2079** (PROVED for the rule; lengths in floating numbers): the closed line's K7 on main. On curved closed histories that keep the three parities each has a fixed length: all equal on a power of a run that turns the cube by a third, two equal on a run that is its own reverse, all different on the others met. Main's own program for all of them, a proof of the rule by hand, and three histories more, since with matter the forms the cube need not be left unturned. P-916 closed.

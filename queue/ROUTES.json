@@ -532,6 +532,13 @@
    "code": "fam1-v1-unset-06",
    "branch": "sm3/banking",
    "why": "V2 has not run since 2026-12-23 16:25 UTC and has not read its page past M21, as its status says; V1's seal is in and unopened (sm's status of 2026-12-24 00:22 UTC); routed so that no card waits on a seat that is not running; the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M25 to sm2, M25 to sm3)"
+  },
+  {
+   "card": "Q0280",
+   "replaces": "V2",
+   "code": "fam1-v1-unset-06",
+   "branch": "sm3/banking",
+   "why": "V2 could not take this card up, has filed nothing on it, and asks for another seat (its status of 2026-12-25); V1's seal is in and unopened (sm's status of 2026-12-25 10:05 UTC); the card does not touch the lepton-down sector, which sm3 asked not to bank after its look (main's M42 to sm3)"
   }
  ]
 }

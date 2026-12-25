@@ -102,7 +102,7 @@ def test_the_selftest_counts_what_it_plants(monkeypatch):
     said = io.StringIO()
     with contextlib.redirect_stdout(said):
         sb.selftest()
-    assert int(re.search(r"selftest: (\d+) planted", said.getvalue()).group(1)) == len(asked) - 1        # less the board as it is
+    assert int(re.search(r"selftest: (\d+) planted", said.getvalue()).group(1)) == len(asked) - 2        # less the board as it is, and the made-up one
     assert "one is traded and one is saved" in sb.PAGE.read_text(encoding="utf-8")
     assert "F7 corrected to VERIFIED-BY-MAIN, and since" in sb.DATA.read_text(encoding="utf-8")
 

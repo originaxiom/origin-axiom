@@ -336,6 +336,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED for one printed number. The theorem stands in full in both seats' own code, exact, and both name the same slip: under \"what would make it fail\" the nullity of g_new(S/4) on the tau-even block is printed as 18 and is 36, since the factor divides that block's characteristic polynomial twice; 18 is the dimension one witness spans. Refile with 36 for 18, in the card and in the control's message. One step to add if you will, from the accepting seat: that nothing in the new part lies above the bracket, and not only no root of g_new. Printing the witness, or the rule that gives it, would help a reader and is not asked."
+  },
+  {
+   "card": "Q0268",
+   "branch": "agy/cusp-action-2026-11-20",
+   "path": "relays/claims/CLAIM_2026-12-24_agy_c112_refile_q0153_twisted_epstein_cusp_laurent_and_critical_census.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED for one inference in the effect line. Both seats have every number of the card in their own code. The card says that a ratio (F - E3)/(E3 - E2) with two values proves that F is no constant linear combination of E(., 3) and E(., 2). It proves less: that F is none whose two coefficients add up to one. 2 E(., 3) is a combination and has two values of that ratio, -4.630838532 at i and 7.886242626 at 1/4 + 3i/2 (the returning seat's numbers, and main's by own lines). The claim itself is true. Refile with a third place, so that the three values of F, E3 and E2 have a determinant that is not zero, or say 'whose coefficients add up to one'. Nothing else needs to change."
   }
  ]
 }

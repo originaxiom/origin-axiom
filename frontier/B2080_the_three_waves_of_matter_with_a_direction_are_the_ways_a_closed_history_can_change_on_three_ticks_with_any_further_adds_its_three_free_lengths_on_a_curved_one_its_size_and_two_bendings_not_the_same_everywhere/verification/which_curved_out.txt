@@ -1,0 +1,125 @@
+F           ticks 1, places [1]                    rule no  met no
+LF          ticks 1, places [2]                    rule no  met no
+LLF         ticks 1, places [3]                    rule no  met no
+FFF         ticks 3, places [1, 1, 1]              rule no  met no
+LLLF        ticks 1, places [4]                    rule no  met no
+LFFF        ticks 3, places [1, 1, 2]              rule no  met no
+LLLLF       ticks 1, places [5]                    rule no  met no
+LLFFF       ticks 3, places [1, 1, 3]              rule no  met no
+LFLFF       ticks 3, places [2, 1, 2]              rule no  met no
+FFFFF       ticks 5, places [1, 1, 1, 1, 1]        rule yes met 4.68603
+LLLLLF      ticks 1, places [6]                    rule no  met no
+LLLFFF      ticks 3, places [1, 1, 4]              rule no  met no
+LLFLFF      ticks 3, places [2, 1, 3]              rule no  met no
+LLFFLF      ticks 3, places [1, 2, 3]              rule no  met no
+LFLFLF      ticks 3, places [2, 2, 2]              rule yes met 5.33349
+LFFFFF      ticks 5, places [1, 1, 1, 1, 2]        rule yes met 6.08965
+LLLLLLF     ticks 1, places [7]                    rule no  met no
+LLLLFFF     ticks 3, places [1, 1, 5]              rule no  met no
+LLLFLFF     ticks 3, places [2, 1, 4]              rule no  met no
+LLLFFLF     ticks 3, places [1, 2, 4]              rule no  met no
+LLFLLFF     ticks 3, places [3, 1, 3]              rule no  met no
+LLFLFLF     ticks 3, places [2, 2, 3]              rule yes met 6.31220
+LLFFFFF     ticks 5, places [1, 1, 1, 1, 3]        rule yes met 6.60860
+LFLFFFF     ticks 5, places [2, 1, 1, 1, 2]        rule yes met 8.26090
+LFFLFFF     ticks 5, places [1, 2, 1, 1, 2]        rule yes met 7.43348
+FFFFFFF     ticks 7, places [1, 1, 1, 1, 1, 1, 1]  rule yes met 9.88228
+LLLLLLLF    ticks 1, places [8]                    rule no  met no
+LLLLLFFF    ticks 3, places [1, 1, 6]              rule no  met no
+LLLLFLFF    ticks 3, places [2, 1, 5]              rule no  met no
+LLLLFFLF    ticks 3, places [1, 2, 5]              rule no  met no
+LLLFLLFF    ticks 3, places [3, 1, 4]              rule no  met no
+LLLFLFLF    ticks 3, places [2, 2, 4]              rule yes met 6.70988
+LLLFFLLF    ticks 3, places [1, 3, 4]              rule no  met no
+LLLFFFFF    ticks 5, places [1, 1, 1, 1, 4]        rule yes met 6.85722
+LLFLLFLF    ticks 3, places [3, 2, 3]              rule yes met 7.51769
+LLFLFFFF    ticks 5, places [2, 1, 1, 1, 3]        rule yes met 9.08080
+LLFFLFFF    ticks 5, places [1, 2, 1, 1, 3]        rule yes met 7.96267
+LLFFFLFF    ticks 5, places [1, 1, 2, 1, 3]        rule yes met 7.96267
+LLFFFFLF    ticks 5, places [1, 1, 1, 2, 3]        rule yes met 9.08080
+LFLFLFFF    ticks 5, places [2, 2, 1, 1, 2]        rule yes met 10.45467
+LFLFFLFF    ticks 5, places [2, 1, 2, 1, 2]        rule yes met 9.37436
+LFFFFFFF    ticks 7, places [1, 1, 1, 1, 1, 1, 2]  rule yes met 11.40493
+LLLLLLLLF   ticks 1, places [9]                    rule no  met no
+LLLLLLFFF   ticks 3, places [1, 1, 7]              rule no  met no
+LLLLLFLFF   ticks 3, places [2, 1, 6]              rule no  met no
+LLLLLFFLF   ticks 3, places [1, 2, 6]              rule no  met no
+LLLLFLLFF   ticks 3, places [3, 1, 5]              rule no  met no
+LLLLFLFLF   ticks 3, places [2, 2, 5]              rule yes met 6.91175
+LLLLFFLLF   ticks 3, places [1, 3, 5]              rule no  met no
+LLLLFFFFF   ticks 5, places [1, 1, 1, 1, 5]        rule yes met 6.99573
+LLLFLLLFF   ticks 3, places [4, 1, 4]              rule no  met no
+LLLFLLFLF   ticks 3, places [3, 2, 4]              rule yes met 8.00216
+LLLFLFLLF   ticks 3, places [2, 3, 4]              rule yes met 8.00216
+LLLFLFFFF   ticks 5, places [2, 1, 1, 1, 4]        rule yes met 9.46485
+LLLFFLFFF   ticks 5, places [1, 2, 1, 1, 4]        rule yes met 8.22423
+LLLFFFLFF   ticks 5, places [1, 1, 2, 1, 4]        rule yes met 8.22423
+LLLFFFFLF   ticks 5, places [1, 1, 1, 2, 4]        rule yes met 9.46485
+LLFLLFLLF   ticks 3, places [3, 3, 3]              rule yes met 9.10361
+LLFLLFFFF   ticks 5, places [3, 1, 1, 1, 3]        rule yes met 10.02007
+LLFLFLFFF   ticks 5, places [2, 2, 1, 1, 3]        rule yes met 11.33585
+LLFLFFLFF   ticks 5, places [2, 1, 2, 1, 3]        rule yes met 10.14630
+LLFLFFFLF   ticks 5, places [2, 1, 1, 2, 3]        rule yes met 11.65941
+LLFFLLFFF   ticks 5, places [1, 3, 1, 1, 3]        rule yes met 8.50039
+LLFFLFLFF   ticks 5, places [1, 2, 2, 1, 3]        rule yes met 9.86718
+LLFFLFFLF   ticks 5, places [1, 2, 1, 2, 3]        rule yes met 10.14630
+LLFFFLFLF   ticks 5, places [1, 1, 2, 2, 3]        rule yes met 11.33585
+LLFFFFFFF   ticks 7, places [1, 1, 1, 1, 1, 1, 3]  rule yes met 12.08666
+LFLFLFLFF   ticks 5, places [2, 2, 2, 1, 2]        rule yes met 12.19665
+LFLFFFFFF   ticks 7, places [2, 1, 1, 1, 1, 1, 2]  rule yes met 13.44518
+LFFLFFFFF   ticks 7, places [1, 2, 1, 1, 1, 1, 2]  rule yes met 12.74598
+LFFFLFFFF   ticks 7, places [1, 1, 2, 1, 1, 1, 2]  rule yes met 13.01307
+FFFFFFFFF   ticks 9, places [1, 1, 1, 1, 1, 1, 1, 1, 1] rule yes met 14.74741
+LLLLLLLLLF  ticks 1, places [10]                   rule no  met no
+LLLLLLLFFF  ticks 3, places [1, 1, 8]              rule no  met no
+LLLLLLFLFF  ticks 3, places [2, 1, 7]              rule no  met no
+LLLLLLFFLF  ticks 3, places [1, 2, 7]              rule no  met no
+LLLLLFLLFF  ticks 3, places [3, 1, 6]              rule no  met no
+LLLLLFLFLF  ticks 3, places [2, 2, 6]              rule yes met 7.02845
+LLLLLFFLLF  ticks 3, places [1, 3, 6]              rule no  met no
+LLLLLFFFFF  ticks 5, places [1, 1, 1, 1, 6]        rule yes met 7.08085
+LLLLFLLLFF  ticks 3, places [4, 1, 5]              rule no  met no
+LLLLFLLFLF  ticks 3, places [3, 2, 5]              rule yes met 8.24580
+LLLLFLFLLF  ticks 3, places [2, 3, 5]              rule yes met 8.24580
+LLLLFLFFFF  ticks 5, places [2, 1, 1, 1, 5]        rule yes met 9.67401
+LLLLFFLLLF  ticks 3, places [1, 4, 5]              rule no  met no
+LLLLFFLFFF  ticks 5, places [1, 2, 1, 1, 5]        rule yes met 8.37259
+LLLLFFFLFF  ticks 5, places [1, 1, 2, 1, 5]        rule yes met 8.37259
+LLLLFFFFLF  ticks 5, places [1, 1, 1, 2, 5]        rule yes met 9.67401
+LLLFLLLFLF  ticks 3, places [4, 2, 4]              rule yes met 8.51918
+LLLFLLFLLF  ticks 3, places [3, 3, 4]              rule yes met 9.73948
+LLLFLLFFFF  ticks 5, places [3, 1, 1, 1, 4]        rule yes met 10.45521
+LLLFLFLFFF  ticks 5, places [2, 2, 1, 1, 4]        rule yes met 11.75941
+LLLFLFFLFF  ticks 5, places [2, 1, 2, 1, 4]        rule yes met 10.51981
+LLLFLFFFLF  ticks 5, places [2, 1, 1, 2, 4]        rule yes met 12.21515
+LLLFFLLFFF  ticks 5, places [1, 3, 1, 1, 4]        rule yes met 8.76818
+LLLFFLFLFF  ticks 5, places [1, 2, 2, 1, 4]        rule yes met 10.12438
+LLLFFLFFLF  ticks 5, places [1, 2, 1, 2, 4]        rule yes met 10.51981
+LLLFFFLLFF  ticks 5, places [1, 1, 3, 1, 4]        rule yes met 8.76818
+LLLFFFLFLF  ticks 5, places [1, 1, 2, 2, 4]        rule yes met 11.75941
+LLLFFFFLLF  ticks 5, places [1, 1, 1, 3, 4]        rule yes met 10.45521
+LLLFFFFFFF  ticks 7, places [1, 1, 1, 1, 1, 1, 4]  rule yes met 12.43798
+LLFLLFLFFF  ticks 5, places [3, 2, 1, 1, 3]        rule yes met 12.72878
+LLFLLFFLFF  ticks 5, places [3, 1, 2, 1, 3]        rule yes met 11.01391
+LLFLLFFFLF  ticks 5, places [3, 1, 1, 2, 3]        rule yes met 12.72878
+LLFLFLLFFF  ticks 5, places [2, 3, 1, 1, 3]        rule yes met 12.23080
+LLFLFLFLFF  ticks 5, places [2, 2, 2, 1, 3]        rule yes met 12.97606
+LLFLFLFFLF  ticks 5, places [2, 2, 1, 2, 3]        rule yes met 13.36611
+LLFLFFLLFF  ticks 5, places [2, 1, 3, 1, 3]        rule yes met 10.62867
+LLFLFFLFLF  ticks 5, places [2, 1, 2, 2, 3]        rule yes met 13.36611
+LLFLFFFFFF  ticks 7, places [2, 1, 1, 1, 1, 1, 3]  rule yes met 14.36896
+LLFFLLFFLF  ticks 5, places [1, 3, 1, 2, 3]        rule yes met 10.62867
+LLFFLFLFLF  ticks 5, places [1, 2, 2, 2, 3]        rule yes met 12.97606
+LLFFLFFFFF  ticks 7, places [1, 2, 1, 1, 1, 1, 3]  rule yes met 13.37707
+LLFFFLFFFF  ticks 7, places [1, 1, 2, 1, 1, 1, 3]  rule yes met 13.74133
+LLFFFFLFFF  ticks 7, places [1, 1, 1, 2, 1, 1, 3]  rule yes met 13.74133
+LLFFFFFLFF  ticks 7, places [1, 1, 1, 1, 2, 1, 3]  rule yes met 13.37707
+LLFFFFFFLF  ticks 7, places [1, 1, 1, 1, 1, 2, 3]  rule yes met 14.36896
+LFLFLFLFLF  ticks 5, places [2, 2, 2, 2, 2]        rule yes met 14.60306
+LFLFLFFFFF  ticks 7, places [2, 2, 1, 1, 1, 1, 2]  rule yes met 15.34853
+LFLFFLFFFF  ticks 7, places [2, 1, 2, 1, 1, 1, 2]  rule yes met 14.78286
+LFLFFFLFFF  ticks 7, places [2, 1, 1, 2, 1, 1, 2]  rule yes met 15.16166
+LFLFFFFLFF  ticks 7, places [2, 1, 1, 1, 2, 1, 2]  rule yes met 14.78286
+LFFLFFLFFF  ticks 7, places [1, 2, 1, 2, 1, 1, 2]  rule yes met 14.18167
+LFFFFFFFFF  ticks 9, places [1, 1, 1, 1, 1, 1, 1, 1, 2] rule yes met 16.26484
+124 histories, 0 against the rule

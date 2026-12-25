@@ -1,0 +1,50 @@
+FFFFF: volume 4.686034, 20 faces, radius 1.383
+  L = 14, 719 equations for 305 unknowns; after the four linear functions the least singular values are 1.2e-06 1.4e-06 1.7e-03 1.9e-03;  volume by the points 4.68603, trace 1e-09
+  FFFFF | one wave 1.0137 to 1.0137 | both together 1.0066 | both, least and greatest against the mean 0.902 to 1.239
+  L = 18, 719 equations for 441 unknowns; after the four linear functions the least singular values are 3.9e-08 4.8e-08 5.6e-04 6.2e-04;  volume by the points 4.68603, trace 2e-09
+  FFFFF | one wave 1.0136 to 1.0137 | both together 1.0066 | both, least and greatest against the mean 0.902 to 1.220
+LFLFLF: volume 5.333490, 36 faces, radius 1.384
+  L = 14, 4314 equations for 369 unknowns; after the four linear functions the least singular values are 3.1e-06 3.1e-06 3.9e-03 4.2e-03;  volume by the points 5.33349, trace 1e-09
+  LFLFLF | one wave 1.1113 to 1.1114 | both together 1.0104 | both, least and greatest against the mean 0.844 to 1.245
+  L = 18, 4314 equations for 505 unknowns; after the four linear functions the least singular values are 2.7e-07 2.8e-07 3.1e-03 3.3e-03;  volume by the points 5.33349, trace 2e-09
+  LFLFLF | one wave 1.1113 to 1.1113 | both together 1.0104 | both, least and greatest against the mean 0.844 to 1.245
+LLFLFLF: volume 6.312196, 42 faces, radius 1.492
+  L = 14, 5538 equations for 393 unknowns; after the four linear functions the least singular values are 1.1e-05 1.5e-05 2.8e-03 3.4e-03;  volume by the points 6.31220, trace 1e-09
+  LLFLFLF | one wave 1.0865 to 1.2988 | both together 1.0107 | both, least and greatest against the mean 0.832 to 1.337
+  L = 18, 5538 equations for 529 unknowns; after the four linear functions the least singular values are 8.9e-07 1.6e-06 2.0e-03 2.5e-03;  volume by the points 6.31220, trace 1e-09
+  LLFLFLF | one wave 1.0864 to 1.2983 | both together 1.0107 | both, least and greatest against the mean 0.833 to 1.332
+LLFFFFF: volume 6.608600, 50 faces, radius 1.709
+  L = 14, 6573 equations for 425 unknowns; after the four linear functions the least singular values are 8.1e-06 1.4e-05 2.3e-03 2.8e-03;  volume by the points 6.60859, trace 1e-09
+  LLFFFFF | one wave 1.0236 to 1.4503 | both together 1.0206 | both, least and greatest against the mean 0.830 to 1.705
+  L = 18, 6573 equations for 561 unknowns; after the four linear functions the least singular values are 8.0e-07 2.1e-06 1.6e-03 1.7e-03;  volume by the points 6.60859, trace 1e-09
+  LLFFFFF | one wave 1.0236 to 1.4505 | both together 1.0206 | both, least and greatest against the mean 0.831 to 1.701
+LLLLFLFLF: volume 6.911754, 54 faces, radius 2.000
+  L = 14, 6859 equations for 441 unknowns; after the four linear functions the least singular values are 1.9e-05 2.6e-05 1.3e-03 1.8e-03;  volume by the points 6.91180, trace 2e-09
+  LLLLFLFLF | one wave 1.0875 to 1.8255 | both together 1.0695 | both, least and greatest against the mean 0.776 to 2.588
+  L = 20, 6859 equations for 657 unknowns; after the four linear functions the least singular values are 8.3e-07 1.3e-06 1.9e-04 1.9e-04;  volume by the points 6.91180, trace 2e-09
+  LLLLFLFLF | one wave 1.0874 to 1.8266 | both together 1.0696 | both, least and greatest against the mean 0.785 to 2.554
+LFFLFFF: volume 7.433485, 48 faces, radius 1.343
+  L = 14, 6169 equations for 417 unknowns; after the four linear functions the least singular values are 9.4e-06 1.0e-05 1.6e-03 1.7e-03;  volume by the points 7.43348, trace 1e-09
+  LFFLFFF | one wave 1.0250 to 1.2902 | both together 1.0091 | both, least and greatest against the mean 0.786 to 1.210
+  L = 18, 6169 equations for 553 unknowns; after the four linear functions the least singular values are 9.1e-07 1.0e-06 1.6e-03 1.7e-03;  volume by the points 7.43348, trace 1e-09
+  LFFLFFF | one wave 1.0249 to 1.2898 | both together 1.0091 | both, least and greatest against the mean 0.786 to 1.205
+LLFLLFLF: volume 7.517690, 48 faces, radius 1.543
+  L = 14, 6367 equations for 417 unknowns; after the four linear functions the least singular values are 1.3e-05 1.6e-05 4.5e-04 6.9e-04;  volume by the points 7.51769, trace 1e-09
+  LLFLLFLF | one wave 1.0752 to 1.3333 | both together 1.0130 | both, least and greatest against the mean 0.766 to 1.323
+  L = 18, 6367 equations for 553 unknowns; after the four linear functions the least singular values are 1.2e-06 1.8e-06 4.5e-04 6.9e-04;  volume by the points 7.51769, trace 1e-09
+  LLFLLFLF | one wave 1.0751 to 1.3332 | both together 1.0131 | both, least and greatest against the mean 0.765 to 1.319
+FFFFFFF: volume 9.882283, 58 faces, radius 1.412
+  L = 14, 7104 equations for 457 unknowns; after the four linear functions the least singular values are 9.9e-06 1.0e-05 2.4e-03 2.5e-03;  volume by the points 9.88228, trace 2e-09
+  FFFFFFF | one wave 1.0891 to 1.0892 | both together 1.0612 | both, least and greatest against the mean 0.726 to 1.683
+  L = 18, 7104 equations for 593 unknowns; after the four linear functions the least singular values are 1.4e-06 1.5e-06 2.0e-03 2.0e-03;  volume by the points 9.88228, trace 2e-09
+  FFFFFFF | one wave 1.0893 to 1.0893 | both together 1.0614 | both, least and greatest against the mean 0.722 to 1.684
+LFLFLFFF: volume 10.454666, 52 faces, radius 1.470
+  L = 14, 6800 equations for 433 unknowns; after the four linear functions the least singular values are 2.1e-05 3.6e-05 3.2e-03 4.1e-03;  volume by the points 10.45467, trace 2e-09
+  LFLFLFFF | one wave 1.0698 to 1.1987 | both together 1.0342 | both, least and greatest against the mean 0.581 to 1.498
+  L = 18, 6800 equations for 569 unknowns; after the four linear functions the least singular values are 3.2e-06 4.4e-06 2.5e-03 3.2e-03;  volume by the points 10.45467, trace 2e-09
+  LFLFLFFF | one wave 1.0700 to 1.1986 | both together 1.0344 | both, least and greatest against the mean 0.581 to 1.499
+LFFFFFFF: volume 11.404930, 58 faces, radius 1.545
+  L = 14, 7764 equations for 457 unknowns; after the four linear functions the least singular values are 2.8e-05 3.4e-05 3.0e-03 3.3e-03;  volume by the points 11.40493, trace 2e-09
+  LFFFFFFF | one wave 1.0851 to 1.1833 | both together 1.0642 | both, least and greatest against the mean 0.642 to 1.714
+  L = 18, 7764 equations for 593 unknowns; after the four linear functions the least singular values are 4.1e-06 5.2e-06 2.6e-03 2.8e-03;  volume by the points 11.40493, trace 2e-09
+  LFFFFFFF | one wave 1.0854 to 1.1835 | both together 1.0645 | both, least and greatest against the mean 0.639 to 1.717

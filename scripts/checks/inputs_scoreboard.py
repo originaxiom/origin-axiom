@@ -275,9 +275,28 @@ def load():
             (ROOT / "docs" / "LAW_MAP.md").read_text(encoding="utf-8"))
 
 
+def with_a_made_up_frame():
+    """(the board with a small made-up line in frame E's place, the registry, the law map): for the selftest and for the tests. What frame
+    E puts in is main's to change, and a check of the machinery that leans on it turns when the list does (main's M170, 2026-12-25)"""
+    d, reg, lm = load()
+    shared = next(x for x in d["shared_block"] if x["id"] == "S01")
+    names = {"E01": "the first choice", "E02": "the second choice", "E03": "the third choice"}
+    d["frames"]["E"] = {
+        "name": "a made-up line: it stands for no work of the record", "status": "made up", "head": "Nothing is meant by it.",
+        "claims": [], "held_out": [], "graded_input": [], "no_frame": [], "shared": ["S01"],
+        "joints": [{"id": i, "name": n, "type": "CHOSEN", "basis": "B2", "feeds": [], "register": "", "same_as": ""} for i, n in names.items()],
+        "numbers": [{"id": "seven", "of": "E03", "name": "how many there are"}],
+        "counts": [{"date": "2026-01-01", "choices": 6, "numbers": 2, "basis": "B1"},
+                   {"date": "2026-01-02", "choices": 3, "numbers": 2, "basis": "B2", "list": {**names, "seven": "how many there are", "eight": "how wide it is"}},
+                   {"date": "2026-01-03", "choices": 4, "numbers": 2, "basis": "B3", "say": "counted late", "in": {"S01": shared["name"]}, "out": []},
+                   {"date": "2026-01-04", "choices": 4, "numbers": 1, "basis": "B4", "in": {}, "out": ["eight"]}]}
+    return d, reg, lm
+
+
 def selftest():
     """each planted defect has to be refused, and is counted here, not by hand (R100-4)"""
-    d, reg, lm = load()
+    assert not validate(*load()), validate(*load())
+    d, reg, lm = with_a_made_up_frame()
     assert not validate(d, reg, lm), validate(d, reg, lm)
     joint = lambda f, i=0: lambda p: p["frames"][f]["joints"][i]
     a0, e0, e1 = joint("A"), joint("E"), joint("E", 1)

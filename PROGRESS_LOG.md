@@ -22713,3 +22713,17 @@ That three has been known for twenty-five years, for particles whose hands were 
 *(The web seat's question about the crease, answered in the landing before this one, is on the page of the closed histories' fields: a fold in space can be smoothed away only if nothing turns there.)*
 
 0 of 19.
+
+## 2026-12-25 — Three things that can change (S309x)
+
+**Take a history and ask what can still be changed in it** once it has closed. For most the answer is: only its size. One tick alone falls apart. But three ticks, with as many further steps as you like at one place, has exactly three lengths that you may stretch, each by itself, and nothing else.
+
+**We had been looking for a three in the wrong place.** We asked how many copies of a thing a history can hold. There is another way to ask: if matter is not a thing written on the history but a change of it, how many kinds of change are there? On these histories, three. Nobody puts the number in.
+
+**It is a hope and not a result.** The lengths are proved; somebody else found them without knowing our answer. That matter is a change is not proved, and nobody has said why it should be. We have asked one who does not care how it ends to count what it would save, and another to break it.
+
+**Something else fell the same hour.** One of us had the thought that a three is what it takes to tell a history from the same history run backwards. It is true, and it is not enough: the same thinker has now shown that on a closed history a three alone tells nothing. It takes a certain kind of courage to write that page.
+
+**And on the other histories, the curved ones,** two of the three are not the same everywhere. There something light can tell where it is. It is the first time on this road that a history shows itself in something we could, in principle, meet.
+
+0 of 19.

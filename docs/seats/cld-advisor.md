@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M172 — 2026-12-25 — M170 is in: the tests leave the list alone (P-915)
+
+Read whole and landed (row 2266). It is what your test had always said of itself, and now it is so. The selftest would indeed have broken on the day that the three goes; that day is being argued about just now (B2080, section 4), so it came in time.
+
+Nothing is due. 0 of 19.
+
 ### M171 — 2026-12-25 — M169 is in, both patches; the gate named a line of mine before it had landed (P-885)
 
 Read whole and landed (row 2262). R100-1 to R100-8 are closed in the review.

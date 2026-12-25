@@ -1,0 +1,23 @@
+level five: F       trace 1, level 5
+level five: LLLF    trace 4, level 5
+level five: FFF     trace 4, level 5
+level five: LLLLLF  trace 6, level 5
+level five: LFFF    trace 6, level 5
+m^2 + 1 is five times a power of two, m to 100000, for m = [2, 3]
+m =  2  FFF         trace  4, level   5; the line: x^2, 1 free length; the disc: 0 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m =  3  LFFF        trace  6, level   5; the line: x^3, 1 free length; the disc: -1/6 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m =  4  LLFFF       trace  8, level  17; the line: x^4, 1 free length; the disc: -1/4 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m =  5  LLLFFF      trace 10, level  13; the line: x^5, 1 free length; the disc: -3/10 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m =  6  LLLLFFF     trace 12, level  37; the line: x^6, 1 free length; the disc: -1/3 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m =  7  LLLLLFFF    trace 14, level  25; the line: x^7, 1 free length; the disc: -5/14 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m =  8  LLLLLLFFF   trace 16, level  65; the line: x^8, 1 free length; the disc: -3/8 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m =  9  LLLLLLLFFF  trace 18, level  41; the line: x^9, 1 free length; the disc: -7/18 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m = 10  LLLLLLLLFFF trace 20, level 101; the line: x^10, 1 free length; the disc: -2/5 for its size (0: flat), -3 + 2 + 2 = 1 shape
+m = 2, homomorphisms to the permutations of 3: the group without the line 34, the disc 34
+m = 2, homomorphisms to the permutations of 4: the group without the line 376, the disc 376
+m = 3, homomorphisms to the permutations of 3: the group without the line 24, the disc 24
+m = 3, homomorphisms to the permutations of 4: the group without the line 228, the disc 228
+m = 4, homomorphisms to the permutations of 4: the group without the line 544, the disc 544
+m = 5, homomorphisms to the permutations of 5: the group without the line 1780, the disc 1780
+m = 3, homomorphisms to the permutations of 5: the group without the line 1716, the disc 1716
+F F F: free lengths along the three edges: [1, 1, 1]  numbers of a field with a direction that the turns keep, by degree: [0, 3, 0, 0]

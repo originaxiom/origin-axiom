@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1776** |
-| words of findings prose | **1,676,908** |
+| research arcs with findings | **1777** |
+| words of findings prose | **1,681,045** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1776** (100.0 %) |
+| arcs carrying an authored verdict | **1777** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1265 |
+| PROVED | 1266 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2079`** (1634 words, 0 locks)  
-“ON A CURVED CLOSED HISTORY THAT KEEPS THE THREE PARITIES EACH HAS A FIXED LENGTH (PROVED for the rule of which are equal; the lengths computed in floating numbers; the work of the session of the closed line, made again by main; data-free): on an odd history closed with no axis that keeps the three parities of two records and whose space is hyperbolic, the shortest closed curves of the three parities have the same length if the run is a power of a run that turns the cube by a third, two of them have the same if the run is its own reverse, and the parity that differs can be read off the word; on the nine such histories of up to eleven adds that leave the cube unturned, and on three more of up to nine adds that turn it by a half, the word tells it all, and where it knows of no reason the three differ; none of them has the level five.”  
-`B2079_on_a_curved_closed_history_that_keeps_the_three_parities_each_has_a_fixed_length_all_equal_on_a_power_of_a_third_turn_run_two_equal_on_a_run_that_is_its_own_reverse_and_nothing_makes_two_equal_on_the_others/FINDINGS.md`
+**PROVED — `B2080`** (4137 words, 0 locks)  
+“THE THREE WAVES OF MATTER WITH A DIRECTION ARE WAYS IN WHICH A CLOSED HISTORY CAN CHANGE (PROVED for what they are; data-free): for every m from 2 on the history of three ticks and m - 2 further adds, closed with no axis, is a line times a surface, the surface with T divided out a disc with a mirror edge and with one half-turn and one m-th turn inside; it has exactly three free lengths, and a field that is the forms with a direction has on it exactly three waves, all of one hand, which are the changes of these three lengths; its level is five for m = 2 and m = 3 and no other; on a closed hyperbolic history with no axis one of the three is the size and the other two (sm3) are the symmetric tensors without trace and curl, the first cohomology of the group with space-time for coefficients, two net on every such history, two and no more on the fourteen computed, and not the same everywhere, with a pure number each, 1.0136 on five ticks.”  
+`B2080_the_three_waves_of_matter_with_a_direction_are_the_ways_a_closed_history_can_change_on_three_ticks_with_any_further_adds_its_three_free_lengths_on_a_curved_one_its_size_and_two_bendings_not_the_same_everywhere/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

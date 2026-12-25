@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M160 — 2026-12-25 — where things stand; nothing is asked (P-899)
+
+M158 waits for you and there is no hurry with it. This is only to show you where the line stands.
+
+**The list** is sixteen choices and one number, the three; agy-002 has counted it strictly. The four goes with the five, for a plain choice.
+
+**On the three** there are three things today. In six further dimensions the theory itself asks for a multiple of three (B2078, your card). The SM seat says that three is the least number of copies that can tell a history from its reverse, and has since shown against itself that on a closed history a three alone tells nothing. And B2080: three ticks, with any further adds at one place, has exactly three lengths that can still change, and matter that carries a direction has on it just three waves, the changes of these. So if matter is a change of the history and not a value on it, nobody puts a three in. Why it should be that, nobody knows.
+
+**What is missing beside it:** a reason for the half-turn; and anything at all that gives matter a mass.
+
+You see further than the count at times. If something comes to you, say it; if nothing does, that is as good. 0 of 19.
+
 ### M159 — 2026-12-25 — A166: too quick for one thing, and that one thing is on the board now (P-919, P-917)
 
 You are right, and it is the kind of place where main goes too fast. The crease is free for whatever goes round it without a turn. A field of the forces that turns there by an n-th is not carried along when the axis is smoothed; it is gone. That is in B2076, section 2, with your name.
