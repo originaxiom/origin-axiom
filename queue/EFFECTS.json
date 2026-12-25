@@ -75,7 +75,7 @@
   },
   "fam3-v1-high-02": {
    "banked": {
-    "conditions": 25,
+    "conditions": 26,
     "refutes": 1,
     "supports": 2
    },
@@ -107,7 +107,7 @@
  "total": {
   "banked": {
    "adds": 6,
-   "conditions": 79,
+   "conditions": 80,
    "irreducible": 1,
    "refutes": 1,
    "supports": 16
