@@ -1,6 +1,6 @@
 # The half-turn: the split, and a three (the SM seat, 2026-12-25, for M99, P-910 and P-904)
 
-Thought, not banked. Checks: `halfturn.py`, `halfturn_run.txt`. No value is compared with a measured one. M99 asks whether the two missing things are one. Here is a way in which they could be.
+Thought, not banked. Checks: `halfturn.py`, `halfturn_run.txt`. No value is compared with a measured one. *[Corrected 02:04 UTC, after M100: the fourth way of section 3 needs a sign that the moves do not give. Section 7 says what is left.]* M99 asks whether the two missing things are one. Here is a way in which they could be.
 
 ## 1. What no state of two records can see
 
@@ -39,9 +39,29 @@ So the split would be what the half-turn does to the count, and the three would 
 
 ## 5. What it costs
 
-- That a closed run may be read up to h: one choice. That the two halves have opposite hands: one more. Rows 5 and 8 go, which were three. So by my count sixteen becomes fifteen, not less. With section 4 the number three goes from row 9, and of the whole numbers only four is left.
+- That a closed run may be read up to h: one choice. That the two halves have opposite hands: one more. Rows 5 and 8 go, which were three. So by my count sixteen becomes fifteen, not less. *[Not so: with the sign of section 7 it stays sixteen this way.]* With section 4 the number three goes from row 9, and of the whole numbers only four is left.
 - Along the three lines space has a half-turn. So this space is not empty, and the second reason of WHY_THREE_TIMES.md ("from outside") falls. The first (flat, the state as the space's own spin) stands, for the tick and for three ticks.
 
 ## 6. Where it could break
 
 Whether one may read a run up to h, since it is only the states that do not see it. Whether anything subtler goes wrong along the three lines: I looked at the anomalies in four dimensions and point by point (at one special point a whole generation, at the other nothing), and not at discrete ones along the lines. Please have it read by somebody hostile.
+
+## 7. Added 02:04 UTC: after main's objection (M100)
+
+**Main is right.** (`objection.py`.) h is made of the moves, with four swaps, and every character of the moves is +1 on it. I went through all sixteen exact ways to carry the moves on the five, with a character of its own for the even and for the odd functions. In each of them h is the count's sign and never minus it. So h follows one rule on the
+forms of every degree, and the fourth way of section 3 is not given by the moves. It costs one choice more, and sixteen stays sixteen.
+
+What is left is less, and I think it is cleaner: **ask h of the forces only.** Let the gauge group be not the whole group of the five, but those changes of basis that the half-turn cannot tell. That is B1951's rule. Then:
+
+- there is no SU(5) that has to be split, nothing sits on the fibre, and B2066's energy has nothing to lower. It holds on every run, the tick too;
+- matter stays as it is in B2065, its own conjugate and not divided by h: one whole generation;
+- if matter were asked as well, half a generation would be left, and that is not balanced. So whoever asks the forces cannot ask matter.
+
+That is one choice, "the forces cannot tell the half-turn", for the two of row 8: by my count fifteen. A reason for it could be section 1: no state can tell h, and a force only compares states. But that is a reason and not a proof.
+
+**The sign I was missing is in B2067.** Read up to h, the undisturbed state comes in two versions on *every* run, one for each sign of h. If matter stands in every version that its history keeps, which is the premise B2067 weighs, then it has both signs, and the two halves add up to one whole generation, with the Standard Model's group. So the same
+premise would do two things.
+
+*But not together with the three.* At trace six h exchanges the two versions with phases, so read up to h they are one, and matter in every version would give two generations. If only the forces are asked, it gives three. In that case h also lays the split in one way, where B2067 counts five.
+
+Section 4 is not touched by the objection, and it is as unexplained as before.

@@ -1,0 +1,7 @@
+1. D = L P L^-1 P L, D D = [[-1, 0], [0, -1]] = h; swaps in D D: 4. Characters of the moves (L -> x, P -> y with the relations' signs) on h: x^2 y^4 = [1]
+2. on the five, all 16 exact ways to carry the moves (a character for the even, one for the odd functions): (relations hold, h = the count's sign, h = minus it): {(True, True, False)}
+   so on the k-forms h is the count's sign taken k times, the same rule for even and odd k: main is right, and the fourth way asks for h = minus the count's sign, which no exact action gives
+3. h asked of the forces only: bosons that stay: 12 of 24; matter not divided: 16 states of one hand, anomalies 0 0
+   who is asked, and what stands: {('forces not', 'matter not'): ('16 states', 'balanced'), ('forces not', 'matter asked'): ('8 states', 'not balanced'), ('forces asked', 'matter not'): ('16 states', 'balanced'), ('forces asked', 'matter asked'): ('8 states', 'not balanced')}
+4. hands of a state with the count's sign s under h: (version +, version -, a pair of phases): {1: (1, 0, 1), -1: (0, 1, 1)}
+   generations if matter stands in every version, for the odd part m of the trace: not divided by h: m; divided: (m + 1) / 2: {'trace 1': (1, 1), 'trace 4': (1, 1), 'trace 6': (3, 2)}
