@@ -1,0 +1,12 @@
+g = 0.01: the pair 1.951852; by member dimension {1: 1.951852, 2: 2.014243, 3: 2.014243, 4: 2.014243}; bound for every dimension 2.014259, gap 1.7e-05; first reached at 2
+   U's multiplicities (1, 1, 0), S's 1+: |traces| (2.01, 0.0, 0.0, 0.0, 0.0, 0.06, 1.96, 0.0, 0.0); commutant 1; group 4095 (capped); angles of L's eigenvalues on a member [90.415, 179.585]; spectrum of H [-2.01424, -1.98575, -0.02869, -0.0002]
+g = 0.02: the pair 1.971852; by member dimension {1: 1.971852, 2: 2.02869, 3: 2.02869, 4: 2.02869}; bound for every dimension 2.028707, gap 1.7e-05; first reached at 2
+   U's multiplicities (1, 1, 0), S's 1+: |traces| (2.03, 0.0, 0.0, 0.0, 0.0, 0.12, 1.91, 0.0, 0.0); commutant 1; group 4095 (capped); angles of L's eigenvalues on a member [90.852, 179.148]; spectrum of H [-2.02869, -1.97127, -0.05823, -0.00081]
+g = 0.05: the pair 2.031852; by member dimension {1: 2.031852, 2: 2.07331, 3: 2.07331, 4: 2.07331}; bound for every dimension 2.073327, gap 1.6e-05; first reached at 2
+   U's multiplicities (1, 1, 0), S's 1+: |traces| (2.08, 0.0, 0.0, 0.0, 0.0, 0.33, 1.75, 0.0, 0.0); commutant 1; group 4095 (capped); angles of L's eigenvalues on a member [-87.704, -2.296]; spectrum of H [0.0052, 0.15244, 1.92606, 2.07331]
+g = 0.10: the pair 2.131852; by member dimension {1: 2.131852, 2: 2.152319, 3: 2.152319, 4: 2.152319}; bound for every dimension 2.152334, gap 1.5e-05; first reached at 2
+   U's multiplicities (1, 1, 0), S's 1+: |traces| (2.17, 0.0, 0.0, 0.0, 0.0, 0.79, 1.38, 0.0, 0.0); commutant 1; group 4095 (capped); angles of L's eigenvalues on a member [95.232, 174.768]; spectrum of H [-2.15232, -1.84145, -0.33261, -0.02174]
+g = 0.15: the pair 2.231852; by member dimension {1: 2.231852, 2: 2.238039, 3: 2.238039, 4: 2.238039}; bound for every dimension 2.238051, gap 1.2e-05; first reached at 2
+   U's multiplicities (1, 1, 0), S's 1+: |traces| (2.29, 0.0, 0.0, 0.0, 0.0, 1.42, 0.87, 0.0, 0.0); commutant 1; group 4095 (capped); angles of L's eigenvalues on a member [-80.955, -9.045]; spectrum of H [0.05151, 0.55597, 1.73358, 2.23804]
+g = 0.20: the pair 2.331852; by member dimension {1: 2.331852, 2: 2.331942, 3: 2.331942, 4: 2.331942}; bound for every dimension 2.331945, gap 3.0e-06; first reached at 2
+   U's multiplicities (1, 1, 0), S's 1+: |traces| (2.43, 0.0, 0.0, 0.0, 0.0, 2.31, 0.12, 0.0, 0.0); commutant 1; group 4095 (capped); angles of L's eigenvalues on a member [104.184, 165.816]; spectrum of H [-2.33194, -1.55688, -0.87223, -0.09716]

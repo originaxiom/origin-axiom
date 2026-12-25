@@ -23,6 +23,7 @@ By the plan's marks: **settled.** The disagreement of RESULTS_2.md is gone.
   strength of the tick does not matter, *as long as it is above 0.2066 of L's.* **[Corrected 2026-12-25: this line said "does not matter" without a limit, and that is wrong.
   The web seat found it (A153): below (sqrt(24 - 6 sqrt 3) - sqrt 6)/6 = 0.206562 a sector whose members have dimension 2 passes the pair. Confirmed here by `threshold.py`.
   The weakest tick tested was 1/4, just above. So the strength is one more thing that matters, as a side of a line and not as a value.]**
+  *[2026-12-25, later: RESULTS_4.md describes that sector. There the value of g does matter: the sector slides with it.]*
 - **What remains is a hand and its mirror, together.** The sum does not pick one. This is the pair GENESIS SE2 describes at v1.65, with an observer at one member.
 
 ## What it does not say
