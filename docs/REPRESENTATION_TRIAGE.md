@@ -155,6 +155,7 @@ no new PENDING. The short-claim lane is built (B1464, 2026-10-03): an arc two or
 | B2047 | FRONTIER | **The bounded waves as lifts of 24a:** the path page's step 2 carries it; its own page holds the two laws, the curve, the central values and the sealed answer met by the blind one. |
 | B2048 | FRONTIER | **The waves as particles fall at level sixteen:** the path page's step 2 carries it; its own page holds main's recomputation of the ten and the rule it was read by. |
 | B2049 | FRONTIER | **The first sealed comparison, NEGATIVE:** the path page's step 6 carries it; its own page holds the rule's verdicts and main's recomputation. |
+| B2070 | PROCESS | **The foundation at version 1.70:** its own page is the synthesis surface; the version enters two open forks and adopts neither, and this arc is its lock. |
 
 **Currency read, 2026-10-09 (S104, at B1625).** `representation_sweep.py` at the corpus head B1625: 524 substantial arcs,
 12 cited on no synthesis surface, **0 untriaged**. The window B1465–B1625 added no unrepresented substantial arc. The

@@ -25,8 +25,16 @@ def _taken_back(page):
     return t.replace(W.ENTRY, "").replace(W.HEADER_IS, W.HEADER_WAS)
 
 
+def _at_1_69():
+    """ADDED 2026-12-25 (main's M158, arc B2070): the page as it stood at this version, each later version taken back by its own
+    lock, newest first, so this lock holds 1.69 and not the page's being at 1.69"""
+    s = importlib.util.spec_from_file_location("foundation_versions_for_b1933", ROOT / "scripts" / "checks" / "foundation_versions.py")
+    m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    return m.page_at((1, 69))
+
+
 def test_the_page_is_at_1_69_and_the_script_gives_it_again():
-    page = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
+    page = _at_1_69()
     assert _problems(page) == []
     assert page.index("- **v1.69 ") < page.index("- **v1.68 ")
     assert W.version_1_69(_taken_back(page)) == page
@@ -46,6 +54,6 @@ def test_each_cell_says_what_its_source_says():
 
 
 def test_the_lock_refuses_the_old_row_and_the_mark_taken_off():
-    page = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
+    page = _at_1_69()
     assert "the m000 row" in _problems(page.replace(W.ROW_IS, W.ROW_WAS))
     assert "the list's first entry" in _problems(page.replace(W.FIRST_IS, W.FIRST_WAS))

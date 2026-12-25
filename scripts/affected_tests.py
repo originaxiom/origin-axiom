@@ -17,6 +17,8 @@ superset of affected tests makes it fall back to the FULL suite. Safe mappings:
   - anything else           -> FULL (scripts, gates, core docs, data, root)
 
 The full suite stays the certificate of record (scripts/run_suite.sh). This is the inner-loop lane.
+[2026-12-25, main's M158: for what a landing WRITES, scripts/landing_tests.py picks by what each test was seen to read, and
+not by the words in its text; it also hears the tests this pattern has no word for.]
 
 Usage:  python3 scripts/affected_tests.py [ref] [--run]
         ref default HEAD (uncommitted changes). --run executes pytest on the selection (else lists).

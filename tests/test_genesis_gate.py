@@ -6,12 +6,14 @@ spec = importlib.util.spec_from_file_location("gates", os.path.join(ROOT, "scrip
 gates = importlib.util.module_from_spec(spec); spec.loader.exec_module(gates)
 
 
-def plant(tmp_path, genesis=None, drop_pointer=None, extra=None):
+def plant(tmp_path, genesis=None, drop_pointer=None, extra=None, lock=None):
     for rel in gates.GENESIS_POINTERS:
         f = tmp_path / rel; f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text("# a page\n" + ("" if rel == drop_pointer else "Foundations: `GENESIS.md` is canonical.\n"))
     if genesis is not None: (tmp_path / "GENESIS.md").write_text(genesis)
-    for rel, text in (extra or {}).items():
+    lock = {"frontier/B99999_the_foundation_at_version_9_9/verification/test_b99999_the_foundation_at_version_9_9.py":
+            "def _taken_back(text):\n    return text\n"} if genesis is not None and lock is None else (lock or {})
+    for rel, text in dict(lock, **(extra or {})).items():
         f = tmp_path / rel; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(text)
     return gates.genesis_problems(tmp_path)
 
@@ -45,3 +47,21 @@ def test_the_page_defines_what_it_is_cited_for():
     ids = set(gates.GENESIS_ID_RE.findall(g))
     assert {"PF1", "PF2", "PF3", "GM1", "GM4", "GM5c", "SE1", "SE2", "T-ROOT", "F-FC", "F-CI", "F-HE", "F-AP", "F-MC", "FK1", "FK11", "GAP1", "GAP5"} <= ids
     assert "**Version 1.1 ·" in g or "**Version 1." in g or "**Version 2." in g
+
+
+def test_a_version_without_its_lock_is_refused_m158(tmp_path):
+    """main's M158 (2026-12-25): version 1.70 came without a lock, and four older locks stood red and nothing said why"""
+    where = "frontier/B7_the_foundation_at_version_9_9/verification/test_b7_the_foundation_at_version_9_9.py"
+    can = "def _taken_back(text):\n    return text\n"
+    said = lambda name, **k: plant(tmp_path / name, GOOD, **k)
+    assert any("v9.9 has no lock" in b for b in said("none", lock={"a.txt": ""}))
+    assert said("one", lock={where: can}) == []
+    assert any("cannot take its version back" in b for b in said("cannot", lock={where: "def test_it():\n    pass\n"}))
+    assert any("v9.9 has 2 locks" in b for b in said("two", lock={where: can, where.replace("B7_", "B8_").replace("b7_", "b8_"): can}))
+    # a lock in a folder of another name is not this version's
+    assert any("v9.9 has no lock" in b for b in said("elsewhere", lock={where.replace("B7_", "B8_"): can}))
+    # an older version of the log is asked for its lock too, and one from before the form is not
+    older = GOOD.rstrip("\n") + "\n- **v1.70 · a date · an arc.**\n- **v1.64 · a date · an arc.**\n"
+    bad = plant(tmp_path / "older", older, lock={where: can})
+    assert len(bad) == 1 and "v1.70 has no lock" in bad[0]
+    assert any("later than the version the page says" in b for b in plant(tmp_path / "ahead", GOOD.replace("Version 9.9", "Version 9.8"), lock={where: can}))

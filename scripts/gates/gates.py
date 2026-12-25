@@ -2607,6 +2607,7 @@ def genesis_problems(root=None):
     log entry for its version; a page that used to state the genesis without its pointer; a GENESIS ID used on a living
     surface or in an arc from B1454 on that the page does not define"""
     import glob
+    import importlib.util
     root = str(root or ROOT); bad = []
     gp = os.path.join(root, "GENESIS.md")
     if not os.path.exists(gp): return ["GENESIS.md is missing"]
@@ -2614,6 +2615,10 @@ def genesis_problems(root=None):
     m = re.search(r"\*\*Version (\d+\.\d+) ·", g)
     if not m: bad.append("GENESIS.md has no version header")
     elif not re.search(r"(?m)^- \*\*v%s · " % re.escape(m.group(1)), g): bad.append("GENESIS.md v%s has no entry in its version log" % m.group(1))
+    # ADDED 2026-12-25 (main's M158): a version without its lock. 1.70 came without one, and four older locks stood red unseen
+    spec = importlib.util.spec_from_file_location("foundation_versions_for_the_gate", os.path.join(str(ROOT), "scripts", "checks", "foundation_versions.py"))
+    fv = importlib.util.module_from_spec(spec); spec.loader.exec_module(fv)
+    bad += fv.problems(root)
     defined = set(GENESIS_ID_RE.findall(g))
     for rel in GENESIS_POINTERS:
         f = os.path.join(root, rel)

@@ -22543,3 +22543,15 @@ counted that is only a way of writing.
 **And a question,** closed in an envelope: perhaps what we call matter needs much less than we have been giving it.
 
 0 of 19.
+
+## 2026-12-25 — Asking the checks what they look at (S309i)
+
+**The missing lock.** Every new version of the page that states our foundations comes with a small program that can undo it, so the older versions can still be checked. The last version came without one, and four older checks had been failing since then, although nothing on the page was wrong. The missing piece is made, and it gives the older page back letter for letter. From now on a version without one is refused.
+
+**What the checks look at.** We have over 1800 small check programs, and running them all takes hours. So a short list was run each time, chosen by hand, and failures slipped past it. Now every check was run once with somebody watching what it opened. When something is written, only the checks that look at that thing need to run. Half of the list used before looked at nothing that ever changes, and 170 checks that do had never been on it.
+
+**And a third one had the three.** The place where a three has room was found last night in a sealed note, and again by someone who was asked blind. It turns out that one more of us had found it the same night, unasked, looking at it from quite another side, and had written the same warning beside it.
+
+**And someone tried to break it.** The counting held. What we had hoped to read in it did not hold as well: another history does the same thing and gives seven. So it is a place where a three has room, and a small wonder about small numbers. Not more.
+
+0 of 19.

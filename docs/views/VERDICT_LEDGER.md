@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1766 of 1766 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1767 of 1767 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1255)
+## PROVED (1256)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1267,6 +1267,7 @@
 | `B2067` | “THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed run of trace t and an odd number of swaps keeps exactly t such versions, of which t, t/2 or t/4 have a hand, by the run, the odd part of t where the undisturbed state itself has one; each has exactly one wave, a constant for the version without phases and a two-form for every other; own level exactly five asks for trace 1, 4 or 6, five histories and no more; and of these only the two of trace six close the undisturbed state and the five things after the same number of turns, and there three versions have a hand. That the versions are generations is not claimed.” |  | 0 |
 | `B2068` | “EXACTLY TWO CLOSED ODD HISTORIES ARE FLAT (PROVED; by hand; data-free; the SM seat's): the tick with an axis of order three and the tick done three times with none; a flat closed space with finite first homology is covered by Hantzsche and Wendt's, with sixteen elements, and the cover of a run H closed with an axis of order n has |2 - tr H^(2n)|, so the run's multiplier to the n-th power is the golden ratio to the third; L L L L P, the other run of trace four, closes to a free product. Flat brings the golden ratio and with it level five; whether a history's space has to be flat is not shown.” |  | 0 |
 | `B2069` | “IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2) whose triplet is SU(3)'s, on histories that turn the cube by a third, with T leaving Spin(10) x U(1) of E6 and the phase x on the 16 between 1/9 and 1/8 or its mirror image, one whole 27 of one hand stands and nothing of the 78; that no other simple group, SU(2) or turn gives any is the builder's exhaustive computation, sampled by main; and since the forces that are left have phase 0 their own fermion never goes over the closing, so the case lives with an open end only.” |  | 0 |
+| `B2070` | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.” |  | 1 |
 
 ## NEGATIVE (392)
 

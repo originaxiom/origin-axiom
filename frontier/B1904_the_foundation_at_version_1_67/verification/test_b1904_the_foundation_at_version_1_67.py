@@ -14,7 +14,13 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 ARC = pathlib.Path(__file__).resolve().parents[1]
 HERE = pathlib.Path(__file__).resolve().parent
-G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
+# MENDED 2026-12-25 (main's M158, arc B2070): the page as it stood at version 1.67, each later version taken back by its own lock,
+# newest first. Version 1.70 added two rows, and this lock, which holds that no row is added and no status moves, read them as
+# a change it did not know. A change that no version made is still seen: nothing takes it back. The line as it stood:
+#     G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
+_spec = importlib.util.spec_from_file_location("foundation_versions_for_b1904", ROOT / "scripts" / "checks" / "foundation_versions.py")
+_V = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_V)
+G = _V.page_at((1, 67))
 B1886 = ROOT / "frontier" / "B1886_the_foundation_at_version_1_65" / "verification"
 B1891 = ROOT / "frontier" / "B1891_the_foundation_at_version_1_66" / "verification"
 

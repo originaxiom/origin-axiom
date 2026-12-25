@@ -1,0 +1,26 @@
+{
+ "id": "B2070",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B1933",
+  "B1930"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat's check of the physical seat's question (register row P-890), entered by main as FK17 and FK18 in version 1.70"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "the building session, cld-advisor, at main's word in M158 (register row P-885)",
+ "scope": {
+  "frame": "none (the foundation's statement)",
+  "object": "GENESIS.md at version 1.70: the rows FK17 and FK18, and the locks of the versions since 1.65",
+  "reach": "general",
+  "hypotheses": "no computation is made here; the two forks are open and neither is adopted"
+ },
+ "claim_one_line": "THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.",
+ "weave_or_thread": "n/a (the foundation's list of forks; register row P-890 restated)"
+}

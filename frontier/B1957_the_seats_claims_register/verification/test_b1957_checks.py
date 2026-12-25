@@ -1353,7 +1353,11 @@ def test_the_sm_seats_relay_read_by_main_line_by_line():
     import subprocess, sys, json
     V = pathlib.Path(__file__).resolve().parent
     live = subprocess.run([sys.executable, "-B", str(V / "checks" / "sm_relay_grounds.py")], capture_output=True, text=True).stdout
-    assert live == (V / "checks" / "sm_relay_grounds_run.txt").read_text() and live.strip().endswith("ALL HOLD: True")
+    # CHANGED 2026-12-25 (the builder, main's M159): how many quotations stand at their old line changes whenever something is
+    # written above them, which is no fault (the checker's G2 says so); the two counts are left out of the comparison
+    import re as _re
+    still = lambda s: _re.sub(r"at its line \d+, moved \d+", "at its line or moved", s)
+    assert still(live) == still((V / "checks" / "sm_relay_grounds_run.txt").read_text()) and live.strip().endswith("ALL HOLD: True")
     assert "G1: 5361 statements in the register, 5361 entries" in live and "not in its file: none" in live
     R = V / "records"
     for old in ("sm-relay-claims", "sm-relay-noted", "sm-relay-partial-secs"):
@@ -1402,7 +1406,9 @@ def test_the_web_seats_section_27_and_its_mends():
     assert "rows 70, naming no file 13, files 62" in r and "marks 45 of the seat's own relays OPEN; 41 in the register (statements pending under them: 0)" in r and "= 45 OPEN, where section 27.4 (a) says 44" in r
     assert "1848: True}" in r and all(("%d: True" % n) in r for n in (1143, 1304, 1317, 1322, 1323, 1338, 1340, 1342, 1642, 1686, 1822, 1833))
     RL = (V.parents[2] / "docs" / "RELAY_LEDGER.md").read_text().split("\n")
-    open_own = [l for l in RL if _re.match(r"\| `CHAT1_TO_CC_", l) and " | OPEN | " in l]
+    # CHANGED 2026-12-25 (the builder, main's M159): this holds what was mended on 2026-11-18, the rows up to that day; the seat
+    # has sent relays since, and a later row that is OPEN is no fault of that mend
+    open_own = [l for l in RL if _re.match(r"\| `CHAT1_TO_CC_", l) and " | OPEN | " in l and _re.search(r"\| OPEN \| (\d{4}-\d\d-\d\d) \|", l).group(1) <= "2026-11-18"]
     assert len(open_own) == 3 and all("W-P1" in l for l in open_own), [l[:80] for l in open_own]
     cg = (V / "checks" / "companion_grounds.py").read_text(); assert "dated move" not in cg.replace("this read 'with a dated move'", "") and "undated" not in cg
     p876 = next(l for l in (V.parents[2] / "docs" / "POINT_REGISTER.md").read_text().split("\n") if l.startswith("| P-876 |")); assert "the web seat's part of this point is closed" in p876

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1766** |
-| words of findings prose | **1,653,642** |
-| test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1766** (100.0 %) |
+| research arcs with findings | **1767** |
+| words of findings prose | **1,654,879** |
+| test lock files referenced | **952** |
+| arcs carrying an authored verdict | **1767** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1255 |
+| PROVED | 1256 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2069`** (1180 words, 0 locks)  
-“IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2) whose triplet is SU(3)'s, on histories that turn the cube by a third, with T leaving Spin(10) x U(1) of E6 and the phase x on the 16 between 1/9 and 1/8 or its mirror image, one whole 27 of one hand stands and nothing of the 78; that no other simple group, SU(2) or turn gives any is the builder's exhaustive computation, sampled by main; and since the forces that are left have phase 0 their own fermion never goes over the closing, so the case lives with an open end only.”  
-`B2069_if_the_forces_carry_the_undisturbed_state_too_their_own_fermions_can_be_matter_once_in_e8_alone_on_histories_that_turn_the_cube_by_a_third_and_only_while_the_end_is_open/FINDINGS.md`
+**PROVED — `B2070`** (547 words, 1 locks)  
+“THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.”  
+`B2070_the_foundation_at_version_1_70/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1722 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

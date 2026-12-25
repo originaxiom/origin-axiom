@@ -44,7 +44,7 @@ six special points, or matter that carries a direction (P-904). **What is left t
 history no field on the five can stand but none, and with it one whole generation; only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five. The split has
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
 **What a closed history does not give by itself (B2066):** the split between strong and weak, which energy at one loop is against and no free matter can feel, and the three. Both are still put in by hand (P-904, P-910).
-**A place where three comes (B2067; its hostile reading is not in yet):** the undisturbed state may carry a phase on each record, and a closed history keeps as many such versions as its trace. Only five histories have five for their level; only the two of trace six let the state
+**A place where three comes (B2067; read hostilely, the counts stand and the reading is weaker than it looked):** the undisturbed state may carry a phase on each record, and a closed history keeps as many such versions as its trace. Only five histories have five for their level; only the two of trace six let the state
 and the five close together; and there three versions have a hand. Room for three, and no reason for them yet (P-912).
 **Two flat histories (B2068):** of all closed odd histories exactly two are flat, the tick with an axis of order three and the tick done three times with none. That a history's space has to be flat is not shown.
 

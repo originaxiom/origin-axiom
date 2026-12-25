@@ -1,6 +1,6 @@
 # B2067 — The undisturbed state comes in as many versions as a closed history's trace; five is the own level of only five histories; and only at trace six do the state and the five close together, and there three versions have a hand: room for three, and no reason for them
 
-**Verdict: PROVED** for the counts and the closings (exact; by hand and by two computations, one of them blind; data-free). Main, 2026-12-25; sealed at 02:03 that night (SHA-256 c207bb2060e7c33f58ceaf0c96972c73bc08b418905d578d5f96ed0a04734943, `verification/sealed/`), then asked blind of agy-exp (M103, harvest row 2204), which finds the same counts. A hostile reading is asked (M129) and not in yet. **That the versions are generations is not claimed; section 6 says what
+**Verdict: PROVED** for the counts and the closings (exact; by hand and by two computations, one of them blind; data-free). Main, 2026-12-25; sealed at 02:03 that night (SHA-256 c207bb2060e7c33f58ceaf0c96972c73bc08b418905d578d5f96ed0a04734943, `verification/sealed/`), then asked blind of agy-exp (M103, harvest row 2204), which finds the same counts; and found by agy by itself the same night, from covers (row 2216, section 5). Read hostilely by agy-002 (M129, harvest row 2218), its expectations first and with its own code: **the counts stand; the reading is weaker than it looked.** Four sentences said more than they show and three things against it were missing; each is mended or added at its place. **That the versions are generations is not claimed; section 6 says what
 speaks against it.** The question of P-911; it touches P-904. A weave result: every closed run with an odd number of swaps. **0 of 19.**
 
 ![Versions with a hand, against the trace of the history](figures/versions-by-trace.svg)
@@ -19,6 +19,7 @@ agy-002 asked what the words "in SU(2)" leave out in B2065 (M127). One thing is 
 
 - **Swept** (2026-12-25): `VERDICT topic-sweep /odd part of (the|its) trace/: 0 of 1807 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /trace (six|6)\b/: 0 of 1807 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /(lift|phase).{0,60}(two )?records.{0,80}(generation|copies|three)|spin\^?c structure/: 0 of 1807 arcs on main match (none); 0 register rows match (none)`;
   `VERDICT topic-sweep /inequivalent (quanti[sz]ation|twist)|flat (line )?bundle.{0,40}(generation|famil)/: 1 of 1807 arcs on main match (PROVED 1); 0 register rows match (none)` (the one, B1604, is on every twisted index on a cusped space with its end open: zero).
+- **The record had the idea for even runs, and this page's first sweep missed it** (added 2026-12-25): the SM seat's *fixed-point companion* (B1491, B1492; GENESIS FK14), the cover of a run with one end for each point its act leaves fixed, |2 - tr| of them, three for L L L R. Here the runs are odd, the fixed points are |tr|, and the ends are closed. GENESIS says of such a count: "a count of three on a cover is a selection, graded by `docs/THE_BAR.md`, not a derivation." That holds of this page too.
 - **Closed doors near this one.** B1291: three is excluded as a count of fixed points on the one cusp of a space that can be oriented; ours cannot. B1495: three one-generation backgrounds *in one bundle* do not count as three generations, because the exterior square mixes them; here each version is laid over the whole of matter and nothing is squared. B2061: three from a ring, where the phase acts through the five.
 - **Literature** (two searches, 2026-12-25; extracts only). That a space with loops offers one quantum theory for each character of its loops is known as inequivalent quantisation (Laidlaw and DeWitt; Imbo and Sudarshan; Giulini, arXiv:quant-ph/9508011); *there a world is taken to use one of them.* No link to a number of families was found. SU(5) on a simply connected space, divided by an act of order two that carries the split, is a known road to the Standard Model's group with three generations (Bouchard and Donagi, arXiv:hep-th/0512149).
 
@@ -36,9 +37,9 @@ A version is kept with no sign to spare, and then T acts as on the undisturbed s
 
 Where the undisturbed state itself has a hand, **the versions with a hand are the odd part of the trace,** and all have its hand. (On the runs that turn the cube by a half the undisturbed state has none, and others have; there the sense is not fixed by what is put in.)
 
-## 2. Each has exactly one wave
+## 2. Each has exactly one wave, if matter is the forms
 
-*Whatever phases a run keeps, with T acting as 1 on them, one hand has exactly one massless wave on the closed space and the other hand none.* The waves of one hand are the forms of even degree with those phases, of the other the odd ones (B2064). For the trivial phases: the constant; a closed form of degree one would need a vector that H fixes, of degree two one that H turns round, and det(H - 1) = -t and det(H + 1) = t are not zero; so nothing else, **on every closed run,** and not only on the tick and on three ticks, where B2064 had shown it.
+*Whatever phases a run keeps, with T acting as 1 on them, one hand has exactly one massless wave on the closed space and the other hand none.* This is for matter said to be forms, with the space's own connection. With the state's own flat connection on a space that is curved, as at trace six, only the net number is one, and pairs of both hands may stand beside it (M129). The waves of one hand are the forms of even degree with those phases, of the other the odd ones (B2064). For the trivial phases: the constant; a closed form of degree one would need a vector that H fixes, of degree two one that H turns round, and det(H - 1) = -t and det(H + 1) = t are not zero; so nothing else, **on every closed run,** and not only on the tick and on three ticks, where B2064 had shown it.
 For any other phases: no constant; a one-form is told by its step along l, since the closed torus has none with such phases, and T turns l round, so none is left; and by duality, which brings in the sense of the space, a two-form is told in the same way and stays. One. QED (`verification/one_wave_each.py`: 71 cases, no exception.)
 
 **So the versions are not all alike: in one the wave is the same everywhere, in the others it is a flux, and it sees the loop round both records.**
@@ -57,10 +58,14 @@ The own level of a run is the odd part of t t + 4. It is five only if t t + 4 is
 
 **So with five for its level a history keeps at most three such versions.** Without the level there is no bound: the count grows with the trace.
 
+*And "five for its level" has to be taken to the letter (M129).* If it is enough that the prime five is in the level, there is no bound either: trace 14 has the level 25, closes the state and the five things at four as well, and keeps seven versions with a hand; trace 11 has 125 and keeps eleven. What leaves them out is the premise that the matter's index IS the run's own level; then they would belong to SU(25) and SU(125), and not to SU(5).
+
 ## 4. Where everything met so far closes together
 
 P-908 asked the tick how often it must be done to be nothing, and found the undisturbed state, the five things parted three and two, and the crystal at three different numbers that do not fit. The SM seat saw that they fit on runs that turn the cube by a quarter and have five in their level, "the least have size four, L P L P L L P for one", and had "not looked at what lives there" (row 2201). *Among the histories whose level is exactly five, the two of trace six are the only ones where they fit* (`verification/together.py`).
 What lives there is section 1's three. It was found from the other side, by asking about phases, and nobody was looking for that place.
+
+*But nothing in the theory asks the five things to close (M129).* On a closed run the field on the five is off (B2065), so how often T must be done to be nothing on them is nobody's condition. That the two fit at trace six is a fact about numbers. It singles nothing out.
 
 (agy-exp, asked whether the state, the five things and a sign close together on one run, names three ticks as well. It asked whether each is there, and not whether T closes them after the same number of turns: on three ticks the state asks for 2, 6, 10, ... and the five for a multiple of four.)
 
@@ -68,7 +73,9 @@ What lives there is section 1's three. It was found from the other side, by aski
 
 With T nothing, a and b generate a group of six things, **Z6 = Z2 x Z3: the one sign, and the phases of order three.** On the cover of the closed space on which the history is nothing and the records are not, six whole generations stand and SU(5) is whole. Divide by the sign and lay the split on it, 1 on three of the five and -1 on two, and three generations stand, with the Standard Model's group. Divide by all six, and one does: that is the closed history itself, and B2065's count.
 
-*Not said too neatly:* a phase w of order three can carry the split as well, as diag(w, w, w, 1, 1), so on trace six there are five ways to lay it on the fibre and not one, and L L L P (trace three) has room for it too. The six fields of type 3 + 2 there, the trivial one counted, are Z3 on the three and Z2 on the two, the centre of SU(3) x SU(2). Main does not know whether that says anything.
+**The same from the side of covers (agy, row 2216).** On a run that leaves the cube unturned and whose trace three divides, 12 is the first, the closed space has exactly one threefold cover on which T still acts as one. It has six special points and three waves of one hand, and every piece of a generation stands on it exactly three times, since the state and the signs come up from below. Its caveat is this page's: any odd prime in the trace does the same with its own number. *And no closed flat space has six special points, so a three that comes from special points needs a curved one.*
+
+*Not said too neatly:* a phase w of order three can carry the split as well, as diag(w, w, w, 1, 1), so on trace six there are five ways to lay it on the fibre and not one, and L L L P (trace three) has room for it too. (Divide the six by that phase and two generations stand, not three; lay it on the three versions as they are and three stand, with the constant wave passed from one part of a generation to another: M129.) The six fields of type 3 + 2 there, the trivial one counted, are Z3 on the three and Z2 on the two, the centre of SU(3) x SU(2). Main does not know whether that says anything.
 
 ## 6. Are the three versions three generations?
 
@@ -84,11 +91,15 @@ With T nothing, a and b generate a group of six things, **Z6 = Z2 x Z3: the one 
 8. *The three hangs on the state being flat.* The flat state takes up a sign, and that halves the six versions of trace six to three. If matter is said to be a field of forms on the closed space, as B2064's fourth theorem allows, then on a curved space a sign is not taken up, and every version with T acting as 1 counts: six on trace six, three on L L L P, whose own level is 13. (Main, after this page; section 5's way from six to three, with the split laid on the sign, still stands.)
 9. *If what counts is what every move leaves as it is,* only the version without phases counts. The web seat has a theorem on it (harvest row 2213): in every finite size nothing but that state is kept by every move with the loop round both records a number.
 
-**What speaks for it** is one thing only: 5 and 3, which had been put in one by one, come together from one number, 6, and at the one place among the five histories where the state and the five close together, a place singled out before anyone had counted versions.
+10. *A count of three on a cover is a selection and not a derivation:* that is the foundation's own word (FK14), and it was written before this page.
+11. *What nothing tells apart may be one thing.* The sheets of a cover are exchanged by a motion that leaves every field alone. Whether such sheets are three things or one is a choice; a line that wants as few things as possible would say one.
+12. *The hand of each version leans on T having no phase of its own there.* If T may have on each version any phase that closes, the net hand of the three can be anything from -3 to 3 (M129). That it has none is put in.
+
+**What speaks for it** is one thing only: 5 and 3, which had been put in one by one, come together from one number, 6, at a place singled out before anyone had counted versions. By points 5, 6 and 10 to 12, and by what section 4 says of the five, that is a remarkable fact about small numbers, and so far no more.
 
 ## 7. What it would do to the count
 
-If one took it: the premise "three copies" goes and the premise "every version the history keeps" comes, one for one; and the numbers five and three go and the number six comes. So the choices stay sixteen (B2065, section 6), and of the whole numbers four and six are left in the place of four, five and three. **And a fourth generation would have no room.** It is not taken here.
+**Nothing is saved (M129; this section said that three numbers become two).** The six gives the five only with the rule of the own level, and with five taken to the letter; and to say six is to pick a run, with two still to choose between. As it was written: if one took it, the premise "three copies" goes and the premise "every version the history keeps" comes, one for one; and the numbers five and three go and the number six comes. So the choices stay sixteen (B2065, section 6), and of the whole numbers four and six are left in the place of four, five and three. **And a fourth generation would have no room,** with five taken to the letter. It is not taken here.
 
 ## Not claimed
 

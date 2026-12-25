@@ -19902,7 +19902,7 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 13,
+   "obstacle_conf": 16,
    "status": "banked",
    "domain": "topology"
   },
@@ -19960,6 +19960,15 @@
    "obstacle_conf": 2,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2070": {
+   "slug": "the foundation at version 1 70",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "dead",
+   "domain": "dynamics"
   },
   "B207": {
    "slug": "golden breaking and scale",

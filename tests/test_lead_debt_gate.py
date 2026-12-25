@@ -74,11 +74,21 @@ def test_register_is_within_its_baselines_at_the_landing_date():
     assert r.returncode == 0, r.stdout + r.stderr
 
 
-def test_the_ratchet_fails_in_the_far_future():
-    """the enforcement pin: every lead open today is stale by 2027-06-01, far above the baseline"""
-    r = _run("2027-06-01")
-    assert r.returncode == 1, "stale leads no longer fail the gate"
-    assert "baseline" in r.stdout
+def test_the_ratchet_fails_in_the_far_future(tmp_path):
+    """the enforcement pin: one lead more, let go stale, is above the baseline
+    CHANGED 2026-12-25 (the builder, with main's M158): it ran the live register at 2027-06-01 and asked for a failure. Since
+    every open lead without a marker is stale already, no later day adds one, and the test stood red while the gate was sound.
+    It plants its own lead now."""
+    m = _mod()
+    f = tmp_path / "OPEN_LEADS.md"
+    f.write_text(m.LEADS.read_text(encoding="utf-8", errors="ignore").rstrip("\n") + "\n\n## L99999 — a planted lead (registered 2027-01-01)\n\nText.\n", encoding="utf-8")
+    m.LEADS, m.open_arcs = f, lambda: []
+    at = lambda day: (setattr(m, "_today", lambda: m.datetime.date.fromisoformat(day)), m.check())[1]
+    fails, stale, _, counts = at("2027-01-22")                                     # its twenty-first day: not stale yet
+    assert not any("L99999" in s for s in stale) and counts["stale_leads"] == m.LEAD_STALE_BASELINE and fails == []
+    fails, stale, _, counts = at("2027-06-01")
+    assert any(s.startswith("L99999: open for 151 days") for s in stale) and counts["stale_leads"] == m.LEAD_STALE_BASELINE + 1
+    assert len(fails) == 1 and "baseline %d" % m.LEAD_STALE_BASELINE in fails[0], "stale leads no longer fail the gate"
 
 
 def test_no_collision_in_the_live_register():

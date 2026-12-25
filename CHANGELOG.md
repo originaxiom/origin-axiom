@@ -1,5 +1,15 @@
 # Changelog
 
+## S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)
+
+- **B2070:** the script and the lock of version 1.70 (the open forks FK17 and FK18), made after the version. Taken back, it gives version 1.69 to the letter. `scripts/checks/foundation_versions.py` gives the page as it stood at a version; the locks of 1.65, 1.66, 1.67 and 1.69 ask it and hold again. The gate `genesis-cited` refuses a version from 1.65 on that has no lock, or two, or one that cannot take its version back.
+- **`scripts/landing_tests.py`:** the tests a landing can turn by what it writes, picked by what each test was seen to read. All 1845 test files were run once with a recorder (`scripts/landing_trace/`); the answers are in `scripts/landing_reads.json.gz`. Of the 407 files the older pattern picks, 198 read nothing a landing writes, and 170 files that do were not among them. Test: `tests/test_landing_tests_m158.py`.
+- **Two tests** that stood red while what they test was sound: the far-future ratchet of the lead debt, and the board's relay pattern.
+- **`docs/RELAY_LEDGER.md`:** 43 of the web seat's 55 open rows closed, each with its pointer; twelve stay open, for main to read. Two tests of B1957 no longer count what moves without a fault.
+- **agy, by itself:** three generations from closed covers, the same theorem as B2067's from another side, with its own caveat; no closed flat space has six special points; two weights that single out no tie (P-907). Rows 2216, 2217.
+- **B2067 read hostilely** (agy-002's M129, row 2218): the counts stand; trace 14, level 25, keeps seven; nothing asks the five to close; one wave for each only as forms; nothing is saved. **The half-turn read hostilely** (M130, row 2219): one choice more than it counts, so sixteen stays sixteen.
+- Six pins moved. Notes M161 (the builder), M63 (agy), M133 (agy-002), M101 (the SM seat).
+
 ## S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)
 
 - **B2068** (PROVED; the SM seat's): of all closed odd histories exactly two are flat, the tick with an axis of order three and three ticks with none.

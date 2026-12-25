@@ -205,6 +205,8 @@ def test_the_committed_page_is_clean():
 def test_the_boards_relay_pattern_is_the_gates_own(built, head, tmp_path):
     _, data, _ = built
     (tmp_path / "relay_debt.py").write_text(git("show", f"{head}:scripts/checks/relay_debt.py"), encoding="utf-8")
+    # ADDED 2026-12-25 (the builder, with main's M158): the gate loads the module of the commit's day from its own folder
+    (tmp_path / "commit_day.py").write_text(git("show", f"{head}:scripts/checks/commit_day.py"), encoding="utf-8")
     spec = importlib.util.spec_from_file_location("relay_debt_gate", tmp_path / "relay_debt.py")   # the gate as it stands at head
     gate = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(gate)
