@@ -1,0 +1,100 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m107_versions_and_half_turn/m107_versions_and_half_turn.py",
+  "report": "relays/m107_versions_and_half_turn/FINDINGS_M107.md"
+ },
+ "x": {
+  "label": "Closing axis order n (1..4)"
+ },
+ "y": {
+  "label": "Standing classes by unbroken gauge group"
+ },
+ "series": [
+  {
+   "name": "With h: SU(3) x SU(2) x U(1) (SM group)",
+   "points": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "With h: SU(5) unbroken",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "With h: SU(4) x U(1)",
+   "points": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Without h: SU(3) x SU(2) x U(1) (SM group)",
+   "points": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  }
+ ]
+}

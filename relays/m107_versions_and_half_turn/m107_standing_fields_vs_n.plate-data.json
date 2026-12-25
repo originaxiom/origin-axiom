@@ -1,0 +1,103 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m107_versions_and_half_turn/m107_versions_and_half_turn.py",
+  "report": "relays/m107_versions_and_half_turn/FINDINGS_M107.md"
+ },
+ "x": {
+  "label": "Closing axis order n (T^{2n} = I_5 in SU(5))"
+ },
+ "y": {
+  "label": "Standing anomaly-free chiral classes"
+ },
+ "series": [
+  {
+   "name": "Single version (B2071): only T = I_5",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "Multi-version without h (S = I_5)",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     38
+    ],
+    [
+     6,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "Multi-version with h (commuting S, T in SU(5))",
+   "points": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     94
+    ],
+    [
+     4,
+     149
+    ],
+    [
+     5,
+     586
+    ],
+    [
+     6,
+     806
+    ]
+   ]
+  }
+ ]
+}
