@@ -1,0 +1,247 @@
+{
+  "card": "M111",
+  "scope": "0 of 19 (blind, P-906)",
+  "q1_max_err_n1_to_24": 8.091212097906164e-15,
+  "q1_symbolic_n1_to_6": [
+    {
+      "n": 1,
+      "exact_values": [
+        "-1/4",
+        "1/4"
+      ]
+    },
+    {
+      "n": 2,
+      "exact_values": [
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "n": 3,
+      "exact_values": [
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "n": 4,
+      "exact_values": [
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "n": 5,
+      "exact_values": [
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "n": 6,
+      "exact_values": [
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    }
+  ],
+  "q1_flat_torus_cross_checks": {
+    "T3_n=1": [
+      {
+        "m": 0,
+        "n_L": 0,
+        "n_R": 2,
+        "direct_net_hand": -2,
+        "fixed_point_sum": -2.0
+      },
+      {
+        "m": 1,
+        "n_L": 2,
+        "n_R": 0,
+        "direct_net_hand": 2,
+        "fixed_point_sum": 2.0
+      }
+    ],
+    "T3_n=2": [
+      {
+        "m": 0,
+        "n_L": 0,
+        "n_R": 1,
+        "direct_net_hand": -1,
+        "fixed_point_sum": -1.0
+      },
+      {
+        "m": 1,
+        "n_L": 0,
+        "n_R": 1,
+        "direct_net_hand": -1,
+        "fixed_point_sum": -1.0
+      },
+      {
+        "m": 2,
+        "n_L": 1,
+        "n_R": 0,
+        "direct_net_hand": 1,
+        "fixed_point_sum": 1.0
+      },
+      {
+        "m": 3,
+        "n_L": 1,
+        "n_R": 0,
+        "direct_net_hand": 1,
+        "fixed_point_sum": 1.0
+      }
+    ],
+    "T3_n=3": [
+      {
+        "m": 0,
+        "n_L": 0,
+        "n_R": 1,
+        "direct_net_hand": -1,
+        "fixed_point_sum": -1.0
+      },
+      {
+        "m": 1,
+        "n_L": 0,
+        "n_R": 0,
+        "direct_net_hand": 0,
+        "fixed_point_sum": 0.0
+      },
+      {
+        "m": 2,
+        "n_L": 0,
+        "n_R": 1,
+        "direct_net_hand": -1,
+        "fixed_point_sum": -1.0
+      },
+      {
+        "m": 3,
+        "n_L": 1,
+        "n_R": 0,
+        "direct_net_hand": 1,
+        "fixed_point_sum": 1.0
+      },
+      {
+        "m": 4,
+        "n_L": 0,
+        "n_R": 0,
+        "direct_net_hand": 0,
+        "fixed_point_sum": -0.0
+      },
+      {
+        "m": 5,
+        "n_L": 1,
+        "n_R": 0,
+        "direct_net_hand": 1,
+        "fixed_point_sum": 1.0
+      }
+    ]
+  },
+  "q1_k_waves_table": [
+    {
+      "k_waves": 1,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 0,
+      "scalar_rho_m_eq_minus_I_possible": false
+    },
+    {
+      "k_waves": 2,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 1,
+      "scalar_rho_m_eq_minus_I_possible": true
+    },
+    {
+      "k_waves": 3,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 1,
+      "scalar_rho_m_eq_minus_I_possible": false
+    },
+    {
+      "k_waves": 4,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 2,
+      "scalar_rho_m_eq_minus_I_possible": true
+    },
+    {
+      "k_waves": 5,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 2,
+      "scalar_rho_m_eq_minus_I_possible": false
+    },
+    {
+      "k_waves": 6,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 3,
+      "scalar_rho_m_eq_minus_I_possible": true
+    },
+    {
+      "k_waves": 7,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 3,
+      "scalar_rho_m_eq_minus_I_possible": false
+    },
+    {
+      "k_waves": 8,
+      "abelian_max_hand": 0,
+      "nonabelian_Uk_max_hand": 4,
+      "scalar_rho_m_eq_minus_I_possible": true
+    }
+  ],
+  "q2_pinc_nogo_all_odd_runs": {
+    "odd_runs_checked": 42,
+    "pinc_1d_solutions_across_all_runs": 0,
+    "orbit_period_distribution": {
+      "(1, 1, 1)": 3,
+      "(1, 2)": 17,
+      "(3,)": 22
+    }
+  },
+  "q2_doublet_rescue_and_su5_check": {
+    "su2_2O_doublet_closes_cone_circles": true,
+    "su2_2O_doublet_aligns_special_points": true,
+    "su2_2O_doublet_net_hand": 1,
+    "o2_doublet_closes_cone_circles_but_net_hand_zero": true,
+    "su5_S_squared_eq_minus_I_possible": false,
+    "su5_possible_dets_for_eigs_pm_i": [
+      [
+        -0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

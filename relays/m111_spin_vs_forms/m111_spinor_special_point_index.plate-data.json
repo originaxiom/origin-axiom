@@ -1,0 +1,132 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m111_spin_vs_forms/m111_spin_vs_forms.py",
+  "report": "relays/m111_spin_vs_forms/FINDINGS_M111.md"
+ },
+ "x": {
+  "label": "Allowed phase angle alpha / (2 pi) = (2m + 1) / (4n)  [lambda^{2n} = -1]"
+ },
+ "y": {
+  "label": "Single special-point contribution I_pt to net hand"
+ },
+ "series": [
+  {
+   "name": "Axis order n = 1 (all 2 allowed phases give +-1/4)",
+   "points": [
+    [
+     0.25,
+     -0.25
+    ],
+    [
+     0.75,
+     0.25
+    ]
+   ]
+  },
+  {
+   "name": "Axis order n = 2 (all 4 allowed phases give +-1/4)",
+   "points": [
+    [
+     0.125,
+     -0.25
+    ],
+    [
+     0.375,
+     -0.25
+    ],
+    [
+     0.625,
+     0.25
+    ],
+    [
+     0.875,
+     0.25
+    ]
+   ]
+  },
+  {
+   "name": "Axis order n = 3 (all 6 allowed phases give +-1/4)",
+   "points": [
+    [
+     0.083333,
+     -0.25
+    ],
+    [
+     0.25,
+     -0.25
+    ],
+    [
+     0.416667,
+     -0.25
+    ],
+    [
+     0.583333,
+     0.25
+    ],
+    [
+     0.75,
+     0.25
+    ],
+    [
+     0.916667,
+     0.25
+    ]
+   ]
+  },
+  {
+   "name": "Axis order n = 6 (all 12 allowed phases give +-1/4)",
+   "points": [
+    [
+     0.041667,
+     -0.25
+    ],
+    [
+     0.125,
+     -0.25
+    ],
+    [
+     0.208333,
+     -0.25
+    ],
+    [
+     0.291667,
+     -0.25
+    ],
+    [
+     0.375,
+     -0.25
+    ],
+    [
+     0.458333,
+     -0.25
+    ],
+    [
+     0.541667,
+     0.25
+    ],
+    [
+     0.625,
+     0.25
+    ],
+    [
+     0.708333,
+     0.25
+    ],
+    [
+     0.791667,
+     0.25
+    ],
+    [
+     0.875,
+     0.25
+    ],
+    [
+     0.958333,
+     0.25
+    ]
+   ]
+  }
+ ]
+}
