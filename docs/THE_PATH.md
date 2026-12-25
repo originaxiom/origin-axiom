@@ -43,6 +43,7 @@ tick closes into a cubic crystal. **Next:** a hostile reading of that; whether t
 six special points, or matter that carries a direction (P-904). **What is left to choose (B2065):** on a closed
 history no field on the five can stand but none, and with it one whole generation; only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five. The split has
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
+**What a closed history does not give by itself (B2066):** the split between strong and weak, which energy is against and no matter can feel, and the three. Both are still put in by hand (P-904, P-910).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.

@@ -1,0 +1,13 @@
+the shifts that close, T T = 1: [{a2: -b2 + t2, a3: t3, b1: t1}]
+a                    half-turn x  (X/2, -Y/2, 0)
+b                    half-turn y  (0, Y/2, Z/2)
+a b                  half-turn z  (X/2, -Y, -Z/2)
+T                    minus one    (0, 0, 0)
+T a                  mirror x     (-X/2, Y/2, 0)
+T b                  mirror y     (0, -Y/2, -Z/2)
+T a b                mirror z     (-X/2, Y, Z/2)
+a a                  shift        (X, 0, 0)
+b b                  shift        (0, Y, 0)
+a b a b              shift        (0, 0, -Z)
+l = a b a^-1 b^-1    shift        (X, -Y, -Z)
+T l                  minus one    (-X, Y, Z)

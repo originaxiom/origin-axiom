@@ -1,0 +1,9 @@
+fields on the fibre with nothing along the run: 14, of 6 kinds
+bosons with a sign, for the parities x, y, z: {'3 + 1 + 1': (2, 6, 6), '2 + 2 + 1': (4, 4, 8), '4 + 1': (8, 0, 0), '2 + 1 + 1 + 1': (6, 6, 6), '3 + 2': (12, 0, 0), 'SU(5) whole': (0, 0, 0)}
+lengths (1, 1, 1)   a boson with a parity costs x 249.1 y 249.1 z 249.1; above SU(5) whole: SU(5) whole 0.0; 4 + 1 1992.9; 3 + 2 2989.4; 3 + 1 + 1 3487.6; 2 + 2 + 1 3985.8; 2 + 1 + 1 + 1 4484.0
+lengths (1, 1, 2)   a boson with a parity costs x 129.9 y 331.0 z 249.7; above SU(5) whole: SU(5) whole 0.0; 4 + 1 1039.2; 3 + 2 1558.7; 3 + 1 + 1 2939.6; 2 + 2 + 1 3362.1; 2 + 1 + 1 + 1 4263.7
+lengths (1, 2, 3)   a boson with a parity costs x 207.5 y 235.3 z 31.9; above SU(5) whole: SU(5) whole 0.0; 4 + 1 254.8; 3 + 2 382.2; 3 + 1 + 1 1906.6; 2 + 2 + 1 2025.9; 2 + 1 + 1 + 1 2847.8
+lengths (1, 1, 0.5) a boson with a parity costs x 3731.2 y 512.9 z 3389.1; above SU(5) whole: SU(5) whole 0.0; 4 + 1 4103.5; 3 + 2 6155.2; 3 + 1 + 1 30874.7; 2 + 2 + 1 32584.8; 2 + 1 + 1 + 1 45799.5
+lengths (1, 3, 0.4) a boson with a parity costs x 11113.3 y 1117.6 z 10037.6; above SU(5) whole: SU(5) whole 0.0; 4 + 1 8940.5; 3 + 2 13410.8; 3 + 1 + 1 89157.7; 2 + 2 + 1 93544.2; 2 + 1 + 1 + 1 133610.9
+a field without spin that T turns round, equal lengths: a parity costs -29.2; so that many full sets of SU(5) would outweigh its forces: 9
+if just one parity were favoured: bosons that carry it alone, by kind: {'4 + 1': 8, '3 + 2': 12, 'SU(5) whole': 0}

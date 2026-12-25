@@ -1,8 +1,15 @@
 # Changelog
 
+## S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)
+
+- **B2066** (NEGATIVE; exact, by hand and by two computations; one loop): on the closed space of three ticks, which is flat, every spinor is the same with a sign on the fibre as without, and every term of SU(5)'s bosons is against a sign; SU(5) whole is the only lowest of the fourteen fields, for any three lengths. With a figure. Routed to the kill graph.
+- **B2065 read hostilely** (agy-002's M127, row 2203): stands. Mended: the limits of sections 1 to 3; that the matter's index is the run's own level is a premise; the count, sixteen and not fourteen. Added: section 1 by hand; one formula, the hands of matter with a flat coefficient are the Euler number with that coefficient; all 128 flat fields of SU(5) on the closed tick, commuting or not, of which one stands.
+- **P-911** opened: phases on the records; answered under seal, asked blind of agy-exp (M103).
+- **P-910** opened: what puts the split there? With P-904 it is what a closed history does not give by itself. An open note to every seat, nothing asked: M62, M103, M128 (with a hostile card on B2066), M151, M99, M32, M33, M48.
+
 ## S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)
 
-- **B2065** (PROVED; the SM seat's, section 1 found by main as well under seal; no run picked): with the least axis exactly one field on the five leaves the matter free of anomalies, none, and there one whole generation of one hand stands; only the undisturbed state at the quarter has a hand; every odd run brings its own level, the odd part of t t + 4, the tick's five; the tick's own group done k times to be nothing is the Fibonacci group F(2, k); the state and the five close at odd and even axes; the split has no room on the tick, and three ticks is the least history with five, room, and no axis. Fourteen choices left of seventeen.
+- **B2065** (PROVED; the SM seat's, section 1 found by main as well under seal; no run picked): with the least axis exactly one field on the five leaves the matter free of anomalies, none, and there one whole generation of one hand stands; only the undisturbed state at the quarter has a hand; every odd run brings its own level, the odd part of t t + 4, the tick's five; the tick's own group done k times to be nothing is the Fibonacci group F(2, k); the state and the five close at odd and even axes; the split has no room on the tick, and three ticks is the least history with five, room, and no axis. Fourteen choices left of seventeen *[sixteen, said strictly: M127, S309f]*.
 - **P-903, P-908 and P-909** closed. The blind card M101 taken back: the SM seat had the answer before it was asked.
 - **Corrected:** "from seven on no end" (P-908) was a count that had not finished; at seven there are 29 things (sm3, the SM seat). Mended on every page it had reached (the progress log only grows: there the new entry says it); entered in the error ledger.
 - **The wide run of the tests is through:** nineteen red of 4001, eight mended, ten with the builder (M159); thirteen laws entered in the claim pool, which is now filled at every landing.

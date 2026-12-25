@@ -1,0 +1,6 @@
+three ticks leave the spin as it is, so T is a number on it: True
+sign of a +1, of b +1: undone by ['1']
+sign of a +1, of b -1: undone by ['i']
+sign of a -1, of b +1: undone by ['j']
+sign of a -1, of b -1: undone by ['k']
+trace of the turns on a spinor (a, b, a b): [0, 0, 0] ; so only pure shifts count in a spinor's energy, and on a shift every sign is +1: the shifts are words with an even number of a and of b

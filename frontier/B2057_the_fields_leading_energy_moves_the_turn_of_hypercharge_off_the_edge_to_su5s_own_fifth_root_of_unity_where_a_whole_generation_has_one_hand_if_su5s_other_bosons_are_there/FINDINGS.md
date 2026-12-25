@@ -66,7 +66,7 @@ The sums and the signs stand. What they decide is less than this page first said
 3. nu does not feel phi, so differences between two values of phi are sound for the charged fields; the total energy with a neutral wave without a gap is not defined.
 
 **Added 2026-12-24: the finite part** (the builder's M152, harvest row 2171; read by main, not computed again). On the space of three ticks it is computed for matter and for functions, by closed paths and spectrum, to about 1e-3 and without a guaranteed bound. For matter it has the opposite sign: 1/5 is its highest point and the edge a low one. The one-forms are not computed. And the
-difference between two angles is finite only after a power of the cutoff is dropped that depends on the angle. **So energy does not choose the turn of hypercharge until it is said which part counts, and that would be a premise.**
+difference between two angles is finite only after a power of the cutoff is dropped that depends on the angle. **So energy does not choose the turn of hypercharge until it is said which part counts, and that would be a premise.** *[2026-12-25: on a closed run there is no open end and the energy is a number; on three ticks it keeps SU(5) whole, B2066.]*
 
 ## Blind
 

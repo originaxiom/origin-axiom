@@ -19875,10 +19875,22 @@
     "amphichiral_cp"
    ],
    "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2066": {
+   "slug": "on the closed space of three ticks energy keeps su5 whole every fermion is blind to the split and every term of the forces is against it so the split is put in and not found",
+   "motifs": [
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [],
    "obstacle": "particle_dict",
    "obstacle_conf": 6,
    "status": "banked",
-   "domain": "topology"
+   "domain": "arithmetic"
   },
   "B206": {
    "slug": "golden spin cover e8",

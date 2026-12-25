@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Energy above SU(5) whole for five ways of splitting it, against the shape of the crystal; every curve lies above the line of SU(5) whole">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s1:#1f5fbf;--s2:#c2410c;--s3:#047857;--s4:#7c3aed;--s5:#a16207}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s1:#6ea8ff;--s2:#fb923c;--s3:#34d399;--s4:#c4b5fd;--s5:#facc15}}</style>
+<rect width="720" height="530" fill="var(--bg)"/>
+<text x="360.0" y="34.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">Every way of splitting SU(5) costs energy, whatever the crystal's shape</text>
+<text x="360.0" y="56.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">Closed space of three ticks, one volume; in units of what one boson with a sign costs at the cube</text>
+<line x1="70" y1="332.0" x2="520" y2="332.0" stroke="var(--line)" stroke-width="1"/>
+<text x="60.0" y="336.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">20</text>
+<line x1="70" y1="252.0" x2="520" y2="252.0" stroke="var(--line)" stroke-width="1"/>
+<text x="60.0" y="256.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">40</text>
+<line x1="70" y1="172.0" x2="520" y2="172.0" stroke="var(--line)" stroke-width="1"/>
+<text x="60.0" y="176.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">60</text>
+<line x1="70" y1="92.0" x2="520" y2="92.0" stroke="var(--line)" stroke-width="1"/>
+<text x="60.0" y="96.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">80</text>
+<line x1="70" y1="412" x2="520" y2="412" stroke="var(--text)" stroke-width="3"/>
+<text x="60.0" y="416.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">0</text>
+<text x="544.0" y="416.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">SU(5) whole</text>
+<rect x="529" y="411" width="10" height="3" fill="var(--text)"/>
+<line x1="70.0" y1="412" x2="70.0" y2="92" stroke="var(--line)" stroke-width="1"/>
+<text x="70.0" y="433.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">half as long</text>
+<line x1="295.0" y1="412" x2="295.0" y2="92" stroke="var(--line)" stroke-width="1"/>
+<text x="295.0" y="433.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">a cube</text>
+<line x1="520.0" y1="412" x2="520.0" y2="92" stroke="var(--line)" stroke-width="1"/>
+<text x="520.0" y="433.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">twice as long</text>
+<text x="295.0" y="456.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">third length of the crystal, against the other two</text>
+<polyline points="70.0,385.9 81.3,386.8 92.5,387.6 103.8,388.2 115.0,388.7 126.2,389.1 137.5,389.3 148.8,389.4 160.0,389.4 171.2,389.3 182.5,389.0 193.8,388.7 205.0,388.2 216.3,387.6 227.5,386.9 238.8,386.1 250.0,385.1 261.2,384.0 272.5,382.8 283.8,381.5 295.0,380.0 306.2,381.0 317.5,381.8 328.7,382.4 340.0,382.8 351.2,383.0 362.5,383.0 373.8,382.8 385.0,382.6 396.2,382.1 407.5,381.6 418.8,380.9 430.0,380.1 441.2,379.2 452.5,378.2 463.8,377.1 475.0,375.9 486.2,374.5 497.5,373.1 508.8,371.6 520.0,370.0" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="534" cy="370.0" r="4" fill="var(--s1)"/>
+<text x="544.0" y="374.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">4 + 1</text>
+<polyline points="70.0,372.8 81.3,374.2 92.5,375.4 103.8,376.4 115.0,377.1 126.2,377.7 137.5,378.0 148.8,378.2 160.0,378.2 171.2,378.0 182.5,377.6 193.8,377.0 205.0,376.3 216.3,375.4 227.5,374.3 238.8,373.1 250.0,371.6 261.2,370.0 272.5,368.2 283.8,366.2 295.0,364.0 306.2,365.6 317.5,366.7 328.7,367.6 340.0,368.2 351.2,368.4 362.5,368.5 373.8,368.3 385.0,367.8 396.2,367.2 407.5,366.4 418.8,365.4 430.0,364.2 441.2,362.8 452.5,361.3 463.8,359.6 475.0,357.8 486.2,355.8 497.5,353.7 508.8,351.4 520.0,348.9" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="534" cy="348.9" r="4" fill="var(--s2)"/>
+<text x="544.0" y="352.9" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">3 + 2 (Standard Model)</text>
+<polyline points="70.0,215.3 81.3,236.0 92.5,254.2 103.8,270.1 115.0,284.0 126.2,296.2 137.5,306.7 148.8,315.9 160.0,323.8 171.2,330.6 182.5,336.3 193.8,341.2 205.0,345.3 216.3,348.6 227.5,351.3 238.8,353.3 250.0,354.8 261.2,355.8 272.5,356.3 283.8,356.4 295.0,356.0 306.2,356.5 317.5,356.6 328.7,356.3 340.0,355.6 351.2,354.5 362.5,353.1 373.8,351.3 385.0,349.1 396.2,346.6 407.5,343.7 418.8,340.5 430.0,336.9 441.2,332.9 452.5,328.6 463.8,323.8 475.0,318.6 486.2,313.0 497.5,306.8 508.8,300.2 520.0,293.1" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="534" cy="294.0" r="4" fill="var(--s3)"/>
+<text x="544.0" y="298.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">3 + 1 + 1</text>
+<polyline points="70.0,204.4 81.3,225.7 92.5,244.4 103.8,260.8 115.0,275.1 126.2,287.6 137.5,298.5 148.8,307.9 160.0,316.0 171.2,322.9 182.5,328.8 193.8,333.8 205.0,337.9 216.3,341.3 227.5,343.9 238.8,346.0 250.0,347.4 261.2,348.3 272.5,348.7 283.8,348.6 295.0,348.0 306.2,348.3 317.5,348.2 328.7,347.7 340.0,346.7 351.2,345.3 362.5,343.5 373.8,341.3 385.0,338.8 396.2,335.9 407.5,332.6 418.8,328.9 430.0,324.8 441.2,320.3 452.5,315.4 463.8,310.1 475.0,304.3 486.2,298.0 497.5,291.2 508.8,283.9 520.0,276.0" fill="none" stroke="var(--s4)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="534" cy="276.0" r="4" fill="var(--s4)"/>
+<text x="544.0" y="280.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">2 + 2 + 1</text>
+<polyline points="70.0,120.2 81.3,151.5 92.5,178.9 103.8,203.0 115.0,224.1 126.2,242.6 137.5,258.7 148.8,272.7 160.0,284.9 171.2,295.4 182.5,304.5 193.8,312.2 205.0,318.7 216.3,324.2 227.5,328.7 238.8,332.4 250.0,335.3 261.2,337.4 272.5,338.9 283.8,339.7 295.0,340.0 306.2,339.7 317.5,339.0 328.7,337.7 340.0,335.9 351.2,333.7 362.5,331.0 373.8,327.9 385.0,324.3 396.2,320.2 407.5,315.7 418.8,310.7 430.0,305.1 441.2,299.1 452.5,292.5 463.8,285.3 475.0,277.5 486.2,269.1 497.5,260.0 508.8,250.1 520.0,239.5" fill="none" stroke="var(--s5)" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="534" cy="239.5" r="4" fill="var(--s5)"/>
+<text x="544.0" y="243.5" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">2 + 1 + 1 + 1</text>
+<text x="360.0" y="486.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">No fermion can feel the split there, so only SU(5)'s own forces count, and each of their terms is against it.</text>
+<text x="360.0" y="510.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2066, energy_of_the_split.py; one loop; the least arrangement of each kind; compared with no data; 0 of 19</text>
+</svg>

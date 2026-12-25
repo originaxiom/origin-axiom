@@ -19,11 +19,11 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1762** |
-| words of findings prose | **1,646,648** |
+| research arcs with findings | **1763** |
+| words of findings prose | **1,648,602** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1762** (100.0 %) |
-| recorded closures | **867** (692 classified, 175 routed-only) |
+| arcs carrying an authored verdict | **1763** (100.0 %) |
+| recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
 projects only the authored fraction; the closed-door map projects only classified closures,
@@ -34,7 +34,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 | verdict | arcs |
 |---|---|
 | PROVED | 1252 |
-| NEGATIVE | 391 |
+| NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
 
@@ -45,7 +45,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 | mechanism | doors |
 |---|---|
 | `“other”` | 359 |
-| `“unrouted-unclassified”` | 175 |
+| `“unrouted-unclassified”` | 176 |
 | `“kind-mismatch”` | 51 |
 | `“genericity”` | 38 |
 | `“no-landing-site”` | 30 |
@@ -56,7 +56,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 ### The quality signal a reviewer should check first
 
-**537 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
+**538 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
 **All were resolved in `frontier/B799_uncomputed_doors/`**: 2 computed here in exact
 arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not trusted), and
 5 relabelled honestly as uncomputed with the reason stated.
@@ -65,13 +65,13 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2065`** (1897 words, 0 locks)  
+**PROVED — `B2065`** (2532 words, 0 locks)  
 “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.”  
 `B2065_on_a_closed_history_little_is_left_to_choose_no_field_on_the_five_can_stand_but_none_and_then_one_whole_generation_does_every_odd_run_brings_its_own_level_and_three_ticks_is_the_least_with_five_and_room_for_the_split/FINDINGS.md`
 
-**NEGATIVE — `B2059`** (1127 words, 0 locks)  
-“MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input”  
-`B2059_matter_is_not_the_forces_own_with_the_common_point_as_the_internal_bundle_of_the_seven_dimensional_gauge_multiplet_no_simple_group_carries_one_handed_matter_free_of_anomalies/FINDINGS.md`
+**NEGATIVE — `B2066`** (1285 words, 0 locks)  
+“ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE, PROVISIONAL until a seat has computed it; exact, by hand and by two computations of main's; one loop; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
+`B2066_on_the_closed_space_of_three_ticks_energy_keeps_su5_whole_every_fermion_is_blind_to_the_split_and_every_term_of_the_forces_is_against_it_so_the_split_is_put_in_and_not_found/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  
 “[RETRACTED 2026-11-13, the same day, by main: the channel norm IS a Kronecker limit, of the shifted lattice at the kernel's shift (B1919); the conclusion below went beyond its fits and is withdrawn; the numbers stand] B1656'S CHANNEL NORM IS NOT THE L-FUNCTION'S KRONECKER COEFFICIENT (SM-C7 step 3, run by main): at three points of the golden geodesic the norm is not alpha log|theta[c](0)| + beta a^2 Im tau + gamma(tau) over 30 characteristics (residual 22-25 on a spread of about 100, while a planted exact relation is recovered to 5e-15), nor log|g| of the Siegel function at c, c+1/2, Jc or Jc+1/2; its geodesic average is not affine in the averaged log|g| (residual 29 on 177). Outcome D: B1917 stands; B1737 section 4's reading fails for the frame's norm; P-384 is not paid by this route. Lead: the analytic torsion of the twisted torus is the Kronecker function, so a determinant-defined channel weight would be supplied by the arithmetic. 0 of 19.”  

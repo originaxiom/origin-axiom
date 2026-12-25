@@ -1,0 +1,4 @@
+states gone through: 944; the sum over angles and the formula part ways: 0
+T = (1, 1, 1, 1, 1): hands 16, first moment 0, third moment 0
+T = (1, 1, 1, -1, -1): hands 0, first moment 0, third moment -2*x1*x2*x3
+T = (1, -1, -1, -1, -1): hands 0, first moment -8*x1, third moment -2*x1*(2*x1**2 + 3*x1*x2 + 3*x1*x3 + 3*x1*x4 + 3*x2**2 + 3*x2*x3 + 3*x2*x4 + 3*x3**2 + 3*x3*x4 + 3*x4**2)/3

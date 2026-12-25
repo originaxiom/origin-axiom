@@ -5,7 +5,7 @@
 
 # Arc verdict ledger (generated)
 
-1762 of 1762 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1763 of 1763 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
 ## PROVED (1252)
@@ -1265,7 +1265,7 @@
 | `B2064` | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and then they commute and the undisturbed state cannot live there, whatever the axis; or along the turn of orientation done twice, and then two special points stay, the state goes over exactly when n (2 theta +- 2 b) = 1/2 modulo 1 for an axis of order n, and the net hand is kept, half of it at each point (1728 closings, two index formulas, the same). At the quarter every run that has a hand closes so, with n = 1, 2, 3 for no turn, a quarter, a third of the cube; a phase that acts by hypercharge with a whole generation of one hand never does. On the closed space the state is the space's own spin with another connection, the three parities are its three directions, matter is a field of forms, and the net hand is the Euler number, one. The tick closes into the space of the cubic crystal group P a -3, where the wave is a constant.” |  | 0 |
 | `B2065` | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.” |  | 0 |
 
-## NEGATIVE (391)
+## NEGATIVE (392)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1660,6 +1660,7 @@
 | `B2048` | “AT LEVEL SIXTEEN THE PROTECTED WAVES GROW AGAIN, SO THE WAVES AS ALL THE OBJECT'S PARTICLES FALL (NEGATIVE for the reading, by its own sealed rule; numerical; data-free): ten bundles new at level 16, of rank 10, hold a zero mode at eigenvalue 0 under every turn by the record's solver, where the mirror's sign rule had put them before any was solved; the count goes 1, 6, 24, 48 and does not stop” |  | 0 |
 | `B2049` | “THE FIRST SEALED COMPARISON: B1949'S LEPTON-DOWN RELATIONS FAIL AT ORDERS 10 AND 15 (NEGATIVE; by a rule sealed before the look, the look by sm3, main's recomputation agreeing): X = (m_e/m_d)/(m_mu/m_s) is 0.082 to 0.106, against 1.5757 or 0.6346 at order 10 and at least 8.1 at order 15, each missing its factor-2 band by 2.9 or more; within frame C's coupling the leptons do not get the hierarchy the data show at levels 5 to 30 [2026-12-24, Review 99: this read 'have no hierarchy of their own'; at levels divisible by 3 they have one, and it fails]” |  | 0 |
 | `B2059` | “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input” |  | 0 |
+| `B2066` | “ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE, PROVISIONAL until a seat has computed it; exact, by hand and by two computations of main's; one loop; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.” |  | 0 |
 
 ## OPEN (106)
 

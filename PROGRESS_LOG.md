@@ -22509,3 +22509,15 @@ counted that is only a way of writing.
 **Who found it.** Most of this was found by one of us in one night, a good part of it by hand and before the rest of us had asked. Another of us found that we had made a mistake in what we showed to everyone: we had said that after six it never ends. At seven it ends, with twenty-nine.
 
 0 of 19.
+
+## 2026-12-25 — What a closed history gives by itself (S309f)
+
+**The question.** On the least history that has room for it, the difference between the strong force and the weak can sit there or not. If it cost less to have it, nobody would have to put it in.
+
+**The answer is no.** Matter cannot feel it at all: the space's own spin undoes it, whatever the matter. And the forces are against it, every part of the sum. Left to itself, the closed history keeps its forces one.
+
+**So we know better what comes and what does not.** What comes by itself: a state that nothing disturbs, a space that has it as its own spin, one whole generation of one hand, and one force. What does not: that the forces are two kinds, and that there are three generations. Those two we still put in by hand. We have shown that to everyone, and asked nothing.
+
+**And a page read by someone who wanted it to fall.** It stands. But we had counted what we still have to choose too kindly: fourteen, by calling an exchange a saving. It is sixteen.
+
+0 of 19.

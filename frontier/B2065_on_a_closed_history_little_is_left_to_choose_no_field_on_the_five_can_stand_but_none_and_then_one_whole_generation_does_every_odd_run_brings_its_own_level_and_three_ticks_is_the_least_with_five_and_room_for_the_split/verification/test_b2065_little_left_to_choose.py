@@ -28,3 +28,11 @@ def test_only_two_phases_of_a_closed_doublet_have_a_hand():
 def test_the_ticks_things():
     a = "\n".join(same("things_by_order")); assert "k = 3: 8 things, group of order 24" in a and "k = 4: 5 things, group of order 20" in a and "k = 5: 11 things" in a and "k = 6: no end up to 60000 cosets" in a
     assert same("seven") == ["k = 7: 29 things"] and "at seven there is an end, 29" in PAGE
+
+
+def test_the_hands_by_one_formula():
+    a = same("hands_by_the_formula"); assert "gone through: 944; the sum over angles and the formula part ways: 0" in a[0] and a[1].endswith("hands 16, first moment 0, third moment 0") and a[2].endswith("third moment -2*x1*x2*x3") and "first moment -8*x1," in a[3]
+
+
+def test_every_flat_field_on_the_closed_tick():
+    a = same("beyond_commuting"); assert a[0].endswith("128; of them commuting: 42") and a[1].endswith("they leave: 1; it is no field at all: True")

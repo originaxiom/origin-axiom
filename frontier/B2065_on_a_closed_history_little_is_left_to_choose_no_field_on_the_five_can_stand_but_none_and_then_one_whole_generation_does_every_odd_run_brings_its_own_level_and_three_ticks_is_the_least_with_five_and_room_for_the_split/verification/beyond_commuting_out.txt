@@ -1,0 +1,2 @@
+closed tick: flat fields of SU(5), commuting or not: 128; of them commuting: 42
+free of anomalies for the group they leave: 1; it is no field at all: True

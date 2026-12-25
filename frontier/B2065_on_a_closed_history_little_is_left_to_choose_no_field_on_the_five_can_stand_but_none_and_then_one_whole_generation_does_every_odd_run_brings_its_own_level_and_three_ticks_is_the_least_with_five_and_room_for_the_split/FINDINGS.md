@@ -1,6 +1,6 @@
 # B2065 — On a closed history little is left to choose (the SM seat's, section 1 found by main as well): of all fields on the five only one can stand, none, and with it one whole generation of one hand; of all doublets only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five; and three ticks is the least history that has five for its level, room for the split, and no axis
 
-**Verdict: PROVED** (finite lists gone through whole, and short arguments; exact; data-free). The SM seat's (its pages of 2026-12-24 and 25, harvest rows 2199 to 2201), every statement made again by main with its own code, section 1 also found by main under seal; agy-002 and sm3 on the question of section 4. 2026-12-25. **The questions of P-903, P-908 and P-909.** A weave result: every closed run with an odd number of swaps; none is picked, though section 5 names one. **0 of 19.**
+**Verdict: PROVED** (finite lists gone through whole, and short arguments; exact; data-free). The SM seat's (its pages of 2026-12-24 and 25, harvest rows 2199 to 2201), every statement made again by main with its own code, section 1 also found by main under seal; agy-002 and sm3 on the question of section 4. 2026-12-25. **The questions of P-903, P-908 and P-909.** Read hostilely by agy-002 (M127, harvest row 2203), with its own code and its expectations first: the statements stand; their limits are said more sharply below, and the count of section 6 was too kind and is mended. A weave result: every closed run with an odd number of swaps; none is picked, though section 5 names one. **0 of 19.**
 
 ## Who found it, and when
 
@@ -21,7 +21,7 @@
 
 ## 1. What can stand on a closed run
 
-A field T of SU(5) along the run goes over the closing, along T T with an axis of order n, only if T^(2n) = 1: its angles are whole multiples of 1/2n with a whole sum. An open run has a four-dimensional family of fields; a closed one has a finite list. The charged hands are free of anomalies only if all fifteen are equal (the SM seat, B2064's row 2192). Going through the lists (`verification/closed_and_still.py`):
+A field T of SU(5) along the run goes over the closing for the matter, along T T with an axis of order n, only if T^(2n) = 1 *(M127: the gauge field alone would allow SU(5)'s centre as well, 15, 70 and 210 classes; the neutral state, the ten and the five-bar together do not)*: its angles are whole multiples of 1/2n with a whole sum. An open run has a four-dimensional family of fields; a closed one has a finite list. The charged hands are free of anomalies only if all fifteen are equal (the SM seat, B2064's row 2192). Going through the lists (`verification/closed_and_still.py`):
 
 | the cube turned by | least axis | fields that close | free of anomalies | what stands |
 |---|---|---|---|---|
@@ -30,7 +30,16 @@ A field T of SU(5) along the run goes over the closing, along T T with an axis o
 | a third | 3 | 42 | **1: no field** | the same |
 
 That nothing charged stands would be free of anomalies as well, and it does not occur. **So on a closed run "the field on the five is still" is no choice (row 7 of B2064's table goes), and neither is "a whole generation": nothing else can stand.** The moves' own action on the five (B2056) is out on every closed run: on the tick and on three ticks it does not go over the closing, and where it does the hands never balance (`verification/field_on_the_five.py`, all 2880 pairs of cube and
-level five). With three times the least axis a second field appears, with the angles 0, 0, 0, 1/2n, -1/2n: the axis has to be the least.
+level five). With three times the least axis a second field appears, with the angles 0, 0, 0, 1/2n, -1/2n: the axis has to be the least, and that is put in (section 6).
+
+**By hand, and one formula** (main, added 2026-12-25; `verification/hands_by_the_formula.py`). The matter waves are forms (B2064), so for matter with any flat coefficient V the net number of hands is the Euler number of the closed space with coefficients V, and it is counted at the two special points alone:
+
+> hands of V = 1/2 x the sum over the two special points of ( dim V[T = 1] - dim V[T = -1] ), whatever the axis.
+
+It agrees with B2063's sums on all 944 states of the lists above. On a run that leaves the cube unturned T has the signs t_i, an even number of them minus, and the sum over the exterior algebra's even part of (hand) x e^(weight) is 1/2 [ prod (1 + t_i e^(x_i)) + prod (1 - t_i e^(x_i)) ] with the x_i summing to 0. With no minus sign the second product begins at the fifth order: no anomaly, sixteen hands. With two it begins with -2 x_1 x_2 x_3, over
+the three plus signs, a cubic anomaly; with four with -8 x_1. *So only no field at all stands.*
+
+**Commuting is not needed** (after M127, point 4; `verification/beyond_commuting.py`). On the closed tick every flat field of SU(5) can be gone through, the 42 that commute and 86 that do not: *of all 128 just one is free of anomalies for the group it leaves, no field at all.* On other runs a field that does not commute leaves a group of smaller rank than SU(5)'s four, and the Standard Model's has rank four: nothing of it is missed by looking at fields that commute.
 
 ## 2. The state and the hand are one premise
 
@@ -38,6 +47,8 @@ Take any doublet of the two records in SU(2) that the run keeps, at any phase, o
 twelfths close, and only those two of them have one).
 
 So "the undisturbed state" and "no extra sign" (three choices in B2064's count) can be said in one: *the doublet has a hand.* It is a trade, the SM seat says, and not a gift: put in the one and the other comes out.
+
+*What "in SU(2)" leaves out (M127, point 2):* doublets that are not unitary, where a trace of -2 does not make l = -1; states of more than two dimensions; and doublets of U(2), the undisturbed state with a phase on each record, of which a run may keep some. That last one is a question of its own (P-911).
 
 ## 3. Every odd run brings its own level
 
@@ -51,7 +62,7 @@ On one count modulo an odd N a run of trace t can act as a number r, with r r = 
 | **L P L P L P, three ticks** | 4 | nothing | **none** | **5** | **all three** |
 | L L P L P L P | 6 | a quarter | 2 | 5 | one |
 
-And these are the levels of P-903, those at which -1 is a square, so that the swap can act on one copy and a hand can stand: if r r = -1 modulo N, then N divides the own level of L^t P with t = 2 r. **So the level need not be chosen beside the run** (P-903, SE3).
+And these are the levels of P-903, those at which -1 is a square, so that the swap can act on one copy and a hand can stand: if r r = -1 modulo N, then N divides the own level of L^t P with t = 2 r. **So no number has to be put in for the level beside the run** (P-903). *That the matter's index IS the run's own level is still put in. It is SE3 said for every odd run, and nothing on this page forces it, least of all where the moves leave the five alone (M127, point 3; this read "so the level need not be chosen beside the run").*
 
 ## 4. How often must the tick be done to be nothing? (P-908)
 
@@ -69,16 +80,26 @@ So the five that is the matter's index stands beside the closed space and is not
 
 ## 5. Where there is room for the split
 
-With no field on the five, what can sit on the fibre is a representation of the group in which a and b are the same as their images under the run. **For the tick that group is trivial:** its crystal carries a whole generation with all of SU(5) unbroken, and the split cannot stand there. (B2064's table did not show the clash of its row 8 with the tick.) The least closed histories with room are L L P, with an axis of order two, and **three ticks, with no axis.**
+With no field on the five, what can sit on the fibre is a representation of the group in which a and b are the same as their images under the run. **For the tick that group is trivial,** whether the field commutes or not: its crystal carries a whole generation with all of SU(5) unbroken, and the split cannot stand there. (B2064's table did not show the clash of its row 8 with the tick.) The least closed histories with room are L L P, with an axis of order two, and **three ticks, with no axis.**
 
 **Three ticks has everything at once:** five is its own level; it leaves the cube unturned and closes without an axis (agy's reading, B2064); its closed space is flat, the wave on it is a constant; all three parities live on its fibre, so the split has room. *No smaller run has five and room; no other of up to seven adds has five, room and no axis.* "Why it should be done three times, I do not know" (the SM seat).
 
 ## 6. The table of premises again
 
-B2064 counted seventeen choices of yes or no and three whole numbers. With the least axis: row 7 goes; row 3 can say two and not four (section 2). **Fourteen, and the whole numbers four and three;** the five comes with the run, or as the least level at which a hand can stand. Picking a history would not lower this: with three ticks "the least axis" goes, the pick of one history out of endlessly many comes in, and that the matter's index is the run's own level still has to be said. No run is chosen here.
+B2064 counted seventeen choices of yes or no and three whole numbers. Row by row:
+
+| row of B2064's table | there | here | why |
+|---|---|---|---|
+| 2, the closed space | 3 | 3 | "the least axis" stands where "an axis or none" stood; a longer axis would be a number |
+| 3, the state | 4 | 4 | (2 for whoever puts in that the doublet has a hand, instead of the state and its two signs) |
+| 6, the five | 3, and the number five | 3 | that the index is the run's own level is one of the three; the number then comes with the run |
+| 7, the field on the five is still | 1 | **0** | follows from rows 2 and 6 |
+| the others | 6, and the numbers four and three | the same | |
+
+**Sixteen, and the whole numbers four and three.** *Mended after M127: this said fourteen, which is what is left if the hand is put in. But the hand is what the line wants to get out, and a trade is not a saving.* Picking a history would not lower this: with three ticks "the least axis" goes, the pick of one history out of endlessly many comes in, and that the matter's index is the run's own level still has to be said. No run is chosen here.
 
 ## Not claimed
 
-- That three ticks is the history, or that anything asks for the least (GENESIS ranks nothing least or first; P-893).
-- Anything for fields of SU(5) that do not commute along the two records, on the fibre or round the run.
+- That three ticks is the history, or that anything asks for the least (GENESIS ranks nothing least or first; P-893). The least axis is put in, and counted.
+- Anything for fields of SU(5) that do not commute, on other runs than the tick, beyond the remark on the rank in section 1. Anything for fields that are not flat.
 - That there are three generations. If matter carried a direction, its three waves on the closed space of three ticks would be the crystal's three directions (the SM seat; P-904). Nothing here says that it does.

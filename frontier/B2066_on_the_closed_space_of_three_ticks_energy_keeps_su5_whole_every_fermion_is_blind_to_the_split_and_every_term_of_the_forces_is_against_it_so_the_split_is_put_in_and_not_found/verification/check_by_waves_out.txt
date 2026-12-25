@@ -1,0 +1,2 @@
+heat traces, waves against closed paths, worst difference over 12 cases below 1e-9: True
+a sign lowers the heat trace at every t tried, for each parity: True

@@ -1,0 +1,27 @@
+{
+ "id": "B2066",
+ "verdict": "NEGATIVE",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2065",
+  "B2058"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat's list of the fields that can sit on the fibre of three ticks (harvest row 2200)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the closed space of three ticks, flat, with three free lengths (B2064); SU(5) gauged, massless fields at one loop with four further dimensions; signs on the fibre and nothing along the run (B2065)",
+  "object": "whether the energy of the line's own fields puts the split 3 + 2 on the fibre",
+  "reach": "single",
+  "hypotheses": "one loop; the bosons of SU(5) and any fermions; no boson that T turns round; the sign commutes with everything else on the fibre"
+ },
+ "claim_one_line": "ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE, PROVISIONAL until a seat has computed it; exact, by hand and by two computations of main's; one loop; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.",
+ "weave_or_thread": "weave (the least closed history with room for the split, named and not chosen)"
+}

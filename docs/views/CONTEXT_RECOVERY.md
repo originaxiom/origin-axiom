@@ -45,6 +45,7 @@ tick closes into a cubic crystal. **Next:** a hostile reading of that; whether t
 six special points, or matter that carries a direction (P-904). **What is left to choose (B2065):** on a closed
 history no field on the five can stand but none, and with it one whole generation; only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five. The split has
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
+**What a closed history does not give by itself (B2066):** the split between strong and weak, which energy is against and no matter can feel, and the three. Both are still put in by hand (P-904, P-910).
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -71,24 +72,25 @@ no room on the tick. Three ticks is the least history that has five for its leve
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1762 |
+| arcs with a verdict file | 1763 |
 | … PROVED | 1252 |
-| … NEGATIVE | 391 |
+| … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 909 |
-| … “QUEUED” | 318 |
+| register points | 911 |
+| … “QUEUED” | 320 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 571 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2202 |
+| harvest rows (the last number) | 2203 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2066 | NEGATIVE | “ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE, PROVISIONAL until a seat has computed it; exact, by hand and by two computations of main's; one loop; data-free): the space is flat and clos…” |
 | B2065 | PROVED | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3,…” |
 | B2064 | PROVED | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and th…” |
 | B2063 | PROVED | “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet…” |
@@ -100,14 +102,14 @@ no room on the tick. Three ticks is the least history that has five for its leve
 | B2057 | PROVED | “AT THE LEADING ORDER TOWARD THE CUSP THE FIELDS' ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY [scoped 2026-12-24, agy-002's M117: the finite part, which the usual regularisation…” |
 | B2056 | PROVED | “ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of one half'; the bit now decides between one copy a…” |
 | B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
-| B2054 | PROVED | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 123)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 124)
 
+- **P-911** (LEAD, 2026-12-25) — “PHASES ON THE RECORDS (from agy-002's M127, point 2, on B2065): the undisturbed state is one state up to a phase on each record. How many of these versions does a closed run keep, how many have a han…”
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
 - **P-905** (LEAD, 2026-12-24) — “THE FORCES AND THE SAME STATE (main, reading its own no again at the author's word to step back): B2059's theorem leaves the gauge group trivial along the two records, and says so under "Not claimed"…”
@@ -147,10 +149,10 @@ no room on the tick. Three ticks is the least history that has five for its leve
 - **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
 - **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
 - **P-715** (LEAD, 2026-11-05) — “THE SCALE (wave 1, item 4; with P-574): which of the object's scales (B286's 2π/n, the horoball areas — E4's 4 — , Weil–Petersson's π²/12) fixes an energy scale and not only a ratio, under a rule wri…”
-- **P-714** (LEAD, 2026-11-05) — “WHAT PLACES τ (wave 1, item 3; the menu's largest cost, A01): candidate principles stated before computing (a thread selected by the action or the critical measure; a stationary point of an object-na…”
 
 ## The last landings (CHANGELOG)
 
+- “S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)”
 - “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
 - “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
 - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
@@ -158,11 +160,10 @@ no room on the tick. Three ticks is the least history that has five for its leve
 - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
 - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
 - “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
-- “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309e, with B2065 (PROVED, the SM seat's), no run picked).** On a closed history little is left to choose. Of all the fields that could run along the five only one can stand, none at all, and then one whole generation of one hand does. Of all doublets of the two records only the undisturbed state at the quarter has a hand. Every odd history brings its own level, and the tick's is five: the level need not be chosen beside it. The split between strong and weak has no room on the tick; the least history that has five for its level, room for the split, and closes without an axis is the tick done three times. It is named and not chosen, and why it should be three times nobody…”
+“LATEST (2026-12-25, S309f, with B2066 (NEGATIVE, provisional), no run chosen).** On a closed history the energy is a number, and on the least one with room for the split, three ticks, it is a sum one can write down. It keeps SU(5) whole. No fermion can feel a sign on the fibre there, since the space's own spin undoes it, and every term of the forces is against one. So the split between strong and weak is put in and not found. B2065 has stood its hostile reading (M127): its limits are said, on the closed tick all 128 flat fields of SU(5) have been gone through and one stands, none, and the count is sixteen choices, not fourteen, which had taken a trade for a saving. What a closed history giv…”
 
 ## Completeness (nothing skipped silently)
 
