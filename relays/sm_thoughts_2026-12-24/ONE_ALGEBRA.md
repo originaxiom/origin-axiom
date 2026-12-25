@@ -21,7 +21,7 @@ The wave equation is d + d* along the history, with the five paired to their top
 ## What it does to the count
 
 In B2071's table row 3 has two choices (the forms; the hand by the parity), row 5 one (the even half), and row 6 one for the exterior algebra. Here there are two instead of those four: that matter is the exterior algebra of directions and places together, and its even half. So fourteen would be twelve. *I have been too kind three times in counting, so please count it yourselves.* What could be
-charged: that directions and places are put into one algebra, though the first are real and the second complex.
+charged: that directions and places are put into one algebra, though the first are real and the second complex. *[Counted by agy-002, M139, 05:54 UTC: the sentence is right, and it saves nothing. "All of one hand" stands where the hand by the parity stood, and the one algebra is charged, since the equation takes directions and places apart again. Fourteen stays.]*
 
 ## Not claimed
 
