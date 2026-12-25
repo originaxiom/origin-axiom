@@ -1,0 +1,18 @@
+1. the shortest thing done with k records that can be told from the same thing done backwards, by any state of size n (words to length 9, 7 for four records):
+   1 record : {1: 'none', 2: 'none', 3: 'none', 4: 'none'} | things compared: 2
+   2 records: {1: 'none', 2: 'none', 3: 'aababb', 4: 'aababb'} | things compared: 3
+   3 records: {1: 'none', 2: 'abc', 3: 'abc', 4: 'abc'} | things compared: 4
+   4 records: {1: 'none', 2: 'abc', 3: 'abc', 4: 'abc'} | things compared: 5
+2. all words in two records and their undoings to length 7: size 2: largest difference 9e-16, words that tell: 0; size 3: 0.46, 3728
+3. 2 things in a ring: once round both records is e(0.5000), the other way round e(0.5000): the same; the adds leave the state as it is: True; the swap gives the same state
+3. 3 things in a ring: once round both records is e(0.3333), the other way round e(0.6667): DIFFERENT; the adds leave the state as it is: True; the swap gives its mirror image
+3. 4 things in a ring: once round both records is e(0.2500), the other way round e(0.7500): DIFFERENT; the adds leave the state as it is: True; the swap gives its mirror image
+3. 5 things in a ring: once round both records is e(0.2000), the other way round e(0.8000): DIFFERENT; the adds leave the state as it is: True; the swap gives its mirror image
+3. 6 things in a ring: once round both records is e(0.1667), the other way round e(0.8333): DIFFERENT; the adds leave the state as it is: True; the swap gives its mirror image
+3. 7 things in a ring: once round both records is e(0.1429), the other way round e(0.8571): DIFFERENT; the adds leave the state as it is: True; the swap gives its mirror image
+4. ways to go round n things once, up to where one starts, and how many of them are their own reverse: {1: (1, 1), 2: (1, 1), 3: (2, 0), 4: (6, 0), 5: (24, 0)}
+5. phases that no change of basis removes, for n copies and two kinds of mass, (n - 1)(n - 2)/2: {1: 0, 2: 0, 3: 1, 4: 3, 5: 6}
+6. size two: the trace polynomial agrees with whole numbers on 200 words: True | words to length 9 whose polynomial differs from that of the word read backwards: 0 of 1022
+   size three, two whole-number records of determinant 1 1 : trace of aababb = 64 , read backwards = 62
+7. numbers in a state of two records of size n, and masses + mixing of n copies with two kinds of mass: {1: (2, 2), 2: (5, 5), 3: (10, 10), 4: (17, 17)}
+8. the tick on the three things: (2, 0, 1) , the tick undone: (1, 2, 0) - the same: False
