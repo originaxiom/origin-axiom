@@ -1,0 +1,6 @@
+F(2,1): order 1 (2 rows used)
+F(2,2): order 1 (1 rows used)
+F(2,3): order 8 (11 rows used)
+F(2,4): order 5 (13 rows used)
+F(2,5): order 11 (160 rows used)
+F(2,7): order 29 (215280 rows used)
