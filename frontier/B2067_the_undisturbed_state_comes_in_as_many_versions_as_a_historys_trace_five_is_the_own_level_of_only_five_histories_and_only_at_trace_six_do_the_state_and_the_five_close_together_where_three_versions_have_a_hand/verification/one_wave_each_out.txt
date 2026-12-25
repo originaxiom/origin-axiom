@@ -1,0 +1,2 @@
+odd runs to 6 adds that close with a hand, every phase they keep: 71 cases; one hand has one wave and the other none, except: []
+waves by degree 0, 1, 2, 3 of the form: [(0, 0, 1, 0), (1, 0, 0, 0)] ; the first pattern is every phase but the trivial one, the second the trivial one

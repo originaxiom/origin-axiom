@@ -1,0 +1,23 @@
+odd runs to 8 adds, one for each class: 42
+kept = the trace, exceptions: []
+with a hand = t for t odd, t/2 for an even number of adds, t/4 for an odd number and t even, exceptions: []
+where the undisturbed state itself has a hand that is the odd part of the trace, exceptions: []
+run           trace  cube        kept  with a hand  own level
+LP                1  a third        1            1          5
+LLP               2  a quarter      2            1          1
+LLLP              3  a third        3            3         13
+LPLPLP            4  none           4            1          5
+LLLLP             4  a half         4            2          5
+LLLLLP            5  a third        5            5         29
+LLPLPLP           6  a quarter      6            3          5
+LLLLLLP           6  a quarter      6            3          5
+LLLLLLLP          7  a third        7            7         53
+LLLPLPLP          8  a half         8            2         17
+LLLLLLLLP         8  a half         8            4         17
+LLPLLPLP          9  a third        9            9         85
+LLLLPLPLP        10  a quarter     10            5         13
+LPLPLPLPLP       11  a third       11           11        125
+LLLPLLPLP        12  a half        12            6         37
+LLLPLPLLP        12  a half        12            6         37
+LLLLLPLPLP       12  none          12            3         37
+LLPLLPLLP        14  a quarter     14            7         25

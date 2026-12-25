@@ -22521,3 +22521,13 @@ counted that is only a way of writing.
 **And a page read by someone who wanted it to fall.** It stands. But we had counted what we still have to choose too kindly: fourteen, by calling an exchange a saving. It is sixteen.
 
 0 of 19.
+
+## 2026-12-25 — A place where three comes (S309g)
+
+**One state, several versions.** Our quiet state is the one that nothing disturbs. One of us asked what we leave out when we say that so strictly. The answer: each of the two records may turn the state by a phase of its own, and it is still the same quiet state. A history that closes keeps some of these versions and not others. It keeps exactly as many as its trace, one simple number that every history has.
+
+**Then the five.** We had learned that every history brings a number of its own. Only five histories in all bring the five. And of those, only two let the quiet state and the five come to rest after the same number of turns. Their trace is six. There, three of the versions have a hand.
+
+**What it is not.** It is not a reason for three generations. It is a place where three has room, and where a fourth would have none. In the usual way of thinking a world uses one version and not all of them, and nothing we know asks for more. One of us was asked to say that as hard as possible, and did. But five and three, which we had always put in one by one, stand there together, and nobody had been looking for it.
+
+0 of 19.

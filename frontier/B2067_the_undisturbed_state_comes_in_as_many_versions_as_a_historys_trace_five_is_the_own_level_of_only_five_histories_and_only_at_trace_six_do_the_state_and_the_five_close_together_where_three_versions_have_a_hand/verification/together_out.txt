@@ -1,0 +1,5 @@
+LP       trace 1: five things, T of order 4 on them, T T = minus one; the state closes when T is done 6 times, and odd multiples of that; together: no; characters of order three kept: 0; signs kept: 0
+LPLPLP   trace 4: five things, T of order 4 on them, T T = minus one; the state closes when T is done 2 times, and odd multiples of that; together: no; characters of order three kept: 0; signs kept: 3
+LLLLP    trace 4: five things, T of order 4 on them, T T = minus one; the state closes never at the quarter; together: no; characters of order three kept: 0; signs kept: 1
+LLPLPLP  trace 6: five things, T of order 4 on them, T T = minus one; the state closes when T is done 4 times, and odd multiples of that; together: yes; characters of order three kept: 2; signs kept: 1
+LLLLLLP  trace 6: five things, T of order 4 on them, T T = minus one; the state closes when T is done 4 times, and odd multiples of that; together: yes; characters of order three kept: 2; signs kept: 1

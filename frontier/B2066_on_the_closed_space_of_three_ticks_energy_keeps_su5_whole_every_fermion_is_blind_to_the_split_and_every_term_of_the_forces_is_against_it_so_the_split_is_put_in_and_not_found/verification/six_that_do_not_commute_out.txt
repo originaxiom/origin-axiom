@@ -1,0 +1,2 @@
+state + three characters (five such fields): first moment 0, third moment -6*x1*x2*x3
+the state twice + one character (one such field): first moment 8*(y1 + y2), third moment 4*(y1 + y2)*(5*y1**2 + 4*y1*y2 + 5*y2**2)

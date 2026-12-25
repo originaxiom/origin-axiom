@@ -80,7 +80,7 @@ So the five that is the matter's index stands beside the closed space and is not
 
 ## 5. Where there is room for the split
 
-With no field on the five, what can sit on the fibre is a representation of the group in which a and b are the same as their images under the run. **For the tick that group is trivial,** whether the field commutes or not: its crystal carries a whole generation with all of SU(5) unbroken, and the split cannot stand there. (B2064's table did not show the clash of its row 8 with the tick.) The least closed histories with room are L L P, with an axis of order two, and **three ticks, with no axis.**
+With no field on the five, what can sit on the fibre is a representation of the group in which a and b are the same as their images under the run. **For the tick that group is trivial,** whether the field commutes or not: its crystal carries a whole generation with all of SU(5) unbroken, and the split cannot stand there. (B2064's table did not show the clash of its row 8 with the tick.) The least closed histories with room are L L P, with an axis of order two, and **three ticks, with no axis.** *(That is room for a sign. A phase w of order three can carry the split too, as diag(w, w, w, 1, 1), where the run keeps one: L L L P does, and the histories of trace six. 2026-12-25, B2067.)*
 
 **Three ticks has everything at once:** five is its own level; it leaves the cube unturned and closes without an axis (agy's reading, B2064); its closed space is flat, the wave on it is a constant; all three parities live on its fibre, so the split has room. *No smaller run has five and room; no other of up to seven adds has five, room and no axis.* "Why it should be done three times, I do not know" (the SM seat).
 

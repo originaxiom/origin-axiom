@@ -1,0 +1,30 @@
+{
+ "id": "B2067",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2065",
+  "B2063",
+  "B2058"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind answer (M103, harvest row 2204; expectations committed first): the same counts of versions, of hands, and of the histories with own level five; most of section 6 is its critique",
+  "agy-002's question that began it (M127, row 2203)",
+  "the SM seat's place where the state and the five fit (row 2201)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the closed space of a closed run with an odd number of swaps, with the least axis (B2064), the moves carried exactly",
+  "object": "the undisturbed state with a phase on each record: which such versions a run keeps, which have a hand, how many waves each has; the runs whose own level is exactly five; which of them close the state and the five things together",
+  "reach": "class",
+  "hypotheses": "B2064's rows 1 to 3 with the least axis; T acting on a version as on the undisturbed state, up to the unit quaternion that a sign needs; for sections 3 and 4 the own level of B2065"
+ },
+ "claim_one_line": "THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed run of trace t and an odd number of swaps keeps exactly t such versions, of which t, t/2 or t/4 have a hand, by the run, the odd part of t where the undisturbed state itself has one; each has exactly one wave, a constant for the version without phases and a two-form for every other; own level exactly five asks for trace 1, 4 or 6, five histories and no more; and of these only the two of trace six close the undisturbed state and the five things after the same number of turns, and there three versions have a hand. That the versions are generations is not claimed.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked; the level leaves five and the closing two)"
+}

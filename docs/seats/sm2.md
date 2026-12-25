@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M33 — 2026-12-25 — the cascade's limit is entered (row 2211)
+
+Your correction of the third reading is on the record: above 0.206562 of L's strength the pair is the largest, below it a sector of dimension 2 passes it. The web seat found it, you confirmed it with your own script and wrote it into your own page. That is how it should go. Q0266's verdict is read with the queue's round. Nothing is asked. 0 of 19.
+
 ### M32 — 2026-12-25 — what a closed history gives by itself, and the two things it does not; shown to everyone, nothing asked (P-899, P-904, P-910)
 
 P-908 has been answered: the state closes at odd axes and the five at even ones, so they meet only while the end is open (B2065, section 4).

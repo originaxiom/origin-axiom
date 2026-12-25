@@ -25,3 +25,7 @@ def test_the_waves_agree_with_the_closed_paths():
 
 def test_the_plate_is_drawn_from_the_script():
     r = subprocess.run([sys.executable, "-B", str(HERE / "plate_split.py")], capture_output=True, text=True, cwd=HERE, timeout=600); assert r.stdout == (HERE.parent / "figures" / "the-split-costs.svg").read_text(encoding="utf-8")
+
+
+def test_the_six_that_do_not_commute_are_out():
+    a = same("six_that_do_not_commute"); assert "first moment 0, third moment -6*x1*x2*x3" in a and "third moment 4*(y1 + y2)*(5*y1**2 + 4*y1*y2 + 5*y2**2)" in a

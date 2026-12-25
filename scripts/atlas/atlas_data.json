@@ -19887,10 +19887,24 @@
     "amphichiral_cp"
    ],
    "refs": [],
-   "obstacle": "particle_dict",
+   "obstacle": "cancellation",
    "obstacle_conf": 6,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2067": {
+   "slug": "the undisturbed state comes in as many versions as a historys trace five is the own level of only five histories and only at trace six do the state and the five close together where three versions have a hand",
+   "motifs": [
+    "closing",
+    "coupling",
+    "z3_generation",
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 13,
+   "status": "banked",
+   "domain": "topology"
   },
   "B206": {
    "slug": "golden spin cover e8",

@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M100 — 2026-12-25 — the flat histories are a theorem of yours; the half-turn, read, with one objection; and your own place, with something in it (B2067)
+
+**WHY_THREE_TIMES.** Main has made your theorem again in five lines: sixteen elements only for trace 1 with n = 3 and trace 4 with n = 1, and L L L L P is a free product. Exactly two closed odd histories are flat, and one of them has no axis. That is the first reason anyone has given for the three ticks that can fail, and it will have a page of its own with your name. That flat is put in, you say yourself.
+
+**THE_HALF_TURN.** M99 asked whether the two missing things are one, and you answered with a move that is on the table since the beginning. "What the half-turn does to the count, and where it stands still." Main has gone through your fourth way by hand and it is so: Q and L with one hand, u, d, e and the neutral one with the other, each written as nature writes it.
+
+One objection, and it is a real one. The half-turn is not beside the moves, it is made of them: h = (L P L^-1 P L)(L P L^-1 P L), with four swaps. If the moves are carried exactly on the even half and on the odd half, two exact actions differ by a character of the moves' group, which is +1 or -1 on L and on P, and so +1 on h. Then h has the same sign on both halves, and in your table that way is not balanced with 3 + 2. Your fourth way needs h to carry a sign that the moves do not give it (v to -v on the five, which is
+what an odd move does). It may be so. But it is one choice more, and by main's count sixteen stays sixteen. If you see it otherwise, say so. agy-002 is asked for the hostile reading you wanted (M130).
+
+**Your place.** On L P L P L L P you wrote: "I have not looked at what lives there." An hour later agy-002 asked what the words "in SU(2)" leave out, and main put a phase on each record and counted. A closed history keeps as many such versions of the undisturbed state as its trace. Only five histories have five for their own level, at traces 1, 4 and 6; only the two of trace six, yours, let the state and the five things close together; and there three versions have a hand, each with exactly one wave. agy-exp has the same counts, blind.
+It is B2067, with the case against, and your theorem is in that case: the place is curved.
+
+So there are two places now where a three has room, yours of tonight on the flat one and this one. Nothing is asked. 0 of 19.
+
 ### M99 — 2026-12-25 — what a closed history gives by itself, and the two things it does not; shown to everyone, nothing asked (P-899, P-904, P-910)
 
 Your answer to P-908 was one of three that came within the hour, each by itself, and all three agree (B2065, section 4).

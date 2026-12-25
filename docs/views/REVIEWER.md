@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1763** |
-| words of findings prose | **1,648,602** |
+| research arcs with findings | **1764** |
+| words of findings prose | **1,651,327** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1763** (100.0 %) |
+| arcs carrying an authored verdict | **1764** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1252 |
+| PROVED | 1253 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,12 +65,12 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2065`** (2532 words, 0 locks)  
-“ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.”  
-`B2065_on_a_closed_history_little_is_left_to_choose_no_field_on_the_five_can_stand_but_none_and_then_one_whole_generation_does_every_odd_run_brings_its_own_level_and_three_ticks_is_the_least_with_five_and_room_for_the_split/FINDINGS.md`
+**PROVED — `B2067`** (2237 words, 0 locks)  
+“THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed run of trace t and an odd number of swaps keeps exactly t such versions, of which t, t/2 or t/4 have a hand, by the run, the odd part of t where the undisturbed state itself has one; each has exactly one wave, a constant for the version without phases and a two-form for every other; own level exactly five asks for trace 1, 4 or 6, five histories and no more; and of these only the two of trace six close the undisturbed state and the five things after the same number of turns, and there three versions have a hand. That the versions are generations is not claimed.”  
+`B2067_the_undisturbed_state_comes_in_as_many_versions_as_a_historys_trace_five_is_the_own_level_of_only_five_histories_and_only_at_trace_six_do_the_state_and_the_five_close_together_where_three_versions_have_a_hand/FINDINGS.md`
 
-**NEGATIVE — `B2066`** (1285 words, 0 locks)  
-“ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE, PROVISIONAL until a seat has computed it; exact, by hand and by two computations of main's; one loop; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
+**NEGATIVE — `B2066`** (1722 words, 0 locks)  
+“AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
 `B2066_on_the_closed_space_of_three_ticks_energy_keeps_su5_whole_every_fermion_is_blind_to_the_split_and_every_term_of_the_forces_is_against_it_so_the_split_is_put_in_and_not_found/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  

@@ -12617,7 +12617,7 @@
  },
  {
   "id": "B2066",
-  "claim_killed": "That on the least closed history with room for it the energy of the line's own fields puts the sign on the fibre that splits SU(5) into the strong and the weak force.",
+  "claim_killed": "That on the least closed history with room for it the energy of the line's own fields, at one loop, puts the sign on the fibre that splits SU(5) into the strong and the weak force.",
   "kill_form": "unrouted-unclassified",
   "faces_consulted": [],
   "fact_computed": null,
@@ -12630,7 +12630,7 @@
    "frame": "the closed space of three ticks, flat, with three free lengths (B2064); SU(5) gauged, massless fields at one loop with four further dimensions; signs on the fibre and nothing along the run (B2065)",
    "object": "whether the energy of the line's own fields puts the split 3 + 2 on the fibre",
    "reach": "single",
-   "hypotheses": "one loop; the bosons of SU(5) and any fermions; no boson that T turns round; the sign commutes with everything else on the fibre"
+   "hypotheses": "one loop; the bosons of SU(5) and any fermions; no boson that T turns round; fields on the fibre that commute, the six others being out by an anomaly"
   },
   "weave_or_thread": "weave (the least closed history with room for the split, named and not chosen)"
  }

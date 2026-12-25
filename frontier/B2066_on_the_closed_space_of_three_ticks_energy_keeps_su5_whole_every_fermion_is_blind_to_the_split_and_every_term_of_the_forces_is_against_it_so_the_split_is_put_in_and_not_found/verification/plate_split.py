@@ -20,5 +20,5 @@ for y, n in ends: last = max(y, last + 18); at[n] = last
 for n, k in enumerate(order):
     pts = ["%.1f,%.1f" % (X(r), Y(d[k]/unit)) for r, d in zip(rs, data)]; o.append('<polyline points="%s" fill="none" stroke="var(--s%d)" stroke-width="%s" stroke-linejoin="round"/>' % (" ".join(pts), n + 1, 3 if k == (3, 2, 0, 0) else 2))
     o += ['<circle cx="%d" cy="%.1f" r="4" fill="var(--s%d)"/>' % (x1 + 14, at[n], n + 1), text(x1 + 24, at[n] + 4, NAME[k] + (" (Standard Model)" if k == (3, 2, 0, 0) else ""), 12, w=600 if k == (3, 2, 0, 0) else 400)]
-o += [text(W/2, 486, "No fermion can feel the split there, so only SU(5)'s own forces count, and each of their terms is against it.", 12, "muted", "middle"), text(W/2, 510, "B2066, energy_of_the_split.py; one loop; the least arrangement of each kind; compared with no data; 0 of 19", 10, "muted", "middle"), '</svg>']
+o += [text(W/2, 486, "At one loop no free fermion can feel the split there; SU(5)'s own forces can, and each of their terms is against it.", 12, "muted", "middle"), text(W/2, 510, "B2066, energy_of_the_split.py; one loop; the least arrangement of each kind; compared with no data; 0 of 19", 10, "muted", "middle"), '</svg>']
 print("\n".join(o))

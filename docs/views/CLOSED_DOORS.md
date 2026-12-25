@@ -687,4 +687,4 @@ its discriminating fact. **B799 resolved all of these** — see `frontier/B799_u
 | `B2048` | “That the protected zero modes of the figure-eight over all its finite quotients are, all together, the object'” | `“unrouted-unclassified”` |
 | `B2049` | “That within frame C's coupling the leptons get the hierarchy of their own that the data show, by B1949's lepto” | `“unrouted-unclassified”` |
 | `B2059` | “That with the common point as the internal bundle of the seven-dimensional gauge multiplet, and the gauge grou” | `“unrouted-unclassified”` |
-| `B2066` | “That on the least closed history with room for it the energy of the line's own fields puts the sign on the fib” | `“unrouted-unclassified”` |
+| `B2066` | “That on the least closed history with room for it the energy of the line's own fields, at one loop, puts the s” | `“unrouted-unclassified”` |

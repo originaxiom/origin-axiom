@@ -1,5 +1,14 @@
 # Changelog
 
+## S309g THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (B2067; P-911, P-912) (2026-12-25)
+
+- **B2067** (PROVED for counts and closings; exact; found blind by agy-exp too, M103): a closed odd run keeps as many versions of the undisturbed state, with a phase on each record, as its trace; where the state itself has a hand the odd part of the trace have one; each has exactly one wave; own level exactly five leaves five histories, traces 1, 4 and 6; only the two of trace six close the state and the five things together, and there three versions have a hand. Not claimed: that they are generations. With a figure and the case against.
+- **B2066 read hostilely** (agy-002's M128): stands at one loop and for free fields; four sentences mended; the six fields that do not commute are out by an anomaly. No longer provisional.
+- **B2064:** that the constant wave stands alone holds on every closed run (B2067, section 2). **B2065:** a phase of order three has room for the split as well.
+- **P-911** closed, **P-912** opened: why would matter stand in every version?
+- **P-905** answered blind by the builder (M157), the same as main's seal; a page and a hostile reading come next. The SM seat's theorem on the flat histories and its half-turn, sm3's three numbers, sm2's correction: read and rowed.
+- Rows 2204 to 2211; seven pins moved; the web seat's letters A148 to A158 in the relay ledger. Notes M104 (agy-exp), M129 and M130 (agy-002, two hostile cards), M100 (the SM seat), M34 (sm3), M33 (sm2), M160 (the builder).
+
 ## S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)
 
 - **B2066** (NEGATIVE; exact, by hand and by two computations; one loop): on the closed space of three ticks, which is flat, every spinor is the same with a sign on the fibre as without, and every term of SU(5)'s bosons is against a sign; SU(5) whole is the only lowest of the fourteen fields, for any three lengths. With a figure. Routed to the kill graph.

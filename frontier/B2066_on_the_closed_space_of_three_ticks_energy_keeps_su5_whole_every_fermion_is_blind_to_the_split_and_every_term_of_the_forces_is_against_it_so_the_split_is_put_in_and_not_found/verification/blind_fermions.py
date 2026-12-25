@@ -1,5 +1,5 @@
-"""No fermion on the closed space of three ticks can feel a sign on the fibre: exact, in whole quaternions. No data.
-The spin of the space is a -> i, b -> j, T -> a number (T is minus one, which commutes with every turn). A sign chi on a and b is undone by a unit quaternion q: q a q^-1 = chi(a) a, q b q^-1 = chi(b) b, and q commutes with T. So a spinor with the sign and one without have the same waves, whatever else they carry."""
+"""No free fermion on the closed space of three ticks can feel a sign on the fibre: exact, in whole quaternions. No data.
+The spin of the space is a -> i, b -> j, T -> a number (T is minus one, which commutes with every turn). A sign chi on a and b is undone by a unit quaternion q: q a q^-1 = chi(a) a, q b q^-1 = chi(b) b, and q commutes with T. So a free spinor with the sign and one without have the same waves: for matter q acts on the state; for the space's own spinor it goes with the crystal's half-turn (M128)."""
 import itertools
 def mul(p, q): a, b, c, d = p; e, f, g, h = q; return (a*e - b*f - c*g - d*h, a*f + b*e + c*h - d*g, a*g - b*h + c*e + d*f, a*h + b*g - c*f + d*e)
 inv = lambda q: (q[0], -q[1], -q[2], -q[3]); neg = lambda q: tuple(-x for x in q); one, i, j, k = (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)
