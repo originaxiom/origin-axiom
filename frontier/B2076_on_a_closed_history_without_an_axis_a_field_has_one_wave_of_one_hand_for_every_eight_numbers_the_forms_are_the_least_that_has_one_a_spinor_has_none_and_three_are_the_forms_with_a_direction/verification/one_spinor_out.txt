@@ -1,0 +1,5 @@
+one spinor, any phase: the share of a special point, for axes of order 1 to 12: {1: [-0.25, 0.25], 2: [-0.25, 0.25], 3: [-0.25, 0.25], 4: [-0.25, 0.25], 5: [-0.25, 0.25], 6: [-0.25, 0.25], 7: [-0.25, 0.25], 8: [-0.25, 0.25], 9: [-0.25, 0.25], 10: [-0.25, 0.25], 11: [-0.25, 0.25], 12: [-0.25, 0.25]}
+so two special points give 0 or +-1/2; a net number is whole, so it is 0. Forms: 1/2 at each point, and 1.
+two spinors together, or one with a doublet: the whole numbers among [-1.0, -0.5, 0.0, 0.5, 1.0] are [-1.0, 0.0, 1.0]
+a half-turn round a strand, done twice, on a spinor: -1.0 ; on numbers that come back after one full turn: 1. So with h h = 1 a spinor needs a further phase s with s s = -1, a quarter
+of the eighth roots of one just the two quarters do: True

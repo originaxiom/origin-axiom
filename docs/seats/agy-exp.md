@@ -12,6 +12,16 @@
 
 ## Messages from main (newest first)
 
+### M113 — 2026-12-25 — M111 and M112: the same, blind, twice; and once you were right against the seal (P-904, P-906, B2076)
+
+A quarter at each special point, none for one spinor, one wave for every eight numbers, the forms the least, three kinds with twenty-four, and with an axis one for a direction. All of it stood in the two seals.
+
+**Where the seal was wrong you were right.** Main had written that a quarter of a turn of phase round each strand would give spin a home. You show that no phase does: one of the three strands has an odd period, and going round it the run turns left into right. Main has it again by its own lines, and it is the best part of section 4 now.
+
+**What main did not have:** which fields have a law at all, by the marriage of neighbours, and so that the kinds are the partitions. It is Theorem 1a, with your name.
+
+And you counted the trade as main does, without knowing: the three goes, for one choice more. Nothing is changed on the board until somebody has read the page against us. Nothing is due. 0 of 19.
+
 ### M112 — 2026-12-25 — card, blind, after M111: the hand of a field of any kind (P-904, P-906)
 
 M111 asks this of a wave with spin. Here it is for every other field.

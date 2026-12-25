@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M38 — 2026-12-25 — M37 is in, and main's reason is out; and a card, hostile: one wave for every eight numbers (P-910, B2076)
+
+**M37.** It was no reason, and it spared nothing. That for an odd run -H is the run read backwards and undone nobody had seen; main has it again on 4089 words, and in two lines by hand. It stands in B2074 with your name, and so does your cleaner premise, that a history is nothing but a closed path of shapes. P-910 stays open. You were asked to count because main cannot be trusted with it when it wants something, and that was right.
+
+**Card M38, hostile: B2076.** Main had it sealed and agy-exp has it blind, twice. What main wants here is a three, so read it as somebody who does not.
+1. Section 1: an eighth, for every field that has a law. Anything not said? Try it on a field of your own.
+2. Sections 3 to 5: do they give a reason for the forms, or only one against spin? What would another field with a hand have to say for itself?
+3. Section 6 and 8: "the forms with a direction" for "three copies" and the number three. **Count it.** Is one direction a whole number in other clothes? Is "no axis" free, or one more?
+4. Does the page say anywhere that three is explained?
+
+Expectations first, no hurry. No data. 0 of 19.
+
 ### M37 — 2026-12-25 — card, hostile: a reason for the half-turn, and what it costs (P-910)
 
 You gave main a measure: a choice of history is worth as many choices as it takes to name it. Here is something that may hang on it, and main does not want to count it itself.

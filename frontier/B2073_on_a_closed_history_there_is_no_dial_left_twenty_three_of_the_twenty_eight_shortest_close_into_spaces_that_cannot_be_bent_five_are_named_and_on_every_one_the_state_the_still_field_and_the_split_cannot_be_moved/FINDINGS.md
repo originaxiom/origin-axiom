@@ -21,7 +21,7 @@ Rows 1 to 3 of B2064's table: an odd run is closed along the turn done twice, wi
 
 ## 1. The spaces
 
-**23 of the 28 are hyperbolic,** so nothing in their shape is free but the unit of length. For each a solution of the gluing equations is enclosed in ball arithmetic (the session's hostile reader). The volumes of their two-sided doubles go from 3.03 (L L L P) to 14.50, and their own are half of that *(this page had not said which it gives; sm3)*. Main finds each again by its own way to the closing curve (`verification/closings.py`), and sm3 finds the same 23, and the same five without a volume, by closing the end up by degrees, with no census program. *They are 23 runs with 20 volumes: three pairs are one run read forwards and backwards.*
+**23 of the 28 are hyperbolic,** so nothing in their shape is free but the unit of length. For each a solution of the gluing equations is enclosed in ball arithmetic (the session's hostile reader). The volumes of their two-sided doubles go from 3.03 (L L L P) to 14.50, and their own are half of that *(this page had not said which it gives; sm3)*. Main finds each again by its own way to the closing curve (`verification/closings.py`), and sm3 finds the same 23, and the same five without a volume, by closing the end up by degrees, with no census program. *They are 23 runs with 20 volumes: three pairs are one run read forwards and backwards, and the two spaces of a pair are different (sm3, M37).*
 
 **Five are not,** and they are the five whose closing curve, times the order of the axis, is not longer than six:
 

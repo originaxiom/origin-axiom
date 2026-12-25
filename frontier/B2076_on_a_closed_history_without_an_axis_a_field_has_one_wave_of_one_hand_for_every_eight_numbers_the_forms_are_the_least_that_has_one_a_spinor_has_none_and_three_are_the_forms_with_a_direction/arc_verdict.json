@@ -1,0 +1,28 @@
+{
+ "id": "B2076",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2071",
+  "B2074"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind answers (M111, row 2249, and M112, row 2250; expectations committed first): a quarter at each special point for a spinor, no home for spin up to the half-turn and no phase that helps, and the rule of the eighth for every kind of field",
+  "the web seat's A163, A164 (rows 2234, 2239: the hand hears only the minus one; the least field that a law takes back to itself is all the forms) and A165, blind (row 2247: no condition asks for the three)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "closed odd histories, closed along the turn done twice; fields whose numbers turn like tensors, with a linear law of first order from a left half to a right half that fails in no direction; and spinors with any phase",
+  "object": "the net number of waves of one hand of each such field, without an axis and with one; where a field with spin can live; which kinds have one, two, three",
+  "reach": "class",
+  "hypotheses": "that a closed history is read as a space with two special points; for the forms as the answer, that something has a hand and is the least that can"
+ },
+ "claim_one_line": "A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear law of first order that fails in no direction, has a net hand of an eighth of the numbers it has at each place, so its size is a multiple of eight and the least one is all the forms; a spinor with any phase has a quarter or minus a quarter at each special point and so none, on any axis, and on the space read up to the half-turn no field with spin has a home, whatever phase it is given; three generations are twenty-four numbers for each state, and by a finite classification of the sizes up to thirty-two that is three copies of the forms, the forms with a direction of the history, or one kind more; with an axis a direction has one and not three; so the number three can be traded for two choices of yes or no, that matter carries a direction and that there is no axis, which is a trade and not a derivation.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked)"
+}

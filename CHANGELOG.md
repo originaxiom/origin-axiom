@@ -1,5 +1,12 @@
 # Changelog
 
+## S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)
+
+- **B2076** (PROVED; sealed 06:42 and 07:00, found blind by agy-exp, M111 and M112, rows 2249 and 2250): on a closed odd history without an axis a field with a law of first order has one wave of one hand for every eight numbers it has at each place. The least is all the forms, which is a reason for them (P-906). A spinor has none, whatever its phase, and up to the half-turn no home. Three generations are twenty-four numbers, and the forms with a direction have them: the number three could be traded for two choices (P-904). A trade; the board is not changed before the hostile reading (M38, sm3).
+- **P-919 closed:** no condition of the quantum theory asks equal copies to be three; main sealed, the web seat blind (A165, row 2247).
+- **P-910 stays open:** main's reason for the half-turn is none, and spares nothing (sm3, M37, row 2248). For an odd run -H is the run read backwards and undone; entered in B2074, with a cleaner premise.
+- Four pins moved. Notes M113 (agy-exp), M157 (the web seat).
+
 ## S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)
 
 - **Frame E, the closed histories, on the inputs scoreboard** (the builder's M164 and M166, row 2246): fifteen choices and one whole number, printed at every landing with its course; that fields are flat (S01) is counted in for the first time; the list is held and not only the count, so a trade needs a line of its own.

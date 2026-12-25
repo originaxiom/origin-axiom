@@ -22655,3 +22655,15 @@ To the first there may be an answer in what we do every day: we name a history b
 **A small idea got its price told.** One version of matter could do the work of two, where a history allows it. It can, and what it costs is just what had kept the heavy forces apart from the light matter.
 
 0 of 19.
+
+## 2026-12-25 — One for eight (S309s)
+
+**We asked why matter should be what we say it is, and not something else.** We say it is functions and their differences. This morning we looked at every other thing it could be. On a closed history there is a simple rule: whatever has a law has one wave of one hand for every eight numbers it carries at each place. Our kind carries eight, and nothing carries fewer. So it is the least that can have a hand at all.
+
+What the books call spin carries four and would have half a wave. There is no half of a wave.
+
+**Three would be twenty-four numbers,** and one way to have them is to carry a direction of the history along. Then there are three, on every history that closes without a crease, and nobody has written a three. We do not know why matter should do that. It is a yes or no in the place of a number, and we have not taken the number off the list yet.
+
+**Two hopes went.** That the sums themselves could ask for three: they cannot. And that we had a reason for the half-turn: we had only said the question again.
+
+0 of 19.

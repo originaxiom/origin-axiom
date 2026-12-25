@@ -1,0 +1,16 @@
+"""The plate of B2076: every natural field with a law on a closed odd history without an axis, by its size and its hand.   python3 plate_eighth.py > ../figures/an-eighth.svg"""
+from hand_and_size import kinds
+LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s1": "#1f5fbf", "s2": "#c2410c"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s1": "#6ea8ff", "s2": "#fb923c"}
+W, H, x0, x1, y0, y1 = 720, 460, 80, 690, 372, 92; X = lambda v: x0 + (x1 - x0)*v/34; Y = lambda v: y0 + (y1 - y0)*v/4.4; K = {2*d: kinds(d) for d in range(1, 17)}; assert [s for s in K if K[s]] == [8, 16, 24, 32] and (0, 1, 1, 2) in K[24]
+text = lambda x, y, s, size=13, c="text", an="middle", w=400: '<text x="%.1f" y="%.1f" font-size="%d" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
+o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="Waves of one hand against the numbers a field has at each place. Fields of 8, 16, 24 and 32 numbers have 1, 2, 3 and 4; no other size has a law; a spinor with its mirror picture would have a half and has none">' % (W, H),
+     '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % (";".join("--%s:%s" % i for i in LIGHT.items()), ";".join("--%s:%s" % i for i in DARK.items())), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H),
+     text(W/2, 34, "A field has one wave of one hand for every eight numbers", 18, w=600), text(W/2, 56, "All fields with a law on a closed history without an axis, up to 32 numbers at each place", 13, "muted")]
+for v in range(1, 5): o += ['<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="var(--line)" stroke-width="1"/>' % (x0, Y(v), x1, Y(v)), text(x0 - 12, Y(v) + 4, str(v), 12, "muted", "end")]
+o += ['<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="var(--text)" stroke-width="1.5"/>' % (x0, y0, x1, y0), text(x0 - 12, y0 + 4, "0", 12, "muted", "end"), text(x0, y1 - 8, "waves of one hand, net", 12, "muted", "start"), text((x0 + x1)/2, y0 + 44, "numbers the field has at each place", 13, "muted"),
+      '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="4 5"/>' % (X(0), Y(0), X(33.6), Y(4.2))]
+for v in (0, 4, 8, 16, 24, 32): o.append(text(X(v), y0 + 20, str(v), 12, "muted"))
+o += ['<circle cx="%.1f" cy="%.1f" r="6" fill="var(--bg)" stroke="var(--s1)" stroke-width="2"/>' % (X(4), Y(.5)), text(X(4) + 14, Y(.5) + 12, "a spinor and its mirror picture: half a wave, so none", 12, "muted", "start")]
+for s, label in ((8, "all the forms"), (16, "two kinds"), (24, "the forms with a direction, and two kinds more"), (32, "five kinds")):
+    assert len(K[s]) == {8: 1, 16: 2, 24: 3, 32: 5}[s]; o += ['<circle cx="%.1f" cy="%.1f" r="8" fill="var(--s%d)" stroke="var(--bg)" stroke-width="2"/>' % (X(s), Y(s/8), 2 if s == 24 else 1), text(X(s) - 16 if s > 8 else X(s) - 14, Y(s/8) - 12, label, 13 if s in (8, 24) else 12, "text" if s in (8, 24) else "muted", "end" if s > 8 else "end", 600 if s in (8, 24) else 400)]
+o += [text(W/2, H - 14, "B2076, plate_eighth.py; exact; compared with no data; 0 of 19", 10, "muted"), '</svg>']; print("\n".join(o))

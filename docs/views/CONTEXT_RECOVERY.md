@@ -48,7 +48,8 @@ no room on the tick. Three ticks is the least history that has five for its leve
 **Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state and the
 lifts need not be put in: fourteen choices in the place of sixteen, and the numbers four and three (this said thirteen; the least axis was a trade).
 **The four comes with the five (B2075):** matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two. So of the two whole numbers one is left, the three.
-**Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason, and none is known (P-906).
+**Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
+**Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. So the number three can be traded for two choices, that matter carries a direction and that there is no axis. No condition of the quantum theory asks for it (P-919). Why matter should carry a direction is not known.
 **The half-turn (B2074):** the one move beside nothing that every move leaves as it is undoes both records. Read up to it a closed history is the three-sphere with a closed braid of three strands in it: for the tick with the figure-eight knot for its axis, for three ticks the Borromean rings. What a history does to its own five things cannot stand, and what it does twice can: it leaves three and turns
 two, on every closed odd history, and matter comes in two halves that need one another, what feels the weak force and what does not. No choice is saved; the split no longer sits on a record.
 **What a closed history does not give by itself (B2066):** a sign on a record, which energy at one loop is against and no free matter can feel, and the three. The three is still put in by hand (P-904), and so is that a history is read up to the half-turn (P-910).
@@ -81,24 +82,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1772 |
-| … PROVED | 1261 |
+| arcs with a verdict file | 1773 |
+| … PROVED | 1262 |
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 919 |
-| … “QUEUED” | 320 |
+| … “QUEUED” | 319 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 579 |
+| … “DONE” | 580 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2246 |
+| harvest rows (the last number) | 2250 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2076 | PROVED | “A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear la…” |
 | B2075 | PROVED | “THE FOUR COMES WITH THE FIVE (PROVED given the rest of B2071's list and that nothing else is there; sealed, then found blind by agy-exp too; exact; data-free): the even half of the exterior algebra of N things, every st…” |
 | B2074 | PROVED | “WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; ex…” |
 | B2073 | PROVED | “ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with…” |
@@ -110,15 +112,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2067 | PROVED | “THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed ru…” |
 | B2066 | NEGATIVE | “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finit…” |
 | B2065 | PROVED | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3,…” |
-| B2064 | PROVED | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and th…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 124)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 123)
 
-- **P-919** (LEAD, 2026-12-25) — “CAN A CONSISTENCY CONDITION ASK FOR THREE COPIES? (main, after P-904): the three is put in. Matter is the forms on a closed odd history with the even half of the exterior algebra of the five for its…”
 - **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
@@ -158,9 +158,11 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
 - **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
 - **P-715** (LEAD, 2026-11-05) — “THE SCALE (wave 1, item 4; with P-574): which of the object's scales (B286's 2π/n, the horoball areas — E4's 4 — , Weil–Petersson's π²/12) fixes an energy scale and not only a ratio, under a rule wri…”
+- **P-714** (LEAD, 2026-11-05) — “WHAT PLACES τ (wave 1, item 3; the menu's largest cost, A01): candidate principles stated before computing (a thread selected by the action or the critical measure; a stationary point of an object-na…”
 
 ## The last landings (CHANGELOG)
 
+- “S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)”
 - “S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)”
 - “S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)”
 - “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
@@ -168,11 +170,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
 - “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
 - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
-- “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309p, with B2075 (PROVED given the rest of B2071's list), no run chosen).** Two whole numbers stood on the list of what this line puts in: four further dimensions, and three copies. The four goes. Matter made of five things, all of it with one hand, is free of anomalies in four dimensions and in no other number of them, if nothing else is there; three things fit none, seven fit two. Main had it sealed, agy-exp has it blind, with a better proof and with what one further field could save; a hostile reading is out (M35, sm2). B2064 had put in three numbers; the five went with the run (B2065), the four goes with the five, and the three is left, beside fourteen choices. The…”
+“LATEST (2026-12-25, S309s, with B2076 (PROVED), no run chosen).** How many waves of one hand can a field have on a closed history? One for every eight numbers it has at each place, if there is no axis. So the least field with a hand is all the forms, which is a reason for them; a spinor by itself has none, whatever its phase, and on a history read up to the half-turn it has no home. Three generations are twenty-four numbers, and one field of that size is the forms with a direction of the history: the last whole number on the list could be traded for two choices of yes or no. It is a trade and not a derivation, and the board is not changed before the page has been read hostilely (M38, sm3).…”
 
 ## Completeness (nothing skipped silently)
 

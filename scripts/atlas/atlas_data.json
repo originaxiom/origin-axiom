@@ -20040,6 +20040,22 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2076": {
+   "slug": "on a closed history without an axis a field has one wave of one hand for every eight numbers the forms are the least that has one a spinor has none and three are the forms with a direction",
+   "motifs": [
+    "z3_generation",
+    "amphichiral_cp",
+    "wrt_quantum"
+   ],
+   "refs": [
+    "B280",
+    "S01"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B207": {
    "slug": "golden breaking and scale",
    "motifs": [

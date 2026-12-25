@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Waves of one hand against the numbers a field has at each place. Fields of 8, 16, 24 and 32 numbers have 1, 2, 3 and 4; no other size has a law; a spinor with its mirror picture would have a half and has none">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s1:#1f5fbf;--s2:#c2410c}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s1:#6ea8ff;--s2:#fb923c}}</style>
+<rect width="720" height="460" fill="var(--bg)"/>
+<text x="360.0" y="34.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">A field has one wave of one hand for every eight numbers</text>
+<text x="360.0" y="56.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">All fields with a law on a closed history without an axis, up to 32 numbers at each place</text>
+<line x1="80" y1="308.4" x2="690" y2="308.4" stroke="var(--line)" stroke-width="1"/>
+<text x="68.0" y="312.4" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">1</text>
+<line x1="80" y1="244.7" x2="690" y2="244.7" stroke="var(--line)" stroke-width="1"/>
+<text x="68.0" y="248.7" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">2</text>
+<line x1="80" y1="181.1" x2="690" y2="181.1" stroke="var(--line)" stroke-width="1"/>
+<text x="68.0" y="185.1" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">3</text>
+<line x1="80" y1="117.5" x2="690" y2="117.5" stroke="var(--line)" stroke-width="1"/>
+<text x="68.0" y="121.5" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">4</text>
+<line x1="80" y1="372" x2="690" y2="372" stroke="var(--text)" stroke-width="1.5"/>
+<text x="68.0" y="376.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">0</text>
+<text x="80.0" y="84.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">waves of one hand, net</text>
+<text x="385.0" y="416.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">numbers the field has at each place</text>
+<line x1="80.0" y1="372.0" x2="682.8" y2="104.7" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="4 5"/>
+<text x="80.0" y="392.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
+<text x="151.8" y="392.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
+<text x="223.5" y="392.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">8</text>
+<text x="367.1" y="392.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">16</text>
+<text x="510.6" y="392.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">24</text>
+<text x="654.1" y="392.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">32</text>
+<circle cx="151.8" cy="340.2" r="6" fill="var(--bg)" stroke="var(--s1)" stroke-width="2"/>
+<text x="165.8" y="352.2" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">a spinor and its mirror picture: half a wave, so none</text>
+<circle cx="223.5" cy="308.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="209.5" y="296.4" font-size="13" fill="var(--text)" text-anchor="end" font-weight="600">all the forms</text>
+<circle cx="367.1" cy="244.7" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="351.1" y="232.7" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">two kinds</text>
+<circle cx="510.6" cy="181.1" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<text x="494.6" y="169.1" font-size="13" fill="var(--text)" text-anchor="end" font-weight="600">the forms with a direction, and two kinds more</text>
+<circle cx="654.1" cy="117.5" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<text x="638.1" y="105.5" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">five kinds</text>
+<text x="360.0" y="446.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2076, plate_eighth.py; exact; compared with no data; 0 of 19</text>
+</svg>

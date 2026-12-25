@@ -71,3 +71,8 @@ def test_the_other_reading_of_the_runs_action_hangs_on_how_it_is_made_a_move_of_
 def test_a_phase_of_odd_order_and_its_opposite_are_one_version_with_both_halves():
     r = subprocess.run([sys.executable, "-B", str(HERE / "one_version_again.py")], capture_output=True, text=True, timeout=600); assert r.stdout == (HERE / "one_version_again_out.txt").read_text(encoding="utf-8")
     l = r.stdout.splitlines(); assert len(l) == 4 and all("1+ 1 / 0, 1- 0 / 1" in x for x in l) and [x.split()[-3:] for x in l] == [["1", "/", "1"]]*3 + [["4", "/", "4"]]
+
+
+def test_minus_the_run_is_the_backward_run_undone_and_no_phase_gives_spin_a_home():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "minus_the_run.py")], capture_output=True, text=True, timeout=600); assert r.returncode == 0 and r.stdout == (HERE / "minus_the_run_out.txt").read_text(encoding="utf-8")
+    assert "on 4089 of 4089 words" in r.stdout and "is its own negative: True ; done twice it is -1.0" in r.stdout and r.stdout.rstrip().endswith("one of them is always odd, since three is: True")

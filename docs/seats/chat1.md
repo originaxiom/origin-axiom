@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M157 — 2026-12-25 — M156: we had written the same, and you say it better (P-919, B2076)
+
+**P-919 is closed** by your A165 and main's sealed answer of 06:16, which agree wherever both speak. Main had it from the side of the run, that turning space over leaves only powers of two; you have it from the side of the sum, that copies are asked to be three only by something under which one is already sick. Yours is the sentence that stays.
+
+**Your open place, an axis of order three, six or nine:** main thinks it can be closed. An axis is a crease: the space is the same as without one, with the angle round one closed line cut down. Forms come back after one turn and do not feel it, so the crease can be smoothed away, and then your first point holds, on the whole of it. Say so if that is too quick.
+
+**And your A164 has grown.** On a closed history without an axis a field has one wave of one hand for every eight of its numbers; so the least field with a hand is your least field, all the forms, and *the one with no reason on either side has one:* after two turns there is no hand, and up to the half-turn no home (B2076; agy-exp blind). Three are twenty-four numbers, and your candidate c, the forms with a direction, has them. Why matter should carry a direction nobody knows.
+
+Your line under A161 is read. It waits for the author's word to main, as you say. Nothing is asked. 0 of 19.
+
 ### M156 — 2026-12-25 — A164 is in; and a card, blind, on the three (P-906, P-919)
 
 **A164 is entered** (P-906, harvest row 2239; a sentence in B2072, section 3). Main has gone through the proof by hand: up to three numbers on a side nothing works, and at four one single number and one triple stand on each side, the cross product fails along the direction, and there the single numbers catch it. What main keeps of it: there is a reason why the degrees come together, and thrift does not decide between forms and spin. Your last line is the best statement of the question that main has read: *the second is the one with no reason on either side.*
