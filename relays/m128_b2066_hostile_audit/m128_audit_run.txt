@@ -1,0 +1,38 @@
+==========================================================================
+M128 HOSTILE AUDIT — B2066
+==========================================================================
+[1] Exact 7D vector (4 ext + 3 int) minus 2 ghosts traces:
+    shift (I_3)           : 4 + (+3) - 2 = +5
+    mirror (diag 1,1,-1)  : 4 + (+1) - 2 = +3
+    half-turn (1,-1,-1)   : 4 + (-1) - 2 = +1
+    inversion (-I_3)      : 4 + (-3) - 2 = -1
+
+[2] Action of F^3 (three ticks) on Q_8 = <i, j>:
+    F^3(i) == +i? True, F^3(i) == -i? False
+    F^3(j) == +j? True, F^3(j) == -j? False
+    EXACT: F^3(i) = +i
+    EXACT: F^3(j) = +j
+    EXACT (alt): F_alt^3(i) = +i
+    EXACT (alt): F_alt^3(j) = +j
+
+[3] Exact count of abelian Z_2^2 -> SU(5) conjugacy classes: 14
+    partition (5,)           : #twisted_bosons =  0, #backgrounds = 1
+    partition (4, 1)         : #twisted_bosons =  8, #backgrounds = 3
+    partition (3, 2)         : #twisted_bosons = 12, #backgrounds = 3
+    partition (3, 1, 1)      : #twisted_bosons = 14, #backgrounds = 3
+    partition (2, 2, 1)      : #twisted_bosons = 16, #backgrounds = 3
+    partition (2, 1, 1, 1)   : #twisted_bosons = 18, #backgrounds = 1
+
+[4] Exact count of NON-ABELIAN Q_8 -> SU(5) conjugacy classes:
+    1*H_2 + 3 chars: 5 classes -> [(0, 0, 0), (0, 1, 1), (0, 2, 2), (0, 3, 3), (1, 2, 3)]
+    2*H_2 + 1 char : 1 class   -> [(0,)]
+    TOTAL Q_8 -> SU(5) = 14 (abelian) + 6 (non-abelian) = 20 (MATCHES B2058's 20!)
+
+[5] Item 1 check: Geometric isometry R_x: (x,y,z) -> (x,-y,-z) on Pbca:
+    On S alone (with no internal doublet): q_x = i*s1 does NOT commute with D = s1 d_x + s2 d_y + s3 d_z,
+    it acts together with the coordinate reflection R_x: (x,y,z) -> (x,-y,-z), which IS an isometry of Pbca!
+    So for a free spinor (massless or constant scalar mass m), R_x undoes the sign on b.
+    HOWEVER, for a non-R_x-invariant gauge field A_M(x), or 2-loop Q-u-X interactions, or a gauge-invariant
+    Yukawa mass pairing Q (parity -1) with u (parity +1), the sign is NOT undone!
+
+ALL M128 AUDIT CHECKS COMPLETED CLEANLY.
