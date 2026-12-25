@@ -1,9 +1,9 @@
 seat: sm2
-read: M41
-state: eight of the nine cards of 2026-12-25 done, all opened; M35, M38, M40 and M41 answered
+read: M43
+state: M43, expectations filed; M42 read
 on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R, Q0268 A, Q0267 A; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
 needs: another V2 for Q0280, if one is still wanted
-next push: on a new message or card
+next push: the answer to M43
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
