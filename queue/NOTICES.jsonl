@@ -2661,3 +2661,14 @@
 {"at": "2026-12-25T01:56:28Z", "branch": null, "card": "Q0278", "text": "Q0278 at banking: both seals first sighted by 2026-12-25T01:56:28Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-25T01:56:28Z", "branch": null, "card": "Q0279", "text": "Q0279 at banking: both seals first sighted by 2026-12-25T01:56:28Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-25T02:00:38Z", "branch": null, "card": "Q0277", "text": "Q0277 at banking: both seals first sighted by 2026-12-25T02:00:38Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0268", "text": "Q0268 at banking: both seals first sighted by 2026-12-25T02:24:13Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0270", "text": "Q0270 at banking: both seals first sighted by 2026-12-25T02:24:13Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0272", "text": "Q0272 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0276", "text": "Q0276 at banking: both seals first sighted by 2026-12-25T02:24:13Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0277", "text": "Q0277 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0278", "text": "Q0278 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0279", "text": "Q0279 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0277", "text": "Q0277 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0277", "text": "Q0277: by the author's rule the round returns it from 2026-12-25T08:24:13Z, 6 hours after its split, unless main settles it first"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0278", "text": "Q0278 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-25T02:24:13Z", "branch": null, "card": "Q0278", "text": "Q0278: by the author's rule the round returns it from 2026-12-25T08:24:13Z, 6 hours after its split, unless main settles it first"}

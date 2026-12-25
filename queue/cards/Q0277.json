@@ -5,7 +5,7 @@
  "commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c121_refile_q0271_bronze_moser_and_seeded_neck_asymptotics.md",
  "title": "High-precision 52-digit Bronze curved-Moser secular cancellation and explicitly seeded 5-term neck-spliced volume asymptotics across Golden, Silver, and Bronze (P-775, Q0030 computation split) (0 of 19)",
- "status": "AT_BANKING",
+ "status": "SPLIT",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -41,6 +41,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-25T02:24:13Z",
+   "status": "SPLIT",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and RETURN"
   }
  ],
  "claim_sha256": "c31ccd33c215cbaf96d4320f133269b9d6d37043f670b8914ef8ba93f5f7dd51"
