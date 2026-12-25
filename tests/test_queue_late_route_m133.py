@@ -24,6 +24,7 @@ def _load(name, rel):
 
 
 BT = _load("banking_tests_for_m133", "tests/test_queue_banking.py")
+SR = _load("small_record_for_test_queue_late_route_m133", "tests/queue_small_record.py")
 IN, BK, PT = BT.IN, BT.IN.BK, BT.PT
 LS = _load("listen_for_m133", "scripts/seats/listen.py")
 SEATS = BT.SEATS
@@ -63,7 +64,7 @@ class Bank:
     def round(self, hour):
         """the round at `hour`:00 -> (the card's record, the report)"""
         refs = [("a", "origin/seat/a")] + [(s["branch"], "origin/" + s["branch"]) for s in list(SEATS.values()) + [SUB]]
-        out = IN.round_(self.q, root=self.repo, refs=refs, codes=PT.CODES, at="2026-11-26T%02d:00:00Z" % hour, limit=60,
+        out = IN.round_(self.q, root=self.repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at="2026-11-26T%02d:00:00Z" % hour, limit=60,
                         allow_static=True, seats_file=self.seats, routes_file=self.rf)
         assert out[4] == 0, out[3]
         IN.write(self.q, out[0], out[1], out[2])

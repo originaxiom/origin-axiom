@@ -1,5 +1,14 @@
 # Changelog
 
+## S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)
+
+- **B2071 read hostilely** (agy-002's M134): the one wave and the theorem stand; the count is fourteen, not thirteen, a trade having been called a saving; "even for a T that closes at none" taken back; what the proof uses is said. Swept through every page that quotes it.
+- **B2072** (PROVED for first order; the general theorem is classical): on a space to which nothing is added the only linear law of first order is the difference of forms. A wave with spin has to be given lengths, a direction a rule for carrying it. The web seat's question (P-906), asked on a history's own space.
+- **The SM seat's rule read hostilely** (M135): it holds on the space read up to the half-turn, with matter in both versions; no choice saved by a strict count (P-910).
+- **P-914** opened, under seal and asked blind (M107): in how many versions may matter stand, and what can then run along the five?
+- **The builder's M161**: the queue's tests ask a small record of their own (`tests/queue_small_record.py`), and an ordinary landing picks less than half the tests' work it did.
+- A lock of B1957 that read an untracked file reads the tracked register; agy-002's page has its M132 and M135. Four entries in the error ledger. Rows 2224 to 2226; four pins moved. Notes M136 (agy-002), M107 (agy-exp), M103 (the SM seat), M162 (the builder), M153 (the web seat).
+
 ## S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)
 
 - **B2071** (PROVED given its premise; exact; found blind by agy-exp too, M105): with matter the forms and the hand the parity of the degree, every closed odd history has exactly one wave of one hand, for every turn and every axis; along the five only no field leaves anything charged and no anomaly, one whole generation; sixteen choices become thirteen. agy-exp's two-line proof and its list of what the premise hides are on the page.

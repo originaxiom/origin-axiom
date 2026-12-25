@@ -93,10 +93,10 @@ B2064 counted seventeen choices of yes or no and three whole numbers. Row by row
 | 2, the closed space | 3 | 3 | "the least axis" stands where "an axis or none" stood; a longer axis would be a number |
 | 3, the state | 4 | 4 | (2 for whoever puts in that the doublet has a hand, instead of the state and its two signs) |
 | 6, the five | 3, and the number five | 3 | that the index is the run's own level is one of the three; the number then comes with the run |
-| 7, the field on the five is still | 1 | **0** | follows from rows 2 and 6 |
+| 7, the field on the five is still | 1 | **0** | follows from rows 2 and 6 *(for matter in one version, as everywhere on this page; P-914)* |
 | the others | 6, and the numbers four and three | the same | |
 
-**Sixteen, and the whole numbers four and three.** *(With matter said to be the forms: thirteen, B2071.)* *Mended after M127: this said fourteen, which is what is left if the hand is put in. But the hand is what the line wants to get out, and a trade is not a saving.* Picking a history would not lower this: with three ticks "the least axis" goes, the pick of one history out of endlessly many comes in, and that the matter's index is the run's own level still has to be said. No run is chosen here.
+**Sixteen, and the whole numbers four and three.** *(With matter said to be the forms: fourteen, B2071.)* *Mended after M127: this said fourteen, which is what is left if the hand is put in. But the hand is what the line wants to get out, and a trade is not a saving.* Picking a history would not lower this: with three ticks "the least axis" goes, the pick of one history out of endlessly many comes in, and that the matter's index is the run's own level still has to be said. No run is chosen here.
 
 ## Not claimed
 

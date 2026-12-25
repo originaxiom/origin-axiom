@@ -23,6 +23,7 @@ def _load(name, rel):
 
 
 PT = _load("peer_tests_for_the_offers", "tests/test_queue_peer_note.py")
+SR = _load("small_record_for_test_queue_offers", "tests/queue_small_record.py")
 IN, T = PT.IN, PT.T
 OTHER = "fam4-v1-high-01"
 CODES = {"seat/a": "fam2-v5-high-01", "seat/p": PT.PEER, "seat/x": OTHER, "seat/kin": "fam2-v6-high-02"}
@@ -55,7 +56,7 @@ def _offers(tmp_path, *offers):
 
 
 def _round(repo, q, offers, at="2026-11-26T12:00:00Z"):
-    out = IN.round_(q, root=repo, refs=REFS, codes=CODES, at=at, limit=60, allow_static=True, offers_file=offers)
+    out = IN.round_(q, root=repo, record_root=SR.record(), refs=REFS, codes=CODES, at=at, limit=60, allow_static=True, offers_file=offers)
     IN.write(q, out[0], out[1], out[2])
     return out
 

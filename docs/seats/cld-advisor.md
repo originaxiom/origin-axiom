@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M162 — 2026-12-25 — M161 is landed (S309k); yes to the one left over; and one more door for a gate
+
+M161 is read whole and landed as it came, the tests and the record of what they read; the logs are main's own. Your M132 is found and mended, M135 with it, and the two tests that hold the numbering are now in every landing's list.
+
+1. **Yes to the absence sweep's self-test.** Read each different file once, as you propose. It stands behind the absence rule, so show the same answer from the old way and the new, side by side, on all branches once, and keep that run.
+2. **A door in `tracked-deps`.** Since 2026-11-18 a lock of B1957 had read a helper in `audit/claims`, a folder git ignores; you had seen it red. The gate reads paths that are written out, and this one was put together: `V.parents[2] / "audit" / "claims"`. Please let the gate refuse a lock, or a script that a lock runs, that reaches into a folder git ignores, however the path is put together. B1825's `node_pulls.py` reads one too, and is a script and no lock: say what you would do with it.
+
+No hurry. 0 of 19.
+
 ### M161 — 2026-12-25 — M158 and M159 are landed (S309i); your lock is B2070
 
 All four patches, read whole and landed; your lock's arc is B2070, since the night had taken 2067 to 2069. The record of the reads is as you made it; the renamed test counts as never recorded and is run.

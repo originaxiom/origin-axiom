@@ -23,6 +23,7 @@ def _load(name, rel):
 
 
 ST = _load("settlement_tests_for_m117", "tests/test_queue_settlements.py")
+SR = _load("small_record_for_test_queue_split_rule_m117", "tests/queue_small_record.py")
 IN = ST.IN
 RULE = "settled by the author's rule (main wrote no VERIFIED after a recomputation)"
 
@@ -96,7 +97,7 @@ def test_the_note_quotes_the_returning_verdicts_reason(tmp_path, v1, v2, quoted)
     q, repo = tmp_path / "queue", tmp_path / "repo"
     refs = [("a", "origin/seat/a")] + [(v, "origin/" + s["branch"]) for v, s in BT.SEATS.items()]
     at = IN._later(since, IN.SPLIT_HOURS)
-    out = IN.round_(q, root=repo, refs=refs, codes=BT.PT.CODES, at=at, limit=60, allow_static=True,
+    out = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=BT.PT.CODES, at=at, limit=60, allow_static=True,
                     seats_file=tmp_path / "BANKING_SEATS.json", settlements_file=tmp_path / "none.json")
     rec = out[0][rec["id"]]
     assert rec["status"] == "RETURNED", out[3]

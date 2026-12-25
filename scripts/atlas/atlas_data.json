@@ -19983,6 +19983,15 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2072": {
+   "slug": "on a space to which nothing is added the only linear law of first order is the difference of forms so a wave with spin has to be given lengths and forms have to be given nothing",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "dynamics"
+  },
   "B207": {
    "slug": "golden breaking and scale",
    "motifs": [

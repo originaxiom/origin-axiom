@@ -26,6 +26,7 @@ def _load(name, rel):
 
 
 PT = _load("peer_tests_for_m97", "tests/test_queue_peer_note.py")
+SR = _load("small_record_for_test_queue_peer_m97", "tests/queue_small_record.py")
 IN, PN, T = PT.IN, PT.PN, PT.T
 TWO = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\nprint('DECISIVE: good = 12')\n"
        "print('DECISIVE: twice = 24')\n")
@@ -54,7 +55,7 @@ def _setup(tmp_path, second="none"):
     g("add", "-A")
     g("commit", "-q", "-m", "a card")
     g("update-ref", "refs/remotes/origin/seat/a", "HEAD")
-    cards, log, att, rep, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=PT.CODES,
+    cards, log, att, rep, st = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=PT.CODES,
                                          at="2026-11-26T12:00:00Z", limit=60, allow_static=True)
     (cid, rec), = cards.items()
     assert st == 0 and rec["status"] == "REPRODUCED", rep

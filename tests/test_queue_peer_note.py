@@ -28,6 +28,7 @@ def _load(name, rel):
 
 
 IN = _load("intake_for_peer_test", "scripts/queue/intake.py")
+SR = _load("small_record_for_test_queue_peer_note", "tests/queue_small_record.py")
 PN = IN.PN
 T = _load("intake_test_helpers", "tests/test_queue_intake.py")
 PEER = "fam3-v1-max-01"
@@ -59,7 +60,7 @@ def _setup(tmp_path):
     g("add", "-A")
     g("commit", "-q", "-m", "a card")
     g("update-ref", "refs/remotes/origin/seat/a", "HEAD")
-    cards, log, att, rep, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES,
+    cards, log, att, rep, st = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES,
                                          at="2026-11-26T12:00:00Z", limit=60, allow_static=True)
     assert st == 0
     (cid, rec), = cards.items()
@@ -93,7 +94,7 @@ def _file_note(repo, g, note, script_text=PEER_SCRIPT, branch="seat/p"):
 
 
 def _round(repo, q):
-    return IN.round_(q, root=repo, refs=[("a", "origin/seat/a"), ("p", "origin/seat/p")], codes=CODES,
+    return IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a"), ("p", "origin/seat/p")], codes=CODES,
                      at="2026-11-26T14:00:00Z", limit=60, allow_static=True)
 
 

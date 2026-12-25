@@ -1,6 +1,6 @@
-# B2071 — Matter is the forms on a closed history: then every closed odd history, whatever its turn and whatever its axis, has exactly one wave of one hand; of all fields that can run along the five only none leaves anything charged without an anomaly, and with it one whole generation; and the undisturbed state, two signs and the least axis need not be put in
+# B2071 — Matter is the forms on a closed history: then every closed odd history, whatever its turn and whatever its axis, has exactly one wave of one hand; of all fields that can run along the five only none leaves anything charged without an anomaly, and with it one whole generation; and the undisturbed state and two signs need not be put in
 
-**Verdict: PROVED** for its statements, given the premise (exact; by hand and by computation; data-free). Main, 2026-12-25; sealed at 02:49 that night (SHA-256 32ce175a5637b95f72bea2c5d5da279ca5fbb6864842ae32c4a71465d63e881b, `verification/sealed/`), then asked blind of agy-exp (M105, harvest row 2222), **which finds the same on every point,** with its expectations first, a better proof of section 2 that is given here, and a better list of what the premise hides (section 5). A hostile reading is asked (M134). The SM seat had said it the same night for the flat histories: "matter is a field of forms on the history's space" (harvest row 2206). The question of P-913. A weave
+**Verdict: PROVED** for its statements, given the premise (exact; by hand and by computation; data-free). Main, 2026-12-25; sealed at 02:49 that night (SHA-256 32ce175a5637b95f72bea2c5d5da279ca5fbb6864842ae32c4a71465d63e881b, `verification/sealed/`), then asked blind of agy-exp (M105, harvest row 2222), **which finds the same on every point,** with its expectations first, a better proof of section 2 that is given here, and a better list of what the premise hides (section 5). **Read hostilely by agy-002** (M134, harvest row 2224), its expectations first: the one wave, the proof and the net numbers of section 4 stand; *the count was one too low and is fourteen,* and section 2 said too much in one place. A premise of section 2 that nobody had said, matter in one version, was found by main an hour after the landing. The SM seat had said it the same night for the flat histories: "matter is a field of forms on the history's space" (harvest row 2206). The question of P-913. A weave
 result: every closed run with an odd number of swaps, none picked. **0 of 19.**
 
 ## The question
@@ -12,7 +12,8 @@ B2064 begins with matter as a wave with spin that carries the undisturbed state,
 - A closed history is read as a space, with special points (B2064, row 2). *The axis may have any order, or there may be none.*
 - **Matter is the forms on that space, and a wave's hand in four dimensions is the parity of its degree:** left-handed on forms of even degree, right-handed on odd. The operator is d + d*, beside four dimensions with the product operator.
 - For section 2: matter has the even half of the exterior algebra of the five for its index, SU(5) is gauged, and what stands has to be free of anomalies.
-- *Not put in:* a spin on the history's space, the undisturbed state, a lift of the moves, a phase, the least axis.
+- *For section 2, and not said at first:* the field is along the run only, with nothing on the two records; matter is there in one version, with no phase of its own along the run; and, from an axis of order five on, something charged stands (M134; main).
+- *Not put in:* a spin on the history's space, the undisturbed state, a lift of the moves. (The least axis stood here too. It was traded, section 3.)
 
 Forms can be spoken of on a space that has no sense of left and right, and need no choice there. That is why nothing about lifts is left to say. (A function and its differences, and the differences taken two and three at a time: a form is no more than that.)
 
@@ -33,7 +34,7 @@ with every phase a run keeps and T acting as 1, and each has one wave of the sam
 
 A field T of SU(5) along the run goes over the closing if T^(2n) = 1. A state on which T acts by the number z has one wave of the one hand if z = 1, of the other if z = -1, and no net hand otherwise.
 
-**Theorem. For every order of the axis, and even for a T that closes at none, the matter is free of anomalies only if T = 1, and then one whole generation of one hand stands, or if nothing charged stands at all.** *Proof (agy-exp's, two lines).* Let the five-bar have the hands a_i and the ten the hands b_ij, each 1, -1 or 0. The four charges x_i, with sum 0, always stay gauged. In the cube of the anomaly the product x_1 x_2 x_3 comes only with a_5 and b_45, and its coefficient is 6 (a_5 - b_45). So they are equal, and by symmetry all fifteen hands are. If all are 1, every z_i is 1. All -1 cannot be, since -1 times -1 is 1. If
+**Theorem. For every order of the axis the matter is free of anomalies only if T = 1, and then one whole generation of one hand stands, or if nothing charged stands at all.** *Proof (agy-exp's, two lines).* Let the five-bar have the hands a_i and the ten the hands b_ij, each 1, -1 or 0. The four charges x_i, with sum 0, always stay gauged. In the cube of the anomaly the product x_1 x_2 x_3 comes only with a_5 and b_45, and its coefficient is 6 (a_5 - b_45). So they are equal, and by symmetry all fifteen hands are. If all are 1, every z_i is 1. All -1 cannot be, since -1 times -1 is 1. If
 all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gone through all 15504 types, `verification/no_field_any_axis.py`, to the same end.)
 
 | order of the axis | fields that close | something charged and no anomaly | nothing charged |
@@ -48,6 +49,8 @@ all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gon
 
 *The family of this selection:* a finite classification with a test of membership; the test is freedom from anomalies, which a gauged group asks for. B2065 needed the least axis here, since with the flat state a second field appears at three times that axis. With forms it does not. *But from order five on there are fields with nothing charged standing, for every axis (agy-exp); to leave them out one has to say that something charged stands. With no axis, or one of order two, three or four, nothing has to be said.*
 
+*Limits (M134).* The algebra goes through for every T, and this page had drawn from that that the theorem holds "even for a T that closes at none"; such a T has no closed space to live on. The field is along the run only: the six fields of B2066 that do not commute are not in it. Where nothing charged stands the neutral state still does. *And matter is in one version* (main's own): what can run along the five if it may stand in several is asked (M107, P-914).
+
 ## 3. What it replaces, and what is left
 
 | row of B2064's table | choices there (B2065: sixteen) | here | why |
@@ -58,17 +61,17 @@ all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gon
 | 4, four more dimensions | 1, and the number four | the same | |
 | 5, one copy and not two | 1 | 1 | the even half of the exterior algebra |
 | 6, the five | 3 | 3 | the index is the run's own level; its group is gauged; the exterior algebra |
-| 7, the field on the five is still | 0 | 0 | section 2, now for every axis |
+| 7, the field on the five is still | 0 | **1** | section 2, for every axis, once it is said that something charged stands |
 | 8, the split | 2 | 2 | |
 | 9, three copies | 1, and the number three | the same | |
 
-**Thirteen, and the numbers four and three.** (The sealed note said twelve. agy-exp comes to thirteen by another way: it counts "forms, the hand by the parity" as one, and leaves the axis among the choices. Whoever does neither comes to twelve; whoever does both, to fourteen.)
+**Fourteen, and the numbers four and three.** *This said thirteen. The least axis had gone out and "something charged stands" had come in; section 5 said so and the table did not count it (agy-002, M134). A trade is not a saving, and it is the second time (B2065).* What is saved is two, both in row 3. (The sealed note said twelve; agy-exp comes to thirteen by counting "forms, the hand by the parity" as one and leaving the axis among the choices. Whoever also charges that the four dimensions have a spin and the three have forms comes to fifteen, M134; what that premise is, B2072 says.)
 
 ## 4. What it changes elsewhere
 
 - **The undisturbed state is no longer a premise.** On the two flat closed histories (B2068) the space's own spin is that state as it stands, so nothing is lost there; on every other it is the same up to a change of connection (B2064, theorem 3).
 - **B2067's three goes.** The flat state takes up a sign, forms on a curved space do not: the versions with T acting as 1 are then all t, six on trace six.
-- **A direction gives three, or one, everywhere.** If matter carried a direction of the space as well, the net number would be -3 on every closed odd history without an axis, and -1 with one (`verification/a_direction.py`). Before, three was tied to runs that leave the cube unturned (P-904). Nothing says that matter carries one.
+- **A direction gives three, or one, everywhere.** If matter carried a direction of the space as well, the net number would be -3 on every closed odd history without an axis, and -1 with one (`verification/a_direction.py`). Before, three was tied to runs that leave the cube unturned (P-904). Nothing says that matter carries one. *It is the net number: on a curved space a direction is not flat, so there are no closed forms to count, and pairs of both hands may stand beside the three (M134). And a direction has no law of its own unless something is given (B2072).*
 - **P-906 is asked again in other words:** not whether the moves force a wave with spin, but whether they force forms.
 - **Conditions fall away.** B2063 and B2064 need the quarter, and leave out the runs that turn the cube by a half. Nothing here does.
 
@@ -78,8 +81,8 @@ all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gon
 2. *The doublet is not gone either.* Locally a spinor times a doublet is the forms of even degree. To say "forms" is to tie the doublet to the space's own directions for good. That takes away the lifts, the signs and the sense of the space; it does not explain why matter should be so.
 3. *The whole hand sits at the two special points.* A closed three-space without them has the Euler number 0. So row 2, that special points are allowed, carries everything, and the forms have to be told how to behave there (as on the space's own covers).
 4. *It is blind.* The wave is the constant. It is there on every odd history and with every axis, and so it cannot help to choose one.
-5. From order five on, "something charged stands" is a premise (section 2).
-6. Why forms, and not functions alone, or spinors? A first-order operator needs more than functions. That is a reason and not a proof (P-906).
+5. From order five on, "something charged stands" is a premise (section 2), and is counted now.
+6. Why forms, and not functions alone, or spinors? A first-order operator needs more than functions. That is a reason and not a proof (P-906). *A better one: B2072.*
 
 **With the split on the fibre the page still holds,** and agy-exp had expected that it would not: a sign that the run keeps moves the weak doublets from the constant to a two-form that sees the loop round both records, and they keep one wave of the same hand (26 of 26 cases; B2067, section 2). So u, d, e and the neutral one are the same everywhere, and Q and L are not.
 

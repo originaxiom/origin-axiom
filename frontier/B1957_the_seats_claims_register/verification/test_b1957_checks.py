@@ -1220,9 +1220,10 @@ def test_the_seats_older_rows_and_the_physical_answer():
     # corrected again 2026-11-18, later still (the web seat's section 26.2 (f)): the last path segment collides on names several
     # registered files share; files are resolved by their path. Invariants: no file listed outside the register resolves to a
     # registered path; the classes are the six the sweep names; a shared bare name is never counted as in the register.
-    import sys as _sys, ast as _ast
-    _sys.path.insert(0, str(V.parents[2] / "audit" / "claims")); import rec as _rec
-    regpaths = {u["file"] for u in _rec.FULL["units"]}
+    # CHANGED 2026-12-25 (the builder's M161 and main's own run on a clean copy): the registered paths came through a helper in an untracked folder of
+    # main's, so since 2026-11-18 this test could pass on one machine only. They are read from the tracked register, which holds all of them.
+    import ast as _ast
+    regpaths = {f["file"] for f in json.loads((V / "UNITS.json").read_text())["files"]}
     out = json.loads((here / "older_rows.json").read_text())
     outside = {f for o in out.values() for f, st in o["files"].items() if st.endswith("not in the register")}
     assert outside and not any(q == f or q.endswith("/" + f) for f in outside if "/" in f for q in regpaths), "a path listed outside is registered"

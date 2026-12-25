@@ -1,0 +1,26 @@
+{
+ "id": "B2072",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2071"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat, whose question it is (A156, P-906)",
+  "agy-002's M134, point 1 (harvest row 2224), whose price section 3 names"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a space of two dimensions or more on which nothing is given; irreducible fields of tensors on it, of any density",
+  "object": "the linear laws of first order that every change of names for the places leaves as they are",
+  "reach": "class",
+  "hypotheses": "linear, first order, finitely many components, irreducible; the general theorem (any order) is classical and cited, not used"
+ },
+ "claim_one_line": "THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straight lines, no sense, an irreducible field of tensors has a linear law of first order that every change of names leaves as it is, a consistency condition on the changes of second order, just if it is a form of a degree below the dimension, and then the law takes its differences; so a wave with spin has to be given lengths, a direction a rule for carrying it, and forms nothing; the moves alone, being linear, do not force forms (P-906); that a history has nothing given on it is a premise in the place of B2071's, one for one.",
+ "weave_or_thread": "weave (every space of dimension two or more, no history picked)"
+}

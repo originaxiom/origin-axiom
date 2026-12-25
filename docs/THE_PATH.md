@@ -43,8 +43,9 @@ tick closes into a cubic crystal. **Next:** a hostile reading of that; whether t
 six special points, or matter that carries a direction (P-904). **What is left to choose (B2065):** on a closed
 history no field on the five can stand but none, and with it one whole generation; only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five. The split has
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
-**Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state, the
-lifts and the least axis need not be put in: thirteen choices in the place of sixteen, and the numbers four and three.
+**Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state and the
+lifts need not be put in: fourteen choices in the place of sixteen, and the numbers four and three (this said thirteen; the least axis was a trade).
+**Why forms (B2072):** on a space to which nothing is added, no lengths and no straight lines, the only linear law of first order is the difference of forms. A wave with spin has to be given lengths.
 **What a closed history does not give by itself (B2066):** the split between strong and weak, which energy at one loop is against and no free matter can feel, and the three. Both are still put in by hand (P-904, P-910).
 **A place where three comes (B2067; read hostilely, the counts stand and the reading is weaker than it looked):** the undisturbed state may carry a phase on each record, and a closed history keeps as many such versions as its trace. Only five histories have five for their level; only the two of trace six let the state
 and the five close together; and there three versions have a hand. Room for three, and no reason for them yet (P-912).

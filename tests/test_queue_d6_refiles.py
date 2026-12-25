@@ -22,6 +22,7 @@ def _load(name, rel):
 
 
 T = _load("intake_tests_for_m102", "tests/test_queue_intake.py")
+SR = _load("small_record_for_test_queue_d6_refiles", "tests/queue_small_record.py")
 IN, RC = T.IN, T.IN.RC
 
 
@@ -38,7 +39,7 @@ def _round(tmp_path, records):
     (q / "cards").mkdir(parents=True)
     for r in records:
         (q / "cards" / ("%s.json" % r["id"])).write_text(json.dumps(r), encoding="utf-8")
-    cards, _, att, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=T.CODES, at=T.AT, limit=60,
+    cards, _, att, report, st = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=T.CODES, at=T.AT, limit=60,
                                           allow_static=True)
     assert st == 0, report
     rec = T._by_path(cards)["CLAIM_waits.md"]

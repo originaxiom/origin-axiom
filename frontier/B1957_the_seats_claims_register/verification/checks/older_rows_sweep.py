@@ -22,9 +22,8 @@ _g = {}; exec(_ex[_i:_j + 3], _g); _pats = [p for v in _g["EXCLUDE_PATTERNS"].va
 # "in the register" through another seat's file of the same name.  A named file is now resolved by its path: a path with folders
 # by suffix at a folder boundary; a bare name only when exactly one path on the remote's branches carries it.  A name several
 # paths share, given without a path, is its own class: the row does not say which file it means.
-import sys as _sys
-_sys.path.insert(0, str(ROOT / "audit" / "claims")); import rec as _rec
-regpaths = {u["file"] for u in _rec.FULL["units"]}
+# CHANGED 2026-12-25: from the tracked register; until now through a helper in an untracked folder of main's (the register has one path more, docs/THE_SM_VERDICT.md)
+regpaths = {f["file"] for f in json.loads((V / "UNITS.json").read_text())["files"]}
 paths = set(); kept_paths = set()
 for b in [b.strip() for b in git("for-each-ref", "--format=%(refname:short)", "refs/remotes/origin").split("\n") if b.strip()]:
     _fs = [f for f in git("ls-tree", "-r", "--name-only", b).split("\n") if f.endswith(".md")]

@@ -26,6 +26,7 @@ def _load(name, rel):
 
 
 IN = _load("intake_under_test", "scripts/queue/intake.py")
+SR = _load("small_record_for_test_queue_intake", "tests/queue_small_record.py")
 SCRIPT = ("import sys\nif '--plant' in sys.argv:\n    raise SystemExit(1)\nprint('DECISIVE: {name} = 12')\n")
 
 
@@ -105,7 +106,7 @@ def test_one_round_moves_each_card_as_its_checks_decide(tmp_path):
     repo, q = tmp_path / "repo", tmp_path / "queue"
     repo.mkdir()
     _repo(repo)
-    cards, log, attached, report, status = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
+    cards, log, attached, report, status = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
                                                       allow_static=True)
     assert status == 0, report
     by = _by_path(cards)
@@ -124,7 +125,7 @@ def test_one_round_moves_each_card_as_its_checks_decide(tmp_path):
     good = by["CLAIM_good.md"]["id"]
     assert json.loads((q / "checks" / ("%s.json" % good)).read_text())["rerun"]["status"] == "REPRODUCED"
     # a second round changes nothing that was decided, and sights nothing again
-    cards2, log2, _, report2, status2 = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at="2026-11-26T15:00:00Z",
+    cards2, log2, _, report2, status2 = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at="2026-11-26T15:00:00Z",
                                                   limit=60, allow_static=True)
     assert status2 == 0 and log2 == log
     assert {k: v["status"] for k, v in cards2.items()} == {k: v["status"] for k, v in cards.items()}
@@ -135,7 +136,7 @@ def test_where_no_sandbox_can_be_made_no_seat_code_runs_and_the_round_goes_on(tm
     repo = tmp_path / "repo"
     repo.mkdir()
     _repo(repo)
-    cards, _, _, report, status = IN.round_(tmp_path / "q", root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT,
+    cards, _, _, report, status = IN.round_(tmp_path / "q", root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at=AT,
                                             prefix=[])
     by = _by_path(cards)
     assert status == 0 and "no seat code runs this round" in report[0]
@@ -150,7 +151,7 @@ def test_the_round_writes_only_what_it_holds_and_the_record_job_refuses_what_it_
     repo.mkdir()
     _repo(repo)
     before = IN.snapshot(q)
-    cards, log, att, _, _ = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
+    cards, log, att, _, _ = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
                                       allow_static=True)
     q.mkdir(parents=True)
     (q / "cards").mkdir()
@@ -194,7 +195,7 @@ def test_a_seat_script_cannot_write_the_queues_folder(tmp_path):
     g("commit", "-q", "-m", "the card")
     g("update-ref", "refs/remotes/origin/seat/a", "HEAD")
     before = IN.snapshot(q)
-    cards, log, att, report, status = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
+    cards, log, att, report, status = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
                                                 prefix=prefix)
     assert [r["status"] for r in cards.values()] == ["REPRODUCED"], report
     assert not (q / "cards" / "Q0002.json").exists() and IN.snapshot(q) == before
@@ -266,14 +267,14 @@ def test_a_card_refiled_by_a_later_card_is_not_taken_further(tmp_path):
     repo, q = tmp_path / "repo", tmp_path / "queue"
     repo.mkdir()
     g = _repo(repo)
-    cards, log, att, report, _ = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, prefix=[])
+    cards, log, att, report, _ = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at=AT, prefix=[])
     by = _by_path(cards)
     heavy = by["CLAIM_heavy.md"]                      # FILED and heavy: left for the author's machine
     good = by["CLAIM_waits.md"]                       # FILED, waiting on Q0099
     later = dict(good, id="Q0100", refiles=[good["id"]], history=[dict(good["history"][0])])
     cards[later["id"]] = later
     IN.write(q, cards, log, att)
-    _, _, _, report, _ = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at="2026-11-27T18:00:00Z",
+    _, _, _, report, _ = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at="2026-11-27T18:00:00Z",
                                    prefix=[])
     assert any("%s is refiled by a later card, and is not taken further" % good["id"] in r for r in report)
     assert not any(("%s waits on" % good["id"]) in r for r in report) and heavy["id"]
@@ -298,7 +299,7 @@ def test_the_rounds_dispatch_the_next_only_when_one_is_needed_m83(tmp_path):
     repo = tmp_path / "repo"
     repo.mkdir()
     _repo(repo)
-    cards, log, att, report, status = IN.round_(tmp_path / "q", root=repo, refs=[("a", "origin/seat/a")], codes=CODES,
+    cards, log, att, report, status = IN.round_(tmp_path / "q", root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES,
                                                 at=AT, limit=60, allow_static=True, max_cards=1)
     assert status == 0 and report[-1].startswith(IN.NEXT_ROUND + "needed (this round moved"), report[-1]
     assert "left " in report[-1] and " 0 for the next" not in report[-1]
@@ -319,7 +320,7 @@ def test_the_chain_goes_on_after_a_wait_while_a_card_waits_on_a_seat_m84(tmp_pat
     repo = tmp_path / "repo"
     repo.mkdir()
     _repo(repo)
-    cards, *_ = IN.round_(tmp_path / "q", root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
+    cards, *_ = IN.round_(tmp_path / "q", root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
                           allow_static=True)
     some = sorted(cards)[0]
     for status in IN.WAITS_ON_A_SEAT:
@@ -404,7 +405,7 @@ def test_a_card_whose_premise_ended_not_verified_is_returned_and_one_still_open_
         _repo(repo)
         (q / "cards").mkdir(parents=True)
         (q / "cards" / "Q0099.json").write_text(json.dumps(_premise(status)), encoding="utf-8")
-        cards, _, _, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
+        cards, _, _, report, st = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=CODES, at=AT, limit=60,
                                             allow_static=True)
         rec = _by_path(cards)["CLAIM_waits.md"]
         cid = rec["id"]

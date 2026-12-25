@@ -25,6 +25,7 @@ def _load(name, rel):
 
 
 T = _load("intake_tests_for_heavy", "tests/test_queue_intake.py")
+SR = _load("small_record_for_test_queue_heavy", "tests/queue_small_record.py")
 RT = _load("rerun_tests_for_heavy", "tests/test_queue_rerun.py")
 IN = T.IN
 RR = IN.RR
@@ -47,7 +48,7 @@ def _setup(tmp_path):
 
 
 def _round(tmp_path, repo, main, at=T.AT):
-    out = IN.round_(tmp_path / "q", root=repo, refs=[("a", "origin/seat/a")], codes=T.CODES, at=at, limit=60,
+    out = IN.round_(tmp_path / "q", root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=T.CODES, at=at, limit=60,
                     allow_static=True, heavy_root=main)
     IN.write(tmp_path / "q", out[0], out[1], out[2])
     return out

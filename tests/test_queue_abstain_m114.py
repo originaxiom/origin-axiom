@@ -25,6 +25,7 @@ def _load(name, rel):
 
 
 BT = _load("banking_tests_for_m114", "tests/test_queue_banking.py")
+SR = _load("small_record_for_test_queue_abstain_m114", "tests/queue_small_record.py")
 IN, BK, PT, T = BT.IN, BT.IN.BK, BT.PT, BT.T
 LS = _load("listen_for_m114", "scripts/seats/listen.py")
 SEATS = BT.SEATS
@@ -59,7 +60,7 @@ def _refs(sub=SUB):
 
 
 def _round(repo, q, seats, rf, at, sub=SUB):
-    out = IN.round_(q, root=repo, refs=_refs(sub), codes=PT.CODES, at=at, limit=60, allow_static=True, seats_file=seats,
+    out = IN.round_(q, root=repo, record_root=SR.record(), refs=_refs(sub), codes=PT.CODES, at=at, limit=60, allow_static=True, seats_file=seats,
                     routes_file=rf)
     IN.write(q, out[0], out[1], out[2])
     return out

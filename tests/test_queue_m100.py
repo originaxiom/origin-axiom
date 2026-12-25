@@ -26,6 +26,7 @@ def _load(name, rel):
 
 
 BT = _load("banking_tests_for_m100", "tests/test_queue_banking.py")
+SR = _load("small_record_for_test_queue_m100", "tests/queue_small_record.py")
 EX = _load("exit_tests_for_m100", "tests/test_queue_banking_exit.py")
 IN, BK, PT, T = BT.IN, BT.IN.BK, BT.PT, BT.T
 PN = IN.PN
@@ -126,7 +127,7 @@ def _routed(tmp_path, route_extra=None, verdicts=None, sub=SUB):
     refs = [("a", "origin/seat/a")] + [(v, "origin/" + s["branch"]) for v, s in list(banks.items()) + [("V1o", BT.SEATS["V1"])]]
 
     def rnd(at):
-        out = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at=at, limit=60, allow_static=True, seats_file=seats,
+        out = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at=at, limit=60, allow_static=True, seats_file=seats,
                         routes_file=routes)
         IN.write(q, out[0], out[1], out[2])
         return out
@@ -155,7 +156,7 @@ def test_k1_to_k3_hold_for_the_substitute(tmp_path):
     BT._put(repo, g, SUB["branch"], {BK.paths(cid)["seal"]: hashlib.sha256(data).hexdigest() + "\n", "bank/own.py": BT.OWN,
                                      BK.paths(cid)["expect"]: "x\n", BK.paths(cid)["verdict"]: data})
     refs = [("a", "origin/seat/a"), ("V1", "origin/" + SUB["branch"]), ("V2", "origin/seat/v2")]
-    out = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at="2026-11-26T15:00:00Z", limit=60, allow_static=True,
+    out = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at="2026-11-26T15:00:00Z", limit=60, allow_static=True,
                     seats_file=seats, routes_file=tmp_path / "ROUTES.json")
     assert any("before both seals were in (K1)" in r for r in out[3]), out[3]
 

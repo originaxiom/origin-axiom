@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1768** |
-| words of findings prose | **1,657,156** |
+| research arcs with findings | **1769** |
+| words of findings prose | **1,658,907** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1768** (100.0 %) |
+| arcs carrying an authored verdict | **1769** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1257 |
+| PROVED | 1258 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2071`** (2054 words, 0 locks)  
-“IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps and trace not 0, whatever its turn and whatever the order of its axis, has the constant for its one harmonic form, so exactly one wave of one hand; and a field of SU(5) along the run leaves the matter free of anomalies, by a consistency condition that makes all fifteen charged hands equal, only if it is no field at all, and then one whole generation of one hand stands, or if nothing charged stands; so the undisturbed state, the lifts and the least axis need not be put in, and B2065's sixteen choices become thirteen.”  
-`B2071_matter_is_the_forms_on_a_closed_history_every_closed_odd_history_has_exactly_one_wave_of_one_hand_whatever_its_turn_and_axis_and_only_no_field_on_the_five_leaves_a_whole_generation/FINDINGS.md`
+**PROVED — `B2072`** (1423 words, 0 locks)  
+“THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straight lines, no sense, an irreducible field of tensors has a linear law of first order that every change of names leaves as it is, a consistency condition on the changes of second order, just if it is a form of a degree below the dimension, and then the law takes its differences; so a wave with spin has to be given lengths, a direction a rule for carrying it, and forms nothing; the moves alone, being linear, do not force forms (P-906); that a history has nothing given on it is a premise in the place of B2071's, one for one.”  
+`B2072_on_a_space_to_which_nothing_is_added_the_only_linear_law_of_first_order_is_the_difference_of_forms_so_a_wave_with_spin_has_to_be_given_lengths_and_forms_have_to_be_given_nothing/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1722 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

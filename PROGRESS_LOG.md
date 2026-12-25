@@ -22567,3 +22567,15 @@ counted that is only a way of writing.
 **What it does not give** is what we still lack: why the forces are split, and why there are three.
 
 0 of 19.
+
+## 2026-12-25 — One too few, and a law that needs nothing (S309k)
+
+**A mistake in our counting.** The page of a few hours ago said that thirteen choices are left. One of us was asked to attack it, and found that a premise had gone out by the front door while another came in at the back. So it is fourteen. We have made this mistake twice in one night, and it now has its own line in the list of our errors.
+
+**And a premise that nobody had seen.** The same page shows that nothing can run along the five things. It takes for granted that matter is there in one version only. The one who wrote it had not said so, nor the one who found it without looking, nor the one who attacked it. We are now asking what happens if that is dropped.
+
+**Why functions and their differences?** We had said that matter is made of them, and had no good reason. Here is one. Take a space and put nothing on it, no lengths and no straight lines. Then only one law can be written there that does not depend on how one names the places, and it is the one that takes differences. This is an old theorem. So to say what matter is made of was only a way to say that we have put nothing on the space.
+
+**What it does not give:** why the forces are split, and why there are three.
+
+0 of 19.

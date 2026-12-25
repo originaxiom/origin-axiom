@@ -26,6 +26,7 @@ def _load(name, rel):
 
 
 T = _load("intake_tests_for_m103", "tests/test_queue_intake.py")
+SR = _load("small_record_for_test_queue_rule4_effects", "tests/queue_small_record.py")
 IN = T.IN
 CF = IN.CF
 EF = _load("effects_under_test", "scripts/queue/effects.py")
@@ -121,7 +122,7 @@ def test_the_intake_returns_a_card_filed_after_the_rule_and_takes_one_filed_befo
     for since, returned in (("2026-11-26T11:00:00Z", True), ("2026-11-26T13:00:00Z", False), (None, False)):
         repo, q = _repo_with(tmp_path / str(since), "the cusp depth")
         monkeypatch.setattr(IN.CF, "rule4_required_from", lambda root, since=since: since)
-        cards, _, _, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=T.CODES, at=T.AT, limit=60,
+        cards, _, _, report, st = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=T.CODES, at=T.AT, limit=60,
                                             allow_static=True)
         assert st == 0, report
         rec = T._by_path(cards)["CLAIM_nocode.md"]
@@ -172,7 +173,7 @@ def test_the_count_by_effect_field_by_seat():
 def test_the_round_prints_the_count_before_its_last_line(tmp_path, monkeypatch):
     repo, q = _repo_with(tmp_path, "P-887")
     monkeypatch.setattr(IN.CF, "rule4_required_from", lambda root: None)
-    cards, _, _, report, st = IN.round_(q, root=repo, refs=[("a", "origin/seat/a")], codes=T.CODES, at=T.AT, limit=60,
+    cards, _, _, report, st = IN.round_(q, root=repo, record_root=SR.record(), refs=[("a", "origin/seat/a")], codes=T.CODES, at=T.AT, limit=60,
                                         allow_static=True)
     assert st == 0 and report[-1].startswith(IN.NEXT_ROUND)
     heads = [i for i, l in enumerate(report) if l.startswith(EF.HEAD)]

@@ -329,3 +329,14 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
 
 - **A count that has not finished is not an answer (main's own, 2026-12-25; sm3 and the SM seat).** P-908 said of the tick's group with T^k = 1 "from seven on no end". Main's coset count had a limit of 60,000 and stopped; at seven the count closes, at 29, after some 200,000 to 300,000 cosets, and the finite cases are a known theorem (the Fibonacci groups). The script had printed "no end seen", and the page, the register and eight seats' pages said "no end". Found by two seats within the hour.
   *When a search stops at its limit, the sentence says the limit.*
+
+- **A trade called a saving, for the second time in one night (main's own, 2026-12-25; agy-002's M134).** B2071 struck "the least axis" from the list of what is put in, and from an axis of order five on it needed instead that something charged stands. Section 5 of the page said so; the table of section 3 did not count it. Fourteen choices, and not thirteen. B2065 had done the same with "the doublet has a hand".
+  *When a premise is struck from a list, look on the same page for the sentence that takes its place, and count it in the same table.*
+
+- **A premise that nobody had said (main's own, 2026-12-25).** B2065 and B2071 show that no field can run along the five. Both mean: for matter in one version. One blind answer had agreed on the theorem and a hostile reading had found three other things it uses, and none of us saw this one. It showed when main read another seat's rule in which matter stands in two.
+  *Blind agreement tests the answer and not the question. Read a theorem once more with each of its nouns in the plural.*
+
+- **A lock that could pass on one machine only (main's own; the builder's M161 and main's run on a clean copy, 2026-12-25).** Since 2026-11-18 a test of B1957 had read the registered paths through a helper in an untracked folder of main's. The gate for untracked files reads paths that are written out, and this one was put together from pieces. It reads the tracked register now; the gate is with the builder (M162).
+  *Now and then run the tests where only what is tracked exists.*
+
+- **Two cards under one heading (main's own; the builder, and main's run).** agy-002's page had no M132 and no M135, each being the second card of a note. Both have their headings now, and the two tests that hold the numbering are in every landing's list.

@@ -26,6 +26,7 @@ def _load(name, rel):
 
 
 IN = _load("intake_for_banking_test", "scripts/queue/intake.py")
+SR = _load("small_record_for_test_queue_banking", "tests/queue_small_record.py")
 BK = IN.BK
 PT = _load("peer_test_helpers", "tests/test_queue_peer_note.py")
 T = PT.T
@@ -73,7 +74,7 @@ def _put(repo, g, branch, files, base="seat/a"):
 
 def _round(repo, q, seats, at):
     refs = [("a", "origin/seat/a")] + [(v, "origin/" + s["branch"]) for v, s in SEATS.items()]
-    out = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at=at, limit=60, allow_static=True, seats_file=seats)
+    out = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at=at, limit=60, allow_static=True, seats_file=seats)
     IN.write(q, out[0], out[1], out[2])
     return out
 
@@ -171,10 +172,10 @@ def test_the_verdicts_form_and_the_seats_file(tmp_path):
 def test_an_offer_with_no_note_goes_to_banking_after_72_hours(tmp_path):
     repo, q, cid, g = PT._setup(tmp_path)                      # offered at 2026-11-26T13:00:00Z
     refs = [("a", "origin/seat/a")]
-    cards, *_ = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at="2026-11-29T12:00:00Z", limit=60,
+    cards, *_ = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at="2026-11-29T12:00:00Z", limit=60,
                           allow_static=True)
     assert cards[cid]["status"] == "OFFERED"                   # 71 hours
-    cards, *_ = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at="2026-11-29T13:00:00Z", limit=60,
+    cards, *_ = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at="2026-11-29T13:00:00Z", limit=60,
                           allow_static=True)
     assert cards[cid]["status"] == "AT_BANKING" and "no peer check" in cards[cid]["history"][-1]["note"]
 
@@ -201,16 +202,16 @@ def test_a_card_that_decides_nothing_ends_at_not_banked_after_its_peer_stage_m64
     repo, q, cid, g = PT._setup(tmp_path / "timed")
     _deciding_nothing(q, cid)
     refs = [("a", "origin/seat/a")]
-    cards, *_ = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at="2026-11-29T12:00:00Z", limit=60,
+    cards, *_ = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at="2026-11-29T12:00:00Z", limit=60,
                           allow_static=True)
     assert cards[cid]["status"] == "OFFERED"
-    cards, _, _, report, _ = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at="2026-11-29T13:00:00Z", limit=60,
+    cards, _, _, report, _ = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at="2026-11-29T13:00:00Z", limit=60,
                                        allow_static=True)
     assert cards[cid]["status"] == "NOT_BANKED" and "no peer check" in cards[cid]["history"][-1]["note"], report
     # a deciding card is never NOT_BANKED by the runner
     (tmp_path / "deciding").mkdir()
     repo, q, cid, g = PT._setup(tmp_path / "deciding")
-    cards, *_ = IN.round_(q, root=repo, refs=refs, codes=PT.CODES, at="2026-11-29T13:00:00Z", limit=60,
+    cards, *_ = IN.round_(q, root=repo, record_root=SR.record(), refs=refs, codes=PT.CODES, at="2026-11-29T13:00:00Z", limit=60,
                           allow_static=True)
     assert cards[cid]["status"] == "AT_BANKING"
 
