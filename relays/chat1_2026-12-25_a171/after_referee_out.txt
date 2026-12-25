@@ -1,0 +1,11 @@
+the history's directions do not turn
+   D =  4: sign on none, two, four: ['nothing asked', 'NO', 'NO']
+   D =  6: sign on none, two, four: ['NO', 'NO', 'NO']
+   D =  8: sign on none, two, four: ['NO', 'NO', 'NO']
+   D = 10: sign on none, two, four: ['NO', 'NO', 'can be taken away']
+the history's directions may turn
+   D =  4: sign on none, two, four: ['nothing asked', 'NO', 'NO']
+   D =  6: sign on none, two, four: ['NO', 'NO', 'NO']
+   D =  8: sign on none, two, four: ['NO', 'NO', 'NO']
+   D = 10: sign on none, two, four: ['NO', 'NO', 'NO']
+n a multiple of: one point alone 6 | both, weak numbers free 6 | both, weak numbers alike modulo two 3
