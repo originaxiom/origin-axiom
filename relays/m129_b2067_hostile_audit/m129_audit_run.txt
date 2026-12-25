@@ -1,0 +1,36 @@
+==========================================================================
+M129 HOSTILE AUDIT — B2067 (P-911)
+==========================================================================
+[1.0] H6 = L L P L P L P = [[5, 3], [2, 1]], det = -1, tr = 6
+      u(H6) commutes with q_b (Ra) (tr(uH6) = +1.4142, quarter turn b=1/8!)
+
+[1.1] All 6 versions (x^2, y^2) in (1/6 Z/Z)^2 fixed by H6:
+      (x^2,y^2)=(0/6,0/6): sign=(+1,+1) -> q=1   , tr(q u)=+1.4142, S(gamma=0)=+2, S(gamma=0,1/4,1/2,3/4)=[2, 0, -2, 0]
+      (x^2,y^2)=(0/6,3/6): sign=(-1,+1) -> q=q_a , tr(q u)=-0.0000, S(gamma=0)=+0, S(gamma=0,1/4,1/2,3/4)=[0, 0, 0, 0]
+      (x^2,y^2)=(2/6,2/6): sign=(+1,-1) -> q=q_b , tr(q u)=-1.4142, S(gamma=0)=-2, S(gamma=0,1/4,1/2,3/4)=[-2, 0, 2, 0]
+      (x^2,y^2)=(2/6,5/6): sign=(-1,-1) -> q=q_ab, tr(q u)=+0.0000, S(gamma=0)=+0, S(gamma=0,1/4,1/2,3/4)=[0, 0, 0, 0]
+      (x^2,y^2)=(4/6,1/6): sign=(-1,+1) -> q=q_a , tr(q u)=-0.0000, S(gamma=0)=+0, S(gamma=0,1/4,1/2,3/4)=[0, 0, 0, 0]
+      (x^2,y^2)=(4/6,4/6): sign=(+1,+1) -> q=1   , tr(q u)=+1.4142, S(gamma=0)=+2, S(gamma=0,1/4,1/2,3/4)=[2, 0, -2, 0]
+
+[2.1] Traces t <= 30 where 5 | (t^2 + 4) (vs exact odd_part = 5):
+      t= 1: t^2+4=   5, odd_part=  5 (EXACT 5  ), versions_with_hand= 1, L^t P: third (k=6)
+      t= 4: t^2+4=  20, odd_part=  5 (EXACT 5  ), versions_with_hand= 1, L^t P: unturned/half
+      t= 6: t^2+4=  40, odd_part=  5 (EXACT 5  ), versions_with_hand= 3, L^t P: quarter (k=4!)
+      t= 9: t^2+4=  85, odd_part= 85 (composite), versions_with_hand= 9, L^t P: third (k=6)
+      t=11: t^2+4= 125, odd_part=125 (PURE 5^k!), versions_with_hand=11, L^t P: third (k=6)
+      t=14: t^2+4= 200, odd_part= 25 (PURE 5^k!), versions_with_hand= 7, L^t P: quarter (k=4!)
+      t=16: t^2+4= 260, odd_part= 65 (composite), versions_with_hand= 1, L^t P: unturned/half
+      t=19: t^2+4= 365, odd_part=365 (composite), versions_with_hand=19, L^t P: third (k=6)
+      t=21: t^2+4= 445, odd_part=445 (composite), versions_with_hand=21, L^t P: third (k=6)
+      t=24: t^2+4= 580, odd_part=145 (composite), versions_with_hand= 3, L^t P: unturned/half
+      t=26: t^2+4= 680, odd_part= 85 (composite), versions_with_hand=13, L^t P: quarter (k=4!)
+      t=29: t^2+4= 845, odd_part=845 (composite), versions_with_hand=29, L^t P: third (k=6)
+
+[2.2] Explicit check of L^14 P: tr=14, odd_part(14^2+4)=25=5^2 (ONLY prime 5!), tr(u)=+1.4142 (quarter turn b=1/8, closes at k=4!), versions_with_hand=7!
+
+[3.1] Z_6 = Z_2 x Z_3 abelian quotient of H6 (with T = 1): check Z_2 vs Z_3 splits!
+      Z_2 split on Z_3 cover (dividing Z_6 by Z_2): 3 whole generations (confirmed).
+      Z_3 split W=diag(w,w,w,1,1) on Z_2 cover (dividing Z_6 by Z_3): ONLY 2 generations (NOT 3!).
+      Z_3 split W laid on the 3 base versions: still 3 whole generations, AND shifts which generation has the constant wave for Q vs u,d vs L,e,nu!
+
+ALL M129 AUDIT CHECKS COMPLETED CLEANLY.
