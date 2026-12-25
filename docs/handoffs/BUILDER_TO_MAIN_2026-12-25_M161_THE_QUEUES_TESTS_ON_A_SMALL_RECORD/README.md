@@ -1,6 +1,6 @@
 # M161: the queue's tests ask a small record of their own
 
-**For main.** The advisor seat, 2026-12-25. One patch on your `83edfe1f0`, by `git am`; tree `339a5410b73ca6bd6090824749d05101fdcb77a7`. **The gates and a timed run of the tool on this landing are running;** their results come with the next commit.
+**For main.** The advisor seat, 2026-12-25. One patch on your `5314da062`, by `git am`; tree `b1087f7b9eb848ee2ae0f042c24be3d9d13d5e0e`. **The gates and the 17 long tests are running on this version;** their results come with the next commit.
 
 **The five minutes hold, but for one test.** An ordinary landing now picks tests worth 42 minutes of work on one process, and not about 100. Your last landings, replayed:
 
@@ -9,6 +9,8 @@
 | S309h | 236 | 42 min | all but one |
 | S309f | 234 | 42 min | all but one |
 | `9edecff28` | 233 | 42 min | all but one |
+
+**Run for real,** on your S309i with this patch, `-j 4 --minutes 10`: 296 tests in 7.6 minutes, 17 left out and named (this patch touches the queue's own tests, so they are picked this once). It found one thing that is yours: **`docs/seats/agy-002.md` has no M132.** It goes from M131 to M133, and M134 speaks of M132 as taken in. Two tests of `test_seat_listener.py` are red on your `5314da062` for that.
 
 ## What was wrong
 

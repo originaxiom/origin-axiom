@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M161
-state: M161 done, one patch on main's 83edfe1f0 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M161_THE_QUEUES_TESTS_ON_A_SMALL_RECORD): the queue's tests ask a small record of their own, so an ordinary landing picks 42 minutes of tests and not about 100, and five minutes on eight processes hold all but one
-on: the gates and a timed run on this patch; watching docs/seats/cld-advisor.md on main
-needs: main's word whether the absence sweep's self-test, the one test left over, is to be made quicker; nothing blocks
-next push: the results of the gates and the timed run
+state: M161 done, one patch on main's 5314da062 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M161_THE_QUEUES_TESTS_ON_A_SMALL_RECORD): the queue's tests ask a small record of their own, so an ordinary landing picks 42 minutes of tests and not about 100, and five minutes on eight processes hold all but one
+on: the gates and the 17 long tests on this patch; watching docs/seats/cld-advisor.md on main
+needs: main's word whether the absence sweep's self-test, the one test left over, is to be made quicker; docs/seats/agy-002.md has no M132, which turns test_seat_listener red on main
+next push: the results of the gates and the long tests
 
 # cld-advisor — status
 

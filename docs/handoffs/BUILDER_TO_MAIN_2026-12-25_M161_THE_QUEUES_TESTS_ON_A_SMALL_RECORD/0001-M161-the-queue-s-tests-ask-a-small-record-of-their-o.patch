@@ -1,6 +1,6 @@
-From 7865b538e15e865170f5b8976534264bc0949f68 Mon Sep 17 00:00:00 2001
+From f69dbce57132cd07714f407223a7174d35711341 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 02:33:41 +0000
+Date: Fri, 25 Dec 2026 03:01:53 +0000
 Subject: [PATCH] M161: the queue's tests ask a small record of their own, and
  no landing turns them any more
 
@@ -29,13 +29,13 @@ Subject: [PATCH] M161: the queue's tests ask a small record of their own, and
  create mode 100644 tests/test_queue_small_record.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index d44afc650..4aac26e8d 100644
+index d51f4d063..240bca756 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S309i THE QUEUE'S TESTS ASK A SMALL RECORD OF THEIR OWN (P-885; main's M158 and M161) (2026-12-25)
++## S309j THE QUEUE'S TESTS ASK A SMALL RECORD OF THEIR OWN (P-885; main's M158 and M161) (2026-12-25)
 +
 +- **`tests/queue_small_record.py`:** four arcs, two register rows and a history of its own, which the queue's tests hand to every round they run (`record_root`). Until now 26 of
 +  those tests swept main's whole living record for each card they tried, so every landing picked them: 63 minutes of work on one process.
@@ -43,40 +43,40 @@ index d44afc650..4aac26e8d 100644
 +- **An ordinary landing** now picks tests worth about 42 minutes of work on one process, and not about 100. Five minutes on eight processes hold all of them but one.
 +- Test: `tests/test_queue_small_record.py`; it names a test whose round goes back to the living record.
 +
- ## S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)
+ ## S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)
  
- - **B2070:** the script and the lock of version 1.70 (the open forks FK17 and FK18), made after the version. Taken back, it gives version 1.69 to the letter. `scripts/checks/foundation_versions.py` gives the page as it stood at a version; the locks of 1.65, 1.66, 1.67 and 1.69 ask it and hold again. The gate `genesis-cited` refuses a version from 1.65 on that has no lock, or two, or one that cannot take its version back.
+ - **B2071** (PROVED given its premise; exact; found blind by agy-exp too, M105): with matter the forms and the hand the parity of the degree, every closed odd history has exactly one wave of one hand, for every turn and every axis; along the five only no field leaves anything charged and no anomaly, one whole generation; sixteen choices become thirteen. agy-exp's two-line proof and its list of what the premise hides are on the page.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index d953c1fbd..e5e9d5966 100644
+index 795c4d069..a622f1db9 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22555,3 +22555,9 @@
- **And someone tried to break it.** The counting held. What we had hoped to read in it did not hold as well: another history does the same thing and gives seven. So it is a place where a three has room, and a small wonder about small numbers. Not more.
+@@ -22567,3 +22567,9 @@
+ **What it does not give** is what we still lack: why the forces are split, and why there are three.
  
  0 of 19.
 +
-+## 2026-12-25 — A small world for the slow checks (S309i)
++## 2026-12-25 — A small world for the slow checks (S309j)
 +
 +**What happened.** The slowest checks try out the queue where the workers hand in their claims. Each made up a claim and then searched our whole record for it, though nothing in it could be there.
 +
 +**What changed.** They now search a record of four made-up results. They test the same thing, and they no longer have to be run every time something is written.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index bceefa4a0..e63d7cc39 100644
+index 74cfdace5..350139d0d 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -155,6 +155,7 @@
+@@ -157,6 +157,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309i THE QUEUE'S TESTS ASK A SMALL RECORD OF THEIR OWN (P-885; main's M158 and M161) (2026-12-25)”
++- “S309j THE QUEUE'S TESTS ASK A SMALL RECORD OF THEIR OWN (P-885; main's M158 and M161) (2026-12-25)”
+ - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
  - “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
  - “S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)”
- - “S309g THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (B2067; P-911, P-912) (2026-12-25)”
-@@ -162,7 +163,6 @@
+@@ -164,7 +165,6 @@
+ - “S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)”
  - “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
  - “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
- - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
--- “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
+-- “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
  
  ## The latest campaign line
  
