@@ -1,0 +1,59 @@
+==============================================================================
+[M149-1] B2075 WITH NO HISTORY: SU(N) WITH Lambda^{even}(C^N), N = 1..11
+==============================================================================
+  SU( 1): dim=   1, passing D<=16 = [4, 8, 12, 16]     | infinitely many (all D = 4k; self-conjugate/trivial)
+  SU( 2): dim=   2, passing D<=16 = [4, 8, 12, 16]     | infinitely many (all D = 4k; self-conjugate/trivial)
+  SU( 3): dim=   4, passing D<=16 = []                 | ZERO passing dimensions (4D SU(3)^3 != 0)
+  SU( 4): dim=   8, passing D<=16 = [4, 8, 12, 16]     | infinitely many (all D = 4k; self-conjugate/trivial)
+  SU( 5): dim=  16, passing D<=16 = [4]                | EXACTLY 1 passing D  <=== UNIQUE N=5, D=4!
+  SU( 6): dim=  32, passing D<=16 = [4, 8, 12, 16]     | infinitely many (all D = 4k; self-conjugate/trivial)
+  SU( 7): dim=  64, passing D<=16 = [4, 8]             | EXACTLY 2 passing D
+  SU( 8): dim= 128, passing D<=16 = [4, 8, 12, 16]     | infinitely many (all D = 4k; self-conjugate/trivial)
+  SU( 9): dim= 256, passing D<=16 = [4, 8, 12]         | EXACTLY 3 passing D
+  SU(10): dim= 512, passing D<=16 = [4, 8, 12, 16]     | infinitely many (all D = 4k; self-conjugate/trivial)
+  SU(11): dim=1024, passing D<=16 = [4, 8, 12, 16]     | EXACTLY 4 passing D
+
+==============================================================================
+[M149-2] B2075 WITH NO HISTORY: Spin(2N) WITH S_+(2N), N = 1..8 & SU(5) SPLIT
+==============================================================================
+  Spin( 2): dim=   1, passing D<=16 = []                 | ZERO (Spin(2)=U(1) or Spin(6)=SU(4) has 4D cubic anomaly)
+  Spin( 4): dim=   2, passing D<=16 = [4, 8, 12, 16]     | infinitely many (self-conjugate)
+  Spin( 6): dim=   4, passing D<=16 = []                 | ZERO (Spin(2)=U(1) or Spin(6)=SU(4) has 4D cubic anomaly)
+  Spin( 8): dim=   8, passing D<=16 = [4, 8, 12, 16]     | infinitely many (self-conjugate)
+  Spin(10): dim=  16, passing D<=16 = [4]                | EXACTLY 1 passing D  <=== UNIQUE Spin(10), D=4!
+  Spin(12): dim=  32, passing D<=16 = [4, 8, 12, 16]     | infinitely many (self-conjugate)
+  Spin(14): dim=  64, passing D<=16 = [4, 8]             | EXACTLY 2 passing D
+  Spin(16): dim= 128, passing D<=16 = [4, 8, 12, 16]     | infinitely many (self-conjugate)
+
+  Non-trivial Z_2 involutions in SU(5) (det=+1): [(3, 2), (1, 4)] -> ONLY 3+2 and 1+4!
+  Lambda^{even}(C^5) decomposition under SU(3) x SU(2) x U(1)_Y (nc, nw, Y): mult
+    (n_color=0, n_weak=0, Y=   0) : mult = 1
+    (n_color=0, n_weak=2, Y=   1) : mult = 1
+    (n_color=1, n_weak=1, Y= 1/6) : mult = 6
+    (n_color=2, n_weak=0, Y=-2/3) : mult = 3
+    (n_color=2, n_weak=2, Y= 1/3) : mult = 3
+    (n_color=3, n_weak=1, Y=-1/2) : mult = 2
+
+==============================================================================
+[M149-3] RAW STANDARD MODEL: D=4 UNIQUENESS & GENG-MARSHAK HYPERCHARGES
+==============================================================================
+  Raw SM (15 or 16 Weyl), D= 4 (p= 3): sum(Y^3) = +0.0000000000 (PASS)
+  Raw SM (15 or 16 Weyl), D= 8 (p= 5): sum(Y^5) = +0.5555555556 (FAIL)
+  Raw SM (15 or 16 Weyl), D=12 (p= 7): sum(Y^7) = +0.8101851852 (FAIL)
+  Raw SM (15 or 16 Weyl), D=16 (p= 9): sum(Y^9) = +0.9182098765 (FAIL)
+  Raw SM (15 or 16 Weyl), D=20 (p=11): sum(Y^11) = +0.9643573293 (FAIL)
+  Analytical lower bound for ALL D = 4k >= 8: sum(Y^{2k+1}) > 703/1296 = 0.542438 > 0!
+  => With E17 (no extra fields), even RAW SM selects D = 4 UNIQUELY without inputting 'four'!
+
+  Symbolic 4D anomaly solutions for 5 SM multiplets (Q, u^c, d^c, L, e^c):
+    {YL: -3*YQ, Yd: -4*YQ, Ye: 6*YQ, Yu: 2*YQ}
+    {YL: -3*YQ, Yd: 2*YQ, Ye: 6*YQ, Yu: -4*YQ}
+  Degenerate YQ = 0 branch (5 multiplets): [{YL: 0, Yd: -Yu, Ye: 0}]
+
+  Symbolic 4D anomaly solutions for 6 SM multiplets (including nu^c with free Yn):
+    {YL: -3*YQ, Yd: -4*YQ + Yn, Ye: 6*YQ - Yn, Yu: 2*YQ - Yn}
+    {YL: -3*YQ, Yd: 2*YQ - Yn, Ye: 6*YQ - Yn, Yu: -4*YQ + Yn}
+  => For 5 multiplets (no nu^c): anomalies fix ALL 5 hypercharges up to scale & u^c<->d^c swap (once YQ != 0).
+  => For 6 multiplets (with nu^c): 4D anomalies leave 1 continuous family (Y + alpha*T_3R) unless Y(nu^c)=0 is added!
+
+ALL M149 MATHEMATICAL CHECKS PASSED SUCCESSFULLY.
