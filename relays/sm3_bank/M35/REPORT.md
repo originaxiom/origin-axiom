@@ -19,7 +19,7 @@ Yes, once four things are said. `fields.py` finds 0 for all three fields on ever
 
 Right for all three, since the dimension is 0 (Weil), and for flat fields only. It means that no path leads away. It does not mean that no other field stands there.
 
-The step does not work the other way, and the page's next remark uses it: 12 directions to first order are not yet motions. They are, though. For each parity kept on F F F, L L F and L L F F F, `twelve_move.py` finds the block of two states moved by a finite amount, with the closing kept. The page can say so.
+The step does not work the other way, and the page's next remark uses it: 12 directions to first order are not yet motions. They are, though. For each parity kept on F F F, L F and L F F F, `twelve_move.py` finds the block of two states moved by a finite amount, with the closing kept. The page can say so.
 
 **"On every one of them" is too wide for the split.** A run that turns the cube by a third keeps no parity, so it has no sign to move: 12 of the 28, the tick among them. The title and the verdict should say "the split, where it has room".
 
