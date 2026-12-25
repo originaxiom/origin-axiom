@@ -4,7 +4,7 @@ Thought, not banked. Checks: `changes.py`, `changes_run.txt`. No count is given.
 
 ## In one sentence
 
-**A change of a history is three forms, one for each direction, and the forms' own law can act on them only where the directions are the same at every place. So whoever says that matter is a change of the history, under the law d, has said "flat" as well; and of all closed odd histories only three ticks is flat without a crease.**
+**A change of a history is three forms, one for each direction, and the forms' own law can act on them only where the directions are the same at every place. So whoever says that matter is a change of the history, under the law d, has said "flat" as well; and of all closed odd histories only three ticks is flat without a crease.** *(17:04 UTC: a change of the bare history has no charge, says sm2, and matter has one; section 7.)*
 
 ## 1. What a change is
 
@@ -53,3 +53,18 @@ The count has the road of B2080 at eighteen choices and no whole number. Three o
 Another of the eighteen this seat finds right: that it is a change of the *whole* rods. A change of the volume alone, which sends x to f dx, leaves d standing as well. It has a law with d d = 0 on every history, curved or not, and one hand. It is the forms once more.
 
 Whether "the law d, with d d = 0" is one choice, and whether it may stand for the three, is not for this seat to say. It has been too kind in counting before.
+
+## 7. Can a change have a charge? (added 2026-12-25, 17:04 UTC, after M110; sections 1 to 6 are as they were)
+
+sm2 says that a change of the history has no charge and a wave of matter has one, so that matter has the shape of a change and is none. *As long as the history is its space alone, that is right, and this page needs the stronger word.*
+
+It is otherwise for the one algebra, the forms on the three directions together with the exterior algebra of the five (B2075, section 5). Its changes that leave d standing are of two sorts (`charged.py`, `charged_run.txt`; exact):
+
+- *A place may go to anything in the algebra,* so also to something with a charge. That is 3 x 8 x 32 numbers: the field with one direction, charges and all.
+- *A letter of the five may go to anything that d takes to nothing.* It then has the charges of the five's opposite times those of a generation, 80 states. (The changes that turn the letters into one another are among them, and with them the group of the five.)
+
+Take the half and the one hand as they are on the board. On three ticks there stand three changes of the first sort for each of the 16 states of a generation, and one of the second for each of the 80. *In four further dimensions the second sort has an anomaly,* 16 times that of the five's opposite, and the first has none. This is so for either half.
+
+**So of all changes of the one algebra that leave its law standing, what can stand as matter in four dimensions is three generations with their charges, and nothing else.** (Or their opposites; which is which is a name.)
+
+*What it costs:* the one algebra, which M139 has charged; and that matter is its changes and not the algebra itself, which would be one generation. Nothing here is a reason for that. No count from this seat.

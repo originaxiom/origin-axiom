@@ -1,0 +1,5 @@
+1. a place may go to anything in the one algebra, a letter to anything that d takes to nothing, and d stays: True | a letter to something d does not take to nothing (control): False
+   numbers at a place for the changes of the places: 3 x 8 x 32 = 768
+2. the even half: a place goes to 16 states of charges 5^[(0, 1), (2, 10), (4, 5)], sum of cubes {0} | a letter goes to 80, sum of cubes in units of the five's: {-16}
+2. the odd half: a place goes to 16 states of charges 5^[(1, 5), (3, 10), (5, 1)], sum of cubes {0} | a letter goes to 80, sum of cubes in units of the five's: {-16}
+3. on three ticks: changes of the places that stand, by degree along the history: [0, 3, 0, 0] times the charges of a generation; changes of the letters: [1, 0, 0, 0] times the others
