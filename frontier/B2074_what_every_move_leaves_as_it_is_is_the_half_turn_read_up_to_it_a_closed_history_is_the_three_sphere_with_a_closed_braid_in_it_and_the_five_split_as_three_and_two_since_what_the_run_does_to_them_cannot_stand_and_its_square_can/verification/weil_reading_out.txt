@@ -1,0 +1,7 @@
+W is a representation of SL(2, 5): error 3e-16 (up to a sign 3e-16); W(-1) is j -> -j: True
+LP       trace 1, a five of its own: True  | as 3H: order 10, closes when 5 divides the axis; stands alone False, with h True  | with the quarter turn: stands alone False, with h False
+LLLLP    trace 4, a five of its own: True  | as 3H: order  5, closes when 5 divides the axis; stands alone True , with h True  | with the quarter turn: stands alone False, with h False
+LPLPLP   trace 4, a five of its own: True  | as 3H: order  5, closes when 5 divides the axis; stands alone True , with h True  | with the quarter turn: stands alone False, with h False
+LLPLPLP  trace 6, a five of its own: True  | as 3H: order 10, closes when 5 divides the axis; stands alone False, with h True  | with the quarter turn: stands alone False, with h False
+LLP      trace 2, a five of its own: False | as 3H: order  6, closes when 3 divides the axis; stands alone False, with h True  | with the quarter turn: stands alone False, with h False
+LLLP     trace 3, a five of its own: False | as 3H: order  3, closes when 3 divides the axis; stands alone True , with h True  | with the quarter turn: stands alone False, with h False

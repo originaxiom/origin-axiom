@@ -22607,3 +22607,13 @@ counted that is only a way of writing.
 **What it does not say** is why one should not distinguish those places. Nor why there are three families. We have saved nothing on our list: fourteen things and two numbers. But the split now has a place to come from.
 
 0 of 19.
+
+## 2026-12-25 — Asking the list itself (S309n)
+
+**We went through the list of what we put in once more,** and asked of each thing whether another on the list does not already say it. Two of them may be of that kind. One is a number. The answer to it lies in an envelope until somebody else has found it, or has not.
+
+**The page of the half-turn has been read by the one who reads against us,** and it stands, with four sentences taken back. The one that hurt most was the most beautiful: that the split and the three might be one thing. Nothing joins them.
+
+**The other came from one of us in one sentence.** We had said two things about what matter is along a history and two about what it is among the five, and they are the same two things said twice. Whether that makes the list shorter is being counted by the one who has always counted against us.
+
+0 of 19.

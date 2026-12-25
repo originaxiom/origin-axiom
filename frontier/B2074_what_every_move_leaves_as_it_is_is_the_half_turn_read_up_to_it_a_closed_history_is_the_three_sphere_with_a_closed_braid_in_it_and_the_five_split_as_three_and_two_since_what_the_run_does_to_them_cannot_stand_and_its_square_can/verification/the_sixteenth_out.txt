@@ -1,0 +1,11 @@
+T alone    , axis 1:   1 can stand; the neutral state has the hand of the others in   1, none in  0, the opposite one in  0
+T alone    , axis 2:   1 can stand; the neutral state has the hand of the others in   1, none in  0, the opposite one in  0
+T alone    , axis 3:   8 can stand; the neutral state has the hand of the others in   8, none in  0, the opposite one in  0
+T alone    , axis 4:   7 can stand; the neutral state has the hand of the others in   3, none in  0, the opposite one in  4
+T alone    , axis 5:  38 can stand; the neutral state has the hand of the others in  30, none in  4, the opposite one in  4
+T alone    , axis 6:  32 can stand; the neutral state has the hand of the others in  20, none in  4, the opposite one in  8
+pairs (S, T), axis 1:   5 can stand; the neutral state has the hand of the others in   5, none in  0, the opposite one in  0
+pairs (S, T), axis 2:   9 can stand; the neutral state has the hand of the others in   9, none in  0, the opposite one in  0
+pairs (S, T), axis 3:  94 can stand; the neutral state has the hand of the others in  90, none in  4, the opposite one in  0
+pairs (S, T), axis 4: 149 can stand; the neutral state has the hand of the others in 101, none in 32, the opposite one in 16
+the half-turn, three left and two turned: the neutral state 1 with the others, so a whole generation

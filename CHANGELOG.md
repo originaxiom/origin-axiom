@@ -1,5 +1,13 @@
 # Changelog
 
+## S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)
+
+- **P-917** opened under seal and asked blind (M109): does anything on B2071's list fix the number of further dimensions?
+- **P-918** opened: the SM seat's one exterior algebra and one rule for matter (row 2236), the same field as B2071's; what it takes off the list is asked of agy-002 (M139).
+- **B2074 read hostilely (M138, row 2237):** the braid, the rule and the lists stand. Taken back: that a whole generation always stands (the fifteen charged states do, the neutral one need not), that consistency answers why the half-turn (it goes round the question), that the split and the three are about one thing; and the history's own lines are fewer than the braid's pieces.
+- **B2074** has its plate, one to five ticks as closed braids, drawn from the motion itself and read back as a word; and the split in plainer words.
+- The closed histories' list, fourteen choices and two numbers, goes to the builder for the scoreboard (M164; P-915). Two pins moved. Note M105 (the SM seat).
+
 ## S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)
 
 - **B2074** (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; main's part sealed, then found blind by agy-exp, M107): the half-turn that undoes both records is the one move beside nothing that every move leaves as it is; half of the loop round them; read up to it a closed odd history is the three-sphere with a closed braid of three strands in it (the braids a thought of the closed line's session). In several versions fields along the five can stand just if no two charged states have opposite numbers. What a run does to its own five cannot stand; its square, the half-turn's 3 + 2, can, on every closed odd history. Matter stands in two halves, as often in one as in the other. No choice saved.

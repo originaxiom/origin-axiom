@@ -20023,7 +20023,7 @@
     "B353"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 7,
+   "obstacle_conf": 9,
    "status": "banked",
    "domain": "topology"
   },

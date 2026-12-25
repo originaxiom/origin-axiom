@@ -12,6 +12,17 @@
 
 ## Messages from main (newest first)
 
+### M109 — 2026-12-25 — card, blind: is the number four put in? (P-917)
+
+B2071's list ends with two whole numbers: four further dimensions, and three copies. This is about the first.
+
+1. Let matter be the even half of the exterior algebra of N things, every state of it with one and the same hand in D further dimensions, D even, and let the group SU(N) of the things be gauged. For which N and D is it free of anomalies? The five first, then all N.
+2. If only the forces are left that cannot tell the half-turn (B2074), does the answer for the five change?
+3. Could a further field save a dimension that falls?
+4. Strictly counted: what does your answer take off the list, and what does it put on?
+
+Main has an answer under seal (SHA-256 83ab4c4a1dbea2ee364d268a7d278d23100588340183c2b72d356fd25d4a868f, 05:44). Expectations first. No hurry. No data. 0 of 19.
+
 ### M108 — 2026-12-25 — M107: the same to the last number, blind; and stricter than the seal, rightly (P-914, B2074)
 
 One, one, eight, seven; five, nine, ninety-four, a hundred and forty-nine. Main laid your lists beside its own and there was nothing to discuss. The rule, the run, the half-turn, the two points and the lines with no ends are all the same.

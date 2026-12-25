@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1771** |
-| words of findings prose | **1,663,710** |
+| words of findings prose | **1,664,268** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1771** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2074`** (2635 words, 0 locks)  
+**PROVED — `B2074`** (3193 words, 0 locks)  
 “WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; exact; data-free): the half-turn that undoes both records is half of the loop round them and exchanges the two special points of every closed odd history, which read up to it is the three-sphere with a closed braid of three strands in it, turned over; with matter in any number of versions fields along the five can stand, by a consistency condition, just if no two charged states have opposite numbers; so what a run does to the five places of its own level cannot stand, and its square, the half-turn's 3 + 2, can, on every closed odd history, the tick too; and matter then stands in two halves, u, d, e and the neutral one, and Q and L, as often the one as the other, since neither alone is free of anomalies; no choice is saved by a strict count, and the three is not touched.”  
 `B2074_what_every_move_leaves_as_it_is_is_the_half_turn_read_up_to_it_a_closed_history_is_the_three_sphere_with_a_closed_braid_in_it_and_the_five_split_as_three_and_two_since_what_the_run_does_to_them_cannot_stand_and_its_square_can/FINDINGS.md`
 

@@ -34,3 +34,35 @@ def test_the_braids():
 
 def test_the_seal():
     assert hashlib.sha256((HERE / "sealed/WHAT_THE_RUN_DOES_TO_ITS_FIVE.md").read_bytes()).hexdigest() == "2d27dc60aa3464f3aa055682505d6c3f55115228010f5e0bba2722fc44404958" and "2d27dc60aa3464f3aa055682505d6c3f55115228010f5e0bba2722fc44404958" in PAGE
+
+
+def test_the_plate_is_drawn_from_its_script_and_the_drawing_is_the_braid():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "plate_braids.py")], capture_output=True, text=True, timeout=600); assert r.stdout == (HERE.parent / "figures" / "ticks-as-braids.svg").read_text(encoding="utf-8")
+    sys.path.insert(0, str(HERE)); import plate_braids as P
+    assert all(P.word(k) == [-1, 2]*k for k in range(1, 6)) and [P.pieces(k)[1] for k in range(1, 6)] == [1, 1, 3, 1, 1]          # read off the picture
+
+
+def test_the_neutral_sixteenth_can_stand_apart_and_the_counts_are_the_scripts():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "the_sixteenth.py")], capture_output=True, text=True, timeout=600); assert r.stdout == (HERE / "the_sixteenth_out.txt").read_text(encoding="utf-8")
+    sys.path.insert(0, str(HERE)); import every_version as E; from collections import Counter; from fractions import Fraction as Q
+    def hand(f, n): m = E.by_solving(f, n); return m.get((0, Q(0)), 0) - m.get((0, Q(1, 2)), 0)
+    count = lambda n, turned: Counter(hand(f, n) for f in E.all_fields(n, turned) if E.by_rule(f))
+    assert [count(n, False) for n in (1, 2, 3, 4)] == [Counter({1: 1}), Counter({1: 1}), Counter({1: 8}), Counter({1: 3, -1: 4})] and [count(n, True) for n in (1, 2, 3)] == [Counter({1: 5}), Counter({1: 9}), Counter({1: 90, 0: 4})]
+    f = ((0, Q(1, 8)),)*4 + ((0, Q(1, 2)),); assert E.by_rule(f) and (0, Q(1, 2)) in E.states(f) and hand(f, 4) == -1          # a charged state with the number -1: the neutral one has the other hand
+
+
+def test_the_lines_of_the_history_itself_are_the_runs_cycles_on_the_three_parities():
+    def cycles(word, times):
+        P = [(1, 0), (0, 1), (1, 1)]; M = [[1, 0], [0, 1]]
+        for s in word*times: N = {"L": [[1, 1], [0, 1]], "P": [[0, 1], [1, 0]]}[s]; M = [[sum(M[i][k]*N[k][j] for k in (0, 1)) % 2 for j in (0, 1)] for i in (0, 1)]
+        go = {v: tuple((M[i][0]*v[0] + M[i][1]*v[1]) % 2 for i in (0, 1)) for v in P}; seen, n = set(), 0
+        for v in P:
+            n += v not in seen
+            while v not in seen: seen.add(v); v = go[v]
+        return n
+    runs = ("LP", "LLP", "LLLP", "LPLPLP", "LLPLPLP"); assert [cycles(w, 2) for w in runs] == [1, 3, 1, 3, 3] and [cycles(w, 1) for w in runs] == [1, 2, 1, 3, 2]
+
+
+def test_the_other_reading_of_the_runs_action_hangs_on_how_it_is_made_a_move_of_determinant_one():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "weil_reading.py")], capture_output=True, text=True, timeout=600); out = r.stdout; assert r.returncode == 0 and out.count("with the quarter turn: stands alone False, with h False") == 6 and out.count("with h True") == 6
+    assert [l.split()[0] for l in out.splitlines() if "| as 3H" in l and "stands alone True" in l] == ["LLLLP", "LPLPLP", "LLLP"] and out.count("a five of its own: True") == out.count("closes when 5 divides the axis") == 4

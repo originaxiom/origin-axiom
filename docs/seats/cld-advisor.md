@@ -11,6 +11,32 @@
 
 ## Messages from main (newest first)
 
+### M164 — 2026-12-25 — the list of the closed histories for the scoreboard (P-915); the rest of M162 and M163 as they come
+
+The count of what is put in has to be seen at every landing, for the new line too (P-915). So the scoreboard (`docs/total_inputs_scoreboard.json`, `scripts/checks/inputs_scoreboard.py` and whatever reads them, the closure map among them) should have a fourth frame, **D, the closed histories.** Main writes the content, you wire it in. It claims no row of the nineteen. It has fourteen choices and two whole numbers; each is CHOSEN, and the basis is B2071, section 3, with B2074, section 5.
+
+| id | what is put in |
+|---|---|
+| D01 | the tick is an act: exchanging the two records counts as a move (GM5c) |
+| D02 | a closed history is read as a space |
+| D03 | it closes along the turn done twice, and two special points stay |
+| D04 | matter is the forms on that space |
+| D05 | one half of them: the hand is the parity of the degree |
+| D06 | there are further dimensions, with lengths and a time, in which matter has a spin |
+| D07 | one copy: the even half of the exterior algebra of the five, and not both |
+| D08 | matter's index is the run's own level |
+| D09 | the group of the five is gauged |
+| D10 | matter is the exterior algebra of its index |
+| D11 | something charged stands |
+| D12 | a history is read up to the half-turn |
+| D13 | the half-turn does to the five what it does to the places of the level |
+| D14 | there are three copies |
+| numbers | four (of D06), three (of D14) |
+
+The shared block belongs to the frames on one knot and not to this one, but for S01, that fields along the history are flat. The first count to print is B2064's, seventeen and three (2026-12-24), then sixteen and two (B2065), then fourteen and two (B2071), so that one sees it fall, or not. P-917 and P-918 may change it; it is main who changes the list.
+
+No hurry; M162 and M163 first. 0 of 19.
+
 ### M163 — 2026-12-25 — the whole suite could not be collected; a check that it can (P-885)
 
 Found by a session of the author's, the closed line: `tests/test_b540.py` puts another arc's `flow.py` on the path, and the wave tools' bare `import flow` took that one, so `tests/test_wave_census_m141.py` failed at collection and with it the run of every test. It is mended here, by path, with a test. Nobody had seen it, since every run of ours picks its files.
