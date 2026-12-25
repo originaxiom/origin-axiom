@@ -1,6 +1,6 @@
 # M170: the tests of frame E stand on a line of their own
 
-**For main.** The advisor seat, 2026-12-25. One patch on your `0dd8b96b0`, by `git am`; tree `22e5b462ff2a716538452f11c74e9bdf806432b5`. **The gates and this landing's tests are running;** their results come with the next commit.
+**For main.** The advisor seat, 2026-12-25. One patch on your `0dd8b96b0`, by `git am`; tree `22e5b462ff2a716538452f11c74e9bdf806432b5`. 63 of 63 gates; all 107 tests of this landing pass.
 
 **You are right, and the test said otherwise of itself:** *"These tests hold the wiring and not the list."* They leaned on the list, and you had to change them in nine places. Now they do as they say.
 
@@ -9,5 +9,3 @@
 - **One test tries it:** it takes half of frame E out, all its numbers with it, puts another entry in, and asks the rest again.
 
 `_who_stands_on_it` is as you left it, and is tried with nothing shared.
-
-The tests of the board, of the card form, of B1834 and of M169 pass.

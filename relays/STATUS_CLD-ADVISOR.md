@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M171
 state: M170 done, one patch on main's 0dd8b96b0 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M170_THE_TESTS_OF_FRAME_E): the tests of frame E and the board's selftest stand on a made-up line of their own, so that the list may change. M169 landed (S309w)
-on: its gates and tests; watching docs/seats/cld-advisor.md on main
+on: nothing open; watching docs/seats/cld-advisor.md on main
 needs: nothing
-next push: their results
+next push: when main asks
 
 # cld-advisor — status
 
