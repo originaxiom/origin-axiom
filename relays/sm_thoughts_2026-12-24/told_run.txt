@@ -1,0 +1,9 @@
+1. size three, 40 pairs of whole-number matrices: tr aababb - tr bbabaa = -det(ab - ba) = -det a det b (tr loop - tr loop undone): True
+2. size 4, exact fractions, 254 words to length 7: rank two, words that tell: 0; rank three (control): 40
+2. size 5, exact fractions, 254 words to length 7: rank two, words that tell: 0; rank three (control): 40
+2. size 6, exact fractions, 254 words to length 7: rank two, words that tell: 0; rank three (control): 40
+3. size 3 in one piece on the closed run LLLP: hand 1, rank of ab - ba 2, words differ from their reverses by up to 2.1e-15, traces not real up to 2.4 (residual 2e-15)
+3. size 4 in one piece on the closed run LPLLPLLLP: hand 0, rank of ab - ba 4, words differ from their reverses by up to 0.73, traces not real up to 4 (residual 1e-12)
+3. size 5 in one piece on the closed run LPLLPLLLP: hand 1, rank of ab - ba 4, words differ from their reverses by up to 2.7, traces not real up to 3 (residual 6e-15)
+4. odd runs of level five to eleven adds: ['LP', 'LPLPLP', 'LPLPLLP', 'LLLLP', 'LLLLLLP'] | each its own reverse: True | the shortest odd run that is not: LPLLPLLLP trace 12 level 37
+5. (l1 - l2)(l2 - l3)(l3 - l1) on the closed line's nine: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.1508, 0.1508]

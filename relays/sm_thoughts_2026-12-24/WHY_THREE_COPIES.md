@@ -4,7 +4,7 @@ Thought, not banked. Checks: `order.py`, `order_run.txt`. No value is compared w
 
 ## In one sentence
 
-**Three is the least number of copies with which a history can be told from the same history run backwards.** With one or two, the two are the same for every state, and nothing that comes of the one could outweigh what comes of the other.
+**Three is the least number of copies with which a history can be told from the same history run backwards.** With one or two, the two are the same for every state, and nothing that comes of the one could outweigh what comes of the other. *(11:17 UTC: this holds for words, and for two masses on the copies. For a state that stands on a closed odd history three is not enough, and there is a proof: WHAT_HAS_TO_STAND.md.)*
 
 ## 1. What is exact
 
@@ -73,7 +73,7 @@ No count is given here, since one is out (M38). Main's seals of this morning are
 
 Let R be any odd run, done m times (m odd) and closed without an axis, and let matter be the forms with a direction. By B2076 there are three net waves. R tells them apart: it multiplies them by 1, by z and by the inverse of z, where z is a primitive m-th root of one (`ring_all.py`, `ring_all_run.txt`).
 
-- *For m = 3 they are 1, w and w w, one ring, whatever the run R is.* Section 6 had this for the tick only.
+- *For m = 3 they are 1, w and w w, one ring, whatever the run R is.* Section 6 had this for the tick only. *(sm3's M38 has since shown that the law keeps the three apart as one, the measure of distance itself, and two. The run multiplies the one by 1 and the two by z and its inverse. So they are a ring of three numbers, and only on the flat history can they be chosen as three alike.)*
 - *For no other m do the three make a ring.* For m = 1 nothing passes them round.
 - The kind (2, 3) does the same. Plain copies stay where they are for every m.
 
