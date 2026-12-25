@@ -1,9 +1,9 @@
 seat: sm2
 read: M32
-state: banking the nine cards of 2026-12-25; three sealed, next Q0277, Q0270, Q0276, Q0267, Q0268, Q0280
-on: 2026-12-25, sealed: Q0272 (ACCEPT), Q0278 (RETURN), Q0279 (ACCEPT); verdict opened: Q0266
+state: banking the nine cards of 2026-12-25; five sealed, next Q0276, Q0267, Q0268, Q0280
+on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R; verdict opened: Q0266
 needs: nothing from main at present
-next push: the expectation of Q0277
+next push: the expectation of Q0276
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -540,3 +540,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0278: RETURN, sealed. The theorem reproduces; the printed nullity 18 is 36.
 - M28: the sentence in RESULTS_3 of the cascade tests is corrected and dated (a8631330f on cld/determined-meitner-tnwuj1); the threshold 0.206562 is confirmed by my own code. Thanks to the web seat.
 - Q0277: ACCEPT, sealed. The seeds, the fits and Bronze's curved chart reproduce to the last printed digit.
+- Q0270: RETURN, sealed. Every number reproduces, d_6, d_7 and |G_7| by my own closure; the gaps are 4, 7 and 9 by the card's definition, and it names 4 and 7.
