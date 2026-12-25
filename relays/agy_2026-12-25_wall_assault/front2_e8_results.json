@@ -1,0 +1,1733 @@
+{
+  "front": "Front 2 \u2014 Pure-E_8 Non-Abelian Closed-Crystal Anomaly Census & Weil W_p",
+  "part_2a_e8_root_system": {
+    "cartan_det": 1,
+    "kac_marks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      4,
+      2,
+      3
+    ],
+    "maximal_branchings": {
+      "SU3_E6": {
+        "(1,78)_roots": 72,
+        "(3,27)": 81,
+        "(3bar,27bar)": 81,
+        "(8,1)_roots": 6
+      },
+      "SU4_Spin10": {
+        "(1,45)_roots": 40,
+        "(15,1)_roots": 12,
+        "(4,16)": 64,
+        "(4bar,16bar)": 64,
+        "(6,10)": 60
+      },
+      "SU5_SU5": {
+        "(1,24)_roots": 20,
+        "(10,5bar)": 50,
+        "(10bar,5)": 50,
+        "(24,1)_roots": 20,
+        "(5,10)": 50,
+        "(5bar,10bar)": 50
+      }
+    },
+    "n_roots": 240
+  },
+  "part_2b_kac_closed_orbifold_e8_census": {
+    "haar_u8_e8_gram_diff": 1.7763568394002505e-14,
+    "kac_classification_by_order": {
+      "order_2": {
+        "classes": [
+          {
+            "all_factors_including_u1_anomaly_free": true,
+            "complex_chiral_total_dim": 0,
+            "complex_sectors": [],
+            "dim_g0": 120,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 128,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": -8,
+            "unbroken_algebra": "SO(16)"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": true,
+            "complex_chiral_total_dim": 0,
+            "complex_sectors": [],
+            "dim_g0": 136,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 112,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 24,
+            "unbroken_algebra": "E7 x SU(2)"
+          }
+        ],
+        "n_chiral_including_u1_af": 0,
+        "n_chiral_simple_nonabelian_cubic_af": 0,
+        "n_classes_with_genuinely_chiral_semisimple_matter": 0,
+        "n_distinct_classes": 2,
+        "n_kac_tuples": 2,
+        "order_m": 2
+      },
+      "order_3": {
+        "classes": [
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 84,
+            "complex_sectors": [
+              {
+                "dim": 84,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(9)": 22.44994432
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 0.0
+              }
+            ],
+            "dim_g0": 80,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "real_minus1_dim": 0,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": -4,
+            "unbroken_algebra": "SU(9)"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 81,
+            "complex_sectors": [
+              {
+                "dim": 81,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "E6": 0.0,
+                  "SU(3)": 22.04540769
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 0.0
+              }
+            ],
+            "dim_g0": 86,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 0,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 5,
+            "unbroken_algebra": "E6 x SU(3)"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 78,
+            "complex_sectors": [
+              {
+                "dim": 78,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(14)": 0.0
+                },
+                "u1_cubic_frob_norm": 6.0,
+                "u1_tr_Q_l2_norm": 18.0
+              }
+            ],
+            "dim_g0": 92,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 0,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 14,
+            "unbroken_algebra": "SO(14) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 57,
+            "complex_sectors": [
+              {
+                "dim": 57,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "E7": 0.0
+                },
+                "u1_cubic_frob_norm": 16.97056275,
+                "u1_tr_Q_l2_norm": 38.18376618
+              }
+            ],
+            "dim_g0": 134,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 0,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 77,
+            "unbroken_algebra": "E7 x U(1)^1"
+          }
+        ],
+        "n_chiral_including_u1_af": 0,
+        "n_chiral_simple_nonabelian_cubic_af": 1,
+        "n_classes_with_genuinely_chiral_semisimple_matter": 3,
+        "n_distinct_classes": 4,
+        "n_kac_tuples": 4,
+        "order_m": 3
+      },
+      "order_4": {
+        "classes": [
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 56,
+            "complex_sectors": [
+              {
+                "dim": 56,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(2)": 0.0,
+                  "SU(8)": 18.33030278
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 0.0
+              }
+            ],
+            "dim_g0": 66,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "real_minus1_dim": 70,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": -4,
+            "unbroken_algebra": "SU(8) x SU(2)"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 64,
+            "complex_sectors": [
+              {
+                "dim": 64,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(10)": 0.0,
+                  "SU(4)": 19.59591794
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 0.0
+              }
+            ],
+            "dim_g0": 60,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 60,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 0,
+            "unbroken_algebra": "SO(10) x SU(4)"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 56,
+            "complex_sectors": [
+              {
+                "dim": 56,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(12)": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 2.82842712,
+                "u1_tr_Q_l2_norm": 5.65685425
+              }
+            ],
+            "dim_g0": 70,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 66,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 4,
+            "unbroken_algebra": "SO(12) x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 64,
+            "complex_sectors": [
+              {
+                "dim": 64,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(8)": 9.16515139
+                },
+                "u1_cubic_frob_norm": 7.07106781,
+                "u1_tr_Q_l2_norm": 11.3137085
+              }
+            ],
+            "dim_g0": 64,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "real_minus1_dim": 56,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 8,
+            "unbroken_algebra": "SU(8) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 56,
+            "complex_sectors": [
+              {
+                "dim": 56,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "E6": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 19.59591794
+              }
+            ],
+            "dim_g0": 82,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 54,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 28,
+            "unbroken_algebra": "E6 x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 64,
+            "complex_sectors": [
+              {
+                "dim": 64,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(14)": 0.0
+                },
+                "u1_cubic_frob_norm": 8.0,
+                "u1_tr_Q_l2_norm": 32.0
+              }
+            ],
+            "dim_g0": 92,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 28,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 64,
+            "unbroken_algebra": "SO(14) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 56,
+            "complex_sectors": [
+              {
+                "dim": 56,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "E7": 0.0
+                },
+                "u1_cubic_frob_norm": 19.79898987,
+                "u1_tr_Q_l2_norm": 39.59797975
+              }
+            ],
+            "dim_g0": 134,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 2,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 132,
+            "unbroken_algebra": "E7 x U(1)^1"
+          }
+        ],
+        "n_chiral_including_u1_af": 0,
+        "n_chiral_simple_nonabelian_cubic_af": 2,
+        "n_classes_with_genuinely_chiral_semisimple_matter": 5,
+        "n_distinct_classes": 7,
+        "n_kac_tuples": 7,
+        "order_m": 4
+      },
+      "order_6": {
+        "classes": [
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 57,
+            "complex_sectors": [
+              {
+                "dim": 29,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(8)": 9.16515139
+                },
+                "u1_cubic_frob_norm": 7.07106781,
+                "u1_tr_Q_l2_norm": 18.38477631
+              },
+              {
+                "dim": 28,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(8)": 9.16515139
+                },
+                "u1_cubic_frob_norm": 9.89949494,
+                "u1_tr_Q_l2_norm": 19.79898987
+              }
+            ],
+            "dim_g0": 64,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "real_minus1_dim": 70,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": -5,
+            "unbroken_algebra": "SU(8) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 81,
+            "complex_sectors": [
+              {
+                "dim": 36,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(2)": 0.0,
+                  "SU(3)": 9.79795897,
+                  "SU(6)": 10.95445115
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 0.0
+              },
+              {
+                "dim": 45,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(2)": 0.0,
+                  "SU(3)": 12.24744871,
+                  "SU(6)": 10.95445115
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 0.0
+              }
+            ],
+            "dim_g0": 46,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 40,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": -3,
+            "unbroken_algebra": "SU(6) x SU(3) x SU(2)"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 78,
+            "complex_sectors": [
+              {
+                "dim": 40,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(8)": 0.0,
+                  "SU(4)": 9.79795897
+                },
+                "u1_cubic_frob_norm": 4.0,
+                "u1_tr_Q_l2_norm": 8.0
+              },
+              {
+                "dim": 38,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(8)": 0.0,
+                  "SU(4)": 9.79795897
+                },
+                "u1_cubic_frob_norm": 2.0,
+                "u1_tr_Q_l2_norm": 10.0
+              }
+            ],
+            "dim_g0": 44,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 48,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": -2,
+            "unbroken_algebra": "SO(8) x SU(4) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 84,
+            "complex_sectors": [
+              {
+                "dim": 38,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(3)": 4.89897949,
+                  "SU(6)": 5.47722558
+                },
+                "u1_cubic_frob_norm": 0.70710678,
+                "u1_tr_Q_l2_norm": 1.41421356
+              },
+              {
+                "dim": 46,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(3)": 12.24744871,
+                  "SU(6)": 10.95445115
+                },
+                "u1_cubic_frob_norm": 2.82842712,
+                "u1_tr_Q_l2_norm": 1.41421356
+              }
+            ],
+            "dim_g0": 44,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "real_minus1_dim": 36,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 0,
+            "unbroken_algebra": "SU(6) x SU(3) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 57,
+            "complex_sectors": [
+              {
+                "dim": 24,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(12)": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 8.48528137,
+                "u1_tr_Q_l2_norm": 16.97056275
+              },
+              {
+                "dim": 33,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(12)": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 8.48528137,
+                "u1_tr_Q_l2_norm": 21.21320344
+              }
+            ],
+            "dim_g0": 70,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            "real_minus1_dim": 64,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": -3,
+            "unbroken_algebra": "SO(12) x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 81,
+            "complex_sectors": [
+              {
+                "dim": 42,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(2)_1": 0.0,
+                  "SU(2)_2": 0.0,
+                  "SU(6)": 3.65148372
+                },
+                "u1_cubic_frob_norm": 4.4907312,
+                "u1_tr_Q_l2_norm": 2.44948974
+              },
+              {
+                "dim": 39,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(2)_1": 0.0,
+                  "SU(2)_2": 0.0,
+                  "SU(6)": 3.65148372
+                },
+                "u1_cubic_frob_norm": 6.53197265,
+                "u1_tr_Q_l2_norm": 2.44948974
+              }
+            ],
+            "dim_g0": 42,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "real_minus1_dim": 44,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 1,
+            "unbroken_algebra": "SU(6) x SU(2) x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 78,
+            "complex_sectors": [
+              {
+                "dim": 36,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(10)": 0.0,
+                  "SU(2)_1": 0.0,
+                  "SU(2)_2": 0.0
+                },
+                "u1_cubic_frob_norm": 0.0,
+                "u1_tr_Q_l2_norm": 12.0
+              },
+              {
+                "dim": 42,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(10)": 0.0,
+                  "SU(2)_1": 0.0,
+                  "SU(2)_2": 0.0
+                },
+                "u1_cubic_frob_norm": 6.0,
+                "u1_tr_Q_l2_norm": 6.0
+              }
+            ],
+            "dim_g0": 52,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 40,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 6,
+            "unbroken_algebra": "SO(10) x SU(2) x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 57,
+            "complex_sectors": [
+              {
+                "dim": 32,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(12)": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 11.3137085,
+                "u1_tr_Q_l2_norm": 22.627417
+              },
+              {
+                "dim": 25,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(12)": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 5.65685425,
+                "u1_tr_Q_l2_norm": 15.55634919
+              }
+            ],
+            "dim_g0": 70,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 64,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 13,
+            "unbroken_algebra": "SO(12) x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 78,
+            "complex_sectors": [
+              {
+                "dim": 35,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(7)": 6.21059003
+                },
+                "u1_cubic_frob_norm": 10.69044968,
+                "u1_tr_Q_l2_norm": 7.48331477
+              },
+              {
+                "dim": 43,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(7)": 6.21059003
+                },
+                "u1_cubic_frob_norm": 4.27617987,
+                "u1_tr_Q_l2_norm": 11.3137085
+              }
+            ],
+            "dim_g0": 50,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "real_minus1_dim": 42,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 0,
+            "unbroken_algebra": "SU(7) x U(1)^2"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 84,
+            "complex_sectors": [
+              {
+                "dim": 44,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(4)": 11.02270384,
+                  "SU(5)": 6.19677335
+                },
+                "u1_cubic_frob_norm": 5.14295635,
+                "u1_tr_Q_l2_norm": 4.47213595
+              },
+              {
+                "dim": 40,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(4)": 0.0,
+                  "SU(5)": 7.74596669
+                },
+                "u1_cubic_frob_norm": 4.47213595,
+                "u1_tr_Q_l2_norm": 4.47213595
+              }
+            ],
+            "dim_g0": 40,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 40,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 4,
+            "unbroken_algebra": "SU(5) x SU(4) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 81,
+            "complex_sectors": [
+              {
+                "dim": 38,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(10)": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 9.02773504,
+                "u1_tr_Q_l2_norm": 6.164414
+              },
+              {
+                "dim": 43,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(10)": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 6.63324958,
+                "u1_tr_Q_l2_norm": 6.164414
+              }
+            ],
+            "dim_g0": 50,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 36,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 9,
+            "unbroken_algebra": "SO(10) x SU(2) x U(1)^2"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 78,
+            "complex_sectors": [
+              {
+                "dim": 43,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(7)": 2.07019668
+                },
+                "u1_cubic_frob_norm": 7.55928946,
+                "u1_tr_Q_l2_norm": 13.56465997
+              },
+              {
+                "dim": 35,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(7)": 2.07019668
+                },
+                "u1_cubic_frob_norm": 12.37509019,
+                "u1_tr_Q_l2_norm": 10.58300524
+              }
+            ],
+            "dim_g0": 50,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "real_minus1_dim": 42,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 16,
+            "unbroken_algebra": "SU(7) x U(1)^2"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 57,
+            "complex_sectors": [
+              {
+                "dim": 29,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "E6": 0.0
+                },
+                "u1_cubic_frob_norm": 13.26649916,
+                "u1_tr_Q_l2_norm": 20.83266666
+              },
+              {
+                "dim": 28,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "E6": 0.0
+                },
+                "u1_cubic_frob_norm": 14.96662955,
+                "u1_tr_Q_l2_norm": 22.09072203
+              }
+            ],
+            "dim_g0": 80,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 54,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 27,
+            "unbroken_algebra": "E6 x U(1)^2"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 84,
+            "complex_sectors": [
+              {
+                "dim": 42,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(2)": 0.0,
+                  "SU(7)": 12.42118007
+                },
+                "u1_cubic_frob_norm": 0.80178373,
+                "u1_tr_Q_l2_norm": 11.22497216
+              },
+              {
+                "dim": 42,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(2)": 0.0,
+                  "SU(7)": 6.21059003
+                },
+                "u1_cubic_frob_norm": 3.2071349,
+                "u1_tr_Q_l2_norm": 11.22497216
+              }
+            ],
+            "dim_g0": 52,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "real_minus1_dim": 28,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 24,
+            "unbroken_algebra": "SU(7) x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 81,
+            "complex_sectors": [
+              {
+                "dim": 48,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(10)": 0.0,
+                  "SU(3)": 13.06394529
+                },
+                "u1_cubic_frob_norm": 1.15470054,
+                "u1_tr_Q_l2_norm": 13.85640646
+              },
+              {
+                "dim": 33,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(10)": 0.0,
+                  "SU(3)": 8.98146239
+                },
+                "u1_cubic_frob_norm": 1.15470054,
+                "u1_tr_Q_l2_norm": 13.85640646
+              }
+            ],
+            "dim_g0": 54,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              2,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 32,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 37,
+            "unbroken_algebra": "SO(10) x SU(3) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 78,
+            "complex_sectors": [
+              {
+                "dim": 44,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(12)": 0.0
+                },
+                "u1_cubic_frob_norm": 13.26649916,
+                "u1_tr_Q_l2_norm": 16.4924225
+              },
+              {
+                "dim": 34,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(12)": 0.0
+                },
+                "u1_cubic_frob_norm": 8.94427191,
+                "u1_tr_Q_l2_norm": 21.26029163
+              }
+            ],
+            "dim_g0": 68,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 24,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 54,
+            "unbroken_algebra": "SO(12) x U(1)^2"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 84,
+            "complex_sectors": [
+              {
+                "dim": 56,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(8)": 11.45643924
+                },
+                "u1_cubic_frob_norm": 2.47487373,
+                "u1_tr_Q_l2_norm": 19.79898987
+              },
+              {
+                "dim": 28,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SU(8)": 9.16515139
+                },
+                "u1_cubic_frob_norm": 9.89949494,
+                "u1_tr_Q_l2_norm": 19.79898987
+              }
+            ],
+            "dim_g0": 64,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "real_minus1_dim": 16,
+            "simple_nonabelian_factors_cubic_anomaly_free": false,
+            "tr_g_on_248": 76,
+            "unbroken_algebra": "SU(8) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 81,
+            "complex_sectors": [
+              {
+                "dim": 54,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "E6": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 3.67423461,
+                "u1_tr_Q_l2_norm": 22.04540769
+              },
+              {
+                "dim": 27,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "E6": 0.0,
+                  "SU(2)": 0.0
+                },
+                "u1_cubic_frob_norm": 14.69693846,
+                "u1_tr_Q_l2_norm": 22.04540769
+              }
+            ],
+            "dim_g0": 82,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              3,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 4,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 105,
+            "unbroken_algebra": "E6 x SU(2) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 78,
+            "complex_sectors": [
+              {
+                "dim": 64,
+                "genuinely_chiral_under_semisimple_g0": true,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(14)": 0.0
+                },
+                "u1_cubic_frob_norm": 8.0,
+                "u1_tr_Q_l2_norm": 32.0
+              },
+              {
+                "dim": 14,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "SO(14)": 0.0
+                },
+                "u1_cubic_frob_norm": 14.0,
+                "u1_tr_Q_l2_norm": 14.0
+              }
+            ],
+            "dim_g0": 92,
+            "has_genuinely_chiral_semisimple_sector": true,
+            "kac_tuple": [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "real_minus1_dim": 0,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 142,
+            "unbroken_algebra": "SO(14) x U(1)^1"
+          },
+          {
+            "all_factors_including_u1_anomaly_free": false,
+            "complex_chiral_total_dim": 57,
+            "complex_sectors": [
+              {
+                "dim": 56,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 1,
+                "simple_factor_cubic_frob_norm": {
+                  "E7": 0.0
+                },
+                "u1_cubic_frob_norm": 19.79898987,
+                "u1_tr_Q_l2_norm": 39.59797975
+              },
+              {
+                "dim": 1,
+                "genuinely_chiral_under_semisimple_g0": false,
+                "k": 2,
+                "simple_factor_cubic_frob_norm": {
+                  "E7": 0.0
+                },
+                "u1_cubic_frob_norm": 2.82842712,
+                "u1_tr_Q_l2_norm": 1.41421356
+              }
+            ],
+            "dim_g0": 134,
+            "has_genuinely_chiral_semisimple_sector": false,
+            "kac_tuple": [
+              4,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "real_minus1_dim": 0,
+            "simple_nonabelian_factors_cubic_anomaly_free": true,
+            "tr_g_on_248": 189,
+            "unbroken_algebra": "E7 x U(1)^1"
+          }
+        ],
+        "n_chiral_including_u1_af": 0,
+        "n_chiral_simple_nonabelian_cubic_af": 5,
+        "n_classes_with_genuinely_chiral_semisimple_matter": 16,
+        "n_distinct_classes": 20,
+        "n_kac_tuples": 20,
+        "order_m": 6
+      }
+    },
+    "pa3_crystal": {
+      "element_orders_mod_Z3": {
+        "1": 1,
+        "2": 7,
+        "3": 8,
+        "6": 8
+      },
+      "global_C6_hom_pairs_verified": 576,
+      "n_orbits": 2,
+      "orbit_order6_C6_images": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "orbit_sizes": [
+        4,
+        4
+      ],
+      "orbits": [
+        [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.0,
+            0.5
+          ],
+          [
+            0.5,
+            0.5,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            0.5,
+            0.0
+          ],
+          [
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ]
+      ],
+      "order6_fixed_points_in_T3": 8,
+      "point_group_order": 24
+    }
+  },
+  "part_2c_weil_representations": [
+    {
+      "dim_even": 2,
+      "dim_odd": 1,
+      "err_S4_eq_I": 2.6021253050433657e-15,
+      "err_ST3_eq_S2": 1.001070384360763e-15,
+      "err_unitary_S": 4.441099672886014e-16,
+      "haar_Up_scrambling_diff": 3.3306690738754696e-16,
+      "prime_p": 3,
+      "tr_W_minus_I": -1.0,
+      "unturned_run_checks": [
+        {
+          "H_word": "FFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.15470054,
+          "p_divides_tr_H": false,
+          "tr_H": 4
+        },
+        {
+          "H_word": "LLLLFFF",
+          "abs_tr_W": 3.0,
+          "dist_to_I_p": 0.0,
+          "p_divides_tr_H": true,
+          "tr_H": 12
+        },
+        {
+          "H_word": "LLFLLFLLF",
+          "abs_tr_W": 3.0,
+          "dist_to_I_p": 0.0,
+          "p_divides_tr_H": true,
+          "tr_H": 36
+        },
+        {
+          "H_word": "LLFFLFLFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.15470054,
+          "p_divides_tr_H": false,
+          "tr_H": 44
+        },
+        {
+          "H_word": "LFFLFFFFF",
+          "abs_tr_W": 3.0,
+          "dist_to_I_p": 0.0,
+          "p_divides_tr_H": true,
+          "tr_H": 60
+        },
+        {
+          "H_word": "FFFFFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.15470054,
+          "p_divides_tr_H": false,
+          "tr_H": 76
+        }
+      ]
+    },
+    {
+      "dim_even": 3,
+      "dim_odd": 2,
+      "err_S4_eq_I": 5.479060187036246e-16,
+      "err_ST3_eq_S2": 2.59601596841338e-16,
+      "err_unitary_S": 2.2232584718616916e-16,
+      "haar_Up_scrambling_diff": 1.047382306668854e-15,
+      "prime_p": 5,
+      "tr_W_minus_I": 1.0,
+      "unturned_run_checks": [
+        {
+          "H_word": "FFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 0.96104464,
+          "p_divides_tr_H": false,
+          "tr_H": 4
+        },
+        {
+          "H_word": "LLLLFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.4472136,
+          "p_divides_tr_H": false,
+          "tr_H": 12
+        },
+        {
+          "H_word": "LLFLLFLLF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.0,
+          "p_divides_tr_H": false,
+          "tr_H": 36
+        },
+        {
+          "H_word": "LLFFLFLFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.0,
+          "p_divides_tr_H": false,
+          "tr_H": 44
+        },
+        {
+          "H_word": "LFFLFFFFF",
+          "abs_tr_W": 5.0,
+          "dist_to_I_p": 0.0,
+          "p_divides_tr_H": true,
+          "tr_H": 60
+        },
+        {
+          "H_word": "FFFFFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.4472136,
+          "p_divides_tr_H": false,
+          "tr_H": 76
+        }
+      ]
+    },
+    {
+      "dim_even": 4,
+      "dim_odd": 3,
+      "err_S4_eq_I": 1.7772239894833365e-15,
+      "err_ST3_eq_S2": 1.1643341981219687e-15,
+      "err_unitary_S": 8.881784197001252e-16,
+      "haar_Up_scrambling_diff": 1.2412670766236366e-15,
+      "prime_p": 7,
+      "tr_W_minus_I": -1.0,
+      "unturned_run_checks": [
+        {
+          "H_word": "FFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.21278292,
+          "p_divides_tr_H": false,
+          "tr_H": 4
+        },
+        {
+          "H_word": "LLLLFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.21278292,
+          "p_divides_tr_H": false,
+          "tr_H": 12
+        },
+        {
+          "H_word": "LLFLLFLLF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.21278292,
+          "p_divides_tr_H": false,
+          "tr_H": 36
+        },
+        {
+          "H_word": "LLFFLFLFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.21278292,
+          "p_divides_tr_H": false,
+          "tr_H": 44
+        },
+        {
+          "H_word": "LFFLFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.21278292,
+          "p_divides_tr_H": false,
+          "tr_H": 60
+        },
+        {
+          "H_word": "FFFFFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.21278292,
+          "p_divides_tr_H": false,
+          "tr_H": 76
+        }
+      ]
+    },
+    {
+      "dim_even": 6,
+      "dim_odd": 5,
+      "err_S4_eq_I": 1.3915081563465035e-15,
+      "err_ST3_eq_S2": 4.965068306494546e-16,
+      "err_unitary_S": 4.440892098500626e-16,
+      "haar_Up_scrambling_diff": 1.3732700395566711e-15,
+      "prime_p": 11,
+      "tr_W_minus_I": -1.0,
+      "unturned_run_checks": [
+        {
+          "H_word": "FFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.28040534,
+          "p_divides_tr_H": false,
+          "tr_H": 4
+        },
+        {
+          "H_word": "LLLLFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.28040534,
+          "p_divides_tr_H": false,
+          "tr_H": 12
+        },
+        {
+          "H_word": "LLFLLFLLF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.28040534,
+          "p_divides_tr_H": false,
+          "tr_H": 36
+        },
+        {
+          "H_word": "LLFFLFLFF",
+          "abs_tr_W": 11.0,
+          "dist_to_I_p": 0.0,
+          "p_divides_tr_H": true,
+          "tr_H": 44
+        },
+        {
+          "H_word": "LFFLFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.28040534,
+          "p_divides_tr_H": false,
+          "tr_H": 60
+        },
+        {
+          "H_word": "FFFFFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.28040534,
+          "p_divides_tr_H": false,
+          "tr_H": 76
+        }
+      ]
+    },
+    {
+      "dim_even": 7,
+      "dim_odd": 6,
+      "err_S4_eq_I": 2.1306672207378323e-15,
+      "err_ST3_eq_S2": 1.0755285551056204e-15,
+      "err_unitary_S": 6.661338147750939e-16,
+      "haar_Up_scrambling_diff": 1.1957467920563633e-15,
+      "prime_p": 13,
+      "tr_W_minus_I": 1.0,
+      "unturned_run_checks": [
+        {
+          "H_word": "FFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.12854884,
+          "p_divides_tr_H": false,
+          "tr_H": 4
+        },
+        {
+          "H_word": "LLLLFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.12854884,
+          "p_divides_tr_H": false,
+          "tr_H": 12
+        },
+        {
+          "H_word": "LLFLLFLLF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.2773501,
+          "p_divides_tr_H": false,
+          "tr_H": 36
+        },
+        {
+          "H_word": "LLFFLFLFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.12854884,
+          "p_divides_tr_H": false,
+          "tr_H": 44
+        },
+        {
+          "H_word": "LFFLFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.2773501,
+          "p_divides_tr_H": false,
+          "tr_H": 60
+        },
+        {
+          "H_word": "FFFFFFFFF",
+          "abs_tr_W": 1.0,
+          "dist_to_I_p": 1.2773501,
+          "p_divides_tr_H": false,
+          "tr_H": 76
+        }
+      ]
+    }
+  ],
+  "score": "0 of 19"
+}

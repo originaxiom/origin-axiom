@@ -1,0 +1,65 @@
+{
+  "countercheck": "Wall Assault Disjoint Countercheck (Fronts 1, 2, 3)",
+  "discrepancies": 0,
+  "front1_independent": {
+    "bieberbach_verified": 6,
+    "fox_snf_prime_covers_verified": 4,
+    "haar_u2_actual_T_H1_diff": 1.1102230246251565e-15,
+    "haar_u2_hw_diff": 2.5109527807189087e-16,
+    "hw_noninv_RT_checked": 6,
+    "hw_s3_surjections_independently_built": 18,
+    "snappy_lff_b1": {
+      "p_3": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "p_5": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        4
+      ]
+    },
+    "t3_configs_verified": 16,
+    "unturned_checked": 13
+  },
+  "front2_independent": {
+    "e8_roots_verified": 240,
+    "haar_u8_diff": 1.0658141036401503e-14,
+    "haar_weil_max_diff": 2.78401838085272e-15,
+    "o6_so10su3u1_frob_su3": 13.063945,
+    "order6_shift_vectors_verified": 3,
+    "pa3_576_pairs_verified": 576,
+    "pa3_global_C6_orbits": [
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "pa3_ord6_pts_found": 8,
+    "so10_cubic_frob": 0.0,
+    "weil_bfs_primes": [
+      3,
+      5
+    ],
+    "weil_primes_independently_built": 5
+  },
+  "front3_independent": {
+    "connected_E_T4_orbit_size": 8,
+    "golden_phi": 1.618034,
+    "haar_u2_diff": 6.661338147750939e-16,
+    "haar_u4_diff": 2.010699415441723e-15,
+    "plastic_mahler": 1.324718,
+    "t4_f4_ties_verified": 24
+  },
+  "mismatches": [],
+  "score": "0 of 19"
+}

@@ -1,0 +1,1557 @@
+{
+  "front": "Front 3 \u2014 M59 / P-907 Bare Comparison, All 24 T_4 Ties (len <= 6), and QHC-8 State Sums",
+  "results": {
+    "all_24_t4_tie_classes": [
+      {
+        "alexander_poly": "t^2 - t + 1",
+        "coeffs_low_to_high": [
+          1,
+          -1,
+          1
+        ],
+        "degree": 2,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": true,
+        "length": 2,
+        "mahler_measure": 1.0,
+        "orbit_size": 2,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 48,
+            "total": 60,
+            "weight_per_elem": 4.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 60,
+            "total": 72,
+            "weight_per_elem": 5.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 24,
+            "total": 30,
+            "weight_per_elem": 4.0
+          },
+          "R3_ord3": {
+            "non_trivial": 6,
+            "total": 9,
+            "weight_per_elem": 2.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "ab",
+        "spectral_radius": 1.0,
+        "topological_entropy_ln_M": 0.0
+      },
+      {
+        "alexander_poly": "t^2 - t - 1",
+        "coeffs_low_to_high": [
+          -1,
+          -1,
+          1
+        ],
+        "degree": 2,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 3,
+        "mahler_measure": 1.618034,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaB",
+        "spectral_radius": 1.618034,
+        "topological_entropy_ln_M": 0.481212
+      },
+      {
+        "alexander_poly": "t^4 - t^2 + 1",
+        "coeffs_low_to_high": [
+          1,
+          0,
+          -1,
+          0,
+          1
+        ],
+        "degree": 4,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": true,
+        "length": 4,
+        "mahler_measure": 1.0,
+        "orbit_size": 2,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 60,
+            "total": 72,
+            "weight_per_elem": 5.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aabb",
+        "spectral_radius": 1.0,
+        "topological_entropy_ln_M": 0.0
+      },
+      {
+        "alexander_poly": "t^2 - 3t + 1",
+        "coeffs_low_to_high": [
+          1,
+          -3,
+          1
+        ],
+        "degree": 2,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": true,
+        "length": 4,
+        "mahler_measure": 2.618034,
+        "orbit_size": 2,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBAb",
+        "spectral_radius": 2.618034,
+        "topological_entropy_ln_M": 0.962424
+      },
+      {
+        "alexander_poly": "t^5 - t^4 + 1",
+        "coeffs_low_to_high": [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "degree": 5,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 5,
+        "mahler_measure": 1.409872,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaaab",
+        "spectral_radius": 1.18738,
+        "topological_entropy_ln_M": 0.343499
+      },
+      {
+        "alexander_poly": "t^4 - 2t^3 + t^2 - 1",
+        "coeffs_low_to_high": [
+          -1,
+          0,
+          1,
+          -2,
+          1
+        ],
+        "degree": 4,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 5,
+        "mahler_measure": 1.618034,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 48,
+            "total": 60,
+            "weight_per_elem": 4.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 60,
+            "total": 72,
+            "weight_per_elem": 5.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 24,
+            "total": 30,
+            "weight_per_elem": 4.0
+          },
+          "R3_ord3": {
+            "non_trivial": 6,
+            "total": 9,
+            "weight_per_elem": 2.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aabaB",
+        "spectral_radius": 1.618034,
+        "topological_entropy_ln_M": 0.481212
+      },
+      {
+        "alexander_poly": "t^3 - t^2 - t + 2",
+        "coeffs_low_to_high": [
+          2,
+          -1,
+          -1,
+          1
+        ],
+        "degree": 3,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 5,
+        "mahler_measure": 2.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBaab",
+        "spectral_radius": 1.288009,
+        "topological_entropy_ln_M": 0.693147
+      },
+      {
+        "alexander_poly": "t^5 - t^4 - 1",
+        "coeffs_low_to_high": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "degree": 5,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 1.324718,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 48,
+            "total": 60,
+            "weight_per_elem": 4.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 6,
+            "total": 9,
+            "weight_per_elem": 2.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaaaaB",
+        "spectral_radius": 1.324718,
+        "topological_entropy_ln_M": 0.2812
+      },
+      {
+        "alexander_poly": "t^4 - t^2 - 1",
+        "coeffs_low_to_high": [
+          -1,
+          0,
+          -1,
+          0,
+          1
+        ],
+        "degree": 4,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 1.618034,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaaaBB",
+        "spectral_radius": 1.27202,
+        "topological_entropy_ln_M": 0.481212
+      },
+      {
+        "alexander_poly": "t^6 - t^5 + t^4 - t^3 + 1",
+        "coeffs_low_to_high": [
+          1,
+          0,
+          0,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "degree": 6,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 1.596976,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaabab",
+        "spectral_radius": 1.175421,
+        "topological_entropy_ln_M": 0.468112
+      },
+      {
+        "alexander_poly": "t^4 - 2t^3 + t^2 + 1",
+        "coeffs_low_to_high": [
+          1,
+          0,
+          1,
+          -2,
+          1
+        ],
+        "degree": 4,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 2.081019,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaabAB",
+        "spectral_radius": 1.442574,
+        "topological_entropy_ln_M": 0.732858
+      },
+      {
+        "alexander_poly": "t^4 - 2t^3 + t^2 + 1",
+        "coeffs_low_to_high": [
+          1,
+          0,
+          1,
+          -2,
+          1
+        ],
+        "degree": 4,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 2.081019,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaaBab",
+        "spectral_radius": 1.442574,
+        "topological_entropy_ln_M": 0.732858
+      },
+      {
+        "alexander_poly": "t^3 - t^2 + t - 2",
+        "coeffs_low_to_high": [
+          -2,
+          1,
+          -1,
+          1
+        ],
+        "degree": 3,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 2.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aaaBAB",
+        "spectral_radius": 1.35321,
+        "topological_entropy_ln_M": 0.693147
+      },
+      {
+        "alexander_poly": "t^6 - t^4 + t^3 - t^2 + 1",
+        "coeffs_low_to_high": [
+          1,
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          1
+        ],
+        "degree": 6,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": true,
+        "length": 6,
+        "mahler_measure": 1.401268,
+        "orbit_size": 2,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aababb",
+        "spectral_radius": 1.401268,
+        "topological_entropy_ln_M": 0.337378
+      },
+      {
+        "alexander_poly": "t^3 - t^2 - t + 2",
+        "coeffs_low_to_high": [
+          2,
+          -1,
+          -1,
+          1
+        ],
+        "degree": 3,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 2.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aabAAB",
+        "spectral_radius": 1.288009,
+        "topological_entropy_ln_M": 0.693147
+      },
+      {
+        "alexander_poly": "t^2 + t - 3",
+        "coeffs_low_to_high": [
+          -3,
+          1,
+          1
+        ],
+        "degree": 2,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 3.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 48,
+            "total": 60,
+            "weight_per_elem": 4.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 24,
+            "total": 30,
+            "weight_per_elem": 4.0
+          },
+          "R3_ord3": {
+            "non_trivial": 6,
+            "total": 9,
+            "weight_per_elem": 2.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBaaBB",
+        "spectral_radius": 2.302776,
+        "topological_entropy_ln_M": 1.098612
+      },
+      {
+        "alexander_poly": "t^4 - t^3 + t^2 - 2t + 2",
+        "coeffs_low_to_high": [
+          2,
+          -2,
+          1,
+          -1,
+          1
+        ],
+        "degree": 4,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 2.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBabab",
+        "spectral_radius": 1.27476,
+        "topological_entropy_ln_M": 0.693147
+      },
+      {
+        "alexander_poly": "2t^3 - 3t^2 + t - 1",
+        "coeffs_low_to_high": [
+          -1,
+          1,
+          -3,
+          2
+        ],
+        "degree": 3,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 2.796322,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "abaBaB",
+        "spectral_radius": 1.398161,
+        "topological_entropy_ln_M": 1.028305
+      },
+      {
+        "alexander_poly": "t^6 - t^5 + t^3 - t + 1",
+        "coeffs_low_to_high": [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          1
+        ],
+        "degree": 6,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": true,
+        "length": 6,
+        "mahler_measure": 1.0,
+        "orbit_size": 2,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 48,
+            "total": 60,
+            "weight_per_elem": 4.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 120,
+            "total": 132,
+            "weight_per_elem": 10.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 24,
+            "total": 30,
+            "weight_per_elem": 4.0
+          },
+          "R3_ord3": {
+            "non_trivial": 6,
+            "total": 9,
+            "weight_per_elem": 2.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "abbaab",
+        "spectral_radius": 1.0,
+        "topological_entropy_ln_M": 0.0
+      },
+      {
+        "alexander_poly": "t^5 - 2t^4 + t - 1",
+        "coeffs_low_to_high": [
+          -1,
+          1,
+          0,
+          0,
+          -2,
+          1
+        ],
+        "degree": 5,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 1.933185,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "abbbaB",
+        "spectral_radius": 1.933185,
+        "topological_entropy_ln_M": 0.659169
+      },
+      {
+        "alexander_poly": "t^2 - 3t + 3",
+        "coeffs_low_to_high": [
+          3,
+          -3,
+          1
+        ],
+        "degree": 2,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 3.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBaBab",
+        "spectral_radius": 1.732051,
+        "topological_entropy_ln_M": 1.098612
+      },
+      {
+        "alexander_poly": "t^2 - 3t + 3",
+        "coeffs_low_to_high": [
+          3,
+          -3,
+          1
+        ],
+        "degree": 2,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 3.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBabAB",
+        "spectral_radius": 1.732051,
+        "topological_entropy_ln_M": 1.098612
+      },
+      {
+        "alexander_poly": "t^3 - t^2 + t - 2",
+        "coeffs_low_to_high": [
+          -2,
+          1,
+          -1,
+          1
+        ],
+        "degree": 3,
+        "is_Zn": false,
+        "is_antipalindromic": false,
+        "is_palindromic": false,
+        "length": 6,
+        "mahler_measure": 2.0,
+        "orbit_size": 4,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 120,
+            "total": 140,
+            "weight_per_elem": 6.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBaaaB",
+        "spectral_radius": 1.35321,
+        "topological_entropy_ln_M": 0.693147
+      },
+      {
+        "alexander_poly": "t^4 - 2t^3 + t^2 - 2t + 1",
+        "coeffs_low_to_high": [
+          1,
+          -2,
+          1,
+          -2,
+          1
+        ],
+        "degree": 4,
+        "is_Zn": true,
+        "is_antipalindromic": false,
+        "is_palindromic": true,
+        "length": 6,
+        "mahler_measure": 1.883204,
+        "orbit_size": 2,
+        "quandle_state_sums": {
+          "2O_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c12_ord12": {
+            "non_trivial": 0,
+            "total": 12,
+            "weight_per_elem": 0.0
+          },
+          "A5_c20_ord20": {
+            "non_trivial": 240,
+            "total": 260,
+            "weight_per_elem": 12.0
+          },
+          "E_T4_ord8": {
+            "non_trivial": 24,
+            "total": 32,
+            "weight_per_elem": 3.0
+          },
+          "O6_ord6": {
+            "non_trivial": 0,
+            "total": 6,
+            "weight_per_elem": 0.0
+          },
+          "R3_ord3": {
+            "non_trivial": 0,
+            "total": 3,
+            "weight_per_elem": 0.0
+          },
+          "T4_ord4": {
+            "non_trivial": 12,
+            "total": 16,
+            "weight_per_elem": 3.0
+          }
+        },
+        "rep": "aBABAb",
+        "spectral_radius": 1.883204,
+        "topological_entropy_ln_M": 0.632974
+      }
+    ],
+    "e_t4_sign_cover_cohomology": {
+      "b2_size": 8,
+      "h2_size": 2,
+      "inn_order": 24,
+      "z2_size": 16
+    },
+    "haar_scrambling": {
+      "aaB": {
+        "degree": 2,
+        "haar_eig_diff": 1.1107439496441102e-15,
+        "mahler": 1.618034
+      },
+      "aabb": {
+        "degree": 4,
+        "haar_eig_diff": 1.1157603309187458e-15,
+        "mahler": 1.0
+      }
+    },
+    "lowest_mahler_gt1_Zn": [
+      {
+        "degree": 5,
+        "length": 6,
+        "mahler": 1.324718,
+        "poly": "t^5 - t^4 - 1",
+        "rep": "aaaaaB"
+      },
+      {
+        "degree": 6,
+        "length": 6,
+        "mahler": 1.401268,
+        "poly": "t^6 - t^4 + t^3 - t^2 + 1",
+        "rep": "aababb"
+      },
+      {
+        "degree": 5,
+        "length": 5,
+        "mahler": 1.409872,
+        "poly": "t^5 - t^4 + 1",
+        "rep": "aaaab"
+      },
+      {
+        "degree": 6,
+        "length": 6,
+        "mahler": 1.596976,
+        "poly": "t^6 - t^5 + t^4 - t^3 + 1",
+        "rep": "aaabab"
+      },
+      {
+        "degree": 2,
+        "length": 3,
+        "mahler": 1.618034,
+        "poly": "t^2 - t - 1",
+        "rep": "aaB"
+      },
+      {
+        "degree": 4,
+        "length": 5,
+        "mahler": 1.618034,
+        "poly": "t^4 - 2t^3 + t^2 - 1",
+        "rep": "aabaB"
+      },
+      {
+        "degree": 4,
+        "length": 6,
+        "mahler": 1.618034,
+        "poly": "t^4 - t^2 - 1",
+        "rep": "aaaaBB"
+      },
+      {
+        "degree": 4,
+        "length": 6,
+        "mahler": 1.883204,
+        "poly": "t^4 - 2t^3 + t^2 - 2t + 1",
+        "rep": "aBABAb"
+      }
+    ],
+    "lowest_mahler_gt1_all_24": [
+      {
+        "degree": 5,
+        "is_Zn": true,
+        "length": 6,
+        "mahler": 1.324718,
+        "poly": "t^5 - t^4 - 1",
+        "rep": "aaaaaB"
+      },
+      {
+        "degree": 6,
+        "is_Zn": true,
+        "length": 6,
+        "mahler": 1.401268,
+        "poly": "t^6 - t^4 + t^3 - t^2 + 1",
+        "rep": "aababb"
+      },
+      {
+        "degree": 5,
+        "is_Zn": true,
+        "length": 5,
+        "mahler": 1.409872,
+        "poly": "t^5 - t^4 + 1",
+        "rep": "aaaab"
+      },
+      {
+        "degree": 6,
+        "is_Zn": true,
+        "length": 6,
+        "mahler": 1.596976,
+        "poly": "t^6 - t^5 + t^4 - t^3 + 1",
+        "rep": "aaabab"
+      },
+      {
+        "degree": 2,
+        "is_Zn": true,
+        "length": 3,
+        "mahler": 1.618034,
+        "poly": "t^2 - t - 1",
+        "rep": "aaB"
+      },
+      {
+        "degree": 4,
+        "is_Zn": true,
+        "length": 5,
+        "mahler": 1.618034,
+        "poly": "t^4 - 2t^3 + t^2 - 1",
+        "rep": "aabaB"
+      },
+      {
+        "degree": 4,
+        "is_Zn": true,
+        "length": 6,
+        "mahler": 1.618034,
+        "poly": "t^4 - t^2 - 1",
+        "rep": "aaaaBB"
+      },
+      {
+        "degree": 4,
+        "is_Zn": true,
+        "length": 6,
+        "mahler": 1.883204,
+        "poly": "t^4 - 2t^3 + t^2 - 2t + 1",
+        "rep": "aBABAb"
+      }
+    ],
+    "summary_by_length": [
+      {
+        "length": 2,
+        "raw_valid_ties": 4,
+        "t4_Zn_classes": 1,
+        "t4_non_Zn_classes": 0,
+        "t4_rank2_Zn_classes": 1,
+        "t4_valid_classes": 1,
+        "tie_classes": 2
+      },
+      {
+        "length": 3,
+        "raw_valid_ties": 8,
+        "t4_Zn_classes": 1,
+        "t4_non_Zn_classes": 0,
+        "t4_rank2_Zn_classes": 1,
+        "t4_valid_classes": 1,
+        "tie_classes": 2
+      },
+      {
+        "length": 4,
+        "raw_valid_ties": 28,
+        "t4_Zn_classes": 2,
+        "t4_non_Zn_classes": 0,
+        "t4_rank2_Zn_classes": 1,
+        "t4_valid_classes": 2,
+        "tie_classes": 10
+      },
+      {
+        "length": 5,
+        "raw_valid_ties": 80,
+        "t4_Zn_classes": 2,
+        "t4_non_Zn_classes": 1,
+        "t4_rank2_Zn_classes": 0,
+        "t4_valid_classes": 3,
+        "tie_classes": 20
+      },
+      {
+        "length": 6,
+        "raw_valid_ties": 244,
+        "t4_Zn_classes": 9,
+        "t4_non_Zn_classes": 8,
+        "t4_rank2_Zn_classes": 0,
+        "t4_valid_classes": 17,
+        "tie_classes": 70
+      }
+    ]
+  },
+  "score": "0 of 19"
+}

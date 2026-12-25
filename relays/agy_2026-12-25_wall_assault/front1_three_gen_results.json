@@ -1,0 +1,1182 @@
+{
+  "front": "Front 1 \u2014 P-904 Three Generations via B2064 Closed-Orbifold Euler Number",
+  "part_1a_bieberbach_G1_to_G6": [
+    {
+      "betti": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "holonomy": "C1 (order 1)",
+      "isolated_fp_counts_found": [
+        8
+      ],
+      "manifold": "G1_T3",
+      "n_cand_RT_total": 10,
+      "n_cand_RT_with_RT2_in_H_minus_I": 0,
+      "possible_chi_orb": [
+        4.0
+      ],
+      "sample_involution": {
+        "RT": [
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "chi_orb_half_fp": 4.0,
+        "lefschetz_T": 8.0,
+        "n_fixed_points": 8,
+        "tr_T_on_H1": -3.0,
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "betti": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "holonomy": "C2 (order 2)",
+      "isolated_fp_counts_found": [
+        4
+      ],
+      "manifold": "G2_C2",
+      "n_cand_RT_total": 8,
+      "n_cand_RT_with_RT2_in_H_minus_I": 2,
+      "possible_chi_orb": [
+        2.0
+      ],
+      "sample_involution": {
+        "RT": [
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "chi_orb_half_fp": 2.0,
+        "lefschetz_T": 4.0,
+        "n_fixed_points": 4,
+        "tr_T_on_H1": -1.0,
+        "v": [
+          0.0,
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "betti": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "holonomy": "C3 (order 3)",
+      "isolated_fp_counts_found": [],
+      "manifold": "G3_C3",
+      "n_cand_RT_total": 12,
+      "n_cand_RT_with_RT2_in_H_minus_I": 4,
+      "possible_chi_orb": [],
+      "sample_involution": null
+    },
+    {
+      "betti": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "holonomy": "C4 (order 4)",
+      "isolated_fp_counts_found": [],
+      "manifold": "G4_C4",
+      "n_cand_RT_total": 8,
+      "n_cand_RT_with_RT2_in_H_minus_I": 2,
+      "possible_chi_orb": [],
+      "sample_involution": null
+    },
+    {
+      "betti": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "holonomy": "C6 (order 6)",
+      "isolated_fp_counts_found": [],
+      "manifold": "G5_C6",
+      "n_cand_RT_total": 12,
+      "n_cand_RT_with_RT2_in_H_minus_I": 4,
+      "possible_chi_orb": [],
+      "sample_involution": null
+    },
+    {
+      "betti": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "holonomy": "V4 (order 4)",
+      "isolated_fp_counts_found": [
+        2
+      ],
+      "manifold": "G6_HW",
+      "n_cand_RT_total": 16,
+      "n_cand_RT_with_RT2_in_H_minus_I": 6,
+      "possible_chi_orb": [
+        1.0
+      ],
+      "sample_involution": {
+        "RT": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "chi_orb_half_fp": 1.0,
+        "lefschetz_T": 2.0,
+        "n_fixed_points": 2,
+        "tr_T_on_H1": 0.0,
+        "v": [
+          0.0,
+          0.5,
+          0.0
+        ]
+      }
+    }
+  ],
+  "part_1b_T3_parity_cover_SM_splits": {
+    "distinct_spectra": [
+      {
+        "L": -4,
+        "Q": -4,
+        "d": 4,
+        "e": 4,
+        "nu": 4,
+        "u": 4
+      },
+      {
+        "L": 0,
+        "Q": 0,
+        "d": 4,
+        "e": 4,
+        "nu": 4,
+        "u": 4
+      },
+      {
+        "L": 4,
+        "Q": 4,
+        "d": 4,
+        "e": 4,
+        "nu": 4,
+        "u": 4
+      }
+    ],
+    "n_configs_tested": 16,
+    "sm_broken_anomaly_free": [],
+    "sm_broken_anomaly_free_count": 0
+  },
+  "part_1c_unturned_3fold_6pt_covers": {
+    "count_total": 13,
+    "count_with_T_fixed_3fold_6pt_cover": 6,
+    "hantzsche_wendt_S3_distinct_kernels": 3,
+    "hantzsche_wendt_S3_surjections": 18,
+    "hantzsche_wendt_S3_verified_covers": [
+      {
+        "deg3_cover_holonomy_size": 4,
+        "deg3_cover_manifold": "G6_HW",
+        "deg6_galois_holonomy_size": 2,
+        "deg6_galois_manifold": "G2_C2",
+        "translation_orders_xyz": [
+          1,
+          1,
+          3
+        ]
+      },
+      {
+        "deg3_cover_holonomy_size": 4,
+        "deg3_cover_manifold": "G6_HW",
+        "deg6_galois_holonomy_size": 2,
+        "deg6_galois_manifold": "G2_C2",
+        "translation_orders_xyz": [
+          1,
+          3,
+          1
+        ]
+      },
+      {
+        "deg3_cover_holonomy_size": 4,
+        "deg3_cover_manifold": "G6_HW",
+        "deg6_galois_holonomy_size": 2,
+        "deg6_galois_manifold": "G2_C2",
+        "translation_orders_xyz": [
+          3,
+          1,
+          1
+        ]
+      }
+    ],
+    "reidemeister_schreier_prime_covers": [
+      {
+        "H_word": "LLLLFFF",
+        "all_lines": [
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              1.0
+            ],
+            "b1": 2,
+            "chi": [
+              1,
+              0
+            ],
+            "chi_orb": 1.0,
+            "lefschetz_T": 2.0,
+            "role": "T_eig_-1",
+            "tr_T_on_H1": 0.0,
+            "tr_deck_tau_on_H1": -1.0
+          },
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              -1.0
+            ],
+            "b1": 2,
+            "chi": [
+              1,
+              1
+            ],
+            "chi_orb": 3.0,
+            "lefschetz_T": 6.0,
+            "role": "T_eig_+1",
+            "tr_T_on_H1": -2.0,
+            "tr_deck_tau_on_H1": -1.0
+          },
+          {
+            "b1": 0,
+            "chi": [
+              1,
+              2
+            ],
+            "role": "T_swapped"
+          },
+          {
+            "b1": 0,
+            "chi": [
+              0,
+              1
+            ],
+            "role": "T_swapped"
+          }
+        ],
+        "minus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            1.0
+          ],
+          "b1": 2,
+          "chi": [
+            1,
+            0
+          ],
+          "chi_orb": 1.0,
+          "lefschetz_T": 2.0,
+          "role": "T_eig_-1",
+          "tr_T_on_H1": 0.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "plus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            -1.0
+          ],
+          "b1": 2,
+          "chi": [
+            1,
+            1
+          ],
+          "chi_orb": 3.0,
+          "lefschetz_T": 6.0,
+          "role": "T_eig_+1",
+          "tr_T_on_H1": -2.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "prime_p": 3,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLFLLFLLF",
+        "all_lines": [
+          {
+            "b1": 0,
+            "chi": [
+              1,
+              0
+            ],
+            "role": "T_swapped"
+          },
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              -1.0
+            ],
+            "b1": 2,
+            "chi": [
+              1,
+              1
+            ],
+            "chi_orb": 3.0,
+            "lefschetz_T": 6.0,
+            "role": "T_eig_+1",
+            "tr_T_on_H1": -2.0,
+            "tr_deck_tau_on_H1": -1.0
+          },
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              1.0
+            ],
+            "b1": 2,
+            "chi": [
+              1,
+              2
+            ],
+            "chi_orb": 1.0,
+            "lefschetz_T": 2.0,
+            "role": "T_eig_-1",
+            "tr_T_on_H1": 0.0,
+            "tr_deck_tau_on_H1": -1.0
+          },
+          {
+            "b1": 0,
+            "chi": [
+              0,
+              1
+            ],
+            "role": "T_swapped"
+          }
+        ],
+        "minus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            1.0
+          ],
+          "b1": 2,
+          "chi": [
+            1,
+            2
+          ],
+          "chi_orb": 1.0,
+          "lefschetz_T": 2.0,
+          "role": "T_eig_-1",
+          "tr_T_on_H1": 0.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "plus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            -1.0
+          ],
+          "b1": 2,
+          "chi": [
+            1,
+            1
+          ],
+          "chi_orb": 3.0,
+          "lefschetz_T": 6.0,
+          "role": "T_eig_+1",
+          "tr_T_on_H1": -2.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "prime_p": 3,
+        "tr_H": 36
+      },
+      {
+        "H_word": "LFFLFFFFF",
+        "all_lines": [
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              -1.0
+            ],
+            "b1": 2,
+            "chi": [
+              1,
+              0
+            ],
+            "chi_orb": 3.0,
+            "lefschetz_T": 6.0,
+            "role": "T_eig_+1",
+            "tr_T_on_H1": -2.0,
+            "tr_deck_tau_on_H1": -1.0
+          },
+          {
+            "b1": 0,
+            "chi": [
+              1,
+              1
+            ],
+            "role": "T_swapped"
+          },
+          {
+            "b1": 0,
+            "chi": [
+              1,
+              2
+            ],
+            "role": "T_swapped"
+          },
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              1.0
+            ],
+            "b1": 2,
+            "chi": [
+              0,
+              1
+            ],
+            "chi_orb": 1.0,
+            "lefschetz_T": 2.0,
+            "role": "T_eig_-1",
+            "tr_T_on_H1": 0.0,
+            "tr_deck_tau_on_H1": -1.0
+          }
+        ],
+        "minus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            1.0
+          ],
+          "b1": 2,
+          "chi": [
+            0,
+            1
+          ],
+          "chi_orb": 1.0,
+          "lefschetz_T": 2.0,
+          "role": "T_eig_-1",
+          "tr_T_on_H1": 0.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "plus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            -1.0
+          ],
+          "b1": 2,
+          "chi": [
+            1,
+            0
+          ],
+          "chi_orb": 3.0,
+          "lefschetz_T": 6.0,
+          "role": "T_eig_+1",
+          "tr_T_on_H1": -2.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "prime_p": 3,
+        "tr_H": 60
+      },
+      {
+        "H_word": "LFFLFFFFF",
+        "all_lines": [
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              -1.0,
+              1.0,
+              1.0
+            ],
+            "b1": 4,
+            "chi": [
+              1,
+              0
+            ],
+            "chi_orb": 1.0,
+            "lefschetz_T": 2.0,
+            "role": "T_eig_-1",
+            "tr_T_on_H1": -0.0,
+            "tr_deck_tau_on_H1": -1.0
+          },
+          {
+            "b1": 0,
+            "chi": [
+              1,
+              1
+            ],
+            "role": "T_swapped"
+          },
+          {
+            "b1": 0,
+            "chi": [
+              1,
+              2
+            ],
+            "role": "T_swapped"
+          },
+          {
+            "b1": 0,
+            "chi": [
+              1,
+              3
+            ],
+            "role": "T_swapped"
+          },
+          {
+            "T_eigs_on_H1": [
+              -1.0,
+              -1.0,
+              -1.0,
+              -1.0
+            ],
+            "b1": 4,
+            "chi": [
+              1,
+              4
+            ],
+            "chi_orb": 5.0,
+            "lefschetz_T": 10.0,
+            "role": "T_eig_+1",
+            "tr_T_on_H1": -4.0,
+            "tr_deck_tau_on_H1": -1.0
+          },
+          {
+            "b1": 0,
+            "chi": [
+              0,
+              1
+            ],
+            "role": "T_swapped"
+          }
+        ],
+        "minus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            -1.0,
+            1.0,
+            1.0
+          ],
+          "b1": 4,
+          "chi": [
+            1,
+            0
+          ],
+          "chi_orb": 1.0,
+          "lefschetz_T": 2.0,
+          "role": "T_eig_-1",
+          "tr_T_on_H1": -0.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "plus1_cover": {
+          "T_eigs_on_H1": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "b1": 4,
+          "chi": [
+            1,
+            4
+          ],
+          "chi_orb": 5.0,
+          "lefschetz_T": 10.0,
+          "role": "T_eig_+1",
+          "tr_T_on_H1": -4.0,
+          "tr_deck_tau_on_H1": -1.0
+        },
+        "prime_p": 5,
+        "tr_H": 60
+      }
+    ],
+    "small_runs_deg3_3cusp_covers": {
+      "LLLRRR": {
+        "deg3_with_3_cusps": 4,
+        "total_deg3_covers": 13
+      },
+      "LLRR": {
+        "deg3_with_3_cusps": 0,
+        "total_deg3_covers": 4
+      },
+      "LR": {
+        "deg3_with_3_cusps": 0,
+        "total_deg3_covers": 1
+      },
+      "LRLRLR": {
+        "deg3_with_3_cusps": 0,
+        "total_deg3_covers": 4
+      }
+    },
+    "snappy_prime_verifications": [
+      {
+        "H_word": "LLLLFFF",
+        "closed_base_H1": "Z/12 + Z/12",
+        "closed_base_is_hyperbolic": false,
+        "closed_base_sol": "non-hyperbolic",
+        "closed_base_vol": null,
+        "closed_prime_covers": {
+          "p_3": {
+            "b1_distribution": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "covers": [
+              {
+                "H1": "Z/2 + Z/6 + Z/12 + Z/12",
+                "b1": 0,
+                "sol": "non-hyperbolic",
+                "vol": null
+              },
+              {
+                "H1": "Z/2 + Z/6 + Z/12 + Z/12",
+                "b1": 0,
+                "sol": "non-hyperbolic",
+                "vol": null
+              },
+              {
+                "H1": "Z/4 + Z/4 + Z + Z",
+                "b1": 2,
+                "sol": "non-hyperbolic",
+                "vol": null
+              },
+              {
+                "H1": "Z/4 + Z/4 + Z + Z",
+                "b1": 2,
+                "sol": "non-hyperbolic",
+                "vol": null
+              }
+            ],
+            "n_closed_cyclic_covers": 4,
+            "prime_p": 3
+          }
+        },
+        "n_3cusp_cyc_3fold_covers_open": 4,
+        "n_cyc_3fold_covers_open_total": 13,
+        "open_3cusp_vol": 27.849186,
+        "open_vol": 9.283062,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLFLLFLLF",
+        "closed_base_H1": "Z/36 + Z/36",
+        "closed_base_is_hyperbolic": true,
+        "closed_base_sol": "contains negatively oriented tetrahedra",
+        "closed_base_vol": 9.103608,
+        "closed_prime_covers": {
+          "p_3": {
+            "b1_distribution": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "covers": [
+              {
+                "H1": "Z/3 + Z/9 + Z/36 + Z/36",
+                "b1": 0,
+                "sol": "contains negatively oriented tetrahedra",
+                "vol": 27.310825
+              },
+              {
+                "H1": "Z/3 + Z/9 + Z/36 + Z/36",
+                "b1": 0,
+                "sol": "contains negatively oriented tetrahedra",
+                "vol": 27.310825
+              },
+              {
+                "H1": "Z/12 + Z/12 + Z + Z",
+                "b1": 2,
+                "sol": "contains negatively oriented tetrahedra",
+                "vol": 27.310825
+              },
+              {
+                "H1": "Z/12 + Z/12 + Z + Z",
+                "b1": 2,
+                "sol": "contains negatively oriented tetrahedra",
+                "vol": 27.310825
+              }
+            ],
+            "n_closed_cyclic_covers": 4,
+            "prime_p": 3
+          }
+        },
+        "n_3cusp_cyc_3fold_covers_open": 4,
+        "n_cyc_3fold_covers_open_total": 13,
+        "open_3cusp_vol": 43.324373,
+        "open_vol": 14.441458,
+        "tr_H": 36
+      },
+      {
+        "H_word": "LFFLFFFFF",
+        "closed_base_H1": "Z/60 + Z/60",
+        "closed_base_is_hyperbolic": true,
+        "closed_base_sol": "all tetrahedra positively oriented",
+        "closed_base_vol": 12.745984,
+        "closed_prime_covers": {
+          "p_3": {
+            "b1_distribution": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "covers": [
+              {
+                "H1": "Z/3 + Z/60 + Z/60",
+                "b1": 0,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 38.237951
+              },
+              {
+                "H1": "Z/3 + Z/60 + Z/60",
+                "b1": 0,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 38.237951
+              },
+              {
+                "H1": "Z/20 + Z/20 + Z + Z",
+                "b1": 2,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 38.237951
+              },
+              {
+                "H1": "Z/20 + Z/20 + Z + Z",
+                "b1": 2,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 38.237951
+              }
+            ],
+            "n_closed_cyclic_covers": 4,
+            "prime_p": 3
+          },
+          "p_5": {
+            "b1_distribution": [
+              0,
+              0,
+              0,
+              0,
+              4,
+              4
+            ],
+            "covers": [
+              {
+                "H1": "Z/5 + Z/5 + Z/60 + Z/300",
+                "b1": 0,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 63.729918
+              },
+              {
+                "H1": "Z/5 + Z/5 + Z/60 + Z/300",
+                "b1": 0,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 63.729918
+              },
+              {
+                "H1": "Z/5 + Z/5 + Z/60 + Z/300",
+                "b1": 0,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 63.729918
+              },
+              {
+                "H1": "Z/5 + Z/5 + Z/60 + Z/300",
+                "b1": 0,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 63.729918
+              },
+              {
+                "H1": "Z/12 + Z/12 + Z + Z + Z + Z",
+                "b1": 4,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 63.729918
+              },
+              {
+                "H1": "Z/12 + Z/12 + Z + Z + Z + Z",
+                "b1": 4,
+                "sol": "all tetrahedra positively oriented",
+                "vol": 63.729918
+              }
+            ],
+            "n_closed_cyclic_covers": 6,
+            "prime_p": 5
+          }
+        },
+        "n_3cusp_cyc_3fold_covers_open": 4,
+        "n_cyc_3fold_covers_open_total": 13,
+        "open_3cusp_vol": 50.76196,
+        "open_vol": 16.920653,
+        "tr_H": 60
+      }
+    ],
+    "unturned_to_size11": [
+      {
+        "H1_closed": "Z/4 + Z/4",
+        "H_word": "FFF",
+        "T_fixed_3fold_cover_exists": false,
+        "chi_orb_3fold": null,
+        "divisible_by_3": false,
+        "eig_minus_f3_line": [],
+        "eig_plus_f3_line": [],
+        "lr_word": "LRLRLR",
+        "n_fixed_points_3fold": null,
+        "odd_prime_divisors_of_tr": [],
+        "size": 3,
+        "tr_H": 4
+      },
+      {
+        "H1_closed": "Z/12 + Z/12",
+        "H_word": "LLLLFFF",
+        "T_fixed_3fold_cover_exists": true,
+        "chi_orb_3fold": 3,
+        "divisible_by_3": true,
+        "eig_minus_f3_line": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "eig_plus_f3_line": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "lr_word": "LLLLLRLRRRRRLR",
+        "n_fixed_points_3fold": 6,
+        "odd_prime_divisors_of_tr": [
+          3
+        ],
+        "size": 7,
+        "tr_H": 12
+      },
+      {
+        "H1_closed": "Z/36 + Z/36",
+        "H_word": "LLFLLFLLF",
+        "T_fixed_3fold_cover_exists": true,
+        "chi_orb_3fold": 3,
+        "divisible_by_3": true,
+        "eig_minus_f3_line": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "eig_plus_f3_line": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "lr_word": "LLLRRRLLLRRRLLLRRR",
+        "n_fixed_points_3fold": 6,
+        "odd_prime_divisors_of_tr": [
+          3
+        ],
+        "size": 9,
+        "tr_H": 36
+      },
+      {
+        "H1_closed": "Z/44 + Z/44",
+        "H_word": "LLFFLFLFF",
+        "T_fixed_3fold_cover_exists": false,
+        "chi_orb_3fold": null,
+        "divisible_by_3": false,
+        "eig_minus_f3_line": [],
+        "eig_plus_f3_line": [],
+        "lr_word": "LLLRLLRRLRRRLRRLLR",
+        "n_fixed_points_3fold": null,
+        "odd_prime_divisors_of_tr": [
+          11
+        ],
+        "size": 9,
+        "tr_H": 44
+      },
+      {
+        "H1_closed": "Z/60 + Z/60",
+        "H_word": "LFFLFFFFF",
+        "T_fixed_3fold_cover_exists": true,
+        "chi_orb_3fold": 3,
+        "divisible_by_3": true,
+        "eig_minus_f3_line": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "eig_plus_f3_line": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "lr_word": "LLRLLRLRLRRLRRLRLR",
+        "n_fixed_points_3fold": 6,
+        "odd_prime_divisors_of_tr": [
+          3,
+          5
+        ],
+        "size": 9,
+        "tr_H": 60
+      },
+      {
+        "H1_closed": "Z/76 + Z/76",
+        "H_word": "FFFFFFFFF",
+        "T_fixed_3fold_cover_exists": false,
+        "chi_orb_3fold": null,
+        "divisible_by_3": false,
+        "eig_minus_f3_line": [],
+        "eig_plus_f3_line": [],
+        "lr_word": "LRLRLRLRLRLRLRLRLR",
+        "n_fixed_points_3fold": null,
+        "odd_prime_divisors_of_tr": [
+          19
+        ],
+        "size": 9,
+        "tr_H": 76
+      },
+      {
+        "H1_closed": "Z/20 + Z/20",
+        "H_word": "LLLLLLLLFFF",
+        "T_fixed_3fold_cover_exists": false,
+        "chi_orb_3fold": null,
+        "divisible_by_3": false,
+        "eig_minus_f3_line": [],
+        "eig_plus_f3_line": [],
+        "lr_word": "LLLLLLLLLRLRRRRRRRRRLR",
+        "n_fixed_points_3fold": null,
+        "odd_prime_divisors_of_tr": [
+          5
+        ],
+        "size": 11,
+        "tr_H": 20
+      },
+      {
+        "H1_closed": "Z/36 + Z/36",
+        "H_word": "LLLLFLLLLFF",
+        "T_fixed_3fold_cover_exists": true,
+        "chi_orb_3fold": 3,
+        "divisible_by_3": true,
+        "eig_minus_f3_line": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "eig_plus_f3_line": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "lr_word": "LLLLLRLLLLLRRRRRLRRRRR",
+        "n_fixed_points_3fold": 6,
+        "odd_prime_divisors_of_tr": [
+          3
+        ],
+        "size": 11,
+        "tr_H": 36
+      },
+      {
+        "H1_closed": "Z/68 + Z/68",
+        "H_word": "LLLFLLLFFFF",
+        "T_fixed_3fold_cover_exists": false,
+        "chi_orb_3fold": null,
+        "divisible_by_3": false,
+        "eig_minus_f3_line": [],
+        "eig_plus_f3_line": [],
+        "lr_word": "LLLLRLRLLLLRRRRLRLRRRR",
+        "n_fixed_points_3fold": null,
+        "odd_prime_divisors_of_tr": [
+          17
+        ],
+        "size": 11,
+        "tr_H": 68
+      },
+      {
+        "H1_closed": "Z/84 + Z/84",
+        "H_word": "LLLFLLFFFLF",
+        "T_fixed_3fold_cover_exists": true,
+        "chi_orb_3fold": 3,
+        "divisible_by_3": true,
+        "eig_minus_f3_line": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "eig_plus_f3_line": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "lr_word": "LLLLRRRLRLLRRRRLLLRLRR",
+        "n_fixed_points_3fold": 6,
+        "odd_prime_divisors_of_tr": [
+          3,
+          7
+        ],
+        "size": 11,
+        "tr_H": 84
+      },
+      {
+        "H1_closed": "Z/84 + Z/84",
+        "H_word": "LLLFLFFFLLF",
+        "T_fixed_3fold_cover_exists": true,
+        "chi_orb_3fold": 3,
+        "divisible_by_3": true,
+        "eig_minus_f3_line": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "eig_plus_f3_line": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "lr_word": "LLLLRRLRLLLRRRRLLRLRRR",
+        "n_fixed_points_3fold": 6,
+        "odd_prime_divisors_of_tr": [
+          3,
+          7
+        ],
+        "size": 11,
+        "tr_H": 84
+      },
+      {
+        "H1_closed": "Z/92 + Z/92",
+        "H_word": "LLFLFLFLLFF",
+        "T_fixed_3fold_cover_exists": false,
+        "chi_orb_3fold": null,
+        "divisible_by_3": false,
+        "eig_minus_f3_line": [],
+        "eig_plus_f3_line": [],
+        "lr_word": "LLLRLLLRRLLRRRLRRRLLRR",
+        "n_fixed_points_3fold": null,
+        "odd_prime_divisors_of_tr": [
+          23
+        ],
+        "size": 11,
+        "tr_H": 92
+      },
+      {
+        "H1_closed": "Z/140 + Z/140",
+        "H_word": "LFLFLFLFFFF",
+        "T_fixed_3fold_cover_exists": false,
+        "chi_orb_3fold": null,
+        "divisible_by_3": false,
+        "eig_minus_f3_line": [],
+        "eig_plus_f3_line": [],
+        "lr_word": "LLRLRLLRRLLRRLRLRRLLRR",
+        "n_fixed_points_3fold": null,
+        "odd_prime_divisors_of_tr": [
+          5,
+          7
+        ],
+        "size": 11,
+        "tr_H": 140
+      }
+    ]
+  },
+  "part_1d_haar_invariance": {
+    "dim_ker_hw": 1,
+    "haar_hw_proj_eig_diff": 2.220446049250313e-16,
+    "haar_hw_tr_m_diff": 0.0,
+    "haar_nonscalar_T_H1_eig_diff": 4.440892098500626e-16,
+    "tr_m_hw": -1.0
+  },
+  "score": "0 of 19"
+}
