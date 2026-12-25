@@ -1,0 +1,12 @@
+D = 2, a time among them: one carrier, the hand times the turn's lift, and the law turns its sign: True; the hand alone in 1
+D = 4, a time among them: one carrier, the hand times the turn's lift, and the law turns its sign: True; the hand alone in 1
+D = 6, a time among them: one carrier, the hand times the turn's lift, and the law turns its sign: True; the hand alone in 1
+the two spinors of seven directions are unlike: True
+the motion takes the one to the other and the law keeps its sign: True
+four times eight: the product takes both numbers, sixteen each: True
+turning the forms over exchanges the two and keeps the law: True
+three ticks, no axis: one spinor (2, 0), other sign of the lift (0, 2), two unlike spinors exchanged (2, 2): True; ((2, 0), (0, 2), (2, 2))
+the tick, axis of order three: one spinor (2, 0), other sign of the lift (0, 2), two unlike spinors exchanged (2, 2): True; ((2, 0), (0, 2), (2, 2))
+one spinor: the bar's product is odd for each of four kinds of mass, the action even: True
+two spinors exchanged: a mass is allowed: True
+half a turn done twice: -1 on one spin, 1 on the two together: True
