@@ -1,0 +1,341 @@
+From 334c6c37f37701e07a10dd72bd0568ad362f74eb Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 23:40:39 +0000
+Subject: [PATCH 2/2] The seal gates read the seals of today, and a sealed
+ text's hash stands on main before the text (from the reading of the
+ documents)
+
+---
+ CHANGELOG.md                   |  8 ++++
+ PROGRESS_LOG.md                |  7 +++
+ docs/PRACTICES.md              | 11 +++++
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ docs/views/THE_SPINE.md        |  3 +-
+ scripts/gates/gates.py         | 67 +++++++++++++++++++++++++---
+ tests/GATE_CONTROLS.json       |  1 +
+ tests/test_seals_of_today.py   | 79 ++++++++++++++++++++++++++++++++++
+ 8 files changed, 170 insertions(+), 8 deletions(-)
+ create mode 100644 tests/test_seals_of_today.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 7aed047ee..791b4830b 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,13 @@
+ # Changelog
+ 
++## S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
++
++- **`seal-immutable`** and four more seal gates looked for file names that no arc after B1841 (2026-11-06) has, and said ok of nothing. It reads `CARD.md`, `EXPECTATIONS*` and `verification/sealed/*` now. The
++  history of the seven weeks was gone through: 134 sealed files, five of them changed, each by an addition or a correction that says so, and none in silence. The five are named in the gate.
++- **The gate `seal-published`, the 65th:** the SHA-256 of a sealed text stands on main before the text. Asked from now on; of the 36 so far 28 have it.
++- The older seal gates say in which arc the newest file they read is, so that a blind one shows.
++- `docs/PRACTICES.md` has the rule. Test: `tests/test_seals_of_today.py`.
++
+ ## S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)
+ 
+ - **Step 7 of the reviews' protocol,** all documents read room by room, had stopped: no review after 57 shows a trace of it. It was in the protocol and not in the template, and no gate asked for it. By the
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index d0941b5f8..52c4695ea 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22900,3 +22900,10 @@
+ from another. A watchman who was to look after the reviews had been reading the same old one for six weeks and saying that all was well.
+ 
+ **What changed.** All pages are read now, and again at every tenth review. Without it the next review is not let in. The watchman can see the new ones.
++
++## 2026-12-25 — The guard who watched an empty drawer (S310j)
++
++**What happened.** We lock our guesses away before we look at the answer, and a guard sees to it that no locked paper is changed. Seven weeks ago we began to use another drawer. The guard went on watching the
++old one and reported every day that nothing had been touched.
++
++**What changed.** He watches the new drawer. We went through everything that was in it meanwhile: nothing had been changed in secret. And each guard says now what he last saw.
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index 46d5188ce..39a9e76df 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -1706,3 +1706,14 @@
+ found, or it goes on saying ok of the last one that had the form.*
+ 
+ **What it cannot see.** Whether a document was read, and whether the word it got is true.
++
++## The seals of today are read, and a sealed answer's hash stands on main before the answer — GATED (`seal-immutable`, `seal-published`) (adopted 2026-12-25; register row P-885)
++
++**The rule.** `CARD.md`, `EXPECTATIONS*` and what stands in an arc's `verification/sealed/` do not change after they are committed; an amendment or a correction is a new file beside
++them. The SHA-256 of a text in `verification/sealed/` stands on main, in the register or on a seat's page, in a commit before the one that brings the text.
++
++**Why it exists.** The seal gates looked for the names of 2026-08 to 2026-11 (`PREREG*`, `*DESIGN*.md`, `SEALED*.md`, `DECLARATION.md`). No arc after B1841 has one, and for seven weeks they said ok of nothing. The
++history of all 134 sealed files of that time was then gone through: five had been changed, each by an addition or a correction that says so, and none in silence. Of 36 sealed answers 28 have their hash on main
++before them; for the others the order is not shown.
++
++**What it cannot see.** A hash put on main after the answer was known to its writer, and before the text. And a new name for a seal: so an old seal gate says in which arc its newest file is.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 7d1931b1c..c85cf42c5 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -164,6 +164,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
+ - “S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
+ - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
+ - “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
+@@ -171,7 +172,6 @@
+ - “S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)”
+ - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
+ - “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
+-- “S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 5989b1c48..d2b89414c 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1637 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1638 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2048,4 +2048,5 @@
+ - — `test_queue_small_record.py`
+ - — `test_review100_m169.py`
+ - — `test_scoreboard_frame_e_m164.py`
++- — `test_seals_of_today.py`
+ - — `test_suite_collects_m163.py`
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index ae6f4db8e..ba1759e03 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -1651,12 +1651,23 @@
+     bad = seal_provenance_problems()
+     if bad:
+         return False, "sealed without the provenance halves: " + "; ".join(bad[:5])
+-    return True, "ok (every seal from B995 on carries the two halves, is attested with quotes, or is one of the %d frozen before B1464)" % len(SEAL_PROVENANCE_BASELINE)
++    return True, "ok (every seal of the older names from B995 on, %s, carries the two halves, is attested with quotes, or is one of the %d frozen before B1464)" % (
++        _newest_seal(rel for _, rel in sealed_files()), len(SEAL_PROVENANCE_BASELINE))
+ 
+ 
+ SEAL_PATTERNS = ("PREREG*", "*DESIGN*.md", "SEALED*.md", "DECLARATION.md")     # scripts/seal_ledger.py's own notion of a sealed-style file
+ 
+ 
++# [2026-12-25, the reading of the documents: from B1842 on (2026-11-06) no arc has a seal of the names above, and the five seal gates went on saying ok of
++# nothing. What is sealed today stands under these names, from the arc's folder. An old seal gate says now which arc its newest file is in.]
++SEAL_PATTERNS_TODAY = ("CARD.md", "EXPECTATIONS*", "verification/EXPECTATIONS*", "verification/sealed/*")
++
++
++def _newest_seal(files):
++    ns = [int(m.group(1)) for m in (re.match(r"frontier/B(\d+)", f) for f in files) if m]
++    return "the newest in B%d" % max(ns) if ns else "NONE: this gate reads nothing"
++
++
+ def sealed_style_files(root=None):
+     """every sealed-style file under frontier/B*/, by the ledger generator's patterns (wider than `sealed_files`, which the
+     provenance and order gates read)"""
+@@ -1693,7 +1704,7 @@
+             bad.append("%s: the ledger's hash %s is not the file's" % (rel, h8))
+     if bad:
+         return False, "; ".join(bad[:4])
+-    return True, "ok (%d sealed files listed, each row's hash recomputed)" % len(listed)
++    return True, "ok (%d sealed files of the older names listed, %s, each row's hash recomputed)" % (len(listed), _newest_seal(listed))
+ 
+ 
+ # The advisor seat's audit, G2, graded critical (2026-11-10; its PV3 to PV5, reproduced on main): an edit of a sealed file
+@@ -1704,6 +1715,14 @@
+ # it. An exception is a waiver here that names the commit and the path, with the owner's reason.
+ SEAL_IMMUTABLE_FROM = "76a4ff388b719a15af955e6acd3b99ec676d42a0"     # the rule is read in history from this commit on (2026-11-10)
+ SEAL_IMMUTABLE_WAIVED = {}                                             # (full sha, path) -> the owner's reason
++# the changes made while the gate did not read today's seals (2026-11-06 to 2026-12-25): all of them, 5 files of 134; each says in the file that it is one
++SEAL_CHANGED_UNSEEN = {
++    ("95f44b35d130f68514f5b3a175ee6373e57131ae", "frontier/B1932_the_big_runs_values_committed_frame_c_with_the_exact_weight_in_four_declared_options/verification/EXPECTATIONS_t90.md"): "a second set of expectations and its result added",
++    ("9ed3ebdf59dd913b9e09260970d3f908bb2b79b5", "frontier/B1947_frame_d1s_coupling/CARD.md"): "amendment A1 added, before its own run",
++    ("fe0e311a3bba9ed1bbc3fdbc6cce6c0932b687ed", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/CARD.md"): "a miscount corrected by Review 95, marked so",
++    ("3548542ade9d7546955814beb32349c54012ab55", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/EXPECTATIONS_HASHED.md"): "the hash of an added section",
++    ("3548542ade9d7546955814beb32349c54012ab55", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/EXPECTATIONS.md"): "a section added, marked as added",
++}
+ 
+ 
+ def seal_immutable_problems(repo, root, waived=(), limit=5):
+@@ -1717,7 +1736,7 @@
+         return [f"cannot verify: the rule's first commit {root[:9]} is not in this clone (shallow or partial)"], 0
+     if git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
+         return [f"cannot verify: HEAD does not descend from the rule's first commit {root[:9]}"], 0
+-    specs = [":(glob)frontier/B*/" + pat for pat in SEAL_PATTERNS]
++    specs = [":(glob)frontier/B*/" + pat for pat in SEAL_PATTERNS + SEAL_PATTERNS_TODAY]
+     commits = git("log", "--first-parent", "--reverse", "--format=%H", f"{root}..HEAD", "--", *specs).stdout.split()
+     verbs = {"M": "edits", "D": "deletes", "R": "moves", "T": "changes the type of", "C": "copies over"}
+     problems = []
+@@ -1736,14 +1755,49 @@
+ 
+ def gate_seal_immutable():
+     """A sealed-style file does not change after its seal (the advisor seat's audit, G2). See the note above."""
+-    problems, n = seal_immutable_problems(ROOT, SEAL_IMMUTABLE_FROM, SEAL_IMMUTABLE_WAIVED)
++    problems, n = seal_immutable_problems(ROOT, SEAL_IMMUTABLE_FROM, {**SEAL_CHANGED_UNSEEN, **SEAL_IMMUTABLE_WAIVED})
+     if problems:
+         return False, "; ".join(problems)
+     w = SEAL_IMMUTABLE_WAIVED
+-    return True, (f"ok ({n} commit(s) since {SEAL_IMMUTABLE_FROM[:9]} touch a sealed-style file, each only adding one, or waived by name; waived: {len(w)}"
++    return True, (f"ok ({n} commit(s) since {SEAL_IMMUTABLE_FROM[:9]} touch a sealed-style file, each only adding one, or waived by name; {len(SEAL_CHANGED_UNSEEN)} changes made while it did not read today's seals are named; waived: {len(w)}"
+                   + "".join(f" [{c[:9]} {p}: {why}]" for (c, p), why in sorted(w.items())) + ")")
+ 
+ 
++SEAL_PUBLISHED_FROM = "1a9ef2a745373560bb8e5bfd5f5e7712a64f1274"     # the rule is asked of the sealed texts added after this commit (2026-12-25)
++SEAL_PUBLISHED_IN = ("docs/POINT_REGISTER.md", "docs/seats", "docs/HARVEST_LEDGER.md", "docs/CAMPAIGN_STATUS.md", "CHANGELOG.md")
++
++
++def seal_published_problems(repo, root):
++    """(problems, how many read): the texts put into an arc's verification/sealed/ after `root` whose SHA-256 did not stand on main before the
++    text did. A hash that comes with its text shows no order"""
++    import hashlib
++    def git(*a, text=True):
++        return subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=text, timeout=120)
++    if git("cat-file", "-e", root + "^{commit}").returncode != 0 or git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
++        return ["cannot verify: the rule's first commit %s is not in this clone's history" % root[:9]], 0
++    out = git("log", "--first-parent", "-m", "--reverse", "--diff-filter=A", "--name-only", "--format=@%H", root + "..HEAD", "--", ":(glob)frontier/B*/verification/sealed/*").stdout
++    bad, n, c = [], 0, None
++    for line in out.splitlines():
++        if line.startswith("@"):
++            c = line[1:]
++        elif line:
++            n += 1
++            h = hashlib.sha256(git("show", "%s:%s" % (c, line), text=False).stdout).hexdigest()
++            if git("grep", "-qF", "-e", h[:16], c + "^", "--", *SEAL_PUBLISHED_IN).returncode != 0:
++                bad.append("%s %s: its SHA-256 %s... stood nowhere on main before it" % (c[:9], line, h[:16]))
++    return bad, n
++
++
++def gate_seal_published():
++    """the seals of today: main writes the SHA-256 of its answer into the register before it asks another blind, and the text comes after. 28 of the 36
++    texts sealed so by 2026-12-25 have their hash on main before them; the eight others are named in the builder's reading of that day. From then on
++    the order is asked of each (P-885)"""
++    bad, n = seal_published_problems(ROOT, SEAL_PUBLISHED_FROM)
++    if bad:
++        return False, "; ".join(bad[:4])
++    return True, "ok (%d sealed text(s) since %s, each with its hash on main before it)" % (n, SEAL_PUBLISHED_FROM[:9])
++
++
+ # THE SCRIPTS A SEAL HASHED (the advisor seat's second re-audit, 2026-11-10; its planted case s1, measured and gated in B1874).
+ # A seal names two things: what will count, and the code that will compute it.  The gates above protect the first.  189 folders
+ # carry a list of hashed files (ARTIFACT_HASHES*.txt) and no gate read one, so a sealed criterion could not be changed after the
+@@ -4171,6 +4225,7 @@
+     "plant-ledger": gate_plant_ledger,
+     "selection-family": gate_selection_family,
+     "public-face": gate_public_face,
++    "seal-published": gate_seal_published,           # 2026-12-25: the hash of a sealed text stands on main before the text
+     "documents-read": gate_documents_read,           # the author's ruling of 2026-12-25: step 7, for Review 100 and every tenth after it
+     "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in
+ }
+@@ -4183,7 +4238,7 @@
+     "arrival-phrases", "tracked-deps", "tracked-forbidden"})
+ READS_HISTORY = frozenset({                       # reads commits before HEAD, or other seats' branches
+     "append-only", "artifact-hashes", "attribution", "closure-generated", "harvest-debt", "lead-debt",
+-    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "seal-immutable", "seal-order-unshown", "views-fresh",
++    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "seal-immutable", "seal-published", "seal-order-unshown", "views-fresh",
+     "views-generated",                            # the four debt gates: the commit's day, and that time has not run backwards
+     "chain-locks", "identification-register", "law-map-provenance", "retraction-sweep", "test-vacuity",      # nothing leaves a ledger: what a page has held since NOTHING_LEAVES_FROM
+     "gate-controls",                              # the same rule for the register of controls (series 3, PV16)
+diff --git a/tests/GATE_CONTROLS.json b/tests/GATE_CONTROLS.json
+index 1d6762e6e..f85857355 100644
+--- a/tests/GATE_CONTROLS.json
++++ b/tests/GATE_CONTROLS.json
+@@ -36,6 +36,7 @@
+  "review-core": "tests/test_b1461_governance_delta.py::test_review_core_fails_on_an_entry_without_its_three_lines",
+  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
+  "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
++ "seal-published": "tests/test_seals_of_today.py::test_a_hash_that_comes_with_its_text_is_refused",
+  "documents-read": "tests/test_documents_read.py::test_the_gate_refuses_review_101_without_the_reading",
+  "asked-and-in": "tests/test_asked_and_in_m169.py::test_the_gate_refuses_the_four_rows_as_they_stood",
+  "lock-own-modules": "tests/test_lock_own_modules.py::test_the_gate_and_the_command_fail_on_it",
+diff --git a/tests/test_seals_of_today.py b/tests/test_seals_of_today.py
+new file mode 100644
+index 000000000..c5119ca17
+--- /dev/null
++++ b/tests/test_seals_of_today.py
+@@ -0,0 +1,79 @@
++"""2026-12-25 (register row P-885): `seal-immutable` reads the seals of today (CARD.md, EXPECTATIONS*, verification/sealed/*), and
++`seal-published` asks that the SHA-256 of a sealed text stands on main before the text does."""
++import hashlib
++import importlib.util
++import pathlib
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.dont_write_bytecode = True
++spec = importlib.util.spec_from_file_location("gates_for_seals_of_today", ROOT / "scripts/gates/gates.py")
++G = importlib.util.module_from_spec(spec)
++spec.loader.exec_module(G)
++ARC = "frontier/B9001_a_planted_arc/"
++TEXT = "The answer is five.\n"
++HASH = hashlib.sha256(TEXT.encode()).hexdigest()
++
++
++@pytest.fixture
++def repo(tmp_path):
++    def commit(files):
++        for rel, text in files.items():
++            (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
++            (tmp_path / rel).write_text(text) if text is not None else (tmp_path / rel).unlink()
++        git = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=tmp_path, check=True, capture_output=True, text=True).stdout.strip()
++        git("add", "-A")
++        git("commit", "-qm", "x")
++        return git("rev-parse", "HEAD")
++    subprocess.run(["git", "init", "-q", "-b", "main"], cwd=tmp_path, check=True)
++    commit.root = commit({"docs/POINT_REGISTER.md": "| P-1 | a question |\n", ARC + "CARD.md": "will count: five\n", ARC + "EXPECTATIONS_HASHED.md": "h\n",
++                          ARC + "verification/EXPECTATIONS.md": "e\n", ARC + "verification/sealed/OLD.md": "old\n", ARC + "FINDINGS.md": "f\n"})
++    commit.path = tmp_path
++    return commit
++
++
++@pytest.mark.parametrize("name", ["CARD.md", "EXPECTATIONS_HASHED.md", "verification/EXPECTATIONS.md", "verification/sealed/OLD.md"])
++def test_a_seal_of_today_that_changes_is_refused(repo, name, monkeypatch):
++    monkeypatch.setattr(G, "ROOT", str(repo.path))
++    monkeypatch.setattr(G, "SEAL_IMMUTABLE_FROM", repo.root)
++    repo({ARC + "FINDINGS.md": "f, longer\n", ARC + "verification/sealed/NEW.md": "new\n"})                  # a page may change, a seal may be added
++    assert G.gate_seal_immutable()[0] is True
++    c = repo({ARC + name: "something else\n"})
++    ok, said = G.gate_seal_immutable()
++    assert ok is False and said == "%s edits the sealed file %s" % (c[:9], ARC + name)
++    repo({ARC + name: None})
++    assert "deletes the sealed file" in G.gate_seal_immutable()[1]
++
++
++def test_a_hash_that_comes_with_its_text_is_refused(repo, monkeypatch):
++    monkeypatch.setattr(G, "ROOT", str(repo.path))
++    monkeypatch.setattr(G, "SEAL_PUBLISHED_FROM", repo.root)
++    repo({ARC + "verification/sealed/ANSWER.md": TEXT, "docs/POINT_REGISTER.md": "| P-1 | under seal (SHA-256 %s) |\n" % HASH})
++    ok, said = G.gate_seal_published()
++    assert ok is False and "stood nowhere on main before it" in said and HASH[:16] in said
++
++
++def test_a_hash_that_was_there_before_passes(repo):
++    repo({"docs/POINT_REGISTER.md": "| P-1 | under seal (SHA-256 %s) |\n" % HASH})
++    repo({ARC + "verification/sealed/ANSWER.md": TEXT})
++    assert G.seal_published_problems(repo.path, repo.root) == ([], 1)
++    bad, _ = G.seal_published_problems(repo.path, "0" * 40)
++    assert bad and "cannot verify" in bad[0]
++
++
++def test_the_changes_made_unseen_are_all_named_and_no_more():
++    """with none of them named the gate finds these five and nothing else: the history of the seven weeks, read again"""
++    if subprocess.run(["git", "-C", str(ROOT), "cat-file", "-e", G.SEAL_IMMUTABLE_FROM], capture_output=True).returncode != 0:
++        pytest.skip("a shallow clone")
++    upto = {(c, p) for c, p in G.SEAL_CHANGED_UNSEEN}
++    bad, _ = G.seal_immutable_problems(ROOT, G.SEAL_IMMUTABLE_FROM, G.SEAL_IMMUTABLE_WAIVED, limit=99)
++    assert {(b.split()[0], b.rsplit(" ", 1)[1]) for b in bad} == {(c[:9], p) for c, p in upto} and len(upto) == 5
++
++
++def test_an_old_seal_gate_says_which_arc_it_last_read():
++    assert G._newest_seal(["frontier/B12_x/PREREG.md", "frontier/B1841_y/DESIGN.md"]) == "the newest in B1841"
++    assert "reads nothing" in G._newest_seal([])
++    assert "the newest in B" in G.gate_seal_ledger_current()[1] and "the newest in B" in G.gate_seal_provenance()[1]
+-- 
+2.43.0
+

@@ -28,4 +28,6 @@
 2. **Who reads.** This seat begins with a first reading of the rooms and sends you what it finds, with the lines. It has written parts of `docs/PRACTICES.md`, `GOVERNANCE.md` and the review's own pages, so the room of method needs another reader. It mends nothing: the pages are yours. A second reader would be good for the chain and the claims.
 3. **When.** It fits the pause with everyone. Nothing in it asks for a size.
 
+**Patch 0002, on 0001:** the seal gates read the seals of today (`WHAT_THE_READING_FOUND.md`, section 1). Its own tests pass; its gates and landing tests run after 0001's.
+
 **The first reading is in:** `WHAT_THE_READING_FOUND.md`, with the three readers' reports under `reading/`.

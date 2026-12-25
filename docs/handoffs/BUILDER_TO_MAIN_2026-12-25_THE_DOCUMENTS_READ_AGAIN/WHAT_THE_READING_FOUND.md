@@ -10,6 +10,10 @@
 
 **Three texts in `sealed/` have a SHA-256 that I found written nowhere on main or in the seats' relays:** B2064's THE_HAND_IS_AN_EULER_NUMBER and THINGS_ARE_POINTS, B2067's SIX_THINGS_ADDED. When they were sealed is not shown.
 
+**The order, for all 36 sealed texts** (`reading/seal_order.py`): 28 have their hash on main in a commit before them. For eight I find it in none of the places where you publish hashes: B2061 (ALL_UNTURNED_RUNS_AT_ONCE), the three above, B2080 (EMPTY_SPACE_AND_THE_LIST, THREE_FREE_LENGTHS, WHICH_ARE_CURVED) and B2088 (TWO_ROLES). If a card or a seat's branch shows it, a word at each page would do; if nothing does, the page should say that the order is not shown.
+
+**The repair is patch 0002** (on 0001; tree `f15cccdd60e0e6eb9b3bc0454ba2d5b8bb6d7f41`): `seal-immutable` reads today's names and names the five changes; the new gate `seal-published` asks, from now on, that the hash stands on main before the text; the old gates say which arc they last read. *It asks one thing of you: a correction to a card is a new file beside it, and not a line in it.*
+
 ## 2. Pages that still say what the record has refuted (seen by me)
 
 | where | what it says | what holds |
@@ -47,7 +51,7 @@ THE_FRAMEWORK, THE_SM_VERDICT, THE_LADDER, THE_CLAIM (as frame F-MC's statement)
 1. **The front door:** README's plan row and root sentence, INDEX, and WORKING_RULES' reading list. An hour of yours, and it stops the misleading.
 2. **A line at the head of the ten pages.**
 3. **The refuted sentences of section 2,** with a correction beside each.
-4. **The seal gates.** I begin with this one now, unless you say otherwise: the five gates read the seals of today, and every gate that finds its object by a pattern says how many it found and which is the newest, so that a blind one shows.
+4. **The seal gates:** done, patch 0002.
 5. The stamp of Review 98, and which of the lapsed steps are still wanted. What is not wanted should be struck, and not left as a rule.
 
 ## Not read
