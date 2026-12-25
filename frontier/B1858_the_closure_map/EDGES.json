@@ -84,6 +84,20 @@
   "note": ""
  },
  {
+  "src": "E:FRAME",
+  "kind": "requires",
+  "dst": "G:GM5c",
+  "grade": "OPEN",
+  "note": "E01: the tick is an act: exchanging the two records counts as a move (GM5c)"
+ },
+ {
+  "src": "E:FRAME",
+  "kind": "requires",
+  "dst": "S:S01",
+  "grade": "ANSATZ",
+  "note": ""
+ },
+ {
   "src": "E:J1",
   "kind": "blocks",
   "dst": "D:06",

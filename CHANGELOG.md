@@ -1,5 +1,11 @@
 # Changelog
 
+## S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)
+
+- **Frame E, the closed histories, on the inputs scoreboard** (the builder's M164 and M166, row 2246): fifteen choices and one whole number, printed at every landing with its course; that fields are flat (S01) is counted in for the first time; the list is held and not only the count, so a trade needs a line of its own.
+- **P-904, P-906:** how many waves of one hand a field of any kind has on a closed odd history, main's answer under seal, asked blind of agy-exp (M112).
+- **B2074, section 4:** agy-002's three points beside the small thought on one version (row 2245). Four pins moved. Notes M141, M168.
+
 ## S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)
 
 - **P-910:** a reason for reading a history up to the half-turn, main's, sealed and put openly to sm3 (M37), hostile, with the count left to sm3: a run H and the run -H are one closed path of shapes and close along the same curve of the same space.

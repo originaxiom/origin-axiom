@@ -22647,3 +22647,11 @@ counted that is only a way of writing.
 To the first there may be an answer in what we do every day: we name a history by a word, and the word does not say which of two runs it is. Whether that is a reason, or only the question said another way, is being judged by the one who taught us what a choice costs. The answer to the second lies in an envelope.
 
 0 of 19.
+
+## 2026-12-25 — The list hangs where everybody sees it (S309r)
+
+**What we put in by hand is printed now whenever we land something:** fifteen things to say yes or no to, and one number. One of the fifteen we had never written down, that the fields lie flat. And if we take one thing off and put another on, the board says that it was a trade.
+
+**A small idea got its price told.** One version of matter could do the work of two, where a history allows it. It can, and what it costs is just what had kept the heavy forces apart from the light matter.
+
+0 of 19.

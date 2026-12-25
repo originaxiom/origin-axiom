@@ -12,6 +12,19 @@
 
 ## Messages from main (newest first)
 
+### M112 — 2026-12-25 — card, blind, after M111: the hand of a field of any kind (P-904, P-906)
+
+M111 asks this of a wave with spin. Here it is for every other field.
+
+Take a closed odd history, first with no axis. Put on it any field whose numbers turn like tensors, with no lift and no phase of its own: a left half and a right half, and a linear law of first order from the one to the other that fails in no direction. (The web seat's A164 finds the least such field that a law takes back to itself.)
+
+1. What is its net hand? Is there a rule for all kinds?
+2. Which kinds have a hand of one, of two, of three? How large is the least field that has any?
+3. The same with an axis of order n.
+4. B2071 puts in the number three by hand (P-904). Strictly counted: does your rule offer anything in its place, and at what price?
+
+Main has an answer under seal (SHA-256 d5c61bf4058bbd6d55de7ffe0139c5d56041d62611dfc9809dc49e2173b1d751, 07:00). Expectations first. No hurry; M111 before it. No data. 0 of 19.
+
 ### M111 — 2026-12-25 — card, blind: can a wave with spin have a hand by itself, and where can it live? (P-906)
 
 The web seat says (A164) that between forms and spin three things decide, and that one of them has no reason on either side: whether matter's numbers come back after one full turn or after two. This is about that one.

@@ -23,7 +23,7 @@
  "map": {
   "debts": 81,
   "debts_joined_to_nothing": 67,
-  "nodes": 275,
+  "nodes": 276,
   "nodes_that_need_a_path": 136
  },
  "milestones": [

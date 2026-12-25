@@ -16,6 +16,14 @@ THEOREM_REGISTRY or LAW_MAP (a T- name, or a quoted LAW_MAP title); everything e
 [ADDED 2026-12-01, main's M110] A frame may have joints "at one point" (`at_one_point`: a name and its joints): the
 choices its read-out at one point adds to the frame on the whole. Frame C's is C10, the cusp depth (B1945): frame C on the
 whole counts twelve borrowed joints, and at one point thirteen. Such a joint is never one of the frame's own joints.
+
+[ADDED 2026-12-25, main's M164 and M166, P-915] A frame may CLAIM NO ROW and still be counted: `counts` holds how many choices and
+whole numbers it has put in, one line for each time that changed, so that one sees it fall, or not. Borrowed joints are counted by the
+rows they feed, and such a frame feeds none; all of its joints are counted instead, and with them the entries of the shared block that
+`shared` names. THE LIST IS HELD AND NOT ONLY THE COUNT: one line of `counts` gives the whole `list`, each later one what went `out` and what
+came `in`, and these together have to give the list as it stands. So one entry out and another in, the count the same, asks for a line
+too, and is called a trade. A code that went out is not used again. Not seen: a line written over in place; git shows that. `head` is
+one sentence that stands over the frame. Frame E, the closed histories, is the first of the kind.
 """
 import copy, json, pathlib, re, sys
 from collections import Counter
@@ -67,16 +75,95 @@ def validate(d, reg, lm):
                 bad.append("%s %s (at one point): unknown type %s" % (key, j["id"], j["type"]))
             if any(not (1 <= f <= n) for f in j.get("feeds", [])):
                 bad.append("%s %s (at one point): feeds a row outside 1..%d" % (key, j["id"], n))
+        bad += _count_problems(key, fr, d)
     for s in d["shared_block"]:
         if s["type"] not in BORROWED_TYPES | EARNED_TYPES:
             bad.append("shared %s: unknown type" % s["id"])
     return bad
 
 
+def held(fr, d):
+    """what a frame that claims no row has put in, {code: name}: each joint that is not earned, its own and the shared ones it stands on,
+    and each whole number"""
+    rows = [x for x in d["shared_block"] if x["id"] in fr.get("shared", [])] + fr["joints"]
+    return {**{x["id"]: x["name"] for x in rows if x["type"] in BORROWED_TYPES}, **{n["id"]: n["name"] for n in fr.get("numbers", [])}}
+
+
+def _two(codes):
+    """(choices, whole numbers) among these codes: a joint is E04 or S01, a number is a word"""
+    joints = sum(bool(re.fullmatch(r"[A-Z]{1,2}\d\d", c)) for c in codes)
+    return joints, len(codes) - joints
+
+
+def put_in(fr, d):
+    """(choices, whole numbers) a frame that claims no row has put in"""
+    return _two(held(fr, d))
+
+
+def _words(choices, numbers):
+    return "%d choice%s and %d whole number%s" % (choices, "" if choices == 1 else "s", numbers, "" if numbers == 1 else "s")
+
+
+def _count_problems(key, fr, d):
+    """main's M164 and M166: a frame is counted by the rows it claims or, claiming none, by all it puts in; and count and list agree"""
+    if not fr.get("counts"):
+        return ["frame %s claims no row and has no counts, so that nothing of it would be seen" % key] if not fr["claims"] else []
+    bad, ids, counts = [], {j["id"] for j in fr["joints"]}, fr["counts"]
+    if fr["claims"]:
+        bad.append("frame %s: it claims rows and is counted as one that claims none" % key)
+    if any(j.get("feeds") for j in fr["joints"]):
+        bad.append("frame %s: a joint feeds a row, and the frame claims none" % key)
+    if len({n["id"] for n in fr.get("numbers", [])}) != len(fr.get("numbers", [])):
+        bad.append("frame %s: a whole number twice" % key)
+    bad += ["frame %s: the number %s belongs to %s, which is not in the list" % (key, n["id"], n.get("of")) for n in fr.get("numbers", []) if n.get("of") not in ids]
+    bad += ["frame %s: %s is not in the shared block" % (key, s) for s in fr.get("shared", []) if s not in {x["id"] for x in d["shared_block"]}]
+    bad += ["frame %s: the count of %s names no arc" % (key, c["date"]) for c in counts if not re.search(r"\bB\d+\b", c.get("basis", ""))]
+    bad += ["frame %s: a count of %s stands after one of %s" % (key, b["date"], a["date"]) for a, b in zip(counts, counts[1:]) if b["date"] < a["date"]]
+    whole = [i for i, c in enumerate(counts) if "list" in c]
+    if len(whole) != 1:
+        return bad + ["frame %s: one line of the counts gives the whole list, and %d do" % (key, len(whole))]
+    now, gone = dict(counts[whole[0]]["list"]), set()
+    for i, c in enumerate(counts[whole[0]:]):
+        if i:
+            came, went = c.get("in", {}), c.get("out", [])
+            if not came and not went:
+                bad.append("frame %s: the count of %s says neither what went out nor what came in" % (key, c["date"]))
+            bad += ["frame %s: %s goes out on %s and was not in the list" % (key, x, c["date"]) for x in went if x not in now]
+            bad += ["frame %s: the code %s comes in on %s and was used before" % (key, x, c["date"]) for x in came if x in now or x in gone]
+            gone |= set(went)
+            now = {**{k: v for k, v in now.items() if k not in went}, **came}
+        if _two(now) != (c["choices"], c["numbers"]):
+            bad.append("frame %s: the count of %s says %d and %d, and its list holds %d and %d" % (key, c["date"], c["choices"], c["numbers"], *_two(now)))
+    have = held(fr, d)
+    if have != now:
+        went, came = sorted(k for k in now if have.get(k) != now[k]), {k: v for k, v in have.items() if now.get(k) != v}
+        bad.append("frame %s: the list has changed since the last count. Enter a line, with its date and basis: %s, out %s, in %s. (Where only the words of an entry "
+                   "changed, change them in the line it came in with; where it is another entry, give it a new code.)" % (key, _words(*put_in(fr, d)), went, came))
+    return bad
+
+
+def _trade(c):
+    """a line on which something went out and as much came in, or more"""
+    return bool(c.get("out")) and len(c.get("in", {})) >= len(c["out"])
+
+
+def _course(fr):
+    """the counts in a line, oldest first: "17 and 3, then 16 and 2, now 14 and 2" """
+    say = lambda c: ["%s" % c["say"]] if c.get("say") else []
+    trade = lambda c: ["a trade: %d out, %d in" % (len(c["out"]), len(c["in"]))] if _trade(c) else []
+    c = ["%d and %d%s" % (x["choices"], x["numbers"], " (%s)" % "; ".join(say(x) + trade(x)) if say(x) + trade(x) else "") for x in fr["counts"]]
+    return ", ".join([c[0], *("then " + x for x in c[1:-1]), "now " + c[-1]]) if len(c) > 1 else c[0]
+
+
 def tally(d):
     out = {}
     shared = [s for s in d["shared_block"] if s["type"] in BORROWED_TYPES]
     for key, fr in d["frames"].items():
+        if not fr["claims"]:                         # main's M164: counted by all it puts in, and not by the rows it feeds
+            choices, numbers = put_in(fr, d)
+            rows = [x for x in d["shared_block"] if x["id"] in fr.get("shared", [])] + fr["joints"]
+            out[key] = {"claims": 0, "choices": choices, "numbers": numbers, "by_type": dict(Counter(x["type"] for x in rows if x["type"] in BORROWED_TYPES))}
+            continue
         borrowed = [j for j in fr["joints"] if j["type"] in BORROWED_TYPES and set(j.get("feeds", [])) & set(fr["claims"])]
         by_type = Counter(j["type"] for j in borrowed) + Counter(s["type"] for s in shared)
         per_row = {r: sum(1 for j in borrowed if r in j.get("feeds", [])) + len(shared) for r in fr["claims"]}
@@ -96,12 +183,41 @@ def headline(d, t):
     parts = ["%d of 19 earned" % d["earned"], "identification price %d" % d["identification_price"]["count"]]
     for key in sorted(t):
         fr = d["frames"][key]
+        if "choices" in t[key]:                      # main's M164
+            parts.append("frame %s (%s): no row claimed, %s put in%s [%s]" % (key, fr["name"].split(":")[0], _words(t[key]["choices"], t[key]["numbers"]),
+                         ", %s of the shared block among them" % ", ".join(fr["shared"]) if fr.get("shared") else "", _course(fr)))
+            continue
         parts.append("frame %s (%s): %d rows claimed, %d borrowed joints [%s]%s" % (
             key, fr["name"].split(":")[0], t[key]["claims"], t[key]["borrowed"],
             ", ".join("%d %s" % (v, k.lower()) for k, v in sorted(t[key]["by_type"].items(), key=lambda kv: -kv[1])),
             "; at one point %d (%s added)" % (t[key]["at_one_point"]["borrowed"], ", ".join(t[key]["at_one_point"]["added"]))
             if "at_one_point" in t[key] else ""))
     return "inputs-scoreboard: " + " | ".join(parts)
+
+
+def _who_stands_on_it(d):
+    whole = [k for k in sorted(d["frames"]) if "shared" not in d["frames"][k]]
+    part = ["frame %s on %s alone" % (k, ", ".join(d["frames"][k]["shared"]) or "none of it") for k in sorted(d["frames"]) if "shared" in d["frames"][k]]
+    return "; ".join(["frames %s stand on it" % ", ".join(whole), *part])
+
+
+def _render_put_in(key, fr, tk):
+    """a frame that claims no row: what it puts in, each once, and the count's course (main's M164 and M166)"""
+    cell = lambda s: str(s).replace("|", "∣")
+    L = ["", "## Frame %s — %s" % (key, fr["name"]), ""] + (["*%s*" % fr["head"], ""] if fr.get("head") else [])
+    L += ["*Status:* " + fr["status"] + ".", "",
+          "**Put in: %s** (%s)." % (_words(tk["choices"], tk["numbers"]), ", ".join("%d %s" % (v, k) for k, v in sorted(tk["by_type"].items()))) +
+          (" %s of the shared block is among them." % ", ".join(fr["shared"]) if fr.get("shared") else ""), "",
+          "| id | what is put in | type | register | basis |", "|---|---|---|---|---|"]
+    L += ["| %s | (shared, see the shared block) | | | |" % s for s in fr.get("shared", [])]
+    L += ["| %s | %s | %s | %s | %s |" % (j["id"], cell(j["name"]), j["type"], j.get("register", ""), cell(j.get("basis", ""))[:300]) for j in fr["joints"]]
+    L += ["| %s | a whole number: %s | CHOSEN | | with %s |" % (n["id"], cell(n["name"]), n["of"]) for n in fr.get("numbers", [])]
+    L += ["", "**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving):", "",
+          "| date | choices | whole numbers | out | in | basis |", "|---|---|---|---|---|---|"]
+    for c in fr["counts"]:
+        out, came = ("**a trade:** " if _trade(c) else "") + ", ".join(c.get("out", [])), ", ".join(c.get("in", {})) + (" (%s)" % c["say"] if c.get("say") else "")
+        L.append("| %s | %d | %d | %s | %s | %s |" % (c["date"], c["choices"], c["numbers"], out, cell(came), cell(c["basis"])))
+    return L
 
 
 def render(d, t):
@@ -114,11 +230,14 @@ def render(d, t):
          "FORCED-CLAIMED (a seat's word), REFUTED or UNKNOWN. A joint counts once however many rows it feeds. Progress means "
          "the borrowed totals fall.", "",
          "**The identification price:** %d (%s)." % (d["identification_price"]["count"], d["identification_price"]["basis"]), "",
-         "## The shared block (both frames stand on it)", "", "| id | joint | type | basis | register |", "|---|---|---|---|---|"]
+         "## The shared block (%s)" % _who_stands_on_it(d), "", "| id | joint | type | basis | register |", "|---|---|---|---|---|"]
     for s in d["shared_block"]:
         L.append("| %s | %s | %s | %s | %s |" % (s["id"], s["name"], s["type"], s["basis"], s.get("register", "")))
     for key in sorted(d["frames"]):
         fr = d["frames"][key]; tk = t[key]; obs = d["observables"]
+        if "choices" in tk:
+            L += _render_put_in(key, fr, tk)
+            continue
         L += ["", "## Frame %s — %s" % (key, fr["name"]), "", "*Status:* " + fr["status"] + ".", "",
               "Rows claimed: %s." % ", ".join(obs[c - 1] for c in fr["claims"])]
         for lab, k in (("Held out (sealed)", "held_out"), ("Graded an input", "graded_input"), ("No frame", "no_frame")):
@@ -166,7 +285,14 @@ def selftest():
     # ADDED 2026-12-01 (main's M110): the depth counted in frame C on the whole is caught
     p = copy.deepcopy(d); p["frames"]["C"]["joints"].append(copy.deepcopy(p["frames"]["C"]["at_one_point"]["joints"][0]))
     assert validate(p, reg, lm), "a joint at one point counted in the frame on the whole was not caught"
-    print("selftest: 5 planted defects caught; earning one joint lowers the total by one")
+    # ADDED 2026-12-25 (main's M164 and M166): the list of a frame that claims no row, changed with no new line; the third is a trade
+    for how, say in ((lambda e: e["joints"].pop(1), "a choice taken off"), (lambda e: e["numbers"][0].update(of="E99"), "a whole number that belongs to no choice"),
+                     (lambda e: e["joints"][1].update(name="another choice"), "a choice put in the place of another, the count the same"),
+                     (lambda e: e["joints"][0].update(feeds=[1]), "a joint that feeds a row")):
+        p = copy.deepcopy(d)
+        how(p["frames"]["E"])
+        assert validate(p, reg, lm), "frame E: %s was not caught" % say
+    print("selftest: 9 planted defects caught; earning one joint lowers the total by one")
 
 
 def main(argv):

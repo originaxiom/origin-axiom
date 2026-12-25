@@ -10,7 +10,7 @@ by a quote that the builder checks.*
 |---|---|---|
 | DERIVED | held on the record as proved outright (the map checks the citation, not the proof) | 13 |
 | CONDITIONAL | proved given named premises, a tag or a numerical identification | 18 |
-| RECORD | a fact about the record's own state, checked at its source | 2 |
+| RECORD | a fact about the record's own state, checked at its source | 3 |
 | CONFIRMED | a registered falsifiable claim that observation has confirmed | 1 |
 | POSTULATED | assumed by the foundation | 12 |
 | TAGGED | a tagged working postulate (the owner's ruling) | 2 |
@@ -138,6 +138,7 @@ by a quote that the builder checks.*
 | A:A11 | CHOSEN | thread | one address: one tau, one line, one point coupling for all sectors. | docs/TOTAL_INPUTS_SCOREBOARD.md; P-555 (QUEUED) |
 | A:A12 | CHOSEN | thread | the scale: tree level at M_Z, no running. | docs/TOTAL_INPUTS_SCOREBOARD.md; P-570 (DONE) |
 | B:FRAME | LANE-PROPOSED | thread | The agy lane's complete picture claims 23 rows on 45 borrowed joints, 3 of them refuted on main; none certified by the lane's own counter. | docs/TOTAL_INPUTS_SCOREBOARD.md; B1832; P-624 (QUEUED); P-661 (DONE) |
+| E:FRAME | RECORD | weave | The frame of the closed histories claims no row of the nineteen. It puts in 15 choices and 1 whole number (17 and 3 when it was first counted). | docs/TOTAL_INPUTS_SCOREBOARD.md; B2075; P-915 (QUEUED) |
 | FA:F1 | CONDITIONAL | thread | the frame: B1656's four-channel coupling (B1644/B1736 form), sector residues on a flat line, the end norm sqrt(2*pi*L + c_s)*R_s, closed-form channel norms c_s. | docs/TOTAL_INPUTS_SCOREBOARD.md |
 | FA:F2 | CONDITIONAL | thread | the sector charges (q_L, q_R) of up, down, lepton and the LL pair. | docs/TOTAL_INPUTS_SCOREBOARD.md |
 | FA:F3 | CONDITIONAL | thread | the F_10 direction's components and scalar in closed form, given the direction. | docs/TOTAL_INPUTS_SCOREBOARD.md |
@@ -385,7 +386,7 @@ by a quote that the builder checks.*
 
 ## The nodes that no edge joins
 
-25 of the 194 nodes that are not debts, and 67 of the 81 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+25 of the 195 nodes that are not debts, and 67 of the 81 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
 
 | id | layer | kind | grade |
 |---|---|---|---|

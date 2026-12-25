@@ -2003,6 +2003,31 @@
   "weave_or_thread": "thread"
  },
  {
+  "id": "E:FRAME",
+  "layer": "5 values",
+  "kind": "record",
+  "grade": "RECORD",
+  "text": "The frame of the closed histories claims no row of the nineteen. It puts in 15 choices and 1 whole number (17 and 3 when it was first counted).",
+  "pins": [
+   [
+    "docs/TOTAL_INPUTS_SCOREBOARD.md",
+    "**Put in: 15 choices and 1 whole number**"
+   ]
+  ],
+  "rows": [
+   "P-915"
+  ],
+  "arcs": [
+   "B2075"
+  ],
+  "note": "",
+  "by_type": {},
+  "rows_live": {
+   "P-915": "QUEUED"
+  },
+  "weave_or_thread": "weave"
+ },
+ {
   "id": "FA:F1",
   "layer": "5 values",
   "kind": "joint",

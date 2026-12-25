@@ -1491,6 +1491,212 @@
      }
     ]
    }
+  },
+  "E": {
+   "name": "the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2075)",
+   "claims": [],
+   "held_out": [],
+   "graded_input": [],
+   "no_frame": [],
+   "shared": [
+    "S01"
+   ],
+   "joints": [
+    {
+     "id": "E01",
+     "name": "the tick is an act: exchanging the two records counts as a move (GM5c)",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 1), B2074 (section 5)",
+     "feeds": [],
+     "register": "GENESIS GM5c",
+     "same_as": ""
+    },
+    {
+     "id": "E02",
+     "name": "a closed history is read as a space",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 2), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E03",
+     "name": "it closes along the turn done twice, and two special points stay",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 2), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E04",
+     "name": "matter is the forms on that space",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 3), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E05",
+     "name": "one half of them: the hand is the parity of the degree",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 3), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E06",
+     "name": "there are further dimensions, with lengths and a time, in which matter has a spin",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 4), B2074 (section 5)",
+     "feeds": [],
+     "register": "P-917 (done: how many is no longer put in, B2075)",
+     "same_as": ""
+    },
+    {
+     "id": "E07",
+     "name": "one copy: the even half of the exterior algebra of the five, and not both",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 5), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E08",
+     "name": "matter's index is the run's own level",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 6), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E09",
+     "name": "the group of the five is gauged",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 6), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E10",
+     "name": "matter is the exterior algebra of its index",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 6), B2074 (section 5)",
+     "feeds": [],
+     "register": "P-918",
+     "same_as": ""
+    },
+    {
+     "id": "E11",
+     "name": "something charged stands",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 7), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E12",
+     "name": "a history is read up to the half-turn",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 8), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E13",
+     "name": "the half-turn does to the five what it does to the places of the level",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 8), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    },
+    {
+     "id": "E14",
+     "name": "there are three copies",
+     "type": "CHOSEN",
+     "basis": "B2071 (section 3, row 9), B2074 (section 5)",
+     "feeds": [],
+     "register": "",
+     "same_as": ""
+    }
+   ],
+   "numbers": [
+    {
+     "id": "three",
+     "of": "E14",
+     "name": "how many copies there are"
+    }
+   ],
+   "counts": [
+    {
+     "date": "2026-12-24",
+     "choices": 17,
+     "numbers": 3,
+     "basis": "B2064, section 6"
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 16,
+     "numbers": 2,
+     "basis": "B2065: the still field on the five follows; the level is the run's own"
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 14,
+     "numbers": 2,
+     "basis": "B2071, section 3: matter is the forms, for a spin, the state and two signs",
+     "list": {
+      "E01": "the tick is an act: exchanging the two records counts as a move (GM5c)",
+      "E02": "a closed history is read as a space",
+      "E03": "it closes along the turn done twice, and two special points stay",
+      "E04": "matter is the forms on that space",
+      "E05": "one half of them: the hand is the parity of the degree",
+      "E06": "there are further dimensions, with lengths and a time, in which matter has a spin",
+      "E07": "one copy: the even half of the exterior algebra of the five, and not both",
+      "E08": "matter's index is the run's own level",
+      "E09": "the group of the five is gauged",
+      "E10": "matter is the exterior algebra of its index",
+      "E11": "something charged stands",
+      "E12": "a history is read up to the half-turn",
+      "E13": "the half-turn does to the five what it does to the places of the level",
+      "E14": "there are three copies",
+      "four": "how many further dimensions there are",
+      "three": "how many copies there are"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 15,
+     "numbers": 2,
+     "basis": "B2073 (sm3's M35: the fields are flat); main's M166: counted as for the other frames, and nothing new put in",
+     "say": "with S01, which was never in the numbers before",
+     "in": {
+      "S01": "a flat bundle on the fibre (no curvature, flux or continuous moduli from the geometry)"
+     },
+     "out": []
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 15,
+     "numbers": 1,
+     "basis": "B2075: the four comes with the five, if nothing else is there",
+     "in": {},
+     "out": [
+      "four"
+     ]
+    }
+   ],
+   "status": "claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change",
+   "head": "Nothing else is there: no further field (B2075, section 3). It is no entry, since every frame has it; agy-exp would charge it."
   }
  }
 }

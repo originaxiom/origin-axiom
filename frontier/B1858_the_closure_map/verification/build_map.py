@@ -156,6 +156,24 @@ def build():
                       text="The agy lane's complete picture claims 23 rows on %d borrowed joints, %d of them refuted on main; none certified by the lane's own counter." % (borrowed_b, bcount.get("REFUTED", 0)),
                       pins=[["docs/TOTAL_INPUTS_SCOREBOARD.md", "**Borrowed joints: %d**" % borrowed_b], ["docs/TOTAL_INPUTS_SCOREBOARD.md", "0 certified by the lane's own counter"]],
                       rows=["P-624", "P-661"], arcs=["B1832"], note="", by_type=dict(bcount)))
+    # ADDED 2026-12-25 (main's M164): a frame that claims no row stands on the map as one entry, with what it puts in and the
+    # count's course; its entries are not on the way to the six, so none of them enters the budget of the candidate frame
+    for key, fr in sorted(sb["frames"].items()):
+        if fr["claims"]:
+            continue
+        now, first = fr["counts"][-1], fr["counts"][0]
+        words = "%d choices and %d whole number%s" % (now["choices"], now["numbers"], "" if now["numbers"] == 1 else "s")
+        nodes.append(dict(id="%s:FRAME" % key, layer="5 values", kind="record", grade="RECORD",       # a count, checked at its source
+                          text="The frame of %s claims no row of the nineteen. It puts in %s (%d and %d when it was first counted)." % (
+                              fr["name"].split(":")[0], words, first["choices"], first["numbers"]),
+                          pins=[["docs/TOTAL_INPUTS_SCOREBOARD.md", "**Put in: %s**" % words]],
+                          rows=["P-915"], arcs=re.findall(r"\bB\d+\b", now["basis"]), note="", by_type={}))
+        # what it rests on that the map holds already: the entries of the shared block it names, and each grammar move an entry names
+        for s in fr.get("shared", []):
+            edges.append(dict(src="%s:FRAME" % key, kind="requires", dst="S:%s" % s, grade=next(j["type"] for j in sb["shared_block"] if j["id"] == s), note=""))
+        for j in fr["joints"]:
+            for g in re.findall(r"\((GM\d+[a-z]?)\)", j["name"]):
+                edges.append(dict(src="%s:FRAME" % key, kind="requires", dst="G:%s" % g, grade="OPEN", note="%s: %s" % (j["id"], j["name"])))
     for n in list(nodes):
         if n["id"].startswith(("A:", "S:")):
             edges.append(dict(src="V:SIX", kind="requires", dst=n["id"], grade=n["grade"], note=""))
@@ -206,6 +224,8 @@ def build():
             n["weave_or_thread"] = S.WT[n["id"]]
         elif n["id"].startswith(("A:", "S:", "FA:", "B:")):
             n["weave_or_thread"] = "thread"            # a value frame is a thread instrument at one address
+        elif n["id"].endswith(":FRAME"):
+            n["weave_or_thread"] = "weave"             # main's M166: what it rests on is about every closed odd history, and picks none
         elif n["kind"] in ("debt", "duty", "closure", "framing"):
             n["weave_or_thread"] = "n/a"
         else:

@@ -78,11 +78,13 @@ LAW_ROW = re.compile(r"\b[A-Z][A-Z-]{3,} \d{1,4}\b")
 # codes are left out: B01 to B48 are spelled as the arcs B1 to B48 are named ("B12"), and the roadmap counts no frame B.
 # A scoreboard that cannot be read leaves the hand list as it stood.
 SCOREBOARD_FILE = HERE.parents[1] / "docs" / "total_inputs_scoreboard.json"
-JOINT_FRAMES = ("A", "C")
+# ADDED 2026-12-25 (main's M164, M166): and frame E, the closed histories (E01 to E14). E10 to E12 are error classes of docs/ERROR_LEDGER.md
+# as well; no card has named one when this was written
+JOINT_FRAMES = ("A", "C", "E")
 
 
 def scoreboard_joints(path=SCOREBOARD_FILE):
-    """the joint codes of the scoreboard's shared block and of frames A and C, the joints at one point included (main's
+    """the joint codes of the scoreboard's shared block and of frames A, C and E, the joints at one point included (main's
     M110: C10), sorted; () if the file cannot be read"""
     try:
         d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
