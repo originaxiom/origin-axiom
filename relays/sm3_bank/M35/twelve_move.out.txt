@@ -1,0 +1,11 @@
+F F F parity (1, -1) 2 - trace of l = 0.05 solved
+F F F parity (1, -1) 2 - trace of l = 0.3 solved
+F F F parity (-1, 1) 2 - trace of l = 0.05 solved
+F F F parity (-1, 1) 2 - trace of l = 0.3 solved
+F F F parity (-1, -1) 2 - trace of l = 0.05 solved
+F F F parity (-1, -1) 2 - trace of l = 0.3 solved
+L L P parity (1, -1) 2 - trace of l = 0.05 solved
+L L P parity (1, -1) 2 - trace of l = 0.3 solved
+L L P F F parity (-1, 1) 2 - trace of l = 0.05 solved
+L L P F F parity (-1, 1) 2 - trace of l = 0.3 solved
+the directions are real motions: True

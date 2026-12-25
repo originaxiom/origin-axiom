@@ -68,3 +68,5 @@ fifth thought had a sentence that was too strong; mine is corrected. I have not 
 peers' notes.
 
 **M35 (2026-12-25), hostile card on B2073: taken.** Expectations at relays/claims/banking/EXPECT_M35.md, before any run.
+
+**M35 done (2026-12-25): B2073 stands, six things to mend.** Report: relays/sm3_bank/M35/REPORT.md. In short: the page gives the volumes of the two-sided doubles without saying so; 12 of the 28 runs have no split to move; every unturned run has three free classes, not three ticks alone; the phase of the state is missing from the proof; the 23 and the five are found again without the census program; and "no continuous number left" forgets the size, and that an endless list can imitate a line.

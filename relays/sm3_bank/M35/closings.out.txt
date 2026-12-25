@@ -1,0 +1,38 @@
+LP                turn 120 axis 3 curve x axis   3.0000 open 1.0149 closed no volume
+LLP               turn  90 axis 2 curve x axis   3.3636 open 1.8319 closed no volume
+LLLP              turn 120 axis 3 curve x axis   6.0667 open 2.4069 closed 1.5173 double 3.0345
+LPLPLP            turn   0 axis 1 curve x axis   3.0000 open 3.0448 closed no volume
+LLPLPLP           turn  90 axis 2 curve x axis   6.8288 open 3.7775 closed 2.6667 double 5.3335
+LLLLLP            turn 120 axis 3 curve x axis   6.5036 open 3.0335 closed 2.0601 double 4.1202
+LLPLLPLP          turn 120 axis 3 curve x axis  12.1581 open 4.5581 closed 4.1153 double 8.2305
+LPLPLPLPLP        turn 120 axis 3 curve x axis  15.0000 open 5.0747 closed 4.7055 double 9.4110
+LLLLLLP           turn  90 axis 2 curve x axis   4.3108 open 3.1957 closed no volume
+   the matrices run away; (part closed, volume): [(0.97, 0.422), (0.991, 0.167)]
+LLLLPLPLP         turn  90 axis 2 curve x axis   7.1420 open 4.4776 closed 3.2759 double 6.5517
+LLPLLPLLP         turn  90 axis 2 curve x axis  10.0908 open 5.4958 closed 4.7079 double 9.4158
+LLLLLLLP          turn 120 axis 3 curve x axis   6.4032 open 3.3053 closed 2.2432 double 4.4863
+LLLLLPLPLP        turn   0 axis 1 curve x axis   3.5627 open 4.6415 closed no volume
+LLLLPLLPLP        turn 120 axis 3 curve x axis  12.4957 open 5.2807 closed 4.8294 double 9.6587
+LLLLPLPLLP        turn 120 axis 3 curve x axis  12.4957 open 5.2807 closed 4.8294 double 9.6587
+LLLPLLPLLP        turn 120 axis 3 curve x axis  15.7845 open 6.0253 closed 5.6801 double 11.3602
+LLLPLPLPLPLP      turn 120 axis 3 curve x axis  16.1100 open 6.1914 closed 5.8484 double 11.6968
+LLPLPLLPLPLP      turn 120 axis 3 curve x axis  17.0184 open 6.4583 closed 6.1389 double 12.2779
+LPLPLPLPLPLPLP    turn 120 axis 3 curve x axis  21.0000 open 7.1046 closed 6.8372 double 13.6744
+LLLLLLPLPLP       turn  90 axis 2 curve x axis   7.0961 open 4.7482 closed 3.4637 double 6.9274
+LLLLLPLLPLP       turn  90 axis 2 curve x axis   8.1911 open 5.4463 closed 4.3949 double 8.7897
+LLLLLPLPLLP       turn  90 axis 2 curve x axis   8.1911 open 5.4463 closed 4.3949 double 8.7897
+LLLLPLPLPLPLP     turn  90 axis 2 curve x axis  10.8318 open 6.4304 closed 5.6433 double 11.2866
+LLLPLLLPLLP       turn  90 axis 2 curve x axis  11.1959 open 6.5947 closed 5.8656 double 11.7312
+LLLPLPLLPLPLP     turn  90 axis 2 curve x axis  11.3759 open 6.8431 closed 6.1203 double 12.2406
+LLLPLPLPLLPLP     turn  90 axis 2 curve x axis  11.3759 open 6.8431 closed 6.1203 double 12.2406
+LLPLLPLPLLPLP     turn  90 axis 2 curve x axis  12.5671 open 7.2322 closed 6.5848 double 13.1696
+LLPLPLPLPLPLPLP   turn  90 axis 2 curve x axis  14.3214 open 7.8109 closed 7.2514 double 14.5028
+runs with a hand 28 with a volume 23 without: ['LP', 'LLP', 'LPLPLP', 'LLLLLLP', 'LLLLLPLPLP']
+volumes from 1.5173 to 7.2514; of the two-sided double from 3.0345 to 14.5028
+different volumes: 20
+curve times axis above six just on those with a volume: True
+one family, L done k times and P: 3 1.5173; 5 2.0601; 7 2.2432; 9 2.3213; 11 2.3612; 13 2.3843; 
+up to 4 adds: 5 runs with a hand, every volume below 4.06
+up to 8 adds: 28 runs with a hand, every volume below 8.12
+up to 12 adds: 233 runs with a hand, every volume below 12.18
+up to 16 adds: 2604 runs with a hand, every volume below 16.24

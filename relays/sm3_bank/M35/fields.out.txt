@@ -1,0 +1,9 @@
+odd runs of up to eight adds by turn of the cube: {0: 2, 90: 14, 120: 12, 180: 14} all 42 with a hand 28
+runs of up to 9 adds: 72
+turn 0 runs 6 {'still': 0, 'still_open': 1, 'state_open': 0, 'split': (0, 0, 0), 'split_open': (0, 0, 0), 'signed': (1, 1, 1), 'state': 0, 'space': 3}
+turn 90 runs 14 {'still': 0, 'still_open': 1, 'state_open': 0, 'split': (0,), 'split_open': (0,), 'signed': (1,), 'state': 0, 'space': 1}
+turn 120 runs 31 {'still': 0, 'still_open': 1, 'state_open': 0, 'split': (), 'split_open': (), 'signed': (), 'state': 0, 'space': 1}
+turn 180 runs 8 {'still': 0, 'still_open': 1, 'state_open': 2, 'split': (0,), 'split_open': (0,), 'signed': (1,), 'state': 1, 'space': 0}
+turn 180 runs 10 {'still': 0, 'still_open': 1, 'state_open': 2, 'split': (0, 0, 0), 'split_open': (0, 0, 0), 'signed': (1, 1, 1), 'state': 2, 'space': 1}
+turn 180 runs 3 {'still': 0, 'still_open': 1, 'state_open': 2, 'split': (0,), 'split_open': (0,), 'signed': (1,), 'state': 2, 'space': 1}
+the three fields cannot be moved, to first order, on every run with a hand: True
