@@ -46,6 +46,7 @@ no room on the tick. Three ticks is the least history that has five for its leve
 **What a closed history does not give by itself (B2066):** the split between strong and weak, which energy at one loop is against and no free matter can feel, and the three. Both are still put in by hand (P-904, P-910).
 **A place where three comes (B2067; its hostile reading is not in yet):** the undisturbed state may carry a phase on each record, and a closed history keeps as many such versions as its trace. Only five histories have five for their level; only the two of trace six let the state
 and the five close together; and there three versions have a hand. Room for three, and no reason for them yet (P-912).
+**Two flat histories (B2068):** of all closed odd histories exactly two are flat, the tick with an axis of order three and the tick done three times with none. That a history's space has to be flat is not shown.
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.

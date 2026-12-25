@@ -19752,7 +19752,7 @@
    ],
    "refs": [],
    "obstacle": "gauge_dict",
-   "obstacle_conf": 17,
+   "obstacle_conf": 19,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -19905,6 +19905,33 @@
    "obstacle_conf": 13,
    "status": "banked",
    "domain": "topology"
+  },
+  "B2068": {
+   "slug": "exactly two closed odd histories are flat the tick with an axis of order three and the tick done three times with none flat asks for the golden ratio and it brings five",
+   "motifs": [
+    "golden"
+   ],
+   "refs": [],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2069": {
+   "slug": "if the forces carry the undisturbed state too their own fermions can be matter once in e8 alone on histories that turn the cube by a third and only while the end is open",
+   "motifs": [
+    "closing",
+    "eisenstein",
+    "golden",
+    "z3_generation",
+    "amphichiral_cp",
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "gauge_dict",
+   "obstacle_conf": 13,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B206": {
    "slug": "golden spin cover e8",

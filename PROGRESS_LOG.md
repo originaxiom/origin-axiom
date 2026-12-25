@@ -22531,3 +22531,15 @@ counted that is only a way of writing.
 **What it is not.** It is not a reason for three generations. It is a place where three has room, and where a fourth would have none. In the usual way of thinking a world uses one version and not all of them, and nothing we know asks for more. One of us was asked to say that as hard as possible, and did. But five and three, which we had always put in one by one, stand there together, and nobody had been looking for it.
 
 0 of 19.
+
+## 2026-12-25 — Two flat ones, and what we would rather not need (S309h)
+
+**Flat.** Close a history and ask whether the space it leaves is flat, like a sheet and not like a ball. Of all the histories of our kind exactly two are: our simplest one, with an axis through it, and the same done three times, with none. One of us proved it in half a page.
+
+**The forces again.** We had asked whether the forces could make matter out of themselves, and said no. We had put something in without noticing. Taking it out, there is one yes, in one group, once, and only while the history is left open. Two of us found it without seeing the other's page. We write it down and leave it there: it needs more put in than it gives.
+
+**Three, with more against it.** The place where three had room last night has two more things against it. We wrote them on its page ourselves.
+
+**And a question,** closed in an envelope: perhaps what we call matter needs much less than we have been giving it.
+
+0 of 19.

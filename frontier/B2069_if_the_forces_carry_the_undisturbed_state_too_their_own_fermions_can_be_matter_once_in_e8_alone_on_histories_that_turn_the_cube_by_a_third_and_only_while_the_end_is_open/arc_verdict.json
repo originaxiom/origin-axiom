@@ -1,0 +1,27 @@
+{
+ "id": "B2069",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2059",
+  "B2064",
+  "B2051"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the builder's blind answer (M157, harvest row 2209): the same case, and the exhaustive computation that nothing else passes, which main had only sampled"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the seven-dimensional gauge multiplet of a simple group on the space of a run with an odd number of swaps, its end open, the undisturbed state in the internal SU(2) and, through an SU(2), in the gauge group",
+  "object": "whether its fermions alone give one-handed matter free of anomalies for everything still gauged",
+  "reach": "class",
+  "hypotheses": "T in the connected part of what commutes with the state, for the exceptional groups; that nothing else passes is the builder's computation"
+ },
+ "claim_one_line": "IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2) whose triplet is SU(3)'s, on histories that turn the cube by a third, with T leaving Spin(10) x U(1) of E6 and the phase x on the 16 between 1/9 and 1/8 or its mirror image, one whole 27 of one hand stands and nothing of the 78; that no other simple group, SU(2) or turn gives any is the builder's exhaustive computation, sampled by main; and since the forces that are left have phase 0 their own fermion never goes over the closing, so the case lives with an open end only.",
+ "weave_or_thread": "weave (every run with an odd number of swaps and every simple group; nothing is built on it)"
+}

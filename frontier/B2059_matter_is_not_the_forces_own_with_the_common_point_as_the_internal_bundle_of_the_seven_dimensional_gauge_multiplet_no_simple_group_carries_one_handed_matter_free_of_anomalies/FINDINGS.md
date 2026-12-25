@@ -1,5 +1,7 @@
 # B2059 — Matter is not the forces' own: with the common point as the internal bundle of the seven-dimensional gauge multiplet, no simple group carries one-handed matter free of anomalies
 
+*[2026-12-25: this puts the gauge group trivial along the two records. What happens if it carries the undisturbed state too: B2069, one case, with an open end.]*
+
 **Verdict: NEGATIVE,** a theorem since 2026-12-24: for every compact connected group of any rank, in three lines (agy-exp's, M94, harvest row 2165; checked by main), and outside the identity's component for every simple group. Main's own list, every simple group to rank 8 over every position of the turn, agrees; data-free. *[It was PROVISIONAL until that second computation.]* Main, 2026-12-24. A weave result: every closed run with an odd number of swaps that leaves the cube unturned, none chosen. **0 of 19.**
 
 ## The question (P-897), and why it was worth asking

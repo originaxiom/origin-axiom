@@ -1,5 +1,13 @@
 # Changelog
 
+## S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)
+
+- **B2068** (PROVED; the SM seat's): of all closed odd histories exactly two are flat, the tick with an axis of order three and three ticks with none.
+- **B2069** (PROVED for its case; the builder's and main's, each without the other's): with the undisturbed state in the gauge group as well, E8 alone gives one-handed matter of its own, one whole 27, on histories that turn the cube by a third, for a phase in an open range; it does not go over a closing. P-905 closed. Nothing is built on it.
+- **The web seat's A159 to A162** read: its theorem that in every finite size nothing but the common point is kept by every move with the end loop a number (checked by hand). A meaning of PF5 relayed from the author is not a ruling until said to main.
+- **B2067**: two more things against its reading; the three hangs on the state being flat.
+- **P-913** opened: is matter just the forms on the closed history? Sealed, asked blind of agy-exp (M105). Rows 2212 to 2215; M131, M132 (agy-002, two hostile cards), M152 (the web seat).
+
 ## S309g THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (B2067; P-911, P-912) (2026-12-25)
 
 - **B2067** (PROVED for counts and closings; exact; found blind by agy-exp too, M103): a closed odd run keeps as many versions of the undisturbed state, with a phase on each record, as its trace; where the state itself has a hand the odd part of the trace have one; each has exactly one wave; own level exactly five leaves five histories, traces 1, 4 and 6; only the two of trace six close the state and the five things together, and there three versions have a hand. Not claimed: that they are generations. With a figure and the case against.

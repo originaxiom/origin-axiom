@@ -48,6 +48,7 @@ no room on the tick. Three ticks is the least history that has five for its leve
 **What a closed history does not give by itself (B2066):** the split between strong and weak, which energy at one loop is against and no free matter can feel, and the three. Both are still put in by hand (P-904, P-910).
 **A place where three comes (B2067; its hostile reading is not in yet):** the undisturbed state may carry a phase on each record, and a closed history keeps as many such versions as its trace. Only five histories have five for their level; only the two of trace six let the state
 and the five close together; and there three versions have a hand. Room for three, and no reason for them yet (P-912).
+**Two flat histories (B2068):** of all closed odd histories exactly two are flat, the tick with an axis of order three and the tick done three times with none. That a history's space has to be flat is not shown.
 
 1. **Close milestone 1.** Q0148 and Q0212 passed on 2026-12-22. The two short refiles, Q0247 and Q0248, are in and wait for a peer's note. The draft of the count (named below) states the structure, with
    the web reader's corrections. Next: those two passes, then the reading of the draft as a whole.
@@ -74,24 +75,26 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1764 |
-| … PROVED | 1253 |
+| arcs with a verdict file | 1766 |
+| … PROVED | 1255 |
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 912 |
+| register points | 913 |
 | … “QUEUED” | 320 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 572 |
+| … “DONE” | 573 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2211 |
+| harvest rows (the last number) | 2215 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2069 | PROVED | “IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2)…” |
+| B2068 | PROVED | “EXACTLY TWO CLOSED ODD HISTORIES ARE FLAT (PROVED; by hand; data-free; the SM seat's): the tick with an axis of order three and the tick done three times with none; a flat closed space with finite first homology is cove…” |
 | B2067 | PROVED | “THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed ru…” |
 | B2066 | NEGATIVE | “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finit…” |
 | B2065 | PROVED | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3,…” |
@@ -102,8 +105,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2060 | PROVED | “REVIEW 99 ENTERED: EIGHT OF NINE PLANTS CAUGHT, AND EIGHTEEN FAULTS IN MAIN'S OWN RECORD CORRECTED: three cold readers of the window 850bc8eab..9eab2b95f; the plant missed is a ratio in the specification ledger; most of…” |
 | B2059 | NEGATIVE | “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the se…” |
 | B2058 | PROVED | “ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-…” |
-| B2057 | PROVED | “AT THE LEADING ORDER TOWARD THE CUSP THE FIELDS' ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY [scoped 2026-12-24, agy-002's M117: the finite part, which the usual regularisation…” |
-| B2056 | PROVED | “ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of one half'; the bit now decides between one copy a…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -111,10 +112,10 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 124)
 
+- **P-913** (LEAD, 2026-12-25) — “IS MATTER JUST THE FORMS ON THE CLOSED HISTORY? (B2064's fourth theorem taken as the premise; the SM seat said it for the flat histories, row 2206): left-handed on forms of even degree and right-hand…”
 - **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
-- **P-905** (LEAD, 2026-12-24) — “THE FORCES AND THE SAME STATE (main, reading its own no again at the author's word to step back): B2059's theorem leaves the gauge group trivial along the two records, and says so under "Not claimed"…”
 - **P-904** (LEAD, 2026-12-24) — “THE THREE, AGAIN (the author's question of 2026-12-24, after B2063): on the road where the phase is the moves' own, every move keeps one copy of the matter, so nothing asks for three. The triplet of…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
@@ -154,6 +155,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)”
 - “S309g THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (B2067; P-911, P-912) (2026-12-25)”
 - “S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)”
 - “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
@@ -161,11 +163,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
 - “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
 - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
-- “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309g, with B2067 (PROVED for its counts), no run chosen).** The undisturbed state may carry a phase on each record and is still the state farthest from cancelling. A closed history keeps as many such versions as its trace, and each has exactly one wave. Only five histories have five for their own level, at traces 1, 4 and 6; only the two of trace six close the undisturbed state and the five things together; and there three versions have a hand. agy-exp has the same counts, blind. That the versions are generations is not claimed: in the usual view a world uses one of them, and nothing yet asks for all (P-912). If it were so, five and three would come from one number, six…”
+“LATEST (2026-12-25, S309h, with B2068 and B2069, no run chosen).** Exactly two closed odd histories are flat, the tick with an axis of order three and the tick done three times with none (the SM seat's theorem). If the forces carry the undisturbed state as well, their own fermions can be matter once, in E8, and only while the end is open; main and the builder have it independently, and nothing is built on it. The web seat proves that nothing but the common point, in every finite size, is kept by every move with the loop round both records a number, so the state's size need not be put in. The three versions of B2067 have two more things against them. And a question is out, sealed and asked b…”
 
 ## Completeness (nothing skipped silently)
 

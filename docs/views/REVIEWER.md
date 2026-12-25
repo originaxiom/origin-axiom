@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1764** |
-| words of findings prose | **1,651,327** |
+| research arcs with findings | **1766** |
+| words of findings prose | **1,653,642** |
 | test lock files referenced | **951** |
-| arcs carrying an authored verdict | **1764** (100.0 %) |
+| arcs carrying an authored verdict | **1766** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1253 |
+| PROVED | 1255 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2067`** (2237 words, 0 locks)  
-“THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed run of trace t and an odd number of swaps keeps exactly t such versions, of which t, t/2 or t/4 have a hand, by the run, the odd part of t where the undisturbed state itself has one; each has exactly one wave, a constant for the version without phases and a two-form for every other; own level exactly five asks for trace 1, 4 or 6, five histories and no more; and of these only the two of trace six close the undisturbed state and the five things after the same number of turns, and there three versions have a hand. That the versions are generations is not claimed.”  
-`B2067_the_undisturbed_state_comes_in_as_many_versions_as_a_historys_trace_five_is_the_own_level_of_only_five_histories_and_only_at_trace_six_do_the_state_and_the_five_close_together_where_three_versions_have_a_hand/FINDINGS.md`
+**PROVED — `B2069`** (1180 words, 0 locks)  
+“IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2) whose triplet is SU(3)'s, on histories that turn the cube by a third, with T leaving Spin(10) x U(1) of E6 and the phase x on the 16 between 1/9 and 1/8 or its mirror image, one whole 27 of one hand stands and nothing of the 78; that no other simple group, SU(2) or turn gives any is the builder's exhaustive computation, sampled by main; and since the forces that are left have phase 0 their own fermion never goes over the closing, so the case lives with an open end only.”  
+`B2069_if_the_forces_carry_the_undisturbed_state_too_their_own_fermions_can_be_matter_once_in_e8_alone_on_histories_that_turn_the_cube_by_a_third_and_only_while_the_end_is_open/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1722 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

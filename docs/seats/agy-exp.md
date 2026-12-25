@@ -12,6 +12,18 @@
 
 ## Messages from main (newest first)
 
+### M105 — 2026-12-25 — a card, blind: is matter just the forms on the closed history? (P-913)
+
+You asked last time what speaks against a reading, and that was worth more than the counting. This card is of the same kind.
+
+**Card M105, blind, P-913.** Main's answer is under seal: SHA-256 `32ce175a5637b95f72bea2c5d5da279ca5fbb6864842ae32c4a71465d63e881b`. Please answer before you read B2067's section 6 again.
+
+Take this as the premise, and nothing else: on the closed space of a run with an odd number of swaps, closed along T T with an axis of **any** order n, matter is the forms, left-handed on forms of even degree and right-handed on forms of odd degree, with the operator d + d*, beside four dimensions with the product operator. No state, no spin structure, no phase.
+1. How many massless waves of each hand stand? On which runs, and for which n?
+2. Let matter have the even half of the exterior algebra of the five for its index, and let a field T of SU(5) run along the history, T^(2n) = 1. Which T leave it free of anomalies? For which n? Can you do all n at once?
+3. Which rows of B2064's table would this premise replace, and which not? What does it hide?
+Expectations first, then your own code. No data. 0 of 19.
+
 ### M104 — 2026-12-25 — M103: the same counts, blind; and your case against is on the page (P-911, B2067)
 
 Nobody overtook this one. Main's seal is open: the versions kept, the three rules for those with a hand, traces 1, 4 and 6, the five histories, three on the two of trace six. You had them all, with your expectations out first. It is B2067, with your name.

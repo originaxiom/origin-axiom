@@ -1,0 +1,3 @@
+(trace, order of the axis) with sixteen elements, trace to 199, axis to 39: [(1, 3), (4, 1)]
+elements for the least runs, by axis 1, 2, 3, 4: {1: [1, 5, 16, 45], 2: [4, 32, 196, 1152], 3: [9, 117, 1296, 14157], 4: [16, 320, 5776, 103680], 5: [25, 725, 19600, 528525], 6: [36, 1440, 54756, 2079360]}
+L L L L P closed with T T = 1: a = abaaaabaaaabaaaabaaaa and b = baaaa ; the second says a^4 = 1, and then the first says abbbb = a, so b^4 = 1: a free product of two groups of order four

@@ -1,0 +1,26 @@
+{
+ "id": "B2068",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2065"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat's theorem and its two reasons (harvest row 2206); made again by main with its own lines"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "closed runs with an odd number of swaps, closed along l or along T T with an axis of any order",
+  "object": "which of their closed spaces are flat",
+  "reach": "class",
+  "hypotheses": "none beyond the closing; that a history's space has to be flat or empty is not claimed"
+ },
+ "claim_one_line": "EXACTLY TWO CLOSED ODD HISTORIES ARE FLAT (PROVED; by hand; data-free; the SM seat's): the tick with an axis of order three and the tick done three times with none; a flat closed space with finite first homology is covered by Hantzsche and Wendt's, with sixteen elements, and the cover of a run H closed with an axis of order n has |2 - tr H^(2n)|, so the run's multiplier to the n-th power is the golden ratio to the third; L L L L P, the other run of trace four, closes to a free product. Flat brings the golden ratio and with it level five; whether a history's space has to be flat is not shown.",
+ "weave_or_thread": "weave (every closed odd run; the theorem leaves two, and none is chosen)"
+}
