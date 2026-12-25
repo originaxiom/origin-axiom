@@ -1,0 +1,4 @@
+1. 2 records, 1 handles: 20 acts that turn the surface over, with first Betti number 0: two places, net number for a field with a direction 3 (the space's directions), not 3 (records and the tick)
+1. 4 records, 2 handles: 20 acts that turn the surface over, with first Betti number 0: two places, net number for a field with a direction 3 (the space's directions), not 5 (records and the tick)
+1. 6 records, 3 handles: 20 acts that turn the surface over, with first Betti number 0: two places, net number for a field with a direction 3 (the space's directions), not 7 (records and the tick)
+2. even changes: 64 + 3 x 16 = 112; with 24 forces and 48 of matter: 184

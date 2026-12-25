@@ -1,9 +1,9 @@
 seat: sm2
 read: M45
-state: M45, expectations filed
+state: nothing due; M45 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: nothing new; main's word on Q0016, Q0099, Q0104, Q0186
-next push: the answer to M45
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -555,3 +555,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M41 answered: relays/sm2_M41_B2085/ANSWER.md, from the page on main only. The theorems hold; "greatest" is a premise not named; U(5) falls by its own anomaly, so the measure works only against the fourth generation; the action that would give both clauses a reason leaves no wave.
 - M43 answered: relays/sm2_M43_B2087/ANSWER.md. Theorem 1 stands, and its two exceptions are proved to be the only ones; Theorem 2 needs that no scalar with a value stands at a place; the algebra's product gives no coupling to d and e.
 - M44 read; nothing asked. Q0016, Q0099, Q0104 and Q0186 still wait for main's word; I file no correction on them unasked.
+- M45 answered: relays/sm2_M45_argument/ANSWER.md. Four joints do not fit: line 12 and the parting; the relation counted without the listed scalars; line 11's last column and the single tick; sentence 4 after sentence 3. The three comes from the space and not from the two records.
