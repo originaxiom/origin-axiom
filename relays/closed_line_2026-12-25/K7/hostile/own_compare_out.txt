@@ -1,0 +1,19 @@
+the lengths of the two relators psi psi (a) a^-1 and psi psi (b) b^-1, freely reduced, with psi by the task's rule taken literally, against the first's list_runs_out.txt: 13 of 13 runs the same
+the second's table against this reader's (9 runs; three lengths, three twists, volume, largest ratio; names carried over where the spelling differs): 72 cells, 0 differ
+the first's table against this reader's (9 runs, each in the first's two spellings, names carried over by the exact rule): 99 cells, 0 differ
+   the spellings: FFFFFFFFF is the first's FFFFFFFFF and FFFFFFFFF; LFFLFFFFF is the first's FFFFFLFFL and LFFLFFFFF; LLFFLFLFF is the first's FFLFLFFLL and LLFFLFLFF; LLFLLFLLF is the first's FLLFLLFLL and LLFLLFLLF; FFFFLFLFLFL is the first's FFFFLFLFLFL and LFLFLFLFFFF; FFFFLLLFLLL is the first's FFFFLLLFLLL and LLLFLLLFFFF; FFFLFLLLFLL is the first's FFFLFLLLFLL and LLLFLLFFFLF; FFFLLFLLLFL is the first's FFFLLFLLLFL and LLLFLFFFLLF; FFLLFLFLFLL is the first's FFLLFLFLFLL and LLFLFLFLLFF
+the first against the second, the three lengths with their names: 27 cells; read with no regard to the spelling 2 differ; with the names carried over 0 differ
+the traces of a, b, a b (lift and mirror image fixed alike), this reader's 30 places against the second's holonomy.tsv: 54 numbers, largest difference below 1e-28: True (LLFFLFLFF read as FFLFLFFLL, with a' = a, b' = b a^-2)
+lengths and twists of the first word of each class to 15 places, this reader's (40 digits) against the second's (50 digits): 54 numbers, 0 differ
+the polyhedron round the reflection point (faces, edges, vertices, edge cycles, radius to 6 places), this reader's against the second's: 45 cells, 0 differ
+the number of closed geodesics of the least length in each class, this reader's against the second's: 27 cells, 0 differ
+the next length in each class, a geodesic run three times counted, this reader's larger search against the second's column: 27 cells, 0 differ
+the first's counts against this reader's larger search: number at the least length 27 cells, 0 differ; number in the class up to 3: 27 cells, 2 differ; next length (geodesics not run more than once): 27 cells, 0 differ
+   LFFLFFFFF (the first's FFFFFLFFL), class of a (the first's b): 10 closed geodesics up to 3 here, 12 in the first
+   LFFLFFFFF (the first's FFFFFLFFL), class of ab (the first's a): 10 closed geodesics up to 3 here, 12 in the first
+classes in which the next length depends on whether a geodesic run three times counts (not counted / counted): 11: LLFLLFLLF a: 2.131477 / 1.601209; LLFLLFLLF b: 2.131477 / 1.601209; LLFLLFLLF ab: 2.131477 / 1.601209; LLFFLFLFF a: 2.112900 / 0.792342; LLFFLFLFF b: 1.991898 / 1.865651; LLFFLFLFF ab: 1.991898 / 1.865651; FFFLFLLLFLL b: 1.117718 / 1.033708; FFFLLFLLLFL ab: 1.117718 / 1.033708; FFFFLLLFLLL a: 1.990501 / 0.777368; FFFFLLLFLLL b: 2.406230 / 2.246934; FFFFLLLFLLL ab: 1.990501 / 0.777368
+the table as it should stand is written to three_lengths_final.tsv (13 rows)
+
+differences found: 2
+   first: LFFLFFFFF (the first's FFFFFLFFL), class of a (the first's b): 10 closed geodesics up to 3 here, 12 in the first
+   first: LFFLFFFFF (the first's FFFFFLFFL), class of ab (the first's a): 10 closed geodesics up to 3 here, 12 in the first

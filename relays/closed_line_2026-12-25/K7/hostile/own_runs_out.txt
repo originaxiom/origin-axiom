@@ -1,0 +1,58 @@
+the lifts: u_L i u_L^-1 = i, u_L j u_L^-1 = j i, u_P exchanges i and j: True
+iota' keeps the loop, iota' iota' is conjugation by the loop's inverse, L keeps the loop, P inverts it: True
+unturned runs of up to 12 adds: 13 classes, of adds 3 7 9 9 9 9 11 11 11 11 11 11 11
+
+run	adds	swaps	power of	own reverse	psi keeps each class	first homology of N
+FFF	3	3	F	yes	yes	Z/4 + Z/4
+LLLLFFF	7	3	-	yes	yes	Z/12 + Z/12
+LLFLLFLLF	9	3	LLF	yes	yes	Z/36 + Z/36
+LLFFLFLFF	9	5	-	yes	yes	Z/44 + Z/44
+LFFLFFFFF	9	7	-	yes	yes	Z/60 + Z/60
+FFFFFFFFF	9	9	F	yes	yes	Z/76 + Z/76
+FFFLFLLLFLL	11	5	-	no	yes	Z/84 + Z/84
+FFFLLFLLLFL	11	5	-	no	yes	Z/84 + Z/84
+FFFFLLLFLLL	11	5	-	yes	yes	Z/68 + Z/68
+FFLLFLFLFLL	11	5	-	yes	yes	Z/92 + Z/92
+FFFFLFLFLFL	11	7	-	yes	yes	Z/140 + Z/140
+FFFLLLLLLLL	11	3	-	yes	yes	Z/20 + Z/20
+FFLLLLFLLLL	11	3	-	yes	yes	Z/36 + Z/36
+for all 13: psi inverts the loop exactly, and iota' psi iota' = psi exactly: True
+neither a power nor their own reverse: FFFLFLLLFLL FFFLLFLLLFL
+
+POWERS: the root as a symmetry
+FFF = (F)^3: root^3 = psi exactly: True; root psi = psi root exactly: True; the root sends the class of a to b, b to ab, ab to a
+   root(a) = b, root(b) = ab
+LLFLLFLLF = (LLF)^3: root^3 = psi exactly: True; root psi = psi root exactly: True; the root sends the class of a to b, b to ab, ab to a
+   root(a) = b, root(b) = abbb
+FFFFFFFFF = (F)^9: root^9 = psi exactly: True; root psi = psi root exactly: True; the root sends the class of a to b, b to ab, ab to a
+   root(a) = b, root(b) = ab
+
+REVERSES: s with iota' psi_2 s psi_1 = s exactly (so s psi_1 psi_1 s^-1 = (psi_2 psi_2)^-1 exactly)
+FFF (own reverse; the reverse is the run rotated by 1 letters): s(a) = baB, s(b) = aB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> a, b -> ab, ab -> b; kept: a; exchanged: b ab
+LLLLFFF (own reverse; the reverse is the run rotated by 5 letters): s(a) = baB, s(b) = aaaaaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> a, b -> ab, ab -> b; kept: a; exchanged: b ab
+LLFLLFLLF (own reverse; the reverse is the run rotated by 3 letters): s(a) = baB, s(b) = aaaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> a, b -> ab, ab -> b; kept: a; exchanged: b ab
+LLFFLFLFF (own reverse; the reverse is the run rotated by 3 letters): s(a) = baB, s(b) = aaaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> a, b -> ab, ab -> b; kept: a; exchanged: b ab
+LFFLFFFFF (own reverse; the reverse is the run rotated by 7 letters): s(a) = baBaaB, s(b) = aaaBaaaBaaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> ab, b -> b, ab -> a; kept: b; exchanged: a ab
+FFFFFFFFF (own reverse; the reverse is the run rotated by 1 letters): s(a) = baB, s(b) = aB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> a, b -> ab, ab -> b; kept: a; exchanged: b ab
+FFFLFLLLFLL -> FFFLLFLLLFL (the reverse of the first is the second rotated by 7 letters): s(a) = aaBaB, s(b) = baBaBaaBaB
+   s psi_1 psi_1 = (psi_2 psi_2)^-1 s exactly: True; classes of the first go to classes of the second: a -> a, b -> ab, ab -> b
+FFFLLFLLLFL -> FFFLFLLLFLL (the reverse of the first is the second rotated by 7 letters): s(a) = aaBaB, s(b) = baBaBaaBaB
+   s psi_1 psi_1 = (psi_2 psi_2)^-1 s exactly: True; classes of the first go to classes of the second: a -> a, b -> ab, ab -> b
+FFFFLLLFLLL (own reverse; the reverse is the run rotated by 9 letters): s(a) = baBaBaaBaB, s(b) = aaBaaBaBaaBaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> ab, b -> b, ab -> a; kept: b; exchanged: a ab
+FFLLFLFLFLL (own reverse; the reverse is the run rotated by 5 letters): s(a) = baBaB, s(b) = aaBaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> b, b -> a, ab -> ab; kept: ab; exchanged: a b
+FFFFLFLFLFL (own reverse; the reverse is the run rotated by 9 letters): s(a) = baBaBaaBaB, s(b) = aaBaaBaBaaBaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> ab, b -> b, ab -> a; kept: b; exchanged: a ab
+FFFLLLLLLLL (own reverse; the reverse is the run rotated by 7 letters): s(a) = aaBaB, s(b) = baBaBaaBaB
+   s sends the loop to its power +1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> a, b -> ab, ab -> b; kept: a; exchanged: b ab
+FFLLLLFLLLL (own reverse; the reverse is the run rotated by 5 letters): s(a) = baBaB, s(b) = aaBaB
+   s sends the loop to its power -1; s psi psi = (psi psi)^-1 s exactly: True; classes: a -> b, b -> a, ab -> ab; kept: ab; exchanged: a b
+
+ALL EXACT CHECKS HOLD: True

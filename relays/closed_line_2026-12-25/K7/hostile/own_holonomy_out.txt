@@ -1,0 +1,163 @@
+LLFLLFLLF
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (13 and 43 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.334469457569480 + 0.4131131406315454 i, tr b = 1.334469457569480 - 0.4131131406315454 i, tr a b = 0.9757356000741211 + 2.440289599939387 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 3.411362, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 48 faces, 132 edges, 86 vertices, radius 1.594180; every face carried onto its mate: True; 44 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 9.103608; SnapPy's volume of N 9.103608; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 0.583736 is the axis of an element moving the centre by at most 3.280887; such elements listed: 102
+  class of a : least length 0.533736, twist 1.741743 (both signs occur), closed geodesics of that length in the class: 2; a word: A; least from words of up to 10 letters: 0.533736
+               that word's length and twist with 40 digits, to 15: 0.533736458221374, 1.74174307520102
+  class of b : least length 0.533736, twist 1.741743 (both signs occur), closed geodesics of that length in the class: 2; a word: B; least from words of up to 10 letters: 0.533736
+               that word's length and twist with 40 digits, to 15: 0.533736458221374, 1.74174307520102
+  class of ab: least length 0.533736, twist 1.741743 (both signs occur), closed geodesics of that length in the class: 2; a word: AAAb; least from words of up to 10 letters: 0.533736
+               that word's length and twist with 40 digits, to 15: 0.533736458221374, 1.74174307520102
+  largest ratio 1.000000; a and b equal to 1e-11; a and ab equal to 1e-11; b and ab equal to 1e-11
+
+LLFFLFLFF
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (17 and 63 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.608860129951702 + 0.1598202165100216 i, tr b = 1.157297480980035 - 2.166216196176491 i, tr a b = 1.303594108718268 + 0.4950767331545988 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 3.471105, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 58 faces, 168 edges, 112 vertices, radius 1.549201; every face carried onto its mate: True; 56 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 9.867177; SnapPy's volume of N 9.867177; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 0.671884 is the axis of an element moving the centre by at most 3.220616; such elements listed: 86
+  class of a : least length 0.264114, twist 1.295424 (both signs occur), closed geodesics of that length in the class: 2; a word: A; least from words of up to 10 letters: 0.264114
+               that word's length and twist with 40 digits, to 15: 0.264113904030637, 1.29542383479143
+  class of b : least length 0.621884, twist 1.800258 (both signs occur), closed geodesics of that length in the class: 2; a word: AAAAb; least from words of up to 10 letters: 0.621884
+               that word's length and twist with 40 digits, to 15: 0.621883694961183, 1.80025790339881
+  class of ab: least length 0.621884, twist 1.800258 (both signs occur), closed geodesics of that length in the class: 2; a word: AB; least from words of up to 10 letters: 0.621884
+               that word's length and twist with 40 digits, to 15: 0.621883694961183, 1.80025790339881
+  largest ratio 2.354604; a and b differ by 0.357770; a and ab differ by 0.357770; b and ab equal to 1e-11
+
+LFFLFFFFF
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (29 and 79 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.446641571182890 + 0.3995219499413817 i, tr b = 1.179803551396161 - 1.323170557306639 i, tr a b = 1.224967677659198 + 0.9268555936512184 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 2.550979, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 54 faces, 156 edges, 104 vertices, radius 1.562935; every face carried onto its mate: True; 52 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 12.745984; SnapPy's volume of N 12.745984; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 1.436878 is the axis of an element moving the centre by at most 3.636974; such elements listed: 154
+  class of a : least length 0.550048, twist 1.599735 (both signs occur), closed geodesics of that length in the class: 2; a word: A; least from words of up to 10 letters: 0.550048
+               that word's length and twist with 40 digits, to 15: 0.550048086777437, 1.59973477055682
+  class of b : least length 1.386878, twist 2.158842 (both signs occur), closed geodesics of that length in the class: 4; a word: B; least from words of up to 10 letters: 1.386878
+               that word's length and twist with 40 digits, to 15: 1.38687800500262, 2.15884234931036
+  class of ab: least length 0.550048, twist 1.599735 (both signs occur), closed geodesics of that length in the class: 2; a word: AAAb; least from words of up to 10 letters: 0.550048
+               that word's length and twist with 40 digits, to 15: 0.550048086777437, 1.59973477055682
+  largest ratio 2.521376; a and b differ by 0.836830; a and ab equal to 1e-11; b and ab differ by 0.836830
+
+FFFFFFFFF
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (55 and 89 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.266044443118978 + 0.9639607638724269 i, tr b = 1.266044443118978 - 0.9639607638724269 i, tr a b = 1.266044443118978 + 0.9639607638724269 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 2.081712, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 74 faces, 216 edges, 144 vertices, radius 1.512581; every face carried onto its mate: True; 72 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 14.747406; SnapPy's volume of N 14.747406; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 1.146966 is the axis of an element moving the centre by at most 3.365082; such elements listed: 74
+  class of a : least length 1.096966, twist 1.980600 (both signs occur), closed geodesics of that length in the class: 6; a word: A; least from words of up to 10 letters: 1.096966
+               that word's length and twist with 40 digits, to 15: 1.09696619511545, 1.98060046256222
+  class of b : least length 1.096966, twist 1.980600 (both signs occur), closed geodesics of that length in the class: 6; a word: B; least from words of up to 10 letters: 1.096966
+               that word's length and twist with 40 digits, to 15: 1.09696619511545, 1.98060046256222
+  class of ab: least length 1.096966, twist 1.980600 (both signs occur), closed geodesics of that length in the class: 6; a word: AB; least from words of up to 10 letters: 1.096966
+               that word's length and twist with 40 digits, to 15: 1.09696619511545, 1.98060046256222
+  largest ratio 1.000000; a and b equal to 1e-11; a and ab equal to 1e-11; b and ab equal to 1e-11
+
+FFFLFLLLFLL
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (71 and 113 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.494174355531341 + 0.3513308338526478 i, tr b = 1.023122633029538 - 2.586357842687006 i, tr a b = 1.253852889951472 - 2.166677856226352 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 2.700508, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 66 faces, 192 edges, 128 vertices, radius 1.651777; every face carried onto its mate: True; 64 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 13.371995; SnapPy's volume of N 13.371995; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 1.450303 is the axis of an element moving the centre by at most 3.818028; such elements listed: 248
+  class of a : least length 0.503958, twist 1.522480 (both signs occur), closed geodesics of that length in the class: 2; a word: A; least from words of up to 10 letters: 0.503958
+               that word's length and twist with 40 digits, to 15: 0.503958283571598, 1.52247979758396
+  class of b : least length 0.344569, twist 1.306957 (both signs occur), closed geodesics of that length in the class: 2; a word: AAB; least from words of up to 10 letters: 0.344569
+               that word's length and twist with 40 digits, to 15: 0.344569441481103, 1.30695676365519
+  class of ab: least length 1.400303, twist 2.159787 (both signs occur), closed geodesics of that length in the class: 2; a word: Ab; least from words of up to 10 letters: 1.400303
+               that word's length and twist with 40 digits, to 15: 1.40030331562024, 2.15978682734453
+  largest ratio 4.063922; a and b differ by 0.159389; a and ab differ by 0.896345; b and ab differ by 1.055734
+
+FFFLLFLLLFL
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (67 and 105 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.286034853643063 + 0.7916123752420849 i, tr b = 1.173184120351805 - 1.665342630450954 i, tr a b = 1.611572938662883 - 0.2105194654288273 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 2.700508, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 74 faces, 216 edges, 144 vertices, radius 1.760909; every face carried onto its mate: True; 72 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 13.371995; SnapPy's volume of N 13.371995; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 1.450303 is the axis of an element moving the centre by at most 4.030340; such elements listed: 342
+  class of a : least length 0.503958, twist 1.522480 (both signs occur), closed geodesics of that length in the class: 2; a word: AAbAb; least from words of up to 10 letters: 0.503958
+               that word's length and twist with 40 digits, to 15: 0.503958283571598, 1.52247979758396
+  class of b : least length 1.400303, twist 2.159787 (both signs occur), closed geodesics of that length in the class: 2; a word: AAb; least from words of up to 10 letters: 1.400303
+               that word's length and twist with 40 digits, to 15: 1.40030331562024, 2.15978682734453
+  class of ab: least length 0.344569, twist 1.306957 (both signs occur), closed geodesics of that length in the class: 2; a word: AB; least from words of up to 10 letters: 0.344569
+               that word's length and twist with 40 digits, to 15: 0.344569441481103, 1.30695676365519
+  largest ratio 4.063922; a and b differ by 0.896345; a and ab differ by 0.159389; b and ab differ by 1.055734
+
+FFFFLLLFLLL
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (59 and 97 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.639029284582881 + 0.1514147645428598 i, tr b = 0.9395657766924394 - 4.004341251067066 i, tr a b = 1.007003919334612 - 4.251425404105677 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 3.665850, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 66 faces, 192 edges, 128 vertices, radius 1.696936; every face carried onto its mate: True; 64 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 10.911459; SnapPy's volume of N 10.911459; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 0.798978 is the axis of an element moving the centre by at most 3.559450; such elements listed: 170
+  class of a : least length 0.259123, twist 1.244105 (both signs occur), closed geodesics of that length in the class: 2; a word: A; least from words of up to 10 letters: 0.259123
+               that word's length and twist with 40 digits, to 15: 0.259122769295453, 1.24410497655947
+  class of b : least length 0.748978, twist 1.888080 (both signs occur), closed geodesics of that length in the class: 2; a word: AAb; least from words of up to 10 letters: 0.748978
+               that word's length and twist with 40 digits, to 15: 0.748978031620152, 1.88808009081016
+  class of ab: least length 0.259123, twist 1.244105 (both signs occur), closed geodesics of that length in the class: 2; a word: AAAB; least from words of up to 10 letters: 0.259123
+               that word's length and twist with 40 digits, to 15: 0.259122769295453, 1.24410497655947
+  largest ratio 2.890437; a and b differ by 0.489855; a and ab equal to 1e-11; b and ab differ by 0.489855
+
+FFLLFLFLFLL
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (75 and 133 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.584585852566777 + 0.2426534285186016 i, tr b = 1.043228730174208 - 3.104132933934449 i, tr a b = 1.056146877365171 - 2.653044382828828 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 2.735835, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 62 faces, 180 edges, 120 vertices, radius 1.710029; every face carried onto its mate: True; 60 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 13.728123; SnapPy's volume of N 13.728123; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 1.670544 is the axis of an element moving the centre by at most 4.081815; such elements listed: 378
+  class of a : least length 0.383811, twist 1.358881 (both signs occur), closed geodesics of that length in the class: 2; a word: A; least from words of up to 10 letters: 0.383811
+               that word's length and twist with 40 digits, to 15: 0.383810557126135, 1.35888117031524
+  class of b : least length 0.383811, twist 1.358881 (both signs occur), closed geodesics of that length in the class: 2; a word: AAb; least from words of up to 10 letters: 0.383811
+               that word's length and twist with 40 digits, to 15: 0.383810557126135, 1.35888117031524
+  class of ab: least length 1.620544, twist 2.244899 (both signs occur), closed geodesics of that length in the class: 4; a word: AAAB; least from words of up to 10 letters: 1.620544
+               that word's length and twist with 40 digits, to 15: 1.62054419410785, 2.24489878041788
+  largest ratio 4.222250; a and b equal to 1e-11; a and ab differ by 1.236734; b and ab differ by 1.236734
+
+FFFFLFLFLFL
+  start from SnapPy's matrices of two fibre generators; signs e_a, e_b = +1, +1
+  after refinement with 40 digits: |word_psi(x) x* - e_x| < 1e-30: True; |word_psipsi(x) - x| < 1e-30: True; |det - 1| < 1e-30: True
+  psi(a), psi(b) written out as words by the task's rule (111 and 181 letters) and multiplied out: equal to e_x (x*)^-1 to 1e-30: True
+  tr a = 1.425023435075256 + 0.5568046597345807 i, tr b = 1.155536322739196 - 1.825123611669792 i, tr a b = 1.380028277568314 - 0.7230153992743569 i
+  the loop a b a^-1 b^-1: hermitian to 1e-12: True; length 2.055885, twist 0.000000 (the axis of N)
+  polyhedron round the reflection point: 70 faces, 204 edges, 136 vertices, radius 1.650379; every face carried onto its mate: True; 68 edge cycles, angle sums off 2 pi by less than 1e-9: True; the classes of the pairings are a homomorphism: True
+  its volume 17.178330; SnapPy's volume of N 17.178330; equal to 1e-6: True
+  a and b are products of face pairings, with the classes (1, 0) and (0, 1): True
+  every geodesic of length at most 0.998822 is the axis of an element moving the centre by at most 3.557774; such elements listed: 110
+  class of a : least length 0.731285, twist 1.680172 (both signs occur), closed geodesics of that length in the class: 2; a word: A; least from words of up to 10 letters: 0.731285
+               that word's length and twist with 40 digits, to 15: 0.731285194309501, 1.68017228843112
+  class of b : least length 0.948822, twist 1.829429 (both signs occur), closed geodesics of that length in the class: 2; a word: AAb; least from words of up to 10 letters: 0.948822
+               that word's length and twist with 40 digits, to 15: 0.948821791222500, 1.82942860917762
+  class of ab: least length 0.731285, twist 1.680172 (both signs occur), closed geodesics of that length in the class: 2; a word: AAbAAbAb; least from words of up to 10 letters: 0.731285
+               that word's length and twist with 40 digits, to 15: 0.731285194309501, 1.68017228843112
+  largest ratio 1.297472; a and b differ by 0.217537; a and ab equal to 1e-11; b and ab differ by 0.217537
+
+ALL CHECKS HOLD: True

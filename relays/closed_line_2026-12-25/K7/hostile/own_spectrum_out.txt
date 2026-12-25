@@ -1,0 +1,91 @@
+LLFLLFLLF
+  radius of the polyhedron 1.594180; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 4.967704; such elements listed: 3584
+  closed geodesics up to 3.000000: 36 here, 36 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 0.533736, twist +-1.741743, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 2.131477; the next if a geodesic run three times counts: 1.601209
+  class of b : least length 0.533736, twist +-1.741743, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 2.131477; the next if a geodesic run three times counts: 1.601209
+  class of ab: least length 0.533736, twist +-1.741743, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 2.131477; the next if a geodesic run three times counts: 1.601209
+  class of 0 : no closed geodesic up to 3.000000
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 58 faces, 112 vertices, radius 1.958711 (the first has 48, 86, 1.594180); closed geodesics up to 0.583736: 6 and 6, the same lengths, twists and classes: True
+
+LLFFLFLFF
+  radius of the polyhedron 1.549201; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 4.883931; such elements listed: 2852
+  closed geodesics up to 3.000000: 30 here, 30 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 0.264114, twist +-1.295424, closed geodesics of that length: 2; in the class up to 3.000000: 8; the next length 2.112900; the next if a geodesic run three times counts: 0.792342
+  class of b : least length 0.621884, twist +-1.800258, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 1.991898; the next if a geodesic run three times counts: 1.865651
+  class of ab: least length 0.621884, twist +-1.800258, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 1.991898; the next if a geodesic run three times counts: 1.865651
+  class of 0 : least length 2.752785, twist 0.000000, closed geodesics of that length: 2; in the class up to 3.000000: 2; the next length none up to 3.000000; the next if a geodesic run three times counts: none up to 3.000000
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 60 faces, 116 vertices, radius 2.102480 (the first has 58, 112, 1.549201); closed geodesics up to 0.671884: 6 and 6, the same lengths, twists and classes: True
+
+LFFLFFFFF
+  radius of the polyhedron 1.562935; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 4.908075; such elements listed: 2326
+  closed geodesics up to 3.000000: 33 here, 33 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True; SnapPy's list holds 4 more, of length 3.000151, beyond the cutoff asked for
+  class of a : least length 0.550048, twist +-1.599735, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 1.049710; the next if a geodesic run three times counts: 1.049710
+  class of b : least length 1.386878, twist +-2.158842, closed geodesics of that length: 4; in the class up to 3.000000: 12; the next length 1.691170; the next if a geodesic run three times counts: 1.691170
+  class of ab: least length 0.550048, twist +-1.599735, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 1.049710; the next if a geodesic run three times counts: 1.049710
+  class of 0 : least length 2.550979, twist 0.000000, closed geodesics of that length: 1; in the class up to 3.000000: 1; the next length none up to 3.000000; the next if a geodesic run three times counts: none up to 3.000000
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 66 faces, 128 vertices, radius 2.166449 (the first has 54, 104, 1.562935); closed geodesics up to 1.436878: 12 and 12, the same lengths, twists and classes: True
+
+FFFFFFFFF
+  radius of the polyhedron 1.512581; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 4.815478; such elements listed: 1606
+  closed geodesics up to 3.000000: 37 here, 37 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 1.096966, twist +-1.980600, closed geodesics of that length: 6; in the class up to 3.000000: 12; the next length 2.623398; the next if a geodesic run three times counts: 2.623398
+  class of b : least length 1.096966, twist +-1.980600, closed geodesics of that length: 6; in the class up to 3.000000: 12; the next length 2.623398; the next if a geodesic run three times counts: 2.623398
+  class of ab: least length 1.096966, twist +-1.980600, closed geodesics of that length: 6; in the class up to 3.000000: 12; the next length 2.623398; the next if a geodesic run three times counts: 2.623398
+  class of 0 : least length 2.081712, twist 0.000000, closed geodesics of that length: 1; in the class up to 3.000000: 1; the next length none up to 3.000000; the next if a geodesic run three times counts: none up to 3.000000
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 56 faces, 108 vertices, radius 2.150728 (the first has 74, 144, 1.512581); closed geodesics up to 1.146966: 18 and 18, the same lengths, twists and classes: True
+
+FFFLFLLLFLL
+  radius of the polyhedron 1.651777; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 5.074566; such elements listed: 3034
+  closed geodesics up to 3.000000: 35 here, 35 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 0.503958, twist +-1.522480, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 0.935957; the next if a geodesic run three times counts: 0.935957
+  class of b : least length 0.344569, twist +-1.306957, closed geodesics of that length: 2; in the class up to 3.000000: 8; the next length 1.117718; the next if a geodesic run three times counts: 1.033708
+  class of ab: least length 1.400303, twist +-2.159787, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 1.651467; the next if a geodesic run three times counts: 1.651467
+  class of 0 : least length 2.700508, twist 0.000000, closed geodesics of that length: 1; in the class up to 3.000000: 3; the next length 2.963646; the next if a geodesic run three times counts: 2.963646
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 70 faces, 136 vertices, radius 2.075492 (the first has 66, 128, 1.651777); closed geodesics up to 1.450303: 10 and 10, the same lengths, twists and classes: True
+
+FFFLLFLLLFL
+  radius of the polyhedron 1.760909; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 5.280956; such elements listed: 4588
+  closed geodesics up to 3.000000: 35 here, 35 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 0.503958, twist +-1.522480, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 0.935957; the next if a geodesic run three times counts: 0.935957
+  class of b : least length 1.400303, twist +-2.159787, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 1.651467; the next if a geodesic run three times counts: 1.651467
+  class of ab: least length 0.344569, twist +-1.306957, closed geodesics of that length: 2; in the class up to 3.000000: 8; the next length 1.117718; the next if a geodesic run three times counts: 1.033708
+  class of 0 : least length 2.700508, twist 0.000000, closed geodesics of that length: 1; in the class up to 3.000000: 3; the next length 2.963646; the next if a geodesic run three times counts: 2.963646
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 72 faces, 140 vertices, radius 2.153393 (the first has 74, 144, 1.760909); closed geodesics up to 1.450303: 10 and 10, the same lengths, twists and classes: True
+
+FFFFLLLFLLL
+  radius of the polyhedron 1.696936; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 5.159469; such elements listed: 4386
+  closed geodesics up to 3.000000: 30 here, 30 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 0.259123, twist +-1.244105, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 1.990501; the next if a geodesic run three times counts: 0.777368
+  class of b : least length 0.748978, twist +-1.888080, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 2.406230; the next if a geodesic run three times counts: 2.246934
+  class of ab: least length 0.259123, twist +-1.244105, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 1.990501; the next if a geodesic run three times counts: 0.777368
+  class of 0 : no closed geodesic up to 3.000000
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 64 faces, 124 vertices, radius 1.985653 (the first has 66, 128, 1.696936); closed geodesics up to 0.798978: 6 and 6, the same lengths, twists and classes: True
+
+FFLLFLFLFLL
+  radius of the polyhedron 1.710029; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 5.185974; such elements listed: 3702
+  closed geodesics up to 3.000000: 33 here, 33 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 0.383811, twist +-1.358881, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 0.983948; the next if a geodesic run three times counts: 0.983948
+  class of b : least length 0.383811, twist +-1.358881, closed geodesics of that length: 2; in the class up to 3.000000: 10; the next length 0.983948; the next if a geodesic run three times counts: 0.983948
+  class of ab: least length 1.620544, twist +-2.244899, closed geodesics of that length: 4; in the class up to 3.000000: 12; the next length 1.935141; the next if a geodesic run three times counts: 1.935141
+  class of 0 : least length 2.735835, twist 0.000000, closed geodesics of that length: 1; in the class up to 3.000000: 1; the next length none up to 3.000000; the next if a geodesic run three times counts: none up to 3.000000
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 72 faces, 140 vertices, radius 2.367930 (the first has 62, 120, 1.710029); closed geodesics up to 1.670544: 12 and 12, the same lengths, twists and classes: True
+
+FFFFLFLFLFL
+  radius of the polyhedron 1.650379; every closed geodesic up to 3.000000 is the axis of an element moving the centre by at most 5.072685; such elements listed: 2294
+  closed geodesics up to 3.000000: 41 here, 41 in SnapPy's list; the same lengths and twists (up to sign) to 1e-9: True
+  class of a : least length 0.731285, twist +-1.680172, closed geodesics of that length: 2; in the class up to 3.000000: 14; the next length 0.896812; the next if a geodesic run three times counts: 0.896812
+  class of b : least length 0.948822, twist +-1.829429, closed geodesics of that length: 2; in the class up to 3.000000: 12; the next length 1.585155; the next if a geodesic run three times counts: 1.585155
+  class of ab: least length 0.731285, twist +-1.680172, closed geodesics of that length: 2; in the class up to 3.000000: 14; the next length 0.896812; the next if a geodesic run three times counts: 0.896812
+  class of 0 : least length 2.055885, twist 0.000000, closed geodesics of that length: 1; in the class up to 3.000000: 1; the next length none up to 3.000000; the next if a geodesic run three times counts: none up to 3.000000
+  the three least lengths and their twists, from words in a and b with 40 digits, against SnapPy's entries (its own four times double precision): the same to 1e-25: True
+  from a centre moved by 0.694: a polyhedron of 70 faces, 136 vertices, radius 2.257201 (the first has 70, 136, 1.650379); closed geodesics up to 0.998822: 10 and 10, the same lengths, twists and classes: True
+
+on every run the list made here and SnapPy's list are the same to 1e-9 (largest difference below 1e-11: True), the least lengths agree with SnapPy's to 1e-25, and the second centre gives the same: True

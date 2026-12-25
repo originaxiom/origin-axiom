@@ -1,0 +1,49 @@
+the second's identity d d = 1: True
+the second's identity d L d = L^-1: True
+the second's identity d P d = P h: True
+the second's identity h L = L h: True
+the second's identity P h P h = 1: True
+the second's identity h keeps the loop: True
+
+tau psi psi tau = (psi_u psi_u)^-1 for the reversed letters u, exactly: on 13 of 13 runs
+d psi d = rev^-1 h exactly: on 13 of 13: True
+minus one commutes with psi psi exactly: on 13 of 13 runs; it keeps each class: True; tau keeps each class: True
+
+THE FIRST: sigma = pi tau, pi the substitutions of the first k letters of the reversed word u
+FFLFLFFLL    k =  1: u rotated by k letters is the run: True; sigma psi psi = (psi psi)^-1 sigma exactly: True; exchanges b ab, keeps a; as the page says: True; determinant -1
+FFFFFLFFL    k =  5: u rotated by k letters is the run: True; sigma psi psi = (psi psi)^-1 sigma exactly: True; exchanges a b, keeps ab; as the page says: True; determinant -1
+FFFFLLLFLLL  k =  7: u rotated by k letters is the run: True; sigma psi psi = (psi psi)^-1 sigma exactly: True; exchanges a ab, keeps b; as the page says: True; determinant +1
+FFLLFLFLFLL  k = 11: u rotated by k letters is the run: True; sigma psi psi = (psi psi)^-1 sigma exactly: True; exchanges a b, keeps ab; as the page says: True; determinant +1
+FFFFLFLFLFL  k =  9: u rotated by k letters is the run: True; sigma psi psi = (psi psi)^-1 sigma exactly: True; exchanges a ab, keeps b; as the page says: True; determinant +1
+FFFLFLLLFLL -> FFFLLFLLLFL: rotation by 9 letters; kappa psi_w psi_w = (psi_w' psi_w')^-1 kappa exactly: True; names a -> a, b -> ab, ab -> b
+FFFLLFLLLFL -> FFFLFLLLFLL: rotation by 9 letters; kappa psi_w psi_w = (psi_w' psi_w')^-1 kappa exactly: True; names a -> a, b -> ab, ab -> b
+
+THE SECOND: theta = t^-1 d, t the substitutions of the run's first j letters
+FFLFLFFLL    j = 13 of 14: the run rotated by j letters is its reverse: True; theta psi psi = (psi psi)^-1 theta exactly: True; exchanges b ab, keeps a; as the page says: True; determinant +1
+LFFLFFFFF    j =  7 of 16: the run rotated by j letters is its reverse: True; theta psi psi = (psi psi)^-1 theta exactly: True; exchanges a ab, keeps b; as the page says: True; determinant -1; theta(a), theta(b) are the words the page writes: True
+FFFFLLLFLLL  j =  9 of 16: the run rotated by j letters is its reverse: True; theta psi psi = (psi psi)^-1 theta exactly: True; exchanges a ab, keeps b; as the page says: True; determinant -1
+FFFFLFLFLFL  j =  9 of 18: the run rotated by j letters is its reverse: True; theta psi psi = (psi psi)^-1 theta exactly: True; exchanges a ab, keeps b; as the page says: True; determinant -1
+FFLLFLFLFLL  j =  5 of 16: the run rotated by j letters is its reverse: True; theta psi psi = (psi psi)^-1 theta exactly: True; exchanges a b, keeps ab; as the page says: True; determinant -1; theta(a), theta(b) are the words the page writes: True
+FFFLFLLLFLL -> FFFLLFLLLFL, j = 7: theta psi_1 psi_1 = (psi_2 psi_2)^-1 theta exactly: True; names a -> a, b -> ab, ab -> b
+
+LLFLLFLLF: the root LLF commutes with psi exactly: True; a -> b, b -> ab, ab -> a; determinant -1
+FFFFFFFFF: the root F commutes with psi exactly: True; a -> b, b -> ab, ab -> a; determinant -1
+FLLFLLFLL: the root FLL commutes with psi exactly: True; a -> b, b -> ab, ab -> a; determinant -1
+
+ALL EXACT CHECKS HOLD: True
+
+With this reader's pair A, B at 40 digits: the traces of s(a), s(b), s(a) s(b) against those of a, b, a b
+LLFLLFLLF    the root             determinant -1: the conjugate traces (reverses the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFFFFFFFF    the root             determinant -1: the conjugate traces (reverses the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFLFLFFLL    the first's sigma    determinant -1: the same traces (keeps the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFLFLFFLL    the second's theta   determinant +1: the conjugate traces (reverses the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+LFFLFFFFF    the second's theta   determinant -1: the same traces (keeps the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFFFFLFFL    the first's sigma    determinant -1: the same traces (keeps the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFFFLLLFLLL  the first's sigma    determinant +1: the conjugate traces (reverses the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFFFLLLFLLL  the second's theta   determinant -1: the same traces (keeps the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFLLFLFLFLL  the first's sigma    determinant +1: the conjugate traces (reverses the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFLLFLFLFLL  the second's theta   determinant -1: the same traces (keeps the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFFFLFLFLFL  the first's sigma    determinant +1: the conjugate traces (reverses the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+FFFFLFLFLFL  the second's theta   determinant -1: the same traces (keeps the orientation) to 1e-25; the relators stay relators to 1e-25: True; as the second page's rule by the determinant says: True
+
+ALL CHECKS WITH NUMBERS HOLD: True

@@ -1,0 +1,10 @@
+FFFFFFFFF    (the first's FFFFFFFFF   ) SnapPy's symmetry group: order 72; marked by SnapPy as the full group: no; the run's own symmetries permute the three classes in a group of order 6
+LFFLFFFFF    (the first's FFFFFLFFL   ) SnapPy's symmetry group: order 8; marked by SnapPy as the full group: no; the run's own symmetries permute the three classes in a group of order 2
+LLFFLFLFF    (the first's FFLFLFFLL   ) SnapPy's symmetry group: order 8; marked by SnapPy as the full group: yes; the run's own symmetries permute the three classes in a group of order 2
+LLFLLFLLF    (the first's FLLFLLFLL   ) SnapPy's symmetry group: order 24; marked by SnapPy as the full group: yes; the run's own symmetries permute the three classes in a group of order 6
+FFFFLFLFLFL  (the first's FFFFLFLFLFL ) SnapPy's symmetry group: order 8; marked by SnapPy as the full group: no; the run's own symmetries permute the three classes in a group of order 2
+FFFFLLLFLLL  (the first's FFFFLLLFLLL ) SnapPy's symmetry group: order 8; marked by SnapPy as the full group: no; the run's own symmetries permute the three classes in a group of order 2
+FFFLFLLLFLL  (the first's FFFLFLLLFLL ) SnapPy's symmetry group: order 4; marked by SnapPy as the full group: no; the run's own symmetries permute the three classes in a group of order 1
+FFFLLFLLLFL  (the first's FFFLLFLLLFL ) SnapPy's symmetry group: order 4; marked by SnapPy as the full group: yes; the run's own symmetries permute the three classes in a group of order 1
+FFLLFLFLFLL  (the first's FFLLFLFLFLL ) SnapPy's symmetry group: order 8; marked by SnapPy as the full group: no; the run's own symmetries permute the three classes in a group of order 2
+on every closing the order is a multiple of 4 times the order on the classes: True
