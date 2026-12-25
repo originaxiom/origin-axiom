@@ -1,0 +1,5 @@
+places and directions turned apart: invariants of SO3 in 3x3x3 is 1 (the alternating one), so 1 x 1 = 1; by rank of the average over turns: trace -0.39
+places compared with directions, any changes: 15  alike in the two matters: 9
+   the same on diagonal changes: 5 4
+phases of the directions that add to nothing keep: [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+curved, C = 0, heaviest less the sum of the others, worst: {'real': '6.6e-16', 'one common phase': '6.9e-16', 'any': '6.6e-01'}

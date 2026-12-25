@@ -1,0 +1,14 @@
+E1 invariants of SL3 in 3x3x3: 1 (the alternating one), so of SL3 x SL3 on three changes: 1
+   with lengths, alike in the two matter fields, on three ticks: 4
+E2 three ticks: N = x*y*z  M = [[0, r, q], [r, 0, p], [q, p, 0]]  trace 0  det 2*p*q*r  charpoly lam**3 + lam*(-p**2 - q**2 - r**2) - 2*p*q*r
+   heaviest less the sum of the others, 2000 random complex givers, worst relative: 7.9e-16
+E3 surface x line: N = x*(y**2 - z**2)/2  turned by an eighth: s*u*x
+E4 curved: size^3: sqrt(3)/9  size^2 bend: 0  size bend bend' + <h, h'>/(2 sqrt 3) x 2: 0
+   M = [[2*sqrt(3)*X/3, -sqrt(3)*Y/3, -sqrt(3)*Z/3], [-sqrt(3)*Y/3, -sqrt(3)*X/3 + 6*Y*c0 + 2*Z*c1, 2*Y*c1 + 2*Z*c2], [-sqrt(3)*Z/3, 2*Y*c1 + 2*Z*c2, -sqrt(3)*X/3 + 2*Y*c2 + 6*Z*c3]] 
+   trace: 2*(3*Y*c0 + Y*c2 + Z*c1 + 3*Z*c3)
+E5 kept by a turn of 1/2: C has 0 numbers 
+E5 kept by a turn of 1/3: C has 2 numbers [[-1/3, 0, 1, 0], [0, -3, 0, 1]]
+E5 kept by a turn of 1/5: C has 0 numbers 
+E5 kept by a turn of 1/7: C has 0 numbers 
+   giver the size alone, C = 0: [2*sqrt(3)*X/3, -sqrt(3)*X/3]  a bending alone: [-sqrt(3)*Y/3, sqrt(3)*Y/3, 0]
+   three ticks in these letters, C: sqrt(6)*z*(3*y**2 - z**2)/18
