@@ -1,0 +1,6 @@
+directions stay      D = 6 with sixteen neutral ones a copy: NO
+directions stay      D = 8 with sixteen neutral ones a copy: NO
+directions stay      D = 10 with sixteen neutral ones a copy: can be taken away
+directions may turn  D = 6 with sixteen neutral ones a copy: NO
+directions may turn  D = 8 with sixteen neutral ones a copy: NO
+directions may turn  D = 10 with sixteen neutral ones a copy: can be taken away
