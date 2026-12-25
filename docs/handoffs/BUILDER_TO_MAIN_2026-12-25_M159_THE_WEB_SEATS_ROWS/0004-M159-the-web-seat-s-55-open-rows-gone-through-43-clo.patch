@@ -1,6 +1,6 @@
-From a48013d0304a5fe9a2ef820392d3ef8aaadb15c1 Mon Sep 17 00:00:00 2001
+From b5ab067cb0cc5984388f5062200b9d4d58d55fc6 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 01:01:05 +0000
+Date: Fri, 25 Dec 2026 01:27:35 +0000
 Subject: [PATCH 4/4] M159: the web seat's 55 open rows gone through (43 closed
  with their pointer, 12 left for main), and two B1957 tests brought up to what
  they test
@@ -14,13 +14,13 @@ Subject: [PATCH 4/4] M159: the web seat's 55 open rows gone through (43 closed
  5 files changed, 66 insertions(+), 46 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 6c88311ea..f5cbd17d5 100644
+index ae5179376..00dc78e26 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S309e THE WEB SEAT'S 55 OPEN ROWS OF THE RELAY LEDGER GONE THROUGH (P-885, P-876; main's M159) (2026-12-25)
++## S309f THE WEB SEAT'S 55 OPEN ROWS OF THE RELAY LEDGER GONE THROUGH (P-885, P-876; main's M159) (2026-12-25)
 +
 +- **`docs/RELAY_LEDGER.md`:** 43 of the 55 rows closed, each with its pointer: one BANKED (B1986's mend), 42 CLOSED (31 on peer
 +  notes, whose cards stand in the queue's record, with the message of main that answered what they asked; eleven on cards, five of them VERIFIED). 12 stay OPEN: main has not read them at source, or their content is
@@ -28,19 +28,19 @@ index 6c88311ea..f5cbd17d5 100644
 +- **`test_b1957_checks.py`:** two tests that turned red with no fault behind it: one counted how many quotations stand at their old line; one held the seat's later rows to a mend of
 +  2026-11-18.
 +
- ## S309e WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)
+ ## S309f WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)
  
  - **`scripts/landing_tests.py`:** the tests a landing can turn by what it writes, picked by what each test was seen to read. All 1845 test files were run once with a recorder
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index d88672e93..7c25eacd4 100644
+index 590c82a31..4b1ffc654 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22523,3 +22523,9 @@
+@@ -22535,3 +22535,9 @@
  
  **What changed.** Every check was run once with somebody watching what it opened. Now, when something is written, only the checks that look at that thing are run. It turned out that half of
  the list used before looked at nothing that ever changes, and 170 checks that do had never been on it.
 +
-+## 2026-12-25 — Letters marked unanswered that had been answered (S309e)
++## 2026-12-25 — Letters marked unanswered that had been answered (S309f)
 +
 +**What happened.** The list of letters between the workers showed 55 from one of them as still waiting. Most had been answered long ago, in another place.
 +
@@ -167,22 +167,22 @@ index cad139a49..ad3aebe9f 100644
  | `CHAT1_TO_CC_2026-12-02_A126_CHV3_THE_NODES_AS_N_RUNS.md` (on the web seat's branch @ `f1b73b60`) | READ (in full, main) | 2026-12-22 | the web seat->cc: registered by name at main's return after 2026-12-03 to 2026-12-22 (harvest rows 2090 to 2094); entered as heard lines or answered by M41 |
  | `CHAT1_TO_CC_2026-12-02_A127_CHV3B.md` (on the web seat's branch @ `f1b73b60`) | READ (in full, main) | 2026-12-22 | the web seat->cc: registered by name at main's return after 2026-12-03 to 2026-12-22 (harvest rows 2090 to 2094); entered as heard lines or answered by M41 |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 0c7b04e88..c5f656afd 100644
+index bd2498307..39eca5487 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -151,6 +151,7 @@
+@@ -152,6 +152,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309e THE WEB SEAT'S 55 OPEN ROWS OF THE RELAY LEDGER GONE THROUGH (P-885, P-876; main's M159) (2026-12-25)”
- - “S309e WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)”
- - “S309e THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2066), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)”
- - “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
-@@ -158,7 +159,6 @@
++- “S309f THE WEB SEAT'S 55 OPEN ROWS OF THE RELAY LEDGER GONE THROUGH (P-885, P-876; main's M159) (2026-12-25)”
+ - “S309f WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)”
+ - “S309f THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2067), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)”
+ - “S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)”
+@@ -159,7 +160,6 @@
+ - “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
  - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
  - “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
- - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
--- “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
+-- “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
  
  ## The latest campaign line
  

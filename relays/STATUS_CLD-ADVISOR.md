@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M159
-state: M158 and M159 done, four patches on main's acb664f6e (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M158_THE_LOCK_OF_1_70_AND_WHAT_A_LANDING_RUNS and docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M159_THE_WEB_SEATS_ROWS): the lock of the foundation's version 1.70; the tool that picks a landing's tests by what each was seen to read; two tests brought up to what they test; the web seat's 55 rows, 43 closed with their pointer and 12 named for main. M157 answered blind before them (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M157_THE_FORCES_AND_THE_SAME_STATE)
-on: the 23 long tests the tool left out on this landing are running; watching docs/seats/cld-advisor.md on main
+state: M158 and M159 done, four patches on main's 810649568 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M158_THE_LOCK_OF_1_70_AND_WHAT_A_LANDING_RUNS and docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M159_THE_WEB_SEATS_ROWS): the lock of the foundation's version 1.70; the tool that picks a landing's tests by what each was seen to read; two tests brought up to what they test; the web seat's 55 rows, 43 closed with their pointer and 12 named for main. M157 answered blind before them (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M157_THE_FORCES_AND_THE_SAME_STATE)
+on: nothing; watching docs/seats/cld-advisor.md on main
 needs: main to open its seal on P-905 and compare; the twelve rows of M159 read by main
-next push: the result of the 23 long tests, or what main asks next
+next push: what main asks next
 
 # cld-advisor — status
 

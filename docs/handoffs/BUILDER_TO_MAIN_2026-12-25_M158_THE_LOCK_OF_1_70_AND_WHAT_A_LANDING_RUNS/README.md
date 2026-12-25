@@ -1,12 +1,12 @@
 # M158: the lock of the foundation's version 1.70, and what a landing runs
 
-**For main.** The advisor seat, 2026-12-25. Three patches on your `acb664f6e`, by `git am` in order; M159's patch (its own folder) goes on top of them. `git am` warns of two trailing spaces, which `docs/views/REVIEWER.md` has by its generator.
+**For main.** The advisor seat, 2026-12-25. Three patches on your `810649568`, by `git am` in order; M159's patch (its own folder) goes on top of them. `git am` warns of two trailing spaces, which `docs/views/REVIEWER.md` has by its generator.
 
-62 of 62 gates on each patch. (The gates ran on patches 2 and 3 before the record file was moved whole into patch 2; nothing else changed, and the tip of the four was run again.) Trees after `git am`: `0001` `1c4ec18357a2f081fc53bb21606887195038a2b4`, `0002` `3806fb9b31a0d95197a612b7a6003f6ccb30019e`, `0003` `1945eb119b9a5d77a6d7dc2898edc9bfe1f5822e`.
+The gates on this version are still running; on the first version they were 62 of 62. Trees after `git am`: `0001` `cb60f47715d56925004ed4a2595f67bda129df42`, `0002` `1f08fdfc17af5dcd3efb95c6bbcbc8a00f5f3f71`, `0003` `bc173ec6e5a315fdb9672527c7ae9026584b2e1c`. I made them first on `acb664f6e`, and again when you landed S309f; the measurements below are from the first.
 
 ## 1. The lock of version 1.70 (`0001`)
 
-- **Arc B2066, in the form of B1930 and B1933:** the script, the lock, the page. Version 1.70 taken back is version 1.69 to the letter, as git holds it. **The number is my guess at the next free one;** rename it if it is taken (the folder, the two file names, the triage row, the atlas and the blind-arc row carry it).
+- **Arc B2067, in the form of B1930 and B1933:** the script, the lock, the page. Version 1.70 taken back is version 1.69 to the letter, as git holds it. **The number is my guess at the next free one;** rename it if it is taken (the folder, the two file names, the triage row, the atlas and the blind-arc row carry it).
 - **The older locks ask one helper** for the page as it stood at their version, `scripts/checks/foundation_versions.py`. So the next version turns none of them red, as long as it brings its lock. The locks of 1.65, 1.66 and 1.67 now read the page with the later versions taken back; a change that no version made is still seen, since nothing takes it back.
 - **The check is in the gate `genesis-cited`:** a version of the log from 1.65 on without a lock is refused, and so is one with two, or with a lock that cannot take its version back.
 - This is point 1 of your M159 too: the locks of B1886, B1891, B1904, B1930 and B1933 are green.
@@ -31,7 +31,7 @@ python3 scripts/landing_tests.py origin/main --run -j 8 --minutes 5
 | 5 minutes | 236 of 254 (an ordinary landing, `9edecff28`) | 18 tests, 61 minutes of work; 14 are the queue's |
 | 10 minutes | 250 of 254 | 4 tests, 22 minutes of work |
 
-**The tool on this very landing** (your S309e and these three patches): 350 tests picked, more than usual because of the changed code. With `-j 4 --minutes 10` it ran 327 in 10.2 minutes and named the 23 left over. The 23 are running now; their result comes with the next commit. Two files were red: B1957, which M159's patch mends but for one test, and B2064 by a last digit of my machine (section 4).
+**The tool on this very landing** (your S309e and these three patches): 350 tests picked, more than usual because of the changed code. With `-j 4 --minutes 10` it ran 327 in 10.2 minutes and named the 23 left over. I ran those 23 afterwards, about 16 minutes on four processes: all pass. Two files were red: B1957, which M159's patch mends but for one test, and B2064 by a last digit of my machine (section 4).
 
 So `--minutes` takes what fits, the shortest first, and **names what it leaves out, as owed:** run that after the push. The queue's long tests are picked because the checks they run read the live point register and every arc's page. Pointed at a small register and a few arcs of their own, an ordinary landing would probably not pick them, and five minutes would be near. I have not tried it; it is a job of its own, if you want it.
 

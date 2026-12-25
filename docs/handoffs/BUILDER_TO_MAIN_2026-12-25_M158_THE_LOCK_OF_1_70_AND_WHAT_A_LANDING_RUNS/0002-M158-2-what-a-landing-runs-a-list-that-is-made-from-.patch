@@ -1,6 +1,6 @@
-From ec4dd3315252cb889427fe9d7a308457e2b0b2d2 Mon Sep 17 00:00:00 2001
+From 45f4c2c4c81a5cfef7f30f133a0323a083034a3c Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 00:54:50 +0000
+Date: Fri, 25 Dec 2026 01:27:28 +0000
 Subject: [PATCH 2/4] M158-2: what a landing runs, a list that is made from
  what each test was seen to read
 
@@ -8,26 +8,25 @@ Subject: [PATCH 2/4] M158-2: what a landing runs, a list that is made from
  CHANGELOG.md                           |   8 +
  PROGRESS_LOG.md                        |   7 +
  docs/views/CONTEXT_RECOVERY.md         |   2 +-
- docs/views/THE_SPINE.md                |   6 +-
  scripts/affected_tests.py              |   2 +
  scripts/landing_reads.json.gz          | Bin 0 -> 814594 bytes
  scripts/landing_tests.py               | 309 +++++++++++++++++++++++++
  scripts/landing_trace/sitecustomize.py |  32 +++
  tests/test_landing_tests_m158.py       | 125 ++++++++++
- 9 files changed, 489 insertions(+), 2 deletions(-)
+ 8 files changed, 484 insertions(+), 1 deletion(-)
  create mode 100644 scripts/landing_reads.json.gz
  create mode 100644 scripts/landing_tests.py
  create mode 100644 scripts/landing_trace/sitecustomize.py
  create mode 100644 tests/test_landing_tests_m158.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 30c7350ad..6c88311ea 100644
+index 59c2b8559..ae5179376 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S309e WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)
++## S309f WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)
 +
 +- **`scripts/landing_tests.py`:** the tests a landing can turn by what it writes, picked by what each test was seen to read. All 1845 test files were run once with a recorder
 +  (`scripts/landing_trace/`) that notes every file opened, every folder listed and every command run; the answers are in `scripts/landing_reads.json.gz`.
@@ -35,65 +34,44 @@ index 30c7350ad..6c88311ea 100644
 +- A test whose file is new or changed since its record is run and not trusted. `--minutes 5 -j 8` takes what fits, the shortest first, and names what it leaves out. `--build` records again.
 +- Test: `tests/test_landing_tests_m158.py`.
 +
- ## S309e THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2066), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)
+ ## S309f THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2067), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)
  
- - **B2066:** the script and the lock of version 1.70 (the open forks FK17 and FK18), made after the version. Taken back, it gives version 1.69 to the letter.
+ - **B2067:** the script and the lock of version 1.70 (the open forks FK17 and FK18), made after the version. Taken back, it gives version 1.69 to the letter.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index b8ab4a6c9..d88672e93 100644
+index 299bd029e..590c82a31 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22516,3 +22516,10 @@
+@@ -22528,3 +22528,10 @@
  without one. Four older checks had been failing since then, although nothing on the page was wrong.
  
  **What changed.** The missing piece is made, and it gives the older page back letter for letter. From now on a version without one is refused.
 +
-+## 2026-12-25 — Asking the checks what they look at (S309e)
++## 2026-12-25 — Asking the checks what they look at (S309f)
 +
 +**What happened.** We have over 1800 small check programs, and running them all takes hours. So a short list was run each time, chosen by hand, and failures slipped past it.
 +
 +**What changed.** Every check was run once with somebody watching what it opened. Now, when something is written, only the checks that look at that thing are run. It turned out that half of
 +the list used before looked at nothing that ever changes, and 170 checks that do had never been on it.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index eea56ab87..0c7b04e88 100644
+index d378da20c..bd2498307 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -151,6 +151,7 @@
+@@ -152,6 +152,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309e WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)”
- - “S309e THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2066), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)”
++- “S309f WHAT A LANDING RUNS: A LIST THAT IS MADE AND NOT CHOSEN (P-885; main's M158) (2026-12-25)”
+ - “S309f THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2067), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)”
+ - “S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)”
  - “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
- - “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
-@@ -158,7 +159,6 @@
+@@ -159,7 +160,6 @@
+ - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
  - “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
  - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
- - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
--- “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
+-- “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
  
  ## The latest campaign line
  
-diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
-index f6658798f..9fb7ede46 100644
---- a/docs/views/THE_SPINE.md
-+++ b/docs/views/THE_SPINE.md
-@@ -2,7 +2,7 @@
- 
- *One line per living test lock, in git birth order. The claim head comes from the
- arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
--Generated by `scripts/views/spine.py` — 1627 locks. Regenerated with the views.*
-+Generated by `scripts/views/spine.py` — 1628 locks. Regenerated with the views.*
- 
- 
- ## 2026-05-22
-@@ -2036,3 +2036,7 @@
- 
- - — `test_queue_review99.py`
- - — `test_wave_census_m141.py`
-+
-+## 2026-12-25
-+
-+- — `test_landing_tests_m158.py`
 diff --git a/scripts/affected_tests.py b/scripts/affected_tests.py
 index bb7b6c06a..14af5ec23 100755
 --- a/scripts/affected_tests.py

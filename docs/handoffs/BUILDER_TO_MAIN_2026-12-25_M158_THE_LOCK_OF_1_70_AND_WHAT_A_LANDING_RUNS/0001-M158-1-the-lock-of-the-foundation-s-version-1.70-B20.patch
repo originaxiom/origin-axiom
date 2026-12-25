@@ -1,8 +1,8 @@
-From c0bc8860286da5b854213042d4622bdc55db627c Mon Sep 17 00:00:00 2001
+From c328d3280bf181f5eed2b9011290d0f42b481a54 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 00:53:58 +0000
+Date: Fri, 25 Dec 2026 01:27:25 +0000
 Subject: [PATCH 1/4] M158-1: the lock of the foundation's version 1.70
- (B2066), the older locks mended, and no version without one
+ (B2067), the older locks mended, and no version without one
 
 ---
  CHANGELOG.md                                  |   6 +
@@ -20,132 +20,132 @@ Subject: [PATCH 1/4] M158-1: the lock of the foundation's version 1.70
  ...st_b1933_the_foundation_at_version_1_69.py |  12 +-
  .../FINDINGS.md                               |  32 ++++++
  .../arc_verdict.json                          |  26 +++++
- ...st_b2066_the_foundation_at_version_1_70.py |  66 +++++++++++
+ ...st_b2067_the_foundation_at_version_1_70.py |  66 +++++++++++
  .../verification/write_version_1_70.py        |  54 +++++++++
  scripts/atlas/atlas_data.json                 |   9 ++
  scripts/checks/foundation_versions.py         | 105 ++++++++++++++++++
  scripts/gates/gates.py                        |   5 +
  tests/test_genesis_gate.py                    |  24 +++-
  21 files changed, 386 insertions(+), 26 deletions(-)
- create mode 100644 frontier/B2066_the_foundation_at_version_1_70/FINDINGS.md
- create mode 100644 frontier/B2066_the_foundation_at_version_1_70/arc_verdict.json
- create mode 100644 frontier/B2066_the_foundation_at_version_1_70/verification/test_b2066_the_foundation_at_version_1_70.py
- create mode 100644 frontier/B2066_the_foundation_at_version_1_70/verification/write_version_1_70.py
+ create mode 100644 frontier/B2067_the_foundation_at_version_1_70/FINDINGS.md
+ create mode 100644 frontier/B2067_the_foundation_at_version_1_70/arc_verdict.json
+ create mode 100644 frontier/B2067_the_foundation_at_version_1_70/verification/test_b2067_the_foundation_at_version_1_70.py
+ create mode 100644 frontier/B2067_the_foundation_at_version_1_70/verification/write_version_1_70.py
  create mode 100644 scripts/checks/foundation_versions.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 1d97a784a..30c7350ad 100644
+index 05947f268..59c2b8559 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S309e THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2066), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)
++## S309f THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2067), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)
 +
-+- **B2066:** the script and the lock of version 1.70 (the open forks FK17 and FK18), made after the version. Taken back, it gives version 1.69 to the letter.
++- **B2067:** the script and the lock of version 1.70 (the open forks FK17 and FK18), made after the version. Taken back, it gives version 1.69 to the letter.
 +- **`scripts/checks/foundation_versions.py`:** the page as it stood at a version, each later version taken back by its own lock. The locks of 1.65, 1.66, 1.67 and 1.69 ask it, and hold again.
 +- **The gate `genesis-cited`** refuses a version of the log, from 1.65 on, that has no lock, or two, or one that cannot take its version back.
 +
- ## S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)
+ ## S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)
  
- - **B2065** (PROVED; the SM seat's, section 1 found by main as well under seal; no run picked): with the least axis exactly one field on the five leaves the matter free of anomalies, none, and there one whole generation of one hand stands; only the undisturbed state at the quarter has a hand; every odd run brings its own level, the odd part of t t + 4, the tick's five; the tick's own group done k times to be nothing is the Fibonacci group F(2, k); the state and the five close at odd and even axes; the split has no room on the tick, and three ticks is the least history with five, room, and no axis. Fourteen choices left of seventeen.
+ - **B2066** (NEGATIVE; exact, by hand and by two computations; one loop): on the closed space of three ticks, which is flat, every spinor is the same with a sign on the fibre as without, and every term of SU(5)'s bosons is against a sign; SU(5) whole is the only lowest of the fourteen fields, for any three lengths. With a figure. Routed to the kill graph.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 7175193f9..b8ab4a6c9 100644
+index 3a6a512f8..299bd029e 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22509,3 +22509,10 @@
- **Who found it.** Most of this was found by one of us in one night, a good part of it by hand and before the rest of us had asked. Another of us found that we had made a mistake in what we showed to everyone: we had said that after six it never ends. At seven it ends, with twenty-nine.
+@@ -22521,3 +22521,10 @@
+ **And a page read by someone who wanted it to fall.** It stands. But we had counted what we still have to choose too kindly: fourteen, by calling an exchange a saving. It is sixteen.
  
  0 of 19.
 +
-+## 2026-12-25 — The page of foundations gets its missing lock (S309e)
++## 2026-12-25 — The page of foundations gets its missing lock (S309f)
 +
 +**What happened.** Every new version of the page that states our foundations comes with a small program that can undo it, so the older versions can still be checked. The last version came
 +without one. Four older checks had been failing since then, although nothing on the page was wrong.
 +
 +**What changed.** The missing piece is made, and it gives the older page back letter for letter. From now on a version without one is refused.
 diff --git a/README.md b/README.md
-index dec56b98e..c0c2e797a 100644
+index 5a19d8849..a409ed7db 100644
 --- a/README.md
 +++ b/README.md
 @@ -21,7 +21,7 @@
  |---|---|
  | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
  | the foundations | `GENESIS.md` (v1.70) of 2026-12-23 |
--| arcs with a verdict | 1762: 1252 PROVED, 391 NEGATIVE, 106 OPEN, 13 RETRACTED |
-+| arcs with a verdict | 1763: 1253 PROVED, 391 NEGATIVE, 106 OPEN, 13 RETRACTED |
- | points in the register | 909: 322 open (queued work, leads, and questions not yet decided), 587 closed |
+-| arcs with a verdict | 1763: 1252 PROVED, 392 NEGATIVE, 106 OPEN, 13 RETRACTED |
++| arcs with a verdict | 1764: 1253 PROVED, 392 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | points in the register | 911: 324 open (queued work, leads, and questions not yet decided), 587 closed |
  | the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
  | the last landing | 2026-12-25; its entry heads `CHANGELOG.md` (the working record) |
 diff --git a/docs/REPRESENTATION_TRIAGE.md b/docs/REPRESENTATION_TRIAGE.md
-index 5270363c5..04ba48ae0 100644
+index 5270363c5..3ae00438a 100644
 --- a/docs/REPRESENTATION_TRIAGE.md
 +++ b/docs/REPRESENTATION_TRIAGE.md
 @@ -155,6 +155,7 @@
  | B2047 | FRONTIER | **The bounded waves as lifts of 24a:** the path page's step 2 carries it; its own page holds the two laws, the curve, the central values and the sealed answer met by the blind one. |
  | B2048 | FRONTIER | **The waves as particles fall at level sixteen:** the path page's step 2 carries it; its own page holds main's recomputation of the ten and the rule it was read by. |
  | B2049 | FRONTIER | **The first sealed comparison, NEGATIVE:** the path page's step 6 carries it; its own page holds the rule's verdicts and main's recomputation. |
-+| B2066 | PROCESS | **The foundation at version 1.70:** its own page is the synthesis surface; the version enters two open forks and adopts neither, and this arc is its lock. |
++| B2067 | PROCESS | **The foundation at version 1.70:** its own page is the synthesis surface; the version enters two open forks and adopts neither, and this arc is its lock. |
  
  **Currency read, 2026-10-09 (S104, at B1625).** `representation_sweep.py` at the corpus head B1625: 524 substantial arcs,
  12 cited on no synthesis surface, **0 untriaged**. The window B1465–B1625 added no unrepresented substantial arc. The
 diff --git a/docs/atlas/BLIND_ARCS.md b/docs/atlas/BLIND_ARCS.md
-index 2a556f52f..cfd76b082 100644
+index 2a556f52f..a9ff7224a 100644
 --- a/docs/atlas/BLIND_ARCS.md
 +++ b/docs/atlas/BLIND_ARCS.md
 @@ -87,3 +87,4 @@
  | `B1944` | INSTRUMENT | The big run read (2026-11-15): frame C's seven claimed rows against the measured numbers under the sealed rule, FAIL in every option — a test of the record's own frame against data, which an OBJECT atlas is correct to miss |
  | `B2019` | INSTRUMENT | Review 89 (2026-11-27): three readers tested with eight planted faults, six caught, and eleven findings on the record's process work held, mended or sent to the builder — a review of the record, not of the object |
  | `B2044` | GAP | The meridian's own phases on the sixteen (2026-12-23): with them the knot's group does not act inside Spin(10) under the matching reading R uses, so B2036's Standard Model group needs one more choice — a real object topic, the knot's group acting on the theta characteristics, that the lexicon misses |
-+| `B2066` | INSTRUMENT | The lock of the foundation's version 1.70, made after it (2026-12-25), and the check that no version comes without one — about the record's own page and its locks, which an OBJECT atlas is correct to miss |
++| `B2067` | INSTRUMENT | The lock of the foundation's version 1.70, made after it (2026-12-25), and the check that no version comes without one — about the record's own page and its locks, which an OBJECT atlas is correct to miss |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 436916521..eea56ab87 100644
+index 6c3ad77f5..d378da20c 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -71,8 +71,8 @@
+@@ -72,8 +72,8 @@
  
  | what | count |
  |---|---|
--| arcs with a verdict file | 1762 |
+-| arcs with a verdict file | 1763 |
 -| … PROVED | 1252 |
-+| arcs with a verdict file | 1763 |
++| arcs with a verdict file | 1764 |
 +| … PROVED | 1253 |
- | … NEGATIVE | 391 |
+ | … NEGATIVE | 392 |
  | … OPEN | 106 |
  | … RETRACTED | 13 |
-@@ -89,6 +89,7 @@
+@@ -90,6 +90,7 @@
  
  | arc | verdict | claim |
  |---|---|---|
-+| B2066 | PROVED | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made…” |
++| B2067 | PROVED | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made…” |
+ | B2066 | NEGATIVE | “ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE, PROVISIONAL until a seat has computed it; exact, by hand and by two computations of main's; one loop; data-free): the space is flat and clos…” |
  | B2065 | PROVED | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3,…” |
  | B2064 | PROVED | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and th…” |
- | B2063 | PROVED | “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet…” |
-@@ -100,7 +101,6 @@
+@@ -101,7 +102,6 @@
+ | B2058 | PROVED | “ON EVERY RUN THAT LEAVES THE CUBE UNTURNED THE FIBRE CAN CARRY THE SPLIT: THE STANDARD MODEL'S GROUP WITH A WHOLE GENERATION OF ONE HAND, AND NO CONTINUOUS PHASE (PROVED; data-free; no thread chosen; found blind by agy-…” |
  | B2057 | PROVED | “AT THE LEADING ORDER TOWARD THE CUSP THE FIELDS' ENERGY MOVES THE TURN OF HYPERCHARGE OFF THE EDGE, TO SU(5)'S OWN FIFTH ROOT OF UNITY [scoped 2026-12-24, agy-002's M117: the finite part, which the usual regularisation…” |
  | B2056 | PROVED | “ON THE OLDER ROAD'S STATES THE HAND THAT COMES WITH THE SWAP DOES NOT CANCEL BETWEEN THE TWO HALVES [CORRECTED 2026-12-24 (M116): this read 'does away with the choice of one half'; the bit now decides between one copy a…” |
- | B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
--| B2054 | PROVED | “LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrinks by sqrt3/2 with every move and turns by arctan(…” |
+-| B2055 | PROVED | “ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length the count of positive minus negative eigenvalues i…” |
  
  ## Awaiting a decision (register rows whose disposition is “OWNER”)
  
-@@ -151,6 +151,7 @@
+@@ -152,6 +152,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309e THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2066), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)”
++- “S309f THE LOCK OF THE FOUNDATION'S VERSION 1.70 (B2067), AND NO VERSION WITHOUT ONE (P-885, P-890; main's M158) (2026-12-25)”
+ - “S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)”
  - “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
  - “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
- - “S309c B2064 STANDS ITS HOSTILE READING; ITS WORDS MENDED (P-902) (2026-12-25)”
-@@ -158,7 +159,6 @@
+@@ -159,7 +160,6 @@
+ - “S309b HOW AN ODD HISTORY CLOSES: TWO SPECIAL POINTS KEEP THE HAND, WHICH IS AN EULER NUMBER; THE TICK IS A CRYSTAL (B2064; P-902) (2026-12-24)”
  - “S309a B2063 STANDS ITS HOSTILE READING; TWO ANSWERS UNDER SEAL, ASKED BLIND (P-902, P-905); THE HARVEST CHECK NAMES WHAT IS NOT THE QUEUE'S (P-885, P-899, P-901) (2026-12-24)”
  - “S308f IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (B2063); THE HAND AT EVERY FINITE STATE (B2062); THE OPEN CUSP, A PREMISE MAIN HAD NOT LISTED (P-885, P-893, P-899 to P-904) (2…”
- - “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
--- “S308d REVIEW 99 (B2060); MATTER IS NOT THE FORCES' OWN, FOR EVERY COMPACT GROUP (B2059); B2058 READ HOSTILELY (P-896, P-897, P-900) (2026-12-24)”
+-- “S308e IF THE PHASE ACTS THROUGH THE FIVE, THE LEAST MATTER THE TICK CAN KEEP IS THREE COPIES IN A RING (B2061); THE WALL IN IT, SHOWN TO EVERY SEAT (P-899 to P-901) (2026-12-24)”
  
  ## The latest campaign line
  
-@@ -169,6 +169,6 @@
+@@ -170,6 +170,6 @@
  | check | count | first items |
  |---|---|---|
  | arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
@@ -154,44 +154,44 @@ index 436916521..eea56ab87 100644
  | register rows not in the 7-cell form | 0 | — |
  
 diff --git a/docs/views/COVERAGE.md b/docs/views/COVERAGE.md
-index 01519ba06..86cba8327 100644
+index 64eaf2554..7f14b88ed 100644
 --- a/docs/views/COVERAGE.md
 +++ b/docs/views/COVERAGE.md
 @@ -10,8 +10,8 @@
  
  | layer | count | of | share |
  |---|---|---|---|
--| arcs with `FINDINGS.md` | **1762** | — | 100 % |
--| arcs with an authored verdict (W1) | **1762** | 1762 | 100.0 % |
-+| arcs with `FINDINGS.md` | **1763** | — | 100 % |
-+| arcs with an authored verdict (W1) | **1763** | 1763 | 100.0 % |
- | classified in `kill_graph` | **867** | — | — |
- | kill records resolving to an arc | **820** | 867 | 95 % |
- | kill records with no arc directory | **47** | 867 | 5 % |
+-| arcs with `FINDINGS.md` | **1763** | — | 100 % |
+-| arcs with an authored verdict (W1) | **1763** | 1763 | 100.0 % |
++| arcs with `FINDINGS.md` | **1764** | — | 100 % |
++| arcs with an authored verdict (W1) | **1764** | 1764 | 100.0 % |
+ | classified in `kill_graph` | **868** | — | — |
+ | kill records resolving to an arc | **821** | 868 | 95 % |
+ | kill records with no arc directory | **47** | 868 | 5 % |
 @@ -37,5 +37,5 @@
  | stratum | meaning | count | share |
  |---|---|---|---|
  | **A** | explicit `## Verdict` block — directly extractable | 221 | 12.5 % |
--| **B** | no block, but the title carries the verdict | 1519 | 86.2 % |
-+| **B** | no block, but the title carries the verdict | 1520 | 86.2 % |
+-| **B** | no block, but the title carries the verdict | 1520 | 86.2 % |
++| **B** | no block, but the title carries the verdict | 1521 | 86.2 % |
  | **C** | neither — genuinely hard, needs a full read | 22 | 1.2 % |
 diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
-index 5f8921811..2143b446e 100644
+index 09b12e4b4..cb1bd943f 100644
 --- a/docs/views/REVIEWER.md
 +++ b/docs/views/REVIEWER.md
 @@ -19,10 +19,10 @@
  
  | | |
  |---|---|
--| research arcs with findings | **1762** |
--| words of findings prose | **1,646,648** |
+-| research arcs with findings | **1763** |
+-| words of findings prose | **1,648,602** |
 -| test lock files referenced | **951** |
--| arcs carrying an authored verdict | **1762** (100.0 %) |
-+| research arcs with findings | **1763** |
-+| words of findings prose | **1,647,153** |
+-| arcs carrying an authored verdict | **1763** (100.0 %) |
++| research arcs with findings | **1764** |
++| words of findings prose | **1,649,107** |
 +| test lock files referenced | **952** |
-+| arcs carrying an authored verdict | **1763** (100.0 %) |
- | recorded closures | **867** (692 classified, 175 routed-only) |
++| arcs carrying an authored verdict | **1764** (100.0 %) |
+ | recorded closures | **868** (692 classified, 176 routed-only) |
  
  **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
 @@ -33,7 +33,7 @@
@@ -200,32 +200,32 @@ index 5f8921811..2143b446e 100644
  |---|---|
 -| PROVED | 1252 |
 +| PROVED | 1253 |
- | NEGATIVE | 391 |
+ | NEGATIVE | 392 |
  | OPEN | 106 |
  | RETRACTED | 13 |
 @@ -65,9 +65,9 @@
  
  One of each disposition, so the ledger's vocabulary can be checked against real arcs.
  
--**PROVED — `B2065`** (1897 words, 0 locks)  
+-**PROVED — `B2065`** (2532 words, 0 locks)  
 -“ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.”  
 -`B2065_on_a_closed_history_little_is_left_to_choose_no_field_on_the_five_can_stand_but_none_and_then_one_whole_generation_does_every_odd_run_brings_its_own_level_and_three_ticks_is_the_least_with_five_and_room_for_the_split/FINDINGS.md`
-+**PROVED — `B2066`** (505 words, 1 locks)  
++**PROVED — `B2067`** (505 words, 1 locks)  
 +“THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.”  
-+`B2066_the_foundation_at_version_1_70/FINDINGS.md`
++`B2067_the_foundation_at_version_1_70/FINDINGS.md`
  
- **NEGATIVE — `B2059`** (1127 words, 0 locks)  
- “MATTER IS NOT THE FORCES' OWN (NEGATIVE; a theorem for every compact connected group, agy-exp's proof of three lines, checked by main; data-free; no thread chosen): with the common point as the internal bundle of the seven-dimensional gauge multiplet, the net matter on a run that leaves the cube unturned is one left-handed copy of every root with 0 < alpha(t) < 1/2, and in no compact group is there a turn with matter and no anomaly, since along the turn itself the two sums cannot both vanish (main's own list to rank 8, 607282 positions, agrees); so the exterior algebra of B2056 is a real input”  
+ **NEGATIVE — `B2066`** (1285 words, 0 locks)  
+ “ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE, PROVISIONAL until a seat has computed it; exact, by hand and by two computations of main's; one loop; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
 diff --git a/docs/views/VERDICT_LEDGER.md b/docs/views/VERDICT_LEDGER.md
-index 09bd69538..ecdfd649c 100644
+index a346d39df..b50fbd5b3 100644
 --- a/docs/views/VERDICT_LEDGER.md
 +++ b/docs/views/VERDICT_LEDGER.md
 @@ -5,10 +5,10 @@
  
  # Arc verdict ledger (generated)
  
--1762 of 1762 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
-+1763 of 1763 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+-1763 of 1763 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
++1764 of 1764 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
  
  
 -## PROVED (1252)
@@ -237,12 +237,12 @@ index 09bd69538..ecdfd649c 100644
  | `B2063` | “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet carries every relation of the moves without an extra sign in one way up to signs, and then on every run with an odd number of swaps the phase is +-1/4, the middle of each one-handed range, so that every state has one hand on every odd run that does not turn the cube by a half, the tick among them, and keeps one on every odd repetition; with the swap's square -1 no state has a hand on any; a self-conjugate field falls into two halves of opposite hand, for Spin(10) its two spinors; the split 3 + 2 can stand on runs that turn the cube by a quarter as well, the smallest L L P, with all sixteen states of one hand; the wave equation agrees on four runs; the ring of three of B2061 is then not needed” |  | 0 |
  | `B2064` | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and then they commute and the undisturbed state cannot live there, whatever the axis; or along the turn of orientation done twice, and then two special points stay, the state goes over exactly when n (2 theta +- 2 b) = 1/2 modulo 1 for an axis of order n, and the net hand is kept, half of it at each point (1728 closings, two index formulas, the same). At the quarter every run that has a hand closes so, with n = 1, 2, 3 for no turn, a quarter, a third of the cube; a phase that acts by hypercharge with a whole generation of one hand never does. On the closed space the state is the space's own spin with another connection, the three parities are its three directions, matter is a field of forms, and the net hand is the Euler number, one. The tick closes into the space of the cubic crystal group P a -3, where the wave is a constant.” |  | 0 |
  | `B2065` | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3, 14 and 42 for no turn of the cube, a quarter and a third, exactly one leaves the charged states free of anomalies, no field at all, and there one whole generation of one hand stands; of all doublets of two records only the undisturbed state at the quarter has a hand; every odd run of trace t brings its own level, the odd part of t t + 4, where a root r of r r = t r + 1 has r r = -1, and the tick's is five; the tick done k times to be nothing leaves 8, 5, 11, no end, 29 things for k = 3 to 7 (the Fibonacci groups), and the state and the five close at odd and at even axes; the split has no room on the tick, and three ticks is the least history with five for its level, room for the split, and no axis.” |  | 0 |
-+| `B2066` | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.” |  | 1 |
++| `B2067` | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.” |  | 1 |
  
- ## NEGATIVE (391)
+ ## NEGATIVE (392)
  
 diff --git a/frontier/B1886_the_foundation_at_version_1_65/verification/test_b1886_the_foundation_at_version_1_65.py b/frontier/B1886_the_foundation_at_version_1_65/verification/test_b1886_the_foundation_at_version_1_65.py
-index 2b8e44354..fa2b40607 100644
+index 2b8e44354..469a8d354 100644
 --- a/frontier/B1886_the_foundation_at_version_1_65/verification/test_b1886_the_foundation_at_version_1_65.py
 +++ b/frontier/B1886_the_foundation_at_version_1_65/verification/test_b1886_the_foundation_at_version_1_65.py
 @@ -2,6 +2,7 @@
@@ -258,7 +258,7 @@ index 2b8e44354..fa2b40607 100644
  ROOT = pathlib.Path(__file__).resolve().parents[3]
  ARC = pathlib.Path(__file__).resolve().parents[1]
 -G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
-+# MENDED 2026-12-25 (main's M158, arc B2066): the page as it stood at version 1.67, each later version taken back by its own lock,
++# MENDED 2026-12-25 (main's M158, arc B2067): the page as it stood at version 1.67, each later version taken back by its own lock,
 +# newest first. Version 1.70 added two rows, and this lock, which holds that no row is added and no status moves, read them as
 +# a change it did not know. A change that no version made is still seen: nothing takes it back. The line as it stood:
 +#     G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
@@ -269,7 +269,7 @@ index 2b8e44354..fa2b40607 100644
  
  
 diff --git a/frontier/B1891_the_foundation_at_version_1_66/verification/test_b1891_the_foundation_at_version_1_66.py b/frontier/B1891_the_foundation_at_version_1_66/verification/test_b1891_the_foundation_at_version_1_66.py
-index 16ea2cdb0..fd4acdc56 100644
+index 16ea2cdb0..25f1b77ef 100644
 --- a/frontier/B1891_the_foundation_at_version_1_66/verification/test_b1891_the_foundation_at_version_1_66.py
 +++ b/frontier/B1891_the_foundation_at_version_1_66/verification/test_b1891_the_foundation_at_version_1_66.py
 @@ -9,7 +9,13 @@
@@ -277,7 +277,7 @@ index 16ea2cdb0..fd4acdc56 100644
  ROOT = pathlib.Path(__file__).resolve().parents[3]
  ARC = pathlib.Path(__file__).resolve().parents[1]
 -G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
-+# MENDED 2026-12-25 (main's M158, arc B2066): the page as it stood at version 1.67, each later version taken back by its own lock,
++# MENDED 2026-12-25 (main's M158, arc B2067): the page as it stood at version 1.67, each later version taken back by its own lock,
 +# newest first. Version 1.70 added two rows, and this lock, which holds that no row is added and no status moves, read them as
 +# a change it did not know. A change that no version made is still seen: nothing takes it back. The line as it stood:
 +#     G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
@@ -288,7 +288,7 @@ index 16ea2cdb0..fd4acdc56 100644
  
  
 diff --git a/frontier/B1904_the_foundation_at_version_1_67/verification/test_b1904_the_foundation_at_version_1_67.py b/frontier/B1904_the_foundation_at_version_1_67/verification/test_b1904_the_foundation_at_version_1_67.py
-index be2c0aec1..64a3a7e25 100644
+index be2c0aec1..5ae6559c0 100644
 --- a/frontier/B1904_the_foundation_at_version_1_67/verification/test_b1904_the_foundation_at_version_1_67.py
 +++ b/frontier/B1904_the_foundation_at_version_1_67/verification/test_b1904_the_foundation_at_version_1_67.py
 @@ -14,7 +14,13 @@
@@ -296,7 +296,7 @@ index be2c0aec1..64a3a7e25 100644
  ARC = pathlib.Path(__file__).resolve().parents[1]
  HERE = pathlib.Path(__file__).resolve().parent
 -G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
-+# MENDED 2026-12-25 (main's M158, arc B2066): the page as it stood at version 1.67, each later version taken back by its own lock,
++# MENDED 2026-12-25 (main's M158, arc B2067): the page as it stood at version 1.67, each later version taken back by its own lock,
 +# newest first. Version 1.70 added two rows, and this lock, which holds that no row is added and no status moves, read them as
 +# a change it did not know. A change that no version made is still seen: nothing takes it back. The line as it stood:
 +#     G = (ROOT / "GENESIS.md").read_text(encoding="utf-8")
@@ -307,7 +307,7 @@ index be2c0aec1..64a3a7e25 100644
  B1891 = ROOT / "frontier" / "B1891_the_foundation_at_version_1_66" / "verification"
  
 diff --git a/frontier/B1933_the_foundation_at_version_1_69/verification/test_b1933_the_foundation_at_version_1_69.py b/frontier/B1933_the_foundation_at_version_1_69/verification/test_b1933_the_foundation_at_version_1_69.py
-index 1aed34fda..871d59772 100644
+index 1aed34fda..5fbbc5140 100644
 --- a/frontier/B1933_the_foundation_at_version_1_69/verification/test_b1933_the_foundation_at_version_1_69.py
 +++ b/frontier/B1933_the_foundation_at_version_1_69/verification/test_b1933_the_foundation_at_version_1_69.py
 @@ -25,8 +25,16 @@
@@ -315,7 +315,7 @@ index 1aed34fda..871d59772 100644
  
  
 +def _at_1_69():
-+    """ADDED 2026-12-25 (main's M158, arc B2066): the page as it stood at this version, each later version taken back by its own
++    """ADDED 2026-12-25 (main's M158, arc B2067): the page as it stood at this version, each later version taken back by its own
 +    lock, newest first, so this lock holds 1.69 and not the page's being at 1.69"""
 +    s = importlib.util.spec_from_file_location("foundation_versions_for_b1933", ROOT / "scripts" / "checks" / "foundation_versions.py")
 +    m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
@@ -336,13 +336,13 @@ index 1aed34fda..871d59772 100644
 +    page = _at_1_69()
      assert "the m000 row" in _problems(page.replace(W.ROW_IS, W.ROW_WAS))
      assert "the list's first entry" in _problems(page.replace(W.FIRST_IS, W.FIRST_WAS))
-diff --git a/frontier/B2066_the_foundation_at_version_1_70/FINDINGS.md b/frontier/B2066_the_foundation_at_version_1_70/FINDINGS.md
+diff --git a/frontier/B2067_the_foundation_at_version_1_70/FINDINGS.md b/frontier/B2067_the_foundation_at_version_1_70/FINDINGS.md
 new file mode 100644
-index 000000000..2bf90d8f4
+index 000000000..2d0c876e2
 --- /dev/null
-+++ b/frontier/B2066_the_foundation_at_version_1_70/FINDINGS.md
++++ b/frontier/B2067_the_foundation_at_version_1_70/FINDINGS.md
 @@ -0,0 +1,32 @@
-+# B2066 — The foundation at version 1.70: two open forks from the first distinction, FK17 and FK18; the version's lock, made after it
++# B2067 — The foundation at version 1.70: two open forks from the first distinction, FK17 and FK18; the version's lock, made after it
 +
 +*2026-12-25. No computation is made here and no measured number is read. Version 1.70 was written on the page by main on 2026-12-23 (S307c, commit 6b116ecff, register row P-890); this
 +arc gives it the script and the lock that every version since 1.65 has had, at main's word (M158). Built by the building session; main lands it after its own check. 0 of 19.*
@@ -368,20 +368,20 @@ index 000000000..2bf90d8f4
 +
 +## 3. The lock, and the check
 +
-+- **The lock** (`verification/test_b2066_the_foundation_at_version_1_70.py`): the page at 1.70 has both rows and the entry once; the script gives it again; both forks are open and the register says so. Planted and refused: a fork marked derived, a row gone, the entry twice.
++- **The lock** (`verification/test_b2067_the_foundation_at_version_1_70.py`): the page at 1.70 has both rows and the entry once; the script gives it again; both forks are open and the register says so. Planted and refused: a fork marked derived, a row gone, the entry twice.
 +- **The check** (in the gate `genesis-cited`): every version of the log from 1.65 on has exactly one lock in the form, and from 1.68 on one that can take its version back. Planted in `tests/test_genesis_gate.py`: no lock, two locks, a lock that cannot take back, a lock in another folder, an older version without one.
 +
 +## Not claimed
 +
 +Anything about FK17 or FK18 themselves. They are open, and this page does not argue for either side.
-diff --git a/frontier/B2066_the_foundation_at_version_1_70/arc_verdict.json b/frontier/B2066_the_foundation_at_version_1_70/arc_verdict.json
+diff --git a/frontier/B2067_the_foundation_at_version_1_70/arc_verdict.json b/frontier/B2067_the_foundation_at_version_1_70/arc_verdict.json
 new file mode 100644
-index 000000000..26e35064a
+index 000000000..8b0277f60
 --- /dev/null
-+++ b/frontier/B2066_the_foundation_at_version_1_70/arc_verdict.json
++++ b/frontier/B2067_the_foundation_at_version_1_70/arc_verdict.json
 @@ -0,0 +1,26 @@
 +{
-+ "id": "B2066",
++ "id": "B2067",
 + "verdict": "PROVED",
 + "instrument": false,
 + "creates_law": false,
@@ -406,13 +406,13 @@ index 000000000..26e35064a
 + "claim_one_line": "THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.",
 + "weave_or_thread": "n/a (the foundation's list of forks; register row P-890 restated)"
 +}
-diff --git a/frontier/B2066_the_foundation_at_version_1_70/verification/test_b2066_the_foundation_at_version_1_70.py b/frontier/B2066_the_foundation_at_version_1_70/verification/test_b2066_the_foundation_at_version_1_70.py
+diff --git a/frontier/B2067_the_foundation_at_version_1_70/verification/test_b2067_the_foundation_at_version_1_70.py b/frontier/B2067_the_foundation_at_version_1_70/verification/test_b2067_the_foundation_at_version_1_70.py
 new file mode 100644
-index 000000000..4e6903aa5
+index 000000000..4877f2517
 --- /dev/null
-+++ b/frontier/B2066_the_foundation_at_version_1_70/verification/test_b2066_the_foundation_at_version_1_70.py
++++ b/frontier/B2067_the_foundation_at_version_1_70/verification/test_b2067_the_foundation_at_version_1_70.py
 @@ -0,0 +1,66 @@
-+"""B2066's lock: the foundation at version 1.70, its two open forks FK17 and FK18 (main's M158), made after the version.
++"""B2067's lock: the foundation at version 1.70, its two open forks FK17 and FK18 (main's M158), made after the version.
 +
 +What could fail: a fork's row gone, changed or no longer open; the version's entry out of its place; the script not giving
 +the version again; the page of 1.69 not coming back to the letter, which every older lock now rests on."""
@@ -432,7 +432,7 @@ index 000000000..4e6903aa5
 +
 +
 +W = _load("write_version_1_70", HERE / "write_version_1_70.py")
-+V = _load("foundation_versions_for_b2066", ROOT / "scripts" / "checks" / "foundation_versions.py")
++V = _load("foundation_versions_for_b2067", ROOT / "scripts" / "checks" / "foundation_versions.py")
 +
 +
 +def _problems(page):
@@ -478,14 +478,14 @@ index 000000000..4e6903aa5
 +    assert V.problems() == []
 +    text = V.page_at((1, 67))
 +    assert "**Version 1.67 " in text and "FK17" not in text.split("## 10. Version log")[0]
-diff --git a/frontier/B2066_the_foundation_at_version_1_70/verification/write_version_1_70.py b/frontier/B2066_the_foundation_at_version_1_70/verification/write_version_1_70.py
+diff --git a/frontier/B2067_the_foundation_at_version_1_70/verification/write_version_1_70.py b/frontier/B2067_the_foundation_at_version_1_70/verification/write_version_1_70.py
 new file mode 100644
-index 000000000..6a0f35073
+index 000000000..6e1eaf5fc
 --- /dev/null
-+++ b/frontier/B2066_the_foundation_at_version_1_70/verification/write_version_1_70.py
++++ b/frontier/B2067_the_foundation_at_version_1_70/verification/write_version_1_70.py
 @@ -0,0 +1,54 @@
 +#!/usr/bin/env python3
-+"""B2066 -- the foundation at version 1.70: two open forks entered in section 8, FK17 and FK18.
++"""B2067 -- the foundation at version 1.70: two open forks entered in section 8, FK17 and FK18.
 +
 +Version 1.70 was written on the page on 2026-12-23 (S307c, commit 6b116ecff; register row P-890) without a script and without a
 +lock. This script is made after it (main's M158, 2026-12-25), from the page as that commit left it: it names each line the
@@ -539,14 +539,14 @@ index 000000000..6a0f35073
 +    for name, line in (("the header", HEADER_IS), ("FK17", FK17), ("FK18", FK18), ("the log's entry", ENTRY)):
 +        print("%s stands %d time(s)" % (name, page.count(line)))
 diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
-index 0f6889bd3..1f6c1ec41 100644
+index f0941cb57..caee2432f 100644
 --- a/scripts/atlas/atlas_data.json
 +++ b/scripts/atlas/atlas_data.json
-@@ -19880,6 +19880,15 @@
+@@ -19892,6 +19892,15 @@
     "status": "banked",
-    "domain": "topology"
+    "domain": "arithmetic"
    },
-+  "B2066": {
++  "B2067": {
 +   "slug": "the foundation at version 1 70",
 +   "motifs": [],
 +   "refs": [],
@@ -560,12 +560,12 @@ index 0f6889bd3..1f6c1ec41 100644
     "motifs": [
 diff --git a/scripts/checks/foundation_versions.py b/scripts/checks/foundation_versions.py
 new file mode 100644
-index 000000000..bbfd029d8
+index 000000000..5e3a279b5
 --- /dev/null
 +++ b/scripts/checks/foundation_versions.py
 @@ -0,0 +1,105 @@
 +#!/usr/bin/env python3
-+"""The versions of the foundation (GENESIS.md) and their locks (main's M158, 2026-12-25; arc B2066).
++"""The versions of the foundation (GENESIS.md) and their locks (main's M158, 2026-12-25; arc B2067).
 +
 +THE FORM. Every version from 1.65 on has an arc `frontier/B<n>_the_foundation_at_version_<M>_<m>/` with a lock
 +`verification/test_b<n>_the_foundation_at_version_<M>_<m>.py`. From 1.68 on the lock has a function `_taken_back(text)`: the
