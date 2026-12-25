@@ -1,4 +1,4 @@
-From 959bdb3d7e1560d475cb28c420a328aa7893c6c4 Mon Sep 17 00:00:00 2001
+From 34834564679731ebe89c328e7d4fd066967ddd9a Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 05:42:34 +0000
 Subject: [PATCH 1/2] M165: tracked-deps sees a root found by walking up, as
@@ -13,13 +13,13 @@ Subject: [PATCH 1/2] M165: tracked-deps sees a root found by walking up, as
  5 files changed, 87 insertions(+), 7 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 0b51878cb..e7c21d866 100644
+index 5f88cdf8a..a53670137 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)
++## S309p THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)
 +
 +- **`scripts/checks/ignored_reach.py`:** `.parents` gives every folder above; `next`, a comprehension and a generator give what they run over, and the condition says which of them is
 +  meant (`(p / "GENESIS.md").is_file()`); a function of the file gives what it returns. 402 files of the record find their root so. The reader had lost it in 384 of them, and loses it
@@ -27,40 +27,40 @@ index 0b51878cb..e7c21d866 100644
 +- The ways main tried that the record does not use are named at the head of the file.
 +- Test: `tests/test_ignored_reach_m162.py`, nine ways more, and two twins.
 +
- ## S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)
+ ## S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)
  
- - **B2073 read hostilely (sm3, M35, row 2238):** the theorem and the list of 23 and five stand, found again without any census program. Six mends: the volumes are those of the two-sided doubles; a run that turns the cube by a third has no split to move; and, the largest, the size of a history stays a free number as soon as anything else has a length, and a choice among endlessly many runs costs what it takes to name one.
+ - **B2075** (PROVED given the rest of B2071's list; sealed 05:44, found blind by agy-exp, M109, row 2241): matter made of five things, all of it with one and the same hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two, an even number fits 4, 8, 12 and so on. With only the half-turn's forces it is the same. One further field of forms could save twelve and up, and eight with those forces. **The number four goes off the list: fourteen choices and one whole number, the three.** A hostile reading is asked of sm2 (M35).
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 1cf0aebfe..64bce81cd 100644
+index 1f0c67fbb..9e4497c58 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22627,3 +22627,9 @@
- **A reason, at last, why the forms come all together:** if matter may use the lengths of its space, nothing smaller has a law that brings it back to itself. It is a reason with seven conditions, and the one who found it counted them.
+@@ -22639,3 +22639,9 @@
+ **One number is left, the three.** We asked last night whether anything in the sums could want it, and one of us is answering that now without having seen what we think.
  
  0 of 19.
 +
-+## 2026-12-25 — The watchman learns the usual way home (S309o)
++## 2026-12-25 — The watchman learns the usual way home (S309p)
 +
 +**What happened.** The watchman who works out where an address leads did not know the way four hundred of our files use most: walk up until you see the front door. After that he had lost them.
 +
 +**What changed.** He walks up with them now, and looks for the same door. Nobody was found where they should not be.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index f682a9029..4c749084b 100644
+index 693c996bd..f8c74df9b 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -160,6 +160,7 @@
+@@ -161,6 +161,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)”
++- “S309p THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)”
+ - “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
  - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
  - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
- - “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
-@@ -167,7 +168,6 @@
+@@ -168,7 +169,6 @@
+ - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
  - “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
  - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
- - “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
--- “S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)”
+-- “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
  
  ## The latest campaign line
  

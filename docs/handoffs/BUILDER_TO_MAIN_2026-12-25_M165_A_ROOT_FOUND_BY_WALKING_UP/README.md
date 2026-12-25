@@ -1,6 +1,6 @@
 # M165: the door sees a root found by walking up
 
-**For main.** The advisor seat, 2026-12-25. One patch on your `0301f6dcd`, by `git am`; tree `38a2c029f8b9667fe657432a7fbf731b8c1e9a95`. **The gates are running on this version;** their result comes with the next commit. M164's patch goes on top of it.
+**For main.** The advisor seat, 2026-12-25. One patch on your `b0b1ebe59`, by `git am`; tree `128ab23c7417119de2591232fe2b63a6073a51bd`. **The gates are running on this version;** their result comes with the next commit. M166's patch (frame E) goes on top of it.
 
 **You were right that the seventh matters.** 402 files of the record find their root by walking up. The reader had lost it in 384 of them. It loses it in none now, **and the tree is still clean.**
 

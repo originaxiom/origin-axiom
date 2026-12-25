@@ -1,68 +1,70 @@
-From c6565bde8f747e23dd0c9b9ad49177a1ce431dd4 Mon Sep 17 00:00:00 2001
+From 3fbc6070826290397eafa7fef02b7b1120d1d9f6 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 05:23:46 +0000
-Subject: [PATCH 2/2] M164: frame D, the closed histories, on the inputs
- scoreboard: fourteen choices and two whole numbers, with the count each time
- it changed
+Date: Fri, 25 Dec 2026 05:57:19 +0000
+Subject: [PATCH 2/2] M164, M166: frame E, the closed histories, on the inputs
+ scoreboard: fifteen choices and one whole number, the list held and each
+ change said
 
 ---
- CHANGELOG.md                                  |   9 +
+ CHANGELOG.md                                  |  11 +
  PROGRESS_LOG.md                               |   8 +
- docs/TOTAL_INPUTS_SCOREBOARD.md               |  37 +++-
- docs/total_inputs_scoreboard.json             | 171 ++++++++++++++++++
+ docs/TOTAL_INPUTS_SCOREBOARD.md               |  41 +++-
+ docs/total_inputs_scoreboard.json             | 206 ++++++++++++++++++
  docs/views/CONTEXT_RECOVERY.md                |   2 +-
  docs/views/THE_SPINE.md                       |   3 +-
  frontier/B1858_the_closure_map/EDGES.json     |  14 ++
  frontier/B1858_the_closure_map/MAP.md         |   5 +-
- frontier/B1858_the_closure_map/NODES.json     |  27 +++
- .../verification/build_map.py                 |  21 ++-
+ frontier/B1858_the_closure_map/NODES.json     |  25 +++
+ .../verification/build_map.py                 |  20 ++
  .../PROGRAMME.json                            |   2 +-
  .../verification/line_or_loop_run.txt         |   6 +-
  .../B1883_where_we_stand/WHERE_WE_STAND.json  |   2 +-
  .../B1883_where_we_stand/WHERE_WE_STAND.md    |   2 +-
- scripts/checks/inputs_scoreboard.py           |  86 ++++++++-
- scripts/queue/card_form.py                    |   5 +-
- tests/test_scoreboard_frame_d_m164.py         | 101 +++++++++++
- 17 files changed, 483 insertions(+), 18 deletions(-)
- create mode 100644 tests/test_scoreboard_frame_d_m164.py
+ scripts/checks/inputs_scoreboard.py           | 130 ++++++++++-
+ scripts/queue/card_form.py                    |   6 +-
+ tests/test_scoreboard_frame_e_m164.py         | 132 +++++++++++
+ 17 files changed, 599 insertions(+), 16 deletions(-)
+ create mode 100644 tests/test_scoreboard_frame_e_m164.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index e7c21d866..b6d08cb29 100644
+index a53670137..4204438c8 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,14 @@
+@@ -1,5 +1,16 @@
  # Changelog
  
-+## S309o FRAME D, THE CLOSED HISTORIES, ON THE SCOREBOARD (P-915; main's M164) (2026-12-25)
++## S309p FRAME E, THE CLOSED HISTORIES, ON THE SCOREBOARD, AND ITS LIST IS HELD (P-915; main's M164 and M166) (2026-12-25)
 +
-+- **`docs/total_inputs_scoreboard.json`:** a fourth frame. It claims no row of the nineteen and puts in fourteen choices and two whole numbers, D01 to D14, all CHOSEN. The list is main's.
-+- **`scripts/checks/inputs_scoreboard.py`:** the other frames are counted by the rows their joints feed, and this one feeds none; it is counted by all it puts in. The counts are kept, one line
-+  for each change, and printed on every run: 17 and 3, then 16 and 2, now 14 and 2. A list changed without a new count is refused.
-+- **The readers:** a card can name D01 to D14 (`scripts/queue/card_form.py`); the closure map holds the frame as one entry with its count, joined to S01 and GM5c.
-+- B1867's kept count of the map is renewed, as it asks whenever the map changes.
-+- Test: `tests/test_scoreboard_frame_d_m164.py`.
++- **`docs/total_inputs_scoreboard.json`:** a fourth frame. It claims no row of the nineteen and puts in fifteen choices, S01 of the shared block among them, and one whole number, the three.
++  The list is main's, E01 to E14. (The letter D is the web seat's.)
++- **`scripts/checks/inputs_scoreboard.py`:** a frame that claims no row is counted by all it puts in, and the counts are kept and printed: 17 and 3, 16 and 2, 14 and 2, 15 and 2 with S01, which was
++  never in the numbers before, now 15 and 1 (B2075). Each line says what went out and what came in, and the lines together have to give the list: one entry out and another in asks for a line
++  as well, and is called a trade.
++- **The readers:** a card can name E01 to E14 (`scripts/queue/card_form.py`); the closure map holds the frame as one entry with its count, weave, joined to S01 and GM5c. B1867's kept count of the
++  map is renewed.
++- Test: `tests/test_scoreboard_frame_e_m164.py`.
 +
- ## S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)
+ ## S309p THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)
  
  - **`scripts/checks/ignored_reach.py`:** `.parents` gives every folder above; `next`, a comprehension and a generator give what they run over, and the condition says which of them is
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 64bce81cd..99c8f08d3 100644
+index 9e4497c58..05cafd19b 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22633,3 +22633,11 @@
+@@ -22645,3 +22645,11 @@
  **What happened.** The watchman who works out where an address leads did not know the way four hundred of our files use most: walk up until you see the front door. After that he had lost them.
  
  **What changed.** He walks up with them now, and looks for the same door. Nobody was found where they should not be.
 +
-+## 2026-12-25 — Counting what we put in by hand, for the new line too (S309o)
++## 2026-12-25 — Counting what we put in by hand, for the new line too (S309p)
 +
-+**What happened.** We keep a board that says how many things each picture of ours takes for granted. The newest picture was not on it, and by the board's way of counting it would have shown zero,
-+since it does not claim to explain a single measured number.
++**What happened.** We keep a board that says how many things each picture of ours takes for granted. The newest picture was not on it, and by the board's way of counting it would have shown almost
++nothing, since it does not claim to explain a single measured number.
 +
-+**What changed.** It has a place of its own now: fourteen choices and two whole numbers. Beside them stands how it was before, seventeen and three, then sixteen and two. Whoever changes the
-+list has to write down the new count, so nobody can miss whether it falls.
++**What changed.** It has a place of its own now: fifteen choices and one whole number. Beside them stands how it was before. One of the fifteen was always there and never counted, and the board says so.
++Whoever takes something off has to write down what went and what came in its place, so that a swap can no longer be taken for a saving.
 diff --git a/docs/TOTAL_INPUTS_SCOREBOARD.md b/docs/TOTAL_INPUTS_SCOREBOARD.md
-index fe44dd7b4..4d23d276e 100644
+index fe44dd7b4..79897b8e7 100644
 --- a/docs/TOTAL_INPUTS_SCOREBOARD.md
 +++ b/docs/TOTAL_INPUTS_SCOREBOARD.md
 @@ -4,13 +4,13 @@
@@ -70,65 +72,69 @@ index fe44dd7b4..4d23d276e 100644
  **The rule.** the owner's ruling of 2026-10-29 (P-418): a total-inputs scoreboard beside '0 of 19' -- the 19, the identification price, and each frame's counted choices; progress = the totals falling. The owner, 2026-11-04 (P-661): a complete picture with its borrowed joints named, so the joints can be earned later.
  
 -**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added)
-+**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added) | frame D (the closed histories): no row claimed, 14 choices and 2 whole numbers put in [17 and 3, then 16 and 2, now 14 and 2], beside S01
++**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added) | frame E (the closed histories): no row claimed, 15 choices and 1 whole number put in, S01 of the shared block among them [17 and 3, then 16 and 2, then 14 and 2, then 15 and 2 (with S01, which was never in the numbers before), now 15 and 1]
  
  A joint is EARNED only if a banked theorem or law on main supplies it (FORCED-BY-MAIN, or VERIFIED-BY-MAIN for an exact identity checked but not proved); every other joint is BORROWED: CHOSEN, FITTED, MEASURED-INPUT, ANSATZ, FORCED-CLAIMED (a seat's word), REFUTED or UNKNOWN. A joint counts once however many rows it feeds. Progress means the borrowed totals fall.
  
  **The identification price:** 13 (4 + 9, B1266's union-find over IDENTIFICATION_LEDGER (the owner's ruling of 2026-10-29, P-418)).
  
 -## The shared block (both frames stand on it)
-+## The shared block (frames A, B, C stand on it; frame D on S01 alone)
++## The shared block (frames A, B, C stand on it; frame E on S01 alone)
  
  | id | joint | type | basis | register |
  |---|---|---|---|---|
-@@ -148,3 +148,36 @@
+@@ -148,3 +148,40 @@
  Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12; m_d/m_s 12; m_s/m_b 12; |V_us| 12; |V_cb| 12; |V_ub| 12.
  
  **The joints to earn first (by rows released):** C01 the measure over histories: every move equally likely, each thread weighted by its length (P-845's condition) (chosen, 7 rows); C02 the line class of order 5: the ground's frustrated level (chosen, 7 rows); C03 the Higgs direction: the frame's covariant triplet (chosen, 7 rows); C04 the Higgs reading (S~, S, S): its global bit (chosen, 7 rows); C05 the end: B1667's horocycle of length 2, read point by point (chosen, 7 rows); C06 the channel weights sqrt(2 pi L + c_s) at that end (chosen, 7 rows); C07 the generations' metric H = I (chosen, 7 rows); C08 one coupling for all sectors (no tau and no line: B1928) (chosen, 7 rows).
 +
-+## Frame D — the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2074)
++## Frame E — the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2075)
 +
-+*Status:* claims no row of the nineteen; every entry is CHOSEN (main's M164, P-915); the list is main's to change, and P-917 and P-918 may change it.
++*Nothing else is there: no further field (B2075, section 3). It is no entry, since every frame has it; agy-exp would charge it.*
 +
-+**Put in: 14 choices and 2 whole numbers** (14 CHOSEN). Of the shared block it stands on S01, which is not in the count.
++*Status:* claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change.
++
++**Put in: 15 choices and 1 whole number** (1 ANSATZ, 14 CHOSEN). S01 of the shared block is among them.
 +
 +| id | what is put in | type | register | basis |
 +|---|---|---|---|---|
-+| D01 | the tick is an act: exchanging the two records counts as a move (GM5c) | CHOSEN | GENESIS GM5c | B2071 (section 3, row 1), B2074 (section 5) |
-+| D02 | a closed history is read as a space | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
-+| D03 | it closes along the turn done twice, and two special points stay | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
-+| D04 | matter is the forms on that space | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
-+| D05 | one half of them: the hand is the parity of the degree | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
-+| D06 | there are further dimensions, with lengths and a time, in which matter has a spin | CHOSEN | P-917 | B2071 (section 3, row 4), B2074 (section 5) |
-+| D07 | one copy: the even half of the exterior algebra of the five, and not both | CHOSEN | | B2071 (section 3, row 5), B2074 (section 5) |
-+| D08 | matter's index is the run's own level | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
-+| D09 | the group of the five is gauged | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
-+| D10 | matter is the exterior algebra of its index | CHOSEN | P-918 | B2071 (section 3, row 6), B2074 (section 5) |
-+| D11 | something charged stands | CHOSEN | | B2071 (section 3, row 7), B2074 (section 5) |
-+| D12 | a history is read up to the half-turn | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
-+| D13 | the half-turn does to the five what it does to the places of the level | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
-+| D14 | there are three copies | CHOSEN | | B2071 (section 3, row 9), B2074 (section 5) |
-+| four | a whole number: how many further dimensions there are | CHOSEN | | with D06 |
-+| three | a whole number: how many copies there are | CHOSEN | | with D14 |
++| S01 | (shared, see the shared block) | | | |
++| E01 | the tick is an act: exchanging the two records counts as a move (GM5c) | CHOSEN | GENESIS GM5c | B2071 (section 3, row 1), B2074 (section 5) |
++| E02 | a closed history is read as a space | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
++| E03 | it closes along the turn done twice, and two special points stay | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
++| E04 | matter is the forms on that space | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
++| E05 | one half of them: the hand is the parity of the degree | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
++| E06 | there are further dimensions, with lengths and a time, in which matter has a spin | CHOSEN | P-917 (done: how many is no longer put in, B2075) | B2071 (section 3, row 4), B2074 (section 5) |
++| E07 | one copy: the even half of the exterior algebra of the five, and not both | CHOSEN | | B2071 (section 3, row 5), B2074 (section 5) |
++| E08 | matter's index is the run's own level | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
++| E09 | the group of the five is gauged | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
++| E10 | matter is the exterior algebra of its index | CHOSEN | P-918 | B2071 (section 3, row 6), B2074 (section 5) |
++| E11 | something charged stands | CHOSEN | | B2071 (section 3, row 7), B2074 (section 5) |
++| E12 | a history is read up to the half-turn | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
++| E13 | the half-turn does to the five what it does to the places of the level | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
++| E14 | there are three copies | CHOSEN | | B2071 (section 3, row 9), B2074 (section 5) |
++| three | a whole number: how many copies there are | CHOSEN | | with E14 |
 +
 +**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving):
 +
-+| date | choices | whole numbers | basis |
-+|---|---|---|---|
-+| 2026-12-24 | 17 | 3 | B2064, section 6 |
-+| 2026-12-25 | 16 | 2 | B2065: the still field on the five follows; the level is the run's own |
-+| 2026-12-25 | 14 | 2 | B2071, section 3: matter is the forms, for a spin, the state and two signs |
++| date | choices | whole numbers | out | in | basis |
++|---|---|---|---|---|---|
++| 2026-12-24 | 17 | 3 | |  | B2064, section 6 |
++| 2026-12-25 | 16 | 2 | |  | B2065: the still field on the five follows; the level is the run's own |
++| 2026-12-25 | 14 | 2 | |  | B2071, section 3: matter is the forms, for a spin, the state and two signs |
++| 2026-12-25 | 15 | 2 | | S01 (with S01, which was never in the numbers before) | B2073 (sm3's M35: the fields are flat); main's M166: counted as for the other frames, and nothing new put in |
++| 2026-12-25 | 15 | 1 | four | | B2075: the four comes with the five, if nothing else is there |
 diff --git a/docs/total_inputs_scoreboard.json b/docs/total_inputs_scoreboard.json
-index e15ca3eff..5c869ce84 100644
+index e15ca3eff..5f7a6d4c4 100644
 --- a/docs/total_inputs_scoreboard.json
 +++ b/docs/total_inputs_scoreboard.json
-@@ -1491,6 +1491,177 @@
+@@ -1491,6 +1491,212 @@
       }
      ]
     }
 +  },
-+  "D": {
-+   "name": "the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2074)",
++  "E": {
++   "name": "the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2075)",
 +   "claims": [],
 +   "held_out": [],
 +   "graded_input": [],
@@ -138,7 +144,7 @@ index e15ca3eff..5c869ce84 100644
 +   ],
 +   "joints": [
 +    {
-+     "id": "D01",
++     "id": "E01",
 +     "name": "the tick is an act: exchanging the two records counts as a move (GM5c)",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 1), B2074 (section 5)",
@@ -147,7 +153,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D02",
++     "id": "E02",
 +     "name": "a closed history is read as a space",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 2), B2074 (section 5)",
@@ -156,7 +162,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D03",
++     "id": "E03",
 +     "name": "it closes along the turn done twice, and two special points stay",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 2), B2074 (section 5)",
@@ -165,7 +171,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D04",
++     "id": "E04",
 +     "name": "matter is the forms on that space",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 3), B2074 (section 5)",
@@ -174,7 +180,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D05",
++     "id": "E05",
 +     "name": "one half of them: the hand is the parity of the degree",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 3), B2074 (section 5)",
@@ -183,16 +189,16 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D06",
++     "id": "E06",
 +     "name": "there are further dimensions, with lengths and a time, in which matter has a spin",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 4), B2074 (section 5)",
 +     "feeds": [],
-+     "register": "P-917",
++     "register": "P-917 (done: how many is no longer put in, B2075)",
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D07",
++     "id": "E07",
 +     "name": "one copy: the even half of the exterior algebra of the five, and not both",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 5), B2074 (section 5)",
@@ -201,7 +207,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D08",
++     "id": "E08",
 +     "name": "matter's index is the run's own level",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 6), B2074 (section 5)",
@@ -210,7 +216,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D09",
++     "id": "E09",
 +     "name": "the group of the five is gauged",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 6), B2074 (section 5)",
@@ -219,7 +225,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D10",
++     "id": "E10",
 +     "name": "matter is the exterior algebra of its index",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 6), B2074 (section 5)",
@@ -228,7 +234,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D11",
++     "id": "E11",
 +     "name": "something charged stands",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 7), B2074 (section 5)",
@@ -237,7 +243,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D12",
++     "id": "E12",
 +     "name": "a history is read up to the half-turn",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 8), B2074 (section 5)",
@@ -246,7 +252,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D13",
++     "id": "E13",
 +     "name": "the half-turn does to the five what it does to the places of the level",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 8), B2074 (section 5)",
@@ -255,7 +261,7 @@ index e15ca3eff..5c869ce84 100644
 +     "same_as": ""
 +    },
 +    {
-+     "id": "D14",
++     "id": "E14",
 +     "name": "there are three copies",
 +     "type": "CHOSEN",
 +     "basis": "B2071 (section 3, row 9), B2074 (section 5)",
@@ -266,13 +272,8 @@ index e15ca3eff..5c869ce84 100644
 +   ],
 +   "numbers": [
 +    {
-+     "id": "four",
-+     "of": "D06",
-+     "name": "how many further dimensions there are"
-+    },
-+    {
 +     "id": "three",
-+     "of": "D14",
++     "of": "E14",
 +     "name": "how many copies there are"
 +    }
 +   ],
@@ -293,35 +294,75 @@ index e15ca3eff..5c869ce84 100644
 +     "date": "2026-12-25",
 +     "choices": 14,
 +     "numbers": 2,
-+     "basis": "B2071, section 3: matter is the forms, for a spin, the state and two signs"
++     "basis": "B2071, section 3: matter is the forms, for a spin, the state and two signs",
++     "list": {
++      "E01": "the tick is an act: exchanging the two records counts as a move (GM5c)",
++      "E02": "a closed history is read as a space",
++      "E03": "it closes along the turn done twice, and two special points stay",
++      "E04": "matter is the forms on that space",
++      "E05": "one half of them: the hand is the parity of the degree",
++      "E06": "there are further dimensions, with lengths and a time, in which matter has a spin",
++      "E07": "one copy: the even half of the exterior algebra of the five, and not both",
++      "E08": "matter's index is the run's own level",
++      "E09": "the group of the five is gauged",
++      "E10": "matter is the exterior algebra of its index",
++      "E11": "something charged stands",
++      "E12": "a history is read up to the half-turn",
++      "E13": "the half-turn does to the five what it does to the places of the level",
++      "E14": "there are three copies",
++      "four": "how many further dimensions there are",
++      "three": "how many copies there are"
++     }
++    },
++    {
++     "date": "2026-12-25",
++     "choices": 15,
++     "numbers": 2,
++     "basis": "B2073 (sm3's M35: the fields are flat); main's M166: counted as for the other frames, and nothing new put in",
++     "say": "with S01, which was never in the numbers before",
++     "in": {
++      "S01": "a flat bundle on the fibre (no curvature, flux or continuous moduli from the geometry)"
++     },
++     "out": []
++    },
++    {
++     "date": "2026-12-25",
++     "choices": 15,
++     "numbers": 1,
++     "basis": "B2075: the four comes with the five, if nothing else is there",
++     "in": {},
++     "out": [
++      "four"
++     ]
 +    }
 +   ],
-+   "status": "claims no row of the nineteen; every entry is CHOSEN (main's M164, P-915); the list is main's to change, and P-917 and P-918 may change it"
++   "status": "claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change",
++   "head": "Nothing else is there: no further field (B2075, section 3). It is no entry, since every frame has it; agy-exp would charge it."
    }
   }
  }
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 4c749084b..2437dc599 100644
+index f8c74df9b..3f9c22184 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -160,6 +160,7 @@
+@@ -161,6 +161,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309o FRAME D, THE CLOSED HISTORIES, ON THE SCOREBOARD (P-915; main's M164) (2026-12-25)”
- - “S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)”
++- “S309p FRAME E, THE CLOSED HISTORIES, ON THE SCOREBOARD, AND ITS LIST IS HELD (P-915; main's M164 and M166) (2026-12-25)”
+ - “S309p THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)”
+ - “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
  - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
- - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
-@@ -167,7 +168,6 @@
+@@ -168,7 +169,6 @@
+ - “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
  - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
  - “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
- - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
--- “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
+-- “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
-index 3bdc2b0a1..6f7cc8c57 100644
+index 3bdc2b0a1..c56f7e515 100644
 --- a/docs/views/THE_SPINE.md
 +++ b/docs/views/THE_SPINE.md
 @@ -2,7 +2,7 @@
@@ -337,10 +378,10 @@ index 3bdc2b0a1..6f7cc8c57 100644
  - — `test_ignored_reach_m162.py`
  - — `test_landing_tests_m158.py`
  - — `test_queue_small_record.py`
-+- — `test_scoreboard_frame_d_m164.py`
++- — `test_scoreboard_frame_e_m164.py`
  - — `test_suite_collects_m163.py`
 diff --git a/frontier/B1858_the_closure_map/EDGES.json b/frontier/B1858_the_closure_map/EDGES.json
-index 468567700..c7b98ff39 100644
+index 468567700..422a9c238 100644
 --- a/frontier/B1858_the_closure_map/EDGES.json
 +++ b/frontier/B1858_the_closure_map/EDGES.json
 @@ -83,6 +83,20 @@
@@ -348,14 +389,14 @@ index 468567700..c7b98ff39 100644
    "note": ""
   },
 + {
-+  "src": "D:FRAME",
++  "src": "E:FRAME",
 +  "kind": "requires",
 +  "dst": "G:GM5c",
 +  "grade": "OPEN",
-+  "note": "D01: the tick is an act: exchanging the two records counts as a move (GM5c)"
++  "note": "E01: the tick is an act: exchanging the two records counts as a move (GM5c)"
 + },
 + {
-+  "src": "D:FRAME",
++  "src": "E:FRAME",
 +  "kind": "requires",
 +  "dst": "S:S01",
 +  "grade": "ANSATZ",
@@ -365,7 +406,7 @@ index 468567700..c7b98ff39 100644
    "src": "E:J1",
    "kind": "blocks",
 diff --git a/frontier/B1858_the_closure_map/MAP.md b/frontier/B1858_the_closure_map/MAP.md
-index 851e70347..f798fc383 100644
+index 851e70347..b7c088eae 100644
 --- a/frontier/B1858_the_closure_map/MAP.md
 +++ b/frontier/B1858_the_closure_map/MAP.md
 @@ -10,7 +10,7 @@
@@ -381,7 +422,7 @@ index 851e70347..f798fc383 100644
  | A:A11 | CHOSEN | thread | one address: one tau, one line, one point coupling for all sectors. | docs/TOTAL_INPUTS_SCOREBOARD.md; P-555 (QUEUED) |
  | A:A12 | CHOSEN | thread | the scale: tree level at M_Z, no running. | docs/TOTAL_INPUTS_SCOREBOARD.md; P-570 (DONE) |
  | B:FRAME | LANE-PROPOSED | thread | The agy lane's complete picture claims 23 rows on 45 borrowed joints, 3 of them refuted on main; none certified by the lane's own counter. | docs/TOTAL_INPUTS_SCOREBOARD.md; B1832; P-624 (QUEUED); P-661 (DONE) |
-+| D:FRAME | RECORD | thread | The frame of the closed histories claims no row of the nineteen. It puts in 14 choices and 2 whole numbers (17 and 3 when it was first counted). | docs/TOTAL_INPUTS_SCOREBOARD.md; B2071; P-915 (QUEUED) |
++| E:FRAME | RECORD | weave | The frame of the closed histories claims no row of the nineteen. It puts in 15 choices and 1 whole number (17 and 3 when it was first counted). | docs/TOTAL_INPUTS_SCOREBOARD.md; B2075; P-915 (QUEUED) |
  | FA:F1 | CONDITIONAL | thread | the frame: B1656's four-channel coupling (B1644/B1736 form), sector residues on a flat line, the end norm sqrt(2*pi*L + c_s)*R_s, closed-form channel norms c_s. | docs/TOTAL_INPUTS_SCOREBOARD.md |
  | FA:F2 | CONDITIONAL | thread | the sector charges (q_L, q_R) of up, down, lepton and the LL pair. | docs/TOTAL_INPUTS_SCOREBOARD.md |
  | FA:F3 | CONDITIONAL | thread | the F_10 direction's components and scalar in closed form, given the direction. | docs/TOTAL_INPUTS_SCOREBOARD.md |
@@ -395,48 +436,46 @@ index 851e70347..f798fc383 100644
  | id | layer | kind | grade |
  |---|---|---|---|
 diff --git a/frontier/B1858_the_closure_map/NODES.json b/frontier/B1858_the_closure_map/NODES.json
-index a42a32ecf..590748553 100644
+index a42a32ecf..204932084 100644
 --- a/frontier/B1858_the_closure_map/NODES.json
 +++ b/frontier/B1858_the_closure_map/NODES.json
-@@ -2002,6 +2002,33 @@
+@@ -2002,6 +2002,31 @@
    },
    "weave_or_thread": "thread"
   },
 + {
-+  "id": "D:FRAME",
++  "id": "E:FRAME",
 +  "layer": "5 values",
 +  "kind": "record",
 +  "grade": "RECORD",
-+  "text": "The frame of the closed histories claims no row of the nineteen. It puts in 14 choices and 2 whole numbers (17 and 3 when it was first counted).",
++  "text": "The frame of the closed histories claims no row of the nineteen. It puts in 15 choices and 1 whole number (17 and 3 when it was first counted).",
 +  "pins": [
 +   [
 +    "docs/TOTAL_INPUTS_SCOREBOARD.md",
-+    "**Put in: 14 choices and 2 whole numbers**"
++    "**Put in: 15 choices and 1 whole number**"
 +   ]
 +  ],
 +  "rows": [
 +   "P-915"
 +  ],
 +  "arcs": [
-+   "B2071"
++   "B2075"
 +  ],
 +  "note": "",
-+  "by_type": {
-+   "CHOSEN": 14
-+  },
++  "by_type": {},
 +  "rows_live": {
 +   "P-915": "QUEUED"
 +  },
-+  "weave_or_thread": "thread"
++  "weave_or_thread": "weave"
 + },
   {
    "id": "FA:F1",
    "layer": "5 values",
 diff --git a/frontier/B1858_the_closure_map/verification/build_map.py b/frontier/B1858_the_closure_map/verification/build_map.py
-index 6d1a37843..d2b7431eb 100644
+index 6d1a37843..6f4cc494d 100644
 --- a/frontier/B1858_the_closure_map/verification/build_map.py
 +++ b/frontier/B1858_the_closure_map/verification/build_map.py
-@@ -156,6 +156,23 @@
+@@ -156,6 +156,24 @@
                        text="The agy lane's complete picture claims 23 rows on %d borrowed joints, %d of them refuted on main; none certified by the lane's own counter." % (borrowed_b, bcount.get("REFUTED", 0)),
                        pins=[["docs/TOTAL_INPUTS_SCOREBOARD.md", "**Borrowed joints: %d**" % borrowed_b], ["docs/TOTAL_INPUTS_SCOREBOARD.md", "0 certified by the lane's own counter"]],
                        rows=["P-624", "P-661"], arcs=["B1832"], note="", by_type=dict(bcount)))
@@ -446,11 +485,12 @@ index 6d1a37843..d2b7431eb 100644
 +        if fr["claims"]:
 +            continue
 +        now, first = fr["counts"][-1], fr["counts"][0]
++        words = "%d choices and %d whole number%s" % (now["choices"], now["numbers"], "" if now["numbers"] == 1 else "s")
 +        nodes.append(dict(id="%s:FRAME" % key, layer="5 values", kind="record", grade="RECORD",       # a count, checked at its source
-+                          text="The frame of %s claims no row of the nineteen. It puts in %d choices and %d whole numbers (%d and %d when it was first counted)." % (
-+                              fr["name"].split(":")[0], now["choices"], now["numbers"], first["choices"], first["numbers"]),
-+                          pins=[["docs/TOTAL_INPUTS_SCOREBOARD.md", "**Put in: %d choices and %d whole numbers**" % (now["choices"], now["numbers"])]],
-+                          rows=["P-915"], arcs=re.findall(r"\bB\d+\b", now["basis"]), note="", by_type={"CHOSEN": now["choices"]}))
++                          text="The frame of %s claims no row of the nineteen. It puts in %s (%d and %d when it was first counted)." % (
++                              fr["name"].split(":")[0], words, first["choices"], first["numbers"]),
++                          pins=[["docs/TOTAL_INPUTS_SCOREBOARD.md", "**Put in: %s**" % words]],
++                          rows=["P-915"], arcs=re.findall(r"\bB\d+\b", now["basis"]), note="", by_type={}))
 +        # what it rests on that the map holds already: the entries of the shared block it names, and each grammar move an entry names
 +        for s in fr.get("shared", []):
 +            edges.append(dict(src="%s:FRAME" % key, kind="requires", dst="S:%s" % s, grade=next(j["type"] for j in sb["shared_block"] if j["id"] == s), note=""))
@@ -460,14 +500,12 @@ index 6d1a37843..d2b7431eb 100644
      for n in list(nodes):
          if n["id"].startswith(("A:", "S:")):
              edges.append(dict(src="V:SIX", kind="requires", dst=n["id"], grade=n["grade"], note=""))
-@@ -204,8 +221,8 @@
-     for n in nodes:
-         if n["id"] in S.WT:
+@@ -206,6 +224,8 @@
              n["weave_or_thread"] = S.WT[n["id"]]
--        elif n["id"].startswith(("A:", "S:", "FA:", "B:")):
--            n["weave_or_thread"] = "thread"            # a value frame is a thread instrument at one address
-+        elif n["id"].startswith(("A:", "S:", "FA:", "B:")) or n["id"].endswith(":FRAME"):
-+            n["weave_or_thread"] = "thread"            # a value frame is a thread instrument at one address; a closed history is one thread, closed
+         elif n["id"].startswith(("A:", "S:", "FA:", "B:")):
+             n["weave_or_thread"] = "thread"            # a value frame is a thread instrument at one address
++        elif n["id"].endswith(":FRAME"):
++            n["weave_or_thread"] = "weave"             # main's M166: what it rests on is about every closed odd history, and picks none
          elif n["kind"] in ("debt", "duty", "closure", "framing"):
              n["weave_or_thread"] = "n/a"
          else:
@@ -505,7 +543,7 @@ index 75b219a70..6cebf2114 100644
  so on main's map the statement holds as stated: every edge into an input is a dependence on it, and no result returns to fix one.
  what the map cannot show: a relation the record holds in prose and the map does not carry as an edge. One is named by the advisor seat (the line must extend over the history); part 2, section C, checks it in integers.
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
-index 4adfeb439..1a88ab51c 100644
+index ccd0c292a..86029cc70 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 @@ -23,7 +23,7 @@
@@ -518,7 +556,7 @@ index 4adfeb439..1a88ab51c 100644
   },
   "milestones": [
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-index f11304ecb..206be4a14 100644
+index 43671bec6..498741129 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 @@ -58,7 +58,7 @@
@@ -531,23 +569,25 @@ index f11304ecb..206be4a14 100644
  
  ## 4. What is still put in by hand
 diff --git a/scripts/checks/inputs_scoreboard.py b/scripts/checks/inputs_scoreboard.py
-index 6cc34f4fa..75ef39870 100644
+index 6cc34f4fa..da7d3a91c 100644
 --- a/scripts/checks/inputs_scoreboard.py
 +++ b/scripts/checks/inputs_scoreboard.py
-@@ -16,6 +16,12 @@
+@@ -16,6 +16,14 @@
  [ADDED 2026-12-01, main's M110] A frame may have joints "at one point" (`at_one_point`: a name and its joints): the
  choices its read-out at one point adds to the frame on the whole. Frame C's is C10, the cusp depth (B1945): frame C on the
  whole counts twelve borrowed joints, and at one point thirteen. Such a joint is never one of the frame's own joints.
 +
-+[ADDED 2026-12-25, main's M164, P-915] A frame may CLAIM NO ROW and still be counted: `counts` holds how many choices and whole
-+numbers it has put in, one line for each time the count changed, so that one sees it fall, or not. Borrowed joints are counted by
-+the rows they feed, and such a frame feeds none; all of its joints are counted instead. The last line of `counts` has to be what the
-+list holds: a joint taken off or put on asks for a new line, with its date and the arc it rests on. `shared` names the entries of the
-+shared block the frame stands on; they are printed beside the count and are not in it. Frame D, the closed histories, is the first.
++[ADDED 2026-12-25, main's M164 and M166, P-915] A frame may CLAIM NO ROW and still be counted: `counts` holds how many choices and
++whole numbers it has put in, one line for each time that changed, so that one sees it fall, or not. Borrowed joints are counted by the
++rows they feed, and such a frame feeds none; all of its joints are counted instead, and with them the entries of the shared block that
++`shared` names. THE LIST IS HELD AND NOT ONLY THE COUNT: one line of `counts` gives the whole `list`, each later one what went `out` and what
++came `in`, and these together have to give the list as it stands. So one entry out and another in, the count the same, asks for a line
++too, and is called a trade. A code that went out is not used again. Not seen: a line written over in place; git shows that. `head` is
++one sentence that stands over the frame. Frame E, the closed histories, is the first of the kind.
  """
  import copy, json, pathlib, re, sys
  from collections import Counter
-@@ -67,16 +73,58 @@
+@@ -67,16 +75,95 @@
                  bad.append("%s %s (at one point): unknown type %s" % (key, j["id"], j["type"]))
              if any(not (1 <= f <= n) for f in j.get("feeds", [])):
                  bad.append("%s %s (at one point): feeds a row outside 1..%d" % (key, j["id"], n))
@@ -558,16 +598,33 @@ index 6cc34f4fa..75ef39870 100644
      return bad
  
  
-+def put_in(fr):
-+    """(choices, whole numbers) a frame that claims no row has put in: each joint that is not earned, and each number"""
-+    return sum(j["type"] in BORROWED_TYPES for j in fr["joints"]), len(fr.get("numbers", []))
++def held(fr, d):
++    """what a frame that claims no row has put in, {code: name}: each joint that is not earned, its own and the shared ones it stands on,
++    and each whole number"""
++    rows = [x for x in d["shared_block"] if x["id"] in fr.get("shared", [])] + fr["joints"]
++    return {**{x["id"]: x["name"] for x in rows if x["type"] in BORROWED_TYPES}, **{n["id"]: n["name"] for n in fr.get("numbers", [])}}
++
++
++def _two(codes):
++    """(choices, whole numbers) among these codes: a joint is E04 or S01, a number is a word"""
++    joints = sum(bool(re.fullmatch(r"[A-Z]{1,2}\d\d", c)) for c in codes)
++    return joints, len(codes) - joints
++
++
++def put_in(fr, d):
++    """(choices, whole numbers) a frame that claims no row has put in"""
++    return _two(held(fr, d))
++
++
++def _words(choices, numbers):
++    return "%d choice%s and %d whole number%s" % (choices, "" if choices == 1 else "s", numbers, "" if numbers == 1 else "s")
 +
 +
 +def _count_problems(key, fr, d):
-+    """main's M164: a frame is counted by the rows it claims or, claiming none, by all it puts in; and that count is the list's"""
++    """main's M164 and M166: a frame is counted by the rows it claims or, claiming none, by all it puts in; and count and list agree"""
 +    if not fr.get("counts"):
 +        return ["frame %s claims no row and has no counts, so that nothing of it would be seen" % key] if not fr["claims"] else []
-+    bad, ids = [], {j["id"] for j in fr["joints"]}
++    bad, ids, counts = [], {j["id"] for j in fr["joints"]}, fr["counts"]
 +    if fr["claims"]:
 +        bad.append("frame %s: it claims rows and is counted as one that claims none" % key)
 +    if any(j.get("feeds") for j in fr["joints"]):
@@ -576,22 +633,41 @@ index 6cc34f4fa..75ef39870 100644
 +        bad.append("frame %s: a whole number twice" % key)
 +    bad += ["frame %s: the number %s belongs to %s, which is not in the list" % (key, n["id"], n.get("of")) for n in fr.get("numbers", []) if n.get("of") not in ids]
 +    bad += ["frame %s: %s is not in the shared block" % (key, s) for s in fr.get("shared", []) if s not in {x["id"] for x in d["shared_block"]}]
-+    last = fr["counts"][-1]
-+    if (last["choices"], last["numbers"]) != put_in(fr):
-+        bad.append("frame %s: the list holds %d choices and %d numbers and the last count says %d and %d: enter the new count, with its date and basis"
-+                   % (key, *put_in(fr), last["choices"], last["numbers"]))
-+    for a, b in zip(fr["counts"], fr["counts"][1:]):
-+        if b["date"] < a["date"]:
-+            bad.append("frame %s: a count of %s stands after one of %s" % (key, b["date"], a["date"]))
-+        if (a["choices"], a["numbers"]) == (b["choices"], b["numbers"]):
-+            bad.append("frame %s: two counts in a row are the same (%s)" % (key, b["date"]))
-+    bad += ["frame %s: the count of %s names no arc" % (key, c["date"]) for c in fr["counts"] if not re.search(r"\bB\d+\b", c.get("basis", ""))]
++    bad += ["frame %s: the count of %s names no arc" % (key, c["date"]) for c in counts if not re.search(r"\bB\d+\b", c.get("basis", ""))]
++    bad += ["frame %s: a count of %s stands after one of %s" % (key, b["date"], a["date"]) for a, b in zip(counts, counts[1:]) if b["date"] < a["date"]]
++    whole = [i for i, c in enumerate(counts) if "list" in c]
++    if len(whole) != 1:
++        return bad + ["frame %s: one line of the counts gives the whole list, and %d do" % (key, len(whole))]
++    now, gone = dict(counts[whole[0]]["list"]), set()
++    for i, c in enumerate(counts[whole[0]:]):
++        if i:
++            came, went = c.get("in", {}), c.get("out", [])
++            if not came and not went:
++                bad.append("frame %s: the count of %s says neither what went out nor what came in" % (key, c["date"]))
++            bad += ["frame %s: %s goes out on %s and was not in the list" % (key, x, c["date"]) for x in went if x not in now]
++            bad += ["frame %s: the code %s comes in on %s and was used before" % (key, x, c["date"]) for x in came if x in now or x in gone]
++            gone |= set(went)
++            now = {**{k: v for k, v in now.items() if k not in went}, **came}
++        if _two(now) != (c["choices"], c["numbers"]):
++            bad.append("frame %s: the count of %s says %d and %d, and its list holds %d and %d" % (key, c["date"], c["choices"], c["numbers"], *_two(now)))
++    have = held(fr, d)
++    if have != now:
++        went, came = sorted(k for k in now if have.get(k) != now[k]), {k: v for k, v in have.items() if now.get(k) != v}
++        bad.append("frame %s: the list has changed since the last count. Enter a line, with its date and basis: %s, out %s, in %s. (Where only the words of an entry "
++                   "changed, change them in the line it came in with; where it is another entry, give it a new code.)" % (key, _words(*put_in(fr, d)), went, came))
 +    return bad
++
++
++def _trade(c):
++    """a line on which something went out and as much came in, or more"""
++    return bool(c.get("out")) and len(c.get("in", {})) >= len(c["out"])
 +
 +
 +def _course(fr):
 +    """the counts in a line, oldest first: "17 and 3, then 16 and 2, now 14 and 2" """
-+    c = ["%d and %d" % (x["choices"], x["numbers"]) for x in fr["counts"]]
++    say = lambda c: ["%s" % c["say"]] if c.get("say") else []
++    trade = lambda c: ["a trade: %d out, %d in" % (len(c["out"]), len(c["in"]))] if _trade(c) else []
++    c = ["%d and %d%s" % (x["choices"], x["numbers"], " (%s)" % "; ".join(say(x) + trade(x)) if say(x) + trade(x) else "") for x in fr["counts"]]
 +    return ", ".join([c[0], *("then " + x for x in c[1:-1]), "now " + c[-1]]) if len(c) > 1 else c[0]
 +
 +
@@ -600,24 +676,25 @@ index 6cc34f4fa..75ef39870 100644
      shared = [s for s in d["shared_block"] if s["type"] in BORROWED_TYPES]
      for key, fr in d["frames"].items():
 +        if not fr["claims"]:                         # main's M164: counted by all it puts in, and not by the rows it feeds
-+            choices, numbers = put_in(fr)
-+            out[key] = {"claims": 0, "choices": choices, "numbers": numbers, "by_type": dict(Counter(j["type"] for j in fr["joints"] if j["type"] in BORROWED_TYPES))}
++            choices, numbers = put_in(fr, d)
++            rows = [x for x in d["shared_block"] if x["id"] in fr.get("shared", [])] + fr["joints"]
++            out[key] = {"claims": 0, "choices": choices, "numbers": numbers, "by_type": dict(Counter(x["type"] for x in rows if x["type"] in BORROWED_TYPES))}
 +            continue
          borrowed = [j for j in fr["joints"] if j["type"] in BORROWED_TYPES and set(j.get("feeds", [])) & set(fr["claims"])]
          by_type = Counter(j["type"] for j in borrowed) + Counter(s["type"] for s in shared)
          per_row = {r: sum(1 for j in borrowed if r in j.get("feeds", [])) + len(shared) for r in fr["claims"]}
-@@ -96,6 +144,10 @@
+@@ -96,6 +183,10 @@
      parts = ["%d of 19 earned" % d["earned"], "identification price %d" % d["identification_price"]["count"]]
      for key in sorted(t):
          fr = d["frames"][key]
 +        if "choices" in t[key]:                      # main's M164
-+            parts.append("frame %s (%s): no row claimed, %d choices and %d whole numbers put in [%s]%s" % (
-+                key, fr["name"].split(":")[0], t[key]["choices"], t[key]["numbers"], _course(fr), ", beside " + ", ".join(fr["shared"]) if fr.get("shared") else ""))
++            parts.append("frame %s (%s): no row claimed, %s put in%s [%s]" % (key, fr["name"].split(":")[0], _words(t[key]["choices"], t[key]["numbers"]),
++                         ", %s of the shared block among them" % ", ".join(fr["shared"]) if fr.get("shared") else "", _course(fr)))
 +            continue
          parts.append("frame %s (%s): %d rows claimed, %d borrowed joints [%s]%s" % (
              key, fr["name"].split(":")[0], t[key]["claims"], t[key]["borrowed"],
              ", ".join("%d %s" % (v, k.lower()) for k, v in sorted(t[key]["by_type"].items(), key=lambda kv: -kv[1])),
-@@ -104,6 +156,26 @@
+@@ -104,6 +195,31 @@
      return "inputs-scoreboard: " + " | ".join(parts)
  
  
@@ -628,23 +705,28 @@ index 6cc34f4fa..75ef39870 100644
 +
 +
 +def _render_put_in(key, fr, tk):
-+    """a frame that claims no row: what it puts in, each once, and the count's course (main's M164)"""
++    """a frame that claims no row: what it puts in, each once, and the count's course (main's M164 and M166)"""
 +    cell = lambda s: str(s).replace("|", "∣")
-+    L = ["", "## Frame %s — %s" % (key, fr["name"]), "", "*Status:* " + fr["status"] + ".", "",
-+         "**Put in: %d choices and %d whole numbers** (%s)." % (tk["choices"], tk["numbers"], ", ".join("%d %s" % (v, k) for k, v in sorted(tk["by_type"].items()))) +
-+         (" Of the shared block it stands on %s, which is not in the count." % ", ".join(fr["shared"]) if fr.get("shared") else ""), "",
-+         "| id | what is put in | type | register | basis |", "|---|---|---|---|---|"]
++    L = ["", "## Frame %s — %s" % (key, fr["name"]), ""] + (["*%s*" % fr["head"], ""] if fr.get("head") else [])
++    L += ["*Status:* " + fr["status"] + ".", "",
++          "**Put in: %s** (%s)." % (_words(tk["choices"], tk["numbers"]), ", ".join("%d %s" % (v, k) for k, v in sorted(tk["by_type"].items()))) +
++          (" %s of the shared block is among them." % ", ".join(fr["shared"]) if fr.get("shared") else ""), "",
++          "| id | what is put in | type | register | basis |", "|---|---|---|---|---|"]
++    L += ["| %s | (shared, see the shared block) | | | |" % s for s in fr.get("shared", [])]
 +    L += ["| %s | %s | %s | %s | %s |" % (j["id"], cell(j["name"]), j["type"], j.get("register", ""), cell(j.get("basis", ""))[:300]) for j in fr["joints"]]
 +    L += ["| %s | a whole number: %s | CHOSEN | | with %s |" % (n["id"], cell(n["name"]), n["of"]) for n in fr.get("numbers", [])]
 +    L += ["", "**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving):", "",
-+          "| date | choices | whole numbers | basis |", "|---|---|---|---|"]
-+    return L + ["| %s | %d | %d | %s |" % (c["date"], c["choices"], c["numbers"], cell(c["basis"])) for c in fr["counts"]]
++          "| date | choices | whole numbers | out | in | basis |", "|---|---|---|---|---|---|"]
++    for c in fr["counts"]:
++        out, came = ("**a trade:** " if _trade(c) else "") + ", ".join(c.get("out", [])), ", ".join(c.get("in", {})) + (" (%s)" % c["say"] if c.get("say") else "")
++        L.append("| %s | %d | %d | %s | %s | %s |" % (c["date"], c["choices"], c["numbers"], out, cell(came), cell(c["basis"])))
++    return L
 +
 +
  def render(d, t):
      L = ["# THE TOTAL-INPUTS SCOREBOARD", "",
           "*Generated by `scripts/checks/inputs_scoreboard.py --write` from `docs/total_inputs_scoreboard.json`; do not edit by hand.*", "",
-@@ -114,11 +186,14 @@
+@@ -114,11 +230,14 @@
           "FORCED-CLAIMED (a seat's word), REFUTED or UNKNOWN. A joint counts once however many rows it feeds. Progress means "
           "the borrowed totals fall.", "",
           "**The identification price:** %d (%s)." % (d["identification_price"]["count"], d["identification_price"]["basis"]), "",
@@ -660,50 +742,51 @@ index 6cc34f4fa..75ef39870 100644
          L += ["", "## Frame %s — %s" % (key, fr["name"]), "", "*Status:* " + fr["status"] + ".", "",
                "Rows claimed: %s." % ", ".join(obs[c - 1] for c in fr["claims"])]
          for lab, k in (("Held out (sealed)", "held_out"), ("Graded an input", "graded_input"), ("No frame", "no_frame")):
-@@ -166,7 +241,14 @@
+@@ -166,7 +285,14 @@
      # ADDED 2026-12-01 (main's M110): the depth counted in frame C on the whole is caught
      p = copy.deepcopy(d); p["frames"]["C"]["joints"].append(copy.deepcopy(p["frames"]["C"]["at_one_point"]["joints"][0]))
      assert validate(p, reg, lm), "a joint at one point counted in the frame on the whole was not caught"
 -    print("selftest: 5 planted defects caught; earning one joint lowers the total by one")
-+    # ADDED 2026-12-25 (main's M164): a list changed with no new count, a number of nothing, a joint that feeds a row
-+    p = copy.deepcopy(d); p["frames"]["D"]["joints"].pop()
-+    assert validate(p, reg, lm), "a choice taken off frame D with no new count was not caught"
-+    p = copy.deepcopy(d); p["frames"]["D"]["numbers"][0]["of"] = "D99"
-+    assert validate(p, reg, lm), "a whole number that belongs to no choice was not caught"
-+    p = copy.deepcopy(d); p["frames"]["D"]["joints"][0]["feeds"] = [1]
-+    assert validate(p, reg, lm), "a joint of frame D that feeds a row was not caught"
-+    print("selftest: 8 planted defects caught; earning one joint lowers the total by one")
++    # ADDED 2026-12-25 (main's M164 and M166): the list of a frame that claims no row, changed with no new line; the third is a trade
++    for how, say in ((lambda e: e["joints"].pop(1), "a choice taken off"), (lambda e: e["numbers"][0].update(of="E99"), "a whole number that belongs to no choice"),
++                     (lambda e: e["joints"][1].update(name="another choice"), "a choice put in the place of another, the count the same"),
++                     (lambda e: e["joints"][0].update(feeds=[1]), "a joint that feeds a row")):
++        p = copy.deepcopy(d)
++        how(p["frames"]["E"])
++        assert validate(p, reg, lm), "frame E: %s was not caught" % say
++    print("selftest: 9 planted defects caught; earning one joint lowers the total by one")
  
  
  def main(argv):
 diff --git a/scripts/queue/card_form.py b/scripts/queue/card_form.py
-index 02ec8f5cd..e775a5b8e 100644
+index 02ec8f5cd..ec2ce86d5 100644
 --- a/scripts/queue/card_form.py
 +++ b/scripts/queue/card_form.py
-@@ -78,11 +78,12 @@
+@@ -78,11 +78,13 @@
  # codes are left out: B01 to B48 are spelled as the arcs B1 to B48 are named ("B12"), and the roadmap counts no frame B.
  # A scoreboard that cannot be read leaves the hand list as it stood.
  SCOREBOARD_FILE = HERE.parents[1] / "docs" / "total_inputs_scoreboard.json"
 -JOINT_FRAMES = ("A", "C")
-+# ADDED 2026-12-25 (main's M164): and frame D, the closed histories (D01 to D14)
-+JOINT_FRAMES = ("A", "C", "D")
++# ADDED 2026-12-25 (main's M164, M166): and frame E, the closed histories (E01 to E14). E10 to E12 are error classes of docs/ERROR_LEDGER.md
++# as well; no card has named one when this was written
++JOINT_FRAMES = ("A", "C", "E")
  
  
  def scoreboard_joints(path=SCOREBOARD_FILE):
 -    """the joint codes of the scoreboard's shared block and of frames A and C, the joints at one point included (main's
-+    """the joint codes of the scoreboard's shared block and of frames A, C and D, the joints at one point included (main's
++    """the joint codes of the scoreboard's shared block and of frames A, C and E, the joints at one point included (main's
      M110: C10), sorted; () if the file cannot be read"""
      try:
          d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
-diff --git a/tests/test_scoreboard_frame_d_m164.py b/tests/test_scoreboard_frame_d_m164.py
+diff --git a/tests/test_scoreboard_frame_e_m164.py b/tests/test_scoreboard_frame_e_m164.py
 new file mode 100644
-index 000000000..5e47d0126
+index 000000000..27931661a
 --- /dev/null
-+++ b/tests/test_scoreboard_frame_d_m164.py
-@@ -0,0 +1,101 @@
-+"""2026-12-25 (main's M164; register rows P-915, P-885): frame D, the closed histories, on the inputs scoreboard. It claims no row of
-+the nineteen, so it is counted by all it puts in, and the counts are kept, one line for each change, so that one sees them fall or not.
-+The list is main's to change. These tests hold the wiring and not the list: they ask that the count is the list's, whatever it is."""
++++ b/tests/test_scoreboard_frame_e_m164.py
+@@ -0,0 +1,132 @@
++"""2026-12-25 (main's M164 and M166; register rows P-915, P-885): frame E, the closed histories, on the inputs scoreboard. It claims no
++row of the nineteen, so it is counted by all it puts in; the counts are kept, one line for each change, with what went out and what came
++in, so that a trade asks for a line as a saving does. The list is main's to change. These tests hold the wiring and not the list."""
 +import copy
 +import importlib.util
 +import json
@@ -724,49 +807,68 @@ index 000000000..5e47d0126
 +    return m
 +
 +
-+SB = _load("scoreboard_for_m164", "scripts/checks/inputs_scoreboard.py")
-+CF = _load("card_form_for_m164", "scripts/queue/card_form.py")
++SB = _load("scoreboard_for_m166", "scripts/checks/inputs_scoreboard.py")
++CF = _load("card_form_for_m166", "scripts/queue/card_form.py")
 +
 +
-+def test_frame_d_claims_nothing_and_its_first_counts_are_mains():
++def _spoil(how):
 +    d, reg, lm = SB.load()
-+    fr = d["frames"]["D"]
-+    assert SB.validate(d, reg, lm) == [] and fr["claims"] == [] and {j["type"] for j in fr["joints"]} == {"CHOSEN"}
-+    assert [(c["choices"], c["numbers"]) for c in fr["counts"][:3]] == [(17, 3), (16, 2), (14, 2)]       # B2064, B2065, B2071
++    how(d["frames"]["E"], d)
++    return " ".join(SB.validate(d, reg, lm))
++
++
++def _line(fr, **kw):
++    """one more line of the counts, the numbers as they were unless said"""
++    last = fr["counts"][-1]
++    fr["counts"].append({"date": "2099-01-01", "choices": last["choices"], "numbers": last["numbers"], "basis": "B9999", "in": {}, "out": [], **kw})
++
++
++def test_frame_e_claims_nothing_and_its_first_counts_are_mains():
++    d, reg, lm = SB.load()
++    fr = d["frames"]["E"]
++    assert SB.validate(d, reg, lm) == [] and "D" not in d["frames"] and fr["claims"] == [] and {j["type"] for j in fr["joints"]} == {"CHOSEN"}
++    # B2064, B2065, B2071, S01 counted in (M166), and the four gone out (B2075)
++    assert [(c["choices"], c["numbers"]) for c in fr["counts"][:5]] == [(17, 3), (16, 2), (14, 2), (15, 2), (15, 1)]
++    assert set(fr["counts"][3]["in"]) == {"S01"} and fr["counts"][4]["out"] == ["four"] and "never in the numbers before" in fr["counts"][3]["say"]
 +    assert d["earned"] == 0 and fr["shared"] == ["S01"]
 +
 +
 +def test_the_count_and_its_course_are_printed_and_the_other_frames_are_as_they_were():
 +    d, _, _ = SB.load()
 +    t, line = SB.tally(d), SB.headline(d, SB.tally(d))
-+    fr, (choices, numbers) = d["frames"]["D"], SB.put_in(d["frames"]["D"])
-+    assert "frame D (the closed histories): no row claimed, %d choices and %d whole numbers put in [17 and 3, then 16 and 2, " % (choices, numbers) in line
-+    assert line.endswith("now %d and %d], beside S01" % (choices, numbers))
++    fr, now = d["frames"]["E"], SB.put_in(d["frames"]["E"], d)
++    assert now[0] == len(fr["joints"]) + 1                                        # S01 is counted, as it is for the other frames
++    assert "frame E (the closed histories): no row claimed, %s put in, S01 of the shared block among them [17 and 3, then 16 and 2, " % SB._words(*now) in line
++    assert line.endswith("now %d and %d]" % now)
 +    page = SB.render(d, t)
-+    assert "**Put in: %d choices and %d whole numbers**" % (choices, numbers) in page and "frames A, B, C stand on it; frame D on S01 alone" in page
++    assert "**Put in: %s**" % SB._words(*now) in page and "frames A, B, C stand on it; frame E on S01 alone" in page
++    assert page.index("## Frame E") < page.index("*Nothing else is there: no further field (B2075, section 3).") < page.index("| E01 |")
 +    assert all("| %s |" % j["id"] in page for j in fr["joints"])
-+    assert [l for l in page.splitlines() if re.match(r"\| 2026-\d\d-\d\d \| \d+ \| \d+ \|", l)] == [
-+        "| %s | %d | %d | %s |" % (c["date"], c["choices"], c["numbers"], c["basis"]) for c in fr["counts"]]
++    assert len([l for l in page.splitlines() if re.match(r"\| 2\d\d\d-\d\d-\d\d \| \d+ \| \d+ \|", l)]) == len(fr["counts"])
 +    without = copy.deepcopy(d)
-+    del without["frames"]["D"]
-+    assert {k: v for k, v in t.items() if k != "D"} == SB.tally(without)
-+
-+
-+def _spoil(how):
-+    d, reg, lm = SB.load()
-+    fr = d["frames"]["D"]
-+    how(fr, d)
-+    return " ".join(SB.validate(d, reg, lm))
++    del without["frames"]["E"]
++    assert {k: v for k, v in t.items() if k != "E"} == SB.tally(without)
++    assert SB._words(1, 1) == "1 choice and 1 whole number"
 +
 +
 +@pytest.mark.parametrize("how, says", [
-+    (lambda fr, d: fr["joints"].pop(), "enter the new count"),                                             # off the list, not off the count
-+    (lambda fr, d: fr["joints"].append(dict(fr["joints"][0], id="D99")), "enter the new count"),           # on the list, not on the count
-+    (lambda fr, d: fr["numbers"].pop(), "enter the new count"),
-+    (lambda fr, d: fr["counts"].append(dict(fr["counts"][-1])), "two counts in a row are the same"),
-+    (lambda fr, d: fr["counts"].insert(0, dict(fr["counts"][0], date="2027-01-01", choices=20)), "stands after one of"),
++    (lambda fr, d: fr["joints"].pop(1), "out ['E02'], in {}"),                                                      # the refusal names the line that is owed
++    (lambda fr, d: fr["joints"].append(dict(fr["joints"][0], id="E99", name="one more")), "in {'E99': 'one more'}"),
++    (lambda fr, d: fr["numbers"].pop(), "out ['three']"),
++    (lambda fr, d: fr.update(shared=[]), "out ['S01']"),
++    # a trade: the count is the same, by a new code, by the old code with other words, and between a choice and a number
++    (lambda fr, d: fr["joints"][1].update(id="E99"), "out ['E02'], in {'E99'"),
++    (lambda fr, d: fr["joints"][1].update(name="another choice"), "out ['E02'], in {'E02': 'another choice'}"),
++    (lambda fr, d: fr["numbers"][0].update(id="five", name="how many places the level has"), "out ['three'], in {'five'"),
++    # and lines that do not say what happened
++    (lambda fr, d: _line(fr), "neither what went out nor what came in"),
++    (lambda fr, d: _line(fr, out=["E77"]), "E77 goes out on 2099-01-01 and was not in the list"),
++    (lambda fr, d: _line(fr, **{"in": {"four": "how many further dimensions there are"}}), "the code four comes in on 2099-01-01 and was used before"),
++    (lambda fr, d: fr["counts"][-1].update(numbers=0), "its list holds"),
++    (lambda fr, d: fr["counts"][2].pop("list"), "gives the whole list, and 0 do"),
++    (lambda fr, d: fr["counts"].insert(0, dict(fr["counts"][0], date="2098-01-01")), "stands after one of"),
 +    (lambda fr, d: fr["counts"][0].update(basis="main's word"), "names no arc"),
-+    (lambda fr, d: fr["numbers"][0].update(of="D99"), "which is not in the list"),
++    (lambda fr, d: fr["numbers"][0].update(of="E99"), "which is not in the list"),
 +    (lambda fr, d: fr["joints"][0].update(feeds=[1]), "the frame claims none"),
 +    (lambda fr, d: fr.update(claims=[1]), "counted as one that claims none"),
 +    (lambda fr, d: fr.update(counts=[]), "nothing of it would be seen"),
@@ -776,32 +878,44 @@ index 000000000..5e47d0126
 +    assert says in _spoil(how)
 +
 +
++def test_a_trade_with_its_line_passes_and_is_called_a_trade():
++    d, reg, lm = SB.load()
++    fr = d["frames"]["E"]
++    old, new = fr["joints"][1]["id"], "E98"
++    fr["joints"][1].update(id=new, name="another choice")
++    _line(fr, out=[old], **{"in": {new: "another choice"}})
++    n = SB.put_in(fr, d)
++    assert SB.validate(d, reg, lm) == [] and SB.headline(d, SB.tally(d)).endswith("now %d and %d (a trade: 1 out, 1 in)]" % n)
++    assert "| **a trade:** %s | %s |" % (old, new) in SB.render(d, SB.tally(d))
++
++
 +def test_a_choice_that_comes_off_is_seen_to_fall():
 +    d, reg, lm = SB.load()
-+    fr = d["frames"]["D"]
-+    before = SB.put_in(fr)
-+    fr["joints"].pop(0)
-+    fr["counts"].append({"date": "2099-01-01", "choices": before[0] - 1, "numbers": before[1], "basis": "B9999"})
-+    assert SB.validate(d, reg, lm) == [] and SB.tally(d)["D"]["choices"] == before[0] - 1
-+    assert "then %d and %d, now %d and %d]" % (*before, before[0] - 1, before[1]) in SB.headline(d, SB.tally(d))
++    fr = d["frames"]["E"]
++    before = SB.put_in(fr, d)
++    gone = fr["joints"].pop(1)["id"]
++    _line(fr, choices=before[0] - 1, out=[gone])
++    assert SB.validate(d, reg, lm) == [] and SB.tally(d)["E"]["choices"] == before[0] - 1
++    assert SB.headline(d, SB.tally(d)).endswith("then %d and %d, now %d and %d]" % (*before, before[0] - 1, before[1]))
 +    # and one that a theorem earns comes off as well, though it stays on the list
 +    d2, reg, lm = SB.load()
-+    d2["frames"]["D"]["joints"][0].update(type="VERIFIED-BY-MAIN", basis="T-FA-NORM")
-+    assert SB.put_in(d2["frames"]["D"]) == (before[0] - 1, before[1]) and "enter the new count" in " ".join(SB.validate(d2, reg, lm))
++    d2["frames"]["E"]["joints"][0].update(type="VERIFIED-BY-MAIN", basis="T-FA-NORM")
++    assert SB.put_in(d2["frames"]["E"], d2) == (before[0] - 1, before[1]) and "out ['E01']" in " ".join(SB.validate(d2, reg, lm))
 +
 +
-+def test_a_card_can_name_an_entry_of_frame_d():
-+    ids = {j["id"] for j in SB.load()[0]["frames"]["D"]["joints"]}
-+    assert ids <= set(CF.scoreboard_joints()) and CF.codes("removes D04, the forms") >= {"D04"}
-+    assert "D6" not in CF.codes("door rule D6 and frame D1")
++def test_a_card_can_name_an_entry_of_frame_e():
++    ids = {j["id"] for j in SB.load()[0]["frames"]["E"]["joints"]}
++    assert ids <= set(CF.scoreboard_joints()) and CF.codes("removes E04, the forms") >= {"E04"}
++    assert not {"E4", "E8"} & CF.codes("the algebra E8 and door rule E4")
 +
 +
 +def test_the_closure_map_holds_the_frame_with_its_count():
 +    nodes = json.loads(next(ROOT.glob("frontier/B1858_*/NODES.json")).read_text(encoding="utf-8"))
-+    (n,) = [n for n in nodes if n["id"] == "D:FRAME"]
-+    assert n["grade"] == "RECORD" and "It puts in %d choices and %d whole numbers" % SB.put_in(SB.load()[0]["frames"]["D"]) in n["text"]
++    (n,) = [n for n in nodes if n["id"] == "E:FRAME"]
++    d = SB.load()[0]
++    assert n["grade"] == "RECORD" and n["weave_or_thread"] == "weave" and "It puts in " + SB._words(*SB.put_in(d["frames"]["E"], d)) in n["text"]
 +    edges = json.loads(next(ROOT.glob("frontier/B1858_*/EDGES.json")).read_text(encoding="utf-8"))
-+    assert {e["dst"] for e in edges if e["src"] == "D:FRAME"} >= {"S:S01", "G:GM5c"}
++    assert {e["dst"] for e in edges if e["src"] == "E:FRAME"} >= {"S:S01", "G:GM5c"}
 -- 
 2.43.0
 
