@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1775 of 1775 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1776 of 1776 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1264)
+## PROVED (1265)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1276,6 +1276,7 @@
 | `B2076` | “A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear law of first order that fails in no direction, has a net hand of an eighth of the numbers it has at each place, so its size is a multiple of eight and the least one is all the forms; a spinor with any phase has a quarter or minus a quarter at each special point and so none, on any axis, and on the space read up to the half-turn no field with spin has a home, whatever phase it is given; three generations are twenty-four numbers for each state, and by a finite classification of the sizes up to thirty-two that is three copies of the forms, the forms with a direction of the history, or one kind more; with an axis a direction has one and not three; the last are one wave and two, and not three alike; to carry one direction is a whole number still, so that no whole number goes by it.” |  | 0 |
 | `B2077` | “REVIEW 100 ENTERED: ALL TWELVE PLANTED FAULTS CAUGHT, TWO OF THEM ONLY ON A SECOND READING OF THE SAME FOLDER, A THIRTEENTH PLANTED CHANGE THAT WAS NO FAULT AND WAS SEEN TO BE NONE, AND FORTY-FOUR FAULTS IN MAIN'S OWN RECORD CORRECTED: five cold readers of the window 9eab2b95f..90764171f; no theorem falls; most of the faults are a condition left out or a line that was right when it was written, and the law map is where corrections stop; eight items to the builder, one of them a gate for readings that are said to be asked when they are in. 0 of 19.” |  | 0 |
 | `B2078` | “IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known since Dobrescu and Poppitz, 2001): on a closed odd history with no axis, with one field of forms beside, exactly one of the three fields of SU(5) that can run along it stands, by a consistency condition, the sign of type 3 + 2, which leaves the twelve forces of the Standard Model; the sign gives what feels the weak force the one hand and what does not the other; the anomaly of n copies is n/3 times a product of two whole classes, so that n has to be a multiple of three; it is no shorter than the list for four dimensions, since six dimensions, the field of forms and what becomes of two of the six are put in.” |  | 0 |
+| `B2079` | “ON A CURVED CLOSED HISTORY THAT KEEPS THE THREE PARITIES EACH HAS A FIXED LENGTH (PROVED for the rule of which are equal; the lengths computed in floating numbers; the work of the session of the closed line, made again by main; data-free): on an odd history closed with no axis that keeps the three parities of two records and whose space is hyperbolic, the shortest closed curves of the three parities have the same length if the run is a power of a run that turns the cube by a third, two of them have the same if the run is its own reverse, and the parity that differs can be read off the word; on the nine such histories of up to eleven adds that leave the cube unturned, and on three more of up to nine adds that turn it by a half, the word tells it all, and where it knows of no reason the three differ; none of them has the level five.” |  | 0 |
 
 ## NEGATIVE (392)
 

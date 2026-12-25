@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1775** |
-| words of findings prose | **1,675,264** |
+| research arcs with findings | **1776** |
+| words of findings prose | **1,676,908** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1775** (100.0 %) |
+| arcs carrying an authored verdict | **1776** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1264 |
+| PROVED | 1265 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2078`** (1601 words, 0 locks)  
-“IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known since Dobrescu and Poppitz, 2001): on a closed odd history with no axis, with one field of forms beside, exactly one of the three fields of SU(5) that can run along it stands, by a consistency condition, the sign of type 3 + 2, which leaves the twelve forces of the Standard Model; the sign gives what feels the weak force the one hand and what does not the other; the anomaly of n copies is n/3 times a product of two whole classes, so that n has to be a multiple of three; it is no shorter than the list for four dimensions, since six dimensions, the field of forms and what becomes of two of the six are put in.”  
-`B2078_in_six_further_dimensions_with_one_field_of_forms_the_run_itself_can_carry_the_split_and_no_other_field_what_feels_the_weak_force_has_one_hand_and_what_does_not_the_other_and_only_multiples_of_three_copies_stand/FINDINGS.md`
+**PROVED — `B2079`** (1634 words, 0 locks)  
+“ON A CURVED CLOSED HISTORY THAT KEEPS THE THREE PARITIES EACH HAS A FIXED LENGTH (PROVED for the rule of which are equal; the lengths computed in floating numbers; the work of the session of the closed line, made again by main; data-free): on an odd history closed with no axis that keeps the three parities of two records and whose space is hyperbolic, the shortest closed curves of the three parities have the same length if the run is a power of a run that turns the cube by a third, two of them have the same if the run is its own reverse, and the parity that differs can be read off the word; on the nine such histories of up to eleven adds that leave the cube unturned, and on three more of up to nine adds that turn it by a half, the word tells it all, and where it knows of no reason the three differ; none of them has the level five.”  
+`B2079_on_a_curved_closed_history_that_keeps_the_three_parities_each_has_a_fixed_length_all_equal_on_a_power_of_a_third_turn_run_two_equal_on_a_run_that_is_its_own_reverse_and_nothing_makes_two_equal_on_the_others/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

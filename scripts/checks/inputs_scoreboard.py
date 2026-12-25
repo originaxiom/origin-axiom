@@ -40,7 +40,12 @@ def _basis_exists(basis, reg, lm):
     titles = re.findall(r"(?<![A-Za-z])'([^']{6,}?)'(?![A-Za-z])", basis)   # an apostrophe inside a word opens no title
     if not names and not titles:
         return False
-    return all(n in reg for n in names) and all(t.upper() in lm.upper() for t in titles)
+    # [2026-12-25, Review 100, R100-4: it asked whether the name stood anywhere in the text, so that one cut short passed.] A name is one
+    # of the registry's, whole. A quotation in capitals begins a title of the law map, another stands in it; both end where a word ends
+    rows = set(re.findall(r"\bT-[A-Z0-9][A-Z0-9-]+", reg))
+    begins = lambda t: re.search(r"\*\*%s(?!\w)" % re.escape(t), lm, re.I)
+    stands = lambda t: re.search(r"(?<!\w)%s(?!\w)" % re.escape(t), lm, re.I)
+    return all(n in rows for n in names) and all(begins(t) if t == t.upper() else stands(t) for t in titles)
 
 
 def validate(d, reg, lm):
@@ -58,8 +63,8 @@ def validate(d, reg, lm):
             if any(not (1 <= f <= n) for f in j.get("feeds", [])):
                 bad.append("%s %s: feeds a row outside 1..%d" % (key, j["id"], n))
             if j.get("same_as"):
-                other = "A" if key == "B" else "B"
-                if other in d["frames"] and j["same_as"] not in {x["id"] for x in d["frames"][other]["joints"]}:
+                # [R100-4: for a frame other than A and B it was looked up in B alone]
+                if j["same_as"] not in {x["id"] for k, other in d["frames"].items() if k != key for x in other["joints"]}:
                     bad.append("%s %s: same_as %s does not exist" % (key, j["id"], j["same_as"]))
         if any(not (1 <= c <= n) for c in fr["claims"]):
             bad.append("frame %s: a claimed row outside 1..%d" % (key, n))
@@ -212,7 +217,7 @@ def _render_put_in(key, fr, tk):
     L += ["| %s | (shared, see the shared block) | | | |" % s for s in fr.get("shared", [])]
     L += ["| %s | %s | %s | %s | %s |" % (j["id"], cell(j["name"]), j["type"], j.get("register", ""), cell(j.get("basis", ""))[:300]) for j in fr["joints"]]
     L += ["| %s | a whole number: %s | CHOSEN | | with %s |" % (n["id"], cell(n["name"]), n["of"]) for n in fr.get("numbers", [])]
-    L += ["", "**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving):", "",
+    L += ["", "**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving; of two that go out while one comes in, one is traded and one is saved):", "",
           "| date | choices | whole numbers | out | in | basis |", "|---|---|---|---|---|---|"]
     for c in fr["counts"]:
         out, came = ("**a trade:** " if _trade(c) else "") + ", ".join(c.get("out", [])), ", ".join(c.get("in", {})) + (" (%s)" % c["say"] if c.get("say") else "")
@@ -271,28 +276,34 @@ def load():
 
 
 def selftest():
+    """each planted defect has to be refused, and is counted here, not by hand (R100-4)"""
     d, reg, lm = load()
     assert not validate(d, reg, lm), validate(d, reg, lm)
-    p = copy.deepcopy(d); p["frames"]["A"]["joints"][0]["type"] = "FORCED-BY-MAIN"; p["frames"]["A"]["joints"][0]["basis"] = "T-NO-SUCH-THEOREM"
-    assert validate(p, reg, lm), "a FORCED-BY-MAIN joint with a nonexistent basis was not caught"
-    p = copy.deepcopy(d); p["frames"]["A"]["joints"].append(copy.deepcopy(p["frames"]["A"]["joints"][0]))
-    assert validate(p, reg, lm), "a duplicate joint id was not caught"
-    p = copy.deepcopy(d); p["frames"]["B"]["joints"][0]["feeds"] = [99]
-    assert validate(p, reg, lm), "a feed outside the rows was not caught"
+    joint = lambda f, i=0: lambda p: p["frames"][f]["joints"][i]
+    a0, e0, e1 = joint("A"), joint("E"), joint("E", 1)
+    plants = [
+        ("a FORCED-BY-MAIN joint with a basis that does not exist", lambda p: a0(p).update(type="FORCED-BY-MAIN", basis="T-NO-SUCH-THEOREM")),
+        ("a theorem's name cut short", lambda p: a0(p).update(type="FORCED-BY-MAIN", basis="T-FA-NOR")),
+        ("a title of the law map cut short", lambda p: a0(p).update(type="FORCED-BY-MAIN", basis="LAW_MAP 'THE FRAME-ARC LA'")),
+        ("a joint id twice", lambda p: p["frames"]["A"]["joints"].append(copy.deepcopy(a0(p)))),
+        ("a feed outside the rows", lambda p: joint("B")(p).update(feeds=[99])),
+        ("a same_as that no other frame has", lambda p: joint("C")(p).update(same_as="C02")),
+        # ADDED 2026-12-01 (main's M110)
+        ("a joint at one point counted in the frame on the whole", lambda p: p["frames"]["C"]["joints"].append(copy.deepcopy(p["frames"]["C"]["at_one_point"]["joints"][0]))),
+        # ADDED 2026-12-25 (main's M164 and M166): the list of a frame that claims no row, changed with no new line; the third is a trade
+        ("frame E: a choice taken off", lambda p: p["frames"]["E"]["joints"].pop(1)),
+        ("frame E: a whole number that belongs to no choice", lambda p: p["frames"]["E"]["numbers"][0].update(of="E99")),
+        ("frame E: a choice put in the place of another, the count the same", lambda p: e1(p).update(name="another choice")),
+        ("frame E: a joint that feeds a row", lambda p: e0(p).update(feeds=[1])),
+    ]
+    for say, plant in plants:
+        p = copy.deepcopy(d)
+        plant(p)
+        assert validate(p, reg, lm), "not caught: " + say
     t = tally(d); p = copy.deepcopy(d); p["frames"]["A"]["joints"][0]["type"] = "VERIFIED-BY-MAIN"
     p["frames"]["A"]["joints"][0]["basis"] = "T-FA-NORM"
     assert tally(p)["A"]["borrowed"] == t["A"]["borrowed"] - 1, "earning a joint did not lower the total"
-    # ADDED 2026-12-01 (main's M110): the depth counted in frame C on the whole is caught
-    p = copy.deepcopy(d); p["frames"]["C"]["joints"].append(copy.deepcopy(p["frames"]["C"]["at_one_point"]["joints"][0]))
-    assert validate(p, reg, lm), "a joint at one point counted in the frame on the whole was not caught"
-    # ADDED 2026-12-25 (main's M164 and M166): the list of a frame that claims no row, changed with no new line; the third is a trade
-    for how, say in ((lambda e: e["joints"].pop(1), "a choice taken off"), (lambda e: e["numbers"][0].update(of="E99"), "a whole number that belongs to no choice"),
-                     (lambda e: e["joints"][1].update(name="another choice"), "a choice put in the place of another, the count the same"),
-                     (lambda e: e["joints"][0].update(feeds=[1]), "a joint that feeds a row")):
-        p = copy.deepcopy(d)
-        how(p["frames"]["E"])
-        assert validate(p, reg, lm), "frame E: %s was not caught" % say
-    print("selftest: 9 planted defects caught; earning one joint lowers the total by one")
+    print("selftest: %d planted defects caught; earning one joint lowers the total by one" % len(plants))
 
 
 def main(argv):

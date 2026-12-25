@@ -22699,3 +22699,17 @@ That three has been known for twenty-five years, for particles whose hands were 
 **Two others said something about the three on the same morning, without knowing of each other.** One: with a single copy of matter, or with two, a history and the same history run backwards are the same for everything that matter can do. With three they can differ. The other had measured closed histories: each has three lengths of its own, and two of them are always equal when the history reads the same both ways. *A three may be what it takes for time to have a direction.* That is a thought, and nobody has proved that it has to have one.
 
 0 of 19.
+
+## 2026-12-25 — Three lengths, and a machine that reads what we ask (S309w)
+
+**Two records can differ in three ways:** the first odd, the second odd, or both. On some closed histories each of the three has a length of its own that nothing can change. Somebody worked out when they are the same: all three when the history is a shorter one gone through again and again, two when it reads the same backwards, and otherwise none. One can see it in the letters before measuring anything.
+
+**It does not give us what we hoped.** Matter made of five things and three fixed lengths do not come together on any history we know.
+
+**Somebody else has counted our list,** somebody who gains nothing by a short one. Sixteen choices and one number, and nothing swept under the rug.
+
+**And a small thing about ourselves.** We ask others to check our pages, and write down that we have asked. When the answer came, we often forgot to change the line. Now a machine reads all our lines and names the ones that still ask. The first one it caught was an hour old.
+
+*(The web seat's question about the crease, answered in the landing before this one, is on the page of the closed histories' fields: a fold in space can be smoothed away only if nothing turns there.)*
+
+0 of 19.

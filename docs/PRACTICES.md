@@ -1661,3 +1661,20 @@ agy-002's blind M104 is first in the record on it).
 
 **Why it exists.** Two routes agree only if neither could read the other: a blind seat cannot have fitted main's answer,
 and a sealed answer cannot have been fitted to the seat's.
+
+## A line that asks for a reading says so until the reading is in — GATED (`asked-and-in`) (adopted 2026-12-25, Review 100's R100-8; register row P-885; main's M169)
+
+**The rule.** A row of the law map, the open leads or the point register, a line of an arc's page, and a verdict file say that a
+reading is asked, under its card's number, only while the harvest ledger has no row that answers the card. When the row is
+entered, the lines that asked are mended in the same landing. The least that does it is the row: "asked (M121; in, row 2179)".
+What was asked, in the past tense, is history and stands.
+
+**What waits.** `python3 scripts/checks/asked_and_in.py --waiting` lists the cards that a line says are asked and that have no row.
+
+**What it cannot see.** A line that gives no card's number, an answer whose row does not name the card in its title, and whether
+what is said of the answer is right. Cards are counted by each seat for itself, so a line that names no seat is read by the arc
+or the register row that it shares with the answer's title.
+
+**Why it exists.** Four rows of the law map said "hostile reading asked" for up to ten hours after the answer was in, and Review 99
+had found the like. Run over main's 80 commits from 2026-12-22 on, the gate names those four, each from the commit that
+brought the answer, and eight lines more that the review had not met; it names nothing else.

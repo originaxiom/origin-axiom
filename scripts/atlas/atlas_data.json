@@ -20088,6 +20088,17 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2079": {
+   "slug": "on a curved closed history that keeps the three parities each has a fixed length all equal on a power of a third turn run two equal on a run that is its own reverse and nothing makes two equal on the others",
+   "motifs": [],
+   "refs": [
+    "K7"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "dynamics"
+  },
   "B207": {
    "slug": "golden breaking and scale",
    "motifs": [

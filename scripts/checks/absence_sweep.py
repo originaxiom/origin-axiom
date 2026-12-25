@@ -30,7 +30,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def _git(*args, check=False):
-    r = subprocess.run(["git", *args], cwd=str(ROOT), capture_output=True, text=True)
+    # core.quotepath=off: a name with other letters comes as it is written, and not in quotes with its letters as numbers (R100-1)
+    r = subprocess.run(["git", "-c", "core.quotepath=off", *args], cwd=str(ROOT), capture_output=True, text=True)
     if check and r.returncode not in (0, 1):
         raise RuntimeError(r.stderr.strip())
     return r.stdout
@@ -58,7 +59,7 @@ CHUNK, JOBS = 6000, 4                                      # files asked about i
 def _tree(sha):
     if sha not in _TREES:
         out = []
-        for line in _git("ls-tree", "-r", sha).splitlines():
+        for line in filter(None, _git("ls-tree", "-r", "-z", sha).split("\0")):       # -z: no name is ever quoted
             meta, path = line.split("\t", 1)
             mode, _, blob = meta.split(" ")
             out.append((blob if mode.startswith("100") else "", path))      # a link or a submodule has a name and no text of its own
@@ -144,6 +145,17 @@ def render(report):
               " This line is the citation the sentence needs. (Fetched all remotes first? If not, this is a sample.)")
 
 
+def _named_only():
+    """a file's name that no file of HEAD says, so that the search in the texts cannot stand in for the search by name (R100-2)"""
+    sha = _git("rev-parse", "HEAD").strip()
+    tree = _tree(sha)
+    for _, path in [*tree[::-499], *tree]:                  # one file in three is named nowhere; taken from all over the tree, one is met soon
+        name = path.rsplit("/", 1)[-1]
+        if len(name) > 14 and not _git("grep", "-l", "-I", "-i", "-F", "-e", name, sha, "--"):
+            return name, path
+    raise RuntimeError("every file's name stands in some text: the control of the search by name has nothing to look for")
+
+
 def selftest():
     """MB12: controls in both directions, plus the control that reproduces the class's own instance."""
     import uuid
@@ -155,7 +167,10 @@ def selftest():
     r = sweep('"553/64":mp.mpf(553)/64')
     checks.append(("finds DATA inside a shell heredoc (the E54 instance's own datum)", present(r)))
     # (3) a filename-only hit: a file whose NAME matches but whose content does not mention the term
-    r = sweep("absence_sweep"); checks.append(("finds a filename hit", any(h["filenames"] for h in r["heads"]) or bool(r["worktree"])))
+    # [2026-12-25, R100-2: it looked for "absence_sweep", which this very text holds, and took a hit in the working tree for an answer]
+    name, path = _named_only()
+    r = sweep(name); checks.append(("finds a file by its name alone", any(path in x for h in r["heads"] for x in h["filenames"])
+                                    and not any(path in x for h in r["heads"] for x in h["content"])))
     # (4) a nonce that exists nowhere -> ABSENT
     r = sweep(nonce); checks.append(("reports ABSENT for a fresh nonce", not present(r)))
     # (5) the population is more than one head (a one-head sweep is a sample)

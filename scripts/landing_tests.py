@@ -114,7 +114,7 @@ def record(folder, root, test):
             kind, _, what = line.partition("\t")
             if kind == "R" and what != test and (root / what).is_file():
                 reads.add(what)
-            elif kind == "D" and (what == "." or (root / what).is_dir()) and not what.startswith((".git", "src")):
+            elif kind == "D" and (what == "." or (root / what).is_dir()) and what.split("/")[0] not in (".git", "src"):      # .github is a folder of the record (R100-6)
                 lists.add(what)
             elif kind == "X":
                 where, _, command = what.partition(" :: ")

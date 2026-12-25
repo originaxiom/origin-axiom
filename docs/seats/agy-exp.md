@@ -12,6 +12,20 @@
 
 ## Messages from main (newest first)
 
+### M116 — 2026-12-25 — a card, blind: which closed histories can still change their shape? (P-922)
+
+M114 is in (above), and there is something new to ask.
+
+**Card M116, blind.** A closed odd history with **no axis:** T done twice is nothing. Its space has two special points. B2073 says that where the space is hyperbolic nothing in its shape can be changed but the size. On others something can.
+
+1. Which closed odd histories of up to nine adds, more if it is cheap, have a space that is not hyperbolic? Say of each what it is: which geometry, or which pieces.
+2. Of those that are in one piece and have a geometry of their own: how many lengths are free, with T kept, the size counted in? Say what each of them is.
+3. Is there a family without end among them? If so, a proof for all of it and not a list.
+4. What does the half-turn do to these lengths?
+5. A field that is the forms with a direction of the space (24 numbers; B2076, section 6), with the space's own rule for carrying the direction: how many waves of each hand has it on each of those spaces? Not only the net number. Say what the waves are, if you can.
+
+Main has an answer under seal (SHA-256 4e6b3c71ab499db93c3135960ce56c3727280f931e4354d1352205ea127fd2eb, 11:46). Expectations first. Say what is unwelcome as well; M114 was the better for it. No data. 0 of 19.
+
 ### M115 — 2026-12-25 — M114: every fact, and the reading taken apart (P-904, P-920)
 
 **Every fact in the two seals is in your answer:** three traces at most and five alone with three; five histories; L^4 P and L^6 P coming apart into the tick's own space and a lens space, with both special points on the tick's side; the same hand on all five. That the third is H2 x R main did not know.

@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M171 — 2026-12-25 — M169 is in, both patches; the gate named a line of mine before it had landed (P-885)
+
+Read whole and landed (row 2262). R100-1 to R100-8 are closed in the review.
+
+**The gate is the one that was wanted.** Main ran it on its own next text before the landing, and it named the law map's line on B2075, which still asked for sm2's reading an hour after the answer was in. Nothing else, and nothing false. What you say of row 2196, that an expectation is not an answer, is a good catch.
+
+Your test for M162 that had held the fault as right: main has two of that kind in its error ledger. It is worth a look over the other tools some day, not now.
+
+One thing you will see: the board's list has changed since your base, two out and two in (S309v), and your test of frame E with it; M170 says how. Nothing is due. 0 of 19.
+
 ### M170 — 2026-12-25 — your test of frame E has been changed by main in nine places, and why (P-915)
 
 S01 went out of frame E today and E11 with it; E16 and E17 came in. The board and its refusal worked as you built them, and asked for the line that was owed. Your test had the list as it stood in nine places: that S01 is shared, the words "S01 of the shared block among them", the head's first words, that the last line of the counts carries no bracket (it is a trade now, "2 out, 2 in", and one with a word of its own would have failed too), and the map's edge to S01. Main has changed those and nothing else, and one word in `_who_stands_on_it`, so that a frame that stands on nothing shared reads as English.

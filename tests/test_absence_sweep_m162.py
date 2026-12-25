@@ -18,8 +18,9 @@ _spec.loader.exec_module(AS)
 
 
 def _head_by_head(repo, term, regex):
-    """the old way: `git grep` over the whole tree of each head"""
-    git = lambda *a: subprocess.run(["git", *a], cwd=repo, capture_output=True, text=True).stdout.splitlines()
+    """the old way: `git grep` over the whole tree of each head [2026-12-25, Review 100, R100-1: with core.quotepath=off. As it was, this
+    held the sweep to the fault too: a name with other letters came in quotes, its letters as numbers, and was not found by name]"""
+    git = lambda *a: subprocess.run(["git", "-c", "core.quotepath=off", *a], cwd=repo, capture_output=True, text=True).stdout.splitlines()
     return [{"head": name, "sha": sha, "content": git("grep", "-l", "-I", "-i", "-E" if regex else "-F", "-e", term, sha, "--"),
              "filenames": [l for l in git("ls-tree", "-r", "--name-only", sha) if AS._match(term, l, regex)]} for name, sha in AS.heads()]
 

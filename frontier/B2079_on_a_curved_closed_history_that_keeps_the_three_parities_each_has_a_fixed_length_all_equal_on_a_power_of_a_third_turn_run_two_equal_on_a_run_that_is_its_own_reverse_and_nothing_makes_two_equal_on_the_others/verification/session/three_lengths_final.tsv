@@ -1,0 +1,14 @@
+run	adds	power of	own reverse	N	volume	least length, class of a	twist (both signs occur)	least length, class of b	twist (both signs occur)	least length, class of a b	twist (both signs occur)	which are equal, and the symmetry	largest ratio of two of the three
+FFF	3	(F)^3	yes	not hyperbolic: flat (K2)	-	-	-	-	-	-	-	-	-
+LLLLFFF	7	-	yes	not hyperbolic: the geometry H2 x R (K2)	-	-	-	-	-	-	-	-	-
+LLFLLFLLF	9	(LLF)^3	yes	hyperbolic	9.103608	0.533736	1.741743	0.533736	1.741743	0.533736	1.741743	all three; the run LLF turns the classes in a ring	1.000000
+LLFFLFLFF	9	-	yes	hyperbolic	9.867177	0.264114	1.295424	0.621884	1.800258	0.621884	1.800258	b = ab; the reversal exchanges them and keeps a	2.354604
+LFFLFFFFF	9	-	yes	hyperbolic	12.745984	0.550048	1.599735	1.386878	2.158842	0.550048	1.599735	a = ab; the reversal exchanges them and keeps b	2.521376
+FFFFFFFFF	9	(F)^9	yes	hyperbolic	14.747406	1.096966	1.980600	1.096966	1.980600	1.096966	1.980600	all three; the run F turns the classes in a ring	1.000000
+FFFLFLLLFLL	11	-	no	hyperbolic	13.371995	0.503958	1.522480	0.344569	1.306957	1.400303	2.159787	none; no symmetry of N moves a class	4.063922
+FFFLLFLLLFL	11	-	no	hyperbolic	13.371995	0.503958	1.522480	1.400303	2.159787	0.344569	1.306957	none; no symmetry of N moves a class	4.063922
+FFFFLLLFLLL	11	-	yes	hyperbolic	10.911459	0.259123	1.244105	0.748978	1.888080	0.259123	1.244105	a = ab; the reversal exchanges them and keeps b	2.890437
+FFLLFLFLFLL	11	-	yes	hyperbolic	13.728123	0.383811	1.358881	0.383811	1.358881	1.620544	2.244899	a = b; the reversal exchanges them and keeps ab	4.222250
+FFFFLFLFLFL	11	-	yes	hyperbolic	17.178330	0.731285	1.680172	0.948822	1.829429	0.731285	1.680172	a = ab; the reversal exchanges them and keeps b	1.297472
+FFFLLLLLLLL	11	-	yes	not hyperbolic: a Seifert space over the projective plane with cone points 10, 10 (Regina, in both computations)	-	-	-	-	-	-	-	-	-
+FFLLLLFLLLL	11	-	yes	not hyperbolic: two Seifert pieces over the disc with cone points 6, 6, glued along a torus (Regina, in both computations)	-	-	-	-	-	-	-	-	-

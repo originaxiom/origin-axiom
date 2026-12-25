@@ -42,7 +42,7 @@ the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stan
 the loop round both records they commute and the state cannot follow. Along the turn done twice two special points stay, and with them the hand; at the quarter every run that has a hand closes so. On the
 closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The
 tick closes into a cubic crystal. It is read hostilely and stands. The forces, if they carry the same state, make one whole family in E8 alone, and never on a closed history (B2069). What gives three is open:
-special points come in twos, fours and eights over the two flat histories and never in sixes, or matter carries a direction (P-904). **No dial but the size (B2073):** on a closed history the fields and, on most, the shape cannot be turned. Its size can, as soon as anything else has a length; and which history it is costs as many choices as it takes to name it. **What is left to choose (B2065):** on a closed
+special points come in twos, fours and eights over the two flat histories and never in sixes, or matter carries a direction (P-904). **No dial but the size (B2073):** on a closed history the fields and, on most, the shape cannot be turned. Its size can, as soon as anything else has a length; and which history it is costs as many choices as it takes to name it. *Where a curved one keeps the three parities of the two records, each parity has a fixed length: all alike on a power of a run that turns the cube by a third, two alike on a run that is its own reverse, and three different ones on others (B2079). None of these has the level five.* **What is left to choose (B2065):** on a closed
 history no field on the five can stand but none, and with it one whole generation; of the doublets in SU(2) only the undisturbed state, at the quarter or at its mirror, has a hand; every odd run brings its own level, and the tick's is five. The split has
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
 **Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state and the
@@ -83,24 +83,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1775 |
-| … PROVED | 1264 |
+| arcs with a verdict file | 1776 |
+| … PROVED | 1265 |
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 922 |
-| … “QUEUED” | 322 |
+| … “QUEUED” | 321 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 580 |
+| … “DONE” | 581 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2261 |
+| harvest rows (the last number) | 2264 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2079 | PROVED | “ON A CURVED CLOSED HISTORY THAT KEEPS THE THREE PARITIES EACH HAS A FIXED LENGTH (PROVED for the rule of which are equal; the lengths computed in floating numbers; the work of the session of the closed line, made again…” |
 | B2078 | PROVED | “IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known since Dobrescu and Poppitz, 2001): on a closed odd h…” |
 | B2077 | PROVED | “REVIEW 100 ENTERED: ALL TWELVE PLANTED FAULTS CAUGHT, TWO OF THEM ONLY ON A SECOND READING OF THE SAME FOLDER, A THIRTEENTH PLANTED CHANGE THAT WAS NO FAULT AND WAS SEEN TO BE NONE, AND FORTY-FOUR FAULTS IN MAIN'S OWN R…” |
 | B2076 | PROVED | “A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear la…” |
@@ -112,7 +113,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2070 | PROVED | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made…” |
 | B2069 | PROVED | “IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2)…” |
 | B2068 | PROVED | “EXACTLY TWO CLOSED ODD HISTORIES ARE FLAT (PROVED; by hand; data-free; the SM seat's): the tick with an axis of order three and the tick done three times with none; a flat closed space with finite first homology is cove…” |
-| B2067 | PROVED | “THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed ru…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -163,6 +163,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)”
 - “S309v B2075 READ HOSTILELY (M142); SIX FURTHER DIMENSIONS (B2078); TWO OUT AND TWO IN ON THE BOARD (P-904, P-910, P-917, P-919, P-921) (2026-12-25)”
 - “S309u WHICH HISTORY: ONE MORE ON THE LIST (P-920; B2075, SECTION 4a; FRAME E, E15) (2026-12-25)”
 - “S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)”
@@ -170,11 +171,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)”
 - “S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)”
 - “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
-- “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309v, with B2078 (PROVED given what is put in), no run chosen).** agy-002 has read B2075 against main: the theorems stand, and the number four does not go for nothing. It goes for two choices, that nothing runs along the history and that nothing else is there; two others go out with them, so the list stays at sixteen choices and one number, the three. And reading it, agy-002 saw that in six further dimensions, with one field of forms beside, the sign 3 + 2 can run along the five. B2078 carries that on: with no axis it is the only field that can, what feels the weak force has one hand and what does not the other, and only multiples of three copies stand. The physics is k…”
+“LATEST (2026-12-25, S309w, with B2079 (PROVED for its rule), no run chosen).** The closed line's three lengths have their page: where a curved closed history keeps the three parities of the two records, each parity has a fixed length, and the word of the run says which are equal. None of these histories has the level five. The builder's eight points of Review 100 are in, and with them a gate that names a line which still asks for a reading that has come. Main has made sm3's numbers again, the first of a history in something light; what the three waves with a direction are, main has under seal, and agy-exp is asked blind (P-922). The board stands at sixteen choices and one number. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

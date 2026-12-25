@@ -1279,7 +1279,7 @@
     }
    ],
    "status": "0 certified by the lane's own counter; its labels call borrowed joints FORCED (B1832 sec. 5); its values for P-585's held-out targets sealed (P-624)",
-   "source": "a firewalled reader through the mask (names and types only), verified by main: every FORCED-BY-MAIN basis checked to exist; F7 corrected to VERIFIED-BY-MAIN"
+   "source": "a firewalled reader through the mask (names and types only), verified by main: every FORCED-BY-MAIN basis checked to exist; F7 corrected to VERIFIED-BY-MAIN, and since 2026-11-04 FORCED-BY-MAIN, its identity proved (T-FRAME-MIRROR, B1836)"
   },
   "C": {
    "name": "the read-out on the whole: the frame averaged over the allowed weave at level 5, every thread at its own line, B1667's length-2 end (B1924, B1927, B1928; 2026-11-14)",
@@ -1520,7 +1520,7 @@
     },
     {
      "id": "E03",
-     "name": "it closes along the turn done twice, and two special points stay",
+     "name": "an odd history closes along the turn done twice, and two special points stay",
      "type": "CHOSEN",
      "basis": "B2071 (section 3, row 2), B2074 (section 5)",
      "feeds": [],
@@ -1556,7 +1556,7 @@
     },
     {
      "id": "E07",
-     "name": "one copy: the even half of the exterior algebra of the five, and not both",
+     "name": "one copy: the even half of the exterior algebra of its index, and not both",
      "type": "CHOSEN",
      "basis": "B2071 (section 3, row 5), B2074 (section 5)",
      "feeds": [],
@@ -1574,7 +1574,7 @@
     },
     {
      "id": "E09",
-     "name": "the group of the five is gauged",
+     "name": "the group of its index is gauged",
      "type": "CHOSEN",
      "basis": "B2071 (section 3, row 6), B2074 (section 5)",
      "feeds": [],
@@ -1673,13 +1673,13 @@
      "list": {
       "E01": "the tick is an act: exchanging the two records counts as a move (GM5c)",
       "E02": "a closed history is read as a space",
-      "E03": "it closes along the turn done twice, and two special points stay",
+      "E03": "an odd history closes along the turn done twice, and two special points stay",
       "E04": "matter is the forms on that space",
       "E05": "one half of them: the hand is the parity of the degree",
       "E06": "there are further dimensions, with lengths and a time, in which matter has a spin",
-      "E07": "one copy: the even half of the exterior algebra of the five, and not both",
+      "E07": "one copy: the even half of the exterior algebra of its index, and not both",
       "E08": "matter's index is the run's own level",
-      "E09": "the group of the five is gauged",
+      "E09": "the group of its index is gauged",
       "E10": "matter is the exterior algebra of its index",
       "E11": "something charged stands",
       "E12": "a history is read up to the half-turn",

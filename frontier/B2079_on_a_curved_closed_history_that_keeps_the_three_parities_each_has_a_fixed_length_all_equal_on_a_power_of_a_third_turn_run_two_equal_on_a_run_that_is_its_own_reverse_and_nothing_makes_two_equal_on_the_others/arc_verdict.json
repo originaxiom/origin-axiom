@@ -1,0 +1,26 @@
+{
+ "id": "B2079",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2073",
+  "B2067"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the closed line's session (cld-fermat), whose work it is (package K7, harvest row 2257; expectations committed first, two computations and a hostile reading with a third, all inside that session); computed again by main with a program of its own"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "odd runs closed along T T with no axis",
+  "object": "the shortest closed curve of each of the three parities on the two-sided closed space",
+  "reach": "class",
+  "hypotheses": "that a closed history is read as a space; that the space is hyperbolic; Mostow's rigidity cited; the rule by hand for every such run, the lengths in floating numbers for the nine of the session and three of main's"
+ },
+ "claim_one_line": "ON A CURVED CLOSED HISTORY THAT KEEPS THE THREE PARITIES EACH HAS A FIXED LENGTH (PROVED for the rule of which are equal; the lengths computed in floating numbers; the work of the session of the closed line, made again by main; data-free): on an odd history closed with no axis that keeps the three parities of two records and whose space is hyperbolic, the shortest closed curves of the three parities have the same length if the run is a power of a run that turns the cube by a third, two of them have the same if the run is its own reverse, and the parity that differs can be read off the word; on the nine such histories of up to eleven adds that leave the cube unturned, and on three more of up to nine adds that turn it by a half, the word tells it all, and where it knows of no reason the three differ; none of them has the level five.",
+ "weave_or_thread": "weave (every such history; no run picked)"
+}

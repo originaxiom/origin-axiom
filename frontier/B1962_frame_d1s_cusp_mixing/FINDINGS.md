@@ -1,7 +1,7 @@
 # B1962 — Frame D1's cusp mixing is deranged for every Higgs reading and both signs of c, and its leptons copy the down sector transposed
 
 **Verdict: NEGATIVE as sealed, PROVISIONAL until its second computation** (P-861; the card was committed and pushed at
-399670b39 before the run; the second computation is asked of the web seat, M78). Main,
+399670b39 before the run; the second computation is asked of the web seat, M78; made since, harvest row 1979). Main,
 2026-11-19. Data-free: nothing is set beside a measured number. **0 of 19.**
 
 > *2026-11-19, later: the second computation is made. The web seat's W-B3 (harvest row 1979), on its own code, reproduces every number of this arc it could see: at height 30 no pair aligned under either sign, at height 6 (S̃, S̃) 0.12525 and 0.12559, and the leptons a transposed copy. So the verdict is final: NEGATIVE as sealed. W-B3 also shows identity E at the norms exactly, under the flat unitary metric of the Higgs's twist; main checked the step by hand. That metric is the twist bundle's own and is periodic in the Higgs's point, so this arc's one assumption is now a theorem, and P-861 is closed.*
@@ -88,7 +88,7 @@ as in frame C (B1934's law, Y_e ∝ Y_dᵀ). The plain comparison is not a 0/1 p
   The question stays where B1946 left it: frame C aligns only with (S, S), which its own charge rule excludes.
 - **The leptons' transposed copy of the down sector survives the shift.** It is a property of the family of frames, not
   of the Higgs's placement.
-- **The second computation is asked** of the web seat, on its own stage-3 code (M78). Until it is made, the verdict is
+- **The second computation is asked** of the web seat, on its own stage-3 code (M78; made since, harvest row 1979). Until it is made, the verdict is
   provisional.
 
 ## Not established

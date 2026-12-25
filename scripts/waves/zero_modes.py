@@ -282,7 +282,7 @@ def main(argv):
     first = sorted(((r["family"], r["number"]) for r in close), key=lambda b: b not in held)
     rings = [[{"family": b[0], "number": b[1], "turns": x, "waves": count.get(b), "held": b in held} for b, x in c.items()]
              for c in B.circles(q, _FAMILIES, first)]
-    more = {"second setting": SECOND, "bundles": close, "turns are in units of one over": a.level * 3, "circles": rings}
+    more = {"second setting": SECOND, "bundles": close, "turns are in units of one over": B.turn_unit(q), "circles": rings}
     (out / "waves.json").write_text(json.dumps(dict(head, **more), indent=1) + "\n", encoding="utf-8")
     counts = {}
     for r in rows:

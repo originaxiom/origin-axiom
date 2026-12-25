@@ -161,13 +161,13 @@ Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12;
 |---|---|---|---|---|
 | E01 | the tick is an act: exchanging the two records counts as a move (GM5c) | CHOSEN | GENESIS GM5c | B2071 (section 3, row 1), B2074 (section 5) |
 | E02 | a closed history is read as a space | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
-| E03 | it closes along the turn done twice, and two special points stay | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
+| E03 | an odd history closes along the turn done twice, and two special points stay | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
 | E04 | matter is the forms on that space | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
 | E05 | one half of them: the hand is the parity of the degree | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
 | E06 | there are further dimensions, with lengths and a time, in which matter has a spin | CHOSEN | P-917 (done: how many is no longer put in, for E16 and E17; B2075) | B2071 (section 3, row 4), B2074 (section 5) |
-| E07 | one copy: the even half of the exterior algebra of the five, and not both | CHOSEN | | B2071 (section 3, row 5), B2074 (section 5) |
+| E07 | one copy: the even half of the exterior algebra of its index, and not both | CHOSEN | | B2071 (section 3, row 5), B2074 (section 5) |
 | E08 | matter's index is the run's own level | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
-| E09 | the group of the five is gauged | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
+| E09 | the group of its index is gauged | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
 | E10 | matter is the exterior algebra of its index | CHOSEN | P-918 | B2071 (section 3, row 6), B2074 (section 5) |
 | E12 | a history is read up to the half-turn | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
 | E13 | the half-turn does to the five what it does to the places of the level | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
@@ -177,7 +177,7 @@ Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12;
 | E17 | nothing else is there: no further field, of matter or of forms | CHOSEN | P-917, P-921 | B2075 (sections 3, 4), B2078 |
 | three | a whole number: how many copies there are | CHOSEN | | with E14 |
 
-**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving):
+**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving; of two that go out while one comes in, one is traded and one is saved):
 
 | date | choices | whole numbers | out | in | basis |
 |---|---|---|---|---|---|

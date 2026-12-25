@@ -3080,6 +3080,22 @@ def advisory_lines():
     return out
 
 
+def gate_asked_and_in():
+    """main's M169 (Review 100, R100-8; P-885): no row of the law map, the open leads or the point register, no arc's page and no
+    verdict file says that a reading is asked under a card's number when the harvest ledger has the row that answers the card.
+    Four rows of the law map said so for a day (scripts/checks/asked_and_in.py, which says what counts as asked, as answered,
+    and what it cannot see)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("asked_and_in_for_gate", os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "checks", "asked_and_in.py"))   # read at ROOT
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    found = m.problems(ROOT)
+    if found:
+        return False, "; ".join(found[:4]) + (" (+%d)" % (len(found) - 4) if len(found) > 4 else "") + ". Say there that it is in, with the row"
+    return True, "no line says that a reading is asked whose answer has its harvest row"
+
+
 def gate_lock_own_modules():
     """main's M96 (P-885): no arc's lock imports, by bare name, a module of its own folder that another arc also defines.
     In the full suite such an import took the other arc's module: B1968's `import reach` ran B2003's reach, and every
@@ -4131,6 +4147,7 @@ GATES = {
     "plant-ledger": gate_plant_ledger,
     "selection-family": gate_selection_family,
     "public-face": gate_public_face,
+    "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in
 }
 
 

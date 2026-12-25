@@ -1,5 +1,15 @@
 # Changelog
 
+## S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)
+
+- **B2079** (PROVED for the rule; lengths in floating numbers): the closed line's K7 on main. On curved closed histories that keep the three parities each has a fixed length: all equal on a power of a run that turns the cube by a third, two equal on a run that is its own reverse, all different on the others met. Main's own program for all of them, a proof of the rule by hand, and three histories more, since with matter the forms the cube need not be left unturned. P-916 closed.
+- **The builder's M169** (row 2262): R100-1 to R100-7, each with a test that fails on the old tool, and **`scripts/checks/asked_and_in.py`**, the 63rd gate: a row of the law map, the open leads or the register, an arc's page or a verdict file that says a reading is asked under a card's number, when the harvest ledger has the row that answers the card. Thirteen lines mended with their rows, one of them main's of this morning. `docs/PRACTICES.md` has the rule.
+- **The board counted strictly** (agy-002's M144, row 2263): sixteen choices and one whole number stand, with no hidden saving. Three names on it say *an odd history* and *its index.*
+- **M116** (agy-exp, blind): which closed histories can still change their shape (P-922); main's answer under seal. **M146** (agy-002, hostile): B2079. Notes M171, M4.
+- The web seat's A166 (row 2261) had gone in with S309v and is named here: the crease was too quick for a field of the forces that turns round the axis; with E16 none stands.
+- sm2's fourth and fifth tests of the cascade registered (row 2264): the side of the line is fixed, the tick's strength is not.
+- Four pins moved.
+
 ## S309v B2075 READ HOSTILELY (M142); SIX FURTHER DIMENSIONS (B2078); TWO OUT AND TWO IN ON THE BOARD (P-904, P-910, P-917, P-919, P-921) (2026-12-25)
 
 - **B2075** stands in its theorems (agy-002, M142, row 2252). Three sentences are taken back: that the word spin shuts out two dimensions for nothing, that no field of forms can save six, and that the four goes for nothing. **The board:** out S01 (flat fields) and E11 (something charged stands), in E16 (nothing runs along the history) and E17 (nothing else is there); sixteen choices and one number, a trade.

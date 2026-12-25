@@ -73,7 +73,7 @@ IDENT = re.compile(r"\bI-\d+\b")
 ROW = re.compile(r"\bP-\d+\b")
 LAW_ROW = re.compile(r"\b[A-Z][A-Z-]{3,} \d{1,4}\b")
 # ADDED 2026-12-01 (main's M103 point 1): the joints the roadmap counts, read from the scoreboard's own data, so that a
-# joint the scoreboard adds is read with no edit here: the shared block (S01 to S03) and frames A and C (C01 to C09, which
+# joint the scoreboard adds is read with no edit here: the shared block (S01 to S03) and frames A, C and E (C01 to C09, which
 # the hand list above did not read, so a card touching C04 alone decided nothing and its effect named no code). Frame B's
 # codes are left out: B01 to B48 are spelled as the arcs B1 to B48 are named ("B12"), and the roadmap counts no frame B.
 # A scoreboard that cannot be read leaves the hand list as it stood.
@@ -81,6 +81,14 @@ SCOREBOARD_FILE = HERE.parents[1] / "docs" / "total_inputs_scoreboard.json"
 # ADDED 2026-12-25 (main's M164, M166): and frame E, the closed histories (E01 to E14). E10 to E12 are error classes of docs/ERROR_LEDGER.md
 # as well; no card has named one when this was written
 JOINT_FRAMES = ("A", "C", "E")
+
+
+def joint_ranges(joints=None):
+    """"A01 to A12, C01 to C10, ...": the codes as the refusal names them, read from the board, so that a new frame needs no edit here"""
+    by = {}
+    for j in sorted(joints if joints is not None else scoreboard_joints()):
+        by.setdefault(j.rstrip("0123456789"), []).append(j)
+    return ", ".join("%s to %s" % (v[0], v[-1]) if len(v) > 1 else v[0] for _, v in sorted(by.items())) or "S01 to S03, A01 to A12"
 
 
 def scoreboard_joints(path=SCOREBOARD_FILE):
@@ -193,9 +201,8 @@ def touches_problems(fields):
     touches = fields.get("touches", "")
     if touches.strip().lower() == "none" or codes(touches):
         return []
-    return ["touches names no joint or row (the roadmap's rule 4): name a joint of the scoreboard (S01 to S03, A01 to "
-            "A12, C01 to C10), an identification row I-<n>, a register row P-<n>, a law-map row or one of the 19, or "
-            "write none"]
+    return ["touches names no joint or row (the roadmap's rule 4): name a joint of the scoreboard (%s), an identification row I-<n>, "
+            "a register row P-<n>, a law-map row or one of the 19, or write none" % joint_ranges()]
 
 
 # ADDED 2026-12-01 (main's M103 point 1): rule 4 is asked of every card filed after it landed on main, and of no card

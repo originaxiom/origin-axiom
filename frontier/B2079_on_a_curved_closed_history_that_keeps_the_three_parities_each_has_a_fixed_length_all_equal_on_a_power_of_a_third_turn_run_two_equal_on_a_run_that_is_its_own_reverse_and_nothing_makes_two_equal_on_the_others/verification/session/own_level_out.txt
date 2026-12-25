@@ -1,0 +1,18 @@
+odd histories with own level five: 5 (sizes 1 to 9 gone through; the least trace at the last three is above 6)
+   F       trace 1, turns the cube by a third
+   FFF     trace 4, turns the cube by nothing
+   FFFL    trace 6, turns the cube by a quarter
+   FLLL    trace 4, turns the cube by a half
+   FLLLLL  trace 6, turns the cube by a quarter
+of them leave the cube unturned: FFF
+the nine rigid spaces of K7:
+   LLFLLFLLF    trace  36, own level 325  (five divides it)
+   FFFFFFFFF    trace  76, own level 1445  (five divides it)
+   LLFFLFLFF    trace  44, own level 485  (five divides it)
+   LFFLFFFFF    trace  60, own level 901
+   FFFFLLLFLLL  trace  68, own level 1157
+   FFLLFLFLFLL  trace  92, own level 2117
+   FFFFLFLFLFL  trace 140, own level 4901
+   FFFLFLLLFLL  trace  84, own level 1765  (five divides it)
+   FFFLLFLLLFL  trace  84, own level 1765  (five divides it)
+of the nine with own level five: 0

@@ -283,7 +283,8 @@ SEATS = [
 # ---------------------------------------------------------------- git helpers
 def _git(*args, timeout=60):
     try:
-        r = subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, timeout=timeout)
+        # core.quotepath=off: a name with other letters comes as it is written (Review 100, R100-1)
+        r = subprocess.run(["git", "-C", str(ROOT), "-c", "core.quotepath=off", *args], capture_output=True, text=True, timeout=timeout)
         return r.returncode, r.stdout
     except Exception as exc:  # git absent / timeout: soft
         return 1, str(exc)
@@ -754,8 +755,8 @@ def _blobs(ref, paths):
     """{path: blob} of the paths that `ref` holds"""
     out, paths = {}, sorted(paths)
     for i in range(0, len(paths), 200):
-        rc, text = _git("ls-tree", "-r", ref, "--", *paths[i:i + 200])
-        for line in text.splitlines() if rc == 0 else []:
+        rc, text = _git("ls-tree", "-r", "-z", ref, "--", *paths[i:i + 200])
+        for line in filter(None, text.split("\0")) if rc == 0 else []:
             meta, _, name = line.partition("\t")
             out[name] = meta.split()[2]
     return out

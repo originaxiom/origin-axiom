@@ -10047,14 +10047,14 @@ Opened in time, at the 28th landing since Review 99's anchor `9eab2b95f`.
 - 62 gates, each named by a test; no seal of the window with a defect; no hit for a claim of outside verification in 5170 added lines.
 
 ### Action items (Review 100)
-- [ ] R100-1: absence_sweep.py and harvest_debt._blobs list a tree without core.quotepath=off, so a file name with other letters is not found (owner: the builder, then cc to land; source: B2077, reader A)
-- [ ] R100-2: absence_sweep.py's control "finds a filename hit" passes on the script's own text (owner: the builder, then cc to land; source: B2077, reader A)
-- [ ] R100-3: zero_modes.py gives the unit of the turns as three times the level where bundles.py has the level itself, when three divides it (owner: the builder, then cc to land; source: B2077, reader A)
-- [ ] R100-4: inputs_scoreboard.py: nine defects told of and eight planted; same_as looked up in the wrong frame; a basis found by a part of its name; and a line of the scoreboard's source that F7 overtook (owner: the builder, then cc to land; source: B2077, reader A)
-- [ ] R100-5: queue/README.md and card_form.py's refusal do not name frame E's codes (owner: the builder, then cc to land; source: B2077, reader A)
-- [ ] R100-6: landing_tests.py leaves out .github with .git (owner: the builder, then cc to land; source: B2077, reader A)
-- [ ] R100-7: the board's page says of a trade what its code does not; the code is right (owner: the builder, then cc to land; source: B2077, reader A)
-- [ ] R100-8: a gate for a line that says a reading is asked when the harvest has a row for that card (owner: the builder, then cc to land; source: B2077, reader B)
+- [x] R100-1: [done: the builder's M169, landed at S309w, 2026-12-25] absence_sweep.py and harvest_debt._blobs list a tree without core.quotepath=off, so a file name with other letters is not found (owner: the builder, then cc to land; source: B2077, reader A)
+- [x] R100-2: [done: the builder's M169, landed at S309w, 2026-12-25] absence_sweep.py's control "finds a filename hit" passes on the script's own text (owner: the builder, then cc to land; source: B2077, reader A)
+- [x] R100-3: [done: the builder's M169, landed at S309w, 2026-12-25] zero_modes.py gives the unit of the turns as three times the level where bundles.py has the level itself, when three divides it (owner: the builder, then cc to land; source: B2077, reader A)
+- [x] R100-4: [done: the builder's M169, landed at S309w, 2026-12-25] inputs_scoreboard.py: nine defects told of and eight planted; same_as looked up in the wrong frame; a basis found by a part of its name; and a line of the scoreboard's source that F7 overtook (owner: the builder, then cc to land; source: B2077, reader A)
+- [x] R100-5: [done: the builder's M169, landed at S309w, 2026-12-25] queue/README.md and card_form.py's refusal do not name frame E's codes (owner: the builder, then cc to land; source: B2077, reader A)
+- [x] R100-6: [done: the builder's M169, landed at S309w, 2026-12-25] landing_tests.py leaves out .github with .git (owner: the builder, then cc to land; source: B2077, reader A)
+- [x] R100-7: [done: the builder's M169, landed at S309w, 2026-12-25] the board's page says of a trade what its code does not; the code is right (owner: the builder, then cc to land; source: B2077, reader A)
+- [x] R100-8: [done: the builder's M169, landed at S309w, 2026-12-25] a gate for a line that says a reading is asked when the harvest has a row for that card (owner: the builder, then cc to land; source: B2077, reader B)
 - [x] R100-9: main's corrections to its own record, forty-four, each at its place (owner: cc; source: B2077, readers A to D and the second reader of C)
 
 **anchor-commit: `90764171f`**

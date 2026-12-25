@@ -1,0 +1,17 @@
+LLFLLFLLF     9 adds, trace  36, own level  325, equal by the word: all three
+FFFFFFFFF     9 adds, trace  76, own level 1445, equal by the word: all three
+LLFFLFLFF     9 adds, trace  44, own level  485, equal by the word: two
+LFFLFFFFF     9 adds, trace  60, own level  901, equal by the word: two
+FFFFLLLFLLL  11 adds, trace  68, own level 1157, equal by the word: two
+FFLLFLFLFLL  11 adds, trace  92, own level 2117, equal by the word: two
+FFFFLFLFLFL  11 adds, trace 140, own level 4901, equal by the word: two
+FFFLFLLLFLL  11 adds, trace  84, own level 1765, equal by the word: none
+FFFLLFLLLFL  11 adds, trace  84, own level 1765, equal by the word: none
+odd runs by adds, and what the word says of each:
+   3 adds; that keep each parity   1: all three alike on 1, two on 0, none on 0;   that leave the cube unturned as well   1: all three alike on 1, two on 0, none on 0
+   5 adds; that keep each parity   1: all three alike on 0, two on 1, none on 0;   that leave the cube unturned as well   0: all three alike on 0, two on 0, none on 0
+   7 adds; that keep each parity   3: all three alike on 0, two on 3, none on 0;   that leave the cube unturned as well   1: all three alike on 0, two on 1, none on 0
+   9 adds; that keep each parity  11: all three alike on 2, two on 3, none on 6;   that leave the cube unturned as well   4: all three alike on 2, two on 2, none on 0
+  11 adds; that keep each parity  31: all three alike on 0, two on 11, none on 20;   that leave the cube unturned as well   7: all three alike on 0, two on 5, none on 2
+  13 adds; that keep each parity 105: all three alike on 0, two on 21, none on 84;   that leave the cube unturned as well  28: all three alike on 0, two on 8, none on 20
+the unturned ones up to 11 adds that are not among the nine: LLLLFFF LLLLLLLLFFF LLLLFLLLLFF

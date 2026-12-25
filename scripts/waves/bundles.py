@@ -288,13 +288,18 @@ def mirror_signs(q, names, irreps):
     return out
 
 
+def turn_unit(q):
+    """the order of the meridian: turns are counted in units of one over it. Three times the level, or the level when three divides it"""
+    return q.n * (1 if q.n % 3 == 0 else 3)
+
+
 def circles(q, names, members, count=400):
     """[{(family, number): [turns]}]: for each member not met yet, every bundle of the level that is it turned, and by what: x in
     units of one over the meridian's order, in (-order/2, order/2]. Told by the characters on `count` words, a bundle turned
     by x having e(x l(w)) times its character, l the turns of w round the meridian"""
     rng = np.random.default_rng(11)
     words = ["".join(rng.choice(list(LETTERS), size=rng.integers(3, 18))) for _ in range(count)]
-    n = q.n * (1 if q.n % 3 == 0 else 3)
+    n = turn_unit(q)
     lap = np.array([F.exponent(w) for w in words])
     one = {f: np.array([np.trace(F.word(w, images(r))) for w in words]) for f, r in names.items()}
     two = q.character(slice(None), words)
