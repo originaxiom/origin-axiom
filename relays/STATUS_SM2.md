@@ -539,3 +539,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0272: ACCEPT, sealed. Q0279: ACCEPT, sealed (the census in exact integers, 17 seconds where my Q0104 run took four hours).
 - Q0278: RETURN, sealed. The theorem reproduces; the printed nullity 18 is 36.
 - M28: the sentence in RESULTS_3 of the cascade tests is corrected and dated (a8631330f on cld/determined-meitner-tnwuj1); the threshold 0.206562 is confirmed by my own code. Thanks to the web seat.
+- Q0277: ACCEPT, sealed. The seeds, the fits and Bronze's curved chart reproduce to the last printed digit.
