@@ -402,7 +402,9 @@ def view_readme_state(arcs):
     n_open = sum(1 for d in disp if d.startswith(("QUEUED", "LEAD", "OWNER")))
     n_closed = sum(1 for d in disp if d.startswith(("DONE", "DECLINED")))
     rv = rd("docs/progress/REVIEWS.md")
-    heads = list(re.finditer(r"(?m)^# Review (\d+) \((\d{4}-\d{2}-\d{2})\)", rv))
+    # 2026-12-25 (the web seat's letter on P-653, 2026-11-25): since Review 82 the headings read "## Review N (entered DATE; BNNNN)", and a review that
+    # is only opened has one of its own; the old pattern stopped at Review 81 and the front door said so for six weeks
+    heads = list(re.finditer(r"(?m)^#{1,2} Review (\d+) \((?:entered )?(\d{4}-\d{2}-\d{2})[);]", rv))
     anchor = re.search(r"anchor-commit: `?([0-9a-f]{7,40})`?", rv[heads[-1].end():]) if heads else None
     land = next((l[3:].strip() for l in rd("CHANGELOG.md").splitlines() if l.startswith("## S")), "")
     # 2026-11-13 (C14, patch 5): the line gives the landing's day and where its entry stands, and not the heading's

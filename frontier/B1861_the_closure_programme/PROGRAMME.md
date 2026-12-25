@@ -6,8 +6,8 @@ that still needs a path is in no package, or if the order of work ignores a depe
 
 ## 1. The state, in numbers
 
-- **135 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 135 are in a package.**
-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 82 debts (C0) and the map's own eleven groupings.
+- **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
+  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 81 debts (C0) and the map's own eleven groupings.
 - **43 packages** in 8 waves: not started 23, started 19, done 1.
 - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
 - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
@@ -25,7 +25,7 @@ The work order keeps three statuses apart. Each is read here from the packages' 
 | M3 | **the predictions are ready for comparison** | every package of C5 is closed: the certificate, the upstream audit, the sealed card, the independent challenge | 4 | 0 |
 
 **Met at this build: none.**
-The coverage check of M1 passes at this build (135 of 135). M1 stays open while the map is rebuilt by hand and while the lanes'
+The coverage check of M1 passes at this build (136 of 136). M1 stays open while the map is rebuilt by hand and while the lanes'
 proofs stand in it at headline level only (WP-0.6).
 
 ## 3. The input budget
@@ -322,7 +322,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The question:** Does a banked structural result rest on a seat's word?
 - **The first step:** the register's ranked debts of this class.
 - **Closed when:** the class is empty.
-- **Debts (15):** P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-646, P-698, P-781.
+- **Debts (14):** P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-698, P-781.
 
 **WP-0.5 — A green full suite on a fresh clone** (DERIVE; STARTED; owner: main)
 
@@ -553,7 +553,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The first step:** the lanes' native stationary family, read in full and re-derived; against main's negatives (the object's action is linear; its transition has no scale).
 - **Closed when:** a derived source or stationary family verified on main; or the gap stays, named.
 - **Needs:** WP-2.1, WP-2.2.
-- **Nodes (6):** G:GAP3, G:GAP5, A:A08, A:A10, FL:12, FL:05.
+- **Nodes (7):** G:GAP3, G:GAP5, A:A08, A:A10, FL:12, FL:05, FL:28.
 - **Stated about:** thread 2, weave 2.
 - **Missing dependencies it works on:** X:SOURCE.
 - **Register:** P-749 (QUEUED).
@@ -762,7 +762,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 | 8 conditional model | 20 | WP-1.2 (1), WP-1.8 (1), WP-2.1 (1), WP-2.2 (5), WP-2.3 (1), WP-3.1 (3), WP-3.2 (1), WP-3.3 (6), WP-4.1 (1) |
 | 9 gravity | 1 | WP-4.5 (1) |
 | 11 predictions | 2 | WP-4.6 (2) |
-| 12 framing | 26 | WP-0.12 (1), WP-1.4 (1), WP-1.5 (3), WP-1.7 (3), WP-2.1 (1), WP-2.3 (1), WP-2.5 (2), WP-3.4 (2), WP-4.1 (1), WP-4.3 (2), WP-4.4 (9) |
+| 12 framing | 27 | WP-0.12 (1), WP-1.4 (1), WP-1.5 (3), WP-1.7 (3), WP-2.1 (1), WP-2.3 (1), WP-2.5 (3), WP-3.4 (2), WP-4.1 (1), WP-4.3 (2), WP-4.4 (9) |
 | 13 duties | 14 | WP-1.5 (1), WP-1.7 (1), WP-2.1 (1), WP-2.3 (1), WP-3.2 (1), WP-3.3 (2), WP-3.4 (2), WP-3.5 (2), WP-4.5 (1), WP-5.3 (1), WP-5.4 (1) |
 
 ### The map's missing dependencies
@@ -846,7 +846,7 @@ feeds every row.
 | WP-0.1 False or stale statements in foundation and front documents | 16: P-092, P-138, P-318, P-319, P-320, P-374, P-426, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827 |
 | WP-0.2 Debts that bear on current work | 22: P-355, P-384, P-446, P-448, P-516, P-517, P-524, P-542, P-557, P-586, P-596, P-597, P-610, P-687, P-688, P-786, P-852, P-864, P-865, P-869, P-875, P-876 |
 | WP-0.3 Checks that cannot fail, instruments and seal claims | 14: P-233, P-239, P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-670, P-808, P-811, P-817, P-821 |
-| WP-0.4 Unverified premises and seat results under banked results | 15: P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-646, P-698, P-781 |
+| WP-0.4 Unverified premises and seat results under banked results | 14: P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-698, P-781 |
 | WP-0.5 A green full suite on a fresh clone | 1: P-810 |
 | WP-0.6 The map kept current and complete | 1: P-253 |
 | WP-0.7 Enforcement that enforces | 8: P-757, P-772, P-777, P-806, P-812, P-816, P-820, P-881 |

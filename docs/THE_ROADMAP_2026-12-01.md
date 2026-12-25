@@ -63,7 +63,7 @@ class of admissible actions and readouts.
 | 5. The joint audit, the scale first: for frame C at one point, the depth (B1945, under B1992's type constraint); for frame C on the whole, the measure C01, which plays the depth's part there (a conjecture; C09, the tree-level scale, is another joint). For each joint, the candidate principle and what it would remove. The curved cusp is one arena (agy-exp), with S01 and A08 counted removed only if no other choice replaces them; with it, the untuned critical-point census across the fundamental domain (agy offers) | a computation or proof per joint | main, the agy seats, chat1 as hostile reader | after 1 and 2 |
 | 6. The floor of irreducible bits: the switches realized in one common registered system and shown independent modulo its joint automorphisms, by countermodels, over a stated class of principles | a proof | agy-exp, the physical seat; chat1 states the class | after 5 |
 | 7. The dimension gate: where the fourth dimension comes from, or a proved obstruction | a proof | the physical seat, agy-exp; chat1 as cold reader | after 3 |
-| 8. Milestone 1 written and cold-read; then, only if a card survives steps 3 to 5 and beats the null, the fork under P-709 and P-852 | writing; the author | main, the author | last |
+| 8. Milestone 1 written and cold-read; then, only if a card survives steps 3 to 5 and beats the null, the fork under P-709 and P-852 | writing; the author | main, the author | last; *the comparison of a surviving card was brought forward by the author's ruling of 2026-12-23 (P-887; the path, item 6)* |
 
 ## 5. Disagreements left open, and what settles each
 

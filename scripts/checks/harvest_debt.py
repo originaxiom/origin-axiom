@@ -257,6 +257,10 @@ SEATS = [
     # never listed it here; the lane survey (test_b1426) had been saying so
     dict(key="sm2own", label="sm2 outside its banking (on cld/determined-meitner-tnwuj1)",
          branch="determined-meitner-tnwuj1", remotes=("origin",), cell=("sm2 (outside its banking)",)),
+    # ADDED 2026-12-25 (S309l; found by main's listener twenty minutes after its first push): a session the author started that day outside
+    # the listener's loop, cut from main at 6630d7274; it calls itself cld-fermat in its status file, and has a page from this landing on
+    dict(key="fermat", label="the closed line (on cld/intelligent-fermat-4en5k8)",
+         branch="intelligent-fermat-4en5k8", remotes=("origin",), cell=("the closed line",)),
     # NOTED 2026-11-18 (the web seat's W-H1, G3; P-865): the branches `review-82/read` and `review-83/read` are not listed
     # here, by decision and not by oversight.  They are main's own reading copies, cut by main at a review's opening with
     # planted faults and never written to by a seat; a later push to either would be main's own act, recorded in that

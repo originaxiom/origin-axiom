@@ -368,6 +368,8 @@ His words are private: if he tells you something, enter it in plain words and da
 
 ## Your cards
 
+*(2026-12-25: this table and the list after it are weeks old. The newest message above says how things stand.)*
+
 | card | what | state |
 |---|---|---|
 | the 23 routed cards | V1 abstains under D8 | yours, in queue order |

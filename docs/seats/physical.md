@@ -890,6 +890,8 @@ Then commit your status file and your first card, and push. You need ask the own
 
 ## Your cards
 
+*(2026-12-25: this table and the list after it are weeks old. The newest message above says how things stand.)*
+
 | card | what | state |
 |---|---|---|
 | P-C1 | the end law (WP-2.3) | yours to propose |

@@ -152,7 +152,7 @@ P("WP-2.5", "C2", "The source and the dynamics",
   "Does the same action give a potential, a breaking or a source that fixes anything?", "DERIVE",
   "the lanes' native stationary family, read in full and re-derived; against main's negatives (the object's action is linear; its transition has no scale)",
   "a derived source or stationary family verified on main; or the gap stays, named", "the physical lane; main", ["WP-2.1", "WP-2.2"], "NOT STARTED",
-  ["P-749"], ["G:GAP3", "G:GAP5", "A:A08", "A:A10", "FL:12", "FL:05"])
+  ["P-749"], ["G:GAP3", "G:GAP5", "A:A08", "A:A10", "FL:12", "FL:05", "FL:28"])
 
 # ---------------------------------------------------------------- C3
 P("WP-3.1", "C3", "The kernel theorem, on main",

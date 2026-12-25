@@ -10,7 +10,9 @@
  "rests_on_seat": [],
  "cites_seat": [
   "the web seat, whose question it is (A156, P-906)",
-  "agy-002's M134, point 1 (harvest row 2224), whose price section 3 names"
+  "agy-002's M134, point 1 (harvest row 2224), whose price section 3 names",
+  "agy-002's hostile reading (M136, harvest row 2233; expectations committed first): the theorem stands, the reading is withdrawn",
+  "the web seat's A163 (row 2234): the lengths come with the history"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -21,6 +23,6 @@
   "reach": "class",
   "hypotheses": "linear, first order, finitely many components, irreducible; the general theorem (any order) is classical and cited, not used"
  },
- "claim_one_line": "THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straight lines, no sense, an irreducible field of tensors has a linear law of first order that every change of names leaves as it is, a consistency condition on the changes of second order, just if it is a form of a degree below the dimension, and then the law takes its differences; so a wave with spin has to be given lengths, a direction a rule for carrying it, and forms nothing; the moves alone, being linear, do not force forms (P-906); that a history has nothing given on it is a premise in the place of B2071's, one for one.",
+ "claim_one_line": "THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straight lines, no sense, an irreducible field of tensors has a linear law of first order that every change of names leaves as it is, a consistency condition on the changes of second order, just if it is a form of a degree below the dimension, and then the law takes its differences; so a wave with spin has to be given lengths, a direction a rule for carrying it, and forms nothing; the moves alone, being linear, do not force forms (P-906); it is no reason why matter should be the forms, since a closed history brings lengths of its own and the theorem allows one degree at a time (read hostilely, M136; the web seat's A163).",
  "weave_or_thread": "weave (every space of dimension two or more, no history picked)"
 }

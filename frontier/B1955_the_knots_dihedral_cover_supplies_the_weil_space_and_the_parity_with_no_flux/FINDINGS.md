@@ -1,4 +1,4 @@
-# B1955 — The knot's dihedral cover supplies the Weil space and the parity with no flux; the frame does not see the Weil class, and the object carries both; the up coupling as the top wedge is invariant at level 5
+# B1955 — The knot's dihedral cover supplies the Weil space and the parity with no flux; the frame does not see the Weil class [in what is linear in its lines; corrected 2026-12-25], and the object carries both; the up coupling as the top wedge is invariant at level 5
 
 **Verdict: PROVED** (the computed statements; finite group theory computed in floating point, each identity to 1e-12 or better *[corrected 2026-11-18, Review 84: the page said "exact group theory"]*, SnapPy for the covers' homology; the web seat's W-A3
 recomputed on main's own code, with the facts main found first). Main, 2026-11-17. What it means for the count of
@@ -61,13 +61,14 @@ too strong.)*
 - **The frame's lines cannot tell the classes apart.** In both classes ∣tr ρ(g)∣² is the number of points of 𝔽₅² that g
   fixes, on all 120 elements. So End(W) is the permutation representation on 𝔽₅² in either class. B1953's statement that
   the operator transforms by B1951's representation therefore fixes an identification of the labels, not a class.
+- *[CORRECTED 2026-12-25, the web seat's W-P1b, computed again by main (`web_wp1b_check.py` in B1953's verification): "does not see" is true of everything linear in the lines, and not of what is built from products of them: B1953's two Gramians tell the classes apart.]*
 - **The knot's discriminant form gives one class.** From the Seifert matrix, q = x²/5, a residue, of signature 0.
 - **The act, read on the cover, gives the other.** With the cover's own pairing of shifts and clocks, the unit shear
   on the labels is implemented by diag ψ(cx²) with c = 2 or 3, a non-residue. The act's unipotent part is such a shear.
   That is B1951's class, 2x²/5, which is also the class of SU(5) at level one and of the flux-5 modes.
 - **So the object carries both forms on the shift group, and the class is a choice.** The two differ by the factor 2
   between a quadratic form and its bilinear form. B1951's split, commutant and hypercharges are the same in both;
-  only the T-phases on the 3 differ, 0, 2/5, 3/5 against 0, 1/5, 4/5.
+  only the T-phases on the 3 differ, 0, 2/5, 3/5 against 0, 1/5, 4/5. *[And on the 2: 2/5, 3/5 against 1/5, 4/5; W-P1b, 2026-12-25.]*
 
 **3. The up coupling, wedged to the top degree, is invariant at level 5.**
 - Two fields in Λ² and the Higgs in Λ¹ wedge to Λ⁵, which transforms by the determinant, and the determinant is 1 on

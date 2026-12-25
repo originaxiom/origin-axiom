@@ -25,8 +25,11 @@ def test_the_state_block_agrees_with_a_recount():
     assert "`GENESIS.md` (v%s)" % v in b
     verdicts = [json.loads(p.read_text(encoding="utf-8")).get("verdict") for p in (ROOT / "frontier").glob("B*/arc_verdict.json")]
     assert re.search(r"\| arcs with a verdict \| \d+: %d PROVED, %d NEGATIVE," % (verdicts.count("PROVED"), verdicts.count("NEGATIVE")), b), b
-    last = re.findall(r"(?m)^# Review (\d+) \(", (ROOT / "docs" / "progress" / "REVIEWS.md").read_text(encoding="utf-8"))[-1]
-    assert "| the last review | Review %s (" % last in b
+    # CHANGED 2026-12-25: this counted with the generator's own pattern, so the two were wrong together from Review 82 to 99. It asks now for the
+    # highest number under any heading of a review that was entered, however the heading is written
+    heads = [l for l in (ROOT / "docs" / "progress" / "REVIEWS.md").read_text(encoding="utf-8").splitlines() if l.startswith("#") and "opened" not in l and "Action items" not in l]
+    last = max(int(m.group(1)) for m in (re.search(r"\bReview (\d+)\b", l) for l in heads) if m); assert last >= 99
+    assert "| the last review | Review %d (" % last in b
 
 
 def test_every_link_resolves():

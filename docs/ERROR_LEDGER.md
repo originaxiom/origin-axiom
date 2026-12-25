@@ -340,3 +340,11 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *Now and then run the tests where only what is tracked exists.*
 
 - **Two cards under one heading (main's own; the builder, and main's run).** agy-002's page had no M132 and no M135, each being the second card of a note. Both have their headings now, and the two tests that hold the numbering are in every landing's list.
+
+- **Filed, and not read (main's own, 2026-12-25).** Twelve letters of the web seat had stood in the ledgers for a month as received, registered by name, or read by their summary. Read at source in one hour, they held: five false sentences in four of main's arcs, a theorem row with another statement's text, a front door that had named the wrong last review for six weeks, and a trigger of our own that nobody had looked at.
+  *A letter registered by its title is not read. When a row says "owed at source", it names the day.*
+
+- **A test that copied the pattern it was to test (main's own; found through the web seat's cold reader).** The README's generator could not read the headings of the reviews after the 81st, and the test counted with the same pattern, so both said 81 up to Review 99. *A recount goes another way than the count.*
+
+- **A theorem made into a reason (main's own, 2026-12-25; agy-002's M136, the web seat's A163).** B2072 proves what can be written on a space with nothing on it, and its section 3 took that for the reason why matter is the forms. But a closed history has lengths of its own, which main had proved a few hours before, and the theorem gives one degree and not all of them. The author had been told of the reason before the hostile reading was in, and without the word that it was missing.
+  *What holds where nothing is given says nothing of a place where something is there. And a result goes to the author with both readings in, or with the word that one is missing: the fifth time.*

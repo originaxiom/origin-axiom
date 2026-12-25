@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (148) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 780 arcs.**
+**POOL = declared-law (149) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 781 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -657,7 +657,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1825` | NEGATIVE | S | | THE NINE FROM ONE ADDRESS (THE FINAL ATTACK's Step B, P-495; sealed fa25925fc; NEGATIVE as sealed: NO SUPPORT): within the refined census's reach (266 lines of orders 1-1… |
 | `B1829` | PROVED | S | | GENESIS v1.61 (the owner's ruling on P-577, 2026-11-03, 'agreed' to the owner's own tiered-bar proposal as main assessed it): where the joint look count applies, level 1 … |
 
-## UNASSIGNED — needs an editorial call (174)
+## UNASSIGNED — needs an editorial call (175)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -681,6 +681,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2065` | PROVED | L | | ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) … |
 | `B2067` | PROVED | L | | THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still th… |
 | `B2068` | PROVED | L | | EXACTLY TWO CLOSED ODD HISTORIES ARE FLAT (PROVED; by hand; data-free; the SM seat's): the tick with an axis of order three and the tick done three times with none; a fla… |
+| `B2073` | PROVED | L | | ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds … |
 | `B875` | PROVED | V | | The solo seat's TRIALITY-TILING THEOREM verified on this seat's fully independent build, three legs in one reproducer: (1) skeleton at 30 digits -- kernels (46,46,46) at … |
 | `B1336` | NEGATIVE | V | | I-26'S UNTOUCHED HALF PAID, AND THE ANSWER IS ABELIAN OR NOTHING. The identification ledger records that naming the surviving gauge group -- the centralizer of rho(pi_1) … |
 | `B24` | NEGATIVE | S | | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived.… |

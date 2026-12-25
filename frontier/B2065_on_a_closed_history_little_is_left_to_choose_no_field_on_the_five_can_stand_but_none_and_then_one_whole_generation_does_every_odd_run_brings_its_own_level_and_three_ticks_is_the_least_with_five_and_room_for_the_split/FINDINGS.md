@@ -46,6 +46,8 @@ the three plus signs, a cubic anomaly; with four with -8 x_1. *So only no field 
 Take any doublet of the two records in SU(2) that the run keeps, at any phase, on a space closed with the least axis. **It has a hand just if it is the undisturbed state at the quarter, or at the quarter's mirror.** For the hand is counted where l is -1 on the state; in SU(2) that is l = -1, and the common point is the only state with it (B2064, section 7). And of the phases that close, only 1/4 and 3/4 have a hand (`verification/closed_and_still.py` and B2064's `two_closings.py`; for a third of a turn the odd
 twelfths close, and only those two of them have one).
 
+*Sharper, and for matter of any size (the web seat's A163, row 2234): the net hand is that of the part on which l = -1. Where l is 1 the two special points cancel, and on the rest T turns the parts into one another and is silent. So the hand does not need l to be a number, only a part on which it is -1.*
+
 So "the undisturbed state" and "no extra sign" (three choices in B2064's count) can be said in one: *the doublet has a hand.* It is a trade, the SM seat says, and not a gift: put in the one and the other comes out.
 
 *What "in SU(2)" leaves out (M127, point 2):* doublets that are not unitary, where a trace of -2 does not make l = -1; states of more than two dimensions; and doublets of U(2), the undisturbed state with a phase on each record, of which a run may keep some. That last one is a question of its own (P-911).
@@ -93,7 +95,7 @@ B2064 counted seventeen choices of yes or no and three whole numbers. Row by row
 | 2, the closed space | 3 | 3 | "the least axis" stands where "an axis or none" stood; a longer axis would be a number |
 | 3, the state | 4 | 4 | (2 for whoever puts in that the doublet has a hand, instead of the state and its two signs) |
 | 6, the five | 3, and the number five | 3 | that the index is the run's own level is one of the three; the number then comes with the run |
-| 7, the field on the five is still | 1 | **0** | follows from rows 2 and 6 *(for matter in one version, as everywhere on this page; P-914)* |
+| 7, the field on the five is still (a third blind answer, 2026-12-25: harvest row 2231) | 1 | **0** | follows from rows 2 and 6 *(for matter in one version, as everywhere on this page; P-914)* |
 | the others | 6, and the numbers four and three | the same | |
 
 **Sixteen, and the whole numbers four and three.** *(With matter said to be the forms: fourteen, B2071.)* *Mended after M127: this said fourteen, which is what is left if the hand is put in. But the hand is what the line wants to get out, and a trade is not a saving.* Picking a history would not lower this: with three ticks "the least axis" goes, the pick of one history out of endlessly many comes in, and that the matter's index is the run's own level still has to be said. No run is chosen here.

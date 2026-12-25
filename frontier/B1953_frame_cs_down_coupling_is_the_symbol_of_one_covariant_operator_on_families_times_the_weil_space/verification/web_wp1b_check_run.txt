@@ -1,0 +1,9 @@
+each class moves the 24 labels linearly, with no phase: {1: [[[1, 0], [2, 1]], [[0, 3], [3, 0]]], 2: [[[1, 0], [4, 1]], [[0, 4], [1, 0]]]}
+class a = 1 carries the frame along with 4 labellings, determinants [2, 3]: [[[1, 0], [0, 3]], [[2, 0], [0, 1]], [[3, 0], [0, 4]], [[4, 0], [0, 2]]]
+class a = 2 carries the frame along with 4 labellings, determinants [1, 4]: [[[1, 0], [0, 1]], [[2, 0], [0, 2]], [[3, 0], [0, 3]], [[4, 0], [0, 4]]]
+the line's twin, v -> 2 v, has determinant 4, a square: it is a labelling of class 2: True ; of class 1: False
+Gramian over the 3: the same for all labellings of one class to 2e-13; between the classes the largest entry differs by 253.5; ratios of eigenvalues, class 2 (0.3261, 0.5886), class 1 (0.4558, 0.8976)
+Gramian over the 2: the same for all labellings of one class to 3e-14; between the classes the largest entry differs by 253.5; ratios of eigenvalues, class 2 (0.3768, 0.8051), class 1 (0.3346, 0.7167)
+their sum is the same in both: True
+class a = 1: the exponents of T on the three even functions [0, 1, 4], on the two odd ones [1, 4]
+class a = 2: the exponents of T on the three even functions [0, 2, 3], on the two odd ones [2, 3]

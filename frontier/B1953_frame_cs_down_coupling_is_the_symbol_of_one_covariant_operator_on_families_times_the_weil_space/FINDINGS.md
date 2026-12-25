@@ -72,7 +72,7 @@ At τ₀ = 0.13 + 1.7i and at 0.31 + 1.2i, with the end at −1/τ carried by it
 - **The phase table is forced.** Any table that works must absorb the phases of § 2 under both generators. The modular
   group moves the 24 points transitively, so the table is unique up to one constant, given that it is even like Y.
 - **Scaling the labels** (D(cw) for c = 2, 3, 4) gives covariant operators too, with the same two Gramians. So the two
-  Weil classes are not told apart by these read-outs.
+  Weil classes are not told apart by these read-outs. *[CORRECTED 2026-12-25, the web seat's W-P1b, computed again by main (`web_wp1b_check.py` in B1953's verification): the first sentence holds and the second does not follow. The scalings have square determinants and are all labellings of one and the same class. The other class asks for labellings of non-square determinant, and with them the two Gramians come out different; only their sum is the same.]*
 - **The phased sum is the operator's component along hypercharge:** tr_W(O · 6Y) = −(5/2) Σ ζ^(−ab) Y(τ, w). It is
   also twice the trace of O₃, and minus twice the trace of O₂.
   - **Corrected 2026-11-17** (the physical lane's finding MAIN-01, its delivery 8d5c91032): this line said "the
@@ -119,7 +119,7 @@ Ratios σ₂/σ₁ and σ₃/σ₁ (for Gramians, of the square roots of the eig
 
 - **"Transforms by B1951's Weil representation" fixes an identification of the labels, not a class.** The frame's lines
   have the trace signature of End(W), which is the same in both Weil classes. With the other identification of the
-  labels the same operator transforms by the other class.
+  labels the same operator transforms by the other class. *[CORRECTED 2026-12-25, the web seat's W-P1b, computed again by main (`web_wp1b_check.py` in B1953's verification): not the same operator. Each class carries an operator along with its own labelling, and the two operators differ.]*
 - **The up sector's specification is answered.** As two fields of degree 2 and the Higgs of degree 1 wedged to the top
   degree, the up coupling is an invariant at level 5, since both classes have determinant 1. Frame C's 25th roots come
   from putting each field's charge into its theta characteristic. The two constructions are not yet joined.

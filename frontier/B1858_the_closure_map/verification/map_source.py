@@ -461,7 +461,7 @@ MEMBERS = {
     "X:PARENT": ["E:L02", "MC:HYP", "MC:UNIQ", "MC:REACH"],
     "X:SCALE": ["SC:UNIT", "SC:RATIO", "SC:R2", "SC:R4", "SC:CARD", "MC:CS0", "E:L04", "A:A12", "FL:13", "FL:21"],
     "X:SELECT": ["G:FK9", "G:GAP4", "G:SE1", "G:XGEN-PHYS", "E:L07", "E:Q3", "A:A02", "A:A03", "A:A04", "A:A11", "FL:07", "FL:08", "FL:18"],
-    "X:SOURCE": ["G:GAP3", "G:GAP5", "T:NO-PLACE", "CO:S3", "W:NOVAL", "A:A08", "A:A10", "FL:05", "FL:06", "FL:12"],
+    "X:SOURCE": ["G:GAP3", "G:GAP5", "T:NO-PLACE", "CO:S3", "W:NOVAL", "A:A08", "A:A10", "FL:05", "FL:06", "FL:12", "FL:28"],
     "X:FLAT": ["S:S01", "G:GAP6", "FL:02"],
     "X:GRAVITY": ["GR:ACTION", "GR:3PLUS1"],
     "X:WEIGHT": ["W:LAW", "W:MEASURE", "W:WALK", "W:CLOCK", "W:FLAT-SUM", "W:NO-ATOM", "W:DRAW", "G:XGEN-PHYS", "T:POINT-WEIGHT", "T:MINIM", "FL:27"],

@@ -23,7 +23,9 @@ import sys
 import numpy as np
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import flow as F  # noqa: E402
+import importlib.util  # noqa: E402
+_s = importlib.util.spec_from_file_location("waves_flow", pathlib.Path(__file__).resolve().parent / "flow.py")   # by its path: a bare `import flow` was answered by
+F = importlib.util.module_from_spec(_s); _s.loader.exec_module(F)                                                   # another arc's flow.py, and then no test at all could be collected (2026-12-25)
 
 LETTERS = "abAB"
 RELATION = ("aBAba", "baBAb")                       # the figure-eight's one relation, in these generators

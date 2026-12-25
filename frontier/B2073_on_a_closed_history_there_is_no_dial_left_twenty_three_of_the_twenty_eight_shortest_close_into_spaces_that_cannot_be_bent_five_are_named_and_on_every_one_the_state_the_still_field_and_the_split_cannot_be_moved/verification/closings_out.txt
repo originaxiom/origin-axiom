@@ -1,0 +1,45 @@
+odd runs of up to eight adds: 42 ; by the turn of the cube: {1: 5, 2: 25, 3: 12}
+   every positive one: swaps between adds (1, 2, 2)          axis 3  volume found 8.23052
+   every positive one: swaps between adds (1, 1, 1, 1, 1)    axis 3  volume found 9.41095
+   every positive one: swaps between adds (2, 2, 2)          axis 2  volume found 9.41584
+   every positive one: swaps between adds (1, 1, 1, 1, 2)    axis 2  volume found 10.07178
+   every positive one: swaps between adds (2, 2, 3)          axis 3  volume found 11.3602
+   every positive one: swaps between adds (1, 1, 1, 1, 3)    axis 3  volume found 11.69681
+   every positive one: swaps between adds (1, 1, 2, 1, 2)    axis 3  volume found 12.27786
+   every positive one: swaps between adds (1, 1, 1, 1, 1, 1, 1) axis 3  volume found 13.67441
+   every positive one: swaps between adds (1, 1, 1, 1, 4)    axis 2  volume found 11.28663
+   every positive one: swaps between adds (1, 1, 2, 1, 3)    axis 2  volume found 12.24061
+   every positive one: swaps between adds (1, 1, 2, 2, 2)    axis 2  volume found 13.72215
+   every positive one: swaps between adds (1, 1, 3, 1, 2)    axis 2  volume found 12.24061
+   every positive one: swaps between adds (1, 2, 1, 2, 2)    axis 2  volume found 13.1696
+   every positive one: swaps between adds (1, 1, 1, 1, 1, 1, 2) axis 2  volume found 14.50276
+closed with the least axis: 14 of 42 with a positive hyperbolic solution; the smallest volumes: [(8.23052, (1, 2, 2), 3), (9.41095, (1, 1, 1, 1, 1), 3), (9.41584, (2, 2, 2), 2), (10.07178, (1, 1, 1, 1, 2), 2), (11.28663, (1, 1, 1, 1, 4), 2)]
+the others:
+   swaps between adds (1,)               trace   1 axis 3  unrecognized solution type  volume found 0.0
+   swaps between adds (2,)               trace   2 axis 2  contains degenerate tetrahedra  volume found 0.0
+   swaps between adds (3,)               trace   3 axis 3  contains negatively oriented tetrahedra  volume found 3.03454
+   swaps between adds (1, 1, 1)          trace   4 axis 1  unrecognized solution type  volume found 0.0
+   swaps between adds (4,)               trace   4 axis 2  contains degenerate tetrahedra  volume found 0.00013
+   swaps between adds (1, 1, 2)          trace   6 axis 2  contains negatively oriented tetrahedra  volume found 5.33349
+   swaps between adds (5,)               trace   5 axis 3  contains negatively oriented tetrahedra  volume found 4.12024
+   swaps between adds (1, 1, 3)          trace   8 axis 1  contains negatively oriented tetrahedra  volume found 0.01992
+   swaps between adds (6,)               trace   6 axis 2  contains degenerate tetrahedra  volume found 0.00016
+   swaps between adds (1, 1, 4)          trace  10 axis 2  contains negatively oriented tetrahedra  volume found 6.55174
+   swaps between adds (1, 2, 3)          trace  12 axis 2  contains negatively oriented tetrahedra  volume found 8.05824
+   swaps between adds (1, 3, 2)          trace  12 axis 2  contains negatively oriented tetrahedra  volume found 8.05824
+   swaps between adds (7,)               trace   7 axis 3  contains negatively oriented tetrahedra  volume found 4.48634
+   swaps between adds (1, 1, 5)          trace  12 axis 1  contains negatively oriented tetrahedra  volume found 0.03606
+   swaps between adds (1, 2, 4)          trace  15 axis 3  contains negatively oriented tetrahedra  volume found 9.6587
+   swaps between adds (1, 3, 3)          trace  16 axis 1  contains degenerate tetrahedra  volume found 0.00028
+   swaps between adds (1, 4, 2)          trace  15 axis 3  contains negatively oriented tetrahedra  volume found 9.6587
+   swaps between adds (1, 1, 1, 2, 2)    trace  24 axis 1  contains negatively oriented tetrahedra  volume found 8.2609
+   swaps between adds (8,)               trace   8 axis 2  contains degenerate tetrahedra  volume found 0.00014
+   swaps between adds (1, 1, 6)          trace  14 axis 2  contains negatively oriented tetrahedra  volume found 6.92738
+   swaps between adds (1, 2, 5)          trace  18 axis 2  contains negatively oriented tetrahedra  volume found 8.78971
+   swaps between adds (1, 3, 4)          trace  20 axis 2  contains negatively oriented tetrahedra  volume found 9.48474
+   swaps between adds (1, 4, 3)          trace  20 axis 2  contains negatively oriented tetrahedra  volume found 9.48474
+   swaps between adds (1, 5, 2)          trace  18 axis 2  contains negatively oriented tetrahedra  volume found 8.78971
+   swaps between adds (2, 2, 4)          trace  24 axis 2  contains negatively oriented tetrahedra  volume found 11.09909
+   swaps between adds (2, 3, 3)          trace  26 axis 2  contains negatively oriented tetrahedra  volume found 11.73121
+   swaps between adds (1, 1, 1, 2, 3)    trace  32 axis 2  contains negatively oriented tetrahedra  volume found 12.84671
+   swaps between adds (1, 1, 1, 3, 2)    trace  32 axis 2  contains negatively oriented tetrahedra  volume found 12.84671

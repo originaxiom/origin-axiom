@@ -10,14 +10,14 @@ rng = np.random.default_rng(1);
 def su2():
     v = rng.normal(size=4); v /= np.linalg.norm(v); a = v[0] + 1j*v[1]; b = v[2] + 1j*v[3]; return np.array([[a, b], [-b.conjugate(), a.conjugate()]])
 ks = [np.trace(a @ b @ a.conj().T @ b.conj().T).real for a, b in ((su2(), su2()) for _ in range(20000))]; print('   20000 random states: k from %.4f to %.4f' % (min(ks), max(ks)))
-i = np.array([[1j, 0], [0, -1j]]); j = np.array([[0, 1], [-1, 0]], complex); print('   at the common point l =', np.round((i @ j @ np.linalg.inv(i) @ np.linalg.inv(j)).real, 3).tolist(), '; so nothing there survives making l trivial')
+i = np.array([[1j, 0], [0, -1j]]); j = np.array([[0, 1], [-1, 0]], complex); print('   at the common point l =', (np.round((i @ j @ np.linalg.inv(i) @ np.linalg.inv(j)).real, 3) + 0.0).tolist(), '; so nothing there survives making l trivial')
 # B
 q1 = np.eye(2, dtype=complex); kq = i @ j
 def lift(f):                                                        # u in SU(2) with u i u^-1 = f(i), u j u^-1 = f(j)
     A, B = f; M = np.vstack([np.kron(q1, A) - np.kron(i.T, q1), np.kron(q1, B) - np.kron(j.T, q1)])   # A u = u i  -> (1 x A - i^T x 1) vec u = 0
     _, s, v = np.linalg.svd(M); u = v[-1].conj().reshape(2, 2, order='F'); assert s[-1] < 1e-9 < s[-2]; return u / np.sqrt(np.linalg.det(u))
 uL, uP = lift((i, i @ j)), lift((j, i)); XL, XP = uL, 1j * uP
-print('B. swap twice on the doublet:', np.round(XP @ XP, 6).real.tolist(), ' determinant of the swap:', round(np.linalg.det(XP).real, 6), ' of L:', round(np.linalg.det(XL).real, 6))
+print('B. swap twice on the doublet:', (np.round(XP @ XP, 6).real + 0.0).tolist(), ' determinant of the swap:', round(np.linalg.det(XP).real, 6), ' of L:', round(np.linalg.det(XL).real, 6))
 sg = lambda v: 0 if abs(v) < 1e-9 else (1 if v > 0 else -1)
 n = bad = none = 0; evenreal = True; seen = set()
 for size in range(1, 13):

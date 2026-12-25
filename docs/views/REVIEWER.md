@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1769** |
-| words of findings prose | **1,658,907** |
+| research arcs with findings | **1770** |
+| words of findings prose | **1,661,031** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1769** (100.0 %) |
+| arcs carrying an authored verdict | **1770** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1258 |
+| PROVED | 1259 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2072`** (1423 words, 0 locks)  
-“THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straight lines, no sense, an irreducible field of tensors has a linear law of first order that every change of names leaves as it is, a consistency condition on the changes of second order, just if it is a form of a degree below the dimension, and then the law takes its differences; so a wave with spin has to be given lengths, a direction a rule for carrying it, and forms nothing; the moves alone, being linear, do not force forms (P-906); that a history has nothing given on it is a premise in the place of B2071's, one for one.”  
-`B2072_on_a_space_to_which_nothing_is_added_the_only_linear_law_of_first_order_is_the_difference_of_forms_so_a_wave_with_spin_has_to_be_given_lengths_and_forms_have_to_be_given_nothing/FINDINGS.md`
+**PROVED — `B2073`** (1441 words, 0 locks)  
+“ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with the least axis, into hyperbolic spaces, whose shape cannot be changed, and the five others are named, the tick with only its unit free, three ticks with two lengths beside it; and on every such run, of any length, the undisturbed state, the still field on the five and a split 3 + 2 on the fibre cannot be moved, by the consistency condition of the first cohomology; so on this road no continuous number is left to place, and which run is the question.”  
+`B2073_on_a_closed_history_there_is_no_dial_left_twenty_three_of_the_twenty_eight_shortest_close_into_spaces_that_cannot_be_bent_five_are_named_and_on_every_one_the_state_the_still_field_and_the_split_cannot_be_moved/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1722 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

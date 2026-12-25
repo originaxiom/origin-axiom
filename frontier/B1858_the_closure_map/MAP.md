@@ -20,12 +20,12 @@ by a quote that the builder checks.*
 | ANSATZ | a posited form with no derivation | 1 |
 | READING | passes a sealed screen; not a prediction | 1 |
 | NEGATIVE | a banked negative, scoped | 12 |
-| OPEN | not settled | 38 |
+| OPEN | not settled | 39 |
 | LANE-REVIEWED | a seat's proof with a non-authoring review inside its lane; not verified on main | 1 |
 | LANE-PROPOSED | a seat's hand proof, count or estimate, unreviewed; not verified on main | 7 |
 | LANE-INPUT | an input the seat's own ledger prices as supplied, unselected or unearned | 7 |
 | DUTY | something the full goal requires and nobody has done | 16 |
-| DEBT | a result the record uses is owed a check or a correction | 82 |
+| DEBT | a result the record uses is owed a check or a correction | 81 |
 | CLOSURE | one missing dependency under several names | 11 |
 
 ## 0. The principle
@@ -260,6 +260,7 @@ by a quote that the builder checks.*
 | FL:25 | CHOSEN | n/a | The decisive nulls randomise the world, never the object or the frame | docs/FRAMING_LEDGER.md; B1827 |
 | FL:26 | OPEN | n/a | Structural grades use two comparison classes: ℤ₆ and the hypercharge direction DERIVED against the SM, sin²θ_W = 3/8 REPRODUCED against the GUT class (WHAT_WOULD_COUNT l. 74–75, 93–97) | docs/FRAMING_LEDGER.md; B1827 |
 | FL:27 | CHOSEN | n/a | Weave principle, thread tests: B1825 labels itself a thread result while a thread result is "never the answer to a weave question" | docs/FRAMING_LEDGER.md; B1827 |
+| FL:28 | OPEN | n/a | The chain is read as an account of the Standard Model's parameters, and no stage of it is derived as a process that runs in a natural system. What the record says of processes are matches of an order and preconditions, not mechanisms … | docs/FRAMING_LEDGER.md; B1827 |
 
 ## 13. The completion duties (the physical lane's checklist)
 
@@ -292,7 +293,7 @@ by a quote that the builder checks.*
 | X:PARENT | THE PARENT. Where the gauge algebra comes from. Supplied in the lanes' model; adopted by a ruling as a container on main; one of five typed inputs of the structural theorem. | 4 | D:02, D:05 |
 | X:SCALE | THE SCALE. One outside unit is unavoidable; every dimensionless ratio of scales still waits on a level and an identification. | 10 | D:10, D:11 |
 | X:SELECT | THE SELECTION. What makes a state, a line or a background the physical one. A postulate at the root, open above it, unselected data in the lanes' model. | 13 | D:03, D:12 |
-| X:SOURCE | THE DYNAMICS. A potential, a breaking, a running or a source that fixes a value. Structure exists; nothing has been turned into one. | 10 | D:03, D:04, D:10 |
+| X:SOURCE | THE DYNAMICS. A potential, a breaking, a running or a source that fixes a value. Structure exists; nothing has been turned into one. | 11 | D:03, D:04, D:10 |
 | X:TAU | THE MODULUS. What fixes τ. Fitted in both value frames, unselected in the lanes' model, forced by nothing on the weave; a rule exists that is conditional on a chosen framing and three further choices. | 11 | D:10, D:12 |
 | X:WEIGHT | THE WEIGHT. If everything allowed happens, how much of each. The law fixes what exists and not its weight; a thread picked by hand and a flat average are the two ways of supplying the weight without deriving it. | 11 | D:10, D:12, D:13 |
 
@@ -353,39 +354,38 @@ by a quote that the builder checks.*
 | 51 | P-334 | an unverified premise or seat result under a banked structural result | Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10). |
 | 52 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
 | 53 | P-643 | added by B1833 (S300; the brainstorms re-read) | THE_FINAL_ATTACK states pre-registered successors (the towers on NO SUPPORT; the gauge couplings after the nine) the record did not take. |
-| 54 | P-646 | added by B1833 (S300; the brainstorms re-read) | B1410 consumes P5 completeness, one of B1000's three bridge artifacts named and owed since 2026-08-09. |
-| 55 | P-670 | added by B1833 (S300; the brainstorms re-read) | the F_a evaluator is wrong by a phase for Re τ ≥ 1; any banked evaluation outside the strip rests on it. |
-| 56 | P-688 | added at S305 (the closure prepared) | the confirmation cards (P-585, P-638) cannot be sealed the day B1839 passes without the frozen-row instrument at the exact end, the PMNS card's owed controls and the budgets. |
-| 57 | P-687 | added at S305 (the closure prepared) | B1839's census rests on the Higgs-twist class cache (checked numerically by its C1, unproved) and has no independent third opinion. |
-| 58 | P-698 | added at S305 (the closure prepared) | frame B's B08 stays unconverted until main runs B1667's geometry at the agy lane's τ*. |
-| 59 | P-733 | added at S306k (the web seat's open-book relay) | B1010's consolidation list cites B132's 'm = 1 uniquely coherent', computed under a same-handed convention whose m = 1 word is not LR. |
-| 60 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
-| 61 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
-| 62 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
-| 63 | P-777 | added on 2026-11-11 (S306p) | 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c). |
-| 64 | P-781 | added on 2026-11-11 (S306p) | the agy lane's two branches of 2026-11-11 are registered and not read: gates, the weave with the tick, a claimed proof of the settling rate, and a read-out on the whole that ends in a comparison main has not read; three seats are already checking it. |
-| 65 | P-786 | added on 2026-11-11 (S306p) | what is left of the audit's finding V1 after its card read B: the sentence on every page that quotes either rarity, the window's two ends listed as a choice with their measured price, the same count on the live candidate's null before its card is sealed, and the seat's own verdict. |
-| 66 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
-| 67 | P-806 | added on 2026-11-11 (S306p) | the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list. |
-| 68 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
-| 69 | P-810 | added on 2026-11-11 (S306p) | the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it. |
-| 70 | P-811 | added on 2026-11-12 (S306p) | the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead. |
-| 71 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
-| 72 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
-| 73 | P-816 | added on 2026-11-12 (S306p) | a ceiling that falls and then rises back to its value at the rule's anchor rises with no record: each identification that is earned makes room for an unearned one to enter unseen. |
-| 74 | P-817 | added on 2026-11-12 (S306p) | the tripwire for old, corrected sentences caught 5 of 23 new planted errors; a list of spellings cannot be complete, and the sentences are not yet in the registry of retracted phrases. |
-| 75 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
-| 76 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
-| 77 | P-253 | added on 2026-11-12 with the owner's word of that day (P-825) | eight results that many synthesis pages name are absent from the paper's chain; two are named by the map or the programme, four lie beneath a named arc and two are named by nothing: each is owed its place in the map, or the reason it has none. |
-| 78 | P-827 | added on 2026-11-12 with the owner's word of that day (P-825) | the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and never value: each is owed a reading against the closure programme and the bar. |
-| 79 | P-839 | added on 2026-11-13 (S306p) | the foundation's § 6 sentence (v1.55) and its FK12 row disagree on what FK12 keeps; WP-1.9 is governed by the row until the two are reconciled by adoption. |
-| 80 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
-| 81 | P-883 | added on 2026-11-25 (S306p) | the weave label drifted: 35 arcs from B1940 to B1982 labelled 'the weave' while, by THE_WEAVE's own test, most are frame or thread results; B1976 to B1982 relabelled, 26 earlier arcs owed a relabel with their reasons (WP-0.11). |
-| 82 | P-884 | added on 2026-11-25 (S306p) | the agy lane's C59 package checked (B1999): two exact results reproduced on its frame C function, the 21 x 21 matrix the product rule rewritten; owed: E3b, C49 to C56, and main's own frame C recompute of the two results |
+| 54 | P-670 | added by B1833 (S300; the brainstorms re-read) | the F_a evaluator is wrong by a phase for Re τ ≥ 1; any banked evaluation outside the strip rests on it. |
+| 55 | P-688 | added at S305 (the closure prepared) | the confirmation cards (P-585, P-638) cannot be sealed the day B1839 passes without the frozen-row instrument at the exact end, the PMNS card's owed controls and the budgets. |
+| 56 | P-687 | added at S305 (the closure prepared) | B1839's census rests on the Higgs-twist class cache (checked numerically by its C1, unproved) and has no independent third opinion. |
+| 57 | P-698 | added at S305 (the closure prepared) | frame B's B08 stays unconverted until main runs B1667's geometry at the agy lane's τ*. |
+| 58 | P-733 | added at S306k (the web seat's open-book relay) | B1010's consolidation list cites B132's 'm = 1 uniquely coherent', computed under a same-handed convention whose m = 1 word is not LR. |
+| 59 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
+| 60 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
+| 61 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
+| 62 | P-777 | added on 2026-11-11 (S306p) | 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c). |
+| 63 | P-781 | added on 2026-11-11 (S306p) | the agy lane's two branches of 2026-11-11 are registered and not read: gates, the weave with the tick, a claimed proof of the settling rate, and a read-out on the whole that ends in a comparison main has not read; three seats are already checking it. |
+| 64 | P-786 | added on 2026-11-11 (S306p) | what is left of the audit's finding V1 after its card read B: the sentence on every page that quotes either rarity, the window's two ends listed as a choice with their measured price, the same count on the live candidate's null before its card is sealed, and the seat's own verdict. |
+| 65 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
+| 66 | P-806 | added on 2026-11-11 (S306p) | the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list. |
+| 67 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
+| 68 | P-810 | added on 2026-11-11 (S306p) | the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it. |
+| 69 | P-811 | added on 2026-11-12 (S306p) | the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead. |
+| 70 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
+| 71 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
+| 72 | P-816 | added on 2026-11-12 (S306p) | a ceiling that falls and then rises back to its value at the rule's anchor rises with no record: each identification that is earned makes room for an unearned one to enter unseen. |
+| 73 | P-817 | added on 2026-11-12 (S306p) | the tripwire for old, corrected sentences caught 5 of 23 new planted errors; a list of spellings cannot be complete, and the sentences are not yet in the registry of retracted phrases. |
+| 74 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
+| 75 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
+| 76 | P-253 | added on 2026-11-12 with the owner's word of that day (P-825) | eight results that many synthesis pages name are absent from the paper's chain; two are named by the map or the programme, four lie beneath a named arc and two are named by nothing: each is owed its place in the map, or the reason it has none. |
+| 77 | P-827 | added on 2026-11-12 with the owner's word of that day (P-825) | the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and never value: each is owed a reading against the closure programme and the bar. |
+| 78 | P-839 | added on 2026-11-13 (S306p) | the foundation's § 6 sentence (v1.55) and its FK12 row disagree on what FK12 keeps; WP-1.9 is governed by the row until the two are reconciled by adoption. |
+| 79 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
+| 80 | P-883 | added on 2026-11-25 (S306p) | the weave label drifted: 35 arcs from B1940 to B1982 labelled 'the weave' while, by THE_WEAVE's own test, most are frame or thread results; B1976 to B1982 relabelled, 26 earlier arcs owed a relabel with their reasons (WP-0.11). |
+| 81 | P-884 | added on 2026-11-25 (S306p) | the agy lane's C59 package checked (B1999): two exact results reproduced on its frame C function, the 21 x 21 matrix the product rule rewritten; owed: E3b, C49 to C56, and main's own frame C recompute of the two results |
 
 ## The nodes that no edge joins
 
-25 of the 193 nodes that are not debts, and 68 of the 82 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+25 of the 194 nodes that are not debts, and 67 of the 81 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
 
 | id | layer | kind | grade |
 |---|---|---|---|

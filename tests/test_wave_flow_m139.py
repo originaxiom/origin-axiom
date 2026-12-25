@@ -216,3 +216,13 @@ def test_the_command_reads_a_file_and_says_what_it_checked(first, tmp_path):
     assert r.returncode == 1 and r.stdout.startswith("refused: a term is not an eigenvector") and not r.stderr
     f.write_text("{")
     assert run(str(f)).returncode == 1 and run().returncode == 1 and "THE ROUTE" in run().stdout
+
+
+def test_the_wave_tools_find_their_neighbour_by_its_path():
+    """found 2026-12-25 by the closed line's session: tests/test_b540.py puts another arc's flow.py on the path first, and the wave tools' bare `import flow` took it;
+    the whole suite then stopped at collection. The tools must hold their own module whatever is called `flow` already."""
+    import subprocess, sys, pathlib
+    root = pathlib.Path(__file__).resolve().parents[1]
+    code = ("import sys, types; sys.modules['flow'] = types.ModuleType('flow'); sys.path.insert(0, 'scripts/waves'); import bundles, zero_modes; "
+            "assert hasattr(bundles.F, 'LONGITUDE') and hasattr(zero_modes.F, 'LONGITUDE'); print('ok')")
+    r = subprocess.run([sys.executable, "-B", "-c", code], capture_output=True, text=True, cwd=root); assert r.stdout.strip() == "ok", r.stderr[-600:]

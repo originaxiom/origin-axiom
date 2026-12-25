@@ -7,7 +7,7 @@ against each claim). Main, 2026-11-14. Register rows P-845 and P-846. 0 of 19.
 
 - **Swept:** `VERDICT topic-sweep /Weil representation|Legendre|quadratic character|centre of SU\(5\)|5-ality|lepton coupling is the down|Y_e = Y_d/: 10 of 1673 arcs on main match (NEGATIVE 3, PROVED 7); 16 register rows match (DONE 9, QUEUED 7)`.
   - The record's level-5 Weil representation is B355's, used in B1856 and B1923. B1923 found that the line's twin
-    exchanges its two icosahedral triplets.
+    exchanges its two icosahedral triplets. *[Corrected 2026-12-25: the change of the Weil class does, and not the twin; B1923.]*
   - The line's order as a quotient of hypercharge is B1728.
   - The lepton–down identity on order-10 lines, up to half-periods, is P-355 (B1742).
   - The SU(5)-centre lines are P-384.
@@ -37,7 +37,7 @@ this 3 + 2 as those factors. That is a question for the frame. **In the frame as
 - the Weil representation enters only as the way the level-5 theta characteristics transform.
 
 If the icosahedral triplet has a role in the frame, the candidate is the generation triplet (B1923's lead ties the two
-triplets to the hand), not colour. That is a computation still to do.
+triplets to the hand; *that tie is gone, B1923, corrected 2026-12-25*), not colour. That is a computation still to do.
 
 ## 2. The hand is the golden field's quadratic character
 

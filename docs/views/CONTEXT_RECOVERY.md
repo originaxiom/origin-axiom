@@ -41,13 +41,13 @@ phase the matter itself can bear on every repetition. The five can still be the 
 the split's 3 + 2 is the count's own sign (P-903). It is read hostilely and stands. **How it closes (B2064):** the open end of an odd run closes in two ways. Along
 the loop round both records they commute and the state cannot follow. Along the turn done twice two special points stay, and with them the hand; at the quarter every run that has a hand closes so. On the
 closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The
-tick closes into a cubic crystal. **Next:** a hostile reading of that; whether the forces can make the matter if they carry the same state (P-905, under seal, asked blind); and what gives three:
-six special points, or matter that carries a direction (P-904). **What is left to choose (B2065):** on a closed
+tick closes into a cubic crystal. It is read hostilely and stands. The forces, if they carry the same state, make one whole family in E8 alone, and never on a closed history (B2069). What gives three is open:
+special points come in twos, fours and eights over the two flat histories and never in sixes, or matter carries a direction (P-904). **No dial (B2073):** on a closed history nothing continuous is left to place but a length or two on a few short ones; the question is which history. **What is left to choose (B2065):** on a closed
 history no field on the five can stand but none, and with it one whole generation; only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five. The split has
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
 **Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state and the
 lifts need not be put in: fourteen choices in the place of sixteen, and the numbers four and three (this said thirteen; the least axis was a trade).
-**Why forms (B2072):** on a space to which nothing is added, no lengths and no straight lines, the only linear law of first order is the difference of forms. A wave with spin has to be given lengths.
+**Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason, and none is known (P-906).
 **What a closed history does not give by itself (B2066):** the split between strong and weak, which energy at one loop is against and no free matter can feel, and the three. Both are still put in by hand (P-904, P-910).
 **A place where three comes (B2067; read hostilely, the counts stand and the reading is weaker than it looked):** the undisturbed state may carry a phase on each record, and a closed history keeps as many such versions as its trace. Only five histories have five for their level; only the two of trace six let the state
 and the five close together; and there three versions have a hand. Room for three, and no reason for them yet (P-912).
@@ -78,24 +78,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1769 |
-| … PROVED | 1258 |
+| arcs with a verdict file | 1770 |
+| … PROVED | 1259 |
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 914 |
+| register points | 916 |
 | … “QUEUED” | 320 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 574 |
+| … “DONE” | 576 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2226 |
+| harvest rows (the last number) | 2234 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2073 | PROVED | “ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with…” |
 | B2072 | PROVED | “THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straig…” |
 | B2071 | PROVED | “IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps an…” |
 | B2070 | PROVED | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made…” |
@@ -107,7 +108,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2064 | PROVED | “AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the page): along the loop round both records, and th…” |
 | B2063 | PROVED | “IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; found blind by agy-exp): the common point's doublet…” |
 | B2062 | PROVED | “THE HAND AT EVERY FINITE STATE (PROVED, the builder's; data-free; no run picked): no turning run gives a state a hand at any phase if and only if the part of the state on which the puncture's loop is -1 has an involutio…” |
-| B2061 | PROVED | “IF THE MATTER'S PHASE ACTS THROUGH THE FIVE, THE LEAST THE TICK CAN KEEP ON THE SPACE OF THREE TICKS IS THREE COPIES IN A RING, THREE GENERATIONS OF ONE HAND; THE SAME FACT IS A WALL ON LONGER RUNS; ALL THE UNTURNED RUN…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -158,6 +158,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
 - “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
 - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
 - “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
@@ -165,11 +166,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309g THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (B2067; P-911, P-912) (2026-12-25)”
 - “S309f ENERGY DOES NOT CHOOSE THE SPLIT (B2066, NEGATIVE, PROVISIONAL), AND B2065 HAS STOOD ITS HOSTILE READING (M127) (P-904, P-910, P-911) (2026-12-25)”
 - “S309e ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (B2065, THE SM SEAT'S; P-903, P-908, P-909) (2026-12-25)”
-- “S309d HOW OFTEN MUST THE TICK BE DONE TO BE NOTHING? (P-908), SHOWN TO EVERY SEAT; WHAT CAN STAND ON A CLOSED RUN (P-909), ASKED BLIND (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309k, with B2072 (PROVED), no run chosen).** B2071 has stood its hostile reading (M134) with one correction that counts: fourteen choices and not thirteen, since "something charged stands" had come in where the least axis went out. B2072 asks what makes matter forms, and an old theorem answers: on a space to which nothing is added, no lengths and no straight lines, the only linear law of first order is the difference of forms; a wave with spin has to be given lengths. So "matter is the forms" can be said as "nothing is given on the history's space", one for one. The SM seat's rule, that the forces cannot tell the half-turn, holds on the space read up to it, with matter…”
+“LATEST (2026-12-25, S309l, with B2073 (PROVED), no run chosen).** A session that the author started, the closed line, asked what is left free on a closed history, and the answer is: nothing continuous. Of the 28 shortest odd histories with a hand 23 close into spaces whose shape cannot be changed, five are named, the tick and three ticks among them; and on every one, of any length, the state, the still field on the five and the split on the fibre cannot be moved. So the question of the sizes is no longer where on a line we stand but which history. B2072 has been read hostilely (M136): its theorem stands and what was made of it does not, since a closed history brings lengths of its own (the…”
 
 ## Completeness (nothing skipped silently)
 

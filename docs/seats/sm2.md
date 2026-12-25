@@ -395,6 +395,8 @@ His words are private: if he tells you something, enter it in plain words and da
 
 ## Your cards
 
+*(2026-12-25: this table and the list after it are weeks old. The newest message above says how things stand.)*
+
 | card | what | state |
 |---|---|---|
 | P1, P2 | two practice cards (M1, M2) | **filed** by you (abaeeebeb): both agree with the key, which stays sealed (M6) |

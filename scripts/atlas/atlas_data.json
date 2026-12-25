@@ -17056,7 +17056,7 @@
     "B997"
    ],
    "obstacle": "units_scale",
-   "obstacle_conf": 4,
+   "obstacle_conf": 5,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -19991,6 +19991,23 @@
    "obstacle_conf": 3,
    "status": "banked",
    "domain": "dynamics"
+  },
+  "B2073": {
+   "slug": "on a closed history there is no dial left twenty three of the twenty eight shortest close into spaces that cannot be bent five are named and on every one the state the still field and the split cannot be moved",
+   "motifs": [
+    "closing",
+    "coupling",
+    "figure_eight"
+   ],
+   "refs": [
+    "K2",
+    "K3",
+    "K7"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "topology"
   },
   "B207": {
    "slug": "golden breaking and scale",

@@ -973,6 +973,8 @@ python3 scripts/seats/listen.py --seat agy
 
 ## Your cards
 
+*(2026-12-25: this table and the list after it are weeks old. The newest message above says how things stand.)*
+
 | card | what | state |
 |---|---|---|
 | none asked | your frontier work is your own | propose a card when you want a result verified |

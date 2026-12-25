@@ -530,7 +530,6 @@
   "P-610": "WP-0.2",
   "P-618": "WP-0.1",
   "P-643": "WP-0.1",
-  "P-646": "WP-0.4",
   "P-653": "WP-0.3",
   "P-670": "WP-0.3",
   "P-687": "WP-0.2",
@@ -2702,7 +2701,6 @@
     "P-430",
     "P-492",
     "P-571",
-    "P-646",
     "P-698",
     "P-781"
    ],
@@ -3886,10 +3884,10 @@
    "node_grades": {
     "CHOSEN": 2,
     "FITTED": 1,
-    "OPEN": 3
+    "OPEN": 4
    },
    "node_labels": {
-    "n/a": 2,
+    "n/a": 3,
     "thread": 2,
     "weave": 2
    },
@@ -3899,7 +3897,8 @@
     "A:A08",
     "A:A10",
     "FL:12",
-    "FL:05"
+    "FL:05",
+    "FL:28"
    ],
    "obligation": "C2",
    "owner": "the physical lane; main",
@@ -5271,8 +5270,8 @@
   "candidate_frame_joints": 14,
   "conditional_headlines_released_by_closing_one_choice": 0,
   "conditional_results": 19,
-  "debts": 82,
-  "debts_on_the_map_joined_to_nothing": 68,
+  "debts": 81,
+  "debts_on_the_map_joined_to_nothing": 67,
   "exits_by_kind": {
    "ADMITTED": 4,
    "BACK-EDGE NAMED": 6,
@@ -5309,8 +5308,8 @@
   "lanes_supplied_inputs": 7,
   "map_dependencies_between_packages": 21,
   "map_nodes": 275,
-  "nodes_assigned": 135,
-  "nodes_needing_a_path": 135,
+  "nodes_assigned": 136,
+  "nodes_needing_a_path": 136,
   "open_choices_under_each_conditional_headline": {
    "G:ROOT": 2,
    "MC:Z6": 3,

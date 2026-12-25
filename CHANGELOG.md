@@ -1,5 +1,17 @@
 # Changelog
 
+## S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)
+
+- **Five sentences in four arcs** (B1953, B1955, B1923, B1934; the web seat's W-P1b, computed again in B1953's `verification/web_wp1b_check.py`): the two Weil classes of level 5 are told apart by what is built from products of the frame's lines; the two icosahedral triplets are exchanged by the change of class and not by the line's twin.
+- **The README** names the last review again (it had said Review 81 since Review 82); `scripts/views/generate.py` reads the headings in use, and `tests/test_readme_front_door.py` counts another way than the generator.
+- **T-ORDER-MATCH** has its own text.
+- **The count's trigger** (the framing ledger, section G) is looked at and said: `docs/MAIN_GOAL.md`, P-915. **FL-28**, the question of the process, is entered.
+- P-644 and P-646 closed; P-278's answer widened (W-R1). Twelve rows of the relay ledger closed; no letter of the web seat is open. Row 2227. Two entries in the error ledger.
+- **A session of the author's, the closed line (cld-fermat),** has its lane, its page and an arc: **B2073** (PROVED; packages K2 and K3, computed again by main), on a closed history there is no dial left: 23 of the 28 shortest close into spaces that cannot be bent, and the state, the still field and the split on the fibre cannot be moved on any. K1, K4, K5 and K6 verified (rows 2228 to 2232).
+- **Mended, found by it:** the whole suite could not be collected (the wave tools took another arc's `flow.py`); a lock that turned on the sign of a zero; the path, the roadmap, Q0244.
+- **B2072 read hostilely** (agy-002's M136; the web seat's A163): the theorem stands; its use as a reason why matter is the forms is withdrawn, there and on every page that had taken it over, since a closed history brings lengths of its own. A163 also has the shortest form of what the hand hears: only the part on which the loop round both records is -1 (B2065).
+- P-916 opened (its own). Notes M154 (the web seat), M163 (the builder), M1 (cld-fermat). Four pins moved, one lane new.
+
 ## S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)
 
 - **B2071 read hostilely** (agy-002's M134): the one wave and the theorem stand; the count is fourteen, not thirteen, a trade having been called a saving; "even for a T that closes at none" taken back; what the proof uses is said. Swept through every page that quotes it.

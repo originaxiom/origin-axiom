@@ -34,7 +34,9 @@ import numpy as np
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import bundles as B  # noqa: E402
-import flow as F  # noqa: E402
+import importlib.util  # noqa: E402
+_s = importlib.util.spec_from_file_location("waves_flow", pathlib.Path(__file__).resolve().parent / "flow.py")   # by its path: a bare `import flow` was answered by
+F = importlib.util.module_from_spec(_s); _s.loader.exec_module(F)                                                   # another arc's flow.py, and then no test at all could be collected (2026-12-25)
 
 FLOOR = 2e-3
 CUT = {1: 16.0, 2: 15.0, 3: 14.0, 4: 13.0, 5: 13.0, 6: 12.0}               # B2041's, by the rank; 11 above

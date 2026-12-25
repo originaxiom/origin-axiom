@@ -1,0 +1,26 @@
+{
+ "id": "B2073",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2065"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the closed line's session (cld-fermat), whose work it is (packages K2 and K3, harvest rows 2229 and 2230; expectations committed first, two computations of each and a hostile reading, all inside that session); computed again by main"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "odd runs closed along T T with the least axis on which the undisturbed state closes",
+  "object": "the free numbers of the closed space, for the 28 such runs of up to eight adds; the ways to move the flat fields on it, for every such run",
+  "reach": "class",
+  "hypotheses": "that a closed history is read as a space; the state with a hand; flat fields; Mostow's rigidity cited; the triangulations of the 28 from one program"
+ },
+ "claim_one_line": "ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with the least axis, into hyperbolic spaces, whose shape cannot be changed, and the five others are named, the tick with only its unit free, three ticks with two lengths beside it; and on every such run, of any length, the undisturbed state, the still field on the five and a split 3 + 2 on the fibre cannot be moved, by the consistency condition of the first cohomology; so on this road no continuous number is left to place, and which run is the question.",
+ "weave_or_thread": "weave (every odd run with a hand; no run picked)"
+}

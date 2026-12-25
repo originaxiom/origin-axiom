@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Volume of the closed space of each of 28 short histories against the length of its closing curve times the order of its axis; the five below length six have no volume, all others have one">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s1:#1f5fbf;--s2:#c2410c;--band:#fdf3ec}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s1:#6ea8ff;--s2:#fb923c;--band:#231a14}}</style>
+<rect width="720" height="520" fill="var(--bg)"/>
+<text x="360.0" y="34.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">Twenty-three of the 28 shortest closed histories have no free shape</text>
+<text x="360.0" y="56.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">The five whose closing curve is short are not hyperbolic, and three of them keep a free length</text>
+<rect x="70.0" y="92" width="169.1" height="308" fill="var(--band)"/>
+<line x1="70" y1="297.3" x2="690" y2="297.3" stroke="var(--line)" stroke-width="1"/>
+<text x="60.0" y="301.3" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">5</text>
+<line x1="70" y1="194.7" x2="690" y2="194.7" stroke="var(--line)" stroke-width="1"/>
+<text x="60.0" y="198.7" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">10</text>
+<line x1="70" y1="92.0" x2="690" y2="92.0" stroke="var(--line)" stroke-width="1"/>
+<text x="60.0" y="96.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">15</text>
+<line x1="70" y1="400" x2="690" y2="400" stroke="var(--text)" stroke-width="1.5"/>
+<text x="60.0" y="404.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">0</text>
+<line x1="239.1" y1="400" x2="239.1" y2="92" stroke="var(--s2)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="249.1" y="372.3" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">beyond 6 every closing is hyperbolic</text>
+<text x="249.1" y="384.6" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">(a known theorem)</text>
+<text x="70.0" y="421.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
+<text x="210.9" y="421.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">5</text>
+<text x="351.8" y="421.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">10</text>
+<text x="492.7" y="421.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">15</text>
+<text x="633.6" y="421.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">20</text>
+<text x="380.0" y="444.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">length of the turn done twice, times the order of the axis</text>
+<text x="70.0" y="80.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">volume of the closed space</text>
+<rect x="149.5" y="395.0" width="10" height="10" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"><title>FFF, axis 1: flat</title></rect>
+<rect x="149.5" y="395.0" width="10" height="10" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"><title>F, axis 3: flat</title></rect>
+<rect x="159.8" y="395.0" width="10" height="10" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"><title>LF, axis 2: Sol</title></rect>
+<rect x="165.4" y="395.0" width="10" height="10" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"><title>LLLLFFF, axis 1: H2 x R</title></rect>
+<rect x="186.5" y="395.0" width="10" height="10" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"><title>LLLLLF, axis 2: none (two Seifert pieces)</title></rect>
+<circle cx="241.0" cy="337.7" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLF, axis 3: volume 3.0345</title></circle>
+<circle cx="250.5" cy="307.9" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLLLLF, axis 3: volume 4.4863</title></circle>
+<circle cx="253.3" cy="315.4" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLLF, axis 3: volume 4.1202</title></circle>
+<circle cx="262.4" cy="290.5" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LFFF, axis 2: volume 5.3335</title></circle>
+<circle cx="270.0" cy="257.8" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLLLFFF, axis 2: volume 6.9274</title></circle>
+<circle cx="271.3" cy="265.5" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLFFF, axis 2: volume 6.5517</title></circle>
+<circle cx="300.8" cy="219.5" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLLFFLF, axis 2: volume 8.7897</title></circle>
+<circle cx="300.8" cy="219.5" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLLFLFF, axis 2: volume 8.7897</title></circle>
+<circle cx="354.4" cy="206.7" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LFLFLF, axis 2: volume 9.4158</title></circle>
+<circle cx="375.3" cy="168.2" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLFFFFF, axis 2: volume 11.2866</title></circle>
+<circle cx="385.5" cy="159.1" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLFLLFLF, axis 2: volume 11.7312</title></circle>
+<circle cx="390.6" cy="148.7" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLFFFLFF, axis 2: volume 12.2406</title></circle>
+<circle cx="390.6" cy="148.7" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLFFLFFF, axis 2: volume 12.2406</title></circle>
+<circle cx="412.6" cy="231.0" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LFLFF, axis 3: volume 8.2305</title></circle>
+<circle cx="422.2" cy="201.7" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLFFLF, axis 3: volume 9.6587</title></circle>
+<circle cx="422.2" cy="201.7" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLLFLFF, axis 3: volume 9.6587</title></circle>
+<circle cx="424.2" cy="129.6" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LFLFFLFF, axis 2: volume 13.1696</title></circle>
+<circle cx="473.6" cy="102.2" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LFFFFFFF, axis 2: volume 14.5028</title></circle>
+<circle cx="492.7" cy="206.8" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>FFFFF, axis 3: volume 9.4110</title></circle>
+<circle cx="514.8" cy="166.7" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLFLFLF, axis 3: volume 11.3602</title></circle>
+<circle cx="524.0" cy="159.8" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LLFFFFF, axis 3: volume 11.6968</title></circle>
+<circle cx="549.6" cy="147.9" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>LFFLFFF, axis 3: volume 12.2779</title></circle>
+<circle cx="661.8" cy="119.2" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"><title>FFFFFFF, axis 3: volume 13.6744</title></circle>
+<text x="82.7" y="346.6" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">the tick and three ticks</text>
+<text x="82.7" y="360.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">(flat, both at 3), and</text>
+<text x="82.7" y="373.3" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">three more</text>
+<text x="251.8" y="340.5" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">L L L P</text>
+<text x="360.0" y="474.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">F = L P is the tick. Where the space is hyperbolic nothing in its shape can be changed but the unit of length.</text>
+<text x="360.0" y="498.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2073, plate_no_dial.py; the volumes are the session's of 2026-12-25, found again by main; compared with no data; 0 of 19</text>
+</svg>

@@ -8,7 +8,7 @@
 | rank | node | duties blocked | value rows fed | members | grades of its members |
 |---|---|---|---|---|---|
 | 1 | X:DICT | 5 | 6 | 13 | CONDITIONAL 1, POSTULATED 1, TAGGED 1, CHOSEN 1, UNSTATED 2, OPEN 5, LANE-PROPOSED 1, LANE-INPUT 1 |
-| 2 | X:SOURCE | 3 | 6 | 10 | CHOSEN 2, UNSTATED 1, FITTED 1, NEGATIVE 3, OPEN 3 |
+| 2 | X:SOURCE | 3 | 6 | 11 | CHOSEN 2, UNSTATED 1, FITTED 1, NEGATIVE 3, OPEN 4 |
 | 3 | X:END | 3 | 6 | 9 | TAGGED 1, CHOSEN 3, NEGATIVE 1, OPEN 3, LANE-REVIEWED 1 |
 | 4 | X:HAND | 3 | 0 | 16 | DERIVED 1, CONDITIONAL 2, CHOSEN 5, NEGATIVE 2, OPEN 5, LANE-PROPOSED 1 |
 | 5 | X:WEIGHT | 3 | 0 | 11 | DERIVED 2, CHOSEN 4, NEGATIVE 2, OPEN 2, LANE-PROPOSED 1 |
@@ -44,7 +44,7 @@
 - **Who holds it now:** the physical lane (its native stationary family, unreviewed).
 - **Owed on main:** read and verify that family's proof (P-749, item d).
 - **Blocks:** D:03 (Common dynamics), D:04 (The boundary and source law), D:10 (Quantitative particle physics).
-- **Under these names:** A:A08, A:A10, CO:S3, FL:05, FL:06, FL:12, G:GAP3, G:GAP5, T:NO-PLACE, W:NOVAL.
+- **Under these names:** A:A08, A:A10, CO:S3, FL:05, FL:06, FL:12, FL:28, G:GAP3, G:GAP5, T:NO-PLACE, W:NOVAL.
 
 ### 3. THE END. The law at the cusp. Tagged on the weave, chosen in the value frame, a conditional reduction in the lanes' model.
 
@@ -219,7 +219,7 @@
 | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
 | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
 
-## The register's open debts, by class (82)
+## The register's open debts, by class (81)
 
 | class | debts | the first by load |
 |---|---|---|
@@ -227,7 +227,7 @@
 | a false or stale statement in a foundation or front document | 12 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
 | a check that cannot fail, an instrument or a seal claim under a banked result | 8 | P-605: GENESIS v1.12 (l. 481) and COSMOLOGY_LEDGER row 4 call checked work unchecked (B1208 LEG 4). |
 | an unverified premise or seat result under a banked structural result | 12 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
-| added by B1833 (S300; the brainstorms re-read) | 4 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+| added by B1833 (S300; the brainstorms re-read) | 3 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
 | added at S305 (the closure prepared) | 3 | P-688: the confirmation cards (P-585, P-638) cannot be sealed the day B1839 passes without the frozen-row instrument at the exact end, the PMNS card's owed c |
 | added at S306k (the web seat's open-book relay) | 1 | P-733: B1010's consolidation list cites B132's 'm = 1 uniquely coherent', computed under a same-handed convention whose m = 1 word is not LR. |
 | added at S306o (the advisor seat's audit, 2026-11-10) | 1 | P-757: the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical amon |

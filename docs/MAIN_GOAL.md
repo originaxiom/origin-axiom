@@ -13,6 +13,12 @@ done. It was set on 2026-09-06 (the archive, its opening lines).
 Its state is **0 of 19**: no parameter has been derived (the archive, its note of 2026-10-30; the current state is in
 `docs/CAMPAIGN_STATUS.md`, its newest entries, which belong to the working record).
 
+By a rule the programme set itself on 2026-11-03 (`docs/FRAMING_LEDGER.md`, section G) the count of everything that is put
+in has to fall; if it does not, the programme is a reformulation and not a derivation, and says so. That count fell once, by
+one item, on 2026-11-06, and has not fallen since. So it is said here: **so far a reformulation, and not a derivation.** The
+line of work opened on 2026-12-24, which chooses no knot, keeps a list of its own. It began with seventeen choices and three
+whole numbers and stands at fourteen choices and two (B2064, B2071).
+
 ## Three joins, in order
 
 The goal is approached through three joins between the object and the Standard Model (the archive, "JOIN 1", "JOIN 2",

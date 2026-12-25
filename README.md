@@ -21,9 +21,9 @@ nothing in this block is typed by hand.*
 |---|---|
 | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
 | the foundations | `GENESIS.md` (v1.70) of 2026-12-23 |
-| arcs with a verdict | 1769: 1258 PROVED, 392 NEGATIVE, 106 OPEN, 13 RETRACTED |
-| points in the register | 914: 324 open (queued work, leads, and questions not yet decided), 590 closed |
-| the last review | Review 81 (2026-11-13), anchor `0e637ea9e` |
+| arcs with a verdict | 1770: 1259 PROVED, 392 NEGATIVE, 106 OPEN, 13 RETRACTED |
+| points in the register | 916: 324 open (queued work, leads, and questions not yet decided), 592 closed |
+| the last review | Review 99 (2026-12-24), anchor `9eab2b95f` |
 | the last landing | 2026-12-25; its entry heads `CHANGELOG.md` (the working record) |
 <!-- STATE:END -->
 

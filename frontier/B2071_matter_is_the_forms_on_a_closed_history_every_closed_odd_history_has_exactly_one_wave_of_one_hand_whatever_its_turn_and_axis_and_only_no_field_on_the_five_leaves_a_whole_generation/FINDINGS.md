@@ -65,13 +65,13 @@ all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gon
 | 8, the split | 2 | 2 | |
 | 9, three copies | 1, and the number three | the same | |
 
-**Fourteen, and the numbers four and three.** *This said thirteen. The least axis had gone out and "something charged stands" had come in; section 5 said so and the table did not count it (agy-002, M134). A trade is not a saving, and it is the second time (B2065).* What is saved is two, both in row 3. (The sealed note said twelve; agy-exp comes to thirteen by counting "forms, the hand by the parity" as one and leaving the axis among the choices. Whoever also charges that the four dimensions have a spin and the three have forms comes to fifteen, M134; what that premise is, B2072 says.)
+**Fourteen, and the numbers four and three.** *This said thirteen. The least axis had gone out and "something charged stands" had come in; section 5 said so and the table did not count it (agy-002, M134). A trade is not a saving, and it is the second time (B2065).* What is saved is two, both in row 3. (The sealed note said twelve; agy-exp comes to thirteen by counting "forms, the hand by the parity" as one and leaving the axis among the choices. Whoever also charges that the four dimensions have a spin and the three have forms comes to fifteen, M134.)
 
 ## 4. What it changes elsewhere
 
 - **The undisturbed state is no longer a premise.** On the two flat closed histories (B2068) the space's own spin is that state as it stands, so nothing is lost there; on every other it is the same up to a change of connection (B2064, theorem 3).
 - **B2067's three goes.** The flat state takes up a sign, forms on a curved space do not: the versions with T acting as 1 are then all t, six on trace six.
-- **A direction gives three, or one, everywhere.** If matter carried a direction of the space as well, the net number would be -3 on every closed odd history without an axis, and -1 with one (`verification/a_direction.py`). Before, three was tied to runs that leave the cube unturned (P-904). Nothing says that matter carries one. *It is the net number: on a curved space a direction is not flat, so there are no closed forms to count, and pairs of both hands may stand beside the three (M134). And a direction has no law of its own unless something is given (B2072).*
+- **A direction gives three, or one, everywhere.** If matter carried a direction of the space as well, the net number would be -3 on every closed odd history without an axis, and -1 with one (`verification/a_direction.py`). Before, three was tied to runs that leave the cube unturned (P-904). Nothing says that matter carries one. *It is the net number: on a curved space a direction is not flat, so there are no closed forms to count, and pairs of both hands may stand beside the three (M134). And a direction has no law of its own unless it may use the history's own lengths (B2072, A163).*
 - **P-906 is asked again in other words:** not whether the moves force a wave with spin, but whether they force forms.
 - **Conditions fall away.** B2063 and B2064 need the quarter, and leave out the runs that turn the cube by a half. Nothing here does.
 
@@ -82,7 +82,7 @@ all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gon
 3. *The whole hand sits at the two special points.* A closed three-space without them has the Euler number 0. So row 2, that special points are allowed, carries everything, and the forms have to be told how to behave there (as on the space's own covers).
 4. *It is blind.* The wave is the constant. It is there on every odd history and with every axis, and so it cannot help to choose one.
 5. From order five on, "something charged stands" is a premise (section 2), and is counted now.
-6. Why forms, and not functions alone, or spinors? A first-order operator needs more than functions. That is a reason and not a proof (P-906). *A better one: B2072.*
+6. Why forms, and not functions alone, or spinors? A first-order operator needs more than functions. That is a reason and not a proof (P-906). *(B2072 was to give a better one and does not: M136, A163.)*
 
 **With the split on the fibre the page still holds,** and agy-exp had expected that it would not: a sign that the run keeps moves the weak doublets from the constant to a two-form that sees the loop round both records, and they keep one wave of the same hand (26 of 26 cases; B2067, section 2). So u, d, e and the neutral one are the same everywhere, and Q and L are not.
 

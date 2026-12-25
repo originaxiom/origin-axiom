@@ -1,0 +1,18 @@
+LP             axis 3 a third    {'nothing': 0, 'sense': 0, 'parity, T +1': [], 'parity, T -1': [], 'state': 0, 'three directions': 1}
+LLP            axis 2 a quarter  {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 0, 'three directions': 1}
+LLLP           axis 3 a third    {'nothing': 0, 'sense': 0, 'parity, T +1': [], 'parity, T -1': [], 'state': 0, 'three directions': 1}
+LPLPLP         axis 1 no turn    {'nothing': 0, 'sense': 0, 'parity, T +1': [0, 0, 0], 'parity, T -1': [1, 1, 1], 'state': 0, 'three directions': 3}
+LLLLP          axis 2 a half     {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 1, 'three directions': 0}
+LPLPLLP        axis 2 a quarter  {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 0, 'three directions': 1}
+LLLLLP         axis 3 a third    {'nothing': 0, 'sense': 0, 'parity, T +1': [], 'parity, T -1': [], 'state': 0, 'three directions': 1}
+LPLPLLLP       axis 1 a half     {'nothing': 0, 'sense': 0, 'parity, T +1': [0, 0, 0], 'parity, T -1': [1, 1, 1], 'state': 2, 'three directions': 1}
+LPLLPLLP       axis 3 a third    {'nothing': 0, 'sense': 0, 'parity, T +1': [], 'parity, T -1': [], 'state': 0, 'three directions': 1}
+LPLPLPLPLP     axis 3 a third    {'nothing': 0, 'sense': 0, 'parity, T +1': [], 'parity, T -1': [], 'state': 0, 'three directions': 1}
+LLLLLLP        axis 2 a quarter  {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 0, 'three directions': 1}
+LPLPLLLLP      axis 2 a quarter  {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 0, 'three directions': 1}
+LPLLPLLLP      axis 2 a half     {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 1, 'three directions': 0}
+LPLLLPLLP      axis 2 a half     {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 1, 'three directions': 0}
+LLPLLPLLP      axis 2 a quarter  {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 0, 'three directions': 1}
+LPLPLPLPLLP    axis 2 a half     {'nothing': 0, 'sense': 0, 'parity, T +1': [0], 'parity, T -1': [1], 'state': 2, 'three directions': 1}
+11 runs of up to six adds on which the undisturbed state has a hand: the still field, the sign on the fibre and the state cannot be moved; the sign placed on the turn as well can, and the space keeps its own directions: True
+a field of type 3 + 2 on the fibre has 12 parts without a sign and 12 with one: 12 x 0 + 12 x 0 = 0 ways to move it; with the sign on the turn too 12 x 1 = 12

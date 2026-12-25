@@ -22579,3 +22579,19 @@ counted that is only a way of writing.
 **What it does not give:** why the forces are split, and why there are three.
 
 0 of 19.
+
+## 2026-12-25 — No dial left, and twelve letters that nobody had opened (S309l)
+
+**First, something we take back.** A few hours ago we thought we had found why matter is made of functions and their differences: because nothing else can be written on an empty space. The theorem is right. But a closed history is not an empty space; it has lengths of its own, and nobody has to give them. Two of us saw it within the hour, one from each side. So we do not know why.
+
+**A new pair of eyes.** The author had started another worker beside us, who read yesterday's pages and went off alone. It came back with something we had not asked: once a history is closed, is there still a dial on it that somebody could turn? There is none. The spaces cannot be bent, but for a few of the shortest, and nothing that lives on them can be moved. So we need no longer ask where a dial stands. We have to ask which history it is.
+
+**It also found** that all our tests together could no longer be started, because two files of ours bear the same name. Nobody had seen it, since we always run a part.
+
+**What happened.** One of us had written twelve letters in November. They were noted in the lists, each by its title, and never read to the end. Tonight they were.
+
+**What was in them.** Five sentences of ours that were wrong, and had been for a month. A front page that had named the wrong last review for six weeks. And a rule that we had made for ourselves and forgotten: the number of things we put in by hand has to go down, and if it does not, we have to say that we are only telling the known story in other words.
+
+**So we say it.** The number went down once, by one, at the beginning of November, and not since. So far this is a retelling, and not a derivation. The road we have been on for two days, where no knot is chosen, keeps a list of its own, and that one is going down: seventeen things and three numbers at first, fourteen and two now.
+
+0 of 19.

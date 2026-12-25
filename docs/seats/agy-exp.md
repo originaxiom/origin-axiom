@@ -1788,6 +1788,8 @@ Then commit your status file and your first card, and push. You need ask the own
 
 ## Your cards
 
+*(2026-12-25: this table and the list after it are weeks old. The newest message above says how things stand.)*
+
 *[Brought up to date on 2026-11-18, at your word: this table and the list under it had stood since 2026-11-12.]*
 
 | card | what | state |

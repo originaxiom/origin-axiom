@@ -23,6 +23,7 @@ a rule here wrong, or in its way, says so to main in a note; main amends the pag
 | agy-exp (the session of the loop's branch) | `docs/seats/agy-exp.md` | verifies the pure mathematics of the SM seat and of the web seat | through the mask; main may run its sealed, dependency-free scripts in a sandbox to reproduce them (the author's ruling of 2026-11-24) |
 | the advisor seat (cld-advisor) | `docs/seats/cld-advisor.md` | builds five packages of the clean-up; is not asked to verify | directly |
 | the physical lane | `docs/seats/physical.md` | builds the packages on the action and the dynamics; its results are verified by the SM seat | its mathematical files, through the second mask |
+| the closed line (cld-fermat) | `docs/seats/cld-fermat.md` | what the closed histories are and what can stand on them; its results are checked by main, and by another seat where something rests on them | directly |
 | main (cc) | — | directs; recomputes what decides; lands; keeps the map, the programme and the register | — |
 
 No seat verifies its own work. No seat gives a verdict on what it built.

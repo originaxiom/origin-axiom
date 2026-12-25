@@ -1,4 +1,4 @@
-# B1923 — The load-bearing negatives of 2026-10-30 to 2026-11-13 re-examined, and one clue computed: the line's twin exchanges the two icosahedral triplets of the Weil representation
+# B1923 — The load-bearing negatives of 2026-10-30 to 2026-11-13 re-examined, and one clue computed: the line's twin exchanges the two icosahedral triplets of the Weil representation [corrected 2026-12-25: the change of the Weil class exchanges them, and not the twin]
 
 **Verdict: PROVED** (the computation of § 2's clue; the rest is a ledger and its readings). cc (main), 2026-11-13
 (S306p), at the author's instruction: re-verify the load-bearing negatives, those against expectation first, and after
@@ -18,7 +18,7 @@ No data. **0 of 19.**
 - **The clue computed** (`verification/weil_twin.py`): in the Weil representation of SL(2, F₅) on ℂ⁵, the triplet's
   eigenvalues under T are the fifth roots with exponents {0, 2, 3} (trace (1 − √5)/2) for the additive character ψ, and
   {0, 1, 4} (trace (1 + √5)/2) for ψ scaled by 2; scaling by 4, a square, changes nothing (the control). Scaling by 2 is
-  the line's twin map (B1914). So **the twin exchanges the two Galois-conjugate icosahedral triplets 3 and 3′.**
+  the line's twin map (B1914). So **the twin exchanges the two Galois-conjugate icosahedral triplets 3 and 3′.** *[CORRECTED 2026-12-25, the web seat's W-P1b, computed again by main (`web_wp1b_check.py` in B1953's verification): false. To scale the character by 2 is to change the Weil class. The line's twin moves the labels by 2 in both directions, a map of determinant 4, a square, and keeps the class. What exchanges the two triplets is the change of class.]*
 
 Source: `LOAD_BEARING_NEGATIVES.md` beside this page (a read-only reader's scan: 26 rows, each quoted with file and line;
 B1918 listed apart as retracted). This page adds, for each: the status of an INDEPENDENT second computation, who runs
@@ -71,7 +71,7 @@ it next, and main's contemplation, with every clue entered as a lead. The cards 
   moves act on ℂ⁵ through SL(2, F₅) as 3 ⊕ 2. **Clue, computed today (`weil_twin.py`):** in the Weil representation of
   SL(2, F₅) on ℂ⁵, the triplet's eigenvalues under T are the 5th roots with exponents {0, 2, 3} for the additive
   character ψ, trace (1 − √5)/2, and {0, 1, 4} for ψ scaled by 2, trace (1 + √5)/2: **scaling by 2, which is the line's
-  twin map (B1914), exchanges the two Galois-conjugate icosahedral triplets 3 and 3′.** If W31's ℂ⁵ is this Weil
+  twin map (B1914), exchanges the two Galois-conjugate icosahedral triplets 3 and 3′.** *[False: the change of class does; corrected above, 2026-12-25.]* If W31's ℂ⁵ is this Weil
   representation, then the hand's one bit (B1915) is the choice of which icosahedral triplet the moves act through. Lead:
   check that identification against W31's construction, and whether the anomaly count differs between 3 and 3′ (it may
   not: the two are Galois-symmetric) — if it does not, the wall stands and the clue still ties the hand to the triplet.

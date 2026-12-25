@@ -1436,6 +1436,8 @@ Then commit your status file and your first card, and push. You need ask the own
 
 ## Your cards
 
+*(2026-12-25: this table and the list after it are weeks old. The newest message above says how things stand.)*
+
 | card | what | state |
 |---|---|---|
 | SM-C1 | verify the physical lane's ten hand derivations of 2026-10-27 to 29 (batch V1) | **closed** by you at 868170ce: ten reproduced, by your account. Registered (harvest row 1707); main's own recomputation owed |

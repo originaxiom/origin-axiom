@@ -100,5 +100,6 @@ What every seat has sent, what became of each item and what each has shown it ca
 | agy-002 | the branch verify under its own name, cut from main on 2026-11-11 for its cards (registered as the lane `agy002`); before it the branch stage4-sync-2026-11-11 of the agy lane, and an earlier audit branch it names | `docs/seats/agy-002.md` |
 | agy-exp | the branch self-consistent-loop-2026-11-11 of the agy lane | `docs/seats/agy-exp.md` |
 | cld-advisor | the advisor seat | `docs/seats/cld-advisor.md` |
+| cld-fermat | the branch cld/intelligent-fermat-4en5k8, a session the author started on 2026-12-25; the name is from its own status file (entered 2026-12-25) | `docs/seats/cld-fermat.md` |
 
 Each name was given by the owner and reported by the session itself. Neither agy-002 nor agy-exp is the seat registered above as the explore seat. Main writes to every seat on its page under `docs/seats/`; the protocol is `docs/seats/README.md`.

@@ -1,5 +1,5 @@
 A. k + 2 - [(z - xy/2)^2 + x^2 + y^2 (1 - x^2/4)] = 0 : every term is >= 0 for |x| <= 2, and all vanish only at x = y = z = 0
    20000 random states: k from -1.9976 to 2.0000
    at the common point l = [[-1.0, 0.0], [0.0, -1.0]] ; so nothing there survives making l trivial
-B. swap twice on the doublet: [[1.0, -0.0], [0.0, 1.0]]  determinant of the swap: -1.0  of L: 1.0
+B. swap twice on the doublet: [[1.0, 0.0], [0.0, 1.0]]  determinant of the swap: -1.0  of L: 1.0
    4095 odd runs of up to 12 adds (words, not classes): exceptions to "hand = sign of the imaginary part of the trace": 0; without a hand (trace 0): 1706; every even run has a real trace: True
