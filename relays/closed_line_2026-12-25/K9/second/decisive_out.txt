@@ -1,0 +1,6 @@
+DECISIVE: A: T = 1, N = 1..11, D up to 2N+4, all states: exactly one D only for N = [5], D = [4]; no D for N = [1, 2, 3]; odd N have D = 4, 8, .. up to 2N-6; even N >= 4 have every D = 4, 8, .. tested | holds: True
+DECISIVE: B: D = 4, N = 1..11, a = number of entries -1: {1: [], 2: [], 3: [], 4: [0, 2, 4], 5: [0], 6: [0, 2, 4, 6], 7: [0, 2], 8: [0, 2, 4, 6, 8], 9: [0, 2, 4], 10: [0, 2, 4, 6, 8, 10], 11: [0, 2, 4, 6]}; exactly one T only for N = [5] | holds: True
+DECISIVE: C: N = 5, D = 4: only T = 1 stands for 2n = [2, 4, 6, 8, 10, 12]; rank of triples against pairs = 10 of 10, so the same for T of any order | holds: True
+DECISIVE: D: T = cP, D = 4, every root c tried; c that stand: {5: [], 13: [], 17: ['+1'], 25: ['+1'], 29: ['-1'], 37: ['-1'], 53: ['-1'], 65: ['+1'], 85: ['-1']} | holds: True
+DECISIVE: D: roots c with 1 < order(c^2) < N fail at m = 1 since 4 S2 is not 0: {25: {5: 20}, 65: {5: -14500, 13: 1820}, 85: {5: -497500, 17: 19380}} | holds: True
+DECISIVE: E: t = 1..200 give 192 different N; t with N = 5: [1, 4, 6] | holds: True

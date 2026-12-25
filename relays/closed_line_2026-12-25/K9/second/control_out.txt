@@ -1,0 +1,8 @@
+CONTROL: planted error: hand of z = -1 read as +1
+CONTROL: line 1 (A) holds: True
+CONTROL: line 2 (B) holds: False
+CONTROL: line 3 (C) holds: False
+CONTROL: line 4 (D) holds: False
+CONTROL: line 5 (D) holds: False
+CONTROL: line 6 (E) holds: True
+CONTROL: lines that fail: 4

@@ -1,0 +1,33 @@
+A. T = 1.  Every even state, every power m = 0..N+3, whole numbers.
+  N= 1 D tested 2.. 6  stands: []  powers m that are not zero: [0]  same as rule: True
+  N= 2 D tested 2.. 8  stands: []  powers m that are not zero: [0]  same as rule: True
+  N= 3 D tested 2..10  stands: []  powers m that are not zero: [0, 2, 3, 4, 5, 6]  same as rule: True
+  N= 4 D tested 2..12  stands: [4, 8, 12]  powers m that are not zero: [0, 2, 4, 6]  same as rule: True
+  N= 5 D tested 2..14  stands: [4]  powers m that are not zero: [0, 2, 4, 5, 6, 7, 8]  same as rule: True
+  N= 6 D tested 2..16  stands: [4, 8, 12, 16]  powers m that are not zero: [0, 2, 4, 6, 8]  same as rule: True
+  N= 7 D tested 2..18  stands: [4, 8]  powers m that are not zero: [0, 2, 4, 6, 7, 8, 9, 10]  same as rule: True
+  N= 8 D tested 2..20  stands: [4, 8, 12, 16, 20]  powers m that are not zero: [0, 2, 4, 6, 8, 10]  same as rule: True
+  N= 9 D tested 2..22  stands: [4, 8, 12]  powers m that are not zero: [0, 2, 4, 6, 8, 9, 10, 11, 12]  same as rule: True
+  N=10 D tested 2..24  stands: [4, 8, 12, 16, 20, 24]  powers m that are not zero: [0, 2, 4, 6, 8, 10, 12]  same as rule: True
+  N=11 D tested 2..26  stands: [4, 8, 12, 16]  powers m that are not zero: [0, 2, 4, 6, 8, 10, 11, 12, 13, 14]  same as rule: True
+  N=12 D tested 2..28  stands: [4, 8, 12, 16, 20, 24, 28]  powers m that are not zero: [0, 2, 4, 6, 8, 10, 12, 14]  same as rule: True
+  First odd power for odd N: value at one point against -(N!/2) x_1..x_N
+  N= 3 equal: True
+  N= 5 equal: True
+  N= 7 equal: True
+  N= 9 equal: True
+  N=11 equal: True
+B. D = 4, T T = 1, a = number of entries -1 (even).
+  N= 1 a tested [0]  stands: []  count: 0  same as rule: True
+  N= 2 a tested [0, 2]  stands: []  count: 0  same as rule: True
+  N= 3 a tested [0, 2]  stands: []  count: 0  same as rule: True
+  N= 4 a tested [0, 2, 4]  stands: [0, 2, 4]  count: 3  same as rule: True
+  N= 5 a tested [0, 2, 4]  stands: [0]  count: 1  same as rule: True
+  N= 6 a tested [0, 2, 4, 6]  stands: [0, 2, 4, 6]  count: 4  same as rule: True
+  N= 7 a tested [0, 2, 4, 6]  stands: [0, 2]  count: 2  same as rule: True
+  N= 8 a tested [0, 2, 4, 6, 8]  stands: [0, 2, 4, 6, 8]  count: 5  same as rule: True
+  N= 9 a tested [0, 2, 4, 6, 8]  stands: [0, 2, 4]  count: 3  same as rule: True
+  N=10 a tested [0, 2, 4, 6, 8, 10]  stands: [0, 2, 4, 6, 8, 10]  count: 6  same as rule: True
+  N=11 a tested [0, 2, 4, 6, 8, 10]  stands: [0, 2, 4, 6]  count: 4  same as rule: True
+  N=12 a tested [0, 2, 4, 6, 8, 10, 12]  stands: [0, 2, 4, 6, 8, 10, 12]  count: 7  same as rule: True
+all rows same as the rules: True

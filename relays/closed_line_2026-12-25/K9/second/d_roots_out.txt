@@ -1,0 +1,35 @@
+D. T = cP.  v = (charged hand, m=1 zero, m=3 zero), D = 4.
+Blocks of P (values 1, i, -1, -i) from cycles and again from traces:
+  N up to 1000 in the list: 46 N, 130 pairs (N, r): always k+1, k, k, k with N = 4k+1 and det = (-1)^k: True
+Route 1, all states, every root c:
+  N= 5 roots c: 5  by order q of c^2: {1: [(True, False, False)], 5: [(False, True, True)]}  c that stand: []  counting route same: True
+  N=13 roots c: 13  by order q of c^2: {1: [(True, True, False)], 13: [(False, True, True)]}  c that stand: []  counting route same: True
+  N=17 roots c: 17  by order q of c^2: {1: [(True, True, True)], 17: [(False, True, True)]}  c that stand: ['+1']  counting route same: True
+Route 2, counting, every root c:
+  N= 25 by order q of c^2: {1: (True, True, True), 5: (True, False, False), 25: (False, True, True)}  c that stand: ['+1']
+  N= 29 by order q of c^2: {1: (True, True, True), 29: (False, True, True)}  c that stand: ['-1']
+  N= 37 by order q of c^2: {1: (True, True, True), 37: (False, True, True)}  c that stand: ['-1']
+  N= 41 by order q of c^2: {1: (True, True, True), 41: (False, True, True)}  c that stand: ['+1']
+  N= 53 by order q of c^2: {1: (True, True, True), 53: (False, True, True)}  c that stand: ['-1']
+  N= 61 by order q of c^2: {1: (True, True, True), 61: (False, True, True)}  c that stand: ['-1']
+  N= 65 by order q of c^2: {1: (True, True, True), 5: (True, False, False), 13: (True, False, False), 65: (False, True, True)}  c that stand: ['+1']
+  N= 85 by order q of c^2: {1: (True, True, True), 5: (True, False, False), 17: (True, False, False), 85: (False, True, True)}  c that stand: ['-1']
+  N=101 by order q of c^2: {1: (True, True, True), 101: (False, True, True)}  c that stand: ['-1']
+  N=113 by order q of c^2: {1: (True, True, True), 113: (False, True, True)}  c that stand: ['+1']
+  N=125 by order q of c^2: {1: (True, True, True), 5: (True, False, False), 25: (True, False, False), 125: (False, True, True)}  c that stand: ['-1']
+  N=145 by order q of c^2: {1: (True, True, True), 5: (True, False, False), 29: (True, False, False), 145: (False, True, True)}  c that stand: ['+1']
+Route 2, only c = (-1)^k:
+  46 N up to 1000: fails only for N = [5, 13]
+The number S2 that kills 1 < q < N (RESULT.md, D, step 4):
+  pairs (N, q) with N up to 5100: 172, S2 = 0 in 0; sign as proved: True; equals the walk count for n up to 400: True
+  N=25: 3E_0 - 2E_1 - E_2 = 4 S2, by q: {5: 20}  same both ways: True
+  N=65: 3E_0 - 2E_1 - E_2 = 4 S2, by q: {5: -14500, 13: 1820}  same both ways: True
+  N=85: 3E_0 - 2E_1 - E_2 = 4 S2, by q: {5: -497500, 17: 19380}  same both ways: True
+  N=125: 3E_0 - 2E_1 - E_2 = 4 S2, by q: {5: 308437500, 25: 2375100}  same both ways: True
+  N=145: 3E_0 - 2E_1 - E_2 = 4 S2, by q: {5: -5579687500, 29: 26898080}  same both ways: True
+  N=5 c=-1: the m=1 form is -4 times the product of the 1 x_j in the block of -1 of P, at a point: True
+  N=13 c=-1: the m=3 form is -384 times the product of the 3 x_j in the block of -1 of P, at a point: True
+Still weaker reading: only the parts of the commuting group with no U(1)
+(sum of x = 0 in every block), c = (-1)^k, (charged hand, m=1, m=3) at a point:
+  N=5: (True, 0, 0) (one free charge, so one point decides)   N=13: (True, 0, 768)
+all as proved: True

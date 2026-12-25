@@ -1,0 +1,15 @@
+C. N = 5, D = 4. T = exponents mod 2n, sum 0, up to permuting.
+  2n= 2  T tested:     3  no anomaly:     1  of these without a charged hand:     0  stands: [(0, 0, 0, 0, 0)]
+  2n= 4  T tested:    14  no anomaly:     1  of these without a charged hand:     0  stands: [(0, 0, 0, 0, 0)]
+  2n= 6  T tested:    42  no anomaly:     1  of these without a charged hand:     0  stands: [(0, 0, 0, 0, 0)]
+  2n= 8  T tested:    99  no anomaly:     1  of these without a charged hand:     0  stands: [(0, 0, 0, 0, 0)]
+  2n=10  T tested:   201  no anomaly:    13  of these without a charged hand:    12  stands: [(0, 0, 0, 0, 0)]
+  2n=12  T tested:   364  no anomaly:    11  of these without a charged hand:    10  stands: [(0, 0, 0, 0, 0)]
+  2n=14 (extra)  T tested:   612  no anomaly:    67  of these without a charged hand:    66  stands: [(0, 0, 0, 0, 0)]
+  2n=16 (extra)  T tested:   969  no anomaly:   111  of these without a charged hand:   110  stands: [(0, 0, 0, 0, 0)]
+  2n=18 (extra)  T tested:  1463  no anomaly:   247  of these without a charged hand:   246  stands: [(0, 0, 0, 0, 0)]
+  2n=20 (extra)  T tested:  2126  no anomaly:   401  of these without a charged hand:   400  stands: [(0, 0, 0, 0, 0)]
+  2n=22 (extra)  T tested:  2990  no anomaly:   723  of these without a charged hand:   722  stands: [(0, 0, 0, 0, 0)]
+  2n=24 (extra)  T tested:  4095  no anomaly:  1033  of these without a charged hand:  1032  stands: [(0, 0, 0, 0, 0)]
+  rank of the 10 x 10 table triples against pairs of 5 places: 10
+only T = 1 stands in every row: True
