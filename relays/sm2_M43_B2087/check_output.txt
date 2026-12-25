@@ -1,0 +1,4 @@
+1. 66 histories up to 13 letters: determinant -1, no first Betti number on the two-sided space, so 1 + 1 = 2 fixed places; the loop l goes to its opposite; with a sign one step, which T turns round. Exceptions: []
+2. histories of trace 1: [(1,)]  trace 5: [(5,)]  one tick has trace a, three have abc + a + b + c: True  least trace at 3, 5, 7 ticks: [4, 11, 29]
+3. three fields, degree along the history (3 is needed) and letters (5, with a scalar of one letter or four): {'Qu': (3, 5), 'Qd': (3, 10), 'Le': (3, 10)}
+   the forces that are gone take u, d, e into Q, L and back; degrees {'Q-u': (2, 0), 'Q-e': (2, 0), 'L-d': (2, 0)} : no overlap at any place through a function; the triplet's step would need QQ, QL, ud, ue in degree 2: {'QQ': 4, 'QL': 4, 'ud': 0, 'ue': 0}
