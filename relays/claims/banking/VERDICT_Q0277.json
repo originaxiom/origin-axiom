@@ -1,0 +1,22 @@
+{
+ "card": "Q0277",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned for one row of the effect line. Every number holds, and the printed seeds mend what this seat returned Q0030 for. The row is P-882 (K9). It is the listening line: what the moves together do on the finite levels, and frame C's covariance. This seat has read it whole: it names no volume, departure, saddle, neck or metallic ground, and nothing computed on this card limits anything it says. On Q0030 the layers and the bundles bore on it; they have gone to another card. Main settled Q0260 on the same point: an effect names only what the card bears on. To refile: drop P-882 from touches, effect and premises. Nothing else needs to change. P-775 is borne on: it asks at what rate a departure's invariants settle, and for the other metallic grounds. Recomputed by this seat's own code at 90 digits. Bronze: from its own random starts this seat finds the fixed point with every Im w > 0; its z is a root of fac_8, its tr J a root of the quartic (both irreducible), 54 < tr J < 55; with unit eigenvectors the larger mixed derivative is 16.6483 for the linear map and below 1e-45 for Phi. The seeds: one pass from each printed z_0 closes to 1e-6, and Newton reaches 1e-38 in 3 steps. Continued by splicing one ground cycle at floor((k - 1)/2)|P|, every orbit to k = 14, 11 and 9 is found, with every Im w > 0. The fit on the five values of k before the last has |D_1| < 1e-15, |D_2| > 1e-5 and a residual below 1e-22 at the last k on all three families; floor(10^12 D_2) = 390147065, 3840331693, 557577467, as printed. Without D_2 the residual is more than 1000 times worse, read either as C_0, C_1, C_2 on three values of k or as C_0, C_1, D_1, C_2 on four. (The card says \"the penultimate 3 values of k\" and does not say which terms are kept: a remark.) Disclosed (K1): the runner's notice gave the peer's grade on Q0277 in a word; nothing else filed on it. The control (Phi_{1,1} = 0, and D_2 left out of the five-term fit) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0277_own.py",
+  "sha256": "a7e372353e352f33",
+  "run_as": "python3 relays/claims/banking/q0277_own.py",
+  "control": "python3 relays/claims/banking/q0277_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "f7646859017b2e73"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
