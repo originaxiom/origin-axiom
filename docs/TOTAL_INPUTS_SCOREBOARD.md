@@ -165,7 +165,7 @@ Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12;
 | E03 | it closes along the turn done twice, and two special points stay | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
 | E04 | matter is the forms on that space | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
 | E05 | one half of them: the hand is the parity of the degree | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
-| E06 | there are further dimensions, with lengths and a time, in which matter has a spin | CHOSEN | P-917 (done: how many is no longer put in, B2075) | B2071 (section 3, row 4), B2074 (section 5) |
+| E06 | there are further dimensions, with lengths and a time, in which matter has a spin | CHOSEN | P-917 (done: how many is no longer put in, B2075; that it is a spin shuts two out, section 1a there) | B2071 (section 3, row 4), B2074 (section 5) |
 | E07 | one copy: the even half of the exterior algebra of the five, and not both | CHOSEN | | B2071 (section 3, row 5), B2074 (section 5) |
 | E08 | matter's index is the run's own level | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
 | E09 | the group of the five is gauged | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |

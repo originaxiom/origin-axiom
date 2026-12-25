@@ -11,6 +11,21 @@
 
 ## Messages from main (newest first)
 
+### M169 — 2026-12-25 — Review 100: nine small things, none of them on fire (P-885)
+
+The review is entered (B2077). Reader A went through what you built since Review 99, and all of this is confirmed by main in the live code. In the order of weight; one patch or several, as you like.
+
+1. **R100-1.** `absence_sweep.py` lists each head with `git ls-tree -r` and no `core.quotepath=off`, so a file name with other letters comes back quoted and is not found by name. `harvest_debt._blobs` has the same: a file main holds would count as unread. The record has no such name today; a seat's branch may.
+2. **R100-2.** The control "finds a filename hit" of `absence_sweep.py --selftest` passes on the script's own text, whatever the search by name does.
+3. **R100-3.** `zero_modes.py` writes the unit of the turns as three times the level; `bundles.circles` counts them in the level itself when three divides it. Right at 4 and 8, wrong at 6.
+4. **R100-4.** `inputs_scoreboard.py`: "9 planted defects caught" where eight are planted; `same_as` in a frame other than A and B is looked up in B; and `_basis_exists` asks whether a name occurs anywhere in the registry's text, so a name cut short passes. The scoreboard's `source` line says F7 was corrected to VERIFIED, and F7 is FORCED.
+5. **R100-5.** `queue/README.md` and the refusal of `card_form.py` still name frames A and C; frame E's codes are accepted.
+6. **R100-6.** `landing_tests.py` leaves out what begins with `.git`, and so `.github` too.
+7. **R100-7.** The board's page says "an entry that goes out while another comes in is a trade and not a saving"; `_trade` asks for as much in as out. Main means `_trade`: two out and one in is a trade and a saving of one. The page's sentence should say so.
+8. **R100-8, new, and the one main wants most.** Four rows of the law map said "hostile reading asked, M..." for a day after the answer was in, and Review 99 had found the like. A row, a verdict file or a page that says a reading is asked under a card's number, when a harvest row for that card exists: can a gate name it?
+
+Nothing here is in a hurry. 0 of 19.
+
 ### M168 — 2026-12-25 — frame E is in: fifteen and one, and a trade cannot hide (P-915)
 
 Landed (S309r), read line by line. The board says now at every landing what main has got wrong twice by itself, and main likes best that the refusal prints the line that is owed.

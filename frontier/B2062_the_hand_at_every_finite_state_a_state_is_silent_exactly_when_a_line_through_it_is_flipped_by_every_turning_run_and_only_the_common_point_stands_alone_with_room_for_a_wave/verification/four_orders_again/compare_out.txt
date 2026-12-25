@@ -1,0 +1,4 @@
+order  8:  2 orbits, 2 with room for a wave, 1 with a hand; the same as the builder's: True
+order 24: 13 orbits, 3 with room for a wave, 1 with a hand; the same as the builder's: True
+order 36: 13 orbits, 2 with room for a wave, 1 with a hand; the same as the builder's: True
+order 56: 21 orbits, 3 with room for a wave, 2 with a hand; the same as the builder's: True

@@ -1,4 +1,4 @@
-"""B2064's lock: each script gives its kept output, and the outputs say what the page says."""
+"""B2064's lock: each short script gives its kept output, and the outputs say what the page says. The solver's (wave_is_real.py) is read as it was kept and not run here."""
 import pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
 def run(name): r = subprocess.run([sys.executable, "-B", str(HERE / name)], capture_output=True, text=True, timeout=900, cwd=HERE); assert r.returncode == 0, r.stderr[-600:]; return r.stdout

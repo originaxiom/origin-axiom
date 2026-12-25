@@ -1,6 +1,6 @@
 # B2067 — The undisturbed state comes in as many versions as a closed history's trace; five is the own level of only five histories; and only at trace six do the state and the five close together, and there three versions have a hand: room for three, and no reason for them
 
-**Verdict: PROVED** for the counts and the closings (exact; by hand and by two computations, one of them blind; data-free). Main, 2026-12-25; sealed at 02:03 that night (SHA-256 c207bb2060e7c33f58ceaf0c96972c73bc08b418905d578d5f96ed0a04734943, `verification/sealed/`), then asked blind of agy-exp (M103, harvest row 2204), which finds the same counts; and found by agy by itself the same night, from covers (row 2216, section 5). Read hostilely by agy-002 (M129, harvest row 2218), its expectations first and with its own code: **the counts stand; the reading is weaker than it looked.** Four sentences said more than they show and three things against it were missing; each is mended or added at its place. **That the versions are generations is not claimed; section 6 says what
+**Verdict: PROVED** for the counts and the closings (exact; by hand and by two computations, one of them blind; data-free). Main, 2026-12-25; sealed at 02:08 that night (SHA-256 c207bb2060e7c33f58ceaf0c96972c73bc08b418905d578d5f96ed0a04734943, `verification/sealed/`), then asked blind of agy-exp (M103, harvest row 2204), which finds the same counts; and found by agy by itself the same night, from covers (row 2216, section 5). Read hostilely by agy-002 (M129, harvest row 2218), its expectations first and with its own code: **the counts stand; the reading is weaker than it looked.** Four sentences said more than they show and three things against it were missing; each is mended or added at its place. **That the versions are generations is not claimed; section 6 says what
 speaks against it.** The question of P-911; it touches P-904. A weave result: every closed run with an odd number of swaps. **0 of 19.**
 
 ![Versions with a hand, against the trace of the history](figures/versions-by-trace.svg)
@@ -35,7 +35,7 @@ A version is kept with no sign to spare, and then T acts as on the undisturbed s
 | t even, an even number of adds | t | t / 2 |
 | t even, an odd number of adds | t | t / 4 |
 
-Where the undisturbed state itself has a hand, **the versions with a hand are the odd part of the trace,** and all have its hand. (On the runs that turn the cube by a half the undisturbed state has none, and others have; there the sense is not fixed by what is put in.)
+Where the undisturbed state itself has a hand, **the versions with a hand are the odd part of the trace,** and all have its hand. *By hand, for every run (added after Review 100, whose reader saw that the 42 classes were all there was):* a sign that is needed is one the run does not make by itself. Where the run turns the cube by a quarter, its unit stands across the turn's axis, and a quarter turn with a half-turn across it is a half-turn; on an unturned run the product is the half-turn itself; and a half-turn has no hand at the quarter (B2063). So the first kind is left, t divided by the number of signs kept. That is odd: t is 4 modulo 8 on an unturned run, which keeps four signs, even and no multiple of 4 on a quarter turn, which keeps two, and odd on a third, which keeps one (`verification/by_residues.py`: all 768 moves modulo 8). (On the runs that turn the cube by a half the undisturbed state has none, and others have; there the sense is not fixed by what is put in.)
 
 ## 2. Each has exactly one wave, if matter is the forms
 
@@ -56,7 +56,7 @@ The own level of a run is the odd part of t t + 4. It is five only if t t + 4 is
 | **L L P L P L P** | **6** | a quarter | 6 | **3** | 1 | 4, 12, 20, ... | 4, 8, 12, ... | **yes, at four** |
 | **L L L L L L P** | **6** | a quarter | 6 | **3** | 1 | 4, 12, 20, ... | 4, 8, 12, ... | **yes, at four** |
 
-**So with five for its level a history keeps at most three such versions.** Without the level there is no bound: the count grows with the trace.
+**So with five for its level a history keeps at most three such versions** of the undisturbed state with a hand. *(Of the forms with a phase it keeps six, section 6, point 8.)* Without the level there is no bound: the count grows with the trace.
 
 *And "five for its level" has to be taken to the letter (M129).* If it is enough that the prime five is in the level, there is no bound either: trace 14 has the level 25, closes the state and the five things at four as well, and keeps seven versions with a hand; trace 11 has 125 and keeps eleven. What leaves them out is the premise that the matter's index IS the run's own level; then they would belong to SU(25) and SU(125), and not to SU(5).
 
@@ -82,7 +82,7 @@ With T nothing, a and b generate a group of six things, **Z6 = Z2 x Z3: the one 
 **What speaks against it** (1 to 5 mostly agy-exp's, asked to be as hard as it could):
 
 1. *A version is a different flat background.* In the usual view a world has one of them, and the versions would be three worlds and not three generations in one. That matter stands in every version its history keeps is a new premise, and nothing here asks for it.
-2. One, two or all three of them are equally consistent.
+2. One, two or all three of them are equally consistent. *(As long as nothing asks the versions' own symmetry to be exact. On the cover it is a motion of space, and gravity would ask it. Then the one without phases can stand alone, the two others together, or all three, and never the one with only one of the others; it is the same for five and for seven versions, and the least set with the first and another has three. So one alone stays allowed, and nothing asks for the three. agy, harvest row 2251; made again by main, `verification/exact_versions.py`.)*
 3. They are not alike. One is its own conjugate, with a constant wave; two are each other's conjugates, with a flux; undoing both records (a to a^-1, b to b^-1) exchanges those two.
 4. The phase lies over the whole of matter. A gauge field cannot do that: such a charge has an anomaly. So nothing in the line makes the phases or carries them.
 5. The level does the work of the bound, and that the matter's index is the run's own level is itself put in.
@@ -99,7 +99,7 @@ With T nothing, a and b generate a group of six things, **Z6 = Z2 x Z3: the one 
 
 ## 7. What it would do to the count
 
-**Nothing is saved (M129; this section said that three numbers become two).** The six gives the five only with the rule of the own level, and with five taken to the letter; and to say six is to pick a run, with two still to choose between. As it was written: if one took it, the premise "three copies" goes and the premise "every version the history keeps" comes, one for one; and the numbers five and three go and the number six comes. So the choices stay sixteen (B2065, section 6), and of the whole numbers four and six are left in the place of four, five and three. **And a fourth generation would have no room,** with five taken to the letter. It is not taken here.
+**Nothing is saved (M129; this section said that three numbers become two).** The six gives the five only with the rule of the own level, and with five taken to the letter; and to say six is to pick a run, with two still to choose between. As it was written: if one took it, the premise "three copies" goes and the premise "every version the history keeps" comes, one for one; and the numbers five and three go and the number six comes. So the choices stay sixteen (B2065, section 6), and of the whole numbers four and six are left in the place of four, five and three. *(Overtaken: the five has gone with the run, B2065, and the four with the five, B2075. What would be left to gain is a six in the place of a three.)* **And a fourth generation would have no room,** with five taken to the letter and the undisturbed state for the matter. It is not taken here.
 
 ## Not claimed
 

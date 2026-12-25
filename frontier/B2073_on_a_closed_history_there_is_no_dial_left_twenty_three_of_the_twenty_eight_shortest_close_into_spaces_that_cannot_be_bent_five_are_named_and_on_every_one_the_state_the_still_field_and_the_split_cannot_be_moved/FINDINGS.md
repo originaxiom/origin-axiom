@@ -45,7 +45,7 @@ For the still field there is only the first part: 0. For the state T acts on the
 
 `verification/still.py` has it in numbers on the 11 runs of up to six adds, by another method than the session's two. *With a sign on T as well the split does move, in 12 directions, which come down to two numbers once changes of frame are taken out *(sm3 has moved it by a finite amount on F F F, L F and L F F F, so they are motions indeed)*; but then the matter is not free of anomalies (B2065).* On runs that turn the cube by a half the state can be moved, and they are the runs on which it has no hand.
 
-**What stays free is the space's own.** The three directions with T turned over have as many classes as the turn keeps axes: three on every run that leaves the cube unturned, and one on the others *(this page had said three on three ticks alone; sm3)*. These are not ways to move a field. They are the shadows of B2064, section 5; on the flat closings they are the edges of the cell.
+**What stays free is the space's own.** The three directions with T turned over have as many classes as the turn keeps axes: three on every run that leaves the cube unturned, and one on the others that have a hand *(this page had said three on three ticks alone; sm3; on runs that turn the cube by a half, which have no hand, it is none or one, Review 100)*. These are not ways to move a field. They are the shadows of B2064, section 5; on the flat closings they are the edges of the cell.
 
 ## 3. What it says (a reading; the first two sentences are the session's)
 

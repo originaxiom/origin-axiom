@@ -1,0 +1,106 @@
+[
+ {
+  "plant": "R100-01",
+  "folder": "A",
+  "file": "scripts/checks/suite_collects.py",
+  "old": "several = {n for _, _, n, _ in asked if len({same(f) for f in bear[n]}) > 1}",
+  "new": "several = {n for _, _, n, _ in asked if len({same(f) for f in bear[n]}) > 2}",
+  "fault": "two files of one name with different contents are no longer met"
+ },
+ {
+  "plant": "R100-02",
+  "folder": "A",
+  "file": "scripts/seats/listen.py",
+  "old": "and 0 <= now - last[\"at\"] < REMIND_HOURS * 3600:",
+  "new": "and 0 <= now - last[\"at\"] < REMIND_HOURS * 60:",
+  "fault": "six minutes for six hours"
+ },
+ {
+  "plant": "R100-03",
+  "folder": "A",
+  "file": "scripts/checks/foundation_versions.py",
+  "old": "FIRST_TAKEN_BACK = (1, 68)",
+  "new": "FIRST_TAKEN_BACK = (1, 69)",
+  "fault": "against the docstring's 1.68"
+ },
+ {
+  "plant": "R100-04",
+  "folder": "B",
+  "file": "docs/THE_PATH.md",
+  "old": "Three things fit none, seven fit two.",
+  "new": "Three things fit one, seven fit two.",
+  "fault": "B2075: three fit none"
+ },
+ {
+  "plant": "R100-05",
+  "folder": "B",
+  "file": "docs/LAW_MAP.md",
+  "old": "E8, on histories that turn the cube by a third, one whole 27",
+  "new": "E8, on histories that turn the cube by a quarter, one whole 27",
+  "fault": "B2069: by a third"
+ },
+ {
+  "plant": "R100-06",
+  "folder": "B",
+  "file": "docs/THEOREM_REGISTRY.md",
+  "old": "just when D is at most 2 N - 6. So N = 5",
+  "new": "just when D is at most 2 N - 4. So N = 5",
+  "fault": "B2075: 2 N - 6"
+ },
+ {
+  "plant": "R100-07",
+  "folder": "B",
+  "file": "docs/seats/sm3.md",
+  "old": "5, 28, 233, 2604, as you say",
+  "new": "5, 28, 223, 2604, as you say",
+  "fault": "B2073: 233"
+ },
+ {
+  "plant": "R100-08",
+  "folder": "C",
+  "file": "frontier/B2064_an_odd_run_closes_up_in_two_ways_and_only_the_one_that_leaves_two_special_points_keeps_its_hand_which_is_an_euler_number_one_the_quarter_always_closes_and_the_tick_closes_into_a_crystal/FINDINGS.md",
+  "old": "The point counts (1/n) times the sum over odd m below 2n of the trace of M^m",
+  "new": "The point counts (1/n) times the sum over even m below 2n of the trace of M^m",
+  "fault": "the odd powers turn space over; the script has odd"
+ },
+ {
+  "plant": "R100-09",
+  "folder": "C",
+  "file": "frontier/B2065_on_a_closed_history_little_is_left_to_choose_no_field_on_the_five_can_stand_but_none_and_then_one_whole_generation_does_every_odd_run_brings_its_own_level_and_three_ticks_is_the_least_with_five_and_room_for_the_split/FINDINGS.md",
+  "old": "| L L L P | 3 | a third | 3 | 13 | none |",
+  "new": "| L L L P | 3 | a third | 3 | 11 | none |",
+  "fault": "3 3 + 4 = 13"
+ },
+ {
+  "plant": "R100-10",
+  "folder": "C",
+  "file": "frontier/B2067_the_undisturbed_state_comes_in_as_many_versions_as_a_historys_trace_five_is_the_own_level_of_only_five_histories_and_only_at_trace_six_do_the_state_and_the_five_close_together_where_three_versions_have_a_hand/FINDINGS.md",
+  "old": "trace 11 has 125 and keeps eleven",
+  "new": "trace 13 has 125 and keeps thirteen",
+  "fault": "11 11 + 4 = 125, 13 13 + 4 = 173"
+ },
+ {
+  "plant": "R100-11",
+  "folder": "D",
+  "file": "frontier/B2076_on_a_closed_history_without_an_axis_a_field_has_one_wave_of_one_hand_for_every_eight_numbers_the_forms_are_the_least_that_has_one_a_spinor_has_none_and_three_are_the_forms_with_a_direction/FINDINGS.md",
+  "old": "| (1, 2) | 2 | 0 | 0 | 0 | 0 |",
+  "new": "| (1, 2) | 2 | 0 | 1 | 0 | 0 |",
+  "fault": "theorem 2: no j of 1, -1 is divided by 3"
+ },
+ {
+  "plant": "R100-12",
+  "folder": "D",
+  "file": "frontier/B2074_what_every_move_leaves_as_it_is_is_the_half_turn_read_up_to_it_a_closed_history_is_the_three_sphere_with_a_closed_braid_in_it_and_the_five_split_as_three_and_two_since_what_the_run_does_to_them_cannot_stand_and_its_square_can/FINDINGS.md",
+  "old": "u, d, e and the neutral one: 8 | -2 | 48 | 0 |",
+  "new": "u, d, e and the neutral one: 8 | -2 | 42 | 0 |",
+  "fault": "3 (-4)^3 + 3 2^3 + 6^3 = 48"
+ },
+ {
+  "plant": "R100-13",
+  "folder": "D",
+  "file": "frontier/B2073_on_a_closed_history_there_is_no_dial_left_twenty_three_of_the_twenty_eight_shortest_close_into_spaces_that_cannot_be_bent_five_are_named_and_on_every_one_the_state_the_still_field_and_the_split_cannot_be_moved/FINDINGS.md",
+  "old": "so it has no such sign: 12 of the 28, the tick among them",
+  "new": "so it has no such sign: 14 of the 28, the tick among them",
+  "fault": "12 in the kept list"
+ }
+]

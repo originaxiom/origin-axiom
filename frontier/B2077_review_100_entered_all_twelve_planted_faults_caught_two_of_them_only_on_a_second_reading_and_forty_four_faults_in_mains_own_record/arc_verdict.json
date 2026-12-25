@@ -1,0 +1,23 @@
+{
+ "id": "B2077",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2060"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 9eab2b95f..90764171f",
+  "object": "the window's code, queue rules and tests, the living documents, and B2058 to B2076, read by five cold readers with thirteen sealed changes",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the rest of the window not read; that the list was sealed before the reading rests on main's word and the files' times"
+ },
+ "claim_one_line": "REVIEW 100 ENTERED: ALL TWELVE PLANTED FAULTS CAUGHT, TWO OF THEM ONLY ON A SECOND READING OF THE SAME FOLDER, A THIRTEENTH PLANTED CHANGE THAT WAS NO FAULT AND WAS SEEN TO BE NONE, AND FORTY-FOUR FAULTS IN MAIN'S OWN RECORD CORRECTED: five cold readers of the window 9eab2b95f..90764171f; no theorem falls; most of the faults are a condition left out or a line that was right when it was written, and the law map is where corrections stop; eight items to the builder, one of them a gate for readings that are said to be asked when they are in. 0 of 19.",
+ "weave_or_thread": "weave"
+}

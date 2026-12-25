@@ -1,7 +1,7 @@
 # B2075 — Matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there: the four comes with the five, and one whole number is left on the list
 
 **Verdict: PROVED** for its statement, given the rest of B2071's list (exact; by hand, and checked in exact numbers; data-free). Main sealed it on 2026-12-25 at 05:44 (SHA-256 83ab4c4a1dbea2ee364d268a7d278d23100588340183c2b72d356fd25d4a868f, `verification/sealed/`), and agy-exp found the same blind (M109, harvest row 2241; its expectations committed first), with the proof that is given here and with more than main had on what a further field could do.
-A hostile reading of the page is asked (M35 to sm2). The question of P-917. No run is picked. **0 of 19.**
+A hostile reading of the page is asked (M35 to sm2, M142 to agy-002). *Mended by main on the same day, before any was in: that all of matter has one hand is no further choice only once the number four is given. Section 1a leaves two and four, and a line that is on the list already shuts two out.* The question of P-917. No run is picked. **0 of 19.**
 
 ![In which numbers of dimensions matter made of so many things is free of anomalies](figures/only-five-picks-one.svg)
 
@@ -12,7 +12,7 @@ B2071 keeps a list of everything this line puts in, and at its end stand two who
 ## What is put in
 
 - From B2071's list: matter has the even half of the exterior algebra of the five for its index, and SU(5) is gauged; there are further dimensions, with lengths, a time and a spin in them; something charged stands; what stands has to be free of anomalies.
-- **All of it has one and the same hand there.** That is not a further choice: a closed odd history has one wave of one hand, and every state of matter is that wave (B2071, theorem 1).
+- **All of it has one and the same hand there.** That is not a further choice: a closed odd history has one wave of one hand, and every state of matter is that wave (B2071, theorem 1). *(As long as no field runs along the five. That none can is proved in B2071 for four dimensions, so it may not be used here without a word: section 1a.)*
 - **Nothing else is there.** This clause is not new. B2071's own theorem, that nothing can run along the five, leans on it as well, since a further field might let more stand. Here it is worked out what it shuts out (section 3).
 - *Not put in:* how many further dimensions there are.
 
@@ -37,6 +37,17 @@ The anomaly in D dimensions is the part of degree D/2 + 1 of this, together with
 
 *By one charge alone, for the five:* over a generation the sum of (6 Y)^m is 6 + 3 (-4)^m + 6^m + 3 2^m + 2 (-3)^m. It is 0 for m = 3, which is D = 4, and for no other m from 2 on.
 
+## 1a. If a field runs along the five (main, added 2026-12-25)
+
+A field T of SU(5) along the run gives different states different hands. That none can stand is B2071's theorem, and it was proved in four dimensions. To use it here would be to let the four in by the back door. So both are left open at once, the number of dimensions and the field.
+
+**Theorem 1a. Let matter be there once, on a closed odd history with an axis of any order or none, and let any field T of SU(5) that goes over the closing run along it. Something charged stands and nothing has an anomaly only in four dimensions with no field, or in two dimensions with one.** *Proof.* Gravity's factor has a part in every even degree, so of the sum over the charges every part of degree D/2 + 1, D/2 - 1, D/2 - 3 and so on has to vanish by itself.
+In D = 6, 10, 14, ... the part of degree four is among them, and between the fourth powers of the fifteen charges there is no relation at all: no hand is left. In D = 4, 8, 12, ... the part of degree three is among them, and between the cubes there is one relation, all fifteen hands alike; so they are all 1, T is 1 (B2071), and section 1 leaves four. In D = 2 only the squares are asked, and there are five relations between them. With the signs 1, -1, -1, -1, -1 along the run nothing has an anomaly there, whatever the axis. QED (`verification/with_a_field.py`: the relations; and every field for axes up to six, D up to fourteen.)
+
+**So the five leaves two numbers, two and four,** and it is not an anomaly that shuts out the two. It is a line that is on the list already: there are further dimensions *in which matter has a spin* (B2071, section 3, row 4). In two of them, one of space and one of time, nothing can turn, and so nothing has a spin; a wave goes to the left or to the right, and that is all. Main had not seen that this line does any work here. *Whoever does not hear that in the word spin has to say "not two", and has one choice more.*
+
+*Seen on the way:* with no axis every charged state has a hand under every field, and "something charged stands" says nothing there.
+
 ## 2. With the half-turn's forces it is the same
 
 If only the forces are left that cannot tell the half-turn (B2074), nothing changes: the twelve still hold all four charges of SU(5), and an anomaly is told by the charges alone (agy-exp).
@@ -47,7 +58,7 @@ The clause "nothing else is there" does real work. agy-exp went through it, and 
 
 | further dimensions | with SU(5) whole | with the half-turn's twelve forces |
 |---|---|---|
-| 2, 6, 10, 14, ... | no field can save it: gravity's own part is no product | the same |
+| 2, 6, 10, 14, ... | no field of forms can save it: gravity's own part is no product *(other matter, put in for it, might; Review 100)* | the same |
 | **4** | **free, nothing needed** | **free, nothing needed** |
 | 8 | no field of forms can: x_1 x_2 x_3 x_4 x_5 is no product of lower invariants | **one field of forms can:** there it is a product, the three's own cubic times the two's own square |
 | 12, 16, 20, ... | one field of forms can: x_1 ... x_5 is a factor throughout | the same |
@@ -58,7 +69,7 @@ So four is the only number that needs nothing. Whoever lets one field of forms i
 
 **The number four goes out. Fourteen choices are left, and one whole number, the three.** *B2064 had put in three: four, five and three. The five went with the run, whose own level it is (B2065); now the four goes with the five; the three is left.*
 
-Is it a trade? Main has called a trade a saving twice in one night, so: what comes in is nothing that was not used before. That there are further dimensions with a hand stays a choice, as it was. "Nothing else is there" was needed for B2071's own theorem, and it belongs at the head of every list of this kind. *agy-exp counts it as one more: fifteen and one.* Either way a whole number, which could have been anything, is gone.
+Is it a trade? Main has called a trade a saving twice in one night, so: what comes in is nothing that was not used before. That there are further dimensions with a hand stays a choice, as it was. "Nothing else is there" was needed for B2071's own theorem, and it belongs at the head of every list of this kind. *agy-exp counts it as one more: fifteen and one.* Either way a whole number, which could have been anything, is gone. *(On the board it is fifteen and one, since that the fields are flat is counted there, S01. And section 1a: the four goes given that matter has a spin in the further dimensions, a line that was there before.)*
 
 ## 5. The same matter in one sentence (P-918)
 
@@ -76,7 +87,8 @@ A right-handed state is a left-handed one of the opposite kind, and the opposite
 2. The clause of section 3.
 3. In other theories different states have different hands in six dimensions, and then six can be had. Here they cannot, because the hand is the history's one wave.
 4. It does not say why five. That is the own level of the tick and of a few more runs (B2065). For a run whose own level is thirteen five numbers of dimensions would do, from 4 to 20, and matter would have thirteen things.
-5. A theory with these forces is not complete by itself in more than four dimensions: with the history's own three there are seven, and the forces get strong at short distances. Nothing here speaks to that.
+5. *That two dimensions are not meant hangs on the word spin (section 1a).*
+6. A theory with these forces is not complete by itself in more than four dimensions: with the history's own three there are seven, and the forces get strong at short distances. Nothing here speaks to that.
 
 ## Not claimed
 

@@ -94,7 +94,7 @@ There the metric is flat, the state is the crystal's spin with nothing to turn, 
 **The points as things that compare** (`verification/things_are_points.py`). The web seat asks whether two records and their moves grow out of bare comparison, a > b (P-907; its card W-T1 and A158, harvest row 2193, its table made again by main, `verification/ties.py`). Its second shortest tie, b = a > (a > (b undone on a)), is the relation of the tick's own group. With the turn done six times nothing, the things of that comparison are the special points of one kind, one thing on each,
 and *to compare b with a is to turn the point b by a third about the point a, and over.* There are four to a cell, and modulo the cell they are the four things T_4, the smallest comparison with a sign, from which that question starts.
 
-**Every odd run has a shadow in flat space** (`verification/flat_motions.py`): A and B go to half turns with a shift, T to -C with a shift, and these are told by the shift of l, any vector that C keeps. So *the loop round both records, the one thing that must not cancel, is a step along the axis of the run's turn.* For the tick, and for three ticks, the shadow is the thing itself; for a longer run it is a shadow only.
+**Every odd run has a shadow in flat space** (`verification/flat_motions.py` on 42 classes; for every run by one line: such a motion is told by the shift of l, T turns l round, so C has to keep that shift, and a turn C always keeps an axis): A and B go to half turns with a shift, T to -C with a shift, and these are told by the shift of l, any vector that C keeps. So *the loop round both records, the one thing that must not cancel, is a step along the axis of the run's turn.* For the tick, and for three ticks, the shadow is the thing itself; for a longer run it is a shadow only.
 
 ## 6. What is put in, each premise once
 
@@ -118,7 +118,7 @@ The SM seat asked for this table (M91, M93). "Also called" gives the other names
 
 ## 7. Three things that follow at once
 
-**Something that is the same everywhere can give the wave its mass** (found as well by the SM seat, with explicit matrices in seven dimensions, row 2192; it draws from it that the neutral state, and as long as SU(5) is unbroken only that one, may have a mass of its own). At the quarter S x E has a real structure that T keeps, so where there is one wave it is its own conjugate, and a field without a direction that is constant pairs it with itself at full strength; at another phase the pairing with itself averages to nothing. Exact for every run; on five solved waves the pairing is 1.000000 of the wave's square and comes back to itself under T (`verification/wave_is_real.py`). *A catch:* with the split on the fibre, Q and u are paired by a constant only if that constant carries
+**Something that is the same everywhere can give the wave its mass** (found as well by the SM seat, with explicit matrices in seven dimensions, row 2192; it draws from it that the neutral state, and as long as SU(5) is unbroken only that one, may have a mass of its own). At the quarter S x E has a real structure that T keeps, so where there is one wave it is its own conjugate, and a field without a direction that is constant pairs it with itself at full strength; at another phase the pairing with itself averages to nothing. Exact for every run; on six solved waves the pairing is 1.000000 of the wave's square and comes back to itself under T (`verification/wave_is_real.py`). *A catch:* with the split on the fibre, Q and u are paired by a constant only if that constant carries
 the state's own direction. No mass is computed here and none is meant.
 
 **The common point is the state farthest from cancelling.** Over the states of two records in SU(2) the commutator's trace runs from 2, where the two cancel (GENESIS PF1), to -2, and -2 is taken at the common point alone: k + 2 = (z - x y / 2)^2 + x^2 + y^2 (1 - x^2 / 4). To close the end along l is to let the two cancel; the state cannot follow.
@@ -138,5 +138,5 @@ And if no axis is allowed (agy), the least closed history is the tick done **thr
 ## Not claimed
 
 - That nature closes a history, or allows special points, or that matter is such a field. That a chiral field can come from points where space is folded is known in many models; what is said here is only that this line, with nothing chosen, is one of them, and which one.
-- That there is exactly one wave on every closed space: the net number is proved; exactly one on the tick and on three ticks, where the space is flat.
+- That there is exactly one wave on every closed space with the state's own flat connection: there the net number is proved, and exactly one on the tick and on three ticks, where the space is flat. *(For matter said to be the forms it is exactly one on every closed odd history: B2067, section 2; B2071. Review 100.)*
 - Any size, mass or angle; anything on gravity.

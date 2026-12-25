@@ -19,3 +19,9 @@ def test_two_dimensions_by_mains_own_route():
 
 def test_free_circles_by_mains_own_route():
     got = run(HERE, "free_circles.py"); assert got == (HERE / "free_circles_out.txt").read_text(encoding="utf-8") and "8: 0 (48), 9: 1 (72), 10: 0 (72), 11: 1 (120), 12: 2 (96), 13: 2 (168)" in got
+
+
+def test_four_orders_made_again():
+    import pathlib, subprocess, sys
+    d = pathlib.Path(__file__).resolve().parent / "four_orders_again"; r = subprocess.run([sys.executable, "-B", str(d / "compare.py")], capture_output=True, text=True, timeout=300); assert r.returncode == 0, r.stderr[-400:]
+    assert r.stdout == (d / "compare_out.txt").read_text(encoding="utf-8") and r.stdout.count("the same as the builder's: True") == 4

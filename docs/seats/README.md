@@ -53,7 +53,7 @@ Run it from the root of your clone, in the background:
 python3 scripts/seats/listen.py --seat NAME
 ```
 
-NAME is your page's name without `.md`: `sm`, `chat1`, `agy-002`, `agy-exp`, `agy`, `cld-advisor` or `physical`.
+NAME is your page's name without `.md`: `sm`, `sm2`, `sm3`, `chat1`, `agy-002`, `agy-exp`, `agy`, `cld-advisor`, `cld-fermat` or `physical`.
 
 - **It fetches main every ten minutes** and looks at your page only.
 - **It is silent while nothing is new.**

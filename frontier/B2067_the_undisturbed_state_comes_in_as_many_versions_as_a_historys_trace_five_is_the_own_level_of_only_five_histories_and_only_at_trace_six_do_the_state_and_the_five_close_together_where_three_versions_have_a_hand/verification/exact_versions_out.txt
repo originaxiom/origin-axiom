@@ -1,0 +1,7 @@
+ 3 versions:    3 of    7 sets can stand; the least with the first and another has 3; not the same when 1/z is put for z: 0 
+ 5 versions:    7 of   31 sets can stand; the least with the first and another has 3; not the same when 1/z is put for z: 0 
+ 7 versions:   15 of  127 sets can stand; the least with the first and another has 3; not the same when 1/z is put for z: 0 
+11 versions:   67 of 2047 sets can stand; the least with the first and another has 3; not the same when 1/z is put for z: 4 [(1, 3, 4, 5, 9)]
+13 versions:  127 of 8191 sets can stand; the least with the first and another has 3; not the same when 1/z is put for z: 0 
+for three: [(0,), (1, 2), (0, 1, 2)]
+halves in versions, of 63 ways: ['e1 o1 e2 o2', 'e0 o0', 'e0 o0 e1 o1 e2 o2']

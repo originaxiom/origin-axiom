@@ -29,7 +29,7 @@ A field T of SU(5) along the run goes over the closing for the matter, along T T
 | a quarter | 2 | 14 | **1: no field** | the same |
 | a third | 3 | 42 | **1: no field** | the same |
 
-That nothing charged stands would be free of anomalies as well, and it does not occur. **So on a closed run "the field on the five is still" is no choice (row 7 of B2064's table goes), and neither is "a whole generation": nothing else can stand.** The moves' own action on the five (B2056) is out on every closed run: on the tick and on three ticks it does not go over the closing, and where it does the hands never balance (`verification/field_on_the_five.py`, all 2880 pairs of cube and
+That nothing charged stands would be free of anomalies as well, and it does not occur. **So on a closed run "the field on the five is still" is no choice (row 7 of B2064's table goes), and neither is "a whole generation": nothing else can stand *(of fields that commute; of those that do not, the end of this section has the tick, and what can be said of the others)*.** The moves' own action on the five (B2056) is out on every closed run: on the tick and on three ticks it does not go over the closing, and where it does the hands never balance (`verification/field_on_the_five.py`, all 2880 pairs of cube and
 level five). With three times the least axis a second field appears, with the angles 0, 0, 0, 1/2n, -1/2n: the axis has to be the least, and that is put in (section 6).
 
 **By hand, and one formula** (main, added 2026-12-25; `verification/hands_by_the_formula.py`). The matter waves are forms (B2064), so for matter with any flat coefficient V the net number of hands is the Euler number of the closed space with coefficients V, and it is counted at the two special points alone:
@@ -43,7 +43,7 @@ the three plus signs, a cubic anomaly; with four with -8 x_1. *So only no field 
 
 ## 2. The state and the hand are one premise
 
-Take any doublet of the two records in SU(2) that the run keeps, at any phase, on a space closed with the least axis. **It has a hand just if it is the undisturbed state at the quarter, or at the quarter's mirror.** For the hand is counted where l is -1 on the state; in SU(2) that is l = -1, and the common point is the only state with it (B2064, section 7). And of the phases that close, only 1/4 and 3/4 have a hand (`verification/closed_and_still.py` and B2064's `two_closings.py`; for a third of a turn the odd
+Take any doublet of the two records in SU(2) that the run keeps, at any phase, on a space closed with the least axis. **It has a hand just if it is the undisturbed state at the quarter, or at the quarter's mirror.** For the hand is counted where l is -1 on the state; in SU(2) that is l = -1, and the common point is the only state with it (B2064, section 7). And of the phases that close, only 1/4 and 3/4 have a hand (gone through in the lock, `test_only_two_phases_of_a_closed_doublet_have_a_hand`, on the lists of `verification/closed_and_still.py` and B2064's `two_closings.py`; for a third of a turn the odd
 twelfths close, and only those two of them have one).
 
 *Sharper, and for matter of any size (the web seat's A163, row 2234): the net hand is that of the part on which l = -1. Where l is 1 the two special points cancel, and on the rest T turns the parts into one another and is silent. So the hand does not need l to be a number, only a part on which it is -1.*

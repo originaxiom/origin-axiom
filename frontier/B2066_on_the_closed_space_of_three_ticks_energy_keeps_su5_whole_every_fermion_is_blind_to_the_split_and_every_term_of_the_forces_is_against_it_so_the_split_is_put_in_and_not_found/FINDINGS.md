@@ -15,6 +15,7 @@ number.** And three ticks closed is flat (B2064), so the number is a sum one can
 
 - B2064's table with the least axis, rows 1 to 6 (row 7 follows, B2065), for the run of three ticks.
 - SU(5)'s bosons and the matter, massless, at one loop. (A mass would change nothing: section 3.)
+- Four further dimensions, flat and without end. *(Not said here until Review 100, though the sum uses it, and the note on sm3's three numbers in section 4 says that the answer comes from there.)*
 - On the fibre signs only, and nothing along the run (B2065).
 
 ## Seen first

@@ -44,3 +44,9 @@ def test_with_the_parts_apart_eight_is_a_product_and_whole_it_is_not():
 def test_the_plate_and_the_count():
     assert run("plate_four.py") == (HERE.parent / "figures" / "only-five-picks-one.svg").read_text(encoding="utf-8")
     assert "Fourteen choices are left, and one whole number, the three." in PAGE and "fifteen and one" in PAGE
+
+
+def test_with_a_field_along_the_run_two_stands_beside_four():
+    o = run("with_a_field.py"); assert o == (HERE / "with_a_field_out.txt").read_text(encoding="utf-8")
+    l = o.splitlines(); assert [int(x.split(":")[1].split()[0]) for x in l[1:8]] == [5, 1, 0, 0, 0, 0, 0] and "all fifteen hands alike" in l[2]
+    assert [x.split("fields: ")[1].split("   (")[0].split(" |")[0] for x in l[9:15]] == ["D = 2: %d; D = 4: 1" % k for k in (1, 3, 3, 5, 5, 7)] and "Theorem 1a" in (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")

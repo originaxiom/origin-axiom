@@ -902,3 +902,14 @@ Touched at Review 99 (its anchor `9eab2b95f`). **The window (`850bc8eab` to `9ea
 After the window: the Standard Model's group and one whole generation of one hand stand together on the runs that leave the cube unturned (B2058), and matter is not the forces' own, in any compact group (B2059).
 
 Nothing beyond that one sealed comparison is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-25 (Review 100)
+
+Touched at Review 100 (its anchor `90764171f`). **The window (`9eab2b95f` to `90764171f`) holds one line, on which no knot and no history is chosen:**
+- a run of moves with an odd number of swaps closes into a space with two special points, and keeps one wave of one hand there, an Euler number (B2064); with matter said to be the forms, always and on every such history (B2071), and the forms are the least field that can have a hand (B2076);
+- on a closed history no field on the five can stand but none, and with it one whole generation (B2065, B2071); read up to the half-turn, the one move that every move leaves as it is, the five part as three and two (B2074);
+- the five comes with the run and the four with the five (B2065, B2075); fifteen choices of yes or no and one whole number, the three, are put in, and the board prints them at every landing (frame E);
+- what is not there: a reason for the half-turn (P-910), for a direction or three copies (P-904), and any size (B2073: the size of a history is free);
+- **Review 100 (B2077):** all twelve planted faults caught, two only on a second reading; forty-four faults in the recent record mended, none of which touches a theorem.
+
+Nothing in the window is compared with data. 0 of 19.

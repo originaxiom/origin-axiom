@@ -1,5 +1,14 @@
 # Changelog
 
+## S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)
+
+- **B2077** (Review 100, `9eab2b95f` to `90764171f`): five cold readers; twelve planted faults, all caught, two of them only on a second reading of the same folder; a thirteenth change that was no fault. Forty-four faults in main's own record corrected at their places, on the path page, the goal page, the law map, three ledgers and twelve arcs; no theorem falls. Eight items to the builder (M169).
+- **B2075, section 1a** (main's own, before any hostile reading was in): that all of matter has one hand had been taken from a theorem proved in four dimensions. With the number of dimensions open and any field allowed along the five, something charged stands free of anomalies in four dimensions with no field, or in two with one, and in no other number. In two nothing can turn, so nothing has a spin, and that matter has one there is on the list (E06). The count stays. The page goes to agy-002 as well (M142); sm2 is told (M36).
+- **B2067:** the rule that the odd part of a history's trace has a hand is proved for every run (it had been gone through on 42 classes); and which sets of versions can stand if their own symmetry has to be exact (agy, row 2251, made again).
+- **B2074:** among the braids the half-turn is all three strands turned once round together (agy).
+- **Under seal:** main's own count of what the three costs, and a thought on why matter might carry a direction (SHA-256 7f14aa3f00a2d7ee90dadcf702d2f795bc932d394d0561f3d29c6c749b1c3e6d), before sm3's count is in (M38, P-904).
+- Three pins moved. Notes M65 (agy), M142 (agy-002), M36 (sm2), M169 (the builder).
+
 ## S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)
 
 - **B2076** (PROVED; sealed 06:42 and 07:00, found blind by agy-exp, M111 and M112, rows 2249 and 2250): on a closed odd history without an axis a field with a law of first order has one wave of one hand for every eight numbers it has at each place. The least is all the forms, which is a reason for them (P-906). A spinor has none, whatever its phase, and up to the half-turn no home. Three generations are twenty-four numbers, and the forms with a direction have them: the number three could be traded for two choices (P-904). A trade; the board is not changed before the hostile reading (M38, sm3).

@@ -22667,3 +22667,13 @@ What the books call spin carries four and would have half a wave. There is no ha
 **Two hopes went.** That the sums themselves could ask for three: they cannot. And that we had a reason for the half-turn: we had only said the question again.
 
 0 of 19.
+
+## 2026-12-25 — Read by strangers (S309t)
+
+**Every few dozen steps we let strangers read us.** We plant faults first, so that we know how well they look. This time there were twelve, and all were found, two of them only when somebody else took the same pages up again. They also found forty-four of our own. None of them brings anything down. Nearly all are of one kind: a sentence that has lost its *if*, or one that was true when it was written and that nobody went back to.
+
+**The worst hole we found ourselves.** We had said that the number four comes with the five, and need not be put in. One of the things we leaned on had been proved in four dimensions. So we did it again with everything left open. Two dimensions stand as well. What keeps us out of two is not a sum that fails to cancel. It is that in two nothing can turn, and what we call matter has a spin. We had that on our list all along and had not seen that it does any work.
+
+**And a thought that nobody had asked for,** from one of the seats: the one move that every other move leaves as it is, is the whole braid turned once round.
+
+0 of 19.

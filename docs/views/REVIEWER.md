@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1773** |
-| words of findings prose | **1,669,543** |
+| research arcs with findings | **1774** |
+| words of findings prose | **1,672,344** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1773** (100.0 %) |
+| arcs carrying an authored verdict | **1774** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1262 |
+| PROVED | 1263 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,11 +65,11 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2076`** (2526 words, 0 locks)  
-“A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear law of first order that fails in no direction, has a net hand of an eighth of the numbers it has at each place, so its size is a multiple of eight and the least one is all the forms; a spinor with any phase has a quarter or minus a quarter at each special point and so none, on any axis, and on the space read up to the half-turn no field with spin has a home, whatever phase it is given; three generations are twenty-four numbers for each state, and by a finite classification of the sizes up to thirty-two that is three copies of the forms, the forms with a direction of the history, or one kind more; with an axis a direction has one and not three; so the number three can be traded for two choices of yes or no, that matter carries a direction and that there is no axis, which is a trade and not a derivation.”  
-`B2076_on_a_closed_history_without_an_axis_a_field_has_one_wave_of_one_hand_for_every_eight_numbers_the_forms_are_the_least_that_has_one_a_spinor_has_none_and_three_are_the_forms_with_a_direction/FINDINGS.md`
+**PROVED — `B2077`** (1454 words, 0 locks)  
+“REVIEW 100 ENTERED: ALL TWELVE PLANTED FAULTS CAUGHT, TWO OF THEM ONLY ON A SECOND READING OF THE SAME FOLDER, A THIRTEENTH PLANTED CHANGE THAT WAS NO FAULT AND WAS SEEN TO BE NONE, AND FORTY-FOUR FAULTS IN MAIN'S OWN RECORD CORRECTED: five cold readers of the window 9eab2b95f..90764171f; no theorem falls; most of the faults are a condition left out or a line that was right when it was written, and the law map is where corrections stop; eight items to the builder, one of them a gate for readings that are said to be asked when they are in. 0 of 19.”  
+`B2077_review_100_entered_all_twelve_planted_faults_caught_two_of_them_only_on_a_second_reading_and_forty_four_faults_in_mains_own_record/FINDINGS.md`
 
-**NEGATIVE — `B2066`** (1746 words, 0 locks)  
+**NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
 `B2066_on_the_closed_space_of_three_ticks_energy_keeps_su5_whole_every_fermion_is_blind_to_the_split_and_every_term_of_the_forces_is_against_it_so_the_split_is_put_in_and_not_found/FINDINGS.md`
 

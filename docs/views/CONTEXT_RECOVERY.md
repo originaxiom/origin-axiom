@@ -23,14 +23,14 @@ carries a one-handed wave or none, by the turn it gives a cube (B2053). Size by 
 own length, all of them together have a hand, and its size is an area (B2055). Put in: that the tick, add then exchange, is an act (carried
 since 2026-11-11, and open in the foundations; no bare swap is used); the state looked at; a wave with spin; two signs; and, to read the hand as the hand of matter, the step to four dimensions (B2051's premises, and that the cusp stays open). **Put on item 1's structure
 (B2056):** that matter is one half and not both no longer decides whether it has a hand, only whether there is one copy or two; the moves alone give a hand to the weak doublets only; with a turn of
-hypercharge between 1/6 and 1/4 of the circle one whole generation has one hand, and the moves' own value is the edge, 1/4. At the leading
+hypercharge between 1/6 and 1/4 of the circle one whole generation has one hand on the runs that leave the cube unturned, and the moves' own value is the edge, 1/4. At the leading
 order toward the cusp the fields' energy, if all of SU(5)'s forces are there, carries the turn to 1/5, SU(5)'s own fifth root of unity, where the
 generation is whole (B2057; the finite part, computed on the smallest such space, points the other way, so energy
 does not decide, P-898). **There the split can stand too (B2058):** on every run that leaves the cube unturned the
 fibre can carry it by one of the three parities of the counts, and the Standard Model's group and one whole generation of one hand stand together with no
 continuous phase. The smallest such run is the tick done three times. Two things in it were not counted at first and are now: that what sits on
-the fibre is the split 3 + 2 and no other, and that only such runs are taken. Three generations are still put in, and so is matter itself: no compact group's own
-fermions can be it (B2059, a theorem). **Where a three can come from (B2061):** lay one phase over all
+the fibre is the split 3 + 2 and no other, and that only such runs are taken. Three generations are still put in, and so is matter itself: as long as the forces do not carry the undisturbed state, no compact group's own
+fermions can be it (B2059, a theorem; if they do, one group's can, and with an open end only, B2069). **Where a three can come from (B2061):** lay one phase over all
 the runs that bring the cube back, and let it act through the five, as hypercharge does. On the space of three ticks the tick can keep no one copy of the matter and no two; the least it keeps is three, in a ring, and
 they are three generations of one hand, because a generation whole once is never whole three times over. For the same reason nothing stands on that run repeated
 three times, so this is about the smallest space only (P-901); both hang on the phase acting through the five. Taken all together, these runs count one, not three.
@@ -43,14 +43,14 @@ the loop round both records they commute and the state cannot follow. Along the 
 closed space the undisturbed state is the space's own spin, the three parities are its three directions, the wave is a constant, and the hand is an Euler number, half the number of special points: one. The
 tick closes into a cubic crystal. It is read hostilely and stands. The forces, if they carry the same state, make one whole family in E8 alone, and never on a closed history (B2069). What gives three is open:
 special points come in twos, fours and eights over the two flat histories and never in sixes, or matter carries a direction (P-904). **No dial but the size (B2073):** on a closed history the fields and, on most, the shape cannot be turned. Its size can, as soon as anything else has a length; and which history it is costs as many choices as it takes to name it. **What is left to choose (B2065):** on a closed
-history no field on the five can stand but none, and with it one whole generation; only the undisturbed state at the quarter has a hand; every odd run brings its own level, and the tick's is five. The split has
+history no field on the five can stand but none, and with it one whole generation; of the doublets in SU(2) only the undisturbed state, at the quarter or at its mirror, has a hand; every odd run brings its own level, and the tick's is five. The split has
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
 **Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state and the
 lifts need not be put in: fourteen choices in the place of sixteen, and the numbers four and three (this said thirteen; the least axis was a trade).
-**The four comes with the five (B2075):** matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two. So of the two whole numbers one is left, the three.
+**The four comes with the five (B2075):** matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two. (If a field may run along the five, two dimensions stand beside the four. In two nothing can turn, so nothing has a spin, and that matter has one there is on the list already.) So of the two whole numbers one is left, the three.
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. So the number three can be traded for two choices, that matter carries a direction and that there is no axis. No condition of the quantum theory asks for it (P-919). Why matter should carry a direction is not known.
-**The half-turn (B2074):** the one move beside nothing that every move leaves as it is undoes both records. Read up to it a closed history is the three-sphere with a closed braid of three strands in it: for the tick with the figure-eight knot for its axis, for three ticks the Borromean rings. What a history does to its own five things cannot stand, and what it does twice can: it leaves three and turns
+**The half-turn (B2074):** the one move beside nothing that every move leaves as it is undoes both records. Read up to it a closed history is the three-sphere with a closed braid of three strands in it: for the tick a single loop, wound three times round an axis that upstairs is the figure-eight knot; for three ticks the Borromean rings. What a history does to its own five things cannot stand, and what it does twice can: it leaves three and turns
 two, on every closed odd history, and matter comes in two halves that need one another, what feels the weak force and what does not. No choice is saved; the split no longer sits on a record.
 **What a closed history does not give by itself (B2066):** a sign on a record, which energy at one loop is against and no free matter can feel, and the three. The three is still put in by hand (P-904), and so is that a history is read up to the half-turn (P-910).
 **A place where three comes (B2067; read hostilely, the counts stand and the reading is weaker than it looked):** the undisturbed state may carry a phase on each record, and a closed history keeps as many such versions as its trace. Only five histories have five for their level; only the two of trace six let the state
@@ -82,8 +82,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1773 |
-| … PROVED | 1262 |
+| arcs with a verdict file | 1774 |
+| … PROVED | 1263 |
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -93,13 +93,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 580 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2250 |
+| harvest rows (the last number) | 2251 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2077 | PROVED | “REVIEW 100 ENTERED: ALL TWELVE PLANTED FAULTS CAUGHT, TWO OF THEM ONLY ON A SECOND READING OF THE SAME FOLDER, A THIRTEENTH PLANTED CHANGE THAT WAS NO FAULT AND WAS SEEN TO BE NONE, AND FORTY-FOUR FAULTS IN MAIN'S OWN R…” |
 | B2076 | PROVED | “A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear la…” |
 | B2075 | PROVED | “THE FOUR COMES WITH THE FIVE (PROVED given the rest of B2071's list and that nothing else is there; sealed, then found blind by agy-exp too; exact; data-free): the even half of the exterior algebra of N things, every st…” |
 | B2074 | PROVED | “WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; ex…” |
@@ -111,7 +112,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2068 | PROVED | “EXACTLY TWO CLOSED ODD HISTORIES ARE FLAT (PROVED; by hand; data-free; the SM seat's): the tick with an axis of order three and the tick done three times with none; a flat closed space with finite first homology is cove…” |
 | B2067 | PROVED | “THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (PROVED; exact; data-free; found blind by agy-exp too): the undisturbed state with a phase on each record is still the state farthest from cancelling, and a closed ru…” |
 | B2066 | NEGATIVE | “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finit…” |
-| B2065 | PROVED | “ON A CLOSED HISTORY LITTLE IS LEFT TO CHOOSE (PROVED; exact; data-free; no run picked; the SM seat's, section 1 found by main as well under seal): of the fields of SU(5) that go over the closing with the least axis, 3,…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -162,6 +162,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)”
 - “S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)”
 - “S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)”
 - “S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)”
@@ -169,11 +170,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
 - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
 - “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
-- “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309s, with B2076 (PROVED), no run chosen).** How many waves of one hand can a field have on a closed history? One for every eight numbers it has at each place, if there is no axis. So the least field with a hand is all the forms, which is a reason for them; a spinor by itself has none, whatever its phase, and on a history read up to the half-turn it has no home. Three generations are twenty-four numbers, and one field of that size is the forms with a direction of the history: the last whole number on the list could be traded for two choices of yes or no. It is a trade and not a derivation, and the board is not changed before the page has been read hostilely (M38, sm3).…”
+“LATEST (2026-12-25, S309t, with B2077, Review 100).** Five cold readers went through the last 28 landings. All twelve planted faults were caught, two of them only when a second reader took the same folder; a thirteenth change was no fault, and its reader said so. Forty-four faults in main's own record are mended, none of which touches a theorem: mostly a condition left out, or a line that was right when it was written. One hole main found by itself: B2075 finds that the number four comes with the five, and used a theorem that had been proved in four dimensions. With the number open and a field allowed along the five, two dimensions stand beside the four (B2075, section 1a); what shuts two o…”
 
 ## Completeness (nothing skipped silently)
 

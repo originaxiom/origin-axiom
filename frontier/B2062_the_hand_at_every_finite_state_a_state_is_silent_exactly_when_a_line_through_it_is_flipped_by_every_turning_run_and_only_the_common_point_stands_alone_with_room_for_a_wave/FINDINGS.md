@@ -46,7 +46,7 @@ The proof is the builder's (its page, theorem 2). *Checked by main another way* 
 847 orbits with an image of order up to 96; 63 have room for a wave; on 60 of them a turning run comes back; **24 carry waves and 36 are silent.** The rule of section 1 agrees with the computed hands on 60 of 60. Shares beyond B2053's occur (2/3, first in three dimensions), and once a net hand of size 2 (in seven, order 56). **The common point is the only orbit of one state with room for a wave**;
 in two dimensions that is proved for every order.
 
-*Made again by main:* the builder's reading of its list gives its page's numbers here; and the list itself, for the orders 8, 24, 36 and 56, made again with the group program on this machine, gives the same orbits and the same hands.
+*Made again by main:* the builder's reading of its list gives its page's numbers here; and the list itself, for the orders 8, 24, 36 and 56, made again with the group program on this machine, gives the same orbits and the same hands *(that run had not been kept; run once more for Review 100, `verification/four_orders_again/`, orbit for orbit the builder's)*.
 
 ## What the builder expected, and what came
 
@@ -65,7 +65,7 @@ The common point is singled out by standing still, and not by having a wave: the
 ## Singled out a second time (the builder's, added 2026-12-24, harvest row 2186)
 
 Let the states of an orbit carry the moves exactly, as in B2063. What is then left of the phase is a character of the group of runs that bring a state back; for the orbit of order n in two dimensions that is the group of matrices that keep a vector of order n. Its first homology has no free part for n = 1 to 8 and 10, one free circle for n = 9 and 11, two for 12 and 13, and it does not stop. So at the common
-point the quarter is not a choice, and from order nine on (ten apart) it is one among a circle of them. The common point stands still, and it leaves nothing to choose; that second mark it shares with eight other orbits. *Checked by main:* the free ranks for n = 1 to 13, by another road (`verification/free_circles.py`), the same.
+point the quarter is not a choice, and from order nine on (ten apart) it is one among a circle of them. The common point stands still, and it leaves nothing continuous to choose; that second mark it shares with eight other orbits. *(Finite choices, signs and roots of unity, are not counted here; and "it does not stop" is seen to order 13. Review 100.)* *Checked by main:* the free ranks for n = 1 to 13, by another road (`verification/free_circles.py`), the same.
 
 ## What it leaves
 

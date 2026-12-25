@@ -1,5 +1,5 @@
 """B2063's lock: the seal; the exact table on 390 runs; the kept solutions of the wave equation; two of the page's small statements by linear algebra."""
-import hashlib, itertools, pathlib, re, subprocess, sys
+import hashlib, pathlib, re, subprocess, sys
 import numpy as np
 HERE = pathlib.Path(__file__).resolve().parent; kept = lambda n: (HERE / n).read_text(encoding="utf-8")
 
@@ -22,10 +22,9 @@ def test_the_waves_as_kept():
 
 
 def test_the_halves_and_the_phases():
-    """conjugation (J, complex conjugate) commutes with SU(2) and turns the sign of i u; on the exterior algebra the parity of the degree is turned over by the star"""
+    """conjugation (J, complex conjugate) commutes with SU(2) and turns the sign of i u"""
     J = np.array([[0, 1], [-1, 0]]); rng = np.random.default_rng(3); q = rng.normal(size=4); q /= np.linalg.norm(q); u = np.array([[q[0] + 1j * q[1], q[2] + 1j * q[3]], [-q[2] + 1j * q[3], q[0] - 1j * q[1]]])
     assert np.allclose(J @ u.conj() @ J.T, u) and np.allclose(J @ (1j * u).conj() @ J.T, -1j * u)
-    sub = [s for k in range(6) for s in itertools.combinations(range(5), k)]; assert all((-1) ** len(s) == -((-1) ** (5 - len(s))) for s in sub)
 
 
 def test_the_kinds_of_lift():

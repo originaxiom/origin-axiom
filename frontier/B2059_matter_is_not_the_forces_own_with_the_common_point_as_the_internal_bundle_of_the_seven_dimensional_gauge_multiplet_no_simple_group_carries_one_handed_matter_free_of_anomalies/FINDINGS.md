@@ -2,7 +2,7 @@
 
 *[2026-12-25: this puts the gauge group trivial along the two records. What happens if it carries the undisturbed state too: B2069, one case, with an open end.]*
 
-**Verdict: NEGATIVE,** a theorem since 2026-12-24: for every compact connected group of any rank, in three lines (agy-exp's, M94, harvest row 2165; checked by main), and outside the identity's component for every simple group. Main's own list, every simple group to rank 8 over every position of the turn, agrees; data-free. *[It was PROVISIONAL until that second computation.]* Main, 2026-12-24. A weave result: every closed run with an odd number of swaps that leaves the cube unturned, none chosen. **0 of 19.**
+**Verdict: NEGATIVE,** a theorem since 2026-12-24: for every compact connected group of any rank, in three lines (agy-exp's, M94, harvest row 2165; checked by main), and outside the identity's component for every simple group. Main's own list, every simple group to rank 8 but Spin(17) and Sp(8), over every position of the turn, agrees; data-free. *[It was PROVISIONAL until that second computation.]* Main, 2026-12-24. A weave result: every closed run with an odd number of swaps that leaves the cube unturned, none chosen. **0 of 19.**
 
 ## The question (P-897), and why it was worth asking
 
@@ -24,7 +24,7 @@ A simple gauge group G; the seven-dimensional gauge multiplet; the common point 
 Let the turn of orientation act on G by T = exp(2 pi i t). A root alpha of G is a field with the angle alpha(t), and by B2053 with b = 0 its net hand is of one sign for 0 < alpha(t) < 1/2 modulo 1, of the other for 1/2 < alpha(t) < 1, and none at 0 and 1/2. A root and its negative are one field. **So the net matter is one left-handed copy of each root with
 0 < alpha(t) < 1/2.** The torus of T is always gauged, so freedom from anomalies asks at least that, over those roots, the sum of alpha and the sum of alpha alpha alpha vanish.
 
-**In no simple group to rank 8 is there a t for which some net matter stands and both sums vanish.** The signs depend only on the face of the alcove of 2t on which t lies, so the positions are finite in number: 607 282 over 29 groups, every special one among them (`verification/forces_own.py`). For SU(N), SO(N) and Sp(N) of any rank it follows from B2051's
+**In no simple group to rank 8 is there a t for which some net matter stands and both sums vanish** (B and C to rank 7 in the list, Review 100; the theorem has them all). The signs depend only on the face of the alcove of 2t on which t lies, so the positions are finite in number: 607 282 over 29 groups, every special one among them (`verification/forces_own.py`). For SU(N), SO(N) and Sp(N) of any rank it follows from B2051's
 theorem, whose proof uses only that the net hands are odd.
 
 The check passes the 16 of Spin(10) and the 10 + 5bar of SU(5), and refuses 10 + 5 and 10 alone.

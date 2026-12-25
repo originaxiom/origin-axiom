@@ -28,3 +28,8 @@ def test_state_and_five_close_together_only_at_trace_six():
 def test_the_seal_and_the_plate():
     assert hashlib.sha256((HERE / "sealed/SIX_THINGS.md").read_bytes()).hexdigest() == "c207bb2060e7c33f58ceaf0c96972c73bc08b418905d578d5f96ed0a04734943"
     r = subprocess.run([sys.executable, "-B", str(HERE / "plate_versions.py")], capture_output=True, text=True, cwd=HERE, timeout=600); assert r.stdout == (HERE.parent / "figures/versions-by-trace.svg").read_text(encoding="utf-8")
+
+
+def test_the_odd_part_for_every_run_and_the_sets_that_stand():
+    a = same("by_residues"); assert a[0].endswith("modulo 4: True") and "768" in a[0] and a[1].endswith("[4]; signs kept [4]") and a[2].endswith("[2, 6]; signs kept [2]") and a[3].endswith("[1, 3, 5, 7]; signs kept [1]")
+    b = same("exact_versions"); assert b[0].startswith(" 3 versions:    3 of    7") and b[2].startswith(" 7 versions:   15 of  127") and b[5] == "for three: [(0,), (1, 2), (0, 1, 2)]" and b[6].count("e0 o0") == 2 and all("has 3;" in l for l in b[:5])

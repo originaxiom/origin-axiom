@@ -10008,3 +10008,53 @@ The plant ledger is not read.
 - [x] R99-9: main's corrections to its own record, eighteen, each dated (owner: cc; source: B2060, readers B and C)
 
 **anchor-commit: `9eab2b95f`**
+
+## Review 100 (opened 2026-12-25)
+
+- **held head:** `90764171f`
+- **plants, SHA-256:** `277e4374cd73a5a502f9aaafe68518f43b41d5fd6cd384741306cba98d637b49`
+
+Opened in time, at the 28th landing since Review 99's anchor `9eab2b95f`.
+
+**The window holds:**
+- the hand that comes with the swap, carried on: the split on the fibre (B2058), matter not the forces' own (B2059), a three in a ring and its wall (B2061), the list of all finite states (B2062), the quarter (B2063);
+- the histories that close: how they close and that the hand is an Euler number (B2064), what is left to choose on them (B2065), what they do not give by themselves (B2066), their versions (B2067), the two flat ones (B2068), the one case of the forces' own matter (B2069);
+- matter as the forms (B2071), the law that needs nothing (B2072), no dial but the size (B2073), the half-turn (B2074), the four that comes with the five (B2075), one wave for eight numbers (B2076);
+- the foundation's version 1.70 with its lock (B2070), Review 99's entry (B2060), and the count of what is put in on the board as frame E.
+
+**The readers.** Four cold readers read the held head in four folders built by the review-opening kit, with every planted change checked before any was written, and a fifth read the third folder again:
+- A: the code, the queue's rules and the tests changed in the window, and the board of what is put in;
+- B: the path page, the ledgers, the laws and the theorems, GENESIS, the seats' pages, with the window's pages beside them;
+- C: B2058, B2059, B2061 to B2067; D: B2068, B2069, B2071 to B2076.
+
+*The readers were back within a quarter of an hour, so this block and the next are published in one landing.*
+
+## Review 100 (entered 2026-12-25; B2077)
+
+- **held head:** `90764171f`
+- **plants, SHA-256:** `277e4374cd73a5a502f9aaafe68518f43b41d5fd6cd384741306cba98d637b49`
+
+## In one minute
+- **In time.** 28 landings since Review 99's anchor.
+- **The plants:** thirteen changes, of which one turned out to be no fault, and its reader said so. **Of the twelve faults the four readers caught ten, and a second reading of folder C the other two.**
+- **Main's own, corrected (forty-four):** a condition left out, in the path page (five times), the law map (four), the specification ledger, B2059, B2062, B2063, B2065, B2067 and B2073; lines that were right when they were written, in the path page, the goal page, the law map (four rows that asked for readings that were in), B2064 and B2067; a reason that holds for one root of five, a history left out, two braids named by a program that does not name them and a verdict file, in B2074; two tests that could not fail; a run told of and not kept, made again. No theorem falls.
+- **Main's own, found by main while the readers read:** B2075 used, to find the number four, a theorem proved in four dimensions. Section 1a goes through both together: two and four are left, and that matter has a spin shuts two out.
+- **To the builder (M169):** R100-1 to R100-8.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `9eab2b95f` to the held head, 28 commits on the first-parent line;
+- arcs with a verdict: 19 (B2058 to B2076); the seeded sample, B2060, B2071, B2072, B2073 and B2074: read in full by reader D but for B2060, which is Review 99's own entry, and B2072, read more quickly;
+- 62 gates, each named by a test; no seal of the window with a defect; no hit for a claim of outside verification in 5170 added lines.
+
+### Action items (Review 100)
+- [ ] R100-1: absence_sweep.py and harvest_debt._blobs list a tree without core.quotepath=off, so a file name with other letters is not found (owner: the builder, then cc to land; source: B2077, reader A)
+- [ ] R100-2: absence_sweep.py's control "finds a filename hit" passes on the script's own text (owner: the builder, then cc to land; source: B2077, reader A)
+- [ ] R100-3: zero_modes.py gives the unit of the turns as three times the level where bundles.py has the level itself, when three divides it (owner: the builder, then cc to land; source: B2077, reader A)
+- [ ] R100-4: inputs_scoreboard.py: nine defects told of and eight planted; same_as looked up in the wrong frame; a basis found by a part of its name; and a line of the scoreboard's source that F7 overtook (owner: the builder, then cc to land; source: B2077, reader A)
+- [ ] R100-5: queue/README.md and card_form.py's refusal do not name frame E's codes (owner: the builder, then cc to land; source: B2077, reader A)
+- [ ] R100-6: landing_tests.py leaves out .github with .git (owner: the builder, then cc to land; source: B2077, reader A)
+- [ ] R100-7: the board's page says of a trade what its code does not; the code is right (owner: the builder, then cc to land; source: B2077, reader A)
+- [ ] R100-8: a gate for a line that says a reading is asked when the harvest has a row for that card (owner: the builder, then cc to land; source: B2077, reader B)
+- [x] R100-9: main's corrections to its own record, forty-four, each at its place (owner: cc; source: B2077, readers A to D and the second reader of C)
+
+**anchor-commit: `90764171f`**

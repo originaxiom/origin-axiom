@@ -19876,7 +19876,7 @@
    ],
    "refs": [],
    "obstacle": "cancellation",
-   "obstacle_conf": 7,
+   "obstacle_conf": 8,
    "status": "banked",
    "domain": "topology"
   },
@@ -20032,13 +20032,16 @@
   "B2075": {
    "slug": "matter made of five things with one hand is free of anomalies in four further dimensions and in no other number of them so the four comes with the five and one whole number is left",
    "motifs": [
+    "closing",
     "z3_generation"
    ],
-   "refs": [],
+   "refs": [
+    "S01"
+   ],
    "obstacle": "particle_dict",
    "obstacle_conf": 3,
    "status": "banked",
-   "domain": "arithmetic"
+   "domain": "topology"
   },
   "B2076": {
    "slug": "on a closed history without an axis a field has one wave of one hand for every eight numbers the forms are the least that has one a spinor has none and three are the forms with a direction",
@@ -20055,6 +20058,23 @@
    "obstacle_conf": 3,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2077": {
+   "slug": "review 100 entered all twelve planted faults caught two of them only on a second reading and forty four faults in mains own record",
+   "motifs": [
+    "figure_eight"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "H98"
+   ],
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "topology"
   },
   "B207": {
    "slug": "golden breaking and scale",
