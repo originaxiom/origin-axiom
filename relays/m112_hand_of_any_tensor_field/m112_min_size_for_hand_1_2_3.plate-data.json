@@ -1,0 +1,116 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m112_hand_of_any_tensor_field/m112_hand_of_any_tensor_field.py",
+  "report": "relays/m112_hand_of_any_tensor_field/FINDINGS_M112.md"
+ },
+ "x": {
+  "label": "Odd axis order n (even n >= 2 NEVER allow a single block with hand >= 2)"
+ },
+ "y": {
+  "label": "Minimum total size dim(E_L + E_R) of one elementary block B_l^+"
+ },
+ "series": [
+  {
+   "name": "Hand 1: B_0^+ = forms (8 components, all n >= 1)",
+   "points": [
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Hand 2: B_n^+ (8(n+1) components: 16 at n=1, 32 at n=3, ...)",
+   "points": [
+    [
+     1,
+     16
+    ],
+    [
+     3,
+     32
+    ],
+    [
+     5,
+     48
+    ],
+    [
+     7,
+     64
+    ],
+    [
+     9,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "Hand 3: B_{2n}^+ (8(2n+1) components: 24 at n=1, 56 at n=3, ...)",
+   "points": [
+    [
+     1,
+     24
+    ],
+    [
+     3,
+     56
+    ],
+    [
+     5,
+     88
+    ],
+    [
+     7,
+     120
+    ],
+    [
+     9,
+     152
+    ]
+   ]
+  },
+  {
+   "name": "3 copies of forms (24 components, independent of n)",
+   "points": [
+    [
+     1,
+     24
+    ],
+    [
+     3,
+     24
+    ],
+    [
+     5,
+     24
+    ],
+    [
+     7,
+     24
+    ],
+    [
+     9,
+     24
+    ]
+   ]
+  }
+ ]
+}
