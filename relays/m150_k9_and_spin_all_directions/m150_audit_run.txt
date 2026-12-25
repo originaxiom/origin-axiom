@@ -1,0 +1,36 @@
+==============================================================================
+[M150-1] PART 1 ALGEBRA: Z_2 CONJUGACY CLASSES IN SU(5)
+==============================================================================
+  All Z_2 classes in SU(5) (det=+1):         [(5, 0), (3, 2), (1, 4)] (3 total: trivial + 2 non-trivial)
+  Non-trivial Z_2 classes in SU(5) (det=+1): [(3, 2), (1, 4)] (binary choice: 3+2 vs 1+4)
+
+==============================================================================
+[M150-2] PART 2 (BLIND): BARE (D+3)D SPINOR S_{D+3} & ITS TWO OBSTRUCTIONS
+==============================================================================
+  D=2 ( 5D): dim(S_5)= 4, U_T = i*gamma_{D+1}(x)I_2, U_T^2=-I, Dirac action T-inv (<1e-12), bulk mass killed!
+  D=4 ( 7D): dim(S_7)= 8, U_T = i*gamma_{D+1}(x)I_2, U_T^2=-I, Dirac action T-inv (<1e-12), bulk mass killed!
+  D=6 ( 9D): dim(S_9)=16, U_T = i*gamma_{D+1}(x)I_2, U_T^2=-I, Dirac action T-inv (<1e-12), bulk mass killed!
+  D=8 (11D): dim(S_11)=32, U_T = i*gamma_{D+1}(x)I_2, U_T^2=-I, Dirac action T-inv (<1e-12), bulk mass killed!
+  Obstruction A (B2076 Sec 3): spin(l) = [i s1, i s2] = -I_2 => L(T)=+0.25, L(T l)=-0.25, net hand = 0.0!
+  Obstruction B (B2076 Sec 4): h_spin^2 = -I_2 on N/<h>; det(-I_5) = -1 != +1, and SU(5) acts as +1 on Lambda^0 (nu^c)!
+
+==============================================================================
+[M150-3] PART 2 RESOLUTION I: S_{D+3} (x) S_3^* (EXACT ISOMORPHISM TO B2071 H_+)
+==============================================================================
+  S_7 (x) S_3^* (dim 16): l_tot = +I, h_tot^2 = +I, T_tot = +gamma_5 (x) I_4 (EXACT < 1e-12)!
+  Pbca constant zero modes: 1 4D left-Weyl (2 comps), 0 right-Weyl (0 comps) — NO separate E05 cut!
+  General closed odd history Lefschetz index: L(T)=+0.50 + L(Tl)=+0.50 = +1.00 (ALL odd histories, ALL axes!)
+
+==============================================================================
+[M150-4] PART 2 RESOLUTION II: S_7 (x) V_flat (B2064 UNDISTURBED STATE)
+==============================================================================
+  S_7 (x) V_flat (no axis): cube-unturned index = 1.0, cube-half-turn index = 0.0!
+  => Flat undisturbed state FAILS on half-turns and forces back the least-axis/cube condition of B2064!
+
+==============================================================================
+[M150-5] CHECK: WHAT IF SECOND SPINOR IS ALSO IN ALL 7 DIRECTIONS (S_7 (x) S_7^*)?
+==============================================================================
+  S_7 (x) S_7^* (dim 64): 4D 2pi-rotation = (-1)(-1) = +I_64 => 4D BOSON (not a 4D spinor at all!)!
+  => To keep 4D spin (fermions) AND cancel 3D spin(l)=-1 & h^2=-1, the second doublet MUST live on the 3D history ONLY!
+
+ALL M150 MATHEMATICAL CHECKS PASSED SUCCESSFULLY.
