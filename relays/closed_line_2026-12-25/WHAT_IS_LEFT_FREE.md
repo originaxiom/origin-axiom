@@ -17,6 +17,20 @@ cannot be moved, and at the least axis the field on the five is not a choice at 
 anomalies by itself. What is left is discrete: which run, which axis among the odd multiples of the least, and the
 yes-or-no's of B2064's table. Four closed spaces among the 28 looked at are exceptions, and they are named.
 
+*[Corrected the same day, after the hostile reading of B2073 by another seat (harvest row 2238), which main has
+entered.]* **"No continuous number is left free, the unit apart" says too much.** Three reasons, all that reader's:
+
+- **The size is left.** The road also puts in further dimensions and a gauged group. As soon as anything else has a
+  length, the size of the history measured in it is a number, and it is free, on the hyperbolic spaces as well.
+- **That the fields are flat is put in.** It is an ansatz (S01) and not a result.
+- **A list without end can imitate a line.** There are 28 runs with a hand up to eight adds and 2604 up to sixteen.
+  Whoever may choose freely among those has put in about eleven choices and not one.
+
+So what this page shows is narrower: among flat fields, on the spaces named, the shape and the fields cannot be moved.
+What remains is the size, and which run, and the second is worth as many choices as it takes to name it. Read the
+sentences above and below with this. (B2065, B2071, B2074 and B2075 have also changed the table this page reads: the list
+now stands as frame E of the scoreboard, fifteen choices and one whole number.)
+
 ## The frame, said once
 
 The road of B2063 and B2064, with their premises as B2064 section 6 lists them. Object: an odd run with a hand, closed

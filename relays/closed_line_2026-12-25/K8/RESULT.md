@@ -4,6 +4,13 @@
 program (SnapPy), by the session that asked the question; not computed twice, not read hostilely, not checked by another
 seat. Its scripts and outputs were committed before this page. Data-free. 0 of 19, and nothing here changes it.*
 
+*[Added the same day, after reading main's page for this session, which it had not read when this was computed.]*
+**Main had this first.** B2074, section 1, on main since 05:29 (+0100), gives the braid for every closed odd history with
+an argument, names it on five short runs, and has been read hostilely (M138). This page was made about two and a half
+hours later from the thought alone; its sweep covered main at `6630d727`, where B2074 does not yet stand, and so its
+"Seen first" is out of date. What is left of it is an agreement on nine longer runs, by an isometry of the closed
+spaces. It is also not the computation "by somebody who has not read the page": the same session wrote the thought.
+
 ## The claim
 
 For each of the nine runs of up to eleven adds that leave the cube unturned and close into a hyperbolic space (K7's

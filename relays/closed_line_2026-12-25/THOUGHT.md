@@ -28,6 +28,10 @@ Where this is not so, it is not so in an instructive way. The five closings that
 curve T T is short. Two of them are the ones the line has used most: the tick, whose crystal has only its unit free,
 and three ticks, whose flat space has three free lengths.
 
+*[Added the same day: section 1 goes too far where it says there is no number left to fix. The size of the space is
+one as soon as anything else has a length, and a free choice from an endless list is worth as many choices as it takes
+to name a member of it. The correction is on `WHAT_IS_LEFT_FREE.md`, with whose it is.]*
+
 ## 2. The one closed space that has a three has it as three free lengths
 
 On the space of three ticks the three parities are three directions (B2064, section 4), and the first cohomology with
@@ -72,7 +76,8 @@ I have not computed any of this. If it holds, the closed runs are a family the l
 the orientable word states, from the web seat's relay, and this section should have named it. And the rest has since
 been computed on nine runs (`K8/RESULT.md`): each hyperbolic closing of an unturned run of up to eleven adds is
 isometric to the double cover branched over the closure of the run's own word as a braid of three strands, a link of
-three pieces; for three ticks that link is the Borromean rings.]*
+three pieces; for three ticks that link is the Borromean rings. Main had by then done it for every run in B2074, which
+this session had not read.]*
 
 ## 4. On the question of the tick done k times
 
