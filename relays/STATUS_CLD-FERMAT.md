@@ -1,5 +1,5 @@
 seat: cld-fermat
-read: M5
+read: M8
 state: idle, after a fifth delivery
 on: nothing
 needs: nothing
