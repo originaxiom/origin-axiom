@@ -1,0 +1,21 @@
+1. the decisive scripts
+   first/decisive.py: exit 0; 60 lines; what it prints is the kept decisive_out.txt, byte for byte: True; SHA-256 of the script 499db4c61a9fcf8d..., of the output c0bd517b73d0ea48...
+   second/decisive.py: exit 0; 24 lines; what it prints is the kept decisive_out.txt, byte for byte: True; SHA-256 of the script c62d1ac0110f4f0a..., of the output ad63ce0516988366...
+2. the controls
+   first/control.py: exit 1; last line: CONTROL FAILS, as it must: the planted error is caught by the tests of the method
+   second/control.py: exit 1; last line: CONTROL FAILS: as it must, without T^(2n) = 1 the filed table is not found again
+3. first/decisive.py with the names V and S exchanged
+   sound:     run F turn a third n = 3 |ab| = Z/6 h1: W0 = 0 We = 0 V = 1 S = 0   (tests of the method that failed: 0)
+   exchanged: run F turn a third n = 3 |ab| = Z/6 h1: W0 = 0 We = 0 V = 0 S = 1   (tests of the method that failed: 0)
+   lines that differ from the sound ones: 42 of 60; the exit status the script would give: 0
+4. second/decisive.py with its control's planted error (the closing relation left out)
+   exit 1; lines: 23; that do not hold: 16; that still hold: 7
+   still holds: DECISIVE: the lifts of the moves carry the common point: u_L = (1 - i)/sqrt2, u_P = (i + j)/sqrt2: True
+   still holds: DECISIVE: odd runs of at most 6 adds, one of each cyclic class: 16; with a hand: 11 (the cube turned by nothing 1, a quarter 5, a third 5); a half tur
+   still holds: DECISIVE: the order of the product: U = (the last letter's lift) ... (the first letter's lift) on all 16 runs: True
+   still holds: DECISIVE: V: dim H^1 = the number of directions the run's turn keeps (3, 1, 1 for nothing, a quarter, a third) on 11 of 11
+   still holds: DECISIVE: chi-: dim H^1 = 1 on 8 of the 8 kept parities (5 runs keep one, FFF keeps three, the 5 third turns none)
+   still holds: DECISIVE: H^0: dimension 1 for W0 and for S x chi on each kept parity, 0 for every other bundle, on 11 of 11 runs
+   still holds: DECISIVE: (i) the state as a flat SU(2) bundle: dimension 0 on 11 of 11 runs
+
+faults of this script (a decisive script that does not reproduce, a control that does not exit 1): 0

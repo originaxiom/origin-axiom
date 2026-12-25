@@ -1,0 +1,193 @@
+1. THE LIFTS. L lifts to 1 - i and P to i + j (each over sqrt 2). U rho(x) = rho(psi(x)) U for x = a, b on the first 600 odd runs:
+   with the last letter leftmost: 600 of 600; with the first letter leftmost: 241 of 600.
+   the tick: psi(a) = b, psi(b) = a b: True
+   odd runs of up to 10 adds: 1023 words. The axes n <= 30 with (i U)^(2n) = -1, computed from U itself, by the turn of the cube:
+   none     : 30 words, one answer for all of them: [1, 3, 5, 7, 9, '...']
+   a quarter: 334 words, one answer for all of them: [2, 6, 10, 14, 18, '...']
+   a third  : 229 words, one answer for all of them: [3, 9, 15, 21, 27, '...']
+   a half   : 430 words, one answer for all of them: none
+   so: the odd multiples of 1, 2, 3; and none on a half turn. The same as closes(1/4, b, n) of two_closings.py: True
+
+2. WHICH FIELDS GO OVER. Phases of g on a grid of step 1/(24 n); every weight of the one, the five-bar and the ten tried with closes(1/4 + weight, b, n).
+   turn none      axis 1:    3 classes go over; they are exactly the g with g^(2n) = 1: True; count by the orbit formula: 3
+   turn none      axis 3:   42 classes go over; they are exactly the g with g^(2n) = 1: True; count by the orbit formula: 42
+   turn none      axis 2 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   turn none      axis 4 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   turn a quarter axis 2:   14 classes go over; they are exactly the g with g^(2n) = 1: True; count by the orbit formula: 14
+   turn a quarter axis 6:  364 classes go over; they are exactly the g with g^(2n) = 1: True; count by the orbit formula: 364
+   turn a quarter axis 3 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   turn a quarter axis 4 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   turn a quarter axis 8 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   turn a third   axis 3:   42 classes go over; they are exactly the g with g^(2n) = 1: True; count by the orbit formula: 42
+   turn a third   axis 9: 1463 classes go over; they are exactly the g with g^(2n) = 1: True; count by the orbit formula: 1463
+   turn a third   axis 4 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   turn a third   axis 6 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   turn a third   axis 12 (the still state does not close): fields under which the fifteen charged states alone would close: 0
+   a half turn, axes 1, 2, 3: 0
+   the conjugates (weights negated, the quarter 3/4) ask the same: True
+
+3. THE LISTS AT THE LEAST AXES. A class is five phases of g; hands are those of the five-bar (-phi_i, in the order given) and of the ten (phi_i + phi_j, i < j, in dictionary order); the neutral state has -1 for every g.
+   --- turn none, b = 0, axis 1: 3 classes with g^2 = 1
+   0 0 0 0 0                    order 1  SU(5)                      dim 24  5bar -----  10 ----------   ALL FIFTEEN EQUAL
+   0 0 0 1/2 1/2                order 2  S(U(3) x U(2))             dim 12  5bar ---++  10 --++-++++-
+   0 1/2 1/2 1/2 1/2            order 2  S(U(4) x U(1))             dim 16  5bar -++++  10 ++++------
+   classes by order: {1: 1, 2: 2}. Hands by the count at the two special points equal to -S/2 on 45 of 45 states. Neutral state: -1.
+   all fifteen charged hands equal: [('0 0 0 0 0', '-1')]
+   --- turn a quarter, b = 1/8, axis 2: 14 classes with g^4 = 1
+   0 0 0 0 0                    order 1  SU(5)                      dim 24  5bar -----  10 ----------   ALL FIFTEEN EQUAL
+   0 0 0 1/4 3/4                order 4  S(U(3) x U(1) x U(1))      dim 10  5bar ---00  10 --00-0000-
+   0 0 0 1/2 1/2                order 2  S(U(3) x U(2))             dim 12  5bar ---++  10 --++-++++-
+   0 0 1/4 1/4 1/2              order 4  S(U(2) x U(2) x U(1))      dim  8  5bar --00+  10 -00+00++00
+   0 0 1/2 3/4 3/4              order 4  S(U(2) x U(2) x U(1))      dim  8  5bar --+00  10 -+00+0000+
+   0 1/4 1/4 1/4 1/4            order 4  S(U(4) x U(1))             dim 16  5bar -0000  10 0000++++++
+   0 1/4 1/4 3/4 3/4            order 4  S(U(2) x U(2) x U(1))      dim  8  5bar -0000  10 0000+----+
+   0 1/4 1/2 1/2 3/4            order 4  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar -0++0  10 0++000--00
+   0 1/2 1/2 1/2 1/2            order 2  S(U(4) x U(1))             dim 16  5bar -++++  10 ++++------
+   0 3/4 3/4 3/4 3/4            order 4  S(U(4) x U(1))             dim 16  5bar -0000  10 0000++++++
+   1/4 1/4 1/4 1/2 3/4          order 4  S(U(3) x U(1) x U(1))      dim 10  5bar 000+0  10 ++0-+0-0-0
+   1/4 1/4 1/2 1/2 1/2          order 4  S(U(3) x U(2))             dim 12  5bar 00+++  10 +000000---
+   1/4 1/2 3/4 3/4 3/4          order 4  S(U(3) x U(1) x U(1))      dim 10  5bar 0+000  10 0---000+++
+   1/2 1/2 1/2 3/4 3/4          order 4  S(U(3) x U(2))             dim 12  5bar +++00  10 --00-0000+
+   classes by order: {1: 1, 2: 2, 4: 11}. Hands by the count at the two special points equal to -S/2 on 210 of 210 states. Neutral state: -1.
+   all fifteen charged hands equal: [('0 0 0 0 0', '-1')]
+   --- turn a third, b = 1/6, axis 3: 42 classes with g^6 = 1
+   0 0 0 0 0                    order 1  SU(5)                      dim 24  5bar -----  10 ----------   ALL FIFTEEN EQUAL
+   0 0 0 1/6 5/6                order 6  S(U(3) x U(1) x U(1))      dim 10  5bar ---00  10 --00-0000-
+   0 0 0 1/3 2/3                order 3  S(U(3) x U(1) x U(1))      dim 10  5bar ---00  10 --00-0000-
+   0 0 0 1/2 1/2                order 2  S(U(3) x U(2))             dim 12  5bar ---++  10 --++-++++-
+   0 0 1/6 1/6 2/3              order 6  S(U(2) x U(2) x U(1))      dim  8  5bar --000  10 -000000000
+   0 0 1/6 1/3 1/2              order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar --00+  10 -00+00++00
+   0 0 1/3 1/3 1/3              order 3  S(U(3) x U(2))             dim 12  5bar --000  10 -000000000
+   0 0 1/3 5/6 5/6              order 6  S(U(2) x U(2) x U(1))      dim  8  5bar --000  10 -000000000
+   0 0 1/2 2/3 5/6              order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar --+00  10 -+00+0000+
+   0 0 2/3 2/3 2/3              order 3  S(U(3) x U(2))             dim 12  5bar --000  10 -000000000
+   0 1/6 1/6 1/6 1/2            order 6  S(U(3) x U(1) x U(1))      dim 10  5bar -000+  10 000+000000
+   0 1/6 1/6 1/3 1/3            order 6  S(U(2) x U(2) x U(1))      dim  8  5bar -0000  10 00000++++0
+   0 1/6 1/6 5/6 5/6            order 6  S(U(2) x U(2) x U(1))      dim  8  5bar -0000  10 00000----0
+   0 1/6 1/3 2/3 5/6            order 6  S(U(1) x U(1) x U(1) x U(1) x U(1)) dim  4  5bar -0000  10 0000+0--0+
+   0 1/6 1/2 1/2 5/6            order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar -0++0  10 0++000--00
+   0 1/6 1/2 2/3 2/3            order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar -0+00  10 0+00000000
+   0 1/3 1/3 1/2 5/6            order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar -00+0  10 00+0000000
+   0 1/3 1/3 2/3 2/3            order 3  S(U(2) x U(2) x U(1))      dim  8  5bar -0000  10 00000----0
+   0 1/3 1/2 1/2 2/3            order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar -0++0  10 0++000--00
+   0 1/2 1/2 1/2 1/2            order 2  S(U(4) x U(1))             dim 16  5bar -++++  10 ++++------
+   0 1/2 5/6 5/6 5/6            order 6  S(U(3) x U(1) x U(1))      dim 10  5bar -+000  10 +000000000
+   0 2/3 2/3 5/6 5/6            order 6  S(U(2) x U(2) x U(1))      dim  8  5bar -0000  10 00000++++0
+   1/6 1/6 1/6 1/6 1/3          order 6  S(U(4) x U(1))             dim 16  5bar 00000  10 000+00+0++
+   1/6 1/6 1/6 2/3 5/6          order 6  S(U(3) x U(1) x U(1))      dim 10  5bar 00000  10 000-00-0-+
+   1/6 1/6 1/3 1/2 5/6          order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar 000+0  10 0+0-+0-000
+   1/6 1/6 1/3 2/3 2/3          order 6  S(U(2) x U(2) x U(1))      dim  8  5bar 00000  10 0+00+00--0
+   1/6 1/6 1/2 1/2 2/3          order 6  S(U(2) x U(2) x U(1))      dim  8  5bar 00++0  10 0000000-00
+   1/6 1/3 1/3 1/3 5/6          order 6  S(U(3) x U(1) x U(1))      dim 10  5bar 00000  10 +++-000000
+   1/6 1/3 1/3 1/2 2/3          order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar 000+0  10 ++0000-0-0
+   1/6 1/3 1/2 1/2 1/2          order 6  S(U(3) x U(1) x U(1))      dim 10  5bar 00+++  10 +000000---
+   1/6 1/3 5/6 5/6 5/6          order 6  S(U(3) x U(1) x U(1))      dim 10  5bar 00000  10 +---000000
+   1/6 1/2 2/3 5/6 5/6          order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar 0+000  10 00--000++0
+   1/6 2/3 2/3 2/3 5/6          order 6  S(U(3) x U(1) x U(1))      dim 10  5bar 00000  10 000-00+0++
+   1/3 1/3 1/3 1/3 2/3          order 3  S(U(4) x U(1))             dim 16  5bar 00000  10 000-00-0--
+   1/3 1/3 1/3 1/2 1/2          order 6  S(U(3) x U(2))             dim 12  5bar 000++  10 000000000-
+   1/3 1/3 2/3 5/6 5/6          order 6  S(U(2) x U(2) x U(1))      dim  8  5bar 00000  10 0-00-00++0
+   1/3 1/2 1/2 5/6 5/6          order 6  S(U(2) x U(2) x U(1))      dim  8  5bar 0++00  10 0000-00000
+   1/3 1/2 2/3 2/3 5/6          order 6  S(U(2) x U(1) x U(1) x U(1)) dim  6  5bar 0+000  10 0--00000++
+   1/3 2/3 2/3 2/3 2/3          order 3  S(U(4) x U(1))             dim 16  5bar 00000  10 ----000000
+   1/2 1/2 1/2 2/3 5/6          order 6  S(U(3) x U(1) x U(1))      dim 10  5bar +++00  10 --00-0000+
+   1/2 1/2 2/3 2/3 2/3          order 6  S(U(3) x U(2))             dim 12  5bar ++000  10 -000000000
+   2/3 5/6 5/6 5/6 5/6          order 6  S(U(4) x U(1))             dim 16  5bar 00000  10 ++++000000
+   classes by order: {1: 1, 2: 2, 3: 6, 6: 33}. Hands by the count at the two special points equal to -S/2 on 630 of 630 states. Neutral state: -1.
+   all fifteen charged hands equal: [('0 0 0 0 0', '-1')]
+   up to conjugation and inversion (g with its inverse) the counts would be: {2: 3, 4: 10, 6: 26}
+
+4. THE ANOMALY. Fifteen weights; the cubic form sum of hand x (weight . q)^3 on q1 + .. + q5 = 0 has 20 coefficients, the linear form 4.
+   rank of the cubic conditions on fifteen real hands: 14 of 15, so one line of solutions; all hands 1 solves them: True; and then the linear form is 0 too: True
+   all 3^15 = 14348907 choices of fifteen hands in {-1, 0, +1}: the cubic form vanishes for 3, the linear form for 18327, both for 3.
+   the 3 with no cubic anomaly are: all -1, all 0, all +1: True
+   turn none      axis 1: classes whose hands have no cubic anomaly: 1 of 3, namely ['0 0 0 0 0'] (linear form 0 there: [True])
+   turn a quarter axis 2: classes whose hands have no cubic anomaly: 1 of 14, namely ['0 0 0 0 0'] (linear form 0 there: [True])
+   turn a third   axis 3: classes whose hands have no cubic anomaly: 1 of 42, namely ['0 0 0 0 0'] (linear form 0 there: [True])
+
+5. LARGER AXES (odd multiples m of the least). Classes with g^(2n) = 1; among them those with all fifteen charged hands equal.
+   turn none      axis   1:        3 classes; all fifteen -1:   1 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn none      axis   3:       42 classes; all fifteen -1:   2 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+       all -1, not the still field: 0 0 0 1/6 5/6                  group S(U(3) x U(1) x U(1))
+   turn none      axis   5:      201 classes; all fifteen -1:   6 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+       all -1, not the still field: 0 0 0 1/10 9/10                group S(U(3) x U(1) x U(1))
+       all -1, not the still field: 0 0 0 1/5 4/5                  group S(U(3) x U(1) x U(1))
+       all -1, not the still field: 0 0 1/10 1/10 4/5              group S(U(2) x U(2) x U(1))
+       all -1, not the still field: 0 0 1/5 9/10 9/10              group S(U(2) x U(2) x U(1))
+       all -1, not the still field: 0 1/10 1/10 9/10 9/10          group S(U(2) x U(2) x U(1))
+   turn none      axis   7:      612 classes; all fifteen -1:  14 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn none      axis   9:     1463 classes; all fifteen -1:  31 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn none      axis  11:     2990 classes; all fifteen -1:  54 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn none      axis  13:     5481 classes; all fifteen -1:  98 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn a quarter axis   2:       14 classes; all fifteen -1:   1 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn a quarter axis   6:      364 classes; all fifteen -1:   2 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+       all -1, not the still field: 0 0 0 1/12 11/12               group S(U(3) x U(1) x U(1))
+   turn a quarter axis  10:     2126 classes; all fifteen -1:   6 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+       all -1, not the still field: 0 0 0 1/20 19/20               group S(U(3) x U(1) x U(1))
+       all -1, not the still field: 0 0 0 1/10 9/10                group S(U(3) x U(1) x U(1))
+       all -1, not the still field: 0 0 1/20 1/20 9/10             group S(U(2) x U(2) x U(1))
+       all -1, not the still field: 0 0 1/10 19/20 19/20           group S(U(2) x U(2) x U(1))
+       all -1, not the still field: 0 1/20 1/20 19/20 19/20        group S(U(2) x U(2) x U(1))
+   turn a quarter axis  14:     7192 classes; all fifteen -1:  14 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn a quarter axis  18:    18278 classes; all fifteen -1:  31 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn a quarter axis  22:    38916 classes; all fifteen -1:  54 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn a quarter axis  26:    73458 classes; all fifteen -1:  98 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn a third   axis   3:       42 classes; all fifteen -1:   1 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+   turn a third   axis   9:     1463 classes; all fifteen -1:   2 (the still field among them); all fifteen +1: 0; all fifteen 0:   0
+       all -1, not the still field: 0 0 0 1/18 17/18               group S(U(3) x U(1) x U(1))
+   turn a third   axis  15:     9276 classes; all fifteen -1:   6 (the still field among them); all fifteen +1: 0; all fifteen 0:  12
+       all -1, not the still field: 0 0 0 1/30 29/30               group S(U(3) x U(1) x U(1))
+       all -1, not the still field: 0 0 0 1/15 14/15               group S(U(3) x U(1) x U(1))
+       all -1, not the still field: 0 0 1/30 1/30 14/15            group S(U(2) x U(2) x U(1))
+       all -1, not the still field: 0 0 1/15 29/30 29/30           group S(U(2) x U(2) x U(1))
+       all -1, not the still field: 0 1/30 1/30 29/30 29/30        group S(U(2) x U(2) x U(1))
+   turn a third   axis  21:    32637 classes; all fifteen -1:  14 (the still field among them); all fifteen +1: 0; all fifteen 0:  10
+   turn a third   axis  27:    84854 classes; all fifteen -1:  31 (the still field among them); all fifteen +1: 0; all fifteen 0:  32
+   turn a third   axis  33:   183379 classes; all fifteen -1:  54 (the still field among them); all fifteen +1: 0; all fifteen 0:  48
+   turn a third   axis  39:   349812 classes; all fifteen -1:  98 (the still field among them); all fifteen +1: 0; all fifteen 0:  88
+   the centre of SU(5), phases k/5 five times: goes over only if 5 divides n. Hands of the five-bar and of the ten there:
+   turn none      axis  5: {'1/5': ('-1', '1'), '2/5': ('1', '-1'), '3/5': ('1', '-1'), '4/5': ('-1', '1')}
+   turn a quarter axis 10: {'1/5': ('0', '1'), '2/5': ('1', '0'), '3/5': ('1', '0'), '4/5': ('0', '1')}
+   turn a third   axis 15: {'1/5': ('0', '0'), '2/5': ('0', '0'), '3/5': ('0', '0'), '4/5': ('0', '0')}
+
+6. THE MOVES' OWN ACTION ON THE FIVE. Functions on Z/5; T = [[1,1],[0,1]] acts by e(2 x^2 / 5), S = [[0,-1],[1,0]] by (-1/sqrt 5) e(x y / 5).
+   S^4 = 1 and (S T)^3 = S^2 hold exactly; the group they generate has 120 elements, one 5 x 5 matrix to each matrix modulo 5 (clashes: 0): a representation of SL(2, 5).
+   -1 acts by f(x) -> f(-x): True; trace 1: +1 on three even functions, -1 on two odd ones.
+   the swap: V = -rho(2P) on the even functions and +-i rho(2P) on the odd ones. For both signs: V V = 1, det V = 1, det rho(L) = 1, V rho(L) V = rho(P L P): True.
+   with the adds it gives one matrix to each of the 240 matrices of determinant +-1 modulo 5 (clashes: 0): the moves are carried exactly on the five, in SU(5).
+   for each of the 120 matrices M of determinant -1 modulo 5: g g = rho(M M) exactly, so g^(2n) = 1 exactly if M^(2n) = 1 modulo 5.
+   kind of M modulo 5      | how many | order of g g | order of g | eigenvalue phases of g met (sign +i on the odd functions) | (sign -i)
+   trace 0                |       30 | [1]          | [2]        | ['0 0 0 1/2 1/2'] | ['0 0 0 1/2 1/2']
+   scalar +-2             |        2 | [2]          | [4]        | ['1/2 1/2 1/2 3/4 3/4', '1/4 1/4 1/2 1/2 1/2'] | ['1/2 1/2 1/2 3/4 3/4', '1/4 1/4 1/2 1/2 1/2']
+   trace +-1, not scalar  |       48 | [10]         | [20]       | ['1/10 1/2 13/20 17/20 9/10', '1/10 3/20 7/20 1/2 9/10', '1/20 3/10 9/20 1/2 7/10', '3/10 1/2 11/20 7/10 19/20'] | ['1/10 1/2 13/20 17/20 9/10', '1/10 3/20 7/20 1/2 9/10', '1/20 3/10 9/20 1/2 7/10', '3/10 1/2 11/20 7/10 19/20']
+   trace +-2              |       40 | [6]          | [12]       | ['1/12 1/6 5/12 1/2 5/6', '1/6 1/2 7/12 5/6 11/12'] | ['1/12 1/6 5/12 1/2 5/6', '1/6 1/2 7/12 5/6 11/12']
+   balanced (all fifteen charged hands equal) for some M, some sign, some turn that has a hand: False. In every case a state of the ten has -1 and one of the five-bar has +1: True.
+   the product of the 5 x 5 matrices along each odd run of up to 6 adds equals the table's entry for the run's matrix modulo 5: 126 of 126 (both signs).
+   odd runs of up to 10 adds, by the turn of the cube and the kind of the run's matrix modulo 5 (words, not cyclic classes):
+   turn none      trace 0               :    9 words; shortest: FFFFFLFFL   ; goes over at the least axis 1: True ; least larger axis at which it does: 3
+   turn none      scalar +-2            :    3 words; shortest: FLLFLLFLL   ; goes over at the least axis 1: False; least larger axis at which it does: none
+   turn none      trace +-1, not scalar :   11 words; shortest: FFF         ; goes over at the least axis 1: False; least larger axis at which it does: none
+   turn none      trace +-2             :    7 words; shortest: FFFLLLL     ; goes over at the least axis 1: False; least larger axis at which it does: none
+   turn a quarter trace 0               :  102 words; shortest: FFFLLL      ; goes over at the least axis 2: True ; least larger axis at which it does: 6
+   turn a quarter scalar +-2            :    2 words; shortest: FLFLFL      ; goes over at the least axis 2: True ; least larger axis at which it does: 6
+   turn a quarter trace +-1, not scalar :  132 words; shortest: FFFL        ; goes over at the least axis 2: False; least larger axis at which it does: 10
+   turn a quarter trace +-2             :   98 words; shortest: FL          ; goes over at the least axis 2: False; least larger axis at which it does: 6
+   turn a third   trace 0               :   55 words; shortest: FLLLL       ; goes over at the least axis 3: True ; least larger axis at which it does: 9
+   turn a third   scalar +-2            :    1 words; shortest: FFFFF       ; goes over at the least axis 3: False; least larger axis at which it does: none
+   turn a third   trace +-1, not scalar :   93 words; shortest: F           ; goes over at the least axis 3: False; least larger axis at which it does: none
+   turn a third   trace +-2             :   80 words; shortest: FLL         ; goes over at the least axis 3: False; least larger axis at which it does: none
+   the run F     : turn a third   matrix modulo 5 ((0, 1), (1, 1)), trace +-1, not scalar; order of g: 20; phases of g (sign +i): 1/20 3/10 9/20 1/2 7/10
+   the run LF    : turn a quarter matrix modulo 5 ((0, 1), (1, 2)), trace +-2; order of g: 12; phases of g (sign +i): 1/6 1/2 7/12 5/6 11/12
+   the run FFF   : turn none      matrix modulo 5 ((1, 2), (2, 3)), trace +-1, not scalar; order of g: 20; phases of g (sign +i): 1/10 3/20 7/20 1/2 9/10
+   the run LLLLF : turn a third   matrix modulo 5 ((0, 1), (1, 0)), trace 0; order of g: 2; phases of g (sign +i): 0 0 0 1/2 1/2
+
+7. A SIGN OF TYPE 3 + 2 ON THE FIBRE. Parities of the counts kept by an odd run of up to 10 adds, by its turn: {'a half': [1, 3], 'a quarter': [1], 'a third': [0], 'none': [3]}.
+   on a run that has a hand, the lift commutes with the unit that carries each kept parity: True. So the states that feel the sign have the same U, the same b, the same rule.
+   (on a half turn, where there is no hand, the lift anticommutes with the unit in 512 cases: U goes to -U, and the trace stays 0.)
+   turn none      axis 1: g with g^(2n) = 1 that commute with the sign, up to conjugation in S(U(3) x U(2)):    6; all fifteen equal: [('0 0 0 | 0 0', '-1')]
+   turn none      axis 3: g with g^(2n) = 1 that commute with the sign, up to conjugation in S(U(3) x U(2)):  196; all fifteen equal: [('0 0 0 | 0 0', '-1'), ('0 0 0 | 1/6 5/6', '-1'), ('0 0 1/6 | 0 5/6', '-1'), ('0 0 5/6 | 0 1/6', '-1'), ('0 1/6 5/6 | 0 0', '-1')]
+   turn a quarter axis 2: g with g^(2n) = 1 that commute with the sign, up to conjugation in S(U(3) x U(2)):   50; all fifteen equal: [('0 0 0 | 0 0', '-1')]
+   turn a quarter axis 6: g with g^(2n) = 1 that commute with the sign, up to conjugation in S(U(3) x U(2)): 2366; all fifteen equal: [('0 0 0 | 0 0', '-1'), ('0 0 0 | 1/12 11/12', '-1'), ('0 0 1/12 | 0 11/12', '-1'), ('0 0 11/12 | 0 1/12', '-1'), ('0 1/12 11/12 | 0 0', '-1')]
+   turn a third   : no parity is kept, so no such sign can sit on the fibre (the tick among them).
+
+ALL CHECKS OF THIS SCRIPT HELD

@@ -1,0 +1,11 @@
+holds: the cyclic cover of the closing of L L L L L F (axis 2), first homology Z/12 + Z/120: Regina: two Seifert pieces, over the disc with cone points (6, 6) and over the disc with cone points (6, 6), glued along one torus on which the fibres meet 1 time
+holds: m = 2, the kernel of T -> Z/4 in Gamma(LF, 2), first homology Z/4 + Z/8: Regina: two Seifert pieces, over the disc with cone points (2, 2) and over the disc with cone points (2, 2), glued along one torus on which the fibres meet 1 time
+holds: m = 3, the kernel of T -> Z/4 in Gamma(LLF, 2), first homology Z/3 + Z/39: Regina: two Seifert pieces, over the disc with cone points (3, 3) and over the disc with cone points (3, 3), glued along one torus on which the fibres meet 1 time
+holds: m = 4, the kernel of T -> Z/4 in Gamma(LLLF, 2), first homology Z/8 + Z/40: Regina: two Seifert pieces, over the disc with cone points (4, 4) and over the disc with cone points (4, 4), glued along one torus on which the fibres meet 1 time
+holds: m = 5, the kernel of T -> Z/4 in Gamma(LLLLF, 2), first homology Z/5 + Z/145: Regina: two Seifert pieces, over the disc with cone points (5, 5) and over the disc with cone points (5, 5), glued along one torus on which the fibres meet 1 time
+holds: m = 2, the subgroup of index 2 of Gamma(FFF, 1), first homology Z/4 + Z/4: Regina: Seifert over the projective plane with cone points (2, 2), Euler number 0
+holds: m = 3, the subgroup of index 2 of Gamma(LFFF, 1), first homology Z/6 + Z/6: Regina: Seifert over the projective plane with cone points (3, 3), Euler number 0
+holds: m = 4, the subgroup of index 2 of Gamma(LLFFF, 1), first homology Z/8 + Z/8: Regina: Seifert over the projective plane with cone points (4, 4), Euler number 0
+holds: m = 5, the subgroup of index 2 of Gamma(LLLFFF, 1), first homology Z/10 + Z/10: Regina: Seifert over the projective plane with cone points (5, 5), Euler number 0
+holds: m = 6, the subgroup of index 2 of Gamma(LLLLFFF, 1), first homology Z/12 + Z/12: Regina: Seifert over the projective plane with cone points (6, 6), Euler number 0
+0 lines fail

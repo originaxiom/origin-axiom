@@ -1,0 +1,22 @@
+1. THE LISTS AT THE LEAST AXES, read from the three kept outputs
+   turn none     : classes in the first, the second, this reader's list: 3, 3, 3; the same classes in all three: True
+                   first against second (order, dimension, five-bar, ten, one, cubic, mixed): 3 of 3 lines the same
+                   first against this reader (order, dimension, five-bar, ten): 3 of 3 the same; both anomalies computed again from the printed hands: 3 of 3 as printed
+   turn a quarter: classes in the first, the second, this reader's list: 14, 14, 14; the same classes in all three: True
+                   first against second (order, dimension, five-bar, ten, one, cubic, mixed): 14 of 14 lines the same
+                   first against this reader (order, dimension, five-bar, ten): 14 of 14 the same; both anomalies computed again from the printed hands: 14 of 14 as printed
+   turn a third  : classes in the first, the second, this reader's list: 42, 42, 42; the same classes in all three: True
+                   first against second (order, dimension, five-bar, ten, one, cubic, mixed): 42 of 42 lines the same
+                   first against this reader (order, dimension, five-bar, ten): 42 of 42 the same; both anomalies computed again from the printed hands: 42 of 42 as printed
+
+2. THE LISTS WITH THE SIGN OF TYPE 3 + 2 ON THE FIBRE (hands of d, L, u, Q, e and the neutral state)
+   turn none     : classes in the first and in the second: 6, 6; lines the same: 6 of 6
+   turn a quarter: classes in the first and in the second: 50, 50; lines the same: 50 of 50
+
+3. THE NEUTRAL STATE'S HAND ON THE NAMED RUNS OF UP TO 8 ADDS (the last column of the first computation's table of runs)
+   rows read: 42; with the doublet turned by i U (one i, whatever the number of swaps) this reader gets the printed sign on 42 of 42
+   with the moves carried exactly, i for each swap (i^k U, k swaps), the sign differs on 15 runs; all of them have k = 3 modulo 4: True
+   they are: FFF (printed +, exact -), LFFF (printed +, exact -), LFLFF (printed +, exact -), LLLFFF (printed -, exact +), LFLFLF (printed +, exact -), LLLLFFF (printed -, exact +), LLLFLFF (printed -, exact +), LLLFFLF (printed -, exact +), LLFLFLF (printed +, exact -), FFFFFFF (printed -, exact +), LLLLLFFF (printed -, exact +), LLLLFLFF (printed -, exact +), LLLLFFLF (printed -, exact +), LLFLLFLF (printed +, exact -), LFFFFFFF (printed -, exact +)
+   the tick and three ticks, carried exactly: F -, FFF - (the same hand; the printed column has - and +)
+
+ALL COMPARISONS AS STATED

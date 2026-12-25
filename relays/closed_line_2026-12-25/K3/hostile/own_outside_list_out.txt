@@ -1,0 +1,16 @@
+Planes on which a and b turn and T is a mirror (through a dihedral image), not on the task's list.
+F       a third   n = 3  tr psi_ab = 1   no such character of order 3 or more
+LF      a quarter n = 2  tr psi_ab = 2   no such character of order 3 or more
+LLF     a third   n = 3  tr psi_ab = 3   m = 3, a -> shift by 1, b -> shift by 2: open 1, closed 1
+FFF     nothing   n = 1  tr psi_ab = 4   no such character of order 3 or more
+LFFF    a quarter n = 2  tr psi_ab = 6   m = 3, a -> shift by 1, b -> shift by 2: open 1, closed 1; m = 6, a -> shift by 2, b -> shift by 1: open 2, closed 2
+LLLLF   a third   n = 3  tr psi_ab = 5   m = 5, a -> shift by 1, b -> shift by 4: open 2, closed 2
+LFLFF   a third   n = 3  tr psi_ab = 9   m = 3, a -> shift by 1, b -> shift by 2: open 1, closed 1; m = 9, a -> shift by 1, b -> shift by 5: open 4, closed 4
+FFFFF   a third   n = 3  tr psi_ab = 11  m = 11, a -> shift by 1, b -> shift by 8: open 5, closed 5
+LLLLLF  a quarter n = 2  tr psi_ab = 6   m = 3, a -> shift by 1, b -> shift by 2: open 1, closed 1; m = 6, a -> shift by 1, b -> shift by 5: open 2, closed 2
+LFLFLF  a quarter n = 2  tr psi_ab = 14  m = 7, a -> shift by 1, b -> shift by 5: open 3, closed 3; m = 14, a -> shift by 1, b -> shift by 5: open 6, closed 6
+LLLFFF  a quarter n = 2  tr psi_ab = 10  m = 5, a -> shift by 1, b -> shift by 4: open 2, closed 2; m = 10, a -> shift by 2, b -> shift by 3: open 4, closed 4
+
+(open: the room in the planes, the trivial line's 1 taken off; closed: the trivial line gives 0)
+closed runs with room in such a plane: LLF (m = 3, shifts 1, 2: 1), LFFF (m = 3, shifts 1, 2: 1), LFFF (m = 6, shifts 2, 1: 2), LLLLF (m = 5, shifts 1, 4: 2), LFLFF (m = 3, shifts 1, 2: 1), LFLFF (m = 9, shifts 1, 5: 4), FFFFF (m = 11, shifts 1, 8: 5), LLLLLF (m = 3, shifts 1, 2: 1), LLLLLF (m = 6, shifts 1, 5: 2), LFLFLF (m = 7, shifts 1, 5: 3), LFLFLF (m = 14, shifts 1, 5: 6), LLLFFF (m = 5, shifts 1, 4: 2), LLLFFF (m = 10, shifts 2, 3: 4)
+faults: 0

@@ -1,0 +1,12 @@
+holds: classes of odd runs of 1 to 8 adds: [1, 1, 2, 2, 4, 6, 10, 16] by listing, [1, 1, 2, 2, 4, 6, 10, 16] by the formula for necklaces of odd weight; in all 42
+holds: classes of up to five adds: 10 (PLAN.md, in its paragraph on what was explored, says eleven)
+holds: the turn read from the words psi(a), psi(b) is the product of the letters' turns with the last letter leftmost on 42 of 42 runs, and is a rotation on 42
+holds: with the first letter leftmost the product is the same matrix on 18 of 42 runs only (so the order had to be checked); its class of turn is the same on 42 of 42
+holds: psi(l) = l^-1 as reduced words on 42 of 42 runs
+holds: turns, as permutations of the four body diagonals: nothing 2, a quarter 14, a third 12, a half 14; with a hand 28
+holds: least n with (T T)^n the identity on V: 1 for nothing, 2 for a quarter, 3 for a third; a half turn is left out (T T is the identity on V there, and B2064 gives it no hand)
+holds: the runs L^(m-1) F, m = 1 to 8: 1 a third, 2 a quarter, 3 a third, 4 a half, 5 a third, 6 a quarter, 7 a third, 8 a half
+holds: L L F (three adds, one swap; PLAN.md's "add, add, tick") turns the cube by a third and has least axis 3; the run with one swap and least axis 2 is L F (two adds)
+holds: the first computation's kept table: the same 42 runs: yes; turn the same on 42 of 42; least axis on 42 of 42; the product of the cover word's letters is the matrix of psi psi on 42 of 42; the first homologies (of Gamma, of its subgroup of index 2, of the kernel of T -> Z/2n) on 28 of 28
+holds: the second computation's kept table: the same 42 runs: yes; turn the same on 42 of 42; least axis on 42 of 42; the product of the cover word's letters is the matrix of psi psi on 42 of 42; the first homologies (of Gamma, of its subgroup of index 2) on 28 of 28
+11 of 11 lines hold

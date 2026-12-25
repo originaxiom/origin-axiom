@@ -1,0 +1,10 @@
+h1 tables: 11 runs; 176 cells in each (the cells '-' among them); the same in all three: 176
+h0 tables: 11 runs; 176 cells in each (the cells '-' among them); the same in all three: 176
+the matrix C of the turn of the cube: 16 odd runs of at most 6 adds; the same matrix in all three: 16
+the turn of each run, first against own: the same on 11 of 11 (the second's tables have no such column)
+differences of content: 0
+differences of form only:
+   the two blind tables list the same runs in the same order: True
+   this folder's table lists the same runs, in the same order: False
+   columns of the first: run turn n ab W0 We chi01+ chi01- chi10+ chi10- chi11+ chi11- V S V*chi01 V*chi10 V*chi11 S*chi01 S*chi10 S*chi11
+   columns of the second: run n Gamma^ab W0 We chi(0,1)+ chi(0,1)- chi(1,0)+ chi(1,0)- chi(1,1)+ chi(1,1)- V S Vxchi(0,1) Sxchi(0,1) Vxchi(1,0) Sxchi(1,0) Vxchi(1,1) Sxchi(1,1)

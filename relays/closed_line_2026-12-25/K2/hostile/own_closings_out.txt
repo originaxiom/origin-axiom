@@ -1,0 +1,6 @@
+runs: 42; with a hand: 28; closings SnapPy solves (tetrahedra of one or of both orientations): 23; not solved: 5 (F, LF, FFF, LLLLLF, LLLLFFF)
+the same to 6 places here and in both kept tables: cover volume on 42 of 42 runs; length of T T on 42 of 42; n times length on 28 of 28 closings; closed volume on 23 of 23 solved closings; length of the axis on 23 of 23, each without twist to 1e-9
+on the cyclic manifold cover (the bundle of w done n times, filled along its perpendicular slope) the core has the same length to 1e-6 and no twist to 1e-6, modulo a whole turn: 23 of 23
+n times length at most 6: F 3.000000, FFF 3.000000, LF 3.363586, LLLLFFF 3.562707, LLLLLF 4.310755; the least above 6: LLF 6.066659, LLLLLLF 6.403171, LLLLF 6.503638
+the closings not solved are those with n times length at most 6: yes
+these lengths are floating-point numbers of one program; no ball arithmetic was run on them here

@@ -1,0 +1,61 @@
+Part 1. (i) the state in the quaternions, a -> i, b -> j, T -> U: first-order motions on Gamma(run, n)
+   F       n = 3  U^(2n) = +1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LF      n = 2  U^(2n) = -1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LLF     n = 3  U^(2n) = +1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   FFF     n = 1  U^(2n) = +1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LFFF    n = 2  U^(2n) = -1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LLLLF   n = 3  U^(2n) = +1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LFLFF   n = 3  U^(2n) = +1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   FFFFF   n = 3  U^(2n) = +1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LLLLLF  n = 2  U^(2n) = -1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LFLFLF  n = 2  U^(2n) = -1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   LLLFFF  n = 2  U^(2n) = -1  (iU)^(2n) = -1   solutions 3, of which conjugations 3: left 0
+   left 0 on 11 of 11 runs; with the quarter phase the doublet goes round T^(2n) as -1 on 11 of 11
+   the same on the two-sided cover (a, b and s = T T only; the turn of orientation is not asked to be kept):
+   F       n = 3  solutions 4, of which conjugations 3: left 1
+   LF      n = 2  solutions 4, of which conjugations 3: left 1
+   LLF     n = 3  solutions 4, of which conjugations 3: left 1
+   FFF     n = 1  solutions 6, of which conjugations 3: left 3
+   LFFF    n = 2  solutions 4, of which conjugations 3: left 1
+   LLLLF   n = 3  solutions 4, of which conjugations 3: left 1
+   LFLFF   n = 3  solutions 4, of which conjugations 3: left 1
+   FFFFF   n = 3  solutions 4, of which conjugations 3: left 1
+   LLLLLF  n = 2  solutions 4, of which conjugations 3: left 1
+   LFLFLF  n = 2  solutions 4, of which conjugations 3: left 1
+   LLLFFF  n = 2  solutions 4, of which conjugations 3: left 1
+   left on the cover: [1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1]; the number of directions the turn keeps (3 unturned, 1 otherwise) on 11 of 11
+
+Part 2. (ii), (iii) in the 5 x 5 unitary matrices, xi in su(5): solutions, conjugations, what is left
+   F       still: 0 - 0 = 0
+   LF      still: 0 - 0 = 0;  sign on (1,1), T -> 1: 12 - 12 = 0;  sign on (1,1), T -> s: 24 - 12 = 12
+   LLF     still: 0 - 0 = 0
+   FFF     still: 0 - 0 = 0;  sign on (0,1), T -> 1: 12 - 12 = 0;  sign on (0,1), T -> s: 24 - 12 = 12;  sign on (1,0), T -> 1: 12 - 12 = 0;  sign on (1,0), T -> s: 24 - 12 = 12;  sign on (1,1), T -> 1: 12 - 12 = 0;  sign on (1,1), T -> s: 24 - 12 = 12
+   LFFF    still: 0 - 0 = 0;  sign on (0,1), T -> 1: 12 - 12 = 0;  sign on (0,1), T -> s: 24 - 12 = 12
+   LLLLF   still: 0 - 0 = 0
+   LFLFF   still: 0 - 0 = 0
+   FFFFF   still: 0 - 0 = 0
+   LLLLLF  still: 0 - 0 = 0;  sign on (1,1), T -> 1: 12 - 12 = 0;  sign on (1,1), T -> s: 24 - 12 = 12
+   LFLFLF  still: 0 - 0 = 0;  sign on (1,1), T -> 1: 12 - 12 = 0;  sign on (1,1), T -> s: 24 - 12 = 12
+   LLLFFF  still: 0 - 0 = 0;  sign on (0,1), T -> 1: 12 - 12 = 0;  sign on (0,1), T -> s: 24 - 12 = 12
+   the still field: left 0 on 11 of 11 runs
+   the sign on a kept parity, T -> 1: left 0 on 8 of 8 pairs
+   the sign on a kept parity, T -> the sign: left 12 on 8 of 8 pairs
+
+Part 3. past first order: g -> (s' s)^z(g) s^[chi(g) = -1] for two s' = g s g^-1, g by Cayley's transform
+   LF      chi-(1,1): z(a), z(b), z(T) = [-1, 1, 0], z(l) = -4; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = 519280332164409610565/490467439616277261121 and -41806488728980628635/42070899006085640161
+   FFF     chi-(0,1): z(a), z(b), z(T) = [-1, 1, 0], z(l) = -2; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = -27515466651/22146499489 and -6427701195/6486208369
+   FFF     chi-(1,0): z(a), z(b), z(T) = [0, 1, 0], z(l) = -2; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = -27515466651/22146499489 and -6427701195/6486208369
+   FFF     chi-(1,1): z(a), z(b), z(T) = [1, 0, 0], z(l) = 2; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = -27515466651/22146499489 and -6427701195/6486208369
+   LFFF    chi-(0,1): z(a), z(b), z(T) = [-2, 3, 0], z(l) = -4; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = 519280332164409610565/490467439616277261121 and -41806488728980628635/42070899006085640161
+   LLLLLF  chi-(1,1): z(a), z(b), z(T) = [-1, 1, 0], z(l) = -4; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = 519280332164409610565/490467439616277261121 and -41806488728980628635/42070899006085640161
+   LFLFLF  chi-(1,1): z(a), z(b), z(T) = [-1, 1, 0], z(l) = -4; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = 519280332164409610565/490467439616277261121 and -41806488728980628635/42070899006085640161
+   LLLFFF  chi-(0,1): z(a), z(b), z(T) = [-2, 5, 0], z(l) = -4; relators hold for both s': True; rho(l) = (s' s)^z(l) is not 1: True; Re tr rho(l) = 519280332164409610565/490467439616277261121 and -41806488728980628635/42070899006085640161
+   pairs of a run and a kept parity: 8; a flat field for both s', not conjugate to each other: 8
+
+Part 4. the 12 directions and the group that keeps the sign field
+   generators of su(5) that commute with the sign: 12; that it turns over: 12
+   rank of K -> [K, X] on the 12 commuting generators, at two X with no special form: [10, 10]
+   on the rotations by t1, t2 in the planes (1,4), (2,5): the Jacobian of (tr R, tr R R) at cos 2t1 = 3/5, cos 2t2 = 5/13 is -43008/4225: not 0
+   so of the 12 parameters, 2 are left when fields that differ by a gauge transformation are counted once
+
+faults: 0

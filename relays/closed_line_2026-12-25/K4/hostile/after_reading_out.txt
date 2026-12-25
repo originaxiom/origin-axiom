@@ -1,0 +1,61 @@
+A. THE RUNS UP TO ROTATION (words in L and F with an odd number of F)
+   representative: the greatest rotation (the first computation writes its runs so); by size 1 .. 12: [1, 1, 2, 2, 4, 6, 10, 16, 30, 52, 94, 172]; up to 8 adds: 42; up to 12 adds: 390
+   up to  8 adds:  42 runs; with a hand  28; the moves' own field goes over at the least axis on  7, at a larger axis only on 10, at none on 11; the lift with the first letter leftmost carries the common point on 16
+   up to 12 adds: 390 runs; with a hand 233; the moves' own field goes over at the least axis on 59, at a larger axis only on 94, at none on 80; the lift with the first letter leftmost carries the common point on 170
+   representative: the least rotation (the second computation writes its runs so); by size 1 .. 12: [1, 1, 2, 2, 4, 6, 10, 16, 30, 52, 94, 172]; up to 8 adds: 42; up to 12 adds: 390
+   up to  8 adds:  42 runs; with a hand  28; the moves' own field goes over at the least axis on  7, at a larger axis only on 10, at none on 11; the lift with the first letter leftmost carries the common point on 18
+   up to 12 adds: 390 runs; with a hand 233; the moves' own field goes over at the least axis on 59, at a larger axis only on 94, at none on 80; the lift with the first letter leftmost carries the common point on 174
+   the runs on which it goes over at a larger axis only, by turn: {'a quarter': 94}
+
+B. NUMBERS THAT ONE OF THE TWO PAGES GIVES AND THE OTHER DOES NOT
+   classes at the least axes whose hands have no mixed (linear) anomaly: [2, 5, 10]   (the first page: 2, 5, 10)
+   the 42 classes with g^6 = 1 by the group left: [('S(U(3) x U(1) x U(1))', 10), ('S(U(2) x U(2) x U(1))', 10), ('S(U(2) x U(1) x U(1) x U(1))', 10), ('S(U(3) x U(2))', 5), ('S(U(4) x U(1))', 5), ('SU(5)', 1), ('S(U(1) x U(1) x U(1) x U(1) x U(1))', 1)]
+   m = 15 (axes 15, 30, 45): classes with all fifteen hands -1: [152, 152, 152]; all fifteen 0: [0, 0, 122]   (the first page: 152 for each turn; 122 on a third turn at the axis 45)
+   the ten's sign turned against the five-bar's, m = 1 .. 13: classes with fifteen equal hands, not 0: {'none': [0, 0, 4, 2, 6, 8, 14], 'a quarter': [0, 0, 0, 0, 0, 0, 0], 'a third': [0, 0, 0, 0, 0, 0, 0]}   (the second page: 0, 0, 4, 2, 6, 8, 14 on unturned runs, 0 elsewhere)
+   with the sign on the fibre, m = 1 .. 13: balanced fields with a hand, from the integers: [1, 5, 24, 68, 167, 331, 620]; from the classes at m = 1, 3 (no turn, a quarter): [1, 5, 1, 5]   (the second page: 1, 5, 24, 68, 167, 331, 620)
+   the least m at which a balanced field with a hand leaves S(U(3) x U(2)): 13   (both pages: 13)
+   fields free of anomalies at m = 1 .. 13 times the least axis, (with a hand, with none): third turns [(1, 0), (2, 0), (6, 12), (14, 10), (31, 32), (54, 48), (98, 88)]
+   so on a third turn the fields free of anomalies number [1, 2, 18, 24, 63, 102, 186], not [1, 2, 6, 14, 31, 54, 98], from m = 5 on
+
+C. THE WHOLE HOLONOMY OF T T DONE n TIMES, AS A MATRIX. On a state of weight w it is e(2 n w) (i U)^(2n); U is the product of
+   the integer quaternions 1 - i and i + j along the run, over a power of sqrt 2. No b is read off and the function closes is not used.
+   all 63 odd words of up to 6 adds, every class of g with phases in multiples of 1/24 (4095 classes), all sixteen states:
+   turn a half    n = 1, 2, 3     :  81 words; classes that go over: 0
+   turn a quarter n = 1 x least   :  20 words; classes that go over: 14
+   turn a quarter n = 2 x least   :  20 words; classes that go over: 0
+   turn a quarter n = 3 x least   :  20 words; classes that go over: 364
+   turn a third   n = 1 x least   :  15 words; classes that go over: 42
+   turn a third   n = 2 x least   :  15 words; classes that go over: 0
+   turn a third   n = 3 x least   :  15 words; classes that go over: 42
+   turn none      n = 1 x least   :   1 words; classes that go over: 3
+   turn none      n = 2 x least   :   1 words; classes that go over: 0
+   turn none      n = 3 x least   :   1 words; classes that go over: 42
+   in every case they are the classes with g^(2n) = 1 when n is an odd multiple of the least axis, and none otherwise: True
+
+D. THE ANOMALY OF THE GROUP LEFT, ON ELEMENTS THAT DO NOT COMMUTE. X is an integer matrix of trace 0 that commutes with g (blocks by the
+   phases of g). On the five-bar it acts by minus its transpose, on the ten by X on each factor. The cubic anomaly is the sum over states of
+   hand x (diagonal entry of the cube of that action), the mixed one the same with the first power.
+   every class at the least axis and at three times it, for the three turns: 1928 classes, 1384 of them with a group left that is not a torus.
+   Each at six matrices X with entries off the diagonal and two diagonal ones (entries from -9 to 9, a fixed sequence).
+   where the cubic form on the four commuting charges vanishes (9 classes): the anomaly is 0 at all eight X on 9
+   where it does not vanish (1919 classes): the anomaly is not 0 at one X at least on 1919
+   (a first version of this check took three X with entries from -3 to 3; on three classes a form that is not 0 vanished at all three by accident,
+   for example 6 q1 q2 (q3 + q4) at phases 0 0 1/4 1/4 1/2. That was this reader's test, not the pages'.)
+   g = diag(1, 1, 1, -1, -1), at one X in the algebra of S(U(3) x U(2)) with entries off the diagonal: cubic not 0, mixed 0; with the still field's hands at the same X: cubic 0, mixed 0
+
+E. THE RECORD'S OWN COUNT (B2056, section 3: no quarter, determinant one on both factors) FROM THIS READER'S MATRICES
+   sign +i on the odd functions: over the 48 x 120 = 5760 odd pairs a net hand for L on 524, Q on 2124, nu, e, u, d on 0, 0, 0, 0   (the record: 524, 2124, 0, 0, 0, 0)
+   on every odd element: three phases on the even functions with 1/2 among them and sum 1/2, two on the odd ones with sum 1/2: True
+   sign -i on the odd functions: over the 48 x 120 = 5760 odd pairs a net hand for L on 524, Q on 2124, nu, e, u, d on 0, 0, 0, 0   (the record: 524, 2124, 0, 0, 0, 0)
+   on every odd element: three phases on the even functions with 1/2 among them and sum 1/2, two on the odd ones with sum 1/2: True
+   the moves' own field with the quarter: fifteen equal hands, with either sign of the ten, on some odd element, some turn with a hand: False
+
+F. A FLAT FIELD ON THE TICK'S CLOSED SPACE WHOSE HOLONOMIES ON THE FIBRE ARE SIGNS OF TYPE 3 + 2 (not looked at by either computation)
+   a -> diag(-1,-1,1,1,1), b -> diag(1,-1,-1,1,1), T -> the cyclic turn of the first three axes: T a T^-1 = b and T b T^-1 = a b hold, T^6 = 1, det T = 1: True
+   the holonomies along a, b and a b have the eigenvalues [[(-1, 2), (1, 3)], [(-1, 2), (1, 3)], [(-1, 2), (1, 3)]]: each is a sign of type 3 + 2
+   the matrices that commute with all three holonomies form an algebra of dimension 5, so the group left has dimension 4: S(U(1) x U(2)),
+   not S(U(3) x U(2)) (dimension 12). So this field does not bring the Standard Model's group either; it shows only that such fields were not looked at.
+   so "no parity is kept by a third turn" rules out one sign along one kept parity, as the card words it, and not every flat field with such signs on the fibre.
+   The hands of the states under this field are not given by the rule at 1/4 + weight (a and b no longer act by one sign on a weight); they were not computed here.
+
+ALL CHECKS OF THIS SCRIPT HELD

@@ -1,0 +1,17 @@
+Part 1 (standard library, exact).
+holds: psi(a) = b, psi(b) = a b^m for the run L^(m-1) F, m = 2 to 9: 8 of 8
+holds: with a2 = a0 a1^m and a3 = a1 a0^-m put in, the relators a3 = a1 a2^m and a0 = a2 a3^m are, up to rotation, (a0 a1^m)^m a0^m and (a1 a0^-m)^m a1^m: 8 of 8 (so the presentation the first computation gives "by hand" for the kernel of T -> Z/4 is what the substitution gives)
+holds: psi^4(a) and psi^4(b), as reduced words, are c_4 and c_5 of the chain c_0 = a, c_1 = b, c_(j+2) = c_j c_(j+1)^m: 8 of 8 (so < a, b | a = psi^4(a), b = psi^4(b) > is that chain closed up after four steps)
+Part 2 (standard library, exact).
+holds: Gamma(L F, 2), m = 2: the affine maps with linear parts a -> [[1, -2], [0, -1]], b -> [[-1, 0], [2, 1]], T -> [[0, -1], [1, 0]] obey the three relators (multiplied out with fractions; the translation parts form a space of dimension 3); a^2 goes to the translation (1, 0) and b^2 to (0, 1), independent: a free abelian subgroup of rank 2.  The matrices are whole numbers; a b has trace -6
+holds: Gamma(L L L L L F, 2), m = 6: the affine maps with linear parts a -> [[1, -2/3], [0, -1]], b -> [[-1, 0], [2/3, 1]], T -> [[0, -1], [1, 0]] obey the three relators (multiplied out with fractions; the translation parts form a space of dimension 3); a^6 goes to the translation (3, 0) and b^6 to (0, 3), independent: a free abelian subgroup of rank 2.  The matrices are not whole numbers; a b has trace -22/9
+Part 3, and the first attempt of part 2 (GAP, a second program).
+holds: GAP, a first attempt kept for the record: the kernel H of K_6 -> Z/6 x Z/6 has index 36; the torsion-free rank of H made abelian is 25, and 25, 25, 25 with a^6, with b^6, with both killed: this homology does not see a^6 and b^6 (the model of part 2 does)
+holds: GAP: in Gamma(L F, 2) the subgroup < a a, b b, (a T)^2 > (the first computation's) has index 8 and first homology Z + Z/2 + Z/2; the subgroup < a a, b b, a b > (the second's) has index 8 and first homology Z + Z/2 + Z/4; they are two subgroups (their intersection has index 16), so the two pages do not contradict each other
+holds: GAP: Gamma(L L L L F F F, 1) / <<a^6>> has 178 classes of subgroups of index up to 6; its list of (index, first homology) is that of the disc with a mirror edge and cone points 2, 6: yes; of the disc with a mirror edge, a cone point 12 and a corner 6: no; of the disc with a mirror edge, a cone point 2 and two corners 6: no
+GAP's lines, as printed:
+   RANK 2 [ 4, 1, 1, 1, 1, [ 4, 8 ] ]
+   RANK 6 [ 36, 25, 25, 25, 25, [ 3, 3, 4, 5, 8 ] ]
+   SOL 8 [ 0, 2, 2 ] 8 [ 0, 2, 4 ] 16
+   BASE 178 true false false [ 2, 2, 2, 3 ] [ 2, 2, 2, 3 ] [ 2, 3, 4 ] [ 2, 2, 2 ]
+0 lines fail

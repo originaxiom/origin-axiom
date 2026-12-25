@@ -1,0 +1,32 @@
+the tick: point group of order 24; kernel of index 24; left after the moves: 3 generators, 3 relators of lengths [ 4, 4, 4 ]; they are the three commutators: true
+three ticks: point group of order 8; kernel of index 8; left after the moves: 3 generators, 3 relators of lengths [ 4, 4, 4 ]; they are the three commutators: true
+the tick: from its three relators alone, subgroups of index at most 16 up to conjugacy: 24
+  index   all  reversing     0     2     4     8   six
+      1     1          1     0     1     0     0     0
+      2     1          0     0     0     0     0     0
+      3     1          1     0     1     0     0     0
+      4     1          1     0     0     1     0     0
+      6     3          2     1     0     1     0     0
+      8     3          2     0     0     2     0     0
+      9     1          1     0     1     0     0     0
+     12     8          7     3     0     3     1     0
+     15     1          1     0     1     0     0     0
+     16     4          3     0     0     3     0     0
+  total    24         19     4     4    10     1     0
+three ticks: from its three relators alone, subgroups of index at most 14 up to conjugacy: 256
+  index   all  reversing     0     2     4     8   six
+      1     1          1     0     1     0     0     0
+      2     7          6     3     0     3     0     0
+      3     3          3     0     3     0     0     0
+      4    19         16     9     0     6     1     0
+      5     3          3     0     3     0     0     0
+      6    24         21     9     0    12     0     0
+      7     3          3     0     3     0     0     0
+      8    48         38    18     0    12     8     0
+      9     6          6     0     6     0     0     0
+     10    27         24     9     0    15     0     0
+     11     3          3     0     3     0     0     0
+     12    79         67    30     0    30     7     0
+     13     3          3     0     3     0     0     0
+     14    30         27     9     0    18     0     0
+  total   256        221    87    22    96    16     0

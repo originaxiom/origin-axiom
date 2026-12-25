@@ -1,0 +1,72 @@
+1. The finite orders by a rewriting system (Knuth-Bendix, short-lex, letters B, b = B^-1, T; A = T B T^-1)
+   k = 1: 3 rules; each rule lowers its word: True; overlaps all resolve: True; the defining equations hold: True; every rule holds in the model: True; normal forms: 1, the longest of length 0; the model has 1 elements
+          T has order 1; cosets of < T >: 1; conjugates of T: 1 (centraliser of order 1); centre of order 1; l has order 1; the x_i = T^i B T^-i obey x_i x_(i+1) = x_(i+2) and generate 1 elements
+   k = 2: 3 rules; each rule lowers its word: True; overlaps all resolve: True; the defining equations hold: True; every rule holds in the model: True; normal forms: 2, the longest of length 1; the model has 2 elements
+          T has order 2; cosets of < T >: 1; conjugates of T: 1 (centraliser of order 2); centre of order 2; l has order 1; the x_i = T^i B T^-i obey x_i x_(i+1) = x_(i+2) and generate 1 elements
+   k = 3: 20 rules; each rule lowers its word: True; overlaps all resolve: True; the defining equations hold: True; every rule holds in the model: True; normal forms: 24, the longest of length 4; the model has 24 elements
+          T has order 3; cosets of < T >: 8; conjugates of T: 4 (centraliser of order 6); centre of order 2; l has order 2; the x_i = T^i B T^-i obey x_i x_(i+1) = x_(i+2) and generate 8 elements
+   k = 4: 17 rules; each rule lowers its word: True; overlaps all resolve: True; the defining equations hold: True; every rule holds in the model: True; normal forms: 20, the longest of length 4; the model has 20 elements
+          T has order 4; cosets of < T >: 5; conjugates of T: 5 (centraliser of order 4); centre of order 1; l has order 1; the x_i = T^i B T^-i obey x_i x_(i+1) = x_(i+2) and generate 5 elements
+   k = 5: 44 rules; each rule lowers its word: True; overlaps all resolve: True; the defining equations hold: True; every rule holds in the model: True; normal forms: 55, the longest of length 5; the model has 55 elements
+          T has order 5; cosets of < T >: 11; conjugates of T: 11 (centraliser of order 5); centre of order 1; l has order 1; the x_i = T^i B T^-i obey x_i x_(i+1) = x_(i+2) and generate 11 elements
+   k = 7: 114 rules; each rule lowers its word: True; overlaps all resolve: True; the defining equations hold: True; every rule holds in the model: True; normal forms: 203, the longest of length 9; the model has 203 elements
+          T has order 7; cosets of < T >: 29; conjugates of T: 29 (centraliser of order 7); centre of order 1; l has order 1; the x_i = T^i B T^-i obey x_i x_(i+1) = x_(i+2) and generate 29 elements
+OWN: by complete rewriting systems the orders of G_k at k = 1, 2, 3, 4, 5, 7 are [1, 2, 24, 20, 55, 203]; the cosets of < T > number [1, 1, 8, 5, 11, 29]; the conjugates of T number [1, 1, 4, 5, 11, 29]; the kernel of G_k -> Z/k has [1, 1, 8, 5, 11, 29] elements. The two computations give the same numbers.
+OWN: at seven the group has 203 elements and 29 cosets of < T >: the row's "from seven on no end" does not stand at seven.
+
+2. The infinite ones by a derivation with values in a representation written down by hand
+   k =  6: V (3 dimensions; B = diag(1,-1,-1), T = -C): derivations 4, trivial ones 3, so H^1(G_6; V) has dimension 1; one that is not trivial: d(B) = [1, 0, 1], d(T) = [0, 0, 0]
+   k = 12: V (3 dimensions; B = diag(1,-1,-1), T = -C): derivations 4, trivial ones 3, so H^1(G_12; V) has dimension 1; one that is not trivial: d(B) = [1, 0, 1], d(T) = [0, 0, 0]
+   k =  3: V is a representation of G_3: False
+   k =  9: V is a representation of G_9: False
+   k =  8: on Z/5 with B e_x = e_(x+1), T e_x = eps(x) e_(3x): the signs (eps(0), .., eps(4)) at which the relations of G_8 hold, with the dimension of H^1: [1, 1, 1, 1, 1]: 0, [1, -1, 1, 1, 1]: 0, [-1, 1, -1, -1, -1]: 1, [-1, -1, -1, -1, -1]: 0
+          at the signs [-1, 1, -1, -1, -1]: derivations 6, trivial ones 5; one that is not trivial: d(B) = [-3, -1, 2, 0, 2], d(T) = [0, 0, 0, 0, 0]
+   k = 10: functions on Z/11 (B: x -> x + 1; T: x -> 8 x): derivations 11, trivial ones 10, H^1 of dimension 1; with T: x -> 4 x, the other root of x^2 = x + 1: H^1 of dimension 0
+   the same count where the group is finite (functions on Z/5, Z/11, Z/29 at k = 4, 5, 7): k = 4: 0, k = 5: 0, k = 7: 0
+OWN: G_6, G_8, G_10, G_12 each have a rational representation with finite image and a derivation that is not trivial (H^1 of dimension 1). A finite group has none. So these four groups are infinite.
+   point stabilisers: (index, first Betti number, torsion of the abelianisation)
+   k =  6: index 6; hand-built (1, [2, 2]); first computation's table (1, [2, 2]); second computation's table (1, [2, 2]); the hand-built action is the first's up to the names of the points: True; the second's: True
+   k =  8: index 10; hand-built (1, [4]); first computation's table (1, [4]); second computation's table (1, [4]); the hand-built action is the first's up to the names of the points: True; the second's: True
+   k = 10: index 11; hand-built (1, [10]); first computation's table (1, [10]); second computation's table (1, [10]); the hand-built action is the first's up to the names of the points: True; the second's: True
+   k = 12: index 6; hand-built (1, [2, 4]); first computation's table (1, [2, 4]); second computation's table (1, [2, 4]); the hand-built action is the first's up to the names of the points: True; the second's: True
+OWN: the certificates of the two computations are one and the same action at each of k = 6, 8, 10, 12, and it is: the six directions of V (k = 6, 12); two sheets over Z/5 with T: x -> 3 x changing the sheet everywhere but at x = 1 (k = 8); Z/11 with T: x -> 8 x (k = 10). The stabiliser of a point has first Betti number 1 in each.
+
+3. The abelianisation of F(2, k): Smith form of the k by k matrix of x_i + x_(i+1) - x_(i+2), against Lucas numbers
+   k =  1: |1 + (-1)^k - L_k| =   1; invariant factors [1]
+   k =  2: |1 + (-1)^k - L_k| =   1; invariant factors [1]
+   k =  3: |1 + (-1)^k - L_k| =   4; invariant factors [2, 2]
+   k =  4: |1 + (-1)^k - L_k| =   5; invariant factors [5]
+   k =  5: |1 + (-1)^k - L_k| =  11; invariant factors [11]
+   k =  6: |1 + (-1)^k - L_k| =  16; invariant factors [4, 4]
+   k =  7: |1 + (-1)^k - L_k| =  29; invariant factors [29]
+   k =  8: |1 + (-1)^k - L_k| =  45; invariant factors [3, 15]
+   k =  9: |1 + (-1)^k - L_k| =  76; invariant factors [2, 38]
+   k = 10: |1 + (-1)^k - L_k| = 121; invariant factors [11, 11]
+   k = 11: |1 + (-1)^k - L_k| = 199; invariant factors [199]
+   k = 12: |1 + (-1)^k - L_k| = 320; invariant factors [8, 40]
+OWN: the abelianisation of F(2, k) has order 1, 1, 4, 5, 11, 16, 29, 45, 76, 121, 199, 320 at k = 1 .. 12, with invariant factors (2, 2) at 3, (4, 4) at 6, (3, 15) at 8, (2, 38) at 9, (11, 11) at 10, (8, 40) at 12 and cyclic elsewhere. Both computations have the same; they write the same groups in two ways.
+
+4. Homomorphisms between the answers at 3, 4 and 6, in models written down by hand
+   G_3 -> G_4: 1 homomorphisms; images of order [1]; onto: 0; with T -> T: 0, of them onto: 0
+   G_4 -> G_3: 8 homomorphisms; images of order [1, 2, 4]; onto: 0; with T -> T: 0, of them onto: 0
+   G_6 -> G_3: 66 homomorphisms; images of order [1, 2, 3, 6, 24]; onto: 48 (by the order of the image of T: [(3, 24), (6, 24)]); with T -> T: 4, of them onto: 3
+   G_6 -> G_4: 6 homomorphisms; images of order [1, 2]; onto: 0; with T -> T: 0, of them onto: 0
+   actions on five points (all, with one orbit): G_3: (141, 0), G_4: (176, 120), G_6: (186, 0), G_12: (336, 120)
+   T T has order 2 in G_4 and order 3 in G_6 (T has order exactly k in G_k): in an image of G_6 the image of T T has order 1 or 3, never 2
+   the image of G in G_3 x G_4 has 480 elements; T has order 12 there
+OWN: with T sent to T there are 4 homomorphisms G_6 -> G_3 (3 onto) and none between any other two of G_3, G_4, G_6. All homomorphisms: G_3 -> G_4: 1; G_4 -> G_3: 8; G_6 -> G_3: 66 (48 onto, 24 with T of order 3 and 24 with T of order 6); G_6 -> G_4: 6. G_6 has 186 actions on five points, none with one orbit. G maps onto G_3 x G_4 (480 elements, T of order 12). Both computations have the same numbers.
+
+5. F(2, 9) and the quaternion group
+   x_i -> i, j, k, i, j, k, ..: period 3: True, so period 9: True; the image has 8 elements; i j = j i: False
+   x_i -> (i, j, k, .. ; 5^i modulo 19), 5 * 5 = 5 + 1 modulo 19, 5 of order 9: the relations of F(2, 9) hold: True; the image has 152 elements
+OWN: F(2, 9) maps onto the quaternion group of order 8, so it is not abelian, so it is larger than its abelianisation (order 76). It maps onto a group of order 152, so G_9 has at least 9 x 152 = 1368 elements.
+DIFFERS: the first computation writes that at k = 9 it is not decided whether F(2, 9) is larger than its abelian shadow, and the DECISIVE line (e) of the second writes 'not decided here at k = [9, 11]'. At 9 it is decided by this one map, which factors through G_9 -> G_3. At 11 it stays undecided.
+
+6. The crystal (the motions of B2064, taken as G_6): elements of finite order and the points they keep
+   the motions obey the relators: True; A A, B B, (B A)^2 are whole shifts: True, and a basis of the whole shifts: True; linear parts: 24
+   the box: one motion to each linear part with its shift in [0, 1)^3, times the whole shifts with entries -2 .. 2. An element that keeps a point p of the cell [0, 1)^3 has the shift p - M p, with entries between -1 and 2, so it is in the box; and every element of finite order keeps a point, which a whole shift brings into the cell.
+   elements of finite order above 1 met in the box: orders [2, 3, 6]
+   points of a cell kept by an element that keeps one point only: 8; the orders of their groups: [6, 6, 6, 6, 6, 6, 6, 6]; each group cyclic: True
+OWN: in the crystal the elements of finite order have order 1, 2, 3 or 6, and there are 8 special points to a cell, each with a cyclic group of order 6. So G_6 has no element of order 4 or 5: neither G_3 nor G_4 goes into G_6 one to one, and no homomorphism from G_3 or G_4 to G_6 sends T to T (the second computation says the same; the first left the homomorphisms into G_6 open).
+
+every test passed: True

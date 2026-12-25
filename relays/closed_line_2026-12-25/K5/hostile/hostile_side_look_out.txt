@@ -1,0 +1,4 @@
+the 48 signed permutations: order 48, 98 subgroups, 68 with an element that reverses orientation; even less odd: number of subgroups: 0: 28, 1: 20, 2: 19, 4: 1
+the 24 symmetries of the hexagonal lattice: order 24, 54 subgroups, 38 with an element that reverses orientation; even less odd: number of subgroups: 0: 19, 1: 8, 2: 10, 4: 1
+values that occur: [0, 1, 2, 4]; three among them: False
+even less odd = 1 + p - q on every one of these groups: True

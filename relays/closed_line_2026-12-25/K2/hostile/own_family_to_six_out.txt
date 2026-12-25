@@ -1,0 +1,13 @@
+the runs L^(m-1) F, m odd (a third turn), closed with the axis 3; the cover word is L^m R^m:
+   m =  3  in the list  length of T T 2.022220  n times length 6.066659  SnapPy's closing: volume 3.034536
+   m =  5  in the list  length of T T 2.167879  n times length 6.503638  SnapPy's closing: volume 4.120244
+   m =  7  in the list  length of T T 2.134390  n times length 6.403171  SnapPy's closing: volume 4.486343
+   m =  9  past the list  length of T T 2.096271  n times length 6.288814  SnapPy's closing: volume 4.642556
+   m = 11  past the list  length of T T 2.069903  n times length 6.209710  SnapPy's closing: volume 4.722424
+   m = 13  past the list  length of T T 2.052368  n times length 6.157105  SnapPy's closing: volume 4.768534
+   m = 17  past the list  length of T T 2.032072  n times length 6.096215  SnapPy's closing: volume 4.816902
+   m = 21  past the list  length of T T 2.021484  n times length 6.064452  SnapPy's closing: volume 4.840411
+   m = 29  past the list  length of T T 2.011488  n times length 6.034465  SnapPy's closing: volume 4.861684
+   m = 41  past the list  length of T T 2.005809  n times length 6.017428  SnapPy's closing: volume 4.873409
+n times length is above 6 on all of them: yes; it falls from m = 5 on: yes; least printed 6.017428
+so the room between the two groups in the list (4.310755 and 6.066659) is not a room past the list: on the members printed this family comes down to 6.017428, still falling, on the side SnapPy solves; whether it stays above 6 for every m is not decided here

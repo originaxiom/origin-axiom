@@ -1,0 +1,12 @@
+run	class	n	H1_invariants	W0	We	chi+(0,1)	chi-(0,1)	chi+(1,0)	chi-(1,0)	chi+(1,1)	chi-(1,1)	V	S	Vxchi(0,1)	Sxchi(0,1)	Vxchi(1,0)	Sxchi(1,0)	Vxchi(1,1)	Sxchi(1,1)
+F	a third	3	6	1	0	-	-	-	-	-	-	0	0	-	-	-	-	-	-
+LF	a quarter	2	2x4	1	0	-	-	-	-	0	0	0	0	-	-	-	-	0	1
+LLF	a third	3	3x6	1	0	-	-	-	-	-	-	0	0	-	-	-	-	-	-
+FFF	nothing	1	2x2x2	1	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1
+LFFF	a quarter	2	2x12	1	0	0	0	-	-	-	-	0	0	0	1	-	-	-	-
+LLLLF	a third	3	30	1	0	-	-	-	-	-	-	0	0	-	-	-	-	-	-
+LFLFF	a third	3	3x18	1	0	-	-	-	-	-	-	0	0	-	-	-	-	-	-
+FFFFF	a third	3	66	1	0	-	-	-	-	-	-	0	0	-	-	-	-	-	-
+LLLLLF	a quarter	2	2x12	1	0	-	-	-	-	0	0	0	0	-	-	-	-	0	1
+LFLFLF	a quarter	2	2x28	1	0	-	-	-	-	0	0	0	0	-	-	-	-	0	1
+LLLFFF	a quarter	2	2x20	1	0	0	0	-	-	-	-	0	0	0	1	-	-	-	-

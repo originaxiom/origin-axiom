@@ -1,0 +1,14 @@
+The two-sided cover of each closed run: first homology by SnapPy (filling) and from Gamma(run, n) (exponent sums).
+F       n = 3  bundle b++LR            the fibre's edge (-1, 0), T T (0, -1), filled along 3 times T T: prime powers [3];  from the group: [3];  the same
+LF      n = 2  bundle b++LLRR          the fibre's edge (-1, 0), T T (0, -1), filled along 2 times T T: prime powers [2, 2, 2];  from the group: [2, 2, 2];  the same
+LLF     n = 3  bundle b++LLLRRR        the fibre's edge (-1, 0), T T (0, -1), filled along 3 times T T: prime powers [3, 3, 3];  from the group: [3, 3, 3];  the same
+FFF     n = 1  bundle b++LRLRLR        the fibre's edge (-1, 0), T T (0, -1), filled along 1 times T T: prime powers [4, 4];  from the group: [4, 4];  the same
+LFFF    n = 2  bundle b++LLRLRRLR      the fibre's edge (-1, 0), T T (0, -1), filled along 2 times T T: prime powers [2, 2, 2, 3, 3];  from the group: [2, 2, 2, 3, 3];  the same
+LLLLF   n = 3  bundle b++LLLLLRRRRR    the fibre's edge (-1, 0), T T (0, -1), filled along 3 times T T: prime powers [3, 5, 5];  from the group: [3, 5, 5];  the same
+LFLFF   n = 3  bundle b++LLRRLRRLLR    the fibre's edge (-1, 0), T T (0, -1), filled along 3 times T T: prime powers [3, 9, 9];  from the group: [3, 9, 9];  the same
+FFFFF   n = 3  bundle b++LRLRLRLRLR    the fibre's edge (-1, 0), T T (0, -1), filled along 3 times T T: prime powers [3, 11, 11];  from the group: [3, 11, 11];  the same
+LLLLLF  n = 2  bundle b++LLLLLLRRRRRR  the fibre's edge (-1, 0), T T (0, -1), filled along 2 times T T: prime powers [2, 2, 2, 3, 3];  from the group: [2, 2, 2, 3, 3];  the same
+LFLFLF  n = 2  bundle b++LLRRLLRRLLRR  the fibre's edge (-1, 0), T T (0, -1), filled along 2 times T T: prime powers [2, 2, 2, 7, 7];  from the group: [2, 2, 2, 7, 7];  the same
+LLLFFF  n = 2  bundle b++LLLLRLRRRRLR  the fibre's edge (-1, 0), T T (0, -1), filled along 2 times T T: prime powers [2, 2, 2, 5, 5];  from the group: [2, 2, 2, 5, 5];  the same
+
+runs: 11; the same first homology: 11

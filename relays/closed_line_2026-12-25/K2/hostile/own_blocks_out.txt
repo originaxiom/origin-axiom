@@ -1,0 +1,32 @@
+F         n=3  K=3  blocks L: (1, 1, 1) R: (1, 1, 1)  not hyperbolic (cone points 2, 2 over the projective plane)
+LF        n=2  K=2  blocks L: (2, 2) R: (2, 2)  not hyperbolic (K at most 2)
+LLF       n=3  K=3  blocks L: (3, 3, 3) R: (3, 3, 3)  expected hyperbolic
+FFF       n=1  K=3  blocks L: (1, 1, 1) R: (1, 1, 1)  not hyperbolic (cone points 2, 2 over the projective plane)
+LFFF      n=2  K=6  blocks L: (2, 1, 1, 2, 1, 1) R: (1, 2, 1, 1, 2, 1)  expected hyperbolic
+LLLLF     n=3  K=3  blocks L: (5, 5, 5) R: (5, 5, 5)  expected hyperbolic
+LFLFF     n=3  K=9  blocks L: (2, 1, 2, 2, 1, 2, 2, 1, 2) R: (2, 2, 1, 2, 2, 1, 2, 2, 1)  expected hyperbolic
+FFFFF     n=3  K=15 blocks L: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) R: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  expected hyperbolic
+LLLLLF    n=2  K=2  blocks L: (6, 6) R: (6, 6)  not hyperbolic (K at most 2)
+LLLFFF    n=2  K=6  blocks L: (4, 1, 1, 4, 1, 1) R: (1, 4, 1, 1, 4, 1)  expected hyperbolic
+LFLFLF    n=2  K=6  blocks L: (2, 2, 2, 2, 2, 2) R: (2, 2, 2, 2, 2, 2)  expected hyperbolic
+LLLLLLF   n=3  K=3  blocks L: (7, 7, 7) R: (7, 7, 7)  expected hyperbolic
+LLLLFFF   n=1  K=3  blocks L: (5, 1, 1) R: (1, 5, 1)  not hyperbolic (cone points 6, 6 over the projective plane)
+LLLFLFF   n=3  K=9  blocks L: (4, 1, 2, 4, 1, 2, 4, 1, 2) R: (2, 4, 1, 2, 4, 1, 2, 4, 1)  expected hyperbolic
+LLLFFLF   n=3  K=9  blocks L: (4, 2, 1, 4, 2, 1, 4, 2, 1) R: (1, 4, 2, 1, 4, 2, 1, 4, 2)  expected hyperbolic
+LLFLFLF   n=3  K=9  blocks L: (3, 2, 2, 3, 2, 2, 3, 2, 2) R: (2, 3, 2, 2, 3, 2, 2, 3, 2)  expected hyperbolic
+LLFFFFF   n=3  K=15 blocks L: (3, 1, 1, 1, 1, 3, 1, 1, 1, 1, 3, 1, 1, 1, 1) R: (1, 1, 3, 1, 1, 1, 1, 3, 1, 1, 1, 1, 3, 1, 1)  expected hyperbolic
+LFFLFFF   n=3  K=15 blocks L: (2, 2, 1, 1, 1, 2, 2, 1, 1, 1, 2, 2, 1, 1, 1) R: (1, 1, 2, 2, 1, 1, 1, 2, 2, 1, 1, 1, 2, 2, 1)  expected hyperbolic
+FFFFFFF   n=3  K=21 blocks L: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) R: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)  expected hyperbolic
+LLLLLFFF  n=2  K=6  blocks L: (6, 1, 1, 6, 1, 1) R: (1, 6, 1, 1, 6, 1)  expected hyperbolic
+LLLLFLFF  n=2  K=6  blocks L: (5, 1, 2, 5, 1, 2) R: (2, 5, 1, 2, 5, 1)  expected hyperbolic
+LLLLFFLF  n=2  K=6  blocks L: (5, 2, 1, 5, 2, 1) R: (1, 5, 2, 1, 5, 2)  expected hyperbolic
+LLLFFFFF  n=2  K=10 blocks L: (4, 1, 1, 1, 1, 4, 1, 1, 1, 1) R: (1, 1, 4, 1, 1, 1, 1, 4, 1, 1)  expected hyperbolic
+LLFLLFLF  n=2  K=6  blocks L: (3, 2, 3, 3, 2, 3) R: (3, 3, 2, 3, 3, 2)  expected hyperbolic
+LLFFLFFF  n=2  K=10 blocks L: (3, 2, 1, 1, 1, 3, 2, 1, 1, 1) R: (1, 1, 3, 2, 1, 1, 1, 3, 2, 1)  expected hyperbolic
+LLFFFLFF  n=2  K=10 blocks L: (3, 1, 1, 1, 2, 3, 1, 1, 1, 2) R: (1, 2, 3, 1, 1, 1, 2, 3, 1, 1)  expected hyperbolic
+LFLFFLFF  n=2  K=10 blocks L: (2, 1, 1, 2, 2, 2, 1, 1, 2, 2) R: (2, 2, 2, 1, 1, 2, 2, 2, 1, 1)  expected hyperbolic
+LFFFFFFF  n=2  K=14 blocks L: (2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1) R: (1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1)  expected hyperbolic
+
+the rule's list: F, LF, FFF, LLLLLF, LLLLFFF
+the list of both kept tables: F, LF, FFF, LLLLLF, LLLLFFF; the same: yes
+hyperbolic with K = 3 (every block longer than 1): LLF, LLLLF, LLLLLLF

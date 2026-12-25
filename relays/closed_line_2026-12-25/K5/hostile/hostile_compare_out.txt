@@ -1,0 +1,15 @@
+the tick: TABLE 1: 26 rows in the first computation, 26 here; all seven numbers the same in every row: True; totals here [172, 140, 40, 13, 67, 20, 0]
+the tick: reversing covers by point group (covers, orders of the points' groups, forms): 7 point groups; the same: True
+the tick: symmetries, and those of order three: the first computation ['2', '0'], here ['2', '0']; the same: True
+the tick: kept up to conjugacy by every symmetry: the first computation ['108', '140', '0: 40, 2: 13, 4: 41, 8: 14'], here ['108', '140', '0: 40, 2: 13, 4: 41, 8: 14']; the same: True
+the tick: by the number of different lines: the first computation ['0: 29, 1: 20, 2: 58, 3: 33'], here ['0: 29, 1: 20, 2: 58, 3: 33']; the same: True
+the tick: normal and kept by every symmetry: [(1, 2, 'm-3'), (3, 2, 'mmm'), (12, 8, '-1')]; the same: True
+three ticks: TABLE 1: 32 rows in the first computation, 32 here; all seven numbers the same in every row: True; totals here [1411, 1189, 375, 71, 477, 266, 0]
+three ticks: reversing covers by point group (covers, orders of the points' groups, forms): 5 point groups; the same: True
+three ticks: symmetries, and those of order three: the first computation ['24', '16'], here ['24', '16']; the same: True
+three ticks: kept up to conjugacy by every symmetry: the first computation ['9', '1189', '2: 2, 8: 7'], here ['9', '1189', '2: 2, 8: 7']; the same: True
+three ticks: by the number of different lines: the first computation ['0: 0, 1: 266, 2: 663, 3: 260'], here ['0: 0, 1: 266, 2: 663, 3: 260']; the same: True
+three ticks: normal and kept by every symmetry: [(1, 2, 'mmm'), (4, 8, '-1')]; the same: True
+the tick: the second program from the three relators alone, rows up to index 16: 10 there, 10 here; the same: True
+three ticks: the second program from the three relators alone, rows up to index 14: 14 there, 14 here; the same: True
+every number compared is the same in the two computations: True

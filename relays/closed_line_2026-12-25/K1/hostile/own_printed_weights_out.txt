@@ -1,0 +1,5 @@
+k =  6:  6 points; three permutations: True; relators close at every point: True; the printed numbers sum to 0 round every relator: True; the path A is closed at point 1: True; its sum: 1 (printed: 1)
+k =  8: 10 points; three permutations: True; relators close at every point: True; the printed numbers sum to 0 round every relator: True; the path ABt is closed at point 1: True; its sum: 1 (printed: 1)
+k = 10: 11 points; three permutations: True; relators close at every point: True; the printed numbers sum to 0 round every relator: True; the path BBBA is closed at point 1: True; its sum: 1 (printed: 1)
+k = 12:  6 points; three permutations: True; relators close at every point: True; the printed numbers sum to 0 round every relator: True; the path A is closed at point 1: True; its sum: 1 (printed: 1)
+the four printed certificates pass, read from the kept outputs alone: True

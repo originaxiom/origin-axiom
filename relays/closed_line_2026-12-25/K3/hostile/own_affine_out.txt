@@ -1,0 +1,145 @@
+odd runs of at most 6 adds, one for each cyclic word: 16
+F       |tr U|^2 = 1  a third   n = 3  psi(a) = b  psi(b) = ab  kept none  H_1 = [6]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) no parity kept, no instance
+LF      |tr U|^2 = 2  a quarter n = 2  psi(a) = b  psi(b) = abb  kept [(1, 1)]  H_1 = [2, 4]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi+(1,1)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(1,1)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Vxchi(1,1)   dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Sxchi(1,1)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) parity (1, 1): T -> 1 gives 0, T -> the sign gives 12
+    not on the list: the plane of the two parities the run exchanges (T T = 1 on it): H^0 0  H^1 closed 0  open 1
+LLF     |tr U|^2 = 1  a third   n = 3  psi(a) = b  psi(b) = abbb  kept none  H_1 = [3, 6]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) no parity kept, no instance
+FFF     |tr U|^2 = 4  nothing   n = 1  psi(a) = bab  psi(b) = abbab  kept [(0, 1), (1, 0), (1, 1)]  H_1 = [2, 2, 2]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi+(0,1)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(0,1)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    chi+(1,0)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(1,0)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    chi+(1,1)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(1,1)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    V            dim 3  H^0 0  H^1 closed 3  open 3  rank of f(l) on cocycles 3
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Vxchi(0,1)   dim 3  H^0 0  H^1 closed 2  open 2  rank of f(l) on cocycles 2
+    Sxchi(0,1)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    Vxchi(1,0)   dim 3  H^0 0  H^1 closed 2  open 2  rank of f(l) on cocycles 2
+    Sxchi(1,0)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    Vxchi(1,1)   dim 3  H^0 0  H^1 closed 2  open 2  rank of f(l) on cocycles 2
+    Sxchi(1,1)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) parity (0, 1): T -> 1 gives 0, T -> the sign gives 12; parity (1, 0): T -> 1 gives 0, T -> the sign gives 12; parity (1, 1): T -> 1 gives 0, T -> the sign gives 12
+LLLF    |tr U|^2 = 0  a half turn: no hand, left out; psi_ab = [[0, 1], [1, 4]], trace 4
+LFFF    |tr U|^2 = 2  a quarter n = 2  psi(a) = bab  psi(b) = abbabbab  kept [(0, 1)]  H_1 = [2, 12]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi+(0,1)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(0,1)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Vxchi(0,1)   dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Sxchi(0,1)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) parity (0, 1): T -> 1 gives 0, T -> the sign gives 12
+    not on the list: the plane of the two parities the run exchanges (T T = 1 on it): H^0 0  H^1 closed 0  open 1
+LLLLF   |tr U|^2 = 1  a third   n = 3  psi(a) = b  psi(b) = abbbbb  kept none  H_1 = [30]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) no parity kept, no instance
+LFLFF   |tr U|^2 = 1  a third   n = 3  psi(a) = babab  psi(b) = abbababbabab  kept none  H_1 = [3, 18]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) no parity kept, no instance
+LLFFF   |tr U|^2 = 0  a half turn: no hand, left out; psi_ab = [[1, 2], [4, 7]], trace 8
+FFFFF   |tr U|^2 = 1  a third   n = 3  psi(a) = bababbab  psi(b) = abbabbababbab  kept none  H_1 = [66]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) no parity kept, no instance
+LLLLLF  |tr U|^2 = 2  a quarter n = 2  psi(a) = b  psi(b) = abbbbbb  kept [(1, 1)]  H_1 = [2, 12]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi+(1,1)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(1,1)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Vxchi(1,1)   dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Sxchi(1,1)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) parity (1, 1): T -> 1 gives 0, T -> the sign gives 12
+    not on the list: the plane of the two parities the run exchanges (T T = 1 on it): H^0 0  H^1 closed 0  open 1
+LFLFLF  |tr U|^2 = 2  a quarter n = 2  psi(a) = babbabb  psi(b) = abbbabbabbbabbabb  kept [(1, 1)]  H_1 = [2, 28]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi+(1,1)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(1,1)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Vxchi(1,1)   dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Sxchi(1,1)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) parity (1, 1): T -> 1 gives 0, T -> the sign gives 12
+    not on the list: the plane of the two parities the run exchanges (T T = 1 on it): H^0 0  H^1 closed 0  open 1
+LLFFLF  |tr U|^2 = 0  a half turn: no hand, left out; psi_ab = [[1, 3], [4, 11]], trace 12
+LLFLFF  |tr U|^2 = 0  a half turn: no hand, left out; psi_ab = [[2, 3], [7, 10]], trace 12
+LLLFFF  |tr U|^2 = 2  a quarter n = 2  psi(a) = bab  psi(b) = abbabbabbabbab  kept [(0, 1)]  H_1 = [2, 20]
+    W0           dim 1  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    We           dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi+(0,1)    dim 1  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    chi-(0,1)    dim 1  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    V            dim 3  H^0 0  H^1 closed 1  open 1  rank of f(l) on cocycles 1
+    S            dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Vxchi(0,1)   dim 3  H^0 0  H^1 closed 0  open 0  rank of f(l) on cocycles 0
+    Sxchi(0,1)   dim 3  H^0 1  H^1 closed 0  open 1  rank of f(l) on cocycles 0
+    dropped as not a representation: none
+    (i) 0  (ii) 0  (iii) parity (0, 1): T -> 1 gives 0, T -> the sign gives 12
+    not on the list: the plane of the two parities the run exchanges (T T = 1 on it): H^0 0  H^1 closed 0  open 1
+LFFFFF  |tr U|^2 = 0  a half turn: no hand, left out; psi_ab = [[3, 5], [8, 13]], trace 16
+
+the product of the lifts carries psi: with later letters on the left on 16 of 16 runs, on the right on 6
+by class of the turn: nothing 1, a quarter 5, a third 5, a half 5
+runs with a hand: 11
+non-zero dim H^1 on the closed runs:
+    F       n = 3: V 1
+    LF      n = 2: chi-(1,1) 1, V 1
+    LLF     n = 3: V 1
+    FFF     n = 1: chi-(0,1) 1, chi-(1,0) 1, chi-(1,1) 1, V 3, Vxchi(0,1) 2, Vxchi(1,0) 2, Vxchi(1,1) 2
+    LFFF    n = 2: chi-(0,1) 1, V 1
+    LLLLF   n = 3: V 1
+    LFLFF   n = 3: V 1
+    FFFFF   n = 3: V 1
+    LLLLLF  n = 2: chi-(1,1) 1, V 1
+    LFLFLF  n = 2: chi-(1,1) 1, V 1
+    LLLFFF  n = 2: chi-(0,1) 1, V 1
+non-trivial sign characters of the 11 groups, counted from the first homology: 27; We and the chi of the list: 27
+runs on which H^1 of V is zero: 0
+runs on which H^1 of S, W0, We and every chi^+ is zero: 11 of 11
+the closed and the open run differ only at W0 and at S x chi: True
+with the axis 3 n in place of n on the 11 runs: bundles that are not representations: 0; cells off the closed formula: 0
+with the axis 5 n in place of n on the 11 runs: bundles that are not representations: 0; cells off the closed formula: 0
+beyond the list, runs of 7 to 10 adds: 7 adds a half 2; 7 adds a third 7; 7 adds nothing 1; 8 adds a half 7; 8 adds a quarter 9; 9 adds a half 7; 9 adds a third 19; 9 adds nothing 4; 10 adds a half 27; 10 adds a quarter 25
+of them with a hand: 65; bundles whose closed or open H^1 or whose H^0 is not that of the closed formula: 0
+comparisons that failed: 0

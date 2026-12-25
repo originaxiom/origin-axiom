@@ -1,0 +1,14 @@
+Abelianisations of kernels of F(2, k) -> Q, by Fox derivatives in the regular representation of Q
+   control, k = 3, Q = Z/2 x Z/2 (order 4): relations hold: True; rank 0; torsion [(2, 1)]   (the kernel is the centre of the quaternion group, of order 2)
+   control, k = 7, Q = Z/29: relations hold: True; rank 0; torsion []   (the kernel is trivial)
+   k = 9, Q = Z/2 x Z/2 x Z/19 (order 76, the abelianisation): relations hold: True; rank 0; torsion [(2, 1)]
+   k = 9, Q = Q8 x Z/19 (order 152): relations hold: True; rank 0; torsion (factor, how many) [(5, 18)]
+   k = 11, Q = Z/199 (x_i -> 62^i): relations hold: True; rank 0; torsion []
+OWN (exploration): the derived subgroup of F(2, 9) has abelianisation Z/2; the kernel of F(2, 9) -> Q8 x Z/19, of index 152, has abelianisation (Z/5)^18; the derived subgroup of F(2, 11), of index 199, has trivial abelianisation. These are the three statements both computations took from GAP. A subgroup of finite index of G_9 or G_11 that contains one of these kernels has a finite abelianisation.
+
+Pairs (x, y), x one of each class, with the sequence x, y, x y, y x y, .. of period dividing k
+   the alternating group on five letters: order 60, 5 classes; [k, pairs, of which generating]: [(9, 20, 0), (11, 1, 0)]
+   the simple group of order 168: order 168, 6 classes; [k, pairs, of which generating]: [(9, 28, 0), (11, 1, 0)]
+OWN (exploration): the first two rows of the second computation's table (search_9_11_out.txt) come out the same: 20 and 1 pairs in the group of order 60, 28 and 1 in the group of order 168, none generating.
+
+every test passed: True

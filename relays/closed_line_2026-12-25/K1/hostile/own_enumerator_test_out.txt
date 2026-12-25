@@ -1,0 +1,7 @@
+alternating group on five letters: A^2, B^3, (A B)^5, T:                           known order  60; first computation's enumerator: 60 (its own reading of the table: True); second's: 60
+simple group of order 168: A^2, B^3, (A B)^7, [A, B]^4, T:                         known order 168; first computation's enumerator: 168 (its own reading of the table: True); second's: 168
+quaternion group times Z/3: A^2 = B^2 = (A B)^2, T^3, T central:                   known order  24; first computation's enumerator: 24 (its own reading of the table: True); second's: 24
+symmetric group on four letters times Z/2: A^2, B^3, (A B)^4, T^2, T central:      known order  48; first computation's enumerator: 48 (its own reading of the table: True); second's: 48
+trivial group: A = B = T, A^2 = A^3:                                               known order   1; first computation's enumerator: 1 (its own reading of the table: True); second's: 1
+Z/7 : Z/3: A^7, T^3, T A T^-1 = A^2, B:                                            known order  21; first computation's enumerator: 21 (its own reading of the table: True); second's: 21
+all twelve numbers are the known orders: True

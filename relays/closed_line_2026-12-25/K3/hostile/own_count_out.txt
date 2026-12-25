@@ -1,0 +1,90 @@
+dim H^1 by counting triples of shifts modulo p (from above) and by cocycles shown on l (from below)
+F  (a third, n = 3)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^1 at 3, 5^0 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[-2, -2, -2]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+LF  (a quarter, n = 2)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^0 at 3, 5^0 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi+(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[-4], [4]]   -> dim H^1 = 1
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[0, 0, -4], [0, 0, 4]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(1,1)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Sxchi(1,1)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^2 at 5   from above 0, from below 0   -> dim H^1 = 0
+LLF  (a third, n = 3)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^0 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[-2, -2, 2], [-2, -2, 2], [2, 2, -2], [2, 2, -2]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+FFF  (nothing, n = 1)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^0 at 3, 5^0 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi+(0,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(0,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[-2], [2]]   -> dim H^1 = 1
+    chi+(1,0)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(1,0)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[-2]]   -> dim H^1 = 1
+    chi+(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[2], [-2]]   -> dim H^1 = 1
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^6 at 3, 5^6 at 5   from above 3, from below 3 on l: [[0, 0, 2], [-2, 0, 0], [0, -2, 0], [2, 0, 0], [0, 0, -2]]   -> dim H^1 = 3
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(0,1)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^5 at 3, 5^5 at 5   from above 2, from below 2 on l: [[0, 2, 0], [0, 0, -2], [0, -2, 0]]   -> dim H^1 = 2
+    Sxchi(0,1)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^2 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(1,0)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^5 at 3, 5^5 at 5   from above 2, from below 2 on l: [[2, 0, 0], [0, 0, -2], [-2, 0, 0], [0, 0, 2]]   -> dim H^1 = 2
+    Sxchi(1,0)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^2 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(1,1)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^5 at 3, 5^5 at 5   from above 2, from below 2 on l: [[-2, 0, 0], [0, -2, 0], [0, 2, 0]]   -> dim H^1 = 2
+    Sxchi(1,1)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^2 at 5   from above 0, from below 0   -> dim H^1 = 0
+LFFF  (a quarter, n = 2)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^1 at 3, 5^0 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi+(0,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(0,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[-4], [4]]   -> dim H^1 = 1
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[-4, 0, 0], [4, 0, 0]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(0,1)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Sxchi(0,1)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^3 at 3, 5^2 at 5   from above 0, from below 0   -> dim H^1 = 0
+LLLLF  (a third, n = 3)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^1 at 3, 5^1 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^2 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[2, 2, 2], [-2, -2, -2], [2, 2, 2], [-2, -2, -2]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+LFLFF  (a third, n = 3)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^0 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[2, -2, 2], [-2, 2, -2], [-2, 2, -2], [-2, 2, -2]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+FFFFF  (a third, n = 3)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^1 at 3, 5^0 at 5, 7^0 at 7, 11^1 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^2 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[-2, -2, -2]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+LLLLLF  (a quarter, n = 2)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^1 at 3, 5^0 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi+(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[-4], [4]]   -> dim H^1 = 1
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[0, 0, -4], [0, 0, 4]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(1,1)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Sxchi(1,1)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^3 at 3, 5^2 at 5   from above 0, from below 0   -> dim H^1 = 0
+LFLFLF  (a quarter, n = 2)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^0 at 3, 5^0 at 5, 7^1 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^2 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi+(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(1,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[-4], [4]]   -> dim H^1 = 1
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[0, 0, -4], [0, 0, 4]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(1,1)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Sxchi(1,1)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^2 at 5   from above 0, from below 0   -> dim H^1 = 0
+LLLFFF  (a quarter, n = 2)
+    W0          H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^0 at 3, 5^1 at 5, 7^0 at 7, 11^0 at 11, 13^0 at 13   from above 0, from below 0   -> dim H^1 = 0
+    We          H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^2 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi+(0,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^1 at 3, 5^1 at 5, 7^1 at 7, 11^1 at 11, 13^1 at 13   from above 0, from below 0   -> dim H^1 = 0
+    chi-(0,1)   H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^2 at 3, 5^2 at 5, 7^2 at 7, 11^2 at 11, 13^2 at 13   from above 1, from below 1 on l: [[-4], [4]]   -> dim H^1 = 1
+    V           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^4 at 3, 5^4 at 5   from above 1, from below 1 on l: [[-4, 0, 0], [4, 0, 0]]   -> dim H^1 = 1
+    S           H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Vxchi(0,1)  H^0 = 0 (fixed vectors shown 0; modulo p at most 0)   triples: 3^3 at 3, 5^4 at 5   from above 0, from below 0   -> dim H^1 = 0
+    Sxchi(0,1)  H^0 = 1 (fixed vectors shown 1; modulo p at most 1)   triples: 3^2 at 3, 5^3 at 5   from above 0, from below 0   -> dim H^1 = 0
+
+cells counted: 76; decided by counting: 76; not decided: 0; decided and different from own_h1_table.tsv: 0
