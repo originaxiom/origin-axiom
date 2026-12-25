@@ -1,0 +1,12 @@
+six dimensions, sign on two, before the trace is set to nothing:
+   anomaly = (1/3) X Y with X = c2(E2), Y as on the page: True
+D =  4, sign on 0: anomaly nothing | left at a point after all forms of the bulk: nothing
+D =  4, sign on 2: anomaly there    | left at a point after all forms of the bulk: SOMETHING
+    return self.from_sympy(element)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "integerring.py", line 76, in from_sympy
+    raise CoercionFailed("expected an integer, got %s" % a)
+sympy.polys.polyerrors.CoercionFailed: expected an integer, got -4/3
+real	0m2.159s
+user	0m0.789s
+sys	0m0.153s

@@ -2,7 +2,8 @@
 """M165: which local anomalies at a special point can forms of all nine (or D + 3) dimensions take away? Exact (sympy).
 Matter: the even half of the exterior algebra of five places, T = -1 on k of them, hand = the sign. Local anomaly, up to the factor 1/2 per
 point: the part of degree D/2 + 1 of ch x A-roof. Forms of the bulk give (a class of the whole five or of gravity) x (any class at the point):
-the ideal I of c2..c5 of the five and p1, p2, p3. Modulo I the classes at the point are the cohomology of the k-planes in five."""
+the ideal I of c2..c5 of the five and p1, p2, p3. Modulo I the classes at the point are the cohomology of the k-planes in five.
+Run 1 stopped at a fraction (the ring was left to the library); the ring is said now. Nothing else was changed."""
 from itertools import combinations
 import sympy as sp
 x = sp.symbols("x1:6"); s = sp.symbols("s"); p1, p2, p3 = sp.symbols("p1:4")
@@ -20,9 +21,9 @@ def anomaly(k, deg):
     return sp.expand(tot)
 def el(v, r): return sum(sp.prod(c) for c in combinations(v, r)) if r else sp.Integer(1)
 trace = el(x, 1)
-def reduced(P, gens): return sp.reduced(P, gens, *x, p1, p2, p3, order="grevlex")[1]
+def reduced(P, gens): return sp.reduced(P, gens, *x, p1, p2, p3, order="grevlex", domain="QQ")[1]
 bulk = [trace] + [el(x, r) for r in range(2, 6)] + [p1, p2, p3]
-B = sp.groebner(bulk, *x, p1, p2, p3, order="grevlex")
+B = sp.groebner(bulk, *x, p1, p2, p3, order="grevlex", domain="QQ")
 print("six dimensions, sign on two, before the trace is set to nothing:"); I = anomaly(2, 4)
 X = x[0] * x[1]; c = x[0] + x[1]; c3 = el(x[2:], 2)
 Y = 2 * c**2 - 3 * c3 - X - p1 / 2
