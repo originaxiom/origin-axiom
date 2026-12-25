@@ -1,0 +1,15 @@
+C1: g = 1; the line is at 0.206562
+C2, p = 0.05: the pair 2 cos 15 + p = 1.981852; by member dimension {1: 1.981852, 2: 2.036276, 3: 2.036276}; bound for every dimension 2.036276; best angle in dimension 2 near 33.750 deg
+C2, p = 0.10: the pair 2 cos 15 + p = 2.031852; by member dimension {1: 2.031852, 2: 2.074329, 3: 2.074329}; bound for every dimension 2.074329; best angle in dimension 2 near 32.125 deg
+C2, p = 0.20: the pair 2 cos 15 + p = 2.131852; by member dimension {1: 2.131852, 2: 2.155385, 3: 2.155385}; bound for every dimension 2.155385; best angle in dimension 2 near 28.375 deg
+C2, p = 0.30: the pair 2 cos 15 + p = 2.231852; by member dimension {1: 2.231852, 2: 2.242438, 3: 2.242438}; bound for every dimension 2.242438; best angle in dimension 2 near 23.750 deg
+C2, p = 0.50: the pair 2 cos 15 + p = 2.431852; by member dimension {1: 2.431852, 2: 2.431916, 3: 2.431916}; bound for every dimension 2.431916; best angle in dimension 2 near 6.875 deg
+C2, p = 1.00: the pair 2 cos 15 + p = 2.931852; by member dimension {1: 2.931852, 2: 2.931852, 3: 2.931852}; bound for every dimension 2.931852; best angle in dimension 2 near 0.000 deg
+C2, p = 2.00: the pair 2 cos 15 + p = 3.931852; by member dimension {1: 3.931852, 2: 3.931852, 3: 3.931852}; bound for every dimension 3.931852; best angle in dimension 2 near 0.000 deg
+C3: determinants of L and T: 1, -1; L is conjugate to L^-1 (by the mirror diag(1, -1)); T has trace 1 and T^-1 trace -1, so T is not conjugate to its inverse, and no automorphism of the group takes L to T
+C4, size sqrt(1 + g^2): stationary points [('max', 1.033, 2.78066)]; at the ends 2.00141, 2.04766
+C4, size 1 + g: stationary points [('min', 0.193, 1.9432)]; at the ends 1.99942, 1.99834
+    1/cos 15 = 1.035276
+C5: phi^-1 = 0.6180, phi^-2 = 0.3820; the line would need s = 3.277
+the line of C2: p0 = 0.517637 (pair above, structured below)
+C4, size 1 + g: a minimum at g = 0.192662, value 1.943195, angle f = 10.698 deg, below the line; the pair alone only rises, d/dg (2 cos 15 + 2g)/(1 + g) > 0: True
