@@ -1,0 +1,91 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M126",
+    "script": "relays/m126_how_many_numbers_stay_free/m126_how_many_numbers_stay_free.py"
+  },
+  "x": {
+    "label": "Theory index (1: B2085 deg+1, 2: Force+Matter, 3: Plain SU(5), 4: B2088 s1, 5: B2088 s6)"
+  },
+  "y": {
+    "label": "Free real numbers modulo renamings"
+  },
+  "series": [
+    {
+      "name": "Free real numbers (tadpoles shifted)",
+      "points": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          23
+        ],
+        [
+          4,
+          1693
+        ],
+        [
+          5,
+          2618
+        ]
+      ]
+    },
+    {
+      "name": "Scalar quartics alone",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          1281
+        ],
+        [
+          5,
+          2059
+        ]
+      ]
+    },
+    {
+      "name": "Yukawa real couplings alone",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          4,
+          252
+        ],
+        [
+          5,
+          336
+        ]
+      ]
+    }
+  ]
+}

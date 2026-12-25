@@ -1,0 +1,66 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M126",
+    "script": "relays/m126_how_many_numbers_stay_free/m126_how_many_numbers_stay_free.py"
+  },
+  "x": {
+    "label": "Sector index (1: Force, 2: Matter, 3: Scalars, 4: Total 184, 5: SM 19 params)"
+  },
+  "y": {
+    "label": "State or parameter count"
+  },
+  "series": [
+    {
+      "name": "Massless (or without doublet)",
+      "points": [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          57
+        ],
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "Massive (or brought by doublet)",
+      "points": [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          112
+        ],
+        [
+          4,
+          127
+        ],
+        [
+          5,
+          16
+        ]
+      ]
+    }
+  ]
+}

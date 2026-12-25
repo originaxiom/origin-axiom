@@ -1,0 +1,1680 @@
+{
+  "part1": {
+    "div_ranks": {
+      "0": {
+        "dim_W": 5,
+        "dim_target": 0,
+        "rank_div": 0,
+        "dim_S": 5
+      },
+      "1": {
+        "dim_W": 25,
+        "dim_target": 1,
+        "rank_div": 1,
+        "dim_S": 24
+      },
+      "2": {
+        "dim_W": 50,
+        "dim_target": 5,
+        "rank_div": 5,
+        "dim_S": 45
+      },
+      "3": {
+        "dim_W": 50,
+        "dim_target": 10,
+        "rank_div": 10,
+        "dim_S": 40
+      },
+      "4": {
+        "dim_W": 25,
+        "dim_target": 10,
+        "rank_div": 10,
+        "dim_S": 15
+      },
+      "5": {
+        "dim_W": 5,
+        "dim_target": 5,
+        "rank_div": 5,
+        "dim_S": 0
+      }
+    },
+    "div_even_surjective": true,
+    "rank_div_even": 16,
+    "dim_lambda_even": 16,
+    "rank_div_odd": 15,
+    "dim_lambda_odd": 16,
+    "dim_S_odd": 65,
+    "dim_S_even": 64,
+    "dim_S5": 0,
+    "max_S2_S4_comm": 2.220446049250313e-16,
+    "inv_err_a57_3moduli": 1.1102230246251565e-16,
+    "inv_err_x0_1modulus": 1.1102230246251565e-16,
+    "part1a_table": [
+      {
+        "name": "Abelian C^5",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 45,
+        "dim_orbit_SL5": 0,
+        "dim_stab_SL5": 24,
+        "h1_deg1": 45,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "h_3 (+) C^2 (Heisenberg)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 33,
+        "dim_orbit_SL5": 9,
+        "dim_stab_SL5": 15,
+        "h1_deg1": 24,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "e(1,1) (+) C^2 (g_{3,1}^{-1} (+) C^2)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 24,
+        "dim_orbit_SL5": 15,
+        "dim_stab_SL5": 9,
+        "h1_deg1": 9,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "sl(2) (+) C^2",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 18,
+        "dim_orbit_SL5": 18,
+        "dim_stab_SL5": 6,
+        "h1_deg1": 0,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "sl(2) |x V_2 (asl(2), Levi indecomp)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "dim_stab_SL5": 5,
+        "h1_deg1": 0,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "g_{4,1} (+) C (4D filiform (+) C)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 25,
+        "dim_orbit_SL5": 14,
+        "dim_stab_SL5": 10,
+        "h1_deg1": 11,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "g_{4,5}^{a,-1-a} (+) C (1-param unimod)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 20,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 3,
+        "known_GL5_params": 1
+      },
+      {
+        "name": "g_{4,8} (+) C (diamond (+) C)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 20,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 3,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,1} (nilpotent 2-step)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 28,
+        "dim_orbit_SL5": 12,
+        "dim_stab_SL5": 12,
+        "h1_deg1": 16,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,2} (nilpotent)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 22,
+        "dim_orbit_SL5": 16,
+        "dim_stab_SL5": 8,
+        "h1_deg1": 6,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,3} (nilpotent)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 22,
+        "dim_orbit_SL5": 15,
+        "dim_stab_SL5": 9,
+        "h1_deg1": 7,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,4} (h_5 Heisenberg)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 26,
+        "dim_orbit_SL5": 10,
+        "dim_stab_SL5": 14,
+        "h1_deg1": 16,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,5} (nilpotent)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 25,
+        "dim_orbit_SL5": 15,
+        "dim_stab_SL5": 9,
+        "h1_deg1": 10,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,6} (5D filiform)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 22,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 5,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,7}^{a1,a2,a3,a4} (sum=0, 2-param generic)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 2,
+        "known_GL5_params": 2
+      },
+      {
+        "name": "A_{5,8}^{-1} (unimodular)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 21,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 4,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,9}^{a,-2-a} (unimod Jordan+diag, 1-param)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 2,
+        "known_GL5_params": 1
+      },
+      {
+        "name": "A_{5,13} (complex-eig real form of A_{5,7}, 2-param)",
+        "mc_err": 0.0,
+        "meas_err": 2.220446049250313e-16,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 2,
+        "known_GL5_params": 2
+      },
+      {
+        "name": "A_{5,15}^{-1} (double Jordan unimod)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 2,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,17}^{a,-a,s} (2 complex pairs unimod, 2-param)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 17,
+        "dim_stab_SL5": 7,
+        "h1_deg1": 2,
+        "known_GL5_params": 2
+      },
+      {
+        "name": "A_{5,19}^{a,-1-2a} (nilradical h_3(+)C, 1-param)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 18,
+        "dim_stab_SL5": 6,
+        "h1_deg1": 1,
+        "known_GL5_params": 1
+      },
+      {
+        "name": "A_{5,20}^{-1} (nilradical h_3(+)C)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 20,
+        "dim_orbit_SL5": 18,
+        "dim_stab_SL5": 6,
+        "h1_deg1": 2,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,26}^{0,1} (oscillator-like unimod)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 20,
+        "dim_orbit_SL5": 18,
+        "dim_stab_SL5": 6,
+        "h1_deg1": 2,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,30}^{-4/3} (unimodular 4D-filiform ext)",
+        "mc_err": 1.1102230246251565e-16,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "dim_stab_SL5": 5,
+        "h1_deg1": 0,
+        "known_GL5_params": 0
+      },
+      {
+        "name": "A_{5,33}^{-1,-1} (C^2 |x C^3 unimodular)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "dim_stab_SL5": 5,
+        "h1_deg1": 0,
+        "known_GL5_params": 0
+      }
+    ],
+    "part1b_x2_zero_x4": [
+      {
+        "name": "Abelian C^5 (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 65,
+        "dim_orbit_Seven": 0,
+        "dim_stab_Seven": 64,
+        "h1_full": 65,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "h_3 (+) C^2 (Heisenberg) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 51,
+        "dim_orbit_Seven": 14,
+        "dim_stab_Seven": 50,
+        "h1_full": 37,
+        "rank_adX_S3_to_S4": 5
+      },
+      {
+        "name": "e(1,1) (+) C^2 (g_{3,1}^{-1} (+) C^2) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 41,
+        "dim_orbit_Seven": 24,
+        "dim_stab_Seven": 40,
+        "h1_full": 17,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "sl(2) (+) C^2 (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 35,
+        "dim_orbit_Seven": 29,
+        "dim_stab_Seven": 35,
+        "h1_full": 6,
+        "rank_adX_S3_to_S4": 11
+      },
+      {
+        "name": "sl(2) |x V_2 (asl(2), Levi indecomp) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 33,
+        "dim_stab_Seven": 31,
+        "h1_full": 1,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "g_{4,1} (+) C (4D filiform (+) C) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 42,
+        "dim_orbit_Seven": 23,
+        "dim_stab_Seven": 41,
+        "h1_full": 19,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "g_{4,5}^{a,-1-a} (+) C (1-param unimod) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 36,
+        "dim_orbit_Seven": 29,
+        "dim_stab_Seven": 35,
+        "h1_full": 7,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "g_{4,8} (+) C (diamond (+) C) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 37,
+        "dim_orbit_Seven": 28,
+        "dim_stab_Seven": 36,
+        "h1_full": 9,
+        "rank_adX_S3_to_S4": 11
+      },
+      {
+        "name": "A_{5,1} (nilpotent 2-step) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 45,
+        "dim_orbit_Seven": 21,
+        "dim_stab_Seven": 43,
+        "h1_full": 24,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "A_{5,2} (nilpotent) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 38,
+        "dim_orbit_Seven": 28,
+        "dim_stab_Seven": 36,
+        "h1_full": 10,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,3} (nilpotent) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 39,
+        "dim_orbit_Seven": 26,
+        "dim_stab_Seven": 38,
+        "h1_full": 13,
+        "rank_adX_S3_to_S4": 11
+      },
+      {
+        "name": "A_{5,4} (h_5 Heisenberg) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 42,
+        "dim_orbit_Seven": 15,
+        "dim_stab_Seven": 49,
+        "h1_full": 27,
+        "rank_adX_S3_to_S4": 5
+      },
+      {
+        "name": "A_{5,5} (nilpotent) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 41,
+        "dim_orbit_Seven": 24,
+        "dim_stab_Seven": 40,
+        "h1_full": 17,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "A_{5,6} (5D filiform) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 38,
+        "dim_orbit_Seven": 29,
+        "dim_stab_Seven": 35,
+        "h1_full": 9,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,7}^{a1,a2,a3,a4} (sum=0, 2-param generic) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,8}^{-1} (unimodular) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 37,
+        "dim_orbit_Seven": 29,
+        "dim_stab_Seven": 35,
+        "h1_full": 8,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,9}^{a,-2-a} (unimod Jordan+diag, 1-param) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,13} (complex-eig real form of A_{5,7}, 2-param) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 2.220446049250313e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,15}^{-1} (double Jordan unimod) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,17}^{a,-a,s} (2 complex pairs unimod, 2-param) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,19}^{a,-1-2a} (nilradical h_3(+)C, 1-param) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 32,
+        "dim_stab_Seven": 32,
+        "h1_full": 2,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,20}^{-1} (nilradical h_3(+)C) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 35,
+        "dim_orbit_Seven": 30,
+        "dim_stab_Seven": 34,
+        "h1_full": 5,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,26}^{0,1} (oscillator-like unimod) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 36,
+        "dim_orbit_Seven": 30,
+        "dim_stab_Seven": 34,
+        "h1_full": 6,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,30}^{-4/3} (unimodular 4D-filiform ext) (X4=0)",
+        "mc_err": 1.1102230246251565e-16,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 33,
+        "dim_stab_Seven": 31,
+        "h1_full": 1,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,33}^{-1,-1} (C^2 |x C^3 unimodular) (X4=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 12
+      }
+    ],
+    "part1b_x2_generic_x4": [
+      {
+        "name": "Abelian C^5 + generic X4",
+        "mc_err": 0.0,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 60,
+        "dim_orbit_Seven": 14,
+        "dim_stab_Seven": 50,
+        "h1_full": 46,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "h_3 (+) C^2 (Heisenberg) + generic X4",
+        "mc_err": 6.01535377484905e-17,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 48,
+        "dim_orbit_Seven": 23,
+        "dim_stab_Seven": 41,
+        "h1_full": 25,
+        "rank_adX_S3_to_S4": 5
+      },
+      {
+        "name": "e(1,1) (+) C^2 (g_{3,1}^{-1} (+) C^2) + generic X4",
+        "mc_err": 1.8031355634256552e-17,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 39,
+        "dim_orbit_Seven": 29,
+        "dim_stab_Seven": 35,
+        "h1_full": 10,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "sl(2) (+) C^2 + generic X4",
+        "mc_err": 1.20307075496981e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 33,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 2,
+        "rank_adX_S3_to_S4": 11
+      },
+      {
+        "name": "sl(2) |x V_2 (asl(2), Levi indecomp) + generic X4",
+        "mc_err": 2.9693374112166904e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 33,
+        "dim_stab_Seven": 31,
+        "h1_full": 1,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "g_{4,1} (+) C (4D filiform (+) C) + generic X4",
+        "mc_err": 4.919263465251381e-17,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 40,
+        "dim_orbit_Seven": 28,
+        "dim_stab_Seven": 36,
+        "h1_full": 12,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "g_{4,5}^{a,-1-a} (+) C (1-param unimod) + generic X4",
+        "mc_err": 6.864623685432813e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 35,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 4,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "g_{4,8} (+) C (diamond (+) C) + generic X4",
+        "mc_err": 2.894145489031077e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 35,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 4,
+        "rank_adX_S3_to_S4": 11
+      },
+      {
+        "name": "A_{5,1} (nilpotent 2-step) + generic X4",
+        "mc_err": 1.4173734514116744e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 43,
+        "dim_orbit_Seven": 26,
+        "dim_stab_Seven": 38,
+        "h1_full": 17,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "A_{5,2} (nilpotent) + generic X4",
+        "mc_err": 1.4173734514116744e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 37,
+        "dim_orbit_Seven": 30,
+        "dim_stab_Seven": 34,
+        "h1_full": 7,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,3} (nilpotent) + generic X4",
+        "mc_err": 2.894145489031077e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 37,
+        "dim_orbit_Seven": 29,
+        "dim_stab_Seven": 35,
+        "h1_full": 8,
+        "rank_adX_S3_to_S4": 11
+      },
+      {
+        "name": "A_{5,4} (h_5 Heisenberg) + generic X4",
+        "mc_err": 1.2036143009156906e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 42,
+        "dim_orbit_Seven": 23,
+        "dim_stab_Seven": 41,
+        "h1_full": 19,
+        "rank_adX_S3_to_S4": 5
+      },
+      {
+        "name": "A_{5,5} (nilpotent) + generic X4",
+        "mc_err": 2.5006159075553013e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 40,
+        "dim_orbit_Seven": 28,
+        "dim_stab_Seven": 36,
+        "h1_full": 12,
+        "rank_adX_S3_to_S4": 9
+      },
+      {
+        "name": "A_{5,6} (5D filiform) + generic X4",
+        "mc_err": 2.5006159075553013e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 37,
+        "dim_orbit_Seven": 30,
+        "dim_stab_Seven": 34,
+        "h1_full": 7,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,7}^{a1,a2,a3,a4} (sum=0, 2-param generic) + generic X4",
+        "mc_err": 8.706925112021916e-17,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,8}^{-1} (unimodular) + generic X4",
+        "mc_err": 1.4173734514116744e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 36,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 5,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,9}^{a,-2-a} (unimod Jordan+diag, 1-param) + generic X4",
+        "mc_err": 1.944494637991676e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,13} (complex-eig real form of A_{5,7}, 2-param) + generic X4",
+        "mc_err": 2.6591663953260504e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,15}^{-1} (double Jordan unimod) + generic X4",
+        "mc_err": 9.449552673259082e-17,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,17}^{a,-a,s} (2 complex pairs unimod, 2-param) + generic X4",
+        "mc_err": 2.337404841695808e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,19}^{a,-1-2a} (nilradical h_3(+)C, 1-param) + generic X4",
+        "mc_err": 2.241057381666058e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 32,
+        "dim_stab_Seven": 32,
+        "h1_full": 2,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,20}^{-1} (nilradical h_3(+)C) + generic X4",
+        "mc_err": 9.448363681715324e-17,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 35,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 4,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,26}^{0,1} (oscillator-like unimod) + generic X4",
+        "mc_err": 1.4173734514116744e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 35,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 4,
+        "rank_adX_S3_to_S4": 12
+      },
+      {
+        "name": "A_{5,30}^{-4/3} (unimodular 4D-filiform ext) + generic X4",
+        "mc_err": 3.025322016189669e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 33,
+        "dim_stab_Seven": 31,
+        "h1_full": 1,
+        "rank_adX_S3_to_S4": 14
+      },
+      {
+        "name": "A_{5,33}^{-1,-1} (C^2 |x C^3 unimodular) + generic X4",
+        "mc_err": 1.4767720376194027e-16,
+        "meas_err": 2.894145489031077e-16,
+        "dim_ker_Sodd": 34,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 3,
+        "rank_adX_S3_to_S4": 12
+      }
+    ],
+    "part1b_branch_x0": [
+      {
+        "name": "X0 = d_1 (b=0)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 32,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 1,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "X0 = d_1 + 1.37*th2345*d_1",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 32,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 1,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "exp(Y3)-conjugated X0+X4 (nonzero X0,X2,X4)",
+        "mc_err": 1.661651708545514e-17,
+        "meas_err": 5.319881584623494e-17,
+        "dim_ker_Sodd": 32,
+        "dim_orbit_Seven": 31,
+        "dim_stab_Seven": 33,
+        "h1_full": 1,
+        "rank_adX_S3_to_S4": 15
+      }
+    ],
+    "part1b_branch_x4": [
+      {
+        "name": "X4 pure (sym 5x5 rank 1)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 61,
+        "dim_orbit_Seven": 5,
+        "dim_stab_Seven": 59,
+        "h1_full": 56,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "X4 pure (sym 5x5 rank 2)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 60,
+        "dim_orbit_Seven": 9,
+        "dim_stab_Seven": 55,
+        "h1_full": 51,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "X4 pure (sym 5x5 rank 3)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 60,
+        "dim_orbit_Seven": 12,
+        "dim_stab_Seven": 52,
+        "h1_full": 48,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "X4 pure (sym 5x5 rank 4)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 60,
+        "dim_orbit_Seven": 14,
+        "dim_stab_Seven": 50,
+        "h1_full": 46,
+        "rank_adX_S3_to_S4": 0
+      },
+      {
+        "name": "X4 pure (sym 5x5 rank 5)",
+        "mc_err": 0.0,
+        "meas_err": 0.0,
+        "dim_ker_Sodd": 60,
+        "dim_orbit_Seven": 14,
+        "dim_stab_Seven": 50,
+        "h1_full": 46,
+        "rank_adX_S3_to_S4": 0
+      }
+    ],
+    "obstruction_checks": {
+      "Abelian C^5": {
+        "deg1_h1": 45,
+        "deg1_obstr": 2.0,
+        "full_with_X4_h1": 46,
+        "full_with_X4_obstr": 1.4912533414450064
+      },
+      "h_3 (+) C^2 (Heisenberg)": {
+        "deg1_h1": 24,
+        "deg1_obstr": 1.584394018329693,
+        "full_with_X4_h1": 25,
+        "full_with_X4_obstr": 1.4529265952728079
+      },
+      "e(1,1) (+) C^2 (g_{3,1}^{-1} (+) C^2)": {
+        "deg1_h1": 9,
+        "deg1_obstr": 1.752374155022735,
+        "full_with_X4_h1": 10,
+        "full_with_X4_obstr": 1.729161419610103
+      },
+      "sl(2) (+) C^2": {
+        "deg1_h1": 0,
+        "deg1_obstr": 0.0,
+        "full_with_X4_h1": 2,
+        "full_with_X4_obstr": 7.906363544111522e-16
+      },
+      "sl(2) |x V_2 (asl(2), Levi indecomp)": {
+        "deg1_h1": 0,
+        "deg1_obstr": 0.0,
+        "full_with_X4_h1": 1,
+        "full_with_X4_obstr": 8.718622726622273e-16
+      },
+      "g_{4,1} (+) C (4D filiform (+) C)": {
+        "deg1_h1": 11,
+        "deg1_obstr": 1.5196626352332356,
+        "full_with_X4_h1": 12,
+        "full_with_X4_obstr": 1.3567134869773279
+      },
+      "g_{4,5}^{a,-1-a} (+) C (1-param unimod)": {
+        "deg1_h1": 3,
+        "deg1_obstr": 0.9203838786262657,
+        "full_with_X4_h1": 4,
+        "full_with_X4_obstr": 0.9791213743066784
+      },
+      "g_{4,8} (+) C (diamond (+) C)": {
+        "deg1_h1": 3,
+        "deg1_obstr": 0.6826057360933978,
+        "full_with_X4_h1": 4,
+        "full_with_X4_obstr": 0.07319222520876369
+      },
+      "A_{5,1} (nilpotent 2-step)": {
+        "deg1_h1": 16,
+        "deg1_obstr": 1.5721845963133176,
+        "full_with_X4_h1": 17,
+        "full_with_X4_obstr": 1.270724912057175
+      },
+      "A_{5,2} (nilpotent)": {
+        "deg1_h1": 6,
+        "deg1_obstr": 1.3395986797910908,
+        "full_with_X4_h1": 7,
+        "full_with_X4_obstr": 0.940542680322894
+      },
+      "A_{5,3} (nilpotent)": {
+        "deg1_h1": 7,
+        "deg1_obstr": 1.8614333057299777e-15,
+        "full_with_X4_h1": 8,
+        "full_with_X4_obstr": 2.3680325239086337e-15
+      },
+      "A_{5,4} (h_5 Heisenberg)": {
+        "deg1_h1": 16,
+        "deg1_obstr": 1.0248075354898406e-14,
+        "full_with_X4_h1": 19,
+        "full_with_X4_obstr": 0.9415317849696659
+      },
+      "A_{5,5} (nilpotent)": {
+        "deg1_h1": 10,
+        "deg1_obstr": 1.8301796808721664,
+        "full_with_X4_h1": 12,
+        "full_with_X4_obstr": 1.509295742440101
+      },
+      "A_{5,6} (5D filiform)": {
+        "deg1_h1": 5,
+        "deg1_obstr": 1.6531149350279934,
+        "full_with_X4_h1": 7,
+        "full_with_X4_obstr": 1.0585581117853136
+      },
+      "A_{5,7}^{a1,a2,a3,a4} (sum=0, 2-param generic)": {
+        "deg1_h1": 2,
+        "deg1_obstr": 6.877907431326116e-16,
+        "full_with_X4_h1": 3,
+        "full_with_X4_obstr": 9.90430305558198e-16
+      },
+      "A_{5,8}^{-1} (unimodular)": {
+        "deg1_h1": 4,
+        "deg1_obstr": 1.411472961141541,
+        "full_with_X4_h1": 5,
+        "full_with_X4_obstr": 0.9559411899167118
+      },
+      "A_{5,9}^{a,-2-a} (unimod Jordan+diag, 1-param)": {
+        "deg1_h1": 2,
+        "deg1_obstr": 3.721105584358991e-16,
+        "full_with_X4_h1": 3,
+        "full_with_X4_obstr": 7.27505105093412e-16
+      },
+      "A_{5,13} (complex-eig real form of A_{5,7}, 2-param)": {
+        "deg1_h1": 2,
+        "deg1_obstr": 4.1791916832114572e-16,
+        "full_with_X4_h1": 3,
+        "full_with_X4_obstr": 6.107611148187584e-16
+      },
+      "A_{5,15}^{-1} (double Jordan unimod)": {
+        "deg1_h1": 2,
+        "deg1_obstr": 2.619988909650658e-16,
+        "full_with_X4_h1": 3,
+        "full_with_X4_obstr": 8.321902227969776e-16
+      },
+      "A_{5,17}^{a,-a,s} (2 complex pairs unimod, 2-param)": {
+        "deg1_h1": 2,
+        "deg1_obstr": 2.6056933431809945e-16,
+        "full_with_X4_h1": 3,
+        "full_with_X4_obstr": 7.398022236817968e-16
+      },
+      "A_{5,19}^{a,-1-2a} (nilradical h_3(+)C, 1-param)": {
+        "deg1_h1": 1,
+        "deg1_obstr": 2.508358864598859e-16,
+        "full_with_X4_h1": 2,
+        "full_with_X4_obstr": 9.793559471643623e-16
+      },
+      "A_{5,20}^{-1} (nilradical h_3(+)C)": {
+        "deg1_h1": 2,
+        "deg1_obstr": 1.9838298086978632,
+        "full_with_X4_h1": 4,
+        "full_with_X4_obstr": 1.4396964255189315
+      },
+      "A_{5,26}^{0,1} (oscillator-like unimod)": {
+        "deg1_h1": 2,
+        "deg1_obstr": 1.2485629272620884,
+        "full_with_X4_h1": 4,
+        "full_with_X4_obstr": 0.6769102811808236
+      },
+      "A_{5,30}^{-4/3} (unimodular 4D-filiform ext)": {
+        "deg1_h1": 0,
+        "deg1_obstr": 0.0,
+        "full_with_X4_h1": 1,
+        "full_with_X4_obstr": 1.0031426208334208e-15
+      },
+      "A_{5,33}^{-1,-1} (C^2 |x C^3 unimodular)": {
+        "deg1_h1": 0,
+        "deg1_obstr": 0.0,
+        "full_with_X4_h1": 3,
+        "full_with_X4_obstr": 1.7835446598269454e-15
+      }
+    },
+    "random_mc_samples": [
+      {
+        "trial": 0,
+        "mc_err": 6.170822307677047e-15,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 1,
+        "mc_err": 1.3090003859176811e-14,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 2,
+        "mc_err": 1.0097942410282246e-15,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 3
+      },
+      {
+        "trial": 3,
+        "mc_err": 4.478889468372899e-16,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 4,
+        "mc_err": 1.5046339737308696e-16,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 18,
+        "h1_deg1": 1,
+        "h1_full_with_X4": 2
+      },
+      {
+        "trial": 5,
+        "mc_err": 7.582012897992523e-17,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 6,
+        "mc_err": 9.493686122064376e-17,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 7,
+        "mc_err": 4.1758579104260286e-16,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 18,
+        "h1_deg1": 1,
+        "h1_full_with_X4": 2
+      },
+      {
+        "trial": 8,
+        "mc_err": 1.0130420826337463e-16,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 9,
+        "mc_err": 3.862857659052841e-18,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 18,
+        "h1_deg1": 1,
+        "h1_full_with_X4": 2
+      },
+      {
+        "trial": 10,
+        "mc_err": 1.1360707454104333e-16,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 11,
+        "mc_err": 1.0294020226631348e-15,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 12,
+        "mc_err": 4.6386996479013094e-18,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      },
+      {
+        "trial": 13,
+        "mc_err": 1.303764167737838e-17,
+        "dim_ker_S2": 18,
+        "dim_orbit_SL5": 18,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 2
+      },
+      {
+        "trial": 14,
+        "mc_err": 1.3872404843153884e-15,
+        "dim_ker_S2": 19,
+        "dim_orbit_SL5": 19,
+        "h1_deg1": 0,
+        "h1_full_with_X4": 1
+      }
+    ]
+  },
+  "part2": {
+    "sanity": {
+      "pure_5_cplx": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 1
+      },
+      "pure_24_real": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 2
+      },
+      "pure_10_cplx": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 2
+      },
+      "plain_SU5_scalars": {
+        "1": 0,
+        "2": 2,
+        "3": 2,
+        "4": 5
+      }
+    },
+    "theories": {
+      "force_and_matter_alone": {
+        "name": "Force + matter of B2088 alone",
+        "dim_V_real": 0,
+        "raw_gauge": 2,
+        "raw_fermion_mass_complex": 6,
+        "raw_fermion_mass_real": 12,
+        "raw_yukawa_complex": 0,
+        "raw_yukawa_real": 0,
+        "yukawa_breakdown": [],
+        "scalar_potential_by_order": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "raw_scalar_no_tadpole": 0,
+        "raw_scalar_with_tadpole": 0,
+        "raw_total_no_tadpole": 14,
+        "raw_total_with_tadpole": 14,
+        "dim_G_F_fermion": 27,
+        "dim_G_F_real_scalar": 0,
+        "dim_G_F_cplx_scalar": 0,
+        "dim_G_F": 27,
+        "unbroken_nonab_dim": 16,
+        "unbroken_u1_dim": 1,
+        "unbroken_total_dim": 17,
+        "theta5_rotated_away": true,
+        "broken_G_F": 10,
+        "free_numbers_no_tadpole_with_theta5": 4,
+        "free_numbers_with_tadpole_with_theta5": 4,
+        "free_numbers_no_tadpole_no_theta5": 4,
+        "free_numbers_with_tadpole_no_theta5": 4
+      },
+      "plain_SU5": {
+        "name": "Plain SU(5): 3x(10,5bar), 1x24 real, 1x5 complex",
+        "dim_V_real": 34,
+        "raw_gauge": 2,
+        "raw_fermion_mass_complex": 0,
+        "raw_fermion_mass_real": 0,
+        "raw_yukawa_complex": 15,
+        "raw_yukawa_real": 30,
+        "yukawa_breakdown": [
+          {
+            "term": "10 10 5",
+            "complex": 6,
+            "real": 12
+          },
+          {
+            "term": "10 5bar 5^dag",
+            "complex": 9,
+            "real": 18
+          }
+        ],
+        "scalar_potential_by_order": {
+          "1": 0,
+          "2": 2,
+          "3": 2,
+          "4": 5
+        },
+        "raw_scalar_no_tadpole": 9,
+        "raw_scalar_with_tadpole": 9,
+        "raw_total_no_tadpole": 41,
+        "raw_total_with_tadpole": 41,
+        "dim_G_F_fermion": 18,
+        "dim_G_F_real_scalar": 0,
+        "dim_G_F_cplx_scalar": 1,
+        "dim_G_F": 19,
+        "unbroken_nonab_dim": 0,
+        "unbroken_u1_dim": 1,
+        "unbroken_total_dim": 1,
+        "theta5_rotated_away": false,
+        "broken_G_F": 18,
+        "free_numbers_no_tadpole_with_theta5": 23,
+        "free_numbers_with_tadpole_with_theta5": 23,
+        "free_numbers_no_tadpole_no_theta5": 22,
+        "free_numbers_with_tadpole_no_theta5": 22
+      },
+      "B2088_sec1_real_selfconj": {
+        "name": "B2088 \u00a71 (real 24, real 3x1; complex 40bar, 3x5, 3x10bar)",
+        "dim_V_real": 197,
+        "raw_gauge": 2,
+        "raw_fermion_mass_complex": 6,
+        "raw_fermion_mass_real": 12,
+        "raw_yukawa_complex": 126,
+        "raw_yukawa_real": 252,
+        "yukawa_breakdown": [
+          {
+            "term": "1 1 1",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 10 10bar",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "1 5bar 5",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "10 10 5",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "10 5bar 5^dag",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "5bar 5bar 10bar^dag",
+            "complex": 9,
+            "real": 18
+          }
+        ],
+        "scalar_potential_by_order": {
+          "1": 3,
+          "2": 26,
+          "3": 169,
+          "4": 1281
+        },
+        "raw_scalar_no_tadpole": 1476,
+        "raw_scalar_with_tadpole": 1479,
+        "raw_total_no_tadpole": 1742,
+        "raw_total_with_tadpole": 1745,
+        "dim_G_F_fermion": 27,
+        "dim_G_F_real_scalar": 3,
+        "dim_G_F_cplx_scalar": 19,
+        "dim_G_F": 49,
+        "unbroken_nonab_dim": 0,
+        "unbroken_u1_dim": 0,
+        "unbroken_total_dim": 0,
+        "theta5_rotated_away": false,
+        "broken_G_F": 49,
+        "free_numbers_no_tadpole_with_theta5": 1693,
+        "free_numbers_with_tadpole_with_theta5": 1696,
+        "free_numbers_no_tadpole_no_theta5": 1692,
+        "free_numbers_with_tadpole_no_theta5": 1695
+      },
+      "B2088_sec1_real24_cplx1": {
+        "name": "B2088 \u00a71 (real 24; complex 3x1, 40bar, 3x5, 3x10bar)",
+        "dim_V_real": 200,
+        "raw_gauge": 2,
+        "raw_fermion_mass_complex": 6,
+        "raw_fermion_mass_real": 12,
+        "raw_yukawa_complex": 144,
+        "raw_yukawa_real": 288,
+        "yukawa_breakdown": [
+          {
+            "term": "1 1 1",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 1 1^dag",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 10 10bar",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "1 5bar 5",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "10 10 5",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "10 5bar 5^dag",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "5bar 5bar 10bar^dag",
+            "complex": 9,
+            "real": 18
+          }
+        ],
+        "scalar_potential_by_order": {
+          "1": 6,
+          "2": 41,
+          "3": 275,
+          "4": 1989
+        },
+        "raw_scalar_no_tadpole": 2305,
+        "raw_scalar_with_tadpole": 2311,
+        "raw_total_no_tadpole": 2607,
+        "raw_total_with_tadpole": 2613,
+        "dim_G_F_fermion": 27,
+        "dim_G_F_real_scalar": 0,
+        "dim_G_F_cplx_scalar": 28,
+        "dim_G_F": 55,
+        "unbroken_nonab_dim": 0,
+        "unbroken_u1_dim": 0,
+        "unbroken_total_dim": 0,
+        "theta5_rotated_away": false,
+        "broken_G_F": 55,
+        "free_numbers_no_tadpole_with_theta5": 2552,
+        "free_numbers_with_tadpole_with_theta5": 2558,
+        "free_numbers_no_tadpole_no_theta5": 2551,
+        "free_numbers_with_tadpole_no_theta5": 2557
+      },
+      "B2088_sec1_all_complex": {
+        "name": "B2088 \u00a71 (all complex: 24, 40bar, 3x5, 3x10bar, 3x1)",
+        "dim_V_real": 224,
+        "raw_gauge": 2,
+        "raw_fermion_mass_complex": 6,
+        "raw_fermion_mass_real": 12,
+        "raw_yukawa_complex": 144,
+        "raw_yukawa_real": 288,
+        "yukawa_breakdown": [
+          {
+            "term": "1 1 1",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 1 1^dag",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 10 10bar",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "1 5bar 5",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "10 10 5",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "10 5bar 5^dag",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "5bar 5bar 10bar^dag",
+            "complex": 9,
+            "real": 18
+          }
+        ],
+        "scalar_potential_by_order": {
+          "1": 6,
+          "2": 43,
+          "3": 316,
+          "4": 2547
+        },
+        "raw_scalar_no_tadpole": 2906,
+        "raw_scalar_with_tadpole": 2912,
+        "raw_total_no_tadpole": 3208,
+        "raw_total_with_tadpole": 3214,
+        "dim_G_F_fermion": 27,
+        "dim_G_F_real_scalar": 0,
+        "dim_G_F_cplx_scalar": 29,
+        "dim_G_F": 56,
+        "unbroken_nonab_dim": 0,
+        "unbroken_u1_dim": 0,
+        "unbroken_total_dim": 0,
+        "theta5_rotated_away": false,
+        "broken_G_F": 56,
+        "free_numbers_no_tadpole_with_theta5": 3152,
+        "free_numbers_with_tadpole_with_theta5": 3158,
+        "free_numbers_no_tadpole_no_theta5": 3151,
+        "free_numbers_with_tadpole_no_theta5": 3157
+      },
+      "B2088_sec6_real_selfconj": {
+        "name": "B2088 \u00a76 (real 3x1; complex 4x5bar, 3x10, 1x45, 1x15bar)",
+        "dim_V_real": 223,
+        "raw_gauge": 2,
+        "raw_fermion_mass_complex": 6,
+        "raw_fermion_mass_real": 12,
+        "raw_yukawa_complex": 168,
+        "raw_yukawa_real": 336,
+        "yukawa_breakdown": [
+          {
+            "term": "1 1 1",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 10 10^dag",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "1 5bar 5bar^dag",
+            "complex": 36,
+            "real": 72
+          },
+          {
+            "term": "10 10 5bar^dag",
+            "complex": 24,
+            "real": 48
+          },
+          {
+            "term": "10 10 45",
+            "complex": 3,
+            "real": 6
+          },
+          {
+            "term": "10 5bar 5bar",
+            "complex": 36,
+            "real": 72
+          },
+          {
+            "term": "10 5bar 45^dag",
+            "complex": 9,
+            "real": 18
+          },
+          {
+            "term": "5bar 5bar 10",
+            "complex": 9,
+            "real": 18
+          },
+          {
+            "term": "5bar 5bar 15bar^dag",
+            "complex": 6,
+            "real": 12
+          }
+        ],
+        "scalar_potential_by_order": {
+          "1": 3,
+          "2": 33,
+          "3": 233,
+          "4": 2059
+        },
+        "raw_scalar_no_tadpole": 2325,
+        "raw_scalar_with_tadpole": 2328,
+        "raw_total_no_tadpole": 2675,
+        "raw_total_with_tadpole": 2678,
+        "dim_G_F_fermion": 27,
+        "dim_G_F_real_scalar": 3,
+        "dim_G_F_cplx_scalar": 27,
+        "dim_G_F": 57,
+        "unbroken_nonab_dim": 0,
+        "unbroken_u1_dim": 0,
+        "unbroken_total_dim": 0,
+        "theta5_rotated_away": false,
+        "broken_G_F": 57,
+        "free_numbers_no_tadpole_with_theta5": 2618,
+        "free_numbers_with_tadpole_with_theta5": 2621,
+        "free_numbers_no_tadpole_no_theta5": 2617,
+        "free_numbers_with_tadpole_no_theta5": 2620
+      },
+      "B2088_sec6_all_complex": {
+        "name": "B2088 \u00a76 (all complex: 4x5bar, 3x10, 1x45, 1x15bar, 3x1)",
+        "dim_V_real": 226,
+        "raw_gauge": 2,
+        "raw_fermion_mass_complex": 6,
+        "raw_fermion_mass_real": 12,
+        "raw_yukawa_complex": 186,
+        "raw_yukawa_real": 372,
+        "yukawa_breakdown": [
+          {
+            "term": "1 1 1",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 1 1^dag",
+            "complex": 18,
+            "real": 36
+          },
+          {
+            "term": "1 10 10^dag",
+            "complex": 27,
+            "real": 54
+          },
+          {
+            "term": "1 5bar 5bar^dag",
+            "complex": 36,
+            "real": 72
+          },
+          {
+            "term": "10 10 5bar^dag",
+            "complex": 24,
+            "real": 48
+          },
+          {
+            "term": "10 10 45",
+            "complex": 3,
+            "real": 6
+          },
+          {
+            "term": "10 5bar 5bar",
+            "complex": 36,
+            "real": 72
+          },
+          {
+            "term": "10 5bar 45^dag",
+            "complex": 9,
+            "real": 18
+          },
+          {
+            "term": "5bar 5bar 10",
+            "complex": 9,
+            "real": 18
+          },
+          {
+            "term": "5bar 5bar 15bar^dag",
+            "complex": 6,
+            "real": 12
+          }
+        ],
+        "scalar_potential_by_order": {
+          "1": 6,
+          "2": 48,
+          "3": 360,
+          "4": 3001
+        },
+        "raw_scalar_no_tadpole": 3409,
+        "raw_scalar_with_tadpole": 3415,
+        "raw_total_no_tadpole": 3795,
+        "raw_total_with_tadpole": 3801,
+        "dim_G_F_fermion": 27,
+        "dim_G_F_real_scalar": 0,
+        "dim_G_F_cplx_scalar": 36,
+        "dim_G_F": 63,
+        "unbroken_nonab_dim": 0,
+        "unbroken_u1_dim": 0,
+        "unbroken_total_dim": 0,
+        "theta5_rotated_away": false,
+        "broken_G_F": 63,
+        "free_numbers_no_tadpole_with_theta5": 3732,
+        "free_numbers_with_tadpole_with_theta5": 3738,
+        "free_numbers_no_tadpole_no_theta5": 3731,
+        "free_numbers_with_tadpole_no_theta5": 3737
+      }
+    }
+  },
+  "part3": {
+    "total_states": 184,
+    "force": {
+      "total": 24,
+      "massless": 12,
+      "massive": 12,
+      "known_among_massless": 12
+    },
+    "matter": {
+      "total": 48,
+      "massless": 45,
+      "massive": 3,
+      "known_among_massless": 45,
+      "massive_weights": {
+        "(0, 0, 0, 0)": 3
+      }
+    },
+    "scalars": {
+      "total": 112,
+      "massless": 0,
+      "massive": 112,
+      "known_among_massless": 0
+    },
+    "total_massless": 57,
+    "total_known_among_massless": 57,
+    "chiral_su3_anomaly_coeff": 12,
+    "sm_19_without_doublet": {
+      "gauge_couplings": 3,
+      "theta_QCD": 0,
+      "total": 3,
+      "note_if_theta_not_rotated": 4
+    },
+    "sm_19_with_doublet": {
+      "higgs_potential": 2,
+      "charged_fermion_masses": 9,
+      "ckm_mixing": 4,
+      "physical_theta_bar_QCD": 1,
+      "total": 16,
+      "note_if_theta_counted_without_doublet": 15
+    }
+  }
+}
