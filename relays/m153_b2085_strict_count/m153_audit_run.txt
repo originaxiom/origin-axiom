@@ -1,0 +1,61 @@
+
+==============================================================================
+TEST 1: W(N) & S(N) DECOMPOSITION AND EXACT SU(N)^3 ANOMALIES (B2085 THM 3)
+==============================================================================
+SU(5) Lambda^k cubic anomalies (k=0..5): [0, 1, 1, -1, -1, 0] (matches [0, +1, +1, -1, -1, 0])
+
+Exact N = 5 decomposition of W(5) vs S(5) (letter derivations, degree k=0..5):
+  k=0 (ODD ): dim W_k=  5, dim S_k=  5, A(W_k)=  -1, A(S_k)=  -1
+  k=1 (EVEN): dim W_k= 25, dim S_k= 24, A(W_k)=  +0, A(S_k)=  +0
+  k=2 (ODD ): dim W_k= 50, dim S_k= 45, A(W_k)=  -5, A(S_k)=  -6
+  k=3 (EVEN): dim W_k= 50, dim S_k= 40, A(W_k)= -15, A(S_k)= -16
+  k=4 (ODD ): dim W_k= 25, dim S_k= 15, A(W_k)= -10, A(S_k)=  -9
+  k=5 (EVEN): dim W_k=  5, dim S_k=  0, A(W_k)=  -1, A(S_k)=  +0
+VERIFIED B2085 §3 exact S(5) anomalies: odd (5bar, 45, 15bar) = [-1, -6, -9] (sum=-16), even (24, 40bar, 0) = [0, -16, 0]
+
+Theorem 3 verification across N = 3..10 (A(W_odd) and A(S_odd)):
+  N= 3: A(W_odd)=   -7 (exp    -7), A(S_odd)=   -8 (exp    -8) != 0
+  N= 4: A(W_odd)=   -8 (exp    -8), A(S_odd)=   -8 (exp    -8) != 0
+  N= 5: A(W_odd)=  -16 (exp   -16), A(S_odd)=  -16 (exp   -16) != 0
+  N= 6: A(W_odd)=  -32 (exp   -32), A(S_odd)=  -32 (exp   -32) != 0
+  N= 7: A(W_odd)=  -64 (exp   -64), A(S_odd)=  -64 (exp   -64) != 0
+  N= 8: A(W_odd)= -128 (exp  -128), A(S_odd)= -128 (exp  -128) != 0
+  N= 9: A(W_odd)= -256 (exp  -256), A(S_odd)= -256 (exp  -256) != 0
+  N=10: A(W_odd)= -512 (exp  -512), A(S_odd)= -512 (exp  -512) != 0
+
+==============================================================================
+TEST 2: 43-STATE COUNTEREXAMPLE, EVEN-DERIVATION CLOSURE, AND MAXIMALITY (B2085 THM 4)
+==============================================================================
+43-state counterexample (3*1 + 2*10 + 3*5bar + L_5bar_R): dim = 43, SU(5)^3 = 0 (ANOMALY-FREE!)
+W(5) trace (without measure): (5 + 10bar)_other_hand = (5bar + 10)_same_hand, dim = 15, SU(5)^3 = 0 (4th generation!)
+Verified exact super-Lie closure transitions (all non-zero):
+  [40bar, P_10^i] -> P_5bar^i: ||img|| = 5.9540
+  [40bar, L_5bar] -> L_45:     ||img|| = 14.0912
+  [40bar, L_45]   -> L_15bar:  ||img|| = 17.6375
+  [L_15bar, P_5^i]-> P_5bar^i: ||img|| = 1.1677
+Exhaustive check over all 2^9 = 512 subsets: 8 closed anomaly-free subsets,
+  ALL have 0 letter-changes and P_10 == P_5bar, with generation counts = [0, 1, 2, 3]!
+  NOTE: Closure ALONE leaves 0, 1, 2, or 3 generations (and 0..3 singlets) -> MAXIMALITY is still needed to pick 3!
+
+==============================================================================
+TEST 3: EXPLICIT F^3 (Pbca) T_tot CHIRALITY PROJECTION ON Omega^*(N; TN)
+==============================================================================
+F^3 (Pbca) explicit 48x48 matrix verification:
+  S_7 (x) S_3^*:        Pbca-inv dim = 1 -> 1 Weyl fermion (gamma_5 = +1)
+  S_7 (x) S_3^* (x) TN: Pbca-inv dim = 3 -> 3 Weyl fermions (gamma_5 = -1, ZERO Omega^2 doubling!)
+
+==============================================================================
+TEST 4: PLAIN-THEORY SUPERALGEBRA MIRROR (Lambda^*(C^N), ODD ELEMENTS = MATTER)
+==============================================================================
+Plain SU(5) Lambda^odd(C^5) = 5 (+) 10bar (+) 1: dims = [5, 10, 1] (total 16), SU(5)^3 = [1, -1, 0] (sum = 0)
+  N=3: A(Lambda^even) =  -1, A(Lambda^odd) =  +1 (exact opposite!)
+  N=4: A(Lambda^even) =  +0, A(Lambda^odd) =  +0 (exact opposite!)
+  N=5: A(Lambda^even) =  +0, A(Lambda^odd) =  +0 (exact opposite!)
+  N=6: A(Lambda^even) =  +0, A(Lambda^odd) =  +0 (exact opposite!)
+  N=7: A(Lambda^even) =  +0, A(Lambda^odd) =  +0 (exact opposite!)
+  N=8: A(Lambda^even) =  +0, A(Lambda^odd) =  +0 (exact opposite!)
+  N=9: A(Lambda^even) =  +0, A(Lambda^odd) =  +0 (exact opposite!)
+VERIFIED: Using B2085's 'odd = matter' rule on Lambda^*(C^N) in the plain theory eliminates P03 (E07 twin)
+          identically to how B2085 eliminates E07 on the closed-history board!
+
+ALL M153 STANDALONE VERIFICATION CHECKS PASSED (< 1e-12).
