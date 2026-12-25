@@ -1,0 +1,409 @@
+From 63681a0518c8401e4276bb36c763e19e2a6c210d Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 23:45:10 +0000
+Subject: [PATCH 3/3] The labels and the frame's card, asked by a gate (the
+ author's ruling of 2026-10-29)
+
+---
+ CHANGELOG.md                   |   7 +++
+ PROGRESS_LOG.md                |   7 +++
+ WORKING_RULES.md               |   3 +-
+ docs/BANKING_PROTOCOL.md       |   3 +-
+ docs/PRACTICES.md              |   9 +++
+ docs/views/CONTEXT_RECOVERY.md |   2 +-
+ docs/views/THE_SPINE.md        |   3 +-
+ scripts/checks/claim_labels.py |  97 +++++++++++++++++++++++++++++++
+ scripts/gates/gates.py         |  18 +++++-
+ tests/GATE_CONTROLS.json       |   1 +
+ tests/test_claim_labels.py     | 102 +++++++++++++++++++++++++++++++++
+ 11 files changed, 247 insertions(+), 5 deletions(-)
+ create mode 100644 scripts/checks/claim_labels.py
+ create mode 100644 tests/test_claim_labels.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 791b4830b..7804cdb89 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S310j THE LABELS AND THE FRAME'S CARD, ASKED BY A GATE (P-407, P-885; the author's ruling of 2026-10-29) (2026-12-25)
++
++- **The gate `claim-labels`, the 66th** (`scripts/checks/claim_labels.py`): from B2089 on a verdict file says for each claim FORCED, ADMITTED, CHOSEN or FITTED (EXCLUDED or NOT FOUND for a negative, RECORD for a
++  review), with its scope and its evidence; and whether the arc opens a frame, which then has its card, committed before the findings.
++- By hand the ruling had been kept by 2 of the 89 arcs since B2000. The older arcs are not asked.
++- `WORKING_RULES.md`, `docs/BANKING_PROTOCOL.md` and `docs/PRACTICES.md` say it. Test: `tests/test_claim_labels.py`.
++
+ ## S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
+ 
+ - **`seal-immutable`** and four more seal gates looked for file names that no arc after B1841 (2026-11-06) has, and said ok of nothing. It reads `CARD.md`, `EXPECTATIONS*` and `verification/sealed/*` now. The
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 52c4695ea..0b66f8d70 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22907,3 +22907,10 @@
+ old one and reported every day that nothing had been touched.
+ 
+ **What changed.** He watches the new drawer. We went through everything that was in it meanwhile: nothing had been changed in secret. And each guard says now what he last saw.
++
++## 2026-12-25 — A rule that nobody kept (S310j)
++
++**What happened.** In October it was settled that whatever we say about the object carries a word beside it: it had to be so, it may be so, we chose it so, or we fitted it. It is how one sees what was really found. Then we
++forgot to write the word.
++
++**What changed.** A result without the word is not taken in any more. The same goes for a new way of reading numbers off the object: first the card that says what we put in, and then the numbers.
+diff --git a/WORKING_RULES.md b/WORKING_RULES.md
+index 23cd44aad..6f6126c1a 100644
+--- a/WORKING_RULES.md
++++ b/WORKING_RULES.md
+@@ -487,7 +487,8 @@
+    Each arc declares the documents it changes. Scripts run at every landing; prose rewrites wait for the decadal reviews
+    (the owner's cost split, 2026-10-28).
+ 
+-**Enforced by:** the gate `doc-facts` (rule 5's key facts; S241). Rules 1–4, and rule 5's classification and declared
++**Enforced by:** the gate `doc-facts` (rule 5's key facts; S241) and, from arc B2089 on, the gate `claim-labels` (rules 1 and 4;
++2026-12-25: by hand they had been kept by 2 of 89 arcs). Rules 2 and 3, and rule 5's classification and declared
+ surfaces, are MANUAL until P-417's steps 1, 2, 4 and 5 build their gates. They are registered in `docs/PRACTICES.md`.
+ 
+ ## THE BRAINSTORM RULES (the owner's ruling of 2026-11-04 on P-659, after B1833: he approved all of main's recommendations)
+diff --git a/docs/BANKING_PROTOCOL.md b/docs/BANKING_PROTOCOL.md
+index b79f92ea6..1886b0ca0 100644
+--- a/docs/BANKING_PROTOCOL.md
++++ b/docs/BANKING_PROTOCOL.md
+@@ -23,7 +23,8 @@
+ 2. **`arc_verdict.json`** — `id`, `verdict`, `instrument`, `claim_one_line`, `depends_on`,
+    `supersedes`/`superseded_by`, `authored_by`, **`creates_law` (bool; REQUIRED from B1103
+    on — a `true` demands a `THEOREM_REGISTRY.md` row in the SAME PR; the
+-   `theorem-registry` gate reads it, the schema lock enforces it — R48-F4)**.
++   `theorem-registry` gate reads it, the schema lock enforces it — R48-F4)**. **From B2089 on also `labels` and
++   `opens_frame`** (WORKING_RULES, 2026-10-29, items 1 and 4; the form is in `scripts/checks/claim_labels.py`).
+ 3. **The verdict must be the right *kind*.** An arc that establishes *another* arc's claim fails is
+    an **auditor doing positive work** — `PROVED`, never `RETRACTED`. `RETRACTED` is reserved for an
+    arc withdrawing **its own** headline (B818; caught two mislabels on 2026-08-08).
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index 39a9e76df..febca0193 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -1717,3 +1717,12 @@
+ before them; for the others the order is not shown.
+ 
+ **What it cannot see.** A hash put on main after the answer was known to its writer, and before the text. And a new name for a seal: so an old seal gate says in which arc its newest file is.
++
++## Each claim says what it is, and a frame has its card first — GATED (`claim-labels`) (the author's ruling of 2026-10-29; by a gate since 2026-12-25; register rows P-407, P-885)
++
++**The rule.** A verdict file from B2089 on has `labels`: for each thing the arc says, FORCED, ADMITTED, CHOSEN or FITTED (for a negative EXCLUDED or NOT FOUND; for a review RECORD), of what, within which scope and
++by which arc; FORCED says whether it holds for any comparable object or for this one. And it has `opens_frame`: an arc that opens a frame has a `CARD.md` with the five parts of the ruling, committed before its findings.
++
++**Why it is a gate.** The ruling stood as MANUAL. By a search on 2026-12-25 it was kept by 2 of the 89 arcs since B2000, and no arc on the closed histories names a frame's card.
++
++**What it cannot see.** Whether a label is right, and an arc that opens a frame and says it does not. That is the hostile reader's.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index c85cf42c5..b0c615b98 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -164,6 +164,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310j THE LABELS AND THE FRAME'S CARD, ASKED BY A GATE (P-407, P-885; the author's ruling of 2026-10-29) (2026-12-25)”
+ - “S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
+ - “S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
+ - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
+@@ -171,7 +172,6 @@
+ - “S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)”
+ - “S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)”
+ - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
+-- “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index d2b89414c..3882e90f7 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1638 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1639 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2042,6 +2042,7 @@
+ - — `queue_small_record.py`
+ - — `test_absence_sweep_m162.py`
+ - — `test_asked_and_in_m169.py`
++- — `test_claim_labels.py`
+ - — `test_documents_read.py`
+ - — `test_ignored_reach_m162.py`
+ - — `test_landing_tests_m158.py`
+diff --git a/scripts/checks/claim_labels.py b/scripts/checks/claim_labels.py
+new file mode 100644
+index 000000000..4b22f8d00
+--- /dev/null
++++ b/scripts/checks/claim_labels.py
+@@ -0,0 +1,97 @@
++"""The author's ruling of 2026-10-29 (WORKING_RULES, items 1 and 4; register rows P-407, P-885), asked of the verdict files from arc B%d on.
++
++`labels`: a list; each entry is one thing the arc says, with its label, its scope and its evidence:
++    {"label": "FORCED", "of": "the number of copies", "scope": "within frame E", "by": "B2085", "for": "any comparable object"}
++  FORCED (with `for`: "any comparable object" or "this object"), ADMITTED, CHOSEN, FITTED; for a negative EXCLUDED (by an argument) or
++  NOT FOUND (a declared search's null); RECORD, alone, for a review or a process arc that says nothing about the object.
++`opens_frame`: true or false. An arc that opens a frame has a CARD.md with the five parts of the ruling, committed before its FINDINGS.md.
++
++    python3 scripts/checks/claim_labels.py          the count of labels over the arcs that carry them
++"""
++import collections
++import json
++import pathlib
++import re
++import subprocess
++
++ROOT = pathlib.Path(__file__).resolve().parents[2]
++FROM = 2089
++__doc__ = __doc__ % FROM
++LABELS = ("FORCED", "ADMITTED", "CHOSEN", "FITTED", "EXCLUDED", "NOT FOUND", "RECORD")
++FOR = ("any comparable object", "this object")
++PARTS = {"the continuous configurations": r"continuous", "the discrete choices": r"discrete", "the outputs": r"outputs?",
++         "the conditions": r"conditions?", "the null": r"null"}
++
++
++def label_problems(d):
++    """what is wrong with one verdict file's labels"""
++    arc, got = d.get("id", "?"), d.get("labels")
++    if not isinstance(got, list) or not got:
++        return ["%s: no `labels`: each claim says FORCED, ADMITTED, CHOSEN or FITTED" % arc]
++    bad, names = [], [x.get("label") if isinstance(x, dict) else None for x in got]
++    for x, name in zip(got, names):
++        if name not in LABELS:
++            bad.append("%s: %r is none of the labels" % (arc, name))
++            continue
++        if name == "RECORD":
++            continue
++        missing = [k for k in ("of", "scope", "by") if not str(x.get(k) or "").strip()]
++        if missing:
++            bad.append("%s: %s without %s" % (arc, name, ", ".join(missing)))
++        if name == "FORCED" and x.get("for") not in FOR:
++            bad.append("%s: FORCED does not say for what (`for`: %s)" % (arc, " or ".join(FOR)))
++    if "RECORD" in names and len(names) > 1:
++        bad.append("%s: RECORD stands beside another label" % arc)
++    verdict = str(d.get("verdict", ""))
++    if verdict.startswith("NEGATIVE") and not {"EXCLUDED", "NOT FOUND"} & set(names):
++        bad.append("%s: a NEGATIVE says EXCLUDED or NOT FOUND" % arc)
++    return bad
++
++
++def _first(root, path):
++    r = subprocess.run(["git", "-C", str(root), "log", "--diff-filter=A", "--format=%H", "--", path], capture_output=True, text=True, timeout=60)
++    return (r.stdout.split() or [None])[-1]
++
++
++def frame_problems(d, folder, root):
++    """what is wrong with an arc's word on its frame"""
++    arc, says = d.get("id", "?"), d.get("opens_frame")
++    if says not in (True, False):
++        return ["%s: `opens_frame` is not said (true or false)" % arc]
++    if not says:
++        return []
++    card = folder / "CARD.md"
++    if not card.is_file():
++        return ["%s opens a frame and has no CARD.md" % arc]
++    heads = "\n".join(re.findall(r"^#+ .*$", card.read_text(encoding="utf-8"), re.M))
++    bad = ["%s: the frame's card has no heading for %s" % (arc, name) for name, pat in PARTS.items() if not re.search(r"\b%s\b" % pat, heads, re.I)]
++    rel = folder.relative_to(root).as_posix()
++    c, f = _first(root, rel + "/CARD.md"), _first(root, rel + "/FINDINGS.md")
++    if f and (not c or c == f or subprocess.run(["git", "-C", str(root), "merge-base", "--is-ancestor", c, f], capture_output=True).returncode != 0):
++        bad.append("%s: the frame's card was not committed before its FINDINGS.md" % arc)
++    return bad
++
++
++def read(root=ROOT, since=FROM):
++    """[(verdict file's content, folder)] of the arcs from `since` on"""
++    out = []
++    for f in sorted(pathlib.Path(root).glob("frontier/B*/arc_verdict.json")):
++        m = re.match(r"B(\d+)", f.parent.name)
++        if m and int(m.group(1)) >= since:
++            out.append((json.loads(f.read_text(encoding="utf-8")), f.parent))
++    return out
++
++
++def problems(root=ROOT, since=FROM):
++    """(what is wrong, how many arcs were read, the count of labels)"""
++    bad, count, arcs = [], collections.Counter(), read(root, since)
++    for d, folder in arcs:
++        bad += label_problems(d) + frame_problems(d, folder, pathlib.Path(root))
++        count.update(x["label"] for x in d.get("labels") or [] if isinstance(x, dict) and x.get("label") in LABELS)
++    return bad, len(arcs), count
++
++
++if __name__ == "__main__":
++    bad, n, count = problems()
++    print("%d arc(s) from B%d on: %s" % (n, FROM, ", ".join("%s %d" % kv for kv in count.most_common()) or "no label yet"))
++    print("\n".join(bad))
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index ba1759e03..63c289d43 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -4049,6 +4049,21 @@
+     return True, "ok (every verdict file passes %s's checks)" % VERDICT_SCHEMA_TEST
+ 
+ 
++def gate_claim_labels(root=None, since=None):
++    """the author's ruling of 2026-10-29, items 1 and 4: each claim says whether it is FORCED, ADMITTED, CHOSEN or FITTED, and an arc that opens a
++    frame had its card first. By hand for eight weeks it was kept by 2 of the last 89 arcs (scripts/checks/claim_labels.py)"""
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("claim_labels_for_the_gate", os.path.join(ROOT, "scripts", "checks", "claim_labels.py"))
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    since = since or m.FROM
++    bad, n, count = m.problems(root or ROOT, since)
++    if bad:
++        return False, "%d fault(s): " % len(bad) + "; ".join(bad[:5])
++    return True, "ok (%d arc(s) from B%d on, labels: %s)" % (n, since, ", ".join("%s %d" % kv for kv in count.most_common()) or "none yet")
++
++
+ QUEUE_SCHEMA = "scripts/queue/queue_schema.py"
+ 
+ 
+@@ -4226,6 +4241,7 @@
+     "selection-family": gate_selection_family,
+     "public-face": gate_public_face,
+     "seal-published": gate_seal_published,           # 2026-12-25: the hash of a sealed text stands on main before the text
++    "claim-labels": gate_claim_labels,               # the author's ruling of 2026-10-29, items 1 and 4, by a gate since 2026-12-25
+     "documents-read": gate_documents_read,           # the author's ruling of 2026-12-25: step 7, for Review 100 and every tenth after it
+     "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in
+ }
+@@ -4238,7 +4254,7 @@
+     "arrival-phrases", "tracked-deps", "tracked-forbidden"})
+ READS_HISTORY = frozenset({                       # reads commits before HEAD, or other seats' branches
+     "append-only", "artifact-hashes", "attribution", "closure-generated", "harvest-debt", "lead-debt",
+-    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "seal-immutable", "seal-published", "seal-order-unshown", "views-fresh",
++    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "claim-labels", "seal-immutable", "seal-published", "seal-order-unshown", "views-fresh",
+     "views-generated",                            # the four debt gates: the commit's day, and that time has not run backwards
+     "chain-locks", "identification-register", "law-map-provenance", "retraction-sweep", "test-vacuity",      # nothing leaves a ledger: what a page has held since NOTHING_LEAVES_FROM
+     "gate-controls",                              # the same rule for the register of controls (series 3, PV16)
+diff --git a/tests/GATE_CONTROLS.json b/tests/GATE_CONTROLS.json
+index f85857355..64aa1e157 100644
+--- a/tests/GATE_CONTROLS.json
++++ b/tests/GATE_CONTROLS.json
+@@ -37,6 +37,7 @@
+  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
+  "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
+  "seal-published": "tests/test_seals_of_today.py::test_a_hash_that_comes_with_its_text_is_refused",
++ "claim-labels": "tests/test_claim_labels.py::test_the_gate_refuses_a_claim_without_a_label",
+  "documents-read": "tests/test_documents_read.py::test_the_gate_refuses_review_101_without_the_reading",
+  "asked-and-in": "tests/test_asked_and_in_m169.py::test_the_gate_refuses_the_four_rows_as_they_stood",
+  "lock-own-modules": "tests/test_lock_own_modules.py::test_the_gate_and_the_command_fail_on_it",
+diff --git a/tests/test_claim_labels.py b/tests/test_claim_labels.py
+new file mode 100644
+index 000000000..54c1f486a
+--- /dev/null
++++ b/tests/test_claim_labels.py
+@@ -0,0 +1,102 @@
++"""The author's ruling of 2026-10-29, items 1 and 4, by the gate `claim-labels` (register rows P-407, P-885)."""
++import importlib.util
++import json
++import pathlib
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.dont_write_bytecode = True
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++C = _load("claim_labels_under_test", "scripts/checks/claim_labels.py")
++G = _load("gates_for_claim_labels", "scripts/gates/gates.py")
++GOOD = {"label": "FORCED", "of": "the number of copies", "scope": "within frame E", "by": "B2085", "for": "any comparable object"}
++CARD = "# The frame's card\n## The continuous configurations\n## The discrete choices\n## The outputs\n## The conditions\n## The null\n"
++
++
++@pytest.fixture
++def repo(tmp_path):
++    folder = tmp_path / "frontier/B9001_a_planted_arc"
++    folder.mkdir(parents=True)
++    git = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=tmp_path, check=True, capture_output=True)
++    git("init", "-q", "-b", "main")
++
++    def commit(**files):
++        for name, text in files.items():
++            name = {"card": "CARD.md", "findings": "FINDINGS.md", "verdict": "arc_verdict.json"}[name]
++            (folder / name).write_text(text if isinstance(text, str) else json.dumps(text))
++        git("add", "-A")
++        git("commit", "-qm", "x")
++    commit.root = tmp_path
++    return commit
++
++
++def V(**k):
++    return {"id": "B9001", "verdict": "PROVED", "labels": [GOOD], "opens_frame": False, **k}
++
++
++def test_the_gate_refuses_a_claim_without_a_label(repo):
++    repo(verdict=V(), findings="f\n")
++    ok, said = G.gate_claim_labels(repo.root, 9001)
++    assert ok is True and "1 arc(s)" in said and "FORCED 1" in said
++    bare = V()
++    del bare["labels"]
++    repo(verdict=bare)
++    ok, said = G.gate_claim_labels(repo.root, 9001)
++    assert ok is False and "B9001: no `labels`" in said
++
++
++@pytest.mark.parametrize("labels, verdict, word", [
++    ([], "PROVED", "no `labels`"),
++    ([{**GOOD, "label": "LIKELY"}], "PROVED", "none of the labels"),
++    ([{**GOOD, "scope": " "}], "PROVED", "FORCED without scope"),
++    ([{k: v for k, v in GOOD.items() if k != "by"}], "PROVED", "FORCED without by"),
++    ([{k: v for k, v in GOOD.items() if k != "for"}], "PROVED", "does not say for what"),
++    ([GOOD], "NEGATIVE", "says EXCLUDED or NOT FOUND"),
++    ([GOOD, {"label": "RECORD"}], "PROVED", "RECORD stands beside another label"),
++])
++def test_what_a_label_must_have(labels, verdict, word):
++    bad = C.label_problems(V(labels=labels, verdict=verdict))
++    assert len(bad) == 1 and word in bad[0], bad
++
++
++def test_what_passes():
++    for labels, verdict in (([{"label": "RECORD"}], "PROVED"), ([{"label": "CHOSEN", "of": "x", "scope": "y", "by": "B1"}], "PROVED"),
++                            ([{"label": "NOT FOUND", "of": "x", "scope": "y", "by": "B1"}], "NEGATIVE")):
++        assert C.label_problems(V(labels=labels, verdict=verdict)) == []
++
++
++def test_a_frame_has_its_card_before_its_findings(repo):
++    folder = repo.root / "frontier/B9001_a_planted_arc"
++    said = lambda: C.frame_problems(json.loads((folder / "arc_verdict.json").read_text()), folder, repo.root)
++    repo(verdict=V(opens_frame=None))
++    assert "is not said" in said()[0]
++    repo(verdict=V(opens_frame=True))
++    assert "has no CARD.md" in said()[0]
++    repo(card=CARD.replace("## The null\n", ""))
++    assert len(said()) == 1 and "no heading for the null" in said()[0]
++    repo(card=CARD)
++    repo(findings="f\n")
++    assert said() == []
++
++
++def test_a_card_that_comes_with_the_findings_is_refused(repo):
++    repo(verdict=V(opens_frame=True), card=CARD, findings="f\n")
++    ok, said = G.gate_claim_labels(repo.root, 9001)
++    assert ok is False and "was not committed before its FINDINGS.md" in said
++
++
++def test_the_record_passes_and_the_rule_is_written_where_an_arc_is_banked():
++    ok, said = G.gate_claim_labels()
++    assert ok, said
++    assert "`opens_frame`" in (ROOT / "docs/BANKING_PROTOCOL.md").read_text() and "`claim-labels`" in (ROOT / "WORKING_RULES.md").read_text()
+-- 
+2.43.0
+

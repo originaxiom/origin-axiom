@@ -29,4 +29,4 @@
 
 **Bring back three,** each by something that fails and not by a sentence: the label (a field in the verdict file, asked from the next arc on), the frame card (asked of an arc that opens a frame), and the class of each document (a gate; it also ends the unmarked old pages). **Put into the review template** the slow tests and the count of looks. **Glossary and figures:** a warning, not a refusal. **Strike** the lifecycle field and the codeberg line.
 
-The first of these I can build after the two patches here. Say if you want another order.
+**The first two are built: patch 0003** (on 0002; tree `69e33d9301abfd52e7abc6bbb829850ae830311e`), the gate `claim-labels`. From B2089 on a verdict file has `labels` and `opens_frame`; the form stands at the head of `scripts/checks/claim_labels.py`. *If B2089 lands before the patch, set FROM to the next arc.* The marks on the documents come next, after your word on the rooms.
