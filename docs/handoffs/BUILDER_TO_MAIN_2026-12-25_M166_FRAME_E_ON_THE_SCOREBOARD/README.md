@@ -29,4 +29,4 @@ Cards can name E01 to E14. The closure map holds the frame as one entry, E:FRAME
 
 - On this head: 25 of its own and 107 of the files that read the board or the map, B2074's among them: they pass.
 - This landing's, on `b0b1ebe59` with M165: 163 of 176 ran in 11 minutes. One was red, B2074's `-0.0`, which you have since taken away.
-- The thirteen longest passed on the first version, and are running again on this one.
+- The thirteen longest pass, on `b0b1ebe59` with M165 and the same code.
