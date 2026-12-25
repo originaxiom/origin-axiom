@@ -1,0 +1,72 @@
+
+==============================================================================
+[M138-1] Half-turn identities, framing, braid components upstairs vs downstairs, and axis
+==============================================================================
+  Free-group identity: e = (b a) h => e^2 = ('baBA', 0) == l^-1 = ('baBA', 0)  [EXACT]
+  3 braid-strand meridians x1=h, x2=h a, x3=h b: all order 2; (x3 x2 x1)^2 = ('BabA', 0) (conj to l)
+
+  Braid strand component count UPSTAIRS (N_or/<h> = S^3) vs DOWNSTAIRS (N_closed/<h> = S^3/<T>):
+  Run        | tr(H) | exp(H^2) | Upstairs (H^2)   | Downstairs (H)   | l-conj u check
+  ------------------------------------------------------------------------------
+  LP         |     1 |        0 | [3]              | [3]              | u='a'
+  LLP        |     2 |        0 | [1, 1, 1]        | [1, 2]           | u='aa'
+  LLLP       |     3 |        0 | [3]              | [3]              | u='aaa'
+  LPLPLP     |     4 |        0 | [1, 1, 1]        | [1, 1, 1]        | long u
+  LLPLPLP    |     6 |        0 | [1, 1, 1]        | [1, 2]           | long u
+  LLLLP      |     4 |        0 | [1, 1, 1]        | [1, 2]           | u='aaaa'
+  P          |     0 |        0 | [1, 1, 1]        | [1, 2]           | u=''
+
+  Action of T' pushed down to underlying S^3 (w = z^n) near an order-n braid axis:
+    For all n = 1..5: (e^{i pi/n})^n = -1.000000 => T'(theta, w) = (-theta, -w) on S^3
+    => pure inversion (-1,-1,-1) at 2 isolated points on the axis; axis folded to order-n arc [p1, p2]!
+
+==============================================================================
+[M138-2] Exhaustive verification of Theorem (P-914), counts, and nu^c singlet catch
+==============================================================================
+  Exhaustive check of T alone (S = I_5) and (S, T) pairs:
+  n  | T pass/tot  | T: nu^c=+1/0/-1   | (S,T) pass/tot | (S,T): nu^c=+1/0/-1  
+  ----------------------------------------------------------------------------
+   1 |  1 / 3      |  1 /  0 /  0      |   5 / 14       |   5 /   0 /   0      
+   2 |  1 / 14     |  1 /  0 /  0      |   9 / 99       |   9 /   0 /   0      
+   3 |  8 / 42     |  8 /  0 /  0      |  94 / 364      |  90 /   4 /   0      
+       -> (S,T) with nu^c=0 (only 15 states!): [((1, 2), (-1, 1), (-1, 1), (-1, 1), (-1, 1)), ((1, 2), (-1, 4), (-1, 4), (-1, 4), (-1, 4))]
+   4 |  7 / 99     |  3 /  0 /  4      | 149 / 969      | 101 /  32 /  16      
+       -> T with nu^c=-1 (OPPOSITE-HANDED nu^c!!): [(1, 1, 1, 1, 4), (3, 3, 3, 3, 4), (4, 5, 5, 5, 5)]
+       -> (S,T) with nu^c=0 (only 15 states!): [((1, 1), (1, 1), (1, 1), (-1, 0), (-1, 5)), ((1, 1), (1, 1), (1, 1), (-1, 1), (-1, 4))]
+       -> (S,T) with nu^c=-1 (OPPOSITE-HANDED nu^c!!): [((1, 1), (1, 1), (1, 1), (1, 1), (1, 4)), ((1, 1), (1, 1), (1, 4), (-1, 1), (-1, 1))]
+   5 | 38 / 201    | 30 /  4 /  4      |    (skipped)   |       (skipped)      
+       -> T with nu^c=0 (only 15 states, NO nu^c!): [(2, 2, 2, 2, 2), (4, 4, 4, 4, 4), (6, 6, 6, 6, 6)]
+       -> T with nu^c=-1 (OPPOSITE-HANDED nu^c!!): [(1, 5, 8, 8, 8), (2, 2, 2, 5, 9), (3, 4, 4, 4, 5)]
+   6 | 32 / 364    | 20 /  4 /  8      |    (skipped)   |       (skipped)      
+       -> T with nu^c=0 (only 15 states, NO nu^c!): [(1, 1, 1, 1, 8), (4, 5, 5, 5, 5), (4, 11, 11, 11, 11)]
+       -> T with nu^c=-1 (OPPOSITE-HANDED nu^c!!): [(1, 1, 1, 3, 6), (1, 1, 6, 8, 8), (3, 5, 5, 5, 6)]
+
+  All 5 passing (S, T) pairs at n = 1 (no axis):
+    (S,T) = ((1, 0), (1, 0), (1, 0), (1, 0), (1, 0))  => split [5], unbroken forces = 24, charged pairs = [(1, 0)]
+    (S,T) = ((1, 0), (1, 0), (1, 0), (-1, 0), (-1, 0))  => split [3, 2], unbroken forces = 12, charged pairs = [(-1, 0), (1, 0)]
+    (S,T) = ((1, 0), (1, 0), (1, 0), (-1, 1), (-1, 1))  => split [3, 2], unbroken forces = 12, charged pairs = [(-1, 1), (1, 0)]
+    (S,T) = ((1, 0), (-1, 0), (-1, 0), (-1, 0), (-1, 0))  => split [4, 1], unbroken forces = 16, charged pairs = [(-1, 0), (1, 0)]
+    (S,T) = ((1, 0), (-1, 1), (-1, 1), (-1, 1), (-1, 1))  => split [4, 1], unbroken forces = 16, charged pairs = [(-1, 1), (1, 0)]
+
+==============================================================================
+[M138-3] Section 3: Permutation on F_5 vs Weil representation of odd runs & h
+==============================================================================
+  Permutation r (j -> 2j mod 5): det = -1.0
+    eigenvalues of P_r (in U(5))  : [-1.+0.j -0.-1.j  0.+1.j  1.+0.j  1.+0.j]
+    eigenvalues of -P_r (in SU(5)): [-1.+0.j -1.+0.j -0.-1.j  0.+1.j  1.+0.j]
+    NOTE: In BOTH P_r and (-P_r) (and with any 5th root zeta_5^k), {+1, -1} (or {z, -z}) appear!
+  Square P_h = P_r^2 (j -> -j mod 5): det = +1.0, evals = [ 1.  1.  1. -1. -1.]  (3+2!)
+
+  Exact SL(2, F_5) Weil rep W(H_ext) (3_even (+) 2_odd, W_ext(H)^2 == W(H^2) exactly):
+    LP      W_ext (W^2=W(H^2)): ord=20, T_ok=False, (S,T)_ok=False, mults=[1, 1, 1, 1, 1], dim=4
+    LP      W(3H) (in SL2)    : ord=10, T_ok=False, (S,T)_ok=True , mults=[1, 1, 1, 1, 1], dim=4
+    LLP     W_ext (W^2=W(H^2)): ord=60, T_ok=False, (S,T)_ok=False, mults=[1, 1, 1, 1, 1], dim=4
+    LLP     W(3H) (in SL2)    : ord=6 , T_ok=False, (S,T)_ok=True , mults=[1, 1, 1, 1, 1], dim=4
+    LLLP    W_ext (W^2=W(H^2)): ord=60, T_ok=False, (S,T)_ok=False, mults=[1, 1, 1, 1, 1], dim=4
+    LLLP    W(3H) (in SL2)    : ord=3 , T_ok=True , (S,T)_ok=True , mults=[2, 2, 1], dim=8
+    LPLPLP  W_ext (W^2=W(H^2)): ord=20, T_ok=False, (S,T)_ok=False, mults=[1, 1, 1, 1, 1], dim=4
+    LPLPLP  W(3H) (in SL2)    : ord=5 , T_ok=True , (S,T)_ok=True , mults=[2, 2, 1], dim=8
+    LLPLPLP W_ext (W^2=W(H^2)): ord=20, T_ok=False, (S,T)_ok=False, mults=[1, 1, 1, 1, 1], dim=4
+    LLPLPLP W(3H) (in SL2)    : ord=10, T_ok=False, (S,T)_ok=True , mults=[1, 1, 1, 1, 1], dim=4
+
+ALL M138 INDEPENDENT VERIFICATIONS COMPLETE.
