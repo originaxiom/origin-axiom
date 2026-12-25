@@ -1,0 +1,831 @@
+{
+  "card": "M123",
+  "scope": "0 of 19 (blind, data-free)",
+  "census_and_fox": {
+    "max_N_census": 11,
+    "max_N_fox": 9,
+    "total_histories_census": 218,
+    "by_N": {
+      "1": {
+        "total_cyclic": 1,
+        "has_placeless_3_2": 0,
+        "no_placeless_3_2": 1,
+        "has_order3_higgs": 0,
+        "has_order2_wrong_higgs": 0,
+        "hyperbolic_total": 0,
+        "hyperbolic_placeless_3_2": 0,
+        "hyperbolic_order3_higgs": 0
+      },
+      "2": {
+        "total_cyclic": 1,
+        "has_placeless_3_2": 1,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 0,
+        "has_order2_wrong_higgs": 1,
+        "hyperbolic_total": 0,
+        "hyperbolic_placeless_3_2": 0,
+        "hyperbolic_order3_higgs": 0
+      },
+      "3": {
+        "total_cyclic": 2,
+        "has_placeless_3_2": 2,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 1,
+        "has_order2_wrong_higgs": 1,
+        "hyperbolic_total": 0,
+        "hyperbolic_placeless_3_2": 0,
+        "hyperbolic_order3_higgs": 0
+      },
+      "4": {
+        "total_cyclic": 2,
+        "has_placeless_3_2": 2,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 1,
+        "has_order2_wrong_higgs": 2,
+        "hyperbolic_total": 0,
+        "hyperbolic_placeless_3_2": 0,
+        "hyperbolic_order3_higgs": 0
+      },
+      "5": {
+        "total_cyclic": 4,
+        "has_placeless_3_2": 3,
+        "no_placeless_3_2": 1,
+        "has_order3_higgs": 1,
+        "has_order2_wrong_higgs": 1,
+        "hyperbolic_total": 1,
+        "hyperbolic_placeless_3_2": 1,
+        "hyperbolic_order3_higgs": 0
+      },
+      "6": {
+        "total_cyclic": 6,
+        "has_placeless_3_2": 6,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 3,
+        "has_order2_wrong_higgs": 6,
+        "hyperbolic_total": 2,
+        "hyperbolic_placeless_3_2": 2,
+        "hyperbolic_order3_higgs": 0
+      },
+      "7": {
+        "total_cyclic": 10,
+        "has_placeless_3_2": 10,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 5,
+        "has_order2_wrong_higgs": 3,
+        "hyperbolic_total": 5,
+        "hyperbolic_placeless_3_2": 5,
+        "hyperbolic_order3_higgs": 2
+      },
+      "8": {
+        "total_cyclic": 16,
+        "has_placeless_3_2": 16,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 7,
+        "has_order2_wrong_higgs": 16,
+        "hyperbolic_total": 10,
+        "hyperbolic_placeless_3_2": 10,
+        "hyperbolic_order3_higgs": 5
+      },
+      "9": {
+        "total_cyclic": 30,
+        "has_placeless_3_2": 30,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 15,
+        "has_order2_wrong_higgs": 11,
+        "hyperbolic_total": 23,
+        "hyperbolic_placeless_3_2": 23,
+        "hyperbolic_order3_higgs": 10
+      },
+      "10": {
+        "total_cyclic": 52,
+        "has_placeless_3_2": 52,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 27,
+        "has_order2_wrong_higgs": 52,
+        "hyperbolic_total": 44,
+        "hyperbolic_placeless_3_2": 44,
+        "hyperbolic_order3_higgs": 22
+      },
+      "11": {
+        "total_cyclic": 94,
+        "has_placeless_3_2": 94,
+        "no_placeless_3_2": 0,
+        "has_order3_higgs": 45,
+        "has_order2_wrong_higgs": 31,
+        "hyperbolic_total": 85,
+        "hyperbolic_placeless_3_2": 85,
+        "hyperbolic_order3_higgs": 42
+      }
+    },
+    "histories_with_NO_placeless_3_2_split": [
+      {
+        "comp": [
+          1
+        ],
+        "N": 1,
+        "trace": 1,
+        "snf": [
+          1,
+          1
+        ]
+      },
+      {
+        "comp": [
+          5
+        ],
+        "N": 5,
+        "trace": 5,
+        "snf": [
+          1,
+          5
+        ]
+      }
+    ],
+    "first_hyperbolic_with_placeless_3_2": [
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "N": 5,
+        "trace": 11,
+        "snf": [
+          1,
+          11
+        ],
+        "n_splits": 10
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "N": 6,
+        "trace": 16,
+        "snf": [
+          1,
+          16
+        ],
+        "n_splits": 15
+      },
+      {
+        "comp": [
+          2,
+          2,
+          2
+        ],
+        "N": 6,
+        "trace": 14,
+        "snf": [
+          1,
+          14
+        ],
+        "n_splits": 13
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "N": 7,
+        "trace": 29,
+        "snf": [
+          1,
+          29
+        ],
+        "n_splits": 28
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "N": 7,
+        "trace": 21,
+        "snf": [
+          1,
+          21
+        ],
+        "n_splits": 20
+      }
+    ],
+    "first_hyperbolic_with_order3_higgs": [
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "N": 7,
+        "trace": 21,
+        "snf": [
+          1,
+          21
+        ]
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "N": 7,
+        "trace": 24,
+        "snf": [
+          2,
+          12
+        ]
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "N": 8,
+        "trace": 42,
+        "snf": [
+          1,
+          42
+        ]
+      },
+      {
+        "comp": [
+          1,
+          1,
+          2,
+          1,
+          3
+        ],
+        "N": 8,
+        "trace": 30,
+        "snf": [
+          1,
+          30
+        ]
+      },
+      {
+        "comp": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "N": 8,
+        "trace": 36,
+        "snf": [
+          1,
+          36
+        ]
+      }
+    ],
+    "bijection_mismatches_N_le_9": 0,
+    "fox_verification_N_le_9": {
+      "total_H_chi_pairs_checked": 1899,
+      "max_det_J_minus_neg1_err": 1.2789769243681803e-13,
+      "max_nontrivial_eig_from_pm1_err": 1.8367484445119199e-13,
+      "nonzero_b1_count": 0
+    },
+    "histories_N_le_6_table": [
+      {
+        "comp": [
+          1
+        ],
+        "N": 1,
+        "trace": 1,
+        "snf": [
+          1,
+          1
+        ],
+        "has_placeless_3_2": false,
+        "n_splits": 0,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": false,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          2
+        ],
+        "N": 2,
+        "trace": 2,
+        "snf": [
+          1,
+          2
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 1,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1
+        ],
+        "N": 3,
+        "trace": 4,
+        "snf": [
+          2,
+          2
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 3,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          3
+        ],
+        "N": 3,
+        "trace": 3,
+        "snf": [
+          1,
+          3
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 2,
+        "has_order3_higgs": true,
+        "has_order2_wrong_higgs": false,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          1,
+          1,
+          2
+        ],
+        "N": 4,
+        "trace": 6,
+        "snf": [
+          1,
+          6
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 5,
+        "has_order3_higgs": true,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          4
+        ],
+        "N": 4,
+        "trace": 4,
+        "snf": [
+          1,
+          4
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 3,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "N": 5,
+        "trace": 11,
+        "snf": [
+          1,
+          11
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 10,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": false,
+        "is_hyperbolic": true
+      },
+      {
+        "comp": [
+          1,
+          1,
+          3
+        ],
+        "N": 5,
+        "trace": 8,
+        "snf": [
+          2,
+          4
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 7,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          1,
+          2,
+          2
+        ],
+        "N": 5,
+        "trace": 9,
+        "snf": [
+          1,
+          9
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 8,
+        "has_order3_higgs": true,
+        "has_order2_wrong_higgs": false,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          5
+        ],
+        "N": 5,
+        "trace": 5,
+        "snf": [
+          1,
+          5
+        ],
+        "has_placeless_3_2": false,
+        "n_splits": 0,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": false,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "N": 6,
+        "trace": 16,
+        "snf": [
+          1,
+          16
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 15,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": true
+      },
+      {
+        "comp": [
+          1,
+          1,
+          4
+        ],
+        "N": 6,
+        "trace": 10,
+        "snf": [
+          1,
+          10
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 5,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          1,
+          2,
+          3
+        ],
+        "N": 6,
+        "trace": 12,
+        "snf": [
+          1,
+          12
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 11,
+        "has_order3_higgs": true,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          1,
+          3,
+          2
+        ],
+        "N": 6,
+        "trace": 12,
+        "snf": [
+          1,
+          12
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 11,
+        "has_order3_higgs": true,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      },
+      {
+        "comp": [
+          2,
+          2,
+          2
+        ],
+        "N": 6,
+        "trace": 14,
+        "snf": [
+          1,
+          14
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 13,
+        "has_order3_higgs": false,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": true
+      },
+      {
+        "comp": [
+          6
+        ],
+        "N": 6,
+        "trace": 6,
+        "snf": [
+          1,
+          6
+        ],
+        "has_placeless_3_2": true,
+        "n_splits": 5,
+        "has_order3_higgs": true,
+        "has_order2_wrong_higgs": true,
+        "is_hyperbolic": false
+      }
+    ]
+  },
+  "sm_multiplet_degrees_by_order": [
+    {
+      "ord_eta": 2,
+      "fermion_form_degrees": {
+        "nu_c": 0,
+        "Q": 2,
+        "u_c": 0,
+        "e_c": 0,
+        "d_c": 0,
+        "L": 2
+      },
+      "higgs_0form_standing_3_2": [
+        1,
+        0
+      ],
+      "higgs_1form_standing_3_2": [
+        0,
+        0
+      ]
+    },
+    {
+      "ord_eta": 3,
+      "fermion_form_degrees": {
+        "nu_c": 0,
+        "Q": 2,
+        "u_c": 2,
+        "e_c": 0,
+        "d_c": 2,
+        "L": 0
+      },
+      "higgs_0form_standing_3_2": [
+        0,
+        1
+      ],
+      "higgs_1form_standing_3_2": [
+        0,
+        0
+      ]
+    },
+    {
+      "ord_eta": 4,
+      "fermion_form_degrees": {
+        "nu_c": 0,
+        "Q": 2,
+        "u_c": 0,
+        "e_c": 2,
+        "d_c": 2,
+        "L": 2
+      },
+      "higgs_0form_standing_3_2": [
+        0,
+        0
+      ],
+      "higgs_1form_standing_3_2": [
+        0,
+        0
+      ]
+    },
+    {
+      "ord_eta": 6,
+      "fermion_form_degrees": {
+        "nu_c": 0,
+        "Q": 2,
+        "u_c": 2,
+        "e_c": 0,
+        "d_c": 2,
+        "L": 2
+      },
+      "higgs_0form_standing_3_2": [
+        0,
+        0
+      ],
+      "higgs_1form_standing_3_2": [
+        0,
+        0
+      ]
+    },
+    {
+      "ord_eta": 7,
+      "fermion_form_degrees": {
+        "nu_c": 0,
+        "Q": 2,
+        "u_c": 2,
+        "e_c": 2,
+        "d_c": 2,
+        "L": 2
+      },
+      "higgs_0form_standing_3_2": [
+        0,
+        0
+      ],
+      "higgs_1form_standing_3_2": [
+        0,
+        0
+      ]
+    },
+    {
+      "ord_eta": 11,
+      "fermion_form_degrees": {
+        "nu_c": 0,
+        "Q": 2,
+        "u_c": 2,
+        "e_c": 2,
+        "d_c": 2,
+        "L": 2
+      },
+      "higgs_0form_standing_3_2": [
+        0,
+        0
+      ],
+      "higgs_1form_standing_3_2": [
+        0,
+        0
+      ]
+    },
+    {
+      "ord_eta": 15,
+      "fermion_form_degrees": {
+        "nu_c": 0,
+        "Q": 2,
+        "u_c": 2,
+        "e_c": 2,
+        "d_c": 2,
+        "L": 2
+      },
+      "higgs_0form_standing_3_2": [
+        0,
+        0
+      ],
+      "higgs_1form_standing_3_2": [
+        0,
+        0
+      ]
+    }
+  ],
+  "flat_LP3_twisted_TX": {
+    "chi=(+1,+1)": {
+      "betti_p0_p1_p2_p3": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "n_L": 0,
+      "n_R": 3,
+      "net_hand": -3
+    },
+    "chi=(+1,-1)": {
+      "betti_p0_p1_p2_p3": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "n_L": 0,
+      "n_R": 3,
+      "net_hand": -3
+    },
+    "chi=(-1,+1)": {
+      "betti_p0_p1_p2_p3": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "n_L": 0,
+      "n_R": 3,
+      "net_hand": -3
+    },
+    "chi=(-1,-1)": {
+      "betti_p0_p1_p2_p3": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "n_L": 0,
+      "n_R": 3,
+      "net_hand": -3
+    }
+  },
+  "anomaly_localization": {
+    "tau_I5_A_Y3": 0,
+    "tau_I5_A_SU3_cub": 0,
+    "tau_32_A_Y3": -96,
+    "tau_32_A_SU3_cub": 24,
+    "D8_localized_c5_identity_err": 1.4210854715202004e-14,
+    "D8_localized_single_trace_TrF5_coeff": -0.1
+  },
+  "counts_of_19": {
+    "rank_local_gauge_terms": 1,
+    "fixed_local_gauge_relations": 2,
+    "M_nonlocal_wilson_gauge": [
+      [
+        0.9999999999999998,
+        0.9999999999999998,
+        0.9999999999999998
+      ],
+      [
+        -0.5000000000000003,
+        0.9999999999999998,
+        0.3999999999999997
+      ],
+      [
+        0.0,
+        0.0,
+        3.6000000000000005
+      ]
+    ],
+    "rank_nonlocal_wilson_gauge": 3,
+    "fixed_nonlocal_gauge_relations": 0,
+    "rank_ewsb_HdagF2H_gauge": 3,
+    "rank_yd_ye_with_p0_localized_per_entry": 2,
+    "counts_of_19": {
+      "every_local_term_before_EWSB_no_Wilson_loops": {
+        "before_running": 2,
+        "with_running": 1
+      },
+      "every_term_incl_nonlocal_Wilson_loops_or_EWSB": {
+        "before_running": 0,
+        "with_running": 0
+      },
+      "lowest_terms_3_free_copies_ord3": {
+        "before_running": 5,
+        "with_running": 4
+      },
+      "lowest_terms_3_waves_plus_B2084_11_inputs": {
+        "before_running": 13,
+        "with_running": 12
+      }
+    }
+  },
+  "plates": [
+    "m123_histories_by_split_and_higgs.plate-data.json",
+    "m123_ceiling_comparison_of_19.plate-data.json"
+  ]
+}

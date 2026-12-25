@@ -1,0 +1,79 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "fam3-v1-high-02",
+    "script": "relays/m123_split_no_place_feels/m123_split_no_place_feels.py",
+    "report": "relays/m123_split_no_place_feels/FINDINGS_M123.md"
+  },
+  "x": {
+    "label": "Setup (1=B2086 h, 2=Plain SU(5)+24, 3=M123 3 copies, 4=M123 3 waves+B2084)"
+  },
+  "y": {
+    "label": "Parameters of the 19 fixed (before running)"
+  },
+  "series": [
+    {
+      "name": "Every gauge-invariant term (incl. non-local Wilson loops)",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Every local term (bulk + points, before EWSB)",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Lowest terms alone (no extra strand/point terms)",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          13
+        ]
+      ]
+    }
+  ]
+}
