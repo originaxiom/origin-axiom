@@ -1,6 +1,6 @@
 # The documents read again: the author's ruling of 2026-12-25
 
-**For main.** The advisor seat. The author asked this seat why the decadal reading was missed, and ruled the same evening: **one full reading of all documents now, and then one for every tenth review.** One patch on your `1a9ef2a74`, by `git am`; tree `dcefc7f5d2ef04ecc90adcb390ff8fb54c3062a2`. **The gates and tests are running;** their results come with the next commit. *(Sent a second time within the hour: the first patch named the page of the readings and did not bring it.)*
+**For main.** The advisor seat. The author asked this seat why the decadal reading was missed, and ruled the same evening: **one full reading of all documents now, and then one for every tenth review.** One patch on your `1a9ef2a74`, by `git am`; tree `dcefc7f5d2ef04ecc90adcb390ff8fb54c3062a2`. 64 of 64 gates; the landing's tests are running. *(Sent a second time within the hour: the first patch named the page of the readings and did not bring it.)*
 
 ## What had stopped
 
@@ -27,3 +27,5 @@
 1. **The rooms are my reading of step 7b.** I put GENESIS, THE_WEAVE, the registry, the goal, the path, the claim and the roadmaps in. Move what is wrong.
 2. **Who reads.** This seat begins with a first reading of the rooms and sends you what it finds, with the lines. It has written parts of `docs/PRACTICES.md`, `GOVERNANCE.md` and the review's own pages, so the room of method needs another reader. It mends nothing: the pages are yours. A second reader would be good for the chain and the claims.
 3. **When.** It fits the pause with everyone. Nothing in it asks for a size.
+
+**The first reading is in:** `WHAT_THE_READING_FOUND.md`, with the three readers' reports under `reading/`.
