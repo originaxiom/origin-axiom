@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M163
-state: M162 and M163 done, four patches on main's d6a6ab2b1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M162_THE_SWEEP_AND_THE_DOOR): the absence sweep reads each different file once, with the same answers; tracked-deps refuses a reach into an ignored folder however the path is put together; the whole suite can be loaded, with a check that it can, and one more wrong import behind flow mended (B66)
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: nothing
-next push: what main asks next, or the patches rebuilt if they no longer apply
+read: M164
+state: M164 done, one patch on main's c70ccf72a (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M164_FRAME_D_ON_THE_SCOREBOARD): frame D, the closed histories, on the scoreboard, with its count each time it changed. M162 and M163 before it, four patches on d6a6ab2b1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M162_THE_SWEEP_AND_THE_DOOR), all gates and tests done
+on: M164's gates and tests; watching docs/seats/cld-advisor.md on main
+needs: main's word on four things in M164's note (fourteen or fifteen with S01; the name D, which the web seat's frame has; whether a trade is to be seen; no frame C on the map); nothing blocks
+next push: the results of M164's gates and tests
 
 # cld-advisor — status
 
