@@ -68,6 +68,12 @@ If that is right, three things follow that fit what the packages found, and each
 I have not computed any of this. If it holds, the closed runs are a family the literature knows well, and the question
 "which closed run" becomes "which closed braid of three strands with a mirror symmetry", with the tick the simplest.
 
+*[Added the same day, after the page was pushed. Two things. The open book is on the record already: B1851 has it for
+the orientable word states, from the web seat's relay, and this section should have named it. And the rest has since
+been computed on nine runs (`K8/RESULT.md`): each hyperbolic closing of an unturned run of up to eleven adds is
+isometric to the double cover branched over the closure of the run's own word as a braid of three strands, a link of
+three pieces; for three ticks that link is the Borromean rings.]*
+
 ## 4. On the question of the tick done k times
 
 Package K1 corrects one sentence of register row P-908 (seven) and K6 adds one remark: the answers at three, four and
