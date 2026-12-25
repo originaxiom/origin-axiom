@@ -1,0 +1,21 @@
+{
+  "card": "Q0268",
+  "card_commit": "1824eaea14a2d02ff013f945cb7758b3222f9a3a",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: the one fault I returned Q0153 for is mended, and all four parts reproduce in my own code (90 digits, Fourier expansion after reduction to F, direct lattice sums beside it). - E4, the mended part. Substituting gamma tau into m + n gamma tau gives (d m + b n) + (c m + a n) tau over c tau + d, so chi(d m + b n, c m + a n) is the right pullback. It holds below 1e-75 on 260 configurations: ten gamma, every line at p = 2, 3, 5, s = 2, 3. The card's 104 are the same test on four gamma. The old rule, my control, fails. - E1. The sublattice identities hold as algebra: on ell_j, m + n tau = p (m' + n (tau - j)/p), and on ell_inf the point is p tau; direct sums agree. The cusp ratios p - 1, -(1 - p^(1 - 2s)) and their sum -(1 - p^(2 - 2s)) give all the printed numbers. On P^1(F_5), L has orbits [1, 5] and fixes ell_inf, L R has [1, 5] and fixes ell_2. - E2. The ratio lies in [4182692867, 4182692868]/10^9 at i and in [-1255263740, -1255263739]/10^9 at 1/4 + 3i/2, so it is not constant. - E3. For all eight potentials i is a strict saddle (+, -) and rho a strict local minimum (+, +), by numerical Hessians at 90 digits. V_2(rho) = 0, as S T permutes the three lines at p = 2 in one cycle; V_3(rho), V_5(rho) > 0. On my own 72 points (36 interior, 36 on the arcs) and at i, F is above F(rho), and the gradient vanishes at none of the 72. Scope. For V_3 and V_5 the absence of other stationary points and the global minimum are statements about sampled points, and the card says so; its own 72 are not listed on it. One wording, which does not change the verdict: \"half-period scaled -31/1024\" is given by its value only. It follows from the card's own ell_0 scaling, 2^(1 - s) f(tau/2), which multiplies a y^s coefficient by 2^(1 - 2s) = 1/32. Doubling m alone would give -31/2048. A later card should write the factor out. K10: no import is named; the script's file at the commit has the stated hash.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0268_epstein.py",
+    "sha256": "d43b3eeff516d4a0",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0268_epstein.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0268_epstein.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "c818129b70c44056"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "card": "Q0267",
+  "card_commit": "5374cca4cf316c311b6737cafb04e442c599b11b",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every number reproduces from the two moves alone, in integers. - Mod 243. ker(G_5 -> G_3) from the 432 Schreier words over G_3 has order 243 exactly and is abelian. The stabilizer is <C> x <K_p>, of order 9, and K_p sends (3, 3, 6) to (165, 84, 6). K_27 = [C, A_243] has order 27, is normal, acts freely, holds the cubes and has 216 orbits. All the relations mod K_27 hold. - The nine blocks, as 72 x 72 matrices over Z[omega]: unitary, with the group relations, and with the same sector traces after a random change of transversal. The sectors are [26, 23, 23] at (0, 0), (1, 2), (2, 1) only, and [24, 24, 24] on the other six. On B_(1, 2) the traces of H_1, H_2, K_skew^2 and K_skew^3 are as printed. The net cube is -3^12 there, +3^12 on B_(2, 1) and 0 on the other seven; on m = 0, K_skew itself is 0. - Mod 729, by Clifford theory and not by large matrices. A_6 has layers 2, 3, 7. Its commutator subgroup has order 3, acts freely on O_729 and lies in [C, Z(A_6)], with the centre (order 3^10) computed from the commutator form. So C fixes no irreducible that is non-trivial on it: 34992 dimensions. |H_6| = 2187, |[H_6, H_6]| = 27, abelianization [3, 3, 9]. The coinvariants of A_6 are [3, 3, 9]; their 81 characters restrict 3 to 1 onto 27. Of the 243 extensions of each restriction 240 are moved by C, which gives 17280, and 3 are fixed, which gives 216. - The core sums to [74, 71, 71] at j = 0, and to the same turned by j at j = 1, 2. In 54 bundles each of the three summands is 23, 24, 25 in some order; in 27 one is 23, 23, 26 and two are [24, 24, 24]. Scope: a theorem about finite groups at k = 2, 3, 5, 6, as the card says; nothing is claimed for other k. A reading note: \"splitting [23, 24, 25]\" is up to order. The three orders differ, or the sum could not be [74, 71, 71]. K10: no import is named; the script's file at the commit has the stated hash. The control leaves the ninth-power factor out of K_p; it no longer fixes (3, 3, 3), and the check fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0267_blocks.py",
+    "sha256": "9df2b271d799386d",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0267_blocks.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0267_blocks.py --control"
+  },
+  "decisive": {
+    "lines": 4,
+    "sha256": "7d292dfedaf6bbc2"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

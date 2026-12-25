@@ -1,0 +1,21 @@
+{
+  "card": "Q0270",
+  "card_commit": "56247d7688be052b27a6578bdd0d9f83bb4a7c3e",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "RETURN",
+  "reason": "RETURN: every number reproduces, and one statement of the effect needs a word. I raised it on Q0030, and it stands unchanged. The statement. The card defines gaps = [k in {3..9} : k not in wake]. With wake = [3, 5, 6, 8, 10, 11] that is [4, 7, 9]. The effect and the title's \"gap law\" say \"gaps at k = 4 and k = 7\". The level left out is not harmless: at 4 and 7 the layer keeps its size (2 to 2, 7 to 7), and at 9 it does not. My replay of the tower for Q0186 found d_7, d_8, d_9 = 7, 7, 12. So at 9 there is a gap by the definition and the layer grows, and at 8 a wake level where it does not. A reader of \"gap law\" would expect the opposite of both. What would make it hold: write \"gaps at k = 4, 7 and 9\", or define them on k = 3..7, the range computed; and say that the wake levels are a formula, shown beside the layers and not deciding them. What reproduces, in my own code: - S_k = {a_1 = a_2 = 1 mod 3} is {1, 2} x (Z/3^(k-2))^2 and meets each V_4-class once (k = 3 to 6). K_k acts on it faithfully, since a sign change moves a mod 3 and K_k does not. The height's coefficients are divisible by 3^(|alpha| - 1). - d_3 .. d_7 = 2, 2, 3, 7, 7 by my own closure under conjugates, cubes and commutators, with no certificate read; |G_7| = 24 * 3^21 = 251048476872; cubing has rank 2 from layer 3 to 4 and 7 from 6 to 7. - The Weil bundles: index +6 on all nine (k, m), (72, 75, 69) and (118, 121, 121) on O_27, the product law, commuting walks. The +6 holds at every level: C fixes three points for each k >= 3, and |tr g| = sqrt 3 for each N = 3^m, as det(g - 1) = 3. r = 0 gives index 0, r = 2 gives -6. - Golden and Silver, at 75 digits: tr J = 5 and 18, both mixed derivatives vanish in the curved chart below 1e-60, and Silver's linear one is ln 2 (276 - 52 i). Golden's linear d^2/(d xi d eta) is already 0. I did not redo the symbolic proof. K10: no import is named; the script's file at the commit has the stated hash. The control sets r = 0; the index 6 is lost, and it fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0270_layers.py",
+    "sha256": "4d5650fbae773eec",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0270_layers.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0270_layers.py --control"
+  },
+  "decisive": {
+    "lines": 5,
+    "sha256": "7bd67b9e348aa6d4"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
