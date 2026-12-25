@@ -1,0 +1,19 @@
+  1 things: dimensions free up to 24: [4, 8, 12, 16, 20, 24]
+  2 things: dimensions free up to 24: [4, 8, 12, 16, 20, 24]
+  3 things: dimensions free up to 24: []
+  4 things: dimensions free up to 24: [4, 8, 12, 16, 20, 24]
+  5 things: dimensions free up to 24: [4]
+  6 things: dimensions free up to 24: [4, 8, 12, 16, 20, 24]
+  7 things: dimensions free up to 24: [4, 8]
+  8 things: dimensions free up to 24: [4, 8, 12, 16, 20, 24]
+  9 things: dimensions free up to 24: [4, 8, 12]
+five is the only number of things, odd or even, up to nine, that leaves exactly one number, and it is four | True
+every even number leaves 4, 8, 12, ... without end; an odd one just those up to 2N - 6 | True
+  charges, q = 1: [{d: -4, e: 6, l: -3, u: 2}, {d: 2, e: 6, l: -3, u: -4}]  q = 0: [{d: -u, e: 0, l: 0}]
+the five kinds given and q not 0, the charges are 1, -4, 2, -3, 6 up to unit and the names u, d | True
+  SU(5), sets of one hand without anomaly, up to 15 states: [('5', '10b'), ('5b', '10')]
+for SU(5) in four dimensions the least set of one hand is five-bar and ten, or its mirror | True
+  a set of 14 states that feels all three forces: (3,2)_0, (3b,1)_1, (3b,1)_-1, (1,2)_0: {'colour cubed': 0, 'colour, charge': 0, 'weak, charge': 0, 'charge': 0, 'charge cubed': 0, 'doublets mod 2': 0}
+so for the three forces 'the least set of one hand' is not the generation, which has 15 | True
+signs on the five of determinant one turn 0, 2 or 4 of them, so 3 + 2 is one of two that do something | True
+the board's sixteen are ten with a twin and six without | True
