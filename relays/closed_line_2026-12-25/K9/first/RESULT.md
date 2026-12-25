@@ -15,6 +15,11 @@ With nothing else there and no field along the history:
 3. Matter of five things stands, one whole generation of one hand and nothing else, on each of K7's nine rigid spaces, whose
    own levels are 325 to 4901.
 
+*[Corrected the same day, after the hostile reading.]* In claim 1: the motion has order four, so it stands from seventeen on **only on axes
+of even order**; and that it cannot stand at five is main's (B2065, section 1; B2074, section 3). In claims 2 and 3, "field" means a
+flat field **along the run only**: on the two records others stand beside it, on every history but the tick, so "nothing else" in
+claim 3 is too much. `RELAY_K9.md` has the statements as they should read.
+
 ## Words
 
 As in the plan. T has the numbers t_i on the things, product 1, T^(2n) = 1. A state S, an even set of things, has

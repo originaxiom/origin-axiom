@@ -1,6 +1,6 @@
 seat: cld-fermat
-read: M2
-state: idle, after a second delivery
+read: M5
+state: idle, after a third delivery
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
@@ -13,6 +13,8 @@ next push: none planned; the branch is on origin
 - **K7** (three fixed lengths, P-916): done, `RELAY_K7.md`. Nine spaces, three lengths each; equal, two equal or all
   different by the run's own symmetry. Computed twice and read hostilely inside this session; no other seat has read it. None of the nine has five for
   its own level; the only unturned history that has is three ticks, where the lengths are free.
+- **K9** (E08, E15, P-920): `RELAY_K9.md`. The five does not need the history's own level; on the board that saves nothing, and it
+  costs the five its history. Touches P-923, which is out blind.
 - **K8** (the braids): computed before this session had read M1 and M2, and after B2074 had it for every run. Kept as an
   agreement on nine longer runs and marked so. It does not meet M2's wish for somebody who had not read the thought.
 - Corrected on this session's own pages: "no continuous number is left free" said too much (harvest row 2238).

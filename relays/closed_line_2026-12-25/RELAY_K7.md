@@ -97,7 +97,7 @@ So with main's premises as they stand:
   if the tick is asked to be a symmetry);
 - where the three lengths are **fixed**, the level is never five.
 
-The two cannot be had together on this list. To use a table of K7 for matter of five things one would have to give up that
+*[2026-12-25: `RELAY_K9.md` proposes to give up the premise, at the price named below.]* The two cannot be had together on this list. To use a table of K7 for matter of five things one would have to give up that
 the index is the run's own level, which is a premise (M127) and would then cost the number five again. Five divides the level
 on five of the nine, which B2067 has already said is not enough.
 

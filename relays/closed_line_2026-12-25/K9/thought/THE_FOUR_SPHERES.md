@@ -24,8 +24,8 @@ Let N be the two-sided closed space of an odd history closed with no axis, and X
    since the first homology of N is finite (the trace is not 0). So the forces have rank four, whatever the history.
 3. **The rank is SU(5)'s, and the group is not.** The lattice of the surfaces of a closed four-dimensional space is its own dual. Over four such
    spheres that leaves one lattice only, four plain axes. The vectors in it that can carry a force are the 24 roots of
-   SO(8). SU(5) has no room: its root lattice has volume five, and inside a lattice that is its own dual a sublattice of full
-   rank has a square for its volume. SU(3) with SU(2) beside it has no room either: nothing among the 24 is square to a whole SU(3).
+   SO(8). SU(5) has no room: its root lattice has determinant five, and inside a lattice that is its own dual a sublattice of full
+   rank has a square for its determinant. SU(3) with SU(2) beside it has no room either: nothing among the 24 is square to a whole SU(3).
 
 *Proof of the lattice.* It lies over the four spheres' own lattice by a set of halves with four members, any two of which cross in
 a whole number. Such a set always holds a half-sum of two spheres, of self-crossing -1, and its complement another; with their
@@ -33,8 +33,9 @@ differences these are four plain axes. QED (`four_spheres.py`, whole numbers: th
 
 ## What it says
 
-**The one number that every closed odd history brings by itself, four, is the right rank and the wrong group.** The door is
-shut for the Standard Model's group as well, on every history at once. It is one way less for a five, and it does not
+**The history brings two special points and the circle doubles them. Four is the right rank and the wrong group, on every odd history
+closed with no axis.** SO(8) is the most that the lattice allows; what sits there as it is, is SU(2) four times. The Standard Model's group has no
+room either. *[Put right the same day: this said that the history brings the four by itself, and spoke of every history.]* It is one way less for a five, and it does not
 touch the way of `K9/first/RESULT.md`, where the five comes from matter and not from the space.
 
 ## Not looked at
