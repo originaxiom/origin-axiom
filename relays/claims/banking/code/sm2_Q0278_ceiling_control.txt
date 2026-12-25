@@ -1,0 +1,11 @@
+K has order 9, abelian, keeps the 648 fibres of nine points and acts freely on them: True
+odd half: 972 C-orbits, blocks 513 + 459; new factor of degree 864; roots above the two ends of the bracket: all of it 2, 0; f_new 1, 1
+Delta_64 = 18286710211423057193317307692606970914621970448384, 164 bits, between 32^32 and 35^32; 8c^3 - 6c - 1 < 0 at 15/16 and > 0 at 1, so cos(pi/9), its largest root, exceeds 15/16: True
+kernel of g_new(S/4) on the even block: dimension 0; reduced kernel vectors with entries -1, 0, 1: 0, with (non-zero entries, killed over Z, zero on the 108 fibres) []
+f_new's polynomial divides the characteristic polynomial of the even block 0 times and of the odd block 0 times, exactly
+DECISIVE: K has order 9, is abelian, keeps all 648 fibres and acts freely on them: True
+DECISIVE: g_new and f_new (degree 36) are irreducible and belong to the new part, whose largest root is x_max^2, the only root of f_new above the bracket's lower end, with none above its upper end; it is the largest new eigenvalue of W_6: False
+DECISIVE: a witness with entries -1, 0, 1, 38 of them non-zero in the 513-dimensional block, sums to 0 on all 108 fibres and is killed over Z: False
+DECISIVE: the kernel of g_new(S/4) on the 513-dimensional block has dimension 36, not 18 as the card prints: False
+DECISIVE: 32^32 < Delta_64 < 35^32 < (20 + 16 cos(pi/9))^32, exactly: True
+RESULT: the checks do not reproduce: ['divides the new part', 'bracket', 'kernel', 'witness']

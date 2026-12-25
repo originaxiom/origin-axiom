@@ -1,0 +1,9 @@
+mod 9: 24 orbits, {'c': 24}, sizes above 2400: 0
+mod 27: 118 orbits, {"a'": 1, 'b': 2, 'c': 115}, sizes above 2400: 0
+mod 49: 149 orbits, {'c': 149}, sizes above 2400: 21
+mod 81: 489 orbits, {"a'": 12, 'b': 6, 'c': 471}, sizes above 2400: 63
+the 18: [("a'", 9, (3, 9, 9), 216, 72, 72, 0), ("a'", 9, (9, 9, 24), 216, 72, 72, 0), ("a'", 9, (9, 9, 30), 216, 72, 72, 0), ("a'", 27, (3, 3, 15), 648, 216, 216, 0), ("a'", 27, (3, 3, 21), 648, 216, 216, 0), ("a'", 27, (3, 3, 42), 648, 216, 216, 0), ("a'", 36, (6, 9, 9), 216, 72, 72, 0), ("a'", 36, (9, 9, 21), 216, 72, 72, 0), ("a'", 36, (9, 9, 33), 216, 72, 72, 0), ("a'", 63, (9, 9, 12), 216, 72, 72, 0), ("a'", 63, (9, 9, 15), 216, 72, 72, 0), ("a'", 63, (9, 9, 39), 216, 72, 72, 0), ('b', 0, (3, 3, 3), 648, 218, 215, 3), ('b', 0, (3, 3, 30), 648, 218, 215, 3), ('b', 0, (3, 3, 33), 648, 218, 215, 3), ('b', 54, (3, 3, 12), 648, 218, 215, 3), ('b', 54, (3, 3, 24), 648, 218, 215, 3), ('b', 54, (3, 3, 39), 648, 218, 215, 3)]
+DECISIVE: mod 9: 24 orbits, all (c); B2017's 6 orbits mod 27 and 14 + 21 mod 49, |Fix(C)| 0 or 1, all (c), proved by exact traces: True
+DECISIVE: mod 81: 489 orbits, 6 (a), 12 (a'), 471 (c) of which 63 above 2400 points, no strict (b) at any of the four levels: False
+DECISIVE: the 18 halving orbits have the printed representatives, sizes, dimensions, leaves and |Fix(C)|; all lie in 3 | x, y, z, 15 off F = 0; the nine of size 216 reduce to 24-point (c) orbits on F = 9 mod 27: False
+RESULT: the checks do not reproduce: ['mod 81', 'the 18 as listed']

@@ -1,0 +1,8 @@
+2. G_3: |G| 216, 45 subgroup classes, rho well defined True, M_6 classes 1; categories {"a'": 10, 'c': 31, 'a': 4}; H <= ker(rho) <=> (a'): True; [<C>, M_6] <=> (a): True; the card's equivalent form: True
+2. G_4: |G| 1944, 100 subgroup classes, rho well defined True, M_6 classes 1; categories {"a'": 28, 'c': 64, 'a': 8}; H <= ker(rho) <=> (a'): True; [<C>, M_6] <=> (a): True; the card's equivalent form: True
+4. (N, |C_N|, |C_N,ab|, M_ab): [(27, 72, 72, 3), (81, 648, 648, 9), (243, 5832, 648, 9), (125, 120, 120, 5), (625, 3000, 600, 25), (343, 1176, 1176, 7)]; at 625 the degree-10 minimal polynomial of 20 + 16 cos(pi/25) divides det(u - W_6^2) on the 600-point quotient: True; 6 - 2 sqrt(5 + 4 cos(pi/M)) = (2/3) pi^2 M^-2 - (1/54) pi^4 M^-4 + O(M^-6): True
+intertwining on the 38 classes with H <= ker(rho): rho constant on cosets True, identity True; the block at 625 is 300 x 300, bipartite, and divisible: True; without the quotient, ord(L^2)/2 at 243 is 27
+DECISIVE: over all 45 classes of G_3 and 100 of G_4 (categories (a), (a'), (b), (c): 4, 10, 0, 31 and 8, 28, 0, 64), H <= ker(rho) <=> (a') and H in [<C>, M_6] <=> C and 6 | index <=> (a): True
+DECISIVE: 2 W_6 M_rho = M_rho W_6 on the C-neutral functions of all 38 coset spaces with H <= ker(rho): True
+DECISIVE: M_ab = 3, 9, 9, 5, 25, 7 at N = 27, 81, 243, 125, 625, 343; at 625 the minimal polynomial of 20 + 16 cos(pi/25) divides in Z[u] on the 600-point quotient and its 300 x 300 block; the gap's series: True
+RESULT: ACCEPT: both theorems reproduce exactly
