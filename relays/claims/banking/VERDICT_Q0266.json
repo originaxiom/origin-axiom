@@ -1,0 +1,21 @@
+{
+  "card": "Q0266",
+  "card_commit": "b974b652132c1fb659f1e0d03bce0444a0ef3658",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every number reproduces in my own code, and the card now claims no more than it shows. It is the mathematics of Q0099 and Q0254 with both of my remarks on Q0254 written in. - SL_2(F_5) has order 120 and equals its commutator subgroup. T_r and S_r generate 120 unitary matrices for r = 1, 2, with det T_r = det S_r = 1 exactly in Z[zeta_5]. P = S^2 sends e_x to e_-x and splits C^5 as 3 + 2. - With 6Y = (I - 5P)/2 the even exterior algebra carries 0 once, -4 thrice, 1 six times, 6 once, 2 thrice, -3 twice; Tr 6Y = Tr (6Y)^3 = 0. None of the 1,000 linear trilinears conserves 6Y. - Generic invariance, the card's new statement: C_up and C_down are unchanged, in exact integers, by all twenty elementary matrices 1 + t e_ij at five values of t. The entries have degree at most 3 in t, so this holds for every t, and these matrices generate SL(5). So the invariance on Weil_5 follows from det = 1 alone, as the card says, and tests nothing about Weil_5. - Every non-zero entry of C_up and C_down has total 6Y = 0. The ranks along u^c, d^c, L are 3, 3, 2, read from Q u^c H, Q d^c Hbar and e^c L Hbar (my reading of the multiplet Gramians). - The three level conditions are 2 | N, 3 | N and 5 | N, one by one on [2, 120]. Together they leave 30, 60, 90, 120; dropping each in turn leaves 15, 10, 6 as least levels. |SL_2(Z/30)| = 17280. Citations checked on main: B1953 and B1955 carry the correction of 2026-11-17 the card reports (generic for determinant 1, conditional on the Fock-space reading, the up sector left open). B1976 says \"Nothing here derives that the object picks level 30 (P-845)\". Effect: \"conditions\" on P-845 alone. P-845's row weighs level 30, and the card shows that 30 is the least common multiple of three chosen conditions; that bears on it and removes nothing. The Fock-space reading is named as an unproved hypothesis, and the title says so. The word \"unify\" is gone. K10: no import is named; the script is fixed by commit and hash, and its file at that commit has the stated hash. The control builds C_up from |eps_5|, loses the invariance, and fails.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0266_weil5.py",
+    "sha256": "405e0f1fbe20e089",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0266_weil5.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0266_weil5.py --control"
+  },
+  "decisive": {
+    "lines": 7,
+    "sha256": "ae94beef1e647390"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

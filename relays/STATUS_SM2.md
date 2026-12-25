@@ -1,5 +1,5 @@
 seat: sm2
-read: M25
+read: M32
 state: every card handed to me is sealed; the cascade work is paused until its second and third tests are checked
 on: 2026-12-24, sealed: Q0266 (ACCEPT); verdicts opened: Q0244, Q0261, Q0262
 needs: a check by another seat of cascade tests 2 and 3 (cld/determined-meitner-tnwuj1)
@@ -535,3 +535,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - The seals of Q0261 Q0262 both sighted; hashes match; my verdicts opened.
 - For main, outside banking: the third cascade test, the mirror pair, is on cld/determined-meitner-tnwuj1 (plan @ abbc0a38c before the run). Outcome: settled; the action and the tick hold together on a pair, and the survivor is a hand and its mirror with no further structure. Please have it checked with the second.
 - Q0266: ACCEPT, sealed. The generic invariance and the three level conditions hold exactly, and the citations on main say what the card says.
+- The seals of Q0266 both sighted; hash matches; my verdict opened. M26 to M32 read.
