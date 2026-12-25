@@ -1,0 +1,18 @@
+six dimensions, sign on two, before the trace is set to nothing:
+   anomaly = (1/3) X Y with X = c2(E2), Y as on the page: True
+D =  4, sign on 0: anomaly nothing | left at a point after all forms of the bulk: nothing
+D =  4, sign on 2: anomaly there    | left at a point after all forms of the bulk: SOMETHING
+D =  4, sign on 4: anomaly there    | left at a point after all forms of the bulk: SOMETHING
+D =  6, sign on 0: anomaly there    | left at a point after all forms of the bulk: nothing
+D =  6, sign on 2: anomaly there    | left at a point after all forms of the bulk: SOMETHING
+D =  6, sign on 4: anomaly there    | left at a point after all forms of the bulk: SOMETHING
+D =  8, sign on 0: anomaly there    | left at a point after all forms of the bulk: nothing
+D =  8, sign on 2: anomaly there    | left at a point after all forms of the bulk: SOMETHING
+D =  8, sign on 4: anomaly there    | left at a point after all forms of the bulk: nothing
+D = 10, sign on 0: anomaly there    | left at a point after all forms of the bulk: nothing
+D = 10, sign on 2: anomaly there    | left at a point after all forms of the bulk: SOMETHING
+D = 10, sign on 4: anomaly there    | left at a point after all forms of the bulk: nothing
+in the letters of the two-plane (c, c2), sign on two, D = 6: X Y -> True c2 (2 c2 - c^2), and modulo the ideal: not nothing; agrees with X Y there: True
+   pairings per copy, n/6, a form at each point [-1/3, -1/2, 0] -> all whole when n is a multiple of 6
+   pairings per copy, n/3, both points taken together [-2/3, -1, 0] -> all whole when n is a multiple of 3
+E6 cycles of reduced forms of discriminant 5 and 29: 1 1 (one each: one class, one history)
