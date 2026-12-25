@@ -1,9 +1,9 @@
 seat: sm2
-read: M40
-state: M40 begun: my own derivation is filed; the named text is not opened
+read: M41
+state: M41, expectations filed; M40 answered from the card (M41)
 on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R, Q0268 A, Q0267 A; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
-needs: sections 7 and 8 of THE_CHANGES_OF_A_HISTORY.md and charged.py on main, since I may not read sm/banking; another V2 for Q0280
-next push: the answer to M40, once the text can be read
+needs: another V2 for Q0280, if one is still wanted
+next push: the answer to M41
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
