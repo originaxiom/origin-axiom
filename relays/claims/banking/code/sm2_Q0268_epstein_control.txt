@@ -1,0 +1,10 @@
+E1: the sublattice identity as algebra: True; direct sums (|m|, |n| <= 240, s = 3) below 1e-6: True; the twelve cusp ratios: True, at y = 400: True; L orbits [['inf'], [0, 4, 3, 2, 1]], L R orbits [[2], ['inf', 3, 0, 4, 1]]; -31/32 and -31/1024: True
+E2: (E_ell0(tau, 3) - E(tau, 3)) / (E(tau, 3) - E(tau, 2)) in [4182692867, 4182692868] / 10^9 at tau = i and [-1255263740, -1255263739] / 10^9 at 1/4 + 3i/2
+E3: Hessian signatures at i [1, -1] and at rho [1, 1] over the eight potentials; gradients at i and rho below 1e-60: True; V_2(rho) below 1e-80: True; V_3(rho), V_5(rho) > 0: True; F(rho) below F(i) and F at my 72 points (36 interior, 36 on the arcs): True; stationary points among them: 0
+E4: Z_{gamma^* chi}(gamma tau, s) = Z_chi(tau, s) below 1e-75 with (gamma^* chi)(m, n) = chi(d m + b n, c m + a n): 164 of 260 (gamma, p, ell, s) fail
+DECISIVE: E1 the sublattice identities (algebra and direct sums), all cusp ratios, P^1(F_5) with L fixing ell_inf and L R fixing ell_2, -31/32 and -31/1024: True
+DECISIVE: E2 the spin-twisted ratio in [4182692867, 4182692868] / 10^9 at i and [-1255263740, -1255263739] / 10^9 at 1/4 + 3i/2, so not constant: True
+DECISIVE: E3 all eight potentials: i a strict saddle (+, -), rho a strict local minimum (+, +); V_2(rho) = 0, V_3(rho), V_5(rho) > 0; F(rho) below F(i) and no stationary point at my 72 points: True
+DECISIVE: E4 the card's pullback chi(d m + b n, c m + a n) satisfies covariance on all 260 configurations: False
+NOT COMPUTED: the card's own 72 points (not listed; mine are 36 interior and 36 on the arcs)
+RESULT: the checks do not reproduce: ['E4']
