@@ -29,6 +29,7 @@ model, GOVERNANCE §1/§9; this map says what to read for the current state.)*
 | `docs/CAMPAIGN_STATUS.md` | **the live board** — what is computing now, last banked |
 | `CLAIMS.md` | **the ledger** — proven · conditional · certified · open · dead |
 | `GOVERNANCE.md` · `WORKING_RULES.md` | the constitution, and the working rules (**Gate 5 lives in §6**) |
+| `docs/THE_ARGUMENT.md` | the argument on structure, and on how many numbers stay free, whole and on one page: what it rests on, what follows, where it is weak |
 | `docs/OPEN_LEADS.md` · `docs/OPEN_PROBLEMS.md` | the live frontier |
 | `docs/progress/REVIEWS.md` | the decadal-review ledger |
 | `GENESIS.md` | **the foundation document** (since 2026-10-02): the principle, its forks and their status; cite its IDs |

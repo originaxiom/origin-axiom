@@ -10,6 +10,7 @@ no step of `docs/THE_ROADMAP_2026-12-01.md`, which only the author changes; it s
 
 <!-- PATH:BEGIN -->
 **Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
+The whole argument for the structure, with every line that it rests on and where it is weak, is on one page: `docs/THE_ARGUMENT.md`.
 
 **The direction (the author, 2026-12-24): no knot is chosen.** Start from what interacts, the two records and the moves, and listen to
 what they leave standing. A knot is a closed run of moves: a history, not a thing to pick; a wider list of knots would be one more

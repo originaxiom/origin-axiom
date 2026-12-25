@@ -12,6 +12,7 @@
 ## The path (from `docs/THE_PATH.md`: read that page before opening anything; the locked steps are `docs/THE_ROADMAP_2026-12-01.md`)
 
 **Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
+The whole argument for the structure, with every line that it rests on and where it is weak, is on one page: `docs/THE_ARGUMENT.md`.
 
 **The direction (the author, 2026-12-24): no knot is chosen.** Start from what interacts, the two records and the moves, and listen to
 what they leave standing. A knot is a closed run of moves: a history, not a thing to pick; a wider list of knots would be one more
@@ -89,13 +90,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 932 |
-| … “QUEUED” | 322 |
+| register points | 933 |
+| … “QUEUED” | 323 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 590 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2305 |
+| harvest rows (the last number) | 2306 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -119,8 +120,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 127)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
 
+- **P-933** (LEAD, 2026-12-26) — “HOW MANY NUMBERS STAY FREE, AND WHOSE ARE THEY? The author's measure for this line is its structure and how many numbers stay free. B2086 says that none of the nineteen is fixed if every term is writ…”
 - **P-932** (LEAD, 2026-12-25) — “WHICH OF THE COUNTS NEED A SPACE? (after a worry of the author's, that the way one is used to speak may lead away from what is there): the board says that a closed history is read as a space (E02), a…”
 - **P-929** (LEAD, 2026-12-25) — “WHAT DOES A STEP GIVE? (main, after B2087): with a sign on the records a scalar in the five that is a form of degree one has just one light doublet. If that is what gives mass, and matter has a direc…”
 - **P-925** (LEAD, 2026-12-25) — “WHAT GIVES MASS, IF IT IS A CHANGE OF THE HISTORY TOO? (the web seat's A168 of 13:40 UTC, row 2279; the closed line's plan K10 of 16:36 UTC, which did not know of it; and main): on three ticks and th…”
@@ -160,10 +162,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-723** (LEAD, 2026-11-06) — “THE HYPERBOLIC METRIC'S OWN READ-OUT OF THE EXCURSION (main, data-free, SnapPy 3.3.2; audit/drafts/p723/; toward the owner's goal, seeking an object-native dynamics along the circle): the layered tri…”
 - **P-722** (LEAD, 2026-11-06) — “WHAT IS WRONG WITH OUR EXPECTATIONS ABOUT THE SCALE (the owner, 2026-11-06: 'is there somwthing wrong with ournunderatanding and expectations abou the scale?'). Main's answer: (1) an absolute energy…”
 - **P-721** (LEAD, 2026-11-06) — “THE OBJECT-NATIVE LEVEL (the owner, 2026-11-06: 'Seek object-native', keeping 'stop choosing' strict): the object's own dynamics on the fibre torus is the monodromy as a linear symplectic map (B1341'…”
-- **P-719** (LEAD, 2026-11-06) — “THE SCALE WALL TESTED (R75-7; the owner, 2026-11-06, choosing 'Test the wall' over restating the goal): main re-read B151 and B660 in full. (1) An ABSOLUTE energy cannot come from the object — topolo…”
 
 ## The last landings (CHANGELOG)
 
+- “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
 - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
 - “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
 - “S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)”
@@ -171,11 +173,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
 - “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
 - “S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)”
-- “S310c WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES COUPLE (B2084; P-925) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S310j, with B2088 (PROVED for its list), no run chosen).** *All that can stand does, the author says; so what is there?* Of B2085's closed list, the changes of a closed odd history's forms and five letters as one algebra: **one force, SU(5); three generations of one hand; and scalars, one 24, one 40-bar, three 5, three 10-bar and three neutral ones.** Among the scalars are the two that the plain theory puts in by hand, the 24 whose value could part the strong force from the weak and the 5 that can give mass. 184 states, of which 59 are known. Main had it under seal, agy-exp has made it blind (M124). *The principle has an answer only because the list is closed,* and agy-0…”
+“LATEST (2026-12-26, S310k; no new arc, no run chosen).** *The whole argument is on one page: `docs/THE_ARGUMENT.md`.* Fifteen lines are put in, seven of them the plain theory's as well; one force, matter of one hand in three families, four further dimensions and two kinds of scalars follow; none of the nineteen numbers does. The page says where it is weak: that matter is what can change has no reason. *And that the principle which gives the three speaks for the rule that lets the numbers go.* It is attacked whole (M45, hostile). Out besides: how many numbers stay free, and whose they are, main's answers under seal (P-933; M126, blind); a strict count of both sides to the fuller end, what pa…”
 
 ## Completeness (nothing skipped silently)
 

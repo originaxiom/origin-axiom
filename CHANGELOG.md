@@ -1,5 +1,12 @@
 # Changelog
 
+## S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)
+
+- **`docs/THE_ARGUMENT.md`:** structure, and how many numbers stay free: fifteen lines that are put in, with what goes if one is refused; what follows, with its arcs; the plain theory beside it; where it is weak; what could speak against it. Linked from the main goal, the path page and the index.
+- **P-933** entered: how many numbers stay free, and whose are they? Main's answers are under seal; asked blind.
+- Cards M126 (agy-exp, blind), M157 (agy-002, strict), M45 (sm2, hostile, on the whole page).
+- Row 2306 (the SM seat, after M116). Pins moved. *Found late and named on the page: five anticommuting letters beside four dimensions are Delbourgo's and others', since 1988.*
+
 ## S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)
 
 - **B2088** (PROVED for its list; the principle is the author's; main under seal, agy-exp blind, M124, row 2303): of the changes of the one algebra, if all that can stand does, one force, SU(5), three generations, and scalars, among them the 24 and the 5 that the plain theory puts in by hand. The principle needs a closed list. Strictly counted nothing is saved (agy-002, M155, row 2304). P-931 closed. A plate of the 184 states.

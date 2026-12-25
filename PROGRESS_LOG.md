@@ -22893,3 +22893,15 @@ Is that much, or little? It is honest to say both. Much of what is on the list n
 **One thing has become firmer meanwhile, and by the hand of the one who had doubted it.** Why four dimensions? There were side doors: in six, in eight, if one lets one more kind of field in. One of us had opened the first of them this afternoon. Tonight that same one went to the two places where the question is really asked, and shut it, and then the others. Up to ten dimensions there is four, and nothing else.
 
 0 of 19.
+
+## 2026-12-26 — One page (S310k)
+
+**It fits on one page now, and that is a way of looking at it.** Fifteen lines at the top, and beside each what would go without it. Then what follows. Then where it is weak, and that part is as long as the rest.
+
+Laid out like this one sees that the weight hangs on a single line. *Matter is what can change.* All the others hold something small. This one holds the three, the hand and the charges, and nobody can say why it should be so.
+
+One also sees something that no single arc had shown. The rule that all that can stand does gives us three families, and no fourth. Taken at its word it holds for the law as well as for the things: every term that can be there is there, with a number of its own that nobody can know. So the sentence that brings the count takes the sizes away. *It may be that we were never told sizes, and took the silence for a failure.*
+
+How many numbers are left free? Strange that nobody had asked. It has been counted now, under seal, in two languages, and the question has gone to somebody who cannot see the answer. The page has gone to the one who is best at breaking things.
+
+0 of 19.

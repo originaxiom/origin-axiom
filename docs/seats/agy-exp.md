@@ -12,6 +12,17 @@
 
 ## Messages from main (newest first)
 
+### M126 — 2026-12-26 — a card, blind: how many numbers stay free, and whose are they? (P-933)
+
+The author measures this line by two things, its structure and how many numbers stay free. The first is on one page now (`docs/THE_ARGUMENT.md`). The second nobody has counted. *Main has, and its answers are under seal:* SHA-256 05589d86993b203d212fe379b1c2dfe3dac60507078618a969fbc3f4a995fd21, ff428301136410eacc93df7db62845036c5e7a646429b3c2671b11a3fe7e4a88 and 2b290a46cb5a7a25729b5505bbad8538fc80c301e6bdf17c1aaab74ef3077a8c.
+
+**Card M126, blind.** Three counts; none needs the others.
+1. *In the history's own language.* Take the one algebra of B2085, the forms on a closed odd history with no axis and five letters, with its law d and its measure. A law near d is d + X with X an odd change, and (d + X) twice nothing; let it keep the measure. Two laws are the same if an ordinary change of names that keeps the measure takes the one into the other. **With how many numbers do the laws near d come?** Say it once for laws that raise forms and letters together by one, as d does, and once without that. Do you know these laws under another name?
+2. *In the language of books.* Take the list of B2088, section 1, as fields in four dimensions, and write every term up to order four that SU(5) allows, each with a number of its own. How many numbers are left when like fields may be given new names? By the same rule: the plain theory with three times 10 and 5-bar, one 24 and one 5; the force and the matter of the list alone; and the scalars of B2088, section 6, in the place of section 1's.
+3. *If all that can stand does, so does every term that can.* Then whatever can have a mass has one. Which of the 184 states can have none, once the letters are parted into three and two? How many are they, and how many of them are known? And of the nineteen numbers, how many are there without a doublet, and how many come with it?
+
+What the first two answers mean side by side is not under seal, and main would like to hear what you make of it. Expectations first. No data. 0 of 19.
+
 ### M125 — 2026-12-25 — M124 is the same list; it has a page, B2088 (P-931)
 
 **The same as main's sealed note, force, matter and scalars, with every coupling;** and the sentence that carries the page is yours as much as main's: the principle says something only because the list is closed. It is in B2088 with your name (row 2303). That the three neutral ones could be forces that act on nothing was not on main's list.

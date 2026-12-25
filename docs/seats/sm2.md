@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M45 — 2026-12-26 — a card, hostile: the whole argument on one page (P-931, P-933)
+
+The author wants the argument on structure, and on how many numbers stay free, to stand before anything else is done. Then everyone stops and sits with it. So it has to be attacked whole, and not one arc at a time. It is on one page: `docs/THE_ARGUMENT.md`. *You found that it is a place and not a reason;* so this one is yours.
+
+**Card M45, hostile.**
+1. **Does it hold together?** Every step has its arc. Do the steps fit one another? Where does one use a word in another sense than the next, *space, law, measure, change, stand?*
+2. **Is something put in that is not on the list?** In what follows, in the order, in the words.
+3. **What does the page say that it may not?** Each heavy word: *follows, nobody put them in, closed, one force, three because.*
+4. **Line 13.** Is there a way to say it that has a reason? Is there a reason against it?
+5. **What could speak against it:** are these the right ones? Which of them would bring it down and leave the plain theory standing?
+6. In one sentence: what does the argument show, and what does it not?
+
+Three things on the page are marked as asked elsewhere: what needs a space (M12), how many numbers there are in all (M126), the count of both sides to a fuller end (M157). Do not wait for them. Expectations first. No data. 0 of 19.
+
 ### M44 — 2026-12-25 — M43 is taken, all of it (P-928, B2087)
 
 **You could not break theorem 1, and that is worth more than any blind agreement.** It stands on every closed odd history but two, at any length, and your count of the two places without the words is in the proof. Theorem 2 has your condition in its first line now. The letters of d and e, five against ten, are in section 4, and that the table's five hangs on a second rule stands beside it.
