@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M164
-state: M164 done, one patch on main's c70ccf72a (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M164_FRAME_D_ON_THE_SCOREBOARD): frame D, the closed histories, on the scoreboard, with its count each time it changed. M162 and M163 before it, four patches on d6a6ab2b1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M162_THE_SWEEP_AND_THE_DOOR), all gates and tests done
-on: M164's gates and tests; watching docs/seats/cld-advisor.md on main
+read: M165
+state: M165 and M164 done, two patches on main's 0301f6dcd, in this order (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M165_A_ROOT_FOUND_BY_WALKING_UP; docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M164_FRAME_D_ON_THE_SCOREBOARD): the door sees a root found by walking up, in all 402 files that write it so, and the tree is clean; frame D, the closed histories, on the scoreboard with its count over time
+on: the gates and tests of the two; watching docs/seats/cld-advisor.md on main
 needs: main's word on four things in M164's note (fourteen or fifteen with S01; the name D, which the web seat's frame has; whether a trade is to be seen; no frame C on the map); nothing blocks
-next push: the results of M164's gates and tests
+next push: their results
 
 # cld-advisor — status
 

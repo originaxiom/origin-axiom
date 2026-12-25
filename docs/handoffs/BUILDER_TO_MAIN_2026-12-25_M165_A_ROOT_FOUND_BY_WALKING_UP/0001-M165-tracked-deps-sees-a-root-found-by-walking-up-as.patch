@@ -1,0 +1,244 @@
+From 959bdb3d7e1560d475cb28c420a328aa7893c6c4 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 05:42:34 +0000
+Subject: [PATCH 1/2] M165: tracked-deps sees a root found by walking up, as
+ four hundred files of the record write it
+
+---
+ CHANGELOG.md                     |  8 +++++
+ PROGRESS_LOG.md                  |  6 ++++
+ docs/views/CONTEXT_RECOVERY.md   |  2 +-
+ scripts/checks/ignored_reach.py  | 58 ++++++++++++++++++++++++++++----
+ tests/test_ignored_reach_m162.py | 20 +++++++++++
+ 5 files changed, 87 insertions(+), 7 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 0b51878cb..e7c21d866 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,13 @@
+ # Changelog
+ 
++## S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)
++
++- **`scripts/checks/ignored_reach.py`:** `.parents` gives every folder above; `next`, a comprehension and a generator give what they run over, and the condition says which of them is
++  meant (`(p / "GENESIS.md").is_file()`); a function of the file gives what it returns. 402 files of the record find their root so. The reader had lost it in 384 of them, and loses it
++  in none now. The tree is clean as before.
++- The ways main tried that the record does not use are named at the head of the file.
++- Test: `tests/test_ignored_reach_m162.py`, nine ways more, and two twins.
++
+ ## S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)
+ 
+ - **B2073 read hostilely (sm3, M35, row 2238):** the theorem and the list of 23 and five stand, found again without any census program. Six mends: the volumes are those of the two-sided doubles; a run that turns the cube by a third has no split to move; and, the largest, the size of a history stays a free number as soon as anything else has a length, and a choice among endlessly many runs costs what it takes to name one.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 1cf0aebfe..64bce81cd 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22627,3 +22627,9 @@
+ **A reason, at last, why the forms come all together:** if matter may use the lengths of its space, nothing smaller has a law that brings it back to itself. It is a reason with seven conditions, and the one who found it counted them.
+ 
+ 0 of 19.
++
++## 2026-12-25 — The watchman learns the usual way home (S309o)
++
++**What happened.** The watchman who works out where an address leads did not know the way four hundred of our files use most: walk up until you see the front door. After that he had lost them.
++
++**What changed.** He walks up with them now, and looks for the same door. Nobody was found where they should not be.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index f682a9029..4c749084b 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -160,6 +160,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)”
+ - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
+ - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
+ - “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
+@@ -167,7 +168,6 @@
+ - “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
+ - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
+ - “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
+-- “S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/checks/ignored_reach.py b/scripts/checks/ignored_reach.py
+index de6399945..d2758cf2f 100644
+--- a/scripts/checks/ignored_reach.py
++++ b/scripts/checks/ignored_reach.py
+@@ -16,7 +16,9 @@
+ lock's own directory `tracked-deps` refuses that already.
+ 
+ WHAT IT CANNOT SEE: a path that comes whole from outside the code (a file's contents, the command line, the environment); one handed
+-through a call it does not follow (`map`, a method, a function of another file); and what a program that is not Python does.
++through a call it does not follow (`map`, a method, a function of another file); and what a program that is not Python does. Nor, of
++the ways main tried on 2026-12-25 (M165), these, which the record does not use: `__file__` cut or replaced as a string; a path split
++into its parts and joined again; string.Template; a line of shell that goes into the folder first.
+ 
+     python3 scripts/checks/ignored_reach.py             # every lock; exit 1 if one reaches into an ignored folder
+     python3 scripts/checks/ignored_reach.py --scripts   # the other scripts that reach into one, for information
+@@ -42,7 +44,7 @@
+ BARE = {"listdir", "scandir", "walk", "chdir", "isdir", "Path", "PurePath"}      # and these take a folder's name alone
+ SHELL = {"run", "check_output", "check_call", "call", "Popen", "system"}         # a line of shell is read word by word
+ LOADS = {"spec_from_file_location", "SourceFileLoader", "run_path", "load_source", "exec", "compile"}      # load a file in the same process
+-THROUGH = {"sorted", "list", "tuple", "set", "reversed", "enumerate", "iter"}    # what goes in comes out
++THROUGH = {"sorted", "list", "tuple", "set", "reversed", "enumerate", "iter", "next", "filter", "min", "max", "chain"}      # what goes in comes out
+ 
+ 
+ def _name(f):
+@@ -61,6 +63,7 @@
+         self.rel, self.names, self.found, self.texts, self.modules, self.made = "/" + rel, {}, set(), set(), set(), set()
+         self.loads = set()                                 # the files it loads in its own process (bare_imports.py asks)
+         self.scope, self.outer = {}, {None: None}          # the function each name stands in, and the one around that
++        self.returns, self.busy = {}, set()
+         self.functions, self.words, self.known = {}, set(), None               # the plain strings; each expression's values, once the names are settled
+         paths, calls, binds = self.walk(tree)
+         for _ in range(3):                                 # names are assigned from names: three rounds settle what the record writes
+@@ -118,6 +121,8 @@
+                 self.modules |= {a.name.split(".")[0] for a in n.names}
+             elif k is ast.ImportFrom and n.module and not n.level:
+                 self.modules.add(n.module.split(".")[0])
++            elif k is ast.Return and n.value is not None and inside is not None:
++                self.returns.setdefault(inside, []).append(n.value)
+             elif k in (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda):
+                 self.outer[id(n)] = inside
+                 if k is not ast.Lambda:
+@@ -198,6 +203,32 @@
+             out |= {a + x[at:] for a in whole}
+         return out
+ 
++    @staticmethod
++    def above(paths):
++        """every folder above these paths"""
++        return {"/" + "/".join(q[:i]) for v in paths if v[:1] == "/" for q in (v.strip("/").split("/"),) for i in range(len(q))}
++
++    def chosen(self, n):
++        """what `x for x in SEVERAL if ...` gives. Four hundred files find the repository's root so, `next(p for p in HERE.parents if (p /
++        "GENESIS.md").is_file())`: where the condition asks for a file or a folder by name, or for the name itself, those are taken for
++        which it holds in this checkout; all of them where it holds for none"""
++        out, g = self.values(n.elt), n.generators[0]
++        if not (isinstance(g.target, ast.Name) and isinstance(n.elt, ast.Name) and n.elt.id == g.target.id):
++            return out
++        for c in (c for i in g.ifs for c in ast.walk(i)):
++            keep = out
++            if isinstance(c, ast.Call) and _name(c.func) in ("is_file", "is_dir", "exists") and isinstance(c.func, ast.Attribute):
++                x, parts = c.func.value, []
++                while isinstance(x, ast.BinOp) and isinstance(x.op, ast.Div) and isinstance(x.right, ast.Constant) and isinstance(x.right.value, str):
++                    parts.insert(0, x.right.value)
++                    x = x.left
++                if parts and isinstance(x, ast.Name) and x.id == g.target.id:
++                    keep = {v for v in out if v[:1] == "/" and OPEN not in v and ROOT.joinpath(v.lstrip("/"), *parts).exists()}
++            elif isinstance(c, ast.Compare) and isinstance(c.left, ast.Attribute) and c.left.attr == "name" and len(c.ops) == 1 and isinstance(c.ops[0], ast.Eq):
++                keep = {v for v in out if os.path.basename(v) in self.values(c.comparators[0])}
++            out = keep or out
++        return out
++
+     def _values(self, n):
+         if isinstance(n, ast.Constant):
+             return {n.value} if isinstance(n.value, str) else set()
+@@ -220,6 +251,8 @@
+             if isinstance(n.op, ast.Div):
+                 return set(sorted(_join(x, y) for x in a for y in b)[:MOST])
+             if isinstance(n.op, ast.Add):
++                if any(isinstance(x, (ast.List, ast.Tuple, ast.ListComp)) or isinstance(x, ast.Call) and _name(x.func) in THROUGH for x in (n.left, n.right)):
++                    return set(sorted(a | self.values(n.right))[:MOST])          # two lists put together, and not two names
+                 return set(sorted(x + y for x in a for y in b)[:MOST])
+             if isinstance(n.op, ast.Mod):
+                 into = n.right.elts if isinstance(n.right, ast.Tuple) else [n.right]
+@@ -227,29 +260,42 @@
+             return set()
+         if isinstance(n, (ast.List, ast.Tuple, ast.Set)):      # any one of what it holds
+             return set(sorted(set().union(*(self.values(e) for e in n.elts)))[:MOST]) if len(n.elts) <= 4 * MOST else set()
++        if isinstance(n, ast.Starred):
++            return self.values(n.value)
++        if isinstance(n, (ast.GeneratorExp, ast.ListComp, ast.SetComp)):
++            return self.chosen(n)
+         if isinstance(n, ast.IfExp):
+             return self.values(n.body) | self.values(n.orelse)
+         if isinstance(n, ast.BoolOp):
+             return set().union(*(self.values(v) for v in n.values))
+-        if isinstance(n, ast.Attribute) and n.attr == "sep":
+-            return {"/"}
++        if isinstance(n, ast.Attribute) and n.attr in ("sep", "pardir"):
++            return {"/" if n.attr == "sep" else ".."}
++        if isinstance(n, ast.Attribute) and n.attr == "parents":
++            return self.above(self.values(n.value))
+         if isinstance(n, ast.Attribute):
+             return {os.path.dirname(v) or "/" for v in self.values(n.value) if v.startswith("/")} if n.attr == "parent" else set()
+         if isinstance(n, ast.Subscript):
+             if isinstance(n.value, ast.Attribute) and n.value.attr == "parents":
+                 out = self.values(n.value.value)
+                 if not (isinstance(n.slice, ast.Constant) and isinstance(n.slice.value, int)):      # one of them, not known which
+-                    return {"/" + "/".join(q[:i]) for v in out if v[:1] == "/" for q in (v.strip("/").split("/"),) for i in range(len(q))}
++                    return self.above(out)
+                 for _ in range(n.slice.value + 1):
+                     out = {os.path.dirname(v) or "/" for v in out if v.startswith("/")}
+                 return out
++            if isinstance(n.value, (ast.List, ast.Tuple, ast.ListComp)) or isinstance(n.value, ast.Call) and _name(n.value.func) in THROUGH:
++                return self.values(n.value)                # one of a list
+             return set()
+         if isinstance(n, ast.Call):
+             f = _name(n.func)
+             on = self.values(n.func.value) if isinstance(n.func, ast.Attribute) else set()
+             args = [self.values(a) for a in n.args]
+             if f in THROUGH and args and not on:
+-                return args[0]
++                return set(sorted(set().union(*args))[:MOST])
++            if isinstance(n.func, ast.Name) and f in self.functions and f not in self.busy:         # what a function of this file gives back
++                self.busy.add(f)
++                out = set().union(*(self.values(v) for v in self.returns.get(id(self.functions[f]), ())))
++                self.busy.discard(f)
++                return set(sorted(out)[:MOST])
+             if f == "join" and "/" in on and n.args and isinstance(n.args[0], (ast.List, ast.Tuple)):
+                 out = {""}
+                 for e in n.args[0].elts:
+diff --git a/tests/test_ignored_reach_m162.py b/tests/test_ignored_reach_m162.py
+index 352de6e47..7aec419b2 100644
+--- a/tests/test_ignored_reach_m162.py
++++ b/tests/test_ignored_reach_m162.py
+@@ -46,6 +46,16 @@
+     "the folder's name alone": 'os.chdir("%s")\n',
+     "a line of shell": 'import subprocess\nsubprocess.run("cat %s/claims/a.json | wc", shell=True)\n',
+     "a parent not known": 'n = int(sys.argv[1])\nx = (V.parents[n] / "%s" / "a.json").read_text()\n',
++    # ADDED 2026-12-25 (main's M165): the root found by walking up, as four hundred files of the record do
++    "a root walked up to": 'R = next(p for p in V.parents if (p / "GENESIS.md").is_file())\nx = open(R / "%s" / "a.json")\n',
++    "by two conditions": 'R = next(p for p in Path(__file__).resolve().parents if (p / "frontier").is_dir() and (p / "GENESIS.md").is_file())\nx = open(R / "%s" / "a.json")\n',
++    "as a string": 'R = str(next(p for p in __import__("pathlib").Path(__file__).resolve().parents if (p / "GENESIS.md").is_file())) + "/"\nx = open(R + "%s/a.json")\n',
++    "from a list with another": 'R = next((q for q in [*V.parents, Path.cwd()] if (q / "GENESIS.md").is_file()))\nx = open(R / "%s" / "a.json")\n',
++    "from two lists": 'R = next(q for q in [V] + list(V.parents) if (q / "GENESIS.md").is_file())\nx = open(R / "%s" / "a.json")\n',
++    "by the folder's name": 'F = next(p for p in V.parents if p.name == "frontier")\nx = open(F.parent / "%s" / "a.json")\n',
++    "in a loop": 'for p in V.parents:\n    if (p / "GENESIS.md").is_file():\n        break\nx = open(p / "%s" / "a.json")\n',
++    "by a function": 'def root():\n    for p in V.parents:\n        if (p / "GENESIS.md").is_file():\n            return p\nx = open(root() / "%s" / "a.json")\n',
++    "os.pardir": 'x = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.pardir, os.pardir, os.pardir, "%s", "a.json"))\n',
+     "one deeper": 'x = (V / "%s" / "a.json").read_text()\n',
+ }
+ TWINS = {
+@@ -53,6 +63,8 @@
+     "a word and no path": 'x = {"%s": 1}["%s"]\n' .replace("%s", A),
+     "a branch's name": 'BRANCH = "origin/%s/physical"\nprint(BRANCH)\n' % A,
+     "a branch handed to git": 'import subprocess\nsubprocess.run(["git", "show", "origin/%s/physical:docs/a.md"])\n' % A,
++    "a root walked up to, and a tracked folder": 'R = next(p for p in V.parents if (p / "GENESIS.md").is_file())\nx = (R / "docs" / "a.md").read_text()\n',
++    "a function that calls itself": 'def f(p):\n    return p if p.is_dir() else f(p.parent)\nx = open(f(V) / "a.json")\n',
+     "a file of that name": 'x = (ROOT / "docs" / "%s.md").read_text()\n' % A,
+     "made by itself": 'D = V / "build"\nD.mkdir(exist_ok=True)\n(D / "a.json").write_text("{}")\n',
+     "another function's name": 'def f():\n    d = "%s"\n    return d\ndef g(d):\n    return (ROOT / d / "a.md").read_text()\n' % A,
+@@ -96,6 +108,14 @@
+     assert _scan({**files, LOCK: HEAD + RUNS[how] + own}) == []
+ 
+ 
++def test_the_condition_says_which_folder_above_is_meant():
++    """not every folder above: the one where GENESIS.md is, so that a finding names one place"""
++    r = IR.Reader(LOCK, IR.ast.parse(HEAD + 'R = next(p for p in V.parents if (p / "GENESIS.md").is_file())\n'))
++    assert r.names[None, "R"] == {"/"}
++    r = IR.Reader(LOCK, IR.ast.parse(HEAD + 'R = next(p for p in V.parents if (p / "no_such_file").is_file())\n'))
++    assert r.names[None, "R"] == {"/", "/frontier", "/frontier/B9999_planted"}                 # it holds for none: any of them
++
++
+ def test_a_folder_that_holds_a_tracked_file_is_there_in_every_clone():
+     text = HEAD + 'x = (ROOT / "%s" / "kept" / "a.json").read_text()\n' % A
+     assert len(_scan({LOCK: text})) == 1
+-- 
+2.43.0
+

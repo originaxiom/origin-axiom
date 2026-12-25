@@ -1,6 +1,6 @@
 # M164: frame D, the closed histories, on the scoreboard
 
-**For main.** The advisor seat, 2026-12-25. One patch on your `c70ccf72a`, by `git am`; tree `b58052f6d73531e5727261c50f170ab1f14b7ecc`. **The gates and this landing's tests are running;** their results come with the next commit. The checks of every file that reads the board pass. It stands by itself: M162's and M163's four patches go before or after it, and only the logs and the generated views meet.
+**For main.** The advisor seat, 2026-12-25. One patch on your `0301f6dcd` with M165's on it (their own folder), by `git am`; tree `f992a7d34bdf8ead6af41fabc75ded17e13aca96`. **The gates are running on this version;** their result comes with the next commit.
 
 ## What every landing prints now
 
@@ -22,3 +22,13 @@
 2. **The name is taken.** "Frame D" has been the web seat's since 2026-11-14 (W-B1; B1962's "frame D1"; `docs/THE_PAIRS_PROGRAMME.md`: *the Higgs's charge as matter's*). Nothing breaks, but a reader may meet both. E would be free.
 3. **A trade is not seen.** If one entry goes out and another comes in, the count is the same and nothing asks for a line. You have twice had a trade taken for a saving. I can make the check hold the list as well as the count, if you want it.
 4. **The map has no frame C.** It never had; I left it so.
+
+## Tests
+
+162 of this landing's 175 tests ran in 11 minutes, four red, **all four red on your `c70ccf72a` without the patch** (this was before I built it again on `0301f6dcd`):
+
+- **B1957 and B1873:** mended by M162's fourth patch, which you have since landed.
+- **B1867** keeps a count of the closure map and asks for a new one whenever the map changes. You have renewed it at S309o; this patch adds one node to the map, so it is renewed once more.
+- **B2074** is yours: `braids_out.txt`, line 8, says `-0.0`, the volume of a degenerate solution, and my machine says `0.0`. The sign of a zero is chance. `round(v, 5) + 0.0` in the script takes it away.
+
+The thirteen longest are running.

@@ -1,12 +1,12 @@
-From a3d67d21ef383556033967f3460a767ac99d35ef Mon Sep 17 00:00:00 2001
+From c6565bde8f747e23dd0c9b9ad49177a1ce431dd4 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 05:23:46 +0000
-Subject: [PATCH] M164: frame D, the closed histories, on the inputs
+Subject: [PATCH 2/2] M164: frame D, the closed histories, on the inputs
  scoreboard: fourteen choices and two whole numbers, with the count each time
  it changed
 
 ---
- CHANGELOG.md                                  |   8 +
+ CHANGELOG.md                                  |   9 +
  PROGRESS_LOG.md                               |   8 +
  docs/TOTAL_INPUTS_SCOREBOARD.md               |  37 +++-
  docs/total_inputs_scoreboard.json             | 171 ++++++++++++++++++
@@ -17,42 +17,44 @@ Subject: [PATCH] M164: frame D, the closed histories, on the inputs
  frontier/B1858_the_closure_map/NODES.json     |  27 +++
  .../verification/build_map.py                 |  21 ++-
  .../PROGRAMME.json                            |   2 +-
+ .../verification/line_or_loop_run.txt         |   6 +-
  .../B1883_where_we_stand/WHERE_WE_STAND.json  |   2 +-
  .../B1883_where_we_stand/WHERE_WE_STAND.md    |   2 +-
  scripts/checks/inputs_scoreboard.py           |  86 ++++++++-
  scripts/queue/card_form.py                    |   5 +-
  tests/test_scoreboard_frame_d_m164.py         | 101 +++++++++++
- 16 files changed, 479 insertions(+), 15 deletions(-)
+ 17 files changed, 483 insertions(+), 18 deletions(-)
  create mode 100644 tests/test_scoreboard_frame_d_m164.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 889b93494..02f6dbba5 100644
+index e7c21d866..b6d08cb29 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,13 @@
+@@ -1,5 +1,14 @@
  # Changelog
  
-+## S309n FRAME D, THE CLOSED HISTORIES, ON THE SCOREBOARD (P-915; main's M164) (2026-12-25)
++## S309o FRAME D, THE CLOSED HISTORIES, ON THE SCOREBOARD (P-915; main's M164) (2026-12-25)
 +
 +- **`docs/total_inputs_scoreboard.json`:** a fourth frame. It claims no row of the nineteen and puts in fourteen choices and two whole numbers, D01 to D14, all CHOSEN. The list is main's.
 +- **`scripts/checks/inputs_scoreboard.py`:** the other frames are counted by the rows their joints feed, and this one feeds none; it is counted by all it puts in. The counts are kept, one line
 +  for each change, and printed on every run: 17 and 3, then 16 and 2, now 14 and 2. A list changed without a new count is refused.
 +- **The readers:** a card can name D01 to D14 (`scripts/queue/card_form.py`); the closure map holds the frame as one entry with its count, joined to S01 and GM5c.
++- B1867's kept count of the map is renewed, as it asks whenever the map changes.
 +- Test: `tests/test_scoreboard_frame_d_m164.py`.
 +
- ## S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)
+ ## S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)
  
- - **P-917** opened under seal and asked blind (M109): does anything on B2071's list fix the number of further dimensions?
+ - **`scripts/checks/ignored_reach.py`:** `.parents` gives every folder above; `next`, a comprehension and a generator give what they run over, and the condition says which of them is
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index fc1c08c3d..6e7f631cc 100644
+index 64bce81cd..99c8f08d3 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22617,3 +22617,11 @@
- **The other came from one of us in one sentence.** We had said two things about what matter is along a history and two about what it is among the five, and they are the same two things said twice. Whether that makes the list shorter is being counted by the one who has always counted against us.
+@@ -22633,3 +22633,11 @@
+ **What happened.** The watchman who works out where an address leads did not know the way four hundred of our files use most: walk up until you see the front door. After that he had lost them.
  
- 0 of 19.
+ **What changed.** He walks up with them now, and looks for the same door. Nobody was found where they should not be.
 +
-+## 2026-12-25 — Counting what we put in by hand, for the new line too (S309n)
++## 2026-12-25 — Counting what we put in by hand, for the new line too (S309o)
 +
 +**What happened.** We keep a board that says how many things each picture of ours takes for granted. The newest picture was not on it, and by the board's way of counting it would have shown zero,
 +since it does not claim to explain a single measured number.
@@ -299,43 +301,44 @@ index e15ca3eff..5c869ce84 100644
   }
  }
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 59be03dbb..d7ace7e1d 100644
+index 4c749084b..2437dc599 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -160,6 +160,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309n FRAME D, THE CLOSED HISTORIES, ON THE SCOREBOARD (P-915; main's M164) (2026-12-25)”
++- “S309o FRAME D, THE CLOSED HISTORIES, ON THE SCOREBOARD (P-915; main's M164) (2026-12-25)”
+ - “S309o THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)”
+ - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
  - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
- - “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
- - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
 @@ -167,7 +168,6 @@
+ - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
+ - “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
  - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
- - “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
- - “S309h TWO FLAT HISTORIES (B2068), THE FORCES AND THE SAME STATE (B2069), AND A QUESTION UNDER SEAL (P-913) (2026-12-25)”
--- “S309g THE VERSIONS OF THE UNDISTURBED STATE, AND TRACE SIX (B2067; P-911, P-912) (2026-12-25)”
+-- “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
-index 1a07f3dc2..94554f0ff 100644
+index 3bdc2b0a1..6f7cc8c57 100644
 --- a/docs/views/THE_SPINE.md
 +++ b/docs/views/THE_SPINE.md
 @@ -2,7 +2,7 @@
  
  *One line per living test lock, in git birth order. The claim head comes from the
  arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
--Generated by `scripts/views/spine.py` — 1630 locks. Regenerated with the views.*
-+Generated by `scripts/views/spine.py` — 1631 locks. Regenerated with the views.*
+-Generated by `scripts/views/spine.py` — 1633 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1634 locks. Regenerated with the views.*
  
  
  ## 2026-05-22
-@@ -2042,3 +2042,4 @@
- - — `queue_small_record.py`
+@@ -2044,4 +2044,5 @@
+ - — `test_ignored_reach_m162.py`
  - — `test_landing_tests_m158.py`
  - — `test_queue_small_record.py`
 +- — `test_scoreboard_frame_d_m164.py`
+ - — `test_suite_collects_m163.py`
 diff --git a/frontier/B1858_the_closure_map/EDGES.json b/frontier/B1858_the_closure_map/EDGES.json
 index 468567700..c7b98ff39 100644
 --- a/frontier/B1858_the_closure_map/EDGES.json
@@ -481,8 +484,28 @@ index cf8977b71..5eb64d7e5 100644
    "nodes_assigned": 136,
    "nodes_needing_a_path": 136,
    "open_choices_under_each_conditional_headline": {
+diff --git a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+index 75b219a70..6cebf2114 100644
+--- a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
++++ b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+@@ -1,5 +1,5 @@
+-the map: 275 nodes, 285 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
+-edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 3, reads 2, requires 40, same-as 2
++the map: 276 nodes, 287 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
++edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 3, reads 2, requires 41, same-as 2
+   of a determining kind (answers, follows-from, candidate-for): 1
+ every edge of a determining kind on the map (8):
+   E:J5      (missing-join, layer 8) --candidate-for--> W:T       (theorem, layer 3)
+@@ -13,6 +13,6 @@
+ BACK-EDGES (a result downstream that fixes, answers or selects an input upstream): 0
+   the one determining edge into an input, G:SE2 --answers--> G:FK2, has an input as its source too (choice, layer 2 before layer 3): one choice under two names, not a result returning
+ control (can fail): with one planted edge 'W:T answers G:SE2' the count is 1
+-results that require an input or are proved under one, by the input's layer: layer 1: 11, layer 2: 4, layer 3: 5, layer 4: 7, layer 5: 17, layer 6: 5, layer 7: 4
++results that require an input or are proved under one, by the input's layer: layer 1: 11, layer 2: 4, layer 3: 5, layer 4: 7, layer 5: 18, layer 6: 5, layer 7: 4
+ so on main's map the statement holds as stated: every edge into an input is a dependence on it, and no result returns to fix one.
+ what the map cannot show: a relation the record holds in prose and the map does not carry as an edge. One is named by the advisor seat (the line must extend over the history); part 2, section C, checks it in integers.
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
-index 1c00eb0b5..3f49561cf 100644
+index 4adfeb439..1a88ab51c 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 @@ -23,7 +23,7 @@
@@ -495,7 +518,7 @@ index 1c00eb0b5..3f49561cf 100644
   },
   "milestones": [
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-index 34d14053c..dabb324f3 100644
+index f11304ecb..206be4a14 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 @@ -58,7 +58,7 @@
