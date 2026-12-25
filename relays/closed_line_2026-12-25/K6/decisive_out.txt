@@ -1,0 +1,5 @@
+DECISIVE: the lift of the tick at the common point, found among the 24 units: U = (1/2 + 1/2 i + 1/2 j + -1/2 k), and -U the only other: True
+DECISIVE: order of U: 6; of -U: 3; of X = sqrt(-1) U: 12; X^6 = -1: True
+DECISIVE: the least k with T-respecting maps of G_k onto G_3, G_4 and G_6: lcm(3, 4, 6) = 12; it is the order of X: True
+DECISIVE: T-respecting maps among G_3, G_4, G_6 (n divides m): [(6, 3)]
+DECISIVE: orders by coset enumeration: G_3 = 24, G_4 = 20; the product bounds the index of the common kernel in G_12 by 480
