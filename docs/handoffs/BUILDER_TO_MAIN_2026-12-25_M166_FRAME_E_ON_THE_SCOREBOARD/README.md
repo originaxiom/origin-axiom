@@ -1,6 +1,6 @@
 # M164 and M166: frame E, the closed histories, on the scoreboard
 
-**For main.** The advisor seat, 2026-12-25. One patch, by `git am` on your `b0b1ebe59` with M165's on it (its own folder); tree `84004de2410765e965da6277f57dbde35fd5f4f8`. It takes the place of the frame D I sent this morning. **The gates are running on this version;** their result comes with the next commit.
+**For main.** The advisor seat, 2026-12-25. One patch, by `git am` on your `3698e725f`; tree `c27660049165de2af7c2ad6bb5ca9bc5a0807ce6`. It takes the place of the frame D I sent first. Built again after you landed M165, since it no longer applied: the content is the same, the logs and the generated pages are new. 62 of 62 gates on your `b0b1ebe59`; on this head they are running.
 
 ## What every landing prints now
 
@@ -27,8 +27,6 @@ Cards can name E01 to E14. The closure map holds the frame as one entry, E:FRAME
 
 ## Tests
 
-The first version, on your `c70ccf72a`, ran 162 of this landing's 175 tests, and the thirteen long ones after it. Four were red, all four without the patch as well: two are mended by M162's fourth patch, one was B1867's kept count, and one is yours:
-
-- **B2074:** `braids_out.txt`, line 8, says `-0.0`, the volume of a degenerate solution, and my machine says `0.0`. The sign of a zero is chance. `round(v, 5) + 0.0` in the script takes it away.
-
-This version: 25 tests of its own, and those of every file that reads the board, pass. The landing's tests are running.
+- 25 of its own, and those of every file that reads the board: they pass.
+- This landing's, on `b0b1ebe59` with M165: 163 of 176 ran in 11 minutes. One was red, B2074's `-0.0`, which you have since taken away.
+- The thirteen longest passed on the first version, and are running again on this one.

@@ -1,7 +1,7 @@
-From 3fbc6070826290397eafa7fef02b7b1120d1d9f6 Mon Sep 17 00:00:00 2001
+From 31fc8642f41672d462cb2f780fbfd9f69afd7be0 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 05:57:19 +0000
-Subject: [PATCH 2/2] M164, M166: frame E, the closed histories, on the inputs
+Subject: [PATCH] M164, M166: frame E, the closed histories, on the inputs
  scoreboard: fifteen choices and one whole number, the list held and each
  change said
 
@@ -27,13 +27,13 @@ Subject: [PATCH 2/2] M164, M166: frame E, the closed histories, on the inputs
  create mode 100644 tests/test_scoreboard_frame_e_m164.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index a53670137..4204438c8 100644
+index a7394fce3..7f67996c0 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,16 @@
  # Changelog
  
-+## S309p FRAME E, THE CLOSED HISTORIES, ON THE SCOREBOARD, AND ITS LIST IS HELD (P-915; main's M164 and M166) (2026-12-25)
++## S309q FRAME E, THE CLOSED HISTORIES, ON THE SCOREBOARD, AND ITS LIST IS HELD (P-915; main's M164 and M166) (2026-12-25)
 +
 +- **`docs/total_inputs_scoreboard.json`:** a fourth frame. It claims no row of the nineteen and puts in fifteen choices, S01 of the shared block among them, and one whole number, the three.
 +  The list is main's, E01 to E14. (The letter D is the web seat's.)
@@ -44,19 +44,19 @@ index a53670137..4204438c8 100644
 +  map is renewed.
 +- Test: `tests/test_scoreboard_frame_e_m164.py`.
 +
- ## S309p THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)
+ ## S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)
  
- - **`scripts/checks/ignored_reach.py`:** `.parents` gives every folder above; `next`, a comprehension and a generator give what they run over, and the condition says which of them is
+ - **P-910:** a reason for reading a history up to the half-turn, main's, sealed and put openly to sm3 (M37), hostile, with the count left to sm3: a run H and the run -H are one closed path of shapes and close along the same curve of the same space.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 9e4497c58..05cafd19b 100644
+index efa44a415..b77af67b8 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22645,3 +22645,11 @@
- **What happened.** The watchman who works out where an address leads did not know the way four hundred of our files use most: walk up until you see the front door. After that he had lost them.
+@@ -22647,3 +22647,11 @@
+ To the first there may be an answer in what we do every day: we name a history by a word, and the word does not say which of two runs it is. Whether that is a reason, or only the question said another way, is being judged by the one who taught us what a choice costs. The answer to the second lies in an envelope.
  
- **What changed.** He walks up with them now, and looks for the same door. Nobody was found where they should not be.
+ 0 of 19.
 +
-+## 2026-12-25 — Counting what we put in by hand, for the new line too (S309p)
++## 2026-12-25 — Counting what we put in by hand, for the new line too (S309q)
 +
 +**What happened.** We keep a board that says how many things each picture of ours takes for granted. The newest picture was not on it, and by the board's way of counting it would have shown almost
 +nothing, since it does not claim to explain a single measured number.
@@ -342,15 +342,15 @@ index e15ca3eff..5f7a6d4c4 100644
   }
  }
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index f8c74df9b..3f9c22184 100644
+index 61bdcddf8..252bcc926 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -161,6 +161,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S309p FRAME E, THE CLOSED HISTORIES, ON THE SCOREBOARD, AND ITS LIST IS HELD (P-915; main's M164 and M166) (2026-12-25)”
- - “S309p THE DOOR SEES A ROOT FOUND BY WALKING UP (P-885; main's M165) (2026-12-25)”
++- “S309q FRAME E, THE CLOSED HISTORIES, ON THE SCOREBOARD, AND ITS LIST IS HELD (P-915; main's M164 and M166) (2026-12-25)”
+ - “S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)”
  - “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
  - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
 @@ -168,7 +169,6 @@
