@@ -1,6 +1,6 @@
 # B2080 — The three waves of matter with a direction are ways in which a closed history can change: on three ticks with any number of further adds its three free lengths, and on a curved one its size and two bendings, which are not the same everywhere
 
-**Verdict: PROVED** for what the waves are (Theorem 1, main's, exact; Theorem 2, sm3's; Theorem 3), with known mathematics named where it is used. That a curved history has no more than three, and the numbers of section 3, are computed on lists, in floating point, by two programs. **Sections 2, 3 and 5 are sm3's** (two thoughts of 2026-12-25, harvest rows 2255 and 2259, its expectations first), made again by main. **Section 1 is main's,** from notes of the same day under seal (`verification/sealed/`), **and agy-exp found the same blind** (M116, harvest row 2267; its expectations first): the same family, the same three lengths, the half-turn that keeps them, and just three waves on each, none of the other hand; and it proved Theorem 1b, which main had only as a list. A hostile reading of the whole is asked (M38 to sm2). The questions of P-922 and P-904. No run is picked. Data-free: nothing here is compared with anything measured. **0 of 19.**
+**Verdict: PROVED** for what the waves are (Theorem 1, main's, exact; Theorem 2, sm3's; Theorem 3), with known mathematics named where it is used. That a curved history has no more than three, and the numbers of section 3, are computed on lists, in floating point, by two programs. **Sections 2, 3 and 5 are sm3's** (two thoughts of 2026-12-25, harvest rows 2255 and 2259, its expectations first), made again by main. **Section 1 is main's,** from notes of the same day under seal (`verification/sealed/`), **and agy-exp found the same blind** (M116, harvest row 2267; its expectations first): the same family, the same three lengths, the half-turn that keeps them, and just three waves on each, none of the other hand; and it proved Theorem 1b, which main had only as a list. Section 4 has been counted strictly by agy-002 (M147, row 2271): no shorter. A hostile reading of the whole is asked (M38 to sm2). The questions of P-922 and P-904. No run is picked. Data-free: nothing here is compared with anything measured. **0 of 19.**
 
 ![The size of the two light waves together on ten curved closed histories, from the least to the greatest, against a wave that is the same everywhere](figures/seen-in-the-light.svg)
 
@@ -98,19 +98,21 @@ Main's program writes f in the regular solutions about the middle of a Dirichlet
 
 *In letters.* Put a rod along each direction at each place. To shift the places is a form of degree nought with a direction; to change the rods is one of degree one; what keeps a change of the rods from fitting together is one of degree two, and so on. These are the 24 numbers of the field. What stands is a change of the rods that fits together and is no mere shift. (Lengths alone, without the turning of the rods, would be 18 numbers with a law of second order; so it is the rods and not the lengths that are the field.)
 
-**The history.** The SM seat's theorem of this morning (B2068, read hostilely): of all closed odd histories just two are flat, the tick with an axis of order three and three ticks with none. *Both have the level five.* So if the whole is to be empty space, with the law of lengths and nothing there to curve them, **three ticks is what is left, and nobody has picked it;** and with it come the five, the four (B2075) and the three. (On the tick with its axis the three edges are one edge, since the tick turns them in a ring and is there a thing one divides by; so there is one copy.)
+**The history.** The SM seat's theorem of this morning (B2068, read hostilely): of all closed odd histories just two are flat, the tick with an axis of order three and three ticks with none. *Both have the level five.* And four flat dimensions beside the three are empty space only if the three are flat. So if the whole is to be empty space **and the further dimensions flat,** three ticks is what is left, and nobody has picked it; and with it come the five, the four (B2075) and the three. (On the tick with its axis the three edges are one edge, since the tick turns them in a ring and is there a thing one divides by; so there is one copy.)
 
-**The list,** if both are put in:
+*[This page's first form left the word flat out, and the SM seat had written it. agy-002 (M147): with a constant in the law of lengths, four dimensions with a curvature of their own beside any hyperbolic history are empty space as well. **The sign of the constant goes with the history:** above nothing for the tick alone, nothing for three ticks, below nothing for the hyperbolic ones; a surface times a line fits none (`verification/empty_space.py`).]*
 
-| on the board now | then |
-|---|---|
-| E04: matter is the forms on the history's space | matter is a change of the history's lengths |
-| E15: what stands leaves exactly one number of further dimensions | the whole is empty space |
-| E14: there are three copies | out |
-| **the whole number, three** | **out** |
-| (nothing on an axis) | no axis. It comes with empty space, since a crease asks for a source; unless the strands of the half-turn, which are creases too, are held against it (sm3). Then it is one choice more |
+**The list,** if both are put in, **counted strictly by agy-002** (M147, harvest row 2271; its expectations before the section was opened):
 
-*That would be fifteen choices, or sixteen, and no whole number.* **Main wants this, so main does not count it.** It is asked of agy-002, line by line (M147), and nothing is changed on the board before the count and the hostile reading are in.
+| on the board now | then | main had hoped | strictly |
+|---|---|---|---|
+| E04 and E14, matter is the forms and there are three copies, **and the whole number, three** | matter is a change of the history's rods | 1 | **2:** that it is a change, with all the degrees of the forms; and that it is one of the whole rods. A change of the volume alone would give one copy, of rods that keep the volume two, and of the lengths alone no law of first order |
+| E15 | the whole is empty space, and the further dimensions flat | 1 | **2:** a law of lengths, and no constant in it |
+| (nothing on an axis) | no axis | 0 or 1 | **1,** since the strands of the half-turn are creases, too, and stand |
+| the other thirteen | as they are | 13 | 13 |
+| **16 choices and 1 whole number** | | 15 or 16, and none | **18, and none** |
+
+**So the list gets no shorter, and nothing is changed on the board.** With E15 left as it is, it is seventeen and none by the same prices: *the whole number can go for one plain choice, as the four did.* What this road gives is a place for the three. It is not a saving.
 
 - *Why a three at all?* Two records have three parities, and on three ticks each edge belongs to one of them. On the longer ones the three are not alike, and no such reason is seen.
 - *What it does not say:* why matter should be a change. In the known case, that of string theory, the reason is that the force along the space is the space's own turning. On this list nothing runs along the history (E16).
@@ -125,7 +127,7 @@ Main's program writes f in the regular solutions about the middle of a Dirichlet
 
 1. That matter carries a direction, or is a change, and that there is no axis: neither is on the board, and neither has a reason.
 2. **Where the space is hyperbolic the level is never five:** of the five histories of that level none closes so with no axis (section 1; row 2260). So a fixed number of section 3 and the five cannot be had together, just as the closed line says of its three lengths (B2079).
-3. *Empty space is brought in.* Gravity has not been on this line. Its law is a premise, and at one loop there is a term at each special point (B2066, B2068).
+3. *Empty space is brought in.* Gravity has not been on this line. Its law is a premise, that it has no constant is a second one, and at one loop there is a term at each special point (B2066, B2068).
 4. *On the longer histories the three are not alike* (agy-exp): the line's length, a size and a shear, and nothing turns one into another. On three ticks they are alike only where the three edges are equal.
 5. *Lengths that are free are light things themselves.* If the history's three lengths can change for nothing, there are three light scalars, and nobody has seen one. Two things can be said to that. The three waves do not need the lengths to be free: their net number does not hang on any length (B2076), so whatever holds the lengths, the three stay. And on three ticks the matter holds two of the three itself: at one loop, with so many more fermions than bosons, of all boxes of one volume the one with equal edges has the least energy (`verification/what_holds_the_shape.py`; computed). *So the shape that the tick turns in a ring, and on which the three are alike, is the one that energy prefers.* The size is not held; the same energy pushes it open.
 6. *A net number.* On every closed odd history with no axis there are three more waves of the one hand than of the other. That there are just three is proved for the family of section 1 and computed for the fourteen of section 2. On the tick there are five.

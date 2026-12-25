@@ -1,5 +1,13 @@
 # Changelog
 
+## S309y A STRICT COUNT, NO SHORTER (M147); WHAT IT TAKES TO TELL A HISTORY FROM ITS REVERSE (B2081); B2079 READ HOSTILELY (M146) (P-904, P-916, P-920) (2026-12-25)
+
+- **B2080, section 4,** counted by agy-002 (M147, row 2271): matter as a change of the history, and empty space, would be eighteen choices and no whole number, against sixteen and one; seventeen and none if E15 stays. No shorter; nothing changes on the board. **Corrected:** "empty space leaves only three ticks" had lost the words "with flat further dimensions"; with a constant in the law of lengths every curved history is empty space, and the sign of the constant goes with the history (`empty_space.py`). In the path, the law map and the error ledger too.
+- **B2081** (PROVED, the SM seat's, row 2268): if ab - ba has rank two or less every word has the trace of its reverse; so a state on a closed odd history with no axis needs four places more than hands before a word is told from its reverse, and three places never tell. Read hostilely by agy-exp (M117, row 2272): it stands, with an axis as well, and the bound is reached for every number of hands.
+- **B2079** read hostilely (agy-002, M146, row 2270): the rule stands; a step of its proof on the free group is agy-002's; the title is smaller; 36 of 47 histories are curved; three triples are certain by enclosure.
+- Notes M148 (agy-002), M118 (agy-exp), M109 (sm).
+- Two pins moved.
+
 ## S309x THE THREE WAVES WITH A DIRECTION ARE THE WAYS A HISTORY CAN CHANGE (B2080); Q0268 SETTLED (P-904, P-920, P-922) (2026-12-25)
 
 - **B2080** (PROVED for what the waves are; numbers in floating point): for every m from 2 on, L^(m-2) F F F closed with no axis is a line times a disc with a mirror edge, a half-turn and an m-th turn; it has exactly three free lengths, and the forms with a direction have exactly three waves on it, the changes of these lengths; its level is five for m = 2 and 3 only. On hyperbolic histories the three are the size and sm3's two tensors without trace and curl, two net on every one, two and no more on fourteen, with a pure number each (1.0136 on five ticks). Which closed history is curved is read off its letters on all of up to ten adds (eleven by agy-exp).

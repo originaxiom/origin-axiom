@@ -354,3 +354,5 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *When a result fixes a number, go through the theorems it leans on and ask of each whether that number was already in it.*
 - **A word asked to do a second job (main's own, 2026-12-25; agy-002's M142).** To keep two dimensions out of B2075 without a new choice main read "matter has a spin there" as "something can turn there". On the same page the word had only ever meant a hand, and in two dimensions there is one. The author had been told that the four still costs nothing.
   *If a word on the list is asked to do a second job, it is a second entry.*
+- **A word of somebody else's dropped on the way (main's own, 2026-12-25; agy-002's M147).** The SM seat had written that four *flat* dimensions beside the three are empty space only if the three are flat (B2068). Main carried it on as "if the whole is empty space, three ticks is what is left" (B2080), and told the author so. With a constant in the law of lengths every curved history is empty space as well.
+  *When a theorem is carried to another page, its conditions go with it, word by word.*

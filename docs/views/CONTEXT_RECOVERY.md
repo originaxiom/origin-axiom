@@ -50,7 +50,7 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 **The four comes with the five (B2075):** matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two. If a field may run along the five, two dimensions stand beside the four, and with a field of forms six and more. So the number goes for two choices: that nothing runs along the history, and that nothing else is there. Of the two whole numbers one is left, the three. **Which history (P-920):** each brings the group of its own level, and only five histories have the level five; that had never been counted. They are the only ones on which what stands leaves one number of further dimensions and no other, so the five and the four can be said with one yes. It is a choice, and no reason for it is known.
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
-**Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): the ways in which the history can change. Three ticks, with any further adds, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two bendings, and there something light can see where it is. If matter were a change of the history and not a value on it, and the whole empty space, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. That is a hope with a count that is not made yet.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (the same thinker, against the first thought).*
+**Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): the ways in which the history can change. Three ticks, with any further adds, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two bendings, and there something light can see where it is. If matter were a change of the history and not a value on it, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
 **The half-turn (B2074):** the one move beside nothing that every move leaves as it is undoes both records. Read up to it a closed history is the three-sphere with a closed braid of three strands in it: for the tick a single loop, wound three times round an axis that upstairs is the figure-eight knot; for three ticks the Borromean rings. What a history does to its own five things cannot stand, and what it does twice can: it leaves three and turns
 two, on every closed odd history, and matter comes in two halves that need one another, what feels the weak force and what does not. No choice is saved; the split no longer sits on a record.
 **What a closed history does not give by itself (B2066):** a sign on a record, which energy at one loop is against and no free matter can feel, and the three. The three is still put in by hand (P-904), and so is that a history is read up to the half-turn (P-910).
@@ -83,8 +83,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1777 |
-| … PROVED | 1266 |
+| arcs with a verdict file | 1778 |
+| … PROVED | 1267 |
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
@@ -94,13 +94,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 582 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2269 |
+| harvest rows (the last number) | 2272 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2081 | PROVED | “A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if the commutator of two matrices has rank two or le…” |
 | B2080 | PROVED | “THE THREE WAVES OF MATTER WITH A DIRECTION ARE WAYS IN WHICH A CLOSED HISTORY CAN CHANGE (PROVED for what they are; data-free): for every m from 2 on the history of three ticks and m - 2 further adds, closed with no axi…” |
 | B2079 | PROVED | “ON A CURVED CLOSED HISTORY THAT KEEPS THE THREE PARITIES EACH HAS A FIXED LENGTH (PROVED for the rule of which are equal; the lengths computed in floating numbers; the work of the session of the closed line, made again…” |
 | B2078 | PROVED | “IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known since Dobrescu and Poppitz, 2001): on a closed odd h…” |
@@ -112,7 +113,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2072 | PROVED | “THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straig…” |
 | B2071 | PROVED | “IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps an…” |
 | B2070 | PROVED | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made…” |
-| B2069 | PROVED | “IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2)…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -163,6 +163,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S309y A STRICT COUNT, NO SHORTER (M147); WHAT IT TAKES TO TELL A HISTORY FROM ITS REVERSE (B2081); B2079 READ HOSTILELY (M146) (P-904, P-916, P-920) (2026-12-25)”
 - “S309x THE THREE WAVES WITH A DIRECTION ARE THE WAYS A HISTORY CAN CHANGE (B2080); Q0268 SETTLED (P-904, P-920, P-922) (2026-12-25)”
 - “S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)”
 - “S309v B2075 READ HOSTILELY (M142); SIX FURTHER DIMENSIONS (B2078); TWO OUT AND TWO IN ON THE BOARD (P-904, P-910, P-917, P-919, P-921) (2026-12-25)”
@@ -170,11 +171,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)”
 - “S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)”
 - “S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)”
-- “S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309x, with B2080 (PROVED for what the waves are), no run chosen).** The three waves of matter that carries a direction are the ways in which its history can change. Three ticks, with any number of further adds at one place, has exactly three free lengths when it is closed with no axis, and the three waves are the changes of these; found blind by agy-exp as well. On a curved history they are its size and two bendings (sm3), and these two are not the same everywhere, so that a history shows itself in something light. **A hope goes with it:** if matter is a change of the history and the whole is empty space, three ticks is what is left without being picked, and the five, t…”
+“LATEST (2026-12-25, S309y, with B2081 (PROVED, the SM seat's), no run chosen).** agy-002 has counted strictly what it would do to the list if matter were a change of the history and the whole empty space (B2080, section 4): eighteen choices and no whole number, against sixteen and one. **So the list gets no shorter,** and the board stands. Main had left a word out on the way: empty space leaves only three ticks if the further dimensions are flat; with a constant in the law of lengths every curved history is empty space as well. The SM seat's lemma has its page: what can tell a word from its reverse on a closed history has four places more than hands, so the three copies are not the three pl…”
 
 ## Completeness (nothing skipped silently)
 

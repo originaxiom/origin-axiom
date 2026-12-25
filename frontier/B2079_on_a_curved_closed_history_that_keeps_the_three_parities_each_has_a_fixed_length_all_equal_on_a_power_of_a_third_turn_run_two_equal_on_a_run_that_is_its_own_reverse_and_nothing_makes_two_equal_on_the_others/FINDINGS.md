@@ -1,6 +1,6 @@
-# B2079 — On a curved closed history that keeps the three parities each of them has a fixed length: all equal on a power of a run that turns the cube by a third, two equal on a run that is its own reverse, and nothing makes two equal on the others
+# B2079 — On a curved closed history that keeps the three parities each of them has a fixed length: all equal on a power of a run that turns the cube by a third, two equal on a run that is its own reverse, and on the others met so far all three different
 
-**Verdict: PROVED** for the rule of which are equal (Theorem 1, by hand; Mostow's rigidity cited); the lengths are computed, in floating numbers. **The work of the session of the closed line** (cld-fermat, package K7, harvest row 2257; its expectations first, two computations and a hostile reading with a third, all inside that session), made again by main with a program of its own. Main adds a written proof of the rule and section 3. A hostile reading is asked (M146 to agy-002). The question of P-916. No run is picked. Data-free: nothing here is compared with anything measured. **0 of 19.**
+**Verdict: PROVED** for the rule of which are equal (Theorem 1, by hand; Mostow's rigidity cited); the lengths are computed, in floating numbers. **The work of the session of the closed line** (cld-fermat, package K7, harvest row 2257; its expectations first, two computations and a hostile reading with a third, all inside that session), made again by main with a program of its own. Main adds a written proof of the rule and section 3. **Read hostilely by agy-002** (M146, harvest row 2270; its expectations first): the rule stands. The proof of part b had a step missing, which agy-002 has supplied; the title said too much, a list had lost one history, and two counts took in histories that are not curved. All is mended where it stood. *(The folder's name still says that nothing makes two equal on the others; that is not proved.)* The question of P-916. No run is picked. Data-free: nothing here is compared with anything measured. **0 of 19.**
 
 ![The three lengths of the three parities on eleven closed histories](figures/three-lengths.svg)
 
@@ -24,9 +24,9 @@ Two records have three parities: odd and even, even and odd, odd and odd. Some h
 
 **Theorem 1 (the session's). a. If the run is a power of a shorter run that turns the cube by a third, the three lengths are equal. b. If the run is its own reverse, two of them are equal; the third is that of the parity which the reversal keeps, and it can be read off the word.**
 
-*Proof.* a. The shorter run goes with its own power, so it is a symmetry of N, and it turns the three parities in a ring. b. Write the run in the letters L and P, the swap. It is its own reverse when, read as a ring, it is U U' with both U and U' their own reverse. The inverse of L is L with the sign of the second record changed before and after, and that of P is P so changed and turned by a half; so U, with that change of sign, takes the history to its inverse up to the half-turn, and that is a symmetry of N. Modulo 2 each letter exchanges two of the parities. The run keeps all three, so its number of letters is even; and its number of swaps is odd. So one of U and U' has an odd number of swaps. A word that is its own reverse has them in pairs but for the letter in the middle, so there the middle letter is a swap and the number of letters is odd; and then it is odd in the other one, too. *An odd word that is its own reverse is modulo 2 one exchange, carried over: it exchanges two parities and keeps one.* Symmetries keep lengths (Mostow). QED (`verification/parity_rule.py`, on every such run of up to 13 adds)
+*Proof.* a. The shorter run goes with its own power, so it is a symmetry of N, and it turns the three parities in a ring. b. Write the run in the letters L and P, the swap. It is its own reverse when, read as a ring, it is U U' with both U and U' their own reverse. Let S change the sign of the second record, as an exact map of the free group: x goes to y x y^-1 and y to y^-1. Then S L S is the inverse of L, and S P S is H P, with H the half-turn; H goes with L, and P turns it into its inverse. *H done twice is not nothing, but the full turn round the loop of the two records,* so the H's have to be watched (agy-002). Put F = U S. Two neighbouring swaps undo each other's H, and an odd number leaves one: F takes the run W to W^-1, up to one H or its inverse in front. Done twice, since W turns H round as well, that H is gone: **F W W F^-1 is the inverse of W W exactly,** and so F is a symmetry of N. (Of N, and not of the space with T divided out.) Modulo 2 each letter exchanges two of the parities. The run keeps all three, so its number of letters is even; and its number of swaps is odd. So one of U and U' has an odd number of swaps. A word that is its own reverse has them in pairs but for the letter in the middle, so there the middle letter is a swap and the number of letters is odd; and then it is odd in the other one, too. *An odd word that is its own reverse is modulo 2 one exchange, carried over: it exchanges two parities and keeps one.* Symmetries keep lengths (Mostow). QED (`verification/parity_rule.py`, on every such run of up to 13 adds; `verification/reversal.py`, the map F)
 
-*Where neither holds nothing makes two of them equal.* That they do differ there is computed, on the runs below.
+*Where neither holds no symmetry of the run makes two of them equal* (agy-002, for every run, by the units of real quadratic orders and by continued fractions). That another symmetry of the closed space does it, or chance, is not excluded: the closed loop of the two records is much longer than the three lengths, so the known way to exclude it is not open. That they do differ is computed, on the runs below.
 
 ## 2. The nine of the session
 
@@ -48,7 +48,7 @@ The session has the same triples, to every place that both keep, and says which 
 
 ## 3. More of them, if matter is the forms (main's)
 
-A wave with a hand asked once for a history that leaves the cube of the undisturbed state unturned. If matter is the forms (B2071) every closed odd history has its wave, and the cube says nothing. Then all histories that keep the three parities count, and up to eleven adds there are 47 and not 13. On 26 of them neither of the two reasons holds. The first ones with three different lengths have nine adds:
+A wave with a hand asked once for a history that leaves the cube of the undisturbed state unturned. If matter is the forms (B2071) every closed odd history has its wave, and the cube says nothing. Then all histories that keep the three parities count (that they keep them is put in, for the question asks for it), and up to eleven adds there are 47 and not 13; 36 of them are curved, and not nine. On 26 of the 47, and on 22 of the curved, neither of the two reasons holds. The first ones with three different lengths have nine adds:
 
 | history | adds | trace | own level | volume | the three lengths (main) | alike |
 |---|---|---|---|---|---|---|
@@ -56,17 +56,17 @@ A wave with a hand asked once for a history that leaves the cube of the undistur
 | L L L F L F F F F | 9 | 40 | 401 | 9.464855 | 0.224933, 0.773742, 0.812040 | none |
 | L L F L F L F F F | 9 | 48 | 577 | 11.335849 | 0.396518, 1.039139, 1.377558 | none |
 
-(The reverses of the last two have the same three. On L L F F F, L L F L L F F, L L L L F L L F F and its reverse the program meets no curved space.)
+(The reverses of the last two have the same three. On L L F F F, L L F L L F F, L L L L L L F F F, L L L L F L L F F and its reverse the program meets no curved space.)
 
 ## 4. What it can be used for, and what not
 
 - **None of them has five for its own level** (for the nine that is the session's own limit, `verification/session/own_level_out.txt`). Of the five histories of level five only three ticks keeps the three parities, and there the three lengths are free. *So matter of five things and three fixed lengths are not to be had together, as long as the index of matter is the run's own level.*
-- The rule is the one that the SM seat finds for waves in the place of lengths (harvest row 2256): what tells the three apart is that the run is no power, and what tells the run from its reverse needs a run that is not its own reverse.
+- The rule is the one that the SM seat finds for waves in the place of lengths (harvest row 2256): all three are apart where the run is neither a power nor its own reverse, and only such a run can be told from its reverse.
 - *No reading is attached to a length or to a ratio of two.*
 
 ## 5. What stands against it
 
-1. No length is enclosed: the lists of closed curves are in floating numbers. That a curve is the shortest, and not only the shortest met, rests for the nine on three listings that agree, and for the three of section 3 on one.
+1. **On three histories the lengths are certain:** agy-002 has enclosed the structure of L F L F F F F, L L F L L F L L F and L L L F L F F F F in intervals, and shown by a list with nothing left out that the three are the shortest. On the others the lists of closed curves are in floating numbers, and that a curve is the shortest, and not only the shortest met, rests on listings that agree.
 2. That N is hyperbolic is enclosed in ball arithmetic by the session for the nine, on a triangulation that one program made; for the three it rests on that program.
 3. Which history: nothing here says. To name one is as many choices as it takes to say it (row 2238).
 

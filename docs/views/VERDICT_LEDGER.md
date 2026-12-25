@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1777 of 1777 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1778 of 1778 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1266)
+## PROVED (1267)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1278,6 +1278,7 @@
 | `B2078` | “IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known since Dobrescu and Poppitz, 2001): on a closed odd history with no axis, with one field of forms beside, exactly one of the three fields of SU(5) that can run along it stands, by a consistency condition, the sign of type 3 + 2, which leaves the twelve forces of the Standard Model; the sign gives what feels the weak force the one hand and what does not the other; the anomaly of n copies is n/3 times a product of two whole classes, so that n has to be a multiple of three; it is no shorter than the list for four dimensions, since six dimensions, the field of forms and what becomes of two of the six are put in.” |  | 0 |
 | `B2079` | “ON A CURVED CLOSED HISTORY THAT KEEPS THE THREE PARITIES EACH HAS A FIXED LENGTH (PROVED for the rule of which are equal; the lengths computed in floating numbers; the work of the session of the closed line, made again by main; data-free): on an odd history closed with no axis that keeps the three parities of two records and whose space is hyperbolic, the shortest closed curves of the three parities have the same length if the run is a power of a run that turns the cube by a third, two of them have the same if the run is its own reverse, and the parity that differs can be read off the word; on the nine such histories of up to eleven adds that leave the cube unturned, and on three more of up to nine adds that turn it by a half, the word tells it all, and where it knows of no reason the three differ; none of them has the level five.” |  | 0 |
 | `B2080` | “THE THREE WAVES OF MATTER WITH A DIRECTION ARE WAYS IN WHICH A CLOSED HISTORY CAN CHANGE (PROVED for what they are; data-free): for every m from 2 on the history of three ticks and m - 2 further adds, closed with no axis, is a line times a surface, the surface with T divided out a disc with a mirror edge and with one half-turn and one m-th turn inside; it has exactly three free lengths, and a field that is the forms with a direction has on it exactly three waves, all of one hand, which are the changes of these three lengths; its level is five for m = 2 and m = 3 and no other; on a closed hyperbolic history with no axis one of the three is the size and the other two (sm3) are the symmetric tensors without trace and curl, the first cohomology of the group with space-time for coefficients, two net on every such history, two and no more on the fourteen computed, and not the same everywhere, with a pure number each, 1.0136 on five ticks.” |  | 0 |
+| `B2081` | “A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if the commutator of two matrices has rank two or less every word in them has the trace of the word read backwards; on a closed odd history, with an axis or without, the loop round both records is 1 on as many places as there are net hands, and the rank of what is left is even; so a state that tells has four places more than hands, three places never tell, one hand needs five and three hands seven, and the bound is reached for every number of hands; and the three copies of matter are not the three places of one state of the records that tells a history from its reverse.” |  | 0 |
 
 ## NEGATIVE (392)
 

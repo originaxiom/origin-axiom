@@ -20090,7 +20090,9 @@
   },
   "B2079": {
    "slug": "on a curved closed history that keeps the three parities each has a fixed length all equal on a power of a third turn run two equal on a run that is its own reverse and nothing makes two equal on the others",
-   "motifs": [],
+   "motifs": [
+    "feedback"
+   ],
    "refs": [
     "K7"
    ],
@@ -20145,6 +20147,18 @@
    ],
    "obstacle": "measure",
    "obstacle_conf": 5,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2081": {
+   "slug": "a state on a closed odd history needs four places more than hands before a word can be told from its reverse for two matrices whose commutator has rank two give every word the trace of its reverse",
+   "motifs": [
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 10,
    "status": "banked",
    "domain": "arithmetic"
   },

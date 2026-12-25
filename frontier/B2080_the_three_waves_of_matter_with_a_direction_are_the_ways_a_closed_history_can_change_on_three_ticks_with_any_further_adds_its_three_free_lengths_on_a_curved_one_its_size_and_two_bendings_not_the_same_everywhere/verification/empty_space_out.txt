@@ -1,0 +1,4 @@
+the tick, no axis: round                                       four further dimensions of curvature 2/3, constant 5
+three ticks: flat                                              four further dimensions of curvature 0, constant 0
+hyperbolic                                                     four further dimensions of curvature -2/3, constant -5
+three ticks with adds at one place: a surface times a line     no constant will do

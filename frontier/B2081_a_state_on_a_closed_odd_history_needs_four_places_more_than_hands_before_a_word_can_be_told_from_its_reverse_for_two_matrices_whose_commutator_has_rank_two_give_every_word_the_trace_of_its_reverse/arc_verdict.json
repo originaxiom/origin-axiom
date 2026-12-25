@@ -1,0 +1,26 @@
+{
+ "id": "B2081",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat, whose lemma and theorem these are (its page of 2026-12-25, harvest row 2268); gone through by main by hand, and tried on pairs and states of main's own",
+  "agy-exp's hostile reading (M117, row 2272; expectations first): the lemma stands, a second proof, the theorem with an axis, the bound sharp for every number of hands"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "states of the two records on odd runs closed along T T, with or without an axis; with one, for unitary states and matter that is the forms",
+  "object": "whether the trace of a word differs from that of the word read backwards",
+  "reach": "class",
+  "hypotheses": "flat states; the lemma over any field of characteristic 0"
+ },
+ "claim_one_line": "A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if the commutator of two matrices has rank two or less every word in them has the trace of the word read backwards; on a closed odd history, with an axis or without, the loop round both records is 1 on as many places as there are net hands, and the rank of what is left is even; so a state that tells has four places more than hands, three places never tell, one hand needs five and three hands seven, and the bound is reached for every number of hands; and the three copies of matter are not the three places of one state of the records that tells a history from its reverse.",
+ "weave_or_thread": "weave (every closed odd history; no run picked)"
+}

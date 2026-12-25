@@ -22727,3 +22727,15 @@ That three has been known for twenty-five years, for particles whose hands were 
 **And on the other histories, the curved ones,** two of the three are not the same everywhere. There something light can tell where it is. It is the first time on this road that a history shows itself in something we could, in principle, meet.
 
 0 of 19.
+
+## 2026-12-25 — Somebody else counted (S309y)
+
+**We had a hope at noon:** that the three would go off our list of things put in by hand, and that the list would get shorter. We did not trust ourselves to count, and asked somebody who gains nothing by it. The answer: the three can go, and what has to come in for it costs as much. *No shorter.*
+
+**And a word had fallen out on the way.** We had said that if the world is empty there is only one history left. One of us had written it with care: if the world is empty *and flat.* We carried the sentence to another page and lost the last word. An empty world may be curved all by itself, and then every history of ours is allowed again.
+
+**What is left is still something.** On three ticks and their kin there is a place for a three, and nobody writes the number down. But why matter should be a change, and not a thing, nobody knows, and we have now paid for that sentence what it costs.
+
+**Another thought went the same way, and left a theorem behind.** It takes three to tell a story from the same story told backwards. That is true of stories. For what lives on one of our closed histories it takes four more than there are hands.
+
+0 of 19.

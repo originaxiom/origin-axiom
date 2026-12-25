@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1777** |
-| words of findings prose | **1,681,045** |
+| research arcs with findings | **1778** |
+| words of findings prose | **1,683,367** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1777** (100.0 %) |
+| arcs carrying an authored verdict | **1778** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1266 |
+| PROVED | 1267 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2080`** (4137 words, 0 locks)  
-“THE THREE WAVES OF MATTER WITH A DIRECTION ARE WAYS IN WHICH A CLOSED HISTORY CAN CHANGE (PROVED for what they are; data-free): for every m from 2 on the history of three ticks and m - 2 further adds, closed with no axis, is a line times a surface, the surface with T divided out a disc with a mirror edge and with one half-turn and one m-th turn inside; it has exactly three free lengths, and a field that is the forms with a direction has on it exactly three waves, all of one hand, which are the changes of these three lengths; its level is five for m = 2 and m = 3 and no other; on a closed hyperbolic history with no axis one of the three is the size and the other two (sm3) are the symmetric tensors without trace and curl, the first cohomology of the group with space-time for coefficients, two net on every such history, two and no more on the fourteen computed, and not the same everywhere, with a pure number each, 1.0136 on five ticks.”  
-`B2080_the_three_waves_of_matter_with_a_direction_are_the_ways_a_closed_history_can_change_on_three_ticks_with_any_further_adds_its_three_free_lengths_on_a_curved_one_its_size_and_two_bendings_not_the_same_everywhere/FINDINGS.md`
+**PROVED — `B2081`** (1806 words, 0 locks)  
+“A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if the commutator of two matrices has rank two or less every word in them has the trace of the word read backwards; on a closed odd history, with an axis or without, the loop round both records is 1 on as many places as there are net hands, and the rank of what is left is even; so a state that tells has four places more than hands, three places never tell, one hand needs five and three hands seven, and the bound is reached for every number of hands; and the three copies of matter are not the three places of one state of the records that tells a history from its reverse.”  
+`B2081_a_state_on_a_closed_odd_history_needs_four_places_more_than_hands_before_a_word_can_be_told_from_its_reverse_for_two_matrices_whose_commutator_has_rank_two_give_every_word_the_trace_of_its_reverse/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

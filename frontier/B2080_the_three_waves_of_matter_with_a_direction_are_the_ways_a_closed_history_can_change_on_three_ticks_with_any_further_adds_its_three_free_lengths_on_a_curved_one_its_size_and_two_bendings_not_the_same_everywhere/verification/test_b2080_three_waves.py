@@ -67,3 +67,8 @@ def test_the_seals():
          'EMPTY_SPACE_AND_THE_LIST.md': 'adb7781016d14a3dcd19e9b4b2c02dd2b9089c14f1ac6ae4ec8a4c762c9141fa',
          'WHICH_ARE_CURVED.md': '46cdb174215016879de2b15a14fd9f3ecd088ef5f7dc1aa96f8ba9a141039982'}
     assert all(hashlib.sha256((HERE/'sealed'/f).read_bytes()).hexdigest() == h for f, h in H.items())
+def test_empty_space_with_a_constant():
+    """section 4: the sign of the constant goes with the history, and without the word flat three ticks is not alone (agy-002, M147)"""
+    import empty_space as es
+    B = {k: es.beside(c) for k, c in es.KINDS.items()}; round_, flat, curved, product_ = B.values()
+    assert round_[2] > 0 and flat[1:] == (0, 0) and curved[2] == -5 and curved[1] == es.Q(-2, 3) and product_ is None and '| **16 choices and 1 whole number** | | 15 or 16, and none | **18, and none** |' in PAGE

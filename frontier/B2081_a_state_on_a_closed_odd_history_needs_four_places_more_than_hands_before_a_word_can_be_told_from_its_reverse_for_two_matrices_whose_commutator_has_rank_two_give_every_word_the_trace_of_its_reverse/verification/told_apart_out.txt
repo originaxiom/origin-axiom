@@ -1,0 +1,6 @@
+size 3: rank of ab - ba [2, 2, 2], words to length 9 that tell [None, None, None];   rank [3, 2, 3], the first that tells ['aababb', None, 'aababb']
+size 4: rank of ab - ba [2, 2, 2], words to length 9 that tell [None, None, None];   rank [4, 4, 4], the first that tells ['aababb', 'aababb', 'aababb']
+size 5: rank of ab - ba [2, 2, 2], words to length 9 that tell [None, None, None];   rank [5, 5, 5], the first that tells ['aababb', 'aababb', 'aababb']
+size 3 on LLLP, closed with no axis: residual 1e-15, hand 1, rank of ab - ba 2, words of up to eight letters differ from their reverses by up to 9.9e-16
+size 4 on LPLLPLLLP, closed with no axis: residual 2e-15, hand 0, rank of ab - ba 4, words of up to eight letters differ from their reverses by up to 0.12
+size 5 on LPLLPLLLP, closed with no axis: residual 9e-15, hand 1, rank of ab - ba 4, words of up to eight letters differ from their reverses by up to 2.5

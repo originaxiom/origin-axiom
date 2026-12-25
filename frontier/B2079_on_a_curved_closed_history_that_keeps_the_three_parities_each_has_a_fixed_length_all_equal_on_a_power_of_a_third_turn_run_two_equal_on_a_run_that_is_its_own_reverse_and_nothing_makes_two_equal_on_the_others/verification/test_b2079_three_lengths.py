@@ -30,8 +30,20 @@ def test_the_page_says_what_the_outputs_say():
     for r, v in OUT.items():
         if r == 'LLLFFFFLF': continue
         assert '| %s | %d | %d | %d | %.6f | %s |' % (' '.join(r), len(r), rule.trace(r), rule.level(r), v[0], ', '.join('%.6f' % x for x in v[1:])) in page, r
-    assert 'there are 47 and not 13. On 26 of them' in page
+    assert 'there are 47 and not 13; 36 of them are curved, and not nine. On 26 of the 47, and on 22 of the curved,' in page
 def test_one_length_again():
     """the shortest run again, if SnapPy is here"""
     import pytest; pytest.importorskip('snappy'); from three_lengths import lengths
     v, l = lengths('LFLFFFF'); assert abs(v - 8.260902) < 1e-5 and rule.alike('LFLFFFF') == 'two' and abs(l[0] - l[1]) < 1e-9 and abs(l[2] - 0.833469) < 1e-5
+def test_how_many_are_curved():
+    """by the rule read off the letters (B2080): three ticks with adds at every place, or five ticks and more; 36 of the 47 and 9 of the 13, and 22 of the 26 without a reason (agy-002, M146)"""
+    def places(r): i = r.index('F'); w = r[i + 1:] + r[:i + 1]; return [len(x) + 1 for x in w.split('F')[:-1]]
+    R = [r for a in range(1, 12) for r in rule.odd_runs(a)]; C = [r for r in R if len(places(r)) >= 5 or (len(places(r)) == 3 and min(places(r)) > 1)]
+    assert (len(C), sum(rule.alike(r) == 'none' for r in C), sum(rule.cube(r.replace('F', 'LP')) == 1 for r in C)) == (36, 22, 9); ring = lambda r, s: len(r) == len(s) and r in s + s
+    assert all(any(ring(r, s) for s in C) for r in OUT)
+def test_the_reversal_keeps_the_closed_space():
+    """the step that was missing: the four identities on the free group, and the map F on every way of reversing the odd runs of up to seven adds that keep the parities"""
+    import reversal as rv
+    assert all(rv.identities().values()); turn = lambda w: [w[i:] + w[:i] for i in range(len(w))]
+    ways = [(U, V) for k in range(3, 8) for r in rule.odd_runs(k) for v in turn(r.replace('F', 'LP')) for U, V in rule.parts(v) if V]; assert len(ways) == 58 and all(rv.kept(U, V) for U, V in ways)
+    assert not rv.kept('LLPLP', 'LP')                                             # a control: these two parts are not their own reverse
