@@ -23,7 +23,7 @@ B2086 names a law with no room for other terms, *made of nothing but the algebra
 | 4 | a change of the rods with a misfit, a shift with the next |
 | 5 and more | nothing |
 
-- **Only with three directions do the changes of the rods have a law by themselves.** Then it is this one term and one more, of order three and without a difference, the volume. There is one constant before the whole, and no other term.
+- **Only with three directions do the changes of the rods have a law by themselves.** Then it is this one term and one more, of order three and without a difference, the volume. There is one constant before the whole, and no other term. *[23:01 UTC: true for ordinary numbers, and this page did not say so. With the numbers that matter has, which change sign when exchanged, the first of the two terms is nothing (sm3, M48; main for the form used here). So this is no reason for the three, nor for the two records. What is left of the section is the volume, and what five letters make of it.]*
 - *A second way to the same three:* some changes or other have a law with two, three or four directions, and x to -x turns space over, which the hand needs, only if their number is odd.
 - So K11's sentence does more than it was brought for. It settles how three waves couple; it also brings the term with the difference; and it says how many directions there have to be.
 - **On three ticks the directions are the two records and the tick.** If every record is a direction and the tick is one more, then three directions say two records. (P-201 asked why two. B1677 has another answer, within its scope. The two have nothing to do with one another.)
