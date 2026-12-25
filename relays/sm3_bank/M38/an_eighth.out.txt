@@ -1,0 +1,8 @@
+left halves tried: 1286 ; a law just when they pair off, and size = 8 x hand: True
+kinds by size: {8: 1, 16: 2, 24: 3, 32: 5}
+theorem 2, l to 8, axes to 12: True ; forms with a direction, no axis to order 6: [3, 1, 1, 1, 1, 1]
+   of these the part (0, 1): [1, 1, 1, 1, 1, 1]  the part (1, 2): [2, 0, 0, 0, 0, 0]
+R of the forms with a direction, by total spin s(s + 1): {0.75: 2, 3.75: 4} ; the law and the carrying mix the parts by 0.0
+   so it is two fields, hands [1, 2] True
+three ticks: constant one-forms with a direction that stand: 3 ; the sum of the three is the measure of distance: True
+a mirror turns the lifted half-turn into its negative: True ; with h as i, -i and the run exchanging them both conditions hold: True ; traces of the run and of h times it on that doublet: 0 0.0
