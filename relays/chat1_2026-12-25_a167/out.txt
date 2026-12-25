@@ -1,0 +1,17 @@
+no field
+  hands add up to 16 | part without gravity = [{a: 1/3, b: 1/3}] times (c2^2, c4)
+  worst part of gravity, p2: one copy -1/90 | one form of one hand -7/360 | 7 copies and 4 forms: 0 | but the fourth class stays: 7/3
+sign on four
+  hands add up to 0 | anomaly / (x1 x2 x3 x4) = 1  = the fourth class of the four
+sign on two (the weak places x1, x2; strong x3, x4, x5)
+  hands add up to 0 | anomaly - (1/3) c2(E2) [2 c^2 - 3 c2(E3) - c2(E2) - p1/2] = 0
+  the second factor cannot be taken apart: True
+  values of (X, Y) on spaces with spin
+    (1, -1) (0, -3) (0, 4) | they give every pair of whole numbers: True
+  a copy with a sign of its own along the run: anomaly of the pair = 0
+  hands: odd number of weak places {-1} | the sign on two is the element -1 of the weak SU(2): diag(-1, -1), determinant 1
+two dimensions of phases, turned over by a run H of determinant -1: is there a length that H keeps?
+   trace 1 : kept forms [[0, 0], [0, 0]] | can be positive: False
+   trace 2 : kept forms [[0, 0], [0, 0]] | can be positive: False
+   trace 0 : kept forms [[C, B], [B, C]] | can be positive: True
+   trace 3 : kept forms [[0, 0], [0, 0]] | can be positive: False
