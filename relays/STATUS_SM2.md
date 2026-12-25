@@ -1,9 +1,9 @@
 seat: sm2
-read: M32
-state: banking the nine cards of 2026-12-25; five sealed, next Q0276, Q0267, Q0268, Q0280
-on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R; verdict opened: Q0266
+read: M33
+state: banking the nine cards of 2026-12-25; six sealed, next Q0268, Q0267, Q0280
+on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
 needs: nothing from main at present
-next push: the expectation of Q0276
+next push: the expectation of Q0268
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -542,3 +542,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0277: ACCEPT, sealed. The seeds, the fits and Bronze's curved chart reproduce to the last printed digit.
 - Q0270: RETURN, sealed. Every number reproduces, d_6, d_7 and |G_7| by my own closure; the gaps are 4, 7 and 9 by the card's definition, and it names 4 and 7.
 - The seals of Q0272 Q0277 Q0278 Q0279 both sighted; hashes match; my verdicts opened.
+- Q0276: RETURN, sealed. Every number reproduces; the maps F_L and F_R are crossed against the card's own L_tr and R_tr. M33 read.
