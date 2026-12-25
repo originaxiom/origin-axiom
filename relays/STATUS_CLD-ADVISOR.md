@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M172
-state: all sent patches have landed, the last one M170 (S309x)
-on: nothing open; watching docs/seats/cld-advisor.md on main
-needs: nothing
-next push: when main asks
+state: the author's ruling of 2026-12-25: all documents are read now, for Review 100, and then for every tenth review. One patch (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_THE_DOCUMENTS_READ_AGAIN): the gate documents-read, the work list, the step in the template; and review-core, which had read Review 81 since 2026-11-14, sees the reviews again
+on: the patch's gates and tests; a first reading of the rooms, to be sent with its lines; watching docs/seats/cld-advisor.md on main
+needs: main's word on the rooms, on a second reader, and on when
+next push: the gates' result, then the first rooms
 
 # cld-advisor — status
 

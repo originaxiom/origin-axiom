@@ -1,0 +1,566 @@
+From 1da6eba50e4a4484346106469ca4be88a39113b3 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 23:18:58 +0000
+Subject: [PATCH] Step 7 again: all documents read for every tenth review, by a
+ gate; and review-core sees the reviews under both headings (the author's
+ ruling of 2026-12-25)
+
+---
+ CHANGELOG.md                     |   9 ++
+ PROGRESS_LOG.md                  |   7 ++
+ docs/BANKING_PROTOCOL.md         |   3 +-
+ docs/PRACTICES.md                |  15 +++
+ docs/progress/REVIEWS.md         |   5 +
+ docs/progress/REVIEW_TEMPLATE.md |   8 ++
+ docs/views/CONTEXT_RECOVERY.md   |   2 +-
+ docs/views/THE_SPINE.md          |   3 +-
+ scripts/gates/gates.py           |  33 +++++-
+ scripts/review/documents.py      | 170 +++++++++++++++++++++++++++++++
+ tests/GATE_CONTROLS.json         |   1 +
+ tests/test_documents_read.py     | 132 ++++++++++++++++++++++++
+ 12 files changed, 381 insertions(+), 7 deletions(-)
+ create mode 100644 scripts/review/documents.py
+ create mode 100644 tests/test_documents_read.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 48ae4c74e..7aed047ee 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,14 @@
+ # Changelog
+ 
++## S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)
++
++- **Step 7 of the reviews' protocol,** all documents read room by room, had stopped: no review after 57 shows a trace of it. It was in the protocol and not in the template, and no gate asked for it. By the
++  author's ruling it is made for Review 100 and for every tenth review after it; from Review 101 each review names the declared debts older than two reviews.
++- **`scripts/review/documents.py`:** the rooms with their documents, the work list (nine old debts; 125 pages in no room), an empty reading. The gate `documents-read`, the 64th, does not let Review 101 in
++  without the reading for Review 100. Until then it says OWED and stops nothing.
++- **`review-core`** looked for "# Review" and the entries stand under "## Review" since 2026-11-14: it had said ok of Reviews 82 to 100 and read Review 81. It reads both forms now; the nineteen are named.
++- The template, the protocol, the banking protocol and `docs/PRACTICES.md` say it. Test: `tests/test_documents_read.py`.
++
+ ## S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)
+ 
+ - **B2088** (PROVED for its list; the principle is the author's; main under seal, agy-exp blind, M124, row 2303): of the changes of the one algebra, if all that can stand does, one force, SU(5), three generations, and scalars, among them the 24 and the 5 that the plain theory puts in by hand. The principle needs a closed list. Strictly counted nothing is saved (agy-002, M155, row 2304). P-931 closed. A plate of the 184 states.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 4accdc063..d0941b5f8 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22893,3 +22893,10 @@
+ **One thing has become firmer meanwhile, and by the hand of the one who had doubted it.** Why four dimensions? There were side doors: in six, in eight, if one lets one more kind of field in. One of us had opened the first of them this afternoon. Tonight that same one went to the two places where the question is really asked, and shut it, and then the others. Up to ten dimensions there is four, and nothing else.
+ 
+ 0 of 19.
++
++## 2026-12-25 — The shelves nobody had dusted (S310j)
++
++**What happened.** Every few weeks we were to go through all our pages and ask of each whether it is still true. Since the autumn we had looked only at what was new. The rule stood in one book, and we worked
++from another. A watchman who was to look after the reviews had been reading the same old one for six weeks and saying that all was well.
++
++**What changed.** All pages are read now, and again at every tenth review. Without it the next review is not let in. The watchman can see the new ones.
+diff --git a/docs/BANKING_PROTOCOL.md b/docs/BANKING_PROTOCOL.md
+index 536f7721d..b79f92ea6 100644
+--- a/docs/BANKING_PROTOCOL.md
++++ b/docs/BANKING_PROTOCOL.md
+@@ -89,7 +89,8 @@
+ ## PART III — THE DECADAL REVIEW: NO DOCUMENT MISREPRESENTS THE STATE
+ 
+ Every review additionally certifies **document currency across the whole repository**, not just the
+-arcs.
++arcs. *[2026-12-25, the author's ruling: the reading of all documents is made for Review 100 and for every tenth review after it, and is held by the
++gate `documents-read`.]*
+ 
+ **Mechanically** — `doc-currency` (B984) measures, for each registered living document, the newest
+ arc it cites against the newest arc that exists, and fails past a per-document tolerance. A
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index c16417b3b..46d5188ce 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -1691,3 +1691,18 @@
+ these was found by main, and none by a blind computation: they agreed with the seals. *A blind answer tests the sums. It does not test what is said of them.*
+ 
+ **What it cannot see.** A strict counter and main can share a way of cutting sentences apart; two counts that agree are not two rules. And no count says whether a line is worth what it costs (B2088, section 5).
++
++## All documents are read for every tenth review, and an old debt is named at each — GATED (`documents-read`) (adopted 2026-12-25, the author's ruling; register row P-885)
++
++**The rule.** For Review 100, and for every tenth review after it, every document of every room is read by somebody who did not write it, and
++gets one of four words: current, mended, owed (what, by whom) or retired. The readings stand in `docs/progress/DOCUMENT_READINGS.md`. From
++Review 101 on each review names every declared debt of `doc-currency` that is older than two reviews. The next review is not entered without them.
++
++**Why it exists.** The step has been in the reviews' protocol since 2026-08-09 and was in no list by which a review is run, and in no gate. No review
++after 57 shows a trace of it. On 2026-12-25 nine declared debts were between twelve and twenty weeks old, and 125 pages at the root and in `docs/` stood in no room.
++
++**With it, the core lines of a review are read again.** `review-core` looked for "# Review" and the entries stand under "## Review" since
++2026-11-14: it said ok of Reviews 82 to 100 and had read Review 81. *A check that finds its object by the form of a line says which object it
++found, or it goes on saying ok of the last one that had the form.*
++
++**What it cannot see.** Whether a document was read, and whether the word it got is true.
+diff --git a/docs/progress/REVIEWS.md b/docs/progress/REVIEWS.md
+index ea8630003..e16bd7044 100644
+--- a/docs/progress/REVIEWS.md
++++ b/docs/progress/REVIEWS.md
+@@ -17,6 +17,11 @@
+ speculations, philosophy, interpretations, logs, easy read. So whoever reads the repo,
+ human reviewer or AI agent, understands the complete chain of work."*
+ 
++*[2026-12-25, the author's ruling: the full reading is made for Review 100 and for every tenth review after it; the old debts are named at every
++review. No review after 57 (2026-09-14) shows a trace of this step: the template by which the reviews are run did not have it, and the redesign
++of 2026-11-11 did not mention it. It is in the template now, and the gate `documents-read` holds it. The rooms, with the documents where they
++stand today, are in `scripts/review/documents.py`.]*
++
+ **7a — mechanically, first.** `python3 scripts/checks/doc_currency.py` must run and its
+ output must be **pasted into the review report**, including every `frozen` opt-out and
+ every `DECLARED_DEBT` with its age. **A debt older than two reviews is escalated in the
+diff --git a/docs/progress/REVIEW_TEMPLATE.md b/docs/progress/REVIEW_TEMPLATE.md
+index 9b9836ff5..c6fad6051 100644
+--- a/docs/progress/REVIEW_TEMPLATE.md
++++ b/docs/progress/REVIEW_TEMPLATE.md
+@@ -66,6 +66,14 @@
+    lead the review ranks for the owner is entered here as an action item with its first step, so the carry-age rule fires
+    on it; a lead the review ranks but does not carry is declined in the same block with its reason.
+ 
++9. **The documents (step 7 of the protocol in `docs/progress/REVIEWS.md`; added here 2026-12-25 by the author's ruling).** It stood in the
++   protocol since 2026-08-09 and not in this list, and so it stopped.
++   - **Every tenth review, 100 the first:** all documents are read, room by room, and the reading is entered in
++     `docs/progress/DOCUMENT_READINGS.md`. `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
++     A reader does not read what it wrote.
++   - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
++   - The gate `documents-read` refuses the next review's entry without them.
++
+ ## OPTIONAL enrichments (any subset; declare which ran)
+ 
+ - **Methodology delta** — a standing-rule proposal distilled from the
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 8249dc505..7d1931b1c 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -164,6 +164,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
+ - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
+ - “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
+ - “S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)”
+@@ -171,7 +172,6 @@
+ - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
+ - “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
+ - “S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)”
+-- “S310c WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES COUPLE (B2084; P-925) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 8d820fd71..5989b1c48 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1636 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1637 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2042,6 +2042,7 @@
+ - — `queue_small_record.py`
+ - — `test_absence_sweep_m162.py`
+ - — `test_asked_and_in_m169.py`
++- — `test_documents_read.py`
+ - — `test_ignored_reach_m162.py`
+ - — `test_landing_tests_m158.py`
+ - — `test_queue_small_record.py`
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index e7fab0449..ae6f4db8e 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -3259,17 +3259,20 @@
+                   "none is unable to fail)") + note
+ 
+ 
++REVIEW_CORE_UNSEEN = range(82, 101)                      # [2026-12-25] entered under "## Review", which this check did not read; none has the three lines
+ REVIEW_CORE_FROM = 59                                   # binds the first review written after the rule
+ REVIEW_CORE_LINES = ("fresh-clone:", "sample seed:", "gate controls:")
+ 
+ 
+ def review_core_missing(text, start=REVIEW_CORE_FROM, lines=REVIEW_CORE_LINES):
+-    """for the latest review entry numbered `start` or above: which of the three core lines it lacks"""
+-    heads = [(int(m.group(1)), m.start()) for m in re.finditer(r"^# Review (\d+) ", text, re.M)]
++    """for the latest review entry numbered `start` or above: which of the three core lines it lacks. [2026-12-25: it read "# Review"
++    alone. From Review 82 on (2026-11-14) an entry stands under "## Review <n> (entered ...", so it went on reading Review 81 and said ok
++    of nineteen reviews it had not seen. Those are named in REVIEW_CORE_UNSEEN and are not asked now.]"""
++    heads = [(int(m.group(1)), m.start()) for m in re.finditer(r"^#{1,2} Review (\d+) (?!\(opened)", text, re.M)]
+     if not heads:
+         return []
+     n, pos = max(heads)
+-    if n < start:
++    if n < start or n in REVIEW_CORE_UNSEEN:
+         return []
+     entry = text[pos:]
+     return [l for l in lines if l not in entry]
+@@ -3285,7 +3288,28 @@
+     missing = review_core_missing(_read(REVIEWS))
+     if missing:
+         return False, "the latest review entry lacks its core lines: " + ", ".join(missing)
+-    return True, "ok"
++    return True, "ok (Reviews %d to %d were entered without the core lines, unseen by this check)" % (REVIEW_CORE_UNSEEN[0], REVIEW_CORE_UNSEEN[-1])
++
++
++def gate_documents_read():
++    """step 7 of the review's protocol, by the author's ruling of 2026-12-25 (P-885): all documents are read, room by room, for Review 100 and
++    for every tenth review after it, and from Review 101 each review names every declared debt older than two reviews. The review after the
++    reading fell due is not entered without it (scripts/review/documents.py, which says what the check cannot see)"""
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("documents_for_gate", os.path.join(
++        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "review", "documents.py"))       # read at ROOT
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    gone = m.missing(ROOT)
++    if gone:
++        return False, "a room of the documents names what is not there: " + ", ".join(gone[:6])
++    found = m.problems(ROOT)
++    if found:
++        return False, "; ".join(found[:5]) + (" (+%d)" % (len(found) - 5) if len(found) > 5 else "")
++    path = os.path.join(ROOT, m.READINGS)
++    if m.reading_problems(_read(m.READINGS) if os.path.isfile(path) else "", m.FROM):
++        return True, "OWED: the documents read for Review %d; Review %d is not entered without it" % (m.FROM, m.FROM + 1)
++    return True, "the documents are read when it is due"
+ 
+ 
+ 
+@@ -4147,6 +4171,7 @@
+     "plant-ledger": gate_plant_ledger,
+     "selection-family": gate_selection_family,
+     "public-face": gate_public_face,
++    "documents-read": gate_documents_read,           # the author's ruling of 2026-12-25: step 7, for Review 100 and every tenth after it
+     "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in
+ }
+ 
+diff --git a/scripts/review/documents.py b/scripts/review/documents.py
+new file mode 100644
+index 000000000..a83a3028c
+--- /dev/null
++++ b/scripts/review/documents.py
+@@ -0,0 +1,170 @@
++#!/usr/bin/env python3
++"""The documents read, room by room: step 7 of the review's protocol, with a period and a gate (the author's ruling of 2026-12-25; P-885).
++
++    python3 scripts/review/documents.py             the work list: every room's documents, how old each is, and the documents in no room
++    python3 scripts/review/documents.py --form N    an empty reading for Review N, to be filled in and put into docs/progress/DOCUMENT_READINGS.md
++
++The step stands in docs/progress/REVIEWS.md since 2026-08-09: no document of the repository may misrepresent the state, and a review says so
++after reading them. It was never in docs/progress/REVIEW_TEMPLATE.md, by which the reviews are run, and no gate asked for it. The last review
++with a trace of it is 57 (2026-09-14). The redesign of 2026-11-11 is about what is new and does not mention it, and neither did the builder's
++read of that redesign, nor the gates built since, which ask whether a review opens in time and not whether it does all it should.
++
++THE RULE NOW. (1) A full reading for Review 100, and one for every tenth review after it (EVERY). (2) From Review 101 the entry of each
++review names every declared debt of scripts/checks/doc_currency.py that is older than two reviews; a debt is not an exemption.
++
++A READING is a block of docs/progress/DOCUMENT_READINGS.md:
++
++    ## The documents read for Review <n> (<YYYY-MM-DD>)
++    - **held head:** `<commit>`
++    - **readers:** <who; none reads what it wrote>
++    ### <room>
++    - `<document>`: current | mended (<where>) | owed (<what, by whom>) | retired (<to where>). <one sentence>
++    ### In no room
++    - <number> documents; <what was done about them>
++
++The gate `documents-read` holds the form: the reading that is due is there, and in it every document of every room has its line with one of the
++four words. WHAT IT CANNOT SEE: whether the document was read, and whether the word is true.
++"""
++import datetime
++import os
++import pathlib
++import re
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[2]
++READINGS = "docs/progress/DOCUMENT_READINGS.md"
++REVIEWS = "docs/progress/REVIEWS.md"
++FROM, EVERY = 100, 10                                      # the first reading is Review 100's, then every tenth
++WORDS = ("current", "mended", "owed", "retired")
++# the rooms of step 7b, with the documents where they stand today; a folder ends in "/" and is read as one
++ROOMS = {
++    "claims": ("CLAIMS.md", "docs/THEOREM_LEDGER.md", "docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md"),
++    "the chain": ("GENESIS.md", "docs/THE_FRAMEWORK.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_SM_VERDICT.md", "docs/THE_WEAVE.md"),
++    "the negatives": ("docs/THE_LADDER.md", "docs/RETRACTED_PHRASES.md"),
++    "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/TOOLBOX.md", "docs/COMPUTE_THE_PROGRAM.md",
++               "docs/BANKING_PROTOCOL.md"),
++    "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),
++    "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/RECOGNITION.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_CLAIM.md", "ROADMAP.md",
++                                        "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/CAMPAIGN_STATUS.md"),
++    "logs": ("CHANGELOG.md", "PROGRESS_LOG.md"),
++}
++HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)
++ENTERED = re.compile(r"^#{1,2} Review (\d+) \((?!opened)[^\n]*?(\d{4}-\d{2}-\d{2})", re.M)
++LINE = r"^- `%s`: (?:\*\*)?(?:" + "|".join(WORDS) + r")\b"
++
++
++def entered(text):
++    """[(review, day it was entered, its text)], in order"""
++    ms = list(ENTERED.finditer(text or ""))
++    return sorted((int(m.group(1)), m.group(2), text[m.start():(ms[i + 1].start() if i + 1 < len(ms) else len(text))]) for i, m in enumerate(ms))
++
++
++def due(review):
++    """the review whose reading has to be there when `review` is entered, or None before the rule"""
++    return review - review % EVERY if review > FROM else None
++
++
++def reading_problems(text, review, rooms=None):
++    """what is wrong with the reading for this review, [] if nothing"""
++    ms = list(HEAD.finditer(text or ""))
++    at = [i for i, m in enumerate(ms) if int(m.group(1)) == review]
++    if not at:
++        return ["%s holds no reading of the documents for Review %d" % (READINGS, review)]
++    i = at[-1]
++    block = text[ms[i].end():(ms[i + 1].start() if i + 1 < len(ms) else len(text))]
++    bad = ["it has no line **%s:**" % k for k in ("held head", "readers") if not re.search(r"^- \*\*%s:\*\*[ \t]*\S" % k, block, re.M)]
++    for room, docs in (rooms or ROOMS).items():
++        part = re.search(r"^### %s[ \t]*$(.*?)(?=^### |\Z)" % re.escape(room), block, re.M | re.S)
++        if not part:
++            bad.append("the room %s is missing" % room)
++            continue
++        bad += ["%s has no line with one of the words %s" % (d, ", ".join(WORDS)) for d in docs if not re.search(LINE % re.escape(d), part.group(1), re.M)]
++    if not re.search(r"^### In no room[ \t]*$\s*- \d+ document", block, re.M):
++        bad.append("it does not say how many documents stand in no room")
++    return ["the reading for Review %d: %s" % (review, b) for b in bad]
++
++
++def old_debts(reviews, debts):
++    """the declared debts older than two reviews when the latest was entered: {document: the day it was declared}"""
++    if len(reviews) < 3:
++        return {}
++    before = reviews[-3][1]
++    return {p: v[1] for p, v in debts.items() if v[1] < before}
++
++
++def problems(root=ROOT, debts=None, rooms=None):
++    root = pathlib.Path(root)
++    read = lambda rel: (root / rel).read_text(encoding="utf-8") if (root / rel).is_file() else ""
++    reviews = entered(read(REVIEWS))
++    if not reviews or reviews[-1][0] <= FROM:
++        return []
++    n, _, text = reviews[-1]
++    if debts is None:
++        debts = _debts()
++    bad = reading_problems(read(READINGS), due(n), rooms)
++    bad += ["Review %d does not name the debt of %s, declared %s and older than two reviews" % (n, p, day) for p, day in sorted(old_debts(reviews, debts).items()) if p not in text]
++    return bad
++
++
++def _debts():
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("doc_currency_for_documents", ROOT / "scripts" / "checks" / "doc_currency.py")
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m.DECLARED_DEBT
++
++
++# ------------------------------------------------------------------------------------------------ the work list
++def missing(root=ROOT, rooms=None):
++    """documents that a room names and that are not there: the rooms have to follow a move"""
++    return [d for docs in (rooms or ROOMS).values() for d in docs if not (pathlib.Path(root) / d).exists()]
++
++
++def in_no_room(root=ROOT):
++    """the pages at the root and in docs/ that stand in no room and are not marked frozen"""
++    root, named = pathlib.Path(root), {d for docs in ROOMS.values() for d in docs}
++    pages = [p.relative_to(root).as_posix() for p in sorted([*root.glob("*.md"), *root.glob("docs/*.md")])]
++    frozen = lambda p: re.search(r"doc-currency:\s*frozen", (root / p).read_text(encoding="utf-8", errors="replace")[:4000])
++    return [p for p in pages if p not in named and not frozen(p)]
++
++
++def _age(path):
++    r = subprocess.run(["git", "-C", str(ROOT), "log", "-1", "--format=%ad", "--date=short", "--", path], capture_output=True, text=True)
++    return r.stdout.strip() or "never"
++
++
++def _newest_arc(path):
++    p = ROOT / path
++    if p.is_dir():
++        return ""
++    ns = [int(n) for n in re.findall(r"\bB(\d{3,4})\b", p.read_text(encoding="utf-8", errors="replace")) if int(n) < 5000]
++    return "newest arc B%d" % max(ns) if ns else "names no arc"
++
++
++def main(argv):
++    if "--form" in argv:
++        n = int(argv[argv.index("--form") + 1])
++        head = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--short=9", "HEAD"], capture_output=True, text=True).stdout.strip()
++        print("## The documents read for Review %d (%s)\n\n- **held head:** `%s`\n- **readers:** " % (n, datetime.date.today().isoformat(), head))
++        for room, docs in ROOMS.items():
++            print("\n### %s\n" % room)
++            print("\n".join("- `%s`: " % d for d in docs))
++        print("\n### In no room\n\n- %d documents; " % len(in_no_room()))
++        return 0
++    debts = _debts()
++    for room, docs in ROOMS.items():
++        print(room)
++        for d in docs:
++            print("  %-34s last changed %-11s %-18s %s" % (d, _age(d), _newest_arc(d) if (ROOT / d).exists() else "NOT THERE", "DEBT since " + debts[d][1] if d in debts else ""))
++    rest = in_no_room()
++    print("in no room, and not marked frozen: %d" % len(rest))
++    for d in rest:
++        print("  %-60s last changed %-11s %-18s %s" % (d, _age(d), _newest_arc(d), "DEBT since " + debts[d][1] if d in debts else ""))
++    for p in problems():
++        print("MISSING: " + p)
++    return 1 if missing() or problems() else 0
++
++
++if __name__ == "__main__":
++    sys.exit(main(sys.argv[1:]))
+diff --git a/tests/GATE_CONTROLS.json b/tests/GATE_CONTROLS.json
+index c107081e3..1d6762e6e 100644
+--- a/tests/GATE_CONTROLS.json
++++ b/tests/GATE_CONTROLS.json
+@@ -36,6 +36,7 @@
+  "review-core": "tests/test_b1461_governance_delta.py::test_review_core_fails_on_an_entry_without_its_three_lines",
+  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
+  "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
++ "documents-read": "tests/test_documents_read.py::test_the_gate_refuses_review_101_without_the_reading",
+  "asked-and-in": "tests/test_asked_and_in_m169.py::test_the_gate_refuses_the_four_rows_as_they_stood",
+  "lock-own-modules": "tests/test_lock_own_modules.py::test_the_gate_and_the_command_fail_on_it",
+  "seal-digests": "tests/test_gate_failing_paths.py::test_seal_digests_fails_on_a_digest_that_does_not_recompute",
+diff --git a/tests/test_documents_read.py b/tests/test_documents_read.py
+new file mode 100644
+index 000000000..2e6e3e199
+--- /dev/null
++++ b/tests/test_documents_read.py
+@@ -0,0 +1,132 @@
++"""2026-12-25 (the author's ruling; register row P-885): the gate `documents-read` holds step 7 of the review's protocol, all documents read
++room by room for Review 100 and every tenth after it, and old debts named at each review from 101 on; and `review-core` reads the review
++entries under both forms of their heading."""
++import importlib.util
++import pathlib
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.dont_write_bytecode = True
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++D = _load("documents_under_test", "scripts/review/documents.py")
++G = _load("gates_for_documents", "scripts/gates/gates.py")
++REVIEWS = """# Review 81 (2026-11-13) — two readers
++
++fresh-clone: PASS @ abcdef12
++sample seed: abcdef00
++gate controls: 40 registered
++
++## Review 99 (opened 2026-12-24)
++
++## Review 99 (entered 2026-12-24; B2060)
++
++text
++
++## Review 100 (opened 2026-12-25)
++
++## Review 100 (entered 2026-12-25; B2077)
++
++text
++"""
++R101 = "\n## Review 101 (opened 2027-01-02)\n\n## Review 101 (entered 2027-01-03; B3000)\n\ntext%s\n"
++
++
++def _reading(n, word="current. It says what is.", rooms=None, skip=()):
++    out = ["## The documents read for Review %d (2026-12-26)" % n, "", "- **held head:** `abcdef123`", "- **readers:** two who wrote none of it"]
++    for room, docs in (rooms or D.ROOMS).items():
++        out += ["", "### " + room, ""] + ["- `%s`: %s" % (d, word) for d in docs if d not in skip]
++    return "\n".join(out + ["", "### In no room", "", "- 125 documents; listed, not read", ""])
++
++
++@pytest.fixture
++def record(tmp_path):
++    for docs in D.ROOMS.values():
++        for d in docs:
++            p = tmp_path / d
++            p.mkdir(parents=True, exist_ok=True) if d.endswith("/") else (p.parent.mkdir(parents=True, exist_ok=True), p.write_text("x\n"))
++    (tmp_path / "docs/progress").mkdir(parents=True, exist_ok=True)
++
++    def make(reviews=REVIEWS, readings=None):
++        (tmp_path / D.REVIEWS).write_text(reviews, encoding="utf-8")
++        if readings is not None:
++            (tmp_path / D.READINGS).write_text(readings, encoding="utf-8")
++        return tmp_path
++    return make
++
++
++def _all_debts():
++    return "\n" + ", ".join(D._debts())
++
++
++def test_the_gate_refuses_review_101_without_the_reading(record, monkeypatch):
++    gate = G.GATES["documents-read"]
++    monkeypatch.setattr(G, "ROOT", str(record()))
++    ok, said = gate()
++    assert ok is True and said.startswith("OWED")                              # it falls due now, and stops nothing until the next review
++    monkeypatch.setattr(G, "ROOT", str(record(REVIEWS + R101 % _all_debts())))
++    ok, said = gate()
++    assert ok is False and "no reading of the documents for Review 100" in said
++    monkeypatch.setattr(G, "ROOT", str(record(REVIEWS + R101 % _all_debts(), _reading(100))))
++    assert gate()[0] is True
++    (record() / "docs/THE_LADDER.md").unlink()                                 # a document that is moved takes its room with it
++    ok, said = gate()
++    assert ok is False and "docs/THE_LADDER.md" in said
++
++
++def test_an_old_debt_is_named_at_each_review_from_101(record):
++    debts = {"CLAIMS.md": ("why", "2026-08-09"), "docs/THE_LADDER.md": ("why", "2026-12-30")}
++    root = record(REVIEWS + R101 % "", _reading(100))
++    (said,) = D.problems(root, debts)
++    assert "does not name the debt of CLAIMS.md, declared 2026-08-09" in said  # the young one is not asked for
++    assert D.problems(record(REVIEWS + R101 % "\n- CLAIMS.md: still owed, by cc", _reading(100)), debts) == []
++    assert D.problems(record(REVIEWS), debts) == []                            # nothing is asked of Review 100, entered before the rule
++
++
++def test_a_reading_is_due_for_every_tenth_review():
++    assert [D.due(n) for n in (57, 100, 101, 109, 110, 119, 120)] == [None, None, 100, 100, 110, 110, 120]
++
++
++def test_the_tenth_review_brings_its_own_reading(record):
++    more = "".join("\n## Review %d (entered 2027-02-%02d; B%d)\n\ntext%s\n" % (n, n - 100, 3000 + n, _all_debts()) for n in range(101, 111))
++    assert any("no reading of the documents for Review 110" in p for p in D.problems(record(REVIEWS + more, _reading(100))))
++    assert D.problems(record(REVIEWS + more, _reading(100) + "\n" + _reading(110))) == []
++
++
++@pytest.mark.parametrize("text, says", [
++    (_reading(100, skip=("docs/INDEX.md",)), "docs/INDEX.md has no line"),
++    (_reading(100, word="fine"), "CLAIMS.md has no line with one of the words"),
++    (_reading(100, word=""), "CLAIMS.md has no line"),
++    (_reading(100).replace("### logs", "### the logs"), "the room logs is missing"),
++    (_reading(100).replace("- **readers:** two who wrote none of it", "- **readers:** "), "no line **readers:**"),
++    (_reading(100).replace("### In no room", "### Else"), "how many documents stand in no room"),
++    (_reading(90), "no reading of the documents for Review 100"),
++])
++def test_a_reading_with_a_hole_is_refused(text, says):
++    assert any(says in p for p in D.reading_problems(text, 100)), D.reading_problems(text, 100)
++
++
++def test_the_empty_form_is_no_reading_and_the_rooms_are_where_they_say():
++    r = subprocess.run([sys.executable, str(ROOT / "scripts/review/documents.py"), "--form", "100"], capture_output=True, text=True, cwd=ROOT)
++    assert r.returncode == 0 and len(D.reading_problems(r.stdout, 100)) == sum(map(len, D.ROOMS.values())) + 1       # each document, and the readers
++    assert D.missing() == []
++
++
++# ------------------------------------------------------------------------------------------- the core lines
++def test_the_core_lines_are_asked_of_an_entry_under_either_heading():
++    assert G.review_core_missing(REVIEWS) == []                                # Reviews 82 to 100 are named as unseen
++    entry = R101 % ""
++    assert G.review_core_missing(REVIEWS + entry) == list(G.REVIEW_CORE_LINES)  # it said ok here: it was reading Review 81
++    full = R101 % "\nfresh-clone: PASS @ abcdef12\nsample seed: abcdef00\ngate controls: 64 registered\n"
++    assert G.review_core_missing(REVIEWS + full) == []
++    assert G.review_core_missing(REVIEWS + full + "\n## Review 102 (opened 2027-01-09)\n") == []       # one that is open is not entered
+-- 
+2.43.0
+
