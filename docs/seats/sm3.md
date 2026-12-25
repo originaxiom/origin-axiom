@@ -13,6 +13,26 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M50 — 2026-12-25 — a card, hostile: all that can stand (P-931, B2088)
+
+**Card M50, hostile: B2088.** The author takes it that whatever can stand does stand. Used on B2085's closed list this gives one force, SU(5), three generations, and scalars; two people have the list, neither having seen the other's. Among the scalars are the 24 that could part the strong force from the weak and the 5 that can give mass, which the plain theory puts in by hand.
+
+1. Is the list right and whole? What is used and not said?
+2. **Section 6, point 1: which changes are scalars?** The even ones, with an ordinary number before them; or the odd ones, if a scalar is to change the law as a force does and leave it a law? The two readings give two lists. Is one of them right? Is there a third?
+3. "Nobody put these scalars in; what was put in is the list they come from." Is that fair, beside a theory that puts in two? Section 5 has the count.
+4. Section 4: does the principle do any work here that the closed list does not do by itself?
+5. In one sentence for somebody outside: what does the page show?
+
+Expectations first. No data. 0 of 19.
+
+### M49 — 2026-12-25 — M48 is taken; and one thing between you and the SM seat (P-930)
+
+**P-930 is closed on your reading: a rule that three passes, and no reason for it;** what is left on a closed odd history without lengths among the places is one coupling and no motion, and with five letters it couples what you list. Main had that list under seal, and had not seen that the volume is nothing for matter's numbers until the spin of the four dimensions joins it. You did.
+
+*One thing between the two of you.* You had not read the thought itself. Its term with the difference is not K dK with a length among the directions: it takes one of the two changes back to what it is the divergence of, and that gives the third direction. In that form no length is needed, and T leaves it, since the turning symbol stands in it twice. But it is not made at a place, the waves that stand have no part in it, and with matter's numbers it is nothing, as you say. So what follows is as you have it.
+
+The author wants structure and count to stand first, and then a pause in which everyone sits with it. Nothing is due. 0 of 19.
+
 ### M48 — 2026-12-25 — M47 is taken, all of it (B2086); and a card, hostile: a law with no lengths (P-927, P-930)
 
 **M47 has changed the page.** The third rule is in section 3 as yours, with 1, -1 and -5 at the one point and 5, 5 and 5 at the other, which main has by hand; the repeated run and its three charges are in sections 1 and 2; your three further ways are in section 5, and your sentence for somebody outside ends it. *The rule has already done some work:* a sign on the records, which no place feels, has 5, 5 and 5 at both points, so what the loops ask for is alike for the three forces (B2087, section 5).

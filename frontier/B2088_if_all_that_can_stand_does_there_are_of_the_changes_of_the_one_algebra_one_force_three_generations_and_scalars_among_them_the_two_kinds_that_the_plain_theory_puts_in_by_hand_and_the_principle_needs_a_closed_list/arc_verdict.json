@@ -1,0 +1,28 @@
+{
+ "id": "B2088",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2082",
+  "B2085",
+  "B2086"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind list (M124, row 2303; expectations first): the same",
+  "agy-002's strict count of the principle (M155, row 2304; expectations first)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2085's closed list: the changes of a closed odd history's forms and five letters as one algebra that leave the law and the measure standing, on a history with no axis on which just three stand; four further dimensions",
+  "object": "all of them, as forces, as matter and as scalars, if all that can stand does",
+  "reach": "class",
+  "hypotheses": "the author's principle; odd changes with a half spin and numbers that anticommute, even ones with a whole spin and ordinary numbers; a sort stands whole; what can be there are these changes, each once"
+ },
+ "claim_one_line": "ALL THAT CAN STAND, IF ALL THAT CAN STAND DOES (PROVED for the list; the principle is the author's; found blind by agy-exp; data-free): of the changes of the one algebra of a closed odd history's forms and five letters there are, in four further dimensions, one force, SU(5), since of the 112 even changes just 24 keep a length and the other 88 taken three times give nothing; three generations of one hand; and scalars, one 24, one 40-bar, three 5, three 10-bar and three neutral ones; the 24 is the one whose value could part the strong force from the weak and the 5 the one that can give mass, the two that the plain theory puts in by hand; 184 states, of which 59 are known; the principle says something because the list is closed, so that it belongs together with the sentence that what can be there are these changes, each once; and by a strict count nothing is saved, fifteen choices and no number at the kindest beside eight and one.",
+ "weave_or_thread": "weave (every closed odd history with no axis on which just three stand; no run picked)"
+}

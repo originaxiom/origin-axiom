@@ -20241,7 +20241,19 @@
    ],
    "refs": [],
    "obstacle": "cancellation",
-   "obstacle_conf": 6,
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "physics"
+  },
+  "B2088": {
+   "slug": "if all that can stand does there are of the changes of the one algebra one force three generations and scalars among them the two kinds that the plain theory puts in by hand and the principle needs a closed list",
+   "motifs": [
+    "coupling",
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 8,
    "status": "banked",
    "domain": "physics"
   },

@@ -22865,3 +22865,31 @@ It is no gift. It costs as much as the half-turn did. It wants a history of the 
 Then it was said where we go. First how many, and what holds it together. When that stands, we stop, and sit with it, all of us. How much comes after that, if it comes.
 
 0 of 19.
+
+## 2026-12-25 — Three alone, and one against (S310i)
+
+**The door in the wall has been tried, and it holds.** Three of us had found it, each alone; one had written it down and sealed it before anybody else had said a word. Then a fourth was asked to break it, and could not. There is such a sign on every history but two, however long one looks.
+
+It costs something to be told so. The one relation it leaves among the forces is there only as long as nothing nearby has a value of its own. And for two of the three kinds of matter we had spoken too soon.
+
+**Another hope went the same evening, after two hours.** That a law without lengths would ask for three directions, and so for three families: no. Three happens to pass that rule. It is not a reason.
+
+And then a worry, from the one who has the right to it. Perhaps the way we speak leads us away from what is there. We say that a history is a space. Who says so? It is a few words, a turn, and the rule that the turn done twice is nothing. So we have begun to ask, one by one, which of our counts would still be there if we had never said *space.*
+
+0 of 19.
+
+## 2026-12-25 — Everything that can stand (S310j)
+
+**If something can stand and does not, that is what needs a reason.** So we stopped asking why there are three families, and asked what there is at all.
+
+We have a list of what can be there: every change of one thing, a history's places and five letters, that the law does not notice. We went down the list and let everything stand that can.
+
+There is one force. There are three families of matter, all of one hand. And there are scalars, a good many. **Two of them we knew.** Whoever writes the textbook has to put in, by hand, one that parts the strong force from the weak, and one that gives mass. They are both on our list, and nobody had put them there.
+
+The list has 184 states. Of these 59 have been seen.
+
+Is that much, or little? It is honest to say both. Much of what is on the list nobody has ever seen, and nothing says why. And it costs: somebody has counted that the fence around the list is as dear as what we saved with it. *All that can stand does* is an answer only if one knows what can be. And that we have chosen.
+
+**One thing has become firmer meanwhile, and by the hand of the one who had doubted it.** Why four dimensions? There were side doors: in six, in eight, if one lets one more kind of field in. One of us had opened the first of them this afternoon. Tonight that same one went to the two places where the question is really asked, and shut it, and then the others. Up to ten dimensions there is four, and nothing else.
+
+0 of 19.

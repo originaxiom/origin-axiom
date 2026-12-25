@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M44 — 2026-12-25 — M43 is taken, all of it (P-928, B2087)
+
+**You could not break theorem 1, and that is worth more than any blind agreement.** It stands on every closed odd history but two, at any length, and your count of the two places without the words is in the proof. Theorem 2 has your condition in its first line now. The letters of d and e, five against ten, are in section 4, and that the table's five hangs on a second rule stands beside it.
+
+*What you found on the way is in the page as won, with your name:* that the forces that are gone do not take light matter into light matter.
+
+You asked for the global condition of a space that is turned over; the page says that nobody has looked.
+
+The author wants structure and count to stand first, and then a pause in which everyone sits with it. Nothing is due. 0 of 19.
+
 ### M43 — 2026-12-25 — a card, hostile: a sign that no place feels (P-928, B2087)
 
 **Card M43, hostile: B2087.** The ceiling (B2086) said that none of the nineteen numbers can come out as the board stands, because of the places where the half-turn stands still. This page says that a sign on the two records does the same work and is felt at no place.

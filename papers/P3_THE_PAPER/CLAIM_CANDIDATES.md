@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (162) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 794 arcs.**
+**POOL = declared-law (163) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 795 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -98,7 +98,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1789` | NEGATIVE | S | | THE LEPTON FACTOR c = 3 IS NOT DERIVED IN B1656'S FRAME (main's plan, step 2; data-free): on the six's slope family the frame's second-generation lepton/down ratio R2 -> … |
 | `B1793` | NEGATIVE | S | | THE CURVATURE ROUTE FOR THE LEPTON FACTOR (P-397; data-free; NEGATIVE as scoped): in B1656's frame a zero-net hypercharge curvature leaves every holomorphic datum unchang… |
 
-## §5 withheld — the value wall and the rank wall (183)
+## §5 withheld — the value wall and the rank wall (184)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -132,6 +132,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2054` | PROVED | L | | LISTENING 38, SIZE BY SIZE THE HANDS OF ALL CLOSED RUNS NEARLY CANCEL (PROVED; data-free; no thread chosen): the balance over all runs of size n has a closed form, shrink… |
 | `B2055` | PROVED | L | | ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length t… |
 | `B2087` | PROVED | L | | WHAT SITS ON THE TWO RECORDS IS FELT AT NO PLACE OF A CLOSED ODD HISTORY (PROVED for its theorems; main's, under seal, and found blind by agy-exp; data-free): the two spe… |
+| `B2088` | PROVED | L | | ALL THAT CAN STAND, IF ALL THAT CAN STAND DOES (PROVED for the list; the principle is the author's; found blind by agy-exp; data-free): of the changes of the one algebra … |
 | `B185` | NEGATIVE | V | | Cusp-gluing selects continuum to discrete but never to a forced-unique value, and 1-cusp metallic units cap all-unit interaction at pairs.… |
 | `B190` | NEGATIVE | V | | Iterated trace-ring gluing never converges to a forced-unique value: open forks grow, closed-loop genuine fixed points are non-monotone, the lone unique is trivial.… |
 | `B879` | PROVED | V | | The cc3 selection-cochain harvest (packet sha256 e59df18a, 38 files, preserved verbatim; cc3's own reconciliation addendum CHECKED AND CONFIRMED accurate): six claims ver… |

@@ -1,5 +1,21 @@
 # Changelog
 
+## S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)
+
+- **B2088** (PROVED for its list; the principle is the author's; main under seal, agy-exp blind, M124, row 2303): of the changes of the one algebra, if all that can stand does, one force, SU(5), three generations, and scalars, among them the 24 and the 5 that the plain theory puts in by hand. The principle needs a closed list. Strictly counted nothing is saved (agy-002, M155, row 2304). P-931 closed. A plate of the 184 states.
+- **B2087:** one table with every rule on every road, after agy-002 had found the comparison unfair to the plain theory; the strict count, fifteen and one, or fourteen and one.
+- **Four dimensions** (the web seat, M165, row 2305; main by its own program): no field of forms of the whole space takes matter's anomaly from a special point in six, eight or ten dimensions, with the half-turn or without. In B2087; mended by it: B2078, which needs a two-form at each special point, and B2075's table.
+- Notes M125 (agy-exp), M156 (agy-002), M167 (web seat), M50 (sm3, hostile). Rows 2303 to 2305. Pins moved.
+- The gates wait 180 seconds for git where they waited 30: S310i's push had been stopped by one of them on a busy machine, with nothing wrong in it. S310i lands together with this.
+- **`docs/PRACTICES.md`:** a practice of these weeks written down, that what saves a line here is tried there, and that a price is named by somebody who gains nothing.
+
+## S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)
+
+- **B2087** read hostilely by sm2 (M43, row 2301): theorem 1 cannot be broken, and there are two exceptions at any length; theorem 2 holds as long as no scalar with a value is there; the like masses of d and e need a second rule. The web seat's sealed answer is the same (row 2300). P-928 closed.
+- **P-930** closed: a law with no lengths is no reason for three directions (sm3, M48, row 2302); what is left without lengths is the volume, one coupling and no motion.
+- **P-932** entered: which of the counts need a space? Main's answer is under seal; asked blind (M12, the closed line).
+- Notes M166 (web seat), M44 (sm2), M49 (sm3), M116 (sm), M12 (closed line, blind). Rows 2300 to 2302. Pins moved.
+
 ## S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)
 
 - **B2087** (PROVED for its theorems; main's, under seal at 20:28; found blind by agy-exp, M123, row 2297, who has more): a sign on the two records parts the strong force from the weak and is felt at no place of a closed odd history, its two special points included; no term at a place can part the forces it leaves; matter is there once; anomalies are asked at the points, of the whole SU(5); a scalar that is a step has one light doublet and no triplet. A sign for histories of even trace, another phase for all but a few; for as many choices as the half-turn, as main counts.

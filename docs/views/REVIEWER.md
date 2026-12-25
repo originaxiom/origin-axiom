@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1784** |
-| words of findings prose | **1,701,116** |
+| research arcs with findings | **1785** |
+| words of findings prose | **1,703,975** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1784** (100.0 %) |
+| arcs carrying an authored verdict | **1785** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1272 |
+| PROVED | 1273 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2087`** (2444 words, 0 locks)  
-“WHAT SITS ON THE TWO RECORDS IS FELT AT NO PLACE OF A CLOSED ODD HISTORY (PROVED for its theorems; main's, under seal, and found blind by agy-exp; data-free): the two special points differ by the loop round both records, on which every field with commuting values is 1, so at every place the whole SU(5) is felt though a sign or a phase there can leave only the Standard Model's forces, on every such history but those whose characters all have an order dividing five; no term made at a place can part those forces, so one relation among their three strengths holds whatever terms the law has, where the half-turn and a field that carries the split leave none; matter is there once, sixteen states with one wave of one hand each; anomalies are asked at the two points of all of SU(5), so that the five and the four go together with it as without it; and with a sign a scalar five that is a step along the history, with a phase of order three one that is a function, has one light doublet and no light triplet; a sign needs an even trace, energy at one loop is against it, and it is had for as many choices as the half-turn, as main counts.”  
-`B2087_what_sits_on_the_two_records_is_felt_at_no_place_of_a_closed_odd_history_so_a_sign_there_parts_the_strong_force_from_the_weak_with_nothing_at_strands_or_points_matter_is_there_once_and_a_doublet_stands_alone/FINDINGS.md`
+**PROVED — `B2088`** (1547 words, 0 locks)  
+“ALL THAT CAN STAND, IF ALL THAT CAN STAND DOES (PROVED for the list; the principle is the author's; found blind by agy-exp; data-free): of the changes of the one algebra of a closed odd history's forms and five letters there are, in four further dimensions, one force, SU(5), since of the 112 even changes just 24 keep a length and the other 88 taken three times give nothing; three generations of one hand; and scalars, one 24, one 40-bar, three 5, three 10-bar and three neutral ones; the 24 is the one whose value could part the strong force from the weak and the 5 the one that can give mass, the two that the plain theory puts in by hand; 184 states, of which 59 are known; the principle says something because the list is closed, so that it belongs together with the sentence that what can be there are these changes, each once; and by a strict count nothing is saved, fifteen choices and no number at the kindest beside eight and one.”  
+`B2088_if_all_that_can_stand_does_there_are_of_the_changes_of_the_one_algebra_one_force_three_generations_and_scalars_among_them_the_two_kinds_that_the_plain_theory_puts_in_by_hand_and_the_principle_needs_a_closed_list/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

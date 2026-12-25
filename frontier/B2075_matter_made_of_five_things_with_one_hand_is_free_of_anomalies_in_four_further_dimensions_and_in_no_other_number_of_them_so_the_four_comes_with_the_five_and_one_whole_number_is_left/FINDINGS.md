@@ -65,6 +65,8 @@ The clause "nothing else is there" does real work. agy-exp went through it, and 
 | 8 | no field of forms can: x_1 x_2 x_3 x_4 x_5 is no product of lower invariants | **one field of forms can:** there it is a product, the three's own cubic times the two's own square |
 | 12, 16, 20, ... | one field of forms can: x_1 ... x_5 is a factor throughout | the same |
 
+**[2026-12-25, in the night: more is shut than this table says (the web seat, M165; B2087, section 3).** *What is asked is asked at T's two special points, where the whole SU(5) is felt with the half-turn as without. A form that lives in all the dimensions can take from there only products with a factor that the whole five knows, or gravity. So eight is shut with the half-turn's twelve forces too, and six with the sign along the run; and of the way in with sixteen neutral states of the other hand six and eight are shut and ten is open. Up to ten dimensions four stands alone, forms of the whole space let in or not.*]
+
 So four is the only number that needs nothing, if nothing runs along the five. Whoever lets one field of forms in can have twelve; with the forces of B2074, eight; and with a sign along the run six, where the split and a multiple of three come with it (B2078). *And with nothing along the run, but sixteen neutral states of the other hand beside each copy and several fields of forms: six and ten and on with the half-turn's forces, and ten and on with SU(5) whole (sm2). So much hangs on this clause.*
 
 ## 4. What it does to the list

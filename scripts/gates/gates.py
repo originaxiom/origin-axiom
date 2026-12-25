@@ -31,7 +31,7 @@ def _read(rel):
 def _git(*args):
     try:
         out = subprocess.run(["git", "-C", ROOT, *args], capture_output=True,
-                             text=True, timeout=30)
+                             text=True, timeout=180)        # 30 until 2026-12-25 (S310j): the whole history's names take 7 s of work, and more than 30 of the clock on a busy machine
         return out.returncode, out.stdout
     except Exception as exc:                                   # git absent: soft-skip
         return 1, str(exc)

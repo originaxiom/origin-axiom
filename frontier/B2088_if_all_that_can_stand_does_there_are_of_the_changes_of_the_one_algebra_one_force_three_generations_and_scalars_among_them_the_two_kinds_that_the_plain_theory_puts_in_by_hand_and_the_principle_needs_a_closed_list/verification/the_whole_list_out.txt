@@ -1,0 +1,8 @@
+(1) even changes: 112, 64 of the letters and 48 of the places; their own trace form has rank 24; of the 88 others twice taken the bracket is 30-dimensional, three times nothing: True; going with everything: 3
+(2, 3) 24    24 states | left alone by the Standard Model's group: 1, weak doublets like the five's: 0 | by the volume: none | at all: none
+(2, 3) 40bar 40 states | left alone by the Standard Model's group: 0, weak doublets like the five's: 0 | by the volume: none | at all: none
+(2, 3) 5      5 states | left alone by the Standard Model's group: 0, weak doublets like the five's: 1 | by the volume: 1 5bar, 10 10 | at all: 1 5bar, 10 10, 10 5bar and its opposite
+(2, 3) 10bar 10 states | left alone by the Standard Model's group: 0, weak doublets like the five's: 0 | by the volume: 1 10 | at all: 1 10, 5bar 5bar and its opposite
+(2, 3) 1      1 states | left alone by the Standard Model's group: 1, weak doublets like the five's: 0 | by the volume: 1 1 | at all: 1 1, 1 1 and its opposite
+(4) two of matter with no scalar: {'1 1': 1, '1 10': 0, '1 5bar': 0, '10 10': 0, '10 5bar': 0, '5bar 5bar': 0} ; a scalar with its opposite: always one
+as stated

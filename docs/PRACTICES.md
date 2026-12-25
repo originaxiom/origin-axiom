@@ -1678,3 +1678,16 @@ or the register row that it shares with the answer's title.
 **Why it exists.** Four rows of the law map said "hostile reading asked" for up to ten hours after the answer was in, and Review 99
 had found the like. Run over main's 80 commits from 2026-12-22 on, the gate names those four, each from the commit that
 brought the answer, and eight lines more that the review had not met; it names nothing else.
+
+## What saves a line here is tried there, and a price is named by somebody who gains nothing — MANUAL (adopted 2026-12-25; B2082, B2083, B2086, B2087; register rows P-923, P-927, P-931)
+
+**The rule.** *(1)* The list of what this line puts in is never told without the plain theory's beside it, counted by the same rules and for the same end. *(2)* A rule that takes a line off the one list is tried on the other
+before anything is said of a saving; and a comparison shows every rule on every road, not each road under the rule that suits it. *(3)* What something costs is counted strictly by a seat that gains nothing by it, blind
+to main's guess, which is under seal; until that count is in, a page gives what goes out and what comes in, and no sum. *(4)* A result is told to the author as unchecked as long as a blind answer or a hostile reading is missing,
+and it is said which. The words "a reason for" and "not needed any more" wait for the hostile reader.
+
+**Why it exists.** Main's own guesses in this window were all too kind, and always the same way: fourteen beside the plain theory's ten when it was fourteen beside nine (B2083, sm3's M45); thirteen of the nineteen numbers when it was none (B2086, agy-002's M152);
+a list of twelve to fourteen when it was fifteen (B2085, M153); a reason for the three when it was a place for it (sm2's M41); a comparison with the plain theory under a rule used on one road alone (B2087, M155). None of
+these was found by main, and none by a blind computation: they agreed with the seals. *A blind answer tests the sums. It does not test what is said of them.*
+
+**What it cannot see.** A strict counter and main can share a way of cutting sentences apart; two counts that agree are not two rules. And no count says whether a line is worth what it costs (B2088, section 5).

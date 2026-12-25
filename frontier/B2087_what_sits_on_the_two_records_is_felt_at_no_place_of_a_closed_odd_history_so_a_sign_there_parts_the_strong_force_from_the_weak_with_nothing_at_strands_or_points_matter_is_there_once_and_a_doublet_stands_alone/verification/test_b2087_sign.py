@@ -29,5 +29,20 @@ def test_one_invariant_of_two_fields():
 def test_what_couples_three_is_not_nothing():
     """on three ticks: the two-form of Q, the constant of u, the step of the doublet; and the triplet has no step"""
     assert w.standing(False, w.signs['kept by the half-turn about 1']) == ['dx2dx3'] and w.standing(False, w.signs['none']) == ['1'] and w.standing(False, w.signs['kept by the half-turn about 1'], -1) == ['dx1'] and [f for f in w.standing(False, w.signs['none'], -1) if f.count('dx') == 1] == []
+def test_only_two_histories_have_none():
+    """(the web seat, sm2) the run leaves the records alone modulo g only for g = 1, 2; so an exponent dividing five asks for trace 1 or 5; one swap has the trace n, three a b c + a + b + c, five at least 11"""
+    import math
+    for q in itertools.product(range(-9, 10), repeat=4):
+        if q[0]*q[3] - q[1]*q[2] == -1 and q[0] + q[3]: g = math.gcd(math.gcd(q[0] - 1, q[1]), math.gcd(q[2], q[3] - 1)); t = abs(q[0] + q[3]); assert g in (1, 2) and (5 % (t//g) != 0 or t in (1, 5))
+    m = lambda s: [M := np.eye(2, dtype=int)] and [M := M @ np.array([[1, n], [0, 1]]) @ np.array([[0, 1], [1, 0]]) for n in s][-1]; assert all(np.trace(m((n,))) == n for n in range(1, 20)); T3 = {int(np.trace(m(s))) for s in itertools.product(range(1, 7), repeat=3)}; assert min(T3) == 4 and 5 not in T3 and all(np.trace(m(s)) == s[0]*s[1]*s[2] + sum(s) for s in itertools.product(range(1, 5), repeat=3)) and np.trace(m((1,)*5)) == 11
+def test_what_sm2_found():
+    """the letters between three; a term with two forces and two scalars parts the weak from the strong once the doublet has a value"""
+    assert 2 + 2 + 1 == 5 and 2 + 4 + 4 == 4 + 2 + 4 == 10 and 2 + 4 - 1 == 5
+    H = np.array([0, 0, 0, 0, 1.]); assert H @ np.diag([1, -1, 0, 0, 0]) @ np.diag([1, -1, 0, 0, 0]) @ H == 0 and H @ np.diag([0, 0, 0, 1, -1]) @ np.diag([0, 0, 0, 1, -1]) @ H == 1
+def test_forms_at_a_point():
+    """(the web seat, M165) a form joins degrees that cannot both sit at a point; six dimensions tried here, all twelve cases in the kept output: none of six, eight, ten but one"""
+    import forms_at_a_point as f; assert all((p - 1) % 2 != (D - p) % 2 for D in (4, 6, 8, 10, 12) for p in range(1, D + 1))
+    assert f.part((), 3).subs(f.X[4], -sum(f.X[:4])).expand() == 0 and all(f.left(f.part(K, 4)) != 0 for K in ((3, 4), (1, 2, 3, 4)))
+    kept = (HERE/'forms_at_a_point_out.txt').read_text(encoding='utf-8').splitlines(); assert len(kept) == 13 and kept[-1] == 'as stated' and sum(': no:' in l for l in kept) == 10 and [l for l in kept if ': yes' in l][0].startswith('T turns four') and 'nothing is asked' in kept[0]
 def test_the_seal():
     h = '5aa2ae81a6595e0a78ceb27b55f86ab9fd88c22d81ecbc4a78396d404624a69b'; assert hashlib.sha256((HERE/'sealed'/'A_SIGN_THAT_NO_PLACE_FEELS.md').read_bytes()).hexdigest() == h and h in PAGE

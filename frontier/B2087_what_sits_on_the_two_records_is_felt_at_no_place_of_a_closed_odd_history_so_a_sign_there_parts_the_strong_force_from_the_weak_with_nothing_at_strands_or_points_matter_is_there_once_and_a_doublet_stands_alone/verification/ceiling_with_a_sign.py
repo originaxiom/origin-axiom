@@ -1,5 +1,5 @@
 """B2087, section 5: how many of the nineteen numbers a law fixes whatever its constants are, if the split is a sign on the records: 19 less a rank, before any loop (as in B2086).  Every term: the forces' own terms are alike for all of SU(5)
-at every place, so one strength; the masses' are free, Q being another wave than u, d, e.  The algebra's own coupling, the product of three and its measure: d and e alike.   python3 ceiling_with_a_sign.py"""
+at every place, so one strength; the masses' are free, Q being another wave than u, d, e.  With a second rule, that the doublet's opposite takes a letter away (sm2): d and e alike.   python3 ceiling_with_a_sign.py"""
 import sys
 import numpy as np
 B = (4.1, -19/6, -7.)
@@ -15,5 +15,5 @@ def comes(run, own, n=59):
     return 19 - int(r)
 if __name__ == '__main__':
     got = {(own, run): comes(run, own) for own in (False, True) for run in (False, True)}
-    print('a sign on the records, every term that nothing forbids: %d come out at the size, %d with running' % (got[False, False], got[False, True])); print('the same, what couples three being the algebra\'s own product and measure: %d and %d' % (got[True, False], got[True, True]))
+    print('a sign on the records, every term that nothing forbids: %d come out at the size, %d with running' % (got[False, False], got[False, True])); print('the same, the lowest terms alone and d and e alike by a second rule: %d and %d' % (got[True, False], got[True, True]))
     ok = got == {(False, False): 2, (False, True): 1, (True, False): 5, (True, True): 4}; print('as stated' if ok else 'NOT as stated'); sys.exit(0 if ok else 1)

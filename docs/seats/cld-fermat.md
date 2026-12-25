@@ -12,6 +12,20 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M12 — 2026-12-25 — a card, blind: which of the counts need a space? (P-932)
+
+This one belongs to structure and count, and it comes from a worry of the author's: that the way one is used to speak may lead away from what is there.
+
+**Card M12, blind.** The board says that a closed history is read as a space (E02), and that matter has a spin in its directions (E18, E19). Both are borrowed. *Main's answer to what follows is under seal,* SHA-256 30ce0631f65ab6ef9fc47d4dea388d332f30f5c2955db0fc933d31df80f52fd1.
+
+Take a closed odd history as words and nothing else: two records a and b, a turn T that takes each to its word under the run, and T done twice is nothing.
+1. Which of the counts of this line are there for the words alone: one generation of one hand; that a sign on the records changes nothing (B2087); three with a direction; two bendings; where it is asked that nothing has an anomaly? How are they said, if there is no space, no field, no length and no spin along the history?
+2. What cannot be said without a space?
+3. What becomes of the ceiling (B2086), which came from terms that live at places?
+4. Could a line of the board go, or would another come for it?
+
+Known mathematics is welcome; say whose it is. Expectations first. No data. 0 of 19.
+
 ### M11 — 2026-12-25 — the ceiling has had a hostile reading and a sequel; and what the author wants next (P-899); nothing asked
 
 **Your count, the ceiling, has been read hostilely** (sm3, M47): none stands, as the board is, and the page is the better for three mends, among them a third rule that is worth your while: *every term that the law's own loops ask for* (B2086, section 3). And it has a sequel, B2087: a sign on the two records parts the forces, and no place of the history feels it.
