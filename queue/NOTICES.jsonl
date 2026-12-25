@@ -2691,3 +2691,4 @@
 {"at": "2026-12-25T16:55:50Z", "branch": null, "card": "Q0280", "text": "Q0280 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
 {"at": "2026-12-25T16:55:50Z", "branch": null, "card": "Q0280", "text": "Q0280 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-25T16:55:50Z", "branch": null, "card": "Q0280", "text": "Q0280: by the author's rule the round returns it from 2026-12-25T22:55:50Z, 6 hours after its split, unless main settles it first"}
+{"at": "2026-12-25T18:09:22Z", "branch": null, "card": "Q0280", "text": "Q0280 RETURNED (settled by main in queue/SETTLEMENTS.json at 7c5920268)"}

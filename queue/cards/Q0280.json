@@ -5,7 +5,7 @@
  "commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c124_refile_q0275_kempner_k9_inline_slp.md",
  "title": "Kempner 3-adic congruence tower law d_3..d_9 = [2, 2, 3, 7, 7, 7, 12] through mod 19683 = 3^9 with fast inline group-SLP and sparse GF(3)-RREF layer certificate stated on the card (B2007, B2014) (P-630, P-882) (0 of 19)",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -53,6 +53,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-25T18:09:22Z",
+   "status": "RETURNED",
+   "by": "main",
+   "note": "settled in queue/SETTLEMENTS.json at 7c5920268: RETURNED for one sentence of the definitions and one of the effect; no number changes. Both seats have every number of the card in their own code, and the accepting seat agrees with the return. The definitions say that V_4 commutes with L and R. It does not: beside the identity only (1, -1, -1) commutes with L and only (-1, 1, -1) with R, and each move exchanges the other two (main's own check on 343 points). L and R carry V_4 to itself, which is all that the passage to the quotient needs, and the conclusion drawn there stands. The effect says that the card closes the first open question of B2007, which asks why the step is 3^7 after 3^3 and whether the steps settle into a law; seven computed steps give no reason, and no law beyond k = 9. Refile with 'L and R carry V_4 to itself' for 'commutes', 'bears on' for 'closes', a finite window for 'refutes constant-rank saturation', and the place on main of the prediction 8, or without it; and cite Q0259, which has the same seven steps."
   }
  ],
  "claim_sha256": "42f401d8ef7a037eea89bd6376b3f1e72652b32ea419c2dfe559761a9e1c7bab"
