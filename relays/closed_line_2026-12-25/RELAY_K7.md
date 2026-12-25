@@ -81,6 +81,26 @@ fourth place, two of them below the true least length; the table has the right o
 - The unit: these are lengths where the curvature is -1.
 - Nothing past eleven adds, and nothing on runs that turn the cube.
 
+## A limit that decides what this can be used for
+
+*[Added the same day, after reading B2065, B2067 and P-920 on main. The levels are main's rule; the check is
+`K7/level/own_level.py`, `218a138b358f4d02`, whole numbers only, computed once.]*
+
+**None of the nine spaces has five for its own level.** The own level of a run is the odd part of t t + 4, t its trace, and
+main's list takes the index of matter to be that level. Only five closed odd histories have the level five (B2067, found
+again here), and **of the five only three ticks leaves the cube unturned**. The nine have the levels 325, 1445, 485, 901,
+1157, 2117, 4901, 1765 and 1765, in the order equal, equal, then the five reversible runs, then the two others.
+
+So with main's premises as they stand:
+
+- where the three parities have three lengths and the level is five, the lengths are **free** (three ticks, flat; equal only
+  if the tick is asked to be a symmetry);
+- where the three lengths are **fixed**, the level is never five.
+
+The two cannot be had together on this list. To use a table of K7 for matter of five things one would have to give up that
+the index is the run's own level, which is a premise (M127) and would then cost the number five again. Five divides the level
+on five of the nine, which B2067 has already said is not enough.
+
 ## For main
 
 - P-916 can be read against this. To rebuild the table from nothing: `K7/second/` needs no census program for the lengths.
