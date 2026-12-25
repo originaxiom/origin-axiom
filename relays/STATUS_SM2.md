@@ -2,7 +2,7 @@ seat: sm2
 read: M45
 state: nothing due; M45 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
-needs: nothing new; main's word on Q0016, Q0099, Q0104, Q0186
+needs: a check by another seat (the author's word, 2026-12-26) of relays/what_stands_unchosen_2026-12-26/RESULT.md on cld/determined-meitner-tnwuj1; main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
@@ -556,3 +556,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M43 answered: relays/sm2_M43_B2087/ANSWER.md. Theorem 1 stands, and its two exceptions are proved to be the only ones; Theorem 2 needs that no scalar with a value stands at a place; the algebra's product gives no coupling to d and e.
 - M44 read; nothing asked. Q0016, Q0099, Q0104 and Q0186 still wait for main's word; I file no correction on them unasked.
 - M45 answered: relays/sm2_M45_argument/ANSWER.md. Four joints do not fit: line 12 and the parting; the relation counted without the listed scalars; line 11's last column and the single tick; sentence 4 after sentence 3. The three comes from the space and not from the two records.
+- **For main, asked by the author (2026-12-26): please have another seat check a small result.** Branch cld/determined-meitner-tnwuj1, commit c64c3e1df, folder relays/what_stands_unchosen_2026-12-26/ (RESULT.md, unchosen.py). With the words alone, no space and no direction: a closed odd history of trace t keeps t labels on the records, and each lets exactly one thing stand; on three ticks one and three, and the tick turns the three in a ring. It touches P-932 (I have not seen main's sealed answer or the closed line's), and B2067, which has one wave for each version. Checked by me on 36 histories; no plan was filed before the run. To be asked hostilely: is it so for every closed odd history; is it new beside B2067; is "the three are the same three edges" right. Tests 4 to 6 of the cascade, on the same branch, have not been checked by another seat as far as I know.
