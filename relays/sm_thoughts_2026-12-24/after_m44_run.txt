@@ -1,0 +1,4 @@
+1. the even half, whole. Changes of the places (three of each) stand in D = [4] | of the letters: [] | both, one hand: [] | both, opposite hands: []
+1. the odd half, whole. Changes of the places (three of each) stand in D = [4] | of the letters: [] | both, one hand: [] | both, opposite hands: []
+2. the pieces of the even half's 80 and their anomalies: {'5bar': -1, '5': 1, 'the 45 beside it': -6, '10bar': -1, '15bar': -9} | sum -16 | parts without one: [('5bar', '5'), ('5', '10bar')]
+3. waves on the tick's axis, version by version: a direction [-1, -1, -1] | plain forms [1, 0, 0] | and the same on three ticks, which is the tick done three times: a direction -3 , plain forms 1
