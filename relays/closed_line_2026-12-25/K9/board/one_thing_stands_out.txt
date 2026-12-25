@@ -1,0 +1,30 @@
+no axis:
+   N =  1:   0
+   N =  2:   0
+   N =  3:   0
+   N =  4:   6
+   N =  5:   1  in D = 4, no field
+   N =  6:  12
+   N =  7:   4
+   N =  8:  20
+   N =  9:   9
+   N = 10:  30
+   N = 11:  16
+axis of order 2:
+   N =  1:   0
+   N =  2:   0
+   N =  3:   0
+   N =  4:  20
+   N =  5:   1  in D = 4, no field
+   N =  6:  66
+   N =  7:   9
+   N =  8: 172
+axis of order 3:
+   N =  1:   0
+   N =  2:   0
+   N =  3:   0
+   N =  4:  28
+   N =  5:   1  in D = 4, no field
+   N =  6: 216
+   N =  7:  14
+exactly one thing stands: N = [5] (no axis), N = [5] (axis 2), N = [5] (axis 3)
