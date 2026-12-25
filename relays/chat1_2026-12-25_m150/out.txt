@@ -1,0 +1,5 @@
+k=2 closes: 1 things (6 cosets used)
+k=3 closes: 8 things (12 cosets used)
+k=4 closes: 5 things (18 cosets used)
+k=5 closes: 11 things (84 cosets used)
+k=7 closes: 29 things (212497 cosets used)
