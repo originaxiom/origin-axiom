@@ -6,7 +6,7 @@
 |---|---|
 | Q1, do the action and the tick hold together? | **yes**, on a pair: one member carries the action's phases, the other their conjugates, and the tick exchanges them |
 | Q2, is the swap's square fixed? | **yes, +1.** In the action the mirror is complex conjugation, so the swap is antilinear and no phase of it can change its square |
-| Q3, one sector? | **yes, at all five strengths:** eta's character and its conjugate, exchanged by the tick, of value 2 cos 15 + 2g |
+| Q3, one sector? | **yes, at all five strengths tested** (see the correction below)**:** eta's character and its conjugate, exchanged by the tick, of value 2 cos 15 + 2g |
 | Q4, structured? | **no.** Each member has dimension 1. The moves generate a group of order 24 on it, phases aside: rotations and an exchange |
 
 By the plan's marks: **settled.** The disagreement of RESULTS_2.md is gone.
@@ -14,12 +14,15 @@ By the plan's marks: **settled.** The disagreement of RESULTS_2.md is gone.
 ## How firm each part is
 - **The value is a maximum over every dimension.** After the first run a bound was added (`pair_bound.py`): a convex problem whose answer holds for all representations at once.
   It meets the pair's value at each strength, to 3e-11 or better. The hand bound in the plan was not sharp.
-- **That the sector is the only one** rests on the search (members of dimension 1 to 3; larger ones reach the same value and no more, to 4, and to 6 at g = 1). It is not proved.
+- **That the sector is the only one** rests on the search (members of dimension 1 to 3; larger ones reach the same value and no more, to 4, and to 6 at g = 1). It is not proved here.
+  *[2026-12-25: the web seat proves it, at all five strengths (A153).]*
 - For the sign the action does not give, P^2 = -1, the maximum is 2 sqrt(1 + g^2), first reached with members of dimension 3; two sectors appear at some strengths.
 
 ## What it says
 - **The rule needs no further choice, once one thing is granted:** that a history's phase is the action's. Then the mirror, the swap's square and the survivor follow, and the
-  strength of the tick does not matter.
+  strength of the tick does not matter, *as long as it is above 0.2066 of L's.* **[Corrected 2026-12-25: this line said "does not matter" without a limit, and that is wrong.
+  The web seat found it (A153): below (sqrt(24 - 6 sqrt 3) - sqrt 6)/6 = 0.206562 a sector whose members have dimension 2 passes the pair. Confirmed here by `threshold.py`.
+  The weakest tick tested was 1/4, just above. So the strength is one more thing that matters, as a side of a line and not as a value.]**
 - **What remains is a hand and its mirror, together.** The sum does not pick one. This is the pair GENESIS SE2 describes at v1.65, with an observer at one member.
 
 ## What it does not say

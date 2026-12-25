@@ -1,0 +1,9 @@
+the web seat's threshold: 0.206562
+g = 0.0500: the pair 2.031852; bound for every dimension 2.073327; found by member dimension {1: 2.031852, 2: 2.07331, 3: 2.07331}; the pair is the largest: False
+g = 0.1000: the pair 2.131852; bound for every dimension 2.152334; found by member dimension {1: 2.131852, 2: 2.152319, 3: 2.152319}; the pair is the largest: False
+g = 0.1500: the pair 2.231852; bound for every dimension 2.238051; found by member dimension {1: 2.231852, 2: 2.238039, 3: 2.238039}; the pair is the largest: False
+g = 0.2000: the pair 2.331852; bound for every dimension 2.331945; found by member dimension {1: 2.331852, 2: 2.331942, 3: 2.331942}; the pair is the largest: False
+g = 0.2056: the pair 2.342975; bound for every dimension 2.342978; found by member dimension {1: 2.342975, 2: 2.342978, 3: 2.342978}; the pair is the largest: False
+g = 0.2076: the pair 2.346975; bound for every dimension 2.346975; found by member dimension {1: 2.346975, 2: 2.346975, 3: 2.346975}; the pair is the largest: True
+g = 0.2100: the pair 2.351852; bound for every dimension 2.351852; found by member dimension {1: 2.351852, 2: 2.351852, 3: 2.351852}; the pair is the largest: True
+g = 0.2500: the pair 2.431852; bound for every dimension 2.431852; found by member dimension {1: 2.431852, 2: 2.431852, 3: 2.431852}; the pair is the largest: True
