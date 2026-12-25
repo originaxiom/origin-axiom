@@ -1,0 +1,28 @@
+{
+ "id": "B2071",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2065",
+  "B2067"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind answer (M105, harvest row 2222; expectations committed first): the same on every point; its proof of section 2 and its list of what the premise hides are given on the page",
+  "the SM seat, which said it for the flat histories (row 2206)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the closed space of a run with an odd number of swaps and trace not 0, closed along T T with an axis of any order or none; matter the forms on it, left-handed on even degree and right-handed on odd, with d + d*",
+  "object": "its massless waves; which fields of SU(5) along the run leave the matter free of anomalies; which rows of B2064's table the premise replaces",
+  "reach": "class",
+  "hypotheses": "the premise itself; for the second statement matter the even half of the exterior algebra of the five and SU(5) gauged"
+ },
+ "claim_one_line": "IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps and trace not 0, whatever its turn and whatever the order of its axis, has the constant for its one harmonic form, so exactly one wave of one hand; and a field of SU(5) along the run leaves the matter free of anomalies, by a consistency condition that makes all fifteen charged hands equal, only if it is no field at all, and then one whole generation of one hand stands, or if nothing charged stands; so the undisturbed state, the lifts and the least axis need not be put in, and B2065's sixteen choices become thirteen.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked)"
+}

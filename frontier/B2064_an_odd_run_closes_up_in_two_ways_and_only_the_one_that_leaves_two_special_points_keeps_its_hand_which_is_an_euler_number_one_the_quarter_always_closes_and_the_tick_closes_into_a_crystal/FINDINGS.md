@@ -131,6 +131,8 @@ The number of generations is half the number of special points, on this road. On
 
 And if no axis is allowed (agy), the least closed history is the tick done **three times.** All three parities live on its space, and the tick is a symmetry of it that turns the three of them, and the three directions, in a ring. Matter alone still counts one there.
 
+*[2026-12-25: taken as the premise, theorem 4 needs less put in and covers every closed odd history and every axis: B2071.]*
+
 ## Not claimed
 
 - That nature closes a history, or allows special points, or that matter is such a field. That a chiral field can come from points where space is folded is known in many models; what is said here is only that this line, with nothing chosen, is one of them, and which one.

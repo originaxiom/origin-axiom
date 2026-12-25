@@ -1,0 +1,8 @@
+axis of order 1:   3 fields close; with something charged standing and no anomaly: 1 ['no field, 15 hands']; with nothing charged standing: 0
+axis of order 2:  14 fields close; with something charged standing and no anomaly: 1 ['no field, 15 hands']; with nothing charged standing: 0
+axis of order 3:  42 fields close; with something charged standing and no anomaly: 1 ['no field, 15 hands']; with nothing charged standing: 0
+axis of order 4:  99 fields close; with something charged standing and no anomaly: 1 ['no field, 15 hands']; with nothing charged standing: 0
+axis of order 5: 201 fields close; with something charged standing and no anomaly: 1 ['no field, 15 hands']; with nothing charged standing: 12
+axis of order 6: 364 fields close; with something charged standing and no anomaly: 1 ['no field, 15 hands']; with nothing charged standing: 10
+axis of order 7: 612 fields close; with something charged standing and no anomaly: 1 ['no field, 15 hands']; with nothing charged standing: 66
+every order at once: 15504 types; with something charged standing and no anomaly: 1, and there T is 1 on the whole five: True

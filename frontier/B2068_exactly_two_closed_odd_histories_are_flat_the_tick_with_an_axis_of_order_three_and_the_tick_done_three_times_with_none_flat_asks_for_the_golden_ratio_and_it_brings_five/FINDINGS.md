@@ -1,6 +1,6 @@
 # B2068 — Exactly two closed odd histories are flat: the tick, with an axis of order three, and the tick done three times, with none. If a history's space has to be flat the golden ratio comes with it, and five; if it has to be empty it is three ticks
 
-**Verdict: PROVED** (a theorem, by hand; data-free). The SM seat's (its page of 2026-12-25, harvest row 2206), made again by main with its own lines. A hostile reading is asked (M131). It touches P-904 and P-910. A weave result: every closed run with an odd number of swaps. **0 of 19.**
+**Verdict: PROVED** (a theorem, by hand; data-free). The SM seat's (its page of 2026-12-25, harvest row 2206), made again by main with its own lines. Read hostilely by agy-002 (M131, harvest row 2220), its expectations first: the proof is sound for every axis and both ways of closing. It touches P-904 and P-910. A weave result: every closed run with an odd number of swaps. **0 of 19.**
 
 ## The question
 
@@ -35,7 +35,7 @@ other two are flat is B2064, section 5. QED
 
 ## 3. Why it should be flat, if it should
 
-The SM seat gives two reasons, and says that both are put in. *From inside:* only on a flat space is the state the space's spin as it stands, with nothing to relax. *From outside:* four flat dimensions beside the three solve the equation for empty space only if the three are flat; an axis asks for a source along it, and a special point, the seat argues, does not. **So the only closed odd history that is empty space is the tick done three times.** Main has not checked the argument on the special points, and on this line nothing has been
+The SM seat gives two reasons, and says that both are put in. *From inside:* only on a flat space is the state the space's spin as it stands, with nothing to relax. *From outside:* four flat dimensions beside the three solve the equation for empty space only if the three are flat; an axis asks for a source along it, and a special point does not: curvature goes like one over a length squared and a source at a point like one over a length cubed, so its strength would be a length, and space with x and -x made one has none in it (the SM seat, row 2223). *That is classical. With fields at one loop there is a term at each special point that grows with the cutoff (B2066, section 3), and a cutoff is a length: so there the argument ends (M131).* **So the only closed odd history that is empty space is the tick done three times.** On this line nothing has been
 said about gravity.
 
 ## 4. What it does beside B2067
@@ -44,5 +44,6 @@ The same night B2067 found a place where the undisturbed state comes in three ve
 
 ## Not claimed
 
+- Anything for spaces divided further. Read up to the half-turn that undoes both records, the two flat histories give two more flat spaces, the crystals no. 206 and 73 (the SM seat, row 2207; M131).
 - That a history's space is flat or empty, or that nature's history is three ticks. None is chosen (P-893).
 - What fixes the lengths. Why there are three copies.

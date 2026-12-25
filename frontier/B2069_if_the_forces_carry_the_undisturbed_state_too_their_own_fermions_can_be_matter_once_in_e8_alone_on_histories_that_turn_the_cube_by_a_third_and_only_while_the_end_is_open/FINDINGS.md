@@ -1,7 +1,7 @@
 # B2069 — If the forces carry the undisturbed state as well, their own fermions can be matter, once: in E8 alone, on histories that turn the cube by a third, as one whole 27, for a phase in an open range; and only while the history's end is open
 
 **Verdict: PROVED** for the case that passes, and that it cannot close (by hand, exact); *that nothing else passes is the builder's exhaustive computation, blind, with proofs for the classical groups and for half turns; main had only sampled it.* Data-free. Main, sealed 2026-12-24 at 22:33 (SHA-256 242056a6c91461d43bf75507b74ac03a0171b0eac1d5647bfadc61eb1d6df422, `verification/sealed/STEPPING_BACK.md`, item 5); the builder, blind, by hand and before any code at 77821adb3 and in full at 78745bbd7
-(M157, harvest row 2209). A hostile reading is asked (M132). **The question of P-905. Nothing is built on it, and the author sees it first (P-893).** A weave result: all runs with an odd number of swaps, all simple groups. **0 of 19.**
+(M157, harvest row 2209). Read hostilely by agy-002 (M132, harvest row 2221), its expectations first and by its own code: the case is right, it does not close, and proof, computation and view are kept apart. **The question of P-905. Nothing is built on it, and the author sees it first (P-893).** A weave result: all runs with an odd number of swaps, all simple groups. **0 of 19.**
 
 ## The question
 
@@ -37,11 +37,11 @@ Let T leave Spin(10) x U(1) of E6, with the phase x on the 16 of the 27, -2x on 
 
 **A trap** that both met: on a run that leaves the cube unturned the same E8 shows three 27s of one hand, and it looks like three generations. It fails. The two records act there by signs, so two circles of SU(3) are still gauged; the three 27s carry the charges of the three directions, and the cubes add up to 81 a1 a2 a3.
 
-*Limits of this part, as the builder says:* T in the connected part of what commutes with the state, for the exceptional groups; the fields come from a numerical construction of the algebras, rounded to integers and 24ths within 1e-5.
+*Limits of this part (M132): simple groups only, and the state brought in through an SU(2). And as the builder says:* T in the connected part of what commutes with the state, for the exceptional groups; the fields come from a numerical construction of the algebras, rounded to integers and 24ths within 1e-5.
 
 ## 3. It cannot stand on a closed history
 
-A field goes over a closing along T T with an axis of order n only if its phases are odd multiples of 1/4n (B2064, theorem 1). The forces that are left have the phase 0, and their own fermion then asks 4n/6 to be odd, which it never is (`verification/by_hand.py`). **So on a history that turns the cube by a third the forces' own fermions do not go over the end, whatever the axis.** The case lives with an open end only, and B2064 to B2067 are about closed ones.
+A field goes over a closing along T T with an axis of order n only if its phases are odd multiples of 1/4n (B2064, theorem 1). The forces that are left have the phase 0, and their own fermion then asks 4n/6 to be odd, which it never is (`verification/by_hand.py`). **So on a history that turns the cube by a third the forces' own fermions do not go over the end, whatever the axis.** *And neither does the 27 by itself (M132): its 16 asks that three divide n and that 2n x be a half, and then its 10, with twice the charge, is off by a half.* The case lives with an open end only, and B2064 to B2067 are about closed ones.
 
 ## 4. What it costs
 

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1767** |
-| words of findings prose | **1,654,879** |
+| research arcs with findings | **1768** |
+| words of findings prose | **1,657,156** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1767** (100.0 %) |
+| arcs carrying an authored verdict | **1768** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1256 |
+| PROVED | 1257 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2070`** (547 words, 1 locks)  
-“THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.”  
-`B2070_the_foundation_at_version_1_70/FINDINGS.md`
+**PROVED — `B2071`** (2054 words, 0 locks)  
+“IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps and trace not 0, whatever its turn and whatever the order of its axis, has the constant for its one harmonic form, so exactly one wave of one hand; and a field of SU(5) along the run leaves the matter free of anomalies, by a consistency condition that makes all fifteen charged hands equal, only if it is no field at all, and then one whole generation of one hand stands, or if nothing charged stands; so the undisturbed state, the lifts and the least axis need not be put in, and B2065's sixteen choices become thirteen.”  
+`B2071_matter_is_the_forms_on_a_closed_history_every_closed_odd_history_has_exactly_one_wave_of_one_hand_whatever_its_turn_and_axis_and_only_no_field_on_the_five_leaves_a_whole_generation/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1722 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

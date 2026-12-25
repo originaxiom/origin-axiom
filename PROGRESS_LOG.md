@@ -22555,3 +22555,15 @@ counted that is only a way of writing.
 **And someone tried to break it.** The counting held. What we had hoped to read in it did not hold as well: another history does the same thing and gives seven. So it is a place where a three has room, and a small wonder about small numbers. Not more.
 
 0 of 19.
+
+## 2026-12-25 — Matter needs less than we gave it (S309j)
+
+**What we did until now.** To get one whole generation out of a closed history we had given matter a spin, a quiet state, two signs, and a history that closes in the smallest way.
+
+**What if we give it less?** Take a function on the history's space. Take its differences, and the differences of those, and once more. That is all there is to a form. Say that this is matter, and that the waves with an even number of differences are left-handed and those with an odd number right-handed. Then every closed history of our kind has exactly one wave, always, and with it one whole generation of one hand, or nothing at all. No state, no sign and no smallest way is needed.
+
+**Two of us have it,** one without seeing the other, and the one who came second had the shorter proof. The same one wrote down what the new way hides, and that stands on the page beside it.
+
+**What it does not give** is what we still lack: why the forces are split, and why there are three.
+
+0 of 19.

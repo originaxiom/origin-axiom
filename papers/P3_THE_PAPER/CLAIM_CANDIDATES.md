@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (147) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 779 arcs.**
+**POOL = declared-law (148) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 780 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -285,7 +285,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1839` | NEGATIVE | S | | THE END CARD (P-421's decider; sealed c70b356f0; output committed unread at 1d218f158): with the end the exact horoball norm at one free level L_max + delta, the six reac… |
 | `B1841` | PROVED | S | | THE PRINCIPLED-ENDS CARD (sealed 29b0e5b39; output committed unread at aba2bddd6): at B1840's principled entry E4 = L_2 - pi/2 (the area-4 horocycle) the six reach chi2_s… |
 
-## §6 the observer — one bit, priced (230)
+## §6 the observer — one bit, priced (231)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -525,6 +525,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2063` | PROVED | L | | IF SWAPPING TWICE IS NOTHING, THE PHASE IS A QUARTER AND NOT FREE (PROVED; exact; data-free; no run and no phase chosen; P-901 passed by marks sealed before any code; fou… |
 | `B2064` | PROVED | L | | AN ODD RUN CLOSES UP IN TWO WAYS (PROVED; exact; data-free; no run picked; P-902, answered under seal before any seat saw it; found by agy by itself and public before the… |
 | `B2069` | PROVED | L | | IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; foun… |
+| `B2071` | PROVED | L | | IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed … |
 
 ## §2 the object — arithmetic and geometry (66)
 

@@ -1,0 +1,2 @@
+odd runs to 6 adds of every turn, the half included, and every phase they keep: 123 cases; one hand has one wave and the other none, except: []
+waves by degree 0, 1, 2, 3 of the form: [(0, 0, 1, 0), (1, 0, 0, 0)] ; the second pattern is the trivial phase, the first every other

@@ -1,0 +1,3 @@
+net number for an axis of order 1 to 12: [-3.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0]
+three ticks, no axis           constants by degree 0, 1, 2, 3: [0, 3, 0, 0]; even less odd: -3
+the tick, axis of order three  constants by degree 0, 1, 2, 3: [0, 1, 0, 0]; even less odd: -1

@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1767 of 1767 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1768 of 1768 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1256)
+## PROVED (1257)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1268,6 +1268,7 @@
 | `B2068` | “EXACTLY TWO CLOSED ODD HISTORIES ARE FLAT (PROVED; by hand; data-free; the SM seat's): the tick with an axis of order three and the tick done three times with none; a flat closed space with finite first homology is covered by Hantzsche and Wendt's, with sixteen elements, and the cover of a run H closed with an axis of order n has |2 - tr H^(2n)|, so the run's multiplier to the n-th power is the golden ratio to the third; L L L L P, the other run of trace four, closes to a free product. Flat brings the golden ratio and with it level five; whether a history's space has to be flat is not shown.” |  | 0 |
 | `B2069` | “IF THE FORCES CARRY THE UNDISTURBED STATE AS WELL THEIR OWN FERMIONS CAN BE MATTER, ONCE (PROVED for the case and that it cannot close, by hand and exact; data-free; found blind by the builder too): in E8 with the SU(2) whose triplet is SU(3)'s, on histories that turn the cube by a third, with T leaving Spin(10) x U(1) of E6 and the phase x on the 16 between 1/9 and 1/8 or its mirror image, one whole 27 of one hand stands and nothing of the 78; that no other simple group, SU(2) or turn gives any is the builder's exhaustive computation, sampled by main; and since the forces that are left have phase 0 their own fermion never goes over the closing, so the case lives with an open end only.” |  | 0 |
 | `B2070` | “THE FOUNDATION AT VERSION 1.70: TWO OPEN FORKS FROM THE FIRST DISTINCTION, FK17 (which completeness principle) AND FK18 (whether views can count), neither adopted, no status changed; the version's script and lock, made after it, take it back to version 1.69 to the letter, so that the locks of the older versions hold again; and a version of the foundation without its lock is refused. 0 of 19.” |  | 1 |
+| `B2071` | “IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps and trace not 0, whatever its turn and whatever the order of its axis, has the constant for its one harmonic form, so exactly one wave of one hand; and a field of SU(5) along the run leaves the matter free of anomalies, by a consistency condition that makes all fifteen charged hands equal, only if it is no field at all, and then one whole generation of one hand stands, or if nothing charged stands; so the undisturbed state, the lifts and the least axis need not be put in, and B2065's sixteen choices become thirteen.” |  | 0 |
 
 ## NEGATIVE (392)
 

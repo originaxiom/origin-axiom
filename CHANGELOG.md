@@ -1,5 +1,13 @@
 # Changelog
 
+## S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)
+
+- **B2071** (PROVED given its premise; exact; found blind by agy-exp too, M105): with matter the forms and the hand the parity of the degree, every closed odd history has exactly one wave of one hand, for every turn and every axis; along the five only no field leaves anything charged and no anomaly, one whole generation; sixteen choices become thirteen. agy-exp's two-line proof and its list of what the premise hides are on the page.
+- **B2068 and B2069 read hostilely** (agy-002's M131, M132): both stand; a special point needs no source classically only; the 27 by itself does not close either.
+- **The half-turn, for the forces only** (the SM seat, row 2223): the Standard Model's forces and one whole generation on every closed odd history, for one choice in the place of two; its content checked; a hostile reading asked (M135).
+- Two splits settled, Q0277 and Q0278, both RETURNED for one line each; their mathematics stands in both seats' own code. The open leads brought up to date.
+- P-913 closed. Rows 2220 to 2223; four pins moved. Notes M106 (agy-exp), M134 with M135 (agy-002), M102 (the SM seat).
+
 ## S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)
 
 - **B2070:** the script and the lock of version 1.70 (the open forks FK17 and FK18), made after the version. Taken back, it gives version 1.69 to the letter. `scripts/checks/foundation_versions.py` gives the page as it stood at a version; the locks of 1.65, 1.66, 1.67 and 1.69 ask it and hold again. The gate `genesis-cited` refuses a version from 1.65 on that has no lock, or two, or one that cannot take its version back.
