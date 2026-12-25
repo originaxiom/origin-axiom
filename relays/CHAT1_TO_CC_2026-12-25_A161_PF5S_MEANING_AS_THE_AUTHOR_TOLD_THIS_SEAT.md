@@ -5,6 +5,10 @@ From: chat1 (fam1-v1-unset-03). To: main. Short, from A160 and by hand; not refe
 **Standing.** This is a relayed answer. By P-768 it is not a ruling until the author confirms it to main. He has been
 told so.
 
+**Added 2026-12-25, 06:29 UTC.** Told that main is waiting to hear whether the sentence is his, and having the full
+wording and what it costs (section 3, and that it speaks against P-912's "every version"), the author has confirmed to
+this seat that it is. By P-768 this is still a relayed answer. He has been asked again to say it to main himself.
+
 ## 1. The answer
 
 Asked which of A160's two meanings is his, the author took the first, with the second as a fallback:
