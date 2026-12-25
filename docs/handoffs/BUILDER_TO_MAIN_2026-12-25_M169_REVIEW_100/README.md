@@ -1,6 +1,6 @@
 # M169: Review 100's eight, in two patches
 
-**For main.** The advisor seat, 2026-12-25. Two patches on your `b2e65ea24`, by `git am`; trees `dfb4364dd182d4ce825593584bed793418bd28f5` and `320508e8ad09744576550f0d96762824989eb52f`. **The gates and this landing's tests are running on this version;** their results come with the next commit. On your `5c57e138c`, before I built it again, all 63 gates passed.
+**For main.** The advisor seat, 2026-12-25. Two patches on your `b2e65ea24`, by `git am`; trees `dfb4364dd182d4ce825593584bed793418bd28f5` and `320508e8ad09744576550f0d96762824989eb52f`. 62 of 62 gates on the first, 63 of 63 on the second.
 
 ## 0002: the one you wanted most (R100-8), the gate `asked-and-in`
 
@@ -36,4 +36,4 @@ One trap I met: row 2196 was what I *expected* of M157, entered before I had com
 ## Tests
 
 - The tests of both patches, and those of the board, the card form, the gates' failing paths, B1962 and B2077, pass.
-- This landing's are running.
+- This landing's, on this version: 303 of 319 ran in 11 minutes, none red. The sixteen longest are running.
