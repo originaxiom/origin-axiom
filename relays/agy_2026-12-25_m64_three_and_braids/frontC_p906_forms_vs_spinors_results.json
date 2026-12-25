@@ -1,0 +1,291 @@
+{
+  "front": "Front C \u2014 P-906 Twisted Forms vs. Spinors & Exact B2074 Half-Turn Lift on p-Fold Covers",
+  "part_c1_forms_vs_spinors_audit": [
+    {
+      "H_word": "F",
+      "T_fixed_2torsion_signs_incl_triv": 1,
+      "axis_n": 3,
+      "curved_forms_T_fixed_waves": 1,
+      "forms_equals_q8_quotient": true,
+      "label": "L P (tick, lvl 5)",
+      "odd_order_waves": 1,
+      "own_level": 5,
+      "q8_sign_quotient_waves": 1,
+      "quotient_equals_odd_order": true,
+      "tr_H": 1
+    },
+    {
+      "H_word": "LLF",
+      "T_fixed_2torsion_signs_incl_triv": 1,
+      "axis_n": 3,
+      "curved_forms_T_fixed_waves": 3,
+      "forms_equals_q8_quotient": true,
+      "label": "L^3 P (tr=3, lvl 13)",
+      "odd_order_waves": 3,
+      "own_level": 13,
+      "q8_sign_quotient_waves": 3,
+      "quotient_equals_odd_order": true,
+      "tr_H": 3
+    },
+    {
+      "H_word": "FFF",
+      "T_fixed_2torsion_signs_incl_triv": 4,
+      "axis_n": 1,
+      "curved_forms_T_fixed_waves": 4,
+      "forms_equals_q8_quotient": false,
+      "label": "(L P)^3 (three ticks, HW, lvl 5)",
+      "odd_order_waves": 1,
+      "own_level": 5,
+      "q8_sign_quotient_waves": 1,
+      "quotient_equals_odd_order": true,
+      "tr_H": 4
+    },
+    {
+      "H_word": "LLLF",
+      "T_fixed_2torsion_signs_incl_triv": 2,
+      "axis_n": 2,
+      "curved_forms_T_fixed_waves": 4,
+      "forms_equals_q8_quotient": false,
+      "label": "L^4 P (half-turn, lvl 5)",
+      "odd_order_waves": 1,
+      "own_level": 5,
+      "q8_sign_quotient_waves": 2,
+      "quotient_equals_odd_order": false,
+      "tr_H": 4
+    },
+    {
+      "H_word": "LFFF",
+      "T_fixed_2torsion_signs_incl_triv": 2,
+      "axis_n": 4,
+      "curved_forms_T_fixed_waves": 6,
+      "forms_equals_q8_quotient": false,
+      "label": "L^2 P L P L P (tr=6, lvl 5)",
+      "odd_order_waves": 3,
+      "own_level": 5,
+      "q8_sign_quotient_waves": 3,
+      "quotient_equals_odd_order": true,
+      "tr_H": 6
+    },
+    {
+      "H_word": "LLLLLF",
+      "T_fixed_2torsion_signs_incl_triv": 2,
+      "axis_n": 4,
+      "curved_forms_T_fixed_waves": 6,
+      "forms_equals_q8_quotient": false,
+      "label": "L^6 P (tr=6, lvl 5)",
+      "odd_order_waves": 3,
+      "own_level": 5,
+      "q8_sign_quotient_waves": 3,
+      "quotient_equals_odd_order": true,
+      "tr_H": 6
+    },
+    {
+      "H_word": "LLLLFFF",
+      "T_fixed_2torsion_signs_incl_triv": 4,
+      "axis_n": 1,
+      "curved_forms_T_fixed_waves": 12,
+      "forms_equals_q8_quotient": false,
+      "label": "L^4 F^3 (tr=12, unturned)",
+      "odd_order_waves": 3,
+      "own_level": 37,
+      "q8_sign_quotient_waves": 3,
+      "quotient_equals_odd_order": true,
+      "tr_H": 12
+    }
+  ],
+  "part_c2_c3_halfturn_lifts_and_haar": {
+    "haar_diffs": {
+      "p3_2x2": 2.220446049250313e-16,
+      "p5_4x4": 1.3322676295501878e-15
+    },
+    "pfold_halfturn_lifts": [
+      {
+        "H_word": "LLF",
+        "b1": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "err_comm_h_T": 4.718447854656915e-16,
+        "err_dihedral_h_tau": 4.440892098500626e-16,
+        "err_h_sq_I": 2.220446049250313e-16,
+        "h_eigs_on_H0_plus_H2": [
+          -1,
+          1,
+          1
+        ],
+        "h_eigs_on_H1_and_H2": [
+          -1,
+          1
+        ],
+        "h_vertex_shift_c0": 0,
+        "n_h_even_modes": 2,
+        "n_h_odd_modes": 1,
+        "prime_p": 3,
+        "relator_leak": 3.8179904969594183e-16,
+        "single_h_version_SU3_cubed_anomaly": -2
+      },
+      {
+        "H_word": "LFFF",
+        "b1": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "err_comm_h_T": 6.661338147750939e-16,
+        "err_dihedral_h_tau": 8.881784197001252e-16,
+        "err_h_sq_I": 7.771561172376096e-16,
+        "h_eigs_on_H0_plus_H2": [
+          -1,
+          1,
+          1
+        ],
+        "h_eigs_on_H1_and_H2": [
+          -1,
+          1
+        ],
+        "h_vertex_shift_c0": 0,
+        "n_h_even_modes": 2,
+        "n_h_odd_modes": 1,
+        "prime_p": 3,
+        "relator_leak": 8.728502890332922e-16,
+        "single_h_version_SU3_cubed_anomaly": -2
+      },
+      {
+        "H_word": "LLLLLF",
+        "b1": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "err_comm_h_T": 3.3306690738754696e-16,
+        "err_dihedral_h_tau": 1.887379141862766e-15,
+        "err_h_sq_I": 7.771561172376096e-16,
+        "h_eigs_on_H0_plus_H2": [
+          -1,
+          1,
+          1
+        ],
+        "h_eigs_on_H1_and_H2": [
+          -1,
+          1
+        ],
+        "h_vertex_shift_c0": 0,
+        "n_h_even_modes": 2,
+        "n_h_odd_modes": 1,
+        "prime_p": 3,
+        "relator_leak": 6.306929629844629e-16,
+        "single_h_version_SU3_cubed_anomaly": -2
+      },
+      {
+        "H_word": "LLLLFFF",
+        "b1": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "err_comm_h_T": 7.216449660063518e-16,
+        "err_dihedral_h_tau": 7.216449660063518e-16,
+        "err_h_sq_I": 5.551115123125783e-16,
+        "h_eigs_on_H0_plus_H2": [
+          -1,
+          1,
+          1
+        ],
+        "h_eigs_on_H1_and_H2": [
+          -1,
+          1
+        ],
+        "h_vertex_shift_c0": 0,
+        "n_h_even_modes": 2,
+        "n_h_odd_modes": 1,
+        "prime_p": 3,
+        "relator_leak": 7.301181177371693e-16,
+        "single_h_version_SU3_cubed_anomaly": -2
+      },
+      {
+        "H_word": "LLFLLFLLF",
+        "b1": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "err_comm_h_T": 7.771561172376096e-16,
+        "err_dihedral_h_tau": 1.887379141862766e-15,
+        "err_h_sq_I": 9.992007221626409e-16,
+        "h_eigs_on_H0_plus_H2": [
+          -1,
+          1,
+          1
+        ],
+        "h_eigs_on_H1_and_H2": [
+          -1,
+          1
+        ],
+        "h_vertex_shift_c0": 0,
+        "n_h_even_modes": 2,
+        "n_h_odd_modes": 1,
+        "prime_p": 3,
+        "relator_leak": 4.1424122425780875e-14,
+        "single_h_version_SU3_cubed_anomaly": -2
+      },
+      {
+        "H_word": "LFFLFFFFF",
+        "b1": 2,
+        "chi_plus1": [
+          1,
+          0
+        ],
+        "err_comm_h_T": 3.3410774147313305e-15,
+        "err_dihedral_h_tau": 1.6653345369377348e-15,
+        "err_h_sq_I": 1.3322676295501878e-15,
+        "h_eigs_on_H0_plus_H2": [
+          -1,
+          1,
+          1
+        ],
+        "h_eigs_on_H1_and_H2": [
+          -1,
+          1
+        ],
+        "h_vertex_shift_c0": 0,
+        "n_h_even_modes": 2,
+        "n_h_odd_modes": 1,
+        "prime_p": 3,
+        "relator_leak": 4.2264096212577383e-16,
+        "single_h_version_SU3_cubed_anomaly": -2
+      },
+      {
+        "H_word": "LFFLFFFFF",
+        "b1": 4,
+        "chi_plus1": [
+          1,
+          4
+        ],
+        "err_comm_h_T": 9.992007221626409e-16,
+        "err_dihedral_h_tau": 7.771561172376096e-16,
+        "err_h_sq_I": 4.440892098500626e-16,
+        "h_eigs_on_H0_plus_H2": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "h_eigs_on_H1_and_H2": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "h_vertex_shift_c0": 0,
+        "n_h_even_modes": 3,
+        "n_h_odd_modes": 2,
+        "prime_p": 5,
+        "relator_leak": 5.630850352207441e-14,
+        "single_h_version_SU3_cubed_anomaly": -2
+      }
+    ]
+  },
+  "score": "0 of 19"
+}

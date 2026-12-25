@@ -1,0 +1,709 @@
+{
+  "front": "Front A \u2014 P-912 / P-919 Complete Consistency & Discrete-Anomaly Census",
+  "part_a1_a2_dai_freed_and_subsets": {
+    "b2067_subset_audits": {
+      "p_3": {
+        "states_15": {
+          "all_af_subsets_are_conj_symmetric": true,
+          "anomaly_free_with_0_and_flux_min_examples": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "ibanez_ross_only_nonsym_examples": [],
+          "min_size_containing_0_and_flux": 3,
+          "n_anomaly_free_all": 3,
+          "n_ibanez_ross_only_nonsym_subsets": 0,
+          "non_symmetric_af_subsets": [],
+          "size_hist_all": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "size_hist_with_0_and_flux": [
+            [
+              3,
+              1
+            ]
+          ],
+          "total_nonempty_subsets": 7
+        },
+        "states_16": {
+          "all_af_subsets_are_conj_symmetric": true,
+          "anomaly_free_with_0_and_flux_min_examples": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "ibanez_ross_only_nonsym_examples": [],
+          "min_size_containing_0_and_flux": 3,
+          "n_anomaly_free_all": 3,
+          "n_ibanez_ross_only_nonsym_subsets": 0,
+          "non_symmetric_af_subsets": [],
+          "size_hist_all": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "size_hist_with_0_and_flux": [
+            [
+              3,
+              1
+            ]
+          ],
+          "total_nonempty_subsets": 7
+        }
+      },
+      "p_5": {
+        "states_15": {
+          "all_af_subsets_are_conj_symmetric": true,
+          "anomaly_free_with_0_and_flux_min_examples": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "ibanez_ross_only_nonsym_examples": [],
+          "min_size_containing_0_and_flux": 3,
+          "n_anomaly_free_all": 7,
+          "n_ibanez_ross_only_nonsym_subsets": 0,
+          "non_symmetric_af_subsets": [],
+          "size_hist_all": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "size_hist_with_0_and_flux": [
+            [
+              3,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "total_nonempty_subsets": 31
+        },
+        "states_16": {
+          "all_af_subsets_are_conj_symmetric": true,
+          "anomaly_free_with_0_and_flux_min_examples": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "ibanez_ross_only_nonsym_examples": [],
+          "min_size_containing_0_and_flux": 3,
+          "n_anomaly_free_all": 7,
+          "n_ibanez_ross_only_nonsym_subsets": 0,
+          "non_symmetric_af_subsets": [],
+          "size_hist_all": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "size_hist_with_0_and_flux": [
+            [
+              3,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "total_nonempty_subsets": 31
+        }
+      },
+      "p_7": {
+        "states_15": {
+          "all_af_subsets_are_conj_symmetric": true,
+          "anomaly_free_with_0_and_flux_min_examples": [
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "ibanez_ross_only_nonsym_examples": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              5,
+              6
+            ]
+          ],
+          "min_size_containing_0_and_flux": 3,
+          "n_anomaly_free_all": 15,
+          "n_ibanez_ross_only_nonsym_subsets": 4,
+          "non_symmetric_af_subsets": [],
+          "size_hist_all": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "size_hist_with_0_and_flux": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "total_nonempty_subsets": 127
+        },
+        "states_16": {
+          "all_af_subsets_are_conj_symmetric": true,
+          "anomaly_free_with_0_and_flux_min_examples": [
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              5
+            ],
+            [
+              0,
+              3,
+              4
+            ]
+          ],
+          "ibanez_ross_only_nonsym_examples": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              3,
+              5,
+              6
+            ],
+            [
+              0,
+              1,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              5,
+              6
+            ]
+          ],
+          "min_size_containing_0_and_flux": 3,
+          "n_anomaly_free_all": 15,
+          "n_ibanez_ross_only_nonsym_subsets": 4,
+          "non_symmetric_af_subsets": [],
+          "size_hist_all": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "size_hist_with_0_and_flux": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "total_nonempty_subsets": 127
+        }
+      }
+    },
+    "dai_freed_eta_tables": {
+      "m_11": {
+        "eta_111": [
+          "0",
+          "5/11",
+          "9/11",
+          "1",
+          "10/11",
+          "5/11",
+          "-5/11",
+          "-10/11",
+          "-1",
+          "-9/11",
+          "-5/11"
+        ],
+        "eta_112": [
+          "0",
+          "-5/11",
+          "-5/11",
+          "-6/11",
+          "-3/11",
+          "-2/11",
+          "2/11",
+          "3/11",
+          "6/11",
+          "5/11",
+          "5/11"
+        ],
+        "m": 11,
+        "q1_order_L111": 11,
+        "q1_order_L112": 11
+      },
+      "m_3": {
+        "eta_111": [
+          "0",
+          "1/9",
+          "-1/9"
+        ],
+        "eta_112": [
+          "0",
+          "-1/9",
+          "1/9"
+        ],
+        "m": 3,
+        "q1_order_L111": 9,
+        "q1_order_L112": 9
+      },
+      "m_5": {
+        "eta_111": [
+          "0",
+          "1/5",
+          "1/5",
+          "-1/5",
+          "-1/5"
+        ],
+        "eta_112": [
+          "0",
+          "-1/5",
+          "0",
+          "0",
+          "1/5"
+        ],
+        "m": 5,
+        "q1_order_L111": 5,
+        "q1_order_L112": 5
+      },
+      "m_7": {
+        "eta_111": [
+          "0",
+          "2/7",
+          "3/7",
+          "2/7",
+          "-2/7",
+          "-3/7",
+          "-2/7"
+        ],
+        "eta_112": [
+          "0",
+          "-2/7",
+          "-1/7",
+          "-1/7",
+          "1/7",
+          "1/7",
+          "2/7"
+        ],
+        "m": 7,
+        "q1_order_L111": 7,
+        "q1_order_L112": 7
+      },
+      "m_9": {
+        "eta_111": [
+          "0",
+          "10/27",
+          "17/27",
+          "2/3",
+          "10/27",
+          "-10/27",
+          "-2/3",
+          "-17/27",
+          "-10/27"
+        ],
+        "eta_112": [
+          "0",
+          "-10/27",
+          "-8/27",
+          "-1/3",
+          "-1/27",
+          "1/27",
+          "1/3",
+          "8/27",
+          "10/27"
+        ],
+        "m": 9,
+        "q1_order_L111": 27,
+        "q1_order_L112": 27
+      }
+    },
+    "universal_q1_min_Ngen": [
+      {
+        "eta_111_q1": "1/9",
+        "eta_112_q1": "-1/9",
+        "m": 3,
+        "min_Ngen_universal_q1_15states": 3,
+        "min_Ngen_universal_q1_16states": 9
+      },
+      {
+        "eta_111_q1": "1/5",
+        "eta_112_q1": "-1/5",
+        "m": 5,
+        "min_Ngen_universal_q1_15states": 5,
+        "min_Ngen_universal_q1_16states": 5
+      },
+      {
+        "eta_111_q1": "2/7",
+        "eta_112_q1": "-2/7",
+        "m": 7,
+        "min_Ngen_universal_q1_15states": 7,
+        "min_Ngen_universal_q1_16states": 7
+      },
+      {
+        "eta_111_q1": "10/27",
+        "eta_112_q1": "-10/27",
+        "m": 9,
+        "min_Ngen_universal_q1_15states": 9,
+        "min_Ngen_universal_q1_16states": 27
+      },
+      {
+        "eta_111_q1": "5/11",
+        "eta_112_q1": "-5/11",
+        "m": 11,
+        "min_Ngen_universal_q1_15states": 11,
+        "min_Ngen_universal_q1_16states": 11
+      }
+    ]
+  },
+  "part_a3_a5_nonabelian_groups_and_haar": {
+    "groups": [
+      {
+        "ab_element_orders": [
+          1,
+          2
+        ],
+        "ab_order": 2,
+        "can_have_mixed_Gab_SU5_anomaly": false,
+        "commutator_order": 3,
+        "group": "S_3",
+        "has_odd_ab_factor": false,
+        "n_irreps": 3,
+        "order": 6
+      },
+      {
+        "ab_element_orders": [
+          1,
+          2
+        ],
+        "ab_order": 4,
+        "can_have_mixed_Gab_SU5_anomaly": false,
+        "commutator_order": 2,
+        "group": "D_4",
+        "has_odd_ab_factor": false,
+        "n_irreps": 5,
+        "order": 8
+      },
+      {
+        "ab_element_orders": [
+          1,
+          2
+        ],
+        "ab_order": 4,
+        "can_have_mixed_Gab_SU5_anomaly": false,
+        "commutator_order": 2,
+        "group": "Q_8",
+        "has_odd_ab_factor": false,
+        "n_irreps": 5,
+        "order": 8
+      },
+      {
+        "ab_element_orders": [
+          1,
+          3
+        ],
+        "ab_order": 3,
+        "can_have_mixed_Gab_SU5_anomaly": true,
+        "commutator_order": 4,
+        "group": "A_4",
+        "has_odd_ab_factor": true,
+        "n_irreps": 4,
+        "order": 12
+      },
+      {
+        "ab_element_orders": [
+          1,
+          2
+        ],
+        "ab_order": 2,
+        "can_have_mixed_Gab_SU5_anomaly": false,
+        "commutator_order": 12,
+        "group": "S_4",
+        "has_odd_ab_factor": false,
+        "n_irreps": 5,
+        "order": 24
+      },
+      {
+        "ab_element_orders": [
+          1,
+          3
+        ],
+        "ab_order": 3,
+        "can_have_mixed_Gab_SU5_anomaly": true,
+        "commutator_order": 8,
+        "group": "2T",
+        "has_odd_ab_factor": true,
+        "n_irreps": 7,
+        "order": 24
+      },
+      {
+        "ab_element_orders": [
+          1,
+          2
+        ],
+        "ab_order": 2,
+        "can_have_mixed_Gab_SU5_anomaly": false,
+        "commutator_order": 24,
+        "group": "2O",
+        "has_odd_ab_factor": false,
+        "n_irreps": 8,
+        "order": 48
+      }
+    ],
+    "haar_diffs": {
+      "2T_2D": 4.742874840267547e-16,
+      "A4_3D": 7.108895957933346e-16,
+      "S3_2D": 2.7755575615628914e-16
+    }
+  },
+  "part_a4_b2074_halfturn_x_b2067_z3": {
+    "af_solutions_with_0_and_flux": [
+      {
+        "active": [
+          "E_0",
+          "O_0",
+          "E_+1",
+          "O_+1",
+          "E_-1",
+          "O_-1"
+        ],
+        "has_0": true,
+        "has_flux": true,
+        "n_gens": 3
+      }
+    ],
+    "h_quotient_3sector_summary": {
+      "binary_af_n_gens": [
+        1,
+        1,
+        2
+      ],
+      "binary_af_solutions": [
+        {
+          "active": [
+            "D_{+-}"
+          ],
+          "n_gens": 1
+        },
+        {
+          "active": [
+            "E_0",
+            "O_0"
+          ],
+          "n_gens": 1
+        },
+        {
+          "active": [
+            "E_0",
+            "O_0",
+            "D_{+-}"
+          ],
+          "n_gens": 2
+        }
+      ],
+      "max_binary_n_gens_on_h_quotient": 2,
+      "sectors": [
+        "E_0",
+        "O_0",
+        "D_{+-}"
+      ],
+      "total_binary_3sector_configs": 7
+    },
+    "n_af_solutions": 3,
+    "n_gen_histogram_all": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "n_gen_histogram_with_0_and_flux": [
+      [
+        3,
+        1
+      ]
+    ],
+    "states_15_and_16_match": 1,
+    "total_binary_6sector_configs": 63
+  },
+  "score": "0 of 19"
+}

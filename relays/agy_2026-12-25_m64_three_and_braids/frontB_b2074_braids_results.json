@@ -1,0 +1,400 @@
+{
+  "front": "Front B \u2014 B2074 Closed 3-Strand Braid Atlas & P-910 Center of B_3",
+  "part_b1_p910_center_of_b3": {
+    "B_Delta2_at_minus1": [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "B_Delta2_diag_formula": [
+      "z**3",
+      "z**3"
+    ],
+    "B_Delta2_offdiag": [
+      "0",
+      "0"
+    ],
+    "B_Delta4_at_minus1": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "braid_relation_residual_zero": 1,
+    "gl2z_centralizer_scalars": [
+      -1,
+      1
+    ]
+  },
+  "part_b2_b2074_braid_atlas": {
+    "atlas": [
+      {
+        "H_word": "F",
+        "braid_components_c": 1,
+        "cube_turn_order_n": 3,
+        "det_I_minus_Bm1": 1,
+        "det_I_plus_Bm1": 5,
+        "fox_branched_orders": {
+          "k_2": 1,
+          "k_3": 1,
+          "k_4": 1,
+          "k_5": 1
+        },
+        "history_lines_c_hist": 1,
+        "lr_word_canon": "LR",
+        "own_level": 5,
+        "reduced_burau_poly": "1",
+        "reduced_burau_poly_factored": "1",
+        "size": 1,
+        "snappy_level5_link": {
+          "braid_word": [
+            1,
+            -2
+          ],
+          "exterior_H1": "Z",
+          "exterior_identify": [],
+          "exterior_sol": "contains degenerate tetrahedra",
+          "exterior_vol": 0.0,
+          "num_components": 1
+        },
+        "tr_H": 1
+      },
+      {
+        "H_word": "LF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 4,
+        "det_I_minus_Bm1": 4,
+        "det_I_plus_Bm1": 8,
+        "fox_branched_orders": {
+          "k_2": 4,
+          "k_3": 9,
+          "k_4": 16,
+          "k_5": 25
+        },
+        "history_lines_c_hist": 2,
+        "lr_word_canon": "LLRR",
+        "own_level": 1,
+        "reduced_burau_poly": "z**2 - 2*z + 1",
+        "reduced_burau_poly_factored": "(z - 1)**2",
+        "size": 2,
+        "snappy_level5_link": null,
+        "tr_H": 2
+      },
+      {
+        "H_word": "LLF",
+        "braid_components_c": 1,
+        "cube_turn_order_n": 3,
+        "det_I_minus_Bm1": 9,
+        "det_I_plus_Bm1": 13,
+        "fox_branched_orders": {
+          "k_2": 9,
+          "k_3": 16,
+          "k_4": 9,
+          "k_5": 1
+        },
+        "history_lines_c_hist": 1,
+        "lr_word_canon": "LLLRRR",
+        "own_level": 13,
+        "reduced_burau_poly": "z**4 - 2*z**3 + 3*z**2 - 2*z + 1",
+        "reduced_burau_poly_factored": "(z**2 - z + 1)**2",
+        "size": 3,
+        "snappy_level5_link": null,
+        "tr_H": 3
+      },
+      {
+        "H_word": "FFF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 1,
+        "det_I_minus_Bm1": 16,
+        "det_I_plus_Bm1": 20,
+        "fox_branched_orders": {
+          "k_2": 16,
+          "k_3": 81,
+          "k_4": 256,
+          "k_5": 625
+        },
+        "history_lines_c_hist": 3,
+        "lr_word_canon": "LRLRLR",
+        "own_level": 5,
+        "reduced_burau_poly": "z**4 - 4*z**3 + 6*z**2 - 4*z + 1",
+        "reduced_burau_poly_factored": "(z - 1)**4",
+        "size": 3,
+        "snappy_level5_link": {
+          "braid_word": [
+            1,
+            -2,
+            1,
+            -2,
+            1,
+            -2
+          ],
+          "exterior_H1": "Z + Z + Z",
+          "exterior_identify": [
+            "t12067(0,0)(0,0)(0,0)",
+            "6^3_2(0,0)(0,0)(0,0)",
+            "L6a4(0,0)(0,0)(0,0)"
+          ],
+          "exterior_sol": "all tetrahedra positively oriented",
+          "exterior_vol": 7.327725,
+          "num_components": 3
+        },
+        "tr_H": 4
+      },
+      {
+        "H_word": "LLLF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 2,
+        "det_I_minus_Bm1": 16,
+        "det_I_plus_Bm1": 20,
+        "fox_branched_orders": {
+          "k_2": 16,
+          "k_3": 9,
+          "k_4": 0,
+          "k_5": 25
+        },
+        "history_lines_c_hist": 2,
+        "lr_word_canon": "LLLLRRRR",
+        "own_level": 5,
+        "reduced_burau_poly": "z**6 - 2*z**5 + 3*z**4 - 4*z**3 + 3*z**2 - 2*z + 1",
+        "reduced_burau_poly_factored": "(z - 1)**2*(z**2 + 1)**2",
+        "size": 4,
+        "snappy_level5_link": {
+          "braid_word": [
+            1,
+            1,
+            1,
+            1,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "exterior_H1": "Z + Z + Z",
+          "exterior_identify": [],
+          "exterior_sol": "contains degenerate tetrahedra",
+          "exterior_vol": 0.0,
+          "num_components": 3
+        },
+        "tr_H": 4
+      },
+      {
+        "H_word": "LFFF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 4,
+        "det_I_minus_Bm1": 36,
+        "det_I_plus_Bm1": 40,
+        "fox_branched_orders": {
+          "k_2": 36,
+          "k_3": 144,
+          "k_4": 144,
+          "k_5": 25
+        },
+        "history_lines_c_hist": 2,
+        "lr_word_canon": "LLRLRRLR",
+        "own_level": 5,
+        "reduced_burau_poly": "z**6 - 4*z**5 + 8*z**4 - 10*z**3 + 8*z**2 - 4*z + 1",
+        "reduced_burau_poly_factored": "(z - 1)**2*(z**2 - z + 1)**2",
+        "size": 4,
+        "snappy_level5_link": {
+          "braid_word": [
+            1,
+            1,
+            -2,
+            1,
+            -2,
+            -2,
+            1,
+            -2
+          ],
+          "exterior_H1": "Z + Z + Z",
+          "exterior_identify": [
+            "8^3_6(0,0)(0,0)(0,0)",
+            "L8a19(0,0)(0,0)(0,0)"
+          ],
+          "exterior_sol": "all tetrahedra positively oriented",
+          "exterior_vol": 10.666979,
+          "num_components": 3
+        },
+        "tr_H": 6
+      },
+      {
+        "H_word": "LLLLF",
+        "braid_components_c": 1,
+        "cube_turn_order_n": 3,
+        "det_I_minus_Bm1": 25,
+        "det_I_plus_Bm1": 29,
+        "fox_branched_orders": {
+          "k_2": 25,
+          "k_3": 1,
+          "k_4": 25,
+          "k_5": 256
+        },
+        "history_lines_c_hist": 1,
+        "lr_word_canon": "LLLLLRRRRR",
+        "own_level": 29,
+        "reduced_burau_poly": "z**8 - 2*z**7 + 3*z**6 - 4*z**5 + 5*z**4 - 4*z**3 + 3*z**2 - 2*z + 1",
+        "reduced_burau_poly_factored": "(z**4 - z**3 + z**2 - z + 1)**2",
+        "size": 5,
+        "snappy_level5_link": null,
+        "tr_H": 5
+      },
+      {
+        "H_word": "LLFFF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 2,
+        "det_I_minus_Bm1": 64,
+        "det_I_plus_Bm1": 68,
+        "fox_branched_orders": {
+          "k_2": 64,
+          "k_3": 81,
+          "k_4": 0,
+          "k_5": 625
+        },
+        "history_lines_c_hist": 3,
+        "lr_word_canon": "LLLRLRRRLR",
+        "own_level": 17,
+        "reduced_burau_poly": "z**8 - 4*z**7 + 8*z**6 - 12*z**5 + 14*z**4 - 12*z**3 + 8*z**2 - 4*z + 1",
+        "reduced_burau_poly_factored": "(z - 1)**4*(z**2 + 1)**2",
+        "size": 5,
+        "snappy_level5_link": null,
+        "tr_H": 8
+      },
+      {
+        "H_word": "LFLFF",
+        "braid_components_c": 1,
+        "cube_turn_order_n": 3,
+        "det_I_minus_Bm1": 81,
+        "det_I_plus_Bm1": 85,
+        "fox_branched_orders": {
+          "k_2": 81,
+          "k_3": 256,
+          "k_4": 81,
+          "k_5": 1
+        },
+        "history_lines_c_hist": 1,
+        "lr_word_canon": "LLRLLRRLRR",
+        "own_level": 85,
+        "reduced_burau_poly": "z**8 - 4*z**7 + 10*z**6 - 16*z**5 + 19*z**4 - 16*z**3 + 10*z**2 - 4*z + 1",
+        "reduced_burau_poly_factored": "(z**2 - z + 1)**4",
+        "size": 5,
+        "snappy_level5_link": null,
+        "tr_H": 9
+      },
+      {
+        "H_word": "FFFFF",
+        "braid_components_c": 1,
+        "cube_turn_order_n": 3,
+        "det_I_minus_Bm1": 121,
+        "det_I_plus_Bm1": 125,
+        "fox_branched_orders": {
+          "k_2": 121,
+          "k_3": 625,
+          "k_4": 121,
+          "k_5": 256
+        },
+        "history_lines_c_hist": 1,
+        "lr_word_canon": "LRLRLRLRLR",
+        "own_level": 125,
+        "reduced_burau_poly": "z**8 - 6*z**7 + 15*z**6 - 24*z**5 + 29*z**4 - 24*z**3 + 15*z**2 - 6*z + 1",
+        "reduced_burau_poly_factored": "(z**4 - 3*z**3 + 3*z**2 - 3*z + 1)**2",
+        "size": 5,
+        "snappy_level5_link": null,
+        "tr_H": 11
+      },
+      {
+        "H_word": "LLLLLF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 4,
+        "det_I_minus_Bm1": 36,
+        "det_I_plus_Bm1": 40,
+        "fox_branched_orders": {
+          "k_2": 36,
+          "k_3": 0,
+          "k_4": 144,
+          "k_5": 25
+        },
+        "history_lines_c_hist": 2,
+        "lr_word_canon": "LLLLLLRRRRRR",
+        "own_level": 5,
+        "reduced_burau_poly": "z**10 - 2*z**9 + 3*z**8 - 4*z**7 + 5*z**6 - 6*z**5 + 5*z**4 - 4*z**3 + 3*z**2 - 2*z + 1",
+        "reduced_burau_poly_factored": "(z - 1)**2*(z**2 - z + 1)**2*(z**2 + z + 1)**2",
+        "size": 6,
+        "snappy_level5_link": {
+          "braid_word": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "exterior_H1": "Z + Z + Z",
+          "exterior_identify": [],
+          "exterior_sol": "contains degenerate tetrahedra",
+          "exterior_vol": 0.0,
+          "num_components": 3
+        },
+        "tr_H": 6
+      },
+      {
+        "H_word": "LLLLFFF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 1,
+        "det_I_minus_Bm1": 144,
+        "det_I_plus_Bm1": 148,
+        "fox_branched_orders": {
+          "k_2": 144,
+          "k_3": 0,
+          "k_4": 2304,
+          "k_5": 625
+        },
+        "history_lines_c_hist": 3,
+        "lr_word_canon": "LLLLLRLRRRRRLR",
+        "own_level": 37,
+        "reduced_burau_poly": "z**12 - 4*z**11 + 8*z**10 - 12*z**9 + 16*z**8 - 20*z**7 + 22*z**6 - 20*z**5 + 16*z**4 - 12*z**3 + 8*z**2 - 4*z + 1",
+        "reduced_burau_poly_factored": "(z - 1)**4*(z**2 - z + 1)**2*(z**2 + z + 1)**2",
+        "size": 7,
+        "snappy_level5_link": null,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLFLLFLLF",
+        "braid_components_c": 3,
+        "cube_turn_order_n": 1,
+        "det_I_minus_Bm1": 1296,
+        "det_I_plus_Bm1": 1300,
+        "fox_branched_orders": {},
+        "history_lines_c_hist": 3,
+        "lr_word_canon": "LLLRRRLLLRRRLLLRRR",
+        "own_level": 325,
+        "reduced_burau_poly": null,
+        "reduced_burau_poly_factored": null,
+        "size": 9,
+        "snappy_level5_link": null,
+        "tr_H": 36
+      }
+    ],
+    "haar_burau_diffs": {
+      "FFF": 7.021666937153402e-16,
+      "LFFF": 9.930136612989092e-16
+    },
+    "level5_runs_count": 5,
+    "n_runs_in_atlas": 13
+  },
+  "score": "0 of 19"
+}

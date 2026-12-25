@@ -1,0 +1,159 @@
+{
+  "countercheck": "M64 Disjoint Zero-Trust Countercheck (Fronts A, B, C)",
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "front_a_summary": {
+    "eta_entries_checked": 70,
+    "groups_checked": 7,
+    "haar_diffs": {
+      "2T_2D": 6.661338147750939e-16,
+      "A4_3D": 1.0235750533041806e-15
+    },
+    "sector3_hquot_max_ngen": 2,
+    "sector6_af_count": 3,
+    "subset_configs_checked": 330
+  },
+  "front_b_summary": {
+    "atlas_rows_checked": 13,
+    "haar_diffs": {
+      "FFF": 7.021666937153402e-16,
+      "LFFF": 3.3766115072321297e-16
+    },
+    "max_braid_rel_err": 0.0,
+    "max_delta2_center_err": 1.1443916996305594e-16,
+    "rs_branched_cover_checks": {
+      "F": {
+        "k2": {
+          "b1": 0,
+          "order": 1,
+          "tors": []
+        },
+        "k3": {
+          "b1": 0,
+          "order": 1,
+          "tors": []
+        }
+      },
+      "FFF": {
+        "k2": {
+          "b1": 0,
+          "order": 16,
+          "tors": [
+            4,
+            4
+          ]
+        },
+        "k3": {
+          "b1": 0,
+          "order": 81,
+          "tors": [
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "LF": {
+        "k2": {
+          "b1": 0,
+          "order": 4,
+          "tors": [
+            2,
+            2
+          ]
+        },
+        "k3": {
+          "b1": 0,
+          "order": 9,
+          "tors": [
+            3,
+            3
+          ]
+        }
+      },
+      "LFFF": {
+        "k2": {
+          "b1": 0,
+          "order": 36,
+          "tors": [
+            6,
+            6
+          ]
+        },
+        "k3": {
+          "b1": 0,
+          "order": 144,
+          "tors": [
+            2,
+            2,
+            6,
+            6
+          ]
+        }
+      },
+      "LLF": {
+        "k2": {
+          "b1": 0,
+          "order": 9,
+          "tors": [
+            3,
+            3
+          ]
+        },
+        "k3": {
+          "b1": 0,
+          "order": 16,
+          "tors": [
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      },
+      "LLLF": {
+        "k2": {
+          "b1": 0,
+          "order": 16,
+          "tors": [
+            4,
+            4
+          ]
+        },
+        "k3": {
+          "b1": 0,
+          "order": 9,
+          "tors": [
+            3,
+            3
+          ]
+        }
+      },
+      "LLLLLF": {
+        "k2": {
+          "b1": 0,
+          "order": 36,
+          "tors": [
+            6,
+            6
+          ]
+        },
+        "k3": {
+          "b1": 4,
+          "order": 0,
+          "tors": []
+        }
+      }
+    }
+  },
+  "front_c_summary": {
+    "c1_runs_checked": 7,
+    "c2_exact_qq_cases_checked": 7,
+    "haar_diffs": {
+      "p3_2x2": 6.661338147750939e-16,
+      "p5_4x4": 2.220446049250313e-16
+    }
+  },
+  "score": "0 of 19"
+}
