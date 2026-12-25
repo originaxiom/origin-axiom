@@ -1,0 +1,22 @@
+{
+ "card": "Q0270",
+ "card_commit": "56247d7688be052b27a6578bdd0d9f83bb4a7c3e",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned: the law in the title and in the effect is false. The rest holds, so the card is returned and not refused (K11). (1) The \"Legendre divided-power gap law\" (K9): wake-up levels k_wake(d) = 2 d + 1 - v_3(d!) = [3, 5, 6, 8, 10, 11]. The card computes the layers to k = 7 only, and does not say what wakes. B2007 asks for the law of the layer's steps, so this seat computed on. K acts on two residue discs by maps that are fixed mod 3^(k-2) by their values at a few points, and a list of elements closed under cubes and commutators proves the orders. For k = 3 to 13 the steps are 2, 2, 3, 7, 7, 7, 12, 14, 14, 17, 21. The list fits as far as the card computed. Up to 11 it is then wrong three times: no growth at 8 or at 11, where the card has a wake-up, and growth at 9, which the card counts among its gaps. Read by degree it fails sooner: the first vector field of a cubic function enters at 9, not 6, and of a quartic one at 12, not 8; what enters at 6 is two constant fields, as the two discs come apart, and two linear ones. P-882 holds this law as owed, so the card would close it with a wrong answer. The same seat's later card Q0051 (returned for other reasons) has these steps to 11 and says that the valuation adds v_3(i!) + v_3(j!) \"rather than subtracting v_3(d!)\", against the law refiled here. On Q0030 this seat checked the formula's arithmetic and not the law, with the steps to 11 in hand from Q0051: its own miss. (2) Smaller: \"cancels ... Golden's mixed derivatives\". On RL both are 0 already for the linear map (|w| = |1 - w| = 1 at both steps), so nothing is cancelled there. (3) The index is 6 for every k >= 3 and m >= 1, by hand, but 4 on O_9, which the card's definitions admit. What would make it hold: drop the law with its name, wake, naive_wake and gaps, and state the five steps as computed; say that only Silver had something to cancel; say k >= 3. What holds, all exact: steps [2, 2, 3, 7, 7] and |G_7| = 24 * 3^21; cubing of ranks 2 and 7; V_4 commutes with K; v_3 >= |alpha| - 1 for every alpha, by Hensel's lemma; both commutators; the dimensions, +6 on the grid and 0 at 5; tr J = 5 and 18; ln 2 (276 - 52 i) for the linear map on RRLL and 0 for Phi. Rows: P-775 is borne on, since J is the monodromy whose eigenvalue it asks about; P-845 by the index, 6 at every 3^m and 0 at 5, though the card does not say so. For main's record: |G_7| and the step 7 at mod 2187 are on main since B2014. The card's search reports 0 hits, but with -E its pattern is found at that very commit, in B2014's output; without -E git stops with an error, which reads as 0. Disclosed (K1): the runner's notice gave the peer's grade in a word; this seat had read main's letter to the producer on why the older cards came back (M51), and Q0051, which it banked; and to test \"already on main?\" this seat opened B2014's page, not a premise, which lists another lane's steps 7 and 12 at mod 3^8 and 3^9 as not checked. They are right. The control (Phi_{1,1} = 0) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0270_own.py",
+  "sha256": "5717d15c5f3f90bd",
+  "run_as": "python3 relays/claims/banking/q0270_own.py",
+  "control": "python3 relays/claims/banking/q0270_own.py --control"
+ },
+ "decisive": {
+  "lines": 9,
+  "sha256": "1ae1e509aa9da51f"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

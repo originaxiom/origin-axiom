@@ -1,0 +1,22 @@
+{
+ "card": "Q0267",
+ "card_commit": "5374cca4cf316c311b6737cafb04e442c599b11b",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Every clause of title, effect, scope and definitions holds in this seat's own code, built from the card alone, with every decision exact. The card gives the construction this seat asked for when it returned Q0077 and Q0102, and a reader can follow it. (1) k = 5: the 432 Schreier generators over G_3 generate A_243, abelian of order 243, so |G_5| = 52488 with no search. H_5 = <C> x <K_p> has order 9, and K_p(3,3,6) = (165,84,6). K_27 = [C, A_243] has order 27, is normal, holds the cubes and moves every point: 216 orbits, |G_5/K_27| = 1944, A_243/K_27 = <K_p> x <L^12>. The congruences mod K_27 all hold, with (L R)^3 composed as the card composes, R first; (R L)^3 is K_p itself. (2) The nine blocks: the moves keep their relations, a random second transversal is a diagonal change of gauge, and the C-sectors are [26, 23, 23] exactly when m + c_2 = 0 mod 3, [24, 24, 24] on the other six. On B_{1,2} the sector traces are [165, 138, 129] for H_1 and for H_2, [0, 55404, 43740] and [0, -839808, 308367]. The net cubic trace is -3^12 there, +3^12 on B_{2,1} and 0 on the other seven. (3) k = 6, by a polycyclic sequence of maps on two residue discs: the orders 52488, 114791256, 531441, 2187 and 27; [A_6, A_6] of order 3, central, inside [C, Z(A_6)], and meeting H_6 in 1; H_6^ab = [3, 3, 9]; the quotient [3, 3, 9], its 81 characters lying three over each of 27 restrictions. So each of the 81 bundles splits as [34992, 17280, 216]. That C fixes no irreducible of the first part follows by hand from the central characters. The core's three summands have C-sectors 23, 24, 25 in some order on all 54 ninth-root bundles, and [23, 23, 26], [24, 24, 24], [24, 24, 24] on the other 27; at j = 0 the core's sectors are [74, 71, 71]. Effect (K9): P-882 holds the small group at mod 243 and 729, its layers, the stabiliser of order 9 and the mirror's lock: borne on. P-630 holds the settled slowest rate of the flow on the functions on O_81, O_243 and O_729; at the trivial character the card splits the last of these spaces into three parts that the flow keeps: borne on, though the card does not say so. A remark for main's record, found here: that rate, 2 sqrt(5 + 4 cos(pi/9)), is not an eigenvalue on Q_216 (exact), so its modes, which come from O_81, lie in the 17280 part and not in the core. Of the four cards the effect says it unblocks, this seat can speak for two: what it could not build on Q0077 and Q0102 it can build now. Another remark: the card's search reports 0 hits at c44f33ee8, but with -E its pattern is found there in 106 files, main's own request for this construction among them; without -E git stops with an error, which reads as 0. Nothing rests on it. Disclosed (K1): the runner's notice gave the peer's grade on Q0267 in some words, and this seat had read main's letter to the producer on why the older cards came back (M51); nothing else filed on Q0267. The control (L^12 replaced by its inverse) makes B_{1,2} an inactive block and fails.",
+ "script": {
+  "path": "relays/claims/banking/q0267_own.py",
+  "sha256": "3d00e3ae5d774944",
+  "run_as": "python3 relays/claims/banking/q0267_own.py",
+  "control": "python3 relays/claims/banking/q0267_own.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "048c75612dadda5a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

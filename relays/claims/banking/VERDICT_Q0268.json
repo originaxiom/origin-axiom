@@ -1,0 +1,22 @@
+{
+ "card": "Q0268",
+ "card_commit": "1824eaea14a2d02ff013f945cb7758b3222f9a3a",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned for one false step and one row of the effect line; every number holds, and the ground of Q0153's return is mended. (1) K5, in the effect itself: the ratio (E_l0(., 3) - E(., 3)) / (E(., 3) - E(., 2)) takes two values at two points, \"proving the spin-twisted Epstein sum is not a constant linear combination of E(tau, 3) and E(tau, 2)\". It does not prove that. A constant ratio is the family a E(., 3) + b E(., 2) with a + b = 1 only. 2 E(., 3) is a linear combination and passes the same test: its ratio is -4.630838532 at tau = i and 7.886242626 at 1/4 + 3i/2. The claim itself is true, by either of two short arguments: the 3 x 3 determinant of the three functions at i, 1/4 + 3i/2 and 0.1234 + 1.1789 i is not 0; or, at the cusp, E_l0 is y^3 with no y^2, which forces a = 1 and b = 0, while E_l0 is not E(., 3). This seat read the sentence on Q0153 and did not test it. (2) K9: P-630 is the spectrum of deviations from the critical object of the trace map. Its row, read whole, names no modulus, no Epstein sum and no critical point on the modular curve, and no sentence of the card joins them. P-882 is borne on, since it records that the whole's own arithmetic picks the hexagonal torus omega, and the card finds its untuned potentials lowest there. What would make it hold: use either argument in (1), or claim only that the ratio is not constant; drop P-630, or say what on it is conditioned; say in one clause what is conditioned on P-882; and name the theorem behind \"provably global ... on Z_1\" (the hexagonal lattice minimises the Epstein zeta function: Rankin, Cassels, Ennola, Diananda), which is neither proved on the card nor among its imports. Nothing else needs to change. Recomputed by this seat's own code: the coset sums in 52 cases below 1e-75; the Laurent fractions exactly; on P^1(F_5) orbits [1, 5] with fixed lines ell_inf and ell_2; -31/32 and -31/1024; both brackets; for the 8 potentials a strict saddle at i, an isotropic strict minimum at rho, F(rho) below F(i) and below this seat's own 72 points, none of them stationary; V_2(rho) = 0 and V_3(rho), V_5(rho) > 0; Z_1 least at rho on a grid of the fundamental domain. The corrected pullback holds in all 104 configurations and in 156 more with random gamma; the old rule in 40 of the 104. Disclosed (K1): the runner's notice gave the peer's grade on Q0268 in a word; nothing else filed on it. The control (chi_ell = 1) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0268_own.py",
+  "sha256": "e66385bb8d9c0913",
+  "run_as": "python3 relays/claims/banking/q0268_own.py",
+  "control": "python3 relays/claims/banking/q0268_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "1bf852d367e5db96"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0276",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "RETURN",
+ "reason": "Returned for what the title and the effect call proved (K9). Every number holds, and the printed seeds mend what this seat returned Q0029 for. (1) The title has a \"resultant/Ptolemy proof of P-775\", and the effect says that the card proves \"P-775 step-ratio settling\". P-775 says that the rate is observed and not proved, and asks for the proof: the limit. The card proves what lambda_+ is on each ground, and computes the ratio at one finite k (12, 9 or 8) for five departures. Nothing on it reaches a limit; for LLRRLLR the ratio does not even come nearer at every k. This seat read the same title on Q0029 and did not object: its own miss. (2) Main settled Q0051 by \"one card per statement\". This card has a theorem on the Weil register, one on the Markoff tree, one on Silver's volume and Bronze's trace, and a computation at 45 digits, filed as one theorem. (3) The refile dropped the names T_1 and T_2. On this card L_tr = (x, z, xz - y) becomes F_R in the chart and R_tr becomes F_L, so the letters of \"exact conjugacy\" are crossed. To refile: say that the ratios are computed at k = 12, 9, 8 to within 1e-7 of lambda_+, in the title and in the effect, best on a computation card of their own; restore T_1 and T_2. What holds, by this seat's own code, now exact where Q0029 was numerical: in F_p, p > 2^61, for every embedding of the roots of unity, the relations at eleven N to 27, all 18 printed polynomials, the sectors 1 and 2 with one polynomial at 5, 13, 17 and not at 3, 7, 11, 19, 23, and tr C_3 = i sqrt 3 with d_1 - d_2 = 2 at 3^k, k = 1 to 5. The two commutators vanish for every odd N, by hand. The Jacobian cubic; 65 triples to depth 7, only (3, 3, 3) with a repeated root; the ray's limit (6x + 4)/(x + 2). Silver's shapes and 4 Catalan; the quartic; the amphichirality for m = 1 to 5. From the five seeds Newton closes in 2 or 3 steps, every orbit has Im w > 0, and the ratios are within 1e-7. Rows: S02 and P-374 are borne on, since the charged pair splits only where -1 is no square and then by the sign of r; P-630 by the linearised trace map; P-882 by the pair it holds locked; P-775 by the numbers, not by a proof. Disclosed: the notice gave the peer's grade in a word (K1); P-374 grew out of proposals of this seat, of which the card uses nothing (D8). The control (R^2 for R in W_-) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0276_own.py",
+  "sha256": "fcb3eb5319d8213e",
+  "run_as": "python3 relays/claims/banking/q0276_own.py",
+  "control": "python3 relays/claims/banking/q0276_own.py --control"
+ },
+ "decisive": {
+  "lines": 7,
+  "sha256": "bf407199aaaac400"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
