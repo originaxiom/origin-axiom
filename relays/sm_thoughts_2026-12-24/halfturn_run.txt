@@ -1,0 +1,14 @@
+1. two records in SL(2, C), 2000 states: k = a b - b a undoes both at once, k a / k = 1/a, k b / k = 1/b: 2000 of 2000; and a third record with them: 0
+2. the tick   : 24 operations, with h 48; the same group as Ia-3 (206): True; special points (in a cell, size of the group that keeps one): [(4, 6), (4, 6)], with h [(8, 6), (8, 6)]; half-turns with a line that stands still: 0, with h {'y': 1, 'z': 1, 'x': 1}
+2. three ticks: 8 operations, with h 16; the same group as Ibca (73): True; special points (in a cell, size of the group that keeps one): [(4, 2), (4, 2)], with h [(8, 2), (8, 2)]; half-turns with a line that stands still: 0, with h {'z': 1, 'x': 1, 'y': 1}
+3. a field that is its own conjugate (the even forms alone), read up to h: {'none': 'one whole generation', '3 + 2': 'not balanced', '4 + 1': 'not balanced'}
+   the whole exterior algebra, no condition; (hands of the even and the odd forms, their signs under h):
+      ('the same', 'the same') {'none': 'no net hand', '3 + 2': 'no net hand', '4 + 1': 'not balanced'}
+      ('the same', 'opposite') {'none': 'one whole generation', '3 + 2': 'not balanced', '4 + 1': 'no net hand'}
+      ('opposite', 'the same') {'none': 'balanced: 32', '3 + 2': 'not balanced', '4 + 1': 'one whole generation'}
+      ('opposite', 'opposite') {'none': 'one whole generation', '3 + 2': 'one whole generation', '4 + 1': 'not balanced'}
+   the one that stands, written as nature's: hand of each piece (number on the 3, number on the 2): {1: [(1, 1), (3, 1)], -1: [(1, 0), (1, 2), (3, 0), (3, 2)]}
+4. h with 3 + 2, and a field T of the group left, turn no turn  : classes that close: {'one whole generation': 1, 'not balanced': 5}; not unbalanced: [(['0', '0', '0', '0', '0'], 'one whole generation')]
+4. h with 3 + 2, and a field T of the group left, turn a quarter: classes that close: {'one whole generation': 1, 'not balanced': 49}; not unbalanced: [(['0', '0', '0', '0', '0'], 'one whole generation')]
+4. h with 3 + 2, and a field T of the group left, turn a third  : classes that close: {'one whole generation': 1, 'not balanced': 195}; not unbalanced: [(['0', '0', '0', '0', '0'], 'one whole generation')]
+5. odd runs to size 8 (every starting place): (how the run passes the three points round, hands): {((3,), 1): 58, ((2, 1), 1): 170, ((1, 1, 1), 3): 27}

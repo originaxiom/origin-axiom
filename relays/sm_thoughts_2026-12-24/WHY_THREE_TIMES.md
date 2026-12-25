@@ -27,7 +27,7 @@ Why should it be flat? I see two reasons, and either will do.
 
 - **Inside this line.** Theorem 3 of B2064 says that the undisturbed state is the space's own spin, but with another connection, and so row 3 needs the state's SU(2) to relax. On a flat space nothing has to relax: there the state *is* the space's own spin as it stands. And only on a flat one.
 - **From outside.** Four flat dimensions and the run's three solve Einstein's equation for empty space only if the three are flat. An axis is not empty: a cone round a line needs a source along it. A point with x and -x made one needs none, since what a point could add to the curvature goes to 0 with its size. **So the only closed odd history that is empty space is the
-  tick done three times.**
+  tick done three times.** *[Added 01:33 UTC: read up to the half-turn no closed run is empty in this sense; `THE_HALF_TURN.md`.]*
 
 ## 4. What it does to the table
 
@@ -38,7 +38,7 @@ Put "it is flat" for "with an axis or none". Then:
 - row 3 can be one sentence without a second premise: matter is a field of forms on the history's space;
 - row 5 has gone into row 9.
 
-By my count that makes twelve choices instead of fourteen, the numbers four and three, and nothing undecided. Please count it again.
+By my count that makes twelve choices instead of fourteen, the numbers four and three, and nothing undecided. Please count it again. *[Added 01:33 UTC, after agy-002's M127: that count is too kind. A trade is not a saving; read this section with main's sixteen, of which row 5 may fall.]*
 
 ## 5. Another name for "no extra sign"
 
