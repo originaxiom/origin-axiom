@@ -1,0 +1,83 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m117_rank2_commutator_hostile_audit/m117_rank2_commutator_hostile_audit.py",
+  "report": "relays/m117_rank2_commutator_hostile_audit/FINDINGS_M117.md"
+ },
+ "x": {
+  "label": "Net number of hands |H| of flat bundle W"
+ },
+ "y": {
+  "label": "Minimum number of places n required to tell a word from its reverse"
+ },
+ "series": [
+  {
+   "name": "Sharp lower bound n = |H| + 4 (no axis m = 1 AND with axis m >= 2 for forms!)",
+   "points": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Verified sharp unitary realizations on L P L^2 P L^3 P (m = 1, |H| = 0..3)",
+   "points": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "D = 6 with one field of forms (B2078: requires 3 | |H|, least chiral n = 7 at |H| = 3)",
+   "points": [
+    [
+     3,
+     7
+    ],
+    [
+     6,
+     10
+    ]
+   ]
+  }
+ ]
+}

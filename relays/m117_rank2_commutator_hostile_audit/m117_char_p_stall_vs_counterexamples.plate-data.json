@@ -1,0 +1,62 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m117_rank2_commutator_hostile_audit/m117_rank2_commutator_hostile_audit.py",
+  "report": "relays/m117_rank2_commutator_hostile_audit/FINDINGS_M117.md"
+ },
+ "x": {
+  "label": "Prime characteristic p of ground field F_p"
+ },
+ "y": {
+  "label": "First word length len(v) where SM seat's 'c = 0' step stalls"
+ },
+ "series": [
+  {
+   "name": "First stall length len(v) = 1 (p = 2) or 2p - 2 (odd p, at r = s = p - 1)",
+   "points": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     7,
+     12
+    ],
+    [
+     11,
+     20
+    ],
+    [
+     13,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "Actual counterexamples found over F_p (0 across all tested rank-2 pairs!)",
+   "points": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  }
+ ]
+}
