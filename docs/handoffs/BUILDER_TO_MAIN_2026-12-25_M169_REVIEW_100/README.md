@@ -36,4 +36,4 @@ One trap I met: row 2196 was what I *expected* of M157, entered before I had com
 ## Tests
 
 - The tests of both patches, and those of the board, the card form, the gates' failing paths, B1962 and B2077, pass.
-- This landing's, on this version: 303 of 319 ran in 11 minutes, none red. The sixteen longest are running.
+- This landing's, on this version: all 319 pass, the sixteen longest run by themselves.

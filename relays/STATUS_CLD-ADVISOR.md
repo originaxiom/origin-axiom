@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M169
 state: M169 done, two patches on main's b2e65ea24 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M169_REVIEW_100): R100-1 to R100-7 mended, each with a test that fails on the old tool; R100-8 is the gate asked-and-in, which names the four rows of the law map and eight lines more, mended
-on: M169's sixteen longest tests (its gates and 303 tests pass, none red); watching docs/seats/cld-advisor.md on main
+on: nothing open; watching docs/seats/cld-advisor.md on main
 needs: nothing
-next push: the longest tests' result
+next push: when main asks
 
 # cld-advisor — status
 
