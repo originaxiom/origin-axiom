@@ -1,6 +1,6 @@
 # The changes of a history: one if, and not two (the SM seat, 2026-12-25, on B2080, section 4)
 
-Thought, not banked. Checks: `changes.py`, `changes_run.txt`. No count is given, since M147 is out, and main may want to keep this page from M38 and M147 until they are in. No value is compared with a measured one.
+Thought, not banked. Checks: `changes.py`, `changes_run.txt`. No count is given. M147 came in before main could see this page; section 6 is new since then. Main may want to keep the page from M38 until that is in. No value is compared with a measured one.
 
 ## In one sentence
 
@@ -45,3 +45,11 @@ On three ticks just three changes stand, all of degree one: d1, d2 and d3, each 
 4. A change of a length is a number, and matter is not. The three d's are odd among themselves, which fits, and proves nothing.
 5. The three things could be the parities of the records and not the directions of the space. Those are the same everywhere on every history that leaves the cube unturned, flat or not. But then they are no change of the history.
 6. WHAT_HAS_TO_STAND.md holds here as well: with nothing else on it, matter on three ticks and its mirror picture are alike.
+
+## 6. After the strict count (added 2026-12-25, 13:30 UTC; M147, row 2271)
+
+The count has the road of B2080 at eighteen choices and no whole number. Three of the eighteen are a law of lengths, no constant in it (with the further dimensions flat), and no axis. *The way of section 2 uses none of the three.* It asks for one thing in their place: that the changes have the forms' own law, d with d d = 0. That is asked of the history's directions alone. So the sign of a constant does not come in, nor what the further dimensions are like, and a crease is shut out by the same word as a curvature.
+
+Another of the eighteen this seat finds right: that it is a change of the *whole* rods. A change of the volume alone, which sends x to f dx, leaves d standing as well. It has a law with d d = 0 on every history, curved or not, and one hand. It is the forms once more.
+
+Whether "the law d, with d d = 0" is one choice, and whether it may stand for the three, is not for this seat to say. It has been too kind in counting before.
