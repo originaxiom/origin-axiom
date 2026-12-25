@@ -1,0 +1,1 @@
+the closure of (s1 s2^-1)^3: 3 pieces, volume 7.327725; the Borromean rings: volume 7.327725; isometric: yes

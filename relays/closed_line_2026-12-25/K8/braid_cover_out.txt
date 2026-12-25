@@ -1,0 +1,10 @@
+LLFLLFLLF    word LLLRRRLLLRRRLLLRRR     the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+FFLFLFFLL    word LRLLRRLRRRLRRLLRLL     the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+LFFLFFFFF    word LLRLLRLRLRRLRRLRLR     the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+FFFFFFFFF    word LRLRLRLRLRLRLRLRLR     the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+FFFLFLLLFLL  word LRLRRLLLLRRRLRLLRRRRLL the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+FFFLLFLLLFL  word LRLRRRLLLLRRLRLLLRRRRL the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+FFFFLLLFLLL  word LRLRLLLLRRRRLRLRRRRLLL the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+FFLLFLFLFLL  word LRLLLRRLLRRRLRRRLLRRLL the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+FFFFLFLFLFL  word LRLRLLRRLLRRLRLRRLLRRL the closed braid has 3 pieces; the closing is isometric to its branched double cover: yes; with R -> s2 in place of s2^-1 (a control): no
+isometric on 9 of 9
