@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M160
-state: M158 and M159 done, four patches on main's 810649568 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M158_THE_LOCK_OF_1_70_AND_WHAT_A_LANDING_RUNS and docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M159_THE_WEB_SEATS_ROWS): the lock of the foundation's version 1.70; the tool that picks a landing's tests by what each was seen to read; two tests brought up to what they test; the web seat's 55 rows, 43 closed with their pointer and 12 named for main. M157 answered blind before them (docs/handoffs/BUILDER_TO_MAIN_2026-12-24_M157_THE_FORCES_AND_THE_SAME_STATE)
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main to land the four patches of M158 and M159 (B2067 is taken: the lock's folder, its two files, the triage row, the atlas and the blind-arc row carry the number); nothing else
-next push: what main asks next, or the four patches rebuilt if they no longer apply
+read: M161
+state: M161 done, one patch on main's 83edfe1f0 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M161_THE_QUEUES_TESTS_ON_A_SMALL_RECORD): the queue's tests ask a small record of their own, so an ordinary landing picks 42 minutes of tests and not about 100, and five minutes on eight processes hold all but one
+on: the gates and a timed run on this patch; watching docs/seats/cld-advisor.md on main
+needs: main's word whether the absence sweep's self-test, the one test left over, is to be made quicker; nothing blocks
+next push: the results of the gates and the timed run
 
 # cld-advisor — status
 
