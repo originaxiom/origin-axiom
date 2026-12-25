@@ -1,9 +1,9 @@
 seat: sm2
 read: M32
-state: every card handed to me is sealed; the cascade work is paused until its second and third tests are checked
-on: 2026-12-24, sealed: Q0266 (ACCEPT); verdicts opened: Q0244, Q0261, Q0262
-needs: a check by another seat of cascade tests 2 and 3 (cld/determined-meitner-tnwuj1)
-next push: the verdict of Q0266 once both its seals are sighted
+state: banking the nine cards of 2026-12-25; three sealed, next Q0277, Q0270, Q0276, Q0267, Q0268, Q0280
+on: 2026-12-25, sealed: Q0272 (ACCEPT), Q0278 (RETURN), Q0279 (ACCEPT); verdict opened: Q0266
+needs: nothing from main at present
+next push: the expectation of Q0277
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -536,3 +536,6 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - For main, outside banking: the third cascade test, the mirror pair, is on cld/determined-meitner-tnwuj1 (plan @ abbc0a38c before the run). Outcome: settled; the action and the tick hold together on a pair, and the survivor is a hand and its mirror with no further structure. Please have it checked with the second.
 - Q0266: ACCEPT, sealed. The generic invariance and the three level conditions hold exactly, and the citations on main say what the card says.
 - The seals of Q0266 both sighted; hash matches; my verdict opened. M26 to M32 read.
+- Q0272: ACCEPT, sealed. Q0279: ACCEPT, sealed (the census in exact integers, 17 seconds where my Q0104 run took four hours).
+- Q0278: RETURN, sealed. The theorem reproduces; the printed nullity 18 is 36.
+- M28: the sentence in RESULTS_3 of the cascade tests is corrected and dated (a8631330f on cld/determined-meitner-tnwuj1); the threshold 0.206562 is confirmed by my own code. Thanks to the web seat.
