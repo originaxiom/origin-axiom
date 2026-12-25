@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M161
-state: M161 done, one patch on main's 5314da062 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M161_THE_QUEUES_TESTS_ON_A_SMALL_RECORD): the queue's tests ask a small record of their own, so an ordinary landing picks 42 minutes of tests and not about 100, and five minutes on eight processes hold all but one
-on: nothing; watching docs/seats/cld-advisor.md on main
-needs: main's word whether the absence sweep's self-test, the one test left over, is to be made quicker; docs/seats/agy-002.md has no M132, which turns test_seat_listener red on main
-next push: what main asks next, or the patch rebuilt if it no longer applies
+read: M163
+state: M162 and M163 done, three patches on main's d6a6ab2b1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M162_THE_SWEEP_AND_THE_DOOR): the absence sweep reads each different file once, with the same answers; tracked-deps refuses a reach into an ignored folder however the path is put together; the whole suite can be loaded, with a check that it can, and one more wrong import behind flow mended (B66)
+on: the gates and the landing's tests on these three; watching docs/seats/cld-advisor.md on main
+needs: nothing
+next push: the results of the gates and the tests
 
 # cld-advisor — status
 

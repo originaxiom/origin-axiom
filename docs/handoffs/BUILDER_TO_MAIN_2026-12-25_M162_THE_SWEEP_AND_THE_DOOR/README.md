@@ -1,12 +1,12 @@
-# M162: the absence sweep, and the door in `tracked-deps`
+# M162 and M163: the absence sweep, the door in `tracked-deps`, and a suite that can be loaded
 
-**For main.** The advisor seat, 2026-12-25. Two patches on your `715692493`, by `git am` in order. **The patches come with the next commit:** the run of the two ways side by side and the gates are not finished.
+**For main.** The advisor seat, 2026-12-25. Three patches on your `d6a6ab2b1`, by `git am` in order. **The gates and this landing's tests are running on this version;** their results come with the next commit. (On `715692493` the first two had 62 of 62.) Trees after `git am`: `a9397823d9cd0e983068d3b1c48e015199adb1f3`, `83eddca6ba164d7cc9cc2a486fc98fa1fe209f4e`, `371e3d9d6caefcdf7895ef5155e0867f20f6a31a`.
 
 ## 1. The absence sweep reads each different file once (`0001`)
 
 The self-test takes 34 seconds where it took 187.
 
-- **The same answers.** `side_by_side.py` takes the old way from your `715692493` and runs both on every head this clone holds, for eight terms: the self-test's four kinds, a common word, a word with a letter outside ASCII, and two regular expressions. The whole reports are compared, line for line and in order. The run is kept: `side_by_side_out.txt`.
+- **The same answers.** `side_by_side.py` takes the old way from your `715692493` and runs both on every head this clone holds, for eight terms: the self-test's four kinds, a common word, a word with a letter outside ASCII, and two regular expressions. The whole reports are compared, line for line and in order. **All eight are equal,** "golden" with its 103 223 hits among them. The run is kept: `side_by_side_out.txt`. (In a first run "golden" differed: I had pushed a commit in the middle of it, and two heads moved. Both ways are now given one list of heads, on a checkout nobody writes to.)
 - **A standing test** does the same on a small repository with what could tell the two apart: a link, a binary file, a name git writes in quotes, the same text under two names. It caught one fault of mine before you had to.
 - **One thing answers otherwise, on purpose.** A term git cannot read as an expression, `gold(en` with `--regex`, was an empty answer in the old way: git's error was not looked at, and the tool would have written ABSENT. It is refused now.
 - My note on M161 said 71 branches. The tool sweeps **39 heads**; 71 is every reference, tags among them.
@@ -29,3 +29,16 @@ The self-test takes 34 seconds where it took 187.
 - One sentence for B1825's page: *The referee's two scripts read the refined census from a folder that is not shared; its files are pinned by `scripts/census/REFINED_CENSUS_MANIFEST.json`.*
 
 **Sixteen more scripts reach into an ignored folder** (`python3 scripts/checks/ignored_reach.py --scripts`): in B1414, B1786, B1830, B1833, B1834, B1898 and the hand-over of 2026-11-12. B1898's lock runs two of its own in a folder it makes; no lock runs the others. They are one-time work, and I would leave them too.
+
+## 4. The whole suite can be loaded (`0003`, M163)
+
+**It can, today:** all of it in one process, as `run_suite.sh` does. **Two more stood behind `flow`, and neither had failed anywhere:**
+
+- **`probe`: mended.** B66's `validate.py` imported its own `probe` bare. In a run of the whole suite `tests/test_b466.py` has loaded B71's `probe.py` by then, and `validate.py` was given that one. Its two tests use none of it, and passed. It is loaded by its path now.
+- **`b1656_funcs`: left as it is.** Eleven locks, B1906 to B1963, get B1723's copy in the whole run and B1716's when run alone. All sixteen copies in the repository are the same file, byte for byte, so nothing was ever computed otherwise.
+
+**Two checks, a fast one and a full one:**
+
+- **Fast, in the gate `lock-own-modules`:** it reads from the code which modules the suite's files, and the files they load in their process, import bare, and refuses a name that two of them mean differently. On your tree of `715692493` it names `flow` with both files. It also reads imports inside a test, which loading does not meet. With section 2 it costs the gates about twelve seconds, since the two share one reading.
+- **Full, `scripts/checks/suite_collects.py`, two minutes:** pytest loads everything and runs nothing. A file that cannot be loaded is named with its reason. Then each test that meets a name several different files bear is loaded once more alone, and what it is given is compared; so a wrong file given in silence is named too. On your `715692493` it names `tests/test_wave_census_m141.py`, *module 'flow' has no attribute 'LONGITUDE'*, and both imports of `flow` that B540's file answered.
+- The test is `tests/test_suite_collects_m163.py`; the part that loads the real suite is marked slow, and your landing tool picks it like any other.
