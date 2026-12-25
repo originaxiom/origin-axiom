@@ -46,7 +46,12 @@ for k in (3, 4, 5, 6):
     sizes[k] = (len(st), len(s)); ok["section %d" % k] = s == set(map(tuple, Pk.tolist())) and len(s) == 2 * 9 ** (k - 2) and len({(a[0], a[1], a[2] % 3) for a in s}) == len(s) and all(sum(((e1 * a[0]) % M, (e2 * a[1]) % M, (e1 * e2 * a[2]) % M) in O for e1 in (1, -1) for e2 in (1, -1)) == 4 for a in st[:200])
 # the height as a series: a_3 = A(s, t), s = 3 b_1, t = 3 b_2, integral coefficients; checked to total degree 7 mod 3^14
 def series(eps, D=7, Q=3 ** 14):
-    mul = lambda f, g: {k: v % Q for k, v in __import__("functools").reduce(lambda o, x: (o.__setitem__(x[0], o.get(x[0], 0) + x[1]), o)[1], (((a[0] + b[0], a[1] + b[1]), x * y) for a, x in f.items() for b, y in g.items() if sum(a) + sum(b) <= D), {}).items()}
+    def mul(f, g):
+        o = {}
+        for a, x in f.items():
+            for b, y in g.items():
+                if sum(a) + sum(b) <= D: c = (a[0] + b[0], a[1] + b[1]); o[c] = (o.get(c, 0) + x * y) % Q
+        return o
     s1, s2 = {(0, 0): 1, (1, 0): 3}, {(0, 0): 1, (0, 1): 3}; q = mul(s1, s1); [q.__setitem__(a, q.get(a, 0) + x) for a, x in mul(s2, s2).items()]; p = {a: 3 * x for a, x in mul(s1, s2).items()}
     # A^2 - pA + q = 0: digit by digit in the constant, then degree by degree
     A = {(0, 0): eps}
