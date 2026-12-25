@@ -63,5 +63,6 @@ itself; items 4 to 9 are readings, each with the place it was read. Data-free. 0
   `WORKING_RULES.md` and section 9 of `docs/seats/README.md` ask. The tool this session runs in asks by default for a
   trailer naming a model and a link to the session; the repository's rule was followed in its place, and the author has
   been told so in the session.
-- The session's access to the repository on GitHub is read-only (the interface reports no push permission), so until
-  that is changed the branch exists only where the session runs, and the author has been given the commits as a bundle.
+- The session's access to the repository was read-only at first, and its first pushes were refused; the branch
+  reached origin in one push at the end. [Corrected the same day: this item first said the branch existed only where
+  the session runs.]

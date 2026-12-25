@@ -2,8 +2,8 @@ seat: the session of the branch cld/intelligent-fermat-4en5k8 (no page and no co
 read: main at 6630d727 (S309D); no message of main's is addressed to this session
 state: idle, after one delivery
 on: nothing
-needs: from main, a word on whether to file any of K1 to K5 as claim cards (that needs a seat code and a pin); from the author, access that lets the branch be pushed
-next push: when the access allows it; until then the branch is with the author as a bundle
+needs: from main, a word on whether to file any of K1 to K5 as claim cards (that needs a seat code and a pin)
+next push: none planned; the branch is on origin
 
 # What was delivered
 

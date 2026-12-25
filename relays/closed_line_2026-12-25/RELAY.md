@@ -150,8 +150,9 @@ reading.
 - **Programs beside python:** GAP 4.12.1, SnapPy 3.3.2, Regina 7.4.1, as second programs. Every decisive script runs
   on python with the standard library, numpy, sympy, mpmath or python-flint.
 - **Literature** is from memory on every page and marked so. Nothing rests on it but where a page says "cited".
-- **This session cannot push.** Its access to the repository is read-only. The branch has been given to the author as
-  a bundle.
+- **Pushing.** The session's first pushes were refused (its access was read-only then), so the plan, though
+  committed before the runs, reached origin only with the rest, in one push at the end. The order of the commits is
+  the evidence that the expectations came first; the time of the push is not.
 
 ## Where things are
 
