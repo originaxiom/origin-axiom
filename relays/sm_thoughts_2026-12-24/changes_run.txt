@@ -8,3 +8,5 @@
    flat (three ticks)                             T on the three shifts: -1 -1 -1; hands: -3; on the three turns: 1 1 1; hands: 3; the shifts are kept by themselves, the turns are not
    a line times a surface (L..L F F F)            T on the motions of the surface: 1 -1 -1, of the line: -1; hands: -2
 4. shift with shift, done one way less the other, is the curvature times a turn: True - so the shifts stand by themselves only where the curvature is nothing
+5. a change of the volume alone goes with d on every space: True
+   a mere shift of the places is no misfit where it is flat (h = 1, 1, 1): True | and is one on a curved space (h = 1/x3, 1/x3, 1/x3): True

@@ -53,3 +53,10 @@ print("   %-46s T on the motions of the surface: 1 -1 -1, of the line: -1; hands
 k = sp.symbols("k"); P = [sp.zeros(4) for _ in range(3)]
 for i in range(3): P[i][i + 1, 0], P[i][0, i + 1] = 1, -k
 print("4. shift with shift, done one way less the other, is the curvature times a turn:", all((P[a] * P[b] - P[b] * P[a])[a + 1, b + 1] == -k for a in range(3) for b in range(3) if a != b), "- so the shifts stand by themselves only where the curvature is nothing")
+# 5. a change of the volume alone, x to f dx: by the rule of any lengths it goes with d, so its law done twice is nothing on every space; a general diagonal metric in three directions
+h = [sp.Function("h%d" % (i + 1))(*x) for i in range(3)]; g = sp.diag(*[u_**2 for u_ in h]); gi = g.inv(); R3 = range(3); f = sp.Function("f")(*x); dl = lambda i, j: int(i == j)
+Gam = [[[sum(gi[i, m] * (sp.diff(g[m, j], x[n]) + sp.diff(g[m, n], x[j]) - sp.diff(g[j, n], x[m])) for m in R3) / 2 for n in R3] for j in R3] for i in R3]
+diff = lambda K: [[[sp.simplify(sp.diff(K[i][j], x[n]) + sum(Gam[i][n][m] * K[m][j] for m in R3) - sp.diff(K[i][n], x[j]) - sum(Gam[i][j][m] * K[m][n] for m in R3)) for j in R3] for n in R3] for i in R3]
+vol = diff([[f * dl(i, j) for j in R3] for i in R3]); print("5. a change of the volume alone goes with d on every space:", all(sp.simplify(vol[i][n][j] - sp.diff(f, x[n]) * dl(i, j) + sp.diff(f, x[j]) * dl(i, n)) == 0 for i in R3 for j in R3 for n in R3))
+X = [sp.Function("v%d" % (i + 1))(*x) for i in R3]; DX = [[sp.diff(X[i], x[j]) + sum(Gam[i][j][m] * X[m] for m in R3) for j in R3] for i in R3]; mis = diff(DX); val = lambda e, hs: sp.simplify(e.subs(dict(zip(h, hs))).doit()); 
+print("   a mere shift of the places is no misfit where it is flat (h = 1, 1, 1):", all(val(mis[i][n][j], (1, 1, 1)) == 0 for i in R3 for j in R3 for n in R3), "| and is one on a curved space (h = 1/x3, 1/x3, 1/x3):", any(val(mis[i][n][j], (1 / x[2],) * 3) != 0 for i in R3 for j in R3 for n in R3))
