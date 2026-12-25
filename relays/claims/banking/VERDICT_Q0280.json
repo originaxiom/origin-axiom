@@ -1,0 +1,25 @@
+{
+ "card": "Q0280",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN. The numbers hold; a stated definition is false as written, and the effect line says more than the card shows. I did not open the proof files the card names; I parsed the certificate from the card and replayed it with my own code (standard library, numpy), with maps held as values at integer nodes, not as series. What I confirm: the 2461 characters and their hash; the 24 cosets, 40 recipes, 63 row steps and 40 vectors; each of the 40 elements trivial one level down with trivial cube at its level; ranks 2, 2, 3, 7, 7, 7, 12 for k = 3 to 9; |G_9| = 291783971017366291224; cubing ranks 2, 2, 3, 7, 7, 7; all 96 Schreier words, 160 conjugates, 40 cubes and 780 commutators sift to the identity; on all 52488 points mod 729 the ranks are 2, 2, 3, 7 and the other 26 elements act as the identity; L_4 acts by translations; without g39 the cube of g37 is among the words left over. What must change. (1) The definitions say V_4 commutes with L and R. It does not: of its three elements other than the identity, only (1, -1, -1) commutes with L and only (-1, 1, -1) with R. L sends (x, y, z) to (x, z, xz - y), so it carries (-1, 1, -1) to (-1, -1, 1). L and R normalise V_4 and permute its elements. The passage to the quotient needs only that, and the conclusion drawn (trivial sign on K_k, unique lift) stands: an element of K_k that is trivial on the quotient agrees at each point with an element of V_4, and fixes O_9, where V_4 acts freely. The repair is one clause: normalised by L and R, not commuting with them. (2) The effect line and the main-check line say the card closes the first open question of B2007. That question asks why the step is 3^7 at mod 729 after 3^3, and whether the steps settle into a law. The card gives the steps at k = 7, 8 and 9; it gives neither a reason nor a law beyond k = 9. It adds values to that question and should say so. (3) The same line says the jump from 7 to 12 refutes constant-rank Lie saturation. A finite window shows only that the rank is not constant up to k = 9; it cannot exclude a constant rank later. (4) It also refutes a naive-minus-wake prediction of 8 at k = 8; I found no such prediction by that name on main, so the card should cite where it stands or drop it. (5) P-882's row waits for the layer beyond mod 2187 and has its clause; P-630 is touched with no clause saying what these steps condition in it, so give one or drop it. (6) The already-on-main line finds nothing and calls the ranks at k = 8 and 9 unchecked, but main has banked Q0259, which gives the same seven steps through mod 19683; the card should cite it and say what it adds, the certificate printed on the card and its replay. The title's word law should go with (2): these are seven computed steps. With these edits I expect to accept: no number needs to change.",
+ "script": {
+  "path": "relays/sm3_bank/Q0280/check.py",
+  "sha256": "300b397f22bbaa2d",
+  "run_as": "python3 relays/sm3_bank/Q0280/check.py",
+  "control": "python3 relays/sm3_bank/Q0280/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "2de1cec68533be50"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
