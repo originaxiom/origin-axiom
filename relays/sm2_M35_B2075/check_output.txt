@@ -1,0 +1,13 @@
+1. free numbers of dimensions up to 20: {3: [], 4: [4, 8, 12, 16, 20], 5: [4], 6: [4, 8, 12, 16, 20], 7: [4, 8], 8: [4, 8, 12, 16, 20], 9: [4, 8, 12]}
+   as the theorem says: True
+1a. the one relation between the cubes, all hands alike: True
+   relations between the powers 2, 3, 4, 5 of the fifteen charges: {2: 5, 3: 1, 4: 0, 5: 0}
+   D = 2, signs (1, -1, -1, -1, -1): squares vanish True; number of hands, the singlet counted: 0; without the singlet: -1
+1b. hands (5-bar, 10, singlet) chosen piece by piece that are free: {4: [(1, 1, 1), (1, 1, -1), (-1, -1, 1), (-1, -1, -1)]}
+3. D = 2, SU(5) whole: coefficient of tr F^2 alone: 4
+3. D = 6, SU(5) whole: coefficient of tr F^4 alone: -2
+   D = 10, 14, ...: SU(5) has basic invariants of degree 2, 3, 4, 5 only, so every part of degree 6, 8, ... is a sum of products
+   the twelve forces have basic invariants of degree 1, 2, 2, 3 only, so every part of degree 4, 6, ... is a sum of products, D = 6 included
+   neutral states of the other hand needed for gravity's own part: 16 a copy; they carry no charge and change nothing else
+4a. numbers of dimensions at N = 5, 13, 17, 25: [1, 5, 7, 11] ; 11 N / 2^(N - 3) at 5, 13: 13.75 0.1396484375 ; index of the even half at N = 5: 2 = 2^(N - 4)
+   sums of (6Y)^m, m = 1..9: [0, 120, 0, 2280, 4320, 60600, 226800, 1890120, 9253440]

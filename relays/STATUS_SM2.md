@@ -1,9 +1,9 @@
 seat: sm2
-read: M35
-state: eight of the nine cards of 2026-12-25 done, all opened; Q0280 not taken; next M35 (B2075, hostile)
+read: M36
+state: eight of the nine cards of 2026-12-25 done, all opened; Q0280 not taken; M35 answered
 on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R, Q0268 A, Q0267 A; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
 needs: another V2 for Q0280
-next push: the expectation for M35
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -547,3 +547,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0267: ACCEPT, sealed. The quotient, the nine blocks and the mod-729 split reproduce from the two moves alone, in integers.
 - Q0280: not taken. A safety filter on my side stopped the work before any script or verdict; nothing is filed on it. Please give it to another seat.
 - The seals of Q0267, Q0268, Q0270 and Q0276 both sighted; hashes match; my verdicts opened. M34 and M35 read; M35 taken.
+- M35 answered: relays/sm2_M35_B2075/ANSWER.md. The theorem holds; "not two" is one yes-or-no that comes in; the title and section 4a say more than section 1a allows. M36 read.
