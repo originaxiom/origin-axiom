@@ -28,8 +28,11 @@ with one number k for each direction, which gathers all the paths that turn abou
 *Why, in the second row.* 3 + 2 with the parity x has the traces 5, 1, 1: the greatest possible along x and the least possible along y and z, all at once. No other of the fourteen has that. *And 4 + 1 is never lowest:* its traces are 5, 3, 3, so its energy lies
 between those of 3 + 2 and of the whole. (`when_three_and_two_is_lowest.py`: the table over random sizes, 3000 for each pattern of signs.)
 
-**So the strong and the weak part come out as 3 and 2 as soon as the three directions of the closed space do not agree on the sign.** Not a reason for a parity, then, but a reason for one direction to be unlike the other two.
+**So the strong and the weak part come out as 3 and 2 as soon as one direction of the closed space has a positive number and the other two a negative one.** Not a reason for a parity, then, but a reason for one direction to be unlike the other two.
 The axis picks the parity, and five being odd does the rest.
+
+*(Corrected the same night, by me. This sentence first said "as soon as the three directions do not agree on the sign". That is too much: with two positive and one negative,
+the third row of the table, SU(5) can stay whole.)*
 
 ## Do they ever disagree?
 
