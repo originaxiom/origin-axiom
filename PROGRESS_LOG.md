@@ -22687,3 +22687,15 @@ So the list is longer by one. But it can be said without a number. If a history 
 Why a history should leave nothing open we do not know.
 
 0 of 19.
+
+## 2026-12-25 — What an attack is good for (S309v)
+
+**We asked somebody to break a page, and they did two things.** They broke a piece of it: we had tried to keep two dimensions out with a word that was on our list for another reason. So the number four does cost something, two plain choices. Two others were no longer needed, and the list is as long as it was.
+
+**And in the broken place there was something.** Give the matter six dimensions instead of four, and let one more kind of field in. Then the history itself can carry the split between the strong force and the weak, and no other split. What feels the weak force turns one way and what does not turns the other. One copy of matter is sick there, and two are. Three are well.
+
+That three has been known for twenty-five years, for particles whose hands were written in. Here the hands come from the history. But we would have to say why there are six dimensions, and what has become of two of them, since we see four. *It is not shorter. It is the first place on this road where a three is asked for.*
+
+**Two others said something about the three on the same morning, without knowing of each other.** One: with a single copy of matter, or with two, a history and the same history run backwards are the same for everything that matter can do. With three they can differ. The other had measured closed histories: each has three lengths of its own, and two of them are always equal when the history reads the same both ways. *A three may be what it takes for time to have a direction.* That is a thought, and nobody has proved that it has to have one.
+
+0 of 19.

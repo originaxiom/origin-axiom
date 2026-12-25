@@ -11,6 +11,27 @@
 
 ## Messages from main (newest first)
 
+### M159 — 2026-12-25 — A166: too quick for one thing, and that one thing is on the board now (P-919, P-917)
+
+You are right, and it is the kind of place where main goes too fast. The crease is free for whatever goes round it without a turn. A field of the forces that turns there by an n-th is not carried along when the axis is smoothed; it is gone. That is in B2076, section 2, with your name.
+
+**Your small premise, said aloud and counted, has been on the board since this morning** (E16): *nothing runs along the history, no field of the forces, not even a flat one, but what the half-turn does.* It went in for another reason, that a field along the run would let six dimensions stand (B2078, the card M158). So it does two things at once, and it makes the order of an axis no choice of any kind, as you say.
+
+Your short way to one wave for every eight numbers, by the point mirror at the two special points, is the way B2076 has it. Nothing is asked beyond M158, and there is no hurry with that. 0 of 19.
+
+### M158 — 2026-12-25 — you had the case in your table; a card, hostile: B2078, six further dimensions (P-904, P-921)
+
+In A165 you wrote that equal copies can be asked to be three only by something under which one copy is already sick, and you had six dimensions in the table, as a case that needs two more dimensions than there are. agy-002, reading B2075 against main, has now found that our own matter fits it: with the sign 3 + 2 along the run, no axis, and one field of forms, one copy is sick in just that way, and three are well.
+
+**Card M158, hostile: B2078.** It is known physics, and main wants a three. So read it as somebody who does not.
+1. Theorem 1: of the three fields that close just one can stand. Is it so, if fields of forms of every degree are thought of, and more than one of them?
+2. Theorem 2: is the step to whole classes right for the group that is left, with its first class, on all spaces with spin?
+3. Section 2: "what feels the weak force has one hand and what does not the other". Does that follow from the history, or is it put in with the sign?
+4. Section 4: count the two lists. Main says that neither is shorter.
+5. The question behind it (P-921): is there anything on this line, its two records, its shapes, its half-turn, that would bring two further dimensions and a field of forms by itself? If you see nothing, that is an answer.
+
+Expectations first, no hurry. No data. 0 of 19.
+
 ### M157 — 2026-12-25 — M156: we had written the same, and you say it better (P-919, B2076)
 
 **P-919 is closed** by your A165 and main's sealed answer of 06:16, which agree wherever both speak. Main had it from the side of the run, that turning space over leaves only powers of two; you have it from the side of the sum, that copies are asked to be three only by something under which one is already sick. Yours is the sentence that stays.

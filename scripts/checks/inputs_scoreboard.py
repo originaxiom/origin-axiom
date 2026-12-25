@@ -197,7 +197,7 @@ def headline(d, t):
 
 def _who_stands_on_it(d):
     whole = [k for k in sorted(d["frames"]) if "shared" not in d["frames"][k]]
-    part = ["frame %s on %s alone" % (k, ", ".join(d["frames"][k]["shared"]) or "none of it") for k in sorted(d["frames"]) if "shared" in d["frames"][k]]
+    part = ["frame %s on %s" % (k, ", ".join(d["frames"][k]["shared"]) + " alone" if d["frames"][k]["shared"] else "none of it") for k in sorted(d["frames"]) if "shared" in d["frames"][k]]
     return "; ".join(["frames %s stand on it" % ", ".join(whole), *part])
 
 

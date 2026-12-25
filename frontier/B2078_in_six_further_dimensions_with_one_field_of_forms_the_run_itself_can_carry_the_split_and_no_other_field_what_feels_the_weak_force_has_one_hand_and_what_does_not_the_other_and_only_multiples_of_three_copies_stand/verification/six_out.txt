@@ -1,0 +1,12 @@
+further dimensions, and what each field along the run leaves
+  D =  2   none: no product | 3 + 2: no product | 4 + 1: free
+  D =  4   none: free | 3 + 2: no product | 4 + 1: a product of 2 invariants
+  D =  6   none: no product | 3 + 2: a product of 2 invariants | 4 + 1: no product
+  D =  8   none: no product | 3 + 2: a product of 2 invariants | 4 + 1: a product of 2 invariants
+  D = 10   none: no product | 3 + 2: a product of 2 invariants | 4 + 1: a product of 2 invariants
+six dimensions, 3 + 2, one copy: 1/3 c2(E2) [2 c1^2 - 3 c2(E3) - c2(E2) - p1/2]: True ; net number of hands: 0
+six dimensions, 4 + 1: the fourth class of the four alone, x2 x3 x4 x5: True
+n copies: n/3 times a product of two whole classes, none of them a multiple; it can be split into two whole ones for n = [3, 6, 9, 12]
+the same from the doublets, 4 in a copy, all of one hand; a multiple of six is asked: [3, 6, 9, 12]
+   3 things, two of them turned: copies a multiple of 12;   5 things, two of them turned: copies a multiple of 3;   7 things, two of them turned: copies a multiple of 3;   9 things, two of them turned: copies a multiple of 3;  11 things, two of them turned: copies a multiple of 3;  13 things, two of them turned: copies a multiple of 3
+hands: Q -1 , L -1 | u 1 , d 1 , e 1 , the neutral one 1

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1774** |
-| words of findings prose | **1,672,796** |
+| research arcs with findings | **1775** |
+| words of findings prose | **1,675,264** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1774** (100.0 %) |
+| arcs carrying an authored verdict | **1775** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1263 |
+| PROVED | 1264 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2077`** (1454 words, 0 locks)  
-“REVIEW 100 ENTERED: ALL TWELVE PLANTED FAULTS CAUGHT, TWO OF THEM ONLY ON A SECOND READING OF THE SAME FOLDER, A THIRTEENTH PLANTED CHANGE THAT WAS NO FAULT AND WAS SEEN TO BE NONE, AND FORTY-FOUR FAULTS IN MAIN'S OWN RECORD CORRECTED: five cold readers of the window 9eab2b95f..90764171f; no theorem falls; most of the faults are a condition left out or a line that was right when it was written, and the law map is where corrections stop; eight items to the builder, one of them a gate for readings that are said to be asked when they are in. 0 of 19.”  
-`B2077_review_100_entered_all_twelve_planted_faults_caught_two_of_them_only_on_a_second_reading_and_forty_four_faults_in_mains_own_record/FINDINGS.md`
+**PROVED — `B2078`** (1601 words, 0 locks)  
+“IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known since Dobrescu and Poppitz, 2001): on a closed odd history with no axis, with one field of forms beside, exactly one of the three fields of SU(5) that can run along it stands, by a consistency condition, the sign of type 3 + 2, which leaves the twelve forces of the Standard Model; the sign gives what feels the weak force the one hand and what does not the other; the anomaly of n copies is n/3 times a product of two whole classes, so that n has to be a multiple of three; it is no shorter than the list for four dimensions, since six dimensions, the field of forms and what becomes of two of the six are put in.”  
+`B2078_in_six_further_dimensions_with_one_field_of_forms_the_run_itself_can_carry_the_split_and_no_other_field_what_feels_the_weak_force_has_one_hand_and_what_does_not_the_other_and_only_multiples_of_three_copies_stand/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

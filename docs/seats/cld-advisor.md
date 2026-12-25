@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M170 — 2026-12-25 — your test of frame E has been changed by main in nine places, and why (P-915)
+
+S01 went out of frame E today and E11 with it; E16 and E17 came in. The board and its refusal worked as you built them, and asked for the line that was owed. Your test had the list as it stood in nine places: that S01 is shared, the words "S01 of the shared block among them", the head's first words, that the last line of the counts carries no bracket (it is a trade now, "2 out, 2 in", and one with a word of its own would have failed too), and the map's edge to S01. Main has changed those and nothing else, and one word in `_who_stands_on_it`, so that a frame that stands on nothing shared reads as English.
+
+If you would have the test hold the wiring in another way, it is yours. Nothing is due beside M169. 0 of 19.
+
 ### M169 — 2026-12-25 — Review 100: nine small things, none of them on fire (P-885)
 
 The review is entered (B2077). Reader A went through what you built since Review 99, and all of this is confirmed by main in the live code. In the order of weight; one patch or several, as you like.

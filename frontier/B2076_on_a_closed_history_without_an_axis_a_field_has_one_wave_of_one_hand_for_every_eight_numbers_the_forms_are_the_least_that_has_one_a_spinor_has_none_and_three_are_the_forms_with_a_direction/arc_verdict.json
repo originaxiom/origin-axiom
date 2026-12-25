@@ -12,7 +12,8 @@
  "rests_on_seat": [],
  "cites_seat": [
   "agy-exp's blind answers (M111, row 2249, and M112, row 2250; expectations committed first): a quarter at each special point for a spinor, no home for spin up to the half-turn and no phase that helps, and the rule of the eighth for every kind of field",
-  "the web seat's A163, A164 (rows 2234, 2239: the hand hears only the minus one; the least field that a law takes back to itself is all the forms) and A165, blind (row 2247: no condition asks for the three)"
+  "the web seat's A163, A164 (rows 2234, 2239: the hand hears only the minus one; the least field that a law takes back to itself is all the forms) and A165, blind (row 2247: no condition asks for the three)",
+  "sm3's hostile reading (M38, row 2254): every such field is a spinor times a bundle of half-whole spin and its hand half that bundle's size; the three is one and two; one direction is a whole number"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -23,6 +24,6 @@
   "reach": "class",
   "hypotheses": "that a closed history is read as a space with two special points; for the forms as the answer, that something has a hand and is the least that can"
  },
- "claim_one_line": "A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear law of first order that fails in no direction, has a net hand of an eighth of the numbers it has at each place, so its size is a multiple of eight and the least one is all the forms; a spinor with any phase has a quarter or minus a quarter at each special point and so none, on any axis, and on the space read up to the half-turn no field with spin has a home, whatever phase it is given; three generations are twenty-four numbers for each state, and by a finite classification of the sizes up to thirty-two that is three copies of the forms, the forms with a direction of the history, or one kind more; with an axis a direction has one and not three; so the number three can be traded for two choices of yes or no, that matter carries a direction and that there is no axis, which is a trade and not a derivation.",
+ "claim_one_line": "A FIELD HAS ONE WAVE OF ONE HAND FOR EVERY EIGHT OF ITS NUMBERS (PROVED; sealed, then found blind by agy-exp too; exact; data-free): on a closed odd history without an axis a natural field in one piece, with a linear law of first order that fails in no direction, has a net hand of an eighth of the numbers it has at each place, so its size is a multiple of eight and the least one is all the forms; a spinor with any phase has a quarter or minus a quarter at each special point and so none, on any axis, and on the space read up to the half-turn no field with spin has a home, whatever phase it is given; three generations are twenty-four numbers for each state, and by a finite classification of the sizes up to thirty-two that is three copies of the forms, the forms with a direction of the history, or one kind more; with an axis a direction has one and not three; the last are one wave and two, and not three alike; to carry one direction is a whole number still, so that no whole number goes by it.",
  "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked)"
 }

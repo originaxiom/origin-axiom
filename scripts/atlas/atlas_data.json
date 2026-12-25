@@ -20038,7 +20038,7 @@
    "refs": [
     "S01"
    ],
-   "obstacle": "particle_dict",
+   "obstacle": "gauge_dict",
    "obstacle_conf": 3,
    "status": "banked",
    "domain": "topology"
@@ -20046,6 +20046,7 @@
   "B2076": {
    "slug": "on a closed history without an axis a field has one wave of one hand for every eight numbers the forms are the least that has one a spinor has none and three are the forms with a direction",
    "motifs": [
+    "coupling",
     "z3_generation",
     "amphichiral_cp",
     "wrt_quantum"
@@ -20057,7 +20058,7 @@
    "obstacle": "particle_dict",
    "obstacle_conf": 3,
    "status": "banked",
-   "domain": "arithmetic"
+   "domain": "physics"
   },
   "B2077": {
    "slug": "review 100 entered all twelve planted faults caught two of them only on a second reading and forty four faults in mains own record",
@@ -20075,6 +20076,17 @@
    "obstacle_conf": 2,
    "status": "banked",
    "domain": "topology"
+  },
+  "B2078": {
+   "slug": "in six further dimensions with one field of forms the run itself can carry the split and no other field what feels the weak force has one hand and what does not the other and only multiples of three copies stand",
+   "motifs": [
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B207": {
    "slug": "golden breaking and scale",

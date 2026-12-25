@@ -1,5 +1,15 @@
 # Changelog
 
+## S309v B2075 READ HOSTILELY (M142); SIX FURTHER DIMENSIONS (B2078); TWO OUT AND TWO IN ON THE BOARD (P-904, P-910, P-917, P-919, P-921) (2026-12-25)
+
+- **B2075** stands in its theorems (agy-002, M142, row 2252). Three sentences are taken back: that the word spin shuts out two dimensions for nothing, that no field of forms can save six, and that the four goes for nothing. **The board:** out S01 (flat fields) and E11 (something charged stands), in E16 (nothing runs along the history) and E17 (nothing else is there); sixteen choices and one number, a trade.
+- **B2078** (PROVED given what is put in): in six further dimensions, on a history closed without an axis and with one field of forms beside, exactly one of the three fields that can run along the five stands, the split 3 + 2; it gives what feels the weak force one hand and what does not the other; n copies stand only if three divides n. The factor is agy-002's, the physics Dobrescu and Poppitz's (2001). No shorter than the list for four dimensions. P-921 opened; hostile card M158 (the web seat).
+- **B2076** read hostilely (sm3, M38, row 2254): the theorems stand; the three is one wave and two; that matter carries one direction is a whole number still, so nothing goes off the list by it. **P-920** read hostilely (agy-002, M143, row 2253): one choice, with three things beside it.
+- **What a three would be for** (the SM seat, at the author's question, row 2256): the least number of copies with which a history can be told from its reverse. **Three fixed lengths** (the closed line's K7, row 2257, P-916) on nine closed histories, all made again by main; two are equal whenever the history is its own reverse. Notes M41, M107, M3 (the closed line), M145.
+- The error ledger has the word that was asked to do a second job. The builder's test of frame E follows the list (M170). Notes M144 (agy-002, a short count), M40 (sm3).
+- **Main's thought on histories as copies** (sealed 10:12): every fact found blind by agy-exp (M114, row 2260), and no three from it: a count that treats repetitions and splittings alike gives five or two. **sm3** (row 2259, P-922): if matter carries a direction, two of its waves are not constant on a curved history, and five ticks have a pure number of their own, 1.0136; to be made again by main. **sm2's M35** (row 2258) agrees with M142; P-917 closed. Notes M37 (sm2), M115.
+- Six pins moved.
+
 ## S309u WHICH HISTORY: ONE MORE ON THE LIST (P-920; B2075, SECTION 4a; FRAME E, E15) (2026-12-25)
 
 - **P-920 opened, and counted:** the list of frame E is for every closed odd history, each with the group of its own level; for SU(5) the history has to be one of the five of level five (B2067). That was never on the list. E15 now: sixteen choices and one whole number.

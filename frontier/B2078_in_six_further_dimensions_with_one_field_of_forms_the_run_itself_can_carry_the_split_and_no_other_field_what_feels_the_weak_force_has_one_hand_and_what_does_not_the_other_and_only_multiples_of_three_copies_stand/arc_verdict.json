@@ -1,0 +1,27 @@
+{
+ "id": "B2078",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2071",
+  "B2075"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002's hostile reading of B2075 (M142, row 2252): in six dimensions with the sign 3 + 2 along the run the anomaly is one product, so that one field of forms takes it away",
+  "the web seat's A165 (row 2247), which had named six dimensions among the cases where a three is asked for"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "closed odd histories with no axis; matter the forms with the even half of the exterior algebra of the five; SU(5) gauged; six further dimensions; one field of forms",
+  "object": "which field along the run can stand, which hand each state has, and how many copies",
+  "reach": "class",
+  "hypotheses": "B2071's premises; no axis; that there are six further dimensions, and one field of forms with whole charges beside; flat fields along the run"
+ },
+ "claim_one_line": "IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known since Dobrescu and Poppitz, 2001): on a closed odd history with no axis, with one field of forms beside, exactly one of the three fields of SU(5) that can run along it stands, by a consistency condition, the sign of type 3 + 2, which leaves the twelve forces of the Standard Model; the sign gives what feels the weak force the one hand and what does not the other; the anomaly of n copies is n/3 times a product of two whole classes, so that n has to be a multiple of three; it is no shorter than the list for four dimensions, since six dimensions, the field of forms and what becomes of two of the six are put in.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked)"
+}

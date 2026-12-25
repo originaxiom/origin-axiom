@@ -12,7 +12,8 @@
  "cites_seat": [
   "agy-exp's blind answer (M109, row 2241; expectations committed first): the same rule for every number of things and of dimensions, the proof given here, and what a further field could do",
   "agy-002's hostile reading of the SM seat's one algebra (M139, row 2242): the same field and equation, and no choice saved",
-  "the SM seat, whose sentence section 5 is (row 2236)"
+  "the SM seat, whose sentence section 5 is (row 2236)",
+  "agy-002's hostile reading (M142, row 2252): the theorems stand; the word spin does no second job for nothing; with the sign 3 + 2 along the run one field of forms saves six dimensions"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -21,8 +22,8 @@
   "frame": "matter the even half of the exterior algebra of N things, every state with one and the same hand in D further dimensions, the group SU(N) of the things gauged, nothing else there",
   "object": "for which N and D it is free of anomalies, large N and D included; what one further field of forms could save; what this takes off B2071's list",
   "reach": "class",
-  "hypotheses": "that there are further dimensions with a hand; that the hand is the same for all states, or, with any field along the five, that matter has a spin in the further dimensions (section 1a); that no further field is there"
+  "hypotheses": "that there are further dimensions with a hand; that the hand is the same for all states, that is, that no field runs along the five; that no further field is there"
  },
- "claim_one_line": "THE FOUR COMES WITH THE FIVE (PROVED given the rest of B2071's list and that nothing else is there; sealed, then found blind by agy-exp too; exact; data-free): the even half of the exterior algebra of N things, every state with one and the same hand in D further dimensions and SU(N) gauged, is free of anomalies never for D = 2, 6, 10 and so on, always for D = 4, 8, 12 and so on if N is even, and for odd N from three on just when D is at most 2 N - 6; so five things have one number of dimensions, by this consistency condition, and it is four, also with only the forces left that cannot tell the half-turn; if a field may run along the five as well, two dimensions stand beside the four, and what shuts two out is that matter has a spin there, which was on the list; one further field of forms could save twelve, sixteen and so on, and eight with those forces; of the two whole numbers on the list one is left, the three, beside fourteen choices, or fifteen for whoever charges that nothing else is there; the SM seat's one sentence for the same matter saves nothing by a strict count.",
+ "claim_one_line": "THE FOUR COMES WITH THE FIVE (PROVED given the rest of B2071's list and that nothing else is there; sealed, then found blind by agy-exp too; exact; data-free): the even half of the exterior algebra of N things, every state with one and the same hand in D further dimensions and SU(N) gauged, is free of anomalies never for D = 2, 6, 10 and so on, always for D = 4, 8, 12 and so on if N is even, and for odd N from three on just when D is at most 2 N - 6; so five things have one number of dimensions, by this consistency condition, and it is four, also with only the forces left that cannot tell the half-turn; if a field may run along the five as well, two dimensions stand beside the four, and with a field of forms six and more, so that nothing runs along the history and nothing else is there are two choices, for which the number goes; one further field of forms could save twelve, sixteen and so on, and eight with those forces; of the two whole numbers on the list one is left, the three, beside fourteen choices, or fifteen for whoever charges that nothing else is there; the SM seat's one sentence for the same matter saves nothing by a strict count.",
  "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked)"
 }

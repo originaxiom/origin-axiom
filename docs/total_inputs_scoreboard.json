@@ -1498,9 +1498,7 @@
    "held_out": [],
    "graded_input": [],
    "no_frame": [],
-   "shared": [
-    "S01"
-   ],
+   "shared": [],
    "joints": [
     {
      "id": "E01",
@@ -1553,7 +1551,7 @@
      "type": "CHOSEN",
      "basis": "B2071 (section 3, row 4), B2074 (section 5)",
      "feeds": [],
-     "register": "P-917 (done: how many is no longer put in, B2075; that it is a spin shuts two out, section 1a there)",
+     "register": "P-917 (done: how many is no longer put in, for E16 and E17; B2075)",
      "same_as": ""
     },
     {
@@ -1593,15 +1591,6 @@
      "same_as": ""
     },
     {
-     "id": "E11",
-     "name": "something charged stands",
-     "type": "CHOSEN",
-     "basis": "B2071 (section 3, row 7), B2074 (section 5)",
-     "feeds": [],
-     "register": "",
-     "same_as": ""
-    },
-    {
      "id": "E12",
      "name": "a history is read up to the half-turn",
      "type": "CHOSEN",
@@ -1635,6 +1624,24 @@
      "basis": "B2075 (section 4a), B2067 (section 3)",
      "feeds": [],
      "register": "P-920",
+     "same_as": ""
+    },
+    {
+     "id": "E16",
+     "name": "nothing runs along the history: no field of the forces stands on it, not even a flat one, but what the half-turn does",
+     "type": "CHOSEN",
+     "basis": "B2075 (sections 1a, 4), B2071 (section 2)",
+     "feeds": [],
+     "register": "P-917",
+     "same_as": ""
+    },
+    {
+     "id": "E17",
+     "name": "nothing else is there: no further field, of matter or of forms",
+     "type": "CHOSEN",
+     "basis": "B2075 (sections 3, 4), B2078",
+     "feeds": [],
+     "register": "P-917, P-921",
      "same_as": ""
     }
    ],
@@ -1712,10 +1719,24 @@
       "E15": "the history is one on which what stands leaves exactly one number of further dimensions (its level is then five, and that number four)"
      },
      "out": []
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 16,
+     "numbers": 1,
+     "basis": "B2075, section 4 (agy-002's M142): the four had gone for nothing, and it goes for two; where nothing runs along the history its fields are flat and every state stands",
+     "in": {
+      "E16": "nothing runs along the history: no field of the forces stands on it, not even a flat one, but what the half-turn does",
+      "E17": "nothing else is there: no further field, of matter or of forms"
+     },
+     "out": [
+      "S01",
+      "E11"
+     ]
     }
    ],
    "status": "claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change",
-   "head": "Nothing else is there: no further field (B2075, section 3). It is no entry, since every frame has it; agy-exp would charge it. Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own."
+   "head": "Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own."
   }
  }
 }

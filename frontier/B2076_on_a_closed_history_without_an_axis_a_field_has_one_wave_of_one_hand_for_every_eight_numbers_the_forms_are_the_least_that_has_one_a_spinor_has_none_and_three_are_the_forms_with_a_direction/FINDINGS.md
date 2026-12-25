@@ -1,7 +1,7 @@
 # B2076 — On a closed odd history without an axis a field has as many waves of one hand as an eighth of its numbers: the forms are the least field that has one, a spinor by itself has none, and three generations are twenty-four numbers, which the forms with a direction have
 
 **Verdict: PROVED** for its statements (exact; by hand, and by machine; data-free). Main sealed them on 2026-12-25 at 06:42 and 07:00 (SHA-256 053e3a7af210c7d4c0755f35b097a612f09436ba02428440423231b3d7e4686f and d5c61bf4058bbd6d55de7ffe0139c5d56041d62611dfc9809dc49e2173b1d751, `verification/sealed/`), and agy-exp found them blind
-(M111 and M112, harvest rows 2249 and 2250; its expectations committed first): the same rule, the same list, the same on the axis and on spin. *In one point it was right and the seal was not (section 4).* A hostile reading of the page is asked (M38 to sm3). The questions of P-904 and P-906. No run is picked. **0 of 19.**
+(M111 and M112, harvest rows 2249 and 2250; its expectations committed first): the same rule, the same list, the same on the axis and on spin. *In one point it was right and the seal was not (section 4).* **Read hostilely by sm3** (M38, harvest row 2254; its expectations first): the theorems stand. *The three of section 6 is one and two, and not three alike; and the trade of section 8 takes no whole number off the list.* Both are mended at their places. The questions of P-904 and P-906. No run is picked. **0 of 19.**
 
 ![Every field that has a law, by its size and its hand](figures/an-eighth.svg)
 
@@ -25,7 +25,7 @@ This line says that matter is the forms on a closed history (B2071), and has no 
 
 **Theorem 1. On a closed odd history without an axis the net hand of a natural field in one piece is, up to a sign, the number of its numbers divided by eight.** (*In one piece:* the law does not leave two parts that know nothing of each other. Parts add up, each with its own sign.) *Proof.* There are two special points, and the run's T is x to -x at each. The law is of first order, so it turns its sign round under x to -x; in one piece, therefore, x to -x is one sign on the whole left half and the other on the whole right half. With d numbers in each half a special point gives (d + d) divided by 2 and by det(1 - (-1)) = 8, and the two together give d/4. With 2 d numbers in all that is an eighth. QED
 
-**So every such field has a hand; its size is a multiple of eight; and the least one has eight numbers, and is all the forms.** (A164 has the last by another way.) All kinds up to size 32, by machine as well (`verification/hand_and_size.py`):
+**So every such field has a hand; its size is a multiple of eight; and the least one has eight numbers, and is all the forms.** (A164 has the last by another way.) *What these fields are, sm3: every one of them is a spinor times a bundle R made of the space's own turns, R with a half-whole spin, and its hand is half the size of R. The pair (l, l + 1) is R of spin l + 1/2, and the forms are the least, spin 1/2.* All kinds up to size 32, by machine as well (`verification/hand_and_size.py`):
 
 | numbers | hand | the kinds, by the l of their pieces (2 l + 1 numbers each) |
 |---|---|---|
@@ -39,7 +39,7 @@ This line says that matter is the forms on a closed history (B2071), and has no 
 
 ## 2. With an axis
 
-**An axis is a crease.** Closed with an axis of order n a history is the same space as closed without one, with the angle round one closed line cut down to an n-th of a full turn. Forms do not feel it, since an Euler number does not hear how a space is creased, and so they have one wave for every axis (B2071). A field with a direction does feel it: a direction is turned on the way round.
+**An axis is a crease.** Closed with an axis of order n a history is the same space as closed without one, with the angle round one closed line cut down to an n-th of a full turn. *(So for all that goes round the axis without a turn. A field of the forces may turn there by an n-th; to smooth the axis away is to take such a field out, and not to carry it along, says the web seat, A166. That nothing of the kind stands is on the board, E16.)* Forms do not feel it, since an Euler number does not hear how a space is creased, and so they have one wave for every axis (B2071). A field with a direction does feel it: a direction is turned on the way round.
 
 **Theorem 2. With an axis of order n the kind (l, l + 1) has a hand of as many as there are numbers j among l, l - 2, ..., -l that n divides; for even n such a j counts with the sign of (-1)^(j/n).** *Proof.* The odd powers of T are mirror turns about the axis at the special point; the sum over them of the traces, divided by det(1 - T^k), comes down to the mean of the turns' numbers e^(i j f). QED (`verification/with_an_axis.py`.)
 
@@ -64,7 +64,7 @@ A spinor with its mirror picture has four numbers, and an eighth of four is a ha
 
 The half-turn h turns the closed space by half a turn round each strand of its braid (B2074), and h h = 1. A number that comes back only after two full turns is multiplied by -1 when a half-turn is done twice. **So no field with spin lives on that space by itself.** Numbers that come back after one full turn need nothing.
 
-**And no phase helps** (agy-exp, M111; main's sealed note had said that a quarter of a turn put in by hand would do, and was wrong). The run takes the three strands to one another, and since three is odd one of them has an odd period. Going round it once the run turns space over and keeps the strand's direction, so it mirrors the plane across it, and a turn to the left becomes a turn to the right. On spin a half-turn to the left and one to the right are each other's negative; a phase knows no left and right (`verification/minus_the_run.py`). *What does help is the doublet again, and then it is the forms.*
+**And no phase helps** (agy-exp, M111; main's sealed note had said that a quarter of a turn put in by hand would do, and was wrong). The run takes the three strands to one another, and since three is odd one of them has an odd period. Going round it once the run turns space over and keeps the strand's direction, so it mirrors the plane across it, and a turn to the left becomes a turn to the right. On spin a half-turn to the left and one to the right are each other's negative; a phase knows no left and right (`verification/minus_the_run.py`). *What does help is the doublet again, and then it is the forms.* *(sm3: there is a second doublet that gives spin a home, on which the half-turn is i and -i and the run exchanges the two. It has no hand. So: no home with a hand, but the forms' doublet.)*
 
 ## 5. Why forms
 
@@ -72,13 +72,13 @@ The half-turn h turns the closed space by half a turn round each strand of its b
 
 ## 6. Three
 
-**Three generations are twenty-four numbers for each state of the five.** Two of the three kinds of that size are not three copies of something. One of them is easy to say: *the forms with a direction of the history.* On every closed odd history without an axis it has three waves more of the one hand than of the other, and nobody has put a three in.
+**Three generations are twenty-four numbers for each state of the five.** Two of the three kinds of that size are not three copies of something. One of them is easy to say: *the forms with a direction of the history.* On every closed odd history without an axis it has three waves more of the one hand than of the other, and nobody has put a three in. *(But the dimension of the history's space, sm3: k directions would give 3 to the k, and that it is one is put in. And the three are not three alike. The space's own way to carry a direction keeps two parts apart, the forms once more, with one wave, and the kind (1, 2), with two; the law never mixes them. The one is the measure of distance itself, the same at every place on every history. The two others are the first waves on this line that could be of another shape on another history.)*
 
 On the two flat histories one can see them. On three ticks, of the 24 constant forms with a direction just three stand: the first direction with the first difference, the second with the second, the third with the third. They are the three edges of the box, whose lengths are free (B2068). On the tick, whose box is a cube with one length, one stands: the three of them together.
 
 ## 7. No condition asks for it
 
-*Could the three be wanted by the theory itself, so that nothing need be put in?* Main had sealed an answer (06:16, `verification/sealed/`), and the web seat gave its own blind (A165, harvest row 2247): **no condition of the quantum theory, small or large, asks equal copies of this matter to be three.** In four dimensions conditions add up over copies, and one copy is healthy. On the history's own dimensions the run turns space over, and then only conditions with powers of two can be left. The web seat leaves one place open, an axis of an order that three divides; there main's answer is that forms do not feel the crease, so it can be smoothed away.
+*Could the three be wanted by the theory itself, so that nothing need be put in?* Main had sealed an answer (06:16, `verification/sealed/`), and the web seat gave its own blind (A165, harvest row 2247): **no condition of the quantum theory, small or large, asks equal copies of this matter to be three.** In four dimensions conditions add up over copies, and one copy is healthy. On the history's own dimensions the run turns space over, and then only conditions with powers of two can be left. The web seat leaves one place open, an axis of an order that three divides; there main's answer is that forms do not feel the crease, so it can be smoothed away. *(It stands as long as no field of the forces turns round the axis, the web seat, A166; and on the board none does.)*
 *What the web seat keeps of it: "a three that counts places is not yet a three that counts hands."*
 
 ## 8. What it does to the list
@@ -88,6 +88,8 @@ On the two flat histories one can see them. On three ticks, of the 24 constant f
 There is a second thing to pay. For the forms the axis did not matter, and for a direction it does: there must be none. Main holds that this puts nothing in. An axis is a crease, a crease costs a source, and *nothing else is there* stands at the head of the list. Who charges it comes to one choice more, and on the board it is charged.
 
 So it would be sixteen choices and no whole number, where there are fifteen and one (that the fields are flat is counted among them, S01). *(Later the same day one more was counted in, which history it is, E15: sixteen and one, and the trade would leave seventeen and none.)* agy-exp counts it the same, blind (M112): the three would go, for one choice more than "there are three copies" had cost; and it names a third price, that the law of a field with a direction is not the only one of its kind, as d + d* is, and that the count is only a net one. *Nothing is changed on the board before the page has been read hostilely.*
+
+**It has been read, and nothing is changed** (sm3, M38). "One direction" is a whole number still, one out of none, one, two and on, as section 9 had feared; and "no axis" costs a choice, since the strands of B2074 are creases as well and are let stand. So the trade would be one choice dearer and would leave a whole number, a smaller one. *What is gained is not in the count: the three is tied to the dimension of space, and the three waves are no longer copies.*
 
 ## 9. What stands against it
 
