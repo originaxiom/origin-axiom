@@ -1,0 +1,4 @@
+the tick: rows up to index 36: 20 in the tables, 20 in the second program; all seven numbers the same in every row: True
+the tick: summed over these rows (all, reversing, 0, 2, 4, 8, six): [109, 90, 26, 9, 47, 8, 0]
+three ticks: rows up to index 24: 24 in the tables, 24 in the second program; all seven numbers the same in every row: True
+three ticks: summed over these rows (all, reversing, 0, 2, 4, 8, six): [834, 704, 246, 49, 282, 127, 0]

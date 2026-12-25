@@ -1,0 +1,6 @@
+planted error: the relation T^(2n) = 1 left out of every group
+lines of decisive.py that do not hold with it: 16 of 23
+   DECISIVE: F      turn a third   n=3 |G|=24 Gamma^ab = Z                4 bundles, all representations: True; dim H^1 not zero: W0=1 V=1; the two route
+   DECISIVE: LF     turn a quarter n=2 |G|=8  Gamma^ab = Z + Z/2          8 bundles, all representations: True; dim H^1 not zero: W0=1 chi(1,1)-=1 V=1 Sx
+   DECISIVE: LLF    turn a third   n=3 |G|=24 Gamma^ab = Z + Z/3          4 bundles, all representations: True; dim H^1 not zero: W0=1 V=1; the two route
+CONTROL FAILS: as it must, without T^(2n) = 1 the filed table is not found again

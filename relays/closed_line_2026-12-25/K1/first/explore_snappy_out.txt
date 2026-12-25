@@ -1,0 +1,8 @@
+n: volume of the three-sphere with the figure-eight knot as an axis of order n; SnapPy's kind of solution; finite part of the first homology of the n-fold cyclic cover of the complement
+n = 2 (k =  4): below 1e-9; unrecognized solution type; Z/5
+n = 3 (k =  6): below 1e-9; unrecognized solution type; Z/4 + Z/4
+n = 4 (k =  8): 0.507471; contains negatively oriented tetrahedra; Z/3 + Z/15
+n = 5 (k = 10): 0.937207; all tetrahedra positively oriented; Z/11 + Z/11
+n = 6 (k = 12): 1.221287; all tetrahedra positively oriented; Z/8 + Z/40
+n = 7 (k = 14): 1.411755; all tetrahedra positively oriented; Z/29 + Z/29
+n = 8 (k = 16): 1.543863; all tetrahedra positively oriented; Z/21 + Z/105

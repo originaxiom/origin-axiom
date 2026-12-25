@@ -1,0 +1,567 @@
+K3, the second computation: dim H^1(Gamma(run, n); W) by transfer and Reidemeister-Schreier, no Fox calculus.
+Conventions: L: a -> a, b -> b a.  P: a <-> b.  F = L P.  psi: x, y = a, b; for each letter: x, y = subst(x), subst(y).
+The lifts of the moves at the common point a -> i, b -> j carry it: True
+
+run F   (letters LP)
+  psi(a) = b,  psi(b) = a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 1: the cube is turned by a third;  C = [[0, 0, 1], [1, 0, 0], [0, 1, 0]]
+  least axis n = 3;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^6 = 1 >
+  Gamma^ab = Z/6
+  kept parities (p, q), for the word and each of its rotations: F: none
+  the finite image G of g -> (S(g), e(g)): order 24; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^6 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 3) (2, 3, 1) (2, 1, 0) (2, 3, 2) (3, 4, 1) (6, 4, 0)
+    W0          = sum c_H 1_H^G with c = (-1/4, 1/4, -1/4, 1/4, 0, 1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (1)(0) = 0
+    We          = sum c_H 1_H^G with c = (-1/4, 1/4, 1/4, -1/4, 1, -1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (1/4)(0) + (-1/4)(2) + (1)(1) + (-1)(0) = 0
+    V           = sum c_H 1_H^G with c = (1/4, -1/4, -1/4, 1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (0)(0) = 1
+    S           = sum c_H 1_H^G with c = (1/4, -1/4, 1/4, -1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (1/4)(0) + (-1/4)(2) + (0)(1) + (0)(0) = 0
+  route 2, theta on the 24 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 3) x 1 (3, -1, -3) x 1 (0, +1, 0) x 8 (0, -1, 0) x 8 (-1, +1, -1) x 3 (-1, -1, 1) x 3
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z + Z                    b1 = 3   3
+     2  3  True   Z + Z/2 + Z/2                b1 = 1   1
+     2  1  True   Z/2 + Z/2 + Z/2 + Z/2        b1 = 0   0
+     2  3  True   Z + Z + Z/2                  b1 = 2   2
+     3  4  True   Z + Z/3                      b1 = 1   1
+     4  1  False  Z/4 + Z/4                    b1 = 0   0
+     4  3  False  Z/2 + Z/2 + Z/4              b1 = 0   0
+     4  3  False  Z + Z/2 + Z/2                b1 = 1   1
+     6  4  True   Z/2 + Z/6                    b1 = 0   0
+     8  1  False  Z/2 + Z/2 + Z/2              b1 = 0   0
+    12  1  False  Z/3                          b1 = 0   0
+    24  1  False  Z/6                          b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/3
+  the kernel of Gamma -> G (index 24): abelianisation Z + Z + Z
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LF   (letters LLP)
+  psi(a) = b,  psi(b) = a b b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 2: the cube is turned by a quarter;  C = [[0, -1, 0], [1, 0, 0], [0, 0, 1]]
+  least axis n = 2;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^4 = 1 >
+  Gamma^ab = Z/2 + Z/4
+  kept parities (p, q), for the word and each of its rotations: LF: (1,1); FL: (1,0)
+  the finite image G of g -> (S(g), e(g)): order 8; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^4 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,1)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,1)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+    Vxchi(1,1)  3   True True True   True   H^0 0; 0   H^1 0; 0
+    Sxchi(1,1)  3   True True True   True   H^0 1; 1   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 1) (2, 2, 0) (2, 1, 1) (2, 2, 1) (4, 1, 0)
+    W0          = sum c_H 1_H^G with c = (-1/2, 1/2, 0, 1/2, 1/2):  dim H^1 = (-1/2)(1) + (1/2)(0) + (0)(1) + (1/2)(1) + (1/2)(0) = 0
+    We          = sum c_H 1_H^G with c = (0, 1/2, 1/2, -1/2, -1/2):  dim H^1 = (0)(1) + (1/2)(0) + (1/2)(1) + (-1/2)(1) + (-1/2)(0) = 0
+    chi(1,1)+   = sum c_H 1_H^G with c = (1/2, -1/2, 0, -1/2, 1/2):  dim H^1 = (1/2)(1) + (-1/2)(0) + (0)(1) + (-1/2)(1) + (1/2)(0) = 0
+    chi(1,1)-   = sum c_H 1_H^G with c = (0, -1/2, 1/2, 1/2, -1/2):  dim H^1 = (0)(1) + (-1/2)(0) + (1/2)(1) + (1/2)(1) + (-1/2)(0) = 1
+    V           = sum c_H 1_H^G with c = (1/2, -1/2, 0, 1/2, -1/2):  dim H^1 = (1/2)(1) + (-1/2)(0) + (0)(1) + (1/2)(1) + (-1/2)(0) = 1
+    S           = sum c_H 1_H^G with c = (1, -1/2, -1/2, -1/2, 1/2):  dim H^1 = (1)(1) + (-1/2)(0) + (-1/2)(1) + (-1/2)(1) + (1/2)(0) = 0
+    Vxchi(1,1)  = sum c_H 1_H^G with c = (1/2, 1/2, 0, -1/2, -1/2):  dim H^1 = (1/2)(1) + (1/2)(0) + (0)(1) + (-1/2)(1) + (-1/2)(0) = 0
+    Sxchi(1,1)  = sum c_H 1_H^G with c = (0, 1/2, -1/2, 1/2, 1/2):  dim H^1 = (0)(1) + (1/2)(0) + (-1/2)(1) + (1/2)(1) + (1/2)(0) = 0
+  route 2, theta on the 8 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 1) x 1 (1, -1, -1) x 2 (-1, +1, 1) x 1 (-1, +1, -1) x 2 (-1, -1, 1) x 2
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z/2 + Z/2                b1 = 1   1
+     2  2  True   Z/4 + Z/4                    b1 = 0   0
+     2  1  True   Z + Z/2 + Z/2                b1 = 1   1
+     2  2  True   Z + Z/2                      b1 = 1   1
+     4  1  False  Z/2 + Z/2 + Z/2              b1 = 0   0
+     4  1  True   Z/4 + Z/4                    b1 = 0   0
+     4  1  False  Z + Z/2                      b1 = 1   1
+     8  1  False  Z/2 + Z/4                    b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/2 + Z/2 + Z/2
+  the kernel of Gamma -> G (index 8): abelianisation Z + Z/2 + Z/2
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    (iii) the sign 3 + 2 on chi(1,1), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)+) = 0
+    (iii) the sign 3 + 2 on chi(1,1), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)-) = 12
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LLF   (letters LLLP)
+  psi(a) = b,  psi(b) = a b b b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 1: the cube is turned by a third;  C = [[0, 0, -1], [1, 0, 0], [0, -1, 0]]
+  least axis n = 3;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^6 = 1 >
+  Gamma^ab = Z/3 + Z/6
+  kept parities (p, q), for the word and each of its rotations: LLF: none; LFL: none; FLL: none
+  the finite image G of g -> (S(g), e(g)): order 24; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^6 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 3) (2, 3, 1) (2, 1, 0) (2, 3, 2) (3, 4, 1) (6, 4, 0)
+    W0          = sum c_H 1_H^G with c = (-1/4, 1/4, -1/4, 1/4, 0, 1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (1)(0) = 0
+    We          = sum c_H 1_H^G with c = (-1/4, 1/4, 1/4, -1/4, 1, -1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (1/4)(0) + (-1/4)(2) + (1)(1) + (-1)(0) = 0
+    V           = sum c_H 1_H^G with c = (1/4, -1/4, -1/4, 1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (0)(0) = 1
+    S           = sum c_H 1_H^G with c = (1/4, -1/4, 1/4, -1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (1/4)(0) + (-1/4)(2) + (0)(1) + (0)(0) = 0
+  route 2, theta on the 24 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 3) x 1 (3, -1, -3) x 1 (0, +1, 0) x 8 (0, -1, 0) x 8 (-1, +1, -1) x 3 (-1, -1, 1) x 3
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z + Z + Z/9 + Z/9        b1 = 3   3
+     2  3  True   Z + Z/18 + Z/18              b1 = 1   1
+     2  1  True   Z/2 + Z/2 + Z/2 + Z/18       b1 = 0   0
+     2  3  True   Z + Z + Z/18                 b1 = 2   2
+     3  4  True   Z + Z/3 + Z/3 + Z/3          b1 = 1   1
+     4  1  False  Z/36 + Z/36                  b1 = 0   0
+     4  3  False  Z/2 + Z/2 + Z/36             b1 = 0   0
+     4  3  False  Z + Z/2 + Z/18               b1 = 1   1
+     6  4  True   Z/6 + Z/6                    b1 = 0   0
+     8  1  False  Z/2 + Z/2 + Z/18             b1 = 0   0
+    12  1  False  Z/3 + Z/3 + Z/3              b1 = 0   0
+    24  1  False  Z/3 + Z/6                    b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/3 + Z/3 + Z/3
+  the kernel of Gamma -> G (index 24): abelianisation Z + Z + Z + Z/9 + Z/9
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run FFF   (letters LPLPLP)
+  psi(a) = b a b,  psi(b) = a b b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left; the first letter's lift on the left
+  |tr U|^2 = 4: the cube is turned by nothing;  C = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+  least axis n = 1;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^2 = 1 >
+  Gamma^ab = Z/2 + Z/2 + Z/2
+  kept parities (p, q), for the word and each of its rotations: FFF: (0,1) (1,0) (1,1); FFF: (0,1) (1,0) (1,1); FFF: (0,1) (1,0) (1,1)
+  the finite image G of g -> (S(g), e(g)): order 8; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^2 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(0,1)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(0,1)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    chi(1,0)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,0)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    chi(1,1)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,1)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    V           3   True True True   True   H^0 0; 0   H^1 3; 3
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+    Vxchi(0,1)  3   True True True   True   H^0 0; 0   H^1 2; 2
+    Sxchi(0,1)  3   True True True   True   H^0 1; 1   H^1 0; 0
+    Vxchi(1,0)  3   True True True   True   H^0 0; 0   H^1 2; 2
+    Sxchi(1,0)  3   True True True   True   H^0 1; 1   H^1 0; 0
+    Vxchi(1,1)  3   True True True   True   H^0 0; 0   H^1 2; 2
+    Sxchi(1,1)  3   True True True   True   H^0 1; 1   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 3) (2, 1, 1) (2, 1, 1) (2, 1, 0) (2, 1, 1) (2, 1, 2) (2, 1, 2) (2, 1, 2)
+    W0          = sum c_H 1_H^G with c = (-3/4, 1/4, 1/4, 1/4, 1/4, 1/4, 1/4, 1/4):  dim H^1 = (-3/4)(3) + (1/4)(1) + (1/4)(1) + (1/4)(0) + (1/4)(1) + (1/4)(2) + (1/4)(2) + (1/4)(2) = 0
+    We          = sum c_H 1_H^G with c = (1/4, 1/4, 1/4, -1/4, 1/4, -1/4, -1/4, -1/4):  dim H^1 = (1/4)(3) + (1/4)(1) + (1/4)(1) + (-1/4)(0) + (1/4)(1) + (-1/4)(2) + (-1/4)(2) + (-1/4)(2) = 0
+    chi(0,1)+   = sum c_H 1_H^G with c = (1/4, 1/4, -1/4, 1/4, -1/4, 1/4, -1/4, -1/4):  dim H^1 = (1/4)(3) + (1/4)(1) + (-1/4)(1) + (1/4)(0) + (-1/4)(1) + (1/4)(2) + (-1/4)(2) + (-1/4)(2) = 0
+    chi(0,1)-   = sum c_H 1_H^G with c = (1/4, 1/4, -1/4, -1/4, -1/4, -1/4, 1/4, 1/4):  dim H^1 = (1/4)(3) + (1/4)(1) + (-1/4)(1) + (-1/4)(0) + (-1/4)(1) + (-1/4)(2) + (1/4)(2) + (1/4)(2) = 1
+    chi(1,0)+   = sum c_H 1_H^G with c = (1/4, -1/4, 1/4, 1/4, -1/4, -1/4, 1/4, -1/4):  dim H^1 = (1/4)(3) + (-1/4)(1) + (1/4)(1) + (1/4)(0) + (-1/4)(1) + (-1/4)(2) + (1/4)(2) + (-1/4)(2) = 0
+    chi(1,0)-   = sum c_H 1_H^G with c = (1/4, -1/4, 1/4, -1/4, -1/4, 1/4, -1/4, 1/4):  dim H^1 = (1/4)(3) + (-1/4)(1) + (1/4)(1) + (-1/4)(0) + (-1/4)(1) + (1/4)(2) + (-1/4)(2) + (1/4)(2) = 1
+    chi(1,1)+   = sum c_H 1_H^G with c = (1/4, -1/4, -1/4, 1/4, 1/4, -1/4, -1/4, 1/4):  dim H^1 = (1/4)(3) + (-1/4)(1) + (-1/4)(1) + (1/4)(0) + (1/4)(1) + (-1/4)(2) + (-1/4)(2) + (1/4)(2) = 0
+    chi(1,1)-   = sum c_H 1_H^G with c = (1/4, -1/4, -1/4, -1/4, 1/4, 1/4, 1/4, -1/4):  dim H^1 = (1/4)(3) + (-1/4)(1) + (-1/4)(1) + (-1/4)(0) + (1/4)(1) + (1/4)(2) + (1/4)(2) + (-1/4)(2) = 1
+    V           = sum c_H 1_H^G with c = (3/4, -1/4, -1/4, -3/4, -1/4, 1/4, 1/4, 1/4):  dim H^1 = (3/4)(3) + (-1/4)(1) + (-1/4)(1) + (-3/4)(0) + (-1/4)(1) + (1/4)(2) + (1/4)(2) + (1/4)(2) = 3
+    S           = sum c_H 1_H^G with c = (3/4, -1/4, -1/4, 3/4, -1/4, -1/4, -1/4, -1/4):  dim H^1 = (3/4)(3) + (-1/4)(1) + (-1/4)(1) + (3/4)(0) + (-1/4)(1) + (-1/4)(2) + (-1/4)(2) + (-1/4)(2) = 0
+    Vxchi(0,1)  = sum c_H 1_H^G with c = (3/4, -1/4, 1/4, -3/4, 1/4, 1/4, -1/4, -1/4):  dim H^1 = (3/4)(3) + (-1/4)(1) + (1/4)(1) + (-3/4)(0) + (1/4)(1) + (1/4)(2) + (-1/4)(2) + (-1/4)(2) = 2
+    Sxchi(0,1)  = sum c_H 1_H^G with c = (-1/4, -1/4, 1/4, 3/4, 1/4, -1/4, 1/4, 1/4):  dim H^1 = (-1/4)(3) + (-1/4)(1) + (1/4)(1) + (3/4)(0) + (1/4)(1) + (-1/4)(2) + (1/4)(2) + (1/4)(2) = 0
+    Vxchi(1,0)  = sum c_H 1_H^G with c = (3/4, 1/4, -1/4, -3/4, 1/4, -1/4, 1/4, -1/4):  dim H^1 = (3/4)(3) + (1/4)(1) + (-1/4)(1) + (-3/4)(0) + (1/4)(1) + (-1/4)(2) + (1/4)(2) + (-1/4)(2) = 2
+    Sxchi(1,0)  = sum c_H 1_H^G with c = (-1/4, 1/4, -1/4, 3/4, 1/4, 1/4, -1/4, 1/4):  dim H^1 = (-1/4)(3) + (1/4)(1) + (-1/4)(1) + (3/4)(0) + (1/4)(1) + (1/4)(2) + (-1/4)(2) + (1/4)(2) = 0
+    Vxchi(1,1)  = sum c_H 1_H^G with c = (3/4, 1/4, 1/4, -3/4, -1/4, -1/4, -1/4, 1/4):  dim H^1 = (3/4)(3) + (1/4)(1) + (1/4)(1) + (-3/4)(0) + (-1/4)(1) + (-1/4)(2) + (-1/4)(2) + (1/4)(2) = 2
+    Sxchi(1,1)  = sum c_H 1_H^G with c = (-1/4, 1/4, 1/4, 3/4, -1/4, 1/4, 1/4, -1/4):  dim H^1 = (-1/4)(3) + (1/4)(1) + (1/4)(1) + (3/4)(0) + (-1/4)(1) + (1/4)(2) + (1/4)(2) + (-1/4)(2) = 0
+  route 2, theta on the 8 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 3) x 1 (3, -1, -3) x 1 (-1, +1, -1) x 3 (-1, -1, 1) x 3
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z + Z                    b1 = 3   3
+     2  1  True   Z + Z/2 + Z/2                b1 = 1   1
+     2  1  True   Z + Z/2 + Z/2                b1 = 1   1
+     2  1  True   Z/2 + Z/2 + Z/2 + Z/2        b1 = 0   0
+     2  1  True   Z + Z/2 + Z/2                b1 = 1   1
+     2  1  True   Z + Z + Z/2                  b1 = 2   2
+     2  1  True   Z + Z + Z/2                  b1 = 2   2
+     2  1  True   Z + Z + Z/2                  b1 = 2   2
+     4  1  False  Z/4 + Z/4                    b1 = 0   0
+     4  1  False  Z/2 + Z/2 + Z/4              b1 = 0   0
+     4  1  False  Z + Z/2 + Z/2                b1 = 1   1
+     4  1  False  Z/2 + Z/2 + Z/4              b1 = 0   0
+     4  1  False  Z + Z/2 + Z/2                b1 = 1   1
+     4  1  False  Z/2 + Z/2 + Z/4              b1 = 0   0
+     4  1  False  Z + Z/2 + Z/2                b1 = 1   1
+     8  1  False  Z/2 + Z/2 + Z/2              b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/4 + Z/4
+  the kernel of Gamma -> G (index 8): abelianisation Z + Z + Z
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    (iii) the sign 3 + 2 on chi(0,1), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(0,1)+) = 0
+    (iii) the sign 3 + 2 on chi(0,1), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(0,1)-) = 12
+    (iii) the sign 3 + 2 on chi(1,0), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(1,0)+) = 0
+    (iii) the sign 3 + 2 on chi(1,0), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(1,0)-) = 12
+    (iii) the sign 3 + 2 on chi(1,1), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)+) = 0
+    (iii) the sign 3 + 2 on chi(1,1), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)-) = 12
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LLLF   (letters LLLLP)
+  psi(a) = b,  psi(b) = a b b b b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left; the first letter's lift on the left
+  |tr U|^2 = 0: the cube is turned by a half;  C = [[0, 1, 0], [1, 0, 0], [0, 0, -1]]
+  a half turn: no hand; not closed here
+
+run LFFF   (letters LLPLPLP)
+  psi(a) = b a b,  psi(b) = a b b a b b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left; the first letter's lift on the left
+  |tr U|^2 = 2: the cube is turned by a quarter;  C = [[1, 0, 0], [0, 0, 1], [0, -1, 0]]
+  least axis n = 2;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^4 = 1 >
+  Gamma^ab = Z/2 + Z/12
+  kept parities (p, q), for the word and each of its rotations: LFFF: (0,1); FFFL: (0,1); FFLF: (1,0); FLFF: (1,1)
+  the finite image G of g -> (S(g), e(g)): order 8; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^4 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(0,1)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(0,1)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+    Vxchi(0,1)  3   True True True   True   H^0 0; 0   H^1 0; 0
+    Sxchi(0,1)  3   True True True   True   H^0 1; 1   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 1) (2, 1, 1) (2, 2, 0) (2, 2, 1) (4, 1, 0)
+    W0          = sum c_H 1_H^G with c = (-1/2, 0, 1/2, 1/2, 1/2):  dim H^1 = (-1/2)(1) + (0)(1) + (1/2)(0) + (1/2)(1) + (1/2)(0) = 0
+    We          = sum c_H 1_H^G with c = (0, 1/2, 1/2, -1/2, -1/2):  dim H^1 = (0)(1) + (1/2)(1) + (1/2)(0) + (-1/2)(1) + (-1/2)(0) = 0
+    chi(0,1)+   = sum c_H 1_H^G with c = (1/2, 0, -1/2, -1/2, 1/2):  dim H^1 = (1/2)(1) + (0)(1) + (-1/2)(0) + (-1/2)(1) + (1/2)(0) = 0
+    chi(0,1)-   = sum c_H 1_H^G with c = (0, 1/2, -1/2, 1/2, -1/2):  dim H^1 = (0)(1) + (1/2)(1) + (-1/2)(0) + (1/2)(1) + (-1/2)(0) = 1
+    V           = sum c_H 1_H^G with c = (1/2, 0, -1/2, 1/2, -1/2):  dim H^1 = (1/2)(1) + (0)(1) + (-1/2)(0) + (1/2)(1) + (-1/2)(0) = 1
+    S           = sum c_H 1_H^G with c = (1, -1/2, -1/2, -1/2, 1/2):  dim H^1 = (1)(1) + (-1/2)(1) + (-1/2)(0) + (-1/2)(1) + (1/2)(0) = 0
+    Vxchi(0,1)  = sum c_H 1_H^G with c = (1/2, 0, 1/2, -1/2, -1/2):  dim H^1 = (1/2)(1) + (0)(1) + (1/2)(0) + (-1/2)(1) + (-1/2)(0) = 0
+    Sxchi(0,1)  = sum c_H 1_H^G with c = (0, -1/2, 1/2, 1/2, 1/2):  dim H^1 = (0)(1) + (-1/2)(1) + (1/2)(0) + (1/2)(1) + (1/2)(0) = 0
+  route 2, theta on the 8 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 1) x 1 (1, -1, -1) x 2 (-1, +1, 1) x 1 (-1, +1, -1) x 2 (-1, -1, 1) x 2
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z/6 + Z/6                b1 = 1   1
+     2  1  True   Z + Z/6 + Z/6                b1 = 1   1
+     2  2  True   Z/12 + Z/12                  b1 = 0   0
+     2  2  True   Z + Z/6                      b1 = 1   1
+     4  1  False  Z/2 + Z/6 + Z/6              b1 = 0   0
+     4  1  True   Z/4 + Z/12                   b1 = 0   0
+     4  1  False  Z + Z/6                      b1 = 1   1
+     8  1  False  Z/2 + Z/12                   b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/2 + Z/6 + Z/6
+  the kernel of Gamma -> G (index 8): abelianisation Z + Z/6 + Z/6
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    (iii) the sign 3 + 2 on chi(0,1), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(0,1)+) = 0
+    (iii) the sign 3 + 2 on chi(0,1), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(0,1)-) = 12
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LLLLF   (letters LLLLLP)
+  psi(a) = b,  psi(b) = a b b b b b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 1: the cube is turned by a third;  C = [[0, 0, 1], [1, 0, 0], [0, 1, 0]]
+  least axis n = 3;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^6 = 1 >
+  Gamma^ab = Z/30
+  kept parities (p, q), for the word and each of its rotations: LLLLF: none; LLLFL: none; LLFLL: none; LFLLL: none; FLLLL: none
+  the finite image G of g -> (S(g), e(g)): order 24; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^6 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 3) (2, 3, 1) (2, 1, 0) (2, 3, 2) (3, 4, 1) (6, 4, 0)
+    W0          = sum c_H 1_H^G with c = (-1/4, 1/4, -1/4, 1/4, 0, 1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (1)(0) = 0
+    We          = sum c_H 1_H^G with c = (-1/4, 1/4, 1/4, -1/4, 1, -1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (1/4)(0) + (-1/4)(2) + (1)(1) + (-1)(0) = 0
+    V           = sum c_H 1_H^G with c = (1/4, -1/4, -1/4, 1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (0)(0) = 1
+    S           = sum c_H 1_H^G with c = (1/4, -1/4, 1/4, -1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (1/4)(0) + (-1/4)(2) + (0)(1) + (0)(0) = 0
+  route 2, theta on the 24 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 3) x 1 (3, -1, -3) x 1 (0, +1, 0) x 8 (0, -1, 0) x 8 (-1, +1, -1) x 3 (-1, -1, 1) x 3
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z + Z + Z/35 + Z/35      b1 = 3   3
+     2  3  True   Z + Z/70 + Z/70              b1 = 1   1
+     2  1  True   Z/2 + Z/2 + Z/2 + Z/70       b1 = 0   0
+     2  3  True   Z + Z + Z/70                 b1 = 2   2
+     3  4  True   Z + Z/5 + Z/15               b1 = 1   1
+     4  1  False  Z/140 + Z/140                b1 = 0   0
+     4  3  False  Z/2 + Z/2 + Z/140            b1 = 0   0
+     4  3  False  Z + Z/2 + Z/70               b1 = 1   1
+     6  4  True   Z/2 + Z/30                   b1 = 0   0
+     8  1  False  Z/2 + Z/2 + Z/70             b1 = 0   0
+    12  1  False  Z/5 + Z/15                   b1 = 0   0
+    24  1  False  Z/30                         b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/5 + Z/15
+  the kernel of Gamma -> G (index 24): abelianisation Z + Z + Z + Z/35 + Z/35
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LLFFF   (letters LLLPLPLP)
+  psi(a) = b a b,  psi(b) = a b b a b b a b b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left; the first letter's lift on the left
+  |tr U|^2 = 0: the cube is turned by a half;  C = [[1, 0, 0], [0, -1, 0], [0, 0, -1]]
+  a half turn: no hand; not closed here
+
+run LFLFF   (letters LLPLLPLP)
+  psi(a) = b a b a b,  psi(b) = a b b a b a b b a b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 1: the cube is turned by a third;  C = [[0, 0, 1], [-1, 0, 0], [0, -1, 0]]
+  least axis n = 3;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^6 = 1 >
+  Gamma^ab = Z/3 + Z/18
+  kept parities (p, q), for the word and each of its rotations: LFLFF: none; FLFFL: none; LFFLF: none; FFLFL: none; FLFLF: none
+  the finite image G of g -> (S(g), e(g)): order 24; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^6 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 3) (2, 3, 1) (2, 1, 0) (2, 3, 2) (3, 4, 1) (6, 4, 0)
+    W0          = sum c_H 1_H^G with c = (-1/4, 1/4, -1/4, 1/4, 0, 1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (1)(0) = 0
+    We          = sum c_H 1_H^G with c = (-1/4, 1/4, 1/4, -1/4, 1, -1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (1/4)(0) + (-1/4)(2) + (1)(1) + (-1)(0) = 0
+    V           = sum c_H 1_H^G with c = (1/4, -1/4, -1/4, 1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (0)(0) = 1
+    S           = sum c_H 1_H^G with c = (1/4, -1/4, 1/4, -1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (1/4)(0) + (-1/4)(2) + (0)(1) + (0)(0) = 0
+  route 2, theta on the 24 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 3) x 1 (3, -1, -3) x 1 (0, +1, 0) x 8 (0, -1, 0) x 8 (-1, +1, -1) x 3 (-1, -1, 1) x 3
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z + Z + Z/189 + Z/189    b1 = 3   3
+     2  3  True   Z + Z/378 + Z/378            b1 = 1   1
+     2  1  True   Z/2 + Z/2 + Z/2 + Z/378      b1 = 0   0
+     2  3  True   Z + Z + Z/378                b1 = 2   2
+     3  4  True   Z + Z/3 + Z/9 + Z/9          b1 = 1   1
+     4  1  False  Z/756 + Z/756                b1 = 0   0
+     4  3  False  Z/2 + Z/2 + Z/756            b1 = 0   0
+     4  3  False  Z + Z/2 + Z/378              b1 = 1   1
+     6  4  True   Z/6 + Z/18                   b1 = 0   0
+     8  1  False  Z/2 + Z/2 + Z/378            b1 = 0   0
+    12  1  False  Z/3 + Z/9 + Z/9              b1 = 0   0
+    24  1  False  Z/3 + Z/18                   b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/3 + Z/9 + Z/9
+  the kernel of Gamma -> G (index 24): abelianisation Z + Z + Z + Z/189 + Z/189
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run FFFFF   (letters LPLPLPLPLP)
+  psi(a) = b a b a b b a b,  psi(b) = a b b a b b a b a b b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 1: the cube is turned by a third;  C = [[0, 1, 0], [0, 0, 1], [1, 0, 0]]
+  least axis n = 3;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^6 = 1 >
+  Gamma^ab = Z/66
+  kept parities (p, q), for the word and each of its rotations: FFFFF: none; FFFFF: none; FFFFF: none; FFFFF: none; FFFFF: none
+  the finite image G of g -> (S(g), e(g)): order 24; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^6 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 3) (2, 3, 1) (2, 1, 0) (2, 3, 2) (3, 4, 1) (6, 4, 0)
+    W0          = sum c_H 1_H^G with c = (-1/4, 1/4, -1/4, 1/4, 0, 1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (1)(0) = 0
+    We          = sum c_H 1_H^G with c = (-1/4, 1/4, 1/4, -1/4, 1, -1):  dim H^1 = (-1/4)(3) + (1/4)(1) + (1/4)(0) + (-1/4)(2) + (1)(1) + (-1)(0) = 0
+    V           = sum c_H 1_H^G with c = (1/4, -1/4, -1/4, 1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (-1/4)(0) + (1/4)(2) + (0)(1) + (0)(0) = 1
+    S           = sum c_H 1_H^G with c = (1/4, -1/4, 1/4, -1/4, 0, 0):  dim H^1 = (1/4)(3) + (-1/4)(1) + (1/4)(0) + (-1/4)(2) + (0)(1) + (0)(0) = 0
+  route 2, theta on the 24 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 3) x 1 (3, -1, -3) x 1 (0, +1, 0) x 8 (0, -1, 0) x 8 (-1, +1, -1) x 3 (-1, -1, 1) x 3
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z + Z + Z/341 + Z/341    b1 = 3   3
+     2  3  True   Z + Z/682 + Z/682            b1 = 1   1
+     2  1  True   Z/2 + Z/2 + Z/2 + Z/682      b1 = 0   0
+     2  3  True   Z + Z + Z/682                b1 = 2   2
+     3  4  True   Z + Z/11 + Z/33              b1 = 1   1
+     4  1  False  Z/1364 + Z/1364              b1 = 0   0
+     4  3  False  Z/2 + Z/2 + Z/1364           b1 = 0   0
+     4  3  False  Z + Z/2 + Z/682              b1 = 1   1
+     6  4  True   Z/2 + Z/66                   b1 = 0   0
+     8  1  False  Z/2 + Z/2 + Z/682            b1 = 0   0
+    12  1  False  Z/11 + Z/33                  b1 = 0   0
+    24  1  False  Z/66                         b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/11 + Z/33
+  the kernel of Gamma -> G (index 24): abelianisation Z + Z + Z + Z/341 + Z/341
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LLLLLF   (letters LLLLLLP)
+  psi(a) = b,  psi(b) = a b b b b b b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 2: the cube is turned by a quarter;  C = [[0, -1, 0], [1, 0, 0], [0, 0, 1]]
+  least axis n = 2;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^4 = 1 >
+  Gamma^ab = Z/2 + Z/12
+  kept parities (p, q), for the word and each of its rotations: LLLLLF: (1,1); LLLLFL: (1,0); LLLFLL: (1,1); LLFLLL: (1,0); LFLLLL: (1,1); FLLLLL: (1,0)
+  the finite image G of g -> (S(g), e(g)): order 8; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^4 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,1)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,1)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+    Vxchi(1,1)  3   True True True   True   H^0 0; 0   H^1 0; 0
+    Sxchi(1,1)  3   True True True   True   H^0 1; 1   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 1) (2, 2, 0) (2, 1, 1) (2, 2, 1) (4, 1, 0)
+    W0          = sum c_H 1_H^G with c = (-1/2, 1/2, 0, 1/2, 1/2):  dim H^1 = (-1/2)(1) + (1/2)(0) + (0)(1) + (1/2)(1) + (1/2)(0) = 0
+    We          = sum c_H 1_H^G with c = (0, 1/2, 1/2, -1/2, -1/2):  dim H^1 = (0)(1) + (1/2)(0) + (1/2)(1) + (-1/2)(1) + (-1/2)(0) = 0
+    chi(1,1)+   = sum c_H 1_H^G with c = (1/2, -1/2, 0, -1/2, 1/2):  dim H^1 = (1/2)(1) + (-1/2)(0) + (0)(1) + (-1/2)(1) + (1/2)(0) = 0
+    chi(1,1)-   = sum c_H 1_H^G with c = (0, -1/2, 1/2, 1/2, -1/2):  dim H^1 = (0)(1) + (-1/2)(0) + (1/2)(1) + (1/2)(1) + (-1/2)(0) = 1
+    V           = sum c_H 1_H^G with c = (1/2, -1/2, 0, 1/2, -1/2):  dim H^1 = (1/2)(1) + (-1/2)(0) + (0)(1) + (1/2)(1) + (-1/2)(0) = 1
+    S           = sum c_H 1_H^G with c = (1, -1/2, -1/2, -1/2, 1/2):  dim H^1 = (1)(1) + (-1/2)(0) + (-1/2)(1) + (-1/2)(1) + (1/2)(0) = 0
+    Vxchi(1,1)  = sum c_H 1_H^G with c = (1/2, 1/2, 0, -1/2, -1/2):  dim H^1 = (1/2)(1) + (1/2)(0) + (0)(1) + (-1/2)(1) + (-1/2)(0) = 0
+    Sxchi(1,1)  = sum c_H 1_H^G with c = (0, 1/2, -1/2, 1/2, 1/2):  dim H^1 = (0)(1) + (1/2)(0) + (-1/2)(1) + (1/2)(1) + (1/2)(0) = 0
+  route 2, theta on the 8 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 1) x 1 (1, -1, -1) x 2 (-1, +1, 1) x 1 (-1, +1, -1) x 2 (-1, -1, 1) x 2
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z/6 + Z/6                b1 = 1   1
+     2  2  True   Z/12 + Z/12                  b1 = 0   0
+     2  1  True   Z + Z/6 + Z/6                b1 = 1   1
+     2  2  True   Z + Z/6                      b1 = 1   1
+     4  1  False  Z/2 + Z/6 + Z/6              b1 = 0   0
+     4  1  True   Z/4 + Z/12                   b1 = 0   0
+     4  1  False  Z + Z/6                      b1 = 1   1
+     8  1  False  Z/2 + Z/12                   b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/2 + Z/6 + Z/6
+  the kernel of Gamma -> G (index 8): abelianisation Z + Z/6 + Z/6
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    (iii) the sign 3 + 2 on chi(1,1), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)+) = 0
+    (iii) the sign 3 + 2 on chi(1,1), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)-) = 12
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LLLFFF   (letters LLLLPLPLP)
+  psi(a) = b a b,  psi(b) = a b b a b b a b b a b b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left; the first letter's lift on the left
+  |tr U|^2 = 2: the cube is turned by a quarter;  C = [[1, 0, 0], [0, 0, -1], [0, 1, 0]]
+  least axis n = 2;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^4 = 1 >
+  Gamma^ab = Z/2 + Z/20
+  kept parities (p, q), for the word and each of its rotations: LLLFFF: (0,1); LLFFFL: (0,1); LFFFLL: (0,1); FFFLLL: (0,1); FFLLLF: (1,0); FLLLFF: (1,1)
+  the finite image G of g -> (S(g), e(g)): order 8; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^4 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(0,1)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(0,1)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+    Vxchi(0,1)  3   True True True   True   H^0 0; 0   H^1 0; 0
+    Sxchi(0,1)  3   True True True   True   H^0 1; 1   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 1) (2, 1, 1) (2, 2, 0) (2, 2, 1) (4, 1, 0)
+    W0          = sum c_H 1_H^G with c = (-1/2, 0, 1/2, 1/2, 1/2):  dim H^1 = (-1/2)(1) + (0)(1) + (1/2)(0) + (1/2)(1) + (1/2)(0) = 0
+    We          = sum c_H 1_H^G with c = (0, 1/2, 1/2, -1/2, -1/2):  dim H^1 = (0)(1) + (1/2)(1) + (1/2)(0) + (-1/2)(1) + (-1/2)(0) = 0
+    chi(0,1)+   = sum c_H 1_H^G with c = (1/2, 0, -1/2, -1/2, 1/2):  dim H^1 = (1/2)(1) + (0)(1) + (-1/2)(0) + (-1/2)(1) + (1/2)(0) = 0
+    chi(0,1)-   = sum c_H 1_H^G with c = (0, 1/2, -1/2, 1/2, -1/2):  dim H^1 = (0)(1) + (1/2)(1) + (-1/2)(0) + (1/2)(1) + (-1/2)(0) = 1
+    V           = sum c_H 1_H^G with c = (1/2, 0, -1/2, 1/2, -1/2):  dim H^1 = (1/2)(1) + (0)(1) + (-1/2)(0) + (1/2)(1) + (-1/2)(0) = 1
+    S           = sum c_H 1_H^G with c = (1, -1/2, -1/2, -1/2, 1/2):  dim H^1 = (1)(1) + (-1/2)(1) + (-1/2)(0) + (-1/2)(1) + (1/2)(0) = 0
+    Vxchi(0,1)  = sum c_H 1_H^G with c = (1/2, 0, 1/2, -1/2, -1/2):  dim H^1 = (1/2)(1) + (0)(1) + (1/2)(0) + (-1/2)(1) + (-1/2)(0) = 0
+    Sxchi(0,1)  = sum c_H 1_H^G with c = (0, -1/2, 1/2, 1/2, 1/2):  dim H^1 = (0)(1) + (-1/2)(1) + (1/2)(0) + (1/2)(1) + (1/2)(0) = 0
+  route 2, theta on the 8 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 1) x 1 (1, -1, -1) x 2 (-1, +1, 1) x 1 (-1, +1, -1) x 2 (-1, -1, 1) x 2
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z/10 + Z/10              b1 = 1   1
+     2  1  True   Z + Z/10 + Z/10              b1 = 1   1
+     2  2  True   Z/20 + Z/20                  b1 = 0   0
+     2  2  True   Z + Z/10                     b1 = 1   1
+     4  1  False  Z/2 + Z/10 + Z/10            b1 = 0   0
+     4  1  True   Z/4 + Z/20                   b1 = 0   0
+     4  1  False  Z + Z/10                     b1 = 1   1
+     8  1  False  Z/2 + Z/20                   b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/2 + Z/10 + Z/10
+  the kernel of Gamma -> G (index 8): abelianisation Z + Z/10 + Z/10
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    (iii) the sign 3 + 2 on chi(0,1), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(0,1)+) = 0
+    (iii) the sign 3 + 2 on chi(0,1), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(0,1)-) = 12
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LLFLFF   (letters LLLPLLPLP)
+  psi(a) = b a b a b,  psi(b) = a b b a b a b b a b a b b a b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left; the first letter's lift on the left
+  |tr U|^2 = 0: the cube is turned by a half;  C = [[0, -1, 0], [-1, 0, 0], [0, 0, -1]]
+  a half turn: no hand; not closed here
+
+run LLFFLF   (letters LLLPLPLLP)
+  psi(a) = b a b b,  psi(b) = a b b b a b b b a b b b a b b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 0: the cube is turned by a half;  C = [[0, 0, 1], [0, -1, 0], [1, 0, 0]]
+  a half turn: no hand; not closed here
+
+run LFLFLF   (letters LLPLLPLLP)
+  psi(a) = b a b b a b b,  psi(b) = a b b b a b b a b b b a b b a b b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 2: the cube is turned by a quarter;  C = [[0, 1, 0], [-1, 0, 0], [0, 0, 1]]
+  least axis n = 2;  Gamma = < a, b, T | T a T^-1 = psi(a), T b T^-1 = psi(b), T^4 = 1 >
+  Gamma^ab = Z/2 + Z/28
+  kept parities (p, q), for the word and each of its rotations: LFLFLF: (1,1); FLFLFL: (1,0); LFLFLF: (1,1); FLFLFL: (1,0); LFLFLF: (1,1); FLFLFL: (1,0)
+  the finite image G of g -> (S(g), e(g)): order 8; each relator goes to 1 in G: True True True
+  bundles: name, dimension, each relator goes to 1 (T a T^-1 = psi(a); T b T^-1 = psi(b); T^4 = 1), factors through G, dim H^0 (by rank; by character), dim H^1 (route 1; route 2)
+    W0          1   True True True   True   H^0 1; 1   H^1 0; 0
+    We          1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,1)+   1   True True True   True   H^0 0; 0   H^1 0; 0
+    chi(1,1)-   1   True True True   True   H^0 0; 0   H^1 1; 1
+    V           3   True True True   True   H^0 0; 0   H^1 1; 1
+    S           3   True True True   True   H^0 0; 0   H^1 0; 0
+    Vxchi(1,1)  3   True True True   True   H^0 0; 0   H^1 0; 0
+    Sxchi(1,1)  3   True True True   True   H^0 1; 1   H^1 0; 0
+  dropped (not a representation of Gamma(run, n)): none
+  route 1, the cyclic subgroups of G up to conjugacy (order, size of the class, b1 of the preimage): (1, 1, 1) (2, 2, 0) (2, 1, 1) (2, 2, 1) (4, 1, 0)
+    W0          = sum c_H 1_H^G with c = (-1/2, 1/2, 0, 1/2, 1/2):  dim H^1 = (-1/2)(1) + (1/2)(0) + (0)(1) + (1/2)(1) + (1/2)(0) = 0
+    We          = sum c_H 1_H^G with c = (0, 1/2, 1/2, -1/2, -1/2):  dim H^1 = (0)(1) + (1/2)(0) + (1/2)(1) + (-1/2)(1) + (-1/2)(0) = 0
+    chi(1,1)+   = sum c_H 1_H^G with c = (1/2, -1/2, 0, -1/2, 1/2):  dim H^1 = (1/2)(1) + (-1/2)(0) + (0)(1) + (-1/2)(1) + (1/2)(0) = 0
+    chi(1,1)-   = sum c_H 1_H^G with c = (0, -1/2, 1/2, 1/2, -1/2):  dim H^1 = (0)(1) + (-1/2)(0) + (1/2)(1) + (1/2)(1) + (-1/2)(0) = 1
+    V           = sum c_H 1_H^G with c = (1/2, -1/2, 0, 1/2, -1/2):  dim H^1 = (1/2)(1) + (-1/2)(0) + (0)(1) + (1/2)(1) + (-1/2)(0) = 1
+    S           = sum c_H 1_H^G with c = (1, -1/2, -1/2, -1/2, 1/2):  dim H^1 = (1)(1) + (-1/2)(0) + (-1/2)(1) + (-1/2)(1) + (1/2)(0) = 0
+    Vxchi(1,1)  = sum c_H 1_H^G with c = (1/2, 1/2, 0, -1/2, -1/2):  dim H^1 = (1/2)(1) + (1/2)(0) + (0)(1) + (-1/2)(1) + (-1/2)(0) = 0
+    Sxchi(1,1)  = sum c_H 1_H^G with c = (0, 1/2, -1/2, 1/2, 1/2):  dim H^1 = (0)(1) + (1/2)(0) + (-1/2)(1) + (1/2)(1) + (1/2)(0) = 0
+  route 2, theta on the 8 elements of G (the element's trace on S, its sign e, theta), counted: (3, +1, 1) x 1 (1, -1, -1) x 2 (-1, +1, 1) x 1 (-1, +1, -1) x 2 (-1, -1, 1) x 2
+  every subgroup of G up to conjugacy: order, size of the class, cyclic, the abelianisation of its preimage, b1, < theta, 1_H^G >
+     1  1  True   Z + Z/14 + Z/14              b1 = 1   1
+     2  2  True   Z/28 + Z/28                  b1 = 0   0
+     2  1  True   Z + Z/14 + Z/14              b1 = 1   1
+     2  2  True   Z + Z/14                     b1 = 1   1
+     4  1  False  Z/2 + Z/14 + Z/14            b1 = 0   0
+     4  1  True   Z/4 + Z/28                   b1 = 0   0
+     4  1  False  Z + Z/14                     b1 = 1   1
+     8  1  False  Z/2 + Z/28                   b1 = 0   0
+  the two-sided cover (the kernel of e, index 2): abelianisation Z/2 + Z/14 + Z/14
+  the kernel of Gamma -> G (index 8): abelianisation Z + Z/14 + Z/14
+  as flat gauge fields (infinitesimal: the tangent space at rho is H^1(Gamma; ad rho)):
+    (i) the state as a flat SU(2) bundle, dim H^1(S) = 0
+    (ii) the still SU(5) field, 24 dim H^1(W0) = 0
+    (iii) the sign 3 + 2 on chi(1,1), T -> 1: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)+) = 0
+    (iii) the sign 3 + 2 on chi(1,1), T -> the sign: 12 dim H^1(W0) + 12 dim H^1(chi(1,1)-) = 12
+    the sign 3 + 2 on T alone: 12 dim H^1(W0) + 12 dim H^1(We) = 0
+
+run LFFFFF   (letters LLPLPLPLPLP)
+  psi(a) = b a b a b b a b,  psi(b) = a b b a b b a b a b b a b b a b a b b a b
+  U rho(x) U^-1 = rho(psi(x)) for x = a, b holds with: the last letter's lift on the left
+  |tr U|^2 = 0: the cube is turned by a half;  C = [[0, 0, 1], [0, -1, 0], [1, 0, 0]]
+  a half turn: no hand; not closed here
+
+runs with a hand: 11; tables written beside this script: h1_table.tsv, h0_table.tsv ('-': the run does not keep that parity)
+
+dim H^1, the table:
+  run     n  Gamma^ab         W0  We  chi(0,1)+  chi(0,1)-  chi(1,0)+  chi(1,0)-  chi(1,1)+  chi(1,1)-  V  S  Vxchi(0,1)  Sxchi(0,1)  Vxchi(1,0)  Sxchi(1,0)  Vxchi(1,1)  Sxchi(1,1)
+  F       3  Z/6              0   0   -          -          -          -          -          -          1  0  -           -           -           -           -           -
+  LF      2  Z/2 + Z/4        0   0   -          -          -          -          0          1          1  0  -           -           -           -           0           0
+  LLF     3  Z/3 + Z/6        0   0   -          -          -          -          -          -          1  0  -           -           -           -           -           -
+  FFF     1  Z/2 + Z/2 + Z/2  0   0   0          1          0          1          0          1          3  0  2           0           2           0           2           0
+  LFFF    2  Z/2 + Z/12       0   0   0          1          -          -          -          -          1  0  0           0           -           -           -           -
+  LLLLF   3  Z/30             0   0   -          -          -          -          -          -          1  0  -           -           -           -           -           -
+  LFLFF   3  Z/3 + Z/18       0   0   -          -          -          -          -          -          1  0  -           -           -           -           -           -
+  FFFFF   3  Z/66             0   0   -          -          -          -          -          -          1  0  -           -           -           -           -           -
+  LLLLLF  2  Z/2 + Z/12       0   0   -          -          -          -          0          1          1  0  -           -           -           -           0           0
+  LLLFFF  2  Z/2 + Z/20       0   0   0          1          -          -          -          -          1  0  0           0           -           -           -           -
+  LFLFLF  2  Z/2 + Z/28       0   0   -          -          -          -          0          1          1  0  -           -           -           -           0           0
+
+dim H^0, the table:
+  run     n  Gamma^ab         W0  We  chi(0,1)+  chi(0,1)-  chi(1,0)+  chi(1,0)-  chi(1,1)+  chi(1,1)-  V  S  Vxchi(0,1)  Sxchi(0,1)  Vxchi(1,0)  Sxchi(1,0)  Vxchi(1,1)  Sxchi(1,1)
+  F       3  Z/6              1   0   -          -          -          -          -          -          0  0  -           -           -           -           -           -
+  LF      2  Z/2 + Z/4        1   0   -          -          -          -          0          0          0  0  -           -           -           -           0           1
+  LLF     3  Z/3 + Z/6        1   0   -          -          -          -          -          -          0  0  -           -           -           -           -           -
+  FFF     1  Z/2 + Z/2 + Z/2  1   0   0          0          0          0          0          0          0  0  0           1           0           1           0           1
+  LFFF    2  Z/2 + Z/12       1   0   0          0          -          -          -          -          0  0  0           1           -           -           -           -
+  LLLLF   3  Z/30             1   0   -          -          -          -          -          -          0  0  -           -           -           -           -           -
+  LFLFF   3  Z/3 + Z/18       1   0   -          -          -          -          -          -          0  0  -           -           -           -           -           -
+  FFFFF   3  Z/66             1   0   -          -          -          -          -          -          0  0  -           -           -           -           -           -
+  LLLLLF  2  Z/2 + Z/12       1   0   -          -          -          -          0          0          0  0  -           -           -           -           0           1
+  LLLFFF  2  Z/2 + Z/20       1   0   0          0          -          -          -          -          0  0  0           1           -           -           -           -
+  LFLFLF  2  Z/2 + Z/28       1   0   -          -          -          -          0          0          0  0  -           -           -           -           0           1

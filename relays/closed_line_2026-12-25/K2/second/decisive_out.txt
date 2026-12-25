@@ -1,0 +1,15 @@
+DECISIVE: holds: classes of odd runs of up to 8 adds: 42 listed, 42 by Burnside's lemma
+DECISIVE: holds: the turn of each of the 42 runs is the same from signs and classes (two ways) and from integer quaternions, and the least axis is the same from the order of C C and from (-U U)^n = -1
+DECISIVE: holds: turns: nothing 2, a quarter 14, a third 12, a half 14
+DECISIVE: holds: least axis 1, 2, 3 for nothing, a quarter, a third; none for a half turn; runs with a hand: 28
+DECISIVE: holds: the kept table has one row for each of the 42 classes, and its columns run, adds, swaps, turn, n, cover word and both first homologies are those recomputed here
+DECISIVE: holds: of the 28 closings, 23 are hyperbolic in the kept table and 5 are not: F, FFF, LF, LLLLFFF, LLLLLF; these are exactly the closings with n times the length of T T at most 6 (largest of them 4.310755, smallest of the others 6.066659)
+DECISIVE: holds: the kept closed volume is 0 on those 5 and above 1 on the other 23, each with no free shape parameter
+DECISIVE: holds: Gamma(F, 3) holds a free abelian group of rank 2: a a and b b commute (certificate of 10 conjugates of relators, checked by free reduction) and a homomorphism to whole-number matrices sends them to the shifts [2, 0, 0] and [0, -2, 0]
+DECISIVE: holds: Gamma(LF, 2) holds a free abelian group of rank 2: a a and b b commute (certificate of 6 conjugates of relators, checked by free reduction) and a homomorphism to whole-number matrices sends them to the shifts [2, 0] and [0, 2]
+DECISIVE: holds: Gamma(FFF, 1) holds a free abelian group of rank 2: a a and b b commute (certificate of 10 conjugates of relators, checked by free reduction) and a homomorphism to whole-number matrices sends them to the shifts [2, 0, 0] and [0, -2, 0]
+DECISIVE: holds: in Gamma(LLLLLF, 2) the elements a^6 and b^6 commute (certificate of 14 conjugates of relators; their rank is not decided here)
+DECISIVE: holds: quadratic forms kept by the point group: 1 for the closing of F (the unit alone), 3 for the closing of FFF (the unit and 2 more)
+DECISIVE: holds: in the model of Gamma(LF, 2) the element a b acts on the plane of the shifts of a a and b b by a matrix of trace -6 and determinant 1: two real eigenvalues, not of size 1
+DECISIVE: holds: Gamma(LLLLFFF, 1): among the signs with a -> +, the first cohomology with coefficients in the line turned over by the sign is not zero for b -> -, T -> - alone, where its dimension is 1 (the length of the fibre)
+DECISIVE: 14 of 14 lines hold

@@ -1,0 +1,37 @@
+dim H^1 against the statement by hand, on every odd run of at most 10 adds, one of each cyclic class.
+adds  group   the cube turned by   runs  dimensions  equal to the statement  P a representation, routes agree
+   1  closed  a third                1           4                       4  True
+   1  open    a third                1           4                       4  True
+   2  closed  a quarter              1           8                       8  True
+   2  open    a quarter              1           8                       8  True
+   3  closed  a third                1           4                       4  True
+   3  closed  nothing                1          16                      16  True
+   3  open    a third                1           4                       4  True
+   3  open    nothing                1          16                      16  True
+   4  closed  a quarter              1           8                       8  True
+   4  open    a half                 1           8                       8  True
+   4  open    a quarter              1           8                       8  True
+   5  closed  a third                3          12                      12  True
+   5  open    a half                 1          16                      16  True
+   5  open    a third                3          12                      12  True
+   6  closed  a quarter              3          24                      24  True
+   6  open    a half                 3          24                      24  True
+   6  open    a quarter              3          24                      24  True
+   7  closed  a third                7          28                      28  True
+   7  closed  nothing                1          16                      16  True
+   7  open    a half                 2          32                      32  True
+   7  open    a third                7          28                      28  True
+   7  open    nothing                1          16                      16  True
+   8  closed  a quarter              9          72                      72  True
+   8  open    a half                 7          56                      56  True
+   8  open    a quarter              9          72                      72  True
+   9  closed  a third               19          76                      76  True
+   9  closed  nothing                4          64                      64  True
+   9  open    a half                 7         112                     112  True
+   9  open    a third               19          76                      76  True
+   9  open    nothing                4          64                      64  True
+  10  closed  a quarter             25         200                     200  True
+  10  open    a half                27         216                     216  True
+  10  open    a quarter             25         200                     200  True
+in all: 200 groups, 1528 dimensions, 1528 equal to the statement: True
+on the 76 runs with a hand of at most 10 adds, dim Hom(P, S) = 0 on every one: True

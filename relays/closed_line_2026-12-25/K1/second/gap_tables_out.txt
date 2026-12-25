@@ -1,0 +1,101 @@
+K 1 abelian invariants of G_k [] ; of the kernel of G_k -> Z/k (the Fibonacci group) []
+K 1 FINITE order 1 structure 1 small group id [1,1] cosets of <T> 1 conjugates of T 1 centre 1
+TABLE k=1 over=T index=1
+A 1
+B 1
+T 1
+TABLE k=1 over=1 index=1
+A 1
+B 1
+T 1
+K 2 abelian invariants of G_k [2] ; of the kernel of G_k -> Z/k (the Fibonacci group) []
+K 2 FINITE order 2 structure C2 small group id [2,1] cosets of <T> 1 conjugates of T 1 centre 2
+TABLE k=2 over=T index=1
+A 1
+B 1
+T 1
+TABLE k=2 over=1 index=2
+A 1 2
+B 1 2
+T 2 1
+K 3 abelian invariants of G_k [3] ; of the kernel of G_k -> Z/k (the Fibonacci group) [2,2]
+K 3 FINITE order 24 structure SL(2,3) small group id [24,3] cosets of <T> 8 conjugates of T 4 centre 2
+TABLE k=3 over=T index=8
+A 2 6 1 8 7 3 4 5
+B 4 7 8 6 1 5 3 2
+T 1 4 5 8 7 6 3 2
+TABLE k=3 over=1 index=24
+A 2 8 1 10 9 19 16 3 4 5 15 22 17 21 13 24 11 7 23 6 12 14 20 18
+B 4 9 10 8 1 11 21 5 3 2 23 16 6 18 19 14 20 12 17 15 24 7 13 22
+T 6 11 13 15 17 7 1 23 20 19 12 2 14 3 16 4 18 5 21 22 10 9 24 8
+K 4 abelian invariants of G_k [4] ; of the kernel of G_k -> Z/k (the Fibonacci group) [5]
+K 4 FINITE order 20 structure C5 : C4 small group id [20,3] cosets of <T> 5 conjugates of T 5 centre 1
+TABLE k=4 over=T index=5
+A 2 4 1 5 3
+B 4 5 2 3 1
+T 1 4 5 3 2
+TABLE k=4 over=1 index=20
+A 2 4 1 5 3 14 13 10 15 12 9 6 11 8 7 18 16 20 17 19
+B 4 5 2 3 1 8 11 12 7 6 15 14 9 10 13 20 18 19 16 17
+T 6 8 10 12 14 16 1 17 2 18 3 19 4 20 5 7 9 11 13 15
+K 5 abelian invariants of G_k [5] ; of the kernel of G_k -> Z/k (the Fibonacci group) [11]
+K 5 FINITE order 55 structure C11 : C5 small group id [55,1] cosets of <T> 11 conjugates of T 11 centre 1
+TABLE k=5 over=T index=11
+A 2 6 1 7 8 4 11 3 5 9 10
+B 4 7 6 10 1 11 9 2 3 8 5
+T 1 4 5 8 6 10 2 11 3 9 7
+TABLE k=5 over=1 index=55
+A 2 8 1 9 10 22 18 4 19 3 31 29 5 17 26 13 23 38 16 11 7 20 6 46 12 40 48 35 34 28 30 47 37 15 14 44 43 25 42 21 33 52 51 54 32 36 24 55 27 41 53 45 49 39 50
+B 4 9 8 16 1 11 25 19 13 2 28 15 3 6 21 10 22 12 5 30 38 31 20 44 34 7 50 17 26 14 35 46 51 40 23 39 53 29 45 18 43 32 49 42 24 54 36 41 55 37 27 47 48 52 33
+T 6 11 14 17 20 24 1 28 22 30 32 2 23 36 3 35 39 4 31 42 5 44 45 27 10 8 7 52 9 54 46 33 12 13 47 37 15 16 41 19 18 43 21 53 55 50 51 25 26 40 38 49 29 48 34
+K 6 abelian invariants of G_k [2,3] ; of the kernel of G_k -> Z/k (the Fibonacci group) [4,4]
+K 6 classes of subgroups of index at most 14: 19 ; with a 0 among the abelian invariants: 6
+K 6 [index, abelian invariants] of every class: [[1,[2,3]],[2,[3]],[3,[2,2,2]],[6,[4,4]],[6,[2,2,4]],[6,[0,2,2]],[12,[0,2,2]],[9,[2,2,2]],[12,[2,2,4]],[12,[2,2,4]],[12,[0,4]],[12,[0,2,2]],[4,[2,2,3]],[12,[2,2,3]],[8,[2,2,3]],[8,[0,3]],[12,[2,2,2,2]],[12,[0,0,2]],[8,[2,2,3]]]
+K 6 WITNESS index 6 abelian invariants [0,2,2]
+TABLE k=6 over=H index=6
+A 1 2 5 6 3 4
+B 2 1 3 6 5 4
+T 3 5 6 1 4 2
+K 7 abelian invariants of G_k [7] ; of the kernel of G_k -> Z/k (the Fibonacci group) [29]
+K 7 FINITE order 203 structure C29 : C7 small group id [203,1] cosets of <T> 29 conjugates of T 29 centre 1
+TABLE k=7 over=T index=29
+A 2 6 1 7 8 14 15 16 3 4 5 18 19 23 21 28 29 17 26 12 9 10 11 25 13 27 20 24 22
+B 4 7 10 12 1 15 18 2 22 20 3 25 5 21 17 6 19 13 8 24 29 27 9 23 11 16 28 14 26
+T 1 4 5 8 10 12 2 20 13 19 3 26 27 25 7 24 6 16 28 29 18 17 11 9 22 14 21 23 15
+TABLE k=7 over=1 index=203
+A 2 8 1 9 10 24 20 30 31 32 39 36 3 4 5 19 28 35 58 57 37 11 7 68 6 72 12 60 76 45 43 82 89 86 85 93 87 33 97 98 34 100 13 14 15 49 54 18 56 21 17 16 69 77 67 62 115 95 127 125 42 38 23 22 90 27 80 138 139 25 40 144 26 148 41 102 91 29 61 150 155 108 46 105 104 132 106 83 107 110 84 152 63 92 88 118 141 114 169 121 94 120 173 44 111 48 113 50 47 59 75 116 64 126 51 122 52 53 183 55 78 136 185 166 109 189 191 192 101 176 146 66 96 65 168 156 153 117 179 196 70 71 145 124 198 73 140 195 74 112 130 79 159 129 193 172 81 151 199 154 180 160 203 162 202 142 177 188 194 99 165 164 201 103 171 197 190 174 131 200 175 128 170 119 163 123 137 184 134 149 133 143 187 182 161 135 157 167 186 147 158 178 181
+B 4 9 14 18 1 11 27 31 35 2 33 41 44 48 3 6 23 50 24 12 5 38 66 39 22 69 75 7 79 43 85 8 83 91 21 34 10 88 89 72 77 101 104 106 13 16 51 108 19 15 63 25 59 17 121 58 36 68 126 20 129 95 132 62 40 111 78 97 127 64 26 139 53 145 54 61 28 152 154 29 158 30 52 125 37 84 32 117 46 98 60 162 86 164 138 90 107 144 168 94 172 42 175 87 109 82 49 45 115 114 47 102 56 124 93 120 70 110 140 100 92 55 187 131 57 166 189 183 156 174 96 105 65 71 161 67 197 141 191 148 113 73 99 179 169 118 74 198 143 76 178 160 157 136 151 80 201 202 81 122 177 116 153 112 185 146 182 180 188 135 123 150 171 181 186 103 128 203 133 190 199 119 196 147 137 193 176 200 142 192 134 170 130 184 167 195 173 194 155 149 165 163 159
+T 6 11 16 19 22 26 1 33 24 38 40 2 46 49 25 53 3 56 59 4 62 65 5 69 71 74 10 14 7 83 39 88 90 8 58 9 95 96 72 99 32 12 89 107 52 110 13 113 114 64 15 73 119 44 17 124 18 126 128 48 20 131 21 133 135 37 23 127 140 134 143 145 147 81 87 27 106 28 60 66 29 117 118 30 68 31 138 146 98 161 82 34 35 36 166 167 139 168 103 41 57 75 42 97 43 141 144 70 45 177 104 47 179 180 50 51 142 182 123 54 77 63 55 188 108 190 183 130 125 61 194 85 195 170 137 132 67 189 148 165 191 149 181 169 199 184 201 158 159 111 76 91 78 84 79 105 80 150 152 86 163 93 92 115 94 200 151 197 175 176 100 109 101 102 120 129 178 112 198 153 116 193 187 171 121 122 136 173 192 203 196 174 154 186 202 185 156 155 160 157 172 164 162
+K 8 abelian invariants of G_k [8] ; of the kernel of G_k -> Z/k (the Fibonacci group) [3,3,5]
+K 8 classes of subgroups of index at most 14: 12 ; with a 0 among the abelian invariants: 1
+K 8 [index, abelian invariants] of every class: [[1,[8]],[2,[4]],[4,[2,5]],[8,[3,3,5]],[12,[2,3,5]],[14,[2,4]],[14,[2,4]],[5,[2,8]],[10,[4,8]],[9,[3,8]],[10,[0,4]],[10,[2,2,4]]]
+K 8 WITNESS index 10 abelian invariants [0,4]
+TABLE k=8 over=H index=10
+A 2 4 1 5 3 8 10 9 7 6
+B 4 6 7 3 1 9 5 2 10 8
+T 6 9 2 10 8 3 1 7 5 4
+K 9 abelian invariants of G_k [9] ; of the kernel of G_k -> Z/k (the Fibonacci group) [2,2,19]
+K 9 classes of subgroups of index at most 14: 7 ; with a 0 among the abelian invariants: 0
+K 9 [index, abelian invariants] of every class: [[1,[9]],[3,[2,2,3]],[9,[2,2,19]],[6,[3,4]],[4,[2,9]],[8,[9]],[12,[2,3]]]
+K 9 NO WITNESS of index at most 14
+K 10 abelian invariants of G_k [2,5] ; of the kernel of G_k -> Z/k (the Fibonacci group) [11,11]
+K 10 classes of subgroups of index at most 14: 9 ; with a 0 among the abelian invariants: 1
+K 10 [index, abelian invariants] of every class: [[1,[2,5]],[2,[5]],[5,[2,11]],[10,[11,11]],[12,[3,5]],[11,[2,2,2,5]],[12,[3,5]],[11,[2,2,2,5]],[11,[0,2,5]]]
+K 10 WITNESS index 11 abelian invariants [0,2,5]
+TABLE k=10 over=H index=11
+A 2 6 1 7 8 11 9 10 3 4 5
+B 4 7 10 11 1 9 5 2 8 6 3
+T 1 4 5 8 10 11 2 6 7 9 3
+K 11 abelian invariants of G_k [11] ; of the kernel of G_k -> Z/k (the Fibonacci group) [199]
+K 11 classes of subgroups of index at most 14: 2 ; with a 0 among the abelian invariants: 0
+K 11 [index, abelian invariants] of every class: [[1,[11]],[11,[199]]]
+K 11 NO WITNESS of index at most 14
+K 12 abelian invariants of G_k [3,4] ; of the kernel of G_k -> Z/k (the Fibonacci group) [5,8,8]
+K 12 classes of subgroups of index at most 14: 26 ; with a 0 among the abelian invariants: 6
+K 12 [index, abelian invariants] of every class: [[1,[3,4]],[2,[2,3]],[3,[2,2,4]],[4,[3,5]],[6,[2,4,4]],[12,[5,8,8]],[6,[2,4,4]],[6,[0,2,4]],[12,[0,2,2,4]],[12,[8,8]],[10,[2,3,8]],[9,[2,2,4]],[12,[2,4,8]],[12,[2,4,8]],[12,[3,3,8]],[12,[0,2,4]],[12,[0,2,4]],[4,[2,3,4]],[5,[3,3,4]],[12,[2,2,3,4]],[8,[2,3,4]],[8,[0,2,3]],[12,[2,4,4,4]],[12,[0,0,2,2]],[10,[2,3,3,3]],[8,[2,3,4]]]
+K 12 WITNESS index 6 abelian invariants [0,2,4]
+TABLE k=12 over=H index=6
+A 1 2 5 6 3 4
+B 2 1 3 6 5 4
+T 3 5 6 1 4 2
+K 6 linear parts: a homomorphism: true ; order of the image 24 ; abelian invariants of the kernel [0,0,0]

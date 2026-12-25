@@ -1,0 +1,17 @@
+run F       n = 3  h0/h1: W0 = 1/0  We = 0/0  V = 0/1  S = 0/0  -- the table: the same; the GAP program: the same
+run LF      n = 2  h0/h1: W0 = 1/0  We = 0/0  chi11+ = 0/0  chi11- = 0/1  V = 0/1  S = 0/0  V*chi11 = 0/0  S*chi11 = 1/0  -- the table: the same; the GAP program: the same
+run LLF     n = 3  h0/h1: W0 = 1/0  We = 0/0  V = 0/1  S = 0/0  -- the table: the same; the GAP program: the same
+run FFF     n = 1  h0/h1: W0 = 1/0  We = 0/0  chi01+ = 0/0  chi01- = 0/1  chi10+ = 0/0  chi10- = 0/1  chi11+ = 0/0  chi11- = 0/1  V = 0/3  S = 0/0  V*chi01 = 0/2  S*chi01 = 1/0  V*chi10 = 0/2  S*chi10 = 1/0  V*chi11 = 0/2  S*chi11 = 1/0  -- the table: the same; the GAP program: the same
+run LFFF    n = 2  h0/h1: W0 = 1/0  We = 0/0  chi01+ = 0/0  chi01- = 0/1  V = 0/1  S = 0/0  V*chi01 = 0/0  S*chi01 = 1/0  -- the table: the same; the GAP program: the same
+run LLLLF   n = 3  h0/h1: W0 = 1/0  We = 0/0  V = 0/1  S = 0/0  -- the table: the same; the GAP program: the same
+run LFLFF   n = 3  h0/h1: W0 = 1/0  We = 0/0  V = 0/1  S = 0/0  -- the table: the same; the GAP program: the same
+run FFFFF   n = 3  h0/h1: W0 = 1/0  We = 0/0  V = 0/1  S = 0/0  -- the table: the same; the GAP program: the same
+run LLLLLF  n = 2  h0/h1: W0 = 1/0  We = 0/0  chi11+ = 0/0  chi11- = 0/1  V = 0/1  S = 0/0  V*chi11 = 0/0  S*chi11 = 1/0  -- the table: the same; the GAP program: the same
+run LLLFFF  n = 2  h0/h1: W0 = 1/0  We = 0/0  chi01+ = 0/0  chi01- = 0/1  V = 0/1  S = 0/0  V*chi01 = 0/0  S*chi01 = 1/0  -- the table: the same; the GAP program: the same
+run LFLFLF  n = 2  h0/h1: W0 = 1/0  We = 0/0  chi11+ = 0/0  chi11- = 0/1  V = 0/1  S = 0/0  V*chi11 = 0/0  S*chi11 = 1/0  -- the table: the same; the GAP program: the same
+
+classes of odd runs of at most 6 adds, made from compositions: 16; with a hand: 11; rows of the table: 11
+entries of h1_table.tsv and h0_table.tsv set against the affine computation: 176 (the cells '-' among them)
+rotations of the runs with a hand: 36; with the same axis and the same numbers: 36
+bundles set against the GAP program (h0, h1, the axis and the group made abelian): 76; the same: 76
+disagreements in all: 0

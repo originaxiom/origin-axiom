@@ -1,0 +1,26 @@
+1. k = 9: 9 classes of subgroups of index at most 22
+      index 1, abelian invariants [ 9 ]
+      index 3, abelian invariants [ 2, 2, 3 ]
+      index 9, abelian invariants [ 2, 2, 19 ]
+      index 6, abelian invariants [ 3, 4 ]
+      index 18, abelian invariants [ 4, 19 ]
+      index 4, abelian invariants [ 2, 9 ]
+      index 8, abelian invariants [ 9 ]
+      index 19, abelian invariants [ 9 ]
+      index 12, abelian invariants [ 2, 3 ]
+      with infinite abelianisation: 0
+1. k = 11: 2 classes of subgroups of index at most 22
+      index 1, abelian invariants [ 11 ]
+      index 11, abelian invariants [ 199 ]
+      with infinite abelianisation: 0
+2. k = 9: F(2, k) has index 9 and abelian invariants [ [ 2, 2 ], [ 19, 1 ] ]
+      derived subgroup number 1: index 684 in G_k, abelian invariants [ [ 2, 1 ] ]
+      derived subgroup number 2: index 1368 in G_k, abelian invariants [ [ 5, 18 ] ]
+2. k = 11: F(2, k) has index 11 and abelian invariants [ [ 199, 1 ] ]
+      derived subgroup number 1: index 2189 in G_k, abelian invariants [  ]
+3. k = 9, the semilinear group of the line over the field of 8 elements (order 1512): 24 pairs (B, T) up to conjugacy of T, T not 1; images that are not solvable: 0
+3. k = 9, the semilinear group of the line over the field of 27 elements (order 58968): 80 pairs (B, T) up to conjugacy of T, T not 1; images that are not solvable: 0
+3. k = 9, the semilinear group of the line over the field of 64 elements (order 1572480): 282 pairs (B, T) up to conjugacy of T, T not 1; images that are not solvable: 0
+3. k = 11, the semilinear group of the line over the field of 11 elements (order 1320): 1 pairs (B, T) up to conjugacy of T, T not 1; images that are not solvable: 0
+3. k = 11, the semilinear group of the line over the field of 23 elements (order 12144): 5 pairs (B, T) up to conjugacy of T, T not 1; images that are not solvable: 0
+3. k = 11, the semilinear group of the line over the field of 32 elements (order 163680): 1 pairs (B, T) up to conjugacy of T, T not 1; images that are not solvable: 0

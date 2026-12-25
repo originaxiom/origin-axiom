@@ -1,0 +1,5 @@
+order of the group: 240
+elements of determinant -1: 120
+their orders, with multiplicity: [ [ 2, 30 ], [ 4, 2 ], [ 12, 40 ], [ 20, 48 ] ]
+orders by trace (as an integer 0..4): [ [ [ 0, 2 ], 30 ], [ [ 1, 4 ], 1 ], [ [ 1, 20 ], 24 ], [ [ 2, 12 ], 20 ], [ [ 3, 12 ], 20 ], [ [ 4, 4 ], 1 ], [ [ 4, 20 ], 24 ] ]
+order of the tick: 20; of L F: 12; of F F F: 20; of F L L L L: 2

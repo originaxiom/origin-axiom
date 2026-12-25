@@ -1,0 +1,9 @@
+SnapPy m000: generators ['a', 'b'], relators ['aabbAB'], curves on the end [('bbabABBa', 'aa')]
+a -> T^-1, b -> B T takes the relator to ttBTBTb; a cyclic conjugate of the tick's relator or its inverse: True; the substitution is invertible (T = a^-1, B = b a): True
+SnapPy's second curve on the end goes to tt (T T inverted: True)
+m000 is orientable: False; ends: 1; its two-sided cover is isometric to the complement of 4_1: True
+cone of order 4 along 4_1: volume 0.507471 (SnapPy, numerical); the closing of the tick with an axis of order 4, group G_8: 0.253735
+cone of order 5 along 4_1: volume 0.937207 (SnapPy, numerical); the closing of the tick with an axis of order 5, group G_10: 0.468603
+cone of order 6 along 4_1: volume 1.221287 (SnapPy, numerical); the closing of the tick with an axis of order 6, group G_12: 0.610644
+cone of order 7 along 4_1: volume 1.411755 (SnapPy, numerical); the closing of the tick with an axis of order 7, group G_14: 0.705877
+cone of order 8 along 4_1: volume 1.543863 (SnapPy, numerical); the closing of the tick with an axis of order 8, group G_16: 0.771932

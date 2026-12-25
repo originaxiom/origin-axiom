@@ -1,0 +1,68 @@
+1. The finite ones
+   k = 1: order 1, 1; cosets of < T >: 1; conjugates of T: 1; F(2, k) by its own presentation: order 1, 1
+   k = 2: order 2, C2; cosets of < T >: 1; conjugates of T: 1; F(2, k) by its own presentation: order 1, 1
+   k = 3: order 24, SL(2,3); cosets of < T >: 8; conjugates of T: 4; F(2, k) by its own presentation: order 8, Q8
+   k = 4: order 20, C5 : C4; cosets of < T >: 5; conjugates of T: 5; F(2, k) by its own presentation: order 5, C5
+   k = 5: order 55, C11 : C5; cosets of < T >: 11; conjugates of T: 11; F(2, k) by its own presentation: order 11, C11
+   k = 7: order 203, C29 : C7; cosets of < T >: 29; conjugates of T: 29; F(2, k) by its own presentation: order 29, C29
+2. k = 6 .. 12: classes of subgroups of index at most 14; those with infinite abelianisation,
+   with the action of B and T on the cosets (points 0 .. N-1, images listed)
+   k = 6: 19 classes, of index [ 1, 2, 3, 4, 6, 8, 9, 12 ]
+      index 6, abelian invariants [ 0, 2, 2 ]
+         B: [ 1, 0, 2, 5, 4, 3 ]
+         T: [ 2, 4, 5, 0, 3, 1 ]
+      index 12, abelian invariants [ 0, 2, 2 ]
+         B: [ 1, 0, 2, 5, 4, 3, 8, 7, 6, 9, 11, 10 ]
+         T: [ 2, 4, 6, 0, 8, 1, 10, 3, 11, 5, 7, 9 ]
+      index 12, abelian invariants [ 0, 4 ]
+         B: [ 1, 5, 0, 3, 9, 2, 8, 11, 6, 4, 10, 7 ]
+         T: [ 3, 6, 8, 7, 0, 10, 4, 1, 11, 2, 9, 5 ]
+      index 12, abelian invariants [ 0, 2, 2 ]
+         B: [ 1, 5, 0, 3, 9, 2, 8, 11, 6, 4, 10, 7 ]
+         T: [ 3, 6, 8, 9, 0, 10, 11, 1, 4, 2, 7, 5 ]
+      index 8, abelian invariants [ 0, 3 ]
+         B: [ 2, 4, 0, 5, 1, 3, 7, 6 ]
+         T: [ 3, 5, 6, 0, 7, 4, 1, 2 ]
+      index 12, abelian invariants [ 0, 0, 2 ]
+         B: [ 2, 5, 0, 6, 11, 1, 3, 9, 10, 7, 8, 4 ]
+         T: [ 3, 6, 8, 7, 0, 10, 4, 1, 11, 2, 9, 5 ]
+   k = 7: 2 classes, of index [ 1, 7 ]
+      none with infinite abelianisation
+   k = 8: 12 classes, of index [ 1, 2, 4, 5, 8, 9, 10, 12, 14 ]
+      index 10, abelian invariants [ 0, 4 ]
+         B: [ 3, 5, 6, 2, 0, 8, 4, 1, 9, 7 ]
+         T: [ 5, 8, 1, 9, 7, 2, 0, 6, 4, 3 ]
+   k = 9: 7 classes, of index [ 1, 3, 4, 6, 8, 9, 12 ]
+      none with infinite abelianisation
+   k = 10: 9 classes, of index [ 1, 2, 5, 10, 11, 12 ]
+      index 11, abelian invariants [ 0, 2, 5 ]
+         B: [ 3, 6, 9, 10, 0, 8, 4, 1, 7, 5, 2 ]
+         T: [ 0, 3, 4, 7, 9, 10, 1, 5, 6, 8, 2 ]
+   k = 11: 2 classes, of index [ 1, 11 ]
+      none with infinite abelianisation
+   k = 12: 26 classes, of index [ 1, 2, 3, 4, 5, 6, 8, 9, 10, 12 ]
+      index 6, abelian invariants [ 0, 2, 4 ]
+         B: [ 1, 0, 2, 5, 4, 3 ]
+         T: [ 2, 4, 5, 0, 3, 1 ]
+      index 12, abelian invariants [ 0, 2, 2, 4 ]
+         B: [ 1, 0, 2, 5, 4, 3, 8, 7, 6, 9, 11, 10 ]
+         T: [ 2, 4, 6, 0, 8, 1, 10, 3, 11, 5, 7, 9 ]
+      index 12, abelian invariants [ 0, 2, 4 ]
+         B: [ 1, 5, 0, 3, 9, 2, 8, 11, 6, 4, 10, 7 ]
+         T: [ 3, 6, 8, 7, 0, 10, 4, 1, 11, 2, 9, 5 ]
+      index 12, abelian invariants [ 0, 2, 4 ]
+         B: [ 1, 5, 0, 3, 9, 2, 8, 11, 6, 4, 10, 7 ]
+         T: [ 3, 6, 8, 9, 0, 10, 11, 1, 4, 2, 7, 5 ]
+      index 8, abelian invariants [ 0, 2, 3 ]
+         B: [ 2, 4, 0, 5, 1, 3, 7, 6 ]
+         T: [ 3, 5, 6, 0, 7, 4, 1, 2 ]
+      index 12, abelian invariants [ 0, 0, 2, 2 ]
+         B: [ 2, 5, 0, 6, 11, 1, 3, 9, 10, 7, 8, 4 ]
+         T: [ 3, 6, 8, 7, 0, 10, 4, 1, 11, 2, 9, 5 ]
+3. Homomorphisms: pairs (B, T) in the target that obey the relators of the source (A = T B T^-1)
+   G_3 -> G_4: 1 homomorphisms; images of order [ 1 ]; 0 send T to T
+   G_4 -> G_3: 8 homomorphisms; images of order [ 1, 2, 4 ]; 0 send T to T
+   G_6 -> G_3: 66 homomorphisms; images of order [ 1, 2, 3, 6, 24 ]; 4 send T to T
+   G_6 -> G_4: 6 homomorphisms; images of order [ 1, 2 ]; 0 send T to T
+   G_6 -> the symmetric group on five things: 186 homomorphisms, 0 with one orbit
+   the image of G in G_3 x G_4: 480 elements of 480; T has order 12

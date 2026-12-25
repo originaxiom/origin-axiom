@@ -1,0 +1,27 @@
+closed run F  n = 3  ab = [ 2, 3 ]  h0/h1:  W0 = 1/0  We = 0/0  V = 0/1  S = 0/0
+       run F  the two-sided cover made abelian: [ 3 ]
+closed run LF  n = 2  ab = [ 2, 4 ]  h0/h1:  W0 = 1/0  We = 0/0  chi11+ = 0/0  chi11- = 0/1  V = 0/1  S = 0/0  V*chi11 = 0/0  S*chi11 = 1/0
+       run LF  the two-sided cover made abelian: [ 2, 2, 2 ]
+closed run LLF  n = 3  ab = [ 2, 3, 3 ]  h0/h1:  W0 = 1/0  We = 0/0  V = 0/1  S = 0/0
+       run LLF  the two-sided cover made abelian: [ 3, 3, 3 ]
+closed run FFF  n = 1  ab = [ 2, 2, 2 ]  h0/h1:  W0 = 1/0  We = 0/0  chi01+ = 0/0  chi01- = 0/1  chi10+ = 0/0  chi10- = 0/1  chi11+ = 0/0  chi11- = 0/1  V = 0/3  S = 0/0  V*chi01 = 0/2  V*chi10 = 0/2  V*chi11 = 0/2  S*chi01 = 1/0  S*chi10 = 1/0  S*chi11 = 1/0
+       run FFF  the two-sided cover made abelian: [ 4, 4 ]
+closed run LFFF  n = 2  ab = [ 2, 3, 4 ]  h0/h1:  W0 = 1/0  We = 0/0  chi01+ = 0/0  chi01- = 0/1  V = 0/1  S = 0/0  V*chi01 = 0/0  S*chi01 = 1/0
+       run LFFF  the two-sided cover made abelian: [ 2, 2, 2, 3, 3 ]
+closed run LLLLF  n = 3  ab = [ 2, 3, 5 ]  h0/h1:  W0 = 1/0  We = 0/0  V = 0/1  S = 0/0
+       run LLLLF  the two-sided cover made abelian: [ 3, 5, 5 ]
+closed run LFLFF  n = 3  ab = [ 2, 3, 9 ]  h0/h1:  W0 = 1/0  We = 0/0  V = 0/1  S = 0/0
+       run LFLFF  the two-sided cover made abelian: [ 3, 9, 9 ]
+closed run FFFFF  n = 3  ab = [ 2, 3, 11 ]  h0/h1:  W0 = 1/0  We = 0/0  V = 0/1  S = 0/0
+       run FFFFF  the two-sided cover made abelian: [ 3, 11, 11 ]
+closed run LLLLLF  n = 2  ab = [ 2, 3, 4 ]  h0/h1:  W0 = 1/0  We = 0/0  chi11+ = 0/0  chi11- = 0/1  V = 0/1  S = 0/0  V*chi11 = 0/0  S*chi11 = 1/0
+       run LLLLLF  the two-sided cover made abelian: [ 2, 2, 2, 3, 3 ]
+closed run LLLFFF  n = 2  ab = [ 2, 4, 5 ]  h0/h1:  W0 = 1/0  We = 0/0  chi01+ = 0/0  chi01- = 0/1  V = 0/1  S = 0/0  V*chi01 = 0/0  S*chi01 = 1/0
+       run LLLFFF  the two-sided cover made abelian: [ 2, 2, 2, 5, 5 ]
+closed run LFLFLF  n = 2  ab = [ 2, 4, 7 ]  h0/h1:  W0 = 1/0  We = 0/0  chi11+ = 0/0  chi11- = 0/1  V = 0/1  S = 0/0  V*chi11 = 0/0  S*chi11 = 1/0
+       run LFLFLF  the two-sided cover made abelian: [ 2, 2, 2, 7, 7 ]
+open   run F  n = 3  ab = [ 0 ]  h0/h1:  W0 = 1/1  We = 0/0  V = 0/1  S = 0/0
+open   run LLF  n = 3  ab = [ 0, 3 ]  h0/h1:  W0 = 1/1  We = 0/0  V = 0/1  S = 0/0
+open   run FFF  n = 1  ab = [ 0, 2, 2 ]  h0/h1:  W0 = 1/1  We = 0/0  chi01+ = 0/0  chi01- = 0/1  chi10+ = 0/0  chi10- = 0/1  chi11+ = 0/0  chi11- = 0/1  V = 0/3  S = 0/0  V*chi01 = 0/2  V*chi10 = 0/2  V*chi11 = 0/2  S*chi01 = 1/1  S*chi10 = 1/1  S*chi11 = 1/1
+closed run LLLLFFF  n = 1  ab = [ 2, 2, 2, 3 ]  h0/h1:  W0 = 1/0  We = 0/0  chi01+ = 0/0  chi01- = 0/1  chi10+ = 0/0  chi10- = 0/1  chi11+ = 0/0  chi11- = 0/1  V = 0/3  S = 0/0  V*chi01 = 0/2  V*chi10 = 0/2  V*chi11 = 0/2  S*chi01 = 1/0  S*chi10 = 1/0  S*chi11 = 1/0
+       run LLLLFFF  the two-sided cover made abelian: [ 3, 3, 4, 4 ]

@@ -1,0 +1,284 @@
+K4 first computation. Fields of SU(5) along an odd run, and the closing along T T with an axis of order n.
+Phases are fractions of a full turn. A state of weight w has the phase 1/4 + w round T (the quarter, B2063).
+Condition used for every state (B2064, script two_closings.py): n (2 (1/4 + w) + 2 b s) = 1/2 modulo 1 for s = +1, -1.
+
+1. WHICH FIELDS GO OVER
+   Searched without assuming the answer: all classes of g whose phases are multiples of 1/(4n), and for n up to 3
+   of 1/(10n) as well. "expected" is the number of classes with g^(2n) = 1 when n is an odd multiple of the least
+   axis, and 0 otherwise.
+   turn none      axis  1: expected     3; found grid 1/4: 3 (the fifteen charged alone: 3); grid 1/10: 3 (the fifteen charged alone: 3)
+   turn none      axis  2: expected     0; found grid 1/8: 0 (the fifteen charged alone: 0); grid 1/20: 0 (the fifteen charged alone: 0)
+   turn none      axis  3: expected    42; found grid 1/12: 42 (the fifteen charged alone: 42); grid 1/30: 42 (the fifteen charged alone: 42)
+   turn none      axis  4: expected     0; found grid 1/16: 0 (the fifteen charged alone: 0)
+   turn none      axis  5: expected   201; found grid 1/20: 201 (the fifteen charged alone: 201)
+   turn none      axis  6: expected     0; found grid 1/24: 0 (the fifteen charged alone: 0)
+   turn none      axis  7: expected   612; found grid 1/28: 612 (the fifteen charged alone: 612)
+   turn none      axis  8: expected     0; found grid 1/32: 0 (the fifteen charged alone: 0)
+   turn none      axis  9: expected  1463; found grid 1/36: 1463 (the fifteen charged alone: 1463)
+   turn none      axis 10: expected     0; found grid 1/40: 0 (the fifteen charged alone: 0)
+   turn a quarter axis  1: expected     0; found grid 1/4: 0 (the fifteen charged alone: 0); grid 1/10: 0 (the fifteen charged alone: 0)
+   turn a quarter axis  2: expected    14; found grid 1/8: 14 (the fifteen charged alone: 14); grid 1/20: 14 (the fifteen charged alone: 14)
+   turn a quarter axis  3: expected     0; found grid 1/12: 0 (the fifteen charged alone: 0); grid 1/30: 0 (the fifteen charged alone: 0)
+   turn a quarter axis  4: expected     0; found grid 1/16: 0 (the fifteen charged alone: 0)
+   turn a quarter axis  5: expected     0; found grid 1/20: 0 (the fifteen charged alone: 0)
+   turn a quarter axis  6: expected   364; found grid 1/24: 364 (the fifteen charged alone: 364)
+   turn a quarter axis  7: expected     0; found grid 1/28: 0 (the fifteen charged alone: 0)
+   turn a quarter axis  8: expected     0; found grid 1/32: 0 (the fifteen charged alone: 0)
+   turn a quarter axis  9: expected     0; found grid 1/36: 0 (the fifteen charged alone: 0)
+   turn a quarter axis 10: expected  2126; found grid 1/40: 2126 (the fifteen charged alone: 2126)
+   turn a third   axis  1: expected     0; found grid 1/4: 0 (the fifteen charged alone: 0); grid 1/10: 0 (the fifteen charged alone: 0)
+   turn a third   axis  2: expected     0; found grid 1/8: 0 (the fifteen charged alone: 0); grid 1/20: 0 (the fifteen charged alone: 0)
+   turn a third   axis  3: expected    42; found grid 1/12: 42 (the fifteen charged alone: 42); grid 1/30: 42 (the fifteen charged alone: 42)
+   turn a third   axis  4: expected     0; found grid 1/16: 0 (the fifteen charged alone: 0)
+   turn a third   axis  5: expected     0; found grid 1/20: 0 (the fifteen charged alone: 0)
+   turn a third   axis  6: expected     0; found grid 1/24: 0 (the fifteen charged alone: 0)
+   turn a third   axis  7: expected     0; found grid 1/28: 0 (the fifteen charged alone: 0)
+   turn a third   axis  8: expected     0; found grid 1/32: 0 (the fifteen charged alone: 0)
+   turn a third   axis  9: expected  1463; found grid 1/36: 1463 (the fifteen charged alone: 1463)
+   turn a third   axis 10: expected     0; found grid 1/40: 0 (the fifteen charged alone: 0)
+   turn a half    axis  1: expected     0; found grid 1/4: 0 (the fifteen charged alone: 0); grid 1/10: 0 (the fifteen charged alone: 0)
+   turn a half    axis  2: expected     0; found grid 1/8: 0 (the fifteen charged alone: 0); grid 1/20: 0 (the fifteen charged alone: 0)
+   turn a half    axis  3: expected     0; found grid 1/12: 0 (the fifteen charged alone: 0); grid 1/30: 0 (the fifteen charged alone: 0)
+   turn a half    axis  4: expected     0; found grid 1/16: 0 (the fifteen charged alone: 0)
+   turn a half    axis  5: expected     0; found grid 1/20: 0 (the fifteen charged alone: 0)
+   turn a half    axis  6: expected     0; found grid 1/24: 0 (the fifteen charged alone: 0)
+   turn a half    axis  7: expected     0; found grid 1/28: 0 (the fifteen charged alone: 0)
+   turn a half    axis  8: expected     0; found grid 1/32: 0 (the fifteen charged alone: 0)
+   turn a half    axis  9: expected     0; found grid 1/36: 0 (the fifteen charged alone: 0)
+   turn a half    axis 10: expected     0; found grid 1/40: 0 (the fifteen charged alone: 0)
+   every class found has g^(2n) = 1, and the counts agree with the expectation in every line: True
+   So: the field cannot mend an axis on which the state alone does not close, and on such an axis g goes over
+   exactly if g^(2n) = 1, that is, if all five phases are multiples of 1/(2n).
+
+   The number of classes with g^N = 1 (multisets of five N-th roots of one with product one):
+   formula (C(N+4, 5) + [5 divides N] 4N/5) / N against enumeration, N = 1 .. 44: True
+   axis n : classes with g^(2n) = 1
+   1 : 3, 2 : 14, 3 : 42, 4 : 99, 5 : 201, 6 : 364, 7 : 612, 8 : 969, 9 : 1463, 10 : 2126, 11 : 2990, 12 : 4095, 13 : 5481, 14 : 7192, 15 : 9276
+
+2. THE LEAST AXIS: THE LISTS
+   Columns: the five phases; the order of g; the subgroup of SU(5) that commutes with g and its dimension;
+   the hands of the five-bar (states in the order of the phases), of the ten (pairs 12 13 14 15 23 24 25 34 35 45)
+   and of the one, by B2053's rule -S/2 at the phase 1/4 + weight (- is the hand of the still field's states);
+   whether sum hand x charge^3 vanishes for the four commuting charges (cubic), and sum hand x charge (mixed).
+
+   The cube turned by none (b = 0), axis 1: 3 classes (3 up to g and its inverse)
+   0 0 0 0 0              order 1  SU(5)                    dim 24  five-bar -----  ten ----------  one -  cubic 0     mixed 0       ALL FIFTEEN EQUAL
+   0 0 0 1/2 1/2          order 2  S(U(3)xU(2))             dim 12  five-bar ---++  ten --++-++++-  one -  cubic not 0 mixed 0
+   0 1/2 1/2 1/2 1/2      order 2  S(U(4)xU(1))             dim 16  five-bar -++++  ten ++++------  one -  cubic not 0 mixed not 0
+
+   The cube turned by a quarter (b = 1/8), axis 2: 14 classes (10 up to g and its inverse)
+   0 0 0 0 0              order 1  SU(5)                    dim 24  five-bar -----  ten ----------  one -  cubic 0     mixed 0       ALL FIFTEEN EQUAL
+   0 0 0 1/2 1/2          order 2  S(U(3)xU(2))             dim 12  five-bar ---++  ten --++-++++-  one -  cubic not 0 mixed 0
+   0 1/2 1/2 1/2 1/2      order 2  S(U(4)xU(1))             dim 16  five-bar -++++  ten ++++------  one -  cubic not 0 mixed not 0
+   0 0 0 1/4 3/4          order 4  S(U(3)xU(1)xU(1))        dim 10  five-bar ---00  ten --00-0000-  one -  cubic not 0 mixed 0
+   0 0 1/4 1/4 1/2        order 4  S(U(2)xU(2)xU(1))        dim  8  five-bar --00+  ten -00+00++00  one -  cubic not 0 mixed 0
+   0 0 1/2 3/4 3/4        order 4  S(U(2)xU(2)xU(1))        dim  8  five-bar --+00  ten -+00+0000+  one -  cubic not 0 mixed 0
+   0 1/4 1/4 1/4 1/4      order 4  S(U(4)xU(1))             dim 16  five-bar -0000  ten 0000++++++  one -  cubic not 0 mixed not 0
+   0 1/4 1/4 3/4 3/4      order 4  S(U(2)xU(2)xU(1))        dim  8  five-bar -0000  ten 0000+----+  one -  cubic not 0 mixed not 0
+   0 1/4 1/2 1/2 3/4      order 4  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar -0++0  ten 0++000--00  one -  cubic not 0 mixed not 0
+   0 3/4 3/4 3/4 3/4      order 4  S(U(4)xU(1))             dim 16  five-bar -0000  ten 0000++++++  one -  cubic not 0 mixed not 0
+   1/4 1/4 1/4 1/2 3/4    order 4  S(U(3)xU(1)xU(1))        dim 10  five-bar 000+0  ten ++0-+0-0-0  one -  cubic not 0 mixed not 0
+   1/4 1/4 1/2 1/2 1/2    order 4  S(U(3)xU(2))             dim 12  five-bar 00+++  ten +000000---  one -  cubic not 0 mixed not 0
+   1/4 1/2 3/4 3/4 3/4    order 4  S(U(3)xU(1)xU(1))        dim 10  five-bar 0+000  ten 0---000+++  one -  cubic not 0 mixed not 0
+   1/2 1/2 1/2 3/4 3/4    order 4  S(U(3)xU(2))             dim 12  five-bar +++00  ten --00-0000+  one -  cubic not 0 mixed not 0
+
+   The cube turned by a third (b = 1/6), axis 3: 42 classes (26 up to g and its inverse)
+   0 0 0 0 0              order 1  SU(5)                    dim 24  five-bar -----  ten ----------  one -  cubic 0     mixed 0       ALL FIFTEEN EQUAL
+   0 0 0 1/2 1/2          order 2  S(U(3)xU(2))             dim 12  five-bar ---++  ten --++-++++-  one -  cubic not 0 mixed 0
+   0 1/2 1/2 1/2 1/2      order 2  S(U(4)xU(1))             dim 16  five-bar -++++  ten ++++------  one -  cubic not 0 mixed not 0
+   0 0 0 1/3 2/3          order 3  S(U(3)xU(1)xU(1))        dim 10  five-bar ---00  ten --00-0000-  one -  cubic not 0 mixed 0
+   0 0 1/3 1/3 1/3        order 3  S(U(3)xU(2))             dim 12  five-bar --000  ten -000000000  one -  cubic not 0 mixed 0
+   0 0 2/3 2/3 2/3        order 3  S(U(3)xU(2))             dim 12  five-bar --000  ten -000000000  one -  cubic not 0 mixed 0
+   0 1/3 1/3 2/3 2/3      order 3  S(U(2)xU(2)xU(1))        dim  8  five-bar -0000  ten 00000----0  one -  cubic not 0 mixed not 0
+   1/3 1/3 1/3 1/3 2/3    order 3  S(U(4)xU(1))             dim 16  five-bar 00000  ten 000-00-0--  one -  cubic not 0 mixed not 0
+   1/3 2/3 2/3 2/3 2/3    order 3  S(U(4)xU(1))             dim 16  five-bar 00000  ten ----000000  one -  cubic not 0 mixed not 0
+   0 0 0 1/6 5/6          order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar ---00  ten --00-0000-  one -  cubic not 0 mixed 0
+   0 0 1/6 1/6 2/3        order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar --000  ten -000000000  one -  cubic not 0 mixed 0
+   0 0 1/6 1/3 1/2        order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar --00+  ten -00+00++00  one -  cubic not 0 mixed 0
+   0 0 1/3 5/6 5/6        order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar --000  ten -000000000  one -  cubic not 0 mixed 0
+   0 0 1/2 2/3 5/6        order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar --+00  ten -+00+0000+  one -  cubic not 0 mixed 0
+   0 1/6 1/6 1/6 1/2      order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar -000+  ten 000+000000  one -  cubic not 0 mixed not 0
+   0 1/6 1/6 1/3 1/3      order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar -0000  ten 00000++++0  one -  cubic not 0 mixed not 0
+   0 1/6 1/6 5/6 5/6      order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar -0000  ten 00000----0  one -  cubic not 0 mixed not 0
+   0 1/6 1/3 2/3 5/6      order 6  S(U(1)^5)                dim  4  five-bar -0000  ten 0000+0--0+  one -  cubic not 0 mixed not 0
+   0 1/6 1/2 1/2 5/6      order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar -0++0  ten 0++000--00  one -  cubic not 0 mixed not 0
+   0 1/6 1/2 2/3 2/3      order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar -0+00  ten 0+00000000  one -  cubic not 0 mixed not 0
+   0 1/3 1/3 1/2 5/6      order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar -00+0  ten 00+0000000  one -  cubic not 0 mixed not 0
+   0 1/3 1/2 1/2 2/3      order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar -0++0  ten 0++000--00  one -  cubic not 0 mixed not 0
+   0 1/2 5/6 5/6 5/6      order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar -+000  ten +000000000  one -  cubic not 0 mixed not 0
+   0 2/3 2/3 5/6 5/6      order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar -0000  ten 00000++++0  one -  cubic not 0 mixed not 0
+   1/6 1/6 1/6 1/6 1/3    order 6  S(U(4)xU(1))             dim 16  five-bar 00000  ten 000+00+0++  one -  cubic not 0 mixed not 0
+   1/6 1/6 1/6 2/3 5/6    order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar 00000  ten 000-00-0-+  one -  cubic not 0 mixed not 0
+   1/6 1/6 1/3 1/2 5/6    order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar 000+0  ten 0+0-+0-000  one -  cubic not 0 mixed not 0
+   1/6 1/6 1/3 2/3 2/3    order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar 00000  ten 0+00+00--0  one -  cubic not 0 mixed not 0
+   1/6 1/6 1/2 1/2 2/3    order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar 00++0  ten 0000000-00  one -  cubic not 0 mixed not 0
+   1/6 1/3 1/3 1/3 5/6    order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar 00000  ten +++-000000  one -  cubic not 0 mixed not 0
+   1/6 1/3 1/3 1/2 2/3    order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar 000+0  ten ++0000-0-0  one -  cubic not 0 mixed not 0
+   1/6 1/3 1/2 1/2 1/2    order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar 00+++  ten +000000---  one -  cubic not 0 mixed not 0
+   1/6 1/3 5/6 5/6 5/6    order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar 00000  ten +---000000  one -  cubic not 0 mixed not 0
+   1/6 1/2 2/3 5/6 5/6    order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar 0+000  ten 00--000++0  one -  cubic not 0 mixed not 0
+   1/6 2/3 2/3 2/3 5/6    order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar 00000  ten 000-00+0++  one -  cubic not 0 mixed not 0
+   1/3 1/3 1/3 1/2 1/2    order 6  S(U(3)xU(2))             dim 12  five-bar 000++  ten 000000000-  one -  cubic not 0 mixed not 0
+   1/3 1/3 2/3 5/6 5/6    order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar 00000  ten 0-00-00++0  one -  cubic not 0 mixed not 0
+   1/3 1/2 1/2 5/6 5/6    order 6  S(U(2)xU(2)xU(1))        dim  8  five-bar 0++00  ten 0000-00000  one -  cubic not 0 mixed not 0
+   1/3 1/2 2/3 2/3 5/6    order 6  S(U(2)xU(1)xU(1)xU(1))   dim  6  five-bar 0+000  ten 0--00000++  one -  cubic not 0 mixed not 0
+   1/2 1/2 1/2 2/3 5/6    order 6  S(U(3)xU(1)xU(1))        dim 10  five-bar +++00  ten --00-0000+  one -  cubic not 0 mixed not 0
+   1/2 1/2 2/3 2/3 2/3    order 6  S(U(3)xU(2))             dim 12  five-bar ++000  ten -000000000  one -  cubic not 0 mixed not 0
+   2/3 5/6 5/6 5/6 5/6    order 6  S(U(4)xU(1))             dim 16  five-bar 00000  ten ++++000000  one -  cubic not 0 mixed not 0
+
+   turn none      axis 1:  3 classes; all fifteen hands equal on 1; cubic anomaly 0 on 1; mixed 0 on 2; both on 1
+   turn a quarter axis 2: 14 classes; all fifteen hands equal on 1; cubic anomaly 0 on 1; mixed 0 on 5; both on 1
+   turn a third   axis 3: 42 classes; all fifteen hands equal on 1; cubic anomaly 0 on 1; mixed 0 on 10; both on 1
+   In each list the one class free of anomalies is g = 1, the still field: SU(5) whole, all sixteen states of one hand.
+   No state of any class is on a wall (every hand above is -1, 0 or +1).
+
+3. THE STATEMENT "FREE OF ANOMALIES ONLY IF ALL FIFTEEN HANDS ARE EQUAL", COMPUTED AGAIN
+   the fifteen cubes charge^3 as forms in the four commuting charges, on the 20 cubic monomials: rank 14 of 15
+   hands with sum hand x charge^3 = 0: multiples of ['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1']
+   for equal hands sum hand x charge = [0, 0, 0, 0] (the anomaly with gravity vanishes too)
+   The four charges commute with every g, and a cubic form that is invariant under the group commuting with g
+   vanishes if it vanishes on them. So for every g: free of anomalies exactly if the fifteen hands are equal
+   (all -1, all +1, or all 0, "silent").
+
+4. A LARGER AXIS: m TIMES THE LEAST, m ODD
+   For the three turns 2 n (1/4 - b) = m/2, so a state of weight k/(2n) has the still field's hand exactly if
+   |k| < m/2 (k taken between -n and n). All fifteen have it exactly if the phases are k_i/(2n) with integers
+   k_i of sum 0, |k_i| < m/2 and |k_i + k_j| < m/2: the same list of integers for the three turns.
+   Counted two ways: from the classes with g^(2n) = 1 (where feasible) and from the integers.
+   m =  1:   1 with all fifteen hands equal and not 0;  none axis 1: 1 of 3;  a quarter axis 2: 1 of 14;  a third axis 3: 1 of 42
+           by the group that commutes with g: SU(5) 1
+   m =  3:   2 with all fifteen hands equal and not 0;  none axis 3: 2 of 42;  a quarter axis 6: 2 of 364;  a third axis 9: 2 of 1463
+           by the group that commutes with g: SU(5) 1, S(U(3)xU(1)xU(1)) 1
+   m =  5:   6 with all fifteen hands equal and not 0;  none axis 5: 6 of 201;  a quarter axis 10: 6 of 2126;  a third axis 15: 6 of 9276
+           by the group that commutes with g: SU(5) 1, S(U(3)xU(1)xU(1)) 2, S(U(2)xU(2)xU(1)) 3
+   m =  7:  14 with all fifteen hands equal and not 0;  none axis 7: 14 of 612;  a quarter axis 14: 14 of 7192;  a third axis 21: 14 of 32637
+           by the group that commutes with g: SU(5) 1, S(U(3)xU(1)xU(1)) 7, S(U(2)xU(2)xU(1)) 3, S(U(2)xU(1)xU(1)xU(1)) 2, S(U(1)^5) 1
+   m =  9:  31 with all fifteen hands equal and not 0;  none axis 9: 31 of 1463;  a quarter axis 18: 31 of 18278;  a third axis 27: (integers only) of 84854
+           by the group that commutes with g: SU(5) 1, S(U(4)xU(1)) 2, S(U(3)xU(1)xU(1)) 8, S(U(2)xU(2)xU(1)) 8, S(U(2)xU(1)xU(1)xU(1)) 10, S(U(1)^5) 2
+   m = 11:  54 with all fifteen hands equal and not 0;  none axis 11: 54 of 2990;  a quarter axis 22: 54 of 38916;  a third axis 33: (integers only) of 183379
+           by the group that commutes with g: SU(5) 1, S(U(4)xU(1)) 2, S(U(3)xU(1)xU(1)) 11, S(U(2)xU(2)xU(1)) 8, S(U(2)xU(1)xU(1)xU(1)) 26, S(U(1)^5) 6
+   m = 13:  98 with all fifteen hands equal and not 0;  none axis 13: 98 of 5481;  a quarter axis 26: (integers only) of 73458;  a third axis 39: (integers only) of 349812
+           by the group that commutes with g: SU(5) 1, S(U(4)xU(1)) 2, S(U(3)xU(2)) 2, S(U(3)xU(1)xU(1)) 20, S(U(2)xU(2)xU(1)) 15, S(U(2)xU(1)xU(1)xU(1)) 42, S(U(1)^5) 16
+   m = 15: 152 with all fifteen hands equal and not 0;  none axis 15: 152 of 9276;  a quarter axis 30: (integers only) of 127076;  a third axis 45: (integers only) of 609901
+           by the group that commutes with g: SU(5) 1, S(U(4)xU(1)) 2, S(U(3)xU(2)) 2, S(U(3)xU(1)xU(1)) 25, S(U(2)xU(2)xU(1)) 15, S(U(2)xU(1)xU(1)xU(1)) 74, S(U(1)^5) 33
+   all fifteen equal to the hand opposite to the still field's: 0 classes in every enumeration above.
+   m = 3, the fields beside the still one: integers [(-1, 0, 0, 0, 1)], that is g = diag(e(1/2n), e(-1/2n), 1, 1, 1),
+           with n = 3, 6, 9 for no turn, a quarter, a third; the group left is S(U(3)xU(1)xU(1)).
+   the least m with a field beside the still one that leaves S(U(3)xU(2)): m = 13, integers [(-3, -3, 2, 2, 2), (-2, -2, -2, 3, 3)]
+           (the direction of hypercharge; B2063 has |phi| < 1/24 for it on an unturned run with the end open)
+
+   Silent fields (all fifteen hands 0; the one keeps its hand):
+   turn none     : none at any axis (a weight that is a multiple of 1/(2n), n odd, is never at distance 1/4 from 0 and 1/2,
+                   and the hand is 0 only there)
+   turn a quarter: axis 2: 0, axis 6: 0, axis 10: 0, axis 14: 0, axis 18: 0, axis 22: 0, axis 26: 0, axis 30: 0
+   turn a third  : axis 3: 0, axis 9: 0, axis 15: 12, axis 21: 10, axis 27: 32, axis 33: 48, axis 39: 88, axis 45: 122
+                   the first, at axis 15:
+                     1/10 1/10 1/10 1/10 3/5      order 10  S(U(4)xU(1))
+                     1/10 1/10 3/5 3/5 3/5        order 10  S(U(3)xU(2))
+                     1/5 1/5 1/5 1/5 1/5          order  5  SU(5)
+                     1/5 1/5 1/5 7/10 7/10        order 10  S(U(3)xU(2))
+                     1/5 7/10 7/10 7/10 7/10      order 10  S(U(4)xU(1))
+                     3/10 3/10 3/10 3/10 4/5      order 10  S(U(4)xU(1))
+                     3/10 3/10 4/5 4/5 4/5        order 10  S(U(3)xU(2))
+                     2/5 2/5 2/5 2/5 2/5          order  5  SU(5)
+                     2/5 2/5 2/5 9/10 9/10        order 10  S(U(3)xU(2))
+                     2/5 9/10 9/10 9/10 9/10      order 10  S(U(4)xU(1))
+                     3/5 3/5 3/5 3/5 3/5          order  5  SU(5)
+                     4/5 4/5 4/5 4/5 4/5          order  5  SU(5)
+   (enumerated to m = 15 only; for the quarter turn RESULT.md gives an argument by intervals that there is none at any axis)
+   quarter turn, any g with g^N = 1, N = 1 .. 64, whether or not it goes over: classes with all fifteen hands 0: 0
+
+   The centre of SU(5), g = e(k/5) times the identity: it goes over when 5 divides n, first at 5 times the least axis.
+   turn none      axis  5: e(1/5): five-bar - ten +;  e(2/5): five-bar + ten -;  e(3/5): five-bar + ten -;  e(4/5): five-bar - ten +
+   turn a quarter axis 10: e(1/5): five-bar 0 ten +;  e(2/5): five-bar + ten 0;  e(3/5): five-bar + ten 0;  e(4/5): five-bar 0 ten +
+   turn a third   axis 15: e(1/5): five-bar 0 ten 0;  e(2/5): five-bar 0 ten 0;  e(3/5): five-bar 0 ten 0;  e(4/5): five-bar 0 ten 0
+   So the centre is nowhere balanced with a hand; on third turns, from the axis 15 on, it is silent.
+
+5. A SIGN OF TYPE 3 + 2 ON THE FIBRE
+   The sign s = diag(1, 1, 1, -1, -1) is the holonomy along a parity of the counts that the run keeps (unturned runs
+   keep three, quarter turns one, third turns none: moves_field_out.txt). g must commute with s, so g lies in
+   S(U(3)xU(2)), and classes are taken under that group: three phases on the three and two on the two.
+   The group that commutes with g and with s is written S(factors on the three | factors on the two).
+   The closing does not see the fibre: the condition is g^(2n) = 1 as before. The hands follow the same rule, since
+   the run's lift commutes with the parity's unit (moves_field_out.txt).
+   States: d (five-bar, on the three), L (five-bar, on the two), u (ten, three x three), Q (ten, three x two),
+   e (ten, two x two), n (the one).
+
+   The cube turned by none, axis 1: 6 classes; all fifteen hands equal on 1
+   three 0 0 0        two 0 0      order 1  S(U(3) | U(2))                 d ---  L --  u ---  Q ------  e -  n -   ALL FIFTEEN EQUAL
+   three 0 0 0        two 1/2 1/2  order 2  S(U(3) | U(2))                 d ---  L ++  u ---  Q ++++++  e -  n -
+   three 0 0 1/2      two 0 1/2    order 2  S(U(2)xU(1) | U(1)xU(1))       d --+  L -+  u -++  Q -+-++-  e +  n -
+   three 0 1/2 1/2    two 0 0      order 2  S(U(2)xU(1) | U(2))            d -++  L --  u ++-  Q --++++  e -  n -
+   three 0 1/2 1/2    two 1/2 1/2  order 2  S(U(2)xU(1) | U(2))            d -++  L ++  u ++-  Q ++----  e -  n -
+   three 1/2 1/2 1/2  two 0 1/2    order 2  S(U(3) | U(1)xU(1))            d +++  L -+  u ---  Q +-+-+-  e +  n -
+
+   The cube turned by a quarter, axis 2: 50 classes; all fifteen hands equal on 1
+   three 0 0 0        two 0 0      order 1  S(U(3) | U(2))                 d ---  L --  u ---  Q ------  e -  n -   ALL FIFTEEN EQUAL
+   three 0 0 0        two 1/2 1/2  order 2  S(U(3) | U(2))                 d ---  L ++  u ---  Q ++++++  e -  n -
+   three 0 0 1/2      two 0 1/2    order 2  S(U(2)xU(1) | U(1)xU(1))       d --+  L -+  u -++  Q -+-++-  e +  n -
+   three 0 1/2 1/2    two 0 0      order 2  S(U(2)xU(1) | U(2))            d -++  L --  u ++-  Q --++++  e -  n -
+   three 0 1/2 1/2    two 1/2 1/2  order 2  S(U(2)xU(1) | U(2))            d -++  L ++  u ++-  Q ++----  e -  n -
+   three 1/2 1/2 1/2  two 0 1/2    order 2  S(U(3) | U(1)xU(1))            d +++  L -+  u ---  Q +-+-+-  e +  n -
+   three 0 0 0        two 1/4 3/4  order 4  S(U(3) | U(1)xU(1))            d ---  L 00  u ---  Q 000000  e -  n -
+   three 0 0 1/4      two 0 3/4    order 4  S(U(2)xU(1) | U(1)xU(1))       d --0  L -0  u -00  Q -0-00-  e 0  n -
+   three 0 0 1/4      two 1/4 1/2  order 4  S(U(2)xU(1) | U(1)xU(1))       d --0  L 0+  u -00  Q 0+0++0  e 0  n -
+   three 0 0 1/2      two 1/4 1/4  order 4  S(U(2)xU(1) | U(2))            d --+  L 00  u -++  Q 000000  e +  n -
+   three 0 0 1/2      two 3/4 3/4  order 4  S(U(2)xU(1) | U(2))            d --+  L 00  u -++  Q 000000  e +  n -
+   three 0 0 3/4      two 0 1/4    order 4  S(U(2)xU(1) | U(1)xU(1))       d --0  L -0  u -00  Q -0-00-  e 0  n -
+   three 0 0 3/4      two 1/2 3/4  order 4  S(U(2)xU(1) | U(1)xU(1))       d --0  L +0  u -00  Q +0+00+  e 0  n -
+   three 0 1/4 1/4    two 0 1/2    order 4  S(U(2)xU(1) | U(1)xU(1))       d -00  L -+  u 00+  Q -+0000  e +  n -
+   three 0 1/4 1/4    two 1/4 1/4  order 4  S(U(2)xU(1) | U(2))            d -00  L 00  u 00+  Q 00++++  e +  n -
+   three 0 1/4 1/4    two 3/4 3/4  order 4  S(U(2)xU(1) | U(2))            d -00  L 00  u 00+  Q 00----  e +  n -
+   three 0 1/4 1/2    two 0 1/4    order 4  S(U(1)xU(1)xU(1) | U(1)xU(1))  d -0+  L -0  u 0+0  Q -00++0  e 0  n -
+   three 0 1/4 1/2    two 1/2 3/4  order 4  S(U(1)xU(1)xU(1) | U(1)xU(1))  d -0+  L +0  u 0+0  Q +00--0  e 0  n -
+   three 0 1/4 3/4    two 0 0      order 4  S(U(1)xU(1)xU(1) | U(2))       d -00  L --  u 00-  Q --0000  e -  n -
+   three 0 1/4 3/4    two 1/4 3/4  order 4  S(U(1)xU(1)xU(1) | U(1)xU(1))  d -00  L 00  u 00-  Q 00+--+  e -  n -
+   three 0 1/4 3/4    two 1/2 1/2  order 4  S(U(1)xU(1)xU(1) | U(2))       d -00  L ++  u 00-  Q ++0000  e -  n -
+   three 0 1/2 1/2    two 1/4 3/4  order 4  S(U(2)xU(1) | U(1)xU(1))       d -++  L 00  u ++-  Q 000000  e -  n -
+   three 0 1/2 3/4    two 0 3/4    order 4  S(U(1)xU(1)xU(1) | U(1)xU(1))  d -+0  L -0  u +00  Q -0+00+  e 0  n -
+   three 0 1/2 3/4    two 1/4 1/2  order 4  S(U(1)xU(1)xU(1) | U(1)xU(1))  d -+0  L 0+  u +00  Q 0+0--0  e 0  n -
+   three 0 3/4 3/4    two 0 1/2    order 4  S(U(2)xU(1) | U(1)xU(1))       d -00  L -+  u 00+  Q -+0000  e +  n -
+   three 0 3/4 3/4    two 1/4 1/4  order 4  S(U(2)xU(1) | U(2))            d -00  L 00  u 00+  Q 00----  e +  n -
+   three 0 3/4 3/4    two 3/4 3/4  order 4  S(U(2)xU(1) | U(2))            d -00  L 00  u 00+  Q 00++++  e +  n -
+   three 1/4 1/4 1/4  two 0 1/4    order 4  S(U(3) | U(1)xU(1))            d 000  L -0  u +++  Q 0+0+0+  e 0  n -
+   three 1/4 1/4 1/4  two 1/2 3/4  order 4  S(U(3) | U(1)xU(1))            d 000  L +0  u +++  Q 0-0-0-  e 0  n -
+   three 1/4 1/4 1/2  two 0 0      order 4  S(U(2)xU(1) | U(2))            d 00+  L --  u +00  Q 0000++  e -  n -
+   three 1/4 1/4 1/2  two 1/4 3/4  order 4  S(U(2)xU(1) | U(1)xU(1))       d 00+  L 00  u +00  Q +-+-00  e -  n -
+   three 1/4 1/4 1/2  two 1/2 1/2  order 4  S(U(2)xU(1) | U(2))            d 00+  L ++  u +00  Q 0000--  e -  n -
+   three 1/4 1/4 3/4  two 0 3/4    order 4  S(U(2)xU(1) | U(1)xU(1))       d 000  L -0  u +--  Q 0-0-0+  e 0  n -
+   three 1/4 1/4 3/4  two 1/4 1/2  order 4  S(U(2)xU(1) | U(1)xU(1))       d 000  L 0+  u +--  Q +0+0-0  e 0  n -
+   three 1/4 1/2 1/2  two 0 3/4    order 4  S(U(2)xU(1) | U(1)xU(1))       d 0++  L -0  u 00-  Q 0-+0+0  e 0  n -
+   three 1/4 1/2 1/2  two 1/4 1/2  order 4  S(U(2)xU(1) | U(1)xU(1))       d 0++  L 0+  u 00-  Q +00-0-  e 0  n -
+   three 1/4 1/2 3/4  two 0 1/2    order 4  S(U(1)xU(1)xU(1) | U(1)xU(1))  d 0+0  L -+  u 0-0  Q 00+-00  e +  n -
+   three 1/4 1/2 3/4  two 1/4 1/4  order 4  S(U(1)xU(1)xU(1) | U(2))       d 0+0  L 00  u 0-0  Q ++00--  e +  n -
+   three 1/4 1/2 3/4  two 3/4 3/4  order 4  S(U(1)xU(1)xU(1) | U(2))       d 0+0  L 00  u 0-0  Q --00++  e +  n -
+   three 1/4 3/4 3/4  two 0 1/4    order 4  S(U(2)xU(1) | U(1)xU(1))       d 000  L -0  u --+  Q 0+0-0-  e 0  n -
+   three 1/4 3/4 3/4  two 1/2 3/4  order 4  S(U(2)xU(1) | U(1)xU(1))       d 000  L +0  u --+  Q 0-0+0+  e 0  n -
+   three 1/2 1/2 1/2  two 1/4 1/4  order 4  S(U(3) | U(2))                 d +++  L 00  u ---  Q 000000  e +  n -
+   three 1/2 1/2 1/2  two 3/4 3/4  order 4  S(U(3) | U(2))                 d +++  L 00  u ---  Q 000000  e +  n -
+   three 1/2 1/2 3/4  two 0 1/4    order 4  S(U(2)xU(1) | U(1)xU(1))       d ++0  L -0  u -00  Q +0+00-  e 0  n -
+   three 1/2 1/2 3/4  two 1/2 3/4  order 4  S(U(2)xU(1) | U(1)xU(1))       d ++0  L +0  u -00  Q -0-00+  e 0  n -
+   three 1/2 3/4 3/4  two 0 0      order 4  S(U(2)xU(1) | U(2))            d +00  L --  u 00+  Q ++0000  e -  n -
+   three 1/2 3/4 3/4  two 1/4 3/4  order 4  S(U(2)xU(1) | U(1)xU(1))       d +00  L 00  u 00+  Q 00-+-+  e -  n -
+   three 1/2 3/4 3/4  two 1/2 1/2  order 4  S(U(2)xU(1) | U(2))            d +00  L ++  u 00+  Q --0000  e -  n -
+   three 3/4 3/4 3/4  two 0 3/4    order 4  S(U(3) | U(1)xU(1))            d 000  L -0  u +++  Q 0+0+0+  e 0  n -
+   three 3/4 3/4 3/4  two 1/4 1/2  order 4  S(U(3) | U(1)xU(1))            d 000  L 0+  u +++  Q -0-0-0  e 0  n -
+
+   With the sign the one class free of anomalies is again g = 1; the group left is S(U(3)xU(2)), all sixteen of one hand.
+   g = s (the sign continued round T with the other value) goes over as well and gives Q and L the other hand.
+
+6. BESIDE THE CARD'S SETTING: THE TEN AND THE FIVE-BAR WITH OPPOSITE SIGNS
+   B2063, section 3: the sign M of the five-bar and of the ten are tied by the anomalies when the field is still.
+   Here the five-bar is given the phase 3/4 + weight in place of 1/4 + weight (the same closing condition).
+   turn none     : axis 1: 0, axis 3: 0, axis 5: 4, axis 7: 2
+                   axis 5: 1/5 1/5 1/5 1/5 1/5      SU(5)          all fifteen +
+                   axis 5: 2/5 2/5 2/5 2/5 2/5      SU(5)          all fifteen -
+                   axis 5: 3/5 3/5 3/5 3/5 3/5      SU(5)          all fifteen -
+                   axis 5: 4/5 4/5 4/5 4/5 4/5      SU(5)          all fifteen +
+                   axis 7: 1/7 3/14 3/14 3/14 3/14  S(U(4)xU(1))   all fifteen +
+                   axis 7: 11/14 11/14 11/14 11/14 6/7 S(U(4)xU(1))   all fifteen +
+   turn a quarter: axis 2: 0, axis 6: 0, axis 10: 0, axis 14: 0
+   turn a third  : axis 3: 0, axis 9: 0, axis 15: 12, axis 21: 10
+   (the classes counted on third turns from axis 15 are the silent ones of section 4)
+   So with opposite signs nothing is free of anomalies at a least axis, and on unturned runs with an axis of order 5
+   the four elements of SU(5)'s centre other than 1 are.

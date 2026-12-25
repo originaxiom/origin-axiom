@@ -1,0 +1,10 @@
+run LF      chi11-  n = 2  z(a), z(b), z(T) = [-1, 1, 0]  z(l) = -4  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by -4 times the angle, entry (1,1) = -527/625: not 1
+run FFF     chi01-  n = 1  z(a), z(b), z(T) = [-1, 1, 0]  z(l) = -2  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by -2 times the angle, entry (1,1) = -7/25: not 1
+run FFF     chi10-  n = 1  z(a), z(b), z(T) = [0, 1, 0]  z(l) = -2  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by -2 times the angle, entry (1,1) = -7/25: not 1
+run FFF     chi11-  n = 1  z(a), z(b), z(T) = [1, 0, 0]  z(l) = 2  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by 2 times the angle, entry (1,1) = -7/25: not 1
+run LFFF    chi01-  n = 2  z(a), z(b), z(T) = [-2, 3, 0]  z(l) = -4  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by -4 times the angle, entry (1,1) = -527/625: not 1
+run LLLLLF  chi11-  n = 2  z(a), z(b), z(T) = [-1, 1, 0]  z(l) = -4  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by -4 times the angle, entry (1,1) = -527/625: not 1
+run LLLFFF  chi01-  n = 2  z(a), z(b), z(T) = [-2, 5, 0]  z(l) = -4  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by -4 times the angle, entry (1,1) = -527/625: not 1
+run LFLFLF  chi11-  n = 2  z(a), z(b), z(T) = [-1, 1, 0]  z(l) = -4  relators of Gamma(run, n) in the 5 x 5 matrices: the identity  rho(l) = the rotation by -4 times the angle, entry (1,1) = -527/625: not 1
+
+exhibits: 8; faults: 0

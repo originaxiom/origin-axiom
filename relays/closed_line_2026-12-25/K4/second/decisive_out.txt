@@ -1,0 +1,31 @@
+DECISIVE: still field, the cube turned by none: axes up to 60 that close: 1, 3, 5, 7, ... (30 of them); odd multiples of the first: True
+DECISIVE: still field, the cube turned by a quarter: axes up to 60 that close: 2, 6, 10, 14, ... (15 of them); odd multiples of the first: True
+DECISIVE: still field, the cube turned by a third: axes up to 60 that close: 3, 9, 15, 21, ... (10 of them); odd multiples of the first: True
+DECISIVE: still field, the cube turned by a half: axes up to 60 that close: none
+DECISIVE: fields that go over, the cube turned by none: classes at axes 1 to 12: [3, 0, 42, 0, 201, 0, 612, 0, 1463, 0, 2990, 0]; where there are any, the allowed phases are exactly the 2n-th roots and the count is that of g^(2n) = 1: True
+DECISIVE: fields that go over, the cube turned by a quarter: classes at axes 1 to 12: [0, 14, 0, 0, 0, 364, 0, 0, 0, 2126, 0, 0]; where there are any, the allowed phases are exactly the 2n-th roots and the count is that of g^(2n) = 1: True
+DECISIVE: fields that go over, the cube turned by a third: classes at axes 1 to 12: [0, 0, 42, 0, 0, 0, 0, 0, 1463, 0, 0, 0]; where there are any, the allowed phases are exactly the 2n-th roots and the count is that of g^(2n) = 1: True
+DECISIVE: fields that go over, the cube turned by a half: classes at axes 1 to 12: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; where there are any, the allowed phases are exactly the 2n-th roots and the count is that of g^(2n) = 1: True
+DECISIVE: least axis 1, the cube turned by none: 3 classes; fifteen hands equal on 1; cubic and mixed anomaly both zero on 1; those are the still field: True; its sixteen hands: ----------------; equal with the ten turned: 0; states on a wall: 0
+DECISIVE: least axis 2, the cube turned by a quarter: 14 classes; fifteen hands equal on 1; cubic and mixed anomaly both zero on 1; those are the still field: True; its sixteen hands: ----------------; equal with the ten turned: 0; states on a wall: 0
+DECISIVE: least axis 3, the cube turned by a third: 42 classes; fifteen hands equal on 1; cubic and mixed anomaly both zero on 1; those are the still field: True; its sixteen hands: ----------------; equal with the ten turned: 0; states on a wall: 0
+DECISIVE: the sign of type 3 + 2 along the run (g = diag(1, 1, 1, -1, -1)), on the three least axes: none: goes over True, hands ---++--++-++++-, cubic anomaly zero False; a quarter: goes over True, hands ---++--++-++++-, cubic anomaly zero False; a third: goes over True, hands ---++--++-++++-, cubic anomaly zero False
+DECISIVE: cubic anomaly as a map of the fifteen hands: rank 14; kernel [[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]]; the mixed anomaly vanishes on it: True
+DECISIVE: axes m times the least one, m = 1, 3, ..., 13, the cube turned by none: fields with fifteen equal hands and a hand: [1, 2, 6, 14, 31, 54, 98]; with no charged hand at all: [0, 0, 0, 0, 0, 0, 0]; equal only with the ten turned: [0, 0, 4, 2, 6, 8, 14]; S(U(3) x U(2)) is first left by such a field at m = 13, axis 13
+DECISIVE: axes m times the least one, m = 1, 3, ..., 13, the cube turned by a quarter: fields with fifteen equal hands and a hand: [1, 2, 6, 14, 31, 54, 98]; with no charged hand at all: [0, 0, 0, 0, 0, 0, 0]; equal only with the ten turned: [0, 0, 0, 0, 0, 0, 0]; S(U(3) x U(2)) is first left by such a field at m = 13, axis 26
+DECISIVE: axes m times the least one, m = 1, 3, ..., 13, the cube turned by a third: fields with fifteen equal hands and a hand: [1, 2, 6, 14, 31, 54, 98]; with no charged hand at all: [0, 0, 12, 10, 32, 48, 88]; equal only with the ten turned: [0, 0, 0, 0, 0, 0, 0]; S(U(3) x U(2)) is first left by such a field at m = 13, axis 39
+DECISIVE: the lift of a run, last letter leftmost: U rho(x) U^-1 = rho(psi(x)) on: 390 of 390 odd runs of up to 12 adds
+DECISIVE: the moves' own field, the four variants (c = 1, 2; beta = +i, -i) give the same lines: True
+DECISIVE: the moves' own field: relations hold True, swap parity a function of the matrix True, determinants one True
+DECISIVE: the moves' own field: doublet 96, five 240, pairs 11520, odd pairs 5760
+DECISIVE: the moves' own field: orders of W on the odd elements [(2, 30), (4, 2), (12, 40), (20, 48)]
+DECISIVE: the moves' own field: the record's count without the quarter: L 524, Q 2124, nu e u d 0 0 0 0
+DECISIVE: the moves' own field: odd pairs with a hand [('0', 240), ('1/6', 1920), ('1/8', 1440)]; W goes over the least axis on [('0', 60), ('1/6', 480), ('1/8', 384)]
+DECISIVE: the moves' own field: first axis by (turn, order of W): [(('0', 2), ['1']), (('0', 4), ['none']), (('0', 12), ['none']), (('0', 20), ['none']), (('1/6', 2), ['3']), (('1/6', 4), ['none']), (('1/6', 12), ['none']), (('1/6', 20), ['none']), (('1/8', 2), ['2']), (('1/8', 4), ['2']), (('1/8', 12), ['6']), (('1/8', 20), ['10'])]
+DECISIVE: the moves' own field: classes (turn, W) with the fifteen hands equal, either sign of the ten: 0 of 27
+DECISIVE: the moves' own field: the tick F: b = 1/6, order 20, first axes none; F F F: b = 0, order 20, first axes none; L F (add, add, swap): b = 1/8, order 12, first axes [6, 18]; F L L L L: b = 1/6, order 2, first axes [3, 9]
+DECISIVE: the moves' own field: the 390 runs: [('a hand', 233), ('a larger axis only', 94), ('least axis', 59), ('no axis', 80)]
+DECISIVE: parities of the counts a run keeps (390 runs): none: [3]; a quarter: [1]; a third: [0]; the kept parity's unit commutes with U on 165 of 165
+DECISIVE: sign of type 3 + 2 on the fibre, least axis 1, the cube turned by none: 6 classes of fields that commute with it and go over; fifteen hands equal on 1; that one is the still field: True
+DECISIVE: sign of type 3 + 2 on the fibre, least axis 2, the cube turned by a quarter: 50 classes of fields that commute with it and go over; fifteen hands equal on 1; that one is the still field: True
+DECISIVE: 30 lines, 30 as expected

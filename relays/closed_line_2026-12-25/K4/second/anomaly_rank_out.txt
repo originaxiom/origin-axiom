@@ -1,0 +1,13 @@
+K4 second computation: when are the fifteen charged hands free of anomalies. Exact.
+(1) cubic anomaly, by coefficients (20 monomials, 15 states): rank 14; the hands with A3 = 0: [['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1']]
+    on those hands the mixed anomaly A1 is zero
+    the mixed anomaly alone: rank 4, so it leaves 11 free hands; it is the weaker condition
+    the five-bar alone: rank 5 of 5; the ten alone: rank 10 of 10: neither piece is free of anomalies by itself with any hand that is not 0
+(2) cubic anomaly, by its values on 256 integer points: rank 14; the hands with A3 = 0: [['1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1']]
+(3) sympy: rank 14, kernel [[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]]
+    python-flint: rank 14
+So: the fifteen charged hands are free of the cubic anomaly exactly if they are all equal (+1, -1 or 0 each), and
+then the mixed anomaly vanishes too.  The neutral state has the weight 0 and enters neither; its hand is free.
+With the ten's sign turned against the five-bar's (hands h on the five-bar, -h on the ten) the cubic anomaly is
+    not zero (its coefficients: [0, 6, 6, 6, 6, 12] ...)
+Not done: anomalies that no polynomial sees (a group of two components, or a mod 2 anomaly of an SU(2) left over).

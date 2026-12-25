@@ -1,0 +1,38 @@
+K4, second computation. The closing condition, written down before B2064's section 2 and its script
+two_closings.py were opened. Read so far: card M101 (lines 15 to 23 of the seat page), B2053 and B2063
+(FINDINGS only). B2053's page carries one bracketed sentence about B2064 ("the phase must then be such
+that n (2 t +- 2 b) = 1/2 for an axis of order n"); that sentence had been seen when this was written.
+
+The derivation.
+1. The end of the two-sided cover is a torus times a ray. Its two curves are l = [a, b] and T T, and
+   they commute. The spin lift that T keeps has T T of trace +2 (B2053, proof step 1): in the flat
+   frame of the end, the spin frame comes back to itself, with the sign +1, along T T.
+2. Closing along T T with an axis of order n glues in a solid torus (with a cone axis of order n if
+   n > 1) in which the curve (T T)^n bounds a disc. A frame that extends smoothly over that disc turns
+   once, by a full turn, against the flat frame of the end when the boundary of the disc is run through
+   once. On a spinor a full turn is -1.
+3. A section of (spinors) x (a flat bundle E) is smooth over the disc if it is single-valued in the
+   frame that extends. Seen in the flat frame of the end it then picks up -1 round (T T)^n. The flat
+   frame's own holonomy round (T T)^n is (+1)^n times hol_E(T)^(2n). So the condition is
+
+        hol_E(T)^(2n) = -1    on every line of E on which something is to stand.
+
+   On a line where T acts by the phase e(theta):   2 n theta = 1/2  (mod 1).
+4. For the matter of B2063 (the moves carried exactly) with a field g of SU(5) along T, the line of a
+   state of weight w in a piece of sign M, on the doublet's line +-b, has
+        theta = M/4 +- b + phi_w ,   phi_w the phase of g on the weight w,
+   so the condition is, for both signs and every weight of every piece,
+        n/2 +- 2 n b + 2 n phi_w = 1/2  (mod 1).
+   (M drops out: 2 n M/4 = n/2 mod 1 for M = +1 and -1.)
+5. Without a field (phi = 0): n/2 +- 2 n b = 1/2 (mod 1). b = 0: n odd. b = 1/8: n = 2 (mod 4).
+   b = 1/6: n = 3 (mod 6). b = 1/4: never. So the least axis is 1, 2, 3 and the axes that work are its
+   odd multiples.
+6. With a field, on an axis that is an odd multiple of the least one: 2 n phi_w = 0 (mod 1) for every
+   weight of the one (phi = 0), of the five-bar (phi = -phi_i) and of the ten (phi = phi_i + phi_j).
+   That is g^(2n) = 1 on the five. On an axis that is not an odd multiple of the least one the two
+   signs +-b ask 4 n b = 0 (mod 1) and then 2 n phi_w = 1/2 for every weight, which the neutral state
+   (phi = 0) cannot meet, and which the five-bar and the ten cannot meet together
+   (2n(phi_i + phi_j) = 1/2 + 1/2 = 0).
+Expected consequence, to be tested by the exact search: the fields that go over an axis of order n are
+the g in SU(5) with g^(2n) = 1, n an odd multiple of the least axis; finitely many classes
+(3, 14, 42 at n = 1, 2, 3, by counting multisets of five 2n-th roots of unity with product 1).

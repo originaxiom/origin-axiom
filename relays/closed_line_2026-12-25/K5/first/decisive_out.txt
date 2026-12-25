@@ -1,0 +1,41 @@
+DECISIVE: the tick: relators TaT'b', TbT'b'a', TTTTTT; the motions obey them: True; point group of order 24; the shifts are the whole vectors: True
+DECISIVE: the tick: unit shifts along x, y, z as words: baba, aa, b'b'; 10 more relators, which the motions obey: True
+DECISIVE: three ticks: relators TaT'b'a'b', TbT'b'a'b'b'a', TT; the motions obey them: True; point group of order 8; the shifts are the whole vectors: True
+DECISIVE: three ticks: unit shifts along x, y, z as words: baba, aa, b'b'; 10 more relators, which the motions obey: True
+DECISIVE: the motions of three ticks lie in the tick's group, with T equal to the tick's T done three times: True; index 3
+DECISIVE: the tick: special points of the group itself: 2 kinds, at (0, 0, 0), (0, 0, 1/2), [4, 4] in a cell, own groups of order [6, 6]
+DECISIVE: three ticks: special points of the group itself: 2 kinds, at (0, 0, 0), (0, 0, 1/2), [4, 4] in a cell, own groups of order [2, 2]
+DECISIVE: the tick: linear parts that are a half turn or a mirror: 6; of these with a motion that fixes a point: 0
+DECISIVE: point groups with -1 inside the tick's: order; name; how many; special points by the count of orbits; constant forms of degree 0, 1, 2, 3; even less odd
+DECISIVE:    order  2  -1 and no turn                                 x1  special points 8  forms [1, 0, 3, 0]  even less odd 4
+DECISIVE:    order  4  -1 and one half turn                           x3  special points 4  forms [1, 0, 1, 0]  even less odd 2
+DECISIVE:    order  6  -1 and thirds of a turn about one axis         x4  special points 4  forms [1, 0, 1, 0]  even less odd 2
+DECISIVE:    order  8  -1 and three half turns                        x1  special points 2  forms [1, 0, 0, 0]  even less odd 1
+DECISIVE:    order 24  -1 and the twelve turns of the tetrahedron     x1  special points 2  forms [1, 0, 0, 0]  even less odd 1
+DECISIVE: so a subgroup of any finite index has no special point, or 2 or 4 or 8 of them; six is not among these
+DECISIVE: the tick, subgroups of index at most 48 up to conjugacy: 172; with an element that reverses orientation: 140
+DECISIVE: the tick: number of special points: number of such covers: 0: 40, 2: 13, 4: 67, 8: 20
+DECISIVE: the tick: the two counts of special points agree on every cover, orders of the points' groups and all: True
+DECISIVE: the tick: half the special points is the number of constant forms of even less odd degree on every reversing cover: True
+DECISIVE: the tick: on every cover the number of special points is the one its point group gives in the list above (none without -1): True
+DECISIVE: the tick: covers with exactly six special points: 0
+DECISIVE: the tick: to index 12 the search from the three relators alone gives the same 19 subgroups: True
+DECISIVE: three ticks, subgroups of index at most 32 up to conjugacy: 1411; with an element that reverses orientation: 1189
+DECISIVE: three ticks: number of special points: number of such covers: 0: 375, 2: 71, 4: 477, 8: 266
+DECISIVE: three ticks: the two counts of special points agree on every cover, orders of the points' groups and all: True
+DECISIVE: three ticks: half the special points is the number of constant forms of even less odd degree on every reversing cover: True
+DECISIVE: three ticks: on every cover the number of special points is the one its point group gives in the list above (none without -1): True
+DECISIVE: three ticks: covers with exactly six special points: 0
+DECISIVE: three ticks: to index 12 the search from the three relators alone gives the same 223 subgroups: True
+DECISIVE: the tick: symmetries (affine motions that carry the group to itself, modulo the group): 2; of these with a linear part of order three: 0
+DECISIVE: the tick: reversing covers that are normal and kept by every symmetry, as (index, special points, point group): (1, 2, -1 and the twelve turns of the tetrahedron); (3, 2, -1 and three half turns); (12, 8, -1 and no turn)
+DECISIVE: the tick: reversing covers kept up to conjugacy by every symmetry: 108 of 140; by number of special points: 0: 40, 2: 13, 4: 41, 8: 14
+DECISIVE: the tick: reversing covers on which the three parities are three different flat lines: 11 with special points (two each, point group -1 and three half turns) and 22 with none (glides and one half turn)
+DECISIVE: the tick: those with special points are at the indices [3, 9, 15, 21, 27, 33, 39, 45]; of all of them, kept up to conjugacy by every symmetry: at the indices [3, 6, 9, 12, 12, 15, 18, 18, 18, 21, 24, 24, 27, 27, 30, 30, 30, 33, 36, 36, 36, 36, 36, 36, 39, 42, 42, 42, 45, 45, 45, 48, 48]
+DECISIVE: the tick: reversing covers by the number of different flat lines the three parities give (0: they are not lines there): 0: 29, 1: 20, 2: 58, 3: 33
+DECISIVE: three ticks: symmetries (affine motions that carry the group to itself, modulo the group): 24; of these with a linear part of order three: 16
+DECISIVE: three ticks: reversing covers that are normal and kept by every symmetry, as (index, special points, point group): (1, 2, -1 and three half turns); (4, 8, -1 and no turn)
+DECISIVE: three ticks: reversing covers kept up to conjugacy by every symmetry: 9 of 1189; by number of special points: 2: 2, 8: 7
+DECISIVE: three ticks: reversing covers on which the three parities are three different flat lines: 71 with special points (two each, point group -1 and three half turns) and 189 with none (glides and one half turn)
+DECISIVE: three ticks: those with special points are at the indices [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]; of all of them, kept up to conjugacy by every symmetry: at the indices [1, 27]
+DECISIVE: three ticks: reversing covers by the number of different flat lines the three parities give (0: they are not lines there): 0: 0, 1: 266, 2: 663, 3: 260

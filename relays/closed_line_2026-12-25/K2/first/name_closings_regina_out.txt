@@ -1,0 +1,13 @@
+F        axis 3: cyclic cover b++(LR)^3 filled along its perpendicular slope; first homology 2 Z_4; Regina: SFS [RP2/n2: (2,1) (2,-1)]
+LF       axis 2: cyclic cover b++(LLRR)^2 filled along its perpendicular slope; first homology Z_4 + Z_8; Regina: SFS [D: (2,1) (2,1)] U/m SFS [D: (2,1) (2,1)], m = [ 0,-1 | 1,0 ]
+         a manifold cover of degree 4 of its two-sided closing that is a torus bundle, first homology Z + 2 Z_2: T x I / [ 5,2 | 2,1 ]
+         a manifold cover of degree 4 of its two-sided closing that is a torus bundle, first homology Z + Z_2 + Z_4: T x I / [ -5,-2 | -2,-1 ]
+FFF      axis 1: cyclic cover b++(LRLRLR)^1 filled along its perpendicular slope; first homology 2 Z_4; Regina: SFS [RP2/n2: (2,1) (2,-1)]
+LLLLLF   axis 2: cyclic cover b++(LLLLLLRRRRRR)^2 filled along its perpendicular slope; first homology Z_12 + Z_120; Regina: not named
+         a manifold cover of degree 2 of its two-sided closing, first homology 2 Z_12: not named
+         a manifold cover of degree 2 of its two-sided closing, first homology Z_12 + Z_120: not named
+         a manifold cover of degree 2 of its two-sided closing, first homology Z_2 + Z_6 + Z_12: SFS [M/n2: (3,1)] U/m SFS [M/n2: (3,1)], m = [ 0,-1 | 1,0 ]
+         the cyclic cover is cut by a normal torus into two pieces:
+            first homology Z + Z_6, boundary of Euler characteristic [0], group on 2 generators with the relation g0^6 g1^6 (signs of exponents dropped)
+            first homology Z + Z_6, boundary of Euler characteristic [0], group on 2 generators with the relation g0^6 g1^6 (signs of exponents dropped)
+LLLLFFF  axis 1: cyclic cover b++(LLLLLRLRRRRRLR)^1 filled along its perpendicular slope; first homology 2 Z_12; Regina: SFS [RP2/n2: (6,1) (6,-1)]

@@ -1,0 +1,267 @@
+K3, first computation: H^1 of Gamma(run, n) with the bundles of the line, every odd run of at most 6 adds
+a, b, T: the generators.  psi is built letter by letter from the first.  U is given times a power of sqrt2.
+
+run F  (in L and P: LP)
+   psi(a) = b
+   psi(b) = a b
+   U = 1 + 1i + 1j + 1k, of norm 4;  (tr U)^2 = 1;  C = [[0, 0, 1], [1, 0, 0], [0, 1, 0]], tr C = 0: the cube is turned by a third
+   parities kept: none
+   least axis n = 3;  relators: T a T^-1 b^-1;  T b T^-1 b^-1 a^-1;  T^6
+   the group made abelian: Z/6 (order 6)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   chi01+-   not kept: of the relators, number 1 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi11+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+
+run LF  (in L and P: LLP)
+   psi(a) = b
+   psi(b) = a b b
+   U = 2 + 2k, of norm 8;  (tr U)^2 = 2;  C = [[0, -1, 0], [1, 0, 0], [0, 0, 1]], tr C = 1: the cube is turned by a quarter
+   parities kept: (1,1)
+   least axis n = 2;  relators: T a T^-1 b^-1;  T b T^-1 b^-1 b^-1 a^-1;  T^4
+   the group made abelian: Z/2 + Z/4 (order 8)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   chi11+    dim 1   h0 = 0   h1 = 0
+   chi11-    dim 1   h0 = 0   h1 = 1
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   V*chi11   dim 3   h0 = 0   h1 = 0
+   S*chi11   dim 3   h0 = 1   h1 = 0
+   chi01+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+
+run LLF  (in L and P: LLLP)
+   psi(a) = b
+   psi(b) = a b b b
+   U = 2 - 2i - 2j + 2k, of norm 16;  (tr U)^2 = 1;  C = [[0, 0, -1], [1, 0, 0], [0, -1, 0]], tr C = 0: the cube is turned by a third
+   parities kept: none
+   least axis n = 3;  relators: T a T^-1 b^-1;  T b T^-1 b^-1 b^-1 b^-1 a^-1;  T^6
+   the group made abelian: Z/3 + Z/6 (order 18)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   chi01+-   not kept: of the relators, number 1 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi11+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+
+run FFF  (in L and P: LPLPLP)
+   psi(a) = b a b
+   psi(b) = a b b a b
+   U = -8, of norm 64;  (tr U)^2 = 4;  C = [[1, 0, 0], [0, 1, 0], [0, 0, 1]], tr C = 3: the cube is turned by nothing
+   parities kept: (0,1), (1,0), (1,1)
+   least axis n = 1;  relators: T a T^-1 b^-1 a^-1 b^-1;  T b T^-1 b^-1 a^-1 b^-1 b^-1 a^-1;  T^2
+   the group made abelian: Z/2 + Z/2 + Z/2 (order 8)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   chi01+    dim 1   h0 = 0   h1 = 0
+   chi01-    dim 1   h0 = 0   h1 = 1
+   chi10+    dim 1   h0 = 0   h1 = 0
+   chi10-    dim 1   h0 = 0   h1 = 1
+   chi11+    dim 1   h0 = 0   h1 = 0
+   chi11-    dim 1   h0 = 0   h1 = 1
+   V         dim 3   h0 = 0   h1 = 3
+   S         dim 3   h0 = 0   h1 = 0
+   V*chi01   dim 3   h0 = 0   h1 = 2
+   V*chi10   dim 3   h0 = 0   h1 = 2
+   V*chi11   dim 3   h0 = 0   h1 = 2
+   S*chi01   dim 3   h0 = 1   h1 = 0
+   S*chi10   dim 3   h0 = 1   h1 = 0
+   S*chi11   dim 3   h0 = 1   h1 = 0
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi01, T -> +1, 12 W0 + 12 chi01+: 0; (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: 12; (iii) the sign 3+2 on chi10, T -> +1, 12 W0 + 12 chi10+: 0; (iii) the sign 3+2 on chi10, T -> the sign, 12 W0 + 12 chi10-: 12; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+
+run LLLF  (in L and P: LLLLP)
+   psi(a) = b
+   psi(b) = a b b b b
+   U = -4i - 4j, of norm 32;  (tr U)^2 = 0;  C = [[0, 1, 0], [1, 0, 0], [0, 0, -1]], tr C = -1: the cube is turned by a half
+   parities kept: (1,1)
+   a half turn: no hand, left out
+
+run LFFF  (in L and P: LLPLPLP)
+   psi(a) = b a b
+   psi(b) = a b b a b b a b
+   U = -8 + 8i, of norm 128;  (tr U)^2 = 2;  C = [[1, 0, 0], [0, 0, 1], [0, -1, 0]], tr C = 1: the cube is turned by a quarter
+   parities kept: (0,1)
+   least axis n = 2;  relators: T a T^-1 b^-1 a^-1 b^-1;  T b T^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1;  T^4
+   the group made abelian: Z/2 + Z/12 (order 24)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   chi01+    dim 1   h0 = 0   h1 = 0
+   chi01-    dim 1   h0 = 0   h1 = 1
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   V*chi01   dim 3   h0 = 0   h1 = 0
+   S*chi01   dim 3   h0 = 1   h1 = 0
+   chi10+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   chi11+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi01, T -> +1, 12 W0 + 12 chi01+: 0; (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: 12
+
+run LLLLF  (in L and P: LLLLLP)
+   psi(a) = b
+   psi(b) = a b b b b b
+   U = -4 - 4i - 4j - 4k, of norm 64;  (tr U)^2 = 1;  C = [[0, 0, 1], [1, 0, 0], [0, 1, 0]], tr C = 0: the cube is turned by a third
+   parities kept: none
+   least axis n = 3;  relators: T a T^-1 b^-1;  T b T^-1 b^-1 b^-1 b^-1 b^-1 b^-1 a^-1;  T^6
+   the group made abelian: Z/30 (order 30)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   chi01+-   not kept: of the relators, number 1 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi11+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+
+run LLFFF  (in L and P: LLLPLPLP)
+   psi(a) = b a b
+   psi(b) = a b b a b b a b b a b
+   U = 16i, of norm 256;  (tr U)^2 = 0;  C = [[1, 0, 0], [0, -1, 0], [0, 0, -1]], tr C = -1: the cube is turned by a half
+   parities kept: (0,1), (1,0), (1,1)
+   a half turn: no hand, left out
+
+run LFLFF  (in L and P: LLPLLPLP)
+   psi(a) = b a b a b
+   psi(b) = a b b a b a b b a b a b
+   U = -8 + 8i - 8j + 8k, of norm 256;  (tr U)^2 = 1;  C = [[0, 0, 1], [-1, 0, 0], [0, -1, 0]], tr C = 0: the cube is turned by a third
+   parities kept: none
+   least axis n = 3;  relators: T a T^-1 b^-1 a^-1 b^-1 a^-1 b^-1;  T b T^-1 b^-1 a^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 a^-1 b^-1 b^-1 a^-1;  T^6
+   the group made abelian: Z/3 + Z/18 (order 54)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   chi01+-   not kept: of the relators, number 1 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi11+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+
+run FFFFF  (in L and P: LPLPLPLPLP)
+   psi(a) = b a b a b b a b
+   psi(b) = a b b a b b a b a b b a b
+   U = 16 - 16i - 16j - 16k, of norm 1024;  (tr U)^2 = 1;  C = [[0, 1, 0], [0, 0, 1], [1, 0, 0]], tr C = 0: the cube is turned by a third
+   parities kept: none
+   least axis n = 3;  relators: T a T^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 a^-1 b^-1;  T b T^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1;  T^6
+   the group made abelian: Z/66 (order 66)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   chi01+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   chi11+-   not kept: of the relators, number 1 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+
+run LLLLLF  (in L and P: LLLLLLP)
+   psi(a) = b
+   psi(b) = a b b b b b b
+   U = -8 - 8k, of norm 128;  (tr U)^2 = 2;  C = [[0, -1, 0], [1, 0, 0], [0, 0, 1]], tr C = 1: the cube is turned by a quarter
+   parities kept: (1,1)
+   least axis n = 2;  relators: T a T^-1 b^-1;  T b T^-1 b^-1 b^-1 b^-1 b^-1 b^-1 b^-1 a^-1;  T^4
+   the group made abelian: Z/2 + Z/12 (order 24)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   chi11+    dim 1   h0 = 0   h1 = 0
+   chi11-    dim 1   h0 = 0   h1 = 1
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   V*chi11   dim 3   h0 = 0   h1 = 0
+   S*chi11   dim 3   h0 = 1   h1 = 0
+   chi01+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+
+run LLLFFF  (in L and P: LLLLPLPLP)
+   psi(a) = b a b
+   psi(b) = a b b a b b a b b a b b a b
+   U = 16 + 16i, of norm 512;  (tr U)^2 = 2;  C = [[1, 0, 0], [0, 0, -1], [0, 1, 0]], tr C = 1: the cube is turned by a quarter
+   parities kept: (0,1)
+   least axis n = 2;  relators: T a T^-1 b^-1 a^-1 b^-1;  T b T^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1;  T^4
+   the group made abelian: Z/2 + Z/20 (order 40)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   chi01+    dim 1   h0 = 0   h1 = 0
+   chi01-    dim 1   h0 = 0   h1 = 1
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   V*chi01   dim 3   h0 = 0   h1 = 0
+   S*chi01   dim 3   h0 = 1   h1 = 0
+   chi10+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   chi11+-   not kept: of the relators, number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi01, T -> +1, 12 W0 + 12 chi01+: 0; (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: 12
+
+run LLFLFF  (in L and P: LLLPLLPLP)
+   psi(a) = b a b a b
+   psi(b) = a b b a b a b b a b a b b a b a b
+   U = 16i - 16j, of norm 512;  (tr U)^2 = 0;  C = [[0, -1, 0], [-1, 0, 0], [0, 0, -1]], tr C = -1: the cube is turned by a half
+   parities kept: (1,1)
+   a half turn: no hand, left out
+
+run LLFFLF  (in L and P: LLLPLPLLP)
+   psi(a) = b a b b
+   psi(b) = a b b b a b b b a b b b a b b
+   U = 16i + 16k, of norm 512;  (tr U)^2 = 0;  C = [[0, 0, 1], [0, -1, 0], [1, 0, 0]], tr C = -1: the cube is turned by a half
+   parities kept: (1,0)
+   a half turn: no hand, left out
+
+run LFLFLF  (in L and P: LLPLLPLLP)
+   psi(a) = b a b b a b b
+   psi(b) = a b b b a b b a b b b a b b a b b
+   U = -16 + 16k, of norm 512;  (tr U)^2 = 2;  C = [[0, 1, 0], [-1, 0, 0], [0, 0, 1]], tr C = 1: the cube is turned by a quarter
+   parities kept: (1,1)
+   least axis n = 2;  relators: T a T^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1;  T b T^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 b^-1 b^-1 a^-1 b^-1 b^-1 a^-1 b^-1 b^-1 b^-1 a^-1;  T^4
+   the group made abelian: Z/2 + Z/28 (order 56)
+   W0        dim 1   h0 = 1   h1 = 0
+   We        dim 1   h0 = 0   h1 = 0
+   chi11+    dim 1   h0 = 0   h1 = 0
+   chi11-    dim 1   h0 = 0   h1 = 1
+   V         dim 3   h0 = 0   h1 = 1
+   S         dim 3   h0 = 0   h1 = 0
+   V*chi11   dim 3   h0 = 0   h1 = 0
+   S*chi11   dim 3   h0 = 1   h1 = 0
+   chi01+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   chi10+-   not kept: of the relators, number 1 and number 2 fails; not a bundle on this run
+   flat fields, first order: (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+
+run LFFFFF  (in L and P: LLPLPLPLPLP)
+   psi(a) = b a b a b b a b
+   psi(b) = a b b a b b a b a b b a b b a b a b b a b
+   U = -32i - 32k, of norm 2048;  (tr U)^2 = 0;  C = [[0, 0, 1], [0, -1, 0], [1, 0, 0]], tr C = -1: the cube is turned by a half
+   parities kept: (1,0)
+   a half turn: no hand, left out
+
+h1_table.tsv:
+   run | turn | n | ab | W0 | We | chi01+ | chi01- | chi10+ | chi10- | chi11+ | chi11- | V | S | V*chi01 | V*chi10 | V*chi11 | S*chi01 | S*chi10 | S*chi11
+   F | a third | 3 | 6 | 0 | 0 | - | - | - | - | - | - | 1 | 0 | - | - | - | - | - | -
+   LF | a quarter | 2 | 2,4 | 0 | 0 | - | - | - | - | 0 | 1 | 1 | 0 | - | - | 0 | - | - | 0
+   LLF | a third | 3 | 3,6 | 0 | 0 | - | - | - | - | - | - | 1 | 0 | - | - | - | - | - | -
+   FFF | nothing | 1 | 2,2,2 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 3 | 0 | 2 | 2 | 2 | 0 | 0 | 0
+   LFFF | a quarter | 2 | 2,12 | 0 | 0 | 0 | 1 | - | - | - | - | 1 | 0 | 0 | - | - | 0 | - | -
+   LLLLF | a third | 3 | 30 | 0 | 0 | - | - | - | - | - | - | 1 | 0 | - | - | - | - | - | -
+   LFLFF | a third | 3 | 3,18 | 0 | 0 | - | - | - | - | - | - | 1 | 0 | - | - | - | - | - | -
+   FFFFF | a third | 3 | 66 | 0 | 0 | - | - | - | - | - | - | 1 | 0 | - | - | - | - | - | -
+   LLLLLF | a quarter | 2 | 2,12 | 0 | 0 | - | - | - | - | 0 | 1 | 1 | 0 | - | - | 0 | - | - | 0
+   LLLFFF | a quarter | 2 | 2,20 | 0 | 0 | 0 | 1 | - | - | - | - | 1 | 0 | 0 | - | - | 0 | - | -
+   LFLFLF | a quarter | 2 | 2,28 | 0 | 0 | - | - | - | - | 0 | 1 | 1 | 0 | - | - | 0 | - | - | 0
+
+h0_table.tsv:
+   run | turn | n | ab | W0 | We | chi01+ | chi01- | chi10+ | chi10- | chi11+ | chi11- | V | S | V*chi01 | V*chi10 | V*chi11 | S*chi01 | S*chi10 | S*chi11
+   F | a third | 3 | 6 | 1 | 0 | - | - | - | - | - | - | 0 | 0 | - | - | - | - | - | -
+   LF | a quarter | 2 | 2,4 | 1 | 0 | - | - | - | - | 0 | 0 | 0 | 0 | - | - | 0 | - | - | 1
+   LLF | a third | 3 | 3,6 | 1 | 0 | - | - | - | - | - | - | 0 | 0 | - | - | - | - | - | -
+   FFF | nothing | 1 | 2,2,2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1
+   LFFF | a quarter | 2 | 2,12 | 1 | 0 | 0 | 0 | - | - | - | - | 0 | 0 | 0 | - | - | 1 | - | -
+   LLLLF | a third | 3 | 30 | 1 | 0 | - | - | - | - | - | - | 0 | 0 | - | - | - | - | - | -
+   LFLFF | a third | 3 | 3,18 | 1 | 0 | - | - | - | - | - | - | 0 | 0 | - | - | - | - | - | -
+   FFFFF | a third | 3 | 66 | 1 | 0 | - | - | - | - | - | - | 0 | 0 | - | - | - | - | - | -
+   LLLLLF | a quarter | 2 | 2,12 | 1 | 0 | - | - | - | - | 0 | 0 | 0 | 0 | - | - | 0 | - | - | 1
+   LLLFFF | a quarter | 2 | 2,20 | 1 | 0 | 0 | 0 | - | - | - | - | 0 | 0 | 0 | - | - | 1 | - | -
+   LFLFLF | a quarter | 2 | 2,28 | 1 | 0 | - | - | - | - | 0 | 0 | 0 | 0 | - | - | 0 | - | - | 1
+
+tests of the method that failed: 0

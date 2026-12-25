@@ -1,0 +1,57 @@
+classes: 42; with a hand: 28; hyperbolic closings: 23; not hyperbolic: 5
+columns of closings_table.tsv: 'closed volume' and 'first homology' are those of the two-sided cover of the closed
+space (the filled bundle, as in the record's larger_runs); the closed space itself has half the volume; its own first
+homology, the group Gamma(run, n) made abelian, is in the column 'first homology of the closed space'.
+
+tests of the route, on all 42 classes: T T perpendicular to l to 1e-9; SnapPy's lifted fillings (n, 0), (1, 0);
+the cusped cover isometric, by SnapPy, to SnapPy's own bundle b++ with the cover word (a test only): 42 of 42;
+on the 28 closings: first homology of the filled cover equal to that of the subgroup of index 2 of Gamma(run, n)
+made abelian from the presentation; on the 23 hyperbolic ones: twice the orbifold's volume equal to the cover's to 1e-6,
+the axis without twist to 1e-6, and a triangulation with all tetrahedra positively oriented found for each
+(on the closing itself, or after drilling and refilling closed geodesics, or on its cyclic cover of degree n).
+
+n times the length of T T, in order (the closings that are not hyperbolic are marked *):
+   F         3.000000  *
+   FFF       3.000000  *
+   LF        3.363586  *
+   LLLLFFF   3.562707  *
+   LLLLLF    4.310755  *
+   LLF       6.066659
+   LLLLLLF   6.403171
+   LLLLF     6.503638
+   LFFF      6.828822
+   LLLLLFFF  7.096137
+   LLLFFF    7.142018
+   LLLLFFLF  8.191128
+   LLLLFLFF  8.191128
+   LFLFLF    10.090757
+   LLLFFFFF  10.831791
+   LLFLLFLF  11.195896
+   LLFFFLFF  11.375860
+   LLFFLFFF  11.375860
+   LFLFF     12.158139
+   LLLFFLF   12.495725
+   LLLFLFF   12.495725
+   LFLFFLFF  12.567110
+   LFFFFFFF  14.321413
+   FFFFF     15.000000
+   LLFLFLF   15.784480
+   LLFFFFF   16.109978
+   LFFLFFF   17.018407
+   FFFFFFF   21.000000
+not hyperbolic exactly where n times the length is at most 6: True (largest marked 4.310755, smallest unmarked 6.066659)
+
+the closings that are not hyperbolic, named by Regina on a closed manifold that covers the closed space:
+   F        n=3  cover of degree 6: SFS [RP2/n2: (2,1) (2,-1)], Euler number 0   [first homology Z/4 + Z/4]
+   FFF      n=1  cover of degree 2: SFS [RP2/n2: (2,1) (2,-1)], Euler number 0   [first homology Z/4 + Z/4]
+   LF       n=2  cover of degree 4: two Seifert pieces, over the disc with cone points (2, 2) and over the disc with cone points (2, 2), glued along a torus on which their fibres meet 1 time   [first homology Z/4 + Z/8]
+                 double cover of O(run, 2) branched along all four circles: two Seifert pieces, over the disc with cone points (2, 2) and over the disc with cone points (2, 2), glued along a torus on which their fibres meet 2 times   [first homology Z/2 + Z/2 + Z/4]
+   LLLLFFF  n=1  cover of degree 2: SFS [RP2/n2: (6,1) (6,-1)], Euler number 0   [first homology Z/12 + Z/12]
+   LLLLLF   n=2  cover of degree 4: two Seifert pieces, over the disc with cone points (6, 6) and over the disc with cone points (6, 6), glued along a torus on which their fibres meet 1 time   [first homology Z/12 + Z/120]
+                 double cover of O(run, 2) branched along all four circles: two Seifert pieces, over the disc with cone points (2, 6) and over the disc with cone points (2, 6), glued along a torus on which their fibres meet 2 times   [first homology Z/2 + Z/2 + Z/20]
+
+the record's rows of 9 adds, made again by this route (volume of the cover, length of T T, closed volume, homology):
+   LLFLLFLLF n=1  14.441458  6.066659  9.103608  Z/36 + Z/36
+   LLFFLFLFF n=1  15.172305  6.263694  9.867177  Z/44 + Z/44
+   LFFLFFFFF n=1  16.920653  7.510690  12.745984  Z/60 + Z/60
+   FFFFFFFFF n=1  18.268949  9.000000  14.747406  Z/76 + Z/76

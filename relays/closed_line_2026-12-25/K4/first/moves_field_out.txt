@@ -1,0 +1,140 @@
+K4 first computation. The moves' own action on the five as the field along an odd run.
+
+1. THE LIFTS AND THE ORDER OF THE PRODUCT
+   u_L = (1 - i)/sqrt 2 and u_P = (i + j)/sqrt 2 carry the common point a -> i, b -> j as the moves do:
+   u_L i u_L^-1 = i, u_L j u_L^-1 = j i; u_P i u_P^-1 = j, u_P j u_P^-1 = i  (computed).
+   odd runs of up to 8 adds, up to rotation: 42 (by size: [1, 1, 2, 2, 4, 6, 10, 16])
+   U rho(x) U^-1 = rho(psi(x)) for x = a, b holds on 42 of them with U = u(last letter) .. u(first letter),
+   and on 16 of them with the opposite order. The first order is used.
+   the tick: psi(a) = (2,), psi(b) = (1, 2) (1 = a, 2 = b); trace of U = 1
+
+2. THE ACTION ON THE FIVE
+   character e(1 x y / 5), factor +i on the odd functions (factor on the even ones: (-1)):
+     V V = 1, det V = 1, det W(L) = 1, V unitary, L R^-1 L = R^-1 L R^-1, its square is the count's own sign, W(L)^5 = 1,
+     V commutes with the count's own sign: True
+     the group the two matrices generate has 240 elements; pairs (lift, action): 11520, with an odd number of swaps: 5760
+     the matrix modulo 5 and modulo 2 is a function of the pair: True; the action is a function of the matrix modulo 5 and back: True
+     on every odd action: 1/2 is a phase on the three, the other two add to 0, and the two phases on the two add to 1/2: True
+     the 120 odd actions by order and phases (on the three ; on the two): 2: 0 0 1/2 ; 0 1/2 (30), 4: 1/2 1/2 1/2 ; 1/4 1/4 (1), 4: 1/2 1/2 1/2 ; 3/4 3/4 (1), 12: 1/6 1/2 5/6 ; 1/12 5/12 (20), 12: 1/6 1/2 5/6 ; 7/12 11/12 (20), 20: 1/10 1/2 9/10 ; 13/20 17/20 (12), 20: 1/10 1/2 9/10 ; 3/20 7/20 (12), 20: 3/10 1/2 7/10 ; 1/20 9/20 (12), 20: 3/10 1/2 7/10 ; 11/20 19/20 (12)
+     the actions of order 4 are those of the matrices 2 and 3 times the identity: True
+   character e(1 x y / 5), factor -i on the odd functions (factor on the even ones: (-1)):
+     V V = 1, det V = 1, det W(L) = 1, V unitary, L R^-1 L = R^-1 L R^-1, its square is the count's own sign, W(L)^5 = 1,
+     V commutes with the count's own sign: True
+     the group the two matrices generate has 240 elements; pairs (lift, action): 11520, with an odd number of swaps: 5760
+     the matrix modulo 5 and modulo 2 is a function of the pair: True; the action is a function of the matrix modulo 5 and back: True
+     on every odd action: 1/2 is a phase on the three, the other two add to 0, and the two phases on the two add to 1/2: True
+     the 120 odd actions by order and phases (on the three ; on the two): 2: 0 0 1/2 ; 0 1/2 (30), 4: 1/2 1/2 1/2 ; 1/4 1/4 (1), 4: 1/2 1/2 1/2 ; 3/4 3/4 (1), 12: 1/6 1/2 5/6 ; 1/12 5/12 (20), 12: 1/6 1/2 5/6 ; 7/12 11/12 (20), 20: 1/10 1/2 9/10 ; 13/20 17/20 (12), 20: 1/10 1/2 9/10 ; 3/20 7/20 (12), 20: 3/10 1/2 7/10 ; 1/20 9/20 (12), 20: 3/10 1/2 7/10 ; 11/20 19/20 (12)
+     the actions of order 4 are those of the matrices 2 and 3 times the identity: True
+   character e(2 x y / 5), factor +i on the odd functions (factor on the even ones: 1):
+     V V = 1, det V = 1, det W(L) = 1, V unitary, L R^-1 L = R^-1 L R^-1, its square is the count's own sign, W(L)^5 = 1,
+     V commutes with the count's own sign: True
+     the group the two matrices generate has 240 elements; pairs (lift, action): 11520, with an odd number of swaps: 5760
+     the matrix modulo 5 and modulo 2 is a function of the pair: True; the action is a function of the matrix modulo 5 and back: True
+     on every odd action: 1/2 is a phase on the three, the other two add to 0, and the two phases on the two add to 1/2: True
+     the 120 odd actions by order and phases (on the three ; on the two): 2: 0 0 1/2 ; 0 1/2 (30), 4: 1/2 1/2 1/2 ; 1/4 1/4 (1), 4: 1/2 1/2 1/2 ; 3/4 3/4 (1), 12: 1/6 1/2 5/6 ; 1/12 5/12 (20), 12: 1/6 1/2 5/6 ; 7/12 11/12 (20), 20: 1/10 1/2 9/10 ; 13/20 17/20 (12), 20: 1/10 1/2 9/10 ; 3/20 7/20 (12), 20: 3/10 1/2 7/10 ; 1/20 9/20 (12), 20: 3/10 1/2 7/10 ; 11/20 19/20 (12)
+     the actions of order 4 are those of the matrices 2 and 3 times the identity: True
+   character e(2 x y / 5), factor -i on the odd functions (factor on the even ones: 1):
+     V V = 1, det V = 1, det W(L) = 1, V unitary, L R^-1 L = R^-1 L R^-1, its square is the count's own sign, W(L)^5 = 1,
+     V commutes with the count's own sign: True
+     the group the two matrices generate has 240 elements; pairs (lift, action): 11520, with an odd number of swaps: 5760
+     the matrix modulo 5 and modulo 2 is a function of the pair: True; the action is a function of the matrix modulo 5 and back: True
+     on every odd action: 1/2 is a phase on the three, the other two add to 0, and the two phases on the two add to 1/2: True
+     the 120 odd actions by order and phases (on the three ; on the two): 2: 0 0 1/2 ; 0 1/2 (30), 4: 1/2 1/2 1/2 ; 1/4 1/4 (1), 4: 1/2 1/2 1/2 ; 3/4 3/4 (1), 12: 1/6 1/2 5/6 ; 1/12 5/12 (20), 12: 1/6 1/2 5/6 ; 7/12 11/12 (20), 20: 1/10 1/2 9/10 ; 13/20 17/20 (12), 20: 1/10 1/2 9/10 ; 3/20 7/20 (12), 20: 3/10 1/2 7/10 ; 1/20 9/20 (12), 20: 3/10 1/2 7/10 ; 11/20 19/20 (12)
+     the actions of order 4 are those of the matrices 2 and 3 times the identity: True
+
+3. EVERY ODD RUN AT ONCE: THE 5760 PAIRS (THE LIFT U, THE ACTION g) WITH AN ODD NUMBER OF SWAPS
+   the same table for the four variants: True
+   turn of the cube | order of g | g goes over (g^(2n) = 1, n an odd multiple of the least axis) | pairs
+   none      |  2 | at axis 1   | trace of the matrix mod 5: 0 |   60
+   none      |  4 | at no axis  | trace of the matrix mod 5: 1 |    2
+   none      |  4 | at no axis  | trace of the matrix mod 5: 4 |    2
+   none      | 12 | at no axis  | trace of the matrix mod 5: 2 |   40
+   none      | 12 | at no axis  | trace of the matrix mod 5: 3 |   40
+   none      | 20 | at no axis  | trace of the matrix mod 5: 1 |   48
+   none      | 20 | at no axis  | trace of the matrix mod 5: 4 |   48
+   a quarter |  2 | at axis 2   | trace of the matrix mod 5: 0 |  360
+   a quarter |  4 | at axis 2   | trace of the matrix mod 5: 1 |   12
+   a quarter |  4 | at axis 2   | trace of the matrix mod 5: 4 |   12
+   a quarter | 12 | at axis 6   | trace of the matrix mod 5: 2 |  240
+   a quarter | 12 | at axis 6   | trace of the matrix mod 5: 3 |  240
+   a quarter | 20 | at axis 10  | trace of the matrix mod 5: 1 |  288
+   a quarter | 20 | at axis 10  | trace of the matrix mod 5: 4 |  288
+   a third   |  2 | at axis 3   | trace of the matrix mod 5: 0 |  480
+   a third   |  4 | at no axis  | trace of the matrix mod 5: 1 |   16
+   a third   |  4 | at no axis  | trace of the matrix mod 5: 4 |   16
+   a third   | 12 | at no axis  | trace of the matrix mod 5: 2 |  320
+   a third   | 12 | at no axis  | trace of the matrix mod 5: 3 |  320
+   a third   | 20 | at no axis  | trace of the matrix mod 5: 1 |  384
+   a third   | 20 | at no axis  | trace of the matrix mod 5: 4 |  384
+   a half    |  2 | no hand     |                              |  540
+   a half    |  4 | no hand     |                              |   36
+   a half    | 12 | no hand     |                              |  720
+   a half    | 20 | no hand     |                              |  864
+   by turn: none, at axis 1: 60; none, at no axis: 180; a quarter, at axis 10: 576; a quarter, at axis 2: 384; a quarter, at axis 6: 480; a third, at axis 3: 480; a third, at no axis: 1440; a half, no hand: 2160
+   the fifteen hands are all equal on some pair, in some variant: False
+   pairs with a hand: 3600; on 3600 of them the five-bar's state of weight 1/2 and the ten's state of weight 0 have
+   opposite hands, neither 0. So the moves' own field is balanced on no odd run.
+
+   parities of the counts that the run keeps, and whether U commutes (+) or anticommutes (-) with the parity's unit:
+   turn none      keeps 3 +++   pairs  240
+   turn a quarter keeps 1 +     pairs 1440
+   turn a third   keeps 0       pairs 1920
+   turn a half    keeps 1 -     pairs 1440
+   turn a half    keeps 3 +--   pairs  720
+
+   beside the card: were the add allowed a factor from SU(5)'s centre (its own relation then holds only up to the centre),
+   g would be multiplied by e(kappa/5), kappa = 1 .. 4. Pairs (with kappa) on which all fifteen hands are then equal:
+   turn a third   all fifteen 0            order of g  2, phases after the factor 1/10 1/10 3/5 3/5 3/5    pairs 480
+   turn a third   all fifteen 0            order of g  2, phases after the factor 1/5 1/5 1/5 7/10 7/10    pairs 480
+   turn a third   all fifteen 0            order of g  2, phases after the factor 2/5 2/5 2/5 9/10 9/10    pairs 480
+   turn a third   all fifteen 0            order of g  2, phases after the factor 3/10 3/10 4/5 4/5 4/5    pairs 480
+   the same in the four variants: True; with a hand: 0
+
+4. THE ODD RUNS OF UP TO 8 ADDS (character 1, factor +i)
+   run in L and F (F = L P), read from the left; the same in L and P | turn | least axis | trace of the run's matrix mod 5 | order of g |
+   phases on the three ; on the two | g goes over at axis |
+   hands of five-bar, ten, one at the phase 1/4 + weight with the run's own lift (w: on a wall)
+   F        L P                            | a third   | 3    | 1 | 20 | 3/10 1/2 7/10  ; 1/20 9/20   | none | 0+0-+ 0-000+-00+ -
+   LF       L L P                          | a quarter | 2    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | 6    | 0+0+- 0-0-0-++0+ -
+   LLF      L L L P                        | a third   | 3    | 3 | 12 | 1/6 1/2 5/6    ; 1/12 5/12   | none | 0+0ww 0-0w0www0+ -
+   FFF      L P L P L P                    | none      | 1    | 4 | 20 | 1/10 1/2 9/10  ; 3/20 7/20   | none | +-++- -+0---++0- +
+   LLLF     L L L L P                      | a half    | -    | 4 | 20 | 3/10 1/2 7/10  ; 11/20 19/20 | none | 00000 0000000000 0
+   LFFF     L L P L P L P                  | a quarter | 2    | 1 | 20 | 1/10 1/2 9/10  ; 13/20 17/20 | 10   | +-+00 -+0+-00-0- +
+   LLLLF    L L L L L P                    | a third   | 3    | 0 |  2 | 0 0 1/2        ; 0 1/2       | 3    | ++-+- +-+--+--+- +
+   LLFFF    L L L P L P L P                | a half    | -    | 3 | 12 | 1/6 1/2 5/6    ; 1/12 5/12   | none | 00000 0000000000 0
+   LFLFF    L L P L L P L P                | a third   | 3    | 4 | 20 | 1/10 1/2 9/10  ; 3/20 7/20   | none | 0-000 0+0-000+0- +
+   FFFFF    L P L P L P L P L P            | a third   | 3    | 1 |  4 | 1/2 1/2 1/2    ; 1/4 1/4     | none | +++00 --00-0000+ -
+   LLLLLF   L L L L L L P                  | a quarter | 2    | 1 | 20 | 3/10 1/2 7/10  ; 1/20 9/20   | 10   | 0-0+- 0+000-+00- +
+   LLLFFF   L L L L P L P L P              | a quarter | 2    | 0 |  2 | 0 0 1/2        ; 0 1/2       | 2    | --+-+ -+-++-++-+ -
+   LLFLFF   L L L P L L P L P              | a half    | -    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | none | 00000 0000000000 0
+   LLFFLF   L L L P L P L L P              | a half    | -    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | none | 00000 0000000000 0
+   LFLFLF   L L P L L P L L P              | a quarter | 2    | 4 |  4 | 1/2 1/2 1/2    ; 3/4 3/4     | 2    | ---00 ++00+0000- +
+   LFFFFF   L L P L P L P L P L P          | a half    | -    | 1 | 20 | 1/10 1/2 9/10  ; 13/20 17/20 | none | 00000 0000000000 0
+   LLLLLLF  L L L L L L L P                | a third   | 3    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | none | 0-0ww 0+0w0www0- +
+   LLLLFFF  L L L L L P L P L P            | none      | 1    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | none | -+-+- +-0-+-++0+ -
+   LLLFLFF  L L L L P L L P L P            | a third   | 3    | 0 |  2 | 0 0 1/2        ; 0 1/2       | 3    | --+-+ -+-++-++-+ -
+   LLLFFLF  L L L L P L P L L P            | a third   | 3    | 0 |  2 | 0 0 1/2        ; 0 1/2       | 3    | --+-+ -+-++-++-+ -
+   LLFLLFF  L L L P L L L P L P            | a half    | -    | 1 | 20 | 3/10 1/2 7/10  ; 1/20 9/20   | none | 00000 0000000000 0
+   LLFLFLF  L L L P L L P L L P            | a third   | 3    | 4 | 20 | 1/10 1/2 9/10  ; 3/20 7/20   | none | 0-000 0+0-000+0- +
+   LLFFFFF  L L L P L P L P L P L P        | a third   | 3    | 1 | 20 | 3/10 1/2 7/10  ; 1/20 9/20   | none | 0-0+- 0+000-+00- +
+   LFLFFFF  L L P L L P L P L P L P        | a half    | -    | 4 | 20 | 1/10 1/2 9/10  ; 3/20 7/20   | none | 00000 0000000000 0
+   LFFLFFF  L L P L P L L P L P L P        | a third   | 3    | 3 | 12 | 1/6 1/2 5/6    ; 1/12 5/12   | none | 0-0ww 0+0w0www0- +
+   FFFFFFF  L P L P L P L P L P L P L P    | a third   | 3    | 4 | 20 | 1/10 1/2 9/10  ; 3/20 7/20   | none | 0+000 0-0+000-0+ -
+   LLLLLLLF L L L L L L L L P              | a half    | -    | 3 | 12 | 1/6 1/2 5/6    ; 1/12 5/12   | none | 00000 0000000000 0
+   LLLLLFFF L L L L L L P L P L P          | a quarter | 2    | 4 | 20 | 1/10 1/2 9/10  ; 3/20 7/20   | 10   | -+-00 +-0++00-0+ -
+   LLLLFLFF L L L L L P L L P L P          | a quarter | 2    | 3 | 12 | 1/6 1/2 5/6    ; 1/12 5/12   | 6    | 0+0-+ 0-0+0+--0+ -
+   LLLLFFLF L L L L L P L P L L P          | a quarter | 2    | 3 | 12 | 1/6 1/2 5/6    ; 1/12 5/12   | 6    | 0+0-+ 0-0+0+--0+ -
+   LLLFLLFF L L L L P L L L P L P          | a half    | -    | 0 |  2 | 0 0 1/2        ; 0 1/2       | none | 00000 0000000000 0
+   LLLFLFLF L L L L P L L P L L P          | a half    | -    | 4 | 20 | 3/10 1/2 7/10  ; 11/20 19/20 | none | 00000 0000000000 0
+   LLLFFLLF L L L L P L P L L L P          | a half    | -    | 0 |  2 | 0 0 1/2        ; 0 1/2       | none | 00000 0000000000 0
+   LLLFFFFF L L L L P L P L P L P L P      | a quarter | 2    | 1 | 20 | 3/10 1/2 7/10  ; 1/20 9/20   | 10   | 0-0+- 0+000-+00- +
+   LLFLLFLF L L L P L L L P L L P          | a quarter | 2    | 1 | 20 | 1/10 1/2 9/10  ; 13/20 17/20 | 10   | +-+00 -+0+-00-0- +
+   LLFLFFFF L L L P L L P L P L P L P      | a half    | -    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | none | 00000 0000000000 0
+   LLFFLFFF L L L P L P L L P L P L P      | a quarter | 2    | 0 |  2 | 0 0 1/2        ; 0 1/2       | 2    | ++-+- +-+--+--+- +
+   LLFFFLFF L L L P L P L P L L P L P      | a quarter | 2    | 0 |  2 | 0 0 1/2        ; 0 1/2       | 2    | ++-+- +-+--+--+- +
+   LLFFFFLF L L L P L P L P L P L L P      | a half    | -    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | none | 00000 0000000000 0
+   LFLFLFFF L L P L L P L L P L P L P      | a half    | -    | 1 | 20 | 1/10 1/2 9/10  ; 13/20 17/20 | none | 00000 0000000000 0
+   LFLFFLFF L L P L L P L P L L P L P      | a quarter | 2    | 4 | 20 | 3/10 1/2 7/10  ; 11/20 19/20 | 10   | 0-0-+ 0+000+-00- +
+   LFFFFFFF L L P L P L P L P L P L P L P  | a quarter | 2    | 2 | 12 | 1/6 1/2 5/6    ; 7/12 11/12  | 6    | 0+0+- 0-0-0-++0+ -
+   the columns run, turn, least axis, trace, order and axis are the same in the four variants: True
+   of 42 runs, 28 have a hand; the moves' field goes over at the least axis on 7 of them, at a larger axis on 10, at none on 11

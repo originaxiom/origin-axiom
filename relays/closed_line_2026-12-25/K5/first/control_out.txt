@@ -1,0 +1,9 @@
+control: the sound computation to the indices 12 and 8: 39 decisive lines, 0 faults, covers with six special points: 0
+control: planted: every point above a special point is counted as special
+control: with the planted error: 4 faults; 4 of the 39 decisive lines differ from the sound ones
+control:    fault: the tick: the two counts of special points differ on some cover
+control:    fault: the tick: a cover with six special points
+control:    fault: three ticks: the two counts of special points differ on some cover
+control:    fault: three ticks: a cover with six special points
+control: covers that the planted count gives six special points: 25, the first at the tick index 8, the tick index 8, the tick index 12
+CONTROL FAILS, as it must: the planted error is caught by the comparison of the two counts

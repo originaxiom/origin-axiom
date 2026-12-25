@@ -1,0 +1,60 @@
+DECISIVE: the tick: psi(a) = b, psi(b) = a b; the lifts 1 - i (L) and i + j (P), up to sqrt2, carry a -> i, b -> j along L and P: True
+DECISIVE: 16 odd runs of at most 6 adds; U = u_(last letter) ... u_(first letter) carries the common point along psi on 16 of them; the other order does on 6
+DECISIVE: with a hand: 11 (F LF LLF FFF LFFF LLLLF LFLFF FFFFF LLLLLF LLLFFF LFLFLF); a half turn, left out: 5 (LLLF LLFFF LLFLFF LLFFLF LFFFFF)
+DECISIVE: bundles that satisfy the three relators of Gamma(run, n), T^(2n) = 1 among them: 76 on 11 runs; dropped: 0; V fails T^(2m) = 1 for m below n in 15 of 15 cases
+DECISIVE: the lines of the parities a run does not keep: 50, of which 50 fail a relator, so they are not bundles on the run and are left out
+DECISIVE: the Jacobian's kernel: 160 basis vectors in all, each a homomorphism to the affine group of its W; each coboundary lies in the kernel: True
+DECISIVE: run F       turn a third   n = 3  |ab| = Z/6                h1: W0 = 0  We = 0  V = 1  S = 0
+DECISIVE: run LF      turn a quarter n = 2  |ab| = Z/2 + Z/4          h1: W0 = 0  We = 0  chi11+ = 0  chi11- = 1  V = 1  S = 0  V*chi11 = 0  S*chi11 = 0
+DECISIVE: run LLF     turn a third   n = 3  |ab| = Z/3 + Z/6          h1: W0 = 0  We = 0  V = 1  S = 0
+DECISIVE: run FFF     turn nothing   n = 1  |ab| = Z/2 + Z/2 + Z/2    h1: W0 = 0  We = 0  chi01+ = 0  chi01- = 1  chi10+ = 0  chi10- = 1  chi11+ = 0  chi11- = 1  V = 3  S = 0  V*chi01 = 2  V*chi10 = 2  V*chi11 = 2  S*chi01 = 0  S*chi10 = 0  S*chi11 = 0
+DECISIVE: run LFFF    turn a quarter n = 2  |ab| = Z/2 + Z/12         h1: W0 = 0  We = 0  chi01+ = 0  chi01- = 1  V = 1  S = 0  V*chi01 = 0  S*chi01 = 0
+DECISIVE: run LLLLF   turn a third   n = 3  |ab| = Z/30               h1: W0 = 0  We = 0  V = 1  S = 0
+DECISIVE: run LFLFF   turn a third   n = 3  |ab| = Z/3 + Z/18         h1: W0 = 0  We = 0  V = 1  S = 0
+DECISIVE: run FFFFF   turn a third   n = 3  |ab| = Z/66               h1: W0 = 0  We = 0  V = 1  S = 0
+DECISIVE: run LLLLLF  turn a quarter n = 2  |ab| = Z/2 + Z/12         h1: W0 = 0  We = 0  chi11+ = 0  chi11- = 1  V = 1  S = 0  V*chi11 = 0  S*chi11 = 0
+DECISIVE: run LLLFFF  turn a quarter n = 2  |ab| = Z/2 + Z/20         h1: W0 = 0  We = 0  chi01+ = 0  chi01- = 1  V = 1  S = 0  V*chi01 = 0  S*chi01 = 0
+DECISIVE: run LFLFLF  turn a quarter n = 2  |ab| = Z/2 + Z/28         h1: W0 = 0  We = 0  chi11+ = 0  chi11- = 1  V = 1  S = 0  V*chi11 = 0  S*chi11 = 0
+DECISIVE: run F       h0: W0 = 1  We = 0  V = 0  S = 0
+DECISIVE: run LF      h0: W0 = 1  We = 0  chi11+ = 0  chi11- = 0  V = 0  S = 0  V*chi11 = 0  S*chi11 = 1
+DECISIVE: run LLF     h0: W0 = 1  We = 0  V = 0  S = 0
+DECISIVE: run FFF     h0: W0 = 1  We = 0  chi01+ = 0  chi01- = 0  chi10+ = 0  chi10- = 0  chi11+ = 0  chi11- = 0  V = 0  S = 0  V*chi01 = 0  V*chi10 = 0  V*chi11 = 0  S*chi01 = 1  S*chi10 = 1  S*chi11 = 1
+DECISIVE: run LFFF    h0: W0 = 1  We = 0  chi01+ = 0  chi01- = 0  V = 0  S = 0  V*chi01 = 0  S*chi01 = 1
+DECISIVE: run LLLLF   h0: W0 = 1  We = 0  V = 0  S = 0
+DECISIVE: run LFLFF   h0: W0 = 1  We = 0  V = 0  S = 0
+DECISIVE: run FFFFF   h0: W0 = 1  We = 0  V = 0  S = 0
+DECISIVE: run LLLLLF  h0: W0 = 1  We = 0  chi11+ = 0  chi11- = 0  V = 0  S = 0  V*chi11 = 0  S*chi11 = 1
+DECISIVE: run LLLFFF  h0: W0 = 1  We = 0  chi01+ = 0  chi01- = 0  V = 0  S = 0  V*chi01 = 0  S*chi01 = 1
+DECISIVE: run LFLFLF  h0: W0 = 1  We = 0  chi11+ = 0  chi11- = 0  V = 0  S = 0  V*chi11 = 0  S*chi11 = 1
+DECISIVE: the trivial line: h1 = 0 and the group made abelian is finite on 11 of the 11 closed runs
+DECISIVE: run F       (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+DECISIVE: run LF      (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+DECISIVE: run LLF     (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+DECISIVE: run FFF     (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi01, T -> +1, 12 W0 + 12 chi01+: 0; (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: 12; (iii) the sign 3+2 on chi10, T -> +1, 12 W0 + 12 chi10+: 0; (iii) the sign 3+2 on chi10, T -> the sign, 12 W0 + 12 chi10-: 12; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+DECISIVE: run LFFF    (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi01, T -> +1, 12 W0 + 12 chi01+: 0; (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: 12
+DECISIVE: run LLLLF   (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+DECISIVE: run LFLFF   (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+DECISIVE: run FFFFF   (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0
+DECISIVE: run LLLLLF  (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+DECISIVE: run LLLFFF  (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi01, T -> +1, 12 W0 + 12 chi01+: 0; (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: 12
+DECISIVE: run LFLFLF  (i) the state, su(2) = S: 0; (ii) the still SU(5) field, 24 W0: 0; (iii) the sign 3+2 on chi11, T -> +1, 12 W0 + 12 chi11+: 0; (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: 12
+DECISIVE: every one of (i), (ii), (iii) is zero on 5 runs: F LLF LLLLF LFLFF FFFFF
+DECISIVE: some of (i), (ii), (iii) is not zero on 6 runs: LF FFF LFFF LLLLLF LLLFFF LFLFLF
+DECISIVE: not zero: run LF, (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: dimension 12
+DECISIVE: not zero: run FFF, (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: dimension 12
+DECISIVE: not zero: run FFF, (iii) the sign 3+2 on chi10, T -> the sign, 12 W0 + 12 chi10-: dimension 12
+DECISIVE: not zero: run FFF, (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: dimension 12
+DECISIVE: not zero: run LFFF, (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: dimension 12
+DECISIVE: not zero: run LLLLLF, (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: dimension 12
+DECISIVE: not zero: run LLLFFF, (iii) the sign 3+2 on chi01, T -> the sign, 12 W0 + 12 chi01-: dimension 12
+DECISIVE: not zero: run LFLFLF, (iii) the sign 3+2 on chi11, T -> the sign, 12 W0 + 12 chi11-: dimension 12
+DECISIVE: the other bundles with h1 not zero: F V = 1; LF V = 1; LLF V = 1; FFF V = 3; FFF V*chi01 = 2; FFF V*chi10 = 2; FFF V*chi11 = 2; LFFF V = 1; LLLLF V = 1; LFLFF V = 1; FFFFF V = 1; LLLLLF V = 1; LLLFFF V = 1; LFLFLF V = 1
+DECISIVE: h0(W) - h1(W) + h1(W*We) - h0(W*We) = (1/n) sum over odd m below 2n of tr_W(T^m): holds for 76 of 76 bundles
+DECISIVE: of each pair W, W*We the smaller h1 is 0: 76 of 76 bundles; h1(V) - h1(S) = the number of directions C keeps (3 unturned, 1 otherwise) on 11 of 11 runs
+DECISIVE: beyond the list: 108 odd runs of 7 to 10 adds, 65 with a hand (5 turned by nothing, 34 turned by a quarter, 26 turned by a third); with the 11 of the list, runs whose h1 differ from the row of their turn: 0
+DECISIVE: the row of a turn: W0 = We = chi+ = S = S*chi = 0, chi- = 1 for each kept parity (3 unturned, 1 a quarter, 0 a third), V = 3, 1, 1, V*chi = 2, 0
+DECISIVE: with the axis 3 n in place of n on the 11 runs of the list: bundles dropped: 0; runs whose h1 differ from the row of their turn: 0
+DECISIVE: open run F    |ab| = Z              h1: W0 = 1  We = 0  V = 1  S = 0
+DECISIVE: open run LLF  |ab| = Z/3 + Z        h1: W0 = 1  We = 0  V = 1  S = 0
+DECISIVE: open run FFF  |ab| = Z/2 + Z/2 + Z  h1: W0 = 1  We = 0  chi01+ = 0  chi01- = 1  chi10+ = 0  chi10- = 1  chi11+ = 0  chi11- = 1  V = 3  S = 0  V*chi01 = 2  V*chi10 = 2  V*chi11 = 2  S*chi01 = 1  S*chi10 = 1  S*chi11 = 1
+DECISIVE: open runs: the trivial line has h1 = 1 = the rank of the first homology on 3 of the 3

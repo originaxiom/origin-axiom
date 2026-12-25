@@ -1,0 +1,286 @@
+K5, first computation: tables. The tick's group to index 48, three ticks' group to index 32.
+A cover is a subgroup H up to conjugacy; its space is R^3 / H. Faults of the computation's own tests: 0.
+
+==================== the tick ====================
+
+TABLE 1. By index: subgroups up to conjugacy; those with an element that reverses orientation; these by the
+         number of special points of the cover (0, 2, 4, 8); and those with six.
+  index   all  reversing     0     2     4     8   six
+      1     1          1     0     1     0     0     0
+      2     1          0     0     0     0     0     0
+      3     1          1     0     1     0     0     0
+      4     1          1     0     0     1     0     0
+      6     3          2     1     0     1     0     0
+      8     3          2     0     0     2     0     0
+      9     1          1     0     1     0     0     0
+     12     8          7     3     0     3     1     0
+     15     1          1     0     1     0     0     0
+     16     4          3     0     0     3     0     0
+     18     8          7     3     0     4     0     0
+     20     1          1     0     0     1     0     0
+     21     1          1     0     1     0     0     0
+     24    22         16     6     0     6     4     0
+     27     3          3     0     3     0     0     0
+     28     3          3     0     0     3     0     0
+     30     9          8     3     0     5     0     0
+     32     6          4     0     0     4     0     0
+     33     1          1     0     1     0     0     0
+     36    31         27    10     0    14     3     0
+     39     1          1     0     1     0     0     0
+     40     3          2     0     0     2     0     0
+     42    10          9     3     0     6     0     0
+     44     1          1     0     0     1     0     0
+     45     3          3     0     3     0     0     0
+     48    45         34    11     0    11    12     0
+  total   172        140    40    13    67    20     0
+
+TABLE 2. The reversing covers by point group: how many; the orders of the groups of the special points;
+         the constant forms kept, of degree 0, 1, 2, 3; even less odd; half the number of special points.
+  order  2  -1 and no turn                                 covers   20  points' groups [2, 2, 2, 2, 2, 2, 2, 2]   forms [1, 0, 3, 0]  even less odd 4  half the points 4
+  order  2  glides, no -1, and no turn                     covers   18  points' groups []                         forms [1, 2, 1, 0]  even less odd 0  half the points 0
+  order  4  -1 and one half turn                           covers   40  points' groups [2, 2, 2, 2]               forms [1, 0, 1, 0]  even less odd 2  half the points 2
+  order  4  glides, no -1, and one half turn               covers   22  points' groups []                         forms [1, 1, 0, 0]  even less odd 0  half the points 0
+  order  6  -1 and thirds of a turn about one axis         covers   27  points' groups [2, 2, 6, 6]               forms [1, 0, 1, 0]  even less odd 2  half the points 2
+  order  8  -1 and three half turns                        covers   11  points' groups [2, 2]                     forms [1, 0, 0, 0]  even less odd 1  half the points 1
+  order 24  -1 and the twelve turns of the tetrahedron     covers    2  points' groups [6, 6]                     forms [1, 0, 0, 0]  even less odd 1  half the points 1
+
+TABLE 3. For each number of special points: the least index of a reversing cover that has it, and the covers
+         of that index: point group; normal in the group; kept by every symmetry (itself / up to conjugacy);
+         number of conjugates; shifts (a basis, row by row).
+  0 special points: least index 6, covers of that index: 1
+      glides, no -1, and one half turn               normal False kept False / True  conjugates  3  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  2 special points: least index 1, covers of that index: 1
+      -1 and the twelve turns of the tetrahedron     normal True  kept True  / True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  4 special points: least index 4, covers of that index: 1
+      -1 and thirds of a turn about one axis         normal False kept False / True  conjugates  4  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  6 special points: no cover to index 48
+  8 special points: least index 12, covers of that index: 1
+      -1 and no turn                                 normal True  kept True  / True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+
+TABLE 4. The reversing covers that every symmetry keeps at least up to conjugacy:
+         index; special points; point group; normal; kept itself; conjugates; shifts.
+  index  1  special points 2  -1 and the twelve turns of the tetrahedron     normal True  kept itself True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  index  3  special points 2  -1 and three half turns                        normal True  kept itself True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  index 12  special points 8  -1 and no turn                                 normal True  kept itself True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  (for the tick only the normal ones are listed: its symmetries are two, and 108 of its 140 reversing covers
+   are kept up to conjugacy)
+
+TABLE 5. The covers with special points on which the three parities of the two records are three different
+         flat lines (the point group holds -1 and all three half turns): by index, with the shifts; and into
+         how many covers the symmetries carry each.
+  index  3  shifts [1 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 1 cover
+  index  9  shifts [3 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 1 cover
+  index 15  shifts [5 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 1 cover
+  index 21  shifts [7 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 1 cover
+  index 27  shifts [3 0 0 | 0 1 0 | 0 0 3]  diagonal True  special points 2  carried into 1 cover
+  index 27  shifts [9 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 1 cover
+  index 33  shifts [11 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 1 cover
+  index 39  shifts [13 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 1 cover
+  index 45  shifts [3 0 0 | 0 1 0 | 0 0 5]  diagonal True  special points 2  carried into 1 cover
+  index 45  shifts [5 0 0 | 0 1 0 | 0 0 3]  diagonal True  special points 2  carried into 1 cover
+  index 45  shifts [15 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 1 cover
+  in all 11. Reversing covers by point group and by the number of different flat lines the three parities give
+  (0: the point group turns the axes into each other, and the parities are not lines there):
+      lines 3  glides, no -1, and one half turn               special points 0  covers   22
+      lines 3  -1 and three half turns                        special points 2  covers   11
+      lines 2  glides, no -1, and no turn                     special points 0  covers   18
+      lines 2  -1 and one half turn                           special points 4  covers   40
+      lines 1  -1 and no turn                                 special points 8  covers   20
+      lines 0  -1 and thirds of a turn about one axis         special points 4  covers   27
+      lines 0  -1 and the twelve turns of the tetrahedron     special points 2  covers    2
+
+TABLE 6. The symmetries: affine motions n with n G n^-1 = G, one from each class modulo G:
+         linear part (rows), shift, order of the linear part, and where it sends the lines x, y, z of the
+         directions (the line i is the sign that an element's linear part gives the axis i).
+   1  0  0 |  0  1  0 |  0  0  1       shift (0, 0, 0)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (1/2, 1/2, 1/2)  order 1  lines x, y, z go to x, y, z
+
+==================== three ticks ====================
+
+TABLE 1. By index: subgroups up to conjugacy; those with an element that reverses orientation; these by the
+         number of special points of the cover (0, 2, 4, 8); and those with six.
+  index   all  reversing     0     2     4     8   six
+      1     1          1     0     1     0     0     0
+      2     7          6     3     0     3     0     0
+      3     3          3     0     3     0     0     0
+      4    19         16     9     0     6     1     0
+      5     3          3     0     3     0     0     0
+      6    24         21     9     0    12     0     0
+      7     3          3     0     3     0     0     0
+      8    48         38    18     0    12     8     0
+      9     6          6     0     6     0     0     0
+     10    27         24     9     0    15     0     0
+     11     3          3     0     3     0     0     0
+     12    79         67    30     0    30     7     0
+     13     3          3     0     3     0     0     0
+     14    30         27     9     0    18     0     0
+     15     9          9     0     9     0     0     0
+     16   112         87    33     0    24    30     0
+     17     3          3     0     3     0     0     0
+     18    60         54    18     0    36     0     0
+     19     3          3     0     3     0     0     0
+     20   103         88    33     0    42    13     0
+     21     9          9     0     9     0     0     0
+     22    36         33     9     0    24     0     0
+     23     3          3     0     3     0     0     0
+     24   240        194    66     0    60    68     0
+     25     6          6     0     6     0     0     0
+     26    39         36     9     0    27     0     0
+     27    10         10     0    10     0     0     0
+     28   129        111    36     0    54    21     0
+     29     3          3     0     3     0     0     0
+     30   102         93    27     0    66     0     0
+     31     3          3     0     3     0     0     0
+     32   285        223    57     0    48   118     0
+  total  1411       1189   375    71   477   266     0
+
+TABLE 2. The reversing covers by point group: how many; the orders of the groups of the special points;
+         the constant forms kept, of degree 0, 1, 2, 3; even less odd; half the number of special points.
+  order  2  -1 and no turn                                 covers  266  points' groups [2, 2, 2, 2, 2, 2, 2, 2]   forms [1, 0, 3, 0]  even less odd 4  half the points 4
+  order  2  glides, no -1, and no turn                     covers  186  points' groups []                         forms [1, 2, 1, 0]  even less odd 0  half the points 0
+  order  4  -1 and one half turn                           covers  477  points' groups [2, 2, 2, 2]               forms [1, 0, 1, 0]  even less odd 2  half the points 2
+  order  4  glides, no -1, and one half turn               covers  189  points' groups []                         forms [1, 1, 0, 0]  even less odd 0  half the points 0
+  order  8  -1 and three half turns                        covers   71  points' groups [2, 2]                     forms [1, 0, 0, 0]  even less odd 1  half the points 1
+
+TABLE 3. For each number of special points: the least index of a reversing cover that has it, and the covers
+         of that index: point group; normal in the group; kept by every symmetry (itself / up to conjugacy);
+         number of conjugates; shifts (a basis, row by row).
+  0 special points: least index 2, covers of that index: 3
+      glides, no -1, and one half turn               normal True  kept False / False conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+      glides, no -1, and one half turn               normal True  kept False / False conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+      glides, no -1, and one half turn               normal True  kept False / False conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  2 special points: least index 1, covers of that index: 1
+      -1 and three half turns                        normal True  kept True  / True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  4 special points: least index 2, covers of that index: 3
+      -1 and one half turn                           normal True  kept False / False conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+      -1 and one half turn                           normal True  kept False / False conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+      -1 and one half turn                           normal True  kept False / False conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  6 special points: no cover to index 32
+  8 special points: least index 4, covers of that index: 1
+      -1 and no turn                                 normal True  kept True  / True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+
+TABLE 4. The reversing covers that every symmetry keeps at least up to conjugacy:
+         index; special points; point group; normal; kept itself; conjugates; shifts.
+  index  1  special points 2  -1 and three half turns                        normal True  kept itself True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  index  4  special points 8  -1 and no turn                                 normal True  kept itself True  conjugates  1  shifts [1 0 0 | 0 1 0 | 0 0 1]
+  index 12  special points 8  -1 and no turn                                 normal False kept itself False conjugates 12  shifts [1 0 1 | 0 1 1 | 0 0 3]
+  index 16  special points 8  -1 and no turn                                 normal False kept itself False conjugates  4  shifts [1 1 1 | 0 2 0 | 0 0 2]
+  index 20  special points 8  -1 and no turn                                 normal False kept itself False conjugates 20  shifts [1 0 1 | 0 1 1 | 0 0 5]
+  index 27  special points 2  -1 and three half turns                        normal False kept itself False conjugates 27  shifts [3 0 0 | 0 3 0 | 0 0 3]
+  index 28  special points 8  -1 and no turn                                 normal False kept itself False conjugates 28  shifts [1 0 1 | 0 1 1 | 0 0 7]
+  index 28  special points 8  -1 and no turn                                 normal False kept itself False conjugates 28  shifts [1 0 9 | 0 1 3 | 0 0 7]
+  index 28  special points 8  -1 and no turn                                 normal False kept itself False conjugates 28  shifts [1 0 11 | 0 1 5 | 0 0 7]
+
+TABLE 5. The covers with special points on which the three parities of the two records are three different
+         flat lines (the point group holds -1 and all three half turns): by index, with the shifts; and into
+         how many covers the symmetries carry each.
+  index  1  shifts [1 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 1 cover
+  index  3  shifts [1 0 0 | 0 1 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index  3  shifts [1 0 0 | 0 3 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  3  shifts [3 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  5  shifts [1 0 0 | 0 1 0 | 0 0 5]  diagonal True  special points 2  carried into 3 covers
+  index  5  shifts [1 0 0 | 0 5 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  5  shifts [5 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  7  shifts [1 0 0 | 0 1 0 | 0 0 7]  diagonal True  special points 2  carried into 3 covers
+  index  7  shifts [1 0 0 | 0 7 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  7  shifts [7 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  9  shifts [1 0 0 | 0 1 0 | 0 0 9]  diagonal True  special points 2  carried into 3 covers
+  index  9  shifts [1 0 0 | 0 3 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index  9  shifts [1 0 0 | 0 9 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  9  shifts [3 0 0 | 0 1 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index  9  shifts [3 0 0 | 0 3 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index  9  shifts [9 0 0 | 0 1 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 11  shifts [1 0 0 | 0 1 0 | 0 0 11] diagonal True  special points 2  carried into 3 covers
+  index 11  shifts [1 0 0 | 0 11 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 11  shifts [11 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 13  shifts [1 0 0 | 0 1 0 | 0 0 13] diagonal True  special points 2  carried into 3 covers
+  index 13  shifts [1 0 0 | 0 13 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 13  shifts [13 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [1 0 0 | 0 1 0 | 0 0 15] diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [1 0 0 | 0 3 0 | 0 0 5]  diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [1 0 0 | 0 5 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [1 0 0 | 0 15 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [3 0 0 | 0 1 0 | 0 0 5]  diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [3 0 0 | 0 5 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [5 0 0 | 0 1 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [5 0 0 | 0 3 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 15  shifts [15 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 17  shifts [1 0 0 | 0 1 0 | 0 0 17] diagonal True  special points 2  carried into 3 covers
+  index 17  shifts [1 0 0 | 0 17 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 17  shifts [17 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 19  shifts [1 0 0 | 0 1 0 | 0 0 19] diagonal True  special points 2  carried into 3 covers
+  index 19  shifts [1 0 0 | 0 19 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 19  shifts [19 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [1 0 0 | 0 1 0 | 0 0 21] diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [1 0 0 | 0 3 0 | 0 0 7]  diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [1 0 0 | 0 7 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [1 0 0 | 0 21 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [3 0 0 | 0 1 0 | 0 0 7]  diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [3 0 0 | 0 7 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [7 0 0 | 0 1 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [7 0 0 | 0 3 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 21  shifts [21 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 23  shifts [1 0 0 | 0 1 0 | 0 0 23] diagonal True  special points 2  carried into 3 covers
+  index 23  shifts [1 0 0 | 0 23 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 23  shifts [23 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 25  shifts [1 0 0 | 0 1 0 | 0 0 25] diagonal True  special points 2  carried into 3 covers
+  index 25  shifts [1 0 0 | 0 5 0 | 0 0 5]  diagonal True  special points 2  carried into 3 covers
+  index 25  shifts [1 0 0 | 0 25 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 25  shifts [5 0 0 | 0 1 0 | 0 0 5]  diagonal True  special points 2  carried into 3 covers
+  index 25  shifts [5 0 0 | 0 5 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 25  shifts [25 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [1 0 0 | 0 1 0 | 0 0 27] diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [1 0 0 | 0 3 0 | 0 0 9]  diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [1 0 0 | 0 9 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [1 0 0 | 0 27 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [3 0 0 | 0 1 0 | 0 0 9]  diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [3 0 0 | 0 3 0 | 0 0 3]  diagonal True  special points 2  carried into 1 cover
+  index 27  shifts [3 0 0 | 0 9 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [9 0 0 | 0 1 0 | 0 0 3]  diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [9 0 0 | 0 3 0 | 0 0 1]  diagonal True  special points 2  carried into 3 covers
+  index 27  shifts [27 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 29  shifts [1 0 0 | 0 1 0 | 0 0 29] diagonal True  special points 2  carried into 3 covers
+  index 29  shifts [1 0 0 | 0 29 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 29  shifts [29 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 31  shifts [1 0 0 | 0 1 0 | 0 0 31] diagonal True  special points 2  carried into 3 covers
+  index 31  shifts [1 0 0 | 0 31 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  index 31  shifts [31 0 0 | 0 1 0 | 0 0 1] diagonal True  special points 2  carried into 3 covers
+  in all 71. Reversing covers by point group and by the number of different flat lines the three parities give
+  (0: the point group turns the axes into each other, and the parities are not lines there):
+      lines 3  glides, no -1, and one half turn               special points 0  covers  189
+      lines 3  -1 and three half turns                        special points 2  covers   71
+      lines 2  glides, no -1, and no turn                     special points 0  covers  186
+      lines 2  -1 and one half turn                           special points 4  covers  477
+      lines 1  -1 and no turn                                 special points 8  covers  266
+
+TABLE 6. The symmetries: affine motions n with n G n^-1 = G, one from each class modulo G:
+         linear part (rows), shift, order of the linear part, and where it sends the lines x, y, z of the
+         directions (the line i is the sign that an element's linear part gives the axis i).
+   1  0  0 |  0  1  0 |  0  0  1       shift (0, 0, 0)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (0, 0, 1/2)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (0, 1/2, 0)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (0, 1/2, 1/2)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (1/2, 0, 0)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (1/2, 0, 1/2)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (1/2, 1/2, 0)  order 1  lines x, y, z go to x, y, z
+   1  0  0 |  0  1  0 |  0  0  1       shift (1/2, 1/2, 1/2)  order 1  lines x, y, z go to x, y, z
+   0  1  0 |  0  0  1 |  1  0  0       shift (0, 0, 0)  order 3  lines x, y, z go to z, x, y
+   0  1  0 |  0  0  1 |  1  0  0       shift (0, 0, 1/2)  order 3  lines x, y, z go to z, x, y
+   0  1  0 |  0  0  1 |  1  0  0       shift (0, 1/2, 0)  order 3  lines x, y, z go to z, x, y
+   0  1  0 |  0  0  1 |  1  0  0       shift (0, 1/2, 1/2)  order 3  lines x, y, z go to z, x, y
+   0  1  0 |  0  0  1 |  1  0  0       shift (1/2, 0, 0)  order 3  lines x, y, z go to z, x, y
+   0  1  0 |  0  0  1 |  1  0  0       shift (1/2, 0, 1/2)  order 3  lines x, y, z go to z, x, y
+   0  1  0 |  0  0  1 |  1  0  0       shift (1/2, 1/2, 0)  order 3  lines x, y, z go to z, x, y
+   0  1  0 |  0  0  1 |  1  0  0       shift (1/2, 1/2, 1/2)  order 3  lines x, y, z go to z, x, y
+   0  0  1 |  1  0  0 |  0  1  0       shift (0, 0, 0)  order 3  lines x, y, z go to y, z, x
+   0  0  1 |  1  0  0 |  0  1  0       shift (0, 0, 1/2)  order 3  lines x, y, z go to y, z, x
+   0  0  1 |  1  0  0 |  0  1  0       shift (0, 1/2, 0)  order 3  lines x, y, z go to y, z, x
+   0  0  1 |  1  0  0 |  0  1  0       shift (0, 1/2, 1/2)  order 3  lines x, y, z go to y, z, x
+   0  0  1 |  1  0  0 |  0  1  0       shift (1/2, 0, 0)  order 3  lines x, y, z go to y, z, x
+   0  0  1 |  1  0  0 |  0  1  0       shift (1/2, 0, 1/2)  order 3  lines x, y, z go to y, z, x
+   0  0  1 |  1  0  0 |  0  1  0       shift (1/2, 1/2, 0)  order 3  lines x, y, z go to y, z, x
+   0  0  1 |  1  0  0 |  0  1  0       shift (1/2, 1/2, 1/2)  order 3  lines x, y, z go to y, z, x
+
+The lines of the directions and the two records: a acts on x, y, z by the signs -, +, - and b by -, -, +; so y is the
+parity of the second record alone (a +, b -), z that of the first alone (a -, b +), x that of both together.
+The tick T, with linear part  0  0  1 |  1  0  0 |  0 -1  0, sends the lines x, y, z to y, z, x: a ring.

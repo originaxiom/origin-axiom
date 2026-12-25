@@ -1,0 +1,7 @@
+axis of order  2 (T^ 4 = 1): no hyperbolic solution with every tetrahedron positively oriented (unrecognized solution type)
+axis of order  3 (T^ 6 = 1): no hyperbolic solution with every tetrahedron positively oriented (unrecognized solution type)
+axis of order  4 (T^ 8 = 1): no hyperbolic solution with every tetrahedron positively oriented (contains negatively oriented tetrahedra)
+axis of order  5 (T^10 = 1): volume 0.937207, every tetrahedron positively oriented; half of it 0.468603
+axis of order  6 (T^12 = 1): volume 1.221287, every tetrahedron positively oriented; half of it 0.610644
+axis of order  8 (T^16 = 1): volume 1.543863, every tetrahedron positively oriented; half of it 0.771932
+axis of order 12 (T^24 = 1): volume 1.802633, every tetrahedron positively oriented; half of it 0.901317

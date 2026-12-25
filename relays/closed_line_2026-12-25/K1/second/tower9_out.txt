@@ -1,0 +1,10 @@
+the image of G_9 has order 1368 = 9 x 152
+H^1(N; F_5) has dimension 18
+so N maps onto (Z/5)^18, F(2,9) has a quotient of order 152 x 5^18 = 579833984375000 and G_9 one of order 5218505859375000: F(2,9) is larger than its abelianisation (order 76), finite or not
+characters of order 5 that T keeps: a space of dimension 2; that T^3 keeps: dimension 6
+the sample: 42 characters, 42 different subgroups of index 5 of N
+characters of order 5, any: 24 tried; H^1(N; chi) = 0 (full rank modulo 2147483171) for 24 of them
+characters of order 5, kept by T: 6 tried; H^1(N; chi) = 0 (full rank modulo 2147483171) for 6 of them
+characters of order 5, kept by T^3: 12 tried; H^1(N; chi) = 0 (full rank modulo 2147483171) for 12 of them
+characters in the sample with H^1 not shown to be 0: 0
+so no subgroup of index 5 of N in this sample has infinite abelianisation; the characters not sampled are not decided

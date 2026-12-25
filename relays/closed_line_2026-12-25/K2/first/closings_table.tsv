@@ -1,0 +1,43 @@
+run	adds	swaps	turn	n	cover_word	cover_volume	length_TT	closed_volume	geometry	first_homology	free_shape_parameters	n_times_length	axis_length	first_homology_of_the_runs_group	first_homology_of_cyclic_cover	snappy_solution
+F	1	1	a third	3	LR	2.029883	1.000000	0.000000	flat	Z/3	0	3.000000	-	Z/6	Z/4 + Z/4	degenerate or none
+LF	2	1	a quarter	2	LLRR	3.663862	1.681793	0.000000	Sol	Z/2 + Z/2 + Z/2	1	3.363586	-	Z/2 + Z/4	Z/4 + Z/8	degenerate or none
+LLF	3	1	a third	3	LLLRRR	4.813819	2.022220	3.034536	hyperbolic	Z/3 + Z/3 + Z/3	0	6.066659	3.411362	Z/3 + Z/6	Z/36 + Z/36	contains negatively oriented tetrahedra
+FFF	3	3	none	1	LRLRLR	6.089650	3.000000	0.000000	flat	Z/4 + Z/4	2	3.000000	-	Z/2 + Z/2 + Z/2	Z/4 + Z/4	degenerate or none
+LLLF	4	1	a half	-	LLLLRRRR	5.573609	2.145194	-	-	-	-	-	-	-	-	-
+LFFF	4	3	a quarter	2	LLRLRRLR	7.555015	3.414411	5.333490	hyperbolic	Z/2 + Z/6 + Z/6	0	6.828822	2.633916	Z/2 + Z/12	Z/12 + Z/120	contains negatively oriented tetrahedra
+LLLLF	5	1	a third	3	LLLLLRRRRR	6.066992	2.167879	4.120244	hyperbolic	Z/5 + Z/15	0	6.503638	4.170458	Z/30	Z/140 + Z/140	contains negatively oriented tetrahedra
+LLFFF	5	3	a half	-	LLLRLRRRLR	8.428788	3.547170	-	-	-	-	-	-	-	-	-
+LFLFF	5	3	a third	3	LLRRLRRLLR	9.116288	4.052713	8.230524	hyperbolic	Z/3 + Z/9 + Z/9	0	12.158139	1.658054	Z/3 + Z/18	Z/756 + Z/756	all tetrahedra positively oriented
+FFFFF	5	5	a third	3	LRLRLRLRLR	10.149416	5.000000	9.410952	hyperbolic	Z/11 + Z/33	0	15.000000	1.371307	Z/66	Z/1364 + Z/1364	all tetrahedra positively oriented
+LLLLLF	6	1	a quarter	2	LLLLLLRRRRRR	6.391391	2.155377	0.000000	none (two Seifert pieces)	Z/2 + Z/6 + Z/6	not geometric	4.310755	-	Z/2 + Z/12	Z/12 + Z/120	degenerate or none
+LLLFFF	6	3	a quarter	2	LLLLRLRRRRLR	8.955209	3.571009	6.551743	hyperbolic	Z/2 + Z/10 + Z/10	0	7.142018	3.042472	Z/2 + Z/20	Z/20 + Z/520	contains negatively oriented tetrahedra
+LLFLFF	6	3	a half	-	LLLRRLRRRLLR	10.023528	4.197118	-	-	-	-	-	-	-	-	-
+LLFFLF	6	3	a half	-	LLLRLLRRRLRR	10.023528	4.197118	-	-	-	-	-	-	-	-	-
+LFLFLF	6	3	a quarter	2	LLRRLLRRLLRR	10.991587	5.045378	9.415842	hyperbolic	Z/2 + Z/14 + Z/14	0	10.090757	1.924847	Z/2 + Z/28	Z/140 + Z/280	all tetrahedra positively oriented
+LFFFFF	6	5	a half	-	LLRLRLRRLRLR	11.571445	5.263097	-	-	-	-	-	-	-	-	-
+LLLLLLF	7	1	a third	3	LLLLLLLRRRRRRR	6.610601	2.134390	4.486343	hyperbolic	Z/7 + Z/21	0	6.403171	4.634656	Z/42	Z/364 + Z/364	contains negatively oriented tetrahedra
+LLLLFFF	7	3	none	1	LLLLLRLRRRRRLR	9.283062	3.562707	0.000000	H2 x R	Z/12 + Z/12	2	3.562707	-	Z/2 + Z/2 + Z/6	Z/12 + Z/12	degenerate or none
+LLLFLFF	7	3	a third	3	LLLLRRLRRRRLLR	10.561346	4.165242	9.658701	hyperbolic	Z/3 + Z/15 + Z/15	0	12.495725	1.726020	Z/3 + Z/30	Z/3420 + Z/3420	contains negatively oriented tetrahedra
+LLLFFLF	7	3	a third	3	LLLLRLLRRRRLRR	10.561346	4.165242	9.658701	hyperbolic	Z/3 + Z/15 + Z/15	0	12.495725	1.726020	Z/3 + Z/30	Z/3420 + Z/3420	contains negatively oriented tetrahedra
+LLFLLFF	7	3	a half	-	LLLRRRLRRRLLLR	10.947998	4.350588	-	-	-	-	-	-	-	-	-
+LLFLFLF	7	3	a third	3	LLLRRLLRRRLLRR	12.050510	5.261493	11.360199	hyperbolic	Z/19 + Z/57	0	15.784480	1.303054	Z/114	Z/6916 + Z/6916	all tetrahedra positively oriented
+LLFFFFF	7	5	a third	3	LLLRLRLRRRLRLR	12.382814	5.369993	11.696811	hyperbolic	Z/3 + Z/21 + Z/21	0	16.109978	1.297825	Z/3 + Z/42	Z/9324 + Z/9324	all tetrahedra positively oriented
+LFLFFFF	7	5	a half	-	LLRRLRLRRLLRLR	13.231514	6.026233	-	-	-	-	-	-	-	-	-
+LFFLFFF	7	5	a third	3	LLRLLRLRRLRRLR	12.916663	5.672802	12.277855	hyperbolic	Z/23 + Z/69	0	17.018407	1.208655	Z/138	Z/12236 + Z/12236	all tetrahedra positively oriented
+FFFFFFF	7	7	a third	3	LRLRLRLRLRLRLR	14.209182	7.000000	13.674414	hyperbolic	Z/29 + Z/87	0	21.000000	1.006533	Z/174	Z/24476 + Z/24476	all tetrahedra positively oriented
+LLLLLLLF	8	1	a half	-	LLLLLLLLRRRRRRRR	6.763499	2.113893	-	-	-	-	-	-	-	-	-
+LLLLLFFF	8	3	a quarter	2	LLLLLLRLRRRRRRLR	9.496340	3.548068	6.927377	hyperbolic	Z/2 + Z/14 + Z/14	0	7.096137	3.258163	Z/2 + Z/28	Z/28 + Z/1400	contains negatively oriented tetrahedra
+LLLLFLFF	8	3	a quarter	2	LLLLLRRLRRRRRLLR	10.892523	4.095564	8.789706	hyperbolic	Z/2 + Z/18 + Z/18	0	8.191128	2.707989	Z/2 + Z/36	Z/36 + Z/2952	contains negatively oriented tetrahedra
+LLLLFFLF	8	3	a quarter	2	LLLLLRLLRRRRRLRR	10.892523	4.095564	8.789706	hyperbolic	Z/2 + Z/18 + Z/18	0	8.191128	2.707989	Z/2 + Z/36	Z/36 + Z/2952	contains negatively oriented tetrahedra
+LLLFLLFF	8	3	a half	-	LLLLRRRLRRRRLLLR	11.496293	4.314965	-	-	-	-	-	-	-	-	-
+LLLFLFLF	8	3	a half	-	LLLLRRLLRRRRLLRR	12.663725	5.357833	-	-	-	-	-	-	-	-	-
+LLLFFLLF	8	3	a half	-	LLLLRLLLRRRRLRRR	11.496293	4.314965	-	-	-	-	-	-	-	-	-
+LLLFFFFF	8	5	a quarter	2	LLLLRLRLRRRRLRLR	12.860873	5.415895	11.286633	hyperbolic	Z/2 + Z/26 + Z/26	0	10.831791	1.975177	Z/2 + Z/52	Z/52 + Z/8840	all tetrahedra positively oriented
+LLFLLFLF	8	3	a quarter	2	LLLRRRLLRRRLLLRR	13.189489	5.597948	11.731210	hyperbolic	Z/2 + Z/26 + Z/26	0	11.195896	1.832193	Z/2 + Z/52	Z/52 + Z/8840	contains negatively oriented tetrahedra
+LLFLFFFF	8	5	a half	-	LLLRRLRLRRRLLRLR	14.166783	6.190237	-	-	-	-	-	-	-	-	-
+LLFFLFFF	8	5	a quarter	2	LLLRLLRLRRRLRRLR	13.686121	5.687930	12.240614	hyperbolic	Z/2 + Z/30 + Z/30	0	11.375860	1.827516	Z/2 + Z/60	Z/60 + Z/13560	all tetrahedra positively oriented
+LLFFFLFF	8	5	a quarter	2	LLLRLRRLRRRLRLLR	13.686121	5.687930	12.240614	hyperbolic	Z/2 + Z/30 + Z/30	0	11.375860	1.827516	Z/2 + Z/60	Z/60 + Z/13560	all tetrahedra positively oriented
+LLFFFFLF	8	5	a half	-	LLLRLRLLRRRLRLRR	14.166783	6.190237	-	-	-	-	-	-	-	-	-
+LFLFLFFF	8	5	a half	-	LLRRLLRLRRLLRRLR	14.906724	6.788884	-	-	-	-	-	-	-	-	-
+LFLFFLFF	8	5	a quarter	2	LLRRLRRLRRLLRLLR	14.464380	6.283555	13.169600	hyperbolic	Z/2 + Z/34 + Z/34	0	12.567110	1.628649	Z/2 + Z/68	Z/68 + Z/19720	all tetrahedra positively oriented
+LFFFFFFF	8	7	a quarter	2	LLRLRLRLRRLRLRLR	15.621750	7.160707	14.502760	hyperbolic	Z/2 + Z/42 + Z/42	0	14.321413	1.393770	Z/2 + Z/84	Z/84 + Z/37128	all tetrahedra positively oriented

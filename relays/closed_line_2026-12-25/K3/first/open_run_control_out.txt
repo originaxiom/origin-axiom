@@ -1,0 +1,42 @@
+the open run: Fox calculus (decisive.py) against what the open space must give
+
+open run F, the cube turned by a third; the group made abelian: Z
+   W0        h0 = 1   h1 by Fox calculus = 1   by the exact sequence = 1
+   We        h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   V         h0 = 0   h1 by Fox calculus = 1   by the exact sequence = 1
+   S         h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   (1) the trivial line gives the rank of the first homology, 1: True
+
+open run LLF, the cube turned by a third; the group made abelian: Z/3 + Z
+   W0        h0 = 1   h1 by Fox calculus = 1   by the exact sequence = 1
+   We        h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   V         h0 = 0   h1 by Fox calculus = 1   by the exact sequence = 1
+   S         h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   (1) the trivial line gives the rank of the first homology, 1: True
+
+open run FFF, the cube turned by nothing; the group made abelian: Z/2 + Z/2 + Z
+   W0        h0 = 1   h1 by Fox calculus = 1   by the exact sequence = 1
+   We        h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   chi01+    h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   chi01-    h0 = 0   h1 by Fox calculus = 1   by the exact sequence = 1
+   chi10+    h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   chi10-    h0 = 0   h1 by Fox calculus = 1   by the exact sequence = 1
+   chi11+    h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   chi11-    h0 = 0   h1 by Fox calculus = 1   by the exact sequence = 1
+   V         h0 = 0   h1 by Fox calculus = 3   by the exact sequence = 3
+   S         h0 = 0   h1 by Fox calculus = 0   by the exact sequence = 0
+   V*chi01   h0 = 0   h1 by Fox calculus = 2   by the exact sequence = 2
+   V*chi10   h0 = 0   h1 by Fox calculus = 2   by the exact sequence = 2
+   V*chi11   h0 = 0   h1 by Fox calculus = 2   by the exact sequence = 2
+   S*chi01   h0 = 1   h1 by Fox calculus = 1   by the exact sequence = 1
+   S*chi10   h0 = 1   h1 by Fox calculus = 1   by the exact sequence = 1
+   S*chi11   h0 = 1   h1 by Fox calculus = 1   by the exact sequence = 1
+   (1) the trivial line gives the rank of the first homology, 1: True
+
+(1) the trivial line has h1 = 1 on 16 of the 16 odd runs of at most 6 adds
+(2) Fox calculus and the exact sequence agree on 124 of 124 bundles, on all 16 runs (half turns among them)
+(3) V has the record's dimension (3 unturned, 1 otherwise) on 16 of 16 runs
+(4) h1(open) = dim ker(rho(T) + 1) for the lines chi, V and S: 62 of 62
+(5) on the 11 runs with a hand: h1(closed) <= h1(open) for 76 of 76 bundles; where rho(T) has no eigenvalue 1, equal for 38 of 38
+
+disagreements in all: 0

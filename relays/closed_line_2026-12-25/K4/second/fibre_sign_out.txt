@@ -1,0 +1,96 @@
+K4 second computation: a sign of type 3 + 2 on the fibre. Exact.
+
+1. THE PARITIES A RUN KEEPS (390 odd runs of up to 12 adds)
+   the cube turned by none     :  13 runs; parities kept: 3 on 13 runs
+   the cube turned by a quarter: 126 runs; parities kept: 1 on 126 runs
+   the cube turned by a third  :  94 runs; parities kept: 0 on 94 runs
+   the cube turned by a half   : 157 runs; parities kept: 1 on 123 runs, 3 on 34 runs
+   a kept parity's unit commutes with the lift U, on the runs that have a hand: 165 of 165
+   on a quarter turn the one kept parity is that of the turn's own axis: 126 of 126
+   so: the sign can sit on the fibre of every run that leaves the cube unturned (three ways) or turns it by a quarter
+   (one way), and of no run that turns it by a third, the tick among them.  Where it sits, the states that feel it
+   have the same T, so the same rule for the hand, with the phase of g on their weight.
+
+2. THE FIELDS THAT COMMUTE WITH THE SIGN, on the least axis: three phases on the 3, two on the 2
+   --- the cube turned by none, axis 1: 6 classes of (s, g) ---
+   phases on the 3 | on the 2 | group left, dimension | d | L | u | Q | e | nu | fifteen equal
+   0 0 0        | 0 0      | S(U(3) x U(2))                     12 | --- | -- | --- | ------ | - | - | True
+   0 0 0        | 1/2 1/2  | S(U(3) x U(2))                     12 | --- | ++ | --- | ++++++ | - | - | False
+   0 0 1/2      | 0 1/2    | S(U(2) x U(1) x U(1) x U(1))        6 | --+ | -+ | -++ | -+-++- | + | - | False
+   0 1/2 1/2    | 0 0      | S(U(2) x U(1) x U(2))               8 | -++ | -- | ++- | --++++ | - | - | False
+   0 1/2 1/2    | 1/2 1/2  | S(U(2) x U(1) x U(2))               8 | -++ | ++ | ++- | ++---- | - | - | False
+   1/2 1/2 1/2  | 0 1/2    | S(U(3) x U(1) x U(1))              10 | +++ | -+ | --- | +-+-+- | + | - | False
+   classes with the fifteen charged hands equal: 1
+   --- the cube turned by a quarter, axis 2: 50 classes of (s, g) ---
+   phases on the 3 | on the 2 | group left, dimension | d | L | u | Q | e | nu | fifteen equal
+   0 0 0        | 0 0      | S(U(3) x U(2))                     12 | --- | -- | --- | ------ | - | - | True
+   0 0 0        | 1/4 3/4  | S(U(3) x U(1) x U(1))              10 | --- | 00 | --- | 000000 | - | - | False
+   0 0 0        | 1/2 1/2  | S(U(3) x U(2))                     12 | --- | ++ | --- | ++++++ | - | - | False
+   0 0 1/4      | 0 3/4    | S(U(2) x U(1) x U(1) x U(1))        6 | --0 | -0 | -00 | -0-00- | 0 | - | False
+   0 0 1/4      | 1/4 1/2  | S(U(2) x U(1) x U(1) x U(1))        6 | --0 | 0+ | -00 | 0+0++0 | 0 | - | False
+   0 0 1/2      | 0 1/2    | S(U(2) x U(1) x U(1) x U(1))        6 | --+ | -+ | -++ | -+-++- | + | - | False
+   0 0 1/2      | 1/4 1/4  | S(U(2) x U(1) x U(2))               8 | --+ | 00 | -++ | 000000 | + | - | False
+   0 0 1/2      | 3/4 3/4  | S(U(2) x U(1) x U(2))               8 | --+ | 00 | -++ | 000000 | + | - | False
+   0 0 3/4      | 0 1/4    | S(U(2) x U(1) x U(1) x U(1))        6 | --0 | -0 | -00 | -0-00- | 0 | - | False
+   0 0 3/4      | 1/2 3/4  | S(U(2) x U(1) x U(1) x U(1))        6 | --0 | +0 | -00 | +0+00+ | 0 | - | False
+   0 1/4 1/4    | 0 1/2    | S(U(2) x U(1) x U(1) x U(1))        6 | -00 | -+ | 00+ | -+0000 | + | - | False
+   0 1/4 1/4    | 1/4 1/4  | S(U(2) x U(1) x U(2))               8 | -00 | 00 | 00+ | 00++++ | + | - | False
+   0 1/4 1/4    | 3/4 3/4  | S(U(2) x U(1) x U(2))               8 | -00 | 00 | 00+ | 00---- | + | - | False
+   0 1/4 1/2    | 0 1/4    | S(U(1) x U(1) x U(1) x U(1) x U(1))  4 | -0+ | -0 | 0+0 | -00++0 | 0 | - | False
+   0 1/4 1/2    | 1/2 3/4  | S(U(1) x U(1) x U(1) x U(1) x U(1))  4 | -0+ | +0 | 0+0 | +00--0 | 0 | - | False
+   0 1/4 3/4    | 0 0      | S(U(1) x U(1) x U(1) x U(2))        6 | -00 | -- | 00- | --0000 | - | - | False
+   0 1/4 3/4    | 1/4 3/4  | S(U(1) x U(1) x U(1) x U(1) x U(1))  4 | -00 | 00 | 00- | 00+--+ | - | - | False
+   0 1/4 3/4    | 1/2 1/2  | S(U(1) x U(1) x U(1) x U(2))        6 | -00 | ++ | 00- | ++0000 | - | - | False
+   0 1/2 1/2    | 0 0      | S(U(2) x U(1) x U(2))               8 | -++ | -- | ++- | --++++ | - | - | False
+   0 1/2 1/2    | 1/4 3/4  | S(U(2) x U(1) x U(1) x U(1))        6 | -++ | 00 | ++- | 000000 | - | - | False
+   0 1/2 1/2    | 1/2 1/2  | S(U(2) x U(1) x U(2))               8 | -++ | ++ | ++- | ++---- | - | - | False
+   0 1/2 3/4    | 0 3/4    | S(U(1) x U(1) x U(1) x U(1) x U(1))  4 | -+0 | -0 | +00 | -0+00+ | 0 | - | False
+   0 1/2 3/4    | 1/4 1/2  | S(U(1) x U(1) x U(1) x U(1) x U(1))  4 | -+0 | 0+ | +00 | 0+0--0 | 0 | - | False
+   0 3/4 3/4    | 0 1/2    | S(U(2) x U(1) x U(1) x U(1))        6 | -00 | -+ | 00+ | -+0000 | + | - | False
+   0 3/4 3/4    | 1/4 1/4  | S(U(2) x U(1) x U(2))               8 | -00 | 00 | 00+ | 00---- | + | - | False
+   0 3/4 3/4    | 3/4 3/4  | S(U(2) x U(1) x U(2))               8 | -00 | 00 | 00+ | 00++++ | + | - | False
+   1/4 1/4 1/4  | 0 1/4    | S(U(3) x U(1) x U(1))              10 | 000 | -0 | +++ | 0+0+0+ | 0 | - | False
+   1/4 1/4 1/4  | 1/2 3/4  | S(U(3) x U(1) x U(1))              10 | 000 | +0 | +++ | 0-0-0- | 0 | - | False
+   1/4 1/4 1/2  | 0 0      | S(U(2) x U(1) x U(2))               8 | 00+ | -- | +00 | 0000++ | - | - | False
+   1/4 1/4 1/2  | 1/4 3/4  | S(U(2) x U(1) x U(1) x U(1))        6 | 00+ | 00 | +00 | +-+-00 | - | - | False
+   1/4 1/4 1/2  | 1/2 1/2  | S(U(2) x U(1) x U(2))               8 | 00+ | ++ | +00 | 0000-- | - | - | False
+   1/4 1/4 3/4  | 0 3/4    | S(U(2) x U(1) x U(1) x U(1))        6 | 000 | -0 | +-- | 0-0-0+ | 0 | - | False
+   1/4 1/4 3/4  | 1/4 1/2  | S(U(2) x U(1) x U(1) x U(1))        6 | 000 | 0+ | +-- | +0+0-0 | 0 | - | False
+   1/4 1/2 1/2  | 0 3/4    | S(U(2) x U(1) x U(1) x U(1))        6 | 0++ | -0 | 00- | 0-+0+0 | 0 | - | False
+   1/4 1/2 1/2  | 1/4 1/2  | S(U(2) x U(1) x U(1) x U(1))        6 | 0++ | 0+ | 00- | +00-0- | 0 | - | False
+   1/4 1/2 3/4  | 0 1/2    | S(U(1) x U(1) x U(1) x U(1) x U(1))  4 | 0+0 | -+ | 0-0 | 00+-00 | + | - | False
+   1/4 1/2 3/4  | 1/4 1/4  | S(U(1) x U(1) x U(1) x U(2))        6 | 0+0 | 00 | 0-0 | ++00-- | + | - | False
+   1/4 1/2 3/4  | 3/4 3/4  | S(U(1) x U(1) x U(1) x U(2))        6 | 0+0 | 00 | 0-0 | --00++ | + | - | False
+   1/4 3/4 3/4  | 0 1/4    | S(U(2) x U(1) x U(1) x U(1))        6 | 000 | -0 | --+ | 0+0-0- | 0 | - | False
+   1/4 3/4 3/4  | 1/2 3/4  | S(U(2) x U(1) x U(1) x U(1))        6 | 000 | +0 | --+ | 0-0+0+ | 0 | - | False
+   1/2 1/2 1/2  | 0 1/2    | S(U(3) x U(1) x U(1))              10 | +++ | -+ | --- | +-+-+- | + | - | False
+   1/2 1/2 1/2  | 1/4 1/4  | S(U(3) x U(2))                     12 | +++ | 00 | --- | 000000 | + | - | False
+   1/2 1/2 1/2  | 3/4 3/4  | S(U(3) x U(2))                     12 | +++ | 00 | --- | 000000 | + | - | False
+   1/2 1/2 3/4  | 0 1/4    | S(U(2) x U(1) x U(1) x U(1))        6 | ++0 | -0 | -00 | +0+00- | 0 | - | False
+   1/2 1/2 3/4  | 1/2 3/4  | S(U(2) x U(1) x U(1) x U(1))        6 | ++0 | +0 | -00 | -0-00+ | 0 | - | False
+   1/2 3/4 3/4  | 0 0      | S(U(2) x U(1) x U(2))               8 | +00 | -- | 00+ | ++0000 | - | - | False
+   1/2 3/4 3/4  | 1/4 3/4  | S(U(2) x U(1) x U(1) x U(1))        6 | +00 | 00 | 00+ | 00-+-+ | - | - | False
+   1/2 3/4 3/4  | 1/2 1/2  | S(U(2) x U(1) x U(2))               8 | +00 | ++ | 00+ | --0000 | - | - | False
+   3/4 3/4 3/4  | 0 3/4    | S(U(3) x U(1) x U(1))              10 | 000 | -0 | +++ | 0+0+0+ | 0 | - | False
+   3/4 3/4 3/4  | 1/4 1/2  | S(U(3) x U(1) x U(1))              10 | 000 | 0+ | +++ | -0-0-0 | 0 | - | False
+   classes with the fifteen charged hands equal: 1
+   so with the sign on the fibre and the least axis the still field is again the one field with equal hands; the group
+   left is S(U(3) x U(2)), of dimension 12, and d, L, u, Q, e and the neutral state all have one hand.
+   The sign put along T as well (g = s, the line "0 0 0 | 1/2 1/2") gives L and Q the other hand.
+
+3. LARGER AXES with the sign on the fibre: n = m times the least axis
+   turn | m | n | classes of (s, g) | fifteen equal, with a hand | of them with the group S(U(3) x U(2)) left
+   none      |  1 |  1 |      6 |   1 | 1
+   none      |  3 |  3 |    196 |   5 | 1
+   none      |  5 |  5 |   1210 |  24 | 1
+   none      |  7 |  7 |   4200 |  68 | 1
+   none      |  9 |  9 |  10830 | 167 | 1
+   none      | 11 | 11 |  23276 | 331 | 1
+   none      | 13 | 13 |  44226 | 620 | 3
+   a quarter |  1 |  2 |     50 |   1 | 1
+   a quarter |  3 |  6 |   2366 |   5 | 1
+   a quarter |  5 | 10 |  16170 |  24 | 1
+   a quarter |  7 | 14 |  58870 |  68 | 1
+   a quarter |  9 | 18 | 156066 | 167 | 1
+   a quarter | 11 | 22 | 341550 | 331 | 1
+   a quarter | 13 | 26 | 657306 | 620 | 3

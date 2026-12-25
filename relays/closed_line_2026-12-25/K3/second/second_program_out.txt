@@ -1,0 +1,18 @@
+GAP (second_program.g) against python (decisive.py), run by run. No Fox calculus in either.
+F       n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all 12 subgroup classes, their abelianisations: True;  dim H^1 for all  4 bundles: True
+LF      n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all  8 subgroup classes, their abelianisations: True;  dim H^1 for all  8 bundles: True
+LLF     n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all 12 subgroup classes, their abelianisations: True;  dim H^1 for all  4 bundles: True
+FFF     n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all 16 subgroup classes, their abelianisations: True;  dim H^1 for all 16 bundles: True
+LLLF    a half turn in both: True
+LFFF    n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all  8 subgroup classes, their abelianisations: True;  dim H^1 for all  8 bundles: True
+LLLLF   n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all 12 subgroup classes, their abelianisations: True;  dim H^1 for all  4 bundles: True
+LLFFF   a half turn in both: True
+LFLFF   n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all 12 subgroup classes, their abelianisations: True;  dim H^1 for all  4 bundles: True
+FFFFF   n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all 12 subgroup classes, their abelianisations: True;  dim H^1 for all  4 bundles: True
+LLLLLF  n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all  8 subgroup classes, their abelianisations: True;  dim H^1 for all  8 bundles: True
+LLLFFF  n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all  8 subgroup classes, their abelianisations: True;  dim H^1 for all  8 bundles: True
+LLFLFF  a half turn in both: True
+LLFFLF  a half turn in both: True
+LFLFLF  n: True;  order of the image: True;  Gamma^ab: True;  the preimages of all  8 subgroup classes, their abelianisations: True;  dim H^1 for all  8 bundles: True
+LFFFFF  a half turn in both: True
+runs with a hand: 11; subgroup classes compared: 116; dimensions compared: 76; the two programs agree on all: True

@@ -1,0 +1,5 @@
+control: one planted error, 'certificate'
+   FAILED: k = 8: the certificate is refused (the relators do not hold on the points, or no weight)
+   FAILED: a certificate at 6, 8, 10 or 12 is missing
+   FAILED: where the group is larger
+CONTROL FAILS: as it must; with the error in, the line 'DECISIVE: G_8 is infinite ...' does not come out

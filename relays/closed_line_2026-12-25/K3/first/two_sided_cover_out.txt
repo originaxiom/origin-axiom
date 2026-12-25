@@ -1,0 +1,13 @@
+run F       n = 3  the cover made abelian: Z/3                    the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run LF      n = 2  the cover made abelian: Z/2 + Z/2 + Z/2        the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run LLF     n = 3  the cover made abelian: Z/3 + Z/3 + Z/3        the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run FFF     n = 1  the cover made abelian: Z/4 + Z/4              the state's algebra on the cover: h0 = 0, h1 = 3;  h1(S) + h1(V) on the closed run = 0 + 3: the same
+run LFFF    n = 2  the cover made abelian: Z/2 + Z/6 + Z/6        the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run LLLLF   n = 3  the cover made abelian: Z/5 + Z/15             the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run LFLFF   n = 3  the cover made abelian: Z/3 + Z/9 + Z/9        the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run FFFFF   n = 3  the cover made abelian: Z/11 + Z/33            the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run LLLLLF  n = 2  the cover made abelian: Z/2 + Z/6 + Z/6        the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run LLLFFF  n = 2  the cover made abelian: Z/2 + Z/10 + Z/10      the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+run LFLFLF  n = 2  the cover made abelian: Z/2 + Z/14 + Z/14      the state's algebra on the cover: h0 = 0, h1 = 1;  h1(S) + h1(V) on the closed run = 0 + 1: the same
+
+faults: 0

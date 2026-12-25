@@ -1,0 +1,50 @@
+The control on the open run: the same method without the relation T^(2n) = 1.
+
+run F, the cube turned by a third; open group: Gamma^ab = Z; psi on exponent sums: [[0, 1], [1, 1]], trace 1, determinant -1
+  each bundle is a representation of the open group: True; the two routes agree: True
+  open:   W0=1  We=0  V=1  S=0
+  closed: W0=0  We=0  V=1  S=0
+  (a) W0 = 1, the free rank of Gamma^ab = 1, the sequence gives 1: holds
+  (b) We = 0, the sequence gives 0: holds
+  (d) V and S together 1, must be 1: holds
+  (e) V = 1, the record's flat motions have dimension 1: holds
+  (f) closed <= open for every bundle; they differ on: W0 (0, 1): holds
+
+run LF, the cube turned by a quarter; open group: Gamma^ab = Z + Z/2; psi on exponent sums: [[0, 1], [1, 2]], trace 2, determinant -1
+  each bundle is a representation of the open group: True; the two routes agree: True
+  open:   W0=1  We=0  chi(1,1)+=0  chi(1,1)-=1  V=1  S=0  Vxchi(1,1)=0  Sxchi(1,1)=1
+  closed: W0=0  We=0  chi(1,1)+=0  chi(1,1)-=1  V=1  S=0  Vxchi(1,1)=0  Sxchi(1,1)=0
+  (a) W0 = 1, the free rank of Gamma^ab = 1, the sequence gives 1: holds
+  (b) We = 0, the sequence gives 0: holds
+  (c) chi(1,1): plus and minus together 1, must be 1: holds
+  (d) V and S together 1, must be 1 or 3: holds
+  (e) V = 1, the record's flat motions have dimension 1: holds
+  (f) closed <= open for every bundle; they differ on: W0 (0, 1) Sxchi(1,1) (0, 1): holds
+
+run FFF, the cube turned by nothing; open group: Gamma^ab = Z + Z/2 + Z/2; psi on exponent sums: [[1, 2], [2, 3]], trace 4, determinant -1
+  each bundle is a representation of the open group: True; the two routes agree: True
+  open:   W0=1  We=0  chi(0,1)+=0  chi(0,1)-=1  chi(1,0)+=0  chi(1,0)-=1  chi(1,1)+=0  chi(1,1)-=1  V=3  S=0  Vxchi(0,1)=2  Sxchi(0,1)=1  Vxchi(1,0)=2  Sxchi(1,0)=1  Vxchi(1,1)=2  Sxchi(1,1)=1
+  closed: W0=0  We=0  chi(0,1)+=0  chi(0,1)-=1  chi(1,0)+=0  chi(1,0)-=1  chi(1,1)+=0  chi(1,1)-=1  V=3  S=0  Vxchi(0,1)=2  Sxchi(0,1)=0  Vxchi(1,0)=2  Sxchi(1,0)=0  Vxchi(1,1)=2  Sxchi(1,1)=0
+  (a) W0 = 1, the free rank of Gamma^ab = 1, the sequence gives 1: holds
+  (b) We = 0, the sequence gives 0: holds
+  (c) chi(0,1): plus and minus together 1, must be 1: holds
+  (c) chi(1,0): plus and minus together 1, must be 1: holds
+  (c) chi(1,1): plus and minus together 1, must be 1: holds
+  (d) V and S together 3, must be 3: holds
+  (e) V = 3, the record's flat motions have dimension 3: holds
+  (f) closed <= open for every bundle; they differ on: W0 (0, 1) Sxchi(0,1) (0, 1) Sxchi(1,0) (0, 1) Sxchi(1,1) (0, 1): holds
+
+All eleven runs with a hand, closed against open (the bundles on which the dimension changes):
+  F      open Gamma^ab = Z              closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0
+  LF     open Gamma^ab = Z + Z/2        closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0 Sxchi(1,1) 1 -> 0
+  LLF    open Gamma^ab = Z + Z/3        closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0
+  FFF    open Gamma^ab = Z + Z/2 + Z/2  closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0 Sxchi(0,1) 1 -> 0 Sxchi(1,0) 1 -> 0 Sxchi(1,1) 1 -> 0
+  LFFF   open Gamma^ab = Z + Z/6        closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0 Sxchi(0,1) 1 -> 0
+  LLLLF  open Gamma^ab = Z + Z/5        closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0
+  LFLFF  open Gamma^ab = Z + Z/9        closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0
+  FFFFF  open Gamma^ab = Z + Z/11       closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0
+  LLLLLF open Gamma^ab = Z + Z/6        closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0 Sxchi(1,1) 1 -> 0
+  LLLFFF open Gamma^ab = Z + Z/10       closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0 Sxchi(0,1) 1 -> 0
+  LFLFLF open Gamma^ab = Z + Z/14       closed <= open: True; open W0 = 1, We = 0; changed: W0 1 -> 0 Sxchi(1,1) 1 -> 0
+
+the control: every statement holds

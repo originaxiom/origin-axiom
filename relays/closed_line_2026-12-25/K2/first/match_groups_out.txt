@@ -1,0 +1,30 @@
+F         axis 3: 3 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LF        axis 2: 24 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLF       axis 3: 17 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+FFF       axis 1: 20 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LFFF      axis 2: 35 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLLF     axis 3: 3 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LFLFF     axis 3: 19 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+FFFFF     axis 3: 3 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLLLF    axis 2: 36 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLFFF    axis 2: 24 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LFLFLF    axis 2: 31 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLLLLF   axis 3: 3 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLLFFF   axis 1: 31 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLFLFF   axis 3: 17 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLFFLF   axis 3: 17 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLFLFLF   axis 3: 3 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLFFFFF   axis 3: 19 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LFFLFFF   axis 3: 3 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+FFFFFFF   axis 3: 3 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLLLFFF  axis 2: 24 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLLFLFF  axis 2: 39 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLLFFLF  axis 2: 39 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLLFFFFF  axis 2: 27 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLFLLFLF  axis 2: 28 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLFFLFFF  axis 2: 32 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LLFFFLFF  axis 2: 32 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LFLFFLFF  axis 2: 28 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+LFFFFFFF  axis 2: 32 classes of subgroups of index up to 4; the two lists of (index, abelian invariants) are equal: yes
+control, the tick with the slope moved by one longitude: the two lists are equal: no
+SnapPy's filled bundle and the subgroup < a, b, T T > of the run's group give equal lists on 28 of 28 closings; the control differs: yes

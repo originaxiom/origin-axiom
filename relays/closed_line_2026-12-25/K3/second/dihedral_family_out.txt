@@ -1,0 +1,15 @@
+Homomorphisms of Gamma(run, n) into D = Z x| {+1, -1}:  a -> (x, (-1)^p), b -> (y, (-1)^q), T -> (0, -1).
+F      keeps no parity
+LF     chi(1,1)-: (x, y) = (1, -1); all 24 solutions in the box are its multiples: True; an element of infinite order in the image: (1, 1)
+LLF    keeps no parity
+FFF    chi(0,1)-: (x, y) = (1, -1); all 24 solutions in the box are its multiples: True; an element of infinite order in the image: (1, 1)
+FFF    chi(1,0)-: (x, y) = (0, 1); all 24 solutions in the box are its multiples: True; an element of infinite order in the image: (1, 1)
+FFF    chi(1,1)-: (x, y) = (1, 0); all 24 solutions in the box are its multiples: True; an element of infinite order in the image: (1, 1)
+LFFF   chi(0,1)-: (x, y) = (2, -3); all 8 solutions in the box are its multiples: True; an element of infinite order in the image: (2, 1)
+LLLLF  keeps no parity
+LFLFF  keeps no parity
+FFFFF  keeps no parity
+LLLLLF chi(1,1)-: (x, y) = (1, -1); all 24 solutions in the box are its multiples: True; an element of infinite order in the image: (1, 1)
+LLLFFF chi(0,1)-: (x, y) = (2, -5); all 4 solutions in the box are its multiples: True; an element of infinite order in the image: (2, 1)
+LFLFLF chi(1,1)-: (x, y) = (1, -1); all 24 solutions in the box are its multiples: True; an element of infinite order in the image: (1, 1)
+pairs of a run and a kept parity: 8; a family of flat O(2) fields through W0 + chi- on each: True

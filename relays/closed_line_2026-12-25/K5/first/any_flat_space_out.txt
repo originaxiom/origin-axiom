@@ -1,0 +1,16 @@
+1. Point groups inside the two largest groups of whole matrices, and the constant forms of even less odd degree
+   the 48 signed permutations: 98 subgroups, 68 with an element that reverses orientation; even less odd: number of subgroups: 0: 28, 1: 20, 2: 19, 4: 1
+   the 48 signed permutations: the value 4 is taken by groups of order [2] (the group of 1 and -1 alone)
+   the 24 symmetries of the hexagonal lattice: 54 subgroups, 38 with an element that reverses orientation; even less odd: number of subgroups: 0: 19, 1: 8, 2: 10, 4: 1
+   the 24 symmetries of the hexagonal lattice: the value 4 is taken by groups of order [2] (the group of 1 and -1 alone)
+   the values that occur: [0, 1, 2, 4]; three is among them: False
+2. Two flat closed spaces with six special points in the plain sense, neither a cover of a run
+   crystal group 174, P -6: all whole shifts of the hexagonal lattice and a sixth of a turn turned over
+      point group of order 6; special points: 6, at (0, 0, 0), (0, 0, 1/2), (1/3, 2/3, 0), (1/3, 2/3, 1/2), (2/3, 1/3, 0), (2/3, 1/3, 1/2)
+      orders of their groups [6, 6, 6, 6, 6, 6]; a mirror passes through: [True, True, True, True, True, True]
+      constant forms of degree 0, 1, 2, 3: [1, 0, 1, 0]; even less odd 2; half the special points 3; the sum of the shares 2
+   crystal group 12, C 2/m: all whole shifts of a lattice, a half turn that exchanges two of its basis vectors, and -1
+      point group of order 4; special points: 6, at (0, 0, 0), (0, 0, 1/2), (0, 1/2, 0), (0, 1/2, 1/2), (1/2, 1/2, 0), (1/2, 1/2, 1/2)
+      orders of their groups [4, 4, 2, 2, 4, 4]; a mirror passes through: [True, True, False, False, True, True]
+      constant forms of degree 0, 1, 2, 3: [1, 0, 1, 0]; even less odd 2; half the special points 3; the sum of the shares 2
+   in both the six points give two, not three: where a mirror passes through a special point it counts for less than a half

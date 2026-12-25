@@ -1,0 +1,2 @@
+CONTROL 1: planted error: k = 8: two images under T exchanged in the stored action on 10 points.
+CONTROL 1: the check refused it: relator TAtab does not close at point 1. Exit status 1.
