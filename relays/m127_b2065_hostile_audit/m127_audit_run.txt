@@ -1,0 +1,28 @@
+==========================================================================
+M127 HOSTILE AUDIT — B2065 (P-909)
+==========================================================================
+[1] Independent enumeration of V in SU(5) with V^(2n) = I_5 (n = 1, 2, 3):
+    unturned (n=1, b=0) : V^(2n)=I_5 classes= 3 (gauge-only Z_5= 15), anom-free=1 -> [((0, 0, 0, 0, 0), True, 2)]
+    quarter (n=2, b=1/8): V^(2n)=I_5 classes=14 (gauge-only Z_5= 70), anom-free=1 -> [((0, 0, 0, 0, 0), True, 2)]
+    third (n=3, b=1/6)  : V^(2n)=I_5 classes=42 (gauge-only Z_5=210), anom-free=1 -> [((0, 0, 0, 0, 0), True, 2)]
+
+    Check 3x least axis (n=3 for b=0, M=6): does (0,0,0,1/6,-1/6) become anomaly-free?
+      angles=(0,0,0,1/6,5/6) at b=0: anom_free=True, all_eq=True, hand=2 (CONFIRMED!)
+
+[2] Item 2 check: SL(2, C) parabolic commutator (excluded by 'in SU(2)'):
+    tr([A, B]) = -2.0000+0.0000j, ||[A, B] + I_2|| = 6.0000 (!= 0, parabolic!)
+
+[3] Item 3 check: r^2 = t*r + 1 and r^2 = -1 mod N <=> N | (t^2 + 4):
+    LP (tick)      : t=1, t^2+4= 5, odd_part= 5
+    LLP            : t=2, t^2+4= 8, odd_part= 1
+    LLLP           : t=3, t^2+4=13, odd_part=13
+    F^3 (3 ticks)  : t=4, t^2+4=20, odd_part= 5
+    L^2 P F^2      : t=6, t^2+4=40, odd_part= 5
+
+[4] Item 4 check: Non-abelian representations of crystal 205 (P a -3) into SU(5):
+    If V_T = I_5: T A T^-1 = B A => A = B A => B = I_5; T B T^-1 = A => A = I_5 (EXACT even for non-abelian SU(5)!).
+    If V_T != I_5 (non-abelian, e.g. T -> 3-cycle in A_4 <= SU(3) <= SU(5), V_T^6 = I_5):
+      At each special point, stabilizer is <T> ~= Z_6, so local index depends ONLY on eigenvalues of V_T,
+      which are already among the 41 non-trivial classes ruled out by Sec 1's anomaly check!
+
+ALL M127 AUDIT CHECKS COMPLETED CLEANLY.
