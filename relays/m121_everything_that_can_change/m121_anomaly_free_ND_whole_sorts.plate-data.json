@@ -1,0 +1,155 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "fam3-v1-high-02",
+    "script": "relays/m121_everything_that_can_change/m121_everything_that_can_change.py",
+    "report": "relays/m121_everything_that_can_change/FINDINGS_M121.md"
+  },
+  "x": {
+    "label": "Number of anticommuting letters N"
+  },
+  "y": {
+    "label": "Anomaly-free even dimension D"
+  },
+  "series": [
+    {
+      "name": "Ideal sort alone: 3 x Lambda^{even}(C^N) Right",
+      "points": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "Quotient S(0|N)_{odd} alone (incl. Witten SU(2) check)",
+      "points": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "Both sorts together (incl. Witten SU(2) check)",
+      "points": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          16
+        ]
+      ]
+    }
+  ]
+}
