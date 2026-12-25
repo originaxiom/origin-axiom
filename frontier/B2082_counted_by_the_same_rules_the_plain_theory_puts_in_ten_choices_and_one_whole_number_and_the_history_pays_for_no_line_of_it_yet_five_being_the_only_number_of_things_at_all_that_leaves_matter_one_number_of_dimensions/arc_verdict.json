@@ -1,0 +1,28 @@
+{
+ "id": "B2082",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2075",
+  "B2071"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002's blind count (M149, row 2273; expectations first)",
+  "sm3's blind count (M43, row 2274; expectations first)",
+  "the closed line's K9 (row 2275): the five need not be the history's own level; theorem 2"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "matter the even half of the exterior algebra of N things, one hand, SU(N) gauged, nothing else there; and the list of what the line of closed histories puts in",
+  "object": "for which N exactly one number of dimensions is left; how many choices and whole numbers the plain theory puts in for the same end",
+  "reach": "class",
+  "hypotheses": "local anomalies only; what is one choice is a matter of cutting, and three counts made apart agree on it"
+ },
+ "claim_one_line": "COUNTED BY THE SAME RULES THE PLAIN THEORY PUTS IN TEN CHOICES AND ONE WHOLE NUMBER, AND THE CLOSED HISTORIES SIXTEEN AND ONE (PROVED for its two theorems; the counts by three who did not see each other's; data-free): of all whole numbers N, with a history or without, five is the only one for which matter that is the even half of the exterior algebra of N things, all of one hand, with SU(N) gauged and nothing else there, is free of anomalies in exactly one number of further dimensions, and it is four; the same for Spin(2N) and Spin(10); and the only one for which, in more than two dimensions, exactly one pair of a number of dimensions and a flat field along a closed odd history stands; ten lines of the board have a twin in plain SU(5) and six have none, and no line of the plain list follows from those six; the five need not be the history's own level.",
+ "weave_or_thread": "weave (every closed odd history, and none; no run picked)"
+}

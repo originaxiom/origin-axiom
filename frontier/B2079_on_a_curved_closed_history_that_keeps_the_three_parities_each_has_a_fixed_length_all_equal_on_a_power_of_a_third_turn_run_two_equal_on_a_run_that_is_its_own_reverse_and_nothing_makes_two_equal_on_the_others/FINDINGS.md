@@ -60,7 +60,7 @@ A wave with a hand asked once for a history that leaves the cube of the undistur
 
 ## 4. What it can be used for, and what not
 
-- **None of them has five for its own level** (for the nine that is the session's own limit, `verification/session/own_level_out.txt`). Of the five histories of level five only three ticks keeps the three parities, and there the three lengths are free. *So matter of five things and three fixed lengths are not to be had together, as long as the index of matter is the run's own level.*
+- **None of them has five for its own level** (for the nine that is the session's own limit, `verification/session/own_level_out.txt`). Of the five histories of level five only three ticks keeps the three parities, and there the three lengths are free. *So matter of five things and three fixed lengths are not to be had together, as long as the index of matter is the run's own level.* [Later the same day, B2082: it need not be.]
 - The rule is the one that the SM seat finds for waves in the place of lengths (harvest row 2256): all three are apart where the run is neither a power nor its own reverse, and only such a run can be told from its reverse.
 - *No reading is attached to a length or to a ratio of two.*
 

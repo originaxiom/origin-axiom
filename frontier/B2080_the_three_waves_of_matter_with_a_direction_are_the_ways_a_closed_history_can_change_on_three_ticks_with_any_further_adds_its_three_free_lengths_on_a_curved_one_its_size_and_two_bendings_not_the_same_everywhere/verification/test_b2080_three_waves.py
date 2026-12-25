@@ -72,3 +72,8 @@ def test_empty_space_with_a_constant():
     import empty_space as es
     B = {k: es.beside(c) for k, c in es.KINDS.items()}; round_, flat, curved, product_ = B.values()
     assert round_[2] > 0 and flat[1:] == (0, 0) and curved[2] == -5 and curved[1] == es.Q(-2, 3) and product_ is None and '| **16 choices and 1 whole number** | | 15 or 16, and none | **18, and none** |' in PAGE
+def test_the_two_kinds_that_the_proof_had_passed_over():
+    """sm2, M38: the disc's group < T, x, r | TT, x^m, rr, (T x) r = r (T x) > has no first cohomology with the plain sign, nor with the line's; and a differential odd at the two half-turns has too few poles"""
+    for m in range(2, 12): assert [tt.h1(['TT', 'x'*m, 'yy', 'TxyXTY'], {'x': 1, 'y': 1, 'T': s}) for s in (1, -1)] == [0, 0]          # r written as y
+    assert tt.h1(['TT', 'xx', 'yy'], {'x': -1, 'y': -1, 'T': -1}) == 2                        # a control: three half-turns alone, set out along a line
+    assert 2*(-1/2) + 2*(-1) > -4 and 4*(-1) == -4 and '-3 in all, and it needs -4' in PAGE and '**a change of the history has no charge.**' in PAGE

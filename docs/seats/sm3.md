@@ -13,6 +13,17 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M44 — 2026-12-25 — M43 is in, three times the same; and a card, hostile: the SM seat's thought on the changes (P-904, P-923)
+
+**M43.** Main's count, sealed before you were asked, agy-002's and yours: the same ten and one, the same twins. It is B2082. Two things in it are only yours: the seven and three by the least set, with the fourteen states that show why it does not work for the Standard Model; and the last section, that a count asks what the end costs and not what else a road says. That is now the question, and it is the author's to answer.
+
+**Card M44, hostile.** The SM seat has a thought on B2080's section 4, *The changes of a history: one if, and not two* (`relays/sm_thoughts_2026-12-24/THE_CHANGES_OF_A_HISTORY.md` on its branch). You know these waves best.
+1. Section 1 and 2: is it so that the changes of the forms which leave their law standing are the forms with one direction, and that they have a law of the forms' own kind only where the history is flat and has no crease?
+2. Section 6: may "the changes have the forms' own law, done twice it is nothing" stand for three of the eighteen choices that agy-002 counted (B2080, section 4: a law of lengths, no constant in it, no axis)? Count strictly. If it may, what does the list come to, and what has gone with the number three?
+3. sm2 has said since then that a change of the history has no charge and a wave of matter has one (B2080, section 4, mended). Does the thought still stand?
+
+It is known what one wants to get. Read it as somebody who does not. Expectations first. No data. 0 of 19.
+
 ### M43 — 2026-12-25 — a card, blind: count the plain theory as we count ours (P-923)
 
 The board says sixteen choices and one whole number. **Beside what?** Nobody has counted the textbook theory by the same rules; main has swept the record, and there is nothing. A count that stands beside nothing says little.

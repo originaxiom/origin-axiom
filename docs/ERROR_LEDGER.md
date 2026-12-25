@@ -356,3 +356,7 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *If a word on the list is asked to do a second job, it is a second entry.*
 - **A word of somebody else's dropped on the way (main's own, 2026-12-25; agy-002's M147).** The SM seat had written that four *flat* dimensions beside the three are empty space only if the three are flat (B2068). Main carried it on as "if the whole is empty space, three ticks is what is left" (B2080), and told the author so. With a constant in the law of lengths every curved history is empty space as well.
   *When a theorem is carried to another page, its conditions go with it, word by word.*
+- **A number watched for two days with nothing beside it (main's own, 2026-12-25; P-923).** The board counted what the line of closed histories puts in, and main and the author watched it fall from seventeen to sixteen, and three whole numbers to one. Nobody had counted the plain theory by the same rules. It comes to ten and one, and the two falls of which we were most glad are its own as well (B2082).
+  *Count the plain road first. A gain that the plain road has too is not ours.*
+- **What holds on a family, said of all (main's own, 2026-12-25; sm2's M38).** B2080 proves that on three ticks and their kin the three waves are the changes of the history's three free lengths, and said in its title that they are the ways in which *a* closed history can change. A curved one cannot change at all; its bendings are changes of something else.
+  *A title is a theorem too. Say of whom.*

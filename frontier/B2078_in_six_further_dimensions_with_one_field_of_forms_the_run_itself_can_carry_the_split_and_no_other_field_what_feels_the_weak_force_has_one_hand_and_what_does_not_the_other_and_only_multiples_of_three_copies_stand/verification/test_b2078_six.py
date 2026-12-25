@@ -35,3 +35,13 @@ def test_what_the_page_says_of_an_axis():
 
 def test_the_page_says_what_is_known_and_what_it_costs():
     assert "known since 2001" in PAGE and "**It is no shorter.**" in PAGE and "None" not in PAGE.split("## 1.")[0]
+
+
+def test_a_phase_on_the_records_lets_the_sign_on_four_stand():
+    """the web seat, M158: with the sign on four of the five the anomaly in six dimensions is x2 x3 x4 x5; with the four parted into two and two by a phase it is a product of two second classes, one copy and no factor of three"""
+    import sympy as sp
+    x = sp.symbols("x1:5"); X = list(x) + [-sum(x)]; even = [c for k in (0, 2, 4) for c in itertools.combinations(range(5), k)]
+    part = lambda K, m: sp.expand(sum((-1)**len(set(c) & K)*sum(X[i] for i in c)**m for c in even))
+    four = part({1, 2, 3, 4}, 4)/24; assert sp.expand(four - X[1]*X[2]*X[3]*X[4]) == 0 and part({1, 2, 3, 4}, 2) == 0 == part({1, 2, 3, 4}, 0)
+    none = part(set(), 4)/24; e = lambda k: sum(sp.prod(c) for c in itertools.combinations(X, k)); assert sp.expand(none - (e(2)**2 + e(4))/3) == 0                # no field: (c2^2 + c4)/3
+    assert "**Without \"nothing on the two records\" it fails**" in PAGE and "(c2^2 + c4)/3" in PAGE

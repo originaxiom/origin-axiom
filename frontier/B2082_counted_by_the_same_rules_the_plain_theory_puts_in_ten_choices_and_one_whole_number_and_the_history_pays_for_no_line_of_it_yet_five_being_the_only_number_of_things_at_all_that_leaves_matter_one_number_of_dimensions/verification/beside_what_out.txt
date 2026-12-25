@@ -1,0 +1,42 @@
+matter of N things, one hand, SU(N) gauged, nothing else there: the numbers of further dimensions up to 24
+  N =  1: [4, 8, 12, 16, 20, 24]
+  N =  2: [4, 8, 12, 16, 20, 24]
+  N =  3: none
+  N =  4: [4, 8, 12, 16, 20, 24]
+  N =  5: [4]   <- exactly one
+  N =  6: [4, 8, 12, 16, 20, 24]
+  N =  7: [4, 8]
+  N =  8: [4, 8, 12, 16, 20, 24]
+  N =  9: [4, 8, 12]
+  N = 10: [4, 8, 12, 16, 20, 24]
+  N = 11: [4, 8, 12, 16]
+  N = 12: [4, 8, 12, 16, 20, 24]
+  N = 13: [4, 8, 12, 16, 20]
+one spinor of Spin(2N), gauged
+  2N =  2: none
+  2N =  4: [4, 8, 12, 16, 20]
+  2N =  6: none
+  2N =  8: [4, 8, 12, 16, 20]
+  2N = 10: [4]   <- exactly one
+  2N = 12: [4, 8, 12, 16, 20]
+  2N = 14: [4, 8]
+  2N = 16: [4, 8, 12, 16, 20]
+  2N = 18: [4, 8, 12]
+  2N = 20: [4, 8, 12, 16, 20]
+  2N = 22: [4, 8, 12, 16]
+four further dimensions, a closed odd history with no axis: how many of the things may turn their sign along it
+  N =  2: [0, 2]
+  N =  3: none
+  N =  4: [0, 2, 4]
+  N =  5: [0]   <- exactly one, and it is no field
+  N =  6: [0, 2, 4, 6]
+  N =  7: [0, 2]
+  N =  8: [0, 2, 4, 6, 8]
+  N =  9: [0, 2, 4]
+  N = 10: [0, 2, 4, 6, 8, 10]
+  N = 11: [0, 2, 4, 6]
+  N = 12: [0, 2, 4, 6, 8, 10, 12]
+  N = 13: [0, 2, 4, 6, 8]
+the Standard Model's own table, sum of (states) (6 Y)^m for odd m: {1: 0, 3: 0, 5: 4320, 7: 226800, 9: 9253440, 11: 349866000, 13: 12856203360} -> four further dimensions and no other number
+sm3's fourteen states that feel all three forces: what is left of each anomaly [0, 0, 0, 0, 0, 0]
+all as the page says

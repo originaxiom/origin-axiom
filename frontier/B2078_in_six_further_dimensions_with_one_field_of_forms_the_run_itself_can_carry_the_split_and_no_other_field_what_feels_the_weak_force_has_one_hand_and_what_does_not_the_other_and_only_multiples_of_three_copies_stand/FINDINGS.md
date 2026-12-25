@@ -1,7 +1,7 @@
 # B2078 — In six further dimensions, with one field of forms beside, the run itself can carry the split and no other field can; what feels the weak force has one hand there and what does not the other; and only multiples of three copies stand
 
 **Verdict: PROVED** for its statements, given what is put in (exact; by hand, and by machine; data-free). Found in agy-002's hostile reading of B2075 (M142, harvest row 2252), which saw that the sign 3 + 2 along the run stands in six dimensions if a field of forms may help; main has that again by its own lines, and adds that no other field does it, what the hands are, and the number of copies.
-**The physics of sections 2 and 3 is known since 2001** (Dobrescu and Poppitz): particles of the Standard Model in six dimensions, with hands given to them so that the sums cancel, have to come in threes. *What is new is only where the hands come from.* The web seat had named the case (A165, row 2247) among those in which a three is asked for, as one that needs two more dimensions. A hostile reading of the page is asked (M158 to the web seat). The questions of P-904, P-910 and P-921. No run is picked. **0 of 19.**
+**The physics of sections 2 and 3 is known since 2001** (Dobrescu and Poppitz): particles of the Standard Model in six dimensions, with hands given to them so that the sums cancel, have to come in threes. *What is new is only where the hands come from.* The web seat had named the case (A165, row 2247) among those in which a three is asked for, as one that needs two more dimensions. **Read hostilely by the web seat** (M158, harvest row 2278; the page first, then its expectations, then its script): the formulas stand to the last term; both theorems need one premise that was not on the page, *nothing on the two records,* and without it they fail; the number of copies is a net number; and six is longer than four, by a little. Mended where it stood. The questions of P-904, P-910 and P-921. No run is picked. **0 of 19.**
 
 ## The question
 
@@ -12,7 +12,8 @@ A closed odd history gives a state one hand or the other by the sign that the ru
 - B2071's matter: the forms on a closed odd history, the even half of the exterior algebra of the five, SU(5) gauged, fields that are flat.
 - The history closes with **no axis,** T T = 1.
 - **Six** further dimensions in which matter has a hand.
-- **One field of forms,** and nothing else. (In B2075's list there is none.)
+- **One field of forms,** and nothing else. (In B2075's list there is none.) *That there is one and not several need not be put in:* a two-form in all nine dimensions that does not hear the sense of the space leaves exactly one in six, since the constant is its only wave (the web seat).
+- **Nothing on the two records, and matter in one version.** *Added after M158.* B2071 charges both, and this page had only said "fields that are flat", which lets phases on the records in; a run of trace t keeps t of them. Section 1 says what they do.
 - *Not put in:* a split; the half-turn; a number of copies.
 
 ## Seen first
@@ -23,15 +24,17 @@ A closed odd history gives a state one hand or the other by the sign that the ru
 
 ## 1. Exactly one field stands
 
-**Theorem 1. In six further dimensions, on a closed odd history with no axis and with one field of forms beside, the matter can stand for exactly one of the three fields that close: the sign 3 + 2.** *Proof.* Let K be the places on which T is -1, none, two or four. The sum of (hand) times e^(charge) over the sixteen states has as its even part
+**Theorem 1. In six further dimensions, on a closed odd history with no axis and with one field of forms beside, and with nothing on the two records, the matter can stand for exactly one of the three fields that close: the sign 3 + 2.** *Proof.* Let K be the places on which T is -1, none, two or four. The sum of (hand) times e^(charge) over the sixteen states has as its even part
 
 > 16 times the product of cosh(x/2) over the places outside K and of sinh(x/2) over those in K, up to a sign,
 
 and in six dimensions only even degrees count. A field of forms can take an anomaly away if it is a product of two invariants (Green and Schwarz).
 
-- *K empty:* the net number of hands is 16, so gravity's own part stands alone, and it is no product.
+- *K empty:* the net number of hands is 16, so gravity's own part stands alone, and it is no product. *(One line more, the web seat's: a field of forms with one hand carries gravity's anomaly itself, and its worst part is taken away when 4 times the copies is 7 times the forms; one form gives no whole number. With several forms it can balance, seven copies and four, and then it is the five that shuts it out: the part without gravity is (c2^2 + c4)/3, and as long as SU(5) is whole c4 is no product of anything lower.)*
 - *K of four:* the sum begins with x_2 x_3 x_4 x_5, in degree four, and that is all of it. It is one invariant of the four and no product.
 - *K of two:* x_4 x_5 is a factor throughout, and what is left is an invariant too. QED
+
+**Without "nothing on the two records" it fails** (the web seat). Take the sign on four, and a phase that the run keeps, on the records, that parts the four into two and two. Every state still has one wave, with the sign of T for its hand. The anomaly x_2 x_3 x_4 x_5 is then c2(E) c2(E'), a product, with the number one in front: so one field of forms lets it stand, *and for any number of copies.* On the tick there is no such phase, since its trace is one, and there the theorem holds as it was. On every longer run the premise does work, and so it is counted.
 
 *The family of this selection:* a finite classification, the three fields that close, with a test of membership; the test is a consistency condition, that no anomaly is left. (`verification/six.py`, exact, with the same table for two to ten dimensions.)
 
@@ -46,15 +49,15 @@ The field leaves of SU(5) just what commutes with it: the twelve forces of the S
 
 ## 2. The hands
 
-**What has an odd number of weak places has the one hand, Q and L; what has an even number, u, d, e and the neutral one, has the other.** In four dimensions that would be fatal, since the opposite of a left-handed state is right-handed, and all would come out on one side. In six the opposite of a state has the same hand as the state. So it is a statement about the particles themselves: *what feels the weak force has one hand and what does not has the other.* That is the rule which Dobrescu and Poppitz find by asking that the sums cancel. Here it is the sign of the run, and the sums cancel by it.
+**What has an odd number of weak places has the one hand, Q and L; what has an even number, u, d, e and the neutral one, has the other.** In four dimensions that would be fatal, since the opposite of a left-handed state is right-handed, and all would come out on one side. In six the opposite of a state has the same hand as the state. So it is a statement about the particles themselves: *what feels the weak force has one hand and what does not has the other.* That is the rule which Dobrescu and Poppitz find by asking that the sums cancel. Here it is the sign of the run, and the sums cancel by it. *The sign on two of the five is an element of the forces that are left, the -1 of the weak SU(2): so the hand of a state is what the weak force's own -1 does to it, and the split and the hands come in as one thing (the web seat). And in six dimensions each state still has both hands of four: this is not yet the left and right that is seen.*
 
 ## 3. Only threes
 
-**Theorem 2. n copies can stand with one field of forms only if n is a multiple of three.** *Proof.* With E2 and E3 the bundles of the two and of the three, and c the first class of E2, the anomaly of n copies is
+**Theorem 2. With nothing on the two records n copies can stand with one field of forms only if n is a multiple of three.** *(n is the net number: T T = 1 lets a copy carry a sign of its own along the run, and then it has all hands the other way; such a pair asks for nothing. So it is what cannot be paired off that comes in threes. The web seat.)* *Proof.* With E2 and E3 the bundles of the two and of the three, and c the first class of E2, the anomaly of n copies is
 
 > (n / 3) c2(E2) [ 2 c^2 - 3 c2(E3) - c2(E2) - p1/2 ].
 
-A field of forms has whole charges, so both factors have to be whole classes. On a space with spin c^2, c2(E2), c2(E3) and p1/2 are whole, and neither factor is a multiple of anything. So n/3 has to be whole. QED
+A field of forms has whole charges, so both factors have to be whole classes. On a space with spin c^2, c2(E2), c2(E3) and p1/2 are whole, and neither factor is a multiple of anything. So n/3 has to be whole. QED *(That three then do stand, with the finer kinds of anomaly looked at as well, is not shown.)*
 
 *By counting, the older way:* a copy has four weak doublets, three of Q and one of L, all of the one hand, and SU(2) in six dimensions wants their number to be a multiple of six. And the triplets cancel, two of Q against u and d.
 
@@ -71,7 +74,7 @@ A field of forms has whole charges, so both factors have to be whole classes. On
 | how many dimensions | four, if nothing runs along the five | **six is put in** |
 | and we see | four | four: two of the six have to close up, and leave a hand. That is known to be possible and takes choices of its own |
 
-**It is no shorter.** Two things that have no reason in four dimensions have one here, and two others come in without a reason: that there are six, and what becomes of two of them.
+**It is no shorter.** Two things that have no reason in four dimensions have one here, and two others come in without a reason: that there are six, and what becomes of two of them. *The web seat has laid the two lists side by side: where they differ, four puts in five choices and a whole number, and six at least six and a whole number, since there must be no axis and nothing on the two records. So six is longer by a little.*
 
 ## 5. What stands against it
 

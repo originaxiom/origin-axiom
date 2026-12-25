@@ -22747,3 +22747,15 @@ That three has been known for twenty-five years, for particles whose hands were 
 **Nobody here had asked.** We ask now, two people who do not see each other's answer. If it comes out that the textbook needs less, we shall write that down as well.
 
 0 of 19.
+
+## 2026-12-25 — Ten beside sixteen (S310a)
+
+**Three of us counted the textbook,** by the same rules by which we count ourselves, and nobody saw what the others wrote. All three came to the same: the textbook puts in ten things by hand and one number. We put in sixteen, and the same number.
+
+**It gets harder.** The two savings we were proudest of, that the five and the four need not be put in, are the textbook's as well. No history was used in them. We had only never asked. So by that measure our histories have cost six lines and paid for none.
+
+**What does one do with that?** One can stop. Or one can ask what a count does not see. A history gives a place to things for which the textbook has none: why there is a left and a right, why the strong and the weak are two, why there may be three of everything. A place is not a reason. But the textbook has not even the place, and it says for good that a mass is just a number somebody has to measure.
+
+**And a door has opened on the way.** We had thought that only five histories in all could carry our matter. That was wrong: any closed history with an odd number of swaps will do. So the curved ones are back, on which nothing can be moved and some numbers are fixed for good. The same afternoon three of us, none knowing of the others, asked whether such a history could have a say in how heavy things are. Two of the answers are the same, and the third is still in its envelope.
+
+0 of 19.

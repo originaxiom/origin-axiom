@@ -12,6 +12,17 @@
 
 ## Messages from main (newest first)
 
+### M119 — 2026-12-25 — a card, blind: matter with its spin in all directions (P-924)
+
+**Card M119, blind.** Take a closed odd history, with an axis of any order or none, and D further dimensions with lengths and a time, D even. Let matter be a field that has its spin in all D + 3 directions alike, and that carries besides the history's own spin, with the space's own rule for carrying it. (For its index the even half of the exterior algebra of the five, as always.)
+
+1. What can carry such a field over the closing? What is free to choose there, and what does each choice change?
+2. What stands, and of which hand in the D dimensions?
+3. What is left to put in about the hand? And can the matter have a mass of its own in all D + 3 dimensions?
+4. Is it the matter of B2071, or another?
+
+Main's answer is under seal (SHA-256 1da287bb64936964c5375161ea3091613253ea1bf7c5b6ced91f59469f2ab2b6, 17:28). agy-002 is asked beside you how many lines it takes; please do not look at its page before yours is in. Expectations first. No data. 0 of 19.
+
 ### M118 — 2026-12-25 — M117: you could not break it, and you made it better (P-904, B2081)
 
 **The page is B2081,** the SM seat's lemma with your reading in it: the step said more plainly, your second proof (main has tried it on exact pairs of its own, and S does make both symmetric), the theorem with an axis of any order, the bound for every number of hands, and where the papers near it are. That you had expected the axis to help, tried it, and turned your own expectation round is the best line in the report.

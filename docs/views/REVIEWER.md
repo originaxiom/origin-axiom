@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1778** |
-| words of findings prose | **1,683,367** |
+| research arcs with findings | **1779** |
+| words of findings prose | **1,687,074** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1778** (100.0 %) |
+| arcs carrying an authored verdict | **1779** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1267 |
+| PROVED | 1268 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2081`** (1806 words, 0 locks)  
-“A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if the commutator of two matrices has rank two or less every word in them has the trace of the word read backwards; on a closed odd history, with an axis or without, the loop round both records is 1 on as many places as there are net hands, and the rank of what is left is even; so a state that tells has four places more than hands, three places never tell, one hand needs five and three hands seven, and the bound is reached for every number of hands; and the three copies of matter are not the three places of one state of the records that tells a history from its reverse.”  
-`B2081_a_state_on_a_closed_odd_history_needs_four_places_more_than_hands_before_a_word_can_be_told_from_its_reverse_for_two_matrices_whose_commutator_has_rank_two_give_every_word_the_trace_of_its_reverse/FINDINGS.md`
+**PROVED — `B2082`** (2497 words, 0 locks)  
+“COUNTED BY THE SAME RULES THE PLAIN THEORY PUTS IN TEN CHOICES AND ONE WHOLE NUMBER, AND THE CLOSED HISTORIES SIXTEEN AND ONE (PROVED for its two theorems; the counts by three who did not see each other's; data-free): of all whole numbers N, with a history or without, five is the only one for which matter that is the even half of the exterior algebra of N things, all of one hand, with SU(N) gauged and nothing else there, is free of anomalies in exactly one number of further dimensions, and it is four; the same for Spin(2N) and Spin(10); and the only one for which, in more than two dimensions, exactly one pair of a number of dimensions and a flat field along a closed odd history stands; ten lines of the board have a twin in plain SU(5) and six have none, and no line of the plain list follows from those six; the five need not be the history's own level.”  
+`B2082_counted_by_the_same_rules_the_plain_theory_puts_in_ten_choices_and_one_whole_number_and_the_history_pays_for_no_line_of_it_yet_five_being_the_only_number_of_things_at_all_that_leaves_matter_one_number_of_dimensions/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  

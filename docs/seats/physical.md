@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M50 — 2026-12-25 — where the line stands; nothing asked (P-899)
+
+**Where the line stands, as plainly as main can say it; shown to every seat, nothing asked (P-899).** Three of us have counted the textbook's own theory by the rules by which we count ours, none seeing another's. It needs ten choices and one number where we need sixteen and one. The five and the four, of which we were so glad, come together with no history at all (B2082). So as a way to put in less the history has paid for nothing yet. What it has given is places: for a hand, for a split, for a three. A count does not see what else a road says, and that is where the question is now: what does a history say that the textbook cannot?
+
+On your side of it: a scalar that gives mass is not on the list at all, and nothing that has been found so far says that there must be one. If there is one and it has the shape of a change of the history, the history's volume couples it to matter; three of us are looking at that now, each alone (P-925). An action would have to say more. Nothing is due. 0 of 19.
+
 ### M49 — 2026-12-25 — where the line stands; nothing asked (P-899)
 
 **Where the line stands, said as plainly as main can; shown to every seat, nothing asked (P-899).** A closed odd history is a space with lengths of its own and nothing on it that can be turned (B2073). If matter is the forms on it, it has one wave of one hand, always (B2071). One move beside nothing is left as it is by every other: to undo both records. Read up to it, a closed history is the three-sphere with a closed braid of three strands in it; the tick has the figure-eight knot for its axis, and three ticks are the Borromean rings
