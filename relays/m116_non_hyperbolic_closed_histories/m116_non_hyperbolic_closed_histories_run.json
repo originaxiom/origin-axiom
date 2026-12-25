@@ -1,0 +1,1106 @@
+{
+  "card": "M116",
+  "scope": "0 of 19 (blind, P-922)",
+  "q1_scan": {
+    "max_N_scanned": 11,
+    "strict_positive_tet_N": 9,
+    "total_cyclic_scanned": 218,
+    "le9_total_cyclic": 72,
+    "le9_non_hyperbolic_cyclic": 31,
+    "le9_non_hyperbolic_undirected": 25,
+    "le9_certified_pos_hyperbolic_cyclic": 41,
+    "by_N": [
+      {
+        "N": 1,
+        "total_cyclic": 1,
+        "spherical_S3": 1,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 0,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 0,
+        "toroidal_graph_2_Seifert": 0,
+        "hyperbolic": 0
+      },
+      {
+        "N": 2,
+        "total_cyclic": 1,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 1,
+        "reducible_lens_sum": 0,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 0,
+        "toroidal_graph_2_Seifert": 0,
+        "hyperbolic": 0
+      },
+      {
+        "N": 3,
+        "total_cyclic": 2,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 1,
+        "H2xR_Seifert_RP2": 0,
+        "toroidal_graph_2_Seifert": 0,
+        "hyperbolic": 0
+      },
+      {
+        "N": 4,
+        "total_cyclic": 2,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 0,
+        "hyperbolic": 0
+      },
+      {
+        "N": 5,
+        "total_cyclic": 4,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 1,
+        "hyperbolic": 1
+      },
+      {
+        "N": 6,
+        "total_cyclic": 6,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 2,
+        "hyperbolic": 2
+      },
+      {
+        "N": 7,
+        "total_cyclic": 10,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 3,
+        "hyperbolic": 5
+      },
+      {
+        "N": 8,
+        "total_cyclic": 16,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 4,
+        "hyperbolic": 10
+      },
+      {
+        "N": 9,
+        "total_cyclic": 30,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 5,
+        "hyperbolic": 23
+      },
+      {
+        "N": 10,
+        "total_cyclic": 52,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 6,
+        "hyperbolic": 44
+      },
+      {
+        "N": 11,
+        "total_cyclic": 94,
+        "spherical_S3": 0,
+        "reducible_S2xR_RP3#RP3": 0,
+        "reducible_lens_sum": 1,
+        "flat_E3_Hantzsche_Wendt": 0,
+        "H2xR_Seifert_RP2": 1,
+        "toroidal_graph_2_Seifert": 7,
+        "hyperbolic": 85
+      }
+    ],
+    "non_hyperbolic_histories_le11": [
+      {
+        "N": 1,
+        "comp": [
+          1
+        ],
+        "word_LP": "LP",
+        "trace": 1,
+        "is_palindromic": true,
+        "family": "spherical_S3"
+      },
+      {
+        "N": 2,
+        "comp": [
+          2
+        ],
+        "word_LP": "LLP",
+        "trace": 2,
+        "is_palindromic": true,
+        "family": "reducible_S2xR_RP3#RP3"
+      },
+      {
+        "N": 3,
+        "comp": [
+          1,
+          1,
+          1
+        ],
+        "word_LP": "LPLPLP",
+        "trace": 4,
+        "is_palindromic": true,
+        "family": "flat_E3_Hantzsche_Wendt"
+      },
+      {
+        "N": 3,
+        "comp": [
+          3
+        ],
+        "word_LP": "LLLP",
+        "trace": 3,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 4,
+        "comp": [
+          2,
+          1,
+          1
+        ],
+        "word_LP": "LLPLPLP",
+        "trace": 6,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 4,
+        "comp": [
+          4
+        ],
+        "word_LP": "LLLLP",
+        "trace": 4,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 5,
+        "comp": [
+          2,
+          2,
+          1
+        ],
+        "word_LP": "LLPLLPLP",
+        "trace": 9,
+        "is_palindromic": true,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 5,
+        "comp": [
+          3,
+          1,
+          1
+        ],
+        "word_LP": "LLLPLPLP",
+        "trace": 8,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 5,
+        "comp": [
+          5
+        ],
+        "word_LP": "LLLLLP",
+        "trace": 5,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 6,
+        "comp": [
+          3,
+          1,
+          2
+        ],
+        "word_LP": "LLLPLPLLP",
+        "trace": 12,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 6,
+        "comp": [
+          3,
+          2,
+          1
+        ],
+        "word_LP": "LLLPLLPLP",
+        "trace": 12,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 6,
+        "comp": [
+          4,
+          1,
+          1
+        ],
+        "word_LP": "LLLLPLPLP",
+        "trace": 10,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 6,
+        "comp": [
+          6
+        ],
+        "word_LP": "LLLLLLP",
+        "trace": 6,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 7,
+        "comp": [
+          3,
+          3,
+          1
+        ],
+        "word_LP": "LLLPLLLPLP",
+        "trace": 16,
+        "is_palindromic": true,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 7,
+        "comp": [
+          4,
+          1,
+          2
+        ],
+        "word_LP": "LLLLPLPLLP",
+        "trace": 15,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 7,
+        "comp": [
+          4,
+          2,
+          1
+        ],
+        "word_LP": "LLLLPLLPLP",
+        "trace": 15,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 7,
+        "comp": [
+          5,
+          1,
+          1
+        ],
+        "word_LP": "LLLLLPLPLP",
+        "trace": 12,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 7,
+        "comp": [
+          7
+        ],
+        "word_LP": "LLLLLLLP",
+        "trace": 7,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 8,
+        "comp": [
+          4,
+          1,
+          3
+        ],
+        "word_LP": "LLLLPLPLLLP",
+        "trace": 20,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 8,
+        "comp": [
+          4,
+          3,
+          1
+        ],
+        "word_LP": "LLLLPLLLPLP",
+        "trace": 20,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 8,
+        "comp": [
+          5,
+          1,
+          2
+        ],
+        "word_LP": "LLLLLPLPLLP",
+        "trace": 18,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 8,
+        "comp": [
+          5,
+          2,
+          1
+        ],
+        "word_LP": "LLLLLPLLPLP",
+        "trace": 18,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 8,
+        "comp": [
+          6,
+          1,
+          1
+        ],
+        "word_LP": "LLLLLLPLPLP",
+        "trace": 14,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 8,
+        "comp": [
+          8
+        ],
+        "word_LP": "LLLLLLLLP",
+        "trace": 8,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 9,
+        "comp": [
+          4,
+          4,
+          1
+        ],
+        "word_LP": "LLLLPLLLLPLP",
+        "trace": 25,
+        "is_palindromic": true,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 9,
+        "comp": [
+          5,
+          1,
+          3
+        ],
+        "word_LP": "LLLLLPLPLLLP",
+        "trace": 24,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 9,
+        "comp": [
+          5,
+          3,
+          1
+        ],
+        "word_LP": "LLLLLPLLLPLP",
+        "trace": 24,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 9,
+        "comp": [
+          6,
+          1,
+          2
+        ],
+        "word_LP": "LLLLLLPLPLLP",
+        "trace": 21,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 9,
+        "comp": [
+          6,
+          2,
+          1
+        ],
+        "word_LP": "LLLLLLPLLPLP",
+        "trace": 21,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 9,
+        "comp": [
+          7,
+          1,
+          1
+        ],
+        "word_LP": "LLLLLLLPLPLP",
+        "trace": 16,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 9,
+        "comp": [
+          9
+        ],
+        "word_LP": "LLLLLLLLLP",
+        "trace": 9,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 10,
+        "comp": [
+          5,
+          1,
+          4
+        ],
+        "word_LP": "LLLLLPLPLLLLP",
+        "trace": 30,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 10,
+        "comp": [
+          5,
+          4,
+          1
+        ],
+        "word_LP": "LLLLLPLLLLPLP",
+        "trace": 30,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 10,
+        "comp": [
+          6,
+          1,
+          3
+        ],
+        "word_LP": "LLLLLLPLPLLLP",
+        "trace": 28,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 10,
+        "comp": [
+          6,
+          3,
+          1
+        ],
+        "word_LP": "LLLLLLPLLLPLP",
+        "trace": 28,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 10,
+        "comp": [
+          7,
+          1,
+          2
+        ],
+        "word_LP": "LLLLLLLPLPLLP",
+        "trace": 24,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 10,
+        "comp": [
+          7,
+          2,
+          1
+        ],
+        "word_LP": "LLLLLLLPLLPLP",
+        "trace": 24,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 10,
+        "comp": [
+          8,
+          1,
+          1
+        ],
+        "word_LP": "LLLLLLLLPLPLP",
+        "trace": 18,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 10,
+        "comp": [
+          10
+        ],
+        "word_LP": "LLLLLLLLLLP",
+        "trace": 10,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      },
+      {
+        "N": 11,
+        "comp": [
+          5,
+          5,
+          1
+        ],
+        "word_LP": "LLLLLPLLLLLPLP",
+        "trace": 36,
+        "is_palindromic": true,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 11,
+        "comp": [
+          6,
+          1,
+          4
+        ],
+        "word_LP": "LLLLLLPLPLLLLP",
+        "trace": 35,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 11,
+        "comp": [
+          6,
+          4,
+          1
+        ],
+        "word_LP": "LLLLLLPLLLLPLP",
+        "trace": 35,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 11,
+        "comp": [
+          7,
+          1,
+          3
+        ],
+        "word_LP": "LLLLLLLPLPLLLP",
+        "trace": 32,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 11,
+        "comp": [
+          7,
+          3,
+          1
+        ],
+        "word_LP": "LLLLLLLPLLLPLP",
+        "trace": 32,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 11,
+        "comp": [
+          8,
+          1,
+          2
+        ],
+        "word_LP": "LLLLLLLLPLPLLP",
+        "trace": 27,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 11,
+        "comp": [
+          8,
+          2,
+          1
+        ],
+        "word_LP": "LLLLLLLLPLLPLP",
+        "trace": 27,
+        "is_palindromic": false,
+        "family": "toroidal_graph_2_Seifert"
+      },
+      {
+        "N": 11,
+        "comp": [
+          9,
+          1,
+          1
+        ],
+        "word_LP": "LLLLLLLLLPLPLP",
+        "trace": 20,
+        "is_palindromic": true,
+        "family": "H2xR_Seifert_RP2"
+      },
+      {
+        "N": 11,
+        "comp": [
+          11
+        ],
+        "word_LP": "LLLLLLLLLLLP",
+        "trace": 11,
+        "is_palindromic": true,
+        "family": "reducible_lens_sum"
+      }
+    ]
+  },
+  "q3_infinite_families": {
+    "family_A_LmP_verified_m": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "family_BC_LaPLbPLP_verified_pairs": 36,
+    "gl2_conjugacy_321_vs_312": false,
+    "sfs_H2xR_cover_checks": [
+      {
+        "m": 2,
+        "p": 3,
+        "Xtilde_H1": "Z/6 + Z/6",
+        "deg2_orientable_base_H1": "Z/3 + Z/3 + Z",
+        "deg2_b1_eq_1_count": 1,
+        "chi_orb_RP2_p_p": "-1/3"
+      },
+      {
+        "m": 3,
+        "p": 4,
+        "Xtilde_H1": "Z/8 + Z/8",
+        "deg2_orientable_base_H1": "Z/4 + Z/4 + Z",
+        "deg2_b1_eq_1_count": 3,
+        "chi_orb_RP2_p_p": "-2/4"
+      },
+      {
+        "m": 4,
+        "p": 5,
+        "Xtilde_H1": "Z/10 + Z/10",
+        "deg2_orientable_base_H1": "Z/5 + Z/5 + Z",
+        "deg2_b1_eq_1_count": 1,
+        "chi_orb_RP2_p_p": "-3/5"
+      },
+      {
+        "m": 5,
+        "p": 6,
+        "Xtilde_H1": "Z/12 + Z/12",
+        "deg2_orientable_base_H1": "Z/6 + Z/6 + Z",
+        "deg2_b1_eq_1_count": 3,
+        "chi_orb_RP2_p_p": "-4/6"
+      }
+    ]
+  },
+  "q2_q4_moduli_and_h": {
+    "LP_S3": {
+      "free_with_T": 1,
+      "free_with_T_and_h": 1,
+      "lengths": [
+        "overall radius R of round S^3"
+      ]
+    },
+    "LP3_HW_flat_E3": {
+      "free_with_T": 3,
+      "free_with_T_and_h": 3,
+      "lengths": [
+        "L_x (axis A^2)",
+        "L_y (axis B^2)",
+        "L_z (axis (AB)^2)"
+      ],
+      "verified_points": [
+        {
+          "lengths": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "T_and_h_exact": true
+        },
+        {
+          "lengths": [
+            1.3,
+            2.7,
+            4.1
+          ],
+          "T_and_h_exact": true
+        },
+        {
+          "lengths": [
+            0.7,
+            5.2,
+            1.9
+          ],
+          "T_and_h_exact": true
+        }
+      ]
+    },
+    "LmPLPLP_H2xR": {
+      "free_with_T": 3,
+      "free_with_T_and_h": 3,
+      "lengths": [
+        "R_base (overall curvature scale of H^2)",
+        "L_fib (length of regular Seifert fiber S^1)",
+        "d = dist_{H^2}(z_1, z_2) (1D Teichmuller parameter of RP^2(m+1, m+1))"
+      ],
+      "verified_points": [
+        {
+          "m": 2,
+          "p": 3,
+          "d": 1.799,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 2,
+          "p": 3,
+          "d": 3.399,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 3,
+          "p": 4,
+          "d": 2.463,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 3,
+          "p": 4,
+          "d": 4.063,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 4,
+          "p": 5,
+          "d": 2.948,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 4,
+          "p": 5,
+          "d": 4.548,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 5,
+          "p": 6,
+          "d": 3.334,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 5,
+          "p": 6,
+          "d": 4.934,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 6,
+          "p": 7,
+          "d": 3.655,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 6,
+          "p": 7,
+          "d": 5.255,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 7,
+          "p": 8,
+          "d": 3.93,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "m": 7,
+          "p": 8,
+          "d": 5.53,
+          "T_base": [
+            1.0,
+            0.0
+          ],
+          "h_base": [
+            -1.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "L2P_side_note_reducible_S2xR": {
+      "in_one_piece": false,
+      "free_with_T_as_S2xR": 2,
+      "free_with_T_and_h_as_S2xR": 2,
+      "lengths": [
+        "sphere radius R_{S^2}",
+        "circle length L_R"
+      ]
+    }
+  },
+  "q5_levi_civita_waves": {
+    "LP_S3": {
+      "n_Left": 1,
+      "n_Right": 4,
+      "net_hand": -3,
+      "S3_peter_weyl_j0_to_j5": [
+        {
+          "j": 0.0,
+          "min_sv": 0.0,
+          "S3_even_zeros": 1,
+          "S3_odd_zeros": 1
+        },
+        {
+          "j": 0.5,
+          "min_sv": 0.0,
+          "S3_even_zeros": 4,
+          "S3_odd_zeros": 4
+        },
+        {
+          "j": 1.0,
+          "min_sv": 1.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 1.5,
+          "min_sv": 2.44949,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 2.0,
+          "min_sv": 3.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 2.5,
+          "min_sv": 4.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 3.0,
+          "min_sv": 5.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 3.5,
+          "min_sv": 6.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 4.0,
+          "min_sv": 7.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 4.5,
+          "min_sv": 8.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        },
+        {
+          "j": 5.0,
+          "min_sv": 9.0,
+          "S3_even_zeros": 0,
+          "S3_odd_zeros": 0
+        }
+      ],
+      "j_half_Even_T_eigs": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "j_half_Odd_T_eigs": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "waves_Left": [
+        "Psi_4^{even} = 2 grad(x_4) + dx_4 ^ I (conformal flow along special-point axis)"
+      ],
+      "waves_Right": [
+        "I in Omega^1 (overall radius/size mode delta R)",
+        "Psi_{1,2,3}^{odd} = *(dx_i ^ I) + 2 vol (x) grad(x_i) (3 transverse conformal Killing modes)"
+      ]
+    },
+    "LP3_HW_flat_E3": {
+      "n_Left": 0,
+      "n_Right": 3,
+      "net_hand": -3,
+      "betti_tilde_X1": [
+        0,
+        3,
+        3,
+        0
+      ],
+      "betti_X1": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "waves_Left": [],
+      "waves_Right": [
+        "dx (x) d_x (delta L_x)",
+        "dy (x) d_y (delta L_y)",
+        "dz (x) d_z (delta L_z)"
+      ]
+    },
+    "LmPLPLP_H2xR": {
+      "n_Left": 0,
+      "n_Right": 3,
+      "net_hand": -3,
+      "local_H2_quad_diff_residual": 1.323328557845116e-09,
+      "waves_Left": [],
+      "waves_Right": [
+        "dtheta (x) d_theta in Omega^1(T R) (fiber length delta L_fib)",
+        "I_{H^2} in Omega^1(T H^2) (hyperbolic base scale delta R_base)",
+        "Re(Phi dz^2)^# in Omega^1(T H^2) (Teichmuller shape deformation delta d of RP^2(m+1, m+1))"
+      ]
+    },
+    "L2P_side_note_S2xR": {
+      "n_Left": 1,
+      "n_Right": 4,
+      "net_hand": -3,
+      "waves_Left": [
+        "L_3 + vol_{S^2} (x) K_3 (T-even rotational/mixed mode on S^2)"
+      ],
+      "waves_Right": [
+        "dtheta (x) d_theta (delta L_R)",
+        "I_{S^2} (delta R_{S^2})",
+        "(K_{1,2} - vol_{S^2} (x) L_{1,2}) ^ dtheta (2 transverse conformal modes on S^2)"
+      ]
+    }
+  }
+}

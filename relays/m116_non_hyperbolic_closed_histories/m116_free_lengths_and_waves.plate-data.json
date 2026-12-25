@@ -1,0 +1,79 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m116_non_hyperbolic_closed_histories/m116_non_hyperbolic_closed_histories.py",
+  "report": "relays/m116_non_hyperbolic_closed_histories/FINDINGS_M116.md"
+ },
+ "x": {
+  "label": "Geometric space class (1=LP [S^3], 2=(LP)^3 [E^3], 3=L^mPLPLP [H^2xR], 4=L^2P [S^2xR])"
+ },
+ "y": {
+  "label": "Count (free lengths or zero-mode waves)"
+ },
+ "series": [
+  {
+   "name": "Free lengths with T kept (= with T and h kept; h kills 0)",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Right-handed waves n_R of TX_1 (x) Omega^*",
+   "points": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Left-handed waves n_L of TX_1 (x) Omega^* (extra pair on S^3 and S^2 x R!)",
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  }
+ ]
+}
