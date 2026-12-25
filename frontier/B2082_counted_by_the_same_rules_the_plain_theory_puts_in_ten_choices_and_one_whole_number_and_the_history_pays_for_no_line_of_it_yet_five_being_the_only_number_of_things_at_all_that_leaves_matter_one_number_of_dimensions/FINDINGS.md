@@ -70,7 +70,7 @@ its parity. For even N, four and up, every k stands. For odd N just those stand 
 
 **Does any of the ten follow from these six? By all three counts, none.** Where one would look:
 
-- **The one hand.** It comes out of the board, and not out of the six alone: without E05 the one wave comes in both hands (sm3). *What matter is takes three lines there (E04, E05, E06) and two in the plain theory. Whether it has to is asked again, blind (P-924).* *[The same evening, B2083: it takes two. With its spin in all directions matter has one hand on an odd history by itself. So the history pays for this line.]*
+- **The one hand.** It comes out of the board, and not out of the six alone: without E05 the one wave comes in both hands (sm3). *What matter is takes three lines there (E04, E05, E06) and two in the plain theory. Whether it has to is asked again, blind (P-924).* *[The same evening, B2083: it takes two. With its spin in all directions matter has one hand on an odd history by itself. And by the same rule, the least thing with a spin, once, line 4 of the plain list goes too (sm3, M45): fourteen beside nine, or fifteen beside ten. The history pays for none.]*
 - **The five.** The history offers a level, and which level is a choice again (E15). The plain theory makes the same choice among all numbers and gets the same five.
 - **The split.** Two lines here and two there. If it could be shown that a history *has* to be read up to the half-turn, it would be one against two (P-910).
 - **The three.** The history has places for it (B2067, B2076, B2080) and no reason.

@@ -22783,3 +22783,15 @@ Fourteen, and ten beside it. The history still costs more than it brings.
 So we have numbers and no use for them yet. What is missing is not another history. It is a reason why anything should give mass at all, and a law for how it does.
 
 0 of 19.
+
+## 2026-12-25 — The other pan of the scales (S310d)
+
+**We had been glad for two hours.** The history paid for one line of the textbook's list at last, we thought: nobody has to write down that matter has one hand.
+
+**Then one of us put our own rule on the other pan.** Why does nobody have to write it down here? Because we take matter to be the least thing that can spin, and take it once. Take the textbook's matter to be the least thing that can spin, once, and it has one hand as well. So the textbook does not have to write it down either. Fourteen beside nine. Five apart, as in the afternoon.
+
+What is left is not a saving but a difference. The textbook's matter has one hand because nobody turns it over. Ours is turned over every time round, and has one hand all the same.
+
+**Now something without an aim.** We take what a history is made of, and the five letters that matter is written in, as one thing with one law, and ask for the whole list of what can change in it while the law stands. We have chosen nothing. Whatever comes, comes.
+
+0 of 19.

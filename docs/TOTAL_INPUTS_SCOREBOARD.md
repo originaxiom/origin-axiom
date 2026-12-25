@@ -153,7 +153,7 @@ Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12;
 
 *Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own.*
 
-*Status:* claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change; beside it: by the same rules the plain theory, with no history, puts in ten choices and one whole number (B2082).
+*Status:* claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change; beside it: the plain theory, with no history, puts in nine choices and one whole number by the rule that lets the one hand go here, or ten beside fifteen without that rule (B2082, B2083).
 
 **Put in: 14 choices and 1 whole number** (14 CHOSEN).
 

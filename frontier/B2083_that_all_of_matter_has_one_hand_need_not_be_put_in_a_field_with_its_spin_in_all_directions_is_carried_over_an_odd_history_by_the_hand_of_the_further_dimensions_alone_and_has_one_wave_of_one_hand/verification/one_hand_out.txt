@@ -3,6 +3,9 @@ D = 4: 7 gammas; a motion that turns the history's three over is carried by 0 ma
 D = 6: 9 gammas; a motion that turns the history's three over is carried by 0 matrices that keep the law's sign, and by 1, up to a factor, that turn it: the hand of the further dimensions | True
 a motion that turns two of the three over (a half-turn, an even history) is carried by one that keeps the law's sign and by none that turns it, and it tells the further hands not apart | True
 the law's action stands: C+ (bar) C = - (bar), and the law turns its sign; a mass, bar alone, turns its sign and is shut out | True
+if the motion turns by a third besides, as the tick does, it is carried by the hand times that turn, and not by the hand alone | True
+two unlike spinors side by side (sm3): the product of the gammas takes both numbers; the motion can exchange them, and then the law keeps its sign | True
+  and then a mass is allowed, and of the constants both hands are kept | True
 beside the spin in all directions nothing: on the tick (0, 0), on three ticks (0, 0), of the one hand and of the other | True
 beside the spin in all directions the history's own spin: on the tick (1, 0), on three ticks (1, 0), of the one hand and of the other | True
 beside the spin in all directions a direction: on the tick (0, 0), on three ticks (0, 0), of the one hand and of the other | True

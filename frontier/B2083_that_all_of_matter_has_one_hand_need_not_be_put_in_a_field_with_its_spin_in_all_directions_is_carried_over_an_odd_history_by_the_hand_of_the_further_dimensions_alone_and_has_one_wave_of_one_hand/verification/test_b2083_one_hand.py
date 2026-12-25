@@ -33,11 +33,18 @@ def test_the_neutral_one_can_pair_with_itself_in_four():
     """agy-exp's: an invariant pairing of one hand with itself that is odd under exchange is there for D = 4 and not for 2, 6 and 8, where 8 has an even one; for a state with a charge no pairing with itself is neutral"""
     assert [oh.with_itself(D) for D in (2, 4, 6)] == [(0, 0), (1, 0), (0, 0)] and '**So in four dimensions, and in no other number up to eight, the neutral state can have a mass of its own,**' in PAGE
     charges = [tuple(5*(i in c) - len(c) for i in range(5)) for k in (0, 2, 4) for c in itertools.combinations(range(5), k)]; assert [c for c in charges if tuple(-v for v in c) == c] == [(0,)*5] and len(charges) == 16
+def test_two_unlike_spinors_can_be_exchanged():
+    """sm3, M45: Theorem 1 is about one spinor. The gammas beside their negatives are the two unlike ones; their product takes two numbers, the motion exchanges them, the law keeps its sign, and a mass is allowed"""
+    gam, hand = oh.whole(4); twin = [g.x(oh.s3) for g in gam]; ex = hand.x(oh.s1); p = oh.one(16)
+    for g in twin: p = p*g
+    assert not oh.multiple(p, oh.one(16)) and oh.multiple(p, oh.one(8).x(oh.s3)) and all(ex*g == g*ex for g in twin[:4]) and all(ex*g == (g*ex).by(oh.NEG) for g in twin[4:]) and ex.dag()*twin[0]*ex == twin[0]
+    assert 'two unlike spinors side by side it can be carried by exchanging the two' in PAGE
 def test_the_page_and_the_count():
-    """three lines by two; the course of the count on the plate ends with the page's number, and each step on it is one that the page or the board tells"""
-    assert '**Three lines by two: one is saved, and nothing comes in for it.**' in PAGE and '**fourteen choices and one whole number,** beside the plain theory\'s ten and one.' in PAGE
+    """three lines by two; the course of the count on the plate ends with the page's number; and the same rule on both sides leaves the difference at five"""
+    assert '**Three lines by two: one is saved, and nothing comes in for it.**' in PAGE and '> **fourteen choices and one whole number.**' in PAGE and '**Does the history then pay for a line of the plain list? No**' in PAGE
     import plate_course as pc
-    assert pc.COURSE[-1][:2] == (14, 1) and pc.PLAIN[:2] == (10, 1) and [c for c, _, _ in pc.COURSE] == [17, 16, 14, 15, 15, 16, 16, 15, 14]
-    own = re.search(r'Five lines are the history\'s own now, (.*?);', PAGE, re.S).group(1); assert len(re.split(r', (?:and )?that |, (?=how )', own)) == 5 and 14 == 10 - 1 + 5
+    assert pc.COURSE[-1][:2] == (14, 1) and pc.PLAIN[:2] == (9, 1) and [c for c, _, _ in pc.COURSE] == [17, 16, 14, 15, 15, 16, 16, 15, 14]
+    rows = [tuple(map(int, m)) for m in re.findall(r'^\| [^|]+ \| (\d+) \| (\d+) \| (\d+) \|$', PAGE, re.M)]; assert rows == [(14, 9, 5), (15, 10, 5)] and all(a - b == c for a, b, c in rows)
+    own = re.search(r'\*\*Five lines are the history\'s own now,\*\* (.*?)\. By', PAGE, re.S).group(1); assert len(re.split(r', (?:and )?that |, (?=how )', own)) == 5 and 14 == 9 + 5
 def test_the_seal():
     b = (HERE/'sealed'/'THE_HAND_NEED_NOT_BE_PUT_IN.md').read_bytes(); h = hashlib.sha256(b).hexdigest(); assert h == '1da287bb64936964c5375161ea3091613253ea1bf7c5b6ced91f59469f2ab2b6' and h in PAGE and b'E05 goes out and nothing comes in' in b

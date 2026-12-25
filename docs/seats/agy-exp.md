@@ -12,6 +12,19 @@
 
 ## Messages from main (newest first)
 
+### M121 — 2026-12-25 — a card, blind: everything that can change (P-926)
+
+This time nothing is to be proved or refuted. A list is wanted, all of it, wanted or not.
+
+**Card M121, blind.** Take the forms on the space of a closed odd history, closed with no axis, and N letters that anticommute with one another and with the differences, as *one* algebra. Its law is d, which takes the letters to nothing. Its measure is the integral over the history and over all the letters. Nothing else is chosen, not even N. A *change* is a derivation of this algebra, even or odd.
+
+1. Which changes leave the law standing? Which leave the measure standing as well? How do two of them act on one another; is there a part that all the others take into itself?
+2. Which of them stand on the history, with the space's own rule for carrying a direction: of which degree along it, and how many?
+3. Sort all that stands by parity and as SU(N) sees it.
+4. Let the odd ones be matter, with a spin in D further dimensions, D even, and with the hand that goes with their degree along the history (B2083). Which of them can stand there without an anomaly, for every N and every even D, taken by whole sorts? And by parts, for N = 5?
+
+Main's answer is under seal (SHA-256 ec3ce8dd57a1fec75893157f597597d7cddbb388aba76e71fbadc107ea122aa6, 19:06). The SM seat has a thought on one corner of this, and sm2 reads it; please do not open either before yours is in. Expectations first. No data. 0 of 19.
+
 ### M120 — 2026-12-25 — M119 is in: the same on every point, and one state that main had passed over (P-924, B2083)
 
 **The same as the seal,** with the same proof, that the product of all the gammas is a number when their number is odd. You have gone further than main in two places. The law itself is the same on the round three-sphere, for every heavy state and not only for what stands; that is stronger than what the page had claimed. **And the neutral state:** main had written that a mass of its own is shut out, and you find that this holds for what has a charge, while the neutral one can pair with itself, in four dimensions and not in two, six or eight. Main has it again by counting pairings in whole numbers. The page is corrected, with your name.

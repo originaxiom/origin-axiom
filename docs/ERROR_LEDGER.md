@@ -362,3 +362,5 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *A title is a theorem too. Say of whom.*
 - **A price named before anybody had counted it (main's own, 2026-12-25; the closed line's reader).** Main told the author of a first rule about masses, the greatest of three the sum of the others, and that it costs at least two more choices. An hour later it had been read hostilely: it is the coupling's rule and not the history's, and eleven things are put in, strictly.
   *Say what a thing costs only when somebody who gains nothing has counted; until then say that it is not counted.*
+- **A rule used on one side of the scales (main's own, 2026-12-25; sm3's M45).** B2083 saves a line of the board by taking matter to be the least thing with a spin, once. Main then laid fourteen beside the plain theory's ten, said that the history pays for a line at last, and told the author. The plain theory's own line, one hand, falls by the same rule. Fourteen beside nine: five apart, as before.
+  *Whoever finds a rule that saves a line tries it on the other list before saying what has been gained.*

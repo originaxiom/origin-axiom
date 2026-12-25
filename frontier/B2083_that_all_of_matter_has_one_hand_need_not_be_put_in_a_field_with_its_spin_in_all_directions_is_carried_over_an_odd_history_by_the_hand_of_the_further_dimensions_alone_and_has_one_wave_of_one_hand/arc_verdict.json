@@ -12,7 +12,8 @@
  "rests_on_seat": [],
  "cites_seat": [
   "agy-exp's blind answer (M119, row 2284; expectations first)",
-  "agy-002's blind count (M150, row 2283; expectations first)"
+  "agy-002's blind count (M150, row 2283; expectations first)",
+  "sm3's hostile reading (M45, row 2287; expectations first): both theorems stand and a line is saved; that matter is one spinor and not two is used; the plain theory saves the same line by the same rule"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -23,6 +24,6 @@
   "reach": "class",
   "hypotheses": "that a closed history is read as a space; no phase of matter's own along the history"
  },
- "claim_one_line": "THAT ALL OF MATTER HAS ONE HAND NEED NOT BE PUT IN (PROVED; data-free): a motion that turns the three directions of a closed odd history over, and leaves D further ones, D even, can be carried on a spin of all D + 3 by one matrix only, up to a factor, the hand of the further dimensions; so a field with such a spin that carries the history's own spin besides is the forms on the history, even with the one hand and odd with the other, and has on every closed odd history, with any axis or none, exactly one wave, of one hand; a mass that pairs the field with its own bar turns its sign and is shut out, and only the state without a charge can pair with itself, in four further dimensions and in no other number up to eight; so three lines of the list of closed histories are said in two, and it stands at fourteen choices and one whole number beside the plain theory's ten and one.",
+ "claim_one_line": "THAT ALL OF MATTER HAS ONE HAND NEED NOT BE PUT IN (PROVED; data-free): a motion that turns the three directions of a closed odd history over, and leaves D further ones, D even, can be carried on one spinor of all D + 3 by one matrix only, up to a factor, the hand of the further dimensions; so a field with such a spin that carries the history's own spin besides is the forms on the history, even with the one hand and odd with the other, and has on every closed odd history, with any axis or none, exactly one wave, of one hand; a mass that pairs the field with its own bar turns its sign and is shut out, and only the state without a charge can pair with itself, in four further dimensions and in no other number up to eight; so three lines of the list of closed histories are said in two, and it stands at fourteen choices and one whole number; matter is one spinor and not two unlike ones, and by the same rule the plain theory, too, need not say that matter has one hand, so that it stands at nine and the history pays for no line of it.",
  "weave_or_thread": "weave (every closed odd history; no run picked)"
 }

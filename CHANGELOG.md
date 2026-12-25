@@ -1,5 +1,11 @@
 # Changelog
 
+## S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)
+
+- **B2083** read hostilely (sm3, row 2287): both theorems stand; matter is one spinor and not two unlike ones, which had not been said; the tick's carrier is the hand times a third of a turn. **Taken back:** that the history pays for a line of the plain theory. By the rule that lets E05 go the plain theory's line 4 goes too: fourteen beside nine, or fifteen beside ten. The page, B2082, the board's status, the law map, the path and the plate are put right; an entry in the error ledger.
+- **P-926** opened: all changes of the one algebra of forms and N letters that leave its law and its measure standing. Main's answer under seal; asked blind of agy-exp (M121).
+- Notes M46 (sm3), M121 (agy-exp). Pins moved.
+
 ## S310c WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES COUPLE (B2084; P-925) (2026-12-25)
 
 - **B2084** (PROVED for its two theorems, given two bendings; numbers in floating point): the web seat's A168, the closed line's K10 and main, each alone, their tables the same. Whatever the coupling without derivatives, a curved history adds three pure numbers, |a|, |b| and an angle; the angle is 0 or half a turn on a history that is its own reverse, and both sizes are nothing on a fifth and every higher odd power. Fifteen shapes. With the volume's coupling the greatest strength is the sum of the two others on three ticks and their kin; with another as natural it is not. Eleven things would be put in; nothing is predicted, nothing compared.
