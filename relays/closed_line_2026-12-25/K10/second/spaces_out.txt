@@ -1,0 +1,32 @@
+FFFFF: word LRLRLRLRLR slope (0, 1) longitude (1, 0) cosine 2.6e-15
+  volume 4.686034, elements 7403, faces 34, inner radius 0.8142, outer radius 1.2333
+  worst error of g*g' = g'': 1.0e-13; relations 192; elements about the base point 7221
+  dim Z1 6, small values up to 2.2e-14, next 1.344; dim H1 2; [5 s]
+LFLFLF: word LLRRLLRRLLRR slope (0, 1) longitude (1, 0) cosine 3.1e-16
+  volume 5.333490, elements 6183, faces 42, inner radius 0.7656, outer radius 1.2127
+  worst error of g*g' = g'': 1.7e-13; relations 276; elements about the base point 6307
+  dim Z1 6, small values up to 9.7e-14, next 1.305; dim H1 2; [7 s]
+LLFLFLF: word LLLRRLLRRRLLRR slope (0, 1) longitude (1, 0) cosine 1.2e-15
+  volume 6.312196, elements 5437, faces 42, inner radius 0.7845, outer radius 1.2876
+  worst error of g*g' = g'': 2.6e-13; relations 264; elements about the base point 5411
+  dim Z1 6, small values up to 2.7e-14, next 1.084; dim H1 2; [8 s]
+LLFFFFF: word LLLRLRLRRRLRLR slope (0, 1) longitude (1, 0) cosine 2.7e-15
+  volume 6.608600, elements 5103, faces 46, inner radius 0.7904, outer radius 1.4390
+  worst error of g*g' = g'': 4.1e-13; relations 324; elements about the base point 5101
+  dim Z1 6, small values up to 1.4e-13, next 1.116; dim H1 2; [8 s]
+LFFLFFF: word LLRLLRLRRLRRLR slope (0, 1) longitude (1, 0) cosine 5.6e-16
+  volume 7.433485, elements 4631, faces 48, inner radius 0.9069, outer radius 1.3327
+  worst error of g*g' = g'': 3.1e-13; relations 324; elements about the base point 4671
+  dim Z1 6, small values up to 1.2e-13, next 1.118; dim H1 2; [7 s]
+LLFLLFLF: word LLLRRRLLRRRLLLRR slope (0, 1) longitude (1, 0) cosine 5.1e-16
+  volume 7.517690, elements 4529, faces 46, inner radius 0.7394, outer radius 1.3526
+  worst error of g*g' = g'': 2.3e-13; relations 288; elements about the base point 4703
+  dim Z1 6, small values up to 1.2e-13, next 0.974; dim H1 2; [7 s]
+FFFFFFF: word LRLRLRLRLRLRLR slope (0, 1) longitude (1, 0) cosine 4.8e-15
+  volume 9.882283, elements 3575, faces 44, inner radius 1.0552, outer radius 1.3710
+  worst error of g*g' = g'': 2.3e-13; relations 252; elements about the base point 3397
+  dim Z1 6, small values up to 1.1e-13, next 1.165; dim H1 2; [7 s]
+LLLLFLFLF: word LLLLLRRLLRRRRRLLRR slope (0, 1) longitude (1, 0) cosine 2.1e-15
+  volume 6.911754, elements 4939, faces 46, inner radius 0.7842, outer radius 1.6894
+  worst error of g*g' = g'': 7.3e-12; relations 336; elements about the base point 4815
+  dim Z1 6, small values up to 3.7e-13, next 0.949; dim H1 2; [8 s]

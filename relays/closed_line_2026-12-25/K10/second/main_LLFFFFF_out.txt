@@ -1,0 +1,9 @@
+LLFFFFF: V 6.608600 outer radius 1.4390 faces 46 dim H1 2
+LLFFFFF   plane n=400 pts=500 step=0.25 al=3.0 seed=1 | jump V 1.0e-03 h 7.3e-03 trace 4e-13 vol err -3.8e-05 nodes 8098 |
+          |A| 0.0502112 |B| 0.0837257 delta -0.000182 W 1.023578 1.450589  [1 s]
+LLFFFFF   plane n=800 pts=700 step=0.2 al=2.5 seed=2 | jump V 1.6e-05 h 2.5e-04 trace 7e-13 vol err -8.7e-08 nodes 18540 |
+          |A| 0.0502087 |B| 0.0837215 delta +0.000001 W 1.023574 1.450541  [4 s]
+LLFFFFF   plane n=1200 pts=1000 step=0.15 al=2.5 seed=3 | jump V 2.2e-06 h 1.8e-05 trace 6e-13 vol err -2.6e-08 nodes 43903 |
+          |A| 0.0502087 |B| 0.0837215 delta +0.000000 W 1.023574 1.450542  [9 s]
+LLFFFFF   point n=1000 pts=900 step=0.2 al=2.5 seed=4 | jump V 1.1e-05 h 9.3e-05 trace 9e-13 vol err -3.9e-06 nodes 18538 |
+          |A| 0.0502086 |B| 0.0837213 delta -0.000001 W 1.023574 1.450537  [5 s]

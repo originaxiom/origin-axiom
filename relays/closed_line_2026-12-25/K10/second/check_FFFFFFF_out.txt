@@ -1,0 +1,8 @@
+FFFFFFF: outer radius 1.3710, base point [-0.0466 -0.2763 -0.1344]
+  count: five smallest values 7.5e-04 8.6e-04 5.2e-01 5.4e-01 5.9e-01
+  local: curl 4e-10, h - (Hess f - f g) 2.7e-04 at step 0.004 and 6.7e-05 at step 0.002, trace 1e-13, h x 2e-14, det test 1e-14 (all relative)
+  quasi   20671 points: V 9.8798 |A| 0.00008 |B| 0.00007 W 1.0895 1.0897
+  quasi  165531 points: V 9.8896 |A| 0.00001 |B| 0.00001 W 1.0884 1.0886
+  second base point [3.000e-04 4.322e-01 4.154e-01], at distance 0.860 from the first, outer radius 1.5370, faces 44
+FFFFFFF   plane n=1400 pts=1100 step=0.2 al=2.5 seed=32 | jump V 4.4e-06 h 4.6e-05 trace 6e-12 vol err -1.6e-05 nodes 18685 |
+          |A| 0.0000001 |B| 0.0000002 delta not defined W 1.089301 1.089303  [10 s]

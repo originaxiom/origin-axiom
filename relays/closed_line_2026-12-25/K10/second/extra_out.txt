@@ -1,0 +1,5 @@
+LLFFFFF from determinants on the circle: |A| 0.050210 |B| 0.083719 |delta| 0.00011; other harmonics 2e-17
+LLLLFLFLF plane n=1200 pts=1000 step=0.15 al=2.0 seed=44 | jump V 2.5e-05 h 3.1e-04 trace 8e-12 vol err +1.0e-07 nodes 52755 |
+          |A| 0.0907424 |B| 0.0552747 delta -0.000000 W 1.087414 1.826539  [10 s]
+LLLLFLFLF plane n=2000 pts=1100 step=0.15 al=2.0 seed=45 | jump V 1.8e-05 h 5.6e-05 trace 3e-11 vol err -2.3e-09 nodes 52667 |
+          |A| 0.0907424 |B| 0.0552747 delta -0.000000 W 1.087414 1.826539  [22 s]
