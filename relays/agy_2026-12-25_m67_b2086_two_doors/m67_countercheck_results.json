@@ -1,0 +1,32 @@
+{
+  "countercheck": "M67 Disjoint Zero-Trust Countercheck (Front 1 P-928 & Front 2 B2085 / M65 p=11)",
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "front1_summary": {
+    "haar_diffs": {
+      "AdW3_U24": 2.4425793600150208e-15,
+      "T_LLF_minus1_U2": 4.440892098500626e-16,
+      "W3_U5": 8.671119018262734e-16
+    },
+    "nonabelian_pairs_checked": 28,
+    "runs_checked": 13,
+    "svd_covers_checked": 26
+  },
+  "front2_summary": {
+    "S03_killing_max": 1.4016565685892601e-15,
+    "S03_svd_nullity": 0,
+    "S0N_dims_checked": [
+      17,
+      49,
+      129,
+      321
+    ],
+    "haar_diffs": {
+      "Y_down_3x3_UL_UR": 4.440892098500626e-16,
+      "sl5_S0_U5": 1.7763568394002505e-15
+    },
+    "p11_subsets_checked": 4094,
+    "qr_primes_checked": 8
+  },
+  "score": "0 of 19"
+}

@@ -1,0 +1,455 @@
+{
+  "front": "Front 2 \u2014 M65 / M67 / B2086 Sec 5 Door 2: B2085 Pure Algebra-Only Law & p = 11 QR Theorem",
+  "part_2a_2b_b2085_superalgebra_and_yukawas": {
+    "N5_metric_free_yukawas": {
+      "Y_down_1form_rank": 2,
+      "Y_down_1form_sv_v123": [
+        3.7416573868,
+        3.7416573868,
+        0.0
+      ],
+      "Y_down_via_S_minus1": -1,
+      "Y_nu_via_wedge": 1,
+      "Y_up_1form_sym_max": 0.0,
+      "Y_up_lambda5_AB": 1,
+      "Y_up_lambda5_BA": 1
+    },
+    "S03_direct_289_solve": {
+      "dim_S03": 17,
+      "inv_bilinear_nullity": 0,
+      "n_unknowns": 289,
+      "rank_mod_p": 289
+    },
+    "S0N_ensemble": [
+      {
+        "N": 3,
+        "all_berezin_cubics": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "dim_S0N": 17,
+        "dim_W0N": 24,
+        "dim_slN": 8,
+        "graded_dims": {
+          "-1": 3,
+          "0": 8,
+          "1": 6,
+          "2": 0
+        },
+        "n_slN_dual_pairs_outside_deg0": 0,
+        "rank_bracket_Sm1_Sp1": 8,
+        "yukawa_2even_1odd_cubics": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "N": 4,
+        "all_berezin_cubics": [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "dim_S0N": 49,
+        "dim_W0N": 64,
+        "dim_slN": 15,
+        "graded_dims": {
+          "-1": 4,
+          "0": 15,
+          "1": 20,
+          "2": 10,
+          "3": 0
+        },
+        "n_slN_dual_pairs_outside_deg0": 0,
+        "rank_bracket_Sm1_Sp1": 15,
+        "yukawa_2even_1odd_cubics": []
+      },
+      {
+        "N": 5,
+        "all_berezin_cubics": [
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ],
+        "dim_S0N": 129,
+        "dim_W0N": 160,
+        "dim_slN": 24,
+        "graded_dims": {
+          "-1": 5,
+          "0": 24,
+          "1": 45,
+          "2": 40,
+          "3": 15,
+          "4": 0
+        },
+        "n_slN_dual_pairs_outside_deg0": 0,
+        "rank_bracket_Sm1_Sp1": 24,
+        "yukawa_2even_1odd_cubics": [
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "N": 6,
+        "all_berezin_cubics": [
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "dim_S0N": 321,
+        "dim_W0N": 384,
+        "dim_slN": 35,
+        "graded_dims": {
+          "-1": 6,
+          "0": 35,
+          "1": 84,
+          "2": 105,
+          "3": 70,
+          "4": 21,
+          "5": 0
+        },
+        "n_slN_dual_pairs_outside_deg0": 0,
+        "rank_bracket_Sm1_Sp1": 35,
+        "yukawa_2even_1odd_cubics": []
+      }
+    ]
+  },
+  "part_2c_m65_p11_and_qr_theorem": {
+    "asymmetric_qr_primes_le_23": [
+      11,
+      19,
+      23
+    ],
+    "p11_eta_111": [
+      "0",
+      "5/11",
+      "9/11",
+      "1",
+      "10/11",
+      "5/11",
+      "-5/11",
+      "-10/11",
+      "-1",
+      "-9/11",
+      "-5/11"
+    ],
+    "p11_eta_112": [
+      "0",
+      "-5/11",
+      "-5/11",
+      "-6/11",
+      "-3/11",
+      "-2/11",
+      "2/11",
+      "3/11",
+      "6/11",
+      "5/11",
+      "5/11"
+    ],
+    "p11_exhaustive_audit": {
+      "states_15": {
+        "min_size_containing_0_and_flux": 3,
+        "n_af_all": 67,
+        "n_af_nonsymmetric": 4,
+        "n_af_symmetric": 63,
+        "nonsym_size_hist": [
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "nonsymmetric_af_subsets": [
+          [
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            2,
+            6,
+            7,
+            8,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            0,
+            2,
+            6,
+            7,
+            8,
+            10
+          ]
+        ],
+        "total_nonempty_subsets": 2047
+      },
+      "states_16": {
+        "min_size_containing_0_and_flux": 3,
+        "n_af_all": 67,
+        "n_af_nonsymmetric": 4,
+        "n_af_symmetric": 63,
+        "nonsym_size_hist": [
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "nonsymmetric_af_subsets": [
+          [
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            2,
+            6,
+            7,
+            8,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            0,
+            2,
+            6,
+            7,
+            8,
+            10
+          ]
+        ],
+        "total_nonempty_subsets": 2047
+      }
+    },
+    "qr_all_primes_table": [
+      {
+        "is_asymmetric_df_survivor": 0,
+        "p_mod_4": 3,
+        "prime_p": 3,
+        "qr_is_symmetric": 0,
+        "qr_size": 1,
+        "sum_eta_111": "1/9",
+        "sum_eta_112": "-1/9",
+        "sum_q3_mod_p": 1,
+        "sum_q_mod_p": 1
+      },
+      {
+        "is_asymmetric_df_survivor": 0,
+        "p_mod_4": 1,
+        "prime_p": 5,
+        "qr_is_symmetric": 1,
+        "qr_size": 2,
+        "sum_eta_111": "0",
+        "sum_eta_112": "0",
+        "sum_q3_mod_p": 0,
+        "sum_q_mod_p": 0
+      },
+      {
+        "is_asymmetric_df_survivor": 0,
+        "p_mod_4": 3,
+        "prime_p": 7,
+        "qr_is_symmetric": 0,
+        "qr_size": 3,
+        "sum_eta_111": "3/7",
+        "sum_eta_112": "-2/7",
+        "sum_q3_mod_p": 3,
+        "sum_q_mod_p": 0
+      },
+      {
+        "is_asymmetric_df_survivor": 1,
+        "p_mod_4": 3,
+        "prime_p": 11,
+        "qr_is_symmetric": 0,
+        "qr_size": 5,
+        "sum_eta_111": "2",
+        "sum_eta_112": "-1",
+        "sum_q3_mod_p": 0,
+        "sum_q_mod_p": 0
+      },
+      {
+        "is_asymmetric_df_survivor": 0,
+        "p_mod_4": 1,
+        "prime_p": 13,
+        "qr_is_symmetric": 1,
+        "qr_size": 6,
+        "sum_eta_111": "0",
+        "sum_eta_112": "0",
+        "sum_q3_mod_p": 0,
+        "sum_q_mod_p": 0
+      },
+      {
+        "is_asymmetric_df_survivor": 0,
+        "p_mod_4": 1,
+        "prime_p": 17,
+        "qr_is_symmetric": 1,
+        "qr_size": 8,
+        "sum_eta_111": "0",
+        "sum_eta_112": "0",
+        "sum_q3_mod_p": 0,
+        "sum_q_mod_p": 0
+      },
+      {
+        "is_asymmetric_df_survivor": 1,
+        "p_mod_4": 3,
+        "prime_p": 19,
+        "qr_is_symmetric": 0,
+        "qr_size": 9,
+        "sum_eta_111": "7",
+        "sum_eta_112": "-3",
+        "sum_q3_mod_p": 0,
+        "sum_q_mod_p": 0
+      },
+      {
+        "is_asymmetric_df_survivor": 1,
+        "p_mod_4": 3,
+        "prime_p": 23,
+        "qr_is_symmetric": 0,
+        "qr_size": 11,
+        "sum_eta_111": "9",
+        "sum_eta_112": "-6",
+        "sum_q3_mod_p": 0,
+        "sum_q_mod_p": 0
+      }
+    ]
+  },
+  "part_2d_haar_diffs": {
+    "Y_down_3x3_UL_UR": 1.3322676295501878e-15,
+    "sl5_S0_U5": 3.9968028886505635e-15
+  },
+  "score": "0 of 19"
+}

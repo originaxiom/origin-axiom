@@ -1,0 +1,1510 @@
+{
+  "front": "Front 1 \u2014 M67 / B2086 Sec 5 Door 1 / P-928 Fixed-Point-Free Wilson-Line Splits",
+  "part_1a_abelian_p928_census": {
+    "n_runs_total": 13,
+    "n_runs_with_fp_free_sm_split": 11,
+    "obstructed_orders_1_to_18": [
+      1,
+      5
+    ],
+    "obstructed_runs": [
+      "F",
+      "LLLLF"
+    ],
+    "order_split_table_1_to_18": [
+      {
+        "n_exact_order_m_3plus2_elements": 0,
+        "order_m": 1,
+        "sample_exponents_k1_k2": [],
+        "splits_su5_to_sm": 0
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 1,
+        "order_m": 2,
+        "sample_exponents_k1_k2": [
+          0,
+          1
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 2,
+        "order_m": 3,
+        "sample_exponents_k1_k2": [
+          1,
+          0
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 2,
+        "order_m": 4,
+        "sample_exponents_k1_k2": [
+          2,
+          1
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 0,
+        "order_m": 5,
+        "sample_exponents_k1_k2": [],
+        "splits_su5_to_sm": 0
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 2,
+        "order_m": 6,
+        "sample_exponents_k1_k2": [
+          2,
+          3
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 6,
+        "order_m": 7,
+        "sample_exponents_k1_k2": [
+          1,
+          2
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 4,
+        "order_m": 8,
+        "sample_exponents_k1_k2": [
+          2,
+          1
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 6,
+        "order_m": 9,
+        "sample_exponents_k1_k2": [
+          1,
+          3
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 4,
+        "order_m": 10,
+        "sample_exponents_k1_k2": [
+          2,
+          7
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 10,
+        "order_m": 11,
+        "sample_exponents_k1_k2": [
+          1,
+          4
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 4,
+        "order_m": 12,
+        "sample_exponents_k1_k2": [
+          2,
+          3
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 12,
+        "order_m": 13,
+        "sample_exponents_k1_k2": [
+          1,
+          5
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 6,
+        "order_m": 14,
+        "sample_exponents_k1_k2": [
+          2,
+          11
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 8,
+        "order_m": 15,
+        "sample_exponents_k1_k2": [
+          1,
+          6
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 8,
+        "order_m": 16,
+        "sample_exponents_k1_k2": [
+          2,
+          5
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 16,
+        "order_m": 17,
+        "sample_exponents_k1_k2": [
+          1,
+          7
+        ],
+        "splits_su5_to_sm": 1
+      },
+      {
+        "n_exact_order_m_3plus2_elements": 6,
+        "order_m": 18,
+        "sample_exponents_k1_k2": [
+          2,
+          15
+        ],
+        "splits_su5_to_sm": 1
+      }
+    ],
+    "runs_census": [
+      {
+        "A_plus_kills_all_kerHpI": 1,
+        "A_plus_order": 1,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          1,
+          1
+        ],
+        "H_word": "F",
+        "fp_free_sm_order_hist": [],
+        "has_fp_free_W2": 0,
+        "has_fp_free_W3": 0,
+        "im_ImH_size": 1,
+        "ker_HpI_size": 1,
+        "label": "L P (tr=1, lvl=5, n=3)",
+        "n_fp_free_sm_chars": 0,
+        "tr_H": 1
+      },
+      {
+        "A_plus_kills_all_kerHpI": 2,
+        "A_plus_order": 2,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          2,
+          2
+        ],
+        "H_word": "LF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            1
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 0,
+        "im_ImH_size": 2,
+        "ker_HpI_size": 2,
+        "label": "L^2 P (tr=2, lvl=1, n=4)",
+        "n_fp_free_sm_chars": 1,
+        "tr_H": 2
+      },
+      {
+        "A_plus_kills_all_kerHpI": 3,
+        "A_plus_order": 3,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          3,
+          3
+        ],
+        "H_word": "LLF",
+        "fp_free_sm_order_hist": [
+          [
+            3,
+            2
+          ]
+        ],
+        "has_fp_free_W2": 0,
+        "has_fp_free_W3": 1,
+        "im_ImH_size": 3,
+        "ker_HpI_size": 3,
+        "label": "L^3 P (tr=3, lvl=13, n=3)",
+        "n_fp_free_sm_chars": 2,
+        "tr_H": 3
+      },
+      {
+        "A_plus_kills_all_kerHpI": 4,
+        "A_plus_order": 4,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          4,
+          4
+        ],
+        "H_word": "FFF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            3
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 0,
+        "im_ImH_size": 4,
+        "ker_HpI_size": 4,
+        "label": "(LP)^3 / HW (tr=4, lvl=5, n=1)",
+        "n_fp_free_sm_chars": 3,
+        "tr_H": 4
+      },
+      {
+        "A_plus_kills_all_kerHpI": 4,
+        "A_plus_order": 4,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          4,
+          4
+        ],
+        "H_word": "LLLF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 0,
+        "im_ImH_size": 4,
+        "ker_HpI_size": 4,
+        "label": "L^4 P (tr=4, lvl=5, n=2)",
+        "n_fp_free_sm_chars": 3,
+        "tr_H": 4
+      },
+      {
+        "A_plus_kills_all_kerHpI": 6,
+        "A_plus_order": 6,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          6,
+          6
+        ],
+        "H_word": "LFFF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 1,
+        "im_ImH_size": 6,
+        "ker_HpI_size": 6,
+        "label": "L^2 P L P L P (tr=6, lvl=5, n=4)",
+        "n_fp_free_sm_chars": 5,
+        "tr_H": 6
+      },
+      {
+        "A_plus_kills_all_kerHpI": 5,
+        "A_plus_order": 5,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          5,
+          5
+        ],
+        "H_word": "LLLLF",
+        "fp_free_sm_order_hist": [],
+        "has_fp_free_W2": 0,
+        "has_fp_free_W3": 0,
+        "im_ImH_size": 5,
+        "ker_HpI_size": 5,
+        "label": "L^5 P (tr=5, lvl=29, n=3)",
+        "n_fp_free_sm_chars": 0,
+        "tr_H": 5
+      },
+      {
+        "A_plus_kills_all_kerHpI": 8,
+        "A_plus_order": 8,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          8,
+          8
+        ],
+        "H_word": "LLFFF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 0,
+        "im_ImH_size": 8,
+        "ker_HpI_size": 8,
+        "label": "L^2 F^3 (tr=8, lvl=17, n=2)",
+        "n_fp_free_sm_chars": 7,
+        "tr_H": 8
+      },
+      {
+        "A_plus_kills_all_kerHpI": 9,
+        "A_plus_order": 9,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          9,
+          9
+        ],
+        "H_word": "LFLFF",
+        "fp_free_sm_order_hist": [
+          [
+            3,
+            2
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "has_fp_free_W2": 0,
+        "has_fp_free_W3": 1,
+        "im_ImH_size": 9,
+        "ker_HpI_size": 9,
+        "label": "L F L F^2 (tr=9, lvl=85, n=3)",
+        "n_fp_free_sm_chars": 8,
+        "tr_H": 9
+      },
+      {
+        "A_plus_kills_all_kerHpI": 11,
+        "A_plus_order": 11,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            11,
+            10
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          11,
+          11
+        ],
+        "H_word": "FFFFF",
+        "fp_free_sm_order_hist": [
+          [
+            11,
+            10
+          ]
+        ],
+        "has_fp_free_W2": 0,
+        "has_fp_free_W3": 0,
+        "im_ImH_size": 11,
+        "ker_HpI_size": 11,
+        "label": "(LP)^5 (tr=11, lvl=125, n=3)",
+        "n_fp_free_sm_chars": 10,
+        "tr_H": 11
+      },
+      {
+        "A_plus_kills_all_kerHpI": 6,
+        "A_plus_order": 6,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          6,
+          6
+        ],
+        "H_word": "LLLLLF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 1,
+        "im_ImH_size": 6,
+        "ker_HpI_size": 6,
+        "label": "L^6 P (tr=6, lvl=5, n=4)",
+        "n_fp_free_sm_chars": 5,
+        "tr_H": 6
+      },
+      {
+        "A_plus_kills_all_kerHpI": 12,
+        "A_plus_order": 12,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          12,
+          12
+        ],
+        "H_word": "LLLLFFF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 1,
+        "im_ImH_size": 12,
+        "ker_HpI_size": 12,
+        "label": "L^4 F^3 (tr=12, lvl=37, n=1)",
+        "n_fp_free_sm_chars": 11,
+        "tr_H": 12
+      },
+      {
+        "A_plus_kills_all_kerHpI": 36,
+        "A_plus_order": 36,
+        "A_plus_order_hist": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "H1_Z2_H1M_order": 1,
+        "H1_invariant_factors": [
+          36,
+          36
+        ],
+        "H_word": "LLFLLFLLF",
+        "fp_free_sm_order_hist": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "has_fp_free_W2": 1,
+        "has_fp_free_W3": 1,
+        "im_ImH_size": 36,
+        "ker_HpI_size": 36,
+        "label": "(L^2 F)^3 (tr=36, lvl=325, n=1)",
+        "n_fp_free_sm_chars": 35,
+        "tr_H": 36
+      }
+    ]
+  },
+  "part_1b_cohomology_and_w2_vs_w3": {
+    "W2_decomposition": {
+      "exponents_mod_m": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "form_degrees": {
+        "L": 2,
+        "Q": 2,
+        "dc": 0,
+        "ec": 0,
+        "uc": 0
+      },
+      "heavy_XY_dim": 12,
+      "order_m": 2,
+      "phases_mod_m": {
+        "5H_doublet": 1,
+        "5H_triplet": 0,
+        "L": 1,
+        "Q": 1,
+        "dc": 0,
+        "ec": 0,
+        "uc": 0
+      },
+      "quarks_and_leptons_same_form_degree": 1,
+      "right_way_doublet_triplet_split_untwisted": 0,
+      "so3_nonderiv_0form_H_yukawas_allowed": {
+        "L_ec_Hd": 0,
+        "Q_dc_Hd": 0,
+        "Q_uc_Hu": 0
+      },
+      "unbroken_gauge_dim": 12,
+      "untwisted_5H_doublet_massless": 0,
+      "untwisted_5H_triplet_massless": 1
+    },
+    "W3_decomposition": {
+      "exponents_mod_m": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "form_degrees": {
+        "L": 0,
+        "Q": 2,
+        "dc": 2,
+        "ec": 0,
+        "uc": 2
+      },
+      "heavy_XY_dim": 12,
+      "order_m": 3,
+      "phases_mod_m": {
+        "5H_doublet": 0,
+        "5H_triplet": 1,
+        "L": 0,
+        "Q": 1,
+        "dc": 2,
+        "ec": 0,
+        "uc": 2
+      },
+      "quarks_and_leptons_same_form_degree": 0,
+      "right_way_doublet_triplet_split_untwisted": 1,
+      "so3_nonderiv_0form_H_yukawas_allowed": {
+        "L_ec_Hd": 1,
+        "Q_dc_Hd": 1,
+        "Q_uc_Hu": 1
+      },
+      "unbroken_gauge_dim": 12,
+      "untwisted_5H_doublet_massless": 1,
+      "untwisted_5H_triplet_massless": 0
+    },
+    "covers": [
+      {
+        "H_word": "LF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 2
+      },
+      {
+        "H_word": "LLF",
+        "T_H1_eigs": [
+          [
+            -1,
+            2
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 3,
+        "tr_H": 3
+      },
+      {
+        "H_word": "FFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          0,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 4
+      },
+      {
+        "H_word": "FFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          0
+        ],
+        "order_m": 2,
+        "tr_H": 4
+      },
+      {
+        "H_word": "FFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 4
+      },
+      {
+        "H_word": "LLLF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 4
+      },
+      {
+        "H_word": "LLLF",
+        "T_H1_eigs": [
+          [
+            -1,
+            3
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 3,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 4,
+        "tr_H": 4
+      },
+      {
+        "H_word": "LFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          0,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 6
+      },
+      {
+        "H_word": "LFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            2
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 3,
+        "tr_H": 6
+      },
+      {
+        "H_word": "LFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            5
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 5,
+        "chi_plus1": [
+          2,
+          5
+        ],
+        "order_m": 6,
+        "tr_H": 6
+      },
+      {
+        "H_word": "LLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          0,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 8
+      },
+      {
+        "H_word": "LLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          0
+        ],
+        "order_m": 2,
+        "tr_H": 8
+      },
+      {
+        "H_word": "LLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 8
+      },
+      {
+        "H_word": "LLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            3
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 3,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 4,
+        "tr_H": 8
+      },
+      {
+        "H_word": "LLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            3
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 3,
+        "chi_plus1": [
+          1,
+          3
+        ],
+        "order_m": 4,
+        "tr_H": 8
+      },
+      {
+        "H_word": "LFLFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            2
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 3,
+        "tr_H": 9
+      },
+      {
+        "H_word": "LLLLLF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 6
+      },
+      {
+        "H_word": "LLLLLF",
+        "T_H1_eigs": [
+          [
+            -1,
+            2
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 3,
+        "tr_H": 6
+      },
+      {
+        "H_word": "LLLLLF",
+        "T_H1_eigs": [
+          [
+            -1,
+            5
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 5,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 6,
+        "tr_H": 6
+      },
+      {
+        "H_word": "LLLLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          0,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLLLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          0
+        ],
+        "order_m": 2,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLLLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            1
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 1,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 2,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLLLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            2
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 2,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 3,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLLLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            5
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 5,
+        "chi_plus1": [
+          1,
+          1
+        ],
+        "order_m": 6,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLLLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            5
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 5,
+        "chi_plus1": [
+          1,
+          4
+        ],
+        "order_m": 6,
+        "tr_H": 12
+      },
+      {
+        "H_word": "LLLLFFF",
+        "T_H1_eigs": [
+          [
+            -1,
+            5
+          ]
+        ],
+        "T_even_H1_exotic_scalars": 0,
+        "T_even_H2_per_nontriv_sector": 1,
+        "b1_cover": 5,
+        "chi_plus1": [
+          2,
+          5
+        ],
+        "order_m": 6,
+        "tr_H": 12
+      }
+    ],
+    "n_covers_verified": 26
+  },
+  "part_1c_nonabelian_fp_free": {
+    "fff_q8_commutator_values": [
+      [
+        -1,
+        0
+      ]
+    ],
+    "records": [
+      {
+        "H_word": "F",
+        "group": "S_3",
+        "group_order": 6,
+        "n_all_T_fixed_homs": 1,
+        "n_all_fp_free_homs": 1,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LF",
+        "group": "S_3",
+        "group_order": 6,
+        "n_all_T_fixed_homs": 4,
+        "n_all_fp_free_homs": 4,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLF",
+        "group": "S_3",
+        "group_order": 6,
+        "n_all_T_fixed_homs": 3,
+        "n_all_fp_free_homs": 3,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "FFF",
+        "group": "S_3",
+        "group_order": 6,
+        "n_all_T_fixed_homs": 10,
+        "n_all_fp_free_homs": 10,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLF",
+        "group": "S_3",
+        "group_order": 6,
+        "n_all_T_fixed_homs": 4,
+        "n_all_fp_free_homs": 4,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LFFF",
+        "group": "S_3",
+        "group_order": 6,
+        "n_all_T_fixed_homs": 6,
+        "n_all_fp_free_homs": 6,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLLLF",
+        "group": "S_3",
+        "group_order": 6,
+        "n_all_T_fixed_homs": 6,
+        "n_all_fp_free_homs": 6,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "F",
+        "group": "D_4",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 1,
+        "n_all_fp_free_homs": 1,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LF",
+        "group": "D_4",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 6,
+        "n_all_fp_free_homs": 6,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLF",
+        "group": "D_4",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 1,
+        "n_all_fp_free_homs": 1,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "FFF",
+        "group": "D_4",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 28,
+        "n_all_fp_free_homs": 28,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLF",
+        "group": "D_4",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 8,
+        "n_all_fp_free_homs": 8,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LFFF",
+        "group": "D_4",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 6,
+        "n_all_fp_free_homs": 6,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLLLF",
+        "group": "D_4",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 6,
+        "n_all_fp_free_homs": 6,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "F",
+        "group": "Q_8",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 1,
+        "n_all_fp_free_homs": 1,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LF",
+        "group": "Q_8",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 2,
+        "n_all_fp_free_homs": 2,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLF",
+        "group": "Q_8",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 1,
+        "n_all_fp_free_homs": 1,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "FFF",
+        "group": "Q_8",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 28,
+        "n_all_fp_free_homs": 4,
+        "n_nonabelian_T_fixed_homs": 24,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLF",
+        "group": "Q_8",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 8,
+        "n_all_fp_free_homs": 8,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LFFF",
+        "group": "Q_8",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 2,
+        "n_all_fp_free_homs": 2,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLLLF",
+        "group": "Q_8",
+        "group_order": 8,
+        "n_all_T_fixed_homs": 2,
+        "n_all_fp_free_homs": 2,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "F",
+        "group": "A_4",
+        "group_order": 12,
+        "n_all_T_fixed_homs": 1,
+        "n_all_fp_free_homs": 1,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LF",
+        "group": "A_4",
+        "group_order": 12,
+        "n_all_T_fixed_homs": 4,
+        "n_all_fp_free_homs": 4,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLF",
+        "group": "A_4",
+        "group_order": 12,
+        "n_all_T_fixed_homs": 9,
+        "n_all_fp_free_homs": 9,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "FFF",
+        "group": "A_4",
+        "group_order": 12,
+        "n_all_T_fixed_homs": 16,
+        "n_all_fp_free_homs": 16,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLF",
+        "group": "A_4",
+        "group_order": 12,
+        "n_all_T_fixed_homs": 4,
+        "n_all_fp_free_homs": 4,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LFFF",
+        "group": "A_4",
+        "group_order": 12,
+        "n_all_T_fixed_homs": 12,
+        "n_all_fp_free_homs": 12,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      },
+      {
+        "H_word": "LLLLLF",
+        "group": "A_4",
+        "group_order": 12,
+        "n_all_T_fixed_homs": 12,
+        "n_all_fp_free_homs": 12,
+        "n_nonabelian_T_fixed_homs": 0,
+        "n_nonabelian_fp_free_homs": 0
+      }
+    ],
+    "total_nonabelian_fp_free": 0
+  },
+  "part_1d_haar_diffs": {
+    "AdW3_U24": 1.5640590962270558e-15,
+    "T_LLF_minus1_U2": 2.220446049250313e-16,
+    "W3_U5": 6.473657049138938e-16
+  },
+  "score": "0 of 19"
+}
