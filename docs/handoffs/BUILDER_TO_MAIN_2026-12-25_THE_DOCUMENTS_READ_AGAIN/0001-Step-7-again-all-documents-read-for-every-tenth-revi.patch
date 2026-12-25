@@ -1,4 +1,4 @@
-From 1da6eba50e4a4484346106469ca4be88a39113b3 Mon Sep 17 00:00:00 2001
+From 25e8085f461683dc2c6e8ececd2caadbc6676ced Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 23:18:58 +0000
 Subject: [PATCH] Step 7 again: all documents read for every tenth review, by a
@@ -6,19 +6,21 @@ Subject: [PATCH] Step 7 again: all documents read for every tenth review, by a
  ruling of 2026-12-25)
 
 ---
- CHANGELOG.md                     |   9 ++
- PROGRESS_LOG.md                  |   7 ++
- docs/BANKING_PROTOCOL.md         |   3 +-
- docs/PRACTICES.md                |  15 +++
- docs/progress/REVIEWS.md         |   5 +
- docs/progress/REVIEW_TEMPLATE.md |   8 ++
- docs/views/CONTEXT_RECOVERY.md   |   2 +-
- docs/views/THE_SPINE.md          |   3 +-
- scripts/gates/gates.py           |  33 +++++-
- scripts/review/documents.py      | 170 +++++++++++++++++++++++++++++++
- tests/GATE_CONTROLS.json         |   1 +
- tests/test_documents_read.py     | 132 ++++++++++++++++++++++++
- 12 files changed, 381 insertions(+), 7 deletions(-)
+ CHANGELOG.md                       |   9 ++
+ PROGRESS_LOG.md                    |   7 ++
+ docs/BANKING_PROTOCOL.md           |   3 +-
+ docs/PRACTICES.md                  |  15 +++
+ docs/progress/DOCUMENT_READINGS.md |   9 ++
+ docs/progress/REVIEWS.md           |   5 +
+ docs/progress/REVIEW_TEMPLATE.md   |   8 ++
+ docs/views/CONTEXT_RECOVERY.md     |   2 +-
+ docs/views/THE_SPINE.md            |   3 +-
+ scripts/gates/gates.py             |  33 +++++-
+ scripts/review/documents.py        | 170 +++++++++++++++++++++++++++++
+ tests/GATE_CONTROLS.json           |   1 +
+ tests/test_documents_read.py       | 137 +++++++++++++++++++++++
+ 13 files changed, 395 insertions(+), 7 deletions(-)
+ create mode 100644 docs/progress/DOCUMENT_READINGS.md
  create mode 100644 scripts/review/documents.py
  create mode 100644 tests/test_documents_read.py
 
@@ -93,6 +95,21 @@ index c16417b3b..46d5188ce 100644
 +found, or it goes on saying ok of the last one that had the form.*
 +
 +**What it cannot see.** Whether a document was read, and whether the word it got is true.
+diff --git a/docs/progress/DOCUMENT_READINGS.md b/docs/progress/DOCUMENT_READINGS.md
+new file mode 100644
+index 000000000..fdf4c9dda
+--- /dev/null
++++ b/docs/progress/DOCUMENT_READINGS.md
+@@ -0,0 +1,9 @@
++# The documents read
++
++Every document of the repository's rooms, read by somebody who did not write it, for Review 100 and for every tenth review after it (step 7 of
++the protocol in `docs/progress/REVIEWS.md`; the author's ruling of 2026-12-25). The work list is `python3 scripts/review/documents.py`; `--form <n>`
++prints an empty reading. The gate `documents-read` holds the form, and does not let the next review in without the reading that is due.
++
++Each document gets one of four words: **current**; **mended**, and where; **owed**, what and by whom; **retired**, and to where.
++
++*No reading has been entered yet. The one for Review 100 is owed.*
 diff --git a/docs/progress/REVIEWS.md b/docs/progress/REVIEWS.md
 index ea8630003..e16bd7044 100644
 --- a/docs/progress/REVIEWS.md
@@ -425,10 +442,10 @@ index c107081e3..1d6762e6e 100644
   "seal-digests": "tests/test_gate_failing_paths.py::test_seal_digests_fails_on_a_digest_that_does_not_recompute",
 diff --git a/tests/test_documents_read.py b/tests/test_documents_read.py
 new file mode 100644
-index 000000000..2e6e3e199
+index 000000000..81260a279
 --- /dev/null
 +++ b/tests/test_documents_read.py
-@@ -0,0 +1,132 @@
+@@ -0,0 +1,137 @@
 +"""2026-12-25 (the author's ruling; register row P-885): the gate `documents-read` holds step 7 of the review's protocol, all documents read
 +room by room for Review 100 and every tenth after it, and old debts named at each review from 101 on; and `review-core` reads the review
 +entries under both forms of their heading."""
@@ -522,6 +539,11 @@ index 000000000..2e6e3e199
 +    assert "does not name the debt of CLAIMS.md, declared 2026-08-09" in said  # the young one is not asked for
 +    assert D.problems(record(REVIEWS + R101 % "\n- CLAIMS.md: still owed, by cc", _reading(100)), debts) == []
 +    assert D.problems(record(REVIEWS), debts) == []                            # nothing is asked of Review 100, entered before the rule
++
++
++def test_the_page_of_the_readings_is_there_and_its_own_words_are_no_reading():
++    text = (ROOT / D.READINGS).read_text(encoding="utf-8")
++    assert text.startswith("# The documents read") and D.reading_problems(text.split("\n## ")[0], 100)
 +
 +
 +def test_a_reading_is_due_for_every_tenth_review():
