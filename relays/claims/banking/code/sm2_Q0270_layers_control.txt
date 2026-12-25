@@ -1,0 +1,12 @@
+wake levels [3, 5, 6, 8, 10, 11]; levels 3..9 that are not among them: [4, 7, 9]
+|O|, |S_k| at k = 3..6: {3: (72, 18), 4: (648, 162), 5: (5832, 1458), 6: (52488, 13122)}; S_k is {1, 2} x (Z/3^(k-2))^2 and meets each V_4-class once: True; Phi's coefficients divisible by 3^(|alpha| - 1) to degree 7: True
+layers 3..7 of K_7 from 363 elements tried: [2, 2, 3, 7, 7]; |G_7| = 24 * 3^21 = 251048476872; cubing ranks {3: 2, 4: 2, 5: 3, 6: 7}
+dimensions: O_27 x Weil 3, 5: [78, 69, 69], [130, 115, 115]; index +6 on all nine (k, m) and the product law: False; three fixed points of C at k = 3..9 and |tr g| = sqrt 3 at m = 1..5: True; r = 0, 2 give {0: [78, 69, 69], 2: [78, 69, 69]}
+commutators vanish on O_27 x Weil 3, 5, 9 and O_81 x Weil 3: True; tr of W_6H^n on the three sectors, n = 1..4: {3: [[0.0, 0.0, 0.0], [264.0, 534.0, 462.0], [0.0, 0.0, 0.0], [4896.0, 7218.0, 6246.0]], 5: [[0.0, 0.0, 0.0], [864.0, 666.0, 666.0], [0.0, 0.0, 0.0], [16896.0, 7950.0, 7950.0]]}
+Golden, Silver: fixed points with tr J = 5, 18; both mixed derivatives below 1e-60 in the curved chart: True; Silver's linear one, d^2/(d xi d eta), is ln 2 (276 - 52 i): True; Golden's linear one: (0.0 + 0.0j)
+DECISIVE: K_k acts faithfully on S_k = {1, 2} x (Z/3^(k-2))^2 with the height as stated; wake levels 3, 5, 6, 8, 10, 11: True
+DECISIVE: d_3 .. d_7 = 2, 2, 3, 7, 7 by my own closure, |G_7| = 251048476872, cubing bijective from layer 3 to 4 and from 6 to 7: True
+DECISIVE: the bundles have index +6 on the nine (k, m), the product law, commuting walks, and index 0 on O_27 x Weil 5; +6 holds for every k >= 3 and m >= 1: False
+DECISIVE: the curved chart kills both mixed derivatives on Golden and Silver; Silver's linear one is ln 2 (276 - 52 i): True
+DECISIVE: by the card's definition the gaps in 3..9 are 4, 7 and 9: True
+RESULT: the checks do not reproduce: ['grid', 'r = 0, 2']
