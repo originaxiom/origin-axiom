@@ -5,7 +5,7 @@
  "commit": "5374cca4cf316c311b6737cafb04e442c599b11b",
  "card_path": "relays/claims/CLAIM_2026-12-24_agy_c111_q216_clifford_mackey_72dim_blocks_and_mod729_216core_construction.md",
  "title": "Explicit construction of the 216-point quotient Q_216 = O_243 / K_27, nine 72-dimensional Clifford-Mackey blocks B_{m, c_2} with canonical basis (K_p, L^12), active block B_{0, 1}^act with Y_a and C_sym, and the mod-729 [34992, 17280, 216] ",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "to banking after the peer's note"
+  },
+  {
+   "at": "2026-12-25T10:05:47Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "788ad06ab3cba8dbca894e7cda1cff11413a701ee353e4e4771a2ae813950a6f"
