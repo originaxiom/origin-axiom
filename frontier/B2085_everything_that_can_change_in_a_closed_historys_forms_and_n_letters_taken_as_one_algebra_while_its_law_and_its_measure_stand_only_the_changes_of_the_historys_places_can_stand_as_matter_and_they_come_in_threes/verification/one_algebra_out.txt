@@ -1,0 +1,5 @@
+a change is told by where the places and the letters go; it leaves d standing if the letters go to what d takes to nothing | True
+  and not if a letter goes to something else | True
+the measure of a change of f, and of its divergence times f, add up to nothing; and for a change of the places the divergence is d of the trace, up to a sign | True
+of the changes that stand (x_i to dx_i times letters, letters to letters) every one takes the places' changes into themselves, and two of these do nothing to one another | True
+all as stated

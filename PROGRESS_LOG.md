@@ -22807,3 +22807,19 @@ It asked a question that nobody had asked, in all this time. Suppose that everyt
 We should have asked that first. We ask it now, before anything more is computed, and two of us count without seeing each other's answer.
 
 0 of 19.
+
+## 2026-12-25 — Whatever comes, comes (S310f)
+
+**We asked for a list, and wanted nothing from it.** A history has places. Matter is written in letters. Take both as one thing with one law, and ask: what can change in it, so that the law does not notice?
+
+Two kinds of things can. One can move a place of the history. Or one can change a letter into other letters. And that is all.
+
+**Then the letters fall out.** Some of their changes are the forces; that was to be expected. But none of the changes of the letters can be matter. Not for five letters, and not for any other number of them, and not in any number of dimensions. The books do not balance. What is left is the moving of places, and there the books do balance, for five letters in four dimensions, and for five in no other.
+
+**And how many ways are there to move a place?** Three. A history has three directions: the first record, the second, and the tick. On three ticks one can even see it in the law. The law only takes differences, and it is the sum of three: the difference along the first record, along the second, and along the tick. Give each of the three a multiplier of its own, and it is a law again. The three multipliers are the three families of matter.
+
+So we may know why there are three of everything. It rests on one sentence, that matter is what can change while the law stands. Nobody has shown that. But we no longer write down a three.
+
+One of us made the whole list without seeing ours, and it is the same. Another one has found the one place where it could break, and now reads the mend.
+
+0 of 19.

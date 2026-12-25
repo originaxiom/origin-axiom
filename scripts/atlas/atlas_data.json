@@ -20204,6 +20204,21 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2085": {
+   "slug": "everything that can change in a closed historys forms and n letters taken as one algebra while its law and its measure stand only the changes of the historys places can stand as matter and they come in threes",
+   "motifs": [
+    "figure_eight",
+    "z3_generation",
+    "wrt_quantum"
+   ],
+   "refs": [
+    "B936"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 25,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B208": {
    "slug": "period congruence unification",
    "motifs": [

@@ -1,0 +1,22 @@
+N: the further dimensions up to 20 in which the odd changes stand, whole: the places' | the letters' | the letters', the measure kept | all together, the measure kept
+  3: none | none | none | none
+  4: [4, 8, 12, 16, 20] | none | none | none
+  5: [4] | none | none | none
+  6: [4, 8, 12, 16, 20] | none | none | none
+  7: [4, 8] | none | none | none
+  8: [4, 8, 12, 16, 20] | none | none | none
+  9: [4, 8, 12] | none | none | none
+the cube of the letters' odd changes, in units of one letter's: whole, the measure kept, and its pieces
+  3: -7, -8, [-1, -7]
+  4: -8, -8, [-1, -7, 0]
+  5: -16, -16, [-1, -6, -9]
+  6: -32, -32, [-1, -4, -27, 0]
+  7: -64, -64, [-1, -1, -51, -11]
+  8: -128, -128, [-1, 3, -75, -55, 0]
+  9: -256, -256, [-1, 8, -90, -160, -13]
+  10: -512, -512, [-1, 14, -84, -350, -91, 0]
+  11: -1024, -1024, [-1, 21, -42, -630, -357, -15]
+  12: -2048, -2048, [-1, 29, 54, -966, -1029, -135, 0]
+  13: -4096, -4096, [-1, 38, 225, -1260, -2415, -666, -17]
+five letters, four dimensions, the measure kept, a sort cut into pieces: greatest sets (1, 10, 5b of the places; 5b, 45, 15b of the letters), with their size: [((3, 3, 3), (0, 0, 0), 48), ((3, 2, 3), (1, 0, 0), 43)]
+all as stated

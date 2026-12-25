@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (159) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 791 arcs.**
+**POOL = declared-law (160) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 792 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -662,7 +662,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1825` | NEGATIVE | S | | THE NINE FROM ONE ADDRESS (THE FINAL ATTACK's Step B, P-495; sealed fa25925fc; NEGATIVE as sealed: NO SUPPORT): within the refined census's reach (266 lines of orders 1-1… |
 | `B1829` | PROVED | S | | GENESIS v1.61 (the owner's ruling on P-577, 2026-11-03, 'agreed' to the owner's own tiered-bar proposal as main assessed it): where the joint look count applies, level 1 … |
 
-## UNASSIGNED — needs an editorial call (180)
+## UNASSIGNED — needs an editorial call (181)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -692,6 +692,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2078` | PROVED | L | | IN SIX FURTHER DIMENSIONS THE RUN ITSELF CARRIES THE SPLIT, AND ONLY MULTIPLES OF THREE COPIES STAND (PROVED given what is put in; exact; data-free; the physics known sin… |
 | `B2081` | PROVED | L | | A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if … |
 | `B2084` | PROVED | L | | WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five… |
+| `B2085` | PROVED | L | | EVERYTHING THAT CAN CHANGE IN A CLOSED HISTORY'S FORMS AND N LETTERS TAKEN AS ONE ALGEBRA (PROVED; the thought the SM seat's; data-free): a change that leaves the law sta… |
 | `B875` | PROVED | V | | The solo seat's TRIALITY-TILING THEOREM verified on this seat's fully independent build, three legs in one reproducer: (1) skeleton at 30 digits -- kernels (46,46,46) at … |
 | `B1336` | NEGATIVE | V | | I-26'S UNTOUCHED HALF PAID, AND THE ANSWER IS ABELIAN OR NOTHING. The identification ledger records that naming the surviving gauge group -- the centralizer of rho(pi_1) … |
 | `B24` | NEGATIVE | S | | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived.… |

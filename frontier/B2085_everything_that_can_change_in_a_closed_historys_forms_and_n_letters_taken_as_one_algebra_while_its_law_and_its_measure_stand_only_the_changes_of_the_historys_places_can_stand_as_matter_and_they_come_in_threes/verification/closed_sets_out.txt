@@ -1,0 +1,32 @@
+the measure kept,    3 letters: whole copies of the even half, 0; other sets: none
+the measure kept,    4 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,    5 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,    6 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,    7 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,    8 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,    9 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   10 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   11 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((10, 's'), (10, 4, 4))]
+the measure kept,   12 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   13 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   14 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   15 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   21 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   31 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+the measure kept,   41 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+without the measure,  3 letters: whole copies of the even half, 0; other sets: none
+without the measure,  4 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((2, 't'), (2, 2, 2))]
+without the measure,  5 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((4, 't'), (4, 2, 2))]
+without the measure,  6 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+without the measure,  7 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((6, 't'), (6, 6, 6)), ((6, 't'), (4, 2, 2))]
+without the measure,  8 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+without the measure,  9 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((8, 't'), (4, 2, 2))]
+without the measure, 10 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+without the measure, 11 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((10, 's'), (10, 4, 4)), ((10, 't'), (4, 2, 2)), ((10, 's and t'), (10, 8, 2))]
+without the measure, 12 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+without the measure, 13 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((12, 't'), (4, 2, 2))]
+without the measure, 14 letters: whole copies of the even half, 0, 1, 2, 3; other sets: none
+without the measure, 15 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((14, 't'), (4, 2, 2))]
+without the measure, 21 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((20, 't'), (4, 2, 2))]
+without the measure, 31 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((30, 't'), (4, 2, 2))]
+without the measure, 41 letters: whole copies of the even half, 0, 1, 2, 3; other sets: [((40, 't'), (4, 2, 2))]

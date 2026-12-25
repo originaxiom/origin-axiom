@@ -1,0 +1,27 @@
+3 letters, without the measure: 24 changes of the letters. One place's 8 changes, started from a product of 0 ... 3 letters, fill [1, 8, 8, 8]; a change of the letters, started from 7 different ones, fills [24]
+   all together, three places: a change with a part that moves a letter fills 48 = 24 and 3 x 8; a product of two letters on a mixture of the three places fills 8
+3 letters, the measure kept: 17 changes of the letters. One place's 8 changes, started from a product of 0 ... 3 letters, fill [1, 7, 7, 8]; a change of the letters, started from 3 different ones, fills [17]
+   all together, three places: a change with a part that moves a letter fills 39 = 17 and 3 x 7 and the one product of all letters it had itself; a product of two letters on a mixture of the three places fills 7
+4 letters, without the measure: 64 changes of the letters. One place's 16 changes, started from a product of 0 ... 4 letters, fill [1, 16, 16, 16, 16]; a change of the letters, started from 9 different ones, fills [64]
+   all together, three places: a change with a part that moves a letter fills 112 = 64 and 3 x 16; a product of two letters on a mixture of the three places fills 16
+4 letters, the measure kept: 49 changes of the letters. One place's 16 changes, started from a product of 0 ... 4 letters, fill [1, 15, 15, 15, 16]; a change of the letters, started from 4 different ones, fills [49]
+   all together, three places: a change with a part that moves a letter fills 95 = 49 and 3 x 15 and the one product of all letters it had itself; a product of two letters on a mixture of the three places fills 15
+5 letters, without the measure: 160 changes of the letters. One place's 32 changes, started from a product of 0 ... 5 letters, fill [1, 32, 32, 32, 32, 32]; a change of the letters, started from 11 different ones, fills [160]
+   all together, three places: a change with a part that moves a letter fills 256 = 160 and 3 x 32; a product of two letters on a mixture of the three places fills 32
+   ordinary changes alone: an odd change, letter to 0 letters, no divergence, brings letter to 0: 5, letter to 2: 50, letter to 4: 25, place to 0: 3, place to 2: 30, place to 4: 15
+   ordinary changes alone: an odd change, place to 0 letters, brings place to 0: 1
+   ordinary changes alone: an odd change, letter to 2 letters, no divergence, brings letter to 2: 45, letter to 4: 25, place to 2: 30, place to 4: 15
+   ordinary changes alone: an odd change, letter to 2 letters, every letter times one thing, brings letter to 2: 5, letter to 4: 25, place to 2: 30, place to 4: 15
+   ordinary changes alone: an odd change, place to 2 letters, brings place to 2: 10, place to 4: 5
+   ordinary changes alone: an odd change, letter to 4 letters, no divergence, brings letter to 4: 15, place to 4: 15
+   ordinary changes alone: an odd change, letter to 4 letters, every letter times one thing, brings letter to 4: 10, place to 4: 15
+   ordinary changes alone: an odd change, place to 4 letters, brings place to 4: 5
+5 letters, the measure kept: 129 changes of the letters. One place's 32 changes, started from a product of 0 ... 5 letters, fill [1, 31, 31, 31, 31, 32]; a change of the letters, started from 5 different ones, fills [129]
+   all together, three places: a change with a part that moves a letter fills 223 = 129 and 3 x 31 and the one product of all letters it had itself; a product of two letters on a mixture of the three places fills 31
+   ordinary changes alone: an odd change, letter to 0 letters, no divergence, brings letter to 0: 5, letter to 2: 45, letter to 4: 15, place to 0: 3, place to 2: 30, place to 4: 15
+   ordinary changes alone: an odd change, place to 0 letters, brings place to 0: 1
+   ordinary changes alone: an odd change, letter to 2 letters, no divergence, brings letter to 2: 45, letter to 4: 15, place to 2: 30, place to 4: 15
+   ordinary changes alone: an odd change, place to 2 letters, brings place to 2: 10, place to 4: 5
+   ordinary changes alone: an odd change, letter to 4 letters, no divergence, brings letter to 4: 15, place to 4: 15
+   ordinary changes alone: an odd change, place to 4 letters, brings place to 4: 5
+all as stated

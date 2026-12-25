@@ -1,0 +1,7 @@
+the letters go to the even half: 80 states = 15 (22220, anomaly -9) + 45 (22110, anomaly -6) + 5 (11110, anomaly -1) + 10 (11100, anomaly -1) + 5 (10000, anomaly 1) | together -16
+   sets of pieces with no anomaly: [[5, 5], [10, 5]]
+   what the divergence sees: [10, 5], anomaly [-1, 1]; what keeps the measure: [(15, -9), (45, -6), (5, -1)] | sets of these with no anomaly: []
+the letters go to the odd half: 80 states = 40 (22210, anomaly -16) + 24 (21110, anomaly 0) + 5 (11110, anomaly -1) + 10 (11000, anomaly 1) + 1 (00000, anomaly 0) | together -16
+   sets of pieces with no anomaly: [[24], [1], [24, 1], [5, 10], [24, 5, 10], [5, 10, 1], [24, 5, 10, 1]]
+   what the divergence sees: [5, 10, 1], anomaly [-1, 1, 0]; what keeps the measure: [(40, -16), (24, 0)] | sets of these with no anomaly: [(1,)]
+a generation, the places' changes: anomaly 0

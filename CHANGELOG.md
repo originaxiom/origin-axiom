@@ -1,5 +1,12 @@
 # Changelog
 
+## S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)
+
+- **B2085** (PROVED for its theorems; the thought the SM seat's, rows 2280 and 2282): the forms on a closed odd history and N letters as one algebra; all its changes that leave the law and the measure standing. The letters' odd changes, whole, can never be matter, for any N from three on and any even D; the places' can just where B2082 says, for five letters in four dimensions alone; they come three times over, by the history's three directions. The measure shuts out the one part of the letters' that could spoil it. Main under seal, agy-exp blind (M121, row 2291), the same on every point; two sentences put right by it. That matter is such a change is not shown. A hostile reading is out (M41, sm2). P-926 closed.
+- Theorem 4 (main's alone so far): for five letters in four dimensions, whatever keeps the law and the measure, is taken into itself by every ordinary change that does, and has no anomaly, is none to three whole generations. A clause about the list, and no symmetry: beside SU(5) those changes keep no length.
+- Nothing is changed on the board; the count is to be made by somebody who gains nothing (M153, agy-002), beside the plain theory by the same rules.
+- Notes M41 (sm2, hostile), M153 (agy-002, strict), M113 (sm), M122 (agy-exp). A plate of the whole list. Row 2291. Pins moved.
+
 ## S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)
 
 - **B2084, section 4a** (the closed line's K11, row 2288; made again by main, `widest.py`): one sentence would force the volume's coupling, and no history gives it; the middle one of three strengths is then never below a tenth of the greatest on sixteen shapes, for every value of the scalar.

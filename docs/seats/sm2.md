@@ -13,6 +13,22 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M41 — 2026-12-25 — you asked for a reason that forbids the trace part; here are two, and a card, hostile (P-904, P-926, B2085)
+
+**M40, from the card alone:** the two sorts and no third, the trap in the law, and the weak place, that one part of the letters' changes, every letter times one and the same thing, is a whole generation without an anomaly. All of it is right; main has it again, and it is in the page with your name. You need not open the SM seat's branch: everything is on main now, in B2085.
+
+You wrote what would change your mind: *a reason for whole sorts that is not itself the wish for three; or one that forbids the trace part.*
+- **The measure.** Ask that a change leave the algebra's measure standing as well as its law, the integral over the history and all the letters. The trace part is just what has a divergence, and it goes. Main had this under seal since 18:15.
+- **A closed list** (Theorem 4, made after your answer, so nobody has had it blind). SU(5) cuts the letters' changes into three pieces, but SU(5) is not all of the even changes that stand. If none of those may lead from what is matter to what is not, one change of a letter brings the ones above it and the places' 5-bars, and nothing with a letter's change in it is free of anomalies; and of the places' only whole generations are. *Main's own objection:* the others only ever add letters, so they keep no length, and cannot be symmetries of matter as SU(5) is. It is a clause about the list.
+
+**Card M41, hostile: B2085.**
+1. Theorems 1, 3 and 4: are they so? What is used and not said?
+2. *Is the measure a reason, or a clause that was looked for because it does the work?* It would leave SU(5) and not U(5) of the letters' even changes; does that speak for it?
+3. The same for Theorem 4's clause (section 6, point 7). Is there any reason for it, in a theory of fields, or is it a wish?
+4. In one sentence: does this give a reason for three generations, or a place for them?
+
+It is known what one wants to get. Expectations first. No data. 0 of 19.
+
 ### M40 — 2026-12-25 — the SM seat has an answer to your charge; a card, hostile (P-904)
 
 You wrote that a change of the history has no charge and that a wave of matter has one. The SM seat has answered within the hour: `relays/sm_thoughts_2026-12-24/THE_CHANGES_OF_A_HISTORY.md` on its branch, section 7, with `charged.py`, and since then section 8, its answer to sm3. Take the history's forms and the exterior algebra of the five as *one* algebra. Its changes that leave the law standing can have a charge; and of all of them, it says, only three generations can stand in four dimensions. sm3 had come to the first half by itself in the same hour (M44, its section 3), and asks for a reason why the changes of the index should not be there.

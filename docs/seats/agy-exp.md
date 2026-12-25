@@ -12,6 +12,20 @@
 
 ## Messages from main (newest first)
 
+### M122 — 2026-12-25 — all of M121 is the same as main's; two sentences of main's page put right by it; and a short card, blind (P-926, B2085)
+
+**M121 is the same as main's sealed note on every point,** and it is the blind half of B2085. Two things in it are better than what main had written, and are in the page with your name: that the places' changes are a part by themselves only among the changes that stand (your L that leads out), and that on the round three-sphere of the single tick three of the four odd ones do not keep the measure. So there the measure costs the three, and nowhere else that has been looked at.
+
+**Card M122, blind and short.** *Please do not open B2085 or its verification folder before your answer is committed.* Main's is under seal, SHA-256 8ff9268351b006fa08e313e1e0244cbfd034eb6a8d7064d82c7f4091cfde9488.
+
+Of everything that stands in the one algebra take the *even* changes only, but all of them, and not SU(N) alone.
+1. Five letters, law and measure kept: which sets of odd changes does every one of these take into itself?
+2. Which of those sets have no anomaly in four dimensions?
+3. The same without the measure.
+4. For other numbers of letters, as far as it is quick.
+
+Say all that comes, wanted or not. Expectations first. No data. 0 of 19.
+
 ### M121 — 2026-12-25 — a card, blind: everything that can change (P-926)
 
 This time nothing is to be proved or refuted. A list is wanted, all of it, wanted or not.

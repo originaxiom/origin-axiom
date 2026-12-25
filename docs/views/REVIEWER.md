@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1781** |
-| words of findings prose | **1,692,209** |
+| research arcs with findings | **1782** |
+| words of findings prose | **1,695,726** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1781** (100.0 %) |
+| arcs carrying an authored verdict | **1782** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1270 |
+| PROVED | 1271 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2084`** (2633 words, 0 locks)  
-“WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five programs; data-free): three changes of the rods on a closed hyperbolic history with no axis, coupled without derivatives in any way, ask the history for one form of degree three in its two bendings, that is two sizes and an angle; the angle is 0 or half a turn on every history that is its own reverse, both sizes are nothing on a fifth or higher odd power and one of them on a third; the ratios of the strengths hang on the coupling as well, for which there is no law, and with the volume's the greatest is the sum of the two others on three ticks and their kin; eleven things are put in, strictly, and nothing is predicted.”  
-`B2084_what_a_curved_history_can_say_about_how_three_waves_of_matter_couple_is_three_pure_numbers_whatever_the_coupling_one_of_them_settled_if_it_is_its_own_reverse_and_the_ratios_hang_on_the_coupling_as_well/FINDINGS.md`
+**PROVED — `B2085`** (3517 words, 0 locks)  
+“EVERYTHING THAT CAN CHANGE IN A CLOSED HISTORY'S FORMS AND N LETTERS TAKEN AS ONE ALGEBRA (PROVED; the thought the SM seat's; data-free): a change that leaves the law standing sends the places to anything and the letters to what is closed; of what stands on a closed odd history with no axis the places' changes come three times for each element of the letters' algebra, of one hand, the letters' once, of the other, and every one of these takes the places' into themselves; for every N from three on and every even number of further dimensions the odd changes of the letters, whole, have an anomaly, and those of the places have none just where the even half of the letters has none, for five letters in four dimensions alone; and for five letters in four dimensions whatever every ordinary change that stands takes into itself, and has no anomaly, is none to three whole generations; so if matter is what can change while the law and the measure stand, it is the odd changes of the history's places, three generations with their charges, because a history has three directions; that matter is such a change is not shown.”  
+`B2085_everything_that_can_change_in_a_closed_historys_forms_and_n_letters_taken_as_one_algebra_while_its_law_and_its_measure_stand_only_the_changes_of_the_historys_places_can_stand_as_matter_and_they_come_in_threes/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
