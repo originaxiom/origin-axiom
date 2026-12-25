@@ -1,0 +1,2 @@
+angle 0 or half a turn   40 forms, returning directions beside the one along g: 216; largest over least strength above 10: 25 %, 30: 9 %, 100: 2 %; a form has one above 100 in 8 % of cases
+any angle                40 forms, returning directions beside the one along g: 232; largest over least strength above 10: 20 %, 30: 6 %, 100: 2 %; a form has one above 100 in 10 % of cases

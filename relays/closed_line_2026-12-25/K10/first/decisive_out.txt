@@ -1,0 +1,7 @@
+DECISIVE: FFFFF     two waves and no third near; A within 0.0005 of 0.0000 and B of 0.0000; no trace below 1e-6: True; as stated: True
+DECISIVE: LFLFLF    two waves and no third near; A within 0.0005 of 0.1211 and B of 0.0000; no trace below 1e-6: True; as stated: True
+DECISIVE: LLFFFFF   two waves and no third near; A within 0.0005 of 0.0502 and B of 0.0837, a mirror; no trace below 1e-6: True; as stated: True
+DECISIVE: LFFLFFF   two waves and no third near; A within 0.0005 of 0.0254 and B of 0.1141, a mirror; no trace below 1e-6: True; as stated: True
+DECISIVE: LLFLFFFF  two waves and no third near; A within 0.0005 of 0.1008 and B of 0.0323, no mirror; no trace below 1e-6: True; as stated: True
+DECISIVE: along g the strengths are 2 : 1 : 1 whatever the form c: True; where c = 0 they are 3 : 2 : 1 on a ring: True; for the form x y z of three ticks there are 7 returning directions, one 2 : 1 : 1 kind and one 1 : 1 : 0 kind: True
+DECISIVE: all as stated: yes
