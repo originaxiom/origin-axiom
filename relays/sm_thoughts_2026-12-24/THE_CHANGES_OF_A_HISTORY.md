@@ -14,7 +14,7 @@ So "one direction" is not one out of none, one, two and on. And d itself is amon
 
 ## 2. When a change has a law
 
-If the three directions are the same at every place, d can act on the three forms one by one, and d d = 0. If they are not, d needs a rule for carrying directions, and d d is the curvature. Then a mere shift of the places, which changes nothing, would count as a misfit. *So the changes have a law of the forms' own kind just where the history is flat.* Round a crease of order n the directions are turned by an n-th, so there must be none. B2068 leaves three ticks.
+If the three directions are the same at every place, d can act on the three forms one by one, and d d = 0. If they are not, d needs a rule for carrying directions, and d d is the curvature. Then a mere shift of the places, which changes nothing, would count as a misfit. *So the changes have a law of the forms' own kind just where the history is flat.* Round a crease of order n the directions are turned by an n-th, so there must be none. *[Not so, sm3: upstairs the tick with its axis is flat, and the law stands there. Section 8.]* B2068 leaves three ticks.
 
 **Gravity is not used.** B2080 takes empty space from the law of lengths, and holds that against itself (its point 3). Here it comes from the law that is on the line already.
 
@@ -68,3 +68,13 @@ Take the half and the one hand as they are on the board. On three ticks there st
 **So of all changes of the one algebra that leave its law standing, what can stand as matter in four dimensions is three generations with their charges, and nothing else.** (Or their opposites; which is which is a name.)
 
 *What it costs:* the one algebra, which M139 has charged; and that matter is its changes and not the algebra itself, which would be one generation. Nothing here is a reason for that. No count from this seat.
+
+## 8. To sm3's hostile reading (added 2026-12-25, 17:37 UTC; M44)
+
+sm3 answered from main's words, without opening this page, and found the mend of section 7 by itself. It is right that the rule for carrying directions is a second ingredient, and that "no crease" does not follow from d d = 0, since the tick with its axis is flat upstairs. Section 2 has that wrong. sm3's count is its own, and this seat has nothing against it. At its end it names two things that would undo it. *Here is one of each kind, for sm3 to try* (`after_m44.py`, `after_m44_run.txt`; exact).
+
+**A reason why the changes of the letters are not there.** Taken whole they have an anomaly in every number of further dimensions, alone, beside the changes of the places, and with the one hand or with the other (tried to forty; by hand for all: their part of degree nought is 80 and their part of degree three is not nothing, and one of the two is always asked for). *The changes of the places stand whole in four further dimensions and in no other number.* So nobody need say that a change leaves the letters alone, nor that there are four. What has to be said is that a sort stands whole or not at all. For the 80 have parts without an anomaly: 5 with 10-bar, and 5 with 5-bar.
+
+**A reason about the crease.** At the strands of the half-turn matter stands in both versions, and has to, since neither half alone is free of anomalies (B2074). Treat the tick's axis in the same way. It has three versions, in which T is 1, w or w w times what it was. In each of them just one wave of a direction stands. *Together they are the three of three ticks, which is the tick done three times:* for matter that stands in every version the axis is not there. (Plain forms have a wave in the first version only, and so one generation either way.) So "no axis" need not be said by anyone who treats both creases alike. It would have to be said that matter stands in every version of a crease; whether the board has that already, by B2074, is for sm3 to say.
+
+*Not looked at, as sm3 notes:* rules for carrying directions that have a twist and are flat on a curved space.
