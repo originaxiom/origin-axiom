@@ -1,0 +1,12 @@
+relations and commutators at N = 3, 5, 7, 9, 15, 27 and the eight primes: False; W_- = W_+^*: False; printed polynomials that match: 1 of 18; q = 1, 2 pair at [5, 13, 17]; tr = +i sqrt 3 at 3^1..3^6: True; dimensions at 15: [5, 6, 4]
+Jacobian cubic exact: True, similar to a symmetric matrix by diag(sqrt): True; double root only where s^3 = 27abc: True; 65 sorted triples to depth 7, degenerate only at (3, 3, 3): True; ray limit (6x + 4)/(x + 2) at x = 3, 6, 15: True
+the two maps in (u, v), the invariant form, and S^-1 (L^m R^m) S = (L^m R^m)^-1 for m = 1..5: True; F_L is R_tr and F_R is L_tr in (u, v), and not F_L = L_tr or F_R = R_tr: True
+Silver's shapes ['(1.0 + 1.0j)', '(0.5 + 0.5j)', '(-8.9456e-61 + 1.0j)', '(0.5 + 0.5j)'] in the order of RRLL, volume 4 Catalan: True; Bronze's trace is the quartic's largest root 54.0811808926, the quartic irreducible: True
+the five families (H, P, last k, distance of the step ratio from lambda, excess volume there): [('LLLLLLR', 'LR', 12, '7.53e-9', '1.571446264'), ('LLRRLLR', 'LR', 12, '2.47e-8', '2.359248291'), ('LLLRRRRLLLR', 'LR', 12, '5.65e-8', '4.299874303'), ('LLLR', 'LLRR', 9, '3.99e-9', '3.142918636'), ('LLLLRR', 'LLLRRR', 8, '1.35e-10', '4.510240908')]
+DECISIVE: the register's relations and commutators hold, W_- = W_+^*, and all 18 printed polynomials are the sectors' (to 1e-25): False
+DECISIVE: q = 1 and 2 pair at p = 5, 13, 17 and split at 3, 7, 11, 19, 23; at 3^k the trace is +i sqrt 3 and the index +2, for every k as |tr| = sqrt 3: True
+DECISIVE: the Jacobian cubic, its one degenerate triple (3, 3, 3) among 65, and the ray limit: True
+DECISIVE: the blow-up is exact; Silver's volume is 4 Catalan with the printed shapes; Bronze's trace has the printed irreducible quartic: True
+DECISIVE: in the coordinates (u, v) the card's formula F_L is its map R_tr and F_R its map L_tr; the labels are crossed: True
+DECISIVE: the five printed seeds lead to closed orbits with positive shapes (the seed itself in at most four steps), and the step ratios are within 1e-7 of lambda at k = 12, 12, 12, 9, 8: True
+RESULT: the checks do not reproduce: ['relations', 'W_- = W_+^*', '18 polynomials']
