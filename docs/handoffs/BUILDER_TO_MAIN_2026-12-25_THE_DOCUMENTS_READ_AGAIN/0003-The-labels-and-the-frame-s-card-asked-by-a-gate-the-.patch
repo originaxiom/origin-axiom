@@ -1,7 +1,7 @@
-From 6a39f013e2c5eccb5136eebaf64633560ac65917 Mon Sep 17 00:00:00 2001
+From 5bd2e5b211bca24ee8ecbaad7ebb69912c9bcd03 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 23:45:10 +0000
-Subject: [PATCH] The labels and the frame's card, asked by a gate (the
+Date: Fri, 25 Dec 2026 23:56:03 +0000
+Subject: [PATCH 3/3] The labels and the frame's card, asked by a gate (the
  author's ruling of 2026-10-29)
 
 ---
@@ -21,27 +21,27 @@ Subject: [PATCH] The labels and the frame's card, asked by a gate (the
  create mode 100644 tests/test_claim_labels.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 791b4830b..39b22bf1f 100644
+index 8bccf06c4..595841caf 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
  # Changelog
  
-+## S310j THE LABELS AND THE FRAME'S CARD, ASKED BY A GATE (P-407, P-885; the author's ruling of 2026-10-29) (2026-12-25)
++## S310k THE LABELS AND THE FRAME'S CARD, ASKED BY A GATE (P-407, P-885; the author's ruling of 2026-10-29) (2026-12-25)
 +
 +- **The gate `claim-labels`, the 66th** (`scripts/checks/claim_labels.py`): from B2089 on a verdict file says for each claim FORCED, ADMITTED, CHOSEN or FITTED (EXCLUDED or NOT FOUND for a negative, RECORD for a
 +  review, and OTHER with its reason where none of these fits), with its scope and its evidence; and whether the arc opens a frame, which then has its card, committed before the findings.
 +- By hand the ruling had been kept by 2 of the 89 arcs since B2000. The older arcs are not asked.
 +- `WORKING_RULES.md`, `docs/BANKING_PROTOCOL.md` and `docs/PRACTICES.md` say it. Test: `tests/test_claim_labels.py`.
 +
- ## S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
+ ## S310k THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
  
  - **`seal-immutable`** and four more seal gates looked for file names that no arc after B1841 (2026-11-06) has, and said ok of nothing. It reads `CARD.md`, `EXPECTATIONS*` and `verification/sealed/*` now. The
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 52c4695ea..0b66f8d70 100644
+index 737d2c503..2254455cf 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22907,3 +22907,10 @@
+@@ -22919,3 +22919,10 @@
  old one and reported every day that nothing had been touched.
  
  **What changed.** He watches the new drawer. We went through everything that was in it meanwhile: nothing had been changed in secret. And each guard says now what he last saw.
@@ -100,22 +100,22 @@ index 39a9e76df..d18a9a30b 100644
 +
 +**What it cannot see.** Whether a label is right, and an arc that opens a frame and says it does not. That is the hostile reader's.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index c85cf42c5..b0c615b98 100644
+index db08a5ab2..ff37d649e 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -164,6 +164,7 @@
+@@ -165,6 +165,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310j THE LABELS AND THE FRAME'S CARD, ASKED BY A GATE (P-407, P-885; the author's ruling of 2026-10-29) (2026-12-25)”
- - “S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
- - “S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
- - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
-@@ -171,7 +172,6 @@
++- “S310k THE LABELS AND THE FRAME'S CARD, ASKED BY A GATE (P-407, P-885; the author's ruling of 2026-10-29) (2026-12-25)”
+ - “S310k THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
+ - “S310k THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
+ - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
+@@ -172,7 +173,6 @@
+ - “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
  - “S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)”
  - “S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)”
- - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
--- “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
+-- “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
  
  ## The latest campaign line
  

@@ -1,13 +1,14 @@
-From 25e8085f461683dc2c6e8ececd2caadbc6676ced Mon Sep 17 00:00:00 2001
+From ddd04adbae74f5c7da186a43c57adbf2e33febbf Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 23:18:58 +0000
-Subject: [PATCH] Step 7 again: all documents read for every tenth review, by a
- gate; and review-core sees the reviews under both headings (the author's
+Date: Fri, 25 Dec 2026 23:55:48 +0000
+Subject: [PATCH 1/3] Step 7 again: all documents read for every tenth review,
+ by a gate; and review-core sees the reviews under both headings (the author's
  ruling of 2026-12-25)
 
 ---
  CHANGELOG.md                       |   9 ++
  PROGRESS_LOG.md                    |   7 ++
+ README.md                          |   2 +-
  docs/BANKING_PROTOCOL.md           |   3 +-
  docs/PRACTICES.md                  |  15 +++
  docs/progress/DOCUMENT_READINGS.md |   9 ++
@@ -19,19 +20,19 @@ Subject: [PATCH] Step 7 again: all documents read for every tenth review, by a
  scripts/review/documents.py        | 170 +++++++++++++++++++++++++++++
  tests/GATE_CONTROLS.json           |   1 +
  tests/test_documents_read.py       | 137 +++++++++++++++++++++++
- 13 files changed, 395 insertions(+), 7 deletions(-)
+ 14 files changed, 396 insertions(+), 8 deletions(-)
  create mode 100644 docs/progress/DOCUMENT_READINGS.md
  create mode 100644 scripts/review/documents.py
  create mode 100644 tests/test_documents_read.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 48ae4c74e..7aed047ee 100644
+index dea698b8e..6f32a01a7 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,14 @@
  # Changelog
  
-+## S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)
++## S310k THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)
 +
 +- **Step 7 of the reviews' protocol,** all documents read room by room, had stopped: no review after 57 shows a trace of it. It was in the protocol and not in the template, and no gate asked for it. By the
 +  author's ruling it is made for Review 100 and for every tenth review after it; from Review 101 each review names the declared debts older than two reviews.
@@ -40,15 +41,15 @@ index 48ae4c74e..7aed047ee 100644
 +- **`review-core`** looked for "# Review" and the entries stand under "## Review" since 2026-11-14: it had said ok of Reviews 82 to 100 and read Review 81. It reads both forms now; the nineteen are named.
 +- The template, the protocol, the banking protocol and `docs/PRACTICES.md` say it. Test: `tests/test_documents_read.py`.
 +
- ## S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)
+ ## S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)
  
- - **B2088** (PROVED for its list; the principle is the author's; main under seal, agy-exp blind, M124, row 2303): of the changes of the one algebra, if all that can stand does, one force, SU(5), three generations, and scalars, among them the 24 and the 5 that the plain theory puts in by hand. The principle needs a closed list. Strictly counted nothing is saved (agy-002, M155, row 2304). P-931 closed. A plate of the 184 states.
+ - **`docs/THE_ARGUMENT.md`:** structure, and how many numbers stay free: fifteen lines that are put in, with what goes if one is refused; what follows, with its arcs; the plain theory beside it; where it is weak; what could speak against it. Linked from the main goal, the path page and the index.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 4accdc063..d0941b5f8 100644
+index ea91a5072..bd9d762c1 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22893,3 +22893,10 @@
- **One thing has become firmer meanwhile, and by the hand of the one who had doubted it.** Why four dimensions? There were side doors: in six, in eight, if one lets one more kind of field in. One of us had opened the first of them this afternoon. Tonight that same one went to the two places where the question is really asked, and shut it, and then the others. Up to ten dimensions there is four, and nothing else.
+@@ -22905,3 +22905,10 @@
+ How many numbers are left free? Strange that nobody had asked. It has been counted now, under seal, in two languages, and the question has gone to somebody who cannot see the answer. The page has gone to the one who is best at breaking things.
  
  0 of 19.
 +
@@ -58,6 +59,19 @@ index 4accdc063..d0941b5f8 100644
 +from another. A watchman who was to look after the reviews had been reading the same old one for six weeks and saying that all was well.
 +
 +**What changed.** All pages are read now, and again at every tenth review. Without it the next review is not let in. The watchman can see the new ones.
+diff --git a/README.md b/README.md
+index be368511c..253faf1d1 100644
+--- a/README.md
++++ b/README.md
+@@ -24,7 +24,7 @@
+ | arcs with a verdict | 1785: 1273 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | points in the register | 933: 327 open (queued work, leads, and questions not yet decided), 606 closed |
+ | the last review | Review 100 (2026-12-25), anchor `90764171f` |
+-| the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
++| the last landing | 2026-12-25; its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+ 
+ ## Start here
 diff --git a/docs/BANKING_PROTOCOL.md b/docs/BANKING_PROTOCOL.md
 index 536f7721d..b79f92ea6 100644
 --- a/docs/BANKING_PROTOCOL.md
@@ -146,22 +160,22 @@ index 9b9836ff5..c6fad6051 100644
  
  - **Methodology delta** — a standing-rule proposal distilled from the
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 8249dc505..7d1931b1c 100644
+index ce026002f..42e9a8d2c 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -164,6 +164,7 @@
+@@ -165,6 +165,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
++- “S310k THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
+ - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
  - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
  - “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
- - “S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)”
-@@ -171,7 +172,6 @@
+@@ -172,7 +173,6 @@
+ - “S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)”
  - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
  - “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
- - “S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)”
--- “S310c WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES COUPLE (B2084; P-925) (2026-12-25)”
+-- “S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)”
  
  ## The latest campaign line
  
@@ -254,7 +268,7 @@ index e7fab0449..ae6f4db8e 100644
  
 diff --git a/scripts/review/documents.py b/scripts/review/documents.py
 new file mode 100644
-index 000000000..a83a3028c
+index 000000000..41294c108
 --- /dev/null
 +++ b/scripts/review/documents.py
 @@ -0,0 +1,170 @@
@@ -305,7 +319,7 @@ index 000000000..a83a3028c
 +    "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/TOOLBOX.md", "docs/COMPUTE_THE_PROGRAM.md",
 +               "docs/BANKING_PROTOCOL.md"),
 +    "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),
-+    "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/RECOGNITION.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_CLAIM.md", "ROADMAP.md",
++    "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/RECOGNITION.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md", "docs/THE_CLAIM.md", "ROADMAP.md",
 +                                        "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/CAMPAIGN_STATUS.md"),
 +    "logs": ("CHANGELOG.md", "PROGRESS_LOG.md"),
 +}

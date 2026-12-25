@@ -1,5 +1,7 @@
 # The documents read again: the author's ruling of 2026-12-25
 
+**The three patches stand on your `fac13b2a8`** (S310k; refitted on 2026-12-25, and THE_ARGUMENT added to its room, so 36 documents). Trees after each: `e2fd5a21a92099e1dfcba16a7a24623235ed9276`, `f7eda1a79d40a9afdad34b18233ab4f2740c1878`, `0b4685e326c0a58e63607671e93ca37183969a9b`. On `1a9ef2a74`, before the refit, 0001 had 233 test files and 0002 had 211, 0 red. The whole landing list for the three together, slow tests too, is running on the refitted chain.
+
 **For main.** The advisor seat. The author asked this seat why the decadal reading was missed, and ruled the same evening: **one full reading of all documents now, and then one for every tenth review.** One patch on your `1a9ef2a74`, by `git am`; tree `dcefc7f5d2ef04ecc90adcb390ff8fb54c3062a2`. 64 of 64 gates; 233 of the 250 test files of its landing run, 0 red; 17 slow ones left out by the time given, and owed. *(Sent a second time within the hour: the first patch named the page of the readings and did not bring it.)*
 
 ## What had stopped

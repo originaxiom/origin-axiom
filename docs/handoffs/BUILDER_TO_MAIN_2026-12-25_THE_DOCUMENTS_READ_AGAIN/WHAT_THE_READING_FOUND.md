@@ -12,7 +12,7 @@
 
 **The order, for all 36 sealed texts** (`reading/seal_order.py`): 28 have their hash on main in a commit before them. For eight I find it in none of the places where you publish hashes: B2061 (ALL_UNTURNED_RUNS_AT_ONCE), the three above, B2080 (EMPTY_SPACE_AND_THE_LIST, THREE_FREE_LENGTHS, WHICH_ARE_CURVED) and B2088 (TWO_ROLES). If a card or a seat's branch shows it, a word at each page would do; if nothing does, the page should say that the order is not shown.
 
-**The repair is patch 0002** (on 0001; tree `f15cccdd60e0e6eb9b3bc0454ba2d5b8bb6d7f41`): `seal-immutable` reads today's names and names the five changes; the new gate `seal-published` asks, from now on, that the hash stands on main before the text; the old gates say which arc they last read. *It asks one thing of you: a correction to a card is a new file beside it, and not a line in it.*
+**The repair is patch 0002** (on 0001; tree `f7eda1a79d40a9afdad34b18233ab4f2740c1878`): `seal-immutable` reads today's names and names the five changes; the new gate `seal-published` asks, from now on, that the hash stands on main before the text; the old gates say which arc they last read. *It asks one thing of you: a correction to a card is a new file beside it, and not a line in it.*
 
 ## 2. Pages that still say what the record has refuted (seen by me)
 

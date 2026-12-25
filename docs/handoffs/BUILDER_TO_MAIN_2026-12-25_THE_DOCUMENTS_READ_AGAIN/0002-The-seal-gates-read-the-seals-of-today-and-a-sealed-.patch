@@ -1,7 +1,7 @@
-From 334c6c37f37701e07a10dd72bd0568ad362f74eb Mon Sep 17 00:00:00 2001
+From 4a6b667eb17d430de7d5ff63fa009fa574a000bf Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 23:40:39 +0000
-Subject: [PATCH 2/2] The seal gates read the seals of today, and a sealed
+Date: Fri, 25 Dec 2026 23:55:55 +0000
+Subject: [PATCH 2/3] The seal gates read the seals of today, and a sealed
  text's hash stands on main before the text (from the reading of the
  documents)
 
@@ -18,13 +18,13 @@ Subject: [PATCH 2/2] The seal gates read the seals of today, and a sealed
  create mode 100644 tests/test_seals_of_today.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 7aed047ee..791b4830b 100644
+index 6f32a01a7..8bccf06c4 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
++## S310k THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
 +
 +- **`seal-immutable`** and four more seal gates looked for file names that no arc after B1841 (2026-11-06) has, and said ok of nothing. It reads `CARD.md`, `EXPECTATIONS*` and `verification/sealed/*` now. The
 +  history of the seven weeks was gone through: 134 sealed files, five of them changed, each by an addition or a correction that says so, and none in silence. The five are named in the gate.
@@ -32,14 +32,14 @@ index 7aed047ee..791b4830b 100644
 +- The older seal gates say in which arc the newest file they read is, so that a blind one shows.
 +- `docs/PRACTICES.md` has the rule. Test: `tests/test_seals_of_today.py`.
 +
- ## S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)
+ ## S310k THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)
  
  - **Step 7 of the reviews' protocol,** all documents read room by room, had stopped: no review after 57 shows a trace of it. It was in the protocol and not in the template, and no gate asked for it. By the
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index d0941b5f8..52c4695ea 100644
+index bd9d762c1..737d2c503 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22900,3 +22900,10 @@
+@@ -22912,3 +22912,10 @@
  from another. A watchman who was to look after the reviews had been reading the same old one for six weeks and saying that all was well.
  
  **What changed.** All pages are read now, and again at every tenth review. Without it the next review is not let in. The watchman can see the new ones.
@@ -70,22 +70,22 @@ index 46d5188ce..39a9e76df 100644
 +
 +**What it cannot see.** A hash put on main after the answer was known to its writer, and before the text. And a new name for a seal: so an old seal gate says in which arc its newest file is.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 7d1931b1c..c85cf42c5 100644
+index 42e9a8d2c..db08a5ab2 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -164,6 +164,7 @@
+@@ -165,6 +165,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310j THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
- - “S310j THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
++- “S310k THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
+ - “S310k THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
+ - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
  - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
- - “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
-@@ -171,7 +172,6 @@
+@@ -172,7 +173,6 @@
+ - “S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)”
  - “S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)”
  - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
- - “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
--- “S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)”
+-- “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
  
  ## The latest campaign line
  
