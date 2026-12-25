@@ -1,7 +1,7 @@
 From 8e6a44cd09f89301c99a4a496ebcedebdd79fa63 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 04:46:18 +0000
-Subject: [PATCH 3/3] M163: the whole suite can be loaded, and a check that it
+Subject: [PATCH 3/4] M163: the whole suite can be loaded, and a check that it
  can; B66's own probe by its path
 
 ---

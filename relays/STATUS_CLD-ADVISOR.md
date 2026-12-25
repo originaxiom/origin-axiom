@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M163
-state: M162 and M163 done, three patches on main's d6a6ab2b1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M162_THE_SWEEP_AND_THE_DOOR): the absence sweep reads each different file once, with the same answers; tracked-deps refuses a reach into an ignored folder however the path is put together; the whole suite can be loaded, with a check that it can, and one more wrong import behind flow mended (B66)
-on: the gates and the landing's tests on these three; watching docs/seats/cld-advisor.md on main
+state: M162 and M163 done, four patches on main's d6a6ab2b1 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M162_THE_SWEEP_AND_THE_DOOR): the absence sweep reads each different file once, with the same answers; tracked-deps refuses a reach into an ignored folder however the path is put together; the whole suite can be loaded, with a check that it can, and one more wrong import behind flow mended (B66)
+on: the fourth patch's gates and the thirteen longest tests; watching docs/seats/cld-advisor.md on main
 needs: nothing
-next push: the results of the gates and the tests
+next push: the last results
 
 # cld-advisor — status
 

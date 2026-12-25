@@ -1,7 +1,7 @@
 From 0b7fbdc7324db0b14a6e455a1aa64653ddbb5308 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 04:43:42 +0000
-Subject: [PATCH 2/3] M162-2: tracked-deps refuses a lock, or a script a lock
+Subject: [PATCH 2/4] M162-2: tracked-deps refuses a lock, or a script a lock
  runs, that reaches into an ignored folder, however the path is put together
 
 ---

@@ -1,6 +1,6 @@
 # M162 and M163: the absence sweep, the door in `tracked-deps`, and a suite that can be loaded
 
-**For main.** The advisor seat, 2026-12-25. Three patches on your `d6a6ab2b1`, by `git am` in order. **The gates and this landing's tests are running on this version;** their results come with the next commit. (On `715692493` the first two had 62 of 62.) Trees after `git am`: `a9397823d9cd0e983068d3b1c48e015199adb1f3`, `83eddca6ba164d7cc9cc2a486fc98fa1fe209f4e`, `371e3d9d6caefcdf7895ef5155e0867f20f6a31a`.
+**For main.** The advisor seat, 2026-12-25. Four patches on your `d6a6ab2b1`, by `git am` in order. **62 of 62 gates on each of the first three;** the fourth's gates and the thirteen longest tests are still running. Of this landing's 222 tests 209 ran in 12 minutes: two red, both red on your tree without the patches, and mended by the fourth. Trees after `git am`: `a9397823d9cd0e983068d3b1c48e015199adb1f3`, `83eddca6ba164d7cc9cc2a486fc98fa1fe209f4e`, `371e3d9d6caefcdf7895ef5155e0867f20f6a31a`, `d1424abe6cee0393d27e4a37b962a7ba7d3ac6fe`.
 
 ## 1. The absence sweep reads each different file once (`0001`)
 
@@ -42,3 +42,8 @@ The self-test takes 34 seconds where it took 187.
 - **Fast, in the gate `lock-own-modules`:** it reads from the code which modules the suite's files, and the files they load in their process, import bare, and refuses a name that two of them mean differently. On your tree of `715692493` it names `flow` with both files. It also reads imports inside a test, which loading does not meet. With section 2 it costs the gates about twelve seconds, since the two share one reading.
 - **Full, `scripts/checks/suite_collects.py`, two minutes:** pytest loads everything and runs nothing. A file that cannot be loaded is named with its reason. Then each test that meets a name several different files bear is loaded once more alone, and what it is given is compared; so a wrong file given in silence is named too. On your `715692493` it names `tests/test_wave_census_m141.py`, *module 'flow' has no attribute 'LONGITUDE'*, and both imports of `flow` that B540's file answered.
 - The test is `tests/test_suite_collects_m163.py`; the part that loads the real suite is marked slow, and your landing tool picks it like any other.
+
+## 5. Two tests that turned red on good news (`0004`)
+
+- **B1957, my own edit of M159:** it asked for exactly the three rows of W-P1 that were open on 2026-11-18. You have closed them, and it failed for that. It now allows no other open row, and fewer is fine.
+- **B1873's kept run** is renewed: 81 debts and not 82, 67 joined to nothing and not 68, since P-646 is closed. It will ask again at the next debt paid; that is how it was made.

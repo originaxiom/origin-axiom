@@ -1,0 +1,97 @@
+From 592e14a6021f48358f4d30f3fb577213a4aa7478 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 05:04:03 +0000
+Subject: [PATCH 4/4] Two tests that turned red on good news: B1957's three
+ rows are closed, B1873's kept run renewed
+
+---
+ CHANGELOG.md                                                | 5 +++++
+ PROGRESS_LOG.md                                             | 6 ++++++
+ docs/views/CONTEXT_RECOVERY.md                              | 2 +-
+ .../verification/read_checks_run.txt                        | 4 ++--
+ .../verification/test_b1957_checks.py                       | 4 +++-
+ 5 files changed, 17 insertions(+), 4 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 249af0cef..cb98d338e 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,10 @@
+ # Changelog
+ 
++## S309m TWO TESTS THAT TURNED RED ON GOOD NEWS (P-885) (2026-12-25)
++
++- **B1957's check of the web seat's rows** asked for exactly three rows left open on 2026-11-18; main has closed them since. It now allows no other.
++- **B1873's kept run** renewed: 81 debts on the map, 67 joined to nothing, one of each fewer since P-646 was closed.
++
+ ## S309l THE WHOLE SUITE CAN BE LOADED, AND A CHECK THAT IT CAN (P-885; main's M163) (2026-12-25)
+ 
+ - **`scripts/checks/suite_collects.py`:** pytest loads every test in one process, as `run_suite.sh` does, and runs none. A file that cannot be loaded is named; so is an import that is
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 4e5d5a145..df89a97dd 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22629,3 +22629,9 @@
+ 
+ **What changed.** There is now a check that opens all of them at once, and says who came when who was called. It found one more pair, where the wrong helper had come for years and had never been
+ asked to do anything.
++
++## 2026-12-25 — Two checks that did not expect good news (S309m)
++
++**What happened.** Two checks failed because something had been finished: three letters were answered, and one debt was paid. They had been told the old numbers.
++
++**What changed.** One now accepts that a list of open things may get shorter. The other was given the new number.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index d9bae4e3d..e578c2f63 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -160,6 +160,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S309m TWO TESTS THAT TURNED RED ON GOOD NEWS (P-885) (2026-12-25)”
+ - “S309l THE WHOLE SUITE CAN BE LOADED, AND A CHECK THAT IT CAN (P-885; main's M163) (2026-12-25)”
+ - “S309l A LOCK MAY NOT REACH INTO AN IGNORED FOLDER, HOWEVER THE PATH IS PUT TOGETHER (P-885; main's M162) (2026-12-25)”
+ - “S309l THE ABSENCE SWEEP READS EACH DIFFERENT FILE ONCE (P-885; main's M162) (2026-12-25)”
+@@ -167,7 +168,6 @@
+ - “S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)”
+ - “S309k FOURTEEN AND NOT THIRTEEN (B2071 READ HOSTILELY), A LAW THAT NEEDS NOTHING (B2072), AND THE QUEUE'S TESTS ON A SMALL RECORD (M161) (P-906, P-910, P-913, P-914, P-885) (2026-12-25)”
+ - “S309j MATTER IS THE FORMS ON A CLOSED HISTORY (B2071; P-913) (2026-12-25)”
+-- “S309i THE BUILDER'S M158 AND M159: THE LOCK OF GENESIS 1.70 (B2070), WHAT A LANDING RUNS, AND THE WEB SEAT'S 55 ROWS (P-885, P-890, P-876) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+index d66cdfa56..eb0e8035f 100644
+--- a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
++++ b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+@@ -1,4 +1,4 @@
+-1. debts on the map: 82; joined to a node by an edge: 14; joined to nothing: 68 (the read, one debt earlier: 79, 17, 62)
++1. debts on the map: 81; joined to a node by an edge: 14; joined to nothing: 67 (the read, one debt earlier: 79, 17, 62)
+ 2. packages the comparison does not wait on: [], holding 0 findings (the read, before the repair: six packages, 31 findings)
+    findings that bear on the repository as a whole: 34; every one is in a package upstream of the sealed card: True
+    the sealed card now waits on the suite and on the comparison's own instruments: True
+@@ -8,4 +8,4 @@
+ 5. the budget: 39 choices, 47 items by kind {'axiom': 9, 'identification': 7, 'bit': 9, 'discrete': 16, 'real': 5, 'ansatz': 1}; the charge premise at level five is typed {'bit': 1, 'discrete': 1}
+    routes: {'UNTOUCHED': 11, 'FORCING ARGUED': 2, 'PRESSED': 3, 'ONE CLAUSE SHORT': 3, 'BACK-EDGE NAMED': 6, 'ADMITTED': 4, 'DICTIONARY': 6, 'KEPT': 3, 'RIGID': 1}; an exit with no objection on the page: 9 (the read: 8, of which 5 are back-edges named and not built)
+ 6. the script the foundation cites for the live price exits 1: - VERDICT: the live figure '4 + 10 = 14' is not stated in the verdict doc; files under tests, scripts or the workflow that run it: 0
+-7. still not joined to the map, and registered: 68 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
++7. still not joined to the map, and registered: 67 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
+diff --git a/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py b/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py
+index 063f40d3f..8ba8a17ef 100644
+--- a/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py
++++ b/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py
+@@ -1410,7 +1410,9 @@
+     # CHANGED 2026-12-25 (the builder, main's M159): this holds what was mended on 2026-11-18, the rows up to that day; the seat
+     # has sent relays since, and a later row that is OPEN is no fault of that mend
+     open_own = [l for l in RL if _re.match(r"\| `CHAT1_TO_CC_", l) and " | OPEN | " in l and _re.search(r"\| OPEN \| (\d{4}-\d\d-\d\d) \|", l).group(1) <= "2026-11-18"]
+-    assert len(open_own) == 3 and all("W-P1" in l for l in open_own), [l[:80] for l in open_own]
++    # CHANGED 2026-12-25 again (the builder): it asked for exactly the three W-P1 rows that were left open that day. Main has read and
++    # closed them since (S309l), and the test turned red on that. None but those three may be open; fewer is better
++    assert len(open_own) <= 3 and all("W-P1" in l for l in open_own), [l[:80] for l in open_own]
+     cg = (V / "checks" / "companion_grounds.py").read_text(); assert "dated move" not in cg.replace("this read 'with a dated move'", "") and "undated" not in cg
+     p876 = next(l for l in (V.parents[2] / "docs" / "POINT_REGISTER.md").read_text().split("\n") if l.startswith("| P-876 |")); assert "the web seat's part of this point is closed" in p876
+ 
+-- 
+2.43.0
+
