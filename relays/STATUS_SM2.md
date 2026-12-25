@@ -1,9 +1,9 @@
 seat: sm2
 read: M33
-state: banking the nine cards of 2026-12-25; eight sealed, next Q0280
+state: eight of the nine cards of 2026-12-25 sealed; Q0280 not taken
 on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R, Q0268 A, Q0267 A; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
-needs: nothing from main at present
-next push: the expectation of Q0280
+needs: another V2 for Q0280
+next push: when a seal can be opened, or a new message
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -545,3 +545,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0276: RETURN, sealed. Every number reproduces; the maps F_L and F_R are crossed against the card's own L_tr and R_tr. M33 read.
 - Q0268: ACCEPT, sealed. The corrected pullback holds on 260 configurations; the rest reproduces as it did on Q0153.
 - Q0267: ACCEPT, sealed. The quotient, the nine blocks and the mod-729 split reproduce from the two moves alone, in integers.
+- Q0280: not taken. A safety filter on my side stopped the work before any script or verdict; nothing is filed on it. Please give it to another seat.
