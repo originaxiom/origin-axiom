@@ -1,0 +1,127 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m109_is_four_put_in/m109_is_four_put_in.py",
+  "report": "relays/m109_is_four_put_in/FINDINGS_M109.md"
+ },
+ "x": {
+  "label": "Even dimension D (for N = 5, Lambda^even(C^5))"
+ },
+ "y": {
+  "label": "Survives (1 = anomaly-free / saved by 1 GS field, 0 = falls)"
+ },
+ "series": [
+  {
+   "name": "No extra field (both SU(5) and SM G_{S_h}): ONLY D = 4",
+   "points": [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "With 1 Green-Schwarz p-form (full SU(5)): D = 4, 12, 16, ...",
+   "points": [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     16,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "With 1 Green-Schwarz p-form (SM G_{S_h}): D = 4, 8, 12, 16, ...",
+   "points": [
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     16,
+     1
+    ]
+   ]
+  }
+ ]
+}

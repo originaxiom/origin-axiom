@@ -1,0 +1,87 @@
+{
+ "format": "plate-data/1",
+ "source": {
+  "seat": "fam3-v1-high-02",
+  "script": "relays/m109_is_four_put_in/m109_is_four_put_in.py",
+  "report": "relays/m109_is_four_put_in/FINDINGS_M109.md"
+ },
+ "x": {
+  "label": "Number of things N (Lambda^even(C^N), gauged SU(N))"
+ },
+ "y": {
+  "label": "Number of anomaly-free even dimensions D <= 16"
+ },
+ "series": [
+  {
+   "name": "Odd N >= 3: exactly (N - 3)/2 dimensions (N=5 gives UNIQUE D=4!)",
+   "points": [
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     9,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "Even N and N=1: all D = 0 mod 4 (4 of 4 up to D=16)",
+   "points": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     10,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Max allowed D for odd N >= 3 (= 2N - 6; 0 for N=3)",
+   "points": [
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     12
+    ]
+   ]
+  }
+ ]
+}
