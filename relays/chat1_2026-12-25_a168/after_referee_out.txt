@@ -1,0 +1,5 @@
+places and directions turned apart: invariants of three vectors under turns 1 so of three changes 1
+places compared with directions, any changes: 15  alike in the two matters: 9
+   the same on diagonal changes: 5 4
+phases of the directions that add to nothing keep: [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+curved, C = 0, heaviest less the sum of the others, worst: {'real': '7.5e-16', 'one common phase': '8.6e-16', 'any': '6.5e-01'}
