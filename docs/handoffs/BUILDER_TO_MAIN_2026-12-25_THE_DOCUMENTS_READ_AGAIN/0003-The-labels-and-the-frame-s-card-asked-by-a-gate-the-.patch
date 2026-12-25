@@ -1,7 +1,7 @@
-From 63681a0518c8401e4276bb36c763e19e2a6c210d Mon Sep 17 00:00:00 2001
+From 6a39f013e2c5eccb5136eebaf64633560ac65917 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 23:45:10 +0000
-Subject: [PATCH 3/3] The labels and the frame's card, asked by a gate (the
+Subject: [PATCH] The labels and the frame's card, asked by a gate (the
  author's ruling of 2026-10-29)
 
 ---
@@ -9,19 +9,19 @@ Subject: [PATCH 3/3] The labels and the frame's card, asked by a gate (the
  PROGRESS_LOG.md                |   7 +++
  WORKING_RULES.md               |   3 +-
  docs/BANKING_PROTOCOL.md       |   3 +-
- docs/PRACTICES.md              |   9 +++
+ docs/PRACTICES.md              |  11 ++++
  docs/views/CONTEXT_RECOVERY.md |   2 +-
  docs/views/THE_SPINE.md        |   3 +-
- scripts/checks/claim_labels.py |  97 +++++++++++++++++++++++++++++++
+ scripts/checks/claim_labels.py |  99 +++++++++++++++++++++++++++++++
  scripts/gates/gates.py         |  18 +++++-
  tests/GATE_CONTROLS.json       |   1 +
- tests/test_claim_labels.py     | 102 +++++++++++++++++++++++++++++++++
- 11 files changed, 247 insertions(+), 5 deletions(-)
+ tests/test_claim_labels.py     | 105 +++++++++++++++++++++++++++++++++
+ 11 files changed, 254 insertions(+), 5 deletions(-)
  create mode 100644 scripts/checks/claim_labels.py
  create mode 100644 tests/test_claim_labels.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 791b4830b..7804cdb89 100644
+index 791b4830b..39b22bf1f 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
@@ -30,7 +30,7 @@ index 791b4830b..7804cdb89 100644
 +## S310j THE LABELS AND THE FRAME'S CARD, ASKED BY A GATE (P-407, P-885; the author's ruling of 2026-10-29) (2026-12-25)
 +
 +- **The gate `claim-labels`, the 66th** (`scripts/checks/claim_labels.py`): from B2089 on a verdict file says for each claim FORCED, ADMITTED, CHOSEN or FITTED (EXCLUDED or NOT FOUND for a negative, RECORD for a
-+  review), with its scope and its evidence; and whether the arc opens a frame, which then has its card, committed before the findings.
++  review, and OTHER with its reason where none of these fits), with its scope and its evidence; and whether the arc opens a frame, which then has its card, committed before the findings.
 +- By hand the ruling had been kept by 2 of the 89 arcs since B2000. The older arcs are not asked.
 +- `WORKING_RULES.md`, `docs/BANKING_PROTOCOL.md` and `docs/PRACTICES.md` say it. Test: `tests/test_claim_labels.py`.
 +
@@ -81,20 +81,22 @@ index b79f92ea6..1886b0ca0 100644
     an **auditor doing positive work** — `PROVED`, never `RETRACTED`. `RETRACTED` is reserved for an
     arc withdrawing **its own** headline (B818; caught two mislabels on 2026-08-08).
 diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
-index 39a9e76df..febca0193 100644
+index 39a9e76df..d18a9a30b 100644
 --- a/docs/PRACTICES.md
 +++ b/docs/PRACTICES.md
-@@ -1717,3 +1717,12 @@
+@@ -1717,3 +1717,14 @@
  before them; for the others the order is not shown.
  
  **What it cannot see.** A hash put on main after the answer was known to its writer, and before the text. And a new name for a seal: so an old seal gate says in which arc its newest file is.
 +
 +## Each claim says what it is, and a frame has its card first — GATED (`claim-labels`) (the author's ruling of 2026-10-29; by a gate since 2026-12-25; register rows P-407, P-885)
 +
-+**The rule.** A verdict file from B2089 on has `labels`: for each thing the arc says, FORCED, ADMITTED, CHOSEN or FITTED (for a negative EXCLUDED or NOT FOUND; for a review RECORD), of what, within which scope and
++**The rule.** A verdict file from B2089 on has `labels`: for each thing the arc says, FORCED, ADMITTED, CHOSEN or FITTED (for a negative EXCLUDED or NOT FOUND; for a review RECORD; where none fits OTHER, and why), of what, within which scope and
 +by which arc; FORCED says whether it holds for any comparable object or for this one. And it has `opens_frame`: an arc that opens a frame has a `CARD.md` with the five parts of the ruling, committed before its findings.
 +
 +**Why it is a gate.** The ruling stood as MANUAL. By a search on 2026-12-25 it was kept by 2 of the 89 arcs since B2000, and no arc on the closed histories names a frame's card.
++
++**It refuses silence, and not a new kind of result.** OTHER is accepted like the rest and is counted; a kind that comes back is put to the author for a word of its own.
 +
 +**What it cannot see.** Whether a label is right, and an arc that opens a frame and says it does not. That is the hostile reader's.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
@@ -140,16 +142,18 @@ index d2b89414c..3882e90f7 100644
  - — `test_landing_tests_m158.py`
 diff --git a/scripts/checks/claim_labels.py b/scripts/checks/claim_labels.py
 new file mode 100644
-index 000000000..4b22f8d00
+index 000000000..dd2da9ac9
 --- /dev/null
 +++ b/scripts/checks/claim_labels.py
-@@ -0,0 +1,97 @@
+@@ -0,0 +1,99 @@
 +"""The author's ruling of 2026-10-29 (WORKING_RULES, items 1 and 4; register rows P-407, P-885), asked of the verdict files from arc B%d on.
 +
 +`labels`: a list; each entry is one thing the arc says, with its label, its scope and its evidence:
 +    {"label": "FORCED", "of": "the number of copies", "scope": "within frame E", "by": "B2085", "for": "any comparable object"}
 +  FORCED (with `for`: "any comparable object" or "this object"), ADMITTED, CHOSEN, FITTED; for a negative EXCLUDED (by an argument) or
-+  NOT FOUND (a declared search's null); RECORD, alone, for a review or a process arc that says nothing about the object.
++  NOT FOUND (a declared search's null); RECORD for a review or a process arc that says nothing about the object.
++  OTHER, with `why`, where none of these fits: a value measured and not derived, a question left open, a conjecture. It is accepted like the rest and is
++  counted, so that a kind that comes back can be given its own word by the author. No arc is refused for being of a new kind; it is asked to say so.
 +`opens_frame`: true or false. An arc that opens a frame has a CARD.md with the five parts of the ruling, committed before its FINDINGS.md.
 +
 +    python3 scripts/checks/claim_labels.py          the count of labels over the arcs that carry them
@@ -163,7 +167,7 @@ index 000000000..4b22f8d00
 +ROOT = pathlib.Path(__file__).resolve().parents[2]
 +FROM = 2089
 +__doc__ = __doc__ % FROM
-+LABELS = ("FORCED", "ADMITTED", "CHOSEN", "FITTED", "EXCLUDED", "NOT FOUND", "RECORD")
++LABELS = ("FORCED", "ADMITTED", "CHOSEN", "FITTED", "EXCLUDED", "NOT FOUND", "RECORD", "OTHER")
 +FOR = ("any comparable object", "this object")
 +PARTS = {"the continuous configurations": r"continuous", "the discrete choices": r"discrete", "the outputs": r"outputs?",
 +         "the conditions": r"conditions?", "the null": r"null"}
@@ -184,13 +188,13 @@ index 000000000..4b22f8d00
 +        missing = [k for k in ("of", "scope", "by") if not str(x.get(k) or "").strip()]
 +        if missing:
 +            bad.append("%s: %s without %s" % (arc, name, ", ".join(missing)))
++        if name == "OTHER" and not str(x.get("why") or "").strip():
++            bad.append("%s: OTHER does not say why none of the labels fits (`why`)" % arc)
 +        if name == "FORCED" and x.get("for") not in FOR:
 +            bad.append("%s: FORCED does not say for what (`for`: %s)" % (arc, " or ".join(FOR)))
-+    if "RECORD" in names and len(names) > 1:
-+        bad.append("%s: RECORD stands beside another label" % arc)
 +    verdict = str(d.get("verdict", ""))
-+    if verdict.startswith("NEGATIVE") and not {"EXCLUDED", "NOT FOUND"} & set(names):
-+        bad.append("%s: a NEGATIVE says EXCLUDED or NOT FOUND" % arc)
++    if verdict.startswith("NEGATIVE") and not {"EXCLUDED", "NOT FOUND", "OTHER"} & set(names):
++        bad.append("%s: a NEGATIVE says EXCLUDED or NOT FOUND, or OTHER and why" % arc)
 +    return bad
 +
 +
@@ -298,10 +302,10 @@ index f85857355..64aa1e157 100644
   "lock-own-modules": "tests/test_lock_own_modules.py::test_the_gate_and_the_command_fail_on_it",
 diff --git a/tests/test_claim_labels.py b/tests/test_claim_labels.py
 new file mode 100644
-index 000000000..54c1f486a
+index 000000000..5da331070
 --- /dev/null
 +++ b/tests/test_claim_labels.py
-@@ -0,0 +1,102 @@
+@@ -0,0 +1,105 @@
 +"""The author's ruling of 2026-10-29, items 1 and 4, by the gate `claim-labels` (register rows P-407, P-885)."""
 +import importlib.util
 +import json
@@ -367,7 +371,7 @@ index 000000000..54c1f486a
 +    ([{k: v for k, v in GOOD.items() if k != "by"}], "PROVED", "FORCED without by"),
 +    ([{k: v for k, v in GOOD.items() if k != "for"}], "PROVED", "does not say for what"),
 +    ([GOOD], "NEGATIVE", "says EXCLUDED or NOT FOUND"),
-+    ([GOOD, {"label": "RECORD"}], "PROVED", "RECORD stands beside another label"),
++    ([{"label": "OTHER", "of": "x", "scope": "y", "by": "B1"}], "OPEN", "does not say why none of the labels fits"),
 +])
 +def test_what_a_label_must_have(labels, verdict, word):
 +    bad = C.label_problems(V(labels=labels, verdict=verdict))
@@ -375,7 +379,10 @@ index 000000000..54c1f486a
 +
 +
 +def test_what_passes():
-+    for labels, verdict in (([{"label": "RECORD"}], "PROVED"), ([{"label": "CHOSEN", "of": "x", "scope": "y", "by": "B1"}], "PROVED"),
++    """what fits no label is accepted when it says so, and a review may also say something about the object"""
++    other = {"label": "OTHER", "of": "a value", "scope": "one run", "by": "B1", "why": "measured to nine digits, not derived"}
++    for labels, verdict in (([other], "OPEN"), ([other], "NEGATIVE"), ([GOOD, {"label": "RECORD"}], "PROVED"),
++                            ([{"label": "RECORD"}], "PROVED"), ([{"label": "CHOSEN", "of": "x", "scope": "y", "by": "B1"}], "PROVED"),
 +                            ([{"label": "NOT FOUND", "of": "x", "scope": "y", "by": "B1"}], "NEGATIVE")):
 +        assert C.label_problems(V(labels=labels, verdict=verdict)) == []
 +
