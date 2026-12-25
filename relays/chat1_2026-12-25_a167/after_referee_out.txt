@@ -1,0 +1,9 @@
+trace 1: phases kept 1 [('0', '0')]
+trace 2: phases kept 2 [('0', '0'), ('1/2', '1/2')]
+trace 2: phases kept 2 [('0', '0'), ('1/2', '0')]
+trace 3: phases kept 3 [('0', '0'), ('1/3', '1/3'), ('2/3', '2/3')]
+trace 4: phases kept 4 [('0', '0'), ('1/2', '1/2'), ('1/4', '1/4'), ('3/4', '3/4')]
+sign on four, the four split two and two: parts of degree 0, 2, 4: 0 0 x1*x2*x3*x4 = c2(E) c2(E')
+determinant of the five under such phases: e e / e / e = 1; forces left: those that keep two, two and one
+the same split two and three of the fourth class: True
+a run acts on the torus of phases with determinant -1: it mirrors it
