@@ -9,7 +9,8 @@ told so.
 
 Asked which of A160's two meanings is his, the author took the first, with the second as a fallback:
 
-1. **The outcome is what every move leaves exactly as it is.** 2. Fallback: a mirror pair may count as one outcome.
+- **The outcome is what every move leaves exactly as it is.**
+- Fallback: a mirror pair may count as one outcome.
 
 The first replaces main's reading "one orbit of the whole" (P-774, consequence 2). It does not touch what he ruled
 there, that the whole agrees with itself.
