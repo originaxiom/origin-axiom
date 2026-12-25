@@ -35,9 +35,9 @@
  ],
  "sources": {
   "ledger": {
-   "commit": "a955b76bdf391f4aca9ab6db7f1752fc5f1a3bba",
+   "commit": "8fcede586f99bfad295a2795086c47ec5a55bce7",
    "file": "docs/HEARD_LEDGER.md",
-   "sha256": "dce663684126813620cf17c671b1d2847ef30614566a84c4379fa2e99f9a55d3"
+   "sha256": "459a8cebdeeba20f5194e8d6c7f30716675f7d826ec95cbc3efa9500221a1805"
   }
  },
  "title": "The heard ledger: its lines by wall reading",
