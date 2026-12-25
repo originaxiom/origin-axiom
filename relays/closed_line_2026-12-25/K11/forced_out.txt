@@ -1,0 +1,16 @@
+degree three: turned together 15 on any a, 5 on symmetric a; each by itself 1
+degree two:   turned together 3 on any a, 2 on symmetric a; each by itself 1
+the middle strength beside the greatest, the least over every value of the scalar (the three strengths there, the greatest as 1)
+  three ticks  real 0.500 (1 : 0.500 : 0.500)   complex 0.500 (1 : 0.500 : 0.500)
+  FFFFF        real 0.500 (1 : 0.500 : 0.500)   complex 0.250 (1 : 0.250 : 0.250)
+  LFLFLF       real 0.500 (1 : 0.500 : 0.500)   complex 0.474 (1 : 0.474 : 0.474)
+  LLFLFLF      real 0.411 (1 : 0.411 : 0.411)   complex 0.411 (1 : 0.411 : 0.411)
+  LLFFFFF      real 0.191 (1 : 0.191 : 0.191)   complex 0.191 (1 : 0.191 : 0.191)
+  LLLLFLFLF    real 0.314 (1 : 0.314 : 0.314)   complex 0.314 (1 : 0.314 : 0.314)
+  LFFLFFF      real 0.147 (1 : 0.147 : 0.147)   complex 0.131 (1 : 0.131 : 0.131)
+  LLFLLFLF     real 0.378 (1 : 0.378 : 0.378)   complex 0.377 (1 : 0.377 : 0.377)
+  LLFLFFFF     real 0.395 (1 : 0.395 : 0.395)   complex 0.395 (1 : 0.395 : 0.395)
+  FFFFFFF      real 0.500 (1 : 0.500 : 0.500)   complex 0.250 (1 : 0.250 : 0.250)
+  LFLFLFFF     real 0.426 (1 : 0.426 : 0.426)   complex 0.400 (1 : 0.400 : 0.400)
+  LFFFFFFF     real 0.302 (1 : 0.302 : 0.302)   complex 0.276 (1 : 0.276 : 0.276)
+DECISIVE: one coupling and one norm if place and direction are told apart, five and two if not; half on three ticks; on every shape bounded away from 0: yes

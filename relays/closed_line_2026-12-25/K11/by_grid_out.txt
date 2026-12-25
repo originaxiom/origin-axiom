@@ -1,0 +1,12 @@
+  three ticks  real 0.500   complex 0.500   within the grid of the search: yes
+  FFFFF        real 0.500   complex 0.250   within the grid of the search: yes
+  LFLFLF       real 0.500   complex 0.475   within the grid of the search: yes
+  LLFLFLF      real 0.411   complex 0.411   within the grid of the search: yes
+  LLFFFFF      real 0.193   complex 0.191   within the grid of the search: yes
+  LLLLFLFLF    real 0.315   complex 0.314   within the grid of the search: yes
+  LFFLFFF      real 0.148   complex 0.131   within the grid of the search: yes
+  LLFLLFLF     real 0.379   complex 0.377   within the grid of the search: yes
+  LLFLFFFF     real 0.397   complex 0.395   within the grid of the search: yes
+  FFFFFFF      real 0.500   complex 0.250   within the grid of the search: yes
+  LFLFLFFF     real 0.426   complex 0.401   within the grid of the search: yes
+  LFFFFFFF     real 0.302   complex 0.276   within the grid of the search: yes
