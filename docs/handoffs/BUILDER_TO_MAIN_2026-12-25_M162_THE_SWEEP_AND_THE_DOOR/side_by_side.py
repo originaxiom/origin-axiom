@@ -1,7 +1,7 @@
 """The absence sweep's old way and its new one, side by side, on every head this clone holds (main's M162, 2026-12-25).
 The old way is the script as it stood at 715692493, read from git; the new one is the script beside the repository's root.
 
-    python3 side_by_side.py ROOT > side_by_side_out.txt"""
+    python3 side_by_side.py ROOT > side_by_side_out.txt        # on a checkout nobody writes to: both ways read the working tree as well"""
 import hashlib
 import json
 import pathlib
@@ -26,6 +26,7 @@ old, new = load("old", OLD), load("new", (ROOT / "scripts" / "checks" / "absence
 TERMS = [("B1203_two_probes", 0), ('"553/64":mp.mpf(553)/64', 0), ("absence_sweep", 0), ("ZQX_no_such_word_9f2c", 0), ("golden", 0), ("Müller", 0),
          (r"B20[67][0-9]_", 1), (r"trace.{0,20}(one|1) *(mod|\(mod)", 1)]
 H = new.heads()
+old.heads = new.heads = lambda: list(H)                    # one list of heads for both: a push in the middle of the first run moved two of them
 trees = {s for _, s in H}
 files = [b for s in trees for b, _ in new._tree(s) if b]
 print("heads %d, different commits among them %d; files on them %d, different files %d" % (len(H), len(trees), sum(len(new._tree(s)) for _, s in H), len(set(files))))

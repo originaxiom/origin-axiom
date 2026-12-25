@@ -1,0 +1,10 @@
+heads 39, different commits among them 38; files on them 662949, different files 47503
+B1203_two_probes                           text  the reports are equal: True | hits in contents    310, in names   228 | sha256 of the report 74a1bf4ea239 = 74a1bf4ea239 | old   63.4 s, new  10.7 s
+"553/64":mp.mpf(553)/64                    text  the reports are equal: True | hits in contents     78, in names     0 | sha256 of the report fcfd8941ef5e = fcfd8941ef5e | old   53.5 s, new   9.0 s
+absence_sweep                              text  the reports are equal: True | hits in contents   1306, in names    38 | sha256 of the report a10962271b64 = a10962271b64 | old   50.9 s, new   9.1 s
+ZQX_no_such_word_9f2c                      text  the reports are equal: True | hits in contents      2, in names     0 | sha256 of the report a74a91dd68fe = a74a91dd68fe | old   51.9 s, new  10.2 s
+golden                                     text  the reports are equal: True | hits in contents 103223, in names  5766 | sha256 of the report 0c3affade933 = 0c3affade933 | old   54.6 s, new  11.8 s
+Müller                                     text  the reports are equal: True | hits in contents   2769, in names     0 | sha256 of the report d7e3c6de8094 = d7e3c6de8094 | old   59.3 s, new   9.9 s
+B20[67][0-9]_                              regex the reports are equal: True | hits in contents     15, in names   482 | sha256 of the report 8df052131c7a = 8df052131c7a | old  138.6 s, new  26.6 s
+trace.{0,20}(one|1) *(mod|\(mod)           regex the reports are equal: True | hits in contents    729, in names     0 | sha256 of the report bf18a17cfa11 = bf18a17cfa11 | old  158.9 s, new  30.9 s
+ALL EQUAL: True
