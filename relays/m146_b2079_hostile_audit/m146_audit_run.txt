@@ -1,0 +1,90 @@
+==============================================================================
+[M146-1] QUESTION 1: EXACT Aut(F_2) REVERSAL ON N & LETTER-COUNT AUDIT
+==============================================================================
+Exact Aut(F_2) checks PASSED:
+  - Bare sign-flip sig0(a)=a, sig0(b)=b^-1: sig0 L sig0 = Inn(a^-1) o L^-1 != L^-1
+  - Corrected lift sig1 = Inn(b) o sig0:    sig1 L sig1 = L^-1 (EXACT)
+                                            sig1 P sig1 = H o P (EXACT)
+  - Braid half-turn H = S^2:                H([a,b]) = [a,b], H^2 = Inn(l^-1) != id!
+  - Commutation with generators:            L H L^-1 = H,  P H P^-1 = H^-1 (INVERTS H!)
+  - Contrast (even #P): (H W_even^-1)^2 = Inn(l^-1) o W_even^-2 (NONZERO boundary twist!)
+  - Verified EXACT phi o W^2 o phi^-1 == W^-2 in Aut(F_2) on ALL 21/21 palindromic runs (adds <= 11).
+  - Verified letter-count & mod-2 transposition theorem on ALL 42 palindromes (adds <= 13), 906 distinct U U' splits.
+  - One-sided obstruction: phi o W o phi^-1 = H^{+-1} W^-1 != W^-1 in GL(2,Z) (since tr(W^-1) = -tr(W) != tr(W));
+    on N, phi T phi^-1 = H T != T (since H acts as -I on H_1(N) = (Z/tZ)^2, t >= 4), so phi does NOT preserve N/<T>.
+
+==============================================================================
+[M146-2] QUESTION 2: THIRD-SYMMETRY & EXHAUSTIVENESS AUDIT
+==============================================================================
+  - Exact GL(2,Z) normalizer check across all 152 runs (adds <= 13):
+    * W ~ -W^-1 (GL(2,Z)) <==> cyclic LP-palindrome: 0/152 mismatches.
+    * Proper powers with root != I (mod 2) all have order-3 mod-2 root (third-turn): 0 I-mod-2 powers.
+    => Fiber-preserving symmetries of N are STRICTLY exhausted by Theorem 1a and 1b.
+    => HOWEVER, B2079 does NOT rule out (i) non-fibered isometries of closed N = M_{W^2}(0,1)
+       (which move the filled core geodesic l = [a,b]) or (ii) non-isometric equal lengths.
+
+==============================================================================
+[M146-3] QUESTION 3: RIGOROUS CERTIFICATION OF SHORTEST PARITY LENGTHS
+==============================================================================
+
+  === Certified History: LFLFFFF ===
+    All-positive triangulation: 11 tets, min Im(z_i) = 0.251764 > 0
+    Krawczyk mpmath.iv proof (r=1e-45): max |K(X)-z0|/r = 2.103e-14 << 1 (CERTIFIED)
+    Certified 35-digit volume:  8.2609022661262268842327535568533718
+    Dirichlet ball proof:       outR=1.5002, inR=0.9498, L_cut=0.85, R_ball=3.8703, nodes=423
+      parity (0, 1): Re(l) = 0.651284185225193612282060581582, Im(l) = -4.38801002273244
+      parity (1, 0): Re(l) = 0.83346862889475345960376507706, Im(l) = 2.05662855643035
+      parity (1, 1): Re(l) = 0.651284185225193612282060581582, Im(l) = -4.38801002273244
+    Filled core geodesic l=[a,b] length: Re = 2.9519596866 (strictly > all 3 parity lengths? True)
+
+  === Certified History: LLFLLFLLF ===
+    All-positive triangulation: 13 tets, min Im(z_i) = 0.284996 > 0
+    Krawczyk mpmath.iv proof (r=1e-45): max |K(X)-z0|/r = 1.726e-14 << 1 (CERTIFIED)
+    Certified 35-digit volume:  9.1036081690162483233037495501039374
+    Dirichlet ball proof:       outR=1.5942, inR=0.9683, L_cut=0.56, R_ball=3.7684, nodes=327
+      parity (0, 1): Re(l) = 0.533736458221374086436695844852, Im(l) = 4.54144223197856
+      parity (1, 0): Re(l) = 0.533736458221374086436695844852, Im(l) = 4.54144223197856
+      parity (1, 1): Re(l) = 0.533736458221374086436695844852, Im(l) = 4.54144223197856
+    Independent R^(1,3) tiling length_spectrum_alt(max_len=0.56): EXACT MATCH (max diff = 5.55e-16)
+    Even-parity (0,0) below 0.56: Voronoi=False, alt=False
+    Filled core geodesic l=[a,b] length: Re = 3.4113615237 (strictly > all 3 parity lengths? True)
+
+  === Certified History: LLLFLFFFF ===
+    All-positive triangulation: 14 tets, min Im(z_i) = 0.063969 > 0
+    Krawczyk mpmath.iv proof (r=1e-45): max |K(X)-z0|/r = 8.232e-15 << 1 (CERTIFIED)
+    Certified 35-digit volume:  9.4648549317108119182395443865441963
+    Dirichlet ball proof:       outR=1.7980, inR=0.9706, L_cut=0.84, R_ball=4.4561, nodes=1275
+      parity (0, 0): Re(l) = 0.449865284241128309113546630975, Im(l) = -3.85006688282079
+      parity (0, 1): Re(l) = 0.773741934413550132411088104264, Im(l) = 1.93796436372301
+      parity (1, 0): Re(l) = 0.812039539185822605648247740444, Im(l) = 4.30890517144369
+      parity (1, 1): Re(l) = 0.224932642120564154556773315487, Im(l) = -1.2165592121794
+    Filled core geodesic l=[a,b] length: Re = 3.2642889392 (strictly > all 3 parity lengths? True)
+
+==============================================================================
+[M146-4] QUESTION 4: FULL CENSUS (47 vs 13), NON-CURVED OMISSION & TWISTED FORMS
+==============================================================================
+  - Exact counts (adds <= 11): total=47, tr%8==4: 13, tr%8==0: 34, neither: 26
+  - Cube rotation C(W)==I <==> tr%8==4 verified on ALL 152/152 runs (adds <= 13).
+  - Twisted forms (B2071 Sec 5): b_1(N_chi)=1 AND exact Fox T*|_{H^1(N;L_chi)} = -1 (so ind = +1)
+    verified to < 1e-12 on ALL 3 parities of ALL 47/47 runs (both tr%8==4 and tr%8==0)!
+  - Non-hyperbolic among 13 (tr%8==4): 4 -> [(3, 4, 'FFF'), (7, 12, 'FFFLLLL'), (11, 20, 'FFFLLLLLLLL'), (11, 36, 'FFLLLLFLLLL')]
+  - Non-hyperbolic among 34 (tr%8==0): 7 -> [(5, 8, 'FFFLL'), (7, 16, 'FFLLFLL'), (9, 16, 'FFFLLLLLL'), (9, 24, 'FFLLFLLLL'), (9, 24, 'FFLLLLFLL'), (11, 32, 'FFLLFLLLLLL'), (11, 32, 'FFLLLLLLFLL')]
+  - Non-hyperbolic among 26 (neither): 4 -> [(9, 24, 'FFLLFLLLL'), (9, 24, 'FFLLLLFLL'), (11, 32, 'FFLLFLLLLLL'), (11, 32, 'FFLLLLLLFLL')]
+  - Curved (hyperbolic) counts: 36/47 total (9/13 old + 27/34 new), 22/26 neither.
+  - OMITTED IN B2079 SEC. 3: FFFLLLLLL (= L L L L L L F F F, 9 adds, tr=16, tr%8==0, non-hyperbolic)!
+
+  === Verification of all 12 tabled histories in B2079 (Sec 2 & Sec 3) ===
+    OK: LLFLLFLLF    adds= 9 tr= 36 lvl= 325 vol=9.103608 (diff=1.7e-07)
+    OK: FFFFFFFFF    adds= 9 tr= 76 lvl=1445 vol=14.747406 (diff=1.3e-07)
+    OK: LLFFLFLFF    adds= 9 tr= 44 lvl= 485 vol=9.867177 (diff=2.8e-07)
+    OK: LFFLFFFFF    adds= 9 tr= 60 lvl= 901 vol=12.745984 (diff=3.6e-07)
+    OK: FFFFLLLFLLL  adds=11 tr= 68 lvl=1157 vol=10.911459 (diff=1.2e-07)
+    OK: FFLLFLFLFLL  adds=11 tr= 92 lvl=2117 vol=13.728123 (diff=4.6e-07)
+    OK: FFFFLFLFLFL  adds=11 tr=140 lvl=4901 vol=17.178330 (diff=4.3e-07)
+    OK: FFFLFLLLFLL  adds=11 tr= 84 lvl=1765 vol=13.371995 (diff=3.4e-07)
+    OK: FFFLLFLLLFL  adds=11 tr= 84 lvl=1765 vol=13.371995 (diff=3.4e-07)
+    OK: LFLFFFF      adds= 7 tr= 24 lvl= 145 vol=8.260902 (diff=2.7e-07)
+    OK: LLLFLFFFF    adds= 9 tr= 40 lvl= 401 vol=9.464855 (diff=6.8e-08)
+    OK: LLFLFLFFF    adds= 9 tr= 48 lvl= 577 vol=11.335849 (diff=5.0e-07)
+
+ALL M146 AUDIT CHECKS PASSED SUCCESSFULLY.
