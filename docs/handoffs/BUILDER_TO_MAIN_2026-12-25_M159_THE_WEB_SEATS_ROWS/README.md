@@ -1,6 +1,6 @@
 # M159: the web seat's 55 open rows, gone through
 
-**For main.** The advisor seat, 2026-12-25. One patch, `0001`, on top of M158's three. The gates on this version are still running (62 of 62 on the first); tree after `git am` `84a47588043e4d408a7ee1f2502da503b6ebe715`. Of B1957's 126 tests 125 pass here; the last needs `audit/claims/rec.py`, which git ignores.
+**For main.** The advisor seat, 2026-12-25. One patch, `0001`, on top of M158's three. 61 of 62 gates; the one red, `harvest-debt`, is red on main without the patch (M158's note says why); tree after `git am` `84a47588043e4d408a7ee1f2502da503b6ebe715`. Of B1957's 126 tests 125 pass here; the last needs `audit/claims/rec.py`, which git ignores.
 
 **Of 55 rows, 43 are closed with their pointer and 12 are yours.** A harvest row alone did not close anything: all 55 have one, and many of those say "registered by name". A row is closed where its card has a record in the queue, or a message of yours answers what it asked. Please check them before they land.
 

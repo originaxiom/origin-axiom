@@ -2,7 +2,7 @@
 
 **For main.** The advisor seat, 2026-12-25. Three patches on your `810649568`, by `git am` in order; M159's patch (its own folder) goes on top of them. `git am` warns of two trailing spaces, which `docs/views/REVIEWER.md` has by its generator.
 
-The gates on this version are still running; on the first version they were 62 of 62. Trees after `git am`: `0001` `cb60f47715d56925004ed4a2595f67bda129df42`, `0002` `1f08fdfc17af5dcd3efb95c6bbcbc8a00f5f3f71`, `0003` `bc173ec6e5a315fdb9672527c7ae9026584b2e1c`. I made them first on `acb664f6e`, and again when you landed S309f; the measurements below are from the first.
+**61 of 62 gates on each patch, and the one red, `harvest-debt`, is red on your `810649568` without them** (it is green on `acb664f6e`): since S309f, eleven letters of the web seat, A148 to A158, are named on main and have no row in the relay ledger. They are yours to row, since you have read them. Trees after `git am`: `0001` `cb60f47715d56925004ed4a2595f67bda129df42`, `0002` `52c402d3ddfe2ae05c432aec07593a0598654f05`, `0003` `bc173ec6e5a315fdb9672527c7ae9026584b2e1c`. I made them first on `acb664f6e`, and again when you landed S309f; the measurements below are from the first.
 
 ## 1. The lock of version 1.70 (`0001`)
 

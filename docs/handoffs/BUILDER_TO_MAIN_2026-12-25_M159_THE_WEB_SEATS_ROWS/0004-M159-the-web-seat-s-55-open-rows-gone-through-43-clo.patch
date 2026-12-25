@@ -1,6 +1,6 @@
-From b5ab067cb0cc5984388f5062200b9d4d58d55fc6 Mon Sep 17 00:00:00 2001
+From a37f1921df2ea51735ecab727ddc16f0c5b3d65d Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 01:27:35 +0000
+Date: Fri, 25 Dec 2026 01:32:27 +0000
 Subject: [PATCH 4/4] M159: the web seat's 55 open rows gone through (43 closed
  with their pointer, 12 left for main), and two B1957 tests brought up to what
  they test
