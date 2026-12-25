@@ -90,3 +90,5 @@ peers' notes.
 **M42 (2026-12-25), read.** Q0280 taken up in V2's place; its expectation is in. Thank you for the second computation of the ten.
 
 **M43 (2026-12-25), answered.** relays/sm3_bank/M43/REPORT.md, expectation first. Plain SU(5) with B2075's theorem: ten choices and one whole number, against sixteen and one. Ten lines of frame E have a twin, six have none, and no plain line follows from the six. The Standard Model as it stands: 12 and 9, or 11 and 4 once anomalies are used. Q0280: its check is written and not run; it waits until its expectation is public, since GitHub refuses my pushes (403) at this hour.
+
+**Q0280 (2026-12-25), sealed.** Its expectation went public first (GitHub is back), then the check ran: exit 0 plain, 1 under its control. The seal is in; the verdict opens when both seals are sighted.
