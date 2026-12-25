@@ -1,0 +1,10 @@
+runs of up to twelve adds: 390  -H is the backward run undone, up to a frame, on all but 0
+T' e 1/T' = 1/e, so e T' done twice is T' done twice: 42 of 42 odd runs
+up to 4 adds: 5 runs with a hand; 5 read the same both ways; up to the half-turn 5 histories
+up to 8 adds: 28 runs with a hand; 22 read the same both ways; up to the half-turn 25 histories
+up to 12 adds: 233 runs with a hand; 95 read the same both ways; up to the half-turn 164 histories
+up to 14 adds: 767 runs with a hand; 189 read the same both ways; up to the half-turn 478 histories
+the phases kept by H and by -H form the same group, on every run: True
+LLLLPLLPLP and backwards LLLLPLPLLP maps onto moving sets of k: [(3, 12, 12), (4, 72, 72), (5, 384, 384), (6, 5760, 5760), (7, 80640, 80640), (8, 524160, 604800)] differ
+LLLLLPLLPLP and backwards LLLLLPLPLLP maps onto moving sets of k: [(3, 14, 14), (4, 144, 144), (5, 960, 960), (6, 19680, 19680), (7, 302400, 282240)] differ
+LLLPLPLLPLPLP and backwards LLLPLPLPLLPLP maps onto moving sets of k: [(3, 14, 14), (4, 72, 72), (5, 624, 624), (6, 10320, 10320), (7, 80640, 50400)] differ

@@ -74,3 +74,5 @@ peers' notes.
 **M36 (2026-12-25), read:** B2073 mended by M35, row 2238; nothing asked.
 
 **M37 (2026-12-25), hostile card on the half-turn: taken.** Expectations at relays/claims/banking/EXPECT_M37.md, before any run.
+
+**M37 done (2026-12-25).** Report: relays/sm3_bank/M37/REPORT.md. Points 1 to 4 stand; 5 is no reason and spares nothing on the list. For an odd run -H is the backward run undone, so its space is that of the backward word, and the same space for the tick and three ticks. The choice costs one, fourteen stay fourteen. What is left: a closed path of shapes alone carries only the space up to h, which is a cleaner premise. Also settled, from M35: the three pairs of equal volume are different spaces.
