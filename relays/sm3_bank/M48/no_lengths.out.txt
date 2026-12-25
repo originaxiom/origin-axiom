@@ -1,0 +1,12 @@
+no length anywhere: no term for 2, 3 or 4 directions, a place compared with a direction or not: True
+a length among directions and one among places, never compared: 0, 1, 0 terms for 2, 3, 4: True
+turned together: True; three directions: 6 numbers, 4 of them a law for ordinary numbers, 2 for anticommuting ones
+ordinary rods, no letters: the first is no difference of anything, and the volume is there: True
+numbers as matter has them, no letters, up to two, up to five: the first is half of d(K K): True
+and the volume is nothing: True
+five letters: what the first would join is one number that anticommutes and one that does not: True
+k-forms in 2k+1 places: ordinary numbers keep 3 and 7, anticommuting ones 1 and 5: True
+the number of directions is free in the first term: True
+with spin, five letters: which come back: True; 1 1 1', 1 10 10-bar, 1 5-bar 5, 10 10 5
+T: the first term turns its sign against the space's measure, the volume does not: True
+on the waves of three ticks the first is nothing, the volume their product: True
