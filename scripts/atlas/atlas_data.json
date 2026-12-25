@@ -20196,7 +20196,8 @@
     "amphichiral_cp"
    ],
    "refs": [
-    "K10"
+    "K10",
+    "K11"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 8,

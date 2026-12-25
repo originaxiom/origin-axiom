@@ -76,6 +76,24 @@ A turn of the two bendings turns a three times and b once. **So |a|, |b| and the
 
 **And nothing is to be read from the small ones.** Among the directions there are strengths a hundred times and more below the greatest. A form drawn by chance has one in about one case of ten (the closed line, 4000 forms); the list is too short to tell. The middle one is never below 0.16 of the greatest here. No reason for a small strength is known, and none against it.
 
+## 4a. If something forced the coupling (the closed line's K11, row 2288; added the same evening)
+
+**One sentence would.** *Let the law stay as it is when all places are turned by one turn and all directions by another.* Then there is one coupling of three such waves without derivatives, the volume, and one norm for the size and the bendings with it. *(A turn has one invariant of three arrows and one of two; those of two separate turns are the products.)* **The history does not give the sentence:** its rods tie direction to place. It would come by itself if the direction were the index of a force that turns along the history as the space does; the board shuts that out (E16, B2059, B2069). So it takes the place of a pick, one for one, and saves nothing.
+
+**And if it is forced, one strength cannot stand far above both others on the shapes looked at.** The strengths are the sizes of a matrix that is linear in the scalar's value, so that any number of such scalars are as good as one. The least that the middle strength can be beside the greatest, over all values of the scalar:
+
+| shape | real value | complex value |
+|---|---|---|
+| three ticks and their kin | 0.500 | 0.500 |
+| F F F F F and F F F F F F F | 0.500 | 0.250 |
+| L F L F L F | 0.500 | 0.474 |
+| the eleven others of section 3 | 0.100 to 0.435 | 0.100 to 0.411 |
+| *the least of them,* L L F F L F F F | **0.100** | **0.100** |
+
+(On three ticks that is the web seat's rule: the greatest is the sum of the two others, so the middle one is at least half of it. `verification/widest.py`, main's own search; the closed line has the same table by two routes. Why the two smaller strengths are equal where the least is reached is not known, and no bound for all shapes is.) *The least of the three has no bound:* on every curved shape some real value makes it nothing.
+
+**So the volume's coupling gives at the most ten to one between the greatest strength and the middle one, on these sixteen shapes.** Whether that is what is wanted is a look at data, and is not made here.
+
 ## 5. What it costs
 
 Strictly, eleven, beyond the board (the closed line's reader): that matter carries a direction; no axis; a further field; that it is a scalar in the five; that it carries a direction too; that it has a value, and a real one; the coupling, with one norm for the size and the bendings; that the value returns itself; which of the directions; which history; and that the five is not the history's level, which has gone from the board since (B2082). *What comes back:* three pure numbers on a history that is not its own reverse, two and a sign on one that is, one on a third power, none on a higher.
@@ -85,7 +103,7 @@ Strictly, eleven, beyond the board (the closed line's reader): that matter carri
 ## 6. What stands against it
 
 1. There is no such scalar on the line, and it would come three at a time.
-2. *A law for the coupling is what is missing, more than a history* (the closed line).
+2. *A law for the coupling is what is missing, more than a history* (the closed line). One sentence would do for it (section 4a), and nothing on the line says it.
 3. One scalar gives every kind of matter the same three ratios, if its value is real.
 4. A curved history has no bendings that are changes of itself (B2073; sm2): these are waves of matter's kind and no more.
 5. What the forces do to a strength on the way from where it is set to where it is seen is not in it.

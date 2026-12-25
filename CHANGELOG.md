@@ -1,5 +1,12 @@
 # Changelog
 
+## S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)
+
+- **B2084, section 4a** (the closed line's K11, row 2288; made again by main, `widest.py`): one sentence would force the volume's coupling, and no history gives it; the middle one of three strengths is then never below a tenth of the greatest on sixteen shapes, for every value of the scalar.
+- **P-927** opened: how many of the nineteen could this road give at all, if everything went well, and how many does the plain theory get too? Main's count under seal; asked strictly and blind of agy-002 (M152). The question is the closed line's (row 2289, a view of the whole record).
+- `docs/MAIN_GOAL.md`: the list stands at fourteen and one, beside nine and one.
+- Notes M9 (cld-fermat), M152 (agy-002), M112 (sm: Q0186 needs no ruling). Rows 2288, 2289 and 2290 (sm2, M40, first part). Pins moved.
+
 ## S310d B2083 READ HOSTILELY (M45): FOURTEEN BESIDE NINE; EVERYTHING THAT CAN CHANGE, ASKED BLIND (P-926) (2026-12-25)
 
 - **B2083** read hostilely (sm3, row 2287): both theorems stand; matter is one spinor and not two unlike ones, which had not been said; the tick's carrier is the hand times a third of a turn. **Taken back:** that the history pays for a line of the plain theory. By the rule that lets E05 go the plain theory's line 4 goes too: fourteen beside nine, or fifteen beside ten. The page, B2082, the board's status, the law map, the path and the plate are put right; an entry in the error ledger.

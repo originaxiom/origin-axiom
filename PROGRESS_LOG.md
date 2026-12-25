@@ -22795,3 +22795,15 @@ What is left is not a saving but a difference. The textbook's matter has one han
 **Now something without an aim.** We take what a history is made of, and the five letters that matter is written in, as one thing with one law, and ask for the whole list of what can change in it while the law stands. We have chosen nothing. Whatever comes, comes.
 
 0 of 19.
+
+## 2026-12-25 — How high is the ceiling? (S310e)
+
+**One of us stopped and looked at the whole record,** all seventeen hundred pages of it. What it saw is short. What we can count, we get right. A count does not move when a thing is moved a little; that is why it is strong, and it is also why it can never tell how big a thing is. And each time we took away something that could be turned, it did not go away. It moved up a step, and waited for us there.
+
+**So it is not numbers that we lack. It is a law that would do something with them.**
+
+It asked a question that nobody had asked, in all this time. Suppose that everything goes well. How many of the nineteen could this road give us then, at the very best? And how many of those would the textbook have as well?
+
+We should have asked that first. We ask it now, before anything more is computed, and two of us count without seeing each other's answer.
+
+0 of 19.

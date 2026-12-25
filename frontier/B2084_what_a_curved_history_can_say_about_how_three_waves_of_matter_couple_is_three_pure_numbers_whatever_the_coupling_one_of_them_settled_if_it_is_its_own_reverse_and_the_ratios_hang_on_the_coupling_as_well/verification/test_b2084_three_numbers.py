@@ -44,3 +44,14 @@ def test_one_history_again():
     """L F L F L F made again if SnapPy is here: a third power, so b is nothing"""
     pytest.importorskip('snappy'); import the_volume_answers as va
     r = va.answer(va.Space('LFLFLF'), 11, 5, 7); assert abs(r['a'] - T['LFLFLF'][0]) < 1.5e-3 and r['b'] < 1e-3 and r['even'] < 1e-9
+def test_the_widest_spread():
+    """section 4a: at each v kept in the output the ratio is what is printed; the closed line's table (K11, two routes of its own) is the same; no v drawn at random does better; and with separate turns there is one coupling"""
+    import widest as w
+    L = [l.split(' | ') for l in (HERE/'widest_out.txt').read_text().splitlines()[1:]]; got = {}
+    for name, real, cplx in L:
+        run = name.strip(); C = w.forms(1/(3*6**.5), 0, 0) if run == 'three ticks' else w.forms(*T[run])
+        for k, (s, f) in enumerate(((real, float), (cplx, lambda z: complex(z.replace('i', 'j'))))): m, v = s.split(' at '); assert abs(w.ratio(C, np.array([f(z) for z in v.split()]))[0] - float(m)) < 2e-3; got[run, k] = float(m)
+        R = np.random.default_rng(1); assert min(w.ratio(C, R.normal(size=3) + 1j*R.normal(size=3))[0] for _ in range(400)) > got[run, 1] - 1e-4
+    line = {'three ticks': (.5, .5), 'FFFFF': (.5, .25), 'FFFFFFF': (.5, .25), 'LFLFLF': (.5, .474), 'LLFLFLF': (.411, .411), 'LLFLFFFF': (.395, .395), 'LLFLLFLF': (.378, .377), 'LFLFLFFF': (.426, .4), 'LLLLFLFLF': (.314, .314), 'LFFFFFFF': (.302, .276),
+            'LLFFFFF': (.191, .191), 'LFFLFFF': (.147, .131), 'LFLFFFF': (.435, .4), 'LLLFLFFFF': (.374, .374), 'LFLLFLLLF': (.295, .295), 'LLFFLFFF': (.1, .1)}
+    assert len(L) == 16 and all(abs(got[r, k] - v[k]) < 2e-3 for r, v in line.items() for k in (0, 1)) and min(got.values()) > .099

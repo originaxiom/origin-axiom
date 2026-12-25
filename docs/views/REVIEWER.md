@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1781** |
-| words of findings prose | **1,691,783** |
+| words of findings prose | **1,692,209** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1781** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2084`** (2207 words, 0 locks)  
+**PROVED — `B2084`** (2633 words, 0 locks)  
 “WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five programs; data-free): three changes of the rods on a closed hyperbolic history with no axis, coupled without derivatives in any way, ask the history for one form of degree three in its two bendings, that is two sizes and an angle; the angle is 0 or half a turn on every history that is its own reverse, both sizes are nothing on a fifth or higher odd power and one of them on a third; the ratios of the strengths hang on the coupling as well, for which there is no law, and with the volume's the greatest is the sum of the two others on three ticks and their kin; eleven things are put in, strictly, and nothing is predicted.”  
 `B2084_what_a_curved_history_can_say_about_how_three_waves_of_matter_couple_is_three_pure_numbers_whatever_the_coupling_one_of_them_settled_if_it_is_its_own_reverse_and_the_ratios_hang_on_the_coupling_as_well/FINDINGS.md`
 
