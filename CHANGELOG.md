@@ -1,5 +1,11 @@
 # Changelog
 
+## S310c WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES COUPLE (B2084; P-925) (2026-12-25)
+
+- **B2084** (PROVED for its two theorems, given two bendings; numbers in floating point): the web seat's A168, the closed line's K10 and main, each alone, their tables the same. Whatever the coupling without derivatives, a curved history adds three pure numbers, |a|, |b| and an angle; the angle is 0 or half a turn on a history that is its own reverse, and both sizes are nothing on a fifth and every higher odd power. Fifteen shapes. With the volume's coupling the greatest strength is the sum of the two others on three ticks and their kin; with another as natural it is not. Eleven things would be put in; nothing is predicted, nothing compared.
+- P-925 stays open for two questions: a reason for such a scalar, and a law for its coupling.
+- The error ledger: a price named to the author before anybody had counted it. Notes M8 (cld-fermat), M163 (the web seat).
+
 ## S310b THE ONE HAND FOLLOWS (B2083); THE LEVEL GOES OUT (M150); FOURTEEN AND ONE (P-904, P-920, P-924) (2026-12-25)
 
 - **B2083** (PROVED; main under seal, agy-exp M119 and agy-002 M150 blind, rows 2283, 2284): a field with its spin in all D + 3 directions, D even, can be carried over an odd history by the hand of the further dimensions and by nothing else; with the history's own spin beside it it is the matter of B2071, one wave of one hand on every closed odd history; what has a charge can have no mass of its own, and the neutral state can, in four dimensions. "One half of the forms, the hand by the parity" need not be put in. P-924 closed; a hostile reading is out (M45).

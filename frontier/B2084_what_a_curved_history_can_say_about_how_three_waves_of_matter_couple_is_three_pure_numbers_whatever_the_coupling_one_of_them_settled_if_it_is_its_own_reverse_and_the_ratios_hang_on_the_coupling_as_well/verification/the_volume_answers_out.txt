@@ -1,0 +1,48 @@
+FFFFF: volume 4.686034, 20 faces, radius 1.383
+  L = 14 | |a| 0.00002 | |b| 0.00001 | angle - | volume by the points 4.68603, singular values 1e-06 1e-06 2e-03 2e-03
+  L = 18 | |a| 0.00000 | |b| 0.00000 | angle - | volume by the points 4.68603, singular values 4e-08 5e-08 6e-04 6e-04
+LFLFLF: volume 5.333490, 36 faces, radius 1.384
+  L = 14 | |a| 0.12105 | |b| 0.00000 | angle - | volume by the points 5.33349, singular values 3e-06 3e-06 4e-03 4e-03
+  L = 18 | |a| 0.12106 | |b| 0.00000 | angle - | volume by the points 5.33349, singular values 3e-07 3e-07 3e-03 3e-03
+LLFLFLF: volume 6.312196, 42 faces, radius 1.492
+  L = 14 | |a| 0.10805 | |b| 0.02596 | angle 0.0005 of a circle | volume by the points 6.31220, singular values 1e-05 2e-05 3e-03 3e-03
+  L = 18 | |a| 0.10806 | |b| 0.02598 | angle 0.0001 of a circle | volume by the points 6.31220, singular values 9e-07 2e-06 2e-03 3e-03
+LLFFFFF: volume 6.608600, 50 faces, radius 1.709
+  L = 14 | |a| 0.05016 | |b| 0.08377 | angle 0.0001 of a circle | volume by the points 6.60859, singular values 8e-06 1e-05 2e-03 3e-03
+  L = 18 | |a| 0.05021 | |b| 0.08371 | angle 0.0000 of a circle | volume by the points 6.60859, singular values 8e-07 2e-06 2e-03 2e-03
+LLLLFLFLF: volume 6.911754, 54 faces, radius 2.000
+  L = 14 | |a| 0.09075 | |b| 0.05526 | angle 0.0017 of a circle | volume by the points 6.91185, singular values 2e-05 3e-05 1e-03 1e-03
+  L = 20 | |a| 0.09075 | |b| 0.05528 | angle 0.0001 of a circle | volume by the points 6.91185, singular values 9e-07 1e-06 1e-04 1e-04
+LFFLFFF: volume 7.433485, 48 faces, radius 1.343
+  L = 14 | |a| 0.02547 | |b| 0.11410 | angle 0.4999 of a circle | volume by the points 7.43348, singular values 1e-05 1e-05 2e-03 2e-03
+  L = 18 | |a| 0.02541 | |b| 0.11406 | angle 0.5000 of a circle | volume by the points 7.43348, singular values 9e-07 1e-06 2e-03 2e-03
+LLFLLFLF: volume 7.517690, 48 faces, radius 1.543
+  L = 14 | |a| 0.09286 | |b| 0.06011 | angle 0.4998 of a circle | volume by the points 7.51769, singular values 1e-05 2e-05 4e-04 7e-04
+  L = 18 | |a| 0.09287 | |b| 0.06007 | angle 0.5000 of a circle | volume by the points 7.51769, singular values 1e-06 2e-06 4e-04 7e-04
+LLFFLFFF: volume 7.962671, 50 faces, radius 1.451
+  L = 14 | |a| 0.03190 | |b| 0.12705 | angle 0.4043 of a circle | volume by the points 7.96267, singular values 2e-05 2e-05 3e-03 3e-03
+  L = 18 | |a| 0.03189 | |b| 0.12704 | angle 0.4043 of a circle | volume by the points 7.96267, singular values 1e-06 2e-06 2e-03 3e-03
+LFLLFLLLF: volume 8.002164, 50 faces, radius 1.515
+  L = 14 | |a| 0.08155 | |b| 0.08473 | angle 0.4330 of a circle | volume by the points 8.00216, singular values 1e-05 2e-05 3e-03 3e-03
+  L = 18 | |a| 0.08153 | |b| 0.08478 | angle 0.4328 of a circle | volume by the points 8.00216, singular values 2e-06 2e-06 2e-03 3e-03
+LFLFFFF: volume 8.260902, 52 faces, radius 1.500
+  L = 14 | |a| 0.08987 | |b| 0.03047 | angle 0.4996 of a circle | volume by the points 8.26090, singular values 1e-05 2e-05 3e-03 3e-03
+  L = 18 | |a| 0.08984 | |b| 0.03047 | angle 0.4999 of a circle | volume by the points 8.26090, singular values 2e-06 3e-06 2e-03 3e-03
+LLFLFFFF: volume 9.080799, 48 faces, radius 1.481
+  L = 14 | |a| 0.10074 | |b| 0.03227 | angle 0.2054 of a circle | volume by the points 9.08080, singular values 2e-05 3e-05 4e-03 4e-03
+  L = 18 | |a| 0.10080 | |b| 0.03220 | angle 0.2062 of a circle | volume by the points 9.08080, singular values 2e-06 3e-06 3e-03 3e-03
+FFFFLFLL: volume 9.080799, 48 faces, radius 1.481
+  L = 14 | |a| 0.10074 | |b| 0.03229 | angle 0.2059 of a circle | volume by the points 9.08080, singular values 2e-05 3e-05 4e-03 4e-03
+  L = 18 | |a| 0.10080 | |b| 0.03220 | angle 0.2062 of a circle | volume by the points 9.08080, singular values 2e-06 3e-06 3e-03 3e-03
+LLLFLFFFF: volume 9.464855, 52 faces, radius 1.570
+  L = 14 | |a| 0.10287 | |b| 0.03800 | angle 0.0967 of a circle | volume by the points 9.46486, singular values 2e-05 2e-05 2e-03 3e-03
+  L = 18 | |a| 0.10287 | |b| 0.03793 | angle 0.0973 of a circle | volume by the points 9.46486, singular values 3e-06 3e-06 2e-03 3e-03
+FFFFFFF: volume 9.882283, 58 faces, radius 1.412
+  L = 14 | |a| 0.00002 | |b| 0.00003 | angle - | volume by the points 9.88228, singular values 1e-05 1e-05 2e-03 3e-03
+  L = 18 | |a| 0.00001 | |b| 0.00001 | angle - | volume by the points 9.88228, singular values 1e-06 2e-06 2e-03 2e-03
+LFLFLFFF: volume 10.454666, 52 faces, radius 1.470
+  L = 14 | |a| 0.09213 | |b| 0.03570 | angle 0.4987 of a circle | volume by the points 10.45467, singular values 2e-05 4e-05 3e-03 4e-03
+  L = 18 | |a| 0.09223 | |b| 0.03560 | angle 0.4997 of a circle | volume by the points 10.45467, singular values 3e-06 4e-06 3e-03 3e-03
+LFFFFFFF: volume 11.404930, 58 faces, radius 1.545
+  L = 14 | |a| 0.04509 | |b| 0.04488 | angle 0.0006 of a circle | volume by the points 11.40493, singular values 3e-05 3e-05 3e-03 3e-03
+  L = 18 | |a| 0.04499 | |b| 0.04493 | angle 0.0000 of a circle | volume by the points 11.40493, singular values 4e-06 5e-06 3e-03 3e-03

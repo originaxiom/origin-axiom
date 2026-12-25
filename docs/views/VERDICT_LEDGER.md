@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1780 of 1780 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1781 of 1781 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1269)
+## PROVED (1270)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1281,6 +1281,7 @@
 | `B2081` | “A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if the commutator of two matrices has rank two or less every word in them has the trace of the word read backwards; on a closed odd history, with an axis or without, the loop round both records is 1 on as many places as there are net hands, and the rank of what is left is even; so a state that tells has four places more than hands, three places never tell, one hand needs five and three hands seven, and the bound is reached for every number of hands; and the three copies of matter are not the three places of one state of the records that tells a history from its reverse.” |  | 0 |
 | `B2082` | “COUNTED BY THE SAME RULES THE PLAIN THEORY PUTS IN TEN CHOICES AND ONE WHOLE NUMBER, AND THE CLOSED HISTORIES SIXTEEN AND ONE (PROVED for its two theorems; the counts by three who did not see each other's; data-free): of all whole numbers N, with a history or without, five is the only one for which matter that is the even half of the exterior algebra of N things, all of one hand, with SU(N) gauged and nothing else there, is free of anomalies in exactly one number of further dimensions, and it is four; the same for Spin(2N) and Spin(10); and the only one for which, in more than two dimensions, exactly one pair of a number of dimensions and a flat field along a closed odd history stands; ten lines of the board have a twin in plain SU(5) and six have none, and no line of the plain list follows from those six; the five need not be the history's own level.” |  | 0 |
 | `B2083` | “THAT ALL OF MATTER HAS ONE HAND NEED NOT BE PUT IN (PROVED; data-free): a motion that turns the three directions of a closed odd history over, and leaves D further ones, D even, can be carried on a spin of all D + 3 by one matrix only, up to a factor, the hand of the further dimensions; so a field with such a spin that carries the history's own spin besides is the forms on the history, even with the one hand and odd with the other, and has on every closed odd history, with any axis or none, exactly one wave, of one hand; a mass that pairs the field with its own bar turns its sign and is shut out, and only the state without a charge can pair with itself, in four further dimensions and in no other number up to eight; so three lines of the list of closed histories are said in two, and it stands at fourteen choices and one whole number beside the plain theory's ten and one.” |  | 0 |
+| `B2084` | “WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five programs; data-free): three changes of the rods on a closed hyperbolic history with no axis, coupled without derivatives in any way, ask the history for one form of degree three in its two bendings, that is two sizes and an angle; the angle is 0 or half a turn on every history that is its own reverse, both sizes are nothing on a fifth or higher odd power and one of them on a third; the ratios of the strengths hang on the coupling as well, for which there is no law, and with the volume's the greatest is the sum of the two others on three ticks and their kin; eleven things are put in, strictly, and nothing is predicted.” |  | 0 |
 
 ## NEGATIVE (392)
 

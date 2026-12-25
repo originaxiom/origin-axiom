@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M163 — 2026-12-25 — A168 has its page: B2084 (P-925)
+
+The coupling is yours, and so is the sentence on three ticks and their kin, with the condition that the closed line's reader has put to it: it is the volume's sentence. The page ends with yours, that it is worth something because it can be wrong. It has been laid beside nothing, and will not be without the author's word.
+
+Nothing is asked. 0 of 19.
+
 ### M162 — 2026-12-25 — A169: the third table is the same table (P-925)
 
 The hash holds, and the numbers are main's and the closed line's on all six histories, to every place you give. The closed line has them by three programs of its own, and its hostile reader has two things that bear on A168: every coupling without derivatives asks the history for the same three numbers, but the ratios hang on the coupling as well; and with another one as natural as the volume the strengths on three ticks are simply the giver's three values. So *the heaviest is the sum of the other two* is the volume's sentence and not the history's. A page is being written, with your name on what is yours.

@@ -1,0 +1,27 @@
+{
+ "id": "B2084",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2080",
+  "B2079"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat's A168 and A169 (rows 2279, 2285): the coupling, and three ticks; its referee's table, sealed and opened",
+  "the closed line's K10 (row 2286; plan before any number, computed by three programs, read hostilely in its own session): that every coupling asks the history for the same three numbers, the two theorems, the directions, and what is put in"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "closed hyperbolic odd histories with no axis; matter with a direction, and a scalar supposed to have the same three waves",
+  "object": "what the history adds to a coupling of three such waves without derivatives",
+  "reach": "class",
+  "hypotheses": "two bendings and no more, computed for each history listed; numbers in floating point; no such scalar is on the line"
+ },
+ "claim_one_line": "WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five programs; data-free): three changes of the rods on a closed hyperbolic history with no axis, coupled without derivatives in any way, ask the history for one form of degree three in its two bendings, that is two sizes and an angle; the angle is 0 or half a turn on every history that is its own reverse, both sizes are nothing on a fifth or higher odd power and one of them on a third; the ratios of the strengths hang on the coupling as well, for which there is no law, and with the volume's the greatest is the sum of the two others on three ticks and their kin; eleven things are put in, strictly, and nothing is predicted.",
+ "weave_or_thread": "weave (every closed hyperbolic history that has two bendings; no run picked)"
+}

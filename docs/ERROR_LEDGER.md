@@ -360,3 +360,5 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *Count the plain road first. A gain that the plain road has too is not ours.*
 - **What holds on a family, said of all (main's own, 2026-12-25; sm2's M38).** B2080 proves that on three ticks and their kin the three waves are the changes of the history's three free lengths, and said in its title that they are the ways in which *a* closed history can change. A curved one cannot change at all; its bendings are changes of something else.
   *A title is a theorem too. Say of whom.*
+- **A price named before anybody had counted it (main's own, 2026-12-25; the closed line's reader).** Main told the author of a first rule about masses, the greatest of three the sum of the others, and that it costs at least two more choices. An hour later it had been read hostilely: it is the coupling's rule and not the history's, and eleven things are put in, strictly.
+  *Say what a thing costs only when somebody who gains nothing has counted; until then say that it is not counted.*

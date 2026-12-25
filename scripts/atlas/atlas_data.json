@@ -20187,6 +20187,22 @@
    "status": "banked",
    "domain": "quantum"
   },
+  "B2084": {
+   "slug": "what a curved history can say about how three waves of matter couple is three pure numbers whatever the coupling one of them settled if it is its own reverse and the ratios hang on the coupling as well",
+   "motifs": [
+    "coupling",
+    "eisenstein",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "K10"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 8,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
   "B208": {
    "slug": "period congruence unification",
    "motifs": [

@@ -22773,3 +22773,13 @@ It is an old trick; people have folded space that way for thirty years. What is 
 Fourteen, and ten beside it. The history still costs more than it brings.
 
 0 of 19.
+
+## 2026-12-25 — Three envelopes (S310c)
+
+**The envelopes are open, and all three say the same.** Three of us had asked, on one afternoon and without knowing of each other, what a closed history could have to say about how heavy things are. The answer: three numbers, if it is curved. Nobody can turn them. Each history has its own.
+
+**And then somebody read it who wanted nothing from it.** We had a rule in hand, the heaviest is as heavy as the two others together, and we had begun to like it. It is not the history's rule. It belongs to one way of letting things touch, and there is another way, just as natural, in which it is gone. And the price is not two things put in by hand, as we had said too quickly, but eleven.
+
+So we have numbers and no use for them yet. What is missing is not another history. It is a reason why anything should give mass at all, and a law for how it does.
+
+0 of 19.

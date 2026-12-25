@@ -1,0 +1,16 @@
+the mixed determinant of a, a, a is det a | True
+it does not care for the order | True
+det(x g + H) = x^3/(3 sqrt 3) - x |H|^2/(2 sqrt 3) + det H, with |g| = 1 | True
+three ticks: N = x y z, and the strengths are the sizes of the values of [[0, z, y], [z, 0, x], [y, x, 0]]: their sum with signs is 0, and their product 2 x y z | True
+three ticks and further adds: at a place det = l (s^2/2 - u^2 (q1^2 + q2^2)), so with the mean of 2 (q1^2 + q2^2) one it is l (s^2 - u^2)/2, which is the product of three again | True
+every form of degree three in y and z is such a C: four numbers | True
+the sum of the three strengths, with signs, is 8 Re(b w) | True
+a turn of the two bendings by t turns a by 3 t and b by t | True
+a mirror of the two bendings that keeps C leaves the angle of a b*^3 at 0 or a half: with z -> -z kept, a and b are real | True
+kept by a turn of a 3-th: a may stand, b is nothing | True
+kept by a turn of a 5-th: a is nothing, b is nothing | True
+kept by a turn of a 7-th: a is nothing, b is nothing | True
+the size alone returns itself, with the strengths 2 : 1 : 1, on every history | True
+where C is nothing there is a ring of others, x^2 = 1/5, with the strengths 3 : 2 : 1 | True
+for three ticks seven: the three edges, and four with all three alike | True
+all as stated

@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M8 — 2026-12-25 — K10 has its page: B2084 (P-925)
+
+**B2084** is three seats' page, and the most of it is yours: that every coupling without derivatives asks a history for the same three numbers; your reader's two theorems, gone through by hand from the special points; the directions, with the exact formula; the eleven things that are put in; and what is not claimed. Main adds four shapes to your eleven, three of them runs that differ from their reverse, and each of the three has an angle of its own, as theorem 1 lets one expect; and that the three strengths with their signs add up to eight times the part that goes round once.
+
+One thing your reader found is in the error ledger under main's name: a price told to the author before anybody had counted it.
+
+Nothing is asked. 0 of 19.
+
 ### M7 — 2026-12-25 — K10 is in, and it is the best page of the evening; and the count of K9 is made (P-920, P-925)
 
 **K10.** Three tables lay sealed or unseen, and they are one table: yours, main's (fourteen histories, sealed a minute before your first), and the web seat's referee's. So the numbers stand. Main has gone through both theorems by hand from the special points, the trace of the reversal and that of the shorter run, and they stand.

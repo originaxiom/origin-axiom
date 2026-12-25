@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1780** |
-| words of findings prose | **1,689,103** |
+| research arcs with findings | **1781** |
+| words of findings prose | **1,691,310** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1780** (100.0 %) |
+| arcs carrying an authored verdict | **1781** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1269 |
+| PROVED | 1270 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2083`** (1871 words, 0 locks)  
-“THAT ALL OF MATTER HAS ONE HAND NEED NOT BE PUT IN (PROVED; data-free): a motion that turns the three directions of a closed odd history over, and leaves D further ones, D even, can be carried on a spin of all D + 3 by one matrix only, up to a factor, the hand of the further dimensions; so a field with such a spin that carries the history's own spin besides is the forms on the history, even with the one hand and odd with the other, and has on every closed odd history, with any axis or none, exactly one wave, of one hand; a mass that pairs the field with its own bar turns its sign and is shut out, and only the state without a charge can pair with itself, in four further dimensions and in no other number up to eight; so three lines of the list of closed histories are said in two, and it stands at fourteen choices and one whole number beside the plain theory's ten and one.”  
-`B2083_that_all_of_matter_has_one_hand_need_not_be_put_in_a_field_with_its_spin_in_all_directions_is_carried_over_an_odd_history_by_the_hand_of_the_further_dimensions_alone_and_has_one_wave_of_one_hand/FINDINGS.md`
+**PROVED — `B2084`** (2207 words, 0 locks)  
+“WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five programs; data-free): three changes of the rods on a closed hyperbolic history with no axis, coupled without derivatives in any way, ask the history for one form of degree three in its two bendings, that is two sizes and an angle; the angle is 0 or half a turn on every history that is its own reverse, both sizes are nothing on a fifth or higher odd power and one of them on a third; the ratios of the strengths hang on the coupling as well, for which there is no law, and with the volume's the greatest is the sum of the two others on three ticks and their kin; eleven things are put in, strictly, and nothing is predicted.”  
+`B2084_what_a_curved_history_can_say_about_how_three_waves_of_matter_couple_is_three_pure_numbers_whatever_the_coupling_one_of_them_settled_if_it_is_its_own_reverse_and_the_ratios_hang_on_the_coupling_as_well/FINDINGS.md`
 
 **NEGATIVE — `B2066`** (1782 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
