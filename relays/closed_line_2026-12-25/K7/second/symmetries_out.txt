@@ -1,0 +1,197 @@
+1. the identities on the letters:
+   d d = 1                                       True
+   d L d = L^-1                                  True
+   d P d = P h                                   True
+   h L = L h                                     True
+   P h P h = 1                                   True
+   h fixes a b a^-1 b^-1                         True
+   L fixes a b a^-1 b^-1 and P inverts it        True
+
+2. run by run
+== FFF
+   psi: a -> 3 letters, b -> 5 letters; psi is the identity on the classes modulo 2: True
+   a power: (F)^3; psi of F done 3 times is psi: True; it turns the cube by 1/3; on the classes: a -> b, b -> ab, ab -> a (a ring of three: True)
+      psi of F: a -> b, b -> ab
+   its own reverse: theta = t^-1 d, t the first 1 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> A, b -> abAA
+      on the classes: a -> a, b -> ab, ab -> b; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run)
+== LLLLFFF
+   psi: a -> 3 letters, b -> 17 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 5 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> A, b -> abAAAAAA
+      on the classes: a -> a, b -> ab, ab -> b; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run)
+== LLFLLFLLF
+   psi: a -> 13 letters, b -> 43 letters; psi is the identity on the classes modulo 2: True
+   a power: (LLF)^3; psi of LLF done 3 times is psi: True; it turns the cube by 1/3; on the classes: a -> b, b -> ab, ab -> a (a ring of three: True); character of rho after it: mirror; relators stay relators: True
+      psi of LLF: a -> b, b -> abbb
+   its own reverse: theta = t^-1 d, t the first 3 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> A, b -> abAAAA
+      on the classes: a -> a, b -> ab, ab -> b; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run); character of rho after it: same; relators stay relators: True
+== FFLFLFFLL
+   psi: a -> 37 letters, b -> 63 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 13 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> aaBaaBaaBaBaaBaaBaBaaBaaBaB, b -> baBaBaaBaaBaBaaBaaBaBaaBaaBaaBaBaaBaaBaBaaBaaBaB
+      on the classes: a -> a, b -> ab, ab -> b; determinant of its matrix +1, so it reverses the orientation of N (it reverses the run); character of rho after it: mirror; relators stay relators: True
+== LFFLFFFFF
+   psi: a -> 29 letters, b -> 79 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 7 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> bAAA, b -> abAAAbAAAbAAA
+      on the classes: a -> ab, b -> b, ab -> a; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run); character of rho after it: same; relators stay relators: True
+== FFFFFFFFF
+   psi: a -> 55 letters, b -> 89 letters; psi is the identity on the classes modulo 2: True
+   a power: (F)^9; psi of F done 9 times is psi: True; it turns the cube by 1/3; on the classes: a -> b, b -> ab, ab -> a (a ring of three: True); character of rho after it: mirror; relators stay relators: True
+      psi of F: a -> b, b -> ab
+   its own reverse: theta = t^-1 d, t the first 1 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> A, b -> abAA
+      on the classes: a -> a, b -> ab, ab -> b; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run); character of rho after it: same; relators stay relators: True
+== FFFLFLLLFLL
+   psi: a -> 71 letters, b -> 113 letters; psi is the identity on the classes modulo 2: True
+   not its own reverse (the reverse is the class of FFFLLFLLLFL)
+== FFFLLFLLLFL
+   psi: a -> 67 letters, b -> 105 letters; psi is the identity on the classes modulo 2: True
+   not its own reverse (the reverse is the class of FFFLFLLLFLL)
+== FFFFLLLFLLL
+   psi: a -> 59 letters, b -> 97 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 9 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> bAbAAbAA, b -> abAAbAAbAbAAbAA
+      on the classes: a -> ab, b -> b, ab -> a; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run); character of rho after it: same; relators stay relators: True
+== FFLLFLFLFLL
+   psi: a -> 75 letters, b -> 133 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 5 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> bAA, b -> abAAbAA
+      on the classes: a -> b, b -> a, ab -> ab; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run); character of rho after it: same; relators stay relators: True
+== FFFFLFLFLFL
+   psi: a -> 111 letters, b -> 181 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 9 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> bAbAAbAA, b -> abAAbAAbAbAAbAA
+      on the classes: a -> ab, b -> b, ab -> a; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run); character of rho after it: same; relators stay relators: True
+== FFFLLLLLLLL
+   psi: a -> 19 letters, b -> 29 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 7 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> aaBaB, b -> baBaBaaBaB
+      on the classes: a -> a, b -> ab, ab -> b; determinant of its matrix +1, so it reverses the orientation of N (it reverses the run)
+== FFLLLLFLLLL
+   psi: a -> 31 letters, b -> 57 letters; psi is the identity on the classes modulo 2: True
+   its own reverse: theta = t^-1 d, t the first 5 letters (L, P) of the run; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+      theta: a -> bAA, b -> abAAbAA
+      on the classes: a -> b, b -> a, ab -> ab; determinant of its matrix -1, so it keeps the orientation of N (it reverses the run)
+
+3. the two runs that are neither: F F F L F L L L F L L and its reverse F F F L L F L L L F L
+   theta = t^-1 d, t the first 7 letters (L, P) of F F F L L F L L L F L; exact checks: rev d psi d = h: True; rev = t psi_target t^-1: True; psi_target theta psi = k theta: True; k psi_target k = psi_target: True
+   it carries the relators of the first to those of the second, so it is an isomorphism of the two groups; on the classes: a -> a, b -> ab, ab -> b
+   character of the second holonomy after theta, against the first holonomy: mirror; the first relators stay relators: True
+   lengths of the first (a, b, ab): 0.503958 0.344569 1.400303; of the second: 0.503958 1.400303 0.344569
+   the first carried over by theta (class c of the first is class theta(c) of the second): a of the first = a of the second: 0.503958 against 0.503958, b of the first = ab of the second: 0.344569 against 0.344569, ab of the first = b of the second: 1.400303 against 1.400303
+   the two share one triple: True; the three lengths are all different: True
+
+4. the lengths against the symmetries (three_lengths.tsv)
+run	the three lengths (a, b, ab)	which are equal (to 1e-6)	what the symmetries found give
+FFF	not hyperbolic: no lengths	-	the run F turns the three classes in a ring; theta exchanges b and ab and keeps a
+LLLLFFF	not hyperbolic: no lengths	-	theta exchanges b and ab and keeps a
+LLFLLFLLF	0.533736 0.533736 0.533736	a = b, a = ab, b = ab	the run LLF turns the three classes in a ring; theta exchanges b and ab and keeps a
+FFLFLFFLL	0.264114 0.621884 0.621884	b = ab	theta exchanges b and ab and keeps a
+LFFLFFFFF	0.550048 1.386878 0.550048	a = ab	theta exchanges a and ab and keeps b
+FFFFFFFFF	1.096966 1.096966 1.096966	a = b, a = ab, b = ab	the run F turns the three classes in a ring; theta exchanges b and ab and keeps a
+FFFLFLLLFLL	0.503958 0.344569 1.400303	none	no symmetry from the run's shape
+FFFLLFLLLFL	0.503958 1.400303 0.344569	none	no symmetry from the run's shape
+FFFFLLLFLLL	0.259123 0.748978 0.259123	a = ab	theta exchanges a and ab and keeps b
+FFLLFLFLFLL	0.383811 0.383811 1.620544	a = b	theta exchanges a and b and keeps ab
+FFFFLFLFLFL	0.731285 0.948822 0.731285	a = ab	theta exchanges a and ab and keeps b
+FFFLLLLLLLL	not hyperbolic: no lengths	-	theta exchanges b and ab and keeps a
+FFLLLLFLLLL	not hyperbolic: no lengths	-	theta exchanges a and b and keeps ab
+
+5. the names under rotation. The classes a, b, ab are named by the representative of the run. For the rotation that
+   starts k letters (L, F) later, psi' = t psi t^-1 with t the automorphism of the letters passed (exact check below), and
+   the class c of the run is the class t(c) of the rotation.
+run	rotation	psi' t = t psi	a, b, ab of the run are named	least lengths of the rotation (a, b, ab)
+LLFLLFLLF	LLFLLFLLF	True	a, b, ab	0.533736 0.533736 0.533736
+LLFLLFLLF	LFLLFLLFL	True	a, ab, b	0.533736 0.533736 0.533736
+LLFLLFLLF	FLLFLLFLL	True	a, b, ab	0.533736 0.533736 0.533736
+LLFLLFLLF	LLFLLFLLF	True	b, ab, a	0.533736 0.533736 0.533736
+LLFLLFLLF	LFLLFLLFL	True	ab, b, a	0.533736 0.533736 0.533736
+LLFLLFLLF	FLLFLLFLL	True	b, ab, a	0.533736 0.533736 0.533736
+LLFLLFLLF	LLFLLFLLF	True	ab, a, b	0.533736 0.533736 0.533736
+LLFLLFLLF	LFLLFLLFL	True	b, a, ab	0.533736 0.533736 0.533736
+LLFLLFLLF	FLLFLLFLL	True	ab, a, b	0.533736 0.533736 0.533736
+FFLFLFFLL	FFLFLFFLL	True	a, b, ab	0.264114 0.621884 0.621884
+FFLFLFFLL	FLFLFFLLF	True	b, ab, a	0.621884 0.264114 0.621884
+FFLFLFFLL	LFLFFLLFF	True	ab, a, b	0.621884 0.621884 0.264114
+FFLFLFFLL	FLFFLLFFL	True	b, a, ab	0.621884 0.264114 0.621884
+FFLFLFFLL	LFFLLFFLF	True	ab, b, a	0.621884 0.621884 0.264114
+FFLFLFFLL	FFLLFFLFL	True	b, ab, a	0.621884 0.264114 0.621884
+FFLFLFFLL	FLLFFLFLF	True	ab, a, b	0.621884 0.621884 0.264114
+FFLFLFFLL	LLFFLFLFF	True	a, b, ab	0.264114 0.621884 0.621884
+FFLFLFFLL	LFFLFLFFL	True	a, ab, b	0.264114 0.621884 0.621884
+LFFLFFFFF	LFFLFFFFF	True	a, b, ab	0.550048 1.386878 0.550048
+LFFLFFFFF	FFLFFFFFL	True	a, ab, b	0.550048 0.550048 1.386878
+LFFLFFFFF	FLFFFFFLF	True	b, a, ab	1.386878 0.550048 0.550048
+LFFLFFFFF	LFFFFFLFF	True	ab, b, a	0.550048 1.386878 0.550048
+LFFLFFFFF	FFFFFLFFL	True	b, ab, a	0.550048 0.550048 1.386878
+LFFLFFFFF	FFFFLFFLF	True	ab, a, b	1.386878 0.550048 0.550048
+LFFLFFFFF	FFFLFFLFF	True	a, b, ab	0.550048 1.386878 0.550048
+LFFLFFFFF	FFLFFLFFF	True	b, ab, a	0.550048 0.550048 1.386878
+LFFLFFFFF	FLFFLFFFF	True	ab, a, b	1.386878 0.550048 0.550048
+FFFFFFFFF	FFFFFFFFF	True	a, b, ab	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	b, ab, a	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	ab, a, b	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	a, b, ab	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	b, ab, a	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	ab, a, b	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	a, b, ab	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	b, ab, a	1.096966 1.096966 1.096966
+FFFFFFFFF	FFFFFFFFF	True	ab, a, b	1.096966 1.096966 1.096966
+FFFLFLLLFLL	FFFLFLLLFLL	True	a, b, ab	0.503958 0.344569 1.400303
+FFFLFLLLFLL	FFLFLLLFLLF	True	b, ab, a	1.400303 0.503958 0.344569
+FFFLFLLLFLL	FLFLLLFLLFF	True	ab, a, b	0.344569 1.400303 0.503958
+FFFLFLLLFLL	LFLLLFLLFFF	True	a, b, ab	0.503958 0.344569 1.400303
+FFFLFLLLFLL	FLLLFLLFFFL	True	a, ab, b	0.503958 1.400303 0.344569
+FFFLFLLLFLL	LLLFLLFFFLF	True	b, a, ab	0.344569 0.503958 1.400303
+FFFLFLLLFLL	LLFLLFFFLFL	True	ab, a, b	0.344569 1.400303 0.503958
+FFFLFLLLFLL	LFLLFFFLFLL	True	b, a, ab	0.344569 0.503958 1.400303
+FFFLFLLLFLL	FLLFFFLFLLL	True	ab, a, b	0.344569 1.400303 0.503958
+FFFLFLLLFLL	LLFFFLFLLLF	True	a, b, ab	0.503958 0.344569 1.400303
+FFFLFLLLFLL	LFFFLFLLLFL	True	a, ab, b	0.503958 1.400303 0.344569
+FFFLLFLLLFL	FFFLLFLLLFL	True	a, b, ab	0.503958 1.400303 0.344569
+FFFLLFLLLFL	FFLLFLLLFLF	True	b, ab, a	0.344569 0.503958 1.400303
+FFFLLFLLLFL	FLLFLLLFLFF	True	ab, a, b	1.400303 0.344569 0.503958
+FFFLLFLLLFL	LLFLLLFLFFF	True	a, b, ab	0.503958 1.400303 0.344569
+FFFLLFLLLFL	LFLLLFLFFFL	True	a, ab, b	0.503958 0.344569 1.400303
+FFFLLFLLLFL	FLLLFLFFFLL	True	a, b, ab	0.503958 1.400303 0.344569
+FFFLLFLLLFL	LLLFLFFFLLF	True	b, ab, a	0.344569 0.503958 1.400303
+FFFLLFLLLFL	LLFLFFFLLFL	True	ab, b, a	0.344569 1.400303 0.503958
+FFFLLFLLLFL	LFLFFFLLFLL	True	b, ab, a	0.344569 0.503958 1.400303
+FFFLLFLLLFL	FLFFFLLFLLL	True	ab, b, a	0.344569 1.400303 0.503958
+FFFLLFLLLFL	LFFFLLFLLLF	True	a, ab, b	0.503958 0.344569 1.400303
+FFFFLLLFLLL	FFFFLLLFLLL	True	a, b, ab	0.259123 0.748978 0.259123
+FFFFLLLFLLL	FFFLLLFLLLF	True	b, ab, a	0.259123 0.259123 0.748978
+FFFFLLLFLLL	FFLLLFLLLFF	True	ab, a, b	0.748978 0.259123 0.259123
+FFFFLLLFLLL	FLLLFLLLFFF	True	a, b, ab	0.259123 0.748978 0.259123
+FFFFLLLFLLL	LLLFLLLFFFF	True	b, ab, a	0.259123 0.259123 0.748978
+FFFFLLLFLLL	LLFLLLFFFFL	True	ab, b, a	0.259123 0.748978 0.259123
+FFFFLLLFLLL	LFLLLFFFFLL	True	b, ab, a	0.259123 0.259123 0.748978
+FFFFLLLFLLL	FLLLFFFFLLL	True	ab, b, a	0.259123 0.748978 0.259123
+FFFFLLLFLLL	LLLFFFFLLLF	True	a, ab, b	0.259123 0.259123 0.748978
+FFFFLLLFLLL	LLFFFFLLLFL	True	a, b, ab	0.259123 0.748978 0.259123
+FFFFLLLFLLL	LFFFFLLLFLL	True	a, ab, b	0.259123 0.259123 0.748978
+FFLLFLFLFLL	FFLLFLFLFLL	True	a, b, ab	0.383811 0.383811 1.620544
+FFLLFLFLFLL	FLLFLFLFLLF	True	b, ab, a	1.620544 0.383811 0.383811
+FFLLFLFLFLL	LLFLFLFLLFF	True	ab, a, b	0.383811 1.620544 0.383811
+FFLLFLFLFLL	LFLFLFLLFFL	True	b, a, ab	0.383811 0.383811 1.620544
+FFLLFLFLFLL	FLFLFLLFFLL	True	ab, a, b	0.383811 1.620544 0.383811
+FFLLFLFLFLL	LFLFLLFFLLF	True	a, b, ab	0.383811 0.383811 1.620544
+FFLLFLFLFLL	FLFLLFFLLFL	True	a, ab, b	0.383811 1.620544 0.383811
+FFLLFLFLFLL	LFLLFFLLFLF	True	b, a, ab	0.383811 0.383811 1.620544
+FFLLFLFLFLL	FLLFFLLFLFL	True	ab, a, b	0.383811 1.620544 0.383811
+FFLLFLFLFLL	LLFFLLFLFLF	True	a, b, ab	0.383811 0.383811 1.620544
+FFLLFLFLFLL	LFFLLFLFLFL	True	a, ab, b	0.383811 1.620544 0.383811
+FFFFLFLFLFL	FFFFLFLFLFL	True	a, b, ab	0.731285 0.948822 0.731285
+FFFFLFLFLFL	FFFLFLFLFLF	True	b, ab, a	0.731285 0.731285 0.948822
+FFFFLFLFLFL	FFLFLFLFLFF	True	ab, a, b	0.948822 0.731285 0.731285
+FFFFLFLFLFL	FLFLFLFLFFF	True	a, b, ab	0.731285 0.948822 0.731285
+FFFFLFLFLFL	LFLFLFLFFFF	True	b, ab, a	0.731285 0.731285 0.948822
+FFFFLFLFLFL	FLFLFLFFFFL	True	ab, b, a	0.731285 0.948822 0.731285
+FFFFLFLFLFL	LFLFLFFFFLF	True	a, ab, b	0.731285 0.731285 0.948822
+FFFFLFLFLFL	FLFLFFFFLFL	True	a, b, ab	0.731285 0.948822 0.731285
+FFFFLFLFLFL	LFLFFFFLFLF	True	b, ab, a	0.731285 0.731285 0.948822
+FFFFLFLFLFL	FLFFFFLFLFL	True	ab, b, a	0.731285 0.948822 0.731285
+FFFFLFLFLFL	LFFFFLFLFLF	True	a, ab, b	0.731285 0.731285 0.948822

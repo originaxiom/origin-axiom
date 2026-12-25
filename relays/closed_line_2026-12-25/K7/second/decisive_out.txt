@@ -1,0 +1,38 @@
+DECISIVE: runs that leave the cube unturned, up to 12 adds: 13 classes, by adds 3:1 7:1 9:4 11:7; the lifts do what the definition asks: True
+DECISIVE: of those of up to 11 adds, neither a power nor their own reverse: FFFLFLLLFLL, FFFLLFLLLFL
+DECISIVE: H_1(N) from the presentation: F F F Z/4 + Z/4; L L F L L F L L F Z/36 + Z/36 (K2: Z/4 + Z/4 and Z/36 + Z/36)
+DECISIVE: LLFLLFLLF: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/36 + Z/36, no finite order, words read back: True; volume 9.103608 against SnapPy 9.103608
+DECISIVE: LLFLLFLLF: search complete to length 1.033736 (every element moving the base point by at most 3.463550; circumradius 1.594180). a: 0.533736 twist +-1.741743; b: 0.533736 twist +-1.741743; ab: 0.533736 twist +-1.741743
+DECISIVE: FFLFLFFLL: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/44 + Z/44, no finite order, words read back: True; volume 9.867177 against SnapPy 9.867177
+DECISIVE: FFLFLFFLL: search complete to length 1.121884 (every element moving the base point by at most 3.421825; circumradius 1.549201). a: 0.264114 twist +-1.295424; b: 0.621884 twist +-1.800258; ab: 0.621884 twist +-1.800258
+DECISIVE: LFFLFFFFF: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/60 + Z/60, no finite order, words read back: True; volume 12.745984 against SnapPy 12.745984
+DECISIVE: LFFLFFFFF: search complete to length 1.886878 (every element moving the base point by at most 3.956695; circumradius 1.562935). a: 0.550048 twist +-1.599735; b: 1.386878 twist +-2.158842; ab: 0.550048 twist +-1.599735
+DECISIVE: FFFFFFFFF: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/76 + Z/76, no finite order, words read back: True; volume 14.747406 against SnapPy 14.747406
+DECISIVE: FFFFFFFFF: search complete to length 1.596966 (every element moving the base point by at most 3.648056; circumradius 1.512581). a: 1.096966 twist +-1.980600; b: 1.096966 twist +-1.980600; ab: 1.096966 twist +-1.980600
+DECISIVE: FFFLFLLLFLL: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/84 + Z/84, no finite order, words read back: True; volume 13.371995 against SnapPy 13.371995
+DECISIVE: FFFLFLLLFLL: search complete to length 1.900303 (every element moving the base point by at most 4.136747; circumradius 1.651777). a: 0.503958 twist +-1.522480; b: 0.344569 twist +-1.306957; ab: 1.400303 twist +-2.159787
+DECISIVE: FFFLLFLLLFL: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/84 + Z/84, no finite order, words read back: True; volume 13.371995 against SnapPy 13.371995
+DECISIVE: FFFLLFLLLFL: search complete to length 1.900303 (every element moving the base point by at most 4.347034; circumradius 1.760909). a: 0.503958 twist +-1.522480; b: 1.400303 twist +-2.159787; ab: 0.344569 twist +-1.306957
+DECISIVE: FFFFLLLFLLL: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/68 + Z/68, no finite order, words read back: True; volume 10.911459 against SnapPy 10.911459
+DECISIVE: FFFFLLLFLLL: search complete to length 1.248978 (every element moving the base point by at most 3.781874; circumradius 1.696936). a: 0.259123 twist +-1.244105; b: 0.748978 twist +-1.888080; ab: 0.259123 twist +-1.244105
+DECISIVE: FFLLFLFLFLL: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/92 + Z/92, no finite order, words read back: True; volume 13.728123 against SnapPy 13.728123
+DECISIVE: FFLLFLFLFLL: search complete to length 2.120544 (every element moving the base point by at most 4.421388; circumradius 1.710029). a: 0.383811 twist +-1.358881; b: 0.383811 twist +-1.358881; ab: 1.620544 twist +-2.244899
+DECISIVE: FFFFLFLFLFL: relators solved, T fixes the base point, Poincare passes, a and b in the face pairings, classes a homomorphism, homology Z/140 + Z/140, no finite order, words read back: True; volume 17.178330 against SnapPy 17.178330
+DECISIVE: FFFFLFLFLFL: search complete to length 1.448822 (every element moving the base point by at most 3.813921; circumradius 1.650379). a: 0.731285 twist +-1.680172; b: 0.948822 twist +-1.829429; ab: 0.731285 twist +-1.680172
+DECISIVE: all nine closings pass every check: True
+DECISIVE: the identities on the letters (d L d = L^-1, d P d = P h, h L = L h, P h P h = 1, ...): all hold: True
+DECISIVE: LLFLLFLLF: a power of a third-turn run: the three classes turned in a ring; the equalities among the three lengths are exactly these: True
+DECISIVE: FFLFLFFLL: its own reverse: theta exchanges b and ab and keeps a; the equalities among the three lengths are exactly these: True
+DECISIVE: LFFLFFFFF: its own reverse: theta exchanges a and ab and keeps b; the equalities among the three lengths are exactly these: True
+DECISIVE: FFFFFFFFF: a power of a third-turn run: the three classes turned in a ring; the equalities among the three lengths are exactly these: True
+DECISIVE: FFFLFLLLFLL: neither a power nor its own reverse; the equalities among the three lengths are exactly these: True
+DECISIVE: FFFLLFLLLFL: neither a power nor its own reverse; the equalities among the three lengths are exactly these: True
+DECISIVE: FFFFLLLFLLL: its own reverse: theta exchanges a and ab and keeps b; the equalities among the three lengths are exactly these: True
+DECISIVE: FFLLFLFLFLL: its own reverse: theta exchanges a and b and keeps ab; the equalities among the three lengths are exactly these: True
+DECISIVE: FFFFLFLFLFL: its own reverse: theta exchanges a and ab and keeps b; the equalities among the three lengths are exactly these: True
+DECISIVE: on every run the lengths that are equal are those a symmetry exchanges, and no others: True
+DECISIVE: FFFLFLLLFLL and FFFLLFLLLFL: theta is an isomorphism of the two groups (exact checks hold: True); it sends a, b, ab to a, ab, b; the lengths agree class by class to 1e-9: True
+DECISIVE: against the triples PLAN_K7.md had seen before (as multisets; nine ticks and F F F F L F L F L F L were given there to four places): largest difference per run: LLFLLFLLF 0.000000; LFFLFFFFF 0.000000; FFLFLFFLL 0.000000; FFFFFFFFF 0.000066; FFFLFLLLFLL 0.000864; FFFFLLLFLLL 0.000000; FFLLFLFLFLL 0.000001; FFFFLFLFLFL 0.000015
+DECISIVE: expectation 2 (all equal on a third power of a third-turn run): True; 3 (two equal, one different, on a run that is its own reverse and not such a power): True; 4 (all different on the two that are neither, one triple): True
+DECISIVE: expectation 5, recorded: the odd class on each reversible run: FFLFLFFLL a (shorter); LFFLFFFFF b (longer); FFFFLLLFLLL b (longer); FFLLFLFLFLL ab (longer); FFFFLFLFLFL b (longer)
+DECISIVE: fails-if: two lengths agree to 1e-6 on a run that is neither: False; all three differ on a run that is its own reverse: False

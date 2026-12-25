@@ -1,0 +1,14 @@
+run	adds	power of	own reverse	hyperbolic	volume (or what N is)	least length in the class of a	twist (up to sign)	least length in the class of b	twist (up to sign)	least length in the class of a b	twist (up to sign)	largest ratio of two of the three lengths
+FFF	3	(F)^3	yes	no	flat (K2)	-	-	-	-	-	-	-
+LLLLFFF	7	no	yes	no	the geometry H2 x R (K2)	-	-	-	-	-	-	-
+LLFLLFLLF	9	(LLF)^3	yes	yes	9.103608	0.533736	1.741743	0.533736	1.741743	0.533736	1.741743	1.000000
+FFLFLFFLL	9	no	yes	yes	9.867177	0.264114	1.295424	0.621884	1.800258	0.621884	1.800258	2.354604
+LFFLFFFFF	9	no	yes	yes	12.745984	0.550048	1.599735	1.386878	2.158842	0.550048	1.599735	2.521376
+FFFFFFFFF	9	(F)^9	yes	yes	14.747406	1.096966	1.980600	1.096966	1.980600	1.096966	1.980600	1.000000
+FFFLFLLLFLL	11	no	no	yes	13.371995	0.503958	1.522480	0.344569	1.306957	1.400303	2.159787	4.063922
+FFFLLFLLLFL	11	no	no	yes	13.371995	0.503958	1.522480	1.400303	2.159787	0.344569	1.306957	4.063922
+FFFFLLLFLLL	11	no	yes	yes	10.911459	0.259123	1.244105	0.748978	1.888080	0.259123	1.244105	2.890437
+FFLLFLFLFLL	11	no	yes	yes	13.728123	0.383811	1.358881	0.383811	1.358881	1.620544	2.244899	4.222250
+FFFFLFLFLFL	11	no	yes	yes	17.178330	0.731285	1.680172	0.948822	1.829429	0.731285	1.680172	1.297472
+FFFLLLLLLLL	11	no	yes	no	a Seifert space (closings_out.txt)	-	-	-	-	-	-	-
+FFLLLLFLLLL	11	no	yes	no	two Seifert pieces glued along a torus (closings_out.txt)	-	-	-	-	-	-	-

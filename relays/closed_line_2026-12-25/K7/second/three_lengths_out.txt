@@ -1,0 +1,198 @@
+== FFF (3 adds)
+   not hyperbolic: flat (K2); no length is defined
+== LLLLFFF (7 adds)
+   not hyperbolic: the geometry H2 x R (K2); no length is defined
+== LLFLLFLLF (9 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 1.045936 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 48 faces, 132 edges, 86 vertices (V - E + F = 2); 44 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 9.103608 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.594180; inradius 0.968264
+   first homology of the group presented by the polyhedron: Z/36 + Z/36, free rank 0; of N from its presentation: Z/36 + Z/36; equal: True
+   no element of finite order: the 102 elements other than 1 that move the base point by at most 2 R all have length at least 0.533736
+   search: a first pass, complete to length 0.800000, gives the three least lengths; a second, complete to length 1.033736 (the largest of the three and a half): every element that moves the base point by at most D = 3.463550 (165 elements)
+   the least length of any closed geodesic of N: 0.533736, in the class of a and of b and of ab
+   class of a : least length 0.533736, twist +-1.741743 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.741743); next length in the class above 1.033736; first word: a (1 letters, class read off it: True; at 50 digits length 0.533736458221374, twist 1.74174307520102)
+   class of b : least length 0.533736, twist +-1.741743 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.741743); next length in the class above 1.033736; first word: b (1 letters, class read off it: True; at 50 digits length 0.533736458221374, twist 1.74174307520102)
+   class of ab: least length 0.533736, twist +-1.741743 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.741743); next length in the class above 1.033736; first word: aaaB (4 letters, class read off it: True; at 50 digits length 0.533736458221374, twist 1.74174307520102)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (12): 0.533736  0.533736  0.533736
+      2.5 (12): 0.533736  0.533736  0.533736
+      3.0 (60): 0.533736  0.533736  0.533736
+== FFLFLFFLL (9 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.568421 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 58 faces, 168 edges, 112 vertices (V - E + F = 2); 56 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 9.867177 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.549201; inradius 0.895096
+   first homology of the group presented by the polyhedron: Z/44 + Z/44, free rank 0; of N from its presentation: Z/44 + Z/44; equal: True
+   no element of finite order: the 74 elements other than 1 that move the base point by at most 2 R all have length at least 0.264114
+   search: a first pass, complete to length 0.800000, gives the three least lengths; a second, complete to length 1.121884 (the largest of the three and a half): every element that moves the base point by at most D = 3.421825 (147 elements)
+   the least length of any closed geodesic of N: 0.264114, in the class of a
+   class of a : least length 0.264114, twist +-1.295424 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.295424); next length in the class 0.792342; first word: a (1 letters, class read off it: True; at 50 digits length 0.264113904030637, twist 1.29542383479143)
+   class of b : least length 0.621884, twist +-1.800258 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.800258); next length in the class above 1.121884; first word: aaB (3 letters, class read off it: True; at 50 digits length 0.621883694961183, twist 1.80025790339881)
+   class of ab: least length 0.621884, twist +-1.800258 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.800258); next length in the class above 1.121884; first word: aaab (4 letters, class read off it: True; at 50 digits length 0.621883694961183, twist 1.80025790339881)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (4): -  0.621884  -
+      2.5 (20): 0.264114  0.621884  0.621884
+      3.0 (66): 0.264114  0.621884  0.621884
+== LFFLFFFFF (9 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.779434 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 54 faces, 156 edges, 104 vertices (V - E + F = 2); 52 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 12.745984 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.562935; inradius 1.074112
+   first homology of the group presented by the polyhedron: Z/60 + Z/60, free rank 0; of N from its presentation: Z/60 + Z/60; equal: True
+   no element of finite order: the 62 elements other than 1 that move the base point by at most 2 R all have length at least 0.550048
+   search: a first pass, complete to length 1.386879, gives the three least lengths; a second, complete to length 1.886878 (the largest of the three and a half): every element that moves the base point by at most D = 3.956695 (317 elements)
+   the least length of any closed geodesic of N: 0.550048, in the class of a and of ab
+   class of a : least length 0.550048, twist +-1.599735 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.599735); next length in the class 1.049710; first word: a (1 letters, class read off it: True; at 50 digits length 0.550048086777437, twist 1.59973477055682)
+   class of b : least length 1.386878, twist +-2.158842 (both signs occur: True); 4 geodesics of that length (twists up to sign: 2.158842); next length in the class 1.691170; first word: b (1 letters, class read off it: True; at 50 digits length 1.38687800500262, twist 2.15884234931036)
+   class of ab: least length 0.550048, twist +-1.599735 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.599735); next length in the class 1.049710; first word: aaaB (4 letters, class read off it: True; at 50 digits length 0.550048086777437, twist 1.59973477055682)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (0): -  -  -
+      2.5 (24): 0.550048  1.386878  0.550048
+      3.0 (50): 0.550048  1.386878  0.550048
+      3.5 (122): 0.550048  1.386878  0.550048
+== FFFFFFFFF (9 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.937724 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 74 faces, 216 edges, 144 vertices (V - E + F = 2); 72 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 14.747406 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.512581; inradius 1.040856
+   first homology of the group presented by the polyhedron: Z/76 + Z/76, free rank 0; of N from its presentation: Z/76 + Z/76; equal: True
+   no element of finite order: the 74 elements other than 1 that move the base point by at most 2 R all have length at least 1.096966
+   search: a first pass, complete to length 1.096967, gives the three least lengths; a second, complete to length 1.596966 (the largest of the three and a half): every element that moves the base point by at most D = 3.648056 (111 elements)
+   the least length of any closed geodesic of N: 1.096966, in the class of a and of b and of ab
+   class of a : least length 1.096966, twist +-1.980600 (both signs occur: True); 6 geodesics of that length (twists up to sign: 1.980600); next length in the class above 1.596966; first word: a (1 letters, class read off it: True; at 50 digits length 1.09696619511545, twist 1.98060046256222)
+   class of b : least length 1.096966, twist +-1.980600 (both signs occur: True); 6 geodesics of that length (twists up to sign: 1.980600); next length in the class above 1.596966; first word: b (1 letters, class read off it: True; at 50 digits length 1.09696619511545, twist 1.98060046256222)
+   class of ab: least length 1.096966, twist +-1.980600 (both signs occur: True); 6 geodesics of that length (twists up to sign: 1.980600); next length in the class above 1.596966; first word: ab (2 letters, class read off it: True; at 50 digits length 1.09696619511545, twist 1.98060046256222)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (0): -  -  -
+      2.5 (2): -  -  -
+      3.0 (74): 1.096966  1.096966  1.096966
+      3.5 (110): 1.096966  1.096966  1.096966
+== FFFLFLLLFLL (11 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.669265 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 66 faces, 192 edges, 128 vertices (V - E + F = 2); 64 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 13.371995 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.651777; inradius 1.076104
+   first homology of the group presented by the polyhedron: Z/84 + Z/84, free rank 0; of N from its presentation: Z/84 + Z/84; equal: True
+   no element of finite order: the 94 elements other than 1 that move the base point by at most 2 R all have length at least 0.344569
+   search: a first pass, complete to length 1.400304, gives the three least lengths; a second, complete to length 1.900303 (the largest of the three and a half): every element that moves the base point by at most D = 4.136747 (427 elements)
+   the least length of any closed geodesic of N: 0.344569, in the class of b
+   class of a : least length 0.503958, twist +-1.522480 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.522480); next length in the class 0.935957; first word: a (1 letters, class read off it: True; at 50 digits length 0.503958283571598, twist 1.52247979758396)
+   class of b : least length 0.344569, twist +-1.306957 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.306957); next length in the class 1.033708; first word: aab (3 letters, class read off it: True; at 50 digits length 0.344569441481103, twist 1.30695676365519)
+   class of ab: least length 1.400303, twist +-2.159787 (both signs occur: True); 2 geodesics of that length (twists up to sign: 2.159787); next length in the class 1.651467; first word: aB (2 letters, class read off it: True; at 50 digits length 1.40030331562024, twist 2.15978682734453)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (0): -  -  -
+      2.5 (20): 0.503958  0.344569  1.400303
+      3.0 (54): 0.503958  0.344569  1.400303
+      3.5 (126): 0.503958  0.344569  1.400303
+      4.0 (310): 0.503958  0.344569  1.400303
+== FFFLLFLLLFL (11 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.794192 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 74 faces, 216 edges, 144 vertices (V - E + F = 2); 72 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 13.371995 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.760909; inradius 1.079860
+   first homology of the group presented by the polyhedron: Z/84 + Z/84, free rank 0; of N from its presentation: Z/84 + Z/84; equal: True
+   no element of finite order: the 130 elements other than 1 that move the base point by at most 2 R all have length at least 0.344569
+   search: a first pass, complete to length 1.400304, gives the three least lengths; a second, complete to length 1.900303 (the largest of the three and a half): every element that moves the base point by at most D = 4.347034 (697 elements)
+   the least length of any closed geodesic of N: 0.344569, in the class of ab
+   class of a : least length 0.503958, twist +-1.522480 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.522480); next length in the class 0.935957; first word: aaBaB (5 letters, class read off it: True; at 50 digits length 0.503958283571598, twist 1.52247979758396)
+   class of b : least length 1.400303, twist +-2.159787 (both signs occur: True); 2 geodesics of that length (twists up to sign: 2.159787); next length in the class 1.651467; first word: aaB (3 letters, class read off it: True; at 50 digits length 1.40030331562024, twist 2.15978682734453)
+   class of ab: least length 0.344569, twist +-1.306957 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.306957); next length in the class 1.033708; first word: ab (2 letters, class read off it: True; at 50 digits length 0.344569441481103, twist 1.30695676365519)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (0): -  -  -
+      2.5 (16): 0.503958  1.400303  1.117718
+      3.0 (46): 0.503958  1.400303  0.344569
+      3.5 (122): 0.503958  1.400303  0.344569
+      4.0 (326): 0.503958  1.400303  0.344569
+== FFFFLLLFLLL (11 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.561587 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 66 faces, 192 edges, 128 vertices (V - E + F = 2); 64 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 10.911459 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.696936; inradius 0.937824
+   first homology of the group presented by the polyhedron: Z/68 + Z/68, free rank 0; of N from its presentation: Z/68 + Z/68; equal: True
+   no element of finite order: the 118 elements other than 1 that move the base point by at most 2 R all have length at least 0.259123
+   search: a first pass, complete to length 0.800000, gives the three least lengths; a second, complete to length 1.248978 (the largest of the three and a half): every element that moves the base point by at most D = 3.781874 (245 elements)
+   the least length of any closed geodesic of N: 0.259123, in the class of a and of ab
+   class of a : least length 0.259123, twist +-1.244105 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.244105); next length in the class 0.777368; first word: a (1 letters, class read off it: True; at 50 digits length 0.259122769295453, twist 1.24410497655947)
+   class of b : least length 0.748978, twist +-1.888080 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.888080); next length in the class above 1.248978; first word: aaB (3 letters, class read off it: True; at 50 digits length 0.748978031620152, twist 1.88808009081016)
+   class of ab: least length 0.259123, twist +-1.244105 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.244105); next length in the class 0.777368; first word: aaab (4 letters, class read off it: True; at 50 digits length 0.259122769295453, twist 1.24410497655947)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (4): -  0.748978  -
+      2.5 (20): 0.259123  0.748978  0.259123
+      3.0 (60): 0.259123  0.748978  0.259123
+      3.5 (142): 0.259123  0.748978  0.259123
+== FFLLFLFLFLL (11 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.585322 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 62 faces, 180 edges, 120 vertices (V - E + F = 2); 60 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 13.728123 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.710029; inradius 1.036613
+   first homology of the group presented by the polyhedron: Z/92 + Z/92, free rank 0; of N from its presentation: Z/92 + Z/92; equal: True
+   no element of finite order: the 98 elements other than 1 that move the base point by at most 2 R all have length at least 0.383811
+   search: a first pass, complete to length 1.620545, gives the three least lengths; a second, complete to length 2.120544 (the largest of the three and a half): every element that moves the base point by at most D = 4.421388 (783 elements)
+   the least length of any closed geodesic of N: 0.383811, in the class of a and of b
+   class of a : least length 0.383811, twist +-1.358881 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.358881); next length in the class 0.983948; first word: a (1 letters, class read off it: True; at 50 digits length 0.383810557126135, twist 1.35888117031524)
+   class of b : least length 0.383811, twist +-1.358881 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.358881); next length in the class 0.983948; first word: aaB (3 letters, class read off it: True; at 50 digits length 0.383810557126135, twist 1.35888117031524)
+   class of ab: least length 1.620544, twist +-2.244899 (both signs occur: True); 4 geodesics of that length (twists up to sign: 2.244899); next length in the class 1.935141; first word: aaab (4 letters, class read off it: True; at 50 digits length 1.62054419410785, twist 2.24489878041788)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (0): -  -  -
+      2.5 (16): 0.983948  0.383811  1.620544
+      3.0 (50): 0.383811  0.383811  1.620544
+      3.5 (116): 0.383811  0.383811  1.620544
+      4.0 (324): 0.383811  0.383811  1.620544
+== FFFFLFLFLFL (11 adds)
+   the two relators hold as matrices to better than 1e-35 at 50 digits: True; least singular value of their Jacobian 0.735869 (the solution is isolated)
+   the turn T is the reflection in a point of hyperbolic space, taken as base point: True; the polyhedron is carried to itself by that reflection: True
+   Dirichlet polyhedron about the base point: 70 faces, 204 edges, 136 vertices (V - E + F = 2); 68 edge cycles
+   Poincare: every face carried onto its mate; angle sums off 2 pi by less than 1e-9: True; edge products off +-1 by less than 1e-9: True
+   a and b are products of face pairings, with the classes (1, 0) and (0, 1): True; the classes of the face pairings are a homomorphism of the group the polyhedron presents: True
+   volume of the polyhedron 17.178330 (two orders of quadrature agree to 1e-8: True); circumradius R = 1.650379; inradius 1.027943
+   first homology of the group presented by the polyhedron: Z/140 + Z/140, free rank 0; of N from its presentation: Z/140 + Z/140; equal: True
+   no element of finite order: the 86 elements other than 1 that move the base point by at most 2 R all have length at least 0.731285
+   search: a first pass, complete to length 0.948823, gives the three least lengths; a second, complete to length 1.448822 (the largest of the three and a half): every element that moves the base point by at most D = 3.813921 (155 elements)
+   the least length of any closed geodesic of N: 0.731285, in the class of a and of ab
+   class of a : least length 0.731285, twist +-1.680172 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.680172); next length in the class 0.896812; first word: a (1 letters, class read off it: True; at 50 digits length 0.731285194309501, twist 1.68017228843112)
+   class of b : least length 0.948822, twist +-1.829429 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.829429); next length in the class above 1.448822; first word: aaB (3 letters, class read off it: True; at 50 digits length 0.9488217912225, twist 1.82942860917762)
+   class of ab: least length 0.731285, twist +-1.680172 (both signs occur: True); 2 geodesics of that length (twists up to sign: 1.680172); next length in the class 0.896812; first word: aaBaaBaB (8 letters, class read off it: True; at 50 digits length 0.731285194309501, twist 1.68017228843112)
+   the least length found in each class (a, b, ab) against the search radius (elements):
+      1.0 (0): -  -  -
+      1.5 (0): -  -  -
+      2.0 (0): -  -  -
+      2.5 (10): -  -  0.731285
+      3.0 (42): 0.731285  0.948822  0.731285
+      3.5 (102): 0.731285  0.948822  0.731285
+== FFFLLLLLLLL (11 adds)
+   not hyperbolic: a Seifert space (closings_out.txt); no length is defined
+== FFLLLLFLLLL (11 adds)
+   not hyperbolic: two Seifert pieces glued along a torus (closings_out.txt); no length is defined

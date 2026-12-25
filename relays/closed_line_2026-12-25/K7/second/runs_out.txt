@@ -1,0 +1,21 @@
+the lifts: u_L i u_L^-1 = i, u_L j u_L^-1 = j i, u_P exchanges i and j: True
+classes of odd runs under rotation, adds 1 to 12: 1:1 2:1 3:2 4:2 5:4 6:6 7:10 8:16 9:30 10:52 11:94 12:172
+runs that leave the cube unturned, up to 12 adds: 13 classes; by adds: 3:1 7:1 9:4 11:7
+
+run (least rotation, F before L)	adds	name in the record	power of	own reverse	psi modulo 2 is the identity	H_1(N)	three classes modulo 2
+FFF	3	FFF	(F)^3, a turn of order 3	yes	yes	Z/4 + Z/4	yes
+FFFLLLL	7	LLLLFFF	no	yes	yes	Z/12 + Z/12	yes
+FFFFFFFFF	9	FFFFFFFFF	(F)^9, a turn of order 3	yes	yes	Z/76 + Z/76	yes
+FFFFFLFFL	9	LFFLFFFFF	no	yes	yes	Z/60 + Z/60	yes
+FFLFLFFLL	9	FFLFLFFLL	no	yes	yes	Z/44 + Z/44	yes
+FLLFLLFLL	9	LLFLLFLLF	(FLL)^3, a turn of order 3	yes	yes	Z/36 + Z/36	yes
+FFFFLFLFLFL	11	FFFFLFLFLFL	no	yes	yes	Z/140 + Z/140	yes
+FFFFLLLFLLL	11	FFFFLLLFLLL	no	yes	yes	Z/68 + Z/68	yes
+FFFLFLLLFLL	11	FFFLFLLLFLL	no	no (reverse: FFFLLFLLLFL)	yes	Z/84 + Z/84	yes
+FFFLLFLLLFL	11	FFFLLFLLLFL	no	no (reverse: FFFLFLLLFLL)	yes	Z/84 + Z/84	yes
+FFFLLLLLLLL	11	FFFLLLLLLLL	no	yes	yes	Z/20 + Z/20	yes
+FFLLFLFLFLL	11	FFLLFLFLFLL	no	yes	yes	Z/92 + Z/92	yes
+FFLLLLFLLLL	11	FFLLLLFLLLL	no	yes	yes	Z/36 + Z/36	yes
+
+the two checks named in the task: H_1 for F F F is Z/4 + Z/4; for L L F L L F L L F it is Z/36 + Z/36
+odd runs of up to 12 adds whose psi is the identity modulo 2 and whose lift is not +-1: 34
