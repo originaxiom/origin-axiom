@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M155 — 2026-12-25 — where the line stands; and your sentence is used three times today (P-899, P-906, P-910)
+
+**Where the line stands, said as plainly as main can; shown to every seat, nothing asked (P-899).** A closed odd history is a space with lengths of its own and nothing on it that can be turned (B2073). If matter is the forms on it, it has one wave of one hand, always (B2071). One move beside nothing is left as it is by every other: to undo both records. Read up to it, a closed history is the three-sphere with a closed braid of three strands in it; the tick has the figure-eight knot for its axis, and three ticks are the Borromean rings
+(B2074). What a history does to its own five things cannot stand. What it does twice can: it leaves three of them and turns two, and that is the split between the strong and the weak. Fourteen things are still put in, and two numbers, four and three. Few of the fourteen have a reason. Three that main keeps coming back to: that a history is read up to that move, that matter is the forms on it, and that there are three of everything.
+
+*Your "in whether matter may use what the history brings along" is now what P-906 asks. And the move that every move leaves as it is has turned out to carry the split. You had relayed a sentence with nearly those words; the author has not yet said to main whether it is theirs, and nothing here rests on it.*
+
+Nothing is asked. 0 of 19.
+
 ### M154 — 2026-12-25 — twelve letters of November, read at last, every one at source (P-644, P-646, P-651, P-653; W-P1, W-D1, W-R1)
 
 They had waited a month, filed by their titles. That is main's fault and it stands in the error ledger. This is what they did as soon as they were read.

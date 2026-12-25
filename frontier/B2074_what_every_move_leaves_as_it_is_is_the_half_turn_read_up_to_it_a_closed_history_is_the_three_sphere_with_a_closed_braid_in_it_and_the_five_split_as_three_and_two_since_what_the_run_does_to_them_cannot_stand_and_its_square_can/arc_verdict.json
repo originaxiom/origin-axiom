@@ -1,0 +1,30 @@
+{
+ "id": "B2074",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B1951",
+  "B2065",
+  "B2071"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat, whose rule it is: the forces cannot tell the half-turn (harvest rows 2223 and 2225)",
+  "agy-002's hostile reading of that rule (M135, row 2225): it holds on the divided space, with matter in both versions; the heavy forces couple neither to the other",
+  "agy-exp's blind answer (M107, row 2235; expectations committed first): the same rule, the same lists, the same on the run, the half-turn, the special points and the lines",
+  "the closed line's session (cld-fermat), whose thought the braids are"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a closed odd history read up to the half-turn a to 1/a, b to 1/b; matter the even forms on the five in any number of versions; commuting fields of SU(5) along the half-turn and the run, none on the records",
+  "object": "what the half-turn is; which fields can stand; what a run and the half-turn do to the places of the run's own level; the two halves of a generation",
+  "reach": "class",
+  "hypotheses": "B2071's premises; that a history is read up to the half-turn; that the half-turn does to the five what it does to the places of the run's own level"
+ },
+ "claim_one_line": "WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; exact; data-free): the half-turn that undoes both records is half of the loop round them and exchanges the two special points of every closed odd history, which read up to it is the three-sphere with a closed braid of three strands in it, turned over; with matter in any number of versions fields along the five can stand, by a consistency condition, just if no two charged states have opposite numbers; so what a run does to the five places of its own level cannot stand, and its square, the half-turn's 3 + 2, can, on every closed odd history, the tick too; and matter then stands in two halves, u, d, e and the neutral one, and Q and L, as often the one as the other, since neither alone is free of anomalies; no choice is saved by a strict count, and the three is not touched.",
+ "weave_or_thread": "weave (every closed run with an odd number of swaps, none picked)"
+}

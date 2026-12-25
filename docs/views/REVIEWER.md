@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1770** |
-| words of findings prose | **1,661,031** |
+| research arcs with findings | **1771** |
+| words of findings prose | **1,663,710** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1770** (100.0 %) |
+| arcs carrying an authored verdict | **1771** (100.0 %) |
 | recorded closures | **868** (692 classified, 176 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1259 |
+| PROVED | 1260 |
 | NEGATIVE | 392 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,11 +65,11 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2073`** (1441 words, 0 locks)  
-“ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with the least axis, into hyperbolic spaces, whose shape cannot be changed, and the five others are named, the tick with only its unit free, three ticks with two lengths beside it; and on every such run, of any length, the undisturbed state, the still field on the five and a split 3 + 2 on the fibre cannot be moved, by the consistency condition of the first cohomology; so on this road no continuous number is left to place, and which run is the question.”  
-`B2073_on_a_closed_history_there_is_no_dial_left_twenty_three_of_the_twenty_eight_shortest_close_into_spaces_that_cannot_be_bent_five_are_named_and_on_every_one_the_state_the_still_field_and_the_split_cannot_be_moved/FINDINGS.md`
+**PROVED — `B2074`** (2635 words, 0 locks)  
+“WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; exact; data-free): the half-turn that undoes both records is half of the loop round them and exchanges the two special points of every closed odd history, which read up to it is the three-sphere with a closed braid of three strands in it, turned over; with matter in any number of versions fields along the five can stand, by a consistency condition, just if no two charged states have opposite numbers; so what a run does to the five places of its own level cannot stand, and its square, the half-turn's 3 + 2, can, on every closed odd history, the tick too; and matter then stands in two halves, u, d, e and the neutral one, and Q and L, as often the one as the other, since neither alone is free of anomalies; no choice is saved by a strict count, and the three is not touched.”  
+`B2074_what_every_move_leaves_as_it_is_is_the_half_turn_read_up_to_it_a_closed_history_is_the_three_sphere_with_a_closed_braid_in_it_and_the_five_split_as_three_and_two_since_what_the_run_does_to_them_cannot_stand_and_its_square_can/FINDINGS.md`
 
-**NEGATIVE — `B2066`** (1722 words, 0 locks)  
+**NEGATIVE — `B2066`** (1746 words, 0 locks)  
 “AT ONE LOOP ENERGY DOES NOT CHOOSE THE SPLIT ON THE CLOSED SPACE OF THREE TICKS (NEGATIVE; exact, by hand and by two computations; read hostilely, M128; data-free): the space is flat and closed, so the energy is a finite sum; every spinor there is the same with a sign on the fibre as without, since a unit quaternion of the space's own spin undoes the sign, so no free fermion can feel the split; and of SU(5)'s bosons every term of the sum is against a sign, the traces on the five polarisations being 1 for a half-turn and 3 for a mirror; so SU(5) whole is the only lowest of the fourteen fields, for any three lengths, and the split is put in and not found.”  
 `B2066_on_the_closed_space_of_three_ticks_energy_keeps_su5_whole_every_fermion_is_blind_to_the_split_and_every_term_of_the_forces_is_against_it_so_the_split_is_put_in_and_not_found/FINDINGS.md`
 

@@ -22595,3 +22595,15 @@ counted that is only a way of writing.
 **So we say it.** The number went down once, by one, at the beginning of November, and not since. So far this is a retelling, and not a derivation. The road we have been on for two days, where no knot is chosen, keeps a list of its own, and that one is going down: seventeen things and three numbers at first, fourteen and two now.
 
 0 of 19.
+
+## 2026-12-25 — Why three and two (S309m)
+
+**One move is different from all others.** Among everything one can do with the two records there is one thing, beside doing nothing, that comes out the same whatever is done before and after it: to undo both of them at once. We call it the half-turn.
+
+**What it does to a closed history** is easy to picture. If one does not distinguish a place from the place the half-turn takes it to, the history becomes ordinary closed space with a braid of three strands in it, tied end to end. The simplest history has the figure-eight knot in it, the one this work began with. Done three times it is the three rings of Borromeo.
+
+**And here is where three and two may come from.** Every history has five things of its own, and moves them round. That motion cannot live in a sound theory: with every wave it brings the opposite one. But done twice it can, and then it is just the half-turn. It leaves three of the five as they are and turns two over. Three and two are what tells the strong force from the weak. Matter then falls into two halves that cannot be without each other.
+
+**What it does not say** is why one should not distinguish those places. Nor why there are three families. We have saved nothing on our list: fourteen things and two numbers. But the split now has a place to come from.
+
+0 of 19.

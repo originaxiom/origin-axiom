@@ -1,0 +1,9 @@
+the tick       braid [1, -2]                      pieces 1, crossings 0; |2 - trace| = 1 ; the closed braid: the unknot
+L L P          braid [1, 1, -2, -2]               pieces 3, crossings 4; |2 - trace| = 4 ; the closed braid: []
+L L L P        braid [1, 1, 1, -2, -2, -2]        pieces 1, crossings 6; |2 - trace| = 9 ; the closed braid: []
+three ticks    braid [1, -2, 1, -2, 1, -2]        pieces 3, crossings 6; |2 - trace| = 16 ; the closed braid: ['t12067(0,0)(0,0)(0,0)', '6^3_2(0,0)(0,0)(0,0)', 'L6a4(0,0)(0,0)(0,0)', 'ooct02_00005(0,0)(0,0)(0,0)']
+L L P L P L P  braid [1, 1, -2, 1, -2, -2, 1, -2] pieces 3, crossings 8; |2 - trace| = 36 ; the closed braid: ['8^3_6(0,0)(0,0)(0,0)', 'L8a19(0,0)(0,0)(0,0)']
+two ticks, an even run: the braid done once is ['m004(0,0)', '4_1(0,0)', 'K2_1(0,0)', 'K4a1(0,0)']
+the open history of the tick, two-sided, is ['m004(0,0)', '4_1(0,0)', 'K2_1(0,0)', 'K4a1(0,0)']
+the Borromean rings with a half-turn about each: contains degenerate tetrahedra -0.0
+the figure-eight knot with a k-th of a turn about it: [(3, 'unrecognized solution type', 0.0), (4, 'contains negatively oriented tetrahedra', 0.50747), (5, 'all tetrahedra positively oriented', 0.93721), (6, 'all tetrahedra positively oriented', 1.22129)]

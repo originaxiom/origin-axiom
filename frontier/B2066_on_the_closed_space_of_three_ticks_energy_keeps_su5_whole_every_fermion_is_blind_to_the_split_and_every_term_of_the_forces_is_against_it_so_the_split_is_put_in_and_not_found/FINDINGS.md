@@ -1,5 +1,7 @@
 # B2066 — On the closed space of three ticks energy, at one loop, keeps SU(5) whole: no free fermion can feel the split, and every term of the forces is against it; so the split between strong and weak is put in and not found
 
+*[2026-12-25: read up to the half-turn the split stands on every closed odd history, with nothing on a record for energy to lower: B2074.]*
+
 **Verdict: NEGATIVE** for the hope that energy would choose the split (exact, by hand and by two computations of main's; one loop; data-free). Main, 2026-12-25. Read hostilely the same night by agy-002 (M128, harvest row 2205), which made the traces, the signs and the list of fields again with its own code, its expectations first: the result stands, *for one loop and fields without interaction*, and four sentences said more than that; they are mended below. (The page's first form said "provisional"; this is its second computation.) **Row 8 of B2064's table.** A weave result about the least closed history with room for the split (B2065); it is not chosen. **0 of 19.**
 
 ![Energy of each way of splitting SU(5), against the shape of the crystal](figures/the-split-costs.svg)

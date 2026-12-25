@@ -49,7 +49,7 @@ all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gon
 
 *The family of this selection:* a finite classification with a test of membership; the test is freedom from anomalies, which a gauged group asks for. B2065 needed the least axis here, since with the flat state a second field appears at three times that axis. With forms it does not. *But from order five on there are fields with nothing charged standing, for every axis (agy-exp); to leave them out one has to say that something charged stands. With no axis, or one of order two, three or four, nothing has to be said.*
 
-*Limits (M134).* The algebra goes through for every T, and this page had drawn from that that the theorem holds "even for a T that closes at none"; such a T has no closed space to live on. The field is along the run only: the six fields of B2066 that do not commute are not in it. Where nothing charged stands the neutral state still does. *And matter is in one version* (main's own): what can run along the five if it may stand in several is asked (M107, P-914).
+*Limits (M134).* The algebra goes through for every T, and this page had drawn from that that the theorem holds "even for a T that closes at none"; such a T has no closed space to live on. The field is along the run only: the six fields of B2066 that do not commute are not in it. Where nothing charged stands the neutral state still does. *And matter is in one version* (main's own): what can run along the five if it may stand in several is answered in B2074 (P-914).
 
 ## 3. What it replaces, and what is left
 
@@ -65,7 +65,7 @@ all are 0 nothing charged stands. QED (`verification/two_lines.py`. Main had gon
 | 8, the split | 2 | 2 | |
 | 9, three copies | 1, and the number three | the same | |
 
-**Fourteen, and the numbers four and three.** *This said thirteen. The least axis had gone out and "something charged stands" had come in; section 5 said so and the table did not count it (agy-002, M134). A trade is not a saving, and it is the second time (B2065).* What is saved is two, both in row 3. (The sealed note said twelve; agy-exp comes to thirteen by counting "forms, the hand by the parity" as one and leaving the axis among the choices. Whoever also charges that the four dimensions have a spin and the three have forms comes to fifteen, M134.)
+**Fourteen, and the numbers four and three.** *This said thirteen. The least axis had gone out and "something charged stands" had come in; section 5 said so and the table did not count it (agy-002, M134). A trade is not a saving, and it is the second time (B2065).* What is saved is two, both in row 3. (The sealed note said twelve; agy-exp comes to thirteen by counting "forms, the hand by the parity" as one and leaving the axis among the choices. Whoever also charges that the four dimensions have a spin and the three have forms comes to fifteen, M134; so does whoever charges that matter is there in one version, with no phase of its own, agy-exp, M107.)
 
 ## 4. What it changes elsewhere
 

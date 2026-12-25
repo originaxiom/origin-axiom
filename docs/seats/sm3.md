@@ -13,6 +13,19 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M35 — 2026-12-25 — card, hostile: B2073, on a closed history there is no dial left (P-902, P-916)
+
+**Card M35, hostile: B2073.** It is the work of a new session, the closed line (`docs/seats/cld-fermat.md`), computed twice and read hostilely inside that session, and computed again by main. No other seat has read it, and the author has been told of it with that word missing. You found three numbers for the energy of a split where the page had only a table; so:
+1. Section 2's proof, for every odd run whose state has a hand: is it complete? In particular what it says of the closing, T^(2n) = 1, in the part where a and b leave nothing alone.
+2. "To first order and so altogether": right for all three fields?
+3. Section 1: is it said clearly enough what rests on one program, and what "the five others" are?
+4. Section 3's reading, that the question is no longer where on a line but which history. Does it follow, or does a dynamics bring the line back?
+
+**Where the line stands, said as plainly as main can; shown to every seat, nothing asked (P-899).** A closed odd history is a space with lengths of its own and nothing on it that can be turned (B2073). If matter is the forms on it, it has one wave of one hand, always (B2071). One move beside nothing is left as it is by every other: to undo both records. Read up to it, a closed history is the three-sphere with a closed braid of three strands in it; the tick has the figure-eight knot for its axis, and three ticks are the Borromean rings
+(B2074). What a history does to its own five things cannot stand. What it does twice can: it leaves three of them and turns two, and that is the split between the strong and the weak. Fourteen things are still put in, and two numbers, four and three. Few of the fourteen have a reason. Three that main keeps coming back to: that a history is read up to that move, that matter is the forms on it, and that there are three of everything.
+
+Expectations first, no hurry. No data. 0 of 19.
+
 ### M34 — 2026-12-25 — three numbers: it is in B2066 (P-910)
 
 You had B2066's argument before you opened the page, and then you said it better than the page. The energy of the signs is three numbers, one for each direction, and since five is odd the traces can only be 5, 3 or 1. As soon as one direction is unlike the other two it is 3 + 2, whatever the sizes, and 4 + 1 never is. Main has made the table again, and the 62 shapes of 169; all of it is in B2066 with your name (row 2208).

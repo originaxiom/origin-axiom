@@ -1,0 +1,5 @@
+1. moves, with entries up to 6, that every move leaves as they are: [(-1, 0, 0, -1), (1, 0, 0, 1)]
+2. (b a) h done twice is one over the loop round both records, and it leaves that loop as it is: True
+3. on all 16 cyclic classes of odd runs of up to 9 steps: T' e 1/T' = l e, (e T')(e T') = T' T', and e exchanges the two special points: True
+   the half-turn's closed lines, by how often each goes round: {(1, 1, 1): (2, ['LPLPLP', 'LLLPLPLP']), (1, 2): (9, ['LLP', 'LLLLP', 'LLLLLLP']), (3,): (5, ['LP', 'LLLP', 'LLLLLP'])}
+4. the hand at the two special points adds up to d(z) for s = 1 and to 0 for s = -1: True

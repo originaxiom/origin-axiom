@@ -1,0 +1,7 @@
+even  ['d', 'e', 'n', 'u'] {'states': '8', 'SU(3)^3': '-2', 'SU(3)^2 Y': '-2', 'SU(2)^2 Y': '0', 'Y^3': '48', 'Y': '0', 'weak doublets': '0'}
+odd   ['L', 'Q']       {'states': '8', 'SU(3)^3': '2', 'SU(3)^2 Y': '2', 'SU(2)^2 Y': '0', 'Y^3': '-48', 'Y': '0', 'weak doublets': '4'}
+both  ['L', 'Q', 'd', 'e', 'n', 'u'] {'states': '16', 'SU(3)^3': '0', 'SU(3)^2 Y': '0', 'SU(2)^2 Y': '0', 'Y^3': '0', 'Y': '0', 'weak doublets': '4'}
+numbers of copies of the two halves, up to six, that leave no anomaly: [(0, 0), (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6)]
+what the twelve odd forces (one of the three to one of the two) couple: [('L', 'd'), ('Q', 'e'), ('Q', 'u')] ; always the one half to the other: True
+version a scalar must have to give u, d and e a mass with Q, Q and L: {-1}
+in that version the parts of the scalar five with S x version = 1, which can be light: ['doublet', 'doublet'] ; the others cannot: ['triplet', 'triplet', 'triplet']

@@ -1,0 +1,21 @@
+THE SPACE AS IT IS
+  axis 1:     3 fields;    1 can stand, 1 of them with matter in one version; T of odd order: 1; by what they leave whole: {'5': 1}
+  axis 2:    14 fields;    1 can stand, 1 of them with matter in one version; T of odd order: 1; by what they leave whole: {'5': 1}
+  axis 3:    42 fields;    8 can stand, 1 of them with matter in one version; T of odd order: 7; by what they leave whole: {'3+1+1': 2, '3+2': 2, '4+1': 2, '5': 1, '2+2+1': 1}
+  axis 4:    99 fields;    7 can stand, 1 of them with matter in one version; T of odd order: 1; by what they leave whole: {'4+1': 4, '3+1+1': 2, '5': 1}
+  axis 5:   201 fields;   38 can stand, 1 of them with matter in one version; T of odd order: 26; by what they leave whole: {'3+1+1': 16, '2+2+1': 16, '5': 5, '1+1+1+1+1': 1}
+  axis 6:   364 fields;   32 can stand, 1 of them with matter in one version; T of odd order: 7; by what they leave whole: {'3+1+1': 12, '2+2+1': 11, '4+1': 6, '3+2': 2, '5': 1}
+THE SPACE READ UP TO THE HALF-TURN
+  axis 1:    14 fields;    5 can stand, 1 of them with matter in one version; T of odd order: 3; by what they leave whole: {'3+2': 2, '4+1': 2, '5': 1}
+  axis 2:    99 fields;    9 can stand, 1 of them with matter in one version; T of odd order: 3; by what they leave whole: {'3+1+1': 4, '3+2': 2, '4+1': 2, '5': 1}
+  axis 3:   364 fields;   94 can stand, 1 of them with matter in one version; T of odd order: 48; by what they leave whole: {'2+1+1+1': 28, '3+1+1': 24, '2+2+1': 23, '3+2': 8, '4+1': 8, '1+1+1+1+1': 2, '5': 1}
+  axis 4:   969 fields;  149 can stand, 1 of them with matter in one version; T of odd order: 3; by what they leave whole: {'2+1+1+1': 64, '3+1+1': 48, '2+2+1': 24, '4+1': 10, '3+2': 2, '5': 1}
+on the tick, T = (w, w, w, 1, 1) with w w w = 1: matter once in each of the versions ['0', '1/3', '2/3'] and every charged state stands once
+  T as the run acts on its own level, times 1/10 : can stand False; and with h = T T as well: False
+  T as the run acts on its own level, times 3/10 : can stand False; and with h = T T as well: False
+  T as the run acts on its own level, times 1/2  : can stand False; and with h = T T as well: False
+  T as the run acts on its own level, times 7/10 : can stand False; and with h = T T as well: False
+  T as the run acts on its own level, times 9/10 : can stand False; and with h = T T as well: False
+h alone as it acts on the level (three even, two odd): True ; matter in the versions [(0, Fraction(0, 1)), (1, Fraction(0, 1))] ; what is left whole: 3+2
+    even under h: Counter({'u': 3, 'd': 3, 'e': 1})
+    odd under h: Counter({'Q': 6, 'L': 2})

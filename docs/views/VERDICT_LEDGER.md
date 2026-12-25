@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1770 of 1770 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1771 of 1771 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1259)
+## PROVED (1260)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1271,6 +1271,7 @@
 | `B2071` | “IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps and trace not 0, whatever its turn and whatever the order of its axis, has the constant for its one harmonic form, so exactly one wave of one hand; and a field of SU(5) along the run leaves the matter, in one version, free of anomalies, by a consistency condition that makes all fifteen charged hands equal, only if it is no field at all, and then one whole generation of one hand stands, or if nothing charged stands; so the undisturbed state and the lifts need not be put in, the least axis is traded for the premise that something charged stands, and B2065's sixteen choices become fourteen (read hostilely, M134; it said thirteen).” |  | 0 |
 | `B2072` | “THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straight lines, no sense, an irreducible field of tensors has a linear law of first order that every change of names leaves as it is, a consistency condition on the changes of second order, just if it is a form of a degree below the dimension, and then the law takes its differences; so a wave with spin has to be given lengths, a direction a rule for carrying it, and forms nothing; the moves alone, being linear, do not force forms (P-906); it is no reason why matter should be the forms, since a closed history brings lengths of its own and the theorem allows one degree at a time (read hostilely, M136; the web seat's A163).” |  | 0 |
 | `B2073` | “ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with the least axis, into hyperbolic spaces, whose shape cannot be changed, and the five others are named, the tick with only its unit free, three ticks with two lengths beside it; and on every such run, of any length, the undisturbed state, the still field on the five and a split 3 + 2 on the fibre cannot be moved, by the consistency condition of the first cohomology; so on this road no continuous number is left to place, and which run is the question.” |  | 0 |
+| `B2074` | “WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; exact; data-free): the half-turn that undoes both records is half of the loop round them and exchanges the two special points of every closed odd history, which read up to it is the three-sphere with a closed braid of three strands in it, turned over; with matter in any number of versions fields along the five can stand, by a consistency condition, just if no two charged states have opposite numbers; so what a run does to the five places of its own level cannot stand, and its square, the half-turn's 3 + 2, can, on every closed odd history, the tick too; and matter then stands in two halves, u, d, e and the neutral one, and Q and L, as often the one as the other, since neither alone is free of anomalies; no choice is saved by a strict count, and the three is not touched.” |  | 0 |
 
 ## NEGATIVE (392)
 

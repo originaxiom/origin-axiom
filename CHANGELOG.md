@@ -1,5 +1,11 @@
 # Changelog
 
+## S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)
+
+- **B2074** (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; main's part sealed, then found blind by agy-exp, M107): the half-turn that undoes both records is the one move beside nothing that every move leaves as it is; half of the loop round them; read up to it a closed odd history is the three-sphere with a closed braid of three strands in it (the braids a thought of the closed line's session). In several versions fields along the five can stand just if no two charged states have opposite numbers. What a run does to its own five cannot stand; its square, the half-turn's 3 + 2, can, on every closed odd history. Matter stands in two halves, as often in one as in the other. No choice saved.
+- P-914 closed; P-910 asked again as why a history should be read up to the half-turn. Row 2235; one pin moved.
+- Hostile cards M138 (agy-002, on B2074) and M35 (sm3, on B2073). Where the line stands, shown to every seat with nothing asked (P-899): M108, M138, M155, M104, M2, M35, M64, M34, M49.
+
 ## S309l NO DIAL LEFT ON A CLOSED HISTORY (B2073, THE CLOSED LINE'S), AND TWELVE LETTERS READ AT SOURCE (P-644, P-646, P-651, P-653, P-278, P-904, P-908, P-909, P-915, P-916) (2026-12-25)
 
 - **Five sentences in four arcs** (B1953, B1955, B1923, B1934; the web seat's W-P1b, computed again in B1953's `verification/web_wp1b_check.py`): the two Weil classes of level 5 are told apart by what is built from products of the frame's lines; the two icosahedral triplets are exchanged by the change of class and not by the line's twin.

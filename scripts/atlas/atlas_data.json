@@ -20009,6 +20009,24 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2074": {
+   "slug": "what every move leaves as it is is the half turn read up to it a closed history is the three sphere with a closed braid in it and the five split as three and two since what the run does to them cannot stand and its square can",
+   "motifs": [
+    "closing",
+    "figure_eight",
+    "eisenstein",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B347",
+    "B353"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B207": {
    "slug": "golden breaking and scale",
    "motifs": [
