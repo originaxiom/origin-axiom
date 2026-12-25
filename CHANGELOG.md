@@ -1,5 +1,13 @@
 # Changelog
 
+## S310b THE ONE HAND FOLLOWS (B2083); THE LEVEL GOES OUT (M150); FOURTEEN AND ONE (P-904, P-920, P-924) (2026-12-25)
+
+- **B2083** (PROVED; main under seal, agy-exp M119 and agy-002 M150 blind, rows 2283, 2284): a field with its spin in all D + 3 directions, D even, can be carried over an odd history by the hand of the further dimensions and by nothing else; with the history's own spin beside it it is the matter of B2071, one wave of one hand on every closed odd history; what has a charge can have no mass of its own, and the neutral state can, in four dimensions. "One half of the forms, the hand by the parity" need not be put in. P-924 closed; a hostile reading is out (M45).
+- **The board:** E08 out, and E12, E13, E15 said of the whole and of matter (E20, E21, E22; agy-002's strict count); E04, E05, E06 said in two lines (E18, E19). Fourteen choices and one whole number. No history is picked any more. P-920 closed.
+- **Q0280** settled: RETURNED, for one word of a definition (V_4 is carried to itself by L and R and does not commute with them) and one of the effect; no number changes.
+- **P-925:** the three tables on what a curved history says of how three waves couple are open and the same (rows 2285, 2286); the page comes next.
+- Rows 2281 (sm3, M44, hostile), 2282 (the SM seat: a change of the one algebra can have a charge), 2283 to 2286. Notes M40 (sm2, hostile), M45 (sm3, hostile), M111 (sm), M151 (agy-002), M120 (agy-exp), M7 (cld-fermat), M162 (the web seat). Pins moved.
+
 ## S310a THE PLAIN THEORY PUTS IN LESS (B2082); B2080 (M38) AND B2078 (M158) READ HOSTILELY; WHAT MATTER IS (P-924) AND WHAT GIVES MASS (P-925), UNDER SEAL (2026-12-25)
 
 - **B2082** (PROVED for its two theorems; the count by three, none seeing another's: main under seal, agy-002 M149, sm3 M43; rows 2273, 2274): by the same rules and for the same end plain SU(5) puts in ten choices and one whole number, the closed histories sixteen and one; ten lines are twins, six are the history's, and no plain line follows from the six. Five is alone among all whole numbers in leaving matter one number of dimensions, and Spin(10) among the spinors; the closed line (K9, row 2275): the five need not be the history's own level. The board is not changed; agy-002 counts (M150). P-923 closed.

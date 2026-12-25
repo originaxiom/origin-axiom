@@ -4,7 +4,7 @@
 
 **The rule.** the owner's ruling of 2026-10-29 (P-418): a total-inputs scoreboard beside '0 of 19' -- the 19, the identification price, and each frame's counted choices; progress = the totals falling. The owner, 2026-11-04 (P-661): a complete picture with its borrowed joints named, so the joints can be earned later.
 
-**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added) | frame E (the closed histories): no row claimed, 16 choices and 1 whole number put in [17 and 3, then 16 and 2, then 14 and 2, then 15 and 2 (with S01, which was never in the numbers before), then 15 and 1, then 16 and 1, now 16 and 1 (a trade: 2 out, 2 in)]
+**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added) | frame E (the closed histories): no row claimed, 14 choices and 1 whole number put in [17 and 3, then 16 and 2, then 14 and 2, then 15 and 2 (with S01, which was never in the numbers before), then 15 and 1, then 16 and 1, then 16 and 1 (a trade: 2 out, 2 in), then 15 and 1, now 14 and 1]
 
 A joint is EARNED only if a banked theorem or law on main supplies it (FORCED-BY-MAIN, or VERIFIED-BY-MAIN for an exact identity checked but not proved); every other joint is BORROWED: CHOSEN, FITTED, MEASURED-INPUT, ANSATZ, FORCED-CLAIMED (a seat's word), REFUTED or UNKNOWN. A joint counts once however many rows it feeds. Progress means the borrowed totals fall.
 
@@ -149,30 +149,28 @@ Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12;
 
 **The joints to earn first (by rows released):** C01 the measure over histories: every move equally likely, each thread weighted by its length (P-845's condition) (chosen, 7 rows); C02 the line class of order 5: the ground's frustrated level (chosen, 7 rows); C03 the Higgs direction: the frame's covariant triplet (chosen, 7 rows); C04 the Higgs reading (S~, S, S): its global bit (chosen, 7 rows); C05 the end: B1667's horocycle of length 2, read point by point (chosen, 7 rows); C06 the channel weights sqrt(2 pi L + c_s) at that end (chosen, 7 rows); C07 the generations' metric H = I (chosen, 7 rows); C08 one coupling for all sectors (no tau and no line: B1928) (chosen, 7 rows).
 
-## Frame E — the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2075)
+## Frame E — the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2083)
 
 *Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own.*
 
-*Status:* claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change.
+*Status:* claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change; beside it: by the same rules the plain theory, with no history, puts in ten choices and one whole number (B2082).
 
-**Put in: 16 choices and 1 whole number** (16 CHOSEN).
+**Put in: 14 choices and 1 whole number** (14 CHOSEN).
 
 | id | what is put in | type | register | basis |
 |---|---|---|---|---|
 | E01 | the tick is an act: exchanging the two records counts as a move (GM5c) | CHOSEN | GENESIS GM5c | B2071 (section 3, row 1), B2074 (section 5) |
 | E02 | a closed history is read as a space | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
 | E03 | an odd history closes along the turn done twice, and two special points stay | CHOSEN | | B2071 (section 3, row 2), B2074 (section 5) |
-| E04 | matter is the forms on that space | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
-| E05 | one half of them: the hand is the parity of the degree | CHOSEN | | B2071 (section 3, row 3), B2074 (section 5) |
-| E06 | there are further dimensions, with lengths and a time, in which matter has a spin | CHOSEN | P-917 (done: how many is no longer put in, for E16 and E17; B2075) | B2071 (section 3, row 4), B2074 (section 5) |
+| E19 | matter carries the history's own spin besides | CHOSEN | P-906 | B2083 (section 2), B2076 (sections 1, 3) |
+| E18 | there are further dimensions, with lengths and a time, and matter has a spin in all directions, the history's and the further ones | CHOSEN | P-917, P-924 | B2083 (sections 1, 2), B2071 (section 3, row 4) |
 | E07 | one copy: the even half of the exterior algebra of its index, and not both | CHOSEN | | B2071 (section 3, row 5), B2074 (section 5) |
-| E08 | matter's index is the run's own level | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
+| E20 | matter's index has as many things as leave exactly one number of further dimensions for what stands (five things on every closed odd history, and four dimensions) | CHOSEN | P-920 | B2082 (sections 1, 4), B2075 (section 1) |
 | E09 | the group of its index is gauged | CHOSEN | | B2071 (section 3, row 6), B2074 (section 5) |
 | E10 | matter is the exterior algebra of its index | CHOSEN | P-918 | B2071 (section 3, row 6), B2074 (section 5) |
-| E12 | a history is read up to the half-turn | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
-| E13 | the half-turn does to the five what it does to the places of the level | CHOSEN | | B2071 (section 3, row 8), B2074 (section 5) |
+| E21 | the history and the forces are read up to a half-turn that does something to the index | CHOSEN | P-910 | B2074 (section 5), B2082 (section 4); agy-002's M150 |
+| E22 | the half-turn turns two of the five, and not four | CHOSEN | P-910 | B2082 (section 4), B2074 (section 3); agy-002's M150 |
 | E14 | there are three copies | CHOSEN | | B2071 (section 3, row 9), B2074 (section 5) |
-| E15 | the history is one on which what stands leaves exactly one number of further dimensions (its level is then five, and that number four) | CHOSEN | P-920 | B2075 (section 4a), B2067 (section 3) |
 | E16 | nothing runs along the history: no field of the forces stands on it, not even a flat one, but what the half-turn does | CHOSEN | P-917 | B2075 (sections 1a, 4), B2071 (section 2) |
 | E17 | nothing else is there: no further field, of matter or of forms | CHOSEN | P-917, P-921 | B2075 (sections 3, 4), B2078 |
 | three | a whole number: how many copies there are | CHOSEN | | with E14 |
@@ -188,3 +186,5 @@ Borrowed joints per claimed row (shared block included): m_u/m_c 12; m_c/m_t 12;
 | 2026-12-25 | 15 | 1 | four | | B2075: the four comes with the five, if nothing else is there |
 | 2026-12-25 | 16 | 1 | | E15 | B2075, section 4a (P-920): the list is for every closed odd history, and which one it is, E15, had never been in the numbers |
 | 2026-12-25 | 16 | 1 | **a trade:** S01, E11 | E16, E17 | B2075, section 4 (agy-002's M142): the four had gone for nothing, and it goes for two; where nothing runs along the history its fields are flat and every state stands |
+| 2026-12-25 | 15 | 1 | E08, E12, E13, E15 | E20, E21, E22 | B2082, section 4 (the closed line's K9; counted strictly by agy-002, M150): five is alone among all whole numbers, so the history's level does no work for it, and no history is picked any more; three of the four are the same lines said of matter and of the whole |
+| 2026-12-25 | 14 | 1 | E04, E05, E06 | E18, E19 | B2083: with a spin in all directions the hand is what carries matter over an odd history, and need not be put in (counted blind by agy-002, M150; the theorem blind by agy-exp, M119) |

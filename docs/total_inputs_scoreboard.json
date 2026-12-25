@@ -1493,7 +1493,7 @@
    }
   },
   "E": {
-   "name": "the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2075)",
+   "name": "the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2083)",
    "claims": [],
    "held_out": [],
    "graded_input": [],
@@ -1528,30 +1528,21 @@
      "same_as": ""
     },
     {
-     "id": "E04",
-     "name": "matter is the forms on that space",
+     "id": "E19",
+     "name": "matter carries the history's own spin besides",
      "type": "CHOSEN",
-     "basis": "B2071 (section 3, row 3), B2074 (section 5)",
+     "basis": "B2083 (section 2), B2076 (sections 1, 3)",
      "feeds": [],
-     "register": "",
+     "register": "P-906",
      "same_as": ""
     },
     {
-     "id": "E05",
-     "name": "one half of them: the hand is the parity of the degree",
+     "id": "E18",
+     "name": "there are further dimensions, with lengths and a time, and matter has a spin in all directions, the history's and the further ones",
      "type": "CHOSEN",
-     "basis": "B2071 (section 3, row 3), B2074 (section 5)",
+     "basis": "B2083 (sections 1, 2), B2071 (section 3, row 4)",
      "feeds": [],
-     "register": "",
-     "same_as": ""
-    },
-    {
-     "id": "E06",
-     "name": "there are further dimensions, with lengths and a time, in which matter has a spin",
-     "type": "CHOSEN",
-     "basis": "B2071 (section 3, row 4), B2074 (section 5)",
-     "feeds": [],
-     "register": "P-917 (done: how many is no longer put in, for E16 and E17; B2075)",
+     "register": "P-917, P-924",
      "same_as": ""
     },
     {
@@ -1564,12 +1555,12 @@
      "same_as": ""
     },
     {
-     "id": "E08",
-     "name": "matter's index is the run's own level",
+     "id": "E20",
+     "name": "matter's index has as many things as leave exactly one number of further dimensions for what stands (five things on every closed odd history, and four dimensions)",
      "type": "CHOSEN",
-     "basis": "B2071 (section 3, row 6), B2074 (section 5)",
+     "basis": "B2082 (sections 1, 4), B2075 (section 1)",
      "feeds": [],
-     "register": "",
+     "register": "P-920",
      "same_as": ""
     },
     {
@@ -1591,21 +1582,21 @@
      "same_as": ""
     },
     {
-     "id": "E12",
-     "name": "a history is read up to the half-turn",
+     "id": "E21",
+     "name": "the history and the forces are read up to a half-turn that does something to the index",
      "type": "CHOSEN",
-     "basis": "B2071 (section 3, row 8), B2074 (section 5)",
+     "basis": "B2074 (section 5), B2082 (section 4); agy-002's M150",
      "feeds": [],
-     "register": "",
+     "register": "P-910",
      "same_as": ""
     },
     {
-     "id": "E13",
-     "name": "the half-turn does to the five what it does to the places of the level",
+     "id": "E22",
+     "name": "the half-turn turns two of the five, and not four",
      "type": "CHOSEN",
-     "basis": "B2071 (section 3, row 8), B2074 (section 5)",
+     "basis": "B2082 (section 4), B2074 (section 3); agy-002's M150",
      "feeds": [],
-     "register": "",
+     "register": "P-910",
      "same_as": ""
     },
     {
@@ -1615,15 +1606,6 @@
      "basis": "B2071 (section 3, row 9), B2074 (section 5)",
      "feeds": [],
      "register": "",
-     "same_as": ""
-    },
-    {
-     "id": "E15",
-     "name": "the history is one on which what stands leaves exactly one number of further dimensions (its level is then five, and that number four)",
-     "type": "CHOSEN",
-     "basis": "B2075 (section 4a), B2067 (section 3)",
-     "feeds": [],
-     "register": "P-920",
      "same_as": ""
     },
     {
@@ -1733,9 +1715,41 @@
       "S01",
       "E11"
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 15,
+     "numbers": 1,
+     "basis": "B2082, section 4 (the closed line's K9; counted strictly by agy-002, M150): five is alone among all whole numbers, so the history's level does no work for it, and no history is picked any more; three of the four are the same lines said of matter and of the whole",
+     "in": {
+      "E20": "matter's index has as many things as leave exactly one number of further dimensions for what stands (five things on every closed odd history, and four dimensions)",
+      "E21": "the history and the forces are read up to a half-turn that does something to the index",
+      "E22": "the half-turn turns two of the five, and not four"
+     },
+     "out": [
+      "E08",
+      "E12",
+      "E13",
+      "E15"
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 14,
+     "numbers": 1,
+     "basis": "B2083: with a spin in all directions the hand is what carries matter over an odd history, and need not be put in (counted blind by agy-002, M150; the theorem blind by agy-exp, M119)",
+     "in": {
+      "E18": "there are further dimensions, with lengths and a time, and matter has a spin in all directions, the history's and the further ones",
+      "E19": "matter carries the history's own spin besides"
+     },
+     "out": [
+      "E04",
+      "E05",
+      "E06"
+     ]
     }
    ],
-   "status": "claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change",
+   "status": "claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change; beside it: by the same rules the plain theory, with no history, puts in ten choices and one whole number (B2082)",
    "head": "Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own."
   }
  }

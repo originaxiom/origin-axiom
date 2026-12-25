@@ -48,7 +48,7 @@ no room on the tick. Three ticks is the least history that has five for its leve
 **Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state and the
 lifts need not be put in: fourteen choices in the place of sixteen, and the numbers four and three (this said thirteen; the least axis was a trade).
 **The four comes with the five (B2075):** matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two. If a field may run along the five, two dimensions stand beside the four, and with a field of forms six and more. So the number goes for two choices: that nothing runs along the history, and that nothing else is there. Of the two whole numbers one is left, the three. **Which history (P-920):** each brings the group of its own level, and only five histories have the level five; that had never been counted. They are the only ones on which what stands leaves one number of further dimensions and no other, so the five and the four can be said with one yes. It is a choice, and no reason for it is known.
-**Beside what? (B2082):** counted by the same strict rules and for the same end, plain SU(5) with no history in it puts in ten choices and one whole number, and the closed histories sixteen and one. Three counts were made, none seeing another's, and they agree line by line. Of all whole numbers five is the only one that leaves matter one number of dimensions, so the five and the four never needed a history. Six lines are the history's own, and no line of the plain list follows from them. *So as a way to save choices the history has not paid. What it has given is places, for a hand, a split and a three.* And the five need not be the history's own level, so that every closed odd history is allowed again, the rigid ones with their fixed numbers too. **What gives mass (P-925):** asked in three places at once, and nothing is said before all three have answered: if it is a change of the history as well, how do the three couple?
+**Beside what? (B2082):** counted by the same strict rules and for the same end, plain SU(5) with no history in it puts in ten choices and one whole number, and the closed histories sixteen and one. Three counts were made, none seeing another's, and they agree line by line. Of all whole numbers five is the only one that leaves matter one number of dimensions, so the five and the four never needed a history. Six lines were the history's own, and no line of the plain list followed from them. The same evening two went off. The five need not be the history's own level, so that every closed odd history is allowed, the rigid ones with their fixed numbers too, and none is picked. **And the one hand follows (B2083):** let matter have its spin in all directions, the history's and the further ones, and carry the history's own spin besides; an odd history turns space over, and only the hand can carry that. *Fourteen choices and one number now, beside ten and one: the history costs five and pays for one. What else it gives is places, for a split and a three.* **What gives mass (P-925):** asked in three places at once, and nothing is said before all three have answered: if it is a change of the history as well, how do the three couple?
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It holds with nothing on the two records, and it is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): three ticks, with any further adds at one place, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two first-order bendings into one more dimension, and there something light can see where it is. Matter has the shape of such a change and is none, since a change of a length has no charge. If it were said to be one all the same, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
@@ -84,24 +84,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1779 |
-| … PROVED | 1268 |
+| arcs with a verdict file | 1780 |
+| … PROVED | 1269 |
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 925 |
-| … “QUEUED” | 322 |
+| … “QUEUED” | 320 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 583 |
+| … “DONE” | 585 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2280 |
+| harvest rows (the last number) | 2286 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2083 | PROVED | “THAT ALL OF MATTER HAS ONE HAND NEED NOT BE PUT IN (PROVED; data-free): a motion that turns the three directions of a closed odd history over, and leaves D further ones, D even, can be carried on a spin of all D + 3 by…” |
 | B2082 | PROVED | “COUNTED BY THE SAME RULES THE PLAIN THEORY PUTS IN TEN CHOICES AND ONE WHOLE NUMBER, AND THE CLOSED HISTORIES SIXTEEN AND ONE (PROVED for its two theorems; the counts by three who did not see each other's; data-free): o…” |
 | B2081 | PROVED | “A STATE ON A CLOSED ODD HISTORY NEEDS FOUR PLACES MORE THAN HANDS BEFORE A WORD CAN BE TOLD FROM ITS REVERSE (PROVED, the SM seat's, gone through by main; data-free): if the commutator of two matrices has rank two or le…” |
 | B2080 | PROVED | “THE THREE WAVES OF MATTER WITH A DIRECTION ARE THE CHANGES OF A HISTORY'S THREE FREE LENGTHS ON A FAMILY WITHOUT END, AND ITS SIZE AND TWO FIRST-ORDER BENDINGS ON A CURVED ONE (PROVED for what they are; data-free): for…” |
@@ -113,18 +114,15 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2074 | PROVED | “WHAT EVERY MOVE LEAVES AS IT IS IS THE HALF-TURN, AND IT SPLITS THE FIVE AS THREE AND TWO (PROVED given B2071's premises and that a history is read up to the half-turn; the SM seat's rule; found blind by agy-exp too; ex…” |
 | B2073 | PROVED | “ON A CLOSED HISTORY THERE IS NO DIAL LEFT (PROVED; the work of the session of the closed line, computed again by main; data-free): of the 28 odd runs of up to eight adds whose undisturbed state has a hand 23 close, with…” |
 | B2072 | PROVED | “THE ONLY LAW THAT NEEDS NOTHING (PROVED for first order by hand and by machine; the general theorem is classical, Palais, Rudakov, Terng, Kirillov; data-free): on a space to which nothing is added, no lengths, no straig…” |
-| B2071 | PROVED | “IF MATTER IS THE FORMS ON A CLOSED HISTORY, THE HAND BEING THE PARITY OF THE DEGREE (PROVED given that premise; exact; data-free; found blind by agy-exp too): the closed space of every run with an odd number of swaps an…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 127)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
 
 - **P-925** (LEAD, 2026-12-25) — “WHAT GIVES MASS, IF IT IS A CHANGE OF THE HISTORY TOO? (the web seat's A168 of 13:40 UTC, row 2279; the closed line's plan K10 of 16:36 UTC, which did not know of it; and main): on three ticks and th…”
-- **P-924** (LEAD, 2026-12-25) — “WHAT IS MATTER, IN HOW MANY LINES? (main, after the three counts of B2082): the board takes three lines to say what matter is, E04, E05 and E06, and the plain theory two. If matter has its spin in al…”
 - **P-921** (LEAD, 2026-12-25) — “SIX FURTHER DIMENSIONS? (agy-002's M142, and main): with one field of forms beside and a history closed without an axis the two things that have no reason in four dimensions have one in six: exactly…”
-- **P-920** (LEAD, 2026-12-25) — “WHICH HISTORY? (main, going through its own list; the measure is sm3's, M35): the list of what the line of closed histories puts in is for every closed odd history, and each has the group of its own…”
 - **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
@@ -161,9 +159,12 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-722** (LEAD, 2026-11-06) — “WHAT IS WRONG WITH OUR EXPECTATIONS ABOUT THE SCALE (the owner, 2026-11-06: 'is there somwthing wrong with ournunderatanding and expectations abou the scale?'). Main's answer: (1) an absolute energy…”
 - **P-721** (LEAD, 2026-11-06) — “THE OBJECT-NATIVE LEVEL (the owner, 2026-11-06: 'Seek object-native', keeping 'stop choosing' strict): the object's own dynamics on the fibre torus is the monodromy as a linear symplectic map (B1341'…”
 - **P-719** (LEAD, 2026-11-06) — “THE SCALE WALL TESTED (R75-7; the owner, 2026-11-06, choosing 'Test the wall' over restating the goal): main re-read B151 and B660 in full. (1) An ABSOLUTE energy cannot come from the object — topolo…”
+- **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
+- **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
 
 ## The last landings (CHANGELOG)
 
+- “S310b THE ONE HAND FOLLOWS (B2083); THE LEVEL GOES OUT (M150); FOURTEEN AND ONE (P-904, P-920, P-924) (2026-12-25)”
 - “S310a THE PLAIN THEORY PUTS IN LESS (B2082); B2080 (M38) AND B2078 (M158) READ HOSTILELY; WHAT MATTER IS (P-924) AND WHAT GIVES MASS (P-925), UNDER SEAL (2026-12-25)”
 - “S309z THE SAME COUNT FOR THE PLAIN THEORY, ASKED BLIND TWICE (P-923) (2026-12-25)”
 - “S309y A STRICT COUNT, NO SHORTER (M147); WHAT IT TAKES TO TELL A HISTORY FROM ITS REVERSE (B2081); B2079 READ HOSTILELY (M146) (P-904, P-916, P-920) (2026-12-25)”
@@ -171,11 +172,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)”
 - “S309v B2075 READ HOSTILELY (M142); SIX FURTHER DIMENSIONS (B2078); TWO OUT AND TWO IN ON THE BOARD (P-904, P-910, P-917, P-919, P-921) (2026-12-25)”
 - “S309u WHICH HISTORY: ONE MORE ON THE LIST (P-920; B2075, SECTION 4a; FRAME E, E15) (2026-12-25)”
-- “S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S310a, with B2082 (PROVED for its theorems), no run chosen).** The plain theory has been counted by the rules by which the line of closed histories is counted, three times, none seeing another's: ten choices and one whole number, against sixteen and one. Ten lines are the same. The other six are the history, and none of the ten follows from them. The five and the four come together for every whole number tried and proved, with no history (B2082). So as a way to put in less the history has paid for nothing yet; whether it is to be judged by more than that is the author's to say. **What it opens:** the five need not be the history's own level (the closed line's K9, agy-002…”
+“LATEST (2026-12-25, S310b, with B2083 (PROVED), no run chosen).** Two lines have gone off the list in one evening, and nothing came in for them: **fourteen choices and one whole number,** beside the plain theory's ten and one. *The history's level:* the five needs none (B2082), and agy-002 has counted it strictly, with the half-turn said cleanly; so no history is picked any more, every closed odd one does the same in the light. *The one hand:* let matter have its spin in all directions, the history's and the further ones, and carry the history's own spin besides; an odd history turns space over, only the hand of the further dimensions can carry that, and so one wave of one hand stands and n…”
 
 ## Completeness (nothing skipped silently)
 

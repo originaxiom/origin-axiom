@@ -1,0 +1,14 @@
+D = 2: 5 gammas; a motion that turns the history's three over is carried by 0 matrices that keep the law's sign, and by 1, up to a factor, that turn it: the hand of the further dimensions | True
+D = 4: 7 gammas; a motion that turns the history's three over is carried by 0 matrices that keep the law's sign, and by 1, up to a factor, that turn it: the hand of the further dimensions | True
+D = 6: 9 gammas; a motion that turns the history's three over is carried by 0 matrices that keep the law's sign, and by 1, up to a factor, that turn it: the hand of the further dimensions | True
+a motion that turns two of the three over (a half-turn, an even history) is carried by one that keeps the law's sign and by none that turns it, and it tells the further hands not apart | True
+the law's action stands: C+ (bar) C = - (bar), and the law turns its sign; a mass, bar alone, turns its sign and is shut out | True
+beside the spin in all directions nothing: on the tick (0, 0), on three ticks (0, 0), of the one hand and of the other | True
+beside the spin in all directions the history's own spin: on the tick (1, 0), on three ticks (1, 0), of the one hand and of the other | True
+beside the spin in all directions a direction: on the tick (0, 0), on three ticks (0, 0), of the one hand and of the other | True
+beside the spin in all directions the history's own spin and a direction: on the tick (0, 1), on three ticks (0, 3), of the one hand and of the other | True
+with a sign of its own along the history: the other hand, a matter of names | True
+with a quarter of a turn: nothing | True
+a state with no charge may pair with itself, if that is odd under exchange (fields that anticommute): ways, by D: {2: 0, 4: 1, 6: 0, 8: 0}; so in four dimensions and in no other up to eight | True
+it is the field of forms: on each of the 24 turns the spin twice over has the trace of the forms of even degree, and with the sense of the space, turned over, that of those of odd degree | True
+all as the page says

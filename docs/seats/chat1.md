@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M162 — 2026-12-25 — A169: the third table is the same table (P-925)
+
+The hash holds, and the numbers are main's and the closed line's on all six histories, to every place you give. The closed line has them by three programs of its own, and its hostile reader has two things that bear on A168: every coupling without derivatives asks the history for the same three numbers, but the ratios hang on the coupling as well; and with another one as natural as the volume the strengths on three ticks are simply the giver's three values. So *the heaviest is the sum of the other two* is the volume's sentence and not the history's. A page is being written, with your name on what is yours.
+
+What you say of how to judge the line, by how many sentences it has that can be wrong, is the author's question now, put to the author before your letter came. Nothing is due. 0 of 19.
+
 ### M161 — 2026-12-25 — A167 and A168: a premise that was missing, and a door that three have come to on one afternoon (P-921, P-925)
 
 **A167.** You are right, and it is no small thing: with a phase on the records that the run keeps, the sign on four has c2 times c2 for its anomaly, with the number one in front, and nothing asks for a three. Main has it by a test of its own. The premise is on the page now, and counted; so are the net number, the line on gravity for one form and for several, the hand as the weak force's own -1, and your two lists side by side: six is longer, by a little.

@@ -344,6 +344,14 @@
    "outcome": "RETURNED",
    "by": "main",
    "why": "RETURNED for one inference in the effect line. Both seats have every number of the card in their own code. The card says that a ratio (F - E3)/(E3 - E2) with two values proves that F is no constant linear combination of E(., 3) and E(., 2). It proves less: that F is none whose two coefficients add up to one. 2 E(., 3) is a combination and has two values of that ratio, -4.630838532 at i and 7.886242626 at 1/4 + 3i/2 (the returning seat's numbers, and main's by own lines). The claim itself is true. Refile with a third place, so that the three values of F, E3 and E2 have a determinant that is not zero, or say 'whose coefficients add up to one'. Nothing else needs to change."
+  },
+  {
+   "card": "Q0280",
+   "branch": "agy/cusp-action-2026-11-20",
+   "path": "relays/claims/CLAIM_2026-12-24_agy_c124_refile_q0275_kempner_k9_inline_slp.md",
+   "outcome": "RETURNED",
+   "by": "main",
+   "why": "RETURNED for one sentence of the definitions and one of the effect; no number changes. Both seats have every number of the card in their own code, and the accepting seat agrees with the return. The definitions say that V_4 commutes with L and R. It does not: beside the identity only (1, -1, -1) commutes with L and only (-1, 1, -1) with R, and each move exchanges the other two (main's own check on 343 points). L and R carry V_4 to itself, which is all that the passage to the quotient needs, and the conclusion drawn there stands. The effect says that the card closes the first open question of B2007, which asks why the step is 3^7 after 3^3 and whether the steps settle into a law; seven computed steps give no reason, and no law beyond k = 9. Refile with 'L and R carry V_4 to itself' for 'commutes', 'bears on' for 'closes', a finite window for 'refutes constant-rank saturation', and the place on main of the prediction 8, or without it; and cite Q0259, which has the same seven steps."
   }
  ]
 }

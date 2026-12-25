@@ -70,7 +70,7 @@ its parity. For even N, four and up, every k stands. For odd N just those stand 
 
 **Does any of the ten follow from these six? By all three counts, none.** Where one would look:
 
-- **The one hand.** It comes out of the board, and not out of the six alone: without E05 the one wave comes in both hands (sm3). *What matter is takes three lines there (E04, E05, E06) and two in the plain theory. Whether it has to is asked again, blind (P-924).*
+- **The one hand.** It comes out of the board, and not out of the six alone: without E05 the one wave comes in both hands (sm3). *What matter is takes three lines there (E04, E05, E06) and two in the plain theory. Whether it has to is asked again, blind (P-924).* *[The same evening, B2083: it takes two. With its spin in all directions matter has one hand on an odd history by itself. So the history pays for this line.]*
 - **The five.** The history offers a level, and which level is a choice again (E15). The plain theory makes the same choice among all numbers and gets the same five.
 - **The split.** Two lines here and two there. If it could be shown that a history *has* to be read up to the half-turn, it would be one against two (P-910).
 - **The three.** The history has places for it (B2067, B2076, B2080) and no reason.
@@ -85,7 +85,9 @@ The board has "matter's index is the run's own level" (E08), and "the history is
 
 **What it costs.** The five no longer comes from a history. And nothing on the board would say any more which history it is; the light world is the same on all of them, as long as light waves are constant.
 
-**What it does to the count is not settled, and nothing is changed on the board.** Main makes it fifteen and one: one line out, and the half-turn's line said outright, *it turns two of the five,* as in the plain theory's lines 8 and 9, where none of the three counters has charged anything for places. The closed line's own reader makes it sixteen and one, strictly: the half-turn turned two of the five because the five were places, and what gave them their places was E08; that has to be put in by itself. agy-002 is asked to count it (M150).
+**What it does to the count is not settled, and nothing is changed on the board.** Main makes it fifteen and one: one line out, and the half-turn's line said outright, *it turns two of the five,* as in the plain theory's lines 8 and 9, where none of the three counters has charged anything for places. The closed line's own reader makes it sixteen and one, strictly: the half-turn turned two of the five because the five were places, and what gave them their places was E08; that has to be put in by itself. agy-002 was to count it.
+
+*[It has (M150, harvest row 2283): **fifteen and one,** if the places are dropped and the half-turn is said cleanly: "the history and the forces are read up to a half-turn that does something to the index", and "it turns two of the five, and not four", as in the plain theory's lines 8 and 9. The closed line's reader was right about that line's own wording, which had kept the places of a count. The board has it so now. And agy-002's unwelcome word stands: the saving is had by cutting the five off from the history.]*
 
 ## 5. What a count does not see
 

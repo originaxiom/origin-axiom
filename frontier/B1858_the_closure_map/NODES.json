@@ -2007,18 +2007,18 @@
   "layer": "5 values",
   "kind": "record",
   "grade": "RECORD",
-  "text": "The frame of the closed histories claims no row of the nineteen. It puts in 16 choices and 1 whole number (17 and 3 when it was first counted).",
+  "text": "The frame of the closed histories claims no row of the nineteen. It puts in 14 choices and 1 whole number (17 and 3 when it was first counted).",
   "pins": [
    [
     "docs/TOTAL_INPUTS_SCOREBOARD.md",
-    "**Put in: 16 choices and 1 whole number**"
+    "**Put in: 14 choices and 1 whole number**"
    ]
   ],
   "rows": [
    "P-915"
   ],
   "arcs": [
-   "B2075"
+   "B2083"
   ],
   "note": "",
   "by_type": {},

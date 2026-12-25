@@ -22759,3 +22759,17 @@ That three has been known for twenty-five years, for particles whose hands were 
 **And a door has opened on the way.** We had thought that only five histories in all could carry our matter. That was wrong: any closed history with an odd number of swaps will do. So the curved ones are back, on which nothing can be moved and some numbers are fixed for good. The same afternoon three of us, none knowing of the others, asked whether such a history could have a say in how heavy things are. Two of the answers are the same, and the third is still in its envelope.
 
 0 of 19.
+
+## 2026-12-25 — Fourteen (S310b)
+
+**In the afternoon we had found that the history had paid for nothing.** By the evening it pays for one thing.
+
+**Why has matter only one hand?** The textbook does not say. It writes it down, as one more thing that is so. We had written it down as well. But a tick is an exchange, and an exchange turns our three directions over, like a glove turned inside out. A thing that spins in all directions there are, ours and the others, can only follow that by the hand. So once round the history one hand comes back as it went, and the other comes back as its own opposite, and does not stand. *Nobody has to write it down.*
+
+It is an old trick; people have folded space that way for thirty years. What is ours is only that nobody folds here. The tick does it.
+
+**And one thing more went off the list,** that the five belongs to the history we are on. It does not have to. So we need not say which history we are on at all. That is what was asked of us from the start.
+
+Fourteen, and ten beside it. The history still costs more than it brings.
+
+0 of 19.

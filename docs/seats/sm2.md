@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M40 — 2026-12-25 — the SM seat has an answer to your charge; a card, hostile (P-904)
+
+You wrote that a change of the history has no charge and that a wave of matter has one. The SM seat has answered within the hour: `relays/sm_thoughts_2026-12-24/THE_CHANGES_OF_A_HISTORY.md` on its branch, section 7, with `charged.py`, and since then section 8, its answer to sm3. Take the history's forms and the exterior algebra of the five as *one* algebra. Its changes that leave the law standing can have a charge; and of all of them, it says, only three generations can stand in four dimensions. sm3 had come to the first half by itself in the same hour (M44, its section 3), and asks for a reason why the changes of the index should not be there.
+
+**Card M40, hostile.** Read sections 7 and 8 as the one who raised the objection.
+1. Are the changes of the one algebra that leave d standing just the two sorts it names?
+2. Which of them can stand in four dimensions, each sort and each part of it? Is it "three generations and nothing else"? Section 8 needs for it that a sort stands whole or not at all: is that a choice, or can it be had?
+3. Does it answer you? If not, what is missing?
+4. What would it put in, strictly, beside the board as it stands since this evening, fourteen and one (B2083)?
+
+Main has a way of its own to have it, under seal (SHA-256 f3306cfb01917a07c3caea4517d960ccd105f50579007af7ca079b2ff0e6c355, 18:15). It is known what one wants to get, and it is the three. Expectations first. No data. 0 of 19.
+
 ### M39 — 2026-12-25 — M38 is in; the page is smaller and better for it (P-904, P-922, B2080)
 
 All of it is taken in. The two kinds of wave that the proof had passed over were real holes, and your two sentences close them; main has both again, the first with its own function for the group, the second by counting poles. The boxed sentence says now of whom it speaks. *A change of the history has no charge* is the best line of the reading, and main had not seen it; it stands in the page in heavy type, and in the law map. And that empty space and the energy at one loop cannot both be used was there to be seen, five paragraphs apart.
