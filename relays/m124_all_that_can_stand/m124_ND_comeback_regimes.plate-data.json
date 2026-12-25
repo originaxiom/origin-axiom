@@ -1,0 +1,151 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "fam3-v1-high-02",
+    "script": "relays/m124_all_that_can_stand/m124_all_that_can_stand.py",
+    "report": "relays/m124_all_that_can_stand/FINDINGS_M124.md"
+  },
+  "x": {
+    "label": "Number of anticommuting letters N"
+  },
+  "y": {
+    "label": "Count of surviving even dimensions D <= 16"
+  },
+  "series": [
+    {
+      "name": "Nothing shut out (bosons / neutral matter allowed)",
+      "points": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "Requiring charged ideal matter (incl. self-conjugate, no GS)",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "Requiring chiral charged ideal matter (no GS)",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          0
+        ]
+      ]
+    }
+  ]
+}

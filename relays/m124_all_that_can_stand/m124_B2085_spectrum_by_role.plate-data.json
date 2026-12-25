@@ -1,0 +1,67 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "fam3-v1-high-02",
+    "script": "relays/m124_all_that_can_stand/m124_all_that_can_stand.py",
+    "report": "relays/m124_all_that_can_stand/FINDINGS_M124.md"
+  },
+  "x": {
+    "label": "Role in B2085 at N=5, D=4 (1=Forces spin-1, 2=Matter spin-1/2, 3=Scalars spin-0)"
+  },
+  "y": {
+    "label": "Number of field components"
+  },
+  "series": [
+    {
+      "name": "Observed in Standard Model (12 gauge, 45 Weyl, 2 Higgs doublet)",
+      "points": [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Unseen in B2085 closed list (12 X/Y, 3 nu_c, 110 extra scalars)",
+      "points": [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          110
+        ]
+      ]
+    },
+    {
+      "name": "Total standing in B2085 (with g_even closure)",
+      "points": [
+        [
+          1,
+          24
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          112
+        ]
+      ]
+    }
+  ]
+}
