@@ -1,0 +1,4 @@
+anomaly of the exterior powers 0..5: [0, 1, 1, -1, -1, 0]
+sort 1, a direction of the space times: the even half 0, the odd half 0
+sort 2, a change of the five's letters, odd powers: size 80, anomaly -16; [(1, 'trace part: size 1, anomaly 0', 'rest: size 24, anomaly 0'), (3, 'trace part: size 10, anomaly 1', 'rest: size 40, anomaly -16'), (5, 'trace part: size 5, anomaly -1', 'rest: size 0, anomaly 0')]
+sort 2, a change of the five's letters, even powers: size 80, anomaly -16; [(0, 'trace part: size 0, anomaly 0', 'rest: size 5, anomaly -1'), (2, 'trace part: size 5, anomaly 1', 'rest: size 45, anomaly -6'), (4, 'trace part: size 10, anomaly -1', 'rest: size 15, anomaly -9')]
