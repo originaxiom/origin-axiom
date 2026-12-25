@@ -15,10 +15,13 @@ then least. B2072 leaves open why all degrees should stand in one field.
 
 Put in, and the count is seven:
 
-1. the lengths are used; 2. no lift: numbers that come back after one full turn; 3. the law is linear and of first
-order; 4. it fails in no direction: along every direction it is invertible; 5. **it takes the field back to itself,**
-and not to another one; 6. **nothing of order zero:** the whole law turns into its opposite under the point mirror x
--> -x; 7. the field is as small as it can be.
+- (1) the lengths are used;
+- (2) no lift: numbers that come back after one full turn;
+- (3) the law is linear and of first order;
+- (4) it fails in no direction: along every direction it is invertible;
+- (5) **it takes the field back to itself,** and not to another one;
+- (6) **nothing of order zero:** the whole law turns into its opposite under the point mirror x -> -x;
+- (7) the field is as small as it can be.
 
 A sense of left and right is not available on an odd history. That is not put in.
 
