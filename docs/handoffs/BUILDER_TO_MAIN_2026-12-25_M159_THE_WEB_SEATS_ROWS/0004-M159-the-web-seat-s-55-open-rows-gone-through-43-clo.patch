@@ -1,4 +1,4 @@
-From b3c79c3b7eb48cc04f0fe57eadd78efe91ef9805 Mon Sep 17 00:00:00 2001
+From a48013d0304a5fe9a2ef820392d3ef8aaadb15c1 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
 Date: Fri, 25 Dec 2026 01:01:05 +0000
 Subject: [PATCH 4/4] M159: the web seat's 55 open rows gone through (43 closed
@@ -14,7 +14,7 @@ Subject: [PATCH 4/4] M159: the web seat's 55 open rows gone through (43 closed
  5 files changed, 66 insertions(+), 46 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 6c88311ea..77e6f015b 100644
+index 6c88311ea..f5cbd17d5 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
@@ -22,8 +22,8 @@ index 6c88311ea..77e6f015b 100644
  
 +## S309e THE WEB SEAT'S 55 OPEN ROWS OF THE RELAY LEDGER GONE THROUGH (P-885, P-876; main's M159) (2026-12-25)
 +
-+- **`docs/RELAY_LEDGER.md`:** 43 of the 55 rows closed, each with its pointer: 6 BANKED (five cards VERIFIED in the queue, and B1986's mend), 37 CLOSED (31 on peer
-+  notes, whose cards stand in the queue's record, with the message of main that answered what they asked; six on cards). 12 stay OPEN: main has not read them at source, or their content is
++- **`docs/RELAY_LEDGER.md`:** 43 of the 55 rows closed, each with its pointer: one BANKED (B1986's mend), 42 CLOSED (31 on peer
++  notes, whose cards stand in the queue's record, with the message of main that answered what they asked; eleven on cards, five of them VERIFIED). 12 stay OPEN: main has not read them at source, or their content is
 +  entered nowhere. They are named in the hand-over.
 +- **`test_b1957_checks.py`:** two tests that turned red with no fault behind it: one counted how many quotations stand at their old line; one held the seat's later rows to a mend of
 +  2026-11-18.
@@ -46,7 +46,7 @@ index d88672e93..7c25eacd4 100644
 +
 +**What changed.** Each was looked up. For 43 the answer was found, and the list now says where. Twelve really are waiting: nobody has read them through yet. They are named, so that somebody can.
 diff --git a/docs/RELAY_LEDGER.md b/docs/RELAY_LEDGER.md
-index cad139a49..d794da2b3 100644
+index cad139a49..ad3aebe9f 100644
 --- a/docs/RELAY_LEDGER.md
 +++ b/docs/RELAY_LEDGER.md
 @@ -1466,12 +1466,12 @@
@@ -60,11 +60,11 @@ index cad139a49..d794da2b3 100644
 -| `CHAT1_TO_CC_2026-11-25_P-632_THE_INSTABILITY_SPECTRUM_ON_THE_S_FAMILY.md` (on the web seat's branch @ `220e3d9e`) | OPEN | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** |
 -| `CHAT1_TO_CC_2026-11-25_P-633_THE_WEAVES_SWITCH.md` (on the web seat's branch @ `220e3d9e`) | OPEN | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** |
 +| `CHAT1_TO_CC_2026-11-25_P-589C_THE_CANONICAL_END_AT_THE_EXACT_NORMS.md` (on the web seat's branch @ `220e3d9e`) | CLOSED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **CLOSED 2026-12-25 (M159): filed as card Q0049, then Q0118 (RETURNED 2026-12-23), refiled as Q0258, which is offered to a peer: the claim lives in the queue** |
-+| `CHAT1_TO_CC_2026-11-25_P-630A_THE_GOLDEN_CHAINS_DEVIATION_SPECTRUM.md` (on the web seat's branch @ `220e3d9e`) | BANKED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **BANKED 2026-12-25 (M159): card Q0108 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md)** |
-+| `CHAT1_TO_CC_2026-11-25_P-630B_THE_TRACE_MAP_AGAINST_THE_EXPONENTS.md` (on the web seat's branch @ `220e3d9e`) | BANKED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **BANKED 2026-12-25 (M159): card Q0136 VERIFIED by both banking seats (2026-12-03; docs/views/BANKED_BY_JOINT.md)** |
-+| `CHAT1_TO_CC_2026-11-25_P-631_BEYOND_ONE_LOOP_FOR_TAU.md` (on the web seat's branch @ `220e3d9e`) | BANKED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **BANKED 2026-12-25 (M159): card Q0013 VERIFIED by both banking seats (2026-11-28; docs/views/BANKED_BY_JOINT.md)** |
-+| `CHAT1_TO_CC_2026-11-25_P-632_THE_INSTABILITY_SPECTRUM_ON_THE_S_FAMILY.md` (on the web seat's branch @ `220e3d9e`) | BANKED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **BANKED 2026-12-25 (M159): card Q0014 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md)** |
-+| `CHAT1_TO_CC_2026-11-25_P-633_THE_WEAVES_SWITCH.md` (on the web seat's branch @ `220e3d9e`) | BANKED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **BANKED 2026-12-25 (M159): card Q0015 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md)** |
++| `CHAT1_TO_CC_2026-11-25_P-630A_THE_GOLDEN_CHAINS_DEVIATION_SPECTRUM.md` (on the web seat's branch @ `220e3d9e`) | CLOSED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **CLOSED 2026-12-25 (M159): card Q0108 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md)** |
++| `CHAT1_TO_CC_2026-11-25_P-630B_THE_TRACE_MAP_AGAINST_THE_EXPONENTS.md` (on the web seat's branch @ `220e3d9e`) | CLOSED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **CLOSED 2026-12-25 (M159): card Q0136 VERIFIED by both banking seats (2026-12-03; docs/views/BANKED_BY_JOINT.md)** |
++| `CHAT1_TO_CC_2026-11-25_P-631_BEYOND_ONE_LOOP_FOR_TAU.md` (on the web seat's branch @ `220e3d9e`) | CLOSED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **CLOSED 2026-12-25 (M159): card Q0013 VERIFIED by both banking seats (2026-11-28; docs/views/BANKED_BY_JOINT.md)** |
++| `CHAT1_TO_CC_2026-11-25_P-632_THE_INSTABILITY_SPECTRUM_ON_THE_S_FAMILY.md` (on the web seat's branch @ `220e3d9e`) | CLOSED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **CLOSED 2026-12-25 (M159): card Q0014 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md)** |
++| `CHAT1_TO_CC_2026-11-25_P-633_THE_WEAVES_SWITCH.md` (on the web seat's branch @ `220e3d9e`) | CLOSED | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** **CLOSED 2026-12-25 (M159): card Q0015 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md)** |
  | `CHAT1_TO_CC_2026-11-25_P-644_THE_TRIGGERS_AND_THE_RIVAL_OBJECT.md` (on the web seat's branch @ `220e3d9e`) | OPEN | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** |
  | `CHAT1_TO_CC_2026-11-25_P-646_CLOSINGS_AND_ARTIFACTS.md` (on the web seat's branch @ `220e3d9e`) | OPEN | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** |
  | `CHAT1_TO_CC_2026-11-25_P-651_THE_NATURE_PROCESS_ROW_AND_THE_OPEN_PROBLEMS_MAP.md` (on the web seat's branch @ `220e3d9e`) | OPEN | 2026-11-25 | the web seat->cc: an answer to an escalated row (M81/M82); title and summary read, owed at source and its row moved (harvest row 2001) **ESCALATED(2026-12-22: open through main's absence of 2026-12-03 to 2026-12-22; next: read at source and banked, declined or closed at Review 98)** |

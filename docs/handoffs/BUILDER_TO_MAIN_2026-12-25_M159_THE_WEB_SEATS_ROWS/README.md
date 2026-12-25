@@ -43,11 +43,11 @@ The state of each card is the queue's at `ba339ccaa`.
 | relay | now | evidence |
 |---|---|---|
 | 2026-11-25 P-589C THE CANONICAL END AT THE EXACT NORMS | CLOSED | filed as card Q0049, then Q0118 (RETURNED 2026-12-23), refiled as Q0258, which is offered to a peer: the claim lives in the queue |
-| 2026-11-25 P-630A THE GOLDEN CHAINS DEVIATION SPECTRUM | BANKED | card Q0108 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md) |
-| 2026-11-25 P-630B THE TRACE MAP AGAINST THE EXPONENTS | BANKED | card Q0136 VERIFIED by both banking seats (2026-12-03; docs/views/BANKED_BY_JOINT.md) |
-| 2026-11-25 P-631 BEYOND ONE LOOP FOR TAU | BANKED | card Q0013 VERIFIED by both banking seats (2026-11-28; docs/views/BANKED_BY_JOINT.md) |
-| 2026-11-25 P-632 THE INSTABILITY SPECTRUM ON THE S FAMILY | BANKED | card Q0014 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md) |
-| 2026-11-25 P-633 THE WEAVES SWITCH | BANKED | card Q0015 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md) |
+| 2026-11-25 P-630A THE GOLDEN CHAINS DEVIATION SPECTRUM | CLOSED | card Q0108 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md) |
+| 2026-11-25 P-630B THE TRACE MAP AGAINST THE EXPONENTS | CLOSED | card Q0136 VERIFIED by both banking seats (2026-12-03; docs/views/BANKED_BY_JOINT.md) |
+| 2026-11-25 P-631 BEYOND ONE LOOP FOR TAU | CLOSED | card Q0013 VERIFIED by both banking seats (2026-11-28; docs/views/BANKED_BY_JOINT.md) |
+| 2026-11-25 P-632 THE INSTABILITY SPECTRUM ON THE S FAMILY | CLOSED | card Q0014 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md) |
+| 2026-11-25 P-633 THE WEAVES SWITCH | CLOSED | card Q0015 VERIFIED by both banking seats (2026-12-01; docs/views/BANKED_BY_JOINT.md) |
 | 2026-11-25 W-LV1 WHICH LEVELS THE CONTENT TIES | CLOSED | filed as card Q0046 and settled on main (queue/SETTLEMENTS.json: RETURNED; the tie arithmetic holds exactly under both seats' code, one failure condition does not); P-845's row carries the result |
 | 2026-11-25 V1 VERIFYING THE DAYS WORK | BANKED | read in full by main; its finding on **B1986** mended there and credited (harvest row 2018) |
 | 2026-11-28 THE CARDS REFILED | CLOSED | answered in M88; its six cards are Q0011 to Q0016 in the queue: Q0013, Q0014 and Q0015 VERIFIED, Q0011 refiled to Q0171 and Q0012 to Q0136, both VERIFIED, Q0016 AT_BANKING |
