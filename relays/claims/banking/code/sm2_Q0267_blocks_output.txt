@@ -1,0 +1,9 @@
+mod 243: |O| 5832, |G_5| = 216 * 243, stabilizer 9 = <C> x <K_p>: True; |K_27| 27, normal, free, holds the cubes: True; orbits 216; relations mod K_27: True
+nine blocks: unitary with all relations True, unchanged under a random transversal True; [26, 23, 23] exactly at [(0, 0), (1, 2), (2, 1)]; B_(1,2): tr H_1 [165, 138, 129], H_2 [165, 138, 129], K^2 [0, 55404, 43740], K^3 [0, -839808, 308367]; net K^3 by block {(0, 0): 0, (0, 1): 0, (0, 2): 0, (1, 0): 0, (1, 1): 0, (1, 2): -531441, (2, 0): 0, (2, 1): 531441, (2, 2): 0}; K_skew = 0 on m = 0: True
+mod 729: A_6 layers [2, 3, 7], order 531441, centre of order 59049; [C, Z] of order 729; [A_6, A_6] of order 3, free on the orbit, inside [C, Z(A_6)]: True; M = [3, 3, 9]; |H_6| = 3 * 729, |[H_6, H_6]| = 27, 3-torsion of H_6^ab = 3 * 9
+the 81 characters of M restrict 3 to 1 onto 27; split [34992, 17280, 216]; core sectors by kind (ninth root?, three summands): {'(False, ((23, 23, 26), (24, 24, 24), (24, 24, 24)))': 27, '(True, ((23, 24, 25), (23, 24, 25), (23, 24, 25)))': 54}; summed by j: {0: [(74, 71, 71)], 1: [(71, 74, 71)], 2: [(71, 71, 74)]}
+DECISIVE: mod 243 the orders, H_5 = <C> x <K_p>, K_27 normal, free, of order 27, with 216 orbits, and all relations mod K_27: True
+DECISIVE: the nine blocks are unitary representations, gauge-invariant, with [26, 23, 23] at (0,0), (1,2), (2,1) only, and the traces as printed: True
+DECISIVE: mod 729 |H_6| = 2187 with abelianization [3, 3, 9], [A_6, A_6] inside [C, Z(A_6)], M = [3, 3, 9]: True
+DECISIVE: all 81 bundles split [34992, 17280, 216]; the core sums to [74, 71, 71] at j = 0; 54 bundles with [23, 24, 25] three times, 27 with one [23, 23, 26]: True
+RESULT: ACCEPT: every part reproduces
