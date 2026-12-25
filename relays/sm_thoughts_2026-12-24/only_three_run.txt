@@ -1,0 +1,19 @@
+1. terms with two changes and one difference, by the number n of directions: which degrees meet
+   n = 1: none | the rods (degree one) with one another: False | terms of the rods with no difference: of order 1 | x to -x turns the space over: True
+   n = 2: 0 with 1 | the rods (degree one) with one another: False | terms of the rods with no difference: of order 2 | x to -x turns the space over: False
+   n = 3: 0 with 2, 1 with 1 | the rods (degree one) with one another: True | terms of the rods with no difference: of order 3 | x to -x turns the space over: True
+   n = 4: 0 with 3, 1 with 2 | the rods (degree one) with one another: False | terms of the rods with no difference: of order 4 | x to -x turns the space over: False
+   n = 5: none | the rods (degree one) with one another: False | terms of the rods with no difference: of order 5 | x to -x turns the space over: True
+   n = 6: none | the rods (degree one) with one another: False | terms of the rods with no difference: of order 6 | x to -x turns the space over: False
+   n = 7: none | the rods (degree one) with one another: False | terms of the rods with no difference: of order 7 | x to -x turns the space over: True
+   n = 8: none | the rods (degree one) with one another: False | terms of the rods with no difference: of order 8 | x to -x turns the space over: False
+2. n = 3: the term is symmetric in its two changes: True | rank 4 of 9 | mere shifts, on either side, drop out: True | and nothing else does: True | signs of its values: [-1, 0, 1]
+   n = 4: two rods would need two differences, k and k again on forms that change sign: 0 - a difference of a difference
+3. on three ticks the term of order three is six times k1*k2*k3
+   with the measure on five letters three changes meet if they have five letters together: ["1 1 1'", '1 5 5bar', '1 10 10bar', '5 5 10bar', '5 10 10']
+   two of matter (even) and one that is not: ["1 1 1'", '1 5 5bar', '1 10 10bar', '5 10 10'] | 10 with 5bar, which d and e would need: False
+   the strengths of the three copies are the roots of -H1**2*l - 2*H1*H2*H3 - H2**2*l - H3**2*l + l**3 = 0: they add up to nothing (B2084 has it)
+4. n = 2: K keeps the measure: True, the trace of K K is 9, and with a shift added 9
+4. n = 3: K keeps the measure: True, the trace of K K is 4, and with a shift added 4
+4. n = 4: K keeps the measure: True, the trace of K K is 319, and with a shift added 319
+4. n = 5: K keeps the measure: True, the trace of K K is 960, and with a shift added 960
