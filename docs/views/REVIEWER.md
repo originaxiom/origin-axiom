@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1783** |
-| words of findings prose | **1,697,935** |
+| research arcs with findings | **1784** |
+| words of findings prose | **1,701,116** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1783** (100.0 %) |
+| arcs carrying an authored verdict | **1784** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1271 |
+| PROVED | 1272 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,12 +65,12 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2085`** (3922 words, 0 locks)  
-“EVERYTHING THAT CAN CHANGE IN A CLOSED HISTORY'S FORMS AND N LETTERS TAKEN AS ONE ALGEBRA (PROVED; the thought the SM seat's; data-free): a change that leaves the law standing sends the places to anything and the letters to what is closed; of what stands on a closed odd history with no axis the places' changes come three times for each element of the letters' algebra, of one hand, the letters' once, of the other, and every one of these takes the places' into themselves; for every N from three on and every even number of further dimensions the odd changes of the letters, whole, have an anomaly, and those of the places have none just where the even half of the letters has none, for five letters in four dimensions alone; and for five letters in four dimensions whatever every ordinary change that stands takes into itself, and has no anomaly, is none to three whole generations; so if matter is what can change while the law and the measure stand, and all that can stand does, it is the odd changes of the history's places, three generations with their charges, because a history has three directions; neither is shown, and a hostile reader calls it a place for three generations and not a reason.”  
-`B2085_everything_that_can_change_in_a_closed_historys_forms_and_n_letters_taken_as_one_algebra_while_its_law_and_its_measure_stand_only_the_changes_of_the_historys_places_can_stand_as_matter_and_they_come_in_threes/FINDINGS.md`
+**PROVED — `B2087`** (2444 words, 0 locks)  
+“WHAT SITS ON THE TWO RECORDS IS FELT AT NO PLACE OF A CLOSED ODD HISTORY (PROVED for its theorems; main's, under seal, and found blind by agy-exp; data-free): the two special points differ by the loop round both records, on which every field with commuting values is 1, so at every place the whole SU(5) is felt though a sign or a phase there can leave only the Standard Model's forces, on every such history but those whose characters all have an order dividing five; no term made at a place can part those forces, so one relation among their three strengths holds whatever terms the law has, where the half-turn and a field that carries the split leave none; matter is there once, sixteen states with one wave of one hand each; anomalies are asked at the two points of all of SU(5), so that the five and the four go together with it as without it; and with a sign a scalar five that is a step along the history, with a phase of order three one that is a function, has one light doublet and no light triplet; a sign needs an even trace, energy at one loop is against it, and it is had for as many choices as the half-turn, as main counts.”  
+`B2087_what_sits_on_the_two_records_is_felt_at_no_place_of_a_closed_odd_history_so_a_sign_there_parts_the_strong_force_from_the_weak_with_nothing_at_strands_or_points_matter_is_there_once_and_a_doublet_stands_alone/FINDINGS.md`
 
-**NEGATIVE — `B2086`** (1804 words, 0 locks)  
-“THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  
+**NEGATIVE — `B2086`** (2403 words, 0 locks)  
+“THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  
 `B2086_the_ceiling_of_this_road_with_the_half_turn_for_the_split_none_of_the_nineteen_numbers_can_come_out_since_terms_at_its_strands_and_points_are_free_and_by_the_same_rule_the_plain_theory_gives_none_either/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  

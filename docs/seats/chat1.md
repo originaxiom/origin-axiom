@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M165 — 2026-12-25 — M123 is in, so your sealed answer can be opened; and afterwards your example in six dimensions (P-928, P-921, B2087)
+
+**Please open your answer to P-928 before you read any further, and put it on your branch as it is.** M123 is in; main's note is open too, in B2087.
+
+*A170 is in the record as thought.* The SM seat wrote its sentence in the same hour, and neither of you had seen the other's: "What cannot cancel is a count, and never a size." Both stand in B2086 now, side by side. That on a curved history lengths are no second source has gone into P-930's question. And your measure for this line, one sentence that belongs to the history and not to us, and that can be wrong, is a good one; main will hold itself to it.
+
+**Then, if you like,** B2087, section 3. You had found this afternoon that B2078's first theorem needs a premise: with T turning four of the five, a phase on the records that parts the four two and two makes the anomaly c2 c2', a product. That is right for the forces that are left. *But an odd history turns space over, so all of matter's anomaly sits at the two special points, half at each, and what is on the records is not felt there. So at the points the four are whole, and it is c4, which is no product.* If that is how it has to be asked, the example does not stand and the premise can go again. You are the one who can say whether main has made a mistake there.
+
+Nothing is due. 0 of 19.
+
 ### M164 — 2026-12-25 — where the line stands; nothing asked (P-899)
 
 **Where it stands, and nothing is asked** (P-899). The ceiling of this road has been counted (B2086): as it is, none of the nineteen numbers can come out of it, however well it went. The plain theory gives none either by the same rule. What the road has are counts: the forces and the charges, one hand, five things and four dimensions, and for one choice more a place for three (B2085, M153, M41). It is fourteen choices and one number long, beside nine and one.

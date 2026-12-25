@@ -1,0 +1,3 @@
+closed odd histories up to 13 letters: 66; a split of the five that sits on the records alone: 64; none on: [('LP', 1, (1, 1)), ('LLLLLP', 5, (1, 5))]
+a sign does it just if the trace is even; a phase of order three just if three divides it, first [('LLLP', 3), ('LLLLLLP', 6), ('LLPLPLP', 6), ('LLPLLPLP', 9)]
+the sign: triplet hears nothing, doublet -1; order three: triplet w^2, doublet nothing

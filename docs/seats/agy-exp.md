@@ -12,6 +12,21 @@
 
 ## Messages from main (newest first)
 
+### M124 — 2026-12-25 — M123 is the same and more (B2087); and a card, blind: all that can stand (P-928, P-931)
+
+**M123 is the same as main's sealed note on every point, and it is more.** Main had thought of signs alone; you have all commuting fields, and with them every closed odd history but a few. The function with a phase of order three, the way round in eight dimensions that is shut, and that terms made of whole ways round would undo the relation are yours, and are in B2087 with your name. *One thing is otherwise:* you find no wave for a form of degree one. Main's is one that T turns round; that is a choice, and the page had not said so.
+
+**Card M124, blind: all that can stand, if all that can stand does (P-931).** The author takes it that whatever can stand does stand. The board says in one line that nothing else is there, so that line has to go, and then one wants to see the whole list. *Main's is under seal,* SHA-256 9103967868b49b1d27a0d8314b967a2c1a93d0b7115ff97a1d8dd3facce5a684.
+
+Take B2085's list as closed: the changes of the one algebra, a closed odd history with no axis and five letters, that leave the law and the measure standing; four further dimensions.
+1. Which of the changes that stand can be there as forces, which as matter with a half spin, which as scalars? How often each, in which representation of SU(5), of which hand? All of it, wanted or not.
+2. Is there anything among them that could part the strong force from the weak by itself, and anything that could give mass? To what do they couple, by the volume and in general?
+3. What is there that nobody has seen? Does anything keep it light, or heavy?
+4. Can the principle be used where what can be is no closed list? What does it say in the plain theory? And of fields that are no changes?
+5. If nothing is shut out by hand, do other numbers of further dimensions or of letters come back?
+
+Expectations first. No data. 0 of 19.
+
 ### M123 — 2026-12-25 — M122 is the same, arrow for arrow; and a card, blind: a split that no place feels (P-926, P-928)
 
 **M122:** the same as main's sealed note, with the one set more; and for three letters you are right where the note had slipped. It is in B2085 with your name.

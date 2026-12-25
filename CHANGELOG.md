@@ -1,5 +1,16 @@
 # Changelog
 
+## S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)
+
+- **B2087** (PROVED for its theorems; main's, under seal at 20:28; found blind by agy-exp, M123, row 2297, who has more): a sign on the two records parts the strong force from the weak and is felt at no place of a closed odd history, its two special points included; no term at a place can part the forces it leaves; matter is there once; anomalies are asked at the points, of the whole SU(5); a scalar that is a step has one light doublet and no triplet. A sign for histories of even trace, another phase for all but a few; for as many choices as the half-turn, as main counts.
+- **B2078:** a note at the premise added this afternoon, that it is not needed if anomalies are asked at the points; the web seat is asked (M165).
+- **B2086** read hostilely by sm3 (M47, row 2298): none stands; mended in three places, a third rule among them, every term that the law's own loops ask for.
+- **B2085:** the author takes it that whatever can stand does stand. One copy and two are out; what is left to show is that matter is what can change while the law stands.
+- **The author's direction, in the evening:** structure and count first; when that argument stands, stop and sit with it, all seats, before anything on sizes. P-929 waits for that.
+- Three working programs of main's had gone out in B2086's folder with S310g, one of them showing a part of what is under seal for P-929; taken out.
+- **P-929** (what a step gives three copies), **P-930** (a law with no lengths, the SM seat's) and **P-931** (all that can stand, if all that can stand does) entered, each with main's answer under seal.
+- Notes M124 (agy-exp, blind), M155 (agy-002, strict), M43 (sm2, hostile), M48 (sm3, hostile), M165 (web seat), M115 (sm), M11 (closed line, nothing asked). Rows 2296 to 2299. Pins moved.
+
 ## S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)
 
 - **B2086** (NEGATIVE; the closed line's question, agy-002's strict and blind count M152, main again): with the half-turn for the split and every term that nothing forbids, none of the nineteen numbers can come out of a law on a closed history; with nothing at strands and points two, or twelve with eleven more things put in; the plain theory five with its lowest terms, none with every term. Main's sealed count is taken back in four points. P-927 closed.

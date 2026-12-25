@@ -1,0 +1,3 @@
+closed odd histories up to 15 letters: 144; trace odd or even, and how many signs they keep (the empty one with them): {(1, 1): 40, (0, 2): 85, (0, 4): 19}
+on each of them the loop round both records goes to its opposite, and every sign is 1 on it; first cohomology: none without a sign, just one with one, and T turns it round. Exceptions: none
+three ticks: (4, {(1, 1): (0, None), (1, -1): (1, Fraction(-1, 1)), (-1, 1): (1, Fraction(-1, 1)), (-1, -1): (1, Fraction(-1, 1))})

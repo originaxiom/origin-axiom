@@ -1,0 +1,32 @@
+{
+ "id": "B2087",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2065",
+  "B2066",
+  "B2067",
+  "B2076",
+  "B2082",
+  "B2086"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002's ceiling (M152, row 2292), which showed what the half-turn costs",
+  "agy-exp's blind answer (M123, row 2297; expectations first): the same, and which histories have such a field, the function with a phase of order three, eight dimensions, and terms made of ways round",
+  "sm3's third rule, every term that the law's own loops ask for (M47, row 2298)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a closed odd history with no axis; a still field of SU(5) with commuting values on its two records, p on three of the five and q on two (a sign the simplest), and nothing along the run",
+  "object": "what the special points and every other place feel of it, what stands, where anomalies are asked, and how many of the nineteen numbers could come out",
+  "reach": "class",
+  "hypotheses": "fields on the records whose values commute; T is nothing on the five; before any loop; the plain theory's split is carried by a field"
+ },
+ "claim_one_line": "WHAT SITS ON THE TWO RECORDS IS FELT AT NO PLACE OF A CLOSED ODD HISTORY (PROVED for its theorems; main's, under seal, and found blind by agy-exp; data-free): the two special points differ by the loop round both records, on which every field with commuting values is 1, so at every place the whole SU(5) is felt though a sign or a phase there can leave only the Standard Model's forces, on every such history but those whose characters all have an order dividing five; no term made at a place can part those forces, so one relation among their three strengths holds whatever terms the law has, where the half-turn and a field that carries the split leave none; matter is there once, sixteen states with one wave of one hand each; anomalies are asked at the two points of all of SU(5), so that the five and the four go together with it as without it; and with a sign a scalar five that is a step along the history, with a phase of order three one that is a function, has one light doublet and no light triplet; a sign needs an even trace, energy at one loop is against it, and it is had for as many choices as the half-turn, as main counts.",
+ "weave_or_thread": "weave (every closed odd history that has such a field; no run picked)"
+}

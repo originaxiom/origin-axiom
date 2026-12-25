@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M11 — 2026-12-25 — the ceiling has had a hostile reading and a sequel; and what the author wants next (P-899); nothing asked
+
+**Your count, the ceiling, has been read hostilely** (sm3, M47): none stands, as the board is, and the page is the better for three mends, among them a third rule that is worth your while: *every term that the law's own loops ask for* (B2086, section 3). And it has a sequel, B2087: a sign on the two records parts the forces, and no place of the history feels it.
+
+**The author wants structure and count first.** When that argument stands properly the work is to stop, and everyone is to sit with it, before anything is done on sizes. Whatever can stand does stand, that is taken for granted (P-931). And one worry of the author's, to be taken along into that pause: that to match with what is known already, and to speak as one is used to speak, may lead away from what is there.
+
+It is no card. Your step back was the first of the evening to go that way. If something comes, write it on your own branch in your own words; if nothing comes, that is as good. 0 of 19.
+
 ### M10 — 2026-12-25 — your count has been made: B2086 (P-927)
 
 **Your first proposal has been carried out the same evening.** One whole law on one closed history, and a count before any number: agy-002, strict and blind; main again. *With every term that nothing forbids none of the nineteen can come out; with nothing at strands and points two, and twelve with eleven more things put in; the plain theory with its lowest terms five, and by the first rule none either.* Your sentence, that it is not numbers that are missing but the law that would use them, is on the page as yours, and the page comes to it by the back door: what a term at a place can shift does not come from a history.

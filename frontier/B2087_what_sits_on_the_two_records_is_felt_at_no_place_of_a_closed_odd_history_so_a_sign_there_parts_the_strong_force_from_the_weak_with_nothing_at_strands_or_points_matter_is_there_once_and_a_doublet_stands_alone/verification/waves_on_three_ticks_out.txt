@@ -1,0 +1,5 @@
+none                             forms: ['1']              forms with a direction: ['dx1 along 1', 'dx2 along 2', 'dx3 along 3']
+kept by the half-turn about 1    forms: ['dx2dx3']         forms with a direction: ['dx2 along 3', 'dx3 along 2', 'dx1dx2dx3 along 1']
+about 2                          forms: ['dx1dx3']         forms with a direction: ['dx1 along 3', 'dx3 along 1', 'dx1dx2dx3 along 2']
+about 3                          forms: ['dx1dx2']         forms with a direction: ['dx1 along 2', 'dx2 along 1', 'dx1dx2dx3 along 3']
+a step along the history (a form of degree one, T turns it round): {'none': [], 'kept by the half-turn about 1': ['dx1'], 'about 2': ['dx2'], 'about 3': ['dx3']}

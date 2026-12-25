@@ -1,0 +1,11 @@
+T is nothing on the five (a sign on the records, or no field at all)
+   four dimensions, degree three: 0
+   six dimensions, degree four:   (b2**2 + b4)/3
+T turns two of the five
+   four dimensions, degree three: -2*b3
+   six dimensions, degree four:   a2*(2*a1**2 - a2 - 3*b2)/3
+T turns four of the five
+   four dimensions, degree three: 2*a1*(2*a1**2 - 3*a2)/3
+   six dimensions, degree four:   a4
+the example, for the two SU(2) that are left:  x2**2*x4**2 ; at the points it is x2*x3*x4*x5
+as stated

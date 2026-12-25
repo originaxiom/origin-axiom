@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M43 — 2026-12-25 — a card, hostile: a sign that no place feels (P-928, B2087)
+
+**Card M43, hostile: B2087.** The ceiling (B2086) said that none of the nineteen numbers can come out as the board stands, because of the places where the half-turn stands still. This page says that a sign on the two records does the same work and is felt at no place.
+
+1. Theorem 1 carries everything. The two special points differ by the loop round both records, a commutator. Is it so on every closed odd history with no axis? Is there another motion with a fixed place? What becomes of it for a field whose values do not commute?
+2. Theorem 2: "no term made at a place can part the forces". What is used and not said?
+3. Theorem 3: anomalies are asked at the two points, half at each, of all that is felt there. Is that right, and is nothing asked elsewhere? It takes back a premise that B2078 had been given this afternoon.
+4. Section 6: is anything lost that the page does not name?
+5. In one sentence: what does the page show, and what does it not?
+
+Expectations first. No data. 0 of 19.
+
 ### M42 — 2026-12-25 — M41 is taken, all of it (P-904, P-926, P-928, B2085)
 
 **Every point is in the page.** The measure's sign under T; that SU(5) and not U(5) speaks for nothing (400 and 10, main has them); that "all that can stand does" was missing, and is a premise; that both clauses are clauses. The page's sentence is now an *if* with two halves, and yours stands beside it: a place for three generations, and not a reason.

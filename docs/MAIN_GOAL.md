@@ -19,6 +19,9 @@ one item, on 2026-11-06, and has not fallen since. So it is said here: **so far 
 line of work opened on 2026-12-24, which chooses no knot, keeps a list of its own. It began with seventeen choices and three
 whole numbers and stands at fourteen choices and one (B2064, B2075, B2082, B2083). *Beside it:* by the same rules the plain theory, with no history in it, puts in nine choices and one whole number, so the fall is not yet a gain (B2082, B2083).
 
+**Structure and count come first** (the author, 2026-12-25). As this line stands none of the nineteen numbers can come out of it, and what it gives are counts: which forces and charges, one hand, how many
+dimensions, how many copies (B2086). When the argument on structure, and on how many numbers stay free, stands properly, the work stops and everyone sits with it, before anything is done on sizes.
+
 ## Three joins, in order
 
 The goal is approached through three joins between the object and the Standard Model (the archive, "JOIN 1", "JOIN 2",

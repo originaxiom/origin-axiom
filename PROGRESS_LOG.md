@@ -22843,3 +22843,25 @@ So either there is a way to part the forces that no place can feel. Or the law m
 And the three families? One of us has tried to break what we had written an hour before. It holds. But it is a place for three, and not a reason: in a law that would give the reason nothing moves, and where things move the reason is gone. What has both, nobody has.
 
 0 of 19.
+
+## 2026-12-25 — Felt nowhere (S310h)
+
+**An hour after the wall there was a door in it, and it had been there all the time.**
+
+The wall was this: we part the strong force from the weak with a half-turn, and a half-turn stands still somewhere. Where it stands still, anything may live. So no number is safe.
+
+Now a history has two records, and one can put a sign on them: every time a certain way round is gone, two of the five things turn over. That parts the forces as well. We had used it once and put it away.
+
+But where does it sit? One would think that somewhere it must be felt. Go to any place, and look: nothing. There is nothing to see at any place, one only notices it on the way back. There are two special points on every such history, and one would think that at least there. But to get from the one to the other one has to go round both records, out and back, out and back; and whoever goes a way out and back has undone every sign.
+
+**So it is felt nowhere, and yet the forces are two.** And what nobody can feel nobody can spoil.
+
+It is no gift. It costs as much as the half-turn did. It wants a history of the right kind, and left to itself the energy would rather be without it. But matter now has to come only once. And one relation is left, one of nineteen, that no small thing at any place can touch.
+
+**Two of us, each alone, had meanwhile said what the wall was.** One said: what cannot cancel is a count, and never a size. The other: a history says how many, and never how much.
+
+**And somebody asked the simplest question of the day.** We had written that one family of matter would do as well as three, unless whatever can stand does stand. Why would one think otherwise? One would not. So the three is a little less in want of a reason, and one line on our own list, that nothing else is there, looks odd now.
+
+Then it was said where we go. First how many, and what holds it together. When that stands, we stop, and sit with it, all of us. How much comes after that, if it comes.
+
+0 of 19.
