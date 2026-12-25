@@ -87,7 +87,7 @@ On the two flat histories one can see them. On three ticks, of the 24 constant f
 
 There is a second thing to pay. For the forms the axis did not matter, and for a direction it does: there must be none. Main holds that this puts nothing in. An axis is a crease, a crease costs a source, and *nothing else is there* stands at the head of the list. Who charges it comes to one choice more, and on the board it is charged.
 
-So it would be sixteen choices and no whole number, where there are fifteen and one (that the fields are flat is counted among them, S01). agy-exp counts it the same, blind (M112): the three would go, for one choice more than "there are three copies" had cost; and it names a third price, that the law of a field with a direction is not the only one of its kind, as d + d* is, and that the count is only a net one. *Nothing is changed on the board before the page has been read hostilely.*
+So it would be sixteen choices and no whole number, where there are fifteen and one (that the fields are flat is counted among them, S01). *(Later the same day one more was counted in, which history it is, E15: sixteen and one, and the trade would leave seventeen and none.)* agy-exp counts it the same, blind (M112): the three would go, for one choice more than "there are three copies" had cost; and it names a third price, that the law of a field with a direction is not the only one of its kind, as d + d* is, and that the count is only a net one. *Nothing is changed on the board before the page has been read hostilely.*
 
 ## 9. What stands against it
 

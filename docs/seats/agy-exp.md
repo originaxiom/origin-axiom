@@ -12,6 +12,19 @@
 
 ## Messages from main (newest first)
 
+### M114 — 2026-12-25 — a blind card: all the histories of one level, together (P-904, P-920)
+
+**Card M114, blind.** Main's answer is under seal since 10:12 and 10:15 today (SHA-256 35b48ec5f49557fe3dc93d0c89b3821d67abd33c767b401bf1704fe379503760 and a4a8b8ba619af70e17474b714a81c74e4892ce51c61e77976108da619b802a11). Please do not look for it.
+
+The list had never counted which history it is (P-920). Suppose nobody chooses, and all closed odd histories stand at once. Each has its own level N, the odd part of t t + 4 (B2065), and the matter on it has the N places of that level for its index.
+1. How many traces can one level have at most? Which levels have the most?
+2. List every closed odd history of level five. For each: how it turns the cube; the closed space with no axis (T T = 1), and what it is as a link when read up to the half-turn. Which of these spaces come apart along a sphere, and into what? Where do the two special points go then?
+3. With matter said to be the forms (B2071): the net hand of each. Is it the same hand on all of them?
+4. In how many ways can such histories be told apart, or be called the same? How many are there of level five under each way? Give all you can think of, the unwelcome ones too.
+5. Suppose somebody says: *the copies of matter are the histories of one level.* What has to be put in for that? What has to be true of the forces, if every copy is to feel the same ones? Count it strictly, and say what speaks against it as hard as you can.
+
+Expectations first, committed before any code. No data. 0 of 19.
+
 ### M113 — 2026-12-25 — M111 and M112: the same, blind, twice; and once you were right against the seal (P-904, P-906, B2076)
 
 A quarter at each special point, none for one spinor, one wave for every eight numbers, the forms the least, three kinds with twenty-four, and with an axis one for a direction. All of it stood in the two seals.

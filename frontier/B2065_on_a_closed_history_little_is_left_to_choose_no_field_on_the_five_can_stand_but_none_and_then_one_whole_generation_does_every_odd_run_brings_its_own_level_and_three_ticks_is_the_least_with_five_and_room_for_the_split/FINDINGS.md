@@ -94,7 +94,7 @@ B2064 counted seventeen choices of yes or no and three whole numbers. Row by row
 |---|---|---|---|
 | 2, the closed space | 3 | 3 | "the least axis" stands where "an axis or none" stood; a longer axis would be a number |
 | 3, the state | 4 | 4 | (2 for whoever puts in that the doublet has a hand, instead of the state and its two signs) |
-| 6, the five | 3, and the number five | 3 | that the index is the run's own level is one of the three; the number then comes with the run |
+| 6, the five | 3, and the number five | 3 | that the index is the run's own level is one of the three; the number then comes with the run *(and which run it is was not counted here; it is now, P-920, B2075, section 4a)* |
 | 7, the field on the five is still (a third blind answer, 2026-12-25: harvest row 2231) | 1 | **0** | follows from rows 2 and 6 *(for matter in one version, as everywhere on this page; P-914)* |
 | the others | 6, and the numbers four and three | the same | |
 

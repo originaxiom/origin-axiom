@@ -1627,6 +1627,15 @@
      "feeds": [],
      "register": "",
      "same_as": ""
+    },
+    {
+     "id": "E15",
+     "name": "the history is one on which what stands leaves exactly one number of further dimensions (its level is then five, and that number four)",
+     "type": "CHOSEN",
+     "basis": "B2075 (section 4a), B2067 (section 3)",
+     "feeds": [],
+     "register": "P-920",
+     "same_as": ""
     }
    ],
    "numbers": [
@@ -1693,10 +1702,20 @@
      "out": [
       "four"
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "choices": 16,
+     "numbers": 1,
+     "basis": "B2075, section 4a (P-920): the list is for every closed odd history, and which one it is, E15, had never been in the numbers",
+     "in": {
+      "E15": "the history is one on which what stands leaves exactly one number of further dimensions (its level is then five, and that number four)"
+     },
+     "out": []
     }
    ],
    "status": "claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change",
-   "head": "Nothing else is there: no further field (B2075, section 3). It is no entry, since every frame has it; agy-exp would charge it."
+   "head": "Nothing else is there: no further field (B2075, section 3). It is no entry, since every frame has it; agy-exp would charge it. Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own."
   }
  }
 }

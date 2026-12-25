@@ -47,7 +47,7 @@ history no field on the five can stand but none, and with it one whole generatio
 no room on the tick. Three ticks is the least history that has five for its level, room for the split, and no axis; it is named here and not chosen.
 **Less put in (B2071):** say that matter is the forms on the closed history, the hand being the parity of the degree. Then every closed odd history, whatever its turn and its axis, has exactly one wave of one hand, and with it one whole generation or nothing charged; the undisturbed state and the
 lifts need not be put in: fourteen choices in the place of sixteen, and the numbers four and three (this said thirteen; the least axis was a trade).
-**The four comes with the five (B2075):** matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two. (If a field may run along the five, two dimensions stand beside the four. In two nothing can turn, so nothing has a spin, and that matter has one there is on the list already.) So of the two whole numbers one is left, the three.
+**The four comes with the five (B2075):** matter made of five things, all of it with one hand, is free of anomalies in four further dimensions and in no other number of them, if nothing else is there. Three things fit none, seven fit two. (If a field may run along the five, two dimensions stand beside the four. In two nothing can turn, so nothing has a spin, and that matter has one there is on the list already.) So of the two whole numbers one is left, the three. **Which history (P-920):** each brings the group of its own level, and only five histories have the level five; that had never been counted. They are the only ones on which what stands leaves one number of further dimensions and no other, so the five and the four can be said with one yes. It is a choice, and no reason for it is known.
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. So the number three can be traded for two choices, that matter carries a direction and that there is no axis. No condition of the quantum theory asks for it (P-919). Why matter should carry a direction is not known.
 **The half-turn (B2074):** the one move beside nothing that every move leaves as it is undoes both records. Read up to it a closed history is the three-sphere with a closed braid of three strands in it: for the tick a single loop, wound three times round an axis that upstairs is the figure-eight knot; for three ticks the Borromean rings. What a history does to its own five things cannot stand, and what it does twice can: it leaves three and turns
@@ -87,8 +87,8 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 392 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 919 |
-| … “QUEUED” | 319 |
+| register points | 920 |
+| … “QUEUED” | 320 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 580 |
@@ -117,8 +117,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 123)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 124)
 
+- **P-920** (LEAD, 2026-12-25) — “WHICH HISTORY? (main, going through its own list; the measure is sm3's, M35): the list of what the line of closed histories puts in is for every closed odd history, and each has the group of its own…”
 - **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
@@ -158,10 +159,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-717** (LEAD, 2026-11-06) — “ONE DEPARTURE BOUNDED BY THE LADDER — A CANDIDATE THAT PLACES τ AND THE LINE (firewalled speculation, tagged; the bang programme's P-714): the history is the golden thread (P-465's ground path, apex…”
 - **P-716** (LEAD, 2026-11-05) — “THE CP-ODD SOURCE (wave 1, item 5): where at the representation level B303's CS sign becomes an amount (θ is trivial on the character variety, B1029), or a proof that nothing does”
 - **P-715** (LEAD, 2026-11-05) — “THE SCALE (wave 1, item 4; with P-574): which of the object's scales (B286's 2π/n, the horoball areas — E4's 4 — , Weil–Petersson's π²/12) fixes an energy scale and not only a ratio, under a rule wri…”
-- **P-714** (LEAD, 2026-11-05) — “WHAT PLACES τ (wave 1, item 3; the menu's largest cost, A01): candidate principles stated before computing (a thread selected by the action or the critical measure; a stationary point of an object-na…”
 
 ## The last landings (CHANGELOG)
 
+- “S309u WHICH HISTORY: ONE MORE ON THE LIST (P-920; B2075, SECTION 4a; FRAME E, E15) (2026-12-25)”
 - “S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)”
 - “S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)”
 - “S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)”
@@ -169,11 +170,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
 - “S309o THE SIZE IS A DIAL (B2073 READ HOSTILELY), WHY ALL THE FORMS AT ONCE (A164), AND THE BUILDER'S M162 AND M163 (P-885, P-902, P-904, P-906, P-919) (2026-12-25)”
 - “S309n TWO QUESTIONS TO THE LIST: IS THE FOUR PUT IN, AND IS ONE ALGEBRA ENOUGH? (P-917, P-918) (2026-12-25)”
-- “S309m THE HALF-TURN AND THE SPLIT (B2074; P-910, P-912, P-914) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-25, S309t, with B2077, Review 100).** Five cold readers went through the last 28 landings. All twelve planted faults were caught, two of them only when a second reader took the same folder; a thirteenth change was no fault, and its reader said so. Forty-four faults in main's own record are mended, none of which touches a theorem: mostly a condition left out, or a line that was right when it was written. One hole main found by itself: B2075 finds that the number four comes with the five, and used a theorem that had been proved in four dimensions. With the number open and a field allowed along the five, two dimensions stand beside the four (B2075, section 1a); what shuts two o…”
+“LATEST (2026-12-25, S309u: one more on the list, which history; P-920).** The list of what the line of closed histories puts in is for every such history, and each brings the group of its own level. Only five have the level five, and the Standard Model's group needs one of them. That had never been counted. It is now, as E15: sixteen choices of yes or no and one whole number, the three. It can be said without a number, since of all the levels that histories have only five leaves matter exactly one number of further dimensions, four (B2075, section 4a). A choice, and no reason for it yet. Asked blind of agy-exp: if nobody chooses a history and all of them stand, what is there of level five (…”
 
 ## Completeness (nothing skipped silently)
 

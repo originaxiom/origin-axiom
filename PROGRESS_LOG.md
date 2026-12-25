@@ -22677,3 +22677,13 @@ What the books call spin carries four and would have half a wave. There is no ha
 **And a thought that nobody had asked for,** from one of the seats: the one move that every other move leaves as it is, is the whole braid turned once round.
 
 0 of 19.
+
+## 2026-12-25 — The one we had not counted (S309u)
+
+**We keep a list of everything we put in by hand, and something was missing from it: which history.** Every history brings its own number. Five of them bring five, and the others thirteen, seventeen, twenty-nine and so on, and would give other forces than ours. We had said that the five comes with the history, and had not said that the history has to be one of those.
+
+So the list is longer by one. But it can be said without a number. If a history brings thirteen, what stands on it could live in four dimensions, or eight, or twelve, and somebody would have to choose. Only where it brings five is there nothing to choose. *The five and the four are one yes, and not two numbers.*
+
+Why a history should leave nothing open we do not know.
+
+0 of 19.

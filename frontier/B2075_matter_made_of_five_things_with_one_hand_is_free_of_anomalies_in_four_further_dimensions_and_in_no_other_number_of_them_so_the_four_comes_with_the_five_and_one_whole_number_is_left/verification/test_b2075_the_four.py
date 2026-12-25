@@ -50,3 +50,8 @@ def test_with_a_field_along_the_run_two_stands_beside_four():
     o = run("with_a_field.py"); assert o == (HERE / "with_a_field_out.txt").read_text(encoding="utf-8")
     l = o.splitlines(); assert [int(x.split(":")[1].split()[0]) for x in l[1:8]] == [5, 1, 0, 0, 0, 0, 0] and "all fifteen hands alike" in l[2]
     assert [x.split("fields: ")[1].split("   (")[0].split(" |")[0] for x in l[9:15]] == ["D = 2: %d; D = 4: 1" % k for k in (1, 3, 3, 5, 5, 7)] and "Theorem 1a" in (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
+
+
+def test_only_level_five_leaves_one_number_of_dimensions():
+    o = run("which_level.py"); assert o == (HERE / "which_level_out.txt").read_text(encoding="utf-8")
+    assert "levels that leave exactly one number: [5] ; the next level leaves 5" in o and "level   5: traces 1, 4, 6        1: 4" in o and "levels where it does so with one copy: [5]" in o and "## 4a. Which history" in PAGE

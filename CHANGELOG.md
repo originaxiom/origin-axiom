@@ -1,5 +1,11 @@
 # Changelog
 
+## S309u WHICH HISTORY: ONE MORE ON THE LIST (P-920; B2075, SECTION 4a; FRAME E, E15) (2026-12-25)
+
+- **P-920 opened, and counted:** the list of frame E is for every closed odd history, each with the group of its own level; for SU(5) the history has to be one of the five of level five (B2067). That was never on the list. E15 now: sixteen choices and one whole number.
+- **B2075, section 4a:** the levels of closed odd histories are 1, 5, 13, 17, 25 and on, and a level N leaves matter (N - 3)/2 numbers of further dimensions. Only five leaves one. (And in four dimensions only its force gets weaker at short distances with this matter.) So the five and the four can be said with one yes, "what stands leaves no choice in the number of further dimensions". A choice and no reason.
+- The path, the goal page, B2065 and B2076 say so at their places. Notes M143 (agy-002), M39 (sm3), and a blind card M114 (agy-exp): all histories of one level together, which are they, and what would have to be put in to call them copies; main's answer is under seal (SHA-256 35b48ec5f49557fe3dc93d0c89b3821d67abd33c767b401bf1704fe379503760, and a4a8b8ba619af70e17474b714a81c74e4892ce51c61e77976108da619b802a11).
+
 ## S309t REVIEW 100 (B2077); THE FOUR, WITH A FIELD ALONG THE FIVE (B2075, SECTION 1a); AGY ON VERSIONS AND BRAIDS (P-904, P-910, P-912, P-917) (2026-12-25)
 
 - **B2077** (Review 100, `9eab2b95f` to `90764171f`): five cold readers; twelve planted faults, all caught, two of them only on a second reading of the same folder; a thirteenth change that was no fault. Forty-four faults in main's own record corrected at their places, on the path page, the goal page, the law map, three ledgers and twelve arcs; no theorem falls. Eight items to the builder (M169).
