@@ -1,0 +1,67 @@
+PART 1. All hands at once (every axis). Kernel of the conditions on the hands of all states of the even half.
+  N=3 D= 2 degrees [2, 0]: dimension of the allowed hands 0
+  N=3 D= 4 degrees [3, 1]: dimension of the allowed hands 1  basis: 1000
+  N=3 D= 6 degrees [4, 2, 0]: dimension of the allowed hands 0
+  N=3 D= 8 degrees [5, 3, 1]: dimension of the allowed hands 1  basis: 1000
+  N=3 D=10 degrees [6, 4, 2, 0]: dimension of the allowed hands 0
+  N=3 D=12 degrees [7, 5, 3, 1]: dimension of the allowed hands 1  basis: 1000
+  N=3 D=14 degrees [8, 6, 4, 2, 0]: dimension of the allowed hands 0
+  N=4 D= 2 degrees [2, 0]: dimension of the allowed hands 4
+  N=4 D= 4 degrees [3, 1]: dimension of the allowed hands 5
+  N=4 D= 6 degrees [4, 2, 0]: dimension of the allowed hands 4
+  N=4 D= 8 degrees [5, 3, 1]: dimension of the allowed hands 5
+  N=4 D=10 degrees [6, 4, 2, 0]: dimension of the allowed hands 4
+  N=4 D=12 degrees [7, 5, 3, 1]: dimension of the allowed hands 5
+  N=4 D=14 degrees [8, 6, 4, 2, 0]: dimension of the allowed hands 4
+  N=5 D= 2 degrees [2, 0]: dimension of the allowed hands 5
+  N=5 D= 4 degrees [3, 1]: dimension of the allowed hands 2  basis: 1000000000000000 | 0111111111111111
+  N=5 D= 6 degrees [4, 2, 0]: dimension of the allowed hands 0
+  N=5 D= 8 degrees [5, 3, 1]: dimension of the allowed hands 1  basis: 1000000000000000
+  N=5 D=10 degrees [6, 4, 2, 0]: dimension of the allowed hands 0
+  N=5 D=12 degrees [7, 5, 3, 1]: dimension of the allowed hands 1  basis: 1000000000000000
+  N=5 D=14 degrees [8, 6, 4, 2, 0]: dimension of the allowed hands 0
+
+PART 2. The fields T one by one: T^(2n) = 1, determinant 1, up to order of the things.
+  'c' something charged has a hand, 'o' nothing charged has one. Entries: (D: c, o).
+  axis 1 N=1: {4: (0, 1), 8: (0, 1)}   above two: charged 0, with the empty ones 2
+  axis 1 N=2: {4: (0, 2), 8: (0, 2)}   above two: charged 0, with the empty ones 4
+  axis 1 N=3: {}   above two: charged 0, with the empty ones 0
+  axis 1 N=4: {4: (3, 0), 8: (3, 0)}   above two: charged 6, with the empty ones 6
+  axis 1 N=5: {4: (1, 0), 2: (1, 0)}   above two: charged 1, with the empty ones 1
+  axis 1 N=6: {4: (4, 0), 8: (4, 0)}   above two: charged 8, with the empty ones 8
+  axis 1 N=7: {4: (2, 0), 8: (1, 0), 2: (2, 0), 6: (1, 0)}   above two: charged 4, with the empty ones 4
+  axis 1 N=8: {4: (5, 0), 8: (5, 0), 2: (1, 0)}   above two: charged 10, with the empty ones 10
+  axis 1 N=9: {4: (3, 0), 8: (2, 0), 2: (3, 0), 6: (2, 0)}   above two: charged 7, with the empty ones 7
+  axis 2 N=1: {4: (0, 1), 8: (0, 1)}   above two: charged 0, with the empty ones 2
+  axis 2 N=2: {4: (0, 3), 8: (0, 3)}   above two: charged 0, with the empty ones 6
+  axis 2 N=3: {}   above two: charged 0, with the empty ones 0
+  axis 2 N=4: {4: (10, 0), 8: (10, 0)}   above two: charged 20, with the empty ones 20
+  axis 2 N=5: {4: (1, 0), 2: (3, 0)}   above two: charged 1, with the empty ones 1
+  axis 2 N=6: {4: (22, 0), 8: (22, 0)}   above two: charged 44, with the empty ones 44
+  axis 2 N=7: {4: (5, 0), 8: (1, 0), 2: (9, 0), 6: (3, 0)}   above two: charged 9, with the empty ones 9
+  axis 3 N=1: {4: (0, 1), 8: (0, 1)}   above two: charged 0, with the empty ones 2
+  axis 3 N=2: {4: (0, 4), 8: (0, 4)}   above two: charged 0, with the empty ones 8
+  axis 3 N=3: {4: (0, 4), 8: (0, 4)}   above two: charged 0, with the empty ones 8
+  axis 3 N=4: {4: (14, 8), 8: (14, 8)}   above two: charged 28, with the empty ones 44
+  axis 3 N=5: {4: (1, 0), 2: (3, 0)}   above two: charged 1, with the empty ones 1
+  axis 3 N=6: {4: (72, 8), 8: (72, 8)}   above two: charged 144, with the empty ones 160
+  axis 4 N=1: {4: (0, 1), 8: (0, 1)}   above two: charged 0, with the empty ones 2
+  axis 4 N=2: {4: (0, 5), 8: (0, 5)}   above two: charged 0, with the empty ones 10
+  axis 4 N=3: {4: (0, 6), 8: (0, 6)}   above two: charged 0, with the empty ones 12
+  axis 4 N=4: {4: (27, 16), 8: (27, 16)}   above two: charged 54, with the empty ones 86
+  axis 4 N=5: {4: (1, 0), 2: (5, 0)}   above two: charged 1, with the empty ones 1
+  axis 5 N=1: {4: (0, 1), 8: (0, 1)}   above two: charged 0, with the empty ones 2
+  axis 5 N=2: {4: (0, 6), 8: (0, 6)}   above two: charged 0, with the empty ones 12
+  axis 5 N=3: {4: (0, 12), 8: (0, 12)}   above two: charged 0, with the empty ones 24
+  axis 5 N=4: {4: (33, 40), 8: (33, 40)}   above two: charged 66, with the empty ones 146
+  axis 5 N=5: {4: (1, 12), 2: (5, 0), 8: (0, 12)}   above two: charged 1, with the empty ones 25
+  axis 6 N=1: {4: (0, 1), 8: (0, 1)}   above two: charged 0, with the empty ones 2
+  axis 6 N=2: {4: (0, 7), 8: (0, 7)}   above two: charged 0, with the empty ones 14
+  axis 6 N=3: {4: (0, 18), 8: (0, 18)}   above two: charged 0, with the empty ones 36
+  axis 6 N=4: {4: (52, 64), 8: (52, 64)}   above two: charged 104, with the empty ones 232
+  axis 6 N=5: {4: (1, 10), 2: (7, 0), 8: (0, 10)}   above two: charged 1, with the empty ones 21
+  axis 7 N=1: {4: (0, 1), 8: (0, 1)}   above two: charged 0, with the empty ones 2
+  axis 7 N=2: {4: (0, 8), 8: (0, 8)}   above two: charged 0, with the empty ones 16
+  axis 7 N=3: {4: (0, 26), 8: (0, 26)}   above two: charged 0, with the empty ones 52
+  axis 7 N=4: {4: (60, 112), 8: (60, 112)}   above two: charged 120, with the empty ones 344
+  axis 7 N=5: {4: (1, 66), 2: (7, 0), 8: (0, 66)}   above two: charged 1, with the empty ones 133

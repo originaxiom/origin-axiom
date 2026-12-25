@@ -1,0 +1,14 @@
+1. The motion j -> r j on the places of the own level N, times an N-th root of its sign; charges at two points of whole numbers, none of them 0 (all N roots up to 17, then the real one)
+   N =  5: rings 1 and  1 of four; roots that stand: none; roots with which nothing charged has a hand: 4 of 5
+   N = 13: rings 1 and  3 of four; roots that stand: none; roots with which nothing charged has a hand: 12 of 13
+   N = 17: rings 1 and  4 of four; roots that stand: [0]; roots with which nothing charged has a hand: 16 of 17; T has order [4]; hands counted together: 0
+   N = 25: rings 1 and  6 of four; roots that stand: [0]; roots with which nothing charged has a hand: 0 of 1; T has order [4]; hands counted together: 0
+   N = 29: rings 1 and  7 of four; roots that stand: [0]; roots with which nothing charged has a hand: 0 of 1; T has order [4]; hands counted together: 0
+   N = 37: rings 1 and  9 of four; roots that stand: [0]; roots with which nothing charged has a hand: 0 of 1; T has order [4]; hands counted together: 0
+   N = 65: rings 1 and 16 of four; roots that stand: [0]; roots with which nothing charged has a hand: 0 of 1; T has order [4]; hands counted together: 0
+   T has order four wherever it stands. With no axis T T has to be 1, so it closes on no history without an axis; it asks for an axis of even order.
+2. The side look. H is the run on the two records, t its trace, no axis.
+   first homology of the two-sided space N has t t members, so it is finite: True
+   T keeps no form on N but the constant and turns the sense over: its Lefschetz number is 1 - 0 + 0 - (-1) = 2, the two special points.
+   N x circle: Euler number 0. Four special places: (0 - 4)/2 + 4 x 2 = 6 = 2 + the second Betti number, which is 4.
+   over four plain axes: 24 vectors of square -2; an SU(3) with a vector of square -2 beside it: False; four of them that do not cross: True

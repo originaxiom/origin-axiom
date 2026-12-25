@@ -1,0 +1,26 @@
+1. Every closed odd history with no axis, up to eight letters: phases on the records that the run keeps, and the hand of a state that carries one (T acting as 1)
+   F    trace  1:  1 phases kept, all with one wave of the one hand: True
+   FL   trace  2:  2 phases kept, all with one wave of the one hand: True
+   FLL  trace  3:  3 phases kept, all with one wave of the one hand: True
+   FFF  trace  4:  4 phases kept, all with one wave of the one hand: True
+   histories: 42; states tried that have not exactly one net wave of the one hand: 0; histories that keep no phase but none: ['F']
+2. So a field diag(psi_1, ..., psi_5) on the records, of product 1, with nothing along T, leaves all sixteen states of five things with one hand:
+   no anomaly in four further dimensions, one whole generation, and a smaller group. How many such fields (up to the order of the five):
+   the tick               F     trace 1: 1 fields, no field among them
+   L F, the least with room LF    trace 2: 3 fields, no field among them
+   L L F                  LLF   trace 3: 7 fields, no field among them
+   three ticks            FFF   trace 4: 14 fields, no field among them
+   L F F F                LFFF  trace 6: 42 fields, no field among them
+3. The nine histories of K7 (words from its first computation): the three signs on the records and the hand of a state that carries one
+   LLFLLFLLF    trace  36, phases kept  36; hands of the three signs: [1, 1, 1]
+   FFFFFFFFF    trace  76, phases kept  76; hands of the three signs: [1, 1, 1]
+   LLFFLFLFF    trace  44, phases kept  44; hands of the three signs: [1, 1, 1]
+   LFFLFFFFF    trace  60, phases kept  60; hands of the three signs: [1, 1, 1]
+   FFFFLLLFLLL  trace  68, phases kept  68; hands of the three signs: [1, 1, 1]
+   FFLLFLFLFLL  trace  92, phases kept  92; hands of the three signs: [1, 1, 1]
+   FFFFLFLFLFL  trace 140, phases kept 140; hands of the three signs: [1, 1, 1]
+   FFFLFLLLFLL  trace  84, phases kept  84; hands of the three signs: [1, 1, 1]
+   FFFLLFLLLFL  trace  84, phases kept  84; hands of the three signs: [1, 1, 1]
+4. The board's E12: the history read up to the half-turn, matter in both versions (B2074, section 2). S along the half-turn, T along the run, S S = T T = 1.
+   A pair can stand if no two charged states with the same s have opposite z.
+   5 of 14 stand: [('S has 0 minus', 'T is one'), ('S has 2 minus', 'T is one'), ('S has 2 minus', 'T = S'), ('S has 4 minus', 'T is one'), ('S has 4 minus', 'T = S')]
