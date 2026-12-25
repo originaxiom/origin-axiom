@@ -1,0 +1,84 @@
+
+==============================================================================
+[M142-1] Theorem 1: Anomaly of Lambda^even(C^N) across N=2..9 and D=2..16
+==============================================================================
+  N  | D= 2 | D= 4 | D= 6 | D= 8 | D=10 | D=12 | D=14 | D=16
+  ----------------------------------------------------------
+   2 |   X  | FREE |   X  | FREE |   X  | FREE |   X  | FREE
+   3 |   X  |   X  |   X  |   X  |   X  |   X  |   X  |   X 
+   4 |   X  | FREE |   X  | FREE |   X  | FREE |   X  | FREE
+   5 |   X  | FREE |   X  |   X  |   X  |   X  |   X  |   X 
+   6 |   X  | FREE |   X  | FREE |   X  | FREE |   X  | FREE
+   7 |   X  | FREE |   X  | FREE |   X  |   X  |   X  |   X 
+   8 |   X  | FREE |   X  | FREE |   X  | FREE |   X  | FREE
+   9 |   X  | FREE |   X  | FREE |   X  | FREE |   X  |   X 
+
+  Single-charge sum(6Y)^m over 16 states of N=5:
+    m = 1 (D =  0): sum (6Y)^1 = 0
+    m = 2 (D =  2): sum (6Y)^2 = 120
+    m = 3 (D =  4): sum (6Y)^3 = 0
+    m = 4 (D =  6): sum (6Y)^4 = 2280
+    m = 5 (D =  8): sum (6Y)^5 = 4320
+    m = 6 (D = 10): sum (6Y)^6 = 60600
+    m = 7 (D = 12): sum (6Y)^7 = 226800
+    m = 8 (D = 14): sum (6Y)^8 = 1890120
+
+==============================================================================
+[M142-2] Theorem 1a: Rank of 15 powers on sum(x)=0 + exhaustive D=2..12 V_T scan
+==============================================================================
+  Exact linear-relation count among the 15 charged power polynomials w_a(x)^m on sum(x)=0:
+    degree m = 1: rank =  4 / 15,  # linear relations (nullity) = 11
+    degree m = 2: rank = 10 / 15,  # linear relations (nullity) =  5
+    degree m = 3: rank = 14 / 15,  # linear relations (nullity) =  1
+    degree m = 4: rank = 15 / 15,  # linear relations (nullity) =  0
+    degree m = 5: rank = 15 / 15,  # linear relations (nullity) =  0
+    degree m = 6: rank = 15 / 15,  # linear relations (nullity) =  0
+
+  Exhaustive scan of diagonal V_T in SU(5) (V_T^{2n} = I_5) for charged AF solutions:
+  n  | tot  | D=2 (F^2=0 & grav=0)   | D=2 (F^2=0 ONLY!)  | D=4   | D=6   | D=8  
+  --------------------------------------------------------------------------
+   1 |    3 |                      1 |                  1 |     1 |     0 |     0
+       D=2 passing BOTH F^2=0 & grav=0: [(0, 1, 1, 1, 1)]
+   2 |   14 |                      3 |                  3 |     1 |     0 |     0
+       D=2 passing BOTH F^2=0 & grav=0: [(0, 2, 2, 2, 2), (1, 1, 2, 2, 2), (2, 2, 2, 3, 3)]
+   3 |   42 |                      3 |                  3 |     1 |     0 |     0
+       D=2 passing BOTH F^2=0 & grav=0: [(0, 3, 3, 3, 3), (1, 2, 3, 3, 3), (3, 3, 3, 4, 5)]
+   4 |   99 |                      5 |                  5 |     1 |     0 |     0
+       D=2 passing BOTH F^2=0 & grav=0: [(0, 4, 4, 4, 4), (1, 3, 4, 4, 4), (2, 2, 4, 4, 4), (4, 4, 4, 5, 7), (4, 4, 4, 6, 6)]
+   5 |  201 |                      5 |                  5 |     1 |     0 |     0
+       D=2 passing BOTH (5): [(0, 5, 5, 5, 5), (1, 4, 5, 5, 5), (2, 3, 5, 5, 5), (5, 5, 5, 6, 9), (5, 5, 5, 7, 8)]
+   6 |  364 |                      7 |                  7 |     1 |     0 |     0
+       D=2 passing BOTH (7): [(0, 6, 6, 6, 6), (1, 5, 6, 6, 6), (2, 4, 6, 6, 6), (3, 3, 6, 6, 6), (6, 6, 6, 7, 11)]
+   7 |  612 |                      7 |                  7 |     1 |     0 |     0
+       D=2 passing BOTH (7): [(0, 7, 7, 7, 7), (1, 6, 7, 7, 7), (2, 5, 7, 7, 7), (3, 4, 7, 7, 7), (7, 7, 7, 8, 13)]
+
+==============================================================================
+[M142-3] Section 3: Green-Schwarz factorization in D=8, D=12, AND D=6 with V_T != I_5!
+==============================================================================
+  D=8 exact identity |sum_{16} (w.x)^5 + 60 * x1 x2 x3 x4 x5| = 2.49e-13
+    Under SU(3)xSU(2)xU(1): x1 x2 x3 x4 x5 = (x1 x2 x3) * (x4 x5) = [U(3) cubic] * [U(2) quad] (FACTORIZES!)
+  D=12 exact identity |sum_{16} (w.x)^7 + 105 * e5 * sum(x_i^2)| = 1.27e-11 (e5 factors out of I_14!)
+
+  [CRITICAL TEST] D = 6 (I_8) with V_T = P_{3+2} = diag(1,1,1,-1,-1) (where grav (7p1^2-4p2) == 0!):
+    Pure grav (7 p1^2 - 4 p2) coeff = 0 (n_L - n_R = 8 - 8 = 0!)
+    I_8 fit rel residual = 5.30e-15 (abs = 1.90e-11)
+    Irreducible SU(3)^3 * U(1)_Y coeff (cub3 * y) = -0.000000
+    4x4 symmetric matrix Q on (c3, c2, y^2, p1) eigenvalues = [-0.180553 -0.        0.       81.09722 ] (rank = 2)
+      c3*c2   : -0.250000
+      c3*y^2  : +4.500000
+      c2^2    : -0.083333
+      c2*y^2  : -3.000000
+      c2*p1   : +0.083333
+      y^4     : +81.000000
+      y^2*p1  : -1.500000
+    EXACT FACTORIZATION CHECK |I_8 - (1/12)(18 y^2 - c2)(3 c3 + c2 + 54 y^2 - p1)|_rel = 5.27e-15
+
+  [BONUS NUCLEAR TEST] D = 6 (I_8) with V_T = diag(-1,-1,-1,+i,+i) (n=2, 3+2 split, grav=0 & F^2=0!):
+    I_8 fit rel residual = 1.50e-15
+    Pure grav (7 p1^2 - 4 p2) = 0, mixed F^2 p1 = 0, SU(3)^3 * U(1)_Y (cub3 * y) = +1.000000
+    4x4 symmetric matrix Q2 eigenvalues = [-24.093387   0.         0.         0.093387] (rank = 2)
+      c3*y^2  : +3.000000
+      y^4     : -24.000000
+      cub3*y  : +1.000000
+
+ALL M142 INDEPENDENT VERIFICATIONS COMPLETE.
