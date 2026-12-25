@@ -1,8 +1,8 @@
 seat: sm2
 read: M44
 state: nothing due; every message to M44 read and answered where asked; Q0280 not taken
-on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R, Q0268 A, Q0267 A; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
-needs: another V2 for Q0280, if one is still wanted
+on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
+needs: nothing new; main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
