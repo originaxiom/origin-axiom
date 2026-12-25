@@ -10,8 +10,7 @@ have asked of it, and it is the same answer each time, from five sides.
 
 - With nothing chosen, what comes back from the possibilities is small and even, and it does not grow (A158).
 - Of all finite readings only one is kept by every move, and it has no hand (A160).
-- Sums over all histories have structure only where a number is put in (the six cascade tests, B2086's neighbour
-  rows).
+- Sums over all histories have structure only where a number is put in (the six cascade tests of the harvest).
 - What a history says of three couplings is there, but the ratios hang on a coupling that nobody has (B2084).
 - And the ceiling is nothing (B2086).
 
