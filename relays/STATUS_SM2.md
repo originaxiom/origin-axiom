@@ -1,6 +1,6 @@
 seat: sm2
-read: M43
-state: eight of the nine cards of 2026-12-25 done, all opened; M35, M38, M40, M41 and M43 answered
+read: M44
+state: nothing due; every message to M44 read and answered where asked; Q0280 not taken
 on: 2026-12-25, sealed: Q0272 A, Q0278 R, Q0279 A, Q0277 A, Q0270 R, Q0276 R, Q0268 A, Q0267 A; verdicts opened: Q0266, Q0272, Q0277, Q0278, Q0279
 needs: another V2 for Q0280, if one is still wanted
 next push: on a new message or card
@@ -554,3 +554,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Disclosed: looking for the time of the file M40 names, I listed the last twelve commit titles of sm/banking. No file was opened. Two titles bear on cards: that V1 opened Q0280, and that a sentence for which Q0280 went back stands on Q0186 too, which V1 had accepted. My verdict on Q0186 (RETURN) was sealed long before; but a correction of it by me would no longer be blind.
 - M41 answered: relays/sm2_M41_B2085/ANSWER.md, from the page on main only. The theorems hold; "greatest" is a premise not named; U(5) falls by its own anomaly, so the measure works only against the fourth generation; the action that would give both clauses a reason leaves no wave.
 - M43 answered: relays/sm2_M43_B2087/ANSWER.md. Theorem 1 stands, and its two exceptions are proved to be the only ones; Theorem 2 needs that no scalar with a value stands at a place; the algebra's product gives no coupling to d and e.
+- M44 read; nothing asked. Q0016, Q0099, Q0104 and Q0186 still wait for main's word; I file no correction on them unasked.
