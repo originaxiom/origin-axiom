@@ -1,0 +1,22 @@
+{
+ "card": "Q0279",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Every clause holds in this seat's own code, now with every decision exact; on Q0104 its screens were numerical. The orbits of <L, R> on (Z/N)^3 are 24, 118, 149 and 489 at N = 9, 27, 49 and 81, and C keeps each of them. If S divides h the quotient has degree |Fix(C)|, and the differences of the traces are the power sums of that many numbers. Traces are closed walks counted in integers to length 6; one Newton identity that fails proves category (c), on 22, 113, 147 and 451 orbits. On two at each N, C acts trivially. The other 39 are decided from p_neu and S over Z. The categories (a), (a'), strict (b), (c) are 0, 0, 0, 24 at mod 9; 2, 1, 0, 115 at 27; 0, 0, 0, 149 at 49; and 6, 12, 0, 471 at 81. The orbits that B2017 had numerically or left out, found by their sizes, are 6 of 1296 points at 27, 14 of 1372, 1728 or 1764 points and 21 of 3136 or 3528 points at 49: all 41 are in (c), and C fixes 0 or 1 points on them. At 81 there are 63 orbits above 2400 points, all in (c), and 408 others in (c). Each of the 18 printed representatives has the printed category, leaf, size, d_0 and d_1; they are 18 orbits and all that halve. Every coordinate on them is divisible by 3; 15 lie off the leaf 0; the nine of 216 points reduce at mod 27 to orbits of 24 points in (c) on the leaf 9. Effect (K9): P-882 holds B2017's census with its numerical and its left-out orbits: borne on, and closed. P-630 is the spectrum of what departs from the common point; that the tie between neutral and charged modes at mod 81 lives over that point on six leaves, and not on the cusp's alone, bears on it, though the card does not say so (a remark). Disclosed (K1): the runner's notice gave the peer's grade on Q0279 in a word; nothing else filed on it. The control (4 for 9 in x (x^2 - 9)) turns the (a) orbits into strict (b) and fails.",
+ "script": {
+  "path": "relays/claims/banking/q0279_own.py",
+  "sha256": "3135b628c9524f7b",
+  "run_as": "python3 relays/claims/banking/q0279_own.py",
+  "control": "python3 relays/claims/banking/q0279_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "068be2cb8205a9c2"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "card": "Q0272",
+ "card_commit": "1aeefaa5cfeab616faaf2b166f3bb99244e68c36",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Every clause of title, effect, scope and definitions holds in this seat's own code, with every decision exact, and the two things it left open on Q0104 are now tested. (1) Subgroups: 45 classes of G_3 (order 216) and 100 of G_4 (order 1944), by cyclic extension, both groups being solvable. In (a), (a'), strict (b), (c) there are 4, 10, 0, 31 and 8, 28, 0, 64. (c) is proved on 29 and 56 classes by closed walks, counted in integers, that fail a Newton identity, and on two classes at each level because C acts trivially; (a') by the operator M_rho, checked entry by entry, on exactly the 10 and 28 classes with H <= ker rho; the rest by their polynomials over Z. So H <= ker rho and (a') are the same, with no mismatch; that the first gives the second is the card's operator identity, right by hand. (2) Left open on Q0104: G_3 and G_4 each have exactly one class of index-6 subgroups that contain a conjugate of C, so M_6 is well named; and on every class the interval [<C>, M_6], \"a conjugate of C and 6 | [G : H]\", and (a) are the same. (3) The six cusp cones: the quotients by the congruence that [L^2, R^2] generates have 72, 648, 648, 120, 600 and 1176 points, L^2 has order 6, 18, 18, 10, 50 and 14 on them, so M_ab = 3, 9, 9, 5, 25, 7. At 625 W_6 on the quotient is symmetric and bipartite, 300 and 300, and the degree-10 minimal polynomial of 20 + 16 cos(pi/25) divides det(u - W_6^2) over Z, hence on the whole cone. The gap's series is (2/3) e^2 - (1/54) e^4, e = pi/M. Effect (K9): P-882 holds B2015's rate law, checked at 625 modulo three primes only and now exact, and B2016's count; P-630 holds the slowest rate that settles on the 3-tower, and M_ab = 9 at 81 and at 243 is that settling. Both rows are borne out. For main's record: under \"already on main?\" the card says that B2016 \"conflated Category (a') with non-halving on coset row (b) without classifying all 45 G_3 / 100 G_4 classes\". That is wrong. B2016 classifies all of them, with these counts, and since 2026-11-29 says that its row (b) is exactly the classes with p_neutral(2x)/2^d = S(x). What the card adds there is the two subgroup laws. Nothing it claims rests on that sentence, and the record check keeps that field without using it, so the card is not returned for it. Disclosed (K1): the runner's notice gave the peer's grade on Q0272 in a word; nothing else filed on it. The control (4 for 9 in x (x^2 - 9)) turns the (a) classes into strict (b) and fails.",
+ "script": {
+  "path": "relays/claims/banking/q0272_own.py",
+  "sha256": "8c43423e239fe7ad",
+  "run_as": "python3 relays/claims/banking/q0272_own.py",
+  "control": "python3 relays/claims/banking/q0272_own.py --control"
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "d4f37118929a0719"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}

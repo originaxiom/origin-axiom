@@ -1,0 +1,22 @@
+{
+ "card": "Q0278",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. Every clause holds in this seat's own code with every decision exact; on Q0104 its top eigenvalue and its trace were numerical. (A) K, the normal closure of [C^-1, sigma]^3 in G_5, has order 9, is abelian, keeps all 648 fibres over O_81 and is free, each orbit a whole fibre. (B) g_new is irreducible of degree 18 and f_new of degree 36. Let P_N be the characteristic polynomial of W_6^2 on the C-invariant functions on the odd half of O_N, of degree 108 and 972. P_243 / P_81 is exact, of degree 864. Of its irreducible factors, counted by Sturm sequences, only 4^18 g_new(u/4) has a root from 321725642458145 / 10^13 up, one, and none has a root from 321725642458146 / 10^13 up; nothing lies above 36. On the charged sectors |W_6| <= 3, by hand. So x_max is the top of the whole new part. The card itself counts only the roots of g_new above the bracket, which would not show that: the claim is right, and this is the step to add. (C) The witness is not printed on the card. This seat looked for one in the integer kernel by LLL and found 18 vectors with entries -1, 0 and 1 and exactly 38 not 0, each killed over Z and summing to 0 on all 108 fibres. (D) Delta_64, from the two polynomials by Newton's identities, has 164 bits and lies between 32^32 and 35^32; cos(pi/9) > 15/16 from 8 x^3 - 6 x - 1. A number to mend, outside the claims: under \"what would make it fail\" the card has a tau-even nullity of 18. The factor occurs twice on the tau-even block and not at all on the tau-odd one, so the nullity of g_new(S/4) there is 36; 18 is the dimension of what one witness spans. Effect (K9): P-630 and P-882 both hold that the 3-tower's slowest rate settles at mod 81; that the modes new at 243 are all faster is that statement at its next level, now proved: both borne on. Disclosed (K1): the runner's notice gave the peer's grade on Q0278 in a word; nothing else filed on it. The control (32 for 35 in the ceiling) fails.",
+ "script": {
+  "path": "relays/claims/banking/q0278_own.py",
+  "sha256": "d9091b86b99b1464",
+  "run_as": "python3 relays/claims/banking/q0278_own.py",
+  "control": "python3 relays/claims/banking/q0278_own.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "270ff5419c52e4df"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
