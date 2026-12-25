@@ -18,17 +18,17 @@ Matter is not asked. That is all. rho(h) is what the moves themselves do to the 
 
 ## 3. Why the four points of M130 do not touch it
 
-*This is B2065's theory with fewer forces allowed.* What is consistent for every field of SU(5) is consistent for some of them. In particular there is no sign outside SU(5) (point 1). No sign of the half-turn is put on matter, so there is no count of eight (point 2). Matter is not cut along the three lines, so nothing of it is left over there, and
+*This is B2065's theory with fewer forces allowed.* What is consistent for every field of SU(5) is consistent for some of them. *[Corrected 03:50 UTC, after agy-002's M135: that is right for a field one puts in, and wrong for fields that live. On the space as it is, matter in both halves drives just the twelve forces that the rule leaves out, so there the forces cannot be asked alone. The rule holds on the divided space, with matter in both versions of the state, as the end of this section has it.]* In particular there is no sign outside SU(5) (point 1). No sign of the half-turn is put on matter, so there is no count of eight (point 2). Matter is not cut along the three lines, so nothing of it is left over there, and
 no term in five dimensions (point 3). The field stays real (point 4).
 
 Seen on the divided space the rule is local: there matter stands in both versions of the undisturbed state, one for each sign of h. In only one of them it would be half a generation, and not balanced.
 
 ## 4. What it costs, and what it is not
 
-One choice, "the forces cannot tell the half-turn", for the two of row 8 ("a sign sits on the fibre, and it is the count's own"). So by my count fifteen. Please count again.
+One choice, "the forces cannot tell the half-turn", for the two of row 8 ("a sign sits on the fibre, and it is the count's own"). So by my count fifteen. Please count again. *[Counted again by main, after M135: to divide the space by the half-turn, and that the half-turn acts on the five as it does on the count, are two choices, and row 8 had two. So nothing is saved, and it is sixteen by B2065's table.]*
 
 It is not a derivation. In four dimensions it is B1951's rule and nothing more: gauge what commutes with the count's sign. It gives that rule a place in space, and a reason that is not a proof: no state of two records can tell h, and a force only compares states. **It breaks if the forces may not be asked something that matter is not asked.** I know of
-no principle that settles this.
+no principle that settles this. *[M135 settles it: on the space as it is they may not. On the divided space both are asked, and matter answers in both versions, since neither alone is balanced.]*
 
 On the three agy-002 is right as well. "Which of the three points" and "a direction" are one sentence.
 
