@@ -1,0 +1,33 @@
+
+==============================================================================
+[M139-1] Exact equivalence with B2071 (with non-abelian SU(5) gauge field A & V_T) & Z_2^2 cuts
+==============================================================================
+  Full S_4 x Omega*(R^3) x Lambda*(C^5) dim = 1024 (512 4D Weyl states)
+  dim(B2071: 2 Z_2 cuts)                    = 256 (128 4D Weyl states)
+  dim(ONE_ALGEBRA: 2 Z_2 cuts)              = 256 (128 4D Weyl states)
+  dim(drop 'all of one hand', keep even)    = 512 -> net 4D chirality = 0.0 (VECTOR-LIKE!)
+  dim(drop 'even half', keep one hand)      = 512 -> zero-mode (16_L - 16bar_L) = 0.0 (VECTOR-LIKE!)
+
+  Non-abelian SU(5) covariant D_A = d_A + d_A^* checks:
+    |D_A - D_A^dag| (Hermitian)                        = 0.00e+00
+    |D_A|_{even->even}| (D_A leaves Lambda^even!)      = 0.00e+00
+    |M(k)^T - M(-k)| (exact Majorana-Weyl symmetry!)   = 4.44e-16
+    |U D_odd(k) U^T - D_even(-k)^*| (exact op match!)  = 4.44e-16
+    max |sv(B2071) - sv(ONE_ALGEBRA)| (KK mass match!) = 8.88e-15
+    |W_eo Lambda^odd(V_T) W_eo^T - Lambda^even(V_T)^*| = 4.26e-15
+
+==============================================================================
+[M139-2] Test across N = 1..8: odd vs even N, SU(N) vs U(N), and 4D SU(N)^3 anomaly
+==============================================================================
+  N  | parity | |W_eo| (even^odd->top) | W_eo sym sign | SU(N) inv err | U(N) fail  | 4D SU(N)^3 anom
+  ----------------------------------------------------------------------------------------------
+   1 | ODD  |                 1.0000 | +1 (sym)      |      0.00e+00 |     1.1539 | N/A (N<3)
+   2 | EVEN |                 0.0000 | N/A (ZERO!)   |      4.44e-16 |     1.1539 | N/A (N<3)
+   3 | ODD  |                 2.0000 | +1 (sym)      |      1.47e-15 |     1.1539 | -1.00e+00
+   4 | EVEN |                 0.0000 | N/A (ZERO!)   |      9.23e-16 |     1.1539 | -3.98e-16
+   5 | ODD  |                 4.0000 | +1 (sym)      |      1.10e-15 |     1.1539 | +1.50e-15
+   6 | EVEN |                 0.0000 | N/A (ZERO!)   |      9.69e-16 |     1.1539 | -1.27e-14
+   7 | ODD  |                 8.0000 | +1 (sym)      |      5.80e-15 |     1.1539 | +1.12e-14
+   8 | EVEN |                 0.0000 | N/A (ZERO!)   |      1.58e-15 |     1.1539 | -6.51e-14
+
+ALL M139 INDEPENDENT VERIFICATIONS COMPLETE.
