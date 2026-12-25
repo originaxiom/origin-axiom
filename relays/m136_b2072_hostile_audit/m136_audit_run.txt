@@ -1,0 +1,54 @@
+
+==============================================================================
+[M136-1] Exact 2-jet cokernel dim across GL(3, R) irreps & density weights
+==============================================================================
+  Bundle V                               | dim V | dim coker(Phi_V) | rank / total
+  --------------------------------------------------------------------------
+  Omega^0 (w=0)                          |     1 |                3 |   0 /   3
+  Omega^1 (w=0)                          |     3 |                3 |   6 /   9
+  Omega^2 (w=0)                          |     3 |                1 |   8 /   9
+  Omega^3 (w=0)                          |     1 |                0 |   3 /   3
+  Omega^3 (w=1)                          |     1 |                3 |   0 /   3
+  S^2(T*N) (w=0)                         |     6 |                0 |  18 /  18
+  S^3(T*N) (w=0)                         |    10 |                0 |  30 /  30
+  Hook(2,1) (w=0)                        |     8 |                0 |  24 /  24
+  Lambda^1(TN) w=0                       |     3 |                0 |   9 /   9
+  Lambda^1(TN) Dens (=Omega^{3-p} x or)  |     3 |                1 |   8 /   9
+  Lambda^2(TN) w=0                       |     3 |                0 |   9 /   9
+  Lambda^2(TN) Dens (=Omega^{3-p} x or)  |     3 |                3 |   6 /   9
+  Lambda^3(TN) w=0                       |     1 |                0 |   3 /   3
+  Lambda^3(TN) Dens (=Omega^{3-p} x or)  |     1 |                3 |   0 /   3
+  TN (x) Omega^1 (reducible, dim 9)      |     9 |                3 |  24 /  27
+    traceless sl(3) < TN (x) Omega^1     |     8 |                0 |  24 /  24
+  TN (x) Omega^2 (reducible, dim 9)      |     9 |                3 |  24 /  27
+    traceless dim-6 < TN (x) Omega^2     |     6 |                0 |  18 /  18
+  TN (x) Omega^3 (irrep ~= Omega^2!)     |     3 |                1 |   8 /   9
+
+==============================================================================
+[M136-2] 2D linear-moves-only (GL(2)) vs full diffeomorphisms (2-jet) on S^k(R^2*)
+==============================================================================
+  S^1(R^2*) (dim 2): GL(2)-equivariant targets = 2 (S^2, S^0 x det^-1); 2-jet coker dim = 1
+  S^2(R^2*) (dim 3): GL(2)-equivariant targets = 2 (S^3, S^1 x det^-1); 2-jet coker dim = 0
+  S^3(R^2*) (dim 4): GL(2)-equivariant targets = 2 (S^4, S^2 x det^-1); 2-jet coker dim = 0
+  S^4(R^2*) (dim 5): GL(2)-equivariant targets = 2 (S^5, S^3 x det^-1); 2-jet coker dim = 0
+
+==============================================================================
+[M136-3] Fields hidden by 'cannot be taken apart' & 1st-order tensor hypothesis
+==============================================================================
+  [3A] Indecomposable GL(3, R) rep V_log = [[1, ln|det|], [0, 1]] (dim 2, cannot split):
+       dim coker(Phi_Vlog) = 3 (NON-ZERO natural 1st-order law D(f1, f2) = d f2!)
+       max weight on ker(s) = {(f1, 0)}: 0.00e+00 (f2 singular values: [1. 1. 1.])
+       => Non-trivial law on indecomposable V_log, factoring through quotient V_log/ker(s) = Omega^0.
+
+  [3B] Higher-jet (G^2_3) indecomposable vector bundle J^1(TN) (dim 12) + Spencer operator:
+       max |D_Sp_tilde - J D_Sp J^-1| across 50 random nonlinear diffs = 1.42e-14
+       min |dv_tilde - J dv J^-1|     (raw dv fails diffeomorphism!)   = 0.183175
+
+==============================================================================
+[M136-4] Without a metric (d alone vs d + d*): infinite kernel of d at every k != 0
+==============================================================================
+  At non-zero wavevector |k| = 2.457579:
+    dim ker(d_k)        = 4 (all 4 exact/closed modes survive at EVERY k != 0 => inf-dim kernel!)
+    dim ker(d_k + d_k*) = 0 (gapped by |k|, min sv = 2.457579; REQUIRES METRIC!)
+
+ALL M136 INDEPENDENT VERIFICATIONS COMPLETE.
