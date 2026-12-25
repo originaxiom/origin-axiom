@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M169
-state: M169 done, two patches on main's b2e65ea24 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M169_REVIEW_100): R100-1 to R100-7 mended, each with a test that fails on the old tool; R100-8 is the gate asked-and-in, which names the four rows of the law map and eight lines more, mended
-on: nothing open; watching docs/seats/cld-advisor.md on main
+read: M171
+state: M170 done, one patch on main's 0dd8b96b0 (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_M170_THE_TESTS_OF_FRAME_E): the tests of frame E and the board's selftest stand on a made-up line of their own, so that the list may change. M169 landed (S309w)
+on: its gates and tests; watching docs/seats/cld-advisor.md on main
 needs: nothing
-next push: when main asks
+next push: their results
 
 # cld-advisor — status
 

@@ -1,0 +1,314 @@
+From 455acba997a3bc6cac13797bfe3eca4fe1c7f9a2 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 11:02:46 +0000
+Subject: [PATCH] M170: the tests of frame E stand on a made-up line of their
+ own, so that the list may change
+
+---
+ CHANGELOG.md                          |   5 +
+ PROGRESS_LOG.md                       |   6 ++
+ docs/views/CONTEXT_RECOVERY.md        |   2 +-
+ scripts/checks/inputs_scoreboard.py   |  21 +++-
+ tests/test_review100_m169.py          |   2 +-
+ tests/test_scoreboard_frame_e_m164.py | 148 ++++++++++++++++----------
+ 6 files changed, 125 insertions(+), 59 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a48541a8d..2decee2bd 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,10 @@
+ # Changelog
+ 
++## S309w THE TESTS OF FRAME E STAND ON A LINE OF THEIR OWN (P-915; main's M170) (2026-12-25)
++
++- `scripts/checks/inputs_scoreboard.py`: `with_a_made_up_frame` puts a small made-up line in frame E's place; the selftest and `tests/test_scoreboard_frame_e_m164.py` hold the machinery on it.
++  Main had to change the test in nine places when the list changed. Of the real board the tests ask what no change of the list can turn. One of them changes the list by half and asks the others.
++
+ ## S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)
+ 
+ - **B2079** (PROVED for the rule; lengths in floating numbers): the closed line's K7 on main. On curved closed histories that keep the three parities each has a fixed length: all equal on a power of a run that turns the cube by a third, two equal on a run that is its own reverse, all different on the others met. Main's own program for all of them, a proof of the rule by hand, and three histories more, since with matter the forms the cube need not be left unturned. P-916 closed.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 67df2d36b..4a041ab96 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22713,3 +22713,9 @@
+ *(The web seat's question about the crease, answered in the landing before this one, is on the page of the closed histories' fields: a fold in space can be smoothed away only if nothing turns there.)*
+ 
+ 0 of 19.
++
++## 2026-12-25 — A practice doll for the board (S309w)
++
++**What happened.** The tests of our board of things put in by hand said that they did not mind what stands on it. When two things went off it, the tests had to be changed in nine places.
++
++**What changed.** They try the board's rules on a small made-up list now. The real one may change as it likes.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index a15d249cd..2618b4324 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -163,6 +163,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S309w THE TESTS OF FRAME E STAND ON A LINE OF THEIR OWN (P-915; main's M170) (2026-12-25)”
+ - “S309w THREE FIXED LENGTHS (B2079); REVIEW 100'S EIGHT AND THE GATE `asked-and-in` (M169); A BLIND CARD ON SHAPES (P-885, P-916, P-917, P-922) (2026-12-25)”
+ - “S309v B2075 READ HOSTILELY (M142); SIX FURTHER DIMENSIONS (B2078); TWO OUT AND TWO IN ON THE BOARD (P-904, P-910, P-917, P-919, P-921) (2026-12-25)”
+ - “S309u WHICH HISTORY: ONE MORE ON THE LIST (P-920; B2075, SECTION 4a; FRAME E, E15) (2026-12-25)”
+@@ -170,7 +171,6 @@
+ - “S309s ONE WAVE FOR EVERY EIGHT NUMBERS (B2076), AND TWO ANSWERS AGAINST MAIN'S HOPES (P-904, P-906, P-910, P-919) (2026-12-25)”
+ - “S309r THE LIST ON THE BOARD (FRAME E), AND A RULE FOR THE HAND ASKED BLIND (P-904, P-906, P-912, P-915) (2026-12-25)”
+ - “S309q TWO REASONS LOOKED FOR: WHY THE HALF-TURN, AND WHY FORMS (P-906, P-910) (2026-12-25)”
+-- “S309p THE FOUR COMES WITH THE FIVE (B2075; P-917, P-918) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/checks/inputs_scoreboard.py b/scripts/checks/inputs_scoreboard.py
+index 3abc6161a..0d61a2c6b 100644
+--- a/scripts/checks/inputs_scoreboard.py
++++ b/scripts/checks/inputs_scoreboard.py
+@@ -275,9 +275,28 @@
+             (ROOT / "docs" / "LAW_MAP.md").read_text(encoding="utf-8"))
+ 
+ 
++def with_a_made_up_frame():
++    """(the board with a small made-up line in frame E's place, the registry, the law map): for the selftest and for the tests. What frame
++    E puts in is main's to change, and a check of the machinery that leans on it turns when the list does (main's M170, 2026-12-25)"""
++    d, reg, lm = load()
++    shared = next(x for x in d["shared_block"] if x["id"] == "S01")
++    names = {"E01": "the first choice", "E02": "the second choice", "E03": "the third choice"}
++    d["frames"]["E"] = {
++        "name": "a made-up line: it stands for no work of the record", "status": "made up", "head": "Nothing is meant by it.",
++        "claims": [], "held_out": [], "graded_input": [], "no_frame": [], "shared": ["S01"],
++        "joints": [{"id": i, "name": n, "type": "CHOSEN", "basis": "B2", "feeds": [], "register": "", "same_as": ""} for i, n in names.items()],
++        "numbers": [{"id": "seven", "of": "E03", "name": "how many there are"}],
++        "counts": [{"date": "2026-01-01", "choices": 6, "numbers": 2, "basis": "B1"},
++                   {"date": "2026-01-02", "choices": 3, "numbers": 2, "basis": "B2", "list": {**names, "seven": "how many there are", "eight": "how wide it is"}},
++                   {"date": "2026-01-03", "choices": 4, "numbers": 2, "basis": "B3", "say": "counted late", "in": {"S01": shared["name"]}, "out": []},
++                   {"date": "2026-01-04", "choices": 4, "numbers": 1, "basis": "B4", "in": {}, "out": ["eight"]}]}
++    return d, reg, lm
++
++
+ def selftest():
+     """each planted defect has to be refused, and is counted here, not by hand (R100-4)"""
+-    d, reg, lm = load()
++    assert not validate(*load()), validate(*load())
++    d, reg, lm = with_a_made_up_frame()
+     assert not validate(d, reg, lm), validate(d, reg, lm)
+     joint = lambda f, i=0: lambda p: p["frames"][f]["joints"][i]
+     a0, e0, e1 = joint("A"), joint("E"), joint("E", 1)
+diff --git a/tests/test_review100_m169.py b/tests/test_review100_m169.py
+index af724cb4f..378387eeb 100644
+--- a/tests/test_review100_m169.py
++++ b/tests/test_review100_m169.py
+@@ -102,7 +102,7 @@
+     said = io.StringIO()
+     with contextlib.redirect_stdout(said):
+         sb.selftest()
+-    assert int(re.search(r"selftest: (\d+) planted", said.getvalue()).group(1)) == len(asked) - 1        # less the board as it is
++    assert int(re.search(r"selftest: (\d+) planted", said.getvalue()).group(1)) == len(asked) - 2        # less the board as it is, and the made-up one
+     assert "one is traded and one is saved" in sb.PAGE.read_text(encoding="utf-8")
+     assert "F7 corrected to VERIFIED-BY-MAIN, and since" in sb.DATA.read_text(encoding="utf-8")
+ 
+diff --git a/tests/test_scoreboard_frame_e_m164.py b/tests/test_scoreboard_frame_e_m164.py
+index 304ce8d8c..50162a2e7 100644
+--- a/tests/test_scoreboard_frame_e_m164.py
++++ b/tests/test_scoreboard_frame_e_m164.py
+@@ -1,6 +1,11 @@
+-"""2026-12-25 (main's M164 and M166; register rows P-915, P-885): frame E, the closed histories, on the inputs scoreboard. It claims no
+-row of the nineteen, so it is counted by all it puts in; the counts are kept, one line for each change, with what went out and what came
+-in, so that a trade asks for a line as a saving does. The list is main's to change. These tests hold the wiring and not the list."""
++"""2026-12-25 (main's M164, M166 and M170; register rows P-915, P-885): frame E, the closed histories, on the inputs scoreboard. It
++claims no row of the nineteen, so it is counted by all it puts in; the counts are kept, one line for each change, with what went out and
++what came in, so that a trade asks for a line as a saving does.
++
++The list is main's to change, and these tests hold the machinery on a made-up line in its place (`with_a_made_up_frame`). [M170: they
++said so from the first and leaned on the list all the same: when S01 and E11 went out, main had to change them in nine places.] Of the
++board as it is they ask only what no change of the list can turn: that it is valid, that its first counts are kept, that its page, the
++cards and the closure map have what it has."""
+ import copy
+ import importlib.util
+ import json
+@@ -26,7 +31,7 @@
+ 
+ 
+ def _spoil(how):
+-    d, reg, lm = SB.load()
++    d, reg, lm = SB.with_a_made_up_frame()
+     how(d["frames"]["E"], d)
+     return " ".join(SB.validate(d, reg, lm))
+ 
+@@ -37,28 +42,57 @@
+     fr["counts"].append({"date": "2099-01-01", "choices": last["choices"], "numbers": last["numbers"], "basis": "B9999", "in": {}, "out": [], **kw})
+ 
+ 
+-def test_frame_e_claims_nothing_and_its_first_counts_are_mains():
++def _said(d):
++    """what the headline says of frame E"""
++    (s,) = [s for s in SB.headline(d, SB.tally(d)).split(" | ") if s.startswith("frame E ")]
++    return s
++
++
++# ------------------------------------------------------------------------------------- the board as it is
++def test_the_board_is_valid_and_its_first_counts_are_kept():
+     d, reg, lm = SB.load()
+     fr = d["frames"]["E"]
+-    assert SB.validate(d, reg, lm) == [] and "D" not in d["frames"] and fr["claims"] == [] and {j["type"] for j in fr["joints"]} == {"CHOSEN"}
+-    # B2064, B2065, B2071, S01 counted in (M166), and the four gone out (B2075)
++    assert SB.validate(d, reg, lm) == [] and "D" not in d["frames"] and fr["claims"] == []
++    # B2064, B2065, B2071, S01 counted in (M166), and the four gone out (B2075): what was counted then stays as it was
+     assert [(c["choices"], c["numbers"]) for c in fr["counts"][:5]] == [(17, 3), (16, 2), (14, 2), (15, 2), (15, 1)]
+-    assert set(fr["counts"][3]["in"]) == {"S01"} and fr["counts"][4]["out"] == ["four"] and "never in the numbers before" in fr["counts"][3]["say"]
+-    assert d["earned"] == 0 and fr["shared"] == []                                # S01 went out with E16 (main, 2026-12-25, S309v)
++    now = SB.put_in(fr, d)
++    assert (fr["counts"][-1]["choices"], fr["counts"][-1]["numbers"]) == now
++    line, page = _said(d), SB.PAGE.read_text(encoding="utf-8")
++    assert "no row claimed, %s put in" % SB._words(*now) in line and "**Put in: %s**" % SB._words(*now) in page
++    assert all("| %s |" % c in page for c in SB.held(fr, d))
++
++
++def test_a_card_can_name_every_entry_of_frame_e():
++    ids = {j["id"] for j in SB.load()[0]["frames"]["E"]["joints"]}
++    assert ids <= set(CF.scoreboard_joints()) and all(CF.codes("removes %s, a choice" % i) >= {i} for i in ids)
++    assert not {"E4", "E8"} & CF.codes("the algebra E8 and door rule E4")
++
++
++def test_the_closure_map_holds_the_frame_with_its_count():
++    nodes = json.loads(next(ROOT.glob("frontier/B1858_*/NODES.json")).read_text(encoding="utf-8"))
++    (n,) = [n for n in nodes if n["id"] == "E:FRAME"]
++    d = SB.load()[0]
++    fr = d["frames"]["E"]
++    assert n["grade"] == "RECORD" and n["weave_or_thread"] == "weave" and "It puts in " + SB._words(*SB.put_in(fr, d)) in n["text"]
++    edges = {e["dst"] for e in json.loads(next(ROOT.glob("frontier/B1858_*/EDGES.json")).read_text(encoding="utf-8")) if e["src"] == "E:FRAME"}
++    grammar = {"G:" + g for j in fr["joints"] for g in re.findall(r"\((GM\d+[a-z]?)\)", j["name"])}
++    assert edges == grammar | {"S:" + s for s in fr["shared"]}
+ 
+ 
++# ------------------------------------------------------------------------------------- the machinery, on a made-up line
+ def test_the_count_and_its_course_are_printed_and_the_other_frames_are_as_they_were():
+-    d, _, _ = SB.load()
+-    t, line = SB.tally(d), SB.headline(d, SB.tally(d))
+-    fr, now = d["frames"]["E"], SB.put_in(d["frames"]["E"], d)
+-    assert now[0] == len(fr["joints"]) + len(fr["shared"])                       # a shared entry is counted, as it is for the other frames
+-    assert "frame E (the closed histories): no row claimed, %s put in [17 and 3, then 16 and 2, " % SB._words(*now) in line
+-    assert re.search(r"now %d and %d( \([^()]*\))?\]$" % now, line)
++    d, reg, lm = SB.with_a_made_up_frame()
++    assert SB.validate(d, reg, lm) == []
++    t = SB.tally(d)
+     page = SB.render(d, t)
+-    assert "**Put in: %s**" % SB._words(*now) in page and "frames A, B, C stand on it; frame E on none of it" in page
+-    assert page.index("## Frame E") < page.index("*Of the foundation only the tick is counted here (E01)") < page.index("| E01 |")
+-    assert all("| %s |" % j["id"] in page for j in fr["joints"])
+-    assert len([l for l in page.splitlines() if re.match(r"\| 2\d\d\d-\d\d-\d\d \| \d+ \| \d+ \|", l)]) == len(fr["counts"])
++    assert _said(d) == ("frame E (a made-up line): no row claimed, 4 choices and 1 whole number put in, S01 of the shared block among them "
++                         "[6 and 2, then 3 and 2, then 4 and 2 (counted late), now 4 and 1]")
++    assert "**Put in: 4 choices and 1 whole number**" in page and "frames A, B, C stand on it; frame E on S01 alone" in page
++    assert page.index("## Frame E") < page.index("*Nothing is meant by it.*") < page.index("| S01 | (shared") < page.index("| E01 |") < page.index("| seven |")
++    assert [[c.strip() for c in l.split("|")[2:-1]] for l in page.splitlines() if l.startswith("| 2026-01-0")] == [
++        ["6", "2", "", "", "B1"], ["3", "2", "", "", "B2"], ["4", "2", "", "S01 (counted late)", "B3"], ["4", "1", "eight", "", "B4"]]
++    d["frames"]["E"]["shared"] = []
++    assert "frame E on none of it" in SB.render(d, SB.tally(d))
+     without = copy.deepcopy(d)
+     del without["frames"]["E"]
+     assert {k: v for k, v in t.items() if k != "E"} == SB.tally(without)
+@@ -68,18 +102,19 @@
+ @pytest.mark.parametrize("how, says", [
+     (lambda fr, d: fr["joints"].pop(1), "out ['E02'], in {}"),                                                      # the refusal names the line that is owed
+     (lambda fr, d: fr["joints"].append(dict(fr["joints"][0], id="E99", name="one more")), "in {'E99': 'one more'}"),
+-    (lambda fr, d: fr["numbers"].pop(), "out ['three']"),
+-    (lambda fr, d: fr.update(shared=["S02"]), "in {'S02'"),
+-    # a trade: the count is the same, by a new code, by the old code with other words, and between a choice and a number
++    (lambda fr, d: fr["numbers"].pop(), "out ['seven']"),
++    (lambda fr, d: fr.update(shared=[]), "out ['S01']"),
++    (lambda fr, d: fr.update(shared=["S01", "S02"]), "in {'S02'"),
++    # a trade: the count is the same, by a new code, by the old code with other words, and of one number for another
+     (lambda fr, d: fr["joints"][1].update(id="E99"), "out ['E02'], in {'E99'"),
+     (lambda fr, d: fr["joints"][1].update(name="another choice"), "out ['E02'], in {'E02': 'another choice'}"),
+-    (lambda fr, d: fr["numbers"][0].update(id="five", name="how many places the level has"), "out ['three'], in {'five'"),
++    (lambda fr, d: fr["numbers"][0].update(id="five", name="how many places the level has"), "out ['seven'], in {'five'"),
+     # and lines that do not say what happened
+     (lambda fr, d: _line(fr), "neither what went out nor what came in"),
+     (lambda fr, d: _line(fr, out=["E77"]), "E77 goes out on 2099-01-01 and was not in the list"),
+-    (lambda fr, d: _line(fr, **{"in": {"four": "how many further dimensions there are"}}), "the code four comes in on 2099-01-01 and was used before"),
++    (lambda fr, d: _line(fr, **{"in": {"eight": "how wide it is"}}), "the code eight comes in on 2099-01-01 and was used before"),
+     (lambda fr, d: fr["counts"][-1].update(numbers=0), "its list holds"),
+-    (lambda fr, d: fr["counts"][2].pop("list"), "gives the whole list, and 0 do"),
++    (lambda fr, d: fr["counts"][1].pop("list"), "gives the whole list, and 0 do"),
+     (lambda fr, d: fr["counts"].insert(0, dict(fr["counts"][0], date="2098-01-01")), "stands after one of"),
+     (lambda fr, d: fr["counts"][0].update(basis="main's word"), "names no arc"),
+     (lambda fr, d: fr["numbers"][0].update(of="E99"), "which is not in the list"),
+@@ -93,40 +128,41 @@
+ 
+ 
+ def test_a_trade_with_its_line_passes_and_is_called_a_trade():
+-    d, reg, lm = SB.load()
++    d, reg, lm = SB.with_a_made_up_frame()
+     fr = d["frames"]["E"]
+-    old, new = fr["joints"][1]["id"], "E98"
+-    fr["joints"][1].update(id=new, name="another choice")
+-    _line(fr, out=[old], **{"in": {new: "another choice"}})
+-    n = SB.put_in(fr, d)
+-    assert SB.validate(d, reg, lm) == [] and SB.headline(d, SB.tally(d)).endswith("now %d and %d (a trade: 1 out, 1 in)]" % n)
+-    assert "| **a trade:** %s | %s |" % (old, new) in SB.render(d, SB.tally(d))
++    fr["joints"][1].update(id="E98", name="another choice")
++    _line(fr, out=["E02"], **{"in": {"E98": "another choice"}})
++    assert SB.validate(d, reg, lm) == [] and _said(d).endswith("then 4 and 1, now 4 and 1 (a trade: 1 out, 1 in)]")
++    assert "| **a trade:** E02 | E98 |" in SB.render(d, SB.tally(d))
+ 
+ 
+ def test_a_choice_that_comes_off_is_seen_to_fall():
++    d, reg, lm = SB.with_a_made_up_frame()
++    fr = d["frames"]["E"]
++    fr["joints"].pop(1)
++    _line(fr, choices=3, out=["E02"])
++    assert SB.validate(d, reg, lm) == [] and _said(d).endswith("then 4 and 1, now 3 and 1]")
++    # the last whole number may go as well
++    fr["numbers"].pop()
++    _line(fr, numbers=0, out=["seven"])
++    assert SB.validate(d, reg, lm) == [] and _said(d).endswith("now 3 and 0]")
++    # and one that a theorem earns comes off, though it stays on the list
++    d, reg, lm = SB.with_a_made_up_frame()
++    d["frames"]["E"]["joints"][0].update(type="VERIFIED-BY-MAIN", basis="T-FA-NORM")
++    assert SB.put_in(d["frames"]["E"], d) == (3, 1) and "out ['E01']" in " ".join(SB.validate(d, reg, lm))
++
++
++def test_the_list_may_change_and_these_tests_stand(tmp_path, monkeypatch):
++    """main's M170, tried: half of frame E goes out and another entry comes in, with its line; the board is valid, and the selftest and the
++    made-up line do not hear of it"""
+     d, reg, lm = SB.load()
+     fr = d["frames"]["E"]
+-    before = SB.put_in(fr, d)
+-    gone = fr["joints"].pop(1)["id"]
+-    _line(fr, choices=before[0] - 1, out=[gone])
+-    assert SB.validate(d, reg, lm) == [] and SB.tally(d)["E"]["choices"] == before[0] - 1
+-    assert re.search(r"then %d and %d( \([^()]*\))?, now %d and %d\]$" % (*before, before[0] - 1, before[1]), SB.headline(d, SB.tally(d)))
+-    # and one that a theorem earns comes off as well, though it stays on the list
+-    d2, reg, lm = SB.load()
+-    d2["frames"]["E"]["joints"][0].update(type="VERIFIED-BY-MAIN", basis="T-FA-NORM")
+-    assert SB.put_in(d2["frames"]["E"], d2) == (before[0] - 1, before[1]) and "out ['E01']" in " ".join(SB.validate(d2, reg, lm))
+-
+-
+-def test_a_card_can_name_an_entry_of_frame_e():
+-    ids = {j["id"] for j in SB.load()[0]["frames"]["E"]["joints"]}
+-    assert ids <= set(CF.scoreboard_joints()) and CF.codes("removes E04, the forms") >= {"E04"}
+-    assert not {"E4", "E8"} & CF.codes("the algebra E8 and door rule E4")
+-
+-
+-def test_the_closure_map_holds_the_frame_with_its_count():
+-    nodes = json.loads(next(ROOT.glob("frontier/B1858_*/NODES.json")).read_text(encoding="utf-8"))
+-    (n,) = [n for n in nodes if n["id"] == "E:FRAME"]
+-    d = SB.load()[0]
+-    assert n["grade"] == "RECORD" and n["weave_or_thread"] == "weave" and "It puts in " + SB._words(*SB.put_in(d["frames"]["E"], d)) in n["text"]
+-    edges = json.loads(next(ROOT.glob("frontier/B1858_*/EDGES.json")).read_text(encoding="utf-8"))
+-    assert {e["dst"] for e in edges if e["src"] == "E:FRAME"} >= {"G:GM5c"}
++    out = [j["id"] for j in fr["joints"][::2]] + [n["id"] for n in fr["numbers"]]
++    fr["joints"], fr["numbers"] = [j for j in fr["joints"] if j["id"] not in out] + [dict(fr["joints"][0], id="E97", name="a new choice")], []
++    fr["counts"].append({"date": "2099-01-01", "choices": SB.put_in(fr, d)[0], "numbers": 0, "basis": "B9999", "out": out, "in": {"E97": "a new choice"}})
++    assert SB.validate(d, reg, lm) == []
++    changed = tmp_path / "board.json"
++    changed.write_text(json.dumps(d), encoding="utf-8")
++    monkeypatch.setattr(SB, "DATA", changed)
++    SB.selftest()
++    assert SB.with_a_made_up_frame()[0]["frames"]["E"]["name"].startswith("a made-up line")
+-- 
+2.43.0
+
