@@ -1,0 +1,58 @@
+From 2cd8ff52c6698141e80a563fba0d8f0a1ae2a552 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 00:55:20 +0000
+Subject: [PATCH 3/4] M158-3: two tests that stood red while what they test was
+ sound (lead-debt, the board's relay pattern)
+
+---
+ tests/test_lead_debt_gate.py  | 20 +++++++++++++++-----
+ tests/test_workdesk_builds.py |  2 ++
+ 2 files changed, 17 insertions(+), 5 deletions(-)
+
+diff --git a/tests/test_lead_debt_gate.py b/tests/test_lead_debt_gate.py
+index 1de77d00a..996c350c0 100644
+--- a/tests/test_lead_debt_gate.py
++++ b/tests/test_lead_debt_gate.py
+@@ -74,11 +74,21 @@
+     assert r.returncode == 0, r.stdout + r.stderr
+ 
+ 
+-def test_the_ratchet_fails_in_the_far_future():
+-    """the enforcement pin: every lead open today is stale by 2027-06-01, far above the baseline"""
+-    r = _run("2027-06-01")
+-    assert r.returncode == 1, "stale leads no longer fail the gate"
+-    assert "baseline" in r.stdout
++def test_the_ratchet_fails_in_the_far_future(tmp_path):
++    """the enforcement pin: one lead more, let go stale, is above the baseline
++    CHANGED 2026-12-25 (the builder, with main's M158): it ran the live register at 2027-06-01 and asked for a failure. Since
++    every open lead without a marker is stale already, no later day adds one, and the test stood red while the gate was sound.
++    It plants its own lead now."""
++    m = _mod()
++    f = tmp_path / "OPEN_LEADS.md"
++    f.write_text(m.LEADS.read_text(encoding="utf-8", errors="ignore").rstrip("\n") + "\n\n## L99999 — a planted lead (registered 2027-01-01)\n\nText.\n", encoding="utf-8")
++    m.LEADS, m.open_arcs = f, lambda: []
++    at = lambda day: (setattr(m, "_today", lambda: m.datetime.date.fromisoformat(day)), m.check())[1]
++    fails, stale, _, counts = at("2027-01-22")                                     # its twenty-first day: not stale yet
++    assert not any("L99999" in s for s in stale) and counts["stale_leads"] == m.LEAD_STALE_BASELINE and fails == []
++    fails, stale, _, counts = at("2027-06-01")
++    assert any(s.startswith("L99999: open for 151 days") for s in stale) and counts["stale_leads"] == m.LEAD_STALE_BASELINE + 1
++    assert len(fails) == 1 and "baseline %d" % m.LEAD_STALE_BASELINE in fails[0], "stale leads no longer fail the gate"
+ 
+ 
+ def test_no_collision_in_the_live_register():
+diff --git a/tests/test_workdesk_builds.py b/tests/test_workdesk_builds.py
+index bef5076a9..b5ae49e4d 100644
+--- a/tests/test_workdesk_builds.py
++++ b/tests/test_workdesk_builds.py
+@@ -205,6 +205,8 @@
+ def test_the_boards_relay_pattern_is_the_gates_own(built, head, tmp_path):
+     _, data, _ = built
+     (tmp_path / "relay_debt.py").write_text(git("show", f"{head}:scripts/checks/relay_debt.py"), encoding="utf-8")
++    # ADDED 2026-12-25 (the builder, with main's M158): the gate loads the module of the commit's day from its own folder
++    (tmp_path / "commit_day.py").write_text(git("show", f"{head}:scripts/checks/commit_day.py"), encoding="utf-8")
+     spec = importlib.util.spec_from_file_location("relay_debt_gate", tmp_path / "relay_debt.py")   # the gate as it stands at head
+     gate = importlib.util.module_from_spec(spec)
+     spec.loader.exec_module(gate)
+-- 
+2.43.0
+
