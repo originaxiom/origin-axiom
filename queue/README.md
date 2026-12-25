@@ -120,7 +120,7 @@ accepted; one that changes nothing is not.
 
 The roadmap the author locked on 2026-12-01 (docs/THE_ROADMAP_2026-12-01.md) asks each card to name the joint or row it
 bears on, or say none, and the ledger to keep the count by effect field. The form now reads the scoreboard's joints from
-its data (docs/total_inputs_scoreboard.json: the shared block and frames A and C, so frame C's C01 to C09 too), and a card
+its data (docs/total_inputs_scoreboard.json: the shared block and frames A, C and E, every code the board holds), and a card
 filed after the rule landed on main is returned at intake when its `touches` names no code and is not "none". Cards filed
 before keep the form they were filed under. `effect` may say "irreducible", for a card that proves a named joint or row
 irreducible. Each round prints, before its last line, the count by effect field by seat, the banked cards in brackets,
