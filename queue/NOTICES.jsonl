@@ -2685,3 +2685,5 @@
 {"at": "2026-12-25T10:05:47Z", "branch": null, "card": "Q0276", "text": "Q0276 RETURNED (the banking verdicts: RETURN and RETURN)"}
 {"at": "2026-12-25T10:05:47Z", "branch": null, "card": "Q0268", "text": "Q0268 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-25T10:05:47Z", "branch": null, "card": "Q0268", "text": "Q0268: by the author's rule the round returns it from 2026-12-25T16:05:47Z, 6 hours after its split, unless main settles it first"}
+{"at": "2026-12-25T12:58:10Z", "branch": null, "card": "Q0280", "text": "Q0280 at banking: V2 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-25T12:58:10Z", "branch": null, "card": "Q0268", "text": "Q0268 RETURNED (settled by main in queue/SETTLEMENTS.json at e19b87a7e)"}
