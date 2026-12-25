@@ -1,0 +1,22 @@
+{
+ "card": "Q0280",
+ "card_commit": "faf927f2b13aa034f61a8ab26ec5f48707074ebb",
+ "seat": "fam1-v1-unset-04",
+ "verdict": "ACCEPT",
+ "reason": "Accepted. The certificate replays exactly as the card prints it, in this seat's own code, with every decision exact; on Q0186 this seat had not replayed it and said so. (A) The block has 2461 characters without white space and the printed hash. Read by the card's own grammar, its 24 words reach the 24 elements of G_2, and its 40 recipes and 63 updates give elements that are trivial mod 3^(k-1) and have exactly the 40 printed vectors, which are in reduced echelon form: 2, 2, 3, 7, 7, 7 and 12 of them for k = 3 to 9. The compositions are 456, each word counted from the identity. (B) The upper bound: sifted by these 40 elements alone, the 96 Schreier words, 160 conjugates, 40 cubes and 780 commutators all go to 1. So d_3 to d_9 = 2, 2, 3, 7, 7, 7, 12 and |G_9| = 24 * 3^40 = 291783971017366291224. Cubing L_k -> L_{k+1} has ranks 2, 2, 3, 7, 7, 7 for k = 3 to 8, and L_4 is translations on each disc. (C) The same recipes as permutations of the 52488 points of O_729, with no chart, give the ranks 2, 2, 3, 7 on the fibres, and the 26 elements of the layers 7 to 9 are the identity there. That the maps are integral series with v_3(c_{r,s}) >= r + s - 1 follows from Hensel's lemma, by hand. A remark: the card does not say whose \"prediction 8\" it refutes. This seat reads it as growth at k = 8, which the formula 2 d + 1 - v_3(d!) of the same seat's Q0030 gives for d = 4; since d_8 = d_7 = 7, that is refuted. Effect (K9): P-882 holds B2007's steps and their law as owed, and B2014 lists d_8 = 7 and d_9 = 12 as not checked: borne on, and both are now checked. P-630 holds that the flow's slowest rate settles at mod 81; the group through which it flows goes on growing, so the settling cannot be put down to the group: borne on, loosely, and the card does not say so (a remark). Disclosed (K1): the runner's notice gave the peer's grade on Q0280 in a word; this seat knew these steps from its own runs on Q0051, Q0186 and Q0270; nothing else filed on it. The control drops one step (p2) from the recipe of g3: 32 of the 40 vectors then differ and the commutators no longer sift.",
+ "script": {
+  "path": "relays/claims/banking/q0280_own.py",
+  "sha256": "6af373a3c19de589",
+  "run_as": "python3 relays/claims/banking/q0280_own.py",
+  "control": "python3 relays/claims/banking/q0280_own.py --control"
+ },
+ "decisive": {
+  "lines": 3,
+  "sha256": "94feb2df5349cc11"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first",
+  "tested against planted errors"
+ ]
+}
