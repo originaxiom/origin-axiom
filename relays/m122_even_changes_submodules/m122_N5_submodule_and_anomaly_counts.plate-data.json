@@ -1,0 +1,58 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "fam3-v1-high-02",
+    "script": "relays/m122_even_changes_submodules/m122_even_changes_submodules.py",
+    "report": "relays/m122_even_changes_submodules/FINDINGS_M122.md"
+  },
+  "x": {
+    "label": "Category (1=All invariant, 2=AF ideal-only, 3=AF with quotient, 4=AF whole-C^3)"
+  },
+  "y": {
+    "label": "Number of nonempty odd sets at N = 5 (D = 4)"
+  },
+  "series": [
+    {
+      "name": "N = 5 WITH measure (S(0|5)_even |x I_even)",
+      "points": [
+        [
+          1,
+          60
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "N = 5 WITHOUT measure (W(0|5)_even |x I_even)",
+      "points": [
+        [
+          1,
+          100
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    }
+  ]
+}

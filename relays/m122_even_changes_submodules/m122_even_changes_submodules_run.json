@@ -1,0 +1,2721 @@
+{
+  "card": "M122",
+  "scope": "0 of 19 (blind, data-free)",
+  "by_N": [
+    {
+      "N": 1,
+      "direct_sum_W_eq_S_plus_E": {
+        "0": {
+          "dim_W": 1,
+          "dim_S": 1,
+          "dim_E": 0,
+          "rank_sum": 1
+        },
+        "1": {
+          "dim_W": 1,
+          "dim_S": 0,
+          "dim_E": 1,
+          "rank_sum": 1
+        }
+      },
+      "with_measure": {
+        "with_measure": true,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [],
+        "quotient_arrows": [],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ]
+        ],
+        "num_closed_quotient_tails": 2,
+        "total_patterns_incl_zero": 5,
+        "total_nonempty_patterns": 4,
+        "total_whole3_incl_zero": 3,
+        "total_whole3_nonempty": 2,
+        "AF_4D_nonempty_patterns": 4,
+        "AF_4D_nonempty_ideal_only": 3,
+        "AF_4D_nonempty_with_quotient": 1,
+        "AF_4D_nonempty_whole3": 2,
+        "AF_4D_nonempty_whole3_with_quotient": 1,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 4,
+            "num_AF_4D_whole3": 2,
+            "AF_4D_examples": [
+              {
+                "L_0": 0
+              },
+              {
+                "L_0": 1
+              },
+              {
+                "L_0": 2
+              },
+              {
+                "L_0": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_0"
+            ],
+            "U_q_labels": [
+              "1"
+            ],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [
+              "L_0"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 1,
+            "num_AF_4D_whole3": 1,
+            "AF_4D_examples": [
+              {
+                "L_0": 3
+              }
+            ]
+          }
+        ]
+      },
+      "without_measure": {
+        "with_measure": false,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [],
+        "quotient_arrows": [],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ]
+        ],
+        "num_closed_quotient_tails": 2,
+        "total_patterns_incl_zero": 5,
+        "total_nonempty_patterns": 4,
+        "total_whole3_incl_zero": 3,
+        "total_whole3_nonempty": 2,
+        "AF_4D_nonempty_patterns": 4,
+        "AF_4D_nonempty_ideal_only": 3,
+        "AF_4D_nonempty_with_quotient": 1,
+        "AF_4D_nonempty_whole3": 2,
+        "AF_4D_nonempty_whole3_with_quotient": 1,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 4,
+            "num_AF_4D_whole3": 2,
+            "AF_4D_examples": [
+              {
+                "L_0": 0
+              },
+              {
+                "L_0": 1
+              },
+              {
+                "L_0": 2
+              },
+              {
+                "L_0": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_0"
+            ],
+            "U_q_labels": [
+              "1"
+            ],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [
+              "L_0"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 1,
+            "num_AF_4D_whole3": 1,
+            "AF_4D_examples": [
+              {
+                "L_0": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "N": 2,
+      "direct_sum_W_eq_S_plus_E": {
+        "0": {
+          "dim_W": 2,
+          "dim_S": 2,
+          "dim_E": 0,
+          "rank_sum": 2
+        },
+        "1": {
+          "dim_W": 4,
+          "dim_S": 3,
+          "dim_E": 1,
+          "rank_sum": 4
+        },
+        "2": {
+          "dim_W": 2,
+          "dim_S": 0,
+          "dim_E": 2,
+          "rank_sum": 2
+        }
+      },
+      "with_measure": {
+        "with_measure": true,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "2",
+            "dim": 2,
+            "A3": 0,
+            "is_su2_doublet": true
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1_(0)",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "1_(2)",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [],
+        "quotient_arrows": [],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ]
+        ],
+        "num_closed_quotient_tails": 2,
+        "total_patterns_incl_zero": 20,
+        "total_nonempty_patterns": 19,
+        "total_whole3_incl_zero": 6,
+        "total_whole3_nonempty": 5,
+        "AF_4D_nonempty_patterns": 15,
+        "AF_4D_nonempty_ideal_only": 15,
+        "AF_4D_nonempty_with_quotient": 0,
+        "AF_4D_nonempty_whole3": 3,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 16,
+            "num_AF_4D_whole3": 4,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 3
+              },
+              {
+                "L_0": 1,
+                "L_2": 0
+              },
+              {
+                "L_0": 1,
+                "L_2": 1
+              },
+              {
+                "L_0": 1,
+                "L_2": 2
+              },
+              {
+                "L_0": 1,
+                "L_2": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_0"
+            ],
+            "U_q_labels": [
+              "2"
+            ],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [
+              "L_0"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      },
+      "without_measure": {
+        "with_measure": false,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "2",
+            "dim": 2,
+            "A3": 0,
+            "is_su2_doublet": true
+          },
+          {
+            "id": "E_2",
+            "kind": "E",
+            "k": 2,
+            "label": "2(E_2)",
+            "dim": 2,
+            "A3": 0,
+            "is_su2_doublet": true
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1_(0)",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "1_(2)",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [],
+        "quotient_arrows": [],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "E_2",
+            "L_2"
+          ]
+        ],
+        "num_closed_quotient_tails": 4,
+        "total_patterns_incl_zero": 25,
+        "total_nonempty_patterns": 24,
+        "total_whole3_incl_zero": 9,
+        "total_whole3_nonempty": 8,
+        "AF_4D_nonempty_patterns": 16,
+        "AF_4D_nonempty_ideal_only": 15,
+        "AF_4D_nonempty_with_quotient": 1,
+        "AF_4D_nonempty_whole3": 4,
+        "AF_4D_nonempty_whole3_with_quotient": 1,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 16,
+            "num_AF_4D_whole3": 4,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 3
+              },
+              {
+                "L_0": 1,
+                "L_2": 0
+              },
+              {
+                "L_0": 1,
+                "L_2": 1
+              },
+              {
+                "L_0": 1,
+                "L_2": 2
+              },
+              {
+                "L_0": 1,
+                "L_2": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_0"
+            ],
+            "U_q_labels": [
+              "2"
+            ],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [
+              "L_0"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "E_2"
+            ],
+            "U_q_labels": [
+              "2(E_2)"
+            ],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [
+              "L_2"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "E_2"
+            ],
+            "U_q_labels": [
+              "2",
+              "2(E_2)"
+            ],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 1,
+            "num_AF_4D_whole3": 1,
+            "AF_4D_examples": [
+              {
+                "L_0": 3,
+                "L_2": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "N": 3,
+      "direct_sum_W_eq_S_plus_E": {
+        "0": {
+          "dim_W": 3,
+          "dim_S": 3,
+          "dim_E": 0,
+          "rank_sum": 3
+        },
+        "1": {
+          "dim_W": 9,
+          "dim_S": 8,
+          "dim_E": 1,
+          "rank_sum": 9
+        },
+        "2": {
+          "dim_W": 9,
+          "dim_S": 6,
+          "dim_E": 3,
+          "rank_sum": 9
+        },
+        "3": {
+          "dim_W": 3,
+          "dim_S": 0,
+          "dim_E": 3,
+          "rank_sum": 3
+        }
+      },
+      "with_measure": {
+        "with_measure": true,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "3bar",
+            "dim": 3,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "6bar",
+            "dim": 6,
+            "A3": -7,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "3bar",
+            "dim": 3,
+            "A3": -1
+          }
+        ],
+        "ideal_arrows": [],
+        "quotient_arrows": [],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ]
+        ],
+        "num_closed_quotient_tails": 4,
+        "total_patterns_incl_zero": 22,
+        "total_nonempty_patterns": 21,
+        "total_whole3_incl_zero": 8,
+        "total_whole3_nonempty": 7,
+        "AF_4D_nonempty_patterns": 3,
+        "AF_4D_nonempty_ideal_only": 3,
+        "AF_4D_nonempty_with_quotient": 0,
+        "AF_4D_nonempty_whole3": 1,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 4,
+            "num_AF_4D_whole3": 2,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0
+              },
+              {
+                "L_0": 1,
+                "L_2": 0
+              },
+              {
+                "L_0": 2,
+                "L_2": 0
+              },
+              {
+                "L_0": 3,
+                "L_2": 0
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_0"
+            ],
+            "U_q_labels": [
+              "3bar"
+            ],
+            "A3_of_U_q": -1,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2"
+            ],
+            "U_q_labels": [
+              "6bar"
+            ],
+            "A3_of_U_q": -7,
+            "forced_ideal_full_C3": [
+              "L_2"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2"
+            ],
+            "U_q_labels": [
+              "3bar",
+              "6bar"
+            ],
+            "A3_of_U_q": -8,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      },
+      "without_measure": {
+        "with_measure": false,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "3bar",
+            "dim": 3,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "6bar",
+            "dim": 6,
+            "A3": -7,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_2",
+            "kind": "E",
+            "k": 2,
+            "label": "3(E_2)",
+            "dim": 3,
+            "A3": 1,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "3bar",
+            "dim": 3,
+            "A3": -1
+          }
+        ],
+        "ideal_arrows": [],
+        "quotient_arrows": [
+          [
+            "S_0",
+            "S_2"
+          ],
+          [
+            "S_0",
+            "E_2"
+          ]
+        ],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ],
+          [
+            "E_2",
+            "L_2"
+          ]
+        ],
+        "num_closed_quotient_tails": 5,
+        "total_patterns_incl_zero": 29,
+        "total_nonempty_patterns": 28,
+        "total_whole3_incl_zero": 11,
+        "total_whole3_nonempty": 10,
+        "AF_4D_nonempty_patterns": 3,
+        "AF_4D_nonempty_ideal_only": 3,
+        "AF_4D_nonempty_with_quotient": 0,
+        "AF_4D_nonempty_whole3": 1,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 4,
+            "num_AF_4D_whole3": 2,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0
+              },
+              {
+                "L_0": 1,
+                "L_2": 0
+              },
+              {
+                "L_0": 2,
+                "L_2": 0
+              },
+              {
+                "L_0": 3,
+                "L_2": 0
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_2"
+            ],
+            "U_q_labels": [
+              "6bar"
+            ],
+            "A3_of_U_q": -7,
+            "forced_ideal_full_C3": [
+              "L_2"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "E_2"
+            ],
+            "U_q_labels": [
+              "3(E_2)"
+            ],
+            "A3_of_U_q": 1,
+            "forced_ideal_full_C3": [
+              "L_2"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "E_2"
+            ],
+            "U_q_labels": [
+              "6bar",
+              "3(E_2)"
+            ],
+            "A3_of_U_q": -6,
+            "forced_ideal_full_C3": [
+              "L_2"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2",
+              "E_2"
+            ],
+            "U_q_labels": [
+              "3bar",
+              "6bar",
+              "3(E_2)"
+            ],
+            "A3_of_U_q": -7,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      }
+    },
+    {
+      "N": 4,
+      "direct_sum_W_eq_S_plus_E": {
+        "0": {
+          "dim_W": 4,
+          "dim_S": 4,
+          "dim_E": 0,
+          "rank_sum": 4
+        },
+        "1": {
+          "dim_W": 16,
+          "dim_S": 15,
+          "dim_E": 1,
+          "rank_sum": 16
+        },
+        "2": {
+          "dim_W": 24,
+          "dim_S": 20,
+          "dim_E": 4,
+          "rank_sum": 24
+        },
+        "3": {
+          "dim_W": 16,
+          "dim_S": 10,
+          "dim_E": 6,
+          "rank_sum": 16
+        },
+        "4": {
+          "dim_W": 4,
+          "dim_S": 0,
+          "dim_E": 4,
+          "rank_sum": 4
+        }
+      },
+      "with_measure": {
+        "with_measure": true,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "4bar",
+            "dim": 4,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "S_2(20)",
+            "dim": 20,
+            "A3": -7,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1_(0)",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "6",
+            "dim": 6,
+            "A3": 0
+          },
+          {
+            "id": "L_4",
+            "deg": 4,
+            "label": "1_(4)",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [],
+        "quotient_arrows": [
+          [
+            "S_0",
+            "S_2"
+          ]
+        ],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ]
+        ],
+        "num_closed_quotient_tails": 3,
+        "total_patterns_incl_zero": 84,
+        "total_nonempty_patterns": 83,
+        "total_whole3_incl_zero": 14,
+        "total_whole3_nonempty": 13,
+        "AF_4D_nonempty_patterns": 63,
+        "AF_4D_nonempty_ideal_only": 63,
+        "AF_4D_nonempty_with_quotient": 0,
+        "AF_4D_nonempty_whole3": 7,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 64,
+            "num_AF_4D_patterns": 64,
+            "num_AF_4D_whole3": 8,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 3
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_2"
+            ],
+            "U_q_labels": [
+              "S_2(20)"
+            ],
+            "A3_of_U_q": -7,
+            "forced_ideal_full_C3": [
+              "L_2"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2"
+            ],
+            "U_q_labels": [
+              "4bar",
+              "S_2(20)"
+            ],
+            "A3_of_U_q": -8,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      },
+      "without_measure": {
+        "with_measure": false,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "4bar",
+            "dim": 4,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "S_2(20)",
+            "dim": 20,
+            "A3": -7,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_2",
+            "kind": "E",
+            "k": 2,
+            "label": "4(E_2)",
+            "dim": 4,
+            "A3": 1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_4",
+            "kind": "E",
+            "k": 4,
+            "label": "4bar(E_4)",
+            "dim": 4,
+            "A3": -1,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1_(0)",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "6",
+            "dim": 6,
+            "A3": 0
+          },
+          {
+            "id": "L_4",
+            "deg": 4,
+            "label": "1_(4)",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [
+          [
+            "L_2",
+            "L_4"
+          ]
+        ],
+        "quotient_arrows": [
+          [
+            "S_0",
+            "S_2"
+          ],
+          [
+            "S_0",
+            "E_2"
+          ],
+          [
+            "S_2",
+            "E_4"
+          ],
+          [
+            "E_2",
+            "E_4"
+          ]
+        ],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ],
+          [
+            "E_2",
+            "L_2"
+          ],
+          [
+            "E_2",
+            "L_4"
+          ],
+          [
+            "E_4",
+            "L_4"
+          ]
+        ],
+        "num_closed_quotient_tails": 6,
+        "total_patterns_incl_zero": 69,
+        "total_nonempty_patterns": 68,
+        "total_whole3_incl_zero": 17,
+        "total_whole3_nonempty": 16,
+        "AF_4D_nonempty_patterns": 43,
+        "AF_4D_nonempty_ideal_only": 39,
+        "AF_4D_nonempty_with_quotient": 4,
+        "AF_4D_nonempty_whole3": 7,
+        "AF_4D_nonempty_whole3_with_quotient": 2,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 40,
+            "num_AF_4D_patterns": 40,
+            "num_AF_4D_whole3": 6,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 3
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 3
+              },
+              {
+                "L_0": 0,
+                "L_2": 2,
+                "L_4": 2
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "E_4"
+            ],
+            "U_q_labels": [
+              "4bar(E_4)"
+            ],
+            "A3_of_U_q": -1,
+            "forced_ideal_full_C3": [
+              "L_4"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "S_2(20)",
+              "4bar(E_4)"
+            ],
+            "A3_of_U_q": -8,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "E_2",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "4(E_2)",
+              "4bar(E_4)"
+            ],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 4,
+            "num_AF_4D_whole3": 2,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 3,
+                "L_4": 3
+              },
+              {
+                "L_0": 1,
+                "L_2": 3,
+                "L_4": 3
+              },
+              {
+                "L_0": 2,
+                "L_2": 3,
+                "L_4": 3
+              },
+              {
+                "L_0": 3,
+                "L_2": 3,
+                "L_4": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_2",
+              "E_2",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "S_2(20)",
+              "4(E_2)",
+              "4bar(E_4)"
+            ],
+            "A3_of_U_q": -7,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2",
+              "E_2",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "4bar",
+              "S_2(20)",
+              "4(E_2)",
+              "4bar(E_4)"
+            ],
+            "A3_of_U_q": -8,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      }
+    },
+    {
+      "N": 5,
+      "direct_sum_W_eq_S_plus_E": {
+        "0": {
+          "dim_W": 5,
+          "dim_S": 5,
+          "dim_E": 0,
+          "rank_sum": 5
+        },
+        "1": {
+          "dim_W": 25,
+          "dim_S": 24,
+          "dim_E": 1,
+          "rank_sum": 25
+        },
+        "2": {
+          "dim_W": 50,
+          "dim_S": 45,
+          "dim_E": 5,
+          "rank_sum": 50
+        },
+        "3": {
+          "dim_W": 50,
+          "dim_S": 40,
+          "dim_E": 10,
+          "rank_sum": 50
+        },
+        "4": {
+          "dim_W": 25,
+          "dim_S": 15,
+          "dim_E": 10,
+          "rank_sum": 25
+        },
+        "5": {
+          "dim_W": 5,
+          "dim_S": 0,
+          "dim_E": 5,
+          "rank_sum": 5
+        }
+      },
+      "with_measure": {
+        "with_measure": true,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "5bar",
+            "dim": 5,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "45",
+            "dim": 45,
+            "A3": -6,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_4",
+            "kind": "S",
+            "k": 4,
+            "label": "15bar",
+            "dim": 15,
+            "A3": -9,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "10",
+            "dim": 10,
+            "A3": 1
+          },
+          {
+            "id": "L_4",
+            "deg": 4,
+            "label": "5bar",
+            "dim": 5,
+            "A3": -1
+          }
+        ],
+        "ideal_arrows": [
+          [
+            "L_2",
+            "L_4"
+          ]
+        ],
+        "quotient_arrows": [
+          [
+            "S_0",
+            "S_2"
+          ],
+          [
+            "S_2",
+            "S_4"
+          ]
+        ],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_0",
+            "L_4"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_4"
+          ],
+          [
+            "S_4",
+            "L_4"
+          ]
+        ],
+        "num_closed_quotient_tails": 4,
+        "total_patterns_incl_zero": 61,
+        "total_nonempty_patterns": 60,
+        "total_whole3_incl_zero": 13,
+        "total_whole3_nonempty": 12,
+        "AF_4D_nonempty_patterns": 15,
+        "AF_4D_nonempty_ideal_only": 15,
+        "AF_4D_nonempty_with_quotient": 0,
+        "AF_4D_nonempty_whole3": 3,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 40,
+            "num_AF_4D_patterns": 16,
+            "num_AF_4D_whole3": 4,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 2,
+                "L_4": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 3,
+                "L_4": 3
+              },
+              {
+                "L_0": 1,
+                "L_2": 0,
+                "L_4": 0
+              },
+              {
+                "L_0": 1,
+                "L_2": 1,
+                "L_4": 1
+              },
+              {
+                "L_0": 1,
+                "L_2": 2,
+                "L_4": 2
+              },
+              {
+                "L_0": 1,
+                "L_2": 3,
+                "L_4": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_4"
+            ],
+            "U_q_labels": [
+              "15bar"
+            ],
+            "A3_of_U_q": -9,
+            "forced_ideal_full_C3": [
+              "L_4"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "S_4"
+            ],
+            "U_q_labels": [
+              "45",
+              "15bar"
+            ],
+            "A3_of_U_q": -15,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2",
+              "S_4"
+            ],
+            "U_q_labels": [
+              "5bar",
+              "45",
+              "15bar"
+            ],
+            "A3_of_U_q": -16,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      },
+      "without_measure": {
+        "with_measure": false,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "5bar",
+            "dim": 5,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "45",
+            "dim": 45,
+            "A3": -6,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_2",
+            "kind": "E",
+            "k": 2,
+            "label": "5(E_2)",
+            "dim": 5,
+            "A3": 1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_4",
+            "kind": "S",
+            "k": 4,
+            "label": "15bar",
+            "dim": 15,
+            "A3": -9,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_4",
+            "kind": "E",
+            "k": 4,
+            "label": "10bar(E_4)",
+            "dim": 10,
+            "A3": -1,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "10",
+            "dim": 10,
+            "A3": 1
+          },
+          {
+            "id": "L_4",
+            "deg": 4,
+            "label": "5bar",
+            "dim": 5,
+            "A3": -1
+          }
+        ],
+        "ideal_arrows": [
+          [
+            "L_2",
+            "L_4"
+          ]
+        ],
+        "quotient_arrows": [
+          [
+            "S_0",
+            "S_2"
+          ],
+          [
+            "S_0",
+            "E_2"
+          ],
+          [
+            "S_0",
+            "S_4"
+          ],
+          [
+            "S_0",
+            "E_4"
+          ],
+          [
+            "S_2",
+            "S_4"
+          ],
+          [
+            "S_2",
+            "E_4"
+          ],
+          [
+            "E_2",
+            "S_4"
+          ],
+          [
+            "E_2",
+            "E_4"
+          ]
+        ],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_0",
+            "L_4"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_4"
+          ],
+          [
+            "E_2",
+            "L_2"
+          ],
+          [
+            "E_2",
+            "L_4"
+          ],
+          [
+            "S_4",
+            "L_4"
+          ],
+          [
+            "E_4",
+            "L_4"
+          ]
+        ],
+        "num_closed_quotient_tails": 8,
+        "total_patterns_incl_zero": 101,
+        "total_nonempty_patterns": 100,
+        "total_whole3_incl_zero": 25,
+        "total_whole3_nonempty": 24,
+        "AF_4D_nonempty_patterns": 19,
+        "AF_4D_nonempty_ideal_only": 15,
+        "AF_4D_nonempty_with_quotient": 4,
+        "AF_4D_nonempty_whole3": 3,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 40,
+            "num_AF_4D_patterns": 16,
+            "num_AF_4D_whole3": 4,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 2,
+                "L_4": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 3,
+                "L_4": 3
+              },
+              {
+                "L_0": 1,
+                "L_2": 0,
+                "L_4": 0
+              },
+              {
+                "L_0": 1,
+                "L_2": 1,
+                "L_4": 1
+              },
+              {
+                "L_0": 1,
+                "L_2": 2,
+                "L_4": 2
+              },
+              {
+                "L_0": 1,
+                "L_2": 3,
+                "L_4": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_4"
+            ],
+            "U_q_labels": [
+              "15bar"
+            ],
+            "A3_of_U_q": -9,
+            "forced_ideal_full_C3": [
+              "L_4"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "E_4"
+            ],
+            "U_q_labels": [
+              "10bar(E_4)"
+            ],
+            "A3_of_U_q": -1,
+            "forced_ideal_full_C3": [
+              "L_4"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 4,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 2,
+                "L_4": 3
+              },
+              {
+                "L_0": 1,
+                "L_2": 2,
+                "L_4": 3
+              },
+              {
+                "L_0": 2,
+                "L_2": 2,
+                "L_4": 3
+              },
+              {
+                "L_0": 3,
+                "L_2": 2,
+                "L_4": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_4",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "15bar",
+              "10bar(E_4)"
+            ],
+            "A3_of_U_q": -10,
+            "forced_ideal_full_C3": [
+              "L_4"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "S_4",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "45",
+              "15bar",
+              "10bar(E_4)"
+            ],
+            "A3_of_U_q": -16,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "E_2",
+              "S_4",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "5(E_2)",
+              "15bar",
+              "10bar(E_4)"
+            ],
+            "A3_of_U_q": -9,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "E_2",
+              "S_4",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "45",
+              "5(E_2)",
+              "15bar",
+              "10bar(E_4)"
+            ],
+            "A3_of_U_q": -15,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2",
+              "E_2",
+              "S_4",
+              "E_4"
+            ],
+            "U_q_labels": [
+              "5bar",
+              "45",
+              "5(E_2)",
+              "15bar",
+              "10bar(E_4)"
+            ],
+            "A3_of_U_q": -16,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      }
+    },
+    {
+      "N": 6,
+      "direct_sum_W_eq_S_plus_E": {
+        "0": {
+          "dim_W": 6,
+          "dim_S": 6,
+          "dim_E": 0,
+          "rank_sum": 6
+        },
+        "1": {
+          "dim_W": 36,
+          "dim_S": 35,
+          "dim_E": 1,
+          "rank_sum": 36
+        },
+        "2": {
+          "dim_W": 90,
+          "dim_S": 84,
+          "dim_E": 6,
+          "rank_sum": 90
+        },
+        "3": {
+          "dim_W": 120,
+          "dim_S": 105,
+          "dim_E": 15,
+          "rank_sum": 120
+        },
+        "4": {
+          "dim_W": 90,
+          "dim_S": 70,
+          "dim_E": 20,
+          "rank_sum": 90
+        },
+        "5": {
+          "dim_W": 36,
+          "dim_S": 21,
+          "dim_E": 15,
+          "rank_sum": 36
+        },
+        "6": {
+          "dim_W": 6,
+          "dim_S": 0,
+          "dim_E": 6,
+          "rank_sum": 6
+        }
+      },
+      "with_measure": {
+        "with_measure": true,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "6bar",
+            "dim": 6,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "S_2(84)",
+            "dim": 84,
+            "A3": -4,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_4",
+            "kind": "S",
+            "k": 4,
+            "label": "70bar",
+            "dim": 70,
+            "A3": -27,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1_(0)",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "15",
+            "dim": 15,
+            "A3": 2
+          },
+          {
+            "id": "L_4",
+            "deg": 4,
+            "label": "15bar",
+            "dim": 15,
+            "A3": -2
+          },
+          {
+            "id": "L_6",
+            "deg": 6,
+            "label": "1_(6)",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [
+          [
+            "L_2",
+            "L_4"
+          ]
+        ],
+        "quotient_arrows": [
+          [
+            "S_0",
+            "S_2"
+          ],
+          [
+            "S_0",
+            "S_4"
+          ],
+          [
+            "S_2",
+            "S_4"
+          ]
+        ],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_0",
+            "L_4"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_4"
+          ],
+          [
+            "S_4",
+            "L_4"
+          ]
+        ],
+        "num_closed_quotient_tails": 4,
+        "total_patterns_incl_zero": 244,
+        "total_nonempty_patterns": 243,
+        "total_whole3_incl_zero": 26,
+        "total_whole3_nonempty": 25,
+        "AF_4D_nonempty_patterns": 63,
+        "AF_4D_nonempty_ideal_only": 63,
+        "AF_4D_nonempty_with_quotient": 0,
+        "AF_4D_nonempty_whole3": 7,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 160,
+            "num_AF_4D_patterns": 64,
+            "num_AF_4D_whole3": 8,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 3
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1,
+                "L_6": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1,
+                "L_6": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1,
+                "L_6": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1,
+                "L_6": 3
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "S_4"
+            ],
+            "U_q_labels": [
+              "70bar"
+            ],
+            "A3_of_U_q": -27,
+            "forced_ideal_full_C3": [
+              "L_4"
+            ],
+            "num_patterns": 64,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "S_4"
+            ],
+            "U_q_labels": [
+              "S_2(84)",
+              "70bar"
+            ],
+            "A3_of_U_q": -31,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2",
+              "S_4"
+            ],
+            "U_q_labels": [
+              "6bar",
+              "S_2(84)",
+              "70bar"
+            ],
+            "A3_of_U_q": -32,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2",
+              "L_4"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      },
+      "without_measure": {
+        "with_measure": false,
+        "q_nodes": [
+          {
+            "id": "S_0",
+            "kind": "S",
+            "k": 0,
+            "label": "6bar",
+            "dim": 6,
+            "A3": -1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_2",
+            "kind": "S",
+            "k": 2,
+            "label": "S_2(84)",
+            "dim": 84,
+            "A3": -4,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_2",
+            "kind": "E",
+            "k": 2,
+            "label": "6(E_2)",
+            "dim": 6,
+            "A3": 1,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "S_4",
+            "kind": "S",
+            "k": 4,
+            "label": "70bar",
+            "dim": 70,
+            "A3": -27,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_4",
+            "kind": "E",
+            "k": 4,
+            "label": "20(E_4)",
+            "dim": 20,
+            "A3": 0,
+            "is_su2_doublet": false
+          },
+          {
+            "id": "E_6",
+            "kind": "E",
+            "k": 6,
+            "label": "6bar(E_6)",
+            "dim": 6,
+            "A3": -1,
+            "is_su2_doublet": false
+          }
+        ],
+        "i_nodes": [
+          {
+            "id": "L_0",
+            "deg": 0,
+            "label": "1_(0)",
+            "dim": 1,
+            "A3": 0
+          },
+          {
+            "id": "L_2",
+            "deg": 2,
+            "label": "15",
+            "dim": 15,
+            "A3": 2
+          },
+          {
+            "id": "L_4",
+            "deg": 4,
+            "label": "15bar",
+            "dim": 15,
+            "A3": -2
+          },
+          {
+            "id": "L_6",
+            "deg": 6,
+            "label": "1_(6)",
+            "dim": 1,
+            "A3": 0
+          }
+        ],
+        "ideal_arrows": [
+          [
+            "L_2",
+            "L_4"
+          ],
+          [
+            "L_2",
+            "L_6"
+          ],
+          [
+            "L_4",
+            "L_6"
+          ]
+        ],
+        "quotient_arrows": [
+          [
+            "S_0",
+            "S_2"
+          ],
+          [
+            "S_0",
+            "E_2"
+          ],
+          [
+            "S_0",
+            "S_4"
+          ],
+          [
+            "S_0",
+            "E_4"
+          ],
+          [
+            "S_2",
+            "S_4"
+          ],
+          [
+            "S_2",
+            "E_4"
+          ],
+          [
+            "S_2",
+            "E_6"
+          ],
+          [
+            "E_2",
+            "S_4"
+          ],
+          [
+            "E_2",
+            "E_4"
+          ],
+          [
+            "E_2",
+            "E_6"
+          ],
+          [
+            "S_4",
+            "E_6"
+          ],
+          [
+            "E_4",
+            "E_6"
+          ]
+        ],
+        "quotient_to_ideal_arrows": [
+          [
+            "S_0",
+            "L_0"
+          ],
+          [
+            "S_0",
+            "L_2"
+          ],
+          [
+            "S_0",
+            "L_4"
+          ],
+          [
+            "S_2",
+            "L_2"
+          ],
+          [
+            "S_2",
+            "L_4"
+          ],
+          [
+            "E_2",
+            "L_2"
+          ],
+          [
+            "E_2",
+            "L_4"
+          ],
+          [
+            "E_2",
+            "L_6"
+          ],
+          [
+            "S_4",
+            "L_4"
+          ],
+          [
+            "E_4",
+            "L_4"
+          ],
+          [
+            "E_4",
+            "L_6"
+          ],
+          [
+            "E_6",
+            "L_6"
+          ]
+        ],
+        "num_closed_quotient_tails": 9,
+        "total_patterns_incl_zero": 181,
+        "total_nonempty_patterns": 180,
+        "total_whole3_incl_zero": 33,
+        "total_whole3_nonempty": 32,
+        "AF_4D_nonempty_patterns": 39,
+        "AF_4D_nonempty_ideal_only": 39,
+        "AF_4D_nonempty_with_quotient": 0,
+        "AF_4D_nonempty_whole3": 5,
+        "AF_4D_nonempty_whole3_with_quotient": 0,
+        "by_quotient_tail": [
+          {
+            "U_q": [],
+            "U_q_labels": [],
+            "A3_of_U_q": 0,
+            "forced_ideal_full_C3": [],
+            "num_patterns": 80,
+            "num_AF_4D_patterns": 40,
+            "num_AF_4D_whole3": 6,
+            "AF_4D_examples": [
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 0
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 0,
+                "L_4": 0,
+                "L_6": 3
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1,
+                "L_6": 1
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1,
+                "L_6": 2
+              },
+              {
+                "L_0": 0,
+                "L_2": 1,
+                "L_4": 1,
+                "L_6": 3
+              },
+              {
+                "L_0": 0,
+                "L_2": 2,
+                "L_4": 2,
+                "L_6": 2
+              }
+            ]
+          },
+          {
+            "U_q": [
+              "E_6"
+            ],
+            "U_q_labels": [
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -1,
+            "forced_ideal_full_C3": [
+              "L_6"
+            ],
+            "num_patterns": 40,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_4",
+              "E_6"
+            ],
+            "U_q_labels": [
+              "70bar",
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -28,
+            "forced_ideal_full_C3": [
+              "L_4",
+              "L_6"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "E_4",
+              "E_6"
+            ],
+            "U_q_labels": [
+              "20(E_4)",
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -1,
+            "forced_ideal_full_C3": [
+              "L_4",
+              "L_6"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_4",
+              "E_4",
+              "E_6"
+            ],
+            "U_q_labels": [
+              "70bar",
+              "20(E_4)",
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -28,
+            "forced_ideal_full_C3": [
+              "L_4",
+              "L_6"
+            ],
+            "num_patterns": 16,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "S_4",
+              "E_4",
+              "E_6"
+            ],
+            "U_q_labels": [
+              "S_2(84)",
+              "70bar",
+              "20(E_4)",
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -32,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4",
+              "L_6"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "E_2",
+              "S_4",
+              "E_4",
+              "E_6"
+            ],
+            "U_q_labels": [
+              "6(E_2)",
+              "70bar",
+              "20(E_4)",
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -27,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4",
+              "L_6"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_2",
+              "E_2",
+              "S_4",
+              "E_4",
+              "E_6"
+            ],
+            "U_q_labels": [
+              "S_2(84)",
+              "6(E_2)",
+              "70bar",
+              "20(E_4)",
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -31,
+            "forced_ideal_full_C3": [
+              "L_2",
+              "L_4",
+              "L_6"
+            ],
+            "num_patterns": 4,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          },
+          {
+            "U_q": [
+              "S_0",
+              "S_2",
+              "E_2",
+              "S_4",
+              "E_4",
+              "E_6"
+            ],
+            "U_q_labels": [
+              "6bar",
+              "S_2(84)",
+              "6(E_2)",
+              "70bar",
+              "20(E_4)",
+              "6bar(E_6)"
+            ],
+            "A3_of_U_q": -32,
+            "forced_ideal_full_C3": [
+              "L_0",
+              "L_2",
+              "L_4",
+              "L_6"
+            ],
+            "num_patterns": 1,
+            "num_AF_4D_patterns": 0,
+            "num_AF_4D_whole3": 0,
+            "AF_4D_examples": []
+          }
+        ]
+      }
+    }
+  ],
+  "plates": [
+    "m122_N5_submodule_and_anomaly_counts.plate-data.json",
+    "m122_anomaly_free_submodules_by_N.plate-data.json"
+  ]
+}
