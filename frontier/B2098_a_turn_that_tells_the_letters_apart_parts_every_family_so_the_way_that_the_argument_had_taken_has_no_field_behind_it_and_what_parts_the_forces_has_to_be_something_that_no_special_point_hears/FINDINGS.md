@@ -54,7 +54,7 @@ By ranks, exact, over all multiplets with up to six boxes: for three, five and s
 
 **What falls.** That one line gives the three and two as well: B2095's theorem says in how many numbers of dimensions a list of waves has no anomaly, and that is right; but the list belongs to no field, with a history or with a folded line (B2095, section 3a: the one family of a line with like ends is no field's either). *With it goes what `docs/THE_ARGUMENT.md` had taken for its middle.*
 
-**What stands.** Five letters and four dimensions: with all letters turned a field is its own opposite only if four divides the number of further dimensions *(in odd numbers of dimensions nothing has a hand or a sum to ask for, so that they do not count; in two, six and ten no letter would be turned, and there the sums do not vanish)*, and of these exactly one is left without an anomaly just for five letters (what is left is every even product, all of one hand: B2082; `verification/a_field_behind_it.py`, three to nine letters).
+**What stands.** Five letters and four dimensions: with all letters turned a field is its own opposite only if four divides the number of further dimensions *(in odd numbers of dimensions nothing has a hand or a sum to ask for, so that they do not count; in two, six and ten no letter would be turned, and there the sums do not vanish)* **[for an odd number of letters. For an even number that is not so: four letters in two dimensions and six in six pass as well; Review 102, B2116]**, and of these exactly one is left without an anomaly just for five letters (what is left is every even product, all of one hand: B2082; `verification/a_field_behind_it.py`, three to nine letters).
 
 ## 4. A turn that is nothing only when done more often
 
@@ -100,7 +100,7 @@ With an axis of odd order n the turn has two parts: done n times it is a turn of
 1. **It is a theorem about fields in whole multiplets.** Whoever takes the changes as a list, and does not ask what a heavy wave of matter is, can keep B2095. Then it has no answer to that question.
 2. That matter is what moves a place, and that a field is its own opposite, are put in. So is the sign on the records, and that two letters carry it and not four.
 3. The special points are alike for fields whose values commute. Others have not been looked at.
-4. Whether a space that is turned over asks something more of the whole, beside its points, nobody has looked (B2087, theorem 3).
+4. Whether a space that is turned over asks something more of the whole, beside its points, nobody had looked (B2087, theorem 3); *since then two seats have, each by a road of its own, and find nothing for any number of families (rows 2337 and 2339).*
 
 ## Not claimed
 

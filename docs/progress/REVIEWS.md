@@ -10110,17 +10110,17 @@ slow-lane: OWED, last run 2026-09-08 (begun at Review 56, on `eb9db7fa`; R101-11
 looks: 0 new, 106 entries in all (every arc of the window is data-free; some of the entries are no new look by their own words; the last full count is Review 70's)
 
 ### Action items (Review 101)
-- [ ] R101-1: harvest_debt.py: what changes on a lane that has no index grammar and no bank, nine of them, is told of as unmapped, never grows old and enters no total, so that "every seat branch is READ within 21 days of a push" does not hold there (owner: the builder, then cc to land; source: B2099, reader A)
-- [ ] R101-2: documents.py: a review that is entered is another thing there than in gates.py, where a heading with a dash counts too; and any mention of the frozen mark takes a page off the list of those in no room (owner: the builder, then cc to land; source: B2099, reader A and its second)
-- [ ] R101-3: absence_sweep.py says that a term is in no deleted file and on no ref, and looks at the names of deleted files only, and at no tag (owner: the builder, then cc to land; source: B2099, reader A)
-- [ ] R101-4: zero_modes.py counts six zero modes where there are more, and promises values beside the walls for bundles for which it makes none (owner: the builder, then cc to land; source: B2099, reader A and its second)
-- [ ] R101-5: inputs_scoreboard.py: the basis of a shared joint, and of one at one point, is not looked up; and a line on which two go out and one comes in is not marked, though the page says that one of them is a trade (owner: the builder, then cc to land; source: B2099, reader A and its second)
-- [ ] R101-6: point_debt.py reads no row from P-1000 on, and leads from Review 80 on never grow old (owner: the builder, then cc to land; source: B2099, reader A)
-- [ ] R101-7: asked_and_in.py cuts a card's number at the ninetieth character and reads another card, and takes any title with the word expected for no answer (owner: the builder, then cc to land; source: B2099, reader A's second)
-- [ ] R101-8: small ones: landing_tests.py picks no test that names a changed file that is no Python; card_form.py lets an effect pass that names no code; two loops of test_doc_currency_gate.py run over an empty table; the gate doc-currency shows no declared debt when it is green; 41 for 35 in a comment of gates.py; the rooms' table of BANKING_PROTOCOL; the template's both remotes, its three missing core lines, and that the tenth review itself brings its reading (owner: the builder, then cc to land; source: B2099, reader A and its second)
-- [ ] R101-9: the template: every review has a reader who gets the argument whole, with no plant and no hint, and is asked to break it; and the code is read by two who do not know of each other (owner: the builder, then cc to land; source: B2099)
+- [x] R101-1: [done: the builder's patch, landed at b1969f257, 2026-12-26] harvest_debt.py: what changes on a lane that has no index grammar and no bank, nine of them, is told of as unmapped, never grows old and enters no total, so that "every seat branch is READ within 21 days of a push" does not hold there (owner: the builder, then cc to land; source: B2099, reader A)
+- [x] R101-2: [done: the builder's patch, landed at b1969f257, 2026-12-26] documents.py: a review that is entered is another thing there than in gates.py, where a heading with a dash counts too; and any mention of the frozen mark takes a page off the list of those in no room (owner: the builder, then cc to land; source: B2099, reader A and its second)
+- [x] R101-3: [done: the builder's patch, landed at b1969f257, 2026-12-26] absence_sweep.py says that a term is in no deleted file and on no ref, and looks at the names of deleted files only, and at no tag (owner: the builder, then cc to land; source: B2099, reader A)
+- [x] R101-4: [done: the builder's patch, landed at b1969f257, 2026-12-26] zero_modes.py counts six zero modes where there are more, and promises values beside the walls for bundles for which it makes none (owner: the builder, then cc to land; source: B2099, reader A and its second)
+- [x] R101-5: [done: the builder's patch, landed at b1969f257, 2026-12-26] inputs_scoreboard.py: the basis of a shared joint, and of one at one point, is not looked up; and a line on which two go out and one comes in is not marked, though the page says that one of them is a trade (owner: the builder, then cc to land; source: B2099, reader A and its second)
+- [x] R101-6: [done: the builder's patch, landed at b1969f257, 2026-12-26] point_debt.py reads no row from P-1000 on, and leads from Review 80 on never grow old (owner: the builder, then cc to land; source: B2099, reader A)
+- [x] R101-7: [done: the builder's patch, landed at b1969f257, 2026-12-26] asked_and_in.py cuts a card's number at the ninetieth character and reads another card, and takes any title with the word expected for no answer (owner: the builder, then cc to land; source: B2099, reader A's second)
+- [x] R101-8: [done: the builder's patch, landed at b1969f257, 2026-12-26] small ones: landing_tests.py picks no test that names a changed file that is no Python; card_form.py lets an effect pass that names no code; two loops of test_doc_currency_gate.py run over an empty table; the gate doc-currency shows no declared debt when it is green; 41 for 35 in a comment of gates.py; the rooms' table of BANKING_PROTOCOL; the template's both remotes, its three missing core lines, and that the tenth review itself brings its reading (owner: the builder, then cc to land; source: B2099, reader A and its second)
+- [x] R101-9: [done: the builder's patch, landed at b1969f257, 2026-12-26] the template: every review has a reader who gets the argument whole, with no plant and no hint, and is asked to break it; and the code is read by two who do not know of each other (owner: the builder, then cc to land; source: B2099)
 - [x] R101-10: main's corrections to its own record, thirty-eight, each at its place, and B2098 (owner: cc; source: B2099, readers B to E and the sixth)
-- [ ] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099)
+- [>] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099)
 
 **anchor-commit: `12339a4ec`**
 
@@ -10145,3 +10145,41 @@ looks: 0 new, 106 entries in all (every arc of the window is data-free; some of 
 *And two who get no planted change and no hint, and are asked to break what they are given:* one the argument whole, with the pages on which it rests; one the road to sizes whole, B2106 to B2112.
 
 The plant ledger is not read.
+
+## Review 102 (entered 2026-12-26; B2115)
+
+- **held head:** `75530d053`
+- **plants, SHA-256:** `30653ea31855fed0710ba1414620a13a01976cdf21d65d5dfc6ea36aec03cf48`
+
+## In one minute
+- **Early,** at the 25th landing since Review 101's anchor. The hash of the planted changes was public before any reader started.
+- **A reader who was given `docs/THE_ARGUMENT.md` whole and asked to break it, broke it again.** *The only answer is five letters and four dimensions* does not follow from the lines as they stood: four letters and two dimensions pass as well, and six and six (B2116). One line is said otherwise since, and with it five and four are alone. For five letters nothing changes. In that form nobody has attacked the page yet (M68, M176).
+- **A mathematician's eye on the road to sizes whole did not break it.** The main formula rebuilt in two ways and tried by counting on a closed surface, which nobody had done; and more than the road had: on a closed surface no other sizes at all agree with themselves (B2107, B2109). Nineteen sentences and one column of a table corrected.
+- **The plants:** nineteen changes, each a fault. **Six readers caught seventeen.** The two that passed stood where a page contradicts itself: in the argument's own summary, and in the middle of a proof.
+- **Main's own, corrected:** some forty by the six readers (S311o), twelve in the argument and nineteen on the road to sizes (this landing).
+- **To the builder (M197):** fifteen faults in the tools, R102-1 to R102-7.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `12339a4ec` to `309add600`, the landing before this entry: 26 commits on the first-parent line, 24 of them up to the held head;
+- arcs with a verdict: 17 (B2098 to B2114), 15 of them up to the held head; law map 22 rows more, theorem registry 6;
+- 67 gates, each named by a test; no seal of the window with a defect; no hit for a claim of outside verification in 4383 added lines.
+
+fresh-clone: PASS @ 309add600 (gates all PASS; belt ok) (the landing before this entry; the tool clones a commit, so it cannot be run on the commit that carries this entry)
+sample seed: 12339a4ec; read in full: B2098, B2099, B2101, B2102, B2110, drawn from the arcs up to the held head, and B2100, B2105, B2112, which the tool draws with the two arcs landed since in the pool (by main: one sum without its parts, B2101, mended; nothing else)
+gate controls: 67 registered failing-path tests; unregistered: none
+slow-lane: OWED, last run 2026-09-08 (R101-11: the run in a clone of its own at `45df94c1e`, begun this morning and halted at every landing, has not ended)
+looks: 0 new, 106 entries in all (every arc of the window is data-free). *Beside it, after the window, a disclosure: the SM seat has caught itself laying remembered sizes beside the one relation among masses, in its head, with nothing computed and nothing written (row 2420); it counts among those who have looked*
+
+### Action items (Review 102)
+- [ ] R102-1: harvest_debt.py: its own example of a range is not expanded; on a banking seat's branch a relay without a row never grows old; a stale row cannot be found for seven seats; a branch grows old by its commits even where every card is filed (owner: the builder, then cc to land; source: B2115, both readers of the code)
+- [ ] R102-2: absence_sweep.py: in the working tree files are not looked for by name, and ignored files not at all, while the verdict speaks of the working tree (owner: the builder, then cc to land; source: B2115, both readers of the code)
+- [ ] R102-3: paper_provenance.py: the paper's table says that all claims carry a lock and never looks at the defects found; no run ends with a fault; and what is asked of each arc is said in four points and checked in three (owner: the builder, then cc to land; source: B2115, reader A)
+- [ ] R102-4: gates.py: a denial that runs over two lines of a quotation does not excuse (owner: the builder, then cc to land; source: B2115, reader A)
+- [ ] R102-5: point_debt.py: a stamp dated in the future counts as fresh; rows that wait for the author and cite a draft never grow old; leads from Review 80 on still do not, the second half of R101-6 (owner: the builder, then cc to land; source: B2115, both readers of the code)
+- [ ] R102-6: asked_and_in.py: a card's number before the word of asking is not seen (owner: the builder, then cc to land; source: B2115, reader A)
+- [ ] R102-7: small ones: the template on the tenth review's reading; a trade that the scoreboard's table does not mark (owner: the builder, then cc to land; source: B2115, both readers of the code)
+- [x] R102-8: main's corrections to its own record, each at its place, and B2116 (owner: cc; source: B2115)
+- [ ] R102-9: a cold reader's session comes with the index of main's notes and the subjects of the last commits; a way to start one without them, before Review 103 (owner: cc; source: B2115, the last two readers)
+- [>] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099) (carried from R101-11)
+
+**anchor-commit: `75530d053`**

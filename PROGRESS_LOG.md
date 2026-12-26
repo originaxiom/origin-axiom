@@ -23431,3 +23431,25 @@ And then the page about time. It is a lovely page, and we had begun to say its l
 So we do not. What is left is smaller and stands by itself: ask a crowd with the sizes that things have inside a history, and it knows two patterns, what the history makes and what it unmakes, and nothing else at all.
 
 0 of 19.
+
+## 2026-12-26 — Four and two, five and four, six and six (S311p)
+
+One sentence in the argument we had never doubted. We had doubted the three, and the sign, and the reason for everything. But that five letters and four dimensions are the only ones that fit, that was a theorem. It had a proof.
+
+It had a proof for something else.
+
+In the morning we had taken one line out and put another in its place. *It is the same,* we said, *said otherwise.* And it is, if there are five letters. Nobody asked what it says if there are four.
+
+Somebody did, who had been told nothing and had only the page. It wrote down what the thing is, piece by piece, as one draws a machine to see whether it can turn. It can. Then it built the same machine with four letters, and that one turned as well, in two dimensions. And one with six, in six.
+
+*It had stood in our own drawer since the night.* A line of a table: four letters, two.
+
+So the word *only* is gone from there, and we have put back the older line, which does more work than we had known. For five letters nothing is different. What is different is that we thought we knew why five, or at least that nothing else would do.
+
+*The other one who had been told nothing did not break anything.* It had the road to the sizes, all of it, and a day's worth of sentences that were too fond of themselves, and it went through them one by one with a pencil. But the formula in the middle it built again with its own hands, twice, and then it took a surface that is closed, where the theorem lives and where we had never been, and counted. Twenty-three thousand closed ways, and who crosses whom.
+
+It came out.
+
+And at the end of its sketch stood something that we had not had: there are no other sizes. Not near by, as we had shown, but anywhere. Whoever lets a size be how often one is met, and waits, comes to an even surface or to nothing.
+
+0 of 19.

@@ -1,5 +1,15 @@
 # Changelog
 
+## S311p REVIEW 102 ENTERED; THREE ANSWERS AND NOT ONE (B2115, B2116, B2107, B2109; P-936, P-969) (2026-12-26)
+
+- **Review 102 entered** (B2115): seventeen of nineteen planted faults caught; two readers without any.
+- **B2116 (PROVED):** if matter holds all products of the letters and is its own opposite, five letters and four dimensions are not the only answer: four and two, and six and six, pass as well. If it holds the products of an even number, five and four are alone. *Found by a cold reader.* The argument's line 11 is said otherwise since, and ten more sentences of the page are mended.
+- **B2107 is stronger:** on a closed surface no other sizes at all agree with themselves, however far away one begins; and no single history is needed. **B2109 has a third proof and a trial by counting on a closed surface.** Both a cold reader's, gone through by main.
+- B2110, B2111 (one column of a table), B2112 and B2101 corrected.
+- **B2114 mended after a hostile reading** (sm3, M71, row 2421): the theorem stands, for any count that a run does not change, and never uses the history's space.
+- Fifteen faults in the tools to the builder, R102-1 to R102-7. Three entries in the ledger of errors.
+- P-969 entered. Notes M68 (sm2, hostile), M176 (agy-002, strict), M132 (the SM seat, strict), M72, M197. Pins moved.
+
 ## S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)
 
 - **B2113 (NEGATIVE):** what goes round a curved history never speaks for three letters and two. Four and one silences the same matter and gives up less of the force. On eight histories the whole force is the cheapest on five, four and one on three. Main under seal, sm3 blind (M70, row 2418). P-966 closed.

@@ -1,0 +1,35 @@
+{
+ "id": "B2116",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2082",
+  "B2097",
+  "B2098"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument's lines 1 to 12 as they stood on 2026-12-26: one field of matter in all products of N letters, its own opposite, on a space of three directions that is turned over, in D further dimensions, D even",
+  "object": "for which N and D there is such a field and the sums over what is left vanish",
+  "reach": "general",
+  "hypotheses": "the turn is nothing when done twice and does the same to every letter; the field has a spin in all directions, the history's own spin and a direction; asked are the sums over what is left, and nothing of a whole space besides"
+ },
+ "claim_one_line": "IF MATTER IS ITS OWN OPPOSITE, FIVE LETTERS AND FOUR DIMENSIONS ARE NOT THE ONLY ANSWER (data-free; found by a cold reader of Review 102): for one field of matter in all products of N letters that is its own opposite, on a space of three directions that is turned over, the turn doing the same to every letter, exactly one number of further dimensions is left for four letters, two; for five letters, four; and for six letters, six; if matter is the half with an even number of letters instead, exactly one is left for five letters alone, and it is four; for five letters the two are the same, and for an even number of letters they are not, which the argument's page had overlooked, though B2091's own output has the case of four letters.",
+ "weave_or_thread": "thread (a condition on letters and dimensions; the history enters by its three directions only)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that exactly one number of further dimensions is left for four, five and six letters and for no other number up to nine, if matter is its own opposite",
+   "scope": "the sums over what is left",
+   "by": "theorems 1 and 2"
+  }
+ ],
+ "opens_frame": false
+}

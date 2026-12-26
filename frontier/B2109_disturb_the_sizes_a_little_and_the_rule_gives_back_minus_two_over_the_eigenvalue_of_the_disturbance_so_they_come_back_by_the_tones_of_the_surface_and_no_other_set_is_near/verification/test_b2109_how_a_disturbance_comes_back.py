@@ -33,3 +33,11 @@ def test_the_plate():
     T = q.tones(); m = max(T); assert len(T) >= 6 and all(abs(x*d - 1) < .08 for x, d in zip(T[m], (15, 28, 45, 66, 66)))        # the five at the longest runs, within eight in a hundred of the fractions
     names, F = q.rings(); assert len(names) == 9 and all(len(a) == len(b) == 9 and max(abs(x - y) for x, y in zip(a, b)) < .01 for a, b in F.values())
     assert q.svg().strip() == (HERE.parent/'figures'/'the-sizes-ring.svg').read_text(encoding='utf-8').strip()
+def test_on_a_closed_surface_by_counting():
+    """Review 102, section 3a: the octagon's surface, closed ways up to the length 9; the kept runs go to 12.5"""
+    pytest.importorskip('scipy'); import closed_surface as c; r = c.trial(9., 30, 6., 1, 1.); L = (HERE/'closed_surface_out.txt').read_text(encoding='utf-8').splitlines()
+    assert "%d, asked those beyond 6: %d ; crossings over the known number %.4f" % (r[0], r[1], r[2]) in L[0] and abs(r[2] - 1) < .003 and r[5] > .9 and abs(r[3] - 1) < 1.5*r[4]
+    for l in L[1:]: v, e = l.split('6 places: ')[1].split(',')[0].split(' +- '); assert abs(float(v) - 1) < float(e) < .05 and '1.015 +- 0.036' in PAGE
+def test_the_third_way():
+    """along a way of the even surface u1' = - (2 w - Laplace(w)) - 2 u1, and its mean is half of Laplace(w) less w: by numbers, for a w and a Laplace(w) that come round after one turn"""
+    import numpy as np; t = np.linspace(0, 2*np.pi, 4001)[:-1]; w = 1.3 + np.cos(t); lap = .4 + 2*np.sin(2*t) - np.cos(3*t); s = 2*w - lap; k = np.fft.fftfreq(len(t), 1/len(t)); u1 = np.fft.ifft(-np.fft.fft(s)/(1j*k + 2)).real; assert abs((u1 + w - lap/2).mean()) < 1e-12

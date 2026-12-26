@@ -20,7 +20,7 @@ A closed surface, curved by -1 everywhere. Every ring c gets as its size how oft
 
 > **K(x) = - 1 - e Laplace(P)(x).**
 
-*Proof.* Let the sizes be the lengths and e times the integral of u along the way. By theorem 1 of B2109 those who meet it give back the potential w of u, Laplace(w) = 2 u; so u = w + P, and (Laplace - 2) u = Laplace(P). *One solution, for every P.* And the lengths in a metric that is stretched by 1 + e u at every place belong to the curving - 1 - e (Laplace - 2) u. QED
+*Proof.* Let the sizes be the lengths and e times the integral of u along the way. By theorem 1 of B2109 those who meet it give back the potential w of u, Laplace(w) = 2 u; so u = w + P, and (Laplace - 2) u = Laplace(P). *One solution for every P, up to a change of the surface's shape, which can always be added (Review 102).* And the lengths in a metric that is stretched by 1 + e u at every place belong to the curving - 1 - e (Laplace - 2) u. QED
 
 `verification/push.py` has it by numbers for a push that is nought from a distance of 1.5 on:
 
@@ -30,13 +30,13 @@ A closed surface, curved by -1 everywhere. Every ring c gets as its size how oft
 | the curving is off by | 3.3262 | - 1.5162 | - 0.2891 | **0** | **0** | **0** |
 | *and yet the sizes there are off by* | 0.3878 | - 0.0131 | - 0.0478 | *- 0.0320* | *- 0.0142* | *- 0.0019* |
 
-A way that never comes near the push has another size, since those who meet it have gone through it; counted by who meets whom and added to the push the sizes come out the same to within two in a hundred thousand.
+A way that never comes near the push has another size, since those who meet it have gone through it; with the chance to be met (B2109) added up over the push, and the push itself, the sizes come out the same to within two in a hundred thousand. *(By that formula and not by counting rings; and the two rows on the source and the curving say one thing twice, since the program solves for the one with the other. Review 102.)*
 
 > **The rule speaks of whole ways, and of all the others, and of no place. The sizes that come of it change everywhere. And how the surface is curved changes just where the push has a source, and nowhere else.**
 
 *Two things that undo each other:* what the crowd gives back spreads over the whole surface, and how lengths make a curving takes just that away again. *(They share a factor, Laplace - 2, and must: both are blind to a change of the surface's shape.)*
 
-**A lump.** Let P be the potential of a lump at one place, - Laplace(P) = M there and nothing elsewhere, less the mean. Then the surface has the tip of a cone at the lump, with an angle of e M missing, and is curved evenly everywhere else (agy-exp: at the distance R a circle round it has the length (2 pi - e M) sinh R, in the plane that is curved by minus one everywhere else; on a closed surface the mean comes off beside it).
+**A lump.** Let P be the potential of a lump at one place, - Laplace(P) = M there and nothing elsewhere, less the mean. Then the surface has the tip of a cone at the lump, with an angle of e M missing, and is curved evenly everywhere else (agy-exp: at the distance R a circle round it has the length (2 pi - e M) sinh R, in the plane that is curved by minus one everywhere else; on a closed surface the mean comes off beside it). *It is a picture, and lies outside the theorem, which asks for a smooth push and a small one: at the very tip the curving is above nought, however small e is (Review 102).*
 
 **How much of a push goes through:** L/(L + 2) of a wave with the eigenvalue L. What changes fast from place to place goes through nearly whole; what changes slowly is held back, down to one ninth of the slowest that goes into the hole of the surface of all shapes. *The crowd shields.*
 

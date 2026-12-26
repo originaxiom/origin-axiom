@@ -1,0 +1,12 @@
+runs of up to 4, a meeting counts 30
+   last that may be read  step  45: 0.023 1171.539 1175.682, the greatest number 0.9935
+   from here on not       step  46: 0.016 2172.567 2188.790, the greatest number 1.0095
+runs of up to 4, a meeting counts 10
+   last that may be read  step  59: 0.018 595.224 598.497, the greatest number 0.9977
+   from here on not       step  60: 0.013 1701.825 1720.916, the greatest number 1.0117
+runs of up to 4, a meeting counts 3
+   last that may be read  step  89: 0.017 244.597 246.088, the greatest number 0.9970
+   from here on not       step  90: 0.012 470.056 473.931, the greatest number 1.0020
+runs of up to 5, a meeting counts 10
+   last that may be read  step  60: 0.031 318.164 319.824, the greatest number 0.9901
+   from here on not       step  61: 0.022 518.035 522.084, the greatest number 1.0018

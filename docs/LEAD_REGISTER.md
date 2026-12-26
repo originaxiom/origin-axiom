@@ -924,3 +924,14 @@ Touched at Review 101 (its anchor `12339a4ec`). **The window (`90764171f` to `12
 - what is not there: a reason why there is to be what can change (P-931), why exactly one number of dimensions, why a field is its own opposite, why a sign is there and two letters carry it (P-936), and any size (P-929, after a pause).
 
 Nothing in the window is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-26 (Review 102)
+
+Touched at Review 102 (its anchor `75530d053`). **The window (`12339a4ec` to `75530d053`) holds the day on which the questions were asked again in plain words, and the first steps toward how much, with nothing laid beside a measured number:**
+- what can be heard of a ring of two letters (B2102), all ways at once (B2103), like keeps away from like (B2104), three kinds that lock (B2105), and when two histories meet (B2106);
+- a size as how often one is met finds itself, and on a closed surface no other sizes agree with themselves (B2107); four kinds of size (B2108); what is struck comes back as minus two over the eigenvalue (B2109); a push that stays bends a surface just where it has a source (B2110); a crowd in which a meeting counts breaks what can be bent (B2111); and the same sizes if one counts who goes round whom (B2112);
+- what could give mass, on the argument's own reading (B2101), and the foundations at version 1.71 (B2100);
+- **Review 102 (B2115):** seventeen of nineteen planted faults caught, some seventy sentences of the recent record mended. *A reader who had the argument whole and nothing planted took a word out of it:* that five letters and four dimensions are the only answer does not follow if matter is its own opposite (B2116); the page takes the products of an even number of letters since, and has no reason for it.
+- what is not there: which of three worlds and why (P-969), a reason for the three and for the sign (P-936), for which things a size can be how often one is met (P-968), and the size of anything in nature.
+
+Nothing in the window is compared with data. 0 of 19.

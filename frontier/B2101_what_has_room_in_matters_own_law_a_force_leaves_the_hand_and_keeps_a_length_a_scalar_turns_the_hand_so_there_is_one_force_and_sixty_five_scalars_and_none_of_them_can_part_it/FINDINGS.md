@@ -39,7 +39,7 @@ With every letter turned 129 changes of a letter stand (B2091, B2098). The argum
 
 ## 3. What it does to the numbers
 
-*As books write a theory* the force and these sixty-five scalars, with the three families, leave **105** free numbers (B2089's program; 6 masses of matter, 42 ways for a scalar to touch it, 37 terms of the scalars alone, 30 names; agy-exp the same, and 1,420 for the known forces alone), beside 269 when the 24 and the 40-bar were on the list as scalars (M137). The force and the scalars by themselves are the thirty-six of B2096, which by its sentence, that what costs something is how far the law done twice is from nothing, are two.
+*As books write a theory* the force and these sixty-five scalars, with the three families, leave **105** free numbers (B2089's program; 6 masses of matter, 42 ways for a scalar to touch it, 37 terms of the scalars alone, and 30 names to take off; twice 48 for what is complex, and 37, less 30, and two for the force; agy-exp the same, and 1,420 for the known forces alone), beside 269 when the 24 and the 40-bar were on the list as scalars (M137). The force and the scalars by themselves are the thirty-six of B2096, which by its sentence, that what costs something is how far the law done twice is from nothing, are two.
 
 ## What stands against it
 

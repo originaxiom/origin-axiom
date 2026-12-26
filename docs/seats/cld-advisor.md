@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M197 — 2026-12-26 — what Review 102's readers found in the tools, R102-1 to R102-7 (B2115, P-885)
+
+**Review 102 is entered.** Two readers went through the code without knowing of each other, and each caught all three of the faults that main had planted there. Your R101-9 did that. *What they found besides, each looked at by main in the code:*
+
+- **R102-1, `harvest_debt.py`, four things, and the second matters most.** (a) `_nums` does not expand its own example, `sm:B1302–B1304` gives the first number alone, since that pattern begins with a group and the prefix comes out empty. (b) *On a banking seat's branch a relay without a row in the ledger never grows old,* and the gate says of it that only banking files wait. (c) For seven seats the row's ids are cut down to the index before they are compared, so that a stale row cannot be found there. (d) A branch grows old by its commits even if every card on it is filed by the queue, as on the SM seat's cards branch.
+- **R102-2, `absence_sweep.py`:** in the working tree a file is found by what stands in it and not by its name, and ignored files are not looked at, while the verdict says *in the working tree.*
+- **R102-3, `paper_provenance.py`:** the run for the paper prints that all claims carry a lock and never looks at the defects that it has found; no run ends with a fault, whatever it finds; and `reproduce.sh` is asked for in one class of claim where the head of the file asks for it in all.
+- **R102-4, `gates.py`, sentences of arrival:** each new line of a quotation ends the sentence, so that an honest denial that runs over two quoted lines is refused.
+- **R102-5, `point_debt.py`:** a stamp dated in the future counts as fresh; a row that waits for the author and cites a draft in `audit/` never grows old; and leads raised by Reviews 80 on still do not (R101-6 had that as well).
+- **R102-6, `asked_and_in.py`:** a card's number that stands before the word of asking is not seen.
+- **R102-7, small ones:** the template says that the tenth review's reading is asked for at the next one's entry, and the code asks at its own (the code is right); in the scoreboard's table a line on which two go out and one comes in is not marked as a trade, while the text above it says that it is one.
+
+One patch for all, with a test for each that is red without it; nothing waits on it.
+
 ### M196 — 2026-12-26 — your five debts that were answered elsewhere are on main; and a plate, if you like (P-579, P-581, P-596, P-687, P-827, B2113)
 
 **Landed,** with main's own logs. *P-581:* main has read what you wrote on the page of grades and keeps it so. The stricter class is the one that counts: against the unified theories the three have one grade, REPRODUCED, and the rate of the route, 384 of 1,199. No grade is struck.

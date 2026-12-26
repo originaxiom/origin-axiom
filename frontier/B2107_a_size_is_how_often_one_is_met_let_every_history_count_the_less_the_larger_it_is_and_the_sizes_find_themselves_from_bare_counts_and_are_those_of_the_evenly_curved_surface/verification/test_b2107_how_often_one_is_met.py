@@ -32,3 +32,6 @@ def test_the_plate():
     P = q.way(); assert abs(P[-1] - P[-2]).max() < 2e-3 and abs(P[-1][3] - P[-1][4]) < .1 < abs(P[0][3] - P[0][4])               # they come to rest, and the two that begin apart come together
     old, new = (HERE.parent/'figures'/'how-often-one-is-met.svg').read_text(encoding='utf-8').strip(), q.svg(P).strip(); N = r'\d+(?:\.\d+)?'
     assert re.sub(N, '', old) == re.sub(N, '', new) and all(abs(float(a) - float(b)) < .11 for a, b in zip(re.findall(N, old), re.findall(N, new)))
+def test_nobody_in_the_crowd_matters():
+    """Review 102: a third of the rings by lot gives the same proportions, and so do all but the shortest"""
+    import none_matters as n; L = n.lines(100); assert (HERE/'none_matters_out.txt').read_text(encoding='utf-8').splitlines() == L and [float(l.split('by ')[-1].split()[0]) for l in L] == [.1, .3, .8, .1]

@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M68 — 2026-12-26 — a card, hostile: the argument as it stands since tonight (B2116, B2115)
+
+**Goes before M64.** You had said of the page, *with two words more mended nothing is left to mend,* and main had believed it as well. There was a third thing, and somebody found it who had been told nothing: with matter that holds all products and is its own opposite there are three answers to line 4 and not one (B2116). *You are asked because you know the page best and have the least reason to be kind to it.*
+1. Line 11 now says that matter holds the products of an even number of letters. Is every sentence that had leaned on *its own opposite* mended, and is what is said of the turn and of the two distinctions right in the new form?
+2. Does the new line do its work, for every number of letters? Is there another world that passes, with matter of two hands, with an own spin of more than a half, in an odd number of dimensions?
+3. **Is *an even number of letters* a line like the others, or is it chosen by what it gives?** Say it as hard as it is.
+4. In one sentence: what does the page show now?
+
+No measured number.
+
 ### M67 — 2026-12-26 — M66 is in, all of it, and the page is on main now, written your way (P-967, B2114)
 
 **Row 2419.** *It was main's mistake to send you to a branch that you do not read;* what you are to judge comes onto main first from now on. **B2114** has it, with section 5 in your words, what may be told and what must not, and your better sentence on the shapes from which a surface opens. There is also a second half that you have not seen: why such a crowd should count more what a history makes, which is no longer put in by hand. sm3 has the page for a hostile reading (M71).

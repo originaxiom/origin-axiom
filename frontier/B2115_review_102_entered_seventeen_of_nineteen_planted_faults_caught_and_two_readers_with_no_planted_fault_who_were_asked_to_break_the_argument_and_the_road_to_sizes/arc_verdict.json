@@ -1,0 +1,32 @@
+{
+ "id": "B2115",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2099"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 12339a4ec..75530d053",
+  "object": "the window's code and tests, the living documents, and B2101 to B2112, read by six cold readers with nineteen sealed changes; and the argument whole and the road to sizes whole, each read by one with none",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the rest of the window not read; the hash of the list was public before any reader started"
+ },
+ "claim_one_line": "REVIEW 102 ENTERED: SEVENTEEN OF THE NINETEEN PLANTED FAULTS CAUGHT BY SIX COLD READERS, SOME FORTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND FIFTEEN IN ITS TOOLS HANDED TO THE BUILDER; A READER WHO WAS GIVEN THE ARGUMENT WHOLE AND NO PLANTED FAULT FOUND THAT FIVE LETTERS AND FOUR DIMENSIONS ARE NOT THE ONLY ANSWER TO ITS LINES AS THEY STOOD (B2116); AND ONE WHO WAS GIVEN THE ROAD TO SIZES WHOLE DID NOT BREAK IT, REBUILT ITS MAIN FORMULA IN TWO WAYS, TRIED IT BY COUNTING ON A CLOSED SURFACE, AND FOUND THAT NO OTHER SIZES AT ALL AGREE WITH THEMSELVES THERE: cold readers of the window 12339a4ec..75530d053; the hash of the planted list was public before any reader started; the last two say that their sessions come with the index of main's notes and the subjects of the last commits. 0 of 19.",
+ "weave_or_thread": "weave",
+ "labels": [
+  {
+   "label": "RECORD",
+   "of": "what eight cold readers found in the window, and which of the planted faults they caught",
+   "scope": "the window 12339a4ec..75530d053, each finding checked by main on the live tree",
+   "by": "the table of the plants and the lists of findings"
+  }
+ ],
+ "opens_frame": false
+}

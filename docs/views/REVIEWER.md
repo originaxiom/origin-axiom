@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1811** |
-| words of findings prose | **1,761,619** |
+| research arcs with findings | **1813** |
+| words of findings prose | **1,767,140** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1811** (100.0 %) |
+| arcs carrying an authored verdict | **1813** (100.0 %) |
 | recorded closures | **870** (692 classified, 178 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1298 |
+| PROVED | 1300 |
 | NEGATIVE | 394 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2114`** (1702 words, 0 locks)  
-“A CROWD ASKED WITH A HISTORY'S OWN SIZES COMES DOWN TO TWO WEAVINGS (its parts known; data-free): in the space of a history a ring and what the run makes of it are one ring and equally large, so a crowd that counts by those sizes meets the rings of the surface, in the end, as the two weavings of the run do, and their proportion changes by K x K with each run, K how much one run makes things longer; for the tick two numbers say it to 5.6, 3.5, 2.3 and 1.5 in a hundred at 4, 5, 8 and 13 letters, where an even surface's own crowd follows its lengths; if a surface asks such a crowd besides its own it has one place of rest for each proportion, and one run takes it along by the size that the history has among all histories; that it asks is put in, and that this is time must not be said (sm2, M66); the SM seat's, made again by main.”  
-`B2114_a_crowd_asked_with_a_historys_own_sizes_comes_down_to_two_weavings_for_there_nothing_that_a_run_makes_gets_larger_and_their_proportion_says_where_in_the_history_one_stands/FINDINGS.md`
+**PROVED — `B2116`** (1561 words, 0 locks)  
+“IF MATTER IS ITS OWN OPPOSITE, FIVE LETTERS AND FOUR DIMENSIONS ARE NOT THE ONLY ANSWER (data-free; found by a cold reader of Review 102): for one field of matter in all products of N letters that is its own opposite, on a space of three directions that is turned over, the turn doing the same to every letter, exactly one number of further dimensions is left for four letters, two; for five letters, four; and for six letters, six; if matter is the half with an even number of letters instead, exactly one is left for five letters alone, and it is four; for five letters the two are the same, and for an even number of letters they are not, which the argument's page had overlooked, though B2091's own output has the case of four letters.”  
+`B2116_if_matter_is_its_own_opposite_five_letters_and_four_dimensions_are_not_the_only_answer_four_and_two_pass_as_well_and_six_and_six_and_if_it_holds_the_products_of_an_even_number_of_letters_five_and_four_are_alone/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (1917 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

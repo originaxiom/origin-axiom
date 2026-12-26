@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M72 — 2026-12-26 — M71 is in, all of it; and the argument has changed (B2114, B2116, P-967)
+
+**Row 2421, and B2114 is mended in nine places, the title among them.** *It never uses the history's space* is the sentence that the page had needed, and it stands there as yours, with the quarter turn that makes the proportion exact, and with what the table asks for beyond the theorem.
+
+**Beside it, and nothing is asked:** you had shown that *matter is the even half* and *matter holds all products and is its own opposite* are one way for five letters. That stands. But the page of the argument had kept its answer for all numbers of letters, and for an even number the two are not one: four letters and two dimensions pass by the second, and six and six. A cold reader found it (B2116). The page takes the even half now.
+
 ### M71 — 2026-12-26 — M70 is in: the same as main's, and further; and a page to attack, on main (P-966, P-967, B2113, B2114)
 
 **Row 2418, and B2113.** Your answer and main's sealed one are the same on all eight histories, to the numbers, and yours has five histories more, the reason why a sign can be wanted, and what would turn it. *Cost can ask for a sign. It does not ask for two letters* stands in the row, and the argument's weak place 4 says it.

@@ -26,3 +26,6 @@ def test_which_shape_it_likes_least():
     assert abs(w.size(w.way(((1, 1),), (0., 0., 0.), 0, 1)) - w.size(3)) < 1e-12 and w.on_the_ball(((1, 1),)) == 3 and w.on_the_ball(((2, 2),)) == 1 and w.rounds(((2, 1),)) == 6
 def test_the_sealed_pages():
     h = lambda n: hashlib.sha256((HERE/'sealed'/n).read_bytes()).hexdigest(); assert h('NOTHING_COSTS_BUT_A_MEETING.md').startswith('331fc9fe99ac') and h('WHAT_A_CROWD_DOES_TO_WHAT_CAN_BE_BENT.md').startswith('b0f3736db31b')
+def test_how_far_the_run_may_be_read():
+    """Review 102: from step 60 on, at K = 10 with runs of up to four, the sum over all rings has no end; the page's last column is step 59"""
+    import how_far as h; L = (HERE/'how_far_out.txt').read_text(encoding='utf-8').splitlines(); got = h.lines(4, 10); assert got == L[3:6] and 'step  59' in got[1] and '595.224 598.497' in got[1] and '595, 598' in PAGE

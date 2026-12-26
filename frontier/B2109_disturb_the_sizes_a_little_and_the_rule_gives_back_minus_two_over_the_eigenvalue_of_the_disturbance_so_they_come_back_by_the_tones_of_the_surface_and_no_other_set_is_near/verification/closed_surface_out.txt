@@ -1,0 +1,4 @@
+closed ways up to the length 9: 1136, asked those beyond 6: 1017 ; crossings over the known number 1.0019 ; what comes back over the sum of w along the way, 30 ways and 6 places: 1.144 +- 0.197, correlation 0.965
+closed ways up to the length 12.5: 23764, asked those beyond 9: 22508 ; crossings over the known number 1.0002 ; what comes back over the sum of w along the way, 60 ways and 6 places: 1.015 +- 0.036, correlation 0.978
+closed ways up to the length 12.5: 23764, asked those beyond 10: 21104 ; crossings over the known number 1.0001 ; what comes back over the sum of w along the way, 60 ways and 6 places: 1.017 +- 0.031, correlation 0.987
+closed ways up to the length 12.5: 23764, asked those beyond 10: 21104 ; crossings over the known number 1.0000 ; what comes back over the sum of w along the way, 60 ways and 6 places: 1.026 +- 0.046, correlation 0.977

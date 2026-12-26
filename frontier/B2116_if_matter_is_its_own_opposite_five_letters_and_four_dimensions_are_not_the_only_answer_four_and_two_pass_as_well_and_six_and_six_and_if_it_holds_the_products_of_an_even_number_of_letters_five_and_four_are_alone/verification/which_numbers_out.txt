@@ -1,0 +1,24 @@
+further dimensions | C G symmetric (+) or not | the turn leaves the law alone if t_k t_(N-k) is
+                 2 | - | +
+                 4 | - | -
+                 6 | + | +
+                 8 | + | -
+                10 | - | +
+                12 | - | -
+                14 | + | +
+letters | in how many further dimensions there is such a field, and nothing wrong with its sums
+      3 | none
+      4 | 2
+      5 | 4
+      6 | 6
+      7 | 4, 8
+      8 | 2, 10
+      9 | 4, 8, 12
+if matter is instead the products of an even number of letters, freely:
+      3 | none
+      4 | none
+      5 | 4
+      6 | none
+      7 | 4, 8
+      8 | none
+      9 | 4, 8, 12

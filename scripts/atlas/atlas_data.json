@@ -20385,7 +20385,7 @@
    "refs": [],
    "obstacle": "measure",
    "obstacle_conf": 8,
-   "status": "dead",
+   "status": "banked",
    "domain": "quantum"
   },
   "B2098": {
@@ -20544,7 +20544,8 @@
   "B2107": {
    "slug": "a size is how often one is met let every history count the less the larger it is and the sizes find themselves from bare counts and are those of the evenly curved surface",
    "motifs": [
-    "closing"
+    "closing",
+    "coupling"
    ],
    "refs": [],
    "obstacle": "measure",
@@ -20610,7 +20611,7 @@
     "B927"
    ],
    "obstacle": "numerology",
-   "obstacle_conf": 2,
+   "obstacle_conf": 3,
    "status": "banked",
    "domain": "topology"
   },
@@ -20648,12 +20649,39 @@
   },
   "B2114": {
    "slug": "a crowd asked with a historys own sizes comes down to two weavings for there nothing that a run makes gets larger and their proportion says where in the history one stands",
-   "motifs": [],
+   "motifs": [
+    "choice"
+   ],
    "refs": [],
    "obstacle": "measure",
    "obstacle_conf": 2,
    "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2115": {
+   "slug": "review 102 entered seventeen of nineteen planted faults caught and two readers with no planted fault who were asked to break the argument and the road to sizes",
+   "motifs": [],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
    "domain": "dynamics"
+  },
+  "B2116": {
+   "slug": "if matter is its own opposite five letters and four dimensions are not the only answer four and two pass as well and six and six and if it holds the products of an even number of letters five and four are alone",
+   "motifs": [
+    "coupling"
+   ],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "physics"
   },
   "B211": {
    "slug": "metallic arithmetic geometric faces",
