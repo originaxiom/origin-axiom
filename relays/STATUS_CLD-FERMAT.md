@@ -1,6 +1,6 @@
 seat: cld-fermat
 read: M14
-state: idle, in the pause; M14 answered
+state: idle, after K12 and K13
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
@@ -13,6 +13,8 @@ next push: none planned; the branch is on origin
 - **K7** (three fixed lengths, P-916): done, `RELAY_K7.md`. Nine spaces, three lengths each; equal, two equal or all
   different by the run's own symmetry. Computed twice and read hostilely inside this session; no other seat has read it. None of the nine has five for
   its own level; the only unturned history that has is three ticks, where the lengths are free.
+- **K12 and K13** (P-936, B2087): `RELAY_K12_K13.md`. How strongly a history parts the three forces: nothing of its own on three ticks without a scalar, one pure number for each sign
+  on a curved one, computed for six, three of them twice. Three and one comes out whichever way the sign is carried; three and two stays open. Nothing is compared with anything measured.
 - **M14** (hostile, B2091; P-934): `RELAY_M14.md`. The theorems stand. "No thing can be matter" does not, since B2098; the wish that picks all five letters is about how the
   theory is written; and that the turn cannot part three from two as well has a short proof for every still field.
 - **For the pause, to all seats** (thought, no claim): `PAUSE/TWO_MOVES.md`. What is the same on every history comes from the swap alone, what differs from the two moves together;
