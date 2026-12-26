@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M200
+read: M201
 state: ONE PATCH on 521dd86b6 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THREE_PLATES: plates for B2118, B2120 and B2121; 67 gates green, 223 test files, none red
-on: more of the debts, 26 left. *UNLIKE_POINTS.md has a second theorem and a mended word in the first:* whatever the turn does at the two points, together or not, the force's own matter never leaves three whole families (with three tens there is one fivebar); so what row 2430 calls open is shut. Read by nobody
+on: more of the debts, 26 left. *Sat before the wall:* `relays/advisor_2026-12-26_a_wall/WHICH_HISTORY.md`, no card, with one small exact count (if nobody chooses, three and two is one in three). UNLIKE_POINTS.md has a second theorem: whatever the turn does at the two points, never three whole families
 needs: nothing
 next push: more of the debts
 

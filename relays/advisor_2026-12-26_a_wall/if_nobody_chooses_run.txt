@@ -1,0 +1,7 @@
+in the half with determinant -1, 120 elements: leaves nothing 1/4, one or four 5/12, two or three 1/3
+all words of  6 letters with an odd number of F: 0.1875 0.4375 0.3750
+all words of  8 letters with an odd number of F: 0.2500 0.3750 0.3750
+all words of 10 letters with an odd number of F: 0.2930 0.3711 0.3359
+all words of 14 letters with an odd number of F: 0.2410 0.4187 0.3403
+all words of 20 letters with an odd number of F: 0.2511 0.4173 0.3316
+all words of 40 letters with an odd number of F: 0.2500 0.4167 0.3333

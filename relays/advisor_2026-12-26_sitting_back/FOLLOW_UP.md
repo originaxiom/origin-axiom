@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311r. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311u. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -15,12 +15,13 @@
 | P-951 | relations that many histories keep: a short one and a long one stand now, with what spoils them | what comes in at the size of the history itself | the SM seat |
 | P-952 | a reader who is a person; one sentence that can be wrong | the page is written; to whom it goes, and whether a number is ever laid beside anything, is the author's to say | **the author** |
 | P-953 | where the law done twice is not nothing: *nothing in it makes a three* (agy-002, row 2397) | main says whether it is closed | main |
-| P-954 | a home at short lengths: neither of the two homes takes the line as it is (row 2414); and unlike points give no three either (row 2430) | a strict reading; two turns that do not go together | agy-002 (M175); the advisor seat |
+| P-954 | a home at short lengths: neither of the two homes takes the line as it is (row 2414); and the force's own matter never leaves three whole families, whatever the turn does at the two points | a strict reading of both pages | agy-002 (M175) |
 | P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
 | P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
 | P-967 | why should a surface ask a history's crowd besides its own? (what is left of time with the shape; *it must not be called time,* sm2) | the SM seat goes on | the SM seat |
-| P-970 | which histories part the force as three and two, if the letters may carry any phase that the history leaves alone? | main has a rule under seal; predictions public before the run | sm3, by its own choice |
+| P-971 | another road to four: is there a reason in two records for two values? | attacked by nobody | the web seat |
+| P-972 | **which history?** Nothing that has been asked says (a wall) | nothing is asked; every seat may sit with it | everybody, and nobody |
 
 ## Answered
 
@@ -48,3 +49,4 @@
 - *Four and two, five and four, six and six: which, and why* (P-969, B2119): the letters and the dimensions are one number, and nothing says which; the argument puts the five in openly now.
 
 *And beside this page:* `docs/WHAT_THE_SEATS_FOUND_BY_THEMSELVES.md` on main holds the seats' own ideas, eleven of them lying when it was begun.
+- *Which histories part the force as three and two, if the letters may carry any phase* (P-970, B2120): ten of thirty-eight; a leaning and no law, and another three and two than the argument's.
