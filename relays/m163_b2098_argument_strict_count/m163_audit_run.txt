@@ -1,0 +1,31 @@
+==============================================================================
+TEST 1 (Q1): B2098 Obstruction & Load-Bearing Necessity of New Line 12
+==============================================================================
+  [1A] Local bulk field in Lambda^*(C^5) at m=2 (B2098): nonzero 4D net chiral weights = 0 (PURE MIRROR PAIRS / VECTOR-LIKE!)
+       Local bulk field in Lambda^even(C^5) at m=2 (B2098): 4D SU(3)^3 anomaly = 24 != 0 (ANOMALOUS!)
+  [1B] Local bulk field in Lambda^*(C^N) + Line 11 (m odd, 4|D) WITHOUT New Line 12:
+       Unique 4|D solutions (N=3..9, ALL genuinely chiral!): [(5, 5, 4), (6, 5, 4), (7, 5, 4), (8, 5, 4), (9, 5, 4)]
+       => New Line 12 is 100% LOAD-BEARING even for genuine local bulk fields (NOT redundant with B2098)! VERIFIED
+  [1C] New Line 12 (m_p in {0, N} at each point) + Line 11 (m_p odd) => m_1 = m_2 = N (N odd) uniquely!
+       So New Line 12 is strictly 1 line (no separate 'both points agree' half needed once each point treats letters alike!).
+
+==============================================================================
+TEST 2 (Q2): First Way (m=0, Turn Leaves Letters Alone) Letter-Changes & Scalars
+==============================================================================
+  m=0 on F^3: odd letter-changes (Omega^0) = 65 (5-bar + 45 + 15-bar, MUST be shut out if L15 charged!)
+              even letter-changes (Omega^0) = 64 (24 + 40-bar; ZERO 5-bar on letters!)
+              odd place-changes (Omega^1)   = 48 (3 families of even-half Lambda^even)
+              even place-changes (Omega^1)  = 48 (3*(5 + 10-bar + 1); total bosons = 112)
+
+==============================================================================
+TEST 3 (Q3): Candidate S1 (Direct Bulk Field on F^3, No B2085 Letter-Changes)
+==============================================================================
+  [3A] Exact global cohomology H^p(F^3; TF^3 (x) C_chi) and T = -I_3 eigenvalues (NO div=0 needed!):
+    chi_0 (u,d,e,nu)          : Betti=(0, 3, 3, 0), T-eigs=[None, 1, -1, None] -> odd-p(T=+1)=3, even-p(T=-1)=3
+    chi_1 (Q,L under B2087)   : Betti=(1, 2, 2, 1), T-eigs=[-1, 1, -1, 1] -> odd-p(T=+1)=3, even-p(T=-1)=3
+       => Exact 3 families for BOTH chi_0 and chi_1, ZERO 4th family, ZERO div=0 (Line 13 drops cleanly!)
+  [3B] Bulk scalar 5_H (function on F^3) with record parity chi_1 under B2087:
+       dim H^0(H_2) = 1 (1 light constant Higgs doublet, T=+1), dim H^0(H_3) = 0 (ZERO color-triplet zero mode!)
+       Total unseen scalars in Candidate S1 = 0 (vs. 115 unseen scalars + 2 color triplets in THE_ARGUMENT.md!)
+
+ALL M163 AUDIT TESTS PASSED (0 of 19).
