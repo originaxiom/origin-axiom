@@ -1,0 +1,30 @@
+==============================================================================
+COLD-ROOM ZERO-TRUST REFEREE AUDIT — CARDS M178 & M176 (B2116/B2119, 0 of 19)
+Disjoint Spin(1,D-1) x Spin(2N) Reality + Brute-Force 2^N Subset Anomaly Sums
+==============================================================================
+  Spin(1,  1) Weyl S_+ reality = real
+  Spin(1,  3) Weyl S_+ reality = complex
+  Spin(1,  5) Weyl S_+ reality = pseudoreal
+  Spin(1,  7) Weyl S_+ reality = complex
+  Spin(1,  9) Weyl S_+ reality = real
+  Spin( 4) half-spinor Lambda^even(C^2) reality = pseudoreal
+  Spin( 6) half-spinor Lambda^even(C^3) reality = complex
+  Spin( 8) half-spinor Lambda^even(C^4) reality = real
+  Spin(10) half-spinor Lambda^even(C^5) reality = complex
+  Spin(12) half-spinor Lambda^even(C^6) reality = pseudoreal
+  Spin(14) half-spinor Lambda^even(C^7) reality = complex
+
+--- Disjoint (N, D) Grid Verification (Brute-Force 2^N Subset Sums) ---
+  D= 2: min N = 4 == D/2+3; all passing N = [4, 8]
+  D= 4: min N = 5 == D/2+3; all passing N = [5, 7, 9]
+  D= 6: min N = 6 == D/2+3; all passing N = [6, 10]
+  D= 8: min N = 7 == D/2+3; all passing N = [7, 9]
+  D=10: min N = 8 == D/2+3; all passing N = [8]
+  D=12: min N = 9 == D/2+3; all passing N = [9]
+  D=14: min N = 10 == D/2+3; all passing N = [10]
+
+  [PASS] Unique even-D solutions (self-conj): [(4, 2), (5, 4), (6, 6)]
+  [PASS] Unique even-D solutions (even-half): [(5, 4)]
+  [PASS] Global SU(2) check for (4,2), (5,4), (6,6): embedded SU(2) doublet counts in Lambda^even = [4, 8, 16] (all even!)
+
+ALL M178 COLD-ROOM ZERO-TRUST REFEREE CHECKS PASSED (0 VIOLATIONS).

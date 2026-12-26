@@ -1,0 +1,39 @@
+==============================================================================
+CARDS M178 & M176 (STRICT): INDEPENDENT AUDIT OF B2116 & B2119 (0 of 19)
+==============================================================================
+
+--- 1. Explicit Cl(1, D+2) Charge-Conjugation & Turn-Invariance Verification (B2116 Thm 1) ---
+  D= 2 (dim= 5): eta_C=+1, eps_C=-1, sym(C G_mu)=-1, T^T(C G)T=+1, Haar_err=5.72e-16
+  D= 4 (dim= 7): eta_C=-1, eps_C=+1, sym(C G_mu)=-1, T^T(C G)T=-1, Haar_err=7.65e-16
+  D= 6 (dim= 9): eta_C=+1, eps_C=+1, sym(C G_mu)=+1, T^T(C G)T=+1, Haar_err=6.24e-16
+  D= 8 (dim=11): eta_C=-1, eps_C=-1, sym(C G_mu)=+1, T^T(C G)T=-1, Haar_err=6.43e-16
+  D=10 (dim=13): eta_C=+1, eps_C=-1, sym(C G_mu)=-1, T^T(C G)T=+1, Haar_err=7.47e-16
+
+--- 2. Complete (N, D) Classification Table (N = 2..10, even D = 2..14) ---
+  Self-conjugate field (all products, own opposite, chiral & anomaly-free):
+    D= 2: self-conj passing N = [4, 8] (min N = 4, formula D/2+3 = 4); even-half N = []
+    D= 4: self-conj passing N = [5, 7, 9] (min N = 5, formula D/2+3 = 5); even-half N = [5, 7, 9]
+    D= 6: self-conj passing N = [6, 10] (min N = 6, formula D/2+3 = 6); even-half N = []
+    D= 8: self-conj passing N = [7, 9] (min N = 7, formula D/2+3 = 7); even-half N = [7, 9]
+    D=10: self-conj passing N = [8] (min N = 8, formula D/2+3 = 8); even-half N = []
+    D=12: self-conj passing N = [9] (min N = 9, formula D/2+3 = 9); even-half N = [9]
+    D=14: self-conj passing N = [10] (min N = 10, formula D/2+3 = 10); even-half N = []
+
+  Reading by N (confirming B2116 & B2119 Thm 2: max D = 2N - 6, and uniqueness at N = 4, 5, 6):
+    N= 2: self-conj passing D = []             (max=None, 2N-6=-2) | even-half passing D = []
+    N= 3: self-conj passing D = []             (max=None, 2N-6= 0) | even-half passing D = []
+    N= 4: self-conj passing D = [2]            (max=2   , 2N-6= 2) | even-half passing D = []
+    N= 5: self-conj passing D = [4]            (max=4   , 2N-6= 4) | even-half passing D = [4]
+    N= 6: self-conj passing D = [6]            (max=6   , 2N-6= 6) | even-half passing D = []
+    N= 7: self-conj passing D = [4, 8]         (max=8   , 2N-6= 8) | even-half passing D = [4, 8]
+    N= 8: self-conj passing D = [2, 10]        (max=10  , 2N-6=10) | even-half passing D = []
+    N= 9: self-conj passing D = [4, 8, 12]     (max=12  , 2N-6=12) | even-half passing D = [4, 8, 12]
+    N=10: self-conj passing D = [6, 14]        (max=14  , 2N-6=14) | even-half passing D = []
+
+  EXACT 'uniquely one even D' solutions (N <= 10):
+    Self-conjugate (all products): [(4, 2), (5, 4), (6, 6)]  (B2116: (4,2), (5,4), (6,6)!)
+    Even-half only (Line 11):      [(5, 4)]  (B2116: (5,4) ALONE!)
+  [COUNTING CATCH CONFIRMED] At N = 5, BOTH self-conjugate and even-half admit ONLY D = 4
+  (so 'as many as can be' in Line 4 is VACUOUS at N = 5, only needed for N >= 7!).
+
+M178 PRODUCER AUDIT COMPLETE.
