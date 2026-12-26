@@ -1,0 +1,55 @@
+families, by the label, without and with the sign: own spin 1/2: 1, 1, own spin 3/2: 2, 2, own spin 5/2: 3, 3, own spin 1/2 with a direction: 3, 3, three times own spin 1/2: 3, 3, own spin 7/2: 4, 4, own spins 5/2 and 3/2: 5, 5
+a field of its own, with any label, five
+  own spin 1/2                   families 1 | free numbers  0 of  1 | off from equal pairs by at most 0e+00 | one law: 0.000
+  own spin 3/2                   families 2 | free numbers  1 of  4 | off from equal pairs by at most 3e-15 | one law: 1.000 1.000
+  own spin 5/2                   families 3 | free numbers  3 of  9 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.000
+  own spin 1/2 with a direction  families 3 | free numbers  3 of  9 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.000
+  three times own spin 1/2       families 3 | free numbers  3 of  9 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.000
+  own spin 7/2                   families 4 | free numbers  6 of 16 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.564 0.564
+  own spins 5/2 and 3/2          families 5 | free numbers 10 of 25 | off from equal pairs by at most 3e-15 | one law: 1.000 1.000 0.450 0.450 0.000
+the force along the history, five
+  own spin 1/2                   families 1 | free numbers  0 of  1 | off from equal pairs by at most 0e+00 | one law: 0.000
+  own spin 3/2                   families 2 | free numbers  1 of  4 | off from equal pairs by at most 4e-15 | one law: 1.000 1.000
+  own spin 5/2                   families 3 | free numbers  3 of  9 | off from equal pairs by at most 3e-15 | one law: 1.000 1.000 0.000
+  own spin 1/2 with a direction  families 3 | free numbers  3 of  9 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.000
+  three times own spin 1/2       families 3 | free numbers  3 of  9 | off from equal pairs by at most 2e-15 | one law: 1.000 1.000 0.000
+  own spin 7/2                   families 4 | free numbers  6 of 16 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.368 0.368
+  own spins 5/2 and 3/2          families 5 | free numbers 10 of 25 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.543 0.543 0.000
+both at once, five
+  own spin 1/2                   families 1 | free numbers  0 of  1 | off from equal pairs by at most 0e+00 | one law: 0.000
+  own spin 3/2                   families 2 | free numbers  1 of  4 | off from equal pairs by at most 3e-15 | one law: 1.000 1.000
+  own spin 5/2                   families 3 | free numbers  3 of  9 | off from equal pairs by at most 2e-15 | one law: 1.000 1.000 0.000
+  own spin 1/2 with a direction  families 3 | free numbers  3 of  9 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.000
+  three times own spin 1/2       families 3 | free numbers  3 of  9 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.000
+  own spin 7/2                   families 4 | free numbers  6 of 16 | off from equal pairs by at most 1e-15 | one law: 1.000 1.000 0.292 0.292
+  own spins 5/2 and 3/2          families 5 | free numbers 10 of 25 | off from equal pairs by at most 8e-16 | one law: 1.000 1.000 0.403 0.403 0.000
+a field of its own, 45 (light coloured ones beside it)
+  own spin 1/2                   families 1 | free numbers  1 of  1 | off from equal pairs by at most 1e+00 | one law: 1.000
+  own spin 3/2                   families 2 | free numbers  3 of  4 | off from equal pairs by at most 8e-01 | one law: 1.000 0.197
+  own spin 5/2                   families 3 | free numbers  6 of  9 | off from equal pairs by at most 5e-01 | one law: 1.000 0.582 0.012
+  own spin 1/2 with a direction  families 3 | free numbers  6 of  9 | off from equal pairs by at most 7e-01 | one law: 1.000 0.586 0.254
+  three times own spin 1/2       families 3 | free numbers  6 of  9 | off from equal pairs by at most 8e-01 | one law: 1.000 0.294 0.188
+  own spin 7/2                   families 4 | free numbers 10 of 16 | off from equal pairs by at most 6e-01 | one law: 1.000 0.741 0.238 0.068
+  own spins 5/2 and 3/2          families 5 | free numbers 15 of 25 | off from equal pairs by at most 4e-01 | one law: 1.000 0.608 0.483 0.335 0.078
+a step and a direction at once, five
+  own spin 1/2                   families 1 | free numbers  1 of  1 | off from equal pairs by at most 1e+00 | one law: 1.000
+  own spin 3/2                   families 2 | free numbers  3 of  4 | off from equal pairs by at most 8e-01 | one law: 1.000 0.466
+  own spin 5/2                   families 3 | free numbers  6 of  9 | off from equal pairs by at most 8e-01 | one law: 1.000 0.736 0.583
+  own spin 1/2 with a direction  families 3 | free numbers  6 of  9 | off from equal pairs by at most 6e-01 | one law: 1.000 0.394 0.169
+  three times own spin 1/2       families 3 | free numbers  6 of  9 | off from equal pairs by at most 7e-01 | one law: 1.000 0.583 0.378
+  own spin 7/2                   families 4 | free numbers 10 of 16 | off from equal pairs by at most 4e-01 | one law: 1.000 0.766 0.248 0.199
+  own spins 5/2 and 3/2          families 5 | free numbers 15 of 25 | off from equal pairs by at most 4e-01 | one law: 1.000 0.820 0.646 0.310 0.063
+the d- and the e-kinds, a field of its own, five, own spin 1/2 with a direction:
+  d [1.     0.4585 0.1534]  e [1.     0.4585 0.1534]  free numbers 9 of 9
+which fields, by the turning of the history (t) and of the label (l), leave one doublet and no coloured partner, up to spin 4 each:
+  (t, l) = [(0, 1), (1, 0)]
+a five with a sign of its own and no direction, the law hearing none of the label's turns, in the history and at a special point:
+  own spin 1/2                   its largest mass for a u-kind: none
+  own spin 3/2                   its largest mass for a u-kind: none
+  own spin 5/2                   its largest mass for a u-kind: none
+  own spin 1/2 with a direction  its largest mass for a u-kind: none
+  three times own spin 1/2       its largest mass for a u-kind: none
+  own spin 7/2                   its largest mass for a u-kind: none
+the direction no more than three values with the three signs, and a five with the first of them (own spin 1/2 three times):
+  joining the second to the third: does it stand: True, u-kinds [1. 1. 0.]
+numbers left in the u-table and the d-table together, for three families: 6 (one mass for the u-kinds, three for the d- and e-kinds, two of mixing)

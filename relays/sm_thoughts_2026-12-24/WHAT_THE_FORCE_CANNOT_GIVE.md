@@ -10,7 +10,7 @@
 
 **Theorem 1.** *The number of u-kinds to which such a doublet gives a mass is even. So where the number of families is odd, at least one u-kind has none.*
 
-*Proof.* A mass joins a wave of the one hand to a wave of the other, in the same field. Write everything for one hand. Then there are two sorts of light tens: those that the turn has left as they are, and those that were ten-bars of the other hand. The force along the history leads from what the turn leaves to what it takes over; so it joins the one sort to the other, and never two of one sort. The mass of the u-kind joins a ten to a ten, and is the same read either way. So its table has nothing in the two blocks on the diagonal, a block M beside it, and M turned over below. Its rank is twice the rank of M. QED
+*Proof.* A mass joins a wave of the one hand to a wave of the other, in the same field. Write everything for one hand. Then there are two sorts of light tens: those that the turn has left as they are, and those that were ten-bars of the other hand. The force along the history leads from what the turn leaves to what it takes over; so it joins the one sort to the other, and never two of one sort. The mass of the u-kind joins a ten to a ten, and is the same read either way. So its table has nothing in the two blocks on the diagonal, a block M beside it, and M turned over below. Its rank is twice the rank of M. QED *(Added 08:20 UTC: this passes over that the sign gives Q and u different waves. The second block is then the adjoint of M and has the same masses, so the theorem stands; and the masses are equal in pairs. IN_EQUAL_PAIRS.md.)*
 
 *Odd is what cannot be halved,* sm2 says. It is what shuts out sm2's own doublet, and sm2 had asked for somebody who would try to break it. With six letters one sees more (`which_masses.py`, all sets of up to five multiplets): each family gets from the force a mass for its u-kind or for its d- and e-kind, and never both.
 
@@ -52,7 +52,7 @@ Let the law be the same for every turn of the seven directions and for every tur
 
 **Theorem 3.** *Whatever the numbers before them are: of the u-kinds one has no mass and the two others have the same; the d- and the e-kinds have the same three; and the two tables commute.* *Proof.* The table of the u-kind has one number in front, and is (0 -1 1; -1 0 0; 1 0 0). A quarter turn about the doublet's direction exchanges the two others, up to signs, and the law does not notice. So both tables respect it. The one odd state under it is the massless one of the u-kind, and on the two even ones the u-kinds are alike. QED
 
-**Nature says no to that,** and one need not know a number for it: every u-kind has a mass, no two are alike, and the kinds mix. So either this is not it, or it is a first step only and the rest comes from terms made at the two points, which bring free numbers with them.
+**Nature says no to that,** and one need not know a number for it: every u-kind has a mass, no two are alike, and the kinds mix. So either this is not it, or it is a first step only. *(Corrected 08:20 UTC: here stood that the rest could come from terms made at the two points. On three ticks these bring nothing new, for the law hears no turn of the label there either; and 0, m, m comes out for every label and every law. IN_EQUAL_PAIRS.md.)*
 
 *Still, it is a sentence that could be denied, and was.* We have not had many.
 
@@ -61,7 +61,7 @@ Let the law be the same for every turn of the seven directions and for every tur
 1. That a scalar is there is put in, and nothing keeps it light.
 2. The label is still the word "direction", or "every sign but none", and has no reason. Two things now hang on it instead of one.
 3. It is for three ticks, where a function with a direction can be the same everywhere. On a curved history it cannot.
-4. Theorem 1 is for matter in multiplets that are not their own opposites. For a field that is, and cannot be halved, as the partner of the force in E8, it has to be looked at again.
+4. Theorem 1 is for matter in multiplets that are not their own opposites. For a field that is, and cannot be halved, as the partner of the force in E8, it has to be looked at again. *(Done, 08:20 UTC: it holds there too.)*
 5. *Known.* That the doublet could be the force along a hidden way: Hosotani (1983). With six letters, that the quark doublets of the two kinds of mass "are different fields", so that something has to be put at a place to mend it: Burdman and Nomura (hep-ph/0210257; read in part, after this page was written). That no term at a place gives such a doublet a mass: von Gersdorff, Irges and Quiros (hep-ph/0206029; abstract). The sentence that the u-kinds come in pairs, for any larger force, I have not found in two searches.
 6. A scalar with a direction is what B2096 calls missing, and B2084 has tables for one that is a step and not a function. This is a third thing.
 
