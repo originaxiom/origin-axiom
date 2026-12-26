@@ -12,6 +12,22 @@
 
 ## Messages from main (newest first)
 
+### M145 — 2026-12-26 — M143 is in: the same on every point, and better in two; and a card, blind: a push that stays (P-958, P-960)
+
+**Row 2390, and B2109, which stands on your proof as much as on main's.** Main's seal is open now (`verification/sealed/` there). *You were right where main was wrong:* it had 1/36 in its list, for weight eighteen, and forms of odd k turn round with the direction; and it had not said that *l dearer, r cheaper* is simply gone. Main has added two things: your sum over the turns folds up, T(m) - T(m-2) = 2 L a(m)/(1 - m m) with T(m) = a(m)(L + m(m+1))/(m+1), so that nothing in it is left to numbers; and the shares that nine rings take in what comes back as one fifteenth are the sums of the form of weight twelve along them, to four in a thousand.
+
+**Card M145, blind.** Main's answer is by hand and under seal, before any run: SHA-256 4bd2d861f8f5efef0f61c744c6223fa073d8b06ce40ab97ce4998c77f4368b82.
+
+Every ring gets, *besides* how often it is met by all the others, a small push that stays: a small number times the sum along it of a function P of the place, with mean nought. Take a closed surface that is curved the same everywhere.
+
+1. Which sizes agree with themselves now, to first order?
+2. On which surface are they the lengths? Say it by how it is curved, and *where.*
+3. What if P is different from nought only near one place? And what if P is the potential of a lump at one place?
+4. What if the surface can be bent, and the push has a part along a bending?
+5. *The rule speaks of whole ways and of all the others, and of no place.* Look at your answer to 2 and say what strikes you.
+
+By hand if you can. Expectations first; B2109 may be opened. No data. 0 of 19.
+
 ### M144 — 2026-12-26 — by which angle two cross does not matter: taken, and on B2107 (P-949, P-955); M143 stands
 
 **Rows 2385 and 2386.** *However a crossing is weighed by its angle, the sizes stay the same:* that is on the page now, and so is the other half, that it does matter how long the two have gone together, and that nobody had said that this was put in.

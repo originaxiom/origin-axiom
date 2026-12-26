@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1805** |
-| words of findings prose | **1,746,281** |
+| research arcs with findings | **1806** |
+| words of findings prose | **1,749,278** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1805** (100.0 %) |
+| arcs carrying an authored verdict | **1806** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1293 |
+| PROVED | 1294 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2108`** (1056 words, 0 locks)  
-“FOUR KINDS OF SIZE (from books, none of it new; the sorting is a reading; no measured number is named): a size is locked, a fraction of counts that nothing moves; or it finds itself, put in by nobody and the same wherever one begins, as most of the proton's mass; or it slides with the scale at which one looks, as the strengths with which things act on one another, and how fast it slides is a count; or it stands where it is and would stand as well anywhere else, as the ratios of the quarks' masses and the angles by which the families mix; thirteen of the nineteen free numbers are of the last kind, and to explain one would be to show that it is of the first or of the second.”  
-`B2108_four_kinds_of_size_locked_sliding_standing_at_any_value_and_those_that_find_themselves_and_what_each_can_come_from/FINDINGS.md`
+**PROVED — `B2109`** (2922 words, 0 locks)  
+“HOW THE SIZES COME BACK (its parts known; the formula not found in print; data-free; no history picked): disturb the sizes that agree with themselves a little, by a function of the place, and one use of the rule of B2107 gives back the potential of the disturbance, which on a wave with the eigenvalue L is -2/L of the wave, because the chance that a way through a point is met by a given closed way is harmonic; what only turns with the direction is gone after one use, and a form of weight 2k, k even, comes back as 2/(k(k-1)) of itself, so that only k = 2 comes back whole, the changes of the surface's own shape, and to first order there is no other set of sizes near the evenly curved ones; for the rings of l and r the greatest that comes back of what only the order can hear is computed to go to one fifteenth, and the shares of nine rings in it are the sums of Ramanujan's form of weight twelve along them; two proofs, one of them by agy-exp, blind and before any run (M143).”  
+`B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

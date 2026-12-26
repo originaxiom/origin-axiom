@@ -1,5 +1,14 @@
 # Changelog
 
+## S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)
+
+- **B2109 (PROVED** on closed evenly curved surfaces, to first order, in two ways; computed for the rings of l and r**):** a disturbance of the sizes that agree with themselves comes back as minus two over its eigenvalue. The seal of 13:23 is open; one number in its list was wrong and is named. P-958 closed.
+- Notes on B2107 (the web seat had sm2's objection on its own) and B2108 (one question behind the kinds of size, and a fifth kind). The path says of what crowd it speaks.
+- **Does the law hear that matter's label is a direction?** A reason for yes and what a no would cost (sm3, row 2394).
+- P-959 (what is light is what can almost be bent?), P-960 (what does a push do? sealed) and P-961 (what do nearly all histories have in common, as a how much?) entered.
+- **sm3's loop stands** after a hostile reading (the SM seat, M125, row 2395), five of its sentences narrower. **The way down stands** after a strict one (agy-002, M171, row 2396); a row was missing and a step was wrong. In letters; no measured number.
+- Rows 2390 to 2396. Notes M145 (agy-exp, blind), M62 (sm2, hostile), M74 (agy, open), M126 (the SM seat), M66, M172, M174, M191. Pins moved.
+
 ## S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)
 
 - **B2107 corrected** after a hostile reading (sm2, M60, row 2387) and by main: that how fast one grows is how often one is met holds for one way of weighing the crowd; the surface comes in with what a meeting is; that a ring is known by its size alone is put in; and one set of sizes only comes out because this surface cannot be bent. *This line has found no sizes because it looked at each history alone* was too much, and is taken back on the page as well.

@@ -1,0 +1,43 @@
+{
+ "id": "B2109",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2107"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind answer, M143, with the second proof",
+  "sm2's sentence that one asks first what cannot be bent, M60",
+  "the web seat's letter A177"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the rule of B2107: a size is how often one is met by all, another counting by e to the minus its size",
+  "object": "small disturbances of the sizes that agree with themselves: a small number times the sum along each ring of a function of the place and the direction",
+  "reach": "class",
+  "hypotheses": "first order only; closed surfaces that are curved the same everywhere, and smooth disturbances; how the crowd answers is taken from others (linear response), and so is the list of what a disturbance falls apart into; for the rings of l and r, whose surface has a hole, nothing is proved, and the tones are computed with runs of one letter cut off at up to seventeen"
+ },
+ "claim_one_line": "HOW THE SIZES COME BACK (its parts known; the formula not found in print; data-free; no history picked): disturb the sizes that agree with themselves a little, by a function of the place, and one use of the rule of B2107 gives back the potential of the disturbance, which on a wave with the eigenvalue L is -2/L of the wave, because the chance that a way through a point is met by a given closed way is harmonic; what only turns with the direction is gone after one use, and a form of weight 2k, k even, comes back as 2/(k(k-1)) of itself, so that only k = 2 comes back whole, the changes of the surface's own shape, and to first order there is no other set of sizes near the evenly curved ones; for the rings of l and r the greatest that comes back of what only the order can hear is computed to go to one fifteenth, and the shares of nine rings in it are the sums of Ramanujan's form of weight twelve along them; two proofs, one of them by agy-exp, blind and before any run (M143).",
+ "weave_or_thread": "weave (all histories together, none picked and none to be left out)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that a disturbance by a wave comes back as minus two over its eigenvalue",
+   "scope": "closed surfaces that are curved the same everywhere, to first order",
+   "by": "theorems 1 and 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "the rule itself, with each meeting counting one",
+   "scope": "the whole page",
+   "by": "B2107, What stands against it, 2 and 3; here 3"
+  }
+ ],
+ "opens_frame": false
+}

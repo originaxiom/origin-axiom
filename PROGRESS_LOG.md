@@ -23295,3 +23295,27 @@ In the evening before, three things had been put in for three reasons: a turn fo
 Nobody has asked nature whether it is so with her.
 
 0 of 19.
+
+## 2026-12-26 — How the sizes come back (S311i)
+
+What does one do with a thing that has found itself? One strikes it a little, and listens.
+
+We took the sizes of this morning and made some a hair too large, and let everybody count again. What came back was not nothing and not all. It was minus two over the number of the tone that we had struck.
+
+The reason is a small one, and it is the best of it. *The chance to be met by somebody, as one walks away from them, falls off just as warmth does from a wall.* That is all. The rest is an old rule of Green's.
+
+Another had been asked the same with the answer under seal. It wrote the same line before it ran anything, by a road of its own, and it took one number out of our list which had no business there. We had thought that we heard a tone at one in thirty-six. There is none: it would have to tell going from coming, and a meeting does not.
+
+What comes back whole? Only what can be bent.
+
+What is gone at once? Whatever is only a matter of the direction.
+
+And on the rings of two letters, where all this began, there is a tone that dies last. One fifteenth of it comes back each time. We looked whose it was. We took nine rings, and beside them a form that Ramanujan had written down in 1916, and summed it along each. One, one and four tenths, one and a fifth, one and eight tenths. They were the same, to a few in a thousand.
+
+Nobody had put him in. We had counted who meets whom.
+
+It is mathematics. No size of nature is in it.
+
+And while we counted, the web seat, after some hours without a line, sent three letters. In the last it said what sm2 had said an hour before, and neither had heard the other: *nobody has to choose, because there is nothing to choose.*
+
+0 of 19.

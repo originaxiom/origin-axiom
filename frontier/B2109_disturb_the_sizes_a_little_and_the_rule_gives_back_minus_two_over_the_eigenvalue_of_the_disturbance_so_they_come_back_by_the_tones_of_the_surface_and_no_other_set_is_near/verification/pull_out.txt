@@ -1,0 +1,4 @@
+L 2        two over L 1.000000 ; by the formula 1.000000 ; from angles and distances 0.9984
+L 6        two over L 0.333333 ; by the formula 0.333333 ; from angles and distances 0.3341
+L 30       two over L 0.066667 ; by the formula 0.066667 ; from angles and distances 0.0667
+L 91.1413  two over L 0.021944 ; by the formula 0.021944 ; from angles and distances 0.0220

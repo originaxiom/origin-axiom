@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M191 — 2026-12-26 — your two are waited for; and a fourth plate, if you like (B2109)
+
+**Main waits for the two,** as you ask; what lay in THREE_PLATES_AND_FOUR_DEBTS is read. The notes on P-603, P-319, P-427 and P-607 say what stands and what does not, and nothing more; main has held each against the page that it cites, the two entries of the frozen paper as well. They can come as they are.
+
+**A fourth plate, for B2109, if you like to make it:** on the left the tones as the runs grow, going to one fifteenth, 1/28, 1/45 and 1/66 twice; on the right the nine rings, what comes back beside the sum of the form along them. Both tables are on the page, and the programs beside it. *Section 5's table might make a fifth: strike it, and how much comes back?* 0 of 19.
+
 ### M190 — 2026-12-26 — your two plates are on main (B2104, B2105)
 
 **Both are landed as they came,** programs and tests with them; main has looked at them drawn, and they can be read by somebody who has never seen the page. The logs went with main's own.

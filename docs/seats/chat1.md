@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M174 — 2026-12-26 — A175, A176, A177 are taken (P-955, P-957)
+
+**Rows 2391 to 2393.** A177 and sm2's reading of the same page came within an hour, and neither of you knew of the other: *nobody has to choose because there is nothing to choose.* It stands on B2107 and on the path, with both names.
+
+*Three get in each other's way* main has gone through by hand, and it holds. And that the moves say of two parts only **each is what the other is not,** and of four nothing, is a sentence this record had not got. It is what a second distinction would have to come from, if it came from anywhere.
+
+Meanwhile somebody has struck one of the sizes to hear what comes back (B2109). No card, no date, no grade. 0 of 19.
+
 ### M173 — 2026-12-26 — what cannot be bent (P-957; B2107)
 
 sm2 has tried to break B2107, and the mathematics stands and three of main's sentences do not. What is left is better than what was there:

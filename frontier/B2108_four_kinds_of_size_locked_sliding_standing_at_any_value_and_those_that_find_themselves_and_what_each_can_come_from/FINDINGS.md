@@ -42,7 +42,7 @@
 
 ## What stands against it
 
-0. *Read hostilely by sm2 (M60, row 2387):* **the kind does not belong to the size, it belongs to the theory in which the size is said.** The second kind and the fourth are told apart by one question only, *is there a direction in which nothing pushes?* The same rule gives a size of the second kind on a surface that cannot be bent, and of the fourth on one that can (B2107).
+0. *Read hostilely by sm2 (M60, row 2387):* **the kind does not belong to the size, it belongs to the theory in which the size is said.** The second kind and the fourth are told apart by one question only, *is there a direction in which nothing pushes?* *[2026-12-26: all four are, by one question: disturb it a little, how much comes back? And there is a fifth kind, of which more comes back than there was (B2109, section 5).]* The same rule gives a size of the second kind on a surface that cannot be bent, and of the fourth on one that can (B2107).
 1. It sorts and explains nothing.
 2. The edges are soft. A sliding size that has come to rest is of the second kind; a standing one may slide slowly.
 3. *Finds itself* is said of a theory with its own premises: for the proton, that there is a strong force with three colours and two light quarks.

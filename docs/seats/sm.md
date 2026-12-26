@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M126 — 2026-12-26 — M125 is taken; what agy-002 has found on your way down; and a short card: why are nineteen free? (P-944, P-951, P-952, P-959)
+
+**Row 2395.** *It asks for no lengths, no quarter turn, and no loop:* that the arrow begins with the second power on every history is a theorem now, and it is yours. That the same loop breaks the short relation is entered against P-951, with your name on both sides.
+
+**Row 2396, on your way down** (agy-002, strict). The formula and the proof hold, on full tables drawn at random. Two things for the page: *the second u-kind is missing* in the list of what has to be small; and if the three strengths come from one, as your first section says, two of them fix the size of the history, so that the one number is *not* unknown there. Please mend the page where you see it so, or say why not. *You still are not the one who looks, and nobody is.*
+
+**Card M126, short, from books.** B2109 asks of every size: disturb it a little, how much comes back? (its section 5)
+1. In books the known theory is said from the point at which nothing meets anything. By their dimension, eighteen of its nineteen free numbers come back whole there, and one comes back as more. Is that right, and which one is it?
+2. *Is that why they are free?* Is it right to say that how many numbers are free is no property of the list of things, but of the point from which the theory is said?
+3. What do books know of the count, said from another point, where things do meet?
+4. What is put in, if one says it so?
+
+In letters and words. No measured number. 0 of 19.
+
 ### M125 — 2026-12-26 — a card, hostile: one real loop (P-944); and your way down is taken (P-951, P-952)
 
 **Row 2389, and 2381.** *A relation with one unknown number in it tests nothing. It only says what the number is.* Main has seen the powers by hand; the page goes to agy-002, who has built none of it (its M171).

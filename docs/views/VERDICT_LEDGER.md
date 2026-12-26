@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1805 of 1805 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1806 of 1806 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1293)
+## PROVED (1294)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1305,6 +1305,7 @@
 | `B2106` | “WHEN TWO HISTORIES MEET (PROVED, known algebra; every pair of rings of up to seven letters tried; data-free; no history picked): do the one and then the other; there is a whole number that does not mind the order, and a thing that turns round with it; if the square of the number is less than the product of the two own numbers the histories cross, at an angle whose cosine is the number over the root of that product, and at the one place that the thing leaves alone, so that the order says what they agree on; if it is more, the thing is a third history that meets both at right angles; in letters they cross just where the one reads ab and the other ba round the same middle; three together add a sign, which way round, and nothing more; a fourth adds nothing.” |  | 0 |
 | `B2107` | “A SIZE IS HOW OFTEN ONE IS MET (known in its parts; counted and computed here; data-free; no history picked, all are needed): there is one way of weighing the crowd in which how fast a history makes its two records grow is how often all other histories cross it, each counted by that very size, counted to one part in a thousand on 291 rings, and it is not so if the others are taken by their number of letters; let every history's size be how often the others cross it, and let another count the less the larger it is: from the bare number of letters, and from three other starts, the sizes find themselves and are the lengths on the evenly curved surface of all shapes, because this surface cannot be bent; what a meeting is, and with it the surface, is put in, and that a ring is known to the others by its size alone, and what comes out is the evenness (read hostilely, sm2, M60); how much one single crossing counts drops out where it is little; one floor down the closed ways of the two records give themselves a shape on which the three simplest are equally long.” |  | 0 |
 | `B2108` | “FOUR KINDS OF SIZE (from books, none of it new; the sorting is a reading; no measured number is named): a size is locked, a fraction of counts that nothing moves; or it finds itself, put in by nobody and the same wherever one begins, as most of the proton's mass; or it slides with the scale at which one looks, as the strengths with which things act on one another, and how fast it slides is a count; or it stands where it is and would stand as well anywhere else, as the ratios of the quarks' masses and the angles by which the families mix; thirteen of the nineteen free numbers are of the last kind, and to explain one would be to show that it is of the first or of the second.” |  | 0 |
+| `B2109` | “HOW THE SIZES COME BACK (its parts known; the formula not found in print; data-free; no history picked): disturb the sizes that agree with themselves a little, by a function of the place, and one use of the rule of B2107 gives back the potential of the disturbance, which on a wave with the eigenvalue L is -2/L of the wave, because the chance that a way through a point is met by a given closed way is harmonic; what only turns with the direction is gone after one use, and a form of weight 2k, k even, comes back as 2/(k(k-1)) of itself, so that only k = 2 comes back whole, the changes of the surface's own shape, and to first order there is no other set of sizes near the evenly curved ones; for the rings of l and r the greatest that comes back of what only the order can hear is computed to go to one fifteenth, and the shares of nine rings in it are the sums of Ramanujan's form of weight twelve along them; two proofs, one of them by agy-exp, blind and before any run (M143).” |  | 0 |
 
 ## NEGATIVE (393)
 

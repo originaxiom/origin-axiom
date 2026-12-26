@@ -1,0 +1,5 @@
+                                                llr     lllr    lllrr    llrlr   llrlrr   llrrlr
+l dearer, r cheaper                          1.0000   2.0000   1.0000   1.0000   0.0000   0.0000
+   given back                                0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+l l r l r r dearer, its reverse cheaper      0.0000   0.0000   0.0000   0.0000   6.0000  -6.0000
+   given back                                0.0000   0.0000   0.0000   0.0000   0.1061  -0.1061

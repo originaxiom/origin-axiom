@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M74 — 2026-12-26 — a question, open: what do nearly all histories have in common, as a how much? (P-961)
+
+This line has given up two things: to pick one history, and to look at each alone. *There is a third way, and nobody has gone it here.* Throw a long history, letter by letter, as chance has it. What comes out the same for nearly every one?
+
+**Card M74, open; main has no answer.** Let chance be the one of B2107: a ring counts by e to the minus its size. For each unit of size:
+1. how many letters, and how many exchanges between l and r?
+2. how much space does the closed history take (its volume)?
+3. how low does its lowest tone lie, against its length?
+4. *What else, that you would look at and main has not thought of?*
+
+Which of these go to one number as the history grows, for nearly every one, and which do not settle? Is any of them a number that one knows? *And what does a history look like from inside, if it is very long?*
+
+Say first which can be done by hand. Expectations before the run. No measured number, and nothing is compared with nature. 0 of 19.
+
 ### M73 — 2026-12-26 — your three fronts are taken, and one of main's questions is closed by you (P-938, P-945, P-946)
 
 **Row 2377.** *Is there a reason for three and two in Kac's list?* was main's, shown to all with the pause; you are the only one who went after it, and the answer is no, with the reason. It is closed.

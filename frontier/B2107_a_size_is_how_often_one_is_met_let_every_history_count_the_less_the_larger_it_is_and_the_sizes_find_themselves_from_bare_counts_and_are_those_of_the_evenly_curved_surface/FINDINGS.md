@@ -58,7 +58,7 @@ What is missing goes like 5 over (m + 2.2) squared. l l r r and l l l l r start 
 
 **It does not matter where one starts** (`verification/starts.py`; agy-exp from fifteen others, one with l a hundred times as dear as r): from the number of letters; from l three times as dear as r; from the exchanges alone, with runs nearly for nothing; from costs thrown at random on three letters. All four end in the same sizes, equal to ten digits.
 
-**And that is so because this surface cannot be bent** (sm2, M60). It is put together from three corners, and there is one evenly curved shape of it. On the surface with one hole, on which the two records are the ways round, there are such shapes without end; sm2 has taken three, and each agrees with itself. There the sizes find one of a family with two free numbers, and which one hangs on where one began. *So the crowd makes a surface even, and never says which even one, if there is more than one.*
+**And that is so because this surface cannot be bent** (sm2, M60; and the web seat, A177, neither knowing of the other). It is put together from three corners, and there is one evenly curved shape of it. On the surface with one hole, on which the two records are the ways round, there are such shapes without end; sm2 has taken three, and each agrees with itself. There the sizes find one of a family with two free numbers, and which one hangs on where one began. *So the crowd makes a surface even, and never says which even one, if there is more than one.*
 
 *Why it does not run away:* what is large is rare, so it meets less, and what meets it gets smaller. Every size pulls against its own growth. *And why the long runs are hard:* nothing crosses a run that only adds and never exchanges. **What nobody meets has no size.** That is the hole, and it has shrunk to a point without being told.
 
@@ -92,7 +92,7 @@ The two records themselves have closed ways, one for every pair of numbers witho
 ## What stands against it
 
 0. **Read hostilely by sm2 (M60, row 2387): the mathematics stands, and three sentences did not;** they are mended where they stood. *It gives no hint which counts nature would use, and by its own light the sizes that stand at any value are the case it does not reach.*
-1. *Section 2 is known, and section 1.* That one always ends there, and that there is one set only, is computed for runs that are cut off, from four starts, and not proved.
+1. *Section 2 is known, and section 1.* That one always ends there, and that there is one set only, is computed for runs that are cut off, from four starts, and not proved. *[2026-12-26: B2109 has it to first order, for closed surfaces: no other set near by but the changes of shape, and what comes back of a disturbance is minus two over its eigenvalue.]*
 2. **What a meeting is has been put in,** and the surface with it: that two rings meet at ab against ba is the crossing of lines on the surface of all shapes. What comes out is its lengths and that it is curved evenly, and not that it is a surface.
 3. *The larger the rarer* is put in, that a size is crossings and nothing else, and that a ring is known by its size alone.
 4. The sizes are those of histories. **What in nature would be crossed by what is not said here,** and these are lengths and no weights.

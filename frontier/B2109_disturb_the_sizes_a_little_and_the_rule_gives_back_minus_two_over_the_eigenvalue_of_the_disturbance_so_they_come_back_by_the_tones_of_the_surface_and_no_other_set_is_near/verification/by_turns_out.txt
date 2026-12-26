@@ -1,0 +1,10 @@
+weight 4, L -2         the sum -0.3750000, folded -0.3750000 ; goes with itself 2.666667, by the ends 2.666667 ; comes back 1.000000, formula 1.000000
+weight 8, L -12        the sum -0.0911458, folded -0.0911458 ; goes with itself 1.828571, by the ends 1.828571 ; comes back 0.166667, formula 0.166667
+weight 12, L -30       the sum -0.0451172, folded -0.0451172 ; goes with itself 1.477633, by the ends 1.477633 ; comes back 0.066667, formula 0.066667
+weight 16, L -56       the sum -0.0280544, folded -0.0280544 ; goes with itself 1.273038, by the ends 1.273038 ; comes back 0.035714, formula 0.035714
+weight 20, L -90       the sum -0.0195774, folded -0.0195775 ; goes with itself 1.135093, by the ends 1.135093 ; comes back 0.022222, formula 0.022222
+weight 24, L -132      the sum -0.0146527, folded -0.0146528 ; goes with itself 1.034039, by the ends 1.034039 ; comes back 0.015152, formula 0.015152
+a wave, L 0.25         the sum 0.9138932, folded 0.9138932 ; goes with itself 8.753758, by the ends 8.753758 ; comes back -8.000000, formula -8.000000
+a wave, L 2            the sum 0.6052333, folded 0.6052333 ; goes with itself 1.652255, by the ends 1.652255 ; comes back -1.000000, formula -1.000000
+a wave, L 6            the sum 0.3897252, folded 0.3897252 ; goes with itself 0.855304, by the ends 0.855304 ; comes back -0.333333, formula -0.333333
+a wave, L 91.1413      the sum 0.1044588, folded 0.1044587 ; goes with itself 0.210073, by the ends 0.210073 ; comes back -0.021944, formula -0.021944
