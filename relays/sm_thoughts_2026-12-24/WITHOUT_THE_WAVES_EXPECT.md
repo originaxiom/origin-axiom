@@ -13,3 +13,7 @@
 3. *If the ring hears the sign there is no such fall:* for k = 5 root d is above 0.1 for both of the other signs.
 
 *What would show me wrong:* a history with a kernel; or root d at k = 5 off by more than I said; or a fall with a sign that is heard.
+
+---
+
+*Added 23:24 UTC, before the second row is run.* On the first row k = 5 came out as 0.0129, outside what I had said (0.0117, give or take 0.0006). The power 3/2 was right and the value I started from was not: with more waves k = 4 is 0.0206 and not 0.0190. Seen since: with the ring's length + i turning = 2 pi i/(k + c), c near 2, root d times |k + c| to the third power is 4.69, 4.70, 4.60, 4.58, 4.52 for k = 1 to 5. **So the product of the d-masses falls like the third power of the row's length.** On another run, L^k F L F L F F F with the sign 01, which its ring does not hear either, k = 1 is known (0.152, times 32.1 is 4.87). *I expect 0.069, 0.037, 0.0215 and 0.0136 for k = 2 to 5, each to within six in a hundred. And with the signs 10 and 11 (k = 2 and 4) nothing like it: above 0.1.*
