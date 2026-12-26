@@ -1,0 +1,139 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "P-955-alpha-geometry",
+    "script": "relays/goal_p955_alpha_gt1_geometry/p955_alpha_gt1_geometry.py"
+  },
+  "x": {
+    "label": "Shared-middle crossing weight alpha in [1, 2) (1 = modular surface; 2^- = bare letter count)"
+  },
+  "y": {
+    "label": "Cusp run cost phi(l^6), distance max|phi - ln 2|, and tail spectral radius rho(M_match) = alpha exp(P(-2 phi))"
+  },
+  "series": [
+    {
+      "name": "Cusp run cost phi(l^6) at K=5 (rises from 0 at alpha=1 to ln 2 = 0.6931 at alpha->2^-)",
+      "points": [
+        [
+          1.0,
+          0.081885
+        ],
+        [
+          1.05,
+          0.10576
+        ],
+        [
+          1.1,
+          0.129877
+        ],
+        [
+          1.25,
+          0.201795
+        ],
+        [
+          1.5,
+          0.320716
+        ],
+        [
+          1.75,
+          0.454292
+        ],
+        [
+          1.9,
+          0.565766
+        ],
+        [
+          1.95,
+          0.618577
+        ],
+        [
+          1.98,
+          0.659035
+        ]
+      ]
+    },
+    {
+      "name": "Max deviation from bare letter count max|phi - ln 2| at K=5 (pinches to 0 at alpha->2^-)",
+      "points": [
+        [
+          1.0,
+          1.991653
+        ],
+        [
+          1.05,
+          1.891811
+        ],
+        [
+          1.1,
+          1.80868
+        ],
+        [
+          1.25,
+          1.59998
+        ],
+        [
+          1.5,
+          1.240707
+        ],
+        [
+          1.75,
+          0.744189
+        ],
+        [
+          1.9,
+          0.341848
+        ],
+        [
+          1.95,
+          0.183492
+        ],
+        [
+          1.98,
+          0.078445
+        ]
+      ]
+    },
+    {
+      "name": "Exact matched-tail spectral radius rho = alpha * exp(P(-2 phi)) (hits 1 at alpha=2)",
+      "points": [
+        [
+          1.0,
+          0.849806
+        ],
+        [
+          1.05,
+          0.851209
+        ],
+        [
+          1.1,
+          0.850469
+        ],
+        [
+          1.25,
+          0.841313
+        ],
+        [
+          1.5,
+          0.829904
+        ],
+        [
+          1.75,
+          0.89173
+        ],
+        [
+          1.9,
+          0.954725
+        ],
+        [
+          1.95,
+          0.976792
+        ],
+        [
+          1.98,
+          0.990415
+        ]
+      ]
+    }
+  ]
+}
