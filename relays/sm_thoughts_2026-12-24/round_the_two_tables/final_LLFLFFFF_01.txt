@@ -1,0 +1,27 @@
+bendings 0 0: tree 0.1532 | R by time [-0.238 -0.324 -0.371 -0.395 -0.408 -0.411 -0.41  -0.412 -0.421 -0.437 -0.457 -0.477 -0.492 -0.496 -0.491 -0.482 -0.473 -0.467] | fit below 0.105 0.060:-0.238/-0.284 0.075:-0.324/-0.346 0.090:-0.371/-0.380 | whole -1.283, of it below -0.235
+bendings 0 1: tree 0.0583 | R by time [ 0.022 -0.005 -0.017 -0.022 -0.025 -0.03  -0.039 -0.057 -0.083 -0.114 -0.146 -0.174 -0.193 -0.198 -0.193 -0.184 -0.179 -0.177] | fit below 0.105 0.060:0.022/-0.055 0.075:-0.005/-0.038 0.090:-0.017/-0.028 | whole -0.517, of it below -0.250
+bendings 1 0: tree 0.0669 | R by time [ 0.258  0.175  0.111  0.062  0.012 -0.033 -0.071 -0.106 -0.135 -0.159 -0.178 -0.193 -0.203 -0.208 -0.21  -0.209 -0.206 -0.204] | fit below 0.105 0.060:0.258/0.196 0.075:0.175/0.148 0.090:0.111/0.102 | whole 0.255, of it below 0.566
+bendings 1 1: tree 0.0549 | R by time [-0.334 -0.305 -0.28  -0.26  -0.239 -0.221 -0.208 -0.199 -0.196 -0.198 -0.202 -0.206 -0.206 -0.202 -0.191 -0.178 -0.169 -0.166] | fit below 0.105 0.060:-0.334/-0.393 0.075:-0.305/-0.328 0.090:-0.280/-0.288 | whole -1.893, of it below -1.409
+row of the step in d, across its direction (the row itself is 0.2696 long): R [-0.799 -0.629 -0.495 -0.39  -0.284 -0.193 -0.124 -0.072 -0.042 -0.026 -0.019 -0.017 -0.015 -0.014 -0.011 -0.007 -0.004 -0.002] | whole -3.731, below -3.518, log 0.006
+row of the step in e, across its direction (the row itself is 0.2696 long): R [-0.423 -0.369 -0.316 -0.268 -0.215 -0.163 -0.12  -0.084 -0.061 -0.047 -0.04  -0.034 -0.028 -0.021 -0.011 -0.003 -0.001 -0.   ] | whole -2.648, below -2.436, log 0.009
+corner of d, bending 0: R [-0.052 -0.071 -0.072 -0.066 -0.056 -0.046 -0.04  -0.039 -0.044 -0.051 -0.058 -0.061 -0.057 -0.048 -0.031 -0.014 -0.002  0.   ] | whole -0.799, below -0.660
+corner of d, bending 1: R [0.028 0.046 0.052 0.05  0.046 0.04  0.037 0.038 0.045 0.055 0.063 0.066 0.061 0.049 0.03  0.013 0.002 0.   ] | whole 0.542, below 0.404
+corner of e, bending 0: R [0.395 0.384 0.364 0.342 0.314 0.286 0.259 0.233 0.209 0.188 0.166 0.141 0.113 0.086 0.054 0.026 0.005 0.   ] | whole 1.663, below 1.178
+corner of e, bending 1: R [-0.282 -0.328 -0.345 -0.347 -0.339 -0.323 -0.303 -0.278 -0.251 -0.225 -0.196 -0.163 -0.125 -0.087 -0.048 -0.018 -0.002  0.   ] | whole -1.123, below -0.586
+bendings, e less d, at the size of the curving: -7.40 times the table itself, and beside it [[0.115, 0.015], [0.866, -1.391]] (the table is [[0.153, 0.058], [0.067, 0.055]])
+law's numbers over 0.0 powers of ten. log rho over a strength over 4 pi:
+   all              middle   12.2, half of them between   12.0 and   12.4, nine in ten between   11.8 and   12.6
+   bendings         middle   12.4, half of them between   12.4 and   12.4, nine in ten between   12.4 and   12.4
+   row of the step  middle   -0.2, half of them between   -0.2 and   -0.2, nine in ten between   -0.2 and   -0.2
+   corners          middle   -0.0, half of them between   -0.2 and    0.2, nine in ten between   -0.4 and    0.4
+law's numbers over 0.5 powers of ten. log rho over a strength over 4 pi:
+   all              middle   12.2, half of them between   11.9 and   12.5, nine in ten between   11.0 and   13.3
+   bendings         middle   12.4, half of them between   12.4 and   12.5, nine in ten between   11.8 and   13.1
+   row of the step  middle   -0.2, half of them between   -0.3 and   -0.2, nine in ten between   -0.7 and    0.3
+   corners          middle    0.0, half of them between   -0.2 and    0.2, nine in ten between   -0.6 and    0.6
+law's numbers over 1.0 powers of ten. log rho over a strength over 4 pi:
+   all              middle   12.4, half of them between   12.0 and   12.8, nine in ten between   10.8 and   13.7
+   bendings         middle   12.5, half of them between   12.4 and   12.6, nine in ten between   11.9 and   13.2
+   row of the step  middle   -0.2, half of them between   -0.2 and   -0.0, nine in ten between   -0.6 and    0.3
+   corners          middle   -0.0, half of them between   -0.2 and    0.2, nine in ten between   -1.0 and    1.0
+check: bendings of e larger by one part: log rho -2.0000 (-2.0000 to -2.0000)
