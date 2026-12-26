@@ -1,0 +1,98 @@
+{"ring": "lr", "t": 3, "f": 1, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "llr", "t": 4, "f": 2, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "lrr", "t": 4, "f": 2, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "lllr", "t": 5, "f": 1, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "llrr", "t": 6, "f": 4, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "lrlr", "t": 7, "f": 1, "classes": 6, "separates": true, "own_mirror": 0, "families": [[2, 0], [2, 0], [2, 0]]}
+{"ring": "lrrr", "t": 5, "f": 1, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "llllr", "t": 6, "f": 2, "classes": 3, "separates": true, "own_mirror": 1, "families": [[3, 1]]}
+{"ring": "lllrr", "t": 8, "f": 2, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "llrlr", "t": 10, "f": 2, "classes": 5, "separates": true, "own_mirror": 1, "families": [[1, 1], [4, 0]]}
+{"ring": "llrrr", "t": 8, "f": 2, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "lrlrr", "t": 10, "f": 2, "classes": 5, "separates": true, "own_mirror": 1, "families": [[1, 1], [4, 0]]}
+{"ring": "lrrrr", "t": 6, "f": 2, "classes": 3, "separates": true, "own_mirror": 1, "families": [[3, 1]]}
+{"ring": "lllllr", "t": 7, "f": 1, "classes": 6, "separates": true, "own_mirror": 0, "families": [[6, 0]]}
+{"ring": "llllrr", "t": 10, "f": 4, "classes": 3, "separates": true, "own_mirror": 1, "families": [[3, 1]]}
+{"ring": "lllrlr", "t": 13, "f": 1, "classes": 12, "separates": true, "own_mirror": 0, "families": [[4, 0], [8, 0]]}
+{"ring": "lllrrr", "t": 11, "f": 1, "classes": 10, "separates": true, "own_mirror": 0, "families": [[2, 0], [8, 0]]}
+{"ring": "llrllr", "t": 14, "f": 4, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "llrlrr", "t": 15, "f": 1, "classes": 14, "separates": true, "own_mirror": 0, "families": [[14, 0]]}
+{"ring": "llrrlr", "t": 15, "f": 1, "classes": 14, "separates": true, "own_mirror": 0, "families": [[14, 0]]}
+{"ring": "llrrrr", "t": 10, "f": 4, "classes": 3, "separates": true, "own_mirror": 1, "families": [[3, 1]]}
+{"ring": "lrlrlr", "t": 18, "f": 4, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "lrlrrr", "t": 13, "f": 1, "classes": 12, "separates": true, "own_mirror": 0, "families": [[4, 0], [8, 0]]}
+{"ring": "lrrlrr", "t": 14, "f": 4, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "lrrrrr", "t": 7, "f": 1, "classes": 6, "separates": true, "own_mirror": 0, "families": [[6, 0]]}
+{"ring": "llllllr", "t": 8, "f": 2, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "lllllrr", "t": 12, "f": 2, "classes": 6, "separates": true, "own_mirror": 0, "families": [[6, 0]]}
+{"ring": "llllrlr", "t": 16, "f": 2, "classes": 8, "separates": true, "own_mirror": 0, "families": [[2, 0], [6, 0]]}
+{"ring": "llllrrr", "t": 14, "f": 2, "classes": 7, "separates": true, "own_mirror": 3, "families": [[1, 1], [6, 2]]}
+{"ring": "lllrllr", "t": 18, "f": 2, "classes": 9, "separates": true, "own_mirror": 3, "families": [[2, 2], [7, 1]]}
+{"ring": "lllrlrr", "t": 20, "f": 2, "classes": 10, "separates": true, "own_mirror": 0, "families": [[10, 0]]}
+{"ring": "lllrrlr", "t": 20, "f": 2, "classes": 10, "separates": true, "own_mirror": 0, "families": [[10, 0]]}
+{"ring": "lllrrrr", "t": 14, "f": 2, "classes": 7, "separates": true, "own_mirror": 3, "families": [[1, 1], [6, 2]]}
+{"ring": "llrllrr", "t": 22, "f": 2, "classes": 11, "separates": true, "own_mirror": 3, "families": [[2, 0], [3, 1], [6, 2]]}
+{"ring": "llrlrlr", "t": 26, "f": 2, "classes": 13, "separates": true, "own_mirror": 1, "families": [[2, 0], [4, 0], [7, 1]]}
+{"ring": "llrlrrr", "t": 20, "f": 2, "classes": 10, "separates": true, "own_mirror": 0, "families": [[10, 0]]}
+{"ring": "llrrlrr", "t": 22, "f": 2, "classes": 11, "separates": true, "own_mirror": 3, "families": [[2, 0], [3, 1], [6, 2]]}
+{"ring": "llrrrlr", "t": 20, "f": 2, "classes": 10, "separates": true, "own_mirror": 0, "families": [[10, 0]]}
+{"ring": "llrrrrr", "t": 12, "f": 2, "classes": 6, "separates": true, "own_mirror": 0, "families": [[6, 0]]}
+{"ring": "lrlrlrr", "t": 26, "f": 2, "classes": 13, "separates": true, "own_mirror": 1, "families": [[2, 0], [4, 0], [7, 1]]}
+{"ring": "lrlrrrr", "t": 16, "f": 2, "classes": 8, "separates": true, "own_mirror": 0, "families": [[2, 0], [6, 0]]}
+{"ring": "lrrlrrr", "t": 18, "f": 2, "classes": 9, "separates": true, "own_mirror": 3, "families": [[2, 2], [7, 1]]}
+{"ring": "lrrrrrr", "t": 8, "f": 2, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "lllllllr", "t": 9, "f": 1, "classes": 8, "separates": true, "own_mirror": 0, "families": [[8, 0]]}
+{"ring": "llllllrr", "t": 14, "f": 4, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "lllllrlr", "t": 19, "f": 1, "classes": 18, "separates": true, "own_mirror": 0, "families": [[6, 0], [12, 0]]}
+{"ring": "lllllrrr", "t": 17, "f": 1, "classes": 16, "separates": true, "own_mirror": 0, "families": [[4, 0], [12, 0]]}
+{"ring": "llllrllr", "t": 22, "f": 4, "classes": 6, "separates": true, "own_mirror": 2, "families": [[1, 1], [5, 1]]}
+{"ring": "llllrlrr", "t": 25, "f": 1, "classes": 24, "separates": true, "own_mirror": 0, "families": [[24, 0]]}
+{"ring": "llllrrlr", "t": 25, "f": 1, "classes": 24, "separates": true, "own_mirror": 0, "families": [[24, 0]]}
+{"ring": "llllrrrr", "t": 18, "f": 4, "classes": 4, "separates": true, "own_mirror": 2, "families": [[4, 2]]}
+{"ring": "lllrlllr", "t": 23, "f": 1, "classes": 22, "separates": true, "own_mirror": 0, "families": [[4, 0], [4, 0], [4, 0], [10, 0]]}
+{"ring": "lllrllrr", "t": 29, "f": 1, "classes": 28, "separates": true, "own_mirror": 0, "families": [[28, 0]]}
+{"ring": "lllrlrlr", "t": 34, "f": 4, "classes": 9, "separates": true, "own_mirror": 1, "families": [[2, 0], [7, 1]]}
+{"ring": "lllrlrrr", "t": 27, "f": 1, "classes": 26, "separates": true, "own_mirror": 0, "families": [[26, 0]]}
+{"ring": "lllrrllr", "t": 29, "f": 1, "classes": 28, "separates": true, "own_mirror": 0, "families": [[28, 0]]}
+{"ring": "lllrrlrr", "t": 30, "f": 4, "classes": 8, "separates": true, "own_mirror": 2, "families": [[2, 0], [6, 2]]}
+{"ring": "lllrrrlr", "t": 27, "f": 1, "classes": 26, "separates": true, "own_mirror": 0, "families": [[26, 0]]}
+{"ring": "lllrrrrr", "t": 17, "f": 1, "classes": 16, "separates": true, "own_mirror": 0, "families": [[4, 0], [12, 0]]}
+{"ring": "llrllrlr", "t": 37, "f": 1, "classes": 36, "separates": true, "own_mirror": 0, "families": [[24, 0], [12, 0]]}
+{"ring": "llrllrrr", "t": 30, "f": 4, "classes": 8, "separates": true, "own_mirror": 2, "families": [[2, 0], [6, 2]]}
+{"ring": "llrlrlrr", "t": 39, "f": 1, "classes": 38, "separates": true, "own_mirror": 0, "families": [[38, 0]]}
+{"ring": "llrlrrlr", "t": 38, "f": 4, "classes": 10, "separates": true, "own_mirror": 0, "families": [[2, 0], [2, 0], [6, 0]]}
+{"ring": "llrlrrrr", "t": 25, "f": 1, "classes": 24, "separates": true, "own_mirror": 0, "families": [[24, 0]]}
+{"ring": "llrrllrr", "t": 34, "f": 4, "classes": 8, "separates": true, "own_mirror": 2, "families": [[1, 1], [1, 1], [2, 0], [2, 0], [2, 0]]}
+{"ring": "llrrlrlr", "t": 39, "f": 1, "classes": 38, "separates": true, "own_mirror": 0, "families": [[38, 0]]}
+{"ring": "llrrlrrr", "t": 29, "f": 1, "classes": 28, "separates": true, "own_mirror": 0, "families": [[28, 0]]}
+{"ring": "llrrrlrr", "t": 29, "f": 1, "classes": 28, "separates": true, "own_mirror": 0, "families": [[28, 0]]}
+{"ring": "llrrrrlr", "t": 25, "f": 1, "classes": 24, "separates": true, "own_mirror": 0, "families": [[24, 0]]}
+{"ring": "llrrrrrr", "t": 14, "f": 4, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "lrlrlrlr", "t": 47, "f": 1, "classes": 46, "separates": true, "own_mirror": 0, "families": [[2, 0], [2, 0], [10, 0], [10, 0], [10, 0], [10, 0], [2, 0]]}
+{"ring": "lrlrlrrr", "t": 34, "f": 4, "classes": 9, "separates": true, "own_mirror": 1, "families": [[2, 0], [7, 1]]}
+{"ring": "lrlrrlrr", "t": 37, "f": 1, "classes": 36, "separates": true, "own_mirror": 0, "families": [[24, 0], [12, 0]]}
+{"ring": "lrlrrrrr", "t": 19, "f": 1, "classes": 18, "separates": true, "own_mirror": 0, "families": [[6, 0], [12, 0]]}
+{"ring": "lrrlrrrr", "t": 22, "f": 4, "classes": 6, "separates": true, "own_mirror": 2, "families": [[1, 1], [5, 1]]}
+{"ring": "lrrrlrrr", "t": 23, "f": 1, "classes": 22, "separates": true, "own_mirror": 0, "families": [[4, 0], [4, 0], [4, 0], [10, 0]]}
+{"ring": "lrrrrrrr", "t": 9, "f": 1, "classes": 8, "separates": true, "own_mirror": 0, "families": [[8, 0]]}
+{"ring": "lllp", "t": 3, "f": 1, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "llrlp", "t": 6, "f": 2, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "lllllp", "t": 5, "f": 1, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "llrllp", "t": 9, "f": 1, "classes": 8, "separates": true, "own_mirror": 0, "families": [[4, 0], [4, 0]]}
+{"ring": "lrlrlp", "t": 11, "f": 1, "classes": 10, "separates": true, "own_mirror": 0, "families": [[10, 0]]}
+{"ring": "llllllp", "t": 6, "f": 2, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "llllrlp", "t": 10, "f": 2, "classes": 4, "separates": true, "own_mirror": 0, "families": [[4, 0]]}
+{"ring": "lllrllp", "t": 12, "f": 2, "classes": 4, "separates": true, "own_mirror": 2, "families": [[1, 1], [3, 1]]}
+{"ring": "lllrrlp", "t": 12, "f": 2, "classes": 4, "separates": true, "own_mirror": 2, "families": [[1, 1], [3, 1]]}
+{"ring": "llrlrlp", "t": 16, "f": 2, "classes": 4, "separates": true, "own_mirror": 0, "families": [[2, 0], [2, 0]]}
+{"ring": "llrrllp", "t": 14, "f": 2, "classes": 6, "separates": true, "own_mirror": 0, "families": [[6, 0]]}
+{"ring": "lllllllp", "t": 7, "f": 1, "classes": 6, "separates": true, "own_mirror": 0, "families": [[6, 0]]}
+{"ring": "lllllrlp", "t": 12, "f": 4, "classes": 2, "separates": true, "own_mirror": 0, "families": [[2, 0]]}
+{"ring": "llllrllp", "t": 15, "f": 1, "classes": 14, "separates": true, "own_mirror": 0, "families": [[6, 0], [8, 0]]}
+{"ring": "llllrrlp", "t": 15, "f": 1, "classes": 14, "separates": true, "own_mirror": 0, "families": [[8, 0], [6, 0]]}
+{"ring": "lllrlllp", "t": 16, "f": 4, "classes": 2, "separates": true, "own_mirror": 2, "families": [[1, 1], [1, 1]]}
+{"ring": "lllrlrlp", "t": 21, "f": 1, "classes": 20, "separates": true, "own_mirror": 0, "families": [[20, 0]]}
+{"ring": "lllrrllp", "t": 19, "f": 1, "classes": 18, "separates": true, "own_mirror": 0, "families": [[18, 0]]}
+{"ring": "llrllrlp", "t": 23, "f": 1, "classes": 22, "separates": true, "own_mirror": 0, "families": [[22, 0]]}
+{"ring": "llrlrllp", "t": 24, "f": 4, "classes": 4, "separates": true, "own_mirror": 2, "families": [[1, 1], [1, 1], [2, 0]]}
+{"ring": "lrlrlrlp", "t": 29, "f": 1, "classes": 28, "separates": true, "own_mirror": 0, "families": [[28, 0]]}
