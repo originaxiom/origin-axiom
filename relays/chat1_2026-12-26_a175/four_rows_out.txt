@@ -1,0 +1,1 @@
+fours made, up to 70 letters: 1589 ; all six pairs show at once, after (all - 4)/3: True

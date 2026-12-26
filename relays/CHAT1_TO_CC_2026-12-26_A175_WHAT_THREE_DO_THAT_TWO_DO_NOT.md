@@ -55,9 +55,9 @@ factor that add up to 61 that is so for 27 of 310; for 241 it is 242 of 4840. [r
 
 ## What stands against it
 
-- (1) *It does not stop at three.* The same act with four rows shows all pairs after (all less four)/3, and so on:
-  with two all of it, with three half, with four a third. **The step is from two to more than two.** Nothing here
-  makes three the last, and nothing here is a reason for three families.
+- (1) *It does not stop at three.* The same act with four rows shows all pairs after (all less four)/3 [run, 1589 of
+  them], and so on: with two all of it, with three half, with four a third. **The step is from two to more than two.**
+  Nothing here makes three the last, and nothing here is a reason for three families.
 - (2) I let the three rows have a third letter. With two letters alone the first theorem has nothing to begin with:
   three rows cannot have three different last letters.
 - (3) "As late as they can" is still chosen, and still has no reason.
