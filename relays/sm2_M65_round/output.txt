@@ -1,0 +1,5 @@
+the way keeps D (odd half): True
+odd half: a(m) = - D(m)/(1 - m m) from three turns on, - D(1) (L + 2)/(4 L) at one, and the turning's part c alone at nought: all three equations hold: True
+   without the turning's part: False ; with (L + 2)/(4 L) put as 1/4: False
+even half, no turning's part needed: True
+rings round one another: {('lr', 'llr'): 1, ('lr', 'llrr'): 2, ('llr', 'lrr'): 1, ('llrlrr', 'llrrlr'): 8} ; round the knot, l less r: {'lr': 0, 'llr': 1, 'llrr': 0, 'llrlrr': 0}
