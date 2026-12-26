@@ -1,0 +1,7 @@
+signs kept 0; waves of the one hand and the other: the label comes back only after three runs; 31 runs, the first F, FLL, FLLLL, FFLFL
+signs kept 1; waves of the one hand and the other: (1, 0); 22 runs, the first FL, FLLL, FFFL, FLLLLL
+signs kept 1; waves of the one hand and the other: (2, 1); 3 runs, the first FFFFFL, FFFFLLFL, FFFFLFLL
+signs kept 3; waves of the one hand and the other: (3, 0); 16 runs, the first FFF, FFFLL, FFFLLLL, FFLLFLL
+on every run where the label comes back, the net number of families is the number of kept signs: True 
+runs that keep all three: 16 of 72 ; F F F among them: True
+ALL: True

@@ -6,6 +6,8 @@
 
 Expectation first (EXPECT_DOES_IT_HEAR.md, 69b5ac750, public before the run). `does_it_hear.py` exits 1 under `--control`, which puts the label's own turning in the place of the bending. The test in the third paragraph of "The reason for a yes" came after the first run.
 
+> **Added on 2026-12-26, WHEN_IS_IT_NO.md:** there is a cheaper no than the one named here, that the label is one of the three signs of two records; and a label with a turning of its own is deaf on three ticks only: on a curved history its force has a strength at rest, and the law hears it through that.
+
 ## The question put otherwise
 
 "The law does not hear it" means: one may turn the label alone, everywhere alike, and nothing changes. For that the turn has to go with every turning that the history does on the way round.
