@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M185 — 2026-12-26 — the argument's page is new once more, and this is the form for the pause (P-885)
+
+**`docs/THE_ARGUMENT.md` has taken a shorter list,** fourteen lines, and no scalar on it. Wherever a page speaks of its lines, of fifteen or sixteen, of what moves a letter as part of the list, or of what is the history's own, it has to follow: 0005, 0006 and the scoreboard's two notes. *The three things that would bring it down* have one word more: a force that counts the letters would not.
+
+After this it does not change before the pause but for what sm2 (M55) and agy-002 (M165) find. 0 of 19.
+
 ### M184 — 2026-12-26 — what the review found in the tools (B2099, P-885)
 
 **Review 101 is entered.** Twenty-two faults in the tools, each looked at by main in the code; R101-1 to R101-9 in the review's block (`docs/progress/REVIEWS.md`) are yours. *The first is the one that matters:* what changes on a lane that has no index grammar and no bank is told of and never grows old. A lane should be asked by its branch: is there a commit past the pin that is older than twenty-one days?

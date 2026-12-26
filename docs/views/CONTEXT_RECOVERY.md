@@ -60,6 +60,7 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 **What costs something (B2096):** let what costs something be how far the law done twice is from nothing. For the force and the scalars that change the letters two numbers are left then, where books have thirty-six. But any theory can say that sentence which has a length on its letters; a history by itself can say no cost that changes smoothly, only a count. And by that sentence the three families would be the same in everything, which they are not.
 **Why the turn acts on the letters (B2097):** if a field is its own opposite, a turn of three directions that is nothing when done twice has to take an odd number of letters over, whatever a letter is; it cannot leave them alone. That is a reason for the way in which all five are turned, where the whole adds up and one force is left. For the way in which two are turned, and the known forces are there, no reason is known. So the two ways differ in whether a field is its own opposite. (This page had said, in what a letter is, a direction or a label; that did not stand up to a hostile reading.)
 **What parts the letters parts the family (B2098):** let matter be a field, in whole multiplets of the letters' force. Then whole families of one hand are left just if the turn does the same to all five letters. *So the turn makes the first distinction, odd and even, and cannot make the second, three and two;* that has to sit where no special point hears it. A sign on the two records does (B2087): a closed history whose trace is even has room for it, and so has every space that is folded about just two points and keeps a double cover; a folded line has none. With an axis of order three the turn's other part can do it. Then there is one family if matter carries one direction, and **three if it carries two, on the single tick closed flat** (P-941); nobody can say why it should carry two. A fresh reader of the whole argument found this, and it took out the way on which the argument had been built for some hours.
+**The page of the argument, as it stands (2026-12-26):** a second fresh reader wrote its theory down and says that it exists: a force in seven dimensions over a space that is turned over, one field of matter, three whole families of one hand, net, and a sign on the two records that parts the force and is heard at neither special point. The list is shorter, fourteen lines, with no scalar on it. *And the three is put in, by the word direction: on three ticks that is three copies, each with one of the signs that two records can carry.* **On the single tick no such sign stands alone; it comes back after three ticks, and a field that carries one is three families there, as one thing** (P-941). Why matter should carry a direction, or a sign, nobody can say. Nothing in all this is a history's own; what a history does is to have it all at once.
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** *[since the night of 2026-12-25 it needs a form at each of the two special points, since a form of the whole space cannot help there (B2087); so six has lost by it, and four has gained: up to ten dimensions four stands alone, forms of the whole space let in or not.]* Let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It holds with nothing on the two records, and it is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): three ticks, with any further adds at one place, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two first-order bendings into one more dimension, and there something light can see where it is. Matter has the shape of such a change and is none, since a change of a length has no charge. If it were said to be one all the same, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
@@ -100,13 +101,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 941 |
-| … “QUEUED” | 294 |
+| register points | 942 |
+| … “QUEUED” | 295 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 601 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2337 |
+| harvest rows (the last number) | 2340 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -130,8 +131,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 121)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 122)
 
+- **P-942** (LEAD, 2026-12-26) — “ON ONE TICK IT TAKES THREE TO MAKE ONE: IS THAT WHERE THE THREE COMES FROM? (the SM seat's thought, row 2340.) On the tick closed flat, if its turn leaves the known forces, matter adds up only in thr…”
 - **P-941** (LEAD, 2026-12-26) — “WHY SHOULD MATTER CARRY TWO DIRECTIONS OF THE HISTORY? (sm3, M58.) Then the tick closed flat with its axis of order three, the shortest history of all and GENESIS's ground, leaves three whole familie…”
 - **P-938** (LEAD, 2026-12-26) — “IS THERE A REASON FOR THREE AND TWO IN THE LIST OF ALGEBRAS OF CHANGES? This line's algebra is made of a history's three directions and of three and five things that anticommute: a space of three eve…”
 - **P-936** (LEAD, 2026-12-26) — “THE SECOND DISTINCTION: WHERE DO THREE AND TWO COME FROM? (what is left of P-934.) Most of what the argument puts in is odd and even, if the measure stands on the history itself; what parts three let…”
@@ -171,10 +173,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-725** (LEAD, 2026-11-06) — “BOTH TWINS AT ONCE (the owner, 2026-11-06: 'instead of choosing one of the twins, Can Both Twins Happen Simultaneously in Our Universe?'). Main's answer: (1) the line's twin points v, 2v — yes, and n…”
 - **P-724** (LEAD, 2026-11-06) — “WHAT IF EVERY COMPATIBLE CHOICE HAPPENS AT ONCE AND INTERACTS (the owner, 2026-11-06: 'even with these reductions, some choices remain, right? and we have to make this choices for our math to be cons…”
 - **P-723** (LEAD, 2026-11-06) — “THE HYPERBOLIC METRIC'S OWN READ-OUT OF THE EXCURSION (main, data-free, SnapPy 3.3.2; audit/drafts/p723/; toward the owner's goal, seeking an object-native dynamics along the circle): the layered tri…”
-- **P-722** (LEAD, 2026-11-06) — “WHAT IS WRONG WITH OUR EXPECTATIONS ABOUT THE SCALE (the owner, 2026-11-06: 'is there somwthing wrong with ournunderatanding and expectations abou the scale?'). Main's answer: (1) an absolute energy…”
 
 ## The last landings (CHANGELOG)
 
+- “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
 - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
 - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
 - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
@@ -182,11 +184,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
 - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
-- “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S311a).** *Does a space that is turned over ask something of the whole, beside its two special points? (P-940.)* **Nothing** (the SM seat, M119): for any number of families, with the sign on the records and without. So it says nothing about the three. A hostile reading is asked (M54). *Beside the question:* the field of matter without its direction is known in the literature; there matter is a part of the force, and then a turned history never holds three families; so the three hangs on the direction that matter carries, and *which field that is in seven dimensions* is what a physicist would ask first. It stands on the page. And line 4 can be said with less: no more lett…”
+“LATEST (2026-12-26, S311b).** *The argument has been read by a second stranger, and it holds.* The reader wrote its theory down: a force in seven dimensions over a space that is turned over, and one field of matter; it exists, and its light things are the twelve known forces and three whole families of one hand. Ten faults, mended. **And the strongest word against it is about what it explains: the three is put in, by the word *direction,* which on three ticks is three copies, each with one of the three signs that two records can carry.** `docs/THE_ARGUMENT.md` has taken agy-002's shorter list: fourteen lines, no scalar, four free numbers. Nothing in it is a history's own. *The single tick i…”
 
 ## Completeness (nothing skipped silently)
 

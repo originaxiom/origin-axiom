@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1796** |
-| words of findings prose | **1,729,898** |
+| words of findings prose | **1,730,707** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1796** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2099`** (1427 words, 0 locks)  
+**PROVED — `B2099`** (1699 words, 0 locks)  
 “REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE ARGUMENT WHOLE AND NO PLANTED FAULT, FOUND THAT THE WAY IT HAD TAKEN HAS NO FIELD BEHIND IT (B2098): cold readers of the window 90764171f..12339a4ec; most of main's own faults are titles and verdict lines that a later note on the same page had overtaken, or a condition left out; three seats had asked of that way whether it is right, what it costs and what of it is the history's own, and none whether there is such a thing. 0 of 19.”  
 `B2099_review_101_entered_sixteen_of_seventeen_planted_faults_caught_and_a_sixth_reader_who_was_given_the_argument_whole_and_no_planted_fault_took_the_middle_out_of_it/FINDINGS.md`
 

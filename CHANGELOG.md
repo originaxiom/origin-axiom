@@ -1,5 +1,14 @@
 # Changelog
 
+## S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)
+
+- **`docs/THE_ARGUMENT.md`** has taken agy-002's shorter list: fourteen lines, no scalar, four free numbers. A second fresh reader has written its theory down, says that it exists, and has found ten faults, all mended. *Its strongest word: the three is put in, by the word direction.*
+- **The single tick** (sm3, M59, row 2338; B2098, section 4): a sign on its records comes back after three ticks, so that one field with a direction and a sign is three whole families there.
+- P-940 has a second answer by another road, the same (sm2, M54, row 2339).
+- B2085: a count of the letters, taken from the middle, has no anomaly. B2099: the second reading. One entry in the ledger of errors.
+- **A condition that asks for a multiple of three** (the SM seat's thought, row 2340; main again): on the single tick closed flat, if its turn leaves the known forces, matter adds up only in threes. P-919 has its example; P-942, new.
+- Notes M60 (sm3, hostile), M168 (the web seat), M55 (sm2, hostile), M165 (agy-002, strict), M139 (agy-exp, blind), M185 (the builder). Rows 2338 to 2340. Pins moved.
+
 ## S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)
 
 - **P-940 is answered: nothing** (the SM seat, M119, row 2337), for any number of families, with the sign on the records and without. A hostile reading is asked of sm2 (M54).

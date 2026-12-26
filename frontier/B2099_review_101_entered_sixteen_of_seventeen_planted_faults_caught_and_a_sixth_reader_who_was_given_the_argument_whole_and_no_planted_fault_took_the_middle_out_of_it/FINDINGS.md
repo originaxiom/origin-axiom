@@ -64,6 +64,12 @@ Its other findings, each checked: *exactly one number of dimensions* counted num
 - **A note that changes a page changes its title.** Six of the arcs carried their first title over a text that had moved on. The title is what other pages quote.
 - *The reader of the code went through 39 files in three minutes* and passed a limit that was wrong by one. What it found besides is real. Code is read twice next time, by two who do not know of each other.
 
+## The page written again, and read again by a stranger
+
+*The same morning, at 07:12, after sm2 and sm3 had attacked it and it had been shortened.* A second session that had seen nothing of it had the page and its arcs, and the same sentence. **It wrote the theory down and says that it exists,** with 12 vectors, no scalar, three families and nothing beside on three ticks, and every heavy wave with both hands. **It did not break it. Its strongest objection is one to what the page explains:** *on three ticks the direction that matter carries is nothing but three copies, each with one of the signs that two records can carry, and the whole spectrum is that of three plain copies; so the three is put in, a trade and not an explanation.*
+
+Ten faults, all mended in the page (S311b): odd numbers of dimensions were not shut out, where nothing has a hand and nothing an anomaly; *nothing has a mirror image* holds net, and not on every history; that an odd number of letters is turned needs four to divide the dimensions; two lines were four; that the force does not count the letters is put in, since that count, taken from the middle, has no anomaly; the reason against moving a wide direction does not hold as it was said; and four sentences had said too much. *Nothing in it is a history's own:* the number of points that a turn leaves is two less twice its trace on the ways round, so that every space in which these can be undone has two.
+
 ## Not claimed
 
 That the rest of the window is free of faults.

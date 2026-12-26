@@ -23111,3 +23111,19 @@ Somebody has looked. *Nothing is wrong with the whole.* You can give matter a we
 And they told us what the first stranger will say. *You gave matter a direction in a space with three directions. So it comes in threes. What did you expect?* It is a good sentence. We have put it on the page, under what is weak.
 
 0 of 19.
+
+## 2026-12-26 — A label with three values (S311b)
+
+A second stranger had the page. This one sat down first and wrote out what kind of thing we are talking about, with all its parts, and then went looking for what is wrong with it. *It is a thing that can be.* That is new. In the morning it was not.
+
+Ten sentences had said too much, or too little, and they are mended. And then came the word that stays. **You say that you have three families and that you have put in no number. You have put in a word instead, and the word has three values.**
+
+It is true. We had been glad for a day that the three had left the list. It had changed its clothes.
+
+*But look what it wears.* On the short history of three ticks the word means: three copies, and each of them carries one of the three marks that two records can carry. On the first, on the second, on both. And on the single tick, the shortest history of all, no mark can stand by itself. The tick takes the first into the second and the second into both. It comes back after three. There the three are one thing.
+
+Nobody can say why matter should carry a mark. But it is a question about two records now, and not about a number.
+
+We are nearly there. Two more go over the page. Then we sit down.
+
+0 of 19.

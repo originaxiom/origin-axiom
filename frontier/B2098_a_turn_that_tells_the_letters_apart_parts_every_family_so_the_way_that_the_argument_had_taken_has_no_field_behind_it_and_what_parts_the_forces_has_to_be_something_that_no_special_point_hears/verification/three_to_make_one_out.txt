@@ -1,0 +1,4 @@
+ways that leave three alike and two alike: 60 ; what stands of a plain field of the three kinds: ["[['L', 'e', 'n'], ['Q'], ['d', 'u']]", "[['L', 'e', 'n'], ['d', 'u'], ['Q']]", "[['Q', 'd', 'n'], ['L', 'u'], ['e']]", "[['Q', 'd', 'n'], ['e'], ['L', 'u']]", "[['n', 'u'], ['L', 'Q'], ['d', 'e']]", "[['n', 'u'], ['d', 'e'], ['L', 'Q']]"]
+the sums vanish for (n0, n1, n2) on a line, and it is (1, 1, 1), for 60 of them
+the other ways, by how many letters are alike: (rank of the conditions, (1, 1, 1) allowed): {(5,): [(0, True), (1, True)], (4, 1): [(1, True), (2, True)], (3, 1, 1): [(2, True)], (2, 2, 1): [(2, True)]}
+two letters from two kinds, by thirds 2a, a + b, 2b: all different just if a and b differ: True

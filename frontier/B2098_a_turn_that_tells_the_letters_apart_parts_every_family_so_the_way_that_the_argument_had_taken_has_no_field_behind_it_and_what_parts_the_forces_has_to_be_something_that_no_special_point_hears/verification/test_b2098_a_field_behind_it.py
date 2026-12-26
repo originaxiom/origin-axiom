@@ -4,7 +4,7 @@ from collections import Counter
 import pytest
 HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); PAGE = (HERE.parent/'FINDINGS.md').read_text(encoding='utf-8')
 import a_field_behind_it as f, with_the_sign as w
-@pytest.mark.parametrize('name', ['a_field_behind_it', 'with_the_sign', 'what_is_carried'])
+@pytest.mark.parametrize('name', ['a_field_behind_it', 'with_the_sign', 'what_is_carried', 'the_tick_and_its_signs', 'three_to_make_one'])
 def test_the_programs(name):
     r = subprocess.run([sys.executable, '-B', str(HERE/(name + '.py'))], capture_output=True, text=True, timeout=600); assert r.returncode == 0 and r.stdout == (HERE/(name + '_out.txt')).read_text(encoding='utf-8')
 def test_when_all_that_is_left_is_odd():
@@ -40,3 +40,12 @@ def test_what_sm3_has_shown():
     total = lambda what, k, t, axis: sum(c.waves(what, k, t, axis)); assert [total(x, 0, 0, False) for x in c.CARRIED] == [1, 3, 9, 6, 3] and all([total(x, k, t, True) for t in range(3)] == [n]*3 for x, n in (('one direction', 1), ('two directions', 3), ('two without order', 2), ('an area', 1)) for k in (0, 1))
     assert all(len({p % 2 for p, n in enumerate(c.waves('two directions', k, t, True)) if n}) == 1 for k in (0, 1) for t in range(3)) and [c.signs(x)[0] for x in ('the box', 'the box with one screw', 'three ticks')] == [8, 4, 2]
     assert all(n % 2 == 0 for x in ('the box', 'the box with one screw', 'three ticks') for n in c.signs(x)[1]) and sorted(c.signs('three ticks')[1]) == [0]*4 and sorted(c.signs('the box')[1]) == [0] + [4]*7
+def test_the_tick_takes_the_three_signs_in_a_ring():
+    """and every run with an odd trace does; a direction and a sign are there three times on the tick closed flat; the thirds on the three letters leave two doublets and no coloured triple"""
+    import the_tick_and_its_signs as k; assert k.on_signs(k.run('LP')) == (3,) and k.on_signs(k.run('LP'*3)) == (1, 1, 1) and k.on_signs(k.run('LLP')) == (1, 2)
+    assert [k.waves(k.signs, 0, t) for t in range(3)] == [(0, 3)]*3 and [k.waves(k.signs, 1, t) for t in range(3)] == [(3, 0)]*3 and [k.waves(k.one, 0, t) for t in range(3)] == [(0, 1)]*3
+    assert k.letters((1, 1, 1, 3, 3)) == (45, {'doublets': 2, 'triples': 0, 'with the colour of a quark': 0})
+def test_on_the_tick_it_takes_three():
+    """the three kinds of a plain field: together a family for each of the sixty ways, and the conditions have rank two"""
+    import three_to_make_one as m; ways = [w for w in itertools.product(range(3), repeat=5) if sorted(w.count(v) for v in set(w)) == [2, 3]]; assert len(ways) == 60 and all(m.conditions(w) == (2, True) for w in ways)
+    assert m.names((1, 1, 1, 0, 0)) == [['L', 'e', 'n'], ['d', 'u'], ['Q']] and all(sorted(s for j in range(3) for s in m.stands(w, j)) == sorted(s for k in (0, 2, 4) for s in itertools.combinations(range(5), k)) for w in ways[:9])

@@ -1,0 +1,9 @@
+1. the tick on the three signs of two records: rings of (3,) ; three ticks: (1, 1, 1) ; runs of up to seven moves, by the parity of the trace: {1: {(3,): 12}, 0: {(1, 2): 22, (1, 1, 1): 2}}
+2. the tick closed flat, matter with a direction: waves (even degrees, odd degrees) for an even and an odd number of letters, by thirds
+   no sign                    [(0, 1), (0, 1), (0, 1)] [(1, 0), (1, 0), (1, 0)]
+   the three signs in a ring  [(0, 3), (0, 3), (0, 3)] [(3, 0), (3, 0), (3, 0)]
+3. three ticks, no axis, one sign alone: (0, 3) (3, 0) ; no sign: (0, 3)
+4. phases that three ticks keep, by their order: how many, and in how many rings of the tick: {2: (3, 1), 3: (0, 0), 4: (3, 1), 5: (0, 0), 7: (0, 0), 8: (3, 1)}
+5. the third sits on the three letters alone  (45, {'doublets': 2, 'triples': 0, 'with the colour of a quark': 0})
+5. the third sits on the two alone            (48, {'doublets': 0, 'triples': 2, 'with the colour of a quark': 33})
+5. the third sits on both, unlike             (42, {'doublets': 0, 'triples': 0, 'with the colour of a quark': 27})
