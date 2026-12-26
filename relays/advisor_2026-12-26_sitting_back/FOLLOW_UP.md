@@ -1,12 +1,12 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311n. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311o. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
 | row | the lead | the first step that is left | who has it now |
 |---|---|---|---|
-| P-936 | no letter left alone, a line for *two and not four;* and that three alike and one alone comes out either way | a hostile reading of both | nobody yet |
+| P-936 | no letter left alone, a line for *two and not four;* and that three alike and one alone comes out either way. *Cost is no reason for it* (B2113) | a hostile reading of both | nobody yet |
 | P-943 | worlds that are not ours: the fit speaks neither for nor against | half B, with readers who do not know the page | nobody yet |
 | P-944 | what gives mass, and what mixes the families: a long way on today, by the SM seat and sm3 | as its row has it | the SM seat, sm3 |
 | P-945 | what a history does while it goes on | *line 10 of the argument has two readings, and they are two worlds* (row 2394): not attacked yet | nobody yet |
@@ -19,8 +19,8 @@
 | P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
 | P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
-| P-966 | which parting is the cheapest: does what it costs say *two and not four?* | blind | sm3 (M70) |
-| P-967 | why should a crowd count more what a history makes? (time with the shape) | a hostile reading of the SM seat's page | sm2 (M66), the SM seat |
+| P-967 | why should a surface ask a history's crowd besides its own? (what is left of time with the shape; *it must not be called time,* sm2) | the SM seat goes on | the SM seat |
+| P-968 | for which things, and in how many directions, can a size be how often one is met? | blind | the web seat (M177) |
 
 ## Answered
 
@@ -43,3 +43,4 @@
 - *What a crowd does to what can be bent* (P-963, B2111): it breaks it.
 - *Do the lengths of three ticks come to rest* (P-964): no. What gives the hand takes the rest away; not attacked yet.
 - *On a curved history: what holds the size* (P-965, sm3, row 2415): a law of lengths with one constant can, and the four dimensions are then curved as strongly as the history itself.
+- *Which parting is the cheapest* (P-966, B2113): never three and two; the whole force, or four letters and one.
