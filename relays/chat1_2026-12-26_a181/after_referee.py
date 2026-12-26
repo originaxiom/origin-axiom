@@ -33,7 +33,7 @@ def triple(ws):
     return [round(abs(x)**2, 3) for x in t], round((t[0]*t[1]*t[2]).real, 4)
 for ws in (('', 'lr', 'rl'), ('', 'lr', 'llrl')): print("three parts", ws, "chances, sign-free product of the shares", *triple(ws))
 P = np.eye(3); M = np.array((turn('l')+turn('r'))/2); e = []
-for n in range(61): e.append(((1+np.trace(P@P.T))/4-.25)*2.0**n); P = P@M
+for n in range(61): e.append(np.trace(P@P.T)/4*2.0**n); P = P@M
 print("walk: (chance - 1/4) times 2^n, least and greatest for n = 10..60:", round(min(e[10:]), 4), round(max(e[10:]), 4))
 print("on the records: half the trace of l r", np.trace(MAT['l']@MAT['r'])/2, " l against r", np.trace(np.linalg.inv(MAT['l'])@MAT['r'])/2, " length of lr", round(2*np.arccosh(1.5), 4))
 g = lambda L, th: abs(np.cosh((L+1j*th)/2))**2-(np.cosh(L)+np.cos(th))/2

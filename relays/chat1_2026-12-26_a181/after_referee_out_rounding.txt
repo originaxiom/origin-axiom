@@ -1,0 +1,12 @@
+lpl and lrp are one history: True chances 0.5 0.5
+the tick 0.25  three ticks 1.0  lrp (L F) 0.5
+odd rings of up to eight adds, by chance: Counter({0.5: 14, 0.0: 14, 0.25: 12, 1.0: 2})
+even rings of up to eight letters, by chance: Counter({0.25: 34, 0.0: 26, 0.5: 12, 1.0: 5})
+the same question put to both, opposite answers in the mean over the three axes, by turn: {1.0: 1.0, 0.5: 0.6667, 0.25: 0.5, 0.0: 0.3333}
+order: one does lr, the other rl: 0.25
+three parts ('', 'lr', 'rl') chances, sign-free product of the shares [np.float64(0.25), np.float64(0.25), np.float64(0.25)] 0.125
+three parts ('', 'lr', 'llrl') chances, sign-free product of the shares [np.float64(0.25), np.float64(0.25), np.float64(0.25)] -0.125
+walk: (chance - 1/4) times 2^n, least and greatest for n = 10..60: 0.0 1.0
+on the records: half the trace of l r 1.5  l against r 0.5  length of lr 1.9248
+|cosh((L+i t)/2)|^2 = (cosh L + cos t)/2, worst error: True
+tr ABC - tr ACB = -det(1, A, B, C): True
