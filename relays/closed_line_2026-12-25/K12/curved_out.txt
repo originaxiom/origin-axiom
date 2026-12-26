@@ -1,0 +1,14 @@
+LFLFLF  volume 5.3335, 1816 closed paths up to 5.2; constant functions: 1.040 1.008 0.991
+   a sign that the run keeps: E of the forms -0.0833 (of it the end -0.0005, falling by 4.7); of the rest 0.1854 (0.0071, 2.1); with a direction 0.1021
+LFLFLF  volume 5.3335, 6041 closed paths up to 5.9; constant functions: 1.040 1.010 1.000
+   a sign that the run keeps: E of the forms -0.0837 (of it the end -0.0007, falling by 3.6); of the rest 0.1851 (0.0068, 2.2); with a direction 0.1014
+FFFFFL  volume 6.0896, 4216 closed paths up to 5.7; constant functions: 1.084 1.031 1.008
+   a sign that the run keeps: E of the forms -0.2091 (of it the end -0.0072, falling by 1.9); of the rest 0.2319 (0.0351, 0.7); with a direction 0.0229
+FLFLFLLL  volume 6.7099, 3057 closed paths up to 5.5; constant functions: 1.170 1.080 1.034
+   a sign that the run keeps: E of the forms -0.5538 (of it the end -0.0209, falling by 1.4); of the rest -0.0732 (0.0063, 1.3); with a direction -0.6270
+FFFFFLLL  volume 6.8572, 1271 closed paths up to 5.0; constant functions: 1.217 1.106 1.041
+   a sign that the run keeps: E of the forms -0.7228 (of it the end -0.0318, falling by 1.2); of the rest -0.3491 (0.0064, 0.6); with a direction -1.0719
+FLFLLFLL  volume 7.5177, 2522 closed paths up to 5.4; constant functions: 1.147 1.059 1.018
+   a sign that the run keeps: E of the forms -0.4595 (of it the end -0.0181, falling by 1.6); of the rest nan (nan, 0.4); with a direction nan
+FFFFLFL  volume 8.2609, 1747 closed paths up to 5.2; constant functions: 1.184 1.079 1.025
+   a sign that the run keeps: E of the forms -0.1830 (of it the end -0.0073, falling by 1.8); of the rest 0.2525 (0.0171, 1.6); with a direction 0.0696

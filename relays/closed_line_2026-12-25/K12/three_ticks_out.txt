@@ -1,0 +1,11 @@
+motions that hear the sign: 4 of 8 kinds; matter on every one of them, as forms and with a direction: [0]
+goes to 11/3: 3.666667
+equal edges: the three strengths meet at 4.3604 over the edge, that is 0.6940 times (2 pi over the edge)
+   edges (1, 1, 2): 2.9584 over the first
+   edges (2, 1, 1): 8.7520 over the first
+   edges (1, 2, 3): 2.4828 over the first
+scales as it should: True
+weights (strong, weak, charge): matter that hears the sign ('1', '2', '2/5'), that does not ('1', '0', '8/5'); the force that hears it ('2', '3', '5'), that does not ('3', '2', '0')
+twice the strong, less three times the weak, and once the charge (of inverse strengths): what is alike for all 0, the force that hears the sign 0, the light forces 0, a light family 0; so it is nothing at every size
+   matter that hears the sign -18/5, matter that does not 18/5: so a history turns it by -18/5 E; a light weak doublet -6/5
+DECISIVE: on three ticks no motion that hears the sign has a trace on matter: yes
