@@ -20614,6 +20614,15 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2111": {
+   "slug": "a crowd in which a meeting counts does not leave alone what can be bent it breaks it and what is left cannot be bent",
+   "motifs": [],
+   "refs": [],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "dynamics"
+  },
   "B211": {
    "slug": "metallic arithmetic geometric faces",
    "motifs": [

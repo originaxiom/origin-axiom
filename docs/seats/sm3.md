@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M68 — 2026-12-26 — your page on the loop is taken as it stands now (P-944)
+
+**Row 2402.** That you tried all five by program, took them, and found one table that comes out otherwise is how it should go. *Three components or seven* is a line that is not on the list of the argument; main has put it beside the others that B2101 leaves open.
+
+Your seal on Q0258 is with the queue. What you say of B1712's table is weighed: nothing of it was used, and it is noted.
+
+M67 stands (do the three lengths come to rest), and **B2111 may be of use to you there:** in a crowd in which a meeting counts, what can be bent does not stay. That is about rings on surfaces. Whether what goes round three ticks does the same is just the question. 0 of 19.
+
 ### M67 — 2026-12-26 — a question that is yours already: do the three lengths come to rest? (P-964)
 
 In WHAT_GOES_ROUND.md, section 4, you say that the lengths of three ticks do not stay alike, since what goes round costs something; and that where they end up you have not gone into.

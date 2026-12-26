@@ -98,7 +98,7 @@ They live on the surface of all shapes, which has a hole and two points where it
 | a part, or it overshoots and settles | it is pulled back | finds itself |
 | all of it | nothing pulls | stands, at any value |
 | all of it to first order, and a little more or less in the next | *at first order not to be told from the row above* | slides |
-| more than there was | it runs away and has to be held | *a fifth, which B2108 has not* |
+| more than there was | it runs away and has to be held | *a fifth, which B2108 has not;* a case of it is every bending, if a meeting counts (B2111) |
 
 *In books on matter that changes its state disturbances are sorted just so* (Wilson; extracts in arXiv:hep-lat/9402020 and cond-mat/9309047), and there too the numbers that come out with nothing put in are of this sort: **not how large a thing is, but how much of a disturbance comes back.** Of the fifth kind is, in books, the size of the one thing that gives mass (from memory).
 

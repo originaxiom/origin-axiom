@@ -5,10 +5,10 @@
 
 # Arc verdict ledger (generated)
 
-1807 of 1807 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+1808 of 1808 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
 
 
-## PROVED (1295)
+## PROVED (1296)
 
 | arc | claim | instrument | locks |
 |---|---|---|---|
@@ -1307,6 +1307,7 @@
 | `B2108` | “FOUR KINDS OF SIZE (from books, none of it new; the sorting is a reading; no measured number is named): a size is locked, a fraction of counts that nothing moves; or it finds itself, put in by nobody and the same wherever one begins, as most of the proton's mass; or it slides with the scale at which one looks, as the strengths with which things act on one another, and how fast it slides is a count; or it stands where it is and would stand as well anywhere else, as the ratios of the quarks' masses and the angles by which the families mix; thirteen of the nineteen free numbers are of the last kind, and to explain one would be to show that it is of the first or of the second.” |  | 0 |
 | `B2109` | “HOW THE SIZES COME BACK (its parts known; the formula not found in print; data-free; no history picked): disturb the sizes that agree with themselves a little, by a function of the place, and one use of the rule of B2107 gives back the potential of the disturbance, which on a wave with the eigenvalue L is -2/L of the wave, because the chance that a way through a point is met by a given closed way is harmonic; what only turns with the direction is gone after one use, and a form of weight 2k, k even, comes back as 2/(k(k-1)) of itself, so that only k = 2 comes back whole, the changes of the surface's own shape, and to first order there is no other set of sizes near the evenly curved ones; for the rings of l and r the greatest that comes back of what only the order can hear is computed to go to one fifteenth, and the shares of nine rings in it are the sums of Ramanujan's form of weight twelve along them; two proofs, one of them by agy-exp, blind and before any run (M143).” |  | 0 |
 | `B2110` | “A PUSH THAT STAYS (three lines from B2109; data-free; no history picked): let every ring get, beside how often it is met, a small push that stays, the sum along it of a function P of the place; then the sizes that agree with themselves are to first order the lengths on a surface whose curving is -1 less Laplace of P, so that the sizes change everywhere, and the curving only where the push has a source, though the rule speaks of whole ways and of no place; a lump makes the tip of a cone and leaves all else evenly curved, as a weight does in books in a world with two directions of space (that name is a reading); a push along a bending has no answer near by; found blind by agy-exp before any run (M145).” |  | 0 |
+| `B2111` | “A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (data-free; no history picked): the rule that a size is how often one is met is the law of rest of a crowd of rings in which every meeting costs the same and nothing else costs anything, one premise and not three; where a single meeting counts for nothing a change of a surface's shape costs nothing, and if a meeting counts, a stroke along it comes back as more than there was (computed: 1.96, 1.63, 1.35 times for three prices on a surface with three folds and a hole), the crowd runs away until one simple ring has shrunk to nothing and all that cross it are gone, and what is left cannot be bent; for a price near nought the shape with its three simplest ways alike is the one that a crowd likes least, and the end is best; found blind by sm2, by hand before any run and by programs of its own (M63); not shown for every price.” |  | 0 |
 
 ## NEGATIVE (393)
 

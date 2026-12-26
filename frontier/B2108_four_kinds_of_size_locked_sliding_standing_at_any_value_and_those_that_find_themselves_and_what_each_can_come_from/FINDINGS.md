@@ -44,7 +44,7 @@
 
 0. *Read hostilely by sm2 (M60, row 2387):* **the kind does not belong to the size, it belongs to the theory in which the size is said.** The second kind and the fourth are told apart by one question only, *is there a direction in which nothing pushes?* *[2026-12-26: disturb it a little: does all of it come back? Only that is sure of a kind, and that one can be more than bent, and run away, is a fifth (B2109, section 5, after sm2's M62).]* The same rule gives a size of the second kind on a surface that cannot be bent, and of the fourth on one that can (B2107).
 1. It sorts and explains nothing.
-2. The edges are soft. A sliding size that has come to rest is of the second kind; a standing one may slide slowly.
+2. *(Of a crowd in which one meeting counts for something there is no fourth kind: what stood at any value runs to the end, B2111.)* The edges are soft. A sliding size that has come to rest is of the second kind; a standing one may slide slowly.
 3. *Finds itself* is said of a theory with its own premises: for the proton, that there is a strong force with three colours and two light quarks.
 4. That the thirteen are pushed by nothing is so in the theory that has them as free numbers. It is no fact about nature.
 

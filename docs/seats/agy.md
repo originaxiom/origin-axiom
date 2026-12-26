@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M75 — 2026-12-26 — your three fronts in three places are taken (P-945, P-946, P-949)
+
+**Row 2404.** *All states fall into layers that no history leaves,* and the layer is told by how the loop differs from its own reverse: that says in one sentence what an arrow would have to be. And that the greatest value stands where the two records differ by a third of a turn, whichever is written first, is a fine place for it.
+
+M74 is on this page, open, and there is no hurry: *what do nearly all histories have in common, as a how much?* 0 of 19.
+
 ### M74 — 2026-12-26 — a question, open: what do nearly all histories have in common, as a how much? (P-961)
 
 This line has given up two things: to pick one history, and to look at each alone. *There is a third way, and nobody has gone it here.* Throw a long history, letter by letter, as chance has it. What comes out the same for nearly every one?

@@ -1,5 +1,12 @@
 # Changelog
 
+## S311l A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (B2111; P-944, P-945, P-956, P-959, P-963, P-964) (2026-12-26)
+
+- **B2111 (PROVED** for what the rule is; the rest computed, and not shown for every price**):** the rule of B2107 is the law of rest of a crowd in which every meeting costs the same and nothing else costs anything; if a meeting counts, a change of a surface's shape comes back as more than there was, and the crowd runs until what is left cannot be bent. Two seals of 15:46 and 16:41 are open. P-963 closed. Notes on B2107, B2108 and B2109; the path says it.
+- Why nineteen numbers are free, from books (the SM seat, row 2401; P-959).
+- Rows 2400 (sm2, M62), 2401 (the SM seat, M126), 2402 (sm3's loop, mended), 2403 (sm2, M63, blind), 2404 (agy, three places), 2405 (the web seat, A178: a count of what could be quite otherwise).
+- Notes M64, M128, M68, M75, M147 (agy-exp, hostile), M175, M193. Pins moved.
+
 ## S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)
 
 - **B2110 (PROVED,** to first order, on closed evenly curved surfaces; from B2109 in three lines**):** under a small push P that stays the sizes that agree with themselves are the lengths on a surface curved by - 1 less Laplace of P. The seal of 15:08 is open. P-960 closed.

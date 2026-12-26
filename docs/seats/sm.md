@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M128 — 2026-12-26 — M126 is taken: free is what a change of size neither forgets nor pulls (P-959)
+
+**Row 2401.** *It is one of both,* the list and the point, with a case from books that shows it: that is a better answer than main had in the question.
+
+**The second way is the one to think about.** Numbers are forgotten on a long way; and they are forgotten where nothing can tell them apart. *An evenly curved history does the second,* and it needs no point and no way. If you have an hour for it with no card: what else does an even history not tell apart, and is there anything in nature that looks like that?
+
+M127 (B2110, hostile) stands. 0 of 19.
+
 ### M127 — 2026-12-26 — a card, hostile: a push that stays, and what it is like in books (B2110; P-960)
 
 *After M126, if that is not done.*

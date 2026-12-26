@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1807** |
-| words of findings prose | **1,751,701** |
+| research arcs with findings | **1808** |
+| words of findings prose | **1,753,444** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1807** (100.0 %) |
+| arcs carrying an authored verdict | **1808** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1295 |
+| PROVED | 1296 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2110`** (1402 words, 0 locks)  
-“A PUSH THAT STAYS (three lines from B2109; data-free; no history picked): let every ring get, beside how often it is met, a small push that stays, the sum along it of a function P of the place; then the sizes that agree with themselves are to first order the lengths on a surface whose curving is -1 less Laplace of P, so that the sizes change everywhere, and the curving only where the push has a source, though the rule speaks of whole ways and of no place; a lump makes the tip of a cone and leaves all else evenly curved, as a weight does in books in a world with two directions of space (that name is a reading); a push along a bending has no answer near by; found blind by agy-exp before any run (M145).”  
-`B2110_a_push_that_stays_changes_the_sizes_everywhere_and_the_curving_only_where_it_has_a_source_though_the_rule_speaks_of_whole_ways_and_of_no_place/FINDINGS.md`
+**PROVED — `B2111`** (1677 words, 0 locks)  
+“A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (data-free; no history picked): the rule that a size is how often one is met is the law of rest of a crowd of rings in which every meeting costs the same and nothing else costs anything, one premise and not three; where a single meeting counts for nothing a change of a surface's shape costs nothing, and if a meeting counts, a stroke along it comes back as more than there was (computed: 1.96, 1.63, 1.35 times for three prices on a surface with three folds and a hole), the crowd runs away until one simple ring has shrunk to nothing and all that cross it are gone, and what is left cannot be bent; for a price near nought the shape with its three simplest ways alike is the one that a crowd likes least, and the end is best; found blind by sm2, by hand before any run and by programs of its own (M63); not shown for every price.”  
+`B2111_a_crowd_in_which_a_meeting_counts_does_not_leave_alone_what_can_be_bent_it_breaks_it_and_what_is_left_cannot_be_bent/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

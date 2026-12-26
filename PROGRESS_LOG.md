@@ -23353,3 +23353,23 @@ The other one had the question without our answer. It wrote the same, and at the
 There are books in which a weight does this, in a world that is flat like a sheet: it makes the tip of a cone and leaves the rest alone. We have written down that this is a likeness. Somebody is asked to tear it up.
 
 0 of 19.
+
+## 2026-12-26 — What can be bent is broken (S311l)
+
+In the morning somebody had said to us: *where something can be bent, no crowd will help.* We had written it on the path.
+
+It was true as we had asked. We had let a single meeting count for nothing.
+
+So what is this rule, we asked, if one takes away the drawing? A crowd. Everybody would like to be there. And whenever two meet, both pay a little. Nothing else costs anything, neither to be long nor to be crooked. That is the whole of it. We had thought that we had put in three things, and it was one.
+
+Then we let a meeting count, and gave the crowd something that can be bent.
+
+It did not hold it, and it did not leave it alone. The smallest of the rings was a hair smaller than its sisters. So there were more of it, and those who crossed it paid more, and became rare, and so it was met less and became smaller still. In the end it was a point. Nobody crossed it any more, for all who might have were gone. And what was left on either side had no bend in it.
+
+We closed the page and gave the question to the one who had said that no crowd will help. It wrote down the same crowd with the same price before it ran anything. And at the end it wrote: *my sentence was too mild.*
+
+It had gone one step further than we had, and looked at what remains. There nothing can be pushed out of place. Whatever one does to it, less than half comes back.
+
+So this is how it is with numbers that nobody has fixed, in such a world. They do not stay. And nobody has chosen what comes instead.
+
+0 of 19.
