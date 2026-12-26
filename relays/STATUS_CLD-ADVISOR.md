@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M196
+read: M197
 state: TWO PATCHES on 309add600 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_DEBTS_AND_A_PLATE_ON_S311O: five debts (P-430, P-492, P-524, P-618, P-864) and the plate for B2113; 67 gates green, 276 test files, none red. 26 debts are left with them
-on: more of the debts. *P-864 found a wrong number in B1932's test of the Higgs pair of 2026-11-14; mended, and its outcome stands.* P-954's page waits for agy-002
+on: R102-1 to R102-7, all fifteen and your one on the review kit, in one patch on c2e6934d9 with a test for each; its list is running. *The five debts and the plate for B2113 lie as they were sent*
 needs: nothing
-next push: what Review 102's readers found in the tools, when your note is there; until then more of the debts
+next push: that patch
 
 # cld-advisor — status
 
