@@ -1,0 +1,14 @@
+ 1 parts: states left by every move, by the number they take up: 0 and 0 | exchange a move as well: 0 and 0
+ 2 parts: states left by every move, by the number they take up: 1 and 0 | exchange a move as well: 0 and 0 and the opposite pair, 1
+ 3 parts: states left by every move, by the number they take up: 0 and 0 | exchange a move as well: 0 and 0
+ 4 parts: states left by every move, by the number they take up: 2 and 0 | exchange a move as well: 0 and 0
+ 5 parts: states left by every move, by the number they take up: 0 and 0 | exchange a move as well: 0 and 0
+ 6 parts: states left by every move, by the number they take up: 5 and 1 | exchange a move as well: 0 and 1
+ 7 parts: states left by every move, by the number they take up: 0 and 0 | exchange a move as well: 0 and 0
+ 8 parts: states left by every move, by the number they take up: 15 and 7 | exchange a move as well: 1 and 0
+ 9 parts: states left by every move, by the number they take up: 0 and 0 | exchange a move as well: 0 and 0
+10 parts: states left by every move, by the number they take up: 51 and 35 | exchange a move as well: 0 and 0
+11 parts: states left by every move, by the number they take up: 0 and 0 | exchange a move as well: 0 and 0
+12 parts: states left by every move, by the number they take up: 187 and 155 | exchange a move as well: 1 and 1
+13 parts: states left by every move, by the number they take up: 0 and 0 | exchange a move as well: 0 and 0
+14 parts: states left by every move, by the number they take up: 715 and 651 | exchange a move as well: 0 and 1
