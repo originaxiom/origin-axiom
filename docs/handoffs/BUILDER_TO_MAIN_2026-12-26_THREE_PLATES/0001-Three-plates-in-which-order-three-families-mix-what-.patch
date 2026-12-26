@@ -1,0 +1,624 @@
+From 9058c4a8a99596e35a591953666779f0e1595cea Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 22:09:57 +0000
+Subject: [PATCH] Three plates: in which order three families mix, what is left
+ over by five, one number asked of two (B2118, B2120, B2121; main's M200)
+
+---
+ CHANGELOG.md                                  |  7 ++
+ PROGRESS_LOG.md                               |  4 +
+ docs/EARLY_RECORD_INDEX.md                    |  2 +-
+ docs/views/CONTEXT_RECOVERY.md                |  2 +-
+ docs/views/REVIEWER.md                        |  4 +-
+ .../FINDINGS.md                               |  2 +
+ .../figures/in-which-order-they-mix.svg       | 58 ++++++++++++++
+ .../verification/plate_order.py               | 31 ++++++++
+ .../verification/test_b2118_what_mixes.py     |  7 ++
+ .../FINDINGS.md                               |  2 +
+ .../figures/what-is-left-over-by-five.svg     | 77 +++++++++++++++++++
+ .../verification/plate_left_over.py           | 34 ++++++++
+ .../verification/test_b2120_phases.py         |  8 ++
+ .../FINDINGS.md                               |  2 +
+ .../figures/one-number-asked-of-two.svg       | 50 ++++++++++++
+ .../verification/plate_half_trace.py          | 36 +++++++++
+ .../verification/test_b2121_two.py            |  7 ++
+ .../verification_package/MANIFEST.json        | 19 ++---
+ .../verification_package/MANIFEST.md          |  6 +-
+ scripts/atlas/atlas_data.json                 |  2 +-
+ 20 files changed, 343 insertions(+), 17 deletions(-)
+ create mode 100644 frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/figures/in-which-order-they-mix.svg
+ create mode 100644 frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/plate_order.py
+ create mode 100644 frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/figures/what-is-left-over-by-five.svg
+ create mode 100644 frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/plate_left_over.py
+ create mode 100644 frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/figures/one-number-asked-of-two.svg
+ create mode 100644 frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/plate_half_trace.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6174780ca..dd4ccce62 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S311t THREE PLATES: IN WHICH ORDER THREE FAMILIES MIX, WHAT IS LEFT OVER BY FIVE, ONE NUMBER ASKED OF TWO (B2118, B2120, B2121; main's M200) (2026-12-26)
++
++- **B2118:** four steps, and three of them stand inside one *if*, that the law hears that matter's label is a direction. No size is on it, and it says so at its foot.
++- **B2120:** one whole turn shared by five letters, for five to nine phases, by the arc's own rule; and beside it what is cheapest on sm3's thirty-eight histories. *A leaning and no law,* as the page has it.
++- **B2121:** half the trace on one line: for a turn a chance and a hand, for a length a size.
++- Each from the arc's kept output, with a test. Nothing is added to what the arcs say; compared with no data. 0 of 19.
++
+ ## S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)
+ 
+ - **B2120 (PROVED for one closed way, computed for whole histories; sm3's):** phases in the place of signs; three and two is the cheapest on ten of thirty-eight curved histories, and what is left over by five says mostly which.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index b24451065..7409c7563 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23501,3 +23501,7 @@
+ Three have something more to say. There is one that comes after, and one that came before.
+ 
+ 0 of 19.
++
++## 2026-12-26 — S311t: three plates (the builder)
++
++Main's offer of M200. B2118, B2120 and B2121 have a picture each, drawn from what their own programs keep, and a test that the picture is what the program draws.
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 53b3dd4a9..78db19938 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -432,7 +432,7 @@
+ | `B9_fusion_scattering` | NEGATIVE | Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exists. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+ | `B76_cusp_quantum_group` | PROVED | The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides. |
+-| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. |
++| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1… |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+ | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
+ | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 0f4a3adb9..775f7e5ae 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -183,6 +183,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311t THREE PLATES: IN WHICH ORDER THREE FAMILIES MIX, WHAT IS LEFT OVER BY FIVE, ONE NUMBER ASKED OF TWO (B2118, B2120, B2121; main's M200) (2026-12-26)”
+ - “S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)”
+ - “S311r WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES; FIVE AND FOUR ARE ONE NUMBER; WHERE ONE IS MET NOW AND THEN (B2117, B2118, B2119; P-944, P-968, P-969, P-970) (2026-12-26)”
+ - “S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)”
+@@ -190,7 +191,6 @@
+ - “S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
+ - “S311n REVIEW 102 IS OPEN; AND THREE LISTS (B2084, B2111, B2112; P-951, P-952, P-920, P-954, P-959, P-962, P-963, P-965, P-966, P-967) (2026-12-26)”
+ - “S311m THEY GO ROUND EACH OTHER, AND WHAT GIVES THE HAND TAKES THE REST AWAY (B2112, B2110; P-178, P-920, P-960, P-962, P-964, P-965; P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
+-- “S311l A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (B2111; P-944, P-945, P-956, P-959, P-963, P-964) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index ff33e2817..0ef3adc18 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1818** |
+-| words of findings prose | **1,775,649** |
++| words of findings prose | **1,775,784** |
+ | test lock files referenced | **952** |
+ | arcs carrying an authored verdict | **1818** (100.0 %) |
+ | recorded closures | **870** (692 classified, 178 routed-only) |
+@@ -65,7 +65,7 @@
+ 
+ One of each disposition, so the ledger's vocabulary can be checked against real arcs.
+ 
+-**PROVED — `B2121`** (1336 words, 0 locks)  
++**PROVED — `B2121`** (1385 words, 0 locks)  
+ “HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance that the two are found the opposite pair still, one, a half, a quarter or nothing by the turn between them; for an odd run that goes once round while the other stays its sign is the hand; on the two records the same number is cosh of half the length of a ring, so that the size of a history is how one who has gone round stands to one who has stayed; and three who have done three things can have a sign that no two of them say; made again by main; no size, and no reason for three.”  
+ `B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md`
+ 
+diff --git a/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/FINDINGS.md b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/FINDINGS.md
+index 0255c9fcf..4478d3f32 100644
+--- a/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/FINDINGS.md
++++ b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED,** given what is put in: section 1 for every scalar of B2101; section 2 for every law at a place that hears nothing but a turn of everything together; section 3 for curved histories that are their own reverse, two counts in it seen on eight spaces; section 5 for one kind of loop on three ticks with alike lengths; section 6 for all. *Whether the law hears that matter's label is a direction is an* if. **These are sm3's results,** five pages that it wrote of its own accord on one day (rows 2360, 2380, 2382, 2388, 2394), attacked by the SM seat (row 2395) and mended (row 2402); section 3 is the SM seat's, of its own accord as well (row 2427). Main had filed them for half a day as *read, not made again,* and has made the core again now by a road and a program of its own (`verification/what_mixes_them.py`), neither theirs opened. Section 7 is sm3's reason and main has only read it. Data-free. **0 of 19.** *It says an order and no size, and is laid beside nothing.*
+ 
++![Three families in four steps: as the argument stands nothing joins them; if the law hears that the label is a direction two mix at once; by what goes once round the third comes in, weakly; the arrow with the square of that](figures/in-which-order-they-mix.svg)
++
+ ## The question
+ 
+ The argument has three families, by one word: matter carries a direction of the history. *What would ever turn one family into another? And what could tell a thing from its opposite in it, the arrow?*
+diff --git a/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/figures/in-which-order-they-mix.svg b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/figures/in-which-order-they-mix.svg
+new file mode 100644
+index 000000000..212c7d4ad
+--- /dev/null
++++ b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/figures/in-which-order-they-mix.svg
+@@ -0,0 +1,58 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Three families as three dots in four steps. As the argument stands nothing joins them. If the law hears that matter's label is a direction, two are joined strongly and the third is alone. A wave of the force that goes once round the history joins the third weakly. The arrow comes with the square of that.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#71717a}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#a1a1aa}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">In which order three families mix</text>
++<text x="360.0" y="56.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">What parts the force also parts the families, given one if</text>
++<rect x="190" y="82" width="512" height="308" rx="10" fill="none" stroke="var(--s3)" stroke-width="1" stroke-dasharray="4 4"/>
++<rect x="372" y="74" width="148" height="16" fill="var(--bg)"/>
++<text x="446.0" y="87.0" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="600">only if the law hears it</text>
++<text x="100.0" y="116.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">As the argument</text>
++<text x="100.0" y="133.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">stands</text>
++<circle cx="58.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="142.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="100.0" cy="288.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<text x="100.0" y="334.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">nothing</text>
++<text x="100.0" y="354.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">no family ever turns</text>
++<text x="100.0" y="369.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">into another</text>
++<text x="273.0" y="116.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">The law hears that</text>
++<text x="273.0" y="133.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">a label is a direction</text>
++<line x1="231.0" y1="210.0" x2="315.0" y2="210.0" stroke="var(--s0)" stroke-width="7" stroke-linecap="round"/>
++<circle cx="231.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="315.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="273.0" cy="288.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<text x="273.0" y="334.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">two at once</text>
++<text x="273.0" y="354.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">and the third stays</text>
++<text x="273.0" y="369.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">alone</text>
++<text x="446.0" y="116.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">A wave of the force</text>
++<text x="446.0" y="133.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">goes once round</text>
++<line x1="404.0" y1="210.0" x2="488.0" y2="210.0" stroke="var(--s0)" stroke-width="7" stroke-linecap="round"/>
++<line x1="404.0" y1="210.0" x2="446.0" y2="288.0" stroke="var(--s1)" stroke-width="2"/>
++<line x1="488.0" y1="210.0" x2="446.0" y2="288.0" stroke="var(--s1)" stroke-width="2"/>
++<circle cx="404.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="488.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="446.0" cy="288.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<text x="446.0" y="334.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">the third, weakly</text>
++<text x="446.0" y="354.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">by the first power</text>
++<text x="446.0" y="369.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">of what goes round</text>
++<text x="619.0" y="116.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">What tells a thing</text>
++<text x="619.0" y="133.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="600">from its opposite</text>
++<line x1="577.0" y1="210.0" x2="661.0" y2="210.0" stroke="var(--s0)" stroke-width="7" stroke-linecap="round"/>
++<line x1="577.0" y1="210.0" x2="619.0" y2="288.0" stroke="var(--s1)" stroke-width="2"/>
++<line x1="661.0" y1="210.0" x2="619.0" y2="288.0" stroke="var(--s1)" stroke-width="2"/>
++<path d="M605.0 227.0A17 17 0 1 1 613.0 253.0" fill="none" stroke="var(--s2)" stroke-width="1.6"/><path d="M616.0 254.0l-8 -1l5 7z" fill="var(--s2)"/>
++<circle cx="577.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="661.0" cy="210.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<circle cx="619.0" cy="288.0" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>
++<text x="619.0" y="334.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">the arrow, weaker</text>
++<text x="619.0" y="354.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">it begins with the</text>
++<text x="619.0" y="369.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="400">square of that</text>
++<rect x="122" y="404" width="22" height="7" rx="3.5" fill="var(--s0)"/>
++<text x="150.0" y="412.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">as strong as a mass</text>
++<rect x="296" y="407" width="22" height="2" fill="var(--s1)"/>
++<text x="324.0" y="412.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">by the loop: 0 without the sign</text>
++<circle cx="541" cy="408" r="5.5" fill="none" stroke="var(--s2)" stroke-width="1.6"/>
++<text x="553.0" y="412.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">power 2.00</text>
++<text x="360.0" y="444.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">An order and no size; that the law hears the label is an if (section 7). Lengths alike on three ticks, and one kind of loop</text>
++<text x="360.0" y="458.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">That one, two and three come one after the other is what everybody knows of our own world; it is laid beside no number</text>
++<text x="360.0" y="472.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">B2118, what_mixes_them.py (sm3's results; section 3 and the square the SM seat's); compared with no data; 0 of 19</text>
++</svg>
+diff --git a/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/plate_order.py b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/plate_order.py
+new file mode 100644
+index 000000000..201029013
+--- /dev/null
++++ b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/plate_order.py
+@@ -0,0 +1,31 @@
++"""The plate of B2118: three families in four steps, from what_mixes_them_out.txt.
++    python3 plate_order.py > ../figures/in-which-order-they-mix.svg"""
++import pathlib, re
++HERE = pathlib.Path(__file__).resolve().parent; OUT = (HERE/'what_mixes_them_out.txt').read_text(encoding='utf-8')
++def kept():
++    """(mixing if the law does not hear the label; the third with the others, and the first two, if it does; the loop for one step on the three directions, in units of t; the arrow's powers)"""
++    f = lambda rx: [float(x) for x in re.search(rx, OUT).groups()]
++    loop = [float(x) for x in re.search(r"one step\s+in units of t[^:]*: \[([^\]]*)\]", OUT).group(1).split(',')]
++    return f(r"does not hear the label: between unlike families ([\d.e+-]+)")[0], f(r"the law hears the label:.*?the third with the others ([\d.e+-]+), the first two ([\d.e+-]+)"), loop, [float(x) for x in re.findall(r"'(\d\.\d\d)'", OUT[OUT.index('6. the arrow'):])]
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s0": "#1f5fbf", "s1": "#c2410c", "s2": "#047857", "s3": "#71717a"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s0": "#6ea8ff", "s1": "#fb923c", "s2": "#34d399", "s3": "#a1a1aa"}
++W, H = 720, 480
++def text(x, y, s, size=12, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%g" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def line(x, y, u, v, c="line", w=1, more=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--%s)" stroke-width="%g"%s/>' % (x, y, u, v, c, w, more)
++def frame(label, title, body, foot): return "\n".join(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="%s">' % (W, H, label),
++    '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % tuple(";".join("--%s:%s" % i for i in d.items()) for d in (LIGHT, DARK)), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H), text(W/2, 32, title, 18, w=600), *body, *[text(W/2, H - 8 - 14*(len(foot) - 1 - i), s, 9.5, "muted") for i, s in enumerate(foot)], '</svg>'])
++def svg():
++    none, (third, two), loop, pw = kept(); assert none == 0 and third < 1e-12 < 1 < two and loop[0] == 0 and loop[1] == -loop[2] != 0 and len(pw) == 10 and all(abs(p - 2) < .01 for p in pw)
++    o = [text(W/2, 56, "What parts the force also parts the families, given one if", 13, "muted")]; X = [100, 273, 446, 619]; up = 176
++    T = (("As the argument", "stands"), ("The law hears that", "a label is a direction"), ("A wave of the force", "goes once round"), ("What tells a thing", "from its opposite")); S = (("nothing", "no family ever turns", "into another"), ("two at once", "and the third stays", "alone"), ("the third, weakly", "by the first power", "of what goes round"), ("the arrow, weaker", "it begins with the", "square of that"))
++    o += ['<rect x="190" y="82" width="512" height="308" rx="10" fill="none" stroke="var(--s3)" stroke-width="1" stroke-dasharray="4 4"/>', '<rect x="372" y="74" width="148" height="16" fill="var(--bg)"/>', text(446, 87, "only if the law hears it", 12, "text", w=600)]
++    for i, x in enumerate(X):
++        o += [text(x, 116, T[i][0], 13, w=600), text(x, 133, T[i][1], 13, w=600)]; a, b, c = (x - 42, up + 34), (x + 42, up + 34), (x, up + 112)
++        if i >= 1: o.append(line(*a, *b, "s0", 7, ' stroke-linecap="round"'))
++        if i >= 2: o += [line(*a, *c, "s1", 2), line(*b, *c, "s1", 2)]
++        if i == 3: o.append('<path d="M%.1f %.1fA17 17 0 1 1 %.1f %.1f" fill="none" stroke="var(--s2)" stroke-width="1.6"/><path d="M%.1f %.1fl-8 -1l5 7z" fill="var(--s2)"/>' % (x - 14, up + 51, x - 6, up + 77, x - 3, up + 78))
++        o += ['<circle cx="%.1f" cy="%.1f" r="12" fill="var(--text)" stroke="var(--bg)" stroke-width="3"/>' % p for p in (a, b, c)]
++        o += [text(x, 334, S[i][0], 14, w=600), text(x, 354, S[i][1], 11.5, "muted"), text(x, 369, S[i][2], 11.5, "muted")]
++    o += ['<rect x="%d" y="404" width="22" height="7" rx="3.5" fill="var(--s0)"/>' % 122, text(150, 412, "as strong as a mass", 11, "muted", "start"), '<rect x="296" y="407" width="22" height="2" fill="var(--s1)"/>', text(324, 412, "by the loop: 0 without the sign", 11, "muted", "start"), '<circle cx="541" cy="408" r="5.5" fill="none" stroke="var(--s2)" stroke-width="1.6"/>', text(553, 412, "power 2.00", 11, "muted", "start")]
++    return frame("Three families as three dots in four steps. As the argument stands nothing joins them. If the law hears that matter's label is a direction, two are joined strongly and the third is alone. A wave of the force that goes once round the history joins the third weakly. The arrow comes with the square of that.",
++                 "In which order three families mix", o, ("An order and no size; that the law hears the label is an if (section 7). Lengths alike on three ticks, and one kind of loop", "That one, two and three come one after the other is what everybody knows of our own world; it is laid beside no number", "B2118, what_mixes_them.py (sm3's results; section 3 and the square the SM seat's); compared with no data; 0 of 19"))
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/test_b2118_what_mixes.py b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/test_b2118_what_mixes.py
+index b7e17d174..fb5529508 100644
+--- a/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/test_b2118_what_mixes.py
++++ b/frontier/B2118_what_parts_the_force_also_parts_the_families_no_scalar_of_the_argument_mixes_them_a_law_that_hears_that_matters_label_is_a_direction_mixes_two_the_third_comes_in_by_what_goes_once_round_the_history_and_the_arrow_with_the_square_of_it/verification/test_b2118_what_mixes.py
+@@ -29,3 +29,10 @@
+ def test_the_page_says_what_it_does_not_say():
+     assert "**Nothing here is laid beside a measured number, and whether nature has this order is not asked.**" in PAGE.replace("*Nothing", "**Nothing", 0) or "Nothing here is laid beside a measured number" in PAGE
+     assert "an* if" in PAGE and "0 of 19" in PAGE and "sm3's results" in PAGE and "Kobayashi and Maskawa, 1973" in PAGE
++
++
++def test_the_plate():
++    import importlib.util                                      # by its own name, and the picture is what the program draws
++    s = importlib.util.spec_from_file_location("b2118_plate", HERE / "plate_order.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
++    assert (HERE.parent / "figures" / "in-which-order-they-mix.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/in-which-order-they-mix.svg" in PAGE
++    none, (third, two), loop, power = q.kept(); assert none == 0 and third < 1e-12 and two > 1 and loop == [0.0, -12.0, 12.0] and power == [2.0]*10
+diff --git a/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/FINDINGS.md b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/FINDINGS.md
+index 0a162cccc..c8ba1c95e 100644
+--- a/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/FINDINGS.md
++++ b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED** for one closed way alone (section 2; the force's part by going through every case up to 48 phases); **computed** for whole histories, thirty-eight by sm3, eight of them made again by main by another road, the same. **The idea, the thirty-eight and the honest end of the rule are sm3's,** of its own accord (rows 2425 and 2432). *Main had the rule under seal as well* (`verification/sealed/WHAT_IS_LEFT_OVER_PARTS_THE_LETTERS.md`, SHA-256 `df83f4933419bb608d7c6caa4eccea7dd2700c0a107a0f96aff84ae2ad3048c5`, public since S311r), *with one word otherwise, and that word is no better.* One loop; data-free. **0 of 19.**
+ 
++![One whole turn of five to nine parts shared by five letters as evenly as can be, and beside it what is cheapest on thirty-eight curved histories: eighteen four and one, ten three and two, eight whole, two three and one and one](figures/what-is-left-over-by-five.svg)
++
+ ## The question
+ 
+ What goes once round a curved history costs something, and it may ask that the five letters part. With a *sign* on the two records it never asks for three and two (B2113). *But a sign is only the least of what a history can keep.* A closed history keeps as many phases on its records as its trace, and none of them is heard at the two special points. **What if a letter may carry any of them?** (sm3; P-970.)
+diff --git a/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/figures/what-is-left-over-by-five.svg b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/figures/what-is-left-over-by-five.svg
+new file mode 100644
+index 000000000..3edc67090
+--- /dev/null
++++ b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/figures/what-is-left-over-by-five.svg
+@@ -0,0 +1,77 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Left: one whole turn of five to nine parts shared by five letters; what is left over by five says how the letters part: nothing, the force is whole; one or four, four and one; two or three, three and two. Right: of thirty-eight curved histories eighteen part as four and one, ten as three and two, eight keep the whole force, two part as three, one and one.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#71717a}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#a1a1aa}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">Two is more evenly shared by two than by one</text>
++<text x="196.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">One whole turn, shared by five letters</text>
++<text x="196.0" y="86.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">a square is one part of it; as evenly as can be</text>
++<text x="548.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">What is cheapest</text>
++<text x="548.0" y="86.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">on thirty-eight curved histories</text>
++<text x="92.0" y="139.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">5 phases</text>
++<rect x="108.0" y="134.0" width="19" height="19" rx="3" fill="var(--s0)" fill-opacity="1"/>
++<rect x="134.0" y="134.0" width="19" height="19" rx="3" fill="var(--s0)" fill-opacity="1"/>
++<rect x="160.0" y="134.0" width="19" height="19" rx="3" fill="var(--s0)" fill-opacity="1"/>
++<rect x="186.0" y="134.0" width="19" height="19" rx="3" fill="var(--s0)" fill-opacity="1"/>
++<rect x="212.0" y="134.0" width="19" height="19" rx="3" fill="var(--s0)" fill-opacity="1"/>
++<text x="256.0" y="132.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">the whole force</text>
++<text x="256.0" y="149.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">5 leaves nothing by five</text>
++<text x="92.0" y="199.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">6 phases</text>
++<rect x="108.0" y="194.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="108.0" y="172.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="134.0" y="194.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<rect x="160.0" y="194.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<rect x="186.0" y="194.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<rect x="212.0" y="194.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<text x="256.0" y="192.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">four and one</text>
++<text x="256.0" y="209.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">6 leaves one by five</text>
++<text x="92.0" y="259.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">7 phases</text>
++<rect x="108.0" y="254.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="108.0" y="232.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="134.0" y="254.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="134.0" y="232.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="160.0" y="254.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<rect x="186.0" y="254.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<rect x="212.0" y="254.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<text x="256.0" y="252.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">three and two</text>
++<text x="256.0" y="269.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">7 leaves two by five</text>
++<text x="92.0" y="319.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">8 phases</text>
++<rect x="108.0" y="314.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="108.0" y="292.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="134.0" y="314.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="134.0" y="292.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="160.0" y="314.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="160.0" y="292.0" width="19" height="19" rx="3" fill="var(--s2)" fill-opacity="1"/>
++<rect x="186.0" y="314.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<rect x="212.0" y="314.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<text x="256.0" y="312.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">three and two</text>
++<text x="256.0" y="329.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">8 leaves three by five</text>
++<text x="92.0" y="379.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="400">9 phases</text>
++<rect x="108.0" y="374.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="108.0" y="352.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="134.0" y="374.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="134.0" y="352.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="160.0" y="374.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="160.0" y="352.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="186.0" y="374.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="186.0" y="352.0" width="19" height="19" rx="3" fill="var(--s1)" fill-opacity="1"/>
++<rect x="212.0" y="374.0" width="19" height="19" rx="3" fill="var(--s3)" fill-opacity=".45"/>
++<text x="256.0" y="372.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">four and one</text>
++<text x="256.0" y="389.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">9 leaves four by five</text>
++<text x="430.0" y="120.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">four and one</text>
++<rect x="430" y="128.0" width="220.0" height="16" rx="3" fill="var(--s1)"/>
++<text x="658.0" y="141.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">18</text>
++<text x="430.0" y="180.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">three and two</text>
++<rect x="430" y="188.0" width="122.2" height="16" rx="3" fill="var(--s2)"/>
++<text x="560.2" y="201.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">10</text>
++<text x="430.0" y="240.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">the whole, no phase</text>
++<rect x="430" y="248.0" width="48.9" height="16" rx="3" fill="var(--s0)"/>
++<text x="486.9" y="261.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">4</text>
++<text x="430.0" y="300.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">the whole, five alike</text>
++<rect x="430" y="308.0" width="48.9" height="16" rx="3" fill="var(--s0)"/>
++<text x="486.9" y="321.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">4</text>
++<text x="430.0" y="360.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">three, one and one</text>
++<rect x="430" y="368.0" width="24.4" height="16" rx="3" fill="var(--s3)"/>
++<text x="462.4" y="381.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">2</text>
++<text x="360.0" y="444.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Left: proved for one closed way alone, where matter pushes. Right: whole histories, one loop; there it is a leaning and no law</text>
++<text x="360.0" y="458.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">No reason for three and two: who picks the history picks the remainder</text>
++<text x="360.0" y="472.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">B2120, one_way.py, and the table of section 3 (sm3's); compared with no data; 0 of 19</text>
++</svg>
+diff --git a/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/plate_left_over.py b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/plate_left_over.py
+new file mode 100644
+index 000000000..529c62283
+--- /dev/null
++++ b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/plate_left_over.py
+@@ -0,0 +1,34 @@
++"""The plate of B2120, sections 2 and 3: how one whole turn is shared most evenly by five letters, for five to nine phases, from one_way.py's own rule; and what is cheapest on thirty-eight histories, from the page's table (sm3's).
++    python3 plate_left_over.py > ../figures/what-is-left-over-by-five.svg"""
++import importlib.util, pathlib, re
++HERE = pathlib.Path(__file__).resolve().parent; OUT = (HERE/'one_way_out.txt').read_text(encoding='utf-8'); PAGE = (HERE.parent/'FINDINGS.md').read_text(encoding='utf-8')
++WORDS = {"whole": "the whole force", "4+1": "four and one", "3+2": "three and two"}; COL = {"whole": "s0", "4+1": "s1", "3+2": "s2"}
++def rule():
++    """what n leaves by five -> how the letters part, from the kept run"""
++    return {int(a): b for a, b in re.findall(r"(\d): '([^']+)'", re.search(r"and so the letters part.*", OUT).group(0))}
++def shared(n):
++    """n phases, one whole turn of n parts among five letters, as evenly as can be: the parts of each letter"""
++    q, r = divmod(n, 5); return [q + 1]*r + [q]*(5 - r)
++def census():
++    """the page's table: (words, how many)"""
++    return [(a.replace('*', '').strip(), int(b)) for a, b in re.findall(r"^\| ([^|]+) \| \**(\d+)\** \|$", PAGE[PAGE.index('| cheapest, of 38 curved histories'):], re.M)][:5]
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s0": "#1f5fbf", "s1": "#c2410c", "s2": "#047857", "s3": "#71717a"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s0": "#6ea8ff", "s1": "#fb923c", "s2": "#34d399", "s3": "#a1a1aa"}
++W, H = 720, 480
++def text(x, y, s, size=12, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%g" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def line(x, y, u, v, c="line", w=1, more=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--%s)" stroke-width="%g"%s/>' % (x, y, u, v, c, w, more)
++def frame(label, title, body, foot): return "\n".join(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="%s">' % (W, H, label),
++    '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % tuple(";".join("--%s:%s" % i for i in d.items()) for d in (LIGHT, DARK)), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H), text(W/2, 32, title, 18, w=600), *body, *[text(W/2, H - 8 - 14*(len(foot) - 1 - i), s, 9.5, "muted") for i, s in enumerate(foot)], '</svg>'])
++def svg():
++    o = [text(196, 66, "One whole turn, shared by five letters", 14, w=600), text(196, 86, "a square is one part of it; as evenly as can be", 12, "muted"), text(548, 66, "What is cheapest", 14, w=600), text(548, 86, "on thirty-eight curved histories", 12, "muted")]; R = rule()
++    for i, n in enumerate(range(5, 10)):
++        y = 112 + 60*i; k = shared(n); c = COL[R[n % 5]]; o.append(text(92, y + 27, "%d phases" % n, 12, "text", "end"))
++        for j, m in enumerate(k):
++            more = m == max(k) and min(k) != max(k)
++            for h in range(m): o.append('<rect x="%.1f" y="%.1f" width="19" height="19" rx="3" fill="var(--%s)" fill-opacity="%s"/>' % (108 + 26*j, y + 22 - 22*h, c if more or min(k) == max(k) else "s3", "1" if more or min(k) == max(k) else ".45"))
++        o += [text(256, y + 20, WORDS[R[n % 5]], 13, "text", "start", 600), text(256, y + 37, "%d leaves %s by five" % (n, ("nothing", "one", "two", "three", "four")[n % 5]), 11, "muted", "start")]
++    C = census(); top = max(v for _, v in C); name = {"4 + 1": ("four and one", "s1"), "3 + 2": ("three and two", "s2"), "whole, no phase": ("the whole, no phase", "s0"), "whole, five alike": ("the whole, five alike", "s0"), "3 + 1 + 1": ("three, one and one", "s3")}
++    for i, (a, v) in enumerate(C):
++        y = 114 + 60*i; w, c = name[a]; o += [text(430, y + 6, w, 12, "text", "start"), '<rect x="430" y="%.1f" width="%.1f" height="16" rx="3" fill="var(--%s)"/>' % (y + 14, 220*v/top, c), text(438 + 220*v/top, y + 27, v, 13, "text", "start", 600)]
++    return frame("Left: one whole turn of five to nine parts shared by five letters; what is left over by five says how the letters part: nothing, the force is whole; one or four, four and one; two or three, three and two. Right: of thirty-eight curved histories eighteen part as four and one, ten as three and two, eight keep the whole force, two part as three, one and one.",
++                 "Two is more evenly shared by two than by one", o, ("Left: proved for one closed way alone, where matter pushes. Right: whole histories, one loop; there it is a leaning and no law", "No reason for three and two: who picks the history picks the remainder", "B2120, one_way.py, and the table of section 3 (sm3's); compared with no data; 0 of 19"))
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/test_b2120_phases.py b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/test_b2120_phases.py
+index dbb58065f..3d4eb34d4 100644
+--- a/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/test_b2120_phases.py
++++ b/frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/verification/test_b2120_phases.py
+@@ -40,3 +40,11 @@
+ def test_the_seal():
+     assert hashlib.sha256((HERE / "sealed/WHAT_IS_LEFT_OVER_PARTS_THE_LETTERS.md").read_bytes()).hexdigest() == "df83f4933419bb608d7c6caa4eccea7dd2700c0a107a0f96aff84ae2ad3048c5"
+     assert "sm3's" in PAGE and "0 of 19" in PAGE and "**There is still no reason for three and two.**" in PAGE
++
++
++def test_the_plate():
++    import importlib.util                                      # by its own name, and the picture is what the program draws
++    s = importlib.util.spec_from_file_location("b2120_plate", HERE / "plate_left_over.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
++    assert (HERE.parent / "figures" / "what-is-left-over-by-five.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/what-is-left-over-by-five.svg" in PAGE
++    assert q.rule() == W.PART and [sorted(q.shared(n)) for n in range(5, 48)] == [sorted(W.even(n)) for n in range(5, 48)]
++    assert sum(v for _, v in q.census()) == 38 and [v for _, v in q.census()] == [18, 10, 4, 4, 2]
+diff --git a/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md
+index 2bd525763..0883f3470 100644
+--- a/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md
++++ b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED,** and textbook in all its parts, the theorem too. **The use is the web seat's,** of its own accord (A181, row 2433): it had taken from main's list its own sentence that lay there, *this record has no sentence on how the parts of a whole stand to each other,* and answered it. Main has made the numbers again with a program of its own (`verification/how_two_stand.py`), the same; section 5 is main's reading. Data-free. **0 of 19.** *Nobody hostile has read it yet* (agy-exp, M150).
+ 
++![Half the trace of undo the one, then do the other: for a turn between the two it falls from one through nought to minus one, its square a chance and its sign the hand; for a length it rises from one, and is the size of a ring](figures/one-number-asked-of-two.svg)
++
+ ## The question
+ 
+ The moves say one thing of two: *each is what the other is not.* The opposite pair is the one whole of two that every move leaves as it is, if both do the same (row 2392). **And if one does g and the other h?** (P-955.)
+diff --git a/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/figures/one-number-asked-of-two.svg b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/figures/one-number-asked-of-two.svg
+new file mode 100644
+index 000000000..7aa630556
+--- /dev/null
++++ b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/figures/one-number-asked-of-two.svg
+@@ -0,0 +1,50 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="One curve in two halves. Left, for a turn between two, half the trace falls from one at no turn through nought at a half turn to minus one; its square is the chance that they are still found a pair, its sign the hand. Right, for a length between them, it rises from one, and is the size of a ring; for l r it is three halves.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#71717a}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#a1a1aa}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">One number: undo the one, then do the other</text>
++<rect x="70" y="213.0" width="614" height="161.3" fill="var(--s0)" fill-opacity=".10"/>
++<line x1="70.0" y1="293.6" x2="684.0" y2="293.6" stroke="var(--muted)" stroke-width="1"/>
++<line x1="420.0" y1="90.0" x2="420.0" y2="384.0" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 4"/>
++<text x="60.0" y="378.3" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">-1</text>
++<text x="60.0" y="297.6" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">0</text>
++<text x="60.0" y="217.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1</text>
++<text x="60.0" y="136.3" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">2</text>
++<text x="245.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">a turn between them</text>
++<text x="552.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">a length between them</text>
++<text x="245.0" y="84.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">at the common point</text>
++<text x="552.0" y="84.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">on the two records</text>
++<polyline points="70.0,374.3 73.9,374.3 77.8,374.1 81.7,373.9 85.6,373.5 89.4,373.1 93.3,372.6 97.2,371.9 101.1,371.2 105.0,370.4 108.9,369.5 112.8,368.4 116.7,367.3 120.6,366.2 124.4,364.9 128.3,363.5 132.2,362.1 136.1,360.5 140.0,358.9 143.9,357.2 147.8,355.4 151.7,353.6 155.6,351.7 159.4,349.7 163.3,347.6 167.2,345.5 171.1,343.3 175.0,341.1 178.9,338.8 182.8,336.4 186.7,334.0 190.6,331.5 194.4,329.0 198.3,326.5 202.2,323.9 206.1,321.2 210.0,318.6 213.9,315.9 217.8,313.2 221.7,310.4 225.6,307.7 229.4,304.9 233.3,302.1 237.2,299.3 241.1,296.5 245.0,293.6 248.9,290.8 252.8,288.0 256.7,285.2 260.6,282.4 264.4,279.6 268.3,276.9 272.2,274.1 276.1,271.4 280.0,268.7 283.9,266.1 287.8,263.4 291.7,260.8 295.6,258.3 299.4,255.8 303.3,253.3 307.2,250.9 311.1,248.5 315.0,246.2 318.9,244.0 322.8,241.8 326.7,239.7 330.6,237.6 334.4,235.6 338.3,233.7 342.2,231.8 346.1,230.1 350.0,228.4 353.9,226.8 357.8,225.2 361.7,223.8 365.6,222.4 369.4,221.1 373.3,219.9 377.2,218.8 381.1,217.8 385.0,216.9 388.9,216.1 392.8,215.4 396.7,214.7 400.6,214.2 404.4,213.8 408.3,213.4 412.2,213.2 416.1,213.0 420.0,213.0" fill="none" stroke="var(--s0)" stroke-width="2.5"/>
++<polyline points="420.0,213.0 425.3,212.9 430.6,212.8 435.8,212.6 441.1,212.4 446.4,212.1 451.7,211.7 457.0,211.2 462.2,210.6 467.5,210.0 472.8,209.3 478.1,208.5 483.4,207.7 488.6,206.8 493.9,205.8 499.2,204.7 504.5,203.5 509.8,202.3 515.0,200.9 520.3,199.5 525.6,198.0 530.9,196.4 536.2,194.8 541.4,193.0 546.7,191.1 552.0,189.2 557.3,187.2 562.6,185.0 567.8,182.8 573.1,180.5 578.4,178.0 583.7,175.5 589.0,172.9 594.2,170.1 599.5,167.2 604.8,164.3 610.1,161.2 615.4,158.0 620.6,154.6 625.9,151.2 631.2,147.6 636.5,143.9 641.8,140.0 647.0,136.0 652.3,131.9 657.6,127.6 662.9,123.2 668.2,118.6 673.4,113.8 678.7,108.9 684.0,103.9" fill="none" stroke="var(--s1)" stroke-width="2.5"/>
++<circle cx="420.0" cy="213.0" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<text x="410.0" y="187.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">no turn: chance 1</text>
++<text x="410.0" y="201.0" font-size="10.5" fill="var(--muted)" text-anchor="end" font-weight="400">1 of the 24 turns</text>
++<circle cx="332.5" cy="236.6" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<text x="323.5" y="214.6" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">a quarter: chance 1/2</text>
++<text x="323.5" y="228.6" font-size="10.5" fill="var(--muted)" text-anchor="end" font-weight="400">6 of the 24 turns</text>
++<circle cx="303.3" cy="253.3" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<text x="307.3" y="273.3" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">a third: chance 1/4</text>
++<text x="307.3" y="287.3" font-size="10.5" fill="var(--muted)" text-anchor="start" font-weight="400">8 of the 24 turns</text>
++<circle cx="245.0" cy="293.6" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<text x="236.0" y="271.6" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">a half: chance 0</text>
++<text x="236.0" y="285.6" font-size="10.5" fill="var(--muted)" text-anchor="end" font-weight="400">9 of the 24 turns</text>
++<circle cx="186.7" cy="334.0" r="4.5" fill="var(--bg)" stroke="var(--s0)" stroke-width="1.8"/>
++<circle cx="157.5" cy="350.7" r="4.5" fill="var(--bg)" stroke="var(--s0)" stroke-width="1.8"/>
++<text x="116.7" y="322.7" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="600">below nought:</text>
++<text x="116.7" y="336.7" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">the other hand</text>
++<circle cx="589.4" cy="172.6" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<text x="579.4" y="166.6" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">the ring l r: 1.5</text>
++<text x="560.8" y="259.8" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">up to one,</text>
++<text x="560.8" y="274.8" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">its square is a chance</text>
++<text x="432.0" y="117.8" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">above one it is a size</text>
++<text x="70.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">360&#176;</text>
++<text x="157.5" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">270&#176;</text>
++<text x="245.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">180&#176;</text>
++<text x="332.5" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">90&#176;</text>
++<text x="420.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
++<text x="508.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
++<text x="596.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
++<text x="684.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">3</text>
++<text x="360.0" y="444.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Half the trace of a two-by-two matrix. The hand is read off in this way for odd runs, with matter as the undisturbed state</text>
++<text x="360.0" y="458.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Textbook in all its parts; what is new is the use</text>
++<text x="360.0" y="472.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">B2121, how_two_stand.py; compared with no data; 0 of 19</text>
++</svg>
+diff --git a/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/plate_half_trace.py b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/plate_half_trace.py
+new file mode 100644
+index 000000000..7924c1f02
+--- /dev/null
++++ b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/plate_half_trace.py
+@@ -0,0 +1,36 @@
++"""The plate of B2121, sections 2 to 4: half the trace of "undo the one, then do the other", for a turn between the two and for a length; the twenty-four turns from how_two_stand_out.txt.
++    python3 plate_half_trace.py > ../figures/one-number-asked-of-two.svg"""
++import math, pathlib, re
++HERE = pathlib.Path(__file__).resolve().parent; OUT = (HERE/'how_two_stand_out.txt').read_text(encoding='utf-8')
++def turns():
++    """the chance to be still a pair -> how many of the twenty-four turns have it, from the kept run"""
++    return {float(a): int(b) for a, b in re.findall(r"([\d.]+): (\d+)", re.search(r"how many turns have it: \{([^}]*)\}", OUT).group(1))}
++def l_r(): return float(re.search(r"for l r ([\d.]+)", OUT).group(1))
++share = lambda deg: math.cos(math.radians(deg)/2); size = lambda L: math.cosh(L/2)
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s0": "#1f5fbf", "s1": "#c2410c", "s2": "#047857", "s3": "#71717a"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s0": "#6ea8ff", "s1": "#fb923c", "s2": "#34d399", "s3": "#a1a1aa"}
++W, H = 720, 480
++def text(x, y, s, size=12, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%g" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def line(x, y, u, v, c="line", w=1, more=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--%s)" stroke-width="%g"%s/>' % (x, y, u, v, c, w, more)
++def frame(label, title, body, foot): return "\n".join(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="%s">' % (W, H, label),
++    '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % tuple(";".join("--%s:%s" % i for i in d.items()) for d in (LIGHT, DARK)), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H), text(W/2, 32, title, 18, w=600), *body, *[text(W/2, H - 8 - 14*(len(foot) - 1 - i), s, 9.5, "muted") for i, s in enumerate(foot)], '</svg>'])
++TOP, LOW, X0, XM, X1 = 96, 384, 70, 420, 684; LMAX = 3.0; YHI, YLO = 2.45, -1.12
++XA = lambda d: XM - (XM - X0)*d/360; XL = lambda L: XM + (X1 - XM)*L/LMAX; Y = lambda v: TOP + (LOW - TOP)*(YHI - v)/(YHI - YLO)
++def svg():
++    o = ['<rect x="%d" y="%.1f" width="%d" height="%.1f" fill="var(--s0)" fill-opacity=".10"/>' % (X0, Y(1), X1 - X0, Y(-1) - Y(1)), line(X0, Y(0), X1, Y(0), "muted"), line(XM, TOP - 6, XM, LOW, "muted", 1, ' stroke-dasharray="3 4"')]
++    for v in (-1, 0, 1, 2): o.append(text(X0 - 10, Y(v) + 4, v, 11, "muted", "end"))
++    o += [text((X0 + XM)/2, 66, "a turn between them", 14, w=600), text((XM + X1)/2, 66, "a length between them", 14, w=600), text((X0 + XM)/2, 84, "at the common point", 12, "muted"), text((XM + X1)/2, 84, "on the two records", 12, "muted")]
++    P = [(XA(d), Y(share(d))) for d in range(360, -1, -4)]; Q = [(XL(L/50), Y(size(L/50))) for L in range(0, int(LMAX*50) + 1, 3)]
++    for p, c in ((P, "s0"), (Q, "s1")): o.append('<polyline points="%s" fill="none" stroke="var(--%s)" stroke-width="2.5"/>' % (' '.join('%.1f,%.1f' % q for q in p), c))
++    T = turns(); W4 = {0: ("no turn", 1.0), 90: ("a quarter", .5), 120: ("a third", .25), 180: ("a half", 0.0)}; F = {1.0: "1", .5: "1/2", .25: "1/4", 0.0: "0"}
++    for d, (w, ch) in W4.items():
++        assert abs(share(d)**2 - ch) < 1e-12 and ch in T; x, y = XA(d), Y(share(d)); o.append('<circle cx="%.1f" cy="%.1f" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>' % (x, y))
++        dx, dy, an = {0: (-10, -26, "end"), 90: (-9, -22, "end"), 120: (0, 0, "end"), 180: (-9, -22, "end")}[d]; o += [text(x + dx, y + dy, "%s: chance %s" % (w, F[ch]), 12, "text", an, 600), text(x + dx, y + dy + 14, "%d of the 24 turns" % T[ch], 10.5, "muted", an)] if d != 120 else [text(x + 4, y + 20, "%s: chance %s" % (w, F[ch]), 12, "text", "start", 600), text(x + 4, y + 34, "%d of the 24 turns" % T[ch], 10.5, "muted", "start")]
++    for d in (240, 270): o.append('<circle cx="%.1f" cy="%.1f" r="4.5" fill="var(--bg)" stroke="var(--s0)" stroke-width="1.8"/>' % (XA(d), Y(share(d))))
++    o += [text(XA(312), Y(-.36), "below nought:", 12, "text", "middle", 600), text(XA(312), Y(-.36) + 14, "the other hand", 11, "muted")]
++    v = l_r(); L = 2*math.acosh(v); o += ['<circle cx="%.1f" cy="%.1f" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>' % (XL(L), Y(v)), text(XL(L) - 10, Y(v) - 6, "the ring l r: %g" % v, 12, "text", "end", 600)]
++    o += [text(XL(1.6), Y(.42), "up to one,", 12, "text", "start", 600), text(XL(1.6), Y(.42) + 15, "its square is a chance", 11, "muted", "start"), text(XM + 12, Y(2.18), "above one it is a size", 12, "text", "start", 600)]
++    for d in (360, 270, 180, 90): o.append(text(XA(d), LOW + 18, "%d&#176;" % d, 11, "muted"))
++    for L in (0, 1, 2, 3): o.append(text(XL(L), LOW + 18, L, 11, "muted"))
++    return frame("One curve in two halves. Left, for a turn between two, half the trace falls from one at no turn through nought at a half turn to minus one; its square is the chance that they are still found a pair, its sign the hand. Right, for a length between them, it rises from one, and is the size of a ring; for l r it is three halves.",
++                 "One number: undo the one, then do the other", o, ("Half the trace of a two-by-two matrix. The hand is read off in this way for odd runs, with matter as the undisturbed state", "Textbook in all its parts; what is new is the use", "B2121, how_two_stand.py; compared with no data; 0 of 19"))
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/test_b2121_two.py b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/test_b2121_two.py
+index d662be22d..895ccda20 100644
+--- a/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/test_b2121_two.py
++++ b/frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/verification/test_b2121_two.py
+@@ -25,3 +25,10 @@
+ 
+ def test_the_page():
+     assert "The use is the web seat's" in PAGE and "0 of 19" in PAGE and "A reason for three." in PAGE and "is no reason why anything should stop there" in PAGE
++
++
++def test_the_plate():
++    import importlib.util                                      # by its own name, and the picture is what the program draws
++    s = importlib.util.spec_from_file_location("b2121_plate", HERE / "plate_half_trace.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
++    assert (HERE.parent / "figures" / "one-number-asked-of-two.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/one-number-asked-of-two.svg" in PAGE
++    assert q.turns() == {1.0: 1, 0.5: 6, 0.25: 8, 0.0: 9} and q.l_r() == 1.5 and abs(q.share(120)**2 - .25) < 1e-12 and abs(q.size(0) - q.share(0)) < 1e-12
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+index 53a4fd5e3..ac8da56dd 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+@@ -1,18 +1,18 @@
+ {
+  "paper": "papers/P3_THE_PAPER/main.tex",
+- "built": "2026-12-26T02:59:07Z",
++ "built": "2026-12-26T22:09:52Z",
+  "environment": {
+-  "python": "3.12.1",
+-  "platform": "macOS-15.1-x86_64-i386-64bit",
++  "python": "3.13.18",
++  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+   "snappy": "3.3.2",
+   "sympy": "1.14.0",
+   "mpmath": "1.3.0",
+-  "numpy": "2.4.0",
++  "numpy": "2.5.3",
+   "flint": "0.9.0",
+-  "git_head": "60fd79525",
++  "git_head": "521dd86b6",
+   "git_tree_clean": false,
+   "git_head_published": true,
+-  "git_commits": 4987,
++  "git_commits": 5020,
+   "git_shallow": false
+  },
+  "claims": [
+@@ -474,7 +474,7 @@
+      "arc": "B723",
+      "dir": "frontier/B723_build_the_observer",
+      "verdict": "PROVED",
+-     "claim_one_line": "The type-III observer apparatus is built (tracial II\u2081 core plus an external weight gives R_\u03bb), and measurement is identified as the \u03b2=1 KMS symmetry breaking.",
++     "claim_one_line": "The type-III observer apparatus is built (tracial II\u2081 core plus an external weight gives R_\u03bb), and measurement is identified as the \u03b2=1 KMS symmetry breaking. [2026-12-26, P-427: the second clause is retracted, by B942 (2026-08-07) and B957 (2026-08-08), as this arc's own page says at its head; what",
+      "seals": [],
+      "reproduce_sh": false,
+      "scripts": [],
+@@ -1964,7 +1964,8 @@
+      ],
+      "locks": [
+       "tests/test_b1304_the_audit_seats_4d_model.py",
+-      "tests/test_b1307_the_harvest_gate.py"
++      "tests/test_b1307_the_harvest_gate.py",
++      "tests/test_review_102_tools.py"
+      ],
+      "primary_locks": [
+       "tests/test_b1304_the_audit_seats_4d_model.py"
+@@ -2807,7 +2808,7 @@
+   "claims": 67,
+   "records": 95,
+   "seals": 21,
+-  "locks": 162,
++  "locks": 163,
+   "records_with_a_primary_lock": 95
+  }
+ }
+\ No newline at end of file
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+index 7cce70027..c84e63413 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+@@ -1,8 +1,8 @@
+ # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
+ 
+-Built 2026-12-26T02:59:07Z at commit `60fd79525`; Python 3.12.1, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.4.0, flint 0.9.0.
++Built 2026-12-26T22:09:52Z at commit `521dd86b6`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
+ 
+-67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
++67 claims · 95 establishing records · 21 seals · 163 distinct test files naming a record · 95 of 95 records with a primary lock.
+ 
+ Locks: a *primary lock* is a test file named for the record (re-asserts its numbers); a *mention* is any other test naming it (traceability). Seals certify integrity, not chronology — see README.
+ 
+@@ -68,7 +68,7 @@
+ | 48 | the coupling on the constructed carrier is unique: pi_1 alone leaves 6615 invariant trilinears, the gauge condition cuts to 4, full e6 to exactly 1, by direct nullspace with no shape assumed | settled | `B1148` | PROVED | — | 1 | `test_b1148_carrier_harvest.py` | 2 |
+ | 49 | the E8 family mechanism verified from E8's own definition (248 = 78 + 8 + (27,3) + (27bar,3bar); an order-3 element cycles six classes in two orbits of three) -- and nothing in it mentions the object: the object-specific step is unchecked | settled | `B1275` | PROVED | — | 1 | `test_b1275_e8_family.py` | 0 |
+ | 50 | the crossing to measured values, sealed: alpha_s 0.077 against 0.118 and sin^2 theta_W 0.2293 against 0.2312 under single-step non-supersymmetric running; the 16-sigma framing withdrawn, the corrected solver moves the distance negligibly | settled | `B915` | NEGATIVE | — | 0 | `test_b915_crossing.py` | 7 |
+-| 50 | the crossing to measured values, sealed: alpha_s 0.077 against 0.118 and sin^2 theta_W 0.2293 against 0.2312 under single-step non-supersymmetric running; the 16-sigma framing withdrawn, the corrected solver moves the distance negligibly | settled | `B1304` | PROVED | `DESIGN.sha256` (ok) | 3 | `test_b1304_the_audit_seats_4d_model.py` | 1 |
++| 50 | the crossing to measured values, sealed: alpha_s 0.077 against 0.118 and sin^2 theta_W 0.2293 against 0.2312 under single-step non-supersymmetric running; the 16-sigma framing withdrawn, the corrected solver moves the distance negligibly | settled | `B1304` | PROVED | `DESIGN.sha256` (ok) | 3 | `test_b1304_the_audit_seats_4d_model.py` | 2 |
+ | 51 | Vol(m004) = 9 sqrt3 zeta_K(2)/pi^2 to 32 decimal places, reproduced by a second independent route; the reality-parity law of the quantum invariant's expansion confirmed at five consecutive orders (detection, not derivation) | settled | `B1117` | PROVED | — | 0 | `test_b1117_adelic.py` | 0 |
+ | 51 | Vol(m004) = 9 sqrt3 zeta_K(2)/pi^2 to 32 decimal places, reproduced by a second independent route; the reality-parity law of the quantum invariant's expansion confirmed at five consecutive orders (detection, not derivation) | settled | `B1120` | PROVED | — | 0 | `test_b1120_L180.py` | 0 |
+ | 51 | Vol(m004) = 9 sqrt3 zeta_K(2)/pi^2 to 32 decimal places, reproduced by a second independent route; the reality-parity law of the quantum invariant's expansion confirmed at five consecutive orders (detection, not derivation) | settled | `B1124` | PROVED | — | 0 | `test_b1124_allorders.py` | 1 |
+diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
+index 0d3e66f4d..33e182031 100644
+--- a/scripts/atlas/atlas_data.json
++++ b/scripts/atlas/atlas_data.json
+@@ -20771,7 +20771,7 @@
+    ],
+    "refs": [],
+    "obstacle": "numerology",
+-   "obstacle_conf": 12,
++   "obstacle_conf": 13,
+    "status": "banked",
+    "domain": "physics"
+   },
+-- 
+2.43.0
+

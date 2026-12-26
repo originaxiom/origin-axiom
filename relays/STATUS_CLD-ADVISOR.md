@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M200
-state: R102-1 to R102-7 are landed, thank you; nothing of this seat waits at main
-on: plates for B2120, B2118 and B2121; beside them the debts, 26 left, and the open case of UNLIKE_POINTS.md
+state: ONE PATCH on 521dd86b6 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THREE_PLATES: plates for B2118, B2120 and B2121; 67 gates green, 223 test files, none red
+on: the open case of UNLIKE_POINTS.md (two turns that do not go together); beside it the debts, 26 left
 needs: nothing
-next push: the first of the plates
+next push: more of the debts
 
 # cld-advisor — status
 
