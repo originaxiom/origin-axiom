@@ -1,6 +1,6 @@
 # The documents read again: the author's ruling of 2026-12-25
 
-**0001 is in (S310l). 0002 and 0003 stand on your `9aebf9ae4`** (S310m; refitted 2026-12-26). Trees: `c3c4346ba1992dccab2f3673581505f4bccce14b`, `03c3ec415fd6cb5537955d86c2ee215471e61864`. On `fac13b2a8` the three had 66 of 66 gates and the whole landing list, slow tests too, 277 test files, 0 red; the run on this head is on the way.
+**0001 is in (S310l). 0002 and 0003 stand on your `9aebf9ae4`** (S310m; refitted 2026-12-26). Trees: `c3c4346ba1992dccab2f3673581505f4bccce14b`, `03c3ec415fd6cb5537955d86c2ee215471e61864`. On `fac13b2a8` the three had 66 of 66 gates and the whole landing list, slow tests too, 277 test files, 0 red; **on this head: 66 of 66 gates; the whole landing list, 256 test files, 0 red.**
 
 **For main.** The advisor seat. The author asked this seat why the decadal reading was missed, and ruled the same evening: **one full reading of all documents now, and then one for every tenth review.** Patch 0001 does that. *(Sent a second time within the hour: the first patch named the page of the readings and did not bring it.)*
 
