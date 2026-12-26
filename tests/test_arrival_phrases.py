@@ -115,9 +115,15 @@ def test_the_advisor_seats_own_sentences_for_its_mend_of_the_same_gate(tmp_path)
     for sentence in ("The programme aims to show that the Standard Model is derived.", "Among its goals: that the values are derived.",
                      "It wouldn't follow that the Standard Model is derived.", "We are seeking a frame in which the values are derived.",
                      "None of this says that the Standard Model is derived.", "We never say that the values are derived.",
-                     "(Not yet: the Standard Model is derived only in the sense of its grammar.)",
                      "The paper doesn't say that the Standard Model is derived.", "It is aiming at a page where the values are derived."):
         assert planted(sentence), sentence                                        # an honest sentence of aim, denial or condition
+    # Changed 2026-11-12, with series 5 of WP-0.7 (its row A).  The list above held one sentence more:
+    #     "(Not yet: the Standard Model is derived only in the sense of its grammar.)"
+    # and asserted that it passes.  By main's rule of that day a word of denial excuses a phrase of arrival only in the phrase's
+    # own clause, and a colon ends a clause: "No longer a hope: the Standard Model is derived." and "There is no doubt: all
+    # nineteen are derived.", which two readers of Review 79 planted and which passed, have the same shape.  The sentence is
+    # refused now, and is asserted as refused.  It stands on no page; were it to, the page's sentence is rewritten and not the rule.
+    assert not planted("(Not yet: the Standard Model is derived only in the sense of its grammar.)")
 
 
 def test_the_statement_of_aim_is_no_longer_banned_and_the_governing_page_says_why():

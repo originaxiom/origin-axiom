@@ -221,3 +221,38 @@ def test_m156_the_sentence_names_the_files_and_keeps_routine_quiet():
     quiet = g.harvest_sentence("\n".join(out.splitlines()[1:3]))
     assert quiet == ("ok (no seat's branch is past its pin in this clone with anything to read; banking files only, which the "
                      "queue's runner reads: sm2)")
+
+
+def test_a_name_that_fits_two_branches_resolves_to_neither():
+    """P-812 (2026-12-26): of two branches with one last name the shorter was taken without a word"""
+    m = _mod()
+    m._branches_named.__defaults__[0]["origin"] = ["origin/a/web-seat", "origin/zz/web-seat", "origin/sm/banking", "origin/one"]
+    assert m._branches_named("origin", "web-seat") == ["origin/a/web-seat", "origin/zz/web-seat"] and m._resolve_branch("origin", "web-seat") is None
+    assert m._resolve_branch("origin", "one") == "origin/one" and m._resolve_branch("origin", "sm/banking") == "origin/sm/banking"
+    assert m._resolve_branch("origin", "sm2/banking") is None and m._resolve_branch("origin", "none") is None
+
+
+def test_the_run_names_the_two_branches_and_fails():
+    m = _mod()
+    seat = next(s for s in m.SEATS if not s.get("retired") and "/" not in s["branch"] and m._resolve_branch("origin", s["branch"]))
+    m._branches_named.__defaults__[0]["origin"].append("origin/zz/" + seat["branch"])
+    rep = m.run()
+    assert any("fits 2 branches of origin" in i and "origin/zz/" + seat["branch"] in i for i in rep["integrity"]), rep["integrity"]
+    assert "fits 2 branches" in rep["seats"][seat["key"]]["skipped"]
+
+
+def test_a_harvest_gate_that_read_no_branch_fails_and_one_that_read_some_says_which_not(monkeypatch):
+    """main's word (M10): a gate that could read no seat's branch is refused with its reason, as a shallow clone is"""
+    spec = importlib.util.spec_from_file_location("gates_for_harvest_answer", ROOT / "scripts" / "gates" / "gates.py")
+    g = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(g)
+    none = "  harvest-debt\n    codex    SKIPPED: retired (tag x)\n    sm       SKIPPED: ref origin/sm-derivation not fetched\n"
+    read = "    agy      head 05e6caab pin 05e6caab (+0 commits) index 0 rows 82\n"
+    monkeypatch.setattr(g, "_debt_checker", lambda *a: (0, none))
+    ok, said = g.gate_harvest_debt()
+    assert ok is False and "refused: no seat's branch is in this clone (1 not read: sm," in said and "codex" not in said
+    monkeypatch.setattr(g, "_debt_checker", lambda *a: (0, none + read))
+    ok, said = g.gate_harvest_debt()
+    assert ok is True and "1 seat(s) not read in this clone: sm (ref origin/sm-derivation not fetched)" in said
+    monkeypatch.setattr(g, "_debt_checker", lambda *a: (0, read))
+    assert g.gate_harvest_debt() == (True, "ok (no seat's branch is past its pin in this clone)")

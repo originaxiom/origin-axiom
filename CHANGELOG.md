@@ -1,5 +1,12 @@
 # Changelog
 
+## S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
+
+- **Nine sentences that say the Standard Model is derived, planted by Review 79's readers, passed the gate that forbids them;** each is refused now. A phrase is found over a line break, through marks of emphasis and with up
+  to two words inside it; a denial excuses it only in its own clause and before it. On the pages of the record nothing new is found, and the three old lines keep their keys.
+- **A seat's branch whose name fits two is refused by name** (the shorter was taken without a word), and the harvest gate fails where it could read no seat's branch at all; where it read some, it says which it did not.
+- Both were built on 2026-11-12 as patches 13 and 2 of the fifth enforcement series and set aside on 2026-11-26. P-812 says which of its findings are closed and which five patches of that series are still owed.
+
 ## S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
 
 - The identification baseline and the attribution table were compared with their state at the rule's anchor alone, so a ceiling that fell and rose back passed with no record. Each is held now to the lowest it has stood at

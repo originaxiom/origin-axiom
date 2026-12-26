@@ -9,6 +9,7 @@ Design rules: no network, no heavy imports, stdlib only; a gate returns (ok, det
 whitelists are explicit frozen constants in this file (auditable, versioned).
 """
 import base64
+import bisect
 import collections
 import fnmatch
 import hashlib
@@ -2492,10 +2493,21 @@ def gate_harvest_debt():
     if rc != 0:
         # CHANGED 2026-12-24 (main's M156): the tool says why in its last lines, and a refusal showed its first 500 characters
         return False, out.replace("\n", " | ")[-500:]
+    if not re.search(r"^\s+\S+\s+head \S+ pin \S+", out, re.M):         # it found nothing wrong among none (P-812; main's M10: refused, as a shallow clone is)
+        why = _seats_not_read(out)
+        return False, ("refused: no seat's branch is in this clone (%d not read: %s%s). This gate reads each seat's branch against the harvest ledger, and it "
+                       "could read none. Fetch the seats' branches" % (len(why), "; ".join("%s, %s" % u for u in why[:3]), " ..." if len(why) > 3 else ""))
     # A seat whose branch has moved past its pin is not a failure for 21 days, and the gate said a bare "ok" meanwhile: on
     # 2026-11-11 the advisor seat's third re-audit sat fetched and unread for eight hours while main landed twice (B1880).  The
     # sentence now names every seat past its pin, and the runner prints it at every push.
-    return True, harvest_sentence(out)
+    why = _seats_not_read(out)
+    return True, harvest_sentence(out) + ("; %d seat(s) not read in this clone: " % len(why) + ", ".join("%s (%s)" % u for u in why[:3])
+                                          + (" and %d more" % (len(why) - 3) if len(why) > 3 else "") if why else "")
+
+
+def _seats_not_read(tool_output):
+    """(seat, why) for every seat the tool did not read and that is not retired"""
+    return [(seat, why.strip()) for seat, why in re.findall(r"^\s+(\S+)\s+SKIPPED: (.*)$", tool_output, re.M) if not why.startswith("retired")]
 
 
 def harvest_sentence(tool_output):
@@ -3500,6 +3512,83 @@ ARRIVAL_NEGATION = PRETENSE_NEGATION + ("none", "nothing", "0 of 19", "neither",
 _ARRIVAL_NEG_RE = re.compile(r"(?<![a-z0-9])(?:(?:not|no|never|without|none|nothing|neither|nor|cannot|whether|if|until|unless|sought|0 of 19|to be)(?![a-z0-9])"
                              r"|(?:aim|goal|seek|would)[a-z']*)|n't(?![a-z0-9])")
 _ARRIVAL_SENTENCE_END = re.compile(r"[.!?](?=[\s\"'*_)\]])|\n\s*\n|\n\s*(?:[-*+>]|\d+[.)])\s|\n\s*#+\s|\|")
+# Built 2026-11-12 (WP-0.7, series 5), set aside with it, on main 2026-12-26 (P-812): a sentence of arrival is read as a reader reads it.  Review 79's two readers planted nine sentences, and
+# all nine passed (R79-SM-44, R79-SM-45, row 25 of main's table).  Four things let them through, each kept above as it stood:
+#   - a phrase was looked for as one run of characters on one line: "the Standard Model is now derived" and "the Standard Model"
+#     with "is derived" on the next line were not found;
+#   - a word of denial anywhere in the phrase's sentence excused it: "Without a single free parameter, the Standard Model is
+#     derived." passed on "without", "There is no doubt: all nineteen are derived." on "no";
+#   - a word of aim was matched from its start and could run on: "aimless" excused;
+#   - the sentence's own part was cut to its last 160 characters before it was read, and the cut could make "claim" into "aim".
+# The rule, as main settled it (its M10 and M11, each the stricter option):
+#   - a word of DENIAL excuses a phrase only in the clause that carries the phrase, and only when it stands before the phrase
+#     or inside it.  A clause ends at a comma, a semicolon, a colon, a bracket or a dash.  A clause that begins with "that" is
+#     read with the clause before it ("Among its goals: that the values are derived.");
+#   - a word of CONDITION excuses across its sentence;
+#   - whole words only, and nothing cut: the words of aim are the whole forms below, and the sentence's own part is read whole.
+# A word of AIM is read as a word of denial is, in its own clause and before the phrase.  Main's two messages name denial and
+# condition and not aim; this is the stricter of the two readings, taken by the session that built it, and main's to change.
+# What this reader cannot see, said here: it reads a form of English.  With no comma the first of the nine still passes
+# ("Without a single free parameter the Standard Model is derived."), and so does a denial about something else that stands in
+# the phrase's own clause.  A sentence of arrival in other words than the listed phrases is not looked for, as before.
+_ARRIVAL_JOIN = r"[*_`]*(?:[ \t]+|[ \t]*\n[ \t>]*)[*_`]*"      # between two words: white space, or ONE line break (a quotation's mark with it), and marks of emphasis
+_ARRIVAL_WORD = r"[a-z0-9][a-z0-9'\u2019-]*"
+ARRIVAL_WORDS_INSIDE = 2                                       # at most this many words may stand between two words of a phrase
+_ARRIVAL_CLAUSE_END = re.compile(r"[,;:()]|\s-+\s|[\u2013\u2014]")
+_ARRIVAL_DENIAL = re.compile(r"(?<![a-z0-9])(?:not|no|never|without|none|nothing|neither|nor|cannot|0 of 19|to be)(?![a-z0-9])|(?<=[a-z])n['\u2019]t(?![a-z0-9])")
+_ARRIVAL_AIM = re.compile(r"(?<![a-z0-9])(?:aim|aims|aimed|aiming|goal|goals|seek|seeks|seeking|sought)(?![a-z0-9])")
+_ARRIVAL_CONDITION = re.compile(r"(?<![a-z0-9])(?:whether|if|until|unless|would)(?![a-z0-9])")
+_ARRIVAL_THAT = re.compile(r"[\s\"'\u201c\u201d\u2018\u2019*_`]*that(?![a-z0-9])")
+
+
+def _arrival_pattern(phrase, inside):
+    """the phrase with any white space or one line break between its words, and at most `inside` other words at each joint"""
+    gap = r"(?:%s%s){0,%d}" % (_ARRIVAL_JOIN, _ARRIVAL_WORD, inside)
+    return re.compile((gap + _ARRIVAL_JOIN).join(re.escape(w) for w in phrase.split(" ")))
+
+
+def _arrival_flat(text):
+    return re.sub(r"\s+", " ", text)
+
+
+def arrival_excuse(before, phrase, after=""):
+    """(the word that excuses, its kind) for a phrase of arrival, or None.  `before` and `after` are the parts of the phrase's own
+    sentence on either side of it, each whole; `phrase` is the phrase as it stands, with any word that stands inside it."""
+    before, phrase, after = (_arrival_flat(t.lower()) for t in (before, phrase, after))
+    m = _ARRIVAL_CONDITION.search(before + " " + phrase + " " + after)
+    if m: return m.group(0), "condition"
+    parts = []; at = 0
+    for c in _ARRIVAL_CLAUSE_END.finditer(before):
+        parts.append(before[at:c.start()]); at = c.end()
+    own = before[at:]
+    while parts and _ARRIVAL_THAT.match(own):          # "Among its goals: that the values are derived."
+        own = parts.pop() + " " + own
+    for rx, kind in ((_ARRIVAL_DENIAL, "denial"), (_ARRIVAL_AIM, "aim")):
+        m = rx.search(own + " " + phrase)
+        if m: return m.group(0), kind
+    return None
+
+
+def arrival_places(low, phrases=None, inside=None):
+    """every place a phrase of arrival stands in the lower-cased text `low`: (start, end, the phrase, the words inside it, the
+    sentence's part before it, the phrase as it stands, the sentence's part after it).  A place that two phrases fit is given
+    once, to the phrase that fits it with the fewest words inside."""
+    phrases = ARRIVAL_PHRASES if phrases is None else phrases
+    inside = ARRIVAL_WORDS_INSIDE if inside is None else inside
+    marks = list(_ARRIVAL_SENTENCE_END.finditer(low))
+    ends = [0] + [e.end() for e in marks]; starts = [e.start() for e in marks] + [len(low)]
+    taken = []; out = []
+    for n in range(inside + 1):
+        for p in phrases:
+            for m in _arrival_pattern(p, n).finditer(low):
+                s, e = m.span()
+                if any(s < b and a < e for a, b in taken): continue
+                taken.append((s, e))
+                extra = len(re.findall(_ARRIVAL_WORD, re.sub(r"[*_`]", "", low[s:e]))) - len(re.findall(_ARRIVAL_WORD, p))
+                out.append((s, e, p, extra, low[ends[bisect.bisect_right(ends, s) - 1]:s], low[s:e], low[e:starts[bisect.bisect_left(starts, e)]]))
+    return sorted(out)
+
+
 ARRIVAL_EXEMPT = PRETENSE_EXEMPT + ("GOVERNANCE.md", "docs/README_HISTORY.md", "docs/MAIN_GOAL_HISTORY.md", "docs/POINT_REGISTER.md", "docs/LEAD_REGISTER.md", "docs/OPEN_LEADS.md",
                                     "docs/LOOK_LEDGER.md", "docs/FAILURE_ATLAS.md")      # the page that states the rule; dated history; registers that quote what was said
 ARRIVAL_BASELINE = 3      # frozen at B1878 (2026-11-11), may only shrink: a plan of 2026-07-24 ("the program derived the Standard Model's
@@ -3545,17 +3634,19 @@ def arrival_sentences(root=None):
             low = open(os.path.join(root, rel), errors="replace").read().lower()
         except OSError:
             continue
-        for p in ARRIVAL_PHRASES:
-            for m in re.finditer(re.escape(p), low):
-                before = low[max(0, m.start() - 400):m.start()]
-                ends = [e.end() for e in _ARRIVAL_SENTENCE_END.finditer(before)]
-                own = re.sub(r"\s+", " ", before[ends[-1]:] if ends else before[-64:])        # the phrase's own sentence, up to the phrase
-                if _ARRIVAL_NEG_RE.search(" " + own[-160:] + " "): continue      # a denial, a condition or a statement of aim, in its own sentence
-                after = low[m.end():m.end() + 200]
-                stop = _ARRIVAL_SENTENCE_END.search(after)
-                sentence = (own[-160:] + p + re.sub(r"\s+", " ", after[:stop.start()] if stop else after[:64])).strip()
-                key = hashlib.sha256(("%s|%s|%s" % (rel, p, sentence)).encode("utf-8")).hexdigest()[:12]
-                out.append((key, rel, p, sentence))
+        # until 2026-12-26: `for m in re.finditer(re.escape(p), low)`, and `if _ARRIVAL_NEG_RE.search(" " + own[-160:] + " "): continue`
+        for start, end, p, extra, whole_before, as_it_stands, whole_after in arrival_places(low):
+            if arrival_excuse(whole_before, as_it_stands, whole_after): continue      # a denial or an aim in its own clause, or a condition in its sentence
+            # the key is made as it was made before series 5, so that a line frozen by key keeps its key: from the 160 characters
+            # before the phrase and what follows it to the sentence's end.  A phrase with a word inside it is keyed as it stands.
+            before = low[max(0, start - 400):start]
+            ends = [e.end() for e in _ARRIVAL_SENTENCE_END.finditer(before)]
+            own = re.sub(r"\s+", " ", before[ends[-1]:] if ends else before[-64:])
+            after = low[end:end + 200]
+            stop = _ARRIVAL_SENTENCE_END.search(after)
+            sentence = (own[-160:] + (p if not extra else _arrival_flat(as_it_stands)) + re.sub(r"\s+", " ", after[:stop.start()] if stop else after[:64])).strip()
+            key = hashlib.sha256(("%s|%s|%s" % (rel, p, sentence)).encode("utf-8")).hexdigest()[:12]
+            out.append((key, rel, p, sentence))
     return out
 
 

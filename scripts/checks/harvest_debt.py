@@ -295,17 +295,24 @@ def _remotes():
     return set(out.split()) if rc == 0 else set()
 
 
-def _resolve_branch(remote, short, _cache={}):
-    """the remote-tracking ref whose last path segment is `short` (unique on every remote here), or None."""
+def _branches_named(remote, short, _cache={}):
+    """every remote-tracking ref of `remote` that the name `short` fits: by its last path segment, or in full where the name has a slash"""
     if remote not in _cache:
         rc, out = _git("for-each-ref", "--format=%(refname:short)", f"refs/remotes/{remote}")
         _cache[remote] = [l.strip() for l in out.splitlines() if l.strip()] if rc == 0 else []
     # CHANGED 2026-11-27 (S306p): a name with a slash is the branch's full path under the remote, matched exactly; the banking
     # seats' branches `sm2/banking` and `sm/banking` share their last segment
     if "/" in short:
-        return f"{remote}/{short}" if f"{remote}/{short}" in _cache[remote] else None
-    hits = [r for r in _cache[remote] if r.rsplit("/", 1)[-1] == short]
-    return sorted(hits, key=len)[0] if hits else None
+        return [f"{remote}/{short}"] if f"{remote}/{short}" in _cache[remote] else []
+    return sorted(r for r in _cache[remote] if r.rsplit("/", 1)[-1] == short)
+
+
+def _resolve_branch(remote, short):
+    """the one remote-tracking ref that `short` fits, or None: where none fits, and where more than one does.  Of two that fit, the shorter was
+    taken without a word, so a second seat's branch of the same last name would have been read in place of the first (P-812; built 2026-11-12,
+    on main 2026-12-26).  The run below names the branches that fit, and fails."""
+    hits = _branches_named(remote, short)
+    return hits[0] if len(hits) == 1 else None
 
 
 def _rev(ref):
@@ -824,6 +831,11 @@ def run(fetch=False, strict=False):
                 s["skipped"] = f"retired, but its tag {seat['retired']} is missing"
                 report["integrity"].append(f"{k}: {s['skipped']}")
             totals["skipped"] += 1
+            continue
+        fits = _branches_named(canon, seat["branch"])
+        if len(fits) > 1:
+            s["skipped"] = f"the name {seat['branch']} fits {len(fits)} branches of {canon}: {', '.join(fits)}"
+            report["integrity"].append(f"{k}: {s['skipped']}. A seat's branch is named so that it fits one")
             continue
         ref = _resolve_branch(canon, seat["branch"])
         head = _rev(ref) if ref else None

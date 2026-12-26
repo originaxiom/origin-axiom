@@ -23179,3 +23179,9 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 **What happened.** We keep a count of some old faults, and the count may only go down. But the check looked only at the first day and today. If the count went from two to nothing and back to two, it saw two and two, and was content.
 
 **What changed.** It looks at every step in between. Once the count is lower, that is the new line.
+
+## 2026-12-26 — Saying it with a comma (S311e)
+
+**What happened.** No page of ours may say that we have derived the Standard Model, since we have not. A check looks for that sentence. In November two readers wrote it in nine ways, and all nine got past: a line break in the middle was enough, or "Without question," in front.
+
+**What changed.** The check reads the sentence now as a person would. All nine are stopped. We had built this in November and put it on the shelf. It is off the shelf.
