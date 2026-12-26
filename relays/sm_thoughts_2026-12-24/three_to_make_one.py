@@ -67,3 +67,12 @@ seen = {tuple(sorted(names[k] for k in left)) for left in none}; print("  with n
 print("  Q, u and e carry three different thirds in every one of the 60 ways:", all(len({(next(x for x in set(w) if w.count(x) == 3) * c + next(x for x in set(w) if w.count(x) == 2) * v) % 3 for c, v in ((1, 1), (2, 0), (0, 2))}) == 3 for w in ways))
 # against it: a crease that is a thin tube with a field of the charge inside. Along diag(2, 2, 2, -3, -3) times s the way round is a third on three letters and nothing on two
 tubes = [F(k, 6) for k in range(-6, 7) if (2 * F(k, 6)) % 1 == F(1, 3) and (3 * F(k, 6)) % 1 == 0]; print("against it: a smooth tube along the charge with that way round it: s =", [str(x) for x in tubes], "| the sum over the letters vanishes: %s | then T done twice is nothing at the two points, and one copy leaves %d of each state: a whole family, the missing states bound to the tube" % (all(3 * 2 * x - 2 * 3 * x == 0 for x in tubes), 2 * F(1, 2)))
+# not only the flat ones: the tick done n times, n odd. The least crease with which the own spin comes back (B2064, theorem 1: m (1/2 + 2b) and m (1/2 - 2b) both a half, b the turn of the cube over two), and what stands for a plain piece with a phase of the turn
+def power(n): a, b, c, d = 1, 0, 0, 1; [(a, b, c, d) for _ in range(0)]; M = [[1, 0], [0, 1]]; [M.__setitem__(slice(None), [[M[0][0] + M[0][1], M[0][0]], [M[1][0] + M[1][1], M[1][0]]]) for _ in range(n)]; return M
+rows = []
+for n in range(1, 26, 2):
+    M = power(n); t, dt = M[0][0] + M[1][1], M[0][0] * M[1][1] - M[0][1] * M[1][0]; back = all((M[r][c] - (r == c)) % 2 == 0 for r in range(2) for c in range(2)); b2 = F(0) if back else F(1, 3)
+    crease = next(m for m in range(1, 13) if all((m * (F(1, 2) + e * b2)) % 1 == F(1, 2) for e in (1, -1)))
+    # a step under a phase z of the turn needs z among the run's own numbers: x x - t x + dt has no root of one that is nothing after 2, 3 or 6 times
+    step = any(p == 0 for p in (1 - t + dt, 1 + t + dt, dt - 1 or t + 1, dt - 1 or t - 1)); rows.append((n, t % 2 == 0, back, crease, step)); assert dt == -1
+print("the tick done n times, n odd up to 25: the parities are back just if 3 divides n: %s | the crease is of order 1 then and 3 otherwise: %s | a sign on the records just where there is no crease: %s | a step besides the constant, for any phase of the turn: %s" % (all(r[2] == (r[0] % 3 == 0) for r in rows), all(r[3] == (1 if r[0] % 3 == 0 else 3) for r in rows), all(r[1] == (r[3] == 1) for r in rows), any(r[4] for r in rows)))
