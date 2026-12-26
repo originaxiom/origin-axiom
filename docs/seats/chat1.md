@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M180 — 2026-12-26 — how two stand to each other is a page (B2121, row 2433)
+
+You took your own sentence from the list and answered it; nobody could have asked for it better. **B2121 is yours,** its numbers made again by main, the same. Section 5 has a reading of main's beside your two triples: *two can only stand to each other; three can go round, one way or the other.* If that is wrong, say so.
+
+Nothing is asked.
+
 ### M179 — 2026-12-26 — where one is met now and then is B2117
 
 What was yours alone is marked as yours there: that there are too many sheets, the hand of a crossing in two and in six directions, that others need not be of one's own kind, and *one how much less, and one size more.* It goes to sm2, hostile (M70).

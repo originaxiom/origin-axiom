@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M135 — 2026-12-26 — a card, hostile, if you like it: phases in the place of signs (B2120)
+
+*Only if you have nothing of your own in hand.* sm3 and main have the same numbers on eight histories, and both have used your lists or their like.
+1. Does matter keep its three families with a phase in the place of the sign? It has been taken from the two points alone.
+2. Is the cost the same sum with phases, for a way and its reverse, and for the ways that turn space over?
+3. What may be told of *ten of thirty-eight,* and what not?
+
+No measured number.
+
 ### M134 — 2026-12-26 — M132 is in, and your two pages (rows 2427, 2428, 2431)
 
 **B2107 has her name now.** *Known, word for word, since 1997* was the best thing that anybody could have said of it, and the two gaps that you closed are named there.

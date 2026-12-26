@@ -3251,6 +3251,10 @@ def gate_lock_own_modules():
     if two:
         return False, "; ".join("`import %s` means %s" % (n, " and ".join("%s to %s" % (f, w[0]) for f, w in list(by.items())[:2])) for n, by in two[:4]) + \
             ": in one run the first of them answers both; load it by its path"
+    # ADDED 2026-12-26 (main's M198)
+    hid = m.hiding(ROOT)
+    if hid:
+        return False, "%d program(s) with the name of an installed module, which every test after them would be given in its place: %s; give it another name" % (len(hid), ", ".join(hid[:4]))
     return True, "no lock imports its own module bare where another arc defines one of its name"
 
 
@@ -3432,8 +3436,8 @@ def gate_review_core():
 
 def gate_documents_read():
     """step 7 of the review's protocol, by the author's ruling of 2026-12-25 (P-885): all documents are read, room by room, for Review 100 and
-    for every tenth review after it, and from Review 101 each review names every declared debt older than two reviews. The review after the
-    reading fell due is not entered without it (scripts/review/documents.py, which says what the check cannot see)"""
+    for every tenth review after it, and from Review 101 each review names every declared debt older than two reviews. That review
+    is not entered without it (R102-7; scripts/review/documents.py, which says what the check cannot see)"""
     import importlib.util
     spec = importlib.util.spec_from_file_location("documents_for_gate", os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "review", "documents.py"))       # read at ROOT
@@ -3570,13 +3574,23 @@ def arrival_excuse(before, phrase, after=""):
     return None
 
 
+def _arrival_unquoted(low):
+    """the text with the marks of a quotation blanked on every line of it but the first, at the same length: a new line of a quotation is no end of a sentence, a
+    blank line or a list inside it is one (R102-4, 2026-12-26: an honest denial that ran over two quoted lines was refused)"""
+    out, inside = [], False
+    for line in low.split("\n"):
+        m = re.match(r"[ \t]*>[ \t>]*", line)
+        out.append(line if not (m and inside) else " " * m.end() + line[m.end():]); inside = bool(m)
+    return "\n".join(out)
+
+
 def arrival_places(low, phrases=None, inside=None):
     """every place a phrase of arrival stands in the lower-cased text `low`: (start, end, the phrase, the words inside it, the
     sentence's part before it, the phrase as it stands, the sentence's part after it).  A place that two phrases fit is given
     once, to the phrase that fits it with the fewest words inside."""
     phrases = ARRIVAL_PHRASES if phrases is None else phrases
     inside = ARRIVAL_WORDS_INSIDE if inside is None else inside
-    marks = list(_ARRIVAL_SENTENCE_END.finditer(low))
+    low = _arrival_unquoted(low); marks = list(_ARRIVAL_SENTENCE_END.finditer(low))
     ends = [0] + [e.end() for e in marks]; starts = [e.start() for e in marks] + [len(low)]
     taken = []; out = []
     for n in range(inside + 1):

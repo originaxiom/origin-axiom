@@ -160,6 +160,7 @@ def main(argv, repo=ROOT, out=sys.stdout):
     print("folders written from %s: %s" % (held, ", ".join("%s %d file(s)" % (f, len(work[f])) for f in folders_spec)), file=out)
     print("plants applied: %d (%s)" % (len(plants), ", ".join("%s %d" % (f, n) for f, n in per.items())), file=out)
     print("the plant list's SHA-256: %s" % hashlib.sha256(raw).hexdigest(), file=out)
+    print("before the review lands: a new block of it on docs/LEAD_REGISTER.md and docs/PRICED_DOORS.md, or views-fresh refuses the landing", file=out)
     return 0
 
 

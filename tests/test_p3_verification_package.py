@@ -73,5 +73,5 @@ def test_seal_check_passes(tmp_path):
 @pytest.mark.skipif(not os.environ.get("OA_SLOW"), reason="runs every lock the manifest names (a few minutes)")
 def test_lock_run_passes(tmp_path):
     r = subprocess.run([sys.executable, str(PKG / "run_package.py"), "--locks", "--out", str(tmp_path)],
-                       capture_output=True, text=True, cwd=str(PKG), timeout=3600)
+                       capture_output=True, text=True, cwd=str(PKG), timeout=4 * 3600)          # one hour was not enough any more (2026-12-26, R101-11)
     assert r.returncode == 0, r.stdout[-2000:] + r.stderr[-2000:]

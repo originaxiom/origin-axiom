@@ -23485,3 +23485,19 @@ And the five pages that had lain there since the afternoon we made again, from t
 There is one thing less on the page of the argument tonight. We had asked for a world with exactly one number of dimensions, and five and four had come out, and we had been glad. *A world has the number of dimensions that it has,* somebody wrote who had not seen what we thought. *It does not know how many others would have passed.* So the five stands there now as what it is. We put it in.
 
 0 of 19.
+
+## 2026-12-26 — What is left over (S311s)
+
+Five people share a cake that has been cut before they came. If there are ten pieces, or fifteen, everybody gets the same and nobody is told from anybody. If one is left over, somebody gets it, and is alone. If two are left over, it is fairer that two get one each than that one gets both.
+
+That is all. That is why three and two.
+
+It came from somebody who had asked what happens if a letter may carry any phase and not only a sign, and who had written beside the rule how often it might fail. It failed once more than that, and then again. *I went on after the first fall,* it says at the end; *the second try was mine to make, and it fell as well.* So there is no rule, only that it leans that way, and nobody knows who cuts the cake.
+
+*The other thing came from somebody who had found its own old sentence on a list of things that lie about.* There is no word in this record, it said, on how the parts of a whole stand to each other. That was in the afternoon. In the evening there was one. Two begin as each other's opposite. The one goes, the other stays. How do they stand? Undo what the one has done, then do what the other has done, and see how far that is from nothing.
+
+And it is always the same number. Where everything is at rest it is a chance. Its sign is the hand. And on the records themselves, where things grow, it is how large the way was that the one has gone.
+
+Three have something more to say. There is one that comes after, and one that came before.
+
+0 of 19.

@@ -26,15 +26,16 @@ THE RULE (checked here)
    open DEBT row is named in the register's ranked list (the section headed "## The debts, by load"), and that list names
    only open DEBT rows: debts are worked in that order.
 7. DIRECTION LEADS AGE (the owner's ruling of 2026-11-04 on P-659, M1): a [LEAD] row that comes from the owner (source OW),
-   from the brainstorms re-read or a brainstorm (BS), a meditation, the framing ledger (FL-nn) or a review (R7n) ages like a
+   from the brainstorms re-read or a brainstorm (BS), a meditation, the framing ledger (FL-nn) or a review (from R70 on) ages like a
    debt: unmoved for STALE_DAYS it fails unless ESCALATED -- its first step run, a dated decline, or put to the owner.
    Phase-in: the clock starts at M1_START for rows older than it.
 8. A HOST CANNOT CLOSE OVER ITS CHILDREN (M2, M3): a row that says "joined under P-H" or "merged into P-H" keeps its own
    disposition, and P-H cannot be DONE while it is open; an umbrella row listing "children P-..." cannot be DONE while a
    listed child is open.
-9. AUDIT-ROOM DRAFTS LAND OR ARE DECLINED (M6): an open row citing a gitignored audit/ path fails once its moved date is
+9. AUDIT-ROOM DRAFTS LAND OR ARE DECLINED (M6): an open row, one that waits for the owner among them (R102-5), citing a gitignored audit/ path fails once its moved date is
    more than DRAFT_DAYS old (STALE_DAYS for rows older than M1_START, the phase-in), unless its where carries
    DRAFT-DECLINED(YYYY-MM-DD: reason) -- land the draft (cite the tracked path) or decline it.
+10. NO STAMP FROM THE FUTURE (R102-5, 2026-12-26): a date more than a day after the day of the run is a fault, in `moved` and in ESCALATED; it counted as fresh.
 Every run also prints the open OWNER rows (M6: every report to the owner lists them) and, report-only until CARRY_FROM,
 the carry scan (M4): a FINDINGS line of an arc from B1833 on saying "owed", "carried forward", "not computed" or "never
 computed" whose arc no register row cites.
@@ -57,7 +58,7 @@ STALE_DAYS = 21
 M1_START = datetime.date(2026, 11, 4)   # the owner's ruling on P-659: direction leads and drafts age from here
 DRAFT_DAYS = 7
 CARRY_FROM = datetime.date(2026, 11, 18)   # M4 report-only before this date, failing from it
-DIRECTION_SRC = re.compile(r"\b(OW|BS)\b|^R7\d")
+DIRECTION_SRC = re.compile(r"\b(OW|BS)\b|^R(?:[789]\d|[1-9]\d\d)(?!\d)")      # a review from 70 on (R101-6, R102-5; until 2026-12-26 R7n alone)
 DIRECTION_POINT = re.compile(r"\bFL-\d+|Meditation")
 LINK_RE = re.compile(r"(?:joined under|merged into) (P-\d{3,})")
 CHILDREN_RE = re.compile(r"children ((?:P-\d{3,}(?:, | and |,)?)+)")
@@ -163,6 +164,13 @@ def check(text: str, root: pathlib.Path = ROOT, leads_text: str | None = None, t
             for path in PATH_RE.findall(where):
                 if not (root / path).exists() and not _in_history(root, path):
                     fails.append(f"{pid}: DONE names {path}, which does not exist")
+        for when in [moved, *ESC_RE.findall(where)]:                  # rule 10; a day of grace, since the day is that of the last commit
+            if _date(when) and (_date(when) - today).days > 1:
+                fails.append(f"{pid}: a stamp of {when}, {(_date(when) - today).days} days after today (rule 10)")
+        if disp == "OWNER" and _date(moved) and "audit/" in point + where and not DRAFT_DECLINED.search(where):
+            wait, limit = (today - max(_date(moved), M1_START)).days, DRAFT_DAYS if _date(moved) >= M1_START else STALE_DAYS
+            if wait > limit:
+                fails.append(f"{pid}: waits for the owner and cites an audit-room draft unmoved {wait} days (> {limit}) -- land it at a tracked path or mark DRAFT-DECLINED (rule 9, M6)")
         if disp in ("QUEUED", "LEAD"):
             named = set(re.findall(r"\bQ\d+\b", where))
             if not named:

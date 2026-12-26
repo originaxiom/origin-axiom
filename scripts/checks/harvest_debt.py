@@ -351,13 +351,17 @@ def _nums(text, pat, second=r"\d+"):
     """all ids matched by pat, with 'N-M' / 'N–M' ranges expanded (pat has a single group for N; the range's second operand must be
     the SAME kind of number -- `second` -- optionally re-prefixed like the first, e.g. 'R57–R60', 'sm:B1302–B1304', 'memos 174–178').
     B1306 D: the old grammar let '— B1163' or '— L171' after an id read as a range and minted hundreds of false ids."""
-    prefix = re.match(r"^(.*?)\(", pat).group(1) if "(" in pat else ""
+    # up to the first group that is counted: "(?:sm:B|sB)" opens the pattern of the SM seat, and the prefix came out empty (R102-1 a; 2026-12-26)
+    prefix = re.match(r"^(.*?)\((?!\?)", pat).group(1) if re.search(r"\((?!\?)", pat) else ""
     out = set()
-    for m in re.finditer(pat + r"(?:\s*[–—-]\s*(?:" + prefix + r")?(" + second + r")\b)?", text):
+    # the second number may carry the prefix's last letter alone ("sm:B1302–B1304"), but only set close: "sm:B1302 — B1163" is a dash between two things
+    letter = re.search(r"([A-Za-z])\)?$", prefix)
+    close = r"|[–-]" + letter.group(1) + r"(" + second + r")\b" if letter else r"|(?!)()"
+    for m in re.finditer(pat + r"(?:\s*[–—-]\s*(?:" + prefix + r")?(" + second + r")\b" + close + r")?", text):
         n = int(m.group(1))
         out.add(n)
-        if m.group(2):
-            out.update(_expand(n, m.group(2)))
+        if m.group(2) or m.group(3):
+            out.update(_expand(n, m.group(2) or m.group(3)))
     return out
 
 
@@ -595,8 +599,17 @@ def path_ids(seat, path, idx):
 CLOUD_INDEX_CACHE = {}
 
 
+# what a row names by the lane's own form, for the lanes whose ids are names and not numbers (R102-1 c): the file, or the folder
+NAMED_FILES = {"audit": re.escape(AUDIT_DIR) + r"/([A-Za-z0-9_\-]+)\.md", "auditfork": r"\breports/([A-Za-z0-9_\-]+)/",
+               "chat1": r"\b(CHAT1_TO_CC_[A-Za-z0-9_\-]+)\.md", "lp": r"\b(LP\d{2})\b"}
+# named in a row, in no index, and right so: a draft that the seat never made an arc of (row 912); a relay that came as an archive and lies in B1303 (rows 11, 27)
+NO_ITEM = {"sm": {"sm:B1551"}, "chat1": {"CHAT1_TO_CC_2026-09-08_SESSION_RELAY"}}
+
+
 def row_ids(seat, row, idx):
-    """the seat item ids a ledger row names (by the seat's id grammar; ranges expanded)."""
+    """the seat item ids a ledger row names (by the seat's id grammar; ranges expanded), those that the index lacks among them, for they are the stale ones.
+    [R102-1 c, 2026-12-26: for seven seats the ids were cut down to the index here, and no row of theirs could be found stale. The hostile-review seat's
+    still are: its branch is on a remote that the builder does not have, and what the wider reading says of its rows has not been seen.]"""
     k = seat["key"]
     t = row["text"]
     out = set()
@@ -640,7 +653,8 @@ def row_ids(seat, row, idx):
         for rid in idx:
             if re.search(rf"\b{re.escape(rid)}\b", t):
                 out.add(rid)
-    return out & set(idx) if k in ("sm", "audit", "auditfork", "chat1", "lp", "hostile", "braver") else out
+        out |= {i for i in re.findall(NAMED_FILES[k], t) if i != "README" and not (k == "audit" and AUDIT_COMPANION.search(i)) and i != AUDIT_DIR.split("/")[-1]}
+    return out & set(idx) if k == "hostile" else out - NO_ITEM.get(k, set())
 
 
 # ---------------------------------------------------------------- the pure reconciliation (selftested)
@@ -735,6 +749,14 @@ def card_receipts(cards_new, branch, places, srows):
     named = lambda name, text: re.search(r"(?<![\w.-])%s(?![\w-])" % re.escape(name), text) is not None
     by_row = sorted(p for p in cards_new if p not in by_queue and any(named(pathlib.Path(p).name, r["text"]) for r in srows))
     return by_queue, by_row, sorted(p for p in cards_new if p not in by_queue and p not in by_row)
+
+
+def with_the_cards(paths, cards, show):
+    """the paths that the queue has with the cards it filed: the cards, what a card names by its path, and what lies in the folder of a file that it names
+    (R102-1 d, 2026-12-26: a producer's branch grew old by its commits with every card on it filed). `relays/` and `docs/` are no card's folder"""
+    named = {p for c in cards for p in re.findall(r"(?<![\w/.-])((?:[\w.-]+/)+[\w.-]+\.\w+)", show(c))} & set(paths)
+    folders = {p.rsplit("/", 1)[0] + "/" for p in named} - {"relays/", "docs/", "relays/cards/", "relays/claims/"}
+    return set(cards) | named | {p for p in paths if p.startswith(tuple(folders))} if folders else set(cards) | named
 
 
 def relays_answered(paths, show, on_head, places, branch):
@@ -921,6 +943,7 @@ def run(fetch=False, strict=False):
                 lines = [l for l in block.strip().splitlines() if l.strip()]
                 for p in lines[1:]:
                     own[p] = max(own.get(p, 0), int(lines[0]))
+            all_own = dict(own)
             # a relay by its name's form is counted with the relays, below
             own = {p: ct for p, ct in own.items() if not RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)
                    and not bank_routine(p, seat["bank"])}
@@ -936,7 +959,10 @@ def run(fetch=False, strict=False):
         if rc != 0:
             report["integrity"].append(f"{k}: the commits past the pin could not be listed")
         past = [[l for l in b.strip().splitlines() if l.strip()] for b in log.split("\x1e") if b.strip()] if rc == 0 else []
-        s["commits_waiting"], s["oldest_waiting"] = branch_age([(int(l[0]), l[1:]) for l in past], today)
+        filed = with_the_cards(set(age_by_path), by_queue, lambda p: _show(head, p)) if by_queue else set()        # R102-1 d
+        relays_new = [p for p in age_by_path if RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)] if by_queue else []
+        filed |= set(relays_answered(relays_new, lambda p: _show(head, p), set(_ls(head, "relays/claims/")), places, branch)) if relays_new else set()
+        s["commits_waiting"], s["oldest_waiting"] = branch_age([(int(l[0]), [p for p in l[1:] if p not in filed]) for l in past], today)
         if s["oldest_waiting"] > STALE_DAYS and not seat.get("bank"):
             rec["aged"].append(f"branch: {s['commits_waiting']} commit(s) past the pin, the oldest {s['oldest_waiting']} days old")
         # P-541: the pin is at or past every commit the seat's rows cite on its line
@@ -965,6 +991,10 @@ def run(fetch=False, strict=False):
         answered = relays_answered(unrowed_paths, lambda p: _show(head, p), on_head, places or set(), branch)
         s["relays_answered_by_queue"] = sorted(pathlib.Path(p).name for p in answered)
         s["relays_unrowed"] = sorted(pathlib.Path(p).name for p in unrowed_paths if p not in answered)
+        if seat.get("bank"):                        # R102-1 b, 2026-12-26: such a relay never grew old here, and the branch was said to hold banking files only
+            late = [p for p in unrowed_paths if p not in answered and p in all_own]
+            s["bank_items"] += late
+            rec["aged"] += ["relay:" + p for p in late if (today - datetime.date.fromtimestamp(all_own[p])).days > STALE_DAYS]
         s["relays_unrowed_named_on_main"] = sorted(n for n in s["relays_unrowed"] if n in named_on_main(s["relays_unrowed"]))
         # mirror lag
         if len(seat["remotes"]) > 1 and seat["remotes"][1] in remotes:

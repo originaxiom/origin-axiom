@@ -16,6 +16,11 @@ loaded, and with it the run of every test. The rule above reads an arc's lock an
 every file of the suite (pyproject's testpaths) into the files it loads in its own process, and names each module two of them import
 bare when the files they mean are not the same, byte for byte. Two copies of one file are let through: either answers alike.
 
+ADDED 2026-12-26 (main's M198): NO PROGRAM HIDES AN INSTALLED MODULE. B2078 had a program called six.py; once its folder stood on sys.path, every
+test after it that drew a figure was given it in the place of the library of that name. `hiding` names each program under frontier/, scripts/ and
+tests/ that has the name of a module of Python's own or of one in INSTALLED. That list is written down and not asked of the machine, so that the
+answer is the same everywhere; the test asks the machine besides.
+
     python3 scripts/checks/bare_imports.py [--root REPO]      # exit 0 when no lock does; 1 with each that does
 """
 import ast
@@ -28,6 +33,10 @@ import sys
 import warnings
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+INSTALLED = frozenset("""numpy scipy sympy mpmath matplotlib pylab mpl_toolkits networkx pandas snappy snappy_manifolds spherogram knot_floer_homology plink low_index
+    FXrays cypari regina sage flint gmpy2 numba joblib sklearn torch h5py tqdm tabulate pytest pluggy iniconfig packaging execnet xdist six yaml toml regex requests
+    urllib3 certifi idna charset_normalizer PIL kiwisolver contourpy cycler dateutil pyparsing fontTools setuptools pip wheel pkg_resources attr attrs colorama click
+    jinja2 markupsafe pygments psutil IPython traitlets decorator pypdf reportlab openpyxl lxml cffi pycparser cryptography typing_extensions""".split())
 
 
 def _bare(tree):
@@ -61,6 +70,12 @@ def collisions(root=ROOT):
             if name in own and others:
                 out.append((str(lock.relative_to(root)), line, name, others))
     return out
+
+
+def hiding(root=ROOT, names=None):
+    """the programs under frontier/, scripts/ and tests/ that have the name of an installed module: once their folder is on the path they are taken for it"""
+    names = (INSTALLED | set(sys.stdlib_module_names)) if names is None else set(names)
+    return sorted(p.relative_to(root).as_posix() for top in ("frontier", "scripts", "tests") for p in (pathlib.Path(root) / top).rglob("*.py") if p.stem in names)
 
 
 def suite_files(root=ROOT):
@@ -136,7 +151,9 @@ def main(argv):
     for name, by in two:
         print("`import %s` means %s" % (name, "; and ".join("%s to %s" % (f, ", ".join(w[:2])) for f, w in by.items())))
     print("%d name(s) that two files of the suite import bare and mean differently" % len(two))
-    return 1 if found or two else 0
+    hid = hiding(root)
+    print("%d program(s) with the name of an installed module%s" % (len(hid), ": " + ", ".join(hid) if hid else ""))
+    return 1 if found or two or hid else 0
 
 
 if __name__ == "__main__":

@@ -1,0 +1,36 @@
+{
+ "id": "B2121",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2107"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat, whose use of a known theorem this is, A181, row 2433, with everything in sections 1 to 4 and the two triples of section 5"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "two parts that begin as the opposite pair, the one whole of two that every move leaves as it is, and then do different things; at the common point, and on the two records themselves",
+  "object": "how much of the opposite pair is left",
+  "reach": "class",
+  "hypotheses": "two-by-two matrices of determinant one; the link to the hand for odd runs closed as in B2064 with matter as the undisturbed state"
+ },
+ "claim_one_line": "HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance that the two are found the opposite pair still, one, a half, a quarter or nothing by the turn between them; for an odd run that goes once round while the other stays its sign is the hand; on the two records the same number is cosh of half the length of a ring, so that the size of a history is how one who has gone round stands to one who has stayed; and three who have done three things can have a sign that no two of them say; made again by main; no size, and no reason for three.",
+ "weave_or_thread": "weave (all pairs of histories)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that half the trace of undo the one, then do the other is what is left of the opposite pair",
+   "scope": "two-by-two matrices of determinant one",
+   "by": "the theorem of section 1"
+  }
+ ],
+ "opens_frame": false
+}

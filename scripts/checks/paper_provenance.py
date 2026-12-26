@@ -9,8 +9,11 @@ For each claim the map below names the arc that establishes it. This script then
 four things MECHANICALLY -- none of them taken on the map's word:
     (1) the arc exists;
     (2) its verdict is SETTLED (not OPEN);
-    (3) it ships verification/reproduce.sh;
+    (3) it ships verification/reproduce.sh, if the claim rides on a computation inside an OPEN arc ("computed" below);
+        a claim that rides on a settled verdict may lack one, and the table says for each row whether there is one;
     (4) a test lock names it.
+[R102-3, 2026-12-26: this list asked for (3) of every claim, and the code never did. And no run ended with a fault whatever it had
+found, and the run for the paper said that all claims carry a lock without looking. Any defect ends every run with 1 now, and with one the table is not printed.]
 A claim whose arc fails any check is a DEFECT: the paper sentence is repaired or deleted.
 
 MB12: the generator must be able to FAIL. `--selftest` plants a claim mapped to a non-existent
@@ -287,6 +290,8 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv:
         sys.exit(selftest())
     rows, defects = audit(CLAIMS)
+    if "--tex" in sys.argv and defects:
+        sys.exit("no table: %d defect(s), and the table says that there are none: " % len(defects) + "; ".join("%s: %s" % (d[2], d[3]) for d in defects[:6]))
     if "--tex" in sys.argv:
         n_repro = sum(1 for r in rows if r[4])
         print(r"\section*{Appendix: where each claim is verified}\label{sec:provenance}")
@@ -365,3 +370,4 @@ would appear as a defect rather than as a row.
     print(f"\nDEFECTS: {len(defects)}")
     for d in defects:
         print(f"   §{d[0]}  {d[2]}: {d[3]}")
+    sys.exit(1 if defects else 0)

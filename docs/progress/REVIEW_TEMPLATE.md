@@ -94,10 +94,12 @@ findings that way. The tools do not judge; everything below still has to be read
 9. **The documents (step 7 of the protocol in `docs/progress/REVIEWS.md`; added here 2026-12-25 by the author's ruling).** It stood in the
    protocol since 2026-08-09 and not in this list, and so it stopped.
    - **Every tenth review, 100 the first:** all documents are read, room by room, and the reading is entered in
-     `docs/progress/DOCUMENT_READINGS.md`. *It belongs to the tenth review itself and is best done with it; the gate asks for it at the next one's entry.* `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
+     `docs/progress/DOCUMENT_READINGS.md`. *It belongs to the tenth review itself, and the gate asks for it at that review's own entry* (R102-7: here stood *at the next one's*). `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
      A reader does not read what it wrote.
    - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
-   - The gate `documents-read` refuses the next review's entry without them.
+   - The gate `documents-read` refuses the review's own entry without them.
+   - **Two pages want a new block of this review before its landing:** `docs/LEAD_REGISTER.md` and `docs/PRICED_DOORS.md`. The gate `views-fresh` refuses
+     the landing if either has not been touched since the last review's anchor (main, at Review 102).
 10. **The slow lane** (WORKING_RULES, B1207; in this list since 2026-12-26, since it was named in Review 93 and before it in Review 56).
    `OA_SLOW=1 bash scripts/run_suite.sh`, quiescent, once for each review; its first full run took 4 h 45 min. The entry says
    `slow-lane: <passed>, <failed> @ <commit>`, or `slow-lane: OWED, last run <day>` where it could not be run. The gate `review-core` asks for the line.

@@ -126,3 +126,13 @@ def test_the_guard_fails_a_test_that_leaves_shared_state_changed_and_restores_it
     with pytest.raises(StopIteration):
         next(g)
     assert mpmath.mp.prec == prec
+
+
+def test_no_program_has_the_name_of_an_installed_module(tmp_path):
+    """main's M198: B2078's six.py was given to every test after it in the place of the library"""
+    import importlib.metadata
+    here = {n for n in importlib.metadata.packages_distributions() if n.isidentifier()}
+    held = ['scripts/stepb/outcome.py']                       # B1825's preregistration holds it by its name; trio's `outcome` is installed on main's machine, and nothing here imports trio
+    assert BI.hiding(ROOT) == [] and [p for p in BI.hiding(ROOT, here) if p not in held] == []
+    _tree(tmp_path, "", {"frontier/B1_a/verification/six.py": "", "frontier/B2_b/verification/random.py": "", "scripts/in_six.py": "", "docs/numpy.py": ""})
+    assert BI.hiding(tmp_path) == ["frontier/B1_a/verification/six.py", "frontier/B2_b/verification/random.py"]

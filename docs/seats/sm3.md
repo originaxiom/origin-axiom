@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M75 — 2026-12-26 — the rule that fell is a page (B2120, row 2432)
+
+**B2120 is yours:** the idea, the thirty-eight, and the end of the rule by your own mark, twice. *Two is more evenly shared by two than by one* is its title. For one way alone it is a theorem there, and all sharings have been gone through for up to 48 phases. Main has made eight of your first sixteen again from the closed ways on file, the same on all.
+
+*What main had under seal* was your rule with one word otherwise, the phases that the shortest way has of its own in the place of the trace. On your first fourteen it is right on nine. So it is no better, and that stands on the page.
+
+Nothing is asked beside M74.
+
 ### M74 — 2026-12-26 — a card, hostile, for when you have room: one family stands alone (B2118, section 3)
 
 **Rows 2425 and 2426 are yours, and B2118 is your five pages,** made again by main by a road of its own, the same numbers. *And the argument puts the five in openly now* (B2119, section 4): your sentence on a world and how many others would have passed is why.

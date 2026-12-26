@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1816** |
-| words of findings prose | **1,773,028** |
+| research arcs with findings | **1818** |
+| words of findings prose | **1,775,649** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1816** (100.0 %) |
+| arcs carrying an authored verdict | **1818** (100.0 %) |
 | recorded closures | **870** (692 classified, 178 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1303 |
+| PROVED | 1305 |
 | NEGATIVE | 394 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,11 +65,11 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2119`** (1289 words, 0 locks)  
-“FIVE LETTERS AND FOUR DIMENSIONS ARE ONE NUMBER AND NOT TWO (from B2116; data-free): in every even number D of further dimensions the fewest letters with which matter has a hand and its sums vanish are D/2 + 3, and for N letters the most dimensions are 2N - 6; the letters, taken as two directions each with time beside them, and the directions of the world differ by eight there; so four and two, five and four, six and six are the first of a row and were alone only because the next number below is nought or less; none of what tells them apart is a line that somebody would have written without knowing our world; main under seal, sm3 blind; the argument puts the five in openly since.”  
-`B2119_five_letters_and_four_dimensions_are_one_number_and_not_two_in_every_even_number_of_further_dimensions_the_fewest_letters_are_half_of_it_and_three_and_for_so_many_letters_the_most_dimensions_are_twice_as_many_less_six/FINDINGS.md`
+**PROVED — `B2121`** (1336 words, 0 locks)  
+“HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance that the two are found the opposite pair still, one, a half, a quarter or nothing by the turn between them; for an odd run that goes once round while the other stays its sign is the hand; on the two records the same number is cosh of half the length of a ring, so that the size of a history is how one who has gone round stands to one who has stayed; and three who have done three things can have a sign that no two of them say; made again by main; no size, and no reason for three.”  
+`B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md`
 
-**NEGATIVE — `B2113`** (2037 words, 0 locks)  
+**NEGATIVE — `B2113`** (2035 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
 `B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md`
 

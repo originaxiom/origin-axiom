@@ -1,0 +1,25 @@
+the eight on file: how many phases the shortest way has, by the lists
+  FLFLFLLL  trace 24 by the lists 24 | rows (length: phases) {4: [24], 2: [8, 24]}
+  LLFFLFFF  trace 30 by the lists 30 | rows (length: phases) {3: [30], 2: [10], 1: [6, 15]}
+  LLFLLFLF  trace 26 by the lists 26 | rows (length: phases) {3: [26], 2: [13]}
+  FFFFFL    trace 16 by the lists 16 | rows (length: phases) {2: [16], 1: [4, 8, 16]}
+  LFLFFFF   trace 24 by the lists  6 | rows (length: phases) {2: [6, 12], 1: [4, 6, 12]}
+  LLFLFFFF  trace 32 by the lists  8 | rows (length: phases) {3: [8], 2: [32], 1: [16, 32]}
+  LFLFLF    trace 14 by the lists 14 | rows (length: phases) {2: [14]}
+  LFLFLFFF  trace 36 by the lists  9 | rows (length: phases) {2: [6, 9, 36], 1: [36]}
+sm3's first fourteen, by the trace and by the phases that the longest row has of its own
+  FFFFLLLFL   trace 40: whole | longest row 4, phases [10]: ['whole'] | found whole
+  FLFLLFLLLL  trace 40: whole | longest row 5, phases [40]: ['whole'] | found whole
+  FFLFFLLFL   trace 45: whole | longest row 3, phases [45]: ['whole'] | found 4+1
+  FFFFFLLL    trace 26: 4+1   | longest row 4, phases [26]: ['4+1'] | found 4+1
+  FFFFFLLLL   trace 31: 4+1   | longest row 5, phases [31]: ['4+1'] | found 4+1
+  FFLFFLFL    trace 34: 4+1   | longest row 2, phases [17, 34]: ['3+2', '4+1'] | found 3+2
+  FLFLFLLLLL  trace 34: 4+1   | longest row 6, phases [34]: ['4+1'] | found 4+1
+  FFFLLFFLL   trace 39: 4+1   | longest row 3, phases [13, 39]: ['3+2', '4+1'] | found 4+1
+  FFFFLFLL    trace 32: 3+2   | longest row 3, phases [16]: ['4+1'] | found 4+1
+  FLFLLLFLL   trace 33: 3+2   | longest row 4, phases [33]: ['3+2'] | found 3+2
+  FFFLLLFFL   trace 37: 3+2   | longest row 4, phases [37]: ['3+2'] | found 3+2
+  FFFLFFLLL   trace 37: 3+2   | longest row 4, phases [37]: ['3+2'] | found 3+2
+  FLFLLLFLLL  trace 42: 3+2   | longest row 4, phases [14, 42]: ['4+1', '3+2'] | found 3+2
+  FFFFLLFLL   trace 43: 3+2   | longest row 3, phases [43]: ['3+2'] | found 3+1+1
+  right: by the trace 10 of 14, by the way's own phases 9 of 14

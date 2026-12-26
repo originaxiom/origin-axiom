@@ -23,6 +23,7 @@ Run `git fetch --all` first: an un-fetched remote is a population you have not e
 """
 import concurrent.futures
 import pathlib
+import re
 import subprocess
 import sys
 
@@ -96,7 +97,29 @@ def sweep(term, regex=False):
     # the working tree, untracked files included (relays live here by design)
     wt = _git("grep", "-l", "-I", "-i", flag, "-e", term, "--untracked", "--", ".").splitlines()
     report["worktree"] = wt
+    # by name too, and what git ignores with it (R102-2, 2026-12-26: a file here was found by its text alone, and ignored files were not looked at, while the verdict said "in the working tree")
+    here = _git("ls-files", "-z", "--cached", "--others", "--exclude-standard").split("\0"); ignored = _ignored()
+    report["worktree_names"] = sorted({p for p in [*here, *ignored] if p and _match(term, p, regex)})
+    report["ignored"] = len(ignored); report["ignored_hits"] = _ignored_hits(term, flag, ignored)
     return report
+
+
+NOT_OURS = re.compile(r"(?:^|/)(?:\.?venv[^/]*|node_modules|__pycache__|\.pytest_cache|\.git)/|\.pyc$")     # what a machine makes for itself; said in the verdict
+
+
+def _ignored():
+    """the files here that git ignores, but for what a machine makes for itself"""
+    return [p for p in _git("ls-files", "-z", "--others", "--ignored", "--exclude-standard").split("\0") if p and not NOT_OURS.search(p)]
+
+
+def _ignored_hits(term, flag, paths):
+    """which of them hold the term"""
+    out = []
+    for i in range(0, len(paths), 1000):
+        r = subprocess.run(["git", "grep", "--no-index", "-l", "-I", "-i", flag, "-e", term, "--", *(":(literal)" + p for p in paths[i:i + 1000])], cwd=str(ROOT), capture_output=True, text=True)
+        if r.returncode not in (0, 1): raise RuntimeError("git grep failed on the ignored files: " + r.stderr.strip()[:300])
+        out += r.stdout.splitlines()
+    return out
 
 
 _DELETED = None
@@ -117,7 +140,12 @@ def _match(term, s, regex):
 
 
 def present(report):
-    return any(h["content"] or h["filenames"] for h in report["heads"]) or report["deleted"] or report["worktree"]
+    return any(h["content"] or h["filenames"] for h in report["heads"]) or report["deleted"] or _here(report)
+
+
+def _here(report):
+    """what the working tree has: by text, by name, and among what git ignores"""
+    return report["worktree"] or report.get("worktree_names") or report.get("ignored_hits")
 
 
 def render(report):
@@ -137,12 +165,16 @@ def render(report):
     print(f"  working tree (untracked included): {len(report['worktree'])}")
     for x in report["worktree"][:5]:
         print(f"      {x}")
+    print(f"  working tree by name: {len(report['worktree_names'])}; among the {report['ignored']} file(s) that git ignores, by text: {len(report['ignored_hits'])}"
+          "   (not looked at: .venv, node_modules and caches)")
+    for x in report["worktree_names"][:3] + report["ignored_hits"][:3]:
+        print(f"      {x}")
     if present(report):
         print(f"VERDICT: PRESENT -- on {hit_heads} head(s)"
-              f"{', deleted-history' if report['deleted'] else ''}{', working tree' if report['worktree'] else ''}."
+              f"{', deleted-history' if report['deleted'] else ''}{', working tree' if _here(report) else ''}."
               " 'We don't have it' may NOT be written.")
     else:
-        print("VERDICT: ABSENT on every enumerated head and tag, among the names of deleted files, and in the working tree."
+        print("VERDICT: ABSENT on every enumerated head and tag, among the names of deleted files, and in the working tree, by name and by text, ignored files with it."
               " This line is the citation the sentence needs. It does not say that no deleted file ever held the term in its text:"
               " for that, git log --all -S. (Fetched all remotes and tags first? If not, this is a sample.)")
 

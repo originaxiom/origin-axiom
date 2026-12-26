@@ -1,0 +1,77 @@
+# B2121 — How two stand to each other who have not done the same: undo the one, then do the other
+
+**Verdict: PROVED,** and textbook in all its parts, the theorem too. **The use is the web seat's,** of its own accord (A181, row 2433): it had taken from main's list its own sentence that lay there, *this record has no sentence on how the parts of a whole stand to each other,* and answered it. Main has made the numbers again with a program of its own (`verification/how_two_stand.py`), the same; section 5 is main's reading. Data-free. **0 of 19.** *Nobody hostile has read it yet* (agy-exp, M150).
+
+## The question
+
+The moves say one thing of two: *each is what the other is not.* The opposite pair is the one whole of two that every move leaves as it is, if both do the same (row 2392). **And if one does g and the other h?** (P-955.)
+
+## Seen first
+
+- **Swept** (2026-12-26): `VERDICT topic-sweep /undo the one|how two stand|opposite pair/: 0 of 1860 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /half (the|its) trace|trace .{0,40}(chance|hand)/: 1 of 1860 arcs on main match (PROVED 1); 0 register rows match (none)`; `VERDICT topic-sweep /Bargmann|no two of them/: 0 of 1860 arcs on main match (none); 0 register rows match (none)`.
+- *On record:* B2053 and B2055 (the hand of odd runs), B2064 (the trace of an odd run on the doublet), B2107 (the size of a ring), B2102 (what a ring can be told by), row 2392 (A176).
+- **Literature** (from memory, the web seat's and main's): the overlap of a pair with itself after two different turns; that three states have a sign or a phase that no two of them have is Bargmann's (1964).
+
+## 1. The theorem
+
+**Theorem.** *Let g and h be two-by-two matrices of determinant one. Of the opposite pair, after g on the one and h on the other, the part tr(g^-1 h)/2 is still the opposite pair.* *Proof.* Both doing the same leaves the pair alone. So only k = h g^-1 on the second is left to look at, and det(1 + k) = 2 + tr k says that the mixed part of 1 and k is tr(k)/2. QED
+
+> **How two stand to each other is half the trace of: undo the one, then do the other.** Call it their share.
+
+- What both have done at the beginning, or at the end, drops out. *Not everything that both have done:* if the one does l r and the other r l they have done the same things, and their share is not one.
+- It is the same from both sides.
+- No lengths are used, so it holds for matrices that stretch as well.
+
+## 2. At the common point it is a chance
+
+There a history is one of 24 turns of three axes, and the square of the share is the chance that two who are asked together are still found an opposite pair.
+
+| the turn between them | how many of the 24 | the chance |
+|---|---|---|
+| none | 1 | **1** |
+| a quarter | 6 | **1/2** |
+| a third | 8 | **1/4** |
+| a half | 9 | **0** |
+
+*The mean is 1/4, which is what two have who know nothing of each other.* For one tick against none it is 1/4, for three ticks 1. If both add l or r by a coin of their own and nobody keeps count, the chance goes 1, 5/8, 13/32, 41/128 and on toward a quarter. **Nothing is lost there, only renamed:** who knows the turn between them knows which question to the one belongs to which question to the other.
+
+## 3. Its sign is the hand
+
+An odd run, carried exactly, has an imaginary trace on the doublet, and the net hand is the sign of its imaginary part (B2064). *That trace is twice the share.* So, for an odd run closed as there, with matter as the undisturbed state:
+
+> **Let the one go once round and the other stay. The hand is the sign of how they then stand to each other, and the chance to find them still a pair is its square.**
+
+*This is why the runs without a hand are those that turn the cube by a half:* there the number is nothing. Of the 42 odd rings of up to eight adds 14 have none and 28 have one (main again; so in B2073). *It is no rule for even runs, and if matter is the forms (B2071) the link is gone,* since then every closed odd run has its hand.
+
+## 4. On the records it is the size
+
+The even histories are two-by-two matrices of determinant one on the two records too, and there half the trace of a ring is cosh(L/2), L its length in B2107; for l r it is 3/2. **So the size of a ring is said of two as well: it is how one who has gone round once stands to one who has stayed.** *Here the square is no chance,* since it is more than one: these matrices do not keep lengths. With a turn by an angle beside the length, as in a curved space,
+
+> |share|^2 = (cosh L + cos angle)/2.
+
+*With no length that is the chance of section 2. With no angle, cosh L is how many times slower a clock goes that moves with the rapidity L. That is a reading: nothing moves here* (the web seat).
+
+**Hand, chance and size are one question, asked at two places:** *how do you stand to one who has stayed?*
+
+## 5. Three have a sign that no two of them say
+
+Take nothing, l r and r l; and take nothing, l r and l l r l. In both cases each two of the three stand at the chance 1/4. *But the product of the three shares is 1/8 in the one and - 1/8 in the other* (the web seat; main again: of the 24 turns only triples in which all three chances are 1/4 come with both signs).
+
+*Main's reading.* **Two can only stand to each other. Three can go round, one way or the other.** The record has met it four times, each time as something else, and each time it says *at least three* and never *three:*
+- a ring of two letters cannot be told from its reverse by one place or two; by three the least one can, and what tells them is how far a b is from b a (B2081, B2102; agy, rows 2377 and 2404);
+- two tables of masses have an arrow from three families on (Kobayashi and Maskawa), and it begins with the square of what lets the third in (B2118);
+- of parts, here;
+- and a closed way in a space needs three directions to have a hand.
+
+*It is why three looks like a beginning wherever it comes up. It is no reason why anything should stop there.*
+
+## What stands against it
+
+1. All of it is about two-by-two matrices. A half trace is the simplest thing that one can ask of two of them.
+2. Section 3 needs matter to be the undisturbed state; the argument has a field of forms, and there the link is gone.
+3. Section 5's four are one fact about cyclic order in four dresses, or four facts that rhyme; that they are one is not shown.
+4. A chance at the common point and a size on the records are the same function at two places. *That they have anything to do with one another beyond that is not said.*
+
+## Not claimed
+
+No size and no strength of anything. A reason for three. That anything in nature is a pair of this kind.

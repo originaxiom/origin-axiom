@@ -6,7 +6,7 @@
 
 *Why it was asked.* Lines 13 and 14 of the argument part the force, and neither has a reason: that some letters carry a sign on the two records, and that two do and not four. If nobody chooses and only the cost decides, what comes out?
 
-*[The night of 2026-12-26: this page is about signs. With phases in their place, of which a history has as many as its trace, three and two is the cheapest on two of sixteen histories: sm3, row 2425; P-970.]*
+*[The night of 2026-12-26: this page is about signs. With phases in their place, of which a history has as many as its trace, three and two is the cheapest on ten of thirty-eight histories: sm3's, B2120.]*
 
 ## Seen first
 

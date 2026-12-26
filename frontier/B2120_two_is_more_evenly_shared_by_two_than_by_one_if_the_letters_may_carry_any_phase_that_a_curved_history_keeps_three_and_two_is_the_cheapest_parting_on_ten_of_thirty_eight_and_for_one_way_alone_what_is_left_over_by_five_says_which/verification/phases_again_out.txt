@@ -1,0 +1,8 @@
+FLFLFLLL trace 24, by five leaves 4 | shortest way 0.206, turns  75, has 24 phases | cheapest 4+1         | behind it 2+2+1 40309, 3+1+1 75884, 3+2 79291 | on the shortest way [60, 75, 75, 75, 75]
+LLFFLFFF trace 30, by five leaves 0 | shortest way 0.259, turns  79, has 30 phases | cheapest 5 alike     | behind it 3+1+1 24586, 2+2+1 36471, 1+1+1+1+1 60868 | on the shortest way [-72, -72, -72, -72, -72]
+LLFLLFLF trace 26, by five leaves 1 | shortest way 0.419, turns  96, has 26 phases | cheapest 4+1         | behind it 3+2 1505, 2+2+1 2785, 3+1+1 3577 | on the shortest way [138, 138, 138, 138, 166]
+FFFFFL   trace 16, by five leaves 1 | shortest way 0.431, turns 103, has 16 phases | cheapest 4+1         | behind it 2+2+1 1531, 3+2 2643, 3+1+1 2695 | on the shortest way [68, 68, 68, 68, 90]
+LFLFFFF  trace 24, by five leaves 4 | shortest way 0.651, turns 109, has  6 phases | cheapest 5, no phase | behind it 4+1 170, 3+2 637, 3+1+1 1069 | on the shortest way [0, 0, 0, 0, 0]
+LLFLFFFF trace 32, by five leaves 2 | shortest way 0.357, turns  85, has  8 phases | cheapest 3+2         | behind it 3+1+1 206, 2+2+1 396, 2+1+1+1 624 | on the shortest way [-45, -45, -90, -90, -90]
+LFLFLF   trace 14, by five leaves 4 | shortest way 0.743, turns 126, has 14 phases | cheapest 5, no phase | behind it 3+1+1 2111, 4+1 2127, 3+2 2540 | on the shortest way [0, 0, 0, 0, 0]
+LFLFLFFF trace 36, by five leaves 1 | shortest way 0.705, turns 106, has  9 phases | cheapest 4+1         | behind it 5, no phase 424, 3+1+1 441, 2+2+1 571 | on the shortest way [-80, -80, -80, -80, -40]

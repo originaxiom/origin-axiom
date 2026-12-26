@@ -1,5 +1,12 @@
 # Changelog
 
+## S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)
+
+- **B2120 (PROVED for one closed way, computed for whole histories; sm3's):** phases in the place of signs; three and two is the cheapest on ten of thirty-eight curved histories, and what is left over by five says mostly which.
+- **B2121 (PROVED, known; the web seat's):** how two stand to each other who have not done the same.
+- **R102-1 to R102-7 done** by the builder, a test for each; one name on main's machine is held by a preregistration and excepted.
+- R101-11: two limits raised (B1139's cross-check, the paper's set of locks). Rows 2432 and 2433. P-970 done. Notes M75, M135, M150, M180, M200. Pins moved.
+
 ## S311r WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES; FIVE AND FOUR ARE ONE NUMBER; WHERE ONE IS MET NOW AND THEN (B2117, B2118, B2119; P-944, P-968, P-969, P-970) (2026-12-26)
 
 - **B2118 (PROVED, given an if; sm3's, the SM seat's, made again by main):** what could ever mix the three families, and in which order.

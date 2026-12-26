@@ -116,7 +116,8 @@ def test_the_brainstorm_rules_fire_on_planted_copies(tmp_path):
     """P-659 (the owner's ruling, 2026-11-04): rule 7 (direction leads age after the phase-in), rule 8 (a host cannot
     close over an open child), rule 9 (audit-room drafts land or are declined); and the owner line is printed"""
     text = REGISTER.read_text(encoding="utf-8")
-    r = _run(text, tmp_path, today="2026-11-05")
+    # until 2026-12-26 today="2026-11-05" here and below: on the living register, seen from a day before its stamps, rule 10 fires (R102-5)
+    r = _run(text, tmp_path)
     assert r.returncode == 0 and "owner calls open" in r.stdout, r.stdout
     # mended 2026-11-24 (the register wall's batch): this read the LIVE register at 2026-11-26, the day the brainstorm rows aged out;
     # clearing them (declined, escalated, paid) made that date quiet.  A date far ahead keeps the test about the rules, not the day.
@@ -124,7 +125,7 @@ def test_the_brainstorm_rules_fire_on_planted_copies(tmp_path):
     assert "rule 7, M1" in late.stdout, late.stdout[:600]
     umb = next(l for l in text.splitlines() if l.startswith("| P-629 |"))
     planted = text.replace(umb, umb.replace("| QUEUED |", "| DONE |", 1))
-    r8 = _run(planted, tmp_path, today="2026-11-05")
+    r8 = _run(planted, tmp_path)
     assert r8.returncode == 1 and "rule 8" in r8.stdout, r8.stdout[:600]
     # CHANGED 2026-11-27 (S306p, Review 89): rule 9 was tested on the live register's open rows that cite an audit/ draft
     # without a DRAFT-DECLINED; once every such row was landed or declined (P-326 and P-589 on 2026-11-27) none was left,

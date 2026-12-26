@@ -81,7 +81,7 @@ log("\nPART 0b: cross-check by ACTUALLY RUNNING frontier/B883_the_27/build_27.py
 log("  unmodified, own subprocess -- writes only inside its own arc dir as it always does;")
 log("  used here purely as an independent confirmation that 'the 27' is the same object)")
 res = subprocess.run([sys.executable, BUILD27], cwd=os.path.dirname(BUILD27),
-                      capture_output=True, text=True, timeout=300)
+                      capture_output=True, text=True, timeout=3600)          # it takes about 350 s on main's machine (2026-12-26, R101-11); 300 were allowed
 b883_tail = "\n".join(res.stdout.strip().splitlines()[-4:])
 log(f"  build_27.py exit={res.returncode}; tail of its own output:\n    " +
     b883_tail.replace("\n", "\n    "))

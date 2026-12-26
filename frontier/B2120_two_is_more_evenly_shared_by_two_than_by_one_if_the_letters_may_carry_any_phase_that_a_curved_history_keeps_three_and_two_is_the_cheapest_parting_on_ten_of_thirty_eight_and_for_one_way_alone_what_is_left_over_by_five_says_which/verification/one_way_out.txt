@@ -1,0 +1,16 @@
+a way of length 0.25 that turns by so many degrees: for which n is the cheapest the most even sharing of one whole turn?
+    0 degrees: force  4.97, matter  11.78 | the most even on 43 of 43
+   10 degrees: force  4.94, matter  11.57 | the most even on 43 of 43
+   20 degrees: force  4.85, matter  10.96 | the most even on 43 of 43
+   30 degrees: force  4.70, matter   9.99 | the most even on 43 of 43
+   40 degrees: force  4.50, matter   8.75 | the most even on 43 of 43
+   50 degrees: force  4.25, matter   7.33 | the most even on 43 of 43
+   60 degrees: force  3.97, matter   5.84 | the most even on 43 of 43
+   70 degrees: force  3.65, matter   4.38 | the most even on 43 of 43
+   80 degrees: force  3.32, matter   3.04 | the most even on 43 of 43
+   90 degrees: force  2.97, matter   1.90 | the most even on 43 of 43
+  100 degrees: force  2.62, matter   1.00 | the most even on 43 of 43
+  110 degrees: force  2.29, matter   0.36 | the most even on 43 of 43
+  120 degrees: force  1.97, matter  -0.04 | the most even on  0 of 43 | else: no phase: 43
+and so the letters part, by what n leaves when divided by five: {0: 'whole', 1: '4+1', 2: '3+2', 3: '3+2', 4: '4+1'}
+five alike, each a fifth of a turn: matter counts - (2 cos 36 degrees)^5 = -11.0902 in place of 32

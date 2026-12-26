@@ -1,0 +1,27 @@
+"""B2121's lock: the program gives its kept output; the theorem and the four values once more, by matrices and by whole numbers; the count of hands against B2073's; the sign of three."""
+import itertools, pathlib, subprocess, sys
+import numpy as np
+HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
+
+
+def test_the_program():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "how_two_stand.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0, r.stderr[-500:]
+    kept = (HERE / "how_two_stand_out.txt").read_text(encoding="utf-8"); cut = lambda s: [l for l in s.splitlines() if "e-1" not in l]; assert cut(r.stdout) == cut(kept)
+    assert "42 rings; no hand, a half turn: 14; a hand: 28" in kept and "['1', '5/8', '13/32', '41/128'" in kept and "{1.0: 1, 0.5: 6, 0.25: 8, 0.0: 9}" in kept
+
+
+def test_the_theorem_and_the_values_again():
+    s = [np.array(m, complex) for m in ([[0, 1], [1, 0]], [[0, -1j], [1j, 0]], [[1, 0], [0, -1]])]; pair = np.array([[0, 1], [-1, 0]]) / 2**.5
+    turn = lambda ax, t: np.cos(t / 2) * np.eye(2) - 1j * np.sin(t / 2) * sum(a * m for a, m in zip(np.array(ax) / np.linalg.norm(ax), s))
+    for ax, t, chance in (((1, 0, 0), np.pi / 2, .5), ((1, 1, 1), 2 * np.pi / 3, .25), ((0, 1, 1), np.pi, 0), ((0, 0, 1), np.pi, 0)):
+        h = turn(ax, t); assert abs(abs((pair.conj() * (pair @ h.T)).sum())**2 - chance) < 1e-12 and abs((pair.conj() * (pair @ h.T)).sum() - np.trace(h) / 2) < 1e-12
+    k = np.array([[1, 1], [0, 1]]) @ np.array([[1, 0], [1, 1]]); assert np.trace(k) / 2 == 1.5 and abs(np.arccosh(1.5) * 2 - 1.9248) < 1e-4
+
+
+def test_three_have_a_sign():
+    """three turns by a third of a turn, each two of them a third apart: both signs"""
+    q = [np.array(v) / 2 for v in itertools.product((-1., 1.), repeat=4)]; S = {(int(np.sign(np.dot([1, 0, 0, 0], x) * np.dot(x, y) * np.dot(y, [1, 0, 0, 0])))) for x in q for y in q if abs(abs(x @ y) - .5) < 1e-12}; assert S == {1, -1}
+
+
+def test_the_page():
+    assert "The use is the web seat's" in PAGE and "0 of 19" in PAGE and "A reason for three." in PAGE and "is no reason why anything should stop there" in PAGE

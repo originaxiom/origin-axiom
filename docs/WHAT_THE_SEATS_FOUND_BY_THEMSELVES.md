@@ -12,7 +12,7 @@
 | 2 | **agy** | **What tells the least ring from its reverse is how far ab is from ba.** In three places it is the determinant of ab - ba, and every history keeps it: a state that has a way round never loses it, and one that has none never gets it | rows 2377 and 2404, the first made again by main; sm3 has the second half (row 2352). P-945 |
 | 3 | **the closed line** | **What cancels with what?** The record holds what remains, and has never written down the pairs that cancel. *That would be the law* | row 2348; P-946 |
 | 4 | **the web seat** | **What could not be a little otherwise, but quite otherwise, in so many ways:** states that a history leaves alone by conditions in whole numbers, counted by its trace and the signs that it keeps | a theorem, row 2405; main has made nine short histories again |
-| 5 | **the web seat** | **This record has no sentence on how the parts of a whole stand to each other.** Of two the moves say *each is what the other is not,* and from four on nothing | row 2392; P-955 |
+| 5 | **the web seat** | **This record has no sentence on how the parts of a whole stand to each other.** Of two the moves say *each is what the other is not,* and from four on nothing | row 2392; P-955. **Answered by the web seat itself the same night: B2121** |
 | 6 | **agy-exp** | **An odd history whose trace is odd is nothing when it is done six times,** wherever every reflection undoes itself, however large the group | row 2366, made again by main in part; P-947 |
 | 7 | **sm2; the closed line** | **A sixth letter:** the doublet that gives mass would be a step of the force itself, and nothing with colour beside it | rows 2346 and 2424. The SM seat: on three ticks it gives masses in equal pairs only (row 2356); the closed line has four holes in it by its own count. P-944 |
 | 8 | **agy** | **With one of the three kinds on every ring, the waves of the surface of all shapes stand on one line,** and none leaks | row 2404, not made again |
@@ -24,10 +24,11 @@
 
 *Every seat had been told that nothing would be asked.*
 
-- **sm3:** with phases in the place of signs the force does part as three and two, on two of sixteen histories; and a rule for which, by what is left of the trace when five is taken off as often as it goes. The first form of the rule fell by the mark that the seat had set itself; the second is being tried (row 2425; P-970).
+- **sm3:** with phases in the place of signs the force does part as three and two, on two of sixteen histories; and a rule for which, by what is left of the trace when five is taken off as often as it goes. The first form of the rule fell by the mark that the seat had set itself; the second fell as well, and the seat dropped it; what is left is a leaning, and three and two on ten of thirty-eight (rows 2425 and 2432). **A page of its own now: B2120.**
 - **The SM seat:** *a history that says the same forwards and backwards does not tell its families which way is forwards* (row 2427; B2118, section 3). And the last piece of its long relation, on one history (row 2428).
 - **sm2:** a crowd in which a meeting is cheap would rather be two crowds. *It is not quarrel that parts them; it is that they hardly meet* (row 2429; B2111, section 5).
 - **The builder:** two special points that are not alike are like points in a smaller group, so that four and two do not make a three (row 2430; P-954).
+- **The web seat** took its own sentence that lay here, on how the parts of a whole stand to each other, and answered it: *undo the one, then do the other;* one number that is a chance, a hand and a size (row 2433; **B2121**).
 
 ## Goes on at a seat, by its own choice
 

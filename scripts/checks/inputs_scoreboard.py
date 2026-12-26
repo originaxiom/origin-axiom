@@ -156,6 +156,13 @@ def _trade(c):
     return bool(c.get("out")) and len(c.get("in", {})) >= len(c["out"])
 
 
+def _traded(c):
+    """what the table says of a line on which something went out and something came in (R102-7: where more went out than came in, it said nothing)"""
+    out, came = len(c.get("out", [])), len(c.get("in", {}))
+    if not out or not came: return ""
+    return "**a trade:** " if came >= out else "**%d traded, %d saved:** " % (came, out - came)
+
+
 def _course(fr):
     """the counts in a line, oldest first: "17 and 3, then 16 and 2, now 14 and 2" """
     say = lambda c: ["%s" % c["say"]] if c.get("say") else []
@@ -225,7 +232,7 @@ def _render_put_in(key, fr, tk):
     L += ["", "**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving; of two that go out while one comes in, one is traded and one is saved):", "",
           "| date | choices | whole numbers | out | in | basis |", "|---|---|---|---|---|---|"]
     for c in fr["counts"]:
-        out, came = ("**a trade:** " if _trade(c) else "") + ", ".join(c.get("out", [])), ", ".join(c.get("in", {})) + (" (%s)" % c["say"] if c.get("say") else "")
+        out, came = _traded(c) + ", ".join(c.get("out", [])), ", ".join(c.get("in", {})) + (" (%s)" % c["say"] if c.get("say") else "")
         L.append("| %s | %d | %d | %s | %s | %s |" % (c["date"], c["choices"], c["numbers"], out, cell(came), cell(c["basis"])))
     return L
 

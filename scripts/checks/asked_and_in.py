@@ -10,7 +10,7 @@ the like: the answer was entered on the arc's page and in the harvest ledger, an
 WHERE IT LOOKS: docs/LAW_MAP.md, docs/OPEN_LEADS.md and docs/POINT_REGISTER.md, row by row; every arc's FINDINGS.md, line by line; every
 arc_verdict.json, value by value. Not the diaries (docs/CAMPAIGN_STATUS.md, the logs, the seats' pages): what they say was true that day.
 
-WHEN A LINE IS NAMED: (1) it says that something IS asked, or is still out, and gives the card's number close by; "was asked", "had been
+WHEN A LINE IS NAMED: (1) it says that something IS asked, or is still out, and gives the card's number close by, after the word or, since R102-6, before it; "was asked", "had been
 asked" and "the SM seat asked for" tell what happened, and are left alone; (2) docs/HARVEST_LEDGER.md has a row of that card, and not one that only
 holds what the seat expects before it computes. Each seat counts its cards by itself, so
 a number alone is not a card: where the line names a seat, the row has to be that seat's; where it names none, the row's title and the
@@ -49,6 +49,10 @@ NEAR = 90                          # the card's number stands this close after t
 STOP = re.compile(r"[.;|\]\[](?:\s|$)|\|")
 
 
+IS = re.compile(r"\b(?:is|are)\s+(?:still\s+)?$", re.I)                                        # right before the asking: it says what is, not what was
+TELLS = re.compile(r"\b(?:rows?|nothing|no|that|which|who|it|and|but)\b", re.I)               # between the number and the asking: then the number is another sentence's
+
+
 def seats_in(text):
     return [SEATS[int(m.lastgroup[1:])][0] for m in SEAT.finditer(text)]
 
@@ -76,6 +80,13 @@ def asked(unit):
         stop = STOP.search(unit, m.end())
         end = min(m.end() + NEAR, stop.start() if stop else len(unit))
         cards = [c for c in CARD.finditer(unit, m.end()) if c.start() < end]      # read whole: cut at `end`, M134 was read as M13 (R101-7)
+        if not cards and (m.group(0).lower() != "asked" or IS.search(unit, 0, m.start())) and not unit[m.end():].lstrip().startswith("for"):
+            head = max([m.start() - NEAR] + [s.end() for s in STOP.finditer(unit, 0, m.start())])      # the number before the word: "M121, hostile, is asked" (R102-6)
+            c = next(iter(list(CARD.finditer(unit, max(head, 0), m.start()))[-1:]), None)
+            if c and not TELLS.search(unit, c.end(), m.start()):
+                who = seats_in(unit[c.end():m.start()])[:1] or seats_in(unit[max(head, 0):c.start()])[-1:]
+                out.append((int(c.group(1)), who[0] if who else None, c.start(), m.end()))
+            continue
         for i, c in enumerate(cards):
             # its seat: named between the asking and the number, or right after the number ("M35 to sm2", "M35 (sm2)", "M142 to agy-002")
             after = unit[c.end():min(cards[i + 1].start() if i + 1 < len(cards) else end, c.end() + 24)]

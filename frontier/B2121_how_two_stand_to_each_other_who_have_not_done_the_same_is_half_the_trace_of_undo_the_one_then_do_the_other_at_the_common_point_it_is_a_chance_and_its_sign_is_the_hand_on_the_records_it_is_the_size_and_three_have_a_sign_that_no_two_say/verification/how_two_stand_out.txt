@@ -1,0 +1,11 @@
+1. the theorem, matrices of determinant one at chance (they stretch as well): the part of (g x h) pair along the pair, against tr(g^-1 h)/2
+   largest difference in 1000: 2.9e-14
+2. the turns that histories can be there: 24; the chance to be still a pair, and how many turns have it: {1.0: 1, 0.5: 6, 0.25: 8, 0.0: 9}; the mean 0.2500
+3. the size: on the records half the trace of a ring is cosh(L/2), for l r 1.500; one who has gone round and one who has stayed
+4. three: nothing, lr and rl: the chances of the pairs [0.25, 0.25, 0.25], the product of the three shares +0.1250
+4. three: nothing, lr and llrl: the chances of the pairs [0.25, 0.25, 0.25], the product of the three shares -0.1250
+   all triples of the 24: how many have pair chances that another triple with the opposite sign has too: {(0.0, 0.0, 0.0): [0], (0.0, 0.0, 0.25): [0], (0.0, 0.0, 0.5): [0], (0.0, 0.25, 0.25): [0], (0.0, 0.25, 0.5): [0], (0.0, 0.5, 0.5): [0], (0.25, 0.25, 0.25): [-1, 1], (0.25, 0.5, 0.5): [1]}
+5. both add by a coin of their own: ['1', '5/8', '13/32', '41/128', '149/512', '545/2048', '2125/8192', '8345/32768']
+6. the hand: an odd run, carried exactly (each exchange once more by i, so that exchanged twice is nothing), has the trace 2 i times a share; its rings up to eight adds:
+   42 rings; no hand, a half turn: 14; a hand: 28; the shares {1.0: 2, 0.707107: 14, 0.5: 12, 0.0: 14}
+7. with a length L and a turn by an angle: |share|^2 against (cosh L + cos angle)/2, the largest difference in 200: 5.3e-15
