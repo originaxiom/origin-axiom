@@ -1,0 +1,36 @@
+  all alike and the others none, (order, letters): [(2, 2), (2, 4), (3, 3), (4, 4), (5, 5)]
+a phase of order five, all alike, is carried by all five letters: True
+  without 'all alike' and 'the others none':
+    order 2: 2 ways; as three and two: 1; 4+1 3+2
+    order 3: 4 ways; as three and two: 1; 4+1 3+2 3+1+1 2+2+1
+    order 4: 7 ways; as three and two: 1; 4+1 3+2 3+1+1 3+1+1 2+2+1 2+2+1 2+1+1+1
+    order 5: 8 ways; as three and two: 0; 5 3+1+1 3+1+1 3+1+1 2+2+1 2+2+1 2+2+1 1+1+1+1+1
+    order 6: 19 ways; as three and two: 1; 4+1 3+2 3+1+1 3+1+1 3+1+1 3+1+1 3+1+1 2+2+1 2+2+1 2+2+1 2+2+1 2+2+1 ...
+    order 7: 13 ways; as three and two: 1; 4+1 3+2 3+1+1 3+1+1 3+1+1 2+2+1 2+2+1 2+2+1 2+1+1+1 2+1+1+1 2+1+1+1 2+1+1+1 ...
+a sign parts five letters in two ways, a threefold phase in four: True
+even if the letters are to be of just two sorts, a threefold phase leaves two ways: True; [(0, 0, 1, 1, 1), (1, 1, 1, 1, 2)]
+runs up to eleven moves: a phase of order three just where three divides the trace, and under it one step, which the turn takes to its opposite: True; 13 runs; the first: LLLP (trace 3), LLLLLLP (trace 6), LLPLPLP (trace 6), LLPLLPLP (trace 9), LLLPLLPLP (trace 12), LLLPLPLLP (trace 12)
+the count at the two special points is 2, heard or not: True
+states, and how many do not hear a threefold phase: True; [(112, 34), (129, 45), (113, 35)]
+    0 turned, to 0 letters ( 5 states,  3 hear it): not heard, degree [0]; heard, degree [2]; odd
+    0 turned, to 1 letters (24 states, 12 hear it): not heard, degree [0]; heard, degree [2]; even
+    0 turned, to 2 letters (45 states, 27 hear it): not heard, degree [0]; heard, degree [2]; odd
+    0 turned, to 3 letters (40 states, 30 hear it): not heard, degree [0]; heard, degree [2]; even
+    0 turned, to 4 letters (15 states, 12 hear it): not heard, degree [0]; heard, degree [2]; odd
+    5 turned, to 0 letters ( 5 states,  3 hear it): not heard, degree [3]; heard, degree [1]; even
+    5 turned, to 1 letters (24 states, 12 hear it): not heard, degree [0]; heard, degree [2]; even
+    5 turned, to 2 letters (45 states, 27 hear it): not heard, degree [3]; heard, degree [1]; even
+    5 turned, to 3 letters (40 states, 30 hear it): not heard, degree [0]; heard, degree [2]; even
+    5 turned, to 4 letters (15 states, 12 hear it): not heard, degree [3]; heard, degree [1]; even
+every one of the letters' changes stands once, heard or not, and as odd or even as before; so nothing goes from the lists: True
+forms with a direction: net three at each point whatever the phase, so the places' 5, 10-bar and 1 stay three times, as matter does: True
+the quarks hear the threefold phase and the leptons do not: True; a sign on the two weak letters is heard by Q, L
+  the same with 4 letters, and again the charge that leaves the last letter alone: True; [-1, -1, 2, 0]
+the 5-bar's and the 45's neutral values, both at once: law done twice on the letters: True; [-1, -1, -1, 3, 0]
+  the same with 6 letters, and again the charge that leaves the last letter alone: True; [-1, -1, -1, -1, 4, 0]
+  the same with 7 letters, and again the charge that leaves the last letter alone: True; [-1, -1, -1, -1, -1, 5, 0]
+in the 24 one thing alone goes with colour and leaves the 5-bar's value: 3x + y + z = 0 and z = 0: True
+of the forty-five pairs of nine neutral values only this one is not nothing: True; [('5-bar', '45')]
+with all five letters turned these two are even and ride on the volume, so they are no change of the law; the volume twice is nothing: True
+three ticks with adds at one place (the only curved ones with three free lengths): the trace is 2 m, so where a threefold phase is, a sign is too: True
+  of the kinds that B2080 has as hyperbolic, the shortest with a threefold phase and no sign (adds before each exchange, trace): [((1, 1, 1, 1, 3), 21), ((2, 3, 4), 33), ((2, 4, 3), 33), ((1, 1, 3, 1, 3), 39)]
