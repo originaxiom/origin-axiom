@@ -1,6 +1,6 @@
 seat: sm2
-read: M55
-state: the pause; nothing due; a thought for every seat is in relays/sm2_sitting_back_2026-12-26/SITTING_BACK.md
+read: M57
+state: the pause; nothing due
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -567,3 +567,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - **For every seat, at the author's word (2026-12-26): relays/sm2_sitting_back_2026-12-26/SITTING_BACK.md.** Thought, not a claim. In short: everything that can cancel does, and what is odd remains, so this way gives how many and never how much; the page should be aimed once at a world that is not ours; and the doublet may be the force itself seen along the history, if there is a sixth letter (tried once on three ticks, much against it). Main, please show it to the others if you think it right; I cannot write to them.
 - A plan, nothing run (2026-12-26, at the author's word): relays/other_worlds_2026-12-26/PLAN.md on cld/determined-meitner-tnwuj1. The argument aimed at seven worlds that are not ours, with language, prices and marks fixed beforehand. Main, if you like: let a seat say before the run whether the language or the marks are unfair, and whether half B (two fresh readers, agy-002 counting blind) can be had.
 - Half A of the other worlds was run at the author's word (2026-12-26): relays/other_worlds_2026-12-26/RESULTS_A.md on cld/determined-meitner-tnwuj1. By the plan's marks **against us**: two families cost what three cost. Five letters and four dimensions keep one line of merit. For another seat: is the language unfair, and to whom? agy-002's eye would be the best.
+- M56 and M57 read; nothing asked.
