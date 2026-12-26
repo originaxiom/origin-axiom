@@ -1,0 +1,26 @@
+1. one mirror: along the slide -13.7507, beside it 13.7507, across it 0; Gamma(1/4)^4/(4 pi) = 13.7504
+the sum has a closed form and is not nothing: True
+seven steps that anticommute: True
+direction 1: a number times itself: True
+direction 2: a number times itself: True
+direction 3: a number times itself: True
+2. the numbers for the three directions: [   0.    -275.007  275.007], over t: [  0. -20.  20.]
+they are 0, -20 t, +20 t: True
+the other way of turning space over gives the opposite: True
+where the space spins join to nothing it does nothing: True
+when the doublet gives off the wave the steps are heard alike: True
+   by letters, the waves that carry the sign, with a doublet of the 5: {'d': -0.5, 'u': -1.0, 'e': -1.5}
+they weigh d, u and e as 1, 2 and 3 halves: True
+3. The families
+   a law that does not hear the direction, d: masses by direction [0.58336 0.36181 0.36181]; with the loop at a hundredth [0.58336 0.3643  0.35936]
+it still mixes nothing: True
+but the two beside the axis are parted, one up and one down by the same share: True; [ 0.       0.00687 -0.00679]
+   a law that hears it, u by a doublet of the 5: the arrow's number at 0, 1 and 2 thousandths: 2.15e-15 1.75e-08 6.99e-08
+     it grows with the power 2.00 of the loop
+   no arrow without the loop, and one of the second order with it (5): True
+   the mixing with the third family is of the first order: True
+   a law that hears it, u by a doublet of the 45: the arrow's number at 0, 1 and 2 thousandths: 1.51e-17 1.01e-07 4.02e-07
+     it grows with the power 2.00 of the loop
+   no arrow without the loop, and one of the second order with it (45): True
+   the mixing with the third family is of the first order: True
+ALL: True
