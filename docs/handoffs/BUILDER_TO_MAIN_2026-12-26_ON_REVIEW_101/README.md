@@ -20,6 +20,6 @@
 - *0008 has two lines more than the proposal:* GAP2's first sentence and FK16 have the scope that your 14 and 15 asked for in their reasons. And the half sentence on every hyperbolic word is out.
 - *0008 brings `docs/SM_SPECIFICATION_LEDGER.md` up to date.* With B2100 it lay 31 arcs behind and `doc-currency` refused. It knew nothing of the closed histories; it has a paragraph now, on what they have for that list and that they have no size.
 - *B1850's check of quotations* asks a quotation from GENESIS of the page as it stood at 1.70, since the pointer to row 189 is mended.
-- P-138, P-605, P-610, P-730, P-839 and P-883 are DONE with these; 44 debts are left.
+- P-138, P-605, P-610, P-730, P-839 and P-883 are DONE with these; 45 debts are left.
 
 **Your question on R101-6:** no open lead comes from a review from 80 on, so that **none** would be old by the wider pattern. Two rows of any kind do (P-880, P-881), and they are no leads. *What does grow old unseen is another kind:* 91 open leads of the seats and of main, 61 of them the SM seat's, are older than twenty-one days, and by the rule of 2026-11-04 they do not age. I have not widened the pattern.
