@@ -1,0 +1,39 @@
+1. Two of five turned, all products: 16 kinds odd, 16 even
+sixteen and sixteen: True
+the even ones are the odd ones with the other hand, to the last state: True
+the even products alone: cubes of six times the charge: True; 96
+2. Whole families from whole multiplets: what is left has t(w) times something that does not change when letters are exchanged
+only none or all: True; {3: [0, 3], 5: [0, 5], 7: [0, 7], 9: [0, 9]}
+   multiplets of SU(5) up to 75 states, opposites left out: [5, 10, 15, 35, 40, 45, 50, 70, 70]; conditions that count: 5
+   two of five turned, one hand net, no anomaly: times, states, rows [(-1, 5, (1, 0, 0, 0, 0)), (1, 10, (1, 1, 0, 0, 0)), (-1, 15, (2, 0, 0, 0, 0)), (-1, 45, (2, 1, 1, 0, 0)), (1, 50, (2, 2, 0, 0, 0))]
+charge by charge what is left is one family with every charge doubled, which a sign cannot hear: True
+so such a field exists, and it is no family: True
+3. What moves a letter, one commuting field for each change, forms of all degrees; what is the same everywhere has degree 0 or 3
+   first way  (letters, degree): states {(0, 0): 5, (1, 0): 24, (2, 0): 45, (3, 0): 40, (4, 0): 15}
+   third way  (letters, degree): states {(0, 3): 5, (1, 0): 24, (2, 3): 45, (3, 0): 40, (4, 3): 15}
+129 in both, the same charges: True
+the star (degree p to 3 - p, T's sign turned) takes the one list into the other: True
+4. Three ticks. Waves the same everywhere, degrees 0 to 3, on products with an even number of letters (T's cube takes every letter over)
+   no direction     no axis [1, 0, 0, 0] | axis of order three, by thirds [[1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+   one direction    no axis [0, 3, 0, 0] | axis of order three, by thirds [[0, 1, 0, 0], [0, 1, 0, 0], [0, 1, 0, 0]]
+   two directions   no axis [3, 0, 6, 0] | axis of order three, by thirds [[1, 0, 2, 0], [1, 0, 2, 0], [1, 0, 2, 0]]
+   two, unordered   no axis [3, 0, 3, 0] | axis of order three, by thirds [[1, 0, 1, 0], [1, 0, 1, 0], [1, 0, 1, 0]]
+   two, as an area  no axis [0, 0, 3, 0] | axis of order three, by thirds [[0, 0, 1, 0], [0, 0, 1, 0], [0, 0, 1, 0]]
+   spin four        no axis [3, 0, 6, 0] | axis of order three, by thirds [[1, 0, 2, 0], [1, 0, 2, 0], [1, 0, 2, 0]]
+   three directions no axis [0, 21, 0, 6] | axis of order three, by thirds [[0, 7, 0, 2], [0, 7, 0, 2], [0, 7, 0, 2]]
+no axis: one wave, three, nine: True
+with the axis one direction leaves one for each third, of one hand: True
+with the axis two directions leave THREE for each third, of one hand: True
+two without order leave two, an area one, spin four three: True
+no direction leaves only one third, so it hears the axis: True
+   two directions, all 243 ways for the letters' threefold part: three whole families in 243; the Standard Model's force in 60 of them
+three whole families in every way, 60 ways with the Standard Model's force: True
+5. Signs, and phases of order four, on flat spaces folded about points
+   the box      points 8; signs 16, of these heard by no point (and not nothing) 0; an even number of points is turned True; all points alike False
+   one screw    points 4; signs 8, of these heard by no point (and not nothing) 1; an even number of points is turned True; all points alike False
+   three ticks  points 2; signs 8, of these heard by no point (and not nothing) 3; an even number of points is turned True; all points alike True
+always an even number of points hears a sign or a phase: True
+two points are alike, four and eight need not be: True
+a space with four points has a sign that nobody hears, the box has none: True
+three ticks, two letters that follow the records as units: the turn takes both over at one point and none at the other: True; {(-1, 1)}
+ALL AS SAID
