@@ -1,0 +1,37 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "P-947",
+    "script": "relays/thought_p947_what_two_moves_do/what_two_moves_do.py"
+  },
+  "x": {
+    "label": "Period multiplier L_cover / L_base across 2-fold central covers SL2(3)->A4 and SL2(5)->A5 (1x, 2x, 3x, 4x)"
+  },
+  "y": {
+    "label": "Count of lifted orbits across all 10 canonical runs (length <= 6)"
+  },
+  "series": [
+    {
+      "name": "Lifted orbits in SL2(3) and SL2(5)",
+      "points": [
+        [
+          1,
+          3264
+        ],
+        [
+          2,
+          904
+        ],
+        [
+          3,
+          936
+        ],
+        [
+          4,
+          48
+        ]
+      ]
+    }
+  ]
+}

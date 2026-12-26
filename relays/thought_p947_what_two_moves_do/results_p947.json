@@ -1,0 +1,2665 @@
+{
+  "kind": "thought",
+  "problem": "P-947",
+  "scope": "0 of 19 (strictly data-free, zero physics vocabulary)",
+  "groups_count": 14,
+  "runs_up_to_6": [
+    "LP",
+    "LLP",
+    "LLLP",
+    "LPLP",
+    "LLLLP",
+    "LLPLP",
+    "LLLLLP",
+    "LLLPLP",
+    "LLPLLP",
+    "LPLPLP"
+  ],
+  "theorem_1_commutator_law": {
+    "commutator_element_violations": 0,
+    "odd_run_ord_ge_3_parity_violations": 0,
+    "single_swap_noncommuting_fixed_point_violations": 0
+  },
+  "theorem_2_dihedral_infty_collapse": {
+    "max_len": 8,
+    "total_runs": 21,
+    "odd_runs_checked": 11,
+    "odd_theorem_mismatches": 0,
+    "rows": [
+      {
+        "word": "LP",
+        "parity": "odd",
+        "trace": 1,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "word": "LLP",
+        "parity": "odd",
+        "trace": 2,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          2
+        ]
+      },
+      {
+        "word": "LLLP",
+        "parity": "odd",
+        "trace": 3,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "word": "LPLP",
+        "parity": "even",
+        "trace": 3,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "word": "LLLLP",
+        "parity": "odd",
+        "trace": 4,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          2
+        ]
+      },
+      {
+        "word": "LLPLP",
+        "parity": "even",
+        "trace": 4,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          "inf"
+        ]
+      },
+      {
+        "word": "LLLLLP",
+        "parity": "odd",
+        "trace": 5,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "word": "LLLPLP",
+        "parity": "even",
+        "trace": 5,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          "inf"
+        ]
+      },
+      {
+        "word": "LLPLLP",
+        "parity": "even",
+        "trace": 6,
+        "id_mod2": true,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          1
+        ]
+      },
+      {
+        "word": "LPLPLP",
+        "parity": "odd",
+        "trace": 4,
+        "id_mod2": true,
+        "periods_on_3_types": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "word": "LLLLLLP",
+        "parity": "odd",
+        "trace": 6,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          2
+        ]
+      },
+      {
+        "word": "LLLLPLP",
+        "parity": "even",
+        "trace": 6,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          "inf"
+        ]
+      },
+      {
+        "word": "LLLPLLP",
+        "parity": "even",
+        "trace": 8,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          "inf"
+        ]
+      },
+      {
+        "word": "LLPLPLP",
+        "parity": "odd",
+        "trace": 6,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          2,
+          "inf",
+          "inf"
+        ]
+      },
+      {
+        "word": "LLLLLLLP",
+        "parity": "odd",
+        "trace": 7,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "word": "LLLLLPLP",
+        "parity": "even",
+        "trace": 7,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          "inf"
+        ]
+      },
+      {
+        "word": "LLLLPLLP",
+        "parity": "even",
+        "trace": 10,
+        "id_mod2": true,
+        "periods_on_3_types": [
+          "inf",
+          "inf",
+          1
+        ]
+      },
+      {
+        "word": "LLLPLLLP",
+        "parity": "even",
+        "trace": 11,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "word": "LLLPLPLP",
+        "parity": "odd",
+        "trace": 8,
+        "id_mod2": true,
+        "periods_on_3_types": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "word": "LLPLLPLP",
+        "parity": "odd",
+        "trace": 9,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          6,
+          6,
+          6
+        ]
+      },
+      {
+        "word": "LPLPLPLP",
+        "parity": "even",
+        "trace": 7,
+        "id_mod2": false,
+        "periods_on_3_types": [
+          3,
+          3,
+          3
+        ]
+      }
+    ]
+  },
+  "theorem_3_central_extensions": {
+    "p3_A4_to_SL2_3": {
+      "extension": "SL_2(F_3) -> PSL_2(F_3)",
+      "base_generating_pairs": 96,
+      "theorem_3_mismatches": 0,
+      "observed_multiplier_orbit_counts": {
+        "1": 288,
+        "3": 72
+      },
+      "examples_by_case": {
+        "Case_A_3cycle_always_1_and_3": [
+          {
+            "word": "LP",
+            "L_G": 16,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              16,
+              48
+            ]
+          },
+          {
+            "word": "LLLP",
+            "L_G": 4,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              4,
+              12
+            ]
+          },
+          {
+            "word": "LLLP",
+            "L_G": 2,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              2,
+              6
+            ]
+          },
+          {
+            "word": "LPLP",
+            "L_G": 8,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              8,
+              24
+            ]
+          }
+        ],
+        "Case_B_identity_1x4_or_2x2": [
+          {
+            "word": "LLP",
+            "L_G": 16,
+            "lift_ratios": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "L_tilde": [
+              16,
+              16,
+              16,
+              16
+            ]
+          },
+          {
+            "word": "LLLLP",
+            "L_G": 16,
+            "lift_ratios": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "L_tilde": [
+              16,
+              16,
+              16,
+              16
+            ]
+          },
+          {
+            "word": "LLPLP",
+            "L_G": 12,
+            "lift_ratios": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "L_tilde": [
+              12,
+              12,
+              12,
+              12
+            ]
+          },
+          {
+            "word": "LLPLP",
+            "L_G": 4,
+            "lift_ratios": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "L_tilde": [
+              4,
+              4,
+              4,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    "p5_A5_to_SL2_5": {
+      "extension": "SL_2(F_5) -> PSL_2(F_5)",
+      "base_generating_pairs": 2280,
+      "theorem_3_mismatches": 0,
+      "observed_multiplier_orbit_counts": {
+        "1": 2976,
+        "2": 904,
+        "3": 864,
+        "4": 48
+      },
+      "examples_by_case": {
+        "Case_A_3cycle_always_1_and_3": [
+          {
+            "word": "LP",
+            "L_G": 50,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              50,
+              150
+            ]
+          },
+          {
+            "word": "LP",
+            "L_G": 14,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              14,
+              42
+            ]
+          },
+          {
+            "word": "LLLP",
+            "L_G": 50,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              50,
+              150
+            ]
+          },
+          {
+            "word": "LLLP",
+            "L_G": 2,
+            "lift_ratios": [
+              1,
+              3
+            ],
+            "L_tilde": [
+              2,
+              6
+            ]
+          }
+        ],
+        "Case_B_identity_1x4_or_2x2": [
+          {
+            "word": "LP",
+            "L_G": 12,
+            "lift_ratios": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "L_tilde": [
+              12,
+              12,
+              12,
+              12
+            ]
+          },
+          {
+            "word": "LLP",
+            "L_G": 20,
+            "lift_ratios": [
+              2,
+              2
+            ],
+            "L_tilde": [
+              40,
+              40
+            ]
+          },
+          {
+            "word": "LLP",
+            "L_G": 24,
+            "lift_ratios": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "L_tilde": [
+              24,
+              24,
+              24,
+              24
+            ]
+          },
+          {
+            "word": "LLP",
+            "L_G": 30,
+            "lift_ratios": [
+              2,
+              2
+            ],
+            "L_tilde": [
+              60,
+              60
+            ]
+          }
+        ],
+        "Case_C_transposition_1_1_2_or_4": [
+          {
+            "word": "LLPLP",
+            "L_G": 25,
+            "lift_ratios": [
+              4
+            ],
+            "L_tilde": [
+              100
+            ]
+          },
+          {
+            "word": "LLPLP",
+            "L_G": 5,
+            "lift_ratios": [
+              4
+            ],
+            "L_tilde": [
+              20
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "theorem_4_escaped_primes": [
+    {
+      "group": "A5",
+      "group_order": 60,
+      "word": "LP",
+      "ab_ord": 120,
+      "cycle_lengths": [
+        12,
+        14,
+        50
+      ],
+      "escaped_primes": [
+        7
+      ]
+    },
+    {
+      "group": "A5",
+      "group_order": 60,
+      "word": "LPLP",
+      "ab_ord": 60,
+      "cycle_lengths": [
+        6,
+        7,
+        25
+      ],
+      "escaped_primes": [
+        7
+      ]
+    },
+    {
+      "group": "A5",
+      "group_order": 60,
+      "word": "LPLPLP",
+      "ab_ord": 40,
+      "cycle_lengths": [
+        4,
+        14,
+        50
+      ],
+      "escaped_primes": [
+        7
+      ]
+    },
+    {
+      "group": "SL2_5",
+      "group_order": 120,
+      "word": "LP",
+      "ab_ord": 120,
+      "cycle_lengths": [
+        12,
+        14,
+        42,
+        50,
+        150
+      ],
+      "escaped_primes": [
+        7
+      ]
+    },
+    {
+      "group": "SL2_5",
+      "group_order": 120,
+      "word": "LPLP",
+      "ab_ord": 60,
+      "cycle_lengths": [
+        6,
+        7,
+        21,
+        25,
+        75
+      ],
+      "escaped_primes": [
+        7
+      ]
+    },
+    {
+      "group": "SL2_5",
+      "group_order": 120,
+      "word": "LPLPLP",
+      "ab_ord": 40,
+      "cycle_lengths": [
+        4,
+        14,
+        50
+      ],
+      "escaped_primes": [
+        7
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "group_order": 168,
+      "word": "LP",
+      "ab_ord": 48,
+      "cycle_lengths": [
+        8,
+        10,
+        14,
+        24,
+        28,
+        42,
+        128
+      ],
+      "escaped_primes": [
+        5
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "group_order": 168,
+      "word": "LLLP",
+      "ab_ord": 48,
+      "cycle_lengths": [
+        2,
+        18,
+        24,
+        30,
+        40,
+        42,
+        128
+      ],
+      "escaped_primes": [
+        5
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "group_order": 168,
+      "word": "LPLP",
+      "ab_ord": 24,
+      "cycle_lengths": [
+        4,
+        5,
+        7,
+        12,
+        14,
+        21,
+        64
+      ],
+      "escaped_primes": [
+        5
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "group_order": 168,
+      "word": "LLLLP",
+      "ab_ord": 16,
+      "cycle_lengths": [
+        2,
+        8,
+        10,
+        12,
+        18,
+        64,
+        96
+      ],
+      "escaped_primes": [
+        5
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "group_order": 168,
+      "word": "LLPLP",
+      "ab_ord": 24,
+      "cycle_lengths": [
+        4,
+        5,
+        6,
+        8,
+        14,
+        15,
+        16,
+        20,
+        35,
+        48,
+        56
+      ],
+      "escaped_primes": [
+        5
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "group_order": 168,
+      "word": "LLLPLP",
+      "ab_ord": 42,
+      "cycle_lengths": [
+        3,
+        7,
+        8,
+        12,
+        14,
+        15,
+        24,
+        28,
+        30,
+        40,
+        42,
+        104
+      ],
+      "escaped_primes": [
+        5,
+        13
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "group_order": 168,
+      "word": "LPLPLP",
+      "ab_ord": 16,
+      "cycle_lengths": [
+        8,
+        10,
+        14,
+        28,
+        128
+      ],
+      "escaped_primes": [
+        5
+      ]
+    }
+  ],
+  "lp_group_comparison": [
+    {
+      "group": "S3",
+      "order": 6,
+      "ab_ord_LP": 24,
+      "max_cycle_LP": 6,
+      "cycle_lengths_LP": [
+        6
+      ]
+    },
+    {
+      "group": "D4",
+      "order": 8,
+      "ab_ord_LP": 6,
+      "max_cycle_LP": 6,
+      "cycle_lengths_LP": [
+        6
+      ]
+    },
+    {
+      "group": "Q8",
+      "order": 8,
+      "ab_ord_LP": 6,
+      "max_cycle_LP": 3,
+      "cycle_lengths_LP": [
+        3
+      ]
+    },
+    {
+      "group": "D5",
+      "order": 10,
+      "ab_ord_LP": 60,
+      "max_cycle_LP": 6,
+      "cycle_lengths_LP": [
+        6
+      ]
+    },
+    {
+      "group": "A4",
+      "order": 12,
+      "ab_ord_LP": 24,
+      "max_cycle_LP": 16,
+      "cycle_lengths_LP": [
+        16
+      ]
+    },
+    {
+      "group": "D6",
+      "order": 12,
+      "ab_ord_LP": 24,
+      "max_cycle_LP": 6,
+      "cycle_lengths_LP": [
+        6
+      ]
+    },
+    {
+      "group": "Dic3",
+      "order": 12,
+      "ab_ord_LP": 24,
+      "max_cycle_LP": 6,
+      "cycle_lengths_LP": [
+        6
+      ]
+    },
+    {
+      "group": "D7",
+      "order": 14,
+      "ab_ord_LP": 48,
+      "max_cycle_LP": 6,
+      "cycle_lengths_LP": [
+        6
+      ]
+    },
+    {
+      "group": "S4",
+      "order": 24,
+      "ab_ord_LP": 24,
+      "max_cycle_LP": 18,
+      "cycle_lengths_LP": [
+        18
+      ]
+    },
+    {
+      "group": "SL2_3",
+      "order": 24,
+      "ab_ord_LP": 24,
+      "max_cycle_LP": 48,
+      "cycle_lengths_LP": [
+        16,
+        48
+      ]
+    },
+    {
+      "group": "A5",
+      "order": 60,
+      "ab_ord_LP": 120,
+      "max_cycle_LP": 50,
+      "cycle_lengths_LP": [
+        12,
+        14,
+        50
+      ]
+    },
+    {
+      "group": "S5",
+      "order": 120,
+      "ab_ord_LP": 120,
+      "max_cycle_LP": 96,
+      "cycle_lengths_LP": [
+        30,
+        54,
+        96
+      ]
+    },
+    {
+      "group": "SL2_5",
+      "order": 120,
+      "ab_ord_LP": 120,
+      "max_cycle_LP": 150,
+      "cycle_lengths_LP": [
+        12,
+        14,
+        42,
+        50,
+        150
+      ]
+    },
+    {
+      "group": "PSL2_7",
+      "order": 168,
+      "ab_ord_LP": 48,
+      "max_cycle_LP": 128,
+      "cycle_lengths_LP": [
+        8,
+        10,
+        14,
+        24,
+        28,
+        42,
+        128
+      ]
+    }
+  ],
+  "census": {
+    "S3": {
+      "order": 6,
+      "exponent": 6,
+      "generating_pairs": 18,
+      "commutator_orders": {
+        "3": 18
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3,
+            6
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 3,
+          "max_cycle": 9,
+          "lcm_cycle": 9,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            9
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 6,
+          "cycle_lengths": [
+            1,
+            3
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        }
+      }
+    },
+    "D4": {
+      "order": 8,
+      "exponent": 4,
+      "generating_pairs": 24,
+      "commutator_orders": {
+        "2": 24
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 4,
+          "max_cycle": 4,
+          "lcm_cycle": 4,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            4
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 3,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 2,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 4,
+          "lcm_cycle": 4,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 2,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 8,
+          "cycle_lengths": [
+            1,
+            2
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 2,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        }
+      }
+    },
+    "Q8": {
+      "order": 8,
+      "exponent": 4,
+      "generating_pairs": 24,
+      "commutator_orders": {
+        "2": 24
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 4,
+          "max_cycle": 4,
+          "lcm_cycle": 4,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 3,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 2,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 2,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 2,
+          "max_cycle": 1,
+          "lcm_cycle": 1,
+          "fixed_points": 24,
+          "cycle_lengths": [
+            1
+          ]
+        }
+      }
+    },
+    "D5": {
+      "order": 10,
+      "exponent": 10,
+      "generating_pairs": 60,
+      "commutator_orders": {
+        "5": 60
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 60,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 12,
+          "max_cycle": 10,
+          "lcm_cycle": 10,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            10
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 12,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 30,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 20,
+          "max_cycle": 10,
+          "lcm_cycle": 10,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            10
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 10,
+          "lcm_cycle": 10,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            5,
+            10
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 15,
+          "lcm_cycle": 15,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            15
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 5,
+          "lcm_cycle": 5,
+          "fixed_points": 20,
+          "cycle_lengths": [
+            1,
+            5
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 20,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        }
+      }
+    },
+    "A4": {
+      "order": 12,
+      "exponent": 6,
+      "generating_pairs": 96,
+      "commutator_orders": {
+        "2": 96
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 4,
+          "lcm_cycle": 4,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            4
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 8,
+          "lcm_cycle": 8,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            8
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 12,
+          "lcm_cycle": 12,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            12
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 3,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 8,
+          "lcm_cycle": 8,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            8
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        }
+      }
+    },
+    "D6": {
+      "order": 12,
+      "exponent": 6,
+      "generating_pairs": 36,
+      "commutator_orders": {
+        "3": 36
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 3,
+          "max_cycle": 9,
+          "lcm_cycle": 9,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            9
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 12,
+          "cycle_lengths": [
+            1,
+            3
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        }
+      }
+    },
+    "Dic3": {
+      "order": 12,
+      "exponent": 12,
+      "generating_pairs": 72,
+      "commutator_orders": {
+        "3": 72
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 12,
+          "lcm_cycle": 12,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            12
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 12,
+          "lcm_cycle": 12,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            12
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 18,
+          "lcm_cycle": 18,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            18
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        }
+      }
+    },
+    "D7": {
+      "order": 14,
+      "exponent": 14,
+      "generating_pairs": 126,
+      "commutator_orders": {
+        "7": 126
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 48,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 14,
+          "lcm_cycle": 14,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            14
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 48,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 24,
+          "max_cycle": 3,
+          "lcm_cycle": 3,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 16,
+          "max_cycle": 14,
+          "lcm_cycle": 14,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            14
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 8,
+          "max_cycle": 14,
+          "lcm_cycle": 14,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            7,
+            14
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 42,
+          "max_cycle": 21,
+          "lcm_cycle": 21,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            21
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 3,
+          "max_cycle": 7,
+          "lcm_cycle": 7,
+          "fixed_points": 42,
+          "cycle_lengths": [
+            1,
+            7
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 16,
+          "max_cycle": 2,
+          "lcm_cycle": 2,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2
+          ]
+        }
+      }
+    },
+    "S4": {
+      "order": 24,
+      "exponent": 12,
+      "generating_pairs": 216,
+      "commutator_orders": {
+        "3": 216
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 18,
+          "lcm_cycle": 18,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            18
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 12,
+          "lcm_cycle": 12,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            12
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 18,
+          "lcm_cycle": 18,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            18
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 9,
+          "lcm_cycle": 9,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            9
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3,
+            6
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 9,
+          "lcm_cycle": 9,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            9
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3,
+            6
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6
+          ]
+        }
+      }
+    },
+    "SL2_3": {
+      "order": 24,
+      "exponent": 12,
+      "generating_pairs": 384,
+      "commutator_orders": {
+        "4": 384
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 48,
+          "lcm_cycle": 48,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16,
+            48
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 6,
+          "max_cycle": 12,
+          "lcm_cycle": 12,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            4,
+            6,
+            12
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 24,
+          "lcm_cycle": 24,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            8,
+            24
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 12,
+          "lcm_cycle": 12,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            12
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 48,
+          "lcm_cycle": 48,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16,
+            48
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 6,
+          "lcm_cycle": 6,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 4,
+          "max_cycle": 8,
+          "lcm_cycle": 8,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            8
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 8,
+          "max_cycle": 16,
+          "lcm_cycle": 16,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            16
+          ]
+        }
+      }
+    },
+    "A5": {
+      "order": 60,
+      "exponent": 30,
+      "generating_pairs": 2280,
+      "commutator_orders": {
+        "3": 1080,
+        "5": 1200
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 120,
+          "max_cycle": 50,
+          "lcm_cycle": 2100,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            12,
+            14,
+            50
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 30,
+          "lcm_cycle": 120,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            10,
+            20,
+            24,
+            30
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 12,
+          "max_cycle": 50,
+          "lcm_cycle": 1200,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            48,
+            50
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 60,
+          "max_cycle": 25,
+          "lcm_cycle": 1050,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            7,
+            25
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 40,
+          "max_cycle": 30,
+          "lcm_cycle": 60,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            12,
+            20,
+            30
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 6,
+          "max_cycle": 25,
+          "lcm_cycle": 1800,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            5,
+            18,
+            20,
+            24,
+            25
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 10,
+          "lcm_cycle": 40,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            4,
+            8,
+            10
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 40,
+          "lcm_cycle": 120,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            10,
+            12,
+            30,
+            40
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 15,
+          "lcm_cycle": 60,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            5,
+            10,
+            12,
+            15
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 40,
+          "max_cycle": 50,
+          "lcm_cycle": 700,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            14,
+            50
+          ]
+        }
+      }
+    },
+    "S5": {
+      "order": 120,
+      "exponent": 60,
+      "generating_pairs": 6840,
+      "commutator_orders": {
+        "2": 2880,
+        "3": 2160,
+        "5": 1800
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 120,
+          "max_cycle": 96,
+          "lcm_cycle": 4320,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            30,
+            54,
+            96
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 40,
+          "lcm_cycle": 1440,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            8,
+            10,
+            12,
+            18,
+            24,
+            32,
+            36,
+            40
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 12,
+          "max_cycle": 96,
+          "lcm_cycle": 1440,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            18,
+            30,
+            36,
+            96
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 60,
+          "max_cycle": 48,
+          "lcm_cycle": 2160,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            15,
+            27,
+            48
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 40,
+          "max_cycle": 40,
+          "lcm_cycle": 120,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6,
+            10,
+            24,
+            30,
+            40
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 48,
+          "lcm_cycle": 720,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            12,
+            16,
+            20,
+            24,
+            48
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 54,
+          "lcm_cycle": 108,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            18,
+            36,
+            54
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 48,
+          "lcm_cycle": 720,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            9,
+            15,
+            30,
+            45,
+            48
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 20,
+          "lcm_cycle": 720,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3,
+            4,
+            5,
+            6,
+            9,
+            12,
+            16,
+            18,
+            20
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 40,
+          "max_cycle": 32,
+          "lcm_cycle": 1440,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            10,
+            18,
+            32
+          ]
+        }
+      }
+    },
+    "SL2_5": {
+      "order": 120,
+      "exponent": 60,
+      "generating_pairs": 9120,
+      "commutator_orders": {
+        "6": 4320,
+        "10": 4800
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 120,
+          "max_cycle": 150,
+          "lcm_cycle": 2100,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            12,
+            14,
+            42,
+            50,
+            150
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 60,
+          "lcm_cycle": 120,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            20,
+            24,
+            40,
+            60
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 12,
+          "max_cycle": 150,
+          "lcm_cycle": 1200,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            6,
+            48,
+            50,
+            150
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 60,
+          "max_cycle": 75,
+          "lcm_cycle": 1050,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            7,
+            21,
+            25,
+            75
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 40,
+          "max_cycle": 60,
+          "lcm_cycle": 60,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            12,
+            20,
+            60
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 100,
+          "lcm_cycle": 1800,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            20,
+            24,
+            36,
+            40,
+            100
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 30,
+          "lcm_cycle": 120,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            24,
+            30
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 120,
+          "lcm_cycle": 120,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            10,
+            12,
+            30,
+            40,
+            120
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 30,
+          "lcm_cycle": 60,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            10,
+            12,
+            20,
+            30
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 40,
+          "max_cycle": 50,
+          "lcm_cycle": 700,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            14,
+            50
+          ]
+        }
+      }
+    },
+    "PSL2_7": {
+      "order": 168,
+      "exponent": 84,
+      "generating_pairs": 19152,
+      "commutator_orders": {
+        "3": 6048,
+        "4": 10752,
+        "7": 2352
+      },
+      "runs": {
+        "LP": {
+          "parity": "odd",
+          "ab_ord": 48,
+          "max_cycle": 128,
+          "lcm_cycle": 13440,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            8,
+            10,
+            14,
+            24,
+            28,
+            42,
+            128
+          ]
+        },
+        "LLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 96,
+          "lcm_cycle": 6048,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            14,
+            16,
+            24,
+            32,
+            54,
+            96
+          ]
+        },
+        "LLLP": {
+          "parity": "odd",
+          "ab_ord": 48,
+          "max_cycle": 128,
+          "lcm_cycle": 40320,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            18,
+            24,
+            30,
+            40,
+            42,
+            128
+          ]
+        },
+        "LPLP": {
+          "parity": "even",
+          "ab_ord": 24,
+          "max_cycle": 64,
+          "lcm_cycle": 6720,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            5,
+            7,
+            12,
+            14,
+            21,
+            64
+          ]
+        },
+        "LLLLP": {
+          "parity": "odd",
+          "ab_ord": 16,
+          "max_cycle": 96,
+          "lcm_cycle": 2880,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            2,
+            8,
+            10,
+            12,
+            18,
+            64,
+            96
+          ]
+        },
+        "LLPLP": {
+          "parity": "even",
+          "ab_ord": 24,
+          "max_cycle": 56,
+          "lcm_cycle": 1680,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            4,
+            5,
+            6,
+            8,
+            14,
+            15,
+            16,
+            20,
+            35,
+            48,
+            56
+          ]
+        },
+        "LLLLLP": {
+          "parity": "odd",
+          "ab_ord": 24,
+          "max_cycle": 112,
+          "lcm_cycle": 1344,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            6,
+            16,
+            24,
+            28,
+            32,
+            48,
+            64,
+            112
+          ]
+        },
+        "LLLPLP": {
+          "parity": "even",
+          "ab_ord": 42,
+          "max_cycle": 104,
+          "lcm_cycle": 10920,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            3,
+            7,
+            8,
+            12,
+            14,
+            15,
+            24,
+            28,
+            30,
+            40,
+            42,
+            104
+          ]
+        },
+        "LLPLLP": {
+          "parity": "even",
+          "ab_ord": 12,
+          "max_cycle": 48,
+          "lcm_cycle": 3024,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            7,
+            8,
+            12,
+            16,
+            27,
+            48
+          ]
+        },
+        "LPLPLP": {
+          "parity": "odd",
+          "ab_ord": 16,
+          "max_cycle": 128,
+          "lcm_cycle": 4480,
+          "fixed_points": 0,
+          "cycle_lengths": [
+            8,
+            10,
+            14,
+            28,
+            128
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "P-947",
+    "script": "relays/thought_p947_what_two_moves_do/what_two_moves_do.py"
+  },
+  "x": {
+    "label": "Group (1:S3, 2:D4, 3:Q8, 4:D5, 5:A4, 6:D6, 7:Dic3, 8:D7, 9:S4, 10:SL2(3), 11:A5, 12:S5, 13:SL2(5), 14:PSL2(7))"
+  },
+  "y": {
+    "label": "Cycle length of LP (non-commuting max vs abelian matrix order)"
+  },
+  "series": [
+    {
+      "name": "Max non-commuting cycle length of LP",
+      "points": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          48
+        ],
+        [
+          11,
+          50
+        ],
+        [
+          12,
+          96
+        ],
+        [
+          13,
+          150
+        ],
+        [
+          14,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "Abelian matrix order ord_exp(M_LP)",
+      "points": [
+        [
+          1,
+          24
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          60
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          8,
+          48
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          11,
+          120
+        ],
+        [
+          12,
+          120
+        ],
+        [
+          13,
+          120
+        ],
+        [
+          14,
+          48
+        ]
+      ]
+    }
+  ]
+}
