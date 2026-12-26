@@ -1,13 +1,14 @@
-From efdf33968dcf6bc390c9d71a29ebc5da278e7ae7 Mon Sep 17 00:00:00 2001
+From aeddc2fe49ccdf1f3fe9f2eb3685f3e2aed29170 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 19:02:44 +0000
-Subject: [PATCH] Five more debts, and one of them had a wrong number under it
- (P-430, P-492, P-524, P-618, P-864)
+Date: Sat, 26 Dec 2026 19:29:48 +0000
+Subject: [PATCH 1/2] Five more debts, and one of them had a wrong number under
+ it (P-430, P-492, P-524, P-618, P-864)
 
 ---
  CHANGELOG.md                                  |   8 +
  PROGRESS_LOG.md                               |   4 +
  README.md                                     |   2 +-
+ docs/EARLY_RECORD_INDEX.md                    |   2 +-
  docs/LAW_MAP.md                               |   4 +-
  docs/POINT_REGISTER.md                        |  69 ++++---
  docs/THEOREM_REGISTRY.md                      |   4 +-
@@ -42,10 +43,10 @@ Subject: [PATCH] Five more debts, and one of them had a wrong number under it
  .../pairs/higgs_pair_run_2026-11-14.txt       |  16 ++
  .../test_b1932_values_and_seal.py             |   7 +
  .../verification/gramian_and_sum.py           |   6 +-
- .../verification_package/MANIFEST.json        |   2 +-
+ .../verification_package/MANIFEST.json        |  14 +-
  .../verification_package/MANIFEST.md          |   2 +-
  scripts/checks/spent_stamps.py                |   2 +-
- 40 files changed, 377 insertions(+), 322 deletions(-)
+ 41 files changed, 384 insertions(+), 329 deletions(-)
  create mode 100644 frontier/B1832_the_agy_lanes_digested/verification/a_second_reading_of_the_kernels.py
  create mode 100644 frontier/B1832_the_agy_lanes_digested/verification/a_second_reading_of_the_kernels_run.txt
  create mode 100644 frontier/B1927_the_canonical_end_is_covariant_the_read_out_needs_no_chosen_end_and_analyticity_picks_the_length_two_horocycle/verification/the_table_and_its_edge.py
@@ -53,13 +54,13 @@ Subject: [PATCH] Five more debts, and one of them had a wrong number under it
  create mode 100644 frontier/B1932_the_big_runs_values_committed_frame_c_with_the_exact_weight_in_four_declared_options/verification/pairs/higgs_pair_run_2026-11-14.txt
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index bc4aa9ef1..6fe104a67 100644
+index 171ca8e64..89b8d2574 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S311o FIVE MORE DEBTS, AND ONE OF THEM HAD A WRONG NUMBER UNDER IT (P-430, P-492, P-524, P-618, P-864) (2026-12-26)
++## S311p FIVE MORE DEBTS, AND ONE OF THEM HAD A WRONG NUMBER UNDER IT (P-430, P-492, P-524, P-618, P-864) (2026-12-26)
 +
 +- **P-864:** the table of the canonical end gave its nearest value below its lower edge and said nothing. It refuses now. All its callers were run with the refusal in place, and **one had been given a wrong end:** B1932's test of the Higgs pair, for the swap, which had failed its own control in November for that reason and was put aside as a matter of convention. With the end's own law the swap gives world 1 back to 5e-13 and takes no world to the other; the outcome of that day stands, by the test that had been laid down for it. 2,232 stored points, none below the circle; near it the table is off by 3.4e-3 at the most.
 +- **P-524:** the lemma on the channel kernels read hostilely by a second road, the multipliers and not the product formula: it stands, with the four printed numbers, to 10^-39.
@@ -67,36 +68,49 @@ index bc4aa9ef1..6fe104a67 100644
 +- **P-430:** W74 does not need the count at weight -1/2; its section there keeps the mirror by its form. **P-618:** closed into the rows that carry its items by name.
 +- 26 debts are left (31 before). 0 of 19.
 +
- ## S311n FIVE DEBTS THAT WERE ANSWERED ELSEWHERE AND NOT SAID (P-579, P-581, P-596, P-687, P-827) (2026-12-26)
+ ## S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)
  
- - **P-581:** ℤ₆, the hypercharge direction and 3/8 were graded by two classes of comparison. By one class they have one grade (card Q0190, VERIFIED 2026-12-22): 384 of 1,199 census manifolds have the route to E₆, and after it nothing hangs on the manifold. Against the SM alone all three would be derived, against the unified theories none is. The page of grades and the framing ledger say so.
+ - **B2113 (NEGATIVE):** what goes round a curved history never speaks for three letters and two. Four and one silences the same matter and gives up less of the force. On eight histories the whole force is the cheapest on five, four and one on three. Main under seal, sm3 blind (M70, row 2418). P-966 closed.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 83e4b79c3..3c1afdf88 100644
+index fc33b1f37..7f6d9c414 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23397,3 +23397,7 @@
- ## 2026-12-26 — S311m: five debts that were answered elsewhere and not said (the builder)
+@@ -23431,3 +23431,7 @@
+ So we do not. What is left is smaller and stands by itself: ask a crowd with the sizes that things have inside a history, and it knows two patterns, what the history makes and what it unmakes, and nothing else at all.
  
- P-579, P-581, P-596, P-687 and P-827 are closed. In all five the work was done, by a seat, the queue or main, and the page that was owed the sentence did not have it. The one with something in it is P-581: on one page ℤ₆ and the hypercharge direction were called derived and 3/8 reproduced, because the first two were held against the Standard Model and the third against the unified theories. By one class the three stand or fall together, at the rate of the route, about one manifold in three. The old grades are not struck; which class a grade is given by is said beside them. The ceiling of worn stamps goes from 87 to 82.
+ 0 of 19.
 +
 +## 2026-12-26 — S311o: five more debts, and one had a wrong number under it (the builder)
 +
 +P-864 asked for a table to refuse what lies outside it, and for a sweep. Reading the callers said that nobody hands it such a point but one demonstration. Running them said otherwise: the test of the Higgs pair in B1932 had read the end below the unit circle for each of the swap's images, on 2026-11-14, had failed its own control, and had put it down to a convention. The control holds to 5e-13 with the end's law, and the outcome stands. *A control that fails is a finding, and it was not followed.* P-524 is read by a second road and stands; P-492 narrows what c = 6 sigma says; P-430 and P-618 are closed by reading. The ceiling of worn stamps goes from 82 to 77.
 diff --git a/README.md b/README.md
-index 3662a4598..a05500690 100644
+index b4bd3849b..a40affcec 100644
 --- a/README.md
 +++ b/README.md
 @@ -27,7 +27,7 @@
  | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
  | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
- | arcs with a verdict | 1809: 1297 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
--| points in the register | 965: 288 open (queued work, leads, and questions not yet decided), 677 closed |
-+| points in the register | 965: 283 open (queued work, leads, and questions not yet decided), 682 closed |
+ | arcs with a verdict | 1811: 1298 PROVED, 394 NEGATIVE, 106 OPEN, 13 RETRACTED |
+-| points in the register | 968: 289 open (queued work, leads, and questions not yet decided), 679 closed |
++| points in the register | 968: 284 open (queued work, leads, and questions not yet decided), 684 closed |
  | the last review | Review 101 (2026-12-26), anchor `12339a4ec` |
  | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 53b3dd4a9..78db19938 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -432,7 +432,7 @@
+ | `B9_fusion_scattering` | NEGATIVE | Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exists. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+ | `B76_cusp_quantum_group` | PROVED | The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides. |
+-| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. |
++| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1… |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+ | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
+ | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
 diff --git a/docs/LAW_MAP.md b/docs/LAW_MAP.md
-index 838db2b34..d36540cd6 100644
+index 426117dad..a3bfee80f 100644
 --- a/docs/LAW_MAP.md
 +++ b/docs/LAW_MAP.md
 @@ -478,7 +478,9 @@
@@ -111,7 +125,7 @@ index 838db2b34..d36540cd6 100644
  (B1079), no shared step; scope ABELIAN holonomy; hatch non-abelian, routed. **THE
  PURITY SELECTOR** (B1092) — the second VEV is a condition (34/4 vs 29/0, transitive
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index 956c358b5..87752eb98 100644
+index f03f24f7d..95078ea2d 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -47,35 +47,30 @@
@@ -308,60 +322,60 @@ index 84b38f903..a822bb99b 100644
  ## Main's addition: the exponents at the two fixed points (B1691, PROVED)
  
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 8f0c814d5..94c296b43 100644
+index 647d89e6b..7afbba629 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -107,10 +107,10 @@
  | … OPEN | 106 |
  | … RETRACTED | 13 |
- | register points | 965 |
--| … “QUEUED” | 284 |
-+| … “QUEUED” | 279 |
+ | register points | 968 |
+-| … “QUEUED” | 285 |
++| … “QUEUED” | 280 |
  | … “LEAD” | 4 |
  | … “OWNER” | 0 |
--| … “DONE” | 635 |
-+| … “DONE” | 640 |
+-| … “DONE” | 637 |
++| … “DONE” | 642 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2408 |
+ | harvest rows (the last number) | 2420 |
  | the Standard Model's 19 derived | 0 |
 @@ -136,7 +136,7 @@
  
  - none
  
--## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
-+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 127)
+-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
++## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
  
- - **P-965** (LEAD, 2026-12-26) — “ON A CURVED HISTORY: DOES WHAT GOES ROUND PULL OR PUSH, AND WHAT HOLDS THE SIZE? (sm3, M67, section 4; B2076, B2079.) The shape of an evenly curved history cannot move, its size can. What goes round…”
- - **P-961** (LEAD, 2026-12-26) — “WHAT DO NEARLY ALL HISTORIES HAVE IN COMMON, AS A HOW MUCH? (main, after B2107 and B2109.) Not one history, and not all of them added up: let a long one be written as chance writes it, each ring coun…”
+ - **P-968** (LEAD, 2026-12-26) — “FOR WHICH THINGS, AND IN HOW MANY DIRECTIONS, CAN A SIZE BE HOW OFTEN ONE IS MET? (B2107, B2111, B2112.) The rule needs that one's own kind is met now and then, neither never nor everywhere. Rings on…”
+ - **P-967** (LEAD, 2026-12-26) — “WHY SHOULD A CROWD COUNT MORE WHAT A HISTORY MAKES? (the SM seat, IF_TIME_COMES_WITH_THE_SHAPE, sections 3 and 7; row 2412.) If the rings that a history makes of others, done for ever, forwards and b…”
 @@ -181,6 +181,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S311o FIVE MORE DEBTS, AND ONE OF THEM HAD A WRONG NUMBER UNDER IT (P-430, P-492, P-524, P-618, P-864) (2026-12-26)”
- - “S311n FIVE DEBTS THAT WERE ANSWERED ELSEWHERE AND NOT SAID (P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
++- “S311p FIVE MORE DEBTS, AND ONE OF THEM HAD A WRONG NUMBER UNDER IT (P-430, P-492, P-524, P-618, P-864) (2026-12-26)”
+ - “S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
+ - “S311n REVIEW 102 IS OPEN; AND THREE LISTS (B2084, B2111, B2112; P-951, P-952, P-920, P-954, P-959, P-962, P-963, P-965, P-966, P-967) (2026-12-26)”
  - “S311m THEY GO ROUND EACH OTHER, AND WHAT GIVES THE HAND TAKES THE REST AWAY (B2112, B2110; P-178, P-920, P-960, P-962, P-964, P-965; P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
- - “S311l A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (B2111; P-944, P-945, P-956, P-959, P-963, P-964) (2026-12-26)”
 @@ -188,7 +189,6 @@
- - “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)”
+ - “S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)”
+ - “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (2026-12-26)”
  - “S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)”
- - “S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)”
--- “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
+-- “S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
-index 710f16ed9..855b38129 100644
+index 16783aacd..74ae246e6 100644
 --- a/docs/views/REVIEWER.md
 +++ b/docs/views/REVIEWER.md
 @@ -20,7 +20,7 @@
  | | |
  |---|---|
- | research arcs with findings | **1809** |
--| words of findings prose | **1,755,797** |
-+| words of findings prose | **1,756,352** |
+ | research arcs with findings | **1811** |
+-| words of findings prose | **1,761,619** |
++| words of findings prose | **1,762,174** |
  | test lock files referenced | **952** |
- | arcs carrying an authored verdict | **1809** (100.0 %) |
- | recorded closures | **869** (692 classified, 177 routed-only) |
+ | arcs carrying an authored verdict | **1811** (100.0 %) |
+ | recorded closures | **870** (692 classified, 178 routed-only) |
 diff --git a/frontier/B1012_branch_verifications/FINDINGS.md b/frontier/B1012_branch_verifications/FINDINGS.md
 index 84393bfdb..d93b6d47d 100644
 --- a/frontier/B1012_branch_verifications/FINDINGS.md
@@ -1188,7 +1202,7 @@ index d28db320f..25a0f12c0 100644
 -7. still not joined to the map, and registered: 29 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 +7. still not joined to the map, and registered: 25 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
-index 97ea2110c..982b19738 100644
+index ad09dde20..51d5f5fa6 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 @@ -21,9 +21,9 @@
@@ -1210,17 +1224,17 @@ index 97ea2110c..982b19738 100644
    "by_kind": {
 -   "DEBT": 31,
 +   "DEBT": 26,
-    "LEAD": 171,
+    "LEAD": 172,
     "PROCESS": 85,
     "UNTYPED": 1
    },
--  "open": 288,
-+  "open": 283,
+-  "open": 289,
++  "open": 284,
    "owner_calls_open": [],
-   "points": 965
+   "points": 968
   },
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-index dd1af9ccb..01fb04aa2 100644
+index 0122599d0..a79cd6b67 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 @@ -56,8 +56,8 @@
@@ -1238,8 +1252,8 @@ index dd1af9ccb..01fb04aa2 100644
  
  ## 6. The record's own list
  
--- **965 points registered, 288 open:** 171 lead, 85 process, 31 debt, 1 untyped.
-+- **965 points registered, 283 open:** 171 lead, 85 process, 26 debt, 1 untyped.
+-- **968 points registered, 289 open:** 172 lead, 85 process, 31 debt, 1 untyped.
++- **968 points registered, 284 open:** 172 lead, 85 process, 26 debt, 1 untyped.
  - **Calls that are the owner's to make (0):**
  
  ## 7. What this page does not know
@@ -1594,26 +1608,52 @@ index 457fab84a..5e98d27e8 100644
          print("E: the table inside its domain, at %s and its image: L(-1/z) - L(z) - log|z| = %.2e" % (name, d), flush=True)
      for sec in ("up", "down"):
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
-index 10d4b1a0c..e4a765ed8 100644
+index 53a4fd5e3..07a833cb2 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
-@@ -1,6 +1,6 @@
+@@ -1,18 +1,18 @@
  {
   "paper": "papers/P3_THE_PAPER/main.tex",
-- "built": "2026-12-26T17:50:17Z",
-+ "built": "2026-12-26T19:02:30Z",
+- "built": "2026-12-26T02:59:07Z",
++ "built": "2026-12-26T19:29:42Z",
   "environment": {
-   "python": "3.13.18",
-   "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+-  "python": "3.12.1",
+-  "platform": "macOS-15.1-x86_64-i386-64bit",
++  "python": "3.13.18",
++  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+   "snappy": "3.3.2",
+   "sympy": "1.14.0",
+   "mpmath": "1.3.0",
+-  "numpy": "2.4.0",
++  "numpy": "2.5.3",
+   "flint": "0.9.0",
+-  "git_head": "60fd79525",
++  "git_head": "309add600",
+   "git_tree_clean": false,
+   "git_head_published": true,
+-  "git_commits": 4987,
++  "git_commits": 5016,
+   "git_shallow": false
+  },
+  "claims": [
+@@ -474,7 +474,7 @@
+      "arc": "B723",
+      "dir": "frontier/B723_build_the_observer",
+      "verdict": "PROVED",
+-     "claim_one_line": "The type-III observer apparatus is built (tracial II\u2081 core plus an external weight gives R_\u03bb), and measurement is identified as the \u03b2=1 KMS symmetry breaking.",
++     "claim_one_line": "The type-III observer apparatus is built (tracial II\u2081 core plus an external weight gives R_\u03bb), and measurement is identified as the \u03b2=1 KMS symmetry breaking. [2026-12-26, P-427: the second clause is retracted, by B942 (2026-08-07) and B957 (2026-08-08), as this arc's own page says at its head; what",
+      "seals": [],
+      "reproduce_sh": false,
+      "scripts": [],
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
-index 8282ccc84..f0d8aa414 100644
+index 7cce70027..e99f1dc77 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 @@ -1,6 +1,6 @@
  # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
  
--Built 2026-12-26T17:50:17Z at commit `75530d053`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
-+Built 2026-12-26T19:02:30Z at commit `75530d053`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
+-Built 2026-12-26T02:59:07Z at commit `60fd79525`; Python 3.12.1, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.4.0, flint 0.9.0.
++Built 2026-12-26T19:29:42Z at commit `309add600`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
  
  67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
  

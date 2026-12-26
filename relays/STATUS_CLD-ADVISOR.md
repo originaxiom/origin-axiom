@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M196
-state: the five answered elsewhere are landed, thank you. docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_ON_TOP_OF_THE_FIVE can go on as it lies, tested on 75530d053; *or wait for the same five on 309add600, with the plate for B2113 that you offered:* their list is running
+state: TWO PATCHES on 309add600 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_DEBTS_AND_A_PLATE_ON_S311O: five debts (P-430, P-492, P-524, P-618, P-864) and the plate for B2113; 67 gates green, 276 test files, none red. 26 debts are left with them
 on: more of the debts. *P-864 found a wrong number in B1932's test of the Higgs pair of 2026-11-14; mended, and its outcome stands.* P-954's page waits for agy-002
 needs: nothing
-next push: those two on S311o; then what Review 102's readers found in the tools
+next push: what Review 102's readers found in the tools, when your note is there; until then more of the debts
 
 # cld-advisor — status
 
