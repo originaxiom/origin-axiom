@@ -7,10 +7,12 @@ rows = {json.loads(s)['ring']: json.loads(s) for s in open('run2_full.txt')}
 g = solve('lrlrlr', 4000); print('lrlrlr, more starts:', len(g), 'exact', rows['lrlrlr']['others'])
 sw = str.maketrans('lr', 'rl')
 for w, r in rows.items():
-    if not r['odd'] or len(w) > 6: continue
+    if not r['odd'] or len(w) > 5: continue
     body = w[:-1]; hh = body + body.translate(sw)          # w p w p = w w' with l and r exchanged in the second
     if len(set(hh)) < 2: continue
-    ways = solve(hh, 4000)
+    # solve() gives v with second(first(v)) = v; the ways of first(second(.)) are first(v). The first run missed this.
+    ways = [run(hh[:len(hh)//2], v) for v in solve(hh, 3000)]
+    assert all(abs(run(hh, v)-v).max() < 1e-4 for v in ways)
     t = r['t']; f2 = None
     same = lambda u, v: abs(u-v).max() < 1e-5
     fix = sum(same(run(w, v), v) for v in ways); mir = sum(same(run(w, v), v.conj()) for v in ways)
