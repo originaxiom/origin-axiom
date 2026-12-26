@@ -1,0 +1,111 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M145",
+    "script": "relays/m145_push_that_stays/m145_push_that_stays.py"
+  },
+  "x": {
+    "label": "Hyperbolic radius r (for screened cone Green's function) / positive Laplacian eigenvalue lambda (for mode damping)"
+  },
+  "y": {
+    "label": "Screened lump conformal shift G_{Delta_+ + 2}(r) = Q_1(cosh r)/(2 pi) and place-mode response lambda/(lambda + 2)"
+  },
+  "series": [
+    {
+      "name": "Exact hyperbolic cone Green's function G_{Delta_+ + 2}(r) = (cosh r ln coth(r/2) - 1)/(2 pi)",
+      "points": [
+        [
+          0.2,
+          0.215207
+        ],
+        [
+          0.5,
+          0.093325
+        ],
+        [
+          1.0,
+          0.030424
+        ],
+        [
+          2.0,
+          0.003916
+        ],
+        [
+          3.0,
+          0.000527
+        ]
+      ]
+    },
+    {
+      "name": "Asymptotic screening law (2 / (3 pi)) e^{-2r}",
+      "points": [
+        [
+          0.2,
+          0.142246
+        ],
+        [
+          0.5,
+          0.078066
+        ],
+        [
+          1.0,
+          0.028719
+        ],
+        [
+          2.0,
+          0.003887
+        ],
+        [
+          3.0,
+          0.000526
+        ]
+      ]
+    },
+    {
+      "name": "Place-mode response factor u_lambda / P_lambda = lambda / (lambda + 2) (1/9 at Eisenstein edge 1/4)",
+      "points": [
+        [
+          0.25,
+          0.111111
+        ],
+        [
+          0.5,
+          0.2
+        ],
+        [
+          1.0,
+          0.333333
+        ],
+        [
+          2.0,
+          0.5
+        ],
+        [
+          4.0,
+          0.666667
+        ],
+        [
+          8.0,
+          0.8
+        ],
+        [
+          16.0,
+          0.888889
+        ],
+        [
+          32.0,
+          0.941176
+        ],
+        [
+          64.0,
+          0.969697
+        ],
+        [
+          91.1413,
+          0.978527
+        ]
+      ]
+    }
+  ]
+}

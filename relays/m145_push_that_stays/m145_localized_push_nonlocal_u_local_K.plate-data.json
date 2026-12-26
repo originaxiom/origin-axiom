@@ -1,0 +1,139 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M145",
+    "script": "relays/m145_push_that_stays/m145_push_that_stays.py"
+  },
+  "x": {
+    "label": "Hyperbolic radial distance r from center of compactly supported push P (support r < 1.5)"
+  },
+  "y": {
+    "label": "Push P(r), non-local conformal length shift u(r), and strictly local curvature shift delta K(r) = Delta_+ P(r)"
+  },
+  "series": [
+    {
+      "name": "Compactly supported push P(r) = (1 - (r/1.5)^2)^4 for r < 1.5 (0 for r >= 1.5)",
+      "points": [
+        [
+          0.2,
+          0.930763
+        ],
+        [
+          0.5,
+          0.624295
+        ],
+        [
+          0.8,
+          0.262164
+        ],
+        [
+          1.1,
+          0.045646
+        ],
+        [
+          1.35,
+          0.001303
+        ],
+        [
+          1.7,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ],
+        [
+          2.5,
+          0.0
+        ],
+        [
+          3.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "Self-consistent conformal shift u(r) = P - 2(Delta_+ + 2)^{-1} P (non-zero everywhere for r > 1.5!)",
+      "points": [
+        [
+          0.2,
+          0.632813
+        ],
+        [
+          0.5,
+          0.387792
+        ],
+        [
+          0.8,
+          0.106468
+        ],
+        [
+          1.1,
+          -0.043226
+        ],
+        [
+          1.35,
+          -0.051961
+        ],
+        [
+          1.7,
+          -0.026079
+        ],
+        [
+          2.0,
+          -0.014225
+        ],
+        [
+          2.5,
+          -0.005209
+        ],
+        [
+          3.0,
+          -0.001913
+        ]
+      ]
+    },
+    {
+      "name": "Curvature shift delta K(r) = (Delta_+ + 2) u(r) == Delta_+ P(r) (identically 0 for r > 1.5!)",
+      "points": [
+        [
+          0.2,
+          6.417464
+        ],
+        [
+          0.5,
+          3.326186
+        ],
+        [
+          0.8,
+          -0.234926
+        ],
+        [
+          1.1,
+          -1.617495
+        ],
+        [
+          1.35,
+          -0.561753
+        ],
+        [
+          1.7,
+          0.0
+        ],
+        [
+          2.0,
+          -0.0
+        ],
+        [
+          2.5,
+          -0.0
+        ],
+        [
+          3.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}
