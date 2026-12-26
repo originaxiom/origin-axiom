@@ -1,0 +1,5 @@
+1. light vectors (the trace over all six to be taken off): {('colour', 'colour'): 9, ('weak', 'weak'): 4, ('sixth', 'sixth'): 1}
+   light scalars, the force along the history: {('weak', 'sixth'): [(3, 5, 'dx1'), (4, 5, 'dx1')], ('sixth', 'weak'): [(5, 3, 'dx1'), (5, 4, 'dx1')]}
+2. light matter of the one hand: 48 states, of the other (its opposites): 48; the one hand has the sixth letter: False
+3. sizes of the masses it gives: {0.0: 24, 1.0: 24} ; states that get one: {'Q (letter 4 in)': 9, 'e (letter 4 in)': 3, 'L (letter 4 in)': 3, 'd (letter 4 in)': 9}
+4. one field, no direction, own spin j: families {'1/2': 1, '3/2': 2, '5/2': 3, '7/2': 4, '9/2': 5, '11/2': 6} (half of 2 j + 1; B2076's rule, an eighth of the numbers)

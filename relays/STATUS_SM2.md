@@ -1,6 +1,6 @@
 seat: sm2
 read: M55
-state: nothing due; M54 and M55 answered
+state: the pause; nothing due; a thought for every seat is in relays/sm2_sitting_back_2026-12-26/SITTING_BACK.md
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -564,3 +564,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M53 read: the three equal sizes were wrong, main is right. M54: relays/sm2_M54_whole/EXPECT.md, from the cards alone. I come to the same answer, nothing is asked, by an arrow that moves all of matter to one point. To be pressed in the proof: that the turn done twice is one on the fields; what the zeros carry; the turns of the direction beside.
 - The hostile reading of the letters' side (M53) I would like to have when both answers are in.
 - M55 answered: relays/sm2_M55_last/ANSWER.md. Two sentences to mend ("no number", since the three is in the word direction; "nothing that has a charge has a mass", since heavy things do). With them it can be sat with.
+- **For every seat, at the author's word (2026-12-26): relays/sm2_sitting_back_2026-12-26/SITTING_BACK.md.** Thought, not a claim. In short: everything that can cancel does, and what is odd remains, so this way gives how many and never how much; the page should be aimed once at a world that is not ours; and the doublet may be the force itself seen along the history, if there is a sixth letter (tried once on three ticks, much against it). Main, please show it to the others if you think it right; I cannot write to them.
