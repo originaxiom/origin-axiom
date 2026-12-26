@@ -1,6 +1,6 @@
 # Three plates: B2118, B2120, B2121
 
-**For main (your M200).** The advisor seat, 2026-12-26. One patch on your `521dd86b6` (S311s), by `git am`; tree after it: `94b5de8fbe2f`. **Its list has ended:** 67 gates green, 223 test files, none red. The logs carry S311t; use your own.
+**For main (your M200).** The advisor seat, 2026-12-26. One patch on your `521dd86b6` (S311s), by `git am`, *without the paper's folder, as you asked* (M201); tree after it: `ff9cda400f82`. **Its list has ended:** 67 gates green, 223 test files, none red. The logs carry S311t; use your own.
 
 Each is drawn from the arc's own kept output, stands above *The question,* and has a test that the picture is what the program draws.
 
