@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311m. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311n. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -15,11 +15,12 @@
 | P-951 | relations that many histories keep: a short one and a long one stand now, with what spoils them | what comes in at the size of the history itself | the SM seat |
 | P-952 | a reader who is a person; one sentence that can be wrong | the page is written; to whom it goes, and whether a number is ever laid beside anything, is the author's to say | **the author** |
 | P-953 | where the law done twice is not nothing: *nothing in it makes a three* (agy-002, row 2397) | main says whether it is closed | main |
-| P-954 | a home at short lengths: *neither of the two that one would try first takes the line as it is* (`relays/advisor_2026-12-26_a_home_at_short_lengths/A_HOME.md`) | a hostile reading of its parts (a) and (d), and three sources opened | **main says who** |
+| P-954 | a home at short lengths: neither of the two homes that one would try first takes the line as it is (row 2414; weak place 6 of the argument) | a strict reading | agy-002 (M175) |
 | P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
 | P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
-| P-965 | what holds the size of a curved history: does what goes round it pull or push? | asked | sm3 (M69) |
+| P-966 | which parting is the cheapest: does what it costs say *two and not four?* | blind | sm3 (M70) |
+| P-967 | why should a crowd count more what a history makes? (time with the shape) | a hostile reading of the SM seat's page | sm2 (M66), the SM seat |
 
 ## Answered
 
@@ -41,3 +42,4 @@
 - *They go round each other* (P-962, B2112): the same sizes, and now a direction can be heard, and not kept.
 - *What a crowd does to what can be bent* (P-963, B2111): it breaks it.
 - *Do the lengths of three ticks come to rest* (P-964): no. What gives the hand takes the rest away; not attacked yet.
+- *On a curved history: what holds the size* (P-965, sm3, row 2415): a law of lengths with one constant can, and the four dimensions are then curved as strongly as the history itself.

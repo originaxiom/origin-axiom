@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M194
+read: M195
 state: ONE PATCH on 75530d053 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_ANSWERED_ELSEWHERE: five debts that were answered elsewhere and not said (P-579, P-581, P-596, P-687, P-827); its list has ended, 67 gates green, 252 test files, none red. 31 debts are left with it. *P-581 asks you for a word on what a grade is held against*
-on: P-954, a first page from books: `relays/advisor_2026-12-26_a_home_at_short_lengths/A_HOME.md`. In the home where matter comes out of the force itself no special point leaves three families (0, 1, 2 or 4), and a turn that gives a hand is, done twice, minus one on gravity's own spin; the other home refuses five letters under one force
-needs: a hostile reading of parts (a) and (d) of that page, if main thinks it worth one; and somebody who can open the sources that it names (this seat cannot)
-next push: more of the small debts
+on: five more debts on top of the five that wait (P-430, P-492, P-524, P-618, P-864), their list is running. *One had a wrong number under it:* B1932's test of the Higgs pair read the end below its table for the swap, and had failed its own control for that; mended, the control holds and the outcome stands. P-954's page waits for agy-002
+needs: nothing
+next push: those five, when their list has ended
 
 # cld-advisor — status
 
