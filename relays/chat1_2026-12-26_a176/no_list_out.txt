@@ -1,0 +1,5 @@
+three parts: both are yes-or-no: True True ; they go together: False
+four parts: '1, 2 opposite' and '3, 4 opposite' go together: True
+four parts, spin one: it is there 3 times; the questions left by every move span 9 of 9
+directions with whole numbers up to two: 49 ; threes at right angles: 26 ; a list of yes and no exists: False
+for the six questions 'i and j opposite?' alone a list exists: True
