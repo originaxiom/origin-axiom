@@ -1,0 +1,26 @@
+(1) B2104, theorem 1: rings of up to 12 places, all numbers taken; ways that are not the even one alone
+    1/d    heard both ways round: 0; heard only the shorter way: 0
+    1/d^2  heard both ways round: 0; heard only the shorter way: 0
+    1/d^6  heard both ways round: 0; heard only the shorter way: 0
+    e^-d   heard both ways round: 0; heard only the shorter way: 0
+    a cost that RISES with the way, d^2, heard both ways round: 0
+    a push that falls at every step, but not less and less: 23, the first [(2, 4), (2, 5), (3, 5), (3, 6)]
+(2) B2104, section 4: the step from one to the next, for the push 1/d^2, by how fast it begins and how slowly it slows
+    first rise 0.60: 0.500    golden   golden   golden 
+    first rise 0.30: 0.500    golden   golden   golden 
+    first rise 0.15: golden   golden   golden   golden 
+    first rise 0.08: golden   golden   golden   golden 
+    first rise 0.04: golden   golden   0.276    uneven 
+    golden in 16 of 20
+(3) B2105: two kinds and a pull lock too. The width of the patch of pulls in which the amount does not change, for rows without end
+    1/d^2  p/2: 1.3863, p/3: 0.3173, p/4: 0.1238, p/5: 0.0612, p/7: 0.0217
+    e^-d   p/2: 0.3932, p/3: 0.1797, p/4: 0.0826, p/5: 0.0371, p/7: 0.0069
+    the half, by the costs of long rows and not by the formula, 1/d^2, both kinds counted: 2.976 against 2.773
+(4) B2105, section 4: the part of all pulls where three kinds stand, by the longest ring let in
+    rings to  6: 2:1:1 40.9 %, 3:2:1 30.3 %, 1:1:1 8.4 %, 4:2:1 0.0 %; other amounts 20.4 %, of 3 sorts
+    rings to  8: 2:1:1 35.4 %, 3:2:1 17.1 %, 1:1:1 5.1 %, 4:2:1 6.6 %; other amounts 35.7 %, of 10 sorts
+    rings to 10: 2:1:1 32.1 %, 3:2:1 13.0 %, 1:1:1 4.4 %, 4:2:1 4.7 %; other amounts 45.8 %, of 22 sorts
+    rings to 11: 2:1:1 30.0 %, 3:2:1 13.0 %, 1:1:1 4.4 %, 4:2:1 4.5 %; other amounts 48.1 %, of 32 sorts
+(5) B2106: 77 rings of l and r of up to eight letters have 30 different numbers of their own. Unlike, though every trace of theirs agrees (what is common to the act less nothing is another whole number, and no change of names alters it): 31 pairs; the first: llrr and llllr, number 32, common 2 and 1; llrr and lrrrr, number 32, common 2 and 1; lrlr and lllllr, number 45, common 3 and 1
+(6) B2106, theorem 2: of 300 pairs of rings of up to six letters, as they are written, 58 cross and 237 do not
+DECISIVE: theorem 1 holds for every push of its kind; two kinds lock under a pull; one number does not tell a history; most pairs as written do not cross: yes
