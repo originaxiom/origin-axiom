@@ -1,0 +1,76 @@
+
+==============================================================================
+TEST 1: B2091 THEOREM 1 — ANOMALIES & NET HAND ACROSS N=3..7, m=0..N, D=2..10
+==============================================================================
+Verified B2091 §1 exact chiral character identity for all N=3..7, m=0..N (< 1e-11).
+
+Exact N = 5 anomaly & net-hand audit across m = 0..5 and D = 2, 4, 6, 8, 10:
+  m=0 (nL=16, nR= 0): pass ALL pert. anomalies D=[4]            | w/ net-hand D=[4]
+  m=1 (nL= 8, nR= 8): pass ALL pert. anomalies D=[2, 6, 10]     | w/ net-hand D=[]
+  m=2 (nL= 8, nR= 8): pass ALL pert. anomalies D=[4]            | w/ net-hand D=[4]
+  m=3 (nL= 8, nR= 8): pass ALL pert. anomalies D=[2, 6, 10]     | w/ net-hand D=[]
+  m=4 (nL= 8, nR= 8): pass ALL pert. anomalies D=[2, 4]         | w/ net-hand D=[4]
+  m=5 (nL=16, nR=16): pass ALL pert. anomalies D=[2, 4, 6, 10]  | w/ net-hand D=[4]
+
+CRITICAL CATCH AT m = 5 VERIFIED:
+  At m = 5, ALL perturbative gauge & gravitational anomalies vanish in D = 2, D = 4, AND D = 6!
+  In D = 2 and D = 6, Lambda^even_L (+) Lambda^odd_R is even CHIRAL (no SU(5)-inv Dirac mass!),
+  so ONLY 'n_L != n_R' (or 4D-only reality condition) eliminates D = 2 and D = 6 at m = 5!
+  Compare Plain SU(5): 2D & 6D gravitational anomaly (n_L - n_R = 16 != 0) ALREADY kills D = 2, 6!
+
+Check m = 2 across N = 3..7 (which N leave a unique dimension D with anomalies=0 & net-hand?):
+  N=3, m=2 (nL= 2, nR= 2): pass anomalies D = []
+  N=4, m=2 (nL= 4, nR= 4): pass anomalies D = [4, 8]
+  N=5, m=2 (nL= 8, nR= 8): pass anomalies D = [4]
+  N=6, m=2 (nL=16, nR=16): pass anomalies D = [4, 8]
+  N=7, m=2 (nL=32, nR=32): pass anomalies D = [4, 8]
+
+==============================================================================
+TEST 2: EXACT SURVIVING SPECTRUM UNDER m = 5 AND m = 2 (INC. SCALAR H_2 vs H_3!)
+==============================================================================
+
+--- m = 5 (P = [-1, -1, -1, -1, -1]) ---
+  Letters S(5) on Omega^0: odd-deriv dims = {}, even-deriv dims = {1: 24, 3: 40}
+  Letters S(5) on Omega^3: odd-deriv dims = {}, even-deriv dims = {0: 5, 2: 45, 4: 15}
+  Places (per dir) on Omega^1: odd-deriv dims = {0: 1, 2: 10, 4: 5}, even-deriv dims = {}
+  Places (per dir) on Omega^2: odd-deriv dims = {1: 5, 3: 10, 5: 1}, even-deriv dims = {}
+
+--- m = 2 (P = [-1, -1, 1, 1, 1]) ---
+  Letters S(5) on Omega^0: odd-deriv dims = {0: 3, 2: 21, 4: 9}, even-deriv dims = {1: 12, 3: 20}
+  Letters S(5) on Omega^3: odd-deriv dims = {1: 12, 3: 20}, even-deriv dims = {0: 2, 2: 24, 4: 6}
+  Places (per dir) on Omega^1: odd-deriv dims = {0: 1, 2: 4, 4: 3}, even-deriv dims = {1: 3, 3: 4, 5: 1}
+  Places (per dir) on Omega^2: odd-deriv dims = {1: 2, 3: 6}, even-deriv dims = {2: 6, 4: 2}
+
+HUGE CHECK AT m = 2 FOR SCALAR 5 / 5-bar:
+  - Places Omega^1 (k=1): keeps P=+1 => 3 color triplets H_3 (dim 3 per dir), ZERO doublets!
+  - Letters S(5)_0 (5bar) on Omega^3: keeps (-1)*P[a]=+1 => P[a]=-1 => ONE light weak doublet H_2^* (dim 2), ZERO color triplet H_3^*!
+  - AND Letters odd-deriv on Omega^0 (k=0, 5bar): keeps P[a]=+1 => color triplet (dim 3), plus k=2 (dim 21), k=4 (dim 9) -> Line 15 STILL NEEDED!
+
+==============================================================================
+TEST 3: B2091 THEOREM 3 — SUPER-LIE CLOSURE OF 43-STATE SET -> 53 ANOMALOUS STATES
+==============================================================================
+Verified [L_5b, P_5bar] -> P_10bar: ||img|| = 3.2944
+Verified [L_5b, [L_5b, P_5bar]] -> P_10: ||img|| = 3.2544
+VERIFIED: In any super-Lie subalgebra containing L_5b_R and all 3 P_5bar^i, all 3 P_10^i are forced
+          -> 43-state set closes to 53 states (SU(5)^3 = +1, anomalous)!
+
+==============================================================================
+TEST 4: SPINOR REALITY CONDITION ('A FIELD IS ITS OWN OPPOSITE') IN D = 2, 4, 6, 8
+==============================================================================
+  D=2 (D+3=5 == 5 mod 8): S_{D+3}(x)S_3^* real=True , conj flips L<->R=False => halves 6->3: False
+  D=4 (D+3=7 == 7 mod 8): S_{D+3}(x)S_3^* real=True , conj flips L<->R=True  => halves 6->3: True
+  D=6 (D+3=9 == 1 mod 8): S_{D+3}(x)S_3^* real=False, conj flips L<->R=False => halves 6->3: False
+  D=8 (D+3=11 == 3 mod 8): S_{D+3}(x)S_3^* real=False, conj flips L<->R=True  => halves 6->3: False
+VERIFIED: ONLY in D = 4 (among D = 2, 4, 6, 8) is S_{D+3}(x)S_3^* real AND conjugation flips L<->R,
+          identifying Lambda^even_L with Lambda^odd_R to halve 6 families to 3!
+
+==============================================================================
+TEST 5 (Q3): FULL (N, m) SCAN FOR N = 1..9, m = 0..N OVER D = 2..16 (PERT. ANOMALIES)
+==============================================================================
+ALL (N, m) with 1 <= N <= 9, 0 <= m <= N leaving EXACTLY ONE dimension D in 2..16 (pert. anomalies):
+  N=4, m=1 -> unique D= 2 (unbroken group: S(U(3) x U(1)))
+  N=4, m=3 -> unique D= 2 (unbroken group: S(U(1) x U(3)))
+  N=5, m=0 -> unique D= 4 (unbroken group: SU(5))
+  N=5, m=2 -> unique D= 4 (unbroken group: S(U(3) x U(2)))
+
+ALL M159 STANDALONE VERIFICATION CHECKS PASSED (< 1e-11).
