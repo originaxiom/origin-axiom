@@ -1,0 +1,3425 @@
+{
+  "all_n_rigidity_lemma": {
+    "matrix_shape": [
+      24,
+      15
+    ],
+    "rank": 14,
+    "nullity": 1,
+    "smallest_nonzero_sv": 0.4343085302379983,
+    "zero_sv": 1.4647568289631426e-16,
+    "null_vec_err_from_all_ones": 3.4416913763379853e-15,
+    "p5_vanishes_on_complete_gen": false
+  },
+  "ns_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "results": {
+    "A": {
+      "1": [
+        {
+          "n": 1,
+          "sector": "A",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 192,
+          "charged_states_single_half": 180,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 12,
+          "mults_on_16_even_states": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 128,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 384,
+            "even_letter_changes": 516,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "2": [
+        {
+          "n": 2,
+          "sector": "A",
+          "exponents_mod_2n": [
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "force": "SU(4) x U(1)",
+          "total_states_single_half": 96,
+          "charged_states_single_half": 90,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 6,
+          "mults_on_16_even_states": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 64,
+            "even_place_changes": 192,
+            "odd_place_changes": 192,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 258,
+            "even_letter_p0_S_even": 32,
+            "even_letter_p3_vol_S_odd": 33,
+            "perfect_b2091_sorting": false
+          }
+        },
+        {
+          "n": 2,
+          "sector": "A",
+          "exponents_mod_2n": [
+            0,
+            0,
+            2,
+            2,
+            2
+          ],
+          "force": "SU(3) x SU(2) x U(1)",
+          "total_states_single_half": 96,
+          "charged_states_single_half": 90,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 6,
+          "mults_on_16_even_states": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 64,
+            "even_place_changes": 192,
+            "odd_place_changes": 192,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 258,
+            "even_letter_p0_S_even": 32,
+            "even_letter_p3_vol_S_odd": 33,
+            "perfect_b2091_sorting": false
+          }
+        },
+        {
+          "n": 2,
+          "sector": "A",
+          "exponents_mod_2n": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 96,
+          "charged_states_single_half": 90,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 6,
+          "mults_on_16_even_states": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 64,
+            "even_place_changes": 192,
+            "odd_place_changes": 192,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 258,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "3": [
+        {
+          "n": 3,
+          "sector": "A",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "force": "SU(4) x U(1)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 42,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 175,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 36,
+            "even_letter_p3_vol_S_odd": 10,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "A",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "force": "SU(3) x SU(2) x U(1)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 40,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 174,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 22,
+            "even_letter_p3_vol_S_odd": 23,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "A",
+          "exponents_mod_2n": [
+            1,
+            1,
+            3,
+            5,
+            5
+          ],
+          "force": "SU(2) x SU(2) x U(1)^2",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 44,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 170,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 20,
+            "even_letter_p3_vol_S_odd": 21,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "A",
+          "exponents_mod_2n": [
+            1,
+            3,
+            3,
+            3,
+            5
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 178,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "A",
+          "exponents_mod_2n": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "4": [
+        {
+          "n": 4,
+          "sector": "A",
+          "exponents_mod_2n": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 64,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "5": [
+        {
+          "n": 5,
+          "sector": "A",
+          "exponents_mod_2n": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "6": [
+        {
+          "n": 6,
+          "sector": "A",
+          "exponents_mod_2n": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "7": [
+        {
+          "n": 7,
+          "sector": "A",
+          "exponents_mod_2n": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "8": [
+        {
+          "n": 8,
+          "sector": "A",
+          "exponents_mod_2n": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "9": [
+        {
+          "n": 9,
+          "sector": "A",
+          "exponents_mod_2n": [
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "10": [
+        {
+          "n": 10,
+          "sector": "A",
+          "exponents_mod_2n": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "12": [
+        {
+          "n": 12,
+          "sector": "A",
+          "exponents_mod_2n": [
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 64,
+          "charged_states_single_half": 60,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 4,
+          "mults_on_16_even_states": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ]
+    },
+    "B": {
+      "1": [
+        {
+          "n": 1,
+          "sector": "B",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 144,
+          "charged_states_single_half": 135,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 9,
+          "mults_on_16_even_states": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 128,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 384,
+            "even_letter_changes": 516,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "2": [
+        {
+          "n": 2,
+          "sector": "B",
+          "exponents_mod_2n": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 80,
+          "charged_states_single_half": 75,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 5,
+          "mults_on_16_even_states": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 64,
+            "even_place_changes": 192,
+            "odd_place_changes": 192,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 258,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "3": [
+        {
+          "n": 3,
+          "sector": "B",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "force": "SU(4) x U(1)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 42,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 175,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 36,
+            "even_letter_p3_vol_S_odd": 10,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "B",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "force": "SU(3) x SU(2) x U(1)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 40,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 174,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 22,
+            "even_letter_p3_vol_S_odd": 23,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "B",
+          "exponents_mod_2n": [
+            1,
+            1,
+            3,
+            5,
+            5
+          ],
+          "force": "SU(2) x SU(2) x U(1)^2",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 44,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 170,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 20,
+            "even_letter_p3_vol_S_odd": 21,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "B",
+          "exponents_mod_2n": [
+            1,
+            3,
+            3,
+            3,
+            5
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 178,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "B",
+          "exponents_mod_2n": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "4": [
+        {
+          "n": 4,
+          "sector": "B",
+          "exponents_mod_2n": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 64,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "5": [
+        {
+          "n": 5,
+          "sector": "B",
+          "exponents_mod_2n": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "6": [
+        {
+          "n": 6,
+          "sector": "B",
+          "exponents_mod_2n": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "7": [
+        {
+          "n": 7,
+          "sector": "B",
+          "exponents_mod_2n": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "8": [
+        {
+          "n": 8,
+          "sector": "B",
+          "exponents_mod_2n": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "9": [
+        {
+          "n": 9,
+          "sector": "B",
+          "exponents_mod_2n": [
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "10": [
+        {
+          "n": 10,
+          "sector": "B",
+          "exponents_mod_2n": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "12": [
+        {
+          "n": 12,
+          "sector": "B",
+          "exponents_mod_2n": [
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ]
+    },
+    "C": {
+      "1": [
+        {
+          "n": 1,
+          "sector": "C",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 128,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 384,
+            "even_letter_changes": 516,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "2": [
+        {
+          "n": 2,
+          "sector": "C",
+          "exponents_mod_2n": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 64,
+            "even_place_changes": 192,
+            "odd_place_changes": 192,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 258,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "3": [
+        {
+          "n": 3,
+          "sector": "C",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "force": "SU(4) x U(1)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 42,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 175,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 36,
+            "even_letter_p3_vol_S_odd": 10,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "C",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "force": "SU(3) x SU(2) x U(1)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 40,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 174,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 22,
+            "even_letter_p3_vol_S_odd": 23,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "C",
+          "exponents_mod_2n": [
+            1,
+            1,
+            3,
+            5,
+            5
+          ],
+          "force": "SU(2) x SU(2) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 44,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 170,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 20,
+            "even_letter_p3_vol_S_odd": 21,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "C",
+          "exponents_mod_2n": [
+            1,
+            3,
+            3,
+            3,
+            5
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 178,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 3,
+          "sector": "C",
+          "exponents_mod_2n": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "4": [
+        {
+          "n": 4,
+          "sector": "C",
+          "exponents_mod_2n": [
+            2,
+            4,
+            4,
+            4,
+            6
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 16,
+            "even_place_changes": 80,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 96,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": false
+          }
+        },
+        {
+          "n": 4,
+          "sector": "C",
+          "exponents_mod_2n": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 64,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "5": [
+        {
+          "n": 5,
+          "sector": "C",
+          "exponents_mod_2n": [
+            3,
+            5,
+            5,
+            5,
+            7
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 5,
+          "sector": "C",
+          "exponents_mod_2n": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "6": [
+        {
+          "n": 6,
+          "sector": "C",
+          "exponents_mod_2n": [
+            4,
+            6,
+            6,
+            6,
+            8
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 16,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 16,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": false
+          }
+        },
+        {
+          "n": 6,
+          "sector": "C",
+          "exponents_mod_2n": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "7": [
+        {
+          "n": 7,
+          "sector": "C",
+          "exponents_mod_2n": [
+            5,
+            7,
+            7,
+            7,
+            9
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 7,
+          "sector": "C",
+          "exponents_mod_2n": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "8": [
+        {
+          "n": 8,
+          "sector": "C",
+          "exponents_mod_2n": [
+            6,
+            8,
+            8,
+            8,
+            10
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 8,
+          "sector": "C",
+          "exponents_mod_2n": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "9": [
+        {
+          "n": 9,
+          "sector": "C",
+          "exponents_mod_2n": [
+            7,
+            9,
+            9,
+            9,
+            11
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 9,
+          "sector": "C",
+          "exponents_mod_2n": [
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "10": [
+        {
+          "n": 10,
+          "sector": "C",
+          "exponents_mod_2n": [
+            8,
+            10,
+            10,
+            10,
+            12
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 10,
+          "sector": "C",
+          "exponents_mod_2n": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "12": [
+        {
+          "n": 12,
+          "sector": "C",
+          "exponents_mod_2n": [
+            10,
+            12,
+            12,
+            12,
+            14
+          ],
+          "force": "SU(3) x U(1)^2",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 48,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 112,
+            "even_letter_changes": 162,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 24,
+            "even_letter_p3_vol_S_odd": 25,
+            "perfect_b2091_sorting": true
+          }
+        },
+        {
+          "n": 12,
+          "sector": "C",
+          "exponents_mod_2n": [
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 16,
+          "charged_states_single_half": 15,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 1,
+          "mults_on_16_even_states": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ]
+    },
+    "D": {
+      "1": [
+        {
+          "n": 1,
+          "sector": "D",
+          "exponents_mod_2n": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 128,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 384,
+            "even_letter_changes": 516,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "2": [
+        {
+          "n": 2,
+          "sector": "D",
+          "exponents_mod_2n": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 64,
+            "even_place_changes": 192,
+            "odd_place_changes": 192,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 258,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "3": [
+        {
+          "n": 3,
+          "sector": "D",
+          "exponents_mod_2n": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "4": [
+        {
+          "n": 4,
+          "sector": "D",
+          "exponents_mod_2n": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 64,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": false
+          }
+        }
+      ],
+      "5": [
+        {
+          "n": 5,
+          "sector": "D",
+          "exponents_mod_2n": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "6": [
+        {
+          "n": 6,
+          "sector": "D",
+          "exponents_mod_2n": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "7": [
+        {
+          "n": 7,
+          "sector": "D",
+          "exponents_mod_2n": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "8": [
+        {
+          "n": 8,
+          "sector": "D",
+          "exponents_mod_2n": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "9": [
+        {
+          "n": 9,
+          "sector": "D",
+          "exponents_mod_2n": [
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "10": [
+        {
+          "n": 10,
+          "sector": "D",
+          "exponents_mod_2n": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ],
+      "12": [
+        {
+          "n": 12,
+          "sector": "D",
+          "exponents_mod_2n": [
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "force": "SU(5)",
+          "total_states_single_half": 48,
+          "charged_states_single_half": 45,
+          "uniform_full_generations": true,
+          "generation_count_single_half": 3,
+          "mults_on_16_even_states": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "is_vector_like_4d": false,
+          "all_in_minus_mu_n": true,
+          "surviving_D_single_half": [
+            4
+          ],
+          "sorting_Q4": {
+            "even_things": 64,
+            "odd_things": 0,
+            "even_place_changes": 0,
+            "odd_place_changes": 128,
+            "even_letter_changes": 258,
+            "odd_letter_changes": 0,
+            "even_letter_p0_S_even": 64,
+            "even_letter_p3_vol_S_odd": 65,
+            "perfect_b2091_sorting": true
+          }
+        }
+      ]
+    }
+  }
+}
