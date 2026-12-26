@@ -1,0 +1,66 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M142b",
+    "script": "relays/goal_m142b_angle_weighted_metrics/m142b_angle_weighted_metrics.py"
+  },
+  "x": {
+    "label": "Angle weight index (1: 1, 2: sin(theta), 3: sin^2(theta), 4: |cos(theta)|, 5: cos^2(theta))"
+  },
+  "y": {
+    "label": "Flux ratio S_1 / S_f = R_f / R_1 (empirical L <= 10.5 modular rings vs exact Liouville integral)"
+  },
+  "series": [
+    {
+      "name": "Exact isotropic Liouville ratio 2 / int f(theta) sin(theta) dtheta",
+      "points": [
+        [
+          1,
+          1.0
+        ],
+        [
+          2,
+          1.27324
+        ],
+        [
+          3,
+          1.5
+        ],
+        [
+          4,
+          2.0
+        ],
+        [
+          5,
+          3.0
+        ]
+      ]
+    },
+    {
+      "name": "Empirical B2106 crossing ratio across 3,668 modular rings (L <= 10.5)",
+      "points": [
+        [
+          1,
+          1.0
+        ],
+        [
+          2,
+          1.262865
+        ],
+        [
+          3,
+          1.489882
+        ],
+        [
+          4,
+          1.995774
+        ],
+        [
+          5,
+          3.042547
+        ]
+      ]
+    }
+  ]
+}
