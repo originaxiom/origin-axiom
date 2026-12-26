@@ -1,0 +1,45 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M137",
+    "script": "relays/m137_numbers_all_five_turned/m137_numbers_all_five_turned.py"
+  },
+  "x": {
+    "label": "Comparison (1: M126 deg+1, 2: M126 unrestr, 3: M132 const, 4: M132 nilp vol, 5: M137 Q2 no sign, 6: M137 Q3 w/ sign)"
+  },
+  "y": {
+    "label": "Max continuous numbers in laws d + X beside d"
+  },
+  "series": [
+    {
+      "name": "Laws beside d (moduli)",
+      "points": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    }
+  ]
+}

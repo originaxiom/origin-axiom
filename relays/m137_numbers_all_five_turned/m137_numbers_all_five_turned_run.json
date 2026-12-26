@@ -1,0 +1,666 @@
+{
+  "part1_su5_books": {
+    "b2089_calibration": {
+      "B2089 plain SU(5)": 23,
+      "B2089 force+matter alone": 4,
+      "B2089 B2088 real": 1693,
+      "B2089 B2088 complex": 2546,
+      "B2089 odd-law real": 2618,
+      "B2089 odd-law complex": 3726
+    },
+    "m137_su5_129": {
+      "name": "M137 Q1: B2091 third way (all 5 turned), SU(5), 129 scalars (24 real; 40bar, 5bar, 45, 15bar complex)",
+      "dim_V_real": 234,
+      "raw_gauge": 2,
+      "theta5_rotated_away": 0,
+      "raw_fmass_complex": 6,
+      "raw_yukawa_complex": 42,
+      "scalar_pot_by_order": {
+        "1": 0,
+        "2": 5,
+        "3": 21,
+        "4": 176
+      },
+      "raw_scalar_no_tadpole": 202,
+      "dim_G_F": 31,
+      "unbroken_sym_dim": 0,
+      "broken_G_F": 31,
+      "free_numbers": 269,
+      "free_numbers_tadpoles_kept": 269
+    },
+    "m137_su5_105_no24": {
+      "name": "M137 Q1 sensitivity: without 24 force adjoint (105 complex scalars: 40bar, 5bar, 45, 15bar)",
+      "dim_V_real": 210,
+      "raw_gauge": 2,
+      "theta5_rotated_away": 0,
+      "raw_fmass_complex": 6,
+      "raw_yukawa_complex": 42,
+      "scalar_pot_by_order": {
+        "1": 0,
+        "2": 4,
+        "3": 12,
+        "4": 98
+      },
+      "raw_scalar_no_tadpole": 114,
+      "dim_G_F": 31,
+      "unbroken_sym_dim": 0,
+      "broken_G_F": 31,
+      "free_numbers": 181,
+      "free_numbers_tadpoles_kept": 181
+    },
+    "m137_su5_24_complex": {
+      "name": "M137 Q1 sensitivity: 24 complex too (dim V = 258)",
+      "dim_V_real": 258,
+      "raw_gauge": 2,
+      "theta5_rotated_away": 0,
+      "raw_fmass_complex": 6,
+      "raw_yukawa_complex": 42,
+      "scalar_pot_by_order": {
+        "1": 0,
+        "2": 7,
+        "3": 32,
+        "4": 300
+      },
+      "raw_scalar_no_tadpole": 339,
+      "dim_G_F": 32,
+      "unbroken_sym_dim": 0,
+      "broken_G_F": 32,
+      "free_numbers": 405,
+      "free_numbers_tadpoles_kept": 405
+    }
+  },
+  "part2_laws": {
+    "totals": {
+      "const_odd_Tplus": 0,
+      "const_odd_Tminus": 65,
+      "const_even_Tplus": 64,
+      "const_even_Tminus": 0,
+      "vol_odd_Tplus": 0,
+      "vol_odd_Tminus": 64,
+      "vol_even_Tplus": 65,
+      "vol_even_Tminus": 0,
+      "deg12_odd_Tplus": 0,
+      "deg12_odd_Tminus": 129,
+      "deg12_even_Tplus": 129,
+      "deg12_even_Tminus": 0
+    },
+    "record_split_three_ticks": {
+      "record_even_odd_laws_Tplus": 0,
+      "record_odd_odd_laws_Tplus": 0,
+      "record_even_even_scalars_Tplus": 65,
+      "record_odd_even_scalars_Tplus": 64,
+      "total_even_scalars_Tplus": 129,
+      "total_odd_laws_Tplus": 0
+    },
+    "laws_beside_d_without_record_sign": 0,
+    "laws_beside_d_with_record_sign": 0,
+    "numbers_beside_d_without_record_sign": 0,
+    "numbers_beside_d_with_record_sign": 0
+  },
+  "part3_record_sign_gsm": {
+    "rec_even_65_irreps": {
+      "(1,1)_0": 1,
+      "(1,3)_-6": 1,
+      "(1,3)_0": 1,
+      "(3bar,1)_-4": 1,
+      "(3bar,1)_2": 1,
+      "(3bar,1)_8": 1,
+      "(3bar,3)_-4": 1,
+      "(6bar,1)_-2": 1,
+      "(6bar,1)_4": 1,
+      "(3,1)_-2": 1,
+      "(3,3)_-2": 1,
+      "(8,1)_0": 1,
+      "(8,1)_6": 1
+    },
+    "rec_odd_64_irreps": {
+      "(1,2)_-9": 1,
+      "(1,2)_-3": 1,
+      "(1,2)_3": 1,
+      "(3bar,2)_-7": 1,
+      "(3bar,2)_-1": 1,
+      "(3bar,2)_5": 1,
+      "(6bar,2)_1": 1,
+      "(3,2)_-5": 1,
+      "(3,2)_1": 1,
+      "(8,2)_3": 1
+    },
+    "theories": {
+      "SM_calibration": {
+        "name": "SM calibration",
+        "dim_V_real": 4,
+        "n_real_scalar_species": 0,
+        "n_cplx_scalar_species": 1,
+        "real_scalars_list": [],
+        "cplx_scalars_list": [
+          [
+            "(1,2)_-3",
+            1
+          ]
+        ],
+        "raw_gauge": 5,
+        "n_thetas_rotated_away": 1,
+        "raw_fmass_complex": 0,
+        "raw_yukawa_complex": 27,
+        "scalar_pot_by_order": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 1
+        },
+        "raw_scalar_no_tadpole": 2,
+        "dim_G_F": 46,
+        "unbroken_sym_dim": 4,
+        "broken_G_F": 42,
+        "free_numbers": 19,
+        "free_numbers_tadpoles_kept": 19
+      },
+      "GSM_force_matter_alone": {
+        "name": "G_SM force+matter alone",
+        "dim_V_real": 0,
+        "n_real_scalar_species": 0,
+        "n_cplx_scalar_species": 0,
+        "real_scalars_list": [],
+        "cplx_scalars_list": [],
+        "raw_gauge": 5,
+        "n_thetas_rotated_away": 2,
+        "raw_fmass_complex": 6,
+        "raw_yukawa_complex": 0,
+        "scalar_pot_by_order": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "raw_scalar_no_tadpole": 0,
+        "dim_G_F": 54,
+        "unbroken_sym_dim": 43,
+        "broken_G_F": 11,
+        "free_numbers": 6,
+        "free_numbers_tadpoles_kept": 6
+      },
+      "Q3_129_exact_24real_neutral_real": {
+        "name": "Q3 G_SM 129 scalars (exact 24-real: 1x(3,2)_-5, dimV=234, neutral real)",
+        "dim_V_real": 234,
+        "n_real_scalar_species": 3,
+        "n_cplx_scalar_species": 16,
+        "real_scalars_list": [
+          [
+            "(1,1)_0",
+            1
+          ],
+          [
+            "(1,3)_0",
+            1
+          ],
+          [
+            "(8,1)_0",
+            1
+          ]
+        ],
+        "cplx_scalars_list": [
+          [
+            "(1,2)_-9",
+            1
+          ],
+          [
+            "(1,2)_-3",
+            2
+          ],
+          [
+            "(1,3)_-6",
+            1
+          ],
+          [
+            "(3bar,1)_-4",
+            1
+          ],
+          [
+            "(3bar,1)_2",
+            2
+          ],
+          [
+            "(3bar,1)_8",
+            1
+          ],
+          [
+            "(3bar,2)_-7",
+            1
+          ],
+          [
+            "(3bar,2)_-1",
+            2
+          ],
+          [
+            "(3bar,2)_5",
+            1
+          ],
+          [
+            "(3bar,3)_-4",
+            1
+          ],
+          [
+            "(3bar,3)_2",
+            1
+          ],
+          [
+            "(6bar,1)_-2",
+            1
+          ],
+          [
+            "(6bar,1)_4",
+            1
+          ],
+          [
+            "(6bar,2)_1",
+            1
+          ],
+          [
+            "(8,1)_-6",
+            1
+          ],
+          [
+            "(8,2)_-3",
+            1
+          ]
+        ],
+        "raw_gauge": 5,
+        "n_thetas_rotated_away": 0,
+        "raw_fmass_complex": 6,
+        "raw_yukawa_complex": 294,
+        "scalar_pot_by_order": {
+          "1": 1,
+          "2": 28,
+          "3": 384,
+          "4": 6647
+        },
+        "raw_scalar_no_tadpole": 7059,
+        "dim_G_F": 79,
+        "unbroken_sym_dim": 1,
+        "broken_G_F": 78,
+        "free_numbers": 7586,
+        "free_numbers_tadpoles_kept": 7587
+      },
+      "Q3_129_exact_24real_neutral_complex": {
+        "name": "Q3 G_SM 129 scalars (exact 24-real: 1x(3,2)_-5, dimV=235, neutral complex)",
+        "dim_V_real": 235,
+        "n_real_scalar_species": 3,
+        "n_cplx_scalar_species": 16,
+        "real_scalars_list": [
+          [
+            "(1,1)_0",
+            2
+          ],
+          [
+            "(1,3)_0",
+            1
+          ],
+          [
+            "(8,1)_0",
+            1
+          ]
+        ],
+        "cplx_scalars_list": [
+          [
+            "(1,2)_-9",
+            1
+          ],
+          [
+            "(1,2)_-3",
+            2
+          ],
+          [
+            "(1,3)_-6",
+            1
+          ],
+          [
+            "(3bar,1)_-4",
+            1
+          ],
+          [
+            "(3bar,1)_2",
+            2
+          ],
+          [
+            "(3bar,1)_8",
+            1
+          ],
+          [
+            "(3bar,2)_-7",
+            1
+          ],
+          [
+            "(3bar,2)_-1",
+            2
+          ],
+          [
+            "(3bar,2)_5",
+            1
+          ],
+          [
+            "(3bar,3)_-4",
+            1
+          ],
+          [
+            "(3bar,3)_2",
+            1
+          ],
+          [
+            "(6bar,1)_-2",
+            1
+          ],
+          [
+            "(6bar,1)_4",
+            1
+          ],
+          [
+            "(6bar,2)_1",
+            1
+          ],
+          [
+            "(8,1)_-6",
+            1
+          ],
+          [
+            "(8,2)_-3",
+            1
+          ]
+        ],
+        "raw_gauge": 5,
+        "n_thetas_rotated_away": 0,
+        "raw_fmass_complex": 6,
+        "raw_yukawa_complex": 300,
+        "scalar_pot_by_order": {
+          "1": 2,
+          "2": 30,
+          "3": 414,
+          "4": 7061
+        },
+        "raw_scalar_no_tadpole": 7505,
+        "dim_G_F": 80,
+        "unbroken_sym_dim": 1,
+        "broken_G_F": 79,
+        "free_numbers": 8043,
+        "free_numbers_tadpoles_kept": 8045
+      },
+      "Q3_129_uniform_2x32m5_neutral_real": {
+        "name": "Q3 G_SM 129 scalars (uniform: 2x(3,2)_-5, dimV=246, neutral real)",
+        "dim_V_real": 246,
+        "n_real_scalar_species": 3,
+        "n_cplx_scalar_species": 16,
+        "real_scalars_list": [
+          [
+            "(1,1)_0",
+            1
+          ],
+          [
+            "(1,3)_0",
+            1
+          ],
+          [
+            "(8,1)_0",
+            1
+          ]
+        ],
+        "cplx_scalars_list": [
+          [
+            "(1,2)_-9",
+            1
+          ],
+          [
+            "(1,2)_-3",
+            2
+          ],
+          [
+            "(1,3)_-6",
+            1
+          ],
+          [
+            "(3bar,1)_-4",
+            1
+          ],
+          [
+            "(3bar,1)_2",
+            2
+          ],
+          [
+            "(3bar,1)_8",
+            1
+          ],
+          [
+            "(3bar,2)_-7",
+            1
+          ],
+          [
+            "(3bar,2)_-1",
+            2
+          ],
+          [
+            "(3bar,2)_5",
+            2
+          ],
+          [
+            "(3bar,3)_-4",
+            1
+          ],
+          [
+            "(3bar,3)_2",
+            1
+          ],
+          [
+            "(6bar,1)_-2",
+            1
+          ],
+          [
+            "(6bar,1)_4",
+            1
+          ],
+          [
+            "(6bar,2)_1",
+            1
+          ],
+          [
+            "(8,1)_-6",
+            1
+          ],
+          [
+            "(8,2)_-3",
+            1
+          ]
+        ],
+        "raw_gauge": 5,
+        "n_thetas_rotated_away": 0,
+        "raw_fmass_complex": 6,
+        "raw_yukawa_complex": 294,
+        "scalar_pot_by_order": {
+          "1": 1,
+          "2": 31,
+          "3": 457,
+          "4": 8355
+        },
+        "raw_scalar_no_tadpole": 8843,
+        "dim_G_F": 82,
+        "unbroken_sym_dim": 1,
+        "broken_G_F": 81,
+        "free_numbers": 9367,
+        "free_numbers_tadpoles_kept": 9368
+      },
+      "Q3_129_uniform_2x32m5_neutral_complex": {
+        "name": "Q3 G_SM 129 scalars (uniform: 2x(3,2)_-5, dimV=247, neutral complex)",
+        "dim_V_real": 247,
+        "n_real_scalar_species": 3,
+        "n_cplx_scalar_species": 16,
+        "real_scalars_list": [
+          [
+            "(1,1)_0",
+            2
+          ],
+          [
+            "(1,3)_0",
+            1
+          ],
+          [
+            "(8,1)_0",
+            1
+          ]
+        ],
+        "cplx_scalars_list": [
+          [
+            "(1,2)_-9",
+            1
+          ],
+          [
+            "(1,2)_-3",
+            2
+          ],
+          [
+            "(1,3)_-6",
+            1
+          ],
+          [
+            "(3bar,1)_-4",
+            1
+          ],
+          [
+            "(3bar,1)_2",
+            2
+          ],
+          [
+            "(3bar,1)_8",
+            1
+          ],
+          [
+            "(3bar,2)_-7",
+            1
+          ],
+          [
+            "(3bar,2)_-1",
+            2
+          ],
+          [
+            "(3bar,2)_5",
+            2
+          ],
+          [
+            "(3bar,3)_-4",
+            1
+          ],
+          [
+            "(3bar,3)_2",
+            1
+          ],
+          [
+            "(6bar,1)_-2",
+            1
+          ],
+          [
+            "(6bar,1)_4",
+            1
+          ],
+          [
+            "(6bar,2)_1",
+            1
+          ],
+          [
+            "(8,1)_-6",
+            1
+          ],
+          [
+            "(8,2)_-3",
+            1
+          ]
+        ],
+        "raw_gauge": 5,
+        "n_thetas_rotated_away": 0,
+        "raw_fmass_complex": 6,
+        "raw_yukawa_complex": 300,
+        "scalar_pot_by_order": {
+          "1": 2,
+          "2": 33,
+          "3": 490,
+          "4": 8845
+        },
+        "raw_scalar_no_tadpole": 9368,
+        "dim_G_F": 83,
+        "unbroken_sym_dim": 1,
+        "broken_G_F": 82,
+        "free_numbers": 9903,
+        "free_numbers_tadpoles_kept": 9905
+      },
+      "Q3_record_even_65_only_neutral_real": {
+        "name": "Q3 sensitivity: record-even 65 scalars only (neutral real)",
+        "dim_V_real": 118,
+        "n_real_scalar_species": 3,
+        "n_cplx_scalar_species": 9,
+        "real_scalars_list": [
+          [
+            "(1,1)_0",
+            1
+          ],
+          [
+            "(1,3)_0",
+            1
+          ],
+          [
+            "(8,1)_0",
+            1
+          ]
+        ],
+        "cplx_scalars_list": [
+          [
+            "(1,3)_-6",
+            1
+          ],
+          [
+            "(3bar,1)_-4",
+            1
+          ],
+          [
+            "(3bar,1)_2",
+            2
+          ],
+          [
+            "(3bar,1)_8",
+            1
+          ],
+          [
+            "(3bar,3)_-4",
+            1
+          ],
+          [
+            "(3bar,3)_2",
+            1
+          ],
+          [
+            "(6bar,1)_-2",
+            1
+          ],
+          [
+            "(6bar,1)_4",
+            1
+          ],
+          [
+            "(8,1)_-6",
+            1
+          ]
+        ],
+        "raw_gauge": 5,
+        "n_thetas_rotated_away": 0,
+        "raw_fmass_complex": 6,
+        "raw_yukawa_complex": 150,
+        "scalar_pot_by_order": {
+          "1": 1,
+          "2": 15,
+          "3": 99,
+          "4": 895
+        },
+        "raw_scalar_no_tadpole": 1009,
+        "dim_G_F": 66,
+        "unbroken_sym_dim": 1,
+        "broken_G_F": 65,
+        "free_numbers": 1261,
+        "free_numbers_tadpoles_kept": 1262
+      }
+    }
+  }
+}

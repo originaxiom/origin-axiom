@@ -1,0 +1,49 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M137",
+    "script": "relays/m137_numbers_all_five_turned/m137_numbers_all_five_turned.py"
+  },
+  "x": {
+    "label": "Theory (1: SM, 2: M137 Q1 SU(5) 129, 3: M126 ord, 4: M126 odd, 5: M137 Q3 G_SM 24-real, 6: M137 Q3 G_SM unif, 7: M132 ord)"
+  },
+  "y": {
+    "label": "Free real numbers modulo renamings and neutral shifts"
+  },
+  "series": [
+    {
+      "name": "Free real numbers",
+      "points": [
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          269
+        ],
+        [
+          3,
+          1693
+        ],
+        [
+          4,
+          2618
+        ],
+        [
+          5,
+          7586
+        ],
+        [
+          6,
+          9367
+        ],
+        [
+          7,
+          20748
+        ]
+      ]
+    }
+  ]
+}
