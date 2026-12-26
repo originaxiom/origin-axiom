@@ -1,0 +1,7 @@
+lrlrlr, more starts: 8 exact 8
+lp       twice = lr           ways   2  left alone  0 (own ways 0)  sent to the mirror image  2  h keeps the list True
+llp      twice = llrr         ways   8  left alone  0 (own ways 0)  sent to the mirror image  4  h keeps the list True
+lllp     twice = lllrrr       ways  10  left alone  2 (own ways 2)  sent to the mirror image  4  h keeps the list True
+lrlp     twice = lrlrlr       ways   8  left alone  0 (own ways 0)  sent to the mirror image  8  h keeps the list True
+llllp    twice = llllrrrr     ways  16  left alone  0 (own ways 0)  sent to the mirror image  4  h keeps the list True
+llrlp    twice = llrlrrlr     ways  40  left alone  4 (own ways 4)  sent to the mirror image  8  h keeps the list True
