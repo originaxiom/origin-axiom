@@ -20759,7 +20759,7 @@
    "motifs": [],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 1,
+   "obstacle_conf": 2,
    "status": "banked",
    "domain": "dynamics"
   },
@@ -20771,8 +20771,8 @@
    ],
    "refs": [],
    "obstacle": "numerology",
-   "obstacle_conf": 12,
-   "status": "banked",
+   "obstacle_conf": 11,
+   "status": "dead",
    "domain": "physics"
   },
   "B2122": {

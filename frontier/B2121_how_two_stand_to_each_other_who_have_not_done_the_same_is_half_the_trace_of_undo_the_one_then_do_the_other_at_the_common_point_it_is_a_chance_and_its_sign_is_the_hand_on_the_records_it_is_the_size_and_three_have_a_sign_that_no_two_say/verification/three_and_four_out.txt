@@ -1,0 +1,4 @@
+turns that are not nothing: 23
+the product of three shares, one way round less the other, at most: 0e+00
+sets of three that hold nothing, with no share nought: the signs can be chosen so that all agree: 48; one is always at odds: 4
+sets of four that hold nothing: 1771; tr(ABC) and tr(ACB) are unlike, so that there is a way round: 1260

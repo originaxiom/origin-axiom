@@ -1,6 +1,6 @@
 # B2121 — How two stand to each other who have not done the same: undo the one, then do the other
 
-**Verdict: PROVED,** and textbook in all its parts, the theorem too. **The use is the web seat's,** of its own accord (A181, row 2433): it had taken from main's list its own sentence that lay there, *this record has no sentence on how the parts of a whole stand to each other,* and answered it. Main has made the numbers again with a program of its own (`verification/how_two_stand.py`), the same; section 5 is main's reading. Data-free. **0 of 19.** *Nobody hostile has read it yet* (agy-exp, M150).
+**Verdict: PROVED,** and textbook in all its parts, the theorem too. **The use is the web seat's,** of its own accord (A181, row 2433): it had taken from main's list its own sentence that lay there, *this record has no sentence on how the parts of a whole stand to each other,* and answered it. Main has made the numbers again with a program of its own (`verification/how_two_stand.py`), the same. *In section 5 stood a reading of main's; the web seat had been asked to say so if it was wrong, and it was* (A183, row 2439). Data-free. **0 of 19.** *Nobody hostile has read it yet* (agy-exp, M150).
 
 ## The question
 
@@ -55,23 +55,25 @@ The even histories are two-by-two matrices of determinant one on the two records
 
 **Hand, chance and size are one question, asked at two places:** *how do you stand to one who has stayed?*
 
-## 5. Three have a sign that no two of them say
+## 5. Three can be at odds, and no two of them show it
 
-Take nothing, l r and r l; and take nothing, l r and l l r l. In both cases each two of the three stand at the chance 1/4. *But the product of the three shares is 1/8 in the one and - 1/8 in the other* (the web seat; main again: of the 24 turns only triples in which all three chances are 1/4 come with both signs).
+Take nothing, l r and r l; and take nothing, l r and l l r l. In both cases each two of the three stand at the chance 1/4. *But the product of the three shares is 1/8 in the one and - 1/8 in the other* (the web seat; main again).
 
-*Main's reading.* **Two can only stand to each other. Three can go round, one way or the other.** The record has met it four times, each time as something else, and each time it says *at least three* and never *three:*
-- a ring of two letters cannot be told from its reverse by one place or two; by three the least one can, and what tells them is how far a b is from b a (B2081, B2102; agy, rows 2377 and 2404);
-- two tables of masses have an arrow from three families on (Kobayashi and Maskawa), and it begins with the square of what lets the third in (B2118);
-- of parts, here;
-- and a closed way in a space needs three directions to have a hand.
+**What the sign says** *(the web seat, A183).* Each part's own sign is free. If the product is plus, the three signs can be chosen so that all three shares are plus. If it is minus they cannot, and one of the three is always at odds.
 
-*It is why three looks like a beginning wherever it comes up. It is no reason why anything should stop there.*
+> **Two can always be brought to agree. Three can be at odds, and no two of them show it.**
+
+*In books that is called frustration.* Of the sets of three among the 24 turns that hold *nothing* and have no share nought 48 can agree and four cannot (`verification/three_and_four.py`).
+
+**It does not say which way round.** A share is the same from both sides, so the product is the same whichever way one goes round. *Which way round is asked first of four:* what turns its sign then is tr(ABC) - tr(ACB), A, B and C the three differences between four parts, and 1,260 of the 1,771 sets of four that hold *nothing* have it (the web seat; main again).
+
+*[Here stood main's:* two can only stand to each other, three can go round, one way or the other, *with a list of three likenesses, a ring that can be told from its reverse, the arrow in two tables of masses, and the hand of a closed way in space. Those three are about which way round, and this is not. The first two of them are one number, - det(a b - b a) for two matrices in three places (B2081); that the rest are more than a rhyme nobody has shown. Each says* at least three *for its own reason, and none says three.]*
 
 ## What stands against it
 
 1. All of it is about two-by-two matrices. A half trace is the simplest thing that one can ask of two of them.
 2. Section 3 needs matter to be the undisturbed state; the argument has a field of forms, and there the link is gone.
-3. Section 5's four are one fact about cyclic order in four dresses, or four facts that rhyme. *The first two are one number* (B2081): for two matrices in three places the least ring less its reverse is - det(a b - b a), and for two tables of masses that is Jarlskog's. For the others it is not shown.
+3. Section 5 is about shares that are plain numbers. States with a phase between them have more to say, and there the way round comes in with three (Bargmann).
 4. A chance at the common point and a size on the records are the same function at two places. *That they have anything to do with one another beyond that is not said.*
 
 ## Not claimed

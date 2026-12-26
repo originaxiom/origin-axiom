@@ -24,4 +24,9 @@ def test_three_have_a_sign():
 
 
 def test_the_page():
-    assert "The use is the web seat's" in PAGE and "0 of 19" in PAGE and "A reason for three." in PAGE and "is no reason why anything should stop there" in PAGE
+    assert "The use is the web seat's" in PAGE and "0 of 19" in PAGE and "A reason for three." in PAGE and "**It does not say which way round.**" in PAGE
+
+
+def test_three_and_four():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "three_and_four.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0, r.stderr[-400:]; assert r.stdout == (HERE / "three_and_four_out.txt").read_text(encoding="utf-8")
+    assert "sets of four that hold nothing: 1771; tr(ABC) and tr(ACB) are unlike, so that there is a way round: 1260" in r.stdout and "all agree: 48; one is always at odds: 4" in r.stdout

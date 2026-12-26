@@ -1,6 +1,6 @@
 # B2120 — Two is more evenly shared by two than by one
 
-**Verdict: PROVED** for one closed way alone (section 2; the force's part by going through every case up to 48 phases); **computed** for whole histories, thirty-eight by sm3, eight of them made again by main by another road, the same. **The idea, the thirty-eight and the honest end of the rule are sm3's,** of its own accord (rows 2425 and 2432). *Main had the rule under seal as well* (`verification/sealed/WHAT_IS_LEFT_OVER_PARTS_THE_LETTERS.md`, SHA-256 `df83f4933419bb608d7c6caa4eccea7dd2700c0a107a0f96aff84ae2ad3048c5`, public since S311r), *with one word otherwise, and that word is no better.* One loop; data-free. **0 of 19.**
+**Verdict: PROVED** for one closed way alone (section 2; the force's part by going through every case up to 48 phases); **computed** for whole histories, thirty-eight by sm3, eight of them made again by main by another road, the same. **The idea, the thirty-eight and the honest end of the rule are sm3's,** of its own accord (rows 2425 and 2432). *Main had the rule under seal as well* (`verification/sealed/WHAT_IS_LEFT_OVER_PARTS_THE_LETTERS.md`, SHA-256 `df83f4933419bb608d7c6caa4eccea7dd2700c0a107a0f96aff84ae2ad3048c5`, public since S311r), *with one word otherwise, and that word is no better.* **Read hostilely by the SM seat** (M135, row 2440): the sums and the theorem stand, and matter keeps its three families with every phase, *but it is another three and two than the argument's* (section 4). One loop; data-free. **0 of 19.**
 
 ## The question
 
@@ -51,14 +51,19 @@ Let the five phases on a way be p1 to p5; they multiply to one, for a field that
 ## 4. What it says
 
 1. **There is still no reason for three and two.** It sits in the remainder of one number by five, and *whoever picks the history picks the remainder* (sm3).
-2. *But the kind of answer has changed.* The argument puts in a sign, and that two letters carry it. If the letters may carry whatever the history keeps, and cost decides, the two lines are one, and the parting is a property of the history. That is no saving as long as the history is chosen; it would be one if something else chose it.
+2. **It is another three and two than the known one** *(the SM seat, M135; the phases gone through by main by hand).* With a sign on two letters the doublet that gives mass stands alone, one u-kind is heavy at first, and d and e are twins. Let the three letters with colour have the phase p and the two others q, 3 p + 2 q nothing. Then u, d, e, Q and L have the phases 2 p, - p, 2 q, p + q and - q, five different ones, and
+   - *the doublet is not alone:* its companion with colour has the phase p, and for every phase that is not trivial there is one closed step, just as light. Only if p is trivial does it go, and then q is a sign;
+   - there are two heavy u-kinds in the place of one;
+   - d and e are twins no more, and every relation between them that a history keeps (P-951, P-952) goes.
+
+   *And cost does not lead back to the sign,* which lies far behind the cheapest on every history with room for one. **So the two lines of the argument, a sign and that two letters carry it, are not saved by one.** *[Here stood that they would be.]* One phase more, beside the five letters' own, would keep the doublet alone, the one u-kind and the twins, for any phase; that is a choice more and not less.
 3. *A phase cannot be moved* (B2073). So nothing slides to the cheapest, and *the cheapest* is a word for a comparison and not for something that happens.
 
 ## What stands against it
 
 1. One loop, everything without mass, the size held by hand or by a constant.
 2. That the letters may carry any phase is one word less than *a sign;* that cost decides is a line more.
-3. Whether matter keeps its three families with a phase has been taken from the two points alone.
+3. **Matter keeps its three families with any phase,** a closed step and two bendings for each kind (the SM seat, counted for all 202 phases on eight histories; on the thirty others nobody has). *But then the doublet has a light companion with colour, there are two heavy u-kinds, and d and e are no longer twins. With the sign none of that is so.*
 4. Ten of thirty-eight is said of the histories that were looked at.
 
 ## Not claimed

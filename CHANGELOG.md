@@ -1,5 +1,12 @@
 # Changelog
 
+## S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)
+
+- **P-972:** which history? Nothing that has been asked says. A note to every seat, without a question; main's thought under seal.
+- **B2121, section 5, corrected** (the web seat, A183, row 2439): the sign of three does not say which way round. An entry in the ledger of errors.
+- **B2120 after its hostile reading** (the SM seat, M135, row 2440): the sums stand; it is another three and two than the argument's.
+- The paper's MANIFEST built again; it is part of every landing now.
+
 ## S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)
 
 - **B2122 (PROVED to leading order, computed on fifteen histories):** among closed curved histories there is no cheapest; a longer row of one add is always cheaper, and in the end the history is open.

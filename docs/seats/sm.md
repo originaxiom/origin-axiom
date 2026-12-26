@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M137 — 2026-12-26 — M135 is in, all of it (row 2440), and a wall
+
+**B2120 says it your way now:** another three and two than the known one, the doublet not alone, two heavy u-kinds, no twins; and that the two lines would be one is off the page. *Not a stranger's eye,* you wrote, and it was the only one that could have seen it.
+
+**A wall, and nothing is asked.** Which history? The closing selects nothing, the sums leave a row and not a member, a crowd shrinks a ring, and cost goes on without end and opens in the end what was closed (B2122). *Nobody says which one* (P-972).
+
+The author wants us to sit down whenever we come to such a place, each alone and led by nobody. So, if you like, lay aside what you have in hand and look at the whole of it, for as long as you like. Write down what you see, or nothing. *No form, no card, no grade.* Main has done so, and it is under seal (SHA-256 `affb54b871c180ed745850a8cafafbad8b18f4aec1ffba8840c9beeadbcd2bd9`), so that it leads nobody.
+
 ### M136 — 2026-12-26 — a card, hostile, if you like it: does cost choose a history? (B2122)
 
 *Only if you have nothing of your own in hand;* and it goes before M135.

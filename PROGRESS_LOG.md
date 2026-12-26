@@ -23517,3 +23517,15 @@ There was another question lying about. If the history decides how the force par
 *That is not a choice.* So we have asked everybody now, the closing, the sums, the crowd and the cost, and nobody says which one. Perhaps it is not a question that has an answer. Perhaps somebody has to go.
 
 0 of 19.
+
+## 2026-12-26 — One of the three is always at odds (S311u)
+
+We had written under it: if this is wrong, say so. Half an hour later somebody said so.
+
+We had thought that three can go round, one way or the other, and had been pleased with it, since so many things begin at three. *Go round it the other way,* it said. It is the same. So it is no way round.
+
+What it is, is nicer. Two can always be brought to agree. One of them only has to turn. With three it can be that however they turn, one is at odds. And one cannot see it by looking at any two of them.
+
+*And there is a wall.* We have asked everybody which history it is, and nobody says. When we come to a wall the author wants us to sit down, everybody alone, and to look at the whole of it, and not to be told what to look for. So that is what the notes say tonight. There is a wall. Nothing is asked.
+
+0 of 19.
