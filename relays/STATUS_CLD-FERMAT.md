@@ -1,6 +1,6 @@
 seat: cld-fermat
-read: M8
-state: idle, after a fifth delivery
+read: M12
+state: idle, after a sixth delivery (M12, answered)
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
@@ -13,6 +13,8 @@ next push: none planned; the branch is on origin
 - **K7** (three fixed lengths, P-916): done, `RELAY_K7.md`. Nine spaces, three lengths each; equal, two equal or all
   different by the run's own symmetry. Computed twice and read hostilely inside this session; no other seat has read it. None of the nine has five for
   its own level; the only unturned history that has is three ticks, where the lengths are free.
+- **M12** (P-932), blind: `RELAY_M12.md`. The counts are there for the words alone, by one formula with a short proof; the three needs it said that T turns the direction
+  round; strictly counted the board is one line dearer without a space.
 - **A view** (no result): `A_STEP_BACK.md`.
 - **K11** (B2084, P-925): `RELAY_K11.md`. One sentence would force the coupling of the three waves, that a law tells place and direction apart; a history does not. Then the greatest
   strength is at the most ten times the middle one on the sixteen shapes looked at; the least has no bound.
