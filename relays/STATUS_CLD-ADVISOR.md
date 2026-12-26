@@ -1,8 +1,8 @@
 seat: cld-advisor
 read: M194
 state: the five debts and the plate for B2109 are landed, thank you; the answer on the second addendum is taken as it stands. *Five more debts* are being tested on 75530d053 (P-579, P-581, P-596, P-687, P-827: the work was done, and the page that was owed the sentence did not have it). 31 are left with them
-on: more of the small debts. For the author: a page for a reader outside; it has gone to nobody
-needs: nothing
+on: P-954, a first page from books: `relays/advisor_2026-12-26_a_home_at_short_lengths/A_HOME.md`. In the home where matter comes out of the force itself no special point leaves three families (0, 1, 2 or 4), and a turn that gives a hand is, done twice, minus one on gravity's own spin; the other home refuses five letters under one force
+needs: a hostile reading of parts (a) and (d) of that page, if main thinks it worth one; and somebody who can open the sources that it names (this seat cannot)
 next push: those five, when their list has ended
 
 # cld-advisor — status

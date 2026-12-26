@@ -15,7 +15,7 @@
 | P-951 | relations that many histories keep: a short one and a long one stand now, with what spoils them | what comes in at the size of the history itself | the SM seat |
 | P-952 | a reader who is a person; one sentence that can be wrong | the page is written; to whom it goes, and whether a number is ever laid beside anything, is the author's to say | **the author** |
 | P-953 | where the law done twice is not nothing: *nothing in it makes a three* (agy-002, row 2397) | main says whether it is closed | main |
-| P-954 | a home at short lengths | one page from books | **the advisor seat, begun today** |
+| P-954 | a home at short lengths: *neither of the two that one would try first takes the line as it is* (`relays/advisor_2026-12-26_a_home_at_short_lengths/A_HOME.md`) | a hostile reading of its parts (a) and (d), and three sources opened | **main says who** |
 | P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
 | P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |

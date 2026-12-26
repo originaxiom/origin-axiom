@@ -1,0 +1,14 @@
+SO(10) x SU(4): {'45': 40, '(10,6)': 60, '15': 12, '(16,4)': 64, '(16bar,4bar)': 64}
+(16,4) in degree 1, (10,6) in 2, (16bar,4bar) in 3, forces in 0, adding up mod 4: exceptions 0
+copies n with z^n = 1 and z^2 = -1: [4]
+E8, phases of order 4 : whole families per point (tens = fivebars): [-4, -2, 0, 2, 4]
+E8, phases of order 8 : whole families per point (tens = fivebars): [-4, -2, -1, 0, 1, 2, 4]
+E8, phases of order 16 : whole families per point (tens = fivebars): [-4, -2, -1, 0, 1, 2, 4]
+E8, phases of order 24 : whole families per point (tens = fivebars): [-4, -2, -1, 0, 1, 2, 4]
+E8, phases of order 40 : whole families per point (tens = fivebars): [-4, -2, -1, 0, 1, 2, 4]
+E8 with SO(10) left, order 4 : net sixteens per point [-4, -2, 0, 2, 4] ; if no copy is lost: [-4, 0, 4]
+E8 with SO(10) left, order 8 : net sixteens per point [-4, -2, -1, 0, 1, 2, 4] ; if no copy is lost: [-4, 0, 4]
+E8 with SO(10) left, order 24 : net sixteens per point [-4, -2, -1, 0, 1, 2, 4] ; if no copy is lost: [-4, 0, 4]
+E7, order 24: [-2, -1, 0, 1, 2]
+E6, order 24: [-1, 0, 1]
+eleven directions, k turned over, twice is nothing for k = [1, 4, 5, 8, 9]
