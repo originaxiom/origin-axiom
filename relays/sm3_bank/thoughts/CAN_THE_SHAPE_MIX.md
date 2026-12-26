@@ -4,6 +4,8 @@
 
 **In one sentence.** No: on three ticks the shape is not heard at all. *What can mix is the law, if it may join the direction that matter carries with the directions of space; then one doublet is enough and nothing new is put in, but it mixes only two of the three and gives no arrow, because of a quarter turn about the doublet's own axis.*
 
+> **Corrected the same day** (WHAT_GOES_ROUND.md). Section 4 says that only what hears the *lengths* tells the two steps apart. The turn of space does it too, with the sign on the records, even when the lengths are alike. And heavy waves without loops or special points hear nothing at all. Sections 1 to 3 stand.
+
 WHAT_MIXES.md ended with this question. Expectation first (EXPECT_SHAPE.md, 704f3df52, public before the run). `can_the_shape_mix.py` exits 1 under `--control`. *My first control broke nothing: I let the doublet lean to one side, and the records do not let it. The one that is filed tells the two steps beside the axis apart. The doublet of the 45 came in after the first run.*
 
 ## 1. The shape says nothing

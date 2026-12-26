@@ -1,0 +1,33 @@
+the records close up: four motions up to whole steps: True
+none of them leaves a place still: True
+   ways to turn space over that go with the records: 8; with two special points and nothing else still: 2
+there is such a turn: True
+   quarter turns about the axis that go with the records: 8 places
+with alike lengths the quarter turn is a motion of the history: True
+   what it does to the two ways of turning space over: [(0, 1), (1, 0)]
+but not of the turn with its two points: it takes the one way into the other: True
+the third part of a turn, 1 to 2 to 3, does keep it: True
+and it keeps the sign: True
+half turns of the direction alone go with all records and tell the three apart: True
+   what a loop hears of the steps (sum of v_i v_i / |v|^9 over all ways round), as the second and third length part at equal volume
+   L2/L3 = 1.0000: step 2 less step 3 -0.00000, step 1 2.48901, sum 7.46702
+   L2/L3 = 1.0404: step 2 less step 3 -0.56396, step 1 2.49004, sum 7.50604
+   L2/L3 = 1.2100: step 2 less step 3 -2.91433, step 1 2.51290, sum 8.40413
+   L2/L3 = 1.6900: step 2 less step 3 -12.44755, step 1 2.67137, sum 16.48425
+alike lengths: the two are heard alike; unlike: not: True
+   the slides, in units of the lengths:
+      mirror across step 1: along step 2 by 1/2; mirror across step 2: along step 3 by 1/2; mirror across step 3: along step 1 by 1/2
+      mirror across step 1: along step 3 by 1/2; mirror across step 2: along step 1 by 1/2; mirror across step 3: along step 2 by 1/2
+each mirror slides along one step only: always the next one, or always the one before: True
+   alike lengths, no sign, turn 1: heard of the three steps [69.5731 69.5731 69.5731]
+   alike lengths, no sign, turn 2: heard of the three steps [69.5731 69.5731 69.5731]
+   alike lengths, the sign on the records, turn 1: heard of the three steps [-49.6951  48.0967 -67.9747]
+   alike lengths, the sign on the records, turn 2: heard of the three steps [-49.6951 -67.9747  48.0967]
+with no sign the three steps are heard alike: True
+with the sign the two steps beside the axis are told apart, though their lengths are alike: True
+and the two turns say the opposite: True
+   how the sum bends when the two lengths part (volume one): L1 = 0.5: +37.60, L1 = 0.7: +75.31, L1 = 1.0: +198.79, L1 = 1.4: +627.06, L1 = 2.0: +2184.23, L1 = 3.0: +9028.55
+the sum is least at alike lengths, whatever the third is: True
+   with the sign the ways through a mirror pull on the two lengths, at alike lengths: -812.889 and +812.889
+so alike lengths are not at rest: True
+ALL: True
