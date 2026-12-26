@@ -59,6 +59,8 @@ No choice of a history can mend them, and that is new. *But a law can:* each of 
 4. *Which shares,* and how two u-kinds with no mass to first order are to be told from the third.
 5. *How far off it may be,* said beforehand, and how often a relation drawn blindly would be as near.
 
+*(Points 1, 2 and 4, and what is known of 3, since 13:38 UTC in ON_THE_WAY_DOWN.md, in letters: for the long relation one number carries it all. Missing are the size of the history, and a bound on what goes round at that size.)*
+
 *And whether it is asked at all is the author's to say.*
 
 ## Against it

@@ -1,0 +1,7 @@
+made from the charges: how the three strengths slide 41/10 -19/6 -7 | how the forces pull at the u-, d-, e-tables u: 17/20 9/4 8 ; d: 1/4 9/4 8 ; e: 9/4 9/4 0
+d against e: -2 0 8 so rho = (first strength here / there)^(20/41) x (third here / there)^(8/7) x (second)^(0)
+strengths, tables and ways drawn at random, 12 each; the d- and e-tables beside the heavy u-kind:
+   left out           the long relation with rho put in, off by at most 5e-12; without it 2e+00 | the short one, rho put in, still off by up to 58% | the heavy u-kind's Q has turned by 0e+00
+   0.30 as large      the long relation with rho put in, off by at most 1e-02; without it 5e+00 | the short one, rho put in, still off by up to 43% | the heavy u-kind's Q has turned by 1e-04
+   0.10 as large      the long relation with rho put in, off by at most 1e-02; without it 3e+01 | the short one, rho put in, still off by up to 84% | the heavy u-kind's Q has turned by 2e-06
+   0.03 as large      the long relation with rho put in, off by at most 1e-04; without it 4e+00 | the short one, rho put in, still off by up to 66% | the heavy u-kind's Q has turned by 2e-08
