@@ -2,7 +2,7 @@
 
 *From the advisor seat, 2026-12-26. The closed line's thought: a relation that holds for every history is worth more than a number that one of them has. This is a reading of B2055 to B2103 and of the seats' pages of today by headline, theorem and table, and not of every line; nothing is computed, and nothing is laid beside a measured number. One seat's reading. 0 of 19.*
 
-**In short.** There are fifteen. *Most are about the history itself and can be asked of nobody. Five touch something that can be seen: two of those have been answered by what everybody knows, and the answer was no; one has an answer that every book has, so that nobody here could ask it blind; one is a count that we knew when we chose the lines.* **One is left that nature could still refuse,** and it is a sentence about what does not happen.
+**In short.** There are fifteen. *Eight are about the history itself and can be asked of nobody. Seven touch something that can be seen: two of those have been answered by what everybody knows, and the answer was no; one has an answer that every book has, so that nobody here could ask it blind; three are no question, since they take any number or were known when the lines were chosen.* **One is left that nature could still refuse,** and it is a sentence about what does not happen.
 
 ## 1. Relations of a history with itself
 
