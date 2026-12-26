@@ -1,0 +1,17 @@
+1. Which number of places tells a word from its reverse (words of up to eight letters)
+   1 places: first word that tells None; J is nothing: True
+   2 places: first word that tells None; J is nothing: True
+   3 places: first word that tells aababb; J is nothing: False
+one and two never, three does: True
+for three places the first word tells just by J times the two sizes: True
+2. Open histories
+60 histories of 12 moves: an add keeps J, an exchange turns it; hand times J is kept: True
+a state that has none never gets one, by any order of moves: True
+3. The tick itself
+what a record becomes under one to eight ticks reads the same backwards, as a ring: True
+   shortest odd histories that are not their own reverse: {9: ['LLLPLLPLP', 'LLLPLPLLP'], 10: ['LLLLPLLPLP', 'LLLLPLPLLP']}
+every power of the tick is its own reverse; the first odd history that is not has nine moves: True
+4. Closing the open end
+closed along the turn done twice, l is two turns after one another: J is nothing for three places: True
+closed along l there is no loop left, and J is nothing: True
+ALL AS SAID
