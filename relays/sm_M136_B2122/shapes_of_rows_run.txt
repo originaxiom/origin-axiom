@@ -1,0 +1,4 @@
+ 1 L's, trace  24 | walls fit to 1e-06, 47 of them | volume 8.2427 | the ring: length 0.65128, turning 108.59 degrees | c = (1.965+1.019j)
+ 2 L's, trace  32 | walls fit to 2e-08, 50 of them | volume 9.0503 | the ring: length 0.35701, turning 85.39 degrees | c = (1.987+0.955j)
+ 3 L's, trace  40 | walls fit to 6e-05, 54 of them | volume 9.4383 | the ring: length 0.22493, turning 69.70 degrees | c = (1.994+0.923j)
+ 4 L's, trace  48 | walls fit to 4e-08, 58 of them | volume 9.6585 | the ring: length 0.15474, turning 58.69 degrees | c = (1.997+0.906j)
