@@ -1,0 +1,45 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "P-937-B2094",
+    "script": "relays/p937_b2094_zero_triality_bridge/p937_b2094_zero_triality_bridge.py"
+  },
+  "x": {
+    "label": "Model index (1: B2088 s6, 2: B2094 45s 3g, 3: B2094 23s 3g, 4: B2094 23s 1g, 5: SM 3g, 6: Spectral Action)"
+  },
+  "y": {
+    "label": "Free real numbers modulo renamings"
+  },
+  "series": [
+    {
+      "name": "Free real numbers",
+      "points": [
+        [
+          1,
+          2618
+        ],
+        [
+          2,
+          485
+        ],
+        [
+          3,
+          214
+        ],
+        [
+          4,
+          82
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    }
+  ]
+}

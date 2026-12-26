@@ -1,0 +1,257 @@
+{
+  "adjoint_exit_Z3": {
+    "dims": {
+      "0": 2,
+      "1": 12,
+      "2": 18,
+      "3": 10,
+      "4": 3
+    },
+    "dim_cap_dag": 12,
+    "per_deg_cap": {
+      "S_0^Z3": {
+        "dim": 2,
+        "dim_cap_dag": 0
+      },
+      "S_1^Z3": {
+        "dim": 12,
+        "dim_cap_dag": 12
+      },
+      "S_2^Z3": {
+        "dim": 18,
+        "dim_cap_dag": 0
+      },
+      "S_3^Z3": {
+        "dim": 10,
+        "dim_cap_dag": 0
+      },
+      "S_4^Z3": {
+        "dim": 3,
+        "dim_cap_dag": 0
+      }
+    },
+    "S3_Z3_irrep_match": "(8,1)_{+1} + (1,2)_{-3/2}"
+  },
+  "mc_laws_in_Sz3": {
+    "closure_err_S2_S2_to_S3": 1.1102230246251565e-16,
+    "explicit_branches": {
+      "A57_Z3 (deg+1)": {
+        "mc_err": 0.0,
+        "dim_ker": 10,
+        "dim_orb": 8,
+        "h1": 2,
+        "obstr": 3.9558385143258635e-32
+      },
+      "A57_Z3 + X4 (full)": {
+        "mc_err": 9.637893525121949e-17,
+        "dim_ker": 13,
+        "dim_orb": 10,
+        "h1": 3,
+        "obstr": 7.582278442870487e-17
+      },
+      "H2_B2093 (deg+1)": {
+        "mc_err": 0.0,
+        "dim_ker": 10,
+        "dim_orb": 2,
+        "h1": 8,
+        "obstr": 1.9284655190375875e-31
+      },
+      "H2_B2093 + X4 (full)": {
+        "mc_err": 1.6450660318255488e-16,
+        "dim_ker": 13,
+        "dim_orb": 4,
+        "h1": 9,
+        "obstr": 1.4426162480436102e-16
+      },
+      "A533_Z3 (deg+1)": {
+        "mc_err": 0.0,
+        "dim_ker": 10,
+        "dim_orb": 10,
+        "h1": 0,
+        "obstr": 0.0
+      },
+      "A533_Z3 + X4 (full)": {
+        "mc_err": 0.0,
+        "dim_ker": 13,
+        "dim_orb": 10,
+        "h1": 3,
+        "obstr": 1.3950897658402832e-16
+      },
+      "X0 + X4 (full)": {
+        "mc_err": 0.0,
+        "dim_ker": 11,
+        "dim_orb": 10,
+        "h1": 1,
+        "obstr": 1.2994693433009243e-32
+      },
+      "Pure_X4_Z3 (full)": {
+        "mc_err": 0.0,
+        "dim_ker": 21,
+        "dim_orb": 3,
+        "h1": 18,
+        "obstr": 0.34811427428809494
+      }
+    },
+    "random_mc_converged": 30,
+    "random_mc_deg1_h1_dist": {
+      "2": 5,
+      "1": 12,
+      "0": 13
+    },
+    "random_mc_full_h1_dist": {
+      "3": 10,
+      "2": 12,
+      "1": 8
+    }
+  },
+  "book_counts_gsm": {
+    "SM_sanity": {
+      "name": "Standard Model (3 gens, 1 Higgs)",
+      "dim_V_real": 4,
+      "raw_gauge": 4,
+      "raw_fmass_real": 0,
+      "raw_yukawa_real": 54,
+      "scalar_pot_by_order": {
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 1
+      },
+      "raw_scalar_no_tadpole": 2,
+      "dim_G_F": 46,
+      "unbroken_u1_dim": 5,
+      "broken_G_F": 41,
+      "free_numbers_no_tadpole": 19,
+      "free_numbers_with_tadpole": 19
+    },
+    "2HDM_pot_sanity": {
+      "name": "2HDM scalar potential alone",
+      "dim_V_real": 8,
+      "raw_gauge": 0,
+      "raw_fmass_real": 0,
+      "raw_yukawa_real": 0,
+      "scalar_pot_by_order": {
+        "1": 0,
+        "2": 4,
+        "3": 0,
+        "4": 10
+      },
+      "raw_scalar_no_tadpole": 14,
+      "dim_G_F": 4,
+      "unbroken_u1_dim": 1,
+      "broken_G_F": 3,
+      "free_numbers_no_tadpole": 11,
+      "free_numbers_with_tadpole": 11
+    },
+    "B2094_23scalars_1gen": {
+      "name": "B2094 23 odd-change scalars (2H + O8 + Delta), 1 gen",
+      "dim_V_real": 46,
+      "raw_gauge": 4,
+      "raw_fmass_real": 2,
+      "raw_yukawa_real": 22,
+      "scalar_pot_by_order": {
+        "1": 0,
+        "2": 6,
+        "3": 8,
+        "4": 50
+      },
+      "raw_scalar_no_tadpole": 64,
+      "dim_G_F": 12,
+      "unbroken_u1_dim": 2,
+      "broken_G_F": 10,
+      "free_numbers_no_tadpole": 82,
+      "free_numbers_with_tadpole": 82
+    },
+    "B2094_23scalars_3gen": {
+      "name": "B2094 23 odd-change scalars (2H + O8 + Delta), 3 gens",
+      "dim_V_real": 46,
+      "raw_gauge": 4,
+      "raw_fmass_real": 12,
+      "raw_yukawa_real": 192,
+      "scalar_pot_by_order": {
+        "1": 0,
+        "2": 6,
+        "3": 8,
+        "4": 50
+      },
+      "raw_scalar_no_tadpole": 64,
+      "dim_G_F": 60,
+      "unbroken_u1_dim": 2,
+      "broken_G_F": 58,
+      "free_numbers_no_tadpole": 214,
+      "free_numbers_with_tadpole": 214
+    },
+    "B2094_45scalars_1gen_real_adj": {
+      "name": "B2094 full 45 scalars (real adj 12 + cplx 40bar_Z3 [(8,1)_1+(1,2)_{-3/2}] + cplx 23 [2H+O8+Delta]), 1 gen",
+      "dim_V_real": 78,
+      "raw_gauge": 4,
+      "raw_fmass_real": 2,
+      "raw_yukawa_real": 24,
+      "scalar_pot_by_order": {
+        "1": 1,
+        "2": 11,
+        "3": 47,
+        "4": 267
+      },
+      "raw_scalar_no_tadpole": 325,
+      "dim_G_F": 14,
+      "unbroken_u1_dim": 2,
+      "broken_G_F": 12,
+      "free_numbers_no_tadpole": 343,
+      "free_numbers_with_tadpole": 344
+    },
+    "B2094_45scalars_3gen_real_adj": {
+      "name": "B2094 full 45 scalars (real adj 12 + cplx 40bar_Z3 [(8,1)_1+(1,2)_{-3/2}] + cplx 23 [2H+O8+Delta]), 3 gens",
+      "dim_V_real": 78,
+      "raw_gauge": 4,
+      "raw_fmass_real": 12,
+      "raw_yukawa_real": 204,
+      "scalar_pot_by_order": {
+        "1": 1,
+        "2": 11,
+        "3": 47,
+        "4": 267
+      },
+      "raw_scalar_no_tadpole": 325,
+      "dim_G_F": 62,
+      "unbroken_u1_dim": 2,
+      "broken_G_F": 60,
+      "free_numbers_no_tadpole": 485,
+      "free_numbers_with_tadpole": 486
+    }
+  },
+  "ew_spectral_action_46": {
+    "kin_ortho_err": 7.771561172376096e-16,
+    "ew_global_min_sq_err": 0.0,
+    "broken_gsm_gauge_bosons": 3,
+    "unbroken_gsm_gauge_dim": 9,
+    "cross_sector_hessian_max": 1.4726430089794365e-15,
+    "full_46_eigs": {
+      "-0.0": 28,
+      "2.0": 6,
+      "3.0": 2,
+      "4.0": 10
+    },
+    "sector_eigs": {
+      "H1": {
+        "0.0": 3,
+        "4.0": 1
+      },
+      "H2": {
+        "0.0": 1,
+        "3.0": 2,
+        "4.0": 1
+      },
+      "O8": {
+        "-0.0": 24,
+        "4.0": 8
+      },
+      "Delta": {
+        "2.0": 6
+      }
+    },
+    "total_zero_modes": 28,
+    "non_goldstone_flat_modes": 25,
+    "zero_mode_min_quartic_c4": 0.015624999999999997
+  }
+}

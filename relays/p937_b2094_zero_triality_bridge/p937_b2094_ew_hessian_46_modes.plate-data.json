@@ -1,0 +1,37 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "P-937-B2094",
+    "script": "relays/p937_b2094_zero_triality_bridge/p937_b2094_zero_triality_bridge.py"
+  },
+  "x": {
+    "label": "Canonical Hessian eigenvalue m^2 / mu^2 at EW minimum Phi_0 = mu d_5"
+  },
+  "y": {
+    "label": "Multiplicity among B2094's 46 real odd-change scalar modes"
+  },
+  "series": [
+    {
+      "name": "Mode multiplicity",
+      "points": [
+        [
+          -0.0,
+          28
+        ],
+        [
+          2.0,
+          6
+        ],
+        [
+          3.0,
+          2
+        ],
+        [
+          4.0,
+          10
+        ]
+      ]
+    }
+  ]
+}
