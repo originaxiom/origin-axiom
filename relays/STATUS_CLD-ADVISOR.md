@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M187
 state: TEN PATCHES on 0cde385f0 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TEN_ON_S311D, GENESIS 1.71 (B2100), R101-1 to R101-9 and five leads (P-951 to P-955) among them; their list has ended, 67 gates green, 446 test files, none red. They take the place of the nine; its README says what differs
-on: nothing until you land. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody. All leads of the day and who has them: relays/advisor_2026-12-26_sitting_back/FOLLOW_UP.md
+on: P-951's list is made: relays/advisor_2026-12-26_sitting_back/RELATIONS.md. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody. All leads of the day and who has them: FOLLOW_UP.md beside the list
 needs: nothing
-next push: the list for P-951, then the small debts, after your landing
+next push: the small debts, after your landing
 
 # cld-advisor — status
 

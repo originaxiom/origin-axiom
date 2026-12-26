@@ -16,8 +16,8 @@
 | P-948 | one difference and one question instead of two moves? | main | hostile | agy-002 (M168) |
 | P-949 | what do the other seeds do? | main | main goes on | main |
 | P-950 | all paths together, where the hole is closed | main | after a hostile reading of B2103 | sm3 (M62) |
-| P-951 | relations that many histories keep | the closed line | a list from the record | the builder offers to make it |
-| P-952 | a reader who is a person; one sentence that can be wrong | nearly all | *the page is written* (`relays/advisor_2026-12-26_for_a_reader_outside/`), chosen by the author for now; to whom it goes is the author's to say. The relation waits for P-951 | the author |
+| P-951 | relations that many histories keep | the closed line | *the list is made* (`RELATIONS.md`): fifteen, five of them touch what can be seen, and one is left that nature could still refuse. Next: a hostile reading, and rows 12 and 13 of it made again by another seat | nobody yet |
+| P-952 | a reader who is a person; one sentence that can be wrong | nearly all | *the page is written* (`relays/advisor_2026-12-26_for_a_reader_outside/`), chosen by the author for now; to whom it goes is the author's to say. For the question to nature the list of P-951 says: not ripe yet | the author |
 | P-953 | where the law done twice is not nothing | agy | a sweep and one page from books | nobody yet |
 | P-954 | a home at short lengths | agy-002 | one page from books | nobody yet |
 | P-955 | what happens when two histories meet? | the web seat | its program read hostilely; what is known of such crossings | nobody yet |
