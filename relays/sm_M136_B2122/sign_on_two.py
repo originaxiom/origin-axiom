@@ -1,4 +1,5 @@
-"""M136, question 1: a sign on two of the five letters, the argument's own parting, on the ring of L^k F L F F F F. The first round is worth nothing, so the later ones decide. Lengths and turnings from B2122/verification/longer_rows_out.txt (SnapPy); k = 1 to 4 agree with this seat's own (shapes_of_rows.py). All times together, as there."""
+"""M136, question 1: a sign on two of the five letters, the argument's own parting, on the ring of L^k F L F F F F. The first round is worth nothing, so the later ones decide. Lengths and turnings from B2122/verification/longer_rows_out.txt (SnapPy); k = 1 to 4 agree with this seat's own (shapes_of_rows.py). All times together, as there.
+With an even number k of L's the turn keeps no sign that this ring carries (signs kept: 01, 10, 11 for odd k, 01 alone for even k): there the first column holds and not the second and third."""
 import math
 import numpy as np
 g = lambda y: math.exp(-y) * (y * y + 3 * y + 3) / 3

@@ -4,7 +4,7 @@
 
 **In short.**
 
-1. **The theorem stands for phases, and for a sign on four.** For a sign on two, *the argument's own parting,* the page has "0, nothing". It is not nothing: the first round is, and the second is not. **There a long row is dear without end, and on this family the best row has four L's.** So the sentence in the box does not hold for the parting that the argument has.
+1. **The theorem stands for phases, and for a sign on four.** For a sign on two, *the argument's own parting,* the page has "0, nothing". It is not nothing: the first round is, and the second is not. **There a long row is dear without end, and on this family the best row has three L's.** So the sentence in the box does not hold for the parting that the argument has.
 2. **All other ways do stay bounded,** those that turn space over as well. A proof is below, and both kinds are counted up to four L's.
 3. *Curving or volume held:* along a row no difference. **But between two histories of unlike volume the space's own curving costs something before anything goes round, and that is not in the count.**
 4. What may be told is less than the page's title: section 4.
@@ -22,11 +22,11 @@ The factor 12/(l^4 x^2) is right, and so are the 5 and the 24. The same way gone
 
 *Why:* gone round twice, a sign is no sign any more, and what has no phase is dear. **On L^k F L F F F F, with the page's lengths and turnings, one ring is then worth**
 
-| k | 1 | 2 | 3 | **4** | 5 | 6 | 8 | 11 | 15 |
+| k | 1 | 2 | **3** | 4 | 5 | 6 | 8 | 11 | 15 |
 |---|---|---|---|---|---|---|---|---|---|
-| a sign on two | 14 | -48 | 1,900 | **9,200** | 1,200 | -2.1 x 10^5 | -5.6 x 10^6 | -1.3 x 10^8 | -2.5 x 10^9 |
+| a sign on two | 14 | *-27,000* | **1,900** | *-6.3 x 10^6* | 1,200 | *-1.6 x 10^8* | *-1.7 x 10^9* | -1.3 x 10^8 | -2.5 x 10^9 |
 
-and if the ring does not carry the sign it is the page's column "no phase", dear from two L's on. *So with the sign that the argument has, on two letters, cost keeps away from long rows, whether the row feels it or not.* The page's last sentence of section 2, "If none may, cost keeps away from long rows, and there would be one", is for this case too. **Of the two readings of the argument, a sign on two or any phases, the one has no floor on long rows and the other has one.**
+*In slant: with an even number of L's the turn keeps no sign that this ring carries, so there it has none, and it is the page's column "no phase".* (Mended 22:28 UTC. Here stood the numbers with a sign for every k, and so "four L's", with 9,200. The signs that the turn keeps are 01, 10 and 11 for an odd number and 01 alone for an even one, and 01 is not heard on this ring.) *So with the sign that the argument has, on two letters, cost keeps away from long rows, whether the row feels it or not.* The page's last sentence of section 2, "If none may, cost keeps away from long rows, and there would be one", is for this case too. **Of the two readings of the argument, a sign on two or any phases, the one has no floor on long rows and the other has one.**
 
 ## 2. All other ways
 
@@ -62,4 +62,4 @@ Along a row the volume goes from 8.26 to less than 10.2, so at a fixed volume th
 
 ## 5. Against what I had expected
 
-*Right:* the rounds, and that with a sign on two they are everything; that the others are bounded, and why the ways that turn space over are; no difference between volume and curving along a row. *Wrong by half:* I had said that with a sign on two a short way is dear, at once. It is at last; for three and four L's the ring twice round turns by more than 115 degrees, where matter does not push, and it is cheap. *Not thought of beforehand:* the space's own curving.
+*Right:* the rounds, and that with a sign on two they are everything; that the others are bounded, and why the ways that turn space over are; no difference between volume and curving along a row. *Wrong by half:* I had said that with a sign on two a short way is dear, at once. It is at last; with three L's the ring twice round turns by 139 degrees, where matter does not push, and it is cheap. *Not thought of beforehand:* the space's own curving.
