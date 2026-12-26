@@ -1,0 +1,46 @@
+order n | how the letters are parted | charged kinds | what is asked (net number of plain fields of each kind)
+   1 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 1, 1)
+   1 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+   2 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 2, 2)
+   2 | 3+2  | 2 | no way | 2 ways, e.g. (1, 1, 2, 2, 2)
+   2 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+   3 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 3, 3)
+   3 | 3+2  | 3 | together, equally often: (3,) | 2 ways, e.g. (0, 0, 2, 2, 2)
+   3 | 3+2  | 3 | no way | 2 ways, e.g. (2, 2, 2, 3, 3)
+   3 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+   4 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 4, 4)
+   4 | 3+2  | 2 | no way | 2 ways, e.g. (2, 2, 4, 4, 4)
+   4 | 3+2  | 3 | no way | 4 ways, e.g. (1, 1, 2, 2, 2)
+   4 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+   5 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 5, 5)
+   5 | 3+2  | 2 | no way | 4 ways, e.g. (1, 1, 6, 6, 6)
+   5 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+   5 | 5    | 2 | together, equally often: (2,) | 4 ways, e.g. (2, 2, 2, 2, 2)
+   6 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 6, 6)
+   6 | 3+2  | 2 | no way | 2 ways, e.g. (3, 3, 6, 6, 6)
+   6 | 3+2  | 3 | together, equally often: (3,) | 2 ways, e.g. (0, 0, 4, 4, 4)
+   6 | 3+2  | 3 | no way | 2 ways, e.g. (4, 4, 4, 6, 6)
+   6 | 3+2  | 4 | no way | 4 ways, e.g. (2, 2, 2, 3, 3)
+   6 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+   7 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 7, 7)
+   7 | 3+2  | 5 | together, equally often: (5,) | 12 ways, e.g. (1, 1, 4, 4, 4)
+   7 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+   8 | 3+2  | 1 | no way | 1 ways, e.g. (0, 0, 0, 8, 8)
+   8 | 3+2  | 2 | no way | 2 ways, e.g. (4, 4, 8, 8, 8)
+   8 | 3+2  | 3 | no way | 4 ways, e.g. (2, 2, 4, 4, 4)
+   8 | 3+2  | 5 | together, equally often: (5,) | 8 ways, e.g. (1, 1, 10, 10, 10)
+   8 | 5    | 1 | together, equally often: (1,) | 1 ways, e.g. (0, 0, 0, 0, 0)
+the seven ways of order three (c even, letters by thirds):
+   (0, 0, 0, 0, 0) 5 charged kinds 1 asked [[1, 0, 0]]
+   (0, 0, 0, 2, 4) 3+1+1 charged kinds 3 asked [[1, -1, 1]]
+   (0, 0, 2, 2, 2) 3+2 charged kinds 3 asked [[1, -1, 1]]
+   (0, 0, 4, 4, 4) 3+2 charged kinds 3 asked [[1, -1, 1]]
+   (0, 2, 2, 4, 4) 2+2+1 charged kinds 3 asked [[1, -1, 1]]
+   (2, 2, 2, 2, 4) 4+1 charged kinds 3 asked [[1, -1, 1]]
+   (2, 4, 4, 4, 4) 4+1 charged kinds 3 asked [[1, -1, 1]]
+order three, 3+2, spread out, by kind: {0: {'nu': 1, 'e': 1, 'L': 1}, 1: {'Q': -1}, 2: {'u': 1, 'd': 1}}
+in a tube: way round f_j = c_j / n + whole number, adding up to nothing; the sign at the points t_j = (-1)^(that whole number)
+   f = ['2/3', '-1'] signs [1, 1, 1, -1, -1] strength^2 10/3 | all together {'nu': 1, 'e': 1, 'L': -1, 'u': 1, 'd': 1, 'Q': -1} | in the tube {'nu': 0, 'e': 0, 'L': -2, 'u': 1, 'd': 1, 'Q': -1} | sums do NOT vanish
+   f = ['-4/3', '2'] signs [1, 1, 1, 1, 1] strength^2 40/3 | all together {'nu': 1, 'e': 1, 'L': 1, 'u': 1, 'd': 1, 'Q': 1} | in the tube {'nu': 0, 'e': 0, 'L': 0, 'u': 1, 'd': 1, 'Q': 1} | sums vanish
+   f = ['8/3', '-4'] signs [1, 1, 1, 1, 1] strength^2 160/3 | all together {'nu': 1, 'e': 1, 'L': 1, 'u': 1, 'd': 1, 'Q': 1} | in the tube {'nu': 0, 'e': 0, 'L': 0, 'u': 1, 'd': 1, 'Q': 1} | sums vanish
+   f = ['-10/3', '5'] signs [1, 1, 1, -1, -1] strength^2 250/3 | all together {'nu': 1, 'e': 1, 'L': -1, 'u': 1, 'd': 1, 'Q': -1} | in the tube {'nu': 0, 'e': 0, 'L': -2, 'u': 1, 'd': 1, 'Q': -1} | sums do NOT vanish
