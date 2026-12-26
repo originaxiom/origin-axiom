@@ -41,7 +41,7 @@ On three ticks light waves are the same everywhere. A half-turn done twice is -1
 - *Two bendings and the doublet:* one way (Loke 2001). It changes its sign when the bendings change places. Two tens and a five may not. *Nothing.*
 - *The closed step* with the size, and with a bending: one way each.
 
-So the table of the u-kinds has one row. QED. For a ten with a five-bar two bendings are allowed. That makes one number for the u-kinds, and five for the d- and e-kinds (size with step, step with size, step with bending, bending with step, bending with bending). They make one mass, three, three, and two of mixing. *So there are three relations for each history and sign; four if the law has no differences.* They could be wrong, and that is what they are good for. I have not looked: sizes wait.
+So the table of the u-kinds has one row. QED. For a ten with a five-bar two bendings are allowed. That makes one number for the u-kinds, and five for the d- and e-kinds (size with step, step with size, step with bending, bending with step, bending with bending). They make one mass, three, three, and two of mixing. *So there are three relations for each history and sign; four if the law has no differences.* *One of the four does not hang on the history:* without differences the product of the three masses of the d-kinds is that of the three e-kinds, since both tables have the size with the step once and the same bendings with bendings. (Added 09:51 UTC.) They could be wrong, and that is what they are good for. I have not looked: sizes wait.
 
 ## D. Three is the least
 
@@ -63,6 +63,7 @@ Without differences a letter with a direction joins an own spin j to j + 1 or j 
 | `at_a_place.py` | C without differences, from the same matrices | only the closed step with a bending |
 | `one_number_each.py` | C: the ways to join three sorts, by recursion | one each; -1 for two bendings |
 | `one_alone.py` | C on six histories: shape, waves, tables | 1, 3, 3 on five; 0, 3, 3 on a run done three times, as it must be |
+| `one_hand.py` | C: are all the waves that were used of the one hand that T keeps? (added 09:51 UTC) | yes, to 1e-4, on three histories |
 | `with_differences.py` | C: terms with two differences on real waves | the fixed multiples 1, 1, 2, 1/2, 3/2 and 0 that follow by hand |
 | `side_by_side.py` | D, all matters up to five families; the count of numbers | the table above; 5 numbers for 8 things |
 
