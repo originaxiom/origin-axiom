@@ -57,7 +57,7 @@ No choice of a history can mend them, and that is new. *But a law can:* each of 
 2. *What carries them from there to here,* and what of it is counted.
 3. *How much the next order may do.* It goes with the square of value times size of the history, and with what goes round. Without a bound on it no number is a "no".
 4. *Which shares,* and how two u-kinds with no mass to first order are to be told from the third.
-5. *How far off it may be,* said beforehand, and how often a relation drawn blindly would be as near.
+5. *How far off it may be,* said beforehand, and how often a relation drawn blindly would be as near. *(The second half 18:48 UTC, HOW_SHARP_THE_SENTENCE_IS.md: seldom. It also says that this seat is not blind any more for it, and to what the relation comes down where the masses lie far apart.)*
 
 *(Points 1, 2 and 4, and what is known of 3, since 13:38 UTC in ON_THE_WAY_DOWN.md, in letters: for the long relation one number carries it all. Missing is a bound on what goes round at the size of the history; and that size, if one does not take the three strengths as coming from one: agy-002, M171.)*
 

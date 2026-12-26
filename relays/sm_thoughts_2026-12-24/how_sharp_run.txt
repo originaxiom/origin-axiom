@@ -1,0 +1,26 @@
+1. tables of the right form, each with a rho of its own, drawn between 1/10 and 10:
+   numbers over 0.5 powers of ten: their own rho is among the named 100.0 in 100; one, two, three named: 67 31 2 in 100 | rho times the second e-kind over the second d-kind: half of them within a factor 1.30, nine in ten within 2.4
+   numbers over 1.5 powers of ten: their own rho is among the named 100.0 in 100; one, two, three named: 71 27 2 in 100 | rho times the second e-kind over the second d-kind: half of them within a factor 2.13, nine in ten within 14.1
+   numbers over 3.0 powers of ten: their own rho is among the named 100.0 in 100; one, two, three named: 67 30 3 in 100 | rho times the second e-kind over the second d-kind: half of them within a factor 3.69, nine in ten within 179.4
+2. three masses and three masses drawn blindly, their squares over so many powers of ten, the shares of a direction drawn at random:
+   over  1.0, any direction   none named: 58 in 100; one, two, three: 32  9  0 | near a rho of 3 to a tenth: 1 in 70, to a fiftieth: 1 in 328
+   over  1.0, near the third  none named: 50 in 100; one, two, three: 39 11  0 | near a rho of 3 to a tenth: 1 in 123, to a fiftieth: 1 in 588
+   over  3.0, any direction   none named: 56 in 100; one, two, three: 34 10  0 | near a rho of 3 to a tenth: 1 in 53, to a fiftieth: 1 in 250
+   over  3.0, near the third  none named: 52 in 100; one, two, three: 37 11  0 | near a rho of 3 to a tenth: 1 in 77, to a fiftieth: 1 in 339
+   over  6.0, any direction   none named: 55 in 100; one, two, three: 35 10  0 | near a rho of 3 to a tenth: 1 in 91, to a fiftieth: 1 in 500
+   over  6.0, near the third  none named: 54 in 100; one, two, three: 33 12  0 | near a rho of 3 to a tenth: 1 in 116, to a fiftieth: 1 in 690
+   over 10.0, any direction   none named: 52 in 100; one, two, three: 37 11  1 | near a rho of 3 to a tenth: 1 in 127, to a fiftieth: 1 in 800
+   over 10.0, near the third  none named: 53 in 100; one, two, three: 32 15  1 | near a rho of 3 to a tenth: 1 in 161, to a fiftieth: 1 in 1333
+3. where the third kinds lie far above the second, and all but a small part of the heavy u-kind goes with the third d-kind (rho put in already):
+   by more than   30, with less than 1/30 elsewhere, 14835 draws: the short form holds to 0.00001 for half of them, to 0.00298 for nine in ten
+      and besides q1 and q2 below a tenth of the first and of the second, 9890 draws: rho l2 over m2 is 1.000 for the middle one, between 0.675 and 1.002 for eight in ten
+        and t1 over m1 more than ten times t2 over m2, 1889 draws: rho l2 over m2 is 1.000 for the middle one, between 0.978 and 1.000 for eight in ten
+   by more than  300, with less than 1/300 elsewhere,  2908 draws: the short form holds to 0.00000 for half of them, to 0.00029 for nine in ten
+      and besides q1 and q2 below a tenth of the first and of the second, 2004 draws: rho l2 over m2 is 1.000 for the middle one, between 0.799 and 1.002 for eight in ten
+        and t1 over m1 more than ten times t2 over m2, 299 draws: rho l2 over m2 is 1.000 for the middle one, between 0.978 and 1.000 for eight in ten
+   by more than 3000, with less than 1/3000 elsewhere,   293 draws: the short form holds to 0.00000 for half of them, to 0.00002 for nine in ten
+      and besides q1 and q2 below a tenth of the first and of the second, 200 draws: rho l2 over m2 is 1.000 for the middle one, between 0.909 and 1.001 for eight in ten
+4. if the last part of the e-table is off by one in a hundred:
+   numbers over 0.5 powers of ten: the rho that is named is off by 0.9 in 100 for half of them, by 3 in 100 or more for one in ten; no rho named any more: 3 in 100
+   numbers over 1.5 powers of ten: the rho that is named is off by 0.9 in 100 for half of them, by 4 in 100 or more for one in ten; no rho named any more: 13 in 100
+   numbers over 3.0 powers of ten: the rho that is named is off by 1.1 in 100 for half of them, by 74 in 100 or more for one in ten; no rho named any more: 23 in 100

@@ -54,7 +54,7 @@ If the neutral kinds have a table that is not small it acts on the e-table from 
 
 ## 5. What it says for P-952
 
-The five things that had to be written down are fewer now. *At which size:* any one, not below where the heavy u-kind lets go. *What carries it:* one number, with a formula. *Which shares:* those of the heavy u-kind, at that size. **Missing is what goes whole ways round on the tables, the open end of the last row; and the size of the history, if one does not take the three strengths as coming from one.** Then the sentence could be asked, by somebody who is not me.
+The five things that had to be written down are fewer now. *At which size:* any one, not below where the heavy u-kind lets go. *What carries it:* one number, with a formula. *Which shares:* those of the heavy u-kind, at that size. **Missing is what goes whole ways round on the tables, the open end of the last row; and the size of the history, if one does not take the three strengths as coming from one.** Then the sentence could be asked, by somebody who is not me. *(How sharp it is, and that it is not new in every part: HOW_SHARP_THE_SENTENCE_IS.md, 18:48 UTC.)*
 
 ## 6. Known
 
