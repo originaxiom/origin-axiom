@@ -1,0 +1,38 @@
+FFFFFL reads the same backwards: yes | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 4; the signs go 01 to 01, 10 to 10, 11 to 11
+   the further motion that keeps the hand: twice done it is nothing; points that it leaves in their place: 0
+   the further motion that turns space over: twice done it is the swap; points that it leaves in their place: 2; there it turns by [-90, 90, 180] degrees, trace 0; there it turns by [-90, 90, 180] degrees, trace 0
+   sign 11: a further motion keeps it: yes | (s - n) n over d: 1.000, 1 if one family is alone; leaning +0.011, 0 if so | the motion gives the bending on which the step borders back +1.000 times, the other -0.999 times | sizes in the table: the one family 0.896, the two others 0.389 and, with the step, 0.459
+exit 0
+LFLFLF reads the same backwards: yes | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 12; the signs go 01 to 01, 10 to 10, 11 to 11
+   the further motion that keeps the hand: twice done it is nothing; points that it leaves in their place: 0
+   the further motion that turns space over: twice done it is neither; points that it leaves in their place: 2; there it turns by [-90, 90, 180] degrees, trace 0; there it turns by [-90, 90, 180] degrees, trace 0
+   sign 11: the step borders on no bending (a run done three times)
+exit 0
+LFLFLFFF reads the same backwards: yes | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 4; the signs go 01 to 01, 10 to 11, 11 to 10
+   the further motion that keeps the hand: twice done it is nothing; points that it leaves in their place: 0
+   the further motion that turns space over: twice done it is the swap; points that it leaves in their place: 2; there it turns by [-90, 90, 180] degrees, trace 0; there it turns by [-90, 90, 180] degrees, trace 0
+   sign 01: a further motion keeps it: yes | (s - n) n over d: 1.000, 1 if one family is alone; leaning +0.006, 0 if so | the motion gives the bending on which the step borders back +1.000 times, the other -1.000 times | sizes in the table: the one family 0.545, the two others 0.278 and, with the step, 0.587
+exit 0
+LFLFFFF reads the same backwards: yes | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 4; the signs go 01 to 10, 10 to 01, 11 to 11
+   the further motion that keeps the hand: twice done it is nothing; points that it leaves in their place: 0
+   the further motion that turns space over: twice done it is the swap; points that it leaves in their place: 2; there it turns by [-90, 90, 180] degrees, trace 0; there it turns by [-90, 90, 180] degrees, trace 0
+   sign 01: a further motion keeps it: no  | (s - n) n over d: 1.026, 1 if one family is alone; leaning -0.158, 0 if so | sizes in the table: the one family 0.766, the two others 0.206 and, with the step, 0.678
+   sign 10: a further motion keeps it: no  | (s - n) n over d: 1.025, 1 if one family is alone; leaning +0.156, 0 if so | sizes in the table: the one family 0.761, the two others 0.209 and, with the step, 0.674
+   sign 11: a further motion keeps it: yes | (s - n) n over d: 1.001, 1 if one family is alone; leaning +0.023, 0 if so | the motion gives the bending on which the step borders back +1.000 times, the other -0.998 times | sizes in the table: the one family 0.336, the two others 0.572 and, with the step, 0.588
+exit 0
+LLFLLFLF reads the same backwards: yes | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 4; the signs go 01 to 11, 10 to 10, 11 to 01
+   the further motion that keeps the hand: twice done it is nothing; points that it leaves in their place: 0
+   the further motion that turns space over: twice done it is the swap; points that it leaves in their place: 2; there it turns by [-90, 90, 180] degrees, trace 0; there it turns by [-90, 90, 180] degrees, trace 0
+   sign 10: a further motion keeps it: yes | (s - n) n over d: 1.001, 1 if one family is alone; leaning +0.031, 0 if so | the motion gives the bending on which the step borders back +1.000 times, the other -0.999 times | sizes in the table: the one family 0.212, the two others 0.288 and, with the step, 0.765
+exit 0
+FLFLFLLL reads the same backwards: yes | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 4; the signs go 01 to 01, 10 to 10, 11 to 11
+   the further motion that keeps the hand: twice done it is nothing; points that it leaves in their place: 0
+   the further motion that turns space over: twice done it is the swap; points that it leaves in their place: 2; there it turns by [-90, 90, 180] degrees, trace 0; there it turns by [-90, 90, 180] degrees, trace 0
+   sign 10: a further motion keeps it: yes | (s - n) n over d: 1.001, 1 if one family is alone; leaning +0.030, 0 if so | the motion gives the bending on which the step borders back +0.998 times, the other -0.998 times | sizes in the table: the one family 0.931, the two others 0.513 and, with the step, 0.079
+exit 0
+LLFLFFFF reads the same backwards: no | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 0
+   sign 01: a further motion keeps it: no  | (s - n) n over d: 1.063, 1 if one family is alone; leaning -0.243, 0 if so | sizes in the table: the one family 0.700, the two others 0.094 and, with the step, 0.819
+exit 0
+LLFFLFFF reads the same backwards: no | points of the turn: 2; a motion swaps them, twice done it is nothing: True; points of swap and turn: 2 | motions that take the first kind of points to the second: 0
+   sign 11: a further motion keeps it: no  | (s - n) n over d: 1.987, 1 if one family is alone; leaning +0.705, 0 if so | sizes in the table: the one family 0.606, the two others 0.394 and, with the step, 0.596
+exit 0
