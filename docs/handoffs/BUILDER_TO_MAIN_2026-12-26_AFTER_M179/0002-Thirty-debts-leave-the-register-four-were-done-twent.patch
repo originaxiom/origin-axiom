@@ -1,7 +1,7 @@
-From 8d4acfac04a5e6227d259f159b129b8cdc691530 Mon Sep 17 00:00:00 2001
+From 0a560a4f499ea16d53d20e4962651cb46d8ea657 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:35:50 +0000
-Subject: [PATCH 2/5] Thirty debts leave the register: four were done,
+Date: Sat, 26 Dec 2026 03:45:21 +0000
+Subject: [PATCH 2/7] Thirty debts leave the register: four were done,
  twenty-six are declined (main's M179)
 
 ---
@@ -16,14 +16,18 @@ Subject: [PATCH 2/5] Thirty debts leave the register: four were done,
  frontier/B1858_the_closure_map/EDGES.json     |  49 -
  frontier/B1858_the_closure_map/MAP.md         | 140 ++-
  frontier/B1858_the_closure_map/NODES.json     | 836 ++----------------
+ .../verification/map_source.py                |   2 +-
+ .../test_b1858_the_closure_map.py             |   5 +-
  .../PROGRAMME.json                            | 110 +--
  .../B1861_the_closure_programme/PROGRAMME.md  |  44 +-
+ .../verification/line_or_loop_run.txt         |   6 +-
+ .../verification/read_checks_run.txt          |   4 +-
  .../B1883_where_we_stand/WHERE_WE_STAND.json  |  18 +-
  .../B1883_where_we_stand/WHERE_WE_STAND.md    |   9 +-
  scripts/checks/point_debt.py                  |   2 +-
  scripts/checks/spent_stamps.py                |   2 +-
  tests/test_point_debt_gate.py                 |  10 +
- 18 files changed, 285 insertions(+), 1179 deletions(-)
+ 22 files changed, 294 insertions(+), 1187 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
 index 4b77b7044..0fc1339dc 100644
@@ -2203,6 +2207,42 @@ index 67e37e4db..723baedb9 100644
 -  "weave_or_thread": "n/a"
   }
  ]
+diff --git a/frontier/B1858_the_closure_map/verification/map_source.py b/frontier/B1858_the_closure_map/verification/map_source.py
+index 7d0c7e339..5c75071b7 100644
+--- a/frontier/B1858_the_closure_map/verification/map_source.py
++++ b/frontier/B1858_the_closure_map/verification/map_source.py
+@@ -513,7 +513,7 @@
+ # The same finding: debts of a later day stood under a heading of an earlier one (main mended it, P-828).  The builder now
+ # refuses a debt that stands under a heading which names a day when the debt's own row is of another day.  One is held by
+ # name: its row is of an earlier day, and the heading says that it was made a debt on the day it names.
+-A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING = {"P-253": "2026-10-22"}
++A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING = {}      # until 2026-12-26 {"P-253": "2026-10-22"}; P-253 is declined (main's M179)
+ 
+ # the framing ledger's rows that bear on a node outright
+ FL_BEARS_ON = {"FL:26": "MC:Z6", "FL:19": "V:0OF19", "FL:14": "V:HELD"}
+diff --git a/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py b/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py
+index 6fbbe5dd6..4a05f2300 100644
+--- a/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py
++++ b/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py
+@@ -17,7 +17,7 @@
+ 
+ def test_every_pin_checks_and_the_map_is_consistent():
+     assert FAILS == [], FAILS[:5]
+-    assert STATS["pins_checked_on_main"] >= 240
++    assert STATS["pins_checked_on_main"] >= 230          # 240 until 2026-12-26, when thirty debts left the register (main's M179) and their nodes and pins with them
+     assert STATS["pins_checked_on_seat_branches"] + STATS["seat_pins_unavailable_in_this_clone"] == 39
+     if STATS["seat_pins_unavailable_in_this_clone"] == 0:
+         assert STATS["pins_checked_on_seat_branches"] == 39
+@@ -161,7 +161,8 @@
+     assert bm.debts_under_a_heading_of_another_day(mended) == []
+     # a debt whose row is not in the register at all is reported with no day
+     assert bm.debts_under_a_heading_of_another_day(small.replace("| P-901 | 2026-11-10 |", "| P-911 | 2026-11-10 |")) [0] == ("P-901", None, "2026-11-10")
+-    # on the live register: the name taken out of the table is refused by the builder
++    # on the live register: the name taken out of the table is refused by the builder. (The table is empty since 2026-12-26: P-253, the one name in it, is
++    # declined. The refusal itself is held by the small register above.)
+     saved = dict(bm.S.A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING)
+     try:
+         bm.S.A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING.clear()
 diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.json b/frontier/B1861_the_closure_programme/PROGRAMME.json
 index 5eb64d7e5..780df94fb 100644
 --- a/frontier/B1861_the_closure_programme/PROGRAMME.json
@@ -2657,6 +2697,42 @@ index 6fe9a662a..c1799b04c 100644
  | WP-0.12 The count as an output, and the map on the desk | 1: P-773 |
  | WP-1.9 The register, the deck and the join between states | 1: P-839 |
  
+diff --git a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+index 6cebf2114..68026637e 100644
+--- a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
++++ b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+@@ -1,5 +1,5 @@
+-the map: 276 nodes, 287 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
+-edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 3, reads 2, requires 41, same-as 2
++the map: 246 nodes, 279 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
++edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 2, reads 2, requires 40, same-as 2
+   of a determining kind (answers, follows-from, candidate-for): 1
+ every edge of a determining kind on the map (8):
+   E:J5      (missing-join, layer 8) --candidate-for--> W:T       (theorem, layer 3)
+@@ -13,6 +13,6 @@
+ BACK-EDGES (a result downstream that fixes, answers or selects an input upstream): 0
+   the one determining edge into an input, G:SE2 --answers--> G:FK2, has an input as its source too (choice, layer 2 before layer 3): one choice under two names, not a result returning
+ control (can fail): with one planted edge 'W:T answers G:SE2' the count is 1
+-results that require an input or are proved under one, by the input's layer: layer 1: 11, layer 2: 4, layer 3: 5, layer 4: 7, layer 5: 18, layer 6: 5, layer 7: 4
++results that require an input or are proved under one, by the input's layer: layer 1: 11, layer 2: 4, layer 3: 5, layer 4: 7, layer 5: 17, layer 6: 5, layer 7: 4
+ so on main's map the statement holds as stated: every edge into an input is a dependence on it, and no result returns to fix one.
+ what the map cannot show: a relation the record holds in prose and the map does not carry as an edge. One is named by the advisor seat (the line must extend over the history); part 2, section C, checks it in integers.
+diff --git a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+index eb0e8035f..c658d769e 100644
+--- a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
++++ b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+@@ -1,4 +1,4 @@
+-1. debts on the map: 81; joined to a node by an edge: 14; joined to nothing: 67 (the read, one debt earlier: 79, 17, 62)
++1. debts on the map: 51; joined to a node by an edge: 7; joined to nothing: 44 (the read, one debt earlier: 79, 17, 62)
+ 2. packages the comparison does not wait on: [], holding 0 findings (the read, before the repair: six packages, 31 findings)
+    findings that bear on the repository as a whole: 34; every one is in a package upstream of the sealed card: True
+    the sealed card now waits on the suite and on the comparison's own instruments: True
+@@ -8,4 +8,4 @@
+ 5. the budget: 39 choices, 47 items by kind {'axiom': 9, 'identification': 7, 'bit': 9, 'discrete': 16, 'real': 5, 'ansatz': 1}; the charge premise at level five is typed {'bit': 1, 'discrete': 1}
+    routes: {'UNTOUCHED': 11, 'FORCING ARGUED': 2, 'PRESSED': 3, 'ONE CLAUSE SHORT': 3, 'BACK-EDGE NAMED': 6, 'ADMITTED': 4, 'DICTIONARY': 6, 'KEPT': 3, 'RIGID': 1}; an exit with no objection on the page: 9 (the read: 8, of which 5 are back-edges named and not built)
+ 6. the script the foundation cites for the live price exits 1: - VERDICT: the live figure '4 + 10 = 14' is not stated in the verdict doc; files under tests, scripts or the workflow that run it: 0
+-7. still not joined to the map, and registered: 67 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
++7. still not joined to the map, and registered: 44 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 index 52a35ae23..72001079b 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json

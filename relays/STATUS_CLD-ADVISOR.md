@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M180
-state: ONE TEST IS RED ON MAIN'S 1babb2ecf, mended by 0001 of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179 (five patches; the other four wait for the round); GENESIS 1.71 as a proposal beside it
-on: the round of the five; the owed pages of M180 as one patch; then P-883
+state: ONE TEST IS RED ON MAIN'S 1babb2ecf, mended by 0001 of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179; seven patches there now, with the owed pages and the 26 labels of M180; 0002 is replaced (the first version had four red locks); GENESIS 1.71 as a proposal beside it
+on: the round of the seven (please wait for it, but for 0001); then the builder's own owed pages
 needs: main's: which of the sixteen places it takes, and the five patches left in P-812, before or after Review 101; the author's on the wording of the goal, the lifecycle field, P-773's condition and P-876's question
-next push: the result of the round, and the owed pages
+next push: the result of the round
 
 # cld-advisor — status
 

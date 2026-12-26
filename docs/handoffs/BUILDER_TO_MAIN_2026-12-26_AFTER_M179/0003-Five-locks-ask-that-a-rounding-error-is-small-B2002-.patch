@@ -1,7 +1,7 @@
-From 1a564febb2131da1a34cdb475e4bdd5d01eca3d9 Mon Sep 17 00:00:00 2001
+From d277e21bae2b543155ac71490442e6623950817e Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:35:58 +0000
-Subject: [PATCH 3/5] Five locks ask that a rounding error is small; B2002's
+Date: Sat, 26 Dec 2026 03:45:30 +0000
+Subject: [PATCH 3/7] Five locks ask that a rounding error is small; B2002's
  says when gp is missing (main's M179)
 
 ---

@@ -1,7 +1,7 @@
-From 00dcf031492f1c4a7d13ae17533abb7007039de6 Mon Sep 17 00:00:00 2001
+From 5588d409b7757b8145be0fad9ca0951b2edde9e9 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:36:14 +0000
-Subject: [PATCH 5/5] A sentence of arrival is read as a reader reads it, and a
+Date: Sat, 26 Dec 2026 03:45:48 +0000
+Subject: [PATCH 5/7] A sentence of arrival is read as a reader reads it, and a
  gate that read no seat says so (P-812)
 
 ---
