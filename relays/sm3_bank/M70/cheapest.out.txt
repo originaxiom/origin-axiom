@@ -1,0 +1,72 @@
+1. heaps: {'5': 1, '4+1': 3, '3+2': 3, '3+1+1': 3, '2+2+1': 3, '2+1+1+1': 1} in all 14 ; struck for an odd number of minuses: 42
+six kinds, fourteen ways: True
+   5          force and matter by class (even; a; b; a and b): [(24, 32), (24, 32), (24, 32), (24, 32)]
+   4+1        force and matter by class (even; a; b; a and b): [(24, 32), (24, 32), (8, 0), (8, 0)]
+   3+2        force and matter by class (even; a; b; a and b): [(24, 32), (24, 32), (0, 0), (0, 0)]
+   3+1+1      force and matter by class (even; a; b; a and b): [(24, 32), (0, 0), (8, 0), (8, 0)]
+   2+2+1      force and matter by class (even; a; b; a and b): [(24, 32), (0, 0), (0, 0), (8, 0)]
+   2+1+1+1    force and matter by class (even; a; b; a and b): [(24, 32), (0, 0), (0, 0), (0, 0)]
+matter is all or nothing, the force 24, 8 or nothing: True
+2. Omega (more than nothing pulls), so the greatest is the cheapest
+LFFFFF       signs kept: ab
+     ways with a minus (record a and b): one force wave +678.01 (give or take 0.20), one product of matter +334.40; whole there +5571 give or take 56
+     beside the cheapest: 5 0, 4+1 -147, 3+2 -5571; the cheapest: 5, Omega 5860 (give or take 113)
+LLLFLFLF     signs kept: b
+     ways with a minus (record b and ab): one force wave +30411.55 (give or take 0.28), one product of matter +63932.41; whole there -1315960 give or take 73
+     beside the cheapest: 4+1 0, 3+2 -243292, 5 -1559252; the cheapest: 4+1, Omega 245825 (give or take 146)
+LFLFFFF      signs kept: b, a, ab
+     ways with a minus (record a): one force wave +26.92 (give or take 0.34), one product of matter -7.81; whole there +896 give or take 84
+     ways with a minus (record b): one force wave +96.53 (give or take 0.34), one product of matter +12.97; whole there +1902 give or take 84
+     ways with a minus (record ab): one force wave +99.70 (give or take 0.34), one product of matter +12.97; whole there +1978 give or take 84
+     beside the cheapest: 5 0, 4+1 -1810, 3+2 -2798, 3+1+1 -3206, 2+2+1 -3978, 2+1+1+1 -4775; the cheapest: 5, Omega 4829 (give or take 337)
+LFLFLF       signs kept: b
+     ways with a minus (record b and ab): one force wave +113.41 (give or take 0.16), one product of matter -41.74; whole there +4057 give or take 43
+     beside the cheapest: 5 0, 4+1 -3150, 3+2 -4057; the cheapest: 5, Omega 4279 (give or take 85)
+LFLFLFFF     signs kept: a
+     ways with a minus (record a and ab): one force wave +27.31 (give or take 0.49), one product of matter -10.26; whole there +984 give or take 116
+     beside the cheapest: 5 0, 4+1 -765, 3+2 -984; the cheapest: 5, Omega 3476 (give or take 232)
+LFFLFFFL     signs kept: ab
+     ways with a minus (record a and b): one force wave +11389.43 (give or take 0.35), one product of matter +21080.76; whole there -401238 give or take 89
+     beside the cheapest: 4+1 0, 3+2 -91115, 5 -492353; the cheapest: 4+1, Omega 91787 (give or take 179)
+LLFLFFFF     signs kept: a
+     ways with a minus (record a and ab): one force wave +90.26 (give or take 0.44), one product of matter -6.03; whole there +2359 give or take 105
+     beside the cheapest: 5 0, 4+1 -1637, 3+2 -2359; the cheapest: 5, Omega -51911 (give or take 211)
+LLFLLFLF     signs kept: ab
+     ways with a minus (record a and b): one force wave +1764.26 (give or take 0.28), one product of matter +1513.53; whole there -6091 give or take 77
+     beside the cheapest: 4+1 0, 3+2 -14114, 5 -20205; the cheapest: 4+1, Omega 14363 (give or take 154)
+LFFFFFFF     signs kept: b
+     ways with a minus (record b and ab): one force wave +237.83 (give or take 0.50), one product of matter +160.40; whole there +575 give or take 127
+     beside the cheapest: 4+1 0, 5 -1327, 3+2 -1903; the cheapest: 4+1, Omega 2744 (give or take 253)
+LLFLLFLLF    signs kept: b, a, ab
+     ways with a minus (record a): one force wave +287.43 (give or take 0.39), one product of matter +175.21; whole there +1292 give or take 95
+     ways with a minus (record b): one force wave +287.39 (give or take 0.39), one product of matter +175.21; whole there +1291 give or take 95
+     ways with a minus (record ab): one force wave +287.43 (give or take 0.39), one product of matter +175.21; whole there +1292 give or take 95
+     beside the cheapest: 4+1 0, 3+1+1 -1291, 5 -2016, 2+2+1 -3591, 3+2 -4599, 2+1+1+1 -5890; the cheapest: 4+1, Omega 5903 (give or take 380)
+LLLLFFLFFF   signs kept: b
+     ways with a minus (record b and ab): one force wave +569533.38 (give or take 0.44), one product of matter +1843947.11; whole there -45337506 give or take 103
+     beside the cheapest: 4+1 0, 3+2 -4556267, 5 -49893773; the cheapest: 4+1, Omega 4592838 (give or take 207)
+LLLLFFFLFF   signs kept: ab
+     ways with a minus (record a and b): one force wave +569543.45 (give or take 0.40), one product of matter +1843947.11; whole there -45337265 give or take 103
+     beside the cheapest: 4+1 0, 3+2 -4556348, 5 -49893612; the cheapest: 4+1, Omega 4592724 (give or take 205)
+LLLLFLLFLLF  signs kept: b, a, ab
+     ways with a minus (record a): one force wave +170.14 (give or take 0.51), one product of matter +80.76; whole there +1499 give or take 114
+     ways with a minus (record b): one force wave +46479.59 (give or take 0.51), one product of matter +123701.90; whole there -2842951 give or take 114
+     ways with a minus (record ab): one force wave +167.17 (give or take 0.51), one product of matter +80.76; whole there +1428 give or take 114
+     beside the cheapest: 4+1 0, 3+1+1 -1475, 2+2+1 -2836, 3+2 -373174, 2+1+1+1 -374673, 5 -3214697; the cheapest: 4+1, Omega 381822 (give or take 455)
+the force pulls on the ways with a minus, in every class of every history: True; least 26.92
+so 4 + 1 is cheaper than 3 + 2 on every one: True
+three and two is never the cheapest: True
+one history in 4 spellings: the same Omega: True; [671.6 671.5 671.5 671.5]
+3. What would let 3 + 2 win (histories with one sign; the parts of the ways with a minus)
+   LFFFFF       force 678.0, matter 334.4, scalar even 270.8, odd 260.6, own spin alone 794.6; fields of the force's kind that are matter: 2.03 with a direction, 0.85 without; plain scalar fives: no number will do
+   LLLFLFLF     force 30411.5, matter 63932.4, scalar even 8691.6, odd 8677.8, own spin alone 43412.7; fields of the force's kind that are matter: 0.48 with a direction, 0.70 without; plain scalar fives: more than 3.5 and fewer than 18.9
+   LFLFLF       force 113.4, matter -41.7, scalar even 62.4, odd 54.0, own spin alone 86.1; fields of the force's kind that are matter: never with a direction, 1.32 without; plain scalar fives: no number will do
+   LFLFLFFF     force 27.3, matter -10.3, scalar even 13.8, odd 11.8, own spin alone 23.8; fields of the force's kind that are matter: never with a direction, 1.15 without; plain scalar fives: no number will do
+   LFFLFFFL     force 11389.4, matter 21080.8, scalar even 3394.2, odd 3389.5, own spin alone 15981.6; fields of the force's kind that are matter: 0.54 with a direction, 0.71 without; plain scalar fives: more than 3.4 and fewer than 14.8
+   LLFLFFFF     force 90.3, matter -6.0, scalar even 40.6, odd 34.9, own spin alone 88.7; fields of the force's kind that are matter: never with a direction, 1.02 without; plain scalar fives: no number will do
+   LLFLLFLF     force 1764.3, matter 1513.5, scalar even 635.6, odd 629.2, own spin alone 2245.0; fields of the force's kind that are matter: 1.17 with a direction, 0.79 without; plain scalar fives: no number will do
+   LFFFFFFF     force 237.8, matter 160.4, scalar even 88.5, odd 86.9, own spin alone 296.1; fields of the force's kind that are matter: 1.48 with a direction, 0.80 without; plain scalar fives: no number will do
+   LLLLFFLFFF   force 569533.4, matter 1843947.1, scalar even 137484.4, odd 137479.8, own spin alone 864089.2; fields of the force's kind that are matter: 0.31 with a direction, 0.66 without; plain scalar fives: more than 4.1 and fewer than 41.2
+   LLLLFFFLFF   force 569543.4, matter 1843947.1, scalar even 137487.8, odd 137476.5, own spin alone 864089.2; fields of the force's kind that are matter: 0.31 with a direction, 0.66 without; plain scalar fives: more than 4.1 and fewer than 41.2
+the cheapest: {'LFFFFF': '5', 'LLLFLFLF': '4+1', 'LFLFFFF': '5', 'LFLFLF': '5', 'LFLFLFFF': '5', 'LFFLFFFL': '4+1', 'LLFLFFFF': '5', 'LLFLLFLF': '4+1', 'LFFFFFFF': '4+1', 'LLFLLFLLF': '4+1', 'LLLLFFLFFF': '4+1', 'LLLLFFFLFF': '4+1', 'LLLLFLLFLLF': '4+1'}
+ALL: True
