@@ -1,0 +1,18 @@
+1. the first power of the charges that does not add up to nothing, all products, the odd ones counted against: {3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8}
+it is the number of letters: True
+2. letters: numbers of further dimensions, matter all products and its own opposite: {3: [], 4: [2], 5: [4], 6: [6], 7: [4, 8], 8: [2, 10]}
+as B2116 has it: 4: 2, 5: 4, 6: 6, 7: 4 and 8, 8: 2 and 10: True
+the greatest is twice the letters less six, for every number of letters: True
+   the products of an even number of letters: {3: [], 4: [4, 8, 12], 5: [4], 6: [4, 8, 12], 7: [4, 8], 8: [4, 8, 12]}
+there it is the greatest too, for an odd number of letters: True
+3. if a real spinor of one hand is asked for in D - 1 and 2N + 1 directions: {3: [], 4: [2], 5: [4], 6: [6], 7: [8], 8: [2, 10], 9: [4, 12]}
+the same three, and seven letters with eight dimensions besides: True
+in all of them the two kinds of directions differ by eight: True
+4. 4 letters: partings by one sign [(2, 2)]
+4. 5 letters: partings by one sign [(3, 2), (4, 1)]
+4. 6 letters: partings by one sign [(4, 2)]
+four and six have one, five has two: True
+   4 and 2: one hand 1+6+1; the opposites of these are products of [4, 2, 0] letters; states 8 and 8
+   5 and 4: one hand 1+10+5; the opposites of these are products of [5, 3, 1] letters; states 16 and 16
+   6 and 6: one hand 1+15+15+1; the opposites of these are products of [6, 4, 2, 0] letters; states 32 and 32
+ALL: True
