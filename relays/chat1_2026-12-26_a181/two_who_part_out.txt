@@ -1,0 +1,21 @@
+1. share of the opposite pair = tr(g^-1 h)/2, any g, h of determinant 1
+   worst error, with a shared past, a shared future, and the two exchanged: 2.4e-13
+2. the 24 turns.  h acts on the common point by the matrix U with U a U^-1 = h(a), U b U^-1 = h(b)
+   turns reached: 24
+   chance 1.0: 1 turns, trace of the turn 3, shortest words ['']
+   chance 0.5: 6 turns, trace of the turn 1, shortest words ['l', 'r', 'lll', 'llp']
+   chance 0.25: 8 turns, trace of the turn 0, shortest words ['lr', 'lp', 'rl', 'rp']
+   chance 0.0: 9 turns, trace of the turn -1, shortest words ['p', 'll', 'rr', 'llr']
+   mean over the 24: 0.25
+3. nothing is lost: for each question to the one, one to the other that is always answered the opposite way
+   turns where this fails: 0
+4. each adds l or r as it likes, n times: the chance to be still opposite, exact
+   ['1', '5/8', '13/32', '41/128', '149/512', '545/2048', '2125/8192', '8345/32768', '33029/131072', '131729/524288', '525373/2097152', '2099465/8388608', '8393717/33554432']
+   above 1/4, each over the one before: ['1/2', '5/12', '9/20', '7/12', '11/28', '7/12', '153/308', '29/68', '73/116', '1085/2628', '2313/4340', '1703/3084']
+   numbers of M: {1/2: 1, 1/4 - sqrt(7)*I/4: 1, 1/4 + sqrt(7)*I/4: 1}
+6. three, four, five parts: the numbers of the pairs
+   3 parts: rank of the table of pairs [np.int64(3)]
+   4 parts: rank of the table of pairs [np.int64(4)]
+   5 parts: rank of the table of pairs [np.int64(4)]
+   6 parts: rank of the table of pairs [np.int64(4)]
+   mirror (g -> its inverse): pairs kept True; three parts the same up to a common change: True; four parts: trace of the three in order (0.926681+1.5858j) and mirrored (-2.618643+0.494042j)
