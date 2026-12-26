@@ -53,6 +53,15 @@ It is finite, and the shortest length is not in it. *For the strengths* all that
 
 I had said N would be below five. On two histories it is -12 and -17. On the way I had a fit that let half waves in, a motion counted twice, and ways that run inside a wall of the cell; the first moved N by 1, and the whole numbers found the two others.
 
-## 6. Put in, and not checked
+## 6. Where the sums lie, for whoever needs them (added 17:50 UTC)
+
+**The closed ways themselves** are in `closed_ways/`, one file for each of the eight histories, up to the length 4: how long a way is, how much it turns and to which hand, whether it turns space over, what it leaves on the two records, and how many there are. Longer ones in some seconds: `python3 closed_ways.py 5.5 FFFFFL`. *Nothing of this page is in them: no sign has been chosen, and no field.* So any sum over ways round can be made from them. For the counts used here, with a sign on the records, h = exp(-l l/(4 t)) over the root of 4 pi t, V the volume, and "many" the last column:
+
+- *without a turn,* n directions: the sum of sign x many x l x h x (1, or 2 cos(n turning) for n = 1, 2) over 2 (cosh l - cos turning); and at the place V/(4 pi t)^(3/2) for n = 0, else V/pi x (n n + 1/(2 t)) over the root of 4 pi t. This is the sum of exp(-t v v) over the tones with that n (WHAT_AN_EVEN_HISTORY_CANNOT_TELL_APART.md has what a field weighs on each).
+- *with the turn,* only n = 0 hears it: sign x many x l x h over 2 sinh l, and the two points.
+
+`python3 closed_ways.py --use closed_ways/FFFFFL.txt` makes them again from the file alone. A field with half a spin more needs one sign besides for each way, and that is not in the files.
+
+## 7. Put in, and not checked
 
 Force, matter with an own spin and a direction, and one letter with a direction whose doublet weighs nothing there: no other field. The history is evenly curved. First order in the strength. That a sign heard only on ways round gives finite answers is known, for a sign on a ring (Hosotani, 1983) and for the strengths on curved spaces (Friedmann and Witten, 2002), both from memory; there the two kinds of heavy waves cancel to a number that needs no lengths, and here they do not. I have not searched whether somebody has these eight.

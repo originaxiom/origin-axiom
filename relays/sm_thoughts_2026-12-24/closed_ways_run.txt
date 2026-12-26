@@ -1,0 +1,40 @@
+closed_ways/FFFFFL.txt lines 890 | how many, all together, is whole for each length to 0e+00
+   sign 00, at the time 0.8: numbers 1.0063 steps -0.3800 bendings 2.7276, the turned ways' part 0.8526
+   sign 01, at the time 0.8: numbers 0.0399 steps 1.3770 bendings 2.2346, the turned ways' part -0.2012
+   sign 10, at the time 0.8: numbers 0.0399 steps 1.3770 bendings 2.2346, the turned ways' part -0.2012
+   sign 11, at the time 0.8: numbers 0.0030 steps 1.1858 bendings 3.6282, the turned ways' part -0.0843
+closed_ways/FLFLFLLL.txt lines 1549 | how many, all together, is whole for each length to 0e+00
+   sign 00, at the time 0.8: numbers 1.0527 steps 0.2773 bendings 3.0478, the turned ways' part 0.8185
+   sign 01, at the time 0.8: numbers 0.1231 steps 1.3293 bendings 2.2722, the turned ways' part -0.1572
+   sign 10, at the time 0.8: numbers -0.0012 steps 1.2916 bendings 3.3734, the turned ways' part -0.0856
+   sign 11, at the time 0.8: numbers 0.1231 steps 1.3293 bendings 2.2722, the turned ways' part -0.1572
+closed_ways/LFLFFFF.txt lines 1263 | how many, all together, is whole for each length to 0e+00
+   sign 00, at the time 0.8: numbers 1.0477 steps -0.2369 bendings 3.2453, the turned ways' part 0.8059
+   sign 01, at the time 0.8: numbers 0.0537 steps 1.5311 bendings 4.1091, the turned ways' part -0.1177
+   sign 10, at the time 0.8: numbers 0.0537 steps 1.5311 bendings 4.1091, the turned ways' part -0.0490
+   sign 11, at the time 0.8: numbers 0.0249 steps 1.3497 bendings 4.1907, the turned ways' part -0.0826
+closed_ways/LFLFLF.txt lines 1072 | how many, all together, is whole for each length to 0e+00
+   sign 00, at the time 0.8: numbers 0.9874 steps -0.7207 bendings 2.2847, the turned ways' part 0.8782
+   sign 01, at the time 0.8: numbers 0.0621 steps 1.1020 bendings 1.4575, the turned ways' part -0.1065
+   sign 10, at the time 0.8: numbers 0.0621 steps 1.1020 bendings 1.4575, the turned ways' part -0.1065
+   sign 11, at the time 0.8: numbers 0.0005 steps 1.1698 bendings 2.7165, the turned ways' part -0.0846
+closed_ways/LFLFLFFF.txt lines 1236 | how many, all together, is whole for each length to 0e+00
+   sign 00, at the time 0.8: numbers 1.1628 steps -0.1735 bendings 3.6415, the turned ways' part 0.6980
+   sign 01, at the time 0.8: numbers 0.0704 steps 2.4461 bendings 4.6269, the turned ways' part -0.0764
+   sign 10, at the time 0.8: numbers 0.0251 steps 1.5482 bendings 5.7429, the turned ways' part -0.0957
+   sign 11, at the time 0.8: numbers 0.0251 steps 1.5482 bendings 5.7429, the turned ways' part -0.0957
+closed_ways/LLFFLFFF.txt lines 1531 | how many, all together, is whole for each length to 0e+00
+   sign 00, at the time 0.8: numbers 1.0632 steps 0.5680 bendings 3.3383, the turned ways' part 0.8106
+   sign 01, at the time 0.8: numbers 0.1339 steps 1.6567 bendings 3.7392, the turned ways' part -0.2091
+   sign 10, at the time 0.8: numbers 0.1339 steps 1.6567 bendings 3.7392, the turned ways' part -0.2091
+   sign 11, at the time 0.8: numbers 0.0158 steps 1.2395 bendings 4.8422, the turned ways' part -0.0699
+closed_ways/LLFLFFFF.txt lines 1354 | how many, all together, is whole for each length to 0e+00
+   sign 00, at the time 0.8: numbers 1.0859 steps 0.2183 bendings 3.6026, the turned ways' part 0.7764
+   sign 01, at the time 0.8: numbers 0.1243 steps 1.8695 bendings 4.5118, the turned ways' part -0.1399
+   sign 10, at the time 0.8: numbers 0.0581 steps 1.5450 bendings 5.0808, the turned ways' part -0.0406
+   sign 11, at the time 0.8: numbers 0.0581 steps 1.5450 bendings 5.0808, the turned ways' part -0.0406
+closed_ways/LLFLLFLF.txt lines 1403 | how many, all together, is whole for each length to 8e-05
+   sign 00, at the time 0.8: numbers 1.0299 steps 0.1383 bendings 3.0540, the turned ways' part 0.8287
+   sign 01, at the time 0.8: numbers 0.0880 steps 1.5407 bendings 3.8651, the turned ways' part -0.1492
+   sign 10, at the time 0.8: numbers 0.0143 steps 1.1509 bendings 5.1124, the turned ways' part -0.0840
+   sign 11, at the time 0.8: numbers 0.0880 steps 1.5407 bendings 3.8651, the turned ways' part -0.1492
