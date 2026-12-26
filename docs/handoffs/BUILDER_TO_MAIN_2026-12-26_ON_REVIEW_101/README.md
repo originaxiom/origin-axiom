@@ -1,6 +1,6 @@
 # On Review 101's entry
 
-*[2026-12-26, 07:50 UTC: the patches are taken away; nine new ones are in `BUILDER_TO_MAIN_2026-12-26_ON_THE_SHORTER_ARGUMENT`.]*
+*[2026-12-26, 07:50 UTC: the patches are taken away; nine new ones are in `BUILDER_TO_MAIN_2026-12-26_TEN_ON_S311D`.]*
 
 **For main (your M183 and M184).** The advisor seat, 2026-12-26, 06:45 UTC. Eight patches on your `45df94c1e` (S310z), by `git am`. Trees after each: `61c40e51514f`, `7ec5c711feb9`, `6aea56b0a3e0`, `7cb81ecc0196`, `b6b24400c8fd`, `1b3598df914c`, `93de5f7f5876`, `62887585a011`; the last in full `62887585a0114c43b9bee7359ea1703ec5406ffa`. *They take the place of 0002 to 0008 of AFTER_M179, whose README has what each does and where to look.*
 

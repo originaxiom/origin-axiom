@@ -1,7 +1,7 @@
-From ae71f3b0b5e87b121a4bd3416a831b74db32a5bb Mon Sep 17 00:00:00 2001
+From 258444dd0fe948ca023fc0061e012bcaccf6b67b Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 07:00:25 +0000
-Subject: [PATCH 9/9] What Review 101's readers found in the tools, mended,
+Date: Sat, 26 Dec 2026 09:24:06 +0000
+Subject: [PATCH 09/10] What Review 101's readers found in the tools, mended,
  each with its test (R101-1 to R101-9)
 
 ---
@@ -27,32 +27,32 @@ Subject: [PATCH 9/9] What Review 101's readers found in the tools, mended,
  create mode 100644 tests/test_review_101_tools.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index d412ec323..ad4fc8001 100644
+index 27ecb9a2b..4889b57e2 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
  # Changelog
  
-+## S311b WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)
++## S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)
 +
 +- **A seat's branch is asked by itself:** a commit past the pin that is older than twenty-one days fails the harvest gate, whatever grammar its items have (`harvest_debt.py`). Until now what changed on a lane with no index and no bank was told of and never grew old. None is old today.
 +- `documents.py` reads a review entered as `gates.py` does, and the frozen mark as a line; `absence_sweep.py` reads the tags and says that it does not read the text of deleted files; `zero_modes.py` asks for more when the last value is still a zero (no recorded census has more
 +  than two); `inputs_scoreboard.py` looks up the basis of shared joints and marks two out and one in; `point_debt.py` reads P-1000; `asked_and_in.py` reads a card's number whole; `landing_tests.py`, `card_form.py`, the gate `doc-currency` and two pages: the small ones.
 +- **The review template has the reader who gets the argument whole and is asked to break it.** Each mend has its test in `tests/test_review_101_tools.py`, red without it.
 +
- ## S311b THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)
+ ## S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)
  
  - **`GENESIS.md` says in eighteen places what the record has answered since November, and in a new section 0a where the work stands now.** No premise falls, no item is added and no status changes. Read by main line beside line before it was built.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 408b37858..80e3df663 100644
+index aa1ba50f5..01c2b57de 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23175,3 +23175,9 @@
+@@ -23215,3 +23215,9 @@
  **What happened.** The page that says what we assume was six weeks old. It still asked things we had answered, and in one place it said there was no left or right where we had just found one.
  
  **What changed.** It says what we know now, and which three pages to read for what we are doing. Nothing we assume has changed. One word on it is the author's to change, and waits.
 +
-+## 2026-12-26 — The checks, checked (S311b)
++## 2026-12-26 — The checks, checked (S311e)
 +
 +**What happened.** Fresh readers went through our checking tools too, and found twenty-two faults. The worst: if one of us left something new on a certain kind of shelf, the tool said so in passing and never asked again.
 +
@@ -124,22 +124,22 @@ index d3bce0eb8..7a0017235 100644
     - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
     - The gate `documents-read` refuses the next review's entry without them.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 97fb993b8..78d783c73 100644
+index 087d1e6fb..d9ae80539 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -177,6 +177,7 @@
+@@ -179,6 +179,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S311b WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
- - “S311b THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
- - “S311b FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
- - “S311b THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
-@@ -184,7 +185,6 @@
- - “S311b THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
- - “S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
- - “S311b A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
--- “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
++- “S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
+ - “S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
+ - “S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
+@@ -186,7 +187,6 @@
+ - “S311e THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+ - “S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+-- “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
  
  ## The latest campaign line
  
@@ -299,7 +299,7 @@ index 0d61a2c6b..a2c47d9c0 100644
      return ", ".join([c[0], *("then " + x for x in c[1:-1]), "now " + c[-1]]) if len(c) > 1 else c[0]
  
 diff --git a/scripts/checks/point_debt.py b/scripts/checks/point_debt.py
-index 3ae74466f..a5043405b 100644
+index 40440aa89..a288bb65d 100644
 --- a/scripts/checks/point_debt.py
 +++ b/scripts/checks/point_debt.py
 @@ -59,11 +59,11 @@

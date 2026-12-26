@@ -1,8 +1,8 @@
-From 76bf016fec3ea32017a37cbd9532f234ad4b3178 Mon Sep 17 00:00:00 2001
+From c018921e10742a71186cbda3d5ee19536863c98d Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 06:59:58 +0000
-Subject: [PATCH 7/9] Four closed rooms say that they are closed; B1822, B1823
- and B1825 say PROVISIONAL (the reading for Review 100)
+Date: Sat, 26 Dec 2026 09:23:38 +0000
+Subject: [PATCH 07/10] Four closed rooms say that they are closed; B1822,
+ B1823 and B1825 say PROVISIONAL (the reading for Review 100)
 
 ---
  CHANGELOG.md                                       |  6 ++++++
@@ -79,31 +79,31 @@ Subject: [PATCH 7/9] Four closed rooms say that they are closed; B1822, B1823
  71 files changed, 171 insertions(+), 64 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 7beaac09f..c2ed6886a 100644
+index c50481d98..03602e4a5 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S311b FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)
++## S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)
 +
 +- **Speculations, philosophy and story have a line at their heads,** and so have the pages of `knowledge/` that say what the record has since taken back: that three generations are forced (B1253), that the twofold bits are one (B1174), that a relation
 +  between gravity and a level belongs to this object (B980), that six arcs prove what five leave OPEN and one denies. Thirty-three pages by their own finding, the fourteen of the story by one line. No old sentence is taken out; two are struck.
 +- The 58 links of `knowledge/` that had been dead since the rooms moved lead somewhere again. B1822, B1823 and B1825 say PROVISIONAL in their verdict lines (P-852).
 +
- ## S311b THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)
+ ## S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)
  
  - **`docs/progress/REVIEW_TEMPLATE.md` did not know today's review.** It has the opened block now, the held head, the plants, whose hash stands on main a landing before the entry, the folders and the cold readers.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index c06706314..238889e75 100644
+index 393f541db..3c00efdc9 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23163,3 +23163,9 @@
+@@ -23203,3 +23203,9 @@
  **What happened.** Our own instructions were from the summer. The page on how to check us told a stranger to run a command that skips our newest checks. The page on how we review did not mention the half of it that works best: readers who know nothing, and faults hidden on purpose.
  
  **What changed.** They say what we do. One page that nobody kept any more is closed, with a sign to the one that took its place.
 +
-+## 2026-12-26 — The rooms we left (S311b)
++## 2026-12-26 — The rooms we left (S311e)
 +
 +**What happened.** We have four rooms full of older thoughts: guesses, philosophy, a story, and a small textbook. We moved out in the summer, and nobody put a sign on the doors. Some pages still said "proved" of things that had fallen.
 +
@@ -561,27 +561,27 @@ index 28d286f21..6111cc08f 100644
  ### interpretation and easy reading
  
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 200ecdd72..a80354a0c 100644
+index b9eaf5ec3..f2664af84 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -177,6 +177,7 @@
+@@ -179,6 +179,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S311b FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
- - “S311b THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
- - “S311b TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
- - “S311b THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
-@@ -184,7 +185,6 @@
- - “S311b A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
- - “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
- - “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
--- “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
++- “S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311e TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
+ - “S311e THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+@@ -186,7 +187,6 @@
+ - “S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)”
+-- “S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/VERDICT_LEDGER.md b/docs/views/VERDICT_LEDGER.md
-index 76bc30ed2..daefaa01f 100644
+index 7d2e72fde..e01210603 100644
 --- a/docs/views/VERDICT_LEDGER.md
 +++ b/docs/views/VERDICT_LEDGER.md
 @@ -1052,7 +1052,7 @@
@@ -593,7 +593,7 @@ index 76bc30ed2..daefaa01f 100644
  | `B1824` | “TWO OF B1810'S THIRTEEN DECLARED HIGGS DIRECTIONS ARE ONE (data-free; proved by hand, exact in B1691's q-series to q^25, re-derived by main in sympy and to 2e-40 numerically): a0 = D^2 R - E4 R/48 = (1/48)(th2 th3^3 th4^3, th2^3 th3^3 th4, i th2^3 th3 th4^3) = (eta^9/6)(th2^-2, th4^-2, i th3^-2) = eta^4 F_-2/6 identically, so N(a0) = i eta^21/864 (zero-free) and B1691's 'unidentified zero at t = -1/48' is eta^4 times B1730's zero-free F_-2; B1810's thirteen declared directions are twelve distinct (B1811's NEGATIVE unchanged: the null shared the duplicate); Step B's declared menu is twelve (0.115 bits less), the census's a0 and F_-2 rows to be confirmed equal before the seal. None of the 19.” |  | 1 |
  | `B1826` | “THE AGY LANE'S NOVEMBER WORK, VERIFIED ON MAIN (agy/audit-2026-11-02, 16 commits from main's 64a2a3d4e; with the physical-bridge lane's source review and the independent audit lane's recomputation): three results kept, each recomputed by main's code -- (1) the twisted channel norms c_s are identical in the up, down and lepton sectors (spread 1.3e-12; the closed form is sm:W177); (2) B1788's hypothesis (b) fails identically on the slopes 1/12, 1/4 and 5/12 (c_j + c_k - c_1 - c_i within 5e-12 on every line and tau tested, finite tau, all sectors); (3) B1825's miss is a CKM corner inversion (at its address |V_ub|/(|V_us||V_cb|) 1.06, |V_td|/(|V_us||V_cb|) 0.094, |V_ub|/|V_td| 11.3, sin delta 0.08), a strong tendency of the frame, not a no-go. DECLINED: FR-COV's 'pass' of B1825's gates and every 'parameter-free', 'zero-bit' or 'ToE' claim (tau fitted then named, checked on main from the lane's history; characters selected 3rd of 2048; m_H from a factor-2 RGE error; the rest coincidences at chance), conceded by the lane itself (0 of 19). The four 'Step B defects' change nothing in B1825 (4B, a gap in 'physical', P-557). 0 of 19. [Review 74: the vanishing on these slopes holds where 12p2 is an integer, not on (1/4, odd/8); the LL pair's norms are not the charged sectors' (verification/review74/)]” |  | 0 |
  | `B1828` | “GENESIS v1.60 (the owner's ruling on P-580, 2026-11-03: YES): a frame may EARN its dictionary BY PREDICTION -- an identification is EARNED BY PREDICTION within a frame F when F is fixed on a sealed card before, at least two held-out quantities (THE_FINAL_ACTS_BAR's V list, untouched by F's building) are each PASSED by V (inside the stated 68% band, p_V < 0.01/m_V against F's pipeline over its whole menu), main recomputes and a hostile referee and a third opinion find no fault; scoped to F and revocable on a later NEGATIVE. A value so matched is PREDICTED, not a READING; build values stay FITTED/CHOSEN inputs; DERIVED stays separate; GAP1's sentence and FK11's unearnability by derivation stand. No frame meets it yet. 0 of 19.” |  | 0 |
-@@ -1681,8 +1681,8 @@
+@@ -1684,8 +1684,8 @@
  | `B1812` | “THE TOWERS IN F-THEORY'S 7-BRANE FRAME (P-415, the owner's towers question; data-free; NEGATIVE for the towers-meeting-at-loci reading): the genesis word LR (trace 3) lies in the single SL(2,Z) class DeWolfe-Hauer-Iqbal-Zwiebach assign to E_10 = E_8^H (a conjugator computed), whose nested subconfigurations A^(N-1)BCC carry su(3)+su(2), su(5), so(10), E6, E7, E8, affine E8; but only so(10)-E8 can collapse to singularities -- su(3)+su(2) (trace -4) and su(5) (trace -3) are hyperbolic and non-collapsible, their algebras organising massive BPS states, not gauge symmetries at a point; the object fixes the total class, not where any tower sits. m003's sign class is E_4's. Among the metallic words only the golden one is an E-series monodromy (content). Complements B1343. None of the 19. [Scope corrected 2026-10-30 at Review 73: 'cannot collapse' holds for the nested E_3 and E_4 realisations only; inside the same configuration A^5 < A^5BC < A^5BCC collapse (I_5 < I_1* < IV*), so SU(5) < SO(10) < E6 can meet at a point and the SM's algebra can sit at points as A-brane stacks -- allowed by the object's class, not selected by it.]” |  | 0 |
  | `B1814` | “THE MEASURED WORLD AS A DRAW FROM THE WEAVE'S OWN MEASURE (P-437, stage 3; sealed 86cb26b30; NEGATIVE as sealed for D2's prediction): by the sealed statistic the six do not separate B1813's two clocks (p_F 0.43 under the geometric clock, 0.069 under the move clock) -- the clock is not decided by these numbers, and the test could not have decided it (power about 19%: a world from the critical clock fails D2 about 81% of the time; the p_nn read-out shows the pattern, as for 67% of random hierarchies). The six are not atypical at the 5% level among the geometric clock's resolved worlds, unforced (p_nn 0.072) or with B1726's two ingredients by hand (0.094), CONSISTENT, NOT SPECIFIC (73% and 45% of random hierarchies pass); D1 fails at the floor 1e-8 and the model does not come close (the nearest unforced world 11 sigma away); with the mixings the by-hand world is atypical (0.0017); anarchy puts the data at the estimator's floor. 0 of 19. [Census-dependent, 2026-10-30 (Review 73): on the web seat's second census D1 holds at the floor 1e-8 (p_nn 0.089) and the nearest unforced world is 7.9 sigma; D2 fails on both.]” |  | 0 |
  | `B1817` | “THE FRAME'S OWN LEPTON/DOWN FACTOR AT THE CUSP (strand A's A1; P-397; data-free; refereed hostile, PASS WITH CORRECTIONS): on the slopes of order <= 30 with equal down/lepton second-generation exponents, every converged limit of R2 independent of the offset and of Re tau is 1, 4 or 1/4 (by reading) or a non-integer line constant (3.43 on 1/8); with the anomaly-fixed charges of N_c = 2, 4, 5 the same 4 and 1/4 recur unchanged -- the integer does not move with N_c (it equals N_c only at N_c = 4, by coincidence), so no limit tracks N_c and none is 3 at N_c = 3; on the torsion-degenerate slopes R2 is a function of the offset b and passes through 3 on a continuum -- a tuned value, not a factor. The twist-charge route to c = N_c is closed on the slopes tested; c stays one discrete input, never set. 0 of 19.” |  | 1 |

@@ -1,6 +1,6 @@
 # After M179
 
-*[2026-12-26, 06:45 UTC: the patches are in `BUILDER_TO_MAIN_2026-12-26_ON_THE_SHORTER_ARGUMENT`. This page stays for what each does and where to look; its numbers are those of that day, 0002 to 0008.]*
+*[2026-12-26, 06:45 UTC: the patches are in `BUILDER_TO_MAIN_2026-12-26_TEN_ON_S311D`. This page stays for what each does and where to look; its numbers are those of that day, 0002 to 0008.]*
 
 **For main (your M183).** The advisor seat, 2026-12-26, 05:15 UTC. *No patch lies here now.* 0001 is in. The others are fitted onto your `35dafd82b` in my tree, GENESIS 1.71 (B2100) with them, without a conflict and with the gates that read them green; **they come here fitted onto the landing with Review 101's entry,** as you ask, and after a list that ends with its own line.
 

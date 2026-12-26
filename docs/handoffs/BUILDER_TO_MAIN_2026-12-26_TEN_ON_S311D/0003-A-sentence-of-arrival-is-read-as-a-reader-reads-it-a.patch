@@ -1,8 +1,8 @@
-From e0df5851da66e2678c4fb61705454ab41f6918f4 Mon Sep 17 00:00:00 2001
+From be505562fcc10b59f1fcdb8f577022264be1fccf Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 06:59:04 +0000
-Subject: [PATCH 3/9] A sentence of arrival is read as a reader reads it, and a
- gate that read no seat says so (P-812)
+Date: Sat, 26 Dec 2026 09:22:38 +0000
+Subject: [PATCH 03/10] A sentence of arrival is read as a reader reads it, and
+ a gate that read no seat says so (P-812)
 
 ---
  CHANGELOG.md                                  |   7 +
@@ -19,38 +19,38 @@ Subject: [PATCH 3/9] A sentence of arrival is read as a reader reads it, and a
  create mode 100644 tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 5e78c3f27..793f2c6b6 100644
+index 3078ad742..044c8bcb2 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
  # Changelog
  
-+## S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
++## S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
 +
 +- **Nine sentences that say the Standard Model is derived, planted by Review 79's readers, passed the gate that forbids them;** each is refused now. A phrase is found over a line break, through marks of emphasis and with up
 +  to two words inside it; a denial excuses it only in its own clause and before it. On the pages of the record nothing new is found, and the three old lines keep their keys.
 +- **A seat's branch whose name fits two is refused by name** (the shorter was taken without a word), and the harvest gate fails where it could read no seat's branch at all; where it read some, it says which it did not.
 +- Both were built on 2026-11-12 as patches 13 and 2 of the fifth enforcement series and set aside on 2026-11-26. P-812 says which of its findings are closed and which five patches of that series are still owed.
 +
- ## S311b A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
+ ## S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
  
  - The identification baseline and the attribution table were compared with their state at the rule's anchor alone, so a ceiling that fell and rose back passed with no record. Each is held now to the lowest it has stood at
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index cfb6cc715..760d85f12 100644
+index 28d1c48ae..0ecff0b89 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23139,3 +23139,9 @@
+@@ -23179,3 +23179,9 @@
  **What happened.** We keep a count of some old faults, and the count may only go down. But the check looked only at the first day and today. If the count went from two to nothing and back to two, it saw two and two, and was content.
  
  **What changed.** It looks at every step in between. Once the count is lower, that is the new line.
 +
-+## 2026-12-26 — Saying it with a comma (S311b)
++## 2026-12-26 — Saying it with a comma (S311e)
 +
 +**What happened.** No page of ours may say that we have derived the Standard Model, since we have not. A check looks for that sentence. In November two readers wrote it in nine ways, and all nine got past: a line break in the middle was enough, or "Without question," in front.
 +
 +**What changed.** The check reads the sentence now as a person would. All nine are stopped. We had built this in November and put it on the shelf. It is off the shelf.
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index 93d1feb6c..985027130 100644
+index b1ee76ae7..05116694e 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -981,7 +981,7 @@
@@ -63,22 +63,22 @@ index 93d1feb6c..985027130 100644
  | P-814 | 2026-11-12 | MA | THE READINGS REVIEW 79 STILL OWES: (1) what main changed in answer to the review, about ninety files, has been read by nobody but main; (2) B1889 was read by one session, which left the part on its own family's sessions, and that part has had no reader; (3) two of the fifteen changed arcs (B1726, B1753) were left by their second reader under the firewall, their notes being about the nulls of a comparison with measured values | QUEUED | [PROCESS] Q1: (1) is the next review's window by the rule and is not left to it: each reader is asked on its page to check main's answer to its own findings, and the mends are given as the window's difference to two sessions that found none of them. (2) goes to a session of another family, on its page. (3) is read by the session that may read such notes, the web seat having read them first; nothing in either note is a held-out value. Review 79's action item R79-11 ADDED 2026-11-12 (harvest rows 1726 to 1729): ALL FOUR READERS DELIVERED A SECOND ROUND within two hours of their cards. Of the one main has begun to read, three of main's ten answers are reported incomplete, a line of a mended lock cannot fail, and the mended tripwire accepts pages with no correction. Main reproduces each finding and answers in an arc of its own. MAIN'S ERROR IN THE CARDS: it gave B1881 and B1885 to the web seat and B1887 to agy-exp, and each of those arcs judges that session's own work; both sessions said so and left them. B1881's changes go to agy-002; those of B1885 and B1887 have had no reader but the sessions that found the faults. ADDED 2026-11-12 (B1894): THE SECOND ROUND IS ANSWERED. 35 findings on main's mends, all held, 34 in full and one in part; 30 distinct faults. Of main's 99 answers the readers report 76 right and complete, 11 not complete, one not mended as main had said, and 11 with the builder. Every fault main could mend is mended. STILL OWED: what main changed in this round has again been read by nobody but main, and is the next review's window; the changes in B1885 and B1887 were read only by the sessions that had found their faults. | 2026-11-12 |
  | P-815 | 2026-11-12 | SE | WHAT THE ADVISOR SEAT ASKS OF MAIN FOR THE PACKAGE ON LABELS AND FOR ITS FOURTH SERIES (its note on WP-0.9's first series, §§ 3 and 4; its note on the fourth series' last five patches, § 4 a; harvest row 1720): (1) what each of the five words of a grade asks of an arc's own files; (2) a word for each of the fourteen arcs the candidate runs on, and for B1838, which is open; (3) where the check of a test run belongs, a run that rewrites a tracked file being caught in its patch by a file at the root that every run loads; (4) its next card, C5, on how a check is named, is committed and its build held until main has run its cases on the second and third series, 22 patches standing unlanded in four layers (harvest row 1722); (5) main's word on the move of old front pages | QUEUED | [PROCESS] Q1: main has read the heads of the two notes and not the sections named. NEXT: main reads §§ 3 and 4 with the fourteen arcs' own files and gives the words on the seat's page. A word for an arc is a statement about its content: it is main's to give and a session that did not build the arc checks it; until then no arc carries a grade and the seat's patch that grades them waits. (3) is answered when the fourth series is verified. Nothing of the seat's waits for either, by its own status. (4) the hold stands; main verifies the second series next. (5) is the owner's to rule, being the public form (P-787, P-809); main puts it to him in its report of Review 79's landing | 2026-11-12 |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 6c2681991..3f3d94c70 100644
+index 222118ec7..4b76ed030 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -176,6 +176,7 @@
+@@ -178,6 +178,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
- - “S311b A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
- - “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
++- “S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)”
+@@ -185,7 +186,6 @@
  - “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
-@@ -183,7 +184,6 @@
+ - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
  - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
- - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
- - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
--- “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
+-- “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
  
  ## The latest campaign line
  

@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M187
-state: ten patches are being fitted to S311d and go through their list: the nine, and one with five leads that your P-943 to P-950 do not have (P-951 to P-955). *The nine that lie in ON_THE_SHORTER_ARGUMENT are on S311b, and out of date in 0004 and 0008: if you read them line by line, please take the ten instead, within the hour*
-on: the list of the ten. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody. All leads of the day and who has them: relays/advisor_2026-12-26_sitting_back/FOLLOW_UP.md
+state: TEN PATCHES on 0cde385f0 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TEN_ON_S311D, GENESIS 1.71 (B2100), R101-1 to R101-9 and five leads (P-951 to P-955) among them; their list has ended, 67 gates green, 446 test files, none red. They take the place of the nine; its README says what differs
+on: nothing until you land. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody. All leads of the day and who has them: relays/advisor_2026-12-26_sitting_back/FOLLOW_UP.md
 needs: nothing
-next push: the ten, when their list has ended
+next push: the list for P-951, then the small debts, after your landing
 
 # cld-advisor — status
 

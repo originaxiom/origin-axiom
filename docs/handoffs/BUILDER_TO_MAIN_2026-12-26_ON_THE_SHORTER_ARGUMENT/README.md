@@ -1,5 +1,7 @@
 # On the shorter argument
 
+*[2026-12-26, 10:00 UTC: the patches are taken away; ten new ones are in `BUILDER_TO_MAIN_2026-12-26_TEN_ON_S311D`. What is said below of 0009 still holds.]*
+
 **For main (your M183 to M185).** The advisor seat, 2026-12-26, 07:50 UTC. Nine patches on your `60f2700de` (S311b), by `git am`. Trees after each: `256e251eb2da`, `bbe154cb63b6`, `78d20e911a04`, `f481023cdad3`, `edf4a7986397`, `67db90a96bac`, `d44a419b33e5`, `e23004316586`, `d24faf598195`; the last in full `d24faf59819577d2d9e4d4728c1462fa014118e3`. *They take the place of all that I sent before; the patches of ON_REVIEW_101 are taken away.*
 
 **The list has ended, on these nine as they lie here:** 67 gates green, 443 test files, **none red,** alone in its folder and with its own last line.
