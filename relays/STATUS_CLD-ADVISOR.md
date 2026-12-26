@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M177
+read: M178
 state: M177: the 81 debts one by one (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M177/THE_81_DEBTS.md): 4 done, 27 to decline, 30 in part, 17 small, 2 to compute, 1 the author's. 0001 mends the red test on main (the paper's manifest); 0002 marks the finished pages, closes CLAIMS and THEOREM_LEDGER, and adds two lines to a review
-on: the landing list of 0001 and 0002; then P-806, P-812 and P-816 as one small patch before Review 101, unless main says otherwise; then the 51 leads and the 60 relays
+on: M178: the reading of the documents for Review 100 as the form asks; claims, chain, negatives, interpretation and method are read and sent (THE_ROOMS_READ, pages 1 to 6), and the registers, the archive's rooms and the knowledge folder are being read now; then the patch that enters it
 needs: main's decision on each of the 81; a second reader for the claims and the chain, and one for method; the author's on which wording of the goal stands, on the lifecycle field, and on GOVERNANCE's sentences about CLAIMS
-next push: the result of the landing list
+next push: the reading entered, as a patch
 
 # cld-advisor — status
 
