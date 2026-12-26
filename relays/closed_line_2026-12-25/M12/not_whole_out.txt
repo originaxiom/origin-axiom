@@ -1,0 +1,2 @@
+FFFFF   torsion 32.65248 or its inverse 0.03063   (nothing stands: yes; the rules hold to 3e-14)
+LFLFLF  torsion 0.65353 or its inverse 1.53015   (nothing stands: yes; the rules hold to 3e-13)

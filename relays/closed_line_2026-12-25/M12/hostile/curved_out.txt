@@ -1,0 +1,7 @@
+FFFLL two-sided: unrecognized solution type volume 0.0066 classes Z/8 + Z/8
+FFLLFLL two-sided: contains degenerate tetrahedra volume 0.0003 classes Z/16 + Z/16
+FFFFLFL two-sided: contains negatively oriented tetrahedra volume 8.2609 classes Z/24 + Z/24
+FFFFF two-sided: all tetrahedra positively oriented volume 4.6860 classes Z/11 + Z/11
+F F F F F, T without the star (it keeps the sense of the three): 9 solutions, trace of T on the four numbers [0.0]
+FFFFF the space found; torsion with the two numbers of A, B: (32.652476+0j) ; the same from the other minor: (32.652476-0j) ; shortest word 1.0081, next traces [0.809-0.9816j 0.809+0.9816j 0.809+0.9816j]
+LFLFLF the space found; torsion with the two numbers of A, B: (0.653531-0j) ; the same from the other minor: (0.653531-0j) ; shortest word 0.7430, next traces [-0.9783-0.6761j -0.9783+0.6761j  0.7071-1.8708j]
