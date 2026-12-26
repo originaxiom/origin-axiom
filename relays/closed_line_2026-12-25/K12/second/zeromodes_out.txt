@@ -1,0 +1,12 @@
+case 1 sign  1 dim H1(R_chi) 0  dim H1(R^{3,1} chi) 2  smallest kept / largest dropped singular value 1.54e-01 7.55e-14
+case 1 sign  a dim H1(R_chi) 0  dim H1(R^{3,1} chi) 0  smallest kept / largest dropped singular value 1.17e-01 5.33e-14
+case 1 sign  b dim H1(R_chi) 0  dim H1(R^{3,1} chi) 0  smallest kept / largest dropped singular value 1.14e-01 4.78e-14
+case 1 sign ab dim H1(R_chi) 1  dim H1(R^{3,1} chi) 2  smallest kept / largest dropped singular value 1.58e-01 9.37e-14
+case 2 sign  1 dim H1(R_chi) 0  dim H1(R^{3,1} chi) 2  smallest kept / largest dropped singular value 2.51e-02 6.20e-11
+case 2 sign  a dim H1(R_chi) 0  dim H1(R^{3,1} chi) 0  smallest kept / largest dropped singular value 2.94e-03 1.66e-11
+case 2 sign  b dim H1(R_chi) 0  dim H1(R^{3,1} chi) 0  smallest kept / largest dropped singular value 7.74e-03 1.19e-11
+case 2 sign ab dim H1(R_chi) 1  dim H1(R^{3,1} chi) 2  smallest kept / largest dropped singular value 1.43e-02 6.79e-11
+case 3 sign  1 dim H1(R_chi) 0  dim H1(R^{3,1} chi) 2  smallest kept / largest dropped singular value 2.69e-02 9.06e-13
+case 3 sign  a dim H1(R_chi) 1  dim H1(R^{3,1} chi) 0  smallest kept / largest dropped singular value 1.34e-02 8.34e-13
+case 3 sign  b dim H1(R_chi) 1  dim H1(R^{3,1} chi) 0  smallest kept / largest dropped singular value 1.34e-02 6.76e-13
+case 3 sign ab dim H1(R_chi) 1  dim H1(R^{3,1} chi) 2  smallest kept / largest dropped singular value 1.85e-02 1.04e-12

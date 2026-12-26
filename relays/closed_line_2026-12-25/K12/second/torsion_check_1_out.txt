@@ -1,0 +1,8 @@
+case 1 trivial sign, real coefficients: analytic 7.208220  2 log(|H1|/vol) 7.208218
+sign a real coefficients: analytic 0.810940  combinatorial 2 log(6/4) = 0.810930
+sign b real coefficients: analytic 0.810940  combinatorial 2 log(6/4) = 0.810930
+sign ab b1 = 1 torsion part of H_1(N;Z_chi): 1
+kept sign, real coefficients (one zero mode): analytic -1.510656  exp(A/2) = 0.469857
+sign a, R^{3,1} coefficients: analytic 9.128851
+  combinatorial, drilled curve of length 0.7430, det(c-1)=3.8284, conditioning 6.0e-05 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.7430, det(c-1)=-1.8284, conditioning 6.2e-05 : 9.128696 9.128696 9.128696 9.128696

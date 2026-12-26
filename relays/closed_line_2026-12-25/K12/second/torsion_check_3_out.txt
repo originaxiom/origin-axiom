@@ -1,0 +1,15 @@
+case 3 trivial sign, real coefficients: analytic 7.477178  2 log(|H1|/vol) 7.477174
+kept sign, real coefficients (one zero mode): analytic -0.634496  exp(A/2) = 0.728150
+sign a, R^{3,1} coefficients: analytic 9.130590
+  combinatorial, drilled curve of length 0.4313, det(c-1)=6.4641, conditioning 1.5e-04 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.4313, det(c-1)=-0.4641, conditioning 1.3e-04 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.4313, det(c-1)=6.4641, conditioning 3.7e-05 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.4313, det(c-1)=-0.4641, conditioning 1.7e-05 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.9825, det(c-1)=3.4641, conditioning 3.2e-05 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.9825, det(c-1)=-3.4641, conditioning 2.0e-05 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.9825, det(c-1)=-3.4641, conditioning 1.0e-06 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 0.9825, det(c-1)=3.4641, conditioning 3.1e-06 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 1.4608, det(c-1)=3.0000, conditioning 3.7e-05 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 1.4608, det(c-1)=3.0000, conditioning 3.4e-05 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 1.4608, det(c-1)=3.0000, conditioning 2.2e-06 : 9.128696 9.128696 9.128696 9.128696
+  combinatorial, drilled curve of length 1.4608, det(c-1)=3.0000, conditioning 3.0e-06 : 9.128696 9.128696 9.128696 9.128696

@@ -1,30 +1,30 @@
-LFLFLF  volume 5.3335, 4331 closed paths up to 5.7; constant functions: 1.040 1.010 0.998
+LFLFLF  volume 5.3335, 3689 closed paths up to 5.6; constant functions: 1.040 1.010 0.998
    signs on the two records that the run keeps: 1 of 3
-   kept: E of the forms -0.0835 (of it the end -0.0006, falling by 3.9); of the rest 0.1851 (0.0069, 2.2); with a direction 0.1016
+   kept: E of the forms -0.0835 (of it the end -0.0006, falling by 4.1); of the rest 0.1851 (0.0069, 2.2); with a direction 0.1016
    exchanged with another by the run (equal numbers, forms nan): not on the records of the history
    exchanged with another by the run (equal numbers, forms nan): not on the records of the history
 FFFFFL  volume 6.0896, 2557 closed paths up to 5.4; constant functions: 1.084 1.031 1.005
    signs on the two records that the run keeps: 1 of 3
-   kept: E of the forms -0.2086 (of it the end -0.0068, falling by 1.9); of the rest 0.2317 (0.0349, 0.7); with a direction 0.0231
-   exchanged with another by the run (equal numbers, forms -0.1049): not on the records of the history
-   exchanged with another by the run (equal numbers, forms -0.1049): not on the records of the history
+   kept: E of the forms -0.2117 (of it the end -0.0068, falling by 1.9); of the rest 0.2333 (0.0349, 0.7); with a direction 0.0216
+   exchanged with another by the run (equal numbers, forms -0.1064): not on the records of the history
+   exchanged with another by the run (equal numbers, forms -0.1064): not on the records of the history
 FFFFLFL  volume 8.2609, 1747 closed paths up to 5.2; constant functions: 1.184 1.079 1.025
    signs on the two records that the run keeps: 3 of 3
-   kept: E of the forms -0.1830 (of it the end -0.0073, falling by 1.8); of the rest 0.2525 (0.0171, 1.6); with a direction 0.0696
-   kept: E of the forms -0.1235 (of it the end -0.0029, falling by 2.5); of the rest 0.2214 (0.0274, 0.9); with a direction 0.0978
-   kept: E of the forms -0.1235 (of it the end -0.0029, falling by 2.5); of the rest 0.2214 (0.0274, 0.9); with a direction 0.0978
+   kept: E of the forms -0.1830 (of it the end -0.0073, falling by 1.8); of the rest 0.2526 (0.0171, 1.6); with a direction 0.0695
+   kept: E of the forms -0.1236 (of it the end -0.0029, falling by 2.5); of the rest 0.2214 (0.0274, 0.9); with a direction 0.0978
+   kept: E of the forms -0.1236 (of it the end -0.0029, falling by 2.5); of the rest 0.2214 (0.0274, 0.9); with a direction 0.0978
 FLFLFLLL  volume 6.7099, 2105 closed paths up to 5.3; constant functions: 1.170 1.079 1.031
    signs on the two records that the run keeps: 1 of 3
-   kept: E of the forms -0.5532 (of it the end -0.0203, falling by 1.5); of the rest -0.0733 (0.0062, 1.4); with a direction -0.6265
-   exchanged with another by the run (equal numbers, forms -0.3044): not on the records of the history
-   exchanged with another by the run (equal numbers, forms -0.3044): not on the records of the history
-FFFFFLLL  volume 6.8572, 1273 closed paths up to 5.0; constant functions: 1.217 1.106 1.041
+   kept: E of the forms -0.7141 (of it the end -0.0203, falling by 1.5); of the rest -0.1484 (0.0062, 1.4); with a direction -0.8624
+   exchanged with another by the run (equal numbers, forms -0.3849): not on the records of the history
+   exchanged with another by the run (equal numbers, forms -0.3849): not on the records of the history
+FFFFFLLL  volume 6.8572, 1303 closed paths up to 5.0; constant functions: 1.218 1.107 1.042
    signs on the two records that the run keeps: 1 of 3
-   kept: E of the forms -0.7228 (of it the end -0.0318, falling by 1.2); of the rest -0.3491 (0.0063, 0.6); with a direction -1.0719
-   exchanged with another by the run (equal numbers, forms -0.3990): not on the records of the history
-   exchanged with another by the run (equal numbers, forms -0.3989): not on the records of the history
+   kept: E of the forms -1.0818 (of it the end -0.0320, falling by 1.2); of the rest -0.6259 (0.0063, 0.6); with a direction -1.7077
+   exchanged with another by the run (equal numbers, forms -0.5787): not on the records of the history
+   exchanged with another by the run (equal numbers, forms -0.5786): not on the records of the history
 FLFLLFLL  volume 7.5177, 1192 closed paths up to 5.0; constant functions: 1.147 1.057 1.010
    signs on the two records that the run keeps: 1 of 3
-   kept: E of the forms -0.4582 (of it the end -0.0170, falling by 1.6); of the rest nan (nan, 0.4); with a direction nan
-   exchanged with another by the run (equal numbers, forms -0.2344): not on the records of the history
-   exchanged with another by the run (equal numbers, forms -0.2344): not on the records of the history
+   kept: E of the forms -0.4679 (of it the end -0.0170, falling by 1.6); of the rest nan (nan, 0.4); with a direction nan
+   exchanged with another by the run (equal numbers, forms -0.2392): not on the records of the history
+   exchanged with another by the run (equal numbers, forms -0.2392): not on the records of the history

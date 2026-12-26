@@ -1,0 +1,41 @@
+case 1 L 6.0 records 82152
+classes: length, angle, sum of axis pieces / length, bits
+0.74301106 2.191811 6.00000000 1
+0.74301106 2.191811 6.00000000 2
+1.48602212 1.899563 6.00000000 0
+1.71593285 2.627682 12.00000000 3
+2.22903319 0.292249 2.00000000 1
+2.22903319 0.292249 2.00000000 2
+2.46464011 2.006606 12.00000000 0
+2.53189728 2.307126 12.00000000 1
+2.53189728 2.307126 12.00000000 2
+2.56983131 2.721939 6.00000000 1
+2.56983131 2.721939 6.00000000 2
+2.76865938 0.000000 12.00000000 3
+2.97204425 2.484060 3.00000000 0
+3.13359847 0.000000 14.00000000 0
+traces with exp(-t D^2) shift: n=0 with exp(-t(1+nu^2)), n=1,2 with exp(-t nu^2)
+sign  1 t 0.50  functions 1.07817  one-forms(n=1) -0.11689  n=2 2.92212
+sign  1 t 1.00  functions 1.00059  one-forms(n=1) -0.87563  n=2 2.15068
+sign  1 t 1.50  functions 0.95907  one-forms(n=1) -0.98206  n=2 2.03898
+sign  1 t 2.00  functions 0.84279  one-forms(n=1) -0.99949  n=2 2.03120
+sign  1 t 2.50  functions 0.67461  one-forms(n=1) -1.00548  n=2 2.05115
+sign  1 t 3.00  functions 0.50202  one-forms(n=1) -1.00968  n=2 2.07795
+sign  a t 0.50  functions 0.20479  one-forms(n=1) 1.57731  n=2 2.68500
+sign  a t 1.00  functions 0.03117  one-forms(n=1) 0.90854  n=2 1.03447
+sign  a t 1.50  functions 0.00514  one-forms(n=1) 0.59421  n=2 0.48164
+sign  a t 2.00  functions 0.00025  one-forms(n=1) 0.40292  n=2 0.26135
+sign  a t 2.50  functions -0.00079  one-forms(n=1) 0.28356  n=2 0.17890
+sign  a t 3.00  functions -0.00095  one-forms(n=1) 0.20904  n=2 0.16017
+sign  b t 0.50  functions 0.20479  one-forms(n=1) 1.57731  n=2 2.68500
+sign  b t 1.00  functions 0.03117  one-forms(n=1) 0.90854  n=2 1.03447
+sign  b t 1.50  functions 0.00514  one-forms(n=1) 0.59421  n=2 0.48164
+sign  b t 2.00  functions 0.00025  one-forms(n=1) 0.40292  n=2 0.26135
+sign  b t 2.50  functions -0.00079  one-forms(n=1) 0.28356  n=2 0.17890
+sign  b t 3.00  functions -0.00095  one-forms(n=1) 0.20904  n=2 0.16017
+sign ab t 0.50  functions 0.01383  one-forms(n=1) 1.69761  n=2 3.67075
+sign ab t 1.00  functions 0.00011  one-forms(n=1) 1.06358  n=2 2.43841
+sign ab t 1.50  functions 0.00043  one-forms(n=1) 1.00385  n=2 2.13422
+sign ab t 2.00  functions 0.00095  one-forms(n=1) 0.99188  n=2 2.02589
+sign ab t 2.50  functions 0.00124  one-forms(n=1) 0.98171  n=2 1.96442
+sign ab t 3.00  functions 0.00122  one-forms(n=1) 0.97036  n=2 1.91324

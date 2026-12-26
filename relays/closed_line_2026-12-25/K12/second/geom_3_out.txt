@@ -1,0 +1,8 @@
+run FFFFFL word LRLRLRRLRLRL volume 6.0896496385 H1 Z/16 + Z/16 number of signs (with trivial) 4
+group elements collected 2529 expected about 2548.171418954424
+turn 0 outer radius after search 1.2532
+elements about the new origin 2507
+turn 1 outer radius after search 1.2532
+elements about the new origin 2507
+turn 2 outer radius after search 1.2532
+faces 38 outer radius 1.2599 inner radius 0.8019 volume of the domain 6.08964964

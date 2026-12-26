@@ -26,9 +26,9 @@ def total(tab, weight, t):
     l, a, l0, c = tab; return 2*np.sum(c*l0*weight(a, t)/(2*(np.cosh(l) - np.cos(a)))*np.exp(-l*l/4/t))/np.sqrt(4*np.pi*t)
 W = {'forms': lambda a, t: np.exp(-t) + np.cos(a), 'spin 3/2': lambda a, t: np.exp(-4*t) + 2*np.cos(a)*np.exp(-3*t) + np.cos(2*a)}
 def number(d, w, t1):
-    """the integral over ln t to t1, and what is left if the sum goes on falling as between .8 t1 and t1"""
-    ts = np.exp(np.linspace(np.log(.015), np.log(t1), 201)); y = np.array([total(d, w, t) for t in ts]); a, b = total(d, w, .8*t1), y[-1]; rate = np.log(abs(a/b))/(.2*t1) if a*b > 0 else 0
-    end = b*np.exp(rate*t1)*exp1(rate*t1) if rate > .4 else np.nan; return np.trapezoid(y, np.log(ts))/(3*np.pi), end/(3*np.pi), rate
+    """the integral over ln t to t1, begun where the shortest path is not yet heard, and what is left if the sum goes on falling as between .8 t1 and t1"""
+    low = min(.01, (d[0].min()/14)**2); ts = np.exp(np.linspace(np.log(low), np.log(t1), int(40*np.log(t1/low)) + 1)); y = np.array([total(d, w, t) for t in ts]); a, b = total(d, w, .8*t1), y[-1]
+    rate = np.log(abs(a/b))/(.2*t1) if a*b > 0 else 0; end = b*np.exp(rate*t1)*exp1(rate*t1) if rate > .4 else np.nan; return np.trapezoid(y, np.log(ts))/(3*np.pi), end/(3*np.pi), rate
 if __name__ == '__main__':
     run, cut = sys.argv[1], float(sys.argv[2]); t1 = float(sys.argv[3]) if len(sys.argv) > 3 else 1.0; V, L, signs = paths(run, cut); one = table(L, np.ones(len(L))); f = lambda t: V*np.exp(-t)/(4*np.pi*t)**1.5 + np.exp(-t)*total(one, lambda a, t: 1, t)
     print('%s  volume %.4f, %d closed paths up to %.1f; constant functions: %s' % (run, V, len(L), cut, ' '.join('%.3f' % f(t) for t in (.6, .8, 1.0))))
