@@ -1,5 +1,12 @@
 # Changelog
 
+## S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)
+
+- **B2095, section 3b** (main under seal, agy-exp blind, M132, row 2328): as books write a theory the list on which the argument rests leaves 20,748 to 28,265 free numbers, about ten times what is left where the turn leaves the letters; in the history's own language two or three at the most, and up to fifteen with laws that ride on the volume.
+- **`docs/progress/DOCUMENT_READINGS.md`** has its first entry, for Review 100: fifty documents and rooms, 7 current, 5 mended, 26 owed, 12 retired. One wrong formula in `knowledge/K004` is mended.
+- **The block of an overdue review has no switch** (P-806): an anchor is a review's own, and the variables that stand in for the record do so in a test and nowhere else.
+- Notes M135 (agy-exp), M180 (the builder: the owed pages). Row 2328. Pins moved.
+
 ## S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)
 
 - **`docs/THE_ARGUMENT.md`** attacked whole for the second time (sm2, M50, row 2323) and mended: every step holds as said, and it can be sat with. Line 10 is two lines; fifteen and sixteen; *the shortest list* is taken down; line 4 was chosen among lines as simple.

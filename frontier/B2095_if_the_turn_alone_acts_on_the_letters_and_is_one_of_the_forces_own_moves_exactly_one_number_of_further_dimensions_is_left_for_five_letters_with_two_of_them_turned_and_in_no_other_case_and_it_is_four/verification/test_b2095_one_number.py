@@ -40,5 +40,14 @@ def test_closed_sets():
     said = said.getvalue(); assert said == (HERE/'closed_sets_two_out.txt').read_text(encoding='utf-8')
     last = said.splitlines()[-1]; assert "on all three directions): 76" in said and '((48, 0), 1)' in last and '((49' not in last; assert all(b == '0' for a, b in re.findall(r'\(\((\d+), (\d+)\)', last)) and max(int(a) for a, b in re.findall(r'\(\((\d+), (\d+)\)', last)) == 48
     bring = {(k, c['SIZE'][i]): sum(c['SIZE'][j]*(3 if c['PIECES'][j][0][0] == 'P' else 1) for j in c['close']({i})) for i, (k, _, V) in enumerate(c['PIECES'])}; assert bring['L0', 9] == 56 and bring['L3', 2] == 2 and bring['L3', 12] == 12
+def test_how_many_numbers():
+    """the two counting programs; the page's table; the opened seal; and the letters' own part of the count by another road, terms of order two: a pair for each kind and its opposite"""
+    import hashlib; (sealed,) = (HERE/'sealed').glob('*.md'); assert hashlib.sha256(sealed.read_bytes()).hexdigest() in PAGE
+    for f in ('numbers_two', 'laws_two'): r = subprocess.run([sys.executable, '-B', str(HERE/(f + '.py'))], capture_output=True, text=True, timeout=600); assert r.returncode == 0 and r.stdout == (HERE/(f + '_out.txt')).read_text(encoding='utf-8'), r.stderr[-400:]
+    out = (HERE/'numbers_two_out.txt').read_text(encoding='utf-8'); assert all(('free %6d' % n) in out and ('**{:,}**'.format(n)) in PAGE for n in (20748, 27001, 23743, 28265)); import whole_list_two as w
+    from collections import Counter; kinds = Counter()
+    for what, times, W in w.the_list():
+        for (d, name, tt, y), n in w.kinds(W).items(): kinds[(d, tt, abs(y), None if y else 'own', (name.endswith('bar') == (y > 0)) if d in (3, 6) else None)] += times*n
+    assert sum(n*(n + 1)//2 if k[3] else n*n for k, n in kinds.items()) == 91            # terms of order two among the scalars: n(n+1)/2 for a real kind that is there n times, n^2 for a complex one
 def test_the_plate():
     import plate_one_number as p; assert '\n'.join(p.svg()) + '\n' == (HERE.parent/'figures'/'exactly-one.svg').read_text(encoding='utf-8') and [(N, m) for N in p.ROWS for m in p.COLS if p.cell(N, m) == '1'] == [(4, 1), (4, 3), (5, 0), (5, 2)]

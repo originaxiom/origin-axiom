@@ -39,7 +39,11 @@ def test_a_push_at_34_with_the_block_passes_and_so_do_the_reviews_own_commits(mo
 
 
 def test_a_block_with_its_anchor_does_not_count_as_open(monkeypatch):
-    entered = BEFORE + OPENED + "\n- [ ] R91-1: y\n\n**anchor-commit: `1234567`**\n"
+    # CHANGED 2026-12-26 (P-806): the anchor stood in the opened block itself, and closed it. A review that is entered has a heading that says so (since Review 82), and
+    # an anchor in a block that is only open is none
+    closed_by_hand = BEFORE + OPENED + "\n- [ ] R91-1: y\n\n**anchor-commit: `1234567`**\n"
+    assert gates.review_opened(closed_by_hand)[0] == 91
+    entered = BEFORE + OPENED + "\n## Review 91 (entered 2026-12-02; B9)\n\n- [ ] R91-1: y\n\n**anchor-commit: `1234567`**\n"
     ok, why = _gate(monkeypatch, 34, entered); assert ok is False and "no opened block" in why
     # the anchor-commit of the entered review is the last anchor: the block before it is read as entered, not open
     assert gates.review_opened(entered)[0] is None

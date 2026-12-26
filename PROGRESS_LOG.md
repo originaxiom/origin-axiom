@@ -23035,3 +23035,17 @@ There is a new envelope. Of the three reasons that are missing there may be one 
 *So we are asking the one who counts one more thing: what does the three cost?*
 
 0 of 19.
+
+## 2026-12-26 — Fewer lines, more numbers (S310v)
+
+We had been glad that the turn does the work of a line. It tells three letters from two, and the forces are there, and nobody has to put that in. Then we counted what is free.
+
+It is ten times as much as before. Not because there is more in the world; there are as many things on the list as there were. But the force that used to tie them together in fives is gone, and what was one thing with one number is now two or three things with many. *What is not tied has to be told.*
+
+Two of us counted, one under seal and one without knowing. The numbers were the same. And the one who did not know had looked in a corner where the other had not, and found something there.
+
+**Fifty pages, one word each.** Somebody has also read everything that we still use, and has given each page one word: right, put right, owed something, or over. Seven are right. More than half are owed something, and most of it is small. One formula, in a book for beginners, was simply wrong.
+
+And the bell that rings when we have gone too long without looking back had a switch on the wall. Nobody had used it. It is off the wall now.
+
+0 of 19.

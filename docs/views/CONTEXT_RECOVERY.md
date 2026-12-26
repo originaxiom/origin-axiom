@@ -104,7 +104,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 595 |
 | … “DECLINED” | 16 |
-| harvest rows (the last number) | 2327 |
+| harvest rows (the last number) | 2328 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -173,6 +173,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
 - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
 - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
@@ -180,11 +181,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
 - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
 - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
-- “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S310u; B2094, B2095, B2096 and the argument mended after four hostile readings; no new arc, no run chosen).** **The argument has been attacked whole for the second time, and can be sat with** (sm2, M50): every step holds as said, and what is missing is three reasons, why matter is what changes, why exactly one number of dimensions, why the turn does something. sm2 has shown the one step that main had only asserted, and main has it again. **And sm3 has found what of it is the history's own** (M55): that five letters are three and two comes from a turn that takes directions over, and one folded direction has the same theorem, with one family; *only the three is the history…”
+“LATEST (2026-12-26, S310v; the numbers counted for the list on which the argument rests; no new arc, no run chosen).** **What the turn saves among the lines it costs among the numbers.** With two of five letters taken over, the forces are there by the turn itself; but as books write a theory 20,748 to 28,265 numbers stay free then, about ten times what is left where the turn leaves the letters (B2095, section 3b; main under seal, agy-exp blind, M132). In the history's own language there are none in its law, two or three at the most beside it, and up to fifteen with laws that ride on the volume, which main's seal had missed. *The documents have been read for Review 100,* fifty of them, each…”
 
 ## Completeness (nothing skipped silently)
 

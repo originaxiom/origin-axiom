@@ -220,6 +220,8 @@ def check(text: str, root: pathlib.Path = ROOT, leads_text: str | None = None, t
 
 
 def main(argv=None) -> int:
+    if os.environ.get("OA_POINT_REGISTER") and "PYTEST_CURRENT_TEST" not in os.environ:      # P-806: it stands in for the register, and only for a test
+        print("point-debt: OA_POINT_REGISTER is set outside a test: it would stand in for the register. Unset it"); return 1
     path = pathlib.Path(os.environ.get("OA_POINT_REGISTER", REGISTER))
     if not path.exists():
         print("point-debt: docs/POINT_REGISTER.md missing"); return 1

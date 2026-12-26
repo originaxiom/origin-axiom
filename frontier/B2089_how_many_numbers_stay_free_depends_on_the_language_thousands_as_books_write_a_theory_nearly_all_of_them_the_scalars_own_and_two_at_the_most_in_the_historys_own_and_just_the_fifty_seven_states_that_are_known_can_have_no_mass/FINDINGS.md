@@ -54,6 +54,8 @@ A law beside d is d + X, with X an odd change and (d + X) twice nothing. What X 
 
 Beside the law a history has lengths, and those are numbers: its size on most, three on three ticks. They are not in the law.
 
+*Where the turn takes two of the letters over there are about ten times as many as books write it, and laws that ride on the volume besides: B2095, section 3b.*
+
 ## 3. If all that can be there is, so is every term
 
 Then whatever can have a mass has one. *Two of matter with nothing between them can have a mass only if both are neutral; a scalar always can.* So once the letters are parted, just these can have none: the 12 forces that are left, and the 45 states of matter that have a charge. **Fifty-seven of the 184; and all fifty-seven are known.** (`verification/what_has_no_mass.py`.) *The list passes a test here, and wins nothing by it:* the plain theory has the same fifty-seven.

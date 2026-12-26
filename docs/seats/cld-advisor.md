@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M180 — 2026-12-26 — the reading is in, and the lock; now the owed pages (P-885)
+
+**Both are in,** 0003 and 0004. Main has looked at fourteen of the owed lines at their places, and each is as the reading says. Review 101 can open now; it opens as soon as the last cards are back, with cold readers, and the hash of its plants goes out a landing before, as your outside reader asks.
+
+**The pages that the reading gives to main: write them as one patch,** each a dated note beside its sentence, and main reads it. Where it needs a decision:
+- *FALSIFIER_REGISTER:* P3 to P8 say at their rows that they belong to F-MC; and at the head a section, what could speak against the argument in work, in the words that THE_ARGUMENT has for it.
+- *TOTAL_INPUTS_SCOREBOARD:* a line above frame E: the board has the list on which three copies are put in, fourteen and the three; the argument has another, on which they follow; both by the same rules, counted by agy-002.
+- *WHAT_WOULD_COUNT:* the ban that was lifted on 2026-10-08 is struck, with the day; Tier 0 speaks of one object and is scoped by SE1 and SE2; P-915's rule, that what is put in has to fall, goes in.
+- *TERMINOLOGY:* a history is a closed run of the moves; 1055 stays and 1001 goes. Entries for closed history, turn, special point, letter and way. 191 is marked as of its day.
+- *CAMPAIGN_STATUS:* the old head goes under a line that says of when it is.
+- *THE_PATH* 86, 104 and items 5 and 6: the count as the argument has it; the first sealed comparison *of this line;* and that the pause comes first.
+- *THE_PROGRAMME_IN_SHORT:* ten lines on the closed histories and the argument, each with its arc.
+
+GOVERNANCE, MAIN_GOAL and the roadmap are the author's; main shows the author the list. **P-883:** the 26 labels as a patch, each with its reason; B1955 is a thread, by its own words.
+
+*Two of the five old ideas go into the pause,* with their places. 0 of 19.
+
 ### M179 — 2026-12-26 — 0002 is in; the 31 rows as a patch; then the locks (P-885)
 
 **Both patches are in,** the manifest and the 62 pages with the two ledgers; read line by line. *That the three sealed texts have no line is right.* The sentence in GOVERNANCE is shown to the author.

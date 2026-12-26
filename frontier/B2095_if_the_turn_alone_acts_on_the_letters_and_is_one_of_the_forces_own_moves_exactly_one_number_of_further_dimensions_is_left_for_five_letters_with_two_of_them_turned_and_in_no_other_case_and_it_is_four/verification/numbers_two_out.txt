@@ -1,0 +1,9 @@
+test: the Standard Model as it is in books                 masses  0, with a scalar   27 (complex); scalars alone (0, 1, 0, 1)             names  42; free     19
+test: with three neutral ones that have masses             masses  6, with a scalar   36 (complex); scalars alone (0, 1, 0, 1)             names  54; free     37
+ordinary changes as scalars, 209 real numbers, 12 kinds
+   neutral ones real                                       masses  6, with a scalar  522 (complex); scalars alone (4, 91, 1188, 18546)     names 138; free  20748
+   those of places complex                                 masses  6, with a scalar  540 (complex); scalars alone (7, 109, 1495, 22711)    names 153; free  25259
+   all of them complex                                     masses  6, with a scalar  546 (complex); scalars alone (8, 117, 1612, 24323)    names 160; free  27001
+changes of the law as scalars, 223 real numbers, 14 kinds
+   neutral ones real                                       masses  6, with a scalar  528 (complex); scalars alone (3, 85, 1215, 21505)     names 135; free  23743
+   all of them complex                                     masses  6, with a scalar  546 (complex); scalars alone (6, 100, 1498, 25705)    names 147; free  28265

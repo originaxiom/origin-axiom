@@ -31,8 +31,10 @@ relation between the eigenvalue `M` of the meridian and the eigenvalue `L` of th
 `SL(2,ℂ)` characters — it is the defining polynomial of the projection of the character variety to the
 peripheral `(M, L)`-plane. For the figure-eight it is the well-known
 ```
-   A(M,L) = −L + L M² + M⁴ + 2M⁶ + M⁸ + L M⁶ + L M¹⁰ − L² M⁶ ,   (up to normalization)
+   A(M,L) = −L + L M² + M⁴ + 2L M⁴ + L² M⁴ + L M⁶ − L M⁸ ,   (up to normalization)
 ```
+*[Corrected 2026-12-26: another polynomial stood here, `−L + L M² + M⁴ + 2M⁶ + M⁸ + L M⁶ + L M¹⁰ − L² M⁶`, without the symmetry (M, L) → (1/M, 1/L) and
+not zero at M = 1, L = −1. This one is computed from the knot's group; it agrees with K014.]*
 the textbook example. `B67` reproduces it **exactly** as the trace-map fixed-point locus.
 
 ## Degree = rank: `L = (−1)^{n−1} M^n`

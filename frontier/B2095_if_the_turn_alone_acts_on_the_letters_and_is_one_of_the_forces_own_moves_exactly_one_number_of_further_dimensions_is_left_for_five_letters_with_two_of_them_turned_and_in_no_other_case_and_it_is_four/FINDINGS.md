@@ -94,11 +94,28 @@ As the textbook has it the plain theory cannot use this: it has no turn, all its
 
 **So the parting is not the history's.** It comes from a turn that takes directions over, and any fold has that. *What is the history's own is again how many of each: three.* It was the same with the scalars and with the one hand (sm3, B2088, B2082). How long the list of that theory is, and how many lines more the history's three costs beside it, nobody has counted; it is asked (M161).
 
+## 3b. How many numbers stay free
+
+*Main under seal at 03:08 on 2026-12-26 (SHA-256 `803955b8c18af9375619d0854584b14b9d123839245f55df316b81331b00c465`, `verification/sealed/`); agy-exp blind, its expectations first (M132, row 2328). The counts agree; where they did not, it was one neutral scalar read as real or as complex, and the program has both.*
+
+| as books write a theory: every term that the force allows, each with its own number | the turn leaves the letters, SU(5) (B2089) | **the turn takes two over, the Standard Model's force** |
+|---|---|---|
+| ordinary changes as scalars, neutral ones real | 1,693 | **20,748** |
+| the same, complex | 2,546 | **27,001** |
+| changes of the law as scalars, neutral ones real | 2,618 | **23,743** |
+| the same, complex | 3,726 | **28,265** |
+
+*(`verification/numbers_two.py`; the same program gives 19 for the Standard Model, and 37 with three neutral ones that have masses.)* **The states are as many as before; the force that ties them together is smaller, and forbids less.** So what the turn saves among the lines it costs among the numbers.
+
+**In the history's own language** d has no number still. Beside it, what the turn leaves as it is: two numbers at the most if a law keeps the degree, and three if not, as before; all of B2089's kinds are still there. *But laws that ride on the volume stand here too,* since the turn takes the volume over and what moves an odd number of the two: a letter to three letters there, with eight numbers, and with a letter to four on the constant fifteen together (agy-exp; `verification/laws_two.py`, main's own, the same). *Main's sealed note says that in this language nothing changes, and had not looked at the volume.*
+
+**What can have no mass** are the same fifty-seven, and all of them are known.
+
 ## 4. What it costs
 
 1. **The measure stands only up to a sign** (B2091). The best reason for asking for a measure at all was that a law and a measure make a cost; *one that changes its sign under the history's own turn is none on the history* (sm2). So here that line loses the little reason it had.
 2. At both special points only the Standard Model's force is felt, so terms there part the three strengths, and no relation is left (B2086, B2087).
-3. The scalars that nobody has seen are still there, and four doublets too many. *How many numbers stay free with this list* is counted under seal and asked blind (M132).
+3. The scalars that nobody has seen are still there, and four doublets too many. *And as books write a theory this list leaves about ten times as many free numbers as the other* (section 3b).
 
 ## What stands against it
 

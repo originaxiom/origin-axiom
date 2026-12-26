@@ -694,16 +694,46 @@ def review_anchor_unresolved():
     """(Review 91, reader B; main's M98) the last anchor of REVIEWS.md when it names no commit this clone holds, else None.
     The two review gates passed as if no review had ever been entered when the count could not be made"""
     text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
-    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", text)
+    anchors = [sha for sha, _ in review_anchors(text)]
     if anchors and _git("rev-list", "--first-parent", "--count", f"{anchors[-1]}..HEAD")[0] != 0:
         return anchors[-1]
     return None
 
 
+# WHAT AN ANCHOR IS, AND WHO MAY SET THE COUNT (P-806, the advisor seat's audit of 2026-11-11; built 2026-12-26, main's M177). The block of an overdue review
+# could be switched off in two ways: any "anchor-commit: <sha>" anywhere on the reviews' page was the last review's anchor, in a sentence too; and
+# OA_REVIEW_MERGES set the count in any shell. An anchor is now the FIRST one of a review that was entered, on a line of its own or in the review's heading; and
+# the variables that stand in for the record are for a test, which pytest says in PYTEST_CURRENT_TEST. Outside a test the gate refuses while one is set.
+_ENTERED_HEAD = re.compile(r"^#{1,2} Review \d+\b(?! \(opened)[^\n]*$", re.M)
+_ANCHOR_LINE = re.compile(r"^(?:#{1,2} Review [^\n]*|\s*(?:[-*]\s+)?\**)anchor-commit: `?([0-9a-f]{7,40})`?", re.M)
+
+
+def review_anchors(text):
+    """[(sha, where it ends)]: the first anchor of each review entered, in the order of the page"""
+    heads = [m.start() for m in re.finditer(r"^#{1,2} Review \d+\b[^\n]*$", text or "", re.M)] + [len(text or "")]
+    out = []
+    for a, b in zip(heads, heads[1:]):
+        if _ENTERED_HEAD.match(text, a):
+            m = _ANCHOR_LINE.search(text, a, b)
+            if m:
+                out.append((m.group(1), m.end()))
+    return out
+
+
+def stand_in(name):
+    """(the value of a variable that stands in for the record, what is wrong): a value under a test, a refusal outside one"""
+    v = os.environ.get(name)
+    if not v:
+        return None, None
+    if "PYTEST_CURRENT_TEST" not in os.environ:
+        return None, "%s is set outside a test: it would stand in for the record. Unset it" % name
+    return v, None
+
+
 def review_status():
     """(merges_since_last_review, due?) counted on main's first-parent chain."""
     text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
-    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", text)
+    anchors = [sha for sha, _ in review_anchors(text)]
     if not anchors:
         return None, False
     rc, out = _git("rev-list", "--first-parent", "--count", f"{anchors[-1]}..HEAD")
@@ -809,7 +839,7 @@ def gate_views_fresh():
         if os.path.isdir(os.path.dirname(path)):
             return False, "docs/progress/ exists but REVIEWS.md is MISSING -- §15 register gone"
         return True, "no docs/progress/ yet"
-    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", _read(REVIEWS))
+    anchors = [sha for sha, _ in review_anchors(_read(REVIEWS))]
     if not anchors:
         return True, "no review anchor yet"
     anchor = anchors[-1]
@@ -2976,7 +3006,7 @@ def review_anchor(text=None):
     """the last review's anchor-commit as REVIEWS.md writes it, or None"""
     if text is None:
         text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
-    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", text)
+    anchors = [sha for sha, _ in review_anchors(text)]
     return anchors[-1] if anchors else None
 
 
@@ -2994,7 +3024,7 @@ def waiver_granted_under(line):
 def review_anchor_date():
     """the commit date (YYYY-MM-DD) of the last review's anchor-commit, or None"""
     text = _read(REVIEWS) if os.path.exists(os.path.join(ROOT, REVIEWS)) else ""
-    anchors = re.findall(r"anchor-commit: `?([0-9a-f]{7,40})`?", text)
+    anchors = [sha for sha, _ in review_anchors(text)]
     if not anchors:
         return None
     rc, out = _git("log", "-1", "--format=%cs", anchors[-1])
@@ -3006,8 +3036,11 @@ def gate_review_fires():
     first-parent line since the last anchor) the decadal review is not a report but a block, unless the owner has
     waived it by date in REVIEW_WAIVER.  OA_REVIEW_MERGES overrides the count for the failing-path test."""
     n, _due = review_status()
-    if os.environ.get("OA_REVIEW_MERGES"):
-        n = int(os.environ["OA_REVIEW_MERGES"])
+    asked, refused = stand_in("OA_REVIEW_MERGES")
+    if refused:
+        return False, refused
+    if asked:
+        n = int(asked)
     elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
         return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
                        % review_anchor_unresolved())
@@ -3043,11 +3076,9 @@ def review_opened(text, is_commit=None):
     """(the open review's number, problems): the next review's opened block after the last anchor-commit of REVIEWS.md's
     text, or (None, why not). `is_commit(sha)` says whether the held head is a commit HEAD descends from"""
     text = text or ""
-    last = None
-    for m in re.finditer(r"anchor-commit: `?([0-9a-f]{7,40})`?", text):
-        last = m
-    after = text[last.end():] if last else text
-    entered = [int(n) for n in re.findall(r"^## Review ([0-9]+) \(entered", text[:last.end()] if last else "", re.M)]
+    last = (review_anchors(text) or [None])[-1]
+    after = text[last[1]:] if last else text
+    entered = [int(n) for n in re.findall(r"^## Review ([0-9]+) \(entered", text[:last[1]] if last else "", re.M)]
     want = (max(entered) + 1) if entered else None
     blocks = list(_OPENED.finditer(after))
     if not blocks:
@@ -3074,8 +3105,11 @@ def gate_review_opened():
     """M93 (R90-5): from REVIEW_OPEN merges since the last anchor, a review is open in REVIEWS.md, or the push fails.
     OA_REVIEW_MERGES overrides the count for the failing-path test, as review-fires reads it"""
     n, _due = review_status()
-    if os.environ.get("OA_REVIEW_MERGES"):
-        n = int(os.environ["OA_REVIEW_MERGES"])
+    asked, refused = stand_in("OA_REVIEW_MERGES")
+    if refused:
+        return False, refused
+    if asked:
+        n = int(asked)
     elif review_anchor_unresolved():              # Review 91, reader B: fail closed when the count cannot be made
         return False, ("the last review's anchor %s does not resolve on this clone: the merges since it cannot be counted"
                        % review_anchor_unresolved())
@@ -3105,8 +3139,9 @@ def review_warning():
     REVIEW_OPEN (the gate review-opened speaks there), with no anchor or one that does not resolve, or with the next review
     already open in REVIEWS.md. OA_REVIEW_MERGES overrides the count, as the review gates read it"""
     n, _due = review_status()
-    if os.environ.get("OA_REVIEW_MERGES"):
-        n = int(os.environ["OA_REVIEW_MERGES"])
+    asked, _ = stand_in("OA_REVIEW_MERGES")
+    if asked:
+        n = int(asked)
     elif review_anchor_unresolved():
         return None
     if n is None or not REVIEW_WARN <= n < REVIEW_OPEN:

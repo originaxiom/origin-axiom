@@ -796,6 +796,9 @@ def run(fetch=False, strict=False):
             report["ledger_scheduled_by_seat"][k] = report["ledger_scheduled_by_seat"].get(k, 0) + 1
     rnames = relay_ledger_names(RELAY_LEDGER.read_text(encoding="utf-8", errors="ignore")) if RELAY_LEDGER.is_file() else set()
     remotes = _remotes()
+    if os.environ.get("OA_HARVEST_PIN_OVERRIDE") and "PYTEST_CURRENT_TEST" not in os.environ:      # P-806: it stands in for the ledger, and only for a test
+        report["integrity"].append("OA_HARVEST_PIN_OVERRIDE is set outside a test: it would stand in for the ledger's pins. Unset it")
+        return report
     overrides = dict(kv.split("=", 1) for kv in os.environ.get("OA_HARVEST_PIN_OVERRIDE", "").split(",") if "=" in kv)
     main_ref = MAIN_REF if _rev(MAIN_REF) else "HEAD"
     main_frontier = set(_ls(main_ref, "frontier/"))
