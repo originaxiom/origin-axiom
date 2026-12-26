@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M174
 state: the author's ruling of 2026-12-25: all documents are read now, for Review 100, and then for every tenth review. One patch (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_THE_DOCUMENTS_READ_AGAIN): the gate documents-read, the work list, the step in the template; and review-core, which had read Review 81 since 2026-11-14, sees the reviews again. The first reading of 27 documents is in (WHAT_THE_READING_FOUND.md there): the five seal gates blind since 2026-11-06, with no silent change in the 134 files; refuted sentences on old pages; README's plan
-on: M173: the claims and the chain, each finding at its line; patches 0002 and 0003 refitted on 9aebf9ae4 (S310m)
+on: M173: the claims and the chain, second half (THEOREM_REGISTRY, LAW_MAP, GENESIS); the first half is in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THE_ROOMS_READ; the landing tests of 0002 and 0003 on 9aebf9ae4
 needs: a reader for the room of method other than this seat, which wrote parts of it
-next push: the rooms claims and the chain
+next push: the second half, and the tests' result
 
 # cld-advisor — status
 
