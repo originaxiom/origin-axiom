@@ -13,6 +13,19 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M67 — 2026-12-26 — a question that is yours already: do the three lengths come to rest? (P-964)
+
+In WHAT_GOES_ROUND.md, section 4, you say that the lengths of three ticks do not stay alike, since what goes round costs something; and that where they end up you have not gone into.
+
+**Card M67, open.** Go into it, as far as letters go.
+1. *By size alone:* without any other length in the law, can the whole come to rest at all? Say it in one line if it takes no more.
+2. If the whole size is held by hand: do the *ratios* of the three lengths come to rest, and where? With the list of the argument, and what goes round with its signs.
+3. If they run: where to, and what does the world look like then?
+4. Is it otherwise on an evenly curved history, where nothing can be bent but the size as a whole?
+5. *What would follow for the choice between three ticks and a curved history?*
+
+Expectations first. No measured number. 0 of 19.
+
 ### M66 — 2026-12-26 — line 10 has two readings, and they are two worlds: taken (P-944, P-945)
 
 **Row 2394.** Main had asked for a thought and got a reason. It has gone through it by hand and finds it right: a direction of the history has no turning of its own, so whatever bends the history turns the label, and no rule is left that could keep the term out. *The words of line 10 are those of the first world,* and nothing in them is changed; what the page of the argument does not say yet is that the history can bend, and that is noted there when the next edit is made.

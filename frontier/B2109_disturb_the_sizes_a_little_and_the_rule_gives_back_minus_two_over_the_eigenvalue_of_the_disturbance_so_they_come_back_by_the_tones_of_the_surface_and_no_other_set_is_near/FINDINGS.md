@@ -26,7 +26,7 @@ On a closed surface that is curved the same everywhere, by -1, the lengths agree
 
 (c) **The chance to be met is harmonic.** A way through x misses c if both its ends lie on one side. The chance to end in a given piece of the edge is harmonic in x (known), and so N is, on either side of c. At the distance r it is 2/pi arctan(1/sinh r): it is one on c, and falls off on both sides with the slope 2/pi. So Laplace (N) is nought off c, and on c it is a kink, - 4/pi.
 
-(d) By Green's rule the integral of u N is half that of w Laplace (N), and that is - 2/pi times the integral of w along c. With (b) the size of c changes by e times the integral of w along c. QED
+(d) By Green's rule the integral of u N is half that of w Laplace (N), and that is - 2/pi times the integral of w along c, *and besides there is what is left at the far edge.* N falls off no faster than the unrolled surface widens, so that this is, on either side, 1/pi times the length of c times the mean of w and of its slope along the line at the distance r, as r grows. **That mean dies out, and here it is needed that the surface is closed:** w is a sum of waves with L above nought, and what a wave becomes when it is made the same along c solves ((1 + x x) F')' = - L F, whose even solutions all go to nothing. With (b) the size of c changes by e times the integral of w along c. QED *[2026-12-26: the edge was left out here; sm2 found it, M62. On a surface with a hole there are waves as low as L = 1/4, of which nothing in this proof takes care.]*
 
 *So the answer to a disturbance is a potential, and the disturbance is its source.* *((b) to (d) are exact; main had done them by angles and distances first, and `verification/pull.py` has those numbers. (a) is a theorem of others for smooth disturbances on closed surfaces.)*
 
@@ -50,7 +50,7 @@ A disturbance may hang on the direction as well as on the place. It falls apart 
 
 > **What can be bent is what comes back whole.** *(sm2 had said it the other way round, of B2107: ask first what cannot be bent; M60.)*
 
-*So near the evenly curved shapes there is no other set of sizes that agrees with itself, to first order.* And if one goes a small part of the way at each step, all else dies out, each part at a pace of its own: at 1 + 2/L for a wave, at 1 for what only turns with the direction, at 1 - 2/(k (k - 1)) for a form. The low waves overshoot: with L₁ for the lowest the part has to be smaller than 2 over 1 + 2/L₁.
+*So near the evenly curved shapes there is no other set of sizes that agrees with itself by this rule, to first order.* *(By this rule: with a cost for each letter beside the size there is one for every such cost, M60.)* And if one goes a small part of the way at each step, all else dies out, each part at a pace of its own: at 1 + 2/L for a wave, at 1 for what only turns with the direction, at 1 - 2/(k (k - 1)) for a form. The low waves overshoot: with L₁ for the lowest the part has to be smaller than 2 over 1 + 2/L₁.
 
 ## 4. The rings of l and r
 
@@ -84,20 +84,20 @@ They live on the surface of all shapes, which has a hole and two points where it
 
 *(Runs of up to seventeen letters; the first ring is set to one. lllrrlr is the reverse of lllrlrr, and lllrrlrr is its own. The third tone is not at rest yet at seventeen, and is left out.)*
 
-*What went in was which letters stand crosswise in two rings, and that the large are rare.* The surface is in the crossings (sm2, M60), and its forms are in the surface; they can be read off from there.
+*What went in was which letters stand crosswise in two rings, and that the large are rare.* The surface is in the crossings (sm2, M60), and its forms are in the surface; two of them are read off here, a third nearly, and the others have their names from what one knew (sm2, M62).
 
-**What l and r have in common** is the other side: there every form is once more, and comes back as much as its partner here. *But the most comes back with the other sign,* and more and more of it the longer the runs that are let in: - 0.25, - 0.31, - 0.37, - 0.43, - 0.48, - 0.53 for runs of up to 5, 6, ... 10. That is the hole. Waves go into it as low as L = 1/4, so that this has to end at - 8. If no run is cut one may therefore go only a part of the way that is smaller than two ninths (agy-exp). B2107 went a third; that does no harm as long as the runs are cut, by main's reckoning up to thousands of letters.
+**What l and r have in common** is the other side: there every form is once more, and comes back as much as its partner here. *But the most comes back with the other sign,* and more and more of it the longer the runs that are let in: - 0.25, - 0.31, - 0.37, - 0.43, - 0.48, - 0.53 for runs of up to 5, 6, ... 10. That is the hole. Waves go into it as low as L = 1/4, so that this has to end at - 8. If no run is cut one may therefore go only a part of the way that is smaller than two ninths (agy-exp). B2107 went a third; that does no harm as long as the runs are cut, by main's reckoning up to thousands of letters. *(sm2, M62: that is how a wave rings in a box as wide as the logarithm of half the longest run; with no free number that gives - 0.24, - 0.31, - 0.37, - 0.43, - 0.49, - 0.55, and says 3,700 letters.)*
 
 ## 5. Four kinds of size, and one question
 
-*This is a reading.* B2108 sorts sizes into four kinds, and sm2 has said that the kind belongs to the theory and not to the size. One question stands behind the four: **disturb it a little; how much comes back?**
+*This is a reading.* B2108 sorts sizes into four kinds, and sm2 has said that the kind belongs to the theory and not to the size. One question stands behind the four: **disturb it a little; how much comes back?** *[2026-12-26: sm2 has gone through the table row by row (M62). **Only one row is sure, the one that says all of it.** Whether something is pulled or pushed is sure as well; how much is no property of the size, since it hangs on how a meeting is weighed (What stands against it, 3). And the first row was wrong: make l dearer and r cheaper, and nothing comes back, and yet those sizes are not locked, the rule has only not heard the stroke. So the question that carries is* does all of it come back, *that is, can it be bent.]*
 
 | what comes back | | the kind (B2108) |
 |---|---|---|
-| nothing, at once | it has not heard it | locked |
+| nothing, at once | the rule has not heard it | *no kind of its own;* a locked size has no small disturbance at all |
 | a part, or it overshoots and settles | it is pulled back | finds itself |
 | all of it | nothing pulls | stands, at any value |
-| all of it to first order, and a little more or less in the next | | slides |
+| all of it to first order, and a little more or less in the next | *at first order not to be told from the row above* | slides |
 | more than there was | it runs away and has to be held | *a fifth, which B2108 has not* |
 
 *In books on matter that changes its state disturbances are sorted just so* (Wilson; extracts in arXiv:hep-lat/9402020 and cond-mat/9309047), and there too the numbers that come out with nothing put in are of this sort: **not how large a thing is, but how much of a disturbance comes back.** Of the fifth kind is, in books, the size of the one thing that gives mass (from memory).
@@ -111,15 +111,15 @@ They live on the surface of all shapes, which has a hole and two points where it
 1. B2107 stands more firmly: its sizes are not one set among many near by.
 2. *The sizes and the tones of one surface are two sides of one thing.* That is old (Selberg). Here one sees it happen: push the sizes, and they ring.
 3. *What comes back needs no unit,* and nothing has been put in for it: **one fifteenth** of the disturbance that dies last on the surface of all shapes. It is a number of mathematics.
-4. *How strongly is it pulled back?* In books that is what a weight is: a wave weighs nothing where nothing pulls, and little where little pulls. So what is light would be what can almost be bent. *That is a better question for the light things in nature than how large they are* (P-959); nothing here answers it.
+4. *How strongly is it pulled back?* In books that is what a weight is: a wave weighs nothing where nothing pulls, and little where little pulls. *So what weighs nothing is what can be bent.* Whether what is light is what can *almost* be bent is asked in P-959; nothing here answers it, and *almost* is a word for how much.
 
 ## What stands against it
 
 1. *First order only, and closed surfaces.* Section 4 is computed with runs that are cut off, and the last tones are still up to seven in a hundred off. That one gets there from far away is not shown.
 2. (a) of theorem 1, and with it (d) of theorem 2, is a theorem of others, for smooth disturbances.
 3. **The multiples hang on each meeting counting one.** If a meeting is weighed by its angle the sizes stay the same (agy-exp, row 2386), and what comes back does not. *Only the bare count knows no shape beforehand.*
-4. Both that have gone through it had the same books in their heads. Nobody hostile has read it yet.
-5. Section 5 sorts; it explains no size in nature. It is mathematics of surfaces, and that anything in nature rings in this way is not said.
+4. Both that have gone through it had the same books in their heads. *sm2 has read it hostilely (M62): the formula stands; a step was missing in the first proof, and the table of section 5 had promised too much; both are mended at the place.*
+5. *(A push that stays, and not a stroke, has its own page: B2110.)* Section 5 sorts; it explains no size in nature. It is mathematics of surfaces, and that anything in nature rings in this way is not said.
 
 ## Not claimed
 

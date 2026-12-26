@@ -20600,6 +20600,20 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2110": {
+   "slug": "a push that stays changes the sizes everywhere and the curving only where it has a source though the rule speaks of whole ways and of no place",
+   "motifs": [
+    "markov_cubic"
+   ],
+   "refs": [
+    "B915",
+    "B927"
+   ],
+   "obstacle": "numerology",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B211": {
    "slug": "metallic arithmetic geometric faces",
    "motifs": [

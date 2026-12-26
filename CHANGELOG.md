@@ -1,5 +1,13 @@
 # Changelog
 
+## S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)
+
+- **B2110 (PROVED,** to first order, on closed evenly curved surfaces; from B2109 in three lines**):** under a small push P that stays the sizes that agree with themselves are the lengths on a surface curved by - 1 less Laplace of P. The seal of 15:08 is open. P-960 closed.
+- The path says it in two sentences.
+- **B2109 mended after a hostile reading** (sm2, M62): what is left at the far edge stands in the first proof now, and why it dies out; the table of the kinds of size says what of it is sure, and one row was wrong; *by this rule*; two forms are read off and not all.
+- P-964 entered: do the lengths of three ticks come to rest?
+- Row 2399 (agy-exp, M145, blind). Notes M146, M127 (the SM seat, hostile), M67 (sm3, open). Pins moved.
+
 ## S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)
 
 - P-962 (they go round each other) and P-963 (what a crowd does to what can be bent, if a meeting counts) entered, each with main's answer sealed: d3ea8b65600d737de81b67e5a4cd0f6ff8bf3824b526782f26e4bb54496ba08d; 331fc9fe99ac0f552a5267da1af90e6f5ae729aea0b9abda73e57ea6a964af2a and b0f3736db31b300dcb5b921ecf07fccf085c1b9936def4435888a80de4fa9f25.

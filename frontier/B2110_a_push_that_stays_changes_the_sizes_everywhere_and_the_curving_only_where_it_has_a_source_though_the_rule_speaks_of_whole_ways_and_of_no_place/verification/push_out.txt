@@ -1,0 +1,12 @@
+a push that is nought from 1.5 on
+  way at 0.0 : the size changes by +0.656905 ; given back by those who meet it -0.562157, and the push itself +1.219048, together +0.656890
+  way at 0.7 : the size changes by +0.050267 ; given back by those who meet it -0.325541, and the push itself +0.375817, together +0.050275
+  way at 1.2 : the size changes by -0.124755 ; given back by those who meet it -0.135025, and the push itself +0.010260, together -0.124765
+  way at 1.8 : the size changes by -0.041677 ; given back by those who meet it -0.041663, and the push itself +0.000000, together -0.041663
+  way at 2.5 : the size changes by -0.010361 ; given back by those who meet it -0.010362, and the push itself +0.000000, together -0.010362
+  at 0.5 : the sizes there are off by +0.38779, the curving by +3.32619, minus Laplace of the push +3.32619
+  at 1.0 : the sizes there are off by -0.01305, the curving by -1.51621, minus Laplace of the push -1.51621
+  at 1.4 : the sizes there are off by -0.04779, the curving by -0.28907, minus Laplace of the push -0.28907
+  at 1.6 : the sizes there are off by -0.03195, the curving by +0.00000, minus Laplace of the push +0.00000
+  at 2.0 : the sizes there are off by -0.01422, the curving by -0.00000, minus Laplace of the push +0.00000
+  at 3.0 : the sizes there are off by -0.00191, the curving by +0.00000, minus Laplace of the push +0.00000

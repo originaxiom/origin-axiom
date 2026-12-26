@@ -1,0 +1,43 @@
+{
+ "id": "B2110",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2109",
+  "B2107"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind answer, M145, with the cone and the bending",
+  "sm2's sentence on what comes in with a meeting, M60"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the rule of B2107, a size is how often one is met by all, with a small push for every ring that stays",
+  "object": "the sizes that agree with themselves under the push, and the surface whose lengths they are",
+  "reach": "class",
+  "hypotheses": "first order only; closed surfaces that are curved the same everywhere; a push that hangs on the place alone, by a smooth function with mean nought; what B2109 borrows is borrowed here; section 3, on a space, is main's alone; that the source of a push be called a weight is a reading"
+ },
+ "claim_one_line": "A PUSH THAT STAYS (three lines from B2109; data-free; no history picked): let every ring get, beside how often it is met, a small push that stays, the sum along it of a function P of the place; then the sizes that agree with themselves are to first order the lengths on a surface whose curving is -1 less Laplace of P, so that the sizes change everywhere, and the curving only where the push has a source, though the rule speaks of whole ways and of no place; a lump makes the tip of a cone and leaves all else evenly curved, as a weight does in books in a world with two directions of space (that name is a reading); a push along a bending has no answer near by; found blind by agy-exp before any run (M145).",
+ "weave_or_thread": "weave (all histories together, none picked and none to be left out)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that a push changes the curving only where it has a source",
+   "scope": "closed surfaces that are curved the same everywhere, to first order",
+   "by": "the theorem of section 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "the rule itself, and that there is a push",
+   "scope": "the whole page",
+   "by": "B2107, What stands against it, 2 and 3; here section 1"
+  }
+ ],
+ "opens_frame": false
+}

@@ -23335,3 +23335,21 @@ Two others have the questions now and do not know what we think.
 Meanwhile somebody has gone through the old pages and put four small things right that nobody had been looking for.
 
 0 of 19.
+
+## 2026-12-26 — A push that stays (S311k)
+
+First we had struck them. Then we leaned.
+
+Every ring was given a little more than its due, here more and there less, and it stayed so. We asked what the sizes would do about it, and wrote the answer down before we knew whether it was one.
+
+They change everywhere. A way that never comes near the push has another size than before, because those who cross it have been there. That was to be expected: everybody has to do with everybody.
+
+And then one looks how the surface is curved on which these are the lengths. Away from the push nothing has happened to it. Nothing at all. It is off just where somebody leans, and by just as much.
+
+The rule knows no places. It knows whole ways, and who meets whom. *And out comes a law that says of each place what is there.*
+
+The other one had the question without our answer. It wrote the same, and at the end, where we had asked what struck it, it wrote what had struck us.
+
+There are books in which a weight does this, in a world that is flat like a sheet: it makes the tip of a cone and leaves the rest alone. We have written down that this is a likeness. Somebody is asked to tear it up.
+
+0 of 19.

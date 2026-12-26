@@ -1,0 +1,5 @@
+distance 0.1 : a line in a plane 0.9364, 2/pi arctan(1/sinh r) 0.9364 ; a flat surface in a space 0.9003, 1 - tanh r 0.9003
+distance 0.5 : a line in a plane 0.6942, 2/pi arctan(1/sinh r) 0.6942 ; a flat surface in a space 0.5379, 1 - tanh r 0.5379
+distance 1.0 : a line in a plane 0.4488, 2/pi arctan(1/sinh r) 0.4488 ; a flat surface in a space 0.2384, 1 - tanh r 0.2384
+distance 2.0 : a line in a plane 0.1713, 2/pi arctan(1/sinh r) 0.1713 ; a flat surface in a space 0.0360, 1 - tanh r 0.0360
+Laplace of the one 0, of the other 0

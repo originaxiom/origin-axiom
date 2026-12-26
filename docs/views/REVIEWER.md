@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1806** |
-| words of findings prose | **1,749,899** |
+| research arcs with findings | **1807** |
+| words of findings prose | **1,751,701** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1806** (100.0 %) |
+| arcs carrying an authored verdict | **1807** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1294 |
+| PROVED | 1295 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2109`** (2937 words, 0 locks)  
-“HOW THE SIZES COME BACK (its parts known; the formula not found in print; data-free; no history picked): disturb the sizes that agree with themselves a little, by a function of the place, and one use of the rule of B2107 gives back the potential of the disturbance, which on a wave with the eigenvalue L is -2/L of the wave, because the chance that a way through a point is met by a given closed way is harmonic; what only turns with the direction is gone after one use, and a form of weight 2k, k even, comes back as 2/(k(k-1)) of itself, so that only k = 2 comes back whole, the changes of the surface's own shape, and to first order there is no other set of sizes near the evenly curved ones; for the rings of l and r the greatest that comes back of what only the order can hear is computed to go to one fifteenth, and the shares of nine rings in it are the sums of Ramanujan's form of weight twelve along them; two proofs, one of them by agy-exp, blind and before any run (M143).”  
-`B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md`
+**PROVED — `B2110`** (1402 words, 0 locks)  
+“A PUSH THAT STAYS (three lines from B2109; data-free; no history picked): let every ring get, beside how often it is met, a small push that stays, the sum along it of a function P of the place; then the sizes that agree with themselves are to first order the lengths on a surface whose curving is -1 less Laplace of P, so that the sizes change everywhere, and the curving only where the push has a source, though the rule speaks of whole ways and of no place; a lump makes the tip of a cone and leaves all else evenly curved, as a weight does in books in a world with two directions of space (that name is a reading); a push along a bending has no answer near by; found blind by agy-exp before any run (M145).”  
+`B2110_a_push_that_stays_changes_the_sizes_everywhere_and_the_curving_only_where_it_has_a_source_though_the_rule_speaks_of_whole_ways_and_of_no_place/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  
