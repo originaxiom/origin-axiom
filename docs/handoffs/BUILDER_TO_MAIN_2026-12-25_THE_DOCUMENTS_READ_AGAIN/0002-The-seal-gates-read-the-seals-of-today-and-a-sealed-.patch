@@ -1,6 +1,6 @@
-From 4a6b667eb17d430de7d5ff63fa009fa574a000bf Mon Sep 17 00:00:00 2001
+From 2c593cfade6ba502245b7a8d24574106ce53dcf1 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 23:55:55 +0000
+Date: Sat, 26 Dec 2026 00:38:13 +0000
 Subject: [PATCH 2/3] The seal gates read the seals of today, and a sealed
  text's hash stands on main before the text (from the reading of the
  documents)
@@ -8,23 +8,24 @@ Subject: [PATCH 2/3] The seal gates read the seals of today, and a sealed
 ---
  CHANGELOG.md                   |  8 ++++
  PROGRESS_LOG.md                |  7 +++
+ README.md                      |  2 +-
  docs/PRACTICES.md              | 11 +++++
  docs/views/CONTEXT_RECOVERY.md |  2 +-
  docs/views/THE_SPINE.md        |  3 +-
  scripts/gates/gates.py         | 67 +++++++++++++++++++++++++---
  tests/GATE_CONTROLS.json       |  1 +
  tests/test_seals_of_today.py   | 79 ++++++++++++++++++++++++++++++++++
- 8 files changed, 170 insertions(+), 8 deletions(-)
+ 9 files changed, 171 insertions(+), 9 deletions(-)
  create mode 100644 tests/test_seals_of_today.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 6f32a01a7..8bccf06c4 100644
+index 2a250c8e4..bc9c3d0fc 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S310k THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
++## S310m THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)
 +
 +- **`seal-immutable`** and four more seal gates looked for file names that no arc after B1841 (2026-11-06) has, and said ok of nothing. It reads `CARD.md`, `EXPECTATIONS*` and `verification/sealed/*` now. The
 +  history of the seven weeks was gone through: 134 sealed files, five of them changed, each by an addition or a correction that says so, and none in silence. The five are named in the gate.
@@ -32,17 +33,17 @@ index 6f32a01a7..8bccf06c4 100644
 +- The older seal gates say in which arc the newest file they read is, so that a blind one shows.
 +- `docs/PRACTICES.md` has the rule. Test: `tests/test_seals_of_today.py`.
 +
- ## S310k THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)
+ ## S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)
  
- - **Step 7 of the reviews' protocol,** all documents read room by room, had stopped: no review after 57 shows a trace of it. It was in the protocol and not in the template, and no gate asked for it. By the
+ - **`docs/THE_ARGUMENT.md`** after sm2's hostile reading (M45, row 2308): four joints mended, three meanings of *stand* kept apart, one line that was missing. **Why three** is mended in B2085, the law map and the path: the directions of a space, and not two records and a tick.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index bd9d762c1..737d2c503 100644
+index d39593ab3..e03653f5b 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22912,3 +22912,10 @@
- from another. A watchman who was to look after the reviews had been reading the same old one for six weeks and saying that all was well.
+@@ -22925,3 +22925,10 @@
+ **And then, from the side, the same three once more.** What stands if nothing is chosen? was the question, and no space was allowed, no length, no letter. Two records and a turn. What stands is as many things as the history has a number for: one on the tick, four on three ticks. And the four are one and three, and there the three does come from the two. *It is not that three. Or it is, on that one history.* We do not know yet, and somebody has been asked who has nothing to gain.
  
- **What changed.** All pages are read now, and again at every tenth review. Without it the next review is not let in. The watchman can see the new ones.
+ 0 of 19.
 +
 +## 2026-12-25 — The guard who watched an empty drawer (S310j)
 +
@@ -50,6 +51,19 @@ index bd9d762c1..737d2c503 100644
 +old one and reported every day that nothing had been touched.
 +
 +**What changed.** He watches the new drawer. We went through everything that was in it meanwhile: nothing had been changed in secret. And each guard says now what he last saw.
+diff --git a/README.md b/README.md
+index 309ed43d2..cbc0601d2 100644
+--- a/README.md
++++ b/README.md
+@@ -24,7 +24,7 @@
+ | arcs with a verdict | 1785: 1273 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | points in the register | 935: 329 open (queued work, leads, and questions not yet decided), 606 closed |
+ | the last review | Review 100 (2026-12-25), anchor `90764171f` |
+-| the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
++| the last landing | 2026-12-25; its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+ 
+ ## Start here
 diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
 index 46d5188ce..39a9e76df 100644
 --- a/docs/PRACTICES.md
@@ -70,27 +84,27 @@ index 46d5188ce..39a9e76df 100644
 +
 +**What it cannot see.** A hash put on main after the answer was known to its writer, and before the text. And a new name for a seal: so an old seal gate says in which arc its newest file is.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 42e9a8d2c..db08a5ab2 100644
+index 57672cb40..c63763c35 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -165,6 +165,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310k THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
- - “S310k THE DOCUMENTS ARE READ AGAIN, AND A CHECK THAT HAD STOPPED SEEING THE REVIEWS (P-885; the author's ruling) (2026-12-25)”
++- “S310m THE SEAL GATES READ THE SEALS OF TODAY (P-885; from the reading of the documents) (2026-12-25)”
+ - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
+ - “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
  - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
- - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
 @@ -172,7 +173,6 @@
+ - “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
  - “S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)”
  - “S310g THE CEILING OF THIS ROAD (B2086; P-927, P-928) (2026-12-25)”
- - “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
--- “S310e WHAT WOULD FORCE THE COUPLING (K11); A STEP BACK; THE CEILING OF THIS ROAD (P-927) (2026-12-25)”
+-- “S310f EVERYTHING THAT CAN CHANGE (B2085; P-904, P-926) (2026-12-25)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
-index 5989b1c48..d2b89414c 100644
+index 7482a13fe..6f8a5ffd1 100644
 --- a/docs/views/THE_SPINE.md
 +++ b/docs/views/THE_SPINE.md
 @@ -2,7 +2,7 @@
@@ -102,12 +116,11 @@ index 5989b1c48..d2b89414c 100644
  
  
  ## 2026-05-22
-@@ -2048,4 +2048,5 @@
- - — `test_queue_small_record.py`
- - — `test_review100_m169.py`
- - — `test_scoreboard_frame_e_m164.py`
+@@ -2052,3 +2052,4 @@
+ ## 2026-12-26
+ 
+ - — `test_documents_read.py`
 +- — `test_seals_of_today.py`
- - — `test_suite_collects_m163.py`
 diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
 index ae6f4db8e..ba1759e03 100644
 --- a/scripts/gates/gates.py
