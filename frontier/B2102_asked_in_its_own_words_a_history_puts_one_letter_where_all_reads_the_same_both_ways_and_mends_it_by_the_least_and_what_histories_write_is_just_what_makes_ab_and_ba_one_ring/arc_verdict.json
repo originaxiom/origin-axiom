@@ -1,0 +1,49 @@
+{
+ "id": "B2102",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2090"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat's B2081 on words and their reverses is named beside section 6; the question is the author's (P-947)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "words of two letters whose order matters, read backwards and closed to a ring; no number, no space, no length",
+  "object": "what a history of adds and exchanges writes, and which words make ab and ba one ring",
+  "reach": "class",
+  "hypotheses": "the mathematics is known (de Luca, Pirillo, Birman and Series, and others) and made again by machine for every word up to a length; that the question is the one to ask is put in"
+ },
+ "claim_one_line": "ASKED IN ITS OWN WORDS, WHAT DOES A HISTORY DO? (PROVED, known mathematics made again; data-free; no history picked): when what is written reads the same both ways either letter may be put, and then the least is written that makes it read the same both ways again; this rule and the two moves are one thing; the two records after any history, side by side in the one order and in the other, differ in the last two letters only; a word makes the rings of ab and of ba one ring just if a history writes it, tried on all 65,535 words of up to fifteen letters by a search that knows of no history; what reads the same both ways has one of three middles, never a fourth, and the tick takes them round; no history makes a ring remember that did not or forget that did, and a ring needs three of each letter before it can be told from itself read backwards; every ring is a seed with a history, and all closed histories of this record grow from the least seed, a single letter, which alone never crosses its own track.",
+ "weave_or_thread": "weave (every row of choices, none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that what histories write is just what makes the two orders one ring",
+   "scope": "words of two letters",
+   "by": "theorem 3 (Pirillo), and every word of up to fifteen letters"
+  },
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that a history can neither make a ring remember nor make it forget",
+   "scope": "rings of two letters under choices and exchanges",
+   "by": "theorem 6"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "the question, what makes the difference disappear when the row is closed",
+   "scope": "it stands where the two moves stood",
+   "by": "What stands against it, 2"
+  }
+ ],
+ "opens_frame": false
+}

@@ -20310,7 +20310,7 @@
    ],
    "refs": [],
    "obstacle": "measure",
-   "obstacle_conf": 19,
+   "obstacle_conf": 20,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -20454,6 +20454,37 @@
    "obstacle_conf": 4,
    "status": "banked",
    "domain": "dynamics"
+  },
+  "B2102": {
+   "slug": "asked in its own words a history puts one letter where all reads the same both ways and mends it by the least and what histories write is just what makes ab and ba one ring",
+   "motifs": [
+    "closing",
+    "golden",
+    "quasicrystal",
+    "firewall"
+   ],
+   "refs": [
+    "B530",
+    "B532",
+    "B535"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 2,
+   "status": "dead",
+   "domain": "topology"
+  },
+  "B2103": {
+   "slug": "all paths at once and none chosen what a straight way from the hole becomes has shares that add up to one for any lengths and on a closed history to nothing after two rounds and not after one",
+   "motifs": [
+    "closing",
+    "eisenstein",
+    "golden"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B210": {
    "slug": "dual mckay hyperbolic",

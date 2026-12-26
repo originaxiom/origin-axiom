@@ -33,6 +33,10 @@ def test_the_shape_is_held_and_the_size_is_not():
     import what_holds_the_shape as w
     assert [w.trace24(d) for d in ((1, -1, -1), (-1, 1, -1), (-1, -1, 1), (-1, -1, -1))] == [0]*4 and w.trace24((1, 1, 1)) == 24 and w.FERMIONS > w.BOSONS
     f, e = w.box(0, 0, 8), .05; assert abs(w.box(e, 0, 8) - w.box(-e, 0, 8)) < .05*(w.box(e, 0, 8) - f) + 1e-2*f*e and all(w.box(*p, 8) > f for p in ((e, 0), (-e, 0), (0, e), (0, -e), (e, -e), (e, e), (.7, -.2), (-.5, .9)))
+def test_with_the_turns_the_sign_is_the_other_way():
+    """section 6, point 5, corrected: the shifts alone push, all motions together pull; three copies are too few by far; equal edges are not the least"""
+    import with_the_turns as t; assert t.energy(1, 1, 1) < 0 and t.energy(1, 1, 1, parted=True) < 0 and t.energy(1, 1, 1, twice=True) < 0 and 3*256*t.shifts(1, 1, 1) - (24*5 + 14)*t.shifts(1, 1, 1) > 0
+    assert [next(n for n in range(60) if t.energy(1, 1, 1, families=n, parted=p) > 0) for p in (False, True)] == [20, 7] and t.energy(1.2, 1/1.2, 1) < t.energy(1, 1, 1)
 def test_which_are_curved():
     """the rule read off the letters, on the committed list of all odd histories of up to ten adds; two of them made again if SnapPy is here"""
     import which_curved as wc

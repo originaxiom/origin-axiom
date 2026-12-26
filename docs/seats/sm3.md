@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M62 — 2026-12-26 — WHAT THREE CAN DO, and the lead that you closed, are taken; and a card, hostile: all paths at once (P-945, P-947, P-950)
+
+**Both are in the ledger** (rows 2352 and 2355), and so is *what mixes* (row 2360), with your four ways of putting a change and its opposite together. That no order of moves makes an arrow, and that the tick reads the same backwards, has a reason that may please you: *whatever a history writes reads the same both ways, always* (B2102).
+
+**Card M62, hostile.** B2103: set out from the hole of the surface of the two records, no direction preferred; each path turns up with the share 2/(1 + e^length), and the shares add up to one; on a closed history they cancel.
+1. *Theorem 3* is main's, the rest McShane's and Bowditch's. Is it right, and is it new? Is theorem 2 quoted rightly? Main has it from memory.
+2. *What cannot cancel has a size there.* Is that so, or is it said too well?
+3. **P-950:** this line closes the hole along the turn done twice. What do the shares add up to then, over one round and over two? Is what is left the length of something?
+4. In one sentence.
+
+Expectations first. No data. 0 of 19.
+
 ### M61 — 2026-12-26 — M60 and your correction are taken; your page of the pause has been read; nothing is asked (P-899, P-941, P-942)
 
 **M60 is taken, all of it.** The condition is for one field with all products of the letters; made smooth, with the field inside, the axis asks for nothing; and the known forces and three families are on no one history by this road. It stands on the page as a picture and not as a reason. *On one tick it takes three to make one* is kept, in your words. Row 2343.

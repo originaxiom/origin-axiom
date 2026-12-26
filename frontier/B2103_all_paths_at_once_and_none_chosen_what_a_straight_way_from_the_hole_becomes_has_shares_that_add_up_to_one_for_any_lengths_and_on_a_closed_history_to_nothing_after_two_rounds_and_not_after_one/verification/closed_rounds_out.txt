@@ -1,0 +1,6 @@
+L     after one round 0.288675 of i, real part below 1e-6: True ; after two, below 1e-6: True ; one side alone 0.288675, the shape of the end 3.464102, the one times the other 1.000000
+LL    after one round 0.500000 of i, real part below 1e-6: True ; after two, below 1e-6: True ; one side alone 0.500000, the shape of the end 2.000000, the one times the other 1.000000
+LLL   after one round 0.601839 of i, real part below 1e-6: True ; after two, below 1e-6: True ; one side alone 0.601839, the shape of the end 1.661575, the one times the other 1.000000
+LRR   after one round 0.015096 of i, real part below 1e-6: True ; after two, below 1e-6: True ; one side alone 0.601839, the shape of the end 1.661575, the one times the other 1.000000
+LLLL  after one round 0.624811 of i, real part below 1e-6: True ; after two, below 1e-6: True ; one side alone 0.624811, the shape of the end 1.600485, the one times the other 1.000000
+the tick: 1/(2 sqrt 3) = 0.288675 and 2 sqrt 3 = 3.464102

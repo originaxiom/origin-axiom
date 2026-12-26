@@ -1,0 +1,49 @@
+{
+ "id": "B2103",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2102"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the closed line's and the SM seat's wish for a relation that holds whatever the sizes are (rows 2348, 2351)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a surface with one hole, closed to a point, whose two ways round are the records, with lengths of constant curving; and the closed histories with the hole left open",
+  "object": "the shares 2/(1 + e^length) of all closed ways that never cross their own track",
+  "reach": "class",
+  "hypotheses": "lengths are put in; the theorems are McShane's, Birman and Series', and Bowditch's, and their numbers are made again; the last is quoted from memory"
+ },
+ "claim_one_line": "ALL PATHS AT ONCE, AND NONE CHOSEN (PROVED by McShane and Bowditch; made again from the geometry; data-free; every history stands in it): give the two records any lengths and set out from the hole straight ahead, no direction preferred; nearly every way crosses its own track, the loop drawn by then is one that a history writes, each has the share 2/(1 + e^length), and the shares add up to one whatever the lengths are; on a history that closes on itself they add up to nothing, and one side of them gives one over the shape of the end; if it closes with the two records exchanged one round leaves a number with no real part, 1/(2 sqrt 3) of i on the tick, and the next round takes it back; so what cannot cancel has a size there and is no count.",
+ "weave_or_thread": "weave (all paths together, none picked; the five closed histories of the table are examples)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that the shares of all paths add up to one",
+   "scope": "every surface with one hole and two ways round, with any lengths",
+   "by": "theorem 1 (McShane)"
+  },
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that one round of a history that closes with the two exchanged leaves a number with no real part",
+   "scope": "closed odd histories with the hole left open",
+   "by": "theorem 3, from Bowditch's"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "lengths, and that one sets out from the hole with no direction preferred",
+   "scope": "both put in",
+   "by": "What stands against it, 2"
+  }
+ ],
+ "opens_frame": false
+}

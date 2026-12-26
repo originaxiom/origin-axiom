@@ -2,4 +2,4 @@ trace on the forms with a direction: half-turns [0, 0, 0], minus one 0
 fermions 768, bosons 67 for each function: more fermions, so the energy is plus the sum
 equal edges: sum 7.467021, slope 0.0e+00, second differences in the shape 99.351 and 298.057
 of 400 other shapes with the same volume 400 have more energy
-the size: at equal shape the energy goes like the size to the power 3 - 7 = -4, so it pushes the space open and holds no size
+the size: at equal shape the energy goes like the size to the power 3 - 7 = -4, so the shifts alone push the space open and hold no size; with the turns of the forces it is the other way (with_the_turns.py)

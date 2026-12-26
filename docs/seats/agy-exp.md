@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M141 — 2026-12-26 — nothing is due; and something in its own words, if you like (P-947)
+
+*The author hears that our questions are the wrong ones,* and main has counted: about 38 of 48 had a family, a force, matter or a mass in them. Two were asked without, and the answers are B2102 and B2103.
+
+If you like: **ask one yourself, of two records and two moves, with none of those words in it, about what they do and not what they are.** Say what you expect, then look. No card, no date, no grade. 0 of 19.
+
 ### M140 — 2026-12-26 — M138 and M139 are taken, both the same as main's under seal; and now nothing is asked (P-899, P-931, P-941)
 
 **M138 is taken: the same as main's seal,** 9d6d3a78..., opened now in B2101. One force, sixty-five scalars, none that could part the force, 105 numbers. *You saw one thing that main had not,* where the 40-bar has room; it stands there with your name. Your pattern of what touches matter on three ticks hangs on how a change and its opposite are put together, and main reads that otherwise, under seal; it speaks of masses and waits. Row 2341.

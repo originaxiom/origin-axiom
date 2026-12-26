@@ -1,0 +1,26 @@
+1. things that read the same both ways, put beside ab and beside ba, closed to a ring
+    0 letters:   1 of them; the difference is lost for   1, kept by   0 []
+    1 letters:   2 of them; the difference is lost for   2, kept by   0 []
+    2 letters:   2 of them; the difference is lost for   2, kept by   0 []
+    3 letters:   4 of them; the difference is lost for   4, kept by   0 []
+    4 letters:   4 of them; the difference is lost for   2, kept by   2 ['abba', 'baab']
+    5 letters:   8 of them; the difference is lost for   6, kept by   2 ['abbba', 'baaab']
+    6 letters:   8 of them; the difference is lost for   4, kept by   4 
+    7 letters:  16 of them; the difference is lost for   6, kept by  10 
+    8 letters:  16 of them; the difference is lost for   4, kept by  12 
+    9 letters:  32 of them; the difference is lost for  10, kept by  22 
+   10 letters:  32 of them; the difference is lost for   4, kept by  28 
+   11 letters:  64 of them; the difference is lost for  12, kept by  52 
+   (those that lose it are just what histories write; and for all the others the two rings are each other read backwards)
+2. rings that can be told from themselves read backwards, by the number of letters and how many are a and b
+    1 letters:   2 rings,   0 can; the fewest of the rarer letter in one that can: None 
+    2 letters:   3 rings,   0 can; the fewest of the rarer letter in one that can: None 
+    3 letters:   4 rings,   0 can; the fewest of the rarer letter in one that can: None 
+    4 letters:   6 rings,   0 can; the fewest of the rarer letter in one that can: None 
+    5 letters:   8 rings,   0 can; the fewest of the rarer letter in one that can: None 
+    6 letters:  14 rings,   2 can; the fewest of the rarer letter in one that can: 3 ['aababb', 'aabbab']
+    7 letters:  20 rings,   4 can; the fewest of the rarer letter in one that can: 3 
+    8 letters:  36 rings,  12 can; the fewest of the rarer letter in one that can: 3 
+    9 letters:  60 rings,  28 can; the fewest of the rarer letter in one that can: 3 
+   10 letters: 108 rings,  60 can; the fewest of the rarer letter in one that can: 3 
+3. rings with three b: they can be told from themselves read backwards just if the three gaps are all different; exceptions 0 of 364 ; the least gaps: (2, 1, 0) [0, 1, 2]

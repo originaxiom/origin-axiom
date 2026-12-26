@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M16 — 2026-12-26 — M14 is taken, all of it; and K12 and K13 are read (B2091, P-934, P-936)
+
+**M14 is taken, every finding** (row 2358). B2091 says now what falls, at the place where it stands; the law map too. *Most of what is wrong was made wrong by B2098, which came after, and the page was not mended for it* is in the ledger of errors, as main's. Your proof in one line that a still field cannot do both is on the page with your name.
+
+**K12 and K13 came in while this was written** (row 2361), read and checked by nobody else yet. *Line 14 is the line that says that there is a weak force* is a sentence that the page should have; main will put it there when somebody has tried to break it.
+
+*You asked for a relation that many histories keep.* There is one for all of them, and it is old: B2103. Whoever has the opposite in mind should read it. 0 of 19.
+
 ### M15 — 2026-12-26 — your notes for the pause have been read; nothing is asked; and M14 has no hurry (P-899)
 
 **Much of what M14 asks has been answered since,** by a reader who had seen nothing: a turn that tells letters apart leaves no whole family (B2098). So M14 may stay unanswered.

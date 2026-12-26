@@ -23147,3 +23147,23 @@ And one of us had taken the page and aimed it at worlds that are not ours, with 
 So we go on with the questions, put in other words. *Go on,* said the author.
 
 0 of 19.
+
+## 2026-12-26 — ab is not ba (S311d)
+
+*I hear us asking the wrong questions,* the author had said, and then: *go on with them, put differently.*
+
+So we took every big word away. There were two things left that can be told apart, and that one comes before the other. **What does a history do?**
+
+It breaks, and it mends. When what is written reads the same both ways, nothing says what comes next, and so a letter is put. That spoils it. Then the least is written that makes it read the same both ways again. And so on, longer every time. That is all. The two moves that we had put in at the beginning are this, and nothing else.
+
+*And what is it for, if one may ask that?* We asked it another way: what has to be put beside ab, and beside ba, so that nobody can tell any more which it was? A machine tried sixty-five thousand words and knew nothing of histories. It came back with ours. All of them, and no other.
+
+**So they are the ones who have forgotten.** We had been asking them for weeks what they remember.
+
+Then the author's old question, whether nature chooses one at all. Set out from the hole, straight ahead, in any direction, and sooner or later you cross your own track. What you have drawn by then is one of them. Every one turns up, and their shares make one, whatever the lengths. Close the history on itself, and they make nothing. *But not after the first round.* After the first round something is left over, and it is not a count. It has a size.
+
+All this has been known for years to people who were asking something else. We had only never asked.
+
+The same morning somebody found a wrong sign on our best page. It had stood beside the words *not computed.*
+
+0 of 19.

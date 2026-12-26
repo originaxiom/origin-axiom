@@ -1,0 +1,4 @@
+equal edges: shifts 7.47, half-turns 242.4, mirrors 417.4
+three copies: shifts alone +4734 ; the force whole -31034 ; parted by a sign -7119 ; with matter counted twice, as B2080 had it: -25299 and -1384
+copies needed before it is pushed open: whole 20 , parted 7
+of 400 other shapes of the same volume, lower than equal edges: whole 374 , parted 158

@@ -19,4 +19,4 @@ if __name__ == '__main__':
     e = 1e-3; f0 = box(0, 0); huu = (box(e, 0) + box(-e, 0) - 2*f0)/e**2; hvv = (box(0, e) + box(0, -e) - 2*f0)/e**2; huv = (box(e, e) + box(-e, -e) - box(e, -e) - box(-e, e))/(4*e*e)
     ev = np.linalg.eigvalsh([[huu, huv], [huv, hvv]]); print('equal edges: sum %.6f, slope %.1e, second differences in the shape %.3f and %.3f' % (f0, abs(box(e, 0) - box(-e, 0))/(2*e), *ev))
     rng = np.random.default_rng(1); worse = sum(box(*p) > f0 for p in rng.uniform(-1, 1, size=(400, 2))); print('of 400 other shapes with the same volume %d have more energy' % worse)
-    print('the size: at equal shape the energy goes like the size to the power 3 - 7 = -4, so it pushes the space open and holds no size')
+    print('the size: at equal shape the energy goes like the size to the power 3 - 7 = -4, so the shifts alone push the space open and hold no size; with the turns of the forces it is the other way (with_the_turns.py)')

@@ -1,0 +1,21 @@
+ 1 letters:    2 rings,    2 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 2 letters:    3 rings,    2 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 3 letters:    4 rings,    2 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 4 letters:    6 rings,    3 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 5 letters:    8 rings,    4 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 6 letters:   14 rings,    7 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 7 letters:   20 rings,   12 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 8 letters:   36 rings,   23 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+ 9 letters:   60 rings,   42 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+10 letters:  108 rings,   81 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+11 letters:  188 rings,  152 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+12 letters:  352 rings,  293 of them seeds; memory lost or made on the way, or a history that does not lead back: 0
+the seeds with up to seven letters: how often the path crosses its own track, and whether it can be told from itself run backwards
+   1 [('a', 0, ''), ('b', 0, '')]
+   2 [('aa', None, ''), ('bb', None, '')]
+   3 [('aaa', None, ''), ('bbb', None, '')]
+   4 [('aaaa', None, ''), ('aabb', 1, ''), ('bbbb', None, '')]
+   5 [('aaaaa', None, ''), ('aaabb', 2, ''), ('aabbb', 2, ''), ('bbbbb', None, '')]
+   6 [('aaaaaa', None, ''), ('aaaabb', 3, ''), ('aaabbb', 4, ''), ('aababb', 2, 'remembers'), ('aabbab', 2, 'remembers'), ('aabbbb', 3, ''), ('bbbbbb', None, '')]
+   7 [('aaaaaaa', None, ''), ('aaaaabb', 4, ''), ('aaaabbb', 6, ''), ('aaababb', 4, 'remembers'), ('aaabbab', 4, 'remembers'), ('aaabbbb', 6, ''), ('aabaabb', 2, ''), ('aababbb', 4, 'remembers'), ('aabbabb', 2, ''), ('aabbbab', 4, 'remembers'), ('aabbbbb', 4, ''), ('bbbbbbb', None, '')]
+rings of up to ten letters (no ring that is one ring gone round more than once): 226 ; (never crosses its own track, grown from a single letter): {(True, True): 33, (False, False): 193} ; the number of crossings is the seed's: 226 of 226 []

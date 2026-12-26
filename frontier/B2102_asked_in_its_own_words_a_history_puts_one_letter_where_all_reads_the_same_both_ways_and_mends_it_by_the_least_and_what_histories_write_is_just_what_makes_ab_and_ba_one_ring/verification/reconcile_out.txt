@@ -1,0 +1,19 @@
+letters put beside | words tried | that make ab and ba one ring | written by a history | the same? | numbers below n + 2 with no factor in common with it
+                 0 |           1 |                            1 |                    1 |      True | 1
+                 1 |           2 |                            2 |                    2 |      True | 2
+                 2 |           4 |                            2 |                    2 |      True | 2
+                 3 |           8 |                            4 |                    4 |      True | 4
+                 4 |          16 |                            2 |                    2 |      True | 2
+                 5 |          32 |                            6 |                    6 |      True | 6
+                 6 |          64 |                            4 |                    4 |      True | 4
+                 7 |         128 |                            6 |                    6 |      True | 6
+                 8 |         256 |                            4 |                    4 |      True | 4
+                 9 |         512 |                           10 |                   10 |      True | 10
+                10 |        1024 |                            4 |                    4 |      True | 4
+                11 |        2048 |                           12 |                   12 |      True | 12
+                12 |        4096 |                            6 |                    6 |      True | 6
+                13 |        8192 |                            8 |                    8 |      True | 8
+                14 |       16384 |                            8 |                    8 |      True | 8
+                15 |       32768 |                           16 |                   16 |      True | 16
+with up to four letters: [[''], ['a', 'b'], ['aa', 'bb'], ['aaa', 'aba', 'bab', 'bbb'], ['aaaa', 'bbbb']]
+how the ring is parted (a, b), five letters in all: [(1, 4), (2, 3), (3, 2), (4, 1)] {'aaa': (4, 1), 'aba': (3, 2), 'bab': (2, 3), 'bbb': (1, 4)}

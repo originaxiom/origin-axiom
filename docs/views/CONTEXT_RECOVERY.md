@@ -62,6 +62,7 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 **What parts the letters parts the family (B2098):** let matter be a field, in whole multiplets of the letters' force. Then whole families of one hand are left just if the turn does the same to all five letters. *So the turn makes the first distinction, odd and even, and cannot make the second, three and two;* that has to sit where no special point hears it. A sign on the two records does (B2087): a closed history whose trace is even has room for it, and so has every space that is folded about just two points and keeps a double cover; a folded line has none. With an axis of order three the turn's other part can do it. Then there is one family if matter carries one direction, and **three if it carries two, on the single tick closed flat** (P-941); nobody can say why it should carry two. A fresh reader of the whole argument found this, and it took out the way on which the argument had been built for some hours.
 **The page of the argument, as it stands (2026-12-26):** a second fresh reader wrote its theory down and says that it exists: a force in seven dimensions over a space that is turned over, one field of matter, three whole families of one hand, net, and a sign on the two records that parts the force and is heard at neither special point. The list is shorter, fourteen lines, with no scalar on it. *And the three is put in, by the word direction: on three ticks that is three copies, each with one of the signs that two records can carry.* **On the single tick no such sign stands alone; it comes back after three ticks, and a field that carries one is three families there, as one thing** (P-941). *[2026-12-26, later: not as one thing. The own spin of matter takes the sign up, and what is there is plain copies; it was taken back by the one who had found it.]* Why matter should carry a direction, or a sign, nobody can say. Nothing in all this is a history's own; what a history does is to have it all at once.
 **A condition that asks for threes, and does not hold them (2026-12-26, P-942):** on the single tick closed flat, if its turn leaves the known forces, a field that holds a family adds up only in three kinds, and on three ticks each of the three is a whole family. But with the axis made smooth, and the field inside, one kind leaves a whole family by itself; and the known forces and the three families are never on one history by this road. It is a picture of what an axis does to a family. **And what moves a letter has been written down as a field (B2101):** what leaves the hand and keeps a length is a force, what turns the hand is a scalar; there are sixty-five, and none could part the force.
+**Asked in its own words (2026-12-26, B2102, B2103):** the author hears that the questions are the wrong ones, and so two were asked with no word of the textbook's in them. *What does a history do?* When what is written reads the same both ways either letter may be put; then the least is written that makes it so again. What histories write is just what makes ab and ba one ring: it is what has forgotten the first difference, and no history can make a ring remember it. *And if none is chosen?* Set out from the hole with no direction preferred, and each path turns up with a share that hangs on its length; the shares add up to one for any lengths, and on a history that closes on itself to nothing, after two rounds and not after one. **There what cannot cancel has a size.** All of it is known mathematics; that it can stand where the two moves stood is a question (P-948).
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** *[since the night of 2026-12-25 it needs a form at each of the two special points, since a form of the whole space cannot help there (B2087); so six has lost by it, and four has gained: up to ten dimensions four stands alone, forms of the whole space let in or not.]* Let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It holds with nothing on the two records, and it is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): three ticks, with any further adds at one place, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two first-order bendings into one more dimension, and there something light can see where it is. Matter has the shape of such a change and is none, since a change of a length has no charge. If it were said to be one all the same, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
@@ -97,24 +98,26 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1797 |
-| … PROVED | 1285 |
+| arcs with a verdict file | 1799 |
+| … PROVED | 1287 |
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 947 |
-| … “QUEUED” | 298 |
+| register points | 950 |
+| … “QUEUED” | 301 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 603 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2353 |
+| harvest rows (the last number) | 2363 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2103 | PROVED | “ALL PATHS AT ONCE, AND NONE CHOSEN (PROVED by McShane and Bowditch; made again from the geometry; data-free; every history stands in it): give the two records any lengths and set out from the hole straight ahead, no dir…” |
+| B2102 | PROVED | “ASKED IN ITS OWN WORDS, WHAT DOES A HISTORY DO? (PROVED, known mathematics made again; data-free; no history picked): when what is written reads the same both ways either letter may be put, and then the least is written…” |
 | B2101 | PROVED | “WHAT MOVES A LETTER, AS A FIELD (PROVED; main under seal, agy-exp blind; data-free): in the law of a field of matter that is its own opposite and whose hand goes by the degree along a closed odd history, one change of a…” |
 | B2099 | PROVED | “REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE…” |
 | B2098 | PROVED | “WHICH WAY OF THE TURN HAS A FIELD BEHIND IT (PROVED; found by a cold reader of Review 101, proved again by main, sm3 hostile; data-free): a field on a closed odd history has both parities of degree and letters, and all…” |
@@ -125,15 +128,16 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2093 | PROVED | “THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED for theorems 1 to 3; read hostilely by sm3, M53; data-free): a phase of order three that some of the five letters carry alike and the others not at all is carried by th…” |
 | B2092 | PROVED | “WHAT STANDS IF NOTHING IS CHOSEN (PROVED; sm2's, at the author's question; checked hostilely by agy-002; main's proof was under seal; data-free): for every closed odd history whose trace is not nothing, taken as words a…” |
 | B2091 | PROVED | “ONE TURN, AND ONE DISTINCTION FOR MOST OF THE LIST (PROVED for its theorems; main under seal, found blind by sm3 and, for groups of changes, by agy-exp; data-free): the measure of a closed odd history and five letters s…” |
-| B2090 | PROVED | “THE COUNTS NEED NO SPACE (PROVED; the formula is Brown's, known mathematics; main under seal and the closed line blind; data-free): for a closed odd history taken as words, two records, a run and a turn that done twice…” |
-| B2089 | PROVED | “HOW MANY NUMBERS STAY FREE DEPENDS ON THE LANGUAGE (PROVED for its counts; main under seal, found blind by agy-exp; the last step from the classification of Lie algebras of dimension five; data-free): as books write a t…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
 
+- **P-950** (LEAD, 2026-12-26) — “ALL PATHS TOGETHER, WHERE THE HOLE IS CLOSED AS THIS LINE CLOSES IT (B2103, What stands against it, 5.) With the hole left open the shares cancel over two rounds, and one side of them is one over the…”
+- **P-949** (LEAD, 2026-12-26) — “WHAT DO THE OTHER SEEDS DO? (B2102, section 7.) Every ring of two letters is a seed with a history, and all closed histories that this record has asked grow from the least seed, a single letter, whic…”
+- **P-948** (LEAD, 2026-12-26) — “ONE DIFFERENCE AND ONE QUESTION INSTEAD OF TWO MOVES? (B2102, section 9.) ab is not ba; what has to be put beside them so that the difference cannot be told any more, when the row is closed to a ring…”
 - **P-947** (LEAD, 2026-12-26) — “ARE THE QUESTIONS THE WRONG ONES? (the author's, in the pause, in plain words.) Of the 48 entries from P-893 to P-942 that are questions about 38 name something of the textbook's, a family, a force,…”
 - **P-946** (LEAD, 2026-12-26) — “WHAT CANCELS WITH WHAT? (the closed line, notes for the pause, 4 and 7.) This record holds what remains and has never written down the pairs that cancel; *that would be the law.* And a nought is forc…”
 - **P-945** (LEAD, 2026-12-26) — “WHAT DOES A HISTORY DO WHILE IT GOES ON? (sm3, stepping back, section 5; agy, its second door; agy-002; each alone.) Everything that stands has been counted on closed histories, on which in the end n…”
@@ -171,12 +175,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-764** (LEAD, 2026-11-10) — “THE PRINCIPLE READ TOP-DOWN: A FORCING LEDGER (the advisor seat's THE_PRINCIPLE_TOP_DOWN.md @ a13af59a; data-free; by its own label a plan and a first reading): a formal statement of the principle to…”
 - **P-761** (LEAD, 2026-11-10) — “THE CLAIM STATED AS A CLOSED LOOP (the advisor seat's THE_CLAIM_STATED_THE_CLOSED_LOOP.md @ c6c5f12e; the owner's R2 and R8 as relayed): four maps, a history to its geometry to the numbers read to wh…”
 - **P-753** (LEAD, 2026-11-10) — “THE REGISTER-TO-FIELD JOIN (B1858's one next unowned derivation; stated before computing): the lanes count three coefficient modes per representation on the punctured elliptic curve at the odd spin s…”
-- **P-748** (LEAD, 2026-11-10) — “THE EXACT MAP (the owner, 2026-11-10: 'all other seats work is our work, so doesnt matter who started it and who finishes it … The task is to harvest all the work, reflect and update the repository,…”
-- **P-739** (LEAD, 2026-11-07) — “THE TUBE'S τ BEYOND k = 1, ON MAIN (the web seat's relay 991d7e2ac, row 1614): its sealed instrument gives τ(Σ₀) for L⁶R(LR)^k, k = 1..5 (0 + 6.149, 6.082, 6.069, 6.066, 6.065 i) and the k → ∞ estima…”
-- **P-729** (LEAD, 2026-11-06) — “THE BANG AS THE MISSING DYNAMICS? (the owner, 2026-11-06: 'do we need to clarify how “bigbang” is explained through or math, calculatw the whole process in order to know the dynamics we now lack?').…”
 
 ## The last landings (CHANGELOG)
 
+- “S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)”
 - “S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)”
 - “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
 - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
@@ -184,11 +186,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
 - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
 - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
-- “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S311c).** *The argument has had its last reading, and the author has said that everyone sits back.* sm2 (M55; in, row 2342): two words to mend, and *then nothing is left to mend.* The strict count (agy-002, M165; in, row 2345): sixteen lines, or fourteen, and the three; five to seven more than the plain theory, and no number saved. **The condition that asked for threes has been read hostilely** (sm3, M60; in, row 2343; P-942): right, and it does not hold the three. **And the single tick's *one field* is nine plain ones** (sm3's own correction, row 2347; main again; P-941 closed without an answer); the counts stand on every closed odd history (agy-exp, M139; in, row 2344)…”
+“LATEST (2026-12-26, S311d).** *The questions, put in other words, at the author's word* (P-947). **What does a history do?** (B2102): it puts one letter where what is written reads the same both ways, and mends it by the least; what histories write is just what makes ab and ba one ring. *So they are what has forgotten the first difference, and none can learn it.* Every ring is a seed with a history, and this record has only ever asked the least seed. **And if none is chosen?** (B2103): all paths together have shares that add up to one for any lengths, and to nothing on a history that closes on itself, after two rounds and not after one; *what cannot cancel has a size there.* Both are known…”
 
 ## Completeness (nothing skipped silently)
 

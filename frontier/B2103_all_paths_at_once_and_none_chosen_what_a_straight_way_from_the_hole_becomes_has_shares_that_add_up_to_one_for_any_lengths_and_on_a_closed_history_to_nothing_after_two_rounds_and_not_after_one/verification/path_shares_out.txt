@@ -1,0 +1,4 @@
+lengths of a, b and both: 1.925, 1.925, 1.925 ; paths 132 ; their shares add up to 1.0000000 ; share and part of the directions agree to 1e-6: True ; the largest: (1, 1) 0.2546, (1, 0) 0.2546, (0, 1) 0.2546, (2, 1) 0.0572
+lengths of a, b and both: 2.094, 2.691, 1.466 ; paths 132 ; their shares add up to 1.0000000 ; share and part of the directions agree to 1e-6: True ; the largest: (1, 1) 0.3750, (1, 0) 0.2194, (2, 1) 0.1271, (0, 1) 0.1270
+lengths of a, b and both: 1.628, 3.525, 2.229 ; paths 132 ; their shares add up to 1.0000000 ; share and part of the directions agree to 1e-6: True ; the largest: (1, 0) 0.3282, (2, 1) 0.2335, (1, 1) 0.1944, (3, 1) 0.0824
+all three alike: the three have 0.7639320225 together, 3 - sqrt 5 = 0.7639320225

@@ -1,5 +1,14 @@
 # Changelog
 
+## S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)
+
+- **B2102 (PROVED,** known mathematics made again): asked in its own words a history puts one letter where what is written reads the same both ways, and mends it by the least; what histories write is just what makes ab and ba one ring (all 65,535 words of up to fifteen letters); none can make a ring remember which way round it goes, or forget it; every ring is a seed with a history.
+- **B2103 (PROVED,** McShane and Bowditch, made again from the geometry): all paths together, none chosen, each with a share by its length: they add up to one for any lengths, and to nothing on a closed history, after two rounds and not after one.
+- **B2080 corrected** (the builder, row 2357; main again): with the turns of the forces' own waves in, three ticks are pulled shut at one loop, and equal lengths are no place of rest. The page of the argument says it.
+- **B2091 corrected** after a hostile reading (the closed line, M14, row 2358): that no thing can be matter falls with a rule that B2098 took down.
+- Rows 2354 to 2363: the web seat's A172 and A173, sm3, the SM seat, the builder, the closed line, agy-exp. New points P-948 to P-950. Two entries in the ledger of errors.
+- Notes M62 (sm3, hostile), M168 (agy-002, strict), M57, M122, M170, M141, M167, M71, M16, M187. Pins moved.
+
 ## S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)
 
 - **`docs/THE_ARGUMENT.md`:** sm2's last reading (M55, row 2342), two words mended; the strict count (agy-002, M165, row 2345): sixteen lines or fourteen, and the three, five to seven more than the plain theory, and no number saved.
