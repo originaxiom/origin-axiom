@@ -1,0 +1,98 @@
+FFFFF: as many phases as the trace, 11: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0266 and 0.0266
+   shortest way 1.0081, turns by 138.0; no phase: Omega 1697; the cheapest: 5, Omega 1697, phases ((0, 0), (0, 0), (0, 0), (0, 0), (0, 0)) (of 11); range about 27
+   behind it: 4+1 -988, 3+1+1 -1069, 3+2 -1211, 2+2+1 -1253, 2+1+1+1 -1437, 1+1+1+1+1 -1548
+   on the shortest way the five turn by [0, 0, 0, 0, 0] degrees; the force counts 24.0 of 24, matter 32.0 of 32
+LFLFLF: as many phases as the trace, 14: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0010 and 0.0824
+   shortest way 0.7430, turns by 125.6; no phase: Omega 4275; the cheapest: 5, Omega 4275, phases ((0, 0), (0, 0), (0, 0), (0, 0), (0, 0)) (of 14); range about 34
+   behind it: 4+1 -2127, 3+1+1 -2130, 3+2 -2548, 2+2+1 -2765, 2+1+1+1 -3102, 1+1+1+1+1 -3387
+   on the shortest way the five turn by [0, 0, 0, 0, 0] degrees; the force counts 24.0 of 24, matter 32.0 of 32
+LLFLFLF: as many phases as the trace, 19: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0035 and 0.3532
+   shortest way 0.3483, turns by 94.7; no phase: Omega -13541; the cheapest: 4+1, Omega 69092, phases ((1, 3), (14, 4), (14, 4), (14, 4), (14, 4)) (of 19); range about 50
+   behind it: 2+2+1 -3654, 3+1+1 -6361, 3+2 -6450, 2+1+1+1 -9522, 1+1+1+1+1 -19695, 5 -82634
+   on the shortest way the five turn by [-57, -76, -76, -76, -76] degrees; the force counts 23.6 of 24, matter -10.9 of 32
+LFFFFF: as many phases as the trace, 16: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0033 and 0.2607
+   shortest way 0.4313, turns by 103.2; no phase: Omega 5856; the cheapest: 4+1, Omega 19387, phases ((1, 13), (1, 13), (1, 13), (1, 13), (12, 12)) (of 16); range about 44
+   behind it: 2+2+1 -1546, 3+2 -2649, 3+1+1 -2704, 2+1+1+1 -3949, 1+1+1+1+1 -7828, 5 -13531
+   on the shortest way the five turn by [67, 67, 67, 67, 90] degrees; the force counts 23.4 of 24, matter -10.8 of 32
+LLFFFFF: as many phases as the trace, 21: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0036 and 0.4789
+   shortest way 0.2410, turns by 81.0; no phase: Omega -440970; the cheapest: 4+1, Omega 580098, phases ((3, 4), (3, 4), (3, 4), (3, 4), (9, 5)) (of 21); range about 60
+   behind it: 2+2+1 -21284, 3+2 -41429, 3+1+1 -43137, 2+1+1+1 -62905, 1+1+1+1+1 -139010, 5 -1021069
+   on the shortest way the five turn by [-69, -69, -69, -69, -86] degrees; the force counts 23.6 of 24, matter -10.9 of 32
+LLLFLFLF: as many phases as the trace, 24: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0026 and 0.5465
+   shortest way 0.2056, turns by 75.5; no phase: Omega -1313431; the cheapest: 4+1, Omega 1425322, phases ((8, 5), (8, 5), (8, 5), (8, 5), (16, 4)) (of 24); range about 64
+   behind it: 2+2+1 -40354, 3+1+1 -75954, 3+2 -79356, 2+1+1+1 -114561, 1+1+1+1+1 -253808, 5 -2738753
+   on the shortest way the five turn by [75, 75, 75, 75, 60] degrees; the force counts 23.7 of 24, matter -11.0 of 32
+LFFLFFF: as many phases as the trace, 23: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0015 and 0.3847
+   shortest way 0.4490, turns by 99.1; no phase: Omega 2206; the cheapest: 4+1, Omega 35935, phases ((3, 19), (3, 19), (3, 19), (3, 19), (11, 16)) (of 23); range about 61
+   behind it: 2+2+1 -6777, 3+1+1 -8342, 3+2 -9978, 2+1+1+1 -13311, 1+1+1+1+1 -18725, 5 -33729
+   on the shortest way the five turn by [-78, -78, -78, -78, -47] degrees; the force counts 22.8 of 24, matter -10.6 of 32
+LLFLLFLF: as many phases as the trace, 26: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0092 and 0.4045
+   shortest way 0.4192, turns by 96.3; no phase: Omega -5846; the cheapest: 4+1, Omega 45932, phases ((4, 12), (12, 10), (12, 10), (12, 10), (12, 10)) (of 26); range about 63
+   behind it: 3+2 -1513, 2+2+1 -2804, 3+1+1 -3593, 2+1+1+1 -7008, 1+1+1+1+1 -19744, 5 -51778
+   on the shortest way the five turn by [-28, -83, -83, -83, -83] degrees; the force counts 20.5 of 24, matter -9.8 of 32
+history, trace, cheapest, 3+2 before 4+1: [('FFFFF', 11, '5', np.False_), ('LFLFLF', 14, '5', np.False_), ('LLFLFLF', 19, '4+1', np.False_), ('LFFFFF', 16, '4+1', np.False_), ('LLFFFFF', 21, '4+1', np.False_), ('LLLFLFLF', 24, '4+1', np.False_), ('LFFLFFF', 23, '4+1', np.False_), ('LLFLLFLF', 26, '4+1', np.False_)]
+matter that forgets its phases would never want one: True
+ALL: True
+LFFLFFFL: as many phases as the trace, 30: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0078 and 0.4015
+   shortest way 0.2586, turns by 78.6; no phase: Omega -400570; the cheapest: 5, Omega 508718, phases ((12, 6), (12, 6), (12, 6), (12, 6), (12, 6)) (of 30); range about 75
+   behind it: 3+1+1 -24604, 2+2+1 -36496, 1+1+1+1+1 -60899, 2+1+1+1 -76633, 4+1 -93947, 3+2 -134166
+   on the shortest way the five turn by [72, 72, 72, 72, 72] degrees; the force counts 24.0 of 24, matter -11.1 of 32
+LFLFFFF: as many phases as the trace, 24: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0061 and 0.2845
+   shortest way 0.6513, turns by 108.6; no phase: Omega 4825; the cheapest: 5, Omega 4825, phases ((0, 0), (0, 0), (0, 0), (0, 0), (0, 0)) (of 24); range about 66
+   behind it: 4+1 -170, 3+2 -646, 3+1+1 -1082, 2+2+1 -1377, 2+1+1+1 -1745, 1+1+1+1+1 -2442
+   on the shortest way the five turn by [0, 0, 0, 0, 0] degrees; the force counts 24.0 of 24, matter 32.0 of 32
+LLFLFFFF: as many phases as the trace, 32: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0076 and 0.5152
+   shortest way 0.3570, turns by 85.4; no phase: Omega -51915; the cheapest: 3+2, Omega 82320, phases ((2, 24), (2, 24), (2, 24), (29, 28), (29, 28)) (of 32); range about 78
+   behind it: 3+1+1 -209, 2+2+1 -401, 2+1+1+1 -635, 1+1+1+1+1 -1090, 4+1 -15601, 5 -134235
+   on the shortest way the five turn by [-90, -90, -90, -45, -45] degrees; the force counts 20.5 of 24, matter -9.7 of 32
+history, trace, cheapest, 3+2 before 4+1: [('LFFLFFFL', 30, '5', np.False_), ('LFLFFFF', 24, '5', np.False_), ('LLFLFFFF', 32, '3+2', np.True_)]
+matter that forgets its phases would never want one: True
+ALL: True
+LLLLFLFLF: as many phases as the trace, 29: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0033 and 0.6682
+   shortest way 0.1364, turns by 62.6; no phase: Omega -16505964; the cheapest: 4+1, Omega 13638152, phases ((2, 23), (2, 23), (2, 23), (2, 23), (21, 24)) (of 29); range about 75
+   behind it: 2+2+1 -260699, 3+1+1 -494440, 3+2 -516321, 2+1+1+1 -747008, 1+1+1+1+1 -1682030, 5 -30144116
+   on the shortest way the five turn by [74, 74, 74, 74, 62] degrees; the force counts 23.8 of 24, matter -11.0 of 32
+FFFFFFF: as many phases as the trace, 29: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0393 and 0.1966
+   shortest way 1.0834, turns by 121.5; no phase: Omega 1951; the cheapest: 5, Omega 1951, phases ((0, 0), (0, 0), (0, 0), (0, 0), (0, 0)) (of 29); range about 81
+   behind it: 3+1+1 -963, 4+1 -1211, 3+2 -1269, 2+2+1 -1278, 2+1+1+1 -1306, 1+1+1+1+1 -1421
+   on the shortest way the five turn by [0, 0, 0, 0, 0] degrees; the force counts 24.0 of 24, matter 32.0 of 32
+history, trace, cheapest, 3+2 before 4+1: [('LLLLFLFLF', 29, '4+1', np.False_), ('FFFFFFF', 29, '5', np.False_)]
+matter that forgets its phases would never want one: True
+ALL: True
+LLFLLFLLF: as many phases as the trace, 36: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0059 and 0.3257
+   shortest way 0.5337, turns by 99.8; no phase: Omega 3881; the cheapest: 4+1, Omega 18198, phases ((6, 12), (6, 12), (6, 12), (6, 12), (12, 24)) (of 36); range about 76
+   behind it: 3+1+1 -1668, 2+2+1 -2215, 3+2 -3584, 2+1+1+1 -4582, 1+1+1+1+1 -7832, 5 -14317
+   on the shortest way the five turn by [-60, -60, -60, -60, -120] degrees; the force counts 20.0 of 24, matter -9.0 of 32
+history, trace, cheapest, 3+2 before 4+1: [('LLFLLFLLF', 36, '4+1', np.False_)]
+matter that forgets its phases would never want one: True
+ALL: True
+LFLFLFFF: as many phases as the trace, 36: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0193 and 0.3434
+   shortest way 0.7050, turns by 105.8; no phase: Omega 3469; the cheapest: 4+1, Omega 3882, phases ((5, 30), (5, 30), (5, 30), (5, 30), (16, 24)) (of 36); range about 88
+   behind it: 5 -413, 3+1+1 -453, 3+2 -584, 2+2+1 -586, 2+1+1+1 -1098, 1+1+1+1+1 -1538
+   on the shortest way the five turn by [80, 80, 80, 80, 40] degrees; the force counts 22.1 of 24, matter -10.4 of 32
+history, trace, cheapest, 3+2 before 4+1: [('LFLFLFFF', 36, '4+1', np.False_)]
+matter that forgets its phases would never want one: True
+ALL: True
+LFFFFFFF: as many phases as the trace, 42: True
+   with a phase the plain functions go to nothing, and never below: True; at 0.7 between 0.0349 and 0.4257
+   shortest way 0.5769, turns by 96.2; no phase: Omega 1409; the cheapest: 3+2, Omega 7721, phases ((12, 9), (12, 9), (20, 8), (20, 8), (20, 8)) (of 42); range about 97
+   behind it: 4+1 -107, 3+1+1 -249, 2+1+1+1 -545, 2+2+1 -567, 1+1+1+1+1 -999, 5 -6312
+   on the shortest way the five turn by [-77, -77, -69, -69, -69] degrees; the force counts 23.9 of 24, matter -11.0 of 32
+history, trace, cheapest, 3+2 before 4+1: [('LFFFFFFF', 42, '3+2', np.True_)]
+matter that forgets its phases would never want one: True
+ALL: True

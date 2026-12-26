@@ -6,6 +6,24 @@ import numpy as np
 from spaces import Run, start, close
 
 ETA = np.diag([-1.0, 1, 1, 1])
+# what a motion remembers of its records: by twos (the plain use), or their numbers up to MODULUS, as na * MODULUS + nb
+MODULUS = 0
+
+
+def join(x, y):
+    if not MODULUS:
+        return x ^ y
+    m = MODULUS
+    return (x // m + y // m) % m * m + (x % m + y % m) % m
+
+
+def undo(x):
+    if not MODULUS:
+        return x
+    m = MODULUS
+    return (-(x // m)) % m * m + (-(x % m)) % m
+
+
 S = [np.eye(2, dtype=complex), np.array([[0, 1], [1, 0]], complex), np.array([[0, -1j], [1j, 0]]), np.diag([1, -1]).astype(complex)]
 
 
@@ -36,7 +54,7 @@ def ball(gens, tags, R):
     while front:
         G = np.array([a[0] for a in front])
         N = np.einsum("aij,bjk->abik", G, np.array(gens)).reshape(-1, 4, 4)
-        T = (np.array([a[1] for a in front])[:, None] ^ np.array(tags)[None]).ravel()
+        T = join(np.array([a[1] for a in front])[:, None], np.array(tags)[None]).ravel()
         k = np.nonzero(N[:, 0, 0] <= lim)[0]
         front = []
         for q in k:
@@ -92,7 +110,8 @@ def build(name, cut, rng=np.random.default_rng(1)):
         g = [Bi @ a @ B for a in gen]
         g += [ETA @ a.T @ ETA for a in g]
         rad = max(np.arccosh(a[0, 0]) for a in g) + 0.4
-        N, tag = ball(g, [1, 2, 0] * 2, max(rad, 2.9))
+        first = [MODULUS, 1, 0] if MODULUS else [1, 2, 0]
+        N, tag = ball(g, first + [undo(x) for x in first], max(rad, 2.9))
         N, tag = N[1:], tag[1:]
         act, far_ = faces(N)
         if not np.isfinite(far_):
@@ -103,8 +122,8 @@ def build(name, cut, rng=np.random.default_rng(1)):
             Fc, tc = N[act], tag[act]
             inv_ = np.einsum("ij,akj,kl->ail", ETA, Fc, ETA)
             new = np.concatenate([Fc, inv_, np.einsum("aij,bjk->abik", np.concatenate([Fc, inv_]), np.concatenate([Fc, inv_])).reshape(-1, 4, 4)])
-            t2 = np.concatenate([tc, tc])
-            nt = np.concatenate([tc, tc, (t2[:, None] ^ t2[None]).ravel()])
+            t2 = np.concatenate([tc, undo(tc)])
+            nt = np.concatenate([t2, join(t2[:, None], t2[None]).ravel()])
             k = (new[:, 0, 0] <= np.cosh(2 * far_ + 0.05)) & (new[:, 0, 0] > 1 + 1e-7)
             new, nt = new[k], nt[k]
             K = np.round(new[:, 1:, 0], 4)
@@ -154,7 +173,7 @@ def spectrum(D, cut, size=4000):
         if not len(a):
             continue
         N = G[a] @ F[b]
-        Tn = T[a] ^ tags[b]
+        Tn = join(T[a], tags[b])
         total += len(N)
         stack.append((N, Tn, b))
         det = np.sign(np.linalg.det(N))
