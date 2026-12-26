@@ -1,0 +1,322 @@
+From ec5fecc001bfb5f8b02dad8e572c7dc47b3c03fd Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 01:20:01 +0000
+Subject: [PATCH 1/4] The front door leads to where the work stands: README,
+ the document map, the reading list (main's M176)
+
+---
+ CHANGELOG.md                   |  9 ++++++++
+ PROGRESS_LOG.md                |  7 ++++++
+ README.md                      | 19 +++++++++++----
+ WORKING_RULES.md               | 26 +++++++++++++--------
+ docs/INDEX.md                  | 24 ++++++++++---------
+ docs/THE_PROGRAMME_IN_SHORT.md |  2 +-
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ docs/views/THE_SPINE.md        |  3 ++-
+ tests/test_public_face.py      |  4 +++-
+ tests/test_the_way_in.py       | 42 ++++++++++++++++++++++++++++++++++
+ 10 files changed, 109 insertions(+), 29 deletions(-)
+ create mode 100644 tests/test_the_way_in.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 8f75fb008..68f28ac0a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,14 @@
+ # Changelog
+ 
++## S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)
++
++- **`README.md`:** the first paragraphs say that no single object is chosen since 2026-12-24 and what the work is on, with a link to `docs/THE_ARGUMENT.md`. The plan is `docs/THE_ROADMAP_2026-12-01.md` with
++  `docs/THE_PATH.md`; it had been the order of work of 2026-10-30, which was run and ended without support. The gates run at a landing and on no server; the page said "on every push".
++- **`docs/INDEX.md`:** stamped (the last stamp was Review 73); the first row and the living pages name the goal, the argument, the path, the roadmap and the scoreboard, of which it named none; the one-knot pages of
++  2026-08 and the older plans stand under history.
++- **`WORKING_RULES.md`,** the reading list before a probe: `docs/MAIN_GOAL.md`, `docs/THE_PATH.md`, `docs/THE_ARGUMENT.md`, `GENESIS.md`. The pre-compute protocol holds as before.
++- Test: `tests/test_the_way_in.py`; `tests/test_public_face.py` asked the README for the old plan by name.
++
+ ## S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)
+ 
+ - **B2093** (PROVED; two of its three theorems are agy's, from a thought note, row 2317, made again by main): a phase of order three can be carried by three of five letters and by no other number; it leaves no scalar with the colour of a quark; and the two scalars of the letters that can give mass make a law that done twice is three times the electric charge.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 5b834b864..d0cdbf7d7 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22963,3 +22963,10 @@
+ And a small jewel from the same note. Two things on our list can give mass. Each alone is a law. Both together are none, and what is left over when one does the law twice is, to the last sign, the electric charge.
+ 
+ 0 of 19.
++
++## 2026-12-26 — The sign at the gate (S310p)
++
++**What happened.** Somebody who came to us found a sign at the gate that pointed to a road we had walked to its end in October. The map in the hall was two months old, and the list of what to read first was from
++the summer.
++
++**What changed.** The sign, the map and the list point to where we are. The old roads are still on the map, under the old roads.
+diff --git a/README.md b/README.md
+index 871c0e6ef..470b12008 100644
+--- a/README.md
++++ b/README.md
+@@ -4,8 +4,13 @@
+ principle, read as mathematics: **existence is what remains when cancelling to nothing cannot complete.** The programme
+ turns that sentence into a grammar of two moves acting on a pair of counts. It studies the family of objects the grammar
+ generates and the way they act together (the weave), and asks what that structure forces about particles and their
+-parameters. At its root, selected by a stated criterion of the foundations, is the figure-eight knot complement: the
+-hyperbolic 3-manifold the word LR builds.
++parameters.
++
++Since 2026-12-24 no single object of the family is chosen. The work is on histories of the moves that close up, each read as
++a three-dimensional space. What that line has, everything it puts in, and where it is weak is on one page,
++[`docs/THE_ARGUMENT.md`](docs/THE_ARGUMENT.md); it is an argument and not a result. Most of the earlier record is about one
++member of the family, the figure-eight knot complement, which is the hyperbolic 3-manifold the word LR builds. A stated
++criterion of the foundations and one choice single it out.
+ 
+ This principle is a postulate: it is stated, not derived, as are the other two assumptions of the foundation's first layer
+ (PF1 to PF3). Its wording is fixed in the foundation document, GENESIS, version 1.5.
+@@ -31,10 +36,13 @@
+ 
+ | to | read |
+ |---|---|
+-| understand the programme, from its idea to where it stands, in plain words | [`docs/THE_PROGRAMME_SO_FAR.md`](docs/THE_PROGRAMME_SO_FAR.md), every line with its source and status |
++| see what the programme has now, on one page | [`docs/THE_ARGUMENT.md`](docs/THE_ARGUMENT.md): what is put in, what follows, and where it is weak |
++| understand the programme from its idea to 2026-10-30, in plain words | [`docs/THE_PROGRAMME_SO_FAR.md`](docs/THE_PROGRAMME_SO_FAR.md), every line with its source and status |
+ | see the foundations, each item with its status | [`GENESIS.md`](GENESIS.md): the principle, the grammar, the generated states, the root, the frames, the forks, and what is not claimed |
+ | see where it stands now | [`docs/CAMPAIGN_STATUS.md`](docs/CAMPAIGN_STATUS.md), its LATEST entries (the working record) |
+-| see the plan | [`docs/THE_FINAL_ATTACK_2026-10-29.md`](docs/THE_FINAL_ATTACK_2026-10-29.md), the order of work chosen on 2026-10-30, a dated document of the working record |
++| see the goal and the plan | [`docs/MAIN_GOAL.md`](docs/MAIN_GOAL.md); the plan is [`docs/THE_ROADMAP_2026-12-01.md`](docs/THE_ROADMAP_2026-12-01.md), and [`docs/THE_PATH.md`](docs/THE_PATH.md) says where each question stands (both the working record) |
++| see everything that is put in, counted, beside the plain theory | [`docs/TOTAL_INPUTS_SCOREBOARD.md`](docs/TOTAL_INPUTS_SCOREBOARD.md) (the working record) |
++| find a document | [`docs/INDEX.md`](docs/INDEX.md) (the working record) |
+ | find an open question, its disposition and its place in the queue | [`docs/POINT_REGISTER.md`](docs/POINT_REGISTER.md) (the working record) |
+ | read the record's state on one generated page | [`docs/views/CONTEXT_RECOVERY.md`](docs/views/CONTEXT_RECOVERY.md) (a working index: it quotes the record's own lines) |
+ | look up one arc | `python3 scripts/atlas/query.py card B1812`, or the folder `frontier/B1812_*/` |
+@@ -73,7 +81,8 @@
+ bash scripts/run_suite.sh           # every lock
+ ```
+ 
+-[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) describes the environment. The gates also run on every push.
++[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) describes the environment. The gates run on the machine that lands a change, before each
++landing; there is no continuous integration that runs them on a server.
+ 
+ ## Provenance
+ 
+diff --git a/WORKING_RULES.md b/WORKING_RULES.md
+index 6f6126c1a..3362593bb 100644
+--- a/WORKING_RULES.md
++++ b/WORKING_RULES.md
+@@ -1,5 +1,7 @@
+ # Working rules (binding; read before computing)
+ 
++> *[2026-12-26: the block below is of 2026-08-25 and is kept as written. Where things stand is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.]*
++>
+ > **Currency (2026-08-25, as of B1142).** The **value verdict is closed disjoint from every route
+ > tested** — ten honest negatives (periods, natural forms, coupling, coincidence, regulators, and
+ > B1140's spacetime-branch 64 *by structure*); no SM dimensionless value is emitted, and Gate 5 +
+@@ -20,15 +22,21 @@
+ **Binding.** An *important probe* is any cell that could produce a claim, a negative, or a lead
+ closure.
+ 
+-1. **`docs/COMPUTE_THE_PROGRAM.md`** — the defined term and the pre-compute protocol P0–P6.
+-   *"Compute the entire program"* means **compute over the object as FULL RELATIONS** — member,
+-   ends, class, sisters, both rows, child, faces, axioms — **never as a single manifold**.
+-2. **`docs/THE_LADDER.md`** — what the programme does not yet contain, graded
+-   BLIND / HOLE / BROKEN / BOUNDED / OPEN. **Before writing "the object does not supply X",
+-   find X there.** Not present ⟹ the honest words are **"not checked"**.
+-3. **`docs/THE_FRAMEWORK.md`** — what it does contain, assembled.
+-4. **`docs/THE_CAMPAIGN.md`** — the **order** the ladder is executed in, its entry conditions and
+-   its stop rules. A rung is not worked out of order without a stated reason.
++**The reading list since 2026-12-26** (register row P-885):
++
++1. **`docs/MAIN_GOAL.md`** — the goal, and the author's order: structure and count first.
++2. **`docs/THE_PATH.md`** — **find your question there before a computation is opened.** If it repeats something in the column
++   "never repeat", stop. If it has no row, add the row first. It says where each step of the plan stands; the plan is
++   `docs/THE_ROADMAP_2026-12-01.md`. **Before writing "the object does not supply X", find X there** and in `GENESIS.md` §§ 7
++   and 8. Not present ⟹ the honest words are **"not checked"**.
++3. **`docs/THE_ARGUMENT.md`** — what the line in work has, everything it puts in, and where it is weak.
++4. **`GENESIS.md`** — the foundations, each with its status. New work singles out no knot and no history (P-893).
++
++**The pre-compute protocol P0–P6 holds as before:** `docs/COMPUTE_THE_PROGRAM.md` § 2, on a page that is otherwise frozen since
++2026-11-04. It asks that one compute over the whole, in full relations, and never over a single manifold.
++
++*Until 2026-12-26 this list had `docs/COMPUTE_THE_PROGRAM.md`, `docs/THE_LADDER.md`, `docs/THE_FRAMEWORK.md` and `docs/THE_CAMPAIGN.md`, all of 2026-08. They are
++kept as the record of that time and are not a state of anything now.*
+ 
+ *Banked as B983 (the grounding) and B984 (the `doc-currency` gate that keeps these current).*
+ 
+diff --git a/docs/INDEX.md b/docs/INDEX.md
+index 222cf5ee4..dbc8e7fdc 100644
+--- a/docs/INDEX.md
++++ b/docs/INDEX.md
+@@ -1,6 +1,6 @@
+ # The document map — what is living, what is reference, what is history
+ 
+-*Currency: 2026-10-30 (Review 73); before it 2026-10-29 (Review 72) and 2026-09-09 (Review 56), not re-stamped by Reviews 57–71 (P-417). **Re-stamp this line at every decadal review** — a
++*Currency: 2026-12-26 (after Review 100); before it 2026-10-30 (Review 73), not re-stamped by Reviews 74 to 100. **Re-stamp this line at every decadal review** (it is read for every tenth, `scripts/review/documents.py`) — a
+ router that does not carry its own date is how this file went five weeks stale while
+ looking authoritative. (Nothing in this repo is deleted — records are the credibility
+ model, GOVERNANCE §1/§9; this map says what to read for the current state.)*
+@@ -9,9 +9,9 @@
+ 
+ | if you are about to… | read FIRST |
+ |---|---|
+-| **anything at all, first session** | `GENESIS.md` (the foundation document since 2026-10-02: A = LR, the forks; amended only by `adoption/amend.py`), then `docs/CAMPAIGN_STATUS.md` (its LATEST entries: the current state) and `docs/THE_PATTERN_MEDITATION_3.md` (why no value has been derived); the older entry, `docs/THE_END_TO_END_CHAIN.md` **PART VIII** (the whole chain in one paragraph), is kept |
+-| **question the framework's foundations** | `docs/archive/philosophy/P000_what_is_not_nothing.md` — **the framework does NOT start from a 3-manifold; m004 is DERIVED at C6** |
+-| **ask "is this novel / is this ours?"** | `THE_END_TO_END_CHAIN.md` **PART 0** (+ §0.1's corrected attribution) — the claim is a COST claim (ZERO dials · THREE priced axioms · TWO undetermined), not a priority claim; `docs/NOVELTY_SWEEP_LEDGER.md` for what is already known outside |
++| **anything at all, first session** | `docs/MAIN_GOAL.md`, then `docs/THE_ARGUMENT.md` (what the line in work has, on one page) and `docs/THE_PATH.md` (**find your question there before you compute**; it says where each step of `docs/THE_ROADMAP_2026-12-01.md` stands); `GENESIS.md` for the foundations (amended only by `adoption/amend.py`); `docs/CAMPAIGN_STATUS.md` for the newest entries. *Since 2026-12-24 no knot and no history is chosen.* Older entries, kept: `docs/THE_PATTERN_MEDITATION_3.md` (why no value had been derived by 2026-10-28), `docs/THE_END_TO_END_CHAIN.md` |
++| **question the framework's foundations** | `docs/archive/philosophy/P000_what_is_not_nothing.md` — the framework does not start from a 3-manifold; and `GENESIS.md` § 4: m004 is what is left given SE1, POSTULATED, and SE2, CHOSEN, and new work uses neither (P-893) |
++| **ask "is this novel / is this ours?"** | `THE_END_TO_END_CHAIN.md` **PART 0** (+ §0.1's corrected attribution) — the claim is a COST claim, not a priority claim; the cost itself is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md` (PART 0's own count is marked stale there); `docs/NOVELTY_SWEEP_LEDGER.md` for what is already known outside |
+ | **call something a choice / say "E₆ is chosen"** | `THE_END_TO_END_CHAIN.md` **PART 0.5** — the forcedness census: 39 of 43 links forced, the stretch C6→C17 axiom-free, **E₆ handed over at the object's hyperbolic ℚ(√−3) end** (2T→E₆, McKay; B981/B248 — the "level 15 factors" CRT reading withdrawn, cc3 1a0b5a90); gate `scripts/checks/forcedness_census.py` (B1123) |
+ | **touch a gate or a firewall** | `WORKING_RULES.md` §6 (**Gate 5 = no SM quantities into CLAIMS.md — an OUTPUT firewall; zero-dials is guarded by construction, not by Gate 5**) · `docs/archive/philosophy/GATE5Q_PHENOMENOLOGY_FIREWALL.md` |
+ | **compare anything to measured physics** | `docs/INPUT_COMPLETENESS_LEDGER.md` — twelve items **plus the crossing lane's R1–R11, BOTH filled in the prereg as rows** (THE RECONCILIATION), before sealing; fetches state their release and check the mirror |
+@@ -22,13 +22,13 @@
+ 
+ | file | role |
+ |---|---|
+-| `docs/THE_END_TO_END_CHAIN.md` | **the chain, genesis → SM** — every link labelled, with its addendum-corrections carried at equal weight |
+-| `THE_CLAIM.md` | the one-page theorem: what is claimed, in the proof-form it is proved in |
+-| `docs/THE_FRAMEWORK.md` | the whole assembly by layers, with the level ledger and the walls |
+-| `README.md` | the front door: Review banners, newest first = the true current state |
++| `README.md` | the front door |
++| `docs/MAIN_GOAL.md` | the goal, and the author's order: structure and count first |
+ | `docs/CAMPAIGN_STATUS.md` | **the live board** — what is computing now, last banked |
+-| `CLAIMS.md` | **the ledger** — proven · conditional · certified · open · dead |
++| `CLAIMS.md` | the ledger of claims, to P70; theorems since are in `docs/THEOREM_REGISTRY.md` and laws in `docs/LAW_MAP.md` |
+ | `GOVERNANCE.md` · `WORKING_RULES.md` | the constitution, and the working rules (**Gate 5 lives in §6**) |
++| `docs/THE_PATH.md` · `docs/THE_ROADMAP_2026-12-01.md` | one row per question, where it stands and what not to repeat · the plan, locked by the author |
++| `docs/TOTAL_INPUTS_SCOREBOARD.md` | everything that is put in, frame by frame, beside the plain theory |
+ | `docs/THE_ARGUMENT.md` | the argument on structure, and on how many numbers stay free, whole and on one page: what it rests on, what follows, where it is weak |
+ | `docs/OPEN_LEADS.md` · `docs/OPEN_PROBLEMS.md` | the live frontier |
+ | `docs/progress/REVIEWS.md` | the decadal-review ledger |
+@@ -64,7 +64,6 @@
+ | `docs/ARCHIVE.md` | the dead-ideas register (why each died — permanent) |
+ | `docs/HINT_LEDGER.md` · `docs/NOVELTY_AUDIT.md` | the staged-rigor registers (METHOD.md governs) |
+ | `docs/RECURRENCE_ATLAS.md` + `scripts/atlas/` | the re-runnable probe atlas (420 probes) |
+-| `docs/TOOLBOX.md` | **the reuse index** — engines, lemmas, design patterns, by applies-when |
+ | `METHOD.md` · `ARCHITECTURE.md` · `PROVENANCE.md` · `REPRODUCIBILITY.md` | protocol, rooms, lineage, repro |
+ | `frontier/B*/FINDINGS.md` | the probe corpus — every result, refutation, and tombstone, each with locks |
+ 
+@@ -73,7 +72,10 @@
+ `docs/archive/AUDIT_REPORT.md` (2026-05-22 consolidation) · `docs/SESSION3_SYNTHESIS.md` ·
+ `docs/CROSS_SESSION_2026-06-11_disposition.md` · `docs/STRATEGIC_SYNTHESIS.md` (2026-06) ·
+ `docs/UNIFIED_STATE.md` · `docs/RECONTEXT_AUDIT_AND_MASTERPLAN_2026-07.md` (2026-07-01) ·
+-`docs/archive/legacy/` (frozen prior history, GOVERNANCE §9) · `ROADMAP.md` (phase-level, low-churn)
++`docs/archive/legacy/` (frozen prior history, GOVERNANCE §9) · `docs/TOOLBOX.md` (2026-08) ·
++`ROADMAP.md`, `docs/ROADMAP.md` and `docs/MASTERPLAN.md` (the plans to 2026-11; the plan is `docs/THE_ROADMAP_2026-12-01.md`) ·
++`docs/THE_END_TO_END_CHAIN.md`, `docs/THE_CLAIM.md`, `docs/THE_FRAMEWORK.md`, `docs/THE_SM_VERDICT.md` and `docs/THE_LADDER.md` (the one-knot
++picture as of 2026-08) · `docs/COMPUTE_THE_PROGRAM.md` (frozen 2026-11-04) · `docs/THE_FINAL_ATTACK_2026-10-29.md` (run, no support)
+ 
+ ## The governed rooms (one-way firewall; never promote to CLAIMS)
+ 
+diff --git a/docs/THE_PROGRAMME_IN_SHORT.md b/docs/THE_PROGRAMME_IN_SHORT.md
+index a48c9e92a..1a5b3cf7a 100644
+--- a/docs/THE_PROGRAMME_IN_SHORT.md
++++ b/docs/THE_PROGRAMME_IN_SHORT.md
+@@ -52,5 +52,5 @@
+ 
+ - The current state is generated at the top of the README at every landing (`README.md`).
+ - The newest entries of `docs/CAMPAIGN_STATUS.md`, the open questions in `docs/POINT_REGISTER.md` and the order of work
+-  chosen on 2026-10-30 (`docs/THE_FINAL_ATTACK_2026-10-29.md`) belong to the working record (§ 9 gives the state of
++  chosen on 2026-10-30 (`docs/THE_FINAL_ATTACK_2026-10-29.md`; it was run and ended without support, and the plan since is `docs/THE_ROADMAP_2026-12-01.md`) belong to the working record (§ 9 gives the state of
+   2026-10-30).
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index bad71f618..53b9e8ee3 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -170,6 +170,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+ - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+ - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
+@@ -177,7 +178,6 @@
+ - “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
+ - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
+ - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
+-- “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index d37cdd41c..dee15b6a6 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1639 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1640 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2054,3 +2054,4 @@
+ - — `test_claim_labels.py`
+ - — `test_documents_read.py`
+ - — `test_seals_of_today.py`
++- — `test_the_way_in.py`
+diff --git a/tests/test_public_face.py b/tests/test_public_face.py
+index b45ba5380..71a147995 100644
+--- a/tests/test_public_face.py
++++ b/tests/test_public_face.py
+@@ -98,7 +98,9 @@
+     assert text.split("\n")[2].startswith(label)
+     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+     line = [l for l in readme.split("\n") if plan in l]
+-    assert len(line) == 1 and "a dated document of the working record" in line[0]
++    # CHANGED 2026-12-26 (main's M176): the README named this page as the plan, dated. It was run and ended without support, and the README
++    # names the plan of 2026-12-01 now
++    assert line == [] and "docs/THE_ROADMAP_2026-12-01.md" in readme
+     planted = text.replace(label, "*", 1)
+     assert not planted.split("\n")[2].startswith(label)
+ 
+diff --git a/tests/test_the_way_in.py b/tests/test_the_way_in.py
+new file mode 100644
+index 000000000..a65695002
+--- /dev/null
++++ b/tests/test_the_way_in.py
+@@ -0,0 +1,42 @@
++"""2026-12-26 (main's M176): whoever comes in by the README, by the document map or by the working rules is sent to where the work stands, and to
++no page of an earlier state as if it were of today."""
++import pathlib
++import re
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++NOW = ("docs/THE_ARGUMENT.md", "docs/THE_PATH.md", "docs/THE_ROADMAP_2026-12-01.md", "docs/MAIN_GOAL.md")
++THEN = ("THE_FINAL_ATTACK_2026-10-29.md", "THE_LADDER.md", "THE_FRAMEWORK.md", "THE_CLAIM.md", "THE_SM_VERDICT.md", "MASTERPLAN.md", "ROADMAP.md", "THE_CAMPAIGN.md")
++
++
++def _part(rel, start, end):
++    t = (ROOT / rel).read_text(encoding="utf-8")
++    assert t.count(start) == 1, (rel, start)
++    return t.split(start)[1].split(end)[0]
++
++
++def _parts():
++    return {"README": _part("README.md", "## Start here\n", "\n## "),
++            "INDEX, to read first": _part("docs/INDEX.md", "| **anything at all, first session** |", "Older entries, kept"),
++            "INDEX, living": _part("docs/INDEX.md", "## Living (", "\n## "),
++            "WORKING_RULES": _part("WORKING_RULES.md", "**The reading list since 2026-12-26**", "**The pre-compute protocol")}
++
++
++def _old(text):
++    return [n for n in THEN if re.search(r"(?<![A-Z_])" + re.escape(n), text)]
++
++
++def test_each_way_in_leads_to_where_the_work_stands():
++    for name, text in _parts().items():
++        assert [n for n in NOW if n not in text] == [], name
++
++
++def test_no_way_in_gives_an_earlier_state_as_today():
++    assert {name: _old(text) for name, text in _parts().items() if _old(text)} == {}
++    assert _old("`docs/THE_FRAMEWORK.md` is living") and _old("see ROADMAP.md") and not _old("`docs/THE_ROADMAP_2026-12-01.md`")
++
++
++def test_every_page_the_map_names_is_there():
++    t = (ROOT / "docs/INDEX.md").read_text(encoding="utf-8")
++    named = {m for m in re.findall(r"`((?:docs/|scripts/|papers/)?[A-Za-z0-9_./-]+\.(?:md|py|json))`", t) if "*" not in m}
++    gone = [n for n in named if not (ROOT / n).exists() and not (ROOT / "docs" / n).exists() and not (ROOT / "papers" / n).exists() and n != "adoption/amend.py"]
++    assert len(named) > 40 and gone == [], gone
+-- 
+2.43.0
+

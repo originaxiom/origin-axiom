@@ -1,0 +1,478 @@
+From 8ffcca169c5e57de47112388c25996aa9dfa92f1 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 01:24:27 +0000
+Subject: [PATCH 2/4] Ten old pages say at their heads that they are retired;
+ nine debts become two (main's M176)
+
+---
+ CHANGELOG.md                    |  9 ++++++
+ CLAIMS.md                       |  2 ++
+ PROGRESS_LOG.md                 |  6 ++++
+ ROADMAP.md                      |  3 ++
+ WORKING_RULES.md                |  2 +-
+ docs/BANKING_PROTOCOL.md        |  6 ++--
+ docs/COMPUTE_THE_PROGRAM.md     |  3 ++
+ docs/GUT_REQUIREMENTS_LEDGER.md |  3 ++
+ docs/MASTERPLAN.md              |  3 ++
+ docs/RECOGNITION.md             |  3 ++
+ docs/ROADMAP.md                 |  3 ++
+ docs/THEOREM_LEDGER.md          |  2 ++
+ docs/THE_CAMPAIGN.md            |  3 ++
+ docs/THE_CLAIM.md               |  3 ++
+ docs/THE_FRAMEWORK.md           |  3 ++
+ docs/THE_LADDER.md              |  3 ++
+ docs/THE_SM_VERDICT.md          |  3 ++
+ docs/views/CONTEXT_RECOVERY.md  |  2 +-
+ docs/views/THE_SPINE.md         |  3 +-
+ scripts/checks/doc_currency.py  | 26 +++--------------
+ scripts/checks/doc_facts.py     |  2 +-
+ scripts/gates/gates.py          |  5 ++--
+ scripts/review/documents.py     | 12 ++++----
+ tests/test_doc_currency_gate.py |  9 +-----
+ tests/test_retired_pages.py     | 52 +++++++++++++++++++++++++++++++++
+ 25 files changed, 126 insertions(+), 45 deletions(-)
+ create mode 100644 tests/test_retired_pages.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 68f28ac0a..af4334260 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,14 @@
+ # Changelog
+ 
++## S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)
++
++- **Retired in place, kept as written, each with what holds today:** `docs/THE_FRAMEWORK.md`, `docs/THE_SM_VERDICT.md`, `docs/THE_LADDER.md`, `docs/THE_CAMPAIGN.md`, `docs/THE_CLAIM.md`, `docs/RECOGNITION.md`,
++  `ROADMAP.md`, `docs/ROADMAP.md`, `docs/MASTERPLAN.md`, `docs/GUT_REQUIREMENTS_LEDGER.md`. `docs/TOOLBOX.md` and `docs/COMPUTE_THE_PROGRAM.md` were frozen before; of the second the pre-compute protocol is in force.
++- **The debts of `doc-currency` go from nine to two.** `CLAIMS.md` and `docs/THEOREM_LEDGER.md` are left; a line at each head says where theorems are since, and whether they are closed is open.
++- `views-fresh` asked every review for a new view in `ROADMAP.md` and `docs/MASTERPLAN.md`; it asks for `docs/THE_PATH.md`. The rooms of the reading name no retired page, and `docs/TOTAL_INPUTS_SCOREBOARD.md`,
++  `docs/RETRACTIONS.md`, `docs/THE_ROADMAP_2026-12-01.md` and the review template instead. `docs/BANKING_PROTOCOL.md` sends an arc to THE_PATH and the scoreboard.
++- Test: `tests/test_retired_pages.py`.
++
+ ## S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)
+ 
+ - **`README.md`:** the first paragraphs say that no single object is chosen since 2026-12-24 and what the work is on, with a link to `docs/THE_ARGUMENT.md`. The plan is `docs/THE_ROADMAP_2026-12-01.md` with
+diff --git a/CLAIMS.md b/CLAIMS.md
+index bfd9fdcfa..cb096ccd5 100644
+--- a/CLAIMS.md
++++ b/CLAIMS.md
+@@ -1,5 +1,7 @@
+ # Origin Axiom — Claims Ledger
+ 
++> *[2026-12-26: this ledger goes to P70, and its newest result is B904's. Theorems since then are in `docs/THEOREM_REGISTRY.md`, laws in `docs/LAW_MAP.md`, and what the work claims now in `docs/THE_ARGUMENT.md`. Whether it is closed or brought up is open (P-885).]*
++
+ **This is the living source of truth for what the project claims.** It is governed by
+ `GOVERNANCE.md`. Every result must appear here with an ID, a status label, and an evidence
+ pointer. Prose elsewhere in the repo may not exceed the label of the claim it rests on.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index d0cdbf7d7..3cf58d43f 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22970,3 +22970,9 @@
+ the summer.
+ 
+ **What changed.** The sign, the map and the list point to where we are. The old roads are still on the map, under the old roads.
++
++## 2026-12-26 — Old maps with a date on them (S310p)
++
++**What happened.** Ten of our pages told how things stood in the summer, and told it as if it were today. Nobody had lied; the world had gone on and the pages had not.
++
++**What changed.** Nothing was thrown away. On each stands now: this was so then, and for today look there.
+diff --git a/ROADMAP.md b/ROADMAP.md
+index f9c74ec20..0f7d02a0c 100644
+--- a/ROADMAP.md
++++ b/ROADMAP.md
+@@ -1,3 +1,6 @@
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the phase ladder of June 2026, with a view added at each review to Review 100. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ > **Review 53 (2026-08-30, anchor `c0e9a4a0`).** Section IX's freedom ledger and Section X's census both carried stale rows and are repaired (dated notes, not silent edits): the discrete ledger is **exactly {C, P}**; the open-node census is **nine**, not ten (L175 is closed by B1110). λ remains the weakest row — no acceptance criterion at all, and B1216's closure loop deleted **zero rows**. New class **E53**.
+ 
+ > **Review 50 currency (2026-08-27, B1173):** the gravity tier CLOSED two-seat (B1165 GENERIC-RHYME); the boundary tier now DECIDABLE (B1168 the mirror-parity law); the anomaly tier rescoped ARENA-GENERIC (B1170). The live ladder: the ℤ/2-identification cell (R50-3) → the record-surface wave (R50-4) → the instrument bundle (R50-5); the specialist rungs unchanged (SEAM-A Gate 2 the crossing).
+diff --git a/WORKING_RULES.md b/WORKING_RULES.md
+index 3362593bb..c9c9d4aae 100644
+--- a/WORKING_RULES.md
++++ b/WORKING_RULES.md
+@@ -29,7 +29,7 @@
+    "never repeat", stop. If it has no row, add the row first. It says where each step of the plan stands; the plan is
+    `docs/THE_ROADMAP_2026-12-01.md`. **Before writing "the object does not supply X", find X there** and in `GENESIS.md` §§ 7
+    and 8. Not present ⟹ the honest words are **"not checked"**.
+-3. **`docs/THE_ARGUMENT.md`** — what the line in work has, everything it puts in, and where it is weak.
++3. **`docs/THE_ARGUMENT.md`** — what the line in work has (the closed histories, B2064 to B2093), everything it puts in, and where it is weak.
+ 4. **`GENESIS.md`** — the foundations, each with its status. New work singles out no knot and no history (P-893).
+ 
+ **The pre-compute protocol P0–P6 holds as before:** `docs/COMPUTE_THE_PROGRAM.md` § 2, on a page that is otherwise frozen since
+diff --git a/docs/BANKING_PROTOCOL.md b/docs/BANKING_PROTOCOL.md
+index 1886b0ca0..bc98a2275 100644
+--- a/docs/BANKING_PROTOCOL.md
++++ b/docs/BANKING_PROTOCOL.md
+@@ -40,9 +40,9 @@
+ 9. **`docs/LAW_MAP.md`** — required for every substantial arc (claim ≥ 500 chars, non-instrument);
+    gated by `representation-sweep`. **Carry the scope with the claim** — `lawmap-scope` exists
+    because compression dropped it.
+-10. **`docs/THE_LADDER.md`** — if the arc moves a rung, move it. **BLIND never becomes BOUNDED in
+-    one step.**
+-11. **`docs/THE_FRAMEWORK.md`** — if the arc changes what the programme *has*.
++10. **`docs/THE_PATH.md`** — the row of the arc's question: where it stands now, and what not to repeat.
++11. **`docs/TOTAL_INPUTS_SCOREBOARD.md`** — if the arc changes what is put in; and `docs/THE_ARGUMENT.md`, if it changes what the
++    line in work has. *(Until 2026-12-26 these two were `docs/THE_LADDER.md` and `docs/THE_FRAMEWORK.md`, both retired.)*
+ 12. **`docs/OPEN_LEADS.md`** — closures quote **the closing sentence and its path**. A closure whose
+     scope sentence **names a manifold** is suspect by construction.
+ 13. **`docs/RETRACTED_PHRASES.md`** — a retraction is not complete until its phrase is registered
+diff --git a/docs/COMPUTE_THE_PROGRAM.md b/docs/COMPUTE_THE_PROGRAM.md
+index 347bcde55..7c555cd82 100644
+--- a/docs/COMPUTE_THE_PROGRAM.md
++++ b/docs/COMPUTE_THE_PROGRAM.md
+@@ -1,5 +1,8 @@
+ # COMPUTE THE ENTIRE PROGRAM — the defined term, and the protocol before any important probe
+ 
++<!-- doc-currency: frozen -->
++> *[2026-12-26: of this page the protocol of § 2 is in force (`WORKING_RULES.md` § 0). The rest is kept as written, and is a state of nothing today.]*
++>
+ > **FROZEN 2026-11-04 (the owner's ruling of 2026-11-04 ('i aprove all your recomendations'), P-335).** Kept as written. Its principle — compute over the object as full relations, never a single manifold — now lives in docs/THE_WEAVE.md and the never-freeze-the-weave rule; a rewrite would duplicate them.
+ 
+ **Standing and binding. Owner directive, 2026-08-09:** *"always when I say 'we should compute
+diff --git a/docs/GUT_REQUIREMENTS_LEDGER.md b/docs/GUT_REQUIREMENTS_LEDGER.md
+index 67dc2d94a..23476765c 100644
+--- a/docs/GUT_REQUIREMENTS_LEDGER.md
++++ b/docs/GUT_REQUIREMENTS_LEDGER.md
+@@ -1,5 +1,8 @@
+ # THE GUT REQUIREMENTS LEDGER — what a grand unified theory must satisfy
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the requirements as written on 2026-08-08. Today: `docs/TOE_REQUIREMENTS_LEDGER.md`.
++
+ *Companion to `SM_SPECIFICATION_LEDGER.md`, one level up. Same purpose: the programme
+ says "the GUT chain", "skipping SU(5)", "not Pati–Salam" — but had never written down what
+ a GUT is actually required to satisfy. Written 2026-08-08 (B952).*
+diff --git a/docs/MASTERPLAN.md b/docs/MASTERPLAN.md
+index 37f30d81b..39771d8a2 100644
+--- a/docs/MASTERPLAN.md
++++ b/docs/MASTERPLAN.md
+@@ -1,5 +1,8 @@
+ # THE MASTERPLAN — APPROVED (2026-07-04; owner sign-off received)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the plan of July 2026, with a view added at each review to Review 100. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ > **Review 56 currency (2026-09-09, anchor `eb9db7fa`):** this is the A–E masterplan of August, kept as the record of that campaign; the plan in force is **MASTERPLAN v3.1 — THE CHIRALITY BIT** in `docs/MAIN_GOAL.md` (Phase 1's seven harvest arcs B1298–B1307 landed this window; the harvest-debt gate live; the head sentence: the object counts 2 at every fixed locus, 3 only from the vector-like ℤ/3 descent).
+ 
+ > **Review 53 (2026-08-30, anchor `c0e9a4a0`).** The parameter-closure loop's first run (B1216) is honest about its own score: **zero rows deleted**. What *did* move came from auditing the record rather than the object — the discrete freedom ledger closes to **exactly {C, P}** once B1112, B1109+B1118 and B1141 are actually read onto the ledger (they had not been). The masterplan's remaining continuous rows are unchanged: λ ungated, ℙ³ exactly one condition short.
+diff --git a/docs/RECOGNITION.md b/docs/RECOGNITION.md
+index b7141d7de..c85bd7946 100644
+--- a/docs/RECOGNITION.md
++++ b/docs/RECOGNITION.md
+@@ -1,5 +1,8 @@
+ # The Recognition campaign — compress, then identify the generating object
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a campaign of July 2026, finished; its verdict stands at its end. Today: where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
++
+ *(Registered 2026-07-03 after the eight-kill day. The read: we are computing OUTPUTS of a theory
+ we have not identified. EXPAND mode is suspended; this campaign runs RECOGNITION: the full
+ constraint list below, then pre-registered identification sweeps against the classical zoo.
+diff --git a/docs/ROADMAP.md b/docs/ROADMAP.md
+index 6ca40d37a..82e677b86 100644
+--- a/docs/ROADMAP.md
++++ b/docs/ROADMAP.md
+@@ -1,3 +1,6 @@
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the tier map to Review 52 (2026-08-28). Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ > **Two roadmaps exist, and they are different documents — not copies.** This one is the
+ > **tier map** (*from the object to the goal*: Tier 0 the object, Tier 1 internal completeness,
+ > Tier 2 identification, Tier 3 the physics walls, Tier 4 the goal). The **phase ladder** —
+diff --git a/docs/THEOREM_LEDGER.md b/docs/THEOREM_LEDGER.md
+index bb2d620dd..55c1cc506 100644
+--- a/docs/THEOREM_LEDGER.md
++++ b/docs/THEOREM_LEDGER.md
+@@ -1,5 +1,7 @@
+ # THE CHAIN — the forced core as an axiom→theorem ledger (B758)
+ 
++> *[2026-12-26: this is the chain of one frame, F-MC on the figure-eight; its last link is C57 (2026-09-17). Theorems since then are in `docs/THEOREM_REGISTRY.md`. Whether it is closed or brought up is open (P-885).]*
++
+ > **Foundations: `../GENESIS.md` is canonical (v1.1, 2026-10-02, B1454).** Part I's links C1–C6 are the *words route*;
+ > their canonical IDs are in GENESIS §9 (C3 → PF2, C4 → GM4, C5 → SE2, C6 → the root). These C-numbers are not
+ > `CLAIMS.md`'s C-numbers.
+diff --git a/docs/THE_CAMPAIGN.md b/docs/THE_CAMPAIGN.md
+index bf3ccde0b..b3d2d21b4 100644
+--- a/docs/THE_CAMPAIGN.md
++++ b/docs/THE_CAMPAIGN.md
+@@ -1,5 +1,8 @@
+ # THE CAMPAIGN — the ordered execution of the ladder, registered so it cannot be skipped
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the order in which the ladder was to be climbed, of 2026-08-09. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ **Registered 2026-08-09 at the owner's direction:** *"we should execute X1–X32 according to the
+ order you recommended — let's make sure we don't skip that plan."*
+ 
+diff --git a/docs/THE_CLAIM.md b/docs/THE_CLAIM.md
+index 38a23ab4b..75eb6754c 100644
+--- a/docs/THE_CLAIM.md
++++ b/docs/THE_CLAIM.md
+@@ -1,5 +1,8 @@
+ # THE CLAIM — what is proved, in the proof-form it is actually proved in
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the statement of one frame, F-MC on the figure-eight, as of 2026-08. The channel it calls live has been used up (`docs/CROSSING_REQUIREMENTS.md`). Today: the foundation's own claim is PF5 in `GENESIS.md` § 1; where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
++
+ *One page. Every load-bearing statement cites a banked arc. Registered 2026-08-10 (B1014); the
+ owner's directive: state the theorem we have, not the theory we lack.*
+ 
+diff --git a/docs/THE_FRAMEWORK.md b/docs/THE_FRAMEWORK.md
+index aaeea1322..4347caba7 100644
+--- a/docs/THE_FRAMEWORK.md
++++ b/docs/THE_FRAMEWORK.md
+@@ -1,5 +1,8 @@
+ # THE FRAMEWORK — the whole thing, put together
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the assembly on one knot, the figure-eight, through B1101 (2026-08-20). Several of its sentences have been refuted since. Today: the foundations in `GENESIS.md`; where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
++
+ **Assembled 2026-08-08 on the mature corpus; read whole and rewritten against the full
+ record through B1101 (2026-08-20, the closing campaign's first phase).** Supersedes
+ `ROADMAP_TOE.md` (2026-07-08), which was written **before** the cascade campaign and
+diff --git a/docs/THE_LADDER.md b/docs/THE_LADDER.md
+index f2b45552e..a9a49661d 100644
+--- a/docs/THE_LADDER.md
++++ b/docs/THE_LADDER.md
+@@ -1,5 +1,8 @@
+ # THE LADDER — what the programme does not yet contain, as rungs to climb
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the rungs as of B1101 (2026-08-20). That something is missing here no longer means that it was not checked. Today: find the question in `docs/THE_PATH.md`; the gaps and the forks are in `GENESIS.md` §§ 7 and 8.
++
+ > **Note 2026-09-09 (Review 56, R56-5).** The chirality rungs below predate the arcs that settled them: read them with B1291 (one cusp ⇒ an even fixed-point count), B1294/B1295 (the object counts 2 at every fixed locus; every closed QHS closing 2 or nothing), B1296–B1299 (every wall is m004's amphichirality in one face; the θ-odd frame's one hole), B1320/B1321 (PW's localized count on the cyclic descent 0 or 4; the sibling's 3 at the price of the golden face) and B1322 (L204 closed: the θ-odd frame is closed on every sl₂ germ). Rungs that asked for what these arcs proved absent are answered, not still open; the ladder's text is kept and this note is the pointer until each rung is rewritten.
+ 
+ **Standing document. Updated every time a rung moves.** Companion to `THE_FRAMEWORK.md`
+diff --git a/docs/THE_SM_VERDICT.md b/docs/THE_SM_VERDICT.md
+index ed4f320aa..2db85ee81 100644
+--- a/docs/THE_SM_VERDICT.md
++++ b/docs/THE_SM_VERDICT.md
+@@ -1,5 +1,8 @@
+ # THE SM VERDICT — where the Standard Model question actually stands
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** what was known of the Standard Model question on one knot by 2026-08, with notes to 2026-10. The question is not closed, and it is worked on by other ways. Today: what is put in, counted, in `docs/TOTAL_INPUTS_SCOREBOARD.md`; where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
++
+ > ## ⚠ CURRENCY 2026-09-09 (Review 56) — three results this document predates (E53 #26)
+ >
+ > Read with `docs/MAIN_GOAL.md` and `docs/CAMPAIGN_STATUS.md`, which carry them: **(1) the chirality bit (B1294/B1295, MASTERPLAN v3):** the object counts **2** at every
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 53b9e8ee3..61cfe7277 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -170,6 +170,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+ - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+@@ -177,7 +178,6 @@
+ - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
+ - “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
+ - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
+-- “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index dee15b6a6..6345a53b1 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1640 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1641 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2053,5 +2053,6 @@
+ 
+ - — `test_claim_labels.py`
+ - — `test_documents_read.py`
++- — `test_retired_pages.py`
+ - — `test_seals_of_today.py`
+ - — `test_the_way_in.py`
+diff --git a/scripts/checks/doc_currency.py b/scripts/checks/doc_currency.py
+index 347ae06ad..08235feff 100644
+--- a/scripts/checks/doc_currency.py
++++ b/scripts/checks/doc_currency.py
+@@ -94,29 +94,11 @@
+ # the set changes without the lock being edited. (Until 2026-10-01 this comment named a lock,
+ # `test_b984_doc_currency.py`, that did not exist and never had: nothing stopped the set from
+ # growing. ERROR_LEDGER E84; B1437.)
++# 2026-12-26 (main's M176): nine debts stood here, the oldest since 2026-08-09. Six pages are retired at their heads and frozen (TOOLBOX, COMPUTE_THE_PROGRAM,
++# GUT_REQUIREMENTS_LEDGER, THE_FRAMEWORK, THE_LADDER, THE_SM_VERDICT); WORKING_RULES has its reading list brought up. Two are left.
+ DECLARED_DEBT = {
+-    "docs/TOOLBOX.md": ("declared 2026-08-09 (B984); Review 56 (R56-7, 2026-09-09): the read-first toolset is docs/TOOLBOX_LIVE.md (its own currency gate) -- this file is the frozen historical toolbox; 613 arcs stale. The owner's own protocol "
+-                        "says read the toolset before any important probe, so this is the "
+-                        "highest-priority debt on the board.", "2026-08-09"),
+-    "CLAIMS.md": ("declared 2026-08-09 (B984): 129 arcs stale. Gate 5 governs what may enter, "
+-                  "not whether it is current; the cascade layer (B860-B873) is absent.",
+-                  "2026-08-09"),
+-    "docs/THEOREM_LEDGER.md": ("declared 2026-08-09 (B984): 63 arcs stale.", "2026-08-09"),
+-    "docs/GUT_REQUIREMENTS_LEDGER.md": ("declared 2026-08-09 (B984); Review 56 (R56-6, 2026-09-09): SUPERSEDED IN SUBSTANCE by docs/TOE_REQUIREMENTS_LEDGER.md (B1304) -- read that first; 31 arcs stale, just over "
+-                                        "tolerance.", "2026-08-09"),
+-    # The five below were UNMASKED on 2026-10-01 (B1437), not newly stale: each cited another seat's arc number
+-    # and so read as lag zero. The lags are the ones measured on the day the mask came off. The reads are lead L232.
+-    "docs/COMPUTE_THE_PROGRAM.md": ("declared 2026-10-01 (B1437): newest own citation B1153, 202 arcs stale when "
+-                                    "unmasked. The protocol document.", "2026-10-01"),
+-    "docs/THE_FRAMEWORK.md": ("declared 2026-10-01 (B1437): newest own citation B1235, 120 arcs stale when unmasked. "
+-                              "Still says 'no canonical arrow' against B1341; named in L231.", "2026-10-01"),
+-    "docs/THE_LADDER.md": ("declared 2026-10-01 (B1437): newest own citation B1322, 63 arcs stale when unmasked.",
+-                           "2026-10-01"),
+-    "docs/THE_SM_VERDICT.md": ("declared 2026-10-01 (B1437): newest own citation B1322, 63 arcs stale when unmasked. "
+-                               "Predates the tower's generation count (B1427), the non-lifted census (B1432) and the "
+-                               "architecture census (B1434).", "2026-10-01"),
+-    "WORKING_RULES.md": ("declared 2026-10-01 (B1437): newest own citation B1307, 66 arcs stale when unmasked. "
+-                         "Binding for every seat.", "2026-10-01"),
++    "CLAIMS.md": ("declared 2026-08-09 (B984): goes to P70, newest result B904; a line at its head says where theorems are since. To be closed or brought up (P-885).", "2026-08-09"),
++    "docs/THEOREM_LEDGER.md": ("declared 2026-08-09 (B984): the chain of frame F-MC, last link C57; a line at its head says so. To be closed or brought up (P-885).", "2026-08-09"),
+ }
+ 
+ 
+diff --git a/scripts/checks/doc_facts.py b/scripts/checks/doc_facts.py
+index 1e17504c1..ade12f471 100644
+--- a/scripts/checks/doc_facts.py
++++ b/scripts/checks/doc_facts.py
+@@ -16,7 +16,7 @@
+ import sys
+ 
+ ROOT = pathlib.Path(__file__).resolve().parents[2]
+-FRONT = ["README.md", "ROADMAP.md", "docs/MAIN_GOAL.md", "docs/INDEX.md", "docs/CAMPAIGN_STATUS.md", "docs/MASTERPLAN.md"]
++FRONT = ["README.md", "docs/MAIN_GOAL.md", "docs/INDEX.md", "docs/CAMPAIGN_STATUS.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md"]     # 2026-12-26: ROADMAP and MASTERPLAN are retired
+ 
+ 
+ def genesis_version(root: pathlib.Path) -> str | None:
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 63c289d43..98e938e37 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -788,9 +788,10 @@
+ # register was stale. A written rule did not prevent that; this gate does.
+ VIEWS = (
+     "README.md",          # the front door: it described B152–B230 as "the frontier" at Review 32
+-    "ROADMAP.md",         # the phase ladder / cadences
++    # "ROADMAP.md" and "docs/MASTERPLAN.md" are retired since 2026-12-26 (main's M176): the reviews had added a view to each for five months, the newest at
++    # the end of a thousand lines. The plan and where it stands are docs/THE_ROADMAP_2026-12-01.md and docs/THE_PATH.md
++    "docs/THE_PATH.md",
+     "docs/CAMPAIGN_STATUS.md",
+-    "docs/MASTERPLAN.md",
+     "docs/LEAD_REGISTER.md",
+     "docs/OPEN_PROBLEMS.md",
+     "docs/PRICED_DOORS.md",
+diff --git a/scripts/review/documents.py b/scripts/review/documents.py
+index 41294c108..47457a9dd 100644
+--- a/scripts/review/documents.py
++++ b/scripts/review/documents.py
+@@ -37,16 +37,16 @@
+ REVIEWS = "docs/progress/REVIEWS.md"
+ FROM, EVERY = 100, 10                                      # the first reading is Review 100's, then every tenth
+ WORDS = ("current", "mended", "owed", "retired")
+-# the rooms of step 7b, with the documents where they stand today; a folder ends in "/" and is read as one
++# the rooms of step 7b, with the documents where they stand today; a folder ends in "/" and is read as one. Retired pages are in none (2026-12-26)
+ ROOMS = {
+     "claims": ("CLAIMS.md", "docs/THEOREM_LEDGER.md", "docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md"),
+-    "the chain": ("GENESIS.md", "docs/THE_FRAMEWORK.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_SM_VERDICT.md", "docs/THE_WEAVE.md"),
+-    "the negatives": ("docs/THE_LADDER.md", "docs/RETRACTED_PHRASES.md"),
+-    "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/TOOLBOX.md", "docs/COMPUTE_THE_PROGRAM.md",
++    "the chain": ("GENESIS.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_WEAVE.md", "docs/TOTAL_INPUTS_SCOREBOARD.md"),
++    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md"),
++    "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/progress/REVIEW_TEMPLATE.md",
+                "docs/BANKING_PROTOCOL.md"),
+     "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),
+-    "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/RECOGNITION.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md", "docs/THE_CLAIM.md", "ROADMAP.md",
+-                                        "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/CAMPAIGN_STATUS.md"),
++    "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md", "docs/THE_ROADMAP_2026-12-01.md",
++                                        "docs/CAMPAIGN_STATUS.md"),
+     "logs": ("CHANGELOG.md", "PROGRESS_LOG.md"),
+ }
+ HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)
+diff --git a/tests/test_doc_currency_gate.py b/tests/test_doc_currency_gate.py
+index ce1f93868..37b5bd137 100644
+--- a/tests/test_doc_currency_gate.py
++++ b/tests/test_doc_currency_gate.py
+@@ -32,15 +32,8 @@
+ def test_the_declared_debt_set_is_pinned():
+     """A debt may be added or paid only by editing this list in the same commit: the set cannot grow unseen."""
+     assert sorted(_dc().DECLARED_DEBT) == [
+-        "CLAIMS.md",
+-        "WORKING_RULES.md",
+-        "docs/COMPUTE_THE_PROGRAM.md",
+-        "docs/GUT_REQUIREMENTS_LEDGER.md",
++        "CLAIMS.md",                          # 2026-12-26 (main's M176): nine stood here; six are retired and one is brought up
+         "docs/THEOREM_LEDGER.md",
+-        "docs/THE_FRAMEWORK.md",
+-        "docs/THE_LADDER.md",
+-        "docs/THE_SM_VERDICT.md",
+-        "docs/TOOLBOX.md",
+     ]
+ 
+ 
+diff --git a/tests/test_retired_pages.py b/tests/test_retired_pages.py
+new file mode 100644
+index 000000000..6c2b24baf
+--- /dev/null
++++ b/tests/test_retired_pages.py
+@@ -0,0 +1,52 @@
++"""2026-12-26 (main's M176): a page that is retired says so at its head, points to what took its place, and is asked to be current by nothing."""
++import importlib.util
++import pathlib
++import re
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.dont_write_bytecode = True
++RETIRED = ("docs/THE_FRAMEWORK.md", "docs/THE_SM_VERDICT.md", "docs/THE_LADDER.md", "docs/THE_CAMPAIGN.md", "docs/THE_CLAIM.md", "docs/RECOGNITION.md", "ROADMAP.md",
++           "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/GUT_REQUIREMENTS_LEDGER.md")
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++def head_problems(text, exists):
++    """what is missing at the head of a retired page"""
++    head = "\n".join(text.split("\n")[:8])
++    bad = [] if re.search(r"^<!-- doc-currency: frozen -->$", head, re.M) else ["it is not marked frozen"]
++    m = re.search(r"^> \*\*RETIRED \d{4}-\d{2}-\d{2}, and kept as written:\*\* .*?Today: (.*)$", head, re.M)
++    if not m:
++        return bad + ["it does not say that it is retired, since when, and what holds today"]
++    to = re.findall(r"`([^`]+\.md)`", m.group(1))
++    return bad + (["it points to nothing"] if not to else ["it points to %s, which is not there" % p for p in to if not exists(p)] + ["it points to a retired page" for p in to if p in RETIRED])
++
++
++@pytest.mark.parametrize("rel", RETIRED)
++def test_a_retired_page_says_so_and_points_on(rel):
++    assert head_problems((ROOT / rel).read_text(encoding="utf-8"), lambda p: (ROOT / p).is_file()) == []
++
++
++def test_the_check_can_fail():
++    good = "# A page\n\n<!-- doc-currency: frozen -->\n> **RETIRED 2026-12-26, and kept as written:** old. Today: `docs/THE_PATH.md`.\n"
++    assert head_problems(good, lambda p: True) == []
++    assert "which is not there" in head_problems(good, lambda p: False)[0]
++    assert head_problems(good.replace("frozen", "living"), lambda p: True) == ["it is not marked frozen"]
++    assert "since when" in head_problems("# A page\n\n<!-- doc-currency: frozen -->\n", lambda p: True)[0]
++    assert head_problems(good.replace("THE_PATH", "THE_LADDER"), lambda p: True) == ["it points to a retired page"]
++
++
++def test_nothing_asks_a_retired_page_to_be_current():
++    G, D, C, F = _load("g_retired", "scripts/gates/gates.py"), _load("d_retired", "scripts/review/documents.py"), _load("c_retired", "scripts/checks/doc_currency.py"), _load(
++        "f_retired", "scripts/checks/doc_facts.py")
++    asked = set(G.VIEWS) | set(C.DECLARED_DEBT) | set(F.FRONT) | {d for docs in D.ROOMS.values() for d in docs}
++    assert asked & set(RETIRED) == set()
++    assert "docs/THE_PATH.md" in G.VIEWS and "docs/THE_PATH.md" in F.FRONT
+-- 
+2.43.0
+

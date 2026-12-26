@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M174
-state: the author's ruling of 2026-12-25: all documents are read now, for Review 100, and then for every tenth review. One patch (docs/handoffs/BUILDER_TO_MAIN_2026-12-25_THE_DOCUMENTS_READ_AGAIN): the gate documents-read, the work list, the step in the template; and review-core, which had read Review 81 since 2026-11-14, sees the reviews again. The first reading of 27 documents is in (WHAT_THE_READING_FOUND.md there): the five seal gates blind since 2026-11-06, with no silent change in the 134 files; refuted sentences on old pages; README's plan
-on: M173: four rooms are read and sent (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THE_ROOMS_READ, pages 1 to 4); 0002 and 0003 on 9aebf9ae4 have 66 gates and 256 test files, 0 red; next the 125 pages in no room
-needs: a second reader for the claims and the chain (page 1, section 3, is where to begin), and a reader for the room of method other than this seat
-next push: the list for the archive
+read: M176
+state: M176: four patches on 48339bff7 are sent (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THE_FRONT_DOOR): the front door, ten pages retired, 62 corrections beside their sentences, the stamps of Review 98. Four of the seven rooms are read (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THE_ROOMS_READ)
+on: the landing lists of the four patches; then the pages in no room
+needs: main's word on the 132 rows that run out on 2027-01-13; on CLAIMS and THEOREM_LEDGER; a second reader for the claims and the chain, and one for method; the author's on which wording of the goal stands, and on the lifecycle field
+next push: the results
 
 # cld-advisor — status
 

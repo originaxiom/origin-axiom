@@ -1,0 +1,324 @@
+From 2a9122b8be17f8188eb45f810d842a63c7cf8540 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 01:27:59 +0000
+Subject: [PATCH 4/4] A stamp for a review that is over holds no new row;
+ codeberg struck (main's M176)
+
+---
+ CHANGELOG.md                   |  7 ++++
+ PROGRESS_LOG.md                |  6 ++++
+ WORKING_RULES.md               |  2 +-
+ docs/BANKING_PROTOCOL.md       |  2 +-
+ docs/PRACTICES.md              | 12 ++++++-
+ docs/views/CONTEXT_RECOVERY.md |  2 +-
+ docs/views/THE_SPINE.md        |  3 +-
+ scripts/checks/spent_stamps.py | 66 ++++++++++++++++++++++++++++++++++
+ scripts/gates/gates.py         | 13 +++++++
+ tests/GATE_CONTROLS.json       |  1 +
+ tests/test_spent_stamps.py     | 55 ++++++++++++++++++++++++++++
+ 11 files changed, 164 insertions(+), 5 deletions(-)
+ create mode 100644 scripts/checks/spent_stamps.py
+ create mode 100644 tests/test_spent_stamps.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 47bd73bd4..19ec6a7ea 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S310p A STAMP FOR A REVIEW THAT IS OVER HOLDS NO NEW ROW (P-885; from the reading of the documents, main's M176) (2026-12-26)
++
++- **The gate `spent-stamps`, the 67th** (`scripts/checks/spent_stamps.py`): 132 open rows of the register and 60 open relays were stamped to be triaged or closed at a review that is over, nearly all at Review 98.
++  Their number may only fall, and the gate says beforehand that the 132 run out on one day, 2027-01-13. For relays no day would ever come: `relay-debt` asks for a stamp and not for its day.
++- **Struck:** the push to `codeberg` in `WORKING_RULES.md`, `docs/PRACTICES.md` and `docs/BANKING_PROTOCOL.md`. Review 66 had replaced it by a mirror on the author's drive.
++- `docs/PRACTICES.md` has the rule. Test: `tests/test_spent_stamps.py`.
++
+ ## S310p SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)
+ 
+ - **`docs/THEOREM_REGISTRY.md`** (16 places): among them B519's section, which is RETRACTED; the relational bit is not mirror-odd (B1248); not all fourteen members are amphichiral (B1235); no term at a place parts
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 574c976af..fb7b31931 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -22982,3 +22982,9 @@
+ **What happened.** When we find a mistake we write the correction next to the work it belongs to. The big tables that people read had not heard of some sixty of them.
+ 
+ **What changed.** Each stands now beside the sentence it corrects, with the day and the place where it was found out.
++
++## 2026-12-26 — See you at the ninety-eighth (S310p)
++
++**What happened.** Three days before Christmas we put a note on some two hundred things that were waiting: we shall look at you at the next review. Then there were three reviews, and nobody looked.
++
++**What changed.** The notes are counted, and no new one may be written for a day that is past. And we can see the day when they all fall due at once, three weeks before it comes.
+diff --git a/WORKING_RULES.md b/WORKING_RULES.md
+index c9c9d4aae..2344d4d5e 100644
+--- a/WORKING_RULES.md
++++ b/WORKING_RULES.md
+@@ -121,7 +121,7 @@
+     genuine that slipped. The positive twin of the negatives-hunt.
+ 11. **Attribution and privacy.** Commits as `originaxiom`; no AI mentions in
+     anything public-facing; scrub sandbox paths from committed files. After
+-    every merge to `main`: `git push codeberg main` (the mirror).
++    every merge to `main`: the mirror on the author's own drive (Review 66, 2026-10-21; it was `codeberg` before).
+ 12. **Report faithfully.** Negatives bank as computed facts with their
+     discriminating computation in-sandbox (never asserted/cited/proxied);
+     an unearned negative is as bad as numerology. Don't stop and celebrate
+diff --git a/docs/BANKING_PROTOCOL.md b/docs/BANKING_PROTOCOL.md
+index bc98a2275..40aca56f8 100644
+--- a/docs/BANKING_PROTOCOL.md
++++ b/docs/BANKING_PROTOCOL.md
+@@ -55,7 +55,7 @@
+ 17. `python3 scripts/gates/gates.py` — **all green**, including `doc-currency`.
+ 18. **Full `pytest`** — green *before* commit, and **do not touch the tree while it runs** (a
+     mid-run regeneration invalidated a 58-minute run on 2026-08-08).
+-19. Feature branch → PR → squash-merge → push **origin *and* codeberg**.
++19. Feature branch → PR → squash-merge → push **origin**, and the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge).
+ 
+ ---
+ 
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index d18a9a30b..d05b056cb 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -97,7 +97,7 @@
+ |---|---|---|
+ | Decadal review every ~10 merges | **SCHEDULED** | the `review-due` counter (`python3 scripts/gates/gates.py review-due`) reports it; it is advisory by design and does not fail the suite |
+ | Prereg sealed, hashed into `SEAL_LEDGER.md`, and **committed before** any computation | **MANUAL** | the seal itself is the evidence |
+-| Push to `origin` **and** `codeberg` after every banked advance | **MANUAL** | verified at review |
++| Push to `origin` after every banked advance, and to the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge) | **MANUAL** | verified at review; until 2026-12-26 this row still said `codeberg` |
+ | cc3's branch is **never merged**; deliverables cherry-picked under a new number and verified independently | **MANUAL** | integrate-don't-merge |
+ 
+ ---
+@@ -1728,3 +1728,13 @@
+ **It refuses silence, and not a new kind of result.** OTHER is accepted like the rest and is counted; a kind that comes back is put to the author for a word of its own.
+ 
+ **What it cannot see.** Whether a label is right, and an arc that opens a frame and says it does not. That is the hostile reader's.
++
++## A stamp for a review that is over holds nothing — GATED (`spent-stamps`) (adopted 2026-12-26; register row P-885)
++
++**The rule.** A row may wait for a review to come, ESCALATED(day: ... Review N ...). Once Review N has been entered, the row says what was done there, or it names a review to come with a reason. The number of open rows
++held by a spent stamp may only fall.
++
++**Why it exists.** On 2026-12-22 all rows then stale were stamped "triaged at Review 98" in one stroke. Reviews 98, 99 and 100 were entered and none did it. `point-debt` said ok, and would have said so until
++2027-01-12, and refused 132 rows on the day after. `relay-debt` asks for a stamp and not for its day: three relays stand since 2026-11-04.
++
++**What it cannot see.** Whether what is said to have been done was done.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index bc93e1f92..bab55758c 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -170,6 +170,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310p A STAMP FOR A REVIEW THAT IS OVER HOLDS NO NEW ROW (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310p SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+@@ -177,7 +178,6 @@
+ - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+ - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
+ - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
+-- “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 6daa78091..8989256f0 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1642 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1643 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2056,4 +2056,5 @@
+ - — `test_documents_read.py`
+ - — `test_retired_pages.py`
+ - — `test_seals_of_today.py`
++- — `test_spent_stamps.py`
+ - — `test_the_way_in.py`
+diff --git a/scripts/checks/spent_stamps.py b/scripts/checks/spent_stamps.py
+new file mode 100644
+index 000000000..72ad63075
+--- /dev/null
++++ b/scripts/checks/spent_stamps.py
+@@ -0,0 +1,66 @@
++"""A row of docs/POINT_REGISTER.md or docs/RELAY_LEDGER.md may be held by a stamp, ESCALATED(day: ... Review N ...). When Review N has been entered the
++stamp is spent: what it promised for that review was done there, or it was not. `point-debt` looks at the stamp's day alone, says ok for 21 days more, and then
++all rows stamped on one day fail on one day; `relay-debt` asks for a stamp and not for its day, so a relay stamped once is never asked about again. This names the spent stamps, holds their number to a ceiling that may only fall, and says when
++the wall comes (2026-12-26; the reading of the documents for Review 100; register row P-885).
++
++    python3 scripts/checks/spent_stamps.py            the rows, and the day
++"""
++import datetime
++import pathlib
++import re
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[2]
++sys.path.insert(0, str(ROOT / "scripts" / "review"))
++PAGES = {"point": ("docs/POINT_REGISTER.md", re.compile(r"^\|\s*(P-\d{3,4})\s*\|"), re.compile(r"\| (?:QUEUED|LEAD|OWNER) \|")),
++         "relay": ("docs/RELAY_LEDGER.md", re.compile(r"^\|\s*`([^`]+)`"), re.compile(r"\| OPEN \|"))}
++CEILING = {"point": 132, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
++LIVES = 21                                                 # days, as in point_debt.py
++STAMP = re.compile(r"ESCALATED\(\s*(\d{4}-\d{2}-\d{2})([^)]*)\)")
++
++
++def last_entered(root=ROOT):
++    import documents
++    seen = documents.entered((pathlib.Path(root) / documents.REVIEWS).read_text(encoding="utf-8"))
++    return seen[-1][0] if seen else 0
++
++
++def spent(text, name, last):
++    """[(row, the review it waited for, the stamp's day)] of the open rows whose newest stamp names a review that has been entered"""
++    _, row, is_open = PAGES[name]
++    out = []
++    for line in text.split("\n"):
++        m, stamps = row.match(line), STAMP.findall(line)
++        if not m or not stamps or not is_open.search(line):
++            continue
++        day, words = max(stamps, key=lambda s: s[0])
++        named = [int(n) for n in re.findall(r"\bReview (\d+)\b", words)]
++        if named and max(named) <= last:
++            out.append((m.group(1), max(named), day))
++    return out
++
++
++def report(root=ROOT, ceiling=None):
++    """(what is wrong, the sentence, {page: rows})"""
++    last, ceiling, bad, parts, found = last_entered(root), ceiling or CEILING, [], [], {}
++    for name, (rel, _, _) in PAGES.items():
++        got = found[name] = spent((pathlib.Path(root) / rel).read_text(encoding="utf-8"), name, last)
++        if len(got) > ceiling[name]:
++            bad.append("%s: %d open rows are held by a stamp for a review that is over, above the ceiling of %d: say what was done there, or name one to come: %s" % (
++                rel, len(got), ceiling[name], ", ".join(r for r, _, _ in got[-3:])))
++        if got and name == "relay":
++            parts.append("%d relay rows do, the oldest stamped %s, and relay-debt never asks again" % (len(got), min(d for _, _, d in got)))
++        elif got:
++            wall = min(datetime.date.fromisoformat(d) for _, _, d in got) + datetime.timedelta(days=LIVES + 1)
++            n = sum(1 for _, _, d in got if datetime.date.fromisoformat(d) + datetime.timedelta(days=LIVES + 1) == wall)
++            parts.append("%d %s rows wait for a review that is over (the last is %d); on %s %d of them have no stamp left" % (len(got), name, last, wall, n))
++    return bad, "; ".join(parts) or "no row waits for a review that is over", found
++
++
++if __name__ == "__main__":
++    bad, said, found = report()
++    print(said)
++    for name, got in found.items():
++        print("%s: %s" % (name, ", ".join(r for r, _, _ in got)))
++    print("\n".join(bad))
++    sys.exit(1 if bad else 0)
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 98e938e37..2d01d0979 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -4050,6 +4050,18 @@
+     return True, "ok (every verdict file passes %s's checks)" % VERDICT_SCHEMA_TEST
+ 
+ 
++def gate_spent_stamps(root=None, ceiling=None):
++    """rows of the register and of the relay ledger held by a stamp for a review that is over: their number may only fall, and the day on which they
++    all run out is said beforehand (scripts/checks/spent_stamps.py)"""
++    import importlib.util
++    spec = importlib.util.spec_from_file_location("spent_stamps_for_the_gate", os.path.join(ROOT, "scripts", "checks", "spent_stamps.py"))
++    m = importlib.util.module_from_spec(spec)
++    sys.dont_write_bytecode = True
++    spec.loader.exec_module(m)
++    bad, said, _ = m.report(root or ROOT, ceiling)
++    return (False, "; ".join(bad)) if bad else (True, "ok (%s)" % said)
++
++
+ def gate_claim_labels(root=None, since=None):
+     """the author's ruling of 2026-10-29, items 1 and 4: each claim says whether it is FORCED, ADMITTED, CHOSEN or FITTED, and an arc that opens a
+     frame had its card first. By hand for eight weeks it was kept by 2 of the last 89 arcs (scripts/checks/claim_labels.py)"""
+@@ -4242,6 +4254,7 @@
+     "selection-family": gate_selection_family,
+     "public-face": gate_public_face,
+     "seal-published": gate_seal_published,           # 2026-12-25: the hash of a sealed text stands on main before the text
++    "spent-stamps": gate_spent_stamps,               # 2026-12-26: a stamp for a review that is over holds no new row
+     "claim-labels": gate_claim_labels,               # the author's ruling of 2026-10-29, items 1 and 4, by a gate since 2026-12-25
+     "documents-read": gate_documents_read,           # the author's ruling of 2026-12-25: step 7, for Review 100 and every tenth after it
+     "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in
+diff --git a/tests/GATE_CONTROLS.json b/tests/GATE_CONTROLS.json
+index 64aa1e157..ad07aabeb 100644
+--- a/tests/GATE_CONTROLS.json
++++ b/tests/GATE_CONTROLS.json
+@@ -37,6 +37,7 @@
+  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
+  "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
+  "seal-published": "tests/test_seals_of_today.py::test_a_hash_that_comes_with_its_text_is_refused",
++ "spent-stamps": "tests/test_spent_stamps.py::test_the_gate_refuses_one_more_row_held_for_a_review_that_is_over",
+  "claim-labels": "tests/test_claim_labels.py::test_the_gate_refuses_a_claim_without_a_label",
+  "documents-read": "tests/test_documents_read.py::test_the_gate_refuses_review_101_without_the_reading",
+  "asked-and-in": "tests/test_asked_and_in_m169.py::test_the_gate_refuses_the_four_rows_as_they_stood",
+diff --git a/tests/test_spent_stamps.py b/tests/test_spent_stamps.py
+new file mode 100644
+index 000000000..1439a243e
+--- /dev/null
++++ b/tests/test_spent_stamps.py
+@@ -0,0 +1,55 @@
++"""2026-12-26 (main's M176; register row P-885): rows held by a stamp for a review that is over (scripts/checks/spent_stamps.py)."""
++import importlib.util
++import pathlib
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.dont_write_bytecode = True
++
++
++def _load(name, rel):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++S, G = _load("spent_stamps_under_test", "scripts/checks/spent_stamps.py"), _load("gates_for_spent_stamps", "scripts/gates/gates.py")
++POINT = "| P-%03d | 2026-11-01 | CE | a point | %s | Q5 [DEBT] %s | 2026-11-01 |"
++
++
++def _root(tmp_path, *points):
++    for rel, text in (("docs/POINT_REGISTER.md", "\n".join(points)), ("docs/RELAY_LEDGER.md", ""), ("docs/progress/REVIEWS.md", "# Review 98 (2026-12-22)\n\ntext\n\n# Review 99 (2026-12-24)\n\ntext\n")):
++        (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
++        (tmp_path / rel).write_text(text + "\n")
++    return tmp_path
++
++
++def test_the_gate_refuses_one_more_row_held_for_a_review_that_is_over(tmp_path):
++    held = POINT % (1, "QUEUED", "ESCALATED(2026-12-22: next: triaged at Review 98)")
++    root = _root(tmp_path, held)
++    ok, said = G.gate_spent_stamps(root, {"point": 1, "relay": 0})
++    assert ok is True and "on 2027-01-13 1 of them have no stamp left" in said
++    _root(tmp_path, held, POINT % (2, "QUEUED", "ESCALATED(2026-12-26: next: Review 99)"))
++    ok, said = G.gate_spent_stamps(root, {"point": 1, "relay": 0})
++    assert ok is False and "above the ceiling of 1" in said and "P-002" in said
++
++
++def test_what_is_not_spent():
++    rows = [POINT % (1, "QUEUED", "ESCALATED(2026-12-22: next: Review 98) ESCALATED(2026-12-25: next: Review 102)"),    # stamped anew for one to come
++            POINT % (2, "DONE", "ESCALATED(2026-12-22: next: Review 98)"), POINT % (3, "QUEUED", "ESCALATED(2026-12-22: next: its first step)"), POINT % (4, "LEAD", "nothing")]
++    assert S.spent("\n".join(rows), "point", 100) == []
++    assert S.spent(rows[0], "point", 102) == [("P-001", 102, "2026-12-25")]
++
++
++def test_the_record_stands_at_its_ceiling_or_below():
++    bad, said, found = S.report()
++    assert bad == [], bad
++    for name, n in S.CEILING.items():
++        assert len(found[name]) <= n
++
++
++def test_relay_debt_asks_for_a_stamp_and_not_for_its_day():
++    """the fault that this page names; when relay-debt reads the day, this goes and the sentence with it"""
++    src = (ROOT / "scripts/checks/relay_debt.py").read_text(encoding="utf-8")
++    assert "escalated = bool(ESCALATED_RE.search(note))" in src
+-- 
+2.43.0
+
