@@ -1,0 +1,11 @@
+(1) five letters, m of them turned, further dimensions: {0: [4], 1: [], 2: [4], 3: [], 4: [2, 4], 5: [4]}; as on the page: True
+(2) from the words of three ticks alone, no place named, with no sign and with each of three signs on the records: the same table: True
+    what stands of a direction, by the rungs: T leaves the product (0, 3, 0, 0), T takes it over (0, 0, 3, 0); with a sign [(0, 2, 0, 1)] and [(1, 0, 2, 0)]
+(3) a thing        even  degree 0, to 0 letters: 1; degree 3, to 1 letters: 5; degree 0, to 2 letters: 10; degree 3, to 3 letters: 10; degree 0, to 4 letters: 5; degree 3, to 5 letters: 1
+(3) moves a letter even  degree 3, to 0 letters: 5; degree 0, to 1 letters: 25; degree 3, to 2 letters: 50; degree 0, to 3 letters: 50; degree 3, to 4 letters: 25; degree 0, to 5 letters: 5
+(3) moves a place  odd   degree 1, to 0 letters: 3; degree 2, to 1 letters: 15; degree 1, to 2 letters: 30; degree 2, to 3 letters: 30; degree 1, to 4 letters: 15; degree 2, to 5 letters: 3
+    the things as a field, hand by the degree: 16 of the one hand with an even number of letters, 16 of the other with an odd one; no anomaly and a net hand in dimensions [4]
+(4) what commutes with the strong and the weak force and the charge: 2 numbers, one on the three letters and one on the two: True; so all values commute
+    without asking for a net hand the table would be {0: [4], 1: [2, 6, 10], 2: [4], 3: [2, 6, 10], 4: [2, 4], 5: [2, 4, 6, 10]}
+    a turn that takes letters to opposites leaves of 24 forces 10, of rank 2; the known forces have 12, of rank 4
+DECISIVE: the table stands, from the words alone as well; no odd change of a letter and no odd thing stands; a still field that leaves the known forces whole has values that commute: yes

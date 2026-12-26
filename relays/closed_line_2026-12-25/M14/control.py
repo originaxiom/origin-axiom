@@ -1,0 +1,4 @@
+"""A control that must fail: attack.py with the direction taken away from the changes of a place, one wave where three stand, on degree 0. The table must not come out. Exits 1 when that is caught."""
+import pathlib, re, subprocess, sys
+here = pathlib.Path(__file__).resolve().parent; s = (here/'attack.py').read_text().replace("(3 if k % 2 == 0 and t % 2 == 0 else 0) - (3 if k % 2 and t % 2 else 0)", "(3 if k % 2 == 0 and t % 2 == 0 else 0) - (3 if k % 2 and t % 2 == 0 else 0)").replace("__file__", repr(str(here/'attack.py')))
+r = subprocess.run([sys.executable, '-B', '-c', s], cwd=here, capture_output=True, text=True); last = (r.stdout.strip().splitlines() or ['nothing'])[-1]; print('control: the other hand planted where T leaves the product: %s' % last[-3:].strip()); sys.exit(1 if last.endswith('NO') else 0)
