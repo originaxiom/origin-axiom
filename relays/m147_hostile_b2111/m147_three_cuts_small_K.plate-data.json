@@ -1,0 +1,165 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m147_hostile_b2111/m147_hostile_b2111.py",
+    "report": "relays/m147_hostile_b2111/FINDINGS_M147.md"
+  },
+  "x": {
+    "label": "Meeting price K (small K -> 0^+ approaches critical edge; larger K = stronger penalty)"
+  },
+  "y": {
+    "label": "Leading bending eigenvalue Lambda_bend(K) (> 1 breaks bend; < 1 holds bend)"
+  },
+  "series": [
+    {
+      "name": "Cut 1 (hard dead-run cut, m=4, bent.py style)",
+      "points": [
+        [
+          0.1,
+          1.05956
+        ],
+        [
+          0.2,
+          1.07927
+        ],
+        [
+          0.5,
+          1.12877
+        ],
+        [
+          1.0,
+          1.19209
+        ],
+        [
+          2.0,
+          1.28395
+        ],
+        [
+          3.0,
+          1.35261
+        ]
+      ]
+    },
+    {
+      "name": "Cut 2 (exact primitive ring list, L<=8, M=69)",
+      "points": [
+        [
+          0.05,
+          0.50157
+        ],
+        [
+          0.1,
+          0.58861
+        ],
+        [
+          0.2,
+          0.67971
+        ],
+        [
+          0.5,
+          0.81276
+        ],
+        [
+          1.0,
+          0.93143
+        ],
+        [
+          2.0,
+          1.0748
+        ],
+        [
+          3.0,
+          1.17276
+        ]
+      ]
+    },
+    {
+      "name": "Cut 3 (our zero-dead-run infinite-tail cut, m=3, frozen P_+)",
+      "points": [
+        [
+          0.0,
+          1.01554
+        ],
+        [
+          0.0032,
+          1.017
+        ],
+        [
+          0.0164,
+          1.02294
+        ],
+        [
+          0.0339,
+          1.03053
+        ],
+        [
+          0.07279,
+          1.04645
+        ],
+        [
+          0.11814,
+          1.06369
+        ]
+      ]
+    },
+    {
+      "name": "Cut 3 (our zero-dead-run infinite-tail cut, m=4, frozen P_+)",
+      "points": [
+        [
+          0.0,
+          0.98235
+        ],
+        [
+          0.00346,
+          0.98334
+        ],
+        [
+          0.01784,
+          0.98727
+        ],
+        [
+          0.03712,
+          0.99215
+        ],
+        [
+          0.08095,
+          1.0018
+        ],
+        [
+          0.13447,
+          1.01121
+        ]
+      ]
+    },
+    {
+      "name": "Cut 3 (our zero-dead-run infinite-tail cut, m=5, frozen P_+)",
+      "points": [
+        [
+          0.0,
+          0.98002
+        ],
+        [
+          0.00367,
+          0.98089
+        ],
+        [
+          0.01901,
+          0.98434
+        ],
+        [
+          0.0398,
+          0.98852
+        ],
+        [
+          0.0883,
+          0.99632
+        ],
+        [
+          0.15139,
+          1.00273
+        ]
+      ]
+    }
+  ]
+}

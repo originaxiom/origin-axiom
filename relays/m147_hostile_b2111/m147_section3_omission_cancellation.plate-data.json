@@ -1,0 +1,91 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m147_hostile_b2111/m147_hostile_b2111.py",
+    "report": "relays/m147_hostile_b2111/FINDINGS_M147.md"
+  },
+  "x": {
+    "label": "Soft length cutoff L_cut on Sigma_{1,1} (exp(-(l/L_cut)^6))"
+  },
+  "y": {
+    "label": "Pinched-minus-hex energy difference (unrelaxed, without other rings answering)"
+  },
+  "series": [
+    {
+      "name": "B2111 Section 3 term d(-C) [pinched minus hex]",
+      "points": [
+        [
+          6.0,
+          -1.05439
+        ],
+        [
+          7.0,
+          -1.04036
+        ],
+        [
+          8.0,
+          -1.03184
+        ],
+        [
+          9.0,
+          -1.02659
+        ],
+        [
+          10.0,
+          -1.0233
+        ]
+      ]
+    },
+    {
+      "name": "Omitted stationary term d(-1/2 sum l e^-l)",
+      "points": [
+        [
+          6.0,
+          0.99947
+        ],
+        [
+          7.0,
+          1.03759
+        ],
+        [
+          8.0,
+          1.06347
+        ],
+        [
+          9.0,
+          1.08108
+        ],
+        [
+          10.0,
+          1.09309
+        ]
+      ]
+    },
+    {
+      "name": "Unrelaxed sum d(-C - 1/2 sum l e^-l) [flips sign > 0 at L_cut >= 8]",
+      "points": [
+        [
+          6.0,
+          -0.05492
+        ],
+        [
+          7.0,
+          -0.00277
+        ],
+        [
+          8.0,
+          0.03163
+        ],
+        [
+          9.0,
+          0.05449
+        ],
+        [
+          10.0,
+          0.06979
+        ]
+      ]
+    }
+  ]
+}
