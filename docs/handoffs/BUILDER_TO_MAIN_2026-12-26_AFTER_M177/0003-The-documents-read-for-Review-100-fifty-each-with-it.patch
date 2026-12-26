@@ -1,0 +1,175 @@
+From 0360830ae47cdc7c245aa04743e57d85b71edd95 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 02:56:28 +0000
+Subject: [PATCH 3/4] The documents read for Review 100: fifty, each with its
+ word (the author's ruling of 2026-12-25; main's M178)
+
+---
+ CHANGELOG.md                                  |  6 ++
+ PROGRESS_LOG.md                               |  6 ++
+ docs/progress/DOCUMENT_READINGS.md            | 84 ++++++++++++++++++-
+ docs/views/CONTEXT_RECOVERY.md                |  2 +-
+ ..._figure_eight_dehn_filling_apolynomials.md |  4 +-
+ 5 files changed, 99 insertions(+), 3 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 68fa7dd6f..b5b71d12b 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,11 @@
+ # Changelog
+ 
++## S310t THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)
++
++- **`docs/progress/DOCUMENT_READINGS.md` has its first entry:** fifty documents and rooms, each with one word. Seven are current, five are mended, 26 are owed and 12 are retired; of each that is owed it says what and by whom.
++  The two logs and the status board were read in part, and the entry says so. The gate `documents-read` lets Review 101 in.
++- **`knowledge/K004` had a wrong formula,** the figure-eight's A-polynomial: mended, computed again from the knot's group.
++
+ ## S310t SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)
+ 
+ - **58 plans, states and censuses of May to November** are retired in place, each with what holds today; four surveys of the literature stay in use as reading, and their line says so. Three finished pages are sealed
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 8c55c5d2e..0755ec8e8 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23025,3 +23025,9 @@
+ **What happened.** After the ten pages we went up to the attic. There were sixty-five more, plans and pictures of the summer and the autumn, and nothing on them said that they were old.
+ 
+ **What changed.** A small label on each, and none was thrown away. Three are sealed letters; on those we wrote nothing.
++
++## 2026-12-26 — Fifty pages, one word each (S310t)
++
++**What happened.** For the hundredth review somebody read what we have written, room by room, who had not written it. To each page he gave one word: it is right, it has been put right, it is owed something, or its time is over.
++
++**What changed.** We know now what we owe. It is more than half of what is still in use, and most of it is small. One formula in a book for beginners was simply wrong, and that is mended.
+diff --git a/docs/progress/DOCUMENT_READINGS.md b/docs/progress/DOCUMENT_READINGS.md
+index fdf4c9dda..aaf500f12 100644
+--- a/docs/progress/DOCUMENT_READINGS.md
++++ b/docs/progress/DOCUMENT_READINGS.md
+@@ -6,4 +6,86 @@
+ 
+ Each document gets one of four words: **current**; **mended**, and where; **owed**, what and by whom; **retired**, and to where.
+ 
+-*No reading has been entered yet. The one for Review 100 is owed.*
++## The documents read for Review 100 (2026-12-26)
++
++- **held head:** `60fd79525` (the registers and the archive's rooms), `9aebf9ae4` and `1a9ef2a74` (the other rooms, read on 2026-12-25 and 26)
++- **readers:** eight cold readers of the building seat's, none of whom had seen the record before; the building seat opened the lines on which a word rests, but for those marked *reader*. It wrote parts of the
++  room of method, and gives no word of its own there. Their reports and the lines are in the seat's hand-over BUILDER_TO_MAIN_2026-12-26_THE_ROOMS_READ, pages 1 to 7
++- **what "read" means here:** whole, but where a line says *in part*. No proof was done again
++
++### claims
++
++- `docs/THEOREM_REGISTRY.md`: **mended**, 16 dated corrections of 2026-12-26 beside their sentences (S310s). Of most rows of July to September only the verdict's class was compared
++- `docs/LAW_MAP.md`: **mended**, 26 dated corrections of 2026-12-26 (S310s). Seven more items of the reader's are not checked (154, 400, 402, 458, 478 to 480, 491)
++- `docs/IDENTIFICATION_LEDGER.md`: **owed** by main: the table is right (8, 8 and 21), and below it "Standing counts" say 3, 2 and 2 (58 to 60) and "two live debts" (74 to 79); the price has no word of its open doubt (P-915)
++- `docs/SM_SPECIFICATION_LEDGER.md`: **owed** by main: 904 says that nothing had been compared with data before 2026-12-23, and B1944 had been; the head and the column of what is delivered are of August
++- `docs/FALSIFIER_REGISTER.md`: **owed** by main: P3 to P8 belong to frame F-MC and do not say it; what could speak against the argument in work is not there; PF5's row does not know B1988
++- `docs/WHAT_WOULD_COUNT.md`: **owed** by main: the ban on an eighth comparison (164 to 168) was lifted on 2026-10-08; Tier 0 "is forced" (86 to 90) against SE1 and SE2; the rule that what is put in has to fall is not there; P-579, P-581
++- `docs/THE_BAR.md`: **current** (*reader*)
++- `CLAIMS.md`: **retired**, closed at P70, to `docs/THEOREM_REGISTRY.md`
++- `docs/THEOREM_LEDGER.md`: **retired**, closed at C57, to `docs/THEOREM_REGISTRY.md`
++
++### the chain
++
++- `GENESIS.md`: **owed** by main, in one version: nothing of the work since 2026-11-14, PF5 without B1988, GM5b's status is none of the page's five, FK14's grade, GAP2, GAP3 and GAP6 for every count, and what P-320 names
++- `docs/UNIQUENESS_THEOREM.md`: **current**, with three small things
++- `docs/THE_WEAVE.md`: **mended**, four corrections of 2026-12-26. Its rule stands; its list of results ends at B1849
++- `docs/TOTAL_INPUTS_SCOREBOARD.md`: **owed** by main: frame C "PROVISIONAL" (122) is final since 2026-11-15; frame E is not the list on which `docs/THE_ARGUMENT.md` rests, and no line says how the two hang together
++- `docs/THE_FRAMEWORK.md`: **retired**, to `docs/THE_PATH.md` and `GENESIS.md`
++- `docs/THE_SM_VERDICT.md`: **retired**, to `docs/THE_PATH.md` and `docs/TOTAL_INPUTS_SCOREBOARD.md`
++
++### the negatives
++
++- `docs/RETRACTED_PHRASES.md`: **current**; the two phrases of P-878 are still owed their sweep, and the page says so
++- `docs/RETRACTIONS.md`: **current**, read nearly whole with long rows cut; it holds all 13 arcs with the verdict RETRACTED
++- `docs/OPEN_PROBLEMS.md`: **owed** by the builder: to be retired, to `docs/THE_PATH.md` and `docs/POINT_REGISTER.md`; 95 to 97 hold what B1017 retracted, and `views-fresh` and a lock ask for the page
++- `docs/THE_LADDER.md`: **retired**, to `docs/THE_PATH.md`
++
++### method
++
++- `WORKING_RULES.md`: **owed** by main (*reader*): the reading list is mended; four rules that `docs/roles/THE_RULES_SORTED.md` calls retired stand as binding (580 to 611), and numbers of the summer in the present tense
++- `GOVERNANCE.md`: **owed** by the author: the lifecycle field (319 to 324), which two arcs have; CLAIMS as the living ledger (19, 121 to 128, 264, 329)
++- `METHOD.md`: **owed** by main (*reader*): its two cadences have not been kept since 2026-09
++- `docs/PRACTICES.md`: **owed** by the builder (*reader*): 76, 98, 250 to 265, 594 say what is no longer so
++- `docs/TOOLBOX_LIVE.md`: **owed** by the builder (*reader*): its lines 9 to 30, the suite and the seals as they were in August. The instruments are current to B2078
++- `docs/progress/REVIEW_TEMPLATE.md`: **owed** by the builder (*reader*): it does not know the opened block, the plants and the cold readers
++- `docs/BANKING_PROTOCOL.md`: **owed** by main (*reader*): the full suite before each commit against P-143, and the design seal
++- `PROVENANCE.md`: **owed** by main: section 0 holds; 37 sends the reader to a snapshot of May for today's status
++- `REPRODUCIBILITY.md`: **owed** by the builder: the test command (218) leaves out the arcs' own tests, and "every test corresponds to a numbered claim" (221) is not so
++- `docs/TOOLBOX.md`: **retired**, to `docs/TOOLBOX_LIVE.md`
++- `docs/COMPUTE_THE_PROGRAM.md`: **retired** but for its section 2
++
++### speculation and philosophy
++
++- `docs/archive/speculations/`: **owed** by the builder (*reader*): nothing says that the room is closed; twelve pages want a line at their heads
++- `docs/archive/philosophy/`: **owed** by the builder: 13_the_computed_observer (53 to 58) says PROVES of five OPEN arcs and a NEGATIVE one, and THE_ORIGIN_POSTULATE's head does not say that it was refuted as stated; three pages more (*reader*)
++- `docs/archive/story/`: **owed** by the builder: to be retired; 08 has the sign half proved for all n, which B116 took back
++- `knowledge/`: **owed** by the builder (*reader*): K004's polynomial was wrong and is mended with this reading; K021 has three generations forced; thirteen pages want a line at their heads, and 58 links are dead
++
++### interpretation and easy reading
++
++- `README.md`: **mended**, 2026-12-26 (S310s)
++- `docs/INDEX.md`: **mended**, 2026-12-26 (S310s)
++- `docs/MAIN_GOAL.md`: **owed** by the author: the goal stands in four wordings on four pages, and "Three joins, in order" is September's order beside the one of 2026-12-25
++- `docs/THE_PATH.md`: **owed** by main: 104 has sixteen choices for fourteen; items 5 and 6 have no word of the pause; 86 calls B2049 the first comparison
++- `docs/THE_ARGUMENT.md`: **current**
++- `docs/THE_ROADMAP_2026-12-01.md`: **owed** by the author: it calls B1944 provisional (81), has a step that compares knots (62), and does not know the order of 2026-12-25
++- `docs/CAMPAIGN_STATUS.md`: **owed** by main, *in part*: the newest 30 entries read, and the head, which is of 2026-09-09 under an old title
++- `docs/THE_PROGRAMME_IN_SHORT.md`: **owed** by main (*reader*): nothing of 2026-12-24 or of the argument
++- `TERMINOLOGY.md`: **owed** by main: the observer as closer (191) stands unmarked; "history" is defined in two ways (1001, 1055); no entry for closed history, half-turn and own level
++- `docs/THE_CLAIM.md`: **retired**, to `GENESIS.md` and `docs/THE_ARGUMENT.md`
++- `docs/RECOGNITION.md`: **retired**, to `docs/THE_PATH.md`
++- `ROADMAP.md`: **retired**, to `docs/THE_ROADMAP_2026-12-01.md`
++- `docs/ROADMAP.md`: **retired**, to `docs/THE_ROADMAP_2026-12-01.md`
++- `docs/MASTERPLAN.md`: **retired**, to `docs/THE_ROADMAP_2026-12-01.md`
++
++### logs
++
++- `CHANGELOG.md`: **current**, *in part*: the headings since S309 and their order read, not the 446,000 words. One heading, S310h, has the word DAY where its date should be
++- `PROGRESS_LOG.md`: **current**, *in part*: the headings' labels and dates compared by a script, not the 417,000 words read
++
++### In no room
++
++- 45 documents, sorted by title and by who names them, and not read; three finished pages are sealed texts and carry no mark
++
++**In one line:** of 50 documents and rooms 7 are current, 5 are mended, 26 are owed and 12 are retired.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 0737c0ad1..7cb8c3ffd 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -173,6 +173,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310t THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)”
+ - “S310t SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)”
+ - “S310t THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
+ - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
+@@ -180,7 +181,6 @@
+ - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
+ - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+-- “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/knowledge/K004_figure_eight_dehn_filling_apolynomials.md b/knowledge/K004_figure_eight_dehn_filling_apolynomials.md
+index 441a413aa..1a8463b56 100644
+--- a/knowledge/K004_figure_eight_dehn_filling_apolynomials.md
++++ b/knowledge/K004_figure_eight_dehn_filling_apolynomials.md
+@@ -31,8 +31,10 @@
+ `SL(2,ℂ)` characters — it is the defining polynomial of the projection of the character variety to the
+ peripheral `(M, L)`-plane. For the figure-eight it is the well-known
+ ```
+-   A(M,L) = −L + L M² + M⁴ + 2M⁶ + M⁸ + L M⁶ + L M¹⁰ − L² M⁶ ,   (up to normalization)
++   A(M,L) = −L + L M² + M⁴ + 2L M⁴ + L² M⁴ + L M⁶ − L M⁸ ,   (up to normalization)
+ ```
++*[Corrected 2026-12-26: another polynomial stood here, `−L + L M² + M⁴ + 2M⁶ + M⁸ + L M⁶ + L M¹⁰ − L² M⁶`, without the symmetry (M, L) → (1/M, 1/L) and
++not zero at M = 1, L = −1. This one is computed from the knot's group; it agrees with K014.]*
+ the textbook example. `B67` reproduces it **exactly** as the trace-map fixed-point locus.
+ 
+ ## Degree = rank: `L = (−1)^{n−1} M^n`
+-- 
+2.43.0
+

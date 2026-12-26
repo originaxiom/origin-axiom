@@ -1,7 +1,7 @@
-From 35886e66c7f38e775360e433794d7cbd8c9d3f44 Mon Sep 17 00:00:00 2001
+From 8088a7319e35f6ed6307c70598b2473be196173b Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 02:21:36 +0000
-Subject: [PATCH 1/2] The paper's manifest brought up: a new test names three
+Date: Sat, 26 Dec 2026 02:56:10 +0000
+Subject: [PATCH 1/4] The paper's manifest brought up: a new test names three
  of its records
 
 ---
@@ -13,63 +13,63 @@ Subject: [PATCH 1/2] The paper's manifest brought up: a new test names three
  5 files changed, 28 insertions(+), 14 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 46d465632..f7c978370 100644
+index 016a452b3..059f72660 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,10 @@
  # Changelog
  
-+## S310s THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)
++## S310t THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)
 +
 +- `papers/P3_THE_PAPER/verification_package/MANIFEST.json` and `.md` built again: the manifest lists for each record of the paper every test that names it, and
 +  `tests/test_a_refuted_sentence_carries_its_correction.py` names three of them. `tests/test_p3_verification_package.py` was red on main for it. No claim, seal or verdict of the package changed.
 +
- ## S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)
+ ## S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)
  
- - **B2094** (PROVED; main under seal, agy-exp blind, M130, row 2322, with the proof for every order): closed with an axis of order three the turn is nothing only when done six times and holds both distinctions; the Standard Model's force and one whole generation; no other order; the single tick closes flat just so; one family where there were three.
+ - **B2096** (PROVED; most of it agy-exp's, unasked; the sentence sm2's and main's, each alone): what costs something is how far the law done twice is from nothing; two free numbers where books have 2,618; the history can say no cost; only the force's changes have an opposite that is a change; by the sentence the three families are alike.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 2e197bbd7..c59e6d07f 100644
+index 08ba3d4c1..46c8968e4 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22999,3 +22999,9 @@
- **The door.** Somebody has mended the front door as well, and written on ten old maps that they are old.
+@@ -23013,3 +23013,9 @@
+ There is something in how this came. It was not on any card. It came from one of us following a thought, after having been told that there was nothing to do.
  
  0 of 19.
 +
-+## 2026-12-26 — The packing list (S310s)
++## 2026-12-26 — The packing list (S310t)
 +
 +**What happened.** The paper travels with a list of everything that vouches for it. We had added one more voucher and not written it on the list, and a check at the door stopped us.
 +
 +**What changed.** It is on the list.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 8e79451e9..fdbcdbce9 100644
+index 92a921b98..2bb85f849 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -172,6 +172,7 @@
+@@ -173,6 +173,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310s THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
++- “S310t THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
+ - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
  - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
  - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
- - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
-@@ -179,7 +180,6 @@
+@@ -180,7 +181,6 @@
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
  - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
  - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
- - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
--- “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
+-- “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
  
  ## The latest campaign line
  
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
-index 517557a4f..bd025a590 100644
+index 517557a4f..08277f838 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 @@ -1,18 +1,18 @@
  {
   "paper": "papers/P3_THE_PAPER/main.tex",
 - "built": "2026-11-12T12:44:35Z",
-+ "built": "2026-12-26T02:21:32Z",
++ "built": "2026-12-26T02:56:05Z",
   "environment": {
 -  "python": "3.12.1",
 -  "platform": "macOS-15.1-x86_64-i386-64bit",
@@ -83,11 +83,11 @@ index 517557a4f..bd025a590 100644
    "flint": "0.9.0",
 -  "git_head": "bb81d2c56",
 -  "git_tree_clean": false,
-+  "git_head": "82c54efb3",
++  "git_head": "60fd79525",
 +  "git_tree_clean": true,
    "git_head_published": true,
 -  "git_commits": 4218,
-+  "git_commits": 4986,
++  "git_commits": 4987,
    "git_shallow": false
   },
   "claims": [
@@ -126,14 +126,14 @@ index 517557a4f..bd025a590 100644
  }
 \ No newline at end of file
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
-index 1cc138e6c..ee8e2380d 100644
+index 1cc138e6c..fca793b18 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 @@ -1,8 +1,8 @@
  # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
  
 -Built 2026-11-12T12:44:35Z at commit `bb81d2c56`; Python 3.12.1, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.4.0, flint 0.9.0.
-+Built 2026-12-26T02:21:32Z at commit `82c54efb3`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
++Built 2026-12-26T02:56:05Z at commit `60fd79525`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
  
 -67 claims · 95 establishing records · 21 seals · 161 distinct test files naming a record · 95 of 95 records with a primary lock.
 +67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.

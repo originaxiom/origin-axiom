@@ -1,7 +1,7 @@
-From 2393f80306c7a3551f18c3919a3dbf719160d699 Mon Sep 17 00:00:00 2001
+From aba7e2f6b6a0da186232a20da14c7fa61b72e8b6 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 02:28:16 +0000
-Subject: [PATCH 2/2] Sixty-two more finished pages say so; two ledgers closed;
+Date: Sat, 26 Dec 2026 02:56:19 +0000
+Subject: [PATCH 2/4] Sixty-two more finished pages say so; two ledgers closed;
  a review states its slow tests and its looks (main's M177)
 
 ---
@@ -83,13 +83,13 @@ Subject: [PATCH 2/2] Sixty-two more finished pages say so; two ledgers closed;
  75 files changed, 256 insertions(+), 30 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index f7c978370..e52d132d7 100644
+index 059f72660..68fa7dd6f 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,15 @@
  # Changelog
  
-+## S310s SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)
++## S310t SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)
 +
 +- **58 plans, states and censuses of May to November** are retired in place, each with what holds today; four surveys of the literature stay in use as reading, and their line says so. Three finished pages are sealed
 +  texts and get no line (`SEALED` in `scripts/review/documents.py`).
@@ -99,7 +99,7 @@ index f7c978370..e52d132d7 100644
 +- **From Review 101 on an entry states `slow-lane:` and `looks:`** (the review template, items 10 and 11; the gate `review-core`). OWED with a day is an answer, and silence is not.
 +- Tests: `tests/test_retired_pages.py` reads every page that is marked.
 +
- ## S310s THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)
+ ## S310t THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)
  
  - `papers/P3_THE_PAPER/verification_package/MANIFEST.json` and `.md` built again: the manifest lists for each record of the paper every test that names it, and
 diff --git a/CLAIMS.md b/CLAIMS.md
@@ -116,15 +116,15 @@ index cb096ccd5..48a8e17fc 100644
  **This is the living source of truth for what the project claims.** It is governed by
  `GOVERNANCE.md`. Every result must appear here with an ID, a status label, and an evidence
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index c59e6d07f..05873c02d 100644
+index 46c8968e4..8c55c5d2e 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23005,3 +23005,9 @@
+@@ -23019,3 +23019,9 @@
  **What happened.** The paper travels with a list of everything that vouches for it. We had added one more voucher and not written it on the list, and a check at the door stopped us.
  
  **What changed.** It is on the list.
 +
-+## 2026-12-26 — The attic (S310s)
++## 2026-12-26 — The attic (S310t)
 +
 +**What happened.** After the ten pages we went up to the attic. There were sixty-five more, plans and pictures of the summer and the autumn, and nothing on them said that they were old.
 +
@@ -981,22 +981,22 @@ index c6fad6051..6e968ef10 100644
  ## OPTIONAL enrichments (any subset; declare which ran)
  
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index fdbcdbce9..9ee33bad1 100644
+index 2bb85f849..0737c0ad1 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -172,6 +172,7 @@
+@@ -173,6 +173,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310s SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)”
- - “S310s THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
++- “S310t SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)”
+ - “S310t THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
+ - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
  - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
- - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
-@@ -179,7 +180,6 @@
+@@ -180,7 +181,6 @@
+ - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
  - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
  - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
- - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
--- “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
+-- “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
  
  ## The latest campaign line
  

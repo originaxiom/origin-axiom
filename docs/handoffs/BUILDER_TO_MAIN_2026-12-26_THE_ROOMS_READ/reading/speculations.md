@@ -1,0 +1,77 @@
+# Reading of docs/archive/speculations/ and knowledge/ (cold outside reader, 2026-12-26)
+
+**The words.** `docs/archive/speculations/`: **owed**. `knowledge/`: **owed**.
+
+- *Speculations* is in effect a retired room (moved under `docs/archive/` in B1930; the last new page is of 2026-10-15). It is graded owed and not retired because nothing in it says so: `GOVERNANCE.md:3` still calls it "the evolving-ideas room", and about eight pages put as mathematics, or as open, what the record has since taken back or answered. Most of the folder states its own negatives well.
+- *knowledge* is worse for its purpose, since it is the textbook layer: one formula in it is wrong, and several headline sentences are of July or August.
+- "Certain" below: I read both places, or computed it. "Likely": my reading of how two pages bear on one another.
+
+Paths: `S/` is `docs/archive/speculations/`, `K/` is `knowledge/`.
+
+## 1. docs/archive/speculations/: findings
+
+| # | file:line | the words | what holds today | grade |
+|---|---|---|---|---|
+| 1 | S/S_SEED_FIELD_COSMOGONY.md:17 | "the golden is the unique metallic grammar whose own-conductor shadow is a McKay group (B997), and the siblings have no door at all", tagged [MATH] | The door set is {1, 4} (B1859; RETRACTIONS, window B1837 to B1897). RETRACTED_PHRASES says this phrase is owed a sweep; this is its one instance in the two folders. | certain |
+| 2 | S/S043_topological_lambda_desi.md:8-16, 47; S/S044_alexander_kodama_synthesis.md:44-55, 105; S/S045_sigma_flow_cosmogony.md:25-28; S/S041_the_framework_search.md:72-80, 106, 138 | "`G·Λ = 2π`", "**This much is worth keeping**", "the real, keepable [MATH]", "the object's natural level `k=3`" | B980 withdraws the chain: the object's k = 3 comes from the anyon thread and has no gravitational derivation, and the relation belongs to four dimensions. The two rows of CATALOG (62, 64) carry the bracket; the four pages do not. | certain |
+| 3 | S/S032_no_forced_choice_capstone.md:3, 16, 36; S/CATALOG.md:57 | "Target A OPEN": "no invariant of the metallic structure ... *whatsoever*" | The literal form is false: S/TOMBSTONES.md:297-306 (B562, 2026-07-13) and OPEN_PROBLEMS.md:206. Only the sharpened form (classes that depend on the representation) is open. The room contradicts itself. | certain |
+| 4 | S/S072_the_qualia_program.md:34-41, 64-67, 75-80 | "private states"; "does privacy grow with rank?"; QP-1 to QP-4 as cells to run | All answered. No private states at any rank on that knot (B761); QP-1 is QUINE (B762, B1184); QP-4 finds no sign of its own (B760, B1183). The headline's "inner life" half fell. | certain |
+| 5 | S/S068_reality_as_the_residue.md:46-59, 83, 168-172; S/S071_forced_faces_and_the_spelled_universe.md:47-48, 83; S/S074_the_adelic_closing_doctrine.md:30 | "that residue is a single bit of orientation, the same c the object breaks"; "reality is a residue ... [MATH] ... banked"; "OPEN, the S1 rung's last gap" | B1174 refutes the identification by exact field actions (the genus bit and c are different legs; its FINDINGS:56 closes S068's row 1). B1183 closed the gap named in S074. | certain |
+| 6 | S/S058_representation_branching_verdict.md:34, 65-70 | "It is NOT the SU(5) → SU(3)×SU(2) branching"; "No physics is encoded; nothing physics-shaped banked" | An out-of-date *negative*. B1951 (and B1934) take the same 3 + 2 split at level 5; the unitaries that keep it are (SU(3) x SU(2) x U(1))/Z6, with one generation's charges, given a counted postulate. S058 is right that the finite image is not a Lie group; its last word is not today's. (That level road is itself set aside now, THE_PATH row 2.) | certain on the record, likely on how to word it |
+| 7 | S/GOVERNANCE.md:11; S/CATALOG.md:16; S/PHYSICS_BRIDGE_MAP.md:6; S/PHYSICS_EXERCISE.md:10 (and the header of most S0xx pages) | "the **physics chapter stays CLOSED**"; "the ρ_n catalog proof stays the central math target" | RETRACTIONS, 2026-09-17 (S15): that verdict holds for the routes B82 tested, not for the repository. ARCHITECTURE.md:48-55 and ROADMAP.md:233 carry the scope; this room does not. | certain |
+| 8 | S/GOVERNANCE.md:3, 54; S/CATALOG.md:1, 3-13 | "the evolving-ideas room"; "every speculation `S001…S028`"; "`S001…S048`" | The room is archived and goes to S074 plus three `S_` pages. S053 to S061, S066 to S069, S071 to S074 and the `S_` pages have no row or mention; S036 to S041 and S045 to S049 are "still to be backfilled". | certain |
+| 9 | S/TOMBSTONES.md:9-12; S/PHYSICS_EXERCISE.md:138-139; S/S039_the_scale_between_form_and_filling.md:82 | the clause "~60% of random constants" as the ground of S014's death | S/TOMBSTONES.md:349-353 (B565) struck it: never computed, and it does not reproduce. S014 stays dead by circularity alone. The epitaph itself was not mended. | certain |
+| 10 | S/S_THE_FIELDS_GENESIS.md:125-126, 154, 183 | "one massless generation at every fixed point, forced"; "B1651, next" | B1651 ran: it holds for a Higgs at a single point, a premise no cell tests (B1655). At the canonical end the first generation is lifted (RETRACTIONS on B1691; B1694). The page's one dated note (188) covers another sentence. | certain |
+| 11 | S/S_THE_PUSH_BACK.md:427-444 | "No end condition can fix it at a complete cusp"; "not fixed by any end law" | B1667 finds the fibre's own metric does fix that end radius as a function of the modulus, up to a discrete choice. (Later the exact norms cost that scale its footing, P-421.) | likely |
+| 12 | S/S034_noncancellation_obstruction.md:34; S/TOMBSTONES.md:168-170, 179-182 | "empty ⟹ continuous ⟹ no choice" given as the method | B1463: the inference is invalid, though B130's conclusion stands on its domain by another argument. | certain |
+| 13 | S/S073_lambda_as_lift_residue.md:6 | the size given for the miss of the first crossing | RETRACTIONS (currency note, 2026-09-15) withdraws that framing of its size; the MISS stands (B915's addenda). | certain |
+| 14 | S/S053_selection_rule_lens/probe.py:16-19, 30-32, 76; w1_kernel.py:35-36; w2_image.py:39 | "live residue = the directionality" | Withdrawn in the same folder (FINDINGS.md:41-53), not in the script. Since the move the two `w` scripts look for `docs/archive/frontier/`, which does not exist, so they cannot run. | certain |
+
+*Not faults:* S002, S048, S061, S063 and S065 carry their own dated corrections well.
+
+**Files that need a line at their head:** GOVERNANCE.md (one line for the whole room: archived, the last page's date, the closure scoped), CATALOG.md, S032, S041, S043, S044, S045, S058, S068, S072, S_SEED_FIELD_COSMOGONY.md, S_THE_FIELDS_GENESIS.md. TOMBSTONES' S014 entry needs its clause struck where it stands.
+
+## 2. knowledge/: findings
+
+| # | file:line | the words | what holds today | grade |
+|---|---|---|---|---|
+| 1 | K/K004_figure_eight_dehn_filling_apolynomials.md:34 | `A(M,L) = −L + L M² + M⁴ + 2M⁶ + M⁸ + L M⁶ + L M¹⁰ − L² M⁶`, "the textbook example" | **Wrong polynomial.** It lacks the symmetry (M, L) to (1/M, 1/L) and does not vanish at M = 1, L = −1. The textbook one is −L + LM² + M⁴ + 2LM⁴ + L²M⁴ + LM⁶ − LM⁸; it has both and equals the relation in K014:32 (all checked by machine). | certain |
+| 2 | K/K021_the_founding_identity.md:14, 16-17, 42, 71 (INDEX.md:37); K/K020_structural_theorem_galois.md:128, 130 | "The object forces ... three generations"; `g` "permutes the three matter generations" | "Forced at three" is refuted (B1253, RETRACTED_PHRASES). OPEN_PROBLEMS §C is closed: the three images are conjugates with one character (B324). Today's three comes from a history's three directions, and is a place and not a reason (B2085). | certain |
+| 3 | K/K022_the_symmetric_centre.md:9-12, 33, 61; also K021:16 | "the maximally-symmetric **centre** of physics"; `sin²θ_W=3/8` as a model of what is forced | The registry's row on B919: that number follows from any embedding that fits SU(5), and selects nothing. The centre is a July reading of one knot. | certain for 3/8, likely for the rest |
+| 4 | K/THE_GOLDEN_CAT_MAP_PRINCIPLE.md:108-145 | "WHY THIS object and no other"; "the unique geometric locus where the golden field ... and the Eisenstein field ... meet" | True among knots only. The sister m003 is the bundle with the opposite sign: the same two fields and the same volume (checked; K009:69-70 and S/LADDER_LITERATURE.md:64 say it is in one class). And since P-893 no knot is chosen. | certain |
+| 5 | K/K026_the_measurement_cascade.md:35-42 | the size of the miss; "the R4b verdict whichever way it falls"; "the CMT entry when B909 banks" | The framing by size is withdrawn (section 1, row 13). R4b fell: B925, NEGATIVE, 2026-08-06. B909 banked the same day, PROVED. | certain |
+| 6 | K/K013_no_forced_choice.md:25-29, 58-59 | "empty ⟹ continuous", as result and as method | Invalid inference, the conclusion kept (B1463). | certain |
+| 7 | K/K013:65-68; K/K014:51; K/K020:139-143; K/K021:173 | the theorem on "*no* invariant whatsoever" as open | False in that form since 2026-07-13 (B562; OPEN_PROBLEMS.md:206). | certain |
+| 8 | K/K025_the_one_root_and_the_held_slot.md:30-32, 68-69 | "**Dynamics / the arrow of time.** ... surfaced July 2026 ... Real" | The arrow is not found there: B1083, B1347 (NEGATIVE), ERROR_LEDGER's E53 #28. It was re-homed as escape (B1662). S063 has the note; K025 does not. | certain |
+| 9 | K/K009_m1_selection_criteria.md:39 | "the **two** arithmetic once-punctured-torus bundles" | Two within the metallic family. RRL and RLL are arithmetic as well (B147; K017:78-85), and there are three classes (K009:67-70 itself). | certain |
+| 10 | K/K006_3d3d_correspondence.md:43-44 | "the physics chapter is **CLOSED**" | Scoped 2026-09-17, as section 1, row 7. ROADMAP cites this page for it. | certain |
+| 11 | K/THE_UNIQUENESS_ATLAS.md:37 | "symmetry group is maximal for a knot. [classical]" | False: the group of 4_1 has order 8; that of 8_18 has 16 and of 10_123 has 20 (SnapPy). | certain |
+| 12 | K/K024_the_forcing_map.md:44, 64-70; K/K023_the_recurrence_atlas.md:9 | "~85% done"; "473 B-nodes"; "exactly four OPEN edges"; "the ~420 frontier probes" | A state of July; there are over 1,800 arcs, and the work is no longer a map of one knot. | certain |
+| 13 | K/K018_firewall_robust_across_modes.md:48 | "one untested speculative leap", the growth rate as the only scale | Assessed: B170, NEGATIVE (S/S035:41-46). | certain |
+| 14 | K/GOVERNANCE.md:3, 7, 25; K/INDEX.md | "All ten explainers exist"; K001 to K010 | Goes to K027. INDEX has no row for the two unnumbered pages (THE_GOLDEN..., THE_UNIQUENESS...). *(Its K001 to K020 header was known.)* | certain |
+| 15 | 20 of the 31 files | `../speculations/`, `../philosophy/`, `../story/` | Dead since the folders moved to `docs/archive/`: 58 references. | certain |
+
+**Files that need a line at their head:** K006, K013, K020, K021, K022, K023, K024, K025, K026, THE_GOLDEN_CAT_MAP_PRINCIPLE.md, THE_UNIQUENESS_ATLAS.md, GOVERNANCE.md, INDEX.md. **K004 needs its formula mended,** and K009, K014 and K018 one sentence each. *A line at the head of the folder would do for most:* these pages explain one knot, and since 2026-12-24 (P-893) the work does not choose one.
+
+*Sound as explainers:* K001, K002, K003, K005, K007, K008, K010, K011, K012, K015, K016, K017, K019, K027. I did not recompute their mathematics.
+
+## 3. Five ideas nobody seems to have carried to today's line
+
+*Searched by word in the FINDINGS of B2050 to B2096 and in the register, not read arc by arc. None of these is a result. The first two are worth an hour; the others less.*
+
+1. **S/S_THE_FIELDS_GENESIS.md:100-108.** *What it says:* a description in which nothing varies is nothing again, so something must vary over it, and that is a field ("what exists is read"). *Why it might matter:* it is the one passage in the room that argues that what is there must be a variation and not a thing, which is line 12 of THE_ARGUMENT, the line without a reason. *Against it:* it is a postulate; its derivation was promised and never tried (P-655, line 188); it speaks for fields in general, not for odd changes or a spin; and P-629, where it now sits, asks another question.
+2. **S/S037_the_form_and_the_filling.md:35-37** (and S039:32-35). *What it says:* the flat side has no metric, and its partner under non-abelian Hodge theory carries one. *Why it might matter:* B2096 finds that a history can state no cost until its letters get a length. By that theory a flat field on a space with lengths brings a preferred metric on its fibre, so the letters' length need not always be a separate choice. *Against it:* with no field, or a finite turn, the preferred metric is not unique, so it may tie little; and B2096 says the length is there already with SU(5).
+3. **S/S074_the_adelic_closing_doctrine.md:32, with S/S069_the_seam.md:57-62.** *What it says:* values are coordinates in a space with no origin, and the standard statement of symmetry breaking as a point of such a space should be checked (marked QUEUED; I found no arc that did it). *Why it might matter:* THE_ARGUMENT's own candidate reason for line 12 is a light wave that changes the state and not the law. If there is no origin only differences can enter, which is one clean way for a term that shifts a value to be missing. *Against it:* sm2's objection stands: then nothing gives such waves a mass.
+4. **S/S053_selection_rule_lens/FINDINGS.md:8-16.** *What it says:* read the zeros, what is forbidden, instead of the values. *Why it might matter:* B2086 and B2089 count the terms that are allowed; a table of what is forbidden at the special points and strands, and by what, is the other half of "why is there no term that shifts it". *Against it:* the page's own first example was an artefact, and B2086 (section on symmetries) already expects only nothings and equalities.
+5. **S/S_SEED_FIELD_COSMOGONY.md:97-109.** *What it says:* three copies joined in a closed ring carry exactly one class more than their seams account for (B1043). *Why it might matter:* it separates what closing adds from what the parts bring, which one could ask of three ticks. *Against it:* it was computed for a knot's group, and a loop adding one is likely general topology. The weakest of the five.
+
+*Looked at and left out, because followed or refuted:* the four strata of moves (S063; B1342, B1347); the full turn that negates the records (S_THE_PUSH_BACK:183-193; adopted in B1662); one group behind all the twofold choices (S046:48; B1174, and B2091 on today's line); clock and swap from one state (S070:51-61), which needs opposites to begin with, so it cannot supply what B2096 misses.
+
+## 4. What was read, and how
+
+- **Whole:** all 85 files of `docs/archive/speculations/` (80 `.md` and 5 `.py`; the commission says 80) and all 31 of `knowledge/`; docs/MAIN_GOAL.md, THE_ARGUMENT.md, THE_PATH.md, RETRACTIONS.md, RETRACTED_PHRASES.md.
+- **In part:** the FINDINGS of B915, B2093, B2094 and B2096; OPEN_PROBLEMS §§ A and C; rows of the register, the hint ledger and the error ledger.
+- **By verdict line only:** every other arc cited here. I did not check their proofs.
+- **Not read:** docs/archive/{philosophy, story, legacy, paths}; docs/CAMPAIGN_STATUS.md; the relays.
+- **Computed:** the two A-polynomials (sympy); three knots' symmetry groups, and m003 and m004 as bundles (SnapPy). Nothing in the copy was changed and no test suite was run.
+- **Left out on purpose:** any comparison with measured values. Where a page quotes one, only its place is given.
