@@ -1,0 +1,52 @@
+FFFFF      volume 2.3430; functions at 0.6, 0.8: 1.0000 0.9987; one-forms -0.69 -0.88 to -1; spin two 2.74 2.37 to 2
+     force whole:       Omega      1700 (1655 to 1715), force 1228, matter -472: pulls; as many copies as would even it: inf
+LFLFLF     volume 2.6667; functions at 0.6, 0.8: 1.0002 0.9987; one-forms -0.41 -0.73 to -1; spin two 2.61 2.29 to 2
+     force whole:       Omega      4279 (4223 to 4303), force 2948, matter -1331: pulls; as many copies as would even it: inf
+     sign on b     :    Omega       222 (162 to 247), force 226, matter 4: pulls; steps with this sign 1; shortest way with a plus 1.4860 at 108.8
+LLFLFLF    volume 3.1561; functions at 0.6, 0.8: 1.0051 0.9995; one-forms 0.22 -0.23 to -1; spin two 3.14 2.71 to 2
+     force whole:       Omega    -13537 (-13627 to -13493), force 49193, matter 62730: pushes; as many copies as would even it: 2.35
+LLFFFFF    volume 3.3043; functions at 0.6, 0.8: 1.0154 1.0025; one-forms 0.63 0.17 to -1; spin two 3.48 3.01 to 2
+     force whole:       Omega   -440967 (-441075 to -440909), force 324498, matter 765465: pushes; as many copies as would even it: 1.27
+LLLLFLFLF  volume 3.4559; functions at 0.6, 0.8: 1.0464 1.0150; one-forms 1.17 0.66 to -1; spin two 3.81 3.29 to 2
+     force whole:       Omega -16505960 (-16506092 to -16505884), force 5962681, matter 22468641: pushes; as many copies as would even it: 0.80
+LFFLFFF    volume 3.7167; functions at 0.6, 0.8: 1.0024 0.9922; one-forms 0.55 0.09 to -1; spin two 3.61 3.08 to 2
+     force whole:       Omega      2210 (2099 to 2266), force 29835, matter 27626: pulls; as many copies as would even it: 3.24
+LLFLLFLF   volume 3.7588; functions at 0.6, 0.8: 1.0077 0.9953; one-forms 0.64 0.14 to -1; spin two 3.57 3.05 to 2
+     force whole:       Omega     -5841 (-5956 to -5783), force 42805, matter 48646: pushes; as many copies as would even it: 2.64
+     sign on a and b:    Omega       249 (146 to 301), force 462, matter 213: pulls; steps with this sign 1; shortest way with a plus 0.8383 at 167.4
+LFLFFFF    volume 4.1305; functions at 0.6, 0.8: 1.0026 0.9960; one-forms 0.24 -0.24 to -1; spin two 3.83 3.24 to 2
+     force whole:       Omega      4829 (4716 to 4880), force 5418, matter 589: pulls; as many copies as would even it: 27.59
+     sign on b     :    Omega       950 (836 to 1001), force 709, matter -241: pulls; steps with this sign 1; shortest way with a plus 0.8335 at 117.8
+     sign on a     :    Omega      1955 (1841 to 2008), force 2379, matter 424: pulls; steps with this sign 1; shortest way with a plus 0.6513 at 108.6
+     sign on a and b:    Omega      2031 (1916 to 2086), force 2455, matter 424: pulls; steps with this sign 1; shortest way with a plus 0.6513 at 108.6
+LLFLLFLLF  volume 4.5518; functions at 0.6, 0.8: 1.0066 0.9921; one-forms 0.86 0.24 to -1; spin two 4.08 3.44 to 2
+     force whole:       Omega      3886 (3747 to 3956), force 20811, matter 16925: pulls; as many copies as would even it: 3.69
+     sign on b     :    Omega      1304 (1173 to 1369), force 7015, matter 5711: pulls; steps with this sign 1; shortest way with a plus 0.5337 at 99.8
+     sign on a     :    Omega      1303 (1172 to 1368), force 7014, matter 5711: pulls; steps with this sign 1; shortest way with a plus 0.5337 at 99.8
+     sign on a and b:    Omega      1304 (1173 to 1369), force 7015, matter 5711: pulls; steps with this sign 1; shortest way with a plus 0.5337 at 99.8
+FFFFFFF    volume 4.9411; functions at 0.6, 0.8: 1.0114 1.0006; one-forms 0.20 -0.37 to -1; spin two 4.10 3.24 to 2
+     force whole:       Omega      1959 (1821 to 2015), force 1142, matter -817: pulls; as many copies as would even it: inf
+LFLFLFFF   volume 5.2273; functions at 0.6, 0.8: 1.0168 1.0020; one-forms 0.47 -0.17 to -1; spin two 4.50 3.65 to 2
+     force whole:       Omega      3476 (3324 to 3543), force 4139, matter 663: pulls; as many copies as would even it: 18.74
+     sign on a     :    Omega      2492 (2337 to 2569), force 3483, matter 991: pulls; steps with this sign 1; shortest way with a plus 0.7050 at 105.8
+LFFFFFFF   volume 5.7025; functions at 0.6, 0.8: 1.0282 1.0053; one-forms 0.66 -0.02 to -1; spin two 4.76 3.80 to 2
+     force whole:       Omega      1416 (1246 to 1492), force 6337, matter 4921: pulls; as many copies as would even it: 3.86
+     sign on b     :    Omega       841 (670 to 924), force 629, matter -212: pulls; steps with this sign 1; shortest way with a plus 0.9863 at 114.6
+LLLLFFLFFF volume 4.1863; functions at 0.6, 0.8: 1.0796 1.0294; one-forms 1.73 1.18 to -1; spin two 4.42 3.76 to 2
+     force whole:       Omega -45300936 (-45301100 to -45300838), force 13746919, matter 59047854: pushes; as many copies as would even it: 0.70
+     sign on b     :    Omega     36570 (36437 to 36644), force 78117, matter 41547: pulls; steps with this sign 1; shortest way with a plus 0.2381 at 110.2
+LLLLFFFLFF volume 4.1863; functions at 0.6, 0.8: 1.0820 1.0324; one-forms 1.72 1.16 to -1; spin two 4.43 3.78 to 2
+     force whole:       Omega -45300888 (-45301052 to -45300791), force 13746966, matter 59047854: pushes; as many copies as would even it: 0.70
+     sign on a and b:    Omega     36376 (36243 to 36448), force 77923, matter 41547: pulls; steps with this sign 1; shortest way with a plus 0.2381 at 110.2
+LLLLFLLFLLF volume 5.0272; functions at 0.6, 0.8: 1.0594 1.0218; one-forms 1.65 0.98 to -1; spin two 4.72 3.98 to 2
+     force whole:       Omega  -2832875 (-2833051 to -2832777), force 1129173, matter 3962048: pushes; as many copies as would even it: 0.85
+     sign on b     :    Omega      8648 (8495 to 8728), force 9651, matter 1003: pulls; steps with this sign 1; shortest way with a plus 0.4013 at 131.2
+     sign on a     :    Omega  -2835802 (-2835972 to -2835707), force 1121078, matter 3956879: pushes; steps with this sign 1; shortest way with a plus 0.2007 at 65.6
+     sign on a and b:    Omega      8577 (8424 to 8655), force 9580, matter 1003: pulls; steps with this sign 1; shortest way with a plus 0.4013 at 131.2
+the plain functions go to one on all of them: True
+another cut in time or in length moves Omega by less than its own range: True; worst 0.15 of the range
+pulls: 22, pushes: 8, open: 0
+with a sign: pulls 14 of 15
+the logarithm: Omega rises by 27 for each e-fold of the size; against the least of these, 222
+both happen, with the force whole and with a sign: True
+ALL: True

@@ -1,0 +1,14 @@
+constant for size one: -5; weight of the size squared: 4 / L^2; cost there -2
+the constant is below nothing, the size sits in a valley, weight squared 4 / L^2: True
+the four dimensions' own radius squared: 3/2 of the history's
+the four dimensions are as strongly curved as the history, 3 to 2, a fixed ratio: True
+each is above what four such dimensions let fall, -9/4 of 1/l^2: True
+signs of lam, curvature, points, points with curvature, loop: is a valley at nothing or above possible?
+   loop pulls, nothing else               False
+   loop pulls, any constant               False
+   loop pulls, one term at the points     False
+   loop pulls, two terms at the points    True
+   loop pushes, one term at the points    True
+   loop pushes, any constant              False
+with a pull it takes two terms at the points, with a push one: True
+ALL: True
