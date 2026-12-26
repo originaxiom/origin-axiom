@@ -1,0 +1,91 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M142",
+    "script": "relays/m142_how_often_is_one_met/m142_how_often_is_one_met.py"
+  },
+  "x": {
+    "label": "Deformation parameter (funnel q = e^b, parabolic gap lam, or edge-approach exponent s; 1.0 = exact modular edge)"
+  },
+  "y": {
+    "label": "Relative spread (%) of S(w) / ell(w) across probe rings (0% = exact fixed point)"
+  },
+  "series": [
+    {
+      "name": "Funnel deformation (2,3,b) with q = e^b",
+      "points": [
+        [
+          1.0,
+          3.0713
+        ],
+        [
+          1.1,
+          3.9293
+        ],
+        [
+          1.2,
+          5.4219
+        ],
+        [
+          1.5,
+          10.4628
+        ],
+        [
+          2.0,
+          17.7358
+        ]
+      ]
+    },
+    {
+      "name": "Parabolic-gap deformation L_lam, R_lam",
+      "points": [
+        [
+          1.0,
+          3.0713
+        ],
+        [
+          1.2,
+          3.6097
+        ],
+        [
+          1.5,
+          7.4504
+        ],
+        [
+          2.0,
+          13.0964
+        ]
+      ]
+    },
+    {
+      "name": "Off-edge exponent s > 1 on exact modular rings",
+      "points": [
+        [
+          1.0,
+          4.3642
+        ],
+        [
+          1.05,
+          5.4006
+        ],
+        [
+          1.1,
+          6.5814
+        ],
+        [
+          1.2,
+          9.3279
+        ],
+        [
+          1.5,
+          19.2231
+        ],
+        [
+          2.0,
+          34.5031
+        ]
+      ]
+    }
+  ]
+}
