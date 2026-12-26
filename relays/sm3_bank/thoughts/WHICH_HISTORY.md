@@ -48,7 +48,7 @@ So the question can be asked, *and not of the page.* Write down beforehand how l
 
 One small thing I did find while sitting, and it has moved me more than the rest.
 
-Cost runs on without end along a long row of one add. I looked at what becomes of the histories on that way. Take five ticks and then a row of k adds. Take three ticks set apart by adds, and then a row of k adds. They are different histories. For small k one is 2.34 large and the other 2.67.
+Cost runs on without end along a long row of one add. I looked at what becomes of the histories on that way. Take five ticks and then a row of k adds. Take three ticks set apart by adds, and then a row of k adds. They are different histories. With no row, or one of a single add, their sizes are 2.34 and 2.67.
 
 | the row | 3 | 5 | 8 | 13 | without end |
 |---|---|---|---|---|---|
@@ -65,4 +65,4 @@ So nothing that drives them there could ever say *which.* It is the one directio
 
 If I had to say in one line what is missing on the page: **nothing. But it is written as if a history were a thing that is, and the two letters are things that are done.** We have asked what it is like when it is over. *Somebody in the middle of one would not ask which history it is. He would ask which letter comes next.*
 
-I do not know how to compute that. I notice that it is a smaller question, that it has two answers, and that nobody has asked it.
+I do not know how to compute that. I notice that it is a smaller question, that it has two answers, and that I do not remember it asked on our pages in this form. *(What a history does while it goes on has been: P-945.)*
