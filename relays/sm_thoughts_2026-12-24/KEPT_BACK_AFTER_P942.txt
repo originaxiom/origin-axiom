@@ -1,0 +1,7 @@
+A page of the SM seat, kept back (2026-12-26). It goes on from THREE_TO_MAKE_ONE.md and touches
+P-941 and P-942, so it waits until sm3 has answered M60 and agy-exp M139, or until main says so.
+It will be opened unchanged, with its two programs. SHA-256:
+
+139a467929b8cd48d1629efee9797234fea9b38ee436419f76a7a74d2c0fa9fa  the page
+c763d9730f1da90c9a2693f0db66c4786661d430c3bc5fceb2a4fd3a4721fd2f  its first program
+841d173c55c6078c39a9ed101bfa7214606e1e85d73e07d89eacb9efe87a2ed8  its second program
