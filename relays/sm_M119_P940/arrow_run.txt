@@ -1,0 +1,12 @@
+1. seven gammas: True | the turn on the spin in all seven alone, the product of three, done twice is minus one
+2. with the history's own spin: the turn is the wide four's hand, up to a sign: True | done twice it is one: True | it goes with the three gammas: True and against the four: True | so the law, with y to -y, changes its sign as a whole
+   a mass then changes its sign against the law when it is the same at y and -y, and keeps it when it is an arrow s.n with n(-y) = -n(y), since T leaves the s alone: True | the arrow's mass goes with every gamma, so it makes everything heavy where n is not nothing: True
+3. at a zero n = +y: 2 numbers are left, one wave of one hand (-1); they are alone under the common turns of both spins: True
+3. at a zero n = -y: 2 numbers are left, one wave of one hand (+1); they are alone under the common turns of both spins: True
+4. on three ticks: signs of the arrow field at the two special points [1, 1]; hands left over in all: forms 1, with a direction -3
+5. turned sphere of 2 dimensions, the spin in all seven alone: one state's phase is one part in 4 of a whole turn
+5. turned sphere of 4 dimensions, the spin in all seven alone: one state's phase is one part in 8 of a whole turn
+5. turned sphere of 6 dimensions, the spin in all seven alone: one state's phase is one part in 16 of a whole turn
+5. turned sphere of 8 dimensions, the spin in all seven alone: one state's phase is one part in 32 of a whole turn; sixteen states: 1/2 of a turn, thirty-two: 1 | on a history with two special points, if both count alike: fifteen states 15/16 of a turn, sixteen: 1
+6. net number of families, if the direction beside is one of the history: -3; if it is one of the wide four, each: +1 (a family with a wide direction, the other hand)
+   changes that move a wide place and would stand: 32, of them without a charge under SU(5): 2

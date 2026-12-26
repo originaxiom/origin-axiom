@@ -1,0 +1,34 @@
+the phase of the measure on the whole, as a part of a whole turn (0: nothing is asked), over 400 random fields on each space
+
+space                    matter                                 forms            with a direction beside
+8: S4 x S4               five-bar alone                         0, 1/2           0, 1/2
+8: S4 x S4               ten alone                              0, 1/2           0, 1/2
+8: S4 x S4               one family without the neutral state   0                0
+8: S4 x S4               one family with it                     0                0
+8: S4 x S2 x S2          five-bar alone                         0, 1/2           0, 1/2
+8: S4 x S2 x S2          ten alone                              0, 1/2           0, 1/2
+8: S4 x S2 x S2          one family without the neutral state   0                0
+8: S4 x S2 x S2          one family with it                     0                0
+8: CP2 x S2 x S2         five-bar alone                         0, 1/2           0, 1/2
+8: CP2 x S2 x S2         ten alone                              0, 1/2           0, 1/2
+8: CP2 x S2 x S2         one family without the neutral state   0                0
+8: CP2 x S2 x S2         one family with it                     0                0
+8: CP3 x S2              five-bar alone                         0, 1/2           0, 1/2
+8: CP3 x S2              ten alone                              0, 1/2           0, 1/2
+8: CP3 x S2              one family without the neutral state   0                0
+8: CP3 x S2              one family with it                     0                0
+turned: P2 x S4 x S2     five-bar alone                         0, 1/2           0, 1/2
+turned: P2 x S4 x S2     ten alone                              0, 1/2           0, 1/2
+turned: P2 x S4 x S2     one family without the neutral state   0                0
+turned: P2 x S4 x S2     one family with it                     0                0
+turned: P2 x CP3         five-bar alone                         0, 1/2           0, 1/2
+turned: P2 x CP3         ten alone                              0, 1/2           0, 1/2
+turned: P2 x CP3         one family without the neutral state   0                0
+turned: P2 x CP3         one family with it                     0                0
+turned: P2 x CP2 x S2    five-bar alone                         0, 1/4, 1/2, 3/4 0, 1/4, 1/2, 3/4
+turned: P2 x CP2 x S2    ten alone                              0, 1/4, 1/2, 3/4 0, 1/4, 1/2, 3/4
+turned: P2 x CP2 x S2    one family without the neutral state   0                0
+turned: P2 x CP2 x S2    one family with it                     0                0
+
+whole families ask nothing on every space: True | and the test can fail: the ten or the five-bar alone fail on 7 of 7 spaces
+the spin in all seven alone, one family: remainders by two on CP3 x S2 and on four two-spheres: [[0, 1], [0, 1]]

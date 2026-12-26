@@ -1,0 +1,8 @@
+E6     roots  72, tens 2, five-bars  1 | whole families over a history with two special points, no sum left at either: 0, 1       | if only the two together had to have none: 0, 1
+E7     roots 126, tens 3, five-bars  4 | whole families over a history with two special points, no sum left at either: 0, 1, 2    | if only the two together had to have none: 0, 1, 2
+E8     roots 240, tens 5, five-bars 10 | whole families over a history with two special points, no sum left at either: 0, 1, 2, 4 | if only the two together had to have none: 0, 1, 2, 4
+SO(10) roots  40, tens 1, five-bars  0 | whole families over a history with two special points, no sum left at either: 0          | if only the two together had to have none: 0
+SO(12) roots  60, tens 1, five-bars  2 | whole families over a history with two special points, no sum left at either: 0, 1       | if only the two together had to have none: 0, 1
+SO(14) roots  84, tens 1, five-bars  4 | whole families over a history with two special points, no sum left at either: 0          | if only the two together had to have none: 0, 1
+SO(16) roots 112, tens 1, five-bars  6 | whole families over a history with two special points, no sum left at either: 0, 1       | if only the two together had to have none: 0, 1
+three among them, for E6, E7, E8: [False, False, False] | by the weaker rule: [False, False, False]

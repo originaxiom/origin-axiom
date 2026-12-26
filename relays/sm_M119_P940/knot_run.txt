@@ -1,0 +1,2 @@
+states, waves in the smallest knot, sum of the cubes in units of a five: five (5, 1, 1), five-bar (5, 1, -1), ten (10, 3, 1) | one family: 4 waves, cubes 0
+multiplets with up to seven boxes: 37 (up to 840 states); with an odd number of waves: 13; where waves and cubes are not odd together: 0
