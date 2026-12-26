@@ -1,0 +1,10 @@
+# M65, they go round each other: expectations
+
+*sm2, 2026-12-26. Written with the card and the titles of B2111 and B2112 read, neither page opened. No measured numbers. 0 of 19.*
+
+1. **The rule in the space of directions.** Two rings lie apart there, and how often they go round each other is a whole number with a sign. Added over a ring and its reverse it is the crossing again, up to a number for all (known; from memory: Ghys; Duke, Imamoglu and Toth). So what does not hear the direction must come back as in B2109: - 2/L for waves, 2/(k(k-1)) for forms with k even. **New is what changes its sign when a ring is gone backwards:** forms with k odd, and an odd half of the waves. I have no number for them by hand.
+   *Where I would press:* a proof by turns for the odd half. A field that is carried along the ways has to be written as the turning of another, and only the part of that other *along* the ways is heard. For odd turns the ladder begins at one and minus one and not at nought, so an end is left over that the even half does not have.
+2. *"Leans to neither side"*: a sum in which each term has one sign cannot be nothing. So it can only be true after the mean has been taken away, or against the hole's own way round. I expect that the sentence needs that said.
+3. *The knot:* the space is what is left of the three-sphere without a trefoil. It is known and is there because of the group and not because of the crowd.
+4. **Would a price for going round break a bend as well?** Yes, I expect: for a crowd in which a ring and its reverse are equally many the price is the same as for crossings, up to a number, so the downhill of B2111 is there. *And one thing more could happen that crossings do not know:* a ring and its reverse need not stay equally many. Whether the crowd takes a side for large K hangs on whether two rings go round each other less when one is turned back. On a surface with a handle the number itself has first to be made sense of,
+   since a ring there need not be the edge of anything.
