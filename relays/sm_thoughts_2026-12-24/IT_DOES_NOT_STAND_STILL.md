@@ -44,9 +44,14 @@ The d- and e-kinds join a ten with a five-bar, and there all four ways are open.
 | L L F F L F F F | 30 | one | 0, 1 | 2, 2 | 1, 3, 3 |
 | L L F L F F F F | 32 | one | 0, 1 | 2, 2 | 1, 3, 3 |
 | L F L F L F F F | 36 | one | 0, 1 | 2, 2 | 1, 3, 3 |
+| L F F F F F | 16 | one | 0, 1 | 2, 2 | 1, 3, 3 |
+| L L L F L F L F | 24 | one | 0, 1 | 2, 2 | 1, 3, 3 |
+| L L F F F F L F | 32 | one | 0, 1 | 2, 2 | 1, 3, 3 |
 | L F L F L F | 14 | one | 0, 1 | 2, 2 | **0**, 3, 3 |
 
-**The last is a shorter run done three times.** The shorter run turns the two bendings into one another by a third (B2084, theorem 2) and leaves the closed step as it is, so what they make together is nothing. *That is so for every history that is a shorter run done three times or more, if the shorter run keeps the sign.*
+*(The rows of L F F F F F, L L L F L F L F and L L F F F F L F added 10:29 UTC. They come from a search through all 30 runs of up to eight moves with an even trace. It found a shape for nine of them, which are eight spaces, since L L F F F F L F is L L F L F F F F read backwards. For the others it found none in its time, and that says nothing about them.)* How strongly the closed step is joined to the bendings differs: on L L L F L F L F by 0.080, with 0.003 from sampling, and on L L F L F F F F by 0.81.
+
+**The last row of the table is a shorter run done three times.** The shorter run turns the two bendings into one another by a third (B2084, theorem 2) and leaves the closed step as it is, so what they make together is nothing. *That is so for every history that is a shorter run done three times or more, if the shorter run keeps the sign.*
 
 ## 5. What it says
 
@@ -64,6 +69,6 @@ The d- and e-kinds join a ten with a five-bar, and there all four ways are open.
 *Against it.*
 1. That there is such a scalar is put in, and that it has a direction is put in once more.
 2. Its own cost has to lie in a window: low enough for the doublet to take on a value, and not for its partner. The window is there by itself. That the cost lies in it is not.
-3. It is for evenly curved histories. That the bendings are just two is counted here on six and proved for none.
+3. It is for evenly curved histories. That the bendings are just two is counted here on eight spaces and proved for none.
 4. "To first order" is a real limit. If the value is as large as one over the size of the history, the heavy waves come in.
 5. Known, from memory: that light waves of this kind are of the highest spin (Matsushima and Murakami; Raghunathan), and bendings (Thurston; Lafontaine). That a sign on the records leaves a doublet without its partner is as old as such signs. The counts of theorems 1 and 4 I have not seen, and have not searched for.

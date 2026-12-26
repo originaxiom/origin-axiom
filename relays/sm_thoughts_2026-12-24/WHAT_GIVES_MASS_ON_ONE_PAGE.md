@@ -62,7 +62,7 @@ Without differences a letter with a direction joins an own spin j to j + 1 or j 
 | `closed_steps.py` | B, from the words, all runs up to 13 moves | one for each of the 705 signs that the turn keeps |
 | `at_a_place.py` | C without differences, from the same matrices | only the closed step with a bending |
 | `one_number_each.py` | C: the ways to join three sorts, by recursion | one each; -1 for two bendings |
-| `one_alone.py` | C on six histories: shape, waves, tables | 1, 3, 3 on five; 0, 3, 3 on a run done three times, as it must be |
+| `one_alone.py` | C on nine histories, eight spaces: shape, waves, tables | 1, 3, 3 on eight; 0, 3, 3 on a run done three times, as it must be |
 | `one_hand.py` | C: are all the waves that were used of the one hand that T keeps? (added 09:51 UTC) | yes, to 1e-4, on three histories |
 | `with_differences.py` | C: terms with two differences on real waves | the fixed multiples 1, 1, 2, 1/2, 3/2 and 0 that follow by hand |
 | `side_by_side.py` | D, all matters up to five families; the count of numbers | the table above; 5 numbers for 8 things |
