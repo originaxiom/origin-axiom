@@ -21,6 +21,8 @@ with three copies there is no bottom: a long step 3 with 1 and 2 small together:
 and no valley anywhere on the way: True
    from equal lengths downhill: 1.00 0.98 1.01; 1.21 0.52 1.58; 1.33 0.29 2.63; 1.04 0.19 5.01; 0.75 0.14 9.63; 0.54 0.10 18.51; 0.39 0.07 35.57 ...; the ratio of 1 to 2 at the end 5.3811
 downhill from equal lengths it goes there: True
+   at equal lengths, force whole: slope [-0.15  0.15], bend [-273201. -273203.]; parted: slope [16969. 58500.]
+force whole, equal lengths are a standstill and a top, the same in every direction; parted, they are none: True
    how many copies would give a bottom, and where it lies
    parted: a bottom from 12.42 copies on
       13 copies: a valley at [0.942 0.73  1.454], cost +2923, so the size is pushed open

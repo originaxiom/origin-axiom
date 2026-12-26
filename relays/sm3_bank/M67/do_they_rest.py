@@ -180,6 +180,21 @@ print("   from equal lengths downhill:", "; ".join("%.2f %.2f %.2f" % tuple(p) f
 end = exp(x[0] - x[1])
 say("downhill from equal lengths it goes there", -x.sum() > 4 and abs(end / (1 / b1[2][1]) - 1) < 0.1 or abs(end / b1[2][1] - 1) < 0.1)
 
+# ------------------------------------------------ beside B2111: are equal lengths a standstill, and of which kind? (after M68)
+def at_equal(w, h=1e-3):
+    f = lambda a, b: w.shape((a, b))
+    g = np.array([f(h, 0) - f(-h, 0), f(0, h) - f(0, -h)]) / (2 * h)
+    H2 = np.array([[f(h, 0) + f(-h, 0) - 2 * f(0, 0), (f(h, h) + f(-h, -h) - f(h, -h) - f(-h, h)) / 4]] * 2) / h ** 2
+    H2[1] = H2[0][1], (f(0, h) + f(0, -h) - 2 * f(0, 0)) / h ** 2
+    # against what it costs to move the logarithms at one volume, d1^2 + d2^2 + d3^2
+    return g, np.linalg.eigvals(np.linalg.solve(np.array([[2.0, 1.0], [1.0, 2.0]]), H2)).real
+
+
+g0, k0 = at_equal(w0)
+g1, k1 = at_equal(w1)
+print("   at equal lengths, force whole: slope %s, bend %s; parted: slope %s" % (np.round(g0, 2) + 0.0, np.round(k0), np.round(g1)))
+say("force whole, equal lengths are a standstill and a top, the same in every direction; parted, they are none", abs(g0).max() < 1 and max(k0) < 0 and abs(k0[0] / k0[1] - 1) < 1e-2 and abs(g1).max() > 100)
+
 # ------------------------------------------------ how many copies would hold it
 print("   how many copies would give a bottom, and where it lies")
 X = np.exp(np.arange(-2.4, 2.41, 0.04))

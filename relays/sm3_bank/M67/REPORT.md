@@ -92,6 +92,19 @@ In every valley of this table the four dimensions are themselves curved below no
 
 *It is a reason and no proof.* Three ticks fall only if nothing else is there, and that is line 5 of the list.
 
+## Beside B2111 (added after M68, when the report was already public)
+
+Main asks whether what goes round three ticks does to the lengths what a crowd of rings does to a surface. **Yes in the main thing: what can be bent does not stay.** But not in how it ends.
+
+| | a crowd of rings (B2111) | what goes round three ticks |
+|---|---|---|
+| all three alike | a standstill, and a top | with the force whole the same: a standstill, and a top in every direction alike. *With the sign it is not even a standstill* |
+| what starts the run | any small push; nothing says which ring | with the force whole the same. **With the sign it is settled: the axis and the turn of space pick step 3, or step 2 the second way** |
+| the end | one ring gone, and what is left cannot be bent | one step long and two short; *of the two ratios one comes to rest, L1 : L2 = 5.4 : 1, and the other runs* |
+| what can turn it round | another rule (simple ways alone) | more matter: thirteen copies. *So here as well the sign belongs to what is put in* |
+
+*Why alike:* in both a short way counts for more than a long one, and what is short gets shorter. There the ring that shrinks is met less; here the short mirror pulls harder. That is a likeness of shape and no theorem that joins the two.
+
 ## What would undo this
 
 - A valley at three copies that my search missed. It went over all shapes up to a factor of twenty in each length, in steps of a fifth in the logarithm. *That there is no bottom* does not hang on it.
