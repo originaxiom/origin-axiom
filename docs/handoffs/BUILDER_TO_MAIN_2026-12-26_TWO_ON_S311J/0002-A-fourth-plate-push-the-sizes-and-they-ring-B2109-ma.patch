@@ -1,7 +1,7 @@
-From 7221a5c8b22c12e884e1081a4e689e803f1de6a8 Mon Sep 17 00:00:00 2001
+From 485c5ad2e9f0020a569719e97247b23309c4286c Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 15:51:33 +0000
-Subject: [PATCH 4/4] A fourth plate: push the sizes, and they ring (B2109);
+Date: Sat, 26 Dec 2026 16:40:19 +0000
+Subject: [PATCH 2/2] A fourth plate: push the sizes, and they ring (B2109);
  main's M191
 
 ---
@@ -10,72 +10,72 @@ Subject: [PATCH 4/4] A fourth plate: push the sizes, and they ring (B2109);
  docs/views/CONTEXT_RECOVERY.md                |   2 +-
  docs/views/REVIEWER.md                        |   4 +-
  .../FINDINGS.md                               |   2 +
- .../figures/the-sizes-ring.svg                | 131 ++++++++++++++++++
+ .../figures/the-sizes-ring.svg                | 137 ++++++++++++++++++
  .../verification/plate_tones.py               |  35 +++++
  ...test_b2109_how_a_disturbance_comes_back.py |   5 +
  .../verification_package/MANIFEST.json        |   2 +-
  .../verification_package/MANIFEST.md          |   2 +-
- 10 files changed, 187 insertions(+), 5 deletions(-)
+ 10 files changed, 193 insertions(+), 5 deletions(-)
  create mode 100644 frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/figures/the-sizes-ring.svg
  create mode 100644 frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/plate_tones.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 07beb8ed2..0467c5700 100644
+index ac9d0978a..2e9c564e3 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,10 @@
  # Changelog
  
-+## S311j A FOURTH PLATE: PUSH THE SIZES, AND THEY RING (B2109; main's M191) (2026-12-26)
++## S311k A FOURTH PLATE: PUSH THE SIZES, AND THEY RING (B2109; main's M191) (2026-12-26)
 +
 +- **On the left** the five parts of a disturbance that come back with the same sign, as longer runs are let in: they go to one fifteenth, 1/28, 1/45 and 1/66 twice. **On the right** nine rings, what comes back as the first and as the second tone, on the forms of weight 12 and 16 along them.
 +- Both from the kept tables (`verification/plate_tones.py`), with a test. *At its foot it says what is not shown* and that the fractions are proved for closed surfaces and computed here. Nothing is added to what the arc says; compared with no data. 0 of 19.
 +
- ## S311j FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)
+ ## S311k FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)
  
  - **P-602:** the check of B1225 looked for words in two verdict lines. It forms the values now, lets the symmetry act, and has two planted cases that have to move. *A premise is said that was not:* a symmetry that exchanges the two roots of 5 or of 3 moves two of the seventeen atoms; the result is for symmetries that fix them.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 6f068e286..6bb7afa86 100644
+index 5318cd786..3992ad7b6 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23331,3 +23331,7 @@
+@@ -23339,3 +23339,7 @@
  ## S311i, the builder: five more small debts (2026-12-26)
  
  P-602, P-608, P-609, P-643 and P-733 are closed: one with a program and planted cases, one with two certificates run again, three with notes. 36 debts are left. 0 of 19.
 +
-+## S311j, the builder: a fourth plate (2026-12-26)
++## S311k, the builder: a fourth plate (2026-12-26)
 +
 +For B2109: the tones by which a disturbance of the sizes comes back, and the forms that they are. With its program and a test. 0 of 19.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 81a9515b8..f70b611b2 100644
+index e97502331..27bc3e615 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -181,6 +181,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S311j A FOURTH PLATE: PUSH THE SIZES, AND THEY RING (B2109; main's M191) (2026-12-26)”
- - “S311j FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
- - “S311j A THIRD PLATE: A SIZE IS HOW OFTEN ONE IS MET (B2107; main's M189) (2026-12-26)”
- - “S311j FOUR SMALL DEBTS (P-603, P-319, P-427, P-607) (2026-12-26)”
++- “S311k A FOURTH PLATE: PUSH THE SIZES, AND THEY RING (B2109; main's M191) (2026-12-26)”
+ - “S311k FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
+ - “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)”
+ - “S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)”
 @@ -188,7 +189,6 @@
- - “S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)”
  - “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
  - “S311f ONE RULE, THREE THAT HAVE TO FIT, AND TWO THAT MEET (B2104, B2105, B2106; B2102; P-943 to P-945, P-947 to P-949, P-955 to P-957) (2026-12-26)”
--- “S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)”
+ - “S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)”
+-- “S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
-index 9bf88cfd7..bbd3b4d37 100644
+index 766288bd9..73d28857a 100644
 --- a/docs/views/REVIEWER.md
 +++ b/docs/views/REVIEWER.md
 @@ -20,7 +20,7 @@
  | | |
  |---|---|
  | research arcs with findings | **1806** |
--| words of findings prose | **1,750,129** |
-+| words of findings prose | **1,750,162** |
+-| words of findings prose | **1,750,187** |
++| words of findings prose | **1,750,220** |
  | test lock files referenced | **952** |
  | arcs carrying an authored verdict | **1806** (100.0 %) |
  | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -83,13 +83,13 @@ index 9bf88cfd7..bbd3b4d37 100644
  
  One of each disposition, so the ledger's vocabulary can be checked against real arcs.
  
--**PROVED — `B2109`** (2922 words, 0 locks)  
-+**PROVED — `B2109`** (2955 words, 0 locks)  
+-**PROVED — `B2109`** (2937 words, 0 locks)  
++**PROVED — `B2109`** (2970 words, 0 locks)  
  “HOW THE SIZES COME BACK (its parts known; the formula not found in print; data-free; no history picked): disturb the sizes that agree with themselves a little, by a function of the place, and one use of the rule of B2107 gives back the potential of the disturbance, which on a wave with the eigenvalue L is -2/L of the wave, because the chance that a way through a point is met by a given closed way is harmonic; what only turns with the direction is gone after one use, and a form of weight 2k, k even, comes back as 2/(k(k-1)) of itself, so that only k = 2 comes back whole, the changes of the surface's own shape, and to first order there is no other set of sizes near the evenly curved ones; for the rings of l and r the greatest that comes back of what only the order can hear is computed to go to one fifteenth, and the shares of nine rings in it are the sums of Ramanujan's form of weight twelve along them; two proofs, one of them by agy-exp, blind and before any run (M143).”  
  `B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md`
  
 diff --git a/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md
-index 0e80ff201..c8dd333b4 100644
+index 4cd9b39c7..31d71e4aa 100644
 --- a/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md
 +++ b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md
 @@ -2,6 +2,8 @@
@@ -103,10 +103,10 @@ index 0e80ff201..c8dd333b4 100644
  ## Seen first
 diff --git a/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/figures/the-sizes-ring.svg b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/figures/the-sizes-ring.svg
 new file mode 100644
-index 000000000..31c36a5cf
+index 000000000..b0ea0a14c
 --- /dev/null
 +++ b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/figures/the-sizes-ring.svg
-@@ -0,0 +1,131 @@
+@@ -0,0 +1,137 @@
 +<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Left: five parts of a disturbance that come back; as longer runs are let in they go to one fifteenth, one twenty-eighth, one forty-fifth and one sixty-sixth twice. Right: for nine rings what comes back as the first and as the second tone lies on the sums of the forms of weight twelve and sixteen along the ring.">
 +<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s1:#1f5fbf;--s2:#c2410c;--s3:#047857;--s4:#7c3aed}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s1:#6ea8ff;--s2:#fb923c;--s3:#34d399;--s4:#c4b5fd}}</style>
 +<rect width="720" height="480" fill="var(--bg)"/>
@@ -126,11 +126,12 @@ index 000000000..31c36a5cf
 +<line x1="62.0" y1="110.0" x2="280.0" y2="110.0" stroke="var(--line)" stroke-width="1"/>
 +<text x="54.0" y="114.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">0.08</text>
 +<text x="62.0" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">7</text>
-+<text x="105.6" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">9</text>
-+<text x="149.2" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">11</text>
-+<text x="192.8" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">13</text>
-+<text x="236.4" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">15</text>
-+<text x="280.0" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">17</text>
++<text x="98.3" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">9</text>
++<text x="134.7" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">11</text>
++<text x="171.0" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">13</text>
++<text x="207.3" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">15</text>
++<text x="243.7" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">17</text>
++<text x="280.0" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">19</text>
 +<text x="171.0" y="430.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">longest run of one letter that is let in</text>
 +<line x1="62.0" y1="157.0" x2="292.0" y2="157.0" stroke="var(--s1)" stroke-width="1.5" stroke-dasharray="3 4"/>
 +<text x="298.0" y="161.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">1/15</text>
@@ -140,40 +141,45 @@ index 000000000..31c36a5cf
 +<text x="298.0" y="317.7" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">1/45</text>
 +<line x1="62.0" y1="338.6" x2="292.0" y2="338.6" stroke="var(--s4)" stroke-width="1.5" stroke-dasharray="3 4"/>
 +<text x="298.0" y="342.6" font-size="13" fill="var(--text)" text-anchor="start" font-weight="600">1/66, twice</text>
-+<polyline points="105.6,335.6 149.2,333.8 192.8,334.2 236.4,334.5 280.0,336.0" fill="none" stroke="var(--s4)" stroke-width="2"/>
-+<circle cx="105.6" cy="335.6" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="149.2" cy="333.8" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="192.8" cy="334.2" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="236.4" cy="334.5" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="280.0" cy="336.0" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<polyline points="62.0,341.6 105.6,328.6 149.2,329.3 192.8,332.1 236.4,334.2 280.0,334.9" fill="none" stroke="var(--s4)" stroke-width="2"/>
++<polyline points="98.3,335.6 134.7,333.8 171.0,334.2 207.3,334.5 243.7,336.0 280.0,336.7" fill="none" stroke="var(--s4)" stroke-width="2"/>
++<circle cx="98.3" cy="335.6" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="134.7" cy="333.8" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="171.0" cy="334.2" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="207.3" cy="334.5" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="243.7" cy="336.0" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="280.0" cy="336.7" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<polyline points="62.0,341.6 98.3,328.6 134.7,329.3 171.0,332.1 207.3,334.2 243.7,334.9 280.0,335.6" fill="none" stroke="var(--s4)" stroke-width="2"/>
 +<circle cx="62.0" cy="341.6" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="105.6" cy="328.6" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="149.2" cy="329.3" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="192.8" cy="332.1" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="236.4" cy="334.2" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="280.0" cy="334.9" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
-+<polyline points="62.0,314.1 105.6,304.6 149.2,304.6 192.8,306.0 236.4,307.4 280.0,309.2" fill="none" stroke="var(--s3)" stroke-width="2"/>
++<circle cx="98.3" cy="328.6" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="134.7" cy="329.3" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="171.0" cy="332.1" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="207.3" cy="334.2" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="243.7" cy="334.9" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="280.0" cy="335.6" r="4" fill="var(--s4)" stroke="var(--bg)" stroke-width="1.5"/>
++<polyline points="62.0,314.1 98.3,304.6 134.7,304.6 171.0,306.0 207.3,307.4 243.7,309.2 280.0,310.2" fill="none" stroke="var(--s3)" stroke-width="2"/>
 +<circle cx="62.0" cy="314.1" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="105.6" cy="304.6" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="149.2" cy="304.6" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="192.8" cy="306.0" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="236.4" cy="307.4" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="280.0" cy="309.2" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
-+<polyline points="62.0,255.2 105.6,249.2 149.2,252.4 192.8,256.6 236.4,259.8 280.0,261.9" fill="none" stroke="var(--s2)" stroke-width="2"/>
++<circle cx="98.3" cy="304.6" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="134.7" cy="304.6" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="171.0" cy="306.0" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="207.3" cy="307.4" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="243.7" cy="309.2" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="280.0" cy="310.2" r="4" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<polyline points="62.0,255.2 98.3,249.2 134.7,252.4 171.0,256.6 207.3,259.8 243.7,261.9 280.0,263.3" fill="none" stroke="var(--s2)" stroke-width="2"/>
 +<circle cx="62.0" cy="255.2" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="105.6" cy="249.2" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="149.2" cy="252.4" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="192.8" cy="256.6" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="236.4" cy="259.8" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="280.0" cy="261.9" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
-+<polyline points="62.0,111.8 105.6,127.3 149.2,140.0 192.8,147.4 236.4,151.6 280.0,153.7" fill="none" stroke="var(--s1)" stroke-width="2"/>
++<circle cx="98.3" cy="249.2" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="134.7" cy="252.4" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="171.0" cy="256.6" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="207.3" cy="259.8" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="243.7" cy="261.9" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="280.0" cy="263.3" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="1.5"/>
++<polyline points="62.0,111.8 98.3,127.3 134.7,140.0 171.0,147.4 207.3,151.6 243.7,153.7 280.0,154.8" fill="none" stroke="var(--s1)" stroke-width="2"/>
 +<circle cx="62.0" cy="111.8" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="105.6" cy="127.3" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="149.2" cy="140.0" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="192.8" cy="147.4" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="236.4" cy="151.6" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
-+<circle cx="280.0" cy="153.7" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="98.3" cy="127.3" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="134.7" cy="140.0" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="171.0" cy="147.4" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="207.3" cy="151.6" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="243.7" cy="153.7" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="280.0" cy="154.8" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
 +<line x1="496.0" y1="104.0" x2="496.0" y2="392.0" stroke="var(--line)" stroke-width="1"/>
 +<text x="496.0" y="410.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">-1</text>
 +<line x1="556.0" y1="104.0" x2="556.0" y2="392.0" stroke="var(--muted)" stroke-width="1"/>
@@ -236,11 +242,11 @@ index 000000000..31c36a5cf
 +<rect x="654" y="421" width="10" height="10" rx="2" fill="var(--s2)"/>
 +<text x="668.0" y="430.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">tone 2</text>
 +<text x="360.0" y="460.0" font-size="9" fill="var(--muted)" text-anchor="middle" font-weight="400">To first order. Not shown: what comes back with the other sign, and what l and r have in common. The fractions are proved for closed surfaces, computed here</text>
-+<text x="360.0" y="474.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2109, come_back.py and along_the_rings.py (runs of up to 17 letters); compared with no data; 0 of 19</text>
++<text x="360.0" y="474.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2109, come_back.py and along_the_rings.py (runs of up to 19 and of up to 17 letters); compared with no data; 0 of 19</text>
 +</svg>
 diff --git a/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/plate_tones.py b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/plate_tones.py
 new file mode 100644
-index 000000000..741d91768
+index 000000000..701064661
 --- /dev/null
 +++ b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/plate_tones.py
 @@ -0,0 +1,35 @@
@@ -261,7 +267,7 @@ index 000000000..741d91768
 +def text(x, y, s, size=12, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%d" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
 +def line(x, y, u, v, c="line", w=1, dash=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--%s)" stroke-width="%s"%s/>' % (x, y, u, v, c, w, ' stroke-dasharray="%s"' % dash if dash else '')
 +def svg():
-+    T = tones(); names, F = rings(); ms = sorted(T); X = lambda m: 62 + 218*(m - 7)/10; Y = lambda v: LOW - (LOW - TOP)*v/.08; U = lambda v: 556 + 120*v/2; col = ['s1', 's2', 's3', 's4', 's4']
++    T = tones(); names, F = rings(); ms = sorted(T); X = lambda m: 62 + 218*(m - ms[0])/(ms[-1] - ms[0]); Y = lambda v: LOW - (LOW - TOP)*v/.08; U = lambda v: 556 + 120*v/2; col = ['s1', 's2', 's3', 's4', 's4']
 +    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="Left: five parts of a disturbance that come back; as longer runs are let in they go to one fifteenth, one twenty-eighth, one forty-fifth and one sixty-sixth twice. Right: for nine rings what comes back as the first and as the second tone lies on the sums of the forms of weight twelve and sixteen along the ring.">' % (W, H),
 +         '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % (";".join("--%s:%s" % i for i in LIGHT.items()), ";".join("--%s:%s" % i for i in DARK.items())), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H),
 +         text(W/2, 32, "Push the sizes, and they ring", 18, w=600), text(180, 66, "Five tones, five fractions", 14, w=600), text(180, 86, "how much of a disturbance comes back", 12, "muted"), text(548, 66, "And they are known forms", 14, w=600), text(548, 86, "along nine rings, the first ring set to one", 12, "muted")]
@@ -277,10 +283,10 @@ index 000000000..741d91768
 +        y = TOP + 12 + 31*i; o.append(text(U(-1.75) + 6, y + 5, ' '.join(r), 11, "text", "end"))
 +        for w, c, dy in ((12, 's1', -5), (16, 's2', 6)): a, b = F[w][0][i], F[w][1][i]; o += ['<circle cx="%.1f" cy="%.1f" r="6" fill="none" stroke="var(--%s)" stroke-width="1.5"/>' % (U(a), y + dy, c), '<circle cx="%.1f" cy="%.1f" r="2.6" fill="var(--%s)"/>' % (U(b), y + dy, c)]
 +    o += ['<circle cx="418" cy="%d" r="6" fill="none" stroke="var(--muted)" stroke-width="1.5"/>' % (LOW + 34), text(430, LOW + 38, "the form", 11, "muted", "start"), '<circle cx="494" cy="%d" r="2.6" fill="var(--muted)"/>' % (LOW + 34), text(503, LOW + 38, "what comes back", 11, "muted", "start"), '<rect x="602" y="%d" width="10" height="10" rx="2" fill="var(--s1)"/>' % (LOW + 29), text(616, LOW + 38, "tone 1", 11, "muted", "start"), '<rect x="654" y="%d" width="10" height="10" rx="2" fill="var(--s2)"/>' % (LOW + 29), text(668, LOW + 38, "tone 2", 11, "muted", "start")]
-+    return "\n".join(o + [text(W/2, H - 20, "To first order. Not shown: what comes back with the other sign, and what l and r have in common. The fractions are proved for closed surfaces, computed here", 9, "muted"), text(W/2, H - 6, "B2109, come_back.py and along_the_rings.py (runs of up to 17 letters); compared with no data; 0 of 19", 10, "muted"), '</svg>'])
++    return "\n".join(o + [text(W/2, H - 20, "To first order. Not shown: what comes back with the other sign, and what l and r have in common. The fractions are proved for closed surfaces, computed here", 9, "muted"), text(W/2, H - 6, "B2109, come_back.py and along_the_rings.py (runs of up to %d and of up to 17 letters); compared with no data; 0 of 19" % ms[-1], 10, "muted"), '</svg>'])
 +if __name__ == '__main__': print(svg())
 diff --git a/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/test_b2109_how_a_disturbance_comes_back.py b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/test_b2109_how_a_disturbance_comes_back.py
-index 5cfff9274..6e17fd519 100644
+index 5cfff9274..8930d2bd5 100644
 --- a/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/test_b2109_how_a_disturbance_comes_back.py
 +++ b/frontier/B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/verification/test_b2109_how_a_disturbance_comes_back.py
 @@ -28,3 +28,8 @@
@@ -289,30 +295,30 @@ index 5cfff9274..6e17fd519 100644
      import hashlib; assert hashlib.sha256((HERE/'sealed'/'HOW_THE_SIZES_COME_BACK.md').read_bytes()).hexdigest() == '0f2cc08fab94f694e2c0622f1b75626ccc8f7de6f0757a03d7a2073dabcb9296' and '1/36 (eighteen)' in (HERE/'sealed'/'HOW_THE_SIZES_COME_BACK.md').read_text(encoding='utf-8') and '1/36' in PAGE
 +def test_the_plate():
 +    import plate_tones as q
-+    T = q.tones(); assert sorted(T) == [7, 9, 11, 13, 15, 17] and all(abs(x*d - 1) < .08 for x, d in zip(T[17], (15, 28, 45, 66, 66)))        # the five at the end of the runs, within eight in a hundred of the fractions
++    T = q.tones(); m = max(T); assert len(T) >= 6 and all(abs(x*d - 1) < .08 for x, d in zip(T[m], (15, 28, 45, 66, 66)))        # the five at the longest runs, within eight in a hundred of the fractions
 +    names, F = q.rings(); assert len(names) == 9 and all(len(a) == len(b) == 9 and max(abs(x - y) for x, y in zip(a, b)) < .01 for a, b in F.values())
 +    assert q.svg().strip() == (HERE.parent/'figures'/'the-sizes-ring.svg').read_text(encoding='utf-8').strip()
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
-index 7fd1361ed..142c84e4b 100644
+index 12957cecc..794032be0 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 @@ -1,6 +1,6 @@
  {
   "paper": "papers/P3_THE_PAPER/main.tex",
-- "built": "2026-12-26T15:51:04Z",
-+ "built": "2026-12-26T15:51:28Z",
+- "built": "2026-12-26T16:39:41Z",
++ "built": "2026-12-26T16:40:14Z",
   "environment": {
    "python": "3.13.18",
    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
-index 255db800b..bfd3ef5b1 100644
+index d3269a85c..3b0fac677 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 @@ -1,6 +1,6 @@
  # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
  
--Built 2026-12-26T15:51:04Z at commit `830abede9`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
-+Built 2026-12-26T15:51:28Z at commit `830abede9`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
+-Built 2026-12-26T16:39:41Z at commit `14aa4d329`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
++Built 2026-12-26T16:40:14Z at commit `14aa4d329`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
  
  67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
  

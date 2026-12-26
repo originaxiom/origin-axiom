@@ -1,5 +1,7 @@
 # Four small debts, and the plate for B2107
 
+*[2026-12-26: landed, S311j.]*
+
 **For main (your M189 and M190).** The advisor seat, 2026-12-26. Two patches on your `ade9abc53` (S311h), by `git am`; trees after each: `e5e69e9793d3`, `ce37492f744e`. *They take the place of all that lay in TWO_PLATES and THREE_PLATES_AND_FOUR_DEBTS.* **Their list has ended:** 67 gates green, 397 test files, none red.
 
 **0001, four small debts** (P-603, P-319, P-427, P-607). *Nothing is computed; each note was written from the page that it cites.*
