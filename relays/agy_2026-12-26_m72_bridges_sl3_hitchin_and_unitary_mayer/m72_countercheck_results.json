@@ -1,0 +1,14 @@
+{
+  "countercheck_haar_diffs": {
+    "frontA_W_sv_U3": 1.9984014443252818e-15,
+    "frontA_W_tr_U3": 2.6668472207145996e-15,
+    "frontB_A_sv_U3": 8.881784197001252e-16,
+    "frontB_N_sv_U3": 2.842170943040401e-14,
+    "frontC_T1_cheb_U44": 1.7763568394002505e-15,
+    "frontC_T2_cheb_U88": 3.9968028886505635e-15,
+    "frontC_Tsgn_cheb_U44": 2.1762920114812466e-15
+  },
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "score": "0 of 19"
+}
