@@ -1,0 +1,11 @@
+A. no crossings needed: the part of E that knows the shape as K goes to nothing, minus sum e^(-s l)(1 + s l/2), against the shape 3, 3, 3 (shapes named by their smallest trace)
+   s = 1.02, rings let in softly to length 8: {'3, 3, 3': 0.0, '2.9': -0.0, 'two equal': -0.0004, '2.7': -0.0003, '2.5': -0.0009, '2.3': -0.0028, '2.15': -0.0067}
+   s = 1.02, rings let in softly to length 10: {'3, 3, 3': 0.0, '2.9': -0.0, 'two equal': -0.0002, '2.7': -0.0002, '2.5': -0.0009, '2.3': -0.0028, '2.15': -0.0062}
+   s = 1.10, rings let in softly to length 8: {'3, 3, 3': 0.0, '2.9': -0.0001, 'two equal': -0.0009, '2.7': -0.001, '2.5': -0.0042, '2.3': -0.0137, '2.15': -0.0327}
+   s = 1.10, rings let in softly to length 10: {'3, 3, 3': 0.0, '2.9': -0.0001, 'two equal': -0.0009, '2.7': -0.001, '2.5': -0.0042, '2.3': -0.0137, '2.15': -0.0325}
+   s = 1.30, rings let in softly to length 8: {'3, 3, 3': 0.0, '2.9': -0.0002, 'two equal': -0.0024, '2.7': -0.0028, '2.5': -0.0122, '2.3': -0.0393, '2.15': -0.0931}
+   s = 1.30, rings let in softly to length 10: {'3, 3, 3': 0.0, '2.9': -0.0002, 'two equal': -0.0024, '2.7': -0.0028, '2.5': -0.0122, '2.3': -0.0393, '2.15': -0.0932}
+B. what comes back of the bendings on the symmetric set, 3, 3, 3; by the cut
+   trace to 60, 225 rings (3 alike shortest): K = 1: 0.880 x length, [0.807, 0.807]; K = 2: 1.013 x length, [0.917, 0.917]; K = 3: 1.098 x length, [0.99, 0.99]; K = 5: 1.216 x length, [1.096, 1.096]  [0s]
+   trace to 120, 857 rings (3 alike shortest): K = 1: 0.926 x length, [0.866, 0.866]; K = 2: 1.048 x length, [0.962, 0.962]; K = 3: 1.127 x length, [1.027, 1.027]; K = 5: 1.238 x length, [1.123, 1.123]  [3s]
+   trace to 240, 2840 rings (3 alike shortest): K = 1: 0.954 x length, [0.893, 0.893]; K = 2: 1.069 x length, [0.982, 0.982]; K = 3: 1.145 x length, [1.043, 1.043]; K = 5: 1.251 x length, [1.134, 1.134]  [15s]

@@ -1,0 +1,6 @@
+K = 5: ring A has size 2.0e-02 (rule kept to 9e-13); the least size of what crosses it 8.15; it is crossed by none of 135 others, whose least sizes are [3.537, 3.591, 3.591, 4.297, 4.297, 4.312, 4.312, 4.568]
+      these over their lengths on the surface that is left: [1.003, 1.019, 1.019, 0.937, 0.937, 0.94, 0.94, 0.867] ; what comes back there at most: [0.296]
+K = 10: ring A has size 1.5e-04 (rule kept to 9e-13); the least size of what crosses it 13.65; it is crossed by none of 135 others, whose least sizes are [3.963, 4.026, 4.026, 4.793, 4.793, 4.819, 4.819, 5.093]
+      these over their lengths on the surface that is left: [1.124, 1.142, 1.142, 1.045, 1.045, 1.051, 1.051, 0.967] ; what comes back there at most: [0.327]
+K = 30: ring A has size 4.2e-13 (rule kept to 9e-13); the least size of what crosses it 34.33; it is crossed by none of 135 others, whose least sizes are [4.712, 4.767, 4.767, 5.656, 5.656, 5.679, 5.679, 5.969]
+      these over their lengths on the surface that is left: [1.337, 1.352, 1.352, 1.233, 1.233, 1.239, 1.239, 1.302] ; what comes back there at most: [0.364]
