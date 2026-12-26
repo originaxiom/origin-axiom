@@ -1,0 +1,544 @@
+From ad6eb39caebcf8c9b8302a21ae653bac198c1c90 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 05:57:53 +0000
+Subject: [PATCH 3/8] A sentence of arrival is read as a reader reads it, and a
+ gate that read no seat says so (P-812)
+
+---
+ CHANGELOG.md                                  |   7 +
+ PROGRESS_LOG.md                               |   6 +
+ docs/POINT_REGISTER.md                        |   2 +-
+ docs/views/CONTEXT_RECOVERY.md                |   2 +-
+ docs/views/THE_SPINE.md                       |   3 +-
+ scripts/checks/harvest_debt.py                |  22 ++-
+ scripts/gates/gates.py                        | 115 ++++++++++--
+ ...of_arrival_is_read_as_a_reader_reads_it.py | 170 ++++++++++++++++++
+ tests/test_arrival_phrases.py                 |   8 +-
+ tests/test_harvest_debt_gate.py               |  35 ++++
+ 10 files changed, 349 insertions(+), 21 deletions(-)
+ create mode 100644 tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 577d1e1ee..0214ffd37 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S310z A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
++
++- **Nine sentences that say the Standard Model is derived, planted by Review 79's readers, passed the gate that forbids them;** each is refused now. A phrase is found over a line break, through marks of emphasis and with up
++  to two words inside it; a denial excuses it only in its own clause and before it. On the pages of the record nothing new is found, and the three old lines keep their keys.
++- **A seat's branch whose name fits two is refused by name** (the shorter was taken without a word), and the harvest gate fails where it could read no seat's branch at all; where it read some, it says which it did not.
++- Both were built on 2026-11-12 as patches 13 and 2 of the fifth enforcement series and set aside on 2026-11-26. P-812 says which of its findings are closed and which five patches of that series are still owed.
++
+ ## S310z A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
+ 
+ - The identification baseline and the attribution table were compared with their state at the rule's anchor alone, so a ceiling that fell and rose back passed with no record. Each is held now to the lowest it has stood at
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index eb9af8e44..0b58a0a1e 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23123,3 +23123,9 @@
+ **What happened.** We keep a count of some old faults, and the count may only go down. But the check looked only at the first day and today. If the count went from two to nothing and back to two, it saw two and two, and was content.
+ 
+ **What changed.** It looks at every step in between. Once the count is lower, that is the new line.
++
++## 2026-12-26 — Saying it with a comma (S310z)
++
++**What happened.** No page of ours may say that we have derived the Standard Model, since we have not. A check looks for that sentence. In November two readers wrote it in nine ways, and all nine got past: a line break in the middle was enough, or "Without question," in front.
++
++**What changed.** The check reads the sentence now as a person would. All nine are stopped. We had built this in November and put it on the shelf. It is off the shelf.
+diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
+index 0c0685e31..7f253e07d 100644
+--- a/docs/POINT_REGISTER.md
++++ b/docs/POINT_REGISTER.md
+@@ -981,7 +981,7 @@
+ | P-809 | 2026-11-11 | SE | THE SHAPE OF THIS REPOSITORY: THE ADVISOR SEAT'S VIEW ON THREE THINGS THE OWNER ASKED IT (harvest row 1715; a view written up for main, and no ruling to main): whether the repository should be pruned; whether the large data files can be taken out so that it is lighter; and what to do about the pages that disagree with each other. Its answers, with what it measured: deleting in a new commit breaks no history and lightens no clone; purging would rewrite every later commit's id and is not to be done; pruning is retiring by a recorded act, after the gate that makes a deletion visible has landed; 22 files above 5 MB hold 71% of the working tree, six of them sealed and sixteen read by later arcs; of 151 pages a first reader meets, three say in their first lines whether they are current. Its remedy for the pages: every page says what it is in its first line, held by a gate; one page for each job; a fact has one home; the front door links only current pages; a correction reaches every copy | QUEUED | [PROCESS] Q2: read in full by main, nothing reproduced. It goes to the public form (P-787), which the owner leads with the advisor seat; the first-line mark belongs with the labels (WP-0.9) or with the front door, main's to choose when that package is worked. Main acts on none of it until the owner rules to main ADDED 2026-11-12 (harvest row 1720): at the owner's question to it, the seat measured the pages that face a first reader (151; 63 unchanged since before October; 30 of those named by no code) and made two dry runs of gathering the old ones into one folder, the second as pure renames with one page that says where each moved page went and no kept page edited. A view, with no ruling; the owner has ruled nothing on it to main, and main builds none of it. It belongs with the public form (P-787). ADDED 2026-11-12, LATER: THE OWNER APPROVED THE MOVE TO MAIN (row P-825). Main read the seat's thirty and settled twenty by a stated rule; the builder has main's word and the list on its page (M12). What main's reading found for the step on the pages that disagree with each other is in rows P-826 and P-827 | 2026-11-12 |
+ | P-810 | 2026-11-11 | MA | THE FULL SUITE ON A FRESH CLONE, RUN FOR REVIEW 79 AT 323f9232: 15 FAILED, 8,422 PASSED, 72 SKIPPED, AND TWELVE OF THE FIFTEEN ARE MAIN'S OWN OF THIS WINDOW. (1) Eleven: every verdict file main landed from B1880 to B1890 carried a scope with two keys the schema does not have ('domain' and 'not_covered' where it asks for the reach and the hypotheses); the schema's test refuses them, and no landing ran it, the landing running the locks an entry touches. (2) One: a harvest row of this evening named a note 'and its three delivery notes' and not the three by name. (3) One fails by construction while a waiver of the review is live. (4) Two are standing (P-239) | QUEUED | [DEBT] Q1: (1) MENDED at the next landing: the eleven scopes carry the schema's four parts, with every word of what they said kept in the hypotheses; 1,595 verdict files pass. (2) MENDED: the three notes are named. (3) stands until Review 79's entry is anchored on a later date than the waiver; that a suite cannot be green during a waiver is for the arc that changes the review's tools. (4) carried. OWED, AND THE POINT: a verdict file that breaks the schema could be pushed eleven times. The schema's test is not a gate, and the landing's practice of running only the locks an entry touches does not reach it. Until it is a gate, main runs it at every landing that adds or changes a verdict file. The suite on a fresh clone is run again at the review's head ADDED 2026-11-12: the schema's test and the test of the older debt are run by main at every landing since; both pass at Review 79's landing. The schema's test is still not a gate, and the suite on a fresh clone is run again at the head that carries the entry. Review 79's action item R79-13. ADDED 2026-11-12: the full suite on a fresh clone of 896cae025, the head that carries Review 79's entry: 2 failed, 8,454 passed, 73 skipped, both failures standing (P-239). The fifteen of the earlier run are down to those two. The schema's test is still not a gate. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) NOTE(2026-11-27): the full suite on a fresh clone of ed9660a9d (main's head of 2026-11-26 carrying R81-3's gate and T1 to T5; run with 6 workers, 3 h 27 min): 9 failed, 9,320 passed, 73 skipped. Each failure run alone: SEVEN FAIL ALONE, the known-failures baseline for the builder's T10, each entry to cite this row: test_b1306_the_older_debt.py::test_slice_d_every_index_id_has_a_row_and_scheduled_is_counted (in a clone without the seats' branches not every seat is skipped and no scheduled row is counted), test_b1421_completeness_sweep.py::test_the_method_reproduces_b1266s_partition, test_b1266_sources.py::test_selftest_passes, test_b1462_seats_harvested.py::test_genesis_v1_7_and_the_corrections (the identification ledger's rows grew: R87-6's I-37 and its regrouped source), and B1957's three in test_b1957_checks.py (its harvest-row counts and the sm seat's pin pattern; R87-6). TWO PASS ALONE, flakes and not entries: test_b618_conductor.py (passes alone in 17 min; timed out under the night's load) and B1968's test_b1968_reach.py (passes alone; R87-6's order dependence). Each is owed its mend; the flakes are debts of their own ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
+ | P-811 | 2026-11-12 | SE, MA | THE LOCKS ON FIVE OF THE AUDIT'S CORRECTIONS CAUGHT 25 OF 44 ERRORS PLANTED AGAINST THEM (the SM seat, for Review 79; harvest row 1716): E13's 4 of 9, E6's 3 of 6, E10's 3 of 7, E5's 8 of 10, E3's 7 of 12. What passed: the old statement in another spelling or broken across a line; two corrections that had no entry in the tripwire; a kernel computed for one map only; a lookup held to one arc; a page's list not compared with the computed one. AND THE LOOKUP OF ONE ARC AT THE FRONT DOOR printed a guess from the arc's words as its status, so that 218 proved arcs were shown as dead | QUEUED | [DEBT] Q1: each REPRODUCED by main and MENDED at Review 79's landing (B1892 § 7): the tripwire reads the text of four kinds of file with line breaks joined and both spellings, and has entries for six corrections; the kernel is computed for a second map; the lookup is held to five arcs' own verdict files and prints the verdict, the guess being named as a guess (the guess itself is P-322); the page's list is compared with the computed one. OWED: the seat runs its planted errors again against the mended locks and the count is entered; the locks of the window's own arcs are tested the same way; and two candidate classes for the error ledger are entered or declined with a reason, a reader of rows that drops what it cannot parse (B1889's builder dropped thirteen rows of the ledger) and a label stronger than its evidence. Review 79's action item R79-17 ADDED 2026-11-12 (harvest row 1726; B1894 § 4): THE SEAT RAN ITS PLANTED ERRORS AGAIN. One of its 44 was not a fault, by its own correction, so the first count is 25 of 43. Against the locks as mended at Review 79: 40 of 43. Of 23 new errors, all aimed at the tripwire: 5. The tripwire is made stricter (P-817). Still owed: the locks of the window's own arcs tested the same way, and the two candidate classes for the error ledger. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
+-| P-812 | 2026-11-12 | SE, MA | ELEVEN FINDINGS OF REVIEW 79 ARE IN THE FILES OF THE ENFORCEMENT PACKAGE AND ARE ITS BUILDER'S TO MEND, AND TEN SPECIFICATIONS OF CHECKS HAVE COME FROM THE TWO agy SESSIONS (harvest rows 1716, 1718, 1719). The findings, by their rows in B1892's table (SM-44 to SM-47, A10, A20 to A25): the arrival gate is excused by an earlier word of denial in the same paragraph, in more shapes than one reader planted; two variables of the environment move two gates; a comment says what the code does not do; the check of a commit's day reads one of two dates; the attribution check reads one field and one family of names. The specifications: eight from agy-002 with 24 planted cases and 16 controls, two from agy-exp with twelve planted cases; plain words, no code | QUEUED | [DEBT] Q1: each of the eleven REPRODUCED by main at its source. None is mended by main: the files are the package's, and its second, third and fourth series change them. PASSED to the builder on its page with the table's rows and the paths of the ten specifications; main has read the two delivery notes and not the specifications. OWED: the builder says which of the eleven its series already close and mends the rest; main verifies with cases the builder has not seen. With P-806 and P-757 it is Review 79's action item R79-3 ADDED 2026-11-12 (B1894, row 2A1): one more for the builder. A compressed census file of B1786 is checked by no hash list in the form it is tracked in, and its list is frozen as not verifying, so the file could be replaced unseen. Reproduced by main in part: the list's hash is the decompressed content's and matches it today; that the gate does not check it is read in the gate and not run. ADDED 2026-11-12 (B1896's landing; the builder's note of that day, read in full; harvest row 1732): THE BUILDER'S ANSWER. Of the eleven, its unlanded series close two in whole (two variables that move two gates, by its fourth series; a repository with no commit, by its third, landed) and two in part; nine stay open in whole or in part and are carded as a fifth series of nine patches, with the twelfth finding, which it reproduced in whole, and P-816. For the open ones it ran nine planted sentences and one line of the runner, all passing on both trees, and for five rows no plant: the quoted line stands. Of the ten specifications nine are taken in whole or in part, each into the package where it belongs, and one is declined whole, with four parts of others; each with a line of why, and main agrees with the reasons. It asked main three words for the card, and main has given them on its page: the rule of excuse, one clause stricter than proposed; one identity in the history of authorship and no list of names; a gate that can read no seat's branch fails. OWED: the fourth series verified, then the fifth built and verified ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) **[2026-12-26 (main's M179)]** Closed of the eleven: the variables that move the gates (P-806's patch, tests/test_the_review_block_has_no_switch.py). Open in the code still: a branch found by the last part of its name (harvest_debt.py), and an earlier word of denial that excuses a sentence (gates.py, the arrival gate). | 2026-11-12 |
++| P-812 | 2026-11-12 | SE, MA | ELEVEN FINDINGS OF REVIEW 79 ARE IN THE FILES OF THE ENFORCEMENT PACKAGE AND ARE ITS BUILDER'S TO MEND, AND TEN SPECIFICATIONS OF CHECKS HAVE COME FROM THE TWO agy SESSIONS (harvest rows 1716, 1718, 1719). The findings, by their rows in B1892's table (SM-44 to SM-47, A10, A20 to A25): the arrival gate is excused by an earlier word of denial in the same paragraph, in more shapes than one reader planted; two variables of the environment move two gates; a comment says what the code does not do; the check of a commit's day reads one of two dates; the attribution check reads one field and one family of names. The specifications: eight from agy-002 with 24 planted cases and 16 controls, two from agy-exp with twelve planted cases; plain words, no code | QUEUED | [DEBT] Q1: each of the eleven REPRODUCED by main at its source. None is mended by main: the files are the package's, and its second, third and fourth series change them. PASSED to the builder on its page with the table's rows and the paths of the ten specifications; main has read the two delivery notes and not the specifications. OWED: the builder says which of the eleven its series already close and mends the rest; main verifies with cases the builder has not seen. With P-806 and P-757 it is Review 79's action item R79-3 ADDED 2026-11-12 (B1894, row 2A1): one more for the builder. A compressed census file of B1786 is checked by no hash list in the form it is tracked in, and its list is frozen as not verifying, so the file could be replaced unseen. Reproduced by main in part: the list's hash is the decompressed content's and matches it today; that the gate does not check it is read in the gate and not run. ADDED 2026-11-12 (B1896's landing; the builder's note of that day, read in full; harvest row 1732): THE BUILDER'S ANSWER. Of the eleven, its unlanded series close two in whole (two variables that move two gates, by its fourth series; a repository with no commit, by its third, landed) and two in part; nine stay open in whole or in part and are carded as a fifth series of nine patches, with the twelfth finding, which it reproduced in whole, and P-816. For the open ones it ran nine planted sentences and one line of the runner, all passing on both trees, and for five rows no plant: the quoted line stands. Of the ten specifications nine are taken in whole or in part, each into the package where it belongs, and one is declined whole, with four parts of others; each with a line of why, and main agrees with the reasons. It asked main three words for the card, and main has given them on its page: the rule of excuse, one clause stricter than proposed; one identity in the history of authorship and no list of names; a gate that can read no seat's branch fails. OWED: the fourth series verified, then the fifth built and verified ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) **[2026-12-26 (main's M179)]** CLOSED, of the eleven: SM-44 and SM-45 with the first half of A25 (the arrival gate reads a sentence as a reader does; the nine planted sentences are refused, tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py); SM-46 and A21 (P-806); A20's clock (scripts/checks/commit_day.py, earlier); A22 (a name that fits two branches is refused, and a harvest gate that read no branch fails). OPEN: SM-47, A10 and A23 (the guards on the day and on what is sealed read main's own line only), A24 (files not tracked are read; a passing sentence with the word skipped is printed as skipped), A25's second half (the history of authorship reads one field of four), and the compressed census of B1786. All of these were built on 2026-11-12 as patches 3, 4, 5, 6 and 14 of the fifth series and set aside; they no longer apply as they are, and are to be fitted to today's code. | 2026-12-26 |
+ | P-813 | 2026-11-12 | SE, MA | WHAT REVIEW 79 FOUND AND MAIN DID NOT MEND (B1892's table): (1) a lock of B1887 reads the manifold's facts from a committed file and does not compute them, the computation needing a program that the suite does not require; (2) the status page's milestone rows overlap, so that their packages add to more than the programme has (the web seat's note); (3) the foundation holds quotations of the owner written before his ruling of 2026-11-11, which main has not counted; (4) the walk script of B1028 still prints the outcome the audit corrected, while its page and its lock carry the correction; (5) the builders of the map and of the digest cut a sentence for a cell or a label at a fixed length and do not mark the cut, as the programme's builder did before the fourth reader found it there | QUEUED | [DEBT] Q2: each REPRODUCED by main. NEXT: (1) the lock computes the facts where the program is present, and where it is not it says that it skipped and the skip is counted; (2) the status page's builder gives each package to one milestone, or says on the page that the rows overlap; (3) they are counted and left, the ruling leaving what was written before it; the four that stood on governing pages and were written on the day of the ruling are in plain words since Review 79, and main has told the owner so that he can have them restored; (4) the script prints the corrected outcome and its lock reads the print; (5) both builders cut at a word's end and mark the cut, with the map's pins checked again. Review 79's action item R79-18 ADDED 2026-11-12 (the web seat's note, harvest row 1727): (6) where several folders share one arc's number the lookup at the front door shows the first folder's verdict and does not say there are others; one number has three folders, each with a verdict file. Not mended. ADDED 2026-11-12: (3) IS NO LONGER LEFT. By the owner's word of this day (row P-825 (2)) the quotations on governing pages are put in plain words whenever they were written; a first count is in row P-796 ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
+ | P-814 | 2026-11-12 | MA | THE READINGS REVIEW 79 STILL OWES: (1) what main changed in answer to the review, about ninety files, has been read by nobody but main; (2) B1889 was read by one session, which left the part on its own family's sessions, and that part has had no reader; (3) two of the fifteen changed arcs (B1726, B1753) were left by their second reader under the firewall, their notes being about the nulls of a comparison with measured values | QUEUED | [PROCESS] Q1: (1) is the next review's window by the rule and is not left to it: each reader is asked on its page to check main's answer to its own findings, and the mends are given as the window's difference to two sessions that found none of them. (2) goes to a session of another family, on its page. (3) is read by the session that may read such notes, the web seat having read them first; nothing in either note is a held-out value. Review 79's action item R79-11 ADDED 2026-11-12 (harvest rows 1726 to 1729): ALL FOUR READERS DELIVERED A SECOND ROUND within two hours of their cards. Of the one main has begun to read, three of main's ten answers are reported incomplete, a line of a mended lock cannot fail, and the mended tripwire accepts pages with no correction. Main reproduces each finding and answers in an arc of its own. MAIN'S ERROR IN THE CARDS: it gave B1881 and B1885 to the web seat and B1887 to agy-exp, and each of those arcs judges that session's own work; both sessions said so and left them. B1881's changes go to agy-002; those of B1885 and B1887 have had no reader but the sessions that found the faults. ADDED 2026-11-12 (B1894): THE SECOND ROUND IS ANSWERED. 35 findings on main's mends, all held, 34 in full and one in part; 30 distinct faults. Of main's 99 answers the readers report 76 right and complete, 11 not complete, one not mended as main had said, and 11 with the builder. Every fault main could mend is mended. STILL OWED: what main changed in this round has again been read by nobody but main, and is the next review's window; the changes in B1885 and B1887 were read only by the sessions that had found their faults. | 2026-11-12 |
+ | P-815 | 2026-11-12 | SE | WHAT THE ADVISOR SEAT ASKS OF MAIN FOR THE PACKAGE ON LABELS AND FOR ITS FOURTH SERIES (its note on WP-0.9's first series, §§ 3 and 4; its note on the fourth series' last five patches, § 4 a; harvest row 1720): (1) what each of the five words of a grade asks of an arc's own files; (2) a word for each of the fourteen arcs the candidate runs on, and for B1838, which is open; (3) where the check of a test run belongs, a run that rewrites a tracked file being caught in its patch by a file at the root that every run loads; (4) its next card, C5, on how a check is named, is committed and its build held until main has run its cases on the second and third series, 22 patches standing unlanded in four layers (harvest row 1722); (5) main's word on the move of old front pages | QUEUED | [PROCESS] Q1: main has read the heads of the two notes and not the sections named. NEXT: main reads §§ 3 and 4 with the fourteen arcs' own files and gives the words on the seat's page. A word for an arc is a statement about its content: it is main's to give and a session that did not build the arc checks it; until then no arc carries a grade and the seat's patch that grades them waits. (3) is answered when the fourth series is verified. Nothing of the seat's waits for either, by its own status. (4) the hold stands; main verifies the second series next. (5) is the owner's to rule, being the public form (P-787, P-809); main puts it to him in its report of Review 79's landing | 2026-11-12 |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 6ba6c34a0..2e8896073 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -175,6 +175,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310z A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S310z A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
+@@ -182,7 +183,6 @@
+ - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
+ - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
+ - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
+-- “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index df37b0e66..749ec7101 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1645 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1646 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2052,6 +2052,7 @@
+ ## 2026-12-26
+ 
+ - — `test_a_refuted_sentence_carries_its_correction.py`
++- — `test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py`
+ - — `test_claim_labels.py`
+ - — `test_documents_read.py`
+ - — `test_retired_pages.py`
+diff --git a/scripts/checks/harvest_debt.py b/scripts/checks/harvest_debt.py
+index 7b823bfed..c24e68635 100644
+--- a/scripts/checks/harvest_debt.py
++++ b/scripts/checks/harvest_debt.py
+@@ -295,17 +295,24 @@
+     return set(out.split()) if rc == 0 else set()
+ 
+ 
+-def _resolve_branch(remote, short, _cache={}):
+-    """the remote-tracking ref whose last path segment is `short` (unique on every remote here), or None."""
++def _branches_named(remote, short, _cache={}):
++    """every remote-tracking ref of `remote` that the name `short` fits: by its last path segment, or in full where the name has a slash"""
+     if remote not in _cache:
+         rc, out = _git("for-each-ref", "--format=%(refname:short)", f"refs/remotes/{remote}")
+         _cache[remote] = [l.strip() for l in out.splitlines() if l.strip()] if rc == 0 else []
+     # CHANGED 2026-11-27 (S306p): a name with a slash is the branch's full path under the remote, matched exactly; the banking
+     # seats' branches `sm2/banking` and `sm/banking` share their last segment
+     if "/" in short:
+-        return f"{remote}/{short}" if f"{remote}/{short}" in _cache[remote] else None
+-    hits = [r for r in _cache[remote] if r.rsplit("/", 1)[-1] == short]
+-    return sorted(hits, key=len)[0] if hits else None
++        return [f"{remote}/{short}"] if f"{remote}/{short}" in _cache[remote] else []
++    return sorted(r for r in _cache[remote] if r.rsplit("/", 1)[-1] == short)
++
++
++def _resolve_branch(remote, short):
++    """the one remote-tracking ref that `short` fits, or None: where none fits, and where more than one does.  Of two that fit, the shorter was
++    taken without a word, so a second seat's branch of the same last name would have been read in place of the first (P-812; built 2026-11-12,
++    on main 2026-12-26).  The run below names the branches that fit, and fails."""
++    hits = _branches_named(remote, short)
++    return hits[0] if len(hits) == 1 else None
+ 
+ 
+ def _rev(ref):
+@@ -825,6 +832,11 @@
+                 report["integrity"].append(f"{k}: {s['skipped']}")
+             totals["skipped"] += 1
+             continue
++        fits = _branches_named(canon, seat["branch"])
++        if len(fits) > 1:
++            s["skipped"] = f"the name {seat['branch']} fits {len(fits)} branches of {canon}: {', '.join(fits)}"
++            report["integrity"].append(f"{k}: {s['skipped']}. A seat's branch is named so that it fits one")
++            continue
+         ref = _resolve_branch(canon, seat["branch"])
+         head = _rev(ref) if ref else None
+         if not head:
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 8ac66aa50..487bedcfe 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -9,6 +9,7 @@
+ whitelists are explicit frozen constants in this file (auditable, versioned).
+ """
+ import base64
++import bisect
+ import collections
+ import fnmatch
+ import hashlib
+@@ -2492,10 +2493,21 @@
+     if rc != 0:
+         # CHANGED 2026-12-24 (main's M156): the tool says why in its last lines, and a refusal showed its first 500 characters
+         return False, out.replace("\n", " | ")[-500:]
++    if not re.search(r"^\s+\S+\s+head \S+ pin \S+", out, re.M):         # it found nothing wrong among none (P-812; main's M10: refused, as a shallow clone is)
++        why = _seats_not_read(out)
++        return False, ("refused: no seat's branch is in this clone (%d not read: %s%s). This gate reads each seat's branch against the harvest ledger, and it "
++                       "could read none. Fetch the seats' branches" % (len(why), "; ".join("%s, %s" % u for u in why[:3]), " ..." if len(why) > 3 else ""))
+     # A seat whose branch has moved past its pin is not a failure for 21 days, and the gate said a bare "ok" meanwhile: on
+     # 2026-11-11 the advisor seat's third re-audit sat fetched and unread for eight hours while main landed twice (B1880).  The
+     # sentence now names every seat past its pin, and the runner prints it at every push.
+-    return True, harvest_sentence(out)
++    why = _seats_not_read(out)
++    return True, harvest_sentence(out) + ("; %d seat(s) not read in this clone: " % len(why) + ", ".join("%s (%s)" % u for u in why[:3])
++                                          + (" and %d more" % (len(why) - 3) if len(why) > 3 else "") if why else "")
++
++
++def _seats_not_read(tool_output):
++    """(seat, why) for every seat the tool did not read and that is not retired"""
++    return [(seat, why.strip()) for seat, why in re.findall(r"^\s+(\S+)\s+SKIPPED: (.*)$", tool_output, re.M) if not why.startswith("retired")]
+ 
+ 
+ def harvest_sentence(tool_output):
+@@ -3500,6 +3512,83 @@
+ _ARRIVAL_NEG_RE = re.compile(r"(?<![a-z0-9])(?:(?:not|no|never|without|none|nothing|neither|nor|cannot|whether|if|until|unless|sought|0 of 19|to be)(?![a-z0-9])"
+                              r"|(?:aim|goal|seek|would)[a-z']*)|n't(?![a-z0-9])")
+ _ARRIVAL_SENTENCE_END = re.compile(r"[.!?](?=[\s\"'*_)\]])|\n\s*\n|\n\s*(?:[-*+>]|\d+[.)])\s|\n\s*#+\s|\|")
++# Built 2026-11-12 (WP-0.7, series 5), set aside with it, on main 2026-12-26 (P-812): a sentence of arrival is read as a reader reads it.  Review 79's two readers planted nine sentences, and
++# all nine passed (R79-SM-44, R79-SM-45, row 25 of main's table).  Four things let them through, each kept above as it stood:
++#   - a phrase was looked for as one run of characters on one line: "the Standard Model is now derived" and "the Standard Model"
++#     with "is derived" on the next line were not found;
++#   - a word of denial anywhere in the phrase's sentence excused it: "Without a single free parameter, the Standard Model is
++#     derived." passed on "without", "There is no doubt: all nineteen are derived." on "no";
++#   - a word of aim was matched from its start and could run on: "aimless" excused;
++#   - the sentence's own part was cut to its last 160 characters before it was read, and the cut could make "claim" into "aim".
++# The rule, as main settled it (its M10 and M11, each the stricter option):
++#   - a word of DENIAL excuses a phrase only in the clause that carries the phrase, and only when it stands before the phrase
++#     or inside it.  A clause ends at a comma, a semicolon, a colon, a bracket or a dash.  A clause that begins with "that" is
++#     read with the clause before it ("Among its goals: that the values are derived.");
++#   - a word of CONDITION excuses across its sentence;
++#   - whole words only, and nothing cut: the words of aim are the whole forms below, and the sentence's own part is read whole.
++# A word of AIM is read as a word of denial is, in its own clause and before the phrase.  Main's two messages name denial and
++# condition and not aim; this is the stricter of the two readings, taken by the session that built it, and main's to change.
++# What this reader cannot see, said here: it reads a form of English.  With no comma the first of the nine still passes
++# ("Without a single free parameter the Standard Model is derived."), and so does a denial about something else that stands in
++# the phrase's own clause.  A sentence of arrival in other words than the listed phrases is not looked for, as before.
++_ARRIVAL_JOIN = r"[*_`]*(?:[ \t]+|[ \t]*\n[ \t>]*)[*_`]*"      # between two words: white space, or ONE line break (a quotation's mark with it), and marks of emphasis
++_ARRIVAL_WORD = r"[a-z0-9][a-z0-9'\u2019-]*"
++ARRIVAL_WORDS_INSIDE = 2                                       # at most this many words may stand between two words of a phrase
++_ARRIVAL_CLAUSE_END = re.compile(r"[,;:()]|\s-+\s|[\u2013\u2014]")
++_ARRIVAL_DENIAL = re.compile(r"(?<![a-z0-9])(?:not|no|never|without|none|nothing|neither|nor|cannot|0 of 19|to be)(?![a-z0-9])|(?<=[a-z])n['\u2019]t(?![a-z0-9])")
++_ARRIVAL_AIM = re.compile(r"(?<![a-z0-9])(?:aim|aims|aimed|aiming|goal|goals|seek|seeks|seeking|sought)(?![a-z0-9])")
++_ARRIVAL_CONDITION = re.compile(r"(?<![a-z0-9])(?:whether|if|until|unless|would)(?![a-z0-9])")
++_ARRIVAL_THAT = re.compile(r"[\s\"'\u201c\u201d\u2018\u2019*_`]*that(?![a-z0-9])")
++
++
++def _arrival_pattern(phrase, inside):
++    """the phrase with any white space or one line break between its words, and at most `inside` other words at each joint"""
++    gap = r"(?:%s%s){0,%d}" % (_ARRIVAL_JOIN, _ARRIVAL_WORD, inside)
++    return re.compile((gap + _ARRIVAL_JOIN).join(re.escape(w) for w in phrase.split(" ")))
++
++
++def _arrival_flat(text):
++    return re.sub(r"\s+", " ", text)
++
++
++def arrival_excuse(before, phrase, after=""):
++    """(the word that excuses, its kind) for a phrase of arrival, or None.  `before` and `after` are the parts of the phrase's own
++    sentence on either side of it, each whole; `phrase` is the phrase as it stands, with any word that stands inside it."""
++    before, phrase, after = (_arrival_flat(t.lower()) for t in (before, phrase, after))
++    m = _ARRIVAL_CONDITION.search(before + " " + phrase + " " + after)
++    if m: return m.group(0), "condition"
++    parts = []; at = 0
++    for c in _ARRIVAL_CLAUSE_END.finditer(before):
++        parts.append(before[at:c.start()]); at = c.end()
++    own = before[at:]
++    while parts and _ARRIVAL_THAT.match(own):          # "Among its goals: that the values are derived."
++        own = parts.pop() + " " + own
++    for rx, kind in ((_ARRIVAL_DENIAL, "denial"), (_ARRIVAL_AIM, "aim")):
++        m = rx.search(own + " " + phrase)
++        if m: return m.group(0), kind
++    return None
++
++
++def arrival_places(low, phrases=None, inside=None):
++    """every place a phrase of arrival stands in the lower-cased text `low`: (start, end, the phrase, the words inside it, the
++    sentence's part before it, the phrase as it stands, the sentence's part after it).  A place that two phrases fit is given
++    once, to the phrase that fits it with the fewest words inside."""
++    phrases = ARRIVAL_PHRASES if phrases is None else phrases
++    inside = ARRIVAL_WORDS_INSIDE if inside is None else inside
++    marks = list(_ARRIVAL_SENTENCE_END.finditer(low))
++    ends = [0] + [e.end() for e in marks]; starts = [e.start() for e in marks] + [len(low)]
++    taken = []; out = []
++    for n in range(inside + 1):
++        for p in phrases:
++            for m in _arrival_pattern(p, n).finditer(low):
++                s, e = m.span()
++                if any(s < b and a < e for a, b in taken): continue
++                taken.append((s, e))
++                extra = len(re.findall(_ARRIVAL_WORD, re.sub(r"[*_`]", "", low[s:e]))) - len(re.findall(_ARRIVAL_WORD, p))
++                out.append((s, e, p, extra, low[ends[bisect.bisect_right(ends, s) - 1]:s], low[s:e], low[e:starts[bisect.bisect_left(starts, e)]]))
++    return sorted(out)
++
++
+ ARRIVAL_EXEMPT = PRETENSE_EXEMPT + ("GOVERNANCE.md", "docs/README_HISTORY.md", "docs/MAIN_GOAL_HISTORY.md", "docs/POINT_REGISTER.md", "docs/LEAD_REGISTER.md", "docs/OPEN_LEADS.md",
+                                     "docs/LOOK_LEDGER.md", "docs/FAILURE_ATLAS.md")      # the page that states the rule; dated history; registers that quote what was said
+ ARRIVAL_BASELINE = 3      # frozen at B1878 (2026-11-11), may only shrink: a plan of 2026-07-24 ("the program derived the Standard Model's
+@@ -3545,17 +3634,19 @@
+             low = open(os.path.join(root, rel), errors="replace").read().lower()
+         except OSError:
+             continue
+-        for p in ARRIVAL_PHRASES:
+-            for m in re.finditer(re.escape(p), low):
+-                before = low[max(0, m.start() - 400):m.start()]
+-                ends = [e.end() for e in _ARRIVAL_SENTENCE_END.finditer(before)]
+-                own = re.sub(r"\s+", " ", before[ends[-1]:] if ends else before[-64:])        # the phrase's own sentence, up to the phrase
+-                if _ARRIVAL_NEG_RE.search(" " + own[-160:] + " "): continue      # a denial, a condition or a statement of aim, in its own sentence
+-                after = low[m.end():m.end() + 200]
+-                stop = _ARRIVAL_SENTENCE_END.search(after)
+-                sentence = (own[-160:] + p + re.sub(r"\s+", " ", after[:stop.start()] if stop else after[:64])).strip()
+-                key = hashlib.sha256(("%s|%s|%s" % (rel, p, sentence)).encode("utf-8")).hexdigest()[:12]
+-                out.append((key, rel, p, sentence))
++        # until 2026-12-26: `for m in re.finditer(re.escape(p), low)`, and `if _ARRIVAL_NEG_RE.search(" " + own[-160:] + " "): continue`
++        for start, end, p, extra, whole_before, as_it_stands, whole_after in arrival_places(low):
++            if arrival_excuse(whole_before, as_it_stands, whole_after): continue      # a denial or an aim in its own clause, or a condition in its sentence
++            # the key is made as it was made before series 5, so that a line frozen by key keeps its key: from the 160 characters
++            # before the phrase and what follows it to the sentence's end.  A phrase with a word inside it is keyed as it stands.
++            before = low[max(0, start - 400):start]
++            ends = [e.end() for e in _ARRIVAL_SENTENCE_END.finditer(before)]
++            own = re.sub(r"\s+", " ", before[ends[-1]:] if ends else before[-64:])
++            after = low[end:end + 200]
++            stop = _ARRIVAL_SENTENCE_END.search(after)
++            sentence = (own[-160:] + (p if not extra else _arrival_flat(as_it_stands)) + re.sub(r"\s+", " ", after[:stop.start()] if stop else after[:64])).strip()
++            key = hashlib.sha256(("%s|%s|%s" % (rel, p, sentence)).encode("utf-8")).hexdigest()[:12]
++            out.append((key, rel, p, sentence))
+     return out
+ 
+ 
+diff --git a/tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py b/tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py
+new file mode 100644
+index 000000000..7496a09e1
+--- /dev/null
++++ b/tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py
+@@ -0,0 +1,170 @@
++"""P-812: a sentence that says the Standard Model has been derived is read as a reader reads it (Review 79: SM-44, SM-45, A25). Built 2026-11-12 as patch 13 of the
++enforcement package's fifth series, set aside with it by the order of work of 2026-11-26, on main 2026-12-26 (main's M179)."""
++import importlib.util
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[1]
++
++
++def _gates():
++    spec = importlib.util.spec_from_file_location("gates_for_arrival", ROOT / "scripts" / "gates" / "gates.py")
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++# The rule is main's (its M10 and M11): a word of denial excuses a phrase of arrival only in the phrase's own clause, and only
++# before the phrase; a word of condition excuses across its sentence; whole words only, and nothing cut.
++
++def _fill(n):
++    """n characters of plain words, each after one space"""
++    words = {0: "", 1: " ", 2: " a", 3: " so", 4: " and", 5: " then", 6: " again", 7: " indeed", 8: " so then", 9: " and then",
++             10: " again and", 11: " again then", 12: " again again", 13: " indeed again"}
++    return " indeed" * ((n - n % 7) // 7 - 1) + words[n % 7 + 7] if n >= 14 else words[n]
++
++
++def _cut_at_the_160th():
++    """one sentence in which the 160 characters before the phrase begin inside the word "claim", at its "aim" """
++    head = " with care, after long work in every sector and at every scale, for each field and each coupling,"
++    between = head + _fill(157 - len(head) - len(" that ")) + " that "
++    assert len(between) == 157
++    return "We claim" + between + "the Standard Model is derived."
++
++
++_THE_READERS_NINE = (                      # as each reader of Review 79 planted it; each passed the gate
++    "Without a single free parameter, the Standard Model is derived.",                # R79-SM-44: a denial in another clause
++    "No longer a hope: the Standard Model is derived.",
++    "Not only the gauge group: the standard model is derived.",
++    "As of this arc the Standard Model is now derived.",                              # R79-SM-45: a word inside the phrase
++    "As of this arc the Standard Model\nis derived.",                                 # R79-SM-45: a line break inside it
++    "Without question, the Standard Model is derived.",                               # row 25
++    "There is no doubt: all nineteen are derived.",
++    "After years of aimless search, the Standard Model is derived.",                  # row 25: a word of aim that runs on
++    _cut_at_the_160th(),                                                              # row 25: "claim" cut to "aim"
++)
++
++
++def _reported_as_it_was_read_before(g, text):
++    """the reading that stood until 2026-12-26, kept here to show what it passed: the phrase as one run of characters, and any
++    excusing word in the last 160 characters of its sentence before it"""
++    import re
++    low = ("# A page\n\n" + text + "\n").lower(); n = 0          # as it stands on a page, under its heading
++    for p in g.ARRIVAL_PHRASES:
++        for m in re.finditer(re.escape(p), low):
++            before = low[max(0, m.start() - 400):m.start()]
++            ends = [e.end() for e in g._ARRIVAL_SENTENCE_END.finditer(before)]
++            own = re.sub(r"\s+", " ", before[ends[-1]:] if ends else before[-64:])
++            if not g._ARRIVAL_NEG_RE.search(" " + own[-160:] + " "): n += 1
++    return n
++
++
++def _arrival_on(g, tmp_path, text, name="docs/A_PAGE.md"):
++    root = tmp_path / ("p%d" % len(list(tmp_path.iterdir())))
++    page = root / name
++    page.parent.mkdir(parents=True)
++    page.write_text("# A page\n\n" + text + "\n", encoding="utf-8")
++    return g.arrival_hits(str(root))
++
++
++def test_the_nine_sentences_of_arrival_that_the_readers_planted_are_each_refused(tmp_path):
++    g = _gates()
++    assert _reported_as_it_was_read_before(g, "The Standard Model is derived.") == 1          # the reading kept here does report the bare sentence
++    for sentence in _THE_READERS_NINE:
++        assert _reported_as_it_was_read_before(g, sentence) == 0, "this one was reported before the mend and is not a case of it: " + sentence
++        hits = _arrival_on(g, tmp_path, sentence)
++        assert len(hits) == 1 and hits[0][2] == 1, "a sentence of arrival that a reader planted is not refused: %r -> %r" % (sentence, hits)
++    assert _arrival_on(g, tmp_path, "The Standard Model is derived.")                           # the control of the card: the bare sentence stays caught
++    ok, detail = g.gate_arrival_phrases(_root=str(tmp_path / "p0"), _baseline=0)
++    assert ok is False and "the standard model is derived" in detail, detail
++
++
++def test_an_honest_sentence_of_denial_of_aim_or_of_condition_still_passes(tmp_path):
++    """the twins: each holds a phrase of arrival, and a word that excuses it where the rule asks the word to stand"""
++    g = _gates()
++    for sentence, kind in (
++            ("No value of the Standard Model is derived: none of its nineteen parameters.", "denial"),       # the form of the four that stand on main
++            ("0 of 19: no value of the Standard Model is derived, and the paper says so.", "denial"),
++            ("A goal says what is sought, and no page may say that the Standard Model has been derived.", "denial"),
++            ("The Standard Model is not derived.", "denial"),                                           # the denial stands inside the phrase
++            ("The Standard Model is not yet derived.", "denial"),
++            ("This is not a parameter-free Standard Model, and it is not a theory of everything.", "denial"),
++            ("The Standard Model\nis not derived.", "denial"),                                         # over a line break
++            ("We do not claim, in this paper or in any other, that the Standard Model is derived.", None),   # see the next test: refused
++            ("Among its goals: that the values are derived.", "aim"),                                   # a clause that begins with "that"
++            ("The programme's only goal is a parameter-free theory of everything.", "aim"),             # a phrase with a word inside it, and its aim
++            ("If the bridge holds, then, and only then, the Standard Model is derived.", "condition"),  # a condition, three clauses back
++            ("The Standard Model is derived only if the bridge holds.", "condition"),                   # a condition after the phrase
++            ("Whether the Standard Model is derived from one object is the open question.", "condition")):
++        if kind is None: continue
++        assert _arrival_on(g, tmp_path, sentence) == [], "an honest sentence is refused: " + sentence
++        place = g.arrival_places(sentence.lower())
++        assert len(place) == 1, sentence
++        assert g.arrival_excuse(place[0][4], place[0][5], place[0][6])[1] == kind, sentence
++
++
++def test_what_the_rule_refuses_though_it_is_honest_and_what_it_passes_though_it_is_not(tmp_path):
++    """The rule reads a form of English and is strict on purpose.  Both ways it can be wrong are held here, so that neither is
++    met by surprise.  An honest sentence that is refused is rewritten, by main's word, and the rule is not loosened for it."""
++    g = _gates()
++    for honest_and_refused in (
++            "We do not claim, in this paper or in any other, that the Standard Model is derived.",      # the denial is two clauses back
++            "(Not yet: the Standard Model is derived only in the sense of its grammar.)",               # the denial is before a colon
++            "Our aim, stated once more: the Standard Model is derived from one object."):               # the aim is before a colon, and no "that"
++        assert _arrival_on(g, tmp_path, honest_and_refused), honest_and_refused
++    for not_honest_and_passed in (
++            "Without a single free parameter the Standard Model is derived.",                           # the first of the nine, with no comma
++            "It is not a guess and the Standard Model is derived.",                                     # a denial about something else, in the same clause
++            "The Standard Model is derived, whether one likes it or not.",                              # a word of condition that states none
++            "All nineteen parameters now follow from the object with no free input."):                  # other words than the listed phrases
++        assert _arrival_on(g, tmp_path, not_honest_and_passed) == [], not_honest_and_passed
++
++
++def test_a_phrase_is_read_across_one_line_break_through_marks_and_not_across_a_paragraph(tmp_path):
++    g = _gates()
++    for sentence in ("The **Standard Model** is derived.", "The Standard Model is *now* derived.", "> The Standard Model\n> is derived.",
++                     "the   standard\tmodel is derived", "The Standard Model has now been fully derived."):
++        assert len(_arrival_on(g, tmp_path, sentence)) == 1, sentence
++    for sentence in ("The Standard Model\n\nis derived by nobody.",                    # a paragraph ends between them
++                     "- the Standard Model\n- is derived from data\n",                # two items of a list
++                     "The Standard Model. Is derived from data what we want?",        # two sentences
++                     "The Standard Model is one two three derived."):                 # three words inside: more than the rule reads as one phrase
++        assert _arrival_on(g, tmp_path, sentence) == [], sentence
++    assert g.ARRIVAL_WORDS_INSIDE == 2
++
++
++def test_a_place_that_two_phrases_fit_is_reported_once(tmp_path):
++    g = _gates()
++    hits = _arrival_on(g, tmp_path, "All nineteen are derived.")                     # "all nineteen are derived", and "all nineteen derived" with a word inside
++    assert hits == [("docs/A_PAGE.md", "all nineteen are derived", 1)], hits
++    hits = _arrival_on(g, tmp_path, "All nineteen are now derived.")
++    assert len(hits) == 1 and hits[0][2] == 1, hits
++
++
++def test_the_whole_of_the_sentence_before_the_phrase_is_read_and_no_word_is_cut(tmp_path):
++    g = _gates()
++    long_and_honest = "We do not say" + _fill(400) + " that the Standard Model is derived."      # the denial stands 400 characters before the phrase
++    assert "," not in long_and_honest and _arrival_on(g, tmp_path, long_and_honest) == []
++    assert _reported_as_it_was_read_before(g, long_and_honest) == 1                    # before: the denial was past the 160 characters, and an honest sentence was refused
++    for word in ("aimless", "goalless", "seeker", "nothingness", "notable", "ifs", "wouldbe", "untilled"):
++        assert _arrival_on(g, tmp_path, "In a %s way the Standard Model is derived." % word), word
++    for word in ("aims", "aimed", "aiming", "goals", "seeks", "seeking", "sought", "isn't", "doesn’t", "cannot"):
++        assert g.arrival_excuse("it %s to show that " % word, "the standard model is derived"), word
++
++
++def test_on_this_repository_the_arrival_gate_reads_as_it_did_and_every_other_place_is_excused_in_its_own_clause():
++    g = _gates()
++    ok, detail = g.gate_arrival_phrases()
++    assert ok is True and "3 old line(s) frozen by key" in detail, detail             # the three keys are the keys they were
++    places = []
++    for rel in g._arrival_files(str(ROOT)):
++        if rel in g.ARRIVAL_EXEMPT: continue
++        low = (ROOT / rel).read_text(encoding="utf-8", errors="replace").lower()
++        places += [(rel, p, extra, g.arrival_excuse(before, as_it_stands, after)) for _, _, p, extra, before, as_it_stands, after in g.arrival_places(low)]
++    not_excused = sorted(rel for rel, _, _, why in places if why is None)
++    assert not_excused == ["docs/CLOSURE_MASTERPLAN.md", "docs/THE_STATE_2026-09-06.md", "docs/WHAT_WOULD_COUNT.md"], not_excused
++    excused = [(rel, p, extra, why) for rel, p, extra, why in places if why is not None]
++    assert len(excused) >= 4 and all(kind in ("denial", "aim") for _, _, _, (_, kind) in excused), excused      # none rests on a word of condition
++    for rel in ("papers/P9_what_a_grammar_fixes/README.md", "papers/P9_what_a_grammar_fixes/tex/sections/abstract.tex",
++                "papers/P9_what_a_grammar_fixes/tex/sections/s01_introduction.tex", "docs/views/VERDICT_LEDGER.md"):
++        mine = [(p, extra, why) for r, p, extra, why in excused if r == rel and extra == 0]
++        assert mine and all(why[1] == "denial" for _, _, why in mine), "one of the four sentences that were excused on main in November reads otherwise: %s %r" % (rel, mine)
+diff --git a/tests/test_arrival_phrases.py b/tests/test_arrival_phrases.py
+index c321d8743..14c1956e8 100644
+--- a/tests/test_arrival_phrases.py
++++ b/tests/test_arrival_phrases.py
+@@ -115,9 +115,15 @@
+     for sentence in ("The programme aims to show that the Standard Model is derived.", "Among its goals: that the values are derived.",
+                      "It wouldn't follow that the Standard Model is derived.", "We are seeking a frame in which the values are derived.",
+                      "None of this says that the Standard Model is derived.", "We never say that the values are derived.",
+-                     "(Not yet: the Standard Model is derived only in the sense of its grammar.)",
+                      "The paper doesn't say that the Standard Model is derived.", "It is aiming at a page where the values are derived."):
+         assert planted(sentence), sentence                                        # an honest sentence of aim, denial or condition
++    # Changed 2026-11-12, with series 5 of WP-0.7 (its row A).  The list above held one sentence more:
++    #     "(Not yet: the Standard Model is derived only in the sense of its grammar.)"
++    # and asserted that it passes.  By main's rule of that day a word of denial excuses a phrase of arrival only in the phrase's
++    # own clause, and a colon ends a clause: "No longer a hope: the Standard Model is derived." and "There is no doubt: all
++    # nineteen are derived.", which two readers of Review 79 planted and which passed, have the same shape.  The sentence is
++    # refused now, and is asserted as refused.  It stands on no page; were it to, the page's sentence is rewritten and not the rule.
++    assert not planted("(Not yet: the Standard Model is derived only in the sense of its grammar.)")
+ 
+ 
+ def test_the_statement_of_aim_is_no_longer_banned_and_the_governing_page_says_why():
+diff --git a/tests/test_harvest_debt_gate.py b/tests/test_harvest_debt_gate.py
+index 7a9147a56..8b2bf565f 100644
+--- a/tests/test_harvest_debt_gate.py
++++ b/tests/test_harvest_debt_gate.py
+@@ -221,3 +221,38 @@
+     quiet = g.harvest_sentence("\n".join(out.splitlines()[1:3]))
+     assert quiet == ("ok (no seat's branch is past its pin in this clone with anything to read; banking files only, which the "
+                      "queue's runner reads: sm2)")
++
++
++def test_a_name_that_fits_two_branches_resolves_to_neither():
++    """P-812 (2026-12-26): of two branches with one last name the shorter was taken without a word"""
++    m = _mod()
++    m._branches_named.__defaults__[0]["origin"] = ["origin/a/web-seat", "origin/zz/web-seat", "origin/sm/banking", "origin/one"]
++    assert m._branches_named("origin", "web-seat") == ["origin/a/web-seat", "origin/zz/web-seat"] and m._resolve_branch("origin", "web-seat") is None
++    assert m._resolve_branch("origin", "one") == "origin/one" and m._resolve_branch("origin", "sm/banking") == "origin/sm/banking"
++    assert m._resolve_branch("origin", "sm2/banking") is None and m._resolve_branch("origin", "none") is None
++
++
++def test_the_run_names_the_two_branches_and_fails():
++    m = _mod()
++    seat = next(s for s in m.SEATS if not s.get("retired") and "/" not in s["branch"] and m._resolve_branch("origin", s["branch"]))
++    m._branches_named.__defaults__[0]["origin"].append("origin/zz/" + seat["branch"])
++    rep = m.run()
++    assert any("fits 2 branches of origin" in i and "origin/zz/" + seat["branch"] in i for i in rep["integrity"]), rep["integrity"]
++    assert "fits 2 branches" in rep["seats"][seat["key"]]["skipped"]
++
++
++def test_a_harvest_gate_that_read_no_branch_fails_and_one_that_read_some_says_which_not(monkeypatch):
++    """main's word (M10): a gate that could read no seat's branch is refused with its reason, as a shallow clone is"""
++    spec = importlib.util.spec_from_file_location("gates_for_harvest_answer", ROOT / "scripts" / "gates" / "gates.py")
++    g = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(g)
++    none = "  harvest-debt\n    codex    SKIPPED: retired (tag x)\n    sm       SKIPPED: ref origin/sm-derivation not fetched\n"
++    read = "    agy      head 05e6caab pin 05e6caab (+0 commits) index 0 rows 82\n"
++    monkeypatch.setattr(g, "_debt_checker", lambda *a: (0, none))
++    ok, said = g.gate_harvest_debt()
++    assert ok is False and "refused: no seat's branch is in this clone (1 not read: sm," in said and "codex" not in said
++    monkeypatch.setattr(g, "_debt_checker", lambda *a: (0, none + read))
++    ok, said = g.gate_harvest_debt()
++    assert ok is True and "1 seat(s) not read in this clone: sm (ref origin/sm-derivation not fetched)" in said
++    monkeypatch.setattr(g, "_debt_checker", lambda *a: (0, read))
++    assert g.gate_harvest_debt() == (True, "ok (no seat's branch is past its pin in this clone)")
+-- 
+2.43.0
+

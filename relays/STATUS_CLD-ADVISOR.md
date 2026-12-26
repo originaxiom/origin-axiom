@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M184
-state: nine patches are fitted onto 45df94c1e (the seven of M183, GENESIS 1.71 as B2100, and one for R101-1 to R101-9 with a test for each) and their list is running; nothing is sent before it ends
-on: the list of the nine. R101-6, asked by M184: no open lead comes from a review from 80 on, so that none would be old by the wider pattern; it is not widened until main says so
+state: EIGHT PATCHES on 45df94c1e in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_ON_REVIEW_101, GENESIS 1.71 (B2100) among them; their list has ended, 67 gates green, and no red test names one of them
+on: the ninth, for R101-1 to R101-9: two of its neighbours' tests are red; mended and through the list again before it comes
 needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
-next push: the nine, when their list has ended
+next push: the ninth
 
 # cld-advisor — status
 

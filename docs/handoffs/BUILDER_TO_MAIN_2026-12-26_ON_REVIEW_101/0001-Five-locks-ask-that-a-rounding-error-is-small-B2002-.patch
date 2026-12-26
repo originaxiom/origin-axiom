@@ -1,0 +1,298 @@
+From 3af6e4c6ed371e11f2c80ca38f189f00729f1569 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 05:57:29 +0000
+Subject: [PATCH 1/8] Five locks ask that a rounding error is small; B2002's
+ says when gp is missing (main's M179)
+
+---
+ CHANGELOG.md                                  |  6 ++++
+ PROGRESS_LOG.md                               |  6 ++++
+ docs/views/CONTEXT_RECOVERY.md                |  4 +--
+ docs/views/THE_SPINE.md                       |  3 +-
+ .../verification/test_b1999_agy_c59.py        |  5 +++-
+ .../verification/test_b2002_halving.py        |  3 ++
+ .../verification/test_b2004_mechanism.py      |  5 +++-
+ .../verification/test_b2008_mirror.py         |  5 +++-
+ .../verification/test_b2014_seats_rungs.py    |  5 +++-
+ scripts/checks/same_run.py                    | 28 +++++++++++++++++++
+ tests/test_b940_the_pairing_source.py         |  5 +++-
+ tests/test_same_run.py                        | 25 +++++++++++++++++
+ 12 files changed, 92 insertions(+), 8 deletions(-)
+ create mode 100644 scripts/checks/same_run.py
+ create mode 100644 tests/test_same_run.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 75320c5ce..342a54a9d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,11 @@
+ # Changelog
+ 
++## S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
++
++- Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.
++  They compare through `scripts/checks/same_run.py` now: word for word, but two decimal numbers are the same if both are under 1e-9 or agree to 1e-9 of their size. Integers, words and the number of lines have to be the same.
++- **The sixth is not of that kind:** B2002's run calls PARI's `gp` at a fixed path and stops where it is not installed. Its lock says so and is skipped there; where `gp` is, it runs as before.
++
+ ## S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)
+ 
+ - **P-940 is answered: nothing** (the SM seat, M119, row 2337), for any number of families, with the sign on the records and without. A hostile reading is asked of sm2 (M54).
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index fd1a64b9d..c71c8179c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23111,3 +23111,9 @@
+ And they told us what the first stranger will say. *You gave matter a direction in a space with three directions. So it comes in threes. What did you expect?* It is a good sentence. We have put it on the page, under what is weak.
+ 
+ 0 of 19.
++
++## 2026-12-26 — The last digit of nothing (S310z)
++
++**What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
++
++**What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index c61f368ed..7cf42a434 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -175,6 +175,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
+ - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
+ - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
+@@ -182,7 +183,6 @@
+ - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
+ - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
+ - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
+-- “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+@@ -192,7 +192,7 @@
+ 
+ | check | count | first items |
+ |---|---|---|
+-| arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
++| arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 42 | B1840_the_principled_ends, B1842_the_closure_instruments, B2100_the_foundation_at_version_1_71, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program |
+ | verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 168 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
+ | register rows not in the 7-cell form | 0 | — |
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index f96d8db86..df37b0e66 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1644 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1645 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2055,6 +2055,7 @@
+ - — `test_claim_labels.py`
+ - — `test_documents_read.py`
+ - — `test_retired_pages.py`
++- — `test_same_run.py`
+ - — `test_seals_of_today.py`
+ - — `test_spent_stamps.py`
+ - — `test_the_review_block_has_no_switch.py`
+diff --git a/frontier/B1999_agys_c59_package_checked_on_main_the_21x21_is_the_product_rule/verification/test_b1999_agy_c59.py b/frontier/B1999_agys_c59_package_checked_on_main_the_21x21_is_the_product_rule/verification/test_b1999_agy_c59.py
+index ea122a089..ed7cebcd8 100644
+--- a/frontier/B1999_agys_c59_package_checked_on_main_the_21x21_is_the_product_rule/verification/test_b1999_agy_c59.py
++++ b/frontier/B1999_agys_c59_package_checked_on_main_the_21x21_is_the_product_rule/verification/test_b1999_agy_c59.py
+@@ -1,12 +1,15 @@
+ """B1999's lock: the identity reruns; the seat's copies keep their hashes; the committed check run holds the page's facts.
+ check_c59.py itself takes minutes and is not rerun here; its committed output is read, and each check fails if a fact moves."""
+ import hashlib, pathlib, re, subprocess, sys
++
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "checks"))
++from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
+ HERE = pathlib.Path(__file__).resolve().parent
+ 
+ 
+ def test_identity_reruns():
+     out = subprocess.run([sys.executable, "-I", "-B", str(HERE / "schur_identity.py")], capture_output=True, text=True, timeout=900).stdout
+-    assert out == (HERE / "schur_identity_run.txt").read_text()
++    assert differences(out, (HERE / "schur_identity_run.txt").read_text()) == []
+     devs = [float(x) for x in re.findall(r"(?:deviation|difference) ([\d.e-]+)", out)]
+     assert len(devs) == 2 and all(d < 1e-30 for d in devs)
+ 
+diff --git a/frontier/B2002_listening_17_the_halving_at_the_wholes_prime_exactly/verification/test_b2002_halving.py b/frontier/B2002_listening_17_the_halving_at_the_wholes_prime_exactly/verification/test_b2002_halving.py
+index 789556684..175cb485b 100644
+--- a/frontier/B2002_listening_17_the_halving_at_the_wholes_prime_exactly/verification/test_b2002_halving.py
++++ b/frontier/B2002_listening_17_the_halving_at_the_wholes_prime_exactly/verification/test_b2002_halving.py
+@@ -1,5 +1,7 @@
+ """B2002's lock: both runs rerun exactly (FLINT; about 25 s each) and hold the identity and the pairing facts."""
+ import pathlib, subprocess, sys
++
++import pytest
+ HERE = pathlib.Path(__file__).resolve().parent
+ 
+ 
+@@ -10,6 +12,7 @@
+     assert "mod 27: neutral degree 26, charged-sector degree 23" in out and "mod 81: neutral degree 218, charged-sector degree 215" in out
+ 
+ 
++@pytest.mark.skipif(not pathlib.Path("/usr/local/bin/gp").is_file(), reason="the run calls PARI's gp at /usr/local/bin/gp, which is not on this machine")
+ def test_halving_reruns():
+     out = subprocess.run([sys.executable, "-B", str(HERE / "halving.py")], capture_output=True, text=True, timeout=1800).stdout
+     strip = lambda s: [l.split("  [")[0] for l in s.splitlines()]
+diff --git a/frontier/B2004_listening_19_the_mechanism_of_the_halving_the_modular_group_and_its_order_six_character/verification/test_b2004_mechanism.py b/frontier/B2004_listening_19_the_mechanism_of_the_halving_the_modular_group_and_its_order_six_character/verification/test_b2004_mechanism.py
+index d1b2f4819..9ed43dfd3 100644
+--- a/frontier/B2004_listening_19_the_mechanism_of_the_halving_the_modular_group_and_its_order_six_character/verification/test_b2004_mechanism.py
++++ b/frontier/B2004_listening_19_the_mechanism_of_the_halving_the_modular_group_and_its_order_six_character/verification/test_b2004_mechanism.py
+@@ -1,11 +1,14 @@
+ """B2004's lock: the mechanism run and the two post hoc checks rerun and hold the page's facts."""
+ import pathlib, subprocess, sys
++
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "checks"))
++from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
+ HERE = pathlib.Path(__file__).resolve().parent
+ 
+ 
+ def _rerun(name):
+     out = subprocess.run([sys.executable, "-B", str(HERE / (name + ".py"))], capture_output=True, text=True, timeout=3000).stdout
+-    assert out == (HERE / (name + "_run.txt")).read_text()
++    assert differences(out, (HERE / (name + "_run.txt")).read_text()) == []
+     return out
+ 
+ 
+diff --git a/frontier/B2008_listening_23_the_charged_pair_is_locked_by_the_wholes_mirror/verification/test_b2008_mirror.py b/frontier/B2008_listening_23_the_charged_pair_is_locked_by_the_wholes_mirror/verification/test_b2008_mirror.py
+index e194da387..d7ac97817 100644
+--- a/frontier/B2008_listening_23_the_charged_pair_is_locked_by_the_wholes_mirror/verification/test_b2008_mirror.py
++++ b/frontier/B2008_listening_23_the_charged_pair_is_locked_by_the_wholes_mirror/verification/test_b2008_mirror.py
+@@ -1,12 +1,15 @@
+ """B2008's lock: the mirror run reruns exactly (it rewrites mirror_perms.json, removed after); the committed GAP run holds P3."""
+ import pathlib, subprocess, sys
++
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "checks"))
++from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
+ HERE = pathlib.Path(__file__).resolve().parent
+ 
+ 
+ def test_mirror_reruns():
+     out = subprocess.run([sys.executable, "-B", str(HERE / "mirror.py")], capture_output=True, text=True, timeout=1800).stdout
+     (HERE / "mirror_perms.json").unlink(missing_ok=True)
+-    assert out == (HERE / "mirror_run.txt").read_text()
++    assert differences(out, (HERE / "mirror_run.txt").read_text()) == []
+     assert "tau C tau = C^-1: True; tau sigma tau = sigma: True" in out and "all among the six: True" in out
+     assert out.count("tau preserves the orbit: True; [P_tau, W] = 0.0") == 5
+ 
+diff --git a/frontier/B2014_listening_28_the_seats_claims_for_every_rung_checked_on_main/verification/test_b2014_seats_rungs.py b/frontier/B2014_listening_28_the_seats_claims_for_every_rung_checked_on_main/verification/test_b2014_seats_rungs.py
+index c54ba0acd..ac8d6e137 100644
+--- a/frontier/B2014_listening_28_the_seats_claims_for_every_rung_checked_on_main/verification/test_b2014_seats_rungs.py
++++ b/frontier/B2014_listening_28_the_seats_claims_for_every_rung_checked_on_main/verification/test_b2014_seats_rungs.py
+@@ -3,6 +3,9 @@
+ check fails if a commutator gains an entry, a sector law moves, the sister census or the halving on (3,3,15) changes, an
+ exceptional value moves off 6, -6, 0, or a fixed-point mismatch appears."""
+ import pathlib, re, subprocess, sys
++
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "checks"))
++from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
+ HERE = pathlib.Path(__file__).resolve().parent
+ strip = lambda t: [re.sub(r"\s+\[\d+ s\]$", "", l) for l in t.splitlines()]
+ 
+@@ -11,7 +14,7 @@
+     src = (HERE / "walks.py").read_text().split("# S5")[0]
+     out = subprocess.run([sys.executable, "-B", "-c", src.replace("__file__", repr(str(HERE / "walks.py")))], capture_output=True, text=True, timeout=600).stdout
+     got = strip(out); want = strip((HERE / "walks_run.txt").read_text())[:len(got)]
+-    assert got == want and len(got) == 20, (len(got), got[:3])
++    assert differences("\n".join(got), "\n".join(want)) == [] and len(got) == len(want) == 20, (len(got), got[:3])
+     assert sum("[W+, W-] has 0 non-zero entries; C W+ C^-1 - W+ has 0; W+ + W- equals the six-move sum: True; W- = W+ transposed: True" in l for l in got) == 4
+     s2 = [l for l in got if l.startswith("S2")]
+     for l in s2:
+diff --git a/scripts/checks/same_run.py b/scripts/checks/same_run.py
+new file mode 100644
+index 000000000..ff6ce7f3b
+--- /dev/null
++++ b/scripts/checks/same_run.py
+@@ -0,0 +1,28 @@
++"""Is a run made again the run that is kept? Word for word, but for what a machine is free to print otherwise: a rounding error, and the last digits of a
++decimal number. Two numbers written with a point or an exponent are the same here if both are smaller than `tiny`, or if they agree to `rel` of their size;
++integers, words and the number of lines have to be the same. (2026-12-26, main's M179: six locks compared a printed 4.12e-41 with a kept 3.11e-41, and were red
++on every machine but the one where the run was kept.)
++
++    from same_run import differences;  assert differences(out, kept) == []
++"""
++import re
++
++NUMBER = re.compile(r"(?<![\w.])[-+]?(?:\d+\.\d*(?:[eE][-+]?\d+)?|\.\d+(?:[eE][-+]?\d+)?|\d+[eE][-+]?\d+)(?![\w.])")
++
++
++def _same_number(a, b, tiny, rel):
++    x, y = float(a), float(b)
++    return (abs(x) < tiny and abs(y) < tiny) or abs(x - y) <= rel * max(abs(x), abs(y))
++
++
++def differences(out, kept, tiny=1e-9, rel=1e-9):
++    """[(line number, the line made again, the line kept)] where the two runs differ by more than a machine may; [] if they are the same run"""
++    a, b, bad = out.splitlines(), kept.splitlines(), []
++    for i in range(max(len(a), len(b))):
++        s, t = (a[i] if i < len(a) else None), (b[i] if i < len(b) else None)
++        if s == t:
++            continue
++        if s is None or t is None or NUMBER.sub("#", s) != NUMBER.sub("#", t) or not all(
++                _same_number(p, q, tiny, rel) for p, q in zip(NUMBER.findall(s), NUMBER.findall(t))):
++            bad.append((i + 1, s, t))
++    return bad
+diff --git a/tests/test_b940_the_pairing_source.py b/tests/test_b940_the_pairing_source.py
+index 192c866a6..95882bf80 100644
+--- a/tests/test_b940_the_pairing_source.py
++++ b/tests/test_b940_the_pairing_source.py
+@@ -2,13 +2,16 @@
+ identity holds and every control fails (a check that can fail: the wrong matrix in U, the wrong translation, no
+ conjugation in the cocycle)."""
+ import pathlib, subprocess, sys
++
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts" / "checks"))
++from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ A = ROOT / "frontier" / "B940_dirac_sealed"
+ 
+ 
+ def test_the_pairing_source_live():
+     out = subprocess.run([sys.executable, "-B", str(A / "pairing_source.py")], capture_output=True, text=True, check=True).stdout
+-    assert out == (A / "pairing_source_run.txt").read_text(encoding="utf-8")
++    assert differences(out, (A / "pairing_source_run.txt").read_text(encoding="utf-8")) == []
+     assert out.strip().endswith("ALL HOLD: True")
+     for k in ("'A_to_A': True", "'B_to_BAB': True", "'g_conj_g_is_A': True", "'minus_B_to_rho2_word': True",
+               "'control_x_conj_fails': True", "'control_no_g_fails': True", "'U_D_plus_D_U_is_zero': True",
+diff --git a/tests/test_same_run.py b/tests/test_same_run.py
+new file mode 100644
+index 000000000..227a0c430
+--- /dev/null
++++ b/tests/test_same_run.py
+@@ -0,0 +1,25 @@
++"""2026-12-26 (main's M179): a run made again is the kept one word for word, but for a rounding error (scripts/checks/same_run.py)."""
++import pathlib
++import sys
++
++import pytest
++
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts" / "checks"))
++from same_run import differences  # noqa: E402
++
++KEPT = "72 points: True; |a - b| = 3.3e-16\nratio 0.6180339887498949, degree 26\nE5 {'defect': 1.294098736784628e-14}\n"
++
++
++@pytest.mark.parametrize("a, b", [("3.3e-16", "2.2e-16"), ("3.3e-16", "0.0"), ("0.6180339887498949", "0.6180339887498950"), ("1.294098736784628e-14", "9.1e-15")])
++def test_what_a_machine_may_print_otherwise(a, b):
++    assert KEPT.count(a) == 1 and differences(KEPT.replace(a, b), KEPT) == []
++
++
++@pytest.mark.parametrize("a, b", [("72", "73"), ("True", "False"), ("3.3e-16", "3.3e-6"), ("0.6180339887498949", "0.6180340"), ("26\n", "26\nmore\n"), ("degree 26", "degree 26.0"),
++                                  ("ratio 0.6180339887498949, degree 26\n", "")])
++def test_what_it_may_not(a, b):
++    assert KEPT.count(a) == 1 and differences(KEPT.replace(a, b), KEPT) != []
++
++
++def test_the_difference_is_named():
++    assert differences("x 1.5\n", "x 2.5\n") == [(1, "x 1.5", "x 2.5")]
+-- 
+2.43.0
+
