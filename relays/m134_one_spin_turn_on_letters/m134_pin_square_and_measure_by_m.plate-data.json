@@ -1,0 +1,103 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M134",
+    "script": "relays/m134_one_spin_turn_on_letters/m134_one_spin_turn_on_letters.py"
+  },
+  "x": {
+    "label": "Number of letters turned on the spinor m (out of N = 5)"
+  },
+  "y": {
+    "label": "Sign (+1 allowed / stands, -1 forbidden / flips; +1 anomaly-free in D=4, 0 anomalous)"
+  },
+  "series": [
+    {
+      "name": "Lorentzian Majorana U_T^2",
+      "points": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Total measure sign T(vol_3 d^5theta)",
+      "points": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "4D anomaly-free (1=yes, 0=no)",
+      "points": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    }
+  ]
+}

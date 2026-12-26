@@ -1,0 +1,45 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M134",
+    "script": "relays/m134_one_spin_turn_on_letters/m134_one_spin_turn_on_letters.py"
+  },
+  "x": {
+    "label": "Further spacetime dimensions D (even, with N = 5 letters, total M = D + 13)"
+  },
+  "y": {
+    "label": "Lorentzian Majorana status at r=0 (+1: Majorana & U_0^2=+1; -1: Majorana & U_0^2=-1; 0: no Majorana)"
+  },
+  "series": [
+    {
+      "name": "Lorentzian Majorana U_0^2 (N = 5)",
+      "points": [
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          -1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ]
+    }
+  ]
+}
