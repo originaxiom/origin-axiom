@@ -1,0 +1,10 @@
+llrllrlrlrlr t 254 f 4 all 258 others 240
+llrlrlrrlrlr t 258 f 4 all 262 others 232
+llllllrr t 14 f 4 all 18 others 16
+(1,0,i) kept by lllrlrrllp: True  on the surface: True
+lp ways of h h 2 to the mirror image 2 up to signs 2
+llp ways of h h 8 to the mirror image 4 up to signs 8
+lllp ways of h h 10 to the mirror image 4 up to signs 4
+lrlp ways of h h 8 to the mirror image 8 up to signs 8
+llllp ways of h h 16 to the mirror image 4 up to signs 8
+llrlp ways of h h 40 to the mirror image 8 up to signs 16

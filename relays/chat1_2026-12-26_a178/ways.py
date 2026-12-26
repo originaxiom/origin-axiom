@@ -7,7 +7,8 @@ and the matrix of multiplication by a separating form; python-flint gives its re
 """
 import itertools, subprocess, sys, json, re
 from flint import fmpq_mat, fmpq, fmpq_poly, fmpz_poly
-SING = "/usr/local/lib/python3.13/dist-packages/sage_wheels/bin/Singular"
+import importlib.util, os, shutil
+SING = shutil.which("Singular") or os.path.join(importlib.util.find_spec("sage_wheels").submodule_search_locations[0], "bin", "Singular")
 
 ACT = {'l': "x,z,x*z-y", 'r': "z,y,y*z-x", 'p': "y,x,z",
        'L': "x,x*y-z,y", 'R': "x*y-z,y,x", 'P': "y,x,z"}      # capital = inverse
