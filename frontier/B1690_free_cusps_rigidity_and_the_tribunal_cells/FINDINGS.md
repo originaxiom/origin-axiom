@@ -63,6 +63,9 @@ consequence), its last two items: GENESIS §5's frames-by-object table and B1652
     −57.4, arg det(YY) = 0 to 10⁻¹³, h's imaginary parts ≤ 3 × 10⁻³⁴. **The step "each one-unit space is
     one-dimensional, so f* = f" is W64's K5 (registered, row 1124), not verified on main**: W74's conclusion, real
     Yukawas and J = 0 in the surface frame, is verified given it.
+    *[2026-12-26, P-430: K5 is computed on main (B1796), and at weight −½ no count is needed. There the section is the explicit triplet
+    R = (−θ₂², −θ₄², iθ₃²)/(θ₂θ₃θ₄) (B1691), and it keeps the mirror by its form: θ_j(−τ̄) is the conjugate of θ_j(τ), so that
+    C conj R(−τ̄) = R(τ) with C = diag(1, 1, −1). That R is the only one of its weight is W64's K4 and stays the seat's; W74 does not use it.]*
 - **What it means.** No status changes. GENESIS §5's F-FC column, its F-AP cusp count, sm:B1523's census behind §5 and
   FK9, and three of B1652's four FAILS cells now rest on computations on main; W74 rests on main's identities and W64's
   dimension count. The §5 cells this arc does not reach (sm:B1386–B1388, B1501's cones, B1503, B1515's indices, B1522's

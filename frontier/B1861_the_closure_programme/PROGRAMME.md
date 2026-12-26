@@ -7,7 +7,7 @@ that still needs a path is in no package, or if the order of work ignores a depe
 ## 1. The state, in numbers
 
 - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 31 debts (C0) and the map's own eleven groupings.
+  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 26 debts (C0) and the map's own eleven groupings.
 - **43 packages** in 8 waves: not started 23, started 19, done 1.
 - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
 - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
@@ -296,8 +296,8 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The question:** Does any living page still state something the record has corrected?
 - **The first step:** the register's ranked debts of this class, in order; each closes as one correction arc with a lock on the pages (the pattern of B1859).
 - **Closed when:** the class is empty, or every remaining member is outside the upstream of any claimed prediction; and a gate that, for every arc carrying a correction, checks that each arc depending on it and each page citing it points to the note.
-- **Register:** P-318 (QUEUED), P-618 (QUEUED), P-604 (DONE), P-751 (DONE), P-757 (QUEUED), P-760 (DONE).
-- **Debts (5):** P-318, P-320, P-589, P-618, P-813.
+- **Register:** P-318 (QUEUED), P-618 (DONE), P-604 (DONE), P-751 (DONE), P-757 (QUEUED), P-760 (DONE).
+- **Debts (4):** P-318, P-320, P-589, P-813.
 - **The audit's findings (7):** P1, P2, P3, P4, P5, P6, P7.
 
 **WP-0.2 — Debts that bear on current work** (DERIVE; STARTED; owner: main)
@@ -306,7 +306,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The first step:** P-355 first (the lepton–down identity's lines), with the agy lane's Theorem D verified on main.
 - **Closed when:** the class is empty.
 - **Register:** P-355 (DECLINED), P-747 (DONE).
-- **Debts (6):** P-516, P-524, P-864, P-865, P-869, P-876.
+- **Debts (4):** P-516, P-865, P-869, P-876.
 - **The audit's findings (5):** V1, V2, V3, V4, V5.
 
 **WP-0.3 — Checks that cannot fail, instruments and seal claims** (DERIVE; STARTED; owner: main)
@@ -322,7 +322,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The question:** Does a banked structural result rest on a seat's word?
 - **The first step:** the register's ranked debts of this class.
 - **Closed when:** the class is empty.
-- **Debts (6):** P-135, P-156, P-334, P-430, P-492, P-571.
+- **Debts (4):** P-135, P-156, P-334, P-571.
 
 **WP-0.5 — A green full suite on a fresh clone** (DERIVE; STARTED; owner: main)
 
@@ -840,10 +840,10 @@ feeds every row.
 
 | package | debts |
 |---|---|
-| WP-0.1 False or stale statements in foundation and front documents | 5: P-318, P-320, P-589, P-618, P-813 |
-| WP-0.2 Debts that bear on current work | 6: P-516, P-524, P-864, P-865, P-869, P-876 |
+| WP-0.1 False or stale statements in foundation and front documents | 4: P-318, P-320, P-589, P-813 |
+| WP-0.2 Debts that bear on current work | 4: P-516, P-865, P-869, P-876 |
 | WP-0.3 Checks that cannot fail, instruments and seal claims | 4: P-653, P-808, P-811, P-821 |
-| WP-0.4 Unverified premises and seat results under banked results | 6: P-135, P-156, P-334, P-430, P-492, P-571 |
+| WP-0.4 Unverified premises and seat results under banked results | 4: P-135, P-156, P-334, P-571 |
 | WP-0.5 A green full suite on a fresh clone | 1: P-810 |
 | WP-0.7 Enforcement that enforces | 7: P-757, P-772, P-777, P-806, P-812, P-820, P-881 |
 | WP-0.8 Errors in the mathematics or its code | 1: P-804 |

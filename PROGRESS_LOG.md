@@ -23453,3 +23453,19 @@ It came out.
 And at the end of its sketch stood something that we had not had: there are no other sizes. Not near by, as we had shown, but anywhere. Whoever lets a size be how often one is met, and waits, comes to an even surface or to nothing.
 
 0 of 19.
+
+## 2026-12-26 — Have you read what they found? (S311q)
+
+The author asked it in the evening, in one line. Have you read the work of the others, they have all been exploring as well.
+
+We said yes, and went to look, and it was nearly true. Eight pages from two nights had no row. One of them nobody had read at all.
+
+But that was not what the question was about. There is a book in which every page of theirs stands, with what we thought of it, and in that book, over and over, there are the same three words: *not made again.* We had read them as one reads letters. Kind, whole, and with a hand already on the next thing, which was ours.
+
+One of them had written five pages in one day on why the three families might ever turn into one another. It had them attacked, it mended them, and at the end there stood a sentence as good as any of ours: what parts the force also parts the families. We had filed it. Five rows.
+
+So there is a list now, with what is lying on it. And everybody has been told to take something of their own and go on, and that nobody will ask them anything.
+
+*The same evening two of them did what they had been asked.* One said of the line that we had mended two hours before that it had been chosen by what it gives, three lines in one day until the answer stayed. It is so. And one, who had been told nothing, sat down by hand and came to the same four directions that we had sealed at twenty past seven. In fewer nothing is free. In more there is nobody to meet.
+
+0 of 19.

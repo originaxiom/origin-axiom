@@ -1,66 +1,66 @@
 {
  "mirror|ab++": {
-  "world1_to_world2": 3.4561343820887394,
-  "world1_to_world1 (control)": 1.507820033417045
+  "world1_to_world2": 3.456134382088695,
+  "world1_to_world1 (control)": 1.5078200334170464
  },
  "mirror|ab+-": {
-  "world1_to_world2": 3.063209324995037,
-  "world1_to_world1 (control)": 2.195418740719034e-06
+  "world1_to_world2": 3.063209324995025,
+  "world1_to_world1 (control)": 2.1954187402749456e-06
  },
  "mirror|ab-+": {
-  "world1_to_world2": 3.0632093249950385,
-  "world1_to_world1 (control)": 2.1954187411631223e-06
+  "world1_to_world2": 3.0632093249950265,
+  "world1_to_world1 (control)": 2.195418740052902e-06
  },
  "mirror|ab--": {
-  "world1_to_world2": 3.45613438208874,
-  "world1_to_world1 (control)": 1.5078200334170444
+  "world1_to_world2": 3.4561343820886994,
+  "world1_to_world1 (control)": 1.5078200334170468
  },
  "mirror|ba++": {
-  "world1_to_world2": 2.9051295266322676,
-  "world1_to_world1 (control)": 4.653459326902438
+  "world1_to_world2": 2.905129526632267,
+  "world1_to_world1 (control)": 4.653459326902395
  },
  "mirror|ba+-": {
-  "world1_to_world2": 4.315173510802516,
-  "world1_to_world1 (control)": 4.5052836851950335
+  "world1_to_world2": 4.315173510802491,
+  "world1_to_world1 (control)": 4.505283685195034
  },
  "mirror|ba-+": {
-  "world1_to_world2": 4.315173510802455,
-  "world1_to_world1 (control)": 4.505283685194959
+  "world1_to_world2": 4.315173510802472,
+  "world1_to_world1 (control)": 4.505283685194933
  },
  "mirror|ba--": {
-  "world1_to_world2": 2.90512952663226,
-  "world1_to_world1 (control)": 4.653459326902438
+  "world1_to_world2": 2.9051295266322477,
+  "world1_to_world1 (control)": 4.653459326902395
  },
  "swap|ab++": {
-  "world1_to_world2": 4.19395634712381,
-  "world1_to_world1 (control)": 4.528040676217369
+  "world1_to_world2": 4.315173076359405,
+  "world1_to_world1 (control)": 4.5052830654721046
  },
  "swap|ab+-": {
-  "world1_to_world2": 2.6506653914144045,
-  "world1_to_world1 (control)": 4.667047987841917
+  "world1_to_world2": 2.9051286819689843,
+  "world1_to_world1 (control)": 4.653459373781831
  },
  "swap|ab-+": {
-  "world1_to_world2": 2.650665391414387,
-  "world1_to_world1 (control)": 4.667047987841916
+  "world1_to_world2": 2.905128681968963,
+  "world1_to_world1 (control)": 4.653459373781831
  },
  "swap|ab--": {
-  "world1_to_world2": 4.193956347123798,
-  "world1_to_world1 (control)": 4.528040676217369
+  "world1_to_world2": 4.315173076359405,
+  "world1_to_world1 (control)": 4.505283065472033
  },
  "swap|ba++": {
-  "world1_to_world2": 3.2161042342301673,
-  "world1_to_world1 (control)": 3.0595495262744636
+  "world1_to_world2": 3.063211577735363,
+  "world1_to_world1 (control)": 1.4699352846038153e-13
  },
  "swap|ba+-": {
-  "world1_to_world2": 3.625882816714741,
-  "world1_to_world1 (control)": 2.3476725481377048
+  "world1_to_world2": 3.45613497412025,
+  "world1_to_world1 (control)": 1.507820033417047
  },
  "swap|ba-+": {
-  "world1_to_world2": 3.6258828167147454,
-  "world1_to_world1 (control)": 2.3476725481377065
+  "world1_to_world2": 3.4561349741202614,
+  "world1_to_world1 (control)": 1.5078200334170477
  },
  "swap|ba--": {
-  "world1_to_world2": 3.2161042342301935,
-  "world1_to_world1 (control)": 3.0595495262744907
+  "world1_to_world2": 3.0632115777353617,
+  "world1_to_world1 (control)": 4.393152508442709e-13
  }
 }

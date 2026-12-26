@@ -2,6 +2,8 @@
 
 **Verdict: NEGATIVE** for the hope that the cost of what goes round would choose how the five letters are parted. **Proved:** four letters with a sign are cheaper than two, on every curved history and for every sign it has room for, as long as the force's own sum over the ways with a minus is above nought (section 2). **Computed,** at one loop and with the list of the argument, on eight histories: it is above nought on all of them. *The whole force is the cheapest on five, four letters and one on three, three and two on none* (section 3). **Found blind by sm3,** by hand before any run and then with closed ways and programs of its own, the same on all eight histories, and on five more (M70, row 2418). Data-free. No history is picked.
 
+![A map of ways round by their length and their turn, with three countries: short ways that turn little speak for four letters and one, those that turn far for the whole force, and three and two has a corner beyond 1.7 where nobody's shortest way lies](figures/what-a-way-round-speaks-for.svg)
+
 *Why it was asked.* Lines 13 and 14 of the argument part the force, and neither has a reason: that some letters carry a sign on the two records, and that two do and not four. If nobody chooses and only the cost decides, what comes out?
 
 ## Seen first
@@ -30,6 +32,7 @@ The cost is minus Omega, and Omega adds up over all ways round what the force co
 - **a way with a minus that is shorter than 1.709 speaks for four and against two, whatever it turns;**
 - *between the whole and four and one the turn decides:* a very short way speaks for the whole if it turns by more than 107 degrees, one of length 0.6 from 101 on, one of length 1 from 94 on;
 - **three and two is spoken for by no way but such as are longer than that and turn by nearly half a round.**
+- *(The builder, from the same closed form:)* between the lengths 0.8 and 2 a way that turns by nearly half a round, from 155 to 180 degrees, speaks for four and one again.
 
 ## 3. On the histories that are on file
 

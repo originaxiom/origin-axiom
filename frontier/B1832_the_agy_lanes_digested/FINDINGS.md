@@ -30,7 +30,13 @@ entered their own context before masking (none copied); main has seen none (P-58
    8.5 × 10⁻¹⁴; a different sum differs by 63 (control). **Corollaries:** B1826's sector-blindness (up has (s, β) → −(s, β),
    so K_up(u) = −K_down(−u)); **RI-1 as a theorem — a₀^up = −a₀^down = −a₀^lepton in every channel, on every line and τ**
    (120 cases, 1.7 × 10⁻¹⁴; the SM seat's W183 had τ = i); the kernel-level residue law of agy:B1759 (for any complex twists,
-   1.9 × 10⁻¹⁴). The written derivation is the verifier's; a hostile referee's reading of it is still owed (P-524).
+   1.9 × 10⁻¹⁴). The written derivation is the verifier's; ~~a hostile referee's reading of it is still owed (P-524)~~.
+   *[2026-12-26, P-524: read, by the advisor seat, by a road that does not use the product formula, and it stands. P_s(u)·θ₁(u)
+   has no pole and takes the two multipliers of thc(s + a, β + b, u, τ), a and b the channel's half periods, and theta functions of
+   degree one with given multipliers are one-dimensional: so P_s is that function over θ₁ up to a number, and the multipliers hang
+   on X + Y alone. The four numbers as printed are right (12 cases, a third of them with complex b, to 10⁻³⁹;
+   `verification/a_second_reading_of_the_kernels.py`). To be said with it: where that number is nought, or Θ_s(0) is, the channel has
+   no kernel, and which channels those are hangs on X − Y as well (§ 1.2).]*
 2. **T-RESIDUE-THETA-PRODUCTS — the four channel residues in closed form (moduli).** ∣R_s(X, Y)∣ = ∣θ_{a(s)}(X+Y∣τ)·
    θ_{a(s)}(X−Y∣τ)∣·e^{−π[(Im(X+Y))² + (Im(X−Y))²]/Im τ}/(2π∣η∣³), a(1, i, j, k) = (1, 2, 4, 3); one constant for all four
    channels (12 digits; ≤ 2.6 × 10⁻¹⁵ at two τ). It gives every zero set: R₁ ↔ X ± Y ∈ Λ (B1703's N ∣ δ or N ∣ 3), R_i ↔
@@ -165,7 +171,7 @@ physical-bridge lane: the § 2 identities. The derivations of § 1.1 and § 1.3 
 ## Disclosed
 
 - The derivations of § 1.1 and § 1.3 are the verifier's, checked numerically on main's code by main; a hostile referee of the
-  written § 1.1 is owed (P-524). § 1.2 and § 1.5's general n are verified numerically, not proved here.
+  written § 1.1 ~~is owed (P-524)~~ *[read 2026-12-26; § 1.1]*. § 1.2 and § 1.5's general n are verified numerically, not proved here.
 - Four verifiers disclose firewalled values seen in their own contexts before masking; none was copied, and main has seen none.
   The verifier of Theorems 23–28 ran lane code in a scratch tree whose outputs hold firewalled values; those files are left
   unopened and outside the repository.

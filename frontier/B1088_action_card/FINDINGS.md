@@ -14,6 +14,8 @@
 | c | 6σ | **derived twice**: B1012's three-entry closure AND, independently here, Brown–Henneaux c = 3ℓ/(2G_N) = 6σ exact |
 | **S** | **−Vol·σ** | S = −CS·k − Vol·σ with CS = 0: **the object's own symmetry deletes the k-coupling — the theory has one term** |
 
+> *scope 2026-12-26, P-492: the third relation, c = 3ℓ/2G, was found by Brown and Henneaux for spaces that go over, far out, into anti-de Sitter space with its boundary at infinity; it is the central charge of what moves that boundary. The figure-eight's space has none: its volume is finite and its one end is a cusp that closes up. The same holds for the arena SL(2, ℝ)/SL(2, ℤ), with closed ways in time besides. So the closure is exact algebra between three relations, and c = 6σ is the name of a number in them; that a boundary theory with this c belongs to the object is not derived (B1012, section 2, names the relation as a classical input.)*
+
 ## THE CLAIM, MADE PRECISE
 
 > *2026-11-19 (P-138; the web seat's scale note, B1650): σ = ℓ/4G₃ is itself dimensionless (B980, B1015), and its anchor

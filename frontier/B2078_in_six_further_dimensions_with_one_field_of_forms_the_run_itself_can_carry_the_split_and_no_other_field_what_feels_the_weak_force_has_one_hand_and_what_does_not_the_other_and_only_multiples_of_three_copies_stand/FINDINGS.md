@@ -38,7 +38,7 @@ and in six dimensions only even degrees count. A field of forms can take an anom
 
 **But by the same rule the form itself has to be said differently** *(the web seat, M165; main by its own program, B2087, `forms_at_a_point.py`)*. A two-form that lives in all nine dimensions can take from a special point only products with a factor that the whole five knows, or gravity, and in six dimensions what is asked at a point is no such product, for any T. **So this case needs a two-form at each special point,** two things that sit at places, and nothing on this line brings them. The sentence above, that one form need not be put in because a two-form in all nine dimensions leaves just one, goes out. *And with a form at each point that has to be complete by itself copies would have to come in sixes; the two together ask for threes (the web seat).*
 
-*The family of this selection:* a finite classification, the three fields that close, with a test of membership; the test is a consistency condition, that no anomaly is left. (`verification/six.py`, exact, with the same table for two to ten dimensions.)
+*The family of this selection:* a finite classification, the three fields that close, with a test of membership; the test is a consistency condition, that no anomaly is left. (`verification/in_six_dimensions.py`, exact, with the same table for two to ten dimensions.)
 
 | further dimensions | no field | 3 + 2 | 4 + 1 |
 |---|---|---|---|

@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1813** |
-| words of findings prose | **1,767,140** |
+| words of findings prose | **1,767,776** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1813** (100.0 %) |
 | recorded closures | **870** (692 classified, 178 routed-only) |
@@ -69,7 +69,7 @@ One of each disposition, so the ledger's vocabulary can be checked against real 
 “IF MATTER IS ITS OWN OPPOSITE, FIVE LETTERS AND FOUR DIMENSIONS ARE NOT THE ONLY ANSWER (data-free; found by a cold reader of Review 102): for one field of matter in all products of N letters that is its own opposite, on a space of three directions that is turned over, the turn doing the same to every letter, exactly one number of further dimensions is left for four letters, two; for five letters, four; and for six letters, six; if matter is the half with an even number of letters instead, exactly one is left for five letters alone, and it is four; for five letters the two are the same, and for an even number of letters they are not, which the argument's page had overlooked, though B2091's own output has the case of four letters.”  
 `B2116_if_matter_is_its_own_opposite_five_letters_and_four_dimensions_are_not_the_only_answer_four_and_two_pass_as_well_and_six_and_six_and_if_it_holds_the_products_of_an_even_number_of_letters_five_and_four_are_alone/FINDINGS.md`
 
-**NEGATIVE — `B2113`** (1917 words, 0 locks)  
+**NEGATIVE — `B2113`** (1998 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
 `B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md`
 

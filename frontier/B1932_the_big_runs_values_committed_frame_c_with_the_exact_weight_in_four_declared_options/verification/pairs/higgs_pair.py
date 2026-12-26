@@ -19,7 +19,11 @@ LINEMAPS = {"%s%s%s" % (o, sa, sb): (o, sa, sb) for o in ("ab", "ba") for sa in 
 
 
 def canon(t):
-    L = CR.canon(t); L.pop("_extrapolated"); return L
+    """the ends at t. [2026-12-26, P-864: the swap's images lie below the unit circle, where the table has nothing and gave its nearest
+    value; they are read by the end's own law now, L(1/conj t) = L(t) + log|t| (B1927). The run of 2026-11-14 is higgs_pair_run_2026-11-14.txt.]"""
+    k = 0.0
+    if abs(t) < 1 - 1e-9: k = -math.log(abs(t)); t = 1 / t.conjugate()
+    L = CR.canon(t); L.pop("_extrapolated"); return {e: v + k for e, v in L.items()}
 
 
 def frame(t, a, b):

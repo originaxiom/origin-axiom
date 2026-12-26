@@ -107,12 +107,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 969 |
-| … “QUEUED” | 286 |
+| … “QUEUED” | 281 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 637 |
+| … “DONE” | 642 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2421 |
+| harvest rows (the last number) | 2424 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -136,7 +136,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 130)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
 
 - **P-969** (LEAD, 2026-12-26) — “FOUR AND TWO, FIVE AND FOUR, SIX AND SIX: WHICH, AND WHY? (B2116, Review 102.) If one field of matter holds all products of the letters and is its own opposite, exactly one number of further dimensio…”
 - **P-968** (LEAD, 2026-12-26) — “FOR WHICH THINGS, AND IN HOW MANY DIRECTIONS, CAN A SIZE BE HOW OFTEN ONE IS MET? (B2107, B2111, B2112.) The rule needs that one's own kind is met now and then, neither never nor everywhere. Rings on…”
@@ -181,6 +181,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)”
 - “S311p REVIEW 102 ENTERED; THREE ANSWERS AND NOT ONE (B2115, B2116, B2107, B2109; P-936, P-969) (2026-12-26)”
 - “S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
 - “S311n REVIEW 102 IS OPEN; AND THREE LISTS (B2084, B2111, B2112; P-951, P-952, P-920, P-954, P-959, P-962, P-963, P-965, P-966, P-967) (2026-12-26)”
@@ -188,11 +189,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311l A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (B2111; P-944, P-945, P-956, P-959, P-963, P-964) (2026-12-26)”
 - “S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)”
 - “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (2026-12-26)”
-- “S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S311p).** **Review 102 is entered** (B2115): seventeen of nineteen planted faults caught by six readers, and two who had been told nothing and were asked to break what they were given. **The one broke the argument again:** *the only answer is five letters and four dimensions* does not follow if matter holds all products of the letters and is its own opposite; four letters and two dimensions pass by the same lines, and six and six (B2116). Line 11 says now that matter holds the products of an even number of letters, and with that five and four are alone; for five letters nothing changes. *Nobody has attacked the page in this form:* sm2 (M68, hostile), agy-002 (M176, a str…”
+“LATEST (2026-12-26, S311q).** **What the seats found by themselves** (`docs/WHAT_THE_SEATS_FOUND_BY_THEMSELVES.md`), begun when the author asked whether main had read it. It had read nearly all, and taken up too little: eleven ideas are lying, and every seat is asked, with no question of main's, to choose one of its own and go on with it. **Main takes up the first of them itself:** sm3's five pages on what mixes the three families (P-944). **sm2 has attacked the argument in its new form** (M68, row 2422): the new line does its work and *was chosen by what it gives;* nine places mended, and the one sentence at the end says it. **The web seat, blind, has found what main had under seal** (M177…”
 
 ## Completeness (nothing skipped silently)
 

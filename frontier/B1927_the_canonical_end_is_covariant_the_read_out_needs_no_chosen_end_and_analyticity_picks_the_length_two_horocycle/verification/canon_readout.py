@@ -32,8 +32,12 @@ YMAX = float(XY[:, 1].max())
 INTERP = {name: (LinearNDInterpolator(XY, V), NearestNDInterpolator(XY, V)) for name, V in (("L_max", LM), ("L_2", L2))}
 
 
-def canon(t):
+def canon(t, outside=False):
+    """The two ends at t, from the table. t has to be in the fundamental domain. [2026-12-26, P-864: below the unit circle or beside
+    the strip the table has no points of its own, and until today the nearest one came back with no word said; it is refused now. outside=True gives the old answer, for B1945's demonstration.]"""
     x, y = t.real, t.imag
+    if not outside and (abs(x) > 0.5 + 1e-9 or abs(t) < 1 - 1e-9):
+        raise ValueError("canon(%r): outside the fundamental domain, where this table stands; carry the point in first (thread_average.reduce)" % (t,))
     yq = min(y, YMAX)
     out = {}
     for name, (lin, near) in INTERP.items():

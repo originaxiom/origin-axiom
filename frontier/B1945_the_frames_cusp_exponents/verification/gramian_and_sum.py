@@ -6,7 +6,7 @@ independent of the point w and phi a scalar phase.  Main tests three consequence
   T25 the same at tau + 25.
   S   the Gramian's ratios at -1/tau, with the end carried by its own law L(-1/tau) = L(tau) + log|tau| (B1927), and, as a
       control, with the end held equal.  The end is passed explicitly here: the record's table (canon_readout.canon) does
-      not cover -1/tau at this point, and below its lower edge it returns a nearest-neighbour value with no flag (P-864).
+      not cover -1/tau at this point, and below its lower edge it returned a nearest-neighbour value with no flag (P-864; since 2026-12-26 it refuses, but for outside=True).
   E   the table against its own law where it does cover both points: i/0.9 and 0.9i, 0.3 + 0.96i and its image."""
 import json, math, pathlib, sys
 from fractions import Fraction as Fr
@@ -39,11 +39,11 @@ if __name__ == "__main__":
     CR = DL.FM.CR; table = CR.canon
     t = mp.mpc(mp.mpf(TX), TY); s = -1 / t; t_f = complex(float(TX), TY)
     L0 = table(t_f)["L_2"]; sx, sy = mp.nstr(s.real, 40), float(s.imag)
-    out = {"end_at_tau": L0, "table_at_minus_one_over_tau": table(complex(float(s.real), sy))["L_2"], "law_at_minus_one_over_tau": L0 + math.log(abs(t_f))}
+    out = {"end_at_tau": L0, "table_at_minus_one_over_tau": table(complex(float(s.real), sy), outside=True)["L_2"], "law_at_minus_one_over_tau": L0 + math.log(abs(t_f))}
     print("the end at tau: %.6f; by its law at -1/tau: %.6f; the table's value there (below its edge, nearest neighbour): %.6f"
           % (L0, out["law_at_minus_one_over_tau"], out["table_at_minus_one_over_tau"]), flush=True)
     for name, z in (("0.9i", complex(0, 0.9)), ("0.3 + 0.96i", complex(0.3, 0.96))):
-        w = -1 / z; d = table(w)["L_2"] - (table(z)["L_2"] + math.log(abs(z)))
+        w = -1 / z; d = table(w, outside=True)["L_2"] - (table(z, outside=True)["L_2"] + math.log(abs(z)))
         out["table_law_defect " + name] = d
         print("E: the table inside its domain, at %s and its image: L(-1/z) - L(z) - log|z| = %.2e" % (name, d), flush=True)
     for sec in ("up", "down"):

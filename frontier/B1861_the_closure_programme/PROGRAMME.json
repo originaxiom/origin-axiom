@@ -488,13 +488,9 @@
   "P-318": "WP-0.1",
   "P-320": "WP-0.1",
   "P-334": "WP-0.4",
-  "P-430": "WP-0.4",
-  "P-492": "WP-0.4",
   "P-516": "WP-0.2",
-  "P-524": "WP-0.2",
   "P-571": "WP-0.4",
   "P-589": "WP-0.1",
-  "P-618": "WP-0.1",
   "P-653": "WP-0.3",
   "P-757": "WP-0.7",
   "P-772": "WP-0.7",
@@ -509,7 +505,6 @@
   "P-813": "WP-0.1",
   "P-820": "WP-0.7",
   "P-821": "WP-0.3",
-  "P-864": "WP-0.2",
   "P-865": "WP-0.2",
   "P-869": "WP-0.2",
   "P-876": "WP-0.2",
@@ -2452,7 +2447,6 @@
     "P-318",
     "P-320",
     "P-589",
-    "P-618",
     "P-813"
    ],
    "findings": [
@@ -2488,7 +2482,7 @@
    "rows_live": {
     "P-318": "QUEUED",
     "P-604": "DONE",
-    "P-618": "QUEUED",
+    "P-618": "DONE",
     "P-751": "DONE",
     "P-757": "QUEUED",
     "P-760": "DONE"
@@ -2508,8 +2502,6 @@
    "closure_nodes": [],
    "debts": [
     "P-516",
-    "P-524",
-    "P-864",
     "P-865",
     "P-869",
     "P-876"
@@ -2605,8 +2597,6 @@
     "P-135",
     "P-156",
     "P-334",
-    "P-430",
-    "P-492",
     "P-571"
    ],
    "findings": [],
@@ -5167,8 +5157,8 @@
   "candidate_frame_joints": 14,
   "conditional_headlines_released_by_closing_one_choice": 0,
   "conditional_results": 19,
-  "debts": 31,
-  "debts_on_the_map_joined_to_nothing": 29,
+  "debts": 26,
+  "debts_on_the_map_joined_to_nothing": 25,
   "exits_by_kind": {
    "ADMITTED": 4,
    "BACK-EDGE NAMED": 6,
@@ -5204,7 +5194,7 @@
   "inputs_with_an_exit_on_the_table": 9,
   "lanes_supplied_inputs": 7,
   "map_dependencies_between_packages": 21,
-  "map_nodes": 226,
+  "map_nodes": 221,
   "nodes_assigned": 136,
   "nodes_needing_a_path": 136,
   "open_choices_under_each_conditional_headline": {

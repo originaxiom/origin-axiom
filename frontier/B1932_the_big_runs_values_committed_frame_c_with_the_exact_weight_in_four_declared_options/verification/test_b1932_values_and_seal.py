@@ -57,3 +57,10 @@ def test_the_comparison_passes_matching_fails_mismatched_and_refuses_a_wrong_has
         L.main(); assert False, "a wrong values hash was not refused"
     except AssertionError as ex:
         assert "not the committed ones" in str(ex)
+
+
+def test_the_swap_holds_its_control_and_takes_no_world_to_the_other():
+    d = json.loads((HERE / "pairs" / "higgs_pair.json").read_text())                                              # P-864: the ends read by their law below the circle
+    same = {k: v["world1_to_world1 (control)"] for k, v in d.items()}; other = {k: v["world1_to_world2"] for k, v in d.items()}
+    assert same["swap|ba++"] < 1e-9 and same["swap|ba--"] < 1e-9 and same["mirror|ab+-"] < 1e-5 and same["mirror|ab-+"] < 1e-5
+    assert sum(v < 1e-3 for v in same.values()) == 4 and min(other.values()) > 1

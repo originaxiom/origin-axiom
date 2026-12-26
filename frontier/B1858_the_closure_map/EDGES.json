@@ -1148,13 +1148,6 @@
   "note": ""
  },
  {
-  "src": "P:618",
-  "kind": "bears-on",
-  "dst": "MC:UNIQ",
-  "grade": "DEBT",
-  "note": ""
- },
- {
   "src": "PR:P9",
   "kind": "applies-under",
   "dst": "MC:HYP",

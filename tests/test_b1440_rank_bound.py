@@ -3,6 +3,7 @@
 Live: random triangular modules of rank 2..6, their sums and exterior squares, each inequality of the proof checked
 separately; the two-step formula against the index code; the bound attained; and the bite (a false bound fails).
 """
+import importlib
 import json
 import pathlib
 import random
@@ -10,11 +11,18 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 V = ROOT / "frontier" / "B1440_the_rank_bound" / "verification"
-sys.path.insert(0, str(V))
+
+
+def _own(name):
+    """the arc's own module, whatever another arc's folder has put before it on the path: B2052 has a rank_bound.py too, and with the whole suite in one run it came first (the slow tests, R101-11)"""
+    sys.path.insert(0, str(V)); m = sys.modules.get(name)
+    if m is not None and pathlib.Path(m.__file__).resolve().parent != V.resolve(): del sys.modules[name]
+    try: return importlib.import_module(name)
+    finally: sys.path.remove(str(V))
 
 
 def test_the_bound_holds_live_and_is_attained():
-    import rank_bound as rb
+    _own('modules'); rb = _own('rank_bound')
     tab, two = rb.run(seed=11, per_rank=12, quiet=True)
     assert not any("FAILS" in k for k in list(tab) + list(two))
     assert sum(v for k, v in tab.items() if k.endswith("holds")) > 200
@@ -41,8 +49,8 @@ def test_rank_five_never_reaches_three_and_rank_six_does():
 
 def test_the_bite_a_tighter_bound_is_false():
     """|I| <= min(r, n - r) - 1 fails on modules that attain the bound: the check can fail"""
-    import rank_bound as rb
-    from modules import Level, build, index
+    _own('modules'); rb = _own('rank_bound')
+    M = _own('modules'); Level, build, index = M.Level, M.build, M.index
     random.seed(3)
     L = Level(1, "LR", 2)
     nt = [c for c in L.chars if c != (0, 0, 0)]

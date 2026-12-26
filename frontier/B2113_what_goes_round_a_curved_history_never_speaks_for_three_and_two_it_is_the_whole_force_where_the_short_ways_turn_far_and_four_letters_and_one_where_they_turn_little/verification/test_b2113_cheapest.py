@@ -52,3 +52,10 @@ def test_the_shortest_ways_by_double_covers():
     assert short(M) == 2 == X[:, 5].sum()/2 and sorted(short(C)/2 for C in M.covers(2)) == mine == [0, 1, 1]
 def test_the_sealed_page():
     b = (HERE/'sealed'/'WHICH_PARTING_IS_THE_CHEAPEST.md').read_bytes(); h = hashlib.sha256(b).hexdigest(); assert h == 'a93c0cafbfab9bbf41b5eda03fea557388c5fe0accdec465476a6b62ea35171c' and h in PAGE
+def test_the_plate():
+    """section 2 as a map: the countries by the closed form, the eight dots by the table, and the picture is what the program draws"""
+    import plate_parting as q
+    assert (HERE.parent/'figures'/'what-a-way-round-speaks-for.svg').read_text(encoding='utf-8') == q.svg() + '\n' and 'figures/what-a-way-round-speaks-for.svg' in PAGE
+    d = q.dots(); assert len(d) == 8 and {r for r, v in d.items() if v[2] == 1} == {'FLFLFLLL', 'LLFFLFFF', 'LLFLLFLF'} and not any(v[2] == 2 for v in d.values())
+    assert all(int(q.speaks(l, x)) == k for r, (l, x, k) in d.items() if r != 'FFFFFL') and int(q.speaks(*d['FFFFFL'][:2])) == 1      # one history whose shortest way says the other thing than all together
+    e, w = q.bands(1.2); assert w == [1, 0, 1] and abs(e[1] - 89.7) < .1 and abs(e[2] - 161.3) < .1 and q.bands(.6)[1] == [1, 0] and q.bands(2.2)[1] == [1, 0, 2]

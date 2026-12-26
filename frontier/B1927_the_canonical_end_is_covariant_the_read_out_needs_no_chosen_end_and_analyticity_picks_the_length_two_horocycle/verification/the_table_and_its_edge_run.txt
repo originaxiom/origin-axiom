@@ -1,0 +1,12 @@
+(a) refused: [True, True, True, True] ; taken:  [True, True, True]
+(b) 2232 points in 6 files of the arcs from B1927 on; below the unit circle: 0; the least modulus 1.000000
+(c) near the circle:
+  0.00 + 1.010 i: the table less the instrument +4.4e-04 (maximal) +3.4e-03 (length two)
+  0.05 + 1.005 i: the table less the instrument -1.2e-04 (maximal) -1.0e-04 (length two)
+  0.10 + 1.000 i: the table less the instrument -2.8e-04 (maximal) -2.5e-04 (length two)
+  0.20 + 0.985 i: the table less the instrument -2.9e-04 (maximal) -3.2e-05 (length two)
+  0.25 + 0.980 i: the table less the instrument -8.8e-05 (maximal) +2.6e-04 (length two)
+  0.30 + 0.960 i: the table less the instrument +1.6e-05 (maximal) +9.3e-04 (length two)
+  0.40 + 0.925 i: the table less the instrument +1.6e-04 (maximal) +9.0e-04 (length two)
+  0.45 + 0.900 i: the table less the instrument +1.5e-04 (maximal) +6.8e-04 (length two)
+    greatest difference: 4.4e-04 (maximal), 3.4e-03 (length two)

@@ -1,5 +1,14 @@
 # Changelog
 
+## S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)
+
+- **`docs/WHAT_THE_SEATS_FOUND_BY_THEMSELVES.md`:** what each seat found of its own accord, and what became of it; eleven ideas are lying. A note without a question to every seat.
+- **The argument, nine places** (sm2, M68, row 2422): the line on the products of an even number of letters was chosen by what it gives, and the page says so.
+- Rows 2422 to 2424: the hostile reading, the web seat's blind answer on P-968 (the same as main's sealed page), and eight pages and two cards that had no row.
+- **P-864 (the builder):** B1932's test of the Higgs pair had read the canonical end below the unit circle; with the end's own law its control holds, and the outcome stands. Run again by main. P-430, P-492, P-524 and P-618 closed; a plate for B2113.
+- **The slow tests, whole** (R101-11): the first whole run since September has ended, 10,605 passed and 13 failed: eight by time alone, since the run was halted at every landing, three by the two faults, one because a clone sees two old branches of this machine, and one that is not understood yet. Mended: B2078's program `six.py` hid the library of that name (it is `in_six_dimensions.py` now), and B1440's test took another arc's `rank_bound.py`. The rest is being repeated; the item stays open.
+- P-969: main's answer under seal, asked blind of sm3.
+
 ## S311p REVIEW 102 ENTERED; THREE ANSWERS AND NOT ONE (B2115, B2116, B2107, B2109; P-936, P-969) (2026-12-26)
 
 - **Review 102 entered** (B2115): seventeen of nineteen planted faults caught; two readers without any.

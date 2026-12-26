@@ -219,13 +219,13 @@
 | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
 | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
 
-## The register's open debts, by class (31)
+## The register's open debts, by class (26)
 
 | class | debts | the first by load |
 |---|---|---|
-| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 6 | P-864: the canonical end's table (B1927) returns a nearest value below its lower edge with no flag, and is off its own law by 4.4e-3 below the unit circle: t |
-| a false or stale statement in a foundation or front document | 4 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
-| an unverified premise or seat result under a banked structural result | 6 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
+| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 4 | P-865: the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of th |
+| a false or stale statement in a foundation or front document | 3 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
+| an unverified premise or seat result under a banked structural result | 4 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
 | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
 | added at S306o (the advisor seat's audit, 2026-11-10) | 1 | P-757: the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical amon |
 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | 2 | P-772: what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a wai |

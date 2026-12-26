@@ -5,7 +5,7 @@ HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.
 
 
 def test_the_table_and_the_threes():
-    r = subprocess.run([sys.executable, "-B", str(HERE / "six.py")], capture_output=True, text=True, timeout=600); assert r.returncode == 0, r.stderr[-500:]; o = r.stdout; assert o == (HERE / "six_out.txt").read_text(encoding="utf-8")
+    r = subprocess.run([sys.executable, "-B", str(HERE / "in_six_dimensions.py")], capture_output=True, text=True, timeout=600); assert r.returncode == 0, r.stderr[-500:]; o = r.stdout; assert o == (HERE / "six_out.txt").read_text(encoding="utf-8")
     row = {int(l.split("=")[1].split()[0]): l for l in o.splitlines() if l.startswith("  D =")}; assert "none: no product | 3 + 2: a product of 2 invariants | 4 + 1: no product" in row[6] and "none: free | 3 + 2: no product" in row[4] and "4 + 1: free" in row[2]
     assert "p1/2]: True ; net number of hands: 0" in o and o.count("[3, 6, 9, 12]") == 2 and "13 things, two of them turned: copies a multiple of 3" in o and "hands: Q -1 , L -1 | u 1 , d 1 , e 1 , the neutral one 1" in o
 

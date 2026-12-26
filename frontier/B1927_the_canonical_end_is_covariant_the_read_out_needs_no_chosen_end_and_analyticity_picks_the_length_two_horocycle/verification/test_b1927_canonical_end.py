@@ -80,3 +80,10 @@ def test_the_corner_rules_out_the_maximal_horoball():
     rmax = (vals[0.02][0] - vals[0.0][0]) / (vals[0.01][0] - vals[0.0][0])
     r2 = (vals[0.02][1] - vals[0.0][1]) / (vals[0.01][1] - vals[0.0][1])
     assert abs(rmax - 2) < 0.2 and abs(r2 - 4) < 0.3
+
+
+def test_the_table_refuses_what_lies_outside_it_and_no_kept_point_does():
+    import pytest; pytest.importorskip("scipy"); sys.path.insert(0, str(HERE)); import the_table_and_its_edge as E             # P-864
+    assert all(E.refuses(t) for t in (0.9j, 0.3 + 0.953j, -1 / (0.13 + 1.7j), 0.7 + 1.2j)) and not any(E.refuses(t) for t in (1j, 0.5 + 0.8660254037844387j, 0.13 + 1.7j))
+    assert abs(E.CR.canon(0.9j, outside=True)["L_2"] - E.CR.canon(1j / 0.9)["L_2"]) < 0.2                          # the old answer is still to be had, by name
+    n, files, below, least = E.sweep(); assert n >= 2232 and files >= 6 and below == [] and least > 1 - 1e-9

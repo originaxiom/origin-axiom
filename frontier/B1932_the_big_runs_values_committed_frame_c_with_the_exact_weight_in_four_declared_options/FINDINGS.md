@@ -60,6 +60,16 @@ No value is compared, and no statement about nature is made. The leptons and J's
 remaining declared joints of frame C stay inputs (the author's direction of 2026-11-14: settle what moves the values
 first, the inputs later).
 
+## Dated note — 2026-12-26: why the swap had failed its control (P-864)
+
+In `pairs/higgs_pair.py` the swap τ → 1/τ̄ was tried with every order of the line, and none gave world 1 back; the numbers were put
+aside, as *main's composite convention for the swap's end or line* (`pairs/EXPECTATIONS_higgs_pair.md`, Result). **It was neither.** The
+images lie below the unit circle, and there the end's table gave its nearest value and said nothing. Read by the end's own law
+the swap with the two coordinates exchanged, or exchanged and both turned, gives world 1 back to 5e-13 (it was 2.3 to 4.7 for every order), better
+than the mirror's 2.2e-6, since the table then enters at one point only. *And no swap takes world 1 to world 2:* 2.9 to 4.3 in log. **The outcome of that
+day, that in this frame the bit is an input, stands, and now by the test that had been laid down for it.** The table refuses such points since today. The
+four points at |Re τ| = 1/2 where the nearest value is still given are those of the next note.
+
 ## Dated note — 2026-12-02: four edge points of the grid rest on a tie, and it does not move the values
 
 *Added by main at chat1's A112 section 3, from its peer checks of step 2 (Q0149, Q0163).* Four points of

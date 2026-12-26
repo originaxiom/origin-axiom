@@ -38,3 +38,8 @@ def test_the_t_step_is_never_trivial_on_a_rational_line():
             a = F(r, s)
             if a.denominator != s: continue
             assert (66 * a * a + F(1, 4)).denominator != 1, a
+
+
+def test_the_kernels_by_a_second_road():
+    import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import a_second_reading_of_the_kernels as A      # P-524
+    w, other, plant = A.main(n=6); assert max(w.values()) < 1e-30 and other > 1e-4 and plant > 1

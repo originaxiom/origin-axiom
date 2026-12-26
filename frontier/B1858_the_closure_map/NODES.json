@@ -1520,7 +1520,7 @@
   "note": "Corrected at B1859: the claim page had said the golden is the unique metallic grammar with the door; B997 had bounded the ambient group, not the generated one.",
   "rows_live": {
    "P-318": "QUEUED",
-   "P-618": "QUEUED"
+   "P-618": "DONE"
   },
   "weave_or_thread": "list"
  },
@@ -4781,7 +4781,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 12,
+  "rank": 9,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-135": "QUEUED"
@@ -4805,7 +4805,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 11,
+  "rank": 8,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-156": "QUEUED"
@@ -4829,7 +4829,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 9,
+  "rank": 6,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-318": "QUEUED"
@@ -4853,7 +4853,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 10,
+  "rank": 7,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-320": "QUEUED"
@@ -4877,58 +4877,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 16,
+  "rank": 11,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-334": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:430",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "W74's CP-invariance of the surface frame rests on K5 (B1796) and possibly K4, the weight -1/2 count, unchecked.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-430 — "
-   ]
-  ],
-  "rows": [
-   "P-430"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 13,
-  "debt_class": "an unverified premise or seat result under a banked structural result",
-  "rows_live": {
-   "P-430": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:492",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "B1088 (c = 3l/2G, c = 6 sigma) and B1034's bridge in the gravity line rest on a boundary assumption the row questions.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-492 — "
-   ]
-  ],
-  "rows": [
-   "P-492"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 14,
-  "debt_class": "an unverified premise or seat result under a banked structural result",
-  "rows_live": {
-   "P-492": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -4949,34 +4901,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 6,
+  "rank": 4,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-516": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:524",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "B1656's frame and Step B's channel kernels (B1825) use the b_x+b_y dependence on a relay's say-so.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-524 — "
-   ]
-  ],
-  "rows": [
-   "P-524"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 5,
-  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
-  "rows_live": {
-   "P-524": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -4997,7 +4925,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 15,
+  "rank": 10,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-571": "QUEUED"
@@ -5021,34 +4949,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 7,
+  "rank": 5,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-589": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:618",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "GENESIS l. 262 and LAW_MAP l. 236 (m = 4 has the door) and five arcs lag the 2026-10-23 sweep's answers.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-618 — "
-   ]
-  ],
-  "rows": [
-   "P-618"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 8,
-  "debt_class": "a false or stale statement in a foundation or front document",
-  "rows_live": {
-   "P-618": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5069,7 +4973,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 12,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-653": "QUEUED"
@@ -5093,7 +4997,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 18,
+  "rank": 13,
   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
   "rows_live": {
    "P-757": "QUEUED"
@@ -5117,7 +5021,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 14,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-772": "QUEUED"
@@ -5141,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 20,
+  "rank": 15,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
@@ -5165,7 +5069,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 21,
+  "rank": 16,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-777": "QUEUED"
@@ -5189,7 +5093,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 22,
+  "rank": 17,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-804": "QUEUED"
@@ -5213,7 +5117,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 23,
+  "rank": 18,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-806": "QUEUED"
@@ -5237,7 +5141,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 24,
+  "rank": 19,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-808": "QUEUED"
@@ -5261,7 +5165,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 25,
+  "rank": 20,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-810": "QUEUED"
@@ -5285,7 +5189,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 26,
+  "rank": 21,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-811": "QUEUED"
@@ -5309,7 +5213,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 27,
+  "rank": 22,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5333,7 +5237,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 28,
+  "rank": 23,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5357,7 +5261,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 29,
+  "rank": 24,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
@@ -5381,34 +5285,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 30,
+  "rank": 25,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-821": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:864",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "the canonical end's table (B1927) returns a nearest value below its lower edge with no flag, and is off its own law by 4.4e-3 below the unit circle: the landed frame runs (B1928, B1940, B1941, B1944, B1945, B1946, B1949) are owed a sweep for points read there.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-864 — "
-   ]
-  ],
-  "rows": [
-   "P-864"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 1,
-  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
-  "rows_live": {
-   "P-864": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5429,7 +5309,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 2,
+  "rank": 1,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-865": "QUEUED"
@@ -5453,7 +5333,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 4,
+  "rank": 3,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-869": "QUEUED"
@@ -5477,7 +5357,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 3,
+  "rank": 2,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-876": "QUEUED"
@@ -5501,7 +5381,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 31,
+  "rank": 26,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

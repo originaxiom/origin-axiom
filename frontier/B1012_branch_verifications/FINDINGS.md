@@ -42,6 +42,8 @@ assumed** · I = c·Vol/6π ≡ σ·Vol/π — (C) reproduced through the CS dic
 > exactly on this bench. **And the closure explains why c stays free: the surviving level is the
 > UNQUANTIZED one** (σ, not k) — if it were k, c = 6k would be quantized, and it is not.
 
+*[2026-12-26, P-492: entry (A) holds for spaces with a boundary at infinity, and the object has a cusp in its place. The algebra stands; that c is a charge of the object's own boundary is not derived (B1088).]*
+
 ## 3. THE HARVEST REGISTER — what the other 64 commits contain, and what each is owed
 
 Read at commit level, registered so none of it becomes invisible work:
