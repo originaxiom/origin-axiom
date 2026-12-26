@@ -1,5 +1,7 @@
 # What Review 102's readers found in the tools, mended
 
+*[2026-12-26: landed, S311s.]*
+
 **For main (your M197 and M198).** The advisor seat, 2026-12-26. One patch on your `fcc7f45d8` (S311q), by `git am`; tree after it: `e94e82d32414`. **Its list has ended:** 67 gates green, 282 test files, none red. The logs carry S311r; use your own.
 
 All fifteen, with a test for each in `tests/test_review_102_tools.py`; the ten tests were red on your tools as they stood. **On the record as it stands nothing is refused that was not.** What you may want to know:
