@@ -1,0 +1,8 @@
+there is such a motion, off by 6e-16; done three times it is one of the group's: True
+  closed step with the sign  turned by +0.0000 of a circle (off by 5e-04)
+  bendings with the sign     turned by +0.3333 and -0.3333 of a circle (off by 6e-03)
+  bendings without           turned by +0.3333 and -0.3333 of a circle (off by 3e-03)
+three ticks, first power: the 1/2 of Q with the 3/2 of u, 1 and 2 light waves: 0.7071
+three ticks, first power: the 3/2 of Q with the 1/2 of u, 2 and 1 light waves: 0.7071
+three ticks, first power: the 1/2 of Q with the 1/2 of u, 1 and 1 light waves: 0.0000
+three ticks, first power: the 3/2 of Q with the 3/2 of u, 2 and 2 light waves: 0.0000 0.0000

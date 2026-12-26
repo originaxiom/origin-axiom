@@ -1,0 +1,18 @@
+at a place: V leaves the 1/2 for the 3/2 and back: True; the size goes to a direction only: True; a number and a bending are never joined: True; the difference of a closed step on the 3/2 is a bending's kind only: True
+FFFFFL, sign (1, 1), polynomials to degree 16. The solver on a case that is known (a third of the closed step): off by 1e-03, left over 3e-04
+third power: what V* leaves is 0.000+0.250i times half the change of the step's square, off by 4e-06; with a number on the size it is met by a number: 0.125-0.000i of the square
+   the size with the two bendings at the third power: [0. 0.], and at no place more than 1e-17
+fifth power: the two heavy waves close to 2e-03 and 2e-03; V* leaves nothing outside the 1/2 (1e-18)
+   the size with the two bendings, over the size of the heavy wave: [0.3852 0.2882], from sampling alone [0.0056 0.0044]; together 0.481
+at a place: V leaves the 1/2 for the 3/2 and back: True; the size goes to a direction only: True; a number and a bending are never joined: True; the difference of a closed step on the 3/2 is a bending's kind only: True
+LLFFLFFF, sign (1, 1), polynomials to degree 15. The solver on a case that is known (a third of the closed step): off by 4e-03, left over 9e-04
+third power: what V* leaves is 0.000+0.250i times half the change of the step's square, off by 8e-06; with a number on the size it is met by a number: 0.125-0.000i of the square
+   the size with the two bendings at the third power: [0. 0.], and at no place more than 2e-17
+fifth power: the two heavy waves close to 1e-02 and 8e-03; V* leaves nothing outside the 1/2 (3e-18)
+   the size with the two bendings, over the size of the heavy wave: [0.2943 0.1703], from sampling alone [0.0083 0.0043]; together 0.340
+at a place: V leaves the 1/2 for the 3/2 and back: True; the size goes to a direction only: True; a number and a bending are never joined: True; the difference of a closed step on the 3/2 is a bending's kind only: True
+LFLFLF, sign (1, 1), polynomials to degree 18. The solver on a case that is known (a third of the closed step): off by 3e-03, left over 4e-04
+third power: what V* leaves is -0.000+0.250i times half the change of the step's square, off by 7e-06; with a number on the size it is met by a number: 0.125+0.000i of the square
+   the size with the two bendings at the third power: [0. 0.], and at no place more than 5e-18
+fifth power: the two heavy waves close to 7e-03 and 2e-03; V* leaves nothing outside the 1/2 (3e-19)
+   the size with the two bendings, over the size of the heavy wave: [0.0168 0.0011], from sampling alone [0.0034 0.0034]; together 0.017

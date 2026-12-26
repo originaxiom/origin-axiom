@@ -72,7 +72,7 @@ Without differences a letter with a direction joins an own spin j to j + 1 or j 
 
 ## Where to hit it
 
-1. *"To first order."* The third power of the value, through heavy waves, and what goes round the history give the two others something. How much is a question of sizes.
+1. *"To first order."* Heavy waves, with higher powers of the value, and what goes round the history give the two others something. *(Corrected 11:31 UTC: here stood "the third power". By the law without differences heavy waves give one of them something with the fifth power, and the other never: THE_LONGER_WAY.md.)* How much is a question of sizes.
 2. *The two special points.* Terms there with four differences or more are not covered by C; with fewer they change nothing.
 3. *Premise 2.* A label that has nothing to do with the history's turning is covered in A only.
 4. *Premise 1.* If T does not do the same to all five letters, families are not whole, and Q and u can come from different tens.
