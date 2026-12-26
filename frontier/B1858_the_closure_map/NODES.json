@@ -749,7 +749,7 @@
   "pins": [
    [
     "GENESIS.md",
-    "- **GAP2, the ends.** Chiral counts live at cusps"
+    "- **GAP2, the ends.** **[v1.71]** In these frames, chiral counts live at cusps"
    ]
   ],
   "rows": [],
@@ -824,7 +824,7 @@
   "arcs": [],
   "note": "",
   "rows_live": {
-   "P-138": "QUEUED"
+   "P-138": "DONE"
   },
   "weave_or_thread": "weave"
  },
@@ -4781,34 +4781,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 25,
+  "rank": 22,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-135": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:138",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "GENESIS GAP5 (line 378) still says 'no free dimensionless constant'; LAMBDA_POSITION line 26 unscoped.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-138 — "
-   ]
-  ],
-  "rows": [
-   "P-138"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 16,
-  "debt_class": "a false or stale statement in a foundation or front document",
-  "rows_live": {
-   "P-138": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -4829,7 +4805,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 24,
+  "rank": 21,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-156": "QUEUED"
@@ -4853,7 +4829,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 11,
+  "rank": 10,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-318": "QUEUED"
@@ -4877,7 +4853,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 15,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-319": "QUEUED"
@@ -4901,7 +4877,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 15,
+  "rank": 14,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-320": "QUEUED"
@@ -4925,7 +4901,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 29,
+  "rank": 26,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-334": "QUEUED"
@@ -4949,7 +4925,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 12,
+  "rank": 11,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-427": "QUEUED"
@@ -4973,7 +4949,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 26,
+  "rank": 23,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-430": "QUEUED"
@@ -4997,7 +4973,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 27,
+  "rank": 24,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-492": "QUEUED"
@@ -5021,7 +4997,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 8,
+  "rank": 7,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-516": "QUEUED"
@@ -5045,7 +5021,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 7,
+  "rank": 6,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-524": "QUEUED"
@@ -5069,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 28,
+  "rank": 25,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-571": "QUEUED"
@@ -5093,7 +5069,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 13,
+  "rank": 12,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-579": "QUEUED"
@@ -5117,7 +5093,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 14,
+  "rank": 13,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-581": "QUEUED"
@@ -5141,7 +5117,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 9,
+  "rank": 8,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-589": "QUEUED"
@@ -5189,7 +5165,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 23,
+  "rank": 20,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
    "P-602": "QUEUED"
@@ -5213,34 +5189,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 16,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
    "P-603": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:605",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "GENESIS v1.12 (l. 481) and COSMOLOGY_LEDGER row 4 call checked work unchecked (B1208 LEG 4).",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-605 — "
-   ]
-  ],
-  "rows": [
-   "P-605"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 18,
-  "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
-  "rows_live": {
-   "P-605": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5261,7 +5213,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 20,
+  "rank": 17,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
    "P-607": "QUEUED"
@@ -5285,7 +5237,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 21,
+  "rank": 18,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
    "P-608": "QUEUED"
@@ -5309,34 +5261,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 22,
+  "rank": 19,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
    "P-609": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:610",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "C8 (B1796, B1797, GENESIS v1.59) uses the whole cusp unit where W134 says 17/24; P-302 closed while B1736 says K2 not re-derived.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-610 — "
-   ]
-  ],
-  "rows": [
-   "P-610"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 6,
-  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
-  "rows_live": {
-   "P-610": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5357,7 +5285,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 10,
+  "rank": 9,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-618": "QUEUED"
@@ -5381,7 +5309,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 31,
+  "rank": 28,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-643": "QUEUED"
@@ -5405,7 +5333,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 30,
+  "rank": 27,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-653": "QUEUED"
@@ -5429,7 +5357,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 32,
+  "rank": 29,
   "debt_class": "added at S305 (the closure prepared)",
   "rows_live": {
    "P-687": "QUEUED"
@@ -5453,7 +5381,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 33,
+  "rank": 30,
   "debt_class": "added at S306k (the web seat's open-book relay)",
   "rows_live": {
    "P-733": "QUEUED"
@@ -5477,7 +5405,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 34,
+  "rank": 31,
   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
   "rows_live": {
    "P-757": "QUEUED"
@@ -5501,7 +5429,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 35,
+  "rank": 32,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-772": "QUEUED"
@@ -5525,7 +5453,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 36,
+  "rank": 33,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
@@ -5549,7 +5477,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 37,
+  "rank": 34,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-777": "QUEUED"
@@ -5573,7 +5501,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 38,
+  "rank": 35,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-804": "QUEUED"
@@ -5597,7 +5525,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 39,
+  "rank": 36,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-806": "QUEUED"
@@ -5621,7 +5549,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 40,
+  "rank": 37,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-808": "QUEUED"
@@ -5645,7 +5573,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 41,
+  "rank": 38,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-810": "QUEUED"
@@ -5669,7 +5597,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 42,
+  "rank": 39,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-811": "QUEUED"
@@ -5693,7 +5621,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 43,
+  "rank": 40,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5717,7 +5645,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 44,
+  "rank": 41,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5741,7 +5669,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 45,
+  "rank": 42,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
@@ -5765,7 +5693,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 46,
+  "rank": 43,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-821": "QUEUED"
@@ -5789,34 +5717,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 47,
+  "rank": 44,
   "debt_class": "added on 2026-11-12 with the owner's word of that day (P-825)",
   "rows_live": {
    "P-827": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:839",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "the foundation's § 6 sentence (v1.55) and its FK12 row disagree on what FK12 keeps; WP-1.9 is governed by the row until the two are reconciled by adoption.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-839 — "
-   ]
-  ],
-  "rows": [
-   "P-839"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 48,
-  "debt_class": "added on 2026-11-13 (S306p)",
-  "rows_live": {
-   "P-839": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5933,7 +5837,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 49,
+  "rank": 45,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

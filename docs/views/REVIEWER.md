@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1799** |
-| words of findings prose | **1,736,710** |
+| research arcs with findings | **1800** |
+| words of findings prose | **1,737,231** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1799** (100.0 %) |
+| arcs carrying an authored verdict | **1800** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1287 |
+| PROVED | 1288 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |

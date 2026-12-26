@@ -219,13 +219,13 @@
 | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
 | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
 
-## The register's open debts, by class (49)
+## The register's open debts, by class (45)
 
 | class | debts | the first by load |
 |---|---|---|
-| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 8 | P-864: the canonical end's table (B1927) returns a nearest value below its lower edge with no flag, and is off its own law by 4.4e-3 below the unit circle: t |
-| a false or stale statement in a foundation or front document | 9 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
-| a check that cannot fail, an instrument or a seal claim under a banked result | 6 | P-605: GENESIS v1.12 (l. 481) and COSMOLOGY_LEDGER row 4 call checked work unchecked (B1208 LEG 4). |
+| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 7 | P-864: the canonical end's table (B1927) returns a nearest value below its lower edge with no flag, and is off its own law by 4.4e-3 below the unit circle: t |
+| a false or stale statement in a foundation or front document | 8 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
+| a check that cannot fail, an instrument or a seal claim under a banked result | 5 | P-603: LAW_MAP's rank-obstruction row (l. 378) and B964's filing lag their own retraction and the Wilson-line closings. |
 | an unverified premise or seat result under a banked structural result | 6 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
 | added by B1833 (S300; the brainstorms re-read) | 2 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
 | added at S305 (the closure prepared) | 1 | P-687: B1839's census rests on the Higgs-twist class cache (checked numerically by its C1, unproved) and has no independent third opinion. |
@@ -235,5 +235,4 @@
 | added on 2026-11-11 (S306p) | 5 | P-777: 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by fami |
 | added on 2026-11-12 (S306p) | 5 | P-811: the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arc |
 | added on 2026-11-12 with the owner's word of that day (P-825) | 1 | P-827: the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and |
-| added on 2026-11-13 (S306p) | 1 | P-839: the foundation's § 6 sentence (v1.55) and its FK12 row disagree on what FK12 keeps; WP-1.9 is governed by the row until the two are reconciled by adop |
 | added on 2026-11-24 (S306p, Review 86) | 1 | P-881: the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session f |

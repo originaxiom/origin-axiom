@@ -1,5 +1,11 @@
 # Changelog
 
+## S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)
+
+- **`GENESIS.md` says in eighteen places what the record has answered since November, and in a new section 0a where the work stands now.** No premise falls, no item is added and no status changes. Read by main line beside line before it was built.
+- Among them: the puncture is verified (Q0033); the abelian quotient is out at the common point (B1910); the one self-consistent outcome is the common point, if the loop closes as B1988 reads it; and a hand of the waves on closed histories (B2064) is told apart from a hand of the point.
+- P-138, P-605, P-610, P-730 and P-839 are DONE; P-320 keeps what needs a second computation. GM5b's word waits for the author. 45 debts are left.
+
 ## S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)
 
 - **Speculations, philosophy and story have a line at their heads,** and so have the pages of `knowledge/` that say what the record has since taken back: that three generations are forced (B1253), that the twofold bits are one (B1174), that a relation

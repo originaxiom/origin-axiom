@@ -229,7 +229,7 @@ zero), while the heterotic-dressing route kills the same coupling to an exact ra
 nonzero coupling component, and whether either is protected from decaying into visible-sector states
 by any of the object's own forced discrete structure (the c-bit ℤ/2, the r-label ℤ/2, the E₆ center
 ℤ/3, or γ₅) — the minimal requirement for *any* dark-matter candidate, stability — **has never been
-checked.** **First probe, unasked as of this ledger:** does any forced discrete symmetry of the
+checked.** *[2026-12-26: checked since. B1208, LEG 4, made the cloud seat's stronger census (memo 123) again on main's own weights, and it agrees entry for entry: none of the root's forced discrete symmetries keeps N1 or N2 stable, by their characters. What follows is as it was written.]* **First probe, unasked as of this ledger:** does any forced discrete symmetry of the
 object act as a stabilizing parity on N1 or N2 that forbids their decay channels into the visible
 27's charged content? Not run; this is the row's genuinely open computable question, not a wall.
 

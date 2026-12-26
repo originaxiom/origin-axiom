@@ -3997,7 +3997,7 @@ PUBLIC_FACE_HELD = {      # the counts of 2026-11-13, page by page and word by w
     # docs/MAIN_GOAL.md: at zero since C14's seventh patch (2026-11-13)
     # knowledge/INDEX.md: at zero since C14's third patch (2026-11-13)
     'docs/THE_PROGRAMME_SO_FAR.md': {'card': 6, 'lane': 7, 'main': 38, 'owner': 26, 'relay': 1, 'ruled': 8, 'ruling': 10, 'seat': 27},
-    'GENESIS.md': {"a session's name": 1, 'card': 7, 'lane': 38, 'main': 341, 'owner': 86, 'relay': 15, 'ruled': 27, 'ruling': 39, 'seat': 202},
+    'GENESIS.md': {"a session's name": 1, 'card': 7, 'lane': 37, 'main': 339, 'owner': 86, 'relay': 15, 'ruled': 27, 'ruling': 39, 'seat': 201},      # lowered 2026-12-26, version 1.71
     'ROADMAP.md': {"a session's name": 1, 'card': 5, 'cc': 3, 'lane': 12, 'main': 35, 'owner': 38, 'relay': 2, 'ruled': 5, 'ruling': 7, 'seat': 44},
     'docs/MASTERPLAN.md': {"a session's name": 1, 'card': 4, 'cc': 5, 'lane': 12, 'main': 37, 'owner': 41, 'relay': 1, 'ruled': 5, 'ruling': 6, 'seat': 44},
     'docs/workdesk/README.md': {'main': 13, 'relay': 3, 'ruling': 1, 'seat': 16},

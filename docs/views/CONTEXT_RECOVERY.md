@@ -99,16 +99,16 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1799 |
-| … PROVED | 1287 |
+| arcs with a verdict file | 1800 |
+| … PROVED | 1288 |
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 950 |
-| … “QUEUED” | 299 |
+| … “QUEUED” | 294 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 605 |
+| … “DONE” | 610 |
 | … “DECLINED” | 42 |
 | harvest rows (the last number) | 2363 |
 | the Standard Model's 19 derived | 0 |
@@ -120,6 +120,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2103 | PROVED | “ALL PATHS AT ONCE, AND NONE CHOSEN (PROVED by McShane and Bowditch; made again from the geometry; data-free; every history stands in it): give the two records any lengths and set out from the hole straight ahead, no dir…” |
 | B2102 | PROVED | “ASKED IN ITS OWN WORDS, WHAT DOES A HISTORY DO? (PROVED, known mathematics made again; data-free; no history picked): when what is written reads the same both ways either letter may be put, and then the least is written…” |
 | B2101 | PROVED | “WHAT MOVES A LETTER, AS A FIELD (PROVED; main under seal, agy-exp blind; data-free): in the law of a field of matter that is its own opposite and whose hand goes by the degree along a closed odd history, one change of a…” |
+| B2100 | PROVED | “THE FOUNDATION AT VERSION 1.71: WHAT THE RECORD HAS ANSWERED SINCE, AND WHERE THE WORK STANDS NOW. Eighteen places say what they did not know, a new section 0a says what of the page the work since 2026-12-24 uses, five…” |
 | B2099 | PROVED | “REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE…” |
 | B2098 | PROVED | “WHICH WAY OF THE TURN HAS A FIELD BEHIND IT (PROVED; found by a cold reader of Review 101, proved again by main, sm3 hostile; data-free): a field on a closed odd history has both parities of degree and letters, and all…” |
 | B2097 | PROVED | “WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind, sm3 hostile; data-free): if a field is its own opposite, in four further directions, a turn of a history's three has to take an odd number of let…” |
@@ -128,13 +129,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2094 | PROVED | “ONE TURN CAN HOLD BOTH DISTINCTIONS, IF IT IS NOTHING ONLY WHEN DONE SIX TIMES (PROVED; main under seal, agy-exp blind with a proof for every order; data-free): on a closed odd history closed with an axis of order n, wi…” |
 | B2093 | PROVED | “THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED for theorems 1 to 3; read hostilely by sm3, M53; data-free): a phase of order three that some of the five letters carry alike and the others not at all is carried by th…” |
 | B2092 | PROVED | “WHAT STANDS IF NOTHING IS CHOSEN (PROVED; sm2's, at the author's question; checked hostilely by agy-002; main's proof was under seal; data-free): for every closed odd history whose trace is not nothing, taken as words a…” |
-| B2091 | PROVED | “ONE TURN, AND ONE DISTINCTION FOR MOST OF THE LIST (PROVED for its theorems; main under seal, found blind by sm3 and, for groups of changes, by agy-exp; data-free): the measure of a closed odd history and five letters s…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 126)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
 
 - **P-950** (LEAD, 2026-12-26) — “ALL PATHS TOGETHER, WHERE THE HOLE IS CLOSED AS THIS LINE CLOSES IT (B2103, What stands against it, 5.) With the hole left open the shares cancel over two rounds, and one side of them is one over the…”
 - **P-949** (LEAD, 2026-12-26) — “WHAT DO THE OTHER SEEDS DO? (B2102, section 7.) Every ring of two letters is a seed with a history, and all closed histories that this record has asked grow from the least seed, a single letter, whic…”
@@ -179,6 +179,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
 - “S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
 - “S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
 - “S311e TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
@@ -186,7 +187,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
 - “S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
 - “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
-- “S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)”
 
 ## The latest campaign line
 
@@ -196,7 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | check | count | first items |
 |---|---|---|
-| arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 42 | B1840_the_principled_ends, B1842_the_closure_instruments, B2100_the_foundation_at_version_1_71, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program |
-| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 168 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
+| arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
+| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 170 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
 | register rows not in the 7-cell form | 0 | — |
 

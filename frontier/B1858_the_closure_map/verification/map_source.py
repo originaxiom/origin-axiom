@@ -177,7 +177,7 @@ N("G:FK15", "3 weave", "fork", "OPEN", "The field's genesis: forced to exist, no
 N("G:GAP1", "3 weave", "gap", "OPEN", "The dictionary: no frame is derived; until one is, a count is mathematics about a flat bundle.",
   [(GEN, "- **GAP1, the dictionary.** No frame is derived (I-26).")])
 N("G:GAP2", "3 weave", "gap", "OPEN", "The ends: chiral counts live at cusps and depend on an end condition that is chosen.",
-  [(GEN, "- **GAP2, the ends.** Chiral counts live at cusps")])
+  [(GEN, "- **GAP2, the ends.** **[v1.71]** In these frames, chiral counts live at cusps")])
 N("G:GAP3", "3 weave", "gap", "OPEN", "The source: chirality sits on non-split bundles, which carry no harmonic metric without a source; no report derives the source.",
   [(GEN, "- **GAP3, the source.** Chirality sits on non-split bundles"), (GEN, "No report derives the source.")])
 N("G:GAP4", "3 weave", "gap", "OPEN", "Selection and coincidence: a selection rule and a null model must be fixed before a match counts; nothing on the record clears the bar.",

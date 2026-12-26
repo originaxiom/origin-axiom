@@ -17,6 +17,10 @@ def check(names=("checks_open_leads.json", "checks_backlog_cloud.json", "checks_
             if cache[p] is None and p.startswith("audit/"):
                 continue      # the gitignored audit room (L185's evidence that its answer lives only there): main's tree only
             n += 1
+            if p == "GENESIS.md" and norm(o["quote"]) not in cache[p]:      # 2026-12-26: the foundation moves on by versions; a quote of November is asked of the
+                sys.path.insert(0, str(ROOT / "scripts" / "checks"))        # page as it stood at 1.70, which its later locks give back to the letter (version 1.71 mends row 189)
+                import foundation_versions
+                cache["GENESIS.md"] = cache[p] + " " + norm(foundation_versions.page_at((1, 70)))
             if cache[p] is None or norm(o["quote"]) not in cache[p]:
                 bad.append((name, o.get("lead") or o.get("row"), p))
     return n, bad

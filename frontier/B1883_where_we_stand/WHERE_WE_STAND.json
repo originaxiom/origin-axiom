@@ -21,9 +21,9 @@
   "status": "NOT STARTED"
  },
  "map": {
-  "debts": 49,
-  "debts_joined_to_nothing": 42,
-  "nodes": 244,
+  "debts": 45,
+  "debts_joined_to_nothing": 40,
+  "nodes": 240,
   "nodes_that_need_a_path": 136
  },
  "milestones": [
@@ -170,11 +170,6 @@
     "WP-0.9",
     "NOT STARTED",
     "Labels as strong as the content"
-   ],
-   [
-    "WP-1.9",
-    "NOT STARTED",
-    "The register, the deck and the join between states"
    ]
   ],
   "ids": [
@@ -187,10 +182,9 @@
    "WP-0.5",
    "WP-0.7",
    "WP-0.8",
-   "WP-0.9",
-   "WP-1.9"
+   "WP-0.9"
   ],
-  "not_started": 3,
+  "not_started": 2,
   "started": 8
  },
  "put_in_by_hand": {
@@ -228,12 +222,12 @@
  "ready_for_the_final_reading": false,
  "register": {
   "by_kind": {
-   "DEBT": 49,
+   "DEBT": 45,
    "LEAD": 167,
-   "PROCESS": 86,
+   "PROCESS": 85,
    "UNTYPED": 1
   },
-  "open": 303,
+  "open": 298,
   "owner_calls_open": [],
   "points": 950
  },

@@ -1,0 +1,47 @@
+{
+ "id": "B2100",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2070",
+  "B1248",
+  "B1910",
+  "B1988",
+  "B2053",
+  "B2055",
+  "B2064",
+  "B1208"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat's card Q0033 (VERIFIED by two banking seats) and Q0043 (returned; the two verdicts read); the web seat's W-F17 (harvest rows 1810, 1822); the SM seat's SM-C14 (row 1814, PROVISIONAL)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "the building session, cld-advisor, at main's word in M179 and M182 (register row P-320)",
+ "scope": {
+  "frame": "none (the foundation's statement)",
+  "object": "GENESIS.md at version 1.71: eighteen places, a section 0a, five pointers",
+  "reach": "general",
+  "hypotheses": "no computation is made here; each place cites the arc or the verdict that it takes its sentence from"
+ },
+ "claim_one_line": "THE FOUNDATION AT VERSION 1.71: WHAT THE RECORD HAS ANSWERED SINCE, AND WHERE THE WORK STANDS NOW. Eighteen places say what they did not know, a new section 0a says what of the page the work since 2026-12-24 uses, five pointers are corrected; no item is added and no status changes; the script gives the version from 1.70 and takes it back to the letter. 0 of 19.",
+ "weave_or_thread": "n/a (the foundation's own page)",
+ "labels": [
+  {
+   "label": "RECORD",
+   "of": "what eighteen places of the foundation say of results that stand on the record",
+   "scope": "the page GENESIS.md; no computation",
+   "by": "section 1, and the arc or verdict named at each place"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that the puncture of GM4 is read as a consequence of the carrier",
+   "scope": "a reading of P019's A5, for the tick and its square",
+   "by": "section 2"
+  }
+ ],
+ "opens_frame": false
+}

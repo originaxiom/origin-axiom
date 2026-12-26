@@ -25,7 +25,7 @@ by a quote that the builder checks.*
 | LANE-PROPOSED | a seat's hand proof, count or estimate, unreviewed; not verified on main | 7 |
 | LANE-INPUT | an input the seat's own ledger prices as supplied, unselected or unearned | 7 |
 | DUTY | something the full goal requires and nobody has done | 16 |
-| DEBT | a result the record uses is owed a check or a correction | 49 |
+| DEBT | a result the record uses is owed a check or a correction | 45 |
 | CLOSURE | one missing dependency under several names | 11 |
 
 ## 0. The principle
@@ -83,7 +83,7 @@ by a quote that the builder checks.*
 | G:GAP2 | OPEN | weave | The ends: chiral counts live at cusps and depend on an end condition that is chosen. | GENESIS.md |
 | G:GAP3 | OPEN | weave | The source: chirality sits on non-split bundles, which carry no harmonic metric without a source; no report derives the source. | GENESIS.md |
 | G:GAP4 | OPEN | weave | Selection and coincidence: a selection rule and a null model must be fixed before a match counts; nothing on the record clears the bar. | GENESIS.md |
-| G:GAP5 | OPEN | weave | Dynamics: nothing on the record has been turned into a potential, a breaking or a running that fixes a value. | GENESIS.md; P-138 (QUEUED) |
+| G:GAP5 | OPEN | weave | Dynamics: nothing on the record has been turned into a potential, a breaking or a running that fixes a value. | GENESIS.md; P-138 (DONE) |
 | G:GAP6 | OPEN | weave | The flatness: a flat frame reaches discrete data through the boundary and cannot reach continuous moduli. | GENESIS.md |
 | G:PF5 | OPEN | weave | The claim: the whole has one self-consistent outcome, one orbit of the whole. It is what the programme sets out to establish; nothing is derived from it. Symmetry cannot supply the outcome, and neither can the greatest reading. | GENESIS.md; B1867; B1881; P-761 (QUEUED); P-767 (QUEUED); P-776 (QUEUED) |
 | TAG:LAMBDA | TAGGED | weave | Λ, the dictionary's link, is a tagged working postulate: results computed with it carry 'given Λ'. | GENESIS.md |
@@ -307,54 +307,50 @@ by a quote that the builder checks.*
 | 3 | P-876 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | the seats' older deliveries that main's ledger records as received, registered or not read: 320 files outside the register [corrected 2026-11-18, later, at the web seat's sections 25.4 and 26.2 (c), (f): matched by path, 337 outside it, 9 named by a bare name several files share, 17 not found] (B1957's older_rows_sweep.py), taken in by the web seat's rule; first agy-002's branch of 2026-11-11 (lane agy-002-sync, 1,064 statements, P-781's owed checks among them). The harvest is not complete while it is open. |
 | 4 | P-869 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | the full suite on a clean clone found six real faults that the landing's own tests do not see (mended); owed: the same run at a head that carries the mends, and a lock for each of the six shapes in the landing's set. |
 | 5 | P-596 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | P-355's list and P-568's relation count (f(d) = 2) rest on the web seat's runs; B1809's owed count. |
-| 6 | P-610 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | C8 (B1796, B1797, GENESIS v1.59) uses the whole cusp unit where W134 says 17/24; P-302 closed while B1736 says K2 not re-derived. |
-| 7 | P-524 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | B1656's frame and Step B's channel kernels (B1825) use the b_x+b_y dependence on a relay's say-so. |
-| 8 | P-516 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | IDENTIFICATION_LEDGER and the identification-completeness lock; B1825 depends on B1814 and B1810, which read singular values as masses. |
-| 9 | P-589 | a false or stale statement in a foundation or front document | Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS and THE_WEAVE (IDENTIFICATION_LEDGER and KIND_TABLE screened clean). |
-| 10 | P-618 | a false or stale statement in a foundation or front document | GENESIS l. 262 and LAW_MAP l. 236 (m = 4 has the door) and five arcs lag the 2026-10-23 sweep's answers. |
-| 11 | P-318 | a false or stale statement in a foundation or front document | THE_CLAIM section 1, GENESIS F-MC, LAW_MAP rows 236/419/427 and THEOREM_REGISTRY carry B997 uniqueness etc. |
-| 12 | P-427 | a false or stale statement in a foundation or front document | B723's PROVED verdict (after three clause retractions), CLAIMS.md C-cal (line 147) and paths/PATHS.md are cited records. |
-| 13 | P-579 | a false or stale statement in a foundation or front document | Front-document headline '0 of 19' in logs and the scoreboard, and WHAT_WOULD_COUNT's tiers. |
-| 14 | P-581 | a false or stale statement in a foundation or front document | The structural package grades (B862, B727 line) in GENESIS-level claims. |
-| 15 | P-320 | a false or stale statement in a foundation or front document | GENESIS FK3, FK5, F-MC, m000 row, GAP6, GM4 lag the record. |
-| 16 | P-138 | a false or stale statement in a foundation or front document | GENESIS GAP5 (line 378) still says 'no free dimensionless constant'; LAMBDA_POSITION line 26 unscoped. |
-| 17 | P-319 | a false or stale statement in a foundation or front document | Frozen paper P9 cites B1479 and B1656, superseded by B1662 and B1658. |
-| 18 | P-605 | a check that cannot fail, an instrument or a seal claim under a banked result | GENESIS v1.12 (l. 481) and COSMOLOGY_LEDGER row 4 call checked work unchecked (B1208 LEG 4). |
-| 19 | P-603 | a check that cannot fail, an instrument or a seal claim under a banked result | LAW_MAP's rank-obstruction row (l. 378) and B964's filing lag their own retraction and the Wilson-line closings. |
-| 20 | P-607 | a check that cannot fail, an instrument or a seal claim under a banked result | B1195 stands PROVED with four cells failing their own lens; GC-25 and GC-22 are cited as proved, GC-22 in P3. |
-| 21 | P-608 | a check that cannot fail, an instrument or a seal claim under a banked result | LAW_MAP row 478 unscoped since R48-2; RETRACTIONS row 13 says a fact was never computed that was. |
-| 22 | P-609 | a check that cannot fail, an instrument or a seal claim under a banked result | OPEN_LEADS' ★★★★ L173 rests on a boundary-mode count the cloud seat called a one-ended artefact. |
-| 23 | P-602 | a check that cannot fail, an instrument or a seal claim under a banked result | B1225's reproduce.sh greps instead of computing; it backs T-NO-CANONICAL-SELECTOR, T-IDENTIFICATION-IS-AN-INPUT and FK12. |
-| 24 | P-156 | an unverified premise or seat result under a banked structural result | B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
-| 25 | P-135 | an unverified premise or seat result under a banked structural result | B1650's condensate test and Simpson table are cited conditionally on H-RES. |
-| 26 | P-430 | an unverified premise or seat result under a banked structural result | W74's CP-invariance of the surface frame rests on K5 (B1796) and possibly K4, the weight -1/2 count, unchecked. |
-| 27 | P-492 | an unverified premise or seat result under a banked structural result | B1088 (c = 3l/2G, c = 6 sigma) and B1034's bridge in the gravity line rest on a boundary assumption the row questions. |
-| 28 | P-571 | an unverified premise or seat result under a banked structural result | The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03). |
-| 29 | P-334 | an unverified premise or seat result under a banked structural result | Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10). |
-| 30 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
-| 31 | P-643 | added by B1833 (S300; the brainstorms re-read) | THE_FINAL_ATTACK states pre-registered successors (the towers on NO SUPPORT; the gauge couplings after the nine) the record did not take. |
-| 32 | P-687 | added at S305 (the closure prepared) | B1839's census rests on the Higgs-twist class cache (checked numerically by its C1, unproved) and has no independent third opinion. |
-| 33 | P-733 | added at S306k (the web seat's open-book relay) | B1010's consolidation list cites B132's 'm = 1 uniquely coherent', computed under a same-handed convention whose m = 1 word is not LR. |
-| 34 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
-| 35 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
-| 36 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
-| 37 | P-777 | added on 2026-11-11 (S306p) | 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c). |
-| 38 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
-| 39 | P-806 | added on 2026-11-11 (S306p) | the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list. |
-| 40 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
-| 41 | P-810 | added on 2026-11-11 (S306p) | the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it. |
-| 42 | P-811 | added on 2026-11-12 (S306p) | the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead. |
-| 43 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
-| 44 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
-| 45 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
-| 46 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
-| 47 | P-827 | added on 2026-11-12 with the owner's word of that day (P-825) | the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and never value: each is owed a reading against the closure programme and the bar. |
-| 48 | P-839 | added on 2026-11-13 (S306p) | the foundation's § 6 sentence (v1.55) and its FK12 row disagree on what FK12 keeps; WP-1.9 is governed by the row until the two are reconciled by adoption. |
-| 49 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
+| 6 | P-524 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | B1656's frame and Step B's channel kernels (B1825) use the b_x+b_y dependence on a relay's say-so. |
+| 7 | P-516 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | IDENTIFICATION_LEDGER and the identification-completeness lock; B1825 depends on B1814 and B1810, which read singular values as masses. |
+| 8 | P-589 | a false or stale statement in a foundation or front document | Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS and THE_WEAVE (IDENTIFICATION_LEDGER and KIND_TABLE screened clean). |
+| 9 | P-618 | a false or stale statement in a foundation or front document | GENESIS l. 262 and LAW_MAP l. 236 (m = 4 has the door) and five arcs lag the 2026-10-23 sweep's answers. |
+| 10 | P-318 | a false or stale statement in a foundation or front document | THE_CLAIM section 1, GENESIS F-MC, LAW_MAP rows 236/419/427 and THEOREM_REGISTRY carry B997 uniqueness etc. |
+| 11 | P-427 | a false or stale statement in a foundation or front document | B723's PROVED verdict (after three clause retractions), CLAIMS.md C-cal (line 147) and paths/PATHS.md are cited records. |
+| 12 | P-579 | a false or stale statement in a foundation or front document | Front-document headline '0 of 19' in logs and the scoreboard, and WHAT_WOULD_COUNT's tiers. |
+| 13 | P-581 | a false or stale statement in a foundation or front document | The structural package grades (B862, B727 line) in GENESIS-level claims. |
+| 14 | P-320 | a false or stale statement in a foundation or front document | GENESIS FK3, FK5, F-MC, m000 row, GAP6, GM4 lag the record. |
+| 15 | P-319 | a false or stale statement in a foundation or front document | Frozen paper P9 cites B1479 and B1656, superseded by B1662 and B1658. |
+| 16 | P-603 | a check that cannot fail, an instrument or a seal claim under a banked result | LAW_MAP's rank-obstruction row (l. 378) and B964's filing lag their own retraction and the Wilson-line closings. |
+| 17 | P-607 | a check that cannot fail, an instrument or a seal claim under a banked result | B1195 stands PROVED with four cells failing their own lens; GC-25 and GC-22 are cited as proved, GC-22 in P3. |
+| 18 | P-608 | a check that cannot fail, an instrument or a seal claim under a banked result | LAW_MAP row 478 unscoped since R48-2; RETRACTIONS row 13 says a fact was never computed that was. |
+| 19 | P-609 | a check that cannot fail, an instrument or a seal claim under a banked result | OPEN_LEADS' ★★★★ L173 rests on a boundary-mode count the cloud seat called a one-ended artefact. |
+| 20 | P-602 | a check that cannot fail, an instrument or a seal claim under a banked result | B1225's reproduce.sh greps instead of computing; it backs T-NO-CANONICAL-SELECTOR, T-IDENTIFICATION-IS-AN-INPUT and FK12. |
+| 21 | P-156 | an unverified premise or seat result under a banked structural result | B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
+| 22 | P-135 | an unverified premise or seat result under a banked structural result | B1650's condensate test and Simpson table are cited conditionally on H-RES. |
+| 23 | P-430 | an unverified premise or seat result under a banked structural result | W74's CP-invariance of the surface frame rests on K5 (B1796) and possibly K4, the weight -1/2 count, unchecked. |
+| 24 | P-492 | an unverified premise or seat result under a banked structural result | B1088 (c = 3l/2G, c = 6 sigma) and B1034's bridge in the gravity line rest on a boundary assumption the row questions. |
+| 25 | P-571 | an unverified premise or seat result under a banked structural result | The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03). |
+| 26 | P-334 | an unverified premise or seat result under a banked structural result | Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10). |
+| 27 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+| 28 | P-643 | added by B1833 (S300; the brainstorms re-read) | THE_FINAL_ATTACK states pre-registered successors (the towers on NO SUPPORT; the gauge couplings after the nine) the record did not take. |
+| 29 | P-687 | added at S305 (the closure prepared) | B1839's census rests on the Higgs-twist class cache (checked numerically by its C1, unproved) and has no independent third opinion. |
+| 30 | P-733 | added at S306k (the web seat's open-book relay) | B1010's consolidation list cites B132's 'm = 1 uniquely coherent', computed under a same-handed convention whose m = 1 word is not LR. |
+| 31 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
+| 32 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
+| 33 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
+| 34 | P-777 | added on 2026-11-11 (S306p) | 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c). |
+| 35 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
+| 36 | P-806 | added on 2026-11-11 (S306p) | the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list. |
+| 37 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
+| 38 | P-810 | added on 2026-11-11 (S306p) | the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it. |
+| 39 | P-811 | added on 2026-11-12 (S306p) | the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead. |
+| 40 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
+| 41 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
+| 42 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
+| 43 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
+| 44 | P-827 | added on 2026-11-12 with the owner's word of that day (P-825) | the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and never value: each is owed a reading against the closure programme and the bar. |
+| 45 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
 
 ## The nodes that no edge joins
 
-25 of the 195 nodes that are not debts, and 42 of the 49 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+25 of the 195 nodes that are not debts, and 40 of the 45 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
 
 | id | layer | kind | grade |
 |---|---|---|---|

@@ -484,7 +484,6 @@
  },
  "debt_of": {
   "P-135": "WP-0.4",
-  "P-138": "WP-0.1",
   "P-156": "WP-0.4",
   "P-318": "WP-0.1",
   "P-319": "WP-0.1",
@@ -502,11 +501,9 @@
   "P-596": "WP-0.2",
   "P-602": "WP-0.3",
   "P-603": "WP-0.3",
-  "P-605": "WP-0.3",
   "P-607": "WP-0.3",
   "P-608": "WP-0.3",
   "P-609": "WP-0.3",
-  "P-610": "WP-0.2",
   "P-618": "WP-0.1",
   "P-643": "WP-0.1",
   "P-653": "WP-0.3",
@@ -526,7 +523,6 @@
   "P-820": "WP-0.7",
   "P-821": "WP-0.3",
   "P-827": "WP-0.1",
-  "P-839": "WP-1.9",
   "P-864": "WP-0.2",
   "P-865": "WP-0.2",
   "P-869": "WP-0.2",
@@ -2467,7 +2463,6 @@
    ],
    "closure_nodes": [],
    "debts": [
-    "P-138",
     "P-318",
     "P-319",
     "P-320",
@@ -2536,7 +2531,6 @@
     "P-516",
     "P-524",
     "P-596",
-    "P-610",
     "P-687",
     "P-864",
     "P-865",
@@ -2587,7 +2581,6 @@
    "debts": [
     "P-602",
     "P-603",
-    "P-605",
     "P-607",
     "P-608",
     "P-609",
@@ -3533,9 +3526,7 @@
    ],
    "blocks": [],
    "closure_nodes": [],
-   "debts": [
-    "P-839"
-   ],
+   "debts": [],
    "findings": [],
    "first": "each fork gets its deciding computation written down (GENESIS § 8 names them)",
    "given": [],
@@ -5204,8 +5195,8 @@
   "candidate_frame_joints": 14,
   "conditional_headlines_released_by_closing_one_choice": 0,
   "conditional_results": 19,
-  "debts": 49,
-  "debts_on_the_map_joined_to_nothing": 42,
+  "debts": 45,
+  "debts_on_the_map_joined_to_nothing": 40,
   "exits_by_kind": {
    "ADMITTED": 4,
    "BACK-EDGE NAMED": 6,
@@ -5241,7 +5232,7 @@
   "inputs_with_an_exit_on_the_table": 9,
   "lanes_supplied_inputs": 7,
   "map_dependencies_between_packages": 21,
-  "map_nodes": 244,
+  "map_nodes": 240,
   "nodes_assigned": 136,
   "nodes_needing_a_path": 136,
   "open_choices_under_each_conditional_headline": {
@@ -5289,8 +5280,7 @@
    "WP-0.5",
    "WP-0.7",
    "WP-0.8",
-   "WP-0.9",
-   "WP-1.9"
+   "WP-0.9"
   ],
   "present_inputs": 66,
   "relayed_rulings": 17,
@@ -5813,9 +5803,7 @@
     "G:GM2"
    ],
    "conditional": [],
-   "debts": [
-    "P-610"
-   ],
+   "debts": [],
    "not_counted": [],
    "packages": [
     "WP-1.4",

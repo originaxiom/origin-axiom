@@ -20446,6 +20446,20 @@
    "status": "open",
    "domain": "arithmetic"
   },
+  "B2100": {
+   "slug": "the foundation at version 1 71",
+   "motifs": [
+    "closing",
+    "golden"
+   ],
+   "refs": [
+    "P019"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "open",
+   "domain": "topology"
+  },
   "B2101": {
    "slug": "what has room in matters own law a force leaves the hand and keeps a length a scalar turns the hand so there is one force and sixty five scalars and none of them can part it",
    "motifs": [],
