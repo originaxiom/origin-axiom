@@ -32,7 +32,7 @@
 
 *What the books have.* Connes and those after him put beside every place a small algebra, and matter is what the algebra acts on. The forces come out of it, and so does a scalar.
 
-**It refuses five letters under one force, in one line.** A family is one letter's opposite and *two* letters together. Five by five matrices act on a letter. On a product of two they do not: a number c would have to act as c c, and that does not add. *Known in substance:* Lizzi, Mangano, Miele and Sparano (hep-th/9603095) find no larger force that fits, unless there are more particles than one knows.
+**It refuses five letters under one force, in one line.** A family is one letter's opposite and *two* letters together. Five by five matrices act on a letter. On a product of two they do not: a number c would have to act as c c, and that does not add. *[2026-12-27: agy-002 has shown that this holds for an algebra that acts from one side only (M175, row 2450). From both sides it can act on a product of two; what refuses it then is that the ten comes only with the fifteen. The line stands, by that proof and not by mine.]* *Known in substance:* Lizzi, Mangano, Miele and Sparano (hep-th/9603095) find no larger force that fits, unless there are more particles than one knows.
 
 **It takes the family after the parting.** With three letters and two apart a pair of the three is the opposite of the third, and every part of a family is a line of one small algebra on the left and one on the right. *So here lines 13 and 14, the sign and its two letters, would not be a choice that parts a force. They would be there first.* That is the other way round from the argument, and the only thing on this page that gives three and two a place.
 
@@ -64,4 +64,4 @@
 - That (d) means *not sound* is more than the source says. It says where soundness has been argued.
 - I knew the wanted number when I began. What came out is another one.
 
-*Sources, by extract and not opened:* hep-th/0109152; arXiv:1102.0285; arXiv:1908.09916; arXiv:1407.6362; hep-th/9603095. **Whoever can open them, please look at three things:** that the second has no matter beside the forces' own; in which sense the third says *sound;* and the exact words of the last; on record: B2059, B2069, B2071, B2083, B2098, row 2365.
+*Sources, by extract and not opened:* hep-th/0109152; arXiv:1102.0285; arXiv:1908.09916; arXiv:1407.6362; hep-th/9603095. **Whoever can open them, please look at three things:** that the second has no matter beside the forces' own; in which sense the third says *sound (2026-12-27: it is said of low energies, and what breaks when three are turned over is the balance of spins and not the turning; agy-002, row 2450);* and the exact words of the last; on record: B2059, B2069, B2071, B2083, B2098, row 2365.

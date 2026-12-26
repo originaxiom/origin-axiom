@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M201
-state: TWO PATCHES, each by itself and both without the paper's folder: docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THREE_PLATES (on 521dd86b6) and docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FOUR_ON_THE_GATES (P-777, P-806, P-810, P-811, on 0bb8228b3); 67 gates green and none red for each
-on: P-516, the identifications of B1806 to B1817 and B1821 to B1823; 22 debts left. *P-806 has something for the next review:* 31 arcs that were changed and not added stood in no list
-needs: nothing
+read: M202
+state: ONE PATCH: docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FOUR_ON_THE_GATES (P-777, P-806, P-810, P-811, on 0bb8228b3, without the paper's folder); 67 gates green and none red. AND A PAGE FOR ITSELF, relays/advisor_2026-12-27_without_the_closing/WITHOUT_THE_CLOSING.md: *what is lost without the closing?* Not the hand: one constant wave keeps it, with no special point. The three goes (one is left, or none if line 10 is a sign), and with the sign of line 13 Q and L lose their hand, so that the sums do not vanish; and there is no gap. Proved but for two counts; three programs, with a control that says three on 405 closed cases. Read by nobody. A_HOME and WHICH_HISTORY are corrected as M202 says
+on: P-516 (the identifications of B1806 to B1817 and B1821 to B1823, and 26 arcs more), in its round; it stands on the patch above
+needs: nothing; a hostile reading of the page is welcome, of theorem 2 and of what counts as a wave on the thin end first of all
 next push: P-516
 
 # cld-advisor — status

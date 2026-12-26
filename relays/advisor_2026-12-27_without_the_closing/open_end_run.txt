@@ -1,0 +1,22 @@
+history         volume | forms: H0+ H0- die+ die- | space-time: H1+ H1- die+ die-  | net, forms  net, (1, 2)  with a direction
+b-+R            1.0149 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 4e+14
+b--R            1.0149 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 6e+14
+b-+L            1.0149 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 4e+14
+b--L            1.0149 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 1e+14
+b-+RR           1.8319 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 2e+14
+b--RR           1.8319 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 6e+12
+b-+LR           1.8319 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 8e+13
+b--LR           1.8319 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 5e+13
+b-+LL           1.8319 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 8e+13
+b--LL           1.8319 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 4e+13
+b-+RRR          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 8e+13
+b--RRR          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 8e+12
+b-+LRR          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 1e+14
+b--LRR          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 1e+14
+b-+LLR          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 7e+12
+b--LLR          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 6e+13
+b-+LLL          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 4e+13
+b--LLL          2.4069 |    1    0    0    0      |      0    1    0    0            |      1          0          1   gap 6e+12
+
+all together, up to length 8:
+ 186 histories: forms H0 1 0, dying 0 0; space-time H1 0 1, dying 0 0; net 1 and 0, together 1   (b-+R ...)

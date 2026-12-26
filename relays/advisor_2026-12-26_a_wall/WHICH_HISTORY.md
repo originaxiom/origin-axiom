@@ -4,6 +4,8 @@
 
 ## What I see first
 
+*[2026-12-27: a fifth had been asked, and was missing on main's list and so on mine. The law of lengths says three ticks, classically, at the price of two lines, and it does not hold still at one loop (B2068, section 3; B2080; P-972). So one judge does point, and is paid for. And that cost pulls a ring shut is so with free phases; with the argument's sign it keeps away from long rows (row 2441; B2122).]*
+
 Four judges have been asked: the closing, the sums, the crowd, the cost. **All four do the same thing.** They stand outside, after everything is over, look at finished histories, and are to point at one. Each was a different judge. Nobody has changed the room.
 
 And the two that had any will at all, the crowd and the cost, went the same way: they pulled a ring shut until there was a hole. *What a judge likes best is not a history. It is that there be less of one:* the same step over and over, which is what a long row is, until it says nothing new and does not close any more.
@@ -49,7 +51,7 @@ One can ask what comes out if one takes what comes. For the remainder by five (B
 ## What I am not easy with
 
 1. *It just happened* can stop a question that has an answer. People have said it of things that had one. I would not close P-972 with this page.
-2. The argument puts in that a history is **closed.** Of all its lines that one has been doubted least, and it is the one that both willing judges pulled at. Before I asked again which, I would ask what is lost without the closing: the hand sits at two points that the closing makes; does it stand if the end stays open, as it is in the end of B2122, with a hole that every letter goes round by a fifth? *That is a question with an answer.* B2069 had an open end and could not close it. Here is a closed thing that would open.
+2. The argument puts in that a history is **closed.** Of all its lines that one has been doubted least, and it is the one that both willing judges pulled at. Before I asked again which, I would ask what is lost without the closing: the hand sits at two points that the closing makes; does it stand if the end stays open, as it is in the end of B2122, with a hole that every letter goes round by a fifth? *That is a question with an answer.* *[2026-12-27: it is answered: the hand stays, the three goes, and with the sign no family is whole; `relays/advisor_2026-12-27_without_the_closing/WITHOUT_THE_CLOSING.md`.]* B2069 had an open end and could not close it. Here is a closed thing that would open.
 3. Perhaps nobody is outside. We ask which history it is as if we could look at several. Whoever asks is in one, late in it, and made by it. I do not know what to do with that thought, and I would sooner write it down than leave it out.
 
 ## In one breath

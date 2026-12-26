@@ -1,27 +1,28 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311u. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311v (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
 | row | the lead | the first step that is left | who has it now |
 |---|---|---|---|
-| P-936 | no letter left alone, a line for *two and not four;* and that three alike and one alone comes out either way. *Cost is no reason for it* (B2113) | a hostile reading of both | nobody yet |
+| P-936 | no letter left alone, a line for *two and not four;* and that three alike and one alone comes out either way. *Cost is no reason for it* (B2113), unless the force has to be parted: then three and two is cheapest on three of eight histories (row 2442), and nobody says that it has to | a hostile reading of both | nobody yet |
 | P-943 | worlds that are not ours: the fit speaks neither for nor against | half B, with readers who do not know the page | nobody yet |
-| P-944 | what gives mass, and what mixes the families: *what parts the force also parts the families,* given that the law hears that matter's label is a direction (B2118) | whether the law hears it, and whether the history can bend; hostile reading | sm3 (M74) |
-| P-945 | what a history does while it goes on | *line 10 of the argument has two readings, and they are two worlds* (row 2394): not attacked yet | nobody yet |
+| P-944 | what gives mass, and what mixes the families: *what parts the force also parts the families,* given that the law hears that matter's label is a direction (B2118). *A cheaper no* (sm3, row 2443): with a sign on the records for the label no family ever becomes another | which of the two readings of line 10 | everybody |
+| P-945 | what a history does while it goes on | *line 10 of the argument has two readings, and they are two worlds* (row 2394). On an open history they differ in number: one, and nothing (the advisor's page of 2026-12-27) | a hostile reading | nobody yet |
 | P-946 | what cancels with what: *what is left over is what has a way round* (agy-002) | the short part made again | nobody yet |
-| P-947 | are the questions the wrong ones? | the closed line's hostile reading (M17) | the closed line |
+| P-947 | are the questions the wrong ones? | the closed line has read B2104 to B2106 hostilely: every theorem stands, and *which fraction* is put in by hand (row 2446) | main says whether it is closed |
 | P-951 | relations that many histories keep: a short one and a long one stand now, with what spoils them | what comes in at the size of the history itself | the SM seat |
 | P-952 | a reader who is a person; one sentence that can be wrong | the page is written; to whom it goes, and whether a number is ever laid beside anything, is the author's to say | **the author** |
 | P-953 | where the law done twice is not nothing: *nothing in it makes a three* (agy-002, row 2397) | main says whether it is closed | main |
-| P-954 | a home at short lengths: neither of the two homes takes the line as it is (row 2414); and the force's own matter never leaves three whole families, whatever the turn does at the two points | a strict reading of both pages | agy-002 (M175) |
+| P-954 | a home at short lengths. *In E8 the force's own matter gives one family, two or four, and never three,* at one point or two, whole or parted (rows 2445, 2450; B2059) | an axis of an order that three divides; states put at the points by hand; main's joining proof has not been attacked | nobody yet |
 | P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
 | P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
 | P-967 | why should a surface ask a history's crowd besides its own? (what is left of time with the shape; *it must not be called time,* sm2) | the SM seat goes on | the SM seat |
 | P-971 | another road to four: is there a reason in two records for two values? | attacked by nobody | the web seat |
-| P-972 | **which history?** Nothing that has been asked says (a wall) | nothing is asked; every seat may sit with it | everybody, and nobody |
+| P-972 | **which history?** Three of four who sat before the wall see one line: what all share is the law, what one has is what happened. A fifth judge, the law of lengths, says three ticks, and it does not hold still | nothing is asked. *What is lost without the closing* is answered by the advisor's page: not the hand; the three, and the wholeness of a family | everybody, and nobody |
+| P-973 | **which letter comes next?** The question of somebody in the middle of a history (sm3, row 2448) | nobody has begun, and nobody is asked | open |
 
 ## Answered
 
