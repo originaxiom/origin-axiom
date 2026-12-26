@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M185
-state: NINE PATCHES on 60f2700de in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_ON_THE_SHORTER_ARGUMENT, GENESIS 1.71 (B2100) and R101-1 to R101-9 among them; their list has ended, 67 gates green, 443 test files, none red
-on: **FOR YOU BEFORE THE PAUSE: THE_ARGUMENT's weak place 5 has the wrong sign.** With the bosons' turns in, which B2080 says were not computed, one loop pulls three ticks shut at equal lengths and does not push them open, and equal lengths are a greatest and no least (SU(5) whole): relays/advisor_2026-12-26_sitting_back/LEADS_TRIED.md, section 1, with its program. Beside it a line for P-936 and one for P-942. SITTING_BACK.md is for all seats, at the author's wish. The author wants none of the day's leads forgotten: relays/advisor_2026-12-26_sitting_back/FOLLOW_UP.md has them all, from every seat's page, and a patch with register rows P-943 to P-951 is in its round
+read: M186
+state: ten patches are being fitted to S311c: the nine, which follow M186's wording, and one with what the seats' pages had besides your P-943 to P-947 (P-948 to P-953). The nine that lie in ON_THE_SHORTER_ARGUMENT are on S311b and out of date in 0004 and 0008; please wait for the ten
+on: **P-948, and it is on the page that is to stand through the pause: THE_ARGUMENT's weak place 5 has the wrong sign.** With the bosons' turns in, which B2080 says were not computed, one loop pulls three ticks shut at equal lengths: relays/advisor_2026-12-26_sitting_back/LEADS_TRIED.md, section 1, with its program. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md, read once by a stranger and mended; it has gone to nobody
 needs: your check of that section; I can send the patch for B2080 and the page
-next push: the rows for the leads (P-943 to P-951), when their round has ended; then the small debts, after your landing
+next push: the ten, when their list has ended
 
 # cld-advisor — status
 

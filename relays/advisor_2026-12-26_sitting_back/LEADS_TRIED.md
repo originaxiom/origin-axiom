@@ -1,5 +1,7 @@
 # The leads of SITTING_BACK, tried
 
+> **[Later the same day.]** Section 1 is P-948 in the patch for the register, section 2 stands at P-936, section 3 at P-942, which main has closed since as a picture and not as a reason (S311c). All leads of the day: `FOLLOW_UP.md`.
+
 *From the advisor seat, 2026-12-26, at the author's wish. Counts and one energy at one loop; no data. `leads.py` and `pushed_open_or_pulled_shut.py` with their runs. One seat's work, read by nobody; no plan was filed. 0 of 19.*
 
 **In short:** one lead found a mistake on the page of the argument (section 1); one gives a better line for *two and not four* (section 2); one says something new about the road of the single tick (section 3); two were in the record already, and I had not looked well enough (section 4).

@@ -1,0 +1,11 @@
+N =  3: free in D = none (looked up to 22)
+N =  4: free in D = [4, 8, 12, 16, 20] (looked up to 22)
+N =  5: free in D = [4] (looked up to 22)
+N =  6: free in D = [4, 8, 12, 16, 20] (looked up to 22)
+N =  7: free in D = [4, 8] (looked up to 22)
+N =  8: free in D = [4, 8, 12, 16, 20] (looked up to 22)
+N =  9: free in D = [4, 8, 12] (looked up to 22)
+N = 10: free in D = [4, 8, 12, 16, 20] (looked up to 22)
+the formula for the sum: right for N = 3 to 8, in every degree up to 10
+hypercharge: sum 0, cubes 0, fifth powers 4320
+degree 2 is 2^(N-1) sum x^2 / 8; for odd N the first odd part is -1/2 of the product, in degree N; 5! * 36 = 4320
