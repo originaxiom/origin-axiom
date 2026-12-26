@@ -2,6 +2,8 @@
 
 **Verdict: PROVED** for one closed way alone (section 2; the force's part by going through every case up to 48 phases); **computed** for whole histories, thirty-eight by sm3, eight of them made again by main by another road, the same. **The idea, the thirty-eight and the honest end of the rule are sm3's,** of its own accord (rows 2425 and 2432). *Main had the rule under seal as well* (`verification/sealed/WHAT_IS_LEFT_OVER_PARTS_THE_LETTERS.md`, SHA-256 `df83f4933419bb608d7c6caa4eccea7dd2700c0a107a0f96aff84ae2ad3048c5`, public since S311r), *with one word otherwise, and that word is no better.* **Read hostilely by the SM seat** (M135, row 2440): the sums and the theorem stand, and matter keeps its three families with every phase, *but it is another three and two than the argument's* (section 4). One loop; data-free. **0 of 19.**
 
+![One whole turn of five to nine parts shared by five letters as evenly as can be, and beside it what is cheapest on thirty-eight curved histories: eighteen four and one, ten three and two, eight whole, two three and one and one](figures/what-is-left-over-by-five.svg)
+
 ## The question
 
 What goes once round a curved history costs something, and it may ask that the five letters part. With a *sign* on the two records it never asks for three and two (B2113). *But a sign is only the least of what a history can keep.* A closed history keeps as many phases on its records as its trace, and none of them is heard at the two special points. **What if a letter may carry any of them?** (sm3; P-970.)
@@ -56,7 +58,7 @@ Let the five phases on a way be p1 to p5; they multiply to one, for a field that
    - there are two heavy u-kinds in the place of one;
    - d and e are twins no more, and every relation between them that a history keeps (P-951, P-952) goes.
 
-   *And cost does not lead back to the sign,* which lies far behind the cheapest on every history with room for one. **So the two lines of the argument, a sign and that two letters carry it, are not saved by one.** *[Here stood that they would be.]* One phase more, beside the five letters' own, would keep the doublet alone, the one u-kind and the twins, for any phase; that is a choice more and not less.
+   *And cost does not lead back to the sign,* which lies far behind the cheapest on every history with room for one. **So the two lines of the argument, a sign and that two letters carry it, are not saved by one.** *[Here stood that they would be.]* One phase more, beside the five letters' own, would keep the doublet alone, the one u-kind and the twins, for any phase; that is a choice more and not less. *The seat has tried it (row 2442):* cost then leaves the force whole on all eight histories; and if the force has to be parted, on three of the eight, F F F F F L, L L F L L F L F and F L F L F L L L, the cheapest way of doing it is three and two with the doublet alone. *That it has to be parted is said by nobody.*
 3. *A phase cannot be moved* (B2073). So nothing slides to the cheapest, and *the cheapest* is a word for a comparison and not for something that happens.
 
 ## What stands against it

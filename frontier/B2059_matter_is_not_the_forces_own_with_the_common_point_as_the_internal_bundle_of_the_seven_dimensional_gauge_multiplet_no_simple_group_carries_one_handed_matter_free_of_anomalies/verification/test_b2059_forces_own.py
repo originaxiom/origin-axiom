@@ -41,3 +41,10 @@ def test_the_three_lines_for_every_rank():
     import subprocess, sys, pathlib
     here = pathlib.Path(__file__).resolve().parent; r = subprocess.run([sys.executable, "-B", str(here / "any_rank.py")], capture_output=True, text=True, timeout=300)
     assert r.returncode == 0 and r.stdout == (here / "any_rank_out.txt").read_text(encoding="utf-8") and "0 have both sums 0" in r.stdout and "the sum is negative at each" in r.stdout
+
+
+def test_never_three():
+    """P-954: whole or parted, one point or two: never three families of the force's own matter; and the count can say three"""
+    import subprocess, sys
+    r = subprocess.run([sys.executable, "-B", str(HERE / "never_three.py")], capture_output=True, text=True, timeout=300); assert r.returncode == 0 and r.stdout == (HERE / "never_three_out.txt").read_text(encoding="utf-8")
+    for l in r.stdout.splitlines(): a, b = l.split("; with any square "); assert "3.0" not in a and " 3," not in a and "3.0" in b and l.endswith("are [1.0]")

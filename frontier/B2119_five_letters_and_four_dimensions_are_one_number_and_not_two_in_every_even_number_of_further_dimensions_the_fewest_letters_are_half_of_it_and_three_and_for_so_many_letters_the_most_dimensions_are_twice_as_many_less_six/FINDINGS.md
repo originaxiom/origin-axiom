@@ -62,13 +62,13 @@ The page had asked for *as many letters as leave exactly one number of further d
 
 - The quarrel about what matter is, its own opposite or one of the halves, is gone: both give the same number wherever both speak.
 - **The five is put in, openly,** as the plain theory puts it in: a whole number where the page had a line that looked like none.
-- *As many as* is a wish like *the least,* and has no better reason. But it says something about a world, and it does not turn round when somebody finds a fourth case.
+- *As many as* is a wish like *the least,* and has no better reason. But it says something about a world, and it does not turn round when somebody finds a fourth case. *[2026-12-27: and for five letters it is empty, since four is the only even number that passes at all (B2116; agy-002, M178). The argument says it without that now: matter has a hand there, and its sums vanish.]*
 
 ## What stands against it
 
 1. Theorem 1 and theorem 2 are B2116 read twice.
 2. Odd numbers of further dimensions are left out, since nothing has a hand there.
-3. The sums of the finer kind, those that go by the shape of the force and not by its charges, have not been asked for four letters and for six (sm3).
+3. The sums of the finer kind, those that go by the shape of the force and not by its charges, have not been asked for four letters and for six (sm3). *[2026-12-27: asked, and there is nothing (agy-002, M178, row 2451): a force on N letters has no sum of that kind of its own in an even number of dimensions below 2 N, which is known, and all that pass here lie below.]*
 
 ## Not claimed
 

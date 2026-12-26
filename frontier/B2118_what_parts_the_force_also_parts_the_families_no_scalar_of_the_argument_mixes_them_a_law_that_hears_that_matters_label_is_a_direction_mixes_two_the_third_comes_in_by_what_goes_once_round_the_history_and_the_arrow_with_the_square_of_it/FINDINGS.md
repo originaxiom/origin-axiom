@@ -2,6 +2,8 @@
 
 **Verdict: PROVED,** given what is put in: section 1 for every scalar of B2101; section 2 for every law at a place that hears nothing but a turn of everything together; section 3 for curved histories that are their own reverse, two counts in it seen on eight spaces; section 5 for one kind of loop on three ticks with alike lengths; section 6 for all. *Whether the law hears that matter's label is a direction is an* if. **These are sm3's results,** five pages that it wrote of its own accord on one day (rows 2360, 2380, 2382, 2388, 2394), attacked by the SM seat (row 2395) and mended (row 2402); section 3 is the SM seat's, of its own accord as well (row 2427). Main had filed them for half a day as *read, not made again,* and has made the core again now by a road and a program of its own (`verification/what_mixes_them.py`), neither theirs opened. Section 7 is sm3's reason and main has only read it. Data-free. **0 of 19.** *It says an order and no size, and is laid beside nothing.*
 
+![Three families in four steps: as the argument stands nothing joins them; if the law hears that the label is a direction two mix at once; by what goes once round the third comes in, weakly; the arrow with the square of that](figures/in-which-order-they-mix.svg)
+
 ## The question
 
 The argument has three families, by one word: matter carries a direction of the history. *What would ever turn one family into another? And what could tell a thing from its opposite in it, the arrow?*
@@ -65,6 +67,10 @@ So the quarter turn of section 2 is gone, and the third family mixes in, with th
 ## 7. Does the law hear it? *(sm3's reason, row 2394; main has read it and not made it again)*
 
 If the label is a direction of the history, as line 10 of the argument says, and the history can bend a little, then a bending joins to where one goes and to what is turned, and both are directions of one space. So the law has to have such a term; only its size is open. If the label has a turning of its own, that is a further force with three waves, and then nothing ever mixes. *Line 10 has two readings, and they are two worlds.*
+
+**sm3 has gone on, and there is a cheaper no** (WHEN_IS_IT_NO, row 2443; its count of runs not made again). On three ticks a direction does nothing but take three signs. Take that for what it is: *matter carries a sign on the two records, any but none.* Two records can have four signs, and one of them is no sign, **so the three is two times two less one, and no direction is needed for it.** A sign cannot be changed a little, so nothing turns it, no further force comes in, and no law can join two unlike signs, to all orders: **then no family ever becomes another, and sections 2 to 6 are empty.** It costs no line more than line 10 as it stands, and it says something of the history: the run has to keep all three signs, as 16 of the 72 odd runs of up to nine adds do, three ticks among them; 25 keep one and have one family. *Why* none *is left out is put in, as* direction *was.*
+
+*And the no above holds on three ticks only.* On a curved history a turning of the label's own has a strength at rest, which is the history's curving, and the law hears the label through that (sm3's own correction).
 
 ## What stands against it
 

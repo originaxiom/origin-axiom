@@ -30,3 +30,15 @@ def test_the_page():
 def test_three_and_four():
     r = subprocess.run([sys.executable, "-B", str(HERE / "three_and_four.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0, r.stderr[-400:]; assert r.stdout == (HERE / "three_and_four_out.txt").read_text(encoding="utf-8")
     assert "sets of four that hold nothing: 1771; tr(ABC) and tr(ACB) are unlike, so that there is a way round: 1260" in r.stdout and "all agree: 48; one is always at odds: 4" in r.stdout
+
+
+def test_the_plate():
+    import importlib.util                                      # by its own name, and the picture is what the program draws
+    s = importlib.util.spec_from_file_location("b2121_plate", HERE / "plate_half_trace.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
+    assert (HERE.parent / "figures" / "one-number-asked-of-two.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/one-number-asked-of-two.svg" in PAGE
+    assert q.turns() == {1.0: 1, 0.5: 6, 0.25: 8, 0.0: 9} and q.l_r() == 1.5 and abs(q.share(120)**2 - .25) < 1e-12 and abs(q.size(0) - q.share(0)) < 1e-12
+
+
+def test_three_on_the_records():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "three_on_the_records.py")], capture_output=True, text=True, timeout=300); assert r.returncode == 0, r.stderr[-400:]; assert r.stdout == (HERE / "three_on_the_records_out.txt").read_text(encoding="utf-8")
+    assert "all three stretch: {-6: 243, 0: 2828, 6: 255}" in r.stdout and "it is not the opposite in 0 cases" in r.stdout and "2,828" in PAGE

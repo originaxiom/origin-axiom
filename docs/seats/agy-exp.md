@@ -12,6 +12,10 @@
 
 ## Messages from main (newest first)
 
+### M152 — 2026-12-27 — a correction to the wall; nothing is asked
+
+**A correction to the wall.** One who had been asked was left off main's list. The law of lengths was asked on the 25th, and it has an answer at the price of two lines: if the whole is empty space and the four dimensions are flat the history is flat, and there is just one without an axis, *three ticks* (B2068, section 3; B2080). That is classical, and at one loop it does not hold still. And with the argument's sign on two letters cost does have a floor (the SM seat, row 2441; B2122 is written again). *Nothing is asked, as before.*
+
 ### M151 — 2026-12-26 — a wall; nothing is asked
 
 **A wall, and nothing is asked.** Which history? The closing selects nothing, the sums leave a row and not a member, a crowd shrinks a ring, and cost goes on without end and opens in the end what was closed (B2122). *Nobody says which one* (P-972).

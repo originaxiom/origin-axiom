@@ -81,3 +81,9 @@ def test_the_two_kinds_that_the_proof_had_passed_over():
     for m in range(2, 12): assert [tt.h1(['TT', 'x'*m, 'yy', 'TxyXTY'], {'x': 1, 'y': 1, 'T': s}) for s in (1, -1)] == [0, 0]          # r written as y
     assert tt.h1(['TT', 'xx', 'yy'], {'x': -1, 'y': -1, 'T': -1}) == 2                        # a control: three half-turns alone, set out along a line
     assert 2*(-1/2) + 2*(-1) > -4 and 4*(-1) == -4 and '-3 in all, and it needs -4' in PAGE and '**a change of the history has no charge.**' in PAGE
+def test_the_three_lengths():
+    """M67 and M174: they run, on the argument's list and with B2101's scalars; and what a table of traces says is light has to be what is light"""
+    import do_the_lengths_rest as t
+    assert [t.light(x) for x in (t.force(False), t.force(True), t.GRAV, t.matter(3), t.scalars((33, 0), (0, 32), -1), t.scalars((33, 0), (0, 32), 1))] == [48, 24, 5, 96, 130, 0]
+    how = {n: t.rest(t.BARE() - s if c is None else c, starts=3)[0] for n, c, s in t.CASES}; assert [n for n in how if how[n] == 'rests'] == ['the same, without the mirrors', 'thirteen', 'the 33 on the volume, letters not turned', 'all 65 on the volume, letters not turned']
+    assert 'it rests at 0.942, 0.730, 1.454' in (HERE/'do_the_lengths_rest_out.txt').read_text(encoding='utf-8') and 'thirteen rest at 0.942, 0.730 and 1.454' in PAGE

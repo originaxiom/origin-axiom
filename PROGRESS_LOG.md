@@ -23529,3 +23529,23 @@ What it is, is nicer. Two can always be brought to agree. One of them only has t
 *And there is a wall.* We have asked everybody which history it is, and nobody says. When we come to a wall the author wants us to sit down, everybody alone, and to look at the whole of it, and not to be told what to look for. So that is what the notes say tonight. There is a wall. Nothing is asked.
 
 0 of 19.
+
+## 2026-12-27 — The second time round (S311v)
+
+We had asked cost, and had said that cost cannot stop. Somebody was asked to be unkind to that, and went round once more. *You have a nought there,* it said. *Go round again.*
+
+The first time round a sign on two letters costs nothing. The second time it is no sign any more, and then it costs. So with the sign that we have ourselves, on our own page, cost can stop very well. We had looked at every case but ours.
+
+*And one had been left off the list.* We had told nine that nobody says which history it is, and had counted up whom we had asked. Late in the evening one of us had an idea and was very quiet for a minute. If there is nothing there, and the four are flat, then the history has to be flat, and of those there is just one. It went to look whether anybody had ever thought of that. Somebody had. We had, a day and a half before. It has a number.
+
+And that one does not hold still. Three have worked it out by now, each alone. One of them had found a way to make it stay, with a referee and seven places. We asked only what in that table was light. Nothing was.
+
+The same one has counted our page again, line by line, and found one of our lines hidden in one of theirs. We have taken it back. It is a line dearer now, and it is ours.
+
+*The three has been said more plainly tonight than ever before.* Two records can carry four signs. One of them is no sign. That leaves three. Somebody wrote that down as the cheapest way to be wrong.
+
+And there is a page by one who had sat before the wall for an hour, and it says that a history is what happened, and that no law says what happened. It asks what is lost if nothing closes.
+
+Two more sat there, each alone, and drew the same line. *What hangs on one is not a law, it is an address.* And the last one looked at all of us standing outside with a finished thing in the hand, asking it why it is this one. Somebody in the middle of it would not ask that, it said. He would ask which letter comes next.
+
+0 of 19.

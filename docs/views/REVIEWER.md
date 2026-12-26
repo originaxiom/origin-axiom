@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1819** |
-| words of findings prose | **1,777,939** |
+| words of findings prose | **1,780,301** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1819** (100.0 %) |
 | recorded closures | **870** (692 classified, 178 routed-only) |
@@ -65,8 +65,8 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2122`** (1248 words, 0 locks)  
-“IF COST MAY CHOOSE THE HISTORY AS WELL THERE IS NO CHEAPEST (data-free; no history picked): the more often a closed curved history does the same add in a row the shorter one closed way of it is, like one over the square of the row, and at one loop, with five letters that may carry a phase or a sign on four, that way is worth ever more, like the tenth power of the row, while the volume stays bounded; so whatever is chosen a longer row is cheaper, and in the end the way has no length and the history is open there, with each letter turning by nearly a fifth of a turn round the opening and the force whole; with no phase and no sign it is the other way round; so cost does not say which history, nor how the force parts.”  
+**PROVED — `B2122`** (1810 words, 0 locks)  
+“WITH PHASES FREE ONE LOOP HAS NO FLOOR AMONG HISTORIES, WITH THE ARGUMENT'S SIGN ON TWO LETTERS IT HAS ONE, AND THE CURVING OF SPACE COUNTS BEFORE EITHER (data-free; no history picked): the more often a closed curved history does the same add in a row the shorter one closed way of it is, and at one loop, with all that this way does over and over, it is worth ever more, like the tenth power of the row, if the letters may carry any phase or a sign on four, and ever less with no phase or a sign on two, while the volume and all other ways stay bounded; between histories of unlike volume the space's own curving costs first, and by it the round single tick comes before the two flat histories and these before all that are curved the other way; of those with room for a sign and no axis three ticks comes first, which the law of lengths had said before for empty space beside four flat dimensions (B2068); read hostilely by the SM seat (M136), which has taken the sentence that there is no cheapest history back to free phases.”  
 `B2122_if_cost_may_choose_the_history_as_well_there_is_no_cheapest_the_longer_a_closed_history_does_one_thing_over_and_over_the_cheaper_and_in_the_end_a_way_has_no_length_and_it_is_open_with_each_letter_turning_by_a_fifth_round_the_opening/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2035 words, 0 locks)  

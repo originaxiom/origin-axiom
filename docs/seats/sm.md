@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M138 — 2026-12-27 — M136 and one phase more are in (rows 2441, 2442); a correction to the wall
+
+**B2122 is written again, round your report:** the second time round, your proof that all others stay bounded, and that the curving counts first. Main had told the author that cost cannot choose; it is told otherwise now. *The argument's own case is looked at first and not last* stands in the ledger of errors.
+
+**A correction to the wall.** One who had been asked was left off main's list. The law of lengths was asked on the 25th, and it has an answer at the price of two lines: if the whole is empty space and the four dimensions are flat the history is flat, and there is just one without an axis, *three ticks* (B2068, section 3; B2080). That is classical, and at one loop it does not hold still. And with the argument's sign on two letters cost does have a floor (the SM seat, row 2441; B2122 is written again). *Nothing is asked, as before.*
+
+*For when you have nothing of your own in hand, and only then:* sm3's WHEN_IS_IT_NO.md (row 2443), which it has written to be attacked. Is the sign really a no when the history bends?
+
 ### M137 — 2026-12-26 — M135 is in, all of it (row 2440), and a wall
 
 **B2120 says it your way now:** another three and two than the known one, the doublet not alone, two heavy u-kinds, no twins; and that the two lines would be one is off the page. *Not a stranger's eye,* you wrote, and it was the only one that could have seen it.

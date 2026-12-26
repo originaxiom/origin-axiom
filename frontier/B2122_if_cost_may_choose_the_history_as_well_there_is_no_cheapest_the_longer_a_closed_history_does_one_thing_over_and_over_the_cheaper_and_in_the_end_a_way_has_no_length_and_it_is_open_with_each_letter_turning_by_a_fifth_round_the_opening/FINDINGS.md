@@ -1,15 +1,15 @@
-# B2122 — If cost may choose the history as well, there is no cheapest: a closed history would rather be open
+# B2122 — Cost and the history: with phases free one loop has no floor among histories; with the argument's sign on two letters it has one; and the curving of space counts before either
 
-**Verdict: PROVED** to leading order for one closed way, with what is known of how such spaces come to their limit (section 2); **computed** on fifteen histories of three kinds (section 3). That everything beside that one way stays bounded main has from known geometry, and has seen it on seven of them. One loop; data-free. *Main's, on a question that sm3 had left at the end of its page: whoever picks the history picks the remainder* (B2120). *Nobody hostile has read it yet* (the SM seat, M136). **0 of 19.**
+**Verdict: PROVED** to leading order for one closed way (section 2) and, by the SM seat, that all others stay bounded (section 3); **computed** on fifteen histories of three kinds. **Read hostilely by the SM seat the same night (M136, row 2441), and made smaller:** in its first hour this page said that among histories there is no cheapest, if a letter may carry *a sign or a phase.* That is so for free phases and for a sign on four letters. *For a sign on two, which is what the argument has, it is the other way round,* since what goes round twice counts too. And between histories of unlike volume the curving of space itself counts first (section 5). *(The folder keeps the name of the first hour.)* One loop; data-free. **0 of 19.**
 
 ## The question
 
-With phases let in, which parting of the force is the cheapest is a property of the history. *And if cost may choose the history as well?* Then there would be nothing left to pick.
+With phases let in, which parting of the force is the cheapest is a property of the history, and *whoever picks the history picks the remainder* (sm3; B2120). *And if cost may choose the history as well?*
 
 ## Seen first
 
 - **Swept** (2026-12-26): `VERDICT topic-sweep /(no|the) cheapest (history|run)|cost .{0,60}(choose|pick)s? .{0,30}(history|run)/: 0 of 1862 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /long(er)? rows? of/: 0 of 1862 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /shrinks? to nothing|pulled shut|way of no length/: 0 of 1862 arcs on main match (none); 0 register rows match (none)`.
-- *On record:* B2080 (three ticks are pulled shut), B2111 (a crowd in which a meeting counts shrinks a ring to nothing), B2113 and B2120 (what a way costs), P-893 (no history is picked).
+- *On record:* B2068 and B2080 (what the law of lengths asks of a history), B2111 (a crowd in which a meeting counts shrinks a ring to nothing), B2113 and B2120 (what a way costs), P-893 (no history is picked).
 - **Literature** (from memory): that filling an end along ever longer ways gives closed spaces that come back to the open one, with a closed way that shrinks (Thurston's notes), and how fast (Neumann and Zagier, 1985). That what goes round at one loop has no bottom as a circle shrinks is as old as Casimir's force.
 
 ## 1. A long row
@@ -18,52 +18,62 @@ Let a history do the same add many times over, k times, and then something else,
 
 ## 2. What that way is worth
 
-**Theorem.** *At one loop and at a fixed size, a way of length l that turns by x, both small and l much smaller than x, is worth 12/(l^4 x^2) times a number that hangs on the five letters alone,* 5 (|t|^2 - 1) - 24 Re P, *t the sum of their phases and P the product of (1 + phase).* So it goes like k to the tenth power. *Proof.* B2113's count, all times together, is 6/(l^4 (cosh l - cos x)) times f (|t|^2 - 1) - 2 m Re P, and f and m go to 5 and 12. With l like 1/k^2 and x like 1/k that is k^8 k^2. QED
+**Theorem.** *At one loop and at a fixed size, a way of length l that turns by x, both small and l much smaller than x, with all that it does over and over, is worth 12/(l^4 x^2) times the sum over n of [5 (|t_n|^2 - 1) - 24 Re P_n]/n^7,* t_n the sum of the five letters' phases taken n times, P_n the product of (1 + phase). So it goes like k to the tenth power. *Proof.* B2113's count, all times together, is 6/(l^4 (cosh l - cos x)) times f (|t|^2 - 1) - 2 m Re P, and f and m go to 5 and 12. Gone round n times it is as large in l and x, and smaller by n^7. With l like 1/k^2 and x like 1/k that is k^8 k^2. QED
 
-| the five letters on that way | the number | so |
-|---|---|---|
-| no phase | 120 - 768 = **- 648** | dear without end |
-| a sign on two of them | 0 | nothing |
-| a sign on four of them | **40** | cheap without end |
-| each nearly a fifth of a turn | 120 + 266 = **386** | **cheap without end** |
+| the five letters on that way | the first round | **all rounds** | so |
+|---|---|---|---|
+| no phase | - 648 | - 653.4 | dear without end |
+| **a sign on two of them** | 0 | **- 5.10** | **dear without end** |
+| a sign on four of them | 40 | 34.9 | cheap without end |
+| each nearly a fifth of a turn | 386.2 | 387.2 | cheap without end |
 
-> **If a letter may carry a sign or a phase there is no cheapest history: whatever is chosen, a longer row of the same is cheaper.** *If none may, cost keeps away from long rows, and there would be one.*
+*Why the second row is not nothing* (the SM seat): **gone round twice, a sign is no sign any more, and what has no phase is dear.** The first form of this page had only the first round in its table, and read the 0 as *nothing.*
+
+> **If phases are free, or a sign may sit on four letters, one loop has no floor among histories with ever longer rows. With the argument's sign, on two letters, it has one: cost keeps away from long rows.**
+
+*And whether the row feels the sign or not:* with an even number of adds in the row the ring carries no sign that the turn keeps, so that there it has none at all.
 
 ## 3. Seen
 
 SnapPy's shortest ways, and what they are worth (`verification/longer_rows.py`; the row, and what follows it):
 
-| history | volume | shortest way | turns by | no phase | the best phases |
-|---|---|---|---|---|---|
-| L, F L F F F F | 8.261 | 0.651 | 109 | 9.3 x 10^2 | 1.2 x 10^3 |
-| L L, the same | 9.081 | 0.357 | 85 | - 2.7 x 10^4 | 4.7 x 10^4 |
-| four L | 9.674 | 0.155 | 59 | - 6.3 x 10^6 | 4.9 x 10^6 |
-| eight | 9.978 | 0.0549 | 36 | - 1.7 x 10^9 | 1.1 x 10^9 |
-| fifteen | 10.090 | 0.0189 | 21 | - 4.2 x 10^11 | **2.5 x 10^11** |
+| history | volume | shortest way | turns by | no phase | a sign on two | the best phases |
+|---|---|---|---|---|---|---|
+| L, F L F F F F | 8.261 | 0.651 | 109 | 9.3 x 10^2 | 14 | 1.2 x 10^3 |
+| L L, the same | 9.081 | 0.357 | 85 | - 2.7 x 10^4 | *none is kept* | 4.7 x 10^4 |
+| three L | 9.465 | 0.225 | 70 | - 6.8 x 10^5 | **1,900** | 6.5 x 10^5 |
+| five | 9.800 | 0.113 | 51 | - 3.7 x 10^7 | 1,200 | 2.6 x 10^7 |
+| eleven | 10.048 | 0.0324 | 28 | - 2.7 x 10^10 | - 1.3 x 10^8 | 1.7 x 10^10 |
+| fifteen | 10.090 | 0.0189 | 21 | - 4.2 x 10^11 | - 2.5 x 10^9 | **2.5 x 10^11** |
 
-*The same with F F F F F and with F L F L F after the row* (volumes to 7.18 and 7.19, 1.5 and 2.2 x 10^9 at seven and eight L). The first two rows are on the SM seat's lists as well, with the same length and turning.
+*So with the argument's sign the best row in this family has three L's* (the SM seat; main again). The same with F F F F F and with F L F L F after the row, for the first and the last column. The first two rows are on the SM seat's lists as well.
 
-**And the others do not keep pace** (`verification/the_others.py`). Beside the short way and what it does over and over, the shortest closed way is about one long after F F F F F and F L F L F, whatever the row, and 0.7 to 0.8 after F L F F F F; and all of them up to the length 1.6 *together* are worth 1,350 at the very most, with two L as with six (4,300 for the last kind, up to 1.3), where the short way goes from 3 x 10^5 to 5 x 10^8.
+**The others do not keep pace.** *Proof (the SM seat).* Outside the thin tubes the spaces come to that of the open limit. A closed way that is no power of a ring has to leave the tube, so it passes the thick part, whose size and whose shortest loops are bounded for all k at once; so there are at most a constant times e^(2R) of them up to the length R, with one constant for all k, and up to any fixed time that adds up to something bounded. *And of the ways that turn space over none gets short,* for the double run has two rings, and every motion that turns space over changes them over. QED *(Main, `verification/the_others.py`: up to the length 1.6 they are worth 1,350 at the very most, with two L as with six, 4,300 for the first kind up to 1.3; the seat has them up to 2.8, with those that turn space over, 710 to 800.)*
 
-## 4. Where it ends
+## 4. Where it runs, if phases are free
 
-In the end the way has no length, and the space is open there. *Round the opening each letter turns by a fifth of a turn,* ever more nearly, since the steps get ever finer; five alike, so that the force is whole.
+In the end the way has no length, and the space is open there. *Round the opening each letter turns by nearly a fifth of a turn,* and the force is whole. *[Here stood* a closed history would rather be open. *That reads as if something moved, and as if the curving cost nothing.]*
 
-> **A closed history would rather be open, if cost alone had the say.**
+## 5. The curving counts first
 
-*Twice now a rule that was asked what it likes best has answered by pulling a ring shut:* the crowd in which a meeting counts (B2111), and this. And open histories are where this record had begun.
+*(The SM seat, M136, section 3.)* What a place costs by itself drops out between two partings on one history, and so it was right to leave it out in B2113 and B2120. **It does not drop out between two histories.** At a fixed volume the space's own curving costs, before any loop, in proportion to vol^(2/3): what is curved like a ball costs less than nothing, what is flat costs nothing, what is curved the other way costs, the more the larger its volume. *And the ring outweighs the curving just where it is about as short as the shortest length of which the theory speaks.* So where the count can be trusted the curving decides, and where one loop runs to the end it can no longer be trusted.
 
-## 5. What it says of the question
+**Taken by its word cost would choose the single tick,** which closes to the round three-sphere; then the two flat histories; then those that are curved evenly the other way, from the smallest volume upwards. *Only that the round one has no room for a sign, since its trace is odd (line 13 of the argument), and that of the two flat ones one has an axis (line 8).* What is left first is **three ticks.**
 
-**Cost does not choose the history.** It has no bottom among them. So the remainder of B2120 is chosen by nothing that is on the board, and *three and two* has no reason from there. That nothing is picked (P-893) is not a rule of modesty here: one who asks cost to pick gets no answer.
+**That is not new, and it had been forgotten on the list of those who were asked** (P-972). The law of lengths had been asked on the 25th: if the whole is empty space and the four dimensions are flat, the history is flat, and there is just one without an axis, three ticks (B2068, section 3; B2080). *It costs two lines, a law of lengths and no constant in it. It is classical, and at one loop it does not hold still* (sm3, M67; read strictly by agy-002, M174; B2080): its three lengths run, and the step on which that hangs is the mirror, which gives matter its hand.
+
+## 6. What may be told of it
+
+- *May* (the SM seat): at one loop, with phases free or a sign on four, the worth of a closed history has no floor along ever longer rows: it grows like the tenth power of the row. With the argument's sign on two letters it has one.
+- *May not:* that there is no cheapest history, without the words before; that a closed history would rather be open; that cost has nothing to say.
+- *And between histories one loop is not what counts first.*
 
 ## What stands against it
 
-1. **One loop.** Where the way is shorter than what a force in seven dimensions needs behind it the count means nothing; so the run stops being known before it ends.
-2. The size is held by hand.
+1. **One loop.** Where the way is shorter than what a force in seven dimensions needs behind it the count means nothing.
+2. The size is held by hand. Along a row it makes no difference whether the curving or the volume is held; between histories it does.
 3. *That one history could turn into another is said by nobody.* It is a comparison, and not something that happens.
-4. That all other ways stay bounded is from known geometry: what is not in the thin tube round the short way comes to its limit, and a closed way that goes into the tube is at least as long as the tube is deep. *It is seen up to a length and not proved here;* the ways that turn space over are not in that count.
-5. Longer rows only. Whether there is something cheap at the other end, among histories without any short way, is not asked.
+4. Longer rows only. That there is a cheapest one for the argument's sign, or for none, is not shown: long histories without long rows are not looked at.
 
 ## Not claimed
 

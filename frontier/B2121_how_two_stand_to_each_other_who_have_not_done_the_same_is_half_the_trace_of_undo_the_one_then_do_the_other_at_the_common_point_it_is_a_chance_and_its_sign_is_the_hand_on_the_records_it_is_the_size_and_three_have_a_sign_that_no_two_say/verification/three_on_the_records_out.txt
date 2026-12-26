@@ -1,0 +1,6 @@
+a ring of l and r: the number is how many l less how many r: True
+three at chance, their differences added up, all three stretch: {-6: 243, 0: 2828, 6: 255}
+three at chance, their differences added up, not all three do: {-6: 1422, -3: 2359, 0: 13026, 3: 2345, 6: 1522}
+the other way round, and after an exchange of the records, it is not the opposite in 0 cases
+nothing, l r l and r l r r: the differences count [1, 3, 2], together 6
+l, then r undone, then l: (0, 1, -1, 0), a quarter turn; twice (-1, 0, 0, -1), a half turn; four times (1, 0, 0, 1)

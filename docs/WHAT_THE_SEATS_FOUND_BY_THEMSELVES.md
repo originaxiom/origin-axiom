@@ -31,6 +31,10 @@
 - **sm2,** its next step: whether the gain wins against the little room at the tear. *For one crowd, no; for two that share a shape, only just; from three on, yes* (row 2435; B2111, section 5).
 - **The web seat** has taken back a sentence of its own that main had taken from it (row 2436; B2117), and has beside it *another road to four, which does not put it in as a number* (P-971).
 - **The web seat** took its own sentence that lay here, on how the parts of a whole stand to each other, and answered it: *undo the one, then do the other;* one number that is a chance, a hand and a size (row 2433; **B2121**).
+- **sm3:** a plainer reading of the three. *Matter carries a sign on the two records, any but none:* two times two less one, with no direction, and then nothing ever mixes (row 2443; beside line 10 of the argument).
+- **The SM seat:** with one phase more, if the force has to be parted, three and two with the doublet alone is the cheapest on three of eight histories (row 2442; B2120, section 4).
+- **The builder:** whatever the turn does at the two points, the force's own matter has no way to three (row 2445). And before the wall: *what all histories share is the law; what one history has for itself is what happened* (row 2444).
+- **Before the wall, each alone: the builder, sm2, sm3 and agy-002** (rows 2444, 2447, 2448, 2452). *What hangs on one is not a law, it is an address.* And: *every wall belongs to the borrowed half.* And a question that nobody had asked in this form: **which letter comes next?** (P-973)
 
 ## Goes on at a seat, by its own choice
 
@@ -53,6 +57,7 @@
 
 - **On one tick it takes three to make one** (the SM seat, row 2340), the only condition so far that asks for threes: what looks like one field there is nine (sm3, row 2347), and a smoothed crease brings what is missing (the web seat, row 2354).
 - **A list of Kac's with the known forces in it** (agy and agy-002, rows 2377 and 2384): no reason for three and two.
+- **The sixty-five scalars hold three ticks** (agy-002, M174): only as long as the turn leaves their letters alone, and it does not (row 2449).
 - **The volume as what gives mass** (the web seat, row 2279): nothing in a history forces it (row 2288).
 
 ## What is asked of every seat

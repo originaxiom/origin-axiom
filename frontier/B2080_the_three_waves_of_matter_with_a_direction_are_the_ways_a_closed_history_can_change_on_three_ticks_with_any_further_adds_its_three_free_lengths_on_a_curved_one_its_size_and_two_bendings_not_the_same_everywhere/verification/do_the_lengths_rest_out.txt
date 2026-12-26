@@ -1,0 +1,14 @@
+at equal lengths: a shift counts 7.47, three half-turns 242.37, three mirrors 417.44; the list of the argument, whole -31034, parted -7119
+light states: the force whole 48, parted 24; gravity 5; matter 96
+the list of the argument, parted                                           shift   648, mirrors  -72    0    0: it runs
+the same, whole                                                            shift   648, mirrors  -72  -72  -72: it runs
+the same, with gravity's waves                                             shift   634, mirrors  -78   -6   -6: it runs
+the same, without the mirrors                                              shift   648, mirrors    0    0    0: it rests at 0.908, 1.049, 1.049
+twelve copies of matter                                                    shift  2952, mirrors  -72    0    0: it runs
+thirteen                                                                   shift  3208, mirrors  -72    0    0: it rests at 0.942, 0.730, 1.454
+the 65 of B2101, 33 on the volume and 32 on steps, their letters turned    (light: 130) shift   390, mirrors  -74 -130 -130: it runs
+the 33 on the volume alone, their letters turned                           (light: 66) shift   582, mirrors -138  -66  -66: it runs
+each of the 65 on the volume and on steps, their letters turned            (light: 130) shift   128, mirrors  -72    0    0: it runs
+the 33 on the volume, letters not turned                                   (light: 0) shift   582, mirrors   -6   66   66: it rests at 0.953, 0.614, 1.710
+all 65 on the volume, letters not turned                                   (light: 0) shift   518, mirrors   58    2    2: it rests at 0.541, 1.436, 1.288
+the 65 as B2101 has them, letters not turned                               (light: 0) shift   390, mirrors  -70  130  130: it runs

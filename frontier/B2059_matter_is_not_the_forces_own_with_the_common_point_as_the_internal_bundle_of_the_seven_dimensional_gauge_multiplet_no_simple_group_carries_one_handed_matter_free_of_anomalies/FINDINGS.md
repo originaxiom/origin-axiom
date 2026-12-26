@@ -55,3 +55,13 @@ let such a choice sum to nothing. The exterior algebra does: that is what makes 
 ## What it leaves
 
 The fibre backgrounds not covered, those whose own group leaves no circle free for T, if a reason to take one is ever found; none is proposed (P-893). *[2026-12-24: one is proposed now, the state already in the internal SU(2), carried by the gauge group too, and with it the runs that turn the cube. Asked as P-905, sealed and blind. What this page proves is not touched by it.]*
+
+## How many families it would be, if nobody asked for the sums (P-954)
+
+*[2026-12-27.]* **In E8, with one force on five letters left whole or parted into the three known ones, the force's own matter leaves one whole family, two or four, and never three:** at one special point or at two, alike or not, whether what the turn does at the one goes with what it does at the other or not. *Three have a part in it.* The builder has it for the whole force at two points (row 2445), agy-002 for the parted force at one (M175, row 2450), and main joins them.
+
+*Proof.* A turn that leaves the known forces alone is five phases u for Q; then u^c has u + s and e^c has u - s, with s = minus the sum of the u, and s is nothing just where the force is whole. A quarter is matter, three quarters its opposite. Three families ask the two points for six each of Q, u^c and e^c. *Where s is nothing* a point gives the three alike, and four at most, since five quarters do not add up to nothing. *Where it is not,* the five phases have to serve the three one after the other: for s a half u^c says the opposite of Q, for s a quarter e^c says the opposite of u^c, and else no phase serves two of them. So together the three get five at most there, and one of them no more than one. Two such points give ten, and eighteen are asked. One such point beside one with s nothing: it would have to give two to each of the three, and cannot. So s is nothing at both, the force is whole at both, and that is the builder's case: with three tens there is one fivebar. QED
+
+*By count* (`verification/never_three.py`), all phases of order 4 to 24: 0, 1, 2 and 4. *The count can say three:* it does so for two turns that are unlike when done twice, which no field allows.
+
+**Not touched by it:** an axis of an order that three divides (there agy-002 finds three at one point; B2069 has one 27, with an open end), and states put at the points by hand. The theorem above stands beside it and says that none of the numbers is free of anomalies as long as the turn's circle is a force. *Main's five lines have not been attacked.*

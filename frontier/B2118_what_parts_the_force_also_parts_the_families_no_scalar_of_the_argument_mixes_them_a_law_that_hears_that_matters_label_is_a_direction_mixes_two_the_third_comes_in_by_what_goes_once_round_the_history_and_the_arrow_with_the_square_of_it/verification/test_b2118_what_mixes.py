@@ -29,3 +29,10 @@ def test_a_label_that_nothing_hears_keeps_them_apart():
 def test_the_page_says_what_it_does_not_say():
     assert "**Nothing here is laid beside a measured number, and whether nature has this order is not asked.**" in PAGE.replace("*Nothing", "**Nothing", 0) or "Nothing here is laid beside a measured number" in PAGE
     assert "an* if" in PAGE and "0 of 19" in PAGE and "sm3's results" in PAGE and "Kobayashi and Maskawa, 1973" in PAGE
+
+
+def test_the_plate():
+    import importlib.util                                      # by its own name, and the picture is what the program draws
+    s = importlib.util.spec_from_file_location("b2118_plate", HERE / "plate_order.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
+    assert (HERE.parent / "figures" / "in-which-order-they-mix.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/in-which-order-they-mix.svg" in PAGE
+    none, (third, two), loop, power = q.kept(); assert none == 0 and third < 1e-12 and two > 1 and loop == [0.0, -12.0, 12.0] and power == [2.0]*10

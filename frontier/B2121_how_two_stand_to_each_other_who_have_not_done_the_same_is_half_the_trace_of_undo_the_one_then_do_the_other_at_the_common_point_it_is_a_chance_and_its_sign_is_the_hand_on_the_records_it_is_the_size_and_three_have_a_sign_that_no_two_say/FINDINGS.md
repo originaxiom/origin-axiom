@@ -2,6 +2,8 @@
 
 **Verdict: PROVED,** and textbook in all its parts, the theorem too. **The use is the web seat's,** of its own accord (A181, row 2433): it had taken from main's list its own sentence that lay there, *this record has no sentence on how the parts of a whole stand to each other,* and answered it. Main has made the numbers again with a program of its own (`verification/how_two_stand.py`), the same. *In section 5 stood a reading of main's; the web seat had been asked to say so if it was wrong, and it was* (A183, row 2439). Data-free. **0 of 19.** *Nobody hostile has read it yet* (agy-exp, M150).
 
+![Half the trace of undo the one, then do the other: for a turn between the two it falls from one through nought to minus one, its square a chance and its sign the hand; for a length it rises from one, and is the size of a ring](figures/one-number-asked-of-two.svg)
+
 ## The question
 
 The moves say one thing of two: *each is what the other is not.* The opposite pair is the one whole of two that every move leaves as it is, if both do the same (row 2392). **And if one does g and the other h?** (P-955.)
@@ -68,6 +70,14 @@ Take nothing, l r and r l; and take nothing, l r and l l r l. In both cases each
 **It does not say which way round.** A share is the same from both sides, so the product is the same whichever way one goes round. *Which way round is asked first of four:* what turns its sign then is tr(ABC) - tr(ACB), A, B and C the three differences between four parts, and 1,260 of the 1,771 sets of four that hold *nothing* have it (the web seat; main again).
 
 *[Here stood main's:* two can only stand to each other, three can go round, one way or the other, *with a list of three likenesses, a ring that can be told from its reverse, the arrow in two tables of masses, and the hand of a closed way in space. Those three are about which way round, and this is not. The first two of them are one number, - det(a b - b a) for two matrices in three places (B2081); that the rest are more than a rhyme nobody has shown. Each says* at least three *for its own reason, and none says three.]*
+
+## 6. On the two records three do have a way round *(main; known)*
+
+There what lies between two is an act that can be undone, and one can count in it how often the one add is done less how often the other, what is undone counting the other way. For a ring of l and r that is the l less the r. *From the other side it is the opposite, and an exchange of the records turns it over.* Go round three who have done three things, and add up the three. **If pairs said everything that would be nought.** If all three differences stretch it is nought, or six, or minus six: 2,828, 255 and 243 of 3,326 at chance (`verification/three_on_the_records.py`; three and minus three come in as well where a difference shears or turns). *The other way round, and after an exchange, it is the opposite, each time.*
+
+*Why six.* Do l, undo r, do l, and nothing has grown: it is a quarter turn, and has cost three adds. Twice that is a half turn, which up to a sign is nothing. **So three who have done three things come back, gone round, to nothing or to a half turn, one way or the other.** It is the least thing that has a way round at all, three places on a circle.
+
+*Known:* the number is Rademacher's (1956), and what three say Meyer's (1973) and Atiyah's (1987), from memory. **So main's sentence of the first hour, that three can go round, one way or the other, is wrong at the common point and right on the records,** where another number stands in the place of the share.
 
 ## What stands against it
 

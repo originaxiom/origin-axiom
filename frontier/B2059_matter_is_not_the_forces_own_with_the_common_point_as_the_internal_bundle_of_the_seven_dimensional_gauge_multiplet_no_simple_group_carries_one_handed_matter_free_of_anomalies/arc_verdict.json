@@ -11,7 +11,8 @@
  ],
  "rests_on_seat": [],
  "cites_seat": [
-  "the second computation, agy-exp's M94 (harvest row 2165): the proof for every rank, and the components outside the identity's; checked by main"
+  "the second computation, agy-exp's M94 (harvest row 2165): the proof for every rank, and the components outside the identity's; checked by main",
+  "the builder's theorem on any two turns (row 2445) and agy-002's on the parted force (M175, row 2450), for the count of families"
  ],
  "supersedes": null,
  "superseded_by": null,

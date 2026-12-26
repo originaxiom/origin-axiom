@@ -1,5 +1,17 @@
 # Changelog
 
+## S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)
+
+- **B2122 written again** after the SM seat's hostile reading (M136, row 2441): with the argument's sign on two letters cost has a floor; the curving of space counts first.
+- **P-972 corrected:** the law of lengths had been asked, and has an answer at the price of two lines (B2068). Two entries in the ledger of errors.
+- **The three, a plainer reading** (sm3, row 2443), beside line 10 of the argument and in B2118, section 7.
+- B2104, B2105 and B2106 mended in ten places after a hostile reading (the closed line, M17, row 2446). B2121, section 6: on the two records three do have a way round.
+- **Four pages before the wall** (rows 2444, 2447, 2448, 2452); P-973 new, *which letter comes next?*
+- **The three lengths run** (M174, strict, row 2449; main again, B2080): on the list of the argument, and with B2101's scalars too.
+- **Never three** from the force's own matter in E8 (B2059; the builder, agy-002, main; P-954).
+- **The argument counted strictly** (agy-002, M178, row 2451), and changed in three places: line 11 in the first list, line 12 out of line 3, line 4 shorter.
+- Rows 2441 to 2452. Three plates by the builder (B2118, B2120, B2121). Notes M73, M78 (sm3, agy), M138, M152, M180, M183, M202, M20. Pins moved.
+
 ## S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)
 
 - **P-972:** which history? Nothing that has been asked says. A note to every seat, without a question; main's thought under seal.

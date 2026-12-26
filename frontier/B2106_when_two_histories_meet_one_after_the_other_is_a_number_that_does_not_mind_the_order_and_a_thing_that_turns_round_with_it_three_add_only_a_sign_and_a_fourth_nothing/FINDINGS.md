@@ -12,7 +12,7 @@
 
 ## 1. The question
 
-A history acts on two counts. Take from the act M what it has in common with doing nothing: A = 2 M - tr M. Then A done twice is a whole number and nothing else, D(A) = (tr M)^2 - 4 det M: *what a history has by itself is one whole number.* The tick has 5.
+A history acts on two counts. Take from the act M what it has in common with doing nothing: A = 2 M - tr M. Then A done twice is a whole number and nothing else, D(A) = (tr M)^2 - 4 det M: *what a history has by itself is one whole number,* if the records may be renamed by any numbers. The tick has 5. *(They can be renamed by whole ones only, and then it has more: l l r r and l l l l r both have 32 and are unlike, since the first less nothing is twice a whole thing and the second is not; the closed line, M17, and main by hand.)*
 
 Two histories that act on the same two counts are two such things, A and B. *What is there of the two that is there of neither?*
 
@@ -36,7 +36,7 @@ A history that stretches has a line in the plane of all shapes, along which it m
 
 So where they meet there are two shares, *what does not mind the order, and what does,* n n and - C C over D(A) D(B), and **they add up to one.**
 
-*And who says what they agree on?* **The order does.** What is left when the one order is taken from the other is the place where both stand.
+*And who says what they agree on?* **Where they cross, the order says where:** what is left when the one order is taken from the other is the place where both stand. **Where they do not, it names a third that is square to both,** on which neither stands *(the closed line, M17: of 300 pairs 58 cross; here stood* the order does*).*
 
 ## 4. Where, in the letters
 
@@ -46,13 +46,13 @@ Write both as rings of l and r.
 
 *Proof.* The plane of all shapes is laid out in triangles, and a line that goes through them cuts off one corner of each, on its left or on its right: these are its letters. Any two lines through one triangle share a side of it; follow both, there and back, for as long as they pass the same sides: that is W. Where they part before W the one comes from the left and the other from the right, and where they part after W likewise. They cross if the one that came from the left leaves to the right. QED (`verification/two_meet.py`: 39 rings of up to seven letters, 105,340 pairs of places, 27,068 crossings; letters and acts never disagree.)
 
-> **ab is not ba is where this record began. It is also where two histories meet: here the one says ab, and there, around the same, the other says ba.**
+> **ab is not ba is where this record began. It is also where two histories meet: here the one says ab, and there, around the same, the other says ba.** *[The same figure and not the same thing: there a and b are the two records, here l and r are two moves; the closed line.]*
 
 The web seat had come to it from the other side on the same morning (A174, row 2367): write one row before the other, and the other before the one. *They agree on everything but on who was first.*
 
 ## 5. Three, and no fourth
 
-**Theorem 4.** *Of three, A B C is again a number t and a thing. The number changes its sign when the ring of three is read the other way round, and its square is given by the pairs. Of four nothing can be said that is not said by threes and pairs.*
+**Theorem 4.** *Of three, A B C is again a number t and a thing. The number changes its sign when the ring of three is read the other way round, and its square is given by the pairs. Of four nothing can be said that is not said by threes and pairs,* if the threes are given as things and not by their numbers alone.
 
 *Proof.* Let t be the number of A B C. By theorem 1 that of A C B is - t, since B C + C B is a number and A has none. The things without trace have three dimensions, so any three of them have the volume t, whose square is the determinant of the pairs, up to a sign that is the same for all; and any four hang together. QED (4,000 threes and fours tried, none against it.) *That all that can be said, however the records are named, is made of these, is known* (the first theorem on what does not change; from memory).
 

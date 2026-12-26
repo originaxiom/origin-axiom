@@ -43,4 +43,13 @@ def test_the_others_do_not_keep_pace():
 
 
 def test_the_page():
-    assert "**Cost does not choose the history.**" in PAGE and "0 of 19" in PAGE and "That anything in nature is chosen by cost." in PAGE
+    assert "**It does not drop out between two histories.**" in PAGE and "0 of 19" in PAGE and "That anything in nature is chosen by cost." in PAGE and "Read hostilely by the SM seat" in PAGE
+
+
+def test_all_rounds():
+    """the SM seat's point: gone round twice a sign is no sign, so that a sign on two letters is not nothing"""
+    def all_rounds(p): return sum((5 * (abs(sum(z**n for z in p))**2 - 1) - 24 * np.prod([1 + z**n for z in p]).real) / n**7 for n in range(1, 300))
+    w = np.exp(2j * np.pi / 5)
+    for p, x in (([1] * 5, -653.4), ([-1, -1, 1, 1, 1], -5.10), ([-1] * 4 + [1], 34.9), ([w] * 5, 387.2)): assert abs(all_rounds(p) - x) < 0.06
+    two = {r: R.worth(T[r][2], math.radians(T[r][3]), [1, 1, 0, 0, 0], 2) for r in family("FLFFFF")}; g = lambda k: two["L" * k + "FLFFFF"]
+    assert abs(g(1) - 14) < 1 and abs(g(3) - 1900) < 40 and abs(g(5) - 1200) < 30 and -1.4e8 < g(11) < -1.2e8 and -2.6e9 < g(15) < -2.4e9          # odd rows only: with an even row the ring carries no sign that is kept

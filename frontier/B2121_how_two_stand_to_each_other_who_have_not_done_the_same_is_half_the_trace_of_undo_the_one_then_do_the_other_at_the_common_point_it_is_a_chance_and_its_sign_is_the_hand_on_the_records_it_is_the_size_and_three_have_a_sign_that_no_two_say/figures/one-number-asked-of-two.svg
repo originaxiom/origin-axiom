@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="One curve in two halves. Left, for a turn between two, half the trace falls from one at no turn through nought at a half turn to minus one; its square is the chance that they are still found a pair, its sign the hand. Right, for a length between them, it rises from one, and is the size of a ring; for l r it is three halves.">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#71717a}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#a1a1aa}}</style>
+<rect width="720" height="480" fill="var(--bg)"/>
+<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">One number: undo the one, then do the other</text>
+<rect x="70" y="213.0" width="614" height="161.3" fill="var(--s0)" fill-opacity=".10"/>
+<line x1="70.0" y1="293.6" x2="684.0" y2="293.6" stroke="var(--muted)" stroke-width="1"/>
+<line x1="420.0" y1="90.0" x2="420.0" y2="384.0" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="60.0" y="378.3" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">-1</text>
+<text x="60.0" y="297.6" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">0</text>
+<text x="60.0" y="217.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1</text>
+<text x="60.0" y="136.3" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">2</text>
+<text x="245.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">a turn between them</text>
+<text x="552.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">a length between them</text>
+<text x="245.0" y="84.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">at the common point</text>
+<text x="552.0" y="84.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">on the two records</text>
+<polyline points="70.0,374.3 73.9,374.3 77.8,374.1 81.7,373.9 85.6,373.5 89.4,373.1 93.3,372.6 97.2,371.9 101.1,371.2 105.0,370.4 108.9,369.5 112.8,368.4 116.7,367.3 120.6,366.2 124.4,364.9 128.3,363.5 132.2,362.1 136.1,360.5 140.0,358.9 143.9,357.2 147.8,355.4 151.7,353.6 155.6,351.7 159.4,349.7 163.3,347.6 167.2,345.5 171.1,343.3 175.0,341.1 178.9,338.8 182.8,336.4 186.7,334.0 190.6,331.5 194.4,329.0 198.3,326.5 202.2,323.9 206.1,321.2 210.0,318.6 213.9,315.9 217.8,313.2 221.7,310.4 225.6,307.7 229.4,304.9 233.3,302.1 237.2,299.3 241.1,296.5 245.0,293.6 248.9,290.8 252.8,288.0 256.7,285.2 260.6,282.4 264.4,279.6 268.3,276.9 272.2,274.1 276.1,271.4 280.0,268.7 283.9,266.1 287.8,263.4 291.7,260.8 295.6,258.3 299.4,255.8 303.3,253.3 307.2,250.9 311.1,248.5 315.0,246.2 318.9,244.0 322.8,241.8 326.7,239.7 330.6,237.6 334.4,235.6 338.3,233.7 342.2,231.8 346.1,230.1 350.0,228.4 353.9,226.8 357.8,225.2 361.7,223.8 365.6,222.4 369.4,221.1 373.3,219.9 377.2,218.8 381.1,217.8 385.0,216.9 388.9,216.1 392.8,215.4 396.7,214.7 400.6,214.2 404.4,213.8 408.3,213.4 412.2,213.2 416.1,213.0 420.0,213.0" fill="none" stroke="var(--s0)" stroke-width="2.5"/>
+<polyline points="420.0,213.0 425.3,212.9 430.6,212.8 435.8,212.6 441.1,212.4 446.4,212.1 451.7,211.7 457.0,211.2 462.2,210.6 467.5,210.0 472.8,209.3 478.1,208.5 483.4,207.7 488.6,206.8 493.9,205.8 499.2,204.7 504.5,203.5 509.8,202.3 515.0,200.9 520.3,199.5 525.6,198.0 530.9,196.4 536.2,194.8 541.4,193.0 546.7,191.1 552.0,189.2 557.3,187.2 562.6,185.0 567.8,182.8 573.1,180.5 578.4,178.0 583.7,175.5 589.0,172.9 594.2,170.1 599.5,167.2 604.8,164.3 610.1,161.2 615.4,158.0 620.6,154.6 625.9,151.2 631.2,147.6 636.5,143.9 641.8,140.0 647.0,136.0 652.3,131.9 657.6,127.6 662.9,123.2 668.2,118.6 673.4,113.8 678.7,108.9 684.0,103.9" fill="none" stroke="var(--s1)" stroke-width="2.5"/>
+<circle cx="420.0" cy="213.0" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<text x="410.0" y="187.0" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">no turn: chance 1</text>
+<text x="410.0" y="201.0" font-size="10.5" fill="var(--muted)" text-anchor="end" font-weight="400">1 of the 24 turns</text>
+<circle cx="332.5" cy="236.6" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<text x="323.5" y="214.6" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">a quarter: chance 1/2</text>
+<text x="323.5" y="228.6" font-size="10.5" fill="var(--muted)" text-anchor="end" font-weight="400">6 of the 24 turns</text>
+<circle cx="303.3" cy="253.3" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<text x="307.3" y="273.3" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">a third: chance 1/4</text>
+<text x="307.3" y="287.3" font-size="10.5" fill="var(--muted)" text-anchor="start" font-weight="400">8 of the 24 turns</text>
+<circle cx="245.0" cy="293.6" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<text x="236.0" y="271.6" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">a half: chance 0</text>
+<text x="236.0" y="285.6" font-size="10.5" fill="var(--muted)" text-anchor="end" font-weight="400">9 of the 24 turns</text>
+<circle cx="186.7" cy="334.0" r="4.5" fill="var(--bg)" stroke="var(--s0)" stroke-width="1.8"/>
+<circle cx="157.5" cy="350.7" r="4.5" fill="var(--bg)" stroke="var(--s0)" stroke-width="1.8"/>
+<text x="116.7" y="322.7" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="600">below nought:</text>
+<text x="116.7" y="336.7" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">the other hand</text>
+<circle cx="589.4" cy="172.6" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<text x="579.4" y="166.6" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">the ring l r: 1.5</text>
+<text x="560.8" y="259.8" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">up to one,</text>
+<text x="560.8" y="274.8" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">its square is a chance</text>
+<text x="432.0" y="117.8" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">above one it is a size</text>
+<text x="70.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">360&#176;</text>
+<text x="157.5" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">270&#176;</text>
+<text x="245.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">180&#176;</text>
+<text x="332.5" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">90&#176;</text>
+<text x="420.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
+<text x="508.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
+<text x="596.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
+<text x="684.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">3</text>
+<text x="360.0" y="444.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Half the trace of a two-by-two matrix. The hand is read off in this way for odd runs, with matter as the undisturbed state</text>
+<text x="360.0" y="458.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Textbook in all its parts; what is new is the use</text>
+<text x="360.0" y="472.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">B2121, how_two_stand.py; compared with no data; 0 of 19</text>
+</svg>

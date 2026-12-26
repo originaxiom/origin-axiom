@@ -40,3 +40,11 @@ def test_the_eight_histories_as_kept():
 def test_the_seal():
     assert hashlib.sha256((HERE / "sealed/WHAT_IS_LEFT_OVER_PARTS_THE_LETTERS.md").read_bytes()).hexdigest() == "df83f4933419bb608d7c6caa4eccea7dd2700c0a107a0f96aff84ae2ad3048c5"
     assert "sm3's" in PAGE and "0 of 19" in PAGE and "**There is still no reason for three and two.**" in PAGE
+
+
+def test_the_plate():
+    import importlib.util                                      # by its own name, and the picture is what the program draws
+    s = importlib.util.spec_from_file_location("b2120_plate", HERE / "plate_left_over.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
+    assert (HERE.parent / "figures" / "what-is-left-over-by-five.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/what-is-left-over-by-five.svg" in PAGE
+    assert q.rule() == W.PART and [sorted(q.shared(n)) for n in range(5, 48)] == [sorted(W.even(n)) for n in range(5, 48)]
+    assert sum(v for _, v in q.census()) == 38 and [v for _, v in q.census()] == [18, 10, 4, 4, 2]

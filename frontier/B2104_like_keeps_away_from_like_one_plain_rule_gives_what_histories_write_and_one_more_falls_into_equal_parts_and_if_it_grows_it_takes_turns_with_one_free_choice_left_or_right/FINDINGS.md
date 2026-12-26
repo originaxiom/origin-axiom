@@ -25,7 +25,9 @@ Below b is a taken place and a one that is not.
 
 By going through every arrangement on every ring of up to twelve places, for three rules that have nothing in common, 1/d, 1/d^6 and e^-d: no exception in 66 rings each (`verification/keep_away.py`).
 
-> **So what histories write is what like does that keeps away from like; and it does not matter how strongly.**
+> **So what histories write is what like does that keeps away from like; and it does not matter how strongly, as long as the push fades less and less.**
+>
+> *[The last words are the closed line's, M17, row 2446: for a push that falls at every step, but not less and less, 23 of 66 rings come out otherwise; and a cost that rises as the square of the way gives the same rings. So the shape is everything, and* keeps away *is half a name for it.]*
 
 ## 3. One more
 
@@ -39,7 +41,7 @@ Every third place taken, ten on thirty: the steps are 3 3 3 3 3 3 3 3 3 3. Eleve
 
 One after the other round a middle, each where the others push it least, and slower and slower, so that it gets crowded.
 
-**Computed, for three rules** (the step from one to the next, `verification/one_at_a_time.py`; which are neighbours, with equal steps taken for granted and for three rules of its own, `verification/it_grows.py`): *There is one free choice in all of it, to which side it goes off the middle line.* *[Review 102: for two of the three the first push settles it; for the third, which fades as e^(-3d), the steps stay near a half for long after the push, and the side comes out the other way round.]* From there on the two nearest neighbours of each are the 1st and the 2nd before it, then the 2nd and 3rd, the 3rd and 5th, the 5th and 8th, the 8th and 13th: **each time the two together come in for the smaller one. That is add, then exchange, again and again: the tick.** The step from one to the next goes to the golden part of a turn, 0.382 to the one side or 0.618, which is the same to the other.
+**Computed, for three rules** (the step from one to the next, `verification/one_at_a_time.py`; which are neighbours, with equal steps taken for granted and for three rules of its own, `verification/it_grows.py`): *If it begins loosely and crowds slowly there is one free choice in it, to which side it goes off the middle line* (the closed line: of two that begin close and crowd quickly one goes to 0.276 and one stays uneven, so that how it begins is a second choice). *[Review 102: for two of the three the first push settles it; for the third, which fades as e^(-3d), the steps stay near a half for long after the push, and the side comes out the other way round.]* From there on the two nearest neighbours of each are the 1st and the 2nd before it, then the 2nd and 3rd, the 3rd and 5th, the 5th and 8th, the 8th and 13th: **each time the two together come in for the smaller one. That is add, then exchange, again and again: the tick.** The step from one to the next goes to the golden part of a turn, 0.382 to the one side or 0.618, which is the same to the other.
 
 ## 5. On a surface
 
@@ -55,7 +57,7 @@ Let one stand on a flat surface with two ways round and keep away from its own i
 
 ## 7. What it would do to the foundation
 
-*Nothing is changed here.* GENESIS puts in two records, two adds, the tick as an act, and that none is chosen. From one rule, *like keeps away from like,* come the words of all histories (section 2); from growth the tick comes, and what is left to choose is a hand (section 4). **What is put in instead:** places in a row or on a surface, with a distance; two kinds of them; the rule; and for the tick, that it grows one after the other and slowly. Whether that is less is not for main to say (P-948).
+*Nothing is changed here.* GENESIS puts in two records, two adds, the tick as an act, and that none is chosen. Give the rule *like keeps away from like* two whole numbers, how many of how many, and it writes the one ring that belongs to them (section 2); **which numbers is not said by it** *(the closed line, M17; here stood that from the one rule come the words of all histories);* from growth the tick comes, and what is left to choose is a hand (section 4). **What is put in instead:** which fraction it is; places in a row or on a surface, with a distance; two kinds of them; the rule; and for the tick, that it grows one after the other and slowly. Whether that is less is not for main to say (P-948).
 
 ## What stands against it
 

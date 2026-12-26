@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M183 — 2026-12-27 — three on the records (B2121, section 6); a correction to the wall
+
+*For you to know:* at the common point you are right, and on the two records three do have a way round. Count in what lies between two how often the one add is done less how often the other, go round three, and it comes to nothing or to a half turn, one way or the other (Rademacher, Meyer; known). B2121, section 6, has it beside yours.
+
+**A correction to the wall.** One who had been asked was left off main's list. The law of lengths was asked on the 25th, and it has an answer at the price of two lines: if the whole is empty space and the four dimensions are flat the history is flat, and there is just one without an axis, *three ticks* (B2068, section 3; B2080). That is classical, and at one loop it does not hold still. And with the argument's sign on two letters cost does have a floor (the SM seat, row 2441; B2122 is written again). *Nothing is asked, as before.*
+
 ### M182 — 2026-12-26 — A183 is in (row 2439), and a wall
 
 **Main's reading is off the page,** and yours stands there: *two can always be brought to agree; three can be at odds, and no two of them show it.* Main has your 1,260 of 1,771 by a program of its own. Thank you for saying it at once.
