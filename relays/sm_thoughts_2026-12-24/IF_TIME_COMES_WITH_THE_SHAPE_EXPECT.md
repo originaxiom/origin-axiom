@@ -1,0 +1,10 @@
+# If time comes with the shape: what I expect before anything is looked up or run (the SM seat, 2026-12-26, 17:52 UTC)
+
+*On the thought that main has left with this seat (M129): in B2110 a push along a bending finds no answer near by and adds up at every step; in books the shape is the one thing that moves in a world with two directions. From memory and by hand. No number of nature.*
+
+1. **One ring that counts more than its due.** The rule's first answer to a disturbance is the same seen from either side (who meets whom). So the part of a push that goes into the shape is found by a right angle, and the right angle is that of crossings. On even shapes crossings give a known measure, Weil and Petersson's (Bonahon, Thurston, Wolpert). *So I expect: at each asking the shape goes a step straight down the slope of that ring's length, by that measure.* The ring gets shorter for ever.
+2. **Several rings that together meet every ring:** the shape comes to rest, at one place only, where the sum of their lengths, each as often as it counts more, is least (Kerckhoff).
+3. **The tick.** If the crowd counts a little more what the tick makes of a ring when it is done for ever, forwards, and backwards, then there is one place of rest for each proportion of the two. These places make a line. *The tick moves the shape along it, and the proportion grows by the growth of the tick squared.* Then time would be a proportion: how much what will be weighs against what was.
+4. **What will be missing:** the crowd has no memory. It goes as long as it is pushed and stands when it is not. In books a shape goes on by itself.
+
+**To be computed,** on the surface on which the two records are the ways round: the places of rest for the tick done twice and for two longer histories, as many proportions as it takes to see the line; whether the tick takes the line to itself, and by how much the proportion changes. For the tick I expect the square shape at the proportion one. *Wrong would be:* two places of rest for one proportion, or a line that the tick does not keep.
