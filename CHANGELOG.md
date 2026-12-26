@@ -1,5 +1,11 @@
 # Changelog
 
+## S311e TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)
+
+- **Every arc from B1940 to B1974 called itself a result of the weave; by the page's own test two are.** 21 are frame results, with frame C or D1 as the instrument; B1955 is a thread, the knot's own covers; B1951 and B1952 keep the label, since all
+  moves act together there and nothing is selected but the level, which the label now says; an inventory and a verification have none of their own. Each says why in its `arc_verdict.json`.
+- No line of the law map, THE_PATH or the registry calls one of them a weave result, and no edge of the closure map names one. P-883 is DONE; 49 debts are left.
+
 ## S311e THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
 
 - **The reading of all documents had thirteen pages of main's as owed. Each has a dated note beside its sentence:** the falsifier register, the scoreboard, WHAT_WOULD_COUNT, TERMINOLOGY, the status board, THE_PATH, the programme in short,

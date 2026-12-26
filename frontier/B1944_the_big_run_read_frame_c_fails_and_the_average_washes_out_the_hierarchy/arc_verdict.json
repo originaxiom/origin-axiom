@@ -28,5 +28,5 @@
   "hypotheses": "computed and reproduced byte for byte by the SM seat's SM-C15 (harvest row 1831, 2026-11-15): final under P-842; a reading of frame C, not the programme's final comparison (A1); the scale tree level at M_Z (A6)"
  },
  "claim_one_line": "[FINAL 2026-11-15: SM-C15 reproduced every output byte for byte, harvest row 1831] THE BIG RUN, READ: FRAME C FAILS IN EVERY OPTION (NEGATIVE as sealed; PROVISIONAL until SM-C15 re-runs it): best chi2_7 6 679 against a bar of 22.0, every option's worst claimed row off by a factor of 3 314 or more, and 22 % of random targets fitted as well; version 1 FAIL too. Every mass ratio of the average is too large, about 10 times (s/b) to thousands of times (u/t), and |V_cb| and |V_ub| by similar orders; |V_us| is near (0.89 to 1.47) in every option, which the calibration calls generic. What the wall teaches: the average over the whole surface is dominated by the bulk, so the step that removed tau also removed the hierarchy. Nothing is adjusted after the look. 0 of 19.",
- "weave_or_thread": "the weave (the read-out on the whole)"
+ "weave_or_thread": "frame (frame C as the instrument, its values laid beside data); relabelled 2026-12-26 from 'the weave', P-883"
 }

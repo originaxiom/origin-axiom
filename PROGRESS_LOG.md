@@ -23191,3 +23191,9 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 **What happened.** When we read all our pages, thirteen of them said things that had been true in August or October: a ban that was lifted, a count that had changed, a word with two opposite meanings.
 
 **What changed.** Beside each of these sentences stands now what is so today, with the date. The old sentence stays, so that one can see what we thought then.
+
+## 2026-12-26 — What a result is about (S311e)
+
+**What happened.** We have a rule: say whether a thing is true of everything the moves make, of one knot, or only of one picture we drew. For a month every result wrote "of everything" on itself, out of habit.
+
+**What changed.** We went through the twenty-six. Two are. One is about a knot. Most are about a picture. No result fell; each only says now how far it goes.

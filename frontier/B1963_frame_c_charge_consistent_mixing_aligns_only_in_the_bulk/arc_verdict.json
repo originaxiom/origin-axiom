@@ -24,5 +24,5 @@
   "hypotheses": "a grid computation, not a theorem; frame C's Higgs direction, end, channel weights and metric held fixed; thresholds fixed before each run (aligned >= 0.9, deranged < 0.1); degenerate points at the working precision set aside; no data"
  },
  "claim_one_line": "IN FRAME C A CHARGE-CONSISTENT HIGGS READING ALIGNS THE CUSP MIXING ONLY IN THE BULK, WHERE THE HIERARCHY IS AT MOST ABOUT TWO ORDERS (PROVED on its grid; data-free; P-847): high in the cusp the charge-consistent pairs derange the mixing at every non-degenerate point of every order from 2 to 10 (271 points at height 30, 238 at 60), the conjugation tending to a 3-cycle of the generations; across height, at four columns and the points of orders 5 and 7, the mixing is aligned only at height 1.0 (hierarchy h >= 3.9e-3), at no point from height 1.2, and deranged at every point from height 3; no case has an aligned charge-consistent mixing with three orders of hierarchy; so the aligned option needs (S, S), the reading the charge rule excludes. 0 of 19.",
- "weave_or_thread": "the weave (the points of a level)"
+ "weave_or_thread": "frame (frame C as the instrument, its mixing at points of the orders 2 to 10); relabelled 2026-12-26 from 'the weave', P-883"
 }
