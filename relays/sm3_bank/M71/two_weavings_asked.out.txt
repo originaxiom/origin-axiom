@@ -1,0 +1,33 @@
+simple rings meet as often as they should, and the ring round the hole meets none: True
+a twist along a, and a half-turn, change no crossing with a, on all rings of up to 8 letters, crossing themselves or not: True
+a run makes the one K times as long and the other K times as short: True
+   the tick's space: traces of a, b, ab: [1.5-0.866025j 1.5+0.866025j 1.5+0.866025j]
+the run keeps every size in the tick's space, self-crossing rings too, and none on the even surface: True
+   rings of up to 12 letters: 34998
+2. By letters let in: how far off the two weavings (in a hundred), and their proportion
+   letters:                          2     3     4     5     6     7     8     9    10    11    12
+   tick's sizes, e^-2             11.9   7.2   7.2   4.5   4.4   4.4   3.0   3.0   2.8   2.8   2.8
+   e^-3                           11.6   6.6   6.6   3.8   3.7   3.7   2.3   2.3   2.3   2.3   2.3
+   e^-1.5                         12.2   7.9   7.9   5.5   5.4   5.5   4.3   4.4   4.3   4.4   4.5
+   e^-1                           12.8   9.1   9.0   7.4   7.4   7.7   7.2   7.5   7.6   7.9   8.0
+   no space: 1/9 for a letter     11.9   7.1   7.0   4.2   4.0   4.0   2.6   2.6   2.4   2.4   2.4
+   even surface, e^-2             17.2  16.9  16.9  16.9  16.9  16.9  16.9  16.9  16.9  16.9  16.9
+the proportion is one for every number of letters, as the quarter turn asks: True
+   by the lengths of the even surface: tick's sizes   2.8   5.7   5.6   8.0   8.1   8.1   9.5   9.5   9.6   9.7   9.7
+the crowd comes nearer to the two weavings: True
+a count made without any space does it as well: True
+   b counted as three letters:  letters     3     4     5     6     7     8     9    10    11    12
+                                off      22.6  11.9  10.1   9.8   7.2   7.2   5.6   5.5   4.4   4.5
+                                proport. 1.14  1.04  1.73  1.69  1.03  1.03  1.60  1.66  1.07  1.07
+   the best two lines of all, by whole degrees: 31 and 121, off 2.74; the tick's are 31.7 and 121.7, off 2.80
+nobody has to say which two: the best are the tick's, to three degrees: True
+   by runs, a few rings and n runs each way:
+      ring a: off 17.18 8.82 4.73 2.76 1.63 0.99 0.60 0.37
+      it comes down to the two: True
+      ring aabb: off 15.38 7.44 4.53 2.54 1.54 0.92 0.57 0.35
+      it comes down to the two: True
+      ring abaBB: off 12.90 7.12 4.23 2.43 1.46 0.88 0.54 0.33
+      it comes down to the two: True
+      ring aabAb: off 12.90 7.12 4.23 2.43 1.46 0.88 0.54 0.33
+      it comes down to the two: True
+ALL: True

@@ -1,0 +1,32 @@
+FFFFF: the run makes 13 and 8 letters of a and b, done twice 144 and 89
+   the run is the turn of space, and done twice it brings every motion back: True
+   12813 rings of up to 11 letters have 1151 sizes; the shortest, 1.0081, is spelled with [1, 1, 2, 2, 3, 3, 5, 5, 8, 8, 11, 11] letters
+   the ring a has size 1.0081, and what two runs make of it, 144 letters, 1.0081
+   the same motion in the history, and another ring of the records: True
+   by letters, off the two weavings of its own run: 2: 11.9 3: 7.4 4: 7.5 5: 5.0 6: 5.3 7: 5.5 8: 4.6 9: 5.1 10: 5.2 11: 6.4
+LFLFLF: the run makes 17 and 12 letters of a and b, done twice 239 and 169
+   the run is the turn of space, and done twice it brings every motion back: True
+   12813 rings of up to 11 letters have 2391 sizes; the shortest, 0.7430, is spelled with [1, 2, 2, 5, 5] letters
+   the ring a has size 1.7159, and what two runs make of it, 239 letters, 1.7159
+   the same motion in the history, and another ring of the records: True
+   by letters, off the two weavings of its own run: 2: 8.6 3: 8.3 4: 7.2 5: 3.5 6: 3.6 7: 3.5 8: 4.6 9: 4.6 10: 3.9 11: 3.9
+LFFLFFF: the run makes 30 and 19 letters of a and b, done twice 691 and 438
+   the run is the turn of space, and done twice it brings every motion back: True
+   12813 rings of up to 11 letters have 6533 sizes; the shortest, 0.4490, is spelled with [1, 3, 5] letters
+   the ring a has size 2.3018, and what two runs make of it, 691 letters, 2.3018
+   the same motion in the history, and another ring of the records: True
+   by letters, off the two weavings of its own run: 2: 61.8 3: 25.1 4: 26.2 5: 12.4 6: 11.3 7: 11.2 8: 10.0 9: 9.7 10: 7.4 11: 6.9
+LLFLFLF: the run makes 24 and 17 letters of a and b, done twice 457 and 324
+   the run is the turn of space, and done twice it brings every motion back: True
+   12813 rings of up to 11 letters have 5498 sizes; the shortest, 0.3483, is spelled with [1] letters
+   the ring a has size 2.2765, and what two runs make of it, 457 letters, 2.2765
+   the same motion in the history, and another ring of the records: True
+   by letters, off the two weavings of its own run: 2: 45.5 3: 35.3 4: 33.8 5: 24.1 6: 23.0 7: 17.2 8: 16.8 9: 16.5 10: 10.2 11: 10.2
+each crowd (down) against the two weavings of each run (across): FFFFF, LFLFLF, LFFLFFF, LLFLFLF
+   FFFFF       6.4   15.3   20.5   23.5   best two lines 5.9 at 39 and 129 degrees
+   LFLFLF     14.8    3.9    8.7   11.6   best two lines 3.6 at 54 and 126 degrees
+   LFFLFFF    26.5   13.3    6.9    3.3   best two lines 1.7 at 69 and 123 degrees
+   LLFLFLF    32.3   20.3   14.8   10.2   best two lines 2.7 at 78 and 132 degrees
+   nearest to those of its own run, each: False
+none has come down to its own two: True
+ALL: True
