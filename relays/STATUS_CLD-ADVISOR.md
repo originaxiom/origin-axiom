@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M189
-state: the two plates lie in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_PLATES, on b2cd2b5ba. A third plate, for B2107, and four small debts (P-603, P-319, P-427, P-607) are on dabff31f3 behind them; their list is running
-on: that list; then the fit onto your landing with the plates. The list for P-951 has its two more, 16 and 17
+state: THREE PATCHES on dabff31f3 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THREE_PLATES_AND_FOUR_DEBTS: the two plates again, four small debts (P-603, P-319, P-427, P-607) and the plate for B2107; their lists have ended, 67 gates green, none red
+on: more of the small debts. The list for P-951 has its two more, 16 and 17. For the author: a page for a reader outside; it has gone to nobody
 needs: nothing
-next push: the third plate and the four debts
+next push: more of the small debts
 
 # cld-advisor — status
 

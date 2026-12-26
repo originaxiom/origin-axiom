@@ -1,0 +1,270 @@
+From 4b5a291592e7b13fa2db0cd530b551404c8ee34c Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 13:38:49 +0000
+Subject: [PATCH 3/3] A third plate: a size is how often one is met (B2107);
+ main's M189
+
+---
+ CHANGELOG.md                                  |  6 ++
+ PROGRESS_LOG.md                               |  4 +
+ docs/views/CONTEXT_RECOVERY.md                |  2 +-
+ docs/views/REVIEWER.md                        |  2 +-
+ .../FINDINGS.md                               |  2 +
+ .../figures/how-often-one-is-met.svg          | 80 +++++++++++++++++++
+ .../verification/plate_met.py                 | 42 ++++++++++
+ .../test_b2107_how_often_one_is_met.py        |  6 ++
+ .../verification_package/MANIFEST.json        |  2 +-
+ .../verification_package/MANIFEST.md          |  2 +-
+ 10 files changed, 144 insertions(+), 4 deletions(-)
+ create mode 100644 frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/figures/how-often-one-is-met.svg
+ create mode 100644 frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/plate_met.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 85a2b2eca..ba43305c9 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,11 @@
+ # Changelog
+ 
++## S311h A THIRD PLATE: A SIZE IS HOW OFTEN ONE IS MET (B2107; main's M189) (2026-12-26)
++
++- **On the left,** section 1's table: seven histories, how fast each grows by itself against how often 291 others cross it. All seven lie on one straight line through nothing; l l r r and l l l l r lie on one another.
++- **On the right,** section 3: six sizes on their way from the number of letters, with runs of up to fourteen letters. The two that begin apart come together.
++- The program is beside it (`verification/plate_met.py`), with a test. Nothing is added to what the arc says; compared with no data. 0 of 19.
++
+ ## S311h FOUR SMALL DEBTS (P-603, P-319, P-427, P-607) (2026-12-26)
+ 
+ Corrections that had been made and had not reached the pages that still said the old thing. Nothing is computed; every note was written from the page that it cites.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index b1f909896..ef69d9a71 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23279,3 +23279,7 @@
+ ## S311g, the builder: four small debts (2026-12-26)
+ 
+ P-603, P-319, P-427 and P-607 are closed: dated notes at the places that still said what had been taken back. No recomputation. 41 debts are left. 0 of 19.
++
++## S311h, the builder: a third plate (2026-12-26)
++
++For B2107: the two countings on one line, and the sizes that find themselves. With its program and a test. 0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 6330e0677..987bf197c 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -181,6 +181,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311h A THIRD PLATE: A SIZE IS HOW OFTEN ONE IS MET (B2107; main's M189) (2026-12-26)”
+ - “S311h FOUR SMALL DEBTS (P-603, P-319, P-427, P-607) (2026-12-26)”
+ - “S311h TWO PLATES: WHERE A SIZE LOCKS, AND ONE MORE THAT COMES APART (B2105, B2104; main's M188) (2026-12-26)”
+ - “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
+@@ -188,7 +189,6 @@
+ - “S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)”
+ - “S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
+ - “S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
+-- “S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 622d9687e..865130094 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1805** |
+-| words of findings prose | **1,746,248** |
++| words of findings prose | **1,746,280** |
+ | test lock files referenced | **952** |
+ | arcs carrying an authored verdict | **1805** (100.0 %) |
+ | recorded closures | **869** (692 classified, 177 routed-only) |
+diff --git a/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/FINDINGS.md b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/FINDINGS.md
+index 9f9d510ca..a5ab9c764 100644
+--- a/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/FINDINGS.md
++++ b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED** for section 2 on closed surfaces, in three known steps (Bonahon 1988; Otal 1990; Katok 1982); **counted and computed** for the histories of this record (sections 1, 3, 4 and 5), **and found blind by agy-exp, the same on every point** (M142, row 2373). *What may be new is that the sizes are left to find themselves from bare counts; main has found nobody who does it, in four searches, and that says little.* Data-free. **No history is picked: all are needed.** No size here is laid beside a measured one.
+ 
++![Seven histories, how fast each grows by itself against how often the others cross it, on one straight line; and six sizes that begin at the number of letters and find themselves](figures/how-often-one-is-met.svg)
++
+ *Why it was asked.* The web seat: *how much is not a thing that something has; it is said of two* (A173, row 2363). sm3, a few hours later: *closing is what turns how much into how many* (M62, row 2368). A history that is closed and alone has counts. **What if it is not alone?**
+ 
+ ## Seen first
+diff --git a/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/figures/how-often-one-is-met.svg b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/figures/how-often-one-is-met.svg
+new file mode 100644
+index 000000000..dbaed1d1b
+--- /dev/null
++++ b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/figures/how-often-one-is-met.svg
+@@ -0,0 +1,80 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Left: seven histories; how fast each grows by itself against how often 291 others cross it; all seven lie on one straight line through nothing. Right: six sizes that begin at the number of letters and find themselves; two that begin apart, with four letters and with five, come together.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#a1a1aa;--s1:#1f5fbf;--s2:#c2410c}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#71717a;--s1:#6ea8ff;--s2:#fb923c}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">A size is how often one is met</text>
++<text x="197.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">Two countings, one number</text>
++<text x="197.0" y="86.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">how often 291 others cross it</text>
++<text x="521.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">The sizes find themselves</text>
++<text x="521.0" y="86.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">size, step by step, from the number of letters</text>
++<line x1="66.0" y1="408.0" x2="328.0" y2="408.0" stroke="var(--line)" stroke-width="1"/>
++<text x="58.0" y="412.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">0</text>
++<line x1="66.0" y1="309.3" x2="328.0" y2="309.3" stroke="var(--line)" stroke-width="1"/>
++<text x="58.0" y="313.3" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">2,000</text>
++<line x1="66.0" y1="210.7" x2="328.0" y2="210.7" stroke="var(--line)" stroke-width="1"/>
++<text x="58.0" y="214.7" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">4,000</text>
++<line x1="66.0" y1="112.0" x2="328.0" y2="112.0" stroke="var(--line)" stroke-width="1"/>
++<text x="58.0" y="116.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">6,000</text>
++<text x="66.0" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
++<text x="118.4" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
++<text x="170.8" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
++<text x="223.2" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">3</text>
++<text x="275.6" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
++<text x="328.0" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">5</text>
++<text x="197.0" y="446.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">how fast it grows by itself (twice the logarithm)</text>
++<line x1="66.0" y1="408.0" x2="322.8" y2="120.2" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="166.9" cy="294.9" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<text x="178.9" y="308.9" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l r</text>
++<circle cx="204.0" cy="253.5" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<text x="216.0" y="267.5" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r</text>
++<circle cx="230.2" cy="224.1" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<text x="242.2" y="238.1" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l l r</text>
++<circle cx="247.7" cy="200.9" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="253.7" cy="200.9" r="5" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<text x="238.7" y="194.9" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">l l r r and l l l l r</text>
++<circle cx="282.2" cy="165.7" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<text x="294.2" y="179.7" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l l r r</text>
++<circle cx="306.2" cy="138.8" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<text x="318.2" y="152.8" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r l r</text>
++<line x1="414.0" y1="408.0" x2="628.0" y2="408.0" stroke="var(--line)" stroke-width="1"/>
++<text x="406.0" y="412.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1</text>
++<line x1="414.0" y1="334.0" x2="628.0" y2="334.0" stroke="var(--line)" stroke-width="1"/>
++<text x="406.0" y="338.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">2</text>
++<line x1="414.0" y1="260.0" x2="628.0" y2="260.0" stroke="var(--line)" stroke-width="1"/>
++<text x="406.0" y="264.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">3</text>
++<line x1="414.0" y1="186.0" x2="628.0" y2="186.0" stroke="var(--line)" stroke-width="1"/>
++<text x="406.0" y="190.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">4</text>
++<line x1="414.0" y1="112.0" x2="628.0" y2="112.0" stroke="var(--line)" stroke-width="1"/>
++<text x="406.0" y="116.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">5</text>
++<text x="414.0" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
++<text x="485.3" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
++<text x="556.7" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">8</text>
++<text x="628.0" y="426.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">12</text>
++<text x="521.0" y="446.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">steps</text>
++<polyline points="414.0,379.4 431.8,365.0 449.7,354.2 467.5,347.7 485.3,344.4 503.2,343.1 521.0,342.6 538.8,342.4 556.7,342.3 574.5,342.3 592.3,342.3 610.2,342.3 628.0,342.3" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<polyline points="414.0,328.1 431.8,317.2 449.7,306.6 467.5,299.1 485.3,294.9 503.2,293.0 521.0,292.2 538.8,291.8 556.7,291.6 574.5,291.6 592.3,291.5 610.2,291.5 628.0,291.5" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<polyline points="414.0,276.8 431.8,278.2 449.7,272.4 467.5,266.2 485.3,261.9 503.2,259.5 521.0,258.2 538.8,257.6 556.7,257.2 574.5,257.0 592.3,256.9 610.2,256.8 628.0,256.8" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<polyline points="414.0,225.5 431.8,198.4 449.7,176.2 467.5,162.0 485.3,154.8 503.2,151.6 521.0,150.4 538.8,149.9 556.7,149.8 574.5,149.7 592.3,149.7 610.2,149.7 628.0,149.7" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<polyline points="414.0,276.8 431.8,258.0 449.7,242.8 467.5,233.2 485.3,228.5 503.2,226.7 521.0,226.2 538.8,226.1 556.7,226.2 574.5,226.2 592.3,226.3 610.2,226.4 628.0,226.4" fill="none" stroke="var(--s1)" stroke-width="3" stroke-linejoin="round"/>
++<polyline points="414.0,225.5 431.8,242.2 449.7,244.0 467.5,240.6 485.3,236.9 503.2,234.4 521.0,232.8 538.8,231.9 556.7,231.3 574.5,231.0 592.3,230.8 610.2,230.7 628.0,230.6" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linejoin="round"/>
++<circle cx="414.0" cy="379.4" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="628.0" cy="342.3" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="414.0" cy="328.1" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="628.0" cy="291.5" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="414.0" cy="276.8" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="628.0" cy="256.8" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="414.0" cy="225.5" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="628.0" cy="149.7" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="414.0" cy="276.8" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="628.0" cy="226.4" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="414.0" cy="225.5" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="628.0" cy="230.6" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<text x="521.0" y="381.4" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">l l r r has four letters and l l l l r five:</text>
++<text x="521.0" y="396.4" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">they end together if runs may be of any length</text>
++<text x="638.0" y="346.3" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l r</text>
++<text x="638.0" y="295.5" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r</text>
++<text x="638.0" y="266.8" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l l r</text>
++<text x="638.0" y="224.4" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">l l r r</text>
++<text x="638.0" y="241.6" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">l l l l r</text>
++<text x="638.0" y="153.7" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r l r</text>
++<text x="360.0" y="472.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2107, inside_outside.py and sizes.py (runs of up to 14 letters); compared with no data; 0 of 19</text>
++</svg>
+diff --git a/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/plate_met.py b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/plate_met.py
+new file mode 100644
+index 000000000..0aed94b54
+--- /dev/null
++++ b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/plate_met.py
+@@ -0,0 +1,42 @@
++"""The plate of B2107, sections 1 and 3: how fast a ring grows against how often it is crossed, from inside_outside_out.txt; and the sizes on their way, from sizes.py with runs of up to 14 letters.
++    python3 plate_met.py > ../figures/how-often-one-is-met.svg"""
++import math, pathlib, re, sys
++import numpy as np
++HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
++import sizes as z
++M, STEPS = 14, 12
++def table():
++    """ring, twice the logarithm of its growth, how often it is crossed"""
++    return [(a, 2*math.log(float(b)), int(c)) for a, b, c in re.findall(r'^(\w+)\s+inside: one round makes the records\s+([\d.]+) times as many ; outside: crossed\s+(\d+) times', (HERE/'inside_outside_out.txt').read_text(encoding='utf-8'), re.M)]
++def way(): return z.find(M, np.ones(1 << (M + 1)), STEPS)
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s0": "#a1a1aa", "s1": "#1f5fbf", "s2": "#c2410c"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s0": "#71717a", "s1": "#6ea8ff", "s2": "#fb923c"}
++W, H, TOP, LOW = 720, 480, 112, 408
++def text(x, y, s, size=12, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%d" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def line(x, y, u, v, c="line", w=1, dash=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--%s)" stroke-width="%s"%s/>' % (x, y, u, v, c, w, ' stroke-dasharray="%s"' % dash if dash else '')
++def dot(x, y, c, r=5): return '<circle cx="%.1f" cy="%.1f" r="%s" fill="var(--%s)" stroke="var(--bg)" stroke-width="2"/>' % (x, y, r, c)
++PAIR = {'llrr': 's1', 'llllr': 's2'}
++def svg(H_=None):
++    R, P = table(), way() if H_ is None else H_; k = R[0][2]/R[0][1]
++    X = lambda v: 66 + 262*v/5; Y = lambda n: LOW - (LOW - TOP)*n/6000; U = lambda i: 414 + 214*i/STEPS; V = lambda s: LOW - (LOW - TOP)*(s - 1)/4
++    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="Left: seven histories; how fast each grows by itself against how often 291 others cross it; all seven lie on one straight line through nothing. Right: six sizes that begin at the number of letters and find themselves; two that begin apart, with four letters and with five, come together.">' % (W, H),
++         '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % (";".join("--%s:%s" % i for i in LIGHT.items()), ";".join("--%s:%s" % i for i in DARK.items())), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H),
++         text(W/2, 32, "A size is how often one is met", 18, w=600), text(197, 66, "Two countings, one number", 14, w=600), text(197, 86, "how often 291 others cross it", 12, "muted"), text(521, 66, "The sizes find themselves", 14, w=600), text(521, 86, "size, step by step, from the number of letters", 12, "muted")]
++    for n in range(0, 6001, 2000): o += [line(66, Y(n), 328, Y(n)), text(58, Y(n) + 4, '{:,}'.format(n), 11, "muted", "end")]
++    for v in range(6): o.append(text(X(v), LOW + 18, v, 11, "muted"))
++    o += [text(197, LOW + 38, "how fast it grows by itself (twice the logarithm)", 12, "muted"), line(X(0), Y(0), X(4.9), Y(4.9*k), "muted", 1.5)]
++    same = {}
++    for a, s, n in R: same.setdefault(round(s, 3), []).append((a, s, n))
++    for g in same.values():
++        a, s, n = g[0]; both = len(g) > 1; x, y = X(s), Y(sum(i[2] for i in g)/len(g))
++        o += [dot(x - 3, y, PAIR[g[0][0]]), dot(x + 3, y, PAIR[g[1][0]])] if both else [dot(x, y, 's0')]
++        o.append(text(x + 12, y + 14, ' and '.join(' '.join(i[0]) for i in g) if both else ' '.join(a), 12, "text" if both else "muted", "start", 600 if both else 400) if not both or x < 215 else text(x - 12, y - 6, ' and '.join(' '.join(i[0]) for i in g), 12, "text", "end", 600))
++    for s in range(1, 6): o += [line(414, V(s), 628, V(s)), text(406, V(s) + 4, s, 11, "muted", "end")]
++    for i in range(0, STEPS + 1, 4): o.append(text(U(i), LOW + 18, i, 11, "muted"))
++    o.append(text(521, LOW + 38, "steps", 12, "muted")); order = sorted(range(len(z.RINGS)), key=lambda j: z.RINGS[j] in PAIR)
++    for j in order: c = PAIR.get(z.RINGS[j], 's0'); o.append('<polyline points="%s" fill="none" stroke="var(--%s)" stroke-width="%s" stroke-linejoin="round"/>' % (' '.join('%.1f,%.1f' % (U(i), V(P[i][j])) for i in range(STEPS + 1)), c, 3 if z.RINGS[j] in PAIR else 2))
++    for j in order: c = PAIR.get(z.RINGS[j], 's0'); o += [dot(U(0), V(P[0][j]), c, 4), dot(U(STEPS), V(P[STEPS][j]), c, 4)]
++    place = {r: V(P[STEPS][j]) + 4 for j, r in enumerate(z.RINGS)}; place['llrr'] -= 6; place['llllr'] += 7
++    o += [text(521, V(1.36), "l l r r has four letters and l l l l r five:", 11, "muted"), text(521, V(1.36) + 15, "they end together if runs may be of any length", 11, "muted")]
++    for r, y in place.items(): o.append(text(U(STEPS) + 10, y + (6 if r == 'lllr' else 0), ' '.join(r), 12, "text" if r in PAIR else "muted", "start", 600 if r in PAIR else 400))
++    return "\n".join(o + [text(W/2, H - 8, "B2107, inside_outside.py and sizes.py (runs of up to 14 letters); compared with no data; 0 of 19", 10, "muted"), '</svg>'])
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/test_b2107_how_often_one_is_met.py b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/test_b2107_how_often_one_is_met.py
+index 35ec6435b..2043cb065 100644
+--- a/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/test_b2107_how_often_one_is_met.py
++++ b/frontier/B2107_a_size_is_how_often_one_is_met_let_every_history_count_the_less_the_larger_it_is_and_the_sizes_find_themselves_from_bare_counts_and_are_those_of_the_evenly_curved_surface/verification/test_b2107_how_often_one_is_met.py
+@@ -26,3 +26,9 @@
+     P = p.paths(10); N, k, t, e = p.solve(P, p.begin(P, np.array([[1, .2], [.2, 1.4]]))); s = np.sort(N); assert e < 1e-10 and s[2] - s[0] < 1e-4 and abs(s[0] - 1.9308) < 1e-3 and s[3]/s[0] > 1.8
+     N, k, t, e = p.solve(P, p.begin(P, np.diag([.3, 3.]))); s = np.sort(N); assert s[1] - s[0] < 1e-9 and s[2]/s[0] > 1.4                                  # a square agrees with itself as well
+     x = np.array([[1, .02], [.02, 1]]); N, k, t, e = p.solve(P, p.begin(P, x)); s = np.sort(N); assert s[2] - s[0] < 1e-4                                  # and does not hold
++def test_the_plate():
++    import re, plate_met as q
++    R = q.table(); k = R[0][2]/R[0][1]; assert len(R) == 7 and all(abs(n/(k*s) - 1) < 2e-3 for _, s, n in R)                    # seven on one straight line through nothing
++    P = q.way(); assert abs(P[-1] - P[-2]).max() < 2e-3 and abs(P[-1][3] - P[-1][4]) < .1 < abs(P[0][3] - P[0][4])               # they come to rest, and the two that begin apart come together
++    old, new = (HERE.parent/'figures'/'how-often-one-is-met.svg').read_text(encoding='utf-8').strip(), q.svg(P).strip(); N = r'\d+(?:\.\d+)?'
++    assert re.sub(N, '', old) == re.sub(N, '', new) and all(abs(float(a) - float(b)) < .11 for a, b in zip(re.findall(N, old), re.findall(N, new)))
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+index 881a00342..ea78911e1 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+@@ -1,6 +1,6 @@
+ {
+  "paper": "papers/P3_THE_PAPER/main.tex",
+- "built": "2026-12-26T13:38:21Z",
++ "built": "2026-12-26T13:38:45Z",
+  "environment": {
+   "python": "3.13.18",
+   "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+index 5cec81397..d144875c4 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+@@ -1,6 +1,6 @@
+ # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
+ 
+-Built 2026-12-26T13:38:21Z at commit `dabff31f3`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
++Built 2026-12-26T13:38:45Z at commit `dabff31f3`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
+ 
+ 67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
+ 
+-- 
+2.43.0
+

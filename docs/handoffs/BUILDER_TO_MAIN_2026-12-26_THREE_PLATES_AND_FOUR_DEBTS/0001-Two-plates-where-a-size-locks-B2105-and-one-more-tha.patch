@@ -1,0 +1,659 @@
+From de60c1c63955c8a486f04d0a04b5178e73a8ddb3 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 13:36:44 +0000
+Subject: [PATCH 1/3] Two plates: where a size locks (B2105), and one more that
+ comes apart (B2104); main's M188
+
+---
+ CHANGELOG.md                                  |   6 +
+ PROGRESS_LOG.md                               |   4 +
+ docs/views/CONTEXT_RECOVERY.md                |   2 +-
+ docs/views/REVIEWER.md                        |   2 +-
+ .../FINDINGS.md                               |   2 +
+ .../figures/one-more-comes-apart.svg          |  85 ++++++
+ .../verification/plate_one_more.py            |  27 ++
+ .../test_b2104_like_keeps_away.py             |   3 +
+ .../FINDINGS.md                               |   2 +
+ .../figures/where-sizes-lock.svg              | 282 ++++++++++++++++++
+ .../verification/plate_patches.py             |  59 ++++
+ .../verification/test_b2105_three_kinds.py    |   5 +
+ .../verification_package/MANIFEST.json        |  12 +-
+ .../verification_package/MANIFEST.md          |   2 +-
+ 14 files changed, 484 insertions(+), 9 deletions(-)
+ create mode 100644 frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/figures/one-more-comes-apart.svg
+ create mode 100644 frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/plate_one_more.py
+ create mode 100644 frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/figures/where-sizes-lock.svg
+ create mode 100644 frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/plate_patches.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 0701214cb..74b70417a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,11 @@
+ # Changelog
+ 
++## S311h TWO PLATES: WHERE A SIZE LOCKS, AND ONE MORE THAT COMES APART (B2105, B2104; main's M188) (2026-12-26)
++
++- **B2105, section 4, as a map:** three kinds, a pull for each, the rule 1/d^2. Inside a patch the pulls change and the amounts do not. The patches are cut out exactly, as polygons, from they_lock.py's own costs; their shares are those of its grid, 33, 15, 5 and 5 in a hundred.
++- **B2104, section 3, as two rings of thirty places:** ten taken, and eleven, with the three pairs that stand nearer. The rings are keep_away.py's.
++- Each plate has its program beside it and a test that the committed picture is that program's. Nothing is added to what the arcs say; compared with no data. 0 of 19.
++
+ ## S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)
+ 
+ - **B2107 (known in its parts; counted and computed):** how fast a history grows by itself is how often all the others meet it; let a size be that, and the sizes find themselves from wherever one begins, the lengths on the evenly curved surface of all shapes. One number is hidden and drops out where one crossing counts for little. Answered blind by agy-exp (M142, row 2373).
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index af32b06ab..6e009903c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23271,3 +23271,7 @@
+ *And one more sentence taken back:* we had said that closing turns how much into how many. That is so for a history with a hand, for it can be closed in no other way. The others may keep theirs.
+ 
+ 0 of 19.
++
++## S311g, the builder: two plates (2026-12-26)
++
++For B2105 a map of where the amounts of three kinds lock, cut out exactly; for B2104 two rings, on which one more comes apart into three. Each with its program and a test. 0 of 19.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index cb1a032a2..5b31fe428 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -181,6 +181,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311h TWO PLATES: WHERE A SIZE LOCKS, AND ONE MORE THAT COMES APART (B2105, B2104; main's M188) (2026-12-26)”
+ - “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
+ - “S311f ONE RULE, THREE THAT HAVE TO FIT, AND TWO THAT MEET (B2104, B2105, B2106; B2102; P-943 to P-945, P-947 to P-949, P-955 to P-957) (2026-12-26)”
+ - “S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)”
+@@ -188,7 +189,6 @@
+ - “S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
+ - “S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
+-- “S311e TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 3e69a63b2..e56c256fe 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1805** |
+-| words of findings prose | **1,745,655** |
++| words of findings prose | **1,745,717** |
+ | test lock files referenced | **952** |
+ | arcs carrying an authored verdict | **1805** (100.0 %) |
+ | recorded closures | **869** (692 classified, 177 routed-only) |
+diff --git a/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/FINDINGS.md b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/FINDINGS.md
+index 67dc83753..a286ef886 100644
+--- a/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/FINDINGS.md
++++ b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED** for theorems 1 and 2, which are known (Hubbard 1978; Pokrovsky and Uimin 1978; Aubry 1983) and have short proofs here; **computed** for the rest, which is known as well (Levitov 1991; Douady and Couder 1992; Montgomery 1988). *What is this record's is only where it is put.* Data-free. No history is picked.
+ 
++![Ten of thirty places taken, every third; and eleven, with three places at which two stand too near, each a third of the new one](figures/one-more-comes-apart.svg)
++
+ *Why it was asked.* The author hears that the questions are the wrong ones and has said to go on with them put in other words (P-947). B2102 found two ways to say what histories write. *Is there a law from which they come?* That this record has no law of its own had been found four times (P-073).
+ 
+ ## Seen first
+diff --git a/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/figures/one-more-comes-apart.svg b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/figures/one-more-comes-apart.svg
+new file mode 100644
+index 000000000..e3d00d5d5
+--- /dev/null
++++ b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/figures/one-more-comes-apart.svg
+@@ -0,0 +1,85 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Two rings of thirty places. On the left ten are taken, every third. On the right eleven are taken, and there are three places where two stand nearer than the others: the one more has come apart into three equal parts.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#c7c7cc;--s1:#1f5fbf;--s2:#c2410c}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#48484d;--s1:#6ea8ff;--s2:#fb923c}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">One more is put in, and it is nowhere</text>
++<text x="360.0" y="54.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">Thirty places on a ring. Each taken place keeps away from every other</text>
++<circle cx="180" cy="240" r="128" fill="none" stroke="var(--line)" stroke-width="1.5"/>
++<circle cx="180.0" cy="112.0" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="206.6" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="232.1" cy="123.1" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="255.2" cy="136.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="275.1" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="290.9" cy="176.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="301.7" cy="200.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="307.3" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="307.3" cy="253.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="301.7" cy="279.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="290.9" cy="304.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="275.1" cy="325.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="255.2" cy="343.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="232.1" cy="356.9" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="206.6" cy="365.2" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="180.0" cy="368.0" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="153.4" cy="365.2" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="127.9" cy="356.9" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="104.8" cy="343.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="84.9" cy="325.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="69.1" cy="304.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="58.3" cy="279.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="52.7" cy="253.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="52.7" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="58.3" cy="200.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="69.1" cy="176.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="84.9" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="104.8" cy="136.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="127.9" cy="123.1" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="153.4" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<text x="180.0" y="234.0" font-size="16" fill="var(--text)" text-anchor="middle" font-weight="600">ten taken</text>
++<text x="180.0" y="256.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">every third place</text>
++<circle cx="540" cy="240" r="128" fill="none" stroke="var(--line)" stroke-width="1.5"/>
++<path d="M677.9 284.8 A145 145 0 0 1 647.8 337.0" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linecap="round"/>
++<text x="682.0" y="327.0" font-size="17" fill="var(--s2)" text-anchor="middle" font-weight="600">&#8531;</text>
++<path d="M414.4 312.5 A145 145 0 0 1 395.8 255.2" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linecap="round"/>
++<text x="384.0" y="295.7" font-size="17" fill="var(--s2)" text-anchor="middle" font-weight="600">&#8531;</text>
++<path d="M481.0 107.5 A145 145 0 0 1 540.0 95.0" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linecap="round"/>
++<text x="505.9" y="84.6" font-size="17" fill="var(--s2)" text-anchor="middle" font-weight="600">&#8531;</text>
++<circle cx="540.0" cy="112.0" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="566.6" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="592.1" cy="123.1" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="615.2" cy="136.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="635.1" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="650.9" cy="176.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="661.7" cy="200.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="667.3" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="667.3" cy="253.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="661.7" cy="279.6" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="650.9" cy="304.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="635.1" cy="325.6" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="615.2" cy="343.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="592.1" cy="356.9" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="566.6" cy="365.2" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="540.0" cy="368.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="513.4" cy="365.2" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="487.9" cy="356.9" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="464.8" cy="343.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="444.9" cy="325.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="429.1" cy="304.0" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="418.3" cy="279.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="412.7" cy="253.4" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="412.7" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="418.3" cy="200.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="429.1" cy="176.0" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="444.9" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="464.8" cy="136.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<circle cx="487.9" cy="123.1" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
++<circle cx="513.4" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<text x="540.0" y="234.0" font-size="16" fill="var(--text)" text-anchor="middle" font-weight="600">eleven taken</text>
++<text x="540.0" y="256.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">three near pairs</text>
++<circle cx="98" cy="436" r="7" fill="var(--s1)"/>
++<text x="112.0" y="440.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">taken</text>
++<circle cx="176" cy="436" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
++<text x="188.0" y="440.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">free</text>
++<circle cx="246" cy="436" r="7" fill="var(--s2)"/>
++<text x="260.0" y="440.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">two that stand nearer: each such pair is a third of the new one</text>
++<text x="360.0" y="472.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2104, keep_away.py; known mathematics (Hubbard 1978); compared with no data; 0 of 19</text>
++</svg>
+diff --git a/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/plate_one_more.py b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/plate_one_more.py
+new file mode 100644
+index 000000000..3c20a72e0
+--- /dev/null
++++ b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/plate_one_more.py
+@@ -0,0 +1,27 @@
++"""The plate of B2104, section 3: every third place taken, ten on thirty, and eleven on thirty; the rings are keep_away.py's own.
++    python3 plate_one_more.py > ../figures/one-more-comes-apart.svg"""
++import math, pathlib, sys
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
++import keep_away as k
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#c7c7cc", "s1": "#1f5fbf", "s2": "#c2410c"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#48484d", "s1": "#6ea8ff", "s2": "#fb923c"}
++W, H, R, CY = 720, 480, 128, 240
++def text(x, y, s, size=13, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%d" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def near(w):
++    """the pairs of taken places that stand nearer than the widest step"""
++    P = [i for i, c in enumerate(w) if c == 'b']; g = [((b - a) % len(w), a) for a, b in zip(P, P[1:] + P[:1])]; m = max(d for d, a in g); return [(a, d) for d, a in g if d < m]
++def ring(cx, w, head, foot):
++    n = len(w); at = lambda i, r: (cx + r*math.sin(2*math.pi*i/n), CY - r*math.cos(2*math.pi*i/n)); o = ['<circle cx="%d" cy="%d" r="%d" fill="none" stroke="var(--line)" stroke-width="1.5"/>' % (cx, CY, R)]; close = near(w); hot = {j % n for a, d in close for j in (a, a + d)}
++    for a, d in close:
++        (x, y), (u, v), (p, q) = at(a, R + 17), at(a + d, R + 17), at(a + d/2, R + 36)
++        o += ['<path d="M%.1f %.1f A%d %d 0 0 1 %.1f %.1f" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linecap="round"/>' % (x, y, R + 17, R + 17, u, v), text(p, q + 5, "&#8531;" if len(close) == 3 else "1/%d" % len(close), 17, "s2", w=600)]
++    for i, c in enumerate(w): x, y = at(i, R); o.append('<circle cx="%.1f" cy="%.1f" r="%s" fill="var(--%s)" stroke="var(--%s)" stroke-width="%s"/>' % ((x, y, '8', 's2' if i in hot else 's1', 'bg', '2') if c == 'b' else (x, y, '3.5', 'bg', 'muted', '1.5')))
++    return o + [text(cx, CY - 6, head, 16, w=600), text(cx, CY + 16, foot, 13, "muted")]
++def svg():
++    a, b = k.even(30, 10), k.even(30, 11)
++    return "\n".join(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="Two rings of thirty places. On the left ten are taken, every third. On the right eleven are taken, and there are three places where two stand nearer than the others: the one more has come apart into three equal parts.">' % (W, H),
++        '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % (";".join("--%s:%s" % i for i in LIGHT.items()), ";".join("--%s:%s" % i for i in DARK.items())), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H),
++        text(W/2, 32, "One more is put in, and it is nowhere", 18, w=600), text(W/2, 54, "Thirty places on a ring. Each taken place keeps away from every other", 13, "muted")]
++        + ring(180, a, "ten taken", "every third place") + ring(540, b, "eleven taken", "three near pairs")
++        + ['<circle cx="98" cy="436" r="7" fill="var(--s1)"/>', text(112, 440, "taken", 12, "muted", "start"), '<circle cx="176" cy="436" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>', text(188, 440, "free", 12, "muted", "start"), '<circle cx="246" cy="436" r="7" fill="var(--s2)"/>', text(260, 440, "two that stand nearer: each such pair is a third of the new one", 12, "muted", "start"),
++           text(W/2, H - 8, "B2104, keep_away.py; known mathematics (Hubbard 1978); compared with no data; 0 of 19", 10, "muted"), '</svg>'])
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/test_b2104_like_keeps_away.py b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/test_b2104_like_keeps_away.py
+index a4e7de51b..341c5ac8a 100644
+--- a/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/test_b2104_like_keeps_away.py
++++ b/frontier/B2104_like_keeps_away_from_like_one_plain_rule_gives_what_histories_write_and_one_more_falls_into_equal_parts_and_if_it_grows_it_takes_turns_with_one_free_choice_left_or_right/verification/test_b2104_like_keeps_away.py
+@@ -21,3 +21,6 @@
+     a, b = (o.grow(o.RULES['1/d'], s, steps=260, last=.12, grid=720, keep=80) for s in (-1, 1)); assert all(abs(p + q - 1) < 2e-3 for p, q in zip(a[2:], b[2:])) and abs(min(a[-1], 1 - a[-1]) - .382) < 8e-3
+ def test_the_surface():
+     for f in t.RULES.values(): x, y = t.least(f); assert abs(x - .5) < 1e-4 and abs(y - 3**.5/2) < 1e-4
++def test_the_plate():
++    import plate_one_more as q
++    assert q.near(k.even(30, 10)) == [] and [d for a, d in q.near(k.even(30, 11))] == [2, 2, 2] and q.svg().strip() == (HERE.parent/'figures'/'one-more-comes-apart.svg').read_text(encoding='utf-8').strip()
+diff --git a/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/FINDINGS.md b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/FINDINGS.md
+index eacd59938..63ef691d2 100644
+--- a/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/FINDINGS.md
++++ b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED** for theorems 1 and 2, which are known (Mirsky and Newman, about 1950; Fraenkel's conjecture of 1973, proved for three kinds and up to seven) and are made again here on all rings of up to fifteen places; **computed** for section 4. *What is this record's is only where it is put.* Data-free, and **no amount here is laid beside a measured one.**
+ 
++![For whole patches of pulls the amounts of three kinds do not change: a map with 2 : 1 : 1, 3 : 2 : 1, 4 : 2 : 1 and 1 : 1 : 1](figures/where-sizes-lock.svg)
++
+ *Why it was asked.* A history says how many and never how much; with two kinds of place every fraction can be had (B2104). *What if there are three?*
+ 
+ ## Seen first
+diff --git a/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/figures/where-sizes-lock.svg b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/figures/where-sizes-lock.svg
+new file mode 100644
+index 000000000..9a1d7a294
+--- /dev/null
++++ b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/figures/where-sizes-lock.svg
+@@ -0,0 +1,282 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="A map of pulls on three kinds that each keep away from their like. For whole patches of pulls the amounts do not change: 2 to 1 to 1 holds 33 percent of the map, 3 to 2 to 1 15, 4 to 2 to 1 5 and 1 to 1 to 1 5.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s1:#1f5fbf;--s2:#c2410c;--s3:#047857;--s4:#7c3aed}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s1:#6ea8ff;--s2:#fb923c;--s3:#34d399;--s4:#c4b5fd}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="24.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="start" font-weight="600">Where a size locks</text>
++<text x="24.0" y="54.0" font-size="13" fill="var(--muted)" text-anchor="start" font-weight="400">Three kinds, each pulled for with its own strength. Inside a patch the pulls change and the amounts do not</text>
++<polygon points="189.1,434.4 230.9,434.4 212.2,423.6 207.8,423.6" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="182.9,434.4 189.1,434.4 207.8,423.6 207.0,421.0 206.8,420.6" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="172.2,434.4 182.9,434.4 206.8,420.6 206.7,419.7 205.2,415.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="153.4,434.4 172.2,434.4 205.2,415.4 205.2,414.7 204.8,412.5 204.1,410.9 201.1,406.9" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="116.6,434.4 153.4,434.4 201.1,406.9 201.1,403.9 200.4,401.2 194.4,390.8 193.3,390.2" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="114.2,434.4 116.6,434.4 193.3,390.2 192.6,389.1" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.9,434.4 114.2,434.4 192.6,389.1 192.6,376.0 190.4,369.8 175.9,352.9 174.0,351.8" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,434.4 30.9,434.4 174.0,351.8 173.3,348.1 169.4,342.9 30.0,423.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,423.4 169.4,342.9 168.9,341.3 168.7,341.1 168.1,340.7 30.0,420.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,420.4 168.1,340.7 168.1,264.7 153.1,238.6 87.3,200.6 30.0,233.7" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,233.7 87.3,200.6 87.2,199.9 87.1,199.6 86.0,198.4 30.0,230.7" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="80.5,190.0 30.0,219.1 30.0,230.7 86.0,198.4 83.4,192.5" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,219.1 80.5,190.0 80.5,187.8 73.2,166.7 68.9,161.7 57.5,155.2 30.0,171.1" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,171.1 57.5,155.2 57.0,154.1 30.0,169.7" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,169.7 57.0,154.1 57.0,152.8 51.0,142.4 49.0,140.5 46.4,139.0 30.0,148.5" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,148.5 46.4,139.0 44.4,134.3 43.4,133.0 41.6,131.5 41.1,131.2 30.0,137.6" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,137.6 41.1,131.2 38.1,127.7 37.4,127.1 30.0,131.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="35.2,124.8 30.0,127.8 30.0,131.4 37.4,127.1 37.2,126.8" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="30.0,76.0 30.0,127.8 35.2,124.8 37.5,120.9 37.5,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="230.9,434.4 237.1,434.4 213.2,420.6 213.0,421.0 212.2,423.6" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="37.5,76.0 37.5,120.9 40.2,121.6 40.6,121.6 40.6,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="237.1,434.4 247.8,434.4 214.8,415.4 213.3,419.7 213.2,420.6" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="40.6,76.0 40.6,121.6 41.4,122.0 45.9,122.8 45.9,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="247.8,434.4 266.6,434.4 218.9,406.9 215.9,410.9 215.2,412.5 214.8,414.7 214.8,415.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="45.9,76.0 45.9,122.8 46.5,123.2 48.6,123.9 50.3,124.1 55.3,123.5 55.3,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="266.6,434.4 303.4,434.4 226.7,390.2 225.6,390.8 219.6,401.2 218.9,403.9 218.9,406.9" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="55.3,76.0 55.3,123.5 57.9,125.0 60.6,125.8 72.6,125.8 73.7,125.2 73.7,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="303.4,434.4 305.8,434.4 227.4,389.1 226.7,390.2" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="73.7,76.0 73.7,125.2 74.9,125.1 74.9,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="305.8,434.4 389.1,434.4 246.0,351.8 244.1,352.9 229.6,369.8 227.4,376.0 227.4,389.1" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="74.9,76.0 74.9,125.1 86.3,131.6 92.8,132.9 114.6,128.7 116.5,127.6 116.5,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="389.1,434.4 390.0,434.4 390.0,423.4 250.6,342.9 246.7,348.1 246.0,351.8" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="116.5,76.0 116.5,127.6 120.1,128.8 126.6,128.1 126.6,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,420.4 251.9,340.7 251.3,341.1 251.1,341.3 250.6,342.9 390.0,423.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="126.6,76.0 126.6,128.1 128.2,128.5 128.4,128.4 129.1,128.1 129.1,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,233.7 332.7,200.6 266.9,238.6 251.9,264.7 251.9,340.7 390.0,420.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="129.1,76.0 129.1,128.1 195.0,166.1 225.0,166.1 290.9,128.1 290.9,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,230.7 334.0,198.4 332.9,199.6 332.8,199.9 332.7,200.6 390.0,233.7" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="290.9,76.0 290.9,128.1 291.6,128.4 291.8,128.5 293.4,128.1 293.4,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,219.1 339.5,190.0 336.6,192.5 334.0,198.4 390.0,230.7" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="293.4,76.0 293.4,128.1 299.9,128.8 303.5,127.6 303.5,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,171.1 362.5,155.2 351.1,161.7 346.8,166.7 339.5,187.8 339.5,190.0 390.0,219.1" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="303.5,76.0 303.5,127.6 305.4,128.7 327.2,132.9 333.7,131.6 345.1,125.1 345.1,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,169.7 363.0,154.1 362.5,155.2 390.0,171.1" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="345.1,76.0 345.1,125.1 346.3,125.2 346.3,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,148.5 373.6,139.0 371.0,140.5 369.0,142.4 363.0,152.8 363.0,154.1 390.0,169.7" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="346.3,76.0 346.3,125.2 347.4,125.8 359.4,125.8 362.1,125.0 364.7,123.5 364.7,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,137.6 378.9,131.2 378.4,131.5 376.6,133.0 375.6,134.3 373.6,139.0 390.0,148.5" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="364.7,76.0 364.7,123.5 369.7,124.1 371.4,123.9 373.5,123.2 374.1,122.8 374.1,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,131.4 382.6,127.1 381.9,127.7 378.9,131.2 390.0,137.6" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="374.1,76.0 374.1,122.8 378.6,122.0 379.4,121.6 379.4,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="390.0,127.8 384.8,124.8 382.8,126.8 382.6,127.1 390.0,131.4" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="382.5,120.9 382.5,76.0 379.4,76.0 379.4,121.6 379.8,121.6" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="382.5,76.0 382.5,120.9 384.8,124.8 390.0,127.8 390.0,76.0" fill="var(--line)" fill-opacity="0.55" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="207.8,423.6 212.2,423.6 213.0,421.0 207.0,421.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="201.1,403.9 201.1,406.9 204.1,410.9 204.1,403.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="192.6,376.0 192.6,389.1 193.3,390.2 194.4,390.8 194.5,390.6 194.5,375.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="173.3,348.1 174.0,351.8 175.9,352.9 177.9,349.5 174.6,347.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="168.1,264.7 168.1,340.7 168.7,341.1 168.7,264.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="87.3,200.6 153.1,238.6 153.6,238.2 87.2,199.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="80.5,187.8 80.5,190.0 83.4,192.5 84.5,191.5 84.5,187.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="57.5,155.2 68.9,161.7 70.3,160.4 57.2,152.8 57.0,152.8 57.0,154.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="46.4,139.0 49.0,140.5 51.0,138.1 44.4,134.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="37.5,120.9 35.2,124.8 37.2,126.8 40.2,121.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="213.0,421.0 213.2,420.6 213.3,419.7 206.7,419.7 206.8,420.6 207.0,421.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="200.4,401.2 201.1,403.9 204.1,403.4 204.5,402.5 204.0,400.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="190.4,369.8 192.6,376.0 194.5,375.5 194.7,375.3 192.6,369.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="168.9,341.3 169.4,342.9 173.3,348.1 174.6,347.6 176.4,342.6 175.9,342.0 171.1,340.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="153.1,238.6 168.1,264.7 168.7,264.4 168.8,264.4 153.6,238.2 153.6,238.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="88.8,198.1 90.0,193.3 89.7,192.5 84.5,191.5 83.4,192.5 86.0,198.4 87.1,199.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="68.9,161.7 73.2,166.7 74.8,165.2 70.6,160.3 70.3,160.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="49.0,140.5 51.0,142.4 53.4,139.7 51.9,138.3 51.0,138.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="37.2,126.8 37.4,127.1 38.1,127.7 41.4,122.0 40.6,121.6 40.2,121.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="213.3,419.7 214.8,415.4 214.8,414.7 205.2,414.7 205.2,415.4 206.7,419.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="194.4,390.8 200.4,401.2 204.0,400.5 204.7,397.6 200.0,389.5 194.5,390.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="175.9,352.9 190.4,369.8 192.6,369.1 193.5,367.5 177.9,349.5 177.9,349.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="168.7,341.1 168.9,341.3 171.1,340.6 171.1,263.6 168.8,264.4 168.7,264.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="87.1,199.6 87.2,199.9 153.6,238.2 153.6,238.2 155.5,236.6 88.8,198.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="73.2,166.7 80.5,187.8 84.5,187.8 84.5,187.8 76.7,165.2 74.8,165.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="51.0,142.4 57.0,152.8 57.2,152.8 60.9,148.6 56.2,140.5 53.4,139.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="38.1,127.7 41.1,131.2 41.6,131.5 46.5,123.2 45.9,122.8 41.4,122.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="214.8,414.7 215.2,412.5 204.8,412.5 205.2,414.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="194.5,390.6 200.0,389.5 200.0,374.2 194.7,375.3 194.5,375.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="177.9,349.5 177.9,349.5 179.6,344.5 176.4,342.6 174.6,347.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="168.8,264.4 171.1,263.6 171.4,263.4 155.8,236.5 155.5,236.6 153.6,238.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="89.7,192.5 89.7,188.8 84.5,187.8 84.5,187.8 84.5,191.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="70.3,160.4 70.6,160.3 74.1,156.2 60.9,148.6 57.2,152.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="41.6,131.5 43.4,133.0 48.6,123.9 46.5,123.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="215.2,412.5 215.9,410.9 215.9,403.4 215.5,402.5 204.5,402.5 204.1,403.4 204.1,410.9 204.8,412.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="194.7,375.3 200.0,374.2 201.1,372.3 199.4,367.3 198.2,366.6 193.5,367.5 192.6,369.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="175.9,342.0 175.9,262.6 175.4,262.2 171.4,263.4 171.1,263.6 171.1,340.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="88.8,198.1 155.5,236.6 155.8,236.5 158.9,233.5 158.8,233.0 90.0,193.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="74.8,165.2 76.7,165.2 79.9,161.6 79.9,160.3 76.4,156.2 74.1,156.2 70.6,160.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="43.4,133.0 44.4,134.3 51.0,138.1 51.9,138.3 57.4,128.7 56.9,127.9 50.3,124.1 48.6,123.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="215.3,397.6 204.7,397.6 204.0,400.5 204.5,402.5 215.5,402.5 216.0,400.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="186.5,343.2 179.6,344.5 177.9,349.5 193.5,367.5 198.2,366.6 200.7,359.5" fill="var(--s3)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="171.4,263.4 175.4,262.2 176.1,260.5 160.7,233.8 158.9,233.5 155.8,236.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="79.9,161.6 76.7,165.2 84.5,187.8 89.7,188.8 94.3,183.4 87.2,163.0" fill="var(--s3)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="56.2,140.5 61.5,131.3 59.4,129.2 57.4,128.7 51.9,138.3 53.4,139.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="215.9,410.9 218.9,406.9 218.9,403.9 215.9,403.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="220.0,389.5 220.0,374.2 218.9,372.3 201.1,372.3 200.0,374.2 200.0,389.5 204.7,397.6 215.3,397.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="200.7,359.5 198.2,366.6 199.4,367.3 201.9,360.0 201.6,359.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="179.6,344.5 186.5,343.2 187.1,342.6 187.1,262.4 184.5,260.9 175.9,262.6 175.9,342.0 176.4,342.6" fill="var(--s2)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="177.0,259.6 161.9,233.4 160.7,233.8 176.1,260.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="164.5,226.3 164.5,223.3 95.1,183.2 94.3,183.4 89.7,188.8 89.7,192.5 90.0,193.3 158.8,233.0" fill="var(--s2)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="87.4,161.7 79.9,160.3 79.9,161.6 87.2,163.0 87.8,162.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="74.1,156.2 76.4,156.2 85.3,140.9 84.1,138.9 70.9,131.3 61.5,131.3 56.2,140.5 60.9,148.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="57.9,125.0 55.3,123.5 50.3,124.1 56.9,127.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="218.9,403.9 219.6,401.2 216.0,400.5 215.5,402.5 215.9,403.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="201.6,359.4 201.9,357.5 188.9,342.4 187.1,342.6 186.5,343.2 200.7,359.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="175.9,262.6 184.5,260.9 183.9,258.3 177.0,259.6 176.1,260.5 175.4,262.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="161.9,233.4 166.5,228.2 164.5,226.3 158.8,233.0 158.9,233.5 160.7,233.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="96.1,181.8 89.6,162.9 87.8,162.3 87.2,163.0 94.3,183.4 95.1,183.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="60.6,125.8 57.9,125.0 56.9,127.9 57.4,128.7 59.4,129.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="219.6,401.2 225.6,390.8 225.5,390.6 220.0,389.5 215.3,397.6 216.0,400.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="199.4,367.3 201.1,372.3 218.9,372.3 220.6,367.3 218.1,360.0 201.9,360.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="188.9,342.4 188.9,262.2 187.1,262.4 187.1,342.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="183.9,258.3 187.4,254.2 171.8,227.2 166.5,228.2 161.9,233.4 177.0,259.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="95.1,183.2 164.5,223.3 165.6,221.9 96.1,181.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="90.5,141.9 85.3,140.9 76.4,156.2 79.9,160.3 87.4,161.7 95.5,147.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="72.6,125.8 60.6,125.8 59.4,129.2 61.5,131.3 70.9,131.3 72.7,126.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.5,375.5 225.3,375.3 220.0,374.2 220.0,389.5 225.5,390.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="201.9,360.0 218.1,360.0 218.4,359.4 218.1,357.5 201.9,357.5 201.6,359.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="188.9,262.2 193.4,257.0 193.5,256.7 188.9,254.0 187.4,254.2 183.9,258.3 184.5,260.9 187.1,262.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="166.5,228.2 171.8,227.2 172.7,226.0 172.7,220.7 172.4,220.6 165.6,221.9 164.5,223.3 164.5,226.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="95.5,147.7 87.4,161.7 87.8,162.3 89.6,162.9 97.7,149.0 96.2,147.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="72.7,126.0 70.9,131.3 84.1,138.9 85.9,133.8 85.8,133.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.6,390.8 226.7,390.2 227.4,389.1 227.4,376.0 225.5,375.5 225.5,390.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="227.4,369.1 226.5,367.5 221.8,366.6 220.6,367.3 218.9,372.3 220.0,374.2 225.3,375.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="218.1,360.0 220.6,367.3 221.8,366.6 219.3,359.5 218.4,359.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="231.1,342.4 231.1,262.2 226.6,257.0 193.4,257.0 188.9,262.2 188.9,342.4 201.9,357.5 218.1,357.5" fill="var(--s1)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="193.5,256.7 194.8,251.4 194.5,250.8 188.9,254.0 193.5,256.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="194.5,250.8 195.6,247.7 181.5,223.3 178.3,222.7 172.7,226.0 171.8,227.2 187.4,254.2 188.9,254.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="177.9,222.2 172.7,220.7 172.7,220.7 172.7,226.0 178.3,222.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="96.1,181.8 165.6,221.9 172.4,220.6 189.0,191.8 186.7,185.3 117.2,145.2 97.7,149.0 89.6,162.9" fill="var(--s1)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="90.5,141.9 95.5,147.7 96.2,147.7 96.5,146.9 91.6,141.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="85.9,133.8 84.1,138.9 85.3,140.9 90.5,141.9 91.6,141.2 93.2,136.6 92.3,135.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="86.3,131.6 74.9,125.1 73.7,125.2 72.6,125.8 72.7,126.0 85.8,133.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="227.4,376.0 229.6,369.8 227.4,369.1 225.3,375.3 225.5,375.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="233.5,343.2 232.9,342.6 231.1,342.4 218.1,357.5 218.4,359.4 219.3,359.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="193.4,257.0 226.6,257.0 226.5,256.7 226.5,256.7 193.5,256.7 193.5,256.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="196.6,246.3 183.2,223.2 181.5,223.3 195.6,247.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="189.0,191.8 172.4,220.6 172.7,220.7 172.7,220.7 189.2,192.0 189.2,192.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="96.2,147.7 97.7,149.0 117.2,145.2 118.0,143.5 117.8,142.8 96.5,146.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="92.8,132.9 86.3,131.6 85.8,133.5 85.9,133.8 92.3,135.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="242.1,349.5 240.4,344.5 233.5,343.2 219.3,359.5 221.8,366.6 226.5,367.5" fill="var(--s3)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.2,251.4 194.8,251.4 193.5,256.7 226.5,256.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="177.9,222.2 193.1,195.8 189.2,192.0 172.7,220.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="93.2,136.6 91.6,141.2 96.5,146.9 117.8,142.8 120.1,136.1 116.6,132.1" fill="var(--s3)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="229.6,369.8 244.1,352.9 242.1,349.5 242.1,349.5 226.5,367.5 227.4,369.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="232.9,342.6 232.9,262.4 231.1,262.2 231.1,342.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="223.4,246.3 196.6,246.3 195.6,247.7 194.5,250.8 194.8,251.4 225.2,251.4 225.5,250.8 224.4,247.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="183.2,223.2 196.7,199.9 195.9,198.4 193.8,195.9 193.1,195.8 177.9,222.2 178.3,222.7 181.5,223.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="117.2,145.2 186.7,185.3 187.4,183.7 118.0,143.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="114.6,128.7 92.8,132.9 92.3,135.0 93.2,136.6 116.6,132.1 116.6,132.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="244.1,352.9 246.0,351.8 246.7,348.1 245.4,347.6 242.1,349.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="243.6,342.6 240.4,344.5 242.1,349.5 242.1,349.5 245.4,347.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="235.5,260.9 232.9,262.4 232.9,342.6 233.5,343.2 240.4,344.5 243.6,342.6 244.1,342.0 244.1,262.6" fill="var(--s2)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="236.1,258.3 232.6,254.2 231.1,254.0 226.5,256.7 226.6,257.0 231.1,262.2 232.9,262.4 235.5,260.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.2,251.4 226.5,256.7 226.5,256.7 231.1,254.0 225.5,250.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="236.8,223.2 223.3,199.9 196.7,199.9 183.2,223.2 196.6,246.3 223.4,246.3" fill="var(--s4)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="189.2,192.0 193.1,195.8 193.8,195.9 193.8,189.4 189.2,192.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="186.7,185.3 189.0,191.8 189.2,192.0 193.8,189.4 194.4,188.0 192.6,182.9 190.0,182.2 187.4,183.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="120.1,136.1 117.8,142.8 118.0,143.5 187.4,183.7 190.0,182.2 192.9,173.8 124.2,134.2 123.3,134.3" fill="var(--s2)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="116.6,132.1 116.6,132.1 120.1,136.1 123.3,134.3 119.9,130.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="120.1,128.8 116.5,127.6 114.6,128.7 116.6,132.1 119.9,130.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="246.7,348.1 250.6,342.9 251.1,341.3 248.9,340.6 244.1,342.0 243.6,342.6 245.4,347.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="243.0,259.6 236.1,258.3 235.5,260.9 244.1,262.6 244.6,262.2 243.9,260.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="236.8,223.2 223.4,246.3 224.4,247.7 238.5,223.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="196.7,199.9 223.3,199.9 224.1,198.4 195.9,198.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="192.9,173.8 190.0,182.2 192.6,182.9 194.9,176.3 194.5,175.1 193.5,173.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="128.2,128.5 126.6,128.1 120.1,128.8 119.9,130.2 123.3,134.3 124.2,134.2 127.7,130.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="248.9,340.6 248.9,263.6 248.6,263.4 244.6,262.2 244.1,262.6 244.1,342.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="224.4,247.7 225.5,250.8 231.1,254.0 232.6,254.2 248.2,227.2 247.3,226.0 241.7,222.7 238.5,223.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="193.8,195.9 195.9,198.4 224.1,198.4 226.2,195.9 226.2,189.4 225.6,188.0 194.4,188.0 193.8,189.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="124.2,134.2 192.9,173.8 193.5,173.6 194.5,169.6 194.4,169.2 127.7,130.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="251.1,341.3 251.3,341.1 251.3,264.4 251.2,264.4 248.9,263.6 248.9,340.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="258.1,233.4 253.5,228.2 248.2,227.2 232.6,254.2 236.1,258.3 243.0,259.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="223.3,199.9 236.8,223.2 238.5,223.3 241.7,222.7 242.1,222.2 226.9,195.8 226.2,195.9 224.1,198.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="192.6,182.9 194.4,188.0 225.6,188.0 227.4,182.9 225.1,176.3 194.9,176.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="128.4,128.4 128.2,128.5 127.7,130.7 194.4,169.2 194.9,166.8 194.9,166.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="251.9,340.7 251.9,264.7 251.3,264.4 251.3,341.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="258.1,233.4 243.0,259.6 243.9,260.5 259.3,233.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="247.3,220.7 242.1,222.2 241.7,222.7 247.3,226.0 247.3,220.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="226.9,195.8 230.8,192.0 230.8,192.0 226.2,189.4 226.2,195.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="194.9,176.3 225.1,176.3 225.5,175.1 194.5,175.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="195.0,166.1 129.1,128.1 128.4,128.4 194.9,166.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="264.2,236.5 261.1,233.5 259.3,233.8 243.9,260.5 244.6,262.2 248.6,263.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="247.3,220.7 230.8,192.0 226.9,195.8 242.1,222.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="194.5,169.6 193.5,173.6 194.5,175.1 225.5,175.1 226.5,173.6 225.5,169.6" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="266.4,238.2 264.5,236.6 264.2,236.5 248.6,263.4 248.9,263.6 251.2,264.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="248.2,227.2 253.5,228.2 255.5,226.3 255.5,223.3 254.4,221.9 247.6,220.6 247.3,220.7 247.3,226.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="227.4,182.9 225.6,188.0 226.2,189.4 230.8,192.0 231.0,191.8 233.3,185.3 232.6,183.7 230.0,182.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="194.9,166.8 194.4,169.2 194.5,169.6 225.5,169.6 225.6,169.2 225.1,166.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="251.9,264.7 266.9,238.6 266.4,238.2 266.4,238.2 251.2,264.4 251.3,264.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="261.2,233.0 255.5,226.3 253.5,228.2 258.1,233.4 259.3,233.8 261.1,233.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="247.6,220.6 231.0,191.8 230.8,192.0 230.8,192.0 247.3,220.7 247.3,220.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.1,176.3 227.4,182.9 230.0,182.2 227.1,173.8 226.5,173.6 225.5,175.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.0,166.1 195.0,166.1 194.9,166.8 194.9,166.8 225.1,166.8 225.1,166.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="266.9,238.6 332.7,200.6 332.8,199.9 266.4,238.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="332.8,199.9 332.9,199.6 331.2,198.1 264.5,236.6 266.4,238.2 266.4,238.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="330.0,193.3 261.2,233.0 261.1,233.5 264.2,236.5 264.5,236.6 331.2,198.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="330.3,188.8 325.7,183.4 324.9,183.2 255.5,223.3 255.5,226.3 261.2,233.0 330.0,193.3 330.3,192.5" fill="var(--s2)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="323.9,181.8 254.4,221.9 255.5,223.3 324.9,183.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="233.3,185.3 231.0,191.8 247.6,220.6 254.4,221.9 323.9,181.8 330.4,162.9 322.3,149.0 302.8,145.2" fill="var(--s1)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="302.0,143.5 232.6,183.7 233.3,185.3 302.8,145.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="230.0,182.2 232.6,183.7 302.0,143.5 302.2,142.8 299.9,136.1 296.7,134.3 295.8,134.2 227.1,173.8" fill="var(--s2)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.6,169.2 225.5,169.6 226.5,173.6 227.1,173.8 295.8,134.2 292.3,130.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="225.1,166.8 225.1,166.8 225.6,169.2 292.3,130.7 291.8,128.5 291.6,128.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="290.9,128.1 225.0,166.1 225.1,166.8 291.6,128.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="332.9,199.6 334.0,198.4 336.6,192.5 335.5,191.5 330.3,192.5 330.0,193.3 331.2,198.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="330.4,162.9 323.9,181.8 324.9,183.2 325.7,183.4 332.8,163.0 332.2,162.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="302.2,142.8 302.0,143.5 302.8,145.2 322.3,149.0 323.8,147.7 323.5,146.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="292.3,130.7 295.8,134.2 296.7,134.3 300.1,130.2 299.9,128.8 293.4,128.1 291.8,128.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="335.5,187.8 335.5,187.8 330.3,188.8 330.3,192.5 335.5,191.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="322.3,149.0 330.4,162.9 332.2,162.3 332.6,161.7 324.5,147.7 323.8,147.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="296.7,134.3 299.9,136.1 303.4,132.1 303.4,132.1 300.1,130.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="325.7,183.4 330.3,188.8 335.5,187.8 343.3,165.2 340.1,161.6 332.8,163.0" fill="var(--s3)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="303.4,132.1 299.9,136.1 302.2,142.8 323.5,146.9 328.4,141.2 326.8,136.6" fill="var(--s3)" fill-opacity="0.9" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="336.6,192.5 339.5,190.0 339.5,187.8 335.5,187.8 335.5,191.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="332.8,163.0 340.1,161.6 340.1,160.3 332.6,161.7 332.2,162.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="324.5,147.7 329.5,141.9 328.4,141.2 323.5,146.9 323.8,147.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="305.4,128.7 303.5,127.6 299.9,128.8 300.1,130.2 303.4,132.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="339.5,187.8 346.8,166.7 345.2,165.2 343.3,165.2 335.5,187.8 335.5,187.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="340.1,160.3 343.6,156.2 334.7,140.9 329.5,141.9 324.5,147.7 332.6,161.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="327.2,132.9 305.4,128.7 303.4,132.1 303.4,132.1 326.8,136.6 327.7,135.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="349.4,160.3 345.9,156.2 343.6,156.2 340.1,160.3 340.1,161.6 343.3,165.2 345.2,165.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="327.7,135.0 326.8,136.6 328.4,141.2 329.5,141.9 334.7,140.9 335.9,138.9 334.1,133.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="346.8,166.7 351.1,161.7 349.7,160.4 349.4,160.3 345.2,165.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="333.7,131.6 327.2,132.9 327.7,135.0 334.1,133.8 334.2,133.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="351.1,161.7 362.5,155.2 363.0,154.1 363.0,152.8 362.8,152.8 349.7,160.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="362.8,152.8 359.1,148.6 345.9,156.2 349.4,160.3 349.7,160.4" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="349.1,131.3 335.9,138.9 334.7,140.9 343.6,156.2 345.9,156.2 359.1,148.6 363.8,140.5 358.5,131.3" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="334.2,133.5 334.1,133.8 335.9,138.9 349.1,131.3 347.3,126.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="345.1,125.1 333.7,131.6 334.2,133.5 347.3,126.0 347.4,125.8 346.3,125.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="363.0,152.8 369.0,142.4 366.6,139.7 363.8,140.5 359.1,148.6 362.8,152.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="359.4,125.8 347.4,125.8 347.3,126.0 349.1,131.3 358.5,131.3 360.6,129.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="358.5,131.3 363.8,140.5 366.6,139.7 368.1,138.3 362.6,128.7 360.6,129.2" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="369.0,142.4 371.0,140.5 369.0,138.1 368.1,138.3 366.6,139.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="362.1,125.0 359.4,125.8 360.6,129.2 362.6,128.7 363.1,127.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="371.0,140.5 373.6,139.0 375.6,134.3 369.0,138.1" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="371.4,123.9 369.7,124.1 363.1,127.9 362.6,128.7 368.1,138.3 369.0,138.1 375.6,134.3 376.6,133.0" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="369.7,124.1 364.7,123.5 362.1,125.0 363.1,127.9" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="373.5,123.2 371.4,123.9 376.6,133.0 378.4,131.5" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="378.6,122.0 374.1,122.8 373.5,123.2 378.4,131.5 378.9,131.2 381.9,127.7" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="379.8,121.6 379.4,121.6 378.6,122.0 381.9,127.7 382.6,127.1 382.8,126.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<polygon points="384.8,124.8 382.5,120.9 379.8,121.6 382.8,126.8" fill="var(--muted)" fill-opacity="0.45" stroke="var(--bg)" stroke-width="1"/>
++<text x="210.0" y="308.8" font-size="11" fill="var(--bg)" text-anchor="middle" font-weight="600">1:1:2</text>
++<text x="139.3" y="186.3" font-size="11" fill="var(--bg)" text-anchor="middle" font-weight="600">1:2:1</text>
++<text x="210.0" y="227.1" font-size="11" fill="var(--bg)" text-anchor="middle" font-weight="600">1:1:1</text>
++<text x="280.7" y="186.3" font-size="11" fill="var(--bg)" text-anchor="middle" font-weight="600">2:1:1</text>
++<text x="426.0" y="96.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">amounts</text>
++<text x="696.0" y="96.0" font-size="12" fill="var(--muted)" text-anchor="end" font-weight="400">part of the pulls</text>
++<rect x="426" y="110.0" width="14" height="14" rx="3" fill="var(--s1)" fill-opacity="0.9"/>
++<text x="450.0" y="122.0" font-size="14" fill="var(--text)" text-anchor="start" font-weight="600">2 : 1 : 1</text>
++<text x="696.0" y="122.0" font-size="14" fill="var(--text)" text-anchor="end" font-weight="400">33 %</text>
++<text x="450.0" y="139.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">wanted unequally, and yet two are equal</text>
++<rect x="426" y="156.0" width="14" height="14" rx="3" fill="var(--s2)" fill-opacity="0.9"/>
++<text x="450.0" y="168.0" font-size="14" fill="var(--text)" text-anchor="start" font-weight="600">3 : 2 : 1</text>
++<text x="696.0" y="168.0" font-size="14" fill="var(--text)" text-anchor="end" font-weight="400">15 %</text>
++<rect x="426" y="186.0" width="14" height="14" rx="3" fill="var(--s4)" fill-opacity="0.9"/>
++<text x="450.0" y="198.0" font-size="14" fill="var(--text)" text-anchor="start" font-weight="600">1 : 1 : 1</text>
++<text x="696.0" y="198.0" font-size="14" fill="var(--text)" text-anchor="end" font-weight="400">5 %</text>
++<text x="450.0" y="215.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">no pull, or the same for all</text>
++<rect x="426" y="232.0" width="14" height="14" rx="3" fill="var(--s3)" fill-opacity="0.9"/>
++<text x="450.0" y="244.0" font-size="14" fill="var(--text)" text-anchor="start" font-weight="600">4 : 2 : 1</text>
++<text x="696.0" y="244.0" font-size="14" fill="var(--text)" text-anchor="end" font-weight="400">5 %</text>
++<text x="450.0" y="261.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">nobody in anybody's way</text>
++<rect x="426" y="278.0" width="14" height="14" rx="3" fill="var(--muted)" fill-opacity="0.45"/>
++<text x="450.0" y="290.0" font-size="14" fill="var(--text)" text-anchor="start" font-weight="400">all others</text>
++<text x="696.0" y="290.0" font-size="14" fill="var(--text)" text-anchor="end" font-weight="400">42 %</text>
++<rect x="426" y="308.0" width="14" height="14" rx="3" fill="var(--line)" stroke="var(--muted)" stroke-width="0.5"/>
++<text x="450.0" y="320.0" font-size="14" fill="var(--text)" text-anchor="start" font-weight="400">one kind or two are gone</text>
++<text x="210.0" y="454.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">pull for the first against the second</text>
++<g transform="translate(16 256) rotate(-90)"><text x="0.0" y="0.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">pull for these two against the third</text></g>
++<text x="360.0" y="474.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2105, they_lock.py; the rule 1/d^2, rings of up to twelve places; parts are of all pulls with three kinds left; compared with no data; 0 of 19</text>
++</svg>
+diff --git a/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/plate_patches.py b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/plate_patches.py
+new file mode 100644
+index 000000000..2ddba652d
+--- /dev/null
++++ b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/plate_patches.py
+@@ -0,0 +1,59 @@
++"""The plate of B2105, section 4: three kinds, a pull for each, and the amounts that stand; the rule 1/d^2.  The costs are they_lock.py's; a patch is the set of pulls for which one set of amounts costs least, a polygon, cut out here with straight cuts and no grid.
++    python3 plate_patches.py > ../figures/where-sizes-lock.svg"""
++import itertools, pathlib, sys
++sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
++import they_lock as t
++RULE, HALF = '1/d^2', 2.7
++def cut(poly, a, b, c):
++    """what is left of a polygon where a x + b y <= c"""
++    out = []
++    for (x, y), (u, v) in zip(poly, poly[1:] + poly[:1]):
++        p, q = a*x + b*y - c, a*u + b*v - c
++        if p <= 0: out.append((x, y))
++        if p*q < 0: s = p/(p - q); out.append((x + s*(u - x), y + s*(v - y)))
++    return out
++def area(p): return abs(sum(x*v - u*y for (x, y), (u, v) in zip(p, p[1:] + p[:1])))/2 if len(p) > 2 else 0.0
++def patches(rule=RULE, half=HALF):
++    """{amounts in the order first, second, third: its polygon in the square of pulls}, the axes as in they_lock.patches"""
++    e = t.table(t.RULES[rule]); E = {q: e[p] for p in e for q in itertools.permutations(p)}; out = {}
++    ax = lambda q: (float(q[0] - q[1])/2**.5, float(q[0] + q[1] - 2*q[2])/6**.5)
++    for q in E:
++        poly = [(-half, -half), (half, -half), (half, half), (-half, half)]
++        for r in E:
++            if r != q and poly: poly = cut(poly, ax(r)[0] - ax(q)[0], ax(r)[1] - ax(q)[1], E[r] - E[q])
++        if area(poly) > 1e-9: out[q] = poly
++    return out
++def shares(P):
++    s = {}
++    for q, p in P.items():
++        if min(q) > 0: k = tuple(sorted(q, reverse=True)); s[k] = s.get(k, 0) + area(p)
++    w = sum(s.values()); return {t.name(k): v/w for k, v in sorted(s.items(), key=lambda i: -i[1])}
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s1": "#1f5fbf", "s2": "#c2410c", "s3": "#047857", "s4": "#7c3aed"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s1": "#6ea8ff", "s2": "#fb923c", "s3": "#34d399", "s4": "#c4b5fd"}
++COLOUR = {'2:1:1': 's1', '3:2:1': 's2', '4:2:1': 's3', '1:1:1': 's4'}
++W, H, X0, Y0, SIDE = 720, 480, 30, 76, 360
++LEFT, LOW, WIDE = -2.3, -2.72, 4.6                    # the window that is drawn; the shares are counted on the whole square
++def text(x, y, s, size=13, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%d" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def svg():
++    P = patches(); S = shares(P); X = lambda x: X0 + SIDE*(x - LEFT)/WIDE; Y = lambda y: Y0 + SIDE - SIDE*(y - LOW)/WIDE; labels = []
++    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="A map of pulls on three kinds that each keep away from their like. For whole patches of pulls the amounts do not change: 2 to 1 to 1 holds %.0f percent of the map, 3 to 2 to 1 %.0f, 4 to 2 to 1 %.0f and 1 to 1 to 1 %.0f.">' % (W, H, *(100*S[k] for k in COLOUR)),
++         '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % (";".join("--%s:%s" % i for i in LIGHT.items()), ";".join("--%s:%s" % i for i in DARK.items())), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H),
++         text(24, 32, "Where a size locks", 18, an="start", w=600), text(24, 54, "Three kinds, each pulled for with its own strength. Inside a patch the pulls change and the amounts do not", 13, "muted", "start")]
++    for q, p in sorted(P.items(), key=lambda i: (min(i[0]) > 0, i[0])):
++        for a, b, c in ((-1, 0, -LEFT), (1, 0, LEFT + WIDE), (0, -1, -LOW), (0, 1, LOW + WIDE)): p = cut(p, a, b, c) if p else p
++        if area(p) < 1e-4: continue
++        n = t.name(tuple(sorted(q, reverse=True))); three = min(q) > 0; c = COLOUR.get(n) if three else None
++        o.append('<polygon points="%s" fill="var(--%s)" fill-opacity="%s" stroke="var(--bg)" stroke-width="1"/>' % (' '.join('%.1f,%.1f' % (X(x), Y(y)) for x, y in p), c or ('muted' if three else 'line'), '0.9' if c else ('0.45' if three else '0.55')))
++        if c and area(p) > .28: labels.append(text(sum(X(x) for x, y in p)/len(p), sum(Y(y) for x, y in p)/len(p) + 4, t.name(q), 11, "bg", w=600))
++    o += labels; L = X0 + SIDE + 36; o.append(text(L, 96, "amounts", 12, "muted", "start")); o.append(text(W - 24, 96, "part of the pulls", 12, "muted", "end"))
++    say = {'2:1:1': "wanted unequally, and yet two are equal", '3:2:1': "", '4:2:1': "nobody in anybody's way", '1:1:1': "no pull, or the same for all"}
++    y = 122
++    for k in sorted(COLOUR, key=lambda k: -S[k]):
++        o += ['<rect x="%d" y="%.1f" width="14" height="14" rx="3" fill="var(--%s)" fill-opacity="0.9"/>' % (L, y - 12, COLOUR[k]), text(L + 24, y, k.replace(':', ' : '), 14, an="start", w=600), text(W - 24, y, '%.0f %%' % (100*S[k]), 14, an="end")]
++        if say[k]: o.append(text(L + 24, y + 17, say[k], 12, "muted", "start"))
++        y += 46 if say[k] else 30
++    rest = 1 - sum(S[k] for k in COLOUR); o += ['<rect x="%d" y="%.1f" width="14" height="14" rx="3" fill="var(--muted)" fill-opacity="0.45"/>' % (L, y - 12), text(L + 24, y, "all others", 14, an="start"), text(W - 24, y, '%.0f %%' % (100*rest), 14, an="end")]; y += 30
++    o += ['<rect x="%d" y="%.1f" width="14" height="14" rx="3" fill="var(--line)" stroke="var(--muted)" stroke-width="0.5"/>' % (L, y - 12), text(L + 24, y, "one kind or two are gone", 14, an="start")]
++    o += [text(X0 + SIDE/2, Y0 + SIDE + 18, "pull for the first against the second", 12, "muted"), '<g transform="translate(%d %d) rotate(-90)">%s</g>' % (16, Y0 + SIDE/2, text(0, 0, "pull for these two against the third", 12, "muted")),
++          text(W/2, H - 6, "B2105, they_lock.py; the rule 1/d^2, rings of up to twelve places; parts are of all pulls with three kinds left; compared with no data; 0 of 19", 10, "muted"), '</svg>']
++    return "\n".join(o)
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/test_b2105_three_kinds.py b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/test_b2105_three_kinds.py
+index 84d5bf3c5..2edffc81f 100644
+--- a/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/test_b2105_three_kinds.py
++++ b/frontier/B2105_three_kinds_that_each_keep_away_from_their_like_how_much_is_free_with_two_with_three_unlike_it_is_four_two_one_or_somebody_is_in_the_way_and_if_the_amounts_may_change_they_lock/verification/test_b2105_three_kinds.py
+@@ -15,3 +15,8 @@
+ def test_they_lock():
+     T = t.table(t.RULES['e^-d'], 9); assert min(T, key=T.get) == (F(1, 3),)*3; R = t.patches(T, .97, 120); assert max(R, key=R.get) == (F(1, 2), F(1, 4), F(1, 4)) and R[(F(1, 2), F(1, 4), F(1, 4))] > .3 > .15 > R.get((F(4, 7), F(2, 7), F(1, 7)), 0) > .02
+     f = lambda p: T[tuple(sorted(p, reverse=True))]; P = [q for q in T]; pulls = (0.30, 0.02, -0.02); best = min(((f(q) - sum(a*float(b) for a, b in zip(pulls, r)), r) for q in P for r in __import__('itertools').permutations(q)))[1]; assert best == (F(1, 2), F(1, 4), F(1, 4))       # unequal pulls, equal amounts
++def test_the_plate():
++    import plate_patches as q
++    s = q.shares(q.patches()); assert [round(100*s[k]) for k in ('2:1:1', '3:2:1', '1:1:1', '4:2:1')] == [33, 15, 5, 5]                       # by straight cuts, the same as they_lock.py's grid of points
++    import re; old, new = (HERE.parent/'figures'/'where-sizes-lock.svg').read_text(encoding='utf-8').strip(), q.svg().strip(); N = r'\d+(?:\.\d+)?'      # the committed plate is the program's own, to a tenth of a dot
++    assert re.sub(N, '', old) == re.sub(N, '', new) and all(abs(float(a) - float(b)) < .11 for a, b in zip(re.findall(N, old), re.findall(N, new)))
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+index 53a4fd5e3..1d991ef55 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+@@ -1,18 +1,18 @@
+ {
+  "paper": "papers/P3_THE_PAPER/main.tex",
+- "built": "2026-12-26T02:59:07Z",
++ "built": "2026-12-26T13:36:40Z",
+  "environment": {
+-  "python": "3.12.1",
+-  "platform": "macOS-15.1-x86_64-i386-64bit",
++  "python": "3.13.18",
++  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+   "snappy": "3.3.2",
+   "sympy": "1.14.0",
+   "mpmath": "1.3.0",
+-  "numpy": "2.4.0",
++  "numpy": "2.5.3",
+   "flint": "0.9.0",
+-  "git_head": "60fd79525",
++  "git_head": "dabff31f3",
+   "git_tree_clean": false,
+   "git_head_published": true,
+-  "git_commits": 4987,
++  "git_commits": 5008,
+   "git_shallow": false
+  },
+  "claims": [
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+index 7cce70027..d26b40674 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+@@ -1,6 +1,6 @@
+ # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
+ 
+-Built 2026-12-26T02:59:07Z at commit `60fd79525`; Python 3.12.1, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.4.0, flint 0.9.0.
++Built 2026-12-26T13:36:40Z at commit `dabff31f3`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
+ 
+ 67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
+ 
+-- 
+2.43.0
+
