@@ -1,6 +1,6 @@
-From af0e261c2014944f6d2c14740faa002a68ba574f Mon Sep 17 00:00:00 2001
+From eda7bc72abe834bf0ebf8d5ae4f01600e918f06b Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 04:08:19 +0000
+Date: Sat, 26 Dec 2026 04:17:05 +0000
 Subject: [PATCH 4/6] A sentence of arrival is read as a reader reads it, and a
  gate that read no seat says so (P-812)
 
@@ -19,7 +19,7 @@ Subject: [PATCH 4/6] A sentence of arrival is read as a reader reads it, and a
  create mode 100644 tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 108eb4c29..99da484ec 100644
+index 383ebb767..6017012f8 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
@@ -63,7 +63,7 @@ index e894b6ea8..190b039dc 100644
  | P-814 | 2026-11-12 | MA | THE READINGS REVIEW 79 STILL OWES: (1) what main changed in answer to the review, about ninety files, has been read by nobody but main; (2) B1889 was read by one session, which left the part on its own family's sessions, and that part has had no reader; (3) two of the fifteen changed arcs (B1726, B1753) were left by their second reader under the firewall, their notes being about the nulls of a comparison with measured values | QUEUED | [PROCESS] Q1: (1) is the next review's window by the rule and is not left to it: each reader is asked on its page to check main's answer to its own findings, and the mends are given as the window's difference to two sessions that found none of them. (2) goes to a session of another family, on its page. (3) is read by the session that may read such notes, the web seat having read them first; nothing in either note is a held-out value. Review 79's action item R79-11 ADDED 2026-11-12 (harvest rows 1726 to 1729): ALL FOUR READERS DELIVERED A SECOND ROUND within two hours of their cards. Of the one main has begun to read, three of main's ten answers are reported incomplete, a line of a mended lock cannot fail, and the mended tripwire accepts pages with no correction. Main reproduces each finding and answers in an arc of its own. MAIN'S ERROR IN THE CARDS: it gave B1881 and B1885 to the web seat and B1887 to agy-exp, and each of those arcs judges that session's own work; both sessions said so and left them. B1881's changes go to agy-002; those of B1885 and B1887 have had no reader but the sessions that found the faults. ADDED 2026-11-12 (B1894): THE SECOND ROUND IS ANSWERED. 35 findings on main's mends, all held, 34 in full and one in part; 30 distinct faults. Of main's 99 answers the readers report 76 right and complete, 11 not complete, one not mended as main had said, and 11 with the builder. Every fault main could mend is mended. STILL OWED: what main changed in this round has again been read by nobody but main, and is the next review's window; the changes in B1885 and B1887 were read only by the sessions that had found their faults. | 2026-11-12 |
  | P-815 | 2026-11-12 | SE | WHAT THE ADVISOR SEAT ASKS OF MAIN FOR THE PACKAGE ON LABELS AND FOR ITS FOURTH SERIES (its note on WP-0.9's first series, §§ 3 and 4; its note on the fourth series' last five patches, § 4 a; harvest row 1720): (1) what each of the five words of a grade asks of an arc's own files; (2) a word for each of the fourteen arcs the candidate runs on, and for B1838, which is open; (3) where the check of a test run belongs, a run that rewrites a tracked file being caught in its patch by a file at the root that every run loads; (4) its next card, C5, on how a check is named, is committed and its build held until main has run its cases on the second and third series, 22 patches standing unlanded in four layers (harvest row 1722); (5) main's word on the move of old front pages | QUEUED | [PROCESS] Q1: main has read the heads of the two notes and not the sections named. NEXT: main reads §§ 3 and 4 with the fourteen arcs' own files and gives the words on the seat's page. A word for an arc is a statement about its content: it is main's to give and a session that did not build the arc checks it; until then no arc carries a grade and the seat's patch that grades them waits. (3) is answered when the fourth series is verified. Nothing of the seat's waits for either, by its own status. (4) the hold stands; main verifies the second series next. (5) is the owner's to rule, being the public form (P-787, P-809); main puts it to him in its report of Review 79's landing | 2026-11-12 |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 3a1b9d2b0..32ec83128 100644
+index e4c60fd40..d0535f249 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -174,6 +174,7 @@
@@ -73,7 +73,7 @@ index 3a1b9d2b0..32ec83128 100644
 +- “S310w A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
  - “S310w A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
  - “S310w A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
- - “S310w THREE RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, and the kept runs of B1867 and B1873) (2026-12-26)”
+ - “S310w FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)”
 @@ -181,7 +182,6 @@
  - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
  - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”

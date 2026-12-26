@@ -1,30 +1,32 @@
-From b46ba32beb64f051f5fe6386b72d6f5113123e83 Mon Sep 17 00:00:00 2001
+From 91009646422e9a5a5818d8fc149e2f4b1b6109e0 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 04:07:38 +0000
-Subject: [PATCH 1/6] Three red locks after the thirty rows: B1858's table and
- the kept runs of B1867 and B1873
+Date: Sat, 26 Dec 2026 04:16:47 +0000
+Subject: [PATCH 1/6] Four red locks after the thirty rows: B1858's table, the
+ kept runs of B1867 and B1873, and B1849's hosts
 
 ---
- CHANGELOG.md                                                | 5 +++++
+ CHANGELOG.md                                                | 6 ++++++
  PROGRESS_LOG.md                                             | 6 ++++++
  docs/views/CONTEXT_RECOVERY.md                              | 2 +-
+ .../test_b1849_the_leads_confirmed_one_by_one.py            | 4 +++-
  frontier/B1858_the_closure_map/verification/map_source.py   | 2 +-
  .../verification/test_b1858_the_closure_map.py              | 5 +++--
  .../verification/line_or_loop_run.txt                       | 6 +++---
  .../verification/read_checks_run.txt                        | 4 ++--
- 7 files changed, 21 insertions(+), 9 deletions(-)
+ 8 files changed, 25 insertions(+), 10 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 56993ec91..2f02ecea2 100644
+index 56993ec91..03f1ac67c 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,10 @@
+@@ -1,5 +1,11 @@
  # Changelog
  
-+## S310w THREE RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, and the kept runs of B1867 and B1873) (2026-12-26)
++## S310w FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)
 +
 +- The patch for the thirty debts landed in its first version, without what hangs on the register beyond the generated pages: the table of B1858 that named P-253, which is declined, and the kept runs of B1867 and B1873, which count the map.
-+  The table is empty, both runs are made again, and the least number of the map's pins, 240, is 230. No result changes.
++  The table is empty, both runs are made again, and the least number of the map's pins, 240, is 230. B1849 asked that the host of a merged row is open; P-355,
++  the host of P-315, is declined, and a host closed with its day will do. No result changes.
 +
  ## S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)
  
@@ -44,14 +46,14 @@ index 5293b0d7c..2f552f748 100644
 +
 +**What changed.** They are counted again.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 3a720e02d..710303908 100644
+index 3a720e02d..09a9b2ba0 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -174,6 +174,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310w THREE RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, and the kept runs of B1867 and B1873) (2026-12-26)”
++- “S310w FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)”
  - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
  - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
  - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
@@ -63,6 +65,21 @@ index 3a720e02d..710303908 100644
  
  ## The latest campaign line
  
+diff --git a/frontier/B1849_the_leads_confirmed_one_by_one/verification/test_b1849_the_leads_confirmed_one_by_one.py b/frontier/B1849_the_leads_confirmed_one_by_one/verification/test_b1849_the_leads_confirmed_one_by_one.py
+index dca31381f..c23cfabd2 100644
+--- a/frontier/B1849_the_leads_confirmed_one_by_one/verification/test_b1849_the_leads_confirmed_one_by_one.py
++++ b/frontier/B1849_the_leads_confirmed_one_by_one/verification/test_b1849_the_leads_confirmed_one_by_one.py
+@@ -54,7 +54,9 @@
+         assert R[pid][4] == "DONE" and "R76-1, S306i" in R[pid][5], pid
+     for pid, (host, _) in ap.MERGED.items():
+         assert R[pid][4] == "DONE" and R[pid][5].startswith("merged into %s (R76-1" % host), pid
+-        assert R[host][4] in ("QUEUED", "LEAD") and pid in R[host][5], (pid, host)
++        # 2026-12-26: or closed since, with its day: P-355, the host of P-315, is declined (main's M179)
++        closed = R[host][4] in ("DONE", "DECLINED") and re.search(r"\[20\d\d-\d\d-\d\d, (?:DONE|DECLINED) \(", R[host][5])
++        assert (R[host][4] in ("QUEUED", "LEAD") or closed) and pid in R[host][5], (pid, host)
+     for pid in ap.KEPT:
+         assert R[pid][4] in ("QUEUED", "LEAD") and "S306i, R76-1:" in R[pid][5], pid
+     for pid in ap.RETYPE:
 diff --git a/frontier/B1858_the_closure_map/verification/map_source.py b/frontier/B1858_the_closure_map/verification/map_source.py
 index 7d0c7e339..5c75071b7 100644
 --- a/frontier/B1858_the_closure_map/verification/map_source.py

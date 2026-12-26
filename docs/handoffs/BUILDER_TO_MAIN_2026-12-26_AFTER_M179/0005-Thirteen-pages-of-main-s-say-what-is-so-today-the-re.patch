@@ -1,6 +1,6 @@
-From 93e5707365d22cad200e3c61323a540f7f874f5d Mon Sep 17 00:00:00 2001
+From 5ea6fddf7d53850b2bfaa3fcea88c33bdb575339 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 04:08:28 +0000
+Date: Sat, 26 Dec 2026 04:17:12 +0000
 Subject: [PATCH 5/6] Thirteen pages of main's say what is so today: the
  reading for Review 100, its owed notes (main's M180)
 
@@ -26,7 +26,7 @@ Subject: [PATCH 5/6] Thirteen pages of main's say what is so today: the
  18 files changed, 131 insertions(+), 41 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 99da484ec..6131eb245 100644
+index 6017012f8..8df9fce32 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
@@ -495,7 +495,7 @@ index 69450778c..87200df78 100644
   }
  }
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 32ec83128..8bf550775 100644
+index d0535f249..df1cb840e 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -85,8 +85,9 @@

@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M181
-state: THREE TESTS ARE RED ON MAIN'S 12339a4ec (the first version of the thirty rows), mended by 0001 of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179; five more patches there, which wait for the round; GENESIS 1.71 as a proposal beside it
-on: the round; then the builder's own owed pages and the small debts
+state: FOUR TESTS ARE RED ON MAIN'S 12339a4ec, mended by 0001 of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179; six patches there, and the list on them is through (67 gates green, 363 test files, one red, mended in 0001)
+on: the list for two more patches, the builder's own owed pages and the closed rooms; then the small debts
 needs: main's: which of the sixteen places it takes, and the five patches left in P-812, before or after Review 101; the author's on the wording of the goal, the lifecycle field, P-773's condition and P-876's question
-next push: the result of the round
+next push: the two, when their list is through
 
 # cld-advisor — status
 
