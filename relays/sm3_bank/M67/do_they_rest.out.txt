@@ -62,6 +62,6 @@ two ends a quarter of step 3 apart: at the one all signs are plus and both speci
    round     , what goes round pushes, a constant below nothing: valley, four dimensions curved below nothing
    round     , what goes round pushes, a constant above nothing: valley, four dimensions curved below nothing; top, above nothing
 without a constant: flat never; hyperbolic a top if it pulls, none if it pushes; round a valley just if it pushes: True
-   a short way that turns by less than 101.3 degrees pushes, by more it pulls (record with a plus); 120.0 with a minus, where the force adds nothing
+   a short way that turns by less than 101.3 degrees pushes, by more it pulls (record with a plus); with a minus the force is 12 - 12 and matter 16 - 16: nothing
 at no turn matter wins, at the half-turn it is not there: True
 ALL: True

@@ -285,8 +285,8 @@ say("without a constant: flat never; hyperbolic a top if it pulls, none if it pu
     and not tab["hyperbolic", "pushes", "no constant"] and tab["round", "pushes", "no constant"][0].startswith("valley") and not tab["round", "pulls", "no constant"])
 # which way does a closed way on a curved history go? force 24 (3 + 2 cos), matter 768 cos^2(x/2) (1 + 2 cos)/3, x the angle by which it turns
 f = lambda x, F: F * (3 + 2 * np.cos(x)) - 256 * np.cos(x / 2) ** 2 * (1 + 2 * np.cos(x))
-x1, x2 = root(f, 1.0, 2.5, 24) * 180 / pi, root(f, 1.0, 2.5, 0) * 180 / pi
-print("   a short way that turns by less than %.1f degrees pushes, by more it pulls (record with a plus); %.1f with a minus, where the force adds nothing" % (x1, x2))
+x1 = root(f, 1.0, 2.5, 24) * 180 / pi
+print("   a short way that turns by less than %.1f degrees pushes, by more it pulls (record with a plus); with a minus the force is 12 - 12 and matter 16 - 16: nothing" % x1)
 say("at no turn matter wins, at the half-turn it is not there", f(0, 24) == 120 - 768 and abs(f(pi, 24) - 24) < 1e-9)
 print("ALL:", ok)
 sys.exit(0 if ok else 1)

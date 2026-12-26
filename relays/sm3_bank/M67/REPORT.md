@@ -81,7 +81,7 @@ Its shape has no freedom, so only the size is left. *By what goes round alone it
 
 In every valley of this table the four dimensions are themselves curved below nothing, and with the constant alone by as much as the history is. *That is no world like a flat one.* On three ticks a constant can stop the size only if the loop pushes, and never the ratios.
 
-*Pull or push on a curved history?* It is a number of the history, and I have not worked it out. Its short closed ways decide. A way that turns by less than 101 degrees pushes, by more it pulls (120 where the record carries a minus). One that turns space over always pulls, or adds nothing where the sign evens it out.
+*Pull or push on a curved history?* It is a number of the history, and I have not worked it out. Its short closed ways decide. A short way that turns by less than 101 degrees pushes, by more it pulls. One that turns space over pulls. **A way with a minus on its record counts for nothing at all.** *(Corrected while doing M69. The page said here that such a way pulls above 120 degrees. I had let the force carry the sign and forgotten that half of matter's products of letters carry it as well: 12 - 12 and 16 - 16. For three ticks nothing changes, since matter does nothing on the half-turns.)*
 
 ## 5. For the choice between three ticks and a curved history
 
