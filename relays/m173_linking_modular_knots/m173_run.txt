@@ -1,0 +1,81 @@
+==============================================================================
+CARD M173 (BLIND, P-962): MODULAR KNOTS GOING ROUND EACH OTHER (LINKING)
+==============================================================================
+
+--- Q1: Linking Formula, Crossing Identity, Cusp/Trefoil Limit, & SL_2(Z) Check ---
+Rings len <= 7: 39 primitive rings
+  n(u over v) == n(v over u) mismatches : 0
+  fast sort-rank vs direct mismatches   : 0
+  SL_2(Z) H^2 endpoint cross-check mm   : 0 (225 pairs)
+  R (l<->r) & T (rev) invariance mm     : 0
+  I_cross == 2*(lk(u,v) + lk(u,v^-1)) mm: 0
+  Minimum lk(u, v) for u != v           : 1 (strictly positive)
+  Exact cusp/trefoil limit lk(u, l^10r) = #l(u), lk(u, r^10l) = #r(u), diff = Phi(u): mm = 0
+
+  Exact cross-check vs B2107 s1 table (tr <= 45, N = 291):
+    lr    : sum(I_cross) =  2292  |  sum(lk) =  573  (= I_cross / 4 exact)
+    llr   : sum(I_cross) =  3132  |  sum(lk) =  783  (= I_cross / 4 exact)
+    lllr  : sum(I_cross) =  3728  |  sum(lk) =  932  (= I_cross / 4 exact)
+    llrr  : sum(I_cross) =  4196  |  sum(lk) = 1049  (= I_cross / 4 exact)
+    llllr : sum(I_cross) =  4200  |  sum(lk) = 1050  (= I_cross / 4 exact)
+    lllrr : sum(I_cross) =  4912  |  sum(lk) = 1228  (= I_cross / 4 exact)
+    llrlr : sum(I_cross) =  5456  |  sum(lk) = 1364  (= I_cross / 4 exact)
+
+--- Q2: Self-Consistent Sizes Under Linking & Asymptotic Density 3 / (2 pi^2) ---
+  tr <=  45 ( 291 rings): lk/(l_u*sum l_v) at lr=0.15696, llrr=0.15672, llllr=0.15672  [3/(2pi^2) = 0.15198]
+  tr <=  80 ( 824 rings): lk/(l_u*sum l_v) at lr=0.15589, llrr=0.15577, llllr=0.15528  [3/(2pi^2) = 0.15198]
+  tr <= 140 (2189 rings): lk/(l_u*sum l_v) at lr=0.15366, llrr=0.15363, llllr=0.15364  [3/(2pi^2) = 0.15198]
+  tr <= 220 (4960 rings): lk/(l_u*sum l_v) at lr=0.15321, llrr=0.15324, llllr=0.15320  [3/(2pi^2) = 0.15198]
+  Linking FP (tr<=60) from 'letter count        ': iters=209, diff=8.97e-13, L(lr)=1.958808, L(llrr)/L(lr)=1.875400, L(llllr)/L(lr)=1.800540
+  Linking FP (tr<=60) from 'l 10x dearer than r ': iters=224, diff=9.57e-13, L(lr)=1.958808, L(llrr)/L(lr)=1.875400, L(llllr)/L(lr)=1.800540
+  Linking FP (tr<=60) from 'random U(1, 8)      ': iters=204, diff=8.92e-13, L(lr)=1.958808, L(llrr)/L(lr)=1.875400, L(llllr)/L(lr)=1.800540
+  Max diff across 3 starts (linking)       : 1.769e-12
+  Max diff linking FP vs crossing FP       : 5.329e-15 (IDENTICAL!)
+  Exact hyperbolic ratio ell(llrr)/ell(lr) : 1.831571
+
+--- Q3a: Exact Equivalence of Linking & Crossing on Direction-EVEN Subspace (T=+1) ---
+  At tr <= 100 (N = 1214 rings, ||[T,J]||=2.2e-16, ||[R,J]||=2.2e-16):
+    ||J_link - J_cross|| on (T=+1, R=+1) : 8.882e-16 (IDENTICAL!)
+    ||J_link - J_cross|| on (T=+1, R=-1) : 1.388e-17 (IDENTICAL!)
+    ||J_cross||          on (T=-1, R=+1) : 2.168e-19 (EXACT ZERO!)
+    ||J_cross||          on (T=-1, R=-1) : 7.573e-34 (EXACT ZERO!)
+    ||J_link||           on (T=-1, R=+1) : 2.508e-03 (NON-ZERO — hears direction!)
+    ||J_link||           on (T=-1, R=-1) : 2.970e-01 (NON-ZERO — hears direction & Phi!)
+
+--- Q3b: High-Shell Transient-Free Eigenvalues on Exact Holomorphic Cusp Forms ---
+  Testing even-k (wt 12, 16, 20) AND odd-k (wt 18, 22, 26 — NEW in linking!)
+  Probe set: all 291 rings tr <= 45; Crowd shells up to tr <= 160 (N = 2,811 rings).
+   Wt   k   T | Theory 2/k(k-1) | Shell(80,120]      cos | Shell(120,160]      cos | Ratio(b)
+   12   6  +1 |       +0.066667 |     +0.067617 +0.99990 |      +0.067710 +0.99978 |  +1.0157
+   16   8  +1 |       +0.035714 |     +0.034504 +0.99826 |      +0.034801 +0.99933 |  +0.9744
+   18   9  -1 |       +0.027778 |     +0.030541 +0.99898 |      +0.027624 +0.99953 |  +0.9945
+   20  10  +1 |       +0.022222 |     +0.021258 +0.99239 |      +0.022694 +0.99840 |  +1.0213
+   22  11  -1 |       +0.018182 |     +0.017778 +0.97658 |      +0.018475 +0.99933 |  +1.0161
+   26  13  -1 |       +0.012821 |     +0.016388 +0.85577 |      +0.012666 +0.97017 |  +0.9879
+
+--- Q3c: Direction-EVEN vs Direction-ODD Negative Maass Eigenvalues (tr <= 160, no-diag) ---
+  Dir-EVEN, Mir-ODD  (T=+1, R=-1) [odd Maass phi]     (dim=342):
+    Top +eigs: +0.04601, +0.02840, +0.01874, +0.01566, +0.01282
+    Top -eigs: -0.00541, -0.00159, -0.00092, -0.00014
+  Dir-ODD,  Mir-EVEN (T=-1, R=+1) [odd Maass *d phi]  (dim=325):
+    Top +eigs: +0.02016, +0.01485, +0.01265, +0.01099, +0.00922
+    Top -eigs: -0.00522, -0.00151, -0.00060, -0.00007
+
+--- Q4: Response to Making 'l' Dearer and 'r' Cheaper (delta_ell = #l - #r = Phi) ---
+  (a) High-shell differential response R_shell(Phi) vs Phi (theory slope = -1.000 * L):
+    shell (  0, 45] (n= 291, L_bar= 6.51): cos=-0.95198, d(eig)/dL=   n/a | llr:-3.44, lllr:-3.31, llllr:-3.19, llrlr:-3.46, lllrr:-3.40, lllrlrr:-3.39
+    shell ( 45, 80] (n= 533, L_bar= 8.30): cos=-0.99381, d(eig)/dL=-1.663 | llr:-6.42, lllr:-6.32, llllr:-6.22, llrlr:-6.44, lllrr:-6.35, lllrlrr:-6.34
+    shell ( 80,120] (n= 848, L_bar= 9.23): cos=-0.99557, d(eig)/dL=-1.283 | llr:-7.62, lllr:-7.52, llllr:-7.41, llrlr:-7.64, lllrr:-7.55, lllrlrr:-7.53
+    shell (120,160] (n=1139, L_bar= 9.90): cos=-0.99643, d(eig)/dL=-0.854 | llr:-8.19, lllr:-8.06, llllr:-7.95, llrlr:-8.22, lllrr:-8.05, lllrlrr:-8.06
+    shell (160,220] (n=2149, L_bar=10.51): cos=-0.99717, d(eig)/dL=-0.989 | llr:-8.79, lllr:-8.69, llllr:-8.58, llrlr:-8.82, lllrr:-8.72, lllrlrr:-8.70
+
+  (b) Cumulative response at cutoff tr <= T_max (theory slope = -0.500 * L_max):
+    tr <=  45 (n= 291, L_max= 7.61): cos=-0.95198, R/Phi[llr]=-3.4362, R/Phi[lllr]=-3.3140, d(cum)/dL_max=   n/a
+    tr <=  80 (n= 824, L_max= 8.76): cos=-0.97361, R/Phi[llr]=-4.0121, R/Phi[lllr]=-3.8940, d(cum)/dL_max=-0.500
+    tr <= 120 (n=1672, L_max= 9.57): cos=-0.98094, R/Phi[llr]=-4.4291, R/Phi[lllr]=-4.3133, d(cum)/dL_max=-0.514
+    tr <= 160 (n=2811, L_max=10.15): cos=-0.98443, R/Phi[llr]=-4.7221, R/Phi[lllr]=-4.6055, d(cum)/dL_max=-0.509
+    tr <= 220 (n=4960, L_max=10.79): cos=-0.98732, R/Phi[llr]=-5.0405, R/Phi[lllr]=-4.9252, d(cum)/dL_max=-0.500
+
+  Cross-check on CROSSING operator (B2109, tr<=100): ||J_cross @ Phi|| = 5.778e-14 (exact 0!)
+
+M173 BLIND AUDIT COMPLETE.

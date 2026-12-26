@@ -1,0 +1,89 @@
+==============================================================================
+COLD-ROOM ZERO-TRUST REFEREE AUDIT: BLIND CARD M173 (P-962)
+==============================================================================
+
+--- PART 1 (Q1): Explicit Birman-Williams Braid & Topological Identities ---
+Enumerated rings len <= 6: 21 rings (441 pairs)
+  Total explicit Artin braid generators checked : 6503
+  Braid lk vs direct lWr/rWl mismatches (441)   : 0
+  Braid lk symmetry mismatches                  : 0
+  Braid lk vs fast merge-sweep mismatches (441) : 0
+  Min lk(u, v) for u != v                       : 1
+  H^2 I_cross == 2*(lk(u,v)+lk(u,v^-1)) mm (441): 0 (distinct unoriented: 0)
+  Cusp/trefoil limit lk(u,l^12r)-lk(u,r^12l)=Phi: 0 mismatches
+  Verified ring counts: tr<=45:291, tr<=80:824, tr<=100:1214, tr<=120:1672, tr<=140:2189, tr<=160:2811 (note: exact tr<=60 count = 488)
+  Spot-check explicit braid vs merge-sweep (tr<=45, 20 pairs): 0 mismatches
+  Exact B2107 s1 counts at tr <= 45 (N = 291, incl. template self-writhe):
+    lr     : sum(lk) =  573 (expected  573) -> OK
+    llr    : sum(lk) =  783 (expected  783) -> OK
+    llrr   : sum(lk) = 1049 (expected 1049) -> OK
+    llllr  : sum(lk) = 1050 (expected 1050) -> OK
+
+--- PART 2 (Q2): Self-Consistent Fixed Point & 3/(2 pi^2) Density ---
+  tr <= 60 (N = 488 exact rings), fresh adversarial start (r 20x dearer than l):
+    [A: density-norm FP]   iters= 706, res=9.95e-14, L(lr)=1.990597, llrr/lr=1.877555, llllr/lr=1.798853
+      adv vs hyp diff = 2.185e-13 | linking vs crossing FP diff = 5.684e-14
+    [B: partition-norm FP] iters= 140, res=9.24e-14, L(lr)=1.958808, llrr/lr=1.875400, llllr/lr=1.800540
+      adv vs hyp diff = 1.661e-13 | linking vs crossing FP diff = 6.217e-15
+    Exact hyperbolic ratio ell(llrr)/ell(lr) = 1.831571
+  Linking density lk / (ell_u * sum ell_v) [theory 3/(2pi^2) = 0.151982]:
+    tr <=  45 (N= 291): lr=0.15724, llrr=0.15716, llllr=0.15731
+    tr <=  60 (N= 488): lr=0.15650, llrr=0.15636, llllr=0.15595
+    tr <=  80 (N= 824): lr=0.15597, llrr=0.15591, llllr=0.15546
+    tr <= 120 (N=1672): lr=0.15427, llrr=0.15421, llllr=0.15408
+    tr <= 160 (N=2811): lr=0.15387, llrr=0.15379, llllr=0.15367
+
+--- PART 3a (Q3): 4-Sector Linear Response at tr <= 80 (824 rings) ---
+  Commutators at tr <= 80 (N=824): ||[T, J_link]||_2 = 0.00e+00, ||[R, J_link]||_2 = 0.00e+00
+  Sector (T=+1, R=+1) [dim=352]: ||J_link - J_cross|| = 1.554e-15 | ||J_cross|| = 2.234e+01 | ||J_link|| = 2.234e+01
+  Sector (T=+1, R=-1) [dim= 72]: ||J_link - J_cross|| = 4.908e-17 | ||J_cross|| = 5.424e-02 | ||J_link|| = 5.424e-02
+  Sector (T=-1, R=+1) [dim= 65]: ||J_link - J_cross|| = 1.716e-02 | ||J_cross|| = 1.255e-18 | ||J_link|| = 1.716e-02
+  Sector (T=-1, R=-1) [dim=335]: ||J_link - J_cross|| = 5.935e+00 | ||J_cross|| = 1.503e-18 | ||J_link|| = 5.935e+00
+
+--- PART 3b (Q3): Directed Kernel K_link(theta) Fourier & Telescoping Proof ---
+  Quadrature check K_hat(m) for m in [-15, 15]:
+    Max |K_hat(m) - 1/(pi*(1-m^2))| for m != +-1 : 1.934e-16
+    Max |K_hat(+-1) - 1/(4*pi)|                  : 4.163e-17
+  Telescoping recurrence T(m) - T(m-2) = 2*L*a(m)/(1-m^2) for even & odd k >= 3:
+    k= 3 (ODD ): theory=0.33333333, sum(N=50000)=0.33333333, T(end)=4.00000000, exact_err=3.89e-16
+    k= 6 (even): theory=0.06666667, sum(N=50000)=0.06666667, T(end)=3.99999999, exact_err=3.19e-16
+    k= 9 (ODD ): theory=0.02777778, sum(N=50000)=0.02777778, T(end)=3.99999999, exact_err=3.30e-16
+    k=11 (ODD ): theory=0.01818182, sum(N=50000)=0.01818182, T(end)=3.99999998, exact_err=3.02e-16
+    k=13 (ODD ): theory=0.01282051, sum(N=50000)=0.01282051, T(end)=3.99999997, exact_err=2.22e-16
+    Max telescoping identity residual across k=3..13 : 1.661e-15
+    Max exact closed-form error across k=3..13       : 1.117e-15
+
+--- PART 3c (Q3): Exact Cusp Forms (wt 12, 18, 22) on Shell (120, 160] ---
+  q-series check (1728*Delta == E4^3 - E6^2 exact; SL_2(Z) modularity rel err = 7.30e-15)
+  Quadrature check wt=12 (vs 120-pt GL): shifted-trap(40) err=4.51e-12, GL(40) err=4.62e-07
+  Quadrature check wt=18 (vs 120-pt GL): shifted-trap(40) err=1.19e-10, GL(40) err=7.14e-06
+  Quadrature check wt=22 (vs 120-pt GL): shifted-trap(40) err=1.32e-09, GL(40) err=2.21e-05
+  Symmetry check wt=12 (k= 6): T-parity rel err=6.32e-14, R-conjugation rel err=1.16e-13
+  Symmetry check wt=18 (k= 9): T-parity rel err=1.11e-13, R-conjugation rel err=2.15e-13
+  Symmetry check wt=22 (k=11): T-parity rel err=4.00e-13, R-conjugation rel err=2.55e-13
+  Pure-discrete cusp component Im(P_f) on Shell (120, 160] (n=1139, probe=291):
+     Wt   k   (T,R) |    Theory |  trap40 mu       cos   err% |    GL40 mu       cos   err%
+     12   6 (+1,-1) |  0.066667 |   0.067710  +0.99978  1.57% |   0.067710  +0.99978  1.57%
+     18   9 (-1,+1) |  0.027778 |   0.027624  +0.99953  0.55% |   0.027624  +0.99953  0.55%
+     22  11 (-1,+1) |  0.018182 |   0.018475  +0.99933  1.61% |   0.018475  +0.99933  1.61%
+  Cross-check density-normalized shell operator (using 3/(2pi^2)*sum ell*e^-ell):
+    wt=12: mu_dens=  0.068298, cos= +0.99979, err= 2.45%
+    wt=18: mu_dens=  0.027865, cos= +0.99954, err= 0.31%
+    wt=22: mu_dens=  0.018642, cos= +0.99933, err= 2.53%
+
+--- PART 4 (Q4): Response to 'l' Dearer / 'r' Cheaper (delta_ell = Phi = #l - #r) ---
+  Crossing check at tr <= 80 (N=824): ||J_cross @ Phi||_2 = 2.762e-14
+  (a) Cumulative response J_link(Phi) on probe rings (tr <= 45) vs crowd tr <= T_max:
+      [Checking both density-normalized and row-normalized conventions]
+    tr <=  45 (n= 291, L_max= 7.61): dens[cos=-0.95198, llr=-3.5404, lllr=-3.4145] | row[cos=-0.98115, llr=-3.1735] | n/a
+    tr <=  80 (n= 824, L_max= 8.76): dens[cos=-0.97361, llr=-4.1229, lllr=-4.0015] | row[cos=-0.99020, llr=-3.7572] | d(dens)/dL=-0.506, d(row)/dL=-0.507
+    tr <= 120 (n=1672, L_max= 9.57): dens[cos=-0.98094, llr=-4.5418, lllr=-4.4231] | row[cos=-0.99303, llr=-4.1804] | d(dens)/dL=-0.516, d(row)/dL=-0.522
+    tr <= 160 (n=2811, L_max=10.15): dens[cos=-0.98443, llr=-4.8354, lllr=-4.7160] | row[cos=-0.99434, llr=-4.4758] | d(dens)/dL=-0.510, d(row)/dL=-0.513
+  (b) Shell (120, 160] differential response R_shell(Phi) on probe rings (tr <= 45):
+    shell (120, 160] dens-norm: cos=-0.99643, llr=-8.2430, lllr=-8.1159, llllr=-8.0081
+    shell (120, 160] row-norm : cos=-0.99651, llr=-8.1686, lllr=-8.0490, llllr=-7.9438
+
+==============================================================================
+REFEREE AUDIT COMPLETE in 3.11s | VIOLATIONS: 0
+  ALL CHECKS PASSED WITH 0 VIOLATIONS.
+==============================================================================
