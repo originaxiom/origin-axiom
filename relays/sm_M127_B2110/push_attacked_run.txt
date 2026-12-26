@@ -1,0 +1,17 @@
+1. the page's push, on the sizes: at the distances (0.5, 1.0, 1.4, 2.0, 3.0)
+   curving off by       +3.3272 -1.5167 -0.2896 +0.0000 -0.0000
+   minus Laplace(push)  +3.3274 -1.5168 -0.2897 -0.0000 +0.0000
+   all its sources added up: +7.8e-14, of 5.832 and -5.832; the surface is as large as before: +5.5e-07
+2. the push in the counting: a way that passes the place counts more there by p = +0.3121 +0.0476 +0.0001 -0.0000 +0.0000 ...
+   curving off by       +0.6244 +0.0952 +0.0002 -0.0000 +0.0000 | twice p +0.6243 +0.0953 +0.0003 -0.0000 +0.0000
+   the way at 0.0: its size is off by +0.281071, and those who meet it say +0.281076
+   the way at 0.7: its size is off by +0.162775, and those who meet it say +0.162778
+   the way at 1.8: its size is off by +0.020838, and those who meet it say +0.020841
+   weight, all of it: 1.50497; the surface has grown by 1.50497
+   the weight M at one point, u = M/2pi (cosh r log coth(r/2) - 1): of the angle round it is missing, over M, at the distances .2, 1, 4: 1.000000 1.000000 1.000000
+3. the rule asked three times: curving off by +3.9070 -1.7563 -0.5349 -0.0664 +0.0177 | minus Laplace(push) +3.3274 -1.5168 -0.2897 -0.0000 +0.0000
+4. two weights on one way, one apart: together less each by itself, over e x e: e=0.20: -0.0425 e=0.10: -0.0386 e=0.05: -0.0368 (by hand -1/4 exp(-2 + .04) = -0.0352)
+   and one by itself, over e: -0.5104 -0.5020 (by hand -1/2)
+5. a flat surface at 0.3: its size is off by -1.15682 by who meets it, by -1.15786 as the sum of w over it, Laplace(w) = 4 u
+5. a flat surface at 1.5: its size is off by -0.17015 by who meets it, by -0.17015 as the sum of w over it, Laplace(w) = 4 u
+checks: ok ok ok ok ok ok ok ok ok ok ok ok
