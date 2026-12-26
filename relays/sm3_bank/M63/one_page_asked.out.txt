@@ -1,0 +1,49 @@
+1. Closed steps with a sign
+   all runs up to 12 moves with an odd number of exchanges: 3009 signs that the turn keeps, 2730 that it does not
+just one closed step for every sign that the turn keeps: True
+the turn takes it to its opposite, as it does with a letter, so a letter with it stands: True
+without a sign there is no closed step, but for runs of trace nothing (there two): True; {2: [0], 0: [1, 2, 3]}
+2. The least cost of a whole spin s on curvature -1
+it is s + 1, and only the sort (s, 0) has it (s up to 29): True
+the turn's sum says at least s of them: True
+3. Three sorts, joined so that no motion changes it (cut at eight above the least)
+   (2, 2, 1): ways seen on the low spins 1; on the least spins -0.6232
+   (1, 2, 1): ways seen on the low spins 1; on the least spins -0.6227
+   (2, 2, 2): ways seen on the low spins 1; on the least spins -0.6242
+one way for two bendings and a step, and one for a step, a bending and a step: True
+when the two bendings change places it changes its sign: True; from 5 low entries
+so two tens and a five have no such term, with any number of differences: True
+4. Terms at the two special points
+   two bendings and a step: with 0 differences spins (2, 2, 1) join, but change sign; the first that two tens can have: 4 differences, spins (2, 4, 3)
+so nothing with fewer than four, and something with four: True
+a bending with the size and a step: nothing at the points with any number: True
+the table of the u-kinds: rank one from the bulk, three with such terms (waves by chance): True
+a term with one difference and no letter, at a point: three numbers, and only one of them is the motion itself: True; [(1, '1/2'), (1, '3/2'), (2, '3/2')]
+5. At a place, without differences
+   1/2                        u-kinds with a mass, and with their own: (0, 0); with the third power of the value beside: (0, 0); d- and e-kinds: (1, 1)
+   1/2 + 1/2                  u-kinds with a mass, and with their own: (2, 0); with the third power of the value beside: (2, 0); d- and e-kinds: (2, 2)
+   3/2                        u-kinds with a mass, and with their own: (0, 0); with the third power of the value beside: (0, 0); d- and e-kinds: (2, 2)
+   1/2 + 1/2 + 1/2            u-kinds with a mass, and with their own: (2, 0); with the third power of the value beside: (2, 0); d- and e-kinds: (3, 3)
+   1/2 + 3/2                  u-kinds with a mass, and with their own: (1, 1); with the third power of the value beside: (1, 1); d- and e-kinds: (3, 3)
+   5/2                        u-kinds with a mass, and with their own: (0, 0); with the third power of the value beside: (0, 0); d- and e-kinds: (3, 3)
+   1/2 + 1/2 + 1/2 + 1/2      u-kinds with a mass, and with their own: (4, 0); with the third power of the value beside: (4, 0); d- and e-kinds: (4, 4)
+   1/2 + 1/2 + 3/2            u-kinds with a mass, and with their own: (2, 2); with the third power of the value beside: (2, 2); d- and e-kinds: (4, 4)
+   1/2 + 5/2                  u-kinds with a mass, and with their own: (0, 0); with the third power of the value beside: (1, 1); d- and e-kinds: (4, 4)
+   3/2 + 3/2                  u-kinds with a mass, and with their own: (4, 0); with the third power of the value beside: (4, 0); d- and e-kinds: (4, 4)
+the table of D, as the page has it: True
+with one family no u-kind has a mass, but the d- and e-kind have: True
+1/2 + 3/2: the third power of the value gives no other u-kind a mass: True
+nor does any odd power, whatever the law hears of the label: True
+   what gives mass with no direction, or with spin 2: u-kinds with a mass, and with their own: {'1/2, 0': (0, 0), '1/2, 2': (0, 0), '3/2, 0': (2, 2), '3/2, 2': (2, 2)}
+then a single 3/2, two families, is enough; a single 1/2 is not: True
+   one family, two tens and the letter, no differences: turned apart 1 way, 0 alike in both tens; turned together only 3 ways, 1 alike
+so one family has a mass of its own at once if the law may join space and label: True
+6. The relations
+without differences the size with the step, and bendings with bendings, are the same for d and e up to a sign: True
+so the products of the three masses are equal: True
+   numbers that the eight things of d and e hear: 5 with differences, 4 without; without differences but with the two points: 7
+three relations, and four without differences: True
+with terms at the two points, no differences, only one relation is left: True
+and it is the one of the products: True
+terms at the points that touch the lengths of the waves break it: True
+ALL: True
