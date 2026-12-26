@@ -1,0 +1,5 @@
+three parts, any matrices of determinant 1: product one way less product the other way, at most 4e-14
+('', 'lr', 'rl') one way 0.125 the other way 0.125
+('', 'lr', 'llrl') one way -0.125 the other way -0.125
+four parts: tr ABC - tr ACB turns its sign if two of them change places, worst error 0e+00
+on the 24 turns, sets of four with 'nothing' among them that have such a sign: 1260 of 1771
