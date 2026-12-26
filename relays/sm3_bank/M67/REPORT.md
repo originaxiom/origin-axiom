@@ -42,7 +42,7 @@ By program, at one volume:
 
 Downhill from equal lengths: 1, 1, 1; then 1.33, 0.29, 2.63; then 0.75, 0.14, 9.63; and on. The two short ones settle at **L1 : L2 = 5.4 : 1.**
 
-**No other term can stop it, as long as it is a term at a place.** The history is flat and everywhere alike. So such a term hears the volume and the two points, and no ratio. *Ratios are heard only by what goes round.*
+**No term at a place can stop it by itself.** The history is flat and everywhere alike. So such a term *by itself* hears the volume and the two points, and no ratio. **Ratios are heard only by what goes round.** *(Made narrower after agy-002's strict reading, M174, main's row 2449: a mass or a stiffness at the two points does hear them, by what goes round from the one point to the other. I had left that out. Whether it could hold the ratios I have not looked at.)*
 
 **What would hold them:**
 
