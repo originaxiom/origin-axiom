@@ -1,0 +1,41 @@
+the theorem, three to nine letters, every m, D to 16: True
+  (letters, turned, the one number of dimensions)
+    as the page counts:                       [(4, 1, 2), (4, 3, 2), (5, 0, 4), (5, 2, 4)]
+    and something of one hand asked:          [(4, 1, 2), (4, 3, 2), (4, 4, 2), (5, 0, 4), (5, 2, 4), (5, 5, 4), (6, 4, 2), (7, 5, 4), (8, 4, 2), (9, 5, 4)]
+      of these, turns that are the force's own: [(4, 4, 2), (5, 0, 4), (5, 2, 4), (6, 4, 2), (8, 4, 2)]
+    matter the even half, no hand asked:      [(5, 0, 4), (5, 1, 2), (5, 4, 2), (5, 5, 4), (7, 2, 4), (7, 3, 2), (7, 4, 2), (7, 5, 4)]
+    all odd changes, the letters' as well:    [(5, 3, 2), (5, 4, 4), (6, 5, 4), (7, 3, 2), (7, 4, 4)] (three to seven letters)
+the page's four cases: True
+with a hand asked, and a turn of the force's own: five with 0 or 2, and every even number with four turned, in two dimensions: True
+even half: two of five leaves none, two of seven leaves four alone: True
+with the letters' own odd changes as matter too: of the force's own moves four of five and four of seven, and not two of five: True
+    five letters, all odd changes, by m: {0: [], 1: [], 2: [], 3: [2], 4: [4], 5: [2, 4, 6, 10, 14]}
+    five letters, places, by m, no hand asked: {0: [4], 1: [2, 6, 10, 14], 2: [4], 3: [2, 6, 10, 14], 4: [2, 4], 5: [2, 4, 6, 10, 14]}
+  something else along, exactly one number, by what stands on the whole: [((5, 3, 1, 1), 2), ((7, 0, 0, 2), 4), ((7, 1, 1, 1), 4), ((7, 1, 3, 3), 2), ((7, 2, 0, 2), 4), ((7, 2, 2, 2), 2), ((7, 3, 1, 3), 2)]
+  something else along, exactly one number, by what the turn leaves at each point by itself: [((5, 0, 0, 2), 4), ((5, 0, 0, 4), 4), ((5, 0, 2, 2), 4), ((5, 1, 1, 1), 4), ((5, 1, 1, 3), 4), ((5, 2, 0, 2), 4)]
+  something else along, exactly one number, by every field that has an odd change, heavy ones too, at each point: [((5, 3, 1, 1), 2), ((7, 0, 0, 2), 4), ((7, 1, 1, 1), 4), ((7, 1, 3, 3), 2), ((7, 2, 0, 2), 4), ((7, 2, 2, 2), 2), ((7, 3, 1, 3), 2)]
+on the whole: the page's table with five and seven letters: True
+each point by itself, with every field that has an odd change in it: the same table; what is heavy adds nothing: True
+    (my expectation was otherwise: that seven letters fall when each point is asked. That holds only if the heavy fields are forgotten, the second line above)
+  histories with two letters on which the records do not commute, one letter at each point: P, LLLLP, LLLPLPLP
+  histories with two letters on which the records do not commute, turn does nothing at one point, both letters at the other: LPLPLP
+  the ordinary changes, two of five turned:
+    letters degree 0, to 1 letters, 1 times: (1, 1) Y=0/6  (1, 3) Y=0/6  (8, 1) Y=0/6
+    letters degree 0, to 3 letters, 1 times: (3b, 1) Y=-4/6  (3b, 3) Y=-4/6  (8, 1) Y=6/6
+    letters degree 3, to 0 letters, 1 times: (1, 2) Y=-3/6
+    letters degree 3, to 2 letters, 1 times: (1, 2) Y=3/6  (3b, 2) Y=-7/6  (8, 2) Y=3/6
+    letters degree 3, to 4 letters, 1 times: (3b, 2) Y=-1/6
+    places  degree 1, to 1 letters, 3 times: (3, 1) Y=-2/6
+    places  degree 1, to 3 letters, 3 times: (1, 1) Y=-6/6  (3, 1) Y=4/6
+    places  degree 1, to 5 letters, 3 times: (1, 1) Y=0/6
+    places  degree 2, to 2 letters, 3 times: (3, 2) Y=1/6
+    places  degree 2, to 4 letters, 3 times: (1, 2) Y=-3/6
+112 in all; 12 of them are like the force and are scalars too by B2088's and B2094's count, so 112 scalars and not 100: True
+doublets that can give mass: five: True; [(1, ('letters', 3, 0)), (1, ('letters', 3, 2)), (3, ('places', 2, 4))]
+  coloured scalars through which three quarks can go:
+    yes                      (3, 1) Y=-2/6, 3 times, ('places', 1, 1): QQ,ud*; QL*,ue,dn
+    needs the neutral state  (3b, 1) Y=-4/6, 1 times, ('letters', 0, 3): un*; dd
+    needs the neutral state  (3, 1) Y=4/6, 3 times, ('places', 1, 3): un; dd*
+without the neutral state just three triples, each with the charge of a doublet's partner: True
+the twelve forces that are gone lead from no light matter to light matter: True
+one folded direction has the very same matter as one direction of a history, for every number of letters and of turned ones: True; so the same theorem, one family
