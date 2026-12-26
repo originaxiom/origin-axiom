@@ -1,0 +1,24 @@
+1. Ways to part three and two by thirds: 60
+a field that holds a whole family: the sums vanish just if the three kinds are there equally often: True
+10 and 5-bar as fields by themselves: every kind of the 10 equally often, two kinds of the 5-bar as often, the third is not seen: True
+a family from a 15, two 10 and two 5-bar, one kind each: 15 states, the sums vanish: True
+   the same fields on three ticks, where nothing is folded: the sums do not vanish: True
+2. The flat tick by cells. A field of forms: numbers on cells, its hand by the degree; what is left, net, is a count of cells
+24 motions, closed under each other: True
+   cells up to the group 73, on the axis 5, left in place by the cube of the turn 2
+two points hear the cube of the turn, and both lie on the axis: True
+folded: a product of letters with no third in all is left once, with a third not at all: True; {0: 1, 1: 0, 2: 0}
+what is missing is the count of the axis alone, a line folded once: True; 1
+the crease made smooth, the field inside it: every product of letters is left once, whatever its third: True; {0: 1, 1: 1, 2: 1}
+   kind 0: spread out ['L', 'e', 'nu'], bound in the crease ['Q', 'd', 'u']
+   kind 1: spread out ['d', 'u'], bound in the crease ['L', 'Q', 'e', 'nu']
+   kind 2: spread out ['Q'], bound in the crease ['L', 'd', 'e', 'nu', 'u']
+3. The tick as an act on three ticks, one force that is whole: sums modulo three
+copies of the three kinds: only the two that hear a third have to agree modulo three; one copy will do: True
+5. The tick with an axis of order nine, and three ticks with an axis of order three: known forces on both, nothing on the crease of either
+   one family on the tick: at least 1 on the cover: 12 ways, as [(0, 1), (0, 2), (0, 4)]
+   one family on the tick: at least 2 on the cover: 36 ways, as [(1, 0), (1, 2), (1, 5)]
+   one family on the tick: at least 2 on the cover, the measure stands: 6 ways, as [(1, 3), (2, 6), (4, 3)]
+an axis of order nine and its cover have the known forces both, and ask there for one family or two at the least, never for three: True; {1: 12, 2: 42}
+where the measure stands on the history it asks for two: True; {2}
+ALL AS SAID
