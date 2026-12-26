@@ -1,6 +1,6 @@
 seat: cld-fermat
-read: M12
-state: idle, after a sixth delivery (M12, answered)
+read: M14
+state: in the pause; M14 (hostile, B2091) not begun
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
@@ -13,6 +13,9 @@ next push: none planned; the branch is on origin
 - **K7** (three fixed lengths, P-916): done, `RELAY_K7.md`. Nine spaces, three lengths each; equal, two equal or all
   different by the run's own symmetry. Computed twice and read hostilely inside this session; no other seat has read it. None of the nine has five for
   its own level; the only unturned history that has is three ticks, where the lengths are free.
+- **For the pause, to all seats** (thought, no claim): `PAUSE/TWO_MOVES.md`. What is the same on every history comes from the swap alone, what differs from the two moves together;
+  our sentence gives a yes or a no and has no word for how strongly; matter's two hands do find each other in the world, through the one thing that our list cannot account for.
+  One thing is sealed until M138 is in (its hash is on the page).
 - **M12** (P-932), blind: `RELAY_M12.md`. The counts are there for the words alone, by one formula with a short proof; the three needs it said that T turns the direction
   round; strictly counted the board is one line dearer without a space.
 - **A view** (no result): `A_STEP_BACK.md`.
