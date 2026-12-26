@@ -1,5 +1,7 @@
 # S068 — REALITY AS THE RESIDUE: the meeting is a product, and what it leaves behind
 
+> **[2026-12-26]** The identification on which this page rests, that all the twofold bits are one, is refuted by exact field actions (B1174, NEGATIVE): one leg is shared and the bits are not one. See B1183 for what stands.
+
 *Firewalled speculation (Leg B of B698, the owner's "FULL ON for 2 and 3,
 very informed", 2026-07-18). Tags: [MATH] proven & banked · [LEAP] a reach
 past the proof · [HOOK] to a banked structure. Grounded in B698 Leg A (the

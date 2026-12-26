@@ -1,5 +1,7 @@
 # 03 — Degree=rank and the knot invariants
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 > Narrative, not claim. Cites the mathematics one-way.
 
 The trace map turned out to know about knots. The once-punctured-torus bundle whose monodromy is `M²` is exactly

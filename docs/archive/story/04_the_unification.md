@@ -1,5 +1,7 @@
 # 04 — The unification (`ρ_n`)
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 > Narrative, not claim. Cites the mathematics one-way.
 
 The "are they one object?" question had a clean answer: **yes — and the object is `ρ_n`.** Everything the program

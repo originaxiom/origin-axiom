@@ -1,5 +1,7 @@
 # S — The field's genesis: can a field be forced the way the seed is?
 
+> **[2026-12-26]** "One massless generation at every fixed point, forced" holds for a Higgs at a single point, a premise that no cell tests (B1655); B1651, which is announced below as next, has run; and at the canonical end the first generation is lifted (B1694).
+
 **Firewalled speculation. cc (main), 2026-10-14, at the owner's question. Nothing here is a claim.** [MATH] cites banked
 arcs; [POSTULATE] marks what the passage would have to assume; [LEAP] marks a reading that is neither. Promotion happens
 only through sealed cells. The owner reads this before any of it is computed. Landed at S124 with two additions the same day: the other

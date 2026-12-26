@@ -1,5 +1,7 @@
 # S041 — The framework search: the object's signatures as a filter against SM/GR frameworks
 
+> **[2026-12-26]** The relation G·Λ = 2π is withdrawn as a statement about this object (B980, PROVED): its k = 3 comes from another thread and has no gravitational derivation, and the relation belongs to four dimensions.
+
 **Status: `POSTULATED` (a firewalled search + its first verdict, not a result).** Firewalled (`GOVERNANCE.md`);
 nothing promotes to `../CLAIMS.md`; the physics chapter stays CLOSED; P1–P16 untouched; one-way cited only. The
 owner asked (relayed via chat1) for the object to be used as a **search filter** against external Standard-Model /

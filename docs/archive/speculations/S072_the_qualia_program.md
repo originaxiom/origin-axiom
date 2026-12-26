@@ -1,5 +1,7 @@
 # S072 — THE QUALIA PROGRAM: AWARENESS WITHOUT CHOICE (firewalled speculation)
 
+> **[2026-12-26]** All four cells have been answered: there are no private states at any rank on that knot (B761); it names itself and does not sign itself (B762, B1184); and it finds no sign of its own (B760, B1183).
+
 *Firewalled per ARCHITECTURE.md. Motivates the math; NOTHING here flows to CLAIMS. Tags:
 [MATH] = computed/banked; [LEAP] = speculative extrapolation; [HOOK] = a testable bridge.
 Owner's 2026-07-21 proposal. The honest negatives are stated, not hidden. "Qualia" is used

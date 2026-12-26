@@ -1,5 +1,7 @@
 # 08 — Where it stands
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`. *The sign half was not proved for all n: B116 (NEGATIVE) took it back; it holds to n = 5.*
+
 > Narrative, not claim. Cites the mathematics one-way.
 
 What is **proven** (the core that stands without any of the speculation): the metallic classification (**B92**);

@@ -57,7 +57,7 @@ degree=rank scalar, B108) and `s_n → c` (the order-≤2 tower sign, B111).
 `θ = −w₀` is the backbone of the sign analysis: B62 first saw the height-2 `(4,2)`/`(2,1)` splits, B74 connected them
 to the root system, B112 (V99) turned the reversal lemma into the proved sign half, B118 (V106) pinned the fixed-root
 sign `(−1)^{h+1}`, and B121 (V109) recognized the resulting parity as the **external `det=−1` monodromy** grading
-(`K008`). The two-symmetry framing (`θ` and the secondary `ℤ/4`) is in `../speculations/TWO_SYMMETRY_FRAME.md`.
+(`K008`). The two-symmetry framing (`θ` and the secondary `ℤ/4`) is in `../docs/archive/speculations/TWO_SYMMETRY_FRAME.md`.
 
 **Anchors:** B62 (height-2 splits), B74 (the root-system reading), B112/V99 (the sign half proved), B118/V106 (the
 fixed-root sign), B121/V109 (the parity = external monodromy). External: Bourbaki, *Lie Groups and Lie Algebras*

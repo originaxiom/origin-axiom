@@ -1,5 +1,7 @@
 # K021 — The founding identity: `g = −R·L⁻¹`, the two ends, and where the values are (and are not)
 
+> **[2026-12-26]** **That the object forces three generations is refuted** (B1253; `docs/RETRACTED_PHRASES.md`). In the work of today the three comes from the three directions of a closed history, and is a place and not a reason (B2085).
+
 **Textbook layer (`knowledge/`): a self-contained explainer, firewalled, citing its `B`/`V` provenance. It introduces
 no new result — it ties the 2026-07-01 arc into one narrative a reader outside the program can follow.** Nothing here
 promotes to `CLAIMS.md`; the physics dictionary is **postulated**, not derived; the mathematics is exact and
@@ -149,7 +151,7 @@ We probed the **symmetry-broken** sector directly:
   symmetric cusp (`CS=0`, amphichiral) to broken/chiral configs, chiral order parameter **`CS ~ −1/(2n)`** — but the
   flow's *parameter* (the slope = the vacuum) is external. So structure⊕value is *bridged* by a flow the object contains,
   yet the value is **selected** (by the filling choice), **not forced**. (Reunification reading, firewalled:
-  `../speculations/S047`.)
+  `../docs/archive/speculations/S047`.)
 
 The upshot: the firewall holds not by our stopping but by *theorem* — the object is the moduli space of symmetry-
 breakings; which breaking (which value) is realized is the external, physical selection.

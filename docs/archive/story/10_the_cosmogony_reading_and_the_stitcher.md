@@ -1,5 +1,7 @@
 # 10 — The cosmogony reading, and the owner's "stitcher"
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 **A narrative assembly (seat-1, 2026-07-08) reads the banked mathematics as a "let there be
 light" cosmogony, step by step; the owner adds a reframe: "the SM is the matrix, the tracking
 mechanism, the stitcher." This is the STORY room: the reading is a frame on real math, not a

@@ -1,5 +1,7 @@
 # P018 — Correlation without a signal, and interpretation as a closing
 
+> **[2026-12-26]** Kept as written. Today's work picks no knot and no space (register row P-893); where it stands is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.
+
 *Firewalled motivation. Tags below. Cites the mathematics; the
 mathematics never cites back. Nothing here reaches CLAIMS.*
 

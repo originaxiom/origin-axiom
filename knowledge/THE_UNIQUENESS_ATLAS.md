@@ -34,7 +34,7 @@ Classical facts cited; banked facts flagged; to-verify items marked [TV] for the
 ## AMPHICHIRAL / SELF-MIRROR (the ℤ/2 axis)
 
 - **X1. The simplest amphichiral knot** (fewest crossings, 4). [classical]
-- **X2. Fully amphichiral (+ invertible):** symmetry group is maximal for a knot. [classical]
+- **X2. Fully amphichiral (+ invertible):** ~~symmetry group is maximal for a knot.~~ [classical] *[2026-12-26: false. Its group has 8 elements; that of 8_18 has 16 and that of 10_123 has 20.]*
   — the ℤ/2 the program kept meeting (= the class group of ℚ(√−15), banked B401/B422).
 
 ## THE MEETING (ℚ(√−15) = the Hilbert class field seam)

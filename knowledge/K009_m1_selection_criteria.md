@@ -12,7 +12,7 @@
 ## The question
 
 The metallic family `M_m = [[m,1],[1,0]]` (`m ≥ 1`) is a *family* — the "not-nothing" condition cuts out the family,
-not a member (`../philosophy/P000`). Yet `m=1` (the golden mean / the figure-eight) keeps being singled out. Selecting
+not a member (`../docs/archive/philosophy/P000`). Yet `m=1` (the golden mean / the figure-eight) keeps being singled out. Selecting
 a member requires *importing extra structure* beyond "is a metallic unit." Below are the imported structures and what
 each actually selects: **two** pick `m=1` uniquely; **one** (arithmeticity) picks `{m=1, m=2}`.
 
@@ -21,13 +21,13 @@ each actually selects: **two** pick `m=1` uniquely; **one** (arithmeticity) pick
 1. **The systole (a metric) — uniquely `m=1`.** On the modular surface `H/GL(2,ℤ)`, each metallic `m` is a closed
    geodesic of length `2 log λ_m`; `m=1` is the **systole** — the shortest closed geodesic. Selecting `m=1` this way
    requires importing a *metric* (which "is a metallic unit" does not provide). Anchor: **B92** (the systole length
-   computation, V76); `../philosophy/METALLIC_FOUNDATIONS.md`; the load-bearing one-liner is in `../speculations/S001`
+   computation, V76); `../docs/archive/philosophy/METALLIC_FOUNDATIONS.md`; the load-bearing one-liner is in `../docs/archive/speculations/S001`
    ("the systole, not amphichirality, selects `m=1`").
 
 2. **The expansion threshold (the dynamics) — uniquely `m=1`.** In the mapping-class group `M_m = (twist)^m · (swap)`,
    with both factors non-expanding (`|λ|=1`); the product is hyperbolic for `m ≥ 1`. So `m=0` (swap alone) is the
    static `|λ|=1` ground state, and `m=1` (golden) is the **threshold** where the twist–swap interaction first
-   ignites expansion (the engine of the whole tower). Anchor: **B120** (the factorization); `../philosophy/P004` (the
+   ignites expansion (the engine of the whole tower). Anchor: **B120** (the factorization); `../docs/archive/philosophy/P004` (the
    interpretation, "expansion is interaction-born").
 
 3. **Arithmeticity (the number field) — a two-element selector `{m=1, m=2}`.** The orientable metallic members are
@@ -36,7 +36,7 @@ each actually selects: **two** pick `m=1` uniquely; **one** (arithmeticity) pick
    **`m=1` golden is arithmetic** (`kM = ℚ(√−3)`, shape `e^{iπ/3}`, `z²−z+1 = Φ₆`) **and `m=2` silver is arithmetic**
    (`kM = ℚ(i)`, roots `1±i`); **`m ≥ 3` are non-arithmetic** (`kM` not imaginary quadratic). So arithmeticity
    selects **two** members, not one — and they sit in *different* Bianchi families (`ℚ(√−3)` vs `ℚ(i)`, not
-   commensurable), the **two** arithmetic once-punctured-torus bundles. Anchor: **B125** (V114, **TESTED-POSITIVE**,
+   commensurable), the **two** arithmetic once-punctured-torus bundles *[2026-12-26: two within the metallic family; RRL and RLL are arithmetic too, B147]*. Anchor: **B125** (V114, **TESTED-POSITIVE**,
    SnapPy in-sandbox); this **corrects B123/K009**, whose `SUPPORTED` "unique `m=1` arithmetic" reading mis-applied a
    *knot* theorem (Reid 1991) to *bundles* — see the next note.
 

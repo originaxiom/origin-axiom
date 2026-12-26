@@ -1,5 +1,7 @@
 # K022 — The object is the symmetric centre; it forces the *form* of the deviation space
 
+> **[2026-12-26]** A reading of July on one knot. The value 3/8 follows from any embedding that fits SU(5) and selects nothing (B919 and its row in `docs/THEOREM_REGISTRY.md`).
+
 **Textbook layer (`knowledge/`): a self-contained explainer, firewalled, citing its `B`-provenance. Introduces no new
 result — it names the reframe that the B343–B346 arc produced.** Nothing here promotes to `CLAIMS.md`; the physics
 dictionary stays postulated.

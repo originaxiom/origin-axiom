@@ -1,5 +1,7 @@
 # S043 — topological Λ, the Kodama relation, and the DESI hook (with its 122-order negative)
 
+> **[2026-12-26]** The relation G·Λ = 2π is withdrawn as a statement about this object (B980, PROVED). The line below that calls it worth keeping does not stand.
+
 **FIREWALLED SPECULATION. Tags: [MATH] verified, [HOOK] motivated, [LEAP] unestablished. Nothing crosses to
 `CLAIMS.md`.** Written to address a standing omission (the program never engaged DESI) honestly — *neither*
 dismissing it as "just physics" *nor* inflating a 122-order-off coincidence into "contact with observation." Math

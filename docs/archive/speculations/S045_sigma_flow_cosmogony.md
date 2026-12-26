@@ -1,5 +1,7 @@
 # S045 — the σ-flow cosmogony and the E₆+A₂→E₈ prime-3 weld (cross-chat handoff, firewalled)
 
+> **[2026-12-26]** That k = 3 is the object's natural level in a gravitational sense is withdrawn (B980, PROVED).
+
 **FIREWALLED SPECULATION. Tags: [MATH] verified here · [HOOK] motivated · [LEAP] unestablished. Nothing crosses to
 `CLAIMS.md`.** Records the *cosmological* readings from the 2026-06-30 cross-chat SM-from-axiom attempt (Chat-2's four
 "dynamical insights" + the E₆+A₂→E₈ glue), honestly: banking the arithmetic, firewalling the cosmogony, stating the

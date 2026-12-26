@@ -1,5 +1,7 @@
 # K024 — The forcing map: the object's anatomy, and what can escape it
 
+> **[2026-12-26]** A map of July: "~85% done" and "exactly four open edges" speak of one knot and of that month.
+
 **Built 2026-07-08 on the owner's directive: stop asking the object to be the SM; measure the
 whole body — every emergence, convergence, knot, residue — and see its self-triggering
 structure. This is the unified map: nodes = the object's facets (its "coordinates/angles"),

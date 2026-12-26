@@ -1,5 +1,7 @@
 # K026 — The measurement cascade (what the 2026-08 campaign knows)
 
+> **[2026-12-26]** R4b has been read: NEGATIVE (B925). B909 is banked, PROVED. And the size given for the first miss is withdrawn; the miss stands (`docs/RETRACTIONS.md`).
+
 *Knowledge-room entry: the organizing story of B877–B917, stated as what is KNOWN —
 every clause carries its arc. Written at the owner's loss-scan; the campaign's story
 had no room entry.*

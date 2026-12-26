@@ -89,7 +89,7 @@ REFUTED — a strong-coupling formula used out of regime; see B200.)*
 **Anchors:** B171 (the woven baseline + density trap), B172 (the combination gap), B173 (the gap-labeling reduction /
 L16), B174 (the gluing-map landscape / H5), B175 (two-number predictivity / the width law), B176 (the golden
 privilege), **B200** (on-site = the unique Sturmian-preserving interaction); `K007`/`K010` (the single-chain object), `K013`/`K014` (continuum vs interaction-born choice),
-`../philosophy/P000` (the φ `[RHYME]`), `../speculations/S035` (the "building blocks' behaviour" reframe). External:
+`../docs/archive/philosophy/P000` (the φ `[RHYME]`), `../docs/archive/speculations/S035` (the "building blocks' behaviour" reframe). External:
 gap-labeling theorem (Johnson–Moser; Bellissard; Damanik–Fillman 2022); perturbation theory of quasiperiodic gaps;
 bichromatic / Aubry–André operators; Hurwitz / KAM (φ = most-irrational = most-robust); Kitano–Nozaki 2020 (the
 splice A-poly finiteness, the character-variety face).

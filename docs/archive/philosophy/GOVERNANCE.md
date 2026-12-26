@@ -1,5 +1,7 @@
 # `philosophy/` — governance
 
+> **[2026-12-26]** **This room is closed.** Its pages are about one knot and end in August 2026; the list below stops at P005 and the room goes to P021. They are kept as written, and nothing in them is a claim. Today's work picks no knot and no space (register row P-893); where it stands is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.
+
 This folder holds the project's **philosophical motivation** — the layer *behind* the speculations. Where
 `../speculations/` logs readings that end in a *calculation pointer*, `philosophy/` holds the positions that
 motivate the whole enterprise and need not point at any calculation at all.

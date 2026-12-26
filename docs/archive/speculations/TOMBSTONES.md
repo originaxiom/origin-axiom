@@ -7,7 +7,7 @@ D-row, or a `V`-ledger row. These are *here* so the bravery upstairs is honest: 
 ---
 
 **S014 — the cosmological-constant value formula.** `Λ = Λ_Planck · φ⁻²ᴺ` (and the `k≈137` variant). **DEAD** by
-**null hypothesis** — ~60% of random constants match as well — and by circularity (`N` is defined by the answer it
+~~**null hypothesis** — ~60% of random constants match as well — and by~~ *[2026-12-26: struck, as the correction below asks: that number was never computed and is not found again]* circularity (`N` is defined by the answer it
 is meant to predict). Kill: `../CLAIMS.md` **D1–D3**; root `GOVERNANCE.md` §8. This is *the* archetype of the
 `HELD`/numerology discipline; everything value-matching is held because of this death.
 

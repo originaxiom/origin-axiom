@@ -1,5 +1,7 @@
 # K023 — The Recurrence Atlas: recurrence as the fingerprint of one object, made usable
 
+> **[2026-12-26]** The numbers here are of July; the record has more than 1,800 arcs today.
+
 **Textbook layer (`knowledge/`): a self-contained explainer, firewalled, citing its provenance. Introduces no new
 *result* — it names a re-runnable **instrument** (`scripts/atlas/`) and the reading behind it.** Nothing here promotes to
 `CLAIMS.md`; the atlas is a *meta-tool about the structure of the work*, not a physics claim.

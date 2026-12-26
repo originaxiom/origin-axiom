@@ -1,5 +1,7 @@
 # S058 — the 2+3 split and the Weinberg angle: the decomposition is REAL and exactly verified, the SU(5) reading is the inversion trap
 
+> **[2026-12-26]** The last word here is not the record's. At level 5 the split 3 + 2 does give the group of the Standard Model and one generation's charges, given a counted postulate (B1951, PROVED). What stands is that the finite image is no Lie group. That road is itself at rest (`docs/THE_PATH.md`).
+
 **Origin.** Seat-1's follow-up to the refuted 4+12 lock map (S057): "the SM isn't in the
 prime SEPARATION, it's in the prime ENTANGLEMENT." New lead: the mod-5 Weil rep splits
 ℂ⁵ = ℂ² ⊕ ℂ³ = the SU(5) → SU(3)×SU(2) branching, producing the Weinberg angle

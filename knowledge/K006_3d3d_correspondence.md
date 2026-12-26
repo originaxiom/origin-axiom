@@ -1,5 +1,7 @@
 # K006 — The 3d-3d correspondence (the citable physics, and its firewall)
 
+> **[2026-12-26]** That the physics chapter is closed holds for the routes that B82 tried and for no others (`docs/RETRACTIONS.md`, 2026-09-17).
+
 > **Explainer** (`GOVERNANCE.md`). Self-contained; standard material cited to the literature, the project's own use
 > cited by `B`/`V` number (no re-proof). This is the **one** place the project touches real physics literature;
 > everything here is **citable background**, nothing promotes to `../CLAIMS.md`, and the firewall (below) is the
@@ -37,7 +39,7 @@ two lines uncrossed (`GOVERNANCE.md`):
    confirms the trace map is a *quasicrystal* trace map, not a particle spectrum.
 2. **No spacetime.** The character variety's metric is **Riemannian**, not Lorentzian (B96/B101); there is no "tower
    of spacetimes" up the ranks (S016–S018, dead). "Time" in "trace-map flow" is iteration-count of a monodromy, not
-   physical time (the two-headed-time reading is fenced, `../philosophy/P006`).
+   physical time (the two-headed-time reading is fenced, `../docs/archive/philosophy/P006`).
 3. **Ceiling stated.** The Hitchin → Langlands → `N=4` SYM / class-`S` chain is real and citable, but its **ceiling is
    `N=4` SYM / class-`S`**, *not* the Standard Model, gravity, or cosmology (`S024`, POSTULATED). Every reachable
    physics anchor is special to `n=2` / `m=1`, and the systematic physics-paths sweep is **robustly negative**; the
@@ -46,7 +48,7 @@ two lines uncrossed (`GOVERNANCE.md`):
 ## How the project uses it
 
 `K006` is why the project can honestly say its object is "a SUSY moduli space" without claiming any physics result:
-the dictionary is borrowed, the firewalled readings live in `../speculations/` (S024 Hitchin, S025/S026/S027 the
+the dictionary is borrowed, the firewalled readings live in `../docs/archive/speculations/` (S024 Hitchin, S025/S026/S027 the
 heavy forks, all DORMANT or POSTULATED), and **nothing crosses into `../CLAIMS.md`**. The standing prize is purely
 mathematical (the functorial `Sym(W) → trace-ring` construction, `K008`).
 
@@ -56,5 +58,5 @@ the `N=2*` S-duality mapping-class action, FORCED at the *symmetry* level; Alleg
 firewall confirmed — the complex volume / CS invariant is a dimensionless element of `ℂ/4π²ℤ`, carrying no physical
 scale; the ceiling here is reached, not crossed)**. External: Dimofte–Gaiotto–Gukov (3d-3d, 1108.4389 / 1112.5179);
 Gang–Kim–Lee–Park (1305.0937, higher-rank); Gaiotto (class-`S`); Garoufalidis–Thurston–Zickert (1111.2828);
-Córdova–Jafferis (1305.2891). Firewalled readings: `../speculations/S024`, `S025`–`S027`, `PHYSICS_BRIDGE_MAP.md`,
+Córdova–Jafferis (1305.2891). Firewalled readings: `../docs/archive/speculations/S024`, `S025`–`S027`, `PHYSICS_BRIDGE_MAP.md`,
 `../docs/STRATEGIC_SYNTHESIS.md` §8/§8a.

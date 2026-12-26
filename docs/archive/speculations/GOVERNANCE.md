@@ -1,5 +1,7 @@
 # `speculations/` — governance
 
+> **[2026-12-26]** **This room is closed.** It moved under `docs/archive/` in November; its last page is of 2026-10-15. Its pages are kept as written, S001 to S074 and three without a number, and nothing in them is a claim. Where they say that the physics chapter is closed, that holds for the routes that B82 tried and for no others (`docs/RETRACTIONS.md`, 2026-09-17). Today's work picks no knot and no space (register row P-893); where it stands is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.
+
 This folder is the **evolving-ideas room**: the place where the project's speculative readings of the mathematics
 are logged *richly* — including their **deaths** and their **held-pending-derivation** items. It exists so that
 bravery has a home that does not leak into the proven core. It is the disciplined door, not the suspension of

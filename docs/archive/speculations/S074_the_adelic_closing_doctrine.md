@@ -1,5 +1,7 @@
 # S074 — the adelic closing, the value verdict, and the parity law (the APEX-era doctrine, homed; 2026-08-27, B1176/R50-4)
 
+> **[2026-12-26]** The gap that this page calls the last one is closed (B1183, PROVED).
+
 *(The governed-rooms repair: speculations/ last touched 2026-08-12 and missed the APEX era — the exact
 staleness the 2026-08-05 loss-scan repaired once before. This file homes the era's doctrine at
 speculation-room grade with the firewall discipline; every claim cites its bank.)*

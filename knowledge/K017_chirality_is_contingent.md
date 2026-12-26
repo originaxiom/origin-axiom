@@ -87,6 +87,6 @@ palindromic-period arms only. (B147.)
 **Anchors:** B145 (the catalog), B146 (the calibration: invariant-trace-field correction, the dichotomy, the two-
 mechanism statement), B147 (the chiral pair `RRL/RLL` is **fully arithmetic** — arithmetic arm refuted outright),
 B144 (the redirect; mirror-closure), B131 (the κ-fork), B128/B136/`K011` (GHH), B141
-(finiteness/density), `../speculations/S032`, `../docs/STRATEGIC_SYNTHESIS.md`, `../speculations/TOMBSTONES.md` (`K-A`,
+(finiteness/density), `../docs/archive/speculations/S032`, `../docs/STRATEGIC_SYNTHESIS.md`, `../docs/archive/speculations/TOMBSTONES.md` (`K-A`,
 not revived). External: Goodman–Heard–Hodgson 2008; Bowditch–Maclachlan–Reid (arithmetic punctured-torus bundles);
 Maclachlan–Reid (arithmeticity = imaginary-quadratic invariant trace field + integral traces).

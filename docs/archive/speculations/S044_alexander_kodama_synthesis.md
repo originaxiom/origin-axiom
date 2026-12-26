@@ -1,5 +1,7 @@
 # S044 — the Alexander–Kodama synthesis (two cross-chat handoffs, firewalled)
 
+> **[2026-12-26]** The relation G·Λ = 2π is withdrawn as a statement about this object (B980, PROVED), and with it what this page calls the keepable part.
+
 **FIREWALLED SPECULATION. Tags: [MATH] verified here · [HOOK] motivated · [LEAP] unestablished. Nothing crosses to
 `CLAIMS.md`.** Records two 2026-06-28 handoffs (Chat-1 "Alexander synthesis" + Chat-2 "τ spin-structure bit")
 *honestly* — banking only what was verified, firewalling the physics framework, stating the negatives up front.

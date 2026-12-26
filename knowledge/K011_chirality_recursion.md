@@ -71,14 +71,14 @@ Controls: m004/m003 amphichiral, m015/m016/m009 chiral.
 The recursion is **MATH** — a fact about which punctured-torus bundles are amphichiral. Its physics reading is the
 B128 *sharpening*, firewalled: composition **permits** a parity break (the chiral triples are the first
 metallic-derived objects to break CS=0) but **never forces** it, and *which* arrangement is chiral is a free
-**ordering** choice — the symmetric structure cannot force its own breaking (`../philosophy/P007`, `P008`; the fifth
+**ordering** choice — the symmetric structure cannot force its own breaking (`../docs/archive/philosophy/P007`, `P008`; the fifth
 firewall direction). It does **not** license a gauge group: the companion attempt to read homology torsion as an
-`SU(n)` center is tombstoned (`K-F`, `../speculations/TOMBSTONES.md`; torsion tracks periodicity, not chirality, and
+`SU(n)` center is tombstoned (`K-F`, `../docs/archive/speculations/TOMBSTONES.md`; torsion tracks periodicity, not chirality, and
 center≠gauge — `S029`/`S030`).
 
 **Anchors:** B128/V117 (the recursion, the order parameter, the `Z₂`, the method bug, `K-F`), **B134/V123 (the PROOF
 via GHH)**, B127/`K010` (the CS=0 pure-metallic locus this sharpens), `K002`/`K004` (the metallic bundles),
-`../philosophy/P007`/`P008` (the firewall), `../speculations/S029`/`S030` (the rank-1 abelian fence / Yang–Lee fork),
+`../docs/archive/philosophy/P007`/`P008` (the firewall), `../docs/archive/speculations/S029`/`S030` (the rank-1 abelian fence / Yang–Lee fork),
 `../docs/NOVELTY_AUDIT.md` (R1). External: **Goodman–Heard–Hodgson 2008 (arXiv:0801.4815, the anti-palindromic word
 criterion)**; Kauffman–Lambropoulou (palindromic rational knots); once-punctured-torus bundles; SnapPy
 `symmetry_group().is_amphicheiral()`.

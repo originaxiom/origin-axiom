@@ -1,5 +1,7 @@
 # THE ORIGIN POSTULATE — the locked working hypothesis (and its verifier)
 
+> **[2026-12-26]** **Refuted as stated:** the page says so itself at its end. It is not the programme's north star; that is `docs/MAIN_GOAL.md`. And that the values can provably never come from the object is said too widely: a ratio without dimension is not excluded by the record (register row P-719).
+
 **Status: the program's north star. A working hypothesis held under test, firewalled. It is not
 a claim and promotes nothing to CLAIMS.md; it earns claims only through the bar below. Its job is
 to keep the goal fixed AND keep us honest — to sharpen, not to drift.**

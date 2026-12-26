@@ -1,5 +1,7 @@
 # 01 — The seed object
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 > Narrative, not claim. Cites the mathematics one-way.
 
 The question of chapter 00 was handed to the simplest object that could carry it: the free group on two

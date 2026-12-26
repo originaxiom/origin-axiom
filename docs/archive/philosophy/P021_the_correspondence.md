@@ -1,5 +1,7 @@
 # P021 — THE CORRESPONDENCE (the owner's phenomenological content: the elicitation scaffold)
 
+> **[2026-12-26]** Kept as written. Today's work picks no knot and no space (register row P-893); where it stands is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.
+
 > **Philosophy — motivation only** (GOVERNANCE). **DRAFT — a FORM, not a document**: the
 > mathematical column is banked and fixed; the PHENOMENOLOGICAL column is EMPTY BY DESIGN
 > and only the owner may fill it. Gate 5-Q governs: entries are structural correspondences,

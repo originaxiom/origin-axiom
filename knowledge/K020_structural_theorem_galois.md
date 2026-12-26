@@ -1,10 +1,12 @@
 # K020 — The structural theorem: the object forces form, not values — and it is a Galois theorem
 
+> **[2026-12-26]** "Permutes the three matter generations" does not stand: the three images are conjugate and have one character (B324), and the count of three is not forced here (B1253). The form "no invariant whatsoever" is false (B562).
+
 > **Explainer** (`GOVERNANCE.md`). Self-contained; standard material cited to the literature, the project's own use
 > cited by `B`/`V` number (no re-proof). Nothing here promotes to `../CLAIMS.md`; never a premise in a proof. The
 > textbook-layer consolidation of the **B238–B314 era** (the two-ended object, the E₆ arc, the cascade, the seam, the
 > structural theorem and its Galois mechanism) — the era `K001–K019` predate. Firewalled: the physics readings live in
-> `../speculations/`; this doc states only the mathematics and its honest tiering.
+> `../docs/archive/speculations/`; this doc states only the mathematics and its honest tiering.
 
 ## The headline
 
@@ -61,7 +63,7 @@ central charges `9/5 → 14/5 → 6` exact) — real, but generic (`E₆ ⊃ G�
 
 ## 5. The four faces of one κ (B309)
 
-`κ = tr[a,b] = u²+2`, the Fricke–Vogt non-cancellation invariant (`../philosophy/P008`), is the single object wearing
+`κ = tr[a,b] = u²+2`, the Fricke–Vogt non-cancellation invariant (`../docs/archive/philosophy/P008`), is the single object wearing
 four faces: **existence** (`κ ≠ 2`, P008), **geometry** (the seam, B286), **matter** (`arg(κ−2) = ∓π/6` = the CP phase,
 B285; the cascade), **quantum** (Face IV). `κ−2 = ω²`, `|κ−2| = 1` (the unit obstruction). At `u=0`, `κ=2` (the P008
 abelian wall); at `u=ω`, `κ = √3·e^{∓iπ/6}` (the CP phase) — one κ, both readings.
@@ -136,19 +138,19 @@ confirms it is *not* obstructed), fed by any Level-4 embedding asymmetry.
 ## 7. What is open
 
 The Galois mechanism seals the **two load-bearing invariant classes** — classical (trace ring, B130) and quantum
-(Face IV, B314). The residual is **S032-A** (`../speculations/S032`, `OPEN_LEADS` L7): the *fully general* statement
+(Face IV, B314). The residual is **S032-A** (`../docs/archive/speculations/S032`, `OPEN_LEADS` L7): the *fully general* statement
 that **no invariant whatsoever** (incl. arbitrary cohomology / torsion) is discretely-multivalued-and-unsymmetric for a
 single seed. B314 makes it newly attackable (a single mechanism is the candidate proof strategy); if proven, single-seed
 member-contingency is **irreducible** — the firewall's deepest form. Choice enters only with **heterogeneity** (two
 distinct seeds, `K014`/B131). And the figure-eight is the **most-selected member of a forced family**, not forced
-outright (`K009`: systole + the non-metric expansion threshold + arithmeticity; `../philosophy/P000`).
+outright (`K009`: systole + the non-metric expansion threshold + arithmeticity; `../docs/archive/philosophy/P000`).
 
 **Anchors:** B248/B249/B258/B261 (two-ended object), B266/B282 (the atom), B264–B270/B274/B275 (E₆ character variety),
 B285 (CP phase = Galois), B286–B294 (the seam), B305/B306/B310/B311 (the cascade), B309 (four faces of κ), B312 (Face IV
 houses the form), B313 (the Fibonacci bridge), **B314** (Galois seals Face IV); B315 (E₇/heterotic), B316 (√−7 chirality
 field), B317 (transcendental Painlevé VI), B318 (amphichirality = the Eisenstein-end firewall), **B322** (the value hunt
 / null test), B323 (the four levels), B324 (the exact ω-circulant), B325 (the ℤ/3-protection refutation); `K009`/`K013`/
-`K014` (selection, no-forced-choice, heterogeneity), `../philosophy/P008`/`P009`/`P012`/`P013`, `../speculations/S032`,
+`K014` (selection, no-forced-choice, heterogeneity), `../docs/archive/philosophy/P008`/`P009`/`P012`/`P013`, `../docs/archive/speculations/S032`,
 `../docs/OPEN_PROBLEMS.md` (the four gates). External: Slansky (1981, the E₆ chain); Cappelli–Itzykson–Zuber (1987,
 SU(2)_k modular invariants); the McKay correspondence; Niven (rational angles); Coste–Gannon (the Galois action on
 modular data).

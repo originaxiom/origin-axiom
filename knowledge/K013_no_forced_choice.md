@@ -1,5 +1,7 @@
 # K013 — No forced choice in the invariant ring: the structure is a moduli space, not a chooser
 
+> **[2026-12-26]** Two corrections. That an empty set of invariants gives a continuum is an invalid step, though the conclusion stands on its domain by another argument (B1463). And that no invariant whatsoever can choose is false in that form (B562).
+
 > **Explainer** (`GOVERNANCE.md`). Self-contained; standard material cited to the literature, the project's own use
 > cited by `B`/`V` number (no re-proof). Nothing here promotes to `../CLAIMS.md`; never a premise in a proof. The
 > bankable MATH of the no-forced-choice arc (B130/V119).
@@ -41,18 +43,18 @@ from inside. The discreteness lives entirely in the seed **label** (input), neve
 ## The reading: a moduli space does not choose
 
 The structure is a **moduli space** — continuous `κ` × discrete seed-label — and *a moduli space parametrizes, it does
-not choose*. This is the **root** of "permits but never forces" (`../philosophy/P008`, B128): internally a unit is
+not choose*. This is the **root** of "permits but never forces" (`../docs/archive/philosophy/P008`, B128): internally a unit is
 fork-free (deterministic word + continuous `κ`); the only discreteness is the external seed. Even viewing "the
 structure" as the whole metallic family, it *contains* all `m` (a parameter space), it does not *select* one.
 
 Together with `K012`/S031 (the SL(n) tower fixes only the `Sym^{n−1}` image — no new arithmetic up the ranks), this is
 the **internal** companion to that **vertical** rigidity: *single-seed self-reference is rigid in every tested
 direction — determined or continuous, never forced-discrete.* This is the seventh firewall direction
-(`../philosophy/P007`); the only "this is physics" remains the emergent `K010` naming.
+(`../docs/archive/philosophy/P007`); the only "this is physics" remains the emergent `K010` naming.
 
 ## Method (a banked tombstone and its lesson — `REPRODUCIBILITY.md` SCAN)
 
-A killed false-positive (`K-G`, `../speculations/TOMBSTONES.md`) declared a forced choice from "isolated fixed points
+A killed false-positive (`K-G`, `../docs/archive/speculations/TOMBSTONES.md`) declared a forced choice from "isolated fixed points
 with distinct κ" returned by `sp.solve`. Those were **degenerate points of the continuous fixed curve**, not
 0-dimensional components (some branches still carried a free symbol, e.g. `κ = z²−2`), and the symmetry argument was
 circular (only the κ-preserving sign subgroup). **To test discrete-vs-continuous fixed-locus value, use the
@@ -63,10 +65,10 @@ failure mode).
 ## What is open
 
 This is the trace-ring statement only. The **theorem-version** — that *no* invariant whatsoever (higher cohomology,
-torsion, quantum/CS) is discretely-multivalued-and-unsymmetric — is the open MATH target `../speculations/S032`, which
+torsion, quantum/CS) is discretely-multivalued-and-unsymmetric — is the open MATH target `../docs/archive/speculations/S032`, which
 also records the next forced-answer question: *is choice an emergent property of multiplicity (does combining two seeds
 create an internal fork neither had alone)?*
 
 **Anchors:** B130/V119 (the result, the located fork, `K-G`), B128 (`K011` chirality `Z₂` — condition (3) fails),
-B129 (`K012`/S031 — the rigidity sibling), `K010` (`κ` = the Fricke–Vogt invariant), `../philosophy/P007`/`P008`,
-`../speculations/S032` (the open program). External: Fricke trace coordinates; Markov/character-variety trace maps.
+B129 (`K012`/S031 — the rigidity sibling), `K010` (`κ` = the Fricke–Vogt invariant), `../docs/archive/philosophy/P007`/`P008`,
+`../docs/archive/speculations/S032` (the open program). External: Fricke trace coordinates; Markov/character-variety trace maps.

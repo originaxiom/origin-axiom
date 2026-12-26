@@ -98,7 +98,7 @@ to all such maps (the anchor is the SL(2) void Jacobian `{φ²,−1,φ⁻²}`: a
   middle-band doubling).
 
 The geometric/physical "two-headed time" *reading* of this reciprocity is an interpretation, firewalled in
-`../philosophy/P006` and `../speculations/S002` — it never enters here.
+`../docs/archive/philosophy/P006` and `../docs/archive/speculations/S002` — it never enters here.
 
 ## What it does *not* license
 
@@ -123,4 +123,4 @@ V104), B120 (the `(n;trace,det)` determination + m-universality, V107), **B121**
 V109), **B122** (the `W=V⊕1` symmetric-power identity, V111), **B124** (reciprocal pairs / time-reversal + the
 det=−1 chirality residue, V113). External: classical plethysm / branching of `SL(2)` representations; the
 geometric/physical readings of `W` (and the "two-headed time" reading of the reciprocity) are firewalled
-(`../speculations/S028`, `../philosophy/P006`, `../speculations/S002`).
+(`../docs/archive/speculations/S028`, `../docs/archive/philosophy/P006`, `../docs/archive/speculations/S002`).

@@ -1,5 +1,7 @@
 # 13 — The computed observer (the four-frontiers doctrine meets the campaign)
 
+> **[2026-12-26]** "What the record now PROVES", below, is wrong for six of the arcs named: B1164, B1166, B1168, B1169 and B1171 have the verdict OPEN, and B1174 is NEGATIVE: that the four twofold bits are one is refuted, and one shared leg is what stands.
+
 *Philosophy-room update at the owner's loss-scan. The 2026-07 doctrine (B713–B716) said:
 the object is timeless, vector-like, valueless, incomplete BEING; chirality, values,
 time, 4d are the observer's closings. That was philosophy. The 2026-08 campaign

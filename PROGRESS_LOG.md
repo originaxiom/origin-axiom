@@ -23203,3 +23203,9 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 **What happened.** Our own instructions were from the summer. The page on how to check us told a stranger to run a command that skips our newest checks. The page on how we review did not mention the half of it that works best: readers who know nothing, and faults hidden on purpose.
 
 **What changed.** They say what we do. One page that nobody kept any more is closed, with a sign to the one that took its place.
+
+## 2026-12-26 — The rooms we left (S311e)
+
+**What happened.** We have four rooms full of older thoughts: guesses, philosophy, a story, and a small textbook. We moved out in the summer, and nobody put a sign on the doors. Some pages still said "proved" of things that had fallen.
+
+**What changed.** Each door has a sign, and each such page says at its top what became of it. The thoughts themselves are untouched. Two of them we will even look at again.

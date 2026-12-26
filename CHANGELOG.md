@@ -1,5 +1,11 @@
 # Changelog
 
+## S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)
+
+- **Speculations, philosophy and story have a line at their heads,** and so have the pages of `knowledge/` that say what the record has since taken back: that three generations are forced (B1253), that the twofold bits are one (B1174), that a relation
+  between gravity and a level belongs to this object (B980), that six arcs prove what five leave OPEN and one denies. Thirty-three pages by their own finding, the fourteen of the story by one line. No old sentence is taken out; two are struck.
+- The 58 links of `knowledge/` that had been dead since the rooms moved lead somewhere again. B1822, B1823 and B1825 say PROVISIONAL in their verdict lines (P-852).
+
 ## S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)
 
 - **`docs/progress/REVIEW_TEMPLATE.md` did not know today's review.** It has the opened block now, the held head, the plants, whose hash stands on main a landing before the entry, the folders and the cold readers.

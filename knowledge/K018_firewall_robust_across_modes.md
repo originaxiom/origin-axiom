@@ -45,8 +45,8 @@ The mathematics sits **exactly on** real (emergent + symmetry) physics; the **cr
 *selected* universe is proven-blocked **from within**, in every mode tested. The path to physics is therefore a
 **bridge + a relocated wall**, not a crossing — the strongest honest statement the program supports. What remains
 genuinely open is *external* by the same analysis: the Higgs/Hitchin scale (NEEDS-SPECIALIST), the off-axis Cantor
-theorem (NEEDS-SPECIALIST), and one untested speculative leap — whether the accretion *growth-rate itself* could be
-the only ("Machian") scale (`../speculations/S035`).
+theorem (NEEDS-SPECIALIST), and one untested *[2026-12-26: tested since, B170, NEGATIVE]* speculative leap — whether the accretion *growth-rate itself* could be
+the only ("Machian") scale (`../docs/archive/speculations/S035`).
 
 **Anchors:** B107 (one golden scale, the headline negative), B130 (κ free / no forced choice), B148/B151 (κ
 scale-free; the scale lives in `ℏ/k` + radius), **B167** (the single-invariant lemma), **B168** (the generative

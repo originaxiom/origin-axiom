@@ -57,10 +57,10 @@ Each document gets one of four words: **current**; **mended**, and where; **owed
 
 ### speculation and philosophy
 
-- `docs/archive/speculations/`: **owed** by the builder (*reader*): nothing says that the room is closed; twelve pages want a line at their heads
-- `docs/archive/philosophy/`: **owed** by the builder: 13_the_computed_observer (53 to 58) says PROVES of five OPEN arcs and a NEGATIVE one, and THE_ORIGIN_POSTULATE's head does not say that it was refuted as stated; three pages more (*reader*)
-- `docs/archive/story/`: **owed** by the builder: to be retired; 08 has the sign half proved for all n, which B116 took back
-- `knowledge/`: **owed** by the builder (*reader*): K004's polynomial was wrong and is mended with this reading; K021 has three generations forced; thirteen pages want a line at their heads, and 58 links are dead
+- `docs/archive/speculations/`: **owed** by the builder (*reader*): nothing says that the room is closed; twelve pages want a line at their heads *[mended 2026-12-26, after the reading]*
+- `docs/archive/philosophy/`: **owed** by the builder: 13_the_computed_observer (53 to 58) says PROVES of five OPEN arcs and a NEGATIVE one, and THE_ORIGIN_POSTULATE's head does not say that it was refuted as stated; three pages more (*reader*) *[mended 2026-12-26, after the reading]*
+- `docs/archive/story/`: **owed** by the builder: to be retired; 08 has the sign half proved for all n, which B116 took back *[closed at its heads 2026-12-26, after the reading]*
+- `knowledge/`: **owed** by the builder (*reader*): K004's polynomial was wrong and is mended with this reading; K021 has three generations forced; thirteen pages want a line at their heads, and 58 links are dead *[mended 2026-12-26, after the reading]*
 
 ### interpretation and easy reading
 

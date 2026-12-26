@@ -1,5 +1,7 @@
 # S032 — The no-forced-choice forward program: the theorem-version + the two-seed internal-fork question
 
+> **[2026-12-26]** Target A is false as it is put here, "no invariant whatsoever": `TOMBSTONES.md` has the case (B562, 2026-07-13). Open is only the sharper form, on classes that depend on the representation.
+
 **Status: `Target B ANSWERED (B131) · Target A OPEN` — tier: MATH (genuine mathematics targets, EXPLICITLY NOT a
 physics bridge).** Recorded as the forward program of B130, not a physics reading. Nothing promotes to
 `../CLAIMS.md`; P1–P16 untouched. *(Filed in `speculations/` alongside `S031` as a MATH-only entry — it carries no

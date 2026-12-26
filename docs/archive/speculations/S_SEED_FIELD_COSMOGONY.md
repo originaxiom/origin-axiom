@@ -1,5 +1,7 @@
 # S — the seed–field cosmogony (the owner's pre-aAbB intuition, mapped to the record)
 
+> **[2026-12-26]** The sentence that the golden is the only grammar with a door is corrected: the door set is {1, 4} (B1859, PROVED).
+
 **Firewalled speculation (2026-08-12). Nothing here is a claim; the [MATH] tags cite
 banked arcs; the [LEAP] tags are the frame. Promotion happens only through sealed cells.**
 

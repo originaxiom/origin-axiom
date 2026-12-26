@@ -74,7 +74,7 @@ the firewall (B151/`K006`) stands. (Review-session observation; the `p = 1/2` an
 
 The character variety is a *moduli space of flat connections on a surface*, and the trace map is the *mapping-class
 group acting on it*. That is the whole arena. It is **not** spacetime, and "time" in "trace-map flow" means
-iteration-count of a monodromy (the firewall, `K006`; the two-headed-time reading is fenced in `../philosophy/P006`).
+iteration-count of a monodromy (the firewall, `K006`; the two-headed-time reading is fenced in `../docs/archive/philosophy/P006`).
 
 **Anchors:** B67, B71 (the variety as a fixed-point set), B103 (the tower as a class function of the abelianization),
 B109 (the trace map at the void). External: Fricke–Klein; Vogt 1889; Goldman, *Trace coordinates on Fricke spaces*

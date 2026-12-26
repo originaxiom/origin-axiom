@@ -1,5 +1,7 @@
 # 10 — Chirality, and completeness
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 > Narrative, not claim. Cites the mathematics one-way.
 
 After the object crystallized as a representation (chapter 09), two questions that had been circling for a long time

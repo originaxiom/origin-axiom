@@ -1,5 +1,7 @@
 # `knowledge/` — governance
 
+> **[2026-12-26]** The folder goes to K027, with two pages without a number. **These pages explain one knot, the figure-eight, as the record had it from June to August 2026.** Today's work picks no knot and no space (register row P-893); where it stands is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.
+
 This folder holds **self-contained explainers** — `K001…K009` — each a standalone introduction to one piece of
 background the project rests on, written so a reader can understand the concept *without* first reading the
 `frontier/` probes. It is the "textbook layer."
@@ -22,5 +24,5 @@ background the project rests on, written so a reader can understand the concept 
   own results (cited to `B`/`V` numbers, not re-proved).
 - **No claims, no duplicated proofs.** Explain; point to `frontier/` and `papers/` for the actual computations.
 
-See `INDEX.md` for the written `K001–K010` and their anchors. Companion rooms: `../story/` (the narrative),
-`../philosophy/` (the motivation), `../speculations/` (the evolving ideas), `../ARCHITECTURE.md` (the map).
+See `INDEX.md` for the written `K001–K010` and their anchors. Companion rooms: `../docs/archive/story/` (the narrative),
+`../docs/archive/philosophy/` (the motivation), `../docs/archive/speculations/` (the evolving ideas), `../ARCHITECTURE.md` (the map).

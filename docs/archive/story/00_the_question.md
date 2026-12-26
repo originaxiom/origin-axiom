@@ -1,5 +1,7 @@
 # 00 — The question
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 > Narrative, not claim (`GOVERNANCE.md`). Cites the mathematics one-way; never duplicates it.
 
 The project begins not with a theorem but with a question, and an honest refusal to mis-ask it. Not *"why is

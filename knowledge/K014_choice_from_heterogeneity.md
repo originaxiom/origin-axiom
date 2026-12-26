@@ -9,7 +9,7 @@
 `K013` (B130) showed a single metallic seed is **internally fork-free**: the Fricke–Vogt invariant `κ` is *free*
 (continuous) on the fixed locus, the substitution word is the unique deterministic fixed point, and the only discrete
 fork is the **external** seed label `m` — the structure is a moduli space, it parametrizes but does not choose. The
-sharp follow-up (`../speculations/S032` Target B; the precise form of "minimal multiplicity to become more"): **does
+sharp follow-up (`../docs/archive/speculations/S032` Target B; the precise form of "minimal multiplicity to become more"): **does
 combining two distinct seeds create an *internal* discrete fork neither had alone?**
 
 ## The answer: yes — and it is heterogeneity, not multiplicity
@@ -41,14 +41,14 @@ configuration) recurs, the other values being genuine new gluings.
 creates **discreteness** — a choice born from heterogeneity. The two together: a single self-referential unit is rigid
 (no internal fork), and **choice enters only with the interaction of *different* units**. This is emergent
 aperiodic-order / 3-manifold mathematics (character varieties of torus/graph-manifold gluings) — **not** the Standard
-Model's vacuum selection; the firewall (`../philosophy/P007`) is unchanged, and the only "this is physics" remains the
+Model's vacuum selection; the firewall (`../docs/archive/philosophy/P007`) is unchanged, and the only "this is physics" remains the
 emergent `K010` naming.
 
 ## Scope
 
 The (1,2) result is exact and doubly-validated (B67, B69/V33, plus an in-sandbox matrix re-derivation); the
 distinct-curves → 0-dimensional-intersection step is a Bézout fact. Pairs (1,3),(2,3) are numerical (m=3's curve is
-irrational). The full theorem-version (`S032` Target A) remains open.
+irrational). The full theorem-version (`S032` Target A) remains open. *[2026-12-26: false in the form "no invariant whatsoever" (B562); open in the sharper form only]*
 
 > **Prior art + qualification (B134/V123 novelty audit).** This phenomenon is **known**: **Kitano–Nozaki 2020**
 > (arXiv:1904.02559) prove finiteness of a splice's torsion image exactly via the two pieces' A-polynomial curves
@@ -63,7 +63,7 @@ irrational). The full theorem-version (`S032` Target A) remains open.
 
 **Anchors:** B131/V120 (the result), B130/`K013` (single-seed fork-freeness — the question this answers), B67/`K004`
 (the m=1 A-polynomial), B69 (the metallic A-poly family / V33), B128/`K011` (why word-concatenation was the wrong
-construction — chirality symmetrizes away), `../speculations/S032` (the program), `K010` (`κ` = the Fricke–Vogt
+construction — chirality symmetrizes away), `../docs/archive/speculations/S032` (the program), `K010` (`κ` = the Fricke–Vogt
 invariant), **B134/`../docs/NOVELTY_AUDIT.md` (the Kitano–Nozaki prior art + the gluing-map qualification)**. External:
 A-polynomials of once-punctured-torus bundles; **Kitano–Nozaki 2020 (arXiv:1904.02559)**; character varieties of torus
 gluings (Culler–Shalen).

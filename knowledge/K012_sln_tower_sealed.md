@@ -34,7 +34,7 @@ converged off-sublocus fixed points has **maximum distance-to-ℚ(√−3) of 1.
 numerical precision, with a clean gap to the `>1e-3` a genuine algebraic escape would require. The search lands
 overwhelmingly on the reducible sublocus + degenerate trivial/central reps; the only genuine irreducible content is the
 `Sym²` image. **The tower is sealed in ℚ(√−3).** (Strong computational result, m=1; not a theorem — the analytic
-capstone is `../speculations/S031`.)
+capstone is `../docs/archive/speculations/S031`.)
 
 ## Calibration (B141/V130 — `φ` vs `φ²`: the "Sym² image" above is the *dense* object)
 
@@ -46,14 +46,14 @@ every n (S031b). The **`φ`-fixed** points themselves — the discrete fixed loc
 point `(0,0,0)` is the **quaternion group Q₈** (finite, max irrep dim 2), so its `Sym^{n−1}` is reducible for all n≥3
 (S031a). **Finite image → reducible tower; dense image → irreducible tower.** B129's **0-escape result stands** (the
 φ-fixed traces are rational ⊂ ℚ(√−3)); this is an object-identity calibration, not a correction to the result. See
-`../speculations/S031` (the split) and `../frontier/B141_s031_split/`.
+`../docs/archive/speculations/S031` (the split) and `../frontier/B141_s031_split/`.
 
 ## The reading: the tower adds matrix size, not information
 
 The SL(n) tower is the **single SL(2) Fibonacci datum** (field ℚ(√−3), one coupling) in successively larger irreps
 `Sym^{n−1}`. It never learns a second arithmetic language — consistent with `K010`'s multichannel picture: `n`
 channels, **one** coupling, no non-abelian gauge factor. This is the firewall confirmed **from inside the tower** (the
-sixth direction; `../philosophy/P007`).
+sixth direction; `../docs/archive/philosophy/P007`).
 
 ## The firewall statement, corrected
 
@@ -74,5 +74,5 @@ robust test is a **polished distance** (re-solve, then measure deviation, thresh
 
 **Anchors:** B129/V118 (the result, the covers correction, the method bugs), B128 (`K-F`/`S029`, the fork this
 answers), `K010` (the horseshoe/multichannel naming), `K011`, `K001`/`K005` (Lawton trace coordinates / the principal
-SL(2)), `../speculations/S029` (the fence, strengthened), `S031` (the capstone), `../philosophy/P007` (the firewall,
+SL(2)), `../docs/archive/speculations/S029` (the fence, strengthened), `S031` (the capstone), `../docs/archive/philosophy/P007` (the firewall,
 sixth direction). External: Lawton (SL(3) trace coordinates, 2007); Damanik–Gorodetski (the horseshoe).

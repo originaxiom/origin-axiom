@@ -1,5 +1,7 @@
 # The underlying principle: the object is the golden cat map, written in seven languages
 
+> **[2026-12-26]** "This object and no other" is true among knots only: the sister m003 is the bundle with the opposite sign, with the same two fields and the same volume. Today's work picks no knot and no space (register row P-893); where it stands is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.
+
 *A synthesis (2026-07-04), after the Destination Atlas + Gate B. Pure mathematics; the
 firewall is not even needed here — there is no physics claim, only an understanding of what
 the object IS. Every statement below is banked exact or a cited classical fact.*

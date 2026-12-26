@@ -42,8 +42,8 @@ which `m=1` is extremal within the family.
    select `m=1`; **arithmeticity** (a number field) is a **two-element selector** picking `{m=1 golden ℚ(√−3),
    m=2 silver ℚ(i)}` — the two arithmetic members **of the `R^m L^m` family** (B125, correcting B123; the *global*
    count is three commensurability classes, Bowditch–Maclachlan–Reid 1995). The motivation for aiming
-   the theorem at the *family* rather than the seed is in `../philosophy/METALLIC_FOUNDATIONS.md` and
-   `../philosophy/P000`.
+   the theorem at the *family* rather than the seed is in `../docs/archive/philosophy/METALLIC_FOUNDATIONS.md` and
+   `../docs/archive/philosophy/P000`.
 
 ## How the project uses it
 
@@ -63,7 +63,7 @@ Which members *share* a field is itself arithmetic: `squarefree(m²+4)` collides
 `ℚ(√5)` seeds are exactly the odd-index Lucas numbers `{1, 4, 11, 29, …}` (`S023`, a review-session observation
 verified in-session; the open structure of the collisions is logged as `../docs/OPEN_LEADS.md` L16).
 
-**Anchors:** B92/V76 (systole), B93/B94 (det=−1 parity), B103 (the catalog as a class function); `../philosophy/
-METALLIC_FOUNDATIONS.md`, `../philosophy/P000`, `K009` (the `m=1` selections). External: continued fractions
+**Anchors:** B92/V76 (systole), B93/B94 (det=−1 parity), B103 (the catalog as a class function); `../docs/archive/philosophy/
+METALLIC_FOUNDATIONS.md`, `../docs/archive/philosophy/P000`, `K009` (the `m=1` selections). External: continued fractions
 and the Hurwitz theorem (Hardy–Wright); the metallic means (de Spinadel); `M_m` as a once-punctured-torus mapping
 class (`K004`).

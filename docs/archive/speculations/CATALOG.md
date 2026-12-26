@@ -1,5 +1,7 @@
 # Speculation catalog — `S001…S048`
 
+> **[2026-12-26]** The list ends at S048 and has gaps; the room goes to S074. That no invariant whatsoever can choose (S032's line) is false in that form (B562); only the sharper one, on classes that depend on the representation, is open.
+
 > *Index note (2026-07-01, updated 2026-07-05): the rows below index `S001–S035` plus `S042–S044` and the
 > renumbered `S050–S052` (the three files that had collided on `S042/S043/S044` — the PMNS numerology verdict,
 > the energy-package verdicts, and the B414 structure-reframe — reassigned in the 2026-07-05 audit; their

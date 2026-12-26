@@ -7,7 +7,7 @@
 > eigenvalue arithmetic: achiral → ℚ(√−3), chiral → ℚ(ζ₁₂)"). **That headline is withdrawn** — it was a sampling
 > artifact (chirality was confounded with the word's spin-content mod 4). The eigenvalue *orders* are correct; their
 > *attribution to chirality* was wrong. The corrected statement is below; the dead claim is tombstoned `K-H`
-> (`../speculations/TOMBSTONES.md`), and the guard is `MB6` (`../REPRODUCIBILITY.md`: reproduction ≠ interpretation —
+> (`../docs/archive/speculations/TOMBSTONES.md`), and the guard is `MB6` (`../REPRODUCIBILITY.md`: reproduction ≠ interpretation —
 > run the control). The filename is kept (historical) to avoid dangling cross-references.
 
 ## The setting
@@ -68,5 +68,5 @@ spin-content-mod-4 → ℚ(i) statement is a corollary-level refinement of these
 **Anchors:** B132/V121 (the eigenvalue layer + the validated convention), **B133/V122 (the correction + the control)**,
 **B134/`../docs/NOVELTY_AUDIT.md` (the R3 prior art)**, `K011`/B128 (the chirality recursion — classical, *separate*
 from the quantum field content), `K014`/B131 (the two-seed fork), `K010`/`S030` (Lee–Yang), `K016`,
-`../speculations/TOMBSTONES.md` (`K-H`), `../REPRODUCIBILITY.md` (`MB6`). External: SU(2)_k modular tensor category;
+`../docs/archive/speculations/TOMBSTONES.md` (`K-H`), `../REPRODUCIBILITY.md` (`MB6`). External: SU(2)_k modular tensor category;
 **Jeffrey 1992; Dong–Lin–Ng 2015; Lawrence–Zagier 1999**; Reshetikhin–Turaev; Lee–Yang / M(2,5).

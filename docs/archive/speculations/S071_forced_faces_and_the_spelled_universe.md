@@ -1,5 +1,7 @@
 # S071 — THE FORCED FACES AND THE SPELLED UNIVERSE (firewalled speculation)
 
+> **[2026-12-26]** What it takes from S068, that the twofold bits are one, is refuted (B1174, NEGATIVE).
+
 *Firewalled per ARCHITECTURE.md. Motivates the math; NOTHING here flows to CLAIMS. Tags:
 [MATH] = computed/banked; [LEAP] = speculative extrapolation; [HOOK] = a testable bridge.
 Owner's 2026-07-20 three-question vision + the two-seat verified answers (B730). The honest

@@ -1,5 +1,7 @@
 # P020 — The spectral anatomy, written as a theorem chain (extending P019 to the reflexive layer)
 
+> **[2026-12-26]** What this page lists as forks still to be run has run, as B759 to B762.
+
 > **Philosophy — motivation only** (`GOVERNANCE.md`). Not a claim; never a premise of a proof;
 > nothing promotes to `../CLAIMS.md`. Cites the mathematics one-way. **ADOPTED 2026-07-22** — owner
 > approved via the cc gate ("verify and approve"), with six gate red-lines applied and logged

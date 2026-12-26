@@ -1,4 +1,7 @@
 # K025 — The one root, the held-open slot, and the two ingredients already present
+
+> **[2026-12-26]** The arrow of time is not found where this page has it (B1083; B1347, NEGATIVE). Its place on the record is the walk's escape (B1662).
+
 ### A whole-repo synthesis (2026-07-11), from a three-read meta-analysis of the theorem backbone, the delta/atlas, and the arithmetic backbone. Firewalled; carries its own absorbing-loop caveat.
 
 **Provenance.** Three parallel deep reads of the banked corpus (theorem/Galois layer; recurrence-atlas/

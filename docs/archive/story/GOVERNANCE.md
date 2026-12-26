@@ -1,5 +1,7 @@
 # `story/` — governance
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 This folder holds the **honest narrative** — how the project actually unfolded, told as a readable arc rather
 than a proof. It is the room a newcomer reads first to understand *what happened and why*, before opening the
 `frontier/` probes or the `V`-ledger.

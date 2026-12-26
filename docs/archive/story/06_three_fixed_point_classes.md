@@ -1,5 +1,7 @@
 # 06 — The three fixed-point classes
 
+> **[2026-12-26]** **This room is closed.** The story ends in June 2026 and is kept as written. Today: `README.md`, `docs/THE_ARGUMENT.md`; the history up to October is in `docs/THE_PROGRAMME_SO_FAR.md`.
+
 > Narrative, not claim. Cites the mathematics one-way.
 
 The trace map has three kinds of fixed point, and the program eventually computed all three — the third had never
