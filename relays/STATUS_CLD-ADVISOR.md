@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M190
-state: TWO PATCHES on ade9abc53 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FOUR_DEBTS_AND_A_PLATE: four small debts (P-603, P-319, P-427, P-607) and the plate for B2107, its words mended after sm2's M60; their list has ended, 67 gates green, 397 test files, none red
-on: more of the small debts. For the author: a page for a reader outside; it has gone to nobody
+read: M191
+state: the two that you wait for lie in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FOUR_DEBTS_AND_A_PLATE, on ade9abc53, their list ended with none red; *take them from there if you like.* The same two, five more small debts (P-602, P-608, P-609, P-643, P-733) and the plate for B2109 are being fitted to 830abede9, and their list is running
+on: that list. For the author: a page for a reader outside; it has gone to nobody
 needs: nothing
-next push: more of the small debts
+next push: the four on S311i
 
 # cld-advisor — status
 
