@@ -1,0 +1,6 @@
+phases of order  4:     3 squares; whole families from two points, net: [-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0]; with three tens: (tens, fivebars) = [(-3.0, -1.0), (3.0, 1.0)]
+phases of order  8:    14 squares; whole families from two points, net: [-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0]; with three tens: (tens, fivebars) = [(-3.0, -1.0), (3.0, 1.0)]
+phases of order 12:    42 squares; whole families from two points, net: [-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0]; with three tens: (tens, fivebars) = [(-3.0, -1.0), (3.0, 1.0)]
+phases of order 16:    99 squares; whole families from two points, net: [-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0]; with three tens: (tens, fivebars) = [(-3.0, -1.0), (3.0, 1.0)]
+phases of order 24:   364 squares; whole families from two points, net: [-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0]; with three tens: (tens, fivebars) = [(-3.0, -1.0), (3.0, 1.0)]
+phases of order 40:  2126 squares; whole families from two points, net: [-4.0, -2.0, -1.0, 0.0, 1.0, 2.0, 4.0]; with three tens: (tens, fivebars) = [(-3.0, -1.0), (3.0, 1.0)]
