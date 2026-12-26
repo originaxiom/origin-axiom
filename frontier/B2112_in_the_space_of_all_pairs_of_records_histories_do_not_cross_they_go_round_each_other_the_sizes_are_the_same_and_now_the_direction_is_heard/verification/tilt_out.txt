@@ -1,0 +1,6 @@
+runs of up to  6, on llr lllr lllrr llrlr llllr: -1.487 -1.364 -1.378 -1.551 -1.177
+runs of up to  7, on llr lllr lllrr llrlr llllr: -1.726 -1.630 -1.618 -1.776 -1.428
+runs of up to  8, on llr lllr lllrr llrlr llllr: -1.935 -1.775 -1.857 -1.948 -1.653
+runs of up to  9, on llr lllr lllrr llrlr llllr: -2.091 -1.963 -2.008 -2.128 -1.857
+runs of up to 10, on llr lllr lllrr llrlr llllr: -2.252 -2.129 -2.158 -2.280 -1.990
+runs of up to 11, on llr lllr lllrr llrlr llllr: -2.400 -2.281 -2.307 -2.427 -2.147

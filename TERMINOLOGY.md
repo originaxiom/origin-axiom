@@ -175,6 +175,9 @@ No invariant may be transferred between these without an explicit map.
   compare STRUCTURE, never value; the rung hierarchy (1 field · 2 torsor/seam
   · 3 relation are the object speaking; 4 single-ratio needs a forcing
   mechanism, dead for values by B685; 5 fit = meaningless).
+  *[2026-12-26, P-827: a rule of method of 2026-07, kept as it was written. On 2026-10-08 the author opened the comparison with
+  values again (`docs/KIND_TABLE.md`, "The reopening"): it goes through the kind table and `docs/THE_BAR.md`, under a
+  seal made before any data is read, and a last comparison needs the author's word. So "never value" is no longer the rule.]*
 - **the structural comparator**: the rung-1 test — is a measured, convention-
   reduced ratio ALGEBRAIC of low degree over a predicted object field ℚ(√p*)
   (membership, base-rate-immune), surviving MORE digits than found it — vs

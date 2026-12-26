@@ -19,6 +19,8 @@
 | **3. slides** | it changes with the scale at which one looks | look closer | the strengths of the three forces. *How fast they slide is a count* | *how many kinds there are;* and where it comes to rest it is of the second kind |
 | **4. stands, at any value** | it stays where it is, and would stay as well anywhere else | nothing pushes it, and nothing holds it | the ratio of two quarks' masses of one charge; the angles by which the families mix | **nobody knows** |
 
+*[Review 102: the four are kinds of size that a thing can keep. What comes back as more than there was does not stay at all (B2109, section 5; B2111); it is no kind to have.]*
+
 ## Where the nineteen stand
 
 *By kind and without a number.* Three slide, the strengths. **Thirteen stand:** nine masses, by their ratios, and the four numbers of the mixing. The angle of the strong force stands as well. Two belong to the one thing that gives mass. *None is known to be locked, and none to have found itself.*
@@ -29,7 +31,7 @@
 
 - *What stands on a closed history is counted* (B2064, B2090): the first kind, and only that.
 - *The three lengths of three ticks* stand at any value (B2080): the fourth kind. A curved closed history has no free length at all; its volume and its lengths are the only ones that agree with themselves (Mostow; from memory): **the second kind.** *But there are endlessly many of them, and which one it is, is a choice.*
-- *The sizes of all histories together* (B2107): the second kind, and there nothing is chosen.
+- *The sizes of all histories together* (B2107): the second kind, since the surface of all shapes cannot be bent. No history is chosen there; the rule is.
 - *What gives mass on a curved history* (the SM seat, row 2364): six numbers of the law for nine things. The six are of the fourth kind, and the relations between the nine of the second.
 
 ## What main hears in it

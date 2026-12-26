@@ -30,13 +30,13 @@ A closed surface, curved by -1 everywhere. Every ring c gets as its size how oft
 | the curving is off by | 3.3262 | - 1.5162 | - 0.2891 | **0** | **0** | **0** |
 | *and yet the sizes there are off by* | 0.3878 | - 0.0131 | - 0.0478 | *- 0.0320* | *- 0.0142* | *- 0.0019* |
 
-A way that never comes near the push has another size, since those who meet it have gone through it; counted by who meets whom and added to the push the sizes come out the same to five digits.
+A way that never comes near the push has another size, since those who meet it have gone through it; counted by who meets whom and added to the push the sizes come out the same to within two in a hundred thousand.
 
 > **The rule speaks of whole ways, and of all the others, and of no place. The sizes that come of it change everywhere. And how the surface is curved changes just where the push has a source, and nowhere else.**
 
 *Two things that undo each other:* what the crowd gives back spreads over the whole surface, and how lengths make a curving takes just that away again. *(They share a factor, Laplace - 2, and must: both are blind to a change of the surface's shape.)*
 
-**A lump.** Let P be the potential of a lump at one place, - Laplace(P) = M there and nothing elsewhere, less the mean. Then the surface has the tip of a cone at the lump, with an angle of e M missing, and is curved evenly everywhere else (agy-exp: at the distance R a circle round it has the length (2 pi - e M) sinh R).
+**A lump.** Let P be the potential of a lump at one place, - Laplace(P) = M there and nothing elsewhere, less the mean. Then the surface has the tip of a cone at the lump, with an angle of e M missing, and is curved evenly everywhere else (agy-exp: at the distance R a circle round it has the length (2 pi - e M) sinh R, in the plane that is curved by minus one everywhere else; on a closed surface the mean comes off beside it).
 
 **How much of a push goes through:** L/(L + 2) of a wave with the eigenvalue L. What changes fast from place to place goes through nearly whole; what changes slowly is held back, down to one ninth of the slowest that goes into the hole of the surface of all shapes. *The crowd shields.*
 

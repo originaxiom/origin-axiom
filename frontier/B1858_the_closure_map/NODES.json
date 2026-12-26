@@ -1572,7 +1572,7 @@
   "note": "P-604 (closed at S306n): the kernel is cyclic of order 6k. P-581: the comparison class of this grade is owed.",
   "rows_live": {
    "P-604": "DONE",
-   "P-581": "QUEUED"
+   "P-581": "DONE"
   },
   "weave_or_thread": "thread"
  },
@@ -2311,7 +2311,7 @@
   "arcs": [],
   "note": "",
   "rows_live": {
-   "P-579": "QUEUED"
+   "P-579": "DONE"
   },
   "weave_or_thread": "record"
  },
@@ -2395,7 +2395,7 @@
    "P-355": "DECLINED",
    "P-384": "DONE",
    "P-586": "DECLINED",
-   "P-596": "QUEUED"
+   "P-596": "DONE"
   },
   "weave_or_thread": "thread"
  },
@@ -4781,7 +4781,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 15,
+  "rank": 12,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-135": "QUEUED"
@@ -4805,7 +4805,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 14,
+  "rank": 11,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-156": "QUEUED"
@@ -4829,7 +4829,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 10,
+  "rank": 9,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-318": "QUEUED"
@@ -4853,7 +4853,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 13,
+  "rank": 10,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-320": "QUEUED"
@@ -4877,7 +4877,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 16,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-334": "QUEUED"
@@ -4901,7 +4901,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 16,
+  "rank": 13,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-430": "QUEUED"
@@ -4925,7 +4925,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 14,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-492": "QUEUED"
@@ -4949,7 +4949,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 7,
+  "rank": 6,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-516": "QUEUED"
@@ -4973,7 +4973,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 6,
+  "rank": 5,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-524": "QUEUED"
@@ -4997,58 +4997,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 18,
+  "rank": 15,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-571": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:579",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "Front-document headline '0 of 19' in logs and the scoreboard, and WHAT_WOULD_COUNT's tiers.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-579 — "
-   ]
-  ],
-  "rows": [
-   "P-579"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 11,
-  "debt_class": "a false or stale statement in a foundation or front document",
-  "rows_live": {
-   "P-579": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:581",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "The structural package grades (B862, B727 line) in GENESIS-level claims.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-581 — "
-   ]
-  ],
-  "rows": [
-   "P-581"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 12,
-  "debt_class": "a false or stale statement in a foundation or front document",
-  "rows_live": {
-   "P-581": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5069,34 +5021,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 8,
+  "rank": 7,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-589": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:596",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "P-355's list and P-568's relation count (f(d) = 2) rest on the web seat's runs; B1809's owed count.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-596 — "
-   ]
-  ],
-  "rows": [
-   "P-596"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 5,
-  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
-  "rows_live": {
-   "P-596": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5117,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 9,
+  "rank": 8,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-618": "QUEUED"
@@ -5141,34 +5069,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 20,
+  "rank": 17,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-653": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:687",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "B1839's census rests on the Higgs-twist class cache (checked numerically by its C1, unproved) and has no independent third opinion.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-687 — "
-   ]
-  ],
-  "rows": [
-   "P-687"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 21,
-  "debt_class": "added at S305 (the closure prepared)",
-  "rows_live": {
-   "P-687": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5189,7 +5093,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 22,
+  "rank": 18,
   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
   "rows_live": {
    "P-757": "QUEUED"
@@ -5213,7 +5117,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 23,
+  "rank": 19,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-772": "QUEUED"
@@ -5237,7 +5141,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 24,
+  "rank": 20,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
@@ -5261,7 +5165,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 25,
+  "rank": 21,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-777": "QUEUED"
@@ -5285,7 +5189,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 26,
+  "rank": 22,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-804": "QUEUED"
@@ -5309,7 +5213,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 27,
+  "rank": 23,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-806": "QUEUED"
@@ -5333,7 +5237,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 28,
+  "rank": 24,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-808": "QUEUED"
@@ -5357,7 +5261,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 29,
+  "rank": 25,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-810": "QUEUED"
@@ -5381,7 +5285,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 30,
+  "rank": 26,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-811": "QUEUED"
@@ -5405,7 +5309,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 31,
+  "rank": 27,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5429,7 +5333,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 32,
+  "rank": 28,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5453,7 +5357,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 33,
+  "rank": 29,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
@@ -5477,34 +5381,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 34,
+  "rank": 30,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-821": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:827",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and never value: each is owed a reading against the closure programme and the bar.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-827 — "
-   ]
-  ],
-  "rows": [
-   "P-827"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 35,
-  "debt_class": "added on 2026-11-12 with the owner's word of that day (P-825)",
-  "rows_live": {
-   "P-827": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5621,7 +5501,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 36,
+  "rank": 31,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

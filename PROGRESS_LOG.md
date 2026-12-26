@@ -23413,3 +23413,21 @@ How fast it grows, how often it is met, how long it lasts. *Three times the same
 One would like to believe that. So it has gone to the one who believes nothing.
 
 0 of 19.
+
+## 2026-12-26 — What it costs, and what it is not (S311o)
+
+There are two lines in the argument that nobody can defend. Some letters carry a sign; two of them do. We know why we wrote it. It gives the forces that there are.
+
+So we asked what it costs. Whatever goes round a history pays or saves, and how much hangs on who carries the sign. One can add that up. We wrote down what we expected and locked it away, and another seat, which knew nothing of it, did the same with its own ways round and its own sums.
+
+Never three and two. On thirteen histories, not once.
+
+It is almost funny how simple it is. Give the sign to two letters, and all of matter falls silent on those ways. Give it to four, and it falls just as silent. But with four you keep more of the force. Nobody who counts would take two.
+
+*That does not take the line away.* It only takes away the hope that it comes by itself.
+
+And then the page about time. It is a lovely page, and we had begun to say its last sentence to one another. The one who believes nothing sent it back within the hour. *The mathematics is right,* it says. *And it would be right for any rule that treats all runs alike. Your crowd has nothing to do with it. Nothing in it goes on. Do not call it time.*
+
+So we do not. What is left is smaller and stands by itself: ask a crowd with the sizes that things have inside a history, and it knows two patterns, what the history makes and what it unmakes, and nothing else at all.
+
+0 of 19.

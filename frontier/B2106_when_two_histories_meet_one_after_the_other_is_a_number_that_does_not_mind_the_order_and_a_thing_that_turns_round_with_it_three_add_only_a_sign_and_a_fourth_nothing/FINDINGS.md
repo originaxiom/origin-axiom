@@ -32,7 +32,7 @@ A history that stretches has a line in the plane of all shapes, along which it m
 
 **Theorem 2.** *If n n is less than D(A) D(B), the two lines cross at one place, at an angle whose cosine is n over the root of D(A) D(B); and this place is the one place that C leaves where it is. If n n is more, they do not cross. Then C has a line of its own, the one that meets both at right angles; and if D(C) is no square it is the line of a third history.*
 
-*Proof.* C has nothing in common with A nor with B (the number of A C is nought, for A C = - C A), so its line, or its place, is at right angles to both, or on both. By theorem 1 its own number is n n - D(A) D(B). Below nought it turns the plane about one place, above it has a line. That a line of whole numbers whose own number is no square closes on itself is known. QED (`verification/one_two_three.py`: 849 of 849 pairs that cross do it where C stays; six thirds, written out as rings, each at a right angle with both.)
+*Proof.* C has nothing in common with A nor with B (the number of A C is nought, for A C = - C A), so its line, or its place, is at right angles to both, or on both. By theorem 1 its own number is n n - D(A) D(B). Below nought it turns the plane about one place, above it has a line. That a line of whole numbers whose own number is no square closes on itself is known. QED (`verification/one_two_three.py`: 849 of 849 pairs that cross do it where C stays; six thirds, written out as rings, five of them different, each at a right angle with both somewhere.)
 
 So where they meet there are two shares, *what does not mind the order, and what does,* n n and - C C over D(A) D(B), and **they add up to one.**
 
@@ -77,7 +77,7 @@ The web seat had come to it from the other side on the same morning (A174, row 2
 
 1. All of it is known.
 2. *There are endlessly many pairs, and somebody will have to say why these two* (A173). Nothing here says it. The sign for three is there for every three.
-3. **That two histories act on the same two counts is put in:** somebody has to say how the records of the one are the records of the other. Two rings have as many ways to meet as they have places, and so many angles.
+3. **That two histories act on the same two counts is put in:** somebody has to say how the records of the one are the records of the other. Two rings mostly meet at more than one place and at more than one angle; l r and l l r r meet at eight.
 4. That three stops there is a matter of two records. With three records it would be another number.
 5. *Three* is the number that this record would like to see, and it saw it.
 

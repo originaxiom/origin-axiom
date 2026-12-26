@@ -1,6 +1,6 @@
 # B2105 — Three kinds: when is how much no longer free?
 
-**Verdict: PROVED** for theorems 1 and 2, which are known (Mirsky and Newman, about 1950; Fraenkel's conjecture of 1973, proved for three kinds and up to seven) and are made again here on all rings of up to fifteen places; **computed** for section 4. *What is this record's is only where it is put.* Data-free, and **no amount here is laid beside a measured one.**
+**Verdict: PROVED** for theorems 1 and 2, which are known (Mirsky and Newman, about 1950; Fraenkel's conjecture of 1973, proved for three kinds and up to seven) and are made again here, the second on all rings of up to fifteen places, the first by a search over steady beats of up to forty; **computed** for section 4. *What is this record's is only where it is put.* Data-free, and **no amount here is laid beside a measured one.**
 
 ![For whole patches of pulls the amounts of three kinds do not change: a map with 2 : 1 : 1, 3 : 2 : 1, 4 : 2 : 1 and 1 : 1 : 1](figures/where-sizes-lock.svg)
 
@@ -51,7 +51,7 @@ Now let the amounts be free, and let each kind have a pull of its own that wants
 | 1/d^4 | **76 %** | 10 % | 4 % | below 1 % |
 | e^-d | **39 %** | 11 % | 10 % | 7 % |
 
-*(The part of all pulls for which three kinds stand.)* **In the patch of 2 : 1 : 1 two kinds are wanted unequally and come out exactly equal.** The rule decides how large a patch is, and not which amounts it has. *If they come one after the other, and each new place takes the kind that is pushed least, it is the same: 2 : 1 : 1 has the largest patch.* (One rule, `verification/one_after_the_other.py`.)
+*(The part of all pulls for which three kinds stand.)* **In the patch of 2 : 1 : 1 two kinds are wanted unequally and come out exactly equal.** The rule decides how large a patch is, and for the smallest whether there is one: 7 : 2 : 2 has a patch by two of the three rules and none by the third. *If they come one after the other, and each new place takes the kind that is pushed least, it is the same: 2 : 1 : 1 has the largest patch.* (One rule, `verification/one_after_the_other.py`.)
 
 ## 5. What main hears in it
 

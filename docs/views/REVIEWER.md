@@ -19,11 +19,11 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1809** |
-| words of findings prose | **1,757,384** |
+| research arcs with findings | **1811** |
+| words of findings prose | **1,761,619** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1809** (100.0 %) |
-| recorded closures | **869** (692 classified, 177 routed-only) |
+| arcs carrying an authored verdict | **1811** (100.0 %) |
+| recorded closures | **870** (692 classified, 178 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
 projects only the authored fraction; the closed-door map projects only classified closures,
@@ -33,8 +33,8 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1297 |
-| NEGATIVE | 393 |
+| PROVED | 1298 |
+| NEGATIVE | 394 |
 | OPEN | 106 |
 | RETRACTED | 13 |
 
@@ -45,7 +45,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 | mechanism | doors |
 |---|---|
 | `“other”` | 359 |
-| `“unrouted-unclassified”` | 177 |
+| `“unrouted-unclassified”` | 178 |
 | `“kind-mismatch”` | 51 |
 | `“genericity”` | 38 |
 | `“no-landing-site”` | 30 |
@@ -56,7 +56,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 ### The quality signal a reviewer should check first
 
-**539 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
+**540 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
 **All were resolved in `frontier/B799_uncomputed_doors/`**: 2 computed here in exact
 arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not trusted), and
 5 relabelled honestly as uncomputed with the reason stated.
@@ -65,13 +65,13 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2112`** (1753 words, 0 locks)  
-“THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the letters; let the size of one be how much all the others go round it, and the sizes that agree with themselves are the same as when they cross, while a stroke now comes back as -2/L of itself whether it hears the direction or not, so that the forms of odd k, which a crossing does not hear, are heard: for the rings of l and r computed 0.0275 and 0.0177 beside 1/36 and 1/55; making l dearer and r cheaper comes back with the other sign and without end as longer runs are let in, so that the balance between l and r is a condition there and no pull; found blind by agy-002, by hand before any code (M173), and read hostilely by sm2, who has the theorem by a third way (M65).”  
-`B2112_in_the_space_of_all_pairs_of_records_histories_do_not_cross_they_go_round_each_other_the_sizes_are_the_same_and_now_the_direction_is_heard/FINDINGS.md`
+**PROVED — `B2114`** (1702 words, 0 locks)  
+“A CROWD ASKED WITH A HISTORY'S OWN SIZES COMES DOWN TO TWO WEAVINGS (its parts known; data-free): in the space of a history a ring and what the run makes of it are one ring and equally large, so a crowd that counts by those sizes meets the rings of the surface, in the end, as the two weavings of the run do, and their proportion changes by K x K with each run, K how much one run makes things longer; for the tick two numbers say it to 5.6, 3.5, 2.3 and 1.5 in a hundred at 4, 5, 8 and 13 letters, where an even surface's own crowd follows its lengths; if a surface asks such a crowd besides its own it has one place of rest for each proportion, and one run takes it along by the size that the history has among all histories; that it asks is put in, and that this is time must not be said (sm2, M66); the SM seat's, made again by main.”  
+`B2114_a_crowd_asked_with_a_historys_own_sizes_comes_down_to_two_weavings_for_there_nothing_that_a_run_makes_gets_larger_and_their_proportion_says_where_in_the_history_one_stands/FINDINGS.md`
 
-**NEGATIVE — `B2086`** (2411 words, 0 locks)  
-“THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  
-`B2086_the_ceiling_of_this_road_with_the_half_turn_for_the_split_none_of_the_nineteen_numbers_can_come_out_since_terms_at_its_strands_and_points_are_free_and_by_the_same_rule_the_plain_theory_gives_none_either/FINDINGS.md`
+**NEGATIVE — `B2113`** (1917 words, 0 locks)  
+“WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
+`B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  
 “[RETRACTED 2026-11-13, the same day, by main: the channel norm IS a Kronecker limit, of the shifted lattice at the kernel's shift (B1919); the conclusion below went beyond its fits and is withdrawn; the numbers stand] B1656'S CHANNEL NORM IS NOT THE L-FUNCTION'S KRONECKER COEFFICIENT (SM-C7 step 3, run by main): at three points of the golden geodesic the norm is not alpha log|theta[c](0)| + beta a^2 Im tau + gamma(tau) over 30 characteristics (residual 22-25 on a spread of about 100, while a planted exact relation is recovered to 5e-15), nor log|g| of the Siegel function at c, c+1/2, Jc or Jc+1/2; its geodesic average is not affine in the averaged log|g| (residual 29 on 177). Outcome D: B1917 stands; B1737 section 4's reading fails for the frame's norm; P-384 is not paid by this route. Lead: the analytic torsion of the twisted torus is the Kronecker function, so a determinant-defined channel weight would be supplied by the arithmetic. 0 of 19.”  

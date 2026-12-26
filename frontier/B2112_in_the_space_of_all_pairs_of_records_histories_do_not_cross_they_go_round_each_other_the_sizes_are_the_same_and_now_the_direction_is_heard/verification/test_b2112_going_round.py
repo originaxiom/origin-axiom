@@ -24,3 +24,6 @@ def test_the_notes_that_crossing_does_not_hear():
     tilt = [float(l.split('with the other')[1].split()[0]) for l in OUT[:3]]; assert tilt[0] > tilt[1] > tilt[2] and tilt[2] < -1.7 and '1.71' in PAGE
 def test_the_sealed_page():
     t = (HERE/'sealed'/'THEY_GO_ROUND_EACH_OTHER.md').read_bytes(); assert hashlib.sha256(t).hexdigest() == 'd3ea8b65600d737de81b67e5a4cd0f6ff8bf3824b526782f26e4bb54496ba08d' and b'1/36 (weight eighteen) and 1/55' in t
+def test_the_tilt_itself():
+    """Review 102: l dearer by one and r cheaper by one, what comes back on the ring l l r; and it is another thing than the greatest tone"""
+    import tilt; L = (HERE/'tilt_out.txt').read_text(encoding='utf-8').splitlines(); assert tilt.line(7) == L[1] and [l.split(': ')[1].split()[0] for l in L] == ['-1.487', '-1.726', '-1.935', '-2.091', '-2.252', '-2.400'] and '- 1.73, - 2.09 and - 2.40' in PAGE

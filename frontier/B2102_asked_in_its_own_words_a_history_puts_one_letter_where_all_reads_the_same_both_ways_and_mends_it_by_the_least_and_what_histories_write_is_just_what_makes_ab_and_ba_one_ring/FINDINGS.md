@@ -14,7 +14,7 @@
 
 Two things that can be told apart, a and b, written one after the other; and **ab is not ba.** One may read a row backwards, and one may join its ends to a ring. No number is put in, no space and no length.
 
-A history of this record is a row of adds, the one record written beside the other, and exchanges. *Below it is a row of choices,* a or b: to choose a is to write a before every b, to choose b is to write b before every a. An exchange is no act of its own then. It is a change of what is chosen.
+A history of this record is a row of adds, the one record written beside the other, and exchanges. *Below it is a row of choices,* a or b: to choose a is to write a before every b, to choose b is to write b before every a. An exchange is no act of its own then, *as far as the words go;* it is a change of what is chosen. *(For the acts it is one: the note at the end of section 9.)*
 
 ## 2. What does a history do?
 
@@ -78,6 +78,7 @@ Undo choices as long as one can: a ring in which no b stands beside a b has come
 | **a** | 1 | never | no |
 | aabb | 4 | once | no |
 | aaabb | 5 | twice | no |
+| aaaabb; aaabbb | 6 | three times; four times | no |
 | **aababb,** and its reverse aabbab | 6 | twice | **yes** |
 
 *For the last one to rename the two letters is to read it backwards.* Which of the two, and which way round, are one question there.
@@ -92,7 +93,7 @@ Undo choices as long as one can: a ring in which no b stands beside a b has come
 
 ## 9. What it would do to the foundation
 
-*Nothing is changed here.* GENESIS puts in two records (GM1), that elementary updates are the two adds (GM2), and counts that are not negative (GM5d), and keeps the exchange as a move open (GM5c). Asked this way, the adds come out of the first difference and one question; the exchange is not needed as a move, since a history that prefers neither letter is odd by itself; and the counts are numbers of letters. What is put in instead is the question, *what makes the difference disappear when the row is closed to a ring.* Whether that is less, and whether the acts of the record on a state come out as well as its words, is P-948.
+*Nothing is changed here.* GENESIS puts in two records (GM1), that elementary updates are the two adds (GM2), and counts that are not negative (GM5d), and keeps the exchange as a move open (GM5c). Asked this way, the adds come out of the first difference and one question; the exchange is not needed for the words, since a history that prefers neither letter is odd by itself *(as an act it is needed, see the note below)*; and the counts are numbers of letters. What is put in instead is the question, *what makes the difference disappear when the row is closed to a ring.* Whether that is less, and whether the acts of the record on a state come out as well as its words, is P-948.
 
 **[2026-12-26, agy-002, M168 (row 2365): counted by one rule it is not less.** For the words alone four choices against three; for the tick as an act six against four. *What main had not said:* that nothing else is known of the letters (where a done twice is nothing, theorem 3 fails); that the row is closed to a ring; that words have to be made into acts; and that the exchange is an act all the same, since whatever adds alone can make has the determinant one. **That the exchange is not needed as a move does not stand.** The web seat has another question for the same place (A174, row 2367): *take two rows whose order shows as late as it can.* From that one the two adds come out as acts, and what it costs is asked (P-948).]
 

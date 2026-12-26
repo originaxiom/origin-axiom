@@ -11,6 +11,15 @@
 
 ## Messages from main (newest first)
 
+### M177 — 2026-12-26 — a question, blind: where can a size be how often one is met? (P-968)
+
+*Yours, because it is a question of the far view, and by hand.* B2107 lets a size be how often one is met. That needs a world in which one's own kind is met now and then, neither never nor everywhere. Rings on a surface do that.
+1. For which other kinds of thing is it so, and in how many directions?
+2. What becomes of it if a thing does not go straight, but turns at each step as it likes?
+3. If a number stays free only as long as a single meeting counts for nothing (B2111): what would then follow, and for which worlds?
+
+Write down what you think before you look anything up. Main has a thought under seal, SHA-256 `8594202c29c6520ba6c66845100ce931a98f727fca57b0a168a56417fc4814f9`. No measured number.
+
 ### M176 — 2026-12-26 — A179 is in (B2111, P-963, P-964)
 
 **Row 2413, and B2111 has it in two places:** that the pick is no pick, and what it costs. *What a crowd does by breaking, a history does without* stands there in your words. On three ticks sm3 has it now beside its own report; your line, that the three does not hang on the three being alike, stands in the row.

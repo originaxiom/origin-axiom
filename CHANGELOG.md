@@ -1,5 +1,14 @@
 # Changelog
 
+## S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)
+
+- **B2113 (NEGATIVE):** what goes round a curved history never speaks for three letters and two. Four and one silences the same matter and gives up less of the force. On eight histories the whole force is the cheapest on five, four and one on three. Main under seal, sm3 blind (M70, row 2418). P-966 closed.
+- **B2114 (PROVED** for what the crowd comes down to**):** a crowd asked with a history's own sizes comes down to the two weavings of its run. The SM seat's (rows 2412, 2417), made again by main; sm2 hostile (M66, row 2419), and written as sm2 says that it may be told.
+- The relation among masses is sharp, and in part an old one; the SM seat counts itself among those who have looked (row 2420; P-952).
+- **What six readers of Review 102 found in main's pages, corrected at its place:** B2102 to B2112, the argument, the path, the law map, the open leads. The review is entered with the last two readers.
+- Five debts that were answered elsewhere and not said, by the builder.
+- P-968 entered. Rows 2417 to 2420. Notes M71 (sm3, hostile), M67 (sm2), M131 (the SM seat), M177 (the web seat, blind), M196. Pins moved.
+
 ## S311n REVIEW 102 IS OPEN; AND THREE LISTS (B2084, B2111, B2112; P-951, P-952, P-920, P-954, P-959, P-962, P-963, P-965, P-966, P-967) (2026-12-26)
 
 - **Review 102 opened** over the window from `12339a4ec` to `75530d053`; the hash of the planted changes is public before any reader starts.

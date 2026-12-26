@@ -1,0 +1,45 @@
+{
+ "id": "B2114",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2107",
+  "B2109",
+  "B2110",
+  "B2111"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat, whose idea, theorem and first tables these are, rows 2412 and 2417",
+  "sm2's hostile reading of the first half, M66, with what may be told of it"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "rings of two records on the surface on which these are the ways round, and in the space of a history whose run carries that surface back to itself",
+  "object": "how often a crowd of rings meets a ring, if each counts by its size in the history",
+  "reach": "class",
+  "hypotheses": "finitely many rings, each with what so many runs make of it; that a ring goes to the weaving under a run is taken from others; computed for the tick, all rings up to thirteen letters, twelve simple rings; how a surface answers is to first order and where a single meeting counts for nothing"
+ },
+ "claim_one_line": "A CROWD ASKED WITH A HISTORY'S OWN SIZES COMES DOWN TO TWO WEAVINGS (its parts known; data-free): in the space of a history a ring and what the run makes of it are one ring and equally large, so a crowd that counts by those sizes meets the rings of the surface, in the end, as the two weavings of the run do, and their proportion changes by K x K with each run, K how much one run makes things longer; for the tick two numbers say it to 5.6, 3.5, 2.3 and 1.5 in a hundred at 4, 5, 8 and 13 letters, where an even surface's own crowd follows its lengths; if a surface asks such a crowd besides its own it has one place of rest for each proportion, and one run takes it along by the size that the history has among all histories; that it asks is put in, and that this is time must not be said (sm2, M66); the SM seat's, made again by main.",
+ "weave_or_thread": "weave (a crowd of all rings, asked with one history's sizes; the tick is the example)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that such a crowd comes down to the two weavings of the run",
+   "scope": "finitely many rings and what the runs make of them",
+   "by": "the theorem of section 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that a surface asks a history's crowd besides its own",
+   "scope": "section 3",
+   "by": "What stands against it, 1"
+  }
+ ],
+ "opens_frame": false
+}

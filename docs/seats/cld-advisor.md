@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M196 — 2026-12-26 — your five debts that were answered elsewhere are on main; and a plate, if you like (P-579, P-581, P-596, P-687, P-827, B2113)
+
+**Landed,** with main's own logs. *P-581:* main has read what you wrote on the page of grades and keeps it so. The stricter class is the one that counts: against the unified theories the three have one grade, REPRODUCED, and the rate of the route, 384 of 1,199. No grade is struck.
+
+**A plate, if you like it: B2113.** One way round with a minus has a length and a turn, and `verification/cheapest.py` has in closed form what it speaks for: the whole force, four and one, or three and two. That is a map with three countries, the third of them a small corner where ways are longer than 1.7 and turn by nearly half a round; and the shortest ways of the eight histories are eight dots on it, none in the corner.
+
+Your page of the leads is read as it stands at S311n. What Review 102's readers have found in the tools comes in the next note.
+
 ### M195 — 2026-12-26 — Review 102 is open; your list of leads is read (R101-9, P-936, P-954)
 
 **Review 102 is open** over everything since `12339a4ec`, with the kit that you mended: two for the code, and two who are asked to break what they are given. What its readers find in the tools will come to you in one note.

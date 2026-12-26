@@ -1,0 +1,13 @@
+run, sign | shortest way with a minus, by how many degrees | force, matter | cheaper than three and two by: the whole, four and one | cheapest | fives of scalars that would make three and two the cheapest
+FLFLFLLL 10 | 0.206,  75 |    60774    63883 |  -1314952  243097 | four and one | 4 to 18
+LLFFLFFF 11 | 0.259,  79 |    22777    21081 |   -401260   91109 | four and one | 4 to 14
+LLFLLFLF 10 | 0.419,  96 |     3526     1514 |     -6118   14106 | four and one | none will do
+FFFFFL   11 | 0.431, 103 |     1354      334 |      5551    5416 | the whole    | none will do
+LFLFFFF  01 | 0.651, 109 |      251        5 |      2860    1005 | the whole    | none will do
+LFLFFFF  10 | 0.651, 109 |      245        5 |      2784     980 | the whole    | none will do
+LFLFFFF  11 | 0.651, 109 |      391       26 |      3862    1562 | the whole    | none will do
+LLFLFFFF 01 | 0.736, 110 |      179       -6 |      2343     714 | the whole    | none will do
+LFLFLF   11 | 0.743, 126 |      225      -42 |      4030     899 | the whole    | none will do
+LFLFLFFF 01 | 0.916, 113 |       53      -10 |       966     212 | the whole    | none will do
+one way alone, the turn at which the whole and four and one cost the same: 0.0: 106.7 degrees; 0.2: 106.0 degrees; 0.4: 104.0 degrees; 0.6: 101.1 degrees; 0.8: 97.5 degrees; 1.0: 93.6 degrees; 1.4: 85.7 degrees
+the force's part of one way is above nought, whatever it turns, up to the length 1.709

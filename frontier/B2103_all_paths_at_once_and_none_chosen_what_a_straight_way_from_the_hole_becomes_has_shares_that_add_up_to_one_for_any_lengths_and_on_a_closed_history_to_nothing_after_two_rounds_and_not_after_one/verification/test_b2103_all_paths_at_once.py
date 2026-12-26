@@ -24,3 +24,10 @@ def test_closed_in_this_way_and_in_others():
     """closed along the turn done twice one side of all paths is a part of a turn; closed otherwise it has a real part, and it is the way along l both times"""
     import other_closings as o; L, N, a, b = o.close('LLL', 0, 3); assert abs(o.turns(a) - 2j*math.pi/3) < 1e-7 and abs(abs(L) - 3.411362) < 1e-5
     L, N, a, b = o.close('LL', 4); assert abs(o.turns(a - N)) < 1e-7 and abs(N + 4*L - 2j*math.pi) < 1e-8 and o.turns(a).real > .7
+def test_with_their_signs_and_by_snappy():
+    """Review 102: one side times the shape of the end is 1, with its sign; and SnapPy's cusp shapes of the four spaces are the ones over the page's"""
+    import pytest; sys.path.insert(0, str(HERE)) if str(HERE) not in sys.path else None
+    import closed_rounds as c; keep = {}
+    for r in c.BEGIN: s1, s2, side, s = c.one(r); assert abs(side*s - 1) < 1e-6 and side.imag < 0 < s.imag; keep[r] = s
+    snappy = pytest.importorskip('snappy')
+    for r in ('L', 'LL', 'LLL', 'LLLL'): assert abs(complex(snappy.Manifold('b++' + r + c.exchanged(r)).cusp_info(0)['shape']) - 1j/abs(keep[r])) < 1e-6

@@ -27,7 +27,7 @@ Two records, up to their common scale, are a point of a space with three directi
 
 ## 3. What is given back
 
-**Theorem.** *On a closed surface that is curved the same everywhere, counted by going round, every stroke comes back as - 2/L of itself, whether it hears the direction or not. For a form of weight 2k that is 2/(k (k - 1)), for k odd as well as even, from three on.*
+**Theorem.** *On a closed surface that is curved the same everywhere, counted by going round, every stroke comes back as - 2/L of itself, whether it hears the direction or not. For a form of weight 2k that is 2/(k (k - 1)), for k odd as well as even, from three on.* *(Left out are the forms with k = 1, which a surface with handles has: there L is nought, and a ring that is the edge of nothing has no number for how often it goes round another; Review 102 and sm2.)*
 
 *Proof.* As in B2109, section 3: the crowd answers by minus the time for which the stroke goes with itself, along what a line hears of it, a(m) for m turns. *Only the weighing is another.* One has to find a form b with d b = D times the volume that the way cuts out, and to add b up along the ring. Write b by its three parts, along the way, across it, and by the turning. For even numbers of turns the part along the way is a(m)/(1 - m m): the same as for crossing. For odd numbers from three on as well. For one turn 1 - m m is nought, and there the turning's part has to help; it gives a(1) (L + 2)/(4 L). Now the sum folds up as it did, from three on, to A/(2 L) - a(1) (L + 2)/(4 L), *and what is over at one turn is just what is missing.* So for a wave it is A/L, odd or even, and for a form A/(2 L). With the time, 2/A and 4/A, it is - 2/L. QED (`verification/both_kinds.py`)
 
@@ -48,7 +48,7 @@ What tells l from r, with the same sign (runs of up to 7, 9, 11 letters):
 
 **The two in the middle are the forms of weight eighteen and twenty-two.** A crossing does not hear them (B2109, section 4), and main's old sealed list had the first of them in it: *it was wrong for that rule, and right for this one.* agy-002 has a third, 1/78 of weight twenty-six, and the shares that single rings take in them.
 
-**Make l dearer and r cheaper.** Crossing did not hear it. Here it comes back with the other sign, - 1.27, - 1.52, - 1.71, and the more the longer the runs that are let in, without end; agy-002 says how: as one over what is left to the edge. **So the balance between l and r is a condition here, and no pull** *(sm2, M65).* At rest no tilt can stay. But whoever goes towards the rest by steps, however small, lets a tilt grow as soon as the runs that are let in are long enough: no step is small enough for the whole crowd.
+**Make l dearer and r cheaper.** Crossing did not hear it. Here it comes back with the other sign: *made dearer by one it comes back on the ring l l r as - 1.73, - 2.09 and - 2.40 for runs of up to 7, 9 and 11* (`verification/tilt.py`), and the greatest tone of this side stands at - 1.27, - 1.52 and - 1.71; the more the longer the runs that are let in, without end *[here stood the tones as if they were the tilt itself; Review 102]*; agy-002 says how: as one over what is left to the edge. **So the balance between l and r is a condition here, and no pull** *(sm2, M65).* At rest no tilt can stay. But whoever goes towards the rest by steps, however small, lets a tilt grow as soon as the runs that are let in are long enough: no step is small enough for the whole crowd.
 
 ## 5. What main hears in it
 

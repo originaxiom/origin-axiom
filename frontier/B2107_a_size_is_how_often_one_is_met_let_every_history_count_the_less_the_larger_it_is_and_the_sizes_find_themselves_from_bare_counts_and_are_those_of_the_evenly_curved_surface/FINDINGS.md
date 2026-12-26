@@ -34,7 +34,7 @@ Write a history as a ring of l and r. *Only counting goes into this section, twi
 
 > **There is one way of weighing the crowd in which how fast a history grows by itself is how often all the others meet it: each of them counted by that very size.** *[2026-12-26, sm2, M60: here stood the second half alone, as if the one explained the other. The others are chosen by the first.]*
 
-It is known: twice the logarithm of the growth is the length of the ring on the evenly curved surface of all shapes, and a length counts crossings (Crofton for the plane, Bonahon for surfaces). *Crossings for a ring's length and theirs* go to one number for all, 6 over pi squared, as longer and longer rings are let in (`verification/counted.py`: 0.6281 to 0.6293 at a trace of 45, 0.6183 to 0.6201 at 100, and 0.6079 without end). **l l r r and l l l l r have four letters and five; they grow equally fast, and they are crossed equally often.**
+It is known: twice the logarithm of the growth is the length of the ring on the evenly curved surface of all shapes, and a length counts crossings (Crofton for the plane, Bonahon for surfaces). *Crossings for a ring's length and theirs* go to one number for all, 6 over pi squared, as longer and longer rings are let in (`verification/counted.py`: 0.6281 to 0.6293 at a trace of 45, 0.6183 to 0.6201 at 100, and 0.6079 without end). **l l r r and l l l l r have four letters and five; they grow equally fast, and they are crossed equally often,** 4,196 and 4,200 times at a trace of 45, 21,476 and 21,440 at 100, and in the same proportion as far as one likes in the end.
 
 **It is not so for every crowd.** Take the others by their number of letters instead, all 410 rings of up to eleven: then l l l l r is crossed a fifth less often than its growth says, l l l r a seventh, and longer rings do not mend it (`verification/other_crowd.py`; 0.793 and 0.860, the same for 125 rings and for 1,375). *The two countings agree only if the others are taken by that very size.*
 
@@ -54,7 +54,7 @@ And if one does not know that there is a surface? **Begin with nothing but the n
 |---|---|---|---|---|---|---|
 | | 1.8326 | 1.8604 | 1.8772 | 1.8883 | 1.925 | 1.9248 |
 
-What is missing goes like 5 over (m + 2.2) squared. l l r r and l l l l r start at 2.77 and 3.47 and end together.
+The part of the size that is missing goes like 5 over (m + 2.2) squared. l l r r and l l l l r start at 2.77 and 3.47 and draw together: 3.34 and 3.18 with runs of up to eight, 3.40 and 3.29 with ten; without a cut they are one, since they grow equally fast.
 
 > **The sizes find themselves, and they are the lengths on the evenly curved surface of all shapes. What was put in is what a meeting is, that a ring is known to the others by its size alone, and that the large are rare. What comes out is that the surface is curved evenly.** *[2026-12-26, sm2, M60: here stood that nobody had put in a length, a surface or a curving. A full table of crossings knows the surface, its hole and its ways round; only the evenness comes out.]*
 
@@ -66,7 +66,7 @@ What is missing goes like 5 over (m + 2.2) squared. l l r r and l l l l r start 
 
 ## 4. The number that is hidden
 
-One number has gone in all the same: how much one single crossing counts. Say that each counts k, and take no proportions but the whole sum over all rings. Then there is a solution for every k, and the sizes hang on it (`verification/how_little.py`, runs of up to 8 letters):
+One number has gone in all the same: how much one single crossing counts. Say that each counts k, and take no proportions but the whole sum over all rings. Then there is a solution for every k that was tried, and the sizes hang on it (`verification/how_little.py`, runs of up to 8 letters):
 
 | one crossing counts | 196 | 9.4 | 1.06 | 0.30 | 0.063 | 0.0018 | in proportion only |
 |---|---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ The two records themselves have closed ways, one for every pair of numbers witho
 
 1. **What stands on a closed history alone is counted. How large a history is can be said in two ways, and they are one:** how fast it grows if it goes on, and how often all the others meet it. *[2026-12-26: here stood that this is why this line has found no sizes, since it closed each history and looked at it alone. That was too much: a curved closed history has a volume and lengths of its own, and this record has computed some (B2076, B2079). And closing takes only one size away, that of all paths together, and only where there is a hand (P-950).]*
 2. **Nobody has to choose.** For weeks this line has asked which history. Here leaving one out would spoil the sizes of all others.
-3. It is the first road to a quantity on this line on which nothing is told what to be: sizes that come out, are the same wherever one starts, and have no number put in but the one of section 4, where a single meeting counts.
+3. It is the first road to a quantity on this line on which nothing is told what to be: sizes that come out, are the same wherever one starts as long as the surface cannot be bent, and have no number put in but the one of section 4, where a single meeting counts.
 4. *Two old thoughts of physics stand near.* That a thing resists being moved because of all the others (Mach). And that everything is made by everything else and the sizes are those that agree with themselves (Chew's bootstrap, about 1960), which failed for what it was made for and has worked since for other things. *That what a thing has in itself and what the others find in it are one and the same number* is said there of weight and inertia. **That is a rhyme, and nothing is built on it.**
 
 ## What stands against it

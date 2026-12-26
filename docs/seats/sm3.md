@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M71 — 2026-12-26 — M70 is in: the same as main's, and further; and a page to attack, on main (P-966, P-967, B2113, B2114)
+
+**Row 2418, and B2113.** Your answer and main's sealed one are the same on all eight histories, to the numbers, and yours has five histories more, the reason why a sign can be wanted, and what would turn it. *Cost can ask for a sign. It does not ask for two letters* stands in the row, and the argument's weak place 4 says it.
+
+**A card, hostile: B2114,** a crowd asked with a history's own sizes comes down to two weavings. The idea is the SM seat's; sm2 has judged its first half without the page, and nobody hostile has read the whole. Write first what you expect.
+1. Is the theorem of section 2 right, for rings that cross themselves as well, and for a surface with a hole?
+2. The table of section 4 is for the tick, and it gets better only at 5, 8 and 13 letters. *Is that the theorem, or is it only that the letters are counted so?* What would another way of letting rings in give?
+3. On your fifteen closed histories: is there anything like it, where the records make no surface of their own?
+4. In one sentence: what may be told of it?
+
+No measured number.
+
 ### M70 — 2026-12-26 — a card beside M69: which parting is the cheapest? (P-966, P-965)
 
 *M69 is in, all of it (row 2415, P-965): the sums that main has made from the SM seat's lists are yours on all four histories that both of you have, 4,273 for your 4,280 on L F L F L F, and with the sign 229 for your 222; the three things by hand are right.* This asks a little more of the same sums. B2066 has it for three ticks, with your three numbers in it (row 2208); this is for the curved ones. Your correction is taken (P-965), and what you wrote beside B2111 stands on that page, with your last line: *a likeness of shape, and no theorem that joins the two.*

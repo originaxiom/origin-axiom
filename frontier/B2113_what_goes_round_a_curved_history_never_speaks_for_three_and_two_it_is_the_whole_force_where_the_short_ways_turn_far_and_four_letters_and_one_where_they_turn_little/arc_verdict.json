@@ -1,0 +1,44 @@
+{
+ "id": "B2113",
+ "verdict": "NEGATIVE",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2066",
+  "B2087"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "second computation: sm3's blind answer, M70 (harvest row 2418), with its expectation committed first, its own closed ways and its own program: the same on the eight histories, on five more, and what would make three and two win",
+  "the SM seat's lists of closed ways (row 2409): main has made the shortest ones of all eight histories again with SnapPy, and sm3's own ways give the same sums",
+  "sm3's heat of matter with a direction (M69): main has it again from the three lists of B2084, section 4b"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument's: a force of 24 and one field of matter in all products of five letters, with the history's own spin and a direction, in seven dimensions over an evenly curved closed history that is turned over",
+  "object": "what goes once round costs, by which letters carry a sign on the two records",
+  "reach": "class",
+  "hypotheses": "one loop; everything without mass; gravity left out; the closed ways of eight histories up to the length 2.5; signs only, and no phases"
+ },
+ "claim_one_line": "WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.",
+ "weave_or_thread": "weave (all histories whose closed ways are on file, none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that four and one is cheaper than three and two wherever the force pulls on the ways with a minus",
+   "scope": "one loop, the argument's list of what there is",
+   "by": "the theorem of section 2"
+  },
+  {
+   "label": "NOT FOUND",
+   "of": "a curved history on which three letters and two is the cheapest parting",
+   "scope": "eight histories by main, thirteen by sm3",
+   "by": "the table of section 3"
+  }
+ ],
+ "opens_frame": false
+}

@@ -1148,27 +1148,6 @@
   "note": ""
  },
  {
-  "src": "P:579",
-  "kind": "bears-on",
-  "dst": "V:0OF19",
-  "grade": "DEBT",
-  "note": ""
- },
- {
-  "src": "P:581",
-  "kind": "bears-on",
-  "dst": "MC:Z6",
-  "grade": "DEBT",
-  "note": ""
- },
- {
-  "src": "P:596",
-  "kind": "bears-on",
-  "dst": "V:SIX",
-  "grade": "DEBT",
-  "note": ""
- },
- {
   "src": "P:618",
   "kind": "bears-on",
   "dst": "MC:UNIQ",

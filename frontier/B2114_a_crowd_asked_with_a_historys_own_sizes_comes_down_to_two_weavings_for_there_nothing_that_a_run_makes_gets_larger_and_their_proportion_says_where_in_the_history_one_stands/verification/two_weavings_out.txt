@@ -1,0 +1,11 @@
+letters | the tick's sizes: off by the two weavings, by the even lengths; the first weaving over the second | the even surface's sizes: off by the even lengths, by the two weavings
+      4 | 5.6 6.3 in 100; 0.932 | 0.4 11.5 in 100
+      5 | 3.5 8.4 in 100; 0.960 | 0.8 11.8 in 100
+      6 | 3.6 8.3 in 100; 0.959 | 0.6 11.6 in 100
+      7 | 3.6 8.3 in 100; 0.959 | 0.4 11.5 in 100
+      8 | 2.3 9.7 in 100; 0.973 | 0.3 11.5 in 100
+      9 | 2.3 9.6 in 100; 0.972 | 0.4 11.5 in 100
+     10 | 2.3 9.6 in 100; 0.972 | 0.3 11.5 in 100
+     11 | 2.3 9.7 in 100; 0.972 | 0.3 11.4 in 100
+     12 | 2.3 9.7 in 100; 0.972 | 0.2 11.4 in 100
+     13 | 1.5 10.5 in 100; 0.982 | 0.3 11.4 in 100

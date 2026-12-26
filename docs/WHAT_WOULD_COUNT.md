@@ -1,5 +1,9 @@
 # WHAT WOULD COUNT — the programme's own two-outcome criterion
 
+> **[2026-12-26, P-579] How the count stands today is on one page, `docs/TOTAL_INPUTS_SCOREBOARD.md`, and it has two sides:** how
+> many of the nineteen numbers are derived (none), and how much each frame puts in. The tiers below say what *would* count and
+> are kept as they were written; their status lines are of 2026-08 but for the dated ones. What binds now is section 7, 3a: what is put in has to fall.
+
 **Written 2026-08-09 at the owner's question:** *"we've been trying to account for SM and cross the
 physics wall, but are we sure we know what it means? … all this because we need evidence or proof
 that our program is a theory of everything, parameter-free. Should we craft a list of what that
@@ -70,7 +74,7 @@ three, which is why the distinction is not academic:**
 
 | grade | definition | our own example | credit |
 |---|---|---|---|
-| **DERIVED** | the theory outputs it; **an alternative was possible**; the accepted framework does **not** fix it | **the global ℤ₆ form** (B862) — *the SM itself cannot fix q ∈ {1,2,3,6}* | **full** |
+| **DERIVED** | the theory outputs it; **an alternative was possible**; the accepted framework does **not** fix it | **the global ℤ₆ form** (B862) — *the SM itself cannot fix q ∈ {1,2,3,6}* *[2026-12-26, P-581: true against the SM alone; the example of the next line is measured against another class, and by one class the two have one grade (Tier 1 below)]* | **full** |
 | **REPRODUCED** | the theory outputs it, but **so does any theory in its class** | **sin²θ_W = 3/8** (B919) — a known GUT relation, in every SU(5)/SO(10)/E₆ model | **zero.** Must be labelled |
 | **FITTED** | matched **after** seeing the value, or after choosing among variants | the three sealed crossings avoided this **by sealing first** | **negative** — it consumes look-elsewhere budget |
 
@@ -94,7 +98,13 @@ nature" by the theorem's own words, and deriving the substrate from nothing is *
 hypercharge direction — each DERIVED, not REPRODUCED.
 **STATUS: SUBSTANTIALLY DONE.** Algebra (B892), **ℤ₆ DERIVED** (B862), **hypercharge direction
 DERIVED** (B864), termination theorem (B863), generations structural (B897), u(1)³ = span(Y,χ,ψ)
-computed (B992). *Missing: chirality without an inserted closing.* **A new candidate closing is now
+computed (B992). *[2026-12-26, P-581: two classes of comparison are used on this page, and by one rule there is one grade.
+Once a manifold's group maps onto 2T and McKay's E₆ is taken, ℤ₆, the hypercharge direction and sin²θ_W = 3/8 all follow, and
+nothing in those steps hangs on the manifold. So the three carry one rate and none of their own: 384 of the 1,199 one-cusped
+orientable census manifolds with at most six tetrahedra have such a map, about one in three (card Q0190, VERIFIED 2026-12-22, by two
+banking seats with codes of their own). So they stand or fall together: against the SM alone all three would be DERIVED, for it
+fixes none of them; against the unified theories all three are REPRODUCED. The grades above mix the two; the stricter one is
+the one that can be shown to a reader outside.]* *Missing: chirality without an inserted closing.* **A new candidate closing is now
 on the table, priced rather than free (2026-08-20):** the object's own non-abelian holonomy lands at
 rank exactly 4 with a complex 27 (B1098/B1100) — real structural furniture, not a chirality
 derivation. The fence holds exactly as its own source arcs state it: chirality-at-count is not
@@ -383,6 +393,9 @@ be measured against.
 
 *(2026-08-20: same disposition as Tier 3 above, at 19-fold scale — unedited, not a live criterion,
 pending §4A's own extension. §7 rule 2 below still binds: nothing claims this tier regardless.)*
+
+*[2026-12-26, P-579: "0 of 19", as the front pages and the scoreboard print it, is this tier's count. It stands there beside the
+count of what is put in, and not alone: by itself it says only that the tier is not reached.]*
 
 ---
 

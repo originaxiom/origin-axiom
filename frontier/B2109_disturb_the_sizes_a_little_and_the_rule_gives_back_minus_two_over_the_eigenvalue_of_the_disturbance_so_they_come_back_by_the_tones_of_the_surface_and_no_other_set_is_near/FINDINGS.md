@@ -60,7 +60,7 @@ They live on the surface of all shapes, which has a hole and two points where it
 
 **Nothing comes back whole.** This surface cannot be bent: it has no form of weight four that dies out toward the hole. *(There is one that does not. It would open the hole or close it to a point, and it gives a run of m letters something like m times m: no small disturbance.)*
 
-**Make l dearer and r cheaper, and it is gone after one use.** agy-exp had said *nought* before it ran anything; and so it is, for all rings (`verification/turned.py`; agy-exp on 3,818 of them). l more is r more on the way back.
+**Make l dearer and r cheaper, and it is gone after one use.** agy-exp had said *nought* before it ran anything; and so it is, for all rings: *a ring gone backwards has as many r as it had l, is as large, and crosses every other as often, so that the two take each other away* (six by `verification/turned.py`; agy-exp on 3,818).
 
 **What the order alone can hear comes back in tones.** Make l l r l r r dearer and its reverse cheaper: this is the least ring that can be told from its reverse (B2102). The forms of this surface begin at weight twelve, Ramanujan's; with k even there are those of weight 12, 16, 20 and two of 24. Among them are the waves that change their sign in a mirror, and they come back with the other sign; the first has L = 91.14 (`verification/come_back.py`):
 
@@ -75,7 +75,7 @@ They live on the surface of all shapes, which has a hole and two points where it
 
 *No tone stands at 1/36 or 1/55,* where k would be nine and eleven. **Main's sealed forecast had 1/36 in its list; it is wrong,** and theorem 2 says why: with k odd they turn round with the direction. agy-exp had it right before its run.
 
-**And it is those forms.** Take the sum of the form of weight twelve along each ring, in the direction of the ring, and beside it what the rule gives back of the tone at one fifteenth, for nine rings (`verification/along_the_rings.py`):
+**And it is those forms.** Take the sum of the form of weight twelve along each ring, in the direction of the ring, *and of it the part that changes its sign when the ring is gone backwards* (the imaginary one; the real one belongs to the other side, what l and r have in common), and beside it what the rule gives back of the tone at one fifteenth, for nine rings (`verification/along_the_rings.py`):
 
 | | llrlrr | lllrlrr | lllrrlr | llrlrrr | llrlrlrr | lllrlrrr | llllrlrr | lllrrlrr | llrrlrlr |
 |---|---|---|---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ They live on the surface of all shapes, which has a hole and two points where it
 
 *What went in was which letters stand crosswise in two rings, and that the large are rare.* The surface is in the crossings (sm2, M60), and its forms are in the surface; two of them are read off here, a third nearly, and the others have their names from what one knew (sm2, M62).
 
-**What l and r have in common** is the other side: there every form is once more, and comes back as much as its partner here. *But the most comes back with the other sign,* and more and more of it the longer the runs that are let in: - 0.25, - 0.31, - 0.37, - 0.43, - 0.48, - 0.53 for runs of up to 5, 6, ... 10. That is the hole. Waves go into it as low as L = 1/4, so that this has to end at - 8. If no run is cut one may therefore go only a part of the way that is smaller than two ninths (agy-exp). B2107 went a third; that does no harm as long as the runs are cut, by main's reckoning up to thousands of letters. *(sm2, M62: that is how a wave rings in a box as wide as the logarithm of half the longest run; with no free number that gives - 0.24, - 0.31, - 0.37, - 0.43, - 0.49, - 0.55, and says 3,700 letters.)*
+**What l and r have in common** is the other side: there the forms are once more; the first comes back as much as its partner here, and the next is seen only where the runs are short. *But the most comes back with the other sign,* and more and more of it the longer the runs that are let in: - 0.25, - 0.31, - 0.37, - 0.43, - 0.48, - 0.53 for runs of up to 5, 6, ... 10. That is the hole. Waves go into it as low as L = 1/4, so that this has to end at - 8. If no run is cut one may therefore go only a part of the way that is smaller than two ninths (agy-exp). B2107 went a third; that does no harm as long as the runs are cut, by main's reckoning up to thousands of letters. *(sm2, M62: that is how a wave rings in a box as wide as the logarithm of half the longest run; with no free number that gives - 0.24, - 0.31, - 0.37, - 0.43, - 0.49, - 0.55, and says 3,700 letters.)*
 
 ## 5. Four kinds of size, and one question
 
@@ -117,7 +117,7 @@ They live on the surface of all shapes, which has a hole and two points where it
 
 ## What stands against it
 
-1. *First order only, and closed surfaces.* Section 4 is computed with runs that are cut off, and the last tones are still up to seven in a hundred off. That one gets there from far away is not shown.
+1. *First order only, and closed surfaces.* Section 4 is computed with runs that are cut off, and the last tones are still up to six in a hundred off with runs of up to nineteen. That one gets there from far away is not shown.
 2. (a) of theorem 1, and with it (d) of theorem 2, is a theorem of others, for smooth disturbances.
 3. **The multiples hang on each meeting counting one.** If a meeting is weighed by its angle the sizes stay the same (agy-exp, row 2386), and what comes back does not. *Only the bare count knows no shape beforehand.*
 4. Both that have gone through it had the same books in their heads. *sm2 has read it hostilely (M62): the formula stands; a step was missing in the first proof, and the table of section 5 had promised too much; both are mended at the place.*
