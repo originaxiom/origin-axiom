@@ -55,31 +55,26 @@ for s in ("aababb", "aabbab", "aaabbb", "aabb"):
         if n in (0, 4, 8, 12): out.append((len(w), round(len(w) / ((1 + 5 ** .5) / 2) ** n, 4), canon(w) != canon(w[::-1]) if len(w) < 600 else "-"))
         w = tick(w)
     print("2. %s: (letters, letters over the golden number to the n, remembers) after 0, 4, 8, 12 ticks: %s; crossings after 0, 2, 4: %s" % (s, out, [crossings(x) for x in (s, tick(tick(s)), tick(tick(tick(tick(s)))))]))
-# 3. closed histories that are a line beside a surface: three ticks (m = 2) and more adds at one place
-def rot(a): c, s = np.cos(a), np.sin(a); return np.array([[c, -s, 0], [s, c, 0], [0, 0, 1.]])
-def boost(d): c, s = np.cosh(d), np.sinh(d); return np.array([[c, 0, s], [0, 1, 0], [s, 0, c]])
-def sh(a, b): return np.array([[1, 0, a], [0, 1, b], [0, 0, 1.]])
-mul = lambda p, q: (p[0] @ q[0], p[1] * q[1], p[2] + p[1] * q[2])
-def build(m, d=1.9, off=.4, a=1.):
-    mv = sh(d, 0) if m == 2 else boost(d); T = (rot(np.pi), -1, 0.); x = (mv @ rot(2 * np.pi / m) @ np.linalg.inv(mv), 1, a / m); v = mul(T, x)
-    if m == 2: M = sh(0, off) @ np.diag([1., -1, 1]) @ sh(0, -off)
-    else: G = np.diag([1., 1, -1]); w, u = np.linalg.eig(v[0]); k = int(np.argmin(abs(w - 1))); n = np.real(u[:, k]); n /= np.sqrt(n @ G @ n); M = np.eye(3) - 2 * np.outer(n, n @ G)
-    return {"a": x, "b": (v[0] @ M, -1, a / 2 - a / m)}
-def hear(w, g):                                             # what lengths can hear: trace and sense of the surface's part, the shift along the line
-    p = g[w[0]]
-    for c in w[1:]: p = mul(p, g[c])
-    s = p[0]; surf = (float(np.trace(s)), round(float(np.linalg.det(s)), 3))
-    if p[1] == 1: line = ("shift", round(abs(p[2]), 6))
-    else: line = ("turned over",)
-    ax = None
-    if abs(s[2, 2] - 1) < 1e-9 and abs(s[2, 0]) < 1e-9:     # flat: length of the shift along the kept direction
-        A = s[:2, :2]; b = s[:2, 2]; e, u = np.linalg.eigh((A + A.T) / 2); keep = u[:, abs(e - 1) < 1e-9]; ax = round(float(np.linalg.norm(keep.T @ b)), 6) if keep.size else 0.0
-    return surf, line, ax
-def alike(w, g):                                            # the two sets of numbers, compared by size (traces grow large) and not by decimals
-    (s1, l1, a1), (s2, l2, a2) = hear(w, g), hear(w[::-1], g); near = lambda x, y: x == y if isinstance(x, str) or x is None else abs(x - y) <= 1e-6 * max(1, abs(x), abs(y))
-    return all(near(x, y) for x, y in zip(s1 + l1, s2 + l2)) and near(a1, a2)
+# 3. closed histories that are a line beside a surface: three ticks (m = 2) and more adds at one place, at 60 digits
+import mpmath as mp; mp.mp.dps = 60
+def build(m, d=mp.mpf("1.9"), off=mp.mpf("0.4")):           # a: an m-th turn about a point at distance d, 1/m along the line. b: (half-turn, line turned over) then a, then a mirror and half the line back
+    c, s = mp.cosh(d), mp.sinh(d); t = 2 * mp.pi / m; R = mp.matrix([[mp.cos(t), -mp.sin(t), 0], [mp.sin(t), mp.cos(t), 0], [0, 0, 1]]); B = mp.matrix([[1, 0, d], [0, 1, 0], [0, 0, 1]]) if m == 2 else mp.matrix([[c, 0, s], [0, 1, 0], [s, 0, c]])
+    X = B * R * B ** -1; v = mp.diag([-1, -1, 1]) * X
+    if m == 2: M = mp.matrix([[1, 0, 0], [0, -1, 2 * off], [0, 0, 1]])
+    else:
+        G = mp.diag([1, 1, -1]); A = v - mp.eye(3); p, q = [A[0, k] for k in range(3)], [A[1, k] for k in range(3)]; n = mp.matrix([p[1] * q[2] - p[2] * q[1], p[2] * q[0] - p[0] * q[2], p[0] * q[1] - p[1] * q[0]]); n = n / mp.sqrt((n.T * G * n)[0]); M = mp.eye(3) - 2 * n * (n.T * G)
+    return {"a": (X, 1, mp.mpf(1) / m), "b": (v * M, -1, mp.mpf(1) / 2 - mp.mpf(1) / m)}
+def hear(w, g, flat):                                       # trace of the surface's part; the shift along the line if the line is not turned over; flat: the shift along the kept direction. The sense of the surface is (-1)^(number of b)
+    P, e, s = mp.eye(3), 1, mp.mpf(0)
+    for c in w: q = g[c]; s += e * q[2]; e *= q[1]; P = P * q[0]
+    out = [P[0, 0] + P[1, 1] + P[2, 2], abs(s) if e == 1 else mp.mpf(-1)]
+    if flat: out += [abs(P[k, 2]) if abs(P[k, k] - 1) < mp.mpf(10) ** -40 else mp.mpf(-1) for k in (0, 1)]
+    return out
 mem = [w for x in seen for w in seen[x] if canon(w) != canon(w[::-1]) and len(w) <= 12]; print("3. seeds that remember, up to 12 letters: %d" % len(mem))
-for m in range(2, 8): g = build(m); told = [w for w in sorted(mem, key=len) if not alike(w, g)]; print("   m = %d: told from their reverse by length, shift or turning over: %d %s" % (m, len(told), told[:4]))
+for m in range(2, 8):
+    g = build(m); worst = mp.mpf(0)
+    for w in mem: worst = max(worst, max(abs(x - y) / max(1, abs(x)) for x, y in zip(hear(w, g, m == 2), hear(w[::-1], g, m == 2))))
+    print("   m = %d: greatest relative difference between a ring and its reverse, over trace and shift: below 1e-40: %s" % (m, worst < mp.mpf(10) ** -40))
 # by hand, and checked: with the letters a in gaps g1 .. gk between the b's (k even), the shift along the line is g1 - g2 + g3 - ... , the same but for a sign when read backwards
 def alt(w): w = w[w.index("b") + 1:] + w[:w.index("b") + 1]; g = [len(x) for x in w[:-1].split("b")]; return abs(sum((-1) ** i * x for i, x in enumerate(g))) if len(g) % 2 == 0 else None
 print("   the alternating sum of the gaps is the same backwards for all of them:", all(alt(w) == alt(w[::-1]) for w in mem))

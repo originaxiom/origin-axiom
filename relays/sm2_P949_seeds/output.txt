@@ -14,10 +14,10 @@
 2. aaabbb: (letters, letters over the golden number to the n, remembers) after 0, 4, 8, 12 ticks: [(6, 6.0, False), (39, 5.69, False), (267, 5.6834, False), (1830, 5.6833, '-')]; crossings after 0, 2, 4: [4, 4, 4]
 2. aabb: (letters, letters over the golden number to the n, remembers) after 0, 4, 8, 12 ticks: [(4, 4.0, False), (26, 3.7933, False), (178, 3.789, False), (1220, 3.7889, '-')]; crossings after 0, 2, 4: [1, 1, 1]
 3. seeds that remember, up to 12 letters: 122
-   m = 2: told from their reverse by length, shift or turning over: 0 []
-   m = 3: told from their reverse by length, shift or turning over: 67 ['aabababb', 'aaaababbb', 'aababababb', 'aabababbab']
-   m = 4: told from their reverse by length, shift or turning over: 91 ['aabababb', 'aaababbb', 'aabaababb', 'aaabababb']
-   m = 5: told from their reverse by length, shift or turning over: 92 ['aabababb', 'aabaababb', 'aaabababb', 'aaabaabbb']
-   m = 6: told from their reverse by length, shift or turning over: 87 ['aabababb', 'aabaababb', 'aaabababb', 'aababababb']
-   m = 7: told from their reverse by length, shift or turning over: 76 ['aababababb', 'aabababbab', 'aababbaabb', 'aaababbabb']
+   m = 2: greatest relative difference between a ring and its reverse, over trace and shift: below 1e-40: True
+   m = 3: greatest relative difference between a ring and its reverse, over trace and shift: below 1e-40: True
+   m = 4: greatest relative difference between a ring and its reverse, over trace and shift: below 1e-40: True
+   m = 5: greatest relative difference between a ring and its reverse, over trace and shift: below 1e-40: True
+   m = 6: greatest relative difference between a ring and its reverse, over trace and shift: below 1e-40: True
+   m = 7: greatest relative difference between a ring and its reverse, over trace and shift: below 1e-40: True
    the alternating sum of the gaps is the same backwards for all of them: True

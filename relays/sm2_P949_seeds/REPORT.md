@@ -30,8 +30,9 @@ The number of crossings stays as it is, and the ring grows without end. So **wha
 ## 4. Who said that we take the least seed?
 Nobody, as far as I find. GENESIS speaks of words in L and R, which are histories, and of the surface that carries them. I found no line there that says to what a history happens (a search for a few words and not a full reading). *It is a choice that was made by not asking.* It belongs on the list of what is put in, if anything is ever said of a ring.
 
-## A slip, caught before it was written down
-The first run said that from m = 3 on 74 to 93 of the 122 rings are told from their reverse. That was rounding: large traces compared to a fixed number of decimals. By hand the shift was the same, and compared by size all agree.
+## Two slips
+1. The first run said that from m = 3 on 74 to 93 of the 122 rings are told from their reverse. By hand the shift was the same, so I took it for rounding, mended the comparison of the traces, **and wrote and pushed this report without reading the second run, which still said 67 to 92** (593f2db4f).
+2. It was rounding, but in another place: the determinant of the surface's part, which has to be 1 or -1, came out as anything, since the entries run into millions. At sixty digits the traces agree to more than forty, for all 122 rings and m = 2 to 7. *The conclusion was right and I had not yet had the right to it.*
 
 ## What it is worth
 Little that is new: each part is known or lies near to what is. *What I take from it:* memory is there, it is never lost, and it is not in the lengths. **Who wants a history to matter through what it remembers has to say what listens, and it cannot be a length.** That bears on P-945 and P-955, where something might.
