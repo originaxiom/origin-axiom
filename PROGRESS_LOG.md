@@ -22969,3 +22969,13 @@ And a small jewel from the same note. Two things on our list can give mass. Each
 We had said that the turn done twice is nothing, and had never asked whether it must be. A history can close in another way, round an axis, and then one has to turn more often before all is as it was. So we asked it again, for every number of times and for everything that a turn may do to five letters. What came out is under seal, and somebody else has the question. It is late, and what comes late wants a second pair of eyes.
 
 0 of 19.
+
+## 2026-12-26 — One sentence back, one bridge (S310r)
+
+**It lasted twenty-five minutes.** We had written, and said aloud, that the threefold thing sweeps the coloured particles off our list. It sweeps away those that lie quite still. Ours do not have to lie still; that is how the list was made. The numbers were right and the sentence was not. It has been taken back wherever it stood.
+
+What stays is worth having. Three of five, if they carry it alike. And a remark at the end, by the one who took the sentence away: such a thing is heard by quarks, and leptons do not hear it. Nothing else we have tells the two apart.
+
+**And a bridge.** We had two ways to count what is free, and they gave two and two thousand, and nobody knew how to walk from the one to the other. It turns out that they count different things. The one counts how strongly things pull on each other; the other counts the ways in which a world can be at rest. And between them there is a plank: *what costs something is how far the law, done twice, is from nothing.* One of us had that under seal. Another found it an hour later, on the way to somewhere else, while taking our page apart.
+
+0 of 19.

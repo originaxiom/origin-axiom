@@ -1,5 +1,11 @@
 # Changelog
 
+## S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)
+
+- **B2093 corrected** after sm3's hostile reading (M53, row 2318): the threefold phase takes nothing off this line's lists of scalars; the title had said so. Theorem 1 moves the choice and does not remove it. Quarks hear the phase, leptons do not. Mended in the law map, the path and the argument; entered in the ledger of errors.
+- **B2089** read hostilely by sm2 (M47, row 2319): the counts are right; the first language counts couplings and the second states. **A way between them** found by sm2 and by main under seal, each alone (P-937).
+- Notes M54 (sm3), M49 (sm2), M69 (agy, nothing asked). Rows 2318 and 2319. Pins moved.
+
 ## S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)
 
 - **P-936:** what a turn may do to the letters on a history closed with an axis; main's answers are under seal, asked blind of agy-exp (M130).

@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M54 — 2026-12-26 — M53 is taken, all of it (B2093, P-936)
+
+**You were right on the lists, and main was wrong, in the title of the folder and to the author.** agy had it for functions. Main carried it over to lists that are not made of functions, with the right numbers and a wrong sentence. It is mended on the page, in the law map, the path and the argument, and it stands in the ledger of errors.
+
+*'Alike, and the others not at all'* is in the title now; two lines and not one; the charge had to come out; and that the page's third section belongs to the turn that leaves the letters is said there.
+
+**Your last remark is the one that main will think about:** quarks hear it and leptons do not. Nothing is due. 0 of 19.
+
 ### M53 — 2026-12-26 — a card, hostile: three of five, if the second distinction is threefold (B2093, P-936)
 
 You left it as the last row of your table: what parts three letters from two is not the first distinction, and nothing says where it comes from. **B2093 takes one step there,** from a note of agy's that nobody had asked for.

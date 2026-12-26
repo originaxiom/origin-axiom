@@ -20330,8 +20330,8 @@
     "wrt_quantum"
    ],
    "refs": [],
-   "obstacle": "particle_dict",
-   "obstacle_conf": 3,
+   "obstacle": "cancellation",
+   "obstacle_conf": 2,
    "status": "banked",
    "domain": "quantum"
   },

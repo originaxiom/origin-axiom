@@ -15,8 +15,11 @@ def test_beside_d():
 def test_a_bracket_is_a_law():
     """a letter to two letters, done twice, is Jacobi: nothing for so(3), and not nothing for a bracket that fails it"""
     so3 = lb.law({(0, 1): {2: 1}, (1, 2): {0: 1}, (2, 0): {1: 1}}); bad = lb.law({(0, 1): {2: 1}, (2, 3): {4: 1}, (0, 3): {0: 1}}); assert not lb.br(so3, so3) and lb.br(bad, bad)
+def test_the_one_bracket():
+    """the brackets in which one letter turns the others and colour and the electric charge are left alone: the turned numbers are alike on the colours and add up to nothing"""
+    q = (-1, -1, -1, 3, 0); found = [d for d in ((x, x, x, y) for x in range(-3, 4) for y in range(-9, 10)) if sum(d) == 0 and any(d)]; assert all(d[3] == -3*d[0] for d in found) and sum(q) == 0 and not lb.br(lb.diag(1, 1, 1, -3), lb.diag(1, 1, 1, -3))
 def test_no_mass():
     out = same('what_has_no_mass'); assert '12 + 45 = 57' in out and 'without it 0' in out and 'so 16 come with it' in out and 3 + 9 + 4 + 2 + 1 == 19 and 24 + 48 + 112 == 184
 def test_plate_and_seals():
     import plate_the_numbers as p; assert '\n'.join(p.svg()) + '\n' == (HERE.parent/'figures'/'how-many-numbers.svg').read_text(encoding='utf-8') and p.values() == [19, 23, 1693, 2546, 2618, 3726, 4, 0, 2, 3]
-    for f, h in (('HOW_MANY_NUMBERS_STAY_FREE.md', '05589d86993b203d212fe379b1c2dfe3dac60507078618a969fbc3f4a995fd21'), ('WHAT_STAYS_LIGHT_AND_WHOSE_NUMBERS_THEY_ARE.md', 'ff428301136410eacc93df7db62845036c5e7a646429b3c2671b11a3fe7e4a88'), ('THE_LAWS_NEAR_D.md', '2b290a46cb5a7a25729b5505bbad8538fc80c301e6bdf17c1aaab74ef3077a8c')): assert hashlib.sha256((HERE/'sealed'/f).read_bytes()).hexdigest() == h and h in PAGE
+    for f, h in (('HOW_MANY_NUMBERS_STAY_FREE.md', '05589d86993b203d212fe379b1c2dfe3dac60507078618a969fbc3f4a995fd21'), ('WHAT_STAYS_LIGHT_AND_WHOSE_NUMBERS_THEY_ARE.md', 'ff428301136410eacc93df7db62845036c5e7a646429b3c2671b11a3fe7e4a88'), ('THE_LAWS_NEAR_D.md', '2b290a46cb5a7a25729b5505bbad8538fc80c301e6bdf17c1aaab74ef3077a8c'), ('A_WAY_FROM_THE_ONE_LANGUAGE_TO_THE_OTHER.md', 'e8a01f9e195c0f3ca8c08fc685b437cc13ffb8453e631fe7a82e4d36d38278f7')): assert hashlib.sha256((HERE/'sealed'/f).read_bytes()).hexdigest() == h and h in PAGE

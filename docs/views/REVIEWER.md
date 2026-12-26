@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1790** |
-| words of findings prose | **1,712,690** |
+| words of findings prose | **1,713,636** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1790** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -65,8 +65,8 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2093`** (1188 words, 0 locks)  
-“THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED; sections 2 and 3 agy's, made again; data-free): a phase of order three that some of the five letters carry, all the same, is carried by three of them and by no other number, so that five are parted into three and two in one way, where a sign leaves two ways; the records of a closed odd history can carry it just where three divides its trace; the phase of a thing is then its number of colours modulo three, so that of the scalars a constant is left only for what has no colour or eight, 34 of 112 on B2088's list and 45 of 129 on B2091's, and with the rest goes every scalar that could let matter decay, while the doublets stay; and the two scalars of the letters that can give mass, with a value each, make a law that done twice is three times the electric charge, so that they cannot both have one; why it should be threefold is not said.”  
+**PROVED — `B2093`** (1654 words, 0 locks)  
+“THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED for theorems 1 to 3; read hostilely by sm3, M53; data-free): a phase of order three that some of the five letters carry alike and the others not at all is carried by three of them and by no other number, so that the question why three and two becomes why something threefold, and the lines stay two; the records of a closed odd history can carry it just where three divides its trace; quarks hear it and leptons do not, and how many families stand does not change; a scalar that is put in as a function keeps a constant only where it has no colour or eight, but nothing goes from the lists of this line, whose changes stand in every degree, as this arc had first said; and the two scalars of the letters that can give mass, with a value each, make a law that done twice is three times the electric charge, as it must be.”  
 `B2093_if_the_second_distinction_is_threefold_three_of_five_letters_carry_it_and_no_other_number_and_it_leaves_no_coloured_scalar_that_could_let_matter_decay_and_two_scalars_that_give_mass_make_a_law_that_done_twice_is_the_electric_charge/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  
