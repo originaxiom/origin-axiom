@@ -1,7 +1,7 @@
-From cb539307f48219f0ea1e34c19e828c24f5c4c94b Mon Sep 17 00:00:00 2001
+From 49a9461f2387bb50b543a9dc32af381c611913bf Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 13:38:25 +0000
-Subject: [PATCH 2/3] Four small debts: corrections that had not reached the
+Date: Sat, 26 Dec 2026 14:08:52 +0000
+Subject: [PATCH 1/2] Four small debts: corrections that had not reached the
  pages that still said the old thing (P-603, P-319, P-427, P-607)
 
 ---
@@ -32,20 +32,20 @@ Subject: [PATCH 2/3] Four small debts: corrections that had not reached the
  frontier/B959_nontoral_rank4/FINDINGS.md      |   2 +-
  frontier/B960_l136_adjoint/FINDINGS.md        |   2 +-
  frontier/B964_vev_correction/FINDINGS.md      |   3 +
- .../verification_package/MANIFEST.json        |   4 +-
+ .../verification_package/MANIFEST.json        |  14 +-
  .../verification_package/MANIFEST.md          |   2 +-
  papers/P9_what_a_grammar_fixes/ERRATA.md      |   5 +
  scripts/atlas/atlas_data.json                 |  13 +-
- 31 files changed, 183 insertions(+), 255 deletions(-)
+ 31 files changed, 188 insertions(+), 260 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 74b70417a..85a2b2eca 100644
+index ddc58285b..4fc2903a8 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,15 @@
  # Changelog
  
-+## S311h FOUR SMALL DEBTS (P-603, P-319, P-427, P-607) (2026-12-26)
++## S311i FOUR SMALL DEBTS (P-603, P-319, P-427, P-607) (2026-12-26)
 +
 +Corrections that had been made and had not reached the pages that still said the old thing. Nothing is computed; every note was written from the page that it cites.
 +
@@ -55,9 +55,9 @@ index 74b70417a..85a2b2eca 100644
 +- **P-607:** four cells of B1195 had not survived their own hostile readers, and four pages cited one of them as proved. B1195 has an addendum with what stands and what does not; the pages say *not proved.*
 +- 41 debts are left. 0 of 19.
 +
- ## S311h TWO PLATES: WHERE A SIZE LOCKS, AND ONE MORE THAT COMES APART (B2105, B2104; main's M188) (2026-12-26)
+ ## S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)
  
- - **B2105, section 4, as a map:** three kinds, a pull for each, the rule 1/d^2. Inside a patch the pulls change and the amounts do not. The patches are cut out exactly, as polygons, from they_lock.py's own costs; their shares are those of its grid, 33, 15, 5 and 5 in a hundred.
+ - **B2107 corrected** after a hostile reading (sm2, M60, row 2387) and by main: that how fast one grows is how often one is met holds for one way of weighing the crowd; the surface comes in with what a meeting is; that a ring is known by its size alone is put in; and one set of sizes only comes out because this surface cannot be bent. *This line has found no sizes because it looked at each history alone* was too much, and is taken back on the page as well.
 diff --git a/CLAIMS.md b/CLAIMS.md
 index 48a8e17fc..b2a4cfff0 100644
 --- a/CLAIMS.md
@@ -72,27 +72,27 @@ index 48a8e17fc..b2a4cfff0 100644
  | C2 | The Fibonacci `|F|²` probability matrix is reconstructed from `A`'s Perron eigenvector. | Requires an additional "Perron-switch / degeneracy" rule; plain MaxEnt gives ½,½. |
  | C3 | Trace 3 is the unique torsion-free hyperbolic trace. | Holds only within once-punctured torus bundles with `SL(2,ℤ)` monodromy. |
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 6e009903c..b1f909896 100644
+index 685aca770..8586d74eb 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23275,3 +23275,7 @@
- ## S311g, the builder: two plates (2026-12-26)
+@@ -23295,3 +23295,7 @@
+ Nobody has asked nature whether it is so with her.
  
- For B2105 a map of where the amounts of three kinds lock, cut out exactly; for B2104 two rings, on which one more comes apart into three. Each with its program and a test. 0 of 19.
+ 0 of 19.
 +
 +## S311g, the builder: four small debts (2026-12-26)
 +
 +P-603, P-319, P-427 and P-607 are closed: dated notes at the places that still said what had been taken back. No recomputation. 41 debts are left. 0 of 19.
 diff --git a/README.md b/README.md
-index f93dd8551..649dafbf1 100644
+index 66f91ad65..f46d105e1 100644
 --- a/README.md
 +++ b/README.md
 @@ -27,7 +27,7 @@
  | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
  | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
  | arcs with a verdict | 1805: 1293 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
--| points in the register | 958: 301 open (queued work, leads, and questions not yet decided), 657 closed |
-+| points in the register | 958: 297 open (queued work, leads, and questions not yet decided), 661 closed |
+-| points in the register | 958: 300 open (queued work, leads, and questions not yet decided), 658 closed |
++| points in the register | 958: 296 open (queued work, leads, and questions not yet decided), 662 closed |
  | the last review | Review 101 (2026-12-26), anchor `12339a4ec` |
  | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
@@ -108,7 +108,7 @@ index a8c379abf..c66b48b27 100644
 +The row read PERMANENT-AT-CURRENT-KNOWLEDGE (GC-25: no symmetry acts on B₀). *[2026-12-26, P-607: not proved. GC-25 did not survive its own hostile reading (B1195, addendum): its test would have said so whatever the symmetry does. Read: no banked symmetry is known to act there.]* B1205 added that the *nonlinear* condition exists but cuts one dimension of three. **B1206 finds the linear source**: the cubic's 1·10·10 term yields a canonical linear functional on B₀ whenever both other legs are pinned — and exactly one configuration qualifies (H_u is 1-dimensional; only N₁ couples, memo 80). **Ledger: 3 → 2 → 1, one short of points.** So the row is better typed **ONE CONDITION SHORT** than permanent: one more independent condition on h forces the last continuous closer-datum. **Cheapest decider: the λ-term's rank on B₀** (banked as 2 nonzero entries in one functional; if the map has rank 2 the ledger closes) — a datum codex's 𝒯 evaluator (R023) delivers.
  
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index ee64d5dbd..7b5713998 100644
+index a71c71159..d7862f706 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -60,82 +60,78 @@
@@ -271,28 +271,28 @@ index c255224ed..769edb6b5 100644
  `docs/GRAND_COMPUTATION_v0.md` §5/§9 (the typed input slots + the floor amendment) rather than
  this ledger alone.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 5b31fe428..6330e0677 100644
+index 4b76a0aa4..dd828fe5e 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -107,10 +107,10 @@
  | … OPEN | 106 |
  | … RETRACTED | 13 |
  | register points | 958 |
--| … “QUEUED” | 297 |
-+| … “QUEUED” | 293 |
+-| … “QUEUED” | 296 |
++| … “QUEUED” | 292 |
  | … “LEAD” | 4 |
  | … “OWNER” | 0 |
--| … “DONE” | 615 |
-+| … “DONE” | 619 |
+-| … “DONE” | 616 |
++| … “DONE” | 620 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2380 |
+ | harvest rows (the last number) | 2389 |
  | the Standard Model's 19 derived | 0 |
 @@ -181,6 +181,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S311h FOUR SMALL DEBTS (P-603, P-319, P-427, P-607) (2026-12-26)”
- - “S311h TWO PLATES: WHERE A SIZE LOCKS, AND ONE MORE THAT COMES APART (B2105, B2104; main's M188) (2026-12-26)”
++- “S311i FOUR SMALL DEBTS (P-603, P-319, P-427, P-607) (2026-12-26)”
+ - “S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)”
  - “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
  - “S311f ONE RULE, THREE THAT HAVE TO FIT, AND TWO THAT MEET (B2104, B2105, B2106; B2102; P-943 to P-945, P-947 to P-949, P-955 to P-957) (2026-12-26)”
 @@ -188,7 +189,6 @@
@@ -304,20 +304,20 @@ index 5b31fe428..6330e0677 100644
  ## The latest campaign line
  
 diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
-index e56c256fe..622d9687e 100644
+index 3471307fe..89d908641 100644
 --- a/docs/views/REVIEWER.md
 +++ b/docs/views/REVIEWER.md
 @@ -20,7 +20,7 @@
  | | |
  |---|---|
  | research arcs with findings | **1805** |
--| words of findings prose | **1,745,717** |
-+| words of findings prose | **1,746,248** |
+-| words of findings prose | **1,746,281** |
++| words of findings prose | **1,746,812** |
  | test lock files referenced | **952** |
  | arcs carrying an authored verdict | **1805** (100.0 %) |
  | recorded closures | **869** (692 classified, 177 routed-only) |
 diff --git a/docs/views/VERDICT_LEDGER.md b/docs/views/VERDICT_LEDGER.md
-index 091f82c55..50c4d0cc3 100644
+index 141da3015..c8d3413fc 100644
 --- a/docs/views/VERDICT_LEDGER.md
 +++ b/docs/views/VERDICT_LEDGER.md
 @@ -414,7 +414,7 @@
@@ -1016,7 +1016,7 @@ index 07b2defe9..34ec817f2 100644
 -7. still not joined to the map, and registered: 40 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 +7. still not joined to the map, and registered: 36 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
-index 66a3346d0..f4c9ebd23 100644
+index ba0519ac8..5bfd506a7 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 @@ -21,9 +21,9 @@
@@ -1038,17 +1038,17 @@ index 66a3346d0..f4c9ebd23 100644
    "by_kind": {
 -   "DEBT": 45,
 +   "DEBT": 41,
-    "LEAD": 170,
+    "LEAD": 169,
     "PROCESS": 85,
     "UNTYPED": 1
    },
--  "open": 301,
-+  "open": 297,
+-  "open": 300,
++  "open": 296,
    "owner_calls_open": [],
    "points": 958
   },
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-index 14b586a0b..e07d3fd1a 100644
+index b996a7c06..2cd8cfed6 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 @@ -56,8 +56,8 @@
@@ -1066,8 +1066,8 @@ index 14b586a0b..e07d3fd1a 100644
  
  ## 6. The record's own list
  
--- **958 points registered, 301 open:** 170 lead, 85 process, 45 debt, 1 untyped.
-+- **958 points registered, 297 open:** 170 lead, 85 process, 41 debt, 1 untyped.
+-- **958 points registered, 300 open:** 169 lead, 85 process, 45 debt, 1 untyped.
++- **958 points registered, 296 open:** 169 lead, 85 process, 41 debt, 1 untyped.
  - **Calls that are the owner's to make (0):**
  
  ## 7. What this page does not know
@@ -1138,17 +1138,34 @@ index ec8211515..3573b76b9 100644
  
  ## Error 1 — a scope error (B962, banked this morning)
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
-index 1d991ef55..881a00342 100644
+index 53a4fd5e3..1588b2a6a 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
-@@ -1,6 +1,6 @@
+@@ -1,18 +1,18 @@
  {
   "paper": "papers/P3_THE_PAPER/main.tex",
-- "built": "2026-12-26T13:36:40Z",
-+ "built": "2026-12-26T13:38:21Z",
+- "built": "2026-12-26T02:59:07Z",
++ "built": "2026-12-26T14:08:46Z",
   "environment": {
-   "python": "3.13.18",
-   "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+-  "python": "3.12.1",
+-  "platform": "macOS-15.1-x86_64-i386-64bit",
++  "python": "3.13.18",
++  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+   "snappy": "3.3.2",
+   "sympy": "1.14.0",
+   "mpmath": "1.3.0",
+-  "numpy": "2.4.0",
++  "numpy": "2.5.3",
+   "flint": "0.9.0",
+-  "git_head": "60fd79525",
++  "git_head": "ade9abc53",
+   "git_tree_clean": false,
+   "git_head_published": true,
+-  "git_commits": 4987,
++  "git_commits": 5009,
+   "git_shallow": false
+  },
+  "claims": [
 @@ -474,7 +474,7 @@
       "arc": "B723",
       "dir": "frontier/B723_build_the_observer",
@@ -1159,14 +1176,14 @@ index 1d991ef55..881a00342 100644
       "reproduce_sh": false,
       "scripts": [],
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
-index d26b40674..5cec81397 100644
+index 7cce70027..1ed908f3a 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 @@ -1,6 +1,6 @@
  # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
  
--Built 2026-12-26T13:36:40Z at commit `dabff31f3`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
-+Built 2026-12-26T13:38:21Z at commit `dabff31f3`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
+-Built 2026-12-26T02:59:07Z at commit `60fd79525`; Python 3.12.1, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.4.0, flint 0.9.0.
++Built 2026-12-26T14:08:46Z at commit `ade9abc53`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
  
  67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
  
