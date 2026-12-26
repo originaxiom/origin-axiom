@@ -1,0 +1,8 @@
+keeping away as 1/d   : 66 rings of up to 12 places, every arrangement gone through; not as a history writes them: 0
+keeping away as 1/d^6 : 66 rings of up to 12 places, every arrangement gone through; not as a history writes them: 0
+keeping away as e^-d  : 66 rings of up to 12 places, every arrangement gone through; not as a history writes them: 0
+one more on a row that has p taken in every s places, all p and s up to 8, rows of several lengths: 147 ; made of just s pieces of the next kind, spread as evenly as can be among the old ones: exceptions 0
+30 places, 10 taken: baabaabaabaabaabaabaabaabaabaa, steps 3 3 3 3 3 3 3 3 3 3
+30 places, 11 taken: baabaabaababaabaabaababaabaaba, steps 3 3 3 2 3 3 3 2 3 3 2
+35 places, 14 taken: baababaababaababaababaababaababaaba, steps 3 2 3 2 3 2 3 2 3 2 3 2 3 2
+35 places, 15 taken: baabababaabababaabababaabababaababa, steps 3 2 2 3 2 2 3 2 2 3 2 2 3 2 2

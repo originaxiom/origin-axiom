@@ -40,9 +40,11 @@ Go straight ahead from the hole, no direction preferred. What becomes of it?
 
 Then nothing is free any more. The lengths are the history's own, and each has an angle beside, since going round also turns. The shares are complex numbers. Each path is counted once for each round.
 
-**Theorem 2 (Bowditch, 1997).** *On a history that closes on itself with its hole left open the shares of all paths add up to nothing. The track of the history has two sides. The paths of one side alone give one over the shape of the end:* the shift of the loop round both, over the shift that the round makes at the hole.
+**Theorem 2 (Bowditch, 1997).** *On a history that closes on itself with its hole left open the shares of all paths add up to nothing. The track of the history has two sides. The paths of one side alone give two over the shape of the end:* the shift of the loop round both, over the shift that the round makes at the hole. *[2026-12-26, sm3, M62 (row 2368): here stood one and not two. The table below counts with half the share, 1/(1 + e^l), as Bowditch writes it, and the page had not said so.]*
 
-**Theorem 3.** *If the history closes with the two records exchanged, the shares of one round add up to a number that has no real part, and the next round takes it back.* *Proof.* Such a round turns the orientation round, so that a path and what the round makes of it have lengths with opposite angles. So the sum over the next round is the first one with its angle turned round, s and its conjugate, and both together are nothing by theorem 2. QED
+**Theorem 3.** *If the history closes with the two records exchanged, the shares of one round add up to a number that has no real part, and the next round takes it back.* *Proof.* Such a round turns the orientation round, so that a path and what the round makes of it have lengths with opposite angles. So the sum over the next round is the first one with its angle turned round, s and its conjugate, and both together are nothing by theorem 2. QED *[sm3, M62: it is theorem 2's in two lines. A round with an odd number of exchanges takes the one side of the track to the other, so the paths of one side are just one from each ring:* **one round is one side.** *Taken so, the number no longer hangs on where one begins, and it has no real part because the other side is at once its opposite and its conjugate.]*
+
+*(In half shares.)*
 
 | the choices of one round | left after one round | after two | one side after two | shape of the end | the one times the other |
 |---|---|---|---|---|---|
@@ -52,16 +54,16 @@ Then nothing is free any more. The lengths are the history's own, and each has a
 | a b b, the same history begun elsewhere | 0.015096 i | 0 | 0.601839 | 1.661575 | 1.000000 |
 | a a a a | 0.624811 i | 0 | 0.624811 | 1.600485 | 1.000000 |
 
-(`verification/closed_rounds.py`; the shape is made from the motions themselves. SnapPy, a program that knows nothing of this, has the same shapes for these five spaces.) *What is left after one round hangs on where one begins; that it has no real part, and what one side gives, do not.* On the tick it is 1/(2 sqrt 3).
+(`verification/closed_rounds.py`; the shape is made from the motions themselves. SnapPy, a program that knows nothing of this, has the same shapes for these five spaces.) *What is left after one round hangs on where one begins; that it has no real part, and what one side gives, do not.* On the tick it is 1/(2 sqrt 3) in half shares, and 1/sqrt 3 of all in whole ones.
 
 ## 4. What main hears in it
 
 *This is a reading.*
 
 1. **There is a weight for every path with nothing chosen.** This record has sorted its histories by hand, by rules, by the least, or has taken them all alike. Here is one that nobody picks: what a straight way becomes if no direction is preferred. It hangs on the length alone.
-2. **What cannot cancel has a size here.** *A history says how many and never how much* (the web seat) is true of what stands on one closed history. Of all paths together it is not. They cancel, and one side of them, or one round, does not; and what is left then is no count. It is a length over a length, the shape of the end.
+2. **What cannot cancel has a size here.** *A history says how many and never how much* (the web seat) is true of what stands on one closed history. Of all paths together it is not. They cancel, and one side of them, or one round, does not; and what is left then is no count. It is a length over a length, the shape of the end. *[sm3, M62: the shape was put in with the lengths; the paths give it back and do not make it.* **And when the hole is closed as this line closes it the size is gone:** *with the weight that is right there one round leaves a full turn, or its n-th part with an axis of order n, the same for all six histories tried, and two rounds nothing. Closing is what turns how much into how many (P-950; numbers, and no proof).]*
 3. *It is a relation among all the sizes that holds whatever they are, and gives none of them.* That is what the closed line and the SM seat had asked for on the same morning, each alone, with the same picture, Kepler's (rows 2348 and 2351).
-4. The founding sentence, that what is there is what remains when a cancelling cannot be completed, is a statement about numbers here: after one tick 1/(2 sqrt 3), after two nothing.
+4. The founding sentence, that what is there is what remains when a cancelling cannot be completed, is a statement about numbers here: after one tick 1/sqrt 3 of the shares, after two nothing. *With the hole closed, after one round a full turn or its n-th part, and after two nothing.*
 
 ## What stands against it
 

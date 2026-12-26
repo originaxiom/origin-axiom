@@ -1,0 +1,6 @@
+keeping away as 1/d      pushed left : the step from one to the next, in turns, at the 3rd, 20th, 60th, 200th: 0.499 0.428 0.393 0.391 ; over the last fifty: 0.381, spread 0.0004 (golden: 0.3820, 0.6180)
+keeping away as 1/d      pushed right: the step from one to the next, in turns, at the 3rd, 20th, 60th, 200th: 0.501 0.572 0.607 0.609 ; over the last fifty: 0.619, spread 0.0004 (golden: 0.3820, 0.6180)
+keeping away as 1/d^3    pushed left : the step from one to the next, in turns, at the 3rd, 20th, 60th, 200th: 0.499 0.500 0.406 0.389 ; over the last fifty: 0.380, spread 0.0005 (golden: 0.3820, 0.6180)
+keeping away as 1/d^3    pushed right: the step from one to the next, in turns, at the 3rd, 20th, 60th, 200th: 0.501 0.500 0.594 0.611 ; over the last fifty: 0.620, spread 0.0005 (golden: 0.3820, 0.6180)
+keeping away as e^(-3d)  pushed left : the step from one to the next, in turns, at the 3rd, 20th, 60th, 200th: 0.499 0.500 0.571 0.612 ; over the last fifty: 0.619, spread 0.0005 (golden: 0.3820, 0.6180)
+keeping away as e^(-3d)  pushed right: the step from one to the next, in turns, at the 3rd, 20th, 60th, 200th: 0.501 0.500 0.429 0.388 ; over the last fifty: 0.381, spread 0.0005 (golden: 0.3820, 0.6180)

@@ -57,6 +57,8 @@ Of all 65,535 words of up to fifteen letters those that do it are just those of 
 
 Of the four ways in which two things can be odd or even one cannot be had: it would need two middles.
 
+*[2026-12-26, sm2, M58 (row 2369), and the closed line, K14 (row 2370), each by itself; main again, by hand: these three are the three signs that two records can carry (B2092). The record after a history is such a word with one a and one b more. If the middle is an a it has an even number of a and an odd one of b; if it is a b the other way round; if it lies between, both are odd. That both are even cannot be. So the three of this page and the three of B2092 are one: this one, that one, and both. It explains no families.]*
+
 ## 6. What still remembers?
 
 **Theorem 5.** *(a) A word w that reads the same both ways and is written by no history gives two rings, and each is the other read backwards. The shortest are abba and baab. (b) A ring can be told from itself read backwards only if it has three of each letter at least; and with three b it can just if the three gaps between them are all different.* *Proof.* (a) Backwards, a b w is w b a, which is the ring b a w. For the rest theorem 3. (b) A ring with one b or two has one gap or two, and a ring of two numbers has no direction. Three numbers in a ring are the ring read backwards just if two of them are alike. The least that are all different are 0, 1 and 2: a a b a b b. For the other letter the same. QED
@@ -91,6 +93,8 @@ Undo choices as long as one can: a ring in which no b stands beside a b has come
 ## 9. What it would do to the foundation
 
 *Nothing is changed here.* GENESIS puts in two records (GM1), that elementary updates are the two adds (GM2), and counts that are not negative (GM5d), and keeps the exchange as a move open (GM5c). Asked this way, the adds come out of the first difference and one question; the exchange is not needed as a move, since a history that prefers neither letter is odd by itself; and the counts are numbers of letters. What is put in instead is the question, *what makes the difference disappear when the row is closed to a ring.* Whether that is less, and whether the acts of the record on a state come out as well as its words, is P-948.
+
+**[2026-12-26, agy-002, M168 (row 2365): counted by one rule it is not less.** For the words alone four choices against three; for the tick as an act six against four. *What main had not said:* that nothing else is known of the letters (where a done twice is nothing, theorem 3 fails); that the row is closed to a ring; that words have to be made into acts; and that the exchange is an act all the same, since whatever adds alone can make has the determinant one. **That the exchange is not needed as a move does not stand.** The web seat has another question for the same place (A174, row 2367): *take two rows whose order shows as late as it can.* From that one the two adds come out as acts, and what it costs is asked (P-948).]
 
 ## What stands against it
 

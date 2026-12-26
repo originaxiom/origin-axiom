@@ -1,0 +1,9 @@
+threes tried: 4000 ; the square of what three say is not given by the pairs, or it does not turn round with the ring: 0 ; four that say something new: 0
+pairs that meet: 849 ; the place is the one that the order leaves alone: 849
+pairs that do not meet, and the third that meets both at right angles:
+  lrlrrrr  llllrlr  : lllllrlrrrrrlr, right
+  lllrlr   llrr     : lllrlrrrrrrrrrrlrlllrrrrr, right
+  llrr     lrrrrr   : lllrlrrrrrrrrrrlrlllrrrrr, right
+  llrr     lrrrrrr  : lrrrrlrrrrrrrrrr, right
+  llrrrr   llrlr    : lllrlrlllrrrrrrr, right
+  llllrlr  llrr     : llrr, right

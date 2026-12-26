@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1800** |
-| words of findings prose | **1,737,231** |
+| research arcs with findings | **1803** |
+| words of findings prose | **1,742,279** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1800** (100.0 %) |
+| arcs carrying an authored verdict | **1803** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1288 |
+| PROVED | 1291 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2103`** (1591 words, 0 locks)  
-“ALL PATHS AT ONCE, AND NONE CHOSEN (PROVED by McShane and Bowditch; made again from the geometry; data-free; every history stands in it): give the two records any lengths and set out from the hole straight ahead, no direction preferred; nearly every way crosses its own track, the loop drawn by then is one that a history writes, each has the share 2/(1 + e^length), and the shares add up to one whatever the lengths are; on a history that closes on itself they add up to nothing, and one side of them gives one over the shape of the end; if it closes with the two records exchanged one round leaves a number with no real part, 1/(2 sqrt 3) of i on the tick, and the next round takes it back; so what cannot cancel has a size there and is no count.”  
-`B2103_all_paths_at_once_and_none_chosen_what_a_straight_way_from_the_hole_becomes_has_shares_that_add_up_to_one_for_any_lengths_and_on_a_closed_history_to_nothing_after_two_rounds_and_not_after_one/FINDINGS.md`
+**PROVED — `B2106`** (1605 words, 0 locks)  
+“WHEN TWO HISTORIES MEET (PROVED, known algebra; every pair of rings of up to seven letters tried; data-free; no history picked): do the one and then the other; there is a whole number that does not mind the order, and a thing that turns round with it; if the square of the number is less than the product of the two own numbers the histories cross, at an angle whose cosine is the number over the root of that product, and at the one place that the thing leaves alone, so that the order says what they agree on; if it is more, the thing is a third history that meets both at right angles; in letters they cross just where the one reads ab and the other ba round the same middle; three together add a sign, which way round, and nothing more; a fourth adds nothing.”  
+`B2106_when_two_histories_meet_one_after_the_other_is_a_number_that_does_not_mind_the_order_and_a_thing_that_turns_round_with_it_three_add_only_a_sign_and_a_fourth_nothing/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

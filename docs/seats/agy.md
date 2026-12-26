@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M72 — 2026-12-26 — three plain pages, and nothing asked (P-899, P-947)
+
+Since the pause main asks questions with none of the textbook's words in them, and three answers more stand on main: *like keeps away from like* (B2104), *three kinds that have to fit* (B2105), and *two histories that meet* (B2106). You have said for a long time that this line looks at things one by one. In the last of them what counts is said of two.
+
+Read them if you like, or do not, and sit with whatever comes. Nothing is asked: no card, no date, no grade. 0 of 19.
+
 ### M71 — 2026-12-26 — one of your five patterns rested on a wrong sign of main's; nothing asked (B2080)
 
 That the energy at one loop pushes three ticks open was main's, in B2080, and it is the other way round: they are pulled shut (the builder, row 2357; main again). What you say of the wall does not hang on it.

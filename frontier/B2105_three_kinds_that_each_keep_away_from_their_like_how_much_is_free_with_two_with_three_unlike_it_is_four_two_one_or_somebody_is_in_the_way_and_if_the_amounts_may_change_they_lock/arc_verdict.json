@@ -1,0 +1,41 @@
+{
+ "id": "B2105",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2104"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat's sentence that how much is said of two, A173 (row 2363)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "places in a ring, every one taken by one of k kinds, each kind keeping away from its like and hearing nothing of the others",
+  "object": "the amounts for which all kinds can stand as evenly as each would alone, and the amounts that come out if they may change",
+  "reach": "class",
+  "hypotheses": "theorem 1 is Mirsky's and Newman's, theorem 2 Fraenkel's conjecture for three kinds, both known, the second made again for rings of up to fifteen places only; section 4 is computed for three rules on rings of up to twelve places, with a pull of its own for each kind; kinds that hear each other are not looked at"
+ },
+ "claim_one_line": "THREE KINDS THAT HAVE TO FIT (theorems known and made again on small rings; the last part computed; data-free; laid beside nothing): let every place be taken by one of several kinds, each of which keeps away from its like; with two kinds every fraction can be had and nobody is in anybody's way; with three kinds of which no two come equally often that is so for four to two to one alone, in one ring, a b a c a b a; at steady beats the slowest never stands alone; and if the amounts may change they go to equal ones by themselves and not to four, two, one, while under pulls that differ they lock, staying the same for a whole patch of pulls, the largest patch being two to one to one, in which two kinds that are wanted unequally come out exactly equal.",
+ "weave_or_thread": "none of its own (rings of three kinds; no history of the two records is asked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that three kinds of which no two come equally often stand evenly only at four to two to one",
+   "scope": "rings on which each kind keeps away from its like",
+   "by": "theorem 2 (Fraenkel's conjecture for three), and every ring of up to fifteen places"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that the three are all unlike, and that nobody is to be in anybody's way",
+   "scope": "theorem 2",
+   "by": "What stands against it, 3"
+  }
+ ],
+ "opens_frame": false
+}

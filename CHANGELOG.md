@@ -1,5 +1,17 @@
 # Changelog
 
+## S311f ONE RULE, THREE THAT HAVE TO FIT, AND TWO THAT MEET (B2104, B2105, B2106; B2102; P-943 to P-945, P-947 to P-949, P-955 to P-957) (2026-12-26)
+
+- **B2104 (PROVED** for still rows, known mathematics made again; computed for growth): like keeps away from like. For every fraction the least is the ring that a history writes, however strong the rule is; one more falls apart into equal parts; one after the other they take turns, with one free choice.
+- **B2105 (PROVED,** known, made again on small rings; the locking computed): with two kinds every fraction can be had; three of which no two are equally many are out of one another's way at 4 : 2 : 1 alone; if the amounts may change they lock, mostly at 2 : 1 : 1.
+- **B2106 (PROVED,** known algebra, tried on all pairs of rings of up to seven letters): one history after another is a whole number that does not mind the order, and a thing that turns round with it; they cross where the one reads ab and the other ba round the same middle; three add a sign, a fourth nothing. The question is the web seat's.
+- **B2102, section 9, corrected** after a strict count (agy-002, M168, row 2365): the rule is no shorter than the two moves, and the exchange stays an act.
+- *The argument:* its field of matter is two fields, one family and two; of seven other worlds two cost the same.
+- **B2103 mended** after a hostile reading (sm3, M62, row 2368): one side of all paths gives two over the shape of the end, in whole shares; one round is one side; and with the hole closed what is left is a whole turn or its n-th part (P-950).
+- *Does the rule of B2102 force a line of the argument?* No, twice (sm2, M58, row 2369; the closed line, K14, row 2370).
+- Rows 2364 to 2370: the SM seat, agy-002, agy-exp, the web seat (A174), sm3, sm2, the closed line. New points P-956 and P-957. Three entries in the ledger of errors. The index of what was taken back is current again, B2045 to B2106.
+- Notes M58 (sm2, the author's question; in), M59, M63 (sm3, hostile), M17 (the closed line, hostile), M142 (agy-exp, blind), M169 (agy-002, strict), M123, M171, M72, M188. Pins moved.
+
 ## S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)
 
 The author wants none of the day's leads forgotten. The seats' pages of thought were read once more beside P-943 to P-950, for what is not in those rows.

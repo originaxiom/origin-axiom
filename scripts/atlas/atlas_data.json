@@ -20480,7 +20480,8 @@
    "refs": [
     "B530",
     "B532",
-    "B535"
+    "B535",
+    "K14"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 2,
@@ -20499,6 +20500,44 @@
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2104": {
+   "slug": "like keeps away from like one plain rule gives what histories write and one more falls into equal parts and if it grows it takes turns with one free choice left or right",
+   "motifs": [
+    "choice",
+    "golden",
+    "quasicrystal",
+    "wrt_quantum"
+   ],
+   "refs": [
+    "B544"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "dead",
+   "domain": "arithmetic"
+  },
+  "B2105": {
+   "slug": "three kinds that each keep away from their like how much is free with two with three unlike it is four two one or somebody is in the way and if the amounts may change they lock",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "selector",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "dynamics"
+  },
+  "B2106": {
+   "slug": "when two histories meet one after the other is a number that does not mind the order and a thing that turns round with it three add only a sign and a fourth nothing",
+   "motifs": [
+    "coupling",
+    "trace_map",
+    "kappa"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "physics"
   },
   "B210": {
    "slug": "dual mckay hyperbolic",

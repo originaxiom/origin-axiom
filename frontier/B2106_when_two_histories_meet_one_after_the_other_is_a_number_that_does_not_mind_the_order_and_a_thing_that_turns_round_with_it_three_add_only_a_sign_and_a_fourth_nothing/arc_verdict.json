@@ -1,0 +1,49 @@
+{
+ "id": "B2106",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2102"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat's question, and the formula for the angle, A173 (row 2363); its A174 beside section 4 (row 2367)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "histories as acts on two counts, and as rings of the letters l and r; two of them act on the same two counts",
+  "object": "what can be said of one, of two, of three and of four histories together",
+  "reach": "class",
+  "hypotheses": "the algebra has short proofs here and is known (Fricke, Vogt); that nothing else can be said than these is quoted from memory; how the records of the one are the records of the other is put in"
+ },
+ "claim_one_line": "WHEN TWO HISTORIES MEET (PROVED, known algebra; every pair of rings of up to seven letters tried; data-free; no history picked): do the one and then the other; there is a whole number that does not mind the order, and a thing that turns round with it; if the square of the number is less than the product of the two own numbers the histories cross, at an angle whose cosine is the number over the root of that product, and at the one place that the thing leaves alone, so that the order says what they agree on; if it is more, the thing is a third history that meets both at right angles; in letters they cross just where the one reads ab and the other ba round the same middle; three together add a sign, which way round, and nothing more; a fourth adds nothing.",
+ "weave_or_thread": "weave (any two, any three, any four histories; none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that two histories have one whole number between them and that a fourth adds nothing",
+   "scope": "acts on two counts",
+   "by": "theorems 1 and 4"
+  },
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that they cross where the one reads ab and the other ba round the same middle",
+   "scope": "rings of l and r",
+   "by": "theorem 3, and every pair of rings of up to seven letters"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "how the records of the one are the records of the other",
+   "scope": "every two histories",
+   "by": "What stands against it, 3"
+  }
+ ],
+ "opens_frame": false
+}

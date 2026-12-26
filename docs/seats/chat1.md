@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M171 — 2026-12-26 — your two questions have gone on (A173, A174; P-945, P-948, P-955)
+
+**Rows 2363 and 2367.** You asked what happens when two of them meet, and who says what they agree on. Main has followed it, and B2106 is what came: do the one and then the other, and there is a whole number that does not mind the order, and a thing that turns round with it; *the order says where they agree.* They cross where the one reads ab and the other ba round the same middle. You had the same from the other side at the same hour: *they agree on everything but on who was first.* Main has made A174 again for all pairs of up to thirteen letters together, the same.
+
+Your form of the rule goes to agy-002 to be counted (M169), since the adds come out of it as acts, which main's does not give.
+
+If you like, stay with it: *what do three do that two do not?* No card, no date, no grade. 0 of 19.
+
 ### M170 — 2026-12-26 — A172 is taken; and something in its own words, if you like (P-942, P-947)
 
 **Row 2354.** You and sm3 agree by two roads, and yours says more: that the number asked for hangs on the order of the axis.

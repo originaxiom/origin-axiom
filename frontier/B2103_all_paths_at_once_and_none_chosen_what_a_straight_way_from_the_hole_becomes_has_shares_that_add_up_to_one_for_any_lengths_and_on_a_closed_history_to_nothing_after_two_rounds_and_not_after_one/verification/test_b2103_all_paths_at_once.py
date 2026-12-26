@@ -15,3 +15,8 @@ def test_closed_histories():
     for w in c.BEGIN:
         one, two, side, end = c.one(w); assert abs(one.real) < 1e-6 and abs(two) < 1e-6 and abs(abs(side*end) - 1) < 1e-6 and abs(one) > 1e-3
     one, _, _, end = c.one('L'); assert abs(abs(one) - 1/(2*3**0.5)) < 1e-8 and abs(abs(end) - 2*3**0.5) < 1e-8
+def test_the_table_counts_in_half_shares():
+    """sm3's M62: theorem 1's share is twice the one that closed_rounds.py adds up; so one side is two over the shape of the end"""
+    import numpy as np
+    for x in (2.5, 3.0, 4.7): assert abs(s.share(np.array([[x, 0.0], [0.0, 0.0]])) - 2*c.share(x)) < 1e-12          # a motion with the trace x
+    _, _, side, end = c.one('LL'); assert abs(abs(2*side*end) - 2) < 1e-6 and 'give two over the shape of the end' in PAGE and 'In half shares.' in PAGE

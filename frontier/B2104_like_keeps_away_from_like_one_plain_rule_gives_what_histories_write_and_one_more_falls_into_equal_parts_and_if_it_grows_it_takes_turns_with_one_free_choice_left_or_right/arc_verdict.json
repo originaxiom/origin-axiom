@@ -1,0 +1,47 @@
+{
+ "id": "B2104",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2102"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "places in a row, joined to a ring, or on a flat surface, taken or not taken, with a cost between any two that are taken",
+  "object": "every rule by which like keeps away from like and which fades evenly (falls, and falls less and less)",
+  "reach": "class",
+  "hypotheses": "the mathematics is known (Hubbard; Pokrovsky and Uimin; Aubry; Levitov; Douady and Couder; Montgomery) and made again on small rings; that things grow one after the other and slowly is put in, and the tick there is computed for three rules and not proved; a distance is put in"
+ },
+ "claim_one_line": "LIKE KEEPS AWAY FROM LIKE (PROVED for still rows, known mathematics made again; computed for growth; data-free; no history picked): let there be places in a ring, taken and not taken, and let each taken one keep away from every other by any rule that fades evenly; then what is least, for every fraction, is just the ring that a history writes, however strong the rule is; one more that is put in is nowhere, it falls apart into as many equal parts as the fraction has for its lower number; and if they come one after the other round a middle, slowly, the two nearest take turns in coming in for the smaller one, which is the tick, with one free choice in all of it, left or right.",
+ "weave_or_thread": "weave (every fraction and every history, none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that the least arrangement at every fraction is what a history writes, whatever the strength",
+   "scope": "rules that fade evenly, places in a ring",
+   "by": "theorem 1 (Hubbard), and every arrangement of up to twelve places under three rules"
+  },
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that one more falls apart into equal parts",
+   "scope": "long rows at a fraction",
+   "by": "theorem 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "a distance, two kinds of place, the rule, and for the tick that it grows one after the other and slowly",
+   "scope": "what stands in the place of the two moves and of the tick",
+   "by": "section 7"
+  }
+ ],
+ "opens_frame": false
+}

@@ -1,0 +1,3 @@
+keeping away as e^-d    : least at x = 0.5000, y = 0.8660 ; the three simplest ways round are 1.0746, 1.0746 and 1.0746 long
+keeping away as 1/d^6   : least at x = 0.5000, y = 0.8660 ; the three simplest ways round are 1.0746, 1.0746 and 1.0746 long
+keeping away as e^(-d^2): least at x = 0.5000, y = 0.8660 ; the three simplest ways round are 1.0746, 1.0746 and 1.0746 long

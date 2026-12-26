@@ -1,0 +1,8 @@
+2 kinds, rings of up to 15 places: sets of amounts 56 , with no two alike 49 [(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (5, 1), (5, 2), (4, 3), (6, 1)]
+3 kinds, rings of up to 15 places: sets of amounts 51 , with no two alike 2 [(4, 2, 1), (8, 4, 2)]
+4 kinds, rings of up to 15 places: sets of amounts 60 , with no two alike 1 [(8, 4, 2, 1)]
+the ring of 4, 2 and 1, the commonest named a: ['aabacab']
+2 kinds at steady beats, every place taken just once: [(2, 2)] ; the slowest has a partner: True
+3 kinds at steady beats, every place taken just once: [(2, 4, 4), (3, 3, 3)] ; the slowest has a partner: True
+4 kinds at steady beats, every place taken just once: [(2, 4, 8, 8), (2, 6, 6, 6), (3, 3, 6, 6), (4, 4, 4, 4)] ; the slowest has a partner: True
+5 kinds at steady beats, every place taken just once: [(2, 4, 8, 16, 16), (2, 4, 12, 12, 12), (2, 6, 6, 12, 12), (2, 8, 8, 8, 8), (3, 3, 6, 12, 12), (3, 3, 9, 9, 9), (3, 6, 6, 6, 6), (4, 4, 4, 8, 8), (4, 4, 6, 6, 6), (5, 5, 5, 5, 5)] ; the slowest has a partner: True

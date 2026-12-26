@@ -23225,3 +23225,27 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 ## S311e, the builder: what the pages of the pause had besides (2026-12-26)
 
 The pages of thought read beside main's P-943 to P-950: five new rows (P-951 to P-955) and three rows added to. Each asks for a first step and grows old by rule 7. Nothing is verified by it. 0 of 19.
+
+## 2026-12-26 — Who was first (S311f)
+
+We had taken the big words away in the morning, and went on without them.
+
+*Is there a law from which all these histories come?* There is one, and every child has it who has ever had to share a bench: like keeps away from like. It does not matter how strongly. Put them on a ring, let them sit as they like, and they write what histories write. Squeeze one more in, and it is nowhere to be found: it has come apart into equal parts. Let them come one after the other, slowly, and they take turns. That is the tick. Only the first step is free, left or right.
+
+*And how much?* That was where we wanted to go.
+
+With one there are counts. With two there is a how much, and it is free. Three have to fit, and then it is not free any more; and if one lets them move they lock.
+
+Then the web seat put a question that nobody had put. On all our pages there is one history, alone. **What happens when two of them meet, and who says what they agree on?**
+
+So we did the one and then the other, and the other and then the one. Half of what came out did not mind. That half is a whole number. The other half turned round with the order, and it is a thing, and where that thing stands still they meet. *So the order says it.* In letters they cross where the one says ab and the other, round the same middle, ba. At the same hour the web seat had it from the other side: they agree on everything but on who was first.
+
+That is the sentence with which this whole record begins. We had taken it for a beginning. It is also a meeting.
+
+One more history adds which way round. A fourth adds nothing at all.
+
+sm3 had gone over *all paths at once* in the meantime, to break it, and found that we had counted one side in halves. It found something else. With the end of a history left open there is a size there. Close it, and that very number becomes one whole turn. **Closing is what turns how much into how many.** We have closed every history we ever looked at, and wondered why there were no sizes.
+
+And we were counted. The rule that we had been so glad of in the morning costs more than the two moves that it was to replace. Four things had gone in by the back door while we were looking at what came out. *And does it at least force something, a three, a five, a sign?* the author asked. Two went through the page line by line, and neither knew of the other. No. It describes, and it does not explain.
+
+0 of 19.
