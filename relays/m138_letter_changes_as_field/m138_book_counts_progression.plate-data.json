@@ -1,0 +1,49 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M138",
+    "script": "relays/m138_letter_changes_as_field/m138_letter_changes_as_field.py"
+  },
+  "x": {
+    "label": "Theory (1: SM, 2: SU(5) 5bar+15bar, 3: SU(5) 5bar+45+15bar, 4: M137 SU(5) 129, 5: G_SM Q4-36, 6: G_SM 65, 7: M137 G_SM 129)"
+  },
+  "y": {
+    "label": "Free real numbers modulo continuous renamings"
+  },
+  "series": [
+    {
+      "name": "Free real numbers",
+      "points": [
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          54
+        ],
+        [
+          3,
+          105
+        ],
+        [
+          4,
+          269
+        ],
+        [
+          5,
+          299
+        ],
+        [
+          6,
+          1420
+        ],
+        [
+          7,
+          7586
+        ]
+      ]
+    }
+  ]
+}
