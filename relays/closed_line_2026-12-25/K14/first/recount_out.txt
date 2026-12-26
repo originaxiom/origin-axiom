@@ -1,0 +1,5 @@
+(1) closed odd histories of up to eight letters: 42; with room for a sign: 30; of these a kind leaves three on 5, the ways round leave two on 5, the ways of reading two on 30
+(2) as in worlds.py               96 pages: ours 12, two families 18, four families 6, four and one 2, seven as four and three 4, seven as six and one 2
+(2) a letter gives no families    84 pages: ours 12, two families 12, four families 6, four and one 2, seven as four and three 4, seven as six and one 2
+(2) and kinds and signs once      42 pages: ours 3, two families 6, four families 3, four and one 1, seven as four and three 1, seven as six and one 1
+DECISIVE: two families by as many pages as ours or more, four and one by fewer: yes
