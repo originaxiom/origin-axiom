@@ -1,0 +1,2 @@
+closed odd histories to 11 moves, every sign that the turn keeps:
+  218 signs: six letters: 13 forces, 4 real numbers in doublets, 0 in coloured triples | the list of B2101: 12 forces, scalars 32 on a step and 33 on the volume, together 65

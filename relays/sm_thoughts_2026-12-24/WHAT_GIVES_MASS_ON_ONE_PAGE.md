@@ -29,6 +29,8 @@ On three ticks light waves are the same everywhere. A half-turn done twice is -1
 
 *At most one.* A step with the sign is fixed by what it adds along the two records, and one way of adding is only another place for the zero. *An odd number.* T has two points and sees the sign alike at both, so its trace over closed forms with the sign is 2 or -2, and by duality the steps have half of it.
 
+*So what was counted on three ticks holds on every one of these histories* (added 10:52 UTC): six letters leave thirteen forces and one doublet (P-944), and the list of B2101 is twelve forces and sixty-five scalars, 32 on a step and 33 on the volume. Nothing entered those counts but the number of closed forms.
+
 *The lightest.* On curvature -1 a field with whole spin s on its label costs at least s + 1, for the square of the motion of an own spin s - 1/2 is that cost less s + 1. The waves that cost just this are that own spin's light waves. There are at least s of them with the sign and at least s without, so something with colour is as light; *but for s = 1.* There the one without the sign is the size, which has no direction, and the one with it is the closed step. (With no direction at all, s = 0, what has colour stands still and costs nothing. All this is where T lets the least waves stand. If T has no sign of its own on the field it does so for an odd s only, and for an even one nothing follows.)
 
 ## C. One u-kind
@@ -60,6 +62,7 @@ Without differences a letter with a direction joins an own spin j to j + 1 or j 
 |---|---|---|
 | `in_equal_pairs.py` | A, from the seven-dimensional matrices, seven labels | pairs to 1e-15; none with the 45 |
 | `closed_steps.py` | B, from the words, all runs up to 13 moves | one for each of the 705 signs that the turn keeps |
+| `on_every_history.py` | B: main's two counts of three ticks, on all closed odd histories up to 11 moves | the same on every one |
 | `at_a_place.py` | C without differences, from the same matrices | only the closed step with a bending |
 | `one_number_each.py` | C: the ways to join three sorts, by recursion | one each; -1 for two bendings |
 | `one_alone.py` | C on nine histories, eight spaces: shape, waves, tables | 1, 3, 3 on eight; 0, 3, 3 on a run done three times, as it must be |
@@ -79,6 +82,10 @@ Without differences a letter with a direction joins an own spin j to j + 1 or j 
 8. That a scalar is there, that it is one letter with a direction, and that its own cost lies in the window where the doublet takes on a value and its partner does not: all put in.
 
 *Not claimed:* that the world is so; that this is why there are three.
+
+## If it stands
+
+It would touch docs/THE_ARGUMENT.md in two places, and nowhere else. *What gives mass is not on the list:* it could be "one letter with a direction beside", and that it leaves one doublet and nothing with colour as light would follow; the numbers that come with it are six to first order, and its own two. *Weak place 1:* a direction would be something else than three copies, though not on three ticks. The word would still be put in, and twice.
 
 ## Known
 
