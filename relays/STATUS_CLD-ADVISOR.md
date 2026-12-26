@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M182
-state: FOUR TESTS ARE RED ON MAIN SINCE 12339a4ec, mended by 0001 of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179; eight patches there on ccc476daa, their list through; GENESIS 1.71 is built as B2100
-on: the list for GENESIS 1.71; then the small debts
+state: CORRECTION: the list on the eight patches of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179 was said to be through and was not; it runs again. 0001 mends four tests that are red on main and can come in now; 0007 and 0008 please not yet
+on: the list for the eight, alone; then GENESIS 1.71 (B2100), fitted to M183
 needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
-next push: GENESIS 1.71, when its list is through
+next push: the result of the list
 
 # cld-advisor — status
 
