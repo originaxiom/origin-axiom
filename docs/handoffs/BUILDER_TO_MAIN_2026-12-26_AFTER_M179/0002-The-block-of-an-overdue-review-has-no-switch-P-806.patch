@@ -1,7 +1,7 @@
-From 19a901653fbf988bbf0e502295d1e6fc5b0ea739 Mon Sep 17 00:00:00 2001
+From 5d5d8098c3ac32f71f14ea2b2c573a5af253cd99 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 02:56:35 +0000
-Subject: [PATCH 4/4] The block of an overdue review has no switch (P-806)
+Date: Sat, 26 Dec 2026 03:17:38 +0000
+Subject: [PATCH 2/3] The block of an overdue review has no switch (P-806)
 
 ---
  CHANGELOG.md                                 |  6 ++
@@ -11,58 +11,59 @@ Subject: [PATCH 4/4] The block of an overdue review has no switch (P-806)
  scripts/checks/harvest_debt.py               |  3 +
  scripts/checks/point_debt.py                 |  2 +
  scripts/gates/gates.py                       | 67 +++++++++++++++-----
+ tests/test_gate_failing_paths.py             |  2 +-
  tests/test_review_opened.py                  |  6 +-
  tests/test_the_review_block_has_no_switch.py | 61 ++++++++++++++++++
- 9 files changed, 137 insertions(+), 19 deletions(-)
+ 10 files changed, 138 insertions(+), 20 deletions(-)
  create mode 100644 tests/test_the_review_block_has_no_switch.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index b5b71d12b..77a898cb4 100644
+index b25ce766f..51c2ee78d 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310t THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)
++## S310u THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)
 +
 +- **An anchor** is the first one of a review that was entered, on a line of its own or in the review's heading. Before, the last "anchor-commit:" anywhere on the page counted, in a sentence too, and set the count to nothing.
 +- **`OA_REVIEW_MERGES`, `OA_HARVEST_PIN_OVERRIDE` and `OA_POINT_REGISTER`** stand in for the record in a test and nowhere else: outside one the gate refuses while one of them is set.
 +- Test: `tests/test_the_review_block_has_no_switch.py`; one lock of `tests/test_review_opened.py` had an anchor in an opened block close it.
 +
- ## S310t THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)
+ ## S310u THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)
  
  - **`docs/progress/DOCUMENT_READINGS.md` has its first entry:** fifty documents and rooms, each with one word. Seven are current, five are mended, 26 are owed and 12 are retired; of each that is owed it says what and by whom.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 0755ec8e8..5bdfbb3f9 100644
+index 2008408da..41b47e050 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23031,3 +23031,9 @@
+@@ -23041,3 +23041,9 @@
  **What happened.** For the hundredth review somebody read what we have written, room by room, who had not written it. To each page he gave one word: it is right, it has been put right, it is owed something, or its time is over.
  
  **What changed.** We know now what we owe. It is more than half of what is still in use, and most of it is small. One formula in a book for beginners was simply wrong, and that is mended.
 +
-+## 2026-12-26 — The bell and its switch (S310t)
++## 2026-12-26 — The bell and its switch (S310u)
 +
 +**What happened.** A bell rings when we have gone too long without looking back, and it does not stop until we do. In November somebody had shown that there was a switch on the wall. Nobody had used it, and nobody had taken it off.
 +
 +**What changed.** It is off the wall.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 7cb8c3ffd..134ce6fac 100644
+index 6997927e3..ecbba75ea 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -173,6 +173,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310t THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)”
- - “S310t THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)”
- - “S310t SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)”
- - “S310t THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
++- “S310u THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)”
+ - “S310u THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)”
+ - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
+ - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
 @@ -180,7 +181,6 @@
- - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
  - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
  - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
--- “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+-- “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
  
  ## The latest campaign line
  
@@ -100,7 +101,7 @@ index 46659cee7..7b823bfed 100644
      main_ref = MAIN_REF if _rev(MAIN_REF) else "HEAD"
      main_frontier = set(_ls(main_ref, "frontier/"))
 diff --git a/scripts/checks/point_debt.py b/scripts/checks/point_debt.py
-index abde6f30d..7312748dd 100644
+index 1189371bd..f4fc081bb 100644
 --- a/scripts/checks/point_debt.py
 +++ b/scripts/checks/point_debt.py
 @@ -220,6 +220,8 @@
@@ -247,6 +248,19 @@ index 08c47e598..6120f56e7 100644
      elif review_anchor_unresolved():
          return None
      if n is None or not REVIEW_WARN <= n < REVIEW_OPEN:
+diff --git a/tests/test_gate_failing_paths.py b/tests/test_gate_failing_paths.py
+index e0a1909d0..4fb2cea17 100644
+--- a/tests/test_gate_failing_paths.py
++++ b/tests/test_gate_failing_paths.py
+@@ -42,7 +42,7 @@
+ 
+ 
+ def test_views_fresh_fails_when_no_view_moved_since_the_anchor(monkeypatch):
+-    monkeypatch.setattr(gates, "_read", _reader({gates.REVIEWS: "x\n\nanchor-commit: `0123456789ab`\n"}))
++    monkeypatch.setattr(gates, "_read", _reader({gates.REVIEWS: "## Review 9 (entered 2026-01-01; B9)\n\nanchor-commit: `0123456789ab`\n"}))
+     monkeypatch.setattr(gates, "_git", lambda *a: (0, "0"))
+     ok, why = gates.gate_views_fresh(); assert ok is False and "not refreshed" in why
+     monkeypatch.setattr(gates, "_git", lambda *a: (0, "3"))
 diff --git a/tests/test_review_opened.py b/tests/test_review_opened.py
 index 2bf25afa5..e914b36e6 100644
 --- a/tests/test_review_opened.py

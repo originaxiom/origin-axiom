@@ -1,7 +1,7 @@
-From 0360830ae47cdc7c245aa04743e57d85b71edd95 Mon Sep 17 00:00:00 2001
+From e072f8f9f57830f008b53e3d4b3fc256fa74385a Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 02:56:28 +0000
-Subject: [PATCH 3/4] The documents read for Review 100: fifty, each with its
+Date: Sat, 26 Dec 2026 03:17:30 +0000
+Subject: [PATCH 1/3] The documents read for Review 100: fifty, each with its
  word (the author's ruling of 2026-12-25; main's M178)
 
 ---
@@ -13,31 +13,31 @@ Subject: [PATCH 3/4] The documents read for Review 100: fifty, each with its
  5 files changed, 99 insertions(+), 3 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 68fa7dd6f..b5b71d12b 100644
+index 76843a9fd..b25ce766f 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310t THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)
++## S310u THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)
 +
 +- **`docs/progress/DOCUMENT_READINGS.md` has its first entry:** fifty documents and rooms, each with one word. Seven are current, five are mended, 26 are owed and 12 are retired; of each that is owed it says what and by whom.
 +  The two logs and the status board were read in part, and the entry says so. The gate `documents-read` lets Review 101 in.
 +- **`knowledge/K004` had a wrong formula,** the figure-eight's A-polynomial: mended, computed again from the knot's group.
 +
- ## S310t SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)
+ ## S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)
  
- - **58 plans, states and censuses of May to November** are retired in place, each with what holds today; four surveys of the literature stay in use as reading, and their line says so. Three finished pages are sealed
+ - **`docs/THE_ARGUMENT.md`** attacked whole for the second time (sm2, M50, row 2323) and mended: every step holds as said, and it can be sat with. Line 10 is two lines; fifteen and sixteen; *the shortest list* is taken down; line 4 was chosen among lines as simple.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 8c55c5d2e..0755ec8e8 100644
+index 9dde94c0a..2008408da 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23025,3 +23025,9 @@
- **What happened.** After the ten pages we went up to the attic. There were sixty-five more, plans and pictures of the summer and the autumn, and nothing on them said that they were old.
+@@ -23035,3 +23035,9 @@
+ *So we are asking the one who counts one more thing: what does the three cost?*
  
- **What changed.** A small label on each, and none was thrown away. Three are sealed letters; on those we wrote nothing.
+ 0 of 19.
 +
-+## 2026-12-26 — Fifty pages, one word each (S310t)
++## 2026-12-26 — Fifty pages, one word each (S310u)
 +
 +**What happened.** For the hundredth review somebody read what we have written, room by room, who had not written it. To each page he gave one word: it is right, it has been put right, it is owed something, or its time is over.
 +
@@ -135,22 +135,22 @@ index fdf4c9dda..aaf500f12 100644
 +
 +**In one line:** of 50 documents and rooms 7 are current, 5 are mended, 26 are owed and 12 are retired.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 0737c0ad1..7cb8c3ffd 100644
+index 1f9ed3e12..6997927e3 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -173,6 +173,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310t THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)”
- - “S310t SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)”
- - “S310t THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
++- “S310u THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)”
+ - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
  - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
+ - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
 @@ -180,7 +181,6 @@
- - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
  - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
  - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
--- “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+ - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+-- “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
  
  ## The latest campaign line
  

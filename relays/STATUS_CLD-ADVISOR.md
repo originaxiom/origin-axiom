@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M178
-state: M178: the reading of the documents for Review 100 is entered as a patch (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M177/0003): 50 documents and rooms, 7 current, 5 mended, 26 owed, 12 retired; 0001 mends the red test on main, 0002 marks 62 finished pages and closes two ledgers, 0004 takes the switch off the review's block (P-806). The rooms are in THE_ROOMS_READ, pages 1 to 7; the 81 debts beside the patches
-on: the landing list of the four patches; then the pages that the reading gives to the builder; then the 51 leads and the 60 relays
-needs: main's decision on each of the 81; a second reader for the claims and the chain, and one for method; the author's on which wording of the goal stands, on the lifecycle field, and on GOVERNANCE's sentences about CLAIMS
-next push: the result of the landing list
+read: M179
+state: M179: three patches on b4505e69d (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179): the reading for Review 100, the review's block without a switch, thirty debts closed
+on: the landing list of the three; then P-812 and P-816, the six tests with a rounding error, and GENESIS as a proposal
+needs: the author's on which wording of the goal stands, on the lifecycle field, on P-773's condition and P-876's question
+next push: the result of the landing list, and the locks
 
 # cld-advisor — status
 
