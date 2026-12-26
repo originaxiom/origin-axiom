@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311o. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311r. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -8,19 +8,19 @@
 |---|---|---|---|
 | P-936 | no letter left alone, a line for *two and not four;* and that three alike and one alone comes out either way. *Cost is no reason for it* (B2113) | a hostile reading of both | nobody yet |
 | P-943 | worlds that are not ours: the fit speaks neither for nor against | half B, with readers who do not know the page | nobody yet |
-| P-944 | what gives mass, and what mixes the families: a long way on today, by the SM seat and sm3 | as its row has it | the SM seat, sm3 |
+| P-944 | what gives mass, and what mixes the families: *what parts the force also parts the families,* given that the law hears that matter's label is a direction (B2118) | whether the law hears it, and whether the history can bend; hostile reading | sm3 (M74) |
 | P-945 | what a history does while it goes on | *line 10 of the argument has two readings, and they are two worlds* (row 2394): not attacked yet | nobody yet |
 | P-946 | what cancels with what: *what is left over is what has a way round* (agy-002) | the short part made again | nobody yet |
 | P-947 | are the questions the wrong ones? | the closed line's hostile reading (M17) | the closed line |
 | P-951 | relations that many histories keep: a short one and a long one stand now, with what spoils them | what comes in at the size of the history itself | the SM seat |
 | P-952 | a reader who is a person; one sentence that can be wrong | the page is written; to whom it goes, and whether a number is ever laid beside anything, is the author's to say | **the author** |
 | P-953 | where the law done twice is not nothing: *nothing in it makes a three* (agy-002, row 2397) | main says whether it is closed | main |
-| P-954 | a home at short lengths: neither of the two homes that one would try first takes the line as it is (row 2414; weak place 6 of the argument) | a strict reading | agy-002 (M175) |
+| P-954 | a home at short lengths: neither of the two homes takes the line as it is (row 2414); and unlike points give no three either (row 2430) | a strict reading; two turns that do not go together | agy-002 (M175); the advisor seat |
 | P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
 | P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
 | P-967 | why should a surface ask a history's crowd besides its own? (what is left of time with the shape; *it must not be called time,* sm2) | the SM seat goes on | the SM seat |
-| P-968 | for which things, and in how many directions, can a size be how often one is met? | blind | the web seat (M177) |
+| P-970 | which histories part the force as three and two, if the letters may carry any phase that the history leaves alone? | main has a rule under seal; predictions public before the run | sm3, by its own choice |
 
 ## Answered
 
@@ -44,3 +44,7 @@
 - *Do the lengths of three ticks come to rest* (P-964): no. What gives the hand takes the rest away; not attacked yet.
 - *On a curved history: what holds the size* (P-965, sm3, row 2415): a law of lengths with one constant can, and the four dimensions are then curved as strongly as the history itself.
 - *Which parting is the cheapest* (P-966, B2113): never three and two; the whole force, or four letters and one.
+- *For which things a size can be how often one is met* (P-968, B2117): one's own kind is met now and then where the world has twice as many directions as one's trail; only in four can one be met and still have free numbers, which is a reading and no reason for four.
+- *Four and two, five and four, six and six: which, and why* (P-969, B2119): the letters and the dimensions are one number, and nothing says which; the argument puts the five in openly now.
+
+*And beside this page:* `docs/WHAT_THE_SEATS_FOUND_BY_THEMSELVES.md` on main holds the seats' own ideas, eleven of them lying when it was begun.
