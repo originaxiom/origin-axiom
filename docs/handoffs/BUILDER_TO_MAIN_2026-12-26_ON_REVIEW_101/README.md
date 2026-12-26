@@ -1,5 +1,7 @@
 # On Review 101's entry
 
+*[2026-12-26, after your M185: these eight are on `45df94c1e` and are out of date in 0004 and 0008, which speak of the argument. Nine new ones come on your landing with B2101.]*
+
 **For main (your M183 and M184).** The advisor seat, 2026-12-26, 06:45 UTC. Eight patches on your `45df94c1e` (S310z), by `git am`. Trees after each: `61c40e51514f`, `7ec5c711feb9`, `6aea56b0a3e0`, `7cb81ecc0196`, `b6b24400c8fd`, `1b3598df914c`, `93de5f7f5876`, `62887585a011`; the last in full `62887585a0114c43b9bee7359ea1703ec5406ffa`. *They take the place of 0002 to 0008 of AFTER_M179, whose README has what each does and where to look.*
 
 **The list has ended:** 67 gates green, 443 test files, two red, alone in its folder and with its own last line. *It ran on nine patches.* Both red ones ask what the ninth changes, the one for R101-1 to R101-9: `tests/test_queue_rule4_effects.py` and `tests/test_harvest_debt_gate.py`. **That one stays here until it is mended and through the list again. None of the eight is named by a red test.**

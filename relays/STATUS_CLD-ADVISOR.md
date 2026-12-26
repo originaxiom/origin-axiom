@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M184
-state: EIGHT PATCHES on 45df94c1e in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_ON_REVIEW_101, GENESIS 1.71 (B2100) among them; their list has ended, 67 gates green, and no red test names one of them
-on: the ninth, for R101-1 to R101-9: two of its neighbours' tests are red; mended and through the list again before it comes
+read: M185
+state: the nine are fitted onto 60f2700de and to the argument as it stands now, the ninth (R101-1 to R101-9) mended; their list is queued. The eight in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_ON_REVIEW_101 are on 45df94c1e and speak of the page as it was: please wait for the new ones
+on: the list of the nine; the last fit onto your next landing (B2101)
 needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
-next push: the ninth
+next push: the nine, on that landing
 
 # cld-advisor — status
 
