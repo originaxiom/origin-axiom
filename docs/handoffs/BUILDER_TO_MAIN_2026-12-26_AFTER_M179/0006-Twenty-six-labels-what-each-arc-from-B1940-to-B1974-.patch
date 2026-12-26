@@ -1,7 +1,7 @@
-From aa1605bc06bbe1ac2599b27754e9131d912d22f9 Mon Sep 17 00:00:00 2001
+From 396c40e3ed873c347af2da9e08b836c7bd20a170 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:46:06 +0000
-Subject: [PATCH 7/7] Twenty-six labels: what each arc from B1940 to B1974 is a
+Date: Sat, 26 Dec 2026 04:08:36 +0000
+Subject: [PATCH 6/6] Twenty-six labels: what each arc from B1940 to B1974 is a
  result about (P-883)
 
 ---
@@ -49,50 +49,50 @@ Subject: [PATCH 7/7] Twenty-six labels: what each arc from B1940 to B1974 is a
  41 files changed, 65 insertions(+), 85 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 46a05f2e7..e04bb9b0d 100644
+index 6131eb245..4c18a672e 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310v TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)
++## S310w TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)
 +
 +- **Every arc from B1940 to B1974 called itself a result of the weave; by the page's own test two are.** 21 are frame results, with frame C or D1 as the instrument; B1955 is a thread, the knot's own covers; B1951 and B1952 keep the label, since all
 +  moves act together there and nothing is selected but the level, which the label now says; an inventory and a verification have none of their own. Each says why in its `arc_verdict.json`.
 +- No line of the law map, THE_PATH or the registry calls one of them a weave result, and no edge of the closure map names one. P-883 is DONE; 49 debts are left.
 +
- ## S310v THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
+ ## S310w THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
  
  - **The reading of all documents had thirteen pages of main's as owed. Each has a dated note beside its sentence:** the falsifier register, the scoreboard, WHAT_WOULD_COUNT, TERMINOLOGY, the status board, THE_PATH, the programme in short,
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index fddcf49ad..1324a67bf 100644
+index f924566d5..69423b07a 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23085,3 +23085,9 @@
+@@ -23097,3 +23097,9 @@
  **What happened.** When we read all our pages, thirteen of them said things that had been true in August or October: a ban that was lifted, a count that had changed, a word with two opposite meanings.
  
  **What changed.** Beside each of these sentences stands now what is so today, with the date. The old sentence stays, so that one can see what we thought then.
 +
-+## 2026-12-26 — What a result is about (S310v)
++## 2026-12-26 — What a result is about (S310w)
 +
 +**What happened.** We have a rule: say whether a thing is true of everything the moves make, of one knot, or only of one picture we drew. For a month every result wrote "of everything" on itself, out of habit.
 +
 +**What changed.** We went through the twenty-six. Two are. One is about a knot. Most are about a picture. No result fell; each only says now how far it goes.
 diff --git a/README.md b/README.md
-index 6d99691ac..75d25c886 100644
+index 64e81306c..0c38f0ae9 100644
 --- a/README.md
 +++ b/README.md
 @@ -27,7 +27,7 @@
  | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
  | the foundations | `GENESIS.md` (v1.70) of 2026-12-23 |
- | arcs with a verdict | 1793: 1281 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | arcs with a verdict | 1794: 1282 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
 -| points in the register | 939: 297 open (queued work, leads, and questions not yet decided), 642 closed |
 +| points in the register | 939: 296 open (queued work, leads, and questions not yet decided), 643 closed |
  | the last review | Review 100 (2026-12-25), anchor `90764171f` |
  | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index 380367bb0..e666f0816 100644
+index 190b039dc..f61a34b19 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -142,7 +142,6 @@
@@ -113,10 +113,10 @@ index 380367bb0..e666f0816 100644
  | P-885 | 2026-11-26 | PR | THE FRAMEWORK REBUILT AT THE AUTHOR'S WORD (2026-11-26): free production by every seat; a mechanical intake of claim cards (custody, reproduction in a sandbox, the firewall, the form); two banking seats that recompute and accept or refuse; main as supervisor and integrator, its own work through the same queue; draft 0 at docs/handoffs/MAIN_TO_ADVISOR_2026-11-26_THE_FRAMEWORK/DRAFT.md, sent to the advisor seat (M49) | QUEUED | [PROCESS] Q9 (the banking seats): the author agreed draft 1 on 2026-11-26 (a peer stage, the default path and timed, between intake and banking; REPRODUCED at intake, VERIFIED by two cold, blind banking seats for deciding cards only; the backlog frozen and fed in; B2011 to B2017 with plants as the trial batch), sent to the advisor seat as M50; § 7 the role charters and § 8 an auditor seat, the AUDITED grade and the seats' identity (neutral model codes in tracked files, names in a local file; a card by main needs one check from another model family), agreed the same day and sent as M51; the advisor's critique and build plan (harvest row 2021) adopted with the author's approval as § 9, the runner on GitHub Actions (standard runners, a $0 budget) and the thin path first, sent as M52; the thin path split the same day (M54): the advisor builds its code, main writes the producer's and banking seat's charters (then the peer's and auditor's), sorts WORKING_RULES.md, files B2011 to B2017's claim cards, seals the four plants and writes the frozen list; the sort and the producer's and banking seat's charters drafted the same day under docs/roles/ (M55, for the advisor's cold read); the four plants of the trial built on true results of the record and SEALED (kept untracked until the trial ends; manifest SHA-256 69294066a059cfceec94db5024478efbdecff53e8e6cc526a04ba640728e45e1); the advisor's cut of the thin path (T1 to T12) accepted, and T1 (the queue's schema) and T2 (the card's form) read line by line and landed as sent, six findings for a follow-up T1b before any card moves (M56; harvest rows 2022 to 2024); T3 (discovery) landed (row 2025; M57); T4 (custody) and T5 (the sandboxed rerun) read line by line, three findings (rows 2026, 2027; M58), and landed after main's mutations (M59; a control that only crashes shown to pass T5, for T1b); the author filled the seats' registry (models and efforts in the local file; sm made banking seat V1 and a new seat, sm2, banking seat V2, both briefed the same day with two practice cards whose answer is sealed, SHA-256 cd90847da264fe4d; the auditor later); main's trial cards' wrappers and controls committed under relays/claims/main_trial/ (the cards themselves filed after T1b); T1b (main's twelve findings) and T6 (the record check) read line by line and landed (rows 2029, 2030; M61); the seats read and answered on 2026-11-27 (rows 2033 to 2037: chat1's A84 acted on, the agy lanes' cards registered and told how to refile, physical asked to be the trial's other-family peer, sm to open sm/banking); the card's definitions field landed; T7 (the runner and workflow) held for T7b, seat code able to write outside its sandbox, shown (row 2031; M62), and the author's six settings relayed; T8 read (row 2032); sm2 started the same evening as a fresh seat (branch sm2/banking; harvest row 2028): its expectations first, verdicts on P1 and P2 filed; P2 spoiled by main's own commit message, replaced by P3 for both seats (sealed, SHA-256 464831c93785c46a); the claim cards of B2011 to B2017 drafted by readers of main's, each reproducing its arc's decisive lines, with 67 doubts about the arcs: five plain errors mended the same day (B2011, B2012, B2013, B2015, B2016), the rest SEALED as the trial's natural plants (manifest SHA-256 07bca6c8cfeaa75c173153f47813b8786327250ef7b0500a857aba393ba59ad9), to be mended after the trial; the frozen list generated (docs/handoffs/MAIN_TO_ADVISOR_2026-11-26_THE_FRAMEWORK/FROZEN_LIST.md: 1442 harvest rows not final, 46 naming a scoreboard code, 405 naming register rows only, and 36 seat commits unread at the freeze); owed: the advisor's cut and its patches, read by main on arrival; main's charters, cards, plants and list; the two banking seats and the auditor started by the author; until the trial run the listening loop stays stopped NOTE(2026-11-27, Review 88, B2018): three cold readers of the framework's process work (the queue's code T1 to T6 and T1b, the role pages, the template) caught eight of eight plants and found real faults that main's verification had missed; main reproduced each code finding on the live tree (B2018's probes) and sent them to the builder (M64) as a patch the runner waits on, with T7b (R88-1); the pages mended; main's seven trial cards to be filed before the runner's first round (R88-3); the seats' codes by branch owed (R88-4). RULED BY THE AUTHOR 2026-11-28 (asked by main): main may rerun the SM seat's heavy card (its count-the-image card on sm/cards, CLAIM_2026-11-27_count_the_image_refiled.md) on his machine with the static guard alone (the queue's README, setting 7), once the heavy-result command exists; another seat's heavy card is asked card by card. [2026-12-23, THE TRIAL'S ROUND 1 OPENED at the author's word: `queue/plants/ROUND_1.json`, byte for byte the ledger sealed in 1927c9005. The measure: each bank caught 2 of 3 and both missed P3 (K10, the card on the rate at mod 125: a true statement read unpinned that recomputes nothing; marked as the plant in the banked view and the count's draft, so it supports nothing); the peer stage 1 of 1; P4 returned at intake, so K7 is untested, and K2, K4, K6 and K9 were never planted. `relays/THE_TRIAL_ROUND_1_OPENED_2026-12-23.md`.] [2026-12-25, S309w: Review 100's eight points for the builder are done (M169, two patches, row 2262): seven small faults of its tools, and the gate asked-and-in, which names a line that still asks for a reading whose answer is in the harvest] | 2026-12-23 |
  | P-886 | 2026-11-29 | SE | THE_CHAIN_STATUS ROW 1, THE OBJECT BY MINIMAL DESCRIPTION, CENSUSED (chat1's A94 to A96, as chat1 reports it, not yet banked): [CORRECTED 2026-11-30 (chat1's A100 and the physical seat's roadmap): main read the census backwards] over thirteen orderings, under Mahler measure (D3) and fewest exceptional slopes (M7) m004 is far from first (244th of 2970; 283rd of 286 at best) and no restriction rescues it; on the other eleven it is first and alone only under a restriction: 'a knot complement in S^3' (applied on nine, built in on crossing number and genus-one fibred), 'orientable' alone on D1 and D2, 'the sign' with 'orientable' on D5, and on D4 only within abs(chi) <= 2; no restriction dates before m004 in git history, since the deciding commit is main's oldest root (an import), so the dating test is empty | QUEUED | [LEAD] Q7 (the selections): chat1's census card refiled with this row in its touches; its banking decides; main's word of 2026-11-29: a restriction is dated by git history only, never by dated text inside imported files (text is not custody) | 2026-11-29 |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 10c4e8b73..a0e8462f6 100644
+index 8bf550775..3c31740cb 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -100,10 +100,10 @@
+@@ -101,10 +101,10 @@
  | … OPEN | 106 |
  | … RETRACTED | 13 |
  | register points | 939 |
@@ -127,9 +127,9 @@ index 10c4e8b73..a0e8462f6 100644
 -| … “DONE” | 600 |
 +| … “DONE” | 601 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2328 |
+ | harvest rows (the last number) | 2330 |
  | the Standard Model's 19 derived | 0 |
-@@ -129,7 +129,7 @@
+@@ -130,7 +130,7 @@
  
  - none
  
@@ -138,17 +138,17 @@ index 10c4e8b73..a0e8462f6 100644
  
  - **P-939** (LEAD, 2026-12-26) — “WHY SHOULD THE TURN DO SOMETHING TO THE LETTERS? (One of the three reasons that the argument lacks, sm2's M50; the others are why matter is what changes, and why exactly one number of dimensions.) In…”
  - **P-938** (LEAD, 2026-12-26) — “IS THERE A REASON FOR THREE AND TWO IN THE LIST OF ALGEBRAS OF CHANGES? This line's algebra is made of a history's three directions and of three and five things that anticommute: a space of three eve…”
-@@ -174,6 +174,7 @@
+@@ -175,6 +175,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310v TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
- - “S310v THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
- - “S310v A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
- - “S310v A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
-@@ -181,7 +182,6 @@
- - “S310v THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
- - “S310v ONE RED TEST AFTER P-806: AN ANCHOR STANDS IN A REVIEW THAT WAS ENTERED (2026-12-26)”
++- “S310w TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
+ - “S310w THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+ - “S310w A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S310w A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+@@ -182,7 +183,6 @@
+ - “S310w THREE RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, and the kept runs of B1867 and B1873) (2026-12-26)”
+ - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
  - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 -- “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
  

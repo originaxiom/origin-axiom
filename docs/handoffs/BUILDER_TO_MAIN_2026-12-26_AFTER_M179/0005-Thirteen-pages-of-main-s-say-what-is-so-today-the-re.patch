@@ -1,7 +1,7 @@
-From edec5ea3447ce0f68dbbbea7a0dadc376f3c45a7 Mon Sep 17 00:00:00 2001
+From 93e5707365d22cad200e3c61323a540f7f874f5d Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:45:56 +0000
-Subject: [PATCH 6/7] Thirteen pages of main's say what is so today: the
+Date: Sat, 26 Dec 2026 04:08:28 +0000
+Subject: [PATCH 5/6] Thirteen pages of main's say what is so today: the
  reading for Review 100, its owed notes (main's M180)
 
 ---
@@ -26,20 +26,20 @@ Subject: [PATCH 6/7] Thirteen pages of main's say what is so today: the
  18 files changed, 131 insertions(+), 41 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 37a1a552f..46a05f2e7 100644
+index 99da484ec..6131eb245 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
  # Changelog
  
-+## S310v THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
++## S310w THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
 +
 +- **The reading of all documents had thirteen pages of main's as owed. Each has a dated note beside its sentence:** the falsifier register, the scoreboard, WHAT_WOULD_COUNT, TERMINOLOGY, the status board, THE_PATH, the programme in short,
 +  the identification and specification ledgers, WORKING_RULES, METHOD, the banking protocol and PROVENANCE. No older sentence is taken out; three are struck where they stand.
 +- *What could speak against the argument in work* has a section at the head of `docs/FALSIFIER_REGISTER.md`; the ban on an eighth comparison, lifted on 2026-10-08, is struck; that what is put in has to fall (P-915) is on the page of what would
 +  count; the two lists of the closed histories, fourteen choices and the three beside fifteen and no number, are told apart; five words have their gloss. GENESIS, GOVERNANCE, MAIN_GOAL and the roadmap are not touched.
 +
- ## S310v A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
+ ## S310w A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
  
  - **Nine sentences that say the Standard Model is derived, planted by Review 79's readers, passed the gate that forbids them;** each is refused now. A phrase is found over a line break, through marks of emphasis and with up
 diff --git a/METHOD.md b/METHOD.md
@@ -57,15 +57,15 @@ index 14d7a1f7d..8e7668678 100644
  
  - **WIDEN** — the L37 "agreed-then-dropped" audit made standing + cross-finding synthesis: every banked result
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index b4af8cc41..fddcf49ad 100644
+index abf44f061..f924566d5 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23079,3 +23079,9 @@
+@@ -23091,3 +23091,9 @@
  **What happened.** No page of ours may say that we have derived the Standard Model, since we have not. A check looks for that sentence. In November two readers wrote it in nine ways, and all nine got past: a line break in the middle was enough, or "Without question," in front.
  
  **What changed.** The check reads the sentence now as a person would. All nine are stopped. We had built this in November and put it on the shelf. It is off the shelf.
 +
-+## 2026-12-26 — The old signs come down (S310v)
++## 2026-12-26 — The old signs come down (S310w)
 +
 +**What happened.** When we read all our pages, thirteen of them said things that had been true in August or October: a ban that was lifted, a count that had changed, a word with two opposite meanings.
 +
@@ -178,7 +178,7 @@ index 0a65614ed..16ba0e374 100644
  19. Feature branch → PR → squash-merge → push **origin**, and the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge).
  
 diff --git a/docs/CAMPAIGN_STATUS.md b/docs/CAMPAIGN_STATUS.md
-index 09986dccb..239bf701e 100644
+index 87607a52a..6c7efc48f 100644
 --- a/docs/CAMPAIGN_STATUS.md
 +++ b/docs/CAMPAIGN_STATUS.md
 @@ -1,5 +1,7 @@
@@ -188,7 +188,7 @@ index 09986dccb..239bf701e 100644
 +
  > **Currency — Review 56 (2026-09-09, anchor `eb9db7fa`).** Refreshed against the 21-merge window `be6f4cab`→`eb9db7fa` (B1294–B1307: MASTERPLAN v3 Phases 0–1 and v3.1's seven harvest arcs). **Review 56's headline is a number, not a repair:** the harvest gate's first strict report — 494 seat-index ids on nine branches, **428 without a ledger row, 348 seat-branch relays without a relay row**, two seats already past main's pins — escalated by name as R56-1 with a payment order (B1306 slices B–D, newest first). 32/32 gates; LAW_MAP's second zero-advancement window (R56-2); CLAIMS.md's 129-arc lag escalated (R56-3); two E53 repairs in living surfaces (THE_SM_VERDICT, MAIN_GOAL JOIN 3); E71 minted. Full detail: `docs/progress/REVIEWS.md` (Review 56).
  
- **LATEST (2026-12-26, S310v; the numbers counted for the list on which the argument rests; no new arc, no run chosen).** **What the turn saves among the lines it costs among the numbers.** With two of five letters taken over, the forces are there by the turn itself; but as books write a theory 20,748 to 28,265 numbers stay free then, about ten times what is left where the turn leaves the letters (B2095, section 3b; main under seal, agy-exp blind, M132). In the history's own language there are none in its law, two or three at the most beside it, and up to fifteen with laws that ride on the volume, which main's seal had missed. *The documents have been read for Review 100,* fifty of them, each with one word: 7 current, 5 mended, 26 owed, 12 retired; and the block of an overdue review has no switch any more (the builder). So Review 101 can open. Out: M161 (strict: what the three costs), M14 (B2091, hostile), M134 (blind: what a turn does to letters); M180, the owed pages. 0 of 19.
+ **LATEST (2026-12-26, S310w, with B2097 (PROVED), no run chosen).** *Why should the turn do something to the letters? (P-939, one of the three reasons that were missing.)* **If letters are directions of a spin like all others, a turn of a history's three takes every letter to its opposite, and cannot do otherwise; and if a field is its own opposite the turn cannot leave them alone** (main under seal; agy-exp blind, with the same before it had run anything). That is the way of the argument in which all five are turned: the whole adds up, one force is left, and what parts it is put in. For the way in which two are turned, and the known forces are there, no reason is known. **So the two ways differ in what a letter is, a direction or a label;** that goes into the pause. *Thirty old debts have left the register,* four done and twenty-six declined with their reasons. **And the three costs one choice, or two** (agy-002, strictly, M161), beside one folded direction with the same algebra. Out: M57 (B2097, hostile), M162 (strict: the third way), M14 (B2091, hostile); M180, the owed pages. 0 of 19.
 diff --git a/docs/FALSIFIER_REGISTER.md b/docs/FALSIFIER_REGISTER.md
 index 77417cd99..948e91b8d 100644
 --- a/docs/FALSIFIER_REGISTER.md
@@ -288,10 +288,10 @@ index 2940ef98f..1d517faee 100644
    separates them (B2029). Acting on all the matter alike, the two are one matrix again (B2034). What separates the lepton sector is still owed.
  - **The up sector** closes at level 5 only where it sees the zero point alone (B2030); high in the cusp the two family matrices become one (B2031); nothing on the
 diff --git a/docs/THE_PATH.md b/docs/THE_PATH.md
-index 1ad7c8901..1b893ea45 100644
+index 54a5b8cdb..1b700f543 100644
 --- a/docs/THE_PATH.md
 +++ b/docs/THE_PATH.md
-@@ -82,8 +82,9 @@
+@@ -83,8 +83,9 @@
     space that nobody picked; until then it is the magnetic equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
  4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
     operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
@@ -302,7 +302,7 @@ index 1ad7c8901..1b893ea45 100644
     its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
     their own.]
  <!-- PATH:END -->
-@@ -101,7 +102,7 @@
+@@ -102,7 +103,7 @@
  | **7. The dynamics** (S01) | an explicit classical action exists on m004 (Q0244, VERIFIED 2026-12-24); charged stationary states with the gauge field frozen (Q0205 to Q0207, VERIFIED 2026-12-22); no static slice with ordinary gravity (Q0193); for the wave of B2035 the condition is solved: one charge cannot rest on a flat background, balanced charges can (B2037) | minimising the classical energy to choose a vacuum; static charged states on an exactly flat joined connection; the leading vacuum energy in the cusp as what picks 3 + 2 (B2036, provisional) | the group, the matter, the metric, time | the magnetic equation: the current must be orthogonal to every flat deformation | the conditions fail on every state, which refutes S01 there |
  | **8. The fourth dimension** | the object supplies none; the cone over it is a flat vacuum (B1708); the extension is priced at four choices (Q0159) | signature from the holonomy as physical spacetime; dimension from untyped graph rules | four choices | priced for milestone 1; reopened only by row 7 | — |
  | **9. The unit** (C09) | the absolute unit is unobtainable (P-719); within-sector mass ratios run by at most 12 % in log (B1718) | a mass scale from the volume | the scale of comparison | bound the mixing's running the same way, then price C09 as a tolerance | the bound is not small |
@@ -495,10 +495,10 @@ index 69450778c..87200df78 100644
   }
  }
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index e735a7c1b..10c4e8b73 100644
+index 32ec83128..8bf550775 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -84,8 +84,9 @@
+@@ -85,8 +85,9 @@
     space that nobody picked; until then it is the magnetic equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
  4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
     operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
@@ -509,16 +509,16 @@ index e735a7c1b..10c4e8b73 100644
     its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
     their own.]
  
-@@ -173,6 +174,7 @@
+@@ -174,6 +175,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310v THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
- - “S310v A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
- - “S310v A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
- - “S310v A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
-@@ -180,7 +182,6 @@
- - “S310v ONE RED TEST AFTER P-806: AN ANCHOR STANDS IN A REVIEW THAT WAS ENTERED (2026-12-26)”
++- “S310w THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+ - “S310w A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S310w A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S310w A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+@@ -181,7 +183,6 @@
+ - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
  - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
  - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
 -- “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”

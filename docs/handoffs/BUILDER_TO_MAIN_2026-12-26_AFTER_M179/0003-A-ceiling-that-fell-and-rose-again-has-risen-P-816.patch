@@ -1,7 +1,7 @@
-From 921d34f8cc2b9f3018ef3349a33cba1c473018b8 Mon Sep 17 00:00:00 2001
+From a36604e2fb51fa289887c44217d28fdf4a4b81aa Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:45:40 +0000
-Subject: [PATCH 4/7] A ceiling that fell and rose again has risen (P-816)
+Date: Sat, 26 Dec 2026 04:08:11 +0000
+Subject: [PATCH 3/6] A ceiling that fell and rose again has risen (P-816)
 
 ---
  CHANGELOG.md                                  |  6 +++
@@ -25,50 +25,50 @@ Subject: [PATCH 4/7] A ceiling that fell and rose again has risen (P-816)
  18 files changed, 128 insertions(+), 80 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 0e10ed481..8f7c5a692 100644
+index deac3325e..108eb4c29 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310v A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
++## S310w A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
 +
 +- The identification baseline and the attribution table were compared with their state at the rule's anchor alone, so a ceiling that fell and rose back passed with no record. Each is held now to the lowest it has stood at
 +  along main's own line since the anchor (`versions_since` in `scripts/gates/gates.py`), with the raises recorded after that. Lowering it again mends it. In the history so far neither had done so.
 +- B1893's lock said that the plant passes; it says now that it is refused. The attribution table has its own plant in `tests/test_nothing_leaves_a_ledger.py`. P-816 is DONE, and P-812 says what is still open in it.
 +
- ## S310v A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
+ ## S310w A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
  
  - Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 3bd7c975b..5fe75b83f 100644
+index 0e854cd4b..3b1540bba 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23067,3 +23067,9 @@
+@@ -23079,3 +23079,9 @@
  **What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
  
  **What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.
 +
-+## 2026-12-26 — A line you may only lower (S310v)
++## 2026-12-26 — A line you may only lower (S310w)
 +
 +**What happened.** We keep a count of some old faults, and the count may only go down. But the check looked only at the first day and today. If the count went from two to nothing and back to two, it saw two and two, and was content.
 +
 +**What changed.** It looks at every step in between. Once the count is lower, that is the new line.
 diff --git a/README.md b/README.md
-index 3397603ef..6d99691ac 100644
+index 935673774..64e81306c 100644
 --- a/README.md
 +++ b/README.md
 @@ -27,7 +27,7 @@
  | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
  | the foundations | `GENESIS.md` (v1.70) of 2026-12-23 |
- | arcs with a verdict | 1793: 1281 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
+ | arcs with a verdict | 1794: 1282 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
 -| points in the register | 939: 298 open (queued work, leads, and questions not yet decided), 641 closed |
 +| points in the register | 939: 297 open (queued work, leads, and questions not yet decided), 642 closed |
  | the last review | Review 100 (2026-12-25), anchor `90764171f` |
  | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index b2741bf97..e69b6cc63 100644
+index aa9cc2daf..e894b6ea8 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -123,27 +123,26 @@
@@ -120,10 +120,10 @@ index b2741bf97..e69b6cc63 100644
  | P-818 | 2026-11-12 | SE | FOUR FAULTS IN MAIN'S MENDS OF B1881, FOUND BY A SESSION THAT DID NOT WRITE THEM (agy-002's reading of main at 87bfa1f05; harvest row 1730): (1) the mend of Review 79 called the arc's second convention the transpose of the seat's, and the seat's ground is symmetric; the same word in B1884 and in two answers of the second round; the script's second function still named B1872; (2) 'reproduced' for what was recomputed, in the verdict line and on the page; (3) the script's label for the least apex kept 'every cyclic run sequence' beside the count of sequences as written, in the script, its file and its run; (4) the lock held two of the nine mends | DONE | B1895 (PROVED): all four held and are mended. The second convention is the seat's with every matrix conjugated by the swap of the two coordinates, read on the swap of the column the mark annihilates; a row is kept by a matrix exactly when the column it annihilates is kept, on all 120 matrices of determinant 1 mod 5 and each of the six lines, so the two tests are one test and B1881's agreement on 47,988 sequences is an instance of an identity. B1881: 65 checks, none failing; its lock has ten tests and catches 18 of 18 planted reversions. B1884: 17 checks, none failing. Main found two more faults of its own while mending. It is the fourth time at Review 79 that a correction main wrote held an error of its own | 2026-11-12 |
  | P-819 | 2026-11-12 | SE, MA | WHAT B1895 LEAVES UNCOMPUTED ABOUT THE LEAST READING AND THE TWO CONVENTIONS (B1895 § 7; the bound is agy-002's, harvest row 1730): (1) every run sequence that is not all ones reads above 4/3 in the flat-fibre instrument, by hand; the least among the others in the range tried is sqrt2 at the sequences of twos, and whether that is the second least reading over every sequence is not shown; (2) the identity that makes the two conventions one test is computed at level 5 and argued by hand for any level; (3) whether the allowed set is closed under reversal for a mark that does not annihilate its own line is not computed | QUEUED | [LEAD] Q4: small and exact, each a few lines of integers. (1) would say how far above the ground the next reading lies, which is a statement about one instrument on a chosen clock and places nothing; (2) and (3) are checks of the argument at another level and with another mark. Taken up when the read-out on the whole is worked on again (P-776). NOTE 2026-11-12 (Review 80; two readers' findings, each checked by main with a computation of its own, kept in B1898 and now in B1895's lock): (3) IS COMPUTED, and the answer is no: for each of the four marks that do not annihilate their own line, 358 or 362 of the 1,332 run sequences of length 2 and 4 with runs to 6 are allowed differently from their reversal; for the two that do, none. Of (1): over 3,378 primitive cyclic run sequences the second least reading is the all-twos', sqrt2, and every other reads above 17/12; a reader's argument by cases for every sequence was read by main and is right, and is not written in an arc. (2) stands as it was. Whether the row is done is main's | 2026-11-12 |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index be1e1cf42..c4052284a 100644
+index 6768eb2ba..3a1b9d2b0 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -99,10 +99,10 @@
+@@ -100,10 +100,10 @@
  | … OPEN | 106 |
  | … RETRACTED | 13 |
  | register points | 939 |
@@ -134,9 +134,9 @@ index be1e1cf42..c4052284a 100644
 -| … “DONE” | 599 |
 +| … “DONE” | 600 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2328 |
+ | harvest rows (the last number) | 2330 |
  | the Standard Model's 19 derived | 0 |
-@@ -128,7 +128,7 @@
+@@ -129,7 +129,7 @@
  
  - none
  
@@ -145,15 +145,15 @@ index be1e1cf42..c4052284a 100644
  
  - **P-939** (LEAD, 2026-12-26) — “WHY SHOULD THE TURN DO SOMETHING TO THE LETTERS? (One of the three reasons that the argument lacks, sm2's M50; the others are why matter is what changes, and why exactly one number of dimensions.) In…”
  - **P-938** (LEAD, 2026-12-26) — “IS THERE A REASON FOR THREE AND TWO IN THE LIST OF ALGEBRAS OF CHANGES? This line's algebra is made of a history's three directions and of three and five things that anticommute: a space of three eve…”
-@@ -173,6 +173,7 @@
+@@ -174,6 +174,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310v A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
- - “S310v A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
- - “S310v THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
- - “S310v ONE RED TEST AFTER P-806: AN ANCHOR STANDS IN A REVIEW THAT WAS ENTERED (2026-12-26)”
-@@ -180,7 +181,6 @@
++- “S310w A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S310w A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S310w THREE RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, and the kept runs of B1867 and B1873) (2026-12-26)”
+ - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
+@@ -181,7 +182,6 @@
  - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
  - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
  - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
