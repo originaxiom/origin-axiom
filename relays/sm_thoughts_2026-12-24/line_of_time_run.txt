@@ -1,0 +1,12 @@
+F: one run makes 1.618034 times as many
+   s/log K = +0.3: rests at the traces 2.75322 3.62333 2.94572, from two other starts the same to 5e-08; what will be over what was, in length, 1.0000; the run takes this shape to the one at s - log K, to 1e-08
+   s/log K = +0.4: rests at the traces 2.78584 3.79959 2.88150, from two other starts the same to 6e-08; what will be over what was, in length, 1.0000; the run takes this shape to the one at s - log K, to 1e-08
+   s/log K = +0.5: rests at the traces 2.82843 4.00000 2.82843, from two other starts the same to 5e-08; what will be over what was, in length, 1.0000; the run takes this shape to the one at s - log K, to 3e-08
+LF: one run makes 2.414214 times as many
+   s/log K = +0.3: rests at the traces 2.61527 6.09954 3.55194, from two other starts the same to 6e-08; what will be over what was, in length, 1.0000; the run takes this shape to the one at s - log K, to 7e-08
+   s/log K = +0.4: rests at the traces 2.70599 7.13561 3.74099, from two other starts the same to 5e-08; what will be over what was, in length, 1.0000; the run takes this shape to the one at s - log K, to 3e-08
+   s/log K = +0.5: rests at the traces 2.82843 8.48528 4.00000, from two other starts the same to 1e-07; what will be over what was, in length, 1.0000; the run takes this shape to the one at s - log K, to 5e-08
+FFFFFL: one run makes 16.062258 times as many
+   s/log K = +0.3: rests at the traces 3.61581 7.47289 2.85150, from two other starts the same to 1e-07; what will be over what was, in length, 1.0084; the run takes this shape to the one at s - log K, to 2e-04
+   s/log K = +0.4: rests at the traces 5.15126 13.64483 3.16926, from two other starts the same to 7e-08; what will be over what was, in length, 1.0042; the run takes this shape to the one at s - log K, to 2e-05
+   s/log K = +0.5: rests at the traces 8.48528 31.11270 4.00000, from two other starts the same to 4e-07; what will be over what was, in length, 1.0000; the run takes this shape to the one at s - log K, to 2e-06

@@ -1,0 +1,4 @@
+a bending goes with itself along a way for the time 2.666667 = 8/3
+the change of a length by a bending of size one (a = 1, b = 0): mean square 0.125000 = 1/8
+so a change of shape meets itself - 0.523599 = - pi/6 times the sum of a a + b b over the surface, that is - 2 pi/3 times Weil and Petersson's square (a a + b b = 4 |mu|^2); one over it, the number before the slope: 0.477465 = 3/(2 pi)
+over the crowd's own length, pi/2 times the surface: 1.333333 = 4/3 of Weil and Petersson's square over the surface, as it is in books (McMullen, from memory)
