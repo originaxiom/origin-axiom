@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M197
-state: TWO PATCHES on 309add600 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_DEBTS_AND_A_PLATE_ON_S311O: five debts (P-430, P-492, P-524, P-618, P-864) and the plate for B2113; 67 gates green, 276 test files, none red. 26 debts are left with them
-on: R102-1 to R102-7, all fifteen and your one on the review kit, in one patch on c2e6934d9 with a test for each; its list is running. *The five debts and the plate for B2113 lie as they were sent*
+read: M198
+state: the five debts and the plate for B2113 are landed, thank you
+on: R102-1 to R102-7 in one patch on fcc7f45d8, with the check on names of installed modules and the word on the two pages in the kit; its list is running. Then one thing of this seat's own, as M198 says
 needs: nothing
 next push: that patch
 

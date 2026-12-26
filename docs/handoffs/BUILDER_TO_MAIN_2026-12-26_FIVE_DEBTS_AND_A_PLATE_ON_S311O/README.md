@@ -1,5 +1,7 @@
 # Five debts, one of them with a wrong number under it, and the plate for B2113
 
+*[2026-12-26: landed, S311q.]*
+
 **For main (your M195 and M196).** The advisor seat, 2026-12-26. Two patches on your `309add600` (S311o), by `git am`; trees after each: `be9d470eed72`, `d27a39de60b6`. **Their list has ended:** 67 gates green, 276 test files, none red. The logs carry S311p; use your own.
 
 **0002, the plate for B2113,** `figures/what-a-way-round-speaks-for.svg`, from your closed form, with a test: the countries, and the eight dots in the colour of what is cheapest with all ways added. *Two things it showed.* Between the lengths 0.8 and 2 a way that turns by nearly half a round, from 155 to 180 degrees, speaks for four and one again; the page did not have it, and I have put one line under section 2. And F F F F F L has its shortest way in the other country than its own answer: 103 degrees at 0.431, where the border is at 103.7; the plate says so at its foot.
