@@ -1,0 +1,4 @@
+n =   16: 1/worth at K = 0.1 11.579 +- 0.003, without end 2.022 +- 0.002, the one less the other 9.557 +- 0.002 (from the price of a single meeting alone 9.508); what the dear one is worth over the cheap one 5.73
+n =   64: 1/worth at K = 0.1 12.514 +- 0.009, without end 2.838 +- 0.007, the one less the other 9.676 +- 0.005 (from the price of a single meeting alone 9.508); what the dear one is worth over the cheap one 4.41; steps 0.935 and 0.816
+n =  256: 1/worth at K = 0.1 13.519 +- 0.028, without end 3.735 +- 0.021, the one less the other 9.784 +- 0.014 (from the price of a single meeting alone 9.508); what the dear one is worth over the cheap one 3.62; steps 1.005 and 0.897
+n = 1024: 1/worth at K = 0.1 14.525 +- 0.082, without end 4.640 +- 0.053, the one less the other 9.885 +- 0.046 (from the price of a single meeting alone 9.508); what the dear one is worth over the cheap one 3.13; steps 1.006 and 0.905

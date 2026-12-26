@@ -1,0 +1,27 @@
+four holes, the C without a cut, plus log d, by the length of the ring that parts (untwisted, and with the most twist):
+    {0.1: [-1.716, -1.716], 0.16: [-1.886, -1.886], 0.24: [-2.097, -2.098], 0.4: [-2.437, -2.438], 0.6: [-2.712, -2.715], 0.9: [-2.87, -2.874], 1.3: [-2.757, -2.762], 1.8: [-2.448, -2.451], 2.4: [-2.22, -2.235], 3.0: [-2.182, -2.232], 3.53: [-2.17, -2.241], 3.85: [-2.174, -2.244]}
+    at the end itself, from the two pieces: -1.384
+all the room: 1.6449 (pi^2/6 = 1.6449)
+share of the shapes whose ring is shorter than r (r on the four holes: 0.1, 0.3, 1), and truly apart (l < pi^2 e)
+   by the room alone: [0.00077, 0.00689, 0.07605]
+   a handle and a hole (the ring there is half as long), one crowd: [0.00166, 0.01332, 0.10081]
+   four holes, 1 crowds on one shape, e = 1e-01: [0.00742, 0.04067, 0.15918]  apart 0.15655
+   four holes, 1 crowds on one shape, e = 1e-02: [0.03373, 0.12157, 0.28635]  apart 0.03275
+   four holes, 1 crowds on one shape, e = 1e-03: [0.07429, 0.18502, 0.34961]  apart 0.00358
+   four holes, 1 crowds on one shape, e = 1e-04: [0.09148, 0.20399, 0.36605]  apart 0.00035
+   four holes, 1 crowds on one shape, e = 1e-05: [0.09512, 0.20758, 0.36904]  apart 0.00004
+   four holes, 2 crowds on one shape, e = 1e-01: [0.05707, 0.20661, 0.39227]  apart 0.38997
+   four holes, 2 crowds on one shape, e = 1e-02: [0.38158, 0.73335, 0.8656]  apart 0.37429
+   four holes, 2 crowds on one shape, e = 1e-03: [0.74914, 0.92651, 0.96731]  apart 0.12577
+   four holes, 2 crowds on one shape, e = 1e-04: [0.88269, 0.9676, 0.9858]  apart 0.05568
+   four holes, 2 crowds on one shape, e = 1e-05: [0.92853, 0.98038, 0.99142]  apart 0.03430
+   four holes, 3 crowds on one shape, e = 1e-01: [0.23091, 0.59567, 0.77131]  apart 0.77028
+   four holes, 3 crowds on one shape, e = 1e-02: [0.72329, 0.97376, 0.99603]  apart 0.71481
+   four holes, 3 crowds on one shape, e = 1e-03: [0.97097, 0.99874, 0.99987]  apart 0.36475
+   four holes, 3 crowds on one shape, e = 1e-04: [0.99758, 0.99991, 0.99999]  apart 0.26860
+   four holes, 3 crowds on one shape, e = 1e-05: [0.99977, 0.99999, 1.0]  apart 0.25359
+   four holes, 4 crowds on one shape, e = 1e-01: [0.44017, 0.87158, 0.95988]  apart 0.95967
+   four holes, 4 crowds on one shape, e = 1e-02: [0.87877, 0.99721, 0.99993]  apart 0.87290
+   four holes, 4 crowds on one shape, e = 1e-03: [0.99727, 0.99998, 1.0]  apart 0.58803
+   four holes, 4 crowds on one shape, e = 1e-04: [0.99997, 1.0, 1.0]  apart 0.50746
+   four holes, 4 crowds on one shape, e = 1e-05: [1.0, 1.0, 1.0]  apart 0.50137

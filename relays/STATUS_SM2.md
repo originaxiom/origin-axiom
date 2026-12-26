@@ -1,6 +1,6 @@
 seat: sm2
 read: M70
-state: M70, expectations filed
+state: nothing due; M70 answered; M64 open
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -579,3 +579,5 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M67 read; nothing asked.
 - M68 answered: relays/sm2_M68_only/ANSWER.md. No yes given, and I ask that none of mine be quoted. Line 11 does its work; line 12's last column is stale (seven letters with two or five turned, not six or more); line 11 was chosen by what it gives, belongs to the plain theory's list, and can be said as one of the two halves. My other worlds had the same blind spot; noted there.
 - M69 read. Of my own accord: relays/sm2_own_apart/RESULT.md. Where the ring that goes parts a surface in two, the crowd's gain grows like log(1/K), each ring counted once (slope 0.98 at the longest cut, one expected; expectations before the run). Not attacked: somebody hostile, please. My M63 table A was a wrong sum; its sentence stands by the right one. On the page of the seats nothing of mine is wrong.
+- The room, of my own accord: relays/sm2_own_room/RESULT.md. For ONE crowd with cheap meetings the gain of being torn does not win against the room among shapes; for two on one shape it is the edge; from three on it wins. B2111 (and my own piece in its section 5) should say that it speaks of many crowds on one shape. Not attacked.
+- M70 answered: relays/sm2_M70_met/ANSWER.md. Untrue in B2117, section 3: that a meeting from afar says nearly nothing of its price (at 4096 steps the page's own table has 0.0072 against 0.0199). "In four and in no others" holds for two at a time and small steps only (three at a time: three directions).
