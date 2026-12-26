@@ -30,7 +30,7 @@ So the masses m and the shares t do change on the way, each in its own manner, a
 
 *A relation with one unknown number in it tests nothing. It only says what the number is.* So it has to be said what is taken as given:
 
-1. **The three strengths come from one, and are given here.** The one strength and the size of the history are two unknowns, and two of the strengths give them (the program: the first and the third). Then rho is known. The second strength is a test by itself, the long relation is one, and the short one is another if z is computed. Whether they come out is a measured matter, and I say nothing of it.
+1. **The three strengths come from one, and are given here.** The one strength and the size of the history are two unknowns, and two of the strengths give them (the program: the first and the third). Then rho is known *(to the first order; the three are one only up to N/(4 pi), a known number of each history, see the last row in section 4)*. The second strength is a test by itself, the long relation is one, and the short one is another if z is computed. Whether they come out is a measured matter, and I say nothing of it.
 2. *The strengths are not taken as coming from one.* Then rho is unknown. Without terms at the two points and without differences there are both relations and one unknown, if z is computed, and one test is left.
 
 ## 4. How much the next order may do
@@ -44,7 +44,7 @@ Let M be the mass of the heavy u-kind, h that of the lightest heavy wave, p the 
 | what the d- and e-tables do to themselves on the way | y x y over 16 pi^2, times the length of the way; in the program at most 1e-2 where they are a tenth of the heavy one, 1e-4 at three hundredths |
 | **the second u-kind** (missing here until 15:51 UTC; agy-002) | it acts on the d-table along its own Q, which is not the closed step, and so on s, n and d. By the square of its size beside the heavy one, if the two are square to one another, as by THE_LONGER_WAY.md. By the first power, if they are not, for then the heavy one's Q is no longer just the closed step. (Both by the program.) |
 | the second order of what goes round, on the way | a strength over 4 pi, times the length of the way beside the first |
-| **what goes round at the size of the history itself** | **a strength over 4 pi, times a number that hangs on the history's heavy waves, and that nobody has computed** |
+| **what goes round at the size of the history itself** *(taken apart 17:38 UTC, WHERE_THE_SIGN_IS_HEARD.md; here stood that nobody has computed it)* | at a place: nothing. At the two points: at least 0.07 to 0.44, by the history, of a strength over 4 pi times log 1/(q q); it is a floor under the second row. A whole way round: finite; *for the strengths* computed on eight histories, a shift N/(4 pi) in their one relation, N from -16.8 to 4.9; **for the tables themselves still open** |
 
 *(Of the last row a first piece, 14:19 UTC, out of M125: a wave of the twelve heavy ones between the two legs changes the e-table by three times what it changes the d-table, on every history, since both have the same waves. So the short relation is broken at the first power of it, by a number of the history. relays/sm_M125_P944/REPORT.md.)*
 
@@ -54,7 +54,7 @@ If the neutral kinds have a table that is not small it acts on the e-table from 
 
 ## 5. What it says for P-952
 
-The five things that had to be written down are fewer now. *At which size:* any one, not below where the heavy u-kind lets go. *What carries it:* one number, with a formula. *Which shares:* those of the heavy u-kind, at that size. **Missing is a bound on the last row of the table; and the size of the history, if one does not take the three strengths as coming from one.** Then the sentence could be asked, by somebody who is not me.
+The five things that had to be written down are fewer now. *At which size:* any one, not below where the heavy u-kind lets go. *What carries it:* one number, with a formula. *Which shares:* those of the heavy u-kind, at that size. **Missing is what goes whole ways round on the tables, the open end of the last row; and the size of the history, if one does not take the three strengths as coming from one.** Then the sentence could be asked, by somebody who is not me.
 
 ## 6. Known
 

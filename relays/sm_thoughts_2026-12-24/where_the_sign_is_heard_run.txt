@@ -1,0 +1,36 @@
+FLFLFLLL: volume 6.7099, 792406 motions, 909 and 1364 lengths that do not and do turn space over; every one a whole number of times, to 1e-06 and 1e-06
+   at the time 2, without a sign: numbers 1.002 (1) numbers, turned 0.999 (1) steps -0.757 (-1) bendings 2.225 (2 and what is slow)
+   the sign 10: numbers 0.000 (0) turned -0.002 (0) steps 1.030 (1) bendings 2.262 (2 and what is slow); slowest waves, no sign: 1.18 1.23 2.65 / 1.01 2.14 2.14, sign: 1.62 2.41 2.41 / 1.00 1.48 2.07
+      the shortest way with the sign 0.206, cos of its turning +0.25 | the force g 2.772, the letter h -2.622, matter m -6.401, the shift N -16.83 | with the end at 1.6 or 2.4 they move by at most 0.004 0.002 0.002 0.005
+LLFFLFFF: volume 7.9627, 562052 motions, 1701 and 1417 lengths that do not and do turn space over; every one a whole number of times, to 3e-07 and 8e-07
+   at the time 2, without a sign: numbers 1.001 (1) numbers, turned 0.998 (1) steps -0.479 (-1) bendings 2.341 (2 and what is slow)
+   the sign 11: numbers -0.000 (0) turned -0.000 (0) steps 1.013 (1) bendings 3.270 (2 and what is slow); slowest waves, no sign: 0.83 1.52 2.00 / 0.95 1.64 1.97, sign: 1.73 2.28 2.36 / 0.53 1.34 1.34
+      the shortest way with the sign 0.259, cos of its turning +0.20 | the force g 2.902, the letter h -3.554, matter m -4.507, the shift N -12.38 | with the end at 1.6 or 2.4 they move by at most 0.004 0.004 0.004 0.010
+LLFLLFLF: volume 7.5177, 577402 motions, 875 and 1404 lengths that do not and do turn space over; every one a whole number of times, to 3e-08 and 1e-06
+   at the time 2, without a sign: numbers 1.002 (1) numbers, turned 1.001 (1) steps -0.808 (-1) bendings 2.210 (2 and what is slow)
+   the sign 10: numbers 0.002 (0) turned 0.000 (0) steps 1.003 (1) bendings 3.585 (2 and what is slow); slowest waves, no sign: 1.06 1.65 1.95 / 1.07 1.82 2.05, sign: 1.89 2.39 2.39 / 0.45 1.04 1.52
+      the shortest way with the sign 0.419, cos of its turning -0.11 | the force g 2.463, the letter h -1.830, matter m -0.091, the shift N -1.09 | with the end at 1.6 or 2.4 they move by at most 0.004 0.009 0.007 0.018
+FFFFFL: volume 6.0896, 364798 motions, 273 and 183 lengths that do not and do turn space over; every one a whole number of times, to 2e-08 and 9e-08
+   at the time 2, without a sign: numbers 0.999 (1) numbers, turned 0.999 (1) steps -0.906 (-1) bendings 2.089 (2 and what is slow)
+   the sign 11: numbers -0.002 (0) turned 0.001 (0) steps 0.977 (1) bendings 2.587 (2 and what is slow); slowest waves, no sign: 1.29 1.88 2.73 / 1.25 1.99 2.30, sign: 1.95 2.05 2.80 / 0.81 1.55 2.05
+      the shortest way with the sign 0.431, cos of its turning -0.23 | the force g 1.897, the letter h -0.061, matter m 0.222, the shift N 0.15 | with the end at 1.6 or 2.4 they move by at most 0.003 0.006 0.002 0.008
+LFLFFFF: volume 8.2609, 562736 motions, 552 and 518 lengths that do not and do turn space over; every one a whole number of times, to 2e-07 and 2e-07
+   at the time 2, without a sign: numbers 1.001 (1) numbers, turned 0.999 (1) steps -0.919 (-1) bendings 2.237 (2 and what is slow)
+   the sign 01: numbers 0.002 (0) turned 0.001 (0) steps 1.051 (1) bendings 2.760 (2 and what is slow); slowest waves, no sign: 1.24 2.05 2.05 / 0.99 1.84 1.84, sign: 1.37 2.24 2.24 / 0.70 1.43 1.89
+      the shortest way with the sign 0.651, cos of its turning -0.32 | the force g 1.388, the letter h 0.224, matter m 1.047, the shift N 2.34 | with the end at 1.6 or 2.4 they move by at most 0.003 0.007 0.011 0.029
+   the sign 10: numbers 0.002 (0) turned -0.000 (0) steps 1.051 (1) bendings 2.760 (2 and what is slow); slowest waves, no sign: 1.24 2.05 2.05 / 0.99 1.84 1.84, sign: 1.37 2.24 2.24 / 0.70 1.43 1.89
+      the shortest way with the sign 0.651, cos of its turning -0.32 | the force g 1.253, the letter h 0.083, matter m 1.047, the shift N 2.34 | with the end at 1.6 or 2.4 they move by at most 0.003 0.007 0.011 0.029
+   the sign 11: numbers 0.000 (0) turned -0.000 (0) steps 1.005 (1) bendings 2.441 (2 and what is slow); slowest waves, no sign: 1.24 2.05 2.05 / 0.99 1.84 1.84, sign: 1.68 2.08 2.08 / 0.97 1.37 1.37
+      the shortest way with the sign 0.651, cos of its turning -0.32 | the force g 1.569, the letter h -0.145, matter m 0.642, the shift N 1.23 | with the end at 1.6 or 2.4 they move by at most 0.004 0.005 0.018 0.044
+LLFLFFFF: volume 9.0808, 797848 motions, 1558 and 1310 lengths that do not and do turn space over; every one a whole number of times, to 1e-06 and 2e-08
+   at the time 2, without a sign: numbers 1.002 (1) numbers, turned 0.996 (1) steps -0.740 (-1) bendings 2.503 (2 and what is slow)
+   the sign 01: numbers 0.002 (0) turned -0.002 (0) steps 1.165 (1) bendings 2.899 (2 and what is slow); slowest waves, no sign: 1.05 1.56 2.30 / 0.81 1.76 1.76, sign: 1.10 2.15 2.26 / 0.65 1.26 1.78
+      the shortest way with the sign 0.736, cos of its turning -0.35 | the force g 1.268, the letter h 0.174, matter m 1.024, the shift N 2.30 | with the end at 1.6 or 2.4 they move by at most 0.003 0.005 0.006 0.017
+LFLFLF: volume 5.3335, 660604 motions, 157 and 79 lengths that do not and do turn space over; every one a whole number of times, to 7e-06 and 3e-09
+   at the time 2, without a sign: numbers 1.002 (1) numbers, turned 0.997 (1) steps -0.985 (-1) bendings 1.997 (2 and what is slow)
+   the sign 11: numbers -0.000 (0) turned 0.003 (0) steps 0.988 (1) bendings 1.993 (2 and what is slow); slowest waves, no sign: 1.87 2.03 2.03 / 1.67 2.28 2.28, sign: 2.10 2.10 2.35 / 1.41 1.83 1.83
+      the shortest way with the sign 0.743, cos of its turning -0.58 | the force g 1.739, the letter h 0.944, matter m 0.946, the shift N 2.17 | with the end at 1.6 or 2.4 they move by at most 0.003 0.003 0.013 0.034
+LFLFLFFF: volume 10.4547, 475138 motions, 832 and 1357 lengths that do not and do turn space over; every one a whole number of times, to 1e-06 and 1e-06
+   at the time 2, without a sign: numbers 1.005 (1) numbers, turned 0.995 (1) steps -0.950 (-1) bendings 2.240 (2 and what is slow)
+   the sign 01: numbers -0.001 (0) turned -0.000 (0) steps 1.677 (1) bendings 2.884 (2 and what is slow); slowest waves, no sign: 1.49 1.52 2.05 / 1.17 1.23 1.57, sign: 0.74 1.93 2.36 / 0.69 1.20 1.74
+      the shortest way with the sign 0.916, cos of its turning -0.39 | the force g 0.930, the letter h 0.923, matter m 1.996, the shift N 4.91 | with the end at 1.6 or 2.4 they move by at most 0.004 0.002 0.003 0.008

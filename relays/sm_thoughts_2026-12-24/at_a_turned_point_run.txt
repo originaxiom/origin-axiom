@@ -1,0 +1,8 @@
+n = 1, the force's wave written with 1.0: a4 -0.5000, a3 -5.0000, a4 - a3 +4.5000, anything else 4e-13
+n = 1, the force's wave written with 0.0: a4 +0.5000, a3 -4.0000, a4 - a3 +4.5000, anything else 8e-13
+n = 1, the force's wave written with 2.7: a4 -2.2000, a3 -6.7000, a4 - a3 +4.5000, anything else 5e-14
+n = 3, the force's wave written with 1.0: a4 +0.5000, a3 -3.0000, a4 - a3 +3.5000, anything else 3e-13
+n = 3, the force's wave written with 0.0: a4 +1.5000, a3 -2.0000, a4 - a3 +3.5000, anything else 7e-13
+n = 3, the force's wave written with 2.7: a4 -1.2000, a3 -4.7000, a4 - a3 +3.5000, anything else 5e-13
+so on a leg, by the logarithm of (shortest length over size) squared, a strength over 4 pi, the leg's number C and the square of the wave at the point beside its mean: 1/2 x 1/2 x 1/2^n x (a4 - a3), that is 0.562500 for n = 1 and 0.109375 = 7/64 for n = 3
+known for n = 1 (from memory: Cheng, Matchev and Schmaltz, 2002): a heavy wave's mass is off by 9/4 C at the two ends together. By the same reckoning: 1/2 x (1/4 x 4.5) x (2 + 2) = 2.2500
