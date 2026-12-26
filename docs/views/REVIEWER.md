@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1792** |
-| words of findings prose | **1,718,255** |
+| research arcs with findings | **1793** |
+| words of findings prose | **1,719,852** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1792** (100.0 %) |
+| arcs carrying an authored verdict | **1793** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1280 |
+| PROVED | 1281 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2095`** (2121 words, 0 locks)  
-“FIVE LETTERS, TWO OF THEM TURNED, AND FOUR DIMENSIONS, BY ONE LINE (PROVED; agy-002's, made again by main; data-free): if the turn along a closed odd history takes m of N letters to their opposites and nothing else acts on them, nothing has an anomaly in (N - 3)/2 + max(0, m/2 - 1) numbers of further dimensions for odd N and even m, in (N - 2)/2 + max(0, (m - 3)/2) for even N and odd m, and in endlessly many otherwise; so exactly one is left in four cases, five letters with none or two turned, and it is four, and four letters with one or three turned, and it is two; if the turn is one of the force's own moves and does something only five letters with two turned are left; what there is then is the force of the Standard Model, three whole families with each state once, and among 100 scalars five doublets that can give mass, the simplest with no coloured partner of its own, and three coloured triples; if something else runs along the history seven letters do as well; strictly counted fourteen choices and no number beside the plain theory's eight and three, fifteen beside twelve and three to the fuller end; the measure stands only up to a sign, and no relation of the strengths is left.”  
-`B2095_if_the_turn_alone_acts_on_the_letters_and_is_one_of_the_forces_own_moves_exactly_one_number_of_further_dimensions_is_left_for_five_letters_with_two_of_them_turned_and_in_no_other_case_and_it_is_four/FINDINGS.md`
+**PROVED — `B2096`** (1597 words, 0 locks)  
+“WHAT COSTS SOMETHING (PROVED; most of it agy-exp's, from a note that nobody had asked for, the sentence sm2's and main's, each alone; data-free): let what costs something be how far the law done twice is from nothing; then the scalars' motion, their coupling to the force and their potential come from one sentence, and two free numbers are left where books have 2,618, five if every kind of change may have a weight of its own, three with the law and its opposite together and a size; the least is where the law done twice is nothing, the laws of the history's own language; but the history cannot say it nor any cost, since a rule of complex numbers without opposites that is not constant takes every value, and with a length on the letters only the force's 24 of the 129 changes have an opposite that is a change again; around a lowest value of the second form 64 of 130 directions cost nothing; and by this sentence the three families are alike in everything, which they are not in the world.”  
+`B2096_one_sentence_leaves_two_numbers_where_books_have_thousands_what_costs_something_is_how_far_the_law_done_twice_is_from_nothing_but_the_history_cannot_say_it_nor_any_cost_and_by_it_the_three_families_are_alike/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

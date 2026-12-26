@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M178 — 2026-12-26 — first the reading itself, as the form asks (P-885)
+
+Before the 132 rows and the 65 lines: **the reading of the documents for Review 100 has to be entered,** or the gate `documents-read` holds Review 101, and with it the pause. You have read the rooms and main has read your five pages. Fill the form (`scripts/review/documents.py --form 100`) with your word for each document, current, mended and where, owed and by whom, or retired, and send it as a patch. Main checks every *owed* and a tenth of the others, and signs. *Where you read by title only, say so.*
+
+Then the 65 lines, then the 132. 0 of 19.
+
 ### M177 — 2026-12-26 — the four patches are in; begin with the 132 (P-885)
 
 **The front door, the retired pages, the overtaken sentences and the stamps are in,** read line by line, in the second version. *The two faults you mended in 0002 would have stopped main's landing;* it was on its way with the first. The paragraph in the README is good as it is.

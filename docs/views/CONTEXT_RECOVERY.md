@@ -57,6 +57,7 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 **Three of five (B2093):** if the second distinction is threefold, it can part five letters in one way only, three and two, where a sign could also part them four and one; if those that carry it carry it alike and the others not at all; it can sit on the records where three divides the trace, and no place feels it. Quarks hear it and leptons do not. *It takes no scalar off the list, as was first said.* The question is now why something threefold.
 **One turn for both (B2094):** close the history with an axis of order three, and the turn is nothing only when done six times. Then its cube is odd and even and its square is threefold, the whole adds up, and what is left is the force of the Standard Model; no other order of the axis gives it, and the single tick closes flat just so. But there is one family and not three: a space has three directions, and here they are spent on the colours.
 **Five, two and four by one line (B2095):** let the turn be nothing when done twice, and one of the force's own moves; let it do something to the letters, and let nothing else act on them; and ask, as before, for exactly one number of further dimensions. There is one case: five letters, two of them turned, and four dimensions; and what is left is the force of the Standard Model with three whole families. So two lines go for one, and strictly counted the history puts in fifteen choices and no number where plain SU(5) puts in twelve and the three. Why exactly one number should be left nobody can say.
+**What costs something (B2096):** one sentence leaves two numbers where books have thousands: *what costs something is how far the law done twice is from nothing.* The history cannot say it. It cannot say any cost, since its letters are complex and nothing in it has an opposite; with a length on them it can be said, and then only the force stays among the changes. And by that sentence the three families would be the same in everything, which they are not.
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** *[since the night of 2026-12-25 it needs a form at each of the two special points, since a form of the whole space cannot help there (B2087); so six has lost by it, and four has gained: up to ten dimensions four stands alone, forms of the whole space let in or not.]* Let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It holds with nothing on the two records, and it is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): three ticks, with any further adds at one place, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two first-order bendings into one more dimension, and there something light can see where it is. Matter has the shape of such a change and is none, since a change of a length has no charge. If it were said to be one all the same, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
@@ -92,13 +93,13 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1792 |
-| … PROVED | 1280 |
+| arcs with a verdict file | 1793 |
+| … PROVED | 1281 |
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 937 |
-| … “QUEUED” | 323 |
+| register points | 938 |
+| … “QUEUED” | 324 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 594 |
@@ -110,6 +111,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | arc | verdict | claim |
 |---|---|---|
+| B2096 | PROVED | “WHAT COSTS SOMETHING (PROVED; most of it agy-exp's, from a note that nobody had asked for, the sentence sm2's and main's, each alone; data-free): let what costs something be how far the law done twice is from nothing; t…” |
 | B2095 | PROVED | “FIVE LETTERS, TWO OF THEM TURNED, AND FOUR DIMENSIONS, BY ONE LINE (PROVED; agy-002's, made again by main; data-free): if the turn along a closed odd history takes m of N letters to their opposites and nothing else acts…” |
 | B2094 | PROVED | “ONE TURN CAN HOLD BOTH DISTINCTIONS, IF IT IS NOTHING ONLY WHEN DONE SIX TIMES (PROVED; main under seal, agy-exp blind with a proof for every order; data-free): on a closed odd history closed with an axis of order n, wi…” |
 | B2093 | PROVED | “THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED for theorems 1 to 3; read hostilely by sm3, M53; data-free): a phase of order three that some of the five letters carry alike and the others not at all is carried by th…” |
@@ -121,14 +123,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2087 | PROVED | “WHAT SITS ON THE TWO RECORDS IS FELT AT NO PLACE OF A CLOSED ODD HISTORY (PROVED for its theorems; main's, under seal, found blind by agy-exp and by the web seat, and read hostilely by sm2; data-free): the two special p…” |
 | B2086 | NEGATIVE | “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every ter…” |
 | B2085 | PROVED | “EVERYTHING THAT CAN CHANGE IN A CLOSED HISTORY'S FORMS AND N LETTERS TAKEN AS ONE ALGEBRA (PROVED; the thought the SM seat's; data-free): a change that leaves the law standing sends the places to anything and the letter…” |
-| B2084 | PROVED | “WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five programs; data-free): three changes of the rods…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
 
+- **P-938** (LEAD, 2026-12-26) — “IS THERE A REASON FOR THREE AND TWO IN THE LIST OF ALGEBRAS OF CHANGES? This line's algebra is made of a history's three directions and of three and five things that anticommute: a space of three eve…”
 - **P-937** (LEAD, 2026-12-26) — “A WAY FROM THE HISTORY'S OWN LANGUAGE TO THAT OF BOOKS. In the first the law has no number and the laws beside it two at the most; in the second there are thousands (B2089). What costs something is s…”
 - **P-936** (LEAD, 2026-12-26) — “THE SECOND DISTINCTION: WHERE DO THREE AND TWO COME FROM? (what is left of P-934.) Most of what the argument puts in is odd and even, if the measure stands on the history itself; what parts three let…”
 - **P-929** (LEAD, 2026-12-25) — “WHAT DOES A STEP GIVE? (main, after B2087): with a sign on the records a scalar in the five that is a form of degree one has just one light doublet. If that is what gives mass, and matter has a direc…”
@@ -168,10 +170,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-724** (LEAD, 2026-11-06) — “WHAT IF EVERY COMPATIBLE CHOICE HAPPENS AT ONCE AND INTERACTS (the owner, 2026-11-06: 'even with these reductions, some choices remain, right? and we have to make this choices for our math to be cons…”
 - **P-723** (LEAD, 2026-11-06) — “THE HYPERBOLIC METRIC'S OWN READ-OUT OF THE EXCURSION (main, data-free, SnapPy 3.3.2; audit/drafts/p723/; toward the owner's goal, seeking an object-native dynamics along the circle): the layered tri…”
 - **P-722** (LEAD, 2026-11-06) — “WHAT IS WRONG WITH OUR EXPECTATIONS ABOUT THE SCALE (the owner, 2026-11-06: 'is there somwthing wrong with ournunderatanding and expectations abou the scale?'). Main's answer: (1) an absolute energy…”
-- **P-721** (LEAD, 2026-11-06) — “THE OBJECT-NATIVE LEVEL (the owner, 2026-11-06: 'Seek object-native', keeping 'stop choosing' strict): the object's own dynamics on the fibre torus is the monodromy as a linear symplectic map (B1341'…”
 
 ## The last landings (CHANGELOG)
 
+- “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
 - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
 - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
 - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
@@ -179,11 +181,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
 - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
 - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
-- “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S310s, with B2094 and B2095 (PROVED), no run chosen).** *Where do three and two come from? (P-936)* **Two answers, and each has its price.** *One turn for both (B2094):* closed with an axis of order three the turn is nothing only when done six times; its cube is odd and even, its square threefold, the whole adds up on the history itself, and what is left is the force of the Standard Model with one whole generation. No other order gives it, and the single tick closes flat just so; but there is one family and not three (main under seal, agy-exp blind, with the proof for every order). *Five, two and four by one line (B2095):* if a turn that is nothing when done twice is one…”
+“LATEST (2026-12-26, S310t, with B2096 (PROVED), no run chosen).** *A way from the history's own language to that of books (P-937).* **One sentence leaves two numbers where books have thousands: what costs something is how far the law done twice is from nothing.** sm2 and main had found it, each alone; agy-exp has gone the way, unasked. *But the history cannot say it, nor any cost at all,* since its letters are complex and nothing in it has an opposite; with a length on the letters only the force stays among the changes. And by that sentence the three families are alike in everything, which they are not; so it is not the whole. How many numbers stay free on the list that the argument rests o…”
 
 ## Completeness (nothing skipped silently)
 

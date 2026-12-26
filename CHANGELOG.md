@@ -1,5 +1,13 @@
 # Changelog
 
+## S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)
+
+- **B2096** (PROVED; most of it agy-exp's, unasked; the sentence sm2's and main's, each alone): what costs something is how far the law done twice is from nothing; two free numbers where books have 2,618; the history can say no cost; only the force's changes have an opposite that is a change; by the sentence the three families are alike.
+- **P-937** answered; closed when the hostile reading is in (M117).
+- **P-933:** the free numbers for the list of B2095 counted under seal (SHA-256 803955b8c18a...), asked blind of agy-exp (M132).
+- **P-938** entered, a lead for the pause: the list of algebras of changes, and three even and eight odd directions.
+- Notes M132 (agy-exp, blind), M117 (the SM seat, hostile), M178 (the builder: the reading of the documents for Review 100 entered first).
+
 ## S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)
 
 - **B2094** (PROVED; main under seal, agy-exp blind, M130, row 2322, with the proof for every order): closed with an axis of order three the turn is nothing only when done six times and holds both distinctions; the Standard Model's force and one whole generation; no other order; the single tick closes flat just so; one family where there were three.

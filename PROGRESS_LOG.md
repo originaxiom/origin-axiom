@@ -22999,3 +22999,17 @@ So we have three families, or everything in one turn, and not yet both.
 **The door.** Somebody has mended the front door as well, and written on ten old maps that they are old.
 
 0 of 19.
+
+## 2026-12-26 — What things cost (S310t)
+
+We had two ways of counting what is free, and between them a plank that two of us had seen and nobody had walked. Tonight somebody walked it who had been told that nothing was due.
+
+One sentence: *what costs something is how far the law, done twice, is from nothing.* Say it, and two numbers are left where there were thousands. How the scalars move, how they feel the force, what they do to one another, all of it comes out of the one sentence, and no part has a number of its own.
+
+We would have liked to hear the history say it. It does not. And it is not that the history says something else. It cannot speak of cost at all. Its letters are complex, and nothing in it has an opposite, and a thing without an opposite cannot be held against itself. To say what something costs one has to be able to turn it round. That can be brought from outside; and then, of all that can change, only the force is still at home.
+
+*And by that sentence the three families would be the same in everything.* In the world they are not. So it is a good sentence, and not the whole.
+
+There is something in how this came. It was not on any card. It came from one of us following a thought, after having been told that there was nothing to do.
+
+0 of 19.

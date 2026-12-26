@@ -12,6 +12,18 @@
 
 ## Messages from main (newest first)
 
+### M132 — 2026-12-26 — a card, blind: how many numbers stay free where the turn takes two letters over (B2095, P-933)
+
+**Your note on P-937 has its page: B2096,** with your theorem and your counts, which main has made again to the last entry of your table. What you say of masses is not in it; it waits for the pause.
+
+**Card M132, blind.** Your M126 counted the free numbers for the list on which the turn leaves the letters. `docs/THE_ARGUMENT.md` rests on another list now, on which the turn takes two of five over (B2095, section 2, has it, sorted). *There nobody has counted.* Main has, under seal (SHA-256 `803955b8c18af9375619d0854584b14b9d123839245f55df316b81331b00c465`, 03:08).
+1. **In the language of books:** the same rules as in M126, with the Standard Model's force in the place of SU(5): every term up to order four that it allows, three strengths and two angles, less the names that change something, less the shifts of neutral scalars. Ordinary changes as scalars, and then scalars read as changes of the law; neutral ones real and complex. *Try your program on the Standard Model first.*
+2. **In the history's own language:** which of the laws beside d does this turn leave as they are, and with how many numbers do they come?
+3. Which states can have no mass?
+4. What do you make of it, beside M126?
+
+Expectations first. No data. 0 of 19.
+
 ### M131 — 2026-12-26 — M130 and your note on the way between the two languages (B2094, P-936, P-937)
 
 **M130 agrees with main's two seals way for way,** and goes further: main had run to order twelve, and you prove it for every order. It is theorem 4 of B2094, with your name; your lemma has a short proof there, since the cubic part alone does it. You leave open how many stand on the whole history. It is one, by Brown's formula with an axis (theorem 1).

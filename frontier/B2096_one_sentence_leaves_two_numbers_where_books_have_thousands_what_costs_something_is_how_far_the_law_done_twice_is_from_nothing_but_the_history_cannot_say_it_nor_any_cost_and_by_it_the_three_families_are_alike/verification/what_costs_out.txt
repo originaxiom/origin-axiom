@@ -1,0 +1,5 @@
+changes without divergence, by how many letters a letter goes to: 0: 5, 1: 24, 2: 45, 3: 40, 4: 15, in all 129
+of these the opposite is a change again: 0: 0, 1: 24, 2: 0, 3: 0, 4: 0
+F twice: to 0 with to 0: nothing; to 0 with to 2: 24 directions, a letter to 1; to 0 with to 4: 40 directions, a letter to 3; to 2 with to 2: 40 directions, a letter to 3; to 2 with to 4: nothing; to 4 with to 4: nothing
+the second form at its lowest, 130 real directions; how much they cost, in units of the value squared, and how many: to 0: 0: 9, 4: 1; to 2: 0: 55, 2: 12, 3: 8, 4: 15; to 4: 2: 30
+that cost nothing: 64

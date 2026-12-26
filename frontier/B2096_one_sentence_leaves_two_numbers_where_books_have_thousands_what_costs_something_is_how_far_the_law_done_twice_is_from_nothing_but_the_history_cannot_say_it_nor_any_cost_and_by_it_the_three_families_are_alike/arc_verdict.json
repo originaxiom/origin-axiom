@@ -1,0 +1,55 @@
+{
+ "id": "B2096",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2085",
+  "B2088",
+  "B2089"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's note on P-937 (row 2321; expectations first), its theorem on opposites, its counts and its end on the three families, made again by main; the sentence was found by sm2 (M47, row 2319) and by main under seal"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2085's algebra with five complex letters, and B2088's list with the scalars read as changes of the law",
+  "object": "which one sentence about what costs something leaves few free numbers, and whether the history's own language can say it",
+  "reach": "class",
+  "hypotheses": "for theorem 1 and the counts a length on the letters, which SU(5) brings; for section 3 the sentence that what costs something is how far the law done twice is from nothing"
+ },
+ "claim_one_line": "WHAT COSTS SOMETHING (PROVED; most of it agy-exp's, from a note that nobody had asked for, the sentence sm2's and main's, each alone; data-free): let what costs something be how far the law done twice is from nothing; then the scalars' motion, their coupling to the force and their potential come from one sentence, and two free numbers are left where books have 2,618, five if every kind of change may have a weight of its own, three with the law and its opposite together and a size; the least is where the law done twice is nothing, the laws of the history's own language; but the history cannot say it nor any cost, since a rule of complex numbers without opposites that is not constant takes every value, and with a length on the letters only the force's 24 of the 129 changes have an opposite that is a change again; around a lowest value of the second form 64 of 130 directions cost nothing; and by this sentence the three families are alike in everything, which they are not in the world.",
+ "weave_or_thread": "weave (the algebra of any closed odd history with five letters; no run enters)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that only the changes of one letter to one letter have an opposite that is a change",
+   "scope": "anticommuting letters with a length",
+   "by": "theorem 1; agy-exp"
+  },
+  {
+   "label": "EXCLUDED",
+   "of": "a cost said in the history's own language",
+   "scope": "complex letters without opposites",
+   "by": "theorem 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "the sentence",
+   "scope": "one line more on the list",
+   "by": "What stands against it, 1"
+  },
+  {
+   "label": "EXCLUDED",
+   "of": "three families that differ",
+   "scope": "by this sentence alone, with the scalars of the letters",
+   "by": "theorem 3; agy-exp"
+  }
+ ],
+ "opens_frame": false
+}
