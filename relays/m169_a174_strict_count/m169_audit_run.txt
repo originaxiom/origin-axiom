@@ -1,0 +1,61 @@
+==================================================================================
+M169 INDEPENDENT AUDIT OF chat1 A174 ('WHO WAS FIRST', Fine-Wilf / de Luca-Mignosi)
+==================================================================================
+
+--- T1: EXHAUSTIVE BINARY CENSUS (2 <= |x|+|y| <= 14) ---
+  Exact bijection (exhaustive N<=14 == {A_1, A_2} tree): True
+    N= 2:   2 pairs (2*phi(2)=  2), cumulative=  2
+    N= 3:   4 pairs (2*phi(3)=  4), cumulative=  6
+    N= 4:   4 pairs (2*phi(4)=  4), cumulative= 10
+    N= 5:   8 pairs (2*phi(5)=  8), cumulative= 18
+    N= 6:   4 pairs (2*phi(6)=  4), cumulative= 22
+    N= 7:  12 pairs (2*phi(7)= 12), cumulative= 34
+    N= 8:   8 pairs (2*phi(8)=  8), cumulative= 42
+    N= 9:  12 pairs (2*phi(9)= 12), cumulative= 54
+    N=10:   8 pairs (2*phi(10)=  8), cumulative= 62
+    N=13:  24 pairs (2*phi(13)= 24), cumulative=114
+    N=14:  12 pairs (2*phi(14)= 12), cumulative=126
+  Generated {A_1, A_2} pairs up to N=15: 142 (2*sum phi(2..15) = 142, matches A174's 142!)
+  Binary pairs with first_diff == N - 1 (N<=12): 0 (exact 0)
+
+--- T2: EXHAUSTIVE 3-LETTER ALPHABET {a,b,c}* CHECK (2 <= N <= 10) ---
+  Pairs using ALL 3 letters with first_diff == N - 2 (N<=10): 0 (EXACT 0!)
+  Pairs using 2 of 3 letters with first_diff == N - 2 (N<=10): 186 (expected 3 * 62 = 186)
+
+--- T3: PER-(m,n) MAXIMIZATION WHEN gcd(m, n) > 1 (NON-STURMIAN LEAKAGE) ---
+    (m,n) | g=gcd |  N-2 | d_max(m,n) | N-g-1 | # non-Sturmian pairs | Example pair (x, y)
+  ----------------------------------------------------------------------------------
+  ( 2, 2) |     2 |    2 |          1 |     1 |                    4 | ('ab', 'aa')
+  ( 2, 4) |     2 |    4 |          3 |     3 |                    4 | ('ab', 'abaa')
+  ( 3, 3) |     3 |    4 |          2 |     2 |                    8 | ('aab', 'aaa')
+  ( 2, 6) |     2 |    6 |          5 |     5 |                    4 | ('ab', 'ababaa')
+  ( 4, 4) |     4 |    6 |          3 |     3 |                   16 | ('aaab', 'aaaa')
+  ( 3, 6) |     3 |    7 |          5 |     5 |                    8 | ('aab', 'aabaaa')
+  ( 2, 8) |     2 |    8 |          7 |     7 |                    4 | ('ab', 'abababaa')
+  ( 4, 6) |     2 |    8 |          7 |     7 |                    4 | ('aaab', 'aaabaa')
+  ( 5, 5) |     5 |    8 |          4 |     4 |                   32 | ('aaaab', 'aaaaa')
+  ( 2,10) |     2 |   10 |          9 |     9 |                    4 | ('ab', 'ababababaa')
+  ( 3, 9) |     3 |   10 |          8 |     8 |                    8 | ('aab', 'aabaabaaa')
+  ( 4, 8) |     4 |   10 |          7 |     7 |                   16 | ('aaab', 'aaabaaaa')
+  ( 6, 6) |     6 |   10 |          5 |     5 |                   64 | ('aaaaab', 'aaaaaa')
+
+--- T4: NON-FREE MONOID COUNTEREXAMPLE D_infty = <a, b | a^2 = b^2 = 1> ---
+  Non-Sturmian pair (x='aab', y='bab'): in free monoid first_diff(xy,yx)=0 (not N-2=4);
+  In D_infty: red(xy)='ab' != 'ba'=red(yx), first_diff(red(xy), red(yx)) = 0 == len(red)-2!
+
+--- T5: PREFIX VS. SUFFIX ORIENTATION CHECK ---
+  A1(a,b)=(a,ab)  : prefix_diff=1 (need 1), suffix_diff=0 (need 1)
+  A2(a,b)=(ba,b)  : prefix_diff=1 (need 1), suffix_diff=0 (need 1)
+  B1(a,b)=(a,ba)  : prefix_diff=0 (need 1), suffix_diff=1 (need 1)
+  B2(a,b)=(ab,b)  : prefix_diff=0 (need 1), suffix_diff=1 (need 1)
+
+--- T6: EXACT SL_2(Z) DETERMINANT OBSTRUCTION FOR EXCHANGE P AND TICK LP ---
+  Checked all 8191 words in {A_1, A_2}* (len 0..12): det != +1 count = 0
+  det(P) = -1, det(LP) = -1 -> UNREACHABLE without P as an act!
+
+--- T7: STATE-COUNT COVERAGE OBSTRUCTION ---
+  A174 pairs up to N=15 with gcd(|x|, |y|) > 1: 0 (exact 0; misses (2,2), (4,2), (3,3), ...)
+
+==================================================================================
+ALL M169 AUDIT TESTS T1-T7 PASSED CLEANLY.
+==================================================================================
