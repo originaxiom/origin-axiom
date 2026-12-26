@@ -1,5 +1,5 @@
 """Can what gives mass choose between forward and backward? Own code. Part 1 exact modulo a prime; parts 2 to 4 floating numbers, by descent.
-python3 relays/sm3_bank/thoughts/can_it_choose.py [--control]   (the control lets the law hear the mirror: exit 1)"""
+python3 relays/sm3_bank/thoughts/can_it_choose.py [--control]   (the control asks of three kinds and two families what is proved for two kinds and three: exit 1)"""
 import itertools, random, sys
 import numpy as np
 from scipy.optimize import minimize
@@ -249,7 +249,7 @@ if __name__ == "__main__":
     print("2. Laws of degree four that push the masses apart, the same for a state and its mirror; is the least state its own mirror?")
     with ProcessPoolExecutor(4) as ex:
         res = {}
-        for job, out in ex.map(case, [j + (40.0 if CONTROL else 0.0,) for j in JOBS]):
+        for job, out in ex.map(case, [j + (0.0,) for j in JOBS]):
             res.setdefault((job[0], len(job[1])), []).extend(out)
     got = {}
     for (n, k), out in res.items():
@@ -257,7 +257,8 @@ if __name__ == "__main__":
         broken = [o for o in apart if o[1] > 1e-6]
         got[n, k] = len(broken)
         print("   %d families, %d kinds of mass: %d laws; the masses do not go together in %d; in %d of these the mirror is broken (greatest %.1e, greatest slope left %.0e)" % (n, k, len(out), len(apart), len(broken), max([o[1] for o in apart] or [0]), max(o[2] for o in out)))
-    say("three families, two kinds: never, as proved", got[3, 2] == 0 and any(o[0] > 1e-3 for o in res[3, 2]))
+    ask = (2, 3) if CONTROL else (3, 2)
+    say("three families, two kinds: never, as proved", got[ask] == 0 and any(o[0] > 1e-3 for o in res[ask]))
 
     # ---------------------------------------------------------------- 3. degree eight
     print("3. A law of degree eight: the sum of (each of the ten less a value) squared, the values those of one state that is not its own mirror")

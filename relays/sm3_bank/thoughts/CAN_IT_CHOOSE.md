@@ -4,7 +4,7 @@
 
 **In one sentence.** With two kinds of mass three families are needed, *but then no simple law can choose;* with three kinds a simple law can choose, *but then two families are enough.* So on neither side does the arrow ask for three families.
 
-WHAT_THREE_CAN_DO.md had left one road: the history makes no arrow, so what gives mass would have to break the mirror by itself. This asks whether it can. Expectation first (EXPECT_CAN_IT_CHOOSE.md, cefb6314d, public before the run). `can_it_choose.py` is my own code; its control, a law that hears the mirror, exits 1.
+WHAT_THREE_CAN_DO.md had left one road: the history makes no arrow, so what gives mass would have to break the mirror by itself. This asks whether it can. Expectation first (EXPECT_CAN_IT_CHOOSE.md, cefb6314d, public before the run). `can_it_choose.py` is my own code; its control asks of three kinds what is proved for two, and exits 1.
 
 ## The question, exactly
 
