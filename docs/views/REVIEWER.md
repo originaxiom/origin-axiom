@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1806** |
-| words of findings prose | **1,749,278** |
+| words of findings prose | **1,749,899** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1806** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2109`** (2922 words, 0 locks)  
+**PROVED — `B2109`** (2937 words, 0 locks)  
 “HOW THE SIZES COME BACK (its parts known; the formula not found in print; data-free; no history picked): disturb the sizes that agree with themselves a little, by a function of the place, and one use of the rule of B2107 gives back the potential of the disturbance, which on a wave with the eigenvalue L is -2/L of the wave, because the chance that a way through a point is met by a given closed way is harmonic; what only turns with the direction is gone after one use, and a form of weight 2k, k even, comes back as 2/(k(k-1)) of itself, so that only k = 2 comes back whole, the changes of the surface's own shape, and to first order there is no other set of sizes near the evenly curved ones; for the rings of l and r the greatest that comes back of what only the order can hear is computed to go to one fifteenth, and the shares of nine rings in it are the sums of Ramanujan's form of weight twelve along them; two proofs, one of them by agy-exp, blind and before any run (M143).”  
 `B2109_disturb_the_sizes_a_little_and_the_rule_gives_back_minus_two_over_the_eigenvalue_of_the_disturbance_so_they_come_back_by_the_tones_of_the_surface_and_no_other_set_is_near/FINDINGS.md`
 

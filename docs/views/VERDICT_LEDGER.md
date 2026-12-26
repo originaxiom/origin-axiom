@@ -414,7 +414,7 @@
 | `B715` | “The object's native gauge system is complex Chern-Simons of E6(C): the non-real adjoint trace excludes every real form, and the Z/11 is a UV-arithmetic non-descending charge.” |  | 0 |
 | `B717` | “Capstone spine: the object supplies four incompletenesses (space, time, charge, value) and the observer supplies every closing — measurement is the symmetry-breaking choice.” |  | 0 |
 | `B722` | “The Kashaev resurgence's two phases carry being and hearing, and its trans-series is arithmetically rigid over Q(sqrt(-3)) with no free continuous parameter.” |  | 0 |
-| `B723` | “The type-III observer apparatus is built (tracial II₁ core plus an external weight gives R_λ), and measurement is identified as the β=1 KMS symmetry breaking.” |  | 0 |
+| `B723` | “The type-III observer apparatus is built (tracial II₁ core plus an external weight gives R_λ), and measurement is identified as the β=1 KMS symmetry breaking. [2026-12-26, P-427: the second clause is retracted, by B942 (2026-08-07) and B957 (2026-08-08), as this arc's own page says at its head; what stands is the first, the construction.]” |  | 0 |
 | `B725` | “The observer construction forces the Born rule's FORM and explains its quadratic degree as the c-swap's Galois order; Born CONTENT stays open.” |  | 0 |
 | `B730` | “The object's forced quadratic faces close at exactly three — ℚ(√−3), ℚ(√5), ℚ(√−15) — a Klein four-group; ℚ(√−7) is an external stage.” |  | 0 |
 | `B732` | “The observer's conjugation is realized as the outer automorphism of A5 (the F4-Frobenius) at the sister m003's level-(2) congruence quotient.” |  | 0 |

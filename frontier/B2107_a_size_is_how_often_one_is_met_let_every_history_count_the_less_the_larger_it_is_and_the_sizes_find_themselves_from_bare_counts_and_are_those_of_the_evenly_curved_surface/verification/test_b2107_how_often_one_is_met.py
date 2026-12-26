@@ -26,3 +26,9 @@ def test_one_floor_down():
     P = p.paths(10); N, k, t, e = p.solve(P, p.begin(P, np.array([[1, .2], [.2, 1.4]]))); s = np.sort(N); assert e < 1e-10 and s[2] - s[0] < 1e-4 and abs(s[0] - 1.9308) < 1e-3 and s[3]/s[0] > 1.8
     N, k, t, e = p.solve(P, p.begin(P, np.diag([.3, 3.]))); s = np.sort(N); assert s[1] - s[0] < 1e-9 and s[2]/s[0] > 1.4                                  # a square agrees with itself as well
     x = np.array([[1, .02], [.02, 1]]); N, k, t, e = p.solve(P, p.begin(P, x)); s = np.sort(N); assert s[2] - s[0] < 1e-4                                  # and does not hold
+def test_the_plate():
+    import re, plate_met as q
+    R = q.table(); k = R[0][2]/R[0][1]; assert len(R) == 7 and all(abs(n/(k*s) - 1) < 2e-3 for _, s, n in R)                    # seven on one straight line through nothing
+    P = q.way(); assert abs(P[-1] - P[-2]).max() < 2e-3 and abs(P[-1][3] - P[-1][4]) < .1 < abs(P[0][3] - P[0][4])               # they come to rest, and the two that begin apart come together
+    old, new = (HERE.parent/'figures'/'how-often-one-is-met.svg').read_text(encoding='utf-8').strip(), q.svg(P).strip(); N = r'\d+(?:\.\d+)?'
+    assert re.sub(N, '', old) == re.sub(N, '', new) and all(abs(float(a) - float(b)) < .11 for a, b in zip(re.findall(N, old), re.findall(N, new)))

@@ -2,6 +2,8 @@
 
 **Verdict: PROVED** for section 2 on closed surfaces, in three known steps (Bonahon 1988; Otal 1990; Katok 1982); **counted and computed** for the histories of this record (sections 1, 3, 4 and 5), **and found blind by agy-exp, the same on every point** (M142, row 2373). *What may be new is that the sizes are left to find themselves from bare counts; main has found nobody who does it, in four searches, and that says little.* Data-free. **No history is picked: all are needed.** No size here is laid beside a measured one.
 
+![Seven histories, how fast each grows by itself against how often the others cross it, on one straight line; and six sizes that begin at the number of letters and find themselves](figures/how-often-one-is-met.svg)
+
 *Why it was asked.* The web seat: *how much is not a thing that something has; it is said of two* (A173, row 2363). sm3, a few hours later: *closing is what turns how much into how many* (M62, row 2368). What stands on a history that is closed and alone is counted. **What if it is not alone?**
 
 ## Seen first
@@ -72,7 +74,7 @@ One number has gone in all the same: how much one single crossing counts. Say th
 
 **If one crossing counts for little and there are many, it no longer matters how little.** So the sizes have no number in them just where the crowd is everything and the single meeting nothing. Where a single meeting counts there is one number, and nothing here says which.
 
-*And does it matter how a meeting is weighed?* (agy-exp, row 2386.) **By the angle at which the two cross it does not:** let a crossing count by any function of its angle, and the sizes stay the same to the last digit, since the crowd comes from all sides alike. *By how long the two have gone together before they part it does:* let a crossing count the less the longer the common middle W is, and there are no such sizes at all; let it count the more, and there are others. That every crossing counts one, however long the middle, is the one point between, and it was put in without being said.
+*And does it matter how a meeting is weighed?* (agy-exp, row 2386.) **By the angle at which the two cross it does not:** let a crossing count by any function of its angle, and the sizes stay the same to the last digit, since the crowd comes from all sides alike. *By how long the two have gone together before they part it does:* let a crossing count the less the longer the common middle W is, and there are no such sizes at all; let it count the more, and there are others. That every crossing counts one, however long the middle, is the one point between, and it was put in without being said. *It is also the only point on that axis at which the sizes are those of a surface, curved in whatever way (agy-exp, row 2398); from two on there are none again, and towards two they turn into the bare number of letters.*
 
 *A second is the unit* (agy-exp, M142): it comes in with the letter e. If another counts by ten to the minus its size, all sizes are smaller by one and the same factor, and no size over another changes. agy-exp has the way to the edge as well: there the number for one crossing goes to nothing like pi squared over six times what is left to go.
 

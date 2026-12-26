@@ -106,13 +106,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 961 |
-| … “QUEUED” | 298 |
+| register points | 963 |
+| … “QUEUED” | 296 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 617 |
+| … “DONE” | 621 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2396 |
+| harvest rows (the last number) | 2398 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -136,8 +136,10 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 131)
 
+- **P-963** (LEAD, 2026-12-26) — “WHAT DOES A CROWD DO TO WHAT CAN BE BENT, IF A MEETING COUNTS? (B2107, section 4; sm2's M60; the web seat's A177.) Where one meeting counts for nothing beside the crowd, the crowd makes a surface eve…”
+- **P-962** (LEAD, 2026-12-26) — “THEY GO ROUND EACH OTHER (after B2109; P-178) In the plane two histories cross. In the space of all pairs of records they never meet, they go round each other. Let the size of one be how much all the…”
 - **P-961** (LEAD, 2026-12-26) — “WHAT DO NEARLY ALL HISTORIES HAVE IN COMMON, AS A HOW MUCH? (main, after B2107 and B2109.) Not one history, and not all of them added up: let a long one be written as chance writes it, each ring coun…”
 - **P-960** (LEAD, 2026-12-26) — “WHAT DOES A PUSH DO? (after B2109) Let every ring get, besides how often it is met, a small push that stays: a small number times the sum along it of a function of the place. Which sizes agree with t…”
 - **P-959** (LEAD, 2026-12-26) — “WHAT IS LIGHT IS WHAT CAN ALMOST BE BENT? (B2109, sections 5 and 6.) Where a disturbance comes back whole nothing pulls, and in books a wave that nothing pulls back weighs nothing; where nearly all o…”
@@ -176,11 +178,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-846** (LEAD, 2026-11-13) — “THE ONE-TICK OBJECT AND THE FOUNDATIONAL SYSTEM (the author's thread of the evening, after the SM seat's and the agy lane's readings, which he relayed; entered in plain words: the web seat makes this…”
 - **P-845** (LEAD, 2026-11-13) — “THE WEAVE'S MEASURE OVER THREADS (B1923, from the walls of B1868 and P-720 read with B1922): no point of the modulus carries weight, and the frame is canonical as an average along a thread at its own…”
 - **P-844** (LEAD, 2026-11-13) — “THE END CARDS' LOOK-ELSEWHERE MAY HAVE COUNTED ONE FREEDOM TWICE (B1923, from the wall of B1839 cell D): the census scanned the end's level and the modulus as independent, but B1921 shows the frame d…”
-- **P-831** (LEAD, 2026-11-12) — “THE SELECTION PROBLEM, RE-EXAMINED (the owner's question of 2026-11-12, entered in plain words): whether the programme's expectation about selection is misframed; how natural selection works and what…”
-- **P-776** (LEAD, 2026-11-11) — “THE READ-OUT ON THE WHOLE, TO BE STATED BEFORE ANYTHING IS COMPUTED (Review 78; the web seat's named candidate in its closure relay @ 8718d467, § 6; B1872 § 3's missing object, after B1875 ruled out…”
 
 ## The last landings (CHANGELOG)
 
+- “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)”
 - “S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)”
 - “S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)”
 - “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
@@ -188,11 +189,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)”
 - “S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
 - “S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
-- “S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S311i).** **How the sizes come back** (B2109; main under seal, agy-exp blind and by another proof, the same on every point; M143; in, row 2390): strike the sizes that agree with themselves a little, and one use of the rule gives back minus two over the eigenvalue of the stroke, since the chance to be met is harmonic. What only turns with the direction is gone; what can be bent comes back whole; so near the evenly curved shapes there is no other set, to first order. For the rings of l and r what the order alone can hear comes back in tones, one fifteenth the greatest, and they are the forms of the surface of all shapes: the shares of nine rings agree with the sums of Rama…”
+“LATEST (2026-12-26, S311j).** Two new questions, each with main's answer under seal and a seat that has not seen it: **what if histories do not cross but go round each other** (P-962; agy-002, M173), and **what does a crowd do to what can be bent, if a meeting counts** (P-963; sm2, M63). agy-002 has gone through two leads of its own (row 2397): cut and joined again nothing is left of a ring, and where the law done twice is not nothing no three comes out. agy-exp has gone along the whole axis of its lead on how long two have gone together (row 2398): only where that does not count does a surface come out. The builder's four small debts (P-603, P-319, P-427, P-607) and its plate for B2107 are…”
 
 ## Completeness (nothing skipped silently)
 

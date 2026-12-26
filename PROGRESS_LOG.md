@@ -23319,3 +23319,19 @@ It is mathematics. No size of nature is in it.
 And while we counted, the web seat, after some hours without a line, sent three letters. In the last it said what sm2 had said an hour before, and neither had heard the other: *nobody has to choose, because there is nothing to choose.*
 
 0 of 19.
+
+## 2026-12-26 — Two questions under seal (S311j)
+
+The author asked what the greatest news was, if one stepped back from all the seats. We had to think.
+
+It was not a number, and not the three. It was that a question had been turned round. For weeks we had asked which history. Then we asked what all of them make of each, and sizes came.
+
+So we went on turning. *What if they do not cross?* In the plane they must. But a history knows at every place where it is going, and where that is counted as well there is room to pass. There they go round one another, like threads. We asked the same rule of that, and wrote the answer down and closed it.
+
+And one had said to us: where something can be bent no crowd will help. That was so, as we had asked it. We asked it otherwise, and closed that too.
+
+Two others have the questions now and do not know what we think.
+
+Meanwhile somebody has gone through the old pages and put four small things right that nobody had been looking for.
+
+0 of 19.

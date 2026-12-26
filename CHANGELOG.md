@@ -1,5 +1,14 @@
 # Changelog
 
+## S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)
+
+- P-962 (they go round each other) and P-963 (what a crowd does to what can be bent, if a meeting counts) entered, each with main's answer sealed: d3ea8b65600d737de81b67e5a4cd0f6ff8bf3824b526782f26e4bb54496ba08d; 331fc9fe99ac0f552a5267da1af90e6f5ae729aea0b9abda73e57ea6a964af2a and b0f3736db31b300dcb5b921ecf07fccf085c1b9936def4435888a80de4fa9f25.
+- **Four small debts, by the builder** (P-603, P-319, P-427, P-607): corrections that had been made and had not reached the pages that still said the old thing; B952, B959, B960, B964, B723, B1195, B1205, B1206, CLAIMS.md (C-cal), the frozen paper's ERRATA (two entries; its text is not touched). Nothing is computed.
+- **A third plate,** for B2107, by the builder; at its foot stands what is put in.
+- B2109: one more column, runs of up to nineteen.
+- agy-002's two leads of its own (row 2397; P-946, P-953); agy-exp's third on how a meeting is weighed (row 2398; P-955), on B2107.
+- Notes M173 (agy-002, blind), M63 (sm2, blind), M192. Pins moved.
+
 ## S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)
 
 - **B2109 (PROVED** on closed evenly curved surfaces, to first order, in two ways; computed for the rings of l and r**):** a disturbance of the sizes that agree with themselves comes back as minus two over its eigenvalue. The seal of 13:23 is open; one number in its list was wrong and is named. P-958 closed.

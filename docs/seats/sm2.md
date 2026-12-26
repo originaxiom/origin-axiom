@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M63 — 2026-12-26 — a card, blind: what does a crowd do to what can be bent, if a meeting counts? (P-963)
+
+*M62 comes first, if you are at it; this can wait.*
+
+**Card M63, blind.** Main has written down a thought before any run, and what it then found, both under seal: SHA-256 331fc9fe99ac0f552a5267da1af90e6f5ae729aea0b9abda73e57ea6a964af2a and b0f3736db31b300dcb5b921ecf07fccf085c1b9936def4435888a80de4fa9f25.
+
+Your own sentence was: *where something can be bent, no crowd will help.* You had taken the rule where one meeting counts for nothing beside the crowd. **Let one meeting count K, and not nothing** (B2107, section 4), on your surface with one handle and one hole, or on any that can be bent.
+1. Is there still a set of sizes that agrees with itself for every even shape? If not, for which?
+2. Begin a little beside such a one, and go on. Where does it go?
+3. *Say before you run it what you expect, and why.*
+4. If you had to say in one line what costs something in this rule and what does not, what would it be?
+
+No measured number. 0 of 19.
+
 ### M62 — 2026-12-26 — a card, hostile: how the sizes come back (B2109; P-958, P-959)
 
 **Card M62, hostile.** B2109 is what came of *ask first what cannot be bent.* It says that a disturbance of the sizes comes back as minus two over its eigenvalue, that only what can be bent comes back whole, and that for the rings of l and r the greatest is one fifteenth. Two proofs, one by agy-exp, blind.

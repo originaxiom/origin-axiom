@@ -382,7 +382,7 @@ structure. (This read joins the doc-currency watch; head B1133.)
 
 The specification's live deltas this window: the down block's ℙ³ Higgs line is **PERMANENT at
 current knowledge** (B1195/GC-25: the frame V₄ proved trivial on B₀ — 3 continuous parameters
-stand on the input floor); the three Yukawa suppression mechanisms are genuinely three (B1185)
+stand on the input floor *[2026-12-26, P-607: not proved. GC-25 did not survive its own hostile reading (B1195, addendum): its test would have said so whatever the symmetry does. Read: no banked symmetry is known to act there.]*); the three Yukawa suppression mechanisms are genuinely three (B1185)
 with the 𝒯 evaluator commissioned; the observer-side spec rows now route through
 `docs/GRAND_COMPUTATION_v0.md` §5/§9 (the typed input slots + the floor amendment) rather than
 this ledger alone.

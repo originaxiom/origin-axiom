@@ -4781,7 +4781,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 22,
+  "rank": 18,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-135": "QUEUED"
@@ -4805,7 +4805,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 21,
+  "rank": 17,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-156": "QUEUED"
@@ -4837,30 +4837,6 @@
   "weave_or_thread": "n/a"
  },
  {
-  "id": "P:319",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "Frozen paper P9 cites B1479 and B1656, superseded by B1662 and B1658.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-319 — "
-   ]
-  ],
-  "rows": [
-   "P-319"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 15,
-  "debt_class": "a false or stale statement in a foundation or front document",
-  "rows_live": {
-   "P-319": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
   "id": "P:320",
   "layer": "15 debts",
   "kind": "debt",
@@ -4877,7 +4853,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 14,
+  "rank": 13,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-320": "QUEUED"
@@ -4901,34 +4877,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 26,
+  "rank": 22,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-334": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:427",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "B723's PROVED verdict (after three clause retractions), CLAIMS.md C-cal (line 147) and paths/PATHS.md are cited records.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-427 — "
-   ]
-  ],
-  "rows": [
-   "P-427"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 11,
-  "debt_class": "a false or stale statement in a foundation or front document",
-  "rows_live": {
-   "P-427": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -4949,7 +4901,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 23,
+  "rank": 19,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-430": "QUEUED"
@@ -4973,7 +4925,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 24,
+  "rank": 20,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-492": "QUEUED"
@@ -5045,7 +4997,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 25,
+  "rank": 21,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-571": "QUEUED"
@@ -5069,7 +5021,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 12,
+  "rank": 11,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-579": "QUEUED"
@@ -5093,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 13,
+  "rank": 12,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-581": "QUEUED"
@@ -5165,58 +5117,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 20,
-  "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
-  "rows_live": {
-   "P-602": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:603",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "LAW_MAP's rank-obstruction row (l. 378) and B964's filing lag their own retraction and the Wilson-line closings.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-603 — "
-   ]
-  ],
-  "rows": [
-   "P-603"
-  ],
-  "arcs": [],
-  "note": "",
   "rank": 16,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
-   "P-603": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:607",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "B1195 stands PROVED with four cells failing their own lens; GC-25 and GC-22 are cited as proved, GC-22 in P3.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-607 — "
-   ]
-  ],
-  "rows": [
-   "P-607"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 17,
-  "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
-  "rows_live": {
-   "P-607": "QUEUED"
+   "P-602": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5237,7 +5141,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 18,
+  "rank": 14,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
    "P-608": "QUEUED"
@@ -5261,7 +5165,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 15,
   "debt_class": "a check that cannot fail, an instrument or a seal claim under a banked result",
   "rows_live": {
    "P-609": "QUEUED"
@@ -5309,7 +5213,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 28,
+  "rank": 24,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-643": "QUEUED"
@@ -5333,7 +5237,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 27,
+  "rank": 23,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-653": "QUEUED"
@@ -5357,7 +5261,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 29,
+  "rank": 25,
   "debt_class": "added at S305 (the closure prepared)",
   "rows_live": {
    "P-687": "QUEUED"
@@ -5381,7 +5285,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 30,
+  "rank": 26,
   "debt_class": "added at S306k (the web seat's open-book relay)",
   "rows_live": {
    "P-733": "QUEUED"
@@ -5405,7 +5309,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 31,
+  "rank": 27,
   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
   "rows_live": {
    "P-757": "QUEUED"
@@ -5429,7 +5333,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 32,
+  "rank": 28,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-772": "QUEUED"
@@ -5453,7 +5357,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 33,
+  "rank": 29,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
@@ -5477,7 +5381,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 34,
+  "rank": 30,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-777": "QUEUED"
@@ -5501,7 +5405,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 35,
+  "rank": 31,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-804": "QUEUED"
@@ -5525,7 +5429,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 36,
+  "rank": 32,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-806": "QUEUED"
@@ -5549,7 +5453,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 37,
+  "rank": 33,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-808": "QUEUED"
@@ -5573,7 +5477,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 38,
+  "rank": 34,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-810": "QUEUED"
@@ -5597,7 +5501,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 39,
+  "rank": 35,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-811": "QUEUED"
@@ -5621,7 +5525,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 40,
+  "rank": 36,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5645,7 +5549,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 41,
+  "rank": 37,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5669,7 +5573,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 42,
+  "rank": 38,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
@@ -5693,7 +5597,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 43,
+  "rank": 39,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-821": "QUEUED"
@@ -5717,7 +5621,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 44,
+  "rank": 40,
   "debt_class": "added on 2026-11-12 with the owner's word of that day (P-825)",
   "rows_live": {
    "P-827": "QUEUED"
@@ -5837,7 +5741,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 45,
+  "rank": 41,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

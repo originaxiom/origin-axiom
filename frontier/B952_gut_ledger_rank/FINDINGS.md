@@ -49,7 +49,7 @@ away". **That was too gentle.** The correct statement is stronger and cleaner:
 
 Rank reduction requires a genuine breaking mechanism: a **Higgs VEV**, a **Wilson line /
 Hosotani flux**, or an **orbifold projection** — requirement #11 of the ledger, which the
-object does not supply.
+object does not supply. *[2026-12-26, P-603: too strong, since B964 of the next day. The object does supply Higgs values, the adjoint ones: a measurement and an adjoint value leave the same group. What it lacks is the kind that lowers the rank (27). The rank argument on this page stands.]*
 
 ## 3. What this explains retroactively
 

@@ -86,7 +86,7 @@ This is what B952 called "closed by absence" upgraded toward **closed by proof**
 adjoint-form hatch (§5) the honest remaining gap. It does **not** say the object cannot
 reach the SM: B955 established that E₆ → SU(5) via two **27** VEVs does exactly this, and
 is standard. **What is excluded is the class of operations the object actually has.** A
-Higgs-type mechanism remains unexcluded and remains unsupplied.
+Higgs-type mechanism remains unexcluded and remains unsupplied. *[2026-12-26, P-603: too strong, since B964 of the next day. The object does supply Higgs values, the adjoint ones: a measurement and an adjoint value leave the same group. What it lacks is the kind that lowers the rank (27). The rank argument on this page stands.]*
 
 ## 7. Honest limits
 

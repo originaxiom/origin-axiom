@@ -4,6 +4,7 @@ runs of up to 11, what tells l from r: given back with the same sign 0.0715 0.03
 runs of up to 13, what tells l from r: given back with the same sign 0.0694 0.0384 0.0244 0.0170 0.0164 ; with the other -0.0190
 runs of up to 15, what tells l from r: given back with the same sign 0.0682 0.0375 0.0240 0.0164 0.0163 ; with the other -0.0200
 runs of up to 17, what tells l from r: given back with the same sign 0.0676 0.0369 0.0235 0.0162 0.0159 ; with the other -0.0206
+runs of up to 19, what tells l from r: given back with the same sign 0.0673 0.0365 0.0232 0.0160 0.0157 ; with the other -0.0209
 runs of up to  5, what l and r have in common: given back with the same sign 0.0860 0.0451 ; with the other -0.2485 -0.0768
 runs of up to  6, what l and r have in common: given back with the same sign 0.0807 0.0486 ; with the other -0.3103 -0.0859
 runs of up to  7, what l and r have in common: given back with the same sign 0.0767 ; with the other -0.3709 -0.1026 -0.0513

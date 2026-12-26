@@ -36,3 +36,16 @@ CLOSE-LOOP BATCH 5A (the five highest-leverage closes, merged with cloud's route
 ## 3. Status at authoring
 
 The verdict field is authoritative and unchanged: `PROVED`. This document does not re-adjudicate it; it makes the arc readable without opening its JSON, which is the whole function the missing file was performing badly.
+
+## ADDENDUM, 2026-12-26 (register row P-607): four of the cells did not survive their own hostile reading
+
+`verification/batch5a_cells.json` keeps for each cell what a hostile reader said, and a word on whether it survives. For four it says no, and this page and the pages that cite them did not carry that. *Read from that file; nothing is computed again.*
+
+| cell | what stands by the reader's own check | what does not |
+|---|---|---|
+| GC-21 | the equal real parts, the two saddles, the closed form at the setting that was run | that the door *provably cannot* be furnished; and the factor 5.5 million, which rests on one fixed run with no study of its error |
+| GC-22 | that the one construction tried gives back B723's own formula, and B721's no-go | that the whole second placement is excluded; one construction was tried. A number in its control is wrong: 1.98e-19, and not 1.5e-9 |
+| GC-23 | the two searches, to the reach that they had | *never, at any scale:* a linking between the ends was not looked at |
+| GC-25 | the arithmetic on the stand-in that was built | that every banked symmetry is *proved* to act trivially on the four-dimensional space: the stand-in would have said so whatever the symmetry does |
+
+**So where a page says that GC-25 *proved* that no banked symmetry supplies linear conditions, it is: none is known to.** The verdict field is left as it is, since it speaks of the batch. None of this is used by the work since 2026-12-24.

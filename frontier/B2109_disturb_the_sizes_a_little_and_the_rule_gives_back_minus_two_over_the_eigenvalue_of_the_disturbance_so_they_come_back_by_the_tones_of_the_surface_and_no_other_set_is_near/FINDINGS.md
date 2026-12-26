@@ -62,14 +62,14 @@ They live on the surface of all shapes, which has a hole and two points where it
 
 **What the order alone can hear comes back in tones.** Make l l r l r r dearer and its reverse cheaper: this is the least ring that can be told from its reverse (B2102). The forms of this surface begin at weight twelve, Ramanujan's; with k even there are those of weight 12, 16, 20 and two of 24. Among them are the waves that change their sign in a mirror, and they come back with the other sign; the first has L = 91.14 (`verification/come_back.py`):
 
-| runs of up to | 7 | 9 | 11 | 13 | 15 | 17 | the formula |
-|---|---|---|---|---|---|---|---|
-| the first | 0.0795 | 0.0751 | 0.0715 | 0.0694 | 0.0682 | 0.0676 | 1/15 = 0.0667 |
-| the second | 0.0388 | 0.0405 | 0.0396 | 0.0384 | 0.0375 | 0.0369 | 1/28 = 0.0357 |
-| the third | 0.0221 | 0.0248 | 0.0248 | 0.0244 | 0.0240 | 0.0235 | 1/45 = 0.0222 |
-| the fourth | 0.0143 | 0.0180 | 0.0178 | 0.0170 | 0.0164 | 0.0162 | 1/66 = 0.0152 |
-| the fifth |  | 0.0160 | 0.0165 | 0.0164 | 0.0163 | 0.0159 | 1/66 = 0.0152 |
-| the first with the other sign | - 0.0152 | - 0.0151 | - 0.0174 | - 0.0190 | - 0.0200 | - 0.0206 | - 0.0219 |
+| runs of up to | 7 | 9 | 11 | 13 | 15 | 17 | 19 | the formula |
+|---|---|---|---|---|---|---|---|---|
+| the first | 0.0795 | 0.0751 | 0.0715 | 0.0694 | 0.0682 | 0.0676 | 0.0673 | 1/15 = 0.0667 |
+| the second | 0.0388 | 0.0405 | 0.0396 | 0.0384 | 0.0375 | 0.0369 | 0.0365 | 1/28 = 0.0357 |
+| the third | 0.0221 | 0.0248 | 0.0248 | 0.0244 | 0.0240 | 0.0235 | 0.0232 | 1/45 = 0.0222 |
+| the fourth | 0.0143 | 0.0180 | 0.0178 | 0.0170 | 0.0164 | 0.0162 | 0.0160 | 1/66 = 0.0152 |
+| the fifth |  | 0.0160 | 0.0165 | 0.0164 | 0.0163 | 0.0159 | 0.0157 | 1/66 = 0.0152 |
+| the first with the other sign | - 0.0152 | - 0.0151 | - 0.0174 | - 0.0190 | - 0.0200 | - 0.0206 | - 0.0209 | - 0.0219 |
 
 *No tone stands at 1/36 or 1/55,* where k would be nine and eleven. **Main's sealed forecast had 1/36 in its list; it is wrong,** and theorem 2 says why: with k odd they turn round with the direction. agy-exp had it right before its run.
 

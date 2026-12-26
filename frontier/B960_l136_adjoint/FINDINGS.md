@@ -53,7 +53,7 @@ applies without qualification, and B959's no-go is complete within its class:**
 1. **This does not say the object cannot reach the SM.** B955 established that E₆ → SU(5)
    via two **27** VEVs achieves rank 6→4 with the 27 still complex, and that this is
    **standard**. What is excluded is the class of operations the object *has*, not the
-   target itself. A Higgs-type mechanism remains unexcluded — and remains unsupplied.
+   target itself. A Higgs-type mechanism remains unexcluded — and remains unsupplied. *[2026-12-26, P-603: too strong, since B964 of the next day. The object does supply Higgs values, the adjoint ones: a measurement and an adjoint value leave the same group. What it lacks is the kind that lowers the rank (27). The rank argument on this page stands.]*
 2. **The class is "centralizer constructions".** Anything outside it (a VEV, an orbifold
    projection, a quotient that is not a commutant) is untouched by this argument.
 3. The standard facts used — det(Cartan) = 3, the centre being ℤ/3, and reps of the adjoint

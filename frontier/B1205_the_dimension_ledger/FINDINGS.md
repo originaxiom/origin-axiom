@@ -36,7 +36,7 @@ row E1 says the values live.
 work.** The cubic did one dimension; the anomaly linears did four. On the Higgs line there are no
 linear conditions at all — and that is not an oversight, it is **B1195/GC-25's proved result**: every
 banked symmetry acts *trivially* on B₀, which is exactly why the ℙ³ row was typed
-PERMANENT-AT-CURRENT-KNOWLEDGE.
+PERMANENT-AT-CURRENT-KNOWLEDGE. *[2026-12-26, P-607: not proved. GC-25 did not survive its own hostile reading (B1195, addendum): its test would have said so whatever the symmetry does. Read: no banked symmetry is known to act there.]*
 
 **So the two results lock together, and the conclusion inverts the prescription**:
 

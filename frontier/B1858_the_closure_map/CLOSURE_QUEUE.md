@@ -219,13 +219,13 @@
 | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
 | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
 
-## The register's open debts, by class (45)
+## The register's open debts, by class (41)
 
 | class | debts | the first by load |
 |---|---|---|
 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 7 | P-864: the canonical end's table (B1927) returns a nearest value below its lower edge with no flag, and is off its own law by 4.4e-3 below the unit circle: t |
-| a false or stale statement in a foundation or front document | 8 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
-| a check that cannot fail, an instrument or a seal claim under a banked result | 5 | P-603: LAW_MAP's rank-obstruction row (l. 378) and B964's filing lag their own retraction and the Wilson-line closings. |
+| a false or stale statement in a foundation or front document | 6 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
+| a check that cannot fail, an instrument or a seal claim under a banked result | 3 | P-608: LAW_MAP row 478 unscoped since R48-2; RETRACTIONS row 13 says a fact was never computed that was. |
 | an unverified premise or seat result under a banked structural result | 6 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
 | added by B1833 (S300; the brainstorms re-read) | 2 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
 | added at S305 (the closure prepared) | 1 | P-687: B1839's census rests on the Higgs-twist class cache (checked numerically by its C1, unproved) and has no independent third opinion. |

@@ -10,7 +10,7 @@ asserts no physical value and requires no coupling to take any particular value)
 B1205 found the nonlinear condition exists (det Y_d(h) is a genuine failable cubic on the ℙ³) but
 cuts only one dimension of three, and that **B1195/GC-25 proved no banked symmetry supplies linear
 conditions on B₀**. The frontier it left: *linear cuts must come from a consistency requirement
-rather than a symmetry — are there any?*
+rather than a symmetry — are there any?* *[2026-12-26, P-607: not proved. GC-25 did not survive its own hostile reading (B1195, addendum): its test would have said so whatever the symmetry does. Read: no banked symmetry is known to act there.]*
 
 ## The answer: yes, and the record already banks exactly one
 

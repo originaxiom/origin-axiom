@@ -4,6 +4,9 @@
 **Prompted by** the owner's doubt — *"are we sure? i think we're getting something wrong."*
 **They were right. Two banked claims are wrong, and the second is substantive.**
 
+
+*[2026-12-26, P-603: this page is filed RETRACTED because it takes back two sentences of other pages; it is not itself taken back. It replaces no arc whole, and so its field "supersedes" is empty: it corrects a scope in B962, and one clause in B952, B959 and B960, which say so now at the place.]*
+
 ---
 
 ## Error 1 — a scope error (B962, banked this morning)

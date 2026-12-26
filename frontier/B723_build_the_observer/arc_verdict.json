@@ -1,7 +1,7 @@
 {
  "id": "B723",
  "verdict": "PROVED",
- "claim_one_line": "The type-III observer apparatus is built (tracial II₁ core plus an external weight gives R_λ), and measurement is identified as the β=1 KMS symmetry breaking.",
+ "claim_one_line": "The type-III observer apparatus is built (tracial II₁ core plus an external weight gives R_λ), and measurement is identified as the β=1 KMS symmetry breaking. [2026-12-26, P-427: the second clause is retracted, by B942 (2026-08-07) and B957 (2026-08-08), as this arc's own page says at its head; what stands is the first, the construction.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

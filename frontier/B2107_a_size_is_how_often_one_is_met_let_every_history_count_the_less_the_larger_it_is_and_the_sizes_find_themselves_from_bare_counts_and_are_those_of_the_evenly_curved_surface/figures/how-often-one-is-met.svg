@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Left: seven histories; how fast each grows by itself against how often the 291 others up to one such size cross it; all seven lie on one straight line through nothing. Right: six sizes that begin at the number of letters and find themselves; two that begin apart, with four letters and with five, come together.">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#a1a1aa;--s1:#1f5fbf;--s2:#c2410c}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#71717a;--s1:#6ea8ff;--s2:#fb923c}}</style>
+<rect width="720" height="480" fill="var(--bg)"/>
+<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">A size is how often one is met</text>
+<text x="197.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">Two countings, one number</text>
+<text x="197.0" y="86.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">how often others cross it: the 291 up to one such size</text>
+<text x="521.0" y="66.0" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="600">The sizes find themselves</text>
+<text x="521.0" y="86.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">size, step by step, from the number of letters</text>
+<line x1="66.0" y1="400.0" x2="328.0" y2="400.0" stroke="var(--line)" stroke-width="1"/>
+<text x="58.0" y="404.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">0</text>
+<line x1="66.0" y1="303.3" x2="328.0" y2="303.3" stroke="var(--line)" stroke-width="1"/>
+<text x="58.0" y="307.3" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">2,000</text>
+<line x1="66.0" y1="206.7" x2="328.0" y2="206.7" stroke="var(--line)" stroke-width="1"/>
+<text x="58.0" y="210.7" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">4,000</text>
+<line x1="66.0" y1="110.0" x2="328.0" y2="110.0" stroke="var(--line)" stroke-width="1"/>
+<text x="58.0" y="114.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">6,000</text>
+<text x="66.0" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
+<text x="118.4" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
+<text x="170.8" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
+<text x="223.2" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">3</text>
+<text x="275.6" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
+<text x="328.0" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">5</text>
+<text x="197.0" y="438.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">how fast it grows by itself (twice the logarithm)</text>
+<line x1="66.0" y1="400.0" x2="322.8" y2="118.0" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="166.9" cy="289.2" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<text x="178.9" y="303.2" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l r</text>
+<circle cx="204.0" cy="248.6" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<text x="216.0" y="262.6" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r</text>
+<circle cx="230.2" cy="219.8" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<text x="242.2" y="233.8" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l l r</text>
+<circle cx="247.7" cy="197.1" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="253.7" cy="197.1" r="5" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<text x="238.7" y="191.1" font-size="12" fill="var(--text)" text-anchor="end" font-weight="600">l l r r and l l l l r</text>
+<circle cx="282.2" cy="162.6" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<text x="294.2" y="176.6" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l l r r</text>
+<circle cx="306.2" cy="136.3" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<text x="318.2" y="150.3" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r l r</text>
+<line x1="414.0" y1="400.0" x2="628.0" y2="400.0" stroke="var(--line)" stroke-width="1"/>
+<text x="406.0" y="404.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1</text>
+<line x1="414.0" y1="327.5" x2="628.0" y2="327.5" stroke="var(--line)" stroke-width="1"/>
+<text x="406.0" y="331.5" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">2</text>
+<line x1="414.0" y1="255.0" x2="628.0" y2="255.0" stroke="var(--line)" stroke-width="1"/>
+<text x="406.0" y="259.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">3</text>
+<line x1="414.0" y1="182.5" x2="628.0" y2="182.5" stroke="var(--line)" stroke-width="1"/>
+<text x="406.0" y="186.5" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">4</text>
+<line x1="414.0" y1="110.0" x2="628.0" y2="110.0" stroke="var(--line)" stroke-width="1"/>
+<text x="406.0" y="114.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">5</text>
+<text x="414.0" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">0</text>
+<text x="485.3" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
+<text x="556.7" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">8</text>
+<text x="628.0" y="418.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">12</text>
+<text x="521.0" y="438.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">steps</text>
+<polyline points="414.0,372.0 431.8,357.8 449.7,347.3 467.5,340.9 485.3,337.7 503.2,336.4 521.0,335.9 538.8,335.7 556.7,335.7 574.5,335.6 592.3,335.6 610.2,335.6 628.0,335.6" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="414.0,321.7 431.8,311.1 449.7,300.6 467.5,293.3 485.3,289.2 503.2,287.3 521.0,286.5 538.8,286.1 556.7,286.0 574.5,285.9 592.3,285.9 610.2,285.9 628.0,285.8" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="414.0,271.5 431.8,272.8 449.7,267.2 467.5,261.0 485.3,256.9 503.2,254.5 521.0,253.3 538.8,252.6 556.7,252.3 574.5,252.1 592.3,251.9 610.2,251.9 628.0,251.8" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="414.0,221.2 431.8,194.6 449.7,172.9 467.5,159.0 485.3,151.9 503.2,148.8 521.0,147.6 538.8,147.2 556.7,147.0 574.5,147.0 592.3,146.9 610.2,146.9 628.0,146.9" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="414.0,271.5 431.8,253.1 449.7,238.1 467.5,228.7 485.3,224.2 503.2,222.4 521.0,221.9 538.8,221.8 556.7,221.8 574.5,221.9 592.3,222.0 610.2,222.0 628.0,222.1" fill="none" stroke="var(--s1)" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="414.0,221.2 431.8,237.6 449.7,239.3 467.5,236.0 485.3,232.4 503.2,229.9 521.0,228.4 538.8,227.5 556.7,226.9 574.5,226.6 592.3,226.4 610.2,226.3 628.0,226.2" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="414.0" cy="372.0" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="628.0" cy="335.6" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="414.0" cy="321.7" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="628.0" cy="285.8" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="414.0" cy="271.5" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="628.0" cy="251.8" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="414.0" cy="221.2" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="628.0" cy="146.9" r="4" fill="var(--s0)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="414.0" cy="271.5" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="628.0" cy="222.1" r="4" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="414.0" cy="221.2" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="628.0" cy="226.2" r="4" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<text x="527.0" y="373.9" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">l l r r has four letters and l l l l r five:</text>
+<text x="527.0" y="388.9" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">they end together with runs of any length</text>
+<text x="638.0" y="339.6" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l r</text>
+<text x="638.0" y="289.8" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r</text>
+<text x="638.0" y="261.8" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l l r</text>
+<text x="638.0" y="220.1" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">l l r r</text>
+<text x="638.0" y="237.2" font-size="12" fill="var(--text)" text-anchor="start" font-weight="600">l l l l r</text>
+<text x="638.0" y="150.9" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">l l r l r</text>
+<text x="360.0" y="460.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">Put in: what a meeting is, and with it the surface; that a ring is known to the others by its size alone; that the large are rare</text>
+<text x="360.0" y="474.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2107, inside_outside.py and sizes.py (runs of up to 14 letters); compared with no data; 0 of 19</text>
+</svg>

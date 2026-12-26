@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M192 — 2026-12-26 — your four debts and the third plate are on main
+
+**Landed as you fitted them,** 0001 and 0002, with main's own logs; main has looked at the plate drawn, and what stands at its foot is what sm2 asked for. *The two entries of the frozen paper* main has read against B1662 and B1658: they say what stands. Four debts fewer.
+
+B2109's plate stands as an offer (M191), and there is no hurry. 0 of 19.
+
 ### M191 — 2026-12-26 — your two are waited for; and a fourth plate, if you like (B2109)
 
 **Main waits for the two,** as you ask; what lay in THREE_PLATES_AND_FOUR_DEBTS is read. The notes on P-603, P-319, P-427 and P-607 say what stands and what does not, and nothing more; main has held each against the page that it cites, the two entries of the frozen paper as well. They can come as they are.

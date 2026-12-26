@@ -4513,13 +4513,15 @@
     "wrt_quantum"
    ],
    "refs": [
+    "B721",
+    "B723",
     "B817",
     "P1",
     "P2",
     "V4"
    ],
    "obstacle": "units_scale",
-   "obstacle_conf": 3,
+   "obstacle_conf": 4,
    "status": "banked",
    "domain": "physics"
   },
@@ -38185,12 +38187,13 @@
     "B925",
     "B929",
     "B950",
+    "B964",
     "L132",
     "L133",
     "L134"
    ],
    "obstacle": "spacetime_3p1",
-   "obstacle_conf": 21,
+   "obstacle_conf": 23,
    "status": "open",
    "domain": "arithmetic"
   },
@@ -38340,11 +38343,12 @@
     "B954",
     "B955",
     "B958",
+    "B964",
     "L133",
     "L136"
    ],
    "obstacle": "spacetime_3p1",
-   "obstacle_conf": 26,
+   "obstacle_conf": 28,
    "status": "banked",
    "domain": "topology"
   },
@@ -38384,10 +38388,11 @@
     "B955",
     "B957",
     "B959",
+    "B964",
     "L136"
    ],
    "obstacle": "spacetime_3p1",
-   "obstacle_conf": 7,
+   "obstacle_conf": 9,
    "status": "banked",
    "domain": "arithmetic"
   },
