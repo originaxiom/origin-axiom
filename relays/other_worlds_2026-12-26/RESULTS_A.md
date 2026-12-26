@@ -4,6 +4,8 @@
 
 **[2026-12-26, later: agy-002 has counted again with a language that is fair to both sides (M168, main's row 2365; as main reports it, I have not read its branch). Mine was unfair in both directions. By its count two of the seven worlds cost what ours costs, two families and the parting 4 + 1, and not four. By the plan's marks that is *none* and no longer *against us*. The sentence at the end stands: the fit is no evidence.]**
 
+**[2026-12-26, evening: a fault of mine. `worlds.py` lets a field that is its own opposite take no letters over in two, six and ten dimensions, and forgets that for an even number of letters it may take all. With that mended "exactly one" has three answers for such a field, four letters and two dimensions, five and four, six and six (B2116). So the line of merit for five and four in point 3 below holds only for matter that is one half of the products, and not by itself.]**
+
 ## Outcome by the plan's marks: **against us**
 | world | price 1, against ours | price 2, against ours |
 |---|---|---|
