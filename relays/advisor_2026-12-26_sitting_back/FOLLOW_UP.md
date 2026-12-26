@@ -1,28 +1,27 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register, P-943 to P-957, since S311f. This page is gone through at every landing of main's, and a line leaves it only with its answer. During the pause nothing here is asked by it of anybody.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311j. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
-| row | the lead | whose | the first step | who has it now |
-|---|---|---|---|---|
-| P-936 | no letter left alone: a line for *two and not four* | the builder | a hostile reading; do books have it? | nobody yet |
-| P-938 | one thing that cannot be taken apart (Door A) | agy | as the row has it | nobody yet |
-| P-943 | worlds that are not ours. *Counted again in a language that is fair to both sides (agy-002, row 2365) the fit speaks neither for nor against us;* the first count had been against us | sm2 | half B, with readers who do not know the page | nobody yet |
-| P-944 | what gives mass, now on one page (the SM seat, row 2364); what mixes the families | sm2, the SM seat, sm3 | the hostile reading | sm3 (M63) |
-| P-945 | what a history does while it goes on; it puts off the moment in which its beginning shows (the web seat, row 2367) | sm3, agy, agy-002, the closed line, the web seat | main goes on by way of P-956 and P-957 | main |
-| P-946 | what cancels with what | the closed line | write down the pairs | nobody yet |
-| P-947 | are the questions the wrong ones? Four answers in a history's own words so far, B2102 to B2106; *the rule describes and does not explain* (sm2, the closed line) | the author | a hostile reading of what they are worth | the closed line (M17) |
-| P-948 | one difference and one question instead of two moves? *No shorter than the two moves* (agy-002, row 2365), and it forces no line of the argument (sm2, the closed line) | main | main says whether it is closed | main |
-| P-949 | what do the other seeds do? | main | main has not gone on with it; it waits for somebody | nobody yet |
-| P-950 | all paths together, where the hole is closed: one round leaves a count, two leave nothing (sm3, row 2368; not proved) | main | a proof, and main's own check | main |
-| P-951 | relations that many histories keep | the closed line | *the list is made* (`RELATIONS.md`): fifteen, seven of them touch what can be seen, and one is left that nature could still refuse. Next: a hostile reading, and rows 12 and 13 of it made again by another seat | nobody yet |
-| P-952 | a reader who is a person; one sentence that can be wrong | nearly all | *the page is written* (`relays/advisor_2026-12-26_for_a_reader_outside/`), chosen by the author for now; to whom it goes is the author's to say. For the question to nature the list of P-951 says: not ripe yet | the author |
-| P-953 | where the law done twice is not nothing | agy | a sweep and one page from books | nobody yet |
-| P-954 | a home at short lengths | agy-002 | one page from books | nobody yet |
-| P-955 | what happens when two histories meet? A first answer is in B2106: a whole number that does not mind the order, and a place that does | the web seat | does anything in GENESIS make two histories meet? | nobody yet |
-| P-956 | which sizes are locked, and which slide? | main | a list from the record and from books, with no number in it | main, or whoever likes |
-| P-957 | how often is one met by all the others? | main | agy-exp's answer, blind | agy-exp (M142) |
+| row | the lead | the first step that is left | who has it now |
+|---|---|---|---|
+| P-936 | no letter left alone, a line for *two and not four;* and that three alike and one alone comes out either way | a hostile reading of both | nobody yet |
+| P-943 | worlds that are not ours: the fit speaks neither for nor against | half B, with readers who do not know the page | nobody yet |
+| P-944 | what gives mass, and what mixes the families: a long way on today, by the SM seat and sm3 | as its row has it | the SM seat, sm3 |
+| P-945 | what a history does while it goes on | *line 10 of the argument has two readings, and they are two worlds* (row 2394): not attacked yet | nobody yet |
+| P-946 | what cancels with what: *what is left over is what has a way round* (agy-002) | the short part made again | nobody yet |
+| P-947 | are the questions the wrong ones? | the closed line's hostile reading (M17) | the closed line |
+| P-951 | relations that many histories keep: a short one and a long one stand now, with what spoils them | what comes in at the size of the history itself | the SM seat |
+| P-952 | a reader who is a person; one sentence that can be wrong | the page is written; to whom it goes, and whether a number is ever laid beside anything, is the author's to say | **the author** |
+| P-953 | where the law done twice is not nothing: *nothing in it makes a three* (agy-002, row 2397) | main says whether it is closed | main |
+| P-954 | a home at short lengths | one page from books | **nobody, and not begun** |
+| P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
+| P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
+| P-960 | what does a push do? | blind | agy-exp (M145) |
+| P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
+| P-962 | they go round each other | blind | agy-002 (M173) |
+| P-963 | what does a crowd do to what can be bent, if a meeting counts? | blind | sm2 (M63) |
 
 ## Answered
 
@@ -35,3 +34,8 @@
 - *The threes of the single tick:* a picture and no reason (P-942; sm3's M60, the web seat's A172).
 - *Copies that the tick turns do not mix:* taken, with P-942 (row 2357).
 - *The two pages under seal:* the SM seat's is open (row 2356). The closed line's (hash in TWO_MOVES, section 6) is still to be looked for, now that M138 is answered.
+- *One thing that cannot be taken apart* (P-938): no, twice, by two seats; the three and eight is a coincidence.
+- *One difference and one question instead of two moves* (P-948): as short, and not shorter.
+- *What the other seeds do* (P-949): gone through by four seats; that the least seed is taken was never said.
+- *All paths, where the hole is closed* (P-950): a count is left, and only where there is a hand.
+- *Which sizes are locked, and which slide* (P-956), *how often one is met by all the others* (P-957), *how the sizes come back* (P-958): B2107, B2108 and B2109.
