@@ -23167,3 +23167,9 @@ All this has been known for years to people who were asking something else. We h
 The same morning somebody found a wrong sign on our best page. It had stood beside the words *not computed.*
 
 0 of 19.
+
+## 2026-12-26 — The last digit of nothing (S311e)
+
+**What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
+
+**What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.

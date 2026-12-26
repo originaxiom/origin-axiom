@@ -1,11 +1,14 @@
 """B2004's lock: the mechanism run and the two post hoc checks rerun and hold the page's facts."""
 import pathlib, subprocess, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "checks"))
+from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
 HERE = pathlib.Path(__file__).resolve().parent
 
 
 def _rerun(name):
     out = subprocess.run([sys.executable, "-B", str(HERE / (name + ".py"))], capture_output=True, text=True, timeout=3000).stdout
-    assert out == (HERE / (name + "_run.txt")).read_text()
+    assert differences(out, (HERE / (name + "_run.txt")).read_text()) == []
     return out
 
 

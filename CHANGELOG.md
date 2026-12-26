@@ -1,5 +1,11 @@
 # Changelog
 
+## S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
+
+- Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.
+  They compare through `scripts/checks/same_run.py` now: word for word, but two decimal numbers are the same if both are under 1e-9 or agree to 1e-9 of their size. Integers, words and the number of lines have to be the same.
+- **The sixth is not of that kind:** B2002's run calls PARI's `gp` at a fixed path and stops where it is not installed. Its lock says so and is skipped there; where `gp` is, it runs as before.
+
 ## S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)
 
 - **B2102 (PROVED,** known mathematics made again): asked in its own words a history puts one letter where what is written reads the same both ways, and mends it by the least; what histories write is just what makes ab and ba one ring (all 65,535 words of up to fifteen letters); none can make a ring remember which way round it goes, or forget it; every ring is a seed with a history.

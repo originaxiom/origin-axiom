@@ -1,12 +1,15 @@
 """B1999's lock: the identity reruns; the seat's copies keep their hashes; the committed check run holds the page's facts.
 check_c59.py itself takes minutes and is not rerun here; its committed output is read, and each check fails if a fact moves."""
 import hashlib, pathlib, re, subprocess, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "checks"))
+from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
 HERE = pathlib.Path(__file__).resolve().parent
 
 
 def test_identity_reruns():
     out = subprocess.run([sys.executable, "-I", "-B", str(HERE / "schur_identity.py")], capture_output=True, text=True, timeout=900).stdout
-    assert out == (HERE / "schur_identity_run.txt").read_text()
+    assert differences(out, (HERE / "schur_identity_run.txt").read_text()) == []
     devs = [float(x) for x in re.findall(r"(?:deviation|difference) ([\d.e-]+)", out)]
     assert len(devs) == 2 and all(d < 1e-30 for d in devs)
 

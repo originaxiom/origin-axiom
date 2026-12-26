@@ -178,6 +178,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
 - “S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)”
 - “S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)”
 - “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
@@ -185,7 +186,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
 - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
 - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
-- “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
 
 ## The latest campaign line
 
@@ -195,7 +195,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | check | count | first items |
 |---|---|---|
-| arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
+| arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 42 | B1840_the_principled_ends, B1842_the_closure_instruments, B2100_the_foundation_at_version_1_71, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program |
 | verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 168 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
 | register rows not in the 7-cell form | 0 | — |
 

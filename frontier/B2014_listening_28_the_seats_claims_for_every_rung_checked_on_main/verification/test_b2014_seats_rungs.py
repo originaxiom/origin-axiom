@@ -3,6 +3,9 @@ lines with the timings stripped; S5 (about eight minutes), the GAP runs (S4, S6)
 check fails if a commutator gains an entry, a sector law moves, the sister census or the halving on (3,3,15) changes, an
 exceptional value moves off 6, -6, 0, or a fixed-point mismatch appears."""
 import pathlib, re, subprocess, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "checks"))
+from same_run import differences  # noqa: E402  (word for word, but for a rounding error: 2026-12-26, main's M179)
 HERE = pathlib.Path(__file__).resolve().parent
 strip = lambda t: [re.sub(r"\s+\[\d+ s\]$", "", l) for l in t.splitlines()]
 
@@ -11,7 +14,7 @@ def test_s1_to_s3_rerun():
     src = (HERE / "walks.py").read_text().split("# S5")[0]
     out = subprocess.run([sys.executable, "-B", "-c", src.replace("__file__", repr(str(HERE / "walks.py")))], capture_output=True, text=True, timeout=600).stdout
     got = strip(out); want = strip((HERE / "walks_run.txt").read_text())[:len(got)]
-    assert got == want and len(got) == 20, (len(got), got[:3])
+    assert differences("\n".join(got), "\n".join(want)) == [] and len(got) == len(want) == 20, (len(got), got[:3])
     assert sum("[W+, W-] has 0 non-zero entries; C W+ C^-1 - W+ has 0; W+ + W- equals the six-move sum: True; W- = W+ transposed: True" in l for l in got) == 4
     s2 = [l for l in got if l.startswith("S2")]
     for l in s2:

@@ -1,5 +1,7 @@
 """B2002's lock: both runs rerun exactly (FLINT; about 25 s each) and hold the identity and the pairing facts."""
 import pathlib, subprocess, sys
+
+import pytest
 HERE = pathlib.Path(__file__).resolve().parent
 
 
@@ -10,6 +12,7 @@ def test_identity_reruns():
     assert "mod 27: neutral degree 26, charged-sector degree 23" in out and "mod 81: neutral degree 218, charged-sector degree 215" in out
 
 
+@pytest.mark.skipif(not pathlib.Path("/usr/local/bin/gp").is_file(), reason="the run calls PARI's gp at /usr/local/bin/gp, which is not on this machine")
 def test_halving_reruns():
     out = subprocess.run([sys.executable, "-B", str(HERE / "halving.py")], capture_output=True, text=True, timeout=1800).stdout
     strip = lambda s: [l.split("  [")[0] for l in s.splitlines()]
