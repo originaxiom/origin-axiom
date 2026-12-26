@@ -2367,3 +2367,4 @@
 {"at": "2026-12-25T16:32:13Z", "blob": "293f699d87dd013a91f032a9b4e8375771cf4130", "branch": "sm3/banking", "commit": "27e1d7ab57529d0a2117c075dd14ed86b9051c43", "path": "relays/claims/banking/SEAL_Q0280.txt", "what": "seal"}
 {"at": "2026-12-25T16:55:50Z", "blob": "8428eb40cbff7ce51fa1459d116e55a00ac8a58e", "branch": "sm/banking", "commit": "9607a21b21bd7a798ec86101ebde38480ff5e2a8", "path": "relays/claims/banking/VERDICT_Q0280.json", "what": "verdict"}
 {"at": "2026-12-25T16:55:50Z", "blob": "80b155b7bcd6e641de52bdf4670bdd92944fd317", "branch": "sm3/banking", "commit": "2ef1b0029a5c383b7f101dc171b53e0e2c524f2f", "path": "relays/claims/banking/VERDICT_Q0280.json", "what": "verdict"}
+{"at": "2026-12-26T13:34:46Z", "blob": "96f1a98240b3369e86c4e695a320b8fcc0359c5c", "branch": "sm/banking", "commit": "eec39aae43288f4914ff144198b1c2753a6e0688", "path": "relays/claims/banking/ABSTAIN_Q0258.json", "what": "abstain"}

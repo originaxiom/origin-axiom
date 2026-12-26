@@ -2692,3 +2692,8 @@
 {"at": "2026-12-25T16:55:50Z", "branch": null, "card": "Q0280", "text": "Q0280 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
 {"at": "2026-12-25T16:55:50Z", "branch": null, "card": "Q0280", "text": "Q0280: by the author's rule the round returns it from 2026-12-25T22:55:50Z, 6 hours after its split, unless main settles it first"}
 {"at": "2026-12-25T18:09:22Z", "branch": null, "card": "Q0280", "text": "Q0280 RETURNED (settled by main in queue/SETTLEMENTS.json at 7c5920268)"}
+{"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 AT_BANKING (no peer check: no note held within 72 hours of the offer); its card's text: queue/claims/Q0258.md on the queue's branch"}
+{"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 routed by V1's abstention to fam1-v1-unset-06 on sm3/banking, in its place (D8: refiles Q0118, from which this seat abstained, on the same ground: its row 315 re-reads B1701, main's reproduction of the SM seat's W63, on the frame's definitions of B1667 (its cell replicated by the SM seat's W100), B1656 (sealed on its W59 and W89) and B1691 (on its W72).)"}
+{"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
+{"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}

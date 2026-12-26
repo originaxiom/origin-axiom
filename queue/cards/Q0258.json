@@ -5,7 +5,7 @@
  "commit": "5a3af2b3d514774c84cdaafc2ad5afc9cabd7ca9",
  "card_path": "relays/claims/CLAIM_2026-12-23_p589c_every_line_own_code.md",
  "title": "P-589 (c): the exact horoball norms change none of four rows of the law map. Row 324 (B1729's coarser line) stays negative, read on every line: with 3 | N the ratio R2 is not concentrated at 3; its median is 1.14, and its distribution is cl",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -29,6 +29,18 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-26T13:34:46Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
+  },
+  {
+   "at": "2026-12-26T13:34:46Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0258.json on sm/banking): D8: refiles Q0118, from which this seat abstained, on the same ground: its row 315 re-reads B1701, main's reproduction of the SM seat's W63, on the frame's definitions of B1667 (its cell replicated by the SM seat's W100), B1656 (sealed on its W59 and W89) and B1691 (on its W72)."
   }
  ],
  "claim_sha256": "0fab29976d57674a010495f9a39a77b669ff9582059e5ee836a13d1bf3d0ce38"
