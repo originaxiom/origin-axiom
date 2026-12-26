@@ -1,0 +1,120 @@
+==============================================================================
+CARD M174 (STRICT, P-964): DO THE THREE LENGTHS COME TO REST?
+Independent 1-Loop 7D Casimir Audit on Flat 3-Tick Orbifold Pbca (0 of 19)
+==============================================================================
+
+--- Q1: Pbca Group, Explicit Traces, & Independent Ewald/KK Cross-Check ---
+Pbca group verified: order 8 quotient D_2h, 2 orbits of T-fixed points (sizes [4, 4]), all 6 R_i/M_i free.
+Haar unitary basis-scrambling invariance error: 1.776e-15
+
+  Explicit traces on the 8 cosets of Pbca:
+    Field sector                     |      1     R1     R2     R3      T     M1     M2     M3
+    Single 7D gauge boson (5 pol)    |      5      1      1      1     -1      3      3      3
+    24 SU(5) gauge (whole)           |    120     24     24     24    -24     72     72     72
+    24 SU(5) gauge (parted 3+2)      |    120     24      0      0    -24     72      0      0
+    7D graviton (14 TT pol)          |     14      2      2      2      2      6      6      6
+    Matter (THE_ARGUMENT, whole)     |    768     -0     -0     -0     -0      0      0      0
+    Matter (THE_ARGUMENT, parted)    |    768     -0     -0     -0     -0      0      0      0
+    Matter (parted, w/ gamma_5)      |    768     -0     -0     -0     -0      0      0      0
+    B2101 Lift 1: 65 Omega^3 (part)  |    130    130      2      2   -130   -130     -2     -2
+    B2101 Lift 2: 33 Om^3 + 32 Om^1  |    258      2    130    130   -258     -2   -130   -130
+    B2101 Lift 3: 65 Om^1 (+) Om^3   |    520      0      0      0   -520      0      0      0
+  Method A (image, cut=45) vs Method B (Ewald/KK) at L=(1.000,1.000,1.000): A=0.4515451123, B=0.4515451334, rel_err=4.66e-08
+  Method A (image, cut=45) vs Method B (Ewald/KK) at L=(1.300,0.800,0.962): A=0.8542650965, B=0.8542651446, rel_err=5.63e-08
+  Method A (image, cut=45) vs Method B (Ewald/KK) at L=(0.700,1.500,0.952): A=1.7685477090, B=1.7685477886, rel_err=4.50e-08
+
+  Equal-length (L1=L2=L3=1) coset weights & comparison with sm3/main benchmarks:
+    With exact prefactors C_g: E_1=0.451542, E_R1=4.885418, E_M1=8.414397
+    Raw Epstein sums at L=(1,1,1): S_shift=7.467009, S_rot(62*z5)=64.289521, S_mirror=130.449567
+    Normalized by C_SHIFT = Gamma(7/2)/pi^(7/2):
+      E_shift/C_SHIFT = 7.4670 (sm3: 7.47)
+      E_rot/C_SHIFT   = 80.7886, 3*E_rot/C_SHIFT = 242.3658 (sm3: 242 = 3 * 80.7)
+      E_mir/C_SHIFT   = 139.1462, 3*E_mir/C_SHIFT = 417.4386 (sm3: 417 = 3 * 139.0)
+      V_whole/C_SHIFT = -31033.7 (sm3: -31,034)
+      V_part/C_SHIFT  = -7118.8 (sm3: -7,119)
+
+--- Q2: Fixed-Volume (L1 L2 L3 = 1) Landscape, Asymptotics, & Valley Search ---
+  Analytical runaway (L3 -> inf, L1, L2 -> 0): push = 1306.82, mirror pull = 9844.63, ratio = 7.533
+  Optimal short-axis ratio r* = L1/L2 along fixed L3 (L1*L2 = 1/L3) for parted (3 copies):
+    L3 =   2.0: L1=1.6402, L2=0.3048, r*=L1/L2 = 5.3808, V/C_SHIFT = -2.14e+06
+    L3 =   5.0: L1=1.0374, L2=0.1928, r*=L1/L2 = 5.3810, V/C_SHIFT = -5.28e+07
+    L3 =  10.0: L1=0.7336, L2=0.1363, r*=L1/L2 = 5.3811, V/C_SHIFT = -5.97e+08
+    L3 =  20.0: L1=0.5187, L2=0.0964, r*=L1/L2 = 5.3811, V/C_SHIFT = -6.76e+09
+    L3 =  50.0: L1=0.3281, L2=0.0610, r*=L1/L2 = 5.3811, V/C_SHIFT = -1.67e+11
+
+  Full 2D fixed-volume landscape & valley search (grid [-2.6, 2.6]^2 + multi-start Nelder-Mead + L=30 asymp check):
+    3 copies, parted (way 1)      : NO VALLEY (min on boundary L=(0.074, 0.074, 181.272), V/C=-5.60e+11)
+    3 copies, parted (way 2)      : NO VALLEY (min on boundary L=(13.464, 0.573, 0.130), V/C=-1.50e+09)
+    3 copies, SU(5) whole         : NO VALLEY (min on boundary L=(0.074, 0.074, 181.272), V/C=-5.60e+11)
+    3 copies, parted + graviton   : NO VALLEY (min on boundary L=(0.074, 0.074, 181.272), V/C=-6.31e+11)
+    3 copies, NO mirrors (G_6)    : VALLEY FOUND at L=(0.908, 1.049, 1.049), V/C=+2497.3, Hess_eigs=(+60409.6, +160592.2)
+    12 copies, parted (way 1)     : NO VALLEY (min on boundary L=(0.108, 0.074, 125.032), V/C=-1.11e+10)
+    13 copies, parted (way 1)     : VALLEY FOUND at L=(0.942, 0.730, 1.454), V/C=+2922.8, Hess_eigs=(+130109.0, +776145.9)
+    13 copies, parted + grav      : NO VALLEY (min on boundary L=(0.108, 0.074, 125.032), V/C=-1.27e+10)
+    14 copies, parted + grav      : VALLEY FOUND at L=(0.909, 0.702, 1.567), V/C=+839.9, Hess_eigs=(+108659.0, +1063991.9)
+
+--- Q3: Adding B2101's 65 T-odd Scalars (5-bar + 45 + 15-bar = 130 real bosonic states) ---
+
+  Scan N_sc complex T-odd scalars (3 copies matter + 24 gauge parted, no graviton):
+    N_sc= 5 (shift= +638, M1=  -62): UNBOUNDED (no valley)
+    N_sc=25 (shift= +598, M1=  -22): UNBOUNDED (no valley)
+    N_sc=30 (shift= +588, M1=  -12): GLOBAL BOTTOM                  L*=(0.6150, 0.5481, 2.9662), V*/C=  -20283.9, Hess=(+201639.5, +1246437.9)
+    N_sc=31 (shift= +586, M1=  -10): GLOBAL BOTTOM                  L*=(0.6722, 0.7353, 2.0232), V*/C=  -13996.6, Hess=(+54514.1, +440054.4)
+    N_sc=32 (shift= +584, M1=   -8): GLOBAL BOTTOM                  L*=(0.6600, 1.0400, 1.4568), V*/C=  -15322.4, Hess=(+15793.7, +465076.0)
+    N_sc=33 (shift= +582, M1=   -6): GLOBAL BOTTOM                  L*=(0.6710, 1.0104, 1.4749), V*/C=  -13862.0, Hess=(+31175.3, +423102.4)
+    N_sc=35 (shift= +578, M1=   -2): GLOBAL BOTTOM                  L*=(0.6607, 1.1117, 1.3615), V*/C=  -15088.8, Hess=(+39738.1, +472221.3)
+    N_sc=36 (shift= +576, M1=   +0): GLOBAL BOTTOM                  L*=(0.6373, 1.2526, 1.2526), V*/C=  -18647.0, Hess=(+34876.7, +595122.4)
+    N_sc=45 (shift= +558, M1=  +18): GLOBAL BOTTOM                  L*=(0.6131, 1.3002, 1.2544), V*/C=  -24673.6, Hess=(+65419.5, +768657.7)
+    N_sc=65 (shift= +518, M1=  +58): GLOBAL BOTTOM                  L*=(0.5409, 1.4356, 1.2877), V*/C=  -57274.3, Hess=(+92172.1, +1679613.4)
+
+  Scan N_sc complex T-odd scalars (3 copies matter + 24 gauge parted, with 7D graviton):
+    N_sc= 5 (shift= +624, M1=  -68): UNBOUNDED (no valley)
+    N_sc=25 (shift= +584, M1=  -28): UNBOUNDED (no valley)
+    N_sc=30 (shift= +574, M1=  -18): METASTABLE VALLEY (UNBOUNDED!) L*=(0.5623, 2.1049, 0.8448), V*/C=  -30439.7, Hess=(+93655.2, +1516942.9)
+    N_sc=31 (shift= +572, M1=  -16): METASTABLE VALLEY (UNBOUNDED!) L*=(0.5993, 1.7255, 0.9670), V*/C=  -24068.2, Hess=(+45900.5, +916998.9)
+    N_sc=32 (shift= +570, M1=  -14): METASTABLE VALLEY (UNBOUNDED!) L*=(0.5517, 2.1863, 0.8291), V*/C=  -34315.0, Hess=(+106515.9, +1725590.1)
+    N_sc=33 (shift= +568, M1=  -12): GLOBAL BOTTOM                  L*=(0.5344, 0.4484, 4.1729), V*/C=  -44986.6, Hess=(+547363.0, +4260072.8)
+    N_sc=35 (shift= +564, M1=   -8): GLOBAL BOTTOM                  L*=(0.5781, 1.8607, 0.9297), V*/C=  -30100.5, Hess=(+63482.4, +1170757.3)
+    N_sc=36 (shift= +562, M1=   -6): GLOBAL BOTTOM                  L*=(0.5320, 2.3500, 0.7999), V*/C=  -43099.7, Hess=(+135501.8, +2202228.6)
+    N_sc=45 (shift= +544, M1=  +12): GLOBAL BOTTOM                  L*=(0.5339, 2.1798, 0.8592), V*/C=  -49776.5, Hess=(+109155.2, +1979179.6)
+    N_sc=65 (shift= +504, M1=  +52): GLOBAL BOTTOM                  L*=(0.4670, 2.8565, 0.7497), V*/C= -114371.2, Hess=(+257759.6, +4718167.0)
+
+  B2101 7D lifts & variations (3 copies matter + 24 gauge):
+    Lift 1: 65 Omega^3 (WHOLE SU(5))    : GLOBAL BOTTOM           L*=(1.0000, 1.0000, 1.0000), V*/C=   -9245.0 [V(1,1,1)=  -9245.0], Hess=(+99235.1, +298403.4)
+    Lift 1: 65 Omega^3 (PARTED 3+2)     : GLOBAL BOTTOM           L*=(0.5409, 1.4356, 1.2877), V*/C=  -57274.3 [V(1,1,1)=   -269.6], Hess=(+92172.1, +1679613.4)
+    Lift 1b: 33 untwisted Omega^3 only  : GLOBAL BOTTOM           L*=(0.9529, 0.6137, 1.7102), V*/C=  -15847.5 [V(1,1,1)=  +3943.2], Hess=(+112405.8, +617418.2)
+    Lift 1b + grav: 33 Omega^3 + grav   : GLOBAL BOTTOM           L*=(0.4733, 0.3468, 6.0921), V*/C= -171328.8 [V(1,1,1)=   +849.3], Hess=(+2133102.4, +24691026.1)
+    Lift 2: 33 Omega^3 + 32 Omega^1     : UNBOUNDED (no valley) [V(1,1,1)=  +6244.4, asymp_min/C=-8.84e+10]
+    Lift 3: 65 Omega^1 (+) Omega^3      : UNBOUNDED (no valley) [V(1,1,1)= -11001.7, asymp_min/C=-2.08e+11]
+    Control: 33 T-odd + 32 T-even       : UNBOUNDED (no valley) [V(1,1,1)= +17541.1, asymp_min/C=-3.94e+10]
+
+--- Q4: Ratio Sensitivity of Bulk VEV/Mass, Point Terms, & Z_2-Twisted Waves ---
+  (a) Constant VEV giving bulk mass m to the 12 broken gauge bosons (fixed V=1, L3=1, vary L1/L2):
+    m = 0.0: V_12/C_SHIFT at L1/L2 = (0.5, 1.0, 2.0) -> (+37958.07, +5530.71, -17161.20)
+    m = 1.0: V_12/C_SHIFT at L1/L2 = (0.5, 1.0, 2.0) -> (+37391.23, +5379.07, -16994.13)
+    m = 3.0: V_12/C_SHIFT at L1/L2 = (0.5, 1.0, 2.0) -> (+33284.64, +4345.08, -15713.89)
+    m = 6.0: V_12/C_SHIFT at L1/L2 = (0.5, 1.0, 2.0) -> (+23415.30, +2333.25, -12068.60)
+    Massive 12 broken bosons (m=3.0) + massless 12 unbroken + 768 matter at fixed V=1:
+      L=(1.414, 1.414, 0.500): V/C_SHIFT = +152839.96
+      L=(1.000, 1.000, 1.000): V/C_SHIFT = -8304.46
+      L=(0.707, 0.707, 2.000): V/C_SHIFT = -81329.92
+      L=(0.500, 0.500, 4.000): V/C_SHIFT = -880908.31
+
+  (b) Terms at the two special points x_0=(0,0,0) and x_1=(L1/2, L2/2, L3/2):
+    - Pure localized constant tension Lambda_0 + Lambda_1: strictly INDEPENDENT of (L1, L2, L3) (hears NO ratio).
+    - Point-to-point bulk propagator exchange G(x_0 - x_1) at fixed V = 1:
+      L=( 1.00,  1.00,  1.00): G(x_0 - x_1) = 19.857288 (CLEARLY hears ratios!)
+      L=( 2.00,  0.50,  1.00): G(x_0 - x_1) = 8.455160 (CLEARLY hears ratios!)
+      L=( 0.50,  0.50,  4.00): G(x_0 - x_1) = 2.012737 (CLEARLY hears ratios!)
+      L=( 0.25,  0.25, 16.00): G(x_0 - x_1) = 0.015847 (CLEARLY hears ratios!)
+
+  (c) Waves twisted by the Z_2 sign (12 broken gauge bosons vs twisted matter):
+    - Energy difference Delta V = V_parted - V_whole (purely from the 12 Z_2-twisted gauge bosons!):
+      L=(1.0000, 1.0000, 1.0000): (V_part - V_whole)/C_SHIFT =  +23914.91 (strongly hears ratios & breaks S_3!)
+      L=(2.0000, 0.7071, 0.7071): (V_part - V_whole)/C_SHIFT = +127275.47 (strongly hears ratios & breaks S_3!)
+      L=(0.7071, 2.0000, 0.7071): (V_part - V_whole)/C_SHIFT = +159349.12 (strongly hears ratios & breaks S_3!)
+      L=(0.7071, 0.7071, 2.0000): (V_part - V_whole)/C_SHIFT =  +48320.00 (strongly hears ratios & breaks S_3!)
+    - Twisted free matter waves: tr(R_i) = tr(M_i) = tr(T) = 0 => blind to Z_2 sign (B2066 s2),
+      yet still hear ratios L1:L2:L3 identically to untwisted matter via pure lattice shifts '1'.
+
+M174 AUDIT COMPLETE.

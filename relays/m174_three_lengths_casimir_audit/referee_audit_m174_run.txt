@@ -1,0 +1,48 @@
+==============================================================================
+COLD-ROOM ZERO-TRUST REFEREE AUDIT — CARD M174 (P-964, 0 of 19)
+Disjoint Smooth Jacobi-Theta Heat-Kernel Quadrature + Explicit Matrices
+==============================================================================
+
+[PASS] Q1 Pbca group closure, 2 T-orbits (4+4), freeness of R_i/M_i, Haar err=2.44e-15
+[PASS] Q1 Matter traces all 0 on 7 non-id cosets: {'1': 768.0, 'R1': -0.0, 'R2': -0.0, 'R3': -0.0, 'T': -0.0, 'M1': 0.0, 'M2': 0.0, 'M3': 0.0}
+[PASS] Q1 B2101 Lift 1 (65 Om^3) traces: {'1': 130.0, 'R1': 130.0, 'R2': 2.0, 'R3': 2.0, 'T': -130.0, 'M1': -130.0, 'M2': -2.0, 'M3': -2.0}
+[PASS] Q1 B2101 Lift 2 (33 Om^3 + 32 Om^1) traces: {'1': 258.0, 'R1': 2.0, 'R2': 130.0, 'R3': 130.0, 'T': -258.0, 'M1': -2.0, 'M2': -130.0, 'M3': -130.0}
+[PASS] Q1 B2101 Lift 3 (65 Om^1 (+) Om^3) traces: {'1': 520.0, 'R1': 0.0, 'R2': 0.0, 'R3': 0.0, 'T': -520.0, 'M1': 0.0, 'M2': 0.0, 'M3': 0.0}
+[PASS] Q4 Constant Wilson line A_i forbidden by T; Z_2-twisted flux F_23 Pbca-invariant=True
+
+--- Disjoint Theta Quadrature vs Direct Sum & Equal-Length Benchmarks ---
+  L=(1.000,1.000,1.000): shift rel_err=7.35e-08, mirror rel_err=6.23e-10
+  L=(1.300,0.800,0.962): shift rel_err=8.72e-08, mirror rel_err=3.90e-10
+  Benchmarks: E_shift/C=7.4671, 3*E_rot/C=242.37, 3*E_mir/C=417.44, V_whole/C=-31033.7, V_part/C=-7118.8
+  Homogeneity V(lam L) = lam^-4 V(L) rel_err = 1.78e-17
+
+--- Q2 Runaway Ratio & sm3 Thresholds (Smooth C^infty BFGS) ---
+  Optimal runaway ratio at L3=20: r* = L1/L2 = 5.3811 (sm3: 5.4)
+  3 copies, parted                  : UNBOUNDED_NO_VALLEY (asymp_min/C=-1.48e+10)
+  3 copies, whole SU(5)             : UNBOUNDED_NO_VALLEY (asymp_min/C=-1.48e+10)
+  3 copies, parted + grav           : UNBOUNDED_NO_VALLEY (asymp_min/C=-1.99e+10)
+  3 copies, NO mirrors (G_6)        : GLOBAL_BOTTOM     L*=(0.9079, 1.0495, 1.0495) V*/C=   +2497.3 Hess=(+60434, +160466)
+  12 copies, parted                 : UNBOUNDED_NO_VALLEY (asymp_min/C=-5.47e+07)
+  13 copies, parted                 : GLOBAL_BOTTOM     L*=(0.9423, 0.7298, 1.4540) V*/C=   +2923.1 Hess=(+130409, +776086)
+  13 copies, parted + grav          : UNBOUNDED_NO_VALLEY (asymp_min/C=-6.20e+07)
+  14 copies, parted + grav          : GLOBAL_BOTTOM     L*=(0.9086, 0.7023, 1.5672) V*/C=    +840.4 Hess=(+108203, +1062591)
+
+--- Q3 B2101 65 Scalars (All 3 7D Form-Degree Lifts & Controls) ---
+  N_sc=29 Om^3 (no grav)            : UNBOUNDED_NO_VALLEY (asymp_min/C=-3.38e+06)
+  N_sc=30 Om^3 (no grav)            : GLOBAL_BOTTOM     L*=(0.6150, 0.5481, 2.9662) V*/C=  -20283.7 Hess=(+201362, +1245568)
+  N_sc=30 Om^3 (with grav)          : METASTABLE_VALLEY L*=(0.5623, 2.1049, 0.8448) V*/C=  -30439.5 Hess=(+93414, +1515551)
+  N_sc=33 Om^3 (with grav)          : GLOBAL_BOTTOM     L*=(0.5344, 0.4484, 4.1729) V*/C=  -44986.2 Hess=(+547067, +4257832)
+  Lift 1: 65 Om^3 WHOLE SU(5)       : GLOBAL_BOTTOM     L*=(1.0000, 1.0000, 1.0000) V*/C=   -9245.0 Hess=(+99351, +298058)
+  Lift 1: 65 Om^3 PARTED 3+2        : GLOBAL_BOTTOM     L*=(0.5409, 1.4356, 1.2877) V*/C=  -57274.1 Hess=(+92368, +1678569)
+  Lift 1: 65 Om^3 PARTED + grav     : GLOBAL_BOTTOM     L*=(0.4670, 2.8565, 0.7497) V*/C= -114370.9 Hess=(+257719, +4714274)
+  B2066 s4 REVERSAL CHECK: at (1,1,1) whole=-9245.0 < parted=-269.6; relaxed parted=-57274.1 << whole=-9245.0 (ratio 6.20x)!
+  Lift 1b: 33 untwisted Om^3 only   : GLOBAL_BOTTOM     L*=(0.9529, 0.6137, 1.7102) V*/C=  -15847.4 Hess=(+112358, +616962)
+  Lift 2: 33 Om^3 + 32 Om^1         : UNBOUNDED_NO_VALLEY (asymp_min/C=-2.82e+10)
+  Lift 3: 65 Om^1 (+) Om^3          : UNBOUNDED_NO_VALLEY (asymp_min/C=-4.44e+10)
+
+--- Q4 Ratio Sensitivity (Disjoint Heat-Kernel Quadrature) ---
+  Massive 12 bosons (m=3.0, theta quad) at L1/L2=(0.5,1,2): (+33284.64, +4345.08, -15713.89)
+  Inter-point exchange G(x_0 - x_1) [exact theta2/theta4]: (1,1,1)=19.918757, (2,0.5,1)=8.584036, (0.5,0.5,4)=2.202884, (0.25,0.25,16)=0.138540
+  Z_2-twisted gauge Delta V/C: (1,1,1)=+23914.91, (2,0.71,0.71)=+127275.47, (0.71,2,0.71)=+159349.12
+
+ALL COLD-ROOM ZERO-TRUST REFEREE CHECKS PASSED (0 VIOLATIONS).
