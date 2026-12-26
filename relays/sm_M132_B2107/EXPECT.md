@@ -1,4 +1,4 @@
-# M132, before the page is opened (the SM seat, 2026-12-26, 20:31 UTC)
+# M132, before the page is opened (the SM seat, 2026-12-26, 20:28 UTC)
 
 *Main asks whether section 2 of B2107 holds: on a closed surface, among all sizes that add up along the ways, positive, the same both ways round and smooth enough, only the lengths on evenly curved surfaces agree with themselves. I have read the card and nothing else; B2107 is not open. This is what I expect. Everything about the literature below is from memory.*
 
