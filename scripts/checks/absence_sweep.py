@@ -38,7 +38,8 @@ def _git(*args, check=False):
 
 
 def heads():
-    out = _git("for-each-ref", "--format=%(refname:short) %(objectname:short)", "refs/heads", "refs/remotes")
+    # the tags too, by the commit they name (R101-3; 2026-12-26: archived branches live on as tags alone, and no tag was read)
+    out = _git("for-each-ref", "--format=%(refname:short) %(if)%(*objectname)%(then)%(*objectname:short)%(else)%(objectname:short)%(end)", "refs/heads", "refs/remotes", "refs/tags")
     seen, res = set(), []
     for line in out.splitlines():
         name, sha = line.split()
@@ -121,7 +122,7 @@ def present(report):
 
 def render(report):
     t = report["term"]
-    print(f"ABSENCE SWEEP for {t!r} -- {len(report['heads'])} heads enumerated")
+    print(f"ABSENCE SWEEP for {t!r} -- {len(report['heads'])} heads enumerated (branches here and on the remotes, and tags)")
     hit_heads = 0
     for h in report["heads"]:
         c, f = len(h["content"]), len(h["filenames"])
@@ -130,7 +131,7 @@ def render(report):
             print(f"  {h['head']:55s} {h['sha']}  content:{c:4d}  filenames:{f:3d}")
             for x in (h["content"][:3] + h["filenames"][:3]):
                 print(f"      {x}")
-    print(f"  deleted-in-history paths matching: {len(report['deleted'])}")
+    print(f"  deleted-in-history paths matching: {len(report['deleted'])}   (their NAMES; the text of a deleted file is not read)")
     for x in report["deleted"][:5]:
         print(f"      {x}")
     print(f"  working tree (untracked included): {len(report['worktree'])}")
@@ -141,8 +142,9 @@ def render(report):
               f"{', deleted-history' if report['deleted'] else ''}{', working tree' if report['worktree'] else ''}."
               " 'We don't have it' may NOT be written.")
     else:
-        print("VERDICT: ABSENT on every enumerated head, in deleted history, and in the working tree."
-              " This line is the citation the sentence needs. (Fetched all remotes first? If not, this is a sample.)")
+        print("VERDICT: ABSENT on every enumerated head and tag, among the names of deleted files, and in the working tree."
+              " This line is the citation the sentence needs. It does not say that no deleted file ever held the term in its text:"
+              " for that, git log --all -S. (Fetched all remotes and tags first? If not, this is a sample.)")
 
 
 def _named_only():

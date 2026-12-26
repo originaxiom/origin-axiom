@@ -59,11 +59,11 @@ DRAFT_DAYS = 7
 CARRY_FROM = datetime.date(2026, 11, 18)   # M4 report-only before this date, failing from it
 DIRECTION_SRC = re.compile(r"\b(OW|BS)\b|^R7\d")
 DIRECTION_POINT = re.compile(r"\bFL-\d+|Meditation")
-LINK_RE = re.compile(r"(?:joined under|merged into) (P-\d{3})")
-CHILDREN_RE = re.compile(r"children ((?:P-\d{3}(?:, | and |,)?)+)")
+LINK_RE = re.compile(r"(?:joined under|merged into) (P-\d{3,})")
+CHILDREN_RE = re.compile(r"children ((?:P-\d{3,}(?:, | and |,)?)+)")
 DRAFT_DECLINED = re.compile(r"DRAFT-DECLINED\((\d{4}-\d{2}-\d{2})")
 DISPOSITIONS = {"DONE", "QUEUED", "LEAD", "OWNER", "DECLINED"}
-ROW_RE = re.compile(r"^\|\s*(P-\d{3})\s*\|(.*)\|\s*$")
+ROW_RE = re.compile(r"^\|\s*(P-\d{3,})\s*\|(.*)\|\s*$")
 SLOT_RE = re.compile(r"^\|\s*(Q\d+)\s*\|")
 ESC_RE = re.compile(r"ESCALATED\((\d{4}-\d{2}-\d{2})")
 TYPE_RE = re.compile(r"\[(DEBT|LEAD|PROCESS)\]")
@@ -96,7 +96,7 @@ def ranked(text: str):
         if inside and line.startswith("## "):
             break
         if inside:
-            m = re.match(r"^\s*\d+\.\s+\**(P-\d{3})\b", line)
+            m = re.match(r"^\s*\d+\.\s+\**(P-\d{3,})\b", line)
             if m: out.append(m.group(1))
     return out
 
@@ -204,7 +204,7 @@ def check(text: str, root: pathlib.Path = ROOT, leads_text: str | None = None, t
                 fails.append(f"{host}: DONE while {pid}, joined or merged into it, is open (rule 8, M3)")
         if cells[3] == "DONE":
             for grp in CHILDREN_RE.findall(cells[2]):
-                for child in re.findall(r"P-\d{3}", grp):
+                for child in re.findall(r"P-\d{3,}", grp):
                     if child in open_ids:
                         fails.append(f"{pid}: an umbrella DONE while its child {child} is open (rule 8, M2)")
     rank = ranked(text)

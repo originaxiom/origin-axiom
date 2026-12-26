@@ -13,7 +13,8 @@ B2041's 140 bundles to the solver's rounding.
     python3 scripts/waves/zero_modes.py --level 8 --out DIR [--jobs 4] [--only FAMILY:NUMBER ...]
                          the census: every bundle 2T x the image in SL(2, O/level): DIR/census.json. For each bundle with zero
                          modes also DIR/waves.json: a second setting, the flows, the turn at +-0.02 and +-0.04, the walls the
-                         cusp's phases predict, and the values just inside and just outside each; and the circles, the
+                         cusp's phases predict, and, where the number of zero modes is odd and there is a wall, the values just
+                         inside and just outside each; and the circles, the
                          bundles that are one another turned
 
 Each bundle's row says whether the figure-eight's mirror keeps it, and the sum of the mirror's signs at the cusp (`bundles.py`). On
@@ -157,15 +158,26 @@ def setting(rank, s=FIRST):
     return CUT.get(rank, 11.0) + s["more"], horocycle(s["height"], s["nx"], s["ny"])
 
 
-def singular(r, count=6, s=FIRST):
+def singular(r, count=6, s=FIRST, floor=FLOOR):
+    """the smallest singular values, `count` of them or more: as long as the last one is still a zero mode, twice as many are asked for (R101-4;
+    2026-12-26: a bundle with more than six zero modes was counted as one with six. None of the recorded censuses has more than two)"""
     h = Problem(r, *setting(len(np.atleast_2d(r["a"])), s)).gram()
-    return np.sqrt(np.maximum(_lowest(h, count, False), 0))
+    while True:
+        w = np.sqrt(np.maximum(_lowest(h, count, False), 0))
+        if w[-1] >= floor or len(w) >= len(h):
+            return w
+        count = 2 * max(count, 1)
 
 
 def waves(r, count=6, s=FIRST, floor=FLOOR):
     p = Problem(r, *setting(len(np.atleast_2d(r["a"])), s))
-    w, v = _lowest(p.gram(), count, True)
-    w = np.sqrt(np.maximum(w, 0))
+    h = p.gram()
+    while True:                                            # as in `singular`
+        w, v = _lowest(h, count, True)
+        w = np.sqrt(np.maximum(w, 0))
+        if w[-1] >= floor or len(w) >= len(h):
+            break
+        count = 2 * max(count, 1)
     return w, [p.terms(v[:, j]) for j in range(len(w)) if w[j] < floor]
 
 

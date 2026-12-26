@@ -20,9 +20,11 @@ A review is due from 20 landings after the last anchor. It is opened **by the 34
    - plants, SHA-256: `<64 hex>`
    ```
 4. **The folders.** `python3 -B scripts/review/open_review.py` cuts them from the held head and plants them, all or none. It prints counts and never a plant.
-5. **Three or four cold readers,** who have built none of what they read, each with a folder of its own. They are told that there are faults and not how many, and are
-   given no example that resembles one.
-6. **What comes back** is checked by main at its source, each finding. The plants caught and missed are said in the entry; a plant that was missed says what the reading
+5. **Three to five cold readers,** who have built none of what they read, each with a folder of its own. They are told that there are faults and not how many, and are
+   given no example that resembles one. **The code is read by two who do not know of each other** (R101-9): at Review 101 the one saw what the other passed over.
+6. **One more reader gets the argument whole** (R101-9): the page on which the work in hand rests, with every arc that it stands on, no plant and no hint, and one
+   sentence: *break it.* At Review 101 this reader took the middle out of a page that three hostile readings and a strict count had let stand (B2098).
+7. **What comes back** is checked by main at its source, each finding. The plants caught and missed are said in the entry; a plant that was missed says what the reading
    cannot see.
 
 The entry, `## Review N (entered YYYY-MM-DD; B…)`, comes after that. It states the three lines of GOVERNANCE § 15 that `review-core` asks for, `fresh-clone:`,
@@ -43,7 +45,7 @@ findings that way. The tools do not judge; everything below still has to be read
    this review's own block with the same id). The `review-actions` gate
    fails the suite if a superseded block retains open items.
 1b. **The branch inventory (B763 rule, 2026-07-22).** Run
-   `git branch -r --no-merged` on both remotes and classify EVERY unmerged
+   `git branch -r --no-merged` on the remote (there is one since 2026-10-21) and classify EVERY unmerged
    ref: stale (delete), frozen-record (must appear in B763's registry or
    gain an entry there), or live (process before this review closes). An
    unclassified unmerged branch is a review blocker.
@@ -92,7 +94,7 @@ findings that way. The tools do not judge; everything below still has to be read
 9. **The documents (step 7 of the protocol in `docs/progress/REVIEWS.md`; added here 2026-12-25 by the author's ruling).** It stood in the
    protocol since 2026-08-09 and not in this list, and so it stopped.
    - **Every tenth review, 100 the first:** all documents are read, room by room, and the reading is entered in
-     `docs/progress/DOCUMENT_READINGS.md`. `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
+     `docs/progress/DOCUMENT_READINGS.md`. *It belongs to the tenth review itself and is best done with it; the gate asks for it at the next one's entry.* `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
      A reader does not read what it wrote.
    - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
    - The gate `documents-read` refuses the next review's entry without them.

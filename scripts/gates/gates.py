@@ -1644,7 +1644,7 @@ def _seal_ledger_rows(text):
 SEAL_PROVENANCE_FROM_ARC = 995      # the first arc sealed on/after SEAL_PROVENANCE_FROM (2026-08-08)
 SEEN_FIRST_FROM_ARC = 1454          # from here a sealed "Seen first" section (WORKING_RULES 2026-10-02) is the prior-art half,
                                     # and a "Disclosed" section states what was known before the run (the banked-identity half)
-# B1464 (Review 59; R55-13): the 41 seals of B995-B1451 that carry neither the two markers nor the two sections. Sealed
+# B1464 (Review 59; R55-13): the 41 seals of B995-B1451 that carry neither the two markers nor the two sections, 35 since six are attested (below). Sealed
 # text is not repaired; they are listed, the list may only shrink, and every seal after this fix is bound.
 SEAL_PROVENANCE_BASELINE = frozenset((
     "B995", "B1000", "B1006", "B1011", "B1015", "B1016", "B1018", "B1024", "B1025", "B1026", "B1027", "B1028", "B1029",
@@ -2791,7 +2791,8 @@ def gate_doc_currency():
     out = (r.stdout + r.stderr).strip()
     if r.returncode != 0:
         return False, out.replace("\n", " | ")[:400]
-    return True, "ok"
+    debts = re.search(r"(\d+) DECLARED DEBTS", out)          # R101-8: a debt is no exemption, and the green line did not show it
+    return True, "ok" + ("; %s declared debt(s): %s" % (debts.group(1), ", ".join(re.findall(r"^\s+(\S+\.md): B\d+ vs", out, re.M))) if debts else "")
 
 
 def gate_doc_facts():

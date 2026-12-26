@@ -23215,3 +23215,9 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 **What happened.** The page that says what we assume was six weeks old. It still asked things we had answered, and in one place it said there was no left or right where we had just found one.
 
 **What changed.** It says what we know now, and which three pages to read for what we are doing. Nothing we assume has changed. One word on it is the author's to change, and waits.
+
+## 2026-12-26 — The checks, checked (S311e)
+
+**What happened.** Fresh readers went through our checking tools too, and found twenty-two faults. The worst: if one of us left something new on a certain kind of shelf, the tool said so in passing and never asked again.
+
+**What changed.** Now it asks after three weeks, whatever the shelf. The others are mended as well, each with a test that fails if the fault comes back. And every review will have one reader whose only task is to break the main argument, since the last one did.

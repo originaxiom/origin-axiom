@@ -173,6 +173,7 @@ def pick(changed, data, tests, digest, had=None, text_of=None):
     moved = [p for p, s in changed.items() if s != "M"]
     code = sorted(p for p in changed if is_code(p) and p not in tests)
     names = {pathlib.PurePosixPath(p).stem for p in code if p.endswith(".py")} - {"__init__"}
+    pages = sorted(p for p in changed if not p.endswith(".py"))      # R101-8: a page or a data file that a test names by its path and did not open when it was recorded
     had = set(had) if had is not None else {os.path.dirname(p) for r in recs.values() for p in r["reads"]} | {l for r in recs.values() for l in r["lists"]}
     for t in tests:
         r = recs.get(t)
@@ -195,6 +196,11 @@ def pick(changed, data, tests, digest, had=None, text_of=None):
                 out[t] = "asks git: " + r["git"][0]
             elif names and text_of and any(re.search(r"\b%s\b" % re.escape(n), text_of(t)) for n in names):
                 out[t] = "names a changed code file"
+            elif pages and text_of:
+                said = text_of(t)
+                named = next((p for p in pages if p in said), None)
+                if named:
+                    out[t] = "names " + named
     return out
 
 

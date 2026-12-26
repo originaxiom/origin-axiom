@@ -42,7 +42,9 @@ THING = r"(?:readings?|computations?|check|review|count|answer|proof)"
 ASKED = re.compile(r"(?<!was )(?<!were )(?<!been )(?<!had )(?<!be )(?<!on every point )(?<!point )(?<!points )\basked\b(?! for by)"
                    r"|\b%s\s+(?:is|are)\s+(?:still\s+)?(?:owed|due|pending|outstanding|awaited|open|out|to come|not in)\b"
                    r"|\b%s\s+(?:still\s+)?(?:owed|pending|outstanding|awaited)\b" % (THING, THING), re.I)
-NO_ANSWER = re.compile(r"\bEXPECT|BEFORE ANY CODE|KEPT BACK", re.I)        # a row's title that promises an answer and is none (row 2196)
+# a row's title that promises an answer and is none (row 2196): what a seat expects, or keeps back. "AS EXPECTED" is an answer, and so is what was kept back
+# and is opened (R101-7; 2026-12-26: any title with the word expected in it was taken for none)
+NO_ANSWER = re.compile(r"^(?!.*\bOPENED\b).*(?:\bEXPECTS\b|\bEXPECTATIONS?\b|BEFORE ANY CODE|KEPT BACK)", re.I)
 NEAR = 90                          # the card's number stands this close after the asking, with no end of a sentence between
 STOP = re.compile(r"[.;|\]\[](?:\s|$)|\|")
 
@@ -73,7 +75,7 @@ def asked(unit):
             continue                                       # "the SM seat asked for this table": it asks, and is not asked
         stop = STOP.search(unit, m.end())
         end = min(m.end() + NEAR, stop.start() if stop else len(unit))
-        cards = list(CARD.finditer(unit, m.end(), end))
+        cards = [c for c in CARD.finditer(unit, m.end()) if c.start() < end]      # read whole: cut at `end`, M134 was read as M13 (R101-7)
         for i, c in enumerate(cards):
             # its seat: named between the asking and the number, or right after the number ("M35 to sm2", "M35 (sm2)", "M142 to agy-002")
             after = unit[c.end():min(cards[i + 1].start() if i + 1 < len(cards) else end, c.end() + 24)]

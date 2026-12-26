@@ -263,6 +263,11 @@ def form_problems(text, rule4=True):
         outside = sorted(codes(f["effect"].split(" — ", 1)[1]) - codes(f["touches"]))
         if outside:
             bad.append("the effect names what the card does not touch: %s" % ", ".join(outside))
+        named = f["effect"].split(" — ", 1)[1]
+        # R101-8: an effect that names nothing passed; asked of the cards that rule 4 is asked of, and not of those filed before. A code, an arc or a row of a page will do: of the 280 cards filed by 2026-12-26 two name no code and
+        # are as they should be (Q0001: rows of the law map, by their arcs; Q0110: a row of a page)
+        if rule4 and not codes(named) and not re.search(r"\bB\d{2,4}\b|\brows? \d+\b", named):
+            bad.append("the effect names no code, arc or row after ' — '")
     bad += touches_problems(f) if rule4 else []
     bad += scope_problems(f["scope"])
     m = SCRIPT.match(f["decisive script"])

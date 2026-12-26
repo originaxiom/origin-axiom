@@ -1,5 +1,12 @@
 # Changelog
 
+## S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)
+
+- **A seat's branch is asked by itself:** a commit past the pin that is older than twenty-one days fails the harvest gate, whatever grammar its items have (`harvest_debt.py`). Until now what changed on a lane with no index and no bank was told of and never grew old. None is old today.
+- `documents.py` reads a review entered as `gates.py` does, and the frozen mark as a line; `absence_sweep.py` reads the tags and says that it does not read the text of deleted files; `zero_modes.py` asks for more when the last value is still a zero (no recorded census has more
+  than two); `inputs_scoreboard.py` looks up the basis of shared joints and marks two out and one in; `point_debt.py` reads P-1000; `asked_and_in.py` reads a card's number whole; `landing_tests.py`, `card_form.py`, the gate `doc-currency` and two pages: the small ones.
+- **The review template has the reader who gets the argument whole and is asked to break it.** Each mend has its test in `tests/test_review_101_tools.py`, red without it.
+
 ## S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)
 
 - **`GENESIS.md` says in eighteen places what the record has answered since November, and in a new section 0a where the work stands now.** No premise falls, no item is added and no status changes. Read by main line beside line before it was built.

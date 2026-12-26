@@ -644,6 +644,15 @@ def row_ids(seat, row, idx):
 
 
 # ---------------------------------------------------------------- the pure reconciliation (selftested)
+def branch_age(commits, today):
+    """(how many commits of a branch past its pin wait to be read, the age in days of the oldest): the branch asked by itself, whatever grammar its items
+    have or have not (Review 101, R101-1; 2026-12-26: what changed on a lane with no index and no bank was told of as unmapped and never grew old).
+    `commits` is [(commit time, [paths])]; a commit that changes no file, as a clean merge, does not wait. A banking branch is not asked in this way: each of its
+    files grows old by itself (main's M156)"""
+    waiting = [ct for ct, paths in commits if paths]
+    return len(waiting), max(((today - datetime.date.fromtimestamp(ct)).days for ct in waiting), default=0)
+
+
 def reconcile(index_ids, rows_ids, new_ids_age, today_days=None):
     """index_ids: set; rows_ids: list of sets (ids each ledger row names); new_ids_age: {id: age_days}.
     Returns the five lists the controls plant against."""
@@ -922,6 +931,14 @@ def run(fetch=False, strict=False):
             new_age.update(ages)
             unmapped = [p for p in unmapped if p not in items and not bank_routine(p, seat["bank"])]
             s["bank_items"] = sorted(items, key=lambda p: (not p.endswith(".md"), p))        # what is written to be read, first
+        # R101-1: the branch by its commits past the pin, main's own left out
+        rc, log = _git("log", "--format=%x1e%ct", "--name-only", f"{pin}..{head}", f"^{main_ref}")
+        if rc != 0:
+            report["integrity"].append(f"{k}: the commits past the pin could not be listed")
+        past = [[l for l in b.strip().splitlines() if l.strip()] for b in log.split("\x1e") if b.strip()] if rc == 0 else []
+        s["commits_waiting"], s["oldest_waiting"] = branch_age([(int(l[0]), l[1:]) for l in past], today)
+        if s["oldest_waiting"] > STALE_DAYS and not seat.get("bank"):
+            rec["aged"].append(f"branch: {s['commits_waiting']} commit(s) past the pin, the oldest {s['oldest_waiting']} days old")
         # P-541: the pin is at or past every commit the seat's rows cite on its line
         rc, after = _git("rev-list", f"{pin}..{head}")
         lag = pin_lag([c for r in srows for c in CITED_RE.findall(r["path"])], set(after.split()) if rc == 0 else set())

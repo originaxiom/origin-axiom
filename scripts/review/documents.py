@@ -53,7 +53,8 @@ ROOMS = {
 # sealed texts at a page's place: finished, and no line may be put at their heads
 SEALED = ("docs/EDGE_PREREG_SPEC.md", "docs/EDGE_PREREG_SPEC_ADDENDUM_B8146.md", "docs/THE_FINAL_ACTS_BAR_2026-10-29.md")
 HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)
-ENTERED = re.compile(r"^#{1,2} Review (\d+) \((?!opened)[^\n]*?(\d{4}-\d{2}-\d{2})", re.M)
+ENTERED = re.compile(r"^#{1,2} Review (\d+)\b(?! \(opened)[^\n]*?(\d{4}-\d{2}-\d{2})", re.M)       # as gates.py has it: a heading with a dash is a review entered too (R101-2)
+FROZEN = re.compile(r"^<!-- doc-currency: frozen -->[ \t]*$", re.M)                                  # the mark on a line of its own, not a sentence that speaks of it (R101-2)
 LINE = r"^- `%s`: (?:\*\*)?(?:" + "|".join(WORDS) + r")\b"
 
 
@@ -128,7 +129,7 @@ def in_no_room(root=ROOT):
     """the pages at the root and in docs/ that stand in no room and are not marked frozen"""
     root, named = pathlib.Path(root), {d for docs in ROOMS.values() for d in docs}
     pages = [p.relative_to(root).as_posix() for p in sorted([*root.glob("*.md"), *root.glob("docs/*.md")])]
-    frozen = lambda p: re.search(r"doc-currency:\s*frozen", (root / p).read_text(encoding="utf-8", errors="replace")[:4000])
+    frozen = lambda p: FROZEN.search((root / p).read_text(encoding="utf-8", errors="replace")[:4000])
     return [p for p in pages if p not in named and p not in SEALED and not frozen(p)]
 
 

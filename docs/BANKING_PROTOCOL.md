@@ -104,6 +104,11 @@ never named them. Never again a silent pass-through.)*
 **By reading** — the review reads every room and asks one question of each: *does this still
 describe the programme?*
 
+*[2026-12-26 (R101-8): the rooms and their pages as they stand today are the table `ROOMS` of `scripts/review/documents.py`, and
+`python3 scripts/review/documents.py` prints them as a work list. The table below is of 2026-08-09: of the pages that it names,
+CLAIMS and THEOREM_LEDGER are closed and THE_FRAMEWORK, THE_SM_VERDICT, THE_LADDER and TOOLBOX are retired. Its questions are the ones still asked.
+All documents are read at every tenth review (the author's ruling of 2026-12-25, P-885), 100 the first.]*
+
 | room | files | the question |
 |---|---|---|
 | **claims** | `CLAIMS.md`, `THEOREM_LEDGER.md`, `LAW_MAP.md` | is anything here superseded, retracted, or scoped wider than its arc proved? |

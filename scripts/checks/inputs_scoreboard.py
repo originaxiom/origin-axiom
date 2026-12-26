@@ -78,12 +78,16 @@ def validate(d, reg, lm):
                 bad.append("frame %s: %s is a joint at one point and also of the frame on the whole" % (key, j["id"]))
             if j["type"] not in EARNED_TYPES | BORROWED_TYPES:
                 bad.append("%s %s (at one point): unknown type %s" % (key, j["id"], j["type"]))
+            if j["type"] in EARNED_TYPES and not _basis_exists(j.get("basis", ""), reg, lm):          # R101-5
+                bad.append("%s %s (at one point): typed %s but its basis names no existing registry or law-map row" % (key, j["id"], j["type"]))
             if any(not (1 <= f <= n) for f in j.get("feeds", [])):
                 bad.append("%s %s (at one point): feeds a row outside 1..%d" % (key, j["id"], n))
         bad += _count_problems(key, fr, d)
     for s in d["shared_block"]:
         if s["type"] not in BORROWED_TYPES | EARNED_TYPES:
             bad.append("shared %s: unknown type" % s["id"])
+        if s["type"] in EARNED_TYPES and not _basis_exists(s.get("basis", ""), reg, lm):              # R101-5
+            bad.append("shared %s: typed %s but its basis names no existing registry or law-map row" % (s["id"], s["type"]))
     return bad
 
 
@@ -155,7 +159,8 @@ def _trade(c):
 def _course(fr):
     """the counts in a line, oldest first: "17 and 3, then 16 and 2, now 14 and 2" """
     say = lambda c: ["%s" % c["say"]] if c.get("say") else []
-    trade = lambda c: ["a trade: %d out, %d in" % (len(c["out"]), len(c["in"]))] if _trade(c) else []
+    # R101-5: a line on which something came in is marked also where more went out: one of what went was a trade
+    trade = lambda c: ["%s%d out, %d in" % ("a trade: " if _trade(c) else "", len(c["out"]), len(c["in"]))] if c.get("out") and c.get("in") else []
     c = ["%d and %d%s" % (x["choices"], x["numbers"], " (%s)" % "; ".join(say(x) + trade(x)) if say(x) + trade(x) else "") for x in fr["counts"]]
     return ", ".join([c[0], *("then " + x for x in c[1:-1]), "now " + c[-1]]) if len(c) > 1 else c[0]
 
