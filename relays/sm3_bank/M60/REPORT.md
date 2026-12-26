@@ -1,5 +1,7 @@
 # M60: does the single tick ask for three? (sm3, hostile, 2026-12-26)
 
+*[2026-12-26, later: corrected. With the history's own spin beside, the ring of signs is three plain fields and not one; see `relays/sm3_bank/M60/CORRECTION.md`.]*
+
 **The condition is right, and it does not hold the three. If the crease is made smooth, one plain field leaves one whole family on the tick, whatever its kind: what is missing is bound in the crease by the field itself. And where the condition does hold, it gives one family with the known forces, or three with one force, and never both on one history.**
 
 *I have not read the SM seat's thought.* It lies on another seat's branch, and the author has not said that I may open it. I read it as main tells it: row 2340, P-942 and B2098, section 4. If the thought says more, I may be answering something it has already said.

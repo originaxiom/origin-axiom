@@ -1,5 +1,7 @@
 # M59: what has two directions on the single tick? (sm3, 2026-12-26)
 
+*[2026-12-26, later: corrected. With the history's own spin beside, the ring of signs is three plain fields and not one; see `relays/sm3_bank/M60/CORRECTION.md`.]*
+
 **Nothing has, that I can find. But the second direction need not be one. On the flat tick it is the same thing as the ring of the three signs that two records can carry. A sign on the records cannot stand alone on the tick: it comes back to itself only after three ticks. So one field, a change of a place that carries a sign on the records, is there in three whole families, without copies.** That gives the axis of order three a reason as well. *It does not give a reason why matter should carry a sign, and if everything that can be there is there, there are four families and not three.*
 
 My own expectations first (EXPECT_M59.md, ab25f4a40, public before the run). `the_ring.py` is my own code and exits 1 under `--control`. No data. One expectation was wrong, and it takes something away (section 3).
