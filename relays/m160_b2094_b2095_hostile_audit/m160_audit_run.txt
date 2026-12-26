@@ -1,0 +1,143 @@
+==============================================================================
+TEST 1 (Q1): Degree-2 Form Lemma & Exact Rank over Q for N = 4, 5, 6, 7
+==============================================================================
+  K_4: 4 triples x 6 edges -> rank=4, nullity=2
+  K_5: 10 triples x 10 edges -> rank=10, nullity=0, det=-48
+  K_6: 20 triples x 15 edges -> rank=15, nullity=0
+  K_7: 35 triples x 21 edges -> rank=21, nullity=0
+  N=5 exact cubic-anomaly linear system: 20 monomials x 15 unknowns -> rank=14, nullity=1
+  N=5 unique null vector: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  N=4: sum_{i<j}(x_i+x_j)^3 - 0*sum(x_i^3) == 0 on sum(x)=0: VERIFIED
+  N=5: sum_{i<j}(x_i+x_j)^3 - 1*sum(x_i^3) == 0 on sum(x)=0: VERIFIED
+  N=6: sum_{i<j}(x_i+x_j)^3 - 2*sum(x_i^3) == 0 on sum(x)=0: VERIFIED
+  N=7: sum_{i<j}(x_i+x_j)^3 - 3*sum(x_i^3) == 0 on sum(x)=0: VERIFIED
+  N=4 counterexample: (x0+x1)^3 + (x2+x3)^3 == 0 on sum(x)=0 (unequal m_ij, n_i=0): VERIFIED
+
+==============================================================================
+TEST 2 (Q1): B2094 Theorem 4 (n=1..12, rule n=3..60) & Point vs Brown Check
+==============================================================================
+  [A] Exhaustive scan n = 1..12 with measure standing (sum(angles) == n mod 2n):
+    n= 1 (T^ 2=1): 1 ways
+      angles=(1, 1, 1, 1, 1) blocks=(5,) |matter|=[3] even_places=0
+    n= 2 (T^ 4=1): 1 ways
+      angles=(2, 2, 2, 2, 2) blocks=(5,) |matter|=[1] even_places=64  <-- DIVERGES FROM BROWN INDEX (even_places=64!)
+    n= 3 (T^ 6=1): 7 ways
+      angles=(1, 1, 1, 1, 5) blocks=(4, 1) |matter|=[1] even_places=0
+      angles=(1, 1, 1, 3, 3) blocks=(3, 2) |matter|=[1] even_places=0
+      angles=(1, 1, 3, 5, 5) blocks=(2, 2, 1) |matter|=[1] even_places=0
+      angles=(1, 3, 3, 3, 5) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(1, 5, 5, 5, 5) blocks=(4, 1) |matter|=[1] even_places=0
+      angles=(3, 3, 3, 3, 3) blocks=(5,) |matter|=[1] even_places=0
+      angles=(3, 3, 5, 5, 5) blocks=(3, 2) |matter|=[1] even_places=0
+    n= 4 (T^ 8=1): 2 ways
+      angles=(2, 4, 4, 4, 6) blocks=(3, 1, 1) |matter|=[1] even_places=16  <-- DIVERGES FROM BROWN INDEX (even_places=16!)
+      angles=(4, 4, 4, 4, 4) blocks=(5,) |matter|=[1] even_places=0
+    n= 5 (T^10=1): 2 ways
+      angles=(3, 5, 5, 5, 7) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(5, 5, 5, 5, 5) blocks=(5,) |matter|=[1] even_places=0
+    n= 6 (T^12=1): 2 ways
+      angles=(4, 6, 6, 6, 8) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(6, 6, 6, 6, 6) blocks=(5,) |matter|=[1] even_places=0
+    n= 7 (T^14=1): 2 ways
+      angles=(5, 7, 7, 7, 9) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(7, 7, 7, 7, 7) blocks=(5,) |matter|=[1] even_places=0
+    n= 8 (T^16=1): 2 ways
+      angles=(6, 8, 8, 8, 10) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(8, 8, 8, 8, 8) blocks=(5,) |matter|=[1] even_places=0
+    n= 9 (T^18=1): 2 ways
+      angles=(7, 9, 9, 9, 11) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(9, 9, 9, 9, 9) blocks=(5,) |matter|=[1] even_places=0
+    n=10 (T^20=1): 2 ways
+      angles=(8, 10, 10, 10, 12) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(10, 10, 10, 10, 10) blocks=(5,) |matter|=[1] even_places=0
+    n=11 (T^22=1): 2 ways
+      angles=(9, 11, 11, 11, 13) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(11, 11, 11, 11, 11) blocks=(5,) |matter|=[1] even_places=0
+    n=12 (T^24=1): 2 ways
+      angles=(10, 12, 12, 12, 14) blocks=(3, 1, 1) |matter|=[1] even_places=0
+      angles=(12, 12, 12, 12, 12) blocks=(5,) |matter|=[1] even_places=0
+  [B] Rule check n = 3..60: n=3 -> 7 ways; n=4..60 -> 2 ways each: VERIFIED
+  [C] Relaxing measure to det(T_letters) = +1 (sum(angles) == 0 mod 2n) for n = 1..6:
+    n=1: 3 ways with det=+1: [((5,), [0, 3]), ((3, 2), [0, 3]), ((4, 1), [0, 3])]
+    n=2: 3 ways with det=+1: [((5,), [1, 2]), ((3, 2), [1, 2]), ((4, 1), [1, 2])]
+    n=3: 42 ways with det=+1: [((5,), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((1, 1, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 2), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((4, 1), [0, 1])]
+    n=4: 3 ways with det=+1: [((5,), [0, 1]), ((3, 2), [0, 1]), ((4, 1), [0, 1])]
+    n=5: 11 ways with det=+1: [((5,), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 1, 1), [0, 1])]
+    n=6: 42 ways with det=+1: [((5,), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((1, 1, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 2), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 2, 1), [0, 1]), ((2, 1, 1, 1), [0, 1]), ((4, 1), [0, 1]), ((3, 1, 1), [0, 1]), ((3, 2), [0, 1]), ((4, 1), [0, 1])]
+  [D] Line 4 (anomaly-free dimensions D=2..16) for B2094 whole-generation spectrum (N=3..9):
+    N=3: all D in 2..16 -> [2, 6, 10, 14]; with D % 4 == 0 (own-opposite) -> []
+    N=4: all D in 2..16 -> [2, 4, 8, 12, 16]; with D % 4 == 0 (own-opposite) -> [4, 8, 12, 16]
+    N=5: all D in 2..16 -> [2, 4, 6, 10, 14]; with D % 4 == 0 (own-opposite) -> [4]
+    N=6: all D in 2..16 -> [2, 4, 6, 8, 12, 16]; with D % 4 == 0 (own-opposite) -> [4, 8, 12, 16]
+    N=7: all D in 2..16 -> [2, 4, 6, 8, 10, 14]; with D % 4 == 0 (own-opposite) -> [4, 8]
+    N=8: all D in 2..16 -> [2, 4, 6, 8, 10, 12, 16]; with D % 4 == 0 (own-opposite) -> [4, 8, 12, 16]
+    N=9: all D in 2..16 -> [2, 4, 6, 8, 10, 12, 14]; with D % 4 == 0 (own-opposite) -> [4, 8, 12]
+
+==============================================================================
+TEST 3 & 4 (Q3, Q4): Single Tick LP(n=3) = Pa-3 Crystal & Global Cohomology
+==============================================================================
+  Exact Pa-3 (#205) realization verified: A_t=[Fraction(-1, 2), Fraction(0, 1), Fraction(-1, 2)], B_t=[Fraction(1, 2), Fraction(1, 2), Fraction(0, 1)], T_t=[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+  Exact commutator ell = [A, B]: linear=I_3? True, translation=[Fraction(-1, 1), Fraction(-1, 1), Fraction(-1, 1)]
+  Two special points: p1=(0, 0, 0), p2=(0.500, 0.500, 0.500); (T*ell)^6 = I verified
+  1D singular Z_3 axis fixed by T^2, T^4: diagonal line x = y = z (connecting p1 and p2!)
+  LP monodromy H = [[1,1],[1,0]] abelianized torsion |det(H^(2n) - I)|:
+    n=1 (T^2=1): |det(H^2 - I)| =    1  [spherical (collapses to Z_2)]
+    n=2 (T^4=1): |det(H^4 - I)| =    5  [spherical (finite)]
+    n=3 (T^6=1): |det(H^6 - I)| =   16  [FLAT (Pa-3, |H_1(cover)|=16)]
+    n=4 (T^8=1): |det(H^8 - I)| =   45  [hyperbolic]
+    n=5 (T^10=1): |det(H^10 - I)| =  121  [hyperbolic]
+    n=6 (T^12=1): |det(H^12 - I)| =  320  [hyperbolic]
+  Point group T_h of Pa-3: |G| = 24 elements; T-exponent mod 6 is a well-defined homomorphism T_h -> Z_6!
+
+  [Global Cohomology on Whole Flat Orbifold LP(n=3) = R^3 / Pa-3]
+  (a) Place-changes H^p(X; TM (x) C_{chi_r}) for chi_r(T) = exp(2pi i r / 6):
+    r=0 (T_phase=e^{2pi i*0/6}): global Betti (b0,b1,b2,b3)=(0, 1, 0, 0) | local Z_6 on Lambda^p(T_p0 M)(x)T_p0 M = (0, 3, 0, 1)
+    r=1 (T_phase=e^{2pi i*1/6}): global Betti (b0,b1,b2,b3)=(0, 0, 1, 0) | local Z_6 on Lambda^p(T_p0 M)(x)T_p0 M = (1, 0, 3, 0)
+    r=2 (T_phase=e^{2pi i*2/6}): global Betti (b0,b1,b2,b3)=(0, 1, 0, 0) | local Z_6 on Lambda^p(T_p0 M)(x)T_p0 M = (0, 3, 0, 1)
+    r=3 (T_phase=e^{2pi i*3/6}): global Betti (b0,b1,b2,b3)=(0, 0, 1, 0) | local Z_6 on Lambda^p(T_p0 M)(x)T_p0 M = (1, 0, 3, 0)
+    r=4 (T_phase=e^{2pi i*4/6}): global Betti (b0,b1,b2,b3)=(0, 1, 0, 0) | local Z_6 on Lambda^p(T_p0 M)(x)T_p0 M = (0, 3, 0, 1)
+    r=5 (T_phase=e^{2pi i*5/6}): global Betti (b0,b1,b2,b3)=(0, 0, 1, 0) | local Z_6 on Lambda^p(T_p0 M)(x)T_p0 M = (1, 0, 3, 0)
+  => Whole Pa-3 orbifold for B2094 (3,2): even-k matter=16 (all on H^1), odd-k matter=16 (all on H^2), bosonic place-changes=0!
+
+  (b) Scalar/Gauge cohomology H^p(X; C_{chi_r}) on whole Pa-3:
+    r=0: H^p(X; C_{chi_r}) = (1, 0, 0, 0)
+    r=1: H^p(X; C_{chi_r}) = (0, 0, 0, 0)
+    r=2: H^p(X; C_{chi_r}) = (0, 0, 0, 0)
+    r=3: H^p(X; C_{chi_r}) = (0, 0, 0, 1)
+    r=4: H^p(X; C_{chi_r}) = (0, 0, 0, 0)
+    r=5: H^p(X; C_{chi_r}) = (0, 0, 0, 0)
+
+  (c) Exact SM decomposition of divergence-free letter-changes S(5) on Pa-3:
+    deg=3, 1->0 (EVEN boson, dim= 2): (1,2)_{-3}
+    deg=0, 1->1 (EVEN boson, dim=12): (1,1)_{0}, (1,3)_{0}, (8,1)_{0}
+    deg=3, 1->2 (EVEN boson, dim=18): (1,2)_{3}, (8,2)_{3}
+    deg=0, 1->3 (EVEN boson, dim=10): (1,2)_{-9}, (8,1)_{6}
+    deg=3, 1->4 (EVEN boson, dim= 3): (1,3)_{-6}
+  => TOTAL letter-changes on Pa-3: EVEN (bosons) = 45 (12 gauge + 33 scalars), ODD (matter) = 0, colored-triality!=0 = 0
+
+==============================================================================
+TEST 5 (Q6): Independent Audit of B2095 Sec 1a (two_points) & Non-SU(N) Turns
+==============================================================================
+  N=5 4-term generating identity error: 0.00e+00 (< 1e-12 VERIFIED)
+  N=7 4-term generating identity error: 4.44e-15 (< 1e-12 VERIFIED)
+
+  [A] All (N, both, a, b) with P1, P2 in SU(N) (|A|, |B| even) leaving EXACTLY 1 dimension:
+    N=5, (both=0, a=0, b=0) [|A|=0, |B|=0, |A^B|=0]: unique D=4 (states=16)  [same at both pts (a=b=0)]
+    N=5, (both=2, a=0, b=0) [|A|=2, |B|=2, |A^B|=0]: unique D=4 (states=16)  [same at both pts (a=b=0)]
+    N=5, (both=3, a=1, b=1) [|A|=4, |B|=4, |A^B|=2]: unique D=2 (states=8)  [DIFFERENT at the two pts!]
+    N=7, (both=0, a=0, b=2) [|A|=0, |B|=2, |A^B|=2]: unique D=4 (states=32)  [DIFFERENT at the two pts!]
+    N=7, (both=1, a=1, b=1) [|A|=2, |B|=2, |A^B|=2]: unique D=4 (states=32)  [DIFFERENT at the two pts!]
+    N=7, (both=1, a=3, b=3) [|A|=4, |B|=4, |A^B|=6]: unique D=2 (states=32)  [DIFFERENT at the two pts!]
+    N=7, (both=2, a=0, b=2) [|A|=2, |B|=4, |A^B|=2]: unique D=4 (states=32)  [DIFFERENT at the two pts!]
+    N=7, (both=2, a=2, b=2) [|A|=4, |B|=4, |A^B|=4]: unique D=2 (states=32)  [DIFFERENT at the two pts!]
+    N=7, (both=3, a=1, b=3) [|A|=4, |B|=6, |A^B|=4]: unique D=2 (states=32)  [DIFFERENT at the two pts!]
+  => Exact match with B2095 Sec 1a table: N=7 leaves unique D=4 in 3 cases (including both pts nontrivial)! VERIFIED
+
+  [B] Single-point (A = B) scan for ALL N = 3..9 and ALL m = 0..N (including non-SU(N) odd m):
+    N=4, m=1: unique D=2  [NON-SU(N) [m odd, measure stands!]]
+    N=4, m=3: unique D=2  [NON-SU(N) [m odd, measure stands!]]
+    N=5, m=0: unique D=4  [SU(N) [m even]]
+    N=5, m=2: unique D=4  [SU(N) [m even]]
+  => Non-SU(N) unique cases: (N=4, m=1, D=2) and (N=4, m=3, D=2): VERIFIED
+
+ALL M160 AUDIT TESTS PASSED (0 of 19).
