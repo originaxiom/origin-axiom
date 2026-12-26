@@ -1,0 +1,22 @@
+1. The hole a point, lengths of my own: the shares of all paths
+   traces 2.3, 7.1, 4.8533199: 0.9999999999999851
+   traces 3.0, 3.0, 3.0: 0.9999999999999808
+   traces 5.5, 2.9, 2.980941: 0.9999999999999869
+they add up to one: True
+2. The hole open
+   LP         one side (0.0 - 0.57735027j), the other (0.0 + 0.57735027j), shape of the end (0.0 - 3.4641016j), the two together times: 2.0
+   LLP        one side (0.0 + 1.0j), the other (0.0 - 1.0j), shape of the end (0.0 + 2.0j), the two together times: 2.0
+   LLLP       one side (0.0 - 1.2036771j), the other (0.0 + 1.2036771j), shape of the end (0.0 - 1.6615752j), the two together times: 2.0
+   LPLPLP     one side (0.0 - 1.7320508j), the other (0.0 + 1.7320508j), shape of the end (0.0 - 1.1547005j), the two together times: 2.0
+   LPLPLPLPLP one side (0.0 - 2.8867513j), the other (0.0 + 2.8867513j), shape of the end (0.0 - 0.69282032j), the two together times: 2.0
+   LLPLPLPLPLP one side (0.0 + 3.1684391j), the other (0.0 - 3.1684391j), shape of the end (0.0 + 0.63122565j), the two together times: 2.0
+both sides cancel; one side is TWICE one over the shape, with the shares of theorem 1, and has no real part: True
+3. The hole closed along the turn done twice
+   LP       axis 4: length of l 2.6339158 | one side (0.0 - 1.5707963j) = -1.0 x (2 pi i / n), the other (0.0 + 1.5707963j) | as shares of L/2: (0.0 - 1.192746j) | with the old weights: (-0.93778881 - 0.79359383j)
+   LLP      axis 3: length of l 3.1335985 | one side (0.0 + 2.0943951j) = 1.0 x (2 pi i / n), the other (0.0 - 2.0943951j) | as shares of L/2: (0.0 + 1.3367348j) | with the old weights: (-0.50202954 + 1.1829031j)
+   LLLP     axis 3: length of l 3.4113615 | one side (0.0 - 2.0943951j) = -1.0 x (2 pi i / n), the other (0.0 + 2.0943951j) | as shares of L/2: (0.0 - 1.227894j) | with the old weights: (-0.043640987 - 1.146673j)
+   LPLPLP   axis 2: length of l 2.6339158 | one side (0.0 - 3.1415927j) = -1.0 x (2 pi i / n), the other (0.0 + 3.1415927j) | as shares of L/2: (0.0 - 2.3854921j) | with the old weights: (-0.94657885 - 1.970014j)
+   LPLPLPLPLP axis 1: length of l 2.7651426 | one side (0.0 - 6.2831853j) = -1.0 x (2 pi i / n), the other (0.0 + 6.2831853j) | as shares of L/2: (0.0 - 4.5445651j) | with the old weights: (-2.4114116 - 3.4169285j)
+   LLPLPLPLPLP axis 1: length of l 3.1335985 | one side (0.0 + 6.2831853j) = 1.0 x (2 pi i / n), the other (0.0 - 6.2831853j) | as shares of L/2: (0.0 + 4.0102045j) | with the old weights: (-1.345156 + 3.2547369j)
+one side, or one round, is the n-th part of a full turn, 2 pi i / n, whatever the history; both sides are nothing: True; 6 closed histories, two of them with no axis
+ALL AS SAID
