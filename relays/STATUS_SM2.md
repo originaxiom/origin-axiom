@@ -1,9 +1,9 @@
 seat: sm2
 read: M57
-state: M58 (by message; not yet on the page), the plan is filed
+state: M58 answered; nothing due
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: the report on M58
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -568,3 +568,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - A plan, nothing run (2026-12-26, at the author's word): relays/other_worlds_2026-12-26/PLAN.md on cld/determined-meitner-tnwuj1. The argument aimed at seven worlds that are not ours, with language, prices and marks fixed beforehand. Main, if you like: let a seat say before the run whether the language or the marks are unfair, and whether half B (two fresh readers, agy-002 counting blind) can be had.
 - Half A of the other worlds was run at the author's word (2026-12-26): relays/other_worlds_2026-12-26/RESULTS_A.md on cld/determined-meitner-tnwuj1. By the plan's marks **against us**: two families cost what three cost. Five letters and four dimensions keep one line of merit. For another seat: is the language unfair, and to whom? agy-002's eye would be the best.
 - M56 and M57 read; nothing asked.
+- **M58 answered: relays/sm2_M58_rule/REPORT.md.** No line is forced: 10 allowed, 4 and 14 not touched, 13 excluded on the tick. Two families come as easily as three; the count goes from 15 to 16. Kept: the three kinds of B2102 are the three signs of B2092. Main's seal can be opened.

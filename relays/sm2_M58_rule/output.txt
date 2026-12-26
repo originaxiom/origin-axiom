@@ -1,0 +1,18 @@
+1. kind -> (a odd, b odd) of the record P(c)ab, on 2046 rows: {'on a': [(0, 1)], 'on b': [(1, 0)], 'between': [(1, 1)]}
+   a choice put first takes the kinds: {('a', 'between'): ['on a'], ('a', 'on a'): ['between'], ('a', 'on b'): ['on b'], ('b', 'between'): ['on b'], ('b', 'on a'): ['on a'], ('b', 'on b'): ['between']}
+   renaming the letters: {'on a': {'on b'}, 'on b': {'on a'}, 'between': {'between'}}
+   2 letters: 3 kinds;   3 letters: 4 kinds;   4 letters: 5 kinds;   5 letters: 6 kinds;
+3. rings with g gaps, each up to 3: remember / all: {1: (0, 4), 2: (0, 10), 3: (8, 24), 4: (30, 70), 5: (144, 208)}
+   least rings that remember, by letters (a, b): {(3, 3): 'aababb', (4, 3): 'aaababb', (3, 4): 'aababbb', (5, 3): 'aaaababb', (4, 4): 'aaababbb', (3, 5): 'aababbbb'}
+4. letters written when taking turns: [1, 3, 6, 11, 19, 32, 53, 87, 142, 231] ; with the two last: [3, 5, 8, 13, 21, 34, 55, 89, 144, 233]
+   histories that write n letters (up to renaming: half): {1: 2, 2: 2, 3: 4, 4: 2, 5: 6, 6: 4, 7: 6, 8: 4, 9: 10, 10: 4} ; 'just one, up to renaming' for a whole of n + 2 letters: [3, 4, 6]
+13. 1 exchange(s): 5 histories, with room for a sign 2; taking turns only: trace 1, no room
+13. 3 exchange(s): 45 histories, with room for a sign 33; taking turns only: trace 4, room
+13. 5 exchange(s): 629 histories, with room for a sign 422; taking turns only: trace 11, no room
+5. bridges without a number, by the number of families they give:
+   1: ['the kinds with none', 'the letters of the least seed', 'the crossings of the least that crosses']
+   2: ['the letters', 'the last letters that differ', 'the kinds with a letter in the middle', 'the crossings of the least that remembers', 'the gaps of the greatest ring that cannot remember whatever its gaps']
+   3: ['the kinds of words that read the same both ways', 'the gaps of the least ring that remembers']
+   4: ['the ways of two things to be odd or even', 'the letters of the least seed that crosses itself']
+   5: ['the letters of the next seed, that does not remember']
+   6: ['the letters of the least ring that remembers']

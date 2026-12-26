@@ -1,0 +1,1 @@
+closed odd histories of up to 15 letters: {'no such field (the kinds go round in a ring of three)': 38, '1 family': 81, '3 families': 19} ; first of each: {'no such field (the kinds go round in a ring of three)': (1,), '1 family': (2,), '3 families': (1, 1, 1)}
