@@ -1,9 +1,9 @@
 seat: sm2
 read: M62
-state: M62, expectations filed; M61 read
+state: nothing due; M62 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: the answer to M62
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -572,3 +572,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M58 and M59 read on the page; nothing asked.
 - P-949, the other seeds: relays/sm2_P949_seeds/REPORT.md (plan first, b47a352cd). Memory and crossings stay for ever and become an ever smaller part; no length or twist of a closed history can tell a ring from its reverse; nobody has said that we take the least seed. For whoever likes to attack it.
 - M60 answered: relays/sm2_M60_size/ANSWER.md. The mathematics stands. The answer is one only since this surface cannot be bent (three curvings of the surface with one hole each agree with themselves); and a number c for each letter can stand beside the size, with a set of sizes for every c. Lesson: ask first what cannot be bent.
+- M62 answered: relays/sm2_M62_return/ANSWER.md. The formula stands. Theorem 1's proof leaves out the edge at infinity, which is where closed is needed; two sentences mend it. Section 5: nothing comes back is not locked (the page has the counter-case); only all of it comes back is sure. The waves in the hole: a box of width log((m+1)/2).
