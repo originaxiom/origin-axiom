@@ -1,0 +1,15 @@
+{
+  "countercheck_haar_diffs": {
+    "front1_haar_det_U3": 8.429036640814066e-16,
+    "front1_haar_sv_U3": 1.1102230246251565e-15,
+    "front2_cheb_T1_U32": 4.892171164867352e-15,
+    "front2_cheb_T2_U64": 1.114724181185034e-15,
+    "front2_cheb_Tsgn_U32": 1.0868541678668497e-13,
+    "front3_E3_6_Cartan_U18": 7.105427357601002e-15,
+    "front3_E3_8_Cartan_U18": 5.773159728050814e-15
+  },
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "score": "0 of 19",
+  "suite": "M71 Disjoint Countercheck (Fronts 1, 2, 3)"
+}

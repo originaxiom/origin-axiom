@@ -1,0 +1,517 @@
+{
+  "front": "Front 1 (M71 / B2102 / P-949 \u2014 Minimal Chiral Seed aababb vs aabbab and Dimension-3 {L, P}-Covariance)",
+  "part_1a_ring_and_seed_census": {
+    "by_length": [
+      {
+        "chiral_pairs": 0,
+        "chiral_seed_pairs": 0,
+        "length": 1,
+        "palindromic_rings": 2,
+        "primitive_rings": 2,
+        "seeds_total": 2
+      },
+      {
+        "chiral_pairs": 0,
+        "chiral_seed_pairs": 0,
+        "length": 2,
+        "palindromic_rings": 1,
+        "primitive_rings": 1,
+        "seeds_total": 0
+      },
+      {
+        "chiral_pairs": 0,
+        "chiral_seed_pairs": 0,
+        "length": 3,
+        "palindromic_rings": 2,
+        "primitive_rings": 2,
+        "seeds_total": 0
+      },
+      {
+        "chiral_pairs": 0,
+        "chiral_seed_pairs": 0,
+        "length": 4,
+        "palindromic_rings": 3,
+        "primitive_rings": 3,
+        "seeds_total": 1
+      },
+      {
+        "chiral_pairs": 0,
+        "chiral_seed_pairs": 0,
+        "length": 5,
+        "palindromic_rings": 6,
+        "primitive_rings": 6,
+        "seeds_total": 2
+      },
+      {
+        "chiral_pairs": 1,
+        "chiral_seed_pairs": 1,
+        "length": 6,
+        "palindromic_rings": 7,
+        "primitive_rings": 9,
+        "seeds_total": 5
+      },
+      {
+        "chiral_pairs": 2,
+        "chiral_seed_pairs": 2,
+        "length": 7,
+        "palindromic_rings": 14,
+        "primitive_rings": 18,
+        "seeds_total": 10
+      },
+      {
+        "chiral_pairs": 6,
+        "chiral_seed_pairs": 6,
+        "length": 8,
+        "palindromic_rings": 18,
+        "primitive_rings": 30,
+        "seeds_total": 20
+      },
+      {
+        "chiral_pairs": 14,
+        "chiral_seed_pairs": 12,
+        "length": 9,
+        "palindromic_rings": 28,
+        "primitive_rings": 56,
+        "seeds_total": 40
+      },
+      {
+        "chiral_pairs": 30,
+        "chiral_seed_pairs": 28,
+        "length": 10,
+        "palindromic_rings": 39,
+        "primitive_rings": 99,
+        "seeds_total": 77
+      },
+      {
+        "chiral_pairs": 62,
+        "chiral_seed_pairs": 56,
+        "length": 11,
+        "palindromic_rings": 62,
+        "primitive_rings": 186,
+        "seeds_total": 150
+      },
+      {
+        "chiral_pairs": 127,
+        "chiral_seed_pairs": 117,
+        "length": 12,
+        "palindromic_rings": 81,
+        "primitive_rings": 335,
+        "seeds_total": 285
+      }
+    ],
+    "max_length": 12,
+    "minimal_chiral_homology_mod2": [
+      1,
+      1
+    ],
+    "minimal_chiral_length": 6,
+    "minimal_chiral_pair": [
+      "aababb",
+      "aabbab"
+    ],
+    "total_chiral_pairs": 242,
+    "total_chiral_seed_pairs": 222,
+    "total_palindromic_rings": 263,
+    "total_primitive_rings": 747,
+    "total_seeds": 592
+  },
+  "part_1b_symbolic_and_dimension_thresholds": {
+    "all_words_len_le_5_identically_palindromic_in_GL3_GL4": 1,
+    "matrix_group_thresholds": {
+      "GL_C": {
+        "dims_tested": [
+          {
+            "dim": 1,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 2,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 3,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 4,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 5,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          }
+        ],
+        "first_visible_dim": 3
+      },
+      "Herm_C": {
+        "dims_tested": [
+          {
+            "dim": 1,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 2,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 3,
+            "pure_imaginary_w6": 1,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 4,
+            "pure_imaginary_w6": 1,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 5,
+            "pure_imaginary_w6": 1,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          }
+        ],
+        "first_visible_dim": 3
+      },
+      "SL_R": {
+        "dims_tested": [
+          {
+            "dim": 1,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 2,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 3,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 4,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 5,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          }
+        ],
+        "first_visible_dim": 3
+      },
+      "SO_R": {
+        "dims_tested": [
+          {
+            "dim": 2,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 3,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 4,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 5,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 6,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          }
+        ],
+        "first_visible_dim": 5
+      },
+      "SU_n": {
+        "dims_tested": [
+          {
+            "dim": 1,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 2,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 3,
+            "pure_imaginary_w6": 1,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 4,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 5,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          }
+        ],
+        "first_visible_dim": 3
+      },
+      "Sp_C": {
+        "dims_tested": [
+          {
+            "dim": 2,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 0,
+            "visible_w6": 0
+          },
+          {
+            "dim": 4,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          },
+          {
+            "dim": 6,
+            "pure_imaginary_w6": 0,
+            "visible_len6_to_8": 1,
+            "visible_w6": 1
+          }
+        ],
+        "first_visible_dim": 4
+      }
+    },
+    "n_chiral_pairs_len6_to_8_tested": 9,
+    "symbolic_M3_delta_aaababb_eq_trA_delta_w6": 1,
+    "symbolic_M3_delta_aababbb_eq_trB_delta_w6": 1,
+    "symbolic_M3_delta_w6_eq_minus_det_comm": 1,
+    "symbolic_M3_tr_comm_cube_eq_3_det_comm": 1
+  },
+  "part_1c_lp_covariance_and_17_runs": {
+    "covariance_by_group": {
+      "SL_C": {
+        "by_dim": [
+          {
+            "L_preserves_delta": 0,
+            "P_flips_delta": 0,
+            "dim": 2,
+            "pure_imaginary": 0,
+            "visible": 0
+          },
+          {
+            "L_preserves_delta": 1,
+            "P_flips_delta": 1,
+            "dim": 3,
+            "pure_imaginary": 0,
+            "visible": 1
+          },
+          {
+            "L_preserves_delta": 0,
+            "P_flips_delta": 1,
+            "dim": 4,
+            "pure_imaginary": 0,
+            "visible": 1
+          },
+          {
+            "L_preserves_delta": 0,
+            "P_flips_delta": 1,
+            "dim": 5,
+            "pure_imaginary": 0,
+            "visible": 1
+          }
+        ],
+        "covariant_dims": [
+          3
+        ],
+        "pure_imaginary_dims": []
+      },
+      "SU_n": {
+        "by_dim": [
+          {
+            "L_preserves_delta": 0,
+            "P_flips_delta": 0,
+            "dim": 2,
+            "pure_imaginary": 0,
+            "visible": 0
+          },
+          {
+            "L_preserves_delta": 1,
+            "P_flips_delta": 1,
+            "dim": 3,
+            "pure_imaginary": 1,
+            "visible": 1
+          },
+          {
+            "L_preserves_delta": 0,
+            "P_flips_delta": 1,
+            "dim": 4,
+            "pure_imaginary": 0,
+            "visible": 1
+          },
+          {
+            "L_preserves_delta": 0,
+            "P_flips_delta": 1,
+            "dim": 5,
+            "pure_imaginary": 0,
+            "visible": 1
+          }
+        ],
+        "covariant_dims": [
+          3
+        ],
+        "pure_imaginary_dims": [
+          3
+        ]
+      }
+    },
+    "su3_17_odd_runs_flip_after_1_round": 17,
+    "su3_17_odd_runs_restore_after_2_rounds": 17,
+    "su3_17_odd_runs_total": 17,
+    "su3_17_run_records": [
+      {
+        "H_word": "F",
+        "odd_round_flips_sign": 1,
+        "size": 1,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LF",
+        "odd_round_flips_sign": 1,
+        "size": 2,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLF",
+        "odd_round_flips_sign": 1,
+        "size": 3,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "FFF",
+        "odd_round_flips_sign": 1,
+        "size": 3,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLLF",
+        "odd_round_flips_sign": 1,
+        "size": 4,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LFFF",
+        "odd_round_flips_sign": 1,
+        "size": 4,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLLLF",
+        "odd_round_flips_sign": 1,
+        "size": 5,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLFFF",
+        "odd_round_flips_sign": 1,
+        "size": 5,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LFLFF",
+        "odd_round_flips_sign": 1,
+        "size": 5,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "FFFFF",
+        "odd_round_flips_sign": 1,
+        "size": 5,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLLLLF",
+        "odd_round_flips_sign": 1,
+        "size": 6,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLLFFF",
+        "odd_round_flips_sign": 1,
+        "size": 6,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLFLFF",
+        "odd_round_flips_sign": 1,
+        "size": 6,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LFLFLF",
+        "odd_round_flips_sign": 1,
+        "size": 6,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LFFFFF",
+        "odd_round_flips_sign": 1,
+        "size": 6,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLLLFFF",
+        "odd_round_flips_sign": 1,
+        "size": 7,
+        "two_rounds_restore": 1
+      },
+      {
+        "H_word": "LLFLLFLLF",
+        "odd_round_flips_sign": 1,
+        "size": 9,
+        "two_rounds_restore": 1
+      }
+    ]
+  },
+  "part_1d_haar_diffs": {
+    "SU3_det_comm_U3": 4.450945398565099e-16,
+    "SU3_sv_delta_w6_op_U3": 8.881784197001252e-16,
+    "SU3_tr_delta_w6_U3": 5.551115123125783e-16
+  },
+  "score": "0 of 19"
+}

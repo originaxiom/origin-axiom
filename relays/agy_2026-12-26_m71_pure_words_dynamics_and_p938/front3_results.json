@@ -1,0 +1,140 @@
+{
+  "front": "Front 3 (M71 / P-938 \u2014 Exact Rational Audit of All 5 Kac-Shchepochkina Exceptional Superalgebras)",
+  "part_3a_all_5_exceptions": [
+    {
+      "dim_g0_even": 16,
+      "even_coord_dim": 1,
+      "exact_Q_super_jacobi_violations": 0,
+      "has_commuting_sl3_disjoint_from_even_trans": 0,
+      "kernel_dim_g0_even_on_even_trans": 15,
+      "local_grade_dims": {
+        "-1": 6,
+        "-2": 1,
+        "0": 16
+      },
+      "name": "E(1,6)",
+      "odd_coord_dim": 6,
+      "rank_g0_even_on_even_trans": 1
+    },
+    {
+      "dim_g0_even": 12,
+      "even_coord_dim": 3,
+      "exact_Q_cartan_prolong_dim_g1": 18,
+      "exact_Q_super_jacobi_violations": 0,
+      "g1_H_sl2_weight_mults": {
+        "-1": 9,
+        "1": 9
+      },
+      "g1_H_sl2_zero_weight_count": 0,
+      "g1_dominant_weights_sl3_sl2": [
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          2
+        ]
+      ],
+      "has_commuting_sl3_disjoint_from_even_trans": 0,
+      "kernel_dim_g0_even_on_even_trans": 3,
+      "local_grade_dims": {
+        "-1": 6,
+        "-2": 3,
+        "0": 12
+      },
+      "name": "E(3,6)",
+      "odd_coord_dim": 6,
+      "rank_g0_even_on_even_trans": 9
+    },
+    {
+      "dim_g0_even": 12,
+      "even_coord_dim": 3,
+      "exact_Q_cartan_prolong_dim_g1": 18,
+      "exact_Q_super_jacobi_violations": 0,
+      "g1_H_sl2_weight_mults": {
+        "-1": 9,
+        "1": 9
+      },
+      "g1_H_sl2_zero_weight_count": 0,
+      "g1_dominant_weights_sl3_sl2": [
+        [
+          [
+            0,
+            2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          2
+        ]
+      ],
+      "has_commuting_sl3_disjoint_from_even_trans": 0,
+      "kernel_dim_g0_even_on_even_trans": 3,
+      "local_grade_dims": {
+        "-1": 6,
+        "-2": 3,
+        "-3": 2,
+        "0": 12
+      },
+      "name": "E(3,8)",
+      "odd_coord_dim": 8,
+      "rank_g0_even_on_even_trans": 9
+    },
+    {
+      "dim_g0_even": 16,
+      "even_coord_dim": 4,
+      "exact_Q_super_jacobi_violations": 0,
+      "has_commuting_sl3_disjoint_from_even_trans": 0,
+      "kernel_dim_g0_even_on_even_trans": 0,
+      "local_grade_dims": {
+        "-1": 4,
+        "0": 20
+      },
+      "name": "E(4,4)",
+      "odd_coord_dim": 4,
+      "rank_g0_even_on_even_trans": 16
+    },
+    {
+      "dim_g0_even": 24,
+      "even_coord_dim": 5,
+      "exact_Q_cartan_prolong_dim_g1": 40,
+      "exact_Q_super_jacobi_violations": 0,
+      "has_commuting_sl3_disjoint_from_even_trans": 0,
+      "kernel_dim_g0_even_on_even_trans": 0,
+      "local_grade_dims": {
+        "-1": 10,
+        "-2": 5,
+        "0": 24
+      },
+      "name": "E(5,10)",
+      "odd_coord_dim": 10,
+      "rank_g0_even_on_even_trans": 24
+    }
+  ],
+  "part_3b_obstruction_summary": {
+    "b2085_exterior_d_obstructed_in_all_grades_of_e36_e38": 1,
+    "e36_e38_odd_grades_sl2_half_integer_lock": 1,
+    "n_exceptions_audited": 5,
+    "n_exceptions_with_commuting_sl3_disjoint_from_even_trans": 0
+  },
+  "part_3d_haar_diffs": {
+    "E3_6_g1_Cartan_U18": 9.769962616701378e-15,
+    "E3_8_g1_Cartan_U18": 1.1546319456101628e-14
+  },
+  "score": "0 of 19"
+}
