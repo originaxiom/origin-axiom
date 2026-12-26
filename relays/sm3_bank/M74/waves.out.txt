@@ -1,0 +1,26 @@
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFFFFFFL   ab  7e-05|3e-01  6e-04|3e-01  5e-04|3e-01   volume 5.7025 of 5.7025; step-step-bending 0.2068, table's own numbers 0.2319 0.0847; (s - n) n / d = 1.0000, off by 0.00 degrees
+FFFFFL     b   2e-06|6e-01  4e-05|3e-01  4e-05|5e-01   volume 3.0449 of 3.0448; step-step-bending 0.2629, table's own numbers 0.5125 0.2241; (s - n) n / d = 1.0000, off by 0.00 degrees
+FFFFFLLL   b   6e-06|4e-01  7e-05|4e-01  5e-05|4e-01   volume 3.4284 of 3.4286; step-step-bending 0.1291, table's own numbers 0.5154 0.2392; (s - n) n / d = 1.0000, off by 0.00 degrees
+FFFFLFL    a   1e-05|4e-01  1e-04|3e-01  1e-04|4e-01   volume 4.1305 of 4.1305; step-step-bending 0.3328, table's own numbers 0.3762 0.0999; (s - n) n / d = 1.0258, off by 2.63 degrees
+FFFFLFL    ab  1e-05|4e-01  1e-04|4e-01  1e-04|4e-01   volume 4.1305 of 4.1305; step-step-bending 0.2904, table's own numbers 0.2801 0.1659; (s - n) n / d = 1.0000, off by 0.00 degrees
+FFFFLFL    b   1e-05|4e-01  1e-04|3e-01  1e-04|4e-01   volume 4.1305 of 4.1305; step-step-bending 0.3328, table's own numbers 0.3762 0.0999; (s - n) n / d = 1.0258, off by 2.63 degrees
+FFFFLFLLL  a   8e-06|2e-01  1e-04|3e-01  1e-04|3e-01   volume 4.7328 of 4.7324; step-step-bending 0.4101, table's own numbers 0.3093 0.0239; (s - n) n / d = 1.0741, off by 1.21 degrees
+FFFFLFLLL  ab  7e-06|4e-01  9e-05|4e-01  1e-04|3e-01   volume 4.7328 of 4.7324; step-step-bending 0.2421, table's own numbers 0.3068 0.1454; (s - n) n / d = 1.0091, off by 3.36 degrees
+FFFFLFLLL  b   8e-06|4e-01  1e-04|3e-01  1e-04|3e-01   volume 4.7328 of 4.7324; step-step-bending 0.2440, table's own numbers 0.3604 0.1284; (s - n) n / d = 1.7916, off by 23.28 degrees
+FFFFLLFL   b   9e-06|4e-01  1e-04|3e-01  1e-04|4e-01   volume 4.5407 of 4.5404; step-step-bending 0.3810, table's own numbers 0.3347 0.0447; (s - n) n / d = 1.0495, off by 1.73 degrees
+FFFLFLFL   a   3e-05|3e-01  3e-04|3e-01  3e-04|4e-01   volume 5.2274 of 5.2273; step-step-bending 0.2554, table's own numbers 0.2394 0.1223; (s - n) n / d = 1.0000, off by 0.00 degrees
+FFFLFLFLL  a   2e-05|2e-01  2e-04|3e-01  3e-04|4e-01   volume 5.6681 of 5.6679; step-step-bending 0.2922, table's own numbers 0.2113 0.0764; (s - n) n / d = 1.0223, off by 3.56 degrees
+FFFLFLFLL  ab  3e-05|3e-01  3e-04|3e-02  3e-04|4e-01   volume 5.6681 of 5.6679; step-step-bending 0.2886, table's own numbers 0.1500 0.1005; (s - n) n / d = 1.0013, off by 2.50 degrees
+FFFLFLFLL  b   2e-05|3e-01  2e-04|3e-02  3e-04|4e-01   volume 5.6681 of 5.6679; step-step-bending 0.1736, table's own numbers 0.2253 0.1192; (s - n) n / d = 1.3978, off by 33.93 degrees
+FFFLLFFL   b   4e-06|4e-01  5e-05|2e-01  5e-05|4e-01   volume 3.9814 of 3.9813; step-step-bending 0.2982, table's own numbers 0.3420 0.1264; (s - n) n / d = 1.9703, off by 28.76 degrees
+FFLFFLFL   ab  1e-05|4e-01  9e-05|4e-01  1e-04|4e-01   volume 4.6871 of 4.6872; step-step-bending 0.3751, table's own numbers 0.1472 0.0920; (s - n) n / d = 1.0000, off by 0.00 degrees
+FFLFLFFLL  a   3e-05|3e-01  3e-04|3e-01  3e-04|3e-01   volume 4.9336 of 4.9336; step-step-bending 0.4064, table's own numbers 0.0896 0.0623; (s - n) n / d = 1.0000, off by 0.01 degrees
+FFLFLFFLL  ab  3e-05|3e-01  3e-04|2e-01  3e-04|3e-01   volume 4.9336 of 4.9336; step-step-bending 0.3321, table's own numbers 0.2973 0.0702; (s - n) n / d = 2.0709, off by 15.60 degrees
+FFLFLFFLL  b   3e-05|3e-01  3e-04|2e-01  3e-04|3e-01   volume 4.9336 of 4.9336; step-step-bending 0.3321, table's own numbers 0.2973 0.0702; (s - n) n / d = 2.0710, off by 15.60 degrees
+FLFLFL     ab  2e-06|6e-01  2e-05|5e-01  2e-05|6e-01   volume 2.6669 of 2.6667; step-step-bending 0.0000, table's own numbers 0.4545 0.4545; (s - n) n / d = 1.0000, off by 0.00 degrees
+FLFLFLLL   ab  2e-06|5e-01  8e-05|4e-01  7e-05|4e-01   volume 3.3549 of 3.3549; step-step-bending 0.0427, table's own numbers 0.5095 0.2795; (s - n) n / d = 1.0000, off by 0.00 degrees
+FLFLLFLL   b   1e-05|5e-01  1e-04|2e-01  8e-05|4e-01   volume 3.7589 of 3.7588; step-step-bending 0.3953, table's own numbers 0.1463 0.1103; (s - n) n / d = 1.0000, off by 0.00 degrees
+FLLFLLFLL  a   1e-05|5e-01  9e-05|2e-01  8e-05|4e-01   volume 4.5517 of 4.5518; step-step-bending 0.3944, table's own numbers 0.1000 0.0858; (s - n) n / d = 1.0000, off by 0.00 degrees
+FLLFLLFLL  ab  9e-06|5e-01  7e-05|2e-01  8e-05|4e-01   volume 4.5517 of 4.5518; step-step-bending 0.3944, table's own numbers 0.0999 0.0858; (s - n) n / d = 1.0000, off by 0.00 degrees
+FLLFLLFLL  b   8e-06|5e-01  9e-05|2e-01  8e-05|4e-01   volume 4.5517 of 4.5518; step-step-bending 0.3944, table's own numbers 0.1000 0.0858; (s - n) n / d = 1.0000, off by 0.01 degrees

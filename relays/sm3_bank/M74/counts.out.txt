@@ -1,0 +1,64 @@
+run; bendings of the one hand and of the other, without a sign and with each kept sign; closed steps with it
+FFFFF      none 2 + 0
+            its own reverse, by [[0, -1], [1, 0]]; once: none bendings +1.0000 -1.0000
+FFFFFL     none 2 + 0; b 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 0], [2, 1]]; once: none bendings +1.0000 -1.0000; b bendings +1.0000 -1.0000, step +1.000
+FLFLFL     none 2 + 0; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[0, -1], [1, 0]]; once: none bendings +1.0000 -1.0000; ab bendings +1.0000 -1.0000, step -1.000
+FFFFFFF    none 2 + 0
+            its own reverse, by [[0, -1], [1, 0]]; once: none bendings +1.0000 -1.0000
+FFFFFLL    none 2 + 0
+            its own reverse, by [[-1, 0], [3, 1]]; once: none bendings +1.0000 -1.0000
+FFFFLFL    none 2 + 0; b 2 + 0, steps 0 + 1; a 2 + 0, steps 0 + 1; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[-2, 3], [-1, 2]]; once: none bendings +1.0000 -1.0000; b changed over; a changed over; ab bendings +1.0000 -1.0000, step -1.000
+FFFLFFL    none 2 + 0
+            its own reverse, by [[-1, 2], [-1, 1]]; once: none bendings +1.0000 -1.0000
+FLFLFLL    none 2 + 0
+            its own reverse, by [[-1, 0], [3, 1]]; once: none bendings +1.0000 -1.0000
+FFFFFFFL   none 2 + 0; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 0], [2, 1]]; once: none bendings +1.0000 -1.0000; ab bendings +1.0000 -1.0000, step -1.000
+FFFFFLLL   none 2 + 0; b 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 0], [4, 1]]; once: none bendings +1.0000 -1.0000; b bendings +1.0000 -1.0000, step +1.000
+FFFFLLFL   none 2 + 0; b 2 + 0, steps 0 + 1
+FFFLFFLL   none 2 + 0; ab 2 + 0, steps 0 + 1
+FFFLFLFL   none 2 + 0; a 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 2], [-1, 1]]; once: none bendings +1.0000 -1.0000; a bendings +1.0000 -1.0000, step +1.000
+FFFLLFFL   none 2 + 0; b 2 + 0, steps 0 + 1
+FFLFFLFL   none 2 + 0; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[-2, -1], [5, 2]]; once: none bendings +1.0000 -1.0000; ab bendings +1.0000 -1.0000, step -1.000
+FLFLFLLL   none 2 + 0; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 0], [4, 1]]; once: none bendings +1.0000 -1.0000; ab bendings +1.0000 -1.0000, step -1.000
+FLFLLFLL   none 2 + 0; b 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 2], [0, 1]]; once: none bendings +1.0000 -1.0000; b bendings +1.0000 -1.0000, step +1.000
+FFFFFFFFF  none 2 + 0; b 2 + 0, steps 0 + 1; a 2 + 0, steps 0 + 1; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[0, -1], [1, 0]]; once: none bendings +1.0000 -1.0000; b changed over; a changed over; ab bendings +1.0000 -1.0000, step -1.000
+FFFFFFFLL  none 2 + 0
+            its own reverse, by [[-1, 0], [3, 1]]; once: none bendings +1.0000 -1.0000
+FFFFFFLFL  none 2 + 0
+            its own reverse, by [[-2, -1], [5, 2]]; once: none bendings +1.0000 -1.0000
+FFFFFLLLL  none 2 + 0
+            its own reverse, by [[-1, 0], [5, 1]]; once: none bendings +1.0000 -1.0000
+FFFFLFLLL  none 2 + 0; b 2 + 0, steps 0 + 1; a 2 + 0, steps 0 + 1; ab 2 + 0, steps 0 + 1
+FFFFLLFLL  none 2 + 0
+            its own reverse, by [[-2, 3], [-1, 2]]; once: none bendings +1.0000 -1.0000
+FFFFLLLFL  none 2 + 0; b 2 + 0, steps 0 + 1; a 2 + 0, steps 0 + 1; ab 2 + 0, steps 0 + 1
+FFFLFFLLL  none 2 + 0
+FFFLFLFLL  none 2 + 0; b 2 + 0, steps 0 + 1; a 2 + 0, steps 0 + 1; ab 2 + 0, steps 0 + 1
+FFFLFLLFL  none 2 + 0
+            its own reverse, by [[-1, 2], [-1, 1]]; once: none bendings +1.0000 -1.0000
+FFLFFLFLL  none 2 + 0
+FFLFFLLFL  none 2 + 0
+FFLFLFFLL  none 2 + 0; b 2 + 0, steps 0 + 1; a 2 + 0, steps 0 + 1; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 0], [3, 1]]; once: none bendings +1.0000 -1.0000; b changed over; a bendings +1.0000 -1.0000, step -1.000; ab changed over
+FLFLFLLLL  none 2 + 0
+            its own reverse, by [[-1, 0], [5, 1]]; once: none bendings +1.0000 -1.0000
+FLFLLFLLL  none 2 + 0
+FLFLLLFLL  none 2 + 0
+FLLFLLFLL  none 2 + 0; b 2 + 0, steps 0 + 1; a 2 + 0, steps 0 + 1; ab 2 + 0, steps 0 + 1
+            its own reverse, by [[0, -1], [1, 0]]; once: none bendings +1.0000 -1.0000; b changed over; a changed over; ab bendings +1.0000 -1.0000, step -1.000
+LFLFLFLFLF none 2 + 0; b 2 + 0, steps 0 + 1
+            its own reverse, by [[-1, 0], [0, 1]]; once: none bendings +1.0000 -1.0000; b bendings +1.0000 -1.0000, step +1.000
+everywhere two more of the one hand than of the other, and the reversal's trace on the bendings is nought: True
+the reversal done twice is 1 on every bending and every step with a kept sign: True; 24 histories that are their own reverse
+more than two bendings, or not one step: on none of the 35
+ALL: True
