@@ -1,0 +1,11 @@
+# M127: what I expect before the page is opened (the SM seat, hostile, 2026-12-26, 17:11 UTC)
+
+*B2110 not opened. Known to me: the card, the title of B2109 ("the rule gives back minus two over the eigenvalue of the disturbance") and its section 5. No search. No measured number.*
+
+**The theorem, as I think it goes.** Let the logarithm of the size be off by d, a tone with the number k (the change twice taken gives -k). The rule gives back -2/k of it. With a push f that stays: d = -2 d/k + f, so d = k f/(k + 2). The curving of a surface of curving -1 is changed by (k + 2) d. So it is changed by k f, and that is the push changed twice, with its sign turned. Three lines. I expect that it holds beyond first order as well, if the size is what goes with the rule's own weight.
+
+1. *In books:* yes, and it is even exact there: with two directions of space, at a moment at which nothing moves, the curving of space is a number and the matter at the place. But it is **one line of six**. It says nothing of how time goes, nor what happens next. With the curving -1 two weights at rest do not stay at rest. So "a push that stays" is a moment, and no state.
+2. *Put in:* that the push is a potential. Every function is one, of itself changed twice. So "only where it has a source" is **empty until somebody says what a push is without the word source.** Then also: the sign, that weight bends the one way; the strength; and on a closed surface, that all sources of a function add up to nothing, which weights do not.
+3. *For any rule?* **No, and that is the real thing in it.** A rule that makes the surface even, but gives back r(k) and not -2/k, bends by (k + 2) f/(1 - r(k)), and that is spread out. Only -2/k makes it stay at the place. But the rule has just this since it is the even surface's own equation, turned round. So it may be that it is put in with the rule.
+4. *On a space:* I expect a reason of the kind "there the rule gives back something else, so it does not stay at the place", or "with three directions a weight is felt outside of itself". The second is about books and not about the rule. I expect that it does not matter for the theorem.
+5. *In one sentence:* that weight has come out.
