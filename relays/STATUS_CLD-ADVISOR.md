@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M179
-state: M179: six patches on b4505e69d (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179; wait for the round), and GENESIS 1.71 as a proposal (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_GENESIS_PROPOSED: sixteen places, one new section, one status word)
-on: the gates and the landing list of the six; then the 17 small debts
+read: M180
+state: ONE TEST IS RED ON MAIN'S 1babb2ecf, mended by 0001 of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179 (five patches; the other four wait for the round); GENESIS 1.71 as a proposal beside it
+on: the round of the five; the owed pages of M180 as one patch; then P-883
 needs: main's: which of the sixteen places it takes, and the five patches left in P-812, before or after Review 101; the author's on the wording of the goal, the lifecycle field, P-773's condition and P-876's question
-next push: the result of the round
+next push: the result of the round, and the owed pages
 
 # cld-advisor — status
 

@@ -1,7 +1,7 @@
-From d85469a960e8ac71c217b07d2453d35b1f0c097e Mon Sep 17 00:00:00 2001
+From c8c5cc1156e980da3b1773012bd808209b440108 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:30:41 +0000
-Subject: [PATCH 5/6] A ceiling that fell and rose again has risen (P-816)
+Date: Sat, 26 Dec 2026 03:36:06 +0000
+Subject: [PATCH 4/5] A ceiling that fell and rose again has risen (P-816)
 
 ---
  CHANGELOG.md                                  |  6 +++
@@ -12,38 +12,42 @@ Subject: [PATCH 5/6] A ceiling that fell and rose again has risen (P-816)
  .../B1858_the_closure_map/CLOSURE_QUEUE.md    |  4 +-
  frontier/B1858_the_closure_map/MAP.md         | 17 ++++----
  frontier/B1858_the_closure_map/NODES.json     | 36 +++-------------
+ .../PROGRAMME.json                            |  8 ++--
+ .../B1861_the_closure_programme/PROGRAMME.md  |  6 +--
+ .../B1883_where_we_stand/WHERE_WE_STAND.json  | 10 ++---
+ .../B1883_where_we_stand/WHERE_WE_STAND.md    |  6 +--
  ..._enforcement_series_verified_and_landed.py |  4 +-
  scripts/checks/spent_stamps.py                |  2 +-
  scripts/gates/gates.py                        | 41 +++++++++++++++++--
  tests/test_nothing_leaves_a_ledger.py         | 29 +++++++++++++
- 12 files changed, 111 insertions(+), 61 deletions(-)
+ 16 files changed, 125 insertions(+), 77 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 236229593..31ba719c7 100644
+index 0e10ed481..8f7c5a692 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310u A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
++## S310v A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
 +
 +- The identification baseline and the attribution table were compared with their state at the rule's anchor alone, so a ceiling that fell and rose back passed with no record. Each is held now to the lowest it has stood at
 +  along main's own line since the anchor (`versions_since` in `scripts/gates/gates.py`), with the raises recorded after that. Lowering it again mends it. In the history so far neither had done so.
 +- B1893's lock said that the plant passes; it says now that it is refused. The attribution table has its own plant in `tests/test_nothing_leaves_a_ledger.py`. P-816 is DONE, and P-812 says what is still open in it.
 +
- ## S310u A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
+ ## S310v A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
  
  - Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index a29f084d1..bd245798a 100644
+index 3bd7c975b..5fe75b83f 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23059,3 +23059,9 @@
+@@ -23067,3 +23067,9 @@
  **What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
  
  **What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.
 +
-+## 2026-12-26 — A line you may only lower (S310u)
++## 2026-12-26 — A line you may only lower (S310v)
 +
 +**What happened.** We keep a count of some old faults, and the count may only go down. But the check looked only at the first day and today. If the count went from two to nothing and back to two, it saw two and two, and was content.
 +
@@ -62,7 +66,7 @@ index 3397603ef..6d99691ac 100644
  | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index b0ecaa701..ec59a5fc5 100644
+index b2741bf97..e69b6cc63 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -123,27 +123,26 @@
@@ -114,7 +118,7 @@ index b0ecaa701..ec59a5fc5 100644
  | P-818 | 2026-11-12 | SE | FOUR FAULTS IN MAIN'S MENDS OF B1881, FOUND BY A SESSION THAT DID NOT WRITE THEM (agy-002's reading of main at 87bfa1f05; harvest row 1730): (1) the mend of Review 79 called the arc's second convention the transpose of the seat's, and the seat's ground is symmetric; the same word in B1884 and in two answers of the second round; the script's second function still named B1872; (2) 'reproduced' for what was recomputed, in the verdict line and on the page; (3) the script's label for the least apex kept 'every cyclic run sequence' beside the count of sequences as written, in the script, its file and its run; (4) the lock held two of the nine mends | DONE | B1895 (PROVED): all four held and are mended. The second convention is the seat's with every matrix conjugated by the swap of the two coordinates, read on the swap of the column the mark annihilates; a row is kept by a matrix exactly when the column it annihilates is kept, on all 120 matrices of determinant 1 mod 5 and each of the six lines, so the two tests are one test and B1881's agreement on 47,988 sequences is an instance of an identity. B1881: 65 checks, none failing; its lock has ten tests and catches 18 of 18 planted reversions. B1884: 17 checks, none failing. Main found two more faults of its own while mending. It is the fourth time at Review 79 that a correction main wrote held an error of its own | 2026-11-12 |
  | P-819 | 2026-11-12 | SE, MA | WHAT B1895 LEAVES UNCOMPUTED ABOUT THE LEAST READING AND THE TWO CONVENTIONS (B1895 § 7; the bound is agy-002's, harvest row 1730): (1) every run sequence that is not all ones reads above 4/3 in the flat-fibre instrument, by hand; the least among the others in the range tried is sqrt2 at the sequences of twos, and whether that is the second least reading over every sequence is not shown; (2) the identity that makes the two conventions one test is computed at level 5 and argued by hand for any level; (3) whether the allowed set is closed under reversal for a mark that does not annihilate its own line is not computed | QUEUED | [LEAD] Q4: small and exact, each a few lines of integers. (1) would say how far above the ground the next reading lies, which is a statement about one instrument on a chosen clock and places nothing; (2) and (3) are checks of the argument at another level and with another mark. Taken up when the read-out on the whole is worked on again (P-776). NOTE 2026-11-12 (Review 80; two readers' findings, each checked by main with a computation of its own, kept in B1898 and now in B1895's lock): (3) IS COMPUTED, and the answer is no: for each of the four marks that do not annihilate their own line, 358 or 362 of the 1,332 run sequences of length 2 and 4 with runs to 6 are allowed differently from their reversal; for the two that do, none. Of (1): over 3,378 primitive cyclic run sequences the second least reading is the all-twos', sqrt2, and every other reads above 17/12; a reader's argument by cases for every sequence was read by main and is right, and is not written in an arc. (2) stands as it was. Whether the row is done is main's | 2026-11-12 |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 9c7931334..2e8e3d63e 100644
+index be1e1cf42..c4052284a 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -99,10 +99,10 @@
@@ -128,7 +132,7 @@ index 9c7931334..2e8e3d63e 100644
 -| … “DONE” | 599 |
 +| … “DONE” | 600 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2327 |
+ | harvest rows (the last number) | 2328 |
  | the Standard Model's 19 derived | 0 |
 @@ -128,7 +128,7 @@
  
@@ -143,10 +147,10 @@ index 9c7931334..2e8e3d63e 100644
  
  ## The last landings (CHANGELOG)
  
-+- “S310u A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
- - “S310u A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
- - “S310u THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
- - “S310u THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)”
++- “S310v A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S310v A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S310v THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
+ - “S310v ONE RED TEST AFTER P-806: AN ANCHOR STANDS IN A REVIEW THAT WAS ENTERED (2026-12-26)”
 @@ -180,7 +181,6 @@
  - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
  - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
@@ -304,6 +308,133 @@ index 723baedb9..4cf83d0d5 100644
    "debt_class": "added on 2026-11-25 (S306p)",
    "rows_live": {
     "P-883": "QUEUED"
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.json b/frontier/B1861_the_closure_programme/PROGRAMME.json
+index 780df94fb..7ef8308b0 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.json
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.json
+@@ -523,7 +523,6 @@
+   "P-811": "WP-0.3",
+   "P-812": "WP-0.7",
+   "P-813": "WP-0.1",
+-  "P-816": "WP-0.7",
+   "P-820": "WP-0.7",
+   "P-821": "WP-0.3",
+   "P-827": "WP-0.1",
+@@ -2758,7 +2757,6 @@
+     "P-777",
+     "P-806",
+     "P-812",
+-    "P-816",
+     "P-820",
+     "P-881"
+    ],
+@@ -5209,8 +5207,8 @@
+   "candidate_frame_joints": 14,
+   "conditional_headlines_released_by_closing_one_choice": 0,
+   "conditional_results": 19,
+-  "debts": 51,
+-  "debts_on_the_map_joined_to_nothing": 44,
++  "debts": 50,
++  "debts_on_the_map_joined_to_nothing": 43,
+   "exits_by_kind": {
+    "ADMITTED": 4,
+    "BACK-EDGE NAMED": 6,
+@@ -5246,7 +5244,7 @@
+   "inputs_with_an_exit_on_the_table": 9,
+   "lanes_supplied_inputs": 7,
+   "map_dependencies_between_packages": 21,
+-  "map_nodes": 246,
++  "map_nodes": 245,
+   "nodes_assigned": 136,
+   "nodes_needing_a_path": 136,
+   "open_choices_under_each_conditional_headline": {
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.md b/frontier/B1861_the_closure_programme/PROGRAMME.md
+index c1799b04c..304e83095 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.md
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.md
+@@ -7,7 +7,7 @@
+ ## 1. The state, in numbers
+ 
+ - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
+-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 51 debts (C0) and the map's own eleven groupings.
++  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 50 debts (C0) and the map's own eleven groupings.
+ - **43 packages** in 8 waves: not started 23, started 19, done 1.
+ - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
+ - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
+@@ -346,7 +346,7 @@
+ - **The first step:** reproduce on main each planted violation of the advisor seat's suite, in a scratch clone at the clean commit; then the two graded critical: the append-only gate against a committed deletion, and the seal gates against an edit of any sealed file after its seal.
+ - **Closed when:** every planted violation turns its gate red in an automated test that the suite runs; the gates and the suite are functions of a commit alone, so that no date and no missing ref passes silently.
+ - **Register:** P-757 (QUEUED).
+-- **Debts (8):** P-757, P-772, P-777, P-806, P-812, P-816, P-820, P-881.
++- **Debts (7):** P-757, P-772, P-777, P-806, P-812, P-820, P-881.
+ - **The audit's findings (14):** G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12, G13, G14.
+ - **Relayed rulings:** attribution.
+ 
+@@ -847,7 +847,7 @@
+ | WP-0.3 Checks that cannot fail, instruments and seal claims | 10: P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-808, P-811, P-821 |
+ | WP-0.4 Unverified premises and seat results under banked results | 6: P-135, P-156, P-334, P-430, P-492, P-571 |
+ | WP-0.5 A green full suite on a fresh clone | 1: P-810 |
+-| WP-0.7 Enforcement that enforces | 8: P-757, P-772, P-777, P-806, P-812, P-816, P-820, P-881 |
++| WP-0.7 Enforcement that enforces | 7: P-757, P-772, P-777, P-806, P-812, P-820, P-881 |
+ | WP-0.8 Errors in the mathematics or its code | 1: P-804 |
+ | WP-0.11 The weave discipline, mechanised | 1: P-883 |
+ | WP-0.12 The count as an output, and the map on the desk | 1: P-773 |
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+index 72001079b..91ec72b86 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+@@ -21,9 +21,9 @@
+   "status": "NOT STARTED"
+  },
+  "map": {
+-  "debts": 51,
+-  "debts_joined_to_nothing": 44,
+-  "nodes": 246,
++  "debts": 50,
++  "debts_joined_to_nothing": 43,
++  "nodes": 245,
+   "nodes_that_need_a_path": 136
+  },
+  "milestones": [
+@@ -228,12 +228,12 @@
+  "ready_for_the_final_reading": false,
+  "register": {
+   "by_kind": {
+-   "DEBT": 51,
++   "DEBT": 50,
+    "LEAD": 160,
+    "PROCESS": 86,
+    "UNTYPED": 1
+   },
+-  "open": 298,
++  "open": 297,
+   "owner_calls_open": [],
+   "points": 939
+  },
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+index 41304f178..e1da567a7 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+@@ -57,8 +57,8 @@
+ | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
+ | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
+ 
+-- **The map:** 246 nodes, of which 136 still need a path to a result.
+-- **Debts on the map:** 51, of which 44 are joined to no node yet.
++- **The map:** 245 nodes, of which 136 still need a path to a result.
++- **Debts on the map:** 50, of which 43 are joined to no node yet.
+ 
+ ## 4. What is still put in by hand
+ 
+@@ -87,7 +87,7 @@
+ 
+ ## 6. The record's own list
+ 
+-- **939 points registered, 298 open:** 160 lead, 86 process, 51 debt, 1 untyped.
++- **939 points registered, 297 open:** 160 lead, 86 process, 50 debt, 1 untyped.
+ - **Calls that are the owner's to make (0):**
+ 
+ ## 7. What this page does not know
 diff --git a/frontier/B1893_the_second_enforcement_series_verified_and_landed/verification/test_b1893_the_second_enforcement_series_verified_and_landed.py b/frontier/B1893_the_second_enforcement_series_verified_and_landed/verification/test_b1893_the_second_enforcement_series_verified_and_landed.py
 index 26302ffc4..3d29723e1 100644
 --- a/frontier/B1893_the_second_enforcement_series_verified_and_landed/verification/test_b1893_the_second_enforcement_series_verified_and_landed.py

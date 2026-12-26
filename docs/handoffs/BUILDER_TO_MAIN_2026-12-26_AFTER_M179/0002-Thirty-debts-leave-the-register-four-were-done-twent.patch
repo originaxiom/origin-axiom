@@ -1,7 +1,7 @@
-From 4ded85cf7a0fd701ca1138a998d66a45502d7740 Mon Sep 17 00:00:00 2001
+From 8d4acfac04a5e6227d259f159b129b8cdc691530 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:30:26 +0000
-Subject: [PATCH 3/6] Thirty debts leave the register: four were done,
+Date: Sat, 26 Dec 2026 03:35:50 +0000
+Subject: [PATCH 2/5] Thirty debts leave the register: four were done,
  twenty-six are declined (main's M179)
 
 ---
@@ -16,19 +16,23 @@ Subject: [PATCH 3/6] Thirty debts leave the register: four were done,
  frontier/B1858_the_closure_map/EDGES.json     |  49 -
  frontier/B1858_the_closure_map/MAP.md         | 140 ++-
  frontier/B1858_the_closure_map/NODES.json     | 836 ++----------------
+ .../PROGRAMME.json                            | 110 +--
+ .../B1861_the_closure_programme/PROGRAMME.md  |  44 +-
+ .../B1883_where_we_stand/WHERE_WE_STAND.json  |  18 +-
+ .../B1883_where_we_stand/WHERE_WE_STAND.md    |   9 +-
  scripts/checks/point_debt.py                  |   2 +-
  scripts/checks/spent_stamps.py                |   2 +-
  tests/test_point_debt_gate.py                 |  10 +
- 14 files changed, 239 insertions(+), 1044 deletions(-)
+ 18 files changed, 285 insertions(+), 1179 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 51c2ee78d..fad5e3e5d 100644
+index 4b77b7044..0fc1339dc 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,13 @@
  # Changelog
  
-+## S310u THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)
++## S310v THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)
 +
 +- **The 81 debts that run out on 2027-01-13 were read one by one** against the record, the harvest and the seats' branches. Four had been done and never closed (P-092, P-310, P-384, P-426). Of 26 nothing in work depends on
 +  them any more; each is DECLINED with its reason, the day, and what would open it again. 51 debts are left.
@@ -36,19 +40,19 @@ index 51c2ee78d..fad5e3e5d 100644
 +  that no control sharing no code was run (P-233).
 +- `point-debt` asked main's tree for an arc of a seat's branch (`agy:B1761`); it asks for main's own arcs now. The ceiling of `spent-stamps` goes from 132 to 102.
 +
- ## S310u THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)
+ ## S310v ONE RED TEST AFTER P-806: AN ANCHOR STANDS IN A REVIEW THAT WAS ENTERED (2026-12-26)
  
- - **An anchor** is the first one of a review that was entered, on a line of its own or in the review's heading. Before, the last "anchor-commit:" anywhere on the page counted, in a sentence too, and set the count to nothing.
+ - `tests/test_gate_failing_paths.py` planted an anchor on a page with no review, which P-806's patch no longer counts, and was red on main since the patch landed. The plant stands in an entered review now. The gate is unchanged.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 41b47e050..7a064785d 100644
+index 2cbae660f..544094a95 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23047,3 +23047,9 @@
- **What happened.** A bell rings when we have gone too long without looking back, and it does not stop until we do. In November somebody had shown that there was a switch on the wall. Nobody had used it, and nobody had taken it off.
+@@ -23055,3 +23055,9 @@
+ **What happened.** We closed a way round the review, and one old test had been going in by it. It failed as soon as the way was closed.
  
- **What changed.** It is off the wall.
+ **What changed.** The test uses the front door.
 +
-+## 2026-12-26 — Things we need not do (S310u)
++## 2026-12-26 — Things we need not do (S310v)
 +
 +**What happened.** Eighty-one things stood on the list of what we owed. We went through them. Four had been done long ago, and nobody had crossed them off. Twenty-six served plans that are over.
 +
@@ -67,7 +71,7 @@ index 226059b48..3397603ef 100644
  | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
 diff --git a/docs/LAW_MAP.md b/docs/LAW_MAP.md
-index eb8e9f596..5335438a4 100644
+index 642e6f0d4..aa36ee425 100644
 --- a/docs/LAW_MAP.md
 +++ b/docs/LAW_MAP.md
 @@ -636,7 +636,7 @@
@@ -80,7 +84,7 @@ index eb8e9f596..5335438a4 100644
  | **LISTENING 16: THE CHARGE SECTORS OF THE WHOLE ON THE LEAF (B2001)** | The C-covariant unfolding commutes with omega's exchange on every leaf; the neutral sector holds the constant and the slowest decay (0.88 to 0.99 per move), the charged pair's strongest mode 0.44 to 0.49 with identical members; the covariant whole is the symmetric walk on three move pairs (no arrow of time); on the 3-tower the charged spectrum is exactly half the neutral one | PROVED (exact symmetry; spectra numerical; the halving to 12 digits post hoc); a weave result; data-free |
  | **LISTENING 17: THE HALVING AT THE WHOLE'S PRIME, EXACTLY (B2002)** | On the 3-tower (mod 27, 81) p_neutral(2x) = 2^d (x - 3)(x + 3) x S(x) exactly: each charged sector is the neutral sector at half scale minus the constant, the alternation and one null mode; the pair's polynomial a perfect square everywhere; at mod 5 and 7 no mode pairs; the leading mode at mod 81 over a sextic field containing Q(cos 2pi/9), discriminant 2^6 3^8 73 | PROVED (exact; the identity post hoc); a weave result; data-free |
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index 163bdb0d6..b0ecaa701 100644
+index 939b10f1c..b2741bf97 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -51,129 +51,99 @@
@@ -554,7 +558,7 @@ index 372ff4daf..780760d2c 100644
  | T-LIFTBIT | The spin-lift bit is PAIR-INVISIBLE (B1122/L179): the lift's whole content is the central sign operator S = φ(−I), which commutes with everything and produces no twist, so no seam-word trace on the coupled pair reads it — a stronger no-go than B1087 (unmeasurable on the pair, not just one closed copy). The freedom ledger's three bits are NOT one mechanism | B1122 | `tests/test_b1122_liftbit.py` | **NEEDS-LIT**: central-torsor invisibility; spin structure as observer datum |
  | T-FORCEDNESS | The forcedness census (B1123, checker-gated): **39 of 43 chain-links are FORCED**; the stretch C6→C17 (the knot → the algebra) is **axiom-free**; the four axioms are C3/C4/C5 (the genesis frame) + C18 (the observer's closings, after the algebra). E₆ is not chosen — it is **handed over at the object's hyperbolic ℚ(√−3) curvature end** (2T→E₆, 2I→E₈ via McKay; B981/B248; the memo's "level 15 = 3·5 CRT" doorway WITHDRAWN — cc3 1a0b5a90, level 15 is irreducible per B695). Regenerated from `docs/THEOREM_LEDGER.md` by `scripts/checks/forcedness_census.py`, which FAILS non-vacuously on drift | B1123 | `tests/test_b1123_forcedness.py` | **NEEDS-LIT**: forcedness as a distributed-then-consolidated invariant; the doorway via the curvature ends |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index ecbba75ea..3579d4fd2 100644
+index 82214e2e7..70f5500c8 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -99,11 +99,11 @@
@@ -569,7 +573,7 @@ index ecbba75ea..3579d4fd2 100644
 -| … “DECLINED” | 16 |
 +| … “DONE” | 599 |
 +| … “DECLINED” | 42 |
- | harvest rows (the last number) | 2327 |
+ | harvest rows (the last number) | 2328 |
  | the Standard Model's 19 derived | 0 |
  
 @@ -128,7 +128,7 @@
@@ -585,9 +589,9 @@ index ecbba75ea..3579d4fd2 100644
  
  ## The last landings (CHANGELOG)
  
-+- “S310u THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
- - “S310u THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)”
- - “S310u THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)”
++- “S310v THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
+ - “S310v ONE RED TEST AFTER P-806: AN ANCHOR STANDS IN A REVIEW THAT WAS ENTERED (2026-12-26)”
+ - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
  - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
 @@ -180,7 +181,6 @@
  - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
@@ -2199,6 +2203,561 @@ index 67e37e4db..723baedb9 100644
 -  "weave_or_thread": "n/a"
   }
  ]
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.json b/frontier/B1861_the_closure_programme/PROGRAMME.json
+index 5eb64d7e5..780df94fb 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.json
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.json
+@@ -483,44 +483,23 @@
+   ]
+  },
+  "debt_of": {
+-  "P-057": "WP-0.4",
+-  "P-091": "WP-0.4",
+-  "P-092": "WP-0.1",
+-  "P-117": "WP-0.4",
+   "P-135": "WP-0.4",
+   "P-138": "WP-0.1",
+   "P-156": "WP-0.4",
+-  "P-233": "WP-0.3",
+-  "P-239": "WP-0.3",
+-  "P-253": "WP-0.6",
+-  "P-263": "WP-0.4",
+-  "P-310": "WP-0.4",
+-  "P-316": "WP-0.4",
+   "P-318": "WP-0.1",
+   "P-319": "WP-0.1",
+   "P-320": "WP-0.1",
+   "P-334": "WP-0.4",
+-  "P-355": "WP-0.2",
+-  "P-374": "WP-0.1",
+-  "P-384": "WP-0.2",
+-  "P-426": "WP-0.1",
+   "P-427": "WP-0.1",
+   "P-430": "WP-0.4",
+-  "P-446": "WP-0.2",
+-  "P-448": "WP-0.2",
+   "P-492": "WP-0.4",
+   "P-516": "WP-0.2",
+-  "P-517": "WP-0.2",
+   "P-524": "WP-0.2",
+-  "P-542": "WP-0.2",
+-  "P-557": "WP-0.2",
+   "P-571": "WP-0.4",
+   "P-579": "WP-0.1",
+   "P-581": "WP-0.1",
+-  "P-586": "WP-0.2",
+   "P-589": "WP-0.1",
+   "P-596": "WP-0.2",
+-  "P-597": "WP-0.2",
+   "P-602": "WP-0.3",
+   "P-603": "WP-0.3",
+   "P-605": "WP-0.3",
+@@ -531,17 +510,12 @@
+   "P-618": "WP-0.1",
+   "P-643": "WP-0.1",
+   "P-653": "WP-0.3",
+-  "P-670": "WP-0.3",
+   "P-687": "WP-0.2",
+-  "P-688": "WP-0.2",
+-  "P-698": "WP-0.4",
+   "P-733": "WP-0.1",
+   "P-757": "WP-0.7",
+   "P-772": "WP-0.7",
+   "P-773": "WP-0.12",
+   "P-777": "WP-0.7",
+-  "P-781": "WP-0.4",
+-  "P-786": "WP-0.2",
+   "P-804": "WP-0.8",
+   "P-806": "WP-0.7",
+   "P-808": "WP-0.3",
+@@ -550,20 +524,16 @@
+   "P-812": "WP-0.7",
+   "P-813": "WP-0.1",
+   "P-816": "WP-0.7",
+-  "P-817": "WP-0.3",
+   "P-820": "WP-0.7",
+   "P-821": "WP-0.3",
+   "P-827": "WP-0.1",
+   "P-839": "WP-1.9",
+-  "P-852": "WP-0.2",
+   "P-864": "WP-0.2",
+   "P-865": "WP-0.2",
+   "P-869": "WP-0.2",
+-  "P-875": "WP-0.2",
+   "P-876": "WP-0.2",
+   "P-881": "WP-0.7",
+-  "P-883": "WP-0.11",
+-  "P-884": "WP-0.11"
++  "P-883": "WP-0.11"
+  },
+  "direct_rulings": [
+   [
+@@ -2499,13 +2469,10 @@
+    ],
+    "closure_nodes": [],
+    "debts": [
+-    "P-092",
+     "P-138",
+     "P-318",
+     "P-319",
+     "P-320",
+-    "P-374",
+-    "P-426",
+     "P-427",
+     "P-579",
+     "P-581",
+@@ -2568,27 +2535,14 @@
+    ],
+    "closure_nodes": [],
+    "debts": [
+-    "P-355",
+-    "P-384",
+-    "P-446",
+-    "P-448",
+     "P-516",
+-    "P-517",
+     "P-524",
+-    "P-542",
+-    "P-557",
+-    "P-586",
+     "P-596",
+-    "P-597",
+     "P-610",
+     "P-687",
+-    "P-688",
+-    "P-786",
+-    "P-852",
+     "P-864",
+     "P-865",
+     "P-869",
+-    "P-875",
+     "P-876"
+    ],
+    "findings": [
+@@ -2616,7 +2570,7 @@
+     "P-747"
+    ],
+    "rows_live": {
+-    "P-355": "QUEUED",
++    "P-355": "DECLINED",
+     "P-747": "DONE"
+    },
+    "rulings": [],
+@@ -2633,8 +2587,6 @@
+    ],
+    "closure_nodes": [],
+    "debts": [
+-    "P-233",
+-    "P-239",
+     "P-602",
+     "P-603",
+     "P-605",
+@@ -2642,10 +2594,8 @@
+     "P-608",
+     "P-609",
+     "P-653",
+-    "P-670",
+     "P-808",
+     "P-811",
+-    "P-817",
+     "P-821"
+    ],
+    "findings": [
+@@ -2689,20 +2639,12 @@
+    ],
+    "closure_nodes": [],
+    "debts": [
+-    "P-057",
+-    "P-091",
+-    "P-117",
+     "P-135",
+     "P-156",
+-    "P-263",
+-    "P-310",
+-    "P-316",
+     "P-334",
+     "P-430",
+     "P-492",
+-    "P-571",
+-    "P-698",
+-    "P-781"
++    "P-571"
+    ],
+    "findings": [],
+    "first": "the register's ranked debts of this class",
+@@ -2757,7 +2699,7 @@
+     "P-239"
+    ],
+    "rows_live": {
+-    "P-239": "QUEUED"
++    "P-239": "DECLINED"
+    },
+    "rulings": [],
+    "sits_under": 3,
+@@ -2773,9 +2715,7 @@
+     "WP-5.2"
+    ],
+    "closure_nodes": [],
+-   "debts": [
+-    "P-253"
+-   ],
++   "debts": [],
+    "findings": [],
+    "first": "fold the map's rebuild into the views step (P-754); extend layer 8 to the lanes' proofs one by one as they are verified",
+    "given": [],
+@@ -3012,8 +2952,7 @@
+    ],
+    "closure_nodes": [],
+    "debts": [
+-    "P-883",
+-    "P-884"
++    "P-883"
+    ],
+    "findings": [
+     "X4",
+@@ -5270,8 +5209,8 @@
+   "candidate_frame_joints": 14,
+   "conditional_headlines_released_by_closing_one_choice": 0,
+   "conditional_results": 19,
+-  "debts": 81,
+-  "debts_on_the_map_joined_to_nothing": 67,
++  "debts": 51,
++  "debts_on_the_map_joined_to_nothing": 44,
+   "exits_by_kind": {
+    "ADMITTED": 4,
+    "BACK-EDGE NAMED": 6,
+@@ -5307,7 +5246,7 @@
+   "inputs_with_an_exit_on_the_table": 9,
+   "lanes_supplied_inputs": 7,
+   "map_dependencies_between_packages": 21,
+-  "map_nodes": 276,
++  "map_nodes": 246,
+   "nodes_assigned": 136,
+   "nodes_needing_a_path": 136,
+   "open_choices_under_each_conditional_headline": {
+@@ -5353,7 +5292,6 @@
+    "WP-0.3",
+    "WP-0.4",
+    "WP-0.5",
+-   "WP-0.6",
+    "WP-0.7",
+    "WP-0.8",
+    "WP-0.9",
+@@ -5616,9 +5554,7 @@
+   "FA:F6": {
+    "axioms": [],
+    "conditional": [],
+-   "debts": [
+-    "P-374"
+-   ],
++   "debts": [],
+    "not_counted": [],
+    "packages": [
+     "WP-1.8"
+@@ -5676,9 +5612,7 @@
+    "conditional": [
+     "G:ROOT"
+    ],
+-   "debts": [
+-    "P-374"
+-   ],
++   "debts": [],
+    "not_counted": [
+     "MC:PRICE"
+    ],
+@@ -5701,9 +5635,7 @@
+    "conditional": [
+     "G:ROOT"
+    ],
+-   "debts": [
+-    "P-374"
+-   ],
++   "debts": [],
+    "not_counted": [
+     "MC:PRICE"
+    ],
+@@ -5726,9 +5658,7 @@
+    "conditional": [
+     "G:ROOT"
+    ],
+-   "debts": [
+-    "P-374"
+-   ],
++   "debts": [],
+    "not_counted": [
+     "MC:PRICE"
+    ],
+@@ -5751,9 +5681,7 @@
+    "conditional": [
+     "G:ROOT"
+    ],
+-   "debts": [
+-    "P-374"
+-   ],
++   "debts": [],
+    "not_counted": [
+     "MC:PRICE"
+    ],
+@@ -5777,7 +5705,6 @@
+     "G:ROOT"
+    ],
+    "debts": [
+-    "P-374",
+     "P-581"
+    ],
+    "not_counted": [
+@@ -5797,9 +5724,7 @@
+   "PR:P9": {
+    "axioms": [],
+    "conditional": [],
+-   "debts": [
+-    "P-374"
+-   ],
++   "debts": [],
+    "not_counted": [],
+    "packages": [
+     "WP-1.8"
+@@ -5853,11 +5778,6 @@
+     "FA:F4"
+    ],
+    "debts": [
+-    "P-355",
+-    "P-384",
+-    "P-446",
+-    "P-517",
+-    "P-586",
+     "P-596"
+    ],
+    "not_counted": [],
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.md b/frontier/B1861_the_closure_programme/PROGRAMME.md
+index 6fe9a662a..c1799b04c 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.md
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.md
+@@ -7,7 +7,7 @@
+ ## 1. The state, in numbers
+ 
+ - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
+-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 81 debts (C0) and the map's own eleven groupings.
++  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 51 debts (C0) and the map's own eleven groupings.
+ - **43 packages** in 8 waves: not started 23, started 19, done 1.
+ - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
+ - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
+@@ -297,7 +297,7 @@
+ - **The first step:** the register's ranked debts of this class, in order; each closes as one correction arc with a lock on the pages (the pattern of B1859).
+ - **Closed when:** the class is empty, or every remaining member is outside the upstream of any claimed prediction; and a gate that, for every arc carrying a correction, checks that each arc depending on it and each page citing it points to the note.
+ - **Register:** P-318 (QUEUED), P-618 (QUEUED), P-604 (DONE), P-751 (DONE), P-757 (QUEUED), P-760 (DONE).
+-- **Debts (16):** P-092, P-138, P-318, P-319, P-320, P-374, P-426, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827.
++- **Debts (13):** P-138, P-318, P-319, P-320, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827.
+ - **The audit's findings (7):** P1, P2, P3, P4, P5, P6, P7.
+ 
+ **WP-0.2 — Debts that bear on current work** (DERIVE; STARTED; owner: main)
+@@ -305,8 +305,8 @@
+ - **The question:** Do the value frame's candidate and the live prediction rest on anything unchecked?
+ - **The first step:** P-355 first (the lepton–down identity's lines), with the agy lane's Theorem D verified on main.
+ - **Closed when:** the class is empty.
+-- **Register:** P-355 (QUEUED), P-747 (DONE).
+-- **Debts (22):** P-355, P-384, P-446, P-448, P-516, P-517, P-524, P-542, P-557, P-586, P-596, P-597, P-610, P-687, P-688, P-786, P-852, P-864, P-865, P-869, P-875, P-876.
++- **Register:** P-355 (DECLINED), P-747 (DONE).
++- **Debts (9):** P-516, P-524, P-596, P-610, P-687, P-864, P-865, P-869, P-876.
+ - **The audit's findings (5):** V1, V2, V3, V4, V5.
+ 
+ **WP-0.3 — Checks that cannot fail, instruments and seal claims** (DERIVE; STARTED; owner: main)
+@@ -314,7 +314,7 @@
+ - **The question:** Can every lock under a banked result fail?
+ - **The first step:** the register's ranked debts of this class.
+ - **Closed when:** the class is empty.
+-- **Debts (14):** P-233, P-239, P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-670, P-808, P-811, P-817, P-821.
++- **Debts (10):** P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-808, P-811, P-821.
+ - **The audit's findings (10):** L1, L2, L3, L4, L5, L6, L7, L8, L9, L10.
+ 
+ **WP-0.4 — Unverified premises and seat results under banked results** (VERIFY; STARTED; owner: main)
+@@ -322,14 +322,14 @@
+ - **The question:** Does a banked structural result rest on a seat's word?
+ - **The first step:** the register's ranked debts of this class.
+ - **Closed when:** the class is empty.
+-- **Debts (14):** P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-698, P-781.
++- **Debts (6):** P-135, P-156, P-334, P-430, P-492, P-571.
+ 
+ **WP-0.5 — A green full suite on a fresh clone** (DERIVE; STARTED; owner: main)
+ 
+ - **The question:** Does everything reproduce for a reader with only the repository?
+ - **The first step:** the two standing failures (P-239), then each review's fresh-clone run.
+ - **Closed when:** zero failures on a fresh clone at the seal's commit.
+-- **Register:** P-239 (QUEUED).
++- **Register:** P-239 (DECLINED).
+ - **Debts (1):** P-810.
+ - **The audit's findings (2):** R1, R2.
+ 
+@@ -339,7 +339,6 @@
+ - **The first step:** fold the map's rebuild into the views step (P-754); extend layer 8 to the lanes' proofs one by one as they are verified.
+ - **Closed when:** the map's builder passes at every landing, and no prediction has an upstream node outside it.
+ - **Register:** P-754 (DONE), P-748 (QUEUED).
+-- **Debts (1):** P-253.
+ 
+ **WP-0.7 — Enforcement that enforces** (DERIVE; STARTED; owner: the advisor seat (cld-advisor) builds, as patches in its relay; main verifies with planted cases the seat has not seen, and lands; the web seat is asked to read it cold)
+ 
+@@ -383,7 +382,7 @@
+ - **The first step:** the verdict schema first: a declared domain (one thread, a named set, all threads of a kind, the weave), how a census was reduced to one row, and a list of what was removed from the carrier, each entry graded forced, computational or chosen. Then the closure map's own refusal (a weave result resting on a thread) carried to the arcs' dependency graph.
+ - **Closed when:** the planted violation is refused; every arc upstream of a claimed prediction carries the fields; each weave-domain arc commits the same computation on a second thread; a chosen truncation is counted in the input budget.
+ - **Register:** P-755 (DONE), P-757 (QUEUED).
+-- **Debts (2):** P-883, P-884.
++- **Debts (1):** P-883.
+ - **The audit's findings (6):** X4, W1, W2, W3, W4, W5.
+ - **Relayed rulings:** the claim; the weave discipline; the fork inside it; the gap, for every seat.
+ 
+@@ -791,22 +790,22 @@
+ |---|---|---|---|---|---|
+ | G:ROOT | Given GM3, GM4, SE1 and SE2 the root is m004, the figure-eight knot complement. A conditional reconstruction […] | G:SE1, G:SE2 | WP-1.4, WP-1.5 | G:GM3, G:GM4 | — |
+ | W:INDEX3 | Given Λ and the uniform unit, the chiral three is a four-dimensional index (±3) on the weave's own surface […] | G:GM5c, TAG:LAMBDA, TAG:UNIT | WP-1.4, WP-1.7, WP-2.3 | G:GM1, G:GM2 | P-610 |
+-| MC:ALG | The gauge algebra su(3) ⊕ su(2) ⊕ u(1)³. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
+-| MC:CUBIC | Matter mass sits in the cubic of the 27. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
+-| MC:END | The cascade terminates, and every registered selection function ends at the same algebra. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
+-| MC:Y | The hypercharge direction; its normalisation is underivable by homogeneity. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
+-| MC:Z6 | The global form [SU(3) × SU(2) × U(1)]/ℤ₆, at the primitive normalisation of hypercharge only. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374, P-581 |
++| MC:ALG | The gauge algebra su(3) ⊕ su(2) ⊕ u(1)³. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
++| MC:CUBIC | Matter mass sits in the cubic of the 27. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
++| MC:END | The cascade terminates, and every registered selection function ends at the same algebra. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
++| MC:Y | The hypercharge direction; its normalisation is underivable by homogeneity. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
++| MC:Z6 | The global form [SU(3) × SU(2) × U(1)]/ℤ₆, at the primitive normalisation of hypercharge only. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-581 |
+ | FA:F1 | the frame: B1656's four-channel coupling (B1644/B1736 form), sector residues on a flat line, the end norm […] | TAG:LAMBDA | WP-1.7 | G:GM1, G:GM2, G:GM4 | — |
+ | FA:F2 | the sector charges (q_L, q_R) of up, down, lepton and the LL pair. | TAG:LAMBDA | WP-1.7 | — | — |
+ | FA:F3 | the F_10 direction's components and scalar in closed form, given the direction. | B:FRAME | WP-4.7 | — | — |
+ | FA:F4 | L_2 as a function of tau (the horocycle of length 2). | A:A07 | WP-2.3 | — | — |
+ | FA:F5 | Vol(m004) as a number. | G:SE1, G:SE2 | WP-1.4, WP-1.5 | G:GM3, G:GM4 | — |
+-| FA:F6 | the GUT normalisation of hypercharge (the tree weak angle at unification). | MC:HYP | WP-1.8 | — | P-374 |
++| FA:F6 | the GUT normalisation of hypercharge (the tree weak angle at unification). | MC:HYP | WP-1.8 | — | — |
+ | FA:F7 | the mirror relation Y((a,-b), -conj tau) = P conj(Y) P (theta-bar -> -theta-bar). | A:A04, A:A07 | WP-2.3, WP-3.4 | — | — |
+-| V:SIX | The six mass ratios at the principled end pass a sealed screen. A level-1 reading: the quark four are not […] | A:A01, A:A02, A:A03, A:A04, A:A05, A:A07, A:A08, A:A09, A:A10, A:A11, A:A12, B:FRAME, S:S01, S:S02, S:S03, TAG:LAMBDA | WP-1.4, WP-1.5, WP-1.7, WP-2.1, WP-2.3, WP-2.5, WP-3.4, WP-4.1, WP-4.3, WP-4.7 | G:GM1, G:GM2, G:GM4 | P-355, P-384, P-446, P-517, P-586, P-596 |
++| V:SIX | The six mass ratios at the principled end pass a sealed screen. A level-1 reading: the quark four are not […] | A:A01, A:A02, A:A03, A:A04, A:A05, A:A07, A:A08, A:A09, A:A10, A:A11, A:A12, B:FRAME, S:S01, S:S02, S:S03, TAG:LAMBDA | WP-1.4, WP-1.5, WP-1.7, WP-2.1, WP-2.3, WP-2.5, WP-3.4, WP-4.1, WP-4.3, WP-4.7 | G:GM1, G:GM2, G:GM4 | P-596 |
+ | T:RE | The two σ-fixed fibres carry involutions of opposite class, exactly; which of them is the tube is fixed by […] | T:FRAMING | WP-4.1 | G:GM2, G:GM4 | — |
+ | T:RULE | Granted the framing, τ at a point of the circle is the conformal modulus of the fibre at that point of the […] | T:FRAMING | WP-4.1 | G:GM2, G:GM4 | — |
+-| PR:P9 | The extra neutral boson of the closing is not gaugeable on a chiral spectrum as it stands: the programme […] | MC:HYP | WP-1.8 | — | P-374 |
++| PR:P9 | The extra neutral boson of the closing is not gaugeable on a chiral spectrum as it stands: the programme […] | MC:HYP | WP-1.8 | — | — |
+ | FL:20 | No route by which a frame earns its dictionary: every positive is a READING while FK11 is UNEARNED (KIND_TABLE […] | none | — | — | — |
+ 
+ ### The premises are in series
+@@ -843,15 +842,14 @@
+ 
+ | package | debts |
+ |---|---|
+-| WP-0.1 False or stale statements in foundation and front documents | 16: P-092, P-138, P-318, P-319, P-320, P-374, P-426, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827 |
+-| WP-0.2 Debts that bear on current work | 22: P-355, P-384, P-446, P-448, P-516, P-517, P-524, P-542, P-557, P-586, P-596, P-597, P-610, P-687, P-688, P-786, P-852, P-864, P-865, P-869, P-875, P-876 |
+-| WP-0.3 Checks that cannot fail, instruments and seal claims | 14: P-233, P-239, P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-670, P-808, P-811, P-817, P-821 |
+-| WP-0.4 Unverified premises and seat results under banked results | 14: P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-698, P-781 |
++| WP-0.1 False or stale statements in foundation and front documents | 13: P-138, P-318, P-319, P-320, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827 |
++| WP-0.2 Debts that bear on current work | 9: P-516, P-524, P-596, P-610, P-687, P-864, P-865, P-869, P-876 |
++| WP-0.3 Checks that cannot fail, instruments and seal claims | 10: P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-808, P-811, P-821 |
++| WP-0.4 Unverified premises and seat results under banked results | 6: P-135, P-156, P-334, P-430, P-492, P-571 |
+ | WP-0.5 A green full suite on a fresh clone | 1: P-810 |
+-| WP-0.6 The map kept current and complete | 1: P-253 |
+ | WP-0.7 Enforcement that enforces | 8: P-757, P-772, P-777, P-806, P-812, P-816, P-820, P-881 |
+ | WP-0.8 Errors in the mathematics or its code | 1: P-804 |
+-| WP-0.11 The weave discipline, mechanised | 2: P-883, P-884 |
++| WP-0.11 The weave discipline, mechanised | 1: P-883 |
+ | WP-0.12 The count as an output, and the map on the desk | 1: P-773 |
+ | WP-1.9 The register, the deck and the join between states | 1: P-839 |
+ 
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+index 52a35ae23..72001079b 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+@@ -21,9 +21,9 @@
+   "status": "NOT STARTED"
+  },
+  "map": {
+-  "debts": 81,
+-  "debts_joined_to_nothing": 67,
+-  "nodes": 276,
++  "debts": 51,
++  "debts_joined_to_nothing": 44,
++  "nodes": 246,
+   "nodes_that_need_a_path": 136
+  },
+  "milestones": [
+@@ -156,11 +156,6 @@
+     "STARTED",
+     "A green full suite on a fresh clone"
+    ],
+-   [
+-    "WP-0.6",
+-    "STARTED",
+-    "The map kept current and complete"
+-   ],
+    [
+     "WP-0.7",
+     "STARTED",
+@@ -190,14 +185,13 @@
+    "WP-0.3",
+    "WP-0.4",
+    "WP-0.5",
+-   "WP-0.6",
+    "WP-0.7",
+    "WP-0.8",
+    "WP-0.9",
+    "WP-1.9"
+   ],
+   "not_started": 3,
+-  "started": 9
++  "started": 8
+  },
+  "put_in_by_hand": {
+   "by_kind": {
+@@ -234,12 +228,12 @@
+  "ready_for_the_final_reading": false,
+  "register": {
+   "by_kind": {
+-   "DEBT": 81,
++   "DEBT": 51,
+    "LEAD": 160,
+    "PROCESS": 86,
+    "UNTYPED": 1
+   },
+-  "open": 328,
++  "open": 298,
+   "owner_calls_open": [],
+   "points": 939
+  },
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+index 0619ffc29..41304f178 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+@@ -7,7 +7,7 @@
+ 
+ ## 1. In one line
+ 
+-**Ready for the final reading: NO.** 0 of 19 values earned. The sealed card (WP-5.3) is NOT STARTED; of the 12 packages it must wait on, 0 are done, 9 started and 3 not started.
++**Ready for the final reading: NO.** 0 of 19 values earned. The sealed card (WP-5.3) is NOT STARTED; of the 11 packages it must wait on, 0 are done, 8 started and 3 not started.
+ 
+ The final reading is a sealed set of predictions set beside measurement. It happens once, after everything below.
+ 
+@@ -30,7 +30,6 @@
+ | WP-0.3 | Checks that cannot fail, instruments and seal claims | STARTED |
+ | WP-0.4 | Unverified premises and seat results under banked results | STARTED |
+ | WP-0.5 | A green full suite on a fresh clone | STARTED |
+-| WP-0.6 | The map kept current and complete | STARTED |
+ | WP-0.7 | Enforcement that enforces | STARTED |
+ | WP-0.8 | Errors in the mathematics or its code | STARTED |
+ | WP-0.9 | Labels as strong as the content | NOT STARTED |
+@@ -58,8 +57,8 @@
+ | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
+ | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
+ 
+-- **The map:** 276 nodes, of which 136 still need a path to a result.
+-- **Debts on the map:** 81, of which 67 are joined to no node yet.
++- **The map:** 246 nodes, of which 136 still need a path to a result.
++- **Debts on the map:** 51, of which 44 are joined to no node yet.
+ 
+ ## 4. What is still put in by hand
+ 
+@@ -88,7 +87,7 @@
+ 
+ ## 6. The record's own list
+ 
+-- **939 points registered, 328 open:** 160 lead, 86 process, 81 debt, 1 untyped.
++- **939 points registered, 298 open:** 160 lead, 86 process, 51 debt, 1 untyped.
+ - **Calls that are the owner's to make (0):**
+ 
+ ## 7. What this page does not know
 diff --git a/scripts/checks/point_debt.py b/scripts/checks/point_debt.py
 index f4fc081bb..5416f0d88 100644
 --- a/scripts/checks/point_debt.py

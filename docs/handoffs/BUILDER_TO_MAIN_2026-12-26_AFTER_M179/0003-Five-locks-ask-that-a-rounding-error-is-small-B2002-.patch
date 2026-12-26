@@ -1,7 +1,7 @@
-From 0c5d85101e965fa7f15758206bdf77037cdb15cd Mon Sep 17 00:00:00 2001
+From 1a564febb2131da1a34cdb475e4bdd5d01eca3d9 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 03:30:34 +0000
-Subject: [PATCH 4/6] Five locks ask that a rounding error is small; B2002's
+Date: Sat, 26 Dec 2026 03:35:58 +0000
+Subject: [PATCH 3/5] Five locks ask that a rounding error is small; B2002's
  says when gp is missing (main's M179)
 
 ---
@@ -22,47 +22,47 @@ Subject: [PATCH 4/6] Five locks ask that a rounding error is small; B2002's
  create mode 100644 tests/test_same_run.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index fad5e3e5d..236229593 100644
+index 0fc1339dc..0e10ed481 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310u A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
++## S310v A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
 +
 +- Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.
 +  They compare through `scripts/checks/same_run.py` now: word for word, but two decimal numbers are the same if both are under 1e-9 or agree to 1e-9 of their size. Integers, words and the number of lines have to be the same.
 +- **The sixth is not of that kind:** B2002's run calls PARI's `gp` at a fixed path and stops where it is not installed. Its lock says so and is skipped there; where `gp` is, it runs as before.
 +
- ## S310u THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)
+ ## S310v THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)
  
  - **The 81 debts that run out on 2027-01-13 were read one by one** against the record, the harvest and the seats' branches. Four had been done and never closed (P-092, P-310, P-384, P-426). Of 26 nothing in work depends on
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 7a064785d..a29f084d1 100644
+index 544094a95..3bd7c975b 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23053,3 +23053,9 @@
+@@ -23061,3 +23061,9 @@
  **What happened.** Eighty-one things stood on the list of what we owed. We went through them. Four had been done long ago, and nobody had crossed them off. Twenty-six served plans that are over.
  
  **What changed.** Each is crossed off with a line that says why, and what would make us pick it up again. Fifty-one are left, and they are really owed.
 +
-+## 2026-12-26 — The last digit of nothing (S310u)
++## 2026-12-26 — The last digit of nothing (S310v)
 +
 +**What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
 +
 +**What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 3579d4fd2..9c7931334 100644
+index 70f5500c8..be1e1cf42 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -173,6 +173,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310u A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
- - “S310u THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
- - “S310u THE BLOCK OF AN OVERDUE REVIEW HAS NO SWITCH (P-806, the advisor seat's audit of 2026-11-11) (2026-12-26)”
- - “S310u THE DOCUMENTS ARE READ FOR REVIEW 100 (P-885; the author's ruling of 2026-12-25; main's M178) (2026-12-26)”
++- “S310v A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S310v THIRTY DEBTS LEAVE THE REGISTER: FOUR WERE DONE, TWENTY-SIX ARE DECLINED (P-885; main's M177 and M179) (2026-12-26)”
+ - “S310v ONE RED TEST AFTER P-806: AN ANCHOR STANDS IN A REVIEW THAT WAS ENTERED (2026-12-26)”
+ - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 @@ -180,7 +181,6 @@
  - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
  - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
