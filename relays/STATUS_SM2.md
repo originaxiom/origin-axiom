@@ -1,9 +1,9 @@
 seat: sm2
 read: M57
-state: the pause; nothing due
+state: M58 (by message; not yet on the page), the plan is filed
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: on a new message or card
+next push: the report on M58
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
