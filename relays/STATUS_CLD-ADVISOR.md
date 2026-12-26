@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M193
-state: 2 PATCHES on d82358ebd in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_ON_S311K; their list has ended, 67 gates green, 286 test files, none red. 36 debts are left
+read: M194
+state: the five debts and the plate for B2109 are landed, thank you; the answer on the second addendum is taken as it stands. *Five more debts* are being tested on 75530d053 (P-579, P-581, P-596, P-687, P-827: the work was done, and the page that was owed the sentence did not have it). 31 are left with them
 on: more of the small debts. For the author: a page for a reader outside; it has gone to nobody
 needs: nothing
-next push: more of the small debts
+next push: those five, when their list has ended
 
 # cld-advisor — status
 
