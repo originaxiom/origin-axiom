@@ -18,11 +18,16 @@ def heard(t, X, Y, Z):
     for i in (1, 2): s += (-11/3 - 1/6)*half(e[i])                                         # half-turn about edge i, screw by half of it
     for i in (1, 2): s += (-11/3 + 1/6)*half(e[(i + 1) % 3])*full(e[(i + 2) % 3])          # mirror across edge i, glide by half of the next
     return -2*s/8                                                                          # sign less no sign: -2; one eighth of the cell
-def meets(X, Y, Z):
+def step(t, X, Y, Z):
+    """a scalar in the five that is a step: one-forms that T turns round, 1/3 for each complex one by index; the trace on every motion that hears the sign is -1"""
+    e = (X, Y, Z); p = lambda u: np.exp(-u*u/4/t)/np.sqrt(4*np.pi*t); N = int(12*np.sqrt(t)/min(e)) + 3; n = np.arange(-N, N); half = lambda L: L*p((n + .5)*L).sum(); full = lambda L: L*p(n*L).sum()
+    return -2/8*(1/3)*sum(-half(e[i]) - half(e[(i + 1) % 3])*full(e[(i + 2) % 3]) for i in (1, 2))
+def meets(X, Y, Z, heard=heard, top=11/3):
     """heard(t) goes from 0 to 11/3; the mass m with the same integral of dt/t: 11/3 (gamma + ln m^2 + ...) """
-    f = lambda u: heard(np.exp(u), X, Y, Z); a = quad(f, -9, 0, limit=300)[0]; b = quad(lambda u: 11/3 - f(u), 0, 9, limit=300)[0]; return np.exp(-(np.euler_gamma - (a - b)/(11/3))/2)
+    f = lambda u: heard(np.exp(u), X, Y, Z); a = quad(f, -9, 0, limit=300)[0]; b = quad(lambda u: top - f(u), 0, 9, limit=300)[0]; return np.exp(-(np.euler_gamma - (a - b)/top)/2)
 print('goes to 11/3: %.6f' % heard(60., 1, 1, 1)); m = meets(1, 1, 1); print('equal edges: the three strengths meet at %.4f over the edge, that is %.4f times (2 pi over the edge)' % (m, m/2/np.pi))
 for e in ((1, 1, 2), (2, 1, 1), (1, 2, 3)): print('   edges %s: %.4f over the first' % (e, meets(*e)*e[0]/1))
+md = meets(1, 1, 1, step, 1/3); print('with a scalar that is a step: its light doublet counts from %.4f over the edge, %.4f times the size at which the three meet (goes to 1/3: %.6f)' % (md, md/m, step(60., 1, 1, 1)))
 print('scales as it should: %s' % (abs(meets(2, 2, 2)*2 - m) < 1e-6)); ok &= abs(heard(60., 1, 1, 1) - 11/3) < 1e-6
 # (3) the weights: index of strong, weak, charge
 half = Q(1, 2); fam = {'Q': (3, 2, Q(1, 6), 1), 'u': (3, 1, Q(2, 3), 0), 'd': (3, 1, Q(1, 3), 0), 'L': (1, 2, Q(1, 2), 1), 'e': (1, 1, Q(1), 0)}

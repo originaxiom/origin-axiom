@@ -32,11 +32,13 @@ def number(d, w, t1):
 if __name__ == '__main__':
     run, cut = sys.argv[1], float(sys.argv[2]); t1 = float(sys.argv[3]) if len(sys.argv) > 3 else 1.0; V, L, signs = paths(run, cut); one = table(L, np.ones(len(L))); f = lambda t: V*np.exp(-t)/(4*np.pi*t)**1.5 + np.exp(-t)*total(one, lambda a, t: 1, t)
     print('%s  volume %.4f, %d closed paths up to %.1f; constant functions: %s' % (run, V, len(L), cut, ' '.join('%.3f' % f(t) for t in (.6, .8, 1.0))))
-    rows = []
+    H = np.eye(2, dtype=int)
+    for m in run.replace('F', 'LP'): H = H @ (np.array([[1, 0], [1, 1]]) if m == 'L' else np.array([[0, 1], [1, 0]]))
+    kept = sum(((H.T @ np.array(s) - np.array(s)) % 2 == 0).all() for s in ((1, 0), (0, 1), (1, 1))); print('   signs on the two records that the run keeps: %d of 3' % kept); rows = []
     for chi in signs:
         d = table(L, chi); d[3] -= 1; rows.append({n: number(d, w, t1) for n, w in W.items()})
-    key = [round(sum(r[n][0] for n in W), 3) for r in rows]
-    for r, k in sorted(zip(rows, key), key=lambda x: x[1]):
-        kept = key.count(k) == 1 or len(set(key)) == 1; a, b = r['forms'], r['spin 3/2']
-        if kept: print('   a sign that the run keeps: E of the forms %.4f (of it the end %.4f, falling by %.1f); of the rest %.4f (%.4f, %.1f); with a direction %.4f' % (a[0] + a[1], a[1], a[2], b[0] + b[1], b[1], b[2], a[0] + a[1] + b[0] + b[1]))
-        else: print('   a sign that the run exchanges with another: left out')
+    def same(r, q): return abs(r['forms'][0] - q['forms'][0]) < 2e-3
+    for r in sorted(rows, key=lambda r: r['forms'][0]):
+        twins = sum(same(r, q) for q in rows) - 1; a, b = r['forms'], r['spin 3/2']                    # the turn exchanges two signs that the run does not keep, and these have equal numbers
+        if kept == 1 and twins: print('   exchanged with another by the run (equal numbers, forms %.4f): not on the records of the history' % (a[0] + a[1])); continue
+        assert kept in (1, 3); print('   kept: E of the forms %.4f (of it the end %.4f, falling by %.1f); of the rest %.4f (%.4f, %.1f); with a direction %.4f' % (a[0] + a[1], a[1], a[2], b[0] + b[1], b[1], b[2], a[0] + a[1] + b[0] + b[1]))

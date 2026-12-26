@@ -11,8 +11,9 @@ matter at the end (letters of the three, charge, tied or free): the same for two
    (2, '1/3', 'tied'): 3
    (3, '-1', 'tied'): 1
    (3, '0', 'tied'): 1
+by the product of the algebra alone, without the rule that the scalar's opposite takes a letter away: tied 8 and 8 of 16, the same: True
 degrees along the history of every mass term add up to three: {3} and {3}
-forces that the sign leaves and the value breaks: 3 for two (the weak ones), 7 for four (they turn colour into something without it)
+forces that the sign leaves and the value breaks: 3 for two (the weak ones), 7 for four (six turn colour into the lone letter, one is neutral)
  3 letters: at the end 1 + 1
  5 letters: at the end 3 + 1
  7 letters: at the end 3 + 3 or 5 + 1
