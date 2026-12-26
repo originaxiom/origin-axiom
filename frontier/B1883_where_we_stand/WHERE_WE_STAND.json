@@ -21,9 +21,9 @@
   "status": "NOT STARTED"
  },
  "map": {
-  "debts": 81,
-  "debts_joined_to_nothing": 67,
-  "nodes": 276,
+  "debts": 51,
+  "debts_joined_to_nothing": 44,
+  "nodes": 246,
   "nodes_that_need_a_path": 136
  },
  "milestones": [
@@ -157,11 +157,6 @@
     "A green full suite on a fresh clone"
    ],
    [
-    "WP-0.6",
-    "STARTED",
-    "The map kept current and complete"
-   ],
-   [
     "WP-0.7",
     "STARTED",
     "Enforcement that enforces"
@@ -190,14 +185,13 @@
    "WP-0.3",
    "WP-0.4",
    "WP-0.5",
-   "WP-0.6",
    "WP-0.7",
    "WP-0.8",
    "WP-0.9",
    "WP-1.9"
   ],
   "not_started": 3,
-  "started": 9
+  "started": 8
  },
  "put_in_by_hand": {
   "by_kind": {
@@ -234,12 +228,12 @@
  "ready_for_the_final_reading": false,
  "register": {
   "by_kind": {
-   "DEBT": 81,
+   "DEBT": 51,
    "LEAD": 160,
    "PROCESS": 86,
    "UNTYPED": 1
   },
-  "open": 328,
+  "open": 298,
   "owner_calls_open": [],
   "points": 939
  },

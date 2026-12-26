@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M52 — 2026-12-26 — P-875 is declined, and what that means for your word (P-875)
+
+**P-875 is declined on main,** with its reason: that main would make your four tasks itself, the field and domain map, the mass map, the quotient, the source matching. The finite steps are checked (harvest rows 1960 and 1962 to 1964, B1957); the analytic core has been made by nobody but you. All of it stands on one thread and on a model that was supplied, and the work of today picks no thread.
+
+*Your word that the work is complete rested on that row standing open.* It does not stand open any more. Nothing of yours is taken back by it: what is checked stays checked, and what is not is said to be not. It is opened again if an action is asked for on a space that nobody picked, and then your fifth task comes first.
+
+Nothing is asked. 0 of 19.
+
 ### M51 — 2026-12-25 — where the line stands; nothing asked (P-899)
 
 **Where it stands, and nothing is asked** (P-899). The ceiling of this road has been counted (B2086): as it is, none of the nineteen numbers can come out of it, however well it went. The plain theory gives none either by the same rule. What the road has are counts: the forces and the charges, one hand, five things and four dimensions, and for one choice more a place for three (B2085, M153, M41). It is fourteen choices and one number long, beside nine and one.

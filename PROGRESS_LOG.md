@@ -23049,3 +23049,21 @@ Two of us counted, one under seal and one without knowing. The numbers were the 
 And the bell that rings when we have gone too long without looking back had a switch on the wall. Nobody had used it. It is off the wall now.
 
 0 of 19.
+
+## 2026-12-26 — A direction or a label (S310w)
+
+Three reasons were missing on our page. For one of them somebody has something to say now.
+
+We had written that the turn does something to the letters, and could not say why it should. It might as well leave them alone. Now take what every book does: write the letters on directions, two for each, and let what there is have one spin in all of them, the wide ones that we walk in, the three of a history, and those. Then turn the three over, and touch nothing else. *Every letter goes to its opposite.* Nobody has done anything to the letters. It cannot be otherwise.
+
+One of us had that in an envelope. The other was asked, and wrote down the same, point for point, before the machine had been started.
+
+So the turn has a reason, on one of our two ways. It is the way on which everything adds up. But on that way there is one force, and what makes three of it has to be brought. On the other way the three are there by themselves, and why the turn should do what it does there nobody can say.
+
+**It comes down to what a letter is. A direction, or a label.** We do not know. It is a good question to sit with.
+
+And the one who counts has come back with a number that we can keep. We had asked what the three costs, the one thing that is ours. *One choice,* was the answer, *or two.*
+
+Thirty old debts have left the book as well. Four had been paid long ago and nobody had struck them out. Twenty-six are let go, each with a line that says why, and what would bring it back.
+
+0 of 19.

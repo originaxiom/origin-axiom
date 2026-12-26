@@ -7,7 +7,7 @@ that still needs a path is in no package, or if the order of work ignores a depe
 ## 1. The state, in numbers
 
 - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 81 debts (C0) and the map's own eleven groupings.
+  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 51 debts (C0) and the map's own eleven groupings.
 - **43 packages** in 8 waves: not started 23, started 19, done 1.
 - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
 - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
@@ -297,7 +297,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The first step:** the register's ranked debts of this class, in order; each closes as one correction arc with a lock on the pages (the pattern of B1859).
 - **Closed when:** the class is empty, or every remaining member is outside the upstream of any claimed prediction; and a gate that, for every arc carrying a correction, checks that each arc depending on it and each page citing it points to the note.
 - **Register:** P-318 (QUEUED), P-618 (QUEUED), P-604 (DONE), P-751 (DONE), P-757 (QUEUED), P-760 (DONE).
-- **Debts (16):** P-092, P-138, P-318, P-319, P-320, P-374, P-426, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827.
+- **Debts (13):** P-138, P-318, P-319, P-320, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827.
 - **The audit's findings (7):** P1, P2, P3, P4, P5, P6, P7.
 
 **WP-0.2 — Debts that bear on current work** (DERIVE; STARTED; owner: main)
@@ -305,8 +305,8 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The question:** Do the value frame's candidate and the live prediction rest on anything unchecked?
 - **The first step:** P-355 first (the lepton–down identity's lines), with the agy lane's Theorem D verified on main.
 - **Closed when:** the class is empty.
-- **Register:** P-355 (QUEUED), P-747 (DONE).
-- **Debts (22):** P-355, P-384, P-446, P-448, P-516, P-517, P-524, P-542, P-557, P-586, P-596, P-597, P-610, P-687, P-688, P-786, P-852, P-864, P-865, P-869, P-875, P-876.
+- **Register:** P-355 (DECLINED), P-747 (DONE).
+- **Debts (9):** P-516, P-524, P-596, P-610, P-687, P-864, P-865, P-869, P-876.
 - **The audit's findings (5):** V1, V2, V3, V4, V5.
 
 **WP-0.3 — Checks that cannot fail, instruments and seal claims** (DERIVE; STARTED; owner: main)
@@ -314,7 +314,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The question:** Can every lock under a banked result fail?
 - **The first step:** the register's ranked debts of this class.
 - **Closed when:** the class is empty.
-- **Debts (14):** P-233, P-239, P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-670, P-808, P-811, P-817, P-821.
+- **Debts (10):** P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-808, P-811, P-821.
 - **The audit's findings (10):** L1, L2, L3, L4, L5, L6, L7, L8, L9, L10.
 
 **WP-0.4 — Unverified premises and seat results under banked results** (VERIFY; STARTED; owner: main)
@@ -322,14 +322,14 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The question:** Does a banked structural result rest on a seat's word?
 - **The first step:** the register's ranked debts of this class.
 - **Closed when:** the class is empty.
-- **Debts (14):** P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-698, P-781.
+- **Debts (6):** P-135, P-156, P-334, P-430, P-492, P-571.
 
 **WP-0.5 — A green full suite on a fresh clone** (DERIVE; STARTED; owner: main)
 
 - **The question:** Does everything reproduce for a reader with only the repository?
 - **The first step:** the two standing failures (P-239), then each review's fresh-clone run.
 - **Closed when:** zero failures on a fresh clone at the seal's commit.
-- **Register:** P-239 (QUEUED).
+- **Register:** P-239 (DECLINED).
 - **Debts (1):** P-810.
 - **The audit's findings (2):** R1, R2.
 
@@ -339,7 +339,6 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The first step:** fold the map's rebuild into the views step (P-754); extend layer 8 to the lanes' proofs one by one as they are verified.
 - **Closed when:** the map's builder passes at every landing, and no prediction has an upstream node outside it.
 - **Register:** P-754 (DONE), P-748 (QUEUED).
-- **Debts (1):** P-253.
 
 **WP-0.7 — Enforcement that enforces** (DERIVE; STARTED; owner: the advisor seat (cld-advisor) builds, as patches in its relay; main verifies with planted cases the seat has not seen, and lands; the web seat is asked to read it cold)
 
@@ -383,7 +382,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The first step:** the verdict schema first: a declared domain (one thread, a named set, all threads of a kind, the weave), how a census was reduced to one row, and a list of what was removed from the carrier, each entry graded forced, computational or chosen. Then the closure map's own refusal (a weave result resting on a thread) carried to the arcs' dependency graph.
 - **Closed when:** the planted violation is refused; every arc upstream of a claimed prediction carries the fields; each weave-domain arc commits the same computation on a second thread; a chosen truncation is counted in the input budget.
 - **Register:** P-755 (DONE), P-757 (QUEUED).
-- **Debts (2):** P-883, P-884.
+- **Debts (1):** P-883.
 - **The audit's findings (6):** X4, W1, W2, W3, W4, W5.
 - **Relayed rulings:** the claim; the weave discipline; the fork inside it; the gap, for every seat.
 
@@ -791,22 +790,22 @@ A sentence that is cut to fit ends in […]; the whole sentence, with every cond
 |---|---|---|---|---|---|
 | G:ROOT | Given GM3, GM4, SE1 and SE2 the root is m004, the figure-eight knot complement. A conditional reconstruction […] | G:SE1, G:SE2 | WP-1.4, WP-1.5 | G:GM3, G:GM4 | — |
 | W:INDEX3 | Given Λ and the uniform unit, the chiral three is a four-dimensional index (±3) on the weave's own surface […] | G:GM5c, TAG:LAMBDA, TAG:UNIT | WP-1.4, WP-1.7, WP-2.3 | G:GM1, G:GM2 | P-610 |
-| MC:ALG | The gauge algebra su(3) ⊕ su(2) ⊕ u(1)³. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
-| MC:CUBIC | Matter mass sits in the cubic of the 27. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
-| MC:END | The cascade terminates, and every registered selection function ends at the same algebra. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
-| MC:Y | The hypercharge direction; its normalisation is underivable by homogeneity. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374 |
-| MC:Z6 | The global form [SU(3) × SU(2) × U(1)]/ℤ₆, at the primitive normalisation of hypercharge only. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-374, P-581 |
+| MC:ALG | The gauge algebra su(3) ⊕ su(2) ⊕ u(1)³. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
+| MC:CUBIC | Matter mass sits in the cubic of the 27. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
+| MC:END | The cascade terminates, and every registered selection function ends at the same algebra. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
+| MC:Y | The hypercharge direction; its normalisation is underivable by homogeneity. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | — |
+| MC:Z6 | The global form [SU(3) × SU(2) × U(1)]/ℤ₆, at the primitive normalisation of hypercharge only. | G:SE1, G:SE2, MC:HYP | WP-1.4, WP-1.5, WP-1.8 | G:GM3, G:GM4 | P-581 |
 | FA:F1 | the frame: B1656's four-channel coupling (B1644/B1736 form), sector residues on a flat line, the end norm […] | TAG:LAMBDA | WP-1.7 | G:GM1, G:GM2, G:GM4 | — |
 | FA:F2 | the sector charges (q_L, q_R) of up, down, lepton and the LL pair. | TAG:LAMBDA | WP-1.7 | — | — |
 | FA:F3 | the F_10 direction's components and scalar in closed form, given the direction. | B:FRAME | WP-4.7 | — | — |
 | FA:F4 | L_2 as a function of tau (the horocycle of length 2). | A:A07 | WP-2.3 | — | — |
 | FA:F5 | Vol(m004) as a number. | G:SE1, G:SE2 | WP-1.4, WP-1.5 | G:GM3, G:GM4 | — |
-| FA:F6 | the GUT normalisation of hypercharge (the tree weak angle at unification). | MC:HYP | WP-1.8 | — | P-374 |
+| FA:F6 | the GUT normalisation of hypercharge (the tree weak angle at unification). | MC:HYP | WP-1.8 | — | — |
 | FA:F7 | the mirror relation Y((a,-b), -conj tau) = P conj(Y) P (theta-bar -> -theta-bar). | A:A04, A:A07 | WP-2.3, WP-3.4 | — | — |
-| V:SIX | The six mass ratios at the principled end pass a sealed screen. A level-1 reading: the quark four are not […] | A:A01, A:A02, A:A03, A:A04, A:A05, A:A07, A:A08, A:A09, A:A10, A:A11, A:A12, B:FRAME, S:S01, S:S02, S:S03, TAG:LAMBDA | WP-1.4, WP-1.5, WP-1.7, WP-2.1, WP-2.3, WP-2.5, WP-3.4, WP-4.1, WP-4.3, WP-4.7 | G:GM1, G:GM2, G:GM4 | P-355, P-384, P-446, P-517, P-586, P-596 |
+| V:SIX | The six mass ratios at the principled end pass a sealed screen. A level-1 reading: the quark four are not […] | A:A01, A:A02, A:A03, A:A04, A:A05, A:A07, A:A08, A:A09, A:A10, A:A11, A:A12, B:FRAME, S:S01, S:S02, S:S03, TAG:LAMBDA | WP-1.4, WP-1.5, WP-1.7, WP-2.1, WP-2.3, WP-2.5, WP-3.4, WP-4.1, WP-4.3, WP-4.7 | G:GM1, G:GM2, G:GM4 | P-596 |
 | T:RE | The two σ-fixed fibres carry involutions of opposite class, exactly; which of them is the tube is fixed by […] | T:FRAMING | WP-4.1 | G:GM2, G:GM4 | — |
 | T:RULE | Granted the framing, τ at a point of the circle is the conformal modulus of the fibre at that point of the […] | T:FRAMING | WP-4.1 | G:GM2, G:GM4 | — |
-| PR:P9 | The extra neutral boson of the closing is not gaugeable on a chiral spectrum as it stands: the programme […] | MC:HYP | WP-1.8 | — | P-374 |
+| PR:P9 | The extra neutral boson of the closing is not gaugeable on a chiral spectrum as it stands: the programme […] | MC:HYP | WP-1.8 | — | — |
 | FL:20 | No route by which a frame earns its dictionary: every positive is a READING while FK11 is UNEARNED (KIND_TABLE […] | none | — | — | — |
 
 ### The premises are in series
@@ -843,15 +842,14 @@ feeds every row.
 
 | package | debts |
 |---|---|
-| WP-0.1 False or stale statements in foundation and front documents | 16: P-092, P-138, P-318, P-319, P-320, P-374, P-426, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827 |
-| WP-0.2 Debts that bear on current work | 22: P-355, P-384, P-446, P-448, P-516, P-517, P-524, P-542, P-557, P-586, P-596, P-597, P-610, P-687, P-688, P-786, P-852, P-864, P-865, P-869, P-875, P-876 |
-| WP-0.3 Checks that cannot fail, instruments and seal claims | 14: P-233, P-239, P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-670, P-808, P-811, P-817, P-821 |
-| WP-0.4 Unverified premises and seat results under banked results | 14: P-057, P-091, P-117, P-135, P-156, P-263, P-310, P-316, P-334, P-430, P-492, P-571, P-698, P-781 |
+| WP-0.1 False or stale statements in foundation and front documents | 13: P-138, P-318, P-319, P-320, P-427, P-579, P-581, P-589, P-618, P-643, P-733, P-813, P-827 |
+| WP-0.2 Debts that bear on current work | 9: P-516, P-524, P-596, P-610, P-687, P-864, P-865, P-869, P-876 |
+| WP-0.3 Checks that cannot fail, instruments and seal claims | 10: P-602, P-603, P-605, P-607, P-608, P-609, P-653, P-808, P-811, P-821 |
+| WP-0.4 Unverified premises and seat results under banked results | 6: P-135, P-156, P-334, P-430, P-492, P-571 |
 | WP-0.5 A green full suite on a fresh clone | 1: P-810 |
-| WP-0.6 The map kept current and complete | 1: P-253 |
 | WP-0.7 Enforcement that enforces | 8: P-757, P-772, P-777, P-806, P-812, P-816, P-820, P-881 |
 | WP-0.8 Errors in the mathematics or its code | 1: P-804 |
-| WP-0.11 The weave discipline, mechanised | 2: P-883, P-884 |
+| WP-0.11 The weave discipline, mechanised | 1: P-883 |
 | WP-0.12 The count as an output, and the map on the desk | 1: P-773 |
 | WP-1.9 The register, the deck and the join between states | 1: P-839 |
 

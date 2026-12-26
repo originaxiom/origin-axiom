@@ -66,7 +66,7 @@ Then the turn does different things at its two special points, and the line has 
 
 **With the letters' own changes the line picks four and one, and not three and two.** So the clause about sorts does more here than keep a list tidy: three and two rests on it.
 
-*And if a hand is asked,* so that dimensions in which the two hands cancel do not count, five letters with none or two turned stay; but every even number of letters with four turned has one number too, and it is two; and for a turn of any kind **five letters with all five turned come in, with four dimensions, and there the measure stands on the history itself.** *In four dimensions* the force's own moves still have five letters with none or two turned and no other case.
+*And if a hand is asked,* so that dimensions in which the two hands cancel do not count, five letters with none or two turned stay; but every even number of letters with four turned has one number too, and it is two; and for a turn of any kind every odd number of letters from five on with five turned has one, and it is four (agy-002); **among them five letters with all five turned, where the measure stands on the history itself.** *In four dimensions* the force's own moves still have five letters with none or two turned and no other case.
 
 ## 2. What is left
 
@@ -92,7 +92,18 @@ Then the turn does different things at its two special points, and the line has 
 
 As the textbook has it the plain theory cannot use this: it has no turn, all its matter has one hand, and there four and one passes as well as three and two. **But take one further direction and fold it, y to -y.** Its forms with their one direction, times the letters, have the very same odd changes as one direction of a history. *So the same theorem holds there: five letters, two turned, four dimensions, the force of the Standard Model, and one whole family.* It needs no records, no moves and no history.
 
-**So the parting is not the history's.** It comes from a turn that takes directions over, and any fold has that. *What is the history's own is again how many of each: three.* It was the same with the scalars and with the one hand (sm3, B2088, B2082). How long the list of that theory is, and how many lines more the history's three costs beside it, nobody has counted; it is asked (M161).
+**So the parting is not the history's.** It comes from a turn that takes directions over, and any fold has that. *What is the history's own is again how many of each: three.* It was the same with the scalars and with the one hand (sm3, B2088, B2082). 
+
+**What the three costs, strictly** (agy-002, M161; in, row 2330).
+
+| | to the forces and three families | to what gives mass |
+|---|---|---|
+| the plain theory in four dimensions | 8 and the three | 12 and the three |
+| one folded direction, without the letters' changes, a 5 put in | 11 or 12 and the three | 13 to 15 and the three |
+| **one folded direction, the same algebra** | **13 or 14 and the three** | **14 or 15 and the three** |
+| **the history** | **15 and none** | **16 and none** |
+
+*Eleven lines are the same.* The history puts in four that the fold does not: two records and the tick, a space over a surface, an odd closing that done twice is nothing, and just three waves. The fold puts in one or two for the direction and its folding, and that there are copies, and the three. **So the three costs one choice, or two.** *And the plain theory gains nothing by the fold:* if it takes its parting from the theorem it is longer than without, at both ends. (Whether hands that cancel count is no line of its own; that the letters' own changes are shut out is one, and the fold needs it too.)
 
 ## 3b. How many numbers stay free
 
@@ -120,7 +131,7 @@ As the textbook has it the plain theory cannot use this: it has no turn, all its
 ## What stands against it
 
 1. **The line that does the work was chosen among lines by what it gives** (sm2). *The least number of letters with charged matter of one hand* gives five, and nothing turned. *The measure stands on the history itself* gives all five turned, or four letters and two dimensions. Each is as simple. For this one: it was there before anybody asked it for three and two.
-2. That the turn does something is there only to shut out the case that the line had given until now (sm3). That it is one of the force's own moves has a meaning of its own.
+2. That the turn does something is there only to shut out the case that the line had given until now (sm3). *For the way with all letters turned there is a reason since (B2097), and not for this one.* That it is one of the force's own moves has a meaning of its own.
 3. Matter as the odd changes of places, without the letters' own, carries the parting, and has no reason.
 4. The parting is not the history's (section 3a).
 5. *It is known what one wanted to find.*

@@ -65,11 +65,13 @@
 | **takes two over** | **the turn itself** | up to a sign | **15** | **16** |
 | takes all five over | as in the first row | **yes, on the history itself** | 15, or 14 said more tightly | 17, or 16 |
 | *the plain theory* | *put in* | | *8 and the three* | *12 and the three* |
-| *the plain theory with one direction more, folded* | *the fold itself, by the same theorem (sm3)* | *up to a sign* | *not counted yet, and the three* | |
+| *the plain theory with one direction more, folded* | *the fold itself, by the same theorem (sm3)* | *up to a sign* | *13 or 14, and the three* | *14 or 15, and the three* |
 
 *Counted strictly by agy-002, who gains nothing by it* (M153, M157, M159, M160; rows 2320 and 2325). *In the second row it had two lines less at first; it has conceded line 12* (B2095, section 1a), *and by its own rule lines 10 and 11 are two, since either can be refused alone* (sm2, sm3). One more in each of the history's rows if line 5 is charged twice. **The ways lie within one choice of one another, and the count has moved by one three times.**
 
-**What of this is the history's own?** One further direction, folded, has the same theorem as the second way, with one family (sm3; B2095, section 3a). *So that five are three and two comes from a turn, and any fold has one. What only a history brings is that there are three families.*
+**What of this is the history's own?** One further direction, folded, has the same theorem as the second way, with one family (sm3; B2095, section 3a). *So that five are three and two comes from a turn, and any fold has one. What only a history brings is that there are three families,* **and that costs one choice, or two** (agy-002, M161, row 2330): *beside the fold with the same algebra, four lines of the history's stand for one or two of the fold's, the copies, and the number three.*
+
+**Which of the ways? It hangs on what a letter is** (B2097; main under seal, agy-exp blind, M134). *If letters are directions of a spin like all others,* a turn of the history's three takes every letter to its opposite, and cannot do otherwise; that is the third way: the measure stands on the history itself, a field can be its own opposite, no thing can be matter but only a change, and what parts the one force has to be put in. *If letters are labels that a force mixes,* the turn may take two over, and the known forces are there; but why it should nobody can say. **The one has a reason for the turn and none for three and two; the other has three and two and no reason for the turn.**
 
 **The first distinction or the second.** If all five letters are turned, most of the page is one distinction, odd and even: what moves a place is matter, what moves a letter is the force or a scalar (B2091; sm3 blind). If two are turned, three letters are told from two, and the forces are there. *A turn that is nothing when done twice can do the one or the other, and not both.*
 
@@ -94,7 +96,7 @@
 
 1. **Line 13 is the whole of it, and it has no reason.** *A place for three generations, and not a reason* (sm2, on B2085). There is a candidate, found by two of us, each alone: a change that leaves the law and not the state of the world costs nothing if it varies slowly, so it is a light wave with just that change's charge. sm2 has three things against it: such waves couple only by their differences, and then nothing gives them mass; with gravity a field of spin 3/2 takes them up; and the changes are symmetries of the law without lengths, where they do nothing, and not of the one that has the waves.
 2. **Line 4 does most of the work, and it has no reason either.** Why should exactly one number of dimensions be left? *It was chosen among lines as simple, by what it gives* (sm2). The least number of letters with charged matter of one hand gives five, and nothing turned; that the measure stands on the history itself gives all five turned, or four letters and two dimensions. *And it is the old words and not quite the old line:* it picked one number, and now it picks two at once (sm3). For it: it was there before anybody asked it for three and two.
-3. **Why the turn should do something to the letters nobody can say.** That line is there to shut out the case that line 4 had given until now (sm3).
+3. **Why the turn should do something to the letters nobody can say, in the second way.** That line is there to shut out the case that line 4 had given until now (sm3). In the third way there is a reason (B2097), and there three and two are put in.
 4. The ground itself, the single tick, does not give three families (line 9).
 5. Many scalars are on the list that nobody has seen, four doublets too many and three coloured triples among them. That they are heavy fits with line 5; why one doublet is not, nobody can say, here or in the plain theory.
 6. In a law without lengths the three do nothing (P-930). And line 5 is a premise, which main took from a question of the author's, and no rule.

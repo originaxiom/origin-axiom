@@ -157,7 +157,7 @@ def check(text: str, root: pathlib.Path = ROOT, leads_text: str | None = None, t
         if not where or not point:
             fails.append(f"{pid}: empty point or where"); continue
         if disp == "DONE":
-            for arc in re.findall(r"\bB(\d{3,4})\b", where):
+            for arc in re.findall(r"(?<![:\w])B(\d{3,4})\b", where):      # agy:B1761 or sm:B1384 is an arc on that seat's branch (2026-12-26, P-384)
                 if f"B{arc}" not in frontier:
                     fails.append(f"{pid}: DONE names B{arc}, no frontier directory")
             for path in PATH_RE.findall(where):

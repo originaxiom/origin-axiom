@@ -60,6 +60,8 @@ of degree one and three have to vanish. The first product begins with degree fiv
 - *It takes a half off the list:* matter is one field with all thirty-two products of the letters, and no even half has to be chosen.
 - *Main's reason, for what it is worth:* a law of motion pairs a field with its opposite, and the measure pairs just degree one with degree two.
 
+*(Since then, B2097: that all letters are turned is what a turn of three directions does, if letters are directions of a spin like the others; and what is its own opposite asks the turn to take an odd number of them over.)*
+
 ## 4. Without that wish: groups of changes
 
 If T leaves the letters, B2085's clause can go in another way. *Changes can be done one after the other, and that is a change again;* so a list of changes that are there is a group.

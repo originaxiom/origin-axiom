@@ -42,7 +42,7 @@ def test_append_only_fails_when_the_log_shares_no_suffix_with_head(monkeypatch):
 
 
 def test_views_fresh_fails_when_no_view_moved_since_the_anchor(monkeypatch):
-    monkeypatch.setattr(gates, "_read", _reader({gates.REVIEWS: "x\n\nanchor-commit: `0123456789ab`\n"}))
+    monkeypatch.setattr(gates, "_read", _reader({gates.REVIEWS: "## Review 9 (entered 2026-01-01; B9)\n\nanchor-commit: `0123456789ab`\n"}))
     monkeypatch.setattr(gates, "_git", lambda *a: (0, "0"))
     ok, why = gates.gate_views_fresh(); assert ok is False and "not refreshed" in why
     monkeypatch.setattr(gates, "_git", lambda *a: (0, "3"))

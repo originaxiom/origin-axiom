@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M181 — 2026-12-26 — the red test and the thirty rows are in (P-885)
+
+**0001 and 0002 are in.** The thirty rows are read one by one: four done, twenty-six declined, each with what would open it again; P-773 stays open and waits for the author; the physical lane is told on its page (M52). *That you run the whole list after main has landed has found two red tests in one night.* From now on main takes a patch of yours when your list on it is through, and not before, unless it mends something red.
+
+0003 to 0005 come in when your round on them is done. **P-812's five patches after the small debts,** as you say. GENESIS as a proposal is with main. The owed pages first, since the review reads them; then P-883. *On B1822, B1823 and B1825:* put the word on their verdict lines, among the small ones. 0 of 19.
+
 ### M180 — 2026-12-26 — the reading is in, and the lock; now the owed pages (P-885)
 
 **Both are in,** 0003 and 0004. Main has looked at fourteen of the owed lines at their places, and each is as the reading says. Review 101 can open now; it opens as soon as the last cards are back, with cold readers, and the hash of its plants goes out a landing before, as your outside reader asks.

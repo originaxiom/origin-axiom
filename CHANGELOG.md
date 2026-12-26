@@ -1,5 +1,14 @@
 # Changelog
 
+## S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)
+
+- **B2097** (PROVED; main under seal, agy-exp blind, M134, row 2329): with one spin in all directions, the letters' among them, a turn of a history's three takes every letter to its opposite, and cannot act otherwise; a field that is its own opposite asks the turn to take an odd number over. A reason for the way of the argument in which all letters are turned, and none for the other.
+- **`docs/THE_ARGUMENT.md`:** the two ways differ in what a letter is, a direction or a label.
+- **What the three costs** (agy-002, M161, row 2330): one choice, or two, beside one folded direction with the same algebra; the plain theory gains nothing by the fold.
+- One red test on main mended (the builder's).
+- **Thirty debts have left the register** (the builder's patch, read row by row): P-092, P-310, P-384 and P-426 are done, twenty-six are declined, each with what would open it again. P-773 waits for the author.
+- Notes M136 (agy-exp), M57 (sm3, hostile), M162 (agy-002, strict), M52 (the physical lane), M181 (the builder). Rows 2329 and 2330. Pins moved.
+
 ## S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)
 
 - **B2095, section 3b** (main under seal, agy-exp blind, M132, row 2328): as books write a theory the list on which the argument rests leaves 20,748 to 28,265 free numbers, about ten times what is left where the turn leaves the letters; in the history's own language two or three at the most, and up to fifteen with laws that ride on the volume.

@@ -20352,13 +20352,14 @@
   "B2095": {
    "slug": "if the turn alone acts on the letters and is one of the forces own moves exactly one number of further dimensions is left for five letters with two of them turned and in no other case and it is four",
    "motifs": [
+    "closing",
     "wrt_quantum"
    ],
    "refs": [],
    "obstacle": "measure",
    "obstacle_conf": 6,
    "status": "banked",
-   "domain": "quantum"
+   "domain": "topology"
   },
   "B2096": {
    "slug": "one sentence leaves two numbers where books have thousands what costs something is how far the law done twice is from nothing but the history cannot say it nor any cost and by it the three families are alike",
@@ -20371,6 +20372,17 @@
    "obstacle_conf": 2,
    "status": "banked",
    "domain": "physics"
+  },
+  "B2097": {
+   "slug": "if what there is has one spin in all directions the letters among them a turn of a historys three takes every letter to its opposite and cannot act otherwise and what is its own opposite asks it to do something",
+   "motifs": [
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 8,
+   "status": "banked",
+   "domain": "quantum"
   },
   "B209": {
    "slug": "ktheory classical quantum boundary",

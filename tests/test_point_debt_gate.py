@@ -147,3 +147,13 @@ def test_the_brainstorm_rules_fire_on_planted_copies(tmp_path):
     assert before, "the planted row did not fail rule 9 to begin with"
     assert not [x for x in after.stdout.splitlines() if x.strip().startswith("FAIL " + pid + ":") and "rule 9" in x], \
         "a DRAFT-DECLINED row still fails rule 9"
+
+
+def test_an_arc_on_a_seats_branch_is_not_asked_for_on_main(tmp_path):
+    """2026-12-26 (P-384): a DONE row may name agy:B1761, an arc of the agy lane's branch; B1761 alone has to be here"""
+    text = REGISTER.read_text(encoding="utf-8")
+    done = next(l for l in text.splitlines() if l.startswith("| P-") and "| DONE |" in l)
+    r = _run(text.replace(done, done.replace("| DONE | ", "| DONE | (agy:B9997) ", 1)), tmp_path)
+    assert "B9997" not in r.stdout
+    r = _run(text.replace(done, done.replace("| DONE | ", "| DONE | (B9997) ", 1)), tmp_path)
+    assert r.returncode == 1 and "DONE names B9997, no frontier directory" in r.stdout

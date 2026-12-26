@@ -1,0 +1,15 @@
+# Why the turn does something to the letters (main, sealed 2026-12-26, 03:52 +0100, before any program and before anybody was asked)
+
+sm2 (M50) names three reasons that the argument lacks: why matter is what changes, why exactly one number of dimensions, why the turn does something to the letters. **For the third there may be one.**
+
+**1. If the letters are directions of a spin like all the others.** The products of N letters are what a spin in 2 N directions is written on; every book on Spin(10) has it so. Let what there is have one spin in all directions: the D further ones, the history's three, the letters' 2 N. For each direction there is one element of Clifford's algebra, and all of them anticommute. The turn takes the history's three directions to their opposites and leaves all others alone, the letters' too. On what has the spin it acts as the product of the three elements, up to a number. **That product anticommutes with every element outside of the three. So it takes every letter to its opposite: on a product of k letters it does (-1)^k,** and at the same time tells the two hands of the further dimensions apart. *Nothing is done to the letters' directions, and yet to the letters.* And there is no other way: D + 3 + 2 N is odd, and in an odd number of directions a turn over is fixed up to a number.
+
+**2. So of the three ways of B2091 the third, all letters turned, is what a turn does,** if letters are directions. The first, no letter turned, is this one times the element of all letters' directions together.
+
+**3. If it is its own opposite.** The least thing with a spin in 4 + 3 + 10 directions is real. Then T is real, and T done twice is 1 or -1 and no other number. With the product of three alone it is 1. If T does a move of the letters besides, half a turn in m' of their planes, T done twice is (-1)^m'. **So that the turn done twice is nothing asks that m' be even: one of the force's own moves.** And to do nothing at all to the products of the letters T would have to have m' = N, odd, and then done twice it is -1. *So of a thing that is its own opposite the turn has to take an odd number of letters over: it has to do something.*
+
+**4. What comes with it:** three directions and N letters turned, N odd: the measure stands on the history itself. In four dimensions and without an anomaly m' = 0. No thing with an odd number of letters stands, so that matter is the changes (B2091, theorem 2).
+
+**5. What it does not give:** three and two. With m' = 2 three letters are taken over in all, and that has an anomaly in four dimensions. So the turn cannot part the letters in this reading, and in the other, where the letters are labels that a force mixes, it can (B2095) and nothing says why it should.
+
+**6. What I do not trust:** that the letters should be directions is a reading; their group would be Spin(10) and not SU(5). And matter in this line is not the least thing but a change, with the history's own spin beside; whether 3 holds for it has to be done by itself.

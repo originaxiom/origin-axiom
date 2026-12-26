@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (171) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 803 arcs.**
+**POOL = declared-law (172) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 804 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -289,7 +289,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1839` | NEGATIVE | S | | THE END CARD (P-421's decider; sealed c70b356f0; output committed unread at 1d218f158): with the end the exact horoball norm at one free level L_max + delta, the six reac… |
 | `B1841` | PROVED | S | | THE PRINCIPLED-ENDS CARD (sealed 29b0e5b39; output committed unread at aba2bddd6): at B1840's principled entry E4 = L_2 - pi/2 (the area-4 horocycle) the six reach chi2_s… |
 
-## §6 the observer — one bit, priced (236)
+## §6 the observer — one bit, priced (237)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -535,6 +535,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2080` | PROVED | L | | THE THREE WAVES OF MATTER WITH A DIRECTION ARE WAYS IN WHICH A CLOSED HISTORY CAN CHANGE (PROVED for what they are; data-free): for every m from 2 on the history of three… |
 | `B2082` | PROVED | L | | COUNTED BY THE SAME RULES THE PLAIN THEORY PUTS IN TEN CHOICES AND ONE WHOLE NUMBER, AND THE CLOSED HISTORIES SIXTEEN AND ONE (PROVED for its two theorems; the counts by … |
 | `B2083` | PROVED | L | | THAT ALL OF MATTER HAS ONE HAND NEED NOT BE PUT IN (PROVED; data-free): a motion that turns the three directions of a closed odd history over, and leaves D further ones, … |
+| `B2097` | PROVED | L | | WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind; data-free): if what there is has one spin in all directions, the further ones, a history's three… |
 
 ## §2 the object — arithmetic and geometry (66)
 

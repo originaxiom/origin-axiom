@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1793** |
-| words of findings prose | **1,721,890** |
+| research arcs with findings | **1794** |
+| words of findings prose | **1,723,715** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1793** (100.0 %) |
+| arcs carrying an authored verdict | **1794** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1281 |
+| PROVED | 1282 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2096`** (2043 words, 0 locks)  
-“WHAT COSTS SOMETHING (PROVED; most of it agy-exp's, from a note that nobody had asked for, the sentence sm2's and main's, each alone; data-free): let what costs something be how far the law done twice is from nothing; then the scalars' motion, their coupling to the force and their potential come from one sentence, and two free numbers are left for the force and the letters' scalars, where books have thirty-six, five if every kind of change may have a weight of its own, three with the law and its opposite together and a size; the plain theory can have the sentence too and is left with the same two; the least is where the law done twice is nothing, among those places the laws of the history's own language; a history by itself can say no cost that changes smoothly, since a rule of complex numbers without opposites that is not constant takes every value, though it can say a count; of the 129 changes of the letters only the force's 24 have an opposite that is a change again; around a lowest value of the second form 64 of 130 directions cost nothing; and by this sentence the three families are alike in everything, which they are not in the world.”  
-`B2096_one_sentence_leaves_two_numbers_where_books_have_thousands_what_costs_something_is_how_far_the_law_done_twice_is_from_nothing_but_the_history_cannot_say_it_nor_any_cost_and_by_it_the_three_families_are_alike/FINDINGS.md`
+**PROVED — `B2097`** (1554 words, 0 locks)  
+“WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind; data-free): if what there is has one spin in all directions, the further ones, a history's three and two for each letter, then a turn that takes the three to their opposites takes every letter to its opposite, (-1)^k on k letters, times the hand of the further directions, and up to a number it cannot act otherwise; and if a field is its own opposite, in four further directions, the turn takes an odd number of letters over, so that it cannot do nothing, whatever it does besides is one of the force's own moves, and the measure stands on the history itself; that is a reason for the way of the argument in which all letters are turned, where without an anomaly nothing comes besides, and none for the way in which two are; three and two do not come from it, and one folded direction does the same.”  
+`B2097_if_what_there_is_has_one_spin_in_all_directions_the_letters_among_them_a_turn_of_a_historys_three_takes_every_letter_to_its_opposite_and_cannot_act_otherwise_and_what_is_its_own_opposite_asks_it_to_do_something/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

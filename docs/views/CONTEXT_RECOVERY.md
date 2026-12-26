@@ -58,6 +58,7 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 **One turn for both (B2094):** close the history with an axis of order three, and the turn is nothing only when done six times. Then its cube is odd and even and its square is threefold, the whole adds up, and what is left is the force of the Standard Model; as long as it has to add up on the history itself, no other order of the axis gives it, and the single tick closes flat just so. But the axis is put in, and there is one family and not three: any axis parts the three directions, whatever the letters do.
 **Five, two and four by one line (B2095):** let the turn be nothing when done twice, and one of the force's own moves; let it do something to the letters, and let nothing else act on them; and ask, as before, for exactly one number of further dimensions. There is one case: five letters, two of them turned, and four dimensions; and what is left is the force of the Standard Model with three whole families. *But that the five are three and two is not a history's doing:* a single direction that is folded has the same theorem, with one family. What only a history brings is that there are three. Strictly counted it puts in sixteen choices and no number where plain SU(5) puts in twelve and the three. Why exactly one number should be left nobody can say.
 **What costs something (B2096):** let what costs something be how far the law done twice is from nothing. For the force and the scalars that change the letters two numbers are left then, where books have thirty-six. But any theory can say that sentence which has a length on its letters; a history by itself can say no cost that changes smoothly, only a count. And by that sentence the three families would be the same in everything, which they are not.
+**Why the turn acts on the letters (B2097):** if letters are directions of a spin like all others, a turn of three directions takes every letter over, and it cannot do otherwise; and if a field is its own opposite, the turn cannot leave the letters alone. That is a reason for the way in which all five are turned, where the whole adds up and one force is left. For the way in which two are turned, and the known forces are there, no reason is known. So the two ways differ in what a letter is: a direction, or a label.
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** *[since the night of 2026-12-25 it needs a form at each of the two special points, since a form of the whole space cannot help there (B2087); so six has lost by it, and four has gained: up to ten dimensions four stands alone, forms of the whole space let in or not.]* Let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It holds with nothing on the two records, and it is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): three ticks, with any further adds at one place, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two first-order bendings into one more dimension, and there something light can see where it is. Matter has the shape of such a change and is none, since a change of a length has no charge. If it were said to be one all the same, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
@@ -93,24 +94,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1793 |
-| … PROVED | 1281 |
+| arcs with a verdict file | 1794 |
+| … PROVED | 1282 |
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 939 |
-| … “QUEUED” | 324 |
+| … “QUEUED” | 294 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 595 |
-| … “DECLINED” | 16 |
-| harvest rows (the last number) | 2328 |
+| … “DONE” | 599 |
+| … “DECLINED” | 42 |
+| harvest rows (the last number) | 2330 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2097 | PROVED | “WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind; data-free): if what there is has one spin in all directions, the further ones, a history's three and two for each letter, then a turn that takes…” |
 | B2096 | PROVED | “WHAT COSTS SOMETHING (PROVED; most of it agy-exp's, from a note that nobody had asked for, the sentence sm2's and main's, each alone; data-free): let what costs something be how far the law done twice is from nothing; t…” |
 | B2095 | PROVED | “FIVE LETTERS, TWO OF THEM TURNED, AND FOUR DIMENSIONS, BY ONE LINE (PROVED; agy-002's, made again by main; data-free): if the turn along a closed odd history takes m of N letters to their opposites and nothing else acts…” |
 | B2094 | PROVED | “ONE TURN CAN HOLD BOTH DISTINCTIONS, IF IT IS NOTHING ONLY WHEN DONE SIX TIMES (PROVED; main under seal, agy-exp blind with a proof for every order; data-free): on a closed odd history closed with an axis of order n, wi…” |
@@ -122,13 +124,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2088 | PROVED | “ALL THAT CAN STAND, IF ALL THAT CAN STAND DOES (PROVED for the list; the principle is a premise, main's reading of a question of the author's; found blind by agy-exp; data-free): of the changes of the one algebra of a c…” |
 | B2087 | PROVED | “WHAT SITS ON THE TWO RECORDS IS FELT AT NO PLACE OF A CLOSED ODD HISTORY (PROVED for its theorems; main's, under seal, found blind by agy-exp and by the web seat, and read hostilely by sm2; data-free): the two special p…” |
 | B2086 | NEGATIVE | “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every ter…” |
-| B2085 | PROVED | “EVERYTHING THAT CAN CHANGE IN A CLOSED HISTORY'S FORMS AND N LETTERS TAKEN AS ONE ALGEBRA (PROVED; the thought the SM seat's; data-free): a change that leaves the law standing sends the places to anything and the letter…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 121)
 
 - **P-939** (LEAD, 2026-12-26) — “WHY SHOULD THE TURN DO SOMETHING TO THE LETTERS? (One of the three reasons that the argument lacks, sm2's M50; the others are why matter is what changes, and why exactly one number of dimensions.) In…”
 - **P-938** (LEAD, 2026-12-26) — “IS THERE A REASON FOR THREE AND TWO IN THE LIST OF ALGEBRAS OF CHANGES? This line's algebra is made of a history's three directions and of three and five things that anticommute: a space of three eve…”
@@ -173,6 +174,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
 - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
 - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
@@ -180,11 +182,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
 - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
 - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
-- “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S310v; the numbers counted for the list on which the argument rests; no new arc, no run chosen).** **What the turn saves among the lines it costs among the numbers.** With two of five letters taken over, the forces are there by the turn itself; but as books write a theory 20,748 to 28,265 numbers stay free then, about ten times what is left where the turn leaves the letters (B2095, section 3b; main under seal, agy-exp blind, M132). In the history's own language there are none in its law, two or three at the most beside it, and up to fifteen with laws that ride on the volume, which main's seal had missed. *The documents have been read for Review 100,* fifty of them, each…”
+“LATEST (2026-12-26, S310w, with B2097 (PROVED), no run chosen).** *Why should the turn do something to the letters? (P-939, one of the three reasons that were missing.)* **If letters are directions of a spin like all others, a turn of a history's three takes every letter to its opposite, and cannot do otherwise; and if a field is its own opposite the turn cannot leave them alone** (main under seal; agy-exp blind, with the same before it had run anything). That is the way of the argument in which all five are turned: the whole adds up, one force is left, and what parts it is put in. For the way in which two are turned, and the known forces are there, no reason is known. **So the two ways dif…”
 
 ## Completeness (nothing skipped silently)
 

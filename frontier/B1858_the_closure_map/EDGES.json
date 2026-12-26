@@ -1155,41 +1155,6 @@
   "note": ""
  },
  {
-  "src": "P:355",
-  "kind": "bears-on",
-  "dst": "V:SIX",
-  "grade": "DEBT",
-  "note": ""
- },
- {
-  "src": "P:374",
-  "kind": "bears-on",
-  "dst": "MC:HYP",
-  "grade": "DEBT",
-  "note": ""
- },
- {
-  "src": "P:384",
-  "kind": "bears-on",
-  "dst": "V:SIX",
-  "grade": "DEBT",
-  "note": ""
- },
- {
-  "src": "P:446",
-  "kind": "bears-on",
-  "dst": "V:SIX",
-  "grade": "DEBT",
-  "note": ""
- },
- {
-  "src": "P:517",
-  "kind": "bears-on",
-  "dst": "V:SIX",
-  "grade": "DEBT",
-  "note": ""
- },
- {
   "src": "P:579",
   "kind": "bears-on",
   "dst": "V:0OF19",
@@ -1204,23 +1169,9 @@
   "note": ""
  },
  {
-  "src": "P:586",
-  "kind": "bears-on",
-  "dst": "V:SIX",
-  "grade": "DEBT",
-  "note": ""
- },
- {
   "src": "P:596",
   "kind": "bears-on",
   "dst": "V:SIX",
-  "grade": "DEBT",
-  "note": ""
- },
- {
-  "src": "P:597",
-  "kind": "bears-on",
-  "dst": "V:HELD",
   "grade": "DEBT",
   "note": ""
  },
