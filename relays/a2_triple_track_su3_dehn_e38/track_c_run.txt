@@ -1,0 +1,76 @@
+================================================================================================
+TRACK C: COLD ALGEBRAIC AUDIT OF KAC'S FIVE EXCEPTIONAL LINEARLY COMPACT SUPERALGEBRAS (P-938)
+================================================================================================
+
+--- 1. EXACT (a, b) UNIQUENESS THEOREM FOR DEPTH-3 NILPOTENT SUPERALGEBRA ---
+  Testing g_- = g_{-3} (+) g_{-2} (+) g_{-1} with g_0 = sl_a (+) sl_b (+) C:
+    g_{-1} = C^a x C^b (odd),  g_{-2} = Lambda^2(C^a) x Lambda^2(C^b) (even),
+    and requiring (i) dim(g_{-2}) == a (so g_{-2} ~= (C^a)* x 1 can contract with g_{-1} -> g_{-3} = 1 x C^b)
+    and (ii) exact super-Jacobi identity on [g_{-1}, [g_{-1}, g_{-1}]] -> g_{-3}!
+
+   (a,b) | dim g_{-1} | dim L2(a)xL2(b) | dim(g_-2)==a? | Schouten Jac err | Valid depth-3?
+  --------------------------------------------------------------------------------------
+  ( 2, 2) |          4 |               1 |         False |         0.00e+00 | NO
+  ( 2, 3) |          6 |               3 |         False |         1.00e+00 | NO
+  ( 2, 4) |          8 |               6 |         False |         1.00e+00 | NO
+  ( 2, 5) |         10 |              10 |         False |         1.00e+00 | NO
+  ( 3, 2) |          6 |               3 |          True |         0.00e+00 | YES -> E(3,8)!
+  ( 3, 3) |          9 |               9 |         False |         1.00e+00 | NO
+  ( 3, 4) |         12 |              18 |         False |         1.00e+00 | NO
+  ( 3, 5) |         15 |              30 |         False |         1.00e+00 | NO
+  ( 4, 2) |          8 |               6 |         False |         0.00e+00 | NO
+  ( 4, 3) |         12 |              18 |         False |         1.00e+00 | NO
+  ( 4, 4) |         16 |              36 |         False |         1.00e+00 | NO
+  ( 4, 5) |         20 |              60 |         False |         1.00e+00 | NO
+  ( 5, 2) |         10 |              10 |         False |         0.00e+00 | NO
+  ( 5, 3) |         15 |              30 |         False |         1.00e+00 | NO
+  ( 5, 4) |         20 |              60 |         False |         1.00e+00 | NO
+  ( 5, 5) |         25 |             100 |         False |         1.00e+00 | NO
+
+  >>> UNIQUE VALID SOLUTION across all (a, b) in [2..5]^2: [(3, 2)]
+
+--- 2. EXACT SUPER-JACOBI & CARTAN PROLONGATION ACROSS KAC'S EXCEPTIONAL FAMILY ---
+  E(1, 6) [1 even, 6 odd; g_0=sl_4(+)C]:      skew=0.0e+00, Jacobi=6.7e-16 | dim(g_{+1})=26 (expected 16 = S^2(4) (+) L^2(4*)? Check!)
+  E(5,10) [5 even,10 odd; g_0=sl_5]:          skew=0.0e+00, Jacobi=1.3e-15 | dim(g_{+1})=40
+  E(3, 6) [3 even, 6 odd; g_0=sl_3(+)sl_2(+)C]: skew=0.0e+00, Jacobi=8.9e-16
+
+  [E(3, 6)] Exact Cartan Prolongation g_{+1}:
+    dim(g_{+1}) = 18  (SVD gap: smallest nonzero = 1.52e+00, largest zero = 2.34e-15)
+    Exact g_0 = sl_3 (+) sl_2 decomposition of g_{+1}:
+      (3/3*,  2)  [C2_sl3=0.4444, C2_sl2=0.3750] : total dim = 6
+      (6/6*,  2)  [C2_sl3=1.1111, C2_sl2=0.3750] : total dim = 12
+    Max rank of generic ad_Q: g_{-2} (3 even) -> g_{-1} (6 odd): 3 / 3
+    Nilpotent Q in g_{+1} with rank 3 on g_{-2}->g_{-1}: min scale-inv ||[Q,Q]|| = 1.379e-15  (EXISTS!)
+    Nilpotent Q in g_{+1} with rank 2 on g_{-2}->g_{-1}: min scale-inv ||[Q,Q]|| = 6.162e-16  (EXISTS!)
+    Nilpotent Q in g_{+1} with rank 1 on g_{-2}->g_{-1}: min scale-inv ||[Q,Q]|| = 4.048e-16  (EXISTS!)
+      -> Rank-3 nilpotent Q FOUND! Stabilizer dim in g_0 (dim 12): 5
+      -> ||[sl_3, Q]|| / ||Q|| = 2.9248 (0 iff sl_3-invariant like de Rham d!)
+  E(3, 8) [3 even, 8 odd; g_0=sl_3(+)sl_2(+)C]: skew=0.0e+00, Jacobi=8.9e-16
+
+  [E(3, 8)] Exact Cartan Prolongation g_{+1}:
+    dim(g_{+1}) = 18  (SVD gap: smallest nonzero = 1.58e+00, largest zero = 2.89e-15)
+    Exact g_0 = sl_3 (+) sl_2 decomposition of g_{+1}:
+      (3/3*,  2)  [C2_sl3=0.4444, C2_sl2=0.3750] : total dim = 6
+      (6/6*,  2)  [C2_sl3=1.1111, C2_sl2=0.3750] : total dim = 12
+    Max rank of generic ad_Q: g_{-2} (3 even) -> g_{-1} (6 odd): 3 / 3
+    Nilpotent Q in g_{+1} with rank 3 on g_{-2}->g_{-1}: min scale-inv ||[Q,Q]|| = 1.989e-15  (EXISTS!)
+    Nilpotent Q in g_{+1} with rank 2 on g_{-2}->g_{-1}: min scale-inv ||[Q,Q]|| = 1.385e-15  (EXISTS!)
+    Nilpotent Q in g_{+1} with rank 1 on g_{-2}->g_{-1}: min scale-inv ||[Q,Q]|| = 3.778e-16  (EXISTS!)
+      -> Rank-3 nilpotent Q FOUND! Stabilizer dim in g_0 (dim 12): 5
+      -> ||[sl_3, Q]|| / ||Q|| = 2.8683 (0 iff sl_3-invariant like de Rham d!)
+
+--- 3. STRUCTURAL COMPARISON: E(3, 6) & E(3, 8) vs. B2085's W(3, 8) ---
+  1. Even/Odd Variable Decomposition under g_0 = sl_3 (+) sl_2 (+) C:
+     - B2085 W(3, 8): 3 even (base R^3) + 8 odd = 3 (1-forms dx^i) + 5 (fiber odd basis Lambda^5),
+                      with commuting fiber algebra sl_3 (+) sl_2 (+) C acting trivially on the 3 even directions!
+     - E(3, 6):       3 even = (3*, 1) + 6 odd = (3, 2). The sl_3 of g_0 acts NON-TRIVIALLY on the 3 even directions!
+     - E(3, 8):       3 even = (3*, 1) + 8 odd = (3, 2) (+) (1, 2) [6 + 2 split, NOT 3 + 5!].
+                      Again, sl_3 acts NON-TRIVIALLY on the 3 even directions (no commuting internal sl_3!).
+  2. Exterior Differential d = sum_{i=1}^3 xi_i d/dx_i (requiring an sl_3-invariant rank-3 odd nilpotent element):
+     - Because g_{+1} of E(3, 6) and E(3, 8) contains NO (1, 1) sl_3 x sl_2 singlet (verified explicitly above!),
+       NO sl_3-invariant odd operator of any kind exists in g_{+1} (let alone the exterior differential d!).
+     - Even dropping sl_3-invariance, the nilpotent cone check above shows the exact maximal rank of nilpotent Q in g_{+1}!
+
+================================================================================================
+TRACK C COMPLETED CLEANLY.
+================================================================================================

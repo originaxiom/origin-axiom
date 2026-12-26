@@ -1,0 +1,93 @@
+============================================================================================
+TRACK A1: NON-ABELIAN SU(3) OPEN-HOLE DYNAMICS ACROSS THE 2D PINHOLE SIMPLEX (P-945, P-949)
+============================================================================================
+[FOUNDATION & GUARDRAIL 3 VERIFICATION ON SU(3)^2]:
+  Finite-diff vs exact 16x16 Jacobian error (eps=1e-7):     1.530e-07
+  Haar scrambling error on (tau_+, tau_-):                  (2.50e-15, 6.11e-16)
+  Haar scrambling error on ALL 16 exact 15-step log-SVs:    1.704e-14
+  Exact volume sum |sum_k sv_k| (15-step) & |sum lam_k|:    (1.11e-14, 1.11e-16)
+  Sample generic SU(3) LP 16-spectrum (120 steps):          [ 0.2719  0.1097  0.0949  0.0427  0.0223  0.0076  0.0037  0.0022  0.0003
+ -0.0042 -0.0104 -0.0188 -0.0435 -0.1016 -0.1084 -0.2683]
+
+--- 1. EXACT ORBIT PERIODS & LINEARIZED STABILITY AT DISTINGUISHED PINHOLE VERTICES ---
+
+  [Vertex 1: Z_3 Weyl-Heisenberg Chiral Vertex] (A=Clock, B=Shift):
+    det(A)=1.0000-0.0000j, det(B)=1.0000+0.0000j
+    K = [A, B] = (-0.5000-0.8660j) * I  |  tau_+ = -3.000000, tau_- = -0.000000-5.196152j (|tau_-| = 3*sqrt(3) = 5.196152)
+
+  Exact periods & monodromy stability on Z_3 central fiber (A=Clock, B=Shift):
+  Run      | Mat Period | Proj Period (mod Z_3) |  Max |eig(DPhi^per)| | # Hyperbolic Modes | Lyap lam_1 (exact)
+  ------------------------------------------------------------------------------------------------------------
+  LP       |          8 |                     8 |         1.0000000609 |                  0 |       0.0000000076
+  LLP      |          8 |                     8 |         1.0000000675 |                  0 |       0.0000000084
+  LLLP     |          2 |                     2 |         1.0000000421 |                  0 |       0.0000000210
+  LLLLP    |          8 |                     8 |         1.0000001843 |                  0 |       0.0000000230
+  LLLLLP   |          8 |                     8 |         1.0000002017 |                  0 |       0.0000000252
+  LPLP     |          4 |                     4 |         1.0000000613 |                  0 |       0.0000000153
+  LLPLP    |          6 |                     6 |         1.0000000634 |                  0 |       0.0000000106
+  LPLPLP   |          8 |                     8 |         1.0000002219 |                  0 |       0.0000000277
+  LLLPLP   |          3 |                     3 |         1.0000000455 |                  0 |       0.0000000152
+  LLPLLP   |          4 |                     4 |         1.0000000775 |                  0 |       0.0000000194
+
+  Detailed monodromy eigenvalues of LP^period at Z_3 central vertex:
+    |eig| sorted: [1.00000006 1.00000004 1.00000004 1.00000004 1.00000004 1.00000001
+ 1.00000001 1.         1.         0.99999999 0.99999999 0.99999996
+ 0.99999996 0.99999996 0.99999996 0.99999994]
+    angles/pi:    [-0. -0. -0. -0. -0. -0. -0.  0.  0.  0.  0.  0.  0.  0.  0.  0.]
+
+  [Vertex 2: Achiral Block-SU(2) Vertex] K = diag(-1, -1, 1) (tau_+ = -2.0000, tau_- = +0.0000+0.0000j):
+    LP      : mat_period=  3, max |eig|=    4.236068, #hyp= 1, exact lam_1=  0.481212 (vs lam_flat=0.481212)
+    LLP     : mat_period=  4, max |eig|=   33.970563, #hyp= 1, exact lam_1=  0.881374 (vs lam_flat=0.881374)
+    LLLP    : mat_period=  3, max |eig|=   36.027756, #hyp= 1, exact lam_1=  1.194763 (vs lam_flat=1.194763)
+    LPLP    : mat_period=  3, max |eig|=   17.944272, #hyp= 1, exact lam_1=  0.962424 (vs lam_flat=0.962424)
+    LPLPLP  : mat_period=  1, max |eig|=    4.236068, #hyp= 1, exact lam_1=  1.443635 (vs lam_flat=1.443635)
+
+  [Vertex 3: Flat Abelian Torus K = I] (tau_+ = +6, tau_- = 0):
+    LP 16-Lyapunov spectrum: [ 0.47907  0.47907  0.01982  0.01982  0.01793  0.01793  0.00083  0.00083
+ -0.00083 -0.00083 -0.01793 -0.01793 -0.01982 -0.01982 -0.47907 -0.47907]  (expected 2x ln(phi)=0.48121!)
+
+--- 2. FULL 2D SU(3) PINHOLE-SIMPLEX SCAN (HAAR SU(3)^2 + INTERPOLATED PATHS + SO(3)^2) ---
+
+  (2A) Geodesic path from Flat Torus (t=0, K=I) to Maximally Chiral Z_3 Vertex (t=1, K=omega*I):
+      t |    tau_+ |  |tau_-| | lam1(LP)/lf | lam1(LLP)/lf | lam1(LLLP)/lf |  h_KS(LP)
+  --------------------------------------------------------------------------------
+   0.05 |  +5.9984 |   0.0000 |      0.9781 |       0.9892 |        0.9875 |    1.0186
+   0.15 |  +5.9605 |   0.0007 |      0.9623 |       0.9616 |        0.9646 |    0.9716
+   0.25 |  +5.7202 |   0.0134 |      0.9167 |       0.9051 |        0.9193 |    0.9228
+   0.35 |  +5.0947 |   0.0887 |      0.8406 |       0.8354 |        0.8448 |    0.8286
+   0.45 |  +3.9298 |   0.3490 |      0.7246 |       0.7088 |        0.7130 |    0.7206
+   0.55 |  +2.2951 |   0.8916 |      0.5708 |       0.5760 |        0.5895 |    0.5472
+   0.65 |  +0.5581 |   1.8055 |      0.3944 |       0.4028 |        0.4239 |    0.3859
+   0.75 |  -1.1177 |   3.0718 |      0.2842 |       0.2036 |        0.2362 |    0.2740
+   0.85 |  -2.2684 |   4.2112 |      0.1856 |       0.1492 |        0.0878 |    0.1880
+   0.92 |  -2.8142 |   4.9137 |      0.1083 |       0.0685 |        0.0402 |    0.1421
+   0.96 |  -2.9333 |   5.0851 |      0.0715 |       0.0401 |        0.0280 |    0.1296
+   0.99 |  -2.9738 |   5.1506 |      0.0634 |       0.0294 |        0.0229 |    0.1260
+   1.00 |  -3.0000 |   5.1962 |      0.0463 |       0.0234 |        0.0204 |    0.1364
+
+  (2B) CONTROLLED COMPARISON AT MATCHED tau_+ BINS: ACHIRAL SO(3) (tau_- = 0) vs. CHIRAL SU(3) (|tau_-| > 0)
+  (400 Haar-random SU(3)^2 pairs vs 250 Haar-random SO(3)^2 pairs, n_steps=250 for LP & LLP)
+
+  tau_+ bin    | Haar SU(3) (n, <|t-|>, LP, LLP, isl)    | Sym SU(3) t-=0 (n, LP, LLP, isl)   | SO(3) t-=0 (n, LP, LLP, isl)    
+  ------------------------------------------------------------------------------------------------------------------------------
+  [-3.0,-1.5) | n= 35 t-=1.63 LP=0.396 LLP=0.333 i=0.00 | n=  3 LP=0.435 LLP=0.501 i=0.00    | n= 72 LP=0.461 LLP=0.409 i=0.06 
+  [-1.5,+0.0) | n=127 t-=0.88 LP=0.448 LLP=0.456 i=0.00 | n= 31 LP=0.562 LLP=0.571 i=0.00    | n= 62 LP=0.558 LLP=0.573 i=0.00 
+  [+0.0,+1.5) | n=109 t-=0.72 LP=0.530 LLP=0.544 i=0.00 | n= 37 LP=0.632 LLP=0.638 i=0.00    | n= 47 LP=0.649 LLP=0.657 i=0.00 
+  [+1.5,+3.0) | n= 80 t-=0.45 LP=0.625 LLP=0.641 i=0.00 | n= 51 LP=0.705 LLP=0.717 i=0.00    | n= 35 LP=0.715 LLP=0.731 i=0.00 
+  [+3.0,+4.5) | n= 42 t-=0.21 LP=0.732 LLP=0.736 i=0.00 | n= 45 LP=0.794 LLP=0.798 i=0.00    | n= 23 LP=0.796 LLP=0.808 i=0.00 
+  [+4.5,+6.0) | n=  7 t-=0.12 LP=0.801 LLP=0.798 i=0.00 | n= 33 LP=0.889 LLP=0.890 i=0.00    | n= 11 LP=0.912 LLP=0.910 i=0.00 
+
+  (2C) WITHIN HAAR SU(3) AT FIXED tau_+ in [-1.5, +1.5) (n=236): CORRELATION OF LP LYAPUNOV WITH |tau_-|:
+    Pearson r(|tau_-|, lam1(LP)/lf) = -0.8093
+    Low  |tau_-| <= 0.38: mean LP/lf = 0.5686 +/- 0.0072 (n=78)
+    Mid  |tau_-| in (0.38,1.00]: mean LP/lf = 0.4986 +/- 0.0065 (n=80)
+    High |tau_-| >  1.00: mean LP/lf = 0.3897 +/- 0.0093 (n=78)
+
+  (2D) GLOBAL ENSEMBLE AVERAGES FOR SINGLE TICK 'LP':
+    Haar SU(3)^2 (generic chiral)   : <lam1(LP)/ln(phi)> = 0.5371 (min=0.0765, max=0.8697, regular_frac=0.0000)
+    Symmetric SU(3)^2 (tau_- = 0)   : <lam1(LP)/ln(phi)> = 0.7157 (min=0.2289, max=0.9927, regular_frac=0.0000)
+    Haar SO(3)^2 (tau_- = 0)        : <lam1(LP)/ln(phi)> = 0.6069 (min=0.0290, max=0.9746, regular_frac=0.0160)
+
+============================================================================================
+TRACK A1 COMPLETED CLEANLY.
+============================================================================================
