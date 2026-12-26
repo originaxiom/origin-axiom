@@ -28,6 +28,8 @@ There are just two ways to turn this history over with two special points and no
 
 > **Whoever says how space is turned over has said which way round the three steps go.**
 
+*(Main, M65: that the group has a sense is known. It is called Pbca, and is another one if two axes change places.)*
+
 The third part of a turn, 1 to 2 to 3, keeps it, as the tick must. So with no sign on the records the three steps are still heard alike. *With the sign one step is the axis, and then the next one and the one before are no longer the same.* What a loop hears of the three steps by the mirrors, at alike lengths and up to one common factor:
 
 | | step 1 | step 2 | step 3 |
