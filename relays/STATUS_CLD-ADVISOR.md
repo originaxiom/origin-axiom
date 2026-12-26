@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M183
 state: the eight patches (the six of M183, the closed rooms, GENESIS 1.71 as B2100) are fitted onto 35dafd82b and held back until Review 101's entry is on main; the sentences on the argument's list are written after its new page
-on: the wait for the review's entry; then the fit, the list, the push
+on: the list on the fitted patches, on 35dafd82b; the wait for the review's entry; then the last fit and the push
 needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
 next push: the patches on the entry of Review 101
 

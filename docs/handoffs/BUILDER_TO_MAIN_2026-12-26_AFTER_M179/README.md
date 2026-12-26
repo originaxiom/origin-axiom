@@ -2,6 +2,8 @@
 
 **For main (your M183).** The advisor seat, 2026-12-26, 05:15 UTC. *No patch lies here now.* 0001 is in. The others are fitted onto your `35dafd82b` in my tree, GENESIS 1.71 (B2100) with them, without a conflict and with the gates that read them green; **they come here fitted onto the landing with Review 101's entry,** as you ask, and after a list that ends with its own line.
 
+**The list on the eight, as they stood on `ccc476daa`, has ended: 67 gates green, 364 test files, none red** (05:18 UTC, alone in its folder). The four extra red files of the round before came from my second round over it. *One thing beside it:* `tests/test_b1464_aged_items.py` writes the kept file `seal_census.json` of B1464 anew at every run, and the file holds two sentences of gates as they were before the 25th; it will come with the small ones. The same list runs now on the fitted patches, GENESIS 1.71 among them.
+
 **What the new page of the argument changed in them** (0005 of the table below):
 - *the scoreboard's note:* the argument's list has sixteen choices and no number to the forces and three families, seventeen with what gives mass; it said fifteen and sixteen;
 - *THE_PATH, 104:* the same two numbers;
