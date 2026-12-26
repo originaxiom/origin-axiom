@@ -24,3 +24,8 @@ def test_where_they_meet_by_another_road():
 def test_three_and_no_fourth():
     ring = [q.own(q.act(w)) for w in ('lr', 'llr', 'lrr', 'llrr')]; t = o.trip(*ring[:3]); G = [[q.two(a, b)[0] for b in ring] for a in ring]
     assert t == -o.trip(ring[0], ring[2], ring[1]) == o.trip(ring[1], ring[2], ring[0]) and t*t == -o.det([r[:3] for r in G[:3]]) and o.det(G) == 0
+def test_done_less_undone():
+    """the whole number is what the second leaves when it is done, less what it leaves when it is undone"""
+    tr = lambda M: M[0][0] + M[1][1]; inv = lambda M: ((M[1][1], -M[0][1]), (-M[1][0], M[0][0]))
+    for x, y in itertools.product(q.rings(5), repeat=2):
+        M, N = q.act(x), q.act(y); a, b = tr(q.mul(M, N)), tr(q.mul(M, inv(N))); assert a - b == q.two(q.own(M), q.own(N))[0] and a + b == tr(M)*tr(N)

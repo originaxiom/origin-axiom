@@ -20539,6 +20539,28 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2107": {
+   "slug": "a size is how often one is met let every history count the less the larger it is and the sizes find themselves from bare counts and are those of the evenly curved surface",
+   "motifs": [
+    "closing"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2108": {
+   "slug": "four kinds of size locked sliding standing at any value and those that find themselves and what each can come from",
+   "motifs": [
+    "coupling"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 14,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B210": {
    "slug": "dual mckay hyperbolic",
    "motifs": [

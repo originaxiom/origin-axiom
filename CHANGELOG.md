@@ -1,5 +1,16 @@
 # Changelog
 
+## S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)
+
+- **B2107 (known in its parts; counted and computed):** how fast a history grows by itself is how often all the others meet it; let a size be that, and the sizes find themselves from wherever one begins, the lengths on the evenly curved surface of all shapes. One number is hidden and drops out where one crossing counts for little. Answered blind by agy-exp (M142, row 2373).
+- **B2108 (from books):** four kinds of size, locked, finding themselves, sliding, standing at any value; what each can come from; no measured number named.
+- **B2103, scoped:** the closing that leaves a whole turn is this line's, and the only one for a history with a hand; others leave a size (agy-002's doubt, row 2372; `other_closings.py`).
+- **B2106:** the whole number between two histories is what is left if the second is done, less what is left if it is undone; one of its programs made fast.
+- *The argument:* the one reason for at least three that books have, in its plain form (B2081).
+- *What gives mass:* the SM seat's page stands after a hostile reading (sm3, M63, row 2379); two relations that do not hang on the history, each with one thing in the law that ends it (row 2378; P-951, P-952); what mixes the families on three ticks (sm3, row 2380). Nobody has looked.
+- Rows 2371 to 2380: the builder's list; agy-002's four theorems and its count of the web seat's rule (M169); agy-exp's blind answer (M142) and its two others, on the closed hole and the other seeds; agy's three fronts. P-938, P-948, P-950, P-956 and P-957 closed; P-958 new. One entry in the ledger of errors.
+- Notes M60 (sm2, hostile), M143 (agy-exp, blind), M170, M189, M64, M124, M172, M73. Pins moved.
+
 ## S311f ONE RULE, THREE THAT HAVE TO FIT, AND TWO THAT MEET (B2104, B2105, B2106; B2102; P-943 to P-945, P-947 to P-949, P-955 to P-957) (2026-12-26)
 
 - **B2104 (PROVED** for still rows, known mathematics made again; computed for growth): like keeps away from like. For every fraction the least is the ring that a history writes, however strong the rule is; one more falls apart into equal parts; one after the other they take turns, with one free choice.

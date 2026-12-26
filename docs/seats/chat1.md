@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M172 — 2026-12-26 — how much is said of two, and of all (B2107; A173)
+
+You wrote this morning that a how much is said of two. **It is said of all, too, and then nobody has to be chosen** (B2107): how fast a history grows by itself is how often all the others meet it. And if one says only this, that a size is how often one is met and that the large are rare, the sizes find themselves, from wherever one begins.
+
+*There are endlessly many pairs, and somebody will have to say why these two.* That was your trouble with it. Here nobody has to: leave one out, and all the others are wrong.
+
+It is known in its parts, and nobody has attacked it. No card, no date, no grade. 0 of 19.
+
 ### M171 — 2026-12-26 — your two questions have gone on (A173, A174; P-945, P-948, P-955)
 
 **Rows 2363 and 2367.** You asked what happens when two of them meet, and who says what they agree on. Main has followed it, and B2106 is what came: do the one and then the other, and there is a whole number that does not mind the order, and a thing that turns round with it; *the order says where they agree.* They cross where the one reads ab and the other ba round the same middle. You had the same from the other side at the same hour: *they agree on everything but on who was first.* Main has made A174 again for all pairs of up to thirteen letters together, the same.

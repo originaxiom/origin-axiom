@@ -1,0 +1,8 @@
+rings with a trace of at most 45: 291
+lr     inside: one round makes the records   2.6180 times as many ; outside: crossed   2292 times ; and as many as the logarithm of the one says, measured by lr:   2292.0
+llr    inside: one round makes the records   3.7321 times as many ; outside: crossed   3132 times ; and as many as the logarithm of the one says, measured by lr:   3136.3
+lllr   inside: one round makes the records   4.7913 times as many ; outside: crossed   3728 times ; and as many as the logarithm of the one says, measured by lr:   3731.3
+llrr   inside: one round makes the records   5.8284 times as many ; outside: crossed   4196 times ; and as many as the logarithm of the one says, measured by lr:   4198.0
+llllr  inside: one round makes the records   5.8284 times as many ; outside: crossed   4200 times ; and as many as the logarithm of the one says, measured by lr:   4198.0
+lllrr  inside: one round makes the records   7.8730 times as many ; outside: crossed   4912 times ; and as many as the logarithm of the one says, measured by lr:   4914.0
+llrlr  inside: one round makes the records   9.8990 times as many ; outside: crossed   5456 times ; and as many as the logarithm of the one says, measured by lr:   5459.4

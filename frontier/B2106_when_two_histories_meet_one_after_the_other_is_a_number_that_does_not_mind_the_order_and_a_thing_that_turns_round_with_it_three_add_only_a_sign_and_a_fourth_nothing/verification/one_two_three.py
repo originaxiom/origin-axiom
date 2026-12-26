@@ -10,13 +10,11 @@ def third(C):
     """the ring of l and r whose line is that of the thing C (own number positive and no square), or None"""
     g = gcd(gcd(C[0][0], C[0][1]), C[1][0]); a, b, c = C[0][0]//g, C[0][1]//g, C[1][0]//g; d = a*a + b*c
     if d <= 0 or isqrt(d)**2 == d: return None
-    u = 1
-    while True:                                                                         # (t + u (a, b; c, -a))/2 with t t - u u d 4/4 = 1
-        for D, t2 in ((d, u*u*d + 1),):
-            t = isqrt(t2)
-            if t*t == t2: M = ((t + u*a, u*b), (u*c, t - u*a)); return ring(M)
-        u += 1
-        if u > 200000: return None
+    m, k, n = 0, 1, isqrt(d); q0, q1, p0, p1 = 0, 1, 1, n                                 # the least t, u with t t - d u u = 1, by the root's own steps (continued fraction)
+    while p1*p1 - d*q1*q1 != 1:
+        m = k*((isqrt(d) + m)//k) - m; k = (d - m*m)//k; n = (isqrt(d) + m)//k; p0, p1, q0, q1 = p1, n*p1 + p0, q1, n*q1 + q0
+        if q1 > 200000: return None
+    return ring(((p1 + q1*a, q1*b), (q1*c, p1 - q1*a)))
 def ring(M):
     """a ring of l and r for an act that stretches: renamed until all counts are positive"""
     if M[0][0] + M[1][1] < 0: M = tuple(tuple(-x for x in r) for r in M)

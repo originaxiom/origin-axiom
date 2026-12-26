@@ -1,0 +1,33 @@
+{
+ "id": "B2108",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2105",
+  "B2107"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "sizes as books of physics speak of them, with no number named",
+  "object": "how a size comes to be what it is",
+  "reach": "class",
+  "hypotheses": "every line of the list stands in books and is cited or marked as from memory; the sorting itself is a reading"
+ },
+ "claim_one_line": "FOUR KINDS OF SIZE (from books, none of it new; the sorting is a reading; no measured number is named): a size is locked, a fraction of counts that nothing moves; or it finds itself, put in by nobody and the same wherever one begins, as most of the proton's mass; or it slides with the scale at which one looks, as the strengths with which things act on one another, and how fast it slides is a count; or it stands where it is and would stand as well anywhere else, as the ratios of the quarks' masses and the angles by which the families mix; thirteen of the nineteen free numbers are of the last kind, and to explain one would be to show that it is of the first or of the second.",
+ "weave_or_thread": "none of its own (a list from books)",
+ "labels": [
+  {
+   "label": "CHOSEN",
+   "of": "the four kinds, and where the edges between them lie",
+   "scope": "the page",
+   "by": "What stands against it, 2"
+  }
+ ],
+ "opens_frame": false
+}

@@ -20,3 +20,7 @@ def test_the_table_counts_in_half_shares():
     import numpy as np
     for x in (2.5, 3.0, 4.7): assert abs(s.share(np.array([[x, 0.0], [0.0, 0.0]])) - 2*c.share(x)) < 1e-12          # a motion with the trace x
     _, _, side, end = c.one('LL'); assert abs(abs(2*side*end) - 2) < 1e-6 and 'give two over the shape of the end' in PAGE and 'In half shares.' in PAGE
+def test_closed_in_this_way_and_in_others():
+    """closed along the turn done twice one side of all paths is a part of a turn; closed otherwise it has a real part, and it is the way along l both times"""
+    import other_closings as o; L, N, a, b = o.close('LLL', 0, 3); assert abs(o.turns(a) - 2j*math.pi/3) < 1e-7 and abs(abs(L) - 3.411362) < 1e-5
+    L, N, a, b = o.close('LL', 4); assert abs(o.turns(a - N)) < 1e-7 and abs(N + 4*L - 2j*math.pi) < 1e-8 and o.turns(a).real > .7

@@ -1,0 +1,3 @@
+all  125 rings of up to  9 letters  : crossed over what the growth says: lr 1.000 llr 0.940 lllr 0.860 llrr 0.983 llllr 0.793 lllrr 0.949 llrlr 0.975
+all  410 rings of up to 11 letters  : crossed over what the growth says: lr 1.000 llr 0.940 lllr 0.860 llrr 0.983 llllr 0.793 lllrr 0.948 llrlr 0.975
+all  291 rings with a trace of 45   : crossed over what the growth says: lr 1.000 llr 0.999 lllr 0.999 llrr 1.000 llllr 1.000 lllrr 1.000 llrlr 0.999

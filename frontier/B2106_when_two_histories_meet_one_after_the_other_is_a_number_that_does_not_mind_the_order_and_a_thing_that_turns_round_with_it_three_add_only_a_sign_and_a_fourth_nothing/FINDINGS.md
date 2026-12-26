@@ -24,6 +24,8 @@ Two histories that act on the same two counts are two such things, A and B. *Wha
 
 > **Do the one, then the other. What does not mind the order is a whole number. What minds it is a thing, and turns round with it.**
 
+*And what does the whole number count?* If the second can be undone without an exchange, n = tr(M N) - tr(M N^-1), and tr(M N) + tr(M N^-1) = tr M tr N. *(Proof: N + N^-1 = tr N.)* A closed history has as many things as its trace (B2092). **So n is what is left if the second is done, less what is left if it is undone; and the two together are the product of what each leaves by itself.** [2026-12-26]
+
 ## 3. Do they meet?
 
 A history that stretches has a line in the plane of all shapes, along which it moves everything.

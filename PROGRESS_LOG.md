@@ -23249,3 +23249,25 @@ sm3 had gone over *all paths at once* in the meantime, to break it, and found th
 And we were counted. The rule that we had been so glad of in the morning costs more than the two moves that it was to replace. Four things had gone in by the back door while we were looking at what came out. *And does it at least force something, a three, a five, a sign?* the author asked. Two went through the page line by line, and neither knew of the other. No. It describes, and it does not explain.
 
 0 of 19.
+
+## 2026-12-26 — How often one is met (S311g)
+
+On all our pages there had been one history, alone. Then there were two, and where they met there was a number.
+
+*And if one takes all of them?*
+
+We counted twice that noon. First from inside. Do a history, and do it again, and again: the two records grow, by the same factor every round. That is how fast it grows, all by itself, with nobody looking. Then from outside. Take two hundred and ninety-one others, and count how often they cross it.
+
+It is the same number.
+
+*Not for every crowd.* Pick the others by how many letters they have, and it is off by a fifth, and more of them do not help. They have to be counted by that very size, each one of them, by how often it is met itself.
+
+So we turned it round. We gave every history a wrong size, just how many letters it has, and said one thing only: your size is how often the others cross you, and the larger you are the rarer you are. They began to move. After ten rounds they stood still, and they stood where they belong. We started them from somewhere else. They went to the same places. We threw them at random. The same.
+
+Nobody had told them a length. Nobody had picked one of them, and none of them could be left out.
+
+It is not a size of anything in nature. We do not know what there would be crossed by what. But for weeks we have been asking a list which of its entries is the right one, and it may be that a size is not on any entry. It is what all of them make of each.
+
+*And one more sentence taken back:* we had said that closing turns how much into how many. That is so for a history with a hand, for it can be closed in no other way. The others may keep theirs.
+
+0 of 19.

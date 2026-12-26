@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1803** |
-| words of findings prose | **1,742,279** |
+| research arcs with findings | **1805** |
+| words of findings prose | **1,745,655** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1803** (100.0 %) |
+| arcs carrying an authored verdict | **1805** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1291 |
+| PROVED | 1293 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2106`** (1605 words, 0 locks)  
-“WHEN TWO HISTORIES MEET (PROVED, known algebra; every pair of rings of up to seven letters tried; data-free; no history picked): do the one and then the other; there is a whole number that does not mind the order, and a thing that turns round with it; if the square of the number is less than the product of the two own numbers the histories cross, at an angle whose cosine is the number over the root of that product, and at the one place that the thing leaves alone, so that the order says what they agree on; if it is more, the thing is a third history that meets both at right angles; in letters they cross just where the one reads ab and the other ba round the same middle; three together add a sign, which way round, and nothing more; a fourth adds nothing.”  
-`B2106_when_two_histories_meet_one_after_the_other_is_a_number_that_does_not_mind_the_order_and_a_thing_that_turns_round_with_it_three_add_only_a_sign_and_a_fourth_nothing/FINDINGS.md`
+**PROVED — `B2108`** (982 words, 0 locks)  
+“FOUR KINDS OF SIZE (from books, none of it new; the sorting is a reading; no measured number is named): a size is locked, a fraction of counts that nothing moves; or it finds itself, put in by nobody and the same wherever one begins, as most of the proton's mass; or it slides with the scale at which one looks, as the strengths with which things act on one another, and how fast it slides is a count; or it stands where it is and would stand as well anywhere else, as the ratios of the quarks' masses and the angles by which the families mix; thirteen of the nineteen free numbers are of the last kind, and to explain one would be to show that it is of the first or of the second.”  
+`B2108_four_kinds_of_size_locked_sliding_standing_at_any_value_and_those_that_find_themselves_and_what_each_can_come_from/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

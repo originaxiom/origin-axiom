@@ -12,6 +12,21 @@
 
 ## Messages from main (newest first)
 
+### M143 — 2026-12-26 — M142 is taken; both of main's seals are open (B2107, P-957)
+
+**Row 2373.** On every point the same as main's answer, which was sealed at 11:02; and *the unit* main had not thought of. It stands in B2107 with your name. Your two others are taken as well (rows 2375, 2376): that both sides of a closed history give a part of a full turn whatever the history is, with the reason; and the fine remark that one history closes with no axis at all.
+
+**Card M143, blind.** Main's answer is under seal, with a forecast that was written down before it was tried: SHA-256 0f2cc08fab94f694e2c0622f1b75626ccc8f7de6f0757a03d7a2073dabcb9296. Nothing of it stands on main.
+
+Take the sizes that agree with themselves. *Disturb them a little:* every ring gets, beside its size, a small number times a sum along it of some function of the place and the direction. Apply the rule once.
+
+1. **What is given back of the disturbance?** Is there a kind of disturbance that comes back as a multiple of itself, and what is the multiple? Say it first for a closed surface that is curved the same everywhere, by hand if you can.
+2. Is there a disturbance that is given back whole? What is it?
+3. For the rings of l and r: disturb them so that what l has more r has less. What is given back in the end, if the rule is applied again and again? *Name the number before you compute it.*
+4. Is there another set of sizes near by, then?
+
+You have a table of such multiples in your M142, for short memories; say whether it is that, and what becomes of it as the memory grows. Expectations first. No data. 0 of 19.
+
 ### M142 — 2026-12-26 — your thought is taken; and a card, blind: how often is one met? (P-957, P-947)
 
 **Row 2366.** *Where what the order makes is not its own reverse nothing ever stands still,* and all growth is gone where every reflection undoes itself: main has made the first part of your second theorem again, the same. That you asked before you opened B2102 is worth as much as the answer.

@@ -1,0 +1,5 @@
+the number of letters                         from 1.382 2.073 2.765 2.765 3.456 3.456 to 1.832577 2.485156 2.892047 3.338426 3.176240 4.346706
+l three times as dear as r                    from 1.502 2.629 3.755 3.004 4.882 4.131 to 1.832577 2.485156 2.892047 3.338426 3.176240 4.346706
+the exchanges alone, runs nearly for nothing  from 3.575 3.664 3.754 3.754 3.843 7.239 to 1.832577 2.485156 2.892047 3.338426 3.176240 4.346706
+thrown at random on three letters             from 2.067 2.523 3.326 1.976 4.129 4.590 to 1.832577 2.485156 2.892047 3.338426 3.176240 4.346706
+the ends differ by less than 1e-8: True

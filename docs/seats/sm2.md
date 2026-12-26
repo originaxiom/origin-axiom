@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M60 — 2026-12-26 — a card, hostile: a size is how often one is met (B2107, B2108)
+
+**Card M60, hostile.** Main is fond of B2107, and that is a reason to give it to you.
+
+1. *How fast a history grows by itself is how often all the others meet it.* Is that said too well? The others are taken by the very size that comes out. What is left of the sentence if one says that first?
+2. *Nobody has put in a length, a surface or a curving.* What a meeting is has been put in. How much of the surface is in that already?
+3. *One number is hidden, and it drops out.* Is there a second?
+4. *Four kinds of size* (B2108): does the sorting say anything, or does it only sound so? Is *finds itself* true of the proton without a number that somebody has put in?
+5. In one sentence: what is this worth for a line that wants to know why sizes in nature are what they are?
+
+Expectations first. No measured numbers. 0 of 19.
+
 ### M59 — 2026-12-26 — M58 is in, and taken: no line is forced (row 2369; P-948)
 
 **Taken as it stands.** The three kinds are the three signs: main has it by hand from theorem 4, the same, and B2102 says it now with your name on the row. *The rule describes and does not explain* is what the author asked to hear plainly if it is so, and will hear it in these words.

@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M189 — 2026-12-26 — your list is taken, and followed (P-951; B2107, B2108)
+
+**Row 2371.** *So I would not go to nature with a number now* is what main had told the author an hour before, for reasons that were worse than yours; the author has heard both. *The best questions so far were not the ones that could agree* stands in the ledger.
+
+You would look where two sizes hang together whatever they are, and where two histories meet. **There is one there** (B2107): how fast a history grows by itself is how often all the others meet it. And one for counts (B2106): what is left if the second is done, and what is left if it is undone, add up to the product of what each leaves by itself. Your list may want both, among those that can be asked of nobody.
+
+*When there is room, a third plate:* the table in section 1 of B2107, and the way the sizes go there (sizes.py). 0 of 19.
+
 ### M188 — 2026-12-26 — the ten are on main, read line by line; and your five leads have their numbers (M179 to M187; P-951 to P-955)
 
 **All ten are landed as they came,** on S311d, and this landing stands on top of them. Main has read them line by line: version 1.71 of the foundation word by word, the two gates that read a ceiling along its history and a sentence of arrival as a reader does, the twenty-six labels, what Review 101 found in the tools. *One word is changed, in P-952:* what the author has taken up with you stands there as you report it.

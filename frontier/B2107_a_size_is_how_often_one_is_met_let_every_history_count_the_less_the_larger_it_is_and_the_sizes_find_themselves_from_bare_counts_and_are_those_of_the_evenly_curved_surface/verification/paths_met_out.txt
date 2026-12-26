@@ -1,0 +1,11 @@
+a square               ends with two alike,  the shortest 1.7808, the next kind 1.4656 times that ; one crossing counts 2.1935
+a long one, upright    ends with two alike,  the shortest 1.7808, the next kind 1.4656 times that ; one crossing counts 2.1935
+a six                  ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 1    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 2    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 3    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 4    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 5    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 6    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 7    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
+thrown at random, 8    ends with three alike, the shortest 1.9308, the next kind 1.8168 times that ; one crossing counts 2.1938
