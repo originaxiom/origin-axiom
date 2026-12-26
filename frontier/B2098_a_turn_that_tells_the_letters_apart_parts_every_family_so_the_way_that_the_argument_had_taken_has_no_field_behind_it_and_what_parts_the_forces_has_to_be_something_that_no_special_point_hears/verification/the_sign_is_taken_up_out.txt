@@ -1,0 +1,3 @@
+1. three ticks. The own spin with the sign that a unit does not feel is the own spin turned by that unit: [True, True, True]
+2. the tick closed flat. The own spin falls into the three plain kinds: alone [1, 0, 0] ; with the ring of three signs [1, 1, 1] ; with a direction [1, 1, 1] ; with a direction and the ring [3, 3, 3]
+   the ring is made as a direction is: True ; and it is one thing as long as the own spin is not beside: True

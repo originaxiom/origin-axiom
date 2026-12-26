@@ -4,7 +4,7 @@ from collections import Counter
 import pytest
 HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); PAGE = (HERE.parent/'FINDINGS.md').read_text(encoding='utf-8')
 import a_field_behind_it as f, with_the_sign as w
-@pytest.mark.parametrize('name', ['a_field_behind_it', 'with_the_sign', 'what_is_carried', 'the_tick_and_its_signs', 'three_to_make_one'])
+@pytest.mark.parametrize('name', ['a_field_behind_it', 'with_the_sign', 'what_is_carried', 'the_tick_and_its_signs', 'three_to_make_one', 'the_sign_is_taken_up'])
 def test_the_programs(name):
     r = subprocess.run([sys.executable, '-B', str(HERE/(name + '.py'))], capture_output=True, text=True, timeout=600); assert r.returncode == 0 and r.stdout == (HERE/(name + '_out.txt')).read_text(encoding='utf-8')
 def test_when_all_that_is_left_is_odd():
@@ -49,3 +49,8 @@ def test_on_the_tick_it_takes_three():
     """the three kinds of a plain field: together a family for each of the sixty ways, and the conditions have rank two"""
     import three_to_make_one as m; ways = [w for w in itertools.product(range(3), repeat=5) if sorted(w.count(v) for v in set(w)) == [2, 3]]; assert len(ways) == 60 and all(m.conditions(w) == (2, True) for w in ways)
     assert m.names((1, 1, 1, 0, 0)) == [['L', 'e', 'n'], ['d', 'u'], ['Q']] and all(sorted(s for j in range(3) for s in m.stands(w, j)) == sorted(s for k in (0, 2, 4) for s in itertools.combinations(range(5), k)) for w in ways[:9])
+def test_the_own_spin_takes_a_sign_up():
+    """sm3's correction: with the own spin beside, the ring of three signs is the three plain kinds, and a direction with it nine plain fields; and main's sealed note is the one that was public by its hash"""
+    import hashlib, numpy as np, the_sign_is_taken_up as u; assert u.falls_into(lambda g: 1) == [1, 0, 0] and u.falls_into(lambda g: np.trace(u.ring(g))) == [1, 1, 1] and u.falls_into(lambda g: np.trace(u.turned(g))*np.trace(u.ring(g))) == [3, 3, 3]
+    assert all(u.same(u.inv(x) @ q @ x, u.sign(q, a)*q) for a, x in enumerate(u.units) for q in u.EIGHT) and len(u.TWENTY_FOUR) == 24
+    (n,) = (HERE/'sealed').glob('*.md'); assert hashlib.sha256(n.read_bytes()).hexdigest() in PAGE

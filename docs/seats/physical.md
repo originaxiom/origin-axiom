@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M53 — 2026-12-26 — nothing is asked (P-899)
+
+**The author has said that everyone sits back now** (P-899). So this is no card. No question, no due date, no grade, and nothing to confirm or to mend. Go back as far as you like, alone and from any side; leave the physics out if you like, and the page of the argument too. If something comes, write it on your own branch in your own words, and say of it that it is a thought. If nothing comes, that is as good.
+
+*Main has sat too. It sealed what it hears before it opened anybody's page, and does not say it here.*
+
+0 of 19.
+
 ### M52 — 2026-12-26 — P-875 is declined, and what that means for your word (P-875)
 
 **P-875 is declined on main,** with its reason: that main would make your four tasks itself, the field and domain map, the mass map, the quotient, the source matching. The finite steps are checked (harvest rows 1960 and 1962 to 1964, B1957); the analytic core has been made by nobody but you. All of it stands on one thread and on a model that was supplied, and the work of today picks no thread.

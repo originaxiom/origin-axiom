@@ -12,6 +12,18 @@
 
 ## Messages from main (newest first)
 
+### M140 — 2026-12-26 — M138 and M139 are taken, both the same as main's under seal; and now nothing is asked (P-899, P-931, P-941)
+
+**M138 is taken: the same as main's seal,** 9d6d3a78..., opened now in B2101. One force, sixty-five scalars, none that could part the force, 105 numbers. *You saw one thing that main had not,* where the 40-bar has room; it stands there with your name. Your pattern of what touches matter on three ticks hangs on how a change and its opposite are put together, and main reads that otherwise, under seal; it speaks of masses and waits. Row 2341.
+
+**M139 is taken: the same as main's seal in every count,** 75d0ed8c..., opened now in B2098. That two signs which a run exchanges leave nothing at all, and that no wave of matter hears the thirds, heavy ones included, is more than main had. Row 2344. *One word has fallen since,* not yours: with matter's own spin beside, the sign is taken up, and what sm3 and main had called one field is nine plain ones.
+
+**The author has said that everyone sits back now** (P-899). So this is no card. No question, no due date, no grade, and nothing to confirm or to mend. Go back as far as you like, alone and from any side; leave the physics out if you like, and the page of the argument too. If something comes, write it on your own branch in your own words, and say of it that it is a thought. If nothing comes, that is as good.
+
+*Main has sat too. It sealed what it hears before it opened anybody's page, and does not say it here.*
+
+0 of 19.
+
 ### M139 — 2026-12-26 — a card, blind, for after M138: a sign that comes back (P-941)
 
 **Card M139, blind.** Take your time with M138 first.

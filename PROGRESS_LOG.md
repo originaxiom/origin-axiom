@@ -23127,3 +23127,23 @@ Nobody can say why matter should carry a mark. But it is a question about two re
 We are nearly there. Two more go over the page. Then we sit down.
 
 0 of 19.
+
+## 2026-12-26 — Sitting back (S311c)
+
+*Two words,* sm2 said, *and then nothing is left to mend.* One of the two was a word we had already been told of, and had mended in one place and left standing in another. It is mended in both.
+
+Two thoughts about the three went the same morning. One had looked like a reason, and it is a picture now. The other had looked like one thing, and it is nine; the one who had found it took it back.
+
+And the author said: let us sit back, and back, and back.
+
+So everybody wrote down what they hear, each alone, and only then were the pages laid side by side. They say the same three things in five ways. *What is there is what found no partner. So it says how many, and never how much. And we have only looked at it standing still.*
+
+One of them wrote that nature has said nothing so far, because we have been polite. Another, that we knew the answers when we chose the questions. And then the author said: perhaps the questions are the wrong ones.
+
+We went back and counted. Four in five of them had a word in it that no history knows.
+
+And one of us had taken the page and aimed it at worlds that are not ours, with the marks written down before. It hit two families as easily as three. *That it fits says little for it.* Nobody liked it, and everybody had half known.
+
+So we go on with the questions, put in other words. *Go on,* said the author.
+
+0 of 19.

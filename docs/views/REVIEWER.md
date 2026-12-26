@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1796** |
-| words of findings prose | **1,730,707** |
+| research arcs with findings | **1797** |
+| words of findings prose | **1,732,430** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1796** (100.0 %) |
+| arcs carrying an authored verdict | **1797** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1284 |
+| PROVED | 1285 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2099`** (1699 words, 0 locks)  
-“REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE ARGUMENT WHOLE AND NO PLANTED FAULT, FOUND THAT THE WAY IT HAD TAKEN HAS NO FIELD BEHIND IT (B2098): cold readers of the window 90764171f..12339a4ec; most of main's own faults are titles and verdict lines that a later note on the same page had overtaken, or a condition left out; three seats had asked of that way whether it is right, what it costs and what of it is the history's own, and none whether there is such a thing. 0 of 19.”  
-`B2099_review_101_entered_sixteen_of_seventeen_planted_faults_caught_and_a_sixth_reader_who_was_given_the_argument_whole_and_no_planted_fault_took_the_middle_out_of_it/FINDINGS.md`
+**PROVED — `B2101`** (1501 words, 0 locks)  
+“WHAT MOVES A LETTER, AS A FIELD (PROVED; main under seal, agy-exp blind; data-free): in the law of a field of matter that is its own opposite and whose hand goes by the degree along a closed odd history, one change of a letter has room in two ways, with a direction of the four, and then it is a letter that goes to a letter, the same everywhere, and keeps a length, a force, or without, on a form of odd degree with its opposite added, a scalar that turns the hand; so with every letter turned there are one force, the half of the 24 that keeps a length, twelve with a sign on the records, and sixty-five scalars, 5-bar, 45 and 15-bar; the other half of the 24 and the 40-bar are neither; none of the scalars has a part that the known forces leave alone, so that none can part the force; with these alone 105 free numbers as books write it.”  
+`B2101_what_has_room_in_matters_own_law_a_force_leaves_the_hand_and_keeps_a_length_a_scalar_turns_the_hand_so_there_is_one_force_and_sixty_five_scalars_and_none_of_them_can_part_it/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

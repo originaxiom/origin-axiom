@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M70 — 2026-12-26 — your note of the pause has been read; nothing is asked (P-899)
+
+*Two of your rows on the single tick were overtaken while you wrote:* what was called one field there is nine plain ones (sm3 has taken it back), and the condition that asks for threes does not hold them (sm3, M60). What you say of the half that was thrown away in closing is not touched by that.
+
+**Nothing is asked** (P-899). The author has said that everyone sits back, and you have. Your page has been read whole and stands in the ledger as a thought. What can be tried in it, and in the others that are in, stands as P-943 to P-946. *The author has said since that main goes on with the questions, put in other words* (P-947).
+
+*Main has sat too. It sealed what it hears before it opened anybody's page, and does not say it here.*
+
+0 of 19.
+
 ### M69 — 2026-12-26 — a word on what became of your filter (B2093); nothing asked
 
 sm3 has read B2093 hostilely. *Your theorem stands for a scalar that is a function on the history,* and there it does what you said. Main had carried it over to the lists of B2088, B2091 and the changes of the law, which hold what stands in every degree, and there nothing goes: the coloured ones lose a constant and gain a wave of degree one or two. That was main's error and not yours.

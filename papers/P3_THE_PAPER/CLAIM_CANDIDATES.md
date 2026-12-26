@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (173) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 805 arcs.**
+**POOL = declared-law (174) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 806 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -609,7 +609,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1701` | PROVED | S | | W63 ON MAIN (P-246; computed, no data): the SM seat's W63 cells reproduce on main's own triplet (min m = 1/2 over real directions, m(e_k) = 1/2 on the axis, 0.565741 for … |
 | `B1731` | PROVED | S | | THE HIGGS WHOSE INVARIANT HAS NO ZERO (P-306, P-303; no data): for the zero-free Higgs lines F_a = eta^(3-a)(eps th2^a, eps th4^a, i th3^a), a = 2 mod 4 (B1730), the quad… |
 
-## §10 the wall — what a specialist must supply (54)
+## §10 the wall — what a specialist must supply (55)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -620,6 +620,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1185` | PROVED | L | | L186 ANSWERED -- THE THREE-MECHANISMS THEOREM: the record's three named Yukawa-suppression mechanisms are GENUINELY THREE, none identifiable with another, by three exact … |
 | `B1604` | PROVED | L | | THE CLASS INDEX IS NOT AN INDEX (sealed 12631d402 / faed67d2; T-NO-INDEX-IN-THREE): on a cusped 3-manifold or any finite cover every twisted Euler characteristic vanishes… |
 | `B1674` | PROVED | L | | THE WEAVE'S ANOMALY, VERIFIED ON MAIN (re-banks the SM seat's W101; rule 12ffb5421 before script ac37cbc8b before run b1f77ade9; re-run byte-identical; every claim checke… |
+| `B2101` | PROVED | L | | WHAT MOVES A LETTER, AS A FIELD (PROVED; main under seal, agy-exp blind; data-free): in the law of a field of matter that is its own opposite and whose hand goes by the d… |
 | `B1151` | NEGATIVE | V | | THE LARGE-T GUE TEST (C4, the cloud's preregistered cell c4_gue_larget.py run on our i9 at T=3000, 5459 merged zeros): the preregistered single-GUE gate is NOT MET -- GUE… |
 | `B1157` | NEGATIVE | V | | WF-2 (the dynamics; the masterplan's 2nd workflow, 8 agents), sealed DECIDABLE-RESULT, banked as a productive NEGATIVE. THE FIREWALL VERDICT: the object supplies NO param… |
 | `B1220` | PROVED | V | | THE CAMPAIGN'S PREMISE AUDIT (Cells 1-3 of the publication campaign, NOT RUN AS DESIGNED because none needed to be): ALL THREE MATH CELLS WERE ALREADY ANSWERED, and in EV… |

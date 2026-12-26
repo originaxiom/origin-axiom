@@ -916,3 +916,16 @@ ledger's rows.*
   generation of one hand, net, stand together (B2058), with the matter put in; it cannot be the forces' own (B2059)] [2026-12-25, Review 100: that is so as long as the forces do not carry the undisturbed state; if they do, E8 alone gives one family, and with an open end only (B2069)].
 - **Reviews 94 to 98 (B2024, B2026–B2028, B2043)** and the listening arc B2025 change no row.
 - **What this does not supply.** Any of the nineteen, still.
+
+## Currency note — 2026-12-26, through B2101 (the closed histories; the argument on one page)
+
+*Added at S311c's landing (the doc-currency gate: this ledger lagged 31 arcs). The window is B2056–B2101, read by their one-line claims against this
+ledger's question, what a complete picture must supply.*
+
+- **The structure, as one argument** (`docs/THE_ARGUMENT.md`; B2064, B2082, B2083, B2087, B2091, B2097, B2098): with fourteen lines put in, or sixteen by the
+  strict rule, and the three, one force on five letters and one field of matter on a closed history that is turned over leave the Standard Model's forces and
+  three whole families of one hand in four dimensions. *The plain theory does it with five to seven lines less, and the three* (agy-002's count, row 2345).
+- **The numbers** (B2086, B2089): none of the nineteen is fixed. With the force and matter alone four are free; with the one doublet that gives mass come sixteen.
+- **What is not supplied:** a scalar that gives mass is not on the list, so that every row here on masses and mixings stands as it stood. B2101 says for which
+  scalars matter's own law has room, sixty-five states, and that none of them could part the force.
+- **Nothing in it is a history's own** (B2098), and why there are three nobody can say (P-941, P-942).

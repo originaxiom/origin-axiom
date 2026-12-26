@@ -2,7 +2,7 @@
 
 *Structure, and how many numbers stay free. Every step has its own arc. **It is an argument and not a result:** the lines below are put in, and some of them have no reason. No sizes are in it. The author wants this to stand first; then a pause, in which everyone sits with it; then, perhaps, sizes.*
 
-*Written on 2026-12-26 and gone through on the same day by two readers who had seen nothing of it. The first broke it: the way that it had taken had no field behind it (B2098). It was written again, attacked whole by sm2 (M52, row 2333), and shortened, by a list that agy-002 found (M163, row 2336). **The second reader wrote the theory down and says that it exists, that its light things are what the page says, and that the three is put in and not explained.** That reader's ten faults are mended here. 0 of 19.*
+*Written on 2026-12-26 and gone through on the same day by two readers who had seen nothing of it, and by sm2 more than once. The first reader broke it: the way that it had taken had no field behind it (B2098). It was written again, attacked whole by sm2 (M52, row 2333), and shortened, by a list that agy-002 found (M163, row 2336). **The second reader wrote the theory down and says that it exists, that its light things are what the page says, and that the three is put in and not explained.** That reader's ten faults are mended here. *With two words more mended,* sm2 says of it, *nothing is left to mend, and everyone can sit down with it* (M55, row 2342). They are. 0 of 19.*
 
 ## In five sentences
 
@@ -12,7 +12,7 @@
 4. There are as many letters as leave exactly one number of further dimensions in which matter has a hand. **The only answer is five letters and four dimensions.** There the turn takes every letter over, and what is left of matter, net, is three whole families of one hand.
 5. **On the two records there is a sign, and two letters of the five carry it.** It parts the force into the three that are known. Neither of the two points hears it, so that every family stays whole.
 
-So how many there are of each follows, and four numbers stay free beside the lengths of the history. *How large anything is does not follow. And there is no scalar on this list, so that nothing that has a charge has a mass.*
+So how many there are of each follows, and four numbers stay free beside the lengths of the history. *How large anything is does not follow. And there is no scalar on this list, so that nothing light that has a charge has a mass.*
 
 ## What is put in
 
@@ -35,7 +35,7 @@ So how many there are of each follows, and four numbers stay free beside the len
 | 6 | There are two records, and the tick, add then exchange, is an act. | no odd history |
 | 7 | A closed history is a space, over a surface, with lengths. | no three directions, and no *where* |
 | 8 | It closes after an odd number of exchanges, and the turn done twice is nothing. | no hand; with an axis one family or none |
-| 9 | Matter carries the history's own spin beside its spin in all directions. | nothing is left |
+| 9 | Matter carries the history's own spin beside its spin in all directions. *(Its hand goes by the degree along the history then.)* | nothing is left |
 | 10 | **And a direction of the history.** | **one family** |
 | 11 | **A field of matter is its own opposite.** | somebody has to say that matter is the even half of the letters' products; or there are six families |
 | 12 | **At the special points nothing tells one letter from another.** | a turn that tells them apart parts every family (B2098); and six letters or more, five of them turned, will do as well |
@@ -47,7 +47,7 @@ So how many there are of each follows, and four numbers stay free beside the len
 | 13 | On the two records there is a sign that some of the letters carry. *(The history has to have room for it: its trace is even.)* | one force, and nothing parts it |
 | 14 | Two letters carry it, and not four. | another parting of the five |
 
-**What only the plain theory puts in:** that matter has one hand; that there are copies; and that there are **three** of them.
+**What only the plain theory puts in:** that matter has one hand, and that there are copies. *The three is on both lists:* there it is a number, and here it is a word with three values (line 10).
 
 ## What follows
 
@@ -68,7 +68,7 @@ So how many there are of each follows, and four numbers stay free beside the len
 | **takes all five letters over** | **yes** | the sign |
 | leaves the letters | yes, if somebody says that matter is the even half; *it is the same way, said otherwise* (sm3) | the sign |
 | takes two over | **no:** no multiplets leave a whole family (B2098). *This was the middle of the page for some hours* (B2095) | the turn itself |
-| is nothing only when done six times: the single tick, closed flat with an axis of order three | yes. With a direction one family (B2094). **With a direction and a sign on the two records three, as one field** (sm3, M59, row 2338): on the tick no sign stands alone, it comes back after three ticks. *Nobody can say why matter should carry a sign* (P-941) | the turn itself |
+| is nothing only when done six times: the single tick, closed flat with an axis of order three | yes. With a direction one family (B2094). With a sign on the two records beside, three (sm3, M59; agy-exp, M139); *but matter's own spin takes the sign up, and what looks like one field is nine plain ones* (sm3's own correction, row 2347; main again; B2098, section 4) | the turn itself |
 
 **The first distinction is odd and even, and the turn makes it. The second is three and two, and the turn cannot make it** unless it has a part of odd order. It has to sit where no special point hears it.
 
@@ -78,7 +78,7 @@ So how many there are of each follows, and four numbers stay free beside the len
 
 ## What it costs
 
-*Counted strictly by agy-002, who gains nothing by it* (M163, row 2336): **fourteen lines and no number.** The second reader, by this page's own test, makes it sixteen, since lines 3 and 8 say two things each. *It is counted once more, as it stands* (M165). The plain theory by the same rules: eight and the three. *So this puts in six lines more, or eight, for one number less.*
+*Counted strictly by agy-002, who gains nothing by it* (M163, row 2336; M165, row 2345): **sixteen lines, or fourteen if lines 3 and 8, which say two things each, count once; and the three,** which stands in line 10 as a word. The plain theory by the same rules: nine lines or ten, or eight or nine, and the three as a number. *So this puts in five to seven lines more, and saves no number* (sm2, M55). By the letter of the rule a word is no number, and agy-002 counts line 10 without one; it has the three in it all the same.
 
 ## How many numbers stay free
 
@@ -86,21 +86,22 @@ So how many there are of each follows, and four numbers stay free beside the len
 - *In the history's own language,* where the law is d and has no number in it: **none.** With every letter turned no law stands beside d (main under seal, agy-exp blind, M137, row 2335).
 - **The three strengths come from one,** whatever terms are made at a place, as long as no scalar has a value (B2087).
 
-**What gives mass is not on the list.** A scalar would have to be put in, a five on which the sign sits so that its doublet is there alone and its coloured partner is not (agy-002, M163). That is two lines or three, *and with that one doublet come sixteen of the nineteen numbers of the Standard Model* (B2089). None of them is fixed, here or in the plain theory, if every term is written that nothing forbids (B2086). **So what is not understood sits in one place.**
+**What gives mass is not on the list.** A scalar would have to be put in, a five on which the sign sits so that its doublet is there alone and its coloured partner is not (agy-002, M163). That is two lines or three, *and with that one doublet come sixteen of the nineteen numbers of the Standard Model* (B2089). None of them is fixed, here or in the plain theory, if every term is written that nothing forbids (B2086). **So what is not understood comes with one thing.**
 
 ## Where it is weak
 
-1. **The three is put in, by the word *direction*.** *You gave matter a direction in a space of three directions, so it comes in threes; which field is that, in seven dimensions?* (the SM seat). *On three ticks a direction is nothing but three copies, each with one of the three signs that two records can carry, and all that is there, light and heavy, is what three plain copies would have. That is a trade, and not an explanation* (the second reader). If it were a direction like all others there would be seven. What it is, is a label with three values. **There may be a reason, found this morning:** on the single tick, closed flat, if its turn leaves the known forces, matter without a label does not add up, and it does just if three kinds of it are there equally often; on three ticks each of the three is a whole family (a thought of the SM seat's, row 2340, made again by main; P-942). *It hangs on nothing sitting on the axis, and on matter being of one kind on both histories, and nobody has tried to break it yet* (M60, M168).
+1. **The three is put in, by the word *direction*.** *You gave matter a direction in a space of three directions, so it comes in threes; which field is that, in seven dimensions?* (the SM seat). *On three ticks a direction is nothing but three copies, each with one of the three signs that two records can carry, and all that is there, light and heavy, is what three plain copies would have. That is a trade, and not an explanation* (the second reader). If it were a direction like all others there would be seven. What it is, is a label with three values. *A condition that asks for threes has been found, and it does not hold them.* On the single tick, closed flat, if its turn leaves the known forces, a field that holds a family adds up only if three kinds of it are there, and on three ticks each of the three is a whole family (a thought of the SM seat's, row 2340; main again). But if the axis is made smooth one kind leaves a whole family by itself, and nothing is asked for; and the known forces and the three families are never on one history by this road (sm3, M60, row 2343). *It is a picture of what an axis does, and no reason.*
 2. **Why should exactly one number of dimensions be left?** *It was chosen among lines as simple, by what it gives* (sm2). A line that asks for less gives the same: no more letters than matter with a charge needs. With three letters no even number of dimensions is without an anomaly; with five there is just one.
 3. **Why should a field be its own opposite?** It trades a line for a line: without it somebody has to say *the even half.* *And with five letters it can be said only if a letter is a name and no direction like the others* (sm3, B2097).
 4. **Why is there a sign on the records, and why do two letters carry it and not four?** Nobody can say. At one loop energy is against it (B2066).
 5. *Nothing here gives mass, and nothing holds the size of the history.* At one loop it is pushed open (B2080).
 6. It is longer than the plain theory, and a force in seven dimensions needs something behind it at short lengths.
 7. Lines 4, 10, 13 and 14 were chosen by people who knew what they wanted to find. *And the page has been wrong in its middle once, on the day it was written.*
+8. **That it fits the known world says little for it.** sm2 has aimed the same way of arguing at seven worlds that are not ours, with the language and the marks fixed beforehand: four of them cost no more lines. *Two families cost what three cost.* Five letters and four dimensions keep one line of merit (one seat's work, not checked; row 2353, P-943).
 
 ## One way to read it
 
-*This is no part of the argument. It is how it was found.* The forms on a history and the letters are one algebra. What can change in it while its law stands moves a place or moves a letter (B2085). What moves a place carries a direction, as matter does here; what moves a letter and keeps a length is the force. What else of this kind matter would feel, as a scalar that gives mass, is asked blind (M138). *It gives the lines 3 and 10 a picture and no reason:* every change of a place that leaves the law standing is only a new name for it (B2096, the SM seat).
+*This is no part of the argument. It is how it was found.* The forms on a history and the letters are one algebra. What can change in it while its law stands moves a place or moves a letter (B2085). What moves a place carries a direction, as matter does here; what moves a letter and keeps a length is the force. What moves a letter and turns the hand is a scalar: sixty-five of them could be there, two doublets that could give mass among them, and none that could part the force (B2101; main under seal, agy-exp blind, M138). *They come with this reading and are not on the list.* *It gives the lines 3 and 10 a picture and no reason:* every change of a place that leaves the law standing is only a new name for it (B2096, the SM seat).
 
 ## What could speak against it
 
@@ -116,4 +117,4 @@ Lines 1 and 7: that a history is a space, and that what is there are fields on i
 
 ## In one sentence
 
-**It shows that one force and one field of matter on a space that is turned over leave three whole families of one hand in four dimensions, if the field carries the history's own spin and a direction and is its own opposite, and exactly one number of dimensions with a hand is asked for, and that such a space can have room for a sign that parts the force into the known three without parting a family; it does not show why three, why five and four are asked for, or why there is a sign; and nothing in it that has a charge has a mass.**
+**It shows that one force and one field of matter on a space that is turned over leave three whole families of one hand in four dimensions, if the field carries the history's own spin and a direction and is its own opposite, and exactly one number of dimensions with a hand is asked for, and that such a space can have room for a sign that parts the force into the known three without parting a family; it does not show why three, why five and four are asked for, or why there is a sign; and nothing light in it that has a charge has a mass.**

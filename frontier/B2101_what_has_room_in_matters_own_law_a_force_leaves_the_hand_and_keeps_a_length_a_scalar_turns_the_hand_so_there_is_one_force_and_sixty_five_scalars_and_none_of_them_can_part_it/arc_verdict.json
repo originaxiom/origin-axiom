@@ -1,0 +1,51 @@
+{
+ "id": "B2101",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2083",
+  "B2085",
+  "B2087",
+  "B2091",
+  "B2098"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the question is sm2's (M52, row 2333); agy-exp's blind answer (M138, row 2341), the same, with the place of the 40-bar and which scalars touch matter"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a closed odd history with every letter turned, B2098's field of matter on it, its own opposite, hand by the degree, law d + d* and the free motion in the four",
+  "object": "which changes of a letter can stand in matter's law without a difference of their own, and as what",
+  "reach": "class",
+  "hypotheses": "one change of a letter on a form of the history that has no difference; the law stays its own opposite; that there is besides matter what matter's law has room for is put in"
+ },
+ "claim_one_line": "WHAT MOVES A LETTER, AS A FIELD (PROVED; main under seal, agy-exp blind; data-free): in the law of a field of matter that is its own opposite and whose hand goes by the degree along a closed odd history, one change of a letter has room in two ways, with a direction of the four, and then it is a letter that goes to a letter, the same everywhere, and keeps a length, a force, or without, on a form of odd degree with its opposite added, a scalar that turns the hand; so with every letter turned there are one force, the half of the 24 that keeps a length, twelve with a sign on the records, and sixty-five scalars, 5-bar, 45 and 15-bar; the other half of the 24 and the 40-bar are neither; none of the scalars has a part that the known forces leave alone, so that none can part the force; with these alone 105 free numbers as books write it.",
+ "weave_or_thread": "weave (every closed odd history with every letter turned; no run picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that a force is a letter that goes to a letter and keeps a length, and a scalar a change on a form of odd degree",
+   "scope": "one change without a difference of its own in a law that is its own opposite",
+   "by": "theorem 1; agy-exp, M138"
+  },
+  {
+   "label": "EXCLUDED",
+   "of": "a scalar of this law that parts the one force into the known three",
+   "scope": "the sixty-five, on every closed odd history with every letter turned",
+   "by": "theorem 2; agy-exp, M138"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that there is besides matter what matter's law has room for",
+   "scope": "a line of the reading, not of the argument's list",
+   "by": "What stands against it, 1"
+  }
+ ],
+ "opens_frame": false
+}

@@ -1,5 +1,14 @@
 # Changelog
 
+## S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)
+
+- **`docs/THE_ARGUMENT.md`:** sm2's last reading (M55, row 2342), two words mended; the strict count (agy-002, M165, row 2345): sixteen lines or fourteen, and the three, five to seven more than the plain theory, and no number saved.
+- **B2101 (PROVED;** main under seal, agy-exp blind, M138, row 2341): in the law of this matter what leaves the hand and keeps a length is a force, and what turns the hand a scalar; one force and sixty-five scalars out of 129, and none of them can part the force; 105 free numbers with these alone.
+- **B2098, section 4, corrected:** on the single tick a direction and a sign are nine plain fields and not one, since matter's own spin takes the sign up (sm3's own correction, row 2347; main again). The counts stand for every closed odd history (agy-exp blind, M139, row 2344). P-941 is closed without an answer.
+- **P-942 read hostilely** (sm3, M60, row 2343): the condition that asks for threes is right and does not hold them. P-919 has an example of a condition and none of a three.
+- **The pause** (P-899): seven pages (rows 2346 to 2352). *The page aimed at worlds that are not ours* (sm2, row 2353): four of seven cost no more, two families among them, so that its fit says little for it; it stands on the page. New points: P-943 to P-947. A currency note in the specification ledger. Two entries in the ledger of errors.
+- Notes M56, M61, M121, M169, M140, M166, M70, M15, M53, M186; nothing is asked in them. Pins moved.
+
 ## S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)
 
 - **`docs/THE_ARGUMENT.md`** has taken agy-002's shorter list: fourteen lines, no scalar, four free numbers. A second fresh reader has written its theory down, says that it exists, and has found ten faults, all mended. *Its strongest word: the three is put in, by the word direction.*
