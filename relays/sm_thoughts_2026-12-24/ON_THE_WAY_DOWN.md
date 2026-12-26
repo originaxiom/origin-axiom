@@ -43,6 +43,8 @@ Let M be the mass of the heavy u-kind, h that of the lightest heavy wave, p the 
 | the second order of what goes round, on the way | a strength over 4 pi, times the length of the way beside the first |
 | **what goes round at the size of the history itself** | **a strength over 4 pi, times a number that hangs on the history's heavy waves, and that nobody has computed** |
 
+*(Of the last row a first piece, 14:19 UTC, out of M125: a wave of the twelve heavy ones between the two legs changes the e-table by three times what it changes the d-table, on every history, since both have the same waves. So the short relation is broken at the first power of it, by a number of the history. relays/sm_M125_P944/REPORT.md.)*
+
 *If the history is very small, the first three are nothing and the last two are what counts. The last is the one that is missing.* Before it is known, or a bound on it, nobody can say how far off the long relation may be.
 
 If the neutral kinds have a table that is not small it acts on the e-table from the side of L, on all three rows, and the proof in section 2 no longer covers it.
