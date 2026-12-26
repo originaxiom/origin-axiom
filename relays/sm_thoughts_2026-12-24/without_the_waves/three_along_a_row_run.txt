@@ -1,0 +1,6 @@
+L^k FLFFFF   sign 01 | the three in the mean of the logarithm: k = 1: 1.599 0.747 0.1499; k = 2: 1.675 0.755 0.0712; k = 3: 1.758 0.681 0.0358; k = 4: 1.739 0.659 0.0207; k = 5: 1.847 0.654 0.0137
+L^k FLFFFF   sign 10 | the three in the mean of the logarithm: k = 1: 1.577 0.757 0.1530; k = 3: 1.595 0.776 0.2437; k = 5: 1.514 0.670 0.2439
+L^k FLFFFF   sign 11 | the three in the mean of the logarithm: k = 1: 1.528 0.458 0.2975; k = 3: 1.534 0.507 0.3001; k = 5: 1.524 0.543 0.3027
+L^k FLFLFFF  sign 01 | the three in the mean of the logarithm: k = 1: 1.448 0.538 0.2118; k = 2: 1.515 0.503 0.1251; k = 3: 1.592 0.515 0.0770; k = 4: 1.713 0.486 0.0444; k = 5: 1.756 0.483 0.0296
+L^k FLFLFFF  sign 10 | the three in the mean of the logarithm: k = 2: 1.408 0.509 0.2731; k = 4: 1.382 0.525 0.1752
+L^k FLFLFFF  sign 11 | the three in the mean of the logarithm: k = 2: 1.547 0.360 0.1769; k = 4: 1.463 0.319 0.1389

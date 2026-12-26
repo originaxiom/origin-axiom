@@ -1,0 +1,3 @@
+FFFLFFLL, the closed step | relations kept to 5.9e-31 | kernel 0
+FFFLFFLL, no step at all | relations kept to 5.9e-31 | kernel 2
+FFFLFFLL, the step and a change of place beside it | relations kept to 5.9e-31 | kernel 0

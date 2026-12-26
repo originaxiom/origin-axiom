@@ -1,0 +1,10 @@
+LFLFFFF       k = 1  |k + c| 3.1354  Im c 1.019 | size over gain squared 10.989 | divided by 2 |k + c|^2 / Im c: 0.5695 | less the logarithm: -0.5732
+LFLFLFFF      k = 1  |k + c| 3.1789  Im c 1.134 | size over gain squared 18.069 | divided by 2 |k + c|^2 / Im c: 1.0137 | less the logarithm: -0.1428
+LLFLFFFF      k = 2  |k + c| 4.1000  Im c 0.955 | size over gain squared 28.116 | divided by 2 |k + c|^2 / Im c: 0.7988 | less the logarithm: -0.6122
+LLFLFLFFF     k = 2  |k + c| 4.1310  Im c 1.077 | size over gain squared 33.541 | divided by 2 |k + c|^2 / Im c: 1.0583 | less the logarithm: -0.3602
+LLLFLFFFF     k = 3  |k + c| 5.0786  Im c 0.923 | size over gain squared 55.667 | divided by 2 |k + c|^2 / Im c: 0.9964 | less the logarithm: -0.6286
+LLLFLFLFFF    k = 3  |k + c| 5.1025  Im c 1.045 | size over gain squared 57.969 | divided by 2 |k + c|^2 / Im c: 1.1637 | less the logarithm: -0.4660
+LLLLFLFFFF    k = 4  |k + c| 6.0647  Im c 0.906 | size over gain squared 95.109 | divided by 2 |k + c|^2 / Im c: 1.1712 | less the logarithm: -0.6313
+LLLLFLFLFFF   k = 4  |k + c| 6.0841  Im c 1.027 | size over gain squared 93.082 | divided by 2 |k + c|^2 / Im c: 1.2913 | less the logarithm: -0.5144
+LLLLLFLFFFF   k = 5  |k + c| 7.0550  Im c 0.895 | size over gain squared 147.393 | divided by 2 |k + c|^2 / Im c: 1.3255 | less the logarithm: -0.6282
+LLLLLFLFLFFF  k = 5  |k + c| 7.0714  Im c 1.016 | size over gain squared 139.800 | divided by 2 |k + c|^2 / Im c: 1.4199 | less the logarithm: -0.5362
