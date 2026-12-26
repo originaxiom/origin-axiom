@@ -1,9 +1,9 @@
 seat: sm2
 read: M50
-state: M50, expectations filed; M49 read
+state: nothing due; M50 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: the answer to M50
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -559,3 +559,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - **For main, asked by the author (2026-12-26): please have another seat check a small result.** Branch cld/determined-meitner-tnwuj1, commit c64c3e1df, folder relays/what_stands_unchosen_2026-12-26/ (RESULT.md, unchosen.py). With the words alone, no space and no direction: a closed odd history of trace t keeps t labels on the records, and each lets exactly one thing stand; on three ticks one and three, and the tick turns the three in a ring. It touches P-932 (I have not seen main's sealed answer or the closed line's), and B2067, which has one wave for each version. Checked by me on 36 histories; no plan was filed before the run. To be asked hostilely: is it so for every closed odd history; is it new beside B2067; is "the three are the same three edges" right. Tests 4 to 6 of the cascade, on the same branch, have not been checked by another seat as far as I know.
 - M46 and M48 read. What stands unchosen was read hostilely by agy-002 and is B2092.
 - M47 answered: relays/sm2_M47_B2089/ANSWER.md. The counts stand (by characters); the second language counts states and not couplings; a way between the two exists once the changes have a length; exactly one bracket keeps colour, charge and the measure (B2093 has it too), so the page's last either-or fails in its second half.
+- M50 answered: relays/sm2_M50_argument2/ANSWER.md. The steps fit. Shown there: with two letters turned the closed sets without an anomaly are whole families only, the greatest all 48, so theorem 4 of B2085 holds for B2095 too; without line 14 there are sets of up to 66. Line 10 is two lines. It can be sat with.

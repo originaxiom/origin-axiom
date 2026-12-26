@@ -1,0 +1,23 @@
+even changes that stand: 112; odd: {'L0': 33, 'L3': 32, 'P1': 24, 'P2': 24}
+pieces under the Standard Model's force: {'L0': 7, 'L3': 5, 'P1': 12, 'P2': 6}
+  L0 whole: 33 states, sums for the five conditions ['0', '-16/3', '-4', '16', '-72']
+  L3 whole: 32 states, sums for the five conditions ['0', '-20/3', '4', '0', '72']
+  P1 whole: 24 states, sums for the five conditions ['0', '2/3', '-2', '0', '36']
+  P2 whole: 24 states, sums for the five conditions ['0', '-2/3', '2', '0', '-36']
+  the letters' odd changes, both together: ['0', '-12', '0', '16', '0']
+  from L0, a piece of 3 with highest weight (0, 0, 0, 0, -1): brings {'L0': 33, 'P2': 24, 'P1': 24, 'L3': 32}, 113 in all
+  from L0, a piece of 9 with highest weight (1, -1, 1, 0, 0): brings {'L0': 12, 'P2': 18, 'L3': 26}, 56 in all
+  from L0, a piece of 3 with highest weight (1, 1, 0, 0, -1): brings {'L0': 9, 'P1': 12, 'L3': 24}, 45 in all
+  from L0, a piece of 6 with highest weight (0, 0, 1, 1, -1): brings {'L0': 12, 'P2': 18, 'P1': 18, 'L3': 12}, 60 in all
+  from L0, a piece of 3 with highest weight (0, 0, 1, 0, 0): brings {'L0': 12, 'P1': 18, 'L3': 26}, 56 in all
+  from L0, a piece of 3 with highest weight (1, -1, 1, 1, 1): brings {'L0': 3, 'L3': 2}, 5 in all
+  from L0, a piece of 6 with highest weight (1, 1, 1, 1, -1): brings {'L0': 6, 'P1': 9, 'L3': 12}, 27 in all
+  from L3, a piece of 6 with highest weight (0, -1, 1, 0, 0): brings {'L3': 26}, 26 in all
+  from L3, a piece of 6 with highest weight (1, 0, 0, 0, -1): brings {'L3': 24}, 24 in all
+  from L3, a piece of 2 with highest weight (0, -1, 1, 1, 1): brings {'L3': 2}, 2 in all
+  from L3, a piece of 12 with highest weight (1, 0, 1, 1, -1): brings {'L3': 12}, 12 in all
+  from L3, a piece of 6 with highest weight (1, 0, 1, 0, 0): brings {'L3': 6}, 6 in all
+what a piece of a place's change brings on its own direction: {"('P1', (0, 0, 0, 0, 0))": [], "('P1', (0, 0, 1, 1, 0))": ["('P1', (1, 1, 1, 1, 0))"], "('P1', (1, 1, 0, 0, 0))": ["('P1', (1, 1, 1, 1, 0))"], "('P1', (1, 1, 1, 1, 0))": [], "('P2', (1, 0, 0, 0, 0))": ["('P2', (1, 0, 1, 1, 0))"], "('P2', (1, 0, 1, 1, 0))": []}
+closed sets of letters' pieces: 76; closed sets without an anomaly: 16, of which with a letter's change: 0; the greatest: 48 states
+   sizes: {(0, False): 1, (15, False): 1, (30, False): 1, (45, False): 1, (1, False): 1, (16, False): 1, (31, False): 1, (46, False): 1, (2, False): 1, (17, False): 1, (32, False): 1, (47, False): 1, (3, False): 1, (18, False): 1, (33, False): 1, (48, False): 1}
+line 14 dropped: sets without an anomaly, by size, the greatest first: [((66, True), 6), ((65, True), 6), ((64, True), 6), ((63, True), 6), ((60, True), 8), ((59, True), 8)]
