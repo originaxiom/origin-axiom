@@ -1,0 +1,2 @@
+72 odd runs of up to nine adds; signs kept: {0: 31, 1: 25, 3: 16} | the shortest that keep three: ['FFF', 'FFFLL', 'FFFFLFL', 'FFFLLLL']
+of the 16 that keep three signs, after the run done twice i and j come back as themselves on 16 | after the run done once they come back up to a sign on 16

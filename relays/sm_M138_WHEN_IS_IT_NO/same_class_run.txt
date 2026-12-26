@@ -1,0 +1,8 @@
+LFLFFFF      the space's own: (1, 1) | the three signs: (-1, -1) | one class: False   (shape to 7e-14)
+FFFFFFFFF    the space's own: (1, 1) | the three signs: (1, 1) | one class: True   (shape to 1e-13)
+FLLFLLFLL    the space's own: (1, 1) | the three signs: (1, 1) | one class: True   (shape to 4e-14)
+LLFLFLFFF    the space's own: (1, 1) | the three signs: (-1, -1) | one class: False   (shape to 1e-13)
+LLLFLFFFF    the space's own: (1, 1) | the three signs: (-1, 1) | one class: False   (shape to 5e-13)
+LLLLLFLFFFF  the space's own: (1, 1) | the three signs: (-1, -1) | one class: False   (shape to 9e-12)
+LLLLFLFLFFF  the space's own: (1, 1) | the three signs: (-1, 1) | one class: False   (shape to 4e-13)
+three ticks  the three signs: (1, 1) (there the two are one and the same)

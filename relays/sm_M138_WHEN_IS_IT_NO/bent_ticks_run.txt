@@ -1,0 +1,4 @@
+bent as a, b and T allow: 400 bendings at chance, each of size 1 in the mean square (times a small number): products of two steps with unlike signs, root of the mean square, at the first special point 12: 0.252 13: 0.200 23: 0.273, at the second 12: 0.266 13: 0.191 23: 0.263
+check: alike at all images of the point, up to the signs of the records, to 4e-16
+CONTROL, bent only as the half turns allow: 400 bendings at chance, each of size 1 in the mean square (times a small number): products of two steps with unlike signs, root of the mean square, at the first special point 12: 0.000 13: 0.000 23: 0.000, at the second 12: 0.000 13: 0.000 23: 0.000
+check: alike at all images of the point, up to the signs of the records, to 9e-16

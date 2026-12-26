@@ -1,0 +1,9 @@
+ 3 moves: keep all three   1, curved   0 | i and j come back as they are: 1, curved 0: 
+ 4 moves: keep all three   0, curved   0 | i and j come back as they are: 0, curved 0: 
+ 5 moves: keep all three   1, curved   0 | i and j come back as they are: 0, curved 0: 
+ 6 moves: keep all three   0, curved   0 | i and j come back as they are: 0, curved 0: 
+ 7 moves: keep all three   3, curved   1 | i and j come back as they are: 1, curved 0: 
+ 8 moves: keep all three   0, curved   0 | i and j come back as they are: 0, curved 0: 
+ 9 moves: keep all three  11, curved   8 | i and j come back as they are: 4, curved 4: FFFFFFFFF FFFFFLFFL FFLFLFFLL FLLFLLFLL
+10 moves: keep all three   0, curved   0 | i and j come back as they are: 0, curved 0: 
+11 moves: keep all three  31, curved  27 | i and j come back as they are: 7, curved 5: FFFFLFLFLFL FFFFLLLFLLL FFFLFLLLFLL FFFLLFLLLFL FFLLFLFLFLL
