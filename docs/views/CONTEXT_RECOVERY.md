@@ -104,8 +104,8 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 950 |
-| … “QUEUED” | 294 |
+| register points | 955 |
+| … “QUEUED” | 299 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 610 |
@@ -134,8 +134,13 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 130)
 
+- **P-955** (LEAD, 2026-12-26) — “WHAT HAPPENS WHEN TWO HISTORIES MEET? (Meditation of 2026-12-26: the web seat, A173, row 2363.) On every page of this line one history stands alone, and what is alone can only be counted; how much is…”
+- **P-954** (LEAD, 2026-12-26) — “A HOME AT SHORT LENGTHS (Meditation of 2026-12-26: agy-002, angle 3A; the page of the argument, weak place 6): a force in seven dimensions needs something behind it. Is a closed odd history a place i…”
+- **P-953** (LEAD, 2026-12-26) — “WHERE THE LAW DONE TWICE IS NOT NOTHING (Meditation of 2026-12-26: agy, pattern 4): the line has looked at what stands where d done twice is nothing. Two scalars with values make a law that done twic…”
+- **P-952** (LEAD, 2026-12-26) — “ONE SENTENCE THAT CAN BE WRONG, AND A READER WHO IS A PERSON (Meditation of 2026-12-26: the closed line, TWO_MOVES, section 5, and A_STEP_BACK, section 6; sm2, SITTING_BACK, section 8; the builder, s…”
+- **P-951** (LEAD, 2026-12-26) — “A RELATION THAT MANY HISTORIES KEEP (Meditation of 2026-12-26: the closed line, TWO_MOVES, section 5): it is worth more than a number that one history has. One is there, that no term at a place parts…”
 - **P-950** (LEAD, 2026-12-26) — “ALL PATHS TOGETHER, WHERE THE HOLE IS CLOSED AS THIS LINE CLOSES IT (B2103, What stands against it, 5.) With the hole left open the shares cancel over two rounds, and one side of them is one over the…”
 - **P-949** (LEAD, 2026-12-26) — “WHAT DO THE OTHER SEEDS DO? (B2102, section 7.) Every ring of two letters is a seed with a history, and all closed histories that this record has asked grow from the least seed, a single letter, whic…”
 - **P-948** (LEAD, 2026-12-26) — “ONE DIFFERENCE AND ONE QUESTION INSTEAD OF TWO MOVES? (B2102, section 9.) ab is not ba; what has to be put beside them so that the difference cannot be told any more, when the row is closed to a ring…”
@@ -171,14 +176,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-845** (LEAD, 2026-11-13) — “THE WEAVE'S MEASURE OVER THREADS (B1923, from the walls of B1868 and P-720 read with B1922): no point of the modulus carries weight, and the frame is canonical as an average along a thread at its own…”
 - **P-844** (LEAD, 2026-11-13) — “THE END CARDS' LOOK-ELSEWHERE MAY HAVE COUNTED ONE FREEDOM TWICE (B1923, from the wall of B1839 cell D): the census scanned the end's level and the modulus as independent, but B1921 shows the frame d…”
 - **P-831** (LEAD, 2026-11-12) — “THE SELECTION PROBLEM, RE-EXAMINED (the owner's question of 2026-11-12, entered in plain words): whether the programme's expectation about selection is misframed; how natural selection works and what…”
-- **P-776** (LEAD, 2026-11-11) — “THE READ-OUT ON THE WHOLE, TO BE STATED BEFORE ANYTHING IS COMPUTED (Review 78; the web seat's named candidate in its closure relay @ 8718d467, § 6; B1872 § 3's missing object, after B1875 ruled out…”
-- **P-769** (LEAD, 2026-11-10) — “THE ROOT AS ONE TICK OR TWO ACTS: WHAT EACH GAINS AND BREAKS (the advisor seat's question to the owner, its QUESTIONS_AFTER_R14_R15.md @ 5ae34492, with its advice 'do not rule yet; one computation is…”
-- **P-764** (LEAD, 2026-11-10) — “THE PRINCIPLE READ TOP-DOWN: A FORCING LEDGER (the advisor seat's THE_PRINCIPLE_TOP_DOWN.md @ a13af59a; data-free; by its own label a plan and a first reading): a formal statement of the principle to…”
-- **P-761** (LEAD, 2026-11-10) — “THE CLAIM STATED AS A CLOSED LOOP (the advisor seat's THE_CLAIM_STATED_THE_CLOSED_LOOP.md @ c6c5f12e; the owner's R2 and R8 as relayed): four maps, a history to its geometry to the numbers read to wh…”
-- **P-753** (LEAD, 2026-11-10) — “THE REGISTER-TO-FIELD JOIN (B1858's one next unowned derivation; stated before computing): the lanes count three coefficient modes per representation on the punctured elliptic curve at the odd spin s…”
 
 ## The last landings (CHANGELOG)
 
+- “S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)”
 - “S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
 - “S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
 - “S311e FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
@@ -186,7 +187,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311e TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
 - “S311e THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
 - “S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
-- “S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
 
 ## The latest campaign line
 

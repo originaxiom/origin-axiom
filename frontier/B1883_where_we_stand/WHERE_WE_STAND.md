@@ -86,7 +86,7 @@ The final reading is a sealed set of predictions set beside measurement. It happ
 
 ## 6. The record's own list
 
-- **950 points registered, 298 open:** 167 lead, 85 process, 45 debt, 1 untyped.
+- **955 points registered, 303 open:** 172 lead, 85 process, 45 debt, 1 untyped.
 - **Calls that are the owner's to make (0):**
 
 ## 7. What this page does not know

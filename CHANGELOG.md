@@ -1,5 +1,14 @@
 # Changelog
 
+## S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)
+
+The author wants none of the day's leads forgotten. The seats' pages of thought were read once more beside P-943 to P-950, for what is not in those rows.
+
+- **Five leads:** relations that many histories keep (P-951, the closed line's); one sentence that can be wrong, and a reader who is a person (P-952, nearly everybody's); where the law done twice is not nothing (P-953, agy's); a home at short lengths (P-954, agy-002's); what happens when two histories meet (P-955, the web seat's).
+- **Beside rows that were there:** P-944 (what mixes the families, sm3), P-919 (a limit is a window and no three), P-938 (agy's first door).
+- *For somebody outside* the author has taken the theorem on five and four, for now (P-952). The page is written and has gone to nobody.
+- Each row says whose it is and what the first step is. The new leads carry the word Meditation in their point, so that by rule 7 they grow old after twenty-one days and the gate asks for them. None is verified by being entered. 0 of 19.
+
 ## S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)
 
 - **A seat's branch is asked by itself:** a commit past the pin that is older than twenty-one days fails the harvest gate, whatever grammar its items have (`harvest_debt.py`). Until now what changed on a lane with no index and no bank was told of and never grew old. None is old today.
