@@ -1,0 +1,159 @@
+================================================================================
+PHASE 1: COMPLETE SEED ATLAS, SELF-INTERSECTION INVARIANCE & TURAEV COBRACKET
+================================================================================
+[Cross-check calibration on 'aababb']: iA=2, iB=2
+  cbA = {('aabb', 'ab'): -1, ('ab', 'abab'): -1}
+  cbB = {('aabb', 'ab'): 1, ('ab', 'abab'): 1}
+  Global orientation parity between T_4 ribbon and Fuchsian H^2: -1
+
+--- 1. PRIMITIVE CYCLIC WORDS & MINIMAL SEEDS (LENGTH 1..10) ---
+Total primitive positive cyclic words (len 1..10): 226
+Total minimal positive seeds (len 1..10):          157
+  Len  1:   2 primitive cyclic words |  2 simple (seed 'a'/'b') |  2 minimal seeds
+  Len  2:   1 primitive cyclic words |  1 simple (seed 'a'/'b') |  0 minimal seeds
+  Len  3:   2 primitive cyclic words |  2 simple (seed 'a'/'b') |  0 minimal seeds
+  Len  4:   3 primitive cyclic words |  2 simple (seed 'a'/'b') |  1 minimal seeds
+  Len  5:   6 primitive cyclic words |  4 simple (seed 'a'/'b') |  2 minimal seeds
+  Len  6:   9 primitive cyclic words |  2 simple (seed 'a'/'b') |  5 minimal seeds
+  Len  7:  18 primitive cyclic words |  6 simple (seed 'a'/'b') | 10 minimal seeds
+  Len  8:  30 primitive cyclic words |  4 simple (seed 'a'/'b') | 20 minimal seeds
+  Len  9:  56 primitive cyclic words |  6 simple (seed 'a'/'b') | 40 minimal seeds
+  Len 10:  99 primitive cyclic words |  4 simple (seed 'a'/'b') | 77 minimal seeds
+
+[EXACT CROSS-CHECK Algorithm A (T_4) vs Algorithm B (Fuchsian H^2) on ALL 226 words len 1..10]:
+  Self-intersection mismatches:   0
+  Turaev cobracket mismatches:    0
+  Simple words with i != 0:       0
+  Non-simple words with i == 0:   0
+
+--- 2. FULL MINIMAL SEED ATLAS (MOD P, LENGTH 1..8) + TURAEV COBRACKET ---
+Len | Seed       | (a,b)   |  i | Klein-4 Class               | Cr | Self | Canc | Net | Turaev delta(s)
+-----------------------------------------------------------------------------------------------------------------------------
+  1 | a          | (1, 0)  |  0 | II (Rev=id, P!=id)          |  0 |    0 |    0 |   0 | 0
+  4 | aabb       | (2, 2)  |  1 | I (Rev=id, P=id)            |  1 |    1 |    0 |   0 | 0
+  5 | aaabb      | (3, 2)  |  2 | II (Rev=id, P!=id)          |  2 |    0 |    2 |   0 | 0
+  6 | aaaabb     | (4, 2)  |  3 | II (Rev=id, P!=id)          |  3 |    1 |    2 |   0 | 0
+  6 | aaabbb     | (3, 3)  |  4 | I (Rev=id, P=id)            |  4 |    0 |    4 |   0 | 0
+  6 | aabbab     | (3, 3)  |  2 | III (P o Rev = id)          |  2 |    0 |    0 |   2 | +1(aabb^ab), +1(ab^abab)
+  7 | aaaaabb    | (5, 2)  |  4 | II (Rev=id, P!=id)          |  4 |    0 |    4 |   0 | 0
+  7 | aaaabbb    | (4, 3)  |  6 | II (Rev=id, P!=id)          |  6 |    0 |    6 |   0 | 0
+  7 | aaabbab    | (4, 3)  |  4 | IV (asymmetric, 4 distinct) |  4 |    0 |    0 |   4 | +1(aaabb^ab), -1(aab^aabb), +1(aab^abab), ...
+  7 | aaababb    | (4, 3)  |  4 | IV (asymmetric, 4 distinct) |  4 |    0 |    0 |   4 | -1(aaabb^ab), +1(aab^aabb), -1(aab^abab), ...
+  7 | aabaabb    | (4, 3)  |  2 | II (Rev=id, P!=id)          |  2 |    0 |    2 |   0 | 0
+  8 | aaaaaabb   | (6, 2)  |  5 | II (Rev=id, P!=id)          |  5 |    1 |    4 |   0 | 0
+  8 | aaaaabbb   | (5, 3)  |  8 | II (Rev=id, P!=id)          |  8 |    0 |    8 |   0 | 0
+  8 | aaaabbab   | (5, 3)  |  6 | IV (asymmetric, 4 distinct) |  6 |    0 |    0 |   6 | +1(aaaabb^ab), -1(aaab^aabb), +1(aaab^abab...
+  8 | aaaababb   | (5, 3)  |  6 | IV (asymmetric, 4 distinct) |  6 |    0 |    0 |   6 | -1(aaaabb^ab), +1(aaab^aabb), -1(aaab^abab...
+  8 | aaaabbbb   | (4, 4)  |  9 | I (Rev=id, P=id)            |  9 |    1 |    8 |   0 | 0
+  8 | aaabbaab   | (5, 3)  |  4 | IV (asymmetric, 4 distinct) |  4 |    0 |    0 |   4 | +1(aaabab^ab), +1(aaabb^aab), +1(aab^aabab...
+  8 | aaabbbab   | (4, 4)  |  7 | III (P o Rev = id)          |  7 |    0 |    0 |   7 | +1(aaabb^abb), +1(aaabbb^ab), -1(aab^aabbb...
+  8 | aaabaabb   | (5, 3)  |  4 | IV (asymmetric, 4 distinct) |  4 |    0 |    0 |   4 | -1(aaabab^ab), -1(aaabb^aab), -1(aab^aabab...
+  8 | aaabbabb   | (4, 4)  |  5 | II (Rev=id, P!=id)          |  5 |    1 |    2 |   2 | -1(aababb^ab), +1(aabbab^ab)
+  8 | aabbabab   | (4, 4)  |  3 | III (P o Rev = id)          |  3 |    0 |    0 |   3 | +1(aabb^abab), +1(aabbab^ab), +1(ab^ababab)
+  8 | aababbab   | (4, 4)  |  3 | I (Rev=id, P=id)            |  3 |    1 |    0 |   2 | +1(aababb^ab), -1(aabbab^ab)
+
+--- 3. SUMMARY ACROSS ALL MINIMAL SEEDS MOD P (LENGTH 1..10) ---
+Total minimal seeds mod P (len 1..10): 82
+By Klein-4 symmetry class:
+  I (Rev=id, P=id)              :   7 seeds | shortest = 'aabb' (len 4, i=1)
+  II (Rev=id, P!=id)            :  26 seeds | shortest = 'a' (len 1, i=0)
+  III (P o Rev = id)            :   9 seeds | shortest = 'aabbab' (len 6, i=2)
+  IV (asymmetric, 4 distinct)   :  40 seeds | shortest = 'aaabbab' (len 7, i=4)
+Shortest seed by self-intersection number i:
+  i =  0: shortest = 'a' (len 1, II (Rev=id, P!=id))
+  i =  1: shortest = 'aabb' (len 4, I (Rev=id, P=id))
+  i =  2: shortest = 'aaabb' (len 5, II (Rev=id, P!=id))
+  i =  3: shortest = 'aaaabb' (len 6, II (Rev=id, P!=id))
+  i =  4: shortest = 'aaabbb' (len 6, I (Rev=id, P=id))
+  i =  5: shortest = 'aaaaaabb' (len 8, II (Rev=id, P!=id))
+  i =  6: shortest = 'aaaabbb' (len 7, II (Rev=id, P!=id))
+  i =  7: shortest = 'aaabbbab' (len 8, III (P o Rev = id))
+  i =  8: shortest = 'aaaaabbb' (len 8, II (Rev=id, P!=id))
+  i =  9: shortest = 'aaaabbbb' (len 8, I (Rev=id, P=id))
+  i = 10: shortest = 'aaaaaabbb' (len 9, II (Rev=id, P!=id))
+  i = 11: shortest = 'aaaaabbabb' (len 10, II (Rev=id, P!=id))
+  i = 12: shortest = 'aaaaabbbb' (len 9, II (Rev=id, P!=id))
+  i = 13: shortest = 'aaaaabbbab' (len 10, IV (asymmetric, 4 distinct))
+  i = 14: shortest = 'aaaabbbbab' (len 10, III (P o Rev = id))
+  i = 15: shortest = 'aaaaaabbbb' (len 10, II (Rev=id, P!=id))
+  i = 16: shortest = 'aaaaabbbbb' (len 10, I (Rev=id, P=id))
+
+Non-simple seeds (i > 0) with ZERO Turaev cobracket delta(s) == 0: 20 of 81
+  'aabb' (len 4, i=1, I (Rev=id, P=id)): total=1, self-eq=1, cancelled=0
+  'aaabb' (len 5, i=2, II (Rev=id, P!=id)): total=2, self-eq=0, cancelled=2
+  'aaaabb' (len 6, i=3, II (Rev=id, P!=id)): total=3, self-eq=1, cancelled=2
+  'aaabbb' (len 6, i=4, I (Rev=id, P=id)): total=4, self-eq=0, cancelled=4
+  'aaaaabb' (len 7, i=4, II (Rev=id, P!=id)): total=4, self-eq=0, cancelled=4
+  'aaaabbb' (len 7, i=6, II (Rev=id, P!=id)): total=6, self-eq=0, cancelled=6
+  'aabaabb' (len 7, i=2, II (Rev=id, P!=id)): total=2, self-eq=0, cancelled=2
+  'aaaaaabb' (len 8, i=5, II (Rev=id, P!=id)): total=5, self-eq=1, cancelled=4
+  'aaaaabbb' (len 8, i=8, II (Rev=id, P!=id)): total=8, self-eq=0, cancelled=8
+  'aaaabbbb' (len 8, i=9, I (Rev=id, P=id)): total=9, self-eq=1, cancelled=8
+  'aaaaaaabb' (len 9, i=6, II (Rev=id, P!=id)): total=6, self-eq=0, cancelled=6
+  'aaaaaabbb' (len 9, i=10, II (Rev=id, P!=id)): total=10, self-eq=0, cancelled=10
+  'aaaaabbbb' (len 9, i=12, II (Rev=id, P!=id)): total=12, self-eq=0, cancelled=12
+  'aaabaaabb' (len 9, i=4, II (Rev=id, P!=id)): total=4, self-eq=0, cancelled=4
+  'aababaabb' (len 9, i=2, II (Rev=id, P!=id)): total=2, self-eq=0, cancelled=2
+Non-simple seeds (i > 0) with NON-ZERO Turaev cobracket delta(s) != 0: 61
+  'aabbab' (len 6, i=2, III (P o Rev = id)): total=2, net_L1=2 | +1(aabb^ab), +1(ab^abab)
+  'aaabbab' (len 7, i=4, IV (asymmetric, 4 distinct)): total=4, net_L1=4 | +1(aaabb^ab), -1(aab^aabb), +1(aab^abab), -1(aabab^ab)
+  'aaababb' (len 7, i=4, IV (asymmetric, 4 distinct)): total=4, net_L1=4 | -1(aaabb^ab), +1(aab^aabb), -1(aab^abab), +1(aabab^ab)
+  'aaaabbab' (len 8, i=6, IV (asymmetric, 4 distinct)): total=6, net_L1=6 | +1(aaaabb^ab), -1(aaab^aabb), +1(aaab^abab), -1(aaabab^ab), +1(aaabb^aab), +1(aab^aabab)
+  'aaaababb' (len 8, i=6, IV (asymmetric, 4 distinct)): total=6, net_L1=6 | -1(aaaabb^ab), +1(aaab^aabb), -1(aaab^abab), +1(aaabab^ab), -1(aaabb^aab), -1(aab^aabab)
+  'aaabbaab' (len 8, i=4, IV (asymmetric, 4 distinct)): total=4, net_L1=4 | +1(aaabab^ab), +1(aaabb^aab), +1(aab^aabab), -1(aabaab^ab)
+  'aaabbbab' (len 8, i=7, III (P o Rev = id)): total=7, net_L1=7 | +1(aaabb^abb), +1(aaabbb^ab), -1(aab^aabbb), +1(aab^ababb), -1(aabab^abb), +1(aabb^abab), -1(aabbab^ab)
+  'aaabaabb' (len 8, i=4, IV (asymmetric, 4 distinct)): total=4, net_L1=4 | -1(aaabab^ab), -1(aaabb^aab), -1(aab^aabab), +1(aabaab^ab)
+  'aaabbabb' (len 8, i=5, II (Rev=id, P!=id)): total=5, net_L1=2 | -1(aababb^ab), +1(aabbab^ab)
+  'aabbabab' (len 8, i=3, III (P o Rev = id)): total=3, net_L1=3 | +1(aabb^abab), +1(aabbab^ab), +1(ab^ababab)
+
+[SHARP DISCOVERY CHECK — Reversibility vs Turaev Cobracket]:
+  Reversible seeds (Class I / II) with delta != 0:     12
+  Non-reversible seeds (Class III / IV) with delta==0: 0
+
+--- 4. EXACT INVARIANCE OF i(phi(s)) & TURAEV EQUIVARIANCE UNDER L, R, P ---
+  seed 'a' (len 1, i=0):  LP->len 2, i=0  LPLP->len 3, i=0
+  seed 'aabb' (len 4, i=1):  LP->len 6, i=1  LPLP->len 10, i=1
+  seed 'aaabb' (len 5, i=2):  LP->len 8, i=2  LPLP->len 13, i=2
+  seed 'aaabbb' (len 6, i=4):  LP->len 9, i=4  LPLP->len 15, i=4
+  seed 'aababb' (len 6, i=2):  LP->len 9, i=2  LPLP->len 15, i=2
+  seed 'aaababb' (len 7, i=4):  LP->len 11, i=4  LPLP->len 18, i=4
+  seed 'aaabbab' (len 7, i=4):  LP->len 11, i=4  LPLP->len 18, i=4
+  seed 'aabababb' (len 8, i=3):  LP->len 12, i=3  LPLP->len 20, i=3
+
+  Iterated hyperbolic growth (LP)^k on 'aabb' (i=1) and 'aababb' (i=2):
+    seed 'a': lengths=[1, 2, 3, 5, 8, 13], self-intersections i=[0, 0, 0, 0, 0, 0]
+    seed 'aabb': lengths=[4, 6, 10, 16, 26, 42], self-intersections i=[1, 1, 1, 1, 1, 1]
+    seed 'aababb': lengths=[6, 9, 15, 24, 39, 63], self-intersections i=[2, 2, 2, 2, 2, 2]
+
+[EXACT INVARIANCE CHECK]: i(phi(s)) != i(s) violations = 0 | Turaev equivariance violations = 0
+
+--- 5. DETAILED CROSSING & CANCELLATION ANATOMY OF FIRST NON-SIMPLE SEEDS ---
+  Seed 'aabb' (len 4, i=1, I (Rev=id, P=id)):
+    crossing par(i=1,j=3,m=0)  : sign=+1  ->  (ab) ^ (ab)
+    => NET TURAEV COBRACKET delta('aabb') = 0 (EXACT CANCELLATION)
+  Seed 'aaabb' (len 5, i=2, II (Rev=id, P!=id)):
+    crossing par(i=1,j=4,m=0)  : sign=+1  ->  (aab) ^ (ab)
+    crossing par(i=2,j=4,m=0)  : sign=+1  ->  (ab) ^ (aab)
+    => NET TURAEV COBRACKET delta('aaabb') = 0 (EXACT CANCELLATION)
+  Seed 'aaabbb' (len 6, i=4, I (Rev=id, P=id)):
+    crossing par(i=1,j=4,m=0)  : sign=+1  ->  (aab) ^ (abb)
+    crossing par(i=1,j=5,m=0)  : sign=+1  ->  (aabb) ^ (ab)
+    crossing par(i=2,j=4,m=0)  : sign=+1  ->  (ab) ^ (aabb)
+    crossing par(i=2,j=5,m=0)  : sign=+1  ->  (abb) ^ (aab)
+    => NET TURAEV COBRACKET delta('aaabbb') = 0 (EXACT CANCELLATION)
+  Seed 'aababb' (len 6, i=2, III (P o Rev = id)):
+    crossing par(i=1,j=3,m=2)  : sign=+1  ->  (ab) ^ (aabb)
+    crossing par(i=1,j=5,m=0)  : sign=+1  ->  (abab) ^ (ab)
+    => NET TURAEV COBRACKET delta('aababb') = {('aabb', 'ab'): -1, ('ab', 'abab'): -1}
+  Seed 'aaababb' (len 7, i=4, IV (asymmetric, 4 distinct)):
+    crossing par(i=1,j=4,m=1)  : sign=+1  ->  (aab) ^ (aabb)
+    crossing par(i=1,j=6,m=0)  : sign=+1  ->  (aabab) ^ (ab)
+    crossing par(i=2,j=4,m=2)  : sign=+1  ->  (ab) ^ (aaabb)
+    crossing par(i=2,j=6,m=0)  : sign=+1  ->  (abab) ^ (aab)
+    => NET TURAEV COBRACKET delta('aaababb') = {('aaabb', 'ab'): -1, ('aab', 'aabb'): 1, ('aab', 'abab'): -1, ('aabab', 'ab'): 1}
+  Seed 'aaabbab' (len 7, i=4, IV (asymmetric, 4 distinct)):
+    crossing par(i=1,j=4,m=0)  : sign=+1  ->  (aab) ^ (abab)
+    crossing par(i=1,j=5,m=1)  : sign=+1  ->  (aabb) ^ (aab)
+    crossing par(i=2,j=4,m=0)  : sign=+1  ->  (ab) ^ (aabab)
+    crossing par(i=4,j=6,m=2)  : sign=-1  ->  (ab) ^ (aaabb)
+    => NET TURAEV COBRACKET delta('aaabbab') = {('aaabb', 'ab'): 1, ('aab', 'aabb'): -1, ('aab', 'abab'): 1, ('aabab', 'ab'): -1}

@@ -1,0 +1,30 @@
+================================================================================
+ZERO-TRUST REFEREE AUDIT FOR A2-OPEN-HOLE-AND-SEEDS (GUARDRAIL 6)
+================================================================================
+
+[R1] Independent Verification of Phase 2 Identity J_3(A,B) == -tau_-(A,B) in SL_3(C):
+  Max |J_3(A,B) + tau_-(A,B)| over 50 random SL_3(C):     7.393e-14
+  Max Haar basis-scrambling error on J_3:                 1.345e-13
+  Max rel |Delta_3((LP)^3('aababb')) - tau_-| on SL_3(C): 4.647e-16
+  Max abs |Delta_3((LP)^3('aababb')) - tau_-| on SU(3):   6.359e-15
+  Independent SO(4) max |Delta_4('aababb')|:          9.159e-16 (exact 0)
+  Independent SO(5) max |Delta_5('aababb')|:          2.316e+00 (> 0)
+
+[R2] Exact SymPy Proof of Phase 3 Theorems on S^2_kappa:
+  Exact fixed points of LP: [(0, 0, 0), (2, 2, 2)] with kappas [0, 4]
+  D(LP)|_(0,0,0)^3 == -I: True | D(LP)|_(0,0,0)^6 == +I: True
+  EXACT CLOSED-FORM tr(D(LPLP)|_T) = (2*x**2 - x + 1)/(x - 1)
+  EXACT CLOSED-FORM kappa(x)       = x**2*(x**2 - 3*x + 3)/(x - 1)**2
+  Exact roots of tr(D(LPLP)|_T) = -2: x* = [-1, 1/2] => kappa* = [7/4, 7/4]
+
+[R3] Independent Check of Phase 4 Analytic Formula & Closed (1, 5) Filling:
+  Exact symbolic identity kappa(1 + e^(i*phi)) - 4 cos^2(phi/2)(2 cos(phi) - 1) = 0
+  Verified kappa(pi/2) = -2 and kappa(2*pi/3) = -2 symbolically.
+  Independent alt-parameterization (1, 5) closed filling: x = +1.02867859+1.94845572j
+    L_mer = +3.60784183-0.52712036j, L_long = -0.72156837-1.15121299j
+    Check |1*L_mer + 5*L_long + 2*pi*i| = 8.882e-16
+    Check |Re(L_long)| = 0.72156837 (NON-ZERO real length on closed 3-manifold!)
+
+================================================================================
+ALL ZERO-TRUST REFEREE CHECKS R1-R3 PASSED CLEANLY (0 VIOLATIONS).
+================================================================================

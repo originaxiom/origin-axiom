@@ -1,0 +1,94 @@
+================================================================================
+PHASE 2: RANK THRESHOLD (N=1..4) FOR SEED CHIRALITY & SL_3 HOLE COUPLING
+================================================================================
+
+--- 1. RANK-THRESHOLD TABLE: MAX |tr(w) - tr(w^rev)| ACROSS ALL WORDS LEN 1..8 ---
+
+Group family: SU(N)
+   N | L=1        | L=2        | L=3        | L=4        | L=5        | L=6        | L=7        | L=8        | Shortest witness
+  -----------------------------------------------------------------------------------------------------------------------------
+   1 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 | NONE (identically 0)
+   2 |   0.00e+00 |   1.67e-16 |   4.58e-16 |   6.66e-16 |   3.43e-16 |   5.03e-16 |   6.66e-16 |   5.98e-16 | NONE (identically 0)
+   3 |   0.00e+00 |   2.48e-16 |   2.99e-16 |   4.97e-16 |   5.98e-16 |   9.71e-01 |   1.20e+00 |   1.20e+00 | 'aabbab' (len 6)
+   4 |   0.00e+00 |   2.24e-16 |   2.24e-16 |   4.71e-16 |   6.78e-16 |   3.20e+00 |   2.27e+00 |   2.43e+00 | 'aabbab' (len 6)
+
+Group family: SO(N)
+   N | L=1        | L=2        | L=3        | L=4        | L=5        | L=6        | L=7        | L=8        | Shortest witness
+  -----------------------------------------------------------------------------------------------------------------------------
+   1 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 | NONE (identically 0)
+   2 |   0.00e+00 |   0.00e+00 |   2.22e-16 |   4.44e-16 |   6.66e-16 |   4.44e-16 |   6.66e-16 |   8.88e-16 | NONE (identically 0)
+   3 |   0.00e+00 |   2.22e-16 |   2.78e-16 |   6.66e-16 |   5.55e-16 |   8.88e-16 |   1.22e-15 |   1.11e-15 | NONE (identically 0)
+   4 |   0.00e+00 |   1.11e-16 |   2.22e-16 |   5.55e-16 |   6.94e-16 |   8.33e-16 |   1.11e-15 |   1.33e-15 | NONE (identically 0)
+
+Group family: SL_R(N)
+   N | L=1        | L=2        | L=3        | L=4        | L=5        | L=6        | L=7        | L=8        | Shortest witness
+  -----------------------------------------------------------------------------------------------------------------------------
+   1 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 | NONE (identically 0)
+   2 |   0.00e+00 |   2.22e-16 |   4.44e-16 |   1.78e-15 |   1.78e-15 |   5.33e-15 |   1.42e-14 |   2.84e-14 | NONE (identically 0)
+   3 |   0.00e+00 |   4.44e-16 |   1.78e-15 |   7.11e-15 |   4.26e-14 |   1.13e+02 |   1.52e+02 |   1.29e+03 | 'aabbab' (len 6)
+   4 |   0.00e+00 |   8.88e-16 |   3.55e-15 |   1.42e-14 |   2.13e-14 |   5.79e+01 |   8.38e+01 |   3.95e+02 | 'aabbab' (len 6)
+
+Group family: SL_C(N)
+   N | L=1        | L=2        | L=3        | L=4        | L=5        | L=6        | L=7        | L=8        | Shortest witness
+  -----------------------------------------------------------------------------------------------------------------------------
+   1 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 |   0.00e+00 | NONE (identically 0)
+   2 |   0.00e+00 |   4.44e-16 |   6.28e-16 |   1.26e-15 |   2.51e-15 |   9.44e-15 |   1.52e-14 |   4.39e-14 | NONE (identically 0)
+   3 |   0.00e+00 |   4.97e-16 |   6.66e-16 |   2.39e-15 |   5.62e-15 |   1.89e+01 |   1.93e+01 |   3.31e+01 | 'aabbab' (len 6)
+   4 |   0.00e+00 |   4.74e-16 |   3.77e-15 |   3.55e-15 |   7.94e-15 |   2.28e+01 |   8.34e+01 |   2.45e+02 | 'aabbab' (len 6)
+
+--- 2. MANDATORY HAAR UNITARY BASIS-SCRAMBLING CHECK (GUARDRAIL 3) ---
+  Max Haar basis-scrambling error on J_3('aababb'): 1.172e-13
+  Max Haar basis-scrambling error on tau_-([A,B]):  4.958e-13
+
+--- 3. EXACT ALGEBRAIC IDENTITY FOR J_3(A, B) = tr(A^2 B A B^2) - tr(A^2 B^2 A B) IN SL_3(C) ---
+  First 5 random SL_3(C) samples of J_3 / tau_-:
+    sample 0: J_3 = +1.177192-0.353733j, tau_- = -1.177192+0.353733j, ratio J_3/tau_- = -1.000000+0.000000j
+    sample 1: J_3 = -0.528859+5.430067j, tau_- = +0.528859-5.430067j, ratio J_3/tau_- = -1.000000+0.000000j
+    sample 2: J_3 = +9.301649-0.247853j, tau_- = -9.301649+0.247853j, ratio J_3/tau_- = -1.000000+0.000000j
+    sample 3: J_3 = +1.103996-0.360073j, tau_- = -1.103996+0.360073j, ratio J_3/tau_- = -1.000000-0.000000j
+    sample 4: J_3 = +0.671536+0.232982j, tau_- = -0.671536-0.232982j, ratio J_3/tau_- = -1.000000+0.000000j
+
+  Std dev of J_3 / tau_- across 15 random SL_3(C) pairs: 1.422e-15
+  >>> EXACT CONSTANT IDENTITY DISCOVERED: J_3(A, B) == (-1.000000000000+0.000000000000j) * tau_-(A, B) !!!
+
+--- 4. CHECKING SO(3) (WHERE tau_- == 0) & COMMUTING SL_3 (WHERE [A,B]==I) ---
+  On SO(3) (20 random pairs): max |tau_-| = 4.441e-16, max |J_3| = 8.882e-16, max |Delta_3(all len<=8)| = 1.110e-15
+
+--- 5. TEST ON SYMMETRIC NON-COMMUTING SL_3(C) PAIRS (A=A^T, B=B^T => tau_- = 0, [A,B] != I) ---
+  Max ||[A,B]|| = 2.806e+01 (strongly non-commuting!)
+  Max |tau_-|   = 2.220e-13
+  Max |Delta_3(w)| across ALL words len 1..8 = 1.049e-10
+
+--- 6. CHECKING SL_3(R) AND SU(3) SIGN / IMAGINARITY OF tau_- AND J_3 ---
+  SL_3(R) : tau_- = +0.593160+0.000000j, J_3 = -0.593160+0.000000j, ratio J_3/tau_- = -1.000000+0.000000j
+  SU(3)   : tau_- = -0.000000+0.013738j, J_3 = +0.000000-0.013738j, ratio J_3/tau_- = -1.000000-0.000000j
+  SL_3(C) : tau_- = +5.182130+3.894576j, J_3 = -5.182130-3.894576j, ratio J_3/tau_- = -1.000000-0.000000j
+
+--- 7. RATIO Delta_3(w) / tau_- ACROSS ALL NON-REVERSIBLE WORDS LEN 6..8 IN SL_3(C) ---
+  Len 6 'aabbab  ' (seed=True): const_ratio=True  | mean=+1.0000+0.0000j | std=7.28e-16
+  Len 7 'aaabbab ' (seed=True): const_ratio=False | mean=+0.2097+0.2078j | std=1.47e+00
+  Len 7 'aaababb ' (seed=True): const_ratio=False | mean=-0.2097-0.2078j | std=1.47e+00
+  Len 8 'aaaabbab' (seed=True): const_ratio=False | mean=+0.3841+0.2232j | std=2.25e+00
+  Len 8 'aaaababb' (seed=True): const_ratio=False | mean=-0.3841-0.2232j | std=2.25e+00
+  Len 8 'aaabbaab' (seed=True): const_ratio=False | mean=+0.5168+0.4941j | std=2.10e+00
+  Len 8 'aaabbbab' (seed=True): const_ratio=False | mean=+0.2893-0.0249j | std=1.74e+00
+  Len 8 'aaabaabb' (seed=True): const_ratio=False | mean=-0.5168-0.4941j | std=2.10e+00
+  Len 8 'aabbabab' (seed=True): const_ratio=False | mean=+0.4983-0.3741j | std=1.71e+00
+
+--- 8. EVOLUTION OF Delta_3(phi('aababb')) AND tau_-(phi(A, B)) UNDER L, P, LP ---
+  Initial SU(3) pair: tau_-(A, B) = +0.00000000-0.06994916j
+  tau_-(L(A,B)) / tau_-(A,B) = +1.000000000000-0.000000000000j (exact +1)
+  tau_-(P(A,B)) / tau_-(A,B) = -1.000000000000-0.000000000000j (exact -1)
+  Iterated (LP)^k on word 'aababb' evaluated on fixed SU(3) pair (A, B):
+    k=0 (len  6): Delta_3((LP)^k('aababb')) = +0.00000000+0.06994916j | ratio / tau_- = -1.00000000+0.00000000j
+    k=1 (len  9): Delta_3((LP)^k('aababb')) = +0.00000000-0.06994916j | ratio / tau_- = +1.00000000+0.00000000j
+    k=2 (len 15): Delta_3((LP)^k('aababb')) = +0.00000000+0.06994916j | ratio / tau_- = -1.00000000+0.00000000j
+    k=3 (len 24): Delta_3((LP)^k('aababb')) = +0.00000000-0.06994916j | ratio / tau_- = +1.00000000-0.00000000j
+    k=4 (len 39): Delta_3((LP)^k('aababb')) = -0.00000000+0.06994916j | ratio / tau_- = -1.00000000+0.00000000j
+    k=5 (len 63): Delta_3((LP)^k('aababb')) = +0.00000000-0.06994916j | ratio / tau_- = +1.00000000-0.00000000j
+
+--- 9. CHECKING SO(4) VS SO(3) — DOES WORD CHIRALITY TURN ON IN SO(N) AT N = 4? ---
+  SO(2): max |tau_-| = 8.882e-16 | max |Delta_2('aababb')| = 6.661e-16
+  SO(3): max |tau_-| = 2.220e-16 | max |Delta_3('aababb')| = 1.554e-15
+  SO(4): max |tau_-| = 8.882e-16 | max |Delta_4('aababb')| = 1.443e-15
+  SO(5): max |tau_-| = 5.551e-16 | max |Delta_5('aababb')| = 1.851e+00
