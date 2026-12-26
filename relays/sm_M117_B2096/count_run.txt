@@ -1,0 +1,4 @@
+letters' scalars: 5-bar, 45, 15-bar: 65 complex
+check, the plain theory's 24 and 5, scalars alone, order 1 to 4 (B2089 has 0, 2, 2, 5): [0, 2, 2, 5]
+scalars alone, order 1 to 4: the letters' only: [0, 3, 4, 30]
+   the whole list of the second reading, the places' three times 1, 10, 5-bar beside them, neutral ones real (B2089 has 3, 33, 233, 2059): [3, 33, 233, 2059] | the places' alone: [3, 24, 118, 627]
