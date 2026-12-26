@@ -1,0 +1,232 @@
+{
+  "kind": "thought",
+  "problem": "P-899",
+  "scope": "0 of 19 (strictly data-free)",
+  "n3_residue_coverage": {
+    "3+2": {
+      "a_mod_3": [
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "residues_in_10_plus_5bar": [
+        0,
+        1,
+        2
+      ],
+      "hits_all_3": true
+    },
+    "4+1": {
+      "a_mod_3": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "residues_in_10_plus_5bar": [
+        0,
+        1,
+        2
+      ],
+      "hits_all_3": true
+    },
+    "2+2+1": {
+      "a_mod_3": [
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "residues_in_10_plus_5bar": [
+        0,
+        1,
+        2
+      ],
+      "hits_all_3": true
+    },
+    "3+1+1": {
+      "a_mod_3": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "residues_in_10_plus_5bar": [
+        0,
+        1,
+        2
+      ],
+      "hits_all_3": true
+    }
+  },
+  "vandermonde_3x3_det_mag": 5.196152422706632,
+  "flat_LP_Vsign_isomorphic_det_Vdir_max_err": 0,
+  "flat_LP_1_plus_3_plus_5_decomposition": {
+    "trace_1": {
+      "dim_V": 1,
+      "D_with_forms": 8,
+      "tr_T": -1.0,
+      "tr_T3": -1.0,
+      "N_r0": -1.0,
+      "N_r12": -0.0,
+      "blind": false
+    },
+    "antisym_3": {
+      "dim_V": 3,
+      "D_with_forms": 24,
+      "tr_T": 0.0,
+      "tr_T3": -3.0,
+      "N_r0": -1.0,
+      "N_r12": -1.0,
+      "blind": true
+    },
+    "sym0_5": {
+      "dim_V": 5,
+      "D_with_forms": 40,
+      "tr_T": 1.0,
+      "tr_T3": -5.0,
+      "N_r0": -1.0,
+      "N_r12": -2.0,
+      "blind": false
+    },
+    "sym_full_6": {
+      "dim_V": 6,
+      "D_with_forms": 48,
+      "tr_T": -0.0,
+      "tr_T3": -6.0,
+      "N_r0": -2.0,
+      "N_r12": -2.0,
+      "blind": true
+    }
+  },
+  "stein_weiss_n3_blind": [
+    {
+      "l": 2,
+      "kind": [
+        2,
+        3
+      ],
+      "D": 24,
+      "c1": -0.0,
+      "c3": 3.0,
+      "N_r0": 1.0,
+      "N_r12": 1.0,
+      "blind": true
+    },
+    {
+      "l": 5,
+      "kind": [
+        5,
+        6
+      ],
+      "D": 48,
+      "c1": -0.0,
+      "c3": 6.0,
+      "N_r0": 2.0,
+      "N_r12": 2.0,
+      "blind": true
+    },
+    {
+      "l": 8,
+      "kind": [
+        8,
+        9
+      ],
+      "D": 72,
+      "c1": -0.0,
+      "c3": 9.0,
+      "N_r0": 3.0,
+      "N_r12": 3.0,
+      "blind": true
+    },
+    {
+      "l": 11,
+      "kind": [
+        11,
+        12
+      ],
+      "D": 96,
+      "c1": -0.0,
+      "c3": 12.0,
+      "N_r0": 4.0,
+      "N_r12": 4.0,
+      "blind": true
+    },
+    {
+      "l": 14,
+      "kind": [
+        14,
+        15
+      ],
+      "D": 120,
+      "c1": 0.0,
+      "c3": 15.0,
+      "N_r0": 5.0,
+      "N_r12": 5.0,
+      "blind": true
+    }
+  ],
+  "forms_x_spin_j_n3_blind": [
+    {
+      "j": 1,
+      "dim_V": 3,
+      "D": 24,
+      "c1": -0.0,
+      "c3": -3,
+      "N_r0": -1.0,
+      "N_r12": -1.0,
+      "blind": true
+    },
+    {
+      "j": 4,
+      "dim_V": 9,
+      "D": 72,
+      "c1": 0.0,
+      "c3": 9,
+      "N_r0": 3.0,
+      "N_r12": 3.0,
+      "blind": true
+    },
+    {
+      "j": 7,
+      "dim_V": 15,
+      "D": 120,
+      "c1": -0.0,
+      "c3": -15,
+      "N_r0": -5.0,
+      "N_r12": -5.0,
+      "blind": true
+    },
+    {
+      "j": 10,
+      "dim_V": 21,
+      "D": 168,
+      "c1": 0.0,
+      "c3": 21,
+      "N_r0": 7.0,
+      "N_r12": 7.0,
+      "blind": true
+    }
+  ],
+  "n5_boundary_note": {
+    "residues_hit": [
+      0,
+      1,
+      4
+    ],
+    "first_nonzero_blind_sw": {
+      "kind": [
+        2,
+        3
+      ],
+      "D": 24,
+      "N_fam": 1.0,
+      "8n_N": 40.0
+    }
+  }
+}
