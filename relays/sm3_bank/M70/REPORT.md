@@ -4,7 +4,7 @@
 
 Expectation first: EXPECT_M70.md, 07db1fdb7, public before the run and before I looked at which histories are meant. It held. Main's sealed answer, the row P-966 and what is written round it not read. Of the SM seat's folder I have seen the eight names and opened nothing: **the closed ways here are my own** (M69). `cheapest.py` exits 1 under `--control`, where matter forgets its signs. No measured number. 0 of 19.
 
-> **Added later on 2026-12-26: this page is about signs.** With phases, of which a history has as many as its trace, three and two is the cheapest on two of sixteen histories (thoughts/PHASES.md).
+> **Added later on 2026-12-26: this page is about signs.** With phases, of which a history has as many as its trace, three and two is the cheapest on ten of 38 histories (thoughts/PHASES.md and FIVE_AND_THE_TRACE.md).
 
 ## 1. The heaps
 

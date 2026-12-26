@@ -56,4 +56,4 @@ On the shortest way, which turns little, matter pushes hardest. It is best silen
 
 ## Next
 
-*Is there a rule for which traces give three and two?* On the shortest way alone the question is one of whole numbers: five of the trace's phases that multiply to one, all near a fifth. That could be asked of all histories at once, without any sum over ways.
+*Done since, the same evening:* FIVE_AND_THE_TRACE.md. What the trace leaves when divided by five says the parting for most histories with a short way that turns little, and it is no law. On 38 histories three and two is the cheapest on ten.
