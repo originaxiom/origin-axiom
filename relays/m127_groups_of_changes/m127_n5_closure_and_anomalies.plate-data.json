@@ -1,0 +1,66 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M127",
+    "script": "relays/m127_groups_of_changes/m127_groups_of_changes.py"
+  },
+  "x": {
+    "label": "N = 5 candidate index (1: S greatest 48, 2: unclosed 43, 3: closure of 43, 4: W max gl(5|1), 5: W max 4-gen)"
+  },
+  "y": {
+    "label": "Odd-state count (or |A_3| anomaly)"
+  },
+  "series": [
+    {
+      "name": "Odd-state count",
+      "points": [
+        [
+          1,
+          48
+        ],
+        [
+          2,
+          43
+        ],
+        [
+          3,
+          53
+        ],
+        [
+          4,
+          58
+        ],
+        [
+          5,
+          63
+        ]
+      ]
+    },
+    {
+      "name": "Absolute SU(5) cubic anomaly |A_3|",
+      "points": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  ]
+}
