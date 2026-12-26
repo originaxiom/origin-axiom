@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311j. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311m. This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -15,13 +15,11 @@
 | P-951 | relations that many histories keep: a short one and a long one stand now, with what spoils them | what comes in at the size of the history itself | the SM seat |
 | P-952 | a reader who is a person; one sentence that can be wrong | the page is written; to whom it goes, and whether a number is ever laid beside anything, is the author's to say | **the author** |
 | P-953 | where the law done twice is not nothing: *nothing in it makes a three* (agy-002, row 2397) | main says whether it is closed | main |
-| P-954 | a home at short lengths | one page from books | **nobody, and not begun** |
+| P-954 | a home at short lengths | one page from books | **the advisor seat, begun today** |
 | P-955 | what happens when two histories meet? A whole number and a place; and how long two have gone together may not count | does anything in GENESIS make two histories meet? | nobody yet |
 | P-959 | is what is light what can almost be bent? | a question for whoever knows the known theory best | open |
-| P-960 | what does a push do? | blind | agy-exp (M145) |
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
-| P-962 | they go round each other | blind | agy-002 (M173) |
-| P-963 | what does a crowd do to what can be bent, if a meeting counts? | blind | sm2 (M63) |
+| P-965 | what holds the size of a curved history: does what goes round it pull or push? | asked | sm3 (M69) |
 
 ## Answered
 
@@ -39,3 +37,7 @@
 - *What the other seeds do* (P-949): gone through by four seats; that the least seed is taken was never said.
 - *All paths, where the hole is closed* (P-950): a count is left, and only where there is a hand.
 - *Which sizes are locked, and which slide* (P-956), *how often one is met by all the others* (P-957), *how the sizes come back* (P-958): B2107, B2108 and B2109.
+- *What does a push do* (P-960, B2110): the surface is curved otherwise just where one pushes; that is geometry's own line, and no law of weight (the SM seat).
+- *They go round each other* (P-962, B2112): the same sizes, and now a direction can be heard, and not kept.
+- *What a crowd does to what can be bent* (P-963, B2111): it breaks it.
+- *Do the lengths of three ticks come to rest* (P-964): no. What gives the hand takes the rest away; not attacked yet.
