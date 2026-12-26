@@ -8,7 +8,7 @@
 
 *Proof.* Take a and b in one torus. A root r is matter if the turn, done twice, is minus one on it at both points, so that r(a) and r(b) are a quarter or three quarters, up to whole numbers. Its net hand is half of what each point says. That is nought if they say the opposite, and if they say the same, r(a) and r(b) differ by a whole number: r is a root of the group G' that leaves a over b alone. *So what is left, net, is just what two like points with the turn a would leave in G'.* All of the torus is a force that stays, and a lies in it. By the three lines of B2059, which ask neither for a simple group nor for a rank, the sums over charges and over their cubes along a do not both vanish. QED
 
-**By count** (`unlike_points.py`, `unlike_points_run.txt`; whole numbers): all pairs in E6, E7 and E8 whose phases are quarters, a up to the Weyl group and b anything, 860,000 pairs. In some 36,000 of them matter is left whose charges add up to nothing. *The cubes add up to nothing in none.*
+**By count** (`unlike_points.py`, `unlike_points_run.txt`; whole numbers): all pairs in E6, E7 and E8 whose phases are quarters, a up to the Weyl group and b anything, 1,236,992 pairs. In some 36,000 of them matter is left whose charges add up to nothing. *The cubes add up to nothing in none.*
 
 > **Unlike points are like points in a smaller group. So four and two do not make a three that one could have.**
 
