@@ -1,6 +1,6 @@
-From 2a9122b8be17f8188eb45f810d842a63c7cf8540 Mon Sep 17 00:00:00 2001
+From 6adcc083362302409d55f72fc05d9c6bcb30843c Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 01:27:59 +0000
+Date: Sat, 26 Dec 2026 01:53:38 +0000
 Subject: [PATCH 4/4] A stamp for a review that is over holds no new row;
  codeberg struck (main's M176)
 
@@ -21,32 +21,32 @@ Subject: [PATCH 4/4] A stamp for a review that is over holds no new row;
  create mode 100644 tests/test_spent_stamps.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 47bd73bd4..19ec6a7ea 100644
+index e87b0224a..7ede9f027 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
  # Changelog
  
-+## S310p A STAMP FOR A REVIEW THAT IS OVER HOLDS NO NEW ROW (P-885; from the reading of the documents, main's M176) (2026-12-26)
++## S310r A STAMP FOR A REVIEW THAT IS OVER HOLDS NO NEW ROW (P-885; from the reading of the documents, main's M176) (2026-12-26)
 +
 +- **The gate `spent-stamps`, the 67th** (`scripts/checks/spent_stamps.py`): 132 open rows of the register and 60 open relays were stamped to be triaged or closed at a review that is over, nearly all at Review 98.
 +  Their number may only fall, and the gate says beforehand that the 132 run out on one day, 2027-01-13. For relays no day would ever come: `relay-debt` asks for a stamp and not for its day.
 +- **Struck:** the push to `codeberg` in `WORKING_RULES.md`, `docs/PRACTICES.md` and `docs/BANKING_PROTOCOL.md`. Review 66 had replaced it by a mirror on the author's drive.
 +- `docs/PRACTICES.md` has the rule. Test: `tests/test_spent_stamps.py`.
 +
- ## S310p SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)
+ ## S310r SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)
  
  - **`docs/THEOREM_REGISTRY.md`** (16 places): among them B519's section, which is RETRACTED; the relational bit is not mirror-odd (B1248); not all fourteen members are amphichiral (B1235); no term at a place parts
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 574c976af..fb7b31931 100644
+index 9bff8ff55..03f588d0d 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22982,3 +22982,9 @@
+@@ -22998,3 +22998,9 @@
  **What happened.** When we find a mistake we write the correction next to the work it belongs to. The big tables that people read had not heard of some sixty of them.
  
  **What changed.** Each stands now beside the sentence it corrects, with the day and the place where it was found out.
 +
-+## 2026-12-26 — See you at the ninety-eighth (S310p)
++## 2026-12-26 — See you at the ninety-eighth (S310r)
 +
 +**What happened.** Three days before Christmas we put a note on some two hundred things that were waiting: we shall look at you at the next review. Then there were three reviews, and nobody looked.
 +
@@ -105,22 +105,22 @@ index d18a9a30b..d05b056cb 100644
 +
 +**What it cannot see.** Whether what is said to have been done was done.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index bc93e1f92..bab55758c 100644
+index 296658bad..2db91abab 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -170,6 +170,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310p A STAMP FOR A REVIEW THAT IS OVER HOLDS NO NEW ROW (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
++- “S310r A STAMP FOR A REVIEW THAT IS OVER HOLDS NO NEW ROW (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
 @@ -177,7 +178,6 @@
+ - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
  - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
- - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
- - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
--- “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
+-- “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
  
  ## The latest campaign line
  

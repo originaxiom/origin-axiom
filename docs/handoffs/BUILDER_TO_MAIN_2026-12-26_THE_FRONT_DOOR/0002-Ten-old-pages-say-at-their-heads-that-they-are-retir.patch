@@ -1,6 +1,6 @@
-From 8ffcca169c5e57de47112388c25996aa9dfa92f1 Mon Sep 17 00:00:00 2001
+From 07eebc412e2970a4a38dd7eb6e40323668c6eeaf Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 01:24:27 +0000
+Date: Sat, 26 Dec 2026 01:53:24 +0000
 Subject: [PATCH 2/4] Ten old pages say at their heads that they are retired;
  nine debts become two (main's M176)
 
@@ -28,19 +28,21 @@ Subject: [PATCH 2/4] Ten old pages say at their heads that they are retired;
  scripts/checks/doc_facts.py     |  2 +-
  scripts/gates/gates.py          |  5 ++--
  scripts/review/documents.py     | 12 ++++----
+ tests/test_b1400_six_sweeps.py  |  3 +-
  tests/test_doc_currency_gate.py |  9 +-----
+ tests/test_documents_read.py    |  6 ++--
  tests/test_retired_pages.py     | 52 +++++++++++++++++++++++++++++++++
- 25 files changed, 126 insertions(+), 45 deletions(-)
+ 27 files changed, 131 insertions(+), 49 deletions(-)
  create mode 100644 tests/test_retired_pages.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 68f28ac0a..af4334260 100644
+index d1b65e754..3820be18d 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,14 @@
  # Changelog
  
-+## S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)
++## S310r TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)
 +
 +- **Retired in place, kept as written, each with what holds today:** `docs/THE_FRAMEWORK.md`, `docs/THE_SM_VERDICT.md`, `docs/THE_LADDER.md`, `docs/THE_CAMPAIGN.md`, `docs/THE_CLAIM.md`, `docs/RECOGNITION.md`,
 +  `ROADMAP.md`, `docs/ROADMAP.md`, `docs/MASTERPLAN.md`, `docs/GUT_REQUIREMENTS_LEDGER.md`. `docs/TOOLBOX.md` and `docs/COMPUTE_THE_PROGRAM.md` were frozen before; of the second the pre-compute protocol is in force.
@@ -49,7 +51,7 @@ index 68f28ac0a..af4334260 100644
 +  `docs/RETRACTIONS.md`, `docs/THE_ROADMAP_2026-12-01.md` and the review template instead. `docs/BANKING_PROTOCOL.md` sends an arc to THE_PATH and the scoreboard.
 +- Test: `tests/test_retired_pages.py`.
 +
- ## S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)
+ ## S310r THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)
  
  - **`README.md`:** the first paragraphs say that no single object is chosen since 2026-12-24 and what the work is on, with a link to `docs/THE_ARGUMENT.md`. The plan is `docs/THE_ROADMAP_2026-12-01.md` with
 diff --git a/CLAIMS.md b/CLAIMS.md
@@ -65,15 +67,15 @@ index bfd9fdcfa..cb096ccd5 100644
  `GOVERNANCE.md`. Every result must appear here with an ID, a status label, and an evidence
  pointer. Prose elsewhere in the repo may not exceed the label of the claim it rests on.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index d0cdbf7d7..3cf58d43f 100644
+index 280a8fc9a..b3e65a4d8 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22970,3 +22970,9 @@
+@@ -22986,3 +22986,9 @@
  the summer.
  
  **What changed.** The sign, the map and the list point to where we are. The old roads are still on the map, under the old roads.
 +
-+## 2026-12-26 — Old maps with a date on them (S310p)
++## 2026-12-26 — Old maps with a date on them (S310r)
 +
 +**What happened.** Ten of our pages told how things stood in the summer, and told it as if it were today. Nobody had lied; the world had gone on and the pages had not.
 +
@@ -260,22 +262,22 @@ index ed4f320aa..2db85ee81 100644
  >
  > Read with `docs/MAIN_GOAL.md` and `docs/CAMPAIGN_STATUS.md`, which carry them: **(1) the chirality bit (B1294/B1295, MASTERPLAN v3):** the object counts **2** at every
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 53b9e8ee3..61cfe7277 100644
+index ade93a08b..dffe2af50 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -170,6 +170,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
- - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
++- “S310r TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
+ - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
 @@ -177,7 +178,6 @@
+ - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+ - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
  - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
- - “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
- - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
--- “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
+-- “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
  
  ## The latest campaign line
  
@@ -394,6 +396,20 @@ index 41294c108..47457a9dd 100644
      "logs": ("CHANGELOG.md", "PROGRESS_LOG.md"),
  }
  HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)
+diff --git a/tests/test_b1400_six_sweeps.py b/tests/test_b1400_six_sweeps.py
+index b450bf08c..25943ee10 100644
+--- a/tests/test_b1400_six_sweeps.py
++++ b/tests/test_b1400_six_sweeps.py
+@@ -81,7 +81,8 @@
+     # 231 lines when the sweep was made.  B1878 (2026-11-11) added two dated notes at the owner's ruling on the goal, nine lines,
+     # and no line of the ledger itself changed; the four counts below are as they were.  (The full suite on a fresh clone caught
+     # this pin the same day.)
+-    assert len(t.splitlines()) == 240
++    # 2026-12-26 (main's M176): two lines more, a dated note at the head that says where theorems are since; no line of the ledger changed
++    assert len(t.splitlines()) == 242
+     lines = lambda term: sum(1 for l in t.splitlines() if re.search(re.escape(term), l, re.I))
+     occ = lambda term: len(re.findall(re.escape(term), t, re.I))
+     for term, n in (("base rate", 0), ("prereg", 0), ("control", 3), ("generic", 4)):
 diff --git a/tests/test_doc_currency_gate.py b/tests/test_doc_currency_gate.py
 index ce1f93868..37b5bd137 100644
 --- a/tests/test_doc_currency_gate.py
@@ -415,6 +431,27 @@ index ce1f93868..37b5bd137 100644
      ]
  
  
+diff --git a/tests/test_documents_read.py b/tests/test_documents_read.py
+index 81260a279..b6e90fce3 100644
+--- a/tests/test_documents_read.py
++++ b/tests/test_documents_read.py
+@@ -79,13 +79,13 @@
+     assert ok is False and "no reading of the documents for Review 100" in said
+     monkeypatch.setattr(G, "ROOT", str(record(REVIEWS + R101 % _all_debts(), _reading(100))))
+     assert gate()[0] is True
+-    (record() / "docs/THE_LADDER.md").unlink()                                 # a document that is moved takes its room with it
++    (record() / "docs/RETRACTED_PHRASES.md").unlink()                                 # a document that is moved takes its room with it
+     ok, said = gate()
+-    assert ok is False and "docs/THE_LADDER.md" in said
++    assert ok is False and "docs/RETRACTED_PHRASES.md" in said
+ 
+ 
+ def test_an_old_debt_is_named_at_each_review_from_101(record):
+-    debts = {"CLAIMS.md": ("why", "2026-08-09"), "docs/THE_LADDER.md": ("why", "2026-12-30")}
++    debts = {"CLAIMS.md": ("why", "2026-08-09"), "docs/THEOREM_LEDGER.md": ("why", "2026-12-30")}
+     root = record(REVIEWS + R101 % "", _reading(100))
+     (said,) = D.problems(root, debts)
+     assert "does not name the debt of CLAIMS.md, declared 2026-08-09" in said  # the young one is not asked for
 diff --git a/tests/test_retired_pages.py b/tests/test_retired_pages.py
 new file mode 100644
 index 000000000..6c2b24baf

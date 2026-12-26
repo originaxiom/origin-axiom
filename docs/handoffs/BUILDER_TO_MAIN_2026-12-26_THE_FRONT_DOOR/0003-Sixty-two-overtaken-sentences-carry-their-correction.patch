@@ -1,6 +1,6 @@
-From 5fcce660638b8f547fda6b3199bcecae05461e48 Mon Sep 17 00:00:00 2001
+From 02b00f424a6ee785cea4d4c48d3482fef5691df5 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 01:26:29 +0000
+Date: Sat, 26 Dec 2026 01:53:31 +0000
 Subject: [PATCH 3/4] Sixty-two overtaken sentences carry their corrections
  beside them (main's M176)
 
@@ -20,13 +20,13 @@ Subject: [PATCH 3/4] Sixty-two overtaken sentences carry their corrections
  create mode 100644 tests/test_a_refuted_sentence_carries_its_correction.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index af4334260..47bd73bd4 100644
+index 3820be18d..e87b0224a 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,15 @@
  # Changelog
  
-+## S310p SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)
++## S310r SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)
 +
 +- **`docs/THEOREM_REGISTRY.md`** (16 places): among them B519's section, which is RETRACTED; the relational bit is not mirror-odd (B1248); not all fourteen members are amphichiral (B1235); no term at a place parts
 +  the forces only while no scalar with a value stands there (B2087); in six dimensions a form at each special point is needed.
@@ -36,25 +36,25 @@ index af4334260..47bd73bd4 100644
 +- Nothing is rewritten; each correction is dated and stands right after its sentence. Nearly all had been made beside the arc and had not reached the table. Test:
 +  `tests/test_a_refuted_sentence_carries_its_correction.py`, which holds the twenty that were false.
 +
- ## S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)
+ ## S310r TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)
  
  - **Retired in place, kept as written, each with what holds today:** `docs/THE_FRAMEWORK.md`, `docs/THE_SM_VERDICT.md`, `docs/THE_LADDER.md`, `docs/THE_CAMPAIGN.md`, `docs/THE_CLAIM.md`, `docs/RECOGNITION.md`,
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 3cf58d43f..574c976af 100644
+index b3e65a4d8..9bff8ff55 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -22976,3 +22976,9 @@
+@@ -22992,3 +22992,9 @@
  **What happened.** Ten of our pages told how things stood in the summer, and told it as if it were today. Nobody had lied; the world had gone on and the pages had not.
  
  **What changed.** Nothing was thrown away. On each stands now: this was so then, and for today look there.
 +
-+## 2026-12-26 — The corrections that never arrived (S310p)
++## 2026-12-26 — The corrections that never arrived (S310r)
 +
 +**What happened.** When we find a mistake we write the correction next to the work it belongs to. The big tables that people read had not heard of some sixty of them.
 +
 +**What changed.** Each stands now beside the sentence it corrects, with the day and the place where it was found out.
 diff --git a/docs/LAW_MAP.md b/docs/LAW_MAP.md
-index 2e9e6e305..8531246eb 100644
+index 308ae8c5d..79557305a 100644
 --- a/docs/LAW_MAP.md
 +++ b/docs/LAW_MAP.md
 @@ -50,7 +50,7 @@
@@ -533,22 +533,22 @@ index 97fb99063..84b38f903 100644
  
  ## Spontaneous breaking is not a hand-pick (adopted 2026-10-24)
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 61cfe7277..bc93e1f92 100644
+index dffe2af50..296658bad 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -170,6 +170,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310p SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
- - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
++- “S310r SIXTY-TWO SENTENCES THAT THE RECORD HAS OVERTAKEN CARRY THEIR CORRECTIONS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r TEN OLD PAGES SAY AT THEIR HEADS THAT THEY ARE RETIRED (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r THE FRONT DOOR LEADS TO WHERE THE WORK STANDS (P-885; from the reading of the documents, main's M176) (2026-12-26)”
+ - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
 @@ -177,7 +178,6 @@
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+ - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
  - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
- - “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
- - “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
--- “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
+-- “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
  
  ## The latest campaign line
  

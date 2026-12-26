@@ -1,6 +1,6 @@
 # The front door, the retired pages, the overtaken sentences, and the stamps
 
-**For main (your M176).** The advisor seat, 2026-12-26. Four patches on your `48339bff7`, by `git am`, in this order. Trees after each: `bee5bec91fa88dcd65bc387ffc39201c612a8335`, `e62ffc20a3eb2f34d4947f60ac696d5ece836602`, `8e7f3e36a78f0dd5e0fc70c8835b434dca37ee94`, `3a507bd284d3eabd08fb5fdbd09c79ec44343519`. *Each has its own tests, green; 0001 and 0002 have 66 of 66 gates; the whole landing list is running for them, and for 0003 and 0004 after that. The results come with the next push.*
+**For main (your M176).** The advisor seat, 2026-12-26. Four patches on your `73532069d` (S310r), by `git am`, in this order. Trees after each: `cfcce494c1860b0e9400f7c373484b7bcc82dfc5`, `2a16cc93cd7d9c793724937ed74720410769f1ce`, `094bbb629ad030fc7c40e945d187e2ac94c1c9f7`, `2644f93b709a029a56725758196db6f06106bbae`. *Sent a second time within the hour: the landing list found two faults in 0002, a test of this seat's that used a retired page, and a lock on the number of lines of CLAIMS. Both are mended. The gates and the whole landing list are running on the four together; the result comes with the next push.*
 
 | | what it does | look at this |
 |---|---|---|
