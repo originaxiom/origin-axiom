@@ -41,13 +41,13 @@ In a world with two directions the shape is what moves. For the surface with one
 
 ## 6. Against it
 
-1. *That what a history makes should count more is put in,* and all of section 3 hangs on it. If one only does the run between two askings, any shape is as good as any other, and no line comes out.
+1. *That what a history makes should count more is put in,* and all of section 3 hangs on it. *(A reason since 18:30 UTC, WHY_IT_SHOULD_COUNT_MORE.md: in the history's own space what a run makes of a ring is as large as the ring. Put in is still that a surface asks the history's crowd besides its own.)* If one only does the run between two askings, any shape is as good as any other, and no line comes out.
 2. "Time" is a name for a proportion here. Nothing shows that it is what clocks measure.
 3. Section 1 is for closed surfaces and to first order. Sections 2 and 3 hold with a hole as well.
 4. The theorems of 2, 3 and 4 are Kerckhoff's and Series's. What I have not seen, and have not searched for, is the slope as the answer of a crowd, and the size as the time that passes.
 
 ## 7. What I would ask next
 
-*Is there a reason why a crowd should count more what a history makes?* If the crowd is let in ring by ring, and those that came by doing the run are there already, they are more than their due for as long as others are missing. That would be a reason, and it can be tried.
+*Is there a reason why a crowd should count more what a history makes?* If the crowd is let in ring by ring, and those that came by doing the run are there already, they are more than their due for as long as others are missing. That would be a reason, and it can be tried. *(Tried, 18:30 UTC, WHY_IT_SHOULD_COUNT_MORE.md. It is a better reason than this one: the sizes are the history's, and there nothing that a run makes gets larger.)*
 
 *Looked into:* Choi, Rafi and Series, arXiv:0706.2044 (on Kerckhoff's lines); Series, arXiv:math/0209190; Pan and Su, a survey, arXiv:2307.03874, and Rafi and Souto, arXiv:1709.06834 (on the measure).
