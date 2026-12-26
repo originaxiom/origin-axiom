@@ -42,7 +42,7 @@ ROOMS = {
     "claims": ("docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md", "docs/IDENTIFICATION_LEDGER.md", "docs/SM_SPECIFICATION_LEDGER.md", "docs/FALSIFIER_REGISTER.md", "docs/WHAT_WOULD_COUNT.md",
                "docs/THE_BAR.md"),
     "the chain": ("GENESIS.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_WEAVE.md", "docs/TOTAL_INPUTS_SCOREBOARD.md"),
-    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md", "docs/OPEN_PROBLEMS.md"),
+    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md"),
     "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/progress/REVIEW_TEMPLATE.md",
                "docs/BANKING_PROTOCOL.md", "PROVENANCE.md", "REPRODUCIBILITY.md"),
     "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),

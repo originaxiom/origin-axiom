@@ -38,7 +38,7 @@ Each document gets one of four words: **current**; **mended**, and where; **owed
 
 - `docs/RETRACTED_PHRASES.md`: **current**; the two phrases of P-878 are still owed their sweep, and the page says so
 - `docs/RETRACTIONS.md`: **current**, read nearly whole with long rows cut; it holds all 13 arcs with the verdict RETRACTED
-- `docs/OPEN_PROBLEMS.md`: **owed** by the builder: to be retired, to `docs/THE_PATH.md` and `docs/POINT_REGISTER.md`; 95 to 97 hold what B1017 retracted, and `views-fresh` and a lock ask for the page
+- `docs/OPEN_PROBLEMS.md`: **owed** by the builder: to be retired, to `docs/THE_PATH.md` and `docs/POINT_REGISTER.md`; 95 to 97 hold what B1017 retracted, and `views-fresh` and a lock ask for the page *[retired 2026-12-26, after the reading]*
 - `docs/THE_LADDER.md`: **retired**, to `docs/THE_PATH.md`
 
 ### method
@@ -46,12 +46,12 @@ Each document gets one of four words: **current**; **mended**, and where; **owed
 - `WORKING_RULES.md`: **owed** by main (*reader*): the reading list is mended; four rules that `docs/roles/THE_RULES_SORTED.md` calls retired stand as binding (580 to 611), and numbers of the summer in the present tense *[mended 2026-12-26, after the reading]*
 - `GOVERNANCE.md`: **owed** by the author: the lifecycle field (319 to 324), which two arcs have; CLAIMS as the living ledger (19, 121 to 128, 264, 329)
 - `METHOD.md`: **owed** by main (*reader*): its two cadences have not been kept since 2026-09 *[mended 2026-12-26, after the reading]*
-- `docs/PRACTICES.md`: **owed** by the builder (*reader*): 76, 98, 250 to 265, 594 say what is no longer so
-- `docs/TOOLBOX_LIVE.md`: **owed** by the builder (*reader*): its lines 9 to 30, the suite and the seals as they were in August. The instruments are current to B2078
-- `docs/progress/REVIEW_TEMPLATE.md`: **owed** by the builder (*reader*): it does not know the opened block, the plants and the cold readers
+- `docs/PRACTICES.md`: **owed** by the builder (*reader*): 76, 98, 250 to 265, 594 say what is no longer so *[mended 2026-12-26, after the reading]*
+- `docs/TOOLBOX_LIVE.md`: **owed** by the builder (*reader*): its lines 9 to 30, the suite and the seals as they were in August. The instruments are current to B2078 *[mended 2026-12-26, after the reading]*
+- `docs/progress/REVIEW_TEMPLATE.md`: **owed** by the builder (*reader*): it does not know the opened block, the plants and the cold readers *[mended 2026-12-26, after the reading]*
 - `docs/BANKING_PROTOCOL.md`: **owed** by main (*reader*): the full suite before each commit against P-143, and the design seal *[mended 2026-12-26, after the reading]*
 - `PROVENANCE.md`: **owed** by main: section 0 holds; 37 sends the reader to a snapshot of May for today's status *[mended 2026-12-26, after the reading]*
-- `REPRODUCIBILITY.md`: **owed** by the builder: the test command (218) leaves out the arcs' own tests, and "every test corresponds to a numbered claim" (221) is not so
+- `REPRODUCIBILITY.md`: **owed** by the builder: the test command (218) leaves out the arcs' own tests, and "every test corresponds to a numbered claim" (221) is not so *[mended 2026-12-26, after the reading]*
 - `docs/TOOLBOX.md`: **retired**, to `docs/TOOLBOX_LIVE.md`
 - `docs/COMPUTE_THE_PROGRAM.md`: **retired** but for its section 2
 

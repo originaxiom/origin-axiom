@@ -1,5 +1,12 @@
 # Changelog
 
+## S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)
+
+- **`docs/progress/REVIEW_TEMPLATE.md` did not know today's review.** It has the opened block now, the held head, the plants, whose hash stands on main a landing before the entry, the folders and the cold readers.
+- **`REPRODUCIBILITY.md` gave a test command that leaves out the arcs' own tests,** the newest among them; it names `scripts/run_suite.sh`, and no longer says that every test is a numbered claim. `docs/TOOLBOX_LIVE.md` lists the
+  instruments as they are used, among them the five pages that are made again when a row leaves the register. `docs/PRACTICES.md`: four lines.
+- **`docs/OPEN_PROBLEMS.md` is retired,** to THE_PATH and the point register; `views-fresh` does not ask for it any more.
+
 ## S311e TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)
 
 - **Every arc from B1940 to B1974 called itself a result of the weave; by the page's own test two are.** 21 are frame results, with frame C or D1 as the instrument; B1955 is a thread, the knot's own covers; B1951 and B1952 keep the label, since all

@@ -30,7 +30,7 @@ model, GOVERNANCE §1/§9; this map says what to read for the current state.)*
 | `docs/THE_PATH.md` · `docs/THE_ROADMAP_2026-12-01.md` | one row per question, where it stands and what not to repeat · the plan, locked by the author |
 | `docs/TOTAL_INPUTS_SCOREBOARD.md` | everything that is put in, frame by frame, beside the plain theory |
 | `docs/THE_ARGUMENT.md` | the argument on structure, and on how many numbers stay free, whole and on one page: what it rests on, what follows, where it is weak |
-| `docs/OPEN_LEADS.md` · `docs/OPEN_PROBLEMS.md` | the live frontier |
+| `docs/OPEN_LEADS.md` | the leads; the questions are in `docs/THE_PATH.md` (`docs/OPEN_PROBLEMS.md` is retired) |
 | `docs/progress/REVIEWS.md` | the decadal-review ledger |
 | `GENESIS.md` | **the foundation document** (since 2026-10-02): the principle, its forks and their status; cite its IDs |
 | `docs/POINT_REGISTER.md` | every point raised, one disposition each, the queue worked in order (since 2026-10-13) |

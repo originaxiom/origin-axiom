@@ -179,6 +179,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311e THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
 - “S311e TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
 - “S311e THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
 - “S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
@@ -186,7 +187,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
 - “S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)”
 - “S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)”
-- “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
 
 ## The latest campaign line
 

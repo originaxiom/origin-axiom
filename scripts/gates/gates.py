@@ -847,7 +847,7 @@ VIEWS = (
     "docs/THE_PATH.md",
     "docs/CAMPAIGN_STATUS.md",
     "docs/LEAD_REGISTER.md",
-    "docs/OPEN_PROBLEMS.md",
+    # "docs/OPEN_PROBLEMS.md" is retired since 2026-12-26 (the reading for Review 100): docs/THE_PATH.md has the questions, docs/POINT_REGISTER.md the points
     "docs/PRICED_DOORS.md",
     "docs/OPEN_LEADS.md",
 )

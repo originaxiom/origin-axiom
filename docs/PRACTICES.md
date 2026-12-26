@@ -73,7 +73,7 @@ cannot be checked, mark MANUAL and name the mechanism that surfaces it at the de
 | Every arc a later arc **supersedes** must say so in its own `arc_verdict.json` — E53's shape at the supersession level; the back-link is derivable from `supersedes`, never a judgement, and it never touches a verdict (B1290) | **GATED** | `supersession-backlinks` |
 | No speculative room (`docs/archive/speculations/`, `docs/archive/philosophy/`, `docs/archive/story/`) cited as claim evidence | **GATED** | `firewall-oneway` |
 | Banned overclaim phrasings absent from the corpus | **GATED** | `framing` |
-| No SM values to `CLAIMS.md` (Gate 5); physics readings wait on L91 | **MANUAL** | firewall review at banking |
+| No SM values to `CLAIMS.md` (Gate 5); ~~physics readings wait on L91~~ *[2026-12-26: withdrawn 2026-08-10 (`WORKING_RULES.md`)]* | **MANUAL** | firewall review at banking |
 | **Classify before relaying** (the owner's ruling on P-389, 2026-10-27): after the sweep, each new idea is classified before it goes into a relay — on record (cite it), held or queued by a seat (tell that seat), contradicted (drop it, with one line saying why), new (go on, data-free first). With the audit lane's guards: "contradicted: drop it" must mean contradicted under the actual matched hypotheses, not by a nearby representation, domain, approximation or finite search — record that scope and any surviving hatch; source checks must reach the producer and the proof body, and a metadata sweep's count is not a completeness theorem; necessary reproduction is not waste if correctly labelled | **MANUAL** | the seen-first section; the topic sweep reads the register (S225) |
 | **Size the calibration to the look ledger's count** (P-389, 2026-10-27): a sealed test's random-target count is chosen so that its result can clear THE_BAR's Bonferroni under the ledger's count at the seal (docs/LOOK_LEDGER.md; e.g. 160 000 targets pass 26 hits at m = 41). With the audit lane's guards: main keeps the target and count decision; a larger budget improves resolution, it does not erase earlier informed choices; do not raise N until a result passes unless the sequential rule and its error control were designed first; keep an earlier underpowered outcome rather than replace it | **MANUAL** | the preregistration's THE_BAR paragraph |
 | **A frame card before a frame** (the owner's ruling on P-407, 2026-10-29): free data counted against the object's rigid invariants, the null fixed in advance, the derivation chained backwards, the source read (WORKING_RULES, the 2026-10-29 rule, items 1–3) | **MANUAL** | the hostile referee at landing reads the card |
@@ -95,7 +95,7 @@ cannot be checked, mark MANUAL and name the mechanism that surfaces it at the de
 
 | practice | enforcement | mechanism |
 |---|---|---|
-| Decadal review every ~10 merges | **SCHEDULED** | the `review-due` counter (`python3 scripts/gates/gates.py review-due`) reports it; it is advisory by design and does not fail the suite |
+| Decadal review, due from 20 landings after the last | **GATED** *[2026-12-26: this said every ~10 merges, SCHEDULED and advisory]* | `review-due` reports it from 20 on; `review-opened` refuses a push from the 34th landing if no review is open, and `review-fires` at the 40th |
 | Prereg sealed, hashed into `SEAL_LEDGER.md`, and **committed before** any computation | **MANUAL** | the seal itself is the evidence |
 | Push to `origin` after every banked advance, and to the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge) | **MANUAL** | verified at review; until 2026-12-26 this row still said `codeberg` |
 | cc3's branch is **never merged**; deliverables cherry-picked under a new number and verified independently | **MANUAL** | integrate-don't-merge |
@@ -255,7 +255,8 @@ exists to catch.
   honest about its own selection effects, and was reachable from **zero** entry points at exactly the
   moment it was needed. **No gate catches this**, because nothing was wrong with the artifact. When
   you build an instrument, the same commit must put it in the path of the seat who will need it.
-- **The commensurability rule (B803, adopted 2026-07-29).** *Any derivation step routing through
+- *[2026-12-26: struck. The three rules above stand here a second time, and the one below in its first wording, which was withdrawn on the day it was written; the corrected rule is above.]*
+  ~~**The commensurability rule (B803, adopted 2026-07-29).**~~ *Any derivation step routing through
   the invariant trace field, the invariant quaternion algebra, or arithmeticity is a statement about
   the COMMENSURABILITY CLASS, not about the object.* m003 and m004 share `ℚ(√−3)` and are
   commensurable (verified), so everything downstream of the field — the quaternion algebra, `2T`,
@@ -594,6 +595,8 @@ on an audit that never named them:
 **Standing debts declared 2026-08-09:** `docs/TOOLBOX.md` (**613 arcs stale** — and the pre-compute
 protocol says read the toolset before any important probe, so this is the highest-priority debt on
 the board), `CLAIMS.md` (129), `docs/THEOREM_LEDGER.md` (63), `docs/GUT_REQUIREMENTS_LEDGER.md` (31).
+*[2026-12-26: all four are settled. The toolbox is frozen and its live half is `docs/TOOLBOX_LIVE.md`; the other three are closed or retired at their
+heads. `scripts/checks/doc_currency.py` holds no declared debt.]*
 
 **Where the rest of the obligation lives:** `docs/BANKING_PROTOCOL.md` — the full banking checklist,
 the independent-verification requirement, and the decadal review's room-by-room currency reading.

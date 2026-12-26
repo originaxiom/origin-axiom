@@ -23197,3 +23197,9 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 **What happened.** We have a rule: say whether a thing is true of everything the moves make, of one knot, or only of one picture we drew. For a month every result wrote "of everything" on itself, out of habit.
 
 **What changed.** We went through the twenty-six. Two are. One is about a knot. Most are about a picture. No result fell; each only says now how far it goes.
+
+## 2026-12-26 — The recipe as it is cooked (S311e)
+
+**What happened.** Our own instructions were from the summer. The page on how to check us told a stranger to run a command that skips our newest checks. The page on how we review did not mention the half of it that works best: readers who know nothing, and faults hidden on purpose.
+
+**What changed.** They say what we do. One page that nobody kept any more is closed, with a sign to the one that took its place.

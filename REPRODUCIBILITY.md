@@ -215,11 +215,19 @@ widen the guard's path list to the full public surface (B146 did not edit append
 From the repository root:
 
 ```bash
-python -m pytest tests/ -v
+bash scripts/run_suite.sh --serial
 ```
 
-Every test corresponds to a numbered claim in `CLAIMS.md`. A failing test means a `proven`
-claim has regressed — that is a stop-the-line event, not a number to update.
+It runs the tests in `tests/` and the arcs' own in `frontier/B*/verification/`, where the newest results have theirs. *[2026-12-26: this
+said `python -m pytest tests/ -v`, which leaves out the arcs' own.]* Without `--serial` it runs on eight processes. A run takes hours;
+the slowest tests run with `OA_SLOW=1` only.
+
+To check one result, run the tests in its own folder, `frontier/<arc>/verification/`.
+
+A failing test means that a result has regressed, or that a page and its source have come apart. It stops the line; it is not a number
+to update. *[2026-12-26: this said that every test corresponds to a numbered claim in `CLAIMS.md`. That page ends at P70 and is kept as
+written; what an arc claims is in its `arc_verdict.json`.]* A few tests need a program from outside (SnapPy, PARI, GAP) and are skipped,
+with that reason, where it is missing.
 
 ---
 

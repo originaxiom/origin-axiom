@@ -6,28 +6,23 @@ small on purpose — the currency gate watches it, and a one-pager can stay
 current where a 600-arc enumeration provably could not (four reviews of
 escalation are the proof).
 
-## The bench's standing instruments (2026-08-13)
+## The bench's standing instruments (2026-12-26; the list of 2026-08-13 is in this file's history)
 
-- **The suite** (`python -m pytest tests -q`) — the certificate; read ITS exit
-  code, never a pipe's (§G's law).
-- **The gates** (`scripts/checks/` — run via any push, seconds) — including
-  doc-currency (18 living docs), the freshness sweep
-  (`instrument_freshness.py`, non-mutating), the representation sweep, the
-  verdict-body agreement gate.
-- **The atlas** (`scripts/atlas/query.py card <topic>`) — re-orientation and
-  the obstacle→resolution oracle; regenerate with `scripts/atlas/atlas.py`
-  whenever an arc is added.
-- **The views** (`scripts/views/generate.py`) — the 4 generated read-only
-  surfaces; the review refreshes all 8 (these + README + the 7 state-block
-  ledgers) IN the review commit.
-- **The kill graph** (`frontier/B738_pathfinder_compiler/kill_graph.json`) —
-  every NEGATIVE routes here with a hatch, or the b833 gate blocks the push.
-- **The seal protocol** — shasum-256 → `docs/SEAL_LEDGER.md` → commit → push
-  BOTH remotes → only then compute.
-- **The extraction debt, named**: the full inventory of the frozen body's
-  still-live tools (scripts under `frontier/*/` with reuse value) is owed as
-  a digest side-task; this page grows only from that audited extraction,
-  never from memory.
+- **The gates** (`python3 scripts/gates/gates.py`): all green before a push. The table `GATES` at the end of the file names them; `gates.py review-due` prints how far the next review is.
+- **The landing list** (`python3 scripts/landing_tests.py <ref> --run`): every test that reads what was changed since `<ref>`; run at each
+  landing. **The whole suite** (`bash scripts/run_suite.sh`) runs at reviews, before outside sends and on changes of the environment (P-143).
+  Read its exit code, never a pipe's.
+- **Before a computation:** `python3 scripts/checks/already_banked.py` and `python3 scripts/checks/absence_sweep.py`: is it on the record, or on a seat's branch?
+- **The atlas** (`scripts/atlas/query.py card <topic>`): re-orientation, and what stood in the way of whom; made again with `scripts/atlas/atlas.py`.
+- **The views** (`python3 scripts/views/generate.py`, then `scripts/views/spine.py`): the generated pages under `docs/views/` and the state in README.
+- **When a row leaves the register or changes its state,** five more pages are made again, in this order: B1858's `build_map.py --write`, B1861's
+  `build_programme.py --write`, B1883's `build_where_we_stand.py --write` (the gate `closure-generated` asks for these three), and the kept runs of
+  B1867's `line_or_loop.py` and B1873's `read_checks.py`, which only their own locks ask for.
+- **A seal:** write the text, publish its SHA-256 on main in a landing before the text is opened (the gate `seal-published`), then compute or ask.
+  *[2026-12-26: this said to write the hash into `docs/SEAL_LEDGER.md` and to push to two remotes; the last hash was entered there by hand in August.]*
+- **A review:** `python3 scripts/review/review_tools.py`, `scripts/review/open_review.py`, and the list in `docs/progress/REVIEW_TEMPLATE.md`.
+- **The extraction debt, named**: the full inventory of the frozen body's still-live tools (scripts under `frontier/*/` with reuse value) is owed as
+  a digest side-task; this page grows only from that audited extraction, never from memory.
 
 ## The extraction seed (B1177/R50-5 — the owed digest side-task, opened with the audited first inventory)
 

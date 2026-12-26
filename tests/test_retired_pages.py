@@ -7,7 +7,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.dont_write_bytecode = True
 RETIRED = ("docs/THE_FRAMEWORK.md", "docs/THE_SM_VERDICT.md", "docs/THE_LADDER.md", "docs/THE_CAMPAIGN.md", "docs/THE_CLAIM.md", "docs/RECOGNITION.md", "ROADMAP.md",
-           "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/GUT_REQUIREMENTS_LEDGER.md")
+           "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/GUT_REQUIREMENTS_LEDGER.md", "docs/OPEN_PROBLEMS.md")
 
 
 def _load(name, rel):

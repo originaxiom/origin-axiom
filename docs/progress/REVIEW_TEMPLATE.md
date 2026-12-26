@@ -5,6 +5,29 @@ design — a review that is too heavy to run is worse than a light one that
 runs. Schema and governance changes are proposed as separate arcs, never
 inside a review.*
 
+## Before anything: the review is opened (2026-12-26; practised since Review 91, and not on this page until today)
+
+A review is due from 20 landings after the last anchor. It is opened **by the 34th**: from then on the gate `review-opened` refuses a push while none is open.
+
+1. **The held head.** One commit is chosen that all readers read; nothing that lands later is in their copy.
+2. **The plants.** Main writes a list of faults into copies of that commit, and seals it. *The SHA-256 of the list stands on main in a landing before the one
+   that enters the review, so that everybody can see that the list is older than the reports.*
+3. **The opened block** in `docs/progress/REVIEWS.md`, with these two lines, which the gate reads:
+
+   ```
+   ## Review N (opened YYYY-MM-DD)
+   - held head: `<commit>`
+   - plants, SHA-256: `<64 hex>`
+   ```
+4. **The folders.** `python3 -B scripts/review/open_review.py` cuts them from the held head and plants them, all or none. It prints counts and never a plant.
+5. **Three or four cold readers,** who have built none of what they read, each with a folder of its own. They are told that there are faults and not how many, and are
+   given no example that resembles one.
+6. **What comes back** is checked by main at its source, each finding. The plants caught and missed are said in the entry; a plant that was missed says what the reading
+   cannot see.
+
+The entry, `## Review N (entered YYYY-MM-DD; B…)`, comes after that. It states the three lines of GOVERNANCE § 15 that `review-core` asks for, `fresh-clone:`,
+`sample seed:` and `gate controls:`, and from Review 101 on the two of items 10 and 11 below.
+
 ## REQUIRED core (every review)
 
 **Start here (Review 58, 2026-10-02).** Run `python3 scripts/review/review_tools.py --json <out>` first. It prints the
