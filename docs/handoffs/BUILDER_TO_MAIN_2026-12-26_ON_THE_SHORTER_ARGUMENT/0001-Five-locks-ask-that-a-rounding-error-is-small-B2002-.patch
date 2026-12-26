@@ -1,7 +1,7 @@
-From 3af6e4c6ed371e11f2c80ca38f189f00729f1569 Mon Sep 17 00:00:00 2001
+From 7af2136d01be76f40c071a3cff68904aa7318120 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 05:57:29 +0000
-Subject: [PATCH 1/8] Five locks ask that a rounding error is small; B2002's
+Date: Sat, 26 Dec 2026 06:58:39 +0000
+Subject: [PATCH 1/9] Five locks ask that a rounding error is small; B2002's
  says when gp is missing (main's M179)
 
 ---
@@ -22,56 +22,56 @@ Subject: [PATCH 1/8] Five locks ask that a rounding error is small; B2002's
  create mode 100644 tests/test_same_run.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 75320c5ce..342a54a9d 100644
+index dbcf1133f..93df05ee1 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
++## S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
 +
 +- Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.
 +  They compare through `scripts/checks/same_run.py` now: word for word, but two decimal numbers are the same if both are under 1e-9 or agree to 1e-9 of their size. Integers, words and the number of lines have to be the same.
 +- **The sixth is not of that kind:** B2002's run calls PARI's `gp` at a fixed path and stops where it is not installed. Its lock says so and is skipped there; where `gp` is, it runs as before.
 +
- ## S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)
+ ## S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)
  
- - **P-940 is answered: nothing** (the SM seat, M119, row 2337), for any number of families, with the sign on the records and without. A hostile reading is asked of sm2 (M54).
+ - **`docs/THE_ARGUMENT.md`** has taken agy-002's shorter list: fourteen lines, no scalar, four free numbers. A second fresh reader has written its theory down, says that it exists, and has found ten faults, all mended. *Its strongest word: the three is put in, by the word direction.*
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index fd1a64b9d..c71c8179c 100644
+index 4bb588de0..e9177a95e 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23111,3 +23111,9 @@
- And they told us what the first stranger will say. *You gave matter a direction in a space with three directions. So it comes in threes. What did you expect?* It is a good sentence. We have put it on the page, under what is weak.
+@@ -23127,3 +23127,9 @@
+ We are nearly there. Two more go over the page. Then we sit down.
  
  0 of 19.
 +
-+## 2026-12-26 — The last digit of nothing (S310z)
++## 2026-12-26 — The last digit of nothing (S311b)
 +
 +**What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
 +
 +**What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index c61f368ed..7cf42a434 100644
+index 48e702cfb..4f3dc75f4 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -175,6 +175,7 @@
+@@ -176,6 +176,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
++- “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
  - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
  - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
- - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
-@@ -182,7 +183,6 @@
+@@ -183,7 +184,6 @@
+ - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
  - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
  - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
- - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
--- “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
+-- “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
  
  ## The latest campaign line
  
-@@ -192,7 +192,7 @@
+@@ -193,7 +193,7 @@
  
  | check | count | first items |
  |---|---|---|

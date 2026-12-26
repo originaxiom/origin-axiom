@@ -1,0 +1,641 @@
+From ae71f3b0b5e87b121a4bd3416a831b74db32a5bb Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 07:00:25 +0000
+Subject: [PATCH 9/9] What Review 101's readers found in the tools, mended,
+ each with its test (R101-1 to R101-9)
+
+---
+ CHANGELOG.md                        |   7 ++
+ PROGRESS_LOG.md                     |   6 +
+ docs/BANKING_PROTOCOL.md            |   5 +
+ docs/TOTAL_INPUTS_SCOREBOARD.md     |   2 +-
+ docs/progress/REVIEW_TEMPLATE.md    |  12 +-
+ docs/views/CONTEXT_RECOVERY.md      |   2 +-
+ docs/views/THE_SPINE.md             |   3 +-
+ scripts/checks/absence_sweep.py     |  12 +-
+ scripts/checks/asked_and_in.py      |   6 +-
+ scripts/checks/harvest_debt.py      |  17 +++
+ scripts/checks/inputs_scoreboard.py |   7 +-
+ scripts/checks/point_debt.py        |  10 +-
+ scripts/gates/gates.py              |   5 +-
+ scripts/landing_tests.py            |   6 +
+ scripts/queue/card_form.py          |   5 +
+ scripts/review/documents.py         |   5 +-
+ scripts/waves/zero_modes.py         |  22 +++-
+ tests/test_review_101_tools.py      | 164 ++++++++++++++++++++++++++++
+ 18 files changed, 266 insertions(+), 30 deletions(-)
+ create mode 100644 tests/test_review_101_tools.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index d412ec323..ad4fc8001 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S311b WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)
++
++- **A seat's branch is asked by itself:** a commit past the pin that is older than twenty-one days fails the harvest gate, whatever grammar its items have (`harvest_debt.py`). Until now what changed on a lane with no index and no bank was told of and never grew old. None is old today.
++- `documents.py` reads a review entered as `gates.py` does, and the frozen mark as a line; `absence_sweep.py` reads the tags and says that it does not read the text of deleted files; `zero_modes.py` asks for more when the last value is still a zero (no recorded census has more
++  than two); `inputs_scoreboard.py` looks up the basis of shared joints and marks two out and one in; `point_debt.py` reads P-1000; `asked_and_in.py` reads a card's number whole; `landing_tests.py`, `card_form.py`, the gate `doc-currency` and two pages: the small ones.
++- **The review template has the reader who gets the argument whole and is asked to break it.** Each mend has its test in `tests/test_review_101_tools.py`, red without it.
++
+ ## S311b THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)
+ 
+ - **`GENESIS.md` says in eighteen places what the record has answered since November, and in a new section 0a where the work stands now.** No premise falls, no item is added and no status changes. Read by main line beside line before it was built.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 408b37858..80e3df663 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23175,3 +23175,9 @@
+ **What happened.** The page that says what we assume was six weeks old. It still asked things we had answered, and in one place it said there was no left or right where we had just found one.
+ 
+ **What changed.** It says what we know now, and which three pages to read for what we are doing. Nothing we assume has changed. One word on it is the author's to change, and waits.
++
++## 2026-12-26 — The checks, checked (S311b)
++
++**What happened.** Fresh readers went through our checking tools too, and found twenty-two faults. The worst: if one of us left something new on a certain kind of shelf, the tool said so in passing and never asked again.
++
++**What changed.** Now it asks after three weeks, whatever the shelf. The others are mended as well, each with a test that fails if the fault comes back. And every review will have one reader whose only task is to break the main argument, since the last one did.
+diff --git a/docs/BANKING_PROTOCOL.md b/docs/BANKING_PROTOCOL.md
+index 16ba0e374..c01f4564f 100644
+--- a/docs/BANKING_PROTOCOL.md
++++ b/docs/BANKING_PROTOCOL.md
+@@ -104,6 +104,11 @@
+ **By reading** — the review reads every room and asks one question of each: *does this still
+ describe the programme?*
+ 
++*[2026-12-26 (R101-8): the rooms and their pages as they stand today are the table `ROOMS` of `scripts/review/documents.py`, and
++`python3 scripts/review/documents.py` prints them as a work list. The table below is of 2026-08-09: of the pages that it names,
++CLAIMS and THEOREM_LEDGER are closed and THE_FRAMEWORK, THE_SM_VERDICT, THE_LADDER and TOOLBOX are retired. Its questions are the ones still asked.
++All documents are read at every tenth review (the author's ruling of 2026-12-25, P-885), 100 the first.]*
++
+ | room | files | the question |
+ |---|---|---|
+ | **claims** | `CLAIMS.md`, `THEOREM_LEDGER.md`, `LAW_MAP.md` | is anything here superseded, retracted, or scoped wider than its arc proved? |
+diff --git a/docs/TOTAL_INPUTS_SCOREBOARD.md b/docs/TOTAL_INPUTS_SCOREBOARD.md
+index 072933c6c..6578763c0 100644
+--- a/docs/TOTAL_INPUTS_SCOREBOARD.md
++++ b/docs/TOTAL_INPUTS_SCOREBOARD.md
+@@ -4,7 +4,7 @@
+ 
+ **The rule.** the owner's ruling of 2026-10-29 (P-418): a total-inputs scoreboard beside '0 of 19' -- the 19, the identification price, and each frame's counted choices; progress = the totals falling. The owner, 2026-11-04 (P-661): a complete picture with its borrowed joints named, so the joints can be earned later.
+ 
+-**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added) | frame E (the closed histories): no row claimed, 14 choices and 1 whole number put in [17 and 3, then 16 and 2, then 14 and 2, then 15 and 2 (with S01, which was never in the numbers before), then 15 and 1, then 16 and 1, then 16 and 1 (a trade: 2 out, 2 in), then 15 and 1, now 14 and 1]
++**Headline.** 0 of 19 earned | identification price 13 | frame A (the record's candidate): 6 rows claimed, 14 borrowed joints [11 chosen, 2 fitted, 1 ansatz] | frame B (the agy lane's complete picture): 23 rows claimed, 45 borrowed joints [19 chosen, 14 ansatz, 6 measured-input, 3 refuted, 2 unknown, 1 fitted] | frame C (the read-out on the whole): 7 rows claimed, 12 borrowed joints [11 chosen, 1 ansatz]; at one point 13 (C10 added) | frame E (the closed histories): no row claimed, 14 choices and 1 whole number put in [17 and 3, then 16 and 2, then 14 and 2, then 15 and 2 (with S01, which was never in the numbers before), then 15 and 1, then 16 and 1, then 16 and 1 (a trade: 2 out, 2 in), then 15 and 1 (4 out, 3 in), now 14 and 1 (3 out, 2 in)]
+ 
+ A joint is EARNED only if a banked theorem or law on main supplies it (FORCED-BY-MAIN, or VERIFIED-BY-MAIN for an exact identity checked but not proved); every other joint is BORROWED: CHOSEN, FITTED, MEASURED-INPUT, ANSATZ, FORCED-CLAIMED (a seat's word), REFUTED or UNKNOWN. A joint counts once however many rows it feeds. Progress means the borrowed totals fall.
+ 
+diff --git a/docs/progress/REVIEW_TEMPLATE.md b/docs/progress/REVIEW_TEMPLATE.md
+index d3bce0eb8..7a0017235 100644
+--- a/docs/progress/REVIEW_TEMPLATE.md
++++ b/docs/progress/REVIEW_TEMPLATE.md
+@@ -20,9 +20,11 @@
+    - plants, SHA-256: `<64 hex>`
+    ```
+ 4. **The folders.** `python3 -B scripts/review/open_review.py` cuts them from the held head and plants them, all or none. It prints counts and never a plant.
+-5. **Three or four cold readers,** who have built none of what they read, each with a folder of its own. They are told that there are faults and not how many, and are
+-   given no example that resembles one.
+-6. **What comes back** is checked by main at its source, each finding. The plants caught and missed are said in the entry; a plant that was missed says what the reading
++5. **Three to five cold readers,** who have built none of what they read, each with a folder of its own. They are told that there are faults and not how many, and are
++   given no example that resembles one. **The code is read by two who do not know of each other** (R101-9): at Review 101 the one saw what the other passed over.
++6. **One more reader gets the argument whole** (R101-9): the page on which the work in hand rests, with every arc that it stands on, no plant and no hint, and one
++   sentence: *break it.* At Review 101 this reader took the middle out of a page that three hostile readings and a strict count had let stand (B2098).
++7. **What comes back** is checked by main at its source, each finding. The plants caught and missed are said in the entry; a plant that was missed says what the reading
+    cannot see.
+ 
+ The entry, `## Review N (entered YYYY-MM-DD; B…)`, comes after that. It states the three lines of GOVERNANCE § 15 that `review-core` asks for, `fresh-clone:`,
+@@ -43,7 +45,7 @@
+    this review's own block with the same id). The `review-actions` gate
+    fails the suite if a superseded block retains open items.
+ 1b. **The branch inventory (B763 rule, 2026-07-22).** Run
+-   `git branch -r --no-merged` on both remotes and classify EVERY unmerged
++   `git branch -r --no-merged` on the remote (there is one since 2026-10-21) and classify EVERY unmerged
+    ref: stale (delete), frozen-record (must appear in B763's registry or
+    gain an entry there), or live (process before this review closes). An
+    unclassified unmerged branch is a review blocker.
+@@ -92,7 +94,7 @@
+ 9. **The documents (step 7 of the protocol in `docs/progress/REVIEWS.md`; added here 2026-12-25 by the author's ruling).** It stood in the
+    protocol since 2026-08-09 and not in this list, and so it stopped.
+    - **Every tenth review, 100 the first:** all documents are read, room by room, and the reading is entered in
+-     `docs/progress/DOCUMENT_READINGS.md`. `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
++     `docs/progress/DOCUMENT_READINGS.md`. *It belongs to the tenth review itself and is best done with it; the gate asks for it at the next one's entry.* `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
+      A reader does not read what it wrote.
+    - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
+    - The gate `documents-read` refuses the next review's entry without them.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 97fb993b8..78d783c73 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -177,6 +177,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311b WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
+ - “S311b THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
+ - “S311b FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311b THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
+@@ -184,7 +185,6 @@
+ - “S311b THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+ - “S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S311b A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+-- “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 749ec7101..b95c1d41a 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1646 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1647 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2056,6 +2056,7 @@
+ - — `test_claim_labels.py`
+ - — `test_documents_read.py`
+ - — `test_retired_pages.py`
++- — `test_review_101_tools.py`
+ - — `test_same_run.py`
+ - — `test_seals_of_today.py`
+ - — `test_spent_stamps.py`
+diff --git a/scripts/checks/absence_sweep.py b/scripts/checks/absence_sweep.py
+index e2e38361b..344611d0d 100755
+--- a/scripts/checks/absence_sweep.py
++++ b/scripts/checks/absence_sweep.py
+@@ -38,7 +38,8 @@
+ 
+ 
+ def heads():
+-    out = _git("for-each-ref", "--format=%(refname:short) %(objectname:short)", "refs/heads", "refs/remotes")
++    # the tags too, by the commit they name (R101-3; 2026-12-26: archived branches live on as tags alone, and no tag was read)
++    out = _git("for-each-ref", "--format=%(refname:short) %(if)%(*objectname)%(then)%(*objectname:short)%(else)%(objectname:short)%(end)", "refs/heads", "refs/remotes", "refs/tags")
+     seen, res = set(), []
+     for line in out.splitlines():
+         name, sha = line.split()
+@@ -121,7 +122,7 @@
+ 
+ def render(report):
+     t = report["term"]
+-    print(f"ABSENCE SWEEP for {t!r} -- {len(report['heads'])} heads enumerated")
++    print(f"ABSENCE SWEEP for {t!r} -- {len(report['heads'])} heads enumerated (branches here and on the remotes, and tags)")
+     hit_heads = 0
+     for h in report["heads"]:
+         c, f = len(h["content"]), len(h["filenames"])
+@@ -130,7 +131,7 @@
+             print(f"  {h['head']:55s} {h['sha']}  content:{c:4d}  filenames:{f:3d}")
+             for x in (h["content"][:3] + h["filenames"][:3]):
+                 print(f"      {x}")
+-    print(f"  deleted-in-history paths matching: {len(report['deleted'])}")
++    print(f"  deleted-in-history paths matching: {len(report['deleted'])}   (their NAMES; the text of a deleted file is not read)")
+     for x in report["deleted"][:5]:
+         print(f"      {x}")
+     print(f"  working tree (untracked included): {len(report['worktree'])}")
+@@ -141,8 +142,9 @@
+               f"{', deleted-history' if report['deleted'] else ''}{', working tree' if report['worktree'] else ''}."
+               " 'We don't have it' may NOT be written.")
+     else:
+-        print("VERDICT: ABSENT on every enumerated head, in deleted history, and in the working tree."
+-              " This line is the citation the sentence needs. (Fetched all remotes first? If not, this is a sample.)")
++        print("VERDICT: ABSENT on every enumerated head and tag, among the names of deleted files, and in the working tree."
++              " This line is the citation the sentence needs. It does not say that no deleted file ever held the term in its text:"
++              " for that, git log --all -S. (Fetched all remotes and tags first? If not, this is a sample.)")
+ 
+ 
+ def _named_only():
+diff --git a/scripts/checks/asked_and_in.py b/scripts/checks/asked_and_in.py
+index 67ce6ec41..7c2f71303 100644
+--- a/scripts/checks/asked_and_in.py
++++ b/scripts/checks/asked_and_in.py
+@@ -42,7 +42,9 @@
+ ASKED = re.compile(r"(?<!was )(?<!were )(?<!been )(?<!had )(?<!be )(?<!on every point )(?<!point )(?<!points )\basked\b(?! for by)"
+                    r"|\b%s\s+(?:is|are)\s+(?:still\s+)?(?:owed|due|pending|outstanding|awaited|open|out|to come|not in)\b"
+                    r"|\b%s\s+(?:still\s+)?(?:owed|pending|outstanding|awaited)\b" % (THING, THING), re.I)
+-NO_ANSWER = re.compile(r"\bEXPECT|BEFORE ANY CODE|KEPT BACK", re.I)        # a row's title that promises an answer and is none (row 2196)
++# a row's title that promises an answer and is none (row 2196): what a seat expects, or keeps back. "AS EXPECTED" is an answer, and so is what was kept back
++# and is opened (R101-7; 2026-12-26: any title with the word expected in it was taken for none)
++NO_ANSWER = re.compile(r"^(?!.*\bOPENED\b).*(?:\bEXPECTS\b|\bEXPECTATIONS?\b|BEFORE ANY CODE|KEPT BACK)", re.I)
+ NEAR = 90                          # the card's number stands this close after the asking, with no end of a sentence between
+ STOP = re.compile(r"[.;|\]\[](?:\s|$)|\|")
+ 
+@@ -73,7 +75,7 @@
+             continue                                       # "the SM seat asked for this table": it asks, and is not asked
+         stop = STOP.search(unit, m.end())
+         end = min(m.end() + NEAR, stop.start() if stop else len(unit))
+-        cards = list(CARD.finditer(unit, m.end(), end))
++        cards = [c for c in CARD.finditer(unit, m.end()) if c.start() < end]      # read whole: cut at `end`, M134 was read as M13 (R101-7)
+         for i, c in enumerate(cards):
+             # its seat: named between the asking and the number, or right after the number ("M35 to sm2", "M35 (sm2)", "M142 to agy-002")
+             after = unit[c.end():min(cards[i + 1].start() if i + 1 < len(cards) else end, c.end() + 24)]
+diff --git a/scripts/checks/harvest_debt.py b/scripts/checks/harvest_debt.py
+index c24e68635..209273688 100644
+--- a/scripts/checks/harvest_debt.py
++++ b/scripts/checks/harvest_debt.py
+@@ -644,6 +644,15 @@
+ 
+ 
+ # ---------------------------------------------------------------- the pure reconciliation (selftested)
++def branch_age(commits, today):
++    """(how many commits of a branch past its pin wait to be read, the age in days of the oldest): the branch asked by itself, whatever grammar its items
++    have or have not (Review 101, R101-1; 2026-12-26: what changed on a lane with no index and no bank was told of as unmapped and never grew old).
++    `commits` is [(commit time, [paths])]; a commit that changes no file, as a clean merge, does not wait. A banking branch is not asked in this way: each of its
++    files grows old by itself (main's M156)"""
++    waiting = [ct for ct, paths in commits if paths]
++    return len(waiting), max(((today - datetime.date.fromtimestamp(ct)).days for ct in waiting), default=0)
++
++
+ def reconcile(index_ids, rows_ids, new_ids_age, today_days=None):
+     """index_ids: set; rows_ids: list of sets (ids each ledger row names); new_ids_age: {id: age_days}.
+     Returns the five lists the controls plant against."""
+@@ -922,6 +931,14 @@
+             new_age.update(ages)
+             unmapped = [p for p in unmapped if p not in items and not bank_routine(p, seat["bank"])]
+             s["bank_items"] = sorted(items, key=lambda p: (not p.endswith(".md"), p))        # what is written to be read, first
++        # R101-1: the branch by its commits past the pin, main's own left out
++        rc, log = _git("log", "--format=%x1e%ct", "--name-only", f"{pin}..{head}", f"^{main_ref}")
++        if rc != 0:
++            report["integrity"].append(f"{k}: the commits past the pin could not be listed")
++        past = [[l for l in b.strip().splitlines() if l.strip()] for b in log.split("\x1e") if b.strip()] if rc == 0 else []
++        s["commits_waiting"], s["oldest_waiting"] = branch_age([(int(l[0]), l[1:]) for l in past], today)
++        if s["oldest_waiting"] > STALE_DAYS and not seat.get("bank"):
++            rec["aged"].append(f"branch: {s['commits_waiting']} commit(s) past the pin, the oldest {s['oldest_waiting']} days old")
+         # P-541: the pin is at or past every commit the seat's rows cite on its line
+         rc, after = _git("rev-list", f"{pin}..{head}")
+         lag = pin_lag([c for r in srows for c in CITED_RE.findall(r["path"])], set(after.split()) if rc == 0 else set())
+diff --git a/scripts/checks/inputs_scoreboard.py b/scripts/checks/inputs_scoreboard.py
+index 0d61a2c6b..a2c47d9c0 100644
+--- a/scripts/checks/inputs_scoreboard.py
++++ b/scripts/checks/inputs_scoreboard.py
+@@ -78,12 +78,16 @@
+                 bad.append("frame %s: %s is a joint at one point and also of the frame on the whole" % (key, j["id"]))
+             if j["type"] not in EARNED_TYPES | BORROWED_TYPES:
+                 bad.append("%s %s (at one point): unknown type %s" % (key, j["id"], j["type"]))
++            if j["type"] in EARNED_TYPES and not _basis_exists(j.get("basis", ""), reg, lm):          # R101-5
++                bad.append("%s %s (at one point): typed %s but its basis names no existing registry or law-map row" % (key, j["id"], j["type"]))
+             if any(not (1 <= f <= n) for f in j.get("feeds", [])):
+                 bad.append("%s %s (at one point): feeds a row outside 1..%d" % (key, j["id"], n))
+         bad += _count_problems(key, fr, d)
+     for s in d["shared_block"]:
+         if s["type"] not in BORROWED_TYPES | EARNED_TYPES:
+             bad.append("shared %s: unknown type" % s["id"])
++        if s["type"] in EARNED_TYPES and not _basis_exists(s.get("basis", ""), reg, lm):              # R101-5
++            bad.append("shared %s: typed %s but its basis names no existing registry or law-map row" % (s["id"], s["type"]))
+     return bad
+ 
+ 
+@@ -155,7 +159,8 @@
+ def _course(fr):
+     """the counts in a line, oldest first: "17 and 3, then 16 and 2, now 14 and 2" """
+     say = lambda c: ["%s" % c["say"]] if c.get("say") else []
+-    trade = lambda c: ["a trade: %d out, %d in" % (len(c["out"]), len(c["in"]))] if _trade(c) else []
++    # R101-5: a line on which something came in is marked also where more went out: one of what went was a trade
++    trade = lambda c: ["%s%d out, %d in" % ("a trade: " if _trade(c) else "", len(c["out"]), len(c["in"]))] if c.get("out") and c.get("in") else []
+     c = ["%d and %d%s" % (x["choices"], x["numbers"], " (%s)" % "; ".join(say(x) + trade(x)) if say(x) + trade(x) else "") for x in fr["counts"]]
+     return ", ".join([c[0], *("then " + x for x in c[1:-1]), "now " + c[-1]]) if len(c) > 1 else c[0]
+ 
+diff --git a/scripts/checks/point_debt.py b/scripts/checks/point_debt.py
+index 3ae74466f..a5043405b 100644
+--- a/scripts/checks/point_debt.py
++++ b/scripts/checks/point_debt.py
+@@ -59,11 +59,11 @@
+ CARRY_FROM = datetime.date(2026, 11, 18)   # M4 report-only before this date, failing from it
+ DIRECTION_SRC = re.compile(r"\b(OW|BS)\b|^R7\d")
+ DIRECTION_POINT = re.compile(r"\bFL-\d+|Meditation")
+-LINK_RE = re.compile(r"(?:joined under|merged into) (P-\d{3})")
+-CHILDREN_RE = re.compile(r"children ((?:P-\d{3}(?:, | and |,)?)+)")
++LINK_RE = re.compile(r"(?:joined under|merged into) (P-\d{3,})")
++CHILDREN_RE = re.compile(r"children ((?:P-\d{3,}(?:, | and |,)?)+)")
+ DRAFT_DECLINED = re.compile(r"DRAFT-DECLINED\((\d{4}-\d{2}-\d{2})")
+ DISPOSITIONS = {"DONE", "QUEUED", "LEAD", "OWNER", "DECLINED"}
+-ROW_RE = re.compile(r"^\|\s*(P-\d{3})\s*\|(.*)\|\s*$")
++ROW_RE = re.compile(r"^\|\s*(P-\d{3,})\s*\|(.*)\|\s*$")
+ SLOT_RE = re.compile(r"^\|\s*(Q\d+)\s*\|")
+ ESC_RE = re.compile(r"ESCALATED\((\d{4}-\d{2}-\d{2})")
+ TYPE_RE = re.compile(r"\[(DEBT|LEAD|PROCESS)\]")
+@@ -96,7 +96,7 @@
+         if inside and line.startswith("## "):
+             break
+         if inside:
+-            m = re.match(r"^\s*\d+\.\s+\**(P-\d{3})\b", line)
++            m = re.match(r"^\s*\d+\.\s+\**(P-\d{3,})\b", line)
+             if m: out.append(m.group(1))
+     return out
+ 
+@@ -204,7 +204,7 @@
+                 fails.append(f"{host}: DONE while {pid}, joined or merged into it, is open (rule 8, M3)")
+         if cells[3] == "DONE":
+             for grp in CHILDREN_RE.findall(cells[2]):
+-                for child in re.findall(r"P-\d{3}", grp):
++                for child in re.findall(r"P-\d{3,}", grp):
+                     if child in open_ids:
+                         fails.append(f"{pid}: an umbrella DONE while its child {child} is open (rule 8, M2)")
+     rank = ranked(text)
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 377c52195..575b5c7dc 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -1644,7 +1644,7 @@
+ SEAL_PROVENANCE_FROM_ARC = 995      # the first arc sealed on/after SEAL_PROVENANCE_FROM (2026-08-08)
+ SEEN_FIRST_FROM_ARC = 1454          # from here a sealed "Seen first" section (WORKING_RULES 2026-10-02) is the prior-art half,
+                                     # and a "Disclosed" section states what was known before the run (the banked-identity half)
+-# B1464 (Review 59; R55-13): the 41 seals of B995-B1451 that carry neither the two markers nor the two sections. Sealed
++# B1464 (Review 59; R55-13): the 41 seals of B995-B1451 that carry neither the two markers nor the two sections, 35 since six are attested (below). Sealed
+ # text is not repaired; they are listed, the list may only shrink, and every seal after this fix is bound.
+ SEAL_PROVENANCE_BASELINE = frozenset((
+     "B995", "B1000", "B1006", "B1011", "B1015", "B1016", "B1018", "B1024", "B1025", "B1026", "B1027", "B1028", "B1029",
+@@ -2791,7 +2791,8 @@
+     out = (r.stdout + r.stderr).strip()
+     if r.returncode != 0:
+         return False, out.replace("\n", " | ")[:400]
+-    return True, "ok"
++    debts = re.search(r"(\d+) DECLARED DEBTS", out)          # R101-8: a debt is no exemption, and the green line did not show it
++    return True, "ok" + ("; %s declared debt(s): %s" % (debts.group(1), ", ".join(re.findall(r"^\s+(\S+\.md): B\d+ vs", out, re.M))) if debts else "")
+ 
+ 
+ def gate_doc_facts():
+diff --git a/scripts/landing_tests.py b/scripts/landing_tests.py
+index 53ac6fe1a..c1ee20a44 100644
+--- a/scripts/landing_tests.py
++++ b/scripts/landing_tests.py
+@@ -173,6 +173,7 @@
+     moved = [p for p, s in changed.items() if s != "M"]
+     code = sorted(p for p in changed if is_code(p) and p not in tests)
+     names = {pathlib.PurePosixPath(p).stem for p in code if p.endswith(".py")} - {"__init__"}
++    pages = sorted(p for p in changed if not p.endswith(".py"))      # R101-8: a page or a data file that a test names by its path and did not open when it was recorded
+     had = set(had) if had is not None else {os.path.dirname(p) for r in recs.values() for p in r["reads"]} | {l for r in recs.values() for l in r["lists"]}
+     for t in tests:
+         r = recs.get(t)
+@@ -195,6 +196,11 @@
+                 out[t] = "asks git: " + r["git"][0]
+             elif names and text_of and any(re.search(r"\b%s\b" % re.escape(n), text_of(t)) for n in names):
+                 out[t] = "names a changed code file"
++            elif pages and text_of:
++                said = text_of(t)
++                named = next((p for p in pages if p in said), None)
++                if named:
++                    out[t] = "names " + named
+     return out
+ 
+ 
+diff --git a/scripts/queue/card_form.py b/scripts/queue/card_form.py
+index 3b30ba737..c49e6fabc 100644
+--- a/scripts/queue/card_form.py
++++ b/scripts/queue/card_form.py
+@@ -263,6 +263,11 @@
+         outside = sorted(codes(f["effect"].split(" — ", 1)[1]) - codes(f["touches"]))
+         if outside:
+             bad.append("the effect names what the card does not touch: %s" % ", ".join(outside))
++        named = f["effect"].split(" — ", 1)[1]
++        # R101-8: an effect that names nothing passed; asked of the cards that rule 4 is asked of, and not of those filed before. A code, an arc or a row of a page will do: of the 280 cards filed by 2026-12-26 two name no code and
++        # are as they should be (Q0001: rows of the law map, by their arcs; Q0110: a row of a page)
++        if rule4 and not codes(named) and not re.search(r"\bB\d{2,4}\b|\brows? \d+\b", named):
++            bad.append("the effect names no code, arc or row after ' — '")
+     bad += touches_problems(f) if rule4 else []
+     bad += scope_problems(f["scope"])
+     m = SCRIPT.match(f["decisive script"])
+diff --git a/scripts/review/documents.py b/scripts/review/documents.py
+index 33f60190a..ba3c5f524 100644
+--- a/scripts/review/documents.py
++++ b/scripts/review/documents.py
+@@ -53,7 +53,8 @@
+ # sealed texts at a page's place: finished, and no line may be put at their heads
+ SEALED = ("docs/EDGE_PREREG_SPEC.md", "docs/EDGE_PREREG_SPEC_ADDENDUM_B8146.md", "docs/THE_FINAL_ACTS_BAR_2026-10-29.md")
+ HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)
+-ENTERED = re.compile(r"^#{1,2} Review (\d+) \((?!opened)[^\n]*?(\d{4}-\d{2}-\d{2})", re.M)
++ENTERED = re.compile(r"^#{1,2} Review (\d+)\b(?! \(opened)[^\n]*?(\d{4}-\d{2}-\d{2})", re.M)       # as gates.py has it: a heading with a dash is a review entered too (R101-2)
++FROZEN = re.compile(r"^<!-- doc-currency: frozen -->[ \t]*$", re.M)                                  # the mark on a line of its own, not a sentence that speaks of it (R101-2)
+ LINE = r"^- `%s`: (?:\*\*)?(?:" + "|".join(WORDS) + r")\b"
+ 
+ 
+@@ -128,7 +129,7 @@
+     """the pages at the root and in docs/ that stand in no room and are not marked frozen"""
+     root, named = pathlib.Path(root), {d for docs in ROOMS.values() for d in docs}
+     pages = [p.relative_to(root).as_posix() for p in sorted([*root.glob("*.md"), *root.glob("docs/*.md")])]
+-    frozen = lambda p: re.search(r"doc-currency:\s*frozen", (root / p).read_text(encoding="utf-8", errors="replace")[:4000])
++    frozen = lambda p: FROZEN.search((root / p).read_text(encoding="utf-8", errors="replace")[:4000])
+     return [p for p in pages if p not in named and p not in SEALED and not frozen(p)]
+ 
+ 
+diff --git a/scripts/waves/zero_modes.py b/scripts/waves/zero_modes.py
+index 008e0dd07..1e8241288 100644
+--- a/scripts/waves/zero_modes.py
++++ b/scripts/waves/zero_modes.py
+@@ -13,7 +13,8 @@
+     python3 scripts/waves/zero_modes.py --level 8 --out DIR [--jobs 4] [--only FAMILY:NUMBER ...]
+                          the census: every bundle 2T x the image in SL(2, O/level): DIR/census.json. For each bundle with zero
+                          modes also DIR/waves.json: a second setting, the flows, the turn at +-0.02 and +-0.04, the walls the
+-                         cusp's phases predict, and the values just inside and just outside each; and the circles, the
++                         cusp's phases predict, and, where the number of zero modes is odd and there is a wall, the values just
++                         inside and just outside each; and the circles, the
+                          bundles that are one another turned
+ 
+ Each bundle's row says whether the figure-eight's mirror keeps it, and the sum of the mirror's signs at the cusp (`bundles.py`). On
+@@ -157,15 +158,26 @@
+     return CUT.get(rank, 11.0) + s["more"], horocycle(s["height"], s["nx"], s["ny"])
+ 
+ 
+-def singular(r, count=6, s=FIRST):
++def singular(r, count=6, s=FIRST, floor=FLOOR):
++    """the smallest singular values, `count` of them or more: as long as the last one is still a zero mode, twice as many are asked for (R101-4;
++    2026-12-26: a bundle with more than six zero modes was counted as one with six. None of the recorded censuses has more than two)"""
+     h = Problem(r, *setting(len(np.atleast_2d(r["a"])), s)).gram()
+-    return np.sqrt(np.maximum(_lowest(h, count, False), 0))
++    while True:
++        w = np.sqrt(np.maximum(_lowest(h, count, False), 0))
++        if w[-1] >= floor or len(w) >= len(h):
++            return w
++        count = 2 * max(count, 1)
+ 
+ 
+ def waves(r, count=6, s=FIRST, floor=FLOOR):
+     p = Problem(r, *setting(len(np.atleast_2d(r["a"])), s))
+-    w, v = _lowest(p.gram(), count, True)
+-    w = np.sqrt(np.maximum(w, 0))
++    h = p.gram()
++    while True:                                            # as in `singular`
++        w, v = _lowest(h, count, True)
++        w = np.sqrt(np.maximum(w, 0))
++        if w[-1] >= floor or len(w) >= len(h):
++            break
++        count = 2 * max(count, 1)
+     return w, [p.terms(v[:, j]) for j in range(len(w)) if w[j] < floor]
+ 
+ 
+diff --git a/tests/test_review_101_tools.py b/tests/test_review_101_tools.py
+new file mode 100644
+index 000000000..3a51a4762
+--- /dev/null
++++ b/tests/test_review_101_tools.py
+@@ -0,0 +1,164 @@
++"""Review 101's faults in the tools (R101-1 to R101-9; main's M184, 2026-12-26; register row P-885): one test for each, red before its mend."""
++import datetime
++import importlib.util
++import json
++import pathlib
++import re
++import subprocess
++import sys
++import types
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.dont_write_bytecode = True
++
++
++def _load(rel):
++    spec = importlib.util.spec_from_file_location("r101_" + pathlib.Path(rel).stem, ROOT / rel)
++    m = importlib.util.module_from_spec(spec)
++    sys.path.insert(0, str((ROOT / rel).parent))
++    spec.loader.exec_module(m)
++    return m
++
++
++# ---- R101-1: a lane is asked by its branch
++def test_a_branch_grows_old_by_its_commits_whatever_its_items_are():
++    H = _load("scripts/checks/harvest_debt.py")
++    today = datetime.date(2026, 12, 26)
++    at = lambda days: int(datetime.datetime(2026, 12, 26, 12).timestamp()) - days * 86400
++    assert H.branch_age([(at(3), ["notes/a.txt"]), (at(25), ["any/where.bin"])], today) == (2, 25)
++    assert H.branch_age([], today) == (0, 0)
++    assert H.branch_age([(at(40), []), (at(2), ["a.md"])], today) == (1, 2)                  # a clean merge changes no file and does not wait
++
++
++def test_the_run_ages_a_lane_with_no_index_and_no_bank(monkeypatch):
++    H = _load("scripts/checks/harvest_debt.py")
++    rep = H.run()
++    bare = [k for k, s in rep["seats"].items() if "skipped" not in s and not s["index_size"] and not next(x for x in H.SEATS if x["key"] == k).get("bank")]
++    assert len(bare) >= 9 and not [a for k in bare for a in rep["seats"][k]["aged"] if a.startswith("branch:")]
++    seat = next(x for x in H.SEATS if x["key"] == "agy")
++    ref = H._resolve_branch(seat["remotes"][0], seat["branch"])
++    back = H._git("rev-parse", ref + "~3")[1].strip()                       # the pin three commits back: they are of October
++    monkeypatch.setenv("OA_HARVEST_PIN_OVERRIDE", "agy=" + back[:9])
++    rep = H.run()
++    assert any(a.startswith("branch: ") and "past the pin" in a for a in rep["seats"]["agy"]["aged"]) and rep["summary"]["aged"] >= 1
++
++
++# ---- R101-2: a review entered is one thing in both places, and the mark is a line
++def test_a_heading_with_a_dash_is_a_review_entered_and_an_open_one_is_not():
++    D, G = _load("scripts/review/documents.py"), _load("scripts/gates/gates.py")
++    page = "## Review 7 — 2026-01-02 (a review)\n\nanchor-commit: `aaaaaaa`\n\n## Review 8 (entered 2026-02-02; B8)\n\nanchor-commit: `bbbbbbb`\n\n## Review 9 (opened 2026-03-02)\n\ntext\n"
++    assert [(n, day) for n, day, _ in D.entered(page)] == [(7, "2026-01-02"), (8, "2026-02-02")] and len(G.review_anchors(page)) == 2
++
++
++def test_a_sentence_about_the_frozen_mark_takes_no_page_off_the_list(tmp_path):
++    D = _load("scripts/review/documents.py")
++    (tmp_path / "docs").mkdir()
++    (tmp_path / "docs" / "SPEAKS.md").write_text("# A page\n\nA page is marked `<!-- doc-currency: frozen -->` when it is finished.\n")
++    (tmp_path / "docs" / "MARKED.md").write_text("# A page\n\n<!-- doc-currency: frozen -->\n")
++    assert D.in_no_room(tmp_path) == ["docs/SPEAKS.md"]
++
++
++# ---- R101-3: the sweep reads the tags and says what it does not read
++def test_the_sweep_reads_a_branch_that_lives_on_as_a_tag_alone(tmp_path, monkeypatch, capsys):
++    A = _load("scripts/checks/absence_sweep.py")
++    git = lambda *a: subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@t", *a], check=True, capture_output=True, text=True).stdout
++    git("init", "-q", "-b", "main"); (tmp_path / "a.txt").write_text("one\n"); git("add", "-A"); git("commit", "-qm", "a")
++    git("checkout", "-qb", "seat"); (tmp_path / "b.txt").write_text("the weary heron\n"); git("add", "-A"); git("commit", "-qm", "b")
++    git("tag", "-a", "archive/seat", "-m", "kept"); git("checkout", "-q", "main"); git("branch", "-qD", "seat")
++    monkeypatch.setattr(A, "ROOT", tmp_path)
++    r = A.sweep("weary heron")
++    assert [h["head"] for h in r["heads"] if h["content"]] == ["archive/seat"] and A.present(r)
++    A.render(A.sweep("no such words"))
++    said = capsys.readouterr().out
++    assert "and tag" in said and "the text of a deleted file is not read" in said
++
++
++# ---- R101-4: more than six zero modes are counted
++def test_more_zero_modes_than_were_asked_for_are_asked_for_again(monkeypatch):
++    np = pytest.importorskip("numpy")
++    Z = _load("scripts/waves/zero_modes.py")
++    h = np.diag([1e-12] * 9 + [1.0] * 31).astype(complex)
++    monkeypatch.setattr(Z, "Problem", lambda *a: types.SimpleNamespace(gram=lambda: h, terms=lambda x: x))
++    monkeypatch.setattr(Z, "setting", lambda *a: (0, None))
++    assert int((Z.singular({"a": [[1]]}) < Z.FLOOR).sum()) == 9
++    w, found = Z.waves({"a": [[1]]})
++    assert len(found) == 9 and w[-1] >= Z.FLOOR
++    allzero = np.zeros((5, 5), complex)
++    monkeypatch.setattr(Z, "Problem", lambda *a: types.SimpleNamespace(gram=lambda: allzero, terms=lambda x: x))
++    assert len(Z.singular({"a": [[1]]}, count=2)) == 5                       # and it stops where there is no more
++
++
++# ---- R101-5: a basis is looked up wherever a joint is called earned, and two for one is marked
++def test_a_shared_joint_and_one_at_one_point_need_a_basis_that_exists():
++    S = _load("scripts/checks/inputs_scoreboard.py")
++    d, reg, lm = S.load()
++    assert S.validate(d, reg, lm) == []
++    kind = sorted(S.EARNED_TYPES)[0]
++    for place in ("shared", "point"):
++        c = json.loads(json.dumps(d))
++        j = c["shared_block"][0] if place == "shared" else c["frames"]["C"]["at_one_point"]["joints"][0]
++        j["type"], j["basis"] = kind, "nowhere"
++        assert any(j["id"] in b and "names no existing" in b for b in S.validate(c, reg, lm)), place
++
++
++def test_two_out_and_one_in_is_marked():
++    S = _load("scripts/checks/inputs_scoreboard.py")
++    fr = {"counts": [{"choices": 3, "numbers": 0}, {"choices": 2, "numbers": 0, "out": ["E01", "E02"], "in": {"E09": "x"}}, {"choices": 1, "numbers": 0, "out": ["E09"]}]}
++    assert S._course(fr) == "3 and 0, then 2 and 0 (2 out, 1 in), now 1 and 0"
++
++
++# ---- R101-6: the register goes on after P-999
++def test_a_row_past_nine_hundred_and_ninety_nine_is_read():
++    P = _load("scripts/checks/point_debt.py")
++    line = "| P-1000 | 2027-01-01 | MA | a point | QUEUED | [LEAD] Q1: x | 2027-01-01 |"
++    assert [r[0] for r in P.parse(line)[0]] == ["P-1000"]
++
++
++# ---- R101-7: a card's number is read whole, and "as expected" is an answer
++def test_a_cards_number_is_not_cut_and_expected_is_an_answer():
++    A = _load("scripts/checks/asked_and_in.py")
++    unit = "asked" + " x" * ((A.NEAR - 3) // 2) + " M134 of agy-exp"
++    assert unit[: len("asked") + A.NEAR].endswith(("M1", "M13", "M", "M134"[:2])) and [c for c, *_ in A.asked(unit)] == [134]
++    for title, none in (("M157, WHAT IT EXPECTS AND HAS BY HAND, BEFORE ANY CODE", True), ("M94, THREE QUESTIONS, KEPT BACK BY HASHES", True), ("M12, THE EXPECTATIONS COMMITTED", True),
++                        ("M134, THE READING OF B2097: AS EXPECTED", False), ("M93, THE DOOR KEPT BACK, OPENED", False)):
++        assert bool(A.NO_ANSWER.search(title)) is none, title
++
++
++# ---- R101-8: the small ones
++def test_a_test_that_names_a_changed_page_is_picked():
++    L = _load("scripts/landing_tests.py")
++    data = {"tests": {"tests/test_a.py": {"sha": "1", "reads": ["x.py"], "lists": [], "git": []}}}
++    page = {"docs/A_PAGE.md": "M"}
++    assert L.pick(page, data, ["tests/test_a.py"], lambda t: "1", text_of=lambda t: 'read("docs/A_PAGE.md")') == {"tests/test_a.py": "names docs/A_PAGE.md"}
++    assert L.pick(page, data, ["tests/test_a.py"], lambda t: "1", text_of=lambda t: "nothing") == {}
++
++
++def test_an_effect_that_names_no_code_is_refused():
++    F = _load("tests/test_card_form.py")
++    good = next(v for v in vars(F).values() if isinstance(v, str) and "- effect: " in v and "- touches: " in v)
++    line = re.search(r"(?m)^- effect: .*$", good).group(0)
++    said = F.CF.form_problems(good.replace(line, line.split(" — ")[0] + " — it makes things clearer")) if " — " in line else None
++    row = F.CF.form_problems(good.replace(line, line.split(" — ")[0] + " — THE_CHAIN_STATUS row 1, among thirteen orders"))
++    assert not any("names no code, arc or row" in s for s in row)                      # Q0110's way of naming it
++    assert said and any("names no code, arc or row" in s for s in said) and not any("names no code, arc or row" in s for s in F.CF.form_problems(good))
++    assert not any("names no code, arc or row" in s for s in F.CF.form_problems(good.replace(line, line.split(" — ")[0] + " — it makes things clearer"), rule4=False))   # one filed before
++
++
++def test_the_gate_shows_a_declared_debt_when_it_is_green(monkeypatch):
++    G, D = _load("scripts/gates/gates.py"), _load("scripts/checks/doc_currency.py")
++    said = "  doc-currency: 1 DECLARED DEBTS (visible, never silent) --\n    docs/A.md: B10 vs B2000 (lag 5 existing arcs) -- why\n  doc-currency: ok\n"
++    monkeypatch.setattr(subprocess, "run", lambda *a, **k: types.SimpleNamespace(returncode=0, stdout=said, stderr=""))
++    assert G.gate_doc_currency() == (True, "ok; 1 declared debt(s): docs/A.md")
++    # what the two loops of test_doc_currency_gate.py ask, on a table that is not empty: the page is living, and the day is a day
++    ok = lambda table: all(rel in D.LIVING and re.fullmatch(r"\d{4}-\d\d-\d\d", when) and why.strip() for rel, (why, when) in table.items())
++    page = sorted(D.LIVING)[0]
++    assert ok({page: ("owed", "2026-12-26")}) and not ok({page: ("owed", "soon")}) and not ok({"docs/NOT_LIVING.md": ("owed", "2026-12-26")})
++
++
++# ---- R101-9: the template
++def test_the_template_has_the_reader_who_is_asked_to_break_it():
++    t = " ".join((ROOT / "docs" / "progress" / "REVIEW_TEMPLATE.md").read_text(encoding="utf-8").split())
++    assert "*break it.*" in t and "read by two who do not know of each other" in t
++    assert all(x in t for x in ("`fresh-clone:`", "`sample seed:`", "`gate controls:`")) and "both remotes" not in t
+-- 
+2.43.0
+

@@ -1,7 +1,7 @@
-From e55cc830fca93e766f0dbb96b06df2243f032f29 Mon Sep 17 00:00:00 2001
+From 2b19858f63e5114f7f9fca4c03ef0d26bd65d0a8 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 05:58:48 +0000
-Subject: [PATCH 6/8] The builder's five pages of method say what is done
+Date: Sat, 26 Dec 2026 06:59:44 +0000
+Subject: [PATCH 6/9] The builder's five pages of method say what is done
  today; OPEN_PROBLEMS is retired (the reading for Review 100)
 
 ---
@@ -21,32 +21,32 @@ Subject: [PATCH 6/8] The builder's five pages of method say what is done
  13 files changed, 83 insertions(+), 38 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index a803c10d4..df0322c4a 100644
+index 785b9aac1..7beaac09f 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
  # Changelog
  
-+## S310z THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)
++## S311b THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)
 +
 +- **`docs/progress/REVIEW_TEMPLATE.md` did not know today's review.** It has the opened block now, the held head, the plants, whose hash stands on main a landing before the entry, the folders and the cold readers.
 +- **`REPRODUCIBILITY.md` gave a test command that leaves out the arcs' own tests,** the newest among them; it names `scripts/run_suite.sh`, and no longer says that every test is a numbered claim. `docs/TOOLBOX_LIVE.md` lists the
 +  instruments as they are used, among them the five pages that are made again when a row leaves the register. `docs/PRACTICES.md`: four lines.
 +- **`docs/OPEN_PROBLEMS.md` is retired,** to THE_PATH and the point register; `views-fresh` does not ask for it any more.
 +
- ## S310z TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)
+ ## S311b TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)
  
  - **Every arc from B1940 to B1974 called itself a result of the weave; by the page's own test two are.** 21 are frame results, with frame C or D1 as the instrument; B1955 is a thread, the knot's own covers; B1951 and B1952 keep the label, since all
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 607f53773..a2650d78b 100644
+index 1bdc10139..c06706314 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23141,3 +23141,9 @@
+@@ -23157,3 +23157,9 @@
  **What happened.** We have a rule: say whether a thing is true of everything the moves make, of one knot, or only of one picture we drew. For a month every result wrote "of everything" on itself, out of habit.
  
  **What changed.** We went through the twenty-six. Two are. One is about a knot. Most are about a picture. No result fell; each only says now how far it goes.
 +
-+## 2026-12-26 — The recipe as it is cooked (S310z)
++## 2026-12-26 — The recipe as it is cooked (S311b)
 +
 +**What happened.** Our own instructions were from the summer. The page on how to check us told a stranger to run a command that skips our newest checks. The page on how we review did not mention the half of it that works best: readers who know nothing, and faults hidden on purpose.
 +
@@ -260,22 +260,22 @@ index 6e968ef10..d3bce0eb8 100644
  
  **Start here (Review 58, 2026-10-02).** Run `python3 scripts/review/review_tools.py --json <out>` first. It prints the
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 4414b2fc3..b8118f158 100644
+index fed7cd86a..200ecdd72 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -176,6 +176,7 @@
+@@ -177,6 +177,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310z THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
- - “S310z TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
- - “S310z THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
- - “S310z A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
-@@ -183,7 +184,6 @@
- - “S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
++- “S311b THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311b TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
+ - “S311b THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+ - “S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+@@ -184,7 +185,6 @@
+ - “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
  - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
- - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
--- “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
+-- “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
  
  ## The latest campaign line
  

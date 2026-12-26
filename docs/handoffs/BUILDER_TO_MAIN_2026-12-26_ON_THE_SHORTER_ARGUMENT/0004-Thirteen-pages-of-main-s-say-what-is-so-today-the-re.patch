@@ -1,7 +1,7 @@
-From 801056014f8ffcd1f8c0e438f598c878e0f16344 Mon Sep 17 00:00:00 2001
+From bcdf1bf75117a4ab7ba5e195ac1bba775f52cfed Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 05:58:24 +0000
-Subject: [PATCH 4/8] Thirteen pages of main's say what is so today: the
+Date: Sat, 26 Dec 2026 06:59:19 +0000
+Subject: [PATCH 4/9] Thirteen pages of main's say what is so today: the
  reading for Review 100, its owed notes (main's M180)
 
 ---
@@ -9,7 +9,7 @@ Subject: [PATCH 4/8] Thirteen pages of main's say what is so today: the
  METHOD.md                          |  3 +++
  PROGRESS_LOG.md                    |  6 ++++++
  PROVENANCE.md                      |  4 ++--
- TERMINOLOGY.md                     | 23 +++++++++++++++++++---
+ TERMINOLOGY.md                     | 25 +++++++++++++++++++++---
  WORKING_RULES.md                   |  6 +++---
  docs/BANKING_PROTOCOL.md           |  2 +-
  docs/CAMPAIGN_STATUS.md            |  2 ++
@@ -23,23 +23,23 @@ Subject: [PATCH 4/8] Thirteen pages of main's say what is so today: the
  docs/progress/DOCUMENT_READINGS.md | 26 ++++++++++++-------------
  docs/total_inputs_scoreboard.json  |  4 ++--
  docs/views/CONTEXT_RECOVERY.md     |  5 +++--
- 18 files changed, 136 insertions(+), 41 deletions(-)
+ 18 files changed, 138 insertions(+), 41 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 0214ffd37..05c1fa4d0 100644
+index 793f2c6b6..d1d4c1c03 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
  # Changelog
  
-+## S310z THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
++## S311b THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
 +
 +- **The reading of all documents had thirteen pages of main's as owed. Each has a dated note beside its sentence:** the falsifier register, the scoreboard, WHAT_WOULD_COUNT, TERMINOLOGY, the status board, THE_PATH, the programme in short,
 +  the identification and specification ledgers, WORKING_RULES, METHOD, the banking protocol and PROVENANCE. No older sentence is taken out; three are struck where they stand.
 +- *What could speak against the argument in work* has a section at the head of `docs/FALSIFIER_REGISTER.md`; the ban on an eighth comparison, lifted on 2026-10-08, is struck; that what is put in has to fall (P-915) is on the page of what would
-+  count; the two lists of the closed histories, on one of which the three is put in while on the other it follows, are told apart; six words have their gloss. GENESIS, GOVERNANCE, MAIN_GOAL and the roadmap are not touched.
++  count; the two lists of the closed histories, on one of which the three is put in as a number and on the other by a word, are told apart; seven words have their gloss. GENESIS, GOVERNANCE, MAIN_GOAL and the roadmap are not touched.
 +
- ## S310z A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
+ ## S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
  
  - **Nine sentences that say the Standard Model is derived, planted by Review 79's readers, passed the gate that forbids them;** each is refused now. A phrase is found over a line break, through marks of emphasis and with up
 diff --git a/METHOD.md b/METHOD.md
@@ -57,15 +57,15 @@ index 14d7a1f7d..8e7668678 100644
  
  - **WIDEN** — the L37 "agreed-then-dropped" audit made standing + cross-finding synthesis: every banked result
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 0b58a0a1e..2a94032e6 100644
+index 760d85f12..77f64230a 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23129,3 +23129,9 @@
+@@ -23145,3 +23145,9 @@
  **What happened.** No page of ours may say that we have derived the Standard Model, since we have not. A check looks for that sentence. In November two readers wrote it in nine ways, and all nine got past: a line break in the middle was enough, or "Without question," in front.
  
  **What changed.** The check reads the sentence now as a person would. All nine are stopped. We had built this in November and put it on the shelf. It is off the shelf.
 +
-+## 2026-12-26 — The old signs come down (S310z)
++## 2026-12-26 — The old signs come down (S311b)
 +
 +**What happened.** When we read all our pages, thirteen of them said things that had been true in August or October: a ban that was lifted, a count that had changed, a word with two opposite meanings.
 +
@@ -86,7 +86,7 @@ index 0edfa3024..83d491114 100644
  ---
  
 diff --git a/TERMINOLOGY.md b/TERMINOLOGY.md
-index 41adf835a..9d61f65c3 100644
+index 41adf835a..200c017c4 100644
 --- a/TERMINOLOGY.md
 +++ b/TERMINOLOGY.md
 @@ -190,6 +190,7 @@
@@ -118,7 +118,7 @@ index 41adf835a..9d61f65c3 100644
  - **ground, golden ground** (B1853, B1869): the periodic history against which a departure is read; the golden ground
    is LR repeated. "A ground" in the advisor seat's draft of the principle is wider (any history taken as the reference),
    and that draft does not say which is meant (P-774).
-@@ -1135,3 +1137,18 @@
+@@ -1135,3 +1137,20 @@
    p_neutral(2x) = 2^d (x² − 9) x S(x), where S is the polynomial of one charged sector: the charged pair is a half-scale
    copy of the neutral sector, with only the constant, the alternation and one null mode left out. Its mechanism: the
    unfolding acts as 6σ on the neutral sector and −3σ on each charged one (B2004).
@@ -130,11 +130,13 @@ index 41adf835a..9d61f65c3 100644
 +- **closed history** (B2064, B2080; `docs/THE_ARGUMENT.md`): a closed run of the moves, read as a space: two records and the way round. It
 +  has three directions. It is **odd** if the exchange of the two records stands in it an odd number of times.
 +- **the turn** (B2064, B2083, B2091, B2098): the motion along which an odd history is closed. It takes the history's space over, and done twice it is nothing.
-+  On the letters: if a field of matter is its own opposite, it takes every letter over. *Not* the turn of the cube that a run gives (B2053).
++  On the letters: if a field of matter is its own opposite, it takes every letter over in four further dimensions. *Not* the turn of the cube that a run gives (B2053).
 +- **the sign on the records** (B2087): a sign that some of the letters carry round one of the two records. It parts the force, and no special point feels it.
 +- **special point** (B2064): one of the two places of a closed odd history that the turn leaves where they are. The net hand is counted there.
 +- **letter,** in two senses; say which. *Of a word:* a move, L, R or the exchange. *Of the charges* (B2085, B2095): one of N things that
 +  anticommute, in which the charges are written; the argument has five.
++- **direction,** of matter (B2064; `docs/THE_ARGUMENT.md`, where it is weak, 1): the field of matter carries one of the three directions of the history, as a label with three values. The three
++  families come with it, and so are put in.
 +- **way** (B2091, B2098): what the turn does to the letters, all over, nothing, or two over. The page takes the first since 2026-12-26; the last has no
 +  field behind it (B2098). *A way* in P-937 is another thing: a step from the history's own language to that of books.
 diff --git a/WORKING_RULES.md b/WORKING_RULES.md
@@ -179,7 +181,7 @@ index 0a65614ed..16ba0e374 100644
  19. Feature branch → PR → squash-merge → push **origin**, and the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge).
  
 diff --git a/docs/CAMPAIGN_STATUS.md b/docs/CAMPAIGN_STATUS.md
-index cb614616f..b19667bda 100644
+index 9aa3ffd4e..454174377 100644
 --- a/docs/CAMPAIGN_STATUS.md
 +++ b/docs/CAMPAIGN_STATUS.md
 @@ -1,5 +1,7 @@
@@ -189,9 +191,9 @@ index cb614616f..b19667bda 100644
 +
  > **Currency — Review 56 (2026-09-09, anchor `eb9db7fa`).** Refreshed against the 21-merge window `be6f4cab`→`eb9db7fa` (B1294–B1307: MASTERPLAN v3 Phases 0–1 and v3.1's seven harvest arcs). **Review 56's headline is a number, not a repair:** the harvest gate's first strict report — 494 seat-index ids on nine branches, **428 without a ledger row, 348 seat-branch relays without a relay row**, two seats already past main's pins — escalated by name as R56-1 with a payment order (B1306 slices B–D, newest first). 32/32 gates; LAW_MAP's second zero-advancement window (R56-2); CLAIMS.md's 129-arc lag escalated (R56-3); two E53 repairs in living surfaces (THE_SM_VERDICT, MAIN_GOAL JOIN 3); E71 minted. Full detail: `docs/progress/REVIEWS.md` (Review 56).
  
- **LATEST (2026-12-26, S311a).** *Does a space that is turned over ask something of the whole, beside its two special points? (P-940.)* **Nothing** (the SM seat, M119): for any number of families, with the sign on the records and without. So it says nothing about the three. A hostile reading is asked (M54). *Beside the question:* the field of matter without its direction is known in the literature; there matter is a part of the force, and then a turned history never holds three families; so the three hangs on the direction that matter carries, and *which field that is in seven dimensions* is what a physicist would ask first. It stands on the page. And line 4 can be said with less: no more letters than matter with a charge needs. Out: M54, M59, M138, M14. 0 of 19.
+ **LATEST (2026-12-26, S311b).** *The argument has been read by a second stranger, and it holds.* The reader wrote its theory down: a force in seven dimensions over a space that is turned over, and one field of matter; it exists, and its light things are the twelve known forces and three whole families of one hand. Ten faults, mended. **And the strongest word against it is about what it explains: the three is put in, by the word *direction,* which on three ticks is three copies, each with one of the three signs that two records can carry.** `docs/THE_ARGUMENT.md` has taken agy-002's shorter list: fourteen lines, no scalar, four free numbers. Nothing in it is a history's own. *The single tick is in again* (sm3, M59, P-941): a sign on its records comes back after three ticks, so that one field that carries a direction and a sign is three families there, and the turn itself can part the force. **And there is a condition that asks for threes** (the SM seat's thought, row 2340, made again by main; P-942): on the tick closed flat, if its turn leaves the known forces, matter adds up only in three pieces, and on three ticks each piece is a family. P-940 has a second answer by another road, the same (sm2). Out: M55 (sm2, the page for the last time), M165 (strict), M60 and M168 (P-942), M138 and M139 (agy-exp, blind), M14. *Then the pause.* 0 of 19.
 diff --git a/docs/FALSIFIER_REGISTER.md b/docs/FALSIFIER_REGISTER.md
-index 77417cd99..eaf14f4a8 100644
+index 77417cd99..0538c6ee4 100644
 --- a/docs/FALSIFIER_REGISTER.md
 +++ b/docs/FALSIFIER_REGISTER.md
 @@ -8,6 +8,20 @@
@@ -207,10 +209,10 @@ index 77417cd99..eaf14f4a8 100644
 +|---|---|---|
 +| a | a fourth family of the same kind | the argument. The plain theory would only have to change its number |
 +| b | matter of one hand with other charges than the known | the argument and the plain theory |
-+| c | a further force that is no part of SU(5) | the argument and the plain theory |
++| c | a further force without mass, that is no part of SU(5) and does more than count the letters | the argument and the plain theory. *A force that only counts the letters both could take in* |
 +
 +*Not looked at:* the relation of the three strengths, and the decay of matter; to lay them beside numbers needs the
-+author's word. And whether a space that is turned over asks something of the whole besides what its two points ask (B2087).
++author's word.
 +
  **The sharpness scale (sealed in Phase A):** S1 = mechanical now · S2 = mechanical on a
  discovery · S3 = a theory-state, not an observation · S4 = defective as written.
@@ -289,10 +291,10 @@ index 2940ef98f..1d517faee 100644
    separates them (B2029). Acting on all the matter alike, the two are one matrix again (B2034). What separates the lepton sector is still owed.
  - **The up sector** closes at level 5 only where it sees the zero point alone (B2030); high in the cusp the two family matrices become one (B2031); nothing on the
 diff --git a/docs/THE_PATH.md b/docs/THE_PATH.md
-index 7aa0a6625..a0f11ac23 100644
+index 8f06078dd..0f9444285 100644
 --- a/docs/THE_PATH.md
 +++ b/docs/THE_PATH.md
-@@ -84,8 +84,9 @@
+@@ -85,8 +85,9 @@
     space that nobody picked; until then it is the magnetic equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
  4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
     operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
@@ -303,17 +305,17 @@ index 7aa0a6625..a0f11ac23 100644
     its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
     their own.]
  <!-- PATH:END -->
-@@ -103,7 +104,7 @@
+@@ -104,7 +105,7 @@
  | **7. The dynamics** (S01) | an explicit classical action exists on m004 (Q0244, VERIFIED 2026-12-24); charged stationary states with the gauge field frozen (Q0205 to Q0207, VERIFIED 2026-12-22); no static slice with ordinary gravity (Q0193); for the wave of B2035 the condition is solved: one charge cannot rest on a flat background, balanced charges can (B2037) | minimising the classical energy to choose a vacuum; static charged states on an exactly flat joined connection; the leading vacuum energy in the cusp as what picks 3 + 2 (B2036, provisional) | the group, the matter, the metric, time | the magnetic equation: the current must be orthogonal to every flat deformation | the conditions fail on every state, which refutes S01 there |
  | **8. The fourth dimension** | the object supplies none; the cone over it is a flat vacuum (B1708); the extension is priced at four choices (Q0159) | signature from the holonomy as physical spacetime; dimension from untyped graph rules | four choices | priced for milestone 1; reopened only by row 7 | — |
  | **9. The unit** (C09) | the absolute unit is unobtainable (P-719); within-sector mass ratios run by at most 12 % in log (B1718) | a mass scale from the volume | the scale of comparison | bound the mixing's running the same way, then price C09 as a tolerance | the bound is not small |
 -| **10. The hand that comes with the swap** (P-893 to P-907) | at the common point, on every closed run with an odd number of swaps: a one-handed wave or none, by the run's turn of the cube (B2053); all of them together, each by its own length, have a hand whose size is an area (B2055); on question 2's states: the two halves do not cancel, the weak doublets alone by the moves, one whole generation, net, for a turn of hypercharge between 1/6 and 1/4 on the runs that leave the cube unturned (B2056); with all of SU(5)'s bosons the leading energy rests at 1/5, where the group is SU(5) (B2057); on every run that leaves the cube unturned the fibre can carry the split there: the Standard Model's group and one whole generation of one hand (B2058); with one phase over all such runs that acts through the five, the least matter the tick keeps on the space of three ticks is three copies in a ring, three generations (B2061); if the states carry the moves exactly the phase is a quarter and not free, and a whole generation has one hand on every odd run without a half turn, repeated or not (B2063); such a run closes up with two special points and keeps the hand, which is then an Euler number (B2064) | the sum over all runs of one size as a source of a hand: it fades at every level (B2054); one knot as the source of a number of waves: it has no last level (B2052); matter as the forces' own fermions, with the common point as their internal bundle: no compact group (B2059); counting the waves on all the unturned runs together as a source of a three: it gives one (B2061); a phase that acts by hypercharge as the way to one hand on all runs: no number of copies gets round the threefold run (B2061) | the tick as an act (GENESIS v1.65); the state looked at; a wave with spin; the signs of the two lifts; for matter's hand, B2051's premises; for one copy and not two, that the field is its own conjugate; the split 3 + 2 on the fibre, by one of the three parities; the generations on the triplet. On a closed history the list is frame E of `docs/TOTAL_INPUTS_SCOREBOARD.md`, fourteen choices and one number | why a history should be read up to the half-turn, which is what puts the split there (P-910); why matter should carry a direction, which is one way to a three (P-904) | a premise of B2058 is found uncounted; or the tick is not an act; or the finite part of the energy undoes the leading one |
-+| **10. The hand that comes with the swap** (P-893 to P-907) | at the common point, on every closed run with an odd number of swaps: a one-handed wave or none, by the run's turn of the cube (B2053); all of them together, each by its own length, have a hand whose size is an area (B2055); on question 2's states: the two halves do not cancel, the weak doublets alone by the moves, one whole generation, net, for a turn of hypercharge between 1/6 and 1/4 on the runs that leave the cube unturned (B2056); with all of SU(5)'s bosons the leading energy rests at 1/5, where the group is SU(5) (B2057); on every run that leaves the cube unturned the fibre can carry the split there: the Standard Model's group and one whole generation of one hand (B2058); with one phase over all such runs that acts through the five, the least matter the tick keeps on the space of three ticks is three copies in a ring, three generations (B2061); if the states carry the moves exactly the phase is a quarter and not free, and a whole generation has one hand on every odd run without a half turn, repeated or not (B2063); such a run closes up with two special points and keeps the hand, which is then an Euler number (B2064) | the sum over all runs of one size as a source of a hand: it fades at every level (B2054); one knot as the source of a number of waves: it has no last level (B2052); matter as the forces' own fermions, with the common point as their internal bundle: no compact group (B2059); counting the waves on all the unturned runs together as a source of a three: it gives one (B2061); a phase that acts by hypercharge as the way to one hand on all runs: no number of copies gets round the threefold run (B2061) | the tick as an act (GENESIS v1.65); the state looked at; a wave with spin; the signs of the two lifts; for matter's hand, B2051's premises; for one copy and not two, that the field is its own conjugate; the split 3 + 2 on the fibre, by one of the three parities; the generations on the triplet. On a closed history the list is frame E of `docs/TOTAL_INPUTS_SCOREBOARD.md`, fourteen choices and one number; the argument's own list, on which the three follow, is another, and is counted on its own page, `docs/THE_ARGUMENT.md` | why a history should be read up to the half-turn, which is what puts the split there (P-910); why matter should carry a direction, which is one way to a three (P-904) | a premise of B2058 is found uncounted; or the tick is not an act; or the finite part of the energy undoes the leading one |
++| **10. The hand that comes with the swap** (P-893 to P-907) | at the common point, on every closed run with an odd number of swaps: a one-handed wave or none, by the run's turn of the cube (B2053); all of them together, each by its own length, have a hand whose size is an area (B2055); on question 2's states: the two halves do not cancel, the weak doublets alone by the moves, one whole generation, net, for a turn of hypercharge between 1/6 and 1/4 on the runs that leave the cube unturned (B2056); with all of SU(5)'s bosons the leading energy rests at 1/5, where the group is SU(5) (B2057); on every run that leaves the cube unturned the fibre can carry the split there: the Standard Model's group and one whole generation of one hand (B2058); with one phase over all such runs that acts through the five, the least matter the tick keeps on the space of three ticks is three copies in a ring, three generations (B2061); if the states carry the moves exactly the phase is a quarter and not free, and a whole generation has one hand on every odd run without a half turn, repeated or not (B2063); such a run closes up with two special points and keeps the hand, which is then an Euler number (B2064) | the sum over all runs of one size as a source of a hand: it fades at every level (B2054); one knot as the source of a number of waves: it has no last level (B2052); matter as the forces' own fermions, with the common point as their internal bundle: no compact group (B2059); counting the waves on all the unturned runs together as a source of a three: it gives one (B2061); a phase that acts by hypercharge as the way to one hand on all runs: no number of copies gets round the threefold run (B2061) | the tick as an act (GENESIS v1.65); the state looked at; a wave with spin; the signs of the two lifts; for matter's hand, B2051's premises; for one copy and not two, that the field is its own conjugate; the split 3 + 2 on the fibre, by one of the three parities; the generations on the triplet. On a closed history the list is frame E of `docs/TOTAL_INPUTS_SCOREBOARD.md`, fourteen choices and one number; the argument's own list is another, on which the three comes with the word that matter has a direction of the history, and is counted on its own page, `docs/THE_ARGUMENT.md` | why a history should be read up to the half-turn, which is what puts the split there (P-910); why matter should carry a direction, which is one way to a three (P-904) | a premise of B2058 is found uncounted; or the tick is not an act; or the finite part of the energy undoes the leading one |
  
  ## What the full read found that the record did not say
  
 diff --git a/docs/THE_PROGRAMME_IN_SHORT.md b/docs/THE_PROGRAMME_IN_SHORT.md
-index 1a5b3cf7a..4bc505811 100644
+index 1a5b3cf7a..badb1b5d8 100644
 --- a/docs/THE_PROGRAMME_IN_SHORT.md
 +++ b/docs/THE_PROGRAMME_IN_SHORT.md
 @@ -36,6 +36,37 @@
@@ -327,35 +329,35 @@ index 1a5b3cf7a..4bc505811 100644
 +- No knot and no space is picked. The work starts from two records and the moves on them, and asks what they leave
 +  standing (register row P-893, `docs/POINT_REGISTER.md`).
 +- A closed run of the moves is read as a space with three directions. If the two records are exchanged an odd number
-+  of times, it closes along a turn that takes the space over (B2064; `docs/THE_ARGUMENT.md`).
++  of times, it closes along a turn that takes the space over and leaves two points where they are (B2064;
++  `docs/THE_ARGUMENT.md`).
 +- At the one state that no move disturbs, such a run carries a wave of one hand, or none (B2053); all of them together
 +  have a hand whose size is an area (B2055; `docs/THE_PATH.md`).
-+- If matter's spin is in all directions, the history's and the further ones, all of matter has one hand, and this need
-+  not be put in (B2083; `docs/THE_ARGUMENT.md`).
-+- The charges are written in letters that anticommute. The history's forms and the letters are one algebra, and matter
-+  is read as what can change in it while its law stands. This gives three copies of each kind, since a history has
-+  three directions (B2085). That matter is such a change is put in, and nobody has a reason for it
++- One force turns some letters into one another, and one field of matter is written in products of them. The field has
++  a spin, the history's own spin beside, and a direction of the history, and it is its own opposite. All four are put
++  in (`docs/THE_ARGUMENT.md`).
++- Ask for exactly one number of further dimensions in which matter has a hand, and there is one answer: five letters
++  and four dimensions, with SU(5) for the force and three whole families of one hand, net. Why exactly one number,
++  nobody can say (B2082, B2098; `docs/THE_ARGUMENT.md`).
++- **The three is put in, and not explained.** It comes with the word *direction:* a direction of a space that has
++  three is a label with three values (`docs/THE_ARGUMENT.md`).
++- What parts the force into the three known ones is put in too: a sign on the two records that two of the letters
++  carry. Neither of the two points hears it, so that the families stay whole (B2087; `docs/THE_ARGUMENT.md`).
++- There is no scalar on the list, so that nothing with a charge has a mass. As books write a theory four numbers stay
++  free, beside the lengths of the history (B2089; `docs/THE_ARGUMENT.md`).
++- As far as anybody can see none of this is a history's own; what a history does is to have all of it at once
 +  (`docs/THE_ARGUMENT.md`).
-+- If a field of matter is its own opposite, the turn takes every letter over. Then what moves a place is matter, of one
-+  hand, and what moves a letter is a force or a scalar (B2097, B2098; `docs/THE_ARGUMENT.md`).
-+- Ask for exactly one number of further dimensions, and there is one answer: five letters and four dimensions, with one
-+  force and three whole families. Why exactly one number, nobody can say (B2098; `docs/THE_ARGUMENT.md`).
-+- What parts that force into the three known ones is put in: a sign on the two records that two of the letters carry. No
-+  special point feels it, so that the families stay whole (B2087; `docs/THE_ARGUMENT.md`).
-+- For some hours the page took another way, in which the turn takes two letters over. A cold reader found that it has no
-+  field behind it (B2098; `docs/THE_ARGUMENT.md`).
-+- One generation can be had with no space, for the words of a history alone (B2090; `docs/THE_ARGUMENT.md`).
-+- How many numbers stay free depends on the language: thousands as books write a theory, none or a few in the
-+  history's own (B2089). A way from the one to the other is known: what costs something is how far the law done twice
-+  is from nothing (B2096; `docs/THE_ARGUMENT.md`).
-+- It puts in several choices more than plain SU(5) does, and one number less; the count is on its page (`docs/THE_ARGUMENT.md`).
++- The page was broken once, by a reader who had seen nothing of it: a way that it took for some hours had no field
++  behind it (B2098; `docs/THE_ARGUMENT.md`).
++- It puts in several lines more than plain SU(5) does, for one number less; the count is on its page
++  (`docs/THE_ARGUMENT.md`).
 +- It leaves every size open, and 0 of 19 stays as it is (`docs/THE_ARGUMENT.md`).
 +
  ## What it has not obtained
  
  - To compare geometry with physics, the programme uses frames: rules that turn a geometric object, with stated extra
 diff --git a/docs/TOTAL_INPUTS_SCOREBOARD.md b/docs/TOTAL_INPUTS_SCOREBOARD.md
-index 05acb4f29..4caee9df7 100644
+index 05acb4f29..072933c6c 100644
 --- a/docs/TOTAL_INPUTS_SCOREBOARD.md
 +++ b/docs/TOTAL_INPUTS_SCOREBOARD.md
 @@ -119,7 +119,7 @@
@@ -372,7 +374,7 @@ index 05acb4f29..4caee9df7 100644
  ## Frame E — the closed histories: matter read on a history that closes into a space, no knot chosen (B2064 to B2083)
  
 -*Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own.*
-+*Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own. [2026-12-26] Two lists of the closed histories are on record, counted by the same strict rules (agy-002). On this one that there are three copies is put in: fourteen choices and the three. On the other, docs/THE_ARGUMENT.md's, the three follow and no number is put in; how many choices it has, and how many the plain theory has beside it, is counted on that page and not here, since it has been written again more than once. The two are not to be added or mixed.*
++*Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own. [2026-12-26] Two lists of the closed histories are on record, counted by the same strict rules (agy-002). On this one that there are three copies is put in: fourteen choices and the three. On the other, docs/THE_ARGUMENT.md's, no number is written down, and the three is put in all the same, by the word that matter has a direction of the history; how many choices that list has, and how many the plain theory has beside it, is counted on that page and not here. The two are not to be added or mixed.*
  
  *Status:* claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change; beside it: the plain theory, with no history, puts in nine choices and one whole number by the rule that lets the one hand go here, or ten beside fifteen without that rule (B2082, B2083).
  
@@ -478,7 +480,7 @@ index aaf500f12..ef4079a19 100644
  - `docs/RECOGNITION.md`: **retired**, to `docs/THE_PATH.md`
  - `ROADMAP.md`: **retired**, to `docs/THE_ROADMAP_2026-12-01.md`
 diff --git a/docs/total_inputs_scoreboard.json b/docs/total_inputs_scoreboard.json
-index 69450778c..b5b8ace00 100644
+index 69450778c..7f870ab93 100644
 --- a/docs/total_inputs_scoreboard.json
 +++ b/docs/total_inputs_scoreboard.json
 @@ -1468,7 +1468,7 @@
@@ -495,15 +497,15 @@ index 69450778c..b5b8ace00 100644
     ],
     "status": "claims no row of the nineteen; every entry of its own is CHOSEN (main's M164 and M166, P-915); the list is main's to change; beside it: the plain theory, with no history, puts in nine choices and one whole number by the rule that lets the one hand go here, or ten beside fifteen without that rule (B2082, B2083)",
 -   "head": "Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own."
-+   "head": "Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own. [2026-12-26] Two lists of the closed histories are on record, counted by the same strict rules (agy-002). On this one that there are three copies is put in: fourteen choices and the three. On the other, docs/THE_ARGUMENT.md's, the three follow and no number is put in; how many choices it has, and how many the plain theory has beside it, is counted on that page and not here, since it has been written again more than once. The two are not to be added or mixed."
++   "head": "Of the foundation only the tick is counted here (E01); that there are two records, and that what is done may be undone, is GENESIS's own. [2026-12-26] Two lists of the closed histories are on record, counted by the same strict rules (agy-002). On this one that there are three copies is put in: fourteen choices and the three. On the other, docs/THE_ARGUMENT.md's, no number is written down, and the three is put in all the same, by the word that matter has a direction of the history; how many choices that list has, and how many the plain theory has beside it, is counted on that page and not here. The two are not to be added or mixed."
    }
   }
  }
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 2e8896073..41878adaf 100644
+index 3f3d94c70..2d9af2eaa 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -86,8 +86,9 @@
+@@ -87,8 +87,9 @@
     space that nobody picked; until then it is the magnetic equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
  4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
     operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
@@ -514,19 +516,19 @@ index 2e8896073..41878adaf 100644
     its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
     their own.]
  
-@@ -175,6 +176,7 @@
+@@ -176,6 +177,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310z THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
- - “S310z A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
- - “S310z A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
- - “S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
-@@ -182,7 +184,6 @@
++- “S311b THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+ - “S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S311b A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+@@ -183,7 +185,6 @@
+ - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
  - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
  - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
- - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
--- “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
+-- “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
  
  ## The latest campaign line
  

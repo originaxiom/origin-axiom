@@ -1,7 +1,7 @@
-From 4934255ad1b2dbb0c54bc111bf5fd1a20eb0e858 Mon Sep 17 00:00:00 2001
+From 7c159c6c6b4686d79f1bcd52a75289179c681001 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 06:03:47 +0000
-Subject: [PATCH 8/8] The foundation at version 1.71: what the record has
+Date: Sat, 26 Dec 2026 07:00:11 +0000
+Subject: [PATCH 8/9] The foundation at version 1.71: what the record has
  answered since, and where the work stands (B2100)
 
 ---
@@ -43,19 +43,19 @@ Subject: [PATCH 8/8] The foundation at version 1.71: what the record has
  create mode 100644 frontier/B2100_the_foundation_at_version_1_71/verification/write_version_1_71.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 9102c6a59..bc8c73542 100644
+index c2ed6886a..d412ec323 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310z THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)
++## S311b THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)
 +
 +- **`GENESIS.md` says in eighteen places what the record has answered since November, and in a new section 0a where the work stands now.** No premise falls, no item is added and no status changes. Read by main line beside line before it was built.
 +- Among them: the puncture is verified (Q0033); the abelian quotient is out at the common point (B1910); the one self-consistent outcome is the common point, if the loop closes as B1988 reads it; and a hand of the waves on closed histories (B2064) is told apart from a hand of the point.
 +- P-138, P-605, P-610, P-730 and P-839 are DONE; P-320 keeps what needs a second computation. GM5b's word waits for the author. 45 debts are left.
 +
- ## S310z FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)
+ ## S311b FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)
  
  - **Speculations, philosophy and story have a line at their heads,** and so have the pages of `knowledge/` that say what the record has since taken back: that three generations are forced (B1253), that the twofold bits are one (B1174), that a relation
 diff --git a/GENESIS.md b/GENESIS.md
@@ -255,21 +255,21 @@ index 866570fbe..d9b25af50 100644
  - **v1.69 · 2026-11-14 · B1933.** The m000 row of the table of frames: F-FC and F-CI computed (B1926, verifying an independent sealed computation; its addendum on three codes); F-HE and F-AP not computed, offered for computation. "Computed nowhere yet": the m000 entry narrowed to those two frames; the harmonic frame's counts outside m004's levels marked as computed once (harvest row 1797), the second computation owed, and kept on the list. Register row P-320.
  - **v1.68 · 2026-11-13 · B1930.** Paths only: the record's historical folders moved under `docs/archive/` (`docs/REORGANIZATIONS.md`, its third entry), and the six paths of §§ 0 to 8 into `philosophy/`, `paths/` and `speculations/` are written so. No item is added and no status changes; the version log keeps its paths as written.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 66817fbf7..8e8c0219b 100644
+index 238889e75..408b37858 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23153,3 +23153,9 @@
+@@ -23169,3 +23169,9 @@
  **What happened.** We have four rooms full of older thoughts: guesses, philosophy, a story, and a small textbook. We moved out in the summer, and nobody put a sign on the doors. Some pages still said "proved" of things that had fallen.
  
  **What changed.** Each door has a sign, and each such page says at its top what became of it. The thoughts themselves are untouched. Two of them we will even look at again.
 +
-+## 2026-12-26 — The first page, brought up to date (S310z)
++## 2026-12-26 — The first page, brought up to date (S311b)
 +
 +**What happened.** The page that says what we assume was six weeks old. It still asked things we had answered, and in one place it said there was no left or right where we had just found one.
 +
 +**What changed.** It says what we know now, and which three pages to read for what we are doing. Nothing we assume has changed. One word on it is the author's to change, and waits.
 diff --git a/README.md b/README.md
-index b21090c3f..3dcc39029 100644
+index 49045b63f..836607329 100644
 --- a/README.md
 +++ b/README.md
 @@ -25,9 +25,9 @@
@@ -278,10 +278,10 @@ index b21090c3f..3dcc39029 100644
  | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
 -| the foundations | `GENESIS.md` (v1.70) of 2026-12-23 |
 -| arcs with a verdict | 1796: 1284 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
--| points in the register | 941: 296 open (queued work, leads, and questions not yet decided), 645 closed |
+-| points in the register | 942: 297 open (queued work, leads, and questions not yet decided), 645 closed |
 +| the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
 +| arcs with a verdict | 1797: 1285 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
-+| points in the register | 941: 291 open (queued work, leads, and questions not yet decided), 650 closed |
++| points in the register | 942: 292 open (queued work, leads, and questions not yet decided), 650 closed |
  | the last review | Review 101 (2026-12-26), anchor `12339a4ec` |
  | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
@@ -299,7 +299,7 @@ index 88240f66d..49dda26f1 100644
  27's charged content? Not run; this is the row's genuinely open computable question, not a wall.
  
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index 8684d88b7..8e6ed20c7 100644
+index d19554959..ac96b0d97 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -52,94 +52,90 @@
@@ -498,7 +498,7 @@ index 8684d88b7..8e6ed20c7 100644
  | P-841 | 2026-11-13 | OW | THE AUTHOR'S WORD OF THE EVENING OF 2026-11-13, entered in plain words: (a) he is not to be called the owner; at main's recommendation the record names him the author from this date, and keeps earlier entries as written; (b) holds that only slow the work are released, and a hold on a value lasts while the mathematics behind it is immature: when the math is mature the hold is over | DONE | [PROCESS] carried out: TERMINOLOGY carries the name; new entries use it; the code tokens that parse the old word (the waiver line's grammar, the register's OW type) change only with their gates, in one patch for the builder; main keeps, as integrity and not as a hold, that every value is committed before it is set beside a measured number | 2026-11-13 |
  | P-842 | 2026-11-13 | OW | A NEGATIVE IS BANKED ONLY AFTER A SECOND COMPUTATION (the author's instruction after B1918, entered in plain words: the same mistake must not be possible again; B1918's false negative was caught only because the SM seat computed the same step itself): WORKING_RULES carries the rule (a negative needs an independent second computation named in its verdict file, else PROVISIONAL and nothing built on it; "not Y" tested against Y's own definition; a seat's contradicting sealed result tested first) | DONE | [PROCESS] Q1: the gate, built by the builder as card C19 with its failing paths (from B1923 on, a NEGATIVE verdict file without 'second computation' in cites_seat carries PROVISIONAL in its verdict line); main applies the rule by hand until it lands [2026-11-13, DONE: the gate negative-second-computation, built by the builder as card C19 (its patch on 417a64e72, its five failing paths registered) and landed by main after five plants of main's own, each behaving as the rule asks (no second computation and no section fails; PROVISIONAL with the section passes; a second computation named as made passes; one named only as owed fails; PROVISIONAL without the section fails). Whether a second computation is independent stays main's judgement] [2026-11-14: the rule applied: B1868 and B1855 have their independent second computations (agy-exp X-NEG, row 1776); the SM seat's SM-C9 is PROVISIONAL, its two forms of one formula on one code not counted, agy-exp's X-C9 assigned] [2026-11-14, later: the SM seat's SM-C9 has its independent second computation (agy-exp X-C9, harvest row 1788): the negative stands, no longer provisional] | 2026-11-14 |
 diff --git a/docs/SM_SPECIFICATION_LEDGER.md b/docs/SM_SPECIFICATION_LEDGER.md
-index 1d517faee..8a40da93d 100644
+index 1d517faee..56fd40cb4 100644
 --- a/docs/SM_SPECIFICATION_LEDGER.md
 +++ b/docs/SM_SPECIFICATION_LEDGER.md
 @@ -904,6 +904,11 @@
@@ -507,9 +507,9 @@ index 1d517faee..8a40da93d 100644
    sealed before the look, and failed at both orders (B2049). So "none compared with data", which the notes above say, was true until that day *[2026-12-26: of this line only. Frame C had been laid beside the quark sector's ratios and angles on 2026-11-15 and failed (B1944), and two readings of the leptons' angle θ₁₂ were graded on 2026-10-24 (B1756)]*.
 +- **The closed histories** (since 2026-12-24; B2064 to B2098; `docs/THE_ARGUMENT.md` holds the whole, with everything that it puts in). *An argument and no result.* What it has for
 +  this list: one force of five letters, SU(5); its parting into the known three, **which is put in,** as a sign on the two records; matter of one hand, free of anomalies in four
-+  dimensions; **three whole families,** which follow from the three directions of a history and are the one thing that a history alone brings; two doublets that can give mass, and many
-+  scalars that nobody has seen. What it does not have: any size, and so none of the nineteen. As books write a theory it leaves more numbers free than the Standard Model, and not
-+  fewer (B2089).
++  dimensions, in three whole families, net, where **the three is put in as well,** by the word that matter carries a direction of the history. What it does not have: any scalar, and so
++  nothing that gives a charged thing a mass; any size, and so none of the nineteen. As books write a theory four numbers stay free on this list (B2089); with a doublet that
++  gives mass, which would have to be put in, come sixteen of the nineteen.
  - **Leptons and down quarks.** Gauge invariance leaves the 24 points of order 5 one family matrix for the two blocks, in the ratio -2 to 3, and the zero point
    separates them (B2029). Acting on all the matter alike, the two are one matrix again (B2034). What separates the lepton sector is still owed.
  - **The up sector** closes at level 5 only where it sees the zero point alone (B2030); high in the cusp the two family matrices become one (B2031); nothing on the
@@ -527,10 +527,10 @@ index 083b980d5..bdeb8e58f 100644
  | T-CLASSNUM | h(K) = h⁺(K) = 1 PROVED for the charge field K = ℚ[x]/(x³−12x−5), disc 6237: all eight Minkowski-bound prime ideals exhibited principal with explicit generators | B1093 | `tests/test_b1093_route_a.py` | **PARTIALLY-KNOWN in kind** (class-number computation standard); OURS: this field, explicit generators, the Route-A consequence |
  | T-TWO-ROUTE | The rank wall goes two-route: abelian holonomy ⟹ the centralizer contains a maximal torus (H₁ = ℤ cyclic), and Route A is PAIR-SPACE valued (27⊕27̄); the single non-abelian hatch is the only other route | B1094 | `tests/test_b1094_two_route.py` | NEEDS-LIT: centralizer rank bounds for abelian holonomy |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 39d663106..7e27bd9c5 100644
+index a80354a0c..97fb993b8 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -96,16 +96,16 @@
+@@ -97,16 +97,16 @@
  
  | what | count |
  |---|---|
@@ -541,17 +541,17 @@ index 39d663106..7e27bd9c5 100644
  | … NEGATIVE | 393 |
  | … OPEN | 106 |
  | … RETRACTED | 13 |
- | register points | 941 |
--| … “QUEUED” | 292 |
-+| … “QUEUED” | 287 |
+ | register points | 942 |
+-| … “QUEUED” | 293 |
++| … “QUEUED” | 288 |
  | … “LEAD” | 4 |
  | … “OWNER” | 0 |
 -| … “DONE” | 603 |
 +| … “DONE” | 608 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2337 |
+ | harvest rows (the last number) | 2340 |
  | the Standard Model's 19 derived | 0 |
-@@ -114,6 +114,7 @@
+@@ -115,6 +115,7 @@
  
  | arc | verdict | claim |
  |---|---|---|
@@ -559,7 +559,7 @@ index 39d663106..7e27bd9c5 100644
  | B2099 | PROVED | “REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE…” |
  | B2098 | PROVED | “WHICH WAY OF THE TURN HAS A FIELD BEHIND IT (PROVED; found by a cold reader of Review 101, proved again by main, sm3 hostile; data-free): a field on a closed odd history has both parities of degree and letters, and all…” |
  | B2097 | PROVED | “WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind, sm3 hostile; data-free): if a field is its own opposite, in four further directions, a turn of a history's three has to take an odd number of let…” |
-@@ -125,13 +126,12 @@
+@@ -126,13 +127,12 @@
  | B2091 | PROVED | “ONE TURN, AND ONE DISTINCTION FOR MOST OF THE LIST (PROVED for its theorems; main under seal, found blind by sm3 and, for groups of changes, by agy-exp; data-free): the measure of a closed odd history and five letters s…” |
  | B2090 | PROVED | “THE COUNTS NEED NO SPACE (PROVED; the formula is Brown's, known mathematics; main under seal and the closed line blind; data-free): for a closed odd history taken as words, two records, a run and a turn that done twice…” |
  | B2089 | PROVED | “HOW MANY NUMBERS STAY FREE DEPENDS ON THE LANGUAGE (PROVED for its counts; main under seal, found blind by agy-exp; the last step from the classification of Lie algebras of dimension five; data-free): as books write a t…” |
@@ -569,28 +569,28 @@ index 39d663106..7e27bd9c5 100644
  
  - none
  
--## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 119)
-+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 118)
+-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 120)
++## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 119)
  
+ - **P-942** (LEAD, 2026-12-26) — “ON ONE TICK IT TAKES THREE TO MAKE ONE: IS THAT WHERE THE THREE COMES FROM? (the SM seat's thought, row 2340.) On the tick closed flat, if its turn leaves the known forces, matter adds up only in thr…”
  - **P-941** (LEAD, 2026-12-26) — “WHY SHOULD MATTER CARRY TWO DIRECTIONS OF THE HISTORY? (sm3, M58.) Then the tick closed flat with its axis of order three, the shortest history of all and GENESIS's ground, leaves three whole familie…”
- - **P-938** (LEAD, 2026-12-26) — “IS THERE A REASON FOR THREE AND TWO IN THE LIST OF ALGEBRAS OF CHANGES? This line's algebra is made of a history's three directions and of three and five things that anticommute: a space of three eve…”
-@@ -176,6 +176,7 @@
+@@ -177,6 +177,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310z THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
- - “S310z FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
- - “S310z THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
- - “S310z TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
-@@ -183,7 +184,6 @@
- - “S310z A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
- - “S310z A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
- - “S310z A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
--- “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
++- “S311b THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
+ - “S311b FOUR CLOSED ROOMS SAY THAT THEY ARE CLOSED (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311b THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
+ - “S311b TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
+@@ -184,7 +185,6 @@
+ - “S311b A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+ - “S311b A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
+ - “S311b A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+-- “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
  
  ## The latest campaign line
  
-@@ -193,7 +193,7 @@
+@@ -194,7 +194,7 @@
  
  | check | count | first items |
  |---|---|---|
@@ -623,7 +623,7 @@ index f099a221d..b8de1f3ad 100644
 +| **B** | no block, but the title carries the verdict | 1554 | 86.5 % |
  | **C** | neither — genuinely hard, needs a full read | 22 | 1.2 % |
 diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
-index ea042e800..f796511c4 100644
+index f9beffb96..0feb0b8cb 100644
 --- a/docs/views/REVIEWER.md
 +++ b/docs/views/REVIEWER.md
 @@ -19,10 +19,10 @@
@@ -631,9 +631,9 @@ index ea042e800..f796511c4 100644
  | | |
  |---|---|
 -| research arcs with findings | **1796** |
--| words of findings prose | **1,729,898** |
+-| words of findings prose | **1,730,707** |
 +| research arcs with findings | **1797** |
-+| words of findings prose | **1,730,419** |
++| words of findings prose | **1,731,228** |
  | test lock files referenced | **952** |
 -| arcs carrying an authored verdict | **1796** (100.0 %) |
 +| arcs carrying an authored verdict | **1797** (100.0 %) |
@@ -653,7 +653,7 @@ index ea042e800..f796511c4 100644
  
  One of each disposition, so the ledger's vocabulary can be checked against real arcs.
  
--**PROVED — `B2099`** (1427 words, 0 locks)  
+-**PROVED — `B2099`** (1699 words, 0 locks)  
 -“REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE ARGUMENT WHOLE AND NO PLANTED FAULT, FOUND THAT THE WAY IT HAD TAKEN HAS NO FIELD BEHIND IT (B2098): cold readers of the window 90764171f..12339a4ec; most of main's own faults are titles and verdict lines that a later note on the same page had overtaken, or a condition left out; three seats had asked of that way whether it is right, what it costs and what of it is the history's own, and none whether there is such a thing. 0 of 19.”  
 -`B2099_review_101_entered_sixteen_of_seventeen_planted_faults_caught_and_a_sixth_reader_who_was_given_the_argument_whole_and_no_planted_fault_took_the_middle_out_of_it/FINDINGS.md`
 +**PROVED — `B2100`** (521 words, 0 locks)  
@@ -1608,7 +1608,7 @@ index b7973d605..07b2defe9 100644
 -7. still not joined to the map, and registered: 42 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 +7. still not joined to the map, and registered: 40 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
-index 7592a5aa0..aedd24602 100644
+index 62a3a1f03..9a244a928 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 @@ -21,9 +21,9 @@
@@ -1655,18 +1655,18 @@ index 7592a5aa0..aedd24602 100644
    "by_kind": {
 -   "DEBT": 49,
 +   "DEBT": 45,
-    "LEAD": 160,
+    "LEAD": 161,
 -   "PROCESS": 86,
 +   "PROCESS": 85,
     "UNTYPED": 1
    },
--  "open": 296,
-+  "open": 291,
+-  "open": 297,
++  "open": 292,
    "owner_calls_open": [],
-   "points": 941
+   "points": 942
   },
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-index 5015e4fa9..8c59472ec 100644
+index 7d9ed663c..c49f7f7f1 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 @@ -7,7 +7,7 @@
@@ -1701,8 +1701,8 @@ index 5015e4fa9..8c59472ec 100644
  
  ## 6. The record's own list
  
--- **941 points registered, 296 open:** 160 lead, 86 process, 49 debt, 1 untyped.
-+- **941 points registered, 291 open:** 160 lead, 85 process, 45 debt, 1 untyped.
+-- **942 points registered, 297 open:** 161 lead, 86 process, 49 debt, 1 untyped.
++- **942 points registered, 292 open:** 161 lead, 85 process, 45 debt, 1 untyped.
  - **Calls that are the owner's to make (0):**
  
  ## 7. What this page does not know
