@@ -1,0 +1,16 @@
+n =  1: odd words      1, with room      0, share 0.0000 | rings     1,     0, 0.0000
+n =  2: odd words      2, with room      2, share 1.0000 | rings     1,     1, 1.0000
+n =  3: odd words      4, with room      1, share 0.2500 | rings     2,     1, 0.5000
+n =  4: odd words      8, with room      8, share 1.0000 | rings     2,     2, 1.0000
+n =  5: odd words     16, with room      5, share 0.3125 | rings     4,     1, 0.2500
+n =  6: odd words     32, with room     32, share 1.0000 | rings     6,     6, 1.0000
+n =  7: odd words     64, with room     21, share 0.3281 | rings    10,     3, 0.3000
+n =  8: odd words    128, with room    128, share 1.0000 | rings    16,    16, 1.0000
+n =  9: odd words    256, with room     85, share 0.3320 | rings    30,    11, 0.3667
+n = 10: odd words    512, with room    512, share 1.0000 | rings    52,    52, 1.0000
+n = 11: odd words   1024, with room    341, share 0.3330 | rings    94,    31, 0.3298
+n = 12: odd words   2048, with room   2048, share 1.0000 | rings   172,   172, 1.0000
+n = 13: odd words   4096, with room   1365, share 0.3333 | rings   316,   105, 0.3323
+n = 14: odd words   8192, with room   8192, share 1.0000 | rings   586,   586, 1.0000
+n = 15: odd words  16384, with room   5461, share 0.3333 | rings  1096,   367, 0.3349
+n = 16: odd words  32768, with room  32768, share 1.0000 | rings  2048,  2048, 1.0000
