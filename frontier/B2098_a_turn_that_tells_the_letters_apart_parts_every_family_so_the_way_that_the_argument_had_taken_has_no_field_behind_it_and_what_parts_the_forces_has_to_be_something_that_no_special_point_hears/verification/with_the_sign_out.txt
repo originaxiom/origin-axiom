@@ -1,0 +1,16 @@
+constant forms on three ticks, by degree: no sign {0: 1, 3: 1} ; a sign {1: 1, 2: 1} ; with a direction: no sign {1: 3, 2: 3} ; a sign {0: 1, 1: 2, 2: 2, 3: 1}
+matter, for each product of letters: how often it stands {3: 32} ; an even number of letters has one hand and an odd number the other: True
+   without the sign, by degree {0: {(1, 1): 3}, 1: {(2, -1): 3}, 2: {(1, 1): 3}, 3: {(2, -1): 3}} 
+   with the sign, by degree {1: {(0, -1): 1, (2, -1): 2}, 2: {(1, 1): 2, (3, 1): 1}, 3: {(0, -1): 1, (2, -1): 2}, 4: {(1, 1): 2, (3, 1): 1}}
+the letters' changes, 129 in all:
+   degree 3, a letter goes to 0:   3  (3bar,1)_2
+   degree 1, a letter goes to 0:   2  (1,2)_-3
+   degree 0, a letter goes to 1:  12  (8,1)_0, (1,3)_0, (1,1)_0
+   degree 2, a letter goes to 1:  12  (3,2)_-5, (3bar,2)_5
+   degree 3, a letter goes to 2:  21  (3,3)_-2, (6bar,1)_-2, (3,1)_-2, (3bar,1)_8
+   degree 1, a letter goes to 2:  24  (8,2)_3, (3bar,2)_-7, (1,2)_3
+   degree 0, a letter goes to 3:  20  (3bar,3)_-4, (8,1)_6, (3bar,1)_-4
+   degree 2, a letter goes to 3:  20  (6bar,2)_1, (3,2)_1, (1,2)_-9
+   degree 3, a letter goes to 4:   9  (6bar,1)_4, (1,3)_-6
+   degree 1, a letter goes to 4:   6  (3bar,2)_-1
+doublets with the charge that gives mass, (degree, letters): [(1, 0), (1, 2)] ; coloured triples with the charge of a doublet's partner: [(3, 0), (3, 2)]

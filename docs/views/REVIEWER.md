@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1794** |
-| words of findings prose | **1,723,715** |
+| research arcs with findings | **1795** |
+| words of findings prose | **1,727,215** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1794** (100.0 %) |
+| arcs carrying an authored verdict | **1795** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1282 |
+| PROVED | 1283 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2097`** (1554 words, 0 locks)  
-“WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind; data-free): if what there is has one spin in all directions, the further ones, a history's three and two for each letter, then a turn that takes the three to their opposites takes every letter to its opposite, (-1)^k on k letters, times the hand of the further directions, and up to a number it cannot act otherwise; and if a field is its own opposite, in four further directions, the turn takes an odd number of letters over, so that it cannot do nothing, whatever it does besides is one of the force's own moves, and the measure stands on the history itself; that is a reason for the way of the argument in which all letters are turned, where without an anomaly nothing comes besides, and none for the way in which two are; three and two do not come from it, and one folded direction does the same.”  
-`B2097_if_what_there_is_has_one_spin_in_all_directions_the_letters_among_them_a_turn_of_a_historys_three_takes_every_letter_to_its_opposite_and_cannot_act_otherwise_and_what_is_its_own_opposite_asks_it_to_do_something/FINDINGS.md`
+**PROVED — `B2098`** (2434 words, 0 locks)  
+“WHICH WAY OF THE TURN HAS A FIELD BEHIND IT (PROVED; found by a cold reader of Review 101, proved again by main; data-free): a field on a closed odd history has both parities of degree and letters, and all that is left of it is odd just if the turn does (-1)^k to every product of k letters that it has; from any whole multiplets of the letters' force, for an odd number of letters, whole families of one hand are left just if the turn does the same to all letters, none or all; so with two of five letters turned, B2095's way, there are the families and their mirror images, or hands that do not add up, and that arc's theorem is one on numbers and no way of the argument; with all letters turned and a field its own opposite, and with none turned and the even half, the field is one and the same; with an axis of odd order the part of order two tells the hands and the part of odd order may part the letters, as in B2094, with one family; so what parts the forces has to sit where no special point hears it, and a sign on the two records does.”  
+`B2098_a_turn_that_tells_the_letters_apart_parts_every_family_so_the_way_that_the_argument_had_taken_has_no_field_behind_it_and_what_parts_the_forces_has_to_be_something_that_no_special_point_hears/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

@@ -23075,3 +23075,17 @@ Before we stop and sit with the page, some people read it who have never seen it
 The five have answered already, all within ten minutes. A sixth has the page itself, and nothing else has been said than: break it.
 
 0 of 19.
+
+## 2026-12-26 — The middle of the page was not there (S310y)
+
+We gave the page to somebody who had never seen it, and said: break it. It took them half an hour.
+
+In the night we had found one line that gave three answers at once, five and two and four, and we had put it in the middle and built the page around it. Everybody had a go at it. One asked whether the theorem was right, and it was. One asked what it cost. One asked how much of it was ours. *Nobody asked what it was that was being counted.* The stranger did. If you turn two letters of the five over and leave three, then whatever you put in comes out with its own reflection beside it, or with the left hand on some of it and the right hand on the rest. There is nothing of which the families alone would be what is left. We had been counting the footprints of an animal that does not exist.
+
+And we had known. The evening before we had written on another page, in one sentence, that this was not settled there. Then we had gone on.
+
+**What is left fits together better than before.** The turn does the same to all five letters. Then what is odd is matter, by itself, and nothing has a reflection. That is the first distinction, and it is all that a turn can make. The second, three and two, has to be somewhere else, in a place where neither of the two points that stand still can hear it. A line that is folded has no such place. A history that is made of two records has one: on the records.
+
+Nobody has tried to break this one yet. They have it now.
+
+0 of 19.

@@ -54,7 +54,9 @@ def test_every_acted_row_carries_its_disposition():
         assert R[pid][4] == "DONE" and "R76-1, S306i" in R[pid][5], pid
     for pid, (host, _) in ap.MERGED.items():
         assert R[pid][4] == "DONE" and R[pid][5].startswith("merged into %s (R76-1" % host), pid
-        assert R[host][4] in ("QUEUED", "LEAD") and pid in R[host][5], (pid, host)
+        # 2026-12-26: or closed since, with its day: P-355, the host of P-315, is declined (main's M179)
+        closed = R[host][4] in ("DONE", "DECLINED") and re.search(r"\[20\d\d-\d\d-\d\d, (?:DONE|DECLINED) \(", R[host][5])
+        assert (R[host][4] in ("QUEUED", "LEAD") or closed) and pid in R[host][5], (pid, host)
     for pid in ap.KEPT:
         assert R[pid][4] in ("QUEUED", "LEAD") and "S306i, R76-1:" in R[pid][5], pid
     for pid in ap.RETYPE:

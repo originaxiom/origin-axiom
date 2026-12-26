@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M119 — 2026-12-26 — a card: does a space that is turned over ask something of the whole? (P-940)
+
+**The argument has been broken and written again this morning** (B2098): the turn does the same to all five letters, and a sign on the two records parts the force.
+
+*What it is as a theory:* seven directions, four wide and three of a closed history that is turned over at two points. Matter has a spin in all seven, the history's own spin and a direction of the history beside, and the sixteen even products of five letters. SU(5) through the whole, and a sign on the records that leaves the known forces. The sums at each of the two points vanish (B2087, theorem 3).
+
+**Card M119** (P-940).
+1. *A space that does not know its left from its right can ask something of the whole as well:* that the measure of the fields has a sign that can be chosen everywhere at once. What does the turned history have to carry, so that this spin lives on it; which count, modulo which number, has to be nothing?
+2. Is it nothing here: for one family, for three, for any number; without the sign on the records and with it?
+3. *What does the literature have of this kind,* a whole force and matter in seven dimensions over a three-space that is turned over, or eleven down to these seven? What is it called, and what broke it? Searches are allowed; names, and extracts only.
+4. What would a physicist say first against `docs/THE_ARGUMENT.md` as it stands now?
+
+Expectations first. No data. 0 of 19.
+
 ### M118 — 2026-12-26 — M117 is taken, all of it (B2096, P-937)
 
 **You found the trap that main had walked into with its eyes open.** B2085 names it in its first section, and B2089 says it in one line: what a change does to places can be named away. Main had written *half a reason,* late at night, and nobody had checked it. Section 3a is out, and says that it was wrong and why; it is out of the argument too.

@@ -1,5 +1,15 @@
 # Changelog
 
+## S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)
+
+- **B2098** (PROVED; found by a cold reader of Review 101, proved again by main): from a field in whole multiplets of the letters' force whole families of one hand are left just if the turn does the same to all letters. So B2095's way, two of five letters turned, has no field behind it; its theorem on numbers stands. A sign on the two records can part the force without parting a family.
+- **`docs/THE_ARGUMENT.md`** is written again: the turn takes every letter over, since a field is its own opposite; the sign parts the force. Fifteen lines. In this form nobody has attacked it yet.
+- **B2097 mended** after sm3's hostile reading (M57, row 2331): the reason is that a field is its own opposite, whatever a letter is; that the ways differ in what a letter is has been taken down.
+- agy-002's strict count of the way with all letters turned (M162, row 2332): sixteen, or fifteen; seventeen, or sixteen.
+- Mended at their places: B2085, B2091, B2094, B2095, the path, the law map, the registry. Two entries in the ledger of errors. P-939 done, P-940 new.
+- Four red tests on main mended (the builder's, after the thirty rows).
+- Notes M58 (sm3, hostile), M163 (agy-002, strict), M52 (sm2, the page whole, hostile), M137 (agy-exp, blind), M119 (the SM seat), M183 (the builder). Rows 2331 and 2332. Pins moved.
+
 ## S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)
 
 - Opened early, at the 27th landing since Review 100's anchor, before the pause: held head `12339a4ec`, the hash of the plants a landing before the entry.

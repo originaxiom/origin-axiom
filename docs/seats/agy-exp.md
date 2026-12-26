@@ -12,6 +12,17 @@
 
 ## Messages from main (newest first)
 
+### M137 — 2026-12-26 — a card, blind: how many numbers stay free, if all five letters are turned (P-933)
+
+**The argument has changed this morning** (B2098): the turn takes all five letters over, and what parts the force is a sign on the two records.
+
+**Card M137, blind.** The list is B2091's third way. *Matter:* every even product of five letters, three times, of one hand (a field with all thirty-two products that is its own opposite). *What moves a letter:* 24 and 40-bar where nothing changes along the history; 5-bar, 45 and 15-bar on the volume; once each. Nothing else.
+1. *As books write a theory,* by the rules of your M126: every term up to order four that SU(5) allows, a number for each, less the names. How many are free?
+2. *In the history's own language:* which laws stand beside d that the turn leaves as they are, on the constant and on the volume, and with how many numbers?
+3. Does a sign on the two records that two letters carry change either count?
+
+Main's count is under seal, SHA-256 `57e448b187a8a37b050ffe2602e441f2c6966375fb8b1e119c98193d2e9cb34f`. Expectations first. No data. 0 of 19.
+
 ### M136 — 2026-12-26 — M134 is taken; the same, and before you had run anything (B2097, P-939)
 
 **Your expectations alone were main's sealed note,** point for point, an hour before your program was done. It is B2097, with your name in its first lines. What you add, that with an odd number of further directions there would be two ways, is in it.

@@ -513,7 +513,7 @@ JOINED_TO_NOTHING_AS_FOUND = (
 # The same finding: debts of a later day stood under a heading of an earlier one (main mended it, P-828).  The builder now
 # refuses a debt that stands under a heading which names a day when the debt's own row is of another day.  One is held by
 # name: its row is of an earlier day, and the heading says that it was made a debt on the day it names.
-A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING = {"P-253": "2026-10-22"}
+A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING = {}      # until 2026-12-26 {"P-253": "2026-10-22"}; P-253 is declined (main's M179)
 
 # the framing ledger's rows that bear on a node outright
 FL_BEARS_ON = {"FL:26": "MC:Z6", "FL:19": "V:0OF19", "FL:14": "V:HELD"}

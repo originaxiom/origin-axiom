@@ -92,7 +92,7 @@ On three ticks, which is the tick with its axis unwound, there are three familie
 
 ## 5. Strictly counted (agy-002)
 
-*With three copies put in,* as the plain theory puts them in: fifteen and the three to the forces and three families, sixteen and the three to what gives mass, at the kindest; one more each if *something threefold* and *in one sense only* are two lines. **So this way is longer than B2095's, and beside the plain theory it saves no number.** *What it has for it:* the measure stands on the history itself; no clause about sorts is needed; and among its scalars none has the colour of a quark, so that by nothing on its list can matter decay. As books write a theory its list has 343 free numbers with one family, and 485 with three put in (agy-exp, row 2326; main again, the same).
+*With three copies put in,* as the plain theory puts them in: fifteen and the three to the forces and three families, sixteen and the three to what gives mass, at the kindest; one more each if *something threefold* and *in one sense only* are two lines. **So this way is longer than B2095's, and beside the plain theory it saves no number.** *But it has a field behind it, and B2095's has none (B2098): the part of the turn that has order two takes every letter over, and only the part of order three parts them. It is the only turn known here that leaves just the known forces and a whole family.* *What it has for it:* the measure stands on the history itself; no clause about sorts is needed; and among its scalars none has the colour of a quark, so that by nothing on its list can matter decay. As books write a theory its list has 343 free numbers with one family, and 485 with three put in (agy-exp, row 2326; main again, the same).
 
 ## What stands against it
 

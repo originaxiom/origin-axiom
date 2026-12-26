@@ -1,0 +1,85 @@
+# B2098 — A turn that tells the letters apart parts every family: from a field in whole multiplets of the letters' force whole families of one hand are left just if the turn does the same to all letters; so the way that the argument had taken has no field behind it, the two others have one and the same, and what parts the forces has to be something that no special point hears: a sign on the two records, or a part of the turn whose order is odd
+
+**Verdict: PROVED** (three short theorems by hand, and by exact programs; data-free). *Found by a cold reader of Review 101,* who had been given `docs/THE_ARGUMENT.md` whole, with the arcs on which it stands, and had been asked to break it (2026-12-26). Main has proved it and run it with programs of its own. A hostile reading is asked of sm3 (M58). It takes away the way in which the page had read B2095; the theorem of that arc, on numbers of dimensions, stands. No run is picked. **0 of 19.**
+
+## The question
+
+A closed odd history closes along a turn, and the turn may leave the five letters as they are, or take two of them over, or all five (B2091). The argument had taken the second, since there the turn itself leaves the known forces, and one line gives five letters, two of them turned, and four dimensions (B2095). What stands was counted as *changes:* the odd ones are matter, the even ones scalars. **But B2085 had said of its own rule:** *"Odd and even are said of what stands. A field on the history has all degrees as soon as it moves, and so both parities; what it is then is not on this page."* Nobody had gone back to that. *Is there a field of which the odd changes are what is left?*
+
+## What is put in
+
+- A closed odd history with no axis; in section 4 one with an axis of order n.
+- **Matter is a field on it:** forms of every degree with a direction beside, for each product of letters that it has; its law along the history is d + d*, and its hand goes by the degree (B2083).
+- For theorem 2: it comes in whole multiplets of the letters' force, any of them, any number of each, and the turn may have a sign of its own on each.
+- The turn does the same to the letters at both special points. *On a closed odd history that is so for every field on the records whose values commute* (B2087, theorem 1).
+- *Not put in:* that there are five letters; that matter is odd; which multiplets.
+
+## Seen first
+
+- **Swept** (2026-12-26): `VERDICT topic-sweep /split multiplet|whole multiplet|multiplets? of the (whole|letters)/: 0 of 1838 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /field behind|both parities/: 0 of 1838 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /mirror (image|state|famil|twin|partner)/: 8 of 1838 arcs on main match (PROVED 8); 5 register rows match (QUEUED 5)` (another sense: a history and its reverse).
+- **B2085** (what stands against it, 4: the sentence above); **B2091** (its table has the even half of the letters with two turned as *none,* and nobody asked why); **B2095,** section 3 (sm3: the line rests on what counts as matter); **B2087** (what sits on the records is felt at no place); **B2094** (an axis of order three).
+- **Literature** (from memory): that a fold which parts the force parts the multiplets of matter with it is common knowledge about folded dimensions. There a family is put in twice, with unlike ends, or it sits at a point where the force is whole (Kawamura 2000; Hall and Nomura, Hebecker and March-Russell 2001). *So the theorem is no first. That it had not been laid beside B2095 is main's fault.*
+
+## 1. When all that is left of a field is odd
+
+The turn gives a form of degree p with a direction the sign (-1)^(p + 1), and a product of letters (-1) for each letter that it takes over. What is left has, for a product with an even number of turned letters, degree one, and for one with an odd number degree two, with the other hand; three times each.
+
+**Theorem 1. All that is left of a field of matter is odd, degree and letters together, just if the turn does (-1)^k to every product of k letters that the field has.** *Proof.* What is left has p + 1 as even or odd as the number t of turned letters in the product. So p + k is odd just if t and k are even or odd together. QED
+
+*So a field with all thirty-two products needs all five letters turned, and a field with the even products alone none or all.* And the law leaves no way round it: d + d* changes the degree by one and leaves the letters, so it leads from odd to even and back. A wave of matter that is not the same everywhere has its partner, of the same charge and the other hand, on the other side. **"Matter is what is odd" can be the outcome for a field, and it cannot be its rule.**
+
+**With two of five letters turned the field with all products has mirror images.** Sixteen kinds are left odd and sixteen even, three times each. The odd ones are the three families; the even ones are the same charges with the other hand, to the last state (`verification/a_field_behind_it.py`). The argument had them on its list as scalars. As a field they are matter as well, there is no hand left in all, and by the page's own sentence, that whatever can have a mass has one, the families would go with them. *With the even products alone* u, d, e and the neutral state have one hand and Q and L the other, and the cubes of six times the charge add up to 96 and not to nothing.
+
+## 2. What parts the letters parts the family
+
+**Theorem 2. Let matter be a field in whole multiplets of the force on an odd number N of letters, N at least three, any multiplets, any number of each, the turn with a sign of its own on each. If what is left is whole families of one hand, net, each with every even product of the letters once, the turn does the same to all letters.** *Proof.* Write what is left as fields of one hand, and count for each charge how often it is there less how often its opposite is. A state of charge q in a multiplet counts with the turn's sign on q. That sign is a product over the turned letters and is the same for q and its opposite; what the multiplets have of q less what they have of its opposite does not change when two letters are exchanged. Now look at the N charges that take one letter away: a family has each of them once, as the product of the N - 1 other letters, and has their opposites, the single letters, not at all. So the turn's sign on the N charges is the same, and the turn does the same to all letters. *(If the turn takes an odd number of letters over, its sign hangs on the number of letters as well as on the charge; for each number the step is the same.)* QED
+
+By ranks, exact, over all multiplets with up to six boxes: for three, five and seven letters a whole family can be left if none or all of them are turned, and for no other number.
+
+> **A turn that tells the letters apart parts every family. What tells the hands apart has to be the same for all letters.**
+
+*Where it ends.* If the turn does different things at its two special points, a family can be had by putting every multiplet in twice, as the books do on a folded line; a closed odd history has like points for every field on its records whose values commute. And whoever puts states by hand where only the known forces are felt can mend any sum.
+
+## 3. The three ways
+
+| the turn | the field | what is left | a field behind it? |
+|---|---|---|---|
+| leaves the letters | the even products alone, *which has to be said* | three families of one hand | yes |
+| **takes all five over** | **all products, and the field is its own opposite** (B2097) | three families of one hand | **yes** |
+| takes two over | any | families and their mirror images, or hands that do not add up | **no** |
+
+**As far as matter goes the first two are one.** *A field with all thirty-two products that is its own opposite is told by its half with an even number of letters, freely; and to that half the turn that takes every letter over does what the turn that leaves them does.* What is a line in the first, that matter is the even half, is in the second what being its own opposite says. They differ in the other changes: with all five turned no even change of a place stands and no odd change of a letter, so that what moves a place is matter and what moves a letter is a force or a scalar, with nothing to be shut out (B2091, theorem 2).
+
+**What falls.** That one line gives the three and two as well: B2095's theorem says in how many numbers of dimensions a list of waves has no anomaly, and that is right; but the list belongs to no field, with a history or with a folded line (B2095, section 3a: the one family of a line with like ends is no field's either). *With it goes what `docs/THE_ARGUMENT.md` had taken for its middle.*
+
+**What stands.** Five letters and four dimensions: with all letters turned a field is its own opposite only if four divides the number of further dimensions, and of these exactly one is left without an anomaly just for five letters (what is left is every even product, all of one hand: B2082; `verification/a_field_behind_it.py`, three to nine letters).
+
+## 4. A turn that is nothing only when done more often
+
+With an axis of odd order n the turn has two parts: done n times it is a turn of order two, and the rest has the order n. **Theorem 3. With an axis of odd order, where every letter turns by an odd multiple of 1/2n, nothing that is left has a mirror image: a product of k letters is left with one hand if k is even and with the other if k is odd.** *Proof.* At the axis a direction turns by an even multiple of 1/2n, or not at all, and the space is turned over besides, which is n of 2n. So what is left with the one hand has letters that turn by an odd multiple, and what is left with the other by an even one; and k letters turn by an odd multiple just if k is odd. QED
+
+*So the part of order two takes all letters over, and the hands hear only that part; the part of odd order may tell the letters apart.* **B2094's way, with an axis of order three, has a field behind it, and it is the only turn known here that leaves just the known forces and a whole family.** It leaves one, and not three. With an axis of order four the second way has mirror images.
+
+## 5. What is left for the second distinction
+
+**The first distinction is the turn's, and it is odd and even. The second, three and two, has to sit where no special point hears it.** Two places are known:
+
+1. *In the part of odd order,* with an axis, and then there is one family (B2094).
+2. **On the two records** (B2087). The two special points differ by the loop round both records, and on that loop every field whose values commute is nothing. *So a closed odd history has a place for a sign that parts the forces and leaves every family whole; a folded line has none,* its second end hears the sign, and on a box that is folded through its middle four of the eight points do. A sign needs a history whose trace is even; three ticks is one.
+
+**With all five letters turned and a sign that two of them carry on the records, on three ticks** (`verification/with_the_sign.py`):
+
+- *matter:* every product of letters three times, the even ones of one hand and the odd ones, their opposites, of the other: three whole families. Those without the sign sit three times on a step along its own direction; those with it, Q and L, twice on a step along another and once on the volume along the third (B2087 has this table);
+- *what moves a letter:* 129 changes, once each. Without the sign they are the same everywhere or ride on the volume; with it they sit on one step or two. Among them are the twelve of the known forces;
+- *doublets that can give mass:* two, both on one step. Their coloured partners, two, ride on the volume: *no doublet shares its place with its partner* (agy-002 had this for the first of them, M162).
+
+## What stands against it
+
+1. **It is a theorem about fields in whole multiplets.** Whoever takes the changes as a list, and does not ask what a heavy wave of matter is, can keep B2095. Then it has no answer to that question.
+2. That matter is what moves a place, and that a field is its own opposite, are put in. So is the sign on the records, and that two letters carry it and not four.
+3. The special points are alike for fields whose values commute. Others have not been looked at.
+4. Whether a space that is turned over asks something more of the whole, beside its points, nobody has looked (B2087, theorem 3).
+
+## Not claimed
+
+That a sign is there. That matter is the third way's field and not the first's. Any number of nature.

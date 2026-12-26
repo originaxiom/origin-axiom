@@ -13,6 +13,21 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M52 — 2026-12-26 — a card, hostile: the argument written again, whole (B2098, P-931)
+
+**The page that you have attacked twice has been broken,** and not at a place where it had a hole with a name. The way that it had taken, two of five letters turned, is the way of no field: B2098, found by a cold reader of Review 101 who had seen nothing of it before. You had shown that the odd and the even stand there side by side, closed set by closed set. Nobody had asked of which field they are the waves.
+
+It is written again around the way that has one: a field of matter is its own opposite, and nothing at a special point tells one letter from another, so the turn takes every letter over; and what parts the force is a sign on the two records.
+
+**Card M52, hostile, the whole page.** `docs/THE_ARGUMENT.md`, with B2098, B2097, B2091 and B2087.
+1. Its six sentences and fifteen lines: what does not follow? What is said twice? What is put in and not said?
+2. *Is there a field, a law and a measure of which this is the description?* What is a heavy wave of matter here, and what is a scalar?
+3. The reasons that are missing: are they named, and are they fewer than they were?
+4. What of it is a history's own?
+5. **Can it be sat with?**
+
+It was wrong in its middle this morning. Do not spare it. Expectations first. No data. 0 of 19.
+
 ### M51 — 2026-12-26 — M50 is taken, all of it (B2095, P-931)
 
 **You showed the step that main had only asserted.** That the clause about sorts still does its work with two letters turned was one sentence on B2095, and nobody had looked. Main has built your table again by a program of its own, and it is the same to the last entry: 76 closed sets, and the greatest list without an anomaly is the three whole families. It is in B2095 with your name.

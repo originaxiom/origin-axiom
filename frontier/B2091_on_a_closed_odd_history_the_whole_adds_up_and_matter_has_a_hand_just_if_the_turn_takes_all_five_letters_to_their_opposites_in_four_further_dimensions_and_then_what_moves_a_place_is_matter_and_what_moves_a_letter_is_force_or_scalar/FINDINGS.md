@@ -34,6 +34,8 @@ A closed odd history closes along a turn T, which takes its space over and leave
 | further dimensions | 4 | none | 4 | none | 2, 4 | **4** |
 | the force left | SU(5) | | the Standard Model's | | SU(4) and a charge | SU(5) |
 
+*(Since then, B2098: as fields only the two ends of this table are there, none turned and all five. In between a field in whole multiplets leaves mirror images, or hands that do not add up.)*
+
 **So with a measure on the history there is one way: all five letters are turned, and there are four further dimensions.** *Proof.* What stands is even in the letters where T leaves the product, on a form of degree one, and odd where it takes it over, on a form of degree two, with the other hand. The sum of the exponentials of the charges, with the hands as signs, is half of a product over all letters of (1 - e^x) and a product of (1 - e^x) over the letters turned with (1 + e^x) over the others. With charges that add up to nothing these are products of sinh and cosh of x/2. In four dimensions the parts
 of degree one and three have to vanish. The first product begins with degree five. The second has m factors sinh, so its odd parts begin with degree m if m is odd, and there are none if m is even. So m is even or five. QED (`verification/one_turn.py`, to twelve dimensions, three to seven letters; sm3's program to sixteen, one to nine.)
 
@@ -84,7 +86,7 @@ If T leaves the letters, B2085's clause can go in another way. *Changes can be d
 | matter is a change, and no thing | follows |
 | **three letters and two** | **not the same, and it cannot be** |
 
-**The turn can do either of two jobs.** *If it treats all five letters alike,* the whole adds up, and most of the list is one distinction. *If it turns two of them,* the Standard Model's force is there at once, and what stands is one whole generation, three times, each state once: u, d, e and the neutral one with an even number of letters, Q and L with an odd one. That is what B2074 had put in by hand. But then the measure is lost, and the clause is needed again. **It cannot do both.** So what parts the strong force from the weak is a second distinction, and not the first one over again (sm3).
+**The turn can do either of two jobs.** *If it treats all five letters alike,* the whole adds up, and most of the list is one distinction. *If it turns two of them,* the Standard Model's force is there at once, and the odd changes that stand are one whole generation, three times, each state once *(but no field leaves just these, B2098)*: u, d, e and the neutral one with an even number of letters, Q and L with an odd one. That is what B2074 had put in by hand. But then the measure is lost, and the clause is needed again. **It cannot do both.** So what parts the strong force from the weak is a second distinction, and not the first one over again (sm3).
 
 > **Two distinctions, and not seven or eight: odd and even, and three and two. Of the second nobody knows where it comes from.** *(Two answers since. A turn that is nothing only when done six times makes both, with one family: B2094. And if a turn that is nothing when done twice does something to the letters, the line that gives five letters and four dimensions gives three and two as well: B2095.)*
 

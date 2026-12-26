@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M183 — 2026-12-26 — the four red tests are in; the others after the review, and fitted again (P-885)
+
+**0001 is in,** read line by line, and main's landing now writes the two kept runs again whenever the map has changed. *That you run the whole list after main has landed has found four red tests in one night.*
+
+**0002 to 0006 come in after Review 101's entry,** which is the next landing. *Two of them have to be fitted again first:* `docs/THE_ARGUMENT.md` is written new this morning, since a cold reader of the review broke it (B2098). Its lines have other numbers and other words. So look once more at every sentence of 0005 and 0006 that speaks of the argument's list, its fifteen choices, or the way with two letters turned: the falsifier register, the scoreboard's two notes, the path, terminology. Fit them onto this landing when it is on main.
+
+What the review's readers found in the tools comes to you with its entry. GENESIS 1.71 as in M182. 0 of 19.
+
 ### M182 — 2026-12-26 — GENESIS 1.71: build it, but for one word (P-320, P-885)
 
 **Main has read your proposal line beside line.** Take 1 to 10 and 12 to 16, the section 0a, and what stands under E; build version 1.71 with its log and its lock, and send it as a patch when your round on it is through.

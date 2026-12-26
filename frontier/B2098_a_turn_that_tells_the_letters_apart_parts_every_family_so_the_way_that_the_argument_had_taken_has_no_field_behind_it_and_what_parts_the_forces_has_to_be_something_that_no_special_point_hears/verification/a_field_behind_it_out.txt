@@ -1,0 +1,22 @@
+0 of five letters turned: odd 16, even 16; the odd ones are a whole family: True; the even ones its mirror image: True; net over all: 0
+1 of five letters turned: odd 16, even 16; the odd ones are a whole family: False; the even ones its mirror image: False; net over all: 30
+2 of five letters turned: odd 16, even 16; the odd ones are a whole family: True; the even ones its mirror image: True; net over all: 0
+3 of five letters turned: odd 16, even 16; the odd ones are a whole family: False; the even ones its mirror image: False; net over all: 30
+4 of five letters turned: odd 16, even 16; the odd ones are a whole family: True; the even ones its mirror image: True; net over all: 0
+5 of five letters turned: odd 32, even  0; the odd ones are a whole family: twice; the even ones its mirror image: False; net over all: 30
+the even half alone, 0 turned: hands {1: 16} ; whole family of one hand: True ; the cubes of 6Y add up to 0
+the even half alone, 2 turned: hands {1: 8, -1: 8} ; whole family of one hand: False ; the cubes of 6Y add up to 96
+the even half alone, 4 turned: hands {1: 8, -1: 8} ; whole family of one hand: False ; the cubes of 6Y add up to 328
+any multiplets of 3 letters, 16 kinds with up to 6 boxes; a whole family can be left, net, if so many letters are turned: [0, 3]
+any multiplets of 5 letters, 27 kinds with up to 6 boxes; a whole family can be left, net, if so many letters are turned: [0, 5]
+any multiplets of 7 letters, 30 kinds with up to 6 boxes; a whole family can be left, net, if so many letters are turned: [0, 7]
+if the turn does different things at its two points, two of five letters and none; two of them and two others: [True, False]
+axis of order 1, angles (1, 1, 1, 1, 1) of 2: mirror images 0; the same hand for all products of as many letters: True
+axis of order 1, angles (0, 0, 0, 1, 1) of 2: mirror images 48; the same hand for all products of as many letters: False
+axis of order 3, angles (1, 1, 1, 3, 3) of 6: mirror images 0; the same hand for all products of as many letters: True
+axis of order 3, angles (3, 3, 3, 3, 3) of 6: mirror images 0; the same hand for all products of as many letters: True
+axis of order 3, angles (1, 1, 1, 1, 5) of 6: mirror images 0; the same hand for all products of as many letters: True
+axis of order 4, angles (4, 4, 4, 4, 4) of 8: mirror images 0; the same hand for all products of as many letters: True
+axis of order 4, angles (2, 4, 4, 4, 6) of 8: mirror images 16; the same hand for all products of as many letters: False
+axis of order 5, angles (3, 5, 5, 5, 7) of 10: mirror images 0; the same hand for all products of as many letters: True
+all letters turned, a field its own opposite, dimensions that four divides without an anomaly: {3: [], 5: [4], 7: [4, 8], 9: [4, 8, 12]}

@@ -10,7 +10,8 @@
  ],
  "rests_on_seat": [],
  "cites_seat": [
-  "agy-exp's blind answer (M134, row 2329), the same, written down before anything was run; sm2 named the missing reason (M50, row 2323)"
+  "agy-exp's blind answer (M134, row 2329), the same, written down before anything was run; sm2 named the missing reason (M50, row 2323)",
+  "sm3 (M57, row 2331), hostile: both theorems right, and the reason is the second, whatever a letter is; its tables made again by main"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -19,9 +20,9 @@
   "frame": "a closed odd history with N letters, in D further directions; for theorem 1 one spin in all D + 3 + 2 N directions, two for each letter; for theorem 2 B2085's changes of places, or a real thing with that spin",
   "object": "what the turn of the history's three directions does to the letters",
   "reach": "class",
-  "hypotheses": "theorem 1: D even, and letters written on directions of the one spin; theorem 2: four divides D, a field is its own opposite, and the turn done twice is nothing"
+  "hypotheses": "theorem 1: D even, letters written on directions of the one spin, and a turn that goes against their elements as against all others; theorem 2: four divides D, a field is its own opposite, and the turn done twice is nothing"
  },
- "claim_one_line": "WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind; data-free): if what there is has one spin in all directions, the further ones, a history's three and two for each letter, then a turn that takes the three to their opposites takes every letter to its opposite, (-1)^k on k letters, times the hand of the further directions, and up to a number it cannot act otherwise; and if a field is its own opposite, in four further directions, the turn takes an odd number of letters over, so that it cannot do nothing, whatever it does besides is one of the force's own moves, and the measure stands on the history itself; that is a reason for the way of the argument in which all letters are turned, where without an anomaly nothing comes besides, and none for the way in which two are; three and two do not come from it, and one folded direction does the same.",
+ "claim_one_line": "WHY THE TURN ACTS ON THE LETTERS (PROVED; main under seal, agy-exp blind, sm3 hostile; data-free): if a field is its own opposite, in four further directions, a turn of a history's three has to take an odd number of letters over, whatever a letter is, so that it cannot do nothing, and the measure stands on the history itself; if what there is has one spin in all directions, the further ones, a history's three and two for each letter, the turn takes every letter to its opposite, (-1)^k on k letters, times the hand of the further directions, up to a number and to a move of the letters' own turns; for five letters this line's matter, which has the history's own spin beside, cannot be its own opposite if the letters' directions are like all others; so the ways of the argument part at whether a field is its own opposite, which is a reason for the way in which all letters are turned, where without an anomaly nothing comes besides, and none for the way in which two are; three and two do not come from it, and one folded direction does the same for the changes.",
  "weave_or_thread": "weave (every closed odd history; no run picked)",
  "labels": [
   {
@@ -40,9 +41,9 @@
   },
   {
    "label": "CHOSEN",
-   "of": "that letters are directions of a spin",
-   "scope": "a reading; the other, that they are labels which a force mixes, is B2095's",
-   "by": "What stands against it, 1"
+   "of": "that a field is its own opposite",
+   "scope": "where it is not, the turn may leave the letters or take two over (B2095); that letters are directions is a reading that only theorem 1 needs",
+   "by": "What stands against it, 2"
   }
  ],
  "opens_frame": false

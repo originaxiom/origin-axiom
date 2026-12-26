@@ -20305,7 +20305,8 @@
   "B2091": {
    "slug": "on a closed odd history the whole adds up and matter has a hand just if the turn takes all five letters to their opposites in four further dimensions and then what moves a place is matter and what moves a letter is force or scalar",
    "motifs": [
-    "z3_generation"
+    "z3_generation",
+    "amphichiral_cp"
    ],
    "refs": [],
    "obstacle": "measure",
@@ -20353,6 +20354,7 @@
    "slug": "if the turn alone acts on the letters and is one of the forces own moves exactly one number of further dimensions is left for five letters with two of them turned and in no other case and it is four",
    "motifs": [
     "closing",
+    "amphichiral_cp",
     "wrt_quantum"
    ],
    "refs": [],
@@ -20381,8 +20383,19 @@
    "refs": [],
    "obstacle": "measure",
    "obstacle_conf": 8,
-   "status": "banked",
+   "status": "dead",
    "domain": "quantum"
+  },
+  "B2098": {
+   "slug": "a turn that tells the letters apart parts every family so the way that the argument had taken has no field behind it and what parts the forces has to be something that no special point hears",
+   "motifs": [
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 4,
+   "status": "banked",
+   "domain": "topology"
   },
   "B209": {
    "slug": "ktheory classical quantum boundary",

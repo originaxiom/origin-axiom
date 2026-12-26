@@ -17,7 +17,7 @@ NODES, EDGES, STATS, FAILS, NOTES, ROWS = bm.build()
 
 def test_every_pin_checks_and_the_map_is_consistent():
     assert FAILS == [], FAILS[:5]
-    assert STATS["pins_checked_on_main"] >= 240
+    assert STATS["pins_checked_on_main"] >= 230          # 240 until 2026-12-26, when thirty debts left the register (main's M179) and their nodes and pins with them
     assert STATS["pins_checked_on_seat_branches"] + STATS["seat_pins_unavailable_in_this_clone"] == 39
     if STATS["seat_pins_unavailable_in_this_clone"] == 0:
         assert STATS["pins_checked_on_seat_branches"] == 39
@@ -161,7 +161,8 @@ def test_a_debt_under_a_heading_of_another_day_is_held_by_name_or_refused():
     assert bm.debts_under_a_heading_of_another_day(mended) == []
     # a debt whose row is not in the register at all is reported with no day
     assert bm.debts_under_a_heading_of_another_day(small.replace("| P-901 | 2026-11-10 |", "| P-911 | 2026-11-10 |")) [0] == ("P-901", None, "2026-11-10")
-    # on the live register: the name taken out of the table is refused by the builder
+    # on the live register: the name taken out of the table is refused by the builder. (The table is empty since 2026-12-26: P-253, the one name in it, is
+    # declined. The refusal itself is held by the small register above.)
     saved = dict(bm.S.A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING)
     try:
         bm.S.A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING.clear()
