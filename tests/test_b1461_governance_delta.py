@@ -94,7 +94,7 @@ def test_review_core_fails_on_an_entry_without_its_three_lines():
 
 
 def test_review_tools_render_carries_the_core_lines():
-    R = dict(window=dict(anchor="a", head="b", commits=1, first_parent=1, arcs_n=0, arcs=[], sealed_commits=[]),
+    R = dict(window=dict(anchor="a", head="b", commits=1, first_parent=1, arcs_n=0, arcs=[], changed=["B7", "B12"], sealed_commits=[]),
              remotes=dict(mirrors=[], missing_mirrors=[], ignored=[]), loop=dict(review=59, open=[], carried=[], superseded_open=[]),
              branches=dict(rows=[], unregistered=[], on_one_remote_only=[], out_of_step=[]), seals=[],
              provenance=dict(lines_scanned=0, hits=[]), law_map_rows_added=[], theorem_rows_added=[], errors=dict(new_classes=[], instances=[]),
@@ -102,6 +102,7 @@ def test_review_tools_render_carries_the_core_lines():
              fresh_clone=dict(status="PASS", commit="abcdef12", detail="gates 40/40; belt ok"))
     out = rt.render(R)
     for l in gates.REVIEW_CORE_LINES: assert l in out, (l, out)
+    assert "changed and not added, to be read as well: 2 arcs: B7, B12" in out                    # P-806, 2026-12-26; a report without the list stops, and does not say "none"
 
 
 def test_the_waiver_file_exists_with_the_grammar_and_no_live_waiver():

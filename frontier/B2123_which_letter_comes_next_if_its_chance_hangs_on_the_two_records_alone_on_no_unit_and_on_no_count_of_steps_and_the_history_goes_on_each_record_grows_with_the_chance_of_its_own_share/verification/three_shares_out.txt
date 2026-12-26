@@ -1,0 +1,5 @@
+all closed rows of up to 60 letters and all lengths of a piece: 43129 cases, 18568 with three shares, 0 against the rule
+a control, a row that no history writes, a a b b b b b a b: the pieces of two letters have the shares [1, 2, 4] out of 9, and 1 + 2 is not 4
+the same first  4 steps: what the records are made of differs by 0.1017 at most; the same last  4: the share of the first in the length by 0.1133 at most
+the same first  8 steps: what the records are made of differs by 0.0350 at most; the same last  8: the share of the first in the length by 0.0216 at most
+the same first 12 steps: what the records are made of differs by 0.0013 at most; the same last 12: the share of the first in the length by 0.0010 at most

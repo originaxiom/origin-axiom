@@ -1358,6 +1358,11 @@ def test_the_sm_seats_relay_read_by_main_line_by_line():
     # written above them, which is no fault (the checker's G2 says so); the two counts are left out of the comparison
     import re as _re
     still = lambda s: _re.sub(r"at its line \d+, moved \d+", "at its line or moved", s)
+    # P-810, 2026-12-26: nine of the 563 quotations stand on the SM seat's own branch; a clone that does not have it cannot look there, and says so
+    here = subprocess.run(["git", "-C", str(V), "for-each-ref", "--format=%(refname)", "refs/remotes"], capture_output=True, text=True).stdout.split()
+    if not any(r.endswith("/standard-model-derivation-0qt6ao") for r in here):
+        gone = _re.search(r"not in its file: \[(.*)\]", live); assert gone and all(x.strip().startswith("'sm:") for x in gone.group(1).split(",")), live[-600:]
+        import pytest; pytest.skip("the SM seat's branch is not in this clone: %d quotations of 563 cannot be looked up" % (gone.group(1).count(",") + 1))
     assert still(live) == still((V / "checks" / "sm_relay_grounds_run.txt").read_text()) and live.strip().endswith("ALL HOLD: True")
     assert "G1: 5361 statements in the register, 5361 entries" in live and "not in its file: none" in live
     R = V / "records"

@@ -222,3 +222,15 @@ def test_both_fresh_clones_carry_the_published_branches():
     spec = "+refs/remotes/origin/*:refs/remotes/origin/*"
     assert spec in inspect.getsource(rt.fresh_clone)
     assert spec in inspect.getsource(rt.fresh_clone_suite)
+
+
+def test_the_window_names_the_changed_arcs_and_a_failing_git_stops_the_run():
+    """P-806: an arc changed and not added was in no list; a git call that failed read like a clean window; the anchor was the last one named anywhere"""
+    import pytest
+    s = "A\tfrontier/B9001_x/arc_verdict.json\nA\tfrontier/B9001_x/FINDINGS.md\nM\tfrontier/B7_y/FINDINGS.md\nA\tfrontier/B12_z/verification/new.py\nD\tfrontier/B3_w/a.py\nM\tdocs/LAW_MAP.md"
+    assert rt.window_arcs(s) == (["B9001"], ["B3", "B7", "B12"])
+    with pytest.raises(RuntimeError): rt.git("diff", "--name-only", "0" * 40, "HEAD")
+    page = "## Review 7 (2026-01-01)\n\nx\n\nanchor-commit: `aaaaaaa1`\n\n## Notes\n\nthe line anchor-commit: `bbbbbbb2` in a sentence\n"
+    assert rt.last_anchor(page) in ("aaaaaaa1", None) and rt.last_anchor(page) != "bbbbbbb2"
+    assert {"*.tex", "*.html", "frontier/*/arc_verdict.json"} <= set(rt.OUTSIDE)
+    assert rt.last_anchor()

@@ -1,0 +1,28 @@
+354 entries in 42 lists: 218 in 19 manifests, 136 in 23 seals
+manifest a page     84 entries:  39 changed,  45 no such file now; the recorded content is in the history for 34
+manifest a program  57 entries:  38 changed,  19 no such file now; the recorded content is in the history for 12
+manifest data       77 entries:   2 changed,  75 no such file now; the recorded content is in the history for 20
+seal     a page    116 entries:  54 changed,  62 no such file now; the recorded content is in the history for 25
+seal     a program  13 entries:  10 changed,   3 no such file now; the recorded content is in the history for 8
+seal     data        7 entries:   1 changed,   6 no such file now; the recorded content is in the history for 3
+the programs and data that a seal names:
+  B1786  census.jsonl                                   absent    not in the history
+  B1798  b1753_all266/census_ext.jsonl                  absent    not in the history
+  B1798  b1753_all266/census_ext_tail.jsonl             absent    not in the history
+  B600   outputs/level4_blocks.npz                      absent    in the history
+  B600   outputs/level4_readouts.json                   absent    in the history
+  B600   proposed_locks/test_cc2_level_ladder.py        absent    in the history
+  B600   scripts/engine.py                              absent    in the history
+  B651   f2_psl/f2_run.log                              absent    not in the history
+  B651   f3_twisted/f3_twisted.py                       mismatch  not in the history
+  B651   d5_triality/d5_triality.py                     mismatch  not in the history
+  B651   p1_milgram/p1_milgram.py                       mismatch  not in the history
+  B656   g1_sign.py                                     absent    not in the history
+  B666   cell9_L_arith.py                               mismatch  in the history
+  B666   cell9_taskA_exact_tau.py                       mismatch  in the history
+  B666   cell9_taskA_verify2.py                         mismatch  in the history
+  B666   cell9_taskB_branches.py                        mismatch  in the history
+  B666   cell9_taskB_branches_v2.py                     mismatch  in the history
+  B666   cell9_taskB_discrete_id.py                     mismatch  in the history
+  B734   b734_independent_verify.py                     mismatch  not in the history
+  B756   RAW_WORKFLOW_OUTPUT.json                       mismatch  in the history

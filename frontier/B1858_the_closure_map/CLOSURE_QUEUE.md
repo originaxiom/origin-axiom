@@ -219,7 +219,7 @@
 | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
 | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
 
-## The register's open debts, by class (26)
+## The register's open debts, by class (22)
 
 | class | debts | the first by load |
 |---|---|---|
@@ -229,6 +229,6 @@
 | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
 | added at S306o (the advisor seat's audit, 2026-11-10) | 1 | P-757: the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical amon |
 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | 2 | P-772: what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a wai |
-| added on 2026-11-11 (S306p) | 5 | P-777: 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by fami |
-| added on 2026-11-12 (S306p) | 5 | P-811: the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arc |
+| added on 2026-11-11 (S306p) | 2 | P-804: what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps th |
+| added on 2026-11-12 (S306p) | 4 | P-812: eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two ses |
 | added on 2026-11-24 (S306p, Review 86) | 1 | P-881: the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session f |

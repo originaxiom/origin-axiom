@@ -346,20 +346,35 @@ def sample_draw(arcs, seed, n):
 
 # ------------------------------------------------------------------ wrappers
 def git(*a, cwd=None):
-    return subprocess.run(["git", *a], capture_output=True, text=True, cwd=cwd or ROOT).stdout
+    """[P-806, 2026-12-26: a git call that failed gave nothing, and nothing reads like a clean window; it stops the run now]"""
+    r = subprocess.run(["git", *a], capture_output=True, text=True, cwd=cwd or ROOT)
+    if r.returncode != 0: raise RuntimeError("git %s: %s" % (" ".join(a)[:120], r.stderr.strip()[:300]))
+    return r.stdout
 
-def last_anchor():
-    t = (ROOT / "docs/progress/REVIEWS.md").read_text()
-    m = re.findall(r"anchor-commit: `([0-9a-f]{7,40})`", t)
-    return m[-1] if m else None
+def last_anchor(text=None):
+    """the anchor of the last review that was entered, as the gates read it, and not the last one named anywhere on the page (P-806)"""
+    sys.path.insert(0, str(ROOT / "scripts/gates")); import gates as G
+    found = G.review_anchors((ROOT / "docs/progress/REVIEWS.md").read_text() if text is None else text)
+    return found[-1][0] if found else None
+
+def window_arcs(name_status):
+    """(the arcs added, the arcs that were there and have changed), from `git diff --name-status --no-renames`: an arc is added with its verdict file; one with any other
+    change is in no list of new arcs, and nobody was told to read it (P-806, item 3)"""
+    added, touched = set(), set()
+    for line in name_status.splitlines():
+        state, _, path = line.partition("\t"); m = re.match(r"frontier/(B\d{1,4})_[^/]*/(.+)$", path)
+        if m: touched.add(m.group(1)); added |= {m.group(1)} if state == "A" and m.group(2) == "arc_verdict.json" else set()
+    key = lambda b: int(b[1:]); return sorted(added, key=key), sorted(touched - added, key=key)
+
+OUTSIDE = ("*.md", "*.tex", "*.html", "*.txt", "*.svg", "frontier/*/arc_verdict.json")           # where a sentence of outside verification could stand (P-806: *.md alone was read)
 
 def gather(anchor):
     R = {}
     log = [l for l in git("log", "--format=%h%x09%ad%x09%s", "--date=short", anchor + "..HEAD").splitlines() if l]
     added = [p for p in git("diff", "--name-only", "--diff-filter=A", anchor, "HEAD").splitlines() if p]
-    arcs = sorted(set(m.group(1) for p in added for m in [re.match(r"frontier/(B\d{1,4})_[^/]*/arc_verdict\.json$", p)] if m), key=lambda b: int(b[1:]))
+    arcs, changed = window_arcs(git("diff", "--name-status", "--no-renames", anchor, "HEAD"))
     R["window"] = dict(anchor=anchor, head=git("rev-parse", "--short", "HEAD").strip(), commits=len(log), first_parent=len(git("log", "--first-parent", "--format=%h", anchor + "..HEAD").split()),
-                       arcs=arcs, arcs_n=len(arcs), sealed_commits=[l.split("\t")[0] for l in log if "sealed" in l.lower()])
+                       arcs=arcs, arcs_n=len(arcs), changed=changed, sealed_commits=[l.split("\t")[0] for l in log if "sealed" in l.lower()])
     allr = [r for r in git("remote").split() if r]; remotes = [r for r in MIRRORS if r in allr]
     R["remotes"] = dict(mirrors=remotes, missing_mirrors=[r for r in MIRRORS if r not in allr], ignored=[r for r in allr if r not in MIRRORS])
     unmerged = {r: [b.strip()[len(r) + 1:] for b in git("branch", "-r", "--no-merged", "HEAD").splitlines() if b.strip().startswith(r + "/") and "->" not in b] for r in remotes}
@@ -392,7 +407,7 @@ def gather(anchor):
     R["seals"] = seals
     addl = []
     cur = None
-    for line in git("diff", anchor, "HEAD", "--", "*.md").splitlines():
+    for line in git("diff", anchor, "HEAD", "--", *OUTSIDE).splitlines():
         if line.startswith("+++ b/"): cur = line[6:]
         elif line.startswith("+") and not line.startswith("+++") and cur and not cur.startswith("docs/progress/REVIEWS.md"): addl.append((cur, line[1:]))
     hits = provenance_hits(addl)
@@ -416,7 +431,7 @@ def gather(anchor):
         R["gates"] = gate_controls(sorted(G.GATES), tests, json.loads(regp.read_text()) if regp.exists() else None)
     except Exception as ex:
         R["gates"] = dict(error=str(ex)[:200])
-    R["sample"] = sample_draw(arcs, anchor, max(5, len(arcs) // 6))
+    R["sample"] = sample_draw(arcs + changed, anchor, max(5, len(arcs) // 6))
     R["relays"] = relay_split((ROOT / "docs/RELAY_LEDGER.md").read_text()) if (ROOT / "docs/RELAY_LEDGER.md").exists() else {}
     R["fresh_clone"] = fresh_clone(ROOT) if "--fresh-clone" in sys.argv else dict(status="NOT RUN", commit=R["window"]["head"], detail="pass --fresh-clone")
     # R55-2 (B1464): CHAIN_COVERAGE's criterion says the review adjudicates the reporter's ranked list; the reporter is run here
@@ -432,6 +447,7 @@ def gather(anchor):
 def render(R):
     w = R["window"]; L = []
     L.append("window %s..%s: %d commits (%d on the first-parent line), %d arcs with a verdict (%s … %s)" % (w["anchor"], w["head"], w["commits"], w["first_parent"], w["arcs_n"], w["arcs"][0] if w["arcs"] else "-", w["arcs"][-1] if w["arcs"] else "-"))
+    L.append("changed and not added, to be read as well: %d arcs: %s" % (len(w["changed"]), ", ".join(w["changed"]) or "none"))
     rm = R["remotes"]; L.append("remotes: mirrors %s; missing mirrors %s; other remotes not read: %s" % (rm["mirrors"], rm["missing_mirrors"] or "none", rm["ignored"] or "none"))
     lp = R["loop"]; L.append("loop: Review %s block -- open %s; carried %d (oldest: %s); open items left in superseded blocks: %s" % (lp["review"], lp["open"] or "none", len(lp["carried"]), lp["carried"][:4], lp["superseded_open"] or "none"))
     b = R["branches"]; L.append("branches: %d unmerged leaves; unregistered: %s; on one remote only: %s; remotes out of step: %s" % (len(b["rows"]), b["unregistered"] or "none", b["on_one_remote_only"] or "none", b["out_of_step"] or "none"))

@@ -187,3 +187,18 @@ python3 -B frontier/B1880_the_third_and_fourth_re_audits_answered/verification/r
 python3 -m pytest -q tests/test_artifact_hashes.py tests/test_arrival_phrases.py tests/test_attribution_history.py
 python3 -m pytest -q frontier/B1880_the_third_and_fourth_re_audits_answered/verification/
 ```
+
+## Dated note, 2026-12-26: what the 354 entries record (P-777)
+
+*By the builder* (`verification/what_the_lists_record.py`, its run beside it). The table above says what the history knows of each entry; what the lists *are* had not been said.
+
+| what the list is | lists | entries that do not verify | what they are |
+|---|---|---|---|
+| **a manifest of files as they came** (`ORIGINALS_MANIFEST`, `SHA256_RECEIVED`, `SHA256_AS_RECEIVED`, `LARGE_OUTPUTS`) | 19 | **218** | they never described a tracked file. The heads of the nine lists of July say so: *as received, before the disclosed privacy patches;* what was banked had names and paths of a private machine taken out. The others name files that were read and not copied |
+| **a seal** | 23 | **136** | 116 of them are pages, almost all of the seat packets of July (B646 to B677), and changed by the same patches or not brought over; 7 are data; **13 are programs** |
+
+**The programs that a seal names, one by one.** *In the history as sealed:* the six of B666 changed on the day they came, a private path for one that is found (`5dd1acbfd`; the lines read, nothing else); the two of B600 stand in other folders of their packet and are the sealed ones to the byte. *Not in the history as sealed:* three of B651 carry a placeholder where a private path stood; B734's list says itself that the committed copies had such paths scrubbed; B656's `g1_sign.py` lies one folder deeper, with a placeholder where a path stood. **So for eight of the thirteen the sealed program can be read here, and what changed since is a path; for five it is a seat's word that nothing else did.** All five are of July, and no page of the present line cites one of them.
+
+*Data:* the two of B600 as sealed, in the packet; B756's raw output changed twice on 2026-07-23, a private path and a name taken out; the three census files and one log were never tracked.
+
+Nothing here is a change of a verdict. The entries stay frozen in the state they were found in.

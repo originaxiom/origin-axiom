@@ -220,3 +220,12 @@ def test_the_two_scripts_say_what_they_write_and_the_kept_run_says_which_run_it_
     assert run[-2] == "   written: scripts/gates/hash_lists_frozen.json"
     assert run[-1].startswith("[NOTE 2026-11-12 (Review 80;") and "the line above is the line of a run made with --write" in run[-1]
     assert sum(1 for l in run if l.startswith("[NOTE")) == 1
+
+
+def test_what_the_old_lists_record():
+    """P-777: the 354 entries under other names, by what their lists are"""
+    import importlib.util, pathlib
+    here = pathlib.Path(__file__).resolve().parent; spec = importlib.util.spec_from_file_location("b1880_lists_record", here / "what_the_lists_record.py"); w = importlib.util.module_from_spec(spec); spec.loader.exec_module(w)
+    rows, had, T = w.table(); n = lambda what: sum(c["entries"] for (a, _), c in T.items() if a == what)
+    assert (n("manifest"), n("seal")) == (218, 136) and T["seal", "a program"]["entries"] == 13 and T["seal", "a page"]["entries"] == 116
+    assert T["seal", "a program"]["in the history"] == 8

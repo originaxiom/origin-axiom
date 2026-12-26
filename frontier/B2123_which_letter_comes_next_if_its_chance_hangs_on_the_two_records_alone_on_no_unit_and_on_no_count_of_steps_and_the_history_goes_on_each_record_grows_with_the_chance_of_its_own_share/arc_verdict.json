@@ -1,0 +1,43 @@
+{
+ "id": "B2123",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B1813",
+  "B2107"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3's question before the wall, which letter comes next (row 2448, P-973)",
+  "sm3's plainer reading of the three (row 2443), for the count of families in section 3"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "two records and the two moves, seen from inside a history: no list of histories, no count of steps",
+  "object": "the chance of the next letter",
+  "reach": "class",
+  "hypotheses": "that there is a chance; that it is the ratio of a weight after and before, the weight a continuous positive function of the two records; that no unit enters; for the uniqueness, that it is not sure that the history ends by doing the same for ever; the spread of closed histories over remainders is known mathematics, counted here up to a trace of 4,500"
+ },
+ "claim_one_line": "WHICH LETTER COMES NEXT: IF THE CHANCE HANGS ON THE TWO RECORDS ALONE, ON NO UNIT AND ON NO COUNT OF STEPS, AND THE HISTORY GOES ON, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): a weight on pairs of records that changes little where they do, whose ratios are the chances and which knows no unit, changes with the unit like the power -2s; there is none for s below one, for s above one it is sure that the history in the end does the same thing for ever, and for s = 1 there is just one, one over the product of the two records, under which the history never stops changing; so the chance of a stretch of history is the product of the records before over that after, a closed history is gone round once more with the chance e to the minus its size, each time, and what has gone on for k steps goes on for k more with a chance of about a half; of the line of counting rules of B1813 it is the only one that needs nobody who counts the steps; counted by size one closed odd history in six keeps all three signs on the records, one in two keeps one and one in three none; the mathematics is known (Gauss, Lewis), the use is new here, and nobody has attacked it yet.",
+ "weave_or_thread": "weave (all histories, seen from inside any one of them)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that each record grows with the chance of its share",
+   "scope": "a weight that is a continuous function of the two records and knows no unit, on a history that goes on",
+   "by": "theorem 1"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that there is a chance and that it is the ratio of such a weight",
+   "scope": "the whole page",
+   "by": "what is put in"
+  }
+ ]
+}

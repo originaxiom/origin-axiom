@@ -5053,30 +5053,6 @@
   "weave_or_thread": "n/a"
  },
  {
-  "id": "P:777",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c).",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-777 — "
-   ]
-  ],
-  "rows": [
-   "P-777"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 16,
-  "debt_class": "added on 2026-11-11 (S306p)",
-  "rows_live": {
-   "P-777": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
   "id": "P:804",
   "layer": "15 debts",
   "kind": "debt",
@@ -5093,34 +5069,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 16,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-804": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:806",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-806 — "
-   ]
-  ],
-  "rows": [
-   "P-806"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 18,
-  "debt_class": "added on 2026-11-11 (S306p)",
-  "rows_live": {
-   "P-806": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5141,58 +5093,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 17,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-808": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:810",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-810 — "
-   ]
-  ],
-  "rows": [
-   "P-810"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 20,
-  "debt_class": "added on 2026-11-11 (S306p)",
-  "rows_live": {
-   "P-810": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:811",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-811 — "
-   ]
-  ],
-  "rows": [
-   "P-811"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 21,
-  "debt_class": "added on 2026-11-12 (S306p)",
-  "rows_live": {
-   "P-811": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5213,7 +5117,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 22,
+  "rank": 18,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5237,7 +5141,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 23,
+  "rank": 19,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5261,7 +5165,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 24,
+  "rank": 20,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
@@ -5285,7 +5189,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 25,
+  "rank": 21,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-821": "QUEUED"
@@ -5381,7 +5285,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 26,
+  "rank": 22,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

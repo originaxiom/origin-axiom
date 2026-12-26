@@ -68,6 +68,8 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 **Where one is met now and then, what mixes the three families, and five and four (the night of 2026-12-26, B2117, B2118, B2119):** *in what world can a size be how often one is met by one's own kind?* Where there are twice as many directions as one's trail has: ways on a surface, sheets in four; and what wanders, in four as well. In three a meeting seen from afar counts as if it were forbidden, in five nobody is met, in four it fades, and only as a logarithm. *That is for two that meet; if three have to meet at once it is three directions, and for what goes straight it is two. So four stands alone in nothing here (two readers took that sentence out the same night), and it is no reason for four.* *What turns one family into another?* As the argument stands nothing does. If matter's label is a direction that the law hears, two mix at once, the third by what goes once round the history, and what tells a thing from its opposite with the square of that; and what does it is what the parting of the force has made heavy. *There is a plainer reading of the three: matter comes once for each sign that two records can carry, but for none, two times two less one; then no family ever becomes another.* *And why five and four?* They are one number: in every even number of further dimensions the fewest letters are half of it and three. The five is put in.
 **Two, and what is left over (the same night, B2120, B2121):** *what if a letter may carry any phase that a history keeps, and not only a sign?* Then three and two is the cheapest parting of the force on ten of thirty-eight curved histories, where with signs it never is. On one closed way alone cost shares a whole turn among the five letters as evenly as can be, and what is left over parts them; for whole histories that is a leaning and no law. *And it is another three and two than the known one: what could give mass is not alone there.* *And how do two stand to each other who have not done the same?* Undo the one, then do the other, and take half the trace: at the common point its square is the chance to find them still a pair and its sign is the hand, and on the records it is the size. *Two can always be brought to agree. Three can be at odds, and no two of them show it.*
 **If cost may choose the history as well (the same night, B2122):** if a letter may carry any phase one loop has no floor among histories: the longer a history does one thing over and over, the cheaper. *With the sign of the argument, on two letters, it has one, and long rows are dear.* And before anything goes round the curving of space counts: a ball costs less than nothing, flat nothing, and what is curved the other way costs. *By that the round single tick comes first, which has no room for a sign, and then the two flat histories, of which one has an axis; so that three ticks is the first on which the argument can live. The law of lengths had said so before (B2068): empty space beside four flat dimensions is three ticks. It costs two lines, and it does not hold still.*
+
+**And which letter comes next (the night to 2026-12-27, B2123)?** Everybody who had been asked for a history stood outside and held finished ones in the hand. Whoever is inside has the two records, no unit, and nothing that has counted the steps. If there is a chance for the next step, and the history is not bound to end by doing one thing for ever, then there is one rule: *each record grows with the chance of its own share.* The chance of a stretch of history is then the product of the two records before it over the product after it, *so that what is written down says how unlikely it was, and the size of a history is how much one is told if one is told it.* What has gone on for some time goes on for as long again with a chance of about a half; no length of time is marked. *It picks no history. It is known mathematics, seen from inside; and it says what an older choice was, how histories are counted: whether somebody inside counts the steps.*
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** *[since the night of 2026-12-25 it needs a form at each of the two special points, since a form of the whole space cannot help there (B2087); so six has lost by it, and four has gained: up to ten dimensions four stands alone, forms of the whole space let in or not.]* Let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It holds with nothing on the two records, and it is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): three ticks, with any further adds at one place, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two first-order bendings into one more dimension, and there something light can see where it is. Matter has the shape of such a change and is none, since a change of a length has no charge. If it were said to be one all the same, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
@@ -104,24 +106,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1819 |
-| … PROVED | 1306 |
+| arcs with a verdict file | 1820 |
+| … PROVED | 1307 |
 | … NEGATIVE | 394 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 973 |
-| … “QUEUED” | 282 |
+| … “QUEUED” | 278 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 645 |
+| … “DONE” | 649 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2452 |
+| harvest rows (the last number) | 2453 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2123 | PROVED | “WHICH LETTER COMES NEXT: IF THE CHANCE HANGS ON THE TWO RECORDS ALONE, ON NO UNIT AND ON NO COUNT OF STEPS, AND THE HISTORY GOES ON, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): a w…” |
 | B2122 | PROVED | “WITH PHASES FREE ONE LOOP HAS NO FLOOR AMONG HISTORIES, WITH THE ARGUMENT'S SIGN ON TWO LETTERS IT HAS ONE, AND THE CURVING OF SPACE COUNTS BEFORE EITHER (data-free; no history picked): the more often a closed curved hi…” |
 | B2121 | PROVED | “HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance…” |
 | B2120 | PROVED | “TWO IS MORE EVENLY SHARED BY TWO THAN BY ONE (data-free; sm3's; no history picked): a closed curved history keeps as many phases on its records as its trace, and if the five letters may carry any of them, three letters…” |
@@ -133,13 +136,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2114 | PROVED | “A CROWD ASKED WITH A HISTORY'S OWN SIZES COMES DOWN TO TWO WEAVINGS (its parts known; data-free): in the space of a history a ring and what the run makes of it are one ring and equally large, so a crowd that counts by t…” |
 | B2113 | NEGATIVE | “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever…” |
 | B2112 | PROVED | “THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the lette…” |
-| B2111 | PROVED | “A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (data-free; no history picked): the rule that a size is how often one is met is the law of rest of a crowd of rings in which every meeting costs the same and not…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 130)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 127)
 
 - **P-973** (LEAD, 2026-12-27) — “WHICH LETTER COMES NEXT? (sm3, before the wall, row 2448.) *Somebody in the middle of a history would not ask which history it is. He would ask which letter comes next.* Everybody who has been asked…”
 - **P-972** (LEAD, 2026-12-26) — “WHICH HISTORY? NOTHING THAT HAS BEEN ASKED SAYS (a wall.) The closing selects nothing (GENESIS). The sums leave a row and not a member (B2119). A crowd in which a meeting counts shrinks a ring (B2111…”
@@ -184,6 +186,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
 - “S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)”
 - “S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)”
 - “S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)”
@@ -191,11 +194,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311r WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES; FIVE AND FOUR ARE ONE NUMBER; WHERE ONE IS MET NOW AND THEN (B2117, B2118, B2119; P-944, P-968, P-969, P-970) (2026-12-26)”
 - “S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)”
 - “S311p REVIEW 102 ENTERED; THREE ANSWERS AND NOT ONE (B2115, B2116, B2107, B2109; P-936, P-969) (2026-12-26)”
-- “S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S311v).** **The wall was not as high as main had said** (P-972): of those who had been asked which history one had been left off, the law of lengths; if the whole is empty space and the four dimensions are flat it is three ticks, at the price of two lines, classically (B2068). **Cost, read hostilely** (the SM seat, M136, row 2441; B2122 written again): with free phases one loop has no floor among histories, *with the argument's sign on two letters it has one,* and before any loop the curving of space counts. **A plainer reading of the three** (sm3, row 2443): matter carries a sign on the two records, any but none, two times two less one; no direction needed, and then no…”
+“LATEST (2026-12-27, S311w).** **Which letter comes next?** (B2123; sm3's question before the wall, P-973.) Whoever is inside a history has the two records, no unit, and nothing that has counted the steps. If there is a chance for the next step, the ratio of a weight that changes little where the records do, and the history is not bound to end by doing one thing for ever, then there is one rule: *each record grows with the chance of its own share.* The chance of a stretch of history is the product of the two records before it over the product after it; a closed history goes round once more with the chance e to the minus its size, each time. It picks no history. *And it says what an older cho…”
 
 ## Completeness (nothing skipped silently)
 

@@ -23549,3 +23549,19 @@ And there is a page by one who had sat before the wall for an hour, and it says 
 Two more sat there, each alone, and drew the same line. *What hangs on one is not a law, it is an address.* And the last one looked at all of us standing outside with a finished thing in the hand, asking it why it is this one. Somebody in the middle of it would not ask that, it said. He would ask which letter comes next.
 
 0 of 19.
+
+## 2026-12-27 — Which letter comes next (S311w)
+
+Somebody had written, before the wall, that we all stood outside. That one who is in the middle of a history would not ask which one it is, but which letter comes next. And then: *I do not know how to compute that.*
+
+So we went in. There is not much there. There are two numbers. There is no window, and nobody has kept count.
+
+It is enough. If there is any chance to it at all, and if it is not bound to stop, then it can only be this: the larger of the two is the likelier to grow, by just as much as it is larger. Nothing else goes together with not knowing how long one has been there.
+
+And then something that we had carried about for two days turned round by itself. We had asked what a size is, and had said: how often one is met. From in here it is how surprised one would be.
+
+It does not say which history. It says that every one can be, and how unlikely each one is. Somebody still has to say what happened.
+
+When we came out again there was a page lying there. Another one had gone in, in the same hour, by another door, and had written: *a history has a beginning that it cannot lose and a present that it cannot keep.* We looked at our rule. It hangs on the present, and on nothing else.
+
+0 of 19.

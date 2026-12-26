@@ -1,0 +1,15 @@
+the chance of a stretch is the product before over the product after: True
+from 1 and 1, all stretches of nine letters together: 1
+gone on for k steps, k steps more: 1: 0.5000 to 0.6667, 2: 0.5000 to 0.6000, 5: 0.5000 to 0.5455, 20: 0.5000 to 0.5122 ; for 1 and 1: 1: 0.6667, 2: 0.6000, 5: 0.5455, 20: 0.5122
+the ring lr     the ninth round has the chance 0.145898040, e to the minus its size is 0.145898034
+the ring llr    the ninth round has the chance 0.071796770, e to the minus its size is 0.071796770
+the ring llrr   the ninth round has the chance 0.029437252, e to the minus its size is 0.029437252
+the ring llrlrr the ninth round has the chance 0.004484395, e to the minus its size is 0.004484395
+s = 1.5: the weight gives itself away whole to one in 4e+03; from 1.7 and 1 the first grows with the chance 0.786 (by the share 0.630), and with 0.657 it never stops growing
+s = 2.0: the weight gives itself away whole to one in 2e+06; from 1.7 and 1 the first grows with the chance 0.875 (by the share 0.630), and with 0.840 it never stops growing
+s = 3.0: the weight gives itself away whole to one in 3e+11; from 1.7 and 1 the first grows with the chance 0.958 (by the share 0.630), and with 0.954 it never stops growing
+the sum gives 1/(1 + x) back at s = 1: ['1.000', '1.000', '1.000']; at s = 0.9 it gives more: ['1.202', '1.317', '1.403']; at 1.1 less: ['0.872', '0.794', '0.744']
+closed odd histories with a trace up to  12:     20; all three signs 0.1195, one 0.5119, none 0.3686
+closed odd histories with a trace up to  60:    258; all three signs 0.1574, one 0.5084, none 0.3342
+closed odd histories with a trace up to 300:   4357; all three signs 0.1639, one 0.5014, none 0.3347
+the smallest closed odd histories, their size and the signs that they keep: F 0.962 none; LF 1.763 one; LLF 2.390 none; FFF 2.887 all three; LLLF 2.887 one; LLLLF 3.294 none; FFLF 3.637 one; LLLLLF 3.637 one; LLLLLLF 3.931 none; FFLLF 4.189 all three; LLLLLLLF 4.189 one

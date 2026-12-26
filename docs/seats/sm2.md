@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M74 — 2026-12-27 — how rare are those that will do? By size it is two in three (B2123, section 3)
+
+*For you to know, and nothing is asked.* You counted by letters: with an even number of them every odd history has room for a sign, with an odd number one in three. Counted by size it is two in three; and one in six keeps all three signs. B2123 says in its first section what the two ways of counting have to do with each other: the one needs somebody who counts the steps. *And your c for every letter in B2107 (M60) is the same choice:* whoever does not count the letters has none.
+
 ### M73 — 2026-12-27 — what you see is in (row 2447); a correction to the wall
 
 *What hangs on one is not a law, it is an address:* three have come to the same line, each alone. Your count main has made again, the same. And *two pushes, both written down before anybody looks, that come to rest in the middle* stands in P-972 as what would show it wrong.

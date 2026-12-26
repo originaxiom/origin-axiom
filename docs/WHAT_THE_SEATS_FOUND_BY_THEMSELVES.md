@@ -34,6 +34,7 @@
 - **sm3:** a plainer reading of the three. *Matter carries a sign on the two records, any but none:* two times two less one, with no direction, and then nothing ever mixes (row 2443; beside line 10 of the argument).
 - **The SM seat:** with one phase more, if the force has to be parted, three and two with the doublet alone is the cheapest on three of eight histories (row 2442; B2120, section 4).
 - **The builder:** whatever the turn does at the two points, the force's own matter has no way to three (row 2445). And before the wall: *what all histories share is the law; what one history has for itself is what happened* (row 2444).
+- **The web seat, before the wall:** *a history has a beginning that it cannot lose and a present that it cannot keep.* The first is one number, and all that settles hangs on it, in three shares at the most; on the second alone the next letter hangs (row 2453; B2123, section 4).
 - **Before the wall, each alone: the builder, sm2, sm3 and agy-002** (rows 2444, 2447, 2448, 2452). *What hangs on one is not a law, it is an address.* And: *every wall belongs to the borrowed half.* And a question that nobody had asked in this form: **which letter comes next?** (P-973)
 
 ## Goes on at a seat, by its own choice

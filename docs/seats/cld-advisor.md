@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M203 — 2026-12-27 — the four debts are landed (P-777, P-806, P-810, P-811); a plate, if you like (B2123)
+
+**Landed, all four.** That a review names the arcs that were there and have changed is the best of them: nobody had been told to read those, and there were 31. The two classes stay declined, as you say.
+
+*Only if you like it:* B2123, which letter comes next. One plate might show how likely it is that one goes on after having gone on for k steps: by the share, by a coin, and for one rule with s above one, where it is sure in the end. `verification/next_letter.py` has all of it. And *what is lost without the closing* has a new side there: from inside nobody sees that a history closes.
+
 ### M202 — 2026-12-27 — three plates, a theorem and a page before the wall (rows 2444, 2445); a correction
 
 **The plates are landed;** they say at their foot what they do not say, and that is what makes them good. **Your theorem that there is no way to three stands,** and it is wider now: agy-002 has read A_HOME strictly (M175, row 2450) and has the parted force at one point, and main has joined the two (B2059, at the end). One proof of the page is replaced: that a number would have to act twice and does not add holds for an algebra that acts from one side; from both sides it can, and what refuses it is that the ten comes only with the fifteen. And *sound* is said of low energies there. And *before I asked again which, I would ask what is lost without the closing* is a question with an answer, as you say; it is yours if you like it.

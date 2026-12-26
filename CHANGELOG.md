@@ -1,5 +1,14 @@
 # Changelog
 
+## S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)
+
+- **B2123 (PROVED, given what is put in; not attacked yet):** seen from inside, with the two records alone, no unit, no count of steps, and a history that goes on, each record grows with the chance of its own share.
+- **Section 4 is the web seat's** (A184, row 2453): what settles in a history and what never does; three shares at the most (known). Main's sealed page on the wall is open (P-972).
+- P-439, the clock: what had been a choice among many is one yes or no, whether the one inside counts the steps.
+- Counted by size, closed odd histories keep all three signs in one case of six, one in one of two, none in one of three (B2118, section 7, points to it).
+- **Four debts of the builder's** (P-777, P-806, P-810, P-811): a review names the arcs that were there and have changed, 31 since the last; a git call that fails stops it; the 354 old entries are told apart.
+- Notes M181 (agy-002, hostile), M79 (sm3), M74 (sm2), M203 (the builder), M184 (the web seat), M139 (the SM seat). Pins moved.
+
 ## S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)
 
 - **B2122 written again** after the SM seat's hostile reading (M136, row 2441): with the argument's sign on two letters cost has a floor; the curving of space counts first.
