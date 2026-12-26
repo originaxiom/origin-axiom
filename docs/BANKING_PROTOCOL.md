@@ -23,7 +23,8 @@ judgement rows are enforced by the independent verification in Part II.
 2. **`arc_verdict.json`** — `id`, `verdict`, `instrument`, `claim_one_line`, `depends_on`,
    `supersedes`/`superseded_by`, `authored_by`, **`creates_law` (bool; REQUIRED from B1103
    on — a `true` demands a `THEOREM_REGISTRY.md` row in the SAME PR; the
-   `theorem-registry` gate reads it, the schema lock enforces it — R48-F4)**.
+   `theorem-registry` gate reads it, the schema lock enforces it — R48-F4)**. **From B2089 on also `labels` and
+   `opens_frame`** (WORKING_RULES, 2026-10-29, items 1 and 4; the form is in `scripts/checks/claim_labels.py`).
 3. **The verdict must be the right *kind*.** An arc that establishes *another* arc's claim fails is
    an **auditor doing positive work** — `PROVED`, never `RETRACTED`. `RETRACTED` is reserved for an
    arc withdrawing **its own** headline (B818; caught two mislabels on 2026-08-08).

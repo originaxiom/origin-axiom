@@ -1,0 +1,57 @@
+{
+ "id": "B2093",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2087",
+  "B2088",
+  "B2089",
+  "B2091"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy's thought note (M68, row 2317): sections 2 and 3, by its producer and a second program that share nothing; made again by main"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2087's flat field with commuting values on the two records of a closed odd history, carried by some of the five letters",
+  "object": "how many letters can carry a phase, and what it leaves of the scalars",
+  "reach": "class",
+  "hypotheses": "all the letters that carry a phase carry the same one, and the phases multiply to one; scalars are functions on the history; for a phase of order three the trace of the history is divided by three"
+ },
+ "claim_one_line": "THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED; sections 2 and 3 agy's, made again; data-free): a phase of order three that some of the five letters carry, all the same, is carried by three of them and by no other number, so that five are parted into three and two in one way, where a sign leaves two ways; the records of a closed odd history can carry it just where three divides its trace; the phase of a thing is then its number of colours modulo three, so that of the scalars a constant is left only for what has no colour or eight, 34 of 112 on B2088's list and 45 of 129 on B2091's, and with the rest goes every scalar that could let matter decay, while the doublets stay; and the two scalars of the letters that can give mass, with a value each, make a law that done twice is three times the electric charge, so that they cannot both have one; why it should be threefold is not said.",
+ "weave_or_thread": "weave (every closed odd history whose trace three divides; no run picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "three of five letters",
+   "scope": "a phase of order three, the same for all that carry it, with the letters' integral kept",
+   "by": "theorem 1"
+  },
+  {
+   "label": "FORCED",
+   "for": "this object",
+   "of": "that the 5-bar and the 45 together make a law that done twice is three times the electric charge",
+   "scope": "their neutral parts, with the measure kept",
+   "by": "theorem 3; agy, M68"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "that no scalar with the colour of a quark is left",
+   "scope": "if scalars are functions on the history",
+   "by": "theorem 2; agy, M68"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that the second distinction is threefold",
+   "scope": "the whole page",
+   "by": "What stands against it, 1"
+  }
+ ],
+ "opens_frame": false
+}

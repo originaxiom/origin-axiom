@@ -20257,6 +20257,18 @@
    "status": "banked",
    "domain": "physics"
   },
+  "B2089": {
+   "slug": "how many numbers stay free depends on the language thousands as books write a theory nearly all of them the scalars own and two at the most in the historys own and just the fifty seven states that are known can have no mass",
+   "motifs": [
+    "coupling",
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 13,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B208": {
    "slug": "period congruence unification",
    "motifs": [
@@ -20278,6 +20290,50 @@
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2090": {
+   "slug": "the counts of a closed odd history are there for its words alone by one formula half the trace of the turn and of the turn gone round both records and to say them without a space costs a line more",
+   "motifs": [
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2091": {
+   "slug": "on a closed odd history the whole adds up and matter has a hand just if the turn takes all five letters to their opposites in four further dimensions and then what moves a place is matter and what moves a letter is force or scalar",
+   "motifs": [
+    "z3_generation"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 17,
+   "status": "banked",
+   "domain": "arithmetic"
+  },
+  "B2092": {
+   "slug": "if nothing is chosen as many things stand as the trace of a closed odd history one constant and one step for every other phase that its two records can carry and on three ticks one and three",
+   "motifs": [
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2093": {
+   "slug": "if the second distinction is threefold three of five letters carry it and no other number and it leaves no coloured scalar that could let matter decay and two scalars that give mass make a law that done twice is the electric charge",
+   "motifs": [
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "quantum"
   },
   "B209": {
    "slug": "ktheory classical quantum boundary",

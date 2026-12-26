@@ -33,7 +33,7 @@
 | | the line | without it |
 |---|---|---|
 | 8 | There are two records, and the tick, add then exchange, is an act. | no odd history |
-| 9 | A closed history is a space, over a surface. | no three directions; and what else is asked (P-932) |
+| 9 | A closed history is a space, over a surface. | no three directions, and no *where;* one family is there for the words alone (B2090) |
 | 10 | It closes after an odd number of exchanges, and the turn done twice is nothing. *(So it has no axis: one line, not two; agy-002.)* | no hand; with an axis one family or none |
 | 11 | It is one on which just three waves with a direction stand. **The single tick is not.** | on the tick four stand of the one hand and one of the other, and three of the four do not keep the measure |
 | 12 | Nothing runs along the turn. *(On the two records there may be a sign, and that is one way to say line 6.)* | two further dimensions as well |
@@ -42,6 +42,8 @@
 | 15 | A sort is there whole, or what is there is closed under every ordinary change. | two greatest sets, of 48 states and of 43 |
 
 **One line and one number that only the plain theory puts in:** there are copies, and there are three of them.
+
+**If line 14 is meant strictly, much of this hangs together** (B2091; main under seal, sm3 blind, M51). *That the measure stands on the history itself, and not only up to a sign,* asks that the turn take all five letters to their opposites, and leaves four further dimensions. Then lines 12 and 15 are not needed, nor the last words of line 13, and most of the page is one distinction, **odd and even: what moves a place is matter, what moves a letter is the force or a scalar.** Two things have to be said instead: that matter has a net hand, and that a wave and its opposite are one, or there are six families. So the list is no shorter. *And what parts three letters from two, lines 6 and 7, is a second distinction, and cannot be the first one again.* **If that one is threefold, a phase of order three on the two records, it can be carried by three letters and by no other number** (B2093): then line 7 says *threefold* and not *three and two,* and three and two follow. It asks for a history whose trace three divides.
 
 ## What follows
 
@@ -60,12 +62,12 @@
 
 **And line 5 speaks for the first of these rules.** If all that can be there is, so is every term that can. *The sentence that gives the three is the sentence that lets the numbers go.*
 
-**How many there are in all depends on the language in which one asks** (P-933; main under seal, agy-exp blind, M126, row 2311; a page of its own comes).
+**How many there are in all depends on the language in which one asks** (P-933; B2089; main under seal, agy-exp blind, M126, row 2311).
 
 - *As books write a theory,* with a number for every way in which two things can touch: 23 for the plain theory with its two scalars; for this list 1,693, or 2,546 if its neutral scalars are complex, nearly all of them the scalars' own. For the force and the matter alone it is 4.
 - *In the history's own language* the law is d, and has no number in it. Beside it stand laws with two at the most (three, if a law need not keep the degree): they are the ways in which five letters can act on one another, the Lie algebras of dimension five that keep a volume.
 
-*So the many numbers belong to the translation, and not to the history.* And nobody has a way from the one language to the other.
+*So the many numbers belong to the translation, and not to the history.* And nobody has a way from the one language to the other (P-937).
 
 **What is left to be seen.** If every term that can be there is, whatever can have a mass has one. Of the 184 states 57 can have none, the twelve forces that are left and the 45 of matter, *and those are the ones that are known.* The plain theory has the same 57. **The one doublet is not among them, and sixteen of the nineteen numbers come with it.** So what is not understood sits in one place.
 
@@ -80,9 +82,9 @@ By a strict count, made by somebody who gains nothing by it (agy-002). *To the e
 1. **Line 13 is the whole of it, and it has no reason.** *A place for three generations, and not a reason* (sm2, on B2085). There is a candidate, found by two of us, each alone: a change that leaves the law and not the state of the world costs nothing if it varies slowly, so it is a light wave with just that change's charge. sm2 has three things against it: such waves couple only by their differences, and then nothing gives them mass; with gravity a field of spin 3/2 takes them up; and the changes are symmetries of the law without lengths, where they do nothing, and not of the one that has the waves.
 2. **The ground itself, the single tick, does not give three families** (line 11).
 3. Of 184 states 59 are known. That the others are heavy fits with line 5; why the one doublet is not, nobody can say, here or in the plain theory.
-4. Which changes are scalars can be read in more ways than one, and the lists are not the same; and the list hangs on how the turn treats the letters, which no line says (sm3; asked, P-934).
-5. In a law without lengths the three do nothing (P-930).
-6. Line 4 is made so that five comes out, and line 7 so that the Standard Model's forces do.
+4. Which changes are scalars can be read in more ways than one, and the lists are not the same; and the list hangs on how the turn treats the letters: if it takes them all over, the scalars are one 24, one 40-bar, one 5-bar, one 45 and one 15-bar (sm3; B2091).
+5. In a law without lengths the three do nothing (P-930). And line 5 is a premise, which main took from a question of the author's, and no rule.
+6. Line 4 is made so that five comes out, and line 7 so that the Standard Model's forces do. **Where three and two come from nobody knows** (P-936); if the second distinction is threefold it can be no other pair (B2093).
 7. It is longer than the plain theory.
 8. One always knew what one wanted to find.
 
@@ -98,7 +100,7 @@ By a strict count, made by somebody who gains nothing by it (agy-002). *To the e
 
 ## What is borrowed
 
-Lines 1 and 9: that a history is a space, and that what is there are fields on it, with a spin. They are the way one is used to speak. Whether the counts need them is asked (P-932).
+Lines 1 and 9: that a history is a space, and that what is there are fields on it, with a spin. They are the way one is used to speak. *One family of one hand, and that no sign on the records changes it, are there without it, for the words of a history alone* (B2090; main under seal, the closed line blind). The three is not: a direction is what a space brings. To do without a space costs a line more, and no count was found where speaking of one led wrong.
 
 ## In one sentence (sm2)
 

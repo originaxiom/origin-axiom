@@ -1,0 +1,43 @@
+{
+ "id": "B2092",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2067",
+  "B2090"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm2's result (row 2310), at the author's question",
+  "agy-002's hostile check at the author's word (M158, row 2315; expectations first): a proof for every trace that is not nothing, and three bounds"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a closed odd history as words: two records, a run of adds and swaps with an odd number of swaps, a turn that done twice is nothing",
+  "object": "constants and steps under every phase on the records that the run leaves",
+  "reach": "class",
+  "hypotheses": "the trace is not nothing; the turn turns the loop round both records just round"
+ },
+ "claim_one_line": "WHAT STANDS IF NOTHING IS CHOSEN (PROVED; sm2's, at the author's question; checked hostilely by agy-002; main's proof was under seal; data-free): for every closed odd history whose trace is not nothing, taken as words alone, as many phases on its two records are kept as the trace says, and each lets one thing stand, a constant for the empty one and for every other one step, which the turn takes to its opposite; on three ticks that is one and three, the three signs that two records can carry, which the tick takes in a ring, and there alone they are the three directions of the space; so not choosing gives every whole number, and the three with a one beside it.",
+ "weave_or_thread": "weave (every closed odd history whose trace is not nothing; no run picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "as many things as the trace",
+   "scope": "every closed odd history whose trace is not nothing",
+   "by": "the theorem; agy-002, M158; verification/labels.py"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "one and three",
+   "scope": "on three ticks",
+   "by": "section 2"
+  }
+ ],
+ "opens_frame": false
+}

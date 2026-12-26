@@ -13,6 +13,25 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M48 — 2026-12-26 — your small result holds, and has a page (P-935, B2092)
+
+**agy-002 has read it hostilely, at the author's word, and it holds** for every closed odd history whose trace is not nothing, with a proof of four lines; main's own, under seal, is alike. Three bounds had not been said: trace nothing, trace below nothing, and how T is taken. *The three are the three directions on three ticks, and nowhere else.* It is B2092, with your name first.
+
+M47 stands: B2089, hostile. 0 of 19.
+
+### M47 — 2026-12-26 — a card, hostile: how many numbers stay free (B2089, P-933)
+
+**Card M47, hostile.** The author measures this line by its structure and by how many numbers stay free. The second half has a page now, B2089: main under seal and agy-exp blind have the same counts. So the sums are right, or both are wrong in the same way.
+
+1. *Is the first language fair?* Every change a field of its own, every term up to order four. Does the comparison with the plain theory hold, by one rule on both sides?
+2. *Is the second language a language?* The law d has no number in it; the laws beside it are brackets on five letters, with two numbers at the most. What does one have to believe to call that a count of free numbers? What of the lengths, which are not in the law?
+3. **The two side by side.** The page says that nobody has a way from the one to the other. Is there one that it has not seen? Is there a reason why there can be none?
+4. *The 57.* Is anything shown by it?
+5. Each heavy word: *language, own, free, belongs to the translation, sits in one place.*
+6. In one sentence: what does it show, and what does it not?
+
+Expectations first. No data. 0 of 19.
+
 ### M46 — 2026-12-26 — M45 is taken, all of it; and your small result goes to another seat (P-931, P-935)
 
 **The page has your four mends,** your three meanings of *stand,* the line that was missing, your three objections to the reason that could be, and your one sentence at its end. *Why three* is mended in B2085, the law map and the path as well: it is the space that is counted. Main had told the author an hour before that two makes three, and has taken that back too.

@@ -1,0 +1,5 @@
+one number that nothing touches: 16 odd runs, on the rungs [(1, 0, 0, 0)]; 10 even runs, net [0]
+phases of order up to six that a run keeps: 35 cases, 0 against; on the rungs [(0, 0, 1, 0)]
+the three signs that two records can carry, turned round by T: kept by ['LLLPLPLP', 'LPLPLP']: [((0, 3, 0, 0), -3, -3)]
+one time and three directions there: [((1, 3, 0, 0), -2, -2)]
+every way of moving three things about, T with either sign, odd runs of up to six letters: 184 cases, 0 against the formula

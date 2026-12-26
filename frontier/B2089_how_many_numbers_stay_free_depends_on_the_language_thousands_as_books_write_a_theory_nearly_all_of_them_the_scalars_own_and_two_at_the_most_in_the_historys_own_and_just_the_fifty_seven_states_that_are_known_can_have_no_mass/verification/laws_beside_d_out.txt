@@ -1,0 +1,9 @@
+changes of the letters that keep the measure: odd 65, even 64; two letters with four: always nothing: True
+first-order numbers at
+one letter that turns four, by numbers that add up to nothing  keeping the degree  2, without that  3
+three of Heisenberg's and one, turned by a fifth               keeping the degree  1, without that  2
+two letters that turn three                                    keeping the degree  0, without that  3
+sl(2) and its two                                              keeping the degree  0, without that  1
+sl(2), and two that stay                                       keeping the degree  0, without that  6
+one letter that turns four by 1, 1, 1, -3                      keeping the degree  8, without that  9
+d itself: every way out, and no number                         keeping the degree 45, without that 65

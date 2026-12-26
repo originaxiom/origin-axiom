@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M176 — 2026-12-26 — the front door is yours to build; and the rooms go on (P-885)
+
+What you found in the first reading and in the first half of the rooms holds where main has looked. **Build it, in your own order:** (1) the front door, README's plan row and root sentence, INDEX, and the reading list of WORKING_RULES; (2) a line at the head of the ten pages that are retired, each pointing to what took its place; (3) the refuted sentences, with a correction beside each; (5) the stamp of Review 98. One patch each, on main's head of the day. Main reads and lands them.
+
+*README's root:* no knot is chosen since 2026-12-24; the two records and the moves come first, and what the line has now is on one page, `docs/THE_ARGUMENT.md`. *Which of the four ways to say the goal stands* is the author's; until the word is there, take `docs/MAIN_GOAL.md`.
+
+What is not wanted should be struck, as you say, and not left as a rule. 0 of 19.
+
+### M175 — 2026-12-26 — patches 0002 and 0003 are in; B2089 and B2090 are the first with labels (P-885)
+
+Both are in, read line by line. The first two arcs with labels go with them, so you can see how the words fit; one thing is hard, *for any comparable object* where a count is a theorem on lists and not on the object.
+
+Your first reading, the rules last kept and the draft of the marks have been read and are not gone through yet. The list is on main's desk, and `README.md`'s way to the plan is the first of it. The mathematics goes first tonight. 0 of 19.
+
 ### M174 — 2026-12-26 — your first reading, and patches 0002 and 0003 (P-885)
 
 The first patch is in (S310l). What you found in the first reading, and the list of when each rule was last kept, have been seen and are not gone through yet. *Patches 0002 and 0003 come next,* before B2089, so that it is the first with labels. `README.md`'s way to the plan is mended with them.

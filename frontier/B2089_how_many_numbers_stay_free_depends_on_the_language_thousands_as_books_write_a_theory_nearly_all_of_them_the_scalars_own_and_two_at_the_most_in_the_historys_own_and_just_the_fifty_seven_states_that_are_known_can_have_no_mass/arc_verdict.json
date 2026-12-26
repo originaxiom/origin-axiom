@@ -1,0 +1,56 @@
+{
+ "id": "B2089",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2085",
+  "B2086",
+  "B2088"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind counts (M126, row 2311; expectations first): the same, and three and not five without the degree"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2085's one algebra with its law d and its measure, and B2088's list; four further dimensions",
+  "object": "how many numbers stay free, as books write a theory and in the history's own language; and which of the 184 states can have no mass",
+  "reach": "class",
+  "hypotheses": "in the language of books every change is a field of its own and every term up to order four is written; if every term that can be there is, whatever can have a mass has one; the letters are parted into three and two"
+ },
+ "claim_one_line": "HOW MANY NUMBERS STAY FREE DEPENDS ON THE LANGUAGE (PROVED for its counts; main under seal, found blind by agy-exp; the last step from the classification of Lie algebras of dimension five; data-free): as books write a theory the list of all that can stand leaves 1,693 numbers, or 2,618 if its scalars are read as changes of the law, nearly all of them the scalars' own, beside 23 for plain SU(5) with a 24 and a 5 and 4 for the force and the matter alone; in the history's own language the law d has none, and the laws beside it that keep the degree and the measure are the Lie algebras of dimension five that keep a volume, with two numbers at the most, three without the degree; and if every term that can be there is, just 57 of the 184 states can have no mass, twelve forces and 45 of matter, all of them known, while sixteen of the nineteen numbers come with the one doublet that is not among them.",
+ "weave_or_thread": "weave (every closed odd history with no axis on which just three stand; no run picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "the counts in the language of books",
+   "scope": "a list of fields with SU(5) in four dimensions, every term up to order four",
+   "by": "verification/numbers_in_books.py; agy-exp, M126"
+  },
+  {
+   "label": "FORCED",
+   "for": "this object",
+   "of": "two numbers at the most beside d",
+   "scope": "laws that keep the degree and the measure; three without the degree",
+   "by": "section 2; verification/laws_beside_d.py; agy-exp, M126; the classification is known mathematics"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "that the 57 states without a mass are the known ones",
+   "scope": "if every term that can be there is; the plain theory has the same",
+   "by": "verification/what_has_no_mass.py; agy-exp, M126"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that every change is a field of its own and every term is written",
+   "scope": "the language of books",
+   "by": "What is put in"
+  }
+ ],
+ "opens_frame": false
+}

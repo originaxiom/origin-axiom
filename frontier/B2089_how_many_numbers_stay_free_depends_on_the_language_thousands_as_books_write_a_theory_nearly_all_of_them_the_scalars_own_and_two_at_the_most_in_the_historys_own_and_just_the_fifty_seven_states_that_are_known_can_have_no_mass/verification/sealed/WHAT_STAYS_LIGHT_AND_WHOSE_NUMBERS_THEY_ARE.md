@@ -1,0 +1,14 @@
+# What stays light, and whose numbers they are (main, sealed 2026-12-25, 23:53 +0100, before anybody was asked)
+
+**1. The principle used on terms as well.** If every term that can stand does, whatever can have a mass has one. Of the 184 states of B2088's list, once the split is there, no mass can stand for **57**: the 12 forces that are left, and the 45 charged states of matter. *All 57 are known.* Of the 59 that are known the other two are the one doublet. Two of matter with nothing else: 6 couplings, all of them of the neutral ones. Every scalar can have a mass. (`what_stays_light.py`.) *So the sentence that gives three generations also says why the rest is not seen; and it leaves one thing that it does not explain, the light doublet.* The plain theory has the same 57 (Georgi 1979, from memory). It is a check that the list passes, and nothing of its own.
+
+**2. Where the nineteen sit.** Without the doublet three numbers, the strengths. With it 13 + 2 + 1 more: **16 of the 19 come with the one doublet.** The thing whose lightness has no reason is the thing with which the numbers come.
+
+**3. Whose numbers the 2546 are** (HOW_MANY_NUMBERS_STAY_FREE). They are there because the list was written in the language of books, where every way that things can touch has a coefficient of its own. *The history's own law has none:* it is d. So the count has to be asked in the history's language: **how many laws are there near d, up to a change of names?**
+   - A law near d is d + X with X an odd change and (d + X) twice nothing. What X does to places can be named away (e to the i_K takes d to the sum of (1 + h) d); that is the trap which sm2 and sm3 have named. So a law without lengths has no numbers in it from the places.
+   - What X does to letters, once and the same everywhere: a letter goes to a number, to two letters, to four. To a number: all such laws are one, and nothing is left standing. To two letters: *(d + X) twice nothing is the rule of Jacobi, so X is a bracket on the five.* **The laws near d are the Lie algebras of dimension five,** and, if the measure is kept, the unimodular ones. d itself is the five with no bracket.
+   - From memory (Mubarakzyanov 1963): these come in families with at most three numbers, and with the measure kept at most **two:** one letter that turns the four others by numbers that add up to nothing, up to a common factor. *(To four letters, and the class of the history's volume: not gone through.)*
+   - Beside the law there are the lengths: on most histories the size alone (B2073), on three ticks three.
+   **So I expect: none at d itself, two at the most near it, and the lengths.**
+
+**What I do not know.** Whether the numbers of the world are of this kind. B2086 stands: if the list is written as books write a theory, all numbers are free.

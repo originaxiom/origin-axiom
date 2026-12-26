@@ -1651,10 +1651,21 @@ def gate_seal_provenance():
     bad = seal_provenance_problems()
     if bad:
         return False, "sealed without the provenance halves: " + "; ".join(bad[:5])
-    return True, "ok (every seal from B995 on carries the two halves, is attested with quotes, or is one of the %d frozen before B1464)" % len(SEAL_PROVENANCE_BASELINE)
+    return True, "ok (every seal of the older names from B995 on, %s, carries the two halves, is attested with quotes, or is one of the %d frozen before B1464)" % (
+        _newest_seal(rel for _, rel in sealed_files()), len(SEAL_PROVENANCE_BASELINE))
 
 
 SEAL_PATTERNS = ("PREREG*", "*DESIGN*.md", "SEALED*.md", "DECLARATION.md")     # scripts/seal_ledger.py's own notion of a sealed-style file
+
+
+# [2026-12-25, the reading of the documents: from B1842 on (2026-11-06) no arc has a seal of the names above, and the five seal gates went on saying ok of
+# nothing. What is sealed today stands under these names, from the arc's folder. An old seal gate says now which arc its newest file is in.]
+SEAL_PATTERNS_TODAY = ("CARD.md", "EXPECTATIONS*", "verification/EXPECTATIONS*", "verification/sealed/*")
+
+
+def _newest_seal(files):
+    ns = [int(m.group(1)) for m in (re.match(r"frontier/B(\d+)", f) for f in files) if m]
+    return "the newest in B%d" % max(ns) if ns else "NONE: this gate reads nothing"
 
 
 def sealed_style_files(root=None):
@@ -1693,7 +1704,7 @@ def gate_seal_ledger_current():
             bad.append("%s: the ledger's hash %s is not the file's" % (rel, h8))
     if bad:
         return False, "; ".join(bad[:4])
-    return True, "ok (%d sealed files listed, each row's hash recomputed)" % len(listed)
+    return True, "ok (%d sealed files of the older names listed, %s, each row's hash recomputed)" % (len(listed), _newest_seal(listed))
 
 
 # The advisor seat's audit, G2, graded critical (2026-11-10; its PV3 to PV5, reproduced on main): an edit of a sealed file
@@ -1704,6 +1715,14 @@ def gate_seal_ledger_current():
 # it. An exception is a waiver here that names the commit and the path, with the owner's reason.
 SEAL_IMMUTABLE_FROM = "76a4ff388b719a15af955e6acd3b99ec676d42a0"     # the rule is read in history from this commit on (2026-11-10)
 SEAL_IMMUTABLE_WAIVED = {}                                             # (full sha, path) -> the owner's reason
+# the changes made while the gate did not read today's seals (2026-11-06 to 2026-12-25): all of them, 5 files of 134; each says in the file that it is one
+SEAL_CHANGED_UNSEEN = {
+    ("95f44b35d130f68514f5b3a175ee6373e57131ae", "frontier/B1932_the_big_runs_values_committed_frame_c_with_the_exact_weight_in_four_declared_options/verification/EXPECTATIONS_t90.md"): "a second set of expectations and its result added",
+    ("9ed3ebdf59dd913b9e09260970d3f908bb2b79b5", "frontier/B1947_frame_d1s_coupling/CARD.md"): "amendment A1 added, before its own run",
+    ("fe0e311a3bba9ed1bbc3fdbc6cce6c0932b687ed", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/CARD.md"): "a miscount corrected by Review 95, marked so",
+    ("3548542ade9d7546955814beb32349c54012ab55", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/EXPECTATIONS_HASHED.md"): "the hash of an added section",
+    ("3548542ade9d7546955814beb32349c54012ab55", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/EXPECTATIONS.md"): "a section added, marked as added",
+}
 
 
 def seal_immutable_problems(repo, root, waived=(), limit=5):
@@ -1717,7 +1736,7 @@ def seal_immutable_problems(repo, root, waived=(), limit=5):
         return [f"cannot verify: the rule's first commit {root[:9]} is not in this clone (shallow or partial)"], 0
     if git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
         return [f"cannot verify: HEAD does not descend from the rule's first commit {root[:9]}"], 0
-    specs = [":(glob)frontier/B*/" + pat for pat in SEAL_PATTERNS]
+    specs = [":(glob)frontier/B*/" + pat for pat in SEAL_PATTERNS + SEAL_PATTERNS_TODAY]
     commits = git("log", "--first-parent", "--reverse", "--format=%H", f"{root}..HEAD", "--", *specs).stdout.split()
     verbs = {"M": "edits", "D": "deletes", "R": "moves", "T": "changes the type of", "C": "copies over"}
     problems = []
@@ -1736,12 +1755,47 @@ def seal_immutable_problems(repo, root, waived=(), limit=5):
 
 def gate_seal_immutable():
     """A sealed-style file does not change after its seal (the advisor seat's audit, G2). See the note above."""
-    problems, n = seal_immutable_problems(ROOT, SEAL_IMMUTABLE_FROM, SEAL_IMMUTABLE_WAIVED)
+    problems, n = seal_immutable_problems(ROOT, SEAL_IMMUTABLE_FROM, {**SEAL_CHANGED_UNSEEN, **SEAL_IMMUTABLE_WAIVED})
     if problems:
         return False, "; ".join(problems)
     w = SEAL_IMMUTABLE_WAIVED
-    return True, (f"ok ({n} commit(s) since {SEAL_IMMUTABLE_FROM[:9]} touch a sealed-style file, each only adding one, or waived by name; waived: {len(w)}"
+    return True, (f"ok ({n} commit(s) since {SEAL_IMMUTABLE_FROM[:9]} touch a sealed-style file, each only adding one, or waived by name; {len(SEAL_CHANGED_UNSEEN)} changes made while it did not read today's seals are named; waived: {len(w)}"
                   + "".join(f" [{c[:9]} {p}: {why}]" for (c, p), why in sorted(w.items())) + ")")
+
+
+SEAL_PUBLISHED_FROM = "1a9ef2a745373560bb8e5bfd5f5e7712a64f1274"     # the rule is asked of the sealed texts added after this commit (2026-12-25)
+SEAL_PUBLISHED_IN = ("docs/POINT_REGISTER.md", "docs/seats", "docs/HARVEST_LEDGER.md", "docs/CAMPAIGN_STATUS.md", "CHANGELOG.md")
+
+
+def seal_published_problems(repo, root):
+    """(problems, how many read): the texts put into an arc's verification/sealed/ after `root` whose SHA-256 did not stand on main before the
+    text did. A hash that comes with its text shows no order"""
+    import hashlib
+    def git(*a, text=True):
+        return subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=text, timeout=120)
+    if git("cat-file", "-e", root + "^{commit}").returncode != 0 or git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
+        return ["cannot verify: the rule's first commit %s is not in this clone's history" % root[:9]], 0
+    out = git("log", "--first-parent", "-m", "--reverse", "--diff-filter=A", "--name-only", "--format=@%H", root + "..HEAD", "--", ":(glob)frontier/B*/verification/sealed/*").stdout
+    bad, n, c = [], 0, None
+    for line in out.splitlines():
+        if line.startswith("@"):
+            c = line[1:]
+        elif line:
+            n += 1
+            h = hashlib.sha256(git("show", "%s:%s" % (c, line), text=False).stdout).hexdigest()
+            if git("grep", "-qF", "-e", h[:16], c + "^", "--", *SEAL_PUBLISHED_IN).returncode != 0:
+                bad.append("%s %s: its SHA-256 %s... stood nowhere on main before it" % (c[:9], line, h[:16]))
+    return bad, n
+
+
+def gate_seal_published():
+    """the seals of today: main writes the SHA-256 of its answer into the register before it asks another blind, and the text comes after. 28 of the 36
+    texts sealed so by 2026-12-25 have their hash on main before them; the eight others are named in the builder's reading of that day. From then on
+    the order is asked of each (P-885)"""
+    bad, n = seal_published_problems(ROOT, SEAL_PUBLISHED_FROM)
+    if bad:
+        return False, "; ".join(bad[:4])
+    return True, "ok (%d sealed text(s) since %s, each with its hash on main before it)" % (n, SEAL_PUBLISHED_FROM[:9])
 
 
 # THE SCRIPTS A SEAL HASHED (the advisor seat's second re-audit, 2026-11-10; its planted case s1, measured and gated in B1874).
@@ -3995,6 +4049,21 @@ def gate_verdict_schema(_files=None):
     return True, "ok (every verdict file passes %s's checks)" % VERDICT_SCHEMA_TEST
 
 
+def gate_claim_labels(root=None, since=None):
+    """the author's ruling of 2026-10-29, items 1 and 4: each claim says whether it is FORCED, ADMITTED, CHOSEN or FITTED, and an arc that opens a
+    frame had its card first. By hand for eight weeks it was kept by 2 of the last 89 arcs (scripts/checks/claim_labels.py)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("claim_labels_for_the_gate", os.path.join(ROOT, "scripts", "checks", "claim_labels.py"))
+    m = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
+    spec.loader.exec_module(m)
+    since = since or m.FROM
+    bad, n, count = m.problems(root or ROOT, since)
+    if bad:
+        return False, "%d fault(s): " % len(bad) + "; ".join(bad[:5])
+    return True, "ok (%d arc(s) from B%d on, labels: %s)" % (n, since, ", ".join("%s %d" % kv for kv in count.most_common()) or "none yet")
+
+
 QUEUE_SCHEMA = "scripts/queue/queue_schema.py"
 
 
@@ -4171,6 +4240,8 @@ GATES = {
     "plant-ledger": gate_plant_ledger,
     "selection-family": gate_selection_family,
     "public-face": gate_public_face,
+    "seal-published": gate_seal_published,           # 2026-12-25: the hash of a sealed text stands on main before the text
+    "claim-labels": gate_claim_labels,               # the author's ruling of 2026-10-29, items 1 and 4, by a gate since 2026-12-25
     "documents-read": gate_documents_read,           # the author's ruling of 2026-12-25: step 7, for Review 100 and every tenth after it
     "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in
 }
@@ -4183,7 +4254,7 @@ READS_TRACKED = frozenset({                       # asks git which files are tra
     "arrival-phrases", "tracked-deps", "tracked-forbidden"})
 READS_HISTORY = frozenset({                       # reads commits before HEAD, or other seats' branches
     "append-only", "artifact-hashes", "attribution", "closure-generated", "harvest-debt", "lead-debt",
-    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "seal-immutable", "seal-order-unshown", "views-fresh",
+    "log-changelog-paired", "point-debt", "relay-debt", "review-fires", "review-opened", "claim-labels", "seal-immutable", "seal-published", "seal-order-unshown", "views-fresh",
     "views-generated",                            # the four debt gates: the commit's day, and that time has not run backwards
     "chain-locks", "identification-register", "law-map-provenance", "retraction-sweep", "test-vacuity",      # nothing leaves a ledger: what a page has held since NOTHING_LEAVES_FROM
     "gate-controls",                              # the same rule for the register of controls (series 3, PV16)

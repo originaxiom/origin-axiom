@@ -1,0 +1,50 @@
+{
+ "id": "B2090",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2080",
+  "B2086",
+  "B2087"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the closed line's blind answer (M12, row 2312; expectations first, read hostilely inside its session): the same formula with the proof used here, and three corrections"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "a closed odd history as words: two records, a run, a turn that done twice is nothing",
+  "object": "what stands of any numbers on which the words act, on even rungs less on odd ones",
+  "reach": "class",
+  "hypotheses": "what the numbers are is put in: one that nothing touches, a phase on the records, or three for a direction that the turn turns round"
+ },
+ "claim_one_line": "THE COUNTS NEED NO SPACE (PROVED; the formula is Brown's, known mathematics; main under seal and the closed line blind; data-free): for a closed odd history taken as words, two records, a run and a turn that done twice is nothing, what stands on the even rungs less what stands on the odd ones is half the trace of the turn and half that of the turn gone round both records; so one generation of one hand, and that no sign or phase on the records changes it, are there for the words alone and do not hear which run it is; the three needs it said that the turn turns a direction round; at which place an anomaly sits, a size and a free length cannot be said; without places a term may hear any word, so that by the strict rule the ceiling is lower and not higher; and to say it without a space costs a line more.",
+ "weave_or_thread": "weave (every closed odd history; no run picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "the formula",
+   "scope": "every odd run and all numbers on which its words act",
+   "by": "section 1, the closed line's proof; verification/counts_from_words.py; its own programs"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "the three",
+   "scope": "if the numbers are a direction that the turn turns round",
+   "by": "section 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "what the words act on",
+   "scope": "as on the board",
+   "by": "What is put in"
+  }
+ ],
+ "opens_frame": false
+}

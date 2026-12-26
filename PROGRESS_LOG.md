@@ -22925,3 +22925,41 @@ One break hurts. *Two makes three,* we had thought for an hour: whatever can be 
 **And then, from the side, the same three once more.** What stands if nothing is chosen? was the question, and no space was allowed, no length, no letter. Two records and a turn. What stands is as many things as the history has a number for: one on the tick, four on three ticks. And the four are one and three, and there the three does come from the two. *It is not that three. Or it is, on that one history.* We do not know yet, and somebody has been asked who has nothing to gain.
 
 0 of 19.
+
+## 2026-12-26 — The recipe and the chemist (S310n)
+
+**How many numbers has one to put in by hand?** We had never counted. Written as the books write such things, our list wants some two thousand, and the textbook nineteen. It looked like a defeat, for ten minutes. Then we asked the history itself. Its law has no number in it. The laws nearest to it have two.
+
+It is as with a cake. The recipe has a handful of amounts, and a chemist who describes the same cake needs thousands. We have both, it seems, and no way from the one to the other. Nor do we know that it is one cake. *But that is what is missing, and now it has a name.*
+
+**And do we need the space at all?** Somebody had worried that we talk of spaces out of habit. So we took away the word, and lengths, and places, and asked what is left. One family of matter, of one hand, is left: two records, a turn, and one line of sums. The three is not. Three is what one gets by saying that a history has directions. *I found no count,* says the one who did it blind, *where speaking of a space led wrong.*
+
+One more thing was put right. A question had been asked in the evening, why should one assume otherwise, and by night it stood in six places as a principle, with a name to it. It was a question. We are quick to make rules of what is said to us.
+
+0 of 19.
+
+## 2026-12-26 — Two, and not seven (S310o)
+
+**A question had been put at midnight, with an apology for how it was put.** Could the missing thing be the first thing, the telling of one from another, with which it all began?
+
+We had told things apart in eight places, and written each down as if it were new. Odd from even. Matter from force. The turn. The hand. Three letters from two. So we asked what the turn does to the letters. It takes a space over; does it leave the letters as they are? If it does, the whole does not add up, but for a sign. If it is to add up, all five letters go over with the space, and then, one after the other, the distinctions fall together. *What moves a place is matter. What moves a letter is force.* It is one distinction, odd and even, and it was there from the start.
+
+**All but one.** Three letters and two will not fall in with the rest. The turn can part them, and then the forces that we know are there at once, with a family of matter, three times; but then the whole no longer adds up. It can do the one or the other. *Somebody found this who could not see that we had half of it already, and brought the other half.*
+
+So the question had a better answer than it asked for. The first distinction carries most of the house. There is a second one, and nobody knows where it comes from.
+
+**And what stands if one does not choose?** As many things as a history has a number for. It gives every whole number, and on three ticks one and three. We wrote that down too, because it was asked, and because it is so.
+
+0 of 19.
+
+## 2026-12-26 — One way to part five (S310p)
+
+**It came from the side, and nobody had asked for it.** One of us had been thinking alone about the things on our list that nobody has seen, the coloured ones that would let matter fall apart. Put on the two records not a sign but a phase that comes back after three, and all of those are gone at once, and what gives mass is still there.
+
+Then somebody else, reading it, counted on the fingers of one hand. A sign can sit on two of five, or on four. A phase that comes back after three can sit on three of five. On no other number. *There is one way to part five letters by a threefold thing, and it is the one that the world has.*
+
+It does not say why it should be threefold. We have pushed the question one step further back, and it has become smaller on the way.
+
+And a small jewel from the same note. Two things on our list can give mass. Each alone is a law. Both together are none, and what is left over when one does the law twice is, to the last sign, the electric charge.
+
+0 of 19.

@@ -1,5 +1,27 @@
 # Changelog
 
+## S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)
+
+- **B2093** (PROVED; two of its three theorems are agy's, from a thought note, row 2317, made again by main): a phase of order three can be carried by three of five letters and by no other number; it leaves no scalar with the colour of a quark; and the two scalars of the letters that can give mass make a law that done twice is three times the electric charge.
+- **B2090** mended after agy: with a single swap the group of the words does not tell the two special points apart.
+- Rows 2316 and 2317 (agy's two notes, the first a fourth finding of B2087). Notes M68 (agy, nothing asked), M53 (sm3, hostile). Pins moved.
+
+## S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)
+
+- **B2091** (PROVED for its theorems; main under seal, sm3 blind, M51, row 2313, and agy-exp blind, M127, row 2314): the measure stands on the history itself just if the turn takes all five letters over; then one sign sorts all changes. Three and two is a second distinction. P-934 closed.
+- **B2092** (PROVED; sm2's, at the author's question; agy-002 hostile at the author's word, M158, row 2315): as many things as the trace. P-935 closed.
+- **P-936** and **P-937** entered: where three and two come from; a way from the history's own language to that of books.
+- `docs/THE_ARGUMENT.md`: what hangs together if line 14 is meant strictly.
+- Notes M14 (the closed line, hostile), M159 (agy-002, strict), M129 (agy-exp), M52 (sm3), M48 (sm2), M176 (the builder). Rows 2314 and 2315. Pins moved.
+
+## S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)
+
+- **B2089** (PROVED for its counts; main under seal, agy-exp blind, M126, row 2311): as books write a theory 1,693 numbers, 2,618 in the other reading, 23 and 4 beside them; in the history's own language none, and two at the most beside the law; 57 states that can have no mass, all of them known. P-933 closed.
+- **B2090** (PROVED; Brown's formula, known; main under seal, the closed line blind, M12, row 2312, and the proof is its): the counts for the words alone. Three things of main's put right. P-932 closed.
+- **A question is not a principle:** 'all that can stand does' is a premise that main took from a question of the author's; mended in B2085, B2088, the law map, the path and the argument.
+- **The builder's patches 0002 and 0003:** the seal gates read the seals of today; from B2089 on a verdict file says FORCED, ADMITTED, CHOSEN or FITTED of each claim, and whether it opens a frame (gate `claim-labels`).
+- Notes M13 (the closed line), M47 (sm2, hostile), M175 (the builder). Rows 2312 and 2313 (sm3's M51, blind: the turn turns all five letters, the same as main's under seal). Pins moved.
+
 ## S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)
 
 - **`docs/THE_ARGUMENT.md`** after sm2's hostile reading (M45, row 2308): four joints mended, three meanings of *stand* kept apart, one line that was missing. **Why three** is mended in B2085, the law map and the path: the directions of a space, and not two records and a tick.

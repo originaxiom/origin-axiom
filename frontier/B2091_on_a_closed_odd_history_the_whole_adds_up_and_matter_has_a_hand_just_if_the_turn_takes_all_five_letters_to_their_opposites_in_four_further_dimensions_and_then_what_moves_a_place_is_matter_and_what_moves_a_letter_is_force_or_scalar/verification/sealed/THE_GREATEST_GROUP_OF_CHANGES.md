@@ -1,0 +1,13 @@
+# The greatest group of changes (main, sealed 2026-12-26, 00:14 +0100, before anybody was asked)
+
+**The question.** B2085 and B2088 need a clause beside the principle that all that can stand does: a sort stands whole, or the list is closed under every ordinary change. Without it there are two greatest sets, of 48 states and of 43 (agy-exp, agy-002). *But changes can be done one after the other, and what two of them give is a change again. So a list of changes that are there is a group.* What is left then?
+
+**Theorem.** Five letters, four further dimensions, a history on which just three stand. Take any group of changes, even and odd together, that leave the law and the measure standing, with SU(5) in it, and whose odd part has no anomaly as matter. Then it holds no odd change of a letter, and as many 10 as 5-bar of the places'. **Among all these groups there is one that contains every other: all the even changes, and all the odd changes of the places.** That is B2088's list, three generations with a neutral state each.
+
+*Proof.* By SU(5) the group is made of whole pieces: of the letters' 24, 5-bar, 45, 40-bar, 15-bar each once or not, and of k letters on a direction for a space U_k of directions. The cubes: 1, 6 and 9 for the letters' odd pieces, plus one for each direction with a 10 and minus one for each with a 5-bar. Together nothing, so the letters' part is at most three, so it is nothing or the 5-bar alone, which takes a letter away. If that one is there it leads from four letters on a direction to three and from three to two; so every direction with a 5-bar has a 10, and the sum is at least one. So no letter's odd change is there. What is left lies in the even changes and the places' odd ones, and these are a group (B2085, theorem 2) without an anomaly. QED (`greatest_group.py`: 10 280 kinds of groups, 1 664 without an anomaly, none with a letter's odd change, one not inside a larger one. The same for four and six letters; for three there are two.)
+
+**What it gives.** The set of 43 is no group: its 5-bar of the letters leads to a third 10. So the clause of whole sorts (line 15 of docs/THE_ARGUMENT.md) goes, and nothing comes for it but the word *change*. And *all that can stand does* has one meaning, since the greatest contains all.
+
+**What I do not know.** Whether a strict counter lets the word carry it. Without the measure, or without SU(5) in the group, there may be others; not gone through.
+
+**And the scalars as lengths.** THE_SAME_LAW_AT_EVERY_PLACE, sealed at 00:04 (SHA-256 e846443b...), says in section 3 that B2088's scalars are the lengths that the changes make out of one. sm3 has the same as its third reading in M50, pushed at 00:06, expectations at 00:04. Neither had seen the other's.

@@ -1,0 +1,3 @@
+odd histories of up to eight moves, undoing allowed: 32 of a trace that is not nothing, 0 against: as many labels as the trace; one constant for the empty one, and for every other one step, which T takes to its opposite; 10 of trace nothing left out
+three ticks: 4 labels, one constant and 3 steps; the single tick takes the three signs in a ring: [(-1, -1), (-1, 1), (1, -1)]
+how many stand: {'LP': 1, 'LLP': 2, 'LLLP': 3, 'LPLPLP': 4, 'LLLLP': 4, 'LLLLLP': 5, 'LPLPLLP': 6}

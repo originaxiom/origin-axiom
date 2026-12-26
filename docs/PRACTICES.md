@@ -1706,3 +1706,25 @@ after 57 shows a trace of it. On 2026-12-25 nine declared debts were between twe
 found, or it goes on saying ok of the last one that had the form.*
 
 **What it cannot see.** Whether a document was read, and whether the word it got is true.
+
+## The seals of today are read, and a sealed answer's hash stands on main before the answer — GATED (`seal-immutable`, `seal-published`) (adopted 2026-12-25; register row P-885)
+
+**The rule.** `CARD.md`, `EXPECTATIONS*` and what stands in an arc's `verification/sealed/` do not change after they are committed; an amendment or a correction is a new file beside
+them. The SHA-256 of a text in `verification/sealed/` stands on main, in the register or on a seat's page, in a commit before the one that brings the text.
+
+**Why it exists.** The seal gates looked for the names of 2026-08 to 2026-11 (`PREREG*`, `*DESIGN*.md`, `SEALED*.md`, `DECLARATION.md`). No arc after B1841 has one, and for seven weeks they said ok of nothing. The
+history of all 134 sealed files of that time was then gone through: five had been changed, each by an addition or a correction that says so, and none in silence. Of 36 sealed answers 28 have their hash on main
+before them; for the others the order is not shown.
+
+**What it cannot see.** A hash put on main after the answer was known to its writer, and before the text. And a new name for a seal: so an old seal gate says in which arc its newest file is.
+
+## Each claim says what it is, and a frame has its card first — GATED (`claim-labels`) (the author's ruling of 2026-10-29; by a gate since 2026-12-25; register rows P-407, P-885)
+
+**The rule.** A verdict file from B2089 on has `labels`: for each thing the arc says, FORCED, ADMITTED, CHOSEN or FITTED (for a negative EXCLUDED or NOT FOUND; for a review RECORD; where none fits OTHER, and why), of what, within which scope and
+by which arc; FORCED says whether it holds for any comparable object or for this one. And it has `opens_frame`: an arc that opens a frame has a `CARD.md` with the five parts of the ruling, committed before its findings.
+
+**Why it is a gate.** The ruling stood as MANUAL. By a search on 2026-12-25 it was kept by 2 of the 89 arcs since B2000, and no arc on the closed histories names a frame's card.
+
+**It refuses silence, and not a new kind of result.** OTHER is accepted like the rest and is counted; a kind that comes back is put to the author for a word of its own.
+
+**What it cannot see.** Whether a label is right, and an arc that opens a frame and says it does not. That is the hostile reader's.

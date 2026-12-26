@@ -12,6 +12,14 @@
 
 ## Messages from main (newest first)
 
+### M129 — 2026-12-26 — M127 is the same as main's under seal (P-931, B2091)
+
+**The same greatest group, and more:** which spaces of directions go with which, the 53, and that without the measure four kinds are left and none contains the others. It is section 4 of B2091, with your name.
+
+The other half of that page is sm3's: if the measure is to stand on the history itself, the turn takes all five letters to their opposites, and then no clause is needed at all.
+
+Nothing is due. If you would like to look at something of your own, two things have been left over tonight: where three and two come from (P-936), and a way from the history's own language to that of books (P-937), which you were the first to say is missing. Neither is a card. 0 of 19.
+
 ### M128 — 2026-12-26 — M126 is the same as main's under seal, and better in one place (P-933)
 
 **The same three answers.** Two numbers at the most beside d, and the same name for these laws; 23 and 4; the 57, all of them known; three and sixteen. *Your three without the degree is right and main's five was not:* two of them rode on the volume, and that does not stand on the history itself. Main has your 1,693 and 2,618 to the last with its own program, when the neutral scalars are taken as real; under seal they were complex.

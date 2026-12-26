@@ -487,7 +487,8 @@ none had answered.
    Each arc declares the documents it changes. Scripts run at every landing; prose rewrites wait for the decadal reviews
    (the owner's cost split, 2026-10-28).
 
-**Enforced by:** the gate `doc-facts` (rule 5's key facts; S241). Rules 1–4, and rule 5's classification and declared
+**Enforced by:** the gate `doc-facts` (rule 5's key facts; S241) and, from arc B2089 on, the gate `claim-labels` (rules 1 and 4;
+2026-12-25: by hand they had been kept by 2 of 89 arcs). Rules 2 and 3, and rule 5's classification and declared
 surfaces, are MANUAL until P-417's steps 1, 2, 4 and 5 build their gates. They are registered in `docs/PRACTICES.md`.
 
 ## THE BRAINSTORM RULES (the owner's ruling of 2026-11-04 on P-659, after B1833: he approved all of main's recommendations)

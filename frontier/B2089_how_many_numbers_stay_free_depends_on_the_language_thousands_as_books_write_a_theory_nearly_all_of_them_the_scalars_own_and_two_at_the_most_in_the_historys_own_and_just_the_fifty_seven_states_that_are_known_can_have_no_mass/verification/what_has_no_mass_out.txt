@@ -1,0 +1,16 @@
+matter, one generation: [('(1, 1)_+6/6', 1), ('(3*, 1)_+2/6', 1), ('(1, 1)_+0/6', 1), ('(3, 2)_+1/6', 1), ('(3*, 1)_-4/6', 1), ('(1, 2)_-3/6', 1)]
+two of matter and nothing else, one generation: with the neutral one 1  without it 0
+three generations: masses that can stand 6 (complex), all of them of the neutral ones: True
+the force: [('(8, 1)_+0/6', 1), ('(3, 2)_-5/6', 1), ('(1, 1)_+0/6', 1), ('(1, 3)_+0/6', 1), ('(3*, 2)_+5/6', 1)]
+   of its 24 states the split leaves 12
+scalars, pieces of each kind; each has a mass with its own opposite:
+   1 x 24     ['(8, 1)_+0/6', '(3, 2)_-5/6', '(1, 1)_+0/6', '(1, 3)_+0/6', '(3*, 2)_+5/6']
+   1 x 40bar  ['(6*, 2)_+1/6', '(1, 2)_-9/6', '(8, 1)_+6/6', '(3, 2)_+1/6', '(3*, 3)_-4/6', '(3*, 1)_-4/6']
+   3 x 5      ['(3, 1)_-2/6', '(1, 2)_+3/6']
+   3 x 10bar  ['(3, 1)_+4/6', '(1, 1)_-6/6', '(3*, 2)_-1/6']
+   3 x 1      ['(1, 1)_+0/6']
+   among them weak doublets with the charge that gives mass: 3
+states for which no mass can stand: 12 + 45 = 57  of 184;  known: 59 = those and one doublet of two
+two of matter and a doublet, three generations: 27 complex couplings
+names of matter: 45, of which 41 change something; masses and mixings left: 13
+without the doublet: 3 numbers, the strengths; an angle beside them can be taken up by matter that has no mass.  With it: 3 + 13 + 2 (its own mass and its own coupling) + 1 (the angle) = 19, so 16 come with it

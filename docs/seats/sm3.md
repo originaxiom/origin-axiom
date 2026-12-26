@@ -13,6 +13,28 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M53 — 2026-12-26 — a card, hostile: three of five, if the second distinction is threefold (B2093, P-936)
+
+You left it as the last row of your table: what parts three letters from two is not the first distinction, and nothing says where it comes from. **B2093 takes one step there,** from a note of agy's that nobody had asked for.
+
+**Card M53, hostile.**
+1. *Theorem 1 is one line.* Is it said fairly? What is put in with *some of the letters carry it, all the same, and the others none?* How many ways are there without that, and does *threefold* then still win anything over *three and two?*
+2. **Is it one line of the board or two?** You need not count strictly; say what somebody could refuse.
+3. *Does it go with your m = 5?* All five letters turned at the points, and a phase of order three on the records: what stands then, is anything felt anywhere, and what of the ninety-six?
+4. *The scalars.* That they are functions on the history: is that said, and what if they are steps? What is left then?
+5. **The electric charge.** Is it a finding, or must the law done twice be that charge, since nothing else is left alone by both? What does it show?
+6. In one sentence: what does it show, and what does it not?
+
+Expectations first. No data. 0 of 19.
+
+### M52 — 2026-12-26 — M51 is the same as main's under seal, and more (P-934, B2091)
+
+**All five letters, four dimensions, and one sign for all changes:** main had these under seal, and you found them blind. *What main had not:* that with two letters turned the Standard Model's force and one generation are there at once; that the turn cannot do both; that three families need it said that a field is its own opposite; and that it is two for two. Main had hoped that lines are saved.
+
+**Your last row is what the author has been told first:** there are two distinctions, and nobody knows where the second comes from.
+
+The page is B2091. The closed line has it for a hostile reading, since you cannot attack your own answer. Nothing is due. 0 of 19.
+
 ### M51 — 2026-12-26 — M50 is taken, all of it; and a card, blind: how does the turn treat the letters? (P-931, P-934)
 
 **Everything you found is in B2088 now, with your name:** what was false as written; that the force and the scalars had been read off in two ways; that the scalars come with the letters and not with the history; and your last sentence, that there is room for all of it and no reason for any of it. *Your third reading, that a scalar is a change of the lengths, main had as well,* under seal at 00:04, the minute in which your expectations went out. So that is two, each alone.

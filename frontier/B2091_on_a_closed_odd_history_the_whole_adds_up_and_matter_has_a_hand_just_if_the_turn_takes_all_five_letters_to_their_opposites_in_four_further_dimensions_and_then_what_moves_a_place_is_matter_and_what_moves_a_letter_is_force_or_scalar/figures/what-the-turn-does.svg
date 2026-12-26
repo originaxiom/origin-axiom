@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 472" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="What the turn may do to five letters. None turned: four further dimensions, one force, three families with a clause, the measure only up to a sign. Two turned: four, the three known forces, three families with a clause, the measure only up to a sign. Four turned: SU(4) and a charge, more than three. One or three turned: nothing. All five turned: four further dimensions, one force, three families and nothing else, and the measure stands.">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#d4d4d8;--s1:#1f5fbf;--s2:#c2410c}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#4b4b54;--s1:#6ea8ff;--s2:#fb923c}}</style>
+<rect width="1000" height="472" fill="var(--bg)"/>
+<text x="500.0" y="34.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">What does the turn do to the five letters?</text>
+<text x="500.0" y="57.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">A filled dot is a letter that the turn takes to its opposite. All five is the only way in which the whole adds up and something is left.</text>
+<rect x="814.0" y="82" width="116" height="312" rx="10" fill="none" stroke="var(--s2)" stroke-width="2"/>
+<text x="190.0" y="116.0" font-size="13" fill="var(--text)" text-anchor="end" font-weight="600">letters turned</text>
+<text x="190.0" y="184.0" font-size="13" fill="var(--text)" text-anchor="end" font-weight="600">does the whole add up?</text>
+<text x="190.0" y="236.0" font-size="13" fill="var(--text)" text-anchor="end" font-weight="600">further dimensions</text>
+<text x="190.0" y="288.0" font-size="13" fill="var(--text)" text-anchor="end" font-weight="600">the force that is left</text>
+<text x="190.0" y="356.0" font-size="13" fill="var(--text)" text-anchor="end" font-weight="600">families of matter</text>
+<circle cx="228.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="245.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="262.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="279.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="296.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<text x="262.0" y="142.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">none</text>
+<text x="262.0" y="184.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">up to a sign</text>
+<text x="262.0" y="236.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">four</text>
+<text x="262.0" y="288.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">one force</text>
+<text x="262.0" y="356.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">three,</text>
+<text x="262.0" y="373.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">with a clause</text>
+<circle cx="350.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="367.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="384.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="401.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="418.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<text x="384.0" y="142.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
+<text x="384.0" y="184.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">yes</text>
+<text x="384.0" y="236.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">none</text>
+<circle cx="472.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="489.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="506.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="523.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="540.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<text x="506.0" y="142.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
+<text x="506.0" y="184.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">up to a sign</text>
+<text x="506.0" y="236.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">four</text>
+<text x="506.0" y="288.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">the three</text>
+<text x="506.0" y="305.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">known ones</text>
+<text x="506.0" y="356.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">three,</text>
+<text x="506.0" y="373.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">with a clause</text>
+<circle cx="594.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="611.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="628.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="645.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="662.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<text x="628.0" y="142.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">3</text>
+<text x="628.0" y="184.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">yes</text>
+<text x="628.0" y="236.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">none</text>
+<circle cx="716.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="733.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="750.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="767.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="784.0" cy="112.0" r="6" fill="none" stroke="var(--s1)" stroke-width="1.8"/>
+<text x="750.0" y="142.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
+<text x="750.0" y="184.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">up to a sign</text>
+<text x="750.0" y="236.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">two or four</text>
+<text x="750.0" y="288.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">SU(4) and</text>
+<text x="750.0" y="305.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">a charge</text>
+<text x="750.0" y="356.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">more than</text>
+<text x="750.0" y="373.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">three</text>
+<circle cx="838.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="855.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="872.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="889.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<circle cx="906.0" cy="112.0" r="6" fill="var(--s1)" stroke="var(--s1)" stroke-width="1.8"/>
+<text x="872.0" y="142.0" font-size="12" fill="var(--muted)" text-anchor="middle" font-weight="400">5</text>
+<text x="872.0" y="184.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">yes</text>
+<text x="872.0" y="236.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">four</text>
+<text x="872.0" y="288.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">one force</text>
+<text x="872.0" y="356.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">three,</text>
+<text x="872.0" y="373.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">nothing else</text>
+<text x="500.0" y="416.0" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="400">Two of five gives the known forces at once, but then the whole adds up only up to a sign. The turn can do one or the other, not both.</text>
+<text x="500.0" y="438.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">Three with all five turned, and not six, if a wave and its opposite are one thing.</text>
+<text x="500.0" y="460.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2091, one_turn.py; the odd changes of places that stand are taken as matter; no value is compared with data; 0 of 19</text>
+</svg>

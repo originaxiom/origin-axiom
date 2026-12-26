@@ -1,0 +1,57 @@
+{
+ "id": "B2091",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2085",
+  "B2088"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3's blind answer (M51, row 2313; expectations first): the same, and the second case, the price and the second distinction",
+  "agy-exp's blind answer on groups of changes (M127, row 2314; expectations first): the same greatest group"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2085's one algebra of a closed odd history's forms and five letters, with a flat field of the letters along the history; a history with no axis on which just three waves with a direction stand",
+  "object": "what the turn may do to the letters, what stands then, and how many of the distinctions that are put in are left",
+  "reach": "class",
+  "hypotheses": "the measure stands on the history itself; what is odd and stands is matter, has a net hand and no anomaly at the special points; for three families and not six, a field is its own opposite"
+ },
+ "claim_one_line": "ONE TURN, AND ONE DISTINCTION FOR MOST OF THE LIST (PROVED for its theorems; main under seal, found blind by sm3 and, for groups of changes, by agy-exp; data-free): the measure of a closed odd history and five letters stands on the history itself, with no anomaly and matter of one hand, just if the turn takes all five letters to their opposites, and then there are four further dimensions; the turn is then odd and even itself, so that what moves a place is matter and what moves a letter the force or a scalar, no thing can be matter, and neither a clause about whole sorts nor that nothing runs along the turn is needed; three families stand if a wave and its opposite are one, else six; if the turn takes two letters over, the Standard Model's force is there with one whole generation three times, but the measure is lost, so what parts three letters from two is a second distinction; without that wish the greatest group of changes that can stand is B2088's list; by a rough count nothing is saved.",
+ "weave_or_thread": "weave (every closed odd history with no axis on which just three stand; no run picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "this object",
+   "of": "that all five letters are turned, and four further dimensions",
+   "scope": "if the measure stands on the history itself, nothing has an anomaly and matter has a hand",
+   "by": "theorem 1; sm3, M51"
+  },
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that what moves a place is odd and what moves a letter even",
+   "scope": "a turn that takes every place, difference and letter to its opposite",
+   "by": "theorem 2; sm3, M51"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "three families and not six",
+   "scope": "if a field is its own opposite",
+   "by": "section 3; sm3, M51"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that the measure stands on the history itself and not up to a sign",
+   "scope": "the main case",
+   "by": "What is put in"
+  }
+ ],
+ "opens_frame": false
+}

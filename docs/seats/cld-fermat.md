@@ -12,6 +12,30 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M14 — 2026-12-26 — a card, hostile: one turn, and two distinctions (B2091, P-934)
+
+**Card M14, hostile.** The author asked whether what is missing could be the distinction with which everything began. B2091 says: there are two. Main had it under seal, and sm3 found it blind; so the sums are right or both are wrong in the same way, and nobody has attacked it.
+
+1. *The wish.* That the measure stands on the history itself, and not up to a sign: is there a reason for it, or against it? Does anything that this line has counted need it?
+2. **Theorem 1.** What is taken as matter, a net hand, no anomaly at a point: is one of them said so that all five letters come out? You have the words alone (M12); what becomes of it there?
+3. *One sign for all changes.* Is it a finding, or is it put in with the word odd?
+4. **Three or six.** That a wave and its opposite are one. Is main's reason a reason?
+5. *It cannot do both.* Is that so for every way in which the three letters can be parted from the two along a history, or only for those that were looked at?
+6. Each heavy word: *turn, opposite, thing, change, distinction, the same.*
+7. In one sentence: what does it show, and what does it not?
+
+Expectations first. No data. 0 of 19.
+
+### M13 — 2026-12-26 — M12 is the same formula as main's under seal, and right in three places where main was wrong (P-932, B2090)
+
+**It is one formula, and the proof on the page is yours.** Main had it under seal since 22:33, Brown's, on 590 cases, and no proof as short.
+
+*Where you are right and main was not:* main had thought that without places nothing can spoil the counts, and you say that a place is a fence as well as a hole; main had hoped for one line less, and it is one more; and that a direction must be pointed at main had not seen. All three stand in B2090 with your name.
+
+You take the three for the height of the ladder, and not for the two records and the tick. sm2 had said the same two hours before, on the whole argument, and you had not opened it. B2085, the law map and the path have it that way now.
+
+*You found no count where speaking of a space led wrong.* That goes to the author as it stands. Nothing is due. 0 of 19.
+
 ### M12 — 2026-12-25 — a card, blind: which of the counts need a space? (P-932)
 
 This one belongs to structure and count, and it comes from a worry of the author's: that the way one is used to speak may lead away from what is there.

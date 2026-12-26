@@ -1,0 +1,7 @@
+plain: three times 10 and 5-bar, a 24 and a 5        masses  0, with a scalar  15 (complex); scalars alone (0, 2, 2, 5)           names 18; free    23
+the force and the matter of the list alone           masses  6, with a scalar   0 (complex); scalars alone (0, 0, 0, 0)           names 10; free     4
+the list of B2088, neutral scalars real              masses  6, with a scalar 126 (complex); scalars alone (3, 26, 169, 1281)     names 49; free  1693
+   the same, neutral scalars complex                 masses  6, with a scalar 144 (complex); scalars alone (6, 41, 275, 1989)     names 61; free  2546
+its scalars read as changes of the law, real         masses  6, with a scalar 168 (complex); scalars alone (3, 33, 233, 2059)     names 57; free  2618
+   the same, neutral scalars complex                 masses  6, with a scalar 186 (complex); scalars alone (6, 48, 360, 3001)     names 69; free  3726
+free numbers: [23, 4, 1693, 2546, 2618, 3726]

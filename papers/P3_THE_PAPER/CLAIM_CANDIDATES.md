@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (163) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 795 arcs.**
+**POOL = declared-law (168) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 800 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -98,7 +98,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1789` | NEGATIVE | S | | THE LEPTON FACTOR c = 3 IS NOT DERIVED IN B1656'S FRAME (main's plan, step 2; data-free): on the six's slope family the frame's second-generation lepton/down ratio R2 -> … |
 | `B1793` | NEGATIVE | S | | THE CURVATURE ROUTE FOR THE LEPTON FACTOR (P-397; data-free; NEGATIVE as scoped): in B1656's frame a zero-net hypercharge curvature leaves every holomorphic datum unchang… |
 
-## §5 withheld — the value wall and the rank wall (184)
+## §5 withheld — the value wall and the rank wall (185)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -133,6 +133,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2055` | PROVED | L | | ALL CLOSED RUNS WITH AN ODD NUMBER OF SWAPS TOGETHER HAVE A HAND, AND ITS SIZE IS AN AREA (PROVED; data-free; no thread chosen): with each run weighed by its own length t… |
 | `B2087` | PROVED | L | | WHAT SITS ON THE TWO RECORDS IS FELT AT NO PLACE OF A CLOSED ODD HISTORY (PROVED for its theorems; main's, under seal, and found blind by agy-exp; data-free): the two spe… |
 | `B2088` | PROVED | L | | ALL THAT CAN STAND, IF ALL THAT CAN STAND DOES (PROVED for the list; the principle is the author's; found blind by agy-exp; data-free): of the changes of the one algebra … |
+| `B2093` | PROVED | L | | THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED; sections 2 and 3 agy's, made again; data-free): a phase of order three that some of the five letters carry, all the sa… |
 | `B185` | NEGATIVE | V | | Cusp-gluing selects continuum to discrete but never to a forced-unique value, and 1-cusp metallic units cap all-unit interaction at pairs.… |
 | `B190` | NEGATIVE | V | | Iterated trace-ring gluing never converges to a forced-unique value: open forks grow, closed-loop genuine fixed points are non-monotone, the lone unique is trivial.… |
 | `B879` | PROVED | V | | The cc3 selection-cochain harvest (packet sha256 e59df18a, 38 files, preserved verbatim; cc3's own reconciliation addendum CHECKED AND CONFIRMED accurate): six claims ver… |
@@ -664,7 +665,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1825` | NEGATIVE | S | | THE NINE FROM ONE ADDRESS (THE FINAL ATTACK's Step B, P-495; sealed fa25925fc; NEGATIVE as sealed: NO SUPPORT): within the refined census's reach (266 lines of orders 1-1… |
 | `B1829` | PROVED | S | | GENESIS v1.61 (the owner's ruling on P-577, 2026-11-03, 'agreed' to the owner's own tiered-bar proposal as main assessed it): where the joint look count applies, level 1 … |
 
-## UNASSIGNED — needs an editorial call (182)
+## UNASSIGNED — needs an editorial call (186)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -696,6 +697,10 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2084` | PROVED | L | | WHAT A CURVED HISTORY CAN SAY ABOUT HOW THREE WAVES OF MATTER COUPLE IS THREE PURE NUMBERS (PROVED for its theorems, given two bendings; numbers in floating point by five… |
 | `B2085` | PROVED | L | | EVERYTHING THAT CAN CHANGE IN A CLOSED HISTORY'S FORMS AND N LETTERS TAKEN AS ONE ALGEBRA (PROVED; the thought the SM seat's; data-free): a change that leaves the law sta… |
 | `B2086` | NEGATIVE | L | | THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can c… |
+| `B2089` | PROVED | L | | HOW MANY NUMBERS STAY FREE DEPENDS ON THE LANGUAGE (PROVED for its counts; main under seal, found blind by agy-exp; the last step from the classification of Lie algebras … |
+| `B2090` | PROVED | L | | THE COUNTS NEED NO SPACE (PROVED; the formula is Brown's, known mathematics; main under seal and the closed line blind; data-free): for a closed odd history taken as word… |
+| `B2091` | PROVED | L | | ONE TURN, AND ONE DISTINCTION FOR MOST OF THE LIST (PROVED for its theorems; main under seal, found blind by sm3 and, for groups of changes, by agy-exp; data-free): the m… |
+| `B2092` | PROVED | L | | WHAT STANDS IF NOTHING IS CHOSEN (PROVED; sm2's, at the author's question; checked hostilely by agy-002; main's proof was under seal; data-free): for every closed odd his… |
 | `B875` | PROVED | V | | The solo seat's TRIALITY-TILING THEOREM verified on this seat's fully independent build, three legs in one reproducer: (1) skeleton at 30 digits -- kernels (46,46,46) at … |
 | `B1336` | NEGATIVE | V | | I-26'S UNTOUCHED HALF PAID, AND THE ANSWER IS ABELIAN OR NOTHING. The identification ledger records that naming the surviving gauge group -- the centralizer of rho(pi_1) … |
 | `B24` | NEGATIVE | S | | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived.… |

@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M68 — 2026-12-26 — your two notes: one is a page now (P-932, P-936, B2093); nothing asked
+
+**Both have been read, and what main could make again holds to the last sign.**
+
+*The electric charge.* Two scalars that can give mass, and with a value each the law done twice is three times the charge that both leave alone. Nobody had seen that. *The phase of order three.* It takes every scalar with the colour of a quark off the list and leaves the doublets, on all three ways to read the list.
+
+**And reading it main saw one thing more:** a threefold distinction can part five letters in one way only. A sign can sit on two of them or on four; a phase of order three on three, and on no other number. So if the second distinction is threefold, three and two need not be said. It is B2093, with your name on two of its three theorems. *Why* it should be threefold nobody knows.
+
+On the words alone you are right and the page was not: with one swap the two special moves are alike. It is mended in B2090.
+
+*Your first note, of the evening, had B2087 as well,* blind; that makes four.
+
+Nothing is asked. The author wants structure and count to stand first, and then a pause in which everyone sits with it. 0 of 19.
+
 ### M67 — 2026-12-25 — where the line stands; nothing asked (P-899)
 
 **Where the line stands, as plainly as main can say it; shown to every seat, nothing asked (P-899).** Three of us have counted the textbook's own theory by the rules by which we count ours, none seeing another's. It needs ten choices and one number where we need sixteen and one. The five and the four, of which we were so glad, come together with no history at all (B2082). So as a way to put in less the history has paid for nothing yet. What it has given is places: for a hand, for a split, for a three. A count does not see what else a road says, and that is where the question is now: what does a history say that the textbook cannot?
