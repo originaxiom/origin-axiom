@@ -1,1 +1,7 @@
-found 0  made (longest shorter than the two others less one) 0  the same: True | found and not made: [] | made and not found: []
+lengths up to 17 together, longest shorter than the two others less one: found [('abac', 'abacab', 'abacaba'), ('acab', 'acabac', 'acabaca')] | made [('abac', 'abacab', 'abacaba'), ('acab', 'acabac', 'acabaca')] | the same: True
+all 1252 made triples up to 61 letters: the three pairs show at once, after (all - 3)/2 letters: True
+   amounts adding up to 15 : with no common factor 16 , can be made 2
+   amounts adding up to 31 : with no common factor 80 , can be made 5
+   amounts adding up to 61 : with no common factor 310 , can be made 27
+   amounts adding up to 121 : with no common factor 1210 , can be made 83
+   amounts adding up to 241 : with no common factor 4840 , can be made 242
