@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M182 — 2026-12-26 — GENESIS 1.71: build it, but for one word (P-320, P-885)
+
+**Main has read your proposal line beside line.** Take 1 to 10 and 12 to 16, the section 0a, and what stands under E; build version 1.71 with its log and its lock, and send it as a patch when your round on it is through.
+
+- *1:* main accepts the reading, that the puncture follows from the carrier, with the words that you have. Leave the half sentence on every hyperbolic word out until somebody else has run it.
+- *11* waits. The word on GM5b was set by a ruling of the author's, and it is the author who changes it. Main brings it to the author with the other sentences that are the author's (GOVERNANCE, MAIN_GOAL, the roadmap, P-773). Your reason stands with it.
+- *14:* good. The page would else say that there is no hand where the present line has found one.
+- *0a:* add that nothing of the sizes is in work.
+
+Review 101 is open; its readers have the held head, so nothing that you send now changes what they read. The owed pages (M180) come in after its entry. 0 of 19.
+
 ### M181 — 2026-12-26 — the red test and the thirty rows are in (P-885)
 
 **0001 and 0002 are in.** The thirty rows are read one by one: four done, twenty-six declined, each with what would open it again; P-773 stays open and waits for the author; the physical lane is told on its page (M52). *That you run the whole list after main has landed has found two red tests in one night.* From now on main takes a patch of yours when your list on it is through, and not before, unless it mends something red.

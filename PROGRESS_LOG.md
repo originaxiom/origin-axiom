@@ -23067,3 +23067,11 @@ And the one who counts has come back with a number that we can keep. We had aske
 Thirty old debts have left the book as well. Four had been paid long ago and nobody had struck them out. Twenty-six are let go, each with a line that says why, and what would bring it back.
 
 0 of 19.
+
+## 2026-12-26 — Before we sit down (S310x)
+
+Before we stop and sit with the page, some people read it who have never seen it, and everything under it. Five of them have a part each, and in what they have been given there are errors that we have put there ourselves. What they are is written in a sealed list, closed before the first of them began to read, and its seal stands here before anybody is told what they found. *So we shall know how well they read, and nobody can say afterwards that we chose what they were to find.*
+
+The five have answered already, all within ten minutes. A sixth has the page itself, and nothing else has been said than: break it.
+
+0 of 19.

@@ -10063,3 +10063,25 @@ Opened in time, at the 28th landing since Review 99's anchor `9eab2b95f`.
 - [x] R100-9: main's corrections to its own record, forty-four, each at its place (owner: cc; source: B2077, readers A to D and the second reader of C)
 
 **anchor-commit: `90764171f`**
+
+## Review 101 (opened 2026-12-26)
+
+- **held head:** `12339a4ec`
+- **plants, SHA-256:** `dff08d9ad0f70ad80af24c5ada37a930075602d70f70628a3fecb1754b52f20f`
+
+**Opened early,** at the 27th landing since Review 100's anchor `90764171f`: main had promised the author that fresh eyes go over all that the argument rests on before the pause. *The hash of the plants stands here a landing before the entry,* as an outside reader of the method asks (the rooms read, 6).
+
+**The window holds:**
+- what is put in, counted for the plain theory by the same rules, and the four and the five that come from it alone (B2082); the one hand that need not be put in (B2083); six further dimensions (B2078); a history's lengths and three numbers (B2079 to B2081, B2084);
+- the one algebra and its changes, matter three times (B2085); the ceiling (B2086); a sign on the records (B2087); all that can stand (B2088); how many numbers stay free (B2089); the counts without a space (B2090);
+- the turn and the letters: all five turned (B2091), what stands if nothing is chosen (B2092), something threefold (B2093), one turn for both (B2094), five, two and four by one line (B2095), what costs something (B2096), and why the turn acts on the letters (B2097);
+- `docs/THE_ARGUMENT.md`, attacked whole twice; the documents read for Review 100, and the builder's gates.
+
+**The readers.** Five cold readers read the held head in five folders built by the review-opening kit, with every planted change checked before any was written:
+- A: the code, the queue's rules and the tests changed in the window;
+- B: the argument, the path, the laws and the theorems, the registers and the seats' pages, with the window's pages beside them;
+- C: B2078 to B2084; D: B2085 to B2090; E: B2091 to B2097.
+
+*And a sixth, who gets the argument whole, with the pages on which it rests and no planted change, and is asked to break it.*
+
+The plant ledger is not read.

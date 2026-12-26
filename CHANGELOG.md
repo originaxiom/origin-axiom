@@ -1,5 +1,10 @@
 # Changelog
 
+## S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)
+
+- Opened early, at the 27th landing since Review 100's anchor, before the pause: held head `12339a4ec`, the hash of the plants a landing before the entry.
+- Note M182 (the builder): GENESIS 1.71 to be built from its proposal, but for one word that is the author's.
+
 ## S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)
 
 - **B2097** (PROVED; main under seal, agy-exp blind, M134, row 2329): with one spin in all directions, the letters' among them, a turn of a history's three takes every letter to its opposite, and cannot act otherwise; a field that is its own opposite asks the turn to take an odd number over. A reason for the way of the argument in which all letters are turned, and none for the other.

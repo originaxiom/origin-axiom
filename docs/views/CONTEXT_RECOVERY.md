@@ -174,6 +174,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
 - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
 - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
@@ -181,11 +182,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
 - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
 - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
-- “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S310w, with B2097 (PROVED), no run chosen).** *Why should the turn do something to the letters? (P-939, one of the three reasons that were missing.)* **If letters are directions of a spin like all others, a turn of a history's three takes every letter to its opposite, and cannot do otherwise; and if a field is its own opposite the turn cannot leave them alone** (main under seal; agy-exp blind, with the same before it had run anything). That is the way of the argument in which all five are turned: the whole adds up, one force is left, and what parts it is put in. For the way in which two are turned, and the known forces are there, no reason is known. **So the two ways dif…”
+“LATEST (2026-12-26, S310x; Review 101 is open).** Opened early, at the 27th landing, so that fresh eyes go over all that the argument rests on before the pause: five cold readers with seventeen planted changes, sealed (SHA-256 dff08d9ad0f7...), and a sixth who gets the argument whole and is asked to break it. The held head is `12339a4ec`. GENESIS 1.71 is to be built from the builder's proposal, but for one word that is the author's. Out besides: M57 (B2097, hostile), M162 (strict: the third way), M14 (B2091, hostile). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
