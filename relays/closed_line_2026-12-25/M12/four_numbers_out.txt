@@ -1,0 +1,20 @@
+FFFFF: 26 solutions found from 130 starts, 0 too rough to read and left out; the shortest loop of the space (SnapPy) 1.0081
+   M M* = -1   stands (0, 1, 0, 1)   net -2, by the formula -2   1 of them, some short word is a mere turn
+   M M* = -1   stands (0, 2, 0, 0)   net -2, by the formula -2   1 of them, no short word is a mere turn; shortest word 1.0081, the space itself
+   M M* =  1   stands (1, 0, 1, 0)   net  2, by the formula  2   24 of them, some short word is a mere turn
+DECISIVE: the net is the formula's for every solution: yes
+LFLFLF: 24 solutions found from 200 starts, 0 too rough to read and left out; the shortest loop of the space (SnapPy) 0.7430
+   M M* = -1   stands (0, 1, 0, 1)   net -2, by the formula -2   5 of them, some short word is a mere turn
+   M M* = -1   stands (0, 2, 0, 0)   net -2, by the formula -2   1 of them, no short word is a mere turn; shortest word 0.7430, the space itself
+   M M* =  1   stands (1, 0, 1, 0)   net  2, by the formula  2   18 of them, some short word is a mere turn
+DECISIVE: the net is the formula's for every solution: yes
+LFFLFFF: 13 solutions found from 110 starts, 2 too rough to read and left out; the shortest loop of the space (SnapPy) 0.4490
+   M M* = -1   stands (0, 1, 0, 1)   net -2, by the formula -2   3 of them, some short word is a mere turn
+   M M* =  1   stands (0, 0, 2, 0)   net  2, by the formula  2   1 of them, no short word is a mere turn
+   M M* =  1   stands (0, 0, 2, 0)   net  2, by the formula  2   1 of them, some short word is a mere turn
+   M M* =  1   stands (1, 0, 1, 0)   net  2, by the formula  2   8 of them, some short word is a mere turn
+DECISIVE: the net is the formula's for every solution: yes
+LLFFFFF: 11 solutions found from 110 starts, 0 too rough to read and left out; the shortest loop of the space (SnapPy) 0.2410
+   M M* = -1   stands (0, 1, 0, 1)   net -2, by the formula -2   1 of them, some short word is a mere turn
+   M M* =  1   stands (1, 0, 1, 0)   net  2, by the formula  2   10 of them, some short word is a mere turn
+DECISIVE: the net is the formula's for every solution: yes

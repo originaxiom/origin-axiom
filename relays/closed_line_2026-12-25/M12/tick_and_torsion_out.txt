@@ -1,0 +1,2 @@
+the tick, four numbers with T as 1, -1, -1, -1: goes with the ladder True, stands (1, 0, 0, 3), net -2, by the formula -2
+on every odd run of up to eight letters the rules leave t t classes of words, t the trace: True

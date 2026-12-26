@@ -1,0 +1,8 @@
+one number, nothing done to it: 42 odd runs, on the four rungs stands [(1, 0, 0, 0)]; 43 even runs, net [0]
+the same with T to the power 4, 6, 8, 10 nothing: 160 cases, stands [(1, 0, 0, 0)]
+every phase on the records that the run keeps: 714 on 42 runs; net [1]; stands without a phase [(1, 0, 0, 0)], with one [(0, 0, 1, 0)]
+the three signs of two records, T as -1: left alone                                       5 runs ['(-3, (0, 3, 0, 0))']
+the three signs of two records, T as -1: turned by a third: T T is not nothing on them   12 runs []
+the three signs of two records, T as -1: two exchanged                                   25 runs ['(-1, (0, 1, 0, 0))', '(-1, (0, 2, 1, 0))']
+every way in which the words move four things about, with T and with -T: 5660 on the odd runs of up to six letters; nets [-4, -2, 0, 2, 4], each as the formula has it
+DECISIVE: the ladder is one, T goes with it, and the net is (tr V(T) + tr V(T l))/2 in every case: yes
