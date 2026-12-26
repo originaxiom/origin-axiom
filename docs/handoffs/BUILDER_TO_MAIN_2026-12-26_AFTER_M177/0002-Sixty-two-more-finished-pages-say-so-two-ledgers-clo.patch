@@ -1,0 +1,1174 @@
+From 2393f80306c7a3551f18c3919a3dbf719160d699 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 02:28:16 +0000
+Subject: [PATCH 2/2] Sixty-two more finished pages say so; two ledgers closed;
+ a review states its slow tests and its looks (main's M177)
+
+---
+ CHANGELOG.md                                  | 10 ++++++++
+ CLAIMS.md                                     |  4 ++--
+ PROGRESS_LOG.md                               |  6 +++++
+ docs/AUDIT_2026-07-05.md                      |  3 +++
+ docs/BANKING_PROTOCOL.md                      |  3 ++-
+ docs/CLOSURE_2026-07-05.md                    |  3 +++
+ docs/CLOSURE_2026-07-11.md                    |  3 +++
+ docs/CLOSURE_MASTERPLAN.md                    |  3 +++
+ docs/CLOSURE_PROGRAM.md                       |  3 +++
+ docs/CODEX_AUDIT_RESPONSE_2026-07-12.md       |  3 +++
+ docs/CONSISTENCY_CAMPAIGN.md                  |  3 +++
+ docs/CROSS_SESSION_2026-06-11_disposition.md  |  3 +++
+ docs/CRYSTALLIZATION_2026-07-09.md            |  3 +++
+ docs/DERIVATION_RECORD.md                     |  3 +++
+ docs/FIELD_EXPLORATION_REPORT.md              |  3 +++
+ docs/GRAND_COMPUTATION_LEDGER.md              |  3 +++
+ docs/GRAND_COMPUTATION_v0.md                  |  4 ++++
+ docs/LISTENER_MAP_SPEC.md                     |  3 +++
+ docs/LITERATURE_CONTEXT_2026-07-15.md         |  3 +++
+ docs/LITERATURE_GAUGE_SM_2026-07-13.md        |  3 +++
+ docs/LITERATURE_SWEEP2_2026-07-13.md          |  3 +++
+ docs/MAINS_PLAN.md                            |  3 +++
+ docs/MAIN_GOAL_HISTORY.md                     |  3 +++
+ docs/OPEN_ITEMS_2026-09-05.md                 |  4 ++++
+ docs/PARAMETER_CLOSURE_MASTERPLAN.md          |  3 +++
+ docs/PHASE1_WRAP.md                           |  3 +++
+ docs/README_HISTORY.md                        |  3 +++
+ docs/REBASE_2026-07-12.md                     |  3 +++
+ docs/REBASE_2026-07-16.md                     |  3 +++
+ .../RECONTEXT_AUDIT_AND_MASTERPLAN_2026-07.md |  3 +++
+ docs/ROADMAP_TOE.md                           |  3 +++
+ docs/SESSION3_SYNTHESIS.md                    |  3 +++
+ docs/STRATEGIC_SYNTHESIS.md                   |  3 +++
+ docs/STRATEGY_2026-09-05.md                   |  3 +++
+ docs/STRUCTURE_TO_NATURE_MASTERPLAN.md        |  3 +++
+ docs/THEOREM_LEDGER.md                        |  4 ++--
+ docs/THE_BANG_PROGRAMME.md                    |  3 +++
+ docs/THE_CHAIN_STATUS.md                      |  3 +++
+ docs/THE_COMPLETION_MAP.md                    |  3 +++
+ docs/THE_COUNT_2026-11-06.md                  |  3 +++
+ docs/THE_CROSSINGS_CENSUS_2026-10-13.md       |  3 +++
+ docs/THE_CROSSING_2026-10-07.md               |  3 +++
+ docs/THE_DERIVED_STRUCTURE_FOR_REVIEW.md      |  3 +++
+ docs/THE_END_TO_END_CHAIN.md                  |  3 +++
+ docs/THE_FIFTH_FORCE_QUESTION_2026-10-06.md   |  3 +++
+ docs/THE_FINAL_ATTACK_2026-10-29.md           |  3 +++
+ docs/THE_FORCED_AND_THE_FREE.md               |  3 +++
+ docs/THE_FOUNDATION_LOCK_PLAN.md              |  3 +++
+ docs/THE_FOUR_FORCES.md                       |  3 +++
+ .../THE_GENERATION_LANE_AUDITED_2026-10-07.md |  3 +++
+ docs/THE_INTEGRATION_CENSUS_2026-10-13.md     |  3 +++
+ docs/THE_PATTERN_MEDITATION.md                |  3 +++
+ docs/THE_PATTERN_MEDITATION_2.md              |  3 +++
+ docs/THE_PRICE_OF_THE_NINETEEN.md             |  3 +++
+ docs/THE_PROGRAMME_SO_FAR.md                  |  3 +++
+ docs/THE_REMAINING_MATH.md                    |  3 +++
+ docs/THE_REREAD_2026-10-06.md                 |  3 +++
+ docs/THE_ROAD.md                              |  3 +++
+ docs/THE_ROLES_ACCOUNTING.md                  |  3 +++
+ docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md     |  3 +++
+ docs/THE_STATE_2026-09-06.md                  |  3 +++
+ docs/THE_SWEEP_OF_2026-11-14.md               |  3 +++
+ docs/THE_TOOLS_AND_THE_DESK_2026-10-29.md     |  3 +++
+ docs/THE_WHY_CAMPAIGN.md                      |  3 +++
+ docs/THREE_GENERATIONS_RESEARCHED.md          |  3 +++
+ docs/TRACE_SELECTOR_THEOREM.md                |  3 +++
+ docs/UNIFIED_STATE.md                         |  3 +++
+ docs/progress/REVIEW_TEMPLATE.md              |  6 +++++
+ docs/views/CONTEXT_RECOVERY.md                |  2 +-
+ scripts/checks/doc_currency.py                | 10 ++++----
+ scripts/gates/gates.py                        |  3 +++
+ scripts/review/documents.py                   | 13 ++++++----
+ tests/test_doc_currency_gate.py               |  5 +---
+ tests/test_documents_read.py                  |  8 ++++---
+ tests/test_retired_pages.py                   | 24 ++++++++++++++-----
+ 75 files changed, 256 insertions(+), 30 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index f7c978370..e52d132d7 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,15 @@
+ # Changelog
+ 
++## S310s SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)
++
++- **58 plans, states and censuses of May to November** are retired in place, each with what holds today; four surveys of the literature stay in use as reading, and their line says so. Three finished pages are sealed
++  texts and get no line (`SEALED` in `scripts/review/documents.py`).
++- **`CLAIMS.md` is closed at P70 and `docs/THEOREM_LEDGER.md` at C57:** `docs/THEOREM_REGISTRY.md` and `docs/LAW_MAP.md` have taken their place. No debt of `doc-currency` is left, of nine. `GOVERNANCE.md` still calls
++  `CLAIMS.md` the living ledger; that sentence is the author's.
++- **The registers that make claims have a room:** identifications, falsifiers, what would count, the bar, the Standard Model's specification, open problems, and four pages more. Of 125 pages in no room 45 are left.
++- **From Review 101 on an entry states `slow-lane:` and `looks:`** (the review template, items 10 and 11; the gate `review-core`). OWED with a day is an answer, and silence is not.
++- Tests: `tests/test_retired_pages.py` reads every page that is marked.
++
+ ## S310s THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)
+ 
+ - `papers/P3_THE_PAPER/verification_package/MANIFEST.json` and `.md` built again: the manifest lists for each record of the paper every test that names it, and
+diff --git a/CLAIMS.md b/CLAIMS.md
+index cb096ccd5..48a8e17fc 100644
+--- a/CLAIMS.md
++++ b/CLAIMS.md
+@@ -1,6 +1,6 @@
+ # Origin Axiom — Claims Ledger
+-
+-> *[2026-12-26: this ledger goes to P70, and its newest result is B904's. Theorems since then are in `docs/THEOREM_REGISTRY.md`, laws in `docs/LAW_MAP.md`, and what the work claims now in `docs/THE_ARGUMENT.md`. Whether it is closed or brought up is open (P-885).]*
++<!-- doc-currency: frozen -->
++> *[CLOSED 2026-12-26 at P70, and kept as written (main's M177). Its newest result is B904's. Theorems since then are in `docs/THEOREM_REGISTRY.md`, laws in `docs/LAW_MAP.md`, and what the work claims now in `docs/THE_ARGUMENT.md`.]*
+ 
+ **This is the living source of truth for what the project claims.** It is governed by
+ `GOVERNANCE.md`. Every result must appear here with an ID, a status label, and an evidence
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index c59e6d07f..05873c02d 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23005,3 +23005,9 @@
+ **What happened.** The paper travels with a list of everything that vouches for it. We had added one more voucher and not written it on the list, and a check at the door stopped us.
+ 
+ **What changed.** It is on the list.
++
++## 2026-12-26 — The attic (S310s)
++
++**What happened.** After the ten pages we went up to the attic. There were sixty-five more, plans and pictures of the summer and the autumn, and nothing on them said that they were old.
++
++**What changed.** A small label on each, and none was thrown away. Three are sealed letters; on those we wrote nothing.
+diff --git a/docs/AUDIT_2026-07-05.md b/docs/AUDIT_2026-07-05.md
+index 81560a8e7..2ebde27ed 100644
+--- a/docs/AUDIT_2026-07-05.md
++++ b/docs/AUDIT_2026-07-05.md
+@@ -1,5 +1,8 @@
+ # Repo audit — 2026-07-05 (the owner's two-goal audit)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** an audit of July 2026. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ *Goal 1: find what is stale / incomplete / redundant / erroneous. Goal 2: find uncomputed
+ leads now unblockable by data we already have, plus hints for the paths that emerge from
+ negatives. Four inputs reconciled here: three in-repo auditors (hygiene / correctness / leads)
+diff --git a/docs/BANKING_PROTOCOL.md b/docs/BANKING_PROTOCOL.md
+index 40aca56f8..0a65614ed 100644
+--- a/docs/BANKING_PROTOCOL.md
++++ b/docs/BANKING_PROTOCOL.md
+@@ -48,7 +48,8 @@
+ 13. **`docs/RETRACTED_PHRASES.md`** — a retraction is not complete until its phrase is registered
+     and the sweep is clean. *Retracting a claim does not retract its instances.*
+ 14. **Kill graph** — every `NEGATIVE` arc routed, with `kill_form`, `hatch`, `revival_score`.
+-15. **`CLAIMS.md`** — only if it passes Gate 5. Structure, never SM values.
++15. **`docs/THEOREM_REGISTRY.md`** — a theorem or a law gets its row there. *(Until 2026-12-26 this was `CLAIMS.md`, which is closed at P70; Gate 5 stands.
++    Structure, never SM values.)*
+ 
+ ### D. Regenerate and verify
+ 16. `python3 scripts/atlas/atlas.py` · `python3 scripts/views/generate.py`
+diff --git a/docs/CLOSURE_2026-07-05.md b/docs/CLOSURE_2026-07-05.md
+index f25516699..1b1954b98 100644
+--- a/docs/CLOSURE_2026-07-05.md
++++ b/docs/CLOSURE_2026-07-05.md
+@@ -1,5 +1,8 @@
+ # THE CLOSE — origin-axiom, 2026-07-05
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the close of a phase of July 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *The single entry point for: what this program is, what it found, and what is ready for outside
+ eyes. Written at the terminus of the Seam–E₆ Bridge campaign, after a three-reader whole-repo
+ sweep. Firewalled throughout — nothing here promotes to `CLAIMS.md`.*
+diff --git a/docs/CLOSURE_2026-07-11.md b/docs/CLOSURE_2026-07-11.md
+index dd0c4a161..207211d8a 100644
+--- a/docs/CLOSURE_2026-07-11.md
++++ b/docs/CLOSURE_2026-07-11.md
+@@ -1,5 +1,8 @@
+ # THE CLOSURE — 2026-07-11 (the two-seat verdict)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a verdict of July 2026 on what was then closed. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ > The unified terminal document of the program's negative closure, folding **two independent seats** that
+ > reached the same position by different routes:
+ > - **the CC seat** — the Physics Verdict Campaign (B511) + the Re-Mining Campaign (B519), this trunk;
+diff --git a/docs/CLOSURE_MASTERPLAN.md b/docs/CLOSURE_MASTERPLAN.md
+index 9476ecba4..b07727803 100644
+--- a/docs/CLOSURE_MASTERPLAN.md
++++ b/docs/CLOSURE_MASTERPLAN.md
+@@ -1,5 +1,8 @@
+ # THE CLOSURE MASTERPLAN — the path from here to the sealed capstone
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *2026-07-24. Built on verdicts only. Standing discipline: prereg-first, binding gates,
+ two-outcome design, adversarial verify-before-bank, the B774 chord discipline, Gate 5 /
+ Gate 5-Q absolute, decadal reviews, three-seat scrutiny (scouts propose, cc verifies,
+diff --git a/docs/CLOSURE_PROGRAM.md b/docs/CLOSURE_PROGRAM.md
+index b881ba015..771bc2d48 100644
+--- a/docs/CLOSURE_PROGRAM.md
++++ b/docs/CLOSURE_PROGRAM.md
+@@ -1,5 +1,8 @@
+ # THE CLOSURE PROGRAM (DRAFT — merged design; launches on the owner's go after cc3's close-out)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a draft plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *cc, 2026-07-23. The merged plan: cc's phase-gated design + the courier's handoff, received
+ under the standard gate. The courier's tiers are absorbed where they survive; the
+ adjudication notes below record what changed and why. Phase gates = owner checkpoints;
+diff --git a/docs/CODEX_AUDIT_RESPONSE_2026-07-12.md b/docs/CODEX_AUDIT_RESPONSE_2026-07-12.md
+index 3bc150793..4ef84161a 100644
+--- a/docs/CODEX_AUDIT_RESPONSE_2026-07-12.md
++++ b/docs/CODEX_AUDIT_RESPONSE_2026-07-12.md
+@@ -1,5 +1,8 @@
+ # Response to Codex Documentation Audit (2026-07-12)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** an answer to an audit of July 2026. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ Codex audited commit 79933f0 (main at time of audit). 1,169 tracked documentation artifacts
+ (~1.06 million words). This document evaluates each finding.
+ 
+diff --git a/docs/CONSISTENCY_CAMPAIGN.md b/docs/CONSISTENCY_CAMPAIGN.md
+index 23dca5f3a..f7b623488 100644
+--- a/docs/CONSISTENCY_CAMPAIGN.md
++++ b/docs/CONSISTENCY_CAMPAIGN.md
+@@ -1,5 +1,8 @@
+ # THE CONSISTENCY CAMPAIGN
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a campaign of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ **Opened 2026-08-31 (B1229's method flip). Owner: *"craft a campaign and do it properly."***
+ **Gate 5 absolute throughout. Every cell is TWO-OUTCOME and both outcomes are bankable.**
+ 
+diff --git a/docs/CROSS_SESSION_2026-06-11_disposition.md b/docs/CROSS_SESSION_2026-06-11_disposition.md
+index 5a1b08f08..cac4b61fc 100644
+--- a/docs/CROSS_SESSION_2026-06-11_disposition.md
++++ b/docs/CROSS_SESSION_2026-06-11_disposition.md
+@@ -1,5 +1,8 @@
+ # Cross-session processing — disposition ledger (2026-06-11)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a list of June 2026. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
+ 
+ Processing record for two parallel review sessions (B = pairing/CFT/arithmetic; C = scrutiny) plus a
+diff --git a/docs/CRYSTALLIZATION_2026-07-09.md b/docs/CRYSTALLIZATION_2026-07-09.md
+index 541fcab6e..47efaeee7 100644
+--- a/docs/CRYSTALLIZATION_2026-07-09.md
++++ b/docs/CRYSTALLIZATION_2026-07-09.md
+@@ -1,5 +1,8 @@
+ # Crystallization of 2026-07-09 (seat-1) — trunk landing with verification status
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a landing note of July 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ > **Trunk provenance & verification status (added 2026-07-12 at landing; the seat-1
+ > text below is preserved unchanged).**
+ >
+diff --git a/docs/DERIVATION_RECORD.md b/docs/DERIVATION_RECORD.md
+index 4dc51e6d7..4ffd6ecf8 100644
+--- a/docs/DERIVATION_RECORD.md
++++ b/docs/DERIVATION_RECORD.md
+@@ -1,5 +1,8 @@
+ # THE DERIVATION RECORD — the novelty ledger, read with the sign flipped
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a reading of the novelty ledger, of September 2026. Today: what is put in is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md`.
++
+ *(Opened 2026-09-05, B1248. Not a new sweep. A second column on rows that already exist.)*
+ 
+ ## Why this file
+diff --git a/docs/FIELD_EXPLORATION_REPORT.md b/docs/FIELD_EXPLORATION_REPORT.md
+index f9454dbc8..5f8670265 100644
+--- a/docs/FIELD_EXPLORATION_REPORT.md
++++ b/docs/FIELD_EXPLORATION_REPORT.md
+@@ -1,5 +1,8 @@
+ # THE FIELD EXPLORATION REPORT — the masterplan's close (W6, 2026-08-18)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the report that closed a plan of August 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **The owner's question that opened it** ("did we explore the field until the end?") is
+ now answerable: the field is explored to its named edges — every gap that remains is
+ REGISTERED with an owner, a route, or an honest floor, and nothing is silently absent.
+diff --git a/docs/GRAND_COMPUTATION_LEDGER.md b/docs/GRAND_COMPUTATION_LEDGER.md
+index 77e3cbe2d..a8c379abf 100644
+--- a/docs/GRAND_COMPUTATION_LEDGER.md
++++ b/docs/GRAND_COMPUTATION_LEDGER.md
+@@ -1,5 +1,8 @@
+ # THE GRAND COMPUTATION LEDGER — the universe in its own meter: the missing-items register
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a list of missing items, of August 2026. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ **Created 2026-08-28 (B1188, owner-directed): "no superficial observer work — craft a plan and a
+ campaign and close this forever."** The observer stops being a terminal verdict and becomes a
+ computed part of the program. The target: **THE GRAND COMPUTATION — the universe expressed in the
+diff --git a/docs/GRAND_COMPUTATION_v0.md b/docs/GRAND_COMPUTATION_v0.md
+index 588a2127e..d9bb96e5b 100644
+--- a/docs/GRAND_COMPUTATION_v0.md
++++ b/docs/GRAND_COMPUTATION_v0.md
+@@ -1,4 +1,8 @@
+ # THE GRAND COMPUTATION — DOCUMENT v0
++
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a table of what could be computed on the figure-eight by August 2026. Today: what is put in is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md`.
++
+ ## The universe in the object's own units: everything computable today, row by row, every remaining input slot typed to its supplier
+ 
+ **Cell GC-11 (batch 3 capstone). Drafted 2026-08-28.** Sources: `docs/GRAND_COMPUTATION_LEDGER.md`
+diff --git a/docs/LISTENER_MAP_SPEC.md b/docs/LISTENER_MAP_SPEC.md
+index 666abfd26..4a8cf743f 100644
+--- a/docs/LISTENER_MAP_SPEC.md
++++ b/docs/LISTENER_MAP_SPEC.md
+@@ -1,5 +1,8 @@
+ # THE LISTENER-MAP SPEC — L166 (the crossing door, posed as a construction problem)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the statement of a problem of August 2026, answered for the most part within two days (B1070, B1071). Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **Registered 2026-08-18** · produced by the field-masterplan's W5 cell (3 agents: spec /
+ license / adversarial check; the cell's outputs appear VERBATIM below; the one repair the
+ adversarial lens forced is made in the bench header, never silently inside the cell text).
+diff --git a/docs/LITERATURE_CONTEXT_2026-07-15.md b/docs/LITERATURE_CONTEXT_2026-07-15.md
+index 5623b62d8..4451bf3b8 100644
+--- a/docs/LITERATURE_CONTEXT_2026-07-15.md
++++ b/docs/LITERATURE_CONTEXT_2026-07-15.md
+@@ -1,5 +1,8 @@
+ # Literature context (2026-07-15): three searches, synthesized
+ 
++<!-- doc-currency: frozen -->
++> **READING, since 2026-12-26, and kept as written:** three searches of the literature, of July 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
++
+ **Method: three internal search seats (WebSearch/WebFetch; one with direct
+ PDF extraction), synthesized by CC. All caveats retained. This document
+ CLARIFIES; it changes no sealed verdicts.**
+diff --git a/docs/LITERATURE_GAUGE_SM_2026-07-13.md b/docs/LITERATURE_GAUGE_SM_2026-07-13.md
+index b57cd8a5a..6b3f9605f 100644
+--- a/docs/LITERATURE_GAUGE_SM_2026-07-13.md
++++ b/docs/LITERATURE_GAUGE_SM_2026-07-13.md
+@@ -1,5 +1,8 @@
+ # Gauge / Standard-Model literature map → what behavior to look for in the object
+ 
++<!-- doc-currency: frozen -->
++> **READING, since 2026-12-26, and kept as written:** a map of the literature on the forces, of July 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
++
+ *A model-tiered literature campaign (6 web-search angles, citation-checked, project-aware
+ synthesis; 2026-07-13). Purpose: understand what actually FIXES the Standard Model, what
+ distinguishes a genuine gauge sector from a bookkeeping grading, and translate that into
+diff --git a/docs/LITERATURE_SWEEP2_2026-07-13.md b/docs/LITERATURE_SWEEP2_2026-07-13.md
+index fbb64d38f..6e73948d2 100644
+--- a/docs/LITERATURE_SWEEP2_2026-07-13.md
++++ b/docs/LITERATURE_SWEEP2_2026-07-13.md
+@@ -1,5 +1,8 @@
+ # Literature sweep 2 (sharpened search image) — what we're missing, what to borrow, where we collide
+ 
++<!-- doc-currency: frozen -->
++> **READING, since 2026-12-26, and kept as written:** a search of the literature, of July 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
++
+ *Second model-tiered sweep (6 angles, citation-checked, 2026-07-13), run AFTER the gauge
+ arc fixed the search image: the object's gauge story = Connes-abelian U(1)-ladder, Cuntz
+ gauge algebras, torsion charges, 2-group Galois tower, RG-selected. Companion to
+diff --git a/docs/MAINS_PLAN.md b/docs/MAINS_PLAN.md
+index 654e053ab..0d09a7a15 100644
+--- a/docs/MAINS_PLAN.md
++++ b/docs/MAINS_PLAN.md
+@@ -1,5 +1,8 @@
+ # MAIN'S PLAN — THE REDUCTIONS (adopted 2026-10-27; P-393)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a plan of October 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ The owner, 2026-10-27, asked whether main should have a plan of its own beside the SM seat's: "sm made its own plan,
+ therefore we should here have and independent one, so both seats follow their paths?" Main recommended one, framed as
+ reductions; the owner: "i agree". This page is that plan. It changes priority, not GENESIS. **0 of 19.**
+diff --git a/docs/MAIN_GOAL_HISTORY.md b/docs/MAIN_GOAL_HISTORY.md
+index 412db67a4..1491bf427 100644
+--- a/docs/MAIN_GOAL_HISTORY.md
++++ b/docs/MAIN_GOAL_HISTORY.md
+@@ -1,5 +1,8 @@
+ # The main goal's page as it stood until 2026-11-13, archived byte for byte
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the page of the goal to 2026-11-13; the goal is in `docs/MAIN_GOAL.md`. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *Archived on 2026-11-13, when the page was written again in plain words for a reader outside the project. Everything
+ after the marker below is `docs/MAIN_GOAL.md` as it stood when it was archived (after the plain rewording of its
+ opening lines, 2026-11-13), byte for byte: its dated paragraphs from 2026-09-06 on, its three joins as they were
+diff --git a/docs/OPEN_ITEMS_2026-09-05.md b/docs/OPEN_ITEMS_2026-09-05.md
+index d422fa0bd..d0cff5971 100644
+--- a/docs/OPEN_ITEMS_2026-09-05.md
++++ b/docs/OPEN_ITEMS_2026-09-05.md
+@@ -1,4 +1,8 @@
+ # THE SESSION'S OPEN ITEMS — everything raised after the owner's two questions
++
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a list of September 2026. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ *(2026-09-05. The owner's worry, in their words: "we might lose them undealt with." This file
+ exists so that worry is answered by a tracked artifact rather than by anyone's memory. Nothing
+ here is a claim; it is a disposition list. Landed with B1247/B1248.)*
+diff --git a/docs/PARAMETER_CLOSURE_MASTERPLAN.md b/docs/PARAMETER_CLOSURE_MASTERPLAN.md
+index 22499d842..6af92bc18 100644
+--- a/docs/PARAMETER_CLOSURE_MASTERPLAN.md
++++ b/docs/PARAMETER_CLOSURE_MASTERPLAN.md
+@@ -1,5 +1,8 @@
+ # THE PARAMETER-CLOSURE MASTERPLAN — closing the floor into a parameter-free structure
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a plan of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ **Owner-directed 2026-08-29.** The goal, stated so it can be checked: **every continuous
+ dimensionless input either derived or proved absent; every discrete input a finite menu; one
+ dimensionful unit, free by design.** No measured number appears in the target statement, and none may
+diff --git a/docs/PHASE1_WRAP.md b/docs/PHASE1_WRAP.md
+index f942b5bfd..f5e60f848 100644
+--- a/docs/PHASE1_WRAP.md
++++ b/docs/PHASE1_WRAP.md
+@@ -1,5 +1,8 @@
+ # PHASE 1 WRAP — the mechanical closure lane (Closure Program)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the end of a phase of July 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *2026-07-23. Five compute waves (B771 W1–W5) + the adequacy audit (B772) + the
+ chord re-computation (B773), all under sealed preregs, every verdict adversarially
+ verified before banking. This is the Phase-1 deliverable.*
+diff --git a/docs/README_HISTORY.md b/docs/README_HISTORY.md
+index 0e57c4a36..606954b02 100644
+--- a/docs/README_HISTORY.md
++++ b/docs/README_HISTORY.md
+@@ -1,5 +1,8 @@
+ # The README as it stood until 2026-10-30, archived byte for byte
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the README to 2026-10-30; the front door is `README.md`. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *Archived at S264b (2026-10-30), when the owner asked for the front door to be rewritten from blank (P-513). Everything
+ after the marker below is `README.md` at commit `99d90d515` (Review 73's anchor), byte for byte: its dated state banners, its
+ narrative sections and the view refreshes of Reviews 57–72. Its paths are written from the repository root. The sha-256
+diff --git a/docs/REBASE_2026-07-12.md b/docs/REBASE_2026-07-12.md
+index fa8d09831..da8446992 100644
+--- a/docs/REBASE_2026-07-12.md
++++ b/docs/REBASE_2026-07-12.md
+@@ -1,5 +1,8 @@
+ # REBASE — 2026-07-12: the consolidated state before the relations campaign
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the state of July 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *One page. Everything banked through PR #824; the clean baseline the next
+ campaign starts from.*
+ 
+diff --git a/docs/REBASE_2026-07-16.md b/docs/REBASE_2026-07-16.md
+index bcacd3ea0..7b46b7951 100644
+--- a/docs/REBASE_2026-07-16.md
++++ b/docs/REBASE_2026-07-16.md
+@@ -1,5 +1,8 @@
+ # REBASE — 2026-07-16 (before any new campaign)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the state of July 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *The consolidated honest state after the 07-15 marathon: Branch 3 closed
+ and hardened, the audit seat's findings integrated (internal, read-only clone; PROVENANCE.md §0), the chord's first exact
+ invariants banked. Follows the 07-12 rebase's format: what stands, what
+diff --git a/docs/RECONTEXT_AUDIT_AND_MASTERPLAN_2026-07.md b/docs/RECONTEXT_AUDIT_AND_MASTERPLAN_2026-07.md
+index a23f79b64..55f771323 100644
+--- a/docs/RECONTEXT_AUDIT_AND_MASTERPLAN_2026-07.md
++++ b/docs/RECONTEXT_AUDIT_AND_MASTERPLAN_2026-07.md
+@@ -1,5 +1,8 @@
+ # Recontextualization Audit + Masterplan (2026-07-01)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** an audit and a plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
+ 
+ > A-to-Z repo audit (8 parallel region-agents) to recontextualize the program and surface forgotten pieces, plus the
+diff --git a/docs/ROADMAP_TOE.md b/docs/ROADMAP_TOE.md
+index 792543e02..db251f38e 100644
+--- a/docs/ROADMAP_TOE.md
++++ b/docs/ROADMAP_TOE.md
+@@ -1,5 +1,8 @@
+ # THE ROADMAP — what the program has, what remains, and what "a road to a ToE" honestly means here
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ 
+ > ## ⚠ SUPERSEDED 2026-08-08 by `THE_FRAMEWORK.md`
+ >
+diff --git a/docs/SESSION3_SYNTHESIS.md b/docs/SESSION3_SYNTHESIS.md
+index 73917d004..33b70295f 100644
+--- a/docs/SESSION3_SYNTHESIS.md
++++ b/docs/SESSION3_SYNTHESIS.md
+@@ -1,5 +1,8 @@
+ # Session 3 Synthesis: Handoff to the coding agent
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a handover of May 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
+ 
+ ## What happened
+diff --git a/docs/STRATEGIC_SYNTHESIS.md b/docs/STRATEGIC_SYNTHESIS.md
+index e6781b1cc..3255f980c 100644
+--- a/docs/STRATEGIC_SYNTHESIS.md
++++ b/docs/STRATEGIC_SYNTHESIS.md
+@@ -1,5 +1,8 @@
+ # Strategic synthesis — the shape of the work, the open paths, the roadmap (2026-06, B143)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the shape of the work in June 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
+ 
+ A multi-pass scrutiny of the project's governing question, banked because the strategic map is itself a result worth
+diff --git a/docs/STRATEGY_2026-09-05.md b/docs/STRATEGY_2026-09-05.md
+index 19731838d..29f799dba 100644
+--- a/docs/STRATEGY_2026-09-05.md
++++ b/docs/STRATEGY_2026-09-05.md
+@@ -1,5 +1,8 @@
+ # THE STRATEGY — a full accounting of what is open, and the order to attack it
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** an order of work of September 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *(2026-09-05, cc. Written on the owner's instruction: "lets make a strategy and solve the missing
+ items, swipe the repo, account for all interactions." Built from a repo sweep, not from memory.
+ Nothing here is a new claim; every row cites where it is banked. Verdicts are as of this file.)*
+diff --git a/docs/STRUCTURE_TO_NATURE_MASTERPLAN.md b/docs/STRUCTURE_TO_NATURE_MASTERPLAN.md
+index eeb3907dc..046e63394 100644
+--- a/docs/STRUCTURE_TO_NATURE_MASTERPLAN.md
++++ b/docs/STRUCTURE_TO_NATURE_MASTERPLAN.md
+@@ -1,5 +1,8 @@
+ # THE STRUCTURE→NATURE MASTERPLAN (registered 2026-08-04)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a plan of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *Registered by the cc banking seat with the owner. Governs the campaign from the completed
+ SM-structure spine (B859–B885: zero-import selection theory, the First Measurement Theorem,
+ the magic-square naming, the descent, the coupling-support table, the inter-breaking laws)
+diff --git a/docs/THEOREM_LEDGER.md b/docs/THEOREM_LEDGER.md
+index 55c1cc506..2695038d2 100644
+--- a/docs/THEOREM_LEDGER.md
++++ b/docs/THEOREM_LEDGER.md
+@@ -1,6 +1,6 @@
+ # THE CHAIN — the forced core as an axiom→theorem ledger (B758)
+-
+-> *[2026-12-26: this is the chain of one frame, F-MC on the figure-eight; its last link is C57 (2026-09-17). Theorems since then are in `docs/THEOREM_REGISTRY.md`. Whether it is closed or brought up is open (P-885).]*
++<!-- doc-currency: frozen -->
++> *[CLOSED 2026-12-26 at C57 (2026-09-17), and kept as written (main's M177). This is the chain of one frame, F-MC on the figure-eight. Theorems since then are in `docs/THEOREM_REGISTRY.md`.]*
+ 
+ > **Foundations: `../GENESIS.md` is canonical (v1.1, 2026-10-02, B1454).** Part I's links C1–C6 are the *words route*;
+ > their canonical IDs are in GENESIS §9 (C3 → PF2, C4 → GM4, C5 → SE2, C6 → the root). These C-numbers are not
+diff --git a/docs/THE_BANG_PROGRAMME.md b/docs/THE_BANG_PROGRAMME.md
+index 38c74bc55..b44689da3 100644
+--- a/docs/THE_BANG_PROGRAMME.md
++++ b/docs/THE_BANG_PROGRAMME.md
+@@ -1,5 +1,8 @@
+ # THE BANG PROGRAMME — the object's own process, aimed at what forces the numbers (P-694; opened 2026-11-05)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a line of work of November 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *Opened by the owner on 2026-11-05: "lets go for that programe then". Earlier the same day the owner had agreed to open it
+ after the end card ("i agree, we open this a program after todays end card"), and had set out the motive: "the dance of
+ notnothing the core principle to our reality we observe should create reality, not account for parameters. what about
+diff --git a/docs/THE_CHAIN_STATUS.md b/docs/THE_CHAIN_STATUS.md
+index 9a40540b8..0b060df9d 100644
+--- a/docs/THE_CHAIN_STATUS.md
++++ b/docs/THE_CHAIN_STATUS.md
+@@ -1,5 +1,8 @@
+ # THE CHAIN — STATUS OF RECORD
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the state of the chain by November 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ > **This is the chain's status of record. It supersedes its predecessors rather than joining them.**
+ >
+ > Four documents have answered the owner's question *"what exactly don't we have on the chain?"* —
+diff --git a/docs/THE_COMPLETION_MAP.md b/docs/THE_COMPLETION_MAP.md
+index 585c241ce..1bdb93600 100644
+--- a/docs/THE_COMPLETION_MAP.md
++++ b/docs/THE_COMPLETION_MAP.md
+@@ -1,5 +1,8 @@
+ # THE COMPLETION MAP — the calculations the record pinpoints for the three gaps
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a map of October 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ cc (main), 2026-10-22, at the owner's directive of the same evening ("are we sure nothing in the record provides this,
+ because I believe it does; or at least the record can pinpoint the calculations that would complete the picture. This
+ is the goal now"). Built from three read-only sweeps of main, the three seats' branches, speculations/ and philosophy/.
+diff --git a/docs/THE_COUNT_2026-11-06.md b/docs/THE_COUNT_2026-11-06.md
+index ab5f69bb7..643700065 100644
+--- a/docs/THE_COUNT_2026-11-06.md
++++ b/docs/THE_COUNT_2026-11-06.md
+@@ -1,5 +1,8 @@
+ # THE COUNT — the SM's structure and how many free numbers it still needs, from the record (adopted at Review 75, 2026-11-06)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a count of November 2026. Today: what is put in is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md`.
++
+ *Main, drafted 2026-11-05 (S305k), adopted at Review 75 (B1844) with the window's later results (P-707's merge, P-718, P-717, P-715). This is item 1 of the plan the owner approved tonight ("SM structure plus how many free
+ numbers", the goal restated on 2026-10-08). It is data-free and spends nothing. It is drawn from
+ docs/total_inputs_scoreboard.json, LAW_MAP, and the arcs named below. It counts what the record has earned, not what any
+diff --git a/docs/THE_CROSSINGS_CENSUS_2026-10-13.md b/docs/THE_CROSSINGS_CENSUS_2026-10-13.md
+index 472a4c108..b37f11dda 100644
+--- a/docs/THE_CROSSINGS_CENSUS_2026-10-13.md
++++ b/docs/THE_CROSSINGS_CENSUS_2026-10-13.md
+@@ -1,5 +1,8 @@
+ # The crossings census (2026-10-13)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a census of October 2026; each look since is in `docs/LOOK_LEDGER.md`. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *A standing page for B1643, at the owner's question: "did we do any crossing to physics from our mathematical programs principles". The arc's FINDINGS is the record; this page keeps the census and its criteria where they are found.*
+ 
+ ## 1. The census
+diff --git a/docs/THE_CROSSING_2026-10-07.md b/docs/THE_CROSSING_2026-10-07.md
+index ce6d00ed5..3ac046636 100644
+--- a/docs/THE_CROSSING_2026-10-07.md
++++ b/docs/THE_CROSSING_2026-10-07.md
+@@ -1,5 +1,8 @@
+ # THE CROSSING — where the programme stands on 2026-10-07, what blocks it, and the order of work
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the state and the order of work of October 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ **What this page is.** The working plan that follows from the re-read (`docs/THE_REREAD_2026-10-06.md`) and from the
+ arcs of 2026-10-04 to 2026-10-07 (B1474–B1484). It supersedes nothing in `docs/MAIN_GOAL.md` (the joins to the
+ Standard Model remain the goal); it says which joins are now reachable and by what. Every item is sealed before it is
+diff --git a/docs/THE_DERIVED_STRUCTURE_FOR_REVIEW.md b/docs/THE_DERIVED_STRUCTURE_FOR_REVIEW.md
+index a99475717..672d2e591 100644
+--- a/docs/THE_DERIVED_STRUCTURE_FOR_REVIEW.md
++++ b/docs/THE_DERIVED_STRUCTURE_FOR_REVIEW.md
+@@ -1,5 +1,8 @@
+ # What the principle derives, and how many numbers it leaves — a report for outside review
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a report of October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *origin-axiom, main seat, 2026-10-08 (through B1620; GENESIS v1.35); corrected 2026-10-09 (B1625; GENESIS v1.36) with the SM seat's W42–W45 and relay §44.* This is the owner-agreed restatement of the goal
+ (2026-10-08): derive the Standard Model's **structure**, and say **how many free numbers** the principle leaves and why.
+ Every claim below is about the weave (every object the principle allows, none chosen), not about one member. Each item
+diff --git a/docs/THE_END_TO_END_CHAIN.md b/docs/THE_END_TO_END_CHAIN.md
+index d1730ea41..84c758cd7 100644
+--- a/docs/THE_END_TO_END_CHAIN.md
++++ b/docs/THE_END_TO_END_CHAIN.md
+@@ -1,5 +1,8 @@
+ # THE END-TO-END PICTURE — first constraint to the Standard Model
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the chain of one frame on the figure-eight, as of October 2026; the foundations are in `GENESIS.md`. Today: what is put in is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md`.
++
+ > **Foundations: `../GENESIS.md` is canonical (v1.1, 2026-10-02, B1454).** Where this chain's opening links restate the genesis, GENESIS holds; the
+ > chain from the root onward is the frame F-MC (GENESIS §5).
+ ### One chain, every link labeled, every parameter accounted
+diff --git a/docs/THE_FIFTH_FORCE_QUESTION_2026-10-06.md b/docs/THE_FIFTH_FORCE_QUESTION_2026-10-06.md
+index 3f1cb9608..dd1926d4e 100644
+--- a/docs/THE_FIFTH_FORCE_QUESTION_2026-10-06.md
++++ b/docs/THE_FIFTH_FORCE_QUESTION_2026-10-06.md
+@@ -1,5 +1,8 @@
+ # THE FIFTH-FORCE QUESTION — what the record says, item by item
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** what the record said to a question of October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **What this page is.** On 2026-10-06 the owner sent the transcript of a popular-science video on a possible fifth
+ force and asked: "how does our program fit or answers on this … what does our math say? analyze it properly, skip
+ nothing." A reader swept the record topic by topic and returned verbatim quotations; main verified the load-bearing
+diff --git a/docs/THE_FINAL_ATTACK_2026-10-29.md b/docs/THE_FINAL_ATTACK_2026-10-29.md
+index 5619473a0..4bef03603 100644
+--- a/docs/THE_FINAL_ATTACK_2026-10-29.md
++++ b/docs/THE_FINAL_ATTACK_2026-10-29.md
+@@ -2,6 +2,9 @@
+ 
+ *A dated proposal of 2026-10-29, part of the working record. The order of work it proposes was chosen on 2026-10-30; its words are kept as written. (Label added 2026-11-13.)*
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** an order of work of October 2026, run and ended without support (B1823, B1825). Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *Answer first. Under the owner's plenitude, the programme explains our universe when a short description — the object,
+ its rule, and our world's address among the worlds the object allows — reproduces the measured numbers, and reproduces
+ random worlds far less often. Today it does not: it reaches the six mass ratios only by spending about as much freedom
+diff --git a/docs/THE_FORCED_AND_THE_FREE.md b/docs/THE_FORCED_AND_THE_FREE.md
+index 11aee9ce6..2a07e7659 100644
+--- a/docs/THE_FORCED_AND_THE_FREE.md
++++ b/docs/THE_FORCED_AND_THE_FREE.md
+@@ -1,5 +1,8 @@
+ # THE FORCED AND THE FREE — the torsor pattern, the reflexive argument, and the measure left behind
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a reading of September 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **FIREWALLED SPECULATION with its calculation table** (the house mode: brave cosmogony
+ behind the firewall, tagged, every claim's status typed). Authored 2026-08-19 from the
+ new seat's synthesis (owner-relayed) + this bench's checks. Gate 5 absolute: no measured
+diff --git a/docs/THE_FOUNDATION_LOCK_PLAN.md b/docs/THE_FOUNDATION_LOCK_PLAN.md
+index e4ce54354..f8033f967 100644
+--- a/docs/THE_FOUNDATION_LOCK_PLAN.md
++++ b/docs/THE_FOUNDATION_LOCK_PLAN.md
+@@ -1,5 +1,8 @@
+ # THE FOUNDATION LOCK — the plan (2026-10-02, at the owner's word)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a plan of October 2026, carried out; the foundations are in `GENESIS.md`. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ The owner, 2026-10-02: *"id like to take our time, step back, and understand completely all the ways we could make our
+ foundations as robust and sophisticated as it gets, so we lock once for all our genesis work, because i believe once we
+ do that and inform all the mds and documentation on repo to reflect that, the progress would be smoother. we wouldnt end
+diff --git a/docs/THE_FOUR_FORCES.md b/docs/THE_FOUR_FORCES.md
+index bc0fe4afd..862815ba5 100644
+--- a/docs/THE_FOUR_FORCES.md
++++ b/docs/THE_FOUR_FORCES.md
+@@ -1,5 +1,8 @@
+ # THE FOUR FORCES — by their names, with what the object supplies and what it does not
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** what the record had on the forces by October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *(Owner, 2026-09-06: "why don't we identify four fundamental forces of our program to easier
+ communicate… why don't we call them their names?" This file exists so we can. **Naming a slot is not
+ claiming the physics** — the firewall (`PRACTICES.md`: no SM values to `CLAIMS.md`; physics readings
+diff --git a/docs/THE_GENERATION_LANE_AUDITED_2026-10-07.md b/docs/THE_GENERATION_LANE_AUDITED_2026-10-07.md
+index e9af190e3..a9814efaf 100644
+--- a/docs/THE_GENERATION_LANE_AUDITED_2026-10-07.md
++++ b/docs/THE_GENERATION_LANE_AUDITED_2026-10-07.md
+@@ -1,5 +1,8 @@
+ # THE GENERATION LANE AUDITED — what the SM seat's frame counts, what it cannot see, and what that decides (main, 2026-10-07)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** an audit of October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **What this page is.** The owner asked on 2026-10-07: "what mistake is the SM seat doing in deriving generations? audit
+ its work, blind spots and what it is not seeing … what should we do about it, when the programme now is all about
+ those three generations and we depend on proper computing." This is main's audit of that seat's generation lane
+diff --git a/docs/THE_INTEGRATION_CENSUS_2026-10-13.md b/docs/THE_INTEGRATION_CENSUS_2026-10-13.md
+index 235b60c52..5b82c759f 100644
+--- a/docs/THE_INTEGRATION_CENSUS_2026-10-13.md
++++ b/docs/THE_INTEGRATION_CENSUS_2026-10-13.md
+@@ -1,5 +1,8 @@
+ # The integration census — every lane, what main has verified, what it only holds (2026-10-13)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a census of October 2026; since then `docs/HARVEST_LEDGER.md` has a row for each result taken in. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ *Main seat (cc), after S114, at the owner's request (2026-10-13): "process properly all the seats, and integrate the
+ knowledge from them, so no calculation, computation or achievement is lost."*
+ 
+diff --git a/docs/THE_PATTERN_MEDITATION.md b/docs/THE_PATTERN_MEDITATION.md
+index 8b6886dcd..9b63ba1f3 100644
+--- a/docs/THE_PATTERN_MEDITATION.md
++++ b/docs/THE_PATTERN_MEDITATION.md
+@@ -1,5 +1,8 @@
+ # THE PATTERN MEDITATION — the step-back after the odyssey (Review 44 → Review 45)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a step back of August 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *cc banking seat, 2026-08-12, at the owner's ask: "step back, identify and comprehend
+ the patterns — our style — and craft the systematic plan." House meditation form
+ (B554/B680/M1–M8 precedent): the GENERATIVE pass below is unbanked; the EYES-OPEN
+diff --git a/docs/THE_PATTERN_MEDITATION_2.md b/docs/THE_PATTERN_MEDITATION_2.md
+index 3a46b1a0b..4b3e5e920 100644
+--- a/docs/THE_PATTERN_MEDITATION_2.md
++++ b/docs/THE_PATTERN_MEDITATION_2.md
+@@ -1,5 +1,8 @@
+ # THE PATTERN MEDITATION 2 — the post-campaign reading (after Review 45)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a step back of August 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *cc banking seat, 2026-08-13, per the owner's standing cadence (meditation → review →
+ meditation). House form: the generative pass below is unbanked; §V's eyes-open verify
+ pass runs before banking; nothing here is a claim — every reading cites its banked
+diff --git a/docs/THE_PRICE_OF_THE_NINETEEN.md b/docs/THE_PRICE_OF_THE_NINETEEN.md
+index 1867dbc6b..8a6d362c8 100644
+--- a/docs/THE_PRICE_OF_THE_NINETEEN.md
++++ b/docs/THE_PRICE_OF_THE_NINETEEN.md
+@@ -1,5 +1,8 @@
+ # THE PRICE OF THE NINETEEN — what the field has bought of the Standard Model's free parameters, at what price
+ 
++<!-- doc-currency: frozen -->
++> **READING, since 2026-12-26, and kept as written:** what the literature has claimed of relations among the nineteen, and at what price (B1670), of October 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
++
+ *Opened 2026-10-17 by the referee lane (B1670, sealed ad3dd5d44). The page for readers; the numbers are the sealed
+ instrument's (`frontier/B1670_the_price_of_the_nineteen/verification/the_price_of_the_nineteen.json`), recomputed
+ in-sandbox from PDG 2024 and Huang–Zhou 2021 at every landing. A row is a relation among the nineteen that the
+diff --git a/docs/THE_PROGRAMME_SO_FAR.md b/docs/THE_PROGRAMME_SO_FAR.md
+index 43c38cdc7..06c9470e2 100644
+--- a/docs/THE_PROGRAMME_SO_FAR.md
++++ b/docs/THE_PROGRAMME_SO_FAR.md
+@@ -1,5 +1,8 @@
+ # The programme so far: what origin-axiom is, from its idea to where it stands
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the programme from its idea to 2026-10-30, in plain words. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *Written 2026-10-30 and checked line by line against the record at S264 (Review 73): a writer drafted it, three readers
+ checked every sentence and table row against its source, and main ruled on each of their findings (Appendix B). It
+ restates the record and adds no claim. Where it and `GENESIS.md` disagree, GENESIS holds (GENESIS, preamble). 0 of 19.*
+diff --git a/docs/THE_REMAINING_MATH.md b/docs/THE_REMAINING_MATH.md
+index e376cba22..726a81aff 100644
+--- a/docs/THE_REMAINING_MATH.md
++++ b/docs/THE_REMAINING_MATH.md
+@@ -1,5 +1,8 @@
+ # THE REMAINING MATH — the standing queue to the full ToE (the program's proven sense)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a queue of August 2026. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ **Created 2026-08-27 (B1185 window) at the owner's request** ("mission status, current roadmap and
+ progress — or are we running computations ad hoc?"). This is the visible, statused queue; it makes
+ the cadence inspectable. **The map is `THE_FRAMEWORK.md`** (current through 2026-08-25); **the live
+diff --git a/docs/THE_REREAD_2026-10-06.md b/docs/THE_REREAD_2026-10-06.md
+index 9942a5db5..23a9c20c5 100644
+--- a/docs/THE_REREAD_2026-10-06.md
++++ b/docs/THE_REREAD_2026-10-06.md
+@@ -1,5 +1,8 @@
+ # THE RE-READ — where the way toward physics was lost (the record read again from its first commit)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a reading of the record in October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **What this page is.** On 2026-10-06 the owner asked: "we should seriously refresh our knowledge, memory, and context by
+ reading the repository once more, a proper read, especially the beginning of the project, first couple hundreds of
+ commits and then try to see where we did the detour so we lost our way towards physics … everything is here, dont
+diff --git a/docs/THE_ROAD.md b/docs/THE_ROAD.md
+index b935846f8..523a07d2b 100644
+--- a/docs/THE_ROAD.md
++++ b/docs/THE_ROAD.md
+@@ -1,5 +1,8 @@
+ # THE ROAD — the living map to the full theory, in the program's proven sense
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a map of August 2026, corrected to August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ **Owner-directed (2026-08-21, the blanket GO): a map every node of which is a BANKED
+ arc, a NAMED-OPEN question, or PROVEN-FREE — enriched as arcs land, FINALIZED when no
+ node is naked. "Full ToE in the program's proven sense" means exactly: the forced
+diff --git a/docs/THE_ROLES_ACCOUNTING.md b/docs/THE_ROLES_ACCOUNTING.md
+index 1aa1ecfa1..720b05713 100644
+--- a/docs/THE_ROLES_ACCOUNTING.md
++++ b/docs/THE_ROLES_ACCOUNTING.md
+@@ -1,5 +1,8 @@
+ # THE ROLES — a measured accounting
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a measurement of September 2026: where the record holds the roles it was asked for (feedback, the shadow, the child and others). Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **Date:** 2026-09-12 · **Seat:** cc · **Status:** a measurement, not a claim. Nothing here promotes
+ to `CLAIMS.md`.
+ 
+diff --git a/docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md b/docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md
+index 5229f9907..0bf4b1096 100644
+--- a/docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md
++++ b/docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md
+@@ -1,5 +1,8 @@
+ # The stale OPEN verdicts, O1 to O10, by arc (P-334)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** main's reading of ten OPEN verdicts, of November 2026, for the changes that P-334 asks. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ *Main's reading in the parked-items sweep of 2026-10-23 (P-313), carried here so the building session can build each
+ change (P-334; the sweep of 2026-11-14, S44). For each arc: ANSWERED (the verdict changes, a dated note citing where it is
+ answered), RETIRE (closed as a route, with its reason), MERGE (carried on by the named arc or lead), or kept OPEN with its
+diff --git a/docs/THE_STATE_2026-09-06.md b/docs/THE_STATE_2026-09-06.md
+index 16fcec839..b1cea02b1 100644
+--- a/docs/THE_STATE_2026-09-06.md
++++ b/docs/THE_STATE_2026-09-06.md
+@@ -1,5 +1,8 @@
+ # THE STATE, CRYSTALLISED — 2026-09-06
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the state of September 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ *(Owner: "lets crystalize it." Consolidates the 2026-09-05/06 session, B1254–B1266. Supersedes no
+ arc; where it disagrees with an older statement, the arc cited here wins. Every number below is
+ computed on this bench and locked by a test.)*
+diff --git a/docs/THE_SWEEP_OF_2026-11-14.md b/docs/THE_SWEEP_OF_2026-11-14.md
+index 303dce634..2f05580b6 100644
+--- a/docs/THE_SWEEP_OF_2026-11-14.md
++++ b/docs/THE_SWEEP_OF_2026-11-14.md
+@@ -1,5 +1,8 @@
+ # The sweep of 2026-11-14: every point raised since 2026-11-06 that no row fully owns
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a list of November 2026, whose points went into the register. Today: open points are in `docs/POINT_REGISTER.md`.
++
+ *Main, 2026-11-14 (P-851). Seven readers went through main's working notes from 2026-11-06 to 2026-11-14, the seats'
+ pages and relays since 2026-11-12, and main's arcs B1900 to B1937 with the planning pages. They listed every lead, owed
+ work, fault found, contradiction, question, promise and seat need, and checked each against the point register, the
+diff --git a/docs/THE_TOOLS_AND_THE_DESK_2026-10-29.md b/docs/THE_TOOLS_AND_THE_DESK_2026-10-29.md
+index 43099987f..dc8b25b7d 100644
+--- a/docs/THE_TOOLS_AND_THE_DESK_2026-10-29.md
++++ b/docs/THE_TOOLS_AND_THE_DESK_2026-10-29.md
+@@ -1,5 +1,8 @@
+ # THE TOOLS AND THE DESK — what we adopt, and what the desk is for (main, 2026-10-29; at the owner's ask)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a decision on tools of October 2026; the tools are in `docs/TOOLBOX_LIVE.md`. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ *The owner (2026-10-29): "lets adopt all the tools that would sophisticate our framework and actually contribute. lets
+ analyze it objectively? we should clarify what we actually want from the dashboard/workdesk so we build it on those
+ principles". Part I judges each candidate tool by the open problem it serves; Part II states the desk's purpose and
+diff --git a/docs/THE_WHY_CAMPAIGN.md b/docs/THE_WHY_CAMPAIGN.md
+index ac793556e..afff57365 100644
+--- a/docs/THE_WHY_CAMPAIGN.md
++++ b/docs/THE_WHY_CAMPAIGN.md
+@@ -1,5 +1,8 @@
+ # THE WHY CAMPAIGN — one campaign, four lanes: out of self-deception by arithmetic, into physics by the licensed arrow
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a campaign of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
++
+ **Registered 2026-08-11 at the owner's direction** (*"let's do it, but let's do it properly"*),
+ after the fourth crossing's clean all-miss. **The owner's trilemma — (a) a program against
+ AI-assisted self-deception, (b) a program for WHY aAbB lands on SM structure and nothing else,
+diff --git a/docs/THREE_GENERATIONS_RESEARCHED.md b/docs/THREE_GENERATIONS_RESEARCHED.md
+index 2e11bffb7..429dd6e26 100644
+--- a/docs/THREE_GENERATIONS_RESEARCHED.md
++++ b/docs/THREE_GENERATIONS_RESEARCHED.md
+@@ -1,5 +1,8 @@
+ # THREE GENERATIONS, RESEARCHED FIRST — what the physical "three" is, how every known construction obtains it, and what a frame must be able to see
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** what was known of the count of three by October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ cc (main), 2026-10-07; arc B1496 (sealed `02a95f4e6`, six expectations with priors before the report was read). The
+ owner's word: "should we do a deep research on three generations to understand them first, so we dont expect eyes
+ from the blind?" The research: a deep-research workflow at the owner's approval — five angles, 23 primary sources
+diff --git a/docs/TRACE_SELECTOR_THEOREM.md b/docs/TRACE_SELECTOR_THEOREM.md
+index fd7aab7a4..12b3b7e77 100644
+--- a/docs/TRACE_SELECTOR_THEOREM.md
++++ b/docs/TRACE_SELECTOR_THEOREM.md
+@@ -1,5 +1,8 @@
+ # A conditional trace selector theorem
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** a conditional theorem on the choice of one thread, of May 2026; the foundations are in `GENESIS.md`. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ **Status:** formalization of conditional claim **C5** (`../CLAIMS.md`). This is
+ not a promotion to `proven`. It packages the B38-B47 frontier campaign into one
+ bounded statement:
+diff --git a/docs/UNIFIED_STATE.md b/docs/UNIFIED_STATE.md
+index ab534ef87..ee815f6a7 100644
+--- a/docs/UNIFIED_STATE.md
++++ b/docs/UNIFIED_STATE.md
+@@ -1,5 +1,8 @@
+ # Origin Axiom — Unified State of Knowledge
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the state of the summer of 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
++
+ > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map). *(Currency pointer, 2026-08-21 — R48-F2: nothing below knows the post-B1082 state; in particular THE HATCH — rank 4 reached via the object's own non-abelian holonomy, complex matter witnessed, the banked hypercharge carried exactly with the product-structure obstruction located (B1098/B1100/B1102) — lives in `docs/THE_FRAMEWORK.md`, not here.)*
+ 
+ > ⚠️ **OUTDATED & MIXED-SOURCE (2026-06-15).** This briefing combines **two separate branches** and is now stale:
+diff --git a/docs/progress/REVIEW_TEMPLATE.md b/docs/progress/REVIEW_TEMPLATE.md
+index c6fad6051..6e968ef10 100644
+--- a/docs/progress/REVIEW_TEMPLATE.md
++++ b/docs/progress/REVIEW_TEMPLATE.md
+@@ -73,6 +73,12 @@
+      A reader does not read what it wrote.
+    - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
+    - The gate `documents-read` refuses the next review's entry without them.
++10. **The slow lane** (WORKING_RULES, B1207; in this list since 2026-12-26, since it was named in Review 93 and before it in Review 56).
++   `OA_SLOW=1 bash scripts/run_suite.sh`, quiescent, once for each review; its first full run took 4 h 45 min. The entry says
++   `slow-lane: <passed>, <failed> @ <commit>`, or `slow-lane: OWED, last run <day>` where it could not be run. The gate `review-core` asks for the line.
++11. **The looks** (`docs/LOOK_LEDGER.md`; in this list since 2026-12-26, since the first full count, of Review 70, was the last). The window's
++   arcs that touched measured data, each with its row in the ledger, and the count since the last review:
++   `looks: <n> new, <N> in all`. None is an answer: `looks: 0 new, <N> in all`. The gate `review-core` asks for the line.
+ 
+ ## OPTIONAL enrichments (any subset; declare which ran)
+ 
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index fdbcdbce9..9ee33bad1 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -172,6 +172,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310s SIXTY-TWO MORE FINISHED PAGES SAY SO, TWO LEDGERS ARE CLOSED, AND A REVIEW SAYS WHEN THE SLOW TESTS RAN (P-885; main's M177) (2026-12-26)”
+ - “S310s THE PAPER'S MANIFEST BROUGHT UP (P-885) (2026-12-26)”
+ - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
+ - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
+@@ -179,7 +180,6 @@
+ - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+ - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
+ - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
+-- “S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/checks/doc_currency.py b/scripts/checks/doc_currency.py
+index 08235feff..b26f63220 100644
+--- a/scripts/checks/doc_currency.py
++++ b/scripts/checks/doc_currency.py
+@@ -94,12 +94,10 @@
+ # the set changes without the lock being edited. (Until 2026-10-01 this comment named a lock,
+ # `test_b984_doc_currency.py`, that did not exist and never had: nothing stopped the set from
+ # growing. ERROR_LEDGER E84; B1437.)
+-# 2026-12-26 (main's M176): nine debts stood here, the oldest since 2026-08-09. Six pages are retired at their heads and frozen (TOOLBOX, COMPUTE_THE_PROGRAM,
+-# GUT_REQUIREMENTS_LEDGER, THE_FRAMEWORK, THE_LADDER, THE_SM_VERDICT); WORKING_RULES has its reading list brought up. Two are left.
+-DECLARED_DEBT = {
+-    "CLAIMS.md": ("declared 2026-08-09 (B984): goes to P70, newest result B904; a line at its head says where theorems are since. To be closed or brought up (P-885).", "2026-08-09"),
+-    "docs/THEOREM_LEDGER.md": ("declared 2026-08-09 (B984): the chain of frame F-MC, last link C57; a line at its head says so. To be closed or brought up (P-885).", "2026-08-09"),
+-}
++# 2026-12-26 (main's M176 and M177): nine debts stood here, the oldest since 2026-08-09. Six pages are retired at their heads and frozen (TOOLBOX,
++# COMPUTE_THE_PROGRAM, GUT_REQUIREMENTS_LEDGER, THE_FRAMEWORK, THE_LADDER, THE_SM_VERDICT), CLAIMS and THEOREM_LEDGER are closed and frozen, and WORKING_RULES has its
++# reading list brought up. None is left. A debt is declared as {page: (why, the day)}
++DECLARED_DEBT = {}
+ 
+ 
+ def existing_arc_ids() -> list[int]:
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 2d01d0979..08c47e598 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -3317,6 +3317,7 @@
+ REVIEW_CORE_UNSEEN = range(82, 101)                      # [2026-12-25] entered under "## Review", which this check did not read; none has the three lines
+ REVIEW_CORE_FROM = 59                                   # binds the first review written after the rule
+ REVIEW_CORE_LINES = ("fresh-clone:", "sample seed:", "gate controls:")
++REVIEW_CORE_LINES_LATER = (101, ("slow-lane:", "looks:"))   # 2026-12-26 (main's M177): two steps that were kept once (Reviews 93 and 70) and then forgotten
+ 
+ 
+ def review_core_missing(text, start=REVIEW_CORE_FROM, lines=REVIEW_CORE_LINES):
+@@ -3327,6 +3328,8 @@
+     if not heads:
+         return []
+     n, pos = max(heads)
++    if lines is REVIEW_CORE_LINES and n >= REVIEW_CORE_LINES_LATER[0]:
++        lines = lines + REVIEW_CORE_LINES_LATER[1]
+     if n < start or n in REVIEW_CORE_UNSEEN:
+         return []
+     entry = text[pos:]
+diff --git a/scripts/review/documents.py b/scripts/review/documents.py
+index 47457a9dd..41ce3a3a4 100644
+--- a/scripts/review/documents.py
++++ b/scripts/review/documents.py
+@@ -39,16 +39,19 @@
+ WORDS = ("current", "mended", "owed", "retired")
+ # the rooms of step 7b, with the documents where they stand today; a folder ends in "/" and is read as one. Retired pages are in none (2026-12-26)
+ ROOMS = {
+-    "claims": ("CLAIMS.md", "docs/THEOREM_LEDGER.md", "docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md"),
++    "claims": ("docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md", "docs/IDENTIFICATION_LEDGER.md", "docs/SM_SPECIFICATION_LEDGER.md", "docs/FALSIFIER_REGISTER.md", "docs/WHAT_WOULD_COUNT.md",
++               "docs/THE_BAR.md"),
+     "the chain": ("GENESIS.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_WEAVE.md", "docs/TOTAL_INPUTS_SCOREBOARD.md"),
+-    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md"),
++    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md", "docs/OPEN_PROBLEMS.md"),
+     "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/progress/REVIEW_TEMPLATE.md",
+-               "docs/BANKING_PROTOCOL.md"),
++               "docs/BANKING_PROTOCOL.md", "PROVENANCE.md", "REPRODUCIBILITY.md"),
+     "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),
+     "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md", "docs/THE_ROADMAP_2026-12-01.md",
+-                                        "docs/CAMPAIGN_STATUS.md"),
++                                        "docs/CAMPAIGN_STATUS.md", "docs/THE_PROGRAMME_IN_SHORT.md", "TERMINOLOGY.md"),
+     "logs": ("CHANGELOG.md", "PROGRESS_LOG.md"),
+ }
++# sealed texts at a page's place: finished, and no line may be put at their heads
++SEALED = ("docs/EDGE_PREREG_SPEC.md", "docs/EDGE_PREREG_SPEC_ADDENDUM_B8146.md", "docs/THE_FINAL_ACTS_BAR_2026-10-29.md")
+ HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)
+ ENTERED = re.compile(r"^#{1,2} Review (\d+) \((?!opened)[^\n]*?(\d{4}-\d{2}-\d{2})", re.M)
+ LINE = r"^- `%s`: (?:\*\*)?(?:" + "|".join(WORDS) + r")\b"
+@@ -126,7 +129,7 @@
+     root, named = pathlib.Path(root), {d for docs in ROOMS.values() for d in docs}
+     pages = [p.relative_to(root).as_posix() for p in sorted([*root.glob("*.md"), *root.glob("docs/*.md")])]
+     frozen = lambda p: re.search(r"doc-currency:\s*frozen", (root / p).read_text(encoding="utf-8", errors="replace")[:4000])
+-    return [p for p in pages if p not in named and not frozen(p)]
++    return [p for p in pages if p not in named and p not in SEALED and not frozen(p)]
+ 
+ 
+ def _age(path):
+diff --git a/tests/test_doc_currency_gate.py b/tests/test_doc_currency_gate.py
+index 37b5bd137..fbd6368ea 100644
+--- a/tests/test_doc_currency_gate.py
++++ b/tests/test_doc_currency_gate.py
+@@ -31,10 +31,7 @@
+ 
+ def test_the_declared_debt_set_is_pinned():
+     """A debt may be added or paid only by editing this list in the same commit: the set cannot grow unseen."""
+-    assert sorted(_dc().DECLARED_DEBT) == [
+-        "CLAIMS.md",                          # 2026-12-26 (main's M176): nine stood here; six are retired and one is brought up
+-        "docs/THEOREM_LEDGER.md",
+-    ]
++    assert sorted(_dc().DECLARED_DEBT) == []      # 2026-12-26 (main's M176, M177): nine stood here; six are retired, two closed, and one is brought up
+ 
+ 
+ def test_every_declared_debt_is_a_registered_living_document_with_a_date():
+diff --git a/tests/test_documents_read.py b/tests/test_documents_read.py
+index b6e90fce3..7209de225 100644
+--- a/tests/test_documents_read.py
++++ b/tests/test_documents_read.py
+@@ -110,8 +110,8 @@
+ 
+ @pytest.mark.parametrize("text, says", [
+     (_reading(100, skip=("docs/INDEX.md",)), "docs/INDEX.md has no line"),
+-    (_reading(100, word="fine"), "CLAIMS.md has no line with one of the words"),
+-    (_reading(100, word=""), "CLAIMS.md has no line"),
++    (_reading(100, word="fine"), "docs/LAW_MAP.md has no line with one of the words"),
++    (_reading(100, word=""), "docs/LAW_MAP.md has no line"),
+     (_reading(100).replace("### logs", "### the logs"), "the room logs is missing"),
+     (_reading(100).replace("- **readers:** two who wrote none of it", "- **readers:** "), "no line **readers:**"),
+     (_reading(100).replace("### In no room", "### Else"), "how many documents stand in no room"),
+@@ -131,7 +131,9 @@
+ def test_the_core_lines_are_asked_of_an_entry_under_either_heading():
+     assert G.review_core_missing(REVIEWS) == []                                # Reviews 82 to 100 are named as unseen
+     entry = R101 % ""
+-    assert G.review_core_missing(REVIEWS + entry) == list(G.REVIEW_CORE_LINES)  # it said ok here: it was reading Review 81
++    assert G.review_core_missing(REVIEWS + entry) == list(G.REVIEW_CORE_LINES + G.REVIEW_CORE_LINES_LATER[1])      # it said ok here: it was reading Review 81
+     full = R101 % "\nfresh-clone: PASS @ abcdef12\nsample seed: abcdef00\ngate controls: 64 registered\n"
++    assert G.review_core_missing(REVIEWS + full) == ["slow-lane:", "looks:"]   # 2026-12-26: from Review 101 on
++    full += "slow-lane: OWED, last run 2026-12-04\nlooks: 0 new, 60 in all\n"
+     assert G.review_core_missing(REVIEWS + full) == []
+     assert G.review_core_missing(REVIEWS + full + "\n## Review 102 (opened 2027-01-09)\n") == []       # one that is open is not entered
+diff --git a/tests/test_retired_pages.py b/tests/test_retired_pages.py
+index 6c2b24baf..217901d73 100644
+--- a/tests/test_retired_pages.py
++++ b/tests/test_retired_pages.py
+@@ -4,8 +4,6 @@
+ import re
+ import sys
+ 
+-import pytest
+-
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ sys.dont_write_bytecode = True
+ RETIRED = ("docs/THE_FRAMEWORK.md", "docs/THE_SM_VERDICT.md", "docs/THE_LADDER.md", "docs/THE_CAMPAIGN.md", "docs/THE_CLAIM.md", "docs/RECOGNITION.md", "ROADMAP.md",
+@@ -23,16 +21,30 @@
+     """what is missing at the head of a retired page"""
+     head = "\n".join(text.split("\n")[:8])
+     bad = [] if re.search(r"^<!-- doc-currency: frozen -->$", head, re.M) else ["it is not marked frozen"]
+-    m = re.search(r"^> \*\*RETIRED \d{4}-\d{2}-\d{2}, and kept as written:\*\* .*?Today: (.*)$", head, re.M)
++    m = re.search(r"^> \*\*(?:RETIRED|READING, since) \d{4}-\d{2}-\d{2}, and kept as written:\*\* .*?Today: (.*)$", head, re.M)
+     if not m:
+         return bad + ["it does not say that it is retired, since when, and what holds today"]
+     to = re.findall(r"`([^`]+\.md)`", m.group(1))
+     return bad + (["it points to nothing"] if not to else ["it points to %s, which is not there" % p for p in to if not exists(p)] + ["it points to a retired page" for p in to if p in RETIRED])
+ 
+ 
+-@pytest.mark.parametrize("rel", RETIRED)
+-def test_a_retired_page_says_so_and_points_on(rel):
+-    assert head_problems((ROOT / rel).read_text(encoding="utf-8"), lambda p: (ROOT / p).is_file()) == []
++def _marked():
++    """every page at the root and in docs/ that says at its head that it is retired, or kept as reading"""
++    pages = [p.relative_to(ROOT).as_posix() for p in [*ROOT.glob("*.md"), *ROOT.glob("docs/*.md")]]
++    return sorted(p for p in pages if re.search(r"^> \*\*(RETIRED \d|READING, since)", "\n".join((ROOT / p).read_text(encoding="utf-8").split("\n")[:8]), re.M))
++
++
++def test_each_retired_page_says_so_and_points_on():
++    marked = _marked()
++    assert set(RETIRED) <= set(marked) and len(marked) >= 72                   # 2026-12-26: ten, and 62 more (main's M176, M177)
++    bad = {p: head_problems((ROOT / p).read_text(encoding="utf-8"), lambda q: (ROOT / q).is_file()) for p in marked}
++    assert {p: b for p, b in bad.items() if b} == {}
++
++
++def test_a_sealed_text_is_not_marked():
++    D = _load("d_sealed", "scripts/review/documents.py")
++    assert set(D.SEALED) & set(_marked()) == set() and all((ROOT / p).is_file() for p in D.SEALED)
++    assert not set(D.SEALED) & set(D.in_no_room())
+ 
+ 
+ def test_the_check_can_fail():
+-- 
+2.43.0
+

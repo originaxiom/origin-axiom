@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M177
-state: the four patches of M176 are in. One test is red on main by them, the paper's manifest; docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M177/0001 mends it
-on: M177: the 132 rows, the debts first
-needs: a second reader for the claims and the chain, and one for method; the author's on which wording of the goal stands, and on the lifecycle field
-next push: the first of the 81 debts
+state: M177: the 81 debts one by one (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M177/THE_81_DEBTS.md): 4 done, 27 to decline, 30 in part, 17 small, 2 to compute, 1 the author's. 0001 mends the red test on main (the paper's manifest); 0002 marks the finished pages, closes CLAIMS and THEOREM_LEDGER, and adds two lines to a review
+on: the landing list of 0001 and 0002; then P-806, P-812 and P-816 as one small patch before Review 101, unless main says otherwise; then the 51 leads and the 60 relays
+needs: main's decision on each of the 81; a second reader for the claims and the chain, and one for method; the author's on which wording of the goal stands, on the lifecycle field, and on GOVERNANCE's sentences about CLAIMS
+next push: the result of the landing list
 
 # cld-advisor — status
 
