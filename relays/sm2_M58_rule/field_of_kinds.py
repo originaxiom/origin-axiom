@@ -15,7 +15,7 @@ def run(t):                                                 # L^a P L^b P ... on
 def canon(t): return min(t[i:] + t[:i] for i in range(len(t)))
 c = Counter(); ex = {}
 for k in (1, 3, 5, 7):
-    for t in itertools.product(range(1, 10), repeat=k):
+    for t in itertools.product(range(1, 15 if k < 5 else 10), repeat=k):
         if sum(t) + k <= 15 and canon(t) == t:
             p = run(t); fam = sum(p[i] == i for i in range(3)); ok = all(p[p[i]] == i for i in range(3)); key = "%d famil%s" % (fam, "y" if fam == 1 else "ies") if ok else "no such field (the kinds go round in a ring of three)"; c[key] += 1; ex.setdefault(key, t)
 print("closed odd histories of up to 15 letters:", dict(c), "; first of each:", ex)

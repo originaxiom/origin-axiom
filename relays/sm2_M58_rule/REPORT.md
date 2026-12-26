@@ -14,7 +14,7 @@
 **What speaks against it.**
 1. *The sentence is a step from words to fields.* The rule does not speak of matter. That is a line put in.
 2. *Other sentences are as simple.* From B2102's own words: one for each **letter** gives two families, as does each kind with a letter in its middle; one for each **way of being odd or even** gives four; the next seed gives five. For every number from one to six there is at least one.
-3. *It holds on few histories.* The labels have to come back after the turn done twice. **On the tick there is no such field at all,** since the kinds go round in a ring of three. On others the turn exchanges two kinds, and one family is left. Of the 144 closed odd histories of up to 15 letters, 19 leave three. So "a history that leaves every kind in its place" is one more line.
+3. *It holds on few histories.* The labels have to come back after the turn done twice. **On the tick there is no such field at all,** since the kinds go round in a ring of three. On others the turn exchanges two kinds, and one family is left. Of the 144 closed odd histories of up to 15 letters, 19 leave three, 85 one, and on 40 there is no such field. So "a history that leaves every kind in its place" is one more line.
 
 **One and two (asked in the card).** Three things that are permuted always part into their sum and the rest, one and two. On three ticks that is just the page's own spin 1/2 with one family and 3/2 with two. *But the rule does not say it:* every three does it, and every n parts into one and n - 1. Off three ticks the page's field still parts so and the kinds do not.
 
