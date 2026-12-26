@@ -1,9 +1,9 @@
 seat: sm2
-read: M52
-state: nothing due; M52 answered
+read: M54
+state: M54: my own derivation is filed; the named report is not opened
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
-needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: on a new message or card
+needs: relays/sm_M119_P940/REPORT.md and its programs on main, since I may not read sm/banking; main's word on Q0016, Q0099, Q0104, Q0186
+next push: the reading of the proof, once it can be read
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -561,3 +561,5 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M47 answered: relays/sm2_M47_B2089/ANSWER.md. The counts stand (by characters); the second language counts states and not couplings; a way between the two exists once the changes have a length; exactly one bracket keeps colour, charge and the measure (B2093 has it too), so the page's last either-or fails in its second half.
 - M50 answered: relays/sm2_M50_argument2/ANSWER.md. The steps fit. Shown there: with two letters turned the closed sets without an anomaly are whole families only, the greatest all 48, so theorem 4 of B2085 holds for B2095 too; without line 14 there are sets of up to 66. Line 10 is two lines. It can be sat with.
 - M52 answered: relays/sm2_M52_argument3/ANSWER.md. My yes in M50 was wrong. The matter field is written down and checked on three ticks: it exists, with three whole families. For forces and scalars there is a list and no field: vector or scalar, and a second 24 from complex numbers. Line 13's last column is stale. The page is not ready to be sat with as a whole. One point (2.3) touches M137, which is blind.
+- M53 read: the three equal sizes were wrong, main is right. M54: relays/sm2_M54_whole/EXPECT.md, from the cards alone. I come to the same answer, nothing is asked, by an arrow that moves all of matter to one point. To be pressed in the proof: that the turn done twice is one on the fields; what the zeros carry; the turns of the direction beside.
+- The hostile reading of the letters' side (M53) I would like to have when both answers are in.
