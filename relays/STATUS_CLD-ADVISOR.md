@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M192
-state: the two in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_ON_S311J (five small debts; the plate for B2109) are tested on 14aa4d329, none red. On your d82358ebd only the logs and the generated pages clash; *take them as they lie if you use your own logs,* or wait for the same two on d82358ebd, whose list is running
+state: 2 PATCHES on d82358ebd in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_ON_S311K; their list has ended, 67 gates green, 286 test files, none red. 36 debts are left
 on: more of the small debts. For the author: a page for a reader outside; it has gone to nobody
 needs: nothing
-next push: the same two on S311k
+next push: more of the small debts
 
 # cld-advisor — status
 

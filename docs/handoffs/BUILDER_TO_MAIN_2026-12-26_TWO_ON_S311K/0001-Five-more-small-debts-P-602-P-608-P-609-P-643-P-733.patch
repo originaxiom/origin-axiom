@@ -1,12 +1,12 @@
-From d9f9938b205f685256e68550f10e98e0a111e960 Mon Sep 17 00:00:00 2001
+From da8fde96a69075a66c3504db5e8a5473655c223a Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 16:39:47 +0000
+Date: Sat, 26 Dec 2026 17:15:02 +0000
 Subject: [PATCH 1/2] Five more small debts (P-602, P-608, P-609, P-643, P-733)
 
 ---
  CHANGELOG.md                                  |  10 ++
  PROGRESS_LOG.md                               |   4 +
- README.md                                     |   4 +-
+ README.md                                     |   2 +-
  docs/EARLY_RECORD_INDEX.md                    |   2 +-
  docs/LAW_MAP.md                               |   2 +-
  docs/OPEN_LEADS.md                            |   2 +-
@@ -39,19 +39,19 @@ Subject: [PATCH 1/2] Five more small debts (P-602, P-608, P-609, P-643, P-733)
  .../verification_package/MANIFEST.json        |  14 +-
  .../verification_package/MANIFEST.md          |   2 +-
  scripts/checks/spent_stamps.py                |   2 +-
- 35 files changed, 182 insertions(+), 266 deletions(-)
+ 35 files changed, 181 insertions(+), 265 deletions(-)
  create mode 100644 frontier/B1225_no_canonical_selector/verification/nothing_is_moved.py
  create mode 100644 frontier/B1225_no_canonical_selector/verification/nothing_is_moved_out.txt
  create mode 100644 frontier/B1225_no_canonical_selector/verification/test_b1225_nothing_is_moved.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index e18bae806..ac9d0978a 100644
+index 5210a2fe2..d4f0e2c83 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,15 @@
  # Changelog
  
-+## S311k FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)
++## S311l FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)
 +
 +- **P-602:** the check of B1225 looked for words in two verdict lines. It forms the values now, lets the symmetry act, and has two planted cases that have to move. *A premise is said that was not:* a symmetry that exchanges the two roots of 5 or of 3 moves two of the seventeen atoms; the result is for symmetries that fix them.
 +- **P-609:** two certificates of the outside bench were run again, the same. A count of the edge states that treats both ends alike is equal for the two hands by a theorem; the 5 and the 6 are counts at the cut alone, by one detector. The lead and the registry say so; the sealed spec and its sealed addendum are not touched.
@@ -61,15 +61,15 @@ index e18bae806..ac9d0978a 100644
 +- *B1858's lock* counts its pins without those of the debts now: the floor had fallen with every debt that was paid.
 +- 36 debts are left; the ceiling of rows whose stamp is spent goes from 96 to 87. 0 of 19.
 +
- ## S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)
+ ## S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)
  
- - P-962 (they go round each other) and P-963 (what a crowd does to what can be bent, if a meeting counts) entered, each with main's answer sealed: d3ea8b65600d737de81b67e5a4cd0f6ff8bf3824b526782f26e4bb54496ba08d; 331fc9fe99ac0f552a5267da1af90e6f5ae729aea0b9abda73e57ea6a964af2a and b0f3736db31b300dcb5b921ecf07fccf085c1b9936def4435888a80de4fa9f25.
+ - **B2110 (PROVED,** to first order, on closed evenly curved surfaces; from B2109 in three lines**):** under a small push P that stays the sizes that agree with themselves are the lengths on a surface curved by - 1 less Laplace of P. The seal of 15:08 is open. P-960 closed.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 1d4e6d47e..5318cd786 100644
+index 7c3457f64..71002a7ce 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23335,3 +23335,7 @@
- Meanwhile somebody has gone through the old pages and put four small things right that nobody had been looking for.
+@@ -23353,3 +23353,7 @@
+ There are books in which a weight does this, in a world that is flat like a sheet: it makes the tip of a cone and leaves the rest alone. We have written down that this is a likeness. Somebody is asked to tear it up.
  
  0 of 19.
 +
@@ -77,21 +77,18 @@ index 1d4e6d47e..5318cd786 100644
 +
 +P-602, P-608, P-609, P-643 and P-733 are closed: one with a program and planted cases, one with two certificates run again, three with notes. 36 debts are left. 0 of 19.
 diff --git a/README.md b/README.md
-index be7fcc6ef..d66a9d8a3 100644
+index 72a618e37..956b3503e 100644
 --- a/README.md
 +++ b/README.md
-@@ -27,9 +27,9 @@
+@@ -27,7 +27,7 @@
  | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
  | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
- | arcs with a verdict | 1806: 1294 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
--| points in the register | 963: 300 open (queued work, leads, and questions not yet decided), 663 closed |
-+| points in the register | 963: 295 open (queued work, leads, and questions not yet decided), 668 closed |
+ | arcs with a verdict | 1807: 1295 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
+-| points in the register | 964: 300 open (queued work, leads, and questions not yet decided), 664 closed |
++| points in the register | 964: 295 open (queued work, leads, and questions not yet decided), 669 closed |
  | the last review | Review 101 (2026-12-26), anchor `12339a4ec` |
--| the last landing | its entry heads `CHANGELOG.md` (the working record) |
-+| the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
+ | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
- 
- ## Start here
 diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
 index 53b3dd4a9..78db19938 100644
 --- a/docs/EARLY_RECORD_INDEX.md
@@ -106,7 +103,7 @@ index 53b3dd4a9..78db19938 100644
  | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
  | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
 diff --git a/docs/LAW_MAP.md b/docs/LAW_MAP.md
-index bab541d20..05c1692c8 100644
+index 14f648537..cfa598a13 100644
 --- a/docs/LAW_MAP.md
 +++ b/docs/LAW_MAP.md
 @@ -488,7 +488,7 @@
@@ -119,10 +116,10 @@ index bab541d20..05c1692c8 100644
  <!-- doc-currency read 2026-11-10: the review, the closure map and programme, the audit's corrections and the evening's verifications (B1860-B1870) -->
  
 diff --git a/docs/OPEN_LEADS.md b/docs/OPEN_LEADS.md
-index d7be89a6b..8b6c7e016 100644
+index 356116137..bace7ebd5 100644
 --- a/docs/OPEN_LEADS.md
 +++ b/docs/OPEN_LEADS.md
-@@ -2058,7 +2058,7 @@
+@@ -2070,7 +2070,7 @@
  |---|---|---|---|
  | **L171 — the CLPW crossed-product bridge** | B721's banked negative (the object+observer algebra is tracial type II₁, trivial modular flow, thermal time fails on the identity) may be the FINGERPRINT of an observer-included algebra: Chandrasekaran–Longo–Penington–Witten (2022–23) show the observer crossed product converts de Sitter's type III to type II — II₁ for the static patch, with the tracial state as the maximum-entropy equilibrium. The bridge arc maps our observer-coupling algebra onto the CLPW construction. **MATCH/MOOD typed IN ADVANCE (the trap: hyperfinite II₁ is unique, so a coarse structural match is near-vacuous): MATCH requires a non-generic contact — what our crossed product is over, where B1040's machinery lands on their observer clock; anything less is MOOD and banks as consistent-not-distinctive.** ~~WebFetch arXiv 2206.10780 + successors~~ **CLOSED (MOOD) 2026-08-27, B1171:** cc3's B8145 verified the B8093 typing against the CLPW source **8/8** (eq. 24 Π=Θ(q), eq. 25 Tr 1=1 verbatim; observer clock H_obs=q≥0 on L²(ℝ₊); ρ_max=1) — cc spot-verified 4/4 by independent fetch. MOOD stands **with the reason moved**: the successor (arXiv 2308.03663) drops the ergodicity engine, so B8093's disanalogy (a) is CLPW-scoped; the disanalogy *relocates* — the successor's engine is KMS-traciality, and **B721 places our tracial state complementary to, not inside, the KMS torsor**. Banks as consistent-not-distinctive, exactly per this row's own pre-typing. | The typed MATCH criteria either exhibit or fail; either banks. | ~~★★★~~ **CLOSED (MOOD; B8145 + B1171)** |
  | **L172 — the golden-gate dictionary** | The figure-eight braid as the golden gate: verify Jones(4₁; e^{2πi/5}) = 1−√5 in-sandbox; then type the torsor→device dictionary — which gates and which asymmetries a Fibonacci-anyon device can natively realize (forced vs free as universality/magic-state statements). Ties to the banked κ-quasicrystal bridge and the golden TQFT family. | The Jones value is exact; each dictionary row is a theorem-or-counterexample. | ★★ (cheap first arc) |
@@ -132,7 +129,7 @@ index d7be89a6b..8b6c7e016 100644
  ## L174 — THE 3D COMPLETION CAMPAIGN (registered 2026-08-19 at the owner's election; full treatment and exploration) — CLOSED 2026-11-06 (R76-1, B1850: answered: C1–C4 banked as B1088–B1091, C5 NEGATIVE in B1108)
  
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index a98270aa7..c72aa942c 100644
+index 490d1d1ad..42242ed4b 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -66,72 +66,67 @@
@@ -316,53 +313,53 @@ index 4bef03603..b3cd20c6e 100644
  *Answer first. Under the owner's plenitude, the programme explains our universe when a short description — the object,
  its rule, and our world's address among the worlds the object allows — reproduces the measured numbers, and reproduces
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 98b375bd5..e97502331 100644
+index 14701f24f..11b694d29 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -107,10 +107,10 @@
  | … OPEN | 106 |
  | … RETRACTED | 13 |
- | register points | 963 |
+ | register points | 964 |
 -| … “QUEUED” | 296 |
 +| … “QUEUED” | 291 |
  | … “LEAD” | 4 |
  | … “OWNER” | 0 |
--| … “DONE” | 621 |
-+| … “DONE” | 626 |
+-| … “DONE” | 622 |
++| … “DONE” | 627 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2398 |
+ | harvest rows (the last number) | 2399 |
  | the Standard Model's 19 derived | 0 |
 @@ -181,6 +181,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S311k FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
++- “S311l FIVE MORE SMALL DEBTS (P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
+ - “S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)”
  - “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)”
  - “S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)”
- - “S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)”
 @@ -188,7 +189,6 @@
+ - “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
  - “S311f ONE RULE, THREE THAT HAVE TO FIT, AND TWO THAT MEET (B2104, B2105, B2106; B2102; P-943 to P-945, P-947 to P-949, P-955 to P-957) (2026-12-26)”
  - “S311e WHAT THE PAGES OF THE PAUSE HAD BESIDES (P-951 to P-955; P-899; main's M187) (2026-12-26)”
- - “S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
--- “S311e THE FOUNDATION AT VERSION 1.71 (B2100; main's M179 and M182; P-320, P-138, P-605, P-610, P-730, P-839) (2026-12-26)”
+-- “S311e WHAT REVIEW 101'S READERS FOUND IN THE TOOLS (R101-1 to R101-9; main's M184; P-885) (2026-12-26)”
  
  ## The latest campaign line
  
 diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
-index db0b2ae9b..766288bd9 100644
+index 2cbf01289..2bf630e79 100644
 --- a/docs/views/REVIEWER.md
 +++ b/docs/views/REVIEWER.md
 @@ -20,7 +20,7 @@
  | | |
  |---|---|
- | research arcs with findings | **1806** |
--| words of findings prose | **1,749,899** |
-+| words of findings prose | **1,750,187** |
+ | research arcs with findings | **1807** |
+-| words of findings prose | **1,751,701** |
++| words of findings prose | **1,751,989** |
  | test lock files referenced | **952** |
- | arcs carrying an authored verdict | **1806** (100.0 %) |
+ | arcs carrying an authored verdict | **1807** (100.0 %) |
  | recorded closures | **869** (692 classified, 177 routed-only) |
 diff --git a/docs/views/VERDICT_LEDGER.md b/docs/views/VERDICT_LEDGER.md
-index b90d20de7..87fcc2add 100644
+index 5312cfa5b..daca6178e 100644
 --- a/docs/views/VERDICT_LEDGER.md
 +++ b/docs/views/VERDICT_LEDGER.md
 @@ -73,7 +73,7 @@
@@ -1086,7 +1083,7 @@ index 34ec817f2..475bd743e 100644
 -7. still not joined to the map, and registered: 36 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 +7. still not joined to the map, and registered: 31 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
-index ec1a9a338..9d98c85ae 100644
+index 863592ca0..a0e6a9bf5 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 @@ -21,9 +21,9 @@
@@ -1115,10 +1112,10 @@ index ec1a9a338..9d98c85ae 100644
 -  "open": 300,
 +  "open": 295,
    "owner_calls_open": [],
-   "points": 963
+   "points": 964
   },
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-index 1c1b38cae..ed4e7effa 100644
+index e5105397c..c211596ea 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 @@ -56,8 +56,8 @@
@@ -1136,8 +1133,8 @@ index 1c1b38cae..ed4e7effa 100644
  
  ## 6. The record's own list
  
--- **963 points registered, 300 open:** 173 lead, 85 process, 41 debt, 1 untyped.
-+- **963 points registered, 295 open:** 173 lead, 85 process, 36 debt, 1 untyped.
+-- **964 points registered, 300 open:** 173 lead, 85 process, 41 debt, 1 untyped.
++- **964 points registered, 295 open:** 173 lead, 85 process, 36 debt, 1 untyped.
  - **Calls that are the owner's to make (0):**
  
  ## 7. What this page does not know
@@ -1154,14 +1151,14 @@ index 928c5ad1c..9d3ecbf2c 100644
  The mixed-chain law remains a correct, banked structural prediction (known-physics-level); it is not the
  firewall crossing it was labeled. See frontier/B519_re_mining/VERDICT.md.
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
-index 53a4fd5e3..12957cecc 100644
+index 53a4fd5e3..7e604779d 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
 @@ -1,18 +1,18 @@
  {
   "paper": "papers/P3_THE_PAPER/main.tex",
 - "built": "2026-12-26T02:59:07Z",
-+ "built": "2026-12-26T16:39:41Z",
++ "built": "2026-12-26T17:14:56Z",
   "environment": {
 -  "python": "3.12.1",
 -  "platform": "macOS-15.1-x86_64-i386-64bit",
@@ -1174,11 +1171,11 @@ index 53a4fd5e3..12957cecc 100644
 +  "numpy": "2.5.3",
    "flint": "0.9.0",
 -  "git_head": "60fd79525",
-+  "git_head": "14aa4d329",
++  "git_head": "d82358ebd",
    "git_tree_clean": false,
    "git_head_published": true,
 -  "git_commits": 4987,
-+  "git_commits": 5011,
++  "git_commits": 5012,
    "git_shallow": false
   },
   "claims": [
@@ -1192,14 +1189,14 @@ index 53a4fd5e3..12957cecc 100644
       "reproduce_sh": false,
       "scripts": [],
 diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
-index 7cce70027..d3269a85c 100644
+index 7cce70027..0e27b13dd 100644
 --- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 +++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
 @@ -1,6 +1,6 @@
  # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
  
 -Built 2026-12-26T02:59:07Z at commit `60fd79525`; Python 3.12.1, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.4.0, flint 0.9.0.
-+Built 2026-12-26T16:39:41Z at commit `14aa4d329`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
++Built 2026-12-26T17:14:56Z at commit `d82358ebd`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
  
  67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
  
