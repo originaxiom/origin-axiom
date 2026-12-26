@@ -25,6 +25,8 @@ No label is fixed, no number of families, and no law.
 
 **The rest.** Matter anticommutes, so the whole has to change its sign when it is read the other way. The spin of the wide directions does, the two others together do, the letters do not. So the table between the N copies must. The masses of such a table come in equal pairs, with one nothing if N is odd. QED
 
+*In one line:* the own spin takes the sign up, so Q's wave is u's with the own spin turned half round; and half round twice is minus one.
+
 Every table that changes its sign does occur: three free numbers for three families, and none of them helps. The d-, e- and neutral kinds are not bound in this way (nine numbers; d and e have the same three masses, if it is a field of its own). *In four directions alone a five gives a table that is the same read either way, and there are no pairs. It is the history that turns the sign round.*
 
 | label of matter (`in_equal_pairs.py`) | families | u-kinds, one law drawn at random |

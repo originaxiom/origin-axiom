@@ -1,0 +1,11 @@
+phases of every order up to sixty: 1425 orbits under the tick | at home on the single tick with a crease of order three: [(1, 1), (2, 3), (4, 6), (4, 6)] | with a hand: [(1, 1, 'net 1'), (2, 3, 'net 1')]
+k0 fields without a sign and k1 with one, up to six each; the sums vanish for: [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6)]
+families: with a crease k1, without one 3 k1 | everything that can be there, each once: k1 = 1, so one and three; the field without a sign cannot be there, so never four
+   1 ticks: 1 strand(s) of the field with a sign, each closing after  3 ticks: 1 families
+   3 ticks: 3 strand(s) of the field with a sign, each closing after  3 ticks: 3 families
+   5 ticks: 1 strand(s) of the field with a sign, each closing after 15 ticks: 1 families
+   7 ticks: 1 strand(s) of the field with a sign, each closing after 21 ticks: 1 families
+   9 ticks: 3 strand(s) of the field with a sign, each closing after  9 ticks: 3 families
+  11 ticks: 1 strand(s) of the field with a sign, each closing after 33 ticks: 1 families
+  13 ticks: 1 strand(s) of the field with a sign, each closing after 39 ticks: 1 families
+  15 ticks: 3 strand(s) of the field with a sign, each closing after 15 ticks: 3 families
