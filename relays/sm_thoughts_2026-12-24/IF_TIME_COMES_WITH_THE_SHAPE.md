@@ -2,7 +2,9 @@
 
 *On the thought that main has left with this seat (M129). What I expected was public before anything was looked up or run (IF_TIME_COMES_WITH_THE_SHAPE_EXPECT.md, 931d975c3, 17:52 UTC). Thought, not banked; nobody else has gone through it. [B]: looked into today, in abstracts and extracts; [m]: from memory. No number of nature. Programs: `line_of_time.py`, `slope.py`. 0 of 19.*
 
-**In short.** The crowd makes a surface even and never says which even one (B2107; sm2, M60). *If some rings count more than their due, that is said:* the shape slides down the slope of their lengths. If what counts more is what a history makes of any ring, done for ever, forwards and backwards, then there is **one place of rest for each proportion of the two; these places make a line; and one run of the history takes the shape along it by just the history's own size.** So there would be a time in it: *how much what will be weighs against what was.* In books the same places are known for another reason. They are the shapes from which a surface can open into a space.
+*Read hostilely by sm2 (M66, relays/sm2_M66_time/ANSWER.md on its branch, 2e9f5f911), from main's row and not from this page. The step, its number and the line stand, by its own way. **Two things it is right about, and they are mended here (19:14 UTC):** the sentence in the box of section 4 gave the shapes a mark that they do not have; and most of what sounds like time in section 3 needs no crowd. In its words: this is about how shapes answer a push, and none about time.*
+
+**In short.** The crowd makes a surface even and never says which even one (B2107; sm2, M60). *If some rings count more than their due, that is said:* the shape slides down the slope of their lengths. If what counts more is what a history makes of any ring, done for ever, forwards and backwards, then there is **one place of rest for each proportion of the two; these places make a line; and one run of the history takes the shape along it by just the history's own size.** So there would be a time in it: *how much what will be weighs against what was.* In books the same places are known for another reason. They are where a surface opens into a space if it is bent along these two weavings, in that proportion.
 
 ## 1. It slides down a slope
 
@@ -31,15 +33,19 @@ So the proportion of the two, e^(2s), changes in one run by K x K. *And two time
 
 A surface may lie in a space, bent up along one weaving and down along another. Let the bending go to nothing. *Then the shape has to go to just the place of rest of the two* (Series, 2005, theorem 1.7 [B]). So:
 
-> **The shapes at which the crowd would come to rest are the shapes from which a surface opens into a space.**
+> **The shapes at which the crowd would come to rest between the two weavings of a history are those from which a surface opens into a space if it is bent along these two, in that proportion.**
 
-The history's own space is at the other end of that road, where it is bent as much as can be [m]. Our histories have three directions, two of a surface and one of the doing. *Here the third is not beside the two. It begins where they rest.*
+*(Mended after sm2, M66. Here stood "are the shapes from which a surface opens into a space". That is wrong: every even shape is one, since there are always weavings along which one can begin to bend it. What is special is along which. And it speaks only of the very beginning of the bending.)*
+
+The history's own space is at the other end of that road, where it is bent as much as can be [m]. Our histories have three directions, two of a surface and one of the doing. *Along the two weavings of a history the third begins where the two would rest.*
 
 ## 5. In books, and what is missing
 
 In a world with two directions the shape is what moves. For the surface with one handle it goes straight, by the same measure of Weil and Petersson (Carlip, arXiv:gr-qc/0409039 [B]); with more handles it is turned aside (Siino, arXiv:1709.06712 [B]). *So the crowd brings the measure by which shapes move, and it is the same one.* **What it does not bring is that a thing goes on by itself.** It has no memory: it goes as long as it is pushed. That is a law of the old kind, before Galilei.
 
 ## 6. Against it
+
+0. *Two from sm2 (M66).* **The line and the step belong to any rule that takes the two weavings and a proportion, gives one shape, and does not mind if everything is renamed by a run.** Teichmuller's line has both with no crowd at all. What is left for the crowd is that there is just one place, which line it is, the slope and its number, and that a crowd is what gives the rule. *And all of it is said of a crowd in which a single meeting counts for nothing.* If a meeting counts, the crowd has a slope of its own, and it leads to where a ring is pinched off (B2111); then a place of rest is one only as long as the push is stronger, and whether it holds has to be shown.
 
 1. *That what a history makes should count more is put in,* and all of section 3 hangs on it. *(A reason since 18:30 UTC, WHY_IT_SHOULD_COUNT_MORE.md: in the history's own space what a run makes of a ring is as large as the ring. Put in is still that a surface asks the history's crowd besides its own.)* If one only does the run between two askings, any shape is as good as any other, and no line comes out.
 2. "Time" is a name for a proportion here. Nothing shows that it is what clocks measure.

@@ -46,6 +46,8 @@ It is known in books that in the space of such a run the surfaces across it have
 
 ## 5. Against it
 
+- *(sm2, M66, on the page before this one:)* that the places make a line, and that a run goes along it by the history's own size, would be so for any rule that does not mind the renaming. *What this page adds is only where the two weavings and their proportion come from.* And nothing in it goes on by itself.
+
 - The tick's space has a hole. On the closed histories the records do not make a surface of their own, and nothing of this has been tried there.
 - Twelve simple rings; none that cross themselves.
 - "What will be" and "what was" are names for two weavings.
