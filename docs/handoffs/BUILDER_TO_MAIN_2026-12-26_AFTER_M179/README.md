@@ -34,4 +34,4 @@ When a debt leaves the register, five pages are made again, one from the other: 
 
 **On 0004.** I built the mends of P-812 on 2026-11-12, as the fifth series of the enforcement package: fifteen patches, set aside by the order of work of 2026-11-26. 0004 is its patches 13 and 2, and 0003 does what its patch 8 did. *P-812 stays open:* patches 3, 4, 5, 6 and 14 answer what is left in it (the guards on the day and on what is sealed read your own line only; files not tracked are read; the history of authorship reads one field of four; B1786's compressed census is held by no hash). None of them applies as it is. *They come after the small debts (your M181).*
 
-*Next:* GENESIS 1.71 is built (B2098) and its list is running; it comes with the next push. Then the small debts.
+*Next:* GENESIS 1.71 is built (B2100) and its list is running; it comes with the next push. Then the small debts.
