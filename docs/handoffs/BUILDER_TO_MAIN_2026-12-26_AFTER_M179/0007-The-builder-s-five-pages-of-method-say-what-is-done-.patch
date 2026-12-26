@@ -1,0 +1,323 @@
+From eddb380e77beb1f95ca7e36ef490af88458586fe Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 04:35:16 +0000
+Subject: [PATCH 7/8] The builder's five pages of method say what is done
+ today; OPEN_PROBLEMS is retired (the reading for Review 100)
+
+---
+ CHANGELOG.md                       |  7 ++++++
+ PROGRESS_LOG.md                    |  6 +++++
+ REPRODUCIBILITY.md                 | 14 ++++++++---
+ docs/INDEX.md                      |  2 +-
+ docs/OPEN_PROBLEMS.md              |  3 +++
+ docs/PRACTICES.md                  |  9 ++++---
+ docs/TOOLBOX_LIVE.md               | 39 +++++++++++++-----------------
+ docs/progress/DOCUMENT_READINGS.md | 10 ++++----
+ docs/progress/REVIEW_TEMPLATE.md   | 23 ++++++++++++++++++
+ docs/views/CONTEXT_RECOVERY.md     |  2 +-
+ scripts/gates/gates.py             |  2 +-
+ scripts/review/documents.py        |  2 +-
+ tests/test_retired_pages.py        |  2 +-
+ 13 files changed, 83 insertions(+), 38 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 8400de42e..f4cb0195c 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S310x THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)
++
++- **`docs/progress/REVIEW_TEMPLATE.md` did not know today's review.** It has the opened block now, the held head, the plants, whose hash stands on main a landing before the entry, the folders and the cold readers.
++- **`REPRODUCIBILITY.md` gave a test command that leaves out the arcs' own tests,** the newest among them; it names `scripts/run_suite.sh`, and no longer says that every test is a numbered claim. `docs/TOOLBOX_LIVE.md` lists the
++  instruments as they are used, among them the five pages that are made again when a row leaves the register. `docs/PRACTICES.md`: four lines.
++- **`docs/OPEN_PROBLEMS.md` is retired,** to THE_PATH and the point register; `views-fresh` does not ask for it any more.
++
+ ## S310x TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)
+ 
+ - **Every arc from B1940 to B1974 called itself a result of the weave; by the page's own test two are.** 21 are frame results, with frame C or D1 as the instrument; B1955 is a thread, the knot's own covers; B1951 and B1952 keep the label, since all
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index c0658b046..c221fcdd6 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23111,3 +23111,9 @@
+ **What happened.** We have a rule: say whether a thing is true of everything the moves make, of one knot, or only of one picture we drew. For a month every result wrote "of everything" on itself, out of habit.
+ 
+ **What changed.** We went through the twenty-six. Two are. One is about a knot. Most are about a picture. No result fell; each only says now how far it goes.
++
++## 2026-12-26 — The recipe as it is cooked (S310x)
++
++**What happened.** Our own instructions were from the summer. The page on how to check us told a stranger to run a command that skips our newest checks. The page on how we review did not mention the half of it that works best: readers who know nothing, and faults hidden on purpose.
++
++**What changed.** They say what we do. One page that nobody kept any more is closed, with a sign to the one that took its place.
+diff --git a/REPRODUCIBILITY.md b/REPRODUCIBILITY.md
+index a99cea3d3..774c61225 100644
+--- a/REPRODUCIBILITY.md
++++ b/REPRODUCIBILITY.md
+@@ -215,11 +215,19 @@
+ From the repository root:
+ 
+ ```bash
+-python -m pytest tests/ -v
++bash scripts/run_suite.sh --serial
+ ```
+ 
+-Every test corresponds to a numbered claim in `CLAIMS.md`. A failing test means a `proven`
+-claim has regressed — that is a stop-the-line event, not a number to update.
++It runs the tests in `tests/` and the arcs' own in `frontier/B*/verification/`, where the newest results have theirs. *[2026-12-26: this
++said `python -m pytest tests/ -v`, which leaves out the arcs' own.]* Without `--serial` it runs on eight processes. A run takes hours;
++the slowest tests run with `OA_SLOW=1` only.
++
++To check one result, run the tests in its own folder, `frontier/<arc>/verification/`.
++
++A failing test means that a result has regressed, or that a page and its source have come apart. It stops the line; it is not a number
++to update. *[2026-12-26: this said that every test corresponds to a numbered claim in `CLAIMS.md`. That page ends at P70 and is kept as
++written; what an arc claims is in its `arc_verdict.json`.]* A few tests need a program from outside (SnapPy, PARI, GAP) and are skipped,
++with that reason, where it is missing.
+ 
+ ---
+ 
+diff --git a/docs/INDEX.md b/docs/INDEX.md
+index dbc8e7fdc..543b08321 100644
+--- a/docs/INDEX.md
++++ b/docs/INDEX.md
+@@ -30,7 +30,7 @@
+ | `docs/THE_PATH.md` · `docs/THE_ROADMAP_2026-12-01.md` | one row per question, where it stands and what not to repeat · the plan, locked by the author |
+ | `docs/TOTAL_INPUTS_SCOREBOARD.md` | everything that is put in, frame by frame, beside the plain theory |
+ | `docs/THE_ARGUMENT.md` | the argument on structure, and on how many numbers stay free, whole and on one page: what it rests on, what follows, where it is weak |
+-| `docs/OPEN_LEADS.md` · `docs/OPEN_PROBLEMS.md` | the live frontier |
++| `docs/OPEN_LEADS.md` | the leads; the questions are in `docs/THE_PATH.md` (`docs/OPEN_PROBLEMS.md` is retired) |
+ | `docs/progress/REVIEWS.md` | the decadal-review ledger |
+ | `GENESIS.md` | **the foundation document** (since 2026-10-02): the principle, its forks and their status; cite its IDs |
+ | `docs/POINT_REGISTER.md` | every point raised, one disposition each, the queue worked in order (since 2026-10-13) |
+diff --git a/docs/OPEN_PROBLEMS.md b/docs/OPEN_PROBLEMS.md
+index fe23cefd3..ba84b6b61 100644
+--- a/docs/OPEN_PROBLEMS.md
++++ b/docs/OPEN_PROBLEMS.md
+@@ -1,5 +1,8 @@
+ # OPEN_PROBLEMS.md — the remaining gates (the honest specialist handoff)
+ 
++<!-- doc-currency: frozen -->
++> **RETIRED 2026-12-26, and kept as written:** the open gates of one object, m004, as the reviews of July to November had them. Lines below hold what has been taken back since (B963's budget by B1017). Today: where each question stands is in `docs/THE_PATH.md`, and every open point in `docs/POINT_REGISTER.md`.
++
+ > **Review 53 (2026-08-30, anchor `c0e9a4a0`).** The open census is **nine genuine nodes, not ten** — L175 is closed (B1110). III.4 carries **one key of three**, not three (B1109 killed the frame-map and other-color keys). Unchanged and honest: **λ has no acceptance criterion**, the ℙ³ is exactly one condition short, and cloud's **C6 completeness** remains the one thing between "every choice typed" and "provably every choice."
+ 
+ > **Review 50 (2026-08-27):** SEAM-A's authoritative split — *walled-on-forcing* (OA-C1002) / *INDETERMINATE-on-sealing* (Gate 2, NEEDS-SPECIALIST); the "leaning MISMATCH" phrasing is retired. The specialist surface now has SIX named bars (SEAM-A Gate 2; J₃(𝕆) regulators; the B491 seam form; Cappell–Miller; torsion parity — queued at cc3; B165) — the outreach trigger has FIRED (B1161 exhaustion); the send-queue is the owner's (R50-7).
+diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
+index d05b056cb..75df7ce6b 100644
+--- a/docs/PRACTICES.md
++++ b/docs/PRACTICES.md
+@@ -73,7 +73,7 @@
+ | Every arc a later arc **supersedes** must say so in its own `arc_verdict.json` — E53's shape at the supersession level; the back-link is derivable from `supersedes`, never a judgement, and it never touches a verdict (B1290) | **GATED** | `supersession-backlinks` |
+ | No speculative room (`docs/archive/speculations/`, `docs/archive/philosophy/`, `docs/archive/story/`) cited as claim evidence | **GATED** | `firewall-oneway` |
+ | Banned overclaim phrasings absent from the corpus | **GATED** | `framing` |
+-| No SM values to `CLAIMS.md` (Gate 5); physics readings wait on L91 | **MANUAL** | firewall review at banking |
++| No SM values to `CLAIMS.md` (Gate 5); ~~physics readings wait on L91~~ *[2026-12-26: withdrawn 2026-08-10 (`WORKING_RULES.md`)]* | **MANUAL** | firewall review at banking |
+ | **Classify before relaying** (the owner's ruling on P-389, 2026-10-27): after the sweep, each new idea is classified before it goes into a relay — on record (cite it), held or queued by a seat (tell that seat), contradicted (drop it, with one line saying why), new (go on, data-free first). With the audit lane's guards: "contradicted: drop it" must mean contradicted under the actual matched hypotheses, not by a nearby representation, domain, approximation or finite search — record that scope and any surviving hatch; source checks must reach the producer and the proof body, and a metadata sweep's count is not a completeness theorem; necessary reproduction is not waste if correctly labelled | **MANUAL** | the seen-first section; the topic sweep reads the register (S225) |
+ | **Size the calibration to the look ledger's count** (P-389, 2026-10-27): a sealed test's random-target count is chosen so that its result can clear THE_BAR's Bonferroni under the ledger's count at the seal (docs/LOOK_LEDGER.md; e.g. 160 000 targets pass 26 hits at m = 41). With the audit lane's guards: main keeps the target and count decision; a larger budget improves resolution, it does not erase earlier informed choices; do not raise N until a result passes unless the sequential rule and its error control were designed first; keep an earlier underpowered outcome rather than replace it | **MANUAL** | the preregistration's THE_BAR paragraph |
+ | **A frame card before a frame** (the owner's ruling on P-407, 2026-10-29): free data counted against the object's rigid invariants, the null fixed in advance, the derivation chained backwards, the source read (WORKING_RULES, the 2026-10-29 rule, items 1–3) | **MANUAL** | the hostile referee at landing reads the card |
+@@ -95,7 +95,7 @@
+ 
+ | practice | enforcement | mechanism |
+ |---|---|---|
+-| Decadal review every ~10 merges | **SCHEDULED** | the `review-due` counter (`python3 scripts/gates/gates.py review-due`) reports it; it is advisory by design and does not fail the suite |
++| Decadal review, due from 20 landings after the last | **GATED** *[2026-12-26: this said every ~10 merges, SCHEDULED and advisory]* | `review-due` reports it from 20 on; `review-opened` refuses a push from the 34th landing if no review is open, and `review-fires` at the 40th |
+ | Prereg sealed, hashed into `SEAL_LEDGER.md`, and **committed before** any computation | **MANUAL** | the seal itself is the evidence |
+ | Push to `origin` after every banked advance, and to the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge) | **MANUAL** | verified at review; until 2026-12-26 this row still said `codeberg` |
+ | cc3's branch is **never merged**; deliverables cherry-picked under a new number and verified independently | **MANUAL** | integrate-don't-merge |
+@@ -255,7 +255,8 @@
+   honest about its own selection effects, and was reachable from **zero** entry points at exactly the
+   moment it was needed. **No gate catches this**, because nothing was wrong with the artifact. When
+   you build an instrument, the same commit must put it in the path of the seat who will need it.
+-- **The commensurability rule (B803, adopted 2026-07-29).** *Any derivation step routing through
++- *[2026-12-26: struck. The three rules above stand here a second time, and the one below in its first wording, which was withdrawn on the day it was written; the corrected rule is above.]*
++  ~~**The commensurability rule (B803, adopted 2026-07-29).**~~ *Any derivation step routing through
+   the invariant trace field, the invariant quaternion algebra, or arithmeticity is a statement about
+   the COMMENSURABILITY CLASS, not about the object.* m003 and m004 share `ℚ(√−3)` and are
+   commensurable (verified), so everything downstream of the field — the quaternion algebra, `2T`,
+@@ -594,6 +595,8 @@
+ **Standing debts declared 2026-08-09:** `docs/TOOLBOX.md` (**613 arcs stale** — and the pre-compute
+ protocol says read the toolset before any important probe, so this is the highest-priority debt on
+ the board), `CLAIMS.md` (129), `docs/THEOREM_LEDGER.md` (63), `docs/GUT_REQUIREMENTS_LEDGER.md` (31).
++*[2026-12-26: all four are settled. The toolbox is frozen and its live half is `docs/TOOLBOX_LIVE.md`; the other three are closed or retired at their
++heads. `scripts/checks/doc_currency.py` holds no declared debt.]*
+ 
+ **Where the rest of the obligation lives:** `docs/BANKING_PROTOCOL.md` — the full banking checklist,
+ the independent-verification requirement, and the decadal review's room-by-room currency reading.
+diff --git a/docs/TOOLBOX_LIVE.md b/docs/TOOLBOX_LIVE.md
+index 866ddc671..87d437b5c 100644
+--- a/docs/TOOLBOX_LIVE.md
++++ b/docs/TOOLBOX_LIVE.md
+@@ -6,28 +6,23 @@
+ current where a 600-arc enumeration provably could not (four reviews of
+ escalation are the proof).
+ 
+-## The bench's standing instruments (2026-08-13)
+-
+-- **The suite** (`python -m pytest tests -q`) — the certificate; read ITS exit
+-  code, never a pipe's (§G's law).
+-- **The gates** (`scripts/checks/` — run via any push, seconds) — including
+-  doc-currency (18 living docs), the freshness sweep
+-  (`instrument_freshness.py`, non-mutating), the representation sweep, the
+-  verdict-body agreement gate.
+-- **The atlas** (`scripts/atlas/query.py card <topic>`) — re-orientation and
+-  the obstacle→resolution oracle; regenerate with `scripts/atlas/atlas.py`
+-  whenever an arc is added.
+-- **The views** (`scripts/views/generate.py`) — the 4 generated read-only
+-  surfaces; the review refreshes all 8 (these + README + the 7 state-block
+-  ledgers) IN the review commit.
+-- **The kill graph** (`frontier/B738_pathfinder_compiler/kill_graph.json`) —
+-  every NEGATIVE routes here with a hatch, or the b833 gate blocks the push.
+-- **The seal protocol** — shasum-256 → `docs/SEAL_LEDGER.md` → commit → push
+-  BOTH remotes → only then compute.
+-- **The extraction debt, named**: the full inventory of the frozen body's
+-  still-live tools (scripts under `frontier/*/` with reuse value) is owed as
+-  a digest side-task; this page grows only from that audited extraction,
+-  never from memory.
++## The bench's standing instruments (2026-12-26; the list of 2026-08-13 is in this file's history)
++
++- **The gates** (`python3 scripts/gates/gates.py`): all green before a push. The table `GATES` at the end of the file names them; `gates.py review-due` prints how far the next review is.
++- **The landing list** (`python3 scripts/landing_tests.py <ref> --run`): every test that reads what was changed since `<ref>`; run at each
++  landing. **The whole suite** (`bash scripts/run_suite.sh`) runs at reviews, before outside sends and on changes of the environment (P-143).
++  Read its exit code, never a pipe's.
++- **Before a computation:** `python3 scripts/checks/already_banked.py` and `python3 scripts/checks/absence_sweep.py`: is it on the record, or on a seat's branch?
++- **The atlas** (`scripts/atlas/query.py card <topic>`): re-orientation, and what stood in the way of whom; made again with `scripts/atlas/atlas.py`.
++- **The views** (`python3 scripts/views/generate.py`, then `scripts/views/spine.py`): the generated pages under `docs/views/` and the state in README.
++- **When a row leaves the register or changes its state,** five more pages are made again, in this order: B1858's `build_map.py --write`, B1861's
++  `build_programme.py --write`, B1883's `build_where_we_stand.py --write` (the gate `closure-generated` asks for these three), and the kept runs of
++  B1867's `line_or_loop.py` and B1873's `read_checks.py`, which only their own locks ask for.
++- **A seal:** write the text, publish its SHA-256 on main in a landing before the text is opened (the gate `seal-published`), then compute or ask.
++  *[2026-12-26: this said to write the hash into `docs/SEAL_LEDGER.md` and to push to two remotes; the last hash was entered there by hand in August.]*
++- **A review:** `python3 scripts/review/review_tools.py`, `scripts/review/open_review.py`, and the list in `docs/progress/REVIEW_TEMPLATE.md`.
++- **The extraction debt, named**: the full inventory of the frozen body's still-live tools (scripts under `frontier/*/` with reuse value) is owed as
++  a digest side-task; this page grows only from that audited extraction, never from memory.
+ 
+ ## The extraction seed (B1177/R50-5 — the owed digest side-task, opened with the audited first inventory)
+ 
+diff --git a/docs/progress/DOCUMENT_READINGS.md b/docs/progress/DOCUMENT_READINGS.md
+index ef4079a19..28d286f21 100644
+--- a/docs/progress/DOCUMENT_READINGS.md
++++ b/docs/progress/DOCUMENT_READINGS.md
+@@ -38,7 +38,7 @@
+ 
+ - `docs/RETRACTED_PHRASES.md`: **current**; the two phrases of P-878 are still owed their sweep, and the page says so
+ - `docs/RETRACTIONS.md`: **current**, read nearly whole with long rows cut; it holds all 13 arcs with the verdict RETRACTED
+-- `docs/OPEN_PROBLEMS.md`: **owed** by the builder: to be retired, to `docs/THE_PATH.md` and `docs/POINT_REGISTER.md`; 95 to 97 hold what B1017 retracted, and `views-fresh` and a lock ask for the page
++- `docs/OPEN_PROBLEMS.md`: **owed** by the builder: to be retired, to `docs/THE_PATH.md` and `docs/POINT_REGISTER.md`; 95 to 97 hold what B1017 retracted, and `views-fresh` and a lock ask for the page *[retired 2026-12-26, after the reading]*
+ - `docs/THE_LADDER.md`: **retired**, to `docs/THE_PATH.md`
+ 
+ ### method
+@@ -46,12 +46,12 @@
+ - `WORKING_RULES.md`: **owed** by main (*reader*): the reading list is mended; four rules that `docs/roles/THE_RULES_SORTED.md` calls retired stand as binding (580 to 611), and numbers of the summer in the present tense *[mended 2026-12-26, after the reading]*
+ - `GOVERNANCE.md`: **owed** by the author: the lifecycle field (319 to 324), which two arcs have; CLAIMS as the living ledger (19, 121 to 128, 264, 329)
+ - `METHOD.md`: **owed** by main (*reader*): its two cadences have not been kept since 2026-09 *[mended 2026-12-26, after the reading]*
+-- `docs/PRACTICES.md`: **owed** by the builder (*reader*): 76, 98, 250 to 265, 594 say what is no longer so
+-- `docs/TOOLBOX_LIVE.md`: **owed** by the builder (*reader*): its lines 9 to 30, the suite and the seals as they were in August. The instruments are current to B2078
+-- `docs/progress/REVIEW_TEMPLATE.md`: **owed** by the builder (*reader*): it does not know the opened block, the plants and the cold readers
++- `docs/PRACTICES.md`: **owed** by the builder (*reader*): 76, 98, 250 to 265, 594 say what is no longer so *[mended 2026-12-26, after the reading]*
++- `docs/TOOLBOX_LIVE.md`: **owed** by the builder (*reader*): its lines 9 to 30, the suite and the seals as they were in August. The instruments are current to B2078 *[mended 2026-12-26, after the reading]*
++- `docs/progress/REVIEW_TEMPLATE.md`: **owed** by the builder (*reader*): it does not know the opened block, the plants and the cold readers *[mended 2026-12-26, after the reading]*
+ - `docs/BANKING_PROTOCOL.md`: **owed** by main (*reader*): the full suite before each commit against P-143, and the design seal *[mended 2026-12-26, after the reading]*
+ - `PROVENANCE.md`: **owed** by main: section 0 holds; 37 sends the reader to a snapshot of May for today's status *[mended 2026-12-26, after the reading]*
+-- `REPRODUCIBILITY.md`: **owed** by the builder: the test command (218) leaves out the arcs' own tests, and "every test corresponds to a numbered claim" (221) is not so
++- `REPRODUCIBILITY.md`: **owed** by the builder: the test command (218) leaves out the arcs' own tests, and "every test corresponds to a numbered claim" (221) is not so *[mended 2026-12-26, after the reading]*
+ - `docs/TOOLBOX.md`: **retired**, to `docs/TOOLBOX_LIVE.md`
+ - `docs/COMPUTE_THE_PROGRAM.md`: **retired** but for its section 2
+ 
+diff --git a/docs/progress/REVIEW_TEMPLATE.md b/docs/progress/REVIEW_TEMPLATE.md
+index 6e968ef10..d3bce0eb8 100644
+--- a/docs/progress/REVIEW_TEMPLATE.md
++++ b/docs/progress/REVIEW_TEMPLATE.md
+@@ -5,6 +5,29 @@
+ runs. Schema and governance changes are proposed as separate arcs, never
+ inside a review.*
+ 
++## Before anything: the review is opened (2026-12-26; practised since Review 91, and not on this page until today)
++
++A review is due from 20 landings after the last anchor. It is opened **by the 34th**: from then on the gate `review-opened` refuses a push while none is open.
++
++1. **The held head.** One commit is chosen that all readers read; nothing that lands later is in their copy.
++2. **The plants.** Main writes a list of faults into copies of that commit, and seals it. *The SHA-256 of the list stands on main in a landing before the one
++   that enters the review, so that everybody can see that the list is older than the reports.*
++3. **The opened block** in `docs/progress/REVIEWS.md`, with these two lines, which the gate reads:
++
++   ```
++   ## Review N (opened YYYY-MM-DD)
++   - held head: `<commit>`
++   - plants, SHA-256: `<64 hex>`
++   ```
++4. **The folders.** `python3 -B scripts/review/open_review.py` cuts them from the held head and plants them, all or none. It prints counts and never a plant.
++5. **Three or four cold readers,** who have built none of what they read, each with a folder of its own. They are told that there are faults and not how many, and are
++   given no example that resembles one.
++6. **What comes back** is checked by main at its source, each finding. The plants caught and missed are said in the entry; a plant that was missed says what the reading
++   cannot see.
++
++The entry, `## Review N (entered YYYY-MM-DD; B…)`, comes after that. It states the three lines of GOVERNANCE § 15 that `review-core` asks for, `fresh-clone:`,
++`sample seed:` and `gate controls:`, and from Review 101 on the two of items 10 and 11 below.
++
+ ## REQUIRED core (every review)
+ 
+ **Start here (Review 58, 2026-10-02).** Run `python3 scripts/review/review_tools.py --json <out>` first. It prints the
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 28a3cdbd5..3b3c81ee5 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -175,6 +175,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S310x THE BUILDER'S FIVE PAGES OF METHOD SAY WHAT IS DONE TODAY (the reading for Review 100; P-885) (2026-12-26)”
+ - “S310x TWENTY-SIX LABELS (P-883; main's M180) (2026-12-26)”
+ - “S310x THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
+ - “S310x A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
+@@ -182,7 +183,6 @@
+ - “S310x A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S310x FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)”
+ - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
+-- “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 487bedcfe..f53cfadad 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -847,7 +847,7 @@
+     "docs/THE_PATH.md",
+     "docs/CAMPAIGN_STATUS.md",
+     "docs/LEAD_REGISTER.md",
+-    "docs/OPEN_PROBLEMS.md",
++    # "docs/OPEN_PROBLEMS.md" is retired since 2026-12-26 (the reading for Review 100): docs/THE_PATH.md has the questions, docs/POINT_REGISTER.md the points
+     "docs/PRICED_DOORS.md",
+     "docs/OPEN_LEADS.md",
+ )
+diff --git a/scripts/review/documents.py b/scripts/review/documents.py
+index 41ce3a3a4..33f60190a 100644
+--- a/scripts/review/documents.py
++++ b/scripts/review/documents.py
+@@ -42,7 +42,7 @@
+     "claims": ("docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md", "docs/IDENTIFICATION_LEDGER.md", "docs/SM_SPECIFICATION_LEDGER.md", "docs/FALSIFIER_REGISTER.md", "docs/WHAT_WOULD_COUNT.md",
+                "docs/THE_BAR.md"),
+     "the chain": ("GENESIS.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_WEAVE.md", "docs/TOTAL_INPUTS_SCOREBOARD.md"),
+-    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md", "docs/OPEN_PROBLEMS.md"),
++    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md"),
+     "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/progress/REVIEW_TEMPLATE.md",
+                "docs/BANKING_PROTOCOL.md", "PROVENANCE.md", "REPRODUCIBILITY.md"),
+     "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),
+diff --git a/tests/test_retired_pages.py b/tests/test_retired_pages.py
+index 217901d73..70e83f6bb 100644
+--- a/tests/test_retired_pages.py
++++ b/tests/test_retired_pages.py
+@@ -7,7 +7,7 @@
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ sys.dont_write_bytecode = True
+ RETIRED = ("docs/THE_FRAMEWORK.md", "docs/THE_SM_VERDICT.md", "docs/THE_LADDER.md", "docs/THE_CAMPAIGN.md", "docs/THE_CLAIM.md", "docs/RECOGNITION.md", "ROADMAP.md",
+-           "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/GUT_REQUIREMENTS_LEDGER.md")
++           "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/GUT_REQUIREMENTS_LEDGER.md", "docs/OPEN_PROBLEMS.md")
+ 
+ 
+ def _load(name, rel):
+-- 
+2.43.0
+

@@ -1,7 +1,7 @@
-From 91009646422e9a5a5818d8fc149e2f4b1b6109e0 Mon Sep 17 00:00:00 2001
+From dcf6a25af84a2904e591311b49917c284553384b Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 04:16:47 +0000
-Subject: [PATCH 1/6] Four red locks after the thirty rows: B1858's table, the
+Date: Sat, 26 Dec 2026 04:34:26 +0000
+Subject: [PATCH 1/8] Four red locks after the thirty rows: B1858's table, the
  kept runs of B1867 and B1873, and B1849's hosts
 
 ---
@@ -16,52 +16,52 @@ Subject: [PATCH 1/6] Four red locks after the thirty rows: B1858's table, the
  8 files changed, 25 insertions(+), 10 deletions(-)
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 56993ec91..03f1ac67c 100644
+index 5aeb76c17..e30928e44 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310w FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)
++## S310x FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)
 +
 +- The patch for the thirty debts landed in its first version, without what hangs on the register beyond the generated pages: the table of B1858 that named P-253, which is declined, and the kept runs of B1867 and B1873, which count the map.
 +  The table is empty, both runs are made again, and the least number of the map's pins, 240, is 230. B1849 asked that the host of a merged row is open; P-355,
 +  the host of P-315, is declined, and a host closed with its day will do. No result changes.
 +
- ## S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)
+ ## S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)
  
- - **B2097** (PROVED; main under seal, agy-exp blind, M134, row 2329): with one spin in all directions, the letters' among them, a turn of a history's three takes every letter to its opposite, and cannot act otherwise; a field that is its own opposite asks the turn to take an odd number over. A reason for the way of the argument in which all letters are turned, and none for the other.
+ - Opened early, at the 27th landing since Review 100's anchor, before the pause: held head `12339a4ec`, the hash of the plants a landing before the entry.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 5293b0d7c..2f552f748 100644
+index 80e417d27..7accc7b80 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23067,3 +23067,9 @@
- Thirty old debts have left the book as well. Four had been paid long ago and nobody had struck them out. Twenty-six are let go, each with a line that says why, and what would bring it back.
+@@ -23075,3 +23075,9 @@
+ The five have answered already, all within ten minutes. A sixth has the page itself, and nothing else has been said than: break it.
  
  0 of 19.
 +
-+## 2026-12-26 — What hangs on a list (S310w)
++## 2026-12-26 — What hangs on a list (S310x)
 +
 +**What happened.** We crossed thirty things off a list. Three other pages count that list, and they still had the old count.
 +
 +**What changed.** They are counted again.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 3a720e02d..09a9b2ba0 100644
+index 035ad3fb0..426e9e089 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -174,6 +174,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310w FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)”
++- “S310x FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)”
+ - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
  - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
  - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
- - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
 @@ -181,7 +182,6 @@
+ - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
  - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
  - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
- - “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
--- “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
+-- “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
  
  ## The latest campaign line
  

@@ -1,7 +1,7 @@
-From 7ef8a65f247f12240005548a8e09d1adc7379081 Mon Sep 17 00:00:00 2001
+From c42b28e207361b6ccd04dafea896b0d546b65c19 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sat, 26 Dec 2026 04:16:52 +0000
-Subject: [PATCH 2/6] Five locks ask that a rounding error is small; B2002's
+Date: Sat, 26 Dec 2026 04:34:34 +0000
+Subject: [PATCH 2/8] Five locks ask that a rounding error is small; B2002's
  says when gp is missing (main's M179)
 
 ---
@@ -22,52 +22,52 @@ Subject: [PATCH 2/6] Five locks ask that a rounding error is small; B2002's
  create mode 100644 tests/test_same_run.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 03f1ac67c..08ad421da 100644
+index e30928e44..d6edc61f7 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,11 @@
  # Changelog
  
-+## S310w A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
++## S310x A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
 +
 +- Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.
 +  They compare through `scripts/checks/same_run.py` now: word for word, but two decimal numbers are the same if both are under 1e-9 or agree to 1e-9 of their size. Integers, words and the number of lines have to be the same.
 +- **The sixth is not of that kind:** B2002's run calls PARI's `gp` at a fixed path and stops where it is not installed. Its lock says so and is skipped there; where `gp` is, it runs as before.
 +
- ## S310w FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)
+ ## S310x FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)
  
  - The patch for the thirty debts landed in its first version, without what hangs on the register beyond the generated pages: the table of B1858 that named P-253, which is declined, and the kept runs of B1867 and B1873, which count the map.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 2f552f748..0e854cd4b 100644
+index 7accc7b80..d810ad506 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23073,3 +23073,9 @@
+@@ -23081,3 +23081,9 @@
  **What happened.** We crossed thirty things off a list. Three other pages count that list, and they still had the old count.
  
  **What changed.** They are counted again.
 +
-+## 2026-12-26 — The last digit of nothing (S310w)
++## 2026-12-26 — The last digit of nothing (S310x)
 +
 +**What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
 +
 +**What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 09a9b2ba0..4ba06f004 100644
+index 426e9e089..a0b9507f5 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -174,6 +174,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S310w A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
- - “S310w FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)”
++- “S310x A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
+ - “S310x FOUR RED LOCKS AFTER THE THIRTY ROWS (the closure map, B1858, the kept runs of B1867 and B1873, and B1849's hosts) (2026-12-26)”
+ - “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
  - “S310w WHY THE TURN ACTS ON THE LETTERS; THIRTY DEBTS CLOSED (B2097; P-885, P-939) (2026-12-26)”
- - “S310v THE NUMBERS OF THE ARGUMENT'S LIST; THE DOCUMENTS ARE READ; A LOCK WITHOUT A SWITCH (B2095; P-806, P-885, P-933) (2026-12-26)”
 @@ -181,7 +182,6 @@
+ - “S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)”
  - “S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)”
  - “S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)”
- - “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
--- “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
+-- “S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)”
  
  ## The latest campaign line
  
