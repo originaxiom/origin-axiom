@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M183
-state: the eight patches (the six of M183, the closed rooms, GENESIS 1.71 as B2100) are fitted onto 35dafd82b and held back until Review 101's entry is on main; the sentences on the argument's list are written after its new page
-on: the list on the fitted patches, on 35dafd82b; the wait for the review's entry; then the last fit and the push
+read: M184
+state: nine patches are fitted onto 45df94c1e (the seven of M183, GENESIS 1.71 as B2100, and one for R101-1 to R101-9 with a test for each) and their list is running; nothing is sent before it ends
+on: the list of the nine. R101-6, asked by M184: no open lead comes from a review from 80 on, so that none would be old by the wider pattern; it is not widened until main says so
 needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
-next push: the patches on the entry of Review 101
+next push: the nine, when their list has ended
 
 # cld-advisor — status
 
