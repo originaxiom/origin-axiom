@@ -1,0 +1,52 @@
+1. The turn takes 3 directions over. How free is it?
+   D, letters | goes with the three, against ALL others | leaves the law of what moves standing | and commutes with all turns of the letters' directions
+   2, 1 | 1 | 4 | 2, and they differ by the product of the letters' directions
+   4, 1 | 1 | 4 | 2, and they differ by the product of the letters' directions
+   2, 3 | 1 | 64 | 2, and they differ by the product of the letters' directions
+   4, 2 | 1 | 16 | 2, and they differ by the product of the letters' directions
+   4, 3 | 1 | 64 | 2, and they differ by the product of the letters' directions
+   4, 5 | 1 | 1024 | 2, and they differ by the product of the letters' directions
+one way under the full algebra (theorem 1): True
+by the law alone it is free on the letters, 4^N ways: True
+the two that all the letters' own turns allow are 'all over' and 'none over': True
+   an odd number of further directions, D = 3, N = 1: ways: True; [1, 1]
+   an odd number of further directions, D = 3, N = 2: ways: True; [1, 1]
+   an odd number of further directions, D = 5, N = 2: ways: True; [1, 1]
+for five letters that product squares to -1: it is i or -i on a product of letters, a move of Spin(10): True
+theorem 1's turn goes against the four further directions just as against the letters': True
+and with a wave's coupling to one letter's direction it does nothing (the element with the time's): True
+the history's own spin is its own opposite only up to a sign: True
+2. Its own opposite: +1 truly, -1 only up to a sign. Four further directions, one a time; letters 1 to 8
+   1 turned: letters' directions like all others [-1, 1, 1, -1, -1, 1, 1, -1] | letters' directions with the other sign [1, 1, -1, -1, 1, 1, -1, -1]
+   3 turned: letters' directions like all others [1, 1, -1, -1, 1, 1, -1, -1] | letters' directions with the other sign [-1, 1, 1, -1, -1, 1, 1, -1]
+   5 turned: letters' directions like all others [1, -1, -1, 1, 1, -1, -1, 1] | letters' directions with the other sign [-1, -1, 1, 1, -1, -1, 1, 1]
+   7 turned: letters' directions like all others [-1, -1, 1, 1, -1, -1, 1, 1] | letters' directions with the other sign [1, -1, -1, 1, 1, -1, -1, 1]
+   three turned, and the history's own spin beside: like all others [-1, -1, 1, 1, -1, -1, 1, 1] | with the other sign [1, -1, -1, 1, 1, -1, -1, 1]
+the page's list: truly for 1, 2, 5, 6 letters: True
+five letters, history's spin beside: never truly if the letters' directions go like all others: True
+   truly, if they go with the other sign: True
+five letters, the least thing: truly for three turned directions and five, not for one or seven: True
+with the other sign a turn of a letter's direction into another is not let through: True
+3. Done twice, for a thing that is its own opposite (the sign, by how many letters are turned in all)
+   three turned, 1 letters: {1: 1, 0: -1}
+   three turned, 2 letters: {2: -1, 1: 1, 0: -1}
+   three turned, 3 letters: {3: 1, 2: -1, 1: 1, 0: -1}
+   three turned, 4 letters: {4: -1, 3: 1, 2: -1, 1: 1, 0: -1}
+   three turned, 5 letters: {5: 1, 4: -1, 3: 1, 2: -1, 1: 1, 0: -1}
+   three turned, 6 letters: {6: -1, 5: 1, 4: -1, 3: 1, 2: -1, 1: 1, 0: -1}
+one, three or five directions turned, either sign of the opposite: nothing when done twice just if an odd number of letters is turned: True
+theorem 1's bare turn done twice is nothing only for an odd number of letters: True; {1: 1, 2: -1, 3: 1, 4: -1, 5: 1, 6: -1}
+letters as mere labels, the opposite by degree and by complement: the same rule, one to seven letters: True
+4. Forms on the history's three directions, D = 4, two letters
+   both hands in every degree: 8 ways that take every letter over, 8 that leave every letter
+then a turn that leaves the letters is there, and the sign of the degree is one: True
+   the hand goes by the degree: 4 ways that take every letter over (the history's own spin is free, 2 x 2), 0 that leave them
+then theorem 1 holds for the forms, and its turn is the sign of the degree with every letter over: True
+   waves that are the same everywhere on three ticks: the least thing 0; with the history's own spin 1; with a direction as well 3
+none, one and three: True
+5. The letters' own turns, five letters as ten directions
+   0 more letters taken over: 45 turns of the letters' directions are left; the cubes of what stands of one hand add up to nothing: True
+   2 more letters taken over: 21 turns of the letters' directions are left; the cubes of what stands of one hand add up to nothing: False
+   4 more letters taken over: 29 turns of the letters' directions are left; the cubes of what stands of one hand add up to nothing: False
+45 with nothing more; 21 with two; 29 with four; only the first without an anomaly: True
+ALL AS SAID
