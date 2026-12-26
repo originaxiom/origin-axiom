@@ -15,3 +15,8 @@ def test_beats():
 def test_they_lock():
     T = t.table(t.RULES['e^-d'], 9); assert min(T, key=T.get) == (F(1, 3),)*3; R = t.patches(T, .97, 120); assert max(R, key=R.get) == (F(1, 2), F(1, 4), F(1, 4)) and R[(F(1, 2), F(1, 4), F(1, 4))] > .3 > .15 > R.get((F(4, 7), F(2, 7), F(1, 7)), 0) > .02
     f = lambda p: T[tuple(sorted(p, reverse=True))]; P = [q for q in T]; pulls = (0.30, 0.02, -0.02); best = min(((f(q) - sum(a*float(b) for a, b in zip(pulls, r)), r) for q in P for r in __import__('itertools').permutations(q)))[1]; assert best == (F(1, 2), F(1, 4), F(1, 4))       # unequal pulls, equal amounts
+def test_the_plate():
+    import plate_patches as q
+    s = q.shares(q.patches()); assert [round(100*s[k]) for k in ('2:1:1', '3:2:1', '1:1:1', '4:2:1')] == [33, 15, 5, 5]                       # by straight cuts, the same as they_lock.py's grid of points
+    import re; old, new = (HERE.parent/'figures'/'where-sizes-lock.svg').read_text(encoding='utf-8').strip(), q.svg().strip(); N = r'\d+(?:\.\d+)?'      # the committed plate is the program's own, to a tenth of a dot
+    assert re.sub(N, '', old) == re.sub(N, '', new) and all(abs(float(a) - float(b)) < .11 for a, b in zip(re.findall(N, old), re.findall(N, new)))

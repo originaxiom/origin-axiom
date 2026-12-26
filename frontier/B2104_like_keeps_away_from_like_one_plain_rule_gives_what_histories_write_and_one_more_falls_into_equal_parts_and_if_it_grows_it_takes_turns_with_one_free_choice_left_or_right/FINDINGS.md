@@ -2,6 +2,8 @@
 
 **Verdict: PROVED** for theorems 1 and 2, which are known (Hubbard 1978; Pokrovsky and Uimin 1978; Aubry 1983) and have short proofs here; **computed** for the rest, which is known as well (Levitov 1991; Douady and Couder 1992; Montgomery 1988). *What is this record's is only where it is put.* Data-free. No history is picked.
 
+![Ten of thirty places taken, every third; and eleven, with three places at which two stand too near, each a third of the new one](figures/one-more-comes-apart.svg)
+
 *Why it was asked.* The author hears that the questions are the wrong ones and has said to go on with them put in other words (P-947). B2102 found two ways to say what histories write. *Is there a law from which they come?* That this record has no law of its own had been found four times (P-073).
 
 ## Seen first

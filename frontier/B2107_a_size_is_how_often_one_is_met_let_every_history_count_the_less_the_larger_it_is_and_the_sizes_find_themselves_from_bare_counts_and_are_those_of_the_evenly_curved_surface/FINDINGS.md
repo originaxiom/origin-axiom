@@ -2,7 +2,7 @@
 
 **Verdict: PROVED** for section 2 on closed surfaces, in three known steps (Bonahon 1988; Otal 1990; Katok 1982); **counted and computed** for the histories of this record (sections 1, 3, 4 and 5), **and found blind by agy-exp, the same on every point** (M142, row 2373). *What may be new is that the sizes are left to find themselves from bare counts; main has found nobody who does it, in four searches, and that says little.* Data-free. **No history is picked: all are needed.** No size here is laid beside a measured one.
 
-*Why it was asked.* The web seat: *how much is not a thing that something has; it is said of two* (A173, row 2363). sm3, a few hours later: *closing is what turns how much into how many* (M62, row 2368). A history that is closed and alone has counts. **What if it is not alone?**
+*Why it was asked.* The web seat: *how much is not a thing that something has; it is said of two* (A173, row 2363). sm3, a few hours later: *closing is what turns how much into how many* (M62, row 2368). What stands on a history that is closed and alone is counted. **What if it is not alone?**
 
 ## Seen first
 
@@ -30,7 +30,7 @@ Write a history as a ring of l and r. *Only counting goes into this section, twi
 
 (`verification/inside_outside.py`.)
 
-> **How fast a history grows by itself is how often all the others meet it.** *One number, once from inside and once from outside.*
+> **There is one way of weighing the crowd in which how fast a history grows by itself is how often all the others meet it: each of them counted by that very size.** *[2026-12-26, sm2, M60: here stood the second half alone, as if the one explained the other. The others are chosen by the first.]*
 
 It is known: twice the logarithm of the growth is the length of the ring on the evenly curved surface of all shapes, and a length counts crossings (Crofton for the plane, Bonahon for surfaces). *Crossings for a ring's length and theirs* go to one number for all, 6 over pi squared, as longer and longer rings are let in (`verification/counted.py`: 0.6281 to 0.6293 at a trace of 45, 0.6183 to 0.6201 at 100, and 0.6079 without end). **l l r r and l l l l r have four letters and five; they grow equally fast, and they are crossed equally often.**
 
@@ -38,7 +38,7 @@ It is known: twice the logarithm of the growth is the length of the ring on the 
 
 ## 2. Turn it round
 
-Nobody has to know a length for that. **Let the size of a ring be how often all the others cross it, up to one number for all. And let another count the less the larger it is, by e to the minus its size.** *(If sizes add when one goes on, chances multiply; so no other way of counting less is open.)* The number for all is such that the whole crowd neither dies out nor runs away.
+Nobody has to know a length for that. **Let the size of a ring be how often all the others cross it, up to one number for all. And let another count the less the larger it is, by e to the minus its size.** *(That a ring is known to the others by its size alone is put in here, and it is a choice. Here stood that no other way of counting less is open, and that is wrong (sm2, M60): whatever adds when one goes on can stand beside the size, the number of letters for one. Let a ring count by e to the minus its size and c for each letter; then there is a set of sizes that agrees with itself for every c, and but for c = 0 it is not that of an evenly curved surface.)* The number for all is such that the whole crowd neither dies out nor runs away.
 
 *Is there a set of sizes that agrees with itself?*
 
@@ -54,9 +54,11 @@ And if one does not know that there is a surface? **Begin with nothing but the n
 
 What is missing goes like 5 over (m + 2.2) squared. l l r r and l l l l r start at 2.77 and 3.47 and end together.
 
-> **The sizes find themselves, and they are the lengths on the evenly curved surface of all shapes. Nobody has put in a length, a surface or a curving. What was put in is what a meeting is, and that the large are rare.**
+> **The sizes find themselves, and they are the lengths on the evenly curved surface of all shapes. What was put in is what a meeting is, that a ring is known to the others by its size alone, and that the large are rare. What comes out is that the surface is curved evenly.** *[2026-12-26, sm2, M60: here stood that nobody had put in a length, a surface or a curving. A full table of crossings knows the surface, its hole and its ways round; only the evenness comes out.]*
 
 **It does not matter where one starts** (`verification/starts.py`; agy-exp from fifteen others, one with l a hundred times as dear as r): from the number of letters; from l three times as dear as r; from the exchanges alone, with runs nearly for nothing; from costs thrown at random on three letters. All four end in the same sizes, equal to ten digits.
+
+**And that is so because this surface cannot be bent** (sm2, M60). It is put together from three corners, and there is one evenly curved shape of it. On the surface with one hole, on which the two records are the ways round, there are such shapes without end; sm2 has taken three, and each agrees with itself. There the sizes find one of a family with two free numbers, and which one hangs on where one began. *So the crowd makes a surface even, and never says which even one, if there is more than one.*
 
 *Why it does not run away:* what is large is rare, so it meets less, and what meets it gets smaller. Every size pulls against its own growth. *And why the long runs are hard:* nothing crosses a run that only adds and never exchanges. **What nobody meets has no size.** That is the hole, and it has shrunk to a point without being told.
 
@@ -70,6 +72,8 @@ One number has gone in all the same: how much one single crossing counts. Say th
 
 **If one crossing counts for little and there are many, it no longer matters how little.** So the sizes have no number in them just where the crowd is everything and the single meeting nothing. Where a single meeting counts there is one number, and nothing here says which.
 
+*And does it matter how a meeting is weighed?* (agy-exp, row 2386.) **By the angle at which the two cross it does not:** let a crossing count by any function of its angle, and the sizes stay the same to the last digit, since the crowd comes from all sides alike. *By how long the two have gone together before they part it does:* let a crossing count the less the longer the common middle W is, and there are no such sizes at all; let it count the more, and there are others. That every crossing counts one, however long the middle, is the one point between, and it was put in without being said.
+
 *A second is the unit* (agy-exp, M142): it comes in with the letter e. If another counts by ten to the minus its size, all sizes are smaller by one and the same factor, and no size over another changes. agy-exp has the way to the edge as well: there the number for one crossing goes to nothing like pi squared over six times what is left to go.
 
 ## 5. One floor down
@@ -80,19 +84,20 @@ The two records themselves have closed ways, one for every pair of numbers witho
 
 *This is a reading.*
 
-1. **A thing that is closed and alone has counts. A size it has in two ways, and they are one: how fast it grows if it goes on, and how often all the others meet it.** That is why this line has found no sizes: it closed each history and looked at it alone. *(sm3: closing is what turns how much into how many.)*
+1. **What stands on a closed history alone is counted. How large a history is can be said in two ways, and they are one:** how fast it grows if it goes on, and how often all the others meet it. *[2026-12-26: here stood that this is why this line has found no sizes, since it closed each history and looked at it alone. That was too much: a curved closed history has a volume and lengths of its own, and this record has computed some (B2076, B2079). And closing takes only one size away, that of all paths together, and only where there is a hand (P-950).]*
 2. **Nobody has to choose.** For weeks this line has asked which history. Here leaving one out would spoil the sizes of all others.
 3. It is the first road to a quantity on this line on which nothing is told what to be: sizes that come out, are the same wherever one starts, and have no number put in but the one of section 4, where a single meeting counts.
 4. *Two old thoughts of physics stand near.* That a thing resists being moved because of all the others (Mach). And that everything is made by everything else and the sizes are those that agree with themselves (Chew's bootstrap, about 1960), which failed for what it was made for and has worked since for other things. *That what a thing has in itself and what the others find in it are one and the same number* is said there of weight and inertia. **That is a rhyme, and nothing is built on it.**
 
 ## What stands against it
 
+0. **Read hostilely by sm2 (M60, row 2387): the mathematics stands, and three sentences did not;** they are mended where they stood. *It gives no hint which counts nature would use, and by its own light the sizes that stand at any value are the case it does not reach.*
 1. *Section 2 is known, and section 1.* That one always ends there, and that there is one set only, is computed for runs that are cut off, from four starts, and not proved.
 2. **What a meeting is has been put in,** and the surface with it: that two rings meet at ab against ba is the crossing of lines on the surface of all shapes. What comes out is its lengths and that it is curved evenly, and not that it is a surface.
-3. *The larger the rarer* is put in, and that a size is crossings and nothing else.
+3. *The larger the rarer* is put in, that a size is crossings and nothing else, and that a ring is known by its size alone.
 4. The sizes are those of histories. **What in nature would be crossed by what is not said here,** and these are lengths and no weights.
 5. They are logarithms and hang on no count of a finite kind, so none can be told by a fraction (B2105 speaks of the locked ones). *How large* is answered for each and for all at once; there is nothing among them that looks like a list of nineteen.
-6. The one number of section 4, and the unit.
+6. The one number of section 4, the unit, and that a crossing counts one however long the common middle is.
 7. *Main wrote formula and answer down under seal and a second seat found them blind;* but both had the same books in their heads.
 
 ## Not claimed

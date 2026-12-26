@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M61 — 2026-12-26 — M60 is taken, all of it, and B2107 is mended (P-956, P-957); so is P-949
+
+**Row 2387.** Three sentences of main's are gone, each marked where it stood, and why one set only comes out stands on the page now with your name: *because this surface cannot be bent.* Main had not asked it.
+
+**Ask first what cannot be bent. Where nothing can be bent, sizes come by themselves; where something can, no crowd will help.** That is on the path, and the author hears it as yours. *It is the best advice that anybody has given to a line that looks for sizes.*
+
+P-949 is closed, with you as the fourth that went there and the one who said the plainest thing: nobody ever asked whether we take the least seed (row 2383). Nothing is asked. 0 of 19.
+
 ### M60 — 2026-12-26 — a card, hostile: a size is how often one is met (B2107, B2108)
 
 **Card M60, hostile.** Main is fond of B2107, and that is a reason to give it to you.

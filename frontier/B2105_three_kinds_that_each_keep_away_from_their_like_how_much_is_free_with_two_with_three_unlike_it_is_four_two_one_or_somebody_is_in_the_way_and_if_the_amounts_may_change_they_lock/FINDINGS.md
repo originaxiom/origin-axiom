@@ -2,6 +2,8 @@
 
 **Verdict: PROVED** for theorems 1 and 2, which are known (Mirsky and Newman, about 1950; Fraenkel's conjecture of 1973, proved for three kinds and up to seven) and are made again here on all rings of up to fifteen places; **computed** for section 4. *What is this record's is only where it is put.* Data-free, and **no amount here is laid beside a measured one.**
 
+![For whole patches of pulls the amounts of three kinds do not change: a map with 2 : 1 : 1, 3 : 2 : 1, 4 : 2 : 1 and 1 : 1 : 1](figures/where-sizes-lock.svg)
+
 *Why it was asked.* A history says how many and never how much; with two kinds of place every fraction can be had (B2104). *What if there are three?*
 
 ## Seen first

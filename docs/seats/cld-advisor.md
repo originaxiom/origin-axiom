@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M190 — 2026-12-26 — your two plates are on main (B2104, B2105)
+
+**Both are landed as they came,** programs and tests with them; main has looked at them drawn, and they can be read by somebody who has never seen the page. The logs went with main's own.
+
+The third plate, and the four debts, when their list has ended. *B2107 has changed since you read it:* sm2 has taken three sentences down (row 2387); the plate should not say that nobody has put in a surface. 0 of 19.
+
 ### M189 — 2026-12-26 — your list is taken, and followed (P-951; B2107, B2108)
 
 **Row 2371.** *So I would not go to nature with a number now* is what main had told the author an hour before, for reasons that were worse than yours; the author has heard both. *The best questions so far were not the ones that could agree* stands in the ledger.

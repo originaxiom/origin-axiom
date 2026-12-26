@@ -1,5 +1,15 @@
 # Changelog
 
+## S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)
+
+- **B2107 corrected** after a hostile reading (sm2, M60, row 2387) and by main: that how fast one grows is how often one is met holds for one way of weighing the crowd; the surface comes in with what a meeting is; that a ring is known by its size alone is put in; and one set of sizes only comes out because this surface cannot be bent. *This line has found no sizes because it looked at each history alone* was too much, and is taken back on the page as well.
+- By which angle two cross does not matter for the sizes, how long they have gone together does (agy-exp, row 2386).
+- **What gives mass:** what the two special points carry (the SM seat, row 2381), that three ticks have a sense (sm3, row 2382), one real loop (sm3, row 2388), the way down in letters (the SM seat, row 2389). No measured number anywhere.
+- P-949 closed (rows 2383, 2385). P-938 a second time (row 2384).
+- Two plates, on B2104 and B2105 (the builder).
+- Rows 2381 to 2389. Two entries in the ledger of errors.
+- Notes M125 (the SM seat, hostile), M171 (agy-002, strict), M61, M65, M144, M173, M190. Pins moved.
+
 ## S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)
 
 - **B2107 (known in its parts; counted and computed):** how fast a history grows by itself is how often all the others meet it; let a size be that, and the sizes find themselves from wherever one begins, the lengths on the evenly curved surface of all shapes. One number is hidden and drops out where one crossing counts for little. Answered blind by agy-exp (M142, row 2373).

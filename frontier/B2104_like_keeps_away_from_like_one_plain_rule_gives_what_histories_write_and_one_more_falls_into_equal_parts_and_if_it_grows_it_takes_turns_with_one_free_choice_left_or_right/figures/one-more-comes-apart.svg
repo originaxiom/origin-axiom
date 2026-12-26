@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Two rings of thirty places. On the left ten are taken, every third. On the right eleven are taken, and there are three places where two stand nearer than the others: the one more has come apart into three equal parts.">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#c7c7cc;--s1:#1f5fbf;--s2:#c2410c}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#48484d;--s1:#6ea8ff;--s2:#fb923c}}</style>
+<rect width="720" height="480" fill="var(--bg)"/>
+<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">One more is put in, and it is nowhere</text>
+<text x="360.0" y="54.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">Thirty places on a ring. Each taken place keeps away from every other</text>
+<circle cx="180" cy="240" r="128" fill="none" stroke="var(--line)" stroke-width="1.5"/>
+<circle cx="180.0" cy="112.0" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="206.6" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="232.1" cy="123.1" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="255.2" cy="136.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="275.1" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="290.9" cy="176.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="301.7" cy="200.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="307.3" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="307.3" cy="253.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="301.7" cy="279.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="290.9" cy="304.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="275.1" cy="325.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="255.2" cy="343.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="232.1" cy="356.9" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="206.6" cy="365.2" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="180.0" cy="368.0" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="153.4" cy="365.2" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="127.9" cy="356.9" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="104.8" cy="343.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="84.9" cy="325.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="69.1" cy="304.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="58.3" cy="279.6" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="52.7" cy="253.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="52.7" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="58.3" cy="200.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="69.1" cy="176.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="84.9" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="104.8" cy="136.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="127.9" cy="123.1" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="153.4" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="180.0" y="234.0" font-size="16" fill="var(--text)" text-anchor="middle" font-weight="600">ten taken</text>
+<text x="180.0" y="256.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">every third place</text>
+<circle cx="540" cy="240" r="128" fill="none" stroke="var(--line)" stroke-width="1.5"/>
+<path d="M677.9 284.8 A145 145 0 0 1 647.8 337.0" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linecap="round"/>
+<text x="682.0" y="327.0" font-size="17" fill="var(--s2)" text-anchor="middle" font-weight="600">&#8531;</text>
+<path d="M414.4 312.5 A145 145 0 0 1 395.8 255.2" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linecap="round"/>
+<text x="384.0" y="295.7" font-size="17" fill="var(--s2)" text-anchor="middle" font-weight="600">&#8531;</text>
+<path d="M481.0 107.5 A145 145 0 0 1 540.0 95.0" fill="none" stroke="var(--s2)" stroke-width="3" stroke-linecap="round"/>
+<text x="505.9" y="84.6" font-size="17" fill="var(--s2)" text-anchor="middle" font-weight="600">&#8531;</text>
+<circle cx="540.0" cy="112.0" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="566.6" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="592.1" cy="123.1" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="615.2" cy="136.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="635.1" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="650.9" cy="176.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="661.7" cy="200.4" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="667.3" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="667.3" cy="253.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="661.7" cy="279.6" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="650.9" cy="304.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="635.1" cy="325.6" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="615.2" cy="343.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="592.1" cy="356.9" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="566.6" cy="365.2" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="540.0" cy="368.0" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="513.4" cy="365.2" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="487.9" cy="356.9" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="464.8" cy="343.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="444.9" cy="325.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="429.1" cy="304.0" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="418.3" cy="279.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="412.7" cy="253.4" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="412.7" cy="226.6" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="418.3" cy="200.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="429.1" cy="176.0" r="8" fill="var(--s1)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="444.9" cy="154.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="464.8" cy="136.4" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<circle cx="487.9" cy="123.1" r="8" fill="var(--s2)" stroke="var(--bg)" stroke-width="2"/>
+<circle cx="513.4" cy="114.8" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="540.0" y="234.0" font-size="16" fill="var(--text)" text-anchor="middle" font-weight="600">eleven taken</text>
+<text x="540.0" y="256.0" font-size="13" fill="var(--muted)" text-anchor="middle" font-weight="400">three near pairs</text>
+<circle cx="98" cy="436" r="7" fill="var(--s1)"/>
+<text x="112.0" y="440.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">taken</text>
+<circle cx="176" cy="436" r="3.5" fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5"/>
+<text x="188.0" y="440.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">free</text>
+<circle cx="246" cy="436" r="7" fill="var(--s2)"/>
+<text x="260.0" y="440.0" font-size="12" fill="var(--muted)" text-anchor="start" font-weight="400">two that stand nearer: each such pair is a third of the new one</text>
+<text x="360.0" y="472.0" font-size="10" fill="var(--muted)" text-anchor="middle" font-weight="400">B2104, keep_away.py; known mathematics (Hubbard 1978); compared with no data; 0 of 19</text>
+</svg>

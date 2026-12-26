@@ -10,7 +10,8 @@
  ],
  "rests_on_seat": [],
  "cites_seat": [
-  "the web seat's sentence that how much is said of two, A173 (row 2363); agy-exp's blind answer, M142"
+  "the web seat's sentence that how much is said of two, A173 (row 2363); agy-exp's blind answer, M142",
+  "sm2's hostile reading, M60"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -19,9 +20,9 @@
   "frame": "all rings of the letters l and r together, two of which meet where the one reads ab and the other ba round the same middle",
   "object": "sizes of rings that are, up to one number for all, how often all rings meet each, another counting by e to the minus its size",
   "reach": "class",
-  "hypotheses": "what a meeting is, that a size is a number of meetings, and that the large are rare are put in; section 2 is Bonahon's, Otal's and Katok's, for closed surfaces curved the one way; that the sizes find themselves is computed with runs of one letter cut off at up to fourteen, from four starts, and not proved; in proportion only, that is where one meeting counts for nothing beside the crowd"
+  "hypotheses": "what a meeting is, and with it the surface, that a size is a number of meetings, that a ring is known to the others by its size alone, and that the large are rare are put in; section 2 is Bonahon's, Otal's and Katok's, for closed surfaces curved the one way; that the sizes find themselves is computed with runs of one letter cut off at up to fourteen, from four starts, and not proved; in proportion only, that is where one meeting counts for nothing beside the crowd"
  },
- "claim_one_line": "A SIZE IS HOW OFTEN ONE IS MET (known in its parts; counted and computed here; data-free; no history picked, all are needed): how fast a history makes its two records grow is how often all other histories cross it, one number from inside and from outside, counted to one part in a thousand on 291 rings, and it is not so if the others are taken by their number of letters; let every history's size be how often the others cross it, and let another count the less the larger it is: from the bare number of letters, and from three other starts, the sizes find themselves and are the lengths on the evenly curved surface of all shapes, with no number put in but how much one single crossing counts, and that drops out where it is little; one floor down the closed ways of the two records give themselves a shape on which the three simplest are equally long.",
+ "claim_one_line": "A SIZE IS HOW OFTEN ONE IS MET (known in its parts; counted and computed here; data-free; no history picked, all are needed): there is one way of weighing the crowd in which how fast a history makes its two records grow is how often all other histories cross it, each counted by that very size, counted to one part in a thousand on 291 rings, and it is not so if the others are taken by their number of letters; let every history's size be how often the others cross it, and let another count the less the larger it is: from the bare number of letters, and from three other starts, the sizes find themselves and are the lengths on the evenly curved surface of all shapes, because this surface cannot be bent; what a meeting is, and with it the surface, is put in, and that a ring is known to the others by its size alone, and what comes out is the evenness (read hostilely, sm2, M60); how much one single crossing counts drops out where it is little; one floor down the closed ways of the two records give themselves a shape on which the three simplest are equally long.",
  "weave_or_thread": "weave (all histories together, none picked and none to be left out)",
  "labels": [
   {

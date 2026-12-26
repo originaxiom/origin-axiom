@@ -23271,3 +23271,27 @@ It is not a size of anything in nature. We do not know what there would be cross
 *And one more sentence taken back:* we had said that closing turns how much into how many. That is so for a history with a hand, for it can be closed in no other way. The others may keep theirs.
 
 0 of 19.
+
+## 2026-12-26 — What cannot be bent (S311h)
+
+We gave the page that we were fond of to the one who breaks things.
+
+It took an hour. *The mathematics is right and pretty,* it wrote, and then it took down three sentences, the three that we had put into boxes.
+
+That nobody had put in a surface: whoever says where two rings cross has said the surface. That there was no other way for the large to be rare: there is one for every number. And that it does not matter where one starts. That is true. But why?
+
+*Because this surface cannot be bent.*
+
+It had taken another one, that can be, and tried three shapes of it. Each of them agreed with itself. There the crowd makes everything even and then falls silent, and two numbers stay free.
+
+So that is what it was. Not the crowd alone. The crowd, on something that has only one way to be.
+
+**Ask first what cannot be bent. There sizes come by themselves. Elsewhere no crowd will help.**
+
+We wrote it on the path. It is less than what stood there at noon, and one can do something with it.
+
+In the evening before, three things had been put in for three reasons: a turn for the hand, a sign for the forces, and an odd history for the three. Now sm3 has sent one wave round the history to see what it finds. The turn, it says, has a sense, one, two, three and not back. With the sign one hears it. And then nothing keeps the three families apart any more. Two mix at once, the third a little later, and what tells forward from backward comes last.
+
+Nobody has asked nature whether it is so with her.
+
+0 of 19.

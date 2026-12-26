@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1805** |
-| words of findings prose | **1,745,655** |
+| words of findings prose | **1,746,281** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1805** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2108`** (982 words, 0 locks)  
+**PROVED — `B2108`** (1056 words, 0 locks)  
 “FOUR KINDS OF SIZE (from books, none of it new; the sorting is a reading; no measured number is named): a size is locked, a fraction of counts that nothing moves; or it finds itself, put in by nobody and the same wherever one begins, as most of the proton's mass; or it slides with the scale at which one looks, as the strengths with which things act on one another, and how fast it slides is a count; or it stands where it is and would stand as well anywhere else, as the ratios of the quarks' masses and the angles by which the families mix; thirteen of the nineteen free numbers are of the last kind, and to explain one would be to show that it is of the first or of the second.”  
 `B2108_four_kinds_of_size_locked_sliding_standing_at_any_value_and_those_that_find_themselves_and_what_each_can_come_from/FINDINGS.md`
 

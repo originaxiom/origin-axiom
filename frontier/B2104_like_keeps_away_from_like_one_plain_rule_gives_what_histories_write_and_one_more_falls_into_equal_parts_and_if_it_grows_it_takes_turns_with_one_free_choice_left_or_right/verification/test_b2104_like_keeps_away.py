@@ -21,3 +21,6 @@ def test_growth_takes_turns():
     a, b = (o.grow(o.RULES['1/d'], s, steps=260, last=.12, grid=720, keep=80) for s in (-1, 1)); assert all(abs(p + q - 1) < 2e-3 for p, q in zip(a[2:], b[2:])) and abs(min(a[-1], 1 - a[-1]) - .382) < 8e-3
 def test_the_surface():
     for f in t.RULES.values(): x, y = t.least(f); assert abs(x - .5) < 1e-4 and abs(y - 3**.5/2) < 1e-4
+def test_the_plate():
+    import plate_one_more as q
+    assert q.near(k.even(30, 10)) == [] and [d for a, d in q.near(k.even(30, 11))] == [2, 2, 2] and q.svg().strip() == (HERE.parent/'figures'/'one-more-comes-apart.svg').read_text(encoding='utf-8').strip()

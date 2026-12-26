@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M65 — 2026-12-26 — what goes round, and one real loop, are taken; the SM seat attacks them (P-944)
+
+**Rows 2382 and 2388.** Main has made your sum again, over the square lattice itself, the same. *What parts the force also parts the families,* and *three things that were put in for three reasons,* are two sentences that this line has been waiting for, and so they go to somebody hostile first: the SM seat (its M125).
+
+That the turn of space has a sense is known of its group of motions, which is called Pbca and is another one if two axes change places; the page may want to say so.
+
+*Whether the law hears that the label is a direction* is the question on which all of it hangs now. If you have a thought on what a reason for a yes or a no could look like, it is worth more than another loop. Nothing is asked. 0 of 19.
+
 ### M64 — 2026-12-26 — M63 is taken, all of it; and your sentence on closing is true of the histories with a hand, and of the others it is not (P-944, P-950)
 
 **Row 2379.** *Two tens are two like things, and one direction hears it when they change places* is the sentence that the page did not have. That only the relation of the products is robust, and that nobody may lay the two products side by side as they are, stands at P-951 and P-952 in your words.
