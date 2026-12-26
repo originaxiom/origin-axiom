@@ -1,0 +1,9 @@
+{"ring": "lr", "t": 3, "f": 1, "odd": 0, "dim": 0, "weight": 4, "others": 2, "simple": 1, "separating": true, "real": 0, "families": [2], "families_up_to_signs": [2], "sign_weight": [1]}
+{"ring": "llr", "t": 4, "f": 2, "odd": 0, "dim": 0, "weight": 6, "others": 4, "simple": 1, "separating": true, "real": 0, "families": [4], "families_up_to_signs": [2], "sign_weight": [2]}
+{"ring": "lrr", "t": 4, "f": 2, "odd": 0, "dim": 0, "weight": 6, "others": 4, "simple": 1, "separating": true, "real": 0, "families": [4], "families_up_to_signs": [2], "sign_weight": [2]}
+{"ring": "lllr", "t": 5, "f": 1, "odd": 0, "dim": 0, "weight": 6, "others": 4, "simple": 1, "separating": true, "real": 0, "families": [4], "families_up_to_signs": [4], "sign_weight": [1]}
+{"ring": "llrr", "t": 6, "f": 4, "odd": 0, "dim": 0, "weight": 10, "others": 8, "simple": 1, "separating": true, "real": 0, "families": [8], "families_up_to_signs": [2], "sign_weight": [4]}
+{"ring": "lrlr", "t": 7, "f": 1, "odd": 0, "dim": 0, "weight": 8, "others": 6, "simple": 1, "separating": true, "real": 0, "families": [2, 2, 2], "families_up_to_signs": [2, 2, 2], "sign_weight": [1]}
+{"ring": "lrrr", "t": 5, "f": 1, "odd": 0, "dim": 0, "weight": 6, "others": 4, "simple": 1, "separating": true, "real": 0, "families": [4], "families_up_to_signs": [4], "sign_weight": [1]}
+{"ring": "lp", "t": 1, "f": 1, "odd": 1, "dim": 0, "weight": 1, "others": 0, "simple": 1, "real": 0}
+{"ring": "llp", "t": 2, "f": 2, "odd": 1, "dim": 0, "weight": 1, "others": 0, "simple": 1, "real": 0}

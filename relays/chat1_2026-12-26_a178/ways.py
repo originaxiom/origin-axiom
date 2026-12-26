@@ -72,7 +72,7 @@ proc subst3(ideal G, ideal A) { map m = basering, G[1],G[2],G[3]; return(ideal(m
 ideal I = x2+y2+z2-xyz, F[1]-G[1], F[2]-G[2], F[3]-G[3];
 ideal J = std(I);
 "dim", dim(J); "weight", vdim(J);
-ideal K = std(sat(J, maxideal(1))[1]);
+ideal K = std(sat(J, maxideal(1)));
 if (reduce(1,K)==0) { "others", 0; "simple", 1; }
 else {
 "others", vdim(K);

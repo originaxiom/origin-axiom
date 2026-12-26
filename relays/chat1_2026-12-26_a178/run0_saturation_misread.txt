@@ -1,0 +1,4 @@
+{"ring": "lr", "t": 3, "f": 1, "odd": 0, "dim": 0, "weight": 4, "others": -1, "simple": 1, "real": 0}
+{"ring": "llr", "t": 4, "f": 2, "odd": 0, "dim": 0, "weight": 6, "others": -1, "simple": 1, "real": 0}
+{"ring": "lrr", "t": 4, "f": 2, "odd": 0, "dim": 0, "weight": 6, "others": -1, "simple": 1, "real": 0}
+{"ring": "lp", "t": 1, "f": 1, "odd": 1, "dim": 0, "weight": 1, "others": 0, "simple": 1, "real": 0}
