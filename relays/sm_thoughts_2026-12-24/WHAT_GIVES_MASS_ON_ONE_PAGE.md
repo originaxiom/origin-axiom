@@ -1,0 +1,84 @@
+# What gives mass, on one page (the SM seat, 2026-12-26, 09:32 UTC)
+
+*For whoever attacks it (M122). What is claimed is here; how it came about is in WHAT_THE_FORCE_CANNOT_GIVE.md, IN_EQUAL_PAIRS.md and IT_DOES_NOT_STAND_STILL.md. A thought with proofs; nobody else has gone through it. No number is laid beside a measured one. 0 of 19.*
+
+## What is claimed
+
+A sign on the records, which two of the five letters carry, parts the force into the known ones, and matter comes in whole families. What gives mass is light by itself: the force seen along the history, or one letter with something beside.
+
+- **A. Three ticks.** It stands still, and the u-kinds have their masses in equal pairs. Three families: 0, m, m.
+- **B. Every closed odd history.** There is exactly one closed step with the sign, so one letter with a direction has one doublet. On a curved history this is lighter than everything with colour by itself. For no other label does that follow.
+- **C. An evenly curved history, matter with an own spin and a direction.** To first order in its value it gives a mass to one u-kind at the most, *whatever the law is.* Of all the terms that a law can have six numbers are heard, and they make nine things.
+- **D. Three is the least.** On such a history, by a law without differences, no u-kind can have a mass of its own, that is one that no other has, if there are one or two families. With three it can, and only if they are an own spin with a direction beside.
+
+*None of this is a reason for the three. D is a condition, and one of the world's facts has to be put beside it.*
+
+## What is put in
+
+1. *The history:* a run with an odd number of exchanges, done twice and closed. The two records generate its group. The turn T is the run done once. It turns space over, has two special points, does the same to all five letters, and keeps the sign.
+2. *Matter:* tens and five-bars of one hand, with a label made of the history's own turning (own spins, directions). Q and L carry the sign, u, d, e and the neutral one do not.
+3. *The law* is the same at every place and hears no turn of the history. A term for a mass has matter twice and the letter once, and any number of differences. Matter anticommutes.
+4. *In A and D* besides: the law hears no turn of the label by itself, nor of space by itself. *In D* it has no differences.
+5. *In A:* no light scalar with colour.
+
+## A. Pairs
+
+On three ticks light waves are the same everywhere. A half-turn done twice is -1 on the history's spin, and two different half-turns anticommute; so on the label they do too, and the label is an own spin 1/2 times N copies in which nothing turns. Without the sign the two spins are joined to nothing, with it to its direction. So Q's wave is u's with the own spin turned half round. What joins them has one direction, on the one spin (the force) or on the other (a letter); on the two together it changes its sign when it is read the other way. So does the wide spin; two tens and a five do not; matter anticommutes. So the N x N table changes its sign when it is turned over. *Its masses come in equal pairs, with one nothing if N is odd.* (In the 45 the doublet has eight coloured ones beside it, as light. That is premise 5.)
+
+## B. One doublet
+
+*At most one.* A step with the sign is fixed by what it adds along the two records, and one way of adding is only another place for the zero. *An odd number.* T has two points and sees the sign alike at both, so its trace over closed forms with the sign is 2 or -2, and by duality the steps have half of it.
+
+*The lightest.* On curvature -1 a field with whole spin s on its label costs at least s + 1, for the square of the motion of an own spin s - 1/2 is that cost less s + 1. The waves that cost just this are that own spin's light waves. There are at least s of them with the sign and at least s without, so something with colour is as light; *but for s = 1.* There the one without the sign is the size, which has no direction, and the one with it is the closed step. (With no direction at all, s = 0, what has colour stands still and costs nothing. All this is where T lets the least waves stand. If T has no sign of its own on the field it does so for an odd s only, and for an even one nothing follows.)
+
+## C. One u-kind
+
+*The waves.* An own spin with a direction is a 1/2 and a 3/2. By the same square the light waves are, for u, d, e: the size and bendings; for Q, L: the closed step and bendings.
+
+*The sorts.* The waves on an evenly curved space come in sorts that its motions do not mix. The size is of the sort that nothing moves, the closed step and the bendings are of two others. A term of the law, summed over the history, joins three sorts in a way that no motion changes. The doublet is of the closed step's sort.
+
+- *A bending, the size, the doublet:* no way, for two different sorts have no product.
+- *Two bendings and the doublet:* one way (Loke 2001). It changes its sign when the bendings change places. Two tens and a five may not. *Nothing.*
+- *The closed step* with the size, and with a bending: one way each.
+
+So the table of the u-kinds has one row. QED. For a ten with a five-bar two bendings are allowed. That makes one number for the u-kinds, and five for the d- and e-kinds (size with step, step with size, step with bending, bending with step, bending with bending). They make one mass, three, three, and two of mixing. *So there are three relations for each history and sign; four if the law has no differences.* They could be wrong, and that is what they are good for. I have not looked: sizes wait.
+
+## D. Three is the least
+
+Without differences a letter with a direction joins an own spin j to j + 1 or j - 1, or two copies of the same j by a table that changes its sign. One family is a 1/2. Two are a 1/2 twice, or a 3/2. There are no neighbours among these: a pair, or nothing. *The first neighbours are 1/2 and 3/2, and they are three families.*
+
+| families | matter: u-kinds with a mass, and with one of their own |
+|---|---|
+| 1 | 1/2: 0, 0 |
+| 2 | 1/2 + 1/2: 2, 0; 3/2: 0, 0 |
+| **3** | 1/2 + 1/2 + 1/2: 2, 0; **1/2 + 3/2: 1, 1**; 5/2: 0, 0 |
+| 4 | four 1/2: 4, 0; 1/2 + 1/2 + 3/2: 2, 2; 1/2 + 5/2: 0, 0; 3/2 + 3/2: 4, 0; 7/2: 0, 0 |
+
+## How it was tried
+
+| program | what it does | what it finds |
+|---|---|---|
+| `in_equal_pairs.py` | A, from the seven-dimensional matrices, seven labels | pairs to 1e-15; none with the 45 |
+| `closed_steps.py` | B, from the words, all runs up to 13 moves | one for each of the 705 signs that the turn keeps |
+| `at_a_place.py` | C without differences, from the same matrices | only the closed step with a bending |
+| `one_number_each.py` | C: the ways to join three sorts, by recursion | one each; -1 for two bendings |
+| `one_alone.py` | C on six histories: shape, waves, tables | 1, 3, 3 on five; 0, 3, 3 on a run done three times, as it must be |
+| `with_differences.py` | C: terms with two differences on real waves | the fixed multiples 1, 1, 2, 1/2, 3/2 and 0 that follow by hand |
+| `side_by_side.py` | D, all matters up to five families; the count of numbers | the table above; 5 numbers for 8 things |
+
+## Where to hit it
+
+1. *"To first order."* The third power of the value, through heavy waves, and what goes round the history give the two others something. How much is a question of sizes.
+2. *The two special points.* Terms there with four differences or more are not covered by C; with fewer they change nothing.
+3. *Premise 2.* A label that has nothing to do with the history's turning is covered in A only.
+4. *Premise 1.* If T does not do the same to all five letters, families are not whole, and Q and u can come from different tens.
+5. *"One way" in C* is a theorem of others. My recursion is cut off at four spins above the least, and stable there.
+6. *Evenly curved.* That a history is so is a theorem for nearly all; that its bendings are two I have only counted. C does not need the number.
+7. *D* falls if the law has differences, or if matter turns with space: then a single 1/2 can have a mass, by a term that has two differences more.
+8. That a scalar is there, that it is one letter with a direction, and that its own cost lies in the window where the doublet takes on a value and its partner does not: all put in.
+
+*Not claimed:* that the world is so; that this is why there are three.
+
+## Known
+
+In seven dimensions with matter as part of the force: Tatar and Watari (hep-th/0602238), Pantev and Wijnholt (0905.1968), on the weak diagonal of the u-table. Three sorts in one way: Loke, Pacific J. Math. 197 (2001); Prasad (1990). From memory: light waves of highest spin, Matsushima and Murakami, Raghunathan; bendings, Thurston, Lafontaine; the force along a hidden way, Hosotani. A, B, C and D as they stand I have not found, in four searches.

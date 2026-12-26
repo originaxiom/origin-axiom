@@ -52,12 +52,12 @@ The d- and e-kinds join a ten with a five-bar, and there all four ways are open.
 
 - **A direction is not three copies.** On three ticks no count could tell them apart (*a trade, and not an explanation,* the second reader). Here one can: with an own spin 5/2 no u-kind has a mass to first order, with a direction one, with three copies two.
 - **The three are one and two.** The size and its two bendings are not alike, and what gives mass finds the one.
-- The two other u-kinds must get theirs by a longer way: through heavy waves, with the third power of the value, or through terms with differences. I have not computed it.
+- The two other u-kinds must get theirs by a longer way: through heavy waves, with the third power of the value. I have not computed it. *(Corrected 09:32 UTC: here stood also "or through terms with differences". That is wrong: to first order no term does it, however many differences it has. WHAT_GIVES_MASS_ON_ONE_PAGE.md, C.)*
 - *Whether the world does likewise is a question of sizes.* It waits for the author's word, and I have not looked.
 
 ## 6. What I had wrong, and what stands against it
 
-*Wrong before the run.* I expected a closed step for nearly every sign, and there are signs without one: 434 of 1,203. They are signs that the turn does not keep, so no letter can carry them. I expected one u-kind always, and forgot the runs done three times. And I had not said that it is to first order.
+*Wrong before the run.* I expected a closed step for nearly every sign, and there are signs without one: 434 of 1,203. They are signs that the turn does not keep, so no letter can carry them. I expected one u-kind always, and forgot the runs done three times. And I had not said that it is to first order. *(Added 09:32 UTC: also wrong was that on three ticks nothing could tell an own spin 5/2 from the two others. By a law that hears no turn of the label it gives no u-kind a mass there either.)*
 
 *Wrong on the way.* My first program for the waves asked only that they match on the faces of the cell, and not that their slopes do. It let false waves in; found by the history that has a symmetry, and mended.
 

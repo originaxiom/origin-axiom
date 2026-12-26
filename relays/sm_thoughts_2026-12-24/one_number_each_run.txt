@@ -1,0 +1,8 @@
+ways to join two waves of matter and the closed step that is the doublet, that no motion of curved space changes:
+  closed step    with bending       : 1
+  bending        with bending       : 1; when the two change places it is multiplied by -1
+  wave of spin 3 with wave of spin 3: 1; when the two change places it is multiplied by -1
+  closed step    with closed step   : 1; when the two change places it is multiplied by -1
+  closed step    with wave of spin 3: 1
+  bending        with wave of spin 3: 1
+  size with closed step: 1 (their mean product); size with bending: 0 (two sorts that are not the same have no product)

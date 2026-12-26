@@ -1,0 +1,10 @@
+LFLFFFF, sign (0, 1): is the difference of the step the same read both ways, off by 8e-11; is a bending's difference without a trace, off by 2e-04; the step's square of differences over its square: 2.005 (2 by theorem), a bending's: 2.995 (3)
+a bending with the sign, a bending without, and the closed step: the term without differences, four numbers: [-15.193  -3.301 -21.752  10.42 ]
+  differences on the first bending and the step                              +1.002 times it (by hand +1), what is left over 0.019 of it
+  differences on the second bending and the step                             +1.001 times it (by hand +1), what is left over 0.005 of it
+  differences on both bendings                                               +1.980 times it (by hand +2), what is left over 0.042 of it
+  what is alike when the two bendings change places                          -0.001 times it (by hand +0), what is left over 0.024 of it
+the closed step twice and a bending: the term without differences, two numbers: [ -0.673 -15.05 ]
+  differences on both steps                                                  +0.488 times it (by hand +0.5), what is left over 0.004 of it
+  differences on the bending and one step                                    +1.508 times it (by hand +1.5), what is left over 0.005 of it
+a bending with the sign, the size, and the closed step with one difference: [ 0.215 -0.064] (0 by theorem; the size of what is averaged is 10.72)
