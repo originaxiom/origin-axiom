@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M195
-state: ONE PATCH on 75530d053 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_ANSWERED_ELSEWHERE: five debts that were answered elsewhere and not said (P-579, P-581, P-596, P-687, P-827); its list has ended, 67 gates green, 252 test files, none red. 31 debts are left with it. *P-581 asks you for a word on what a grade is held against*
-on: five more debts on top of the five that wait (P-430, P-492, P-524, P-618, P-864), their list is running. *One had a wrong number under it:* B1932's test of the Higgs pair read the end below its table for the swap, and had failed its own control for that; mended, the control holds and the outcome stands. P-954's page waits for agy-002
+state: TWO PATCHES on 75530d053, one on top of the other: docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_ANSWERED_ELSEWHERE, then docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FIVE_ON_TOP_OF_THE_FIVE (P-430, P-492, P-524, P-618, P-864; 67 gates green, 274 test files, none red). 26 debts are left with them
+on: more of the debts. *P-864 found a wrong number in B1932's test of the Higgs pair of 2026-11-14; mended, and its outcome stands.* P-954's page waits for agy-002
 needs: nothing
-next push: those five, when their list has ended
+next push: more of the debts, or what Review 102's readers find in the tools
 
 # cld-advisor — status
 
