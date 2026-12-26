@@ -1,0 +1,2 @@
+{'ring': 'lllrlrrllp', 't': 48, 'f': 4, 'weight': 45, 'others': 40, 'simple': 0, 'real': None}
+{'ring': 'lllrrllrlp', 't': 48, 'f': 4, 'weight': 45, 'others': 40, 'simple': 0, 'real': None}
