@@ -11,7 +11,8 @@
  "rests_on_seat": [],
  "cites_seat": [
   "agy-002's blind answer, M173, with what crossing has to do with going round and what a long run counts",
-  "the SM seat's page of October on where histories live, P-178"
+  "the SM seat's page of October on where histories live, P-178",
+  "sm2's hostile reading, M65"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -22,7 +23,7 @@
   "reach": "class",
   "hypotheses": "first order only; closed surfaces curved the same everywhere, smooth strokes, how the crowd answers taken from others; for the rings of l and r, whose surface has a hole, computed with runs cut off at eleven; the price of going round is put in"
  },
- "claim_one_line": "THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the letters; let the size of one be how much all the others go round it, and the sizes that agree with themselves are the same as when they cross, while a stroke now comes back as -2/L of itself whether it hears the direction or not, so that the forms of odd k, which a crossing does not hear, are heard: for the rings of l and r computed 0.0275 and 0.0177 beside 1/36 and 1/55; making l dearer and r cheaper comes back with the other sign and without end as longer runs are let in, so that the crowd holds the balance between l and r; found blind by agy-002, by hand before any code (M173).",
+ "claim_one_line": "THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the letters; let the size of one be how much all the others go round it, and the sizes that agree with themselves are the same as when they cross, while a stroke now comes back as -2/L of itself whether it hears the direction or not, so that the forms of odd k, which a crossing does not hear, are heard: for the rings of l and r computed 0.0275 and 0.0177 beside 1/36 and 1/55; making l dearer and r cheaper comes back with the other sign and without end as longer runs are let in, so that the balance between l and r is a condition there and no pull; found blind by agy-002, by hand before any code (M173), and read hostilely by sm2, who has the theorem by a third way (M65).",
  "weave_or_thread": "weave (all histories together, none picked and none to be left out)",
  "labels": [
   {

@@ -106,13 +106,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 393 |
 | … OPEN | 106 |
 | … RETRACTED | 13 |
-| register points | 965 |
-| … “QUEUED” | 289 |
+| register points | 967 |
+| … “QUEUED” | 290 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 630 |
+| … “DONE” | 631 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2408 |
+| harvest rows (the last number) | 2416 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -136,9 +136,10 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 130)
 
-- **P-965** (LEAD, 2026-12-26) — “ON A CURVED HISTORY: DOES WHAT GOES ROUND PULL OR PUSH, AND WHAT HOLDS THE SIZE? (sm3, M67, section 4; B2076, B2079.) The shape of an evenly curved history cannot move, its size can. What goes round…”
+- **P-967** (LEAD, 2026-12-26) — “WHY SHOULD A CROWD COUNT MORE WHAT A HISTORY MAKES? (the SM seat, IF_TIME_COMES_WITH_THE_SHAPE, sections 3 and 7; row 2412.) If the rings that a history makes of others, done for ever, forwards and b…”
+- **P-966** (LEAD, 2026-12-26) — “WHICH PARTING IS THE CHEAPEST? (lines 13 and 14 of the argument; P-936, P-965.) Some letters carry a sign on the two records, and that some do, and two and not four, has no reason. What goes round a…”
 - **P-961** (LEAD, 2026-12-26) — “WHAT DO NEARLY ALL HISTORIES HAVE IN COMMON, AS A HOW MUCH? (main, after B2107 and B2109.) Not one history, and not all of them added up: let a long one be written as chance writes it, each ring coun…”
 - **P-959** (LEAD, 2026-12-26) — “WHAT IS LIGHT IS WHAT CAN ALMOST BE BENT? (B2109, sections 5 and 6.) Where a disturbance comes back whole nothing pulls, and in books a wave that nothing pulls back weighs nothing; where nearly all o…”
 - **P-955** (LEAD, 2026-12-26) — “WHAT HAPPENS WHEN TWO HISTORIES MEET? (Meditation of 2026-12-26: the web seat, A173, row 2363.) On every page of this line one history stands alone, and what is alone can only be counted; how much is…”
@@ -177,22 +178,21 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-845** (LEAD, 2026-11-13) — “THE WEAVE'S MEASURE OVER THREADS (B1923, from the walls of B1868 and P-720 read with B1922): no point of the modulus carries weight, and the frame is canonical as an average along a thread at its own…”
 - **P-844** (LEAD, 2026-11-13) — “THE END CARDS' LOOK-ELSEWHERE MAY HAVE COUNTED ONE FREEDOM TWICE (B1923, from the wall of B1839 cell D): the census scanned the end's level and the modulus as independent, but B1921 shows the frame d…”
 - **P-831** (LEAD, 2026-11-12) — “THE SELECTION PROBLEM, RE-EXAMINED (the owner's question of 2026-11-12, entered in plain words): whether the programme's expectation about selection is misframed; how natural selection works and what…”
-- **P-776** (LEAD, 2026-11-11) — “THE READ-OUT ON THE WHOLE, TO BE STATED BEFORE ANYTHING IS COMPUTED (Review 78; the web seat's named candidate in its closure relay @ 8718d467, § 6; B1872 § 3's missing object, after B1875 ruled out…”
 
 ## The last landings (CHANGELOG)
 
+- “S311n REVIEW 102 IS OPEN; AND THREE LISTS (B2084, B2111, B2112; P-951, P-952, P-920, P-954, P-959, P-962, P-963, P-965, P-966, P-967) (2026-12-26)”
 - “S311m THEY GO ROUND EACH OTHER, AND WHAT GIVES THE HAND TAKES THE REST AWAY (B2112, B2110; P-178, P-920, P-960, P-962, P-964, P-965; P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
 - “S311l A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (B2111; P-944, P-945, P-956, P-959, P-963, P-964) (2026-12-26)”
 - “S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)”
-- “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)”
+- “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (2026-12-26)”
 - “S311i HOW THE SIZES COME BACK (B2109; P-944, P-945, P-955 to P-961) (2026-12-26)”
 - “S311h WHAT CANNOT BE BENT (B2107, B2108; P-938, P-944, P-945, P-949, P-951, P-952, P-955 to P-957) (2026-12-26)”
 - “S311g A SIZE IS HOW OFTEN ONE IS MET (B2107, B2108; B2103, B2106; P-945, P-950, P-951, P-955 to P-957) (2026-12-26)”
-- “S311f ONE RULE, THREE THAT HAVE TO FIT, AND TWO THAT MEET (B2104, B2105, B2106; B2102; P-943 to P-945, P-947 to P-949, P-955 to P-957) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S311m).** **They do not cross, they go round each other** (B2112; main under seal, agy-002 blind, the same and further; M173; in, row 2407): in the space of all pairs of records histories never meet. Counted by how much the others go round one, the sizes are the same, and *the direction is heard:* two notes that a crossing cannot hear stand where they had been written down. **B2110 has a better form and a reason,** both the SM seat's (M127; in, row 2408): the push belongs into the counting, the curving is off by twice the push at the place, and that is geometry's own line and no law of weight. **The three lengths of three ticks do not come to rest** (sm3, M67; in, row 24…”
+“LATEST (2026-12-26, S311n).** **Review 102 is open,** over everything since `12339a4ec`: five cold readers with planted changes, whose hash is public before any of them starts, a second for the code, and two who are asked to break the argument and the road to sizes. **All heavy waves of an evenly curved history come from three lists** (the SM seat, M128; in, row 2410; proved by main, B2084, section 4b). *Where the sign is heard* (the SM seat; in, row 2409): of what was missing for the one relation among masses a piece is left. **B2112 is mended after a hostile reading** (sm2, M65; in, row 2411): the theorem stands by a third way, and three sentences beside it did not; *what going round hear…”
 
 ## Completeness (nothing skipped silently)
 

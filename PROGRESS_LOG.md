@@ -23393,3 +23393,23 @@ It is one reason, from one seat, on one evening. Another has it to take apart.
 *And meanwhile two histories met, and did not meet.* In the plane they must cross. But each knows at every place where it is going, and where that is counted there is room. They pass, and go round each other like threads. We had written down under seal what one would hear then that one cannot hear when they cross: two notes, one in thirty-six and one in fifty-five. This morning the first of them had been our mistake. Now both stood there. Somebody else had found them without being told.
 
 0 of 19.
+
+## 2026-12-26 — Eight who have not been here (S311n)
+
+It has been a long day, and we have become fond of a sentence. *A size is how often one is met.* We have turned it over seven times since noon, and each time it gave something back.
+
+That is the moment to fetch somebody who does not know us.
+
+Eight will read what this day has written. Six of them get pages into which we have put mistakes, a few on each heap, and we have locked the list away and written its seal on the door before the first of them sits down. If they find ours, we may believe them about the rest. Two get no mistakes from us. They get the argument, and the road to the sizes, and are asked for one thing: break it.
+
+This morning one of them did.
+
+*And while the door was being locked a page came in that nobody had asked for.* It is about time.
+
+A crowd of histories makes a surface even and does not say which even one. All even ones are alike to it. But suppose it counts a little more what one history makes of the others, when that history is done again and again; and beside it what is left when it is undone again and again. Then there is a place where the surface comes to rest, one for each proportion of the two. These places lie on a line. And whoever does the history once more moves along that line by a step, and the step is as long as the history is large.
+
+How fast it grows, how often it is met, how long it lasts. *Three times the same number.*
+
+One would like to believe that. So it has gone to the one who believes nothing.
+
+0 of 19.

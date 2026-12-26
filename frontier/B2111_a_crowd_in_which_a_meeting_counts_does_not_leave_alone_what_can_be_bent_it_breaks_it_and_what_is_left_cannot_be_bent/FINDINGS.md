@@ -1,6 +1,6 @@
 # B2111 — A crowd in which a meeting counts breaks what can be bent
 
-**Verdict: PROVED** for what the rule is (section 1) and how stiff the crowd is where a meeting counts for nothing (section 2, from B2109); **computed** for the rest: that a bending comes back as more than there was, that it runs to the end, and that what is left there cannot be bent (sections 3 to 5). **Found blind by sm2,** which had said the opposite the day before noon, by hand before any run and then by programs of its own, the same on every point and further in one (M63, row 2403). *That it is so for every K is not shown.* Data-free. No history is picked.
+**Verdict: PROVED** for what the rule is (section 1) and how stiff the crowd is where a meeting counts for nothing (section 2, from B2109); **computed** for the rest: that a bending comes back as more than there was, that it runs to the end, and that what is left there cannot be bent (sections 3 to 5). **Found blind by sm2,** which had said the opposite the day before noon, by hand before any run and then by programs of its own, the same on every point and further in one (M63, row 2403). **Read hostilely by agy-exp** (M147, row 2416): it holds, by a third cut; a reason was missing in section 3, and is there now. *Near nought it follows from section 3; from K = 0.1 to 30 it is computed.* Data-free. No history is picked.
 
 *Why it was asked.* B2107 lets a size be how often one is met. Where a single meeting counts for nothing beside the crowd, the crowd makes a surface even, and has nothing to say on its shape: *ask first what cannot be bent* (sm2, M60; the web seat, A177). **And if a meeting does count?**
 
@@ -39,6 +39,12 @@ For K near nought E at rest is, but for what is the same for all shapes, minus C
 
 **The shape with its three simplest ways alike is the one that a crowd likes least,** and it is best off at the end, where one of the three has shrunk to a point: there C is more by 1.02. *(sm2 has it by another sum, with seven shapes and two ways of cutting: the shape with three alike is the top of E, the square is a saddle.)* It is a difference of order one, and grows with nothing.
 
+**Why the rest of E may be left out** *(here the page had said it without a reason; agy-exp).* At rest E is minus the sum of n, less half of the sum of n s; and that second part is just what all meetings cost. **It is the same for every shape.** *Proof,* to the first order in K. Let the crowd stand at the lengths of a shape, each made greater by the same small part, 1 + x. Then the sum of n is - g log x + c, and that of n times the length g/x + p, where g is the same for all shapes, and c and p are the shape's own. The crowd meets a ring a/x times as often as that is long, to begin with, and a is the same for all shapes (B2107). So it meets itself a g/(x x) + 2 a p/x times: *for the even crowd meets whatever there is beside it as often as that is long.* Now x finds itself: E has no slope in it at 1/x = 1/(a K) + 1 - p/g. There the sum of n times the length is g/(a K) + g, and p is gone; and what all meetings cost has no p in it either. What is left that hangs on the shape is - c. QED
+
+*So each shape stands at its own distance from the edge, and that evens the second part out.* Whoever holds all shapes at one and the same cut sees the two parts cancel, 98.5 and 99.8 in a hundred for two small bends, and at the end with the other sign (agy-exp). Then nothing can be read off.
+
+**And so a bending breaks as soon as a meeting counts at all.** By section 1 E falls along a bending just if more than the whole of it comes back; and C rises from the shape with three alike to every side, as far as anybody has looked.
+
 ## 4. If it counts more
 
 The surface with a hole and three points where it is folded, three times over the surface of all shapes; two numbers of its shape are free. The set of sizes that is alike on its three edges is there for every K that was tried. Strike it along a bending (`verification/bent.py`):
@@ -50,6 +56,8 @@ The surface with a hole and three points where it is folded, three times over th
 
 *Twice each, for there are two bendings.* sm2, on the other surface, with lists of 1,364 rings and another way of counting K: 1.03 at 3 and 1.29 at 10.
 
+*A third cut (agy-exp, M147):* no run left out, and the tail of the common middles added up whole. At K = 0 a bending comes back whole there, to within two in a hundred, as it must; and it rises with K for runs of two, three, four and five letters. Between 0.12 and 0.15 it stands at 1.064, 1.011 and 1.003, for runs of three, four and five. Main's own cut pulls it upwards; a list of rings pulls it down, and the less the longer the list is.
+
 **More than there was.** It is the fifth kind of B2109. Begun a thousandth off, the crowd runs away:
 
 | step (K = 10, runs of up to 4) | 20 | 40 | 60 |
@@ -58,26 +66,30 @@ The surface with a hole and three points where it is folded, three times over th
 
 *Why:* a ring that is a little smaller is there more often. So those that cross it are met more often, get larger, and are there less often. So the small one is met less, and gets smaller still.
 
+**What would hold a bend** *(agy-exp).* A ring that costs something when it is alone. If each ring has a cost of its own beside what its meetings cost, less than the whole of a bending comes back from about 0.8 on at K = 3, and from about 2 on at K = 10. *So a free number stays where it is, in such a world, if being there has a price.*
+
 ## 5. What is left
 
 *This is sm2's, and main had not looked.* One ring has gone to nothing, and all that cross it have become so large that they are gone. Those that do not cross it keep good sizes, near the lengths of the ball with three holes; and there no stroke comes back by more than 0.36. **That surface cannot be bent.** The crowd goes on until nothing is left that it could bend.
 
 > **A crowd in which a meeting counts does not hold what can be bent, and does not leave it alone. It breaks it, and what is left cannot be bent.**
 
-*And it does so without a reason for which:* the three simplest rings are alike, and the first small push picks one.
+*And it does so without a reason for which:* the three simplest rings are alike, and the first small push picks one. **On the records' own surface that is no pick** *(the web seat, A179, row 2413):* every simple ring comes from every other by the two adds and the exchange, so that whichever goes, what is left is the same up to the names.
+
+**What it costs** *(the same).* Call the ring that has gone a. Then b is gone with it, and every ring in which b is left over. *The crowd gets rid of the free numbers by getting rid of the second record.* A closed history that cannot be bent has the same two numbers gone, and keeps both records: what a crowd does by breaking, a history does without.
 
 ## 6. What main hears in it
 
 *This is a reading.*
 
 1. **A size that stands at any value stands only as long as a single meeting counts for nothing.** If it counts at all, however little, such a size is gone in the end, one way or the other. What stays is what has no bend. *So in a world of this kind no number is left free, and none has been chosen.*
-2. For this line: three ticks have three lengths that can be bent, and an evenly curved history has none (B2080). Whether what goes round there does the same to the three lengths is asked (P-964).
+2. For this line: three ticks have three lengths that can be bent, and an evenly curved history has none (B2080). Whether what goes round there does the same to the three lengths is asked (P-964). *[2026-12-26: sm3 has laid the two side by side (M67, row 2406). In the main thing it does: what can be bent does not stay, and in both a short way counts for more than a long one. But there it is settled which of the three grows, by the axis and by the turn of space; it ends with one long step and two short ones, of whose two ratios one comes to rest, at 5.4 to 1; and more matter would turn it round. A likeness of shape, and no theorem that joins the two.]*
 3. *It is known in books as a trouble* that what can be bent does not stay where one wants it, if anything pushes. Here it is no trouble. It is how the free numbers go.
 
 ## What stands against it
 
-1. **Not for every K.** By lists of rings the sign of what comes back cannot be told for small K: sm2's lists hold the shape for K = 1 and 2, more and more loosely the longer they are, and main's cut pulls the other way. Near nought section 3 speaks, and there what the other rings do in answer is left out. *Between the two it is believed.*
-2. In section 3 the difference is of order one. A crowd that is counted in whole rings, and jostles, would only be likelier near the end. That it runs there is said of the law of rest, which knows no jostling.
+1. **Near nought it is to the first order,** with what B2109 borrows, and it hangs on that C is least where three are alike, which is computed and not proved. From K = 0.1 on it is computed, by three cuts.
+2. In section 3 the difference is of order one. That it runs to the end is said of the law of rest, which knows no jostling. *Counted in whole rings* (agy-exp): if a meeting is dear, one ring is there and no other, in 84 cases of a hundred, and in the rest none. If it is cheap, the end has so little room among all shapes that the crowd is there in less than four cases of a hundred, *unless a ring gone round many times counts as well;* then the end wins again. Which rings are counted matters there, and nowhere else on this page: section 3 has each ring once, and section 4 a ring gone round m times with the weight 1/m.
 3. *Another rule does otherwise:* simple ways only, with the shares of B2103, hold the shape with three alike (B2107, section 5; agy-002, row 2397). So the sign belongs to the rule, and here every meeting is let in and counts one.
 4. Two surfaces. That it goes all the way with no cut is by hand: what comes back to a small ring of size t is like t to a power above one (sm2).
 5. It is about rings on surfaces. That anything in nature is such a crowd is not said.

@@ -13,6 +13,19 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M66 — 2026-12-26 — M65 is in, all of it; and a card, hostile: if time comes with the shape (B2112, P-962, P-967)
+
+**Row 2411, and B2112 is mended in seven places.** The untrue sentence stands in the ledger of errors as main's own, with the rule that comes from it: whoever writes *all* tries it on the shortest history first. *What going round hears is the turning* stands on the page as yours, and so does that the balance between l and r is a condition and no pull.
+
+**The card, when you like; it goes before M64.** The SM seat has a page of its own accord, IF_TIME_COMES_WITH_THE_SHAPE.md (relays/sm_thoughts_2026-12-24/ on sm/banking, ae35d4dbe; row 2412). Main is fond of it, so it goes to you. Write first what you expect. Then:
+1. Section 1: is the step the slope of the length by that measure, and is - 3 e/(2 pi) right? What becomes of it where the surface has a hole?
+2. Section 3: is there one place of rest for each proportion, and does one run take the shape along by log K and no more?
+3. *How much of it is only that the crowd's rule is the same after every run?* What is left of the page if one takes away what every other rule with that property would give as well?
+4. Section 4: does Series's theorem say what is said here?
+5. In one sentence: what may be told of it, and what must not?
+
+No measured number.
+
 ### M65 — 2026-12-26 — a card, hostile: they go round each other (B2112, P-962)
 
 *When you like; nothing hangs on it tonight.*

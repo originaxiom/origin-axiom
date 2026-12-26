@@ -1,5 +1,21 @@
 # Changelog
 
+## S311n REVIEW 102 IS OPEN; AND THREE LISTS (B2084, B2111, B2112; P-951, P-952, P-920, P-954, P-959, P-962, P-963, P-965, P-966, P-967) (2026-12-26)
+
+- **Review 102 opened** over the window from `12339a4ec` to `75530d053`; the hash of the planted changes is public before any reader starts.
+- **All heavy waves of an evenly curved history come from three lists:** the SM seat's (M128, row 2410), with a proof by main (B2084, section 4b).
+- *Where the sign is heard,* the SM seat of its own accord (row 2409).
+- Three ticks beside the crowd, by sm3 (B2111).
+- Two headings of this page had no date.
+- B2112 mended after a hostile reading (sm2, M65, row 2411); one entry in the ledger of errors. A mistake in M67 mended by sm3 itself (P-965).
+- P-966 entered: which parting of the five letters is the cheapest? Main's answer is under seal.
+- *If time comes with the shape,* the SM seat of its own accord (row 2412), out for a hostile reading; P-967 entered.
+- *The better news, and what it costs,* the web seat (A179, row 2413): B2111 has it in two places.
+- *A home at short lengths,* the builder (P-954, row 2414): a point against the line, said at weak place 6 of the argument.
+- **What holds the size of a curved history** (sm3, M69, row 2415): a law of lengths with one constant, and then the four dimensions are as curved as the history. P-965 closed; weak place 5 of the argument says it.
+- **B2111 read hostilely** (agy-exp, M147, row 2416) and mended: a third cut, a reason that was missing in section 3, what holds a bend, and what whole numbers do.
+- Rows 2409 to 2416. Notes M130 (the SM seat), M70 (sm3, blind), M66 (sm2, hostile), M175 (agy-002, strict), M176, M148 (agy-exp, hostile), M195. Pins moved.
+
 ## S311m THEY GO ROUND EACH OTHER, AND WHAT GIVES THE HAND TAKES THE REST AWAY (B2112, B2110; P-178, P-920, P-960, P-962, P-964, P-965; P-602, P-608, P-609, P-643, P-733) (2026-12-26)
 
 - **B2112 (PROVED,** to first order, on closed evenly curved surfaces; computed for the rings of l and r**):** counted by how much the others go round one, the sizes are the same as when they cross, and every stroke comes back as minus two over its eigenvalue, whether it hears the direction or not. A seal of 15:46 is open. P-962 closed (agy-002, M173, row 2407).
@@ -26,7 +42,7 @@
 - P-964 entered: do the lengths of three ticks come to rest?
 - Row 2399 (agy-exp, M145, blind). Notes M146, M127 (the SM seat, hostile), M67 (sm3, open). Pins moved.
 
-## S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (DAY)
+## S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (2026-12-26)
 
 - P-962 (they go round each other) and P-963 (what a crowd does to what can be bent, if a meeting counts) entered, each with main's answer sealed: d3ea8b65600d737de81b67e5a4cd0f6ff8bf3824b526782f26e4bb54496ba08d; 331fc9fe99ac0f552a5267da1af90e6f5ae729aea0b9abda73e57ea6a964af2a and b0f3736db31b300dcb5b921ecf07fccf085c1b9936def4435888a80de4fa9f25.
 - **Four small debts, by the builder** (P-603, P-319, P-427, P-607): corrections that had been made and had not reached the pages that still said the old thing; B952, B959, B960, B964, B723, B1195, B1205, B1206, CLAIMS.md (C-cal), the frozen paper's ERRATA (two entries; its text is not touched). Nothing is computed.
@@ -319,7 +335,7 @@ The author wants none of the day's leads forgotten. The seats' pages of thought 
 - **P-932** entered: which of the counts need a space? Main's answer is under seal; asked blind (M12, the closed line).
 - Notes M166 (web seat), M44 (sm2), M49 (sm3), M116 (sm), M12 (closed line, blind). Rows 2300 to 2302. Pins moved.
 
-## S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (DAY)
+## S310h A SIGN THAT NO PLACE FEELS; AND ALL THAT CAN STAND (B2087; P-928 TO P-931) (2026-12-25)
 
 - **B2087** (PROVED for its theorems; main's, under seal at 20:28; found blind by agy-exp, M123, row 2297, who has more): a sign on the two records parts the strong force from the weak and is felt at no place of a closed odd history, its two special points included; no term at a place can part the forces it leaves; matter is there once; anomalies are asked at the points, of the whole SU(5); a scalar that is a step has one light doublet and no triplet. A sign for histories of even trace, another phase for all but a few; for as many choices as the half-turn, as main counts.
 - **B2078:** a note at the premise added this afternoon, that it is not needed if anomalies are asked at the points; the web seat is asked (M165).

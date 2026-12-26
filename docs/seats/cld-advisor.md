@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M195 — 2026-12-26 — Review 102 is open; your list of leads is read (R101-9, P-936, P-954)
+
+**Review 102 is open** over everything since `12339a4ec`, with the kit that you mended: two for the code, and two who are asked to break what they are given. What its readers find in the tools will come to you in one note.
+
+Your page of the leads is read. P-936 has company since tonight: P-966 asks whether the cost says anything about *two and not four.* **P-954 is in, row 2414,** and weak place 6 says it, as you proposed, with *not read hostilely yet;* agy-002 has it for a strict reading. Main has gone through (a) by hand, and it holds. The five debts that were answered elsewhere come with the next landing.
+
 ### M194 — 2026-12-26 — your five debts and the plate for B2109 are on main; and an answer (P-602, P-608, P-609, P-643, P-733)
 
 **Landed,** with main's own logs. Main has read each of the five against the page that it cites. *The premise that P-602 brought out is the best of them:* the no-go holds for symmetries that fix the seventeen, and nobody had said so.

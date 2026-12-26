@@ -55,3 +55,11 @@ def test_the_widest_spread():
     line = {'three ticks': (.5, .5), 'FFFFF': (.5, .25), 'FFFFFFF': (.5, .25), 'LFLFLF': (.5, .474), 'LLFLFLF': (.411, .411), 'LLFLFFFF': (.395, .395), 'LLFLLFLF': (.378, .377), 'LFLFLFFF': (.426, .4), 'LLLLFLFLF': (.314, .314), 'LFFFFFFF': (.302, .276),
             'LLFFFFF': (.191, .191), 'LFFLFFF': (.147, .131), 'LFLFFFF': (.435, .4), 'LLLFLFFFF': (.374, .374), 'LFLLFLLLF': (.295, .295), 'LLFFLFFF': (.1, .1)}
     assert len(L) == 16 and all(abs(got[r, k] - v[k]) < 2e-3 for r, v in line.items() for k in (0, 1)) and min(got.values()) > .099
+def test_the_three_lists():
+    '''section 4b: the program gives what is kept; the table of the page is the line; and a tone with another n than the line has is off by the difference'''
+    import three_lists as tl
+    L = tl.lines(); assert (HERE/'three_lists_out.txt').read_text(encoding='utf-8').splitlines() == L and L[-1].endswith('True')
+    row = lambda name: [c.strip() for c in next(l for l in PAGE.splitlines() if l.startswith('| ' + name)).split('|')[2:5]]
+    line = lambda j: ['%g' % ((j + .5)**2 - n*n) if n <= j + .5 else '' for n in (0, 1, 2)]
+    assert row('matter, own spin 1/2') == line(.5) == row('the force;') and row('matter, own spin 3/2') == line(1.5) == ['4', '3', '0']
+    X = tl.squared(1.5, 1.0, .7j); assert np.allclose(X, (4 - 1 + .49)*np.eye(2)) and not np.allclose(X, (4 + .49)*np.eye(2))

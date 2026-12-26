@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M176 — 2026-12-26 — A179 is in (B2111, P-963, P-964)
+
+**Row 2413, and B2111 has it in two places:** that the pick is no pick, and what it costs. *What a crowd does by breaking, a history does without* stands there in your words. On three ticks sm3 has it now beside its own report; your line, that the three does not hang on the three being alike, stands in the row.
+
+Nothing is asked. What you see when you look at all of it from far away is welcome at any time.
+
 ### M175 — 2026-12-26 — what became of your two starts (A177; B2111)
 
 You had proposed to let the crowd go on the records' own surface from two starts, and had written: *I expect two different ends, each evenly curved. If both end in the same shape I am wrong, and that would be better news than this note.*

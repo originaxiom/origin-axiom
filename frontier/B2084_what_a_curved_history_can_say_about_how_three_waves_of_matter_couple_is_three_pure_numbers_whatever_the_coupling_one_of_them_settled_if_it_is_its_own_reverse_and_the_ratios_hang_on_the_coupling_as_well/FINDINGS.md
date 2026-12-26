@@ -94,6 +94,31 @@ A turn of the two bendings turns a three times and b once. **So |a|, |b| and the
 
 **So the volume's coupling gives at the most ten to one between the greatest strength and the middle one, on these sixteen shapes.** Whether that is what is wanted is a look at data, and is not made here.
 
+## 4b. What an even history cannot tell apart (the SM seat, M128, row 2410; added 2026-12-26)
+
+A tone of an evenly curved space of three directions has two marks: n, the least spin with which it turns, and v, where it stands on a scale (Gelfand and Naimark). *Which tones a history has is its own. What a field weighs on a tone is not.*
+
+**Theorem.** *Matter with an own spin j, moving by its simplest law, weighs on the tone (n, v), squared and in units of the curving,*
+
+> **(j + 1/2)^2 - n^2 - v^2,**
+
+*and n goes in whole steps up to j + 1/2.* (The seat had it by numbers, for tones drawn at random; the proof is main's.)
+
+*Proof.* Let s be the three matrices of the spin of one half, S = s/2, T the own spin, J the three turns of the tone and P its three shifts. Two shifts in the one order and in the other differ by minus a turn, so (s . P)^2 = P^2 + s . J. What belongs to the history does not change when everything is turned together, so there J = - (S + T). And on every tone J^2 - P^2 = n^2 + v^2 - 1. Put in, the square is (S + T)^2 - 2 S . (S + T) + 1 - n^2 - v^2, which is T^2 - S^2 + 1 - n^2 - v^2, and T^2 - S^2 + 1 is (j + 1/2)^2. QED *How the own spin is joined to the other falls out.* (`verification/three_lists.py`: fifty-five tones, by the matrices.)
+
+So there are three lists, and all heavy waves come from them. The number that stands before - v^2:
+
+| | n = 0 | n = 1 | n = 2 |
+|---|---|---|---|
+| the force; the letter that gives mass, its doublet at nothing | 1 | 0 | |
+| matter, own spin 1/2 | 1 | 0 | |
+| matter, own spin 3/2 | 4 | 3 | 0 |
+
+- *On every such history each heavy wave of the force has one of matter that weighs the same,* the own spin being a half, and one with the own spin 3/2 whose square is more by just 3.
+- *And nothing of the first two lists is light for matter that carries a direction:* its weight there is at least the root of three. (- v^2 is nought or more, but for a few tones of the first list, where it is above - 1.) Its light waves stand where the third list begins, at v = 0.
+
+The square of such a law is known from the theory of representations (Parthasarathy; from memory); for these histories the seat found it nowhere in one search. It holds to the lowest order, and for the simplest law.
+
 ## 5. What it costs
 
 Strictly, eleven beyond the board as it was, and ten since B2082 (the closed line's reader): that matter carries a direction; no axis; a further field; that it is a scalar in the five; that it carries a direction too; that it has a value, and a real one; the coupling, with one norm for the size and the bendings; that the value returns itself; which of the directions; which history; and that the five is not the history's level, which has gone from the board since (B2082). *What comes back:* three pure numbers on a history that is not its own reverse, two and a sign on one that is, one on a third power, none on a higher.

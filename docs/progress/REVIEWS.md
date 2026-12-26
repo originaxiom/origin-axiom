@@ -10123,3 +10123,25 @@ looks: 0 new, 106 entries in all (every arc of the window is data-free; some of 
 - [ ] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099)
 
 **anchor-commit: `12339a4ec`**
+
+## Review 102 (opened 2026-12-26)
+
+- **held head:** `75530d053`
+- **plants, SHA-256:** `30653ea31855fed0710ba1414620a13a01976cdf21d65d5dfc6ea36aec03cf48`
+
+**Opened early,** at the 25th landing since Review 101's anchor `12339a4ec`. Nearly everything in the window was asked in plain words after the pause, and made in one day. *The hash of the plants is public here before any reader starts.*
+
+**The window holds:**
+- the argument broken, written again and shortened (B2098, the entry of Review 101, `docs/THE_ARGUMENT.md`); the foundation at version 1.71 (B2100); what has room in matter's own law (B2101);
+- the questions put in other words: what a history does (B2102), all paths at once (B2103), like keeps away from like (B2104), three that have to fit (B2105), two that meet (B2106);
+- the sizes: a size is how often one is met (B2107), four kinds of size (B2108), what a stroke comes back as (B2109), a push that stays (B2110), a crowd in which a meeting counts (B2111), and going round in the place of crossing (B2112);
+- the tools mended after Review 101 (R101-1 to R101-9), the documents read for Review 100, and the builder's debts and plates.
+
+**The readers.** Five cold readers read the held head in five folders built by the review-opening kit, with every planted change checked before any was written:
+- A: the code and the tests changed in the window, *read by two who do not know of each other* (R101-9);
+- B: the argument, the path, the laws and the theorems, the registers and the seats' pages, with the window's pages beside them;
+- C: B2101 to B2104; D: B2105 to B2108; E: B2109 to B2112.
+
+*And two who get no planted change and no hint, and are asked to break what they are given:* one the argument whole, with the pages on which it rests; one the road to sizes whole, B2106 to B2112.
+
+The plant ledger is not read.

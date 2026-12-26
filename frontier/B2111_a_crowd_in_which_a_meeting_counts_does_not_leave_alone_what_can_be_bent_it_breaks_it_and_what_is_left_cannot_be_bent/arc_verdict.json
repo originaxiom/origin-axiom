@@ -12,7 +12,8 @@
  "cites_seat": [
   "sm2's blind answer, M63, with what is left at the end",
   "sm2's M60 and the web seat's A177, on what cannot be bent",
-  "agy-002 on the rule of simple ways alone, row 2397"
+  "agy-002 on the rule of simple ways alone, row 2397",
+  "agy-exp's hostile reading, M147, with a third cut and what holds a bend"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -23,7 +24,7 @@
   "reach": "class",
   "hypotheses": "proved: what the rule is, and how stiff the crowd is where a meeting counts for nothing (from B2109); computed: that a bending comes back as more than there was for K = 3, 10 and 30, that it runs to the end, and for K near nought the sum over shapes; not shown for every K; a law of rest, with no jostling; every meeting is let in and counts one"
  },
- "claim_one_line": "A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (data-free; no history picked): the rule that a size is how often one is met is the law of rest of a crowd of rings in which every meeting costs the same and nothing else costs anything, one premise and not three; where a single meeting counts for nothing a change of a surface's shape costs nothing, and if a meeting counts, a stroke along it comes back as more than there was (computed: 1.96, 1.63, 1.35 times for three prices on a surface with three folds and a hole), the crowd runs away until one simple ring has shrunk to nothing and all that cross it are gone, and what is left cannot be bent; for a price near nought the shape with its three simplest ways alike is the one that a crowd likes least, and the end is best; found blind by sm2, by hand before any run and by programs of its own (M63); not shown for every price.",
+ "claim_one_line": "A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (data-free; no history picked): the rule that a size is how often one is met is the law of rest of a crowd of rings in which every meeting costs the same and nothing else costs anything, one premise and not three; where a single meeting counts for nothing a change of a surface's shape costs nothing, and if a meeting counts, a stroke along it comes back as more than there was (computed: 1.96, 1.63, 1.35 times for three prices on a surface with three folds and a hole), the crowd runs away until one simple ring has shrunk to nothing and all that cross it are gone, and what is left cannot be bent; for a price near nought the shape with its three simplest ways alike is the one that a crowd likes least, and the end is best; found blind by sm2, by hand before any run and by programs of its own (M63); read hostilely by agy-exp (M147), whose third cut has the same from a price of a tenth on; near nought it follows, to first order, from what the crowd likes least; a cost of its own for each ring would hold a bend.",
  "weave_or_thread": "weave (all histories together, none picked and none to be left out)",
  "labels": [
   {

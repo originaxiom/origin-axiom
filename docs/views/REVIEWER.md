@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1809** |
-| words of findings prose | **1,755,797** |
+| words of findings prose | **1,757,384** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1809** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -65,8 +65,8 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2112`** (1452 words, 0 locks)  
-“THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the letters; let the size of one be how much all the others go round it, and the sizes that agree with themselves are the same as when they cross, while a stroke now comes back as -2/L of itself whether it hears the direction or not, so that the forms of odd k, which a crossing does not hear, are heard: for the rings of l and r computed 0.0275 and 0.0177 beside 1/36 and 1/55; making l dearer and r cheaper comes back with the other sign and without end as longer runs are let in, so that the crowd holds the balance between l and r; found blind by agy-002, by hand before any code (M173).”  
+**PROVED — `B2112`** (1753 words, 0 locks)  
+“THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the letters; let the size of one be how much all the others go round it, and the sizes that agree with themselves are the same as when they cross, while a stroke now comes back as -2/L of itself whether it hears the direction or not, so that the forms of odd k, which a crossing does not hear, are heard: for the rings of l and r computed 0.0275 and 0.0177 beside 1/36 and 1/55; making l dearer and r cheaper comes back with the other sign and without end as longer runs are let in, so that the balance between l and r is a condition there and no pull; found blind by agy-002, by hand before any code (M173), and read hostilely by sm2, who has the theorem by a third way (M65).”  
 `B2112_in_the_space_of_all_pairs_of_records_histories_do_not_cross_they_go_round_each_other_the_sizes_are_the_same_and_now_the_direction_is_heard/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
