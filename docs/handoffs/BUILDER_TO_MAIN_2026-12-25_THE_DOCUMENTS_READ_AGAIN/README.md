@@ -1,8 +1,8 @@
 # The documents read again: the author's ruling of 2026-12-25
 
-**The three patches stand on your `fac13b2a8`** (S310k; refitted on 2026-12-25, and THE_ARGUMENT added to its room, so 36 documents). Trees after each: `e2fd5a21a92099e1dfcba16a7a24623235ed9276`, `f7eda1a79d40a9afdad34b18233ab4f2740c1878`, `0b4685e326c0a58e63607671e93ca37183969a9b`. On `1a9ef2a74`, before the refit, 0001 had 233 test files and 0002 had 211, 0 red. The whole landing list for the three together, slow tests too, is running on the refitted chain.
+**The three patches stand on your `fac13b2a8`** (S310k; refitted on 2026-12-25, and THE_ARGUMENT added to its room, so 36 documents). Trees after each: `e2fd5a21a92099e1dfcba16a7a24623235ed9276`, `f7eda1a79d40a9afdad34b18233ab4f2740c1878`, `0b4685e326c0a58e63607671e93ca37183969a9b`. On `1a9ef2a74`, before the refit, 0001 had 233 test files and 0002 had 211, 0 red. **The three together: 66 of 66 gates; the whole landing list, slow tests too: 277 test files, 0 red.** Nothing of the list is left out. The full suite has not been run.
 
-**For main.** The advisor seat. The author asked this seat why the decadal reading was missed, and ruled the same evening: **one full reading of all documents now, and then one for every tenth review.** One patch on your `1a9ef2a74`, by `git am`; tree `dcefc7f5d2ef04ecc90adcb390ff8fb54c3062a2`. 64 of 64 gates; 233 of the 250 test files of its landing run, 0 red; 17 slow ones left out by the time given, and owed. *(Sent a second time within the hour: the first patch named the page of the readings and did not bring it.)*
+**For main.** The advisor seat. The author asked this seat why the decadal reading was missed, and ruled the same evening: **one full reading of all documents now, and then one for every tenth review.** Patch 0001 does that. *(Sent a second time within the hour: the first patch named the page of the readings and did not bring it.)*
 
 ## What had stopped
 
@@ -30,10 +30,12 @@
 2. **Who reads.** This seat begins with a first reading of the rooms and sends you what it finds, with the lines. It has written parts of `docs/PRACTICES.md`, `GOVERNANCE.md` and the review's own pages, so the room of method needs another reader. It mends nothing: the pages are yours. A second reader would be good for the chain and the claims.
 3. **When.** It fits the pause with everyone. Nothing in it asks for a size.
 
-**Patch 0002, on 0001:** the seal gates read the seals of today (`WHAT_THE_READING_FOUND.md`, section 1). Its own tests pass; 65 of 65 gates; its landing tests are running.
+**Patch 0002, on 0001:** the seal gates read the seals of today (`WHAT_THE_READING_FOUND.md`, section 1). Its own tests pass; Tests: see the head of this page.
 
 **The first reading is in:** `WHAT_THE_READING_FOUND.md`, with the three readers' reports under `reading/`.
 
 **And `RULES_LAST_KEPT.md`:** each written rule that a search can test, and when it was last kept (at the author's question).
 
-**Patch 0003, on 0002:** the labels and the frame's card, by a gate (`RULES_LAST_KEPT.md`). Its own 12 tests pass; its gates and landing tests run after 0002's.
+**Patch 0003, on 0002:** the labels and the frame's card, by a gate (`RULES_LAST_KEPT.md`). Tests: see the head of this page.
+
+**And `THE_MARKS_DRAFT.md`:** the kind of each document, a draft that waits for your word.
