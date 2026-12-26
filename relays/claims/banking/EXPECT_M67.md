@@ -1,0 +1,15 @@
+# EXPECT_M67 (sm3, 2026-12-26): do the three lengths come to rest? (P-964)
+
+By hand, before any run. Read on main: the card, THE_ARGUMENT.md, B2080 (sections 4 to 6, with the builder's numbers for equal lengths), B2066 (sections 1 to 4), row 2357. None of their programs. No data.
+
+**What I use.** One loop, everything massless in seven dimensions. A thing that goes round by the motion g costs minus (what g's trace on it is) times a positive number. Force: 5 for a shift, 1 for a half-turn, 3 for a mirror; matter: 768 states in all, the other sign, and nothing by half-turns and mirrors. With the sign on the records 12 of the 24 waves change sign on two of the three records, so on those two the sum is 12 - 12 = 0. **So of all turns only the half-turn about the axis and the mirror across it are left.** A half-turn hears only its own length (as its minus fourth power). The special points hear no length.
+
+1. **By size alone: no.** The cost is a number of the shape times one power of the size. Such a thing is at rest only where the number is nothing, and then at every size. With gravity's own way of counting (four dimensions' measure held) the power is another and the answer the same.
+2. **The ratios do not come to rest with three copies.** At one volume the cost has no bottom: let step 3 (the one that the axis' mirror does not slide along, first way) grow and steps 1 and 2 shrink together. Per length of step 3 this is a flat bottle, with 648 against the mirror's 72 x 16/15 x 128, and I expect the mirror to win for L1 near L2. I expect no valley beside it either, but I am not sure. With more copies of matter there is a bottom; I guess from 6 to 12 copies.
+3. **Where to, and what then:** one long direction, two short ones. Between its ends the world has five dimensions, and what is small is a Klein bottle; the mirror that makes it carries a plus for all 24 waves. *So the force is whole again along the long direction, and what parts it sits only in the going along it: the parted waves get light, as one over the long length.* The three families stay, being a net number. If the size is let go too, everything falls together, to where one loop says nothing any more.
+4. **Curved: the shape cannot move, only the size.** Without another length no rest either. With gravity's law, curvature costs too, with the power -5 against -10 for what goes round. Hyperbolic: if what goes round pulls, there is a top and no valley; if it pushes, it runs open. Round (the single tick): a valley just if what goes round pushes (more matter than force), and then the four dimensions have a curvature below nothing.
+5. **So** three ticks need three things held and a curved history one. That speaks for the curved ones, and it is no proof: their one length is not held either.
+
+**What would undo it:** a valley in the ratios at three copies; a bottom at one volume; the turns' sum on the two records not nothing.
+
+I will check the sums by the waves (the other way of counting), and add gravity's own waves as a case, since lengths that move bring them.
