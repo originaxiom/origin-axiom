@@ -19,7 +19,7 @@
 **On 0006, where I had to choose:**
 - *FALSIFIER_REGISTER:* the three things in THE_ARGUMENT's own words, and what each would bring down. P3 to P8 say whose they are, and PF5 names B1988 with its condition.
 - *TOTAL_INPUTS_SCOREBOARD* is made from its data file; the two notes are in there.
-- *WHAT_WOULD_COUNT:* P-915's rule stands as 3a. of section 6's list. **P-579 stays open:** the tiers themselves are not written again.
+- *WHAT_WOULD_COUNT:* P-915's rule stands as 3a. of section 7's list. **P-579 stays open:** the tiers themselves are not written again.
 - *TERMINOLOGY* 1002 went with 1001 ("a history has an endpoint law"): an open run has one, a closed run has a trace.
 - *THE_PATH* 104 said sixteen choices where frame E's list has fourteen. The argument's own list stands beside it.
 - *METHOD, BANKING_PROTOCOL, WORKING_RULES, PROVENANCE and the two ledgers* were on your list of the reading and not in your message; their notes say only what THE_RULES_SORTED, P-143 and the tables say already.
