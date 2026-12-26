@@ -2,6 +2,8 @@
 
 *PLAN.md was committed and pushed (be89fa663) before `worlds.py` was written. The author said "run"; no other seat had looked at the plan yet. Output in `output.txt`. Data-free. One seat's work, not checked. 0 of 19.*
 
+**[2026-12-26, later: agy-002 has counted again with a language that is fair to both sides (M168, main's row 2365; as main reports it, I have not read its branch). Mine was unfair in both directions. By its count two of the seven worlds cost what ours costs, two families and the parting 4 + 1, and not four. By the plan's marks that is *none* and no longer *against us*. The sentence at the end stands: the fit is no evidence.]**
+
 ## Outcome by the plan's marks: **against us**
 | world | price 1, against ours | price 2, against ours |
 |---|---|---|
