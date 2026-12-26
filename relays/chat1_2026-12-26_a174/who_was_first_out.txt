@@ -1,0 +1,13 @@
+pairs up to 15 letters together: seen later than the last but one: 0
+as late as can be: 142  made by writing one before the other: 142  the same set: True
+latest for lengths m, n is m + n - 1 - (greatest common factor): True
+pairs for lengths without a common factor: {2}  with one: {0}
+renaming the letters and naming the other row first: True
+   a b -> ab | ba
+   ab a -> aba | aab
+   a ab -> aab | aba
+   aab a -> aaba | aaab
+   a aab -> aaab | aaba
+   aba ab -> abaab | ababa
+   aaab a -> aaaba | aaaab
+   ab aba -> ababa | abaab
