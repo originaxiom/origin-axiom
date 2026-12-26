@@ -1,0 +1,35 @@
+four holes: the slow wave d by how C grows with the cut (lengths of the ring that parts), against l/pi^2
+   l = 0.24: d = 0.1074, l/pi^2 = 0.0243, the C without a cut 0.6410 (spread 5e-03), and with log l added -0.7861; twist changes it by -0.0003
+   l = 0.40: d = 0.1949, l/pi^2 = 0.0405, the C without a cut -0.0444 (spread 4e-03), and with log l added -0.9607; twist changes it by -0.0010
+   l = 0.60: d = 0.4363, l/pi^2 = 0.0608, the C without a cut -0.6161 (spread 3e-03), and with log l added -1.1269; twist changes it by -0.0026
+   l = 0.90: d = 2.7182, l/pi^2 = 0.0912, the C without a cut -1.1121 (spread 2e-02), and with log l added -1.2174; twist changes it by -0.0048
+   l = 1.30: d = 2.7182, l/pi^2 = 0.1317, the C without a cut -1.4332 (spread 2e-02), and with log l added -1.1708; twist changes it by -0.0051
+   l = 1.80: d = 2.7182, l/pi^2 = 0.1824, the C without a cut -1.5478 (spread 2e-02), and with log l added -0.9600; twist changes it by -0.0030
+   l = 2.40: d = 2.7182, l/pi^2 = 0.2432, the C without a cut -1.5310 (spread 2e-02), and with log l added -0.6555; twist changes it by -0.0150
+   l = 3.00: d = 2.7182, l/pi^2 = 0.3040, the C without a cut -1.4931 (spread 2e-02), and with log l added -0.3945; twist changes it by -0.0493
+   l = 3.53: d = 2.7182, l/pi^2 = 0.3573, the C without a cut -1.4813 (spread 2e-02), and with log l added -0.2211; twist changes it by -0.0711
+   l = 3.85: d = 2.7182, l/pi^2 = 0.3901, the C without a cut -1.4853 (spread 2e-02), and with log l added -0.1372; twist changes it by -0.0699
+all the room: 1.6449 (pi^2/6 = 1.6449)
+share of the shapes whose ring is shorter than r (r on the four holes: 0.1, 0.3, 1), and truly apart (l < pi^2 e)
+   by the room alone: [0.00077, 0.00689, 0.07605]
+   a handle and a hole (the ring there is half as long), one crowd: [0.00144, 0.01263, 0.10018]
+   four holes, 1 crowds on one shape, e = 1e-01: [0.00211, 0.01652, 0.10046]  apart 0.09821
+   four holes, 1 crowds on one shape, e = 1e-02: [0.00926, 0.04762, 0.17505]  apart 0.00895
+   four holes, 1 crowds on one shape, e = 1e-03: [0.021, 0.07226, 0.20806]  apart 0.00083
+   four holes, 1 crowds on one shape, e = 1e-04: [0.02593, 0.07896, 0.21515]  apart 0.00008
+   four holes, 1 crowds on one shape, e = 1e-05: [0.02692, 0.08012, 0.21627]  apart 0.00001
+   four holes, 2 crowds on one shape, e = 1e-01: [0.00559, 0.03875, 0.14302]  apart 0.14097
+   four holes, 2 crowds on one shape, e = 1e-02: [0.08255, 0.26494, 0.46445]  apart 0.08036
+   four holes, 2 crowds on one shape, e = 1e-03: [0.33307, 0.54551, 0.69251]  apart 0.04274
+   four holes, 2 crowds on one shape, e = 1e-04: [0.5359, 0.69253, 0.79393]  apart 0.02796
+   four holes, 2 crowds on one shape, e = 1e-05: [0.65149, 0.76981, 0.84587]  apart 0.02122
+   four holes, 3 crowds on one shape, e = 1e-01: [0.01413, 0.08708, 0.2177]  apart 0.21592
+   four holes, 3 crowds on one shape, e = 1e-02: [0.31819, 0.69862, 0.85365]  apart 0.31165
+   four holes, 3 crowds on one shape, e = 1e-03: [0.85459, 0.96421, 0.98641]  apart 0.25773
+   four holes, 3 crowds on one shape, e = 1e-04: [0.98371, 0.99636, 0.99866]  apart 0.24787
+   four holes, 3 crowds on one shape, e = 1e-05: [0.99835, 0.99964, 0.99987]  apart 0.25012
+   four holes, 4 crowds on one shape, e = 1e-01: [0.03283, 0.18085, 0.34025]  apart 0.33883
+   four holes, 4 crowds on one shape, e = 1e-02: [0.55667, 0.92108, 0.98235]  apart 0.54809
+   four holes, 4 crowds on one shape, e = 1e-03: [0.97927, 0.99857, 0.99981]  apart 0.50121
+   four holes, 4 crowds on one shape, e = 1e-04: [0.99974, 0.99998, 1.0]  apart 0.49568
+   four holes, 4 crowds on one shape, e = 1e-05: [1.0, 1.0, 1.0]  apart 0.50007

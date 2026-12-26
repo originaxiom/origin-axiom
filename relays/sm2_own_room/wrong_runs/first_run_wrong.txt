@@ -1,0 +1,35 @@
+four holes: the slow wave d by how C grows with the cut (lengths of the ring that parts), against l/pi^2
+   l = 0.24: d = 0.0001, l/pi^2 = 0.0243, the C without a cut 8.8717 (spread 7e-02); twist changes it by -0.0003
+   l = 0.40: d = 0.0001, l/pi^2 = 0.0405, the C without a cut 8.3649 (spread 4e-02); twist changes it by -0.0010
+   l = 0.60: d = 0.0001, l/pi^2 = 0.0608, the C without a cut 7.8727 (spread 9e-03); twist changes it by -0.0026
+   l = 0.90: d = 0.0151, l/pi^2 = 0.0912, the C without a cut 2.6989 (spread 4e-03); twist changes it by -0.0048
+   l = 1.30: d = 0.0236, l/pi^2 = 0.1317, the C without a cut 1.9975 (spread 5e-03); twist changes it by -0.0051
+   l = 1.80: d = 0.0239, l/pi^2 = 0.1824, the C without a cut 1.8750 (spread 5e-03); twist changes it by -0.0030
+   l = 2.40: d = 0.0240, l/pi^2 = 0.2432, the C without a cut 0.6663 (spread 6e-03); twist changes it by -0.0150
+   l = 3.00: d = 0.0242, l/pi^2 = 0.3040, the C without a cut 0.7041 (spread 6e-03); twist changes it by -0.0493
+   l = 3.53: d = 0.0240, l/pi^2 = 0.3573, the C without a cut 0.7160 (spread 6e-03); twist changes it by -0.0711
+   l = 3.85: d = 0.0241, l/pi^2 = 0.3901, the C without a cut 0.7119 (spread 6e-03); twist changes it by -0.0699
+all the room: 1.6886 (pi^2/6 = 1.6449)
+share of the shapes whose ring is shorter than r (r on the four holes: 0.1, 0.3, 1), and truly apart (l < pi^2 e)
+   by the room alone: [np.float64(0.00077), np.float64(0.00689), np.float64(0.07605)]
+   a handle and a hole (the ring there is half as long), one crowd: [np.float64(0.00144), np.float64(0.01263), np.float64(0.10016)]
+   four holes, 1 crowds on one shape, e = 1e-01: [np.float64(0.02784), np.float64(0.21215), np.float64(0.95517)]  apart 0.95501
+   four holes, 1 crowds on one shape, e = 1e-02: [np.float64(0.06379), np.float64(0.3211), np.float64(0.97753)]  apart 0.06165
+   four holes, 1 crowds on one shape, e = 1e-03: [np.float64(0.11775), np.float64(0.39818), np.float64(0.98233)]  apart 0.00464
+   four holes, 1 crowds on one shape, e = 1e-04: [np.float64(0.13967), np.float64(0.41861), np.float64(0.98316)]  apart 0.00043
+   four holes, 1 crowds on one shape, e = 1e-05: [np.float64(0.14415), np.float64(0.42221), np.float64(0.98328)]  apart 0.00004
+   four holes, 2 crowds on one shape, e = 1e-01: [np.float64(0.03937), np.float64(0.26004), np.float64(0.99988)]  apart 0.99988
+   four holes, 2 crowds on one shape, e = 1e-02: [np.float64(0.16765), np.float64(0.52378), np.float64(0.99998)]  apart 0.16319
+   four holes, 2 crowds on one shape, e = 1e-03: [np.float64(0.46503), np.float64(0.75266), np.float64(0.99999)]  apart 0.05968
+   four holes, 2 crowds on one shape, e = 1e-04: [np.float64(0.66122), np.float64(0.84886), np.float64(0.99999)]  apart 0.03450
+   four holes, 2 crowds on one shape, e = 1e-05: [np.float64(0.75905), np.float64(0.89292), np.float64(1.0)]  apart 0.02472
+   four holes, 3 crowds on one shape, e = 1e-01: [np.float64(0.04912), np.float64(0.28442), np.float64(1.0)]  apart 1.00000
+   four holes, 3 crowds on one shape, e = 1e-02: [np.float64(0.33505), np.float64(0.71956), np.float64(1.0)]  apart 0.32816
+   four holes, 3 crowds on one shape, e = 1e-03: [np.float64(0.85548), np.float64(0.96235), np.float64(1.0)]  apart 0.25800
+   four holes, 3 crowds on one shape, e = 1e-04: [np.float64(0.98377), np.float64(0.99611), np.float64(1.0)]  apart 0.24789
+   four holes, 3 crowds on one shape, e = 1e-05: [np.float64(0.99836), np.float64(0.99961), np.float64(1.0)]  apart 0.25012
+   four holes, 4 crowds on one shape, e = 1e-01: [np.float64(0.05942), np.float64(0.30491), np.float64(1.0)]  apart 1.00000
+   four holes, 4 crowds on one shape, e = 1e-02: [np.float64(0.53253), np.float64(0.86863), np.float64(1.0)]  apart 0.52432
+   four holes, 4 crowds on one shape, e = 1e-03: [np.float64(0.9785), np.float64(0.99742), np.float64(1.0)]  apart 0.50081
+   four holes, 4 crowds on one shape, e = 1e-04: [np.float64(0.99973), np.float64(0.99997), np.float64(1.0)]  apart 0.49567
+   four holes, 4 crowds on one shape, e = 1e-05: [np.float64(1.0), np.float64(1.0), np.float64(1.0)]  apart 0.50007
