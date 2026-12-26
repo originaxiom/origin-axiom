@@ -80,6 +80,8 @@ The surface with a hole and three points where it is folded, three times over th
 
 **What it costs** *(the same).* Call the ring that has gone a. Then b is gone with it, and every ring in which b is left over. *The crowd gets rid of the free numbers by getting rid of the second record.* A closed history that cannot be bent has the same two numbers gone, and keeps both records: what a crowd does by breaking, a history does without.
 
+**If the ring that goes parts the surface in two** *(sm2, of its own accord, row 2429; the step gone through by main by hand, its counts not made again).* Then the end wins without limit, with every ring counted once. The sum over all rings is a logarithm of how near one is to the edge, and it comes *once for each piece,* whatever the size of the piece; so two pieces cost log K more than one, which is less than any number as meetings get cheap. *What all meetings cost stays the same.* So for small K the lowest is as many pieces as can be, each with three holes, on which nothing can be bent. **It is not quarrel that parts them; it is that they hardly meet** (sm2).
+
 ## 6. What main hears in it
 
 *This is a reading.*

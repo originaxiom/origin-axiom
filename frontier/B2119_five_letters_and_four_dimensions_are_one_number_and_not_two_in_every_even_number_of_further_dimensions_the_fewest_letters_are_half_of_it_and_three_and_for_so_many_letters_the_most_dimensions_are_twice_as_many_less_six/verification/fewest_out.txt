@@ -1,0 +1,7 @@
+further dimensions  2 | letters that do, up to 11: [4, 8]             | fewest 4 | D/2 + 3 = 4
+further dimensions  4 | letters that do, up to 11: [5, 7, 9, 11]      | fewest 5 | D/2 + 3 = 5
+further dimensions  6 | letters that do, up to 11: [6, 10]            | fewest 6 | D/2 + 3 = 6
+further dimensions  8 | letters that do, up to 11: [7, 9, 11]         | fewest 7 | D/2 + 3 = 7
+further dimensions 10 | letters that do, up to 11: [8]                | fewest 8 | D/2 + 3 = 8
+further dimensions 12 | letters that do, up to 11: [9, 11]            | fewest 9 | D/2 + 3 = 9
+and how many numbers of further dimensions, up to 12, does each number of letters leave? {3: [], 4: [2], 5: [4], 6: [6], 7: [4, 8], 8: [2, 10], 9: [4, 8, 12]}

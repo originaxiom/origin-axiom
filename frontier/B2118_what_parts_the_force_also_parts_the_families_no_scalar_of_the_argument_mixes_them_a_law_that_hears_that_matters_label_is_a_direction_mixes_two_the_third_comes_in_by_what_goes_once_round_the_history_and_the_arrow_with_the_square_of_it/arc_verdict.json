@@ -1,0 +1,47 @@
+{
+ "id": "B2118",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2080",
+  "B2084",
+  "B2098",
+  "B2101"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3, whose results these are, rows 2360, 2380, 2382, 2388, 2394 and 2402",
+  "the SM seat's hostile reading, M125, row 2395, with the theorem on the arrow; and its theorem on histories that are their own reverse, row 2427"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument's: one field of matter in all products of five letters, with the history's own spin and a direction, on three ticks closed with no axis, and on evenly curved closed odd histories that are their own reverse",
+  "object": "what a doublet, and what goes once round the history, can join of the three families",
+  "reach": "class",
+  "hypotheses": "laws at a place, or along the history; the doublet on the one step that carries the sign; whether the law hears that matter's label is a direction is an if; one kind of loop, a wave of the force between two legs through a mirror, with alike lengths; on curved histories one closed step and two bendings of each kind, counted on eight spaces"
+ },
+ "claim_one_line": "WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES (data-free; sm3's, attacked by the SM seat, made again by main): on three ticks no scalar that changes a letter on a form ever turns one of the three families into another; if the law hears that matter's label is a direction two of them mix at once and the third stands alone, for every law at a place, and so it does for every law along a curved history that is its own reverse, so that such a history has no arrow in its tables; the turn of space gives three ticks a sense, and with the sign on the records what goes once round lets the third in with its first power, by Gamma(1/4)^4/(4 pi) times 12 or 20, done by the twelve waves that the sign has made heavy; and the arrow comes with the square of whatever lets the third in; an order and no size, laid beside nothing.",
+ "weave_or_thread": "weave (three ticks for the loop; all histories that are their own reverse for the theorem; none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that the arrow begins with the second power of what is added, if one family stands alone in both tables",
+   "scope": "two tables of three",
+   "by": "theorem 4"
+  },
+  {
+   "label": "OTHER",
+   "of": "that the law hears that matter's label is a direction",
+   "scope": "sections 2 to 6",
+   "by": "an if; section 7 has sm3's reason",
+   "why": "it is neither chosen by the argument nor shown: the page asks what follows if it is so, and says that it is an if"
+  }
+ ],
+ "opens_frame": false
+}

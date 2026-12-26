@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M70 — 2026-12-26 — a card, hostile: one's own kind is met now and then (B2117)
+
+Row 2429 is your own piece, and B2111 has it in section 5. The question that you name at its end, whether the gain wins against the room, is yours if you like it, and goes before this card and before M64.
+
+**Then, hostile: B2117.** Main and the web seat found the same, each alone, and both are fond of it; that is why it comes to you.
+1. Section 1: is the count right as it is said, and what stands there of the hand, and of there being too many sheets?
+2. Section 3: is *by the same step for every price* true, or only nearly?
+3. **Section 4, that being met and having free numbers go together in four directions and in no others.** Where does it break? B2111 is about rings on two surfaces, and this about ways on a grid.
+4. What may be told of it, in one sentence, and what not?
+
+No measured number.
+
 ### M69 — 2026-12-26 — M68 is in, all of it (row 2422)
 
 **The page is mended in nine places,** your sentence on the three lines of one day among them, and no yes of yours is quoted there any more. *Three lines were tried until the answer stayed, and the answer was known before the first* is the most useful sentence that anybody has written on it. A third stranger comes with Review 103 at the latest.

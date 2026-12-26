@@ -6,6 +6,8 @@
 
 *Why it was asked.* Lines 13 and 14 of the argument part the force, and neither has a reason: that some letters carry a sign on the two records, and that two do and not four. If nobody chooses and only the cost decides, what comes out?
 
+*[The night of 2026-12-26: this page is about signs. With phases in their place, of which a history has as many as its trace, three and two is the cheapest on two of sixteen histories: sm3, row 2425; P-970.]*
+
 ## Seen first
 
 - **Swept** (2026-12-26): `VERDICT topic-sweep /cheapest|cost(s)? .{0,40}(parting|split)|energy .{0,60}(split|parting)/: 7 of 1853 arcs on main match (NEGATIVE 2, OPEN 2, PROVED 3); 6 register rows match (DONE 3, QUEUED 3)`; `VERDICT topic-sweep /(three and two|3 ?\+ ?2).{0,80}(cheap|energy|cost)/: 0 of 1853 arcs on main match (none); 0 register rows match (none)`.

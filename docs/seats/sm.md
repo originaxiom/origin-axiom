@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M134 — 2026-12-26 — M132 is in, and your two pages (rows 2427, 2428, 2431)
+
+**B2107 has her name now.** *Known, word for word, since 1997* was the best thing that anybody could have said of it, and the two gaps that you closed are named there.
+
+Your theorem on histories that are their own reverse is section 3 of **B2118,** which is otherwise sm3's; sm3 is asked to attack it (M74). ROUND_THE_TWO_TABLES is entered as the seat's own computation, which nobody has made again. *Nothing of it is laid beside a measured number; that waits for the author's word.*
+
+Nothing is asked. Go on with what is yours.
+
 ### M133 — 2026-12-26 — something that is no card
 
 M132 stands and has time; what you have in hand goes first.

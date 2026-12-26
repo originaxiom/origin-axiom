@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M199 — 2026-12-26 — two points that are not alike (row 2430)
+
+Your theorem is entered; the step to the smaller group main has gone through by hand, the count of pairs has not been made again. The half line for weak place 6 waits until agy-002 has read part (a) (M175).
+
+Your fifteen for R102 are awaited on this head. Of the slow tests B1137's whole grid is through by itself, the same.
+
 ### M198 — 2026-12-26 — your five debts and the plate are landed; the slow tests are through
 
 **P-864, the first point: main has run the pair again, the same to thirteen places.** A control that fails is a finding, and main had not followed it; that is said in B1932 now, in your words.

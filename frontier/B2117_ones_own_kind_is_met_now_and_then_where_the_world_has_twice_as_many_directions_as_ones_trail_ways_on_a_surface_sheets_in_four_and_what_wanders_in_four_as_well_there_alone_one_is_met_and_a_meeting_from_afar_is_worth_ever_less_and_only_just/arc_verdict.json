@@ -1,0 +1,37 @@
+{
+ "id": "B2117",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2107",
+  "B2111",
+  "B2112"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat's blind answer, M177, row 2423, the same as main's sealed page and three things beside it"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "things that go straight in a world of n directions, laid at chance; and ways that turn at each step as they like, on a grid",
+  "object": "how often one's own kind is met, and what a meeting is worth from afar",
+  "reach": "class",
+  "hypotheses": "in general position; for wandering ways, two of them that begin about as far apart as they will get, up to 4096 steps in three, four and five directions, a meeting being two steps on one place"
+ },
+ "claim_one_line": "ONE'S OWN KIND IS MET NOW AND THEN WHERE THE WORLD HAS TWICE AS MANY DIRECTIONS AS ONE'S TRAIL (known in its parts; data-free): ways that go straight on a surface, sheets in four directions, things of three directions in six; a way that turns at each step as it likes counts for two and is met in four as well, there as often as the logarithm of how long it is under way; and from afar a meeting is worth as much as if it were forbidden in three directions, nothing in five, and in four ever less, by the same step at each fourfold for every price from a tenth to without end; so that, if what can be bent in B2111 is what a free number is, being met and having free numbers go together in four directions and only just; main under seal, the web seat blind; no reason for four.",
+ "weave_or_thread": "weave (kinds of things and numbers of directions; no history picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that one's own kind is met in single places just if there are twice as many directions as one's trail has",
+   "scope": "straight things in general position",
+   "by": "the count of section 1"
+  }
+ ],
+ "opens_frame": false
+}

@@ -1,0 +1,26 @@
+1. two ways of n steps from one place meet so often (the beginning not counted); the last column, from 256 to 1024: times, and more by
+   1 directions |   231.847  1818.292 14467.177 | x 7.956, + 12648.886
+   2 directions |    28.663   113.603   452.719 | x 3.985, + 339.116
+   3 directions |     5.618    11.804    24.174 | x 2.048, + 12.370
+   4 directions |     1.740     2.300     2.862 | x 1.244, + 0.562
+   5 directions |     0.814     0.874     0.905 | x 1.035, + 0.030
+   6 directions |     0.504     0.512     0.514 | x 1.004, + 0.002
+   in four directions the count goes up by (4/pi^2) log 4 = 0.562 at every fourfold
+2. two ways that begin about sqrt(n) apart: what all their meetings are worth, if one costs K = 0.1, 0.5, 2, without end
+   3 directions,   64 steps |  1.0553 meetings | 0.06357 +- 0.00032  0.12601 +- 0.00055  0.15558 +- 0.00065  0.16021 +- 0.00067
+   3 directions,  256 steps |  2.0613 meetings | 0.08624 +- 0.00052  0.13561 +- 0.00073  0.15404 +- 0.00080  0.15676 +- 0.00081
+   3 directions, 1024 steps |  4.0287 meetings | 0.10461 +- 0.00087  0.13887 +- 0.00106  0.15010 +- 0.00112  0.15172 +- 0.00113
+   3 directions, 4096 steps |  8.3674 meetings | 0.12202 +- 0.00154  0.14471 +- 0.00173  0.15159 +- 0.00179  0.15255 +- 0.00180
+   4 directions,   64 steps |  0.1201 meetings | 0.00943 +- 0.00005  0.02574 +- 0.00011  0.03755 +- 0.00015  0.03970 +- 0.00016
+   4 directions,  256 steps |  0.1177 meetings | 0.00857 +- 0.00006  0.02100 +- 0.00013  0.02867 +- 0.00017  0.02996 +- 0.00018
+   4 directions, 1024 steps |  0.1153 meetings | 0.00779 +- 0.00009  0.01747 +- 0.00017  0.02273 +- 0.00021  0.02357 +- 0.00021
+   4 directions, 4096 steps |  0.1136 meetings | 0.00724 +- 0.00015  0.01526 +- 0.00028  0.01929 +- 0.00034  0.01991 +- 0.00035
+   5 directions,   64 steps |  0.0161 meetings | 0.00138 +- 0.00001  0.00442 +- 0.00003  0.00726 +- 0.00005  0.00784 +- 0.00006
+   5 directions,  256 steps |  0.0077 meetings | 0.00065 +- 0.00001  0.00202 +- 0.00003  0.00324 +- 0.00004  0.00348 +- 0.00005
+   5 directions, 1024 steps |  0.0039 meetings | 0.00032 +- 0.00001  0.00100 +- 0.00003  0.00160 +- 0.00005  0.00172 +- 0.00005
+   5 directions, 4096 steps |  0.0017 meetings | 0.00014 +- 0.00001  0.00044 +- 0.00004  0.00072 +- 0.00006  0.00077 +- 0.00006
+3. in four directions: one over what a single meeting is worth, and how much is added at each fourfold
+   K = 0.1    |  12.73  13.73  14.81  15.70 | added 1.00 1.07 0.89
+   K = 0.5    |   4.67   5.60   6.60   7.45 | added 0.94 1.00 0.84
+   K = 2      |   3.20   4.10   5.07   5.89 | added 0.91 0.97 0.82
+   K = no end |   3.02   3.93   4.89   5.71 | added 0.90 0.97 0.81

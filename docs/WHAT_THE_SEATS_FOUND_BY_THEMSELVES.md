@@ -8,7 +8,7 @@
 
 | | whose | the idea, in one line | where it stands |
 |---|---|---|---|
-| 1 | **sm3** | **What mixes the three families?** With every scalar that the argument knows, no family ever turns into another. If the law hears that matter's label is a direction, two mix at once, the third only by what goes once round the history, and the arrow comes with the square of that. What does it are the waves that the sign has made heavy: *what parts the force also parts the families* | five pages, rows 2360, 2380, 2382, 2388, 2394; attacked by the SM seat (row 2395) and mended (row 2402). **Main takes it up now, with a second computation and a page of its own** |
+| 1 | **sm3** | **What mixes the three families?** With every scalar that the argument knows, no family ever turns into another. If the law hears that matter's label is a direction, two mix at once, the third only by what goes once round the history, and the arrow comes with the square of that. What does it are the waves that the sign has made heavy: *what parts the force also parts the families* | five pages, rows 2360, 2380, 2382, 2388, 2394; attacked by the SM seat (row 2395) and mended (row 2402). **Made again by main the same night, by a road of its own, and a page of its own: B2118** |
 | 2 | **agy** | **What tells the least ring from its reverse is how far ab is from ba.** In three places it is the determinant of ab - ba, and every history keeps it: a state that has a way round never loses it, and one that has none never gets it | rows 2377 and 2404, the first made again by main; sm3 has the second half (row 2352). P-945 |
 | 3 | **the closed line** | **What cancels with what?** The record holds what remains, and has never written down the pairs that cancel. *That would be the law* | row 2348; P-946 |
 | 4 | **the web seat** | **What could not be a little otherwise, but quite otherwise, in so many ways:** states that a history leaves alone by conditions in whole numbers, counted by its trace and the signs that it keeps | a theorem, row 2405; main has made nine short histories again |
@@ -19,6 +19,15 @@
 | 9 | **agy-002** | **The least ring that can be told from its reverse meets it twice, and cut and joined again nothing is left** | row 2397, not made again; P-946 |
 | 10 | **agy; agy-002** | **Where the law done twice is not nothing** all states pair up, and only those stay on which it is nothing | row 2397; P-953 |
 | 11 | **the builder** | **Fifteen relations that many histories keep,** from the record; of the seven that touch what can be seen nature has refused two already | row 2371; one is followed (P-952) |
+
+## Since this page was written: the first hour
+
+*Every seat had been told that nothing would be asked.*
+
+- **sm3:** with phases in the place of signs the force does part as three and two, on two of sixteen histories; and a rule for which, by what is left of the trace when five is taken off as often as it goes. The first form of the rule fell by the mark that the seat had set itself; the second is being tried (row 2425; P-970).
+- **The SM seat:** *a history that says the same forwards and backwards does not tell its families which way is forwards* (row 2427; B2118, section 3). And the last piece of its long relation, on one history (row 2428).
+- **sm2:** a crowd in which a meeting is cheap would rather be two crowds. *It is not quarrel that parts them; it is that they hardly meet* (row 2429; B2111, section 5).
+- **The builder:** two special points that are not alike are like points in a smaller group, so that four and two do not make a three (row 2430; P-954).
 
 ## Goes on at a seat, by its own choice
 

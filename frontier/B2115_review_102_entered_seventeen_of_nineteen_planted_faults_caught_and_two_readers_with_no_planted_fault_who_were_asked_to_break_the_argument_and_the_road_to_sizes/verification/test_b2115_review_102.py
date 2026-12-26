@@ -35,6 +35,6 @@ def test_the_corrections_are_in_place():
 
 def test_what_the_last_two_readers_found_is_in_place():
     page = lambda b: text(arc(b) / "FINDINGS.md"); arg = text(ROOT / "docs/THE_ARGUMENT.md")
-    assert "holds the products of an even number of letters" in arg and "there are three answers* (B2116)" in arg and "three answers to line 4" in arg and "| 11 | **A field of matter is its own opposite.** |" not in arg and "with lengths that stand still" in arg
+    assert "holds the products of an even number of letters" in arg and "The only answer is five letters" not in arg and "**There are five letters.**" in arg and "| 11 | **A field of matter is its own opposite.** |" not in arg and "with lengths that stand still" in arg
     assert "no other set of sizes at all" in page("B2107") and "all are needed.**" not in page("B2107") and "## 3a. A third way" in page("B2109") and (arc("B2109") / "verification/closed_surface.py").is_file()
     assert "**0.02,** 595, 598" in page("B2111") and "and has no handles" in page("B2112") and "none matters by itself" in text(ROOT / "docs/THE_PATH.md")

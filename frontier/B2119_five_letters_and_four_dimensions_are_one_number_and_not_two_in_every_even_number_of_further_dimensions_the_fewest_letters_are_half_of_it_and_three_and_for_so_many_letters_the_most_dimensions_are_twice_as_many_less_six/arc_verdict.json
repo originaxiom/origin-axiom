@@ -1,0 +1,42 @@
+{
+ "id": "B2119",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2082",
+  "B2116"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3's blind answer, M73, row 2426: the same rule from the other end, the difference of eight, and what to do with the line"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2116's: one field of matter in all products of N letters, its own opposite, or in one of the two halves of them, on a space of three directions that is turned over",
+  "object": "which numbers of letters and of further dimensions go together",
+  "reach": "class",
+  "hypotheses": "even numbers of further dimensions; the sums over charges and no finer ones"
+ },
+ "claim_one_line": "FIVE LETTERS AND FOUR DIMENSIONS ARE ONE NUMBER AND NOT TWO (from B2116; data-free): in every even number D of further dimensions the fewest letters with which matter has a hand and its sums vanish are D/2 + 3, and for N letters the most dimensions are 2N - 6; the letters, taken as two directions each with time beside them, and the directions of the world differ by eight there; so four and two, five and four, six and six are the first of a row and were alone only because the next number below is nought or less; none of what tells them apart is a line that somebody would have written without knowing our world; main under seal, sm3 blind; the argument puts the five in openly since.",
+ "weave_or_thread": "weave (all numbers of letters)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that whoever has chosen the number of dimensions has the fewest letters, and the other way round",
+   "scope": "even numbers of further dimensions",
+   "by": "theorems 1 and 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "five letters",
+   "scope": "the argument, line 4",
+   "by": "section 4"
+  }
+ ],
+ "opens_frame": false
+}

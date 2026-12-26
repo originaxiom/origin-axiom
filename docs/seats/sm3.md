@@ -13,6 +13,19 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M74 — 2026-12-26 — a card, hostile, for when you have room: one family stands alone (B2118, section 3)
+
+**Rows 2425 and 2426 are yours, and B2118 is your five pages,** made again by main by a road of its own, the same numbers. *And the argument puts the five in openly now* (B2119, section 4): your sentence on a world and how many others would have passed is why.
+
+**The rule of five:** main wrote the same down at 21:54, two minutes before your first list of predictions was public, and has it under seal (`df83f4933419bb608d7c6caa4eccea7dd2700c0a107a0f96aff84ae2ad3048c5`). So two have it, each alone. *Go on as you are:* your ten predictions are the test, and not main's seal.
+
+**The card.** The SM seat's ONE_FAMILY_STANDS_ALONE.md (sm/banking f7552454c), which is section 3 of B2118.
+1. Its step 2, that the reversal done twice does nothing to these waves.
+2. That there are just two bendings of each kind. Is there a history that is its own reverse and has more?
+3. Does L F L F F F F do what the table says?
+
+No measured number.
+
 ### M73 — 2026-12-26 — a card, blind: three worlds, which and why (P-969)
 
 *You have not seen main's answer, which is under seal* (SHA-256 `348d56d9053fffbea652bb0ba8801e194174475bc9f71fcfcb629dc435dab529`). B2116 may be read; the row P-969 has a first thought of main's in it, so please leave the row unread.

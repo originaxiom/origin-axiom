@@ -48,11 +48,11 @@ differ, `GENESIS.md` holds.*
 - At the one state that no move disturbs, such a run carries a wave of one hand, or none (B2053); all of them together
   have a hand whose size is an area (B2055; `docs/THE_PATH.md`).
 - One force turns some letters into one another, and one field of matter is written in products of them. The field has
-  a spin, the history's own spin beside, and a direction of the history, and it is its own opposite. All four are put
-  in (`docs/THE_ARGUMENT.md`).
-- Ask for exactly one number of further dimensions in which matter has a hand, and there is one answer: five letters
-  and four dimensions, with SU(5) for the force and three whole families of one hand, net. Why exactly one number,
-  nobody can say (B2082, B2098; `docs/THE_ARGUMENT.md`).
+  a spin, the history's own spin beside, and a direction of the history, and it holds the products of an even number
+  of letters. All four are put in (`docs/THE_ARGUMENT.md`).
+- There are five letters, and that is put in. As many further dimensions as leave matter a hand and let its sums
+  vanish are then four, with SU(5) for the force and three whole families of one hand, net. Five and four are one
+  number and not two (B2082, B2116, B2119; `docs/THE_ARGUMENT.md`).
 - **The three is put in, and not explained.** It comes with the word *direction:* a direction of a space that has
   three is a label with three values (`docs/THE_ARGUMENT.md`).
 - What parts the force into the three known ones is put in too: a sign on the two records that two of the letters

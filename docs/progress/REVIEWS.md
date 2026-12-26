@@ -10180,6 +10180,6 @@ looks: 0 new, 106 entries in all (every arc of the window is data-free). *Beside
 - [ ] R102-7: small ones: the template on the tenth review's reading; a trade that the scoreboard's table does not mark (owner: the builder, then cc to land; source: B2115, both readers of the code)
 - [x] R102-8: main's corrections to its own record, each at its place, and B2116 (owner: cc; source: B2115)
 - [ ] R102-9: a cold reader's session comes with the index of main's notes and the subjects of the last commits; a way to start one without them, before Review 103 (owner: cc; source: B2115, the last two readers)
-- [>] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099) (carried from R101-11) [2026-12-26, S311q: the run at `45df94c1e` has ended, 10,605 passed, 13 failed: eight by time alone, three by two true faults, mended (B2078's `six.py`, B1440's test), one by the clone, one not understood yet; they are being repeated one at a time]
+- [>] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099) (carried from R101-11) [2026-12-26, S311q: the run at `45df94c1e` has ended, 10,605 passed, 13 failed: eight by time alone, three by two true faults, mended (B2078's `six.py`, B1440's test), one by the clone, one not understood yet; they are being repeated one at a time] [2026-12-26, S311r: B1137's whole grid by itself, 216 of 216 cells the same as kept]
 
 **anchor-commit: `75530d053`**

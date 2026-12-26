@@ -49,7 +49,7 @@ The argument's lines 1 to 12 as they stood: D further dimensions, D even; three 
 ## 4. What it does to the argument
 
 - **For five letters nothing changes:** there the two ways are one (sm3, B2098, section 3), with the same force, the same three families and the same list.
-- **The word *only* does not follow from the lines as they stood.** One of these has to be put in: that matter is the half with an even number of letters; or that the letters are odd in number, *which is to say that a thing can be told from its opposite by its charges;* or that a thing and its opposite have unlike hands, which is what *four divides D* says. The page takes the first, *in the place of* the line on opposites, so that it has as many lines as before.
+- **The word *only* does not follow from the lines as they stood.** One of these has to be put in: that matter is the half with an even number of letters; or that the letters are odd in number, *which is to say that a thing can be told from its opposite by its charges;* or that a thing and its opposite have unlike hands, which is what *four divides D* says. The page takes the first, *in the place of* the line on opposites, so that it has as many lines as before. *[Since the night of the same day it takes none of them: it puts the five in openly, and the four comes with it (B2119).]*
 - *It trades a line for a line,* the page had said of the line on opposites. **The trade was not even:** it lost the answer.
 - **And one thing was on no line:** that the sums vanish. Matter with five letters has a hand in four, eight, twelve dimensions and so on; it is the sums that leave four alone. Line 4 says it now.
 

@@ -20545,7 +20545,9 @@
    "slug": "a size is how often one is met let every history count the less the larger it is and the sizes find themselves from bare counts and are those of the evenly curved surface",
    "motifs": [
     "closing",
-    "coupling"
+    "coupling",
+    "action",
+    "symplectic"
    ],
    "refs": [],
    "obstacle": "measure",
@@ -20682,6 +20684,35 @@
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "physics"
+  },
+  "B2117": {
+   "slug": "ones own kind is met now and then where the world has twice as many directions as ones trail ways on a surface sheets in four and what wanders in four as well there alone one is met and a meeting from afar is worth ever less and only just",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "selector",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "dynamics"
+  },
+  "B2118": {
+   "slug": "what parts the force also parts the families no scalar of the argument mixes them a law that hears that matters label is a direction mixes two the third comes in by what goes once round the history and the arrow with the square of it",
+   "motifs": [
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 5,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2119": {
+   "slug": "five letters and four dimensions are one number and not two in every even number of further dimensions the fewest letters are half of it and three and for so many letters the most dimensions are twice as many less six",
+   "motifs": [],
+   "refs": [],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "dynamics"
   },
   "B211": {
    "slug": "metallic arithmetic geometric faces",

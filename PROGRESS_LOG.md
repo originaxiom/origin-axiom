@@ -23469,3 +23469,19 @@ So there is a list now, with what is lying on it. And everybody has been told to
 *The same evening two of them did what they had been asked.* One said of the line that we had mended two hours before that it had been chosen by what it gives, three lines in one day until the answer stayed. It is so. And one, who had been told nothing, sat down by hand and came to the same four directions that we had sealed at twenty past seven. In fewer nothing is free. In more there is nobody to meet.
 
 0 of 19.
+
+## 2026-12-26 — Nothing was asked (S311r)
+
+We told them that nothing would be asked, and they brought more in an hour than in an afternoon of questions.
+
+One had been computing something else and saw that a number came out the same for every law it drew at random, and that should not have been. So it stopped and asked why. *A history that says the same forwards and backwards does not tell its families which way is forwards.* It is a theorem. Nobody had been looking for it.
+
+One wrote down a rule and beside it how often it would have to fail before it was no rule. It failed once more than that. It said so in the first line, drew the line closer, wrote down ten new predictions, and went to try them. We had written the same rule down two minutes earlier, in secret, and had liked it very much.
+
+One found that a crowd in which people hardly mind each other would rather be two crowds. *It is not quarrel that parts them. It is that they hardly meet.*
+
+And the five pages that had lain there since the afternoon we made again, from the beginning, without looking at how they had been made. Twelve and twenty. It took an hour. *What parts the force also parts the families.*
+
+There is one thing less on the page of the argument tonight. We had asked for a world with exactly one number of dimensions, and five and four had come out, and we had been glad. *A world has the number of dimensions that it has,* somebody wrote who had not seen what we thought. *It does not know how many others would have passed.* So the five stands there now as what it is. We put it in.
+
+0 of 19.
