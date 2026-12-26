@@ -1,0 +1,17 @@
+three ticks: is the field with a label, wave by wave, so many copies of the field with none?  (shells: 27; any three lengths, since a shell here has one)
+  one direction      = 3 copies: True | the same everywhere: 0 of one hand, 3 of the other
+  two directions     = 9 copies: True | the same everywhere: 9 of one hand, 0 of the other
+  two without order  = 6 copies: True | the same everywhere: 6 of one hand, 0 of the other
+  an area            = 3 copies: True | the same everywhere: 3 of one hand, 0 of the other
+  with a sign on the records (Q and L) and without: the same waves: True
+the tick closed flat: is a direction a ring of three, 1 + w + w^2, that the tick turns?  (shells: 11)
+  one direction      = 1 ring(s): True
+  two directions     = 3 ring(s): True
+  two without order  = 2 ring(s): True
+  an area            = 1 ring(s): True
+  a ring on the tick = the field with none on three ticks, wave by wave: True
+the tick, turn of order six: ways that leave the known forces: 60 of 243 | with nothing beside, what is left has sums that vanish: False
+  what matter may carry (pieces with the thirds 1, w, w^2, up to six each) so that the sums vanish: [(1, 1, 1), (2, 2, 2), (3, 3, 3), (4, 4, 4), (5, 5, 5), (6, 6, 6)]
+  with nothing beside, what is left, by the way the letters turn: [('L', 'e', 'the neutral one'), ('Q', 'd', 'the neutral one'), ('the neutral one', 'u')]
+  Q, u and e carry three different thirds in every one of the 60 ways: True
+against it: a smooth tube along the charge with that way round it: s = ['-1/3', '2/3'] | the sum over the letters vanishes: True | then T done twice is nothing at the two points, and one copy leaves 1 of each state: a whole family, the missing states bound to the tube
