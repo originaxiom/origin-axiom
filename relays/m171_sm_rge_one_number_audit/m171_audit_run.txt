@@ -1,0 +1,67 @@
+==============================================================================================
+M171 STRICT AUDIT: sm/banking ON_THE_WAY_DOWN.md & A_RELATION_THAT_EVERY_HISTORY_KEEPS.md
+(Strictly 0 of 19 — letters only, all strengths & matrices drawn at random)
+==============================================================================================
+
+--- T1 (Q1): EXACT CHARGE-ONLY DERIVATION OF 1-LOOP BETA & rho EXPONENTS ---
+  (n_g, n_H) | (b_1, b_2, b_3)        | c_d = (1,2,3)      | c_e = (1,2,3)      | rho exponents (p_1, p_2, p_3)
+  ------------------------------------------------------------------------------------------------
+  ( 1,  1)   | (43/30, -35/6, -29/3)  | (1/4, 9/4, 8)      | (9/4, 9/4, 0)      | (60/43, 0, 24/29)
+  ( 2,  1)   | (83/30, -9/2, -25/3)   | (1/4, 9/4, 8)      | (9/4, 9/4, 0)      | (60/83, 0, 24/25)
+  ( 3,  1)   | (41/10, -19/6, -7)     | (1/4, 9/4, 8)      | (9/4, 9/4, 0)      | (20/41, 0, 8/7) <-- SM (EXACT MATCH!)
+  ( 4,  1)   | (163/30, -11/6, -17/3) | (1/4, 9/4, 8)      | (9/4, 9/4, 0)      | (60/163, 0, 24/17)
+  ( 3,  2)   | (21/5, -3, -7)         | (1/4, 9/4, 8)      | (9/4, 9/4, 0)      | (10/21, 0, 8/7) <-- 2HDM
+
+  [Guardrail 4 ODE Benchmark]: max |g_i^2(ODE) - g_i^2(analytic)| = 1.448e-13
+
+--- T2 (Q1/Q2 + GUARDRAIL 3): EXACT MATRIX 1-LOOP RGEs ON RANDOM STRENGTHS & COMPLEX MATRICES ---
+  25 random complex UV histories (O(1) large mixing, max 2nd-largest t_i = 0.454):
+    Max Haar unitary basis-scrambling error (Guardrail 3): 2.969e-13
+    Max Long-relation relative error WITH rho:             6.106e-14  (EXACT!)
+    Min Long-relation relative error WITHOUT rho (rho=1):  8.495e-04  (O(1) BROKEN!)
+    Max Short-relation relative error WITH (rho, z):       6.748e-13  (EXACT, z > 1!)
+    Max Short-relation relative error WITH rho, NO z:      2.708e-01  (O(1) BROKEN!)
+
+--- T3 (Q2): WHAT MUST BE SMALL FOR SECTION 2's PROOF TO HOLD? ---
+  (3A) Finite d- and e-table scale y_de / y_t (self-running Y_d Y_d^dag + u_t rotation):
+    y_de / y_t | median Long rel err | max Long rel err | y_de^2 * dt
+        0.0001 |           1.290e-09 |        7.649e-09 |   5.070e-10
+        0.0010 |           8.849e-08 |        7.798e-07 |   5.070e-08
+        0.0100 |           6.574e-06 |        3.393e-05 |   5.070e-06
+        0.0300 |           1.974e-04 |        4.321e-04 |   4.563e-05
+        0.1000 |           1.460e-03 |        2.613e-03 |   5.070e-04
+        0.3000 |           6.647e-03 |        2.586e-02 |   4.563e-03
+
+  (3B) Non-zero 2nd u-kind y_c / y_t (MISSING FROM ON_THE_WAY_DOWN.md §4 TABLE!):
+     y_c / y_t | median Long rel err | max Long rel err | 1.5 * y_c^2 * dt
+        0.0001 |           3.267e-10 |        1.144e-09 |        7.605e-10
+        0.0010 |           2.183e-08 |        1.023e-07 |        7.605e-08
+        0.0100 |           2.185e-06 |        1.229e-05 |        7.605e-06
+        0.0500 |           8.115e-05 |        2.860e-04 |        1.901e-04
+        0.1000 |           3.792e-04 |        2.914e-03 |        7.605e-04
+        0.3000 |           2.390e-03 |        1.039e-02 |        6.845e-03
+
+  (3C) Non-zero neutrino Yukawa Y_nu (scale y_nu) acting on L_L:
+    y_nu =  0.01: median Long rel err = 1.872e-04, max = 5.558e-04
+    y_nu =  0.10: median Long rel err = 5.323e-03, max = 3.228e-02
+    y_nu =  0.50: median Long rel err = 1.069e-01, max = 3.110e-01
+
+  (3D) Pure 2-loop gauge perturbation (family-universal shift delta G_d ~ c * g_3^4) & Type-II 2HDM:
+    2-loop universal gauge shift: Long err at 1-loop rho = 8.954e-03, at shifted rho_eff = 4.181e-16 (absorbable into rho!)
+    Type-II 2HDM (n_H=2): err with SM 20/41 = 1.800e-03, with exact 2HDM 10/21 = 4.124e-14
+
+--- T4 (Q3): UNKNOWN COUNTING, RANDOM 8-TUPLE INEQUALITY PASS RATE & TWO-RELATION TEST ---
+  (4A) Long relation ALONE with unknown rho on 2000 random 8-tuples:
+    Fraction with >= 1 positive real root rho > 0:         2000/2000 (100.0%)
+    Fraction ALSO satisfying inequality g(rho) >= 0:       886/2000 (44.3%)
+
+  (4B) Both relations (Long + Short) with known IR (g_1, g_2, g_3, y_t) & 1 unknown scale Lambda:
+    Max parameter-free Short-test residual on 15 true histories:     1.289e-11  (0 unknowns left -> 1 GENUINE TEST!)
+    Min parameter-free Short-test residual on 15 diff-broken ctrls:  5.341e-02  (CLEANLY REJECTED!)
+
+  (4C) B2087 single-UV-strength consistency check:
+    If g_1(Lambda) == g_3(Lambda) as §1 states, (g_1(IR), g_3(IR)) ALREADY fixes dt: |dt_rec - dt_true| = 2.776e-17!
+
+==============================================================================================
+ALL M171 AUDIT TESTS T1-T4 PASSED CLEANLY (0 VIOLATIONS, STRICTLY 0 OF 19).
+==============================================================================================
