@@ -1,0 +1,19 @@
+(1) one history, act by act: share of a in either record, and the length of b over a
+    2 acts: 1.0000000 0.6666667   3.0000
+    6 acts: 0.7000000 0.6923077   1.3000
+   10 acts: 0.6976744 0.6973684   1.7674
+   14 acts: 0.6974170 0.6974063   1.2804
+   18 acts: 0.6974110 0.6974103   3.5615
+   22 acts: 0.6974105 0.6974105   2.8202
+   26 acts: 0.6974105 0.6974105   6.8202
+   the same first 4 acts: the share of a differs at most by 0.1127; the same last 4 acts: the lengths' share differs at most by 0.1126
+   the same first 8 acts: the share of a differs at most by 0.0075; the same last 8 acts: the lengths' share differs at most by 0.0099
+   the same first 12 acts: the share of a differs at most by 0.0012; the same last 12 acts: the lengths' share differs at most by 0.0006
+(2),(3) shares of all pieces of n letters
+   lengths tried 6851  how many different shares: {2: 2022, 3: 4829}  against (2) or (3): 0
+   the tick, 1 letters: {0.382: 1, 0.618: 1} (share: how many pieces have it)
+   the tick, 2 letters: {0.2361: 1, 0.382: 2} (share: how many pieces have it)
+   the tick, 3 letters: {0.1459: 1, 0.2361: 2, 0.382: 1} (share: how many pieces have it)
+   the tick, 4 letters: {0.1459: 2, 0.2361: 3} (share: how many pieces have it)
+   the tick, 5 letters: {0.0901: 1, 0.1459: 3, 0.2361: 2} (share: how many pieces have it)
+   the tick, 6 letters: {0.0901: 2, 0.1459: 4, 0.2361: 1} (share: how many pieces have it)
