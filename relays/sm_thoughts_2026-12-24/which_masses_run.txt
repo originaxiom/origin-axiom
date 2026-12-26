@@ -1,0 +1,7 @@
+sets of up to five multiplets of six letters that leave whole families: by the number of families, (u-kinds, d-kinds, e-kinds with a mass from the force):
+  1 family: [(0, 1, 1)]
+  2 families: [(0, 2, 2), (2, 0, 0)]
+  3 families: [(0, 3, 3), (2, 1, 1)]
+  4 families: [(0, 4, 4), (2, 2, 2)]
+  5 families: [(0, 5, 5)]
+sets with an odd number of families in which every u-kind has a mass: 0

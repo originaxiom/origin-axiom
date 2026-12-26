@@ -1,0 +1,11 @@
+scalars that are functions: k letters, with a direction or with nothing beside; the turn takes a letter to minus itself and a direction too, and has no sign of its own on the field
+  0 letters, beside: nothing      stand: 1 with 0 coloured and 0 weak
+  1 letter,  beside: a direction  stand: 2 with 0 coloured and 1 weak
+  2 letters, beside: nothing      stand: 1 with 0 coloured and 2 weak, 3 with 2 coloured and 0 weak
+  3 letters, beside: a direction  stand: 6 with 2 coloured and 1 weak
+  4 letters, beside: nothing      stand: 3 with 2 coloured and 2 weak
+  5 letters, beside: a direction  stand: none
+numbers that the law leaves: u-kind 1, d- and e-kinds together 4
+the table of the u-kind, up to one number: [  0  -1   1;  -1   0   0;   1   0   0]
+whatever the numbers are (500 tries): masses of the u-kind [1. 1. 0.]; the d- and the e-kinds have the same three (off by 0e+00); three different ones in 465 of 500; what the two tables leave when undone in turn: 3e-16
+why: the quarter turn about the doublet's direction, 2 to -3 and 3 to -2, goes with every table: True

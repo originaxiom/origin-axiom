@@ -1,0 +1,9 @@
+light at x = 0: forces 13, real scalars 4: one doublet
+waves against images: ['1503.025882 1503.025882', '925.500076 925.500076', '476.176787 476.176787']
+where the energy is lowest, by the two other lengths in units of the first; 0: the doublet has no value; 1: it is a sign again; between: it gives mass
+                    0.5   0.75      1    1.5      2      3      4      5      6      8     12     20
+no matter         1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000
+one family        1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000
+two families      1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  0.678  0.604  0.560  0.533
+three families    1.000  1.000  1.000  1.000  1.000  0.783  0.640  0.600  0.579  0.555  0.535  0.520
+three equal lengths, three families: energy at 0, at 1/2, at 1: -36.2  -155.1  -283.7 | bending at 0: -967.1
