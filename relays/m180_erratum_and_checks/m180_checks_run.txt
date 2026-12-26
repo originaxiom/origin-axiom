@@ -1,0 +1,31 @@
+==============================================================================
+M180 FOLLOW-UP VERIFICATION (ERRATUM, B2059 ATTACK, LINE 10B COUNT; 0 of 19)
+==============================================================================
+
+--- 1. M174 Q3 Erratum: Zero-Mode Check & Corrected B2101 Traces ---
+  Sector                             |     1    R1    R2    R3     T    M1    M2    M3 | Light (sum/8) | Net M1 (w/ force)
+  24 SU(5) force (parted)            |   120    24     0     0   -24    72     0     0 |            24 |    n/a
+  Matter (THE_ARGUMENT)              |   768     0     0     0     0     0     0     0 |            96 |    n/a
+  7D graviton (14 TT)                |    14     2     2     2     2     6     6     6 |             5 |    n/a
+  OLD BUGGY Lift 1 (no lt)           |   130   130     2     2  -130  -130    -2    -2 |             0 |    +58
+  FIXED Lift 1: 65 Om^3 * lt         |   130   130     2     2   130   130     2     2 |            66 |   -202
+  FIXED Lift 2: (33 Om^3+32 Om^1)*lt |   258     2   130   130   258     2   130   130 |           130 |    -74
+  FIXED Lift 3: 65 (Om^1+Om^3) * lt  |   520     0     0     0   520    -0    -0    -0 |           130 |    -72
+  FIXED Lift 1: c_shift=+518, worst mirror c_M=-202, pull/push ratio=26.44 >> 1.51 -> GLOBAL RUNAWAY!
+  FIXED Lift 2: c_shift=+390, worst mirror c_M=-130, pull/push ratio=22.60 >> 1.51 -> GLOBAL RUNAWAY!
+  FIXED Lift 3: c_shift=+128, worst mirror c_M=-72, pull/push ratio=38.14 >> 1.51 -> GLOBAL RUNAWAY!
+
+--- 2. Hostile Attack on B2059's Five Lines (never_three.py) ---
+  Counterexample WITHOUT same-square (both s=0 unbroken SU(5), both T_i^4 = 1!):
+    Point 1 u1 = (1/4,1/4,1/4,1/4,0): (tens,5bars)=(4, 4), tr_248(T_1^2)=-8 [Class SO(16)]
+    Point 2 u2 = (1/4,1/4,1/2,  0,0): (tens,5bars)=(2, 2), tr_248(T_2^2)=+24 [Class E_7 x SU(2)]
+    Average = (3 tens, 3 fivebars) = 3 WHOLE FAMILIES!
+  WITH same-square (2*u2 == 2*u1): ALL 4 solutions with +2 tens have EXACTLY -2 fivebars
+  -> average with (+4,+4) is ALWAYS (+3 tens, +1 fivebar) — 2-line continuous-phase closure CONFIRMED!
+
+--- 3. Line 10 Reading B (sm3 row 2443): Exact SL(2, Z_2) Fixed-Sign Census ---
+  SL(2, Z_2) census (trace mod 2, # fixed non-trivial signs) -> count: {(0, 1): 3, (1, 0): 2, (0, 3): 1}
+  Confirmed: Only 1 of 4 even-trace classes (M == I mod 2) keeps all 3 signs;
+  the other 3 even-trace classes fix ONLY 1 sign -> Reading B requires an EXTRA history restriction (10B-c)!
+
+ALL M180 CHECKS PASSED (0 VIOLATIONS).
