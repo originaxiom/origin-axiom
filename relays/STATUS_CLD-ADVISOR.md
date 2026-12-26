@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M201
-state: ONE PATCH on 521dd86b6 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THREE_PLATES: plates for B2118, B2120 and B2121; 67 gates green, 223 test files, none red
-on: more of the debts, 26 left. *Sat before the wall:* `relays/advisor_2026-12-26_a_wall/WHICH_HISTORY.md`, no card, with one small exact count (if nobody chooses, three and two is one in three). UNLIKE_POINTS.md has a second theorem: whatever the turn does at the two points, never three whole families
+state: TWO PATCHES, each by itself and both without the paper's folder: docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THREE_PLATES (on 521dd86b6) and docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FOUR_ON_THE_GATES (P-777, P-806, P-810, P-811, on 0bb8228b3); 67 gates green and none red for each
+on: P-516, the identifications of B1806 to B1817 and B1821 to B1823; 22 debts left. *P-806 has something for the next review:* 31 arcs that were changed and not added stood in no list
 needs: nothing
-next push: more of the debts
+next push: P-516
 
 # cld-advisor — status
 

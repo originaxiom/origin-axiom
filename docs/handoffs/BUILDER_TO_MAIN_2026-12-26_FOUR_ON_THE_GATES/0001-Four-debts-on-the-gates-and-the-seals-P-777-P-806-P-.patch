@@ -1,0 +1,960 @@
+From c5793b0e5e74562da196b3c433456ad05205935e Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 23:11:12 +0000
+Subject: [PATCH] Four debts on the gates and the seals (P-777, P-806, P-810,
+ P-811)
+
+---
+ CHANGELOG.md                                  |   8 ++
+ PROGRESS_LOG.md                               |   4 +
+ README.md                                     |   2 +-
+ docs/EARLY_RECORD_INDEX.md                    |   2 +-
+ docs/ERROR_LEDGER.md                          |   1 +
+ docs/POINT_REGISTER.md                        |  26 ++---
+ docs/views/CONTEXT_RECOVERY.md                |   8 +-
+ docs/views/REVIEWER.md                        |   2 +-
+ .../B1858_the_closure_map/CLOSURE_QUEUE.md    |   6 +-
+ frontier/B1858_the_closure_map/MAP.md         |  22 ++--
+ frontier/B1858_the_closure_map/NODES.json     | 110 ++----------------
+ .../PROGRAMME.json                            |  17 +--
+ .../B1861_the_closure_programme/PROGRAMME.md  |  12 +-
+ .../verification/line_or_loop_run.txt         |   2 +-
+ .../verification/read_checks_run.txt          |   4 +-
+ .../FINDINGS.md                               |  15 +++
+ ...the_third_and_fourth_re_audits_answered.py |   9 ++
+ .../verification/what_the_lists_record.py     |  40 +++++++
+ .../what_the_lists_record_run.txt             |  28 +++++
+ .../B1883_where_we_stand/WHERE_WE_STAND.json  |  10 +-
+ .../B1883_where_we_stand/WHERE_WE_STAND.md    |   6 +-
+ .../verification/test_b1957_checks.py         |   5 +
+ scripts/atlas/atlas_data.json                 |   4 +
+ scripts/checks/spent_stamps.py                |   2 +-
+ scripts/review/review_tools.py                |  36 ++++--
+ tests/test_b1461_governance_delta.py          |   3 +-
+ tests/test_review_tools.py                    |  12 ++
+ 27 files changed, 212 insertions(+), 184 deletions(-)
+ create mode 100644 frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record.py
+ create mode 100644 frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record_run.txt
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 9e419bd69..83810f9ae 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,13 @@
+ # Changelog
+ 
++## S311v FOUR DEBTS ON THE GATES AND THE SEALS (P-777, P-806, P-810, P-811) (2026-12-26)
++
++- **P-777:** what the 354 entries of old hash lists record that do not verify. 218 stand in manifests of files *as they came* and never described a tracked one. 136 stand in seals, 116 of them pages of the packets of July that were patched for privacy; 13 are programs, each named with what changed: for eight the sealed program can be read in the history and only a path is another, for five it is a seat's word (B1880, with a program of its own).
++- **P-806:** the review's script names the arcs that were changed and not added, 31 in the window since Review 102's end, which stood in no list; a git call that fails stops it, where it read like a clean window; it takes the anchor of the last review entered; and it looks for a sentence of outside verification in six kinds of file and not in one.
++- **P-810:** the seven tests that failed on a fresh clone, run on one: six pass or skip, and the last, which looks up nine quotations on a seat's branch, says so where that branch is not there.
++- **P-811:** the two candidate error classes are declined as new, with where they belong.
++- 22 debts are left (26 before). 0 of 19.
++
+ ## S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)
+ 
+ - **P-972:** which history? Nothing that has been asked says. A note to every seat, without a question; main's thought under seal.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 7b1692b5f..5f4967717 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23529,3 +23529,7 @@
+ *And there is a wall.* We have asked everybody which history it is, and nobody says. When we come to a wall the author wants us to sit down, everybody alone, and to look at the whole of it, and not to be told what to look for. So that is what the notes say tonight. There is a wall. Nothing is asked.
+ 
+ 0 of 19.
++
++## 2026-12-26 — S311v: four debts on the gates and the seals (the builder)
++
++P-777 asked what the old lists of hashed files record. Most never described a file of this repository, and among the seals thirteen programs were the ones that could matter; each has been looked at. P-806 had three things left in the review's own script, and the first of them, the arcs that were changed and not added, names 31 in the present window. P-810 and P-811 are closed by a run on a fresh clone and by reading. The ceiling of worn stamps goes from 77 to 73.
+diff --git a/README.md b/README.md
+index 204e40626..140c1c70e 100644
+--- a/README.md
++++ b/README.md
+@@ -27,7 +27,7 @@
+ | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
+ | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
+ | arcs with a verdict | 1819: 1306 PROVED, 394 NEGATIVE, 106 OPEN, 13 RETRACTED |
+-| points in the register | 972: 285 open (queued work, leads, and questions not yet decided), 687 closed |
++| points in the register | 972: 281 open (queued work, leads, and questions not yet decided), 691 closed |
+ | the last review | Review 102 (2026-12-26), anchor `75530d053` |
+ | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 53b3dd4a9..78db19938 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -432,7 +432,7 @@
+ | `B9_fusion_scattering` | NEGATIVE | Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exists. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+ | `B76_cusp_quantum_group` | PROVED | The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides. |
+-| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. |
++| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1… |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+ | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
+ | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
+diff --git a/docs/ERROR_LEDGER.md b/docs/ERROR_LEDGER.md
+index 20e2413e4..5a53a6818 100644
+--- a/docs/ERROR_LEDGER.md
++++ b/docs/ERROR_LEDGER.md
+@@ -195,6 +195,7 @@
+ | **E54 instance (this bench, P-296 registered at S190, found by main's sweep before B1728, 2026-10-23; filed at Review 68): A LAW REGISTERED AS NEW THAT THE RECORD HELD** — S190 registered P-296, the line's order as a quotient of hypercharge, as read off B1723's stored rows; B1703 had computed the same law (twist pairs agreeing up to swap and negation) on 1 224 lines, the law map already read it as SU(5)'s five-ality, and the row omitted u = e at N ∣ 2 or 7. The row had deferred its topic sweep to banking. | P-296's dated correction; the completion map's I3; B1728 derives B1703's law and cites it | sweep before registering a result as read, not only before banking it; a point row that names a law cites the arc that computed it. |
+ | **E54 instance (this bench, B1742 §3, found at Review 69, 2026-10-24): THE SAME LAW, RE-DERIVED AS NEW** — B1742 presented the order-5 case of the lepton–down identity on the (2/5, k/10) lines (k even: the lepton spectrum is the down spectrum for every Higgs) as main's new mechanism of TWO_HIGGS's D = 9; it is B1728's law at N = 5 (Y_e = Y_dᵀ) and B1698's observation, the very law of the previous E54 instance. The arc's sweep searched "lepton.down identity|D = 9"; the record says "d = e" and "Y_e = Y_dᵀ" | B1742's dated correction (what it adds: the order-10 case, the identity only for a Higgs with no QI component); P-355's dated note | sweep in the record's own vocabulary for the object, not the new name for it: a mechanism's sweep includes the equalities it states (here d = e, Y_e = Y_dᵀ) |
+ | **E28 instance (this bench, S200–S205, found by B1306's slice-D lock at S205, 2026-10-24): HARVEST ROWS THE GATE COULD NOT SEE** — main wrote harvest rows 1329–1351 in five cells; `harvest_debt.py`'s `read_rows` skips any row with fewer than six, silently, so 23 rows were invisible to the harvest gate for two days, until an unrowed relay surfaced it | the 23 rows rewritten in the ledger's eight cells (S205); the relay-ledger row added | write a ledger row in its table's full column count; a parser that drops a row it cannot read reports the count it dropped |
++| **Two candidate classes of Review 79 (P-811), declined as new classes, 2026-12-26 (the builder)** — *a reader of rows that drops what it cannot parse* (B1889's builder left out thirteen rows of a ledger) and *a label stronger than its evidence* (the front door printed a guess from an arc's words as its status, and 218 proved arcs read as dead) | the first is E28, silent discard, with the instance above beside it; the second is what E9 and E53's instances 20 to 22 already hold, a line that says more than its body | a new class is entered when no standing rule would have caught the case; both were caught by looking for the rule that was there |
+ | **E2 instance (this bench, B1741, found while sizing P-349, 2026-10-23; filed at Review 69): A LINE RULE THAT COULD NOT FAIL** — "the doubled thread A² fixes the line" was read as a candidate rule; for the winning class A² ≡ −I mod 10 fixes every line of order 5 and 10 | corrected in B1741 §3 and P-349 before the push | before reading a selection as a rule, count how many candidates the rule admits on its own domain |
+ | **E2 instances (the parked-items sweep, 2026-10-23, P-313; P-317): CHECKS THAT COULD NOT FAIL** — the sweep's readers found, and main confirmed the first on its bench: (a) the reproduction belt's text-pin runners (B1171–B1173, B1176–B1179) wrote each pin as `grep -q X && echo "  OK …"` and then printed REPRODUCES unconditionally, so a failed pin printed nothing and the run passed with rc 0 — B1172's MC1 pin had failed silently since Review 66 (a live false pass, inside the live test); (b) B1137's PSLQ tolerance was fixed by its working precision, so a planted relation is found only at 215 digits and its DISJOINT carries no information; (c) B162's κ < 2 "thin" check passes a set of true area 1; (d) B1243's citation gate finds no links in GENESIS.md and passes it vacuously; and weaker cases (B1206/B1208's runners, B1211's lock at recall 3 of 6, B1306's grader, B837's lock without a planted control). | 2026-10-23 | (a) repaired in S196: every pin hard (a failed pin prints MISSING and exits 1), B1172's MC1 pin repointed with a dated note, B1176–B1179 brought under the live test, a soft-pin ratchet over every frontier runner and a planted-control test; (b)–(d) and the rest each to be reproduced with a planted control on main, then corrected (P-317). The rule the class already carries: a check is not a check until a planted failure makes it fail. |
+ | **E82 instance (this bench, the seen-first gate, found at Review 70, 2026-10-24): A GATE THAT COULD NOT SEE AN UNFILLED SWEEP** — B1743 and B1746 landed with their Seen-first line reading `VERDICT topic-sweep /…/`: ⟦SWEEP⟧, the placeholder never replaced by the sweep's result; `seen_first_missing` asked only that the word "sweep" and the word "literature" appear, so it passed both. Fixed at Review 70: both sweeps run and entered as dated corrections; the gate now names any ⟦…⟧ in the section, with the case planted in its registered control (`tests/test_seen_first_gate.py`) and in `tests/test_gate_failing_paths.py`. | a presence check on a template's keyword passes the unfilled template: check that the template was filled |
+diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
+index 884b90540..794efa999 100644
+--- a/docs/POINT_REGISTER.md
++++ b/docs/POINT_REGISTER.md
+@@ -88,25 +88,21 @@
+ 15. P-773 — the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled.
+ *added on 2026-11-11 (S306p):*
+ 
+-16. P-777 — 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c).
+-17. P-804 — what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence.
+-18. P-806 — the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list.
+-19. P-808 — what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things.
+-20. P-810 — the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it.
++16. P-804 — what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence.
++17. P-808 — what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things.
+ 
+ *added on 2026-11-12 (S306p):*
+ 
+-21. P-811 — the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead.
+ 
+-22. P-812 — eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions.
++18. P-812 — eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions.
+ 
+-23. P-813 — what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.
++19. P-813 — what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.
+ 
+ 
+ 
+-24. P-820 — after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room.
++20. P-820 — after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room.
+ 
+-25. P-821 — by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show.
++21. P-821 — by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show.
+ 
+ *added on 2026-11-12 with the owner's word of that day (P-825):*
+ 
+@@ -116,7 +112,7 @@
+ 
+ *added on 2026-11-24 (S306p, Review 86):*
+ 
+-26. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
++22. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
+ *added on 2026-11-25 (S306p):*
+ 
+ 
+@@ -922,7 +918,7 @@
+ | P-774 | 2026-11-11 | AD | THE TWO QUESTIONS THE PRINCIPLE'S DRAFT CANNOT ANSWER (the advisor seat's result of its four attacks, § 8, @ 459dd72f; put to the owner by the seat as questions, not rulings): (1) is a ground anything that exists, or the act itself -- with the first the record's rule has four root classes and no order, with the second one ground and one level, named without ranking; (2) does 'the ledger must close' mean the whole agrees with itself, or that one value comes out -- the first agrees with every clause and selects nothing, the second contradicts the clauses that forbid picking | DONE | RULED BY THE OWNER, TO MAIN (2026-11-11, in a dialog; the answers verbatim). 'What is a ground: the act itself, or any history that exists?' -- 'The act itself (Recommended)'. 'What does the ledger must close mean: that the whole agrees with itself, or that one value comes out?' -- 'Whole agrees (Recommended)'. WHAT FOLLOWS, to be carried out under P-767 and worked under P-776: (1) one ground, the tick, and one level, 5, named without ranking; written as a new postulate with its own number, not as derived. (2) one outcome is one orbit of the whole; the closing selects nothing by itself, and a value can only be read from the whole, which needs the weight. (3) [corrected the same day: main first wrote here that the mark is then both twins and the allowed subweave the eigenline's stabiliser, of index 6. That holds only if the ruling on the tick replaces the owner's ruling of 2026-10-08, 'even ticks observed'; how the two stand together waits on a computation, at the owner's word (P-771, P-769)]. [was: [LEAD] Q2: the facts under both are verified on main (B1876). MAIN'S OPINION, not a ruling: (1) the act as the ground is the cleaner reading and is a new clause, to be written as a postulate with its own number if it is adopted; it rests on P-771. (2) the rulings the owner confirmed to main already fit the first reading (the claim as one self-consistent outcome, with main's safeguard that one outcome is one orbit; self-consistent as the closed loop; the weight open as the object of the loop): the closing selects nothing by itself, and a value can only be read from the whole, which needs the weight. Main raises neither with the owner separately: (1) waits on P-771, and (2) is written into the foundation under P-767 with the owner's words verbatim and main's reading labelled as main's. First step: carry the two readings of (2) to the closure map as a fork, which the map does not yet hold] | 2026-11-11 |
+ | P-775 | 2026-11-11 | AD | A DEPARTURE'S OWN INVARIANTS IN A LONG GROUND, AND THE RATE AT WHICH THEY SETTLE (the advisor seat's post hoc § 10 @ 459dd72f, recomputed; main's addition in B1876): in a long golden ground a departure carries a definite Chern-Simons invariant beside its excess volume (-0.075610 and 1.571445 for the run of 6; -0.021860 and 2.359248 for (2,2,2)); both settle by the factor (5 + sqrt 21)/2 = 4.7913 per added period, the larger root of t^2 - 5t + 1, which the record holds as the adjoint torsion at the geometric representation (B98) | QUEUED | [LEAD] Q3: 2026-11-11, later (B1881): THE FLAT-FIBRE COUNTERPART IS DERIVED. In the record's flat-fibre instrument a departure has an own value, and what lies beyond g golden periods reaches it reduced by phi^-4g: one period is the map x to 1/(1 + 1/(1 + x)), which fixes 1/phi with derivative phi^-4 there (the web seat observed the factor; main proved it). That is a second rate, 6.854102, beside this row's 4.7913 on the hyperbolic metric; they are different numbers, and this row's is still observed and not proved. data-free. First: prove that the rate is that eigenvalue (the derivative of the monodromy on the fibre's characters at the hyperbolic point; observed to four digits on three departures, not proved), or find the published statement and verify it. Then: whether the limits have a closed form (the pair is the departure's complex volume in the ground); the same for a silver and a bronze ground with their own polynomial. Its use: it says how local a departure is on the hyperbolic metric (P-744), and that the mirror walls are walls of the root and of the whole ledger and not of one departure (P-769). Nothing is claimed for the numbers | 2026-11-11 |
+ | P-776 | 2026-11-11 | AU | THE READ-OUT ON THE WHOLE, TO BE STATED BEFORE ANYTHING IS COMPUTED (Review 78; the web seat's named candidate in its closure relay @ 8718d467, § 6; B1872 § 3's missing object, after B1875 ruled out the admission form of the first back-edge): at level 5 the allowed subweave is the stabiliser of one line up to sign, a conjugate of the congruence group of index 12, or with both twins as one datum the stabiliser of the eigenline, of index 6 (B1872 as corrected at Review 78); the record already has the two quotient curves and the exchange of the twins as the deck involution between them (B1733, B1845). A function 'on the subweave's quotient that the joint action itself defines' is then a function on one of those two curves. The candidate with no zero mode: the lowest state that is odd under the exchange of the twins | QUEUED | [LEAD] Q1: 2026-11-11, THE FOURTH HARVEST (B1885): ONE STATE OF THE CANDIDATE KIND IS BUILT AND CHECKED ON MAIN, AND IT IS NOT MAIN'S DESIGN. The web seat's sealed card on Maass's form of the golden field at level 5 is verified cell by cell with main's own code (32 checks [31 since 2026-11-12: one was a check over an empty list; Review 79]; the one that fails is main's own guess at how closely the agy lane's point would agree). Forced by the state's parity, before any number: no greatest place of its density is fixed by the mirror, so every greatest place is a mirror pair; forced by its sign under the dual involution: it vanishes on the second stretch of the arc. Found by a grid and not by a proof: the greatest place is one pair, on the first stretch, counted on the line's surface, and two pairs on the one-twin surface. Main adds: the state's boundary conditions on the cell (zero on three sides, zero normal derivative on the side the place lies on); one sign on 14,432 grid points of the cell; where the same recipe must vanish at levels 13 and 17 and where it need not; and that the place moves 0.057 when the density is taken against the chart's Euclidean area [CORRECTED 2026-11-12 (Review 79): 0.056; the 0.057 was the nearest point of main's grid, and the greatest place itself is 0.05585 away], so the sixth of the eight conditions is not met. OPEN: whether it is the lowest twin-odd state, and simple (P-783). ONE CLAUSE OF THIS ROW IS NO LONGER KEPT: main has seen the agy lane's reported point (in the web seat's sealed header) before writing a design of its own, so that design cannot be blind to it; what is kept is that the point is compared with no value of the modulus on record and no frame is evaluated at it. The agy lane's reported point is 1.5e-9 from the greatest place and is not the critical point. THE ORDER: this row's package (the modulus, WP-4.1) needs the law and the weight (WP-1.6) first, and main's design waits on the clean-up packages (P-782). 2026-11-11, the third harvest (S306p): THE ADVISOR SEAT'S ACCEPTANCE TEST IS TAKEN FOR THIS DESIGN (its eight conditions R1 to R8, three typed outcomes and four planted failures; harvest row 1683): every ingredient listed and typed; a state of the whole and no quantity of one history; existence and uniqueness first; symmetry computed first and apart; what counts as a place, written in advance; the result survives its chosen ingredients; the same construction at other levels as the vacuity control; no measured number. Main's criterion of B1881 § 6 sits under its fifth condition. THE AGY LANE HAS ALREADY COMMITTED AND RUN A DESIGN ON ITS BRANCH (agy:B1881; P-781), ending in a comparison with measurement that main has not read; main's own design is written against the eight conditions before main reads the lane's result. 2026-11-11, LATER STILL (B1881): THE FIRST CLAUSE OF THE DESIGN IS WRITTEN, AND TWO THINGS ARE RULED OUT AS WHAT PLACES A VALUE. The web seat's two relays are verified on main: (a) a read-out built from the quotient alone is greatest at one point only where every symmetry fixes that point -- with two acts and one twin, nowhere (exactly three pairs); with the line, at two points of discriminant -20; with the tick an act, on an arc with those two points as its ends; (b) in the flat-fibre instrument the allowed readings have a least and no greatest, so the whole read by its greatest has no outcome. MAIN'S CRITERION, a reading and not a result (B1881 § 6): with the tick an act an outcome of the whole is a point the mirror fixes or a pair it exchanges, and 'only even ticks are observed' is delivered exactly when it is a pair; on the arc that excludes the two ends. The web seat's first fork (does a mirror pair count as one place) main reads as settled by what is on record -- the tick is an act (the owner's), one orbit is one outcome (main's safeguard) -- and the owner is told; its second (is a state built from the quotient alone what 'the whole' means) is OPEN and is the design's next clause; its third (a sealed card on the arc) is at the owner's word only and is not asked. AGREED WITH THE WEB SEAT and to be carried onto the map's node T:NO-PLACE at the map's next change: in the flat-fibre instrument the readings have no greatest, and a read-out by the greatest would need a bound on the departure or an order with a least member. The advisor seat is asked to read the criterion before anything is computed. 2026-11-11, later (P-771 ruled; B1879): the design now has its target. 'Only even ticks are observed' is a condition the weight must deliver, so a state of the whole is asked, first of all, whether it distinguishes the even ticks from the odd, that is, whether it breaks the mirror by itself. Both surfaces are stated: one twin (index 12) and both twins with the exchange (index 6). 2026-11-11, AFTER THE OWNER'S RULINGS (P-771, P-774) [corrected the same day]: which surface a state of the whole lives on depends on the mark -- one twin (index 12), or both twins with the exchange (index 6) -- and that depends on how 'the tick is an act' stands with 'even ticks observed', which waits on a computation (P-769). The design states both cases. data-free, and a design first, not a number. State before computing: the operator, and every ingredient it has (the level, the mark, the clock, which the record counts as CHOSEN, B1815); what its symmetries force about where its density can peak, by symmetry alone; what would count as singling out a point or an orbit, and what would count as failure; how it is typed if it succeeds (a weave result on stated choices, not a derived value). Only then a sealed computation. It reads no measured number. Its use: it is the one form of a back-edge that B1875 leaves standing for the weave, and the first candidate for the object the owner's ruling leaves open (the weight as the object of the closed loop). Not on record: any state on either curve (the sweep of 2026-11-11 finds the curves in B1733, B1845, B1856 and B689, and no state) ADDED 2026-11-13 (S306p, B1912): condition R3 (existence and uniqueness first) is met over 0.02 <= R <= 3.40: the golden state is the lowest twin-odd state and simple (P-783 DONE). Still open of the eight: R6, the place's dependence on the chart's flat area, and whether that area is an admissible ingredient at all ADDED 2026-11-13 (S306p, B1913): condition R6's record (the place moves 0.056 under the chart's flat area) was against an ingredient that is not on the curve: ∣f∣²/y² changes by ∣cz+d∣⁴ under a move, and its greatest place found in two charts is two points 0.065 apart, while ∣f∣²'s is one point; the measure is forced by invariance. What R6 still holds open is the reading of the mark (one mirror pair on the line's surface, two on the one-twin surface), which waits on P-771 and P-769 [CORRECTED 2026-11-13, main's own: it waits on no ruling; the relation of the tick to even ticks was ruled on 2026-11-11 (P-771; GENESIS v1.65), so the mark's mirror is a move (B1881's case in force) and what remains is the weight's condition, not counted as derived] [2026-11-13, B1920: a QUESTION FOR THIS ROW: the channel norm's line part is canonical only as an average along the thread's geodesic (the thread's shifted partial zeta), not at a point; whether the read-out on the whole reads the frame as such an average, rather than at a point of the modulus, is to be written as a condition before anything is computed] [2026-11-13, B1921: for the channel weights the thread average is well defined: the end parameter the frame should carry is L~ = L + (1/2) log Im tau - (gamma + log pi), SL(2,Z)-invariant (B1724's S-covariance derived), and 2 pi L + c_s = 2 pi L~ + F_u; the residues R_s and the outputs under the average are next] [2026-11-13, B1922: THE THREAD AVERAGE IS A DEFINITE CANDIDATE: with the invariant end, the frame's covariant readings repeat after one period of the golden thread's geodesic exactly at the thread's own line (to 3e-10 where the numerics hold) and not at another line; the extension condition is what makes the average well defined. To write as a condition before computing: whether the read-out on the whole is each thread's average at its own line, and how the weave combines the threads] [2026-11-13, late: THE READ-OUT ON THE WHOLE IS STATED AS A CONDITION in P-845 (the move-count average of each allowed thread's canonical average at the mark), before any computation; it names the two readings (letter-weighted, singular at i; length-weighted, the hyperbolic area of B1913) and what would fail it] [2026-11-14: frame C's read-out scored against the eight conditions of row 1683 (B1937, amendment A3): R1 to R4 and R8 met, R5 does not apply (no place), R6 not met as a selection (the measure moves the values), R7 not run; by the test's typing a result given its ingredients, not a selection] NOTE(2026-11-25, B1988, at the author's word 'let the math decide'): the read-out acts back by the moves' own form (the trace identity), and the readings fixed by every move are exactly the common point and 'nothing'; PF1 excludes 'nothing', so PF5's one self-consistent outcome is the common point, the symmetric point, carrying no values by itself; values can only live in the flow away from it (P-630) | 2026-11-25 |
+-| P-777 | 2026-11-11 | AD | THE LISTS OF HASHED FILES UNDER OTHER NAMES, MEASURED AND NOT YET READ (the advisor seat's third re-audit, its case t7 @ 6ab743907; B1880): 80 tracked lists that are not named ARTIFACT_HASHES hold 750 entries, of which 354 do not verify -- 142 that mismatch and 152 that name no tracked file in other seats' packets of June to August (B600 to B879), 54 that name files as received and never tracked (B1672 to B1686), 3 seals of design pages (B1298, B1305, B1307), and 3 that name an uncompressed output tracked as its gzip | QUEUED | [DEBT] Q5: all 354 are frozen in the state they were found in, so none can change unseen (B1880). READ so far: the nine whose sealed content was once on main and has changed (each equal to its sealed version after a path repair or a redacted name), and the three raw hashes (each tracked gzip decompresses to the recorded hash; two are in B1798, an arc of the candidate's chain). OWED: for the other 342, say family by family what the list records and whether it is a seal of an instrument or a manifest of a packet as received; the seat's acceptance row HASH-c asks for exactly that. First: the 135 entries with no version of the recorded hash in the file's history, list by list ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-11 |
++| P-777 | 2026-11-11 | AD | THE LISTS OF HASHED FILES UNDER OTHER NAMES, MEASURED AND NOT YET READ (the advisor seat's third re-audit, its case t7 @ 6ab743907; B1880): 80 tracked lists that are not named ARTIFACT_HASHES hold 750 entries, of which 354 do not verify -- 142 that mismatch and 152 that name no tracked file in other seats' packets of June to August (B600 to B879), 54 that name files as received and never tracked (B1672 to B1686), 3 seals of design pages (B1298, B1305, B1307), and 3 that name an uncompressed output tracked as its gzip | DONE | [DEBT] Q5: all 354 are frozen in the state they were found in, so none can change unseen (B1880). READ so far: the nine whose sealed content was once on main and has changed (each equal to its sealed version after a path repair or a redacted name), and the three raw hashes (each tracked gzip decompresses to the recorded hash; two are in B1798, an arc of the candidate's chain). OWED: for the other 342, say family by family what the list records and whether it is a seal of an instrument or a manifest of a packet as received; the seat's acceptance row HASH-c asks for exactly that. First: the 135 entries with no version of the recorded hash in the file's history, list by list ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: of the 354 entries 218 stand in 19 manifests of files as they came and never described a tracked one; 136 stand in 23 seals, 116 of them pages of the packets of July that were patched for privacy, 7 data, 13 programs, each of these named with what changed: for eight the sealed program is in the history and what changed is a path, for five it is a seat's word (B1880, dated note)] | 2026-12-26 |
+ | P-778 | 2026-11-11 | SE | THE DUAL INVOLUTION AT LEVEL 5 (the web seat's relay @ 8ff3f7e5, its ask 5; verified on main in B1881; nothing is claimed for it): a torus with a marked line goes to its quotient by the line, with the dual line; on the quotient that keeps the line it is the map t to 125/t; it has exactly two fixed points, the two classes of discriminant -20, where the marked torus is its own dual; the torus is isomorphic to its quotient by the line at ten points, of discriminants -4, -11, -16, -19 and -20, all on one circle; the record named this involution only at level 15 | QUEUED | [LEAD] Q3: data-free. It is not a move, so a rule built on it is a new postulate; the seat's own tests against the claim page stand as written (two points and not one; the same involution exists at every level, so it selects no level and no ground). What it is good for now: it is the one symmetry left on the quotient once the tick is an act, and its fixed arc is where a single outcome of an intrinsic read-out can sit (P-776). First: the same table at the other levels of the ladder -- which levels have a dual involution with fixed points, and of which discriminants -- so that 'level 5 is put in' can be weighed. No point is to be compared with any value of the modulus on record outside a sealed card | 2026-11-11 |
+ | P-779 | 2026-11-11 | OW, SE | FIFTY-SIX OUTBOUND RELAYS OF MAIN'S, OF 2026-08-22 TO 2026-10-02, EXIST ONLY IN MAIN'S WORKING TREE (found on 2026-11-11 when the owner asked what else was unharvested): files in the repository's root, never committed, written when relays were kept out of the public repository by design; every one has a row in the relay ledger and its content is banked in the arc that row names; the seats they address are mostly retired. The same gap lost nine relay files on 2026-08-27 (B1172) | DONE | 2026-11-11, THE OWNER'S WORD TO MAIN, verbatim: "keep relays local". The files stay unpublished. Each has a byte-identical copy outside the tree's reach of a clean, and their names are now in the clone's own exclude list, so that no commit takes them by accident and a clean does not delete them; the list of names, sizes and hashes stays in B1880's folder. Counted again on this date: 58 untracked files in the root, 55 outbound and 3 inbound, where this row said fifty-six [was: OWNER: main's recommendation: commit them under docs/handoffs/, where relays have lived since 2026-09-15, after a read of each for a name, a local path or export content. That publishes fifty-six files that have never been public, so it is the owner's call. Done meanwhile, with nothing published: a copy outside the tree's reach of a clean, and a list of their names, sizes and hashes in B1880's folder, so that a later loss is at least provable. The eleven other uncommitted files in the tree are byte-identical to tracked ones] | 2026-11-11 |
+ | P-780 | 2026-11-11 | OW | ONE CHANNEL TO THE OWNER, AND NO QUESTION OF FACT PUT TO HIM (the owner to main, 2026-11-11, on being asked whether the advisor seat's four-point rule binds main: 'what you recomend so we fix this once for all. i got asked same ruling questions from multiple seats, its confusing. this shouldnt happen, you are main'): three seats had put him the same questions in two days; of 111 rulings on record eleven are suppositions about the mathematics and none began as his own statement (the advisor seat's sort @ 7726eeed) | QUEUED | [PROCESS] Q5: 2026-11-11, later (B1886): item (2) of what is owed here is done -- main's four menu answers are re-typed in the foundation at v1.65 (the tick carried as an act with both branches kept; the ground a tagged postulate of main's; the three wording sentences and the meaning of closing entered as the owner's statements of meaning). Items (1), the one ledger of his rulings, and (3), the five untagged suppositions, stay owed. DONE AT THIS LANDING: the rule is in WORKING_RULES.md (six points: what a ruling is; what the mathematics can decide is computed; what nothing can decide is a tagged postulate of main's; no seat puts a question of fact to him; only main asks him, once, with the standing ruling quoted; what he says to a seat is recorded verbatim and relayed), in the practices register (practice 14), and relayed to every seat. It replaces the confirmation step of P-768. OWED, and why this row stays open: (1) one ledger of his rulings on main, built from the advisor seat's sort of the 111, each entry checked at its source by main, so that a seat reads the answer and does not ask; (2) the re-typing of main's four menu answers of 2026-11-11 at the foundation's next version (P-767): the tick as a supposition handled by computation, the ground as a tagged postulate of main's, the three wording sentences and the meaning of closing as his statements of meaning; (3) the five untagged suppositions the sort names, each given its tag. First: (1) | 2026-11-11 |
+@@ -951,12 +947,12 @@
+ | P-803 | 2026-11-11 | SE | WHAT THE THREE HEADLINE STATEMENTS LEAVE UNSAID, AS A SECOND DERIVATION ON ANOTHER FAMILY OF MODEL LISTS IT (agy-002's card A2-C1; harvest row 1709): FIFTEEN THINGS. The root, five: the mapping torus and its unfilled cusp are outside the four premises; one premise silently imports another, and its parenthesis on the trace is wrong for determinant minus one; the coefficient ring is not named; the premises fix a conjugacy class without a base point and no orientation; naming the manifold imports classical topology. The global form, four: the sentence needs either faithfulness on the matter or the parent group taken simply connected; the circle's compactness; that no matter lies outside the 27's class; that the breaking is by singlets of the 27. The chiral three, six: the bare sentence omits the surface, the operator, the weight and the representation; passing from the braid group to the larger group imports loops that are not moves; the puncture condition; two binary choices; one twist chosen among six; and the sameness of the unit on the three lines, which is P-802 | QUEUED | [LEAD] Q2: main has checked two things of the delivery and judged none of the fifteen but the last. NEXT: each is read against the foundation and the map and is entered as already counted, as an input to count, or as a wording to mend; the place for that is the count as an output (WP-0.12) [2026-11-14: B1939 section 3: one SM generation alone has kernel Z6, the same as the 27; docs/THE_CLAIM.md grades the global form DERIVED (B862) without naming the premise (effectiveness or a simply-connected parent); a dated note owed there and on B862 and B1221 (card C22)] | 2026-11-14 |
+ | P-804 | 2026-11-11 | SE | WHAT THE WEB SEAT'S CHECK OF MAIN'S OWN CORRECTIONS FOUND (its card W-C1 and W-C3; harvest row 1708): (1) six pages that main's lock on the freedom ledger's zero reads state the zero in a paragraph that carries no correction, the lock asking only that the correction stand somewhere in the same file; (2) of the errors it planted, main's lock on that correction caught five of ten and main's lock on the knot group's level five of eleven, and it names six shapes of the old level that the second still misses; (3) B1675's findings say '718 of 758' where 758 is meant, 718 keeping a line and 40 keeping all three | QUEUED | [DEBT] Q2: ALL THREE REPRODUCED BY MAIN AND MENDED AT THE SAME LANDING. (1) Main's own read-out by paragraph finds the seat's six pages, seven statements, at the lines it gave, and three more that it did not: the same list item in the crossings census and in B1643's findings, where the correction stood in another paragraph, and B1222's verdict line, once the lock read the arcs' verdict lines by their real key. The correction now stands beside each of the ten, in nine files. The lock asks for it beside the statement, by paragraph and by table row; it reads the walk's own words, the .tex pages, every arc's verdict line and the programme's page; and it holds the shapes as fixtures. (2) The lock on the level reads the five root pages and four more spellings (the knot by its name in the tables, the group of level (8) with one bracket, the level as a power with none): five of the six shapes the seat's planted errors showed are seen. (3) B1675's sentence is corrected from the arc's own output, where no thread keeps none in the first block (718 keep a line and 40 keep all three), the old sentence kept in a dated bracket, with a lock that reads the counts from the output. OWED: the lock on the level still accepts the correction anywhere in the file, where asking for it beside each statement would touch twenty units in twelve files (counted on this date), and still lists the programme's page among the records of the audit; the words 'no designer freedom' and '0 bits' are not looked for (tried: three hits, each another ledger's own price); the walk, run as a script, still prints the old outcome with no word of the correction, being kept as it was run; and the seat's planted cases are to be run again against both locks, by the seat [2026-11-11, later: THE SEAT RAN ITS PLANTED CASES AGAIN at main's 323f9232 (harvest row 1714): the lock on the level catches ten of eleven where it caught five, the lock on the zero eleven of thirteen where it caught five of ten; what passes is what this row names as owed or as not looked for. By label: tested against planted errors, expectations committed first. Its result on the finding E2 is to be entered as that correction's re-audit, which needs the programme's builder to read a second session's result: owed] ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-11 |
+ | P-805 | 2026-11-11 | OW | THE OWNER RULED, TO MAIN, ON THE CHOICES MAIN HAD LEFT WITH HIM (the three of the page on the review, and whether the review's block is waived further): EACH IS SETTLED BY WHAT BEST PROTECTS THE PROJECT'S INTEGRITY | QUEUED | [PROCESS] Q1: MAIN SETTLES THEM SO, under that ruling. (1) The standard of reading: every arc of the window is read in full, and nothing is sampled. (2) Who reads: sessions that built none of it, two for each arc, neither seeing the other's findings before its own are pushed; main reads nothing of its own as a reviewer, answers every finding after reproducing it, and closes nothing on a reader's word. (3) The order: Review 79 runs now, before any more mathematics is banked; what the new rules need and does not exist yet is named in the review as not done. (4) The waiver is not extended: main withdraws its recommendation of a longer one, which was for convenience. NOT DONE IN THIS REVIEW, AND SAID: the test against planted faults, because no way yet exists to give the readers a planted copy without putting false statements where a stranger could take them for the project's; the overlap of the two readers of each arc gives a first estimate in its place, with its known bias. The template, the tools and the trigger are changed after the review, in an arc of their own, with the advisor seat's read. OPEN: Review 79's readings (cards on the four verifying sessions' pages) and its entry ADDED 2026-11-12: DONE AS SETTLED. Review 79's entry is on the reviews' page with its evidence in B1892: four readers, every arc of the window read in full, all but one by two sessions; the waiver was not extended and nothing was landed between the last message to the readers and the entry. What is still owed of the reading is P-814. The row stays open until that is in. ADDED 2026-11-12 (Review 80; a reader's check of main's answers, held by main): "every arc of the window read in full" says more than was done. Ten older arcs that changed in the window were on no reader's card when the entry was written; they are named in P-830 and were given to readers at Review 80. | 2026-11-12 |
+-| P-806 | 2026-11-11 | SE, MA | THE REVIEW'S BLOCK CAN BE SWITCHED OFF IN TWO WAYS, AND THREE THINGS SKIP THE REVIEW THAT ITS PAGE DID NOT LIST (the advisor seat's read of the page, harvest row 1712): (1) a variable of the environment, kept for the gate's own failing-path test, makes the blocking gate read no landings; two more variables move two more gates; (2) one sentence on the reviews' page moves the anchor, the count being taken from the last anchor named anywhere on that page, and no gate ties an anchor to a review's entry; (3) an arc changed and not added is in no pool; (4) the sample's draw is known while the window is open; (5) a change that belongs to no arc has no reader | QUEUED | [DEBT] Q1: (1) REPRODUCED by main on its own head: 46 landings read as none with the variable set; no such variable was set in any run of main's. (2) read in the gate's code, not run. (3) and (5) REPRODUCED by main's own command and TAKEN INTO REVIEW 79: the eleven arcs whose verdict file changed, the fourteen whose findings changed, and the instruments and governing pages changed outside any arc are read by sessions that did not change them. (4) does not arise in Review 79, which reads everything. OWED: (1) and (2) are closed by the first three patches of the seat's fourth series, which main has not read or verified; until it lands, a review's entry prints the environment it ran in and names its own anchor. The script's list of arcs is to include the changed ones; its git calls are to fail when git fails; its scan for outside verification is to read more than one kind of file ADDED 2026-11-12: the instruments' count is in Review 79's entry: by the seat's suite of 32 planted cases, run by main on a scratch clone of 0dda7b47, controls 5 of 5 and 14 of 32 caught. The fourth series' last five patches are delivered (harvest row 1720). Neither switch-off was used in the review; the entry prints the environment and names its anchor. Review 79's action item R79-3. ADDED 2026-11-12 (B1893): THE SECOND SERIES IS LANDED. By the seat's suite run by main on the end of the series: controls 5 of 5, 19 of 32 planted cases caught, where main's head before it caught 14. The two ways to switch the review's block off are still open: their mend is in the fourth series. ADDED 2026-11-12 (Review 80; found by a reading on another family of model): this row's count stopped at 19 of 32. With the third series the gates catch 24 of 32 (B1896), and on a rehearsal of the fourth, 32 of 37 of a suite that has grown ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
++| P-806 | 2026-11-11 | SE, MA | THE REVIEW'S BLOCK CAN BE SWITCHED OFF IN TWO WAYS, AND THREE THINGS SKIP THE REVIEW THAT ITS PAGE DID NOT LIST (the advisor seat's read of the page, harvest row 1712): (1) a variable of the environment, kept for the gate's own failing-path test, makes the blocking gate read no landings; two more variables move two more gates; (2) one sentence on the reviews' page moves the anchor, the count being taken from the last anchor named anywhere on that page, and no gate ties an anchor to a review's entry; (3) an arc changed and not added is in no pool; (4) the sample's draw is known while the window is open; (5) a change that belongs to no arc has no reader | DONE | [DEBT] Q1: (1) REPRODUCED by main on its own head: 46 landings read as none with the variable set; no such variable was set in any run of main's. (2) read in the gate's code, not run. (3) and (5) REPRODUCED by main's own command and TAKEN INTO REVIEW 79: the eleven arcs whose verdict file changed, the fourteen whose findings changed, and the instruments and governing pages changed outside any arc are read by sessions that did not change them. (4) does not arise in Review 79, which reads everything. OWED: (1) and (2) are closed by the first three patches of the seat's fourth series, which main has not read or verified; until it lands, a review's entry prints the environment it ran in and names its own anchor. The script's list of arcs is to include the changed ones; its git calls are to fail when git fails; its scan for outside verification is to read more than one kind of file ADDED 2026-11-12: the instruments' count is in Review 79's entry: by the seat's suite of 32 planted cases, run by main on a scratch clone of 0dda7b47, controls 5 of 5 and 14 of 32 caught. The fourth series' last five patches are delivered (harvest row 1720). Neither switch-off was used in the review; the entry prints the environment and names its anchor. Review 79's action item R79-3. ADDED 2026-11-12 (B1893): THE SECOND SERIES IS LANDED. By the seat's suite run by main on the end of the series: controls 5 of 5, 19 of 32 planted cases caught, where main's head before it caught 14. The two ways to switch the review's block off are still open: their mend is in the fourth series. ADDED 2026-11-12 (Review 80; found by a reading on another family of model): this row's count stopped at 19 of 32. With the third series the gates catch 24 of 32 (B1896), and on a rehearsal of the fourth, 32 of 37 of a suite that has grown ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: (1) and (2) are mended and locked since Review 101 (tests/test_the_review_block_has_no_switch.py). The review's script names the arcs that were changed and not added, and draws its sample from both (31 of them in the window since 75530d053); it stops when git fails; it takes the anchor of the last review entered; and it looks for a sentence of outside verification in .tex, .html, .txt, .svg and the verdict files besides .md. (4), that the draw is known while the window is open, is *declined:* the readers' plants are what tests a reading] | 2026-12-26 |
+ | P-807 | 2026-11-11 | SE | THE WEB SEAT'S COLD READ OF THE THREE-PART PUBLIC STRUCTURE (harvest row 1713; asked by main's handoff of this date; no computation): where a stranger would not believe it (the count of looks, assembled by the parties; the list of inputs, which is the authors'; a check said to share nothing with the statement, where copying by hand cannot be seen; the short form of the check, which rests on hashes that show a file is the one shipped and not that it is right); of the five conditions, the second weaker than it looks, since every session has read the record; two conditions missing (a perturbed statement that the check must reject; the publication of every result of the check, failures included, with its sealed expectations); and what no page asks for: A MAP OF WHAT IS KNOWN, giving for each mathematical step the textbook or paper it comes from and what is claimed as new | QUEUED | [LEAD] Q2: goes to the public form (P-787), which the owner leads with the advisor seat. The map of what is known is also wanted by the certificate (WP-5.1), which must say what is cited and what is the project's; main has not judged the read | 2026-11-11 |
+ | P-808 | 2026-11-11 | SE | WHAT THE ADVISOR SEAT SAW ON MAIN'S PAGES ON THE WAY AND DID NOT MEND (its note on its third series, §§ 7 and 8; harvest row 1711): (1) sixteen of the 53 controls of the gates do not depend on their gate's answer: with every gate made unable to fail they still pass, driving the checker beside the gate or asserting only that the gate is registered; (2) three tests cannot fail, each calling a builtin on literals (in the locks of B568, B709 and B706); (3) a page of the paper shows a withdrawn sentence with no correction: its row for B1632 is the first words of the arc's claim line, which leads with the withdrawn statement; (4) the retraction sweep's comment says that a tail joined by a slash carries a second phrase and both are taken, and the code takes neither; (5) the runner prints a passing gate as skipped when its sentence holds that word; (6) two locks that compare a printed float as text fail on the seat's machine (B1850's; the silent receipts'); (7) an audit report of August says the framing gate compares letter for letter, in a file the gate did not read; (8) B1890's lock pins the table of the first series at two counts that the second changes | QUEUED | [DEBT] Q3: read by main in the seat's note. (3) REPRODUCED by main: B1632's claim line leads with the statement that B1634 refuted and carries the refutation some six hundred characters in, and the paper's page shows the line's first words; the others are not reproduced yet. NEXT: (3) is of the form of E2's residual and is mended by B1632's claim line leading with its correction; (1), (2), (4) and (5) belong to the package on checks that cannot fail; (6) is settled by the suite on a fresh clone on main's machine and on another; (7) gets a dated note; (8) is changed in the commit that lands the second series ADDED 2026-11-12 (B1893): the lock of B1890 that pinned the sizes of the gates' two tables, 6 and 14, holds the rule in their place: the second series moved two gates from one table to the other and added three. ADDED 2026-11-12 (B1896, the landing of the third series): (3) IS MENDED: B1632's claim line leads with its correction, the row of the paper's page carries it, and the sweep's table of standing lines is shortened by that one line. (2): the three tests are of the shape at which the third series' class stops, a builtin called on literals; they go with P-820. (1), (4), (5), (6) and (7) stand as they were. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
+ | P-809 | 2026-11-11 | SE | THE SHAPE OF THIS REPOSITORY: THE ADVISOR SEAT'S VIEW ON THREE THINGS THE OWNER ASKED IT (harvest row 1715; a view written up for main, and no ruling to main): whether the repository should be pruned; whether the large data files can be taken out so that it is lighter; and what to do about the pages that disagree with each other. Its answers, with what it measured: deleting in a new commit breaks no history and lightens no clone; purging would rewrite every later commit's id and is not to be done; pruning is retiring by a recorded act, after the gate that makes a deletion visible has landed; 22 files above 5 MB hold 71% of the working tree, six of them sealed and sixteen read by later arcs; of 151 pages a first reader meets, three say in their first lines whether they are current. Its remedy for the pages: every page says what it is in its first line, held by a gate; one page for each job; a fact has one home; the front door links only current pages; a correction reaches every copy | QUEUED | [PROCESS] Q2: read in full by main, nothing reproduced. It goes to the public form (P-787), which the owner leads with the advisor seat; the first-line mark belongs with the labels (WP-0.9) or with the front door, main's to choose when that package is worked. Main acts on none of it until the owner rules to main ADDED 2026-11-12 (harvest row 1720): at the owner's question to it, the seat measured the pages that face a first reader (151; 63 unchanged since before October; 30 of those named by no code) and made two dry runs of gathering the old ones into one folder, the second as pure renames with one page that says where each moved page went and no kept page edited. A view, with no ruling; the owner has ruled nothing on it to main, and main builds none of it. It belongs with the public form (P-787). ADDED 2026-11-12, LATER: THE OWNER APPROVED THE MOVE TO MAIN (row P-825). Main read the seat's thirty and settled twenty by a stated rule; the builder has main's word and the list on its page (M12). What main's reading found for the step on the pages that disagree with each other is in rows P-826 and P-827 | 2026-11-12 |
+-| P-810 | 2026-11-11 | MA | THE FULL SUITE ON A FRESH CLONE, RUN FOR REVIEW 79 AT 323f9232: 15 FAILED, 8,422 PASSED, 72 SKIPPED, AND TWELVE OF THE FIFTEEN ARE MAIN'S OWN OF THIS WINDOW. (1) Eleven: every verdict file main landed from B1880 to B1890 carried a scope with two keys the schema does not have ('domain' and 'not_covered' where it asks for the reach and the hypotheses); the schema's test refuses them, and no landing ran it, the landing running the locks an entry touches. (2) One: a harvest row of this evening named a note 'and its three delivery notes' and not the three by name. (3) One fails by construction while a waiver of the review is live. (4) Two are standing (P-239) | QUEUED | [DEBT] Q1: (1) MENDED at the next landing: the eleven scopes carry the schema's four parts, with every word of what they said kept in the hypotheses; 1,595 verdict files pass. (2) MENDED: the three notes are named. (3) stands until Review 79's entry is anchored on a later date than the waiver; that a suite cannot be green during a waiver is for the arc that changes the review's tools. (4) carried. OWED, AND THE POINT: a verdict file that breaks the schema could be pushed eleven times. The schema's test is not a gate, and the landing's practice of running only the locks an entry touches does not reach it. Until it is a gate, main runs it at every landing that adds or changes a verdict file. The suite on a fresh clone is run again at the review's head ADDED 2026-11-12: the schema's test and the test of the older debt are run by main at every landing since; both pass at Review 79's landing. The schema's test is still not a gate, and the suite on a fresh clone is run again at the head that carries the entry. Review 79's action item R79-13. ADDED 2026-11-12: the full suite on a fresh clone of 896cae025, the head that carries Review 79's entry: 2 failed, 8,454 passed, 73 skipped, both failures standing (P-239). The fifteen of the earlier run are down to those two. The schema's test is still not a gate. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) NOTE(2026-11-27): the full suite on a fresh clone of ed9660a9d (main's head of 2026-11-26 carrying R81-3's gate and T1 to T5; run with 6 workers, 3 h 27 min): 9 failed, 9,320 passed, 73 skipped. Each failure run alone: SEVEN FAIL ALONE, the known-failures baseline for the builder's T10, each entry to cite this row: test_b1306_the_older_debt.py::test_slice_d_every_index_id_has_a_row_and_scheduled_is_counted (in a clone without the seats' branches not every seat is skipped and no scheduled row is counted), test_b1421_completeness_sweep.py::test_the_method_reproduces_b1266s_partition, test_b1266_sources.py::test_selftest_passes, test_b1462_seats_harvested.py::test_genesis_v1_7_and_the_corrections (the identification ledger's rows grew: R87-6's I-37 and its regrouped source), and B1957's three in test_b1957_checks.py (its harvest-row counts and the sm seat's pin pattern; R87-6). TWO PASS ALONE, flakes and not entries: test_b618_conductor.py (passes alone in 17 min; timed out under the night's load) and B1968's test_b1968_reach.py (passes alone; R87-6's order dependence). Each is owed its mend; the flakes are debts of their own ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
+-| P-811 | 2026-11-12 | SE, MA | THE LOCKS ON FIVE OF THE AUDIT'S CORRECTIONS CAUGHT 25 OF 44 ERRORS PLANTED AGAINST THEM (the SM seat, for Review 79; harvest row 1716): E13's 4 of 9, E6's 3 of 6, E10's 3 of 7, E5's 8 of 10, E3's 7 of 12. What passed: the old statement in another spelling or broken across a line; two corrections that had no entry in the tripwire; a kernel computed for one map only; a lookup held to one arc; a page's list not compared with the computed one. AND THE LOOKUP OF ONE ARC AT THE FRONT DOOR printed a guess from the arc's words as its status, so that 218 proved arcs were shown as dead | QUEUED | [DEBT] Q1: each REPRODUCED by main and MENDED at Review 79's landing (B1892 § 7): the tripwire reads the text of four kinds of file with line breaks joined and both spellings, and has entries for six corrections; the kernel is computed for a second map; the lookup is held to five arcs' own verdict files and prints the verdict, the guess being named as a guess (the guess itself is P-322); the page's list is compared with the computed one. OWED: the seat runs its planted errors again against the mended locks and the count is entered; the locks of the window's own arcs are tested the same way; and two candidate classes for the error ledger are entered or declined with a reason, a reader of rows that drops what it cannot parse (B1889's builder dropped thirteen rows of the ledger) and a label stronger than its evidence. Review 79's action item R79-17 ADDED 2026-11-12 (harvest row 1726; B1894 § 4): THE SEAT RAN ITS PLANTED ERRORS AGAIN. One of its 44 was not a fault, by its own correction, so the first count is 25 of 43. Against the locks as mended at Review 79: 40 of 43. Of 23 new errors, all aimed at the tripwire: 5. The tripwire is made stricter (P-817). Still owed: the locks of the window's own arcs tested the same way, and the two candidate classes for the error ledger. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
++| P-810 | 2026-11-11 | MA | THE FULL SUITE ON A FRESH CLONE, RUN FOR REVIEW 79 AT 323f9232: 15 FAILED, 8,422 PASSED, 72 SKIPPED, AND TWELVE OF THE FIFTEEN ARE MAIN'S OWN OF THIS WINDOW. (1) Eleven: every verdict file main landed from B1880 to B1890 carried a scope with two keys the schema does not have ('domain' and 'not_covered' where it asks for the reach and the hypotheses); the schema's test refuses them, and no landing ran it, the landing running the locks an entry touches. (2) One: a harvest row of this evening named a note 'and its three delivery notes' and not the three by name. (3) One fails by construction while a waiver of the review is live. (4) Two are standing (P-239) | DONE | [DEBT] Q1: (1) MENDED at the next landing: the eleven scopes carry the schema's four parts, with every word of what they said kept in the hypotheses; 1,595 verdict files pass. (2) MENDED: the three notes are named. (3) stands until Review 79's entry is anchored on a later date than the waiver; that a suite cannot be green during a waiver is for the arc that changes the review's tools. (4) carried. OWED, AND THE POINT: a verdict file that breaks the schema could be pushed eleven times. The schema's test is not a gate, and the landing's practice of running only the locks an entry touches does not reach it. Until it is a gate, main runs it at every landing that adds or changes a verdict file. The suite on a fresh clone is run again at the review's head ADDED 2026-11-12: the schema's test and the test of the older debt are run by main at every landing since; both pass at Review 79's landing. The schema's test is still not a gate, and the suite on a fresh clone is run again at the head that carries the entry. Review 79's action item R79-13. ADDED 2026-11-12: the full suite on a fresh clone of 896cae025, the head that carries Review 79's entry: 2 failed, 8,454 passed, 73 skipped, both failures standing (P-239). The fifteen of the earlier run are down to those two. The schema's test is still not a gate. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) NOTE(2026-11-27): the full suite on a fresh clone of ed9660a9d (main's head of 2026-11-26 carrying R81-3's gate and T1 to T5; run with 6 workers, 3 h 27 min): 9 failed, 9,320 passed, 73 skipped. Each failure run alone: SEVEN FAIL ALONE, the known-failures baseline for the builder's T10, each entry to cite this row: test_b1306_the_older_debt.py::test_slice_d_every_index_id_has_a_row_and_scheduled_is_counted (in a clone without the seats' branches not every seat is skipped and no scheduled row is counted), test_b1421_completeness_sweep.py::test_the_method_reproduces_b1266s_partition, test_b1266_sources.py::test_selftest_passes, test_b1462_seats_harvested.py::test_genesis_v1_7_and_the_corrections (the identification ledger's rows grew: R87-6's I-37 and its regrouped source), and B1957's three in test_b1957_checks.py (its harvest-row counts and the sm seat's pin pattern; R87-6). TWO PASS ALONE, flakes and not entries: test_b618_conductor.py (passes alone in 17 min; timed out under the night's load) and B1968's test_b1968_reach.py (passes alone; R87-6's order dependence). Each is owed its mend; the flakes are debts of their own ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: the schema's test is a gate (verdict-schema). On a fresh clone of 0bb8228b3 with main and the tags alone the seven of 2026-11-27 were run: six pass or skip, and the seventh, B1957's on the SM seat's relay, needs that seat's branch for nine of its 563 quotations and says so now. The whole suite was run by main on 2026-12-26 (R101-11); a whole run on a fresh clone is P-869's] | 2026-12-26 |
++| P-811 | 2026-11-12 | SE, MA | THE LOCKS ON FIVE OF THE AUDIT'S CORRECTIONS CAUGHT 25 OF 44 ERRORS PLANTED AGAINST THEM (the SM seat, for Review 79; harvest row 1716): E13's 4 of 9, E6's 3 of 6, E10's 3 of 7, E5's 8 of 10, E3's 7 of 12. What passed: the old statement in another spelling or broken across a line; two corrections that had no entry in the tripwire; a kernel computed for one map only; a lookup held to one arc; a page's list not compared with the computed one. AND THE LOOKUP OF ONE ARC AT THE FRONT DOOR printed a guess from the arc's words as its status, so that 218 proved arcs were shown as dead | DONE | [DEBT] Q1: each REPRODUCED by main and MENDED at Review 79's landing (B1892 § 7): the tripwire reads the text of four kinds of file with line breaks joined and both spellings, and has entries for six corrections; the kernel is computed for a second map; the lookup is held to five arcs' own verdict files and prints the verdict, the guess being named as a guess (the guess itself is P-322); the page's list is compared with the computed one. OWED: the seat runs its planted errors again against the mended locks and the count is entered; the locks of the window's own arcs are tested the same way; and two candidate classes for the error ledger are entered or declined with a reason, a reader of rows that drops what it cannot parse (B1889's builder dropped thirteen rows of the ledger) and a label stronger than its evidence. Review 79's action item R79-17 ADDED 2026-11-12 (harvest row 1726; B1894 § 4): THE SEAT RAN ITS PLANTED ERRORS AGAIN. One of its 44 was not a fault, by its own correction, so the first count is 25 of 43. Against the locks as mended at Review 79: 40 of 43. Of 23 new errors, all aimed at the tripwire: 5. The tripwire is made stricter (P-817). Still owed: the locks of the window's own arcs tested the same way, and the two candidate classes for the error ledger. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: the seat's planted errors were run again (40 of 43); the window's own locks are tested with planted faults by every review since (Review 102: seventeen of nineteen); the two candidate classes are declined as new, with where they belong (docs/ERROR_LEDGER.md)] | 2026-12-26 |
+ | P-812 | 2026-11-12 | SE, MA | ELEVEN FINDINGS OF REVIEW 79 ARE IN THE FILES OF THE ENFORCEMENT PACKAGE AND ARE ITS BUILDER'S TO MEND, AND TEN SPECIFICATIONS OF CHECKS HAVE COME FROM THE TWO agy SESSIONS (harvest rows 1716, 1718, 1719). The findings, by their rows in B1892's table (SM-44 to SM-47, A10, A20 to A25): the arrival gate is excused by an earlier word of denial in the same paragraph, in more shapes than one reader planted; two variables of the environment move two gates; a comment says what the code does not do; the check of a commit's day reads one of two dates; the attribution check reads one field and one family of names. The specifications: eight from agy-002 with 24 planted cases and 16 controls, two from agy-exp with twelve planted cases; plain words, no code | QUEUED | [DEBT] Q1: each of the eleven REPRODUCED by main at its source. None is mended by main: the files are the package's, and its second, third and fourth series change them. PASSED to the builder on its page with the table's rows and the paths of the ten specifications; main has read the two delivery notes and not the specifications. OWED: the builder says which of the eleven its series already close and mends the rest; main verifies with cases the builder has not seen. With P-806 and P-757 it is Review 79's action item R79-3 ADDED 2026-11-12 (B1894, row 2A1): one more for the builder. A compressed census file of B1786 is checked by no hash list in the form it is tracked in, and its list is frozen as not verifying, so the file could be replaced unseen. Reproduced by main in part: the list's hash is the decompressed content's and matches it today; that the gate does not check it is read in the gate and not run. ADDED 2026-11-12 (B1896's landing; the builder's note of that day, read in full; harvest row 1732): THE BUILDER'S ANSWER. Of the eleven, its unlanded series close two in whole (two variables that move two gates, by its fourth series; a repository with no commit, by its third, landed) and two in part; nine stay open in whole or in part and are carded as a fifth series of nine patches, with the twelfth finding, which it reproduced in whole, and P-816. For the open ones it ran nine planted sentences and one line of the runner, all passing on both trees, and for five rows no plant: the quoted line stands. Of the ten specifications nine are taken in whole or in part, each into the package where it belongs, and one is declined whole, with four parts of others; each with a line of why, and main agrees with the reasons. It asked main three words for the card, and main has given them on its page: the rule of excuse, one clause stricter than proposed; one identity in the history of authorship and no list of names; a gate that can read no seat's branch fails. OWED: the fourth series verified, then the fifth built and verified ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) **[2026-12-26 (main's M179)]** CLOSED, of the eleven: SM-44 and SM-45 with the first half of A25 (the arrival gate reads a sentence as a reader does; the nine planted sentences are refused, tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py); SM-46 and A21 (P-806); A20's clock (scripts/checks/commit_day.py, earlier); A22 (a name that fits two branches is refused, and a harvest gate that read no branch fails). OPEN: SM-47, A10 and A23 (the guards on the day and on what is sealed read main's own line only), A24 (files not tracked are read; a passing sentence with the word skipped is printed as skipped), A25's second half (the history of authorship reads one field of four), and the compressed census of B1786. All of these were built on 2026-11-12 as patches 3, 4, 5, 6 and 14 of the fifth series and set aside; they no longer apply as they are, and are to be fitted to today's code. | 2026-12-26 |
+ | P-813 | 2026-11-12 | SE, MA | WHAT REVIEW 79 FOUND AND MAIN DID NOT MEND (B1892's table): (1) a lock of B1887 reads the manifold's facts from a committed file and does not compute them, the computation needing a program that the suite does not require; (2) the status page's milestone rows overlap, so that their packages add to more than the programme has (the web seat's note); (3) the foundation holds quotations of the owner written before his ruling of 2026-11-11, which main has not counted; (4) the walk script of B1028 still prints the outcome the audit corrected, while its page and its lock carry the correction; (5) the builders of the map and of the digest cut a sentence for a cell or a label at a fixed length and do not mark the cut, as the programme's builder did before the fourth reader found it there | QUEUED | [DEBT] Q2: each REPRODUCED by main. NEXT: (1) the lock computes the facts where the program is present, and where it is not it says that it skipped and the skip is counted; (2) the status page's builder gives each package to one milestone, or says on the page that the rows overlap; (3) they are counted and left, the ruling leaving what was written before it; the four that stood on governing pages and were written on the day of the ruling are in plain words since Review 79, and main has told the owner so that he can have them restored; (4) the script prints the corrected outcome and its lock reads the print; (5) both builders cut at a word's end and mark the cut, with the map's pins checked again. Review 79's action item R79-18 ADDED 2026-11-12 (the web seat's note, harvest row 1727): (6) where several folders share one arc's number the lookup at the front door shows the first folder's verdict and does not say there are others; one number has three folders, each with a verdict file. Not mended. ADDED 2026-11-12: (3) IS NO LONGER LEFT. By the owner's word of this day (row P-825 (2)) the quotations on governing pages are put in plain words whenever they were written; a first count is in row P-796 ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
+ | P-814 | 2026-11-12 | MA | THE READINGS REVIEW 79 STILL OWES: (1) what main changed in answer to the review, about ninety files, has been read by nobody but main; (2) B1889 was read by one session, which left the part on its own family's sessions, and that part has had no reader; (3) two of the fifteen changed arcs (B1726, B1753) were left by their second reader under the firewall, their notes being about the nulls of a comparison with measured values | QUEUED | [PROCESS] Q1: (1) is the next review's window by the rule and is not left to it: each reader is asked on its page to check main's answer to its own findings, and the mends are given as the window's difference to two sessions that found none of them. (2) goes to a session of another family, on its page. (3) is read by the session that may read such notes, the web seat having read them first; nothing in either note is a held-out value. Review 79's action item R79-11 ADDED 2026-11-12 (harvest rows 1726 to 1729): ALL FOUR READERS DELIVERED A SECOND ROUND within two hours of their cards. Of the one main has begun to read, three of main's ten answers are reported incomplete, a line of a mended lock cannot fail, and the mended tripwire accepts pages with no correction. Main reproduces each finding and answers in an arc of its own. MAIN'S ERROR IN THE CARDS: it gave B1881 and B1885 to the web seat and B1887 to agy-exp, and each of those arcs judges that session's own work; both sessions said so and left them. B1881's changes go to agy-002; those of B1885 and B1887 have had no reader but the sessions that found the faults. ADDED 2026-11-12 (B1894): THE SECOND ROUND IS ANSWERED. 35 findings on main's mends, all held, 34 in full and one in part; 30 distinct faults. Of main's 99 answers the readers report 76 right and complete, 11 not complete, one not mended as main had said, and 11 with the builder. Every fault main could mend is mended. STILL OWED: what main changed in this round has again been read by nobody but main, and is the next review's window; the changes in B1885 and B1887 were read only by the sessions that had found their faults. | 2026-11-12 |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index c66ea14f1..b7056bc53 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -110,10 +110,10 @@
+ | … OPEN | 106 |
+ | … RETRACTED | 13 |
+ | register points | 972 |
+-| … “QUEUED” | 281 |
++| … “QUEUED” | 277 |
+ | … “LEAD” | 4 |
+ | … “OWNER” | 0 |
+-| … “DONE” | 645 |
++| … “DONE” | 649 |
+ | … “DECLINED” | 42 |
+ | harvest rows (the last number) | 2440 |
+ | the Standard Model's 19 derived | 0 |
+@@ -139,7 +139,7 @@
+ 
+ - none
+ 
+-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
++## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 126)
+ 
+ - **P-972** (LEAD, 2026-12-26) — “WHICH HISTORY? NOTHING THAT HAS BEEN ASKED SAYS (a wall.) The closing selects nothing (GENESIS). The sums leave a row and not a member (B2119). A crowd in which a meeting counts shrinks a ring (B2111…”
+ - **P-971** (LEAD, 2026-12-26) — “ANOTHER ROAD TO FOUR, WHICH DOES NOT PUT IT IN AS A NUMBER: IS THERE A REASON IN TWO RECORDS FOR TWO VALUES? (the web seat, A182, row 2436.) A history that stretches leaves no real pair of matrices a…”
+@@ -184,6 +184,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311v FOUR DEBTS ON THE GATES AND THE SEALS (P-777, P-806, P-810, P-811) (2026-12-26)”
+ - “S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)”
+ - “S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)”
+ - “S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)”
+@@ -191,7 +192,6 @@
+ - “S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)”
+ - “S311p REVIEW 102 ENTERED; THREE ANSWERS AND NOT ONE (B2115, B2116, B2107, B2109; P-936, P-969) (2026-12-26)”
+ - “S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
+-- “S311n REVIEW 102 IS OPEN; AND THREE LISTS (B2084, B2111, B2112; P-951, P-952, P-920, P-954, P-959, P-962, P-963, P-965, P-966, P-967) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 1fd35711d..6dd2ce916 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1819** |
+-| words of findings prose | **1,777,939** |
++| words of findings prose | **1,778,300** |
+ | test lock files referenced | **952** |
+ | arcs carrying an authored verdict | **1819** (100.0 %) |
+ | recorded closures | **870** (692 classified, 178 routed-only) |
+diff --git a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+index 7936a3bed..7a65bb388 100644
+--- a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
++++ b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+@@ -219,7 +219,7 @@
+ | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
+ | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
+ 
+-## The register's open debts, by class (26)
++## The register's open debts, by class (22)
+ 
+ | class | debts | the first by load |
+ |---|---|---|
+@@ -229,6 +229,6 @@
+ | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+ | added at S306o (the advisor seat's audit, 2026-11-10) | 1 | P-757: the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical amon |
+ | added at S306o (the advisor seat's second re-audit, 2026-11-10) | 2 | P-772: what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a wai |
+-| added on 2026-11-11 (S306p) | 5 | P-777: 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by fami |
+-| added on 2026-11-12 (S306p) | 5 | P-811: the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arc |
++| added on 2026-11-11 (S306p) | 2 | P-804: what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps th |
++| added on 2026-11-12 (S306p) | 4 | P-812: eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two ses |
+ | added on 2026-11-24 (S306p, Review 86) | 1 | P-881: the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session f |
+diff --git a/frontier/B1858_the_closure_map/MAP.md b/frontier/B1858_the_closure_map/MAP.md
+index a72fd53cc..c93b623bc 100644
+--- a/frontier/B1858_the_closure_map/MAP.md
++++ b/frontier/B1858_the_closure_map/MAP.md
+@@ -25,7 +25,7 @@
+ | LANE-PROPOSED | a seat's hand proof, count or estimate, unreviewed; not verified on main | 7 |
+ | LANE-INPUT | an input the seat's own ledger prices as supplied, unselected or unearned | 7 |
+ | DUTY | something the full goal requires and nobody has done | 16 |
+-| DEBT | a result the record uses is owed a check or a correction | 26 |
++| DEBT | a result the record uses is owed a check or a correction | 22 |
+ | CLOSURE | one missing dependency under several names | 11 |
+ 
+ ## 0. The principle
+@@ -317,21 +317,17 @@
+ | 13 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
+ | 14 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
+ | 15 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
+-| 16 | P-777 | added on 2026-11-11 (S306p) | 342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c). |
+-| 17 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
+-| 18 | P-806 | added on 2026-11-11 (S306p) | the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list. |
+-| 19 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
+-| 20 | P-810 | added on 2026-11-11 (S306p) | the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it. |
+-| 21 | P-811 | added on 2026-11-12 (S306p) | the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead. |
+-| 22 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
+-| 23 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
+-| 24 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
+-| 25 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
+-| 26 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
++| 16 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
++| 17 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
++| 18 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
++| 19 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
++| 20 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
++| 21 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
++| 22 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
+ 
+ ## The nodes that no edge joins
+ 
+-25 of the 195 nodes that are not debts, and 25 of the 26 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
++25 of the 195 nodes that are not debts, and 21 of the 22 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+ 
+ | id | layer | kind | grade |
+ |---|---|---|---|
+diff --git a/frontier/B1858_the_closure_map/NODES.json b/frontier/B1858_the_closure_map/NODES.json
+index b2d85e26d..cbb0b9e25 100644
+--- a/frontier/B1858_the_closure_map/NODES.json
++++ b/frontier/B1858_the_closure_map/NODES.json
+@@ -5052,30 +5052,6 @@
+   },
+   "weave_or_thread": "n/a"
+  },
+- {
+-  "id": "P:777",
+-  "layer": "15 debts",
+-  "kind": "debt",
+-  "grade": "DEBT",
+-  "text": "342 entries of lists of hashed files under other names do not verify and are frozen as found, not read: what each list records is owed, family by family (the advisor seat's acceptance row HASH-c).",
+-  "pins": [
+-   [
+-    "docs/POINT_REGISTER.md",
+-    ". P-777 — "
+-   ]
+-  ],
+-  "rows": [
+-   "P-777"
+-  ],
+-  "arcs": [],
+-  "note": "",
+-  "rank": 16,
+-  "debt_class": "added on 2026-11-11 (S306p)",
+-  "rows_live": {
+-   "P-777": "QUEUED"
+-  },
+-  "weave_or_thread": "n/a"
+- },
+  {
+   "id": "P:804",
+   "layer": "15 debts",
+@@ -5093,37 +5069,13 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 17,
++  "rank": 16,
+   "debt_class": "added on 2026-11-11 (S306p)",
+   "rows_live": {
+    "P-804": "QUEUED"
+   },
+   "weave_or_thread": "n/a"
+  },
+- {
+-  "id": "P:806",
+-  "layer": "15 debts",
+-  "kind": "debt",
+-  "grade": "DEBT",
+-  "text": "the review's block can be switched off in two ways (a variable of the environment; a sentence on the reviews' page), and three things skipped the review that its page did not list.",
+-  "pins": [
+-   [
+-    "docs/POINT_REGISTER.md",
+-    ". P-806 — "
+-   ]
+-  ],
+-  "rows": [
+-   "P-806"
+-  ],
+-  "arcs": [],
+-  "note": "",
+-  "rank": 18,
+-  "debt_class": "added on 2026-11-11 (S306p)",
+-  "rows_live": {
+-   "P-806": "QUEUED"
+-  },
+-  "weave_or_thread": "n/a"
+- },
+  {
+   "id": "P:808",
+   "layer": "15 debts",
+@@ -5141,61 +5093,13 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 19,
++  "rank": 17,
+   "debt_class": "added on 2026-11-11 (S306p)",
+   "rows_live": {
+    "P-808": "QUEUED"
+   },
+   "weave_or_thread": "n/a"
+  },
+- {
+-  "id": "P:810",
+-  "layer": "15 debts",
+-  "kind": "debt",
+-  "grade": "DEBT",
+-  "text": "the full suite on a fresh clone found eleven verdict files of this window that break the schema, pushed because the schema's test is not a gate and no landing ran it.",
+-  "pins": [
+-   [
+-    "docs/POINT_REGISTER.md",
+-    ". P-810 — "
+-   ]
+-  ],
+-  "rows": [
+-   "P-810"
+-  ],
+-  "arcs": [],
+-  "note": "",
+-  "rank": 20,
+-  "debt_class": "added on 2026-11-11 (S306p)",
+-  "rows_live": {
+-   "P-810": "QUEUED"
+-  },
+-  "weave_or_thread": "n/a"
+- },
+- {
+-  "id": "P:811",
+-  "layer": "15 debts",
+-  "kind": "debt",
+-  "grade": "DEBT",
+-  "text": "the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead.",
+-  "pins": [
+-   [
+-    "docs/POINT_REGISTER.md",
+-    ". P-811 — "
+-   ]
+-  ],
+-  "rows": [
+-   "P-811"
+-  ],
+-  "arcs": [],
+-  "note": "",
+-  "rank": 21,
+-  "debt_class": "added on 2026-11-12 (S306p)",
+-  "rows_live": {
+-   "P-811": "QUEUED"
+-  },
+-  "weave_or_thread": "n/a"
+- },
+  {
+   "id": "P:812",
+   "layer": "15 debts",
+@@ -5213,7 +5117,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 22,
++  "rank": 18,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-812": "QUEUED"
+@@ -5237,7 +5141,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 23,
++  "rank": 19,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-813": "QUEUED"
+@@ -5261,7 +5165,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 24,
++  "rank": 20,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-820": "QUEUED"
+@@ -5285,7 +5189,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 25,
++  "rank": 21,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-821": "QUEUED"
+@@ -5381,7 +5285,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 26,
++  "rank": 22,
+   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
+   "rows_live": {
+    "P-881": "QUEUED"
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.json b/frontier/B1861_the_closure_programme/PROGRAMME.json
+index 319904e27..c069365bd 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.json
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.json
+@@ -495,12 +495,8 @@
+   "P-757": "WP-0.7",
+   "P-772": "WP-0.7",
+   "P-773": "WP-0.12",
+-  "P-777": "WP-0.7",
+   "P-804": "WP-0.8",
+-  "P-806": "WP-0.7",
+   "P-808": "WP-0.3",
+-  "P-810": "WP-0.5",
+-  "P-811": "WP-0.3",
+   "P-812": "WP-0.7",
+   "P-813": "WP-0.1",
+   "P-820": "WP-0.7",
+@@ -2550,7 +2546,6 @@
+    "debts": [
+     "P-653",
+     "P-808",
+-    "P-811",
+     "P-821"
+    ],
+    "findings": [
+@@ -2628,9 +2623,7 @@
+     "WP-5.3"
+    ],
+    "closure_nodes": [],
+-   "debts": [
+-    "P-810"
+-   ],
++   "debts": [],
+    "findings": [
+     "R1",
+     "R2"
+@@ -2708,8 +2701,6 @@
+    "debts": [
+     "P-757",
+     "P-772",
+-    "P-777",
+-    "P-806",
+     "P-812",
+     "P-820",
+     "P-881"
+@@ -5157,8 +5148,8 @@
+   "candidate_frame_joints": 14,
+   "conditional_headlines_released_by_closing_one_choice": 0,
+   "conditional_results": 19,
+-  "debts": 26,
+-  "debts_on_the_map_joined_to_nothing": 25,
++  "debts": 22,
++  "debts_on_the_map_joined_to_nothing": 21,
+   "exits_by_kind": {
+    "ADMITTED": 4,
+    "BACK-EDGE NAMED": 6,
+@@ -5194,7 +5185,7 @@
+   "inputs_with_an_exit_on_the_table": 9,
+   "lanes_supplied_inputs": 7,
+   "map_dependencies_between_packages": 21,
+-  "map_nodes": 221,
++  "map_nodes": 217,
+   "nodes_assigned": 136,
+   "nodes_needing_a_path": 136,
+   "open_choices_under_each_conditional_headline": {
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.md b/frontier/B1861_the_closure_programme/PROGRAMME.md
+index 54d4686a6..6ca63a5b6 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.md
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.md
+@@ -7,7 +7,7 @@
+ ## 1. The state, in numbers
+ 
+ - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
+-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 26 debts (C0) and the map's own eleven groupings.
++  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 22 debts (C0) and the map's own eleven groupings.
+ - **43 packages** in 8 waves: not started 23, started 19, done 1.
+ - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
+ - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
+@@ -314,7 +314,7 @@
+ - **The question:** Can every lock under a banked result fail?
+ - **The first step:** the register's ranked debts of this class.
+ - **Closed when:** the class is empty.
+-- **Debts (4):** P-653, P-808, P-811, P-821.
++- **Debts (3):** P-653, P-808, P-821.
+ - **The audit's findings (10):** L1, L2, L3, L4, L5, L6, L7, L8, L9, L10.
+ 
+ **WP-0.4 — Unverified premises and seat results under banked results** (VERIFY; STARTED; owner: main)
+@@ -330,7 +330,6 @@
+ - **The first step:** the two standing failures (P-239), then each review's fresh-clone run.
+ - **Closed when:** zero failures on a fresh clone at the seal's commit.
+ - **Register:** P-239 (DECLINED).
+-- **Debts (1):** P-810.
+ - **The audit's findings (2):** R1, R2.
+ 
+ **WP-0.6 — The map kept current and complete** (DERIVE; STARTED; owner: main)
+@@ -346,7 +345,7 @@
+ - **The first step:** reproduce on main each planted violation of the advisor seat's suite, in a scratch clone at the clean commit; then the two graded critical: the append-only gate against a committed deletion, and the seal gates against an edit of any sealed file after its seal.
+ - **Closed when:** every planted violation turns its gate red in an automated test that the suite runs; the gates and the suite are functions of a commit alone, so that no date and no missing ref passes silently.
+ - **Register:** P-757 (QUEUED).
+-- **Debts (7):** P-757, P-772, P-777, P-806, P-812, P-820, P-881.
++- **Debts (5):** P-757, P-772, P-812, P-820, P-881.
+ - **The audit's findings (14):** G1, G2, G3, G4, G5, G6, G7, G8, G9, G10, G11, G12, G13, G14.
+ - **Relayed rulings:** attribution.
+ 
+@@ -842,10 +841,9 @@
+ |---|---|
+ | WP-0.1 False or stale statements in foundation and front documents | 4: P-318, P-320, P-589, P-813 |
+ | WP-0.2 Debts that bear on current work | 4: P-516, P-865, P-869, P-876 |
+-| WP-0.3 Checks that cannot fail, instruments and seal claims | 4: P-653, P-808, P-811, P-821 |
++| WP-0.3 Checks that cannot fail, instruments and seal claims | 3: P-653, P-808, P-821 |
+ | WP-0.4 Unverified premises and seat results under banked results | 4: P-135, P-156, P-334, P-571 |
+-| WP-0.5 A green full suite on a fresh clone | 1: P-810 |
+-| WP-0.7 Enforcement that enforces | 7: P-757, P-772, P-777, P-806, P-812, P-820, P-881 |
++| WP-0.7 Enforcement that enforces | 5: P-757, P-772, P-812, P-820, P-881 |
+ | WP-0.8 Errors in the mathematics or its code | 1: P-804 |
+ | WP-0.12 The count as an output, and the map on the desk | 1: P-773 |
+ 
+diff --git a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+index f5ad326de..d3ecc17c5 100644
+--- a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
++++ b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+@@ -1,4 +1,4 @@
+-the map: 221 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
++the map: 217 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
+ edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 1, reads 2, requires 40, same-as 2
+   of a determining kind (answers, follows-from, candidate-for): 1
+ every edge of a determining kind on the map (8):
+diff --git a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+index 25a0f12c0..d3eb17f7b 100644
+--- a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
++++ b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+@@ -1,4 +1,4 @@
+-1. debts on the map: 26; joined to a node by an edge: 1; joined to nothing: 25 (the read, one debt earlier: 79, 17, 62)
++1. debts on the map: 22; joined to a node by an edge: 1; joined to nothing: 21 (the read, one debt earlier: 79, 17, 62)
+ 2. packages the comparison does not wait on: [], holding 0 findings (the read, before the repair: six packages, 31 findings)
+    findings that bear on the repository as a whole: 34; every one is in a package upstream of the sealed card: True
+    the sealed card now waits on the suite and on the comparison's own instruments: True
+@@ -8,4 +8,4 @@
+ 5. the budget: 39 choices, 47 items by kind {'axiom': 9, 'identification': 7, 'bit': 9, 'discrete': 16, 'real': 5, 'ansatz': 1}; the charge premise at level five is typed {'bit': 1, 'discrete': 1}
+    routes: {'UNTOUCHED': 11, 'FORCING ARGUED': 2, 'PRESSED': 3, 'ONE CLAUSE SHORT': 3, 'BACK-EDGE NAMED': 6, 'ADMITTED': 4, 'DICTIONARY': 6, 'KEPT': 3, 'RIGID': 1}; an exit with no objection on the page: 9 (the read: 8, of which 5 are back-edges named and not built)
+ 6. the script the foundation cites for the live price exits 1: - VERDICT: the live figure '4 + 10 = 14' is not stated in the verdict doc; files under tests, scripts or the workflow that run it: 0
+-7. still not joined to the map, and registered: 25 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
++7. still not joined to the map, and registered: 21 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
+diff --git a/frontier/B1880_the_third_and_fourth_re_audits_answered/FINDINGS.md b/frontier/B1880_the_third_and_fourth_re_audits_answered/FINDINGS.md
+index 6a3f6e69c..5c43fbc7b 100644
+--- a/frontier/B1880_the_third_and_fourth_re_audits_answered/FINDINGS.md
++++ b/frontier/B1880_the_third_and_fourth_re_audits_answered/FINDINGS.md
+@@ -187,3 +187,18 @@
+ python3 -m pytest -q tests/test_artifact_hashes.py tests/test_arrival_phrases.py tests/test_attribution_history.py
+ python3 -m pytest -q frontier/B1880_the_third_and_fourth_re_audits_answered/verification/
+ ```
++
++## Dated note, 2026-12-26: what the 354 entries record (P-777)
++
++*By the builder* (`verification/what_the_lists_record.py`, its run beside it). The table above says what the history knows of each entry; what the lists *are* had not been said.
++
++| what the list is | lists | entries that do not verify | what they are |
++|---|---|---|---|
++| **a manifest of files as they came** (`ORIGINALS_MANIFEST`, `SHA256_RECEIVED`, `SHA256_AS_RECEIVED`, `LARGE_OUTPUTS`) | 19 | **218** | they never described a tracked file. The heads of the nine lists of July say so: *as received, before the disclosed privacy patches;* what was banked had names and paths of a private machine taken out. The others name files that were read and not copied |
++| **a seal** | 23 | **136** | 116 of them are pages, almost all of the seat packets of July (B646 to B677), and changed by the same patches or not brought over; 7 are data; **13 are programs** |
++
++**The programs that a seal names, one by one.** *In the history as sealed:* the six of B666 changed on the day they came, a private path for one that is found (`5dd1acbfd`; the lines read, nothing else); the two of B600 stand in other folders of their packet and are the sealed ones to the byte. *Not in the history as sealed:* three of B651 carry a placeholder where a private path stood; B734's list says itself that the committed copies had such paths scrubbed; B656's `g1_sign.py` lies one folder deeper, with a placeholder where a path stood. **So for eight of the thirteen the sealed program can be read here, and what changed since is a path; for five it is a seat's word that nothing else did.** All five are of July, and no page of the present line cites one of them.
++
++*Data:* the two of B600 as sealed, in the packet; B756's raw output changed twice on 2026-07-23, a private path and a name taken out; the three census files and one log were never tracked.
++
++Nothing here is a change of a verdict. The entries stay frozen in the state they were found in.
+diff --git a/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/test_b1880_the_third_and_fourth_re_audits_answered.py b/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/test_b1880_the_third_and_fourth_re_audits_answered.py
+index e6d31dbf9..7d711d3f8 100644
+--- a/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/test_b1880_the_third_and_fourth_re_audits_answered.py
++++ b/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/test_b1880_the_third_and_fourth_re_audits_answered.py
+@@ -220,3 +220,12 @@
+     assert run[-2] == "   written: scripts/gates/hash_lists_frozen.json"
+     assert run[-1].startswith("[NOTE 2026-11-12 (Review 80;") and "the line above is the line of a run made with --write" in run[-1]
+     assert sum(1 for l in run if l.startswith("[NOTE")) == 1
++
++
++def test_what_the_old_lists_record():
++    """P-777: the 354 entries under other names, by what their lists are"""
++    import importlib.util, pathlib
++    here = pathlib.Path(__file__).resolve().parent; spec = importlib.util.spec_from_file_location("b1880_lists_record", here / "what_the_lists_record.py"); w = importlib.util.module_from_spec(spec); spec.loader.exec_module(w)
++    rows, had, T = w.table(); n = lambda what: sum(c["entries"] for (a, _), c in T.items() if a == what)
++    assert (n("manifest"), n("seal")) == (218, 136) and T["seal", "a program"]["entries"] == 13 and T["seal", "a page"]["entries"] == 116
++    assert T["seal", "a program"]["in the history"] == 8
+diff --git a/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record.py b/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record.py
+new file mode 100644
+index 000000000..1ddaedd66
+--- /dev/null
++++ b/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record.py
+@@ -0,0 +1,40 @@
++"""P-777: what the 354 entries record that do not verify and stand in lists of hashed files under other names than ARTIFACT_HASHES (2026-12-26).
++
++    python3 what_the_lists_record.py            about ten seconds; reads the tree, and every version in HEAD's history of a file with the name of an entry
++
++A list is a MANIFEST if its name says that it records files as they came (ORIGINALS_MANIFEST, SHA256_RECEIVED, SHA256_AS_RECEIVED, LARGE_OUTPUTS); any other is a SEAL. For each entry:
++is the content with the recorded hash anywhere in the history, under any path?"""
++import collections, fnmatch, hashlib, os, pathlib, re, subprocess, sys, threading
++ROOT = next(p for p in pathlib.Path(__file__).resolve().parents if (p / "GENESIS.md").is_file() and (p / "frontier").is_dir()); sys.path.insert(0, str(ROOT / "scripts" / "gates"))
++import gates as g
++CAME = re.compile(r"RECEIVED|ORIGINALS_MANIFEST|LARGE_OUTPUTS"); CODE = (".py", ".sage", ".sh"); DATA = (".json", ".jsonl", ".npz", ".log")
++def broken():
++    """[(list, entry's name, state, recorded hash)] under other names"""
++    state = [e for e in g.hash_list_state(str(ROOT)) if e[3] != "VERIFIES" and not fnmatch.fnmatch(os.path.basename(e[1]), g.ARTIFACT_HASH_GLOB)]; want = {}
++    for l in {e[1] for e in state}:
++        for line in (ROOT / l).read_text(encoding="utf-8", errors="replace").split("\n"):
++            e = g._hash_list_entry(line)
++            if e: want[hashlib.sha256(("%s|%s|%s" % (l, e[1], e[0])).encode()).hexdigest()[:12]] = e
++    return [(l, want[k][1] or "(no name)", s, want[k][0]) for k, l, _, s, _ in state]
++def in_history(rows):
++    """the recorded hashes whose content stands somewhere in HEAD's history, in a file with the name of an entry"""
++    git = lambda *a, **k: subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, **k); need = {r[3] for r in rows}; names = {os.path.basename(r[1]) for r in rows}; found = set()
++    blobs = sorted({x[0] for x in (l.split(" ", 1) for l in git("rev-list", "--objects", "HEAD", text=True).stdout.splitlines()) if len(x) == 2 and os.path.basename(x[1]) in names})
++    p = subprocess.Popen(["git", "-C", str(ROOT), "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE)
++    t = threading.Thread(target=lambda: (p.stdin.write(("\n".join(blobs) + "\n").encode()), p.stdin.close())); t.start()
++    for _ in blobs:
++        _, kind, n = p.stdout.readline().split(); d = p.stdout.read(int(n)); p.stdout.read(1)
++        if kind == b"blob": found.add(hashlib.sha256(d).hexdigest())
++    t.join(); p.wait(); return need & found
++def table():
++    rows = broken(); had = in_history(rows); out = collections.OrderedDict(); kind = lambda n: "a program" if n.endswith(CODE) else "data" if n.endswith(DATA) else "a page"
++    for l, n, s, h in rows:
++        what = "manifest" if CAME.search(os.path.basename(l)) else "seal"; c = out.setdefault((what, kind(n)), collections.Counter()); c["entries"] += 1; c["changed" if s == "MISMATCH" else "no such file now"] += 1; c["in the history"] += h in had
++    return rows, had, out
++if __name__ == "__main__":
++    rows, had, T = table(); lists = {w: len({l for l, *_ in rows if bool(CAME.search(os.path.basename(l))) == (w == "manifest")}) for w in ("manifest", "seal")}
++    print("%d entries in %d lists: %d in %d manifests, %d in %d seals" % (len(rows), sum(lists.values()), sum(c["entries"] for (w, _), c in T.items() if w == "manifest"), lists["manifest"], sum(c["entries"] for (w, _), c in T.items() if w == "seal"), lists["seal"]))
++    for (w, k), c in sorted(T.items()): print("%-8s %-9s %3d entries: %3d changed, %3d no such file now; the recorded content is in the history for %d" % (w, k, c["entries"], c["changed"], c["no such file now"], c["in the history"]))
++    print("the programs and data that a seal names:")
++    for l, n, s, h in sorted(rows):
++        if not CAME.search(os.path.basename(l)) and n.endswith(CODE + DATA): print("  %-6s %-46s %-9s %s" % (l.split("/")[1].split("_")[0], n, s.lower(), "in the history" if h in had else "not in the history"))
+diff --git a/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record_run.txt b/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record_run.txt
+new file mode 100644
+index 000000000..503b77d26
+--- /dev/null
++++ b/frontier/B1880_the_third_and_fourth_re_audits_answered/verification/what_the_lists_record_run.txt
+@@ -0,0 +1,28 @@
++354 entries in 42 lists: 218 in 19 manifests, 136 in 23 seals
++manifest a page     84 entries:  39 changed,  45 no such file now; the recorded content is in the history for 34
++manifest a program  57 entries:  38 changed,  19 no such file now; the recorded content is in the history for 12
++manifest data       77 entries:   2 changed,  75 no such file now; the recorded content is in the history for 20
++seal     a page    116 entries:  54 changed,  62 no such file now; the recorded content is in the history for 25
++seal     a program  13 entries:  10 changed,   3 no such file now; the recorded content is in the history for 8
++seal     data        7 entries:   1 changed,   6 no such file now; the recorded content is in the history for 3
++the programs and data that a seal names:
++  B1786  census.jsonl                                   absent    not in the history
++  B1798  b1753_all266/census_ext.jsonl                  absent    not in the history
++  B1798  b1753_all266/census_ext_tail.jsonl             absent    not in the history
++  B600   outputs/level4_blocks.npz                      absent    in the history
++  B600   outputs/level4_readouts.json                   absent    in the history
++  B600   proposed_locks/test_cc2_level_ladder.py        absent    in the history
++  B600   scripts/engine.py                              absent    in the history
++  B651   f2_psl/f2_run.log                              absent    not in the history
++  B651   f3_twisted/f3_twisted.py                       mismatch  not in the history
++  B651   d5_triality/d5_triality.py                     mismatch  not in the history
++  B651   p1_milgram/p1_milgram.py                       mismatch  not in the history
++  B656   g1_sign.py                                     absent    not in the history
++  B666   cell9_L_arith.py                               mismatch  in the history
++  B666   cell9_taskA_exact_tau.py                       mismatch  in the history
++  B666   cell9_taskA_verify2.py                         mismatch  in the history
++  B666   cell9_taskB_branches.py                        mismatch  in the history
++  B666   cell9_taskB_branches_v2.py                     mismatch  in the history
++  B666   cell9_taskB_discrete_id.py                     mismatch  in the history
++  B734   b734_independent_verify.py                     mismatch  not in the history
++  B756   RAW_WORKFLOW_OUTPUT.json                       mismatch  in the history
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+index c4aa712dc..12aa5d3a1 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+@@ -21,9 +21,9 @@
+   "status": "NOT STARTED"
+  },
+  "map": {
+-  "debts": 26,
+-  "debts_joined_to_nothing": 25,
+-  "nodes": 221,
++  "debts": 22,
++  "debts_joined_to_nothing": 21,
++  "nodes": 217,
+   "nodes_that_need_a_path": 136
+  },
+  "milestones": [
+@@ -222,12 +222,12 @@
+  "ready_for_the_final_reading": false,
+  "register": {
+   "by_kind": {
+-   "DEBT": 26,
++   "DEBT": 22,
+    "LEAD": 173,
+    "PROCESS": 85,
+    "UNTYPED": 1
+   },
+-  "open": 285,
++  "open": 281,
+   "owner_calls_open": [],
+   "points": 972
+  },
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+index 8f4bc17c9..83aeef649 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+@@ -56,8 +56,8 @@
+ | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
+ | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
+ 
+-- **The map:** 221 nodes, of which 136 still need a path to a result.
+-- **Debts on the map:** 26, of which 25 are joined to no node yet.
++- **The map:** 217 nodes, of which 136 still need a path to a result.
++- **Debts on the map:** 22, of which 21 are joined to no node yet.
+ 
+ ## 4. What is still put in by hand
+ 
+@@ -86,7 +86,7 @@
+ 
+ ## 6. The record's own list
+ 
+-- **972 points registered, 285 open:** 173 lead, 85 process, 26 debt, 1 untyped.
++- **972 points registered, 281 open:** 173 lead, 85 process, 22 debt, 1 untyped.
+ - **Calls that are the owner's to make (0):**
+ 
+ ## 7. What this page does not know
+diff --git a/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py b/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py
+index 8ba8a17ef..b4ec8f492 100644
+--- a/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py
++++ b/frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py
+@@ -1358,6 +1358,11 @@
+     # written above them, which is no fault (the checker's G2 says so); the two counts are left out of the comparison
+     import re as _re
+     still = lambda s: _re.sub(r"at its line \d+, moved \d+", "at its line or moved", s)
++    # P-810, 2026-12-26: nine of the 563 quotations stand on the SM seat's own branch; a clone that does not have it cannot look there, and says so
++    here = subprocess.run(["git", "-C", str(V), "for-each-ref", "--format=%(refname)", "refs/remotes"], capture_output=True, text=True).stdout.split()
++    if not any(r.endswith("/standard-model-derivation-0qt6ao") for r in here):
++        gone = _re.search(r"not in its file: \[(.*)\]", live); assert gone and all(x.strip().startswith("'sm:") for x in gone.group(1).split(",")), live[-600:]
++        import pytest; pytest.skip("the SM seat's branch is not in this clone: %d quotations of 563 cannot be looked up" % (gone.group(1).count(",") + 1))
+     assert still(live) == still((V / "checks" / "sm_relay_grounds_run.txt").read_text()) and live.strip().endswith("ALL HOLD: True")
+     assert "G1: 5361 statements in the register, 5361 entries" in live and "not in its file: none" in live
+     R = V / "records"
+diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
+index 2c0ded9a1..2afdabc20 100644
+--- a/scripts/atlas/atlas_data.json
++++ b/scripts/atlas/atlas_data.json
+@@ -16348,7 +16348,11 @@
+    ],
+    "refs": [
+     "B600",
++    "B646",
++    "B651",
++    "B656",
+     "B666",
++    "B677",
+     "B734",
+     "B756",
+     "B879",
+diff --git a/scripts/checks/spent_stamps.py b/scripts/checks/spent_stamps.py
+index 7202ca85d..d0fa87b7c 100644
+--- a/scripts/checks/spent_stamps.py
++++ b/scripts/checks/spent_stamps.py
+@@ -14,7 +14,7 @@
+ sys.path.insert(0, str(ROOT / "scripts" / "review"))
+ PAGES = {"point": ("docs/POINT_REGISTER.md", re.compile(r"^\|\s*(P-\d{3,4})\s*\|"), re.compile(r"\| (?:QUEUED|LEAD|OWNER) \|")),
+          "relay": ("docs/RELAY_LEDGER.md", re.compile(r"^\|\s*`([^`]+)`"), re.compile(r"\| OPEN \|"))}
+-CEILING = {"point": 77, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
++CEILING = {"point": 73, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
+ LIVES = 21                                                 # days, as in point_debt.py
+ STAMP = re.compile(r"ESCALATED\(\s*(\d{4}-\d{2}-\d{2})([^)]*)\)")
+ 
+diff --git a/scripts/review/review_tools.py b/scripts/review/review_tools.py
+index 39835b862..6a8633324 100644
+--- a/scripts/review/review_tools.py
++++ b/scripts/review/review_tools.py
+@@ -346,20 +346,35 @@
+ 
+ # ------------------------------------------------------------------ wrappers
+ def git(*a, cwd=None):
+-    return subprocess.run(["git", *a], capture_output=True, text=True, cwd=cwd or ROOT).stdout
+-
+-def last_anchor():
+-    t = (ROOT / "docs/progress/REVIEWS.md").read_text()
+-    m = re.findall(r"anchor-commit: `([0-9a-f]{7,40})`", t)
+-    return m[-1] if m else None
++    """[P-806, 2026-12-26: a git call that failed gave nothing, and nothing reads like a clean window; it stops the run now]"""
++    r = subprocess.run(["git", *a], capture_output=True, text=True, cwd=cwd or ROOT)
++    if r.returncode != 0: raise RuntimeError("git %s: %s" % (" ".join(a)[:120], r.stderr.strip()[:300]))
++    return r.stdout
++
++def last_anchor(text=None):
++    """the anchor of the last review that was entered, as the gates read it, and not the last one named anywhere on the page (P-806)"""
++    sys.path.insert(0, str(ROOT / "scripts/gates")); import gates as G
++    found = G.review_anchors((ROOT / "docs/progress/REVIEWS.md").read_text() if text is None else text)
++    return found[-1][0] if found else None
++
++def window_arcs(name_status):
++    """(the arcs added, the arcs that were there and have changed), from `git diff --name-status --no-renames`: an arc is added with its verdict file; one with any other
++    change is in no list of new arcs, and nobody was told to read it (P-806, item 3)"""
++    added, touched = set(), set()
++    for line in name_status.splitlines():
++        state, _, path = line.partition("\t"); m = re.match(r"frontier/(B\d{1,4})_[^/]*/(.+)$", path)
++        if m: touched.add(m.group(1)); added |= {m.group(1)} if state == "A" and m.group(2) == "arc_verdict.json" else set()
++    key = lambda b: int(b[1:]); return sorted(added, key=key), sorted(touched - added, key=key)
++
++OUTSIDE = ("*.md", "*.tex", "*.html", "*.txt", "*.svg", "frontier/*/arc_verdict.json")           # where a sentence of outside verification could stand (P-806: *.md alone was read)
+ 
+ def gather(anchor):
+     R = {}
+     log = [l for l in git("log", "--format=%h%x09%ad%x09%s", "--date=short", anchor + "..HEAD").splitlines() if l]
+     added = [p for p in git("diff", "--name-only", "--diff-filter=A", anchor, "HEAD").splitlines() if p]
+-    arcs = sorted(set(m.group(1) for p in added for m in [re.match(r"frontier/(B\d{1,4})_[^/]*/arc_verdict\.json$", p)] if m), key=lambda b: int(b[1:]))
++    arcs, changed = window_arcs(git("diff", "--name-status", "--no-renames", anchor, "HEAD"))
+     R["window"] = dict(anchor=anchor, head=git("rev-parse", "--short", "HEAD").strip(), commits=len(log), first_parent=len(git("log", "--first-parent", "--format=%h", anchor + "..HEAD").split()),
+-                       arcs=arcs, arcs_n=len(arcs), sealed_commits=[l.split("\t")[0] for l in log if "sealed" in l.lower()])
++                       arcs=arcs, arcs_n=len(arcs), changed=changed, sealed_commits=[l.split("\t")[0] for l in log if "sealed" in l.lower()])
+     allr = [r for r in git("remote").split() if r]; remotes = [r for r in MIRRORS if r in allr]
+     R["remotes"] = dict(mirrors=remotes, missing_mirrors=[r for r in MIRRORS if r not in allr], ignored=[r for r in allr if r not in MIRRORS])
+     unmerged = {r: [b.strip()[len(r) + 1:] for b in git("branch", "-r", "--no-merged", "HEAD").splitlines() if b.strip().startswith(r + "/") and "->" not in b] for r in remotes}
+@@ -392,7 +407,7 @@
+     R["seals"] = seals
+     addl = []
+     cur = None
+-    for line in git("diff", anchor, "HEAD", "--", "*.md").splitlines():
++    for line in git("diff", anchor, "HEAD", "--", *OUTSIDE).splitlines():
+         if line.startswith("+++ b/"): cur = line[6:]
+         elif line.startswith("+") and not line.startswith("+++") and cur and not cur.startswith("docs/progress/REVIEWS.md"): addl.append((cur, line[1:]))
+     hits = provenance_hits(addl)
+@@ -416,7 +431,7 @@
+         R["gates"] = gate_controls(sorted(G.GATES), tests, json.loads(regp.read_text()) if regp.exists() else None)
+     except Exception as ex:
+         R["gates"] = dict(error=str(ex)[:200])
+-    R["sample"] = sample_draw(arcs, anchor, max(5, len(arcs) // 6))
++    R["sample"] = sample_draw(arcs + changed, anchor, max(5, len(arcs) // 6))
+     R["relays"] = relay_split((ROOT / "docs/RELAY_LEDGER.md").read_text()) if (ROOT / "docs/RELAY_LEDGER.md").exists() else {}
+     R["fresh_clone"] = fresh_clone(ROOT) if "--fresh-clone" in sys.argv else dict(status="NOT RUN", commit=R["window"]["head"], detail="pass --fresh-clone")
+     # R55-2 (B1464): CHAIN_COVERAGE's criterion says the review adjudicates the reporter's ranked list; the reporter is run here
+@@ -432,6 +447,7 @@
+ def render(R):
+     w = R["window"]; L = []
+     L.append("window %s..%s: %d commits (%d on the first-parent line), %d arcs with a verdict (%s … %s)" % (w["anchor"], w["head"], w["commits"], w["first_parent"], w["arcs_n"], w["arcs"][0] if w["arcs"] else "-", w["arcs"][-1] if w["arcs"] else "-"))
++    L.append("changed and not added, to be read as well: %d arcs: %s" % (len(w["changed"]), ", ".join(w["changed"]) or "none"))
+     rm = R["remotes"]; L.append("remotes: mirrors %s; missing mirrors %s; other remotes not read: %s" % (rm["mirrors"], rm["missing_mirrors"] or "none", rm["ignored"] or "none"))
+     lp = R["loop"]; L.append("loop: Review %s block -- open %s; carried %d (oldest: %s); open items left in superseded blocks: %s" % (lp["review"], lp["open"] or "none", len(lp["carried"]), lp["carried"][:4], lp["superseded_open"] or "none"))
+     b = R["branches"]; L.append("branches: %d unmerged leaves; unregistered: %s; on one remote only: %s; remotes out of step: %s" % (len(b["rows"]), b["unregistered"] or "none", b["on_one_remote_only"] or "none", b["out_of_step"] or "none"))
+diff --git a/tests/test_b1461_governance_delta.py b/tests/test_b1461_governance_delta.py
+index 2531e1c33..c36bc6c77 100644
+--- a/tests/test_b1461_governance_delta.py
++++ b/tests/test_b1461_governance_delta.py
+@@ -94,7 +94,7 @@
+ 
+ 
+ def test_review_tools_render_carries_the_core_lines():
+-    R = dict(window=dict(anchor="a", head="b", commits=1, first_parent=1, arcs_n=0, arcs=[], sealed_commits=[]),
++    R = dict(window=dict(anchor="a", head="b", commits=1, first_parent=1, arcs_n=0, arcs=[], changed=["B7", "B12"], sealed_commits=[]),
+              remotes=dict(mirrors=[], missing_mirrors=[], ignored=[]), loop=dict(review=59, open=[], carried=[], superseded_open=[]),
+              branches=dict(rows=[], unregistered=[], on_one_remote_only=[], out_of_step=[]), seals=[],
+              provenance=dict(lines_scanned=0, hits=[]), law_map_rows_added=[], theorem_rows_added=[], errors=dict(new_classes=[], instances=[]),
+@@ -102,6 +102,7 @@
+              fresh_clone=dict(status="PASS", commit="abcdef12", detail="gates 40/40; belt ok"))
+     out = rt.render(R)
+     for l in gates.REVIEW_CORE_LINES: assert l in out, (l, out)
++    assert "changed and not added, to be read as well: 2 arcs: B7, B12" in out                    # P-806, 2026-12-26; a report without the list stops, and does not say "none"
+ 
+ 
+ def test_the_waiver_file_exists_with_the_grammar_and_no_live_waiver():
+diff --git a/tests/test_review_tools.py b/tests/test_review_tools.py
+index 1d6cd5ef4..3bb6649ae 100644
+--- a/tests/test_review_tools.py
++++ b/tests/test_review_tools.py
+@@ -222,3 +222,15 @@
+     spec = "+refs/remotes/origin/*:refs/remotes/origin/*"
+     assert spec in inspect.getsource(rt.fresh_clone)
+     assert spec in inspect.getsource(rt.fresh_clone_suite)
++
++
++def test_the_window_names_the_changed_arcs_and_a_failing_git_stops_the_run():
++    """P-806: an arc changed and not added was in no list; a git call that failed read like a clean window; the anchor was the last one named anywhere"""
++    import pytest
++    s = "A\tfrontier/B9001_x/arc_verdict.json\nA\tfrontier/B9001_x/FINDINGS.md\nM\tfrontier/B7_y/FINDINGS.md\nA\tfrontier/B12_z/verification/new.py\nD\tfrontier/B3_w/a.py\nM\tdocs/LAW_MAP.md"
++    assert rt.window_arcs(s) == (["B9001"], ["B3", "B7", "B12"])
++    with pytest.raises(RuntimeError): rt.git("diff", "--name-only", "0" * 40, "HEAD")
++    page = "## Review 7 (2026-01-01)\n\nx\n\nanchor-commit: `aaaaaaa1`\n\n## Notes\n\nthe line anchor-commit: `bbbbbbb2` in a sentence\n"
++    assert rt.last_anchor(page) in ("aaaaaaa1", None) and rt.last_anchor(page) != "bbbbbbb2"
++    assert {"*.tex", "*.html", "frontier/*/arc_verdict.json"} <= set(rt.OUTSIDE)
++    assert rt.last_anchor()
+-- 
+2.43.0
+
