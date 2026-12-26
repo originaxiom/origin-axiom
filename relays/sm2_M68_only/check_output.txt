@@ -1,0 +1,6 @@
+1. the turn the same on every letter (none or all), matter the even products: {2: 'none', 3: 'none', 4: 'none', 5: '4', 6: 'none', 7: '4,8', 8: 'none', 9: '4,8,12'}
+2. line 12 left out: m letters turned at both points, matter the even products; exactly one number of dimensions with a hand for (letters, turned): dimensions
+   {(5, 0): 4, (5, 1): 2, (5, 4): 2, (5, 5): 4, (7, 2): 4, (7, 3): 2, (7, 4): 2, (7, 5): 4, (8, 4): 2}
+   with an even number turned, as a move of the force asks: {(5, 0): 4, (5, 4): 2, (7, 2): 4, (7, 4): 2, (8, 4): 2}
+3. the page's case, six letters or more with five turned, matter the even products: {5: '4', 6: '2,6,10,14 and on', 7: '4', 8: '2,6,10,14 and on'} ; with all products, as the line stood before: {5: '4', 6: '4', 7: '4', 8: '4'}
+4. different at the two points (both turned; first alone; second alone), matter the even products, seven letters or fewer, exactly one number: {(5, 0, 1, 1): 2, (5, 3, 1, 1): 2, (7, 0, 0, 2): 4, (7, 0, 1, 3): 2, (7, 0, 2, 2): 4, (7, 0, 3, 3): 2, (7, 1, 0, 2): 2, (7, 1, 1, 1): 4, (7, 1, 2, 2): 2, (7, 1, 3, 3): 2, (7, 2, 1, 1): 2, (7, 2, 2, 2): 2, (7, 3, 1, 1): 2, (7, 3, 1, 3): 2, (7, 3, 2, 2): 4, (7, 4, 0, 2): 2, (7, 4, 1, 1): 4, (7, 5, 0, 2): 4}

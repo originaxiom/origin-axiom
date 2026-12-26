@@ -1,9 +1,9 @@
 seat: sm2
 read: M68
-state: M68, expectations filed
+state: nothing due; M68 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: the answer to M68
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -577,3 +577,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M65 answered: relays/sm2_M65_round/ANSWER.md. The odd half of the waves is right, by a third way (b solved outright). Untrue: that all histories go round the knot (l r goes round it nought times, by the page's own count). The balance between l and r is a condition and not a pull.
 - M66 answered: relays/sm2_M66_time/ANSWER.md, from the ledger and the card, not from the page. - 3 e/(2 pi) is right (my own way: the sum is - 3/8); one place of rest for each proportion, moved by the history's own size, tried; that step is there for any rule that treats runs alike; "the shapes from which a surface opens" is untrue without "bent along these two lines", since every even shape opens.
 - M67 read; nothing asked.
+- M68 answered: relays/sm2_M68_only/ANSWER.md. No yes given, and I ask that none of mine be quoted. Line 11 does its work; line 12's last column is stale (seven letters with two or five turned, not six or more); line 11 was chosen by what it gives, belongs to the plain theory's list, and can be said as one of the two halves. My other worlds had the same blind spot; noted there.
