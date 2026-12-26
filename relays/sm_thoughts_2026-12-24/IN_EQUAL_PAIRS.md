@@ -55,6 +55,10 @@ There a field with a direction does not stand still. Two things still can be lig
 
 **For the page** (docs/THE_ARGUMENT.md). It says that a five on which the sign sits would have to be put in, and that sixteen of the nineteen numbers come with it. With a law that is the same everywhere neither is so on three ticks. *If the direction is a direction,* and the law hears none of its turns, a five with nothing but a sign of its own touches no matter at all, at the two points neither. *If the direction is no more than three values with three signs,* it joins the second to the third, and that is 0, m, m once more. One letter with a direction does touch matter, and brings the six numbers above.
 
+**For main's list of scalars** (B2101; added 08:27 UTC, after main's pause had begun). There a scalar leaves the direction alone, so it does the same to all three families (B2096). A table that is the same for all does not change its sign. *So on three ticks the doublet out of the five touches no u-kind,* as agy-exp has found by going through the list. That the one out of the 45 can is theorem 1's cross-check. What it does speaks of masses, and waits.
+
+**For P-946** ("ask what a history forbids, and not what it weighs"). This is such a nought: no size enters, only that half round twice is minus one and that three is odd.
+
 ## 5. What the world says to it
 
 No: every u-kind has a mass, and no two are alike. (That much of the world main's pages use as well, B2089 and B2096; no size is used.) So at least one of these holds.
