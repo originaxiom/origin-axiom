@@ -75,7 +75,7 @@ its parity. For even N, four and up, every k stands. For odd N just those stand 
 - **The split.** Two lines here and two there. If it could be shown that a history *has* to be read up to the half-turn, it would be one against two (P-910).
 - **The three.** The history has places for it (B2067, B2076, B2080) and no reason.
 
-**So as a way to save choices the history has cost six and saved none.** And the two savings of which this line was most glad, that the five and then the four went off the list (B2065, B2075), are the plain theory's as well: no history is needed for them. To be ahead of the plain theory at all the history would have to pay for seven of the ten, or lose lines of its own (sm3).
+**So as a way to save choices the history has cost six and saved none.** *[Five since the same evening, by the notes in sections 3 and 4: fifteen beside ten, or fourteen beside nine. Where this page says sixteen, or six more, it is the count of that afternoon.]* And the two savings of which this line was most glad, that the five and then the four went off the list (B2065, B2075), are the plain theory's as well: no history is needed for them. To be ahead of the plain theory at all the history would have to pay for seven of the ten, or lose lines of its own (sm3).
 
 ## 4. The five need not be the history's own level
 
@@ -95,7 +95,7 @@ It asks only what the end costs, and the end was chosen so that both roads reach
 
 ## 6. What stands against this page
 
-1. *What is one choice?* Three readers cut alike, and all three know the board. Somebody from outside might cut otherwise; the difference would stay near six.
+1. *What is one choice?* Three readers cut alike, and all three know the board. Somebody from outside might cut otherwise; the difference would stay near six; it is five now.
 2. The plain theory needs something that carries the sign of line 8, a fold or a further field. On the board the half-turn does it, and brings creases with it. Neither is charged.
 3. One more phase is free of anomalies on both roads, 5 on the one, 1 on the ten and -3 on the five-bar. That it is not gauged is charged to neither (sm3).
 4. If the level goes, the light world is the same on every history. That is a strength where nobody wants to choose, and a weakness where somebody wants to learn which one it is.

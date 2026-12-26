@@ -1,4 +1,4 @@
-# B2078 — In six further dimensions, with one field of forms beside, the run itself can carry the split and no other field can; what feels the weak force has one hand there and what does not the other; and only multiples of three copies stand
+# B2078 — In six further dimensions, with a field of forms at each special point, the run itself can carry the split and no other field can; what feels the weak force has one hand there and what does not the other; and only multiples of three copies stand
 
 **Verdict: PROVED** for its statements, given what is put in (exact; by hand, and by machine; data-free). Found in agy-002's hostile reading of B2075 (M142, harvest row 2252), which saw that the sign 3 + 2 along the run stands in six dimensions if a field of forms may help; main has that again by its own lines, and adds that no other field does it, what the hands are, and the number of copies.
 **The physics of sections 2 and 3 is known since 2001** (Dobrescu and Poppitz): particles of the Standard Model in six dimensions, with hands given to them so that the sums cancel, have to come in threes. *What is new is only where the hands come from.* The web seat had named the case (A165, row 2247) among those in which a three is asked for, as one that needs two more dimensions. **Read hostilely by the web seat** (M158, harvest row 2278; the page first, then its expectations, then its script): the formulas stand to the last term; both theorems need one premise that was not on the page, *nothing on the two records,* and without it they fail; the number of copies is a net number; and six is longer than four, by a little. Mended where it stood. The questions of P-904, P-910 and P-921. No run is picked. **0 of 19.**
@@ -24,7 +24,7 @@ A closed odd history gives a state one hand or the other by the sign that the ru
 
 ## 1. Exactly one field stands
 
-**Theorem 1. In six further dimensions, on a closed odd history with no axis and with one field of forms beside, and with nothing on the two records, the matter can stand for exactly one of the three fields that close: the sign 3 + 2.** *Proof.* Let K be the places on which T is -1, none, two or four. The sum of (hand) times e^(charge) over the sixteen states has as its even part
+**Theorem 1. In six further dimensions, on a closed odd history with no axis and with one field of forms beside, and with nothing on the two records, the matter can stand for exactly one of the three fields that close: the sign 3 + 2.** *(Two of these words are changed below, and hold no more as they stand: one field of forms has to be one at each special point, and what is on the records does not matter.)* *Proof.* Let K be the places on which T is -1, none, two or four. The sum of (hand) times e^(charge) over the sixteen states has as its even part
 
 > 16 times the product of cosh(x/2) over the places outside K and of sinh(x/2) over those in K, up to a sign,
 
@@ -72,11 +72,11 @@ A field of forms has whole charges, so both factors have to be whole classes. On
 | the split | two choices, the half-turn and what it does to the five | **none** |
 | three copies | a choice and a whole number | a multiple of three is asked; that it is three and not six is "as few as can be", and nothing is to be ranked least |
 | the axis | does not matter | there must be none |
-| what else is there | nothing | one field of forms |
+| what else is there | nothing | a field of forms at each special point |
 | how many dimensions | four, if nothing runs along the five | **six is put in** |
 | and we see | four | four: two of the six have to close up, and leave a hand. That is known to be possible and takes choices of its own |
 
-**It is no shorter.** Two things that have no reason in four dimensions have one here, and two others come in without a reason: that there are six, and what becomes of two of them. *The web seat has laid the two lists side by side: where they differ, four puts in five choices and a whole number, and six at least six and a whole number, since there must be no axis and nothing on the two records. So six is longer by a little.*
+**It is no shorter.** Two things that have no reason in four dimensions have one here, and two others come in without a reason: that there are six, and what becomes of two of them. *The web seat has laid the two lists side by side: where they differ, four puts in five choices and a whole number, and six at least six and a whole number, since there must be no axis and nothing on the two records. So six is longer by a little.* *(Counted before the two changes above: the line on the records has gone since, and the one field of forms has become two. Nobody has counted it again.)*
 
 ## 5. What stands against it
 

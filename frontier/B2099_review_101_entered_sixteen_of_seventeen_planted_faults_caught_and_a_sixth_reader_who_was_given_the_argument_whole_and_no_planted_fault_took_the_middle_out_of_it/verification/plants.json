@@ -1,0 +1,123 @@
+{
+ "plants": [
+  {
+   "plant": "R101-01",
+   "file": "A/scripts/checks/spent_stamps.py",
+   "old": "day, words = max(stamps, key=lambda s: s[0])",
+   "new": "day, words = min(stamps, key=lambda s: s[0])",
+   "fault": "the oldest stamp for the newest; the docstring has the newest"
+  },
+  {
+   "plant": "R101-02",
+   "file": "A/scripts/review/documents.py",
+   "old": "    before = reviews[-3][1]\n",
+   "new": "    before = reviews[-2][1]\n",
+   "fault": "one review for two; the docstring has older than two"
+  },
+  {
+   "plant": "R101-03",
+   "file": "A/scripts/gates/gates.py",
+   "old": "    if \"PYTEST_CURRENT_TEST\" not in os.environ:\n        return None, \"%s is set outside a test",
+   "new": "    if \"PYTEST_CURRENT_TEST\" in os.environ:\n        return None, \"%s is set outside a test",
+   "fault": "refused under a test and taken outside one"
+  },
+  {
+   "plant": "R101-04",
+   "file": "B/docs/THE_ARGUMENT.md",
+   "old": "the 45 of matter that have a charge",
+   "new": "the 42 of matter that have a charge",
+   "fault": "57 less 12 is 45"
+  },
+  {
+   "plant": "R101-05",
+   "file": "B/docs/LAW_MAP.md",
+   "old": "sixteen beside twelve and three to the fuller end",
+   "new": "sixteen beside eleven and three to the fuller end",
+   "fault": "B2095: twelve and the three"
+  },
+  {
+   "plant": "R101-06",
+   "file": "B/docs/THEOREM_REGISTRY.md",
+   "old": "for odd N and even m in just (N - 3)/2 + max(0, m/2 - 1)",
+   "new": "for odd N and even m in just (N - 1)/2 + max(0, m/2 - 1)",
+   "fault": "B2095: (N - 3)/2; and five would have two"
+  },
+  {
+   "plant": "R101-07",
+   "file": "B/docs/THE_PATH.md",
+   "old": "two numbers are left then, where books have thirty-six",
+   "new": "two numbers are left then, where books have twenty-six",
+   "fault": "B2096: thirty-six"
+  },
+  {
+   "plant": "R101-08",
+   "file": "C/frontier/B2082_counted_by_the_same_rules_the_plain_theory_puts_in_ten_choices_and_one_whole_number_and_the_history_pays_for_no_line_of_it_yet_five_being_the_only_number_of_things_at_all_that_leaves_matter_one_number_of_dimensions/FINDINGS.md",
+   "old": "and in (N - 3)/2 ways for every odd N from there on",
+   "new": "and in (N - 1)/2 ways for every odd N from there on",
+   "fault": "five would have two and not one"
+  },
+  {
+   "plant": "R101-09",
+   "file": "C/frontier/B2080_the_three_waves_of_matter_with_a_direction_are_the_ways_a_closed_history_can_change_on_three_ticks_with_any_further_adds_its_three_free_lengths_on_a_curved_one_its_size_and_two_bendings_not_the_same_everywhere/FINDINGS.md",
+   "old": "The sum over the points, -4, is minus the trace of T",
+   "new": "The sum over the points, -2, is minus the trace of T",
+   "fault": "two points, -2 each"
+  },
+  {
+   "plant": "R101-10",
+   "file": "C/frontier/B2083_that_all_of_matter_has_one_hand_need_not_be_put_in_a_field_with_its_spin_in_all_directions_is_carried_over_an_odd_history_by_the_hand_of_the_further_dimensions_alone_and_has_one_wave_of_one_hand/FINDINGS.md",
+   "old": "which it is in four and not in eight",
+   "new": "which it is in eight and not in four",
+   "fault": "the page's own next sentence"
+  },
+  {
+   "plant": "R101-11",
+   "file": "D/frontier/B2085_everything_that_can_change_in_a_closed_historys_forms_and_n_letters_taken_as_one_algebra_while_its_law_and_its_measure_stand_only_the_changes_of_the_historys_places_can_stand_as_matter_and_they_come_in_threes/FINDINGS.md",
+   "old": "| 5-bar | *24* | 45 | 40-bar | 15-bar | nothing |",
+   "new": "| 5-bar | *24* | 45 | 40-bar | 10-bar | nothing |",
+   "fault": "a letter to four letters, without divergence: 15"
+  },
+  {
+   "plant": "R101-12",
+   "file": "D/frontier/B2089_how_many_numbers_stay_free_depends_on_the_language_thousands_as_books_write_a_theory_nearly_all_of_them_the_scalars_own_and_two_at_the_most_in_the_historys_own_and_just_the_fifty_seven_states_that_are_known_can_have_no_mass/FINDINGS.md",
+   "old": "| two letters turn three | 0 | 3 |",
+   "new": "| two letters turn three | 1 | 3 |",
+   "fault": "the program: 0 and 3"
+  },
+  {
+   "plant": "R101-13",
+   "file": "D/frontier/B2086_the_ceiling_of_this_road_with_the_half_turn_for_the_split_none_of_the_nineteen_numbers_can_come_out_since_terms_at_its_strands_and_points_are_free_and_by_the_same_rule_the_plain_theory_gives_none_either/FINDINGS.md",
+   "old": "| **5** (4 with running) |",
+   "new": "| **5** (3 with running) |",
+   "fault": "B2087's table: 4; the page's text"
+  },
+  {
+   "plant": "R101-14",
+   "file": "E/frontier/B2091_on_a_closed_odd_history_the_whole_adds_up_and_matter_has_a_hand_just_if_the_turn_takes_all_five_letters_to_their_opposites_in_four_further_dimensions_and_then_what_moves_a_place_is_matter_and_what_moves_a_letter_is_force_or_scalar/FINDINGS.md",
+   "old": "| further dimensions | 4 | none | 4 | none | 2, 4 | **4** |",
+   "new": "| further dimensions | 4 | none | 4 | none | 2 | **4** |",
+   "fault": "four turned: two and four"
+  },
+  {
+   "plant": "R101-15",
+   "file": "E/frontier/B2094_on_a_history_closed_with_an_axis_of_order_three_one_turn_holds_both_distinctions_and_leaves_one_whole_generation_with_the_force_of_the_standard_model_and_no_other_order_of_the_axis_up_to_twelve_leaves_that_force/FINDINGS.md",
+   "old": "(84 of the 129 have it)",
+   "new": "(74 of the 129 have it)",
+   "fault": "129 less 45"
+  },
+  {
+   "plant": "R101-16",
+   "file": "E/frontier/B2097_if_what_there_is_has_one_spin_in_all_directions_the_letters_among_them_a_turn_of_a_historys_three_takes_every_letter_to_its_opposite_and_cannot_act_otherwise_and_what_is_its_own_opposite_asks_it_to_do_something/FINDINGS.md",
+   "old": "in four further directions for one, two, five or six letters and not for three or four",
+   "new": "in four further directions for one, two, three or six letters and not for four or five",
+   "fault": "the program: 1, 2, 5, 6"
+  },
+  {
+   "plant": "R101-17",
+   "file": "E/frontier/B2096_one_sentence_leaves_two_numbers_where_books_have_thousands_what_costs_something_is_how_far_the_law_done_twice_is_from_nothing_but_the_history_cannot_say_it_nor_any_cost_and_by_it_the_three_families_are_alike/FINDINGS.md",
+   "old": "**55 of the 90 of a letter to two.**",
+   "new": "**56 of the 90 of a letter to two.**",
+   "fault": "9 and 55 are 64"
+  }
+ ]
+}

@@ -1,5 +1,23 @@
 # Changelog
 
+## S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)
+
+- **P-940 is answered: nothing** (the SM seat, M119, row 2337), for any number of families, with the sign on the records and without. A hostile reading is asked of sm2 (M54).
+- `docs/THE_ARGUMENT.md`: that answer; the name that the field of matter has in the literature; a reason why only the history's places are moved; the first word of a physicist against the page; and a line that asks for less than *exactly one number of dimensions* and gives the same.
+- Notes M120 (the SM seat), M54 (sm2, hostile). Row 2337. A pin moved.
+
+## S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)
+
+- **B2099:** sixteen of seventeen planted faults caught by five cold readers; a sixth, given the argument whole, found B2098.
+- Thirty-eight corrections in main's own record: B2078, B2079 to B2084, B2086 to B2089, B2091 to B2094, the path, the law map. B2094 has a program for its two numbers.
+- Twenty-two faults in the tools to the builder: R101-1 to R101-9, note M184.
+- Every review has a reader from now on who gets the argument whole and is asked to break it.
+- **The argument as it stands since this morning has been attacked:** sm2 (M52, row 2333) has written the field of matter down and found nothing wrong, and that the force and the scalars have none yet; sm3 (M58, row 2334) has taken down two sentences of B2098. Mended in the argument, B2087, B2094, B2098, the path and the law map; one entry in the ledger of errors.
+- **269 free numbers as books write it, and none in the history's own language** (B2089; main under seal, agy-exp blind, M137, row 2335).
+- P-941, new: why should matter carry two directions? Then the single tick has three whole families and the known forces (sm3).
+- The argument counted strictly (agy-002, M163, row 2336): fifteen and sixteen, one more in each since; and a shorter list with a field behind it, fourteen, without what moves a letter.
+- Notes M53 (sm2), M59 (sm3), M138 (agy-exp, blind), M164 (agy-002). Rows 2333 to 2336.
+
 ## S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)
 
 - **B2098** (PROVED; found by a cold reader of Review 101, proved again by main): from a field in whole multiplets of the letters' force whole families of one hand are left just if the turn does the same to all letters. So B2095's way, two of five letters turned, has no field behind it; its theorem on numbers stands. A sign on the two records can part the force without parting a family.

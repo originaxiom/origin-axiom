@@ -27,3 +27,7 @@ def test_every_order():
     assert all(sorted(e.rule(n)) == [(0, 0, 0, 0, 0), (0, 0, 0, 1, n - 1)] for n in range(4, 61))
 def test_plate_and_seals():
     import plate_every_order as p; assert '\n'.join(p.svg()) + '\n' == (HERE.parent/'figures'/'two-times-and-six.svg').read_text(encoding='utf-8'); files = sorted((HERE/'sealed').glob('*.md')); assert len(files) == 2 and all(hashlib.sha256(f.read_bytes()).hexdigest() in PAGE for f in files)
+def test_the_numbers_of_the_list():
+    """343 with one family and 485 with three put in, by B2095's program on this page's list; twelve of the 45 are the force's own kind"""
+    import numbers_of_the_list as n; assert n.numbers(False) == [343, 485, 82, 214] and all(x in PAGE for x in ('343', '485')); rows = n.the_list(True) + n.the_list(False); assert not n.the_list(False) and {r[0]: sum(r[2].values()) for r in rows} == {'letters, one to 1, on the constant': 12, 'letters, one to 3, on the constant': 10, 'letters, one to 0, on the volume': 2, 'letters, one to 2, on the volume': 18, 'letters, one to 4, on the volume': 3}
+    r = subprocess.run([sys.executable, '-B', str(HERE/'numbers_of_the_list.py')], capture_output=True, text=True, timeout=120); assert r.returncode == 0 and r.stdout == (HERE/'numbers_of_the_list_out.txt').read_text(encoding='utf-8')

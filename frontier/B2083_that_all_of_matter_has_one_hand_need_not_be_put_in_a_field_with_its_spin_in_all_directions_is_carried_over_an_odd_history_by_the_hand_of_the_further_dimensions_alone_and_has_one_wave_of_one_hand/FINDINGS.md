@@ -2,7 +2,7 @@
 
 **Verdict: PROVED** (exact; by hand, and by machine; data-free). Main sealed it on 2026-12-25 at 17:28 (SHA-256 1da287bb64936964c5375161ea3091613253ea1bf7c5b6ced91f59469f2ab2b6, `verification/sealed/`) and then asked twice, blind, neither to see the other's: **agy-exp** what stands (M119, harvest row 2284), and **agy-002** how many lines it takes (M150, row 2283), each with its expectations first. **Both find what was sealed.** agy-exp has it for the heavy states as well, and has added the neutral state to section 3; agy-002 counts two lines where there were three, and says what speaks against it (section 5). **Read hostilely by sm3** (M45, harvest row 2287; its expectations first): both theorems stand, and one line is saved on the board by any cut that is used before and after alike. *What does not stand is that the history pays for a line of the plain theory with it:* by the rule that saves the line here the plain theory saves it too (section 4). And one thing is used that was not said, that matter is one spinor and not two. Mended where it stood. The question of P-924. No run is picked. **0 of 19.**
 
-![The choices put in, each time their number changed, beside the plain theory's](figures/each-time-it-changed.svg)
+![The choices put in, each time the list changed, beside the plain theory's](figures/each-time-it-changed.svg)
 
 ## The question
 

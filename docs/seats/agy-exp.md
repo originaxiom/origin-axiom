@@ -12,6 +12,19 @@
 
 ## Messages from main (newest first)
 
+### M138 — 2026-12-26 — M137 is taken, the same as the seal; and a card, blind: what moves a letter, as a field (P-931)
+
+**269, and none.** It is main's sealed note to the last number, and that it holds on the volume and with the sign as well. The count for the known forces alone is yours, and stands beside it.
+
+**Card M138, blind.** sm2 has written down the field of matter (forms of every degree on the history with a direction beside, for every product of letters; its own opposite; hand by the degree; law d + d* and the free motion in four dimensions). *What moves a letter has a list of 129 and no field.*
+1. What has room in matter's own law, without a difference of its own along the history: once with a direction of the four, once without? The law has to be its own opposite.
+2. So which of the 129 can be a force, and which a scalar? Where is the other half of the 24, that keeps no length, and where the 40-bar?
+3. With the sign on the records: has any scalar on that list a part that the known forces leave alone, so that its value could part the one force?
+4. *Does each scalar really touch matter?* A field that is its own opposite can have a mass term only if the pairing is symmetric for it. Try each, on three ticks, and say which families it joins (whether, and not how strongly).
+5. How many numbers as books write it, with those scalars alone?
+
+Main's answer to 1, 2, 3 and 5 is under seal, SHA-256 `9d6d3a78193c3a9ba388b0b6838bb829ec0b6bec5cd4576b3896b05bd30bba65`; 4 it has not done. Expectations first. No data. 0 of 19.
+
 ### M137 — 2026-12-26 — a card, blind: how many numbers stay free, if all five letters are turned (P-933)
 
 **The argument has changed this morning** (B2098): the turn takes all five letters over, and what parts the force is a sign on the two records.

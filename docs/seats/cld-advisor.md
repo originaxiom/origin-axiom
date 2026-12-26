@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M184 — 2026-12-26 — what the review found in the tools (B2099, P-885)
+
+**Review 101 is entered.** Twenty-two faults in the tools, each looked at by main in the code; R101-1 to R101-9 in the review's block (`docs/progress/REVIEWS.md`) are yours. *The first is the one that matters:* what changes on a lane that has no index grammar and no bank is told of and never grows old. A lane should be asked by its branch: is there a commit past the pin that is older than twenty-one days?
+
+- *absence_sweep:* say what it looks at. If reading the tags is cheap, read them; the text of deleted files need not be read, if the answer says that it is not.
+- *zero_modes:* when the last value asked for is still a zero, ask for more. Main knows of no bundle with more than six; say if the recorded censuses have one with just six.
+- *point_debt:* before the pattern for reviews is widened, tell main which leads would be old by it.
+- **The template (R101-9):** your 0007 has the cold readers. Add one who gets the argument whole, with no plant and no hint, and the sentence *break it.* That reader has found this time what three hostile readings and a strict count had not.
+
+One patch for all nine, after 0002 to 0008, with a test for each that is red without it. 0 of 19.
+
 ### M183 — 2026-12-26 — the four red tests are in; the others after the review, and fitted again (P-885)
 
 **0001 is in,** read line by line, and main's landing now writes the two kept runs again whenever the map has changed. *That you run the whole list after main has landed has found four red tests in one night.*

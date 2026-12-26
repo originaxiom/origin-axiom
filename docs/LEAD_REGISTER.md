@@ -913,3 +913,14 @@ Touched at Review 100 (its anchor `90764171f`). **The window (`9eab2b95f` to `90
 - **Review 100 (B2077):** all twelve planted faults caught, two only on a second reading; forty-four faults in the recent record mended, none of which touches a theorem.
 
 Nothing in the window is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-26 (Review 101)
+
+Touched at Review 101 (its anchor `12339a4ec`). **The window (`90764171f` to `12339a4ec`) holds the same line, on which no knot and no history is chosen, laid beside the plain theory and gathered on one page, `docs/THE_ARGUMENT.md`:**
+- counted by the same rules the plain theory puts in fewer lines, and the five and the four are its own as well (B2082); the one hand need not be put in (B2083); none of the nineteen numbers comes out if every term is written that nothing forbids (B2086), and how many stay free hangs on the language (B2089);
+- the forms on a history and five letters are one algebra, and matter is what can change its places, three times (B2085); what sits on the two records is heard at no special point (B2087);
+- what the turn does to the letters: all five (B2091), two (B2095), both distinctions by a turn that is nothing only when done six times, with one family (B2094); why it does something (B2097);
+- **Review 101 (B2099):** sixteen of seventeen planted faults caught, thirty-eight faults in the recent record mended. *And a sixth reader, who had the argument whole and nothing planted, broke it:* with two of five letters turned no field leaves whole families (B2098). It is written again around the turn that takes every letter over, and what parts the force is a sign on the two records.
+- what is not there: a reason why there is to be what can change (P-931), why exactly one number of dimensions, why a field is its own opposite, why a sign is there and two letters carry it (P-936), and any size (P-929, after a pause).
+
+Nothing in the window is compared with data. 0 of 19.

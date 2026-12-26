@@ -32,7 +32,7 @@ This line is measured by two things, its structure and how many numbers stay fre
 
 *(Masses and couplings of matter are complex, two numbers each; with them the force's strength and its angle; a neutral scalar can be shifted, so terms of order one go. With complex neutral scalars it is 2,546 and 3,726; under seal main had taken them so. `verification/numbers_in_books.py`, whole numbers only; agy-exp's 1,693 and 2,618 to the last.)*
 
-**Nearly all of them are the scalars' own.** A force and matter of one hand have four numbers, three of which are the masses of the neutral states. *So how many numbers are free is nearly the same question as how many scalars there are.* That is so in the Standard Model as well (section 3). **And that is all the table shows** (sm2): whoever puts the same scalars into the plain theory has the same 1,693. It is the price of the scalars and not of the history. *With complex letters the 24 is there twice over, the half that keeps a length and the half that does not; with both, the scalars alone have 478 more.* It is taken once here, as a length (B2088, section 6).
+**Nearly all of them are the scalars' own.** A force and matter of one hand have four numbers, three of which are the masses of the neutral states. *So how many numbers are free is nearly the same question as how many scalars there are.* That is so in the Standard Model as well (section 3). **And that is all the table shows** (sm2): whoever puts the same scalars into the plain theory, with three neutral states of matter, has the same 1,693 (1,546 without those). It is the price of the scalars and not of the history. *With complex letters the 24 is there twice over, the half that keeps a length and the half that does not; with both, the scalars alone have 478 more.* It is taken once here, as a length (B2088, section 6).
 
 ## 2. In the history's own language
 
@@ -50,7 +50,7 @@ A law beside d is d + X, with X an odd change and (d + X) twice nothing. What X 
 | two letters turn three | 0 | 3 |
 | sl(2) and its two | 0 | 1 |
 
-*(First-order counts, by ranks modulo a prime: `verification/laws_beside_d.py`. At d itself every way out is open and none is a number that keeps its meaning.)* **So: none, and two at the most beside it; three if the degree need not be kept.** *Main had five for the last under seal. Two of those rode on the volume, which the turn takes to its opposite, so that they do not stand on the history itself (agy-exp).*
+*(First-order counts, by ranks modulo a prime: `verification/laws_beside_d.py`. At d itself every way out is open and none is a number that keeps its meaning. So it is at two laws of the program that are not in the table, sl(2) with two that stay, six ways without the degree, and one letter that turns four by 1, 1, 1 and -3, nine: ways out to the other kinds, and no numbers of their own; agy-exp, blind, has three as the most as well.)* **So: none, and two at the most beside it; three if the degree need not be kept.** *Main had five for the last under seal. Two of those rode on the volume, which the turn takes to its opposite, so that they do not stand on the history itself (agy-exp).*
 
 Beside the law a history has lengths, and those are numbers: its size on most, three on three ticks. They are not in the law.
 
@@ -73,6 +73,8 @@ Then whatever can have a mass has one. *Two of matter with nothing between them 
 *And exactly one bracket, up to its size, leaves colour and the electric charge alone and keeps the measure* (sm2): one neutral letter turns the three colours by 1 and the charged one by -3. It is the 45's doublet with a value, and its shape has no number in it.
 
 *Why it is not enough* (sm2): 88 of the 112 ordinary changes have no length of their own, and to give them one is to choose it, so that a number comes back for each kind; the even scalars are not in such an X; the couplings to matter, which are most of the sixteen, need a length besides; and if the turn takes the letters over (B2091) all these brackets are gone. How many of the 1,693 it ties has not been counted (P-937). agy-exp says what follows: **it cannot be to make a field of every change and write every term.** Either the algebra ties the numbers of the first language together, and then few would have to give sixteen, which could be seen to be wrong at once; or what is there with the doublet does not live in the law beside d at all. *(The second half is too strong, sm2: the doublet's value can live there, as the one bracket above.)*
+
+*[2026-12-26, for the argument as it stands since B2098, every letter turned: 269 numbers as books write it, and in the history's own language none. Main's note was under seal (SHA-256 57e448b187a8a37b050ffe2602e441f2c6966375fb8b1e119c98193d2e9cb34f, `verification/sealed/`); agy-exp, blind, has the same (M137, row 2335). By `numbers_in_books.py` with matter as here, a 24, and once each 40-bar, 5-bar, 45 and 15-bar.]*
 
 ## What stands against it
 

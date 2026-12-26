@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1795** |
-| words of findings prose | **1,727,215** |
+| research arcs with findings | **1796** |
+| words of findings prose | **1,729,898** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1795** (100.0 %) |
+| arcs carrying an authored verdict | **1796** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1283 |
+| PROVED | 1284 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,11 +65,11 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2098`** (2434 words, 0 locks)  
-“WHICH WAY OF THE TURN HAS A FIELD BEHIND IT (PROVED; found by a cold reader of Review 101, proved again by main; data-free): a field on a closed odd history has both parities of degree and letters, and all that is left of it is odd just if the turn does (-1)^k to every product of k letters that it has; from any whole multiplets of the letters' force, for an odd number of letters, whole families of one hand are left just if the turn does the same to all letters, none or all; so with two of five letters turned, B2095's way, there are the families and their mirror images, or hands that do not add up, and that arc's theorem is one on numbers and no way of the argument; with all letters turned and a field its own opposite, and with none turned and the even half, the field is one and the same; with an axis of odd order the part of order two tells the hands and the part of odd order may part the letters, as in B2094, with one family; so what parts the forces has to sit where no special point hears it, and a sign on the two records does.”  
-`B2098_a_turn_that_tells_the_letters_apart_parts_every_family_so_the_way_that_the_argument_had_taken_has_no_field_behind_it_and_what_parts_the_forces_has_to_be_something_that_no_special_point_hears/FINDINGS.md`
+**PROVED — `B2099`** (1427 words, 0 locks)  
+“REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE ARGUMENT WHOLE AND NO PLANTED FAULT, FOUND THAT THE WAY IT HAD TAKEN HAS NO FIELD BEHIND IT (B2098): cold readers of the window 90764171f..12339a4ec; most of main's own faults are titles and verdict lines that a later note on the same page had overtaken, or a condition left out; three seats had asked of that way whether it is right, what it costs and what of it is the history's own, and none whether there is such a thing. 0 of 19.”  
+`B2099_review_101_entered_sixteen_of_seventeen_planted_faults_caught_and_a_sixth_reader_who_was_given_the_argument_whole_and_no_planted_fault_took_the_middle_out_of_it/FINDINGS.md`
 
-**NEGATIVE — `B2086`** (2403 words, 0 locks)  
+**NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  
 `B2086_the_ceiling_of_this_road_with_the_half_turn_for_the_split_none_of_the_nineteen_numbers_can_come_out_since_terms_at_its_strands_and_points_are_free_and_by_the_same_rule_the_plain_theory_gives_none_either/FINDINGS.md`
 

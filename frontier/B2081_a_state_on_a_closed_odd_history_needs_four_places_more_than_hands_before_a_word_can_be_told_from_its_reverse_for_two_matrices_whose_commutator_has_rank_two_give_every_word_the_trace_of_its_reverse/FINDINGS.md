@@ -28,7 +28,7 @@ The author asked what could be the reason for three copies of matter. The SM sea
 
 Now take a word w with one a and one b more. Each time an ab in it becomes ba, tr(w) - tr(w backwards) falls by tr D = 2 c. It is 0 for a...a b...b, and it is 0 for b a...a b...b, which is the same ring of letters. Between the two lie as many exchanges as there are a's in w, and that is one at least. So c = 0. That is the claim for v, and since tr(w) - tr(w backwards) now never changes and is 0 at one word of each kind, it is 0 for w. QED
 
-*A second proof, for a with n different numbers (agy-exp's).* Take a diagonal. Then X Y^t has nothing on its diagonal, so the i-th column of Y^t is c_i (x_i2, -x_i1), and b_ij = c_j (x_i1 x_j2 - x_i2 x_j1)/(a_i - a_j). Exchange i and j, and above and below the line the sign changes. So with S = diag(c_1, ..., c_n) both S a and S b are symmetric, and S v is the transpose of S (v backwards) for every word v. *Such a pair is, but for a change of basis, a pair of symmetric matrices, and to read backwards is to transpose.* This one holds over every field. (That every pair with a commutator of rank two can be reached from such ones is not shown; the first proof needs nothing of the kind.)
+*A second proof, for most pairs: a with n different numbers, and no row of X nothing (agy-exp's).* Take a diagonal. Then X Y^t has nothing on its diagonal, so the i-th column of Y^t is c_i (x_i2, -x_i1), and b_ij = c_j (x_i1 x_j2 - x_i2 x_j1)/(a_i - a_j). Exchange i and j, and above and below the line the sign changes. So with S = diag(c_1, ..., c_n) both S a and S b are symmetric, and S v is the transpose of S (v backwards) for every word v. *Such a pair is, but for a change of basis, a pair of symmetric matrices, and to read backwards is to transpose.* This one holds over every field. (That every pair with a commutator of rank two can be reached from such ones is not shown; the first proof needs nothing of the kind.)
 
 *For size three it can be turned round:* tr aababb - tr bbabaa = -det(ab - ba). So there the first word that could tell does tell, or nothing does.
 
@@ -50,7 +50,7 @@ Now take a word w with one a and one b more. Each time an ab in it becomes ba, t
 - **The history alone does not tell either.** Nothing runs along it on this line (E16); the forms, their law and what the run does to them are real, and so is every mass made of their waves alone, however different its lengths are (B2079).
 - All five histories of level five are their own reverse.
 - *What is left:* two masses on three copies, with something of four places or more beside them, or a ground state that breaks the mirror by itself. Neither is on the list.
-- *Could a state of the least size stand here?* (agy-exp) As the five of SU(5) itself it cannot: in one piece it leaves no force, and as four and one it has an anomaly. Beside SU(5), with no force of its own, it can: seven places for three hands. In six further dimensions with a field of forms three hands is the least, since only threes stand there (B2078).
+- *Could a state of the least size stand here?* (agy-exp) As the five of SU(5) itself it cannot: in one piece it leaves no force, and as four and one it has an anomaly. Beside SU(5), with no force of its own, it can: seven places for three hands. In six further dimensions with a field of forms three hands is the least, since only threes stand there (B2078, theorem 2, which has nothing on the records; for the forces that are left it does not matter what is there).
 
 ## 4. What stands against it
 

@@ -1,6 +1,6 @@
 # B2098 — A turn that tells the letters apart parts every family: from a field in whole multiplets of the letters' force whole families of one hand are left just if the turn does the same to all letters; so the way that the argument had taken has no field behind it, the two others have one and the same, and what parts the forces has to be something that no special point hears: a sign on the two records, or a part of the turn whose order is odd
 
-**Verdict: PROVED** (three short theorems by hand, and by exact programs; data-free). *Found by a cold reader of Review 101,* who had been given `docs/THE_ARGUMENT.md` whole, with the arcs on which it stands, and had been asked to break it (2026-12-26). Main has proved it and run it with programs of its own. A hostile reading is asked of sm3 (M58). It takes away the way in which the page had read B2095; the theorem of that arc, on numbers of dimensions, stands. No run is picked. **0 of 19.**
+**Verdict: PROVED** (three short theorems by hand, and by exact programs; data-free). *Found by a cold reader of Review 101,* who had been given `docs/THE_ARGUMENT.md` whole, with the arcs on which it stands, and had been asked to break it (2026-12-26). Main has proved it and run it with programs of its own. **Read hostilely by sm3** (M58, harvest row 2334; its expectations first, with its own code), within the hour of being public: *the main point is right, and holds for any law; two other sentences fell.* That with an axis there is one family holds for matter with one direction beside, and not with two (section 4). And a place for a sign that no special point hears is no gift of a history's (section 5). One row of the table had said too much, and that the first and the third way differ is a way of speaking (section 3). Main has made all of it again by its own program (`verification/what_is_carried.py`), the same; it is mended at its places. It takes away the way in which the page had read B2095; the theorem of that arc, on numbers of dimensions, stands. No run is picked. **0 of 19.**
 
 ## The question
 
@@ -38,7 +38,9 @@ By ranks, exact, over all multiplets with up to six boxes: for three, five and s
 
 > **A turn that tells the letters apart parts every family. What tells the hands apart has to be the same for all letters.**
 
-*Where it ends.* If the turn does different things at its two special points, a family can be had by putting every multiplet in twice, as the books do on a folded line; a closed odd history has like points for every field on its records whose values commute. And whoever puts states by hand where only the known forces are felt can mend any sum.
+*It holds for any law and for whatever is carried beside the letters* (sm3): in an odd number of directions a law has no net number of its own, and what is left of each charge, net, is read at the points that the turn leaves in place, where the letters' sign is a factor. Three things are needed and no more: whole multiplets, a force left with all the letters' charges, and points that are alike.
+
+*Where it ends.* If the turn does different things at its two special points, a family can be had by putting every multiplet in twice, as the books do on a folded line; a closed odd history has like points for every field on its records whose values commute. Whoever puts states by hand where only the known forces are felt can mend any sum. And a field along the history that does not commute is one more way out, on three ticks two letters that follow the records as the units i and j: the turn takes none of them over at the one point and both at the other; but the weak force is gone with it (sm3).
 
 ## 3. The three ways
 
@@ -46,9 +48,9 @@ By ranks, exact, over all multiplets with up to six boxes: for three, five and s
 |---|---|---|---|
 | leaves the letters | the even products alone, *which has to be said* | three families of one hand | yes |
 | **takes all five over** | **all products, and the field is its own opposite** (B2097) | three families of one hand | **yes** |
-| takes two over | any | families and their mirror images, or hands that do not add up | **no** |
+| takes two over | any | no whole family: families with their mirror images, or hands that do not add up, *or, from 10 and 50 against 5, 15 and 45, one family with every charge doubled, which a sign does not hear (sm3)* | **no** |
 
-**As far as matter goes the first two are one.** *A field with all thirty-two products that is its own opposite is told by its half with an even number of letters, freely; and to that half the turn that takes every letter over does what the turn that leaves them does.* What is a line in the first, that matter is the even half, is in the second what being its own opposite says. They differ in the other changes: with all five turned no even change of a place stands and no odd change of a letter, so that what moves a place is matter and what moves a letter is a force or a scalar, with nothing to be shut out (B2091, theorem 2).
+**As far as matter goes the first two are one.** *A field with all thirty-two products that is its own opposite is told by its half with an even number of letters, freely; and to that half the turn that takes every letter over does what the turn that leaves them does.* What is a line in the first, that matter is the even half, is in the second what being its own opposite says. *And they are one altogether* (sm3). With all five turned no even change of a place stands and no odd change of a letter (B2091, theorem 2), and main had taken that for a difference. But by section 1 odd and even can be what comes out and not the rule. Say it by kind: what moves a place is matter, what moves a letter is one commuting field for each change, with forms of every degree. Then the same 129 are left in both ways, those that go to an even number of letters as functions in the one and on the volume in the other. *What is left of the difference is a sentence:* matter is the even half, or matter is all of it and its own opposite.
 
 **What falls.** That one line gives the three and two as well: B2095's theorem says in how many numbers of dimensions a list of waves has no anomaly, and that is right; but the list belongs to no field, with a history or with a folded line (B2095, section 3a: the one family of a line with like ends is no field's either). *With it goes what `docs/THE_ARGUMENT.md` had taken for its middle.*
 
@@ -58,7 +60,19 @@ By ranks, exact, over all multiplets with up to six boxes: for three, five and s
 
 With an axis of odd order n the turn has two parts: done n times it is a turn of order two, and the rest has the order n. **Theorem 3. With an axis of odd order, where every letter turns by an odd multiple of 1/2n, nothing that is left has a mirror image: a product of k letters is left with one hand if k is even and with the other if k is odd.** *Proof.* At the axis a direction turns by an even multiple of 1/2n, or not at all, and the space is turned over besides, which is n of 2n. So what is left with the one hand has letters that turn by an odd multiple, and what is left with the other by an even one; and k letters turn by an odd multiple just if k is odd. QED
 
-*So the part of order two takes all letters over, and the hands hear only that part; the part of odd order may tell the letters apart.* **B2094's way, with an axis of order three, has a field behind it, and it is the only turn known here that leaves just the known forces and a whole family.** It leaves one, and not three. With an axis of order four the second way has mirror images.
+*So the part of order two takes all letters over, and the hands hear only that part; the part of odd order may tell the letters apart.* **B2094's way, with an axis of order three, has a field behind it, and it is the only turn known here that leaves just the known forces and a whole family.** With one direction beside, it leaves one, and not three. With an axis of order four the second way has mirror images.
+
+**With two directions beside, it leaves three** (sm3, M58; main again, `verification/what_is_carried.py`). What an axis does to the number of families is told by the trace of a third of a turn on what matter carries: nothing for a direction, and nothing times nothing for two.
+
+| matter carries beside | three ticks, no axis | the same with an axis of order three: the tick closed flat |
+|---|---|---|
+| nothing | 1 | 1 or none, by the product of letters |
+| one direction | 3 | 1 |
+| **two directions** | 9 | **3** |
+| two without order | 6 | 2 |
+| an area | 3 | 1 |
+
+*(For each product of letters; all waves counted, all of one hand.)* **So on the single tick, the shortest history of all, closed flat, matter with two directions is left as three whole families of one hand, and the turn itself leaves the known forces:** 60 of the 243 ways to turn five letters by thirds do. No sign on the records, no scalar with a value, no copies. *Against it, as sm3 says it:* nobody can say why two, since a change of a place has one; the axis is put in, and which letters carry the threefold part; and it was looked for, with the answer in mind. It is P-941.
 
 ## 5. What is left for the second distinction
 
@@ -66,6 +80,8 @@ With an axis of odd order n the turn has two parts: done n times it is a turn of
 
 1. *In the part of odd order,* with an axis, and then there is one family (B2094).
 2. **On the two records** (B2087). The two special points differ by the loop round both records, and on that loop every field whose values commute is nothing. *So a closed odd history has a place for a sign that parts the forces and leaves every family whole; a folded line has none,* its second end hears the sign, and on a box that is folded through its middle four of the eight points do. A sign needs a history whose trace is even; three ticks is one.
+
+**But this is no gift of a history's** (sm3, M58). *An even number of the points hears any given sign.* *Proof.* Take small balls about the points away and fold. What is left is a space whose edge is one projective plane for each point. A letter's sign has a class there, whose square, added up over the whole edge, is nothing modulo two; and on each plane the square says whether the sign is heard. QED *So with just two points every sign, and every field whose values commute, is the same at both, on any space.* What is needed besides is that the space, folded and with the points filled in, still has a double cover. The box with one screw has four points and a sign that none of them hears. **What a history gives is that there are just two points, and that nearly every one has room** (B2087: all but two, if any phase will do).
 
 **With all five letters turned and a sign that two of them carry on the records, on three ticks** (`verification/with_the_sign.py`):
 

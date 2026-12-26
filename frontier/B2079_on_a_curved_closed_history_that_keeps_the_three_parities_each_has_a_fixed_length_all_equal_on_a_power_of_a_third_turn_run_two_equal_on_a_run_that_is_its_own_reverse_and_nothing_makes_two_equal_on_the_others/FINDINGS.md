@@ -67,7 +67,7 @@ A wave with a hand asked once for a history that leaves the cube of the undistur
 ## 5. What stands against it
 
 1. **On three histories the lengths are certain:** agy-002 has enclosed the structure of L F L F F F F, L L F L L F L L F and L L L F L F F F F in intervals, and shown by a list with nothing left out that the three are the shortest. On the others the lists of closed curves are in floating numbers, and that a curve is the shortest, and not only the shortest met, rests on listings that agree.
-2. That N is hyperbolic is enclosed in ball arithmetic by the session for the nine, on a triangulation that one program made; for the three it rests on that program.
+2. That N is hyperbolic is enclosed in ball arithmetic by the session for the nine, on a triangulation that one program made. Of the three, agy-002 has enclosed two (item 1), L F L F F F F and L L L F L F F F F; for the third it rests on that program.
 3. Which history: nothing here says. To name one is as many choices as it takes to say it (row 2238).
 
 ## Not claimed

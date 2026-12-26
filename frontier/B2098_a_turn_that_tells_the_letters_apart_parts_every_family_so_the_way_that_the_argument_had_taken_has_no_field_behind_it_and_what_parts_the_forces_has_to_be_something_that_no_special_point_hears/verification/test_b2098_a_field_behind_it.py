@@ -4,7 +4,7 @@ from collections import Counter
 import pytest
 HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); PAGE = (HERE.parent/'FINDINGS.md').read_text(encoding='utf-8')
 import a_field_behind_it as f, with_the_sign as w
-@pytest.mark.parametrize('name', ['a_field_behind_it', 'with_the_sign'])
+@pytest.mark.parametrize('name', ['a_field_behind_it', 'with_the_sign', 'what_is_carried'])
 def test_the_programs(name):
     r = subprocess.run([sys.executable, '-B', str(HERE/(name + '.py'))], capture_output=True, text=True, timeout=600); assert r.returncode == 0 and r.stdout == (HERE/(name + '_out.txt')).read_text(encoding='utf-8')
 def test_when_all_that_is_left_is_odd():
@@ -34,3 +34,9 @@ def test_with_the_sign():
     assert {p: n for (s, p, h), n in m.items() if s == ()} == {1: 3} and {p: n for (s, p, h), n in m.items() if s == (0, 3)} == {1: 2, 3: 1}
     rows, z = w.changes(), w.w; assert sum(sum(W.values()) for *_, W in rows) == 129 and [(p, k) for p, k, W in rows for (d, _, t, y), n in z.kinds(W).items() if d == 1 and t == 2 and abs(y) == 3 for _ in range(n)] == [(1, 0), (1, 2)] and [(p, k) for p, k, W in rows for (d, _, t, y), n in z.kinds(W).items() if d == 3 and t == 1 and abs(y) == 2 for _ in range(n)] == [(3, 0), (3, 2)]
     assert {N: f.dimensions(N, 24) for N in (3, 5, 7, 9)} == {3: [], 5: [4], 7: [4, 8], 9: [4, 8, 12]} and '129 changes, once each' in PAGE and 'add up to 96' in PAGE
+def test_what_sm3_has_shown():
+    """one family with doubled charges; the waves with one direction and with two, with an axis and without; sixty ways of 243; an even number of points hears a sign"""
+    import what_is_carried as c; sizes, net = c.the_five_multiplets(); assert sizes == [10, 50, 5, 15, 45] and net == {tuple(2*x for x in q): n for q, n in f.net(f.family()).items()} and c.cubes(net) == [0, 0]
+    total = lambda what, k, t, axis: sum(c.waves(what, k, t, axis)); assert [total(x, 0, 0, False) for x in c.CARRIED] == [1, 3, 9, 6, 3] and all([total(x, k, t, True) for t in range(3)] == [n]*3 for x, n in (('one direction', 1), ('two directions', 3), ('two without order', 2), ('an area', 1)) for k in (0, 1))
+    assert all(len({p % 2 for p, n in enumerate(c.waves('two directions', k, t, True)) if n}) == 1 for k in (0, 1) for t in range(3)) and [c.signs(x)[0] for x in ('the box', 'the box with one screw', 'three ticks')] == [8, 4, 2]
+    assert all(n % 2 == 0 for x in ('the box', 'the box with one screw', 'three ticks') for n in c.signs(x)[1]) and sorted(c.signs('three ticks')[1]) == [0]*4 and sorted(c.signs('the box')[1]) == [0] + [4]*7

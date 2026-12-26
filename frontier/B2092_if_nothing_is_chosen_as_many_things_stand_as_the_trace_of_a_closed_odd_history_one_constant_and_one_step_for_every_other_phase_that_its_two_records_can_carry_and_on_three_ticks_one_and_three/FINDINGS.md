@@ -34,7 +34,7 @@ The trace is four: one constant, and three steps, under the three signs that two
 
 *Are they the three directions of B2080 and B2085? There, yes.* The space of three ticks is flat, and it turns by half circles about three axes; a step under the sign of one axis is the coordinate along it. *But they stand there in another way:* the directions stand together, on one thing, and T leaves them; the steps stand each under its own sign, and T takes them to their opposites (agy-002).
 
-**On every other history the likeness is gone.** The space has three directions always, and |t| - 1 steps stand: none on the tick, one on L L P, two on L L L P, four on L L L L L P, and without end.
+**On every other history the likeness is gone.** The space has three directions always, and |t| - 1 steps stand: none on the tick, one on L L P, two on L L L P, four on L L L L L P, and without end. *On L L L L P there are three as well, since its trace is four too;* but they are the phases i, -1 and -i, in a ring of four, and not the three signs that two records can carry.
 
 ## 3. What it says
 

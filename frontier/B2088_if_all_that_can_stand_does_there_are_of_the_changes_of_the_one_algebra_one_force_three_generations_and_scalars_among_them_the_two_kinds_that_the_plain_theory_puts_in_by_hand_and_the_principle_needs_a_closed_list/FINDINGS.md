@@ -40,7 +40,7 @@ B2085 lists the changes of one algebra, a closed odd history's forms and five le
 - **The 5 is the only one with a weak doublet that can give mass,** and there are three. By the volume it couples to 10 10 and to 1 5-bar, the kinds of u and of the neutral ones; with its opposite, which needs a length, to 10 5-bar as well, d and e. *That is the scalar which the plain theory puts in for just that.*
 - The 24 and the 40-bar couple to no two of matter. The 10-bar couples 1 with 10 and two 5-bar; the neutral ones couple 1 with 1.
 
-**Nobody put these scalars in. But they come with the letters, and not with the history** (sm3). Take the five letters alone and say by the same rule that every change of them may be a field; then the plain theory with its three copies has this list to the last entry. *With any number of letters 'a letter goes to a letter' and 'one letter' are on such a list; they are the two simplest things there. The history adds only how many of each.*
+**Nobody put these scalars in. But they come with the letters, and not with the history** (sm3). Take the five letters alone and say by the same rule that every change of them may be a field; then the plain theory has this list to the last entry, if its three copies are three of every product of letters, the odd ones as scalars. *With any number of letters 'a letter goes to a letter' and 'one letter' are on such a list; they are the two simplest things there. The history adds only how many of each.*
 
 ## 3. What nobody has seen
 

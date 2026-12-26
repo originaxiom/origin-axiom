@@ -56,4 +56,4 @@ if __name__ == '__main__':
     for a in range(1, 14):
         R = odd_runs(a); U = [r for r in R if cube(r.replace('F', 'LP')) == 1]
         if R: print('  %2d adds; that keep each parity %s;   that leave the cube unturned as well %s' % (a, tell(R), tell(U)))
-    print('the unturned ones up to 11 adds that are not among the nine:', ' '.join(r for a in range(1, 12) for r in odd_runs(a) if cube(r.replace('F', 'LP')) == 1 and not any(r in n + n for n in RUNS)))
+    print('the unturned ones up to 11 adds that are not among the nine:', ' '.join(r for a in range(1, 12) for r in odd_runs(a) if cube(r.replace('F', 'LP')) == 1 and not any(len(r) == len(n) and r in n + n for n in RUNS)))

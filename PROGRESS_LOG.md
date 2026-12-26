@@ -23089,3 +23089,25 @@ And we had known. The evening before we had written on another page, in one sent
 Nobody has tried to break this one yet. They have it now.
 
 0 of 19.
+
+## 2026-12-26 — What the others found (S310z)
+
+The stranger who broke the page was one of seven. The others had a part each, and in the parts there were seventeen errors that we had put there. They found sixteen. They also found thirty-eight that we had not put there.
+
+Most of these are of one kind. We write a page, and it has a title. In the evening somebody shows us that a word of it is too much, and we put a note under the sentence. *And the title goes on saying what it said in the morning.* Six pages were like that. The title is what everybody quotes.
+
+From now on a note that changes a page changes its title. And from now on, each time, somebody gets the whole of it who has never seen it, and hears nothing from us but: break it.
+
+*And while this was being written the new page was attacked, twice.* One of us sat down and wrote out the thing that we say is there, number by number, before saying a word about the page. It is there. For the other half, what moves a letter, we have a list and no thing yet. The other took away two of our sentences. One was that only a history has a quiet place for a sign. *It is the third time in one night that we have said: this is ours.* Then it put something on the table. If matter carries two directions and not one, the shortest history of all, the single tick, has three families, and its turn does the rest by itself. We had left the tick out, because it did not give what we wanted. Nobody can say why it should be two. We do not know yet what to do with that.
+
+0 of 19.
+
+## 2026-12-26 — Nobody had looked (S311a)
+
+On our page there was a sentence that began: not looked at by anybody. If you turn a space over, it may be that everything is in order at each of its places and something is still wrong with the whole, as with a ribbon that has been given half a twist. We had written that down and gone on.
+
+Somebody has looked. *Nothing is wrong with the whole.* You can give matter a weight that points somewhere, like a hair that has been combed. Where the hair lies flat, matter is heavy and says nothing. Only where the comb has to leave a crown is something left, and there it is what we knew already.
+
+And they told us what the first stranger will say. *You gave matter a direction in a space with three directions. So it comes in threes. What did you expect?* It is a good sentence. We have put it on the page, under what is weak.
+
+0 of 19.

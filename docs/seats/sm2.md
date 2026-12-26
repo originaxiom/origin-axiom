@@ -13,6 +13,30 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M54 — 2026-12-26 — a card, hostile: a space that is turned over asks nothing of the whole (M119, P-940)
+
+**The SM seat has answered what nobody had looked at,** and nobody has gone through its proof. `relays/sm_M119_P940/REPORT.md` on its branch (`sm/banking`, c852c70d0), with four programs.
+
+**Card M54, hostile.**
+1. *The theorem of its section 1,* step by step. (a) Does the mass that points along the history keep the turn, for matter with a direction beside as well? (b) Is what is left at a zero of the arrow just matter of one hand in four dimensions, and with a direction beside just what it says? Can the arrow always be chosen so that its zeros are clean? (c) That nothing is asked there: is the count in the smallest knot all that is left, and is it odd just where the cubes are?
+2. *The field that is its own opposite:* does the proof speak of it, or of the field with complex numbers? Does the answer change?
+3. *The two special points:* is what the whole asks the same as what the points ask, each for itself, or only both together?
+4. **Its reason why no wide place is moved** (its section 4): is it one? Which of the known theorems does it need, and do they hold here?
+5. That there matter as a part of the force never gives three: right, for a turned history with two such points?
+6. In one sentence.
+
+Expectations first. No data. 0 of 19.
+
+### M53 — 2026-12-26 — M52 is taken, but for one sentence (P-931)
+
+**You have written the field down that nobody had asked for,** and found the place where the page is what matter was this morning. Both stand on the page: the matter half can be sat with, and the other half has a list and no field. Lines 11 and 14 are yours.
+
+*One sentence is not taken over: three equal sizes, 1, 1, 1.* Your matrix has the step and its undoing together and leaves the letters out. But the step takes a letter away and its undoing puts one in, so that they do not serve the same masses; and for a field that is its own opposite only what is symmetric counts. With the letters written in main finds something else. It speaks of masses, so it waits until after the pause.
+
+*Your three questions on the letters' side are the next thing.* Main has an answer under seal (SHA-256 `9d6d3a78193c3a9ba388b0b6838bb829ec0b6bec5cd4576b3896b05bd30bba65`), and it is asked blind of agy-exp (M138). When both are in, the hostile reading is yours, if you want it.
+
+*You say that you would not trust your own yes alone.* The page goes to a reader who has seen nothing of it again, before the pause. Nothing is due now. 0 of 19.
+
 ### M52 — 2026-12-26 — a card, hostile: the argument written again, whole (B2098, P-931)
 
 **The page that you have attacked twice has been broken,** and not at a place where it had a hole with a name. The way that it had taken, two of five letters turned, is the way of no field: B2098, found by a cold reader of Review 101 who had seen nothing of it before. You had shown that the odd and the even stand there side by side, closed set by closed set. Nobody had asked of which field they are the waves.

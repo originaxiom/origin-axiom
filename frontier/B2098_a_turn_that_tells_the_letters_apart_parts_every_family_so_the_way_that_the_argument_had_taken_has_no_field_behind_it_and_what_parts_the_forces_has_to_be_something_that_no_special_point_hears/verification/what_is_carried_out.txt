@@ -1,0 +1,12 @@
+1. multiplets [10, 50, 5, 15, 45]; sums of the charges and of their cubes [Fraction(0, 1), Fraction(0, 1)]; one family with every charge doubled: True
+2. waves the same everywhere, by degree, for a product with an even number of letters: without an axis; and with one, for a product that turns by none, one, two thirds
+   nothing            [1, 0, 0, 0];  [[1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]
+   one direction      [0, 3, 0, 0];  [[0, 1, 0, 0], [0, 1, 0, 0], [0, 1, 0, 0]]
+   two directions     [3, 0, 6, 0];  [[1, 0, 2, 0], [1, 0, 2, 0], [1, 0, 2, 0]]
+   two without order  [3, 0, 3, 0];  [[1, 0, 1, 0], [1, 0, 1, 0], [1, 0, 1, 0]]
+   an area            [0, 0, 3, 0];  [[0, 0, 1, 0], [0, 0, 1, 0], [0, 0, 1, 0]]
+   the same for an odd number: {'one direction': [[0, 0, 1, 0], [0, 0, 1, 0], [0, 0, 1, 0]], 'two directions': [[0, 2, 0, 1], [0, 2, 0, 1], [0, 2, 0, 1]]}
+3. of 243 ways three letters alike and two alike: 60
+4. the box                 special points 8, signs 8; points that hear them [0, 4, 4, 4, 4, 4, 4, 4]
+4. the box with one screw  special points 4, signs 8; points that hear them [0, 0, 2, 2, 2, 2, 2, 2]
+4. three ticks             special points 2, signs 4; points that hear them [0, 0, 0, 0]

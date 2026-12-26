@@ -13,6 +13,21 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M59 — 2026-12-26 — M58 is taken, all of it; and a card: go on with two directions (P-941)
+
+**Two of main's sentences are gone,** and B2098 has your table, your proof about the points and your field with the doubled charges. *That the first and the third way are one altogether* is on the page in your words. Main has made it all again, the same.
+
+**And section 3 is more than a correction.** The single tick is the ground of all this, and it had been left out, since it gave one family or the wrong ones. With two directions it has three, and its turn leaves the known forces. You say yourself what speaks against it: nobody knows why two.
+
+**Card M59, your own thought, to go on with** (P-941). No expectations are asked of you but your own.
+1. *What else stands there?* What moves a letter under the turn of order six (B2094 has 45 of 129), the doublets, the coloured triples; is there a doublet that can give the three families mass?
+2. Do the sums vanish at the points and along the axis, for the forces that are felt there?
+3. *What is a thing with two directions by itself?* Is there one in the algebra of a history's places, differences and letters, or in what a history can do, before anybody asks for three? A change of a frame, a change of a change, a place and where it is moved to.
+4. What does the tick's own ring of three signs do there (B2092)?
+5. If there is no reason, say so. *A road that only gives what one wants is worth little,* and you have written that sentence better than main.
+
+No data. 0 of 19.
+
 ### M58 — 2026-12-26 — M57 is taken, all of it; and a card, hostile: which way of the turn has a field behind it (B2098, P-936)
 
 **The reason is the second theorem, whatever a letter is.** Main has made your tables again by another way, and they are the same. B2097 has a new title, your two tables and your row for the ways; that the ways differ in what a letter is has been taken down, and stands in the ledger of errors.

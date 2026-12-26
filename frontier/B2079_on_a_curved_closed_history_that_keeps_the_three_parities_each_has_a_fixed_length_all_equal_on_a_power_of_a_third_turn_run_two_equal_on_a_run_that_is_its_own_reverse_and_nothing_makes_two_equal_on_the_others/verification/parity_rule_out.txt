@@ -14,4 +14,4 @@ odd runs by adds, and what the word says of each:
    9 adds; that keep each parity  11: all three alike on 2, two on 3, none on 6;   that leave the cube unturned as well   4: all three alike on 2, two on 2, none on 0
   11 adds; that keep each parity  31: all three alike on 0, two on 11, none on 20;   that leave the cube unturned as well   7: all three alike on 0, two on 5, none on 2
   13 adds; that keep each parity 105: all three alike on 0, two on 21, none on 84;   that leave the cube unturned as well  28: all three alike on 0, two on 8, none on 20
-the unturned ones up to 11 adds that are not among the nine: LLLLFFF LLLLLLLLFFF LLLLFLLLLFF
+the unturned ones up to 11 adds that are not among the nine: FFF LLLLFFF LLLLLLLLFFF LLLLFLLLLFF

@@ -20310,7 +20310,7 @@
    ],
    "refs": [],
    "obstacle": "measure",
-   "obstacle_conf": 17,
+   "obstacle_conf": 19,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -20393,7 +20393,24 @@
    ],
    "refs": [],
    "obstacle": "cancellation",
-   "obstacle_conf": 4,
+   "obstacle_conf": 7,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2099": {
+   "slug": "review 101 entered sixteen of seventeen planted faults caught and a sixth reader who was given the argument whole and no planted fault took the middle out of it",
+   "motifs": [
+    "closing",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
    "status": "banked",
    "domain": "topology"
   },

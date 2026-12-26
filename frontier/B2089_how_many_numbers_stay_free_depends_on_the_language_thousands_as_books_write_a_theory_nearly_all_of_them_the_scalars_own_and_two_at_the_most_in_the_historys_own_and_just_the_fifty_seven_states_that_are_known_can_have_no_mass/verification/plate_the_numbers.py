@@ -26,7 +26,7 @@ def svg():
         for i, (v, l) in enumerate(p):
             o.append('<circle cx="%.1f" cy="%.1f" r="5.5" fill="%s" stroke="var(--%s)" stroke-width="2"/>' % (x(v), y, 'var(--%s)' % c if v else 'var(--bg)', c)); left = len(p) == 2 and i == 0
             o.append(text(x(v) + (-11 if left else 11), y + 4, l, 13, "text", "end" if left else "start", 600))
-    o += ['<circle cx="46" cy="%.1f" r="5.5" fill="var(--s1)" stroke="var(--s1)"/>' % (H - 40), text(58, H - 36, "without the history", 12), '<circle cx="190" cy="%.1f" r="5.5" fill="var(--s2)" stroke="var(--s2)"/>' % (H - 40), text(202, H - 36, "with it. Two dots joined: two ways of counting the same thing", 12),
+    o += ['<circle cx="46" cy="%.1f" r="5.5" fill="var(--s1)" stroke="var(--s1)"/>' % (H - 40), text(58, H - 36, "without the history", 12), '<circle cx="190" cy="%.1f" r="5.5" fill="var(--s2)" stroke="var(--s2)"/>' % (H - 40), text(202, H - 36, "with it. Two dots joined: the same thing counted by two rules", 12),
           text(W/2, H - 12, "B2089, numbers_in_books.py and laws_beside_d.py; no value is compared with data; 0 of 19", 10, "muted", "middle"), '</svg>']
     return o
 if __name__ == '__main__': print("\n".join(svg()))

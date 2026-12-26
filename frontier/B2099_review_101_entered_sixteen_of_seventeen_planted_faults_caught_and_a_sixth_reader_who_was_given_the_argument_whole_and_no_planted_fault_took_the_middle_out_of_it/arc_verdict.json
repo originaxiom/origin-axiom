@@ -1,0 +1,33 @@
+{
+ "id": "B2099",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2077",
+  "B2098"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 90764171f..12339a4ec",
+  "object": "the window's code, queue rules and tests, the living documents, and B2078 to B2097, read by five cold readers with seventeen sealed changes; and the argument whole, read by a sixth with none",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the rest of the window not read; that the list was sealed before the reading rests on main's word and the files' times"
+ },
+ "claim_one_line": "REVIEW 101 ENTERED: SIXTEEN OF THE SEVENTEEN PLANTED FAULTS CAUGHT BY THE FIVE READERS, THIRTY-EIGHT FAULTS IN MAIN'S OWN RECORD CORRECTED AND TWENTY-TWO IN ITS TOOLS HANDED TO THE BUILDER; AND A SIXTH READER, GIVEN THE ARGUMENT WHOLE AND NO PLANTED FAULT, FOUND THAT THE WAY IT HAD TAKEN HAS NO FIELD BEHIND IT (B2098): cold readers of the window 90764171f..12339a4ec; most of main's own faults are titles and verdict lines that a later note on the same page had overtaken, or a condition left out; three seats had asked of that way whether it is right, what it costs and what of it is the history's own, and none whether there is such a thing. 0 of 19.",
+ "weave_or_thread": "weave",
+ "labels": [
+  {
+   "label": "RECORD",
+   "of": "what seven cold readers found in the window, and which of the planted faults they caught",
+   "scope": "the window 90764171f..12339a4ec, each finding checked by main on the live tree",
+   "by": "the table of the plants and the lists of findings"
+  }
+ ],
+ "opens_frame": false
+}

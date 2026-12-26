@@ -1,6 +1,6 @@
 # B2084 — What a curved history can say about how three waves of matter couple is three pure numbers, whatever the coupling; one of them is settled if the history is its own reverse, and on a fifth or higher power all are nothing; and the ratios of the strengths hang on the coupling as well, for which there is no law
 
-**Verdict: PROVED** for its two theorems (by hand; given that a history has just two bendings, which is computed for each one listed and not proved). The numbers are in floating point, and are the same by five programs, which find the waves in four different ways. **Three came to the question on one afternoon, none knowing of the others:** the web seat (A168, 13:40 UTC, harvest row 2279), the closed line (K10, its plan at 16:36, row 2286), and main (sealed at 16:40, SHA-256 7cb1768e67068e8f306abaa43c8d3ce9c195881ba6d839a6ffb5f4ea0f22dce7, `verification/sealed/`). The web seat's table lay sealed
+**Verdict: PROVED** for its two theorems (by hand; given that a history has just two bendings, which is computed for each one listed and not proved). The numbers are in floating point, and are the same by up to five programs, which find the waves in four different ways; four of the fifteen curved shapes have main's program alone (section 3). **Three came to the question on one afternoon, none knowing of the others:** the web seat (A168, 13:40 UTC, harvest row 2279), the closed line (K10, its plan at 16:36, row 2286), and main (sealed at 16:40, SHA-256 7cb1768e67068e8f306abaa43c8d3ce9c195881ba6d839a6ffb5f4ea0f22dce7, `verification/sealed/`). The web seat's table lay sealed
 since the afternoon as well (row 2285). *They are one table.* **The two theorems are the closed line's own hostile reader's,** and so is what this page does not claim; the coupling is the web seat's. The question of P-925. No run is picked. Data-free: nothing here has been laid beside a measured mass, and that waits for the author's word. **0 of 19.**
 
 ![The three pure numbers of fifteen curved shapes](figures/three-pure-numbers.svg)
@@ -60,7 +60,7 @@ A turn of the two bendings turns a three times and b once. **So |a|, |b| and the
 | L F L F L F F F | 0.0922 | 0.0356 | half | main, closed line |
 | L F F F F F F F | 0.0450 | 0.0449 | 0 | main, closed line |
 
-*For three ticks, which are flat, it would be 1/(3 sqrt 6) = 0.1361, 0.* The four in heavy type are the runs on the list that differ from their reverse, and no others have an angle of their own. "All" is main, the closed line (three programs of its own) and the web seat's referee, who had six of the histories. (`verification/the_volume_answers.py`; two orders of the expansion, the same to three or four places; main's seal says "fourteen histories", and it is fifteen shapes, by sixteen runs.)
+*For three ticks, which are flat, it would be 1/(3 sqrt 6) = 0.1361, 0.* The four in heavy type are the runs on the list that differ from their reverse, and no others have an angle of their own. "All" is main, the closed line (three programs of its own) and the web seat's referee, who had six of the histories. (`verification/the_volume_answers.py`; two orders of the expansion, the same to three or four places; fifteen shapes, by sixteen runs.)
 
 ## 4. The strengths, for one coupling
 
@@ -72,7 +72,7 @@ A turn of the two bendings turns a three times and b once. **So |a|, |b| and the
 - **On a curved history** with the scalar along the size the strengths are 2 : 1 : 1, on every one. Else there are as many as one likes, since v is free.
 - **If v is asked to return itself,** C(v, v, .) along v (the closed line), there are the size and one direction more for each angle at which C stands still: three directions in all, or seven, or a ring where C is nothing, with 3 : 2 : 1. Then nothing is free but which of them. On the thirteen shapes here that have a C there are seven each time (`verification/returning.py`).
 
-**With another coupling as natural, tr abc, all of this is otherwise:** along the size 1 : 1 : 1; on three ticks simply the scalar's own three values, whatever they are; and one strength nothing along every other direction that returns itself. *So that the greatest is the sum of the others is the volume's sentence and not the history's,* and so is that three different numbers come out at all: they do on five ticks too, where the history says nothing.
+**With another coupling as natural, tr abc, all of this is otherwise:** along the size 1 : 1 : 1; on three ticks simply the scalar's own three values, whatever they are; and one strength nothing along every other direction that returns itself. *So that the greatest is the sum of the others is the volume's sentence and not the history's.* That three different numbers come out says nothing by itself: they do on five ticks too, where the history says nothing, and with tr abc as well, one of them nothing.
 
 **And nothing is to be read from the small ones.** Among the directions there are strengths a hundred times and more below the greatest. A form drawn by chance has one in about one case of ten (the closed line, 4000 forms); the list is too short to tell. The middle one is never below 0.16 of the greatest here. No reason for a small strength is known, and none against it.
 
@@ -87,7 +87,7 @@ A turn of the two bendings turns a three times and b once. **So |a|, |b| and the
 | three ticks and their kin | 0.500 | 0.500 |
 | F F F F F and F F F F F F F | 0.500 | 0.250 |
 | L F L F L F | 0.500 | 0.474 |
-| the eleven others of section 3 | 0.100 to 0.435 | 0.100 to 0.411 |
+| the twelve others of section 3 | 0.100 to 0.435 | 0.100 to 0.411 |
 | *the least of them,* L L F F L F F F | **0.100** | **0.100** |
 
 (On three ticks that is the web seat's rule: the greatest is the sum of the two others, so the middle one is at least half of it. `verification/widest.py`, main's own search; the closed line has the same table by two routes. Why the two smaller strengths are equal where the least is reached is not known, and no bound for all shapes is.) *The least of the three has no bound:* on every curved shape some real value makes it nothing.
@@ -96,7 +96,7 @@ A turn of the two bendings turns a three times and b once. **So |a|, |b| and the
 
 ## 5. What it costs
 
-Strictly, eleven, beyond the board (the closed line's reader): that matter carries a direction; no axis; a further field; that it is a scalar in the five; that it carries a direction too; that it has a value, and a real one; the coupling, with one norm for the size and the bendings; that the value returns itself; which of the directions; which history; and that the five is not the history's level, which has gone from the board since (B2082). *What comes back:* three pure numbers on a history that is not its own reverse, two and a sign on one that is, one on a third power, none on a higher.
+Strictly, eleven beyond the board as it was, and ten since B2082 (the closed line's reader): that matter carries a direction; no axis; a further field; that it is a scalar in the five; that it carries a direction too; that it has a value, and a real one; the coupling, with one norm for the size and the bendings; that the value returns itself; which of the directions; which history; and that the five is not the history's level, which has gone from the board since (B2082). *What comes back:* three pure numbers on a history that is not its own reverse, two and a sign on one that is, one on a third power, none on a higher.
 
 **So this is no saving and no prediction.** It shows where something of a history could be seen in a ratio of masses, *if* somebody finds a reason for the scalar and a law for its coupling. (Main has a thought on where both might come from, under seal since 18:15, P-904, row 2282.)
 
