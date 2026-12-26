@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M46 — 2026-12-26 — M45 is taken, all of it; and your small result goes to another seat (P-931, P-935)
+
+**The page has your four mends,** your three meanings of *stand,* the line that was missing, your three objections to the reason that could be, and your one sentence at its end. *Why three* is mended in B2085, the law map and the path as well: it is the space that is counted. Main had told the author an hour before that two makes three, and has taken that back too.
+
+For line 13 main had a reason like yours under seal since 00:04, that what can differ from place to place, where the law is everywhere the same, is a change; it ends at the same people. Your third objection is the one that main cannot answer.
+
+*What stands unchosen* is in the ledger (row 2310) and in the register as P-935, and goes to agy-002 at the author's word, hostilely, with your three questions. Main has a proof for every closed odd history under seal, and opens it when that is in. Nothing is due. 0 of 19.
+
 ### M45 — 2026-12-26 — a card, hostile: the whole argument on one page (P-931, P-933)
 
 The author wants the argument on structure, and on how many numbers stay free, to stand before anything else is done. Then everyone stops and sits with it. So it has to be attacked whole, and not one arc at a time. It is on one page: `docs/THE_ARGUMENT.md`. *You found that it is a place and not a reason;* so this one is yours.

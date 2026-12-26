@@ -17,6 +17,11 @@ and doesn't represent / reflect the current state — including claims, theorems
 speculations, philosophy, interpretations, logs, easy read. So whoever reads the repo,
 human reviewer or AI agent, understands the complete chain of work."*
 
+*[2026-12-25, the author's ruling: the full reading is made for Review 100 and for every tenth review after it; the old debts are named at every
+review. No review after 57 (2026-09-14) shows a trace of this step: the template by which the reviews are run did not have it, and the redesign
+of 2026-11-11 did not mention it. It is in the template now, and the gate `documents-read` holds it. The rooms, with the documents where they
+stand today, are in `scripts/review/documents.py`.]*
+
 **7a — mechanically, first.** `python3 scripts/checks/doc_currency.py` must run and its
 output must be **pasted into the review report**, including every `frozen` opt-out and
 every `DECLARED_DEBT` with its age. **A debt older than two reviews is escalated in the

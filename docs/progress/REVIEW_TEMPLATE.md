@@ -66,6 +66,14 @@ findings that way. The tools do not judge; everything below still has to be read
    lead the review ranks for the owner is entered here as an action item with its first step, so the carry-age rule fires
    on it; a lead the review ranks but does not carry is declined in the same block with its reason.
 
+9. **The documents (step 7 of the protocol in `docs/progress/REVIEWS.md`; added here 2026-12-25 by the author's ruling).** It stood in the
+   protocol since 2026-08-09 and not in this list, and so it stopped.
+   - **Every tenth review, 100 the first:** all documents are read, room by room, and the reading is entered in
+     `docs/progress/DOCUMENT_READINGS.md`. `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
+     A reader does not read what it wrote.
+   - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
+   - The gate `documents-read` refuses the next review's entry without them.
+
 ## OPTIONAL enrichments (any subset; declare which ran)
 
 - **Methodology delta** — a standing-rule proposal distilled from the

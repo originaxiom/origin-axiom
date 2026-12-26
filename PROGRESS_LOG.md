@@ -22905,3 +22905,23 @@ One also sees something that no single arc had shown. The rule that all that can
 How many numbers are left free? Strange that nobody had asked. It has been counted now, under seal, in two languages, and the question has gone to somebody who cannot see the answer. The page has gone to the one who is best at breaking things.
 
 0 of 19.
+
+## 2026-12-26 — Room for all of it (S310l)
+
+**What pleased us most has been taken away, and rightly.** Two helpers had turned up on the list that nobody had asked for, just the two that the textbook puts in by hand. It looked like a sign. It is none: whoever writes down five letters and lets everything be there that can change in them has the two as well, with no history at all. They are the simplest things on such a list. *There is room for all of it,* says the one who took it apart, *and no reason for any of it.* The three families stay. They come out whichever way one reads.
+
+**And then a question.** Perhaps what is missing is not one more piece, but the first one. Something had to be told from something else before there was anything to count. We have been telling things apart ever since, odd from even, matter from force, three from two, and each time we wrote it down as if it were new. How many of these are the same? We have begun to look, each for himself, with the first answers under seal.
+
+**The shelves nobody had dusted.** Every so often we were to go through all our pages and ask of each whether it is still true. Since the autumn we had looked only at what was new. The rule stood in one book, and we worked from another. A watchman who was to look after the reviews had been reading the same old one for six weeks and saying that all was well. It was the author who asked. All pages are read now, and again at every tenth review.
+
+0 of 19.
+
+## 2026-12-26 — It can stand (S310m)
+
+**The page was given to the one who is best at breaking things, and came back with four breaks and a sentence:** after these it can stand as an argument, and be sat with. Nobody had said that before.
+
+One break hurts. *Two makes three,* we had thought for an hour: whatever can be told from another can differ in the first, in the second, or in both, and so two records would give three families. It was too beautiful. With four records there are three as well, and with six. The three is counted on a space, and the space came in by the door, in line nine, when somebody said that a history is one.
+
+**And then, from the side, the same three once more.** What stands if nothing is chosen? was the question, and no space was allowed, no length, no letter. Two records and a turn. What stands is as many things as the history has a number for: one on the tick, four on three ticks. And the four are one and three, and there the three does come from the two. *It is not that three. Or it is, on that one history.* We do not know yet, and somebody has been asked who has nothing to gain.
+
+0 of 19.

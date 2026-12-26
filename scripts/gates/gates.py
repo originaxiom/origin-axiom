@@ -3259,17 +3259,20 @@ def gate_gate_controls(_anchor=None):
                   "none is unable to fail)") + note
 
 
+REVIEW_CORE_UNSEEN = range(82, 101)                      # [2026-12-25] entered under "## Review", which this check did not read; none has the three lines
 REVIEW_CORE_FROM = 59                                   # binds the first review written after the rule
 REVIEW_CORE_LINES = ("fresh-clone:", "sample seed:", "gate controls:")
 
 
 def review_core_missing(text, start=REVIEW_CORE_FROM, lines=REVIEW_CORE_LINES):
-    """for the latest review entry numbered `start` or above: which of the three core lines it lacks"""
-    heads = [(int(m.group(1)), m.start()) for m in re.finditer(r"^# Review (\d+) ", text, re.M)]
+    """for the latest review entry numbered `start` or above: which of the three core lines it lacks. [2026-12-25: it read "# Review"
+    alone. From Review 82 on (2026-11-14) an entry stands under "## Review <n> (entered ...", so it went on reading Review 81 and said ok
+    of nineteen reviews it had not seen. Those are named in REVIEW_CORE_UNSEEN and are not asked now.]"""
+    heads = [(int(m.group(1)), m.start()) for m in re.finditer(r"^#{1,2} Review (\d+) (?!\(opened)", text, re.M)]
     if not heads:
         return []
     n, pos = max(heads)
-    if n < start:
+    if n < start or n in REVIEW_CORE_UNSEEN:
         return []
     entry = text[pos:]
     return [l for l in lines if l not in entry]
@@ -3285,7 +3288,28 @@ def gate_review_core():
     missing = review_core_missing(_read(REVIEWS))
     if missing:
         return False, "the latest review entry lacks its core lines: " + ", ".join(missing)
-    return True, "ok"
+    return True, "ok (Reviews %d to %d were entered without the core lines, unseen by this check)" % (REVIEW_CORE_UNSEEN[0], REVIEW_CORE_UNSEEN[-1])
+
+
+def gate_documents_read():
+    """step 7 of the review's protocol, by the author's ruling of 2026-12-25 (P-885): all documents are read, room by room, for Review 100 and
+    for every tenth review after it, and from Review 101 each review names every declared debt older than two reviews. The review after the
+    reading fell due is not entered without it (scripts/review/documents.py, which says what the check cannot see)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("documents_for_gate", os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "review", "documents.py"))       # read at ROOT
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    gone = m.missing(ROOT)
+    if gone:
+        return False, "a room of the documents names what is not there: " + ", ".join(gone[:6])
+    found = m.problems(ROOT)
+    if found:
+        return False, "; ".join(found[:5]) + (" (+%d)" % (len(found) - 5) if len(found) > 5 else "")
+    path = os.path.join(ROOT, m.READINGS)
+    if m.reading_problems(_read(m.READINGS) if os.path.isfile(path) else "", m.FROM):
+        return True, "OWED: the documents read for Review %d; Review %d is not entered without it" % (m.FROM, m.FROM + 1)
+    return True, "the documents are read when it is due"
 
 
 
@@ -4147,6 +4171,7 @@ GATES = {
     "plant-ledger": gate_plant_ledger,
     "selection-family": gate_selection_family,
     "public-face": gate_public_face,
+    "documents-read": gate_documents_read,           # the author's ruling of 2026-12-25: step 7, for Review 100 and every tenth after it
     "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in
 }
 

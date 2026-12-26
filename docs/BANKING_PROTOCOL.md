@@ -89,7 +89,8 @@ so the check must come from outside the memory that failed.**
 ## PART III — THE DECADAL REVIEW: NO DOCUMENT MISREPRESENTS THE STATE
 
 Every review additionally certifies **document currency across the whole repository**, not just the
-arcs.
+arcs. *[2026-12-25, the author's ruling: the reading of all documents is made for Review 100 and for every tenth review after it, and is held by the
+gate `documents-read`.]*
 
 **Mechanically** — `doc-currency` (B984) measures, for each registered living document, the newest
 arc it cites against the newest arc that exists, and fails past a per-document tolerance. A

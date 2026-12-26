@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1785** |
-| words of findings prose | **1,703,975** |
+| words of findings prose | **1,704,813** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1785** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -65,8 +65,8 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2088`** (1547 words, 0 locks)  
-“ALL THAT CAN STAND, IF ALL THAT CAN STAND DOES (PROVED for the list; the principle is the author's; found blind by agy-exp; data-free): of the changes of the one algebra of a closed odd history's forms and five letters there are, in four further dimensions, one force, SU(5), since of the 112 even changes just 24 keep a length and the other 88 taken three times give nothing; three generations of one hand; and scalars, one 24, one 40-bar, three 5, three 10-bar and three neutral ones; the 24 is the one whose value could part the strong force from the weak and the 5 the one that can give mass, the two that the plain theory puts in by hand; 184 states, of which 59 are known; the principle says something because the list is closed, so that it belongs together with the sentence that what can be there are these changes, each once; and by a strict count nothing is saved, fifteen choices and no number at the kindest beside eight and one.”  
+**PROVED — `B2088`** (2255 words, 0 locks)  
+“ALL THAT CAN STAND, IF ALL THAT CAN STAND DOES (PROVED for the list; the principle is the author's; found blind by agy-exp; data-free): of the changes of the one algebra of a closed odd history's forms and five letters there are, in four further dimensions, one force, SU(5), since of the 112 even changes just 24 keep a length and the other 88 taken three times give nothing; three generations of one hand; and scalars, one 24, one 40-bar, three 5, three 10-bar and three neutral ones; the 24 is the one whose value could part the strong force from the weak and the 5 the one that can give mass, the two that the plain theory puts in by hand, though they come with the letters and not with the history (sm3, hostile); 184 states, of which 59 are known; the principle says something because the list is closed, so that it belongs together with the sentence that what can be there are these changes, each once; and by a strict count nothing is saved, fifteen choices and no number at the kindest beside eight and one.”  
 `B2088_if_all_that_can_stand_does_there_are_of_the_changes_of_the_one_algebra_one_force_three_generations_and_scalars_among_them_the_two_kinds_that_the_plain_theory_puts_in_by_hand_and_the_principle_needs_a_closed_list/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  

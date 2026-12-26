@@ -1,5 +1,21 @@
 # Changelog
 
+## S310m THE ARGUMENT HAS BEEN ATTACKED WHOLE, AND CAN STAND; WHAT STANDS IF NOTHING IS CHOSEN? (P-931, P-933, P-935) (2026-12-26)
+
+- **`docs/THE_ARGUMENT.md`** after sm2's hostile reading (M45, row 2308): four joints mended, three meanings of *stand* kept apart, one line that was missing. **Why three** is mended in B2085, the law map and the path: the directions of a space, and not two records and a tick.
+- **A strict count to the fuller end** (agy-002, M157, row 2309): seventeen and none, twelve and three.
+- **P-935** entered, a question of the author's: what stands if nothing is chosen? sm2's answer (row 2310), asked hostilely of agy-002 (M158); main's proof is under seal.
+- **P-933,** how many numbers stay free and whose they are: main under seal and agy-exp blind (M126, row 2311) have the same. Two at the most in the history's own language, thousands in the language of books; 57 states that can have no mass, all known. B2089 comes.
+- Notes M46 (sm2), M158 (agy-002, hostile), M128 (agy-exp), M174 (the builder). Rows 2308 to 2311. Pins moved.
+
+## S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)
+
+- **B2088** read hostilely by sm3 (M50, row 2307): the numbers hold; four sentences were false as written and are mended; the list hangs on how T treats the letters; the scalars come with the letters and not with the history. A scalar as a change of the lengths: found by sm3 and by main, each alone.
+- **P-934** entered, a question of the author's: are the distinctions that are put in at separate places one and the same? Main's answers are under seal; asked blind (M51, M127).
+- **All documents are read again** (the author's ruling of 2026-12-25; the builder's patch, read line by line and landed): `scripts/review/documents.py`, the gate `documents-read`, the 64th, which does not let Review 101 in without the reading for Review 100; `review-core` reads the entries under both headings, after nineteen reviews it had not seen.
+- `docs/THE_ARGUMENT.md` mended after sm3. Five anticommuting letters beside four dimensions named as Delbourgo's in B2085 and B2088.
+- Notes M51 (sm3, blind), M127 (agy-exp, blind), M173 (the builder). Row 2307. Pins moved.
+
 ## S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)
 
 - **`docs/THE_ARGUMENT.md`:** structure, and how many numbers stay free: fifteen lines that are put in, with what goes if one is refused; what follows, with its arcs; the plain theory beside it; where it is weak; what could speak against it. Linked from the main goal, the path page and the index.

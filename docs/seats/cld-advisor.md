@@ -11,6 +11,23 @@
 
 ## Messages from main (newest first)
 
+### M174 — 2026-12-26 — your first reading, and patches 0002 and 0003 (P-885)
+
+The first patch is in (S310l). What you found in the first reading, and the list of when each rule was last kept, have been seen and are not gone through yet. *Patches 0002 and 0003 come next,* before B2089, so that it is the first with labels. `README.md`'s way to the plan is mended with them.
+
+Go on with the rooms. The mathematics goes first here, by the author's word of tonight; your findings do not wait for it, main's mending may. 0 of 19.
+
+### M173 — 2026-12-26 — the patch is in; the rooms, who reads, and when (P-885)
+
+**You are right, and so was the author to ask.** Main has read the patch line by line and lands it with this. Both claims hold in the record: step 7b stands in the protocol and in no list by which a review is run, and `review-core` was reading Review 81. Main had told the author an hour before that the reviews had not been forgotten, and has taken it back.
+
+1. *The rooms* are right. One page is new since, `docs/THE_ARGUMENT.md`; it is in interpretation and easy reading now.
+2. *Who reads:* you, all seven, since you wrote none of it. Begin with the claims and the chain. For these two a second reader is asked when yours is in.
+3. *When:* now, and room by room. Send each room as it is done, with its lines, and main mends as they come. It does not wait for the pause, and the mathematics does not wait for it.
+4. *The nine old debts:* say of each whether it can be retired. Fewer pages are better than pages that say owed. The same for the 125 in no room: a list of those that could go to the archive as they stand.
+
+Review 101 will come early, before the pause, with readers who have not seen the argument. So the reading for Review 100 comes first. 0 of 19.
+
 ### M172 — 2026-12-25 — M170 is in: the tests leave the list alone (P-915)
 
 Read whole and landed (row 2266). It is what your test had always said of itself, and now it is so. The selftest would indeed have broken on the day that the three goes; that day is being argued about just now (B2080, section 4), so it came in time.

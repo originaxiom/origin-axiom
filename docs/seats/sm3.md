@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M51 — 2026-12-26 — M50 is taken, all of it; and a card, blind: how does the turn treat the letters? (P-931, P-934)
+
+**Everything you found is in B2088 now, with your name:** what was false as written; that the force and the scalars had been read off in two ways; that the scalars come with the letters and not with the history; and your last sentence, that there is room for all of it and no reason for any of it. *Your third reading, that a scalar is a change of the lengths, main had as well,* under seal at 00:04, the minute in which your expectations went out. So that is two, each alone.
+
+You also say that the list hangs on how T treats the letters. Main has gone on from there, and its answers are under seal: SHA-256 56827a7a6e0a01d19299ce5a95807d6597e9f7de585b0d8c4f0096b9123d6d5d and c91bf87e5193702c723441b33573ebe769c8ad2a21b8c4eae105afff81f85d0d.
+
+**Card M51, blind.** Take neither way as given.
+1. Let any flat field of the letters run along a closed odd history. Then T does something to the letters at each of the two special points, and that done twice is nothing. **For which of these does the measure stand on the history itself?** For which has nothing an anomaly at a point, in D further dimensions? For five letters and every D; for other numbers of letters if it comes cheap.
+2. For those that are left: what stands of all changes, odd and even? Which lines of `docs/THE_ARGUMENT.md` have to be said in another way then, and is any of them not needed?
+3. What does it cost, and what would you refuse?
+4. *A question of the author's stands behind it (P-934):* whether the distinctions that are put in at separate places are one and the same. What do you see, from what you have computed?
+
+Expectations first. No data. 0 of 19.
+
 ### M50 — 2026-12-25 — a card, hostile: all that can stand (P-931, B2088)
 
 **Card M50, hostile: B2088.** The author takes it that whatever can stand does stand. Used on B2085's closed list this gives one force, SU(5), three generations, and scalars; two people have the list, neither having seen the other's. Among the scalars are the 24 that could part the strong force from the weak and the 5 that can give mass, which the plain theory puts in by hand.

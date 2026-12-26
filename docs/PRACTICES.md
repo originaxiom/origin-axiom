@@ -1691,3 +1691,18 @@ a list of twelve to fourteen when it was fifteen (B2085, M153); a reason for the
 these was found by main, and none by a blind computation: they agreed with the seals. *A blind answer tests the sums. It does not test what is said of them.*
 
 **What it cannot see.** A strict counter and main can share a way of cutting sentences apart; two counts that agree are not two rules. And no count says whether a line is worth what it costs (B2088, section 5).
+
+## All documents are read for every tenth review, and an old debt is named at each — GATED (`documents-read`) (adopted 2026-12-25, the author's ruling; register row P-885)
+
+**The rule.** For Review 100, and for every tenth review after it, every document of every room is read by somebody who did not write it, and
+gets one of four words: current, mended, owed (what, by whom) or retired. The readings stand in `docs/progress/DOCUMENT_READINGS.md`. From
+Review 101 on each review names every declared debt of `doc-currency` that is older than two reviews. The next review is not entered without them.
+
+**Why it exists.** The step has been in the reviews' protocol since 2026-08-09 and was in no list by which a review is run, and in no gate. No review
+after 57 shows a trace of it. On 2026-12-25 nine declared debts were between twelve and twenty weeks old, and 125 pages at the root and in `docs/` stood in no room.
+
+**With it, the core lines of a review are read again.** `review-core` looked for "# Review" and the entries stand under "## Review" since
+2026-11-14: it said ok of Reviews 82 to 100 and had read Review 81. *A check that finds its object by the form of a line says which object it
+found, or it goes on saying ok of the last one that had the form.*
+
+**What it cannot see.** Whether a document was read, and whether the word it got is true.
