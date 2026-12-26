@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1808** |
-| words of findings prose | **1,753,444** |
+| research arcs with findings | **1809** |
+| words of findings prose | **1,755,797** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1808** (100.0 %) |
+| arcs carrying an authored verdict | **1809** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1296 |
+| PROVED | 1297 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2111`** (1677 words, 0 locks)  
-“A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (data-free; no history picked): the rule that a size is how often one is met is the law of rest of a crowd of rings in which every meeting costs the same and nothing else costs anything, one premise and not three; where a single meeting counts for nothing a change of a surface's shape costs nothing, and if a meeting counts, a stroke along it comes back as more than there was (computed: 1.96, 1.63, 1.35 times for three prices on a surface with three folds and a hole), the crowd runs away until one simple ring has shrunk to nothing and all that cross it are gone, and what is left cannot be bent; for a price near nought the shape with its three simplest ways alike is the one that a crowd likes least, and the end is best; found blind by sm2, by hand before any run and by programs of its own (M63); not shown for every price.”  
-`B2111_a_crowd_in_which_a_meeting_counts_does_not_leave_alone_what_can_be_bent_it_breaks_it_and_what_is_left_cannot_be_bent/FINDINGS.md`
+**PROVED — `B2112`** (1452 words, 0 locks)  
+“THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the letters; let the size of one be how much all the others go round it, and the sizes that agree with themselves are the same as when they cross, while a stroke now comes back as -2/L of itself whether it hears the direction or not, so that the forms of odd k, which a crossing does not hear, are heard: for the rings of l and r computed 0.0275 and 0.0177 beside 1/36 and 1/55; making l dearer and r cheaper comes back with the other sign and without end as longer runs are let in, so that the crowd holds the balance between l and r; found blind by agy-002, by hand before any code (M173).”  
+`B2112_in_the_space_of_all_pairs_of_records_histories_do_not_cross_they_go_round_each_other_the_sizes_are_the_same_and_now_the_direction_is_heard/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2411 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

@@ -1,0 +1,8 @@
+a wave, L    0.3400, odd turns: weighed sum 3.3148325, A/L 3.3148325 ; goes with itself 1.7745551, 2/A 1.7745551 ; comes back -5.882353, -2/L -5.882353
+a wave, L    1.2500, odd turns: weighed sum 1.1451765, A/L 1.1451764 ; goes with itself 1.3971646, 2/A 1.3971646 ; comes back -1.600000, -2/L -1.600000
+a wave, L    6.5000, odd turns: weighed sum 0.4092575, A/L 0.4092574 ; goes with itself 0.7518307, 2/A 0.7518307 ; comes back -0.307692, -2/L -0.307692
+a wave, L   91.1414, odd turns: weighed sum 0.1050365, A/L 0.1050364 ; goes with itself 0.2089172, 2/A 0.2089172 ; comes back -0.021944, -2/L -0.021944
+a form of weight 6: comes back 0.333333, 2/(k(k-1)) 0.333333
+a form of weight 18: comes back 0.027778, 2/(k(k-1)) 0.027778
+a form of weight 22: comes back 0.018182, 2/(k(k-1)) 0.018182
+a form of weight 26: comes back 0.012820, 2/(k(k-1)) 0.012821

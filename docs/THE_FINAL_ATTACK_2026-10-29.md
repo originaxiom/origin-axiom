@@ -3,7 +3,7 @@
 *A dated proposal of 2026-10-29, part of the working record. The order of work it proposes was chosen on 2026-10-30; its words are kept as written. (Label added 2026-11-13.)*
 
 <!-- doc-currency: frozen -->
-> **RETIRED 2026-12-26, and kept as written:** an order of work of October 2026, run and ended without support (B1823, B1825). Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+> **RETIRED 2026-12-26, and kept as written:** an order of work of October 2026, run and ended without support (B1823, B1825). The successors that it names for each outcome (section 5 and before) were not taken, and are not owed. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
 
 *Answer first. Under the owner's plenitude, the programme explains our universe when a short description — the object,
 its rule, and our world's address among the worlds the object allows — reproduces the measured numbers, and reproduces

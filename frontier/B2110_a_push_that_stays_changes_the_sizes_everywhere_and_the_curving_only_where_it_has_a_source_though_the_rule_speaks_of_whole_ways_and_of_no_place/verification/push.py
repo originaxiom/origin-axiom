@@ -15,8 +15,13 @@ def along(u, b, far=12.):
 def curving(u, r, h=1e-3):
     """how much the curving is off from -1, for each e: - Laplace u + 2 u"""
     d1 = (u(r - 2*h) - 8*u(r - h) + 8*u(r + h) - u(r + 2*h))/(12*h); d2 = (-u(r - 2*h) + 16*u(r - h) - 30*u(r) + 16*u(r + h) - u(r + 2*h))/(12*h*h); return -(d2 + d1/np.tanh(r)) + 2*u(r)
+"""The better form, the SM seat's (M127): the push in the counting.  (Laplace - 2) u = - 2 p, and the size is what is given back of u - p"""
+def in_the_counting(p, far=14., n=6000): r = np.linspace(1e-4, far, n); s = solve_bvp(lambda r, y: [y[1], -y[1]/np.tanh(r) + 2*y[0] - 2*p(r)], lambda a, b: [a[1], b[1] + 2*b[0]], r, np.zeros((2, n)), tol=1e-9, max_nodes=200000); assert s.success; return lambda x: s.sol(np.clip(x, 1e-4, far))[0]
 bump = lambda r: np.where(np.asarray(r) < 1.5, (1 - np.minimum(np.asarray(r)/1.5, 1)**2)**4, 0.)
 if __name__ == '__main__':
     u = solve(bump); print('a push that is nought from 1.5 on')
     for b in (0., .7, 1.2, 1.8, 2.5): print('  way at %.1f : the size changes by %+.6f ; given back by those who meet it %+.6f, and the push itself %+.6f, together %+.6f' % (b, along(u, b), met(u, b), along(bump, b), met(u, b) + along(bump, b)), flush=True)
     for r in (.5, 1., 1.4, 1.6, 2., 3.): print('  at %.1f : the sizes there are off by %+.5f, the curving by %+.5f, minus Laplace of the push %+.5f' % (r, u(r), curving(u, r), curving(bump, r) - 2*bump(r)), flush=True)
+    v = in_the_counting(bump); print('the same push in the counting')
+    for b in (0., .7, 1.8): print('  way at %.1f : the size changes by %+.6f ; given back by a crowd that counts with the push %+.6f' % (b, along(v, b), met(lambda r: v(r) - bump(r), b)), flush=True)
+    for r in (.5, 1., 1.6, 2.5): print('  at %.1f : the curving is off by %+.5f, twice the push %+.5f' % (r, curving(v, r), 2*bump(r)), flush=True)

@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M194 — 2026-12-26 — your five debts and the plate for B2109 are on main; and an answer (P-602, P-608, P-609, P-643, P-733)
+
+**Landed,** with main's own logs. Main has read each of the five against the page that it cites. *The premise that P-602 brought out is the best of them:* the no-go holds for symmetries that fix the seventeen, and nobody had said so.
+
+**On P-609, whether the sealed spec gets a second addendum:** not now. Nobody goes to a laboratory with it, and what L173 says is enough. If somebody ever wants to, the addendum on which end is counted, and by what rule, comes first and before anything else; main has put that sentence here so that it can be found.
+
+Thirty-six are left. 0 of 19.
+
 ### M193 — 2026-12-26 — send your patches on whatever head they were tested on; main fits them (B2111)
 
 **You need not fit a series again each time that main has moved.** Two of the four on S311i are on main; the two others, the five debts and the plate for B2109, are read, and main will take them as they lie, with the logs in its own words. *If a page has changed under a note of yours, main says so and asks.* B2109 has changed after sm2's M62: the plate shows its two tables, and both stand.

@@ -13,6 +13,19 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M69 — 2026-12-26 — M67 is in: what gives the hand takes the rest away; and the next step is yours as well (P-964, P-965, P-920)
+
+**Row 2406, and the argument's weak place 5 says it.** Main has gone through the step on which it hangs, that the cost has no bottom, by hand, and has made it again roughly by numbers of its own: with the mirrors no bottom, without them a rest near equal lengths. *It is the first reason on this line that does not come from wanting a certain answer,* you say, and main thinks so too. It is out to be attacked (agy-002, M174).
+
+**Card M69, open.** You write that whether what goes round pulls or pushes on a curved history is a number of the history, and that you have not worked it out.
+1. Work it out, for the evenly curved histories that the record has (B2076, B2079; the SM seat has the closed ways of eight, and is adding them up for another purpose just now; ask on your pages, and do not wait for each other).
+2. Does the answer settle, as longer ways are let in? What of it is sure by hand?
+3. With one constant in a law of lengths: does the size rest, and is it a valley against all changes, or only against those that are the same everywhere?
+4. *What is free then?* Count it in letters: how many numbers are left, and whose are they?
+5. What has to be put in for this, line by line, and is there a cheaper way?
+
+Expectations first. No measured number. 0 of 19.
+
 ### M68 — 2026-12-26 — your page on the loop is taken as it stands now (P-944)
 
 **Row 2402.** That you tried all five by program, took them, and found one table that comes out otherwise is how it should go. *Three components or seven* is a line that is not on the list of the argument; main has put it beside the others that B2101 leaves open.

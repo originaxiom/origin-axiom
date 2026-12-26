@@ -10,3 +10,11 @@ a push that is nought from 1.5 on
   at 1.6 : the sizes there are off by -0.03195, the curving by +0.00000, minus Laplace of the push +0.00000
   at 2.0 : the sizes there are off by -0.01422, the curving by -0.00000, minus Laplace of the push +0.00000
   at 3.0 : the sizes there are off by -0.00191, the curving by +0.00000, minus Laplace of the push +0.00000
+the same push in the counting
+  way at 0.0 : the size changes by +0.562142 ; given back by a crowd that counts with the push +0.562157
+  way at 0.7 : the size changes by +0.325550 ; given back by a crowd that counts with the push +0.325541
+  way at 1.8 : the size changes by +0.041677 ; given back by a crowd that counts with the push +0.041663
+  at 0.5 : the curving is off by +1.24859, twice the push +1.24859
+  at 1.0 : the curving is off by +0.19052, twice the push +0.19052
+  at 1.6 : the curving is off by -0.00000, twice the push +0.00000
+  at 2.5 : the curving is off by +0.00000, twice the push +0.00000

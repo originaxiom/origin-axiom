@@ -20623,6 +20623,17 @@
    "status": "banked",
    "domain": "dynamics"
   },
+  "B2112": {
+   "slug": "in the space of all pairs of records histories do not cross they go round each other the sizes are the same and now the direction is heard",
+   "motifs": [
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "units_scale",
+   "obstacle_conf": 2,
+   "status": "dead",
+   "domain": "quantum"
+  },
   "B211": {
    "slug": "metallic arithmetic geometric faces",
    "motifs": [

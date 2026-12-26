@@ -1,0 +1,4 @@
+atoms: 17 ; not real: [] ; negative: []
+values made in one step: 1173 ; moved by complex conjugation: 0
+with one odd atom planted: 1314 values ; moved: 138 ; all of them hold the planted one: True
+and if the two roots of 5 and of 3 are exchanged: moved: 254 ; so this exchange must not count as a symmetry of the object

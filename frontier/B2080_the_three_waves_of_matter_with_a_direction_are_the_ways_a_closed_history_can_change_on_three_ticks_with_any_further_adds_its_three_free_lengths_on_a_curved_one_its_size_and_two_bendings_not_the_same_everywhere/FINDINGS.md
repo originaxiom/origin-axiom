@@ -139,3 +139,5 @@ Main's program writes f in the regular solutions about the middle of a Dirichlet
 ## Not claimed
 
 - That matter carries a direction or is a change of the history. That a history is hyperbolic. Any number of nature.
+
+*[2026-12-26: sm3 has asked where the three lengths of three ticks go (M67, row 2406). At one loop, with the list of the argument, they have no place of rest: the ratios run to one long step and two short ones. The step on which it hangs, that the cost has no bottom, main has gone through by hand and made again roughly by numbers.]*

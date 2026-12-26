@@ -10,7 +10,7 @@ Rows cite the banked locus and the correcting locus.*
 
 | what was asserted | where banked | the correction | where corrected |
 |---|---|---|---|
-| B519's negative: "no external crossing" (read as sufficient) | B519 FINDINGS | RETRACTED — mixed-chain gap-opening is falsifiable; the discriminating fact was never computed in-sandbox | the B525 audit (3/10 banked negatives cracked); the compute-the-discriminating-fact rule |
+| B519's negative: "no external crossing" (read as sufficient) | B519 FINDINGS | RETRACTED — mixed-chain gap-opening is falsifiable; the discriminating fact was never computed in-sandbox *[2026-12-26, P-608: it was computed, on 2026-08-13, on the audit seat's branch (commit 53da05f6, folder tierB_opening, the output of its program layer0b): under the convention as it was pinned the mixed row fails for every directive, and under the other a decoy with no Thue-Morse in it passes as well, so that the fact does not discriminate. Main has not made it again, and does not choose between the conventions.]* | the B525 audit (3/10 banked negatives cracked); the compute-the-discriminating-fact rule |
 | "exponent = rank from Cayley–Hamilton" (SL(4)) | B90/V74 | REFUTED — both SL(4) components satisfy L1b with exponents 4 vs 3; L1a was a tautology | the V75 audit; B90 reclassified as reformulation |
 | B95's "forced" principal spectrum read unconditionally; "any 5-dim rep reducible/non-ss 0/120" | B95/V79 | CORRECTED — "forced" is conditional on the mult-(n−2) ansatz; non-ss irreducibles exist (2 certificates); the n=5 absence holds for the finite-order/principal family | B153/V142–V145 (the det-t=0 drift found) |
 | PC13's "SL(4) component" claim | PC13 | REPLACED — degree=rank is rank-stratified: component@3, slice@4, absent@5 | B153 |

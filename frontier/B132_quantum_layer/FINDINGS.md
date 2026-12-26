@@ -14,6 +14,8 @@ was built on a **stale snapshot** (pre-B130/B131); its numbering and one "open" 
 (reconciled below). The genuinely new content is a whole **quantum layer** on top of the classical character-variety
 results (B127–B131): the SU(2)_k Witten–Reshetikhin–Turaev data `Z_k` of the metallic once-punctured-torus bundles.
 
+*[2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1 and comes back after six rounds, while LR has trace 3 and never does. The coherence is that word's.] The metallic bundles need L with the opposite hand (B1851, part B; harvest row 1610). The numbers on this page are not read again, since no knot is chosen any more (P-893).*
+
 **One-line result (corrected).** The SU(2)_k eigenvalue **field content is quantum-group arithmetic** — the word's
 spin-content mod 4 (the T-matrix twist `exp(·πi/4)`), present in achiral and chiral words alike, **not** a chirality or
 manifold property; the classical trace fields stay disjoint (ℚ(√−3)∩ℚ(i)=ℚ). The robust **single-seed** facts: the

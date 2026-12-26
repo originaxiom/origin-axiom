@@ -20,5 +20,7 @@ for arc, frags in need.items():
         ok &= hit
 sys.exit(0 if ok else 1)
 PY
+echo "and the step itself, with two planted cases:"
+python3 frontier/B1225_*/verification/nothing_is_moved.py | diff - frontier/B1225_*/verification/nothing_is_moved_out.txt && echo "  the same as the kept output"
 echo
 echo "REPRODUCES"

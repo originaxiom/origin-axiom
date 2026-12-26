@@ -17,7 +17,8 @@ NODES, EDGES, STATS, FAILS, NOTES, ROWS = bm.build()
 
 def test_every_pin_checks_and_the_map_is_consistent():
     assert FAILS == [], FAILS[:5]
-    assert STATS["pins_checked_on_main"] >= 230          # 240 until 2026-12-26, when thirty debts left the register (main's M179) and their nodes and pins with them
+    debts = [n for n in NODES if n["kind"] == "debt"]                     # CHANGED 2026-12-26: the floor counted the debts' own pins, 240 and then 230, and fell with every debt that was paid
+    assert all(n["pins"] for n in debts) and STATS["pins_checked_on_main"] - sum(len(n["pins"]) for n in debts) >= 189     # without them it has no reason to fall
     assert STATS["pins_checked_on_seat_branches"] + STATS["seat_pins_unavailable_in_this_clone"] == 39
     if STATS["seat_pins_unavailable_in_this_clone"] == 0:
         assert STATS["pins_checked_on_seat_branches"] == 39

@@ -11,7 +11,8 @@
  "rests_on_seat": [],
  "cites_seat": [
   "agy-exp's blind answer, M145, with the cone and the bending",
-  "sm2's sentence on what comes in with a meeting, M60"
+  "sm2's sentence on what comes in with a meeting, M60",
+  "the SM seat's hostile reading, M127, with the better form"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -22,7 +23,7 @@
   "reach": "class",
   "hypotheses": "first order only; closed surfaces that are curved the same everywhere; a push that hangs on the place alone, by a smooth function with mean nought; what B2109 borrows is borrowed here; section 3, on a space, is main's alone; that the source of a push be called a weight is a reading"
  },
- "claim_one_line": "A PUSH THAT STAYS (three lines from B2109; data-free; no history picked): let every ring get, beside how often it is met, a small push that stays, the sum along it of a function P of the place; then the sizes that agree with themselves are to first order the lengths on a surface whose curving is -1 less Laplace of P, so that the sizes change everywhere, and the curving only where the push has a source, though the rule speaks of whole ways and of no place; a lump makes the tip of a cone and leaves all else evenly curved, as a weight does in books in a world with two directions of space (that name is a reading); a push along a bending has no answer near by; found blind by agy-exp before any run (M145).",
+ "claim_one_line": "A PUSH THAT STAYS (three lines from B2109; data-free; no history picked): let every ring get, beside how often it is met, a small push that stays, the sum along it of a function P of the place; then the sizes that agree with themselves are to first order the lengths on a surface whose curving is -1 less Laplace of P, so that the sizes change everywhere, and the curving only where the push has a source, though the rule speaks of whole ways and of no place; a lump makes the tip of a cone and leaves all else evenly curved, as a weight does in books in a world with two directions of space (that name is a reading); a push along a bending has no answer near by; found blind by agy-exp before any run (M145); in a better form, the SM seat's (M127), a push p in the counting curves the surface by twice p at the place, with no source and no mean, which is the line by which every surface ties its curving to how fast neighbouring ways part, and no law of weight.",
  "weave_or_thread": "weave (all histories together, none picked and none to be left out)",
  "labels": [
   {

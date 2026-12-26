@@ -1,7 +1,7 @@
 {
  "id": "B132",
  "verdict": "PROVED",
- "claim_one_line": "The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is |O_K^x|/2, and Lee-Yang is the native physics.",
+ "claim_one_line": "The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is |O_K^x|/2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1 and comes back after six rounds, while LR has trace 3 and never does. The coherence is that word's.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

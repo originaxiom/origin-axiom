@@ -1,0 +1,43 @@
+{
+ "id": "B2112",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2107",
+  "B2109"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002's blind answer, M173, with what crossing has to do with going round and what a long run counts",
+  "the SM seat's page of October on where histories live, P-178"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "histories as closed ways in the space of all pairs of records up to scale, which is the space round a trefoil",
+  "object": "sizes of rings that are, up to one number for all, how much all rings go round each, another counting by e to the minus its size; and small strokes of them",
+  "reach": "class",
+  "hypotheses": "first order only; closed surfaces curved the same everywhere, smooth strokes, how the crowd answers taken from others; for the rings of l and r, whose surface has a hole, computed with runs cut off at eleven; the price of going round is put in"
+ },
+ "claim_one_line": "THEY DO NOT CROSS, THEY GO ROUND EACH OTHER (its parts known; data-free; no history picked): in the space of all pairs of records two histories never meet and go round each other, how often being read off from the letters; let the size of one be how much all the others go round it, and the sizes that agree with themselves are the same as when they cross, while a stroke now comes back as -2/L of itself whether it hears the direction or not, so that the forms of odd k, which a crossing does not hear, are heard: for the rings of l and r computed 0.0275 and 0.0177 beside 1/36 and 1/55; making l dearer and r cheaper comes back with the other sign and without end as longer runs are let in, so that the crowd holds the balance between l and r; found blind by agy-002, by hand before any code (M173).",
+ "weave_or_thread": "weave (all histories together, none picked and none to be left out)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that a stroke comes back as minus two over its eigenvalue, whether it hears the direction or not",
+   "scope": "closed surfaces that are curved the same everywhere, to first order, counted by going round",
+   "by": "the theorem of section 3"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "the rule itself, with a price for going round",
+   "scope": "the whole page",
+   "by": "What stands against it, 3"
+  }
+ ],
+ "opens_frame": false
+}

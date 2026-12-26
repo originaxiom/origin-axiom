@@ -32,6 +32,8 @@ Five steps, each citing a banked result:
 4. An Aut(D)-invariant is fixed by every subgroup of Aut(D), hence by **G**.
 5. {+, −, ×, ÷, √} are G-equivariant, so **G fixes every atom, hence every menu value.**
 
+*[2026-12-26, P-602: computed, and not only cited (`verification/nothing_is_moved.py`). The seventeen atoms are real and none is negative; that is what lets the root through, taken as the one that is not negative. Of the 1,173 values that one step makes, complex conjugation moves none; with one odd atom planted it moves 138, and all of them hold the planted one. **And a premise that was not said:** the exchange of the two roots of 5 and of 3 moves two of the atoms and 254 of the values. It is a symmetry of the numbers and none that is read off the object; the result is for symmetries that fix the seventeen, and for no others.]*
+
 > **G acts trivially on the menu.** All 11,720 are fixed points.
 
 GC-15's regime (i) needs G **transitive** to give a unique invariant measure and a cost of log₂|T|

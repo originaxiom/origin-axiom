@@ -1,0 +1,4 @@
+runs of up to  7, what tells l from r: given back with the same sign 0.0641 0.0309 0.0254 0.0176 0.0148 0.0117 0.0092 ; with the other -1.2703 -0.1838 -0.0810 -0.0383 -0.0284 -0.0241 -0.0149 -0.0129 -0.0118
+runs of up to  9, what tells l from r: given back with the same sign 0.0658 0.0342 0.0270 0.0203 0.0173 0.0143 ; with the other -1.5157 -0.2409 -0.1029 -0.0524 -0.0373 -0.0300 -0.0204 -0.0184 -0.0160 -0.0136
+runs of up to 11, what tells l from r: given back with the same sign 0.0663 0.0351 0.0275 0.0213 0.0177 0.0149 ; with the other -1.7128 -0.2911 -0.1218 -0.0640 -0.0430 -0.0337 -0.0260 -0.0199 -0.0196 -0.0156
+runs of up to  9, what l and r have in common: given back with the same sign 0.0660 0.0347 0.0273 0.0217 ; with the other -0.5025 -0.1499 -0.0716 -0.0428 -0.0339 -0.0250 -0.0185 -0.0184

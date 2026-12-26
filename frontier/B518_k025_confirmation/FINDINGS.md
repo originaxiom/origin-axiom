@@ -51,6 +51,6 @@ adversarial absorbing-loop gate REFUTED this 3-0 (recomputed at dps=60): the two
 labels (dyadic 1/2, golden phi^-1=phi-1) ARE the Perron gap-labeling modules of the two substitutions
 (the two banked ends); the mixed chain carries both because gap-labeling (Bellissard) is ADDITIVE over
 combined substitutions - a KNOWN theorem. A lab confirming the 2x2 table confirms gap-labeling, NOT that
-the object is fundamental; it pre-absorbs its own outcome. **Tier B is MEASURABLE but is NOT a crossing.**
+the object is fundamental; it pre-absorbs its own outcome. **Tier B is MEASURABLE but is NOT a crossing.** *[2026-12-26, P-608: it was computed, on 2026-08-13, on the audit seat's branch (commit 53da05f6, folder tierB_opening, the output of its program layer0b): under the convention as it was pinned the mixed row fails for every directive, and under the other a decoy with no Thue-Morse in it passes as well, so that the fact does not discriminate. Main has not made it again, and does not choose between the conventions.]*
 The mixed-chain law remains a correct, banked structural prediction (known-physics-level); it is not the
 firewall crossing it was labeled. See frontier/B519_re_mining/VERDICT.md.

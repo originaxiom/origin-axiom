@@ -1,5 +1,16 @@
 # Changelog
 
+## S311m THEY GO ROUND EACH OTHER, AND WHAT GIVES THE HAND TAKES THE REST AWAY (B2112, B2110; P-178, P-920, P-960, P-962, P-964, P-965; P-602, P-608, P-609, P-643, P-733) (2026-12-26)
+
+- **B2112 (PROVED,** to first order, on closed evenly curved surfaces; computed for the rings of l and r**):** counted by how much the others go round one, the sizes are the same as when they cross, and every stroke comes back as minus two over its eigenvalue, whether it hears the direction or not. A seal of 15:46 is open. P-962 closed (agy-002, M173, row 2407).
+- **B2110 in a better form, with a reason, and its reading narrower** (the SM seat, M127, row 2408).
+- **The three lengths of three ticks do not come to rest** (sm3, M67, row 2406): weak place 5 of the argument says it, and B2080 has a note. P-964 closed, out for a strict reading.
+- P-965 entered: on a curved history, does what goes round pull or push, and what holds the size?
+- **Five more small debts, by the builder:** B1225's check computes now, and a premise of its no-go is said (P-602); two old scopes (P-608); an edge count that is one end's and one detector's (P-609); successors of an old plan that are not owed (P-643); a word that is not LR (P-733).
+- **A plate** for B2109, by the builder.
+- B2111's line on the literature corrected: it named a search that had not been made; it has been made since. One entry in the ledger of errors.
+- Rows 2406 to 2408. Notes M69 (sm3, open), M174 (agy-002, strict), M129, M65 (sm2, hostile), M194. Pins moved.
+
 ## S311l A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (B2111; P-944, P-945, P-956, P-959, P-963, P-964) (2026-12-26)
 
 - **B2111 (PROVED** for what the rule is; the rest computed, and not shown for every price**):** the rule of B2107 is the law of rest of a crowd in which every meeting costs the same and nothing else costs anything; if a meeting counts, a change of a surface's shape comes back as more than there was, and the crowd runs until what is left cannot be bent. Two seals of 15:46 and 16:41 are open. P-963 closed. Notes on B2107, B2108 and B2109; the path says it.

@@ -28,3 +28,8 @@ def test_whose_tones_they_are():
     w, V = a.by_the_rule(9); j = int(np.argmax(w)); x, y = np.array([I[r].imag for r in a.RINGS]), V[j]; assert np.corrcoef(x, y)[0, 1]**2 > .995 and '1.7956' in PAGE
 def test_the_sealed_page():
     import hashlib; assert hashlib.sha256((HERE/'sealed'/'HOW_THE_SIZES_COME_BACK.md').read_bytes()).hexdigest() == '0f2cc08fab94f694e2c0622f1b75626ccc8f7de6f0757a03d7a2073dabcb9296' and '1/36 (eighteen)' in (HERE/'sealed'/'HOW_THE_SIZES_COME_BACK.md').read_text(encoding='utf-8') and '1/36' in PAGE
+def test_the_plate():
+    import plate_tones as q
+    T = q.tones(); m = max(T); assert len(T) >= 6 and all(abs(x*d - 1) < .08 for x, d in zip(T[m], (15, 28, 45, 66, 66)))        # the five at the longest runs, within eight in a hundred of the fractions
+    names, F = q.rings(); assert len(names) == 9 and all(len(a) == len(b) == 9 and max(abs(x - y) for x, y in zip(a, b)) < .01 for a, b in F.values())
+    assert q.svg().strip() == (HERE.parent/'figures'/'the-sizes-ring.svg').read_text(encoding='utf-8').strip()

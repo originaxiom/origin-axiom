@@ -14,6 +14,11 @@ def test_where_the_curving_is_off():
     for r in (.5, 1., 1.4): assert abs(p.curving(U, r) - (p.curving(p.bump, r) - 2*p.bump(r))) < 1e-4 < abs(p.curving(U, r))
     for r in (1.6, 2., 3.): assert abs(p.curving(U, r)) < 1e-4 and abs(U(r)) > 1e-3
     assert '3.3262' in PAGE and abs(p.curving(U, .5) - 3.3262) < 1e-3
+def test_the_push_in_the_counting():
+    v = p.in_the_counting(p.bump)
+    for b in (0., .7, 1.8): assert abs(p.along(v, b) - p.met(lambda r: v(r) - p.bump(r), b)) < 5e-5
+    for r in (.5, 1., 1.6, 2.5): assert abs(p.curving(v, r) - 2*p.bump(r)) < 1e-4
+    assert '2 e p(x)' in PAGE
 def test_a_lump_makes_a_cone():
     """u is M times (cosh r ln coth(r/2) - 1)/(2 pi); a circle at the distance R has lost M sinh R of its length"""
     G = lambda r: (cosh(r)*log(1/tanh(r/2)) - 1)/(2*pi); sum_ = lambda r: sinh(r)*log(1/tanh(r/2))/(2*pi); h = 1e-4

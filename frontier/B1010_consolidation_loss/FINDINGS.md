@@ -62,7 +62,7 @@ carrying one"**).
 
 ## 3. THE SMALLER LOSSES, same mode (recorded; restoration = one row each, not urgent)
 
-- **B132** — field content = word-spin-mod-4 quantum-group arithmetic; m = 1 uniquely coherent.
+- **B132** — field content = word-spin-mod-4 quantum-group arithmetic; m = 1 uniquely coherent. *[2026-12-26, P-733: that m = 1 word has trace 1 and is not LR; see B132's note.]*
   LAW_MAP: 0.
 - **B221–B223** — matter from multiplicity: the golden chain's c = 7/10 **is** M(4,5), the first
   N=1 superconformal model; emergent SUSY, IR-only (B223's honest negative). LAW_MAP: 0.

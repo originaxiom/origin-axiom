@@ -23373,3 +23373,23 @@ It had gone one step further than we had, and looked at what remains. There noth
 So this is how it is with numbers that nobody has fixed, in such a world. They do not stay. And nobody has chosen what comes instead.
 
 0 of 19.
+
+## 2026-12-26 — What gives the hand takes the rest away (S311m)
+
+On paper three ticks are the simplest of all histories. They are flat, and one can count everything on one's fingers. Three lengths go with them, and we had always written: these are free.
+
+Somebody has asked now whether they stay where one puts them.
+
+They do not. Whatever goes round such a history costs a little or saves a little, and how much hangs on the lengths. Matter pushes. The force pulls. Hold the whole size by hand, and look at the three against one another: they slide. One gets long and two get short, and it does not end.
+
+One would like to know who is to blame. It is the mirror. If one leaves the mirrors out, the three lengths come to rest side by side, nearly alike, as one would have wished. *But the mirrors come from turning space over, and that is what gives matter its hand.*
+
+So on three ticks one can have the hand or the rest.
+
+There are other histories, crooked all through and everywhere alike. They have no three lengths. They have one. We had looked at them for weeks with something like a bad conscience, for nobody had given us a reason to take them. Now there is one. It does not come from wanting.
+
+It is one reason, from one seat, on one evening. Another has it to take apart.
+
+*And meanwhile two histories met, and did not meet.* In the plane they must cross. But each knows at every place where it is going, and where that is counted there is room. They pass, and go round each other like threads. We had written down under seal what one would hear then that one cannot hear when they cross: two notes, one in thirty-six and one in fifty-five. This morning the first of them had been our mistake. Now both stood there. Somebody else had found them without being told.
+
+0 of 19.

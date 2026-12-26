@@ -2,6 +2,8 @@
 
 **Verdict: PROVED** for closed evenly curved surfaces, to first order, in two ways that know nothing of each other (sections 2 and 3; what they borrow is said), **and found blind by agy-exp,** by hand and before any run (M143, row 2390); **computed** for the rings of l and r, which live on a surface with a hole (section 4). *Its parts are known; main has not found the formula itself in print, in ten searches.* Data-free. No history is picked.
 
+![Five parts of a disturbance that come back, going to one fifteenth, 1/28, 1/45 and 1/66 twice; and along nine rings what comes back lies on the forms of weight 12 and 16](figures/the-sizes-ring.svg)
+
 *Why it was asked.* B2107 lets sizes find themselves: a size is how often one is met, and the large are rare. That one always gets there, and that there is one set only, was computed there and not proved. **What does the rule make of a small disturbance?**
 
 ## Seen first
