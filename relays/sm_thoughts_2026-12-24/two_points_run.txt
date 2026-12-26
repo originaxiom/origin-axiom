@@ -1,0 +1,16 @@
+LFLFFFF   special points: 2; volume 8.243
+   spread 0.200: what comes back turned, over all places: 0.2356 (two eighths are 0.2500) | what comes back unturned: 22.2 | the one over the other, over the cube of the spread over the volume: 10.922
+   spread 0.141: what comes back turned, over all places: 0.2426 (two eighths are 0.2500) | what comes back unturned: 64.1 | the one over the other, over the cube of the spread over the volume: 11.027
+   spread 0.100: what comes back turned, over all places: 0.2463 (two eighths are 0.2500) | what comes back unturned: 183.2 | the one over the other, over the cube of the spread over the volume: 11.082
+   spread 0.071: what comes back turned, over all places: 0.2481 (two eighths are 0.2500) | what comes back unturned: 520.7 | the one over the other, over the cube of the spread over the volume: 11.109
+FFFFFL    special points: 2; volume 6.071
+   spread 0.200: what comes back turned, over all places: 0.2356 (two eighths are 0.2500) | what comes back unturned: 16.4 | the one over the other, over the cube of the spread over the volume: 10.922
+   spread 0.141: what comes back turned, over all places: 0.2426 (two eighths are 0.2500) | what comes back unturned: 47.2 | the one over the other, over the cube of the spread over the volume: 11.027
+   spread 0.100: what comes back turned, over all places: 0.2463 (two eighths are 0.2500) | what comes back unturned: 134.9 | the one over the other, over the cube of the spread over the volume: 11.082
+   spread 0.071: what comes back turned, over all places: 0.2481 (two eighths are 0.2500) | what comes back unturned: 383.6 | the one over the other, over the cube of the spread over the volume: 11.109
+LLFFLFFF  special points: 2; volume 7.949
+   spread 0.200: what comes back turned, over all places: 0.2356 (two eighths are 0.2500) | what comes back unturned: 21.4 | the one over the other, over the cube of the spread over the volume: 10.922
+   spread 0.141: what comes back turned, over all places: 0.2426 (two eighths are 0.2500) | what comes back unturned: 61.8 | the one over the other, over the cube of the spread over the volume: 11.027
+   spread 0.100: what comes back turned, over all places: 0.2463 (two eighths are 0.2500) | what comes back unturned: 176.7 | the one over the other, over the cube of the spread over the volume: 11.082
+   spread 0.071: what comes back turned, over all places: 0.2481 (two eighths are 0.2500) | what comes back unturned: 502.2 | the one over the other, over the cube of the spread over the volume: 11.109
+so the points' share beside the whole goes as the third power of the shortest length over the size, with the number 11.14 before it: 2/8 times (4 pi) to the 3/2

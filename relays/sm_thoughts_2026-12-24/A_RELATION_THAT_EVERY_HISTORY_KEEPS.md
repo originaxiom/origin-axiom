@@ -51,7 +51,7 @@ For the e-table the same with a' and g, *and with the same s, n and d.* The five
 
 ## What it is good for, and what is missing
 
-No choice of a history can mend them, and that is new. *But a law can:* each of them needs one thing said of it. So the first question is sm3's: **do the two special points carry anything of their own?** If somebody can show that they do not, the long relation is one sentence that can be wrong whatever else the law is. Until then neither is one that can be asked. **Before anybody looks, these have to be written down, or a "no" is no no, and a "yes" no yes:**
+No choice of a history can mend them, and that is new. *But a law can:* each of them needs one thing said of it. So the first question is sm3's: **do the two special points carry anything of their own?** If somebody can show that they do not, the long relation is one sentence that can be wrong whatever else the law is. Until then neither is one that can be asked. *(An answer, 13:24 UTC: WHAT_THE_TWO_POINTS_CARRY.md. They will carry something, but it counts only by the cube of the shortest length over the volume. So the long relation is spoiled later than the short one.)* **Before anybody looks, these have to be written down, or a "no" is no no, and a "yes" no yes:**
 
 1. *Where the masses are to be taken.* They slide (P-956). The relation is one at the size of the history, and nobody knows that size.
 2. *What carries them from there to here,* and what of it is counted.
