@@ -1,0 +1,4 @@
+rows that read the same both ways: [0, 1, 4, 5, 8, 9, 12, 13, 16, 17] letters
+the rule, one letter put and mended by the fewest new ones, stands at [0, 1, 4, 5, 8, 9, 12, 13, 16, 17]
+and by B2082, theorem 1, the further dimensions for so many letters of charge: 1: endless, 4: endless, 5: [4], 8: endless, 9: [4, 8, 12], 12: endless, 13: [4, 8, 12, 16, 20], 16: endless, 17: [4, 8, 12, 16, 20, 24, 28]
+DECISIVE: 0 and 1 more than a multiple of four, without end; five is among them and is not singled out: yes

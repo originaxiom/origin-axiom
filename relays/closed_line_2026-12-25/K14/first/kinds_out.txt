@@ -1,0 +1,7 @@
+1 letters,    13 rows of choices: kinds 2, classes of odd and even that are written 2 of 2; a choice of x exchanges "on x" and "between" and leaves the others: True
+2 letters,  2047 rows of choices: kinds 3, classes of odd and even that are written 3 of 4; a choice of x exchanges "on x" and "between" and leaves the others: True
+3 letters,  1093 rows of choices: kinds 4, classes of odd and even that are written 4 of 8; a choice of x exchanges "on x" and "between" and leaves the others: True
+4 letters,  1365 rows of choices: kinds 5, classes of odd and even that are written 5 of 16; a choice of x exchanges "on x" and "between" and leaves the others: True
+two letters: the kind names the one sign that the ring does not hear, (on a, on b) = {'-': (1, 1), 'a': (1, 0), 'b': (0, 1)}, and the moves do the same to both: True
+kinds and signs, by the number of letters: 2 and 1, 3 and 3, 4 and 7, 5 and 15; the same number for two letters alone
+DECISIVE: the rule has n + 1 kinds on n letters, and for two letters they are the three signs: yes

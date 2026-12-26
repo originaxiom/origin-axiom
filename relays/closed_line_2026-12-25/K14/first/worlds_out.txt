@@ -1,0 +1,18 @@
+the sets for two letters: {'nothing': 1, 'the letters': 2, 'the kinds': 3, 'the classes': 4, 'the signs': 3, 'the ways of reading': 2, 'the ways round': 2, 'the orders': 6}
+pages: 8 for the families times 36 for the letters, 288
+families, by one word each: {1: 1, 2: 3, 3: 2, 4: 1, 6: 1}
+letters with a hand and at least one number of dimensions (odd, five and more): 12 of the 36 ways
+    5 letters, 3 and 2      6 ways, further dimensions [4]
+    5 letters, 4 and 1      1 ways, further dimensions [4]
+    7 letters, 4 and 3      2 ways, further dimensions [4, 8]
+    7 letters, 6 and 1      1 ways, further dimensions [4, 8]
+    9 letters, 6 and 3      2 ways, further dimensions [4, 8, 12]
+worlds that can be had: 25 different ones, by 96 pages; ours by 12 of them (1 in 8.0)
+   two families                       18 pages
+   four families                      6 pages
+   one family                         6 pages
+   five letters as four and one       2 pages
+   seven letters as four and three    4 pages
+   seven letters as six and one       2 pages
+the one formula, letters and kinds together, families the kinds: n = 1: 2 families, 3 letters as 2 and 1, dimensions None; n = 2: 3 families, 5 letters as 3 and 2, dimensions [4]; n = 3: 4 families, 7 letters as 4 and 3, dimensions [4, 8]; n = 4: 5 families, 9 letters as 5 and 4, dimensions [4, 8, 12]
+DECISIVE: ours can be had, and two families as easily: yes
