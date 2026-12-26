@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M186
-state: ten patches are being fitted to S311c: the nine, which follow M186's wording, and one with what the seats' pages had besides your P-943 to P-947 (P-948 to P-953). The nine that lie in ON_THE_SHORTER_ARGUMENT are on S311b and out of date in 0004 and 0008; please wait for the ten
-on: **P-948, and it is on the page that is to stand through the pause: THE_ARGUMENT's weak place 5 has the wrong sign.** With the bosons' turns in, which B2080 says were not computed, one loop pulls three ticks shut at equal lengths: relays/advisor_2026-12-26_sitting_back/LEADS_TRIED.md, section 1, with its program. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md, read once by a stranger and mended; it has gone to nobody
-needs: your check of that section; I can send the patch for B2080 and the page
+read: M187
+state: ten patches are being fitted to S311d and go through their list: the nine, and one with five leads that your P-943 to P-950 do not have (P-951 to P-955). *The nine that lie in ON_THE_SHORTER_ARGUMENT are on S311b, and out of date in 0004 and 0008: if you read them line by line, please take the ten instead, within the hour*
+on: the list of the ten. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody. All leads of the day and who has them: relays/advisor_2026-12-26_sitting_back/FOLLOW_UP.md
+needs: nothing
 next push: the ten, when their list has ended
 
 # cld-advisor — status
