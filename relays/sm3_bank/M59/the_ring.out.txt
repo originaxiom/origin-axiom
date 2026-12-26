@@ -1,0 +1,47 @@
+1. The tick closed with an axis of order n: phases on the records, signs among them, and what each ring leaves with a direction beside
+   n = 1: 1 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 3): 1}
+   n = 2: 5 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1, (4, 5, 0): 1}
+   n = 3: 16 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1, (3, 2, 3): 1, (6, 4, 0): 2}
+   n = 4: 45 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1, (4, 5, 0): 1, (8, 3, 0): 1, (8, 15, 0): 4}
+   n = 5: 121 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1, (5, 11, 3): 2}
+   n = 6: 320 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1, (3, 2, 1): 1}
+   n = 7: 841 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1, (7, 29, 3): 4}
+   n = 8: 2205 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1}
+   n = 9: 5776 phases; (length of the ring, order of the phase, net families) times: {(1, 1, 1): 1, (3, 2, 1): 1, (9, 19, 3): 2, (9, 38, 3): 6}
+a sign can sit on the tick's records just if three divides the order of the axis: True
+the ring of three signs with a direction leaves three families for order three and only there: True; [(3, 3), (6, 1), (9, 1)]
+AGAINST MY EXPECTATION: for order five, seven and nine rings of other phases leave three as well, each as long as the order: True; {5: {(5, 11): 2}, 7: {(7, 29): 4}, 9: {(9, 38): 6, (9, 19): 2}}
+on the flat tick: no phase leaves one, the signs three, the two rings of order four none: True
+on the flat tick the ring of signs and a direction are the same representation of the turns: True
+the ring is one thing: the sum of squares of its traces is the number of turns: True
+2. Flat tick, waves by thirds of the letters (degrees 0 and 2, degrees 1 and 3); T's sign picks one of the two
+   a number               [(1, 1), (0, 0), (0, 0)]
+   an area                [(1, 1), (1, 1), (1, 1)]
+   spin two               [(1, 1), (2, 2), (2, 2)]
+   the ring alone         [(1, 1), (1, 1), (1, 1)]
+   direction alone        [(1, 1), (1, 1), (1, 1)]
+   direction in the ring  [(3, 3), (3, 3), (3, 3)]
+two directions fall into three things, and two of them leave broken families: True
+a direction in the ring leaves three for each third, as one thing: True
+   one sign on THREE ticks, no axis, a direction beside, by degree: [[1, 2, 2, 1], [1, 2, 2, 1], [1, 2, 2, 1]]
+the waves of the ring on the tick are the waves of one sign on three ticks: True; [1, 2, 2, 1]
+a sign on the records comes back to itself after three ticks and not before: True
+3. Traces of a third of a turn, on a direction [0, 0], on the ring [0, 0]
+so nothing but the cube of the turn is heard at the points, and nothing along the axis: True
+4. What moves a letter, for the six kinds of ways to part three and two by thirds (a: the three letters, b: the two)
+   a, b = 0, 1 thirds: 48 states; doublets that can give mass 0; coloured triples 3; states with the colour of a quark 33; measure on the history False
+   a, b = 0, 2 thirds: 48 states; doublets that can give mass 0; coloured triples 3; states with the colour of a quark 33; measure on the history False
+   a, b = 1, 0 thirds: 45 states; doublets that can give mass 2; coloured triples 0; states with the colour of a quark 0; measure on the history True
+      all of it (colour, its sort, weak, six times the charge): {(1, '', 1, 0): 1, (1, '', 2, -9): 1, (1, '', 2, -3): 1, (1, '', 2, 3): 1, (1, '', 3, -6): 1, (1, '', 3, 0): 1, (8, '', 1, 0): 1, (8, '', 1, 6): 1, (8, '', 2, 3): 1}
+   a, b = 1, 2 thirds: 42 states; doublets that can give mass 0; coloured triples 1; states with the colour of a quark 27; measure on the history False
+   a, b = 2, 0 thirds: 45 states; doublets that can give mass 2; coloured triples 0; states with the colour of a quark 0; measure on the history True
+   a, b = 2, 1 thirds: 42 states; doublets that can give mass 0; coloured triples 1; states with the colour of a quark 27; measure on the history False
+where the measure stands on the history the two letters carry nothing: 45 states, two doublets, no quark's colour: True
+a doublet stands in no other way: True; {(0, 1): 0, (0, 2): 0, (1, 0): 2, (1, 2): 0, (2, 0): 2, (2, 1): 0}
+5. A doublet that is the same everywhere: the mass matrix of the three waves
+   the part with one half, on the three waves: [['1/3', '-1/3', '1/3'], ['-1/3', '1/3', '-1/3'], ['1/3', '-1/3', '1/3']]
+it takes one wave of the three; so with one number for spin one half and one for three halves the masses are one, and two alike: True
+the same in every place of the ring, so every kind of matter has the same three: no mixing: True
+6. A ring of signs on three of the five letters: 4 forces of the 24 are left (the weak three and a charge; none of the strong)
+so the letters cannot carry the ring: True
+ALL AS SAID
