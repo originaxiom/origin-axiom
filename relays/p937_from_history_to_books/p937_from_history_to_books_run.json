@@ -1,0 +1,577 @@
+{
+  "theorem1_adjoint_exit": {
+    "fock_adj_err": 0.0,
+    "dim_S": 129,
+    "dim_W": 160,
+    "dim_S_cap_Sdag": 24,
+    "dim_W_cap_Wdag": 25,
+    "per_degree_overlap": {
+      "S_0": {
+        "dim": 5,
+        "dim_cap_S_dag": 0,
+        "dim_cap_W_dag": 0
+      },
+      "S_1": {
+        "dim": 24,
+        "dim_cap_S_dag": 24,
+        "dim_cap_W_dag": 24
+      },
+      "S_2": {
+        "dim": 45,
+        "dim_cap_S_dag": 0,
+        "dim_cap_W_dag": 0
+      },
+      "S_3": {
+        "dim": 40,
+        "dim_cap_S_dag": 0,
+        "dim_cap_W_dag": 0
+      },
+      "S_4": {
+        "dim": 15,
+        "dim_cap_S_dag": 0,
+        "dim_cap_W_dag": 0
+      }
+    },
+    "max_str_on_S": 1.1102230246251565e-16,
+    "max_str_on_Sodd_sq": 1.5612511283791264e-17,
+    "max_tr_on_Sodd_without_dag": 2.7755575615628914e-16
+  },
+  "theorem2_yukawas": {
+    "yukawa_channel_norms": {
+      "S_0 (5bar)": {
+        "1x1": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.5
+        },
+        "5barx5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        }
+      },
+      "S_2 (45)": {
+        "1x1": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.707107
+        },
+        "10x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "5barx5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        }
+      },
+      "S_4 (15bar)": {
+        "1x1": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "5barx5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        }
+      },
+      "S_0^dag (5)": {
+        "1x1": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x5bar": {
+          "sym_norm": 0.25,
+          "anti_norm": 0.0
+        },
+        "10x10": {
+          "sym_norm": 0.612372,
+          "anti_norm": 0.0
+        },
+        "10x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "5barx5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        }
+      },
+      "S_2^dag (45bar)": {
+        "1x1": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x5bar": {
+          "sym_norm": 0.5,
+          "anti_norm": 0.0
+        },
+        "5barx5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        }
+      },
+      "S_4^dag (15)": {
+        "1x1": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "1x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x10": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "10x5bar": {
+          "sym_norm": 0.0,
+          "anti_norm": 0.0
+        },
+        "5barx5bar": {
+          "sym_norm": 1.0,
+          "anti_norm": 0.0
+        }
+      }
+    },
+    "b2093_comm_02_on_letters": [
+      -1.0,
+      -1.0,
+      -1.0,
+      3.0,
+      0.0
+    ],
+    "b2093_comm_02_offdiag_err": 0.0,
+    "masses_derivation_only": {
+      "Phi0 (5bar)": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi2 (45)": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi4 (15bar)": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      }
+    },
+    "masses_hermitian_berezin": {
+      "Phi0 + Phi0^dag": {
+        "u_Dirac": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          1.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi2 + Phi2^dag": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "e_Dirac": [
+          3.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi4 + Phi4^dag": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          1.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      }
+    },
+    "masses_derivation_cl10_C": {
+      "Phi0 (5bar)": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "e_Dirac": [
+          1.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi2 (45)": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi4 (15bar)": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      }
+    },
+    "masses_hermitian_cl10": {
+      "Phi0 + Phi0^dag": {
+        "u_Dirac": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "d_Dirac": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "e_Dirac": [
+          1.0
+        ],
+        "nu_Dirac": [
+          1.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi2 + Phi2^dag": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          0.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      },
+      "Phi4 + Phi4^dag": {
+        "u_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d_Dirac": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "e_Dirac": [
+          0.0
+        ],
+        "nu_Dirac": [
+          0.0
+        ],
+        "nuL_Majorana": [
+          1.0
+        ],
+        "nuc_Majorana": [
+          0.0
+        ]
+      }
+    }
+  },
+  "theorem3_spectral_action": {
+    "kin_ortho_err": 4.440892098500626e-16,
+    "global_min_sq_err": 0.0,
+    "V_at_global_min": 0.0,
+    "cross_sector_hessian_max": {
+      "45-5bar": 0.0,
+      "15bar-5bar": 0.0,
+      "15bar-45": 4.440892098500626e-16
+    },
+    "hessian_full_eigs_grouped": {
+      "-0.0": 64,
+      "2.0": 42,
+      "3.0": 8,
+      "4.0": 16
+    },
+    "hessian_sector_eigs": {
+      "5bar": {
+        "0.0": 9,
+        "4.0": 1
+      },
+      "45": {
+        "-0.0": 55,
+        "2.0": 12,
+        "3.0": 8,
+        "4.0": 15
+      },
+      "15bar": {
+        "2.0": 30
+      }
+    },
+    "total_zero_modes": 64,
+    "zero_mode_breakdown": {
+      "5bar": 9,
+      "45": 55,
+      "15bar": 0,
+      "mixed": 0
+    },
+    "zero_mode_min_quartic_c4": 0.015624999999999997,
+    "b2093_neutral_sector_potential": {
+      "quad_Tr_PhiH_sq": {
+        "h5": 32.0,
+        "h45": 96.0,
+        "d15": 2.0
+      },
+      "quartic_pure": {
+        "h5": 16.0,
+        "h45": 264.0,
+        "d15": 1.0
+      },
+      "quartic_cross": {
+        "h5_h45_real": 288.0,
+        "h5_h45_imag": 96.0,
+        "b2093_Qem_commutator_contribution": 96.0,
+        "h5_d15_real": 4.0,
+        "h5_d15_imag": 4.0,
+        "h45_d15_real": 0.0,
+        "h45_d15_imag": 0.0
+      },
+      "m2_at_h5_eq_mu_global_min": {
+        "h45_real_unnorm": 384.0,
+        "h45_imag_unnorm": 0.0,
+        "d15_real_unnorm": 4.0,
+        "d15_imag_unnorm": 4.0,
+        "h45_canonical_m2_over_mu2": 4.0,
+        "d15_canonical_m2_over_mu2": 2.0
+      }
+    }
+  },
+  "theorem4_3gen_ckm": {
+    "haar_trials": 20,
+    "max_abs_Vckm_minus_I": 1.2050523549074438e-15,
+    "max_jarlskog_J": 4.114317505363832e-31,
+    "max_generation_ratio_diff": 6.106226635438361e-16
+  }
+}

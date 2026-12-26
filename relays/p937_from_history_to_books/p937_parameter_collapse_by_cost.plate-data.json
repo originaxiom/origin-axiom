@@ -1,0 +1,74 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "P-937",
+    "script": "relays/p937_from_history_to_books/p937_from_history_to_books.py"
+  },
+  "x": {
+    "label": "Cost rule index (1: B2088 s6 books, 2: B2088 s1 books, 3: Plain SU(5), 4: Force+Matter, 5: Spectral Action, 6: Derivation YM)"
+  },
+  "y": {
+    "label": "Free real numbers (with theta_5 omitted for pure action comparison)"
+  },
+  "series": [
+    {
+      "name": "Free real parameters",
+      "points": [
+        [
+          1,
+          2617
+        ],
+        [
+          2,
+          1692
+        ],
+        [
+          3,
+          22
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Max SM doublet-borne parameters captured (out of 16)",
+      "points": [
+        [
+          1,
+          16
+        ],
+        [
+          2,
+          16
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "P-937",
+    "script": "relays/p937_from_history_to_books/p937_from_history_to_books.py"
+  },
+  "x": {
+    "label": "Canonical Hessian eigenvalue m^2 / mu^2 at global minimum Phi_0 = mu d_5"
+  },
+  "y": {
+    "label": "Multiplicity among 130 real scalar modes of S(0|5)_odd"
+  },
+  "series": [
+    {
+      "name": "Mode multiplicity",
+      "points": [
+        [
+          -0.0,
+          64
+        ],
+        [
+          2.0,
+          42
+        ],
+        [
+          3.0,
+          8
+        ],
+        [
+          4.0,
+          16
+        ]
+      ]
+    }
+  ]
+}
