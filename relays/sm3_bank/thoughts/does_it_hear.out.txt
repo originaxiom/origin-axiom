@@ -1,0 +1,18 @@
+1. Turns of the label alone
+   what goes with every turning: history curved evenly 1, three ticks 3
+curved evenly: only the number one, so no turn; three ticks: the three half turns: True
+a bending carries nothing along itself: True
+2. One bending between the legs; what comes of a law that joined label with label only
+   from spins that join to nothing: label with label 1, label joined with the space spin (e_klc s_c) 0.1000
+   from spins joined to a direction c: label with label -0.0444; d_kc s_l -0.0333, d_lc s_k -0.0333; e_klc 0.1000
+label and space are joined, though the law had not joined them: True
+a turning of the label's own joins label with label only: True
+3. Three ticks
+   unlike directions joined, against the largest entry: the law 4.3e-16, a bending 0.208, a turning of the label's own 4.7e-16
+with a bending the families mix though the law did not hear the direction: True
+with a turning of the label's own they do not: True
+the part with the label turned twice, which nothing else can take away, does it alone: True; unlike directions 0.937 of its largest; largest 0.217 of the whole
+and it is nothing for a turning of the label's own: True
+   the three waves of that further force: the same everywhere along the four 0; along the history 3, and the turn of space takes these to their opposites
+nothing of it is light: True
+ALL: True
