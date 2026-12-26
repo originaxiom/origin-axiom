@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M179
-state: M179: three patches on b4505e69d (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179): the reading for Review 100, the review's block without a switch, thirty debts closed
-on: the landing list of the three; then P-812 and P-816, the six tests with a rounding error, and GENESIS as a proposal
-needs: the author's on which wording of the goal stands, on the lifecycle field, on P-773's condition and P-876's question
-next push: the result of the landing list, and the locks
+state: M179: six patches on b4505e69d (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179): the reading for Review 100, P-806, thirty debts closed, five locks with a rounding error, P-816, the larger half of P-812
+on: the gates and the landing list of the six (wait for it); then GENESIS as a proposal
+needs: main's on the five patches left in P-812, before or after Review 101; the author's on the wording of the goal, the lifecycle field, P-773's condition and P-876's question
+next push: the result of the round
 
 # cld-advisor — status
 
