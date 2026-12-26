@@ -1,0 +1,43 @@
+{
+ "id": "B2122",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2113",
+  "B2120"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3's page on five and the trace, row 2432, whose last question this takes up",
+  "the SM seat's lists of closed ways, row 2409, which have the first two rows of the table"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2113's: a force of 24 and one field of matter in all products of five letters, with the history's own spin and a direction, over evenly curved closed histories",
+  "object": "what the shortest closed way of a history costs, as the history does one add ever more often in a row",
+  "reach": "class",
+  "hypotheses": "one loop; everything without mass; gravity left out; the size held fixed; the letters may carry a sign or any phase that the history keeps; that all other ways stay bounded from known geometry; computed on fifteen histories of three kinds by SnapPy"
+ },
+ "claim_one_line": "IF COST MAY CHOOSE THE HISTORY AS WELL THERE IS NO CHEAPEST (data-free; no history picked): the more often a closed curved history does the same add in a row the shorter one closed way of it is, like one over the square of the row, and at one loop, with five letters that may carry a phase or a sign on four, that way is worth ever more, like the tenth power of the row, while the volume stays bounded; so whatever is chosen a longer row is cheaper, and in the end the way has no length and the history is open there, with each letter turning by nearly a fifth of a turn round the opening and the force whole; with no phase and no sign it is the other way round; so cost does not say which history, nor how the force parts.",
+ "weave_or_thread": "weave (all histories with a long row, none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that a short way that turns little is worth 12/(l^4 x^2) times 5(|t|^2 - 1) - 24 Re P",
+   "scope": "one loop, the list of B2113",
+   "by": "the theorem of section 2"
+  },
+  {
+   "label": "NOT FOUND",
+   "of": "a history that is the cheapest",
+   "scope": "histories with ever longer rows of one add",
+   "by": "sections 2 and 3"
+  }
+ ],
+ "opens_frame": false
+}

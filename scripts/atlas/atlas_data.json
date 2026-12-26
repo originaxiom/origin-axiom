@@ -20690,7 +20690,7 @@
    "motifs": [],
    "refs": [],
    "obstacle": "selector",
-   "obstacle_conf": 2,
+   "obstacle_conf": 1,
    "status": "banked",
    "domain": "dynamics"
   },
@@ -20774,6 +20774,17 @@
    "obstacle_conf": 12,
    "status": "banked",
    "domain": "physics"
+  },
+  "B2122": {
+   "slug": "if cost may choose the history as well there is no cheapest the longer a closed history does one thing over and over the cheaper and in the end a way has no length and it is open with each letter turning by a fifth round the opening",
+   "motifs": [
+    "kappa"
+   ],
+   "refs": [],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "dynamics"
   },
   "B212": {
    "slug": "silver congruence holonomy shadow",

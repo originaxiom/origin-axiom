@@ -82,6 +82,8 @@ The surface with a hole and three points where it is folded, three times over th
 
 **If the ring that goes parts the surface in two** *(sm2, of its own accord, row 2429; the step gone through by main by hand, its counts not made again).* Then the end wins without limit, with every ring counted once. The sum over all rings is a logarithm of how near one is to the edge, and it comes *once for each piece,* whatever the size of the piece; so two pieces cost log K more than one, which is less than any number as meetings get cheap. *What all meetings cost stays the same.* So for small K the lowest is as many pieces as can be, each with three holes, on which nothing can be bent. **It is not quarrel that parts them; it is that they hardly meet** (sm2).
 
+**And how many share a shape has to be put in** *(sm2, of its own accord, the same night, row 2435; the powers gone through by main by hand).* The law of rest is what holds for very many crowds on one shape, and there *it breaks* is right. Let one crowd be weighed by e to the minus E and all shapes be let in, each with the room that it has: near a tear of length l the room is l dl, and one crowd gains one over (e + l/pi^2), so that it is drawn to the tear and does not go through. *The shapes stay spread out.* With two crowds on one shape it is on the edge, and from three on the tear wins. agy-exp had said so of one crowd (M147).
+
 ## 6. What main hears in it
 
 *This is a reading.*

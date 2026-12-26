@@ -1,5 +1,13 @@
 # Changelog
 
+## S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)
+
+- **B2122 (PROVED to leading order, computed on fifteen histories):** among closed curved histories there is no cheapest; a longer row of one add is always cheaper, and in the end the history is open.
+- **B2117, section 4 written again** (sm2, M70, row 2434; the web seat of itself, A182, row 2436): *in four directions and in no others* is gone. One entry in the ledger of errors.
+- **B2118, section 3, stood a hostile reading** (sm3, M74, row 2437) and is said more exactly; row 2438 (the SM seat, four cases on three histories).
+- B2111, section 5: how many crowds share a shape has to be put in (sm2, row 2435). B2121: two lines.
+- P-971 new, the web seat's: another road to four, which does not put it in as a number. Notes M71 (sm2), M76 (sm3), M136 (the SM seat), M181. Pins moved.
+
 ## S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)
 
 - **B2120 (PROVED for one closed way, computed for whole histories; sm3's):** phases in the place of signs; three and two is the cheapest on ten of thirty-eight curved histories, and what is left over by five says mostly which.

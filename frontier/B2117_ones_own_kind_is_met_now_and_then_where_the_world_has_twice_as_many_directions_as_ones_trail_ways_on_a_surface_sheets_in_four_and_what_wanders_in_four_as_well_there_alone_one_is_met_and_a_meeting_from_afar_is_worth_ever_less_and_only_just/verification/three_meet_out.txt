@@ -1,0 +1,7 @@
+2 ways at once, 2 directions:    2.6071   12.8160   54.7931  223.8554 | at each fourfold: times 4.92 4.28 4.09, more by 10.2089 41.9771 169.0623
+2 ways at once, 3 directions:    0.3132    0.8822    2.0591    4.4329 | at each fourfold: times 2.82 2.33 2.15, more by 0.5690 1.1770 2.3738
+2 ways at once, 4 directions:    0.0414    0.0746    0.1093    0.1443 | at each fourfold: times 1.80 1.46 1.32, more by 0.0332 0.0346 0.0350
+2 ways at once, 5 directions:    0.0061    0.0081    0.0092    0.0097 | at each fourfold: times 1.33 1.13 1.06, more by 0.0020 0.0011 0.0005
+3 ways at once, 2 directions:    0.7224    4.5017   21.4687   91.9546 | at each fourfold: times 6.23 4.77 4.28, more by 3.7793 16.9671 70.4859
+3 ways at once, 3 directions:    0.0148    0.0363    0.0640    0.0953 | at each fourfold: times 2.45 1.76 1.49, more by 0.0215 0.0277 0.0313
+3 ways at once, 4 directions:    0.0004    0.0006    0.0006    0.0007 | at each fourfold: times 1.40 1.12 1.04, more by 0.0002 0.0001 0.0000

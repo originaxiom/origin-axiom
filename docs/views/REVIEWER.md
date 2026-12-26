@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1818** |
-| words of findings prose | **1,775,649** |
+| research arcs with findings | **1819** |
+| words of findings prose | **1,777,574** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1818** (100.0 %) |
+| arcs carrying an authored verdict | **1819** (100.0 %) |
 | recorded closures | **870** (692 classified, 178 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1305 |
+| PROVED | 1306 |
 | NEGATIVE | 394 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2121`** (1336 words, 0 locks)  
-“HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance that the two are found the opposite pair still, one, a half, a quarter or nothing by the turn between them; for an odd run that goes once round while the other stays its sign is the hand; on the two records the same number is cosh of half the length of a ring, so that the size of a history is how one who has gone round stands to one who has stayed; and three who have done three things can have a sign that no two of them say; made again by main; no size, and no reason for three.”  
-`B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md`
+**PROVED — `B2122`** (1248 words, 0 locks)  
+“IF COST MAY CHOOSE THE HISTORY AS WELL THERE IS NO CHEAPEST (data-free; no history picked): the more often a closed curved history does the same add in a row the shorter one closed way of it is, like one over the square of the row, and at one loop, with five letters that may carry a phase or a sign on four, that way is worth ever more, like the tenth power of the row, while the volume stays bounded; so whatever is chosen a longer row is cheaper, and in the end the way has no length and the history is open there, with each letter turning by nearly a fifth of a turn round the opening and the force whole; with no phase and no sign it is the other way round; so cost does not say which history, nor how the force parts.”  
+`B2122_if_cost_may_choose_the_history_as_well_there_is_no_cheapest_the_longer_a_closed_history_does_one_thing_over_and_over_the_cheaper_and_in_the_end_a_way_has_no_length_and_it_is_open_with_each_letter_turning_by_a_fifth_round_the_opening/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2035 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

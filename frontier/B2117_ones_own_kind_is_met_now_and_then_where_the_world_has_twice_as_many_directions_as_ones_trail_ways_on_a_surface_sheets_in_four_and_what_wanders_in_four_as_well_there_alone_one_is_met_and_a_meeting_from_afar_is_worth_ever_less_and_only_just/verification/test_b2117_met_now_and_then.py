@@ -33,4 +33,10 @@ def test_a_small_run_by_another_way():
 
 def test_the_seal_and_what_is_not_said():
     assert hashlib.sha256((HERE / "sealed/WHAT_MEETS_WHAT.md").read_bytes()).hexdigest() == "8594202c29c6520ba6c66845100ce931a98f727fca57b0a168a56417fc4814f9"
-    assert "**It is no reason for four**" in PAGE and "0 of 19" in PAGE and "is a reading" in PAGE.lower().replace("section 4 is a reading", "is a reading")
+    assert "**It is no reason for four**" in PAGE and "0 of 19" in PAGE and "That is not so." in PAGE
+
+
+def test_three_at_once():
+    """sm2's point: for three that have to meet at once the edge is at three directions; exact counts, main's own"""
+    L = [l for l in (HERE / "three_meet_out.txt").read_text(encoding="utf-8").splitlines()]; more = {tuple(int(x) for x in l.split(":")[0].replace(" ways at once,", "").replace(" directions", "").split()): [float(x) for x in l.split("more by")[1].split()] for l in L}
+    grow = lambda k: more[k][2] / more[k][1]; assert 1.0 < grow((2, 4)) < 1.05 and 1.0 < grow((3, 3)) < 1.2 and grow((2, 3)) > 1.9 and grow((3, 2)) > 3.5 and grow((2, 5)) < 0.6 and grow((3, 4)) < 0.8

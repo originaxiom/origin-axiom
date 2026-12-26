@@ -28,6 +28,8 @@
 - **The SM seat:** *a history that says the same forwards and backwards does not tell its families which way is forwards* (row 2427; B2118, section 3). And the last piece of its long relation, on one history (row 2428).
 - **sm2:** a crowd in which a meeting is cheap would rather be two crowds. *It is not quarrel that parts them; it is that they hardly meet* (row 2429; B2111, section 5).
 - **The builder:** two special points that are not alike are like points in a smaller group, so that four and two do not make a three (row 2430; P-954).
+- **sm2,** its next step: whether the gain wins against the little room at the tear. *For one crowd, no; for two that share a shape, only just; from three on, yes* (row 2435; B2111, section 5).
+- **The web seat** has taken back a sentence of its own that main had taken from it (row 2436; B2117), and has beside it *another road to four, which does not put it in as a number* (P-971).
 - **The web seat** took its own sentence that lay here, on how the parts of a whole stand to each other, and answered it: *undo the one, then do the other;* one number that is a chance, a hand and a size (row 2433; **B2121**).
 
 ## Goes on at a seat, by its own choice

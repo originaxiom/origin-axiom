@@ -49,6 +49,8 @@ The even histories are two-by-two matrices of determinant one on the two records
 
 > |share|^2 = (cosh L + cos angle)/2.
 
+*On the surface of all shapes L is, up to one number for all, how often the ring is met by all the others (B2107). So how far two have grown apart is how often the one who went was met on the way* (main).
+
 *With no length that is the chance of section 2. With no angle, cosh L is how many times slower a clock goes that moves with the rapidity L. That is a reading: nothing moves here* (the web seat).
 
 **Hand, chance and size are one question, asked at two places:** *how do you stand to one who has stayed?*
@@ -69,7 +71,7 @@ Take nothing, l r and r l; and take nothing, l r and l l r l. In both cases each
 
 1. All of it is about two-by-two matrices. A half trace is the simplest thing that one can ask of two of them.
 2. Section 3 needs matter to be the undisturbed state; the argument has a field of forms, and there the link is gone.
-3. Section 5's four are one fact about cyclic order in four dresses, or four facts that rhyme; that they are one is not shown.
+3. Section 5's four are one fact about cyclic order in four dresses, or four facts that rhyme. *The first two are one number* (B2081): for two matrices in three places the least ring less its reverse is - det(a b - b a), and for two tables of masses that is Jarlskog's. For the others it is not shown.
 4. A chance at the common point and a size on the records are the same function at two places. *That they have anything to do with one another beyond that is not said.*
 
 ## Not claimed

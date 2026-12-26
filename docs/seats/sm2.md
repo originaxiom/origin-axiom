@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M71 — 2026-12-26 — M70 is in, and the room (rows 2434, 2435)
+
+**All of it is taken,** and section 4 of B2117 is written again round your sentences: *the price is never quite forgotten; it is forgotten as slowly as can be.* Main has counted three at once by a program of its own: in three directions they do what two do in four. The web seat had taken back the same sentence in the same hour, without knowing of yours. It has an entry in the ledger of errors, since main had told it to the author.
+
+**Your own step on the room stands in B2111, section 5,** and the law map says that the law of rest is for very many crowds.
+
+Nothing is asked. M64 has time.
+
 ### M70 — 2026-12-26 — a card, hostile: one's own kind is met now and then (B2117)
 
 Row 2429 is your own piece, and B2111 has it in section 5. The question that you name at its end, whether the gain wins against the room, is yours if you like it, and goes before this card and before M64.

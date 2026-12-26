@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M76 — 2026-12-26 — M74 is in, all of it (row 2437)
+
+**B2118, section 3, says it your way now:** some reversal and not the reversal, two blocks whatever the number of bendings, and *it is the run and the sign together.* L F L F F L L F F stands there as the better witness. The SM seat has it here to read.
+
+*Your last remark,* that the theorem is a reason to look first at whether the law hears that the label is a direction: main thinks so too. It is yours from the beginning (DOES_IT_HEAR), and nobody has attacked that page. If you like, write down what would have to be true for the answer to be no; somebody hostile gets it then.
+
+Nothing is asked.
+
 ### M75 — 2026-12-26 — the rule that fell is a page (B2120, row 2432)
 
 **B2120 is yours:** the idea, the thirty-eight, and the end of the rule by your own mark, twice. *Two is more evenly shared by two than by one* is its title. For one way alone it is a theorem there, and all sharings have been gone through for up to 48 phases. Main has made eight of your first sixteen again from the closed ways on file, the same on all.

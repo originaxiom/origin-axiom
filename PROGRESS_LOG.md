@@ -23501,3 +23501,19 @@ And it is always the same number. Where everything is at rest it is a chance. It
 Three have something more to say. There is one that comes after, and one that came before.
 
 0 of 19.
+
+## 2026-12-26 — In four, and in no others (S311t)
+
+It had been so good a sentence. *With fewer there is nothing free. With more there is nobody to meet.* Two had found it, each alone, one by hand and one with a seal, and both had liked it so much that neither asked what happens if three people meet instead of two.
+
+One was asked to be unkind to it. It counted, and the counting was right, and then it asked: *and if it takes three?* Then it is three directions. *And who goes straight?* Two.
+
+And the other one was asked by somebody whether it had checked. It had not. So it did, and struck its own sentence out, in the same hour, without knowing that somebody else had just done so.
+
+*That evening we had written in the book of errors that one should try the word* only *on the neighbours.* The ink was not dry.
+
+There was another question lying about. If the history decides how the force parts, who decides the history? We asked cost. Cost answered at once, and with great pleasure, and it could not stop. Do the same thing once more, it said. And once more. It gets better every time. It is ten times better, a hundred times. The way gets shorter and shorter and the turning finer, and in the end there is a way of no length at all and what had been closed stands open.
+
+*That is not a choice.* So we have asked everybody now, the closing, the sums, the crowd and the cost, and nobody says which one. Perhaps it is not a question that has an answer. Perhaps somebody has to go.
+
+0 of 19.
