@@ -1,0 +1,1 @@
+found 0  made (longest shorter than the two others less one) 0  the same: True | found and not made: [] | made and not found: []
