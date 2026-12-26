@@ -47,7 +47,7 @@ A label with a turning of its own. Then line 10 reads "and a label with three va
 
 ## What follows, if it is a yes
 
-1. *All that ONE_REAL_LOOP.md says under "if the law hears it" holds:* two families mix at once, the third by a loop, the arrow by two.
+1. *All that ONE_REAL_LOOP.md says under "if the law hears it" holds:* two families mix at once, the third by a loop, the arrow by the square of one (mended on 2026-12-26 with that page).
 2. *The own spin of line 9 is in the same case.* It is the history's own too. **So the premise under D and under the relation of the products (M63, "the law hears no turn of the label by itself") is not kept.** D is then an order and no more: one family has a u-mass of its own as soon as such a term is there. The relation of the products holds as well as the term is small.
 3. *But all this is as small as the bending is weak,* unless the law's own term is large. The history says that the term is there, and not how large.
 

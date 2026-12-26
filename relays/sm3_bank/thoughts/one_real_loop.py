@@ -172,5 +172,98 @@ for nm, s in (("5", 1), ("45", -1)):
     H0 = abs(np.linalg.svd(table(Tu))[0].conj().T @ np.linalg.svd(table(Td))[0])
     new = [(a, b) for a in range(3) for b in range(3) if H0[a, b] < 1e-9]
     say("   the mixing with the third family is of the first order", all(abs(H[1][q] / H[0][q] - 2) < 0.05 for q in new) and len(new) == 4)
+# ------------------------------------------------ 4. after the hostile reading (the SM seat, M125): what is narrower, and what comes out otherwise here
+print("4. After the hostile reading")
+kinds_of_term = {"none": np.eye(8), "one": None, "two": None, "three": on(g5, I2)}
+for nm, make in (("one", lambda c: G3[c]), ("two", lambda c: on(np.eye(4), sig[c]))):
+    v = []
+    for c in range(3):
+        m, L = make(c), loop(make(c), w)
+        x = np.trace(L @ np.linalg.inv(m)) / 8
+        assert np.allclose(L, x * m)
+        v.append(x.real / t)
+    kinds_of_term[nm] = v
+print("   by kind of term, over t: one step %s, two steps %s" % tuple(np.round(kinds_of_term[k], 6) for k in ("one", "two")))
+say("one step gives 0, +12, -12 and two steps 0, -20, +20", np.allclose(kinds_of_term["one"], [0, 12, -12]) and np.allclose(kinds_of_term["two"], [0, -20, 20]))
+say("no step and three steps give nothing", np.allclose(loop(np.eye(8), w), 0) and np.allclose(loop(on(g5, I2), w), 0))
+say("one and two steps as 5 to 3 give nothing on the light waves", all(np.allclose(loop(5 * G3[c] + 3 * on(np.eye(4), sig[c]), w) @ on((np.eye(4) + g5) / 2, I2), 0) for c in range(3)) and not np.allclose(loop(G3[1], w), 0))
+
+
+def fixed(gens):
+    e, V = np.linalg.eigh(sum(x.conj().T @ x for x in gens))
+    return V[:, e < 1e-8].T.conj().reshape(-1, 12, 12, 3)[:, :, :, 0]
+
+
+E12 = np.eye(12)
+both = lambda x: on(x, E12, I3) + on(E12, x, I3)
+sp, ow, lb = [on(s / 2, I2, I3) for s in sig], [on(I2, s / 2, I3) for s in sig], [on(I2, I2, x) for x in one]
+do = [on(E12, E12, x) for x in one]
+cases = {"label and own spin by themselves": [g for k in range(3) for g in (both(sp[k]), both(ow[k]), both(lb[k]) + do[k])],
+         "the same, the doublet on a step of space": [g for k in range(3) for g in (both(sp[k]) + do[k], both(ow[k]), both(lb[k]))],
+         "own spin with space, label by itself": [g for k in range(3) for g in (both(sp[k]) + both(ow[k]) + do[k], both(lb[k]))],
+         "all joined": [both(sp[k]) + both(ow[k]) + both(lb[k]) + do[k] for k in range(3)]}
+moved = {}
+for nm, gens in cases.items():
+    L = fixed(gens)
+    T = np.tensordot(cn(len(L)), L, 1)
+    a, b = table(T), table(dress(T, 0.01))
+    moved[nm] = abs(b - a).max()
+    print("   %s: %d terms; the table moves by %.1e; before the loop\n      %s" % (nm, len(L), moved[nm], str(np.round(abs(a), 3)).replace("\n", "\n      ")))
+mv = list(moved.values())
+say("the loop does nothing if neither is heard, and something if one is", max(mv[:2]) < 1e-12 and min(mv[2:]) > 1e-5)
+
+# the arrow: anything added to both tables, and the loop at unlike lengths
+Tu, Td = sym(np.tensordot(cn(len(LJ)), LJ, 1), 1), np.tensordot(cn(len(LJ)), LJ, 1)
+Xu, Xd = (cn((3, 3)) for _ in range(2))
+a = [arrow(table(Tu) + e * Xu, table(Td) + e * Xd) for e in (1e-4, 2e-4)]
+p1 = np.log2(a[1] / a[0])
+keep = numc.copy()
+a = []
+unlike = (np.array([0.3, -1.4, 0.8]), np.array([0.7, -0.5, 1.9]))
+for e in (1e-4, 2e-4):
+    M = []
+    for T, n in zip((Tu, Td), unlike):
+        numc[:] = n
+        M.append(table(dress(T, e)))
+    a.append(arrow(*M))
+numc[:] = keep
+p2 = np.log2(a[1] / a[0])
+say("the arrow begins with the second power, whatever is added and for unlike lengths", abs(p1 - 2) < 0.02 and abs(p2 - 2) < 0.02, "powers %.3f and %.3f" % (p1, p2))
+
+# the doublet's own turning: its field is a form H_N that moves by d and d*, so S has H*_N (d_M A_N - d_N A_M) H_M once
+G7 = G4 + G3
+Pfull = heard(w, 1)
+
+
+def turning(c, comps):
+    """leg + leg of the heard part K_c K_j, by letters T_H.T_H; the wave goes round by the mirror k, which turns its direction k"""
+    tot = np.zeros((8, 8), dtype=complex)
+    for k, P in enumerate(Pfull):
+        r = [1] * 4 + [-1 if a == k else 1 for a in range(3)]
+        tot += P[c] * sum(r[N] * G7[N] @ G3[c] @ G7[N] for N in comps)
+    x = np.trace(tot @ G3[c]) / 8
+    assert np.allclose(tot, x * G3[c])
+    return x.real / t
+
+
+# signs: with S = psi* G.D psi + H*(-D^2)H + H*_N F_MN H_M + psi* H psi and antihermitian letters T1 = T2 + T3, by -i K-slash / K^2 for matter:
+#   between the legs:  -(correction) = + T1.T2  G^P K G_c K G^P / K^6
+#   turning, two legs: -(correction) = -(T1.T3 - T2.T3) K_c G^N K G^N / K^6 = -T3.T3 (...)
+# the same rules for the part of the wave along its motion: check that the three legs add up to minus a half of the squares
+T1, T2, T3 = [rng.normal(size=4) for _ in range(3)]
+T1 = T2 + T3
+along_motion = -T1 @ T2 - T1 @ T3 + T2 @ T3
+say("the signs: the part along the motion adds up to minus a half of the three squares", abs(along_motion + (T1 @ T1 + T2 @ T2 + T3 @ T3) / 2) < 1e-12)
+heavy = {"doublet": 12 / 5 - 3 / 4 - 3 / 5 / 4, "Q": 18 / 5 - 4 / 3 - 3 / 4 - 3 / 5 / 36, "L": 12 / 5 - 3 / 4 - 3 / 5 / 4}
+say("the heavy waves do the same to Q, L and the doublet, three halves", np.allclose(list(heavy.values()), 1.5))
+rows = {}
+for nm, comps in (("three components", range(4, 7)), ("all seven", range(7))):
+    tr = [turning(c, comps) for c in range(3)]
+    # hermitian letters, T.T = -t.t: in the units of (letters times loop) the turning adds + 3/2 of it, the same for d, u and e
+    add = [1.5 * x for x in tr]
+    rows[nm] = [round(float(weight[q] * kinds_of_term["one"][1] + add[1]), 6) for q in "due"]
+    print("   the doublet a form with %s: its turning gives %s on two legs, over t and the letters; next step for d, u, e: %s" % (nm, np.round(tr, 6), rows[nm]))
+print("   the loop alone: %s" % [round(float(weight[q] * kinds_of_term["one"][1]), 6) for q in "due"])
+say("three components as the report has it, seven otherwise, equal steps in both", np.allclose(rows["three components"], [-9, -15, -21]) and np.allclose(rows["all seven"], [3, -3, -9]))
 print("ALL:", ok)
 sys.exit(0 if ok else 1)

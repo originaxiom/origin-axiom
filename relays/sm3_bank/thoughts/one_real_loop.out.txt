@@ -12,15 +12,44 @@ when the doublet gives off the wave the steps are heard alike: True
    by letters, the waves that carry the sign, with a doublet of the 5: {'d': -0.5, 'u': -1.0, 'e': -1.5}
 they weigh d, u and e as 1, 2 and 3 halves: True
 3. The families
-   a law that does not hear the direction, d: masses by direction [0.58336 0.36181 0.36181]; with the loop at a hundredth [0.58336 0.3643  0.35936]
+   a law that does not hear the direction, d: masses by direction [0.1852  0.18115 0.18115]; with the loop at a hundredth [0.1852  0.17956 0.18279]
 it still mixes nothing: True
-but the two beside the axis are parted, one up and one down by the same share: True; [ 0.       0.00687 -0.00679]
-   a law that hears it, u by a doublet of the 5: the arrow's number at 0, 1 and 2 thousandths: 2.15e-15 1.75e-08 6.99e-08
+but the two beside the axis are parted, one up and one down by the same share: True; [-0.      -0.00877  0.00902]
+   a law that hears it, u by a doublet of the 5: the arrow's number at 0, 1 and 2 thousandths: 2.47e-17 1.68e-08 6.72e-08
      it grows with the power 2.00 of the loop
    no arrow without the loop, and one of the second order with it (5): True
    the mixing with the third family is of the first order: True
-   a law that hears it, u by a doublet of the 45: the arrow's number at 0, 1 and 2 thousandths: 1.51e-17 1.01e-07 4.02e-07
+   a law that hears it, u by a doublet of the 45: the arrow's number at 0, 1 and 2 thousandths: 1.01e-17 2.50e-08 1.00e-07
      it grows with the power 2.00 of the loop
    no arrow without the loop, and one of the second order with it (45): True
    the mixing with the third family is of the first order: True
+4. After the hostile reading
+   by kind of term, over t: one step [  0.  12. -12.], two steps [  0. -20.  20.]
+one step gives 0, +12, -12 and two steps 0, -20, +20: True
+no step and three steps give nothing: True
+one and two steps as 5 to 3 give nothing on the light waves: True
+   label and own spin by themselves: 1 terms; the table moves by 8.1e-19; before the loop
+      [[0.    0.    0.   ]
+       [0.    0.    0.394]
+       [0.    0.394 0.   ]]
+   the same, the doublet on a step of space: 1 terms; the table moves by 3.5e-19; before the loop
+      [[0.144 0.    0.   ]
+       [0.    0.144 0.   ]
+       [0.    0.    0.144]]
+   own spin with space, label by itself: 3 terms; the table moves by 4.6e-03; before the loop
+      [[0.421 0.    0.   ]
+       [0.    0.018 0.   ]
+       [0.    0.    0.018]]
+   all joined: 13 terms; the table moves by 5.8e-03; before the loop
+      [[0.513 0.641 0.641]
+       [0.158 0.267 0.338]
+       [0.158 0.338 0.267]]
+the loop does nothing if neither is heard, and something if one is: True
+the arrow begins with the second power, whatever is added and for unlike lengths: True; powers 2.010 and 2.000
+the signs: the part along the motion adds up to minus a half of the three squares: True
+the heavy waves do the same to Q, L and the doublet, three halves: True
+   the doublet a form with three components: its turning gives [ 0. -2.  2.] on two legs, over t and the letters; next step for d, u, e: [-9.0, -15.0, -21.0]
+   the doublet a form with all seven: its turning gives [ 0.  6. -6.] on two legs, over t and the letters; next step for d, u, e: [3.0, -3.0, -9.0]
+   the loop alone: [-6.0, -12.0, -18.0]
+three components as the report has it, seven otherwise, equal steps in both: True
 ALL: True
