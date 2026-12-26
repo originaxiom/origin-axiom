@@ -1,0 +1,7 @@
+FFFFFL    cheapest three and two: colours (4, 4), the others (2, 10) of 16 | the sign with nothing on the colours is 16444 behind it
+LFLFFFF   cheapest three and two: colours (8, 12), the others (12, 6) of 24 | the sign with nothing on the colours is 2144 behind it
+LLFLLFLF  cheapest three and two: colours (6, 22), the others (4, 6) of 26 | the sign with nothing on the colours is 44161 behind it
+FLFLFLLL  cheapest three and two: colours (4, 0), the others (6, 12) of 24 | the sign with nothing on the colours is 1342388 behind it
+LLFFLFFF  cheapest three and two: colours (8, 10), the others (3, 15) of 30 | the sign with nothing on the colours is 373871 behind it
+LLFLFFFF  cheapest three and two: colours (8, 22), the others (4, 31) of 32 | the sign with nothing on the colours is 136591 behind it
+LFLFLFFF  cheapest three and two: colours (12, 14), the others (18, 33) of 36 | the sign with nothing on the colours is 806 behind it

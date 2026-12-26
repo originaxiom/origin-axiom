@@ -1,0 +1,18 @@
+LLFLFFFF  colours (0, 0), the others (0, 16) of 32 | u-kinds 0.364 0.000 0.000 | d-kinds 1.000 0.490 0.021 | e-kinds 1.185 0.490 0.018
+          product of the three, d and e, over the cube of the largest d: 0.0102, 0.0102
+LLFLFFFF  colours (8, 22), the others (4, 31) of 32 | u-kinds 0.301 0.221 0.000 | d-kinds 1.000 0.915 0.304 | e-kinds 1.371 1.068 0.071
+          product of the three, d and e, over the cube of the largest d: 0.2784, 0.1035
+LFLFLFFF  colours (0, 0), the others (0, 18) of 36 | u-kinds 0.339 0.000 0.000 | d-kinds 1.000 0.495 0.107 | e-kinds 1.163 0.495 0.092
+          product of the three, d and e, over the cube of the largest d: 0.0528, 0.0528
+LFLFLFFF  colours (12, 14), the others (18, 33) of 36 | u-kinds 0.301 0.279 0.000 | d-kinds 1.000 0.781 0.344 | e-kinds 0.922 0.754 0.035
+          product of the three, d and e, over the cube of the largest d: 0.2686, 0.0243
+LFLFFFF   colours (8, 12), the others (12, 6) of 24 | u-kinds 0.364 0.350 0.000 | d-kinds 1.000 0.507 0.307 | e-kinds 1.232 0.807 0.486
+          product of the three, d and e, over the cube of the largest d: 0.1558, 0.4836
+FFFFFL    colours (4, 4), the others (2, 10) of 16 | u-kinds 0.375 0.341 0.000 | d-kinds 1.000 0.584 0.138 | e-kinds 1.563 1.185 0.597
+          product of the three, d and e, over the cube of the largest d: 0.0804, 1.1068
+LLFLFFFF  one phase more, w = (0, 16); Q and L (0, 0) of 32 | u-kinds 0.308 0.000 0.000 | d-kinds 1.000 0.414 0.015 | e-kinds 0.844 0.414 0.018
+          product of the three, d and e, over the cube of the largest d: 0.0061, 0.0061
+LLFLFFFF  one phase more, w = (4, 31); Q and L (0, 0) of 32 | u-kinds 0.203 0.000 0.000 | d-kinds 1.000 0.340 0.013 | e-kinds 0.925 0.367 0.013
+          product of the three, d and e, over the cube of the largest d: 0.0043, 0.0043
+LFLFLFFF  one phase more, w = (6, 25); Q and L (0, 0) of 36 | u-kinds 0.263 0.000 0.000 | d-kinds 1.000 0.661 0.142 | e-kinds 0.888 0.657 0.161
+          product of the three, d and e, over the cube of the largest d: 0.0942, 0.0942

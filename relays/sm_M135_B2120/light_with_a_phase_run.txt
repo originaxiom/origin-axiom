@@ -1,0 +1,16 @@
+FFFFFL    trace 16; phases that the turn keeps, from the motions: 16; the same as the run's by rows: True, by columns: False
+          motions walked through 43, roads that meet 282 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 15 phases | bendings: 2 for 16 phases | smallest that is not nothing 1e-03 of the largest
+LFLFLF    trace 14; phases that the turn keeps, from the motions: 14; the same as the run's by rows: True, by columns: True
+          motions walked through 37, roads that meet 228 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 13 phases | bendings: 2 for 14 phases | smallest that is not nothing 3e-03 of the largest
+LFLFFFF   trace 24; phases that the turn keeps, from the motions: 24; the same as the run's by rows: True, by columns: False
+          motions walked through 67, roads that meet 476 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 23 phases | bendings: 2 for 24 phases | smallest that is not nothing 9e-05 of the largest
+LLFLLFLF  trace 26; phases that the turn keeps, from the motions: 26; the same as the run's by rows: True, by columns: False
+          motions walked through 75, roads that meet 578 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 25 phases | bendings: 2 for 26 phases | smallest that is not nothing 2e-04 of the largest
+FLFLFLLL  trace 24; phases that the turn keeps, from the motions: 24; the same as the run's by rows: True, by columns: False
+          motions walked through 69, roads that meet 456 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 23 phases | bendings: 2 for 24 phases | smallest that is not nothing 3e-04 of the largest
+LLFFLFFF  trace 30; phases that the turn keeps, from the motions: 30; the same as the run's by rows: True, by columns: False
+          motions walked through 61, roads that meet 456 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 29 phases | bendings: 2 for 30 phases | smallest that is not nothing 8e-05 of the largest
+LLFLFFFF  trace 32; phases that the turn keeps, from the motions: 32; the same as the run's by rows: True, by columns: False
+          motions walked through 57, roads that meet 336 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 31 phases | bendings: 2 for 32 phases | smallest that is not nothing 1e-05 of the largest
+LFLFLFFF  trace 36; phases that the turn keeps, from the motions: 36; the same as the run's by rows: True, by columns: False
+          motions walked through 55, roads that meet 382 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 35 phases | bendings: 2 for 36 phases | smallest that is not nothing 5e-05 of the largest

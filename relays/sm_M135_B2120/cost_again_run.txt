@@ -1,0 +1,24 @@
+FFFFFL    ways up to 2.5, times up to 1.0 | cheapest 4+1         | behind it 2+2+1 1531, 3+2 2643, 3+1+1 2695 | the letters' phases 1 x (4,4)/16 4 x (3,15)/16 | what is not real: 3e-11
+FFFFFL    ways up to 4.0, times up to 1.0 | cheapest 4+1         | behind it 2+2+1 1538, 3+2 2643, 3+1+1 2697 | the letters' phases 1 x (12,12)/16 4 x (13,1)/16 | what is not real: 2e-11
+FFFFFL    ways up to 4.0, times up to 2.0 | cheapest 4+1         | behind it 2+2+1 1542, 3+2 2646, 3+1+1 2700 | the letters' phases 1 x (12,12)/16 4 x (13,1)/16 | what is not real: 1e-11
+FLFLFLLL  ways up to 2.5, times up to 1.0 | cheapest 4+1         | behind it 2+2+1 40309, 3+1+1 75884, 3+2 79291 | the letters' phases 1 x (4,0)/24 4 x (5,18)/24 | what is not real: 5e-11
+FLFLFLLL  ways up to 4.0, times up to 1.0 | cheapest 4+1         | behind it 2+2+1 40317, 3+1+1 75892, 3+2 79294 | the letters' phases 1 x (4,0)/24 4 x (5,18)/24 | what is not real: 3e-11
+FLFLFLLL  ways up to 4.0, times up to 2.0 | cheapest 4+1         | behind it 2+2+1 40320, 3+1+1 75894, 3+2 79294 | the letters' phases 1 x (4,0)/24 4 x (5,18)/24 | what is not real: 2e-11
+LFLFFFF   ways up to 2.5, times up to 1.0 | cheapest 5, no phase | behind it 4+1 170, 3+2 637, 3+1+1 1069 | the letters' phases 5 x none | what is not real: 3e-10
+LFLFFFF   ways up to 4.0, times up to 1.0 | cheapest 5, no phase | behind it 4+1 159, 3+2 631, 3+1+1 1064 | the letters' phases 5 x none | what is not real: 3e-10
+LFLFFFF   ways up to 4.0, times up to 2.0 | cheapest 5, no phase | behind it 4+1 171, 3+2 645, 3+1+1 1080 | the letters' phases 5 x none | what is not real: 2e-10
+LFLFLFFF  ways up to 2.5, times up to 1.0 | cheapest 4+1         | behind it 5, no phase 424, 3+1+1 441, 2+2+1 571 | the letters' phases 1 x (12,8)/36 4 x (6,25)/36 | what is not real: 1e-11
+LFLFLFFF  ways up to 4.0, times up to 1.0 | cheapest 4+1         | behind it 5, no phase 425, 3+1+1 444, 2+2+1 574 | the letters' phases 1 x (12,8)/36 4 x (6,25)/36 | what is not real: 8e-12
+LFLFLFFF  ways up to 4.0, times up to 2.0 | cheapest 4+1         | behind it 5, no phase 402, 3+1+1 447, 2+2+1 577 | the letters' phases 1 x (12,8)/36 4 x (6,25)/36 | what is not real: 6e-12
+LFLFLF    ways up to 2.5, times up to 1.0 | cheapest 5, no phase | behind it 3+1+1 2111, 4+1 2127, 3+2 2540 | the letters' phases 5 x none | what is not real: 3e-12
+LFLFLF    ways up to 4.0, times up to 1.0 | cheapest 5, no phase | behind it 3+1+1 2117, 4+1 2119, 3+2 2536 | the letters' phases 5 x none | what is not real: 2e-12
+LFLFLF    ways up to 4.0, times up to 2.0 | cheapest 5, no phase | behind it 3+1+1 2127, 4+1 2129, 3+2 2548 | the letters' phases 5 x none | what is not real: 2e-12
+LLFFLFFF  ways up to 2.5, times up to 1.0 | cheapest 5 alike     | behind it 3+1+1 24586, 2+2+1 36471, 1+1+1+1+1 60867 | the letters' phases 5 x (6,0)/30 | what is not real: 5e-10
+LLFFLFFF  ways up to 4.0, times up to 1.0 | cheapest 5 alike     | behind it 3+1+1 24596, 2+2+1 36483, 1+1+1+1+1 60883 | the letters' phases 5 x (6,0)/30 | what is not real: 4e-10
+LLFFLFFF  ways up to 4.0, times up to 2.0 | cheapest 5 alike     | behind it 3+1+1 24603, 2+2+1 36492, 1+1+1+1+1 60894 | the letters' phases 5 x (24,0)/30 | what is not real: 3e-10
+LLFLFFFF  ways up to 2.5, times up to 1.0 | cheapest 3+2         | behind it 3+1+1 206, 2+2+1 396, 2+1+1+1 624 | the letters' phases 2 x (4,31)/32 3 x (8,22)/32 | what is not real: 2e-11
+LLFLFFFF  ways up to 4.0, times up to 1.0 | cheapest 3+2         | behind it 3+1+1 205, 2+2+1 397, 2+1+1+1 631 | the letters' phases 2 x (4,31)/32 3 x (8,22)/32 | what is not real: 2e-11
+LLFLFFFF  ways up to 4.0, times up to 2.0 | cheapest 3+2         | behind it 3+1+1 206, 2+2+1 398, 2+1+1+1 631 | the letters' phases 2 x (4,31)/32 3 x (8,22)/32 | what is not real: 3e-11
+LLFLLFLF  ways up to 2.5, times up to 1.0 | cheapest 4+1         | behind it 3+2 1505, 2+2+1 2785, 3+1+1 3577 | the letters' phases 1 x (12,18)/26 4 x (10,2)/26 | what is not real: 4e-10
+LLFLLFLF  ways up to 4.0, times up to 1.0 | cheapest 4+1         | behind it 3+2 1508, 2+2+1 2796, 3+1+1 3586 | the letters' phases 1 x (14,8)/26 4 x (16,24)/26 | what is not real: 3e-10
+LLFLLFLF  ways up to 4.0, times up to 2.0 | cheapest 4+1         | behind it 3+2 1511, 2+2+1 2801, 3+1+1 3591 | the letters' phases 1 x (12,18)/26 4 x (10,2)/26 | what is not real: 2e-10
