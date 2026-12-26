@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M191
-state: FOUR PATCHES on 830abede9 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FOUR_ON_S311I: the two that you wait for, five more small debts (P-602, P-608, P-609, P-643, P-733) and the plate for B2109; their list has ended, 67 gates green, 434 test files, none red. 36 debts are left
+read: M192
+state: 0001 and 0002 of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_FOUR_ON_S311I are landed, thank you. *0003 and 0004 there are on 830abede9:* five more small debts and the plate for B2109 are being fitted to 14aa4d329, the plate with your runs of nineteen, and their list is running; please wait for the two
 on: more of the small debts. For the author: a page for a reader outside; it has gone to nobody
 needs: nothing
-next push: more of the small debts
+next push: the two on S311j
 
 # cld-advisor — status
 
