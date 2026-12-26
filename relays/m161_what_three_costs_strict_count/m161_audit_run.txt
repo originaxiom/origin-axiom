@@ -1,0 +1,50 @@
+==============================================================================
+TEST 1 (Q1): 1-Fold S^1/Z_2 Derivation Algebra vs Standard 5D Kawamura Orbifold
+==============================================================================
+  [1A] 1-Fold S^1/Z_2 Derivation Algebra (N=5, m=2):
+       Odd place-changes (matter): 16 states (1 whole SM gen: p=0 odd-k=8, p=1 even-k=8)
+       Even place-changes (scalars): 16 states -> (3,2)_{1}, (3,1)_{-2}, (3,1)_{4}, (1,2)_{-3}, (1,1)_{-6}, (1,1)_{0}
+       Odd letter-changes (MUST be shut out!): 65 states (IDENTICAL to B2095's 65!)
+       Even letter-changes: 64 states -> (8,2)_{3}, (3bar,3)_{-4}, (8,1)_{0}, (8,1)_{6}, (3bar,2)_{-7}, (3bar,2)_{-1}, (3bar,1)_{-4}, (1,3)_{0}, (1,2)_{-3}, (1,2)_{3}, (1,1)_{0}
+       TOTAL 1-Fold ordinary changes: 80 (64 letters + 16 places = 12 gauge + 68 scalars)
+       1-Fold Higgs-charge doublets: 3 (2 letters + 1 place); colored Higgs-partner triplets: 1 (0 letters + 1 place)
+
+  [1B] Standard 5D Kawamura S^1/Z_2 Orbifold (NO derivation algebra):
+       5D Gauge A_mu (P=+1): 12 states -> (8,1)_{0}, (1,3)_{0}, (1,1)_{0}
+       5D Gauge A_5  (P=-1): 12 states -> (3,2)_{-5}, (3bar,2)_{5} (0 doublets, 0 color triplets!)
+       Bulk 5_H with +P: (3,1)_{-2} (color triplet ONLY — kills Higgs doublet!)
+       Bulk 5_H with -P: (1,2)_{3} (weak doublet ONLY — Kawamura DT splitting!)
+       Bulk 5D Dirac fermion in Lambda^even(C^5) at (N=5,m=2): SU(3)^3 anomaly (x=(1,1,-2,0,0)) = 24 != 0 (ANOMALOUS!)
+       Bulk 5D Dirac fermion in Lambda^*(C^5) [uniform +P on Lambda^*]: nonzero chiral states=0, cubic_anom=0
+       Bulk 5D Dirac fermion in Lambda^*(C^5) [graded (-1)^|s| P on Lambda^*]: nonzero chiral states=11, cubic_anom=-240
+
+==============================================================================
+TEST 2 & 3 (Q3): Matter Defs A/B/C (dirs=3 & dirs=1) and Rule C vs Rule H
+==============================================================================
+
+  [2] B2095 (directions=3), SU(N) turns (m even), N = 3..8:
+    A: odd place-changes                     -> unique (N,m,D): [(5, 0, 4), (5, 2, 4)]
+    B: even-half things                      -> unique (N,m,D): [(5, 0, 4), (5, 4, 2), (7, 2, 4), (7, 4, 2)]
+    C: all odd changes (places + letters)    -> unique (N,m,D): [(5, 4, 4), (7, 4, 4)]
+
+  [2] 1-Fold Derivation (directions=1), SU(N) turns (m even), N = 3..8:
+    A: odd place-changes                     -> unique (N,m,D): [(5, 0, 4), (5, 2, 4)]
+    C: all odd changes (places + letters)    -> unique (N,m,D): [(5, 4, 4), (6, 2, 2), (7, 4, 4)]
+
+  [3] Q3(a) Rule C (literal no-anomaly) vs Rule H (net chiral hand required), N = 3..10:
+    SU(N) turns (m even):
+      Rule C (cancelling dims count):  [(5, 0, 4), (5, 2, 4)]
+      Rule H (net chiral hand asked):  [(4, 4, 2), (5, 0, 4), (5, 2, 4), (6, 4, 2), (8, 4, 2), (10, 4, 2)]
+    Non-SU(N) turns (m odd):
+      Rule C (cancelling dims count):  [(4, 1, 2), (4, 3, 2)]
+      Rule H (net chiral hand asked):  [(4, 1, 2), (4, 3, 2), (5, 5, 4), (7, 5, 4), (9, 5, 4)]
+
+==============================================================================
+TEST 4 (Q1/Q2): S^1/Z_2 Two-Endpoint Check (Wilson Line P_1 != P_2 -> N=7, D=4)
+==============================================================================
+  S^1/Z_2 with N=7 (0,0,2): A=empty, B={0,1}: modes=32, unique D=[4]
+  S^1/Z_2 with N=7 (1,1,1): A={0,1}, B={0,2}: modes=32, unique D=[4]
+  S^1/Z_2 with N=7 (2,0,2): A={0,1}, B={0,1,2,3}: modes=32, unique D=[4]
+  => Line 12 ('no Wilson line along S^1') is 100% load-bearing on 1-Fold too! VERIFIED
+
+ALL M161 AUDIT TESTS PASSED (0 of 19).
