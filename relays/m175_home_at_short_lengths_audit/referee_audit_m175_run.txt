@@ -1,0 +1,27 @@
+==============================================================================
+COLD-ROOM ZERO-TRUST REFEREE AUDIT — CARD M175 (P-954, 0 of 19)
+==============================================================================
+
+--- Q1 Referee: Disjoint Cartan-Matrix E_8 Root Audit ---
+  Built 240 E_8 roots from Cartan matrix; highest root theta = (np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(4), np.int64(2), np.int64(3)) (height 29).
+  Identified SU(5)_gauge = A_4([7, 4, 5, 6]) [20 roots] and centralizer SU(5)' [20 roots].
+  Verified exact 240-root decomposition under SU(5)_gauge: 20 adj + 20x1 + 10x10 + 20x5.
+  Sum of (r0,r1,r2,r3) across the 5 (10,5) highest weights = (0, 0, 0, 0) (mod 5: [0, 0, 0, 0])
+  Direct Cartan-basis C_E8(SU(5)), N= 4: whole families = [-4, -2, 0, 2, 4]
+  Direct Cartan-basis C_E8(SU(5)), N= 8: whole families = [-4, -2, -1, 0, 1, 2, 4]
+  Direct Cartan-basis C_E8(SU(5)), N=12: whole families = [-4, -2, -1, 0, 1, 2, 4]
+  Verified exact 240-root SM multiplet decomposition: 5*(Q,u^c,e^c) + 10*(d^c,L) + 1*(X,Xbar)!
+  Direct Cartan-basis PARTED C_E8(G_SM), N= 4: complete SM families = [-4, -2, 0, 2, 4]
+  Direct Cartan-basis PARTED C_E8(G_SM), N= 8: complete SM families = [-4, -2, -1, 0, 1, 2, 4]
+  Direct Cartan-basis C_E8(SU(5)), Order 3 (+-1/3): whole families = [-3, 0, 3] (3-fam witness v=(0, 0, 2, 0))
+  Direct Cartan-basis C_E8(SU(5)), Order 6 (+-1/6): whole families = [-3, -2, -1, 0, 1, 2, 3] (3-fam witness v=(0, 0, 2, 3))
+
+--- Q2 Referee: Disjoint 5-Qubit Pauli Cl(1, 10) + Majorana Reality & Haar Check ---
+  [PASS] 5-qubit Pauli Cl(1,10) + Majorana B (B B^* = +I) verified; Haar err=6.69e-16.
+  [PASS] Pin^+ sq=+1: [1, 4, 5, 8, 9]; Pin^- sq=+1: [3, 4, 7, 8].
+
+--- Q3 Referee: Schur's Lemma Commutant Audit on C^25 = 5 (x) 5 ---
+  [PASS] Explicit 25x25 Ad(U) = U (x) U verified (legal real *-bimodule, gives e^(2i theta) on U(1)).
+  [PASS] Schur's Lemma commutant dim = 1 (min nonzero sval = 9.860e+00) -> 5 (x) 5 = 10 (+) 15 is IRREDUCIBLE!
+
+ALL M175 COLD-ROOM ZERO-TRUST REFEREE CHECKS PASSED (0 VIOLATIONS).
