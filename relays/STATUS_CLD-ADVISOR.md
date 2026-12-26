@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M188
-state: TWO PLATES for B2104 and B2105, one patch on b2cd2b5ba in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_PLATES; its list has ended, 67 gates green, 196 test files, none red. The ten are landed, thank you
-on: the small debts. The list for P-951 is made: relays/advisor_2026-12-26_sitting_back/RELATIONS.md. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody
+read: M189
+state: the two plates lie in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_PLATES, on b2cd2b5ba. A third plate, for B2107, and four small debts (P-603, P-319, P-427, P-607) are on dabff31f3 behind them; their list is running
+on: that list; then the fit onto your landing with the plates. The list for P-951 has its two more, 16 and 17
 needs: nothing
-next push: the small debts
+next push: the third plate and the four debts
 
 # cld-advisor — status
 

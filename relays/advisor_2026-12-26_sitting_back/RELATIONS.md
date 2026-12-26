@@ -17,7 +17,16 @@
 | 7 | No place feels what sits on the two records | every one with no axis | B2087 |
 | 8 | At one loop, free fields: matter does not feel a sign on the records, and the forces do | three ticks | B2066, B2080 |
 
-*Number 6 is the only one that ties two sizes of a history together and says neither.* It is the kind that the closed line asks for. Nothing says what it would be in the world.
+**Two more, of the same day** *(main's M189; made after this list):*
+
+| | the relation | holds for | where |
+|---|---|---|---|
+| 16 | **How fast a history grows by itself is how often all the others meet it** | every history, if the others are taken by that very size; one number for all | B2107 (known: Bonahon, Otal, Katok) |
+| 17 | What is left of two histories if the second is done, and what is left if it is undone, add up to the product of what each leaves by itself | every two histories | B2106 (known algebra) |
+
+*Number 16 ties two sizes together whatever they are, and nobody is picked: it needs all of them.* That is the kind that section 4 asks for. It is still about histories and can be asked of nobody in the world, since nothing says what would meet what there (B2107, what stands against it, 4).
+
+*Of the first eight, number 6 is the only one that ties two sizes of a history together and says neither.* It is the kind that the closed line asks for. Nothing says what it would be in the world.
 
 ## 2. Relations that touch what can be seen
 
