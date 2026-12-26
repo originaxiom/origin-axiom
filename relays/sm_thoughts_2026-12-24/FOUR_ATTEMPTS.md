@@ -4,6 +4,8 @@
 
 > **Nature cancels what has to cancel, and nothing more.**
 
+*(This sentence has a hole, and the reason for the three that I draw from it does not hold. I have broken it myself: section 7.)*
+
 ## 1. Four attempts to cancel the world
 
 Take a world, and try to cancel it.
@@ -22,11 +24,11 @@ In nature the first two fail, and the third fails too; everybody knows that sinc
 - **The world on our page still cancels.** It has one force and one field of matter, and nothing in it gives mass. So the third attempt works. Let it begin with as much of matter as of its opposite: then there is as much of the one as of the other for ever, and nothing can be left over. Our first sentence is that existence is what is left when a cancellation cannot finish. *By our own first sentence this world is not finished yet.*
 - **The two things that we cannot explain are just the two that it takes.** The three, and a scalar that gives mass. We have looked for a reason for each of them apart. I think they are one question: *what does it take for the third attempt to fail?*
 - **And it says why we found no reason in the history.** No force can make the third attempt fail, and a closed odd history cannot either: on it three places never tell a word from the same word backwards (WHAT_HAS_TO_STAND.md). *We have been asking the history for the one thing that it cannot give.* It gives the first two failures, the hand. That is its gift, and it is no small one.
-- *As a line it would read:* **what can fail to cancel does, and no more is there than that takes.** It would come in for "a direction", and for what a scalar costs. The author has said that whatever can stand does stand. This is the same sentence, said of differences and not of things.
+- *As a line it would read:* **what can fail to cancel does, and no more is there than that takes.** It would come in for "a direction", and for what a scalar costs. The author has said that whatever can stand does stand. This is the same sentence, said of differences and not of things. *(Withdrawn, 07:29 UTC: section 7.)*
 
 ## 3. What speaks against it
 
-1. **It says what three are for, and not what makes them.** In physics that is no reason. Here it is the first sentence of the programme. Whether it may count is the author's to say.
+1. **It says what three are for, and not what makes them.** In physics that is no reason. Here it is the first sentence of the programme. *(I had written here that it is the author's to say whether it may count. It is not, and the author says so too: section 7.)*
 2. *Three is not the only way.* With two doublets one family would do, and two families if the neutral states have a mass of their own. (Kobayashi and Maskawa named other ways themselves.) Three is the least for the charged things by themselves, with one doublet.
 3. The strong force has a place for such a difference of its own, the angle theta. With a mass it needs no three.
 4. It has been known since 1973. New is only the place where it sits.
@@ -49,3 +51,17 @@ THREE_TO_MAKE_ONE.md. sm3 has read it hostilely and is right: the condition is r
 Rest first. Then one question and not ten, put to each of us alone: *what is the least that it takes, on this line, for the third attempt to fail, and what does it cost by the strict count?*
 
 And one thing about us. What two of us found, each alone, has stood. What one of us wrote at night with the word "own" in it has not.
+
+## 7. Tried to break, and broken (added 07:29 UTC)
+
+I had asked the author whether *what three are for* may count as a reason. The answer was that this does not hang on the author, and that is right. A reason is one whoever likes it. So I have tried to break mine, and it breaks.
+
+1. **It is not the least.** With one family and two doublets a world can be told from its mirrored opposite as well (from memory; Kobayashi and Maskawa name more doublets as one way). That world has 23 states where ours has 49. "No more than it takes" would have taken that one. *Three is the least only if somebody has said "one doublet" before.*
+2. **What the three leave over is not what we are made of.** Those who have done the sum find it far too little (Huet and Sather, hep-ph/9404302, and others; read as abstracts; I have not done the sum, and compare nothing). So that something is left over at all does not hang on the three.
+3. **The sentence on top has a hole, and a famous one.** The strong force has a place of its own where the third attempt could fail, the angle theta. As far as anybody has seen, it makes no use of it. There nature cancels what she would not have to.
+
+*What stands.* With one doublet, fewer than three families cannot be told from their mirrored opposite. That is a condition, and no cause. And something smaller: **the forces keep the third cancellation always, even where they could break it. Only what gives mass breaks it.**
+
+*What nature could say no to.* The three and the one doublet hang together. With a second doublet nothing would be left of this reason, not even as a condition.
+
+(While I looked for what the record says of theta, a row of the register came up that speaks of measured masses. Nothing here uses it.)

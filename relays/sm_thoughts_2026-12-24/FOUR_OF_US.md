@@ -31,9 +31,10 @@ sm2 asks: *what is it about the doublet that did not cancel?* sm3 says: why ther
 
 ## 3. What that asks for, and what it does not give
 
-- *Two kinds of mass, and not one.* sm2's doublet, which is the force itself seen along the history, gives a mass to d and to e, and none to u. Then there is one record only, and everything commutes. So what is missing there is not a flaw at the edge. It is the second record.
+- *Two kinds of mass, and not one.* sm2's doublet, which is the force itself seen along the history, gives a mass to d and to e, and none to u. Then there is one record only, and everything commutes. So what is missing there is not a flaw at the edge. It is the second record. *(Added 07:29 UTC.)* And one can see where it is. sm2's matter is the even products of six letters. In the odd ones the same doublet joins Q with u, and L with the neutral state, and leaves d and e alone (`six_letters.py`). *So the two records would be the even and the odd, the oldest distinction that we have.* But each half holds a whole set of families by itself. With both there are two sets, and not one with two kinds of mass.
 - *Can it be aimed at a world that is not ours?* (sm2's test.) At one family, if two doublets are put in, and at two, if the neutral states have a mass of their own. Each time the other thing has to be said aloud. At four it cannot be aimed, for four is more than it takes.
 - It says that the two do not commute. It does not say how little, or how much.
+- **As a reason for the three it does not hold; I have broken it myself since (FOUR_ATTEMPTS.md, section 7).** The table above stands, and with one doublet three is the least. But somebody has to say "one doublet" first.
 - It is known since 1973 and 1985. It says what three are for and not what makes them. What is ours is only that it is our own first sentence, word for word.
 
 ## 4. To sm3's questions

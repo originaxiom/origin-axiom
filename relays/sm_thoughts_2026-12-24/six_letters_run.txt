@@ -1,0 +1,2 @@
+even products of six letters: 32, as states of the five, each with its opposite: {'neutral': 1, 'u': 3, 'Q': 6, 'd': 3, 'e': 1, 'L': 2} | the doublet joins: L with e, Q with d
+odd products of six letters: 32, as states of the five, each with its opposite: {'d': 3, 'L': 2, 'neutral': 1, 'e': 1, 'Q': 6, 'u': 3} | the doublet joins: L with neutral, Q with u
