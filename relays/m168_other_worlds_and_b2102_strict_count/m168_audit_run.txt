@@ -1,0 +1,35 @@
+==============================================================================
+TEST 1 (Q1): Spin(3) Reducibility of W0 (V_{1/2} (x) V_1 = V_{1/2} (+) V_{3/2}) & F^3 Counts
+==============================================================================
+  [1A] Spin(3) Clebsch-Gordan V_{1/2} (x) V_1 == V_{1/2} (+) V_{3/2} over 1001 angles: max err = 1.42e-13
+       S_3 (x) V_{3/2} == V_1 (+) V_2 (TM (+) Sym^2_0(TM), dim=8): max err = 2.66e-14
+  [1B] Exact global cohomology H^p(F^3; R) on Pbca for R = 1, TM, Sym^2_0(TM):
+       R = 1 (scalar, dim 1)     : Betti = (1, 0, 0, 1), net chiral families = 1
+       R = TM (direction, dim 3) : Betti = (0, 3, 3, 0), net chiral families = 3
+       R = Sym^2_0(TM) (dim 5)   : Betti = (2, 3, 3, 2), net chiral families = 5
+       => S_3 (x) V_{3/2} = (Omega^*(F^3) (x) TM) \ Omega^*(F^3) has EXACTLY 3 - 1 = 2 families (irreducible!)
+
+  [1C] Symmetric Fair Re-Scoring (fixing BOTH Price 1 unpriced 5/2..9/2 AND Price 2 W4 bias):
+       W0 (ours: 3 fam, 3+2, 4D)           : 7 (+0 vs W0)
+       W1 (2 fam, 3+2, 4D) [V_{3/2}]       : 7 (+0 vs W0)
+       W2 (4 fam, 3+2, 4D)                 : 9 (+2 vs W0)
+       W3 (5 fam, 3+2, 4D) [Sym^2_0]       : 8 (+1 vs W0)
+       W4 (3 fam, 4+1, 4D) [1 unturned]    : 7 (+0 vs W0)
+       W5 (control: unbroken SU(5))        : 5 (-2 vs W0)
+       W6 (3 fam, 7 let 5+2, 4D)           : 8 (+1 vs W0)
+       W7 (3 fam, 7 let 5+2, 8D)           : 8 (+1 vs W0)
+       W9 (control: 1 fam, 3+2, 4D)        : 6 (-1 vs W0)
+       => False worlds at <= W0 price: 2 of 7 (W1 & W4!) -> mark moves AGAINST US (4/7) -> NONE (2/7)!
+
+==============================================================================
+TEST 2 (Q2): B2102 Sec 9 — Pirillo, 3-Letter Alphabet, Non-Free Monoid, & Acts vs Words
+==============================================================================
+  [2A] Exhaustive Pirillo check over all 8191 binary words (len 0..12):
+       w a b ~ w b a  <=>  a w b ~ b w a  <=>  central words P(c): 63 words, exact phi(L+2) match! VERIFIED
+       Letter counts of (w a b): ALL 63 pairs are coprime (gcd=1); non-coprime states like (2,2), (4,2) NEVER appear!
+  [2B] 3-letter alphabet {a,b,c}^* up to len 8 (9841 words): words containing 'c' with w a b ~ w b a = 0
+  [2C] Non-free counterexample D_inf = <a,b | a^2=b^2=1> (ab != ba holds!): non-central w='abba' gives 'ab' ~ 'ba'!
+       => Refusing freeness breaks Pirillo's theorem (freeness IS a hidden assumption!). VERIFIED
+  [2D] Every word in {L_a, L_b}^* (len 1..8) has det = +1; odd tick LP (det = -1) CANNOT be obtained without exchange P! VERIFIED
+
+ALL M168 AUDIT TESTS PASSED (0 of 19).
