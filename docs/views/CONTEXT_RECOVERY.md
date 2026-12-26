@@ -170,6 +170,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)”
 - “S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)”
 - “S310o ONE TURN AND TWO DISTINCTIONS; WHAT STANDS IF NOTHING IS CHOSEN (B2091, B2092; P-934 TO P-937) (2026-12-26)”
 - “S310n HOW MANY NUMBERS STAY FREE; AND THE COUNTS WITHOUT A SPACE (B2089, B2090; P-932, P-933, P-885) (2026-12-26)”
@@ -177,11 +178,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S310l THE SCALARS COME WITH THE LETTERS; ARE THE DISTINCTIONS ONE?; ALL DOCUMENTS ARE READ AGAIN (B2088; P-931, P-934, P-885) (2026-12-26)”
 - “S310k THE ARGUMENT ON ONE PAGE (P-931, P-932, P-933) (2026-12-26)”
 - “S310j ALL THAT CAN STAND (B2088; P-931) (2026-12-25)”
-- “S310i THE SIGN HAS STOOD ITS HOSTILE READING (B2087; P-928, P-930, P-932) (2026-12-25)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-26, S310p, with B2093 (PROVED), no run chosen).** *Where do three and two come from? A first step.* From a note of agy's that nobody had asked for: a phase of order three on the two records, which no place feels, takes every scalar with the colour of a quark off the list and leaves the doublets that can give mass. And a threefold distinction can part five letters in one way only, three and two, where a sign could part them four and one as well. **So if the second distinction is threefold, three and two need not be said;** why it should be is not known, and it asks for a history whose trace three divides. *Besides,* the two scalars of the letters that can give mass, with a va…”
+“LATEST (2026-12-26, S310q; no new arc, no run chosen).** *Why threefold? (P-936)* B2091 has the turn done twice as nothing. On a history closed with an axis of order n it is nothing only when done 2 n times, and then it may do more to the letters. Main has gone through every order and every way, under seal; asked blind of agy-exp (M130). Out besides: M14 (hostile, B2091), M159 (strict), M47 (hostile, B2089), M53 (hostile, B2093). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

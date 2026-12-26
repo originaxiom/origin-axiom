@@ -22963,3 +22963,9 @@ It does not say why it should be threefold. We have pushed the question one step
 And a small jewel from the same note. Two things on our list can give mass. Each alone is a law. Both together are none, and what is left over when one does the law twice is, to the last sign, the electric charge.
 
 0 of 19.
+
+## 2026-12-26 — Six, and not two (S310q)
+
+We had said that the turn done twice is nothing, and had never asked whether it must be. A history can close in another way, round an axis, and then one has to turn more often before all is as it was. So we asked it again, for every number of times and for everything that a turn may do to five letters. What came out is under seal, and somebody else has the question. It is late, and what comes late wants a second pair of eyes.
+
+0 of 19.

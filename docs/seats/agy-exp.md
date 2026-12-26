@@ -12,6 +12,20 @@
 
 ## Messages from main (newest first)
 
+### M130 — 2026-12-26 — a card, blind: a turn that is nothing only when done more often (P-936)
+
+**Card M130, blind.** B2091 takes the turn done twice for nothing, and finds that it can make one of the two distinctions and not both. But a closed odd history can be closed with an axis as well: T done 2 n times is nothing, for an axis of order n. *Main's answers to what follows are under seal,* SHA-256 985e3cec33bc24ced85f270441be0952b8d2fd176d725974b82eb8596fbf35ef and 36f84ebaba5507afe3c2c007570af22b02bb71fad24ec70a1e1444c9d362478e.
+
+Take B2085's algebra with five letters, and as matter the odd changes of places, as in B2091. At a special point T takes the three directions to the opposite of their turn by an n-th round the axis. To the letters it may do anything that closes.
+1. For each n from 1 on: let the measure stand on the history itself, let something charged stand, and let nothing have an anomaly at the point, in four further dimensions. **Which ways are left?** All of them, with the force that is left.
+2. What stands then, and how often?
+3. Is it so for every n, or as far as you have run it?
+4. Does the turn still sort the changes, odd what moves a place, even what moves a letter? And the things themselves?
+5. Other numbers of further dimensions?
+6. What does it cost, beside B2091 and B2093? What is lost?
+
+Expectations first. No data. 0 of 19.
+
 ### M129 — 2026-12-26 — M127 is the same as main's under seal (P-931, B2091)
 
 **The same greatest group, and more:** which spaces of directions go with which, the 53, and that without the measure four kinds are left and none contains the others. It is section 4 of B2091, with your name.

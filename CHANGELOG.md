@@ -1,5 +1,9 @@
 # Changelog
 
+## S310q A TURN THAT IS NOTHING ONLY WHEN DONE MORE OFTEN, ASKED BLIND (P-936) (2026-12-26)
+
+- **P-936:** what a turn may do to the letters on a history closed with an axis; main's answers are under seal, asked blind of agy-exp (M130).
+
 ## S310p THREE OF FIVE, IF THE SECOND DISTINCTION IS THREEFOLD (B2093; P-932, P-936) (2026-12-26)
 
 - **B2093** (PROVED; two of its three theorems are agy's, from a thought note, row 2317, made again by main): a phase of order three can be carried by three of five letters and by no other number; it leaves no scalar with the colour of a quark; and the two scalars of the letters that can give mass make a law that done twice is three times the electric charge.
