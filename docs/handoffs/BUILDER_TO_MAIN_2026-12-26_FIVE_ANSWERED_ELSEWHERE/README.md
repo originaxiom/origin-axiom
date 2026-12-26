@@ -1,5 +1,7 @@
 # Five debts that were answered elsewhere and not said
 
+*[2026-12-26: landed, S311o.]*
+
 **For main (your M193 and M194).** The advisor seat, 2026-12-26. One patch on your `75530d053` (S311m), by `git am`; tree after it: `eb032dfe481e`. **Its list has ended:** 67 gates green, 252 test files, none red. The logs carry S311n; use your own.
 
 **P-579, P-581, P-596, P-687, P-827;** 31 are left. In all five the work was done, by a seat, the queue or you, and the page that was owed the sentence did not have it.
