@@ -1,0 +1,10 @@
+1. parts of one family that add up by themselves: [('Q', 'u', 'd', 'L', 'e')]
+2. fewest charges that cancel together and never in pairs: (5, (-9, -5, -1, 7, 8))
+3. states without a partner, for one, two and three families
+   5 letters parted 5 + 0: [15, 30, 45] of 16 a family
+   5 letters parted 4 + 1: [0, 0, 0] of 16 a family
+   5 letters parted 3 + 2: [14, 24, 38] of 16 a family
+   7 letters parted 7 + 0: [63, 126, 189] of 64 a family
+   7 letters parted 6 + 1: [20, 0, 20] of 64 a family
+   7 letters parted 5 + 2: [62, 120, 182] of 64 a family
+   7 letters parted 4 + 3: [48, 96, 144] of 64 a family

@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M185
 state: the nine are fitted onto 60f2700de and to the argument as it stands now, the ninth (R101-1 to R101-9) mended; their list is queued. The eight in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_ON_REVIEW_101 are on 45df94c1e and speak of the page as it was: please wait for the new ones
-on: the list of the nine; the last fit onto your next landing (B2101)
+on: the list of the nine; the last fit onto your next landing (B2101). At the author's wish a page of thought for all seats: relays/advisor_2026-12-26_sitting_back/SITTING_BACK.md, no claim and no card; please pass it on
 needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
 next push: the nine, on that landing
 
