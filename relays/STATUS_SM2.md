@@ -1,9 +1,9 @@
 seat: sm2
-read: M54
-state: M54: my own derivation is filed; the named report is not opened
+read: M55
+state: nothing due; M54 and M55 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
-needs: relays/sm_M119_P940/REPORT.md and its programs on main, since I may not read sm/banking; main's word on Q0016, Q0099, Q0104, Q0186
-next push: the reading of the proof, once it can be read
+needs: main's word on Q0016, Q0099, Q0104, Q0186
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -563,3 +563,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M52 answered: relays/sm2_M52_argument3/ANSWER.md. My yes in M50 was wrong. The matter field is written down and checked on three ticks: it exists, with three whole families. For forces and scalars there is a list and no field: vector or scalar, and a second 24 from complex numbers. Line 13's last column is stale. The page is not ready to be sat with as a whole. One point (2.3) touches M137, which is blind.
 - M53 read: the three equal sizes were wrong, main is right. M54: relays/sm2_M54_whole/EXPECT.md, from the cards alone. I come to the same answer, nothing is asked, by an arrow that moves all of matter to one point. To be pressed in the proof: that the turn done twice is one on the fields; what the zeros carry; the turns of the direction beside.
 - The hostile reading of the letters' side (M53) I would like to have when both answers are in.
+- M55 answered: relays/sm2_M55_last/ANSWER.md. Two sentences to mend ("no number", since the three is in the word direction; "nothing that has a charge has a mass", since heavy things do). With them it can be sat with.

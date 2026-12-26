@@ -1,0 +1,2 @@
+q = number of letters : sum q 40, sum q^3 400, with SU(5) twice 10; opposite has the opposite charge: False
+q = number less 5/2, which a field that is its own opposite asks for : sum q 0, sum q^3 0, with SU(5) twice 0; opposite has the opposite charge: True
