@@ -36,3 +36,16 @@ for size in (0, .3, .1, .03):                                                   
     rows.append((size, *w))
 print("strengths, tables and ways drawn at random, 12 each; the d- and e-tables beside the heavy u-kind:")
 for s, a, c, d, e in rows: print("   %-18s the long relation with rho put in, off by at most %.0e; without it %.0e | the short one, rho put in, still off by up to %.0f%% | the heavy u-kind's Q has turned by %.0e" % ("left out" if not s else "%.2f as large" % s, a, c, 100 * (np.exp(d) - 1), e))
+# what a second u-kind does (agy-002, M171, found it missing): the same way, with the d- and e-tables left out
+for square in (True, False):
+    out = []
+    for z in (.1, .03, .01, .003):
+        rng = np.random.default_rng(6); c6 = lambda *n: rng.normal(size=n) + 1j * rng.normal(size=n); w = []
+        for _ in range(24):
+            D, E = tables((*c6(2), *c6(2), rng.normal(size=2), rng.normal(size=(2, 2)) * c6(1)[0])); s0 = max(np.linalg.norm(D, 2), np.linalg.norm(E, 2)); D, E = D / s0, E / s0; y = rng.uniform(.4, 1.1); U = np.zeros((3, 3), complex); U[0, 1:] = c6(2); U *= y / np.linalg.norm(U); q = np.concatenate([[0], c6(2)]); q /= np.linalg.norm(q); r_ = c6(3)
+            if square: r_ -= U[0] * (U[0].conj() @ r_) / (U[0] @ U[0].conj()).real
+            U = U + z * y * np.outer(q, r_ / np.linalg.norm(r_)); g0 = np.ones(3) * rng.uniform(.45, .65); way = .75 * (1 / g0[2] ** 2 - .8) * 8 * np.pi ** 2 / 7; U1, D1, E1, g1 = down(U, D, E, g0, way, own=0.); m, l, t = seen(U1, D1, E1); w.append(abs(long_(m, rho(g0, g1) * l, t)))
+        out.append("%.3f: %.0e" % (z, np.median(w)))
+    print("a second u-kind beside the heavy one, by its size, %s: the long relation off by (the middle of 24)  %s" % ("square to it" if square else "not square to it, so that the heavy one's Q leans", "  ".join(out)))
+# and the size of the history, if the three strengths come from one: two of them give it, the third is a test by itself
+x, L = rng.uniform(30, 50), rng.uniform(5, 30); here = [x + float(z) * L / (2 * np.pi) * -1 * -1 for z in b]; s_ = np.linalg.solve(np.array([[1, float(b[0]) / (2 * np.pi)], [1, float(b[2]) / (2 * np.pi)]]), [here[0], here[2]]); print("one strength and one size drawn at random, given back by the first and the third strength here: %s; and the second then comes out by itself: %s" % (np.allclose(s_, [x, L]), np.isclose(s_[0] + float(b[1]) / (2 * np.pi) * s_[1], here[1])))

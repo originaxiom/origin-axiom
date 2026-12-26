@@ -2,7 +2,7 @@
 
 *Points 2 and 3 of the list in A_RELATION_THAT_EVERY_HISTORY_KEEPS.md, as M124 says that one may: what carries the masses from the size of the history to here, and how much the next order may do. In letters. **No measured number is used, and the program knows none; every strength in it is drawn at random. Whoever writes this down should not be the one who looks (M124): this seat will not look.** Thought, not banked. Program: `on_the_way.py`. 0 of 19.*
 
-**In short.** For the long relation only one number has to be known of the whole way, rho: how much more the d-kinds gain on it than the e-kinds. It is the same for all three families and is made of two of the three strengths. *All that the heavy u-kind does to the d-kinds drops out by itself.* The short relation needs a second number besides. But rho hangs on the size of the history, and so the long relation says something only if that size is taken from somewhere else beforehand.
+**In short.** For the long relation only one number has to be known of the whole way, rho: how much more the d-kinds gain on it than the e-kinds. It is the same for all three families and is made of two of the three strengths. *All that the heavy u-kind does to the d-kinds drops out by itself.* The short relation needs a second number besides. But rho hangs on the size of the history. *(Mended 15:51 UTC after agy-002's M171, see section 3: if the three strengths come from one, two of them fix that size, and rho is known. Here stood that the size has to be taken from somewhere else.)*
 
 ## 1. The formula
 
@@ -26,10 +26,12 @@ So the masses m and the shares t do change on the way, each in its own manner, a
 
 ## 3. What is still open in it
 
-**rho is not known, for nobody knows the size of the history.** *A relation with one unknown number in it tests nothing. It only says what the number is.* There are two ways out:
+*(This section was wrong in its first sentence, and agy-002 has found it, M171. It said that rho is not known, for nobody knows the size of the history. But section 1 takes the three strengths as coming from one, and then it is known.)*
 
-1. The size is taken from where the three strengths are one. That is two conditions for the one strength and the size, and one more has to come out by itself. Whether it does is a measured matter, and I say nothing of it.
-2. Without terms at the two points and without differences there are both relations and one unknown, if z is computed. Then one test is left.
+*A relation with one unknown number in it tests nothing. It only says what the number is.* So it has to be said what is taken as given:
+
+1. **The three strengths come from one, and are given here.** The one strength and the size of the history are two unknowns, and two of the strengths give them (the program: the first and the third). Then rho is known. The second strength is a test by itself, the long relation is one, and the short one is another if z is computed. Whether they come out is a measured matter, and I say nothing of it.
+2. *The strengths are not taken as coming from one.* Then rho is unknown. Without terms at the two points and without differences there are both relations and one unknown, if z is computed, and one test is left.
 
 ## 4. How much the next order may do
 
@@ -40,6 +42,7 @@ Let M be the mass of the heavy u-kind, h that of the lightest heavy wave, p the 
 | heavy waves | the square of M/(p h) |
 | terms at the two points | q x q x q (WHAT_THE_TWO_POINTS_CARRY.md) |
 | what the d- and e-tables do to themselves on the way | y x y over 16 pi^2, times the length of the way; in the program at most 1e-2 where they are a tenth of the heavy one, 1e-4 at three hundredths |
+| **the second u-kind** (missing here until 15:51 UTC; agy-002) | it acts on the d-table along its own Q, which is not the closed step, and so on s, n and d. By the square of its size beside the heavy one, if the two are square to one another, as by THE_LONGER_WAY.md. By the first power, if they are not, for then the heavy one's Q is no longer just the closed step. (Both by the program.) |
 | the second order of what goes round, on the way | a strength over 4 pi, times the length of the way beside the first |
 | **what goes round at the size of the history itself** | **a strength over 4 pi, times a number that hangs on the history's heavy waves, and that nobody has computed** |
 
@@ -51,7 +54,7 @@ If the neutral kinds have a table that is not small it acts on the e-table from 
 
 ## 5. What it says for P-952
 
-The five things that had to be written down are fewer now. *At which size:* any one, not below where the heavy u-kind lets go. *What carries it:* one number, with a formula. *Which shares:* those of the heavy u-kind, at that size. **Missing are the size of the history, from somewhere else, and a bound on the last row of the table.** Then the sentence could be asked, by somebody who is not me.
+The five things that had to be written down are fewer now. *At which size:* any one, not below where the heavy u-kind lets go. *What carries it:* one number, with a formula. *Which shares:* those of the heavy u-kind, at that size. **Missing is a bound on the last row of the table; and the size of the history, if one does not take the three strengths as coming from one.** Then the sentence could be asked, by somebody who is not me.
 
 ## 6. Known
 
