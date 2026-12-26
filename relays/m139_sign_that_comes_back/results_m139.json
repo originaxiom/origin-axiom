@@ -1,0 +1,903 @@
+{
+  "card": "M139",
+  "problem": "P-941",
+  "scope": "0 of 19 (strictly data-free)",
+  "q1_sign_orbits": {
+    "max_word_length": 14,
+    "total_closed_odd_runs": 97,
+    "class_counts": {
+      "odd_trace_3cycle": 40,
+      "even_trace_transposition": 38,
+      "even_trace_id_mod2": 19
+    },
+    "class_examples": {
+      "odd_trace_3cycle": [
+        "LP (tr=1)",
+        "LLLP (tr=3)",
+        "LLLLLP (tr=5)",
+        "LLLLLLLP (tr=7)",
+        "LLPLLPLP (tr=9)"
+      ],
+      "even_trace_transposition": [
+        "LLP (tr=2)",
+        "LLLLP (tr=4)",
+        "LLLLLLP (tr=6)",
+        "LLPLPLP (tr=6)",
+        "LLLLLLLLP (tr=8)"
+      ],
+      "even_trace_id_mod2": [
+        "LPLPLP (tr=4)",
+        "LLLPLPLP (tr=8)",
+        "LLLLLPLPLP (tr=12)",
+        "LLLPLLLPLP (tr=16)",
+        "LLLLLLLPLPLP (tr=16)"
+      ]
+    },
+    "theorem_mismatches": 0,
+    "pure_P_degenerate": {
+      "word": "P",
+      "trace": 0,
+      "det": -1,
+      "det_M2_minus_I": 0,
+      "orbit_lengths": [
+        1,
+        2
+      ]
+    }
+  },
+  "q2_closing_axis_and_families": {
+    "atiyah_bott_table": {
+      "k=1,eps=+1": [
+        {
+          "axis_n": 1,
+          "net_families_signed": -3,
+          "net_families_abs": 3
+        },
+        {
+          "axis_n": 2,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 3,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 4,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 5,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 6,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 7,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 8,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 9,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 10,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 11,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 12,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        }
+      ],
+      "k=1,eps=-1": [
+        {
+          "axis_n": 1,
+          "net_families_signed": 3,
+          "net_families_abs": 3
+        },
+        {
+          "axis_n": 2,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 3,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 4,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 5,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 6,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 7,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 8,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 9,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 10,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 11,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 12,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        }
+      ],
+      "k=2,eps=+1": [
+        {
+          "axis_n": 1,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 2,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 3,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 4,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 5,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 6,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 7,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 8,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 9,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 10,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 11,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 12,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        }
+      ],
+      "k=2,eps=-1": [
+        {
+          "axis_n": 2,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 4,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 6,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 8,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 10,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        },
+        {
+          "axis_n": 12,
+          "net_families_signed": 0,
+          "net_families_abs": 0
+        }
+      ],
+      "k=3,eps=+1": [
+        {
+          "axis_n": 3,
+          "net_families_signed": -3,
+          "net_families_abs": 3
+        },
+        {
+          "axis_n": 6,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 9,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 12,
+          "net_families_signed": -1,
+          "net_families_abs": 1
+        }
+      ],
+      "k=3,eps=-1": [
+        {
+          "axis_n": 3,
+          "net_families_signed": 3,
+          "net_families_abs": 3
+        },
+        {
+          "axis_n": 6,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 9,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        },
+        {
+          "axis_n": 12,
+          "net_families_signed": 1,
+          "net_families_abs": 1
+        }
+      ]
+    },
+    "fox_ladder_runs_up_to_10": 23,
+    "fox_ladder_total_cases": 138,
+    "fox_ladder_brown_mismatches": 0,
+    "fox_ladder_rungs_by_class": {
+      "k=1,eps=+1,n=1": [
+        {
+          "rungs": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "net": 1,
+          "brown": 1
+        }
+      ],
+      "k=1,eps=-1,n=1": [
+        {
+          "rungs": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "net": -1,
+          "brown": -1
+        }
+      ],
+      "k=2,eps=+1,n=1": [
+        {
+          "rungs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "brown": 0
+        }
+      ],
+      "k=2,eps=-1,n=2": [
+        {
+          "rungs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "brown": 0
+        }
+      ],
+      "k=3,eps=+1,n=3": [
+        {
+          "rungs": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "net": 1,
+          "brown": 1
+        }
+      ],
+      "k=3,eps=-1,n=3": [
+        {
+          "rungs": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "net": -1,
+          "brown": -1
+        }
+      ]
+    },
+    "flat_single_tick_vs_three_ticks": {
+      "eps=+1": {
+        "LP_n3_fox_rungs": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "LP_n3_fox_net": -3,
+        "LP_n3_brown": -3,
+        "LP_n3_exact_harmonic_even_odd": [
+          0,
+          3
+        ],
+        "3ticks_n1_fox_rungs": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "3ticks_n1_fox_net": -3,
+        "3ticks_n1_brown": -3,
+        "rungs_match_3ticks": true,
+        "harmonic_matches_fox": true
+      },
+      "eps=-1": {
+        "LP_n3_fox_rungs": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "LP_n3_fox_net": 3,
+        "LP_n3_brown": 3,
+        "LP_n3_exact_harmonic_even_odd": [
+          3,
+          0
+        ],
+        "3ticks_n1_fox_rungs": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "3ticks_n1_fox_net": 3,
+        "3ticks_n1_brown": 3,
+        "rungs_match_3ticks": true,
+        "harmonic_matches_fox": true
+      }
+    },
+    "min_H1_order_odd_trace_n3_len14": 16
+  },
+  "q3_letters_turn_and_matter": {
+    "exhaustive_scans": {
+      "n1_k1": {
+        "axis_n": 1,
+        "k": 1,
+        "eps": 1,
+        "tested": 3,
+        "passing_count": 1,
+        "passing": [
+          {
+            "angles": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "blocks": [
+              5
+            ],
+            "family_counts": [
+              3
+            ]
+          }
+        ]
+      },
+      "n2_k2_eps_minus": {
+        "axis_n": 2,
+        "k": 2,
+        "eps": -1,
+        "tested": 14,
+        "passing_count": 0,
+        "passing": []
+      },
+      "n3_k3": {
+        "axis_n": 3,
+        "k": 3,
+        "eps": 1,
+        "tested": 42,
+        "passing_count": 7,
+        "passing": [
+          {
+            "angles": [
+              1,
+              1,
+              1,
+              1,
+              5
+            ],
+            "blocks": [
+              4,
+              1
+            ],
+            "family_counts": [
+              3
+            ]
+          },
+          {
+            "angles": [
+              1,
+              1,
+              1,
+              3,
+              3
+            ],
+            "blocks": [
+              3,
+              2
+            ],
+            "family_counts": [
+              3
+            ]
+          },
+          {
+            "angles": [
+              1,
+              1,
+              3,
+              5,
+              5
+            ],
+            "blocks": [
+              2,
+              2,
+              1
+            ],
+            "family_counts": [
+              3
+            ]
+          },
+          {
+            "angles": [
+              1,
+              3,
+              3,
+              3,
+              5
+            ],
+            "blocks": [
+              3,
+              1,
+              1
+            ],
+            "family_counts": [
+              3
+            ]
+          },
+          {
+            "angles": [
+              1,
+              5,
+              5,
+              5,
+              5
+            ],
+            "blocks": [
+              4,
+              1
+            ],
+            "family_counts": [
+              3
+            ]
+          },
+          {
+            "angles": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blocks": [
+              5
+            ],
+            "family_counts": [
+              3
+            ]
+          },
+          {
+            "angles": [
+              3,
+              3,
+              5,
+              5,
+              5
+            ],
+            "blocks": [
+              3,
+              2
+            ],
+            "family_counts": [
+              3
+            ]
+          }
+        ]
+      },
+      "n3_k1": {
+        "axis_n": 3,
+        "k": 1,
+        "eps": 1,
+        "tested": 42,
+        "passing_count": 7,
+        "passing": [
+          {
+            "angles": [
+              1,
+              1,
+              1,
+              1,
+              5
+            ],
+            "blocks": [
+              4,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              1,
+              1,
+              1,
+              3,
+              3
+            ],
+            "blocks": [
+              3,
+              2
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              1,
+              1,
+              3,
+              5,
+              5
+            ],
+            "blocks": [
+              2,
+              2,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              1,
+              3,
+              3,
+              3,
+              5
+            ],
+            "blocks": [
+              3,
+              1,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              1,
+              5,
+              5,
+              5,
+              5
+            ],
+            "blocks": [
+              4,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blocks": [
+              5
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              3,
+              3,
+              5,
+              5,
+              5
+            ],
+            "blocks": [
+              3,
+              2
+            ],
+            "family_counts": [
+              1
+            ]
+          }
+        ]
+      },
+      "n6_k3": {
+        "axis_n": 6,
+        "k": 3,
+        "eps": 1,
+        "tested": 364,
+        "passing_count": 7,
+        "passing": [
+          {
+            "angles": [
+              2,
+              2,
+              2,
+              2,
+              10
+            ],
+            "blocks": [
+              4,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              2,
+              2,
+              2,
+              6,
+              6
+            ],
+            "blocks": [
+              3,
+              2
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              2,
+              2,
+              6,
+              10,
+              10
+            ],
+            "blocks": [
+              2,
+              2,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              2,
+              6,
+              6,
+              6,
+              10
+            ],
+            "blocks": [
+              3,
+              1,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              2,
+              10,
+              10,
+              10,
+              10
+            ],
+            "blocks": [
+              4,
+              1
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "blocks": [
+              5
+            ],
+            "family_counts": [
+              1
+            ]
+          },
+          {
+            "angles": [
+              6,
+              6,
+              10,
+              10,
+              10
+            ],
+            "blocks": [
+              3,
+              2
+            ],
+            "family_counts": [
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "z3_unitary_equivalence": {
+      "max_err": 1.7610003360598198e-15,
+      "per_triality": {
+        "0": {
+          "err_a": 0.0,
+          "err_b": 0.0,
+          "err_t": 0.0,
+          "err_unitary": 0.0
+        },
+        "1": {
+          "err_a": 5.552182937648219e-16,
+          "err_b": 5.552182937648219e-16,
+          "err_t": 8.692596714752716e-16,
+          "err_unitary": 5.552182937648219e-16
+        },
+        "2": {
+          "err_a": 5.552182937648219e-16,
+          "err_b": 5.552182937648219e-16,
+          "err_t": 1.7610003360598198e-15,
+          "err_unitary": 5.552182937648219e-16
+        }
+      }
+    },
+    "sm_bosons_and_scalars_at_n3": {
+      "surviving_gauge_bosons": 12,
+      "total_letter_changes": 129,
+      "surviving_scalars": 45,
+      "coloured_triality_nonzero_scalars": 0,
+      "by_k_and_triality": {
+        "k=0,tri=0": 2,
+        "k=1,tri=0": 12,
+        "k=2,tri=0": 18,
+        "k=3,tri=0": 10,
+        "k=4,tri=0": 3
+      }
+    },
+    "flat_LP_32_states_under_SM_3plus2": {
+      "even_letter_states_even_odd_modes": {
+        "(0, 3)": 16
+      },
+      "odd_letter_states_even_odd_modes": {
+        "(3, 0)": 16
+      },
+      "total_even_letter_matter_modes": 48,
+      "total_even_letter_mirror_modes": 0
+    },
+    "bilinear_rB0_max_phase_err": 1.8310267194088934e-15
+  },
+  "q4_failures": {
+    "odd_trace_runs_working_both_3fam_and_SM_axis": 40,
+    "odd_trace_runs_failing": 0,
+    "even_trace_runs_total": 57,
+    "even_trace_k2_swapped_signs_net_families_all_axes": [
+      0
+    ],
+    "even_trace_k1_fixed_sign_at_n1_letter_ways": 1,
+    "even_trace_k1_forced_to_n3_families": [
+      1
+    ]
+  }
+}

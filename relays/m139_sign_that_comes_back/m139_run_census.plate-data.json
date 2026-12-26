@@ -1,0 +1,33 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M139",
+    "script": "relays/m139_sign_that_comes_back/m139_sign_that_comes_back.py"
+  },
+  "x": {
+    "label": "Mod-2 sign orbit class (1: odd tr orbit (3) [k=3, n=3], 2: even tr M!=I orbits (1,2), 3: even tr M=I orbits (1,1,1))"
+  },
+  "y": {
+    "label": "Canonical closed odd runs up to length 14"
+  },
+  "series": [
+    {
+      "name": "Closed odd runs (length <= 14)",
+      "points": [
+        [
+          1,
+          40
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          3,
+          19
+        ]
+      ]
+    }
+  ]
+}
