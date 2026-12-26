@@ -89,8 +89,9 @@ and the five close together; and there three versions have a hand. Room for thre
    space that nobody picked; until then it is the magnetic equation at second order around one charged stationary state of the joined case. It makes flatness (S01) an output or refutes it.
 4. **The older coupling line, on hold while 2 is checked** (P-863, P-866; B2029 to B2034). Level 5 leaves two family matrices. What separates leptons from down quarks is open again: the weight -3/2 needs the
    operator to act on one matter field and not the other (B2034). The powers of the masses and angles are the generations' charges under tau + 1 (B2033).
+*[2026-12-26: before 5 and 6 comes the pause. The author's order of 2026-12-25 is structure and count first, then a pause in which everyone sits with it, and only then, perhaps, sizes (`docs/THE_ARGUMENT.md`).]*
 5. **The sizes:** find what fixes the height of the modulus, or a number that needs none (item 2), or prove that nothing in the stated class does.
-6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison, of B1949's lepton-down relations, had
+6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison *of this line* [2026-12-26: frame C was laid beside data before it, on 2026-11-15, and failed: B1944], of B1949's lepton-down relations, had
    its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
    their own.]
 
@@ -178,6 +179,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311e THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)”
 - “S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)”
 - “S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
 - “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
@@ -185,7 +187,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)”
 - “S311b THE ARGUMENT, SHORTER, AND READ BY A SECOND STRANGER (B2098, B2099; P-931, P-940, P-941) (2026-12-26)”
 - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
-- “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
 
 ## The latest campaign line
 

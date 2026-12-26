@@ -55,6 +55,9 @@ Status values: **EARNED** (map exhibited *and* acts) · **REFUTED** (tested, fai
 
 ## Standing counts
 
+*[2026-12-26] **Today the table holds 37 rows: EARNED 8, REFUTED 8, UNEARNED 21.** The lines below are the counts of their days, from 2026-08-31 on. The price is
+printed as 13; whether it is 13 or 14 is open (P-915).*
+
 - **EARNED: 3** — and these three are the chain's real spine.
 - **REFUTED: 2** — both caught by this discriminator, one of them (I-5) is its template.
 - **UNEARNED: 2** — both from 2026-08-31, both this bench's, one cell apart. The ratchet baseline.
@@ -72,6 +75,8 @@ defect in any one arc: it is the standing price of every physics reading the cor
 does. Every other UNEARNED row is a local debt. This one is the programme's.
 
 ## The two live debts, and what they cost
+
+*[2026-12-26: the two of 2026-08-31. Twenty-one rows are unearned today; see the table.]*
 
 **I-6 and I-7 are the same species**, committed in the same session. I-7 is the sharper lesson: it
 was presented as the *restriction-free recovery* from I-6's family of error, and it replaced a

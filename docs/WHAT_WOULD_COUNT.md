@@ -85,7 +85,7 @@ Ordered so that each tier is a **genuine prerequisite** for the next.
 
 ### Tier 0 — the object is forced
 **Would count:** a chain from stated axioms to a unique object, with the inserted structure counted.
-**STATUS: DONE, and its price is exact.** A1–A6 force the object **up to one bit**; A7 is that bit,
+**STATUS: DONE, and its price is exact.** *[2026-12-26, scoped: this tier speaks of one object, m004, which SE1 (POSTULATED) and SE2 (CHOSEN) of `GENESIS.md` select. The work since 2026-12-24 picks no object (P-893), and what it puts in is counted on `docs/TOTAL_INPUTS_SCOREBOARD.md`.]* A1–A6 force the object **up to one bit**; A7 is that bit,
 and B979 showed it is **where φ enters**. *Honest limit: A1–A6 are "motivated but not laws of
 nature" by the theorem's own words, and deriving the substrate from nothing is **mapped dead**.*
 
@@ -164,8 +164,11 @@ Review-42 reading named without yet closing (`docs/PRICED_DOORS.md`). [CORRECTED
 **This is the tier that decides whether the programme is physics at all — and every currently
 licensed value-shaped attempt has now been made and has failed.** A NEW Tier-2 attempt needs a
 candidate outside B687's atlas, outside B743's tower, **and** outside the now-exhausted coupling
-channel — a higher bar than the one B1005 originally set. **Do not open an eighth crossing without a
-candidate that clears it** — it would spend look-elsewhere budget on ground already searched.
+channel — a higher bar than the one B1005 originally set. ~~**Do not open an eighth crossing without a
+candidate that clears it** — it would spend look-elsewhere budget on ground already searched.~~
+*[2026-12-26, struck: the author lifted this on 2026-10-08 (`docs/KIND_TABLE.md`, "The reopening"). What holds since is that
+every look is sealed before any data is read, with an admissible pairing by kind, and that a last comparison needs his word.
+Sealed looks have been made since, B1944's and B2049's among them, and both failed; the tier is not reached.]*
 
 ---
 
@@ -558,6 +561,9 @@ to have been asking an unpassable question.**
 3. **A falsifier firing is a result and is banked as one.** If B687's 23rd invariant falls, that is
    a *finding*, not a bad day. **The same holds for a PASS-side vacuity firing** (§4A.0): Tier 2's
    retirement is banked as a finding too, not filed quietly.
+3a. **[2026-12-26] What is put in has to fall** (register row P-915; the framing ledger's trigger of 2026-11-03). If the count of the
+   inputs does not fall over a review cycle, the programme is a reformulation and not a derivation, and it says so. At each
+   review main says whether an item has come off without another coming in. It fell once, by one, on 2026-11-06.
 4. **This file is a living document** under `doc-currency`, and the **decadal review reads it**
    against the tiers (`BANKING_PROTOCOL` Part III, room *claims*) — §4A's tiers included, from the
    next review onward.

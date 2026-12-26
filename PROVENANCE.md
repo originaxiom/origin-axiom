@@ -34,8 +34,8 @@ read against this definition.
 **Purpose:** Map every surviving artifact of the Origin Axiom project to its date, origin,
 and contents, so that prior history is preserved and traceable from the new canonical repo.
 
-This file is a *map*, not a verdict. For the reconciled status of the work (what is proven,
-conditional, dead, open), see `docs/archive/AUDIT_REPORT.md`.
+This file is a *map*, not a verdict. *[2026-12-26] For the status of the work today see `docs/THE_PATH.md` and `docs/CAMPAIGN_STATUS.md`. For its reconciled status
+in May 2026, when sections 1 to 6 were written,* see `docs/archive/AUDIT_REPORT.md`.
 
 ---
 

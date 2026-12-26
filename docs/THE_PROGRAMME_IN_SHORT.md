@@ -36,6 +36,39 @@ differ, `GENESIS.md` holds.*
   of flavour is derived, and the three of gauge is a selection (§ 5.1; `GENESIS.md`, FK14).
 - Negative results, each holding only within its stated scope: where the structure does not go (§ 6).
 
+## The line of December 2026
+
+*What is being worked on now. It is an argument and not a result; one page holds it whole, `docs/THE_ARGUMENT.md`.*
+
+- No knot and no space is picked. The work starts from two records and the moves on them, and asks what they leave
+  standing (register row P-893, `docs/POINT_REGISTER.md`).
+- A closed run of the moves is read as a space with three directions. If the two records are exchanged an odd number
+  of times, it closes along a turn that takes the space over and leaves two points where they are (B2064;
+  `docs/THE_ARGUMENT.md`).
+- At the one state that no move disturbs, such a run carries a wave of one hand, or none (B2053); all of them together
+  have a hand whose size is an area (B2055; `docs/THE_PATH.md`).
+- One force turns some letters into one another, and one field of matter is written in products of them. The field has
+  a spin, the history's own spin beside, and a direction of the history, and it is its own opposite. All four are put
+  in (`docs/THE_ARGUMENT.md`).
+- Ask for exactly one number of further dimensions in which matter has a hand, and there is one answer: five letters
+  and four dimensions, with SU(5) for the force and three whole families of one hand, net. Why exactly one number,
+  nobody can say (B2082, B2098; `docs/THE_ARGUMENT.md`).
+- **The three is put in, and not explained.** It comes with the word *direction:* a direction of a space that has
+  three is a label with three values (`docs/THE_ARGUMENT.md`).
+- What parts the force into the three known ones is put in too: a sign on the two records that two of the letters
+  carry. Neither of the two points hears it, so that the families stay whole (B2087; `docs/THE_ARGUMENT.md`).
+- There is no scalar on the list, so that nothing light that has a charge has a mass. As books write a theory four
+  numbers stay free, beside the lengths of the history (B2089; `docs/THE_ARGUMENT.md`).
+- As far as anybody can see none of this is a history's own; what a history does is to have all of it at once
+  (`docs/THE_ARGUMENT.md`).
+- The page was broken once, by a reader who had seen nothing of it: a way that it took for some hours had no field
+  behind it (B2098; `docs/THE_ARGUMENT.md`).
+- It puts in several lines more than plain SU(5) does, and saves no number; the count is on its page
+  (`docs/THE_ARGUMENT.md`).
+- That it fits the known world says little for it: aimed at worlds that are not ours, the same way of arguing reaches
+  most of them with as few lines (tried once, not checked; P-943, `docs/THE_ARGUMENT.md`).
+- It leaves every size open, and 0 of 19 stays as it is (`docs/THE_ARGUMENT.md`).
+
 ## What it has not obtained
 
 - To compare geometry with physics, the programme uses frames: rules that turn a geometric object, with stated extra

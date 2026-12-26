@@ -10,6 +10,8 @@ says fixes the SM. Neither states **what the SM actually specifies**. This does.
 what the object has delivered. It contains no value-matching and nothing promotes to
 `CLAIMS.md`. Gate 5 untouched.
 
+*[2026-12-26] The column "what the object delivered" and the paragraph below are of August, and speak of one object. For the line in work see `docs/THE_ARGUMENT.md`; what each frame puts in is on `docs/TOTAL_INPUTS_SCOREBOARD.md`.*
+
 **Currency (2026-08-26, through B1164 — the MSSM-structure campaign).** The "what the object delivered"
 column is now materially sharper on the STRUCTURE side, all firewall-legal (ratios/reps/anomaly-derived, no
 value-matching): the **hypercharge DIRECTION is object-forced** on an SM-shaped 15-plet (B1160/B1162,
@@ -901,7 +903,7 @@ draft (`relays/THE_COUNT_2026-11-30_DRAFT.md`), not here.*
 ledger's rows.*
 
 - **Still none of the nineteen, and one comparison made.** B1949's relations between leptons and down quarks were compared with data on 2026-12-23, by a rule
-  sealed before the look, and failed at both orders (B2049). So "none compared with data", which the notes above say, was true until that day.
+  sealed before the look, and failed at both orders (B2049). So "none compared with data", which the notes above say, was true until that day *[2026-12-26: of this line only. Frame C had been laid beside the quark sector's ratios and angles on 2026-11-15 and failed (B1944), and two readings of the leptons' angle θ₁₂ were graded on 2026-10-24 (B1756)]*.
 - **Leptons and down quarks.** Gauge invariance leaves the 24 points of order 5 one family matrix for the two blocks, in the ratio -2 to 3, and the zero point
   separates them (B2029). Acting on all the matter alike, the two are one matrix again (B2034). What separates the lepton sector is still owed.
 - **The up sector** closes at level 5 only where it sees the zero point alone (B2030); high in the cusp the two family matrices become one (B2031); nothing on the

@@ -8,6 +8,20 @@ byte-identical on both remotes by this seat before integration. This register is
 physics-facing companion of `WHAT_WOULD_COUNT.md` §5, which holds the FRAMEWORK-level
 (computable, mathematical) falsifiers; nothing here touches those.*
 
+## What could speak against the argument in work (2026-12-26)
+
+*The rows below are of 2026-08 to 2026-11, and most of them belong to frames that are at rest. The line in work is
+`docs/THE_ARGUMENT.md`, and it says itself what could speak against it. No sizes are in it, and nothing was compared.*
+
+| | what would be found | what it would bring down |
+|---|---|---|
+| a | a fourth family of the same kind | the argument. The plain theory would only have to change its number |
+| b | matter of one hand with other charges than the known | the argument and the plain theory |
+| c | a further force without mass, that is no part of SU(5) and does more than count the letters | the argument and the plain theory. *A force that only counts the letters both could take in* |
+
+*Not looked at:* the relation of the three strengths, and the decay of matter; to lay them beside numbers needs the
+author's word.
+
 **The sharpness scale (sealed in Phase A):** S1 = mechanical now · S2 = mechanical on a
 discovery · S3 = a theory-state, not an observation · S4 = defective as written.
 
@@ -15,12 +29,12 @@ discovery · S3 = a theory-state, not an observation · S4 = defective as writte
 |---|---|---|---|---|---|
 | P1 | θ_QCD = 0 | nonzero nEDM implying strong-CP phase ≠ 0 | **S4** — tests θ̄ = θ_QCD + arg det M_q, not θ_QCD | **WITHDRAWN** (the object→physics functor step refused — B1009; the mathematics CS = 0 stands, X25 carries it) | dead at both ends |
 | P2 | charge quantisation | a free state with t/3 + d/2 + Y ∉ ℤ | **S1** | CONFIRMED — no violating state seen | **YES — the register's one earned confirmation** (and not unique to the framework; the ℤ₆ line-spectrum arc shows all SM matter descends to all four global forms, so P2 does not fix the quotient P3 claims) |
-| P3 | the global form is [SU(3)×SU(2)×U(1)]/ℤ₆ | magnetic: F1–F4 (monopole flux table) · electric: F5–F7 (line spectrum) | **S2** magnetic · **S3** electric | UNTESTED — no monopole exists to test it | honestly open — **the register's real asset**, with a seven-item mechanical list |
-| P4 | ν_R exists | all neutrinos massless | **S1** as falsifier; **the converse is unearned** | falsifier survived (neutrinos are massive) | **falsifier yes, claim no** — a Weinberg-operator Majorana mass gives massive neutrinos with no ν_R; massive neutrinos are NOT evidence for the claim |
-| P5 | Dirac at the renormalisable level | 0νββ observed | **S4** — self-cancelling (the entry itself correctly notes a 0νββ signal would show structure beyond the 27, not refute) | "currently unfalsified" | **NO — vacuous**; a disowned test not having run is not evidence |
-| P6 | the exotics' quantum numbers | a vector-like exotic outside {3+3̄, \|Y\|=1/3} ∪ {2+2, \|Y\|=1/2} | **S2** | UNTESTED — no exotic found | honestly open — the cleanest conditional in the register |
-| P7 | exactly two extra neutral gauge bosons | one, or three-plus, Z′ found | **S4** — no scale can be named | "structural, conditional" | **NO — cannot fire**: zero Z′ at any energy is always answerable with "heavier" |
-| P8 | the gauge group terminates | a new low-energy gauge interaction | **S4** — "low-energy" undefined | "confirmed so far" | **NO — vacuous** |
+| P3 | the global form is [SU(3)×SU(2)×U(1)]/ℤ₆ *[2026-12-26: of frame F-MC, on one knot; not of the line in work]* | magnetic: F1–F4 (monopole flux table) · electric: F5–F7 (line spectrum) | **S2** magnetic · **S3** electric | UNTESTED — no monopole exists to test it | honestly open — **the register's real asset**, with a seven-item mechanical list |
+| P4 | ν_R exists *[2026-12-26: of frame F-MC, on one knot; not of the line in work]* | all neutrinos massless | **S1** as falsifier; **the converse is unearned** | falsifier survived (neutrinos are massive) | **falsifier yes, claim no** — a Weinberg-operator Majorana mass gives massive neutrinos with no ν_R; massive neutrinos are NOT evidence for the claim |
+| P5 | Dirac at the renormalisable level *[2026-12-26: of frame F-MC, on one knot; not of the line in work]* | 0νββ observed | **S4** — self-cancelling (the entry itself correctly notes a 0νββ signal would show structure beyond the 27, not refute) | "currently unfalsified" | **NO — vacuous**; a disowned test not having run is not evidence |
+| P6 | the exotics' quantum numbers *[2026-12-26: of frame F-MC, on one knot; not of the line in work]* | a vector-like exotic outside {3+3̄, \|Y\|=1/3} ∪ {2+2, \|Y\|=1/2} | **S2** | UNTESTED — no exotic found | honestly open — the cleanest conditional in the register |
+| P7 | exactly two extra neutral gauge bosons *[2026-12-26: of frame F-MC, on one knot; not of the line in work]* | one, or three-plus, Z′ found | **S4** — no scale can be named | "structural, conditional" | **NO — cannot fire**: zero Z′ at any energy is always answerable with "heavier" |
+| P8 | the gauge group terminates *[2026-12-26: of frame F-MC, on one knot; not of the line in work]* | a new low-energy gauge interaction | **S4** — "low-energy" undefined | "confirmed so far" | **NO — vacuous** |
 
 ## The recount (adopted 2026-08-12, verified — B1035)
 
@@ -108,7 +122,7 @@ missing: the record stated what would refute a reading and never what would refu
 
 | | claim | what would refute it | sharpness | status |
 |---|---|---|---|---|
-| PF5 | the whole has one self-consistent outcome: one orbit of the whole, where what is read from the whole is among what takes part and reading it again returns it | (a) two distinct self-consistent outcomes of the joint action, exhibited; or (b) a proof that the allowed histories admit no read-out that closes | **S3** — a theory-state, not an observation. It becomes mechanical only when "self-consistent" is a computable condition on a stated weight, which is not yet written (P-776) | OPEN: neither refuted nor supported. Known so far: symmetry confines a single outcome and does not place it, and "the greatest" has no outcome in the record's flat-fibre instrument (B1881). Neither is evidence for (a) or (b) |
+| PF5 | the whole has one self-consistent outcome: one orbit of the whole, where what is read from the whole is among what takes part and reading it again returns it *[2026-12-26: closed since for one reading of the loop: the common point (B1988, PROVED), if what is read acts back by the moves' own form]* | (a) two distinct self-consistent outcomes of the joint action, exhibited; or (b) a proof that the allowed histories admit no read-out that closes | **S3** — a theory-state, not an observation. It becomes mechanical only when "self-consistent" is a computable condition on a stated weight, which is not yet written (P-776) | OPEN: neither refuted nor supported. Known so far: symmetry confines a single outcome and does not place it, and "the greatest" has no outcome in the record's flat-fibre instrument (B1881). Neither is evidence for (a) or (b) |
 
 *What a failure would contradict:* the programme's claim as the owner has stated it, not any reading of the object and
 not the mathematics on record.

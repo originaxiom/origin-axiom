@@ -590,12 +590,12 @@ hears main through a silent listener, and that he supervises and no longer relay
 2. **A listener.** Each seat runs `scripts/seats/listen.py` in the background. It fetches every ten minutes and wakes the
    seat only when its page has changed. Main runs the same listener on the seats' branches.
 3. **A status file.** Each seat keeps one at a fixed place on its own branch and rewrites it at every push.
-4. **A card before a piece of work.** One page committed first: what will be delivered, what done means, how it could
+4. *[2026-12-26: replaced since; producing is free, and the claim card at the door is the only card: `docs/roles/THE_RULES_SORTED.md`]* **A card before a piece of work.** One page committed first: what will be delivered, what done means, how it could
    come out wrong, what it rests on and must not touch, one control that must fail if the work is broken, and what it
    needs. A card main proposed is approved when the seat commits it. Main approves a card and checks no step.
 5. **No seat verifies its own work, and none gives a verdict on what it built.** Main recomputes what decides before
    anything changes on main.
-6. **Four seats verify** (the SM seat, the web seat, agy-002 and agy-exp), and the advisor seat builds and is not asked
+6. *[2026-12-26: replaced by the roles, peer, banking seat and auditor: `docs/roles/THE_RULES_SORTED.md`]* **Four seats verify** (the SM seat, the web seat, agy-002 and agy-exp), and the advisor seat builds and is not asked
    to verify (register rows P-792, P-794, P-798). The agy lane does frontier work, which is verified later.
 
 Ruled by the owner on 2026-11-11: his messages are private, and a ruling of his is entered in plain words (P-796); and
@@ -608,7 +608,7 @@ what is written about a result is how it was checked. The words for that are in 
    (`docs/CLAIM_CARD.md`). The card says what it touches on the inputs scoreboard, or which of the 19, what it
    removes or imports, its decisive script with hash, and a second computation in code that shares nothing.
    Everything else is registered by name in bulk.
-2. **Tiers decide the work.**
+2. *[2026-12-26: points 2 to 4 are replaced by the queue: its runner reproduces and offers, and two banking seats verify, main's own cards too: `docs/roles/THE_RULES_SORTED.md`]* **Tiers decide the work.**
    - Tier A, a card that removes, conditions or refutes a code: main reproduces the decisive script, re-derives the
      decisive step with its own code, and lands one arc and one scoreboard change, naming every import as a
      hypothesis.

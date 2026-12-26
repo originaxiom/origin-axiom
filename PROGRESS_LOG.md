@@ -23185,3 +23185,9 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 **What happened.** No page of ours may say that we have derived the Standard Model, since we have not. A check looks for that sentence. In November two readers wrote it in nine ways, and all nine got past: a line break in the middle was enough, or "Without question," in front.
 
 **What changed.** The check reads the sentence now as a person would. All nine are stopped. We had built this in November and put it on the shelf. It is off the shelf.
+
+## 2026-12-26 — The old signs come down (S311e)
+
+**What happened.** When we read all our pages, thirteen of them said things that had been true in August or October: a ban that was lifted, a count that had changed, a word with two opposite meanings.
+
+**What changed.** Beside each of these sentences stands now what is so today, with the date. The old sentence stays, so that one can see what we thought then.

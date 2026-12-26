@@ -71,6 +71,9 @@ The generative twin of the anti-overclaim glossary (`GOVERNANCE §8`):
 
 ## The two cadences (standing rules in `ROADMAP.md`)
 
+*[2026-12-26] Neither has been kept since September. What they were for is done by the decadal review, with its readers from outside, its plants and, at every
+tenth review, its reading of all documents (`docs/progress/REVIEW_TEMPLATE.md`). They are kept here as they were written.*
+
 Fire **per ~10 banked results**, piggybacked on the gate-completion / `PROGRESS_LOG.md` action so they cannot lapse:
 
 - **WIDEN** — the L37 "agreed-then-dropped" audit made standing + cross-finding synthesis: every banked result

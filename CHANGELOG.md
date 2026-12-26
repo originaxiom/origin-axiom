@@ -1,5 +1,12 @@
 # Changelog
 
+## S311e THIRTEEN PAGES OF MAIN'S SAY WHAT IS SO TODAY (the reading for Review 100; main's M178 and M180; P-885) (2026-12-26)
+
+- **The reading of all documents had thirteen pages of main's as owed. Each has a dated note beside its sentence:** the falsifier register, the scoreboard, WHAT_WOULD_COUNT, TERMINOLOGY, the status board, THE_PATH, the programme in short,
+  the identification and specification ledgers, WORKING_RULES, METHOD, the banking protocol and PROVENANCE. No older sentence is taken out; three are struck where they stand.
+- *What could speak against the argument in work* has a section at the head of `docs/FALSIFIER_REGISTER.md`; the ban on an eighth comparison, lifted on 2026-10-08, is struck; that what is put in has to fall (P-915) is on the page of what would
+  count; the two lists of the closed histories, on one of which the three is put in as a number and on the other by a word, are told apart; seven words have their gloss. GENESIS, GOVERNANCE, MAIN_GOAL and the roadmap are not touched.
+
 ## S311e A SENTENCE OF ARRIVAL IS READ AS A READER READS IT, AND A GATE THAT READ NO SEAT SAYS SO (P-812, the larger half; main's M179) (2026-12-26)
 
 - **Nine sentences that say the Standard Model is derived, planted by Review 79's readers, passed the gate that forbids them;** each is refused now. A phrase is found over a line break, through marks of emphasis and with up

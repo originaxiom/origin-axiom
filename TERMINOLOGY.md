@@ -190,6 +190,7 @@ No invariant may be transferred between these without an explicit map.
   scale, no value); the observer supplies a CLOSING (a choice that resolves
   it). Reality = the observer's closings of the object's incompletenesses
   (B713–B719). The object supplies boundaries; the observer supplies specifics.
+  *[2026-12-26: as of its day. That the observer closes what the object leaves open is retired as an explanation since 2026-10-24 (B1750, PROVED; `GENESIS.md` § 6).]*
 - **c-as-swap**: the observer's conjugation c (complex conjugation / orientation
   / time reversal) acts as a SWAP that exchanges the object's two chiral copies
   everywhere (two saddles σ₁↔σ₂, ρ_geom↔ρ̄_geom, τ↔τ̄). The object is
@@ -998,8 +999,8 @@ referee's session; the rest are classical and cited. Use the classical name besi
   - **Equal weight per word** (B1813, P-413: every word of a given length counted once).
   - Ordered by moves, the per-word sum is not flat in length. The two senses are B1813's two clocks.
 - **thread** is closed by definition (THE_WEAVE): a primitive cyclic word, a closed geodesic, a once-punctured-torus bundle.
-  - A sequence of letters read in order (B1813's counted or followed paths; B1815's walk) is a **history**, not a thread.
-  - A history has an endpoint law; a thread has a trace.
+  - ~~A sequence of letters read in order (B1813's counted or followed paths; B1815's walk) is a **history**, not a thread.~~ *[2026-12-26: struck. A history is a closed run of the moves, as said at Review 78 below. What B1813 and B1815 follow is an open run of letters.]*
+  - ~~A history has an endpoint law; a thread has a trace.~~ *[2026-12-26: an open run has an endpoint law, a closed one a trace.]*
 - **the clocks** (B1813, B1815, B1816): the measure on τ that makes 'typical' meaningful.
   - **the move clock** (Minkowski's measure; word length);
   - **area** (hyperbolic area, the Teichmüller metric's volume);
@@ -1054,7 +1055,8 @@ arcs for words that carry weight and have no gloss here. Each gloss points at it
 
 - **history** (the owner's word, in use since S306n; B1813, B1867, B1871): a closed sequence of the grammar's moves,
   read as a cyclic word. In the two-act grammar its letters are L and R. Its **runs** are the lengths of its blocks of
-  one letter. A history is a thread; the weave is the joint action of all allowed histories.
+  one letter. A history is a thread; the weave is the joint action of all allowed histories. *[2026-12-26: since 2026-12-24 the exchange of the two records is a letter
+  too, so that a history can be odd (P-893); and none is picked.]*
 - **ground, golden ground** (B1853, B1869): the periodic history against which a departure is read; the golden ground
   is LR repeated. "A ground" in the advisor seat's draft of the principle is wider (any history taken as the reference),
   and that draft does not say which is meant (P-774).
@@ -1135,3 +1137,20 @@ points at its source; none adds content.*
   p_neutral(2x) = 2^d (x² − 9) x S(x), where S is the polynomial of one charged sector: the charged pair is a half-scale
   copy of the neutral sector, with only the constant, the alternation and one null mode left out. Its mechanism: the
   unfolding acts as 6σ on the neutral sector and −3σ on each charged one (B2004).
+
+## Added 2026-12-26 (main's M180 and M183) — the words of the closed histories and of the argument
+
+*Each gloss points at its source; none adds content.*
+
+- **closed history** (B2064, B2080; `docs/THE_ARGUMENT.md`): a closed run of the moves, read as a space: two records and the way round. It
+  has three directions. It is **odd** if the exchange of the two records stands in it an odd number of times.
+- **the turn** (B2064, B2083, B2091, B2098): the motion along which an odd history is closed. It takes the history's space over, and done twice it is nothing.
+  On the letters: if a field of matter is its own opposite, it takes every letter over in four further dimensions. *Not* the turn of the cube that a run gives (B2053).
+- **the sign on the records** (B2087): a sign that some of the letters carry round one of the two records. It parts the force, and no special point feels it.
+- **special point** (B2064): one of the two places of a closed odd history that the turn leaves where they are. The net hand is counted there.
+- **letter,** in two senses; say which. *Of a word:* a move, L, R or the exchange. *Of the charges* (B2085, B2095): one of N things that
+  anticommute, in which the charges are written; the argument has five.
+- **direction,** of matter (B2064; `docs/THE_ARGUMENT.md`, where it is weak, 1): the field of matter carries one of the three directions of the history, as a label with three values. The three
+  families come with it, and so are put in.
+- **way** (B2091, B2098): what the turn does to the letters, all over, nothing, or two over. The page takes the first since 2026-12-26; the last has no
+  field behind it (B2098). *A way* in P-937 is another thing: a step from the history's own language to that of books.

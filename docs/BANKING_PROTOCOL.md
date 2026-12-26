@@ -54,7 +54,7 @@ judgement rows are enforced by the independent verification in Part II.
 ### D. Regenerate and verify
 16. `python3 scripts/atlas/atlas.py` · `python3 scripts/views/generate.py`
 17. `python3 scripts/gates/gates.py` — **all green**, including `doc-currency`.
-18. **Full `pytest`** — green *before* commit, and **do not touch the tree while it runs** (a
+18. *[2026-12-26: at a landing the landing suite runs, `python3 scripts/landing_tests.py`: the gates and every test that reads what was changed. The full suite runs at reviews, before outside sends and on changes of the environment (the author's ruling of 2026-10-15, P-143).]* **Full `pytest`** — green *before* commit, and **do not touch the tree while it runs** (a
     mid-run regeneration invalidated a 58-minute run on 2026-08-08).
 19. Feature branch → PR → squash-merge → push **origin**, and the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge).
 
