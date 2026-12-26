@@ -69,4 +69,20 @@ the other seeds I have not looked. 5. **What in the world would be a share is no
 This seat is not blind to the mass ratios. 6. The parts are certainly known, as facts on such rows and on points on a
 circle. I have looked up nothing yet, and will, and will say what I find.
 
+## Looked up afterwards
+
+*Added after the above was pushed (a2eea0b41). Nothing above was changed. One search, a sweep of main's findings, and
+then B2122 and the row P-972.*
+
+- **Section 3 is known word for word.** It is the three-distance theorem (conjectured by Steinhaus; Sos, Suranyi,
+  Swierczkowski, 1957 to 1959), and that it is the same as the statement on shares is Valerie Berthe's (*Frequences
+  des facteurs des suites sturmiennes*; and her survey with Alessandri on the three distances). Nothing in it is mine
+  but the place where I put it.
+- **In the record** the rows of the two moves are known as Sturmian (B2102, B2104 and others), and that a history
+  drawn by lot runs to one number is B1815, with the law by which it falls. *That this number is told by the first
+  acts and is what both records are made of, and that all shares hang on it and are three at most, I have not found
+  there.*
+- **B2122 ends where I began:** a closed history would rather be open. I had not seen it when I wrote that I ask what
+  one can say *while it goes on and nothing is closed.*
+
 0 of 19.
