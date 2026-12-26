@@ -91,4 +91,23 @@ the meetings count for nothing there (Symanzik's picture; Aizenman; Froehlich); 
 more than four (Brandenberger and Vafa); the number of sheets by their handles; families as crossings of three-fold
 things in six directions.
 
+## Looked up afterwards
+
+*Added after the above was pushed (e1a90afab), and nothing above was changed. Four searches, extracts only.*
+
+- **The sheets in four are known,** as I thought: Brandenberger and Vafa's argument that wound strings find each other
+  in at most four directions of space and time. A later paper that let such a world run found that three large
+  directions of space can come out so, *but are not what one should expect* (Easther, Greene, Jackson, Kabat,
+  arXiv:hep-th/0409121). So the count of directions is right, and the story built on it is weak.
+- **The lines in four are a theorem since 2021** (Aizenman and Duminil-Copin, Annals of Mathematics 194): with four
+  directions, as the steps get finer, nothing is left of the meetings, and it is a logarithm that decides it, as with
+  wandering lines. It is proved for the simplest such fields, and not for forces that act on themselves.
+- **The number of closed sheets** by their handles g goes like g to the power 2g (Kahn and Markovic, 2012). *That is
+  shown inside curved spaces of three directions.* I had said it of sheets in four, and for four I have no source.
+- **Families as crossings of three-fold things in six directions** are a known way of building models, with the sign
+  as I said; much has been written on it, with three put in by the choice of the things.
+
+*So none of the parts is mine.* What I have not seen said is the sentence they make together with B2111: that to meet
+and to have free numbers go together in four directions and in no others. I have not searched for it.
+
 0 of 19.
