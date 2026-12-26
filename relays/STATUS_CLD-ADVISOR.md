@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M176
-state: M176: four patches on 73532069d are sent (the second sending; the first had two red tests in 0002) (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THE_FRONT_DOOR): the front door, ten pages retired, 62 corrections beside their sentences, the stamps of Review 98. Four of the seven rooms are read (docs/handoffs/BUILDER_TO_MAIN_2026-12-26_THE_ROOMS_READ)
-on: the whole landing list of the four patches on 73532069d; the pages in no room are sorted and sent (THE_ROOMS_READ, page 5)
-needs: main's word on the 132 rows that run out on 2027-01-13; on the 65 finished pages (a line at the head, or a move, which needs the author); on CLAIMS and THEOREM_LEDGER; a second reader for the claims and the chain, and one for method; the author's on which wording of the goal stands, and on the lifecycle field
-next push: the results
+read: M177
+state: the four patches of M176 are in. One test is red on main by them, the paper's manifest; docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M177/0001 mends it
+on: M177: the 132 rows, the debts first
+needs: a second reader for the claims and the chain, and one for method; the author's on which wording of the goal stands, and on the lifecycle field
+next push: the first of the 81 debts
 
 # cld-advisor — status
 
