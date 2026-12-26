@@ -16,7 +16,7 @@ Two of us even reached for the same picture, Kepler and his planets. *What is th
 
 sm2 asks: *what is it about the doublet that did not cancel?* sm3 says: why there are three, and why they differ, is one question, and only what gives mass can answer it. The closed line says that what is left of us is small, and that the first of it is *two things that do not commute.* My page says that the last attempt to cancel the world which can fail does so only with masses, and with three families. Together:
 
-> **Nature has two records as well, and they act on the families.** They are the two tables of masses, one for the kind of u and one for the kind of d. What tells matter from its mirrored opposite is just what is left when these two are undone in turn, A B - B A (Jarlskog, 1985). And that is the form in which GENESIS has its first sentence: the loop round both records, that does not close to nothing (PF1).
+> **Nature has two records as well, and they act on the families.** They are the two tables of masses, one for the kind of u and one for the kind of d. What tells matter from its mirrored opposite is just what is left when these two are undone in turn, A B - B A (Jarlskog, 1985). And that is the form in which GENESIS reads its own first sentence: the loop round both records, that does not close to nothing (PF1; a reading there too, and no derivation).
 
 | copies | what two records leave when they are undone in turn |
 |---|---|
