@@ -1,0 +1,5 @@
+A. a field with all products, its own opposite (an odd number of letters turned at each point); letters, turned at both, first alone, second alone: dimensions that are multiples of four and free, to 14
+   3 {}
+   5 {(5, 0, 0): [4]}
+   7 {(3, 2, 2): [4], (4, 1, 1): [4], (5, 0, 0): [4], (5, 0, 2): [4], (7, 0, 0): [4, 8]}
+B. with all five letters turned, letters' changes that stand: forms of degree 0 with an odd number of letters, of degree 3 with an even number. Traces among them (the parts with a divergence): sizes {('degree 0', 1): 1, ('degree 0', 3): 10, ('degree 0', 5): 5} {('degree 3', 2): 5, ('degree 3', 4): 10} : all of them even, forces or scalars; none is matter

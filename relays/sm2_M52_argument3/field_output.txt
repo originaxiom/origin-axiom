@@ -1,0 +1,17 @@
+1. the mass term needs history x letters symmetric: {'history, reversal 0': 'neither', 'history, reversal 1': 'symmetric', 'letters, reversal 0, sign by number 0': 'symmetric', 'letters, reversal 0, sign by number 1': 'antisymmetric', 'letters, reversal 1, sign by number 0': 'symmetric', 'letters, reversal 1, sign by number 1': 'antisymmetric'}
+2. 0 letters turned: the pairing is let through by the turn: False
+2. 2 letters turned: the pairing is let through by the turn: False
+2. 5 letters turned: the pairing is let through by the turn: True
+3. records' sign 0, hand L, even letters: [((0,), 0), ((1,), 1), ((2,), 2)]
+3. records' sign 0, hand L, odd letters: []
+3. records' sign 0, hand R, even letters: []
+3. records' sign 0, hand R, odd letters: [((0, 1), 2), ((0, 2), 1), ((1, 2), 0)]
+3. records' sign 1, hand L, even letters: [((1,), 2), ((2,), 1), ((0, 1, 2), 0)]
+3. records' sign 1, hand L, odd letters: []
+3. records' sign 1, hand R, even letters: []
+3. records' sign 1, hand R, odd letters: [((), 0), ((0, 1), 1), ((0, 2), 2)]
+4. the doublet on the step along the first axis, families by families:
+ [[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]] 
+   its three sizes: [1.0, 1.0, 1.0]
