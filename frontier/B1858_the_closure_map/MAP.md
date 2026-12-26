@@ -25,7 +25,7 @@ by a quote that the builder checks.*
 | LANE-PROPOSED | a seat's hand proof, count or estimate, unreviewed; not verified on main | 7 |
 | LANE-INPUT | an input the seat's own ledger prices as supplied, unselected or unearned | 7 |
 | DUTY | something the full goal requires and nobody has done | 16 |
-| DEBT | a result the record uses is owed a check or a correction | 51 |
+| DEBT | a result the record uses is owed a check or a correction | 50 |
 | CLOSURE | one missing dependency under several names | 11 |
 
 ## 0. The principle
@@ -346,17 +346,16 @@ by a quote that the builder checks.*
 | 42 | P-811 | added on 2026-11-12 (S306p) | the locks on five of the audit's corrections caught 25 of 43 errors planted against them, and the front door's lookup of one arc showed 218 proved arcs as dead. |
 | 43 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
 | 44 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
-| 45 | P-816 | added on 2026-11-12 (S306p) | a ceiling that falls and then rises back to its value at the rule's anchor rises with no record: each identification that is earned makes room for an unearned one to enter unseen. |
-| 46 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
-| 47 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
-| 48 | P-827 | added on 2026-11-12 with the owner's word of that day (P-825) | the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and never value: each is owed a reading against the closure programme and the bar. |
-| 49 | P-839 | added on 2026-11-13 (S306p) | the foundation's § 6 sentence (v1.55) and its FK12 row disagree on what FK12 keeps; WP-1.9 is governed by the row until the two are reconciled by adoption. |
-| 50 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
-| 51 | P-883 | added on 2026-11-25 (S306p) | the weave label drifted: 35 arcs from B1940 to B1982 labelled 'the weave' while, by THE_WEAVE's own test, most are frame or thread results; B1976 to B1982 relabelled, 26 earlier arcs owed a relabel with their reasons (WP-0.11). |
+| 45 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
+| 46 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
+| 47 | P-827 | added on 2026-11-12 with the owner's word of that day (P-825) | the working rules name the ladder's campaign of August as the binding order of work, and the terminology page names a gate that compares structure and never value: each is owed a reading against the closure programme and the bar. |
+| 48 | P-839 | added on 2026-11-13 (S306p) | the foundation's § 6 sentence (v1.55) and its FK12 row disagree on what FK12 keeps; WP-1.9 is governed by the row until the two are reconciled by adoption. |
+| 49 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
+| 50 | P-883 | added on 2026-11-25 (S306p) | the weave label drifted: 35 arcs from B1940 to B1982 labelled 'the weave' while, by THE_WEAVE's own test, most are frame or thread results; B1976 to B1982 relabelled, 26 earlier arcs owed a relabel with their reasons (WP-0.11). |
 
 ## The nodes that no edge joins
 
-25 of the 195 nodes that are not debts, and 44 of the 51 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+25 of the 195 nodes that are not debts, and 43 of the 50 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
 
 | id | layer | kind | grade |
 |---|---|---|---|

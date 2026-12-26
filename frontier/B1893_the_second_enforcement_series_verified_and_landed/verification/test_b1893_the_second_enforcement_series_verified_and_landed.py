@@ -81,7 +81,9 @@ def test_a_ceiling_that_falls_and_rises_back_is_still_not_seen():
         lock._commit(repo, "earned, and the baseline lowered", {"docs/IDENTIFICATION_LEDGER.md": earned, "docs/IDENTIFICATION_BASELINE.json": lock._baseline(0)})
         lock._commit(repo, "a new unearned row, the baseline moved back up, no record",
                      {"docs/IDENTIFICATION_LEDGER.md": earned + (lock._UNEARNED % 3), "docs/IDENTIFICATION_BASELINE.json": lock._baseline(1)})
-        assert lock._gate(repo, "identification-register", anchor) == (True, "ok")              # the plant passes: not seen
+        # CHANGED 2026-12-26 (P-816, main's M179): this line read `== (True, "ok")`, the plant passes. The baseline is read along its history now
+        ok, detail = lock._gate(repo, "identification-register", anchor)
+        assert ok is False and "the baseline fell and rose again" in str(detail) and "it stood at 0, stands at 1" in str(detail)
     with tempfile.TemporaryDirectory() as d:
         repo, anchor = lock._scratch(pathlib.Path(d), lock._REGISTER)
         lock._commit(repo, "the same rise with no fall before it",

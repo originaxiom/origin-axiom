@@ -440,3 +440,32 @@ def test_the_attribution_baseline_is_read_as_it_was_at_the_anchor(tmp_path):
         g._load_attr_baseline = real
     problem, note = g.attribution_baseline_rise()      # 2026-11-13: the historical folders moved under docs/archive/ (docs/REORGANIZATIONS.md, its third entry): the four moved ceilings are named, and the note says so
     assert problem is None and "4 ceiling(s) raised by name" in note, "on main the baseline stands no higher than at the anchor"
+
+
+def test_a_ceiling_that_fell_and_rose_again_has_risen(tmp_path, monkeypatch):
+    """P-816 (2026-12-26): the attribution table, 2 -> 0 -> 2 with no record. At its two ends it is the same table"""
+    g = _gates()
+    path = "docs/ATTRIBUTION_BASELINE.json"
+    frozen = lambda table: json.dumps({"frozen": table})
+    repo, _ = _scratch(tmp_path, {path: frozen({"a.md": 2, "b.md": 1})})
+    anchor = _commit(repo, "the anchor", {path: frozen({"a.md": 2, "b.md": 1}) + "\n"})
+    monkeypatch.setattr(g, "_load_attr_baseline", lambda: json.loads((repo / path).read_text())["frozen"])
+    _commit(repo, "worked off", {path: frozen({"b.md": 1})})
+    assert g.attribution_baseline_rise(anchor, str(repo), {}) == (None, "")
+    _commit(repo, "back again", {path: frozen({"a.md": 2, "b.md": 1})})
+    problem, _ = g.attribution_baseline_rise(anchor, str(repo), {})
+    assert problem and "a.md 0 -> 2" in problem and "b.md" not in problem
+    problem, note = g.attribution_baseline_rise(anchor, str(repo), {"a.md": "2026-12-26 -- why"})
+    assert problem is None and "a.md" in note
+    _commit(repo, "lowered again", {path: frozen({"b.md": 1})})
+    assert g.attribution_baseline_rise(anchor, str(repo), {}) == (None, "")                 # and that mends it
+
+
+def test_a_recorded_raise_after_a_fall_passes():
+    g = _gates()
+    raise_ = {"date": "2026-12-26", "reason": "a row", "from": 0, "to": 1}
+    now, then = {"unearned": 1, "_baseline_raises": [raise_]}, {"unearned": 1, "_baseline_raises": []}
+    assert g.baseline_rise(now, then, "the anchor", [{"unearned": 0}])[0] is None
+    bare = {**now, "_baseline_raises": []}
+    assert "it stood at 0, stands at 1" in g.baseline_rise(bare, then, "the anchor", [{"unearned": 0}])[0]
+    assert g.baseline_rise({**bare, "unearned": 0}, then, "the anchor", [{"unearned": 0}, {"unearned": 1}])[0] is None      # lowered again

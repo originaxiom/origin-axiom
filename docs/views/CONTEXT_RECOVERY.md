@@ -104,10 +104,10 @@ and the five close together; and there three versions have a hand. Room for thre
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 950 |
-| … “QUEUED” | 301 |
+| … “QUEUED” | 300 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 603 |
+| … “DONE” | 604 |
 | … “DECLINED” | 42 |
 | harvest rows (the last number) | 2363 |
 | the Standard Model's 19 derived | 0 |
@@ -133,7 +133,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 127)
 
 - **P-950** (LEAD, 2026-12-26) — “ALL PATHS TOGETHER, WHERE THE HOLE IS CLOSED AS THIS LINE CLOSES IT (B2103, What stands against it, 5.) With the hole left open the shares cancel over two rounds, and one side of them is one over the…”
 - **P-949** (LEAD, 2026-12-26) — “WHAT DO THE OTHER SEEDS DO? (B2102, section 7.) Every ring of two letters is a seed with a history, and all closed histories that this record has asked grow from the least seed, a single letter, whic…”
@@ -178,6 +178,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)”
 - “S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)”
 - “S311d THE QUESTIONS PUT IN OTHER WORDS (B2102, B2103; B2080, B2091; P-934, P-936, P-942, P-944, P-945, P-947 to P-950) (2026-12-26)”
 - “S311c THE LAST READING, AND THE PAUSE; WHAT MOVES A LETTER, AS A FIELD (B2098, B2101; P-899, P-919, P-931, P-941 to P-947) (2026-12-26)”
@@ -185,7 +186,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311a A TURNED SPACE ASKS NOTHING OF THE WHOLE (P-940; P-931) (2026-12-26)”
 - “S310z REVIEW 101 IS ENTERED (B2099; P-885) (2026-12-26)”
 - “S310y THE ARGUMENT BROKEN, AND WRITTEN AGAIN (B2098, B2097; P-885, P-936, P-939, P-940) (2026-12-26)”
-- “S310x REVIEW 101 IS OPEN (P-885) (2026-12-26)”
 
 ## The latest campaign line
 

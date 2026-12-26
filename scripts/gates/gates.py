@@ -197,6 +197,22 @@ def _since_the_anchor(anchor, repo=None):
     return git, None
 
 
+def versions_since(path, git, anchor, now):
+    """what the JSON file at `path` was at each commit of main's own line that touched it since the anchor, in order, and `now` at the end. A version that
+    cannot be read is left out. A ceiling is held to the lowest it has stood at along these, and not to its two ends alone: one that fell and rose again
+    has risen, and lowering it again mends that (P-816; built 2026-12-26)"""
+    out = []
+    for sha in git("log", "--first-parent", "--reverse", "--format=%H", f"{anchor}..HEAD", "--", path).stdout.split():
+        was = git("show", f"{sha}:{path}")
+        try:
+            v = json.loads(was.stdout) if was.returncode == 0 else None
+        except Exception:
+            v = None
+        if isinstance(v, dict):
+            out.append(v)
+    return out + [now]
+
+
 def held_since(path, keys, anchor=None, repo=None):
     """every key the page at `path` has held since the anchor: those it held at the anchor, and those on any line added to it
     after, on main's own line.  `keys(text)` reads the keys out of a text, line by line.  Returns (set, None), or (None, why
@@ -573,7 +589,14 @@ def attribution_baseline_rise(anchor=None, repo=None, named=None):
         then = json.loads(was.stdout).get("frozen", {}) if was.returncode == 0 else None
     except Exception:
         then = None                                                       # unreadable at the anchor: not re-judged
-    return ceiling_rises("docs/ATTRIBUTION_BASELINE.json", _load_attr_baseline(), then if isinstance(then, dict) else None, anchor[:9], named)
+    if not isinstance(then, dict):
+        return ceiling_rises("docs/ATTRIBUTION_BASELINE.json", _load_attr_baseline(), None, anchor[:9], named)
+    count = lambda v: v if isinstance(v, int) and not isinstance(v, bool) else 0
+    now, line = _load_attr_baseline(), [then]
+    for v in versions_since("docs/ATTRIBUTION_BASELINE.json", git, anchor, {})[:-1]:
+        line.append(v.get("frozen") if isinstance(v.get("frozen"), dict) else {})
+    lowest = {k: min(count(v.get(k)) for v in line) for k in now}                                                   # and not as it was at the anchor alone (P-816)
+    return ceiling_rises("docs/ATTRIBUTION_BASELINE.json", now, lowest, anchor[:9], named)
 
 
 def gate_attribution(_anchor=None):
@@ -2815,11 +2838,12 @@ def _identification_rows(text):
     return re.findall(r"^\|\s*(I-\d+)\s*\|", text, re.M)
 
 
-def baseline_rise(now, then, since="the anchor"):
+def baseline_rise(now, then, since="the anchor", between=()):
     """the ratchet's own file, as it is now and as it was at the anchor (None where it was not there then).  The gate's stated
     rule is that the baseline is raised "DELIBERATELY with a dated reason", and the file keeps those raises in a list.  So:
     no raise recorded at the anchor has left the list or changed; each raise recorded since has a date, a reason and goes up;
-    and the baseline is no higher than the raises recorded since account for.  It may fall freely.  Returns (problem, note)."""
+    and the baseline is no higher than the lowest it has stood at, then or in a version `between` the two (P-816), with the
+    raises recorded after that.  It may fall freely.  Returns (problem, note)."""
     if then is None:
         return None, ""
     b0, b1 = then.get("unearned"), now.get("unearned")
@@ -2834,6 +2858,14 @@ def baseline_rise(now, then, since="the anchor"):
                 and isinstance(e.get("from"), int) and isinstance(e.get("to"), int) and e["to"] > e["from"]):
             return f"a raise of the baseline recorded since {since} has no date, no reason, or does not go up: {str(e)[:120]}", ""
     allowed = b0 + sum(e["to"] - e["from"] for e in new)
+    for v in between:
+        b, r = v.get("unearned"), v.get("_baseline_raises") or []
+        if not isinstance(b, int) or isinstance(b, bool) or not isinstance(r, list) or r1[:len(r)] != r:
+            continue
+        if b + sum(e["to"] - e["from"] for e in r1[len(r):]) < b1 <= allowed:
+            return (f"the baseline fell and rose again since {since}: it stood at {b}, stands at {b1}, and the raises recorded after that account for "
+                    f"{sum(e['to'] - e['from'] for e in r1[len(r):])}. A ceiling that was lowered is the ceiling: lower it again, or add the raise to "
+                    f"_baseline_raises with its date and its reason"), ""
     if b1 > allowed:
         return (f"the baseline rose {b0} -> {b1} since {since}, and the raises recorded since then account for {allowed - b0}. "
                 f"A ceiling does not rise without a recorded act: add the raise to _baseline_raises with its date and its reason"), ""
@@ -2916,7 +2948,8 @@ def gate_identification_register(_anchor=None):
                 then = _json.loads(was.stdout) if was.returncode == 0 else None
             except Exception:
                 then = None                                               # unreadable at the anchor: not re-judged
-            rise, note = baseline_rise(now, then if isinstance(then, dict) else None, anchor[:9])
+            rise, note = baseline_rise(now, then if isinstance(then, dict) else None, anchor[:9],
+                                       versions_since("docs/IDENTIFICATION_BASELINE.json", git, anchor, now)[:-1])
             if rise:
                 problems.append(rise)
             notes += note

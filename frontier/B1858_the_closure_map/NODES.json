@@ -5725,30 +5725,6 @@
   "weave_or_thread": "n/a"
  },
  {
-  "id": "P:816",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "a ceiling that falls and then rises back to its value at the rule's anchor rises with no record: each identification that is earned makes room for an unearned one to enter unseen.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-816 — "
-   ]
-  ],
-  "rows": [
-   "P-816"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 45,
-  "debt_class": "added on 2026-11-12 (S306p)",
-  "rows_live": {
-   "P-816": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
   "id": "P:820",
   "layer": "15 debts",
   "kind": "debt",
@@ -5765,7 +5741,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 46,
+  "rank": 45,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
@@ -5789,7 +5765,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 47,
+  "rank": 46,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-821": "QUEUED"
@@ -5813,7 +5789,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 48,
+  "rank": 47,
   "debt_class": "added on 2026-11-12 with the owner's word of that day (P-825)",
   "rows_live": {
    "P-827": "QUEUED"
@@ -5837,7 +5813,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 49,
+  "rank": 48,
   "debt_class": "added on 2026-11-13 (S306p)",
   "rows_live": {
    "P-839": "QUEUED"
@@ -5957,7 +5933,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 50,
+  "rank": 49,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"
@@ -5981,7 +5957,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 51,
+  "rank": 50,
   "debt_class": "added on 2026-11-25 (S306p)",
   "rows_live": {
    "P-883": "QUEUED"

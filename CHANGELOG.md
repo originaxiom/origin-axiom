@@ -1,5 +1,11 @@
 # Changelog
 
+## S311e A CEILING THAT WAS LOWERED IS THE CEILING (P-816; main's M179) (2026-12-26)
+
+- The identification baseline and the attribution table were compared with their state at the rule's anchor alone, so a ceiling that fell and rose back passed with no record. Each is held now to the lowest it has stood at
+  along main's own line since the anchor (`versions_since` in `scripts/gates/gates.py`), with the raises recorded after that. Lowering it again mends it. In the history so far neither had done so.
+- B1893's lock said that the plant passes; it says now that it is refused. The attribution table has its own plant in `tests/test_nothing_leaves_a_ledger.py`. P-816 is DONE, and P-812 says what is still open in it.
+
 ## S311e A ROUNDING ERROR IS NOT A RESULT: FIVE LOCKS ASK THAT IT IS SMALL (main's M179) (2026-12-26)
 
 - Five locks (B940, B1999, B2004, B2008, B2014) made a run again and compared it with the kept one to the last digit, printed rounding errors included, and were red on any machine but the one where the run was kept.

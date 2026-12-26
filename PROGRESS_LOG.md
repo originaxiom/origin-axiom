@@ -23173,3 +23173,9 @@ The same morning somebody found a wrong sign on our best page. It had stood besi
 **What happened.** Some of our checks compute a thing that should be zero and print how far off the computer was: a number with forty zeros in front. Then they compared that leftover with the one from another computer. It never matched, and the check said failed.
 
 **What changed.** They ask now that the leftover is small. Everything else still has to match word for word. One check had failed for another reason, a program that is not on every computer, and it says that now.
+
+## 2026-12-26 — A line you may only lower (S311e)
+
+**What happened.** We keep a count of some old faults, and the count may only go down. But the check looked only at the first day and today. If the count went from two to nothing and back to two, it saw two and two, and was content.
+
+**What changed.** It looks at every step in between. Once the count is lower, that is the new line.
