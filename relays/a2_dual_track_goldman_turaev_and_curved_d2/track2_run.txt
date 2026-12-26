@@ -1,0 +1,106 @@
+==============================================================================
+TRACK 2 (P-953): CURVED DIFFERENTIALS (D^2 != 0) & QUILLEN SUPERCONNECTIONS
+==============================================================================
+
+--- T2.1: Exact Divergence-Free Exterior Derivation Family S(0|n) (n = 2..6) ---
+   n | dim Lambda | dim S(0|n) |  Formula |  Even   Odd | Degree profile {d: dim}          |   Closure    Jacobi
+   2 |          4 |          5 |        5 |     3     2 | -1:2, 0:3                        |  2.72e-16  1.57e-16
+   3 |          8 |         17 |       17 |     8     9 | -1:3, 0:8, 1:6                   |  3.01e-16  1.57e-16
+   4 |         16 |         49 |       49 |    25    24 | -1:4, 0:15, 1:20, 2:10           |  5.62e-16  3.10e-17
+   5 |         32 |        129 |      129 |    64    65 | -1:5, 0:24, 1:45, 2:40, 3:15     |  2.27e-16  5.57e-17
+   6 |         64 |        321 |      321 |   161   160 | -1:6, 0:35, 1:84, 2:105, 3:70, 4:21 |  2.05e-16  8.50e-18
+
+--- T2.2 & T2.3: B2093-Family Curved Operator D = v*d_n + w*th_n*(sum_{i<n-1} th_i d_i - (n-2) th_{n-1} d_{n-1}) ---
+
+  n = 3 (dim Lambda = 8, dim S(0|3) = 17, ||F - vw H|| = 0.00e+00, Haar eig err = 8.93e-16):
+    Lambda^*(C^3): dim ker(F) = 4 (2E + 2O), rank(D|_kerF) = (0,2) => H_curv = (0E, 0O), charged paired = 2E <-> 2O (homotopy err 1.57e-16)
+    S(0|3) adj:   dim z(F) = 5 (2E + 3O), z(F) by deg = {-1: 1, 0: 2, 1: 2}
+                   charged paired = 6E <-> 6O (homotopy err 1.68e-15)
+                   rank(ad_D|_z(F)): (E->O)=1, (O->E)=1
+                   H^0_curv (unbroken sym mod D-exact) = 0, H^1_curv (surviving curved moduli, fixed-F == orbit-F) = 1 (orbit check = 1)
+                   Unique generator theta_1...theta_2 d_3 (deg 1, par 1): ||[D, top]|| = 0.00e+00, dist_from_im(ad_D) = 1.0000 (NON-TRIVIAL)
+
+  n = 4 (dim Lambda = 16, dim S(0|4) = 49, ||F - vw H|| = 0.00e+00, Haar eig err = 1.78e-15):
+    Lambda^*(C^4): dim ker(F) = 4 (2E + 2O), rank(D|_kerF) = (1,1) => H_curv = (0E, 0O), charged paired = 6E <-> 6O (homotopy err 2.72e-16)
+    S(0|4) adj:   dim z(F) = 11 (6E + 5O), z(F) by deg = {-1: 1, 0: 5, 1: 4, 2: 1}
+                   charged paired = 19E <-> 19O (homotopy err 6.45e-15)
+                   rank(ad_D|_z(F)): (E->O)=1, (O->E)=4
+                   H^0_curv (unbroken sym mod D-exact) = 1, H^1_curv (surviving curved moduli, fixed-F == orbit-F) = 0 (orbit check = 0)
+                   Unique generator theta_1...theta_3 d_4 (deg 2, par 0): ||[D, top]|| = 0.00e+00, dist_from_im(ad_D) = 1.0000 (NON-TRIVIAL)
+
+  n = 5 (dim Lambda = 32, dim S(0|5) = 129, ||F - vw H|| = 0.00e+00, Haar eig err = 6.22e-15):
+    Lambda^*(C^5): dim ker(F) = 4 (2E + 2O), rank(D|_kerF) = (0,2) => H_curv = (0E, 0O), charged paired = 14E <-> 14O (homotopy err 3.85e-16)
+    S(0|5) adj:   dim z(F) = 21 (10E + 11O), z(F) by deg = {-1: 1, 0: 10, 1: 9, 2: 0, 3: 1}
+                   charged paired = 54E <-> 54O (homotopy err 1.54e-14)
+                   rank(ad_D|_z(F)): (E->O)=1, (O->E)=9
+                   H^0_curv (unbroken sym mod D-exact) = 0, H^1_curv (surviving curved moduli, fixed-F == orbit-F) = 1 (orbit check = 1)
+                   Unique generator theta_1...theta_4 d_5 (deg 3, par 1): ||[D, top]|| = 0.00e+00, dist_from_im(ad_D) = 1.0000 (NON-TRIVIAL)
+
+  n = 6 (dim Lambda = 64, dim S(0|6) = 321, ||F - vw H|| = 0.00e+00, Haar eig err = 1.82e-14):
+    Lambda^*(C^6): dim ker(F) = 4 (2E + 2O), rank(D|_kerF) = (1,1) => H_curv = (0E, 0O), charged paired = 30E <-> 30O (homotopy err 5.21e-16)
+    S(0|6) adj:   dim z(F) = 35 (18E + 17O), z(F) by deg = {-1: 1, 0: 17, 1: 16, 2: 0, 3: 0, 4: 1}
+                   charged paired = 143E <-> 143O (homotopy err 3.69e-14)
+                   rank(ad_D|_z(F)): (E->O)=1, (O->E)=16
+                   H^0_curv (unbroken sym mod D-exact) = 1, H^1_curv (surviving curved moduli, fixed-F == orbit-F) = 0 (orbit check = 0)
+                   Unique generator theta_1...theta_5 d_6 (deg 4, par 0): ||[D, top]|| = 0.00e+00, dist_from_im(ad_D) = 1.0000 (NON-TRIVIAL)
+
+--- T2.4: Purely Nilpotent Curvature (F = D_{+1}^2 != 0) & Generic Random Curved D ---
+
+  n = 3 (dim S_even = 8, dim S_odd = 9):
+    Purely nilpotent D_+1 (F = F_+2, max|eig(F)|=0.00e+00, rank F=0):
+      Lambda^*(C^3): dim ker(F)=8 (4E+4O), H_curv(ker F, D) = (1E, 1O)
+      S(0|3) adj:   dim z(F)=17, H_curv(z(F), ad_D) = (0E, 1O)
+    Generic random D in S(0|3)_odd:
+      Tangent rank of squaring map Q(D)=D^2: 7 / 8 even directions (codim = 1)
+      Lambda^*(C^3): rank(F)=4/8, dim ker(F)=4, H_curv = (0E, 0O)
+      S(0|3) adj:   dim z(F)=5 (2E+3O), H_curv = (0E, 1O)
+
+  n = 4 (dim S_even = 25, dim S_odd = 24):
+    Purely nilpotent D_+1 (F = F_+2, max|eig(F)|=0.00e+00, rank F=4):
+      Lambda^*(C^4): dim ker(F)=12 (8E+4O), H_curv(ker F, D) = (4E, 0O)
+      S(0|4) adj:   dim z(F)=36, H_curv(z(F), ad_D) = (0E, 4O)
+    Generic random D in S(0|4)_odd:
+      Tangent rank of squaring map Q(D)=D^2: 23 / 25 even directions (codim = 2)
+      Lambda^*(C^4): rank(F)=12/16, dim ker(F)=4, H_curv = (0E, 0O)
+      S(0|4) adj:   dim z(F)=7 (4E+3O), H_curv = (1E, 0O)
+
+  n = 5 (dim S_even = 64, dim S_odd = 65):
+    Purely nilpotent D_+1 (F = F_+2, max|eig(F)|=0.00e+00, rank F=10):
+      Lambda^*(C^5): dim ker(F)=22 (11E+11O), H_curv(ker F, D) = (1E, 1O)
+      S(0|5) adj:   dim z(F)=85, H_curv(z(F), ad_D) = (0E, 5O)
+    Generic random D in S(0|5)_odd:
+      Tangent rank of squaring map Q(D)=D^2: 63 / 64 even directions (codim = 1)
+      Lambda^*(C^5): rank(F)=28/32, dim ker(F)=4, H_curv = (0E, 0O)
+      S(0|5) adj:   dim z(F)=9 (4E+5O), H_curv = (0E, 1O)
+
+--- T2.5: Quillen Superconnections A = d_M + Phi_0 + A_1 + Phi_2 + A_3 over 3D Base (n = 5) ---
+  Case (i)   Constant Phi_0 in Omega^0 (x) S_odd:
+    odd_leak=0.0e+00, bianchi=0.0e+00, diag_diff=(0.00e+00, 0.00e+00, 0.00e+00), offdiag_11=0.00e+00, 3-fold_spec_spread=0.00e+00, jump(Omega1->Omega3)=0.00e+00
+  [3D degree ceiling check] ||Phi_2^2|| = 0.00e+00 (exact 0 since deg 4 > dim M = 3)
+  Case (ii)  Constant Phi_0 + Phi_2 (Omega^0 + Omega^2):
+    odd_leak=0.0e+00, bianchi=9.4e-15, diag_diff=(0.00e+00, 0.00e+00, 0.00e+00), offdiag_11=0.00e+00, 3-fold_spec_spread=0.00e+00, jump(Omega1->Omega3)=2.22e+01
+  Case (iii) Constant Phi_0 + Phi_2 + A_3 (no 1-form A_1):
+    odd_leak=0.0e+00, bianchi=9.6e-15, diag_diff=(0.00e+00, 0.00e+00, 0.00e+00), offdiag_11=0.00e+00, 3-fold_spec_spread=0.00e+00, jump(Omega1->Omega3)=2.22e+01
+  [Flat abelian 1-form check] ||A_1_flat^2|| = 0.00e+00
+  Case (iv)  Constant Phi_0 + flat commuting A_1 (Omega^1 (x) Cartan):
+    odd_leak=0.0e+00, bianchi=1.3e-14, diag_diff=(0.00e+00, 0.00e+00, 0.00e+00), offdiag_11=0.00e+00, 3-fold_spec_spread=0.00e+00, jump(Omega1->Omega3)=0.00e+00
+  Case (v)   Constant Phi_0 + non-abelian A_1 (Omega^1 (x) sl_5):
+    odd_leak=0.0e+00, bianchi=2.0e-14, diag_diff=(0.00e+00, 0.00e+00, 0.00e+00), offdiag_11=0.00e+00, 3-fold_spec_spread=0.00e+00, jump(Omega1->Omega3)=1.58e+01
+
+  [Exact Form-Degree Decomposition Check on Omega^1 -> Omega^1]:
+    In A = d_M + Phi_0 + A_1 + Phi_2 + A_3, the supercurvature F = A^2 has:
+      form-deg 0: Phi_0^2                        (maps Omega^1 -> Omega^1, isotropic in base!)
+      form-deg 1: d_M(Phi_0) + {A_1, Phi_0}      (maps Omega^1 -> Omega^2)
+      form-deg 2: F_A + {Phi_0, Phi_2}           (maps Omega^1 -> Omega^3)
+      form-deg 3: d_A(Phi_2) + {Phi_0, A_3}      (maps Omega^1 -> Omega^4 = 0!)
+    To act diagonally on Omega^1 -> Omega^1 with a NON-ISOTROPIC base matrix requires
+    the Hodge star / metric adjoint A* (forming the Laplacian {A, A*} = D_A^2 + ...),
+    NOT the purely holomorphic/algebraic square A^2 alone!
+    Metric Laplacian {A, A^*} with A = Phi_0 + flat A_1 on Omega^1:
+      diag_diff(0-1, 0-2) = (4.2130e-15, 5.6523e-15), offdiag = 0.0000e+00
+    Metric Laplacian {A, A^*} with A = Phi_0 + non-abelian A_1 on Omega^1:
+      diag_diff(0-1, 0-2) = (1.6407e+01, 1.5684e+01), offdiag = 1.5213e+01
+    Metric Laplacian {A, A^*} with A = Phi_0 + Phi_2 (no A_1!) on Omega^1:
+      diag_diff(0-1, 0-2) = (3.9723e+01, 3.9225e+01), offdiag = 3.1416e+01
+
+TRACK 2 COMPLETE.

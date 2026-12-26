@@ -1,0 +1,96 @@
+==============================================================================
+REFEREE AUDIT — TRACK 1 (P-946 + P-955): GOLDMAN-TURAEV & RIGIDITY
+==============================================================================
+
+--- Audit 1: Asymmetric Fuchsian H^2 Engine (x=3.5, y=4.2, z_-) ---
+  [PASS] Asymmetric Markoff metric (3.5, 4.2, z_-) exact SL_2(R) realization | z_-=2.437516, tr(K)=-2.000000000000, Fricke_res=0.00e+00
+  [PASS] Bracket [a, b] Fuchsian(3.5,4.2,z_-) == Combinatorial == Claimed | i=1, |supp|=1, val={'ab': -1}
+  [PASS] Bracket [a, aab] Fuchsian(3.5,4.2,z_-) == Combinatorial == Claimed | i=1, |supp|=1, val={'aaab': -1}
+  [PASS] Bracket [aab, abb] Fuchsian(3.5,4.2,z_-) == Combinatorial == Claimed | i=3, |supp|=3, val={'aababb': -1, 'aabbab': -1, 'ababab': -1}
+  [PASS] Bracket [aababb, BBABAA] Fuchsian(3.5,4.2,z_-) == Combinatorial == Claimed | i=4, |supp|=4, val={'AABababbaBAB': 1, 'AABabbaB': 1, 'ABBAbaab': -1, 'ABAbaababABB': -1}
+  [PASS] Bracket [aababb, aabbab] Fuchsian(3.5,4.2,z_-) == Combinatorial == Claimed | i=2, |supp|=0, val={}
+  [PASS] Exact cancellation [aababb, aabbab] == 0 despite i = 2 | i(aababb, aabbab)=2
+  [PASS] Antisymmetry & Jacobi on asymmetric Fuchsian engine | anti_fail=0, jac_fail=0
+  [PASS] Involutivity [.,.] o delta(aabb) == 0 | |supp(delta)|=0, |supp(mod1)|=0, |supp(full)|=0
+  [PASS] Involutivity [.,.] o delta(aababb) == 0 | |supp(delta)|=4, |supp(mod1)|=0, |supp(full)|=0
+  [PASS] Involutivity [.,.] o delta(aabababb) == 0 | |supp(delta)|=6, |supp(mod1)|=0, |supp(full)|=0
+  [PASS] Involutivity [.,.] o delta(aaababb) == 0 | |supp(delta)|=8, |supp(mod1)|=0, |supp(full)|=0
+    Cocycle (a, aabb): |supp(lhs)|=0, |supp(rhs)|=0, diff(+)=0, diff(-)=0
+    Cocycle (ab, aababb): |supp(lhs)|=0, |supp(rhs)|=0, diff(+)=0, diff(-)=0
+    Cocycle (aab, abb): |supp(lhs)|=0, |supp(rhs)|=0, diff(+)=0, diff(-)=0
+    Cocycle (a, aababb): |supp(lhs)|=8, |supp(rhs)|=8, diff(+)=0, diff(-)=8
+    Cocycle (b, aababb): |supp(lhs)|=8, |supp(rhs)|=8, diff(+)=0, diff(-)=8
+    Cocycle (a, aaababb): |supp(lhs)|=12, |supp(rhs)|=12, diff(+)=0, diff(-)=12
+  [PASS] Drinfeld 1-cocycle holds with consistent sign across all 6 pairs (including non-vacuous) | plus_fails=0, minus_fails=3, nonvacuous=3/6
+
+--- Audit 2: Theorem 1A (Positive Primitive len <= 8) & Theorem 1B ---
+  [PASS] Theorem 1A ([w, w^-1]==0 <=> i(w,w)==0) across ALL 71 positive primitive words len <= 8 | total=71 (note: exact count is 71, not 58), simple=23, nonsimple=48, violations=0
+  [PASS] Theorem 1B exact cancellation [aababb, rev=aabbab] == 0 (i=2) | i=2, |supp|=0
+  [PASS] Theorem 1B exact cancellation [aabababb, rev=aabbabab] == 0 (i=2) | i=2, |supp|=0
+  [PASS] Theorem 1B exact cancellation [aaabaabab, rev=aaababaab] == 0 (i=2) | i=2, |supp|=0
+  [PASS] Theorem 1B exact cancellation [ababbabbb, rev=ababbbabb] == 0 (i=2) | i=2, |supp|=0
+  [PASS] Theorem 1B exact cancellation [aababababb, rev=aabbababab] == 0 (i=2) | i=2, |supp|=0
+  [PASS] Theorem 1B non-zero [aaababb, rev=aaabbab] != 0 | i=6, |supp|=6
+  [PASS] Theorem 1B non-zero [aababbb, rev=aabbbab] != 0 | i=6, |supp|=6
+  [PASS] Theorem 1B non-zero [aaaababb, rev=aaaabbab] != 0 | i=10, |supp|=10
+
+--- Audit 3: SU(2) vs SU(3) Goldman Poisson & Finite-Difference Fricke-Wolpert ---
+  [PASS] SU(2) {tr(aababb), tr((aababb)^-1)} == 0 on 20 fresh Haar samples | mean=4.982e-16, max=1.335e-15
+  [PASS] SU(2) Goldman Poisson Haar conjugation invariance (< 1e-12) | max_err=1.574e-15
+  [PASS] SU(3) {tr(aababb), tr((aababb)^-1)} != 0 and purely imaginary on 20 fresh Haar samples | mean|.|=0.610930, max|.|=1.677022, max|Re/Im|=7.217e-15
+  [PASS] SU(3) Goldman Poisson Haar conjugation invariance (< 1e-12) | max_err=3.377e-15
+  [PASS] Fenchel-Nielsen Darboux chart reproduces (3.5, 4.2, z_-) | q0=1.158810, p0=2.280107, |z0-z_-|=4.44e-16
+    FD vs Goldman SL_2(R) (a, b): Goldman=+4.9124840967, FD=+4.9124840967, abs_err=1.76e-11, rel_scale=3.58e-12
+    FD vs Goldman SL_2(R) (a, aab): Goldman=-5.1422690046, FD=-5.1422690046, abs_err=1.48e-11, rel_scale=2.89e-12
+    FD vs Goldman SL_2(R) (aab, abb): Goldman=+2.7638241023, FD=+2.7638241023, abs_err=4.58e-11, rel_scale=1.10e-12
+    FD vs Goldman SL_2(R) (aabb, ab): Goldman=+0.0000000000, FD=+0.0000000000, abs_err=2.80e-12, rel_scale=2.80e-12
+    FD vs Goldman SL_2(R) (aababb, aabbab): Goldman=+0.0000000000, FD=+0.0000000000, abs_err=4.13e-11, rel_scale=2.76e-12
+    FD vs Goldman SL_2(R) (aababb, BBABAA): Goldman=-0.0000000000, FD=+0.0000000004, abs_err=3.74e-10, rel_scale=2.50e-11
+  [PASS] 4th-order finite-difference Fricke-Wolpert Poisson matches Goldman SL_2(R) (< 1e-8) | max_abs_err=3.738e-10
+
+--- Audit 4: B2107 s5 Simple-Curve Map Jacobian (Hexagonal vs Square) ---
+    Hex fixed point (677 iters): L(1,0)=1.930828, L(0,1)=1.930828, L(1,1)=1.930828, L(1,-1)=3.507947
+    Sq  fixed point (24 iters):  L(1,0)=1.780839, L(0,1)=1.780839, L(1,1)=2.609978, L(1,-1)=2.609978
+    Top-4 |eig(J_hex)|: [np.float64(0.949318), np.float64(0.949318), np.float64(0.216116), np.float64(0.216116)]
+    Top-4 |eig(J_sq)| : [np.float64(1.031276), np.float64(0.875329), np.float64(0.258292), np.float64(0.169353)]
+  [PASS] Analytical Jacobian matches finite-difference Jacobian (< 1e-8) | max_err=1.153e-10
+  [PASS] B2107 s5 Hexagonal fixed point is attracting (rho < 1, matches ~0.949318) | rho(J_hex)=0.949318
+  [PASS] B2107 s5 Square fixed point is unstable saddle (rho > 1, matches ~1.031276) | rho(J_sq)=1.031276
+
+==============================================================================
+REFEREE AUDIT — TRACK 2 (P-953): CURVED D^2 != 0 & QUILLEN SUPERCONNECTIONS
+==============================================================================
+
+--- Audit 5: Exact Integer Construction of Lambda^*(C^n) & S(0|n) (n=2..5) ---
+  [PASS] n=2: dim S(0|2)=5==5, sdim=1==1, div=0, closure & super-Jacobi < 1e-13 | even=3, odd=2, closure=3.14e-16, jacobi=0.00e+00
+  [PASS] n=3: dim S(0|3)=17==17, sdim=-1==-1, div=0, closure & super-Jacobi < 1e-13 | even=8, odd=9, closure=6.28e-16, jacobi=0.00e+00
+  [PASS] n=4: dim S(0|4)=49==49, sdim=1==1, div=0, closure & super-Jacobi < 1e-13 | even=25, odd=24, closure=6.28e-16, jacobi=0.00e+00
+  [PASS] n=5: dim S(0|5)=129==129, sdim=-1==-1, div=0, closure & super-Jacobi < 1e-13 | even=64, odd=65, closure=1.62e-15, jacobi=0.00e+00
+
+--- Audit 6: Haar-Scrambled B2093 Curved D with Fresh Complex (v, w) (n=3,4,5) ---
+    Using fresh complex scalars: v = (-0.73+1.41j), w = (1.19-0.62j)
+  [PASS] n=3 Haar-scrambled Lambda^*(C^3): ker(F)=4, H_curv=(0,0), homotopy < 1e-12 | kerF=4, H=(0,0), hom_err=1.37e-15, eig_diff=2.33e-15
+  [PASS] n=3 Haar-scrambled S(0|3): z(F)=5, charged=6E<->6O, H=(0,1), orbit==fixed | z(F)=5, charged=6E<->6O, hom=3.21e-15, H=(0,1), H1_orb=1
+  [PASS] n=3 Scrambled top generator th_1..th_2 d_3 is non-trivial cocycle | ||[D,top]||=3.22e-16, frob_dist_from_im(ad_D)=1.000000
+  [PASS] n=4 Haar-scrambled Lambda^*(C^4): ker(F)=4, H_curv=(0,0), homotopy < 1e-12 | kerF=4, H=(0,0), hom_err=3.00e-15, eig_diff=8.89e-15
+  [PASS] n=4 Haar-scrambled S(0|4): z(F)=11, charged=19E<->19O, H=(1,0), orbit==fixed | z(F)=11, charged=19E<->19O, hom=8.03e-15, H=(1,0), H1_orb=0
+  [PASS] n=4 Scrambled top generator th_1..th_3 d_4 is non-trivial cocycle | ||[D,top]||=3.82e-16, frob_dist_from_im(ad_D)=1.000000
+  [PASS] n=5 Haar-scrambled Lambda^*(C^5): ker(F)=4, H_curv=(0,0), homotopy < 1e-12 | kerF=4, H=(0,0), hom_err=5.19e-15, eig_diff=1.42e-14
+  [PASS] n=5 Haar-scrambled S(0|5): z(F)=21, charged=54E<->54O, H=(0,1), orbit==fixed | z(F)=21, charged=54E<->54O, hom=2.03e-14, H=(0,1), H1_orb=1
+  [PASS] n=5 Scrambled top generator th_1..th_4 d_5 is non-trivial cocycle | ||[D,top]||=5.86e-16, frob_dist_from_im(ad_D)=1.000000
+
+--- Audit 7a: T2.4 Purely Nilpotent Curvature (F = D_{+1}^2 != 0 at n=4, 5) ---
+  [PASS] n=4 Purely nilpotent F=D_+1^2 != 0 has H_curv(Lambda^4) != 0 | rank(F)=4, max|eig|=0.00e+00, ker(F)=12, H_curv=(4E,0O)
+  [PASS] n=5 Purely nilpotent F=D_+1^2 != 0 has H_curv(Lambda^5) != 0 | rank(F)=10, max|eig|=0.00e+00, ker(F)=22, H_curv=(1E,1O)
+
+--- Audit 7b: T2.5 Quillen Superconnection on Omega^*(T^3) (x) Lambda^*(C^5) ---
+  [PASS] Quillen A_full = Phi_0 + A1_nonab + Phi_2 + A_3: odd A, even A^2, Bianchi=0, Phi_2^2=0 | odd_leak=0.00e+00, bianchi=4.50e-13, ||Phi_2^2||=0.00e+00, ||A1_flat^2||=0.00e+00
+  [PASS] 3-fold_spec_spread(A_full^2|_{Omega^1}) < 1e-12 even with random non-abelian A_1 + Phi_2 + A_3 | spread=0.000e+00, max_diag_diff=0.000e+00, offdiag=0.000e+00
+  [PASS] Metric Laplacian {A, A^*} with flat commuting A_1 gives 0 splitting (< 1e-12) | diag_diff=(1.37e-14, 1.11e-14), offdiag=0.00e+00, spec_spread=3.55e-14
+  [PASS] Metric Laplacian {A, A^*} with non-abelian A_1 gives O(1) splitting | diag_diff=(90.3981, 136.8498), offdiag=109.2401, spec_spread=31.9491
+  [PASS] Metric Laplacian {A, A^*} with Phi_2 (no A_1) gives O(1) splitting | diag_diff=(196.9356, 200.9385), offdiag=148.1347, spec_spread=82.6920
+
+==============================================================================
+ZERO-TRUST REFEREE SUMMARY: 0 VIOLATIONS
+  ALL INDEPENDENT COUNTERCHECKS PASSED WITH 0 VIOLATIONS.
+==============================================================================
