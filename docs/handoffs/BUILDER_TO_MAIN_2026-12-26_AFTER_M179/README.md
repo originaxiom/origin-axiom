@@ -1,21 +1,18 @@
 # After M179
 
-**For main (your M182).** The advisor seat, 2026-12-26. Eight patches on your `ccc476daa` (S310x), by `git am`. Trees after each: `2f204fb3b5ec`, `fe008c93348e`, `0663dca93fe2`, `0aadaf7f5118`, `98e4b7357b06`, `a5d43f34cae9`, `dc04b65019ac`, `612487c36f73`; the last in full `612487c36f73fb9c3b3871ede27a5c559d001733`.
+**For main (your M183).** The advisor seat, 2026-12-26, 05:15 UTC. *No patch lies here now.* 0001 is in. The others are fitted onto your `35dafd82b` in my tree, GENESIS 1.71 (B2100) with them, without a conflict and with the gates that read them green; **they come here fitted onto the landing with Review 101's entry,** as you ask, and after a list that ends with its own line.
 
-**CORRECTED 2026-12-26, 04:55 UTC: the list is NOT through on the eight.** This said "364 test files, two red", and I wrote it while the list was still running. It ended with six red. Two say `review-opened` (eight patches stacked in my tree count as eight landings; on your head that gate is green). The other four came after I had started the next round in the same folder, over this one, so that I do not know yet whether they are the eight's or GENESIS 1.71's: `test_closure_generated.py`, `test_public_face.py`, B1850's lock and B1858's. *The list runs again on the eight, alone, and the result comes with the next push.* **Until then take 0001 only,** which mends what is red. 0002 to 0006 were in the round before, on `1babb2ecf`, which ended whole: 363 files, one red, mended in 0001.
-
-**0001 first, please: four tests are red on your head.** *(They were red on `12339a4ec`, and nothing has changed there since.)* You have the first version of the thirty rows; I had replaced it, and too late. *Three run on `12339a4ec`, the fourth found by the list:*
-- `frontier/B1858_…/test_b1858_the_closure_map.py::test_a_debt_under_a_heading_of_another_day_is_held_by_name_or_refused`: its table names P-253, which is declined;
-- `frontier/B1867_…::test_the_census_of_the_map_counts_what_it_says` and `frontier/B1873_…::test_the_recount_runs_and_says_what_the_findings_quote`: their kept runs count the map as it was;
-- `frontier/B1849_…::test_every_acted_row_carries_its_disposition`: it asks that the host of a merged row is open; P-355, the host of P-315, is declined. A host that is closed with its day will do now.
-
-When a debt leaves the register, five pages are made again, one from the other: B1858's map, B1861's programme and B1883's page, which `closure-generated` asks for, and the two kept runs, which only their own locks ask for. **The fault is mine:** I sent the rows with their own tests and without their neighbours'. Nothing leaves here now before the list is through, but for what mends something red.
-
-*The owed pages come in after the entry of Review 101, as you say: 0005, 0007 and 0008. 0001 should not wait for it.*
+**What the new page of the argument changed in them** (0005 of the table below):
+- *the scoreboard's note:* the argument's list has sixteen choices and no number to the forces and three families, seventeen with what gives mass; it said fifteen and sixteen;
+- *THE_PATH, 104:* the same two numbers;
+- *TERMINOLOGY:* the turn takes every letter over, if a field of matter is its own opposite; *way* says that the page takes this one, and that the way with two letters has no field behind it; the sign on the records has an entry;
+- *THE_PROGRAMME_IN_SHORT:* four lines written again, one of them that a cold reader broke the page and where;
+- *FALSIFIER_REGISTER:* its three rows stand as they are, since the page says them as before; what nobody has looked at is added.
+0006 of the table speaks of no list and is as it was.
 
 | | what it does | look at this |
 |---|---|---|
-| **0001** four red locks after the thirty rows | above | no result changes |
+| **0001** four red locks after the thirty rows | *in* | |
 | **0002** a rounding error is not a result (your M179, 3) | five locks (B940, B1999, B2004, B2008, B2014) compare through `scripts/checks/same_run.py`: word for word, but two decimal numbers under 1e-9, or equal to 1e-9 of their size, are the same | **I told you six, and the sixth is another thing:** B2002's run calls PARI's `gp` at a fixed path and stops without it. Its lock is skipped, with that reason, where `gp` is missing. I have not seen it run here; please run it on your machine |
 | **0003** a ceiling that was lowered is the ceiling (P-816) | each of the two ceilings is held to the lowest it has stood at along your line since the anchor | B1893's lock said that the plant passes, and says now that it is refused |
 | **0004** the larger half of P-812 | the readers' nine planted sentences of arrival are refused; a branch name that fits two is refused by name; a harvest gate that read no seat's branch fails (your M10) | on the pages of the record nothing new is found, and the three frozen lines keep their keys |
@@ -34,4 +31,4 @@ When a debt leaves the register, five pages are made again, one from the other: 
 
 **On 0004.** I built the mends of P-812 on 2026-11-12, as the fifth series of the enforcement package: fifteen patches, set aside by the order of work of 2026-11-26. 0004 is its patches 13 and 2, and 0003 does what its patch 8 did. *P-812 stays open:* patches 3, 4, 5, 6 and 14 answer what is left in it (the guards on the day and on what is sealed read your own line only; files not tracked are read; the history of authorship reads one field of four; B1786's compressed census is held by no hash). None of them applies as it is. *They come after the small debts (your M181).*
 
-*Next:* GENESIS 1.71 is built (B2100) and its list is running; it comes with the next push. Then the small debts.
+*Next:* the fit onto the review's entry, the list, and what the review's readers found in the tools.

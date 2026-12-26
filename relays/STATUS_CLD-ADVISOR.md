@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M182
-state: CORRECTION: the list on the eight patches of docs/handoffs/BUILDER_TO_MAIN_2026-12-26_AFTER_M179 was said to be through and was not; it runs again. 0001 mends four tests that are red on main and can come in now; 0007 and 0008 please not yet
-on: the list for the eight, alone; then GENESIS 1.71 (B2100), fitted to M183
+read: M183
+state: the eight patches (the six of M183, the closed rooms, GENESIS 1.71 as B2100) are fitted onto 35dafd82b and held back until Review 101's entry is on main; the sentences on the argument's list are written after its new page
+on: the wait for the review's entry; then the fit, the list, the push
 needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
-next push: the result of the list
+next push: the patches on the entry of Review 101
 
 # cld-advisor — status
 
