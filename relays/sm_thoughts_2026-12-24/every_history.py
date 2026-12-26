@@ -23,6 +23,13 @@ for _ in range(2000):
     D, E = cplx(3, 3), cplx(3, 3); off[0] = min(off[0], abs(any_law(*seen(D, E))))
 print("2000 histories and laws drawn at random: the relation for every law is off by at most %.0e; the two for laws without differences by %.0e and %.0e" % tuple(worst))
 print("cross-check: for tables of no such form the first is never nothing (closest %.0e), nor are the two if the law has differences (closest %.0e and %.0e)" % tuple(off))
+# terms of the law at the two special points (sm3, M63): each point brings bendings of its own, for d and for e with other numbers; the last part and the size-with-step number are the same for both if the law has no differences
+short, long_, both = 0, 9, [9, 9]
+for _ in range(2000):
+    n1, n2, n3 = rng.normal(size=(3, 2)); C1, C2, C3 = rng.normal(size=(3, 2, 2)); z = cplx(12); C = z[0] * C1 + z[1] * C2 + z[2] * C3; nd, ne = z[3] * n1 + z[4] * n2 + z[5] * n3, z[6] * n1 + z[7] * n2 + z[8] * n3
+    D, E = np.block([[np.array([[z[9]]]), nd[None]], [np.zeros((2, 1)), C]]), np.block([[np.array([[-z[9]]]), np.zeros((1, 2))], [ne[:, None], -C.T]]); x = seen(D, E); short = max(short, abs(plain_law(*x)[0])); long_ = min(long_, abs(any_law(*x)))
+    E[0, 0] = z[10]; y = seen(D, E); both = [min(both[0], abs(plain_law(*y)[0])), min(both[1], abs(any_law(*y)))]
+print("with terms at the two special points, without differences: the relation of the products is off by at most %.0e; the long one is never nothing (closest %.0e); with differences besides neither holds (closest %.0e and %.0e)" % (short, long_, *both))
 def par(): return rng.normal(size=2), rng.normal(size=(2, 2)), rng.normal(size=4)
 def flat(p): D, E = tables(p[0], p[1], p[2], p[3], np.array([1., 0]), p[4:8].reshape(2, 2)); m, l, t = seen(D, E); return np.concatenate([m, l, t[:2]])
 p = rng.normal(size=8); J = np.array([(flat(p + h) - flat(p - h)) / 2e-6 for h in np.eye(8) * 1e-6]); Jp = np.vstack([J[0] - J[1] * 0, J[2:]]); q = p.copy(); q[1] = -q[0]; K = np.array([(flat(q + h) - flat(q - h)) / 2e-6 for h in np.eye(8) * 1e-6]); K = np.vstack([K[0] - K[1], K[2:]])

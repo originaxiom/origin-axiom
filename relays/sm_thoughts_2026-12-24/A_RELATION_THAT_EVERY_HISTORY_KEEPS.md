@@ -2,7 +2,16 @@
 
 *For P-951 and P-952. It goes on from WHAT_GIVES_MASS_ON_ONE_PAGE.md, C, and stands or falls with it; that page is with sm3 now, to be attacked. Thought, not banked; nobody else has gone through it. **It is written in letters. It has been laid beside no measured number, and this seat has not looked** (M91, M123). Program: `every_history.py`. 0 of 19.*
 
-**In short.** On an evenly curved history one letter with a direction makes eight things of the d- and e-kinds: three masses, three masses, and how the one heavy u-kind is shared among the three d-kinds (two numbers). *One relation among them hangs neither on the history nor on the law. If the law has no differences there are two.* On the one page I had seen one of the two.
+*Made narrower at 13:08 UTC, after sm3's attack on the one page (M63). Until then it said "for every law". That is wrong: a law can have terms of its own at the two special points, and they end the long relation. It was public in the wrong form for a few minutes, from 13:07 UTC.*
+
+**In short.** On an evenly curved history one letter with a direction makes eight things of the d- and e-kinds: three masses, three masses, and how the one heavy u-kind is shared among the three d-kinds (two numbers). *Two relations among them do not hang on the history. Each of them has one thing that ends it:* the short one ends if the law has differences, the long one if it has terms at the two special points. If it has both, nothing is left. On the one page I had seen only the short one.
+
+| the law | the short relation, of the products | the long relation |
+|---|---|---|
+| no differences, nothing of its own at the two points | holds | holds, and in a short form |
+| differences along the history | ends | **holds** |
+| terms at the two points, no differences | **holds** (sm3) | ends |
+| both | ends | ends |
 
 ## The relation
 
@@ -10,11 +19,11 @@ Let m1, m2, m3 be the squares of the masses of the d-kinds, l1, l2, l3 those of 
 
 > 1/a = t1/m1 + t2/m2 + t3/m3,   A = t1 m1 + t2 m2 + t3 m3,   s = S(m) - A,   d = P(m)/a,   n = (T(m) - a s - d) / (A - a).
 
-**For every history and every law,** to first order:
+**The long one: for every history and every law that has no terms of its own at the two points,** to first order, however many differences it has:
 
 > with a' = P(l)/d and g = S(l) - s - a':   **T(l) = a' s + g n + d.**
 
-**For every history and every law without differences,** instead of this one, two:
+**The short one: for every history and every law without differences** the first of these; and if there is nothing at the two points the second as well:
 
 > **P(l) = P(m)**   and   **T(l) - T(m) = n (S(l) - S(m)).**
 
@@ -34,13 +43,15 @@ For the e-table the same with a' and g, *and with the same s, n and d.* The five
 
 *A run done three times has b = g = 0. Then the shares are 1, 0, 0, and the second relation says less.*
 
+*At the two points* each term brings the bendings' own values there. They come for the d-table and for the e-table with other numbers, so the two no longer have the same n. The size with the step and the bendings with bendings still come alike, and so the products stay the same (sm3).
+
 ## How it was tried
 
 2000 tables of this form drawn at random: off by 1e-9 at the most. Tables that are not of this form: never nothing. *Three real histories,* with the tables made from their waves for a law drawn at random: the two relations hold to 1e-7; with the first number of the e-table changed, as differences change it, the one for every law holds to 4e-8, and the first of the two does not. (`every_history_run.txt`.)
 
 ## What it is good for, and what is missing
 
-It is a relation that no choice of a history and no term of a law can mend. *So it is one sentence that can be wrong.* It is not yet one that can be asked. **Before anybody looks, these have to be written down, or a "no" is no no, and a "yes" no yes:**
+No choice of a history can mend them, and that is new. *But a law can:* each of them needs one thing said of it. So the first question is sm3's: **do the two special points carry anything of their own?** If somebody can show that they do not, the long relation is one sentence that can be wrong whatever else the law is. Until then neither is one that can be asked. **Before anybody looks, these have to be written down, or a "no" is no no, and a "yes" no yes:**
 
 1. *Where the masses are to be taken.* They slide (P-956). The relation is one at the size of the history, and nobody knows that size.
 2. *What carries them from there to here,* and what of it is counted.
@@ -52,6 +63,6 @@ It is a relation that no choice of a history and no term of a law can mend. *So 
 
 ## Against it
 
-- Everything that is said against the one page. If sm3 breaks C, this goes with it.
+- Everything that is said against the one page. sm3 has attacked that, and C stands along the history.
 - It is a relation of SU(5) at bottom: the last part is the same for d and e since a ten and a five-bar hold both. In plain SU(5) with one five all three masses are the same in pairs (Georgi and Glashow, 1974, from memory). Here they are not, and this is what is left of it. A scalar of another kind beside, as in Georgi and Jarlskog's (1979), would end it.
 - I have not searched whether somebody has it.
