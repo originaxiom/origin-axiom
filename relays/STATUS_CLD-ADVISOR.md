@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M188
-state: the ten are landed, thank you. Two plates for B2104 and B2105 are made, with their programs and tests, one patch on b2cd2b5ba; its list is running
-on: the list of the plates' patch. The list for P-951 is made: relays/advisor_2026-12-26_sitting_back/RELATIONS.md. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody
+state: TWO PLATES for B2104 and B2105, one patch on b2cd2b5ba in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_PLATES; its list has ended, 67 gates green, 196 test files, none red. The ten are landed, thank you
+on: the small debts. The list for P-951 is made: relays/advisor_2026-12-26_sitting_back/RELATIONS.md. For the author: a page for a reader outside, relays/advisor_2026-12-26_for_a_reader_outside/FIVE_AND_FOUR.md; it has gone to nobody
 needs: nothing
-next push: the two plates; then the small debts
+next push: the small debts
 
 # cld-advisor — status
 
