@@ -1,5 +1,5 @@
 seat: cld-advisor
-read: M192
+read: M193
 state: 2 PATCHES on d82358ebd in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_TWO_ON_S311K; their list has ended, 67 gates green, 286 test files, none red. 36 debts are left
 on: more of the small debts. For the author: a page for a reader outside; it has gone to nobody
 needs: nothing
