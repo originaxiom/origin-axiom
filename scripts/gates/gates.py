@@ -788,9 +788,10 @@ def gate_review_actions():
 # register was stale. A written rule did not prevent that; this gate does.
 VIEWS = (
     "README.md",          # the front door: it described B152–B230 as "the frontier" at Review 32
-    "ROADMAP.md",         # the phase ladder / cadences
+    # "ROADMAP.md" and "docs/MASTERPLAN.md" are retired since 2026-12-26 (main's M176): the reviews had added a view to each for five months, the newest at
+    # the end of a thousand lines. The plan and where it stands are docs/THE_ROADMAP_2026-12-01.md and docs/THE_PATH.md
+    "docs/THE_PATH.md",
     "docs/CAMPAIGN_STATUS.md",
-    "docs/MASTERPLAN.md",
     "docs/LEAD_REGISTER.md",
     "docs/OPEN_PROBLEMS.md",
     "docs/PRICED_DOORS.md",
@@ -4049,6 +4050,18 @@ def gate_verdict_schema(_files=None):
     return True, "ok (every verdict file passes %s's checks)" % VERDICT_SCHEMA_TEST
 
 
+def gate_spent_stamps(root=None, ceiling=None):
+    """rows of the register and of the relay ledger held by a stamp for a review that is over: their number may only fall, and the day on which they
+    all run out is said beforehand (scripts/checks/spent_stamps.py)"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("spent_stamps_for_the_gate", os.path.join(ROOT, "scripts", "checks", "spent_stamps.py"))
+    m = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
+    spec.loader.exec_module(m)
+    bad, said, _ = m.report(root or ROOT, ceiling)
+    return (False, "; ".join(bad)) if bad else (True, "ok (%s)" % said)
+
+
 def gate_claim_labels(root=None, since=None):
     """the author's ruling of 2026-10-29, items 1 and 4: each claim says whether it is FORCED, ADMITTED, CHOSEN or FITTED, and an arc that opens a
     frame had its card first. By hand for eight weeks it was kept by 2 of the last 89 arcs (scripts/checks/claim_labels.py)"""
@@ -4241,6 +4254,7 @@ GATES = {
     "selection-family": gate_selection_family,
     "public-face": gate_public_face,
     "seal-published": gate_seal_published,           # 2026-12-25: the hash of a sealed text stands on main before the text
+    "spent-stamps": gate_spent_stamps,               # 2026-12-26: a stamp for a review that is over holds no new row
     "claim-labels": gate_claim_labels,               # the author's ruling of 2026-10-29, items 1 and 4, by a gate since 2026-12-25
     "documents-read": gate_documents_read,           # the author's ruling of 2026-12-25: step 7, for Review 100 and every tenth after it
     "asked-and-in": gate_asked_and_in,               # M169 (R100-8): a reading said to be asked, when its answer is in

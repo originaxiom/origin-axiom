@@ -79,13 +79,13 @@ def test_the_gate_refuses_review_101_without_the_reading(record, monkeypatch):
     assert ok is False and "no reading of the documents for Review 100" in said
     monkeypatch.setattr(G, "ROOT", str(record(REVIEWS + R101 % _all_debts(), _reading(100))))
     assert gate()[0] is True
-    (record() / "docs/THE_LADDER.md").unlink()                                 # a document that is moved takes its room with it
+    (record() / "docs/RETRACTED_PHRASES.md").unlink()                                 # a document that is moved takes its room with it
     ok, said = gate()
-    assert ok is False and "docs/THE_LADDER.md" in said
+    assert ok is False and "docs/RETRACTED_PHRASES.md" in said
 
 
 def test_an_old_debt_is_named_at_each_review_from_101(record):
-    debts = {"CLAIMS.md": ("why", "2026-08-09"), "docs/THE_LADDER.md": ("why", "2026-12-30")}
+    debts = {"CLAIMS.md": ("why", "2026-08-09"), "docs/THEOREM_LEDGER.md": ("why", "2026-12-30")}
     root = record(REVIEWS + R101 % "", _reading(100))
     (said,) = D.problems(root, debts)
     assert "does not name the debt of CLAIMS.md, declared 2026-08-09" in said  # the young one is not asked for

@@ -1,5 +1,8 @@
 # THE SM VERDICT — where the Standard Model question actually stands
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** what was known of the Standard Model question on one knot by 2026-08, with notes to 2026-10. The question is not closed, and it is worked on by other ways. Today: what is put in, counted, in `docs/TOTAL_INPUTS_SCOREBOARD.md`; where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
+
 > ## ⚠ CURRENCY 2026-09-09 (Review 56) — three results this document predates (E53 #26)
 >
 > Read with `docs/MAIN_GOAL.md` and `docs/CAMPAIGN_STATUS.md`, which carry them: **(1) the chirality bit (B1294/B1295, MASTERPLAN v3):** the object counts **2** at every
@@ -116,7 +119,7 @@ moves by exactly two operations: **earn an identification (−1)** or **derive a
   (**m202 gives both 1 and 3**). **So the obstruction is the CUSP COUNT, not the field** — and E₆ is forced
   through **ℚ(√−3)** (B727), an **invariant trace field**, hence a **commensurability invariant**. **A
   multi-cusped manifold commensurable with m004 keeps ℚ(√−3), keeps 2T, keeps E₆, and lifts the
-  obstruction. LEAVE THE KNOT, KEEP THE FIELD** — named, and **unrun**. I-26 still **UNEARNED**.
+  obstruction. LEAVE THE KNOT, KEEP THE FIELD** — named, and **unrun**. *[2026-12-26: run since: B1302, B1321]* I-26 still **UNEARNED**.
 - **B1265 — the real form is DERIVED and the fork is a rank obstruction.** D₂ is an involution with
   signature **32 − 46 = −14**, so the object's own twist **selects E₆(−14)**. D₂ is **inner**, and
   **E₆(−26)** (Lorentz, compact colour, the graviton) has **𝔨 = f₄ of rank 4** — **outer**, reachable
@@ -133,7 +136,7 @@ Everything below is the elaboration, the evidence, and the honest boundary of th
 |---|---|
 | an **E₆** boundary, with the build proved isomorphic to **M(𝕆,ℂ)** | banked (B882, B904) |
 | the **measurement cascade** — FMT then SMT — landing on **su(3) ⊕ su(2) ⊕ u(1)³** | banked (B892), verified independently on this bench (B961) |
-| **three generations**, structurally; **D₂** carries the entire generation hierarchy | banked (B897, B928) *[scope restored 2026-09-02, B1235 addendum: generation-SHAPED at the tiling level, mechanism-hood FENCED — B897's own words (`docs/LAW_MAP.md:194`); B298: the object does not force three; B891: three sectors of ONE 27. "Banked" = the shape and the carrier (D₂), not three replicated families. **B1255 (2026-09-05) CLOSES THE IN-27 ROUTE PERMANENTLY, and by a dimension count rather than a failed search:** 27 = 16+10+1 carries the 16 with **multiplicity one**, so three copies need dim ≥ 48 > 27. The last candidate index — the three embeddings of the totally real S₃ cubic K = ℚ[ρ]/μ13, which has the **right Galois type** and survives both B324's and B1253's kills — fails the third test: a flavour index must **commute with the gauge grading**, and **[C18, D₂|W18] ≠ 0** with 0 of 6 colored atoms a D₂-eigenspace (I-24 REFUTED). What that non-commutation buys is the **mechanism**: canonically the invariant is generation-DEGENERATE ((x+3)³) and the D₂ twist splits it into HIER's three distinct roots, so the same failure that denies g the flavour role is what lifts the degeneracy. **The count must come from MULTIPLICITY: B1253's h¹ = 3 is now the ONLY surviving route.** **B1256 (2026-09-05) LOCATES THE OPEN INPUT:** the trivial Sym⁰ is an artefact of decomposing under the **principal** sl₂ — **a choice never derived** (B1112 pins the holonomy as PSL(2,ℂ) with a spin lift; the *embedding* into E₆ was assumed). Over all 729 weighted Dynkin labellings — **complete** over sl₂ subalgebras, so absence is non-existence — **four** type h¹ = 3 as three chiral, and **exactly one, the subregular E₆(a₁) (27 = 13+9+5), carries no even-dimensional summand** and so needs no assumption about what Sym^odd contributes to h¹. Registered **I-25 UNEARNED**. **Still open and now named:** which sl₂ the object supplies, and what H¹(M; Sym^odd) contributes under the spin lift.]* |
+| **three generations**, structurally; **D₂** carries the entire generation hierarchy | banked (B897, B928) *[scope restored 2026-09-02, B1235 addendum: generation-SHAPED at the tiling level, mechanism-hood FENCED — B897's own words (`docs/LAW_MAP.md:194`); B298: the object does not force three; B891: three sectors of ONE 27. "Banked" = the shape and the carrier (D₂), not three replicated families. **B1255 (2026-09-05) CLOSES THE IN-27 ROUTE PERMANENTLY, and by a dimension count rather than a failed search:** 27 = 16+10+1 carries the 16 with **multiplicity one**, so three copies need dim ≥ 48 > 27. The last candidate index — the three embeddings of the totally real S₃ cubic K = ℚ[ρ]/μ13, which has the **right Galois type** and survives both B324's and B1253's kills — fails the third test: a flavour index must **commute with the gauge grading**, and **[C18, D₂|W18] ≠ 0** with 0 of 6 colored atoms a D₂-eigenspace (I-24 REFUTED). What that non-commutation buys is the **mechanism**: canonically the invariant is generation-DEGENERATE ((x+3)³) and the D₂ twist splits it into HIER's three distinct roots, so the same failure that denies g the flavour role is what lifts the degeneracy. **The count must come from MULTIPLICITY: B1253's h¹ = 3 is now the ONLY surviving route.** *[2026-12-26: that the count is forced at three is refuted (`docs/RETRACTED_PHRASES.md`)]* **B1256 (2026-09-05) LOCATES THE OPEN INPUT:** the trivial Sym⁰ is an artefact of decomposing under the **principal** sl₂ — **a choice never derived** (B1112 pins the holonomy as PSL(2,ℂ) with a spin lift; the *embedding* into E₆ was assumed). Over all 729 weighted Dynkin labellings — **complete** over sl₂ subalgebras, so absence is non-existence — **four** type h¹ = 3 as three chiral, and **exactly one, the subregular E₆(a₁) (27 = 13+9+5), carries no even-dimensional summand** and so needs no assumption about what Sym^odd contributes to h¹. Registered **I-25 UNEARNED**. **Still open and now named:** which sl₂ the object supplies, and what H¹(M; Sym^odd) contributes under the spin lift.]* |
 | **sin²θ_W = 3/8** at tree/GUT level | banked (B919) — **reproduced, not predicted** (a known GUT relation; the run to M_Z missed at 16σ, B915) |
 | **the global ℤ₆ form** — [SU(3)×SU(2)×U(1)]/ℤ₆ | **DERIVED** (B862): resolves an ambiguity **the SM itself cannot fix** *[2026-10-22, P-272: DERIVED inside the measurement-cascade frame F-MC; GENESIS §5 derives no frame, and B1652 grades D3 (the frame) OPEN, so this is a derivation given F-MC.]* |
 | **hypercharge is the UNIQUE gaugeable U(1)** in the chain's abelian sector | **DERIVED** (B864): ψ, χ anomalous over chiral matter; b = c = 0 forced. *Direction only — normalisation is homogeneous and not derivable* *[2026-10-22, P-272: DERIVED inside the measurement-cascade frame F-MC; GENESIS §5 derives no frame, and B1652 grades D3 (the frame) OPEN, so this is a derivation given F-MC.]* |
@@ -170,7 +173,7 @@ rank-preserving** (B952). And the closure is complete:
 - **the adjoint-form escape**: self-defeating — ω₁ ∉ the root lattice, so **the adjoint form
   has no 27** (B960).
 
-> **No centralizer construction on this object — measurement, holonomy, or finite image —
+> **No centralizer construction on this object *[2026-12-26: refuted beyond the toral routes by B1098 and B1100, on m004 itself]* — measurement, holonomy, or finite image —
 > produces chiral matter at the Standard Model's rank.** *(Scope: proved for the simply
 > connected form, which B960 shows is forced by the presence of the 27.)*
 
@@ -178,7 +181,7 @@ rank-preserving** (B952). And the closure is complete:
 
 **τ does double duty** (B963): τ ≠ id is *equivalent* to the 27 being complex, **and** τ is
 the only involution that can reduce rank. Spend it on rank and you land in Fix(τ), where
-27 ≅ 27̄. **One resource; using it for either purpose spends it.**
+27 ≅ 27̄. **One resource; using it for either purpose spends it.** *[2026-12-26: retracted by B1017, a slip of category: the rank falls by scalar values and not by τ (`docs/RETRACTED_PHRASES.md`, row 8)]*
 
 **This is not an uncertainty principle** — no conjugate pair, no quantitative bound, reality
 type is discrete. The analogy was considered and **rejected**.
@@ -240,7 +243,7 @@ charge-orbit work, where integrality is physically forced — and **has never to
 
 | # | open item | why it matters |
 |---|---|---|
-| 1 | **L138** — does the object's cubic pick a rational two-27 orbit? | the only live route to a distinguished VEV |
+| 1 | **L138** — does the object's cubic pick a rational two-27 orbit? | the only live route to a distinguished VEV *[2026-12-26: it fired (B969), as this page says above]* |
 | 2 | **L134** — the **eleven exotic states per generation** (27 = 16+10+1; count corrected by B970) | quantum numbers BANKED (B970/B978: the set with SM quantum numbers outside the 16 is EMPTY, and the 78 does not occur in 27⊗27 — no adjoint VEV masses any 27 fermion); **the MASS mechanism is the open half** (PM4, elected-if-time) |
 | 3 | ~~**L132**~~ — **CLOSED (B864 + B991 + B992, currency pass 2026-08-10).** Direction derived (B864); normalisation **not derivable in principle** (homogeneous — B991, closed for everyone); and the SMT's u(1)³ **= span(Y, χ, ψ), COMPUTED** (B992: the Cartan-intersection is exactly 3-dimensional and they fill it — no longer inferred) |
 | 4 | **L135 / the presence side** | owed to the solo seat; the frame instrument now exists (B961) |
@@ -258,7 +261,7 @@ charge-orbit work, where integrality is physically forced — and **has never to
 - **The endpoint's confirming power is UNCOMPUTED, not established (B1009/L149):** no arc runs the
   cascade on any non-golden grammar, so an SM match's discriminating power beyond E₆ is unknown.
   **The uniqueness that IS proved sits at the grammar level (B997/B1002):** the golden is the
-  unique metallic grammar whose own-conductor shadow is a McKay group.
+  unique metallic grammar whose own-conductor shadow is a McKay group. *[2026-12-26: the door set is {1, 4} (B1859)]*
 - **The value-as-coupling law is restored to the synthesis layer (B1010):** u†M_odd u forces
   listener-invariant values (B856) while the Hermitian pair's values are frame-relative (B936) —
   **L150** adjudicates; it is the likeliest source of a fourth-crossing candidate.

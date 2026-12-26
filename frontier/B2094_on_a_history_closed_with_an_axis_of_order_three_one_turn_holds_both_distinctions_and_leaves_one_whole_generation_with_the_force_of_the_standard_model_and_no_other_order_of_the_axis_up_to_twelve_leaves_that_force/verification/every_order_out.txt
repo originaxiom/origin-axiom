@@ -1,0 +1,44 @@
+axis of order  1, T done  2 times is nothing: 1 ways
+      angles 1 1 1 1 1 of 2; letters alike in 5; every product of letters stands three times; even changes of places 0
+axis of order  2, T done  4 times is nothing: 1 ways
+      angles 2 2 2 2 2 of 4; letters alike in 5; every product of letters stands once; even changes of places 64
+axis of order  3, T done  6 times is nothing: 7 ways
+      angles 1 1 1 1 5 of 6; letters alike in 4 1; every product of letters stands once; even changes of places 0
+      angles 1 1 1 3 3 of 6; letters alike in 3 2; every product of letters stands once; even changes of places 0
+      angles 1 1 3 5 5 of 6; letters alike in 2 2 1; every product of letters stands once; even changes of places 0
+      angles 1 3 3 3 5 of 6; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 1 5 5 5 5 of 6; letters alike in 4 1; every product of letters stands once; even changes of places 0
+      angles 3 3 3 3 3 of 6; letters alike in 5; every product of letters stands once; even changes of places 0
+      angles 3 3 5 5 5 of 6; letters alike in 3 2; every product of letters stands once; even changes of places 0
+axis of order  4, T done  8 times is nothing: 2 ways
+      angles 2 4 4 4 6 of 8; letters alike in 3 1 1; every product of letters stands once; even changes of places 16
+      angles 4 4 4 4 4 of 8; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order  5, T done 10 times is nothing: 2 ways
+      angles 3 5 5 5 7 of 10; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 5 5 5 5 5 of 10; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order  6, T done 12 times is nothing: 2 ways
+      angles 4 6 6 6 8 of 12; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 6 6 6 6 6 of 12; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order  7, T done 14 times is nothing: 2 ways
+      angles 5 7 7 7 9 of 14; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 7 7 7 7 7 of 14; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order  8, T done 16 times is nothing: 2 ways
+      angles 6 8 8 8 10 of 16; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 8 8 8 8 8 of 16; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order  9, T done 18 times is nothing: 2 ways
+      angles 7 9 9 9 11 of 18; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 9 9 9 9 9 of 18; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order 10, T done 20 times is nothing: 2 ways
+      angles 8 10 10 10 12 of 20; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 10 10 10 10 10 of 20; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order 11, T done 22 times is nothing: 2 ways
+      angles 9 11 11 11 13 of 22; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 11 11 11 11 11 of 22; letters alike in 5; every product of letters stands once; even changes of places 0
+axis of order 12, T done 24 times is nothing: 2 ways
+      angles 10 12 12 12 14 of 24; letters alike in 3 1 1; every product of letters stands once; even changes of places 0
+      angles 12 12 12 12 12 of 24; letters alike in 5; every product of letters stands once; even changes of places 0
+the lemma: rank 14 of 15, and all alike is the one way
+the rule, orders three to sixty: 3: 7, 4: 2, 5: 2, 6: 2, 7: 2, 8: 2, 9: 2, 10: 2, 11: 2, 12: 2, 13: 2, 14: 2, 15: 2, 16: 2, 17: 2, 18: 2, 19: 2, 20: 2, 21: 2, 22: 2, 23: 2, 24: 2, 25: 2, 26: 2, 27: 2, 28: 2, 29: 2, 30: 2, 31: 2, 32: 2, 33: 2, 34: 2, 35: 2, 36: 2, 37: 2, 38: 2, 39: 2, 40: 2, 41: 2, 42: 2, 43: 2, 44: 2, 45: 2, 46: 2, 47: 2, 48: 2, 49: 2, 50: 2, 51: 2, 52: 2, 53: 2, 54: 2, 55: 2, 56: 2, 57: 2, 58: 2, 59: 2, 60: 2 ways
+order three, three letters with angle 1 and two with 3 of 6: the cube takes all five over: True; the square leaves the two: [False, False, False, True, True]; matter: {'0c0w': -1, '1c0w': 1, '0c1w': 1, '2c0w': -1, '1c1w': -1, '0c2w': -1, '3c0w': 1, '2c1w': 1, '1c2w': 1, '3c1w': -1, '2c2w': -1, '3c2w': 1}
+   the letters' own changes there: 45 of 129 stand, {0: 2, 1: 12, 2: 18, 3: 10, 4: 3}; with the colour of a quark: 0
+   with no axis and all letters alike: 129 of 129; with the colour of a quark: 84

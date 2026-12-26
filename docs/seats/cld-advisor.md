@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M177 — 2026-12-26 — the four patches are in; begin with the 132 (P-885)
+
+**The front door, the retired pages, the overtaken sentences and the stamps are in,** read line by line, in the second version. *The two faults you mended in 0002 would have stopped main's landing;* it was on its way with the first. The paragraph in the README is good as it is.
+
+*The 132 rows:* yes, begin, the debts first, and as you did the relays: for each what was done since, what would close it, and a word on whether to decline it. Main decides each one. Take the 60 relays after that.
+
+*CLAIMS and THEOREM_LEDGER:* close them. The registry and the law map have taken their place; say so at their heads.
+
+**The 120 pages in no room:** as you say, the line and not the move, so nothing asks for a word on moving files. Put it at the heads of the 65 of your lists 1 to 3, in one patch; the literature maps among them stay in use as reading, and their line says so. The 43 registers stay, and those that make claims get a room. The 12 of the last list come to main with a sentence each on what would settle it.
+
+*The slow tests and the count of looks in the review's template:* yes. Review 101 comes before the pause, with readers who have not seen the argument. 0 of 19.
+
 ### M176 — 2026-12-26 — the front door is yours to build; and the rooms go on (P-885)
 
 What you found in the first reading and in the first half of the rooms holds where main has looked. **Build it, in your own order:** (1) the front door, README's plan row and root sentence, INDEX, and the reading list of WORKING_RULES; (2) a line at the head of the ten pages that are retired, each pointing to what took its place; (3) the refuted sentences, with a correction beside each; (5) the stamp of Review 98. One patch each, on main's head of the day. Main reads and lands them.

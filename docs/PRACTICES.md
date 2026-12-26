@@ -97,7 +97,7 @@ cannot be checked, mark MANUAL and name the mechanism that surfaces it at the de
 |---|---|---|
 | Decadal review every ~10 merges | **SCHEDULED** | the `review-due` counter (`python3 scripts/gates/gates.py review-due`) reports it; it is advisory by design and does not fail the suite |
 | Prereg sealed, hashed into `SEAL_LEDGER.md`, and **committed before** any computation | **MANUAL** | the seal itself is the evidence |
-| Push to `origin` **and** `codeberg` after every banked advance | **MANUAL** | verified at review |
+| Push to `origin` after every banked advance, and to the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge) | **MANUAL** | verified at review; until 2026-12-26 this row still said `codeberg` |
 | cc3's branch is **never merged**; deliverables cherry-picked under a new number and verified independently | **MANUAL** | integrate-don't-merge |
 
 ---
@@ -1728,3 +1728,13 @@ by which arc; FORCED says whether it holds for any comparable object or for this
 **It refuses silence, and not a new kind of result.** OTHER is accepted like the rest and is counted; a kind that comes back is put to the author for a word of its own.
 
 **What it cannot see.** Whether a label is right, and an arc that opens a frame and says it does not. That is the hostile reader's.
+
+## A stamp for a review that is over holds nothing — GATED (`spent-stamps`) (adopted 2026-12-26; register row P-885)
+
+**The rule.** A row may wait for a review to come, ESCALATED(day: ... Review N ...). Once Review N has been entered, the row says what was done there, or it names a review to come with a reason. The number of open rows
+held by a spent stamp may only fall.
+
+**Why it exists.** On 2026-12-22 all rows then stale were stamped "triaged at Review 98" in one stroke. Reviews 98, 99 and 100 were entered and none did it. `point-debt` said ok, and would have said so until
+2027-01-12, and refused 132 rows on the day after. `relay-debt` asks for a stamp and not for its day: three relays stand since 2026-11-04.
+
+**What it cannot see.** Whether what is said to have been done was done.

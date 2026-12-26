@@ -1,5 +1,8 @@
 # The Recognition campaign — compress, then identify the generating object
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a campaign of July 2026, finished; its verdict stands at its end. Today: where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
+
 *(Registered 2026-07-03 after the eight-kill day. The read: we are computing OUTPUTS of a theory
 we have not identified. EXPAND mode is suspended; this campaign runs RECOGNITION: the full
 constraint list below, then pre-registered identification sweeps against the classical zoo.

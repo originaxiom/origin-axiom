@@ -40,9 +40,9 @@ judgement rows are enforced by the independent verification in Part II.
 9. **`docs/LAW_MAP.md`** — required for every substantial arc (claim ≥ 500 chars, non-instrument);
    gated by `representation-sweep`. **Carry the scope with the claim** — `lawmap-scope` exists
    because compression dropped it.
-10. **`docs/THE_LADDER.md`** — if the arc moves a rung, move it. **BLIND never becomes BOUNDED in
-    one step.**
-11. **`docs/THE_FRAMEWORK.md`** — if the arc changes what the programme *has*.
+10. **`docs/THE_PATH.md`** — the row of the arc's question: where it stands now, and what not to repeat.
+11. **`docs/TOTAL_INPUTS_SCOREBOARD.md`** — if the arc changes what is put in; and `docs/THE_ARGUMENT.md`, if it changes what the
+    line in work has. *(Until 2026-12-26 these two were `docs/THE_LADDER.md` and `docs/THE_FRAMEWORK.md`, both retired.)*
 12. **`docs/OPEN_LEADS.md`** — closures quote **the closing sentence and its path**. A closure whose
     scope sentence **names a manifold** is suspect by construction.
 13. **`docs/RETRACTED_PHRASES.md`** — a retraction is not complete until its phrase is registered
@@ -55,7 +55,7 @@ judgement rows are enforced by the independent verification in Part II.
 17. `python3 scripts/gates/gates.py` — **all green**, including `doc-currency`.
 18. **Full `pytest`** — green *before* commit, and **do not touch the tree while it runs** (a
     mid-run regeneration invalidated a 58-minute run on 2026-08-08).
-19. Feature branch → PR → squash-merge → push **origin *and* codeberg**.
+19. Feature branch → PR → squash-merge → push **origin**, and the mirror on the author's own drive (Review 66, 2026-10-21; there is no second forge).
 
 ---
 

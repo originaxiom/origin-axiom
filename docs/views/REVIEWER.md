@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1790** |
-| words of findings prose | **1,713,636** |
+| research arcs with findings | **1792** |
+| words of findings prose | **1,718,255** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1790** (100.0 %) |
+| arcs carrying an authored verdict | **1792** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1278 |
+| PROVED | 1280 |
 | NEGATIVE | 393 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2093`** (1654 words, 0 locks)  
-“THE SECOND DISTINCTION, IF IT IS THREEFOLD (PROVED for theorems 1 to 3; read hostilely by sm3, M53; data-free): a phase of order three that some of the five letters carry alike and the others not at all is carried by three of them and by no other number, so that the question why three and two becomes why something threefold, and the lines stay two; the records of a closed odd history can carry it just where three divides its trace; quarks hear it and leptons do not, and how many families stand does not change; a scalar that is put in as a function keeps a constant only where it has no colour or eight, but nothing goes from the lists of this line, whose changes stand in every degree, as this arc had first said; and the two scalars of the letters that can give mass, with a value each, make a law that done twice is three times the electric charge, as it must be.”  
-`B2093_if_the_second_distinction_is_threefold_three_of_five_letters_carry_it_and_no_other_number_and_it_leaves_no_coloured_scalar_that_could_let_matter_decay_and_two_scalars_that_give_mass_make_a_law_that_done_twice_is_the_electric_charge/FINDINGS.md`
+**PROVED — `B2095`** (2121 words, 0 locks)  
+“FIVE LETTERS, TWO OF THEM TURNED, AND FOUR DIMENSIONS, BY ONE LINE (PROVED; agy-002's, made again by main; data-free): if the turn along a closed odd history takes m of N letters to their opposites and nothing else acts on them, nothing has an anomaly in (N - 3)/2 + max(0, m/2 - 1) numbers of further dimensions for odd N and even m, in (N - 2)/2 + max(0, (m - 3)/2) for even N and odd m, and in endlessly many otherwise; so exactly one is left in four cases, five letters with none or two turned, and it is four, and four letters with one or three turned, and it is two; if the turn is one of the force's own moves and does something only five letters with two turned are left; what there is then is the force of the Standard Model, three whole families with each state once, and among 100 scalars five doublets that can give mass, the simplest with no coloured partner of its own, and three coloured triples; if something else runs along the history seven letters do as well; strictly counted fourteen choices and no number beside the plain theory's eight and three, fifteen beside twelve and three to the fuller end; the measure stands only up to a sign, and no relation of the strengths is left.”  
+`B2095_if_the_turn_alone_acts_on_the_letters_and_is_one_of_the_forces_own_moves_exactly_one_number_of_further_dimensions_is_left_for_five_letters_with_two_of_them_turned_and_in_no_other_case_and_it_is_four/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  
 “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.”  

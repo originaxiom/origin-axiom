@@ -98,7 +98,9 @@ def test_the_plan_of_2026_10_29_is_a_labelled_dated_document_off_the_list():
     assert text.split("\n")[2].startswith(label)
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     line = [l for l in readme.split("\n") if plan in l]
-    assert len(line) == 1 and "a dated document of the working record" in line[0]
+    # CHANGED 2026-12-26 (main's M176): the README named this page as the plan, dated. It was run and ended without support, and the README
+    # names the plan of 2026-12-01 now
+    assert line == [] and "docs/THE_ROADMAP_2026-12-01.md" in readme
     planted = text.replace(label, "*", 1)
     assert not planted.split("\n")[2].startswith(label)
 

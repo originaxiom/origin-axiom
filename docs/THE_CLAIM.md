@@ -1,5 +1,8 @@
 # THE CLAIM — what is proved, in the proof-form it is actually proved in
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the statement of one frame, F-MC on the figure-eight, as of 2026-08. The channel it calls live has been used up (`docs/CROSSING_REQUIREMENTS.md`). Today: the foundation's own claim is PF5 in `GENESIS.md` § 1; where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
+
 *One page. Every load-bearing statement cites a banked arc. Registered 2026-08-10 (B1014); the
 owner's directive: state the theorem we have, not the theory we lack.*
 

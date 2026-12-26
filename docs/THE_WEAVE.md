@@ -48,7 +48,7 @@ From `docs/dossiers/the_weave_2026-10-07/`:
 - **READING (GENESIS FK14).** The three generations are this triplet.
 - **OPEN.**
   - What each line carries: a whole generation, 5̄ + 10.
-  - Which moves are in the weave: GENESIS GM5b, the sign, and GM5c, the swap.
+  - Which moves are in the weave: GENESIS GM5b, the sign, and GM5c, the swap. *[2026-12-26: inverse moves are adopted and generate the sign (GENESIS v1.48); the swap is carried as an act, and GM5c is open still (v1.65)]*
 
 ## Where the rule is kept
 
@@ -201,7 +201,7 @@ From `docs/dossiers/the_weave_2026-10-07/`:
 - Majorana masses for the triplet live in Sym² T = 1 + 2 + 3. Along RRL, TM1's own neutrino-side symmetry, no vacuum is
   fixed; along RL, L, R the spectra are rigid and degenerate — excluded by the two measured splittings. **The weave's
   group fixes no neutrino mass**; with B1611, B1612, B1615, no flavour value at all. *(Audited 2026-10-15, B1655: along the four elements tested, where the central phases are physical; B1620 finds 16 Sym²-viable subgroups.)*
-- **The owner's rulings of 2026-10-08** (relayed by the SM seat, recorded on GENESIS v1.33): even ticks observed (GM5c);
+- **The owner's rulings of 2026-10-08** *[2026-12-26: of these, that even ticks are what is observed is no ruling any more (GENESIS v1.65), and positivity is no rule on states (v1.48)]* (relayed by the SM seat, recorded on GENESIS v1.33): even ticks observed (GM5c);
   Λ a tagged working postulate, results "given Λ" (FK11); flat counts only (FK10); positivity kept (GM5d).
 
 ## Main's addition: the weave at τ = ω (B1617, NEGATIVE as sealed; the owner's tagged postulate, GENESIS v1.34)
@@ -320,7 +320,7 @@ principle leaves. This arc takes every subgroup of the weave's group as a possib
 
 - **The SM seat's W50, verified on main.** The inner automorphisms by a and by b are not moves of the ruled weave:
   ⟨L, R⟩ ≅ B₃ meets Inn(F₂) only in ⟨Δ⁴⟩ (to length 12: 1,944 relators, 196 + 196 words for conj(a b⁻¹ a⁻¹ b), none for
-  conj(a) or conj(b)). They enter only with the sign or the swap, both ruled out. So T-TAU-ONLY-PERMUTATION, B1617's
+  conj(a) or conj(b)). They enter only with the sign or the swap, both ruled out. *[2026-12-26: no longer: the sign is generated (v1.48) and the swap is open (GM5c)]* So T-TAU-ONLY-PERMUTATION, B1617's
   order-48 residual and B1630's single line at i hold where the inner automorphisms act, not on the ruled branch.
 - **On the ruled branch the modulus breaks the weave's group.** The residual on T is four scalars at a generic τ, cyclic of
   order 8 at i (a plane containing the clock's line, a line in the letter lines' span) and cyclic of order 12 at ω (three
@@ -871,7 +871,7 @@ found with B1635's sealed instrument.
 - **The two ingredients, verified on main (B1725, PROVED).**
   - The web seat's census on main's frame reproduces exactly. With a lepton factor of 3 and a fixed reading rule, the six
     charged-fermion ratios come out within 1.3–1.5, better than 99.7% of random hierarchies.
-  - With the reading free per sector they sit at the bar (0.97%). The reading rule and the factor 3 are now the things
+  - With the reading free per sector they sit at the bar (0.97%). The reading rule and the factor 3 are now the things *[2026-12-26: and since: with the exact norms of the end the six fail (B1838); the line rests (`docs/THE_PATH.md`)]*
     to derive.
 
 ## Spontaneous breaking is not a hand-pick (adopted 2026-10-24)

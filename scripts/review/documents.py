@@ -37,16 +37,16 @@ READINGS = "docs/progress/DOCUMENT_READINGS.md"
 REVIEWS = "docs/progress/REVIEWS.md"
 FROM, EVERY = 100, 10                                      # the first reading is Review 100's, then every tenth
 WORDS = ("current", "mended", "owed", "retired")
-# the rooms of step 7b, with the documents where they stand today; a folder ends in "/" and is read as one
+# the rooms of step 7b, with the documents where they stand today; a folder ends in "/" and is read as one. Retired pages are in none (2026-12-26)
 ROOMS = {
     "claims": ("CLAIMS.md", "docs/THEOREM_LEDGER.md", "docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md"),
-    "the chain": ("GENESIS.md", "docs/THE_FRAMEWORK.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_SM_VERDICT.md", "docs/THE_WEAVE.md"),
-    "the negatives": ("docs/THE_LADDER.md", "docs/RETRACTED_PHRASES.md"),
-    "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/TOOLBOX.md", "docs/COMPUTE_THE_PROGRAM.md",
+    "the chain": ("GENESIS.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_WEAVE.md", "docs/TOTAL_INPUTS_SCOREBOARD.md"),
+    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md"),
+    "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/progress/REVIEW_TEMPLATE.md",
                "docs/BANKING_PROTOCOL.md"),
     "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),
-    "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/RECOGNITION.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md", "docs/THE_CLAIM.md", "ROADMAP.md",
-                                        "docs/ROADMAP.md", "docs/MASTERPLAN.md", "docs/CAMPAIGN_STATUS.md"),
+    "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md", "docs/THE_ROADMAP_2026-12-01.md",
+                                        "docs/CAMPAIGN_STATUS.md"),
     "logs": ("CHANGELOG.md", "PROGRESS_LOG.md"),
 }
 HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)

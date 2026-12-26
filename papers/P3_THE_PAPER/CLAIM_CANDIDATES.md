@@ -8,7 +8,7 @@ the field is **absent on 828 of 1440 settled arcs — 58%** —
 so a sweep reading it treats *declared false* and *never declared* identically. B1210 corrected
 wrong flags; this rebuild stops the base depending on the flag at all.
 
-**POOL = declared-law (168) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 800 arcs.**
+**POOL = declared-law (170) ∪ on-a-synthesis-surface ∪ law-vocabulary (165) = 802 arcs.**
 The vocabulary criterion adds **68 arcs neither the flag nor any surface reaches**.
 
 **Two-sided control, run before the criterion was used**: declared-law arcs score
@@ -665,7 +665,7 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B1825` | NEGATIVE | S | | THE NINE FROM ONE ADDRESS (THE FINAL ATTACK's Step B, P-495; sealed fa25925fc; NEGATIVE as sealed: NO SUPPORT): within the refined census's reach (266 lines of orders 1-1… |
 | `B1829` | PROVED | S | | GENESIS v1.61 (the owner's ruling on P-577, 2026-11-03, 'agreed' to the owner's own tiered-bar proposal as main assessed it): where the joint look count applies, level 1 … |
 
-## UNASSIGNED — needs an editorial call (186)
+## UNASSIGNED — needs an editorial call (188)
 
 | arc | verdict | tier | disposition | claim |
 |---|---|---|---|---|
@@ -701,6 +701,8 @@ could not see). **Disposition** stays empty — **IN** / **SUP** / **OUT** is an
 | `B2090` | PROVED | L | | THE COUNTS NEED NO SPACE (PROVED; the formula is Brown's, known mathematics; main under seal and the closed line blind; data-free): for a closed odd history taken as word… |
 | `B2091` | PROVED | L | | ONE TURN, AND ONE DISTINCTION FOR MOST OF THE LIST (PROVED for its theorems; main under seal, found blind by sm3 and, for groups of changes, by agy-exp; data-free): the m… |
 | `B2092` | PROVED | L | | WHAT STANDS IF NOTHING IS CHOSEN (PROVED; sm2's, at the author's question; checked hostilely by agy-002; main's proof was under seal; data-free): for every closed odd his… |
+| `B2094` | PROVED | L | | ONE TURN CAN HOLD BOTH DISTINCTIONS, IF IT IS NOTHING ONLY WHEN DONE SIX TIMES (PROVED; main under seal, agy-exp blind with a proof for every order; data-free): on a clos… |
+| `B2095` | PROVED | L | | FIVE LETTERS, TWO OF THEM TURNED, AND FOUR DIMENSIONS, BY ONE LINE (PROVED; agy-002's, made again by main; data-free): if the turn along a closed odd history takes m of N… |
 | `B875` | PROVED | V | | The solo seat's TRIALITY-TILING THEOREM verified on this seat's fully independent build, three legs in one reproducer: (1) skeleton at 30 digits -- kernels (46,46,46) at … |
 | `B1336` | NEGATIVE | V | | I-26'S UNTOUCHED HALF PAID, AND THE ANSWER IS ABELIAN OR NOTHING. The identification ledger records that naming the surviving gauge group -- the centralizer of rho(pi_1) … |
 | `B24` | NEGATIVE | S | | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived.… |

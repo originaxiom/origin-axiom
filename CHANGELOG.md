@@ -1,5 +1,14 @@
 # Changelog
 
+## S310s TWO WAYS TO THREE AND TWO; THE ARGUMENT WRITTEN AGAIN; THE FRONT DOOR (B2094, B2095; P-936, P-937, P-885) (2026-12-26)
+
+- **B2094** (PROVED; main under seal, agy-exp blind, M130, row 2322, with the proof for every order): closed with an axis of order three the turn is nothing only when done six times and holds both distinctions; the Standard Model's force and one whole generation; no other order; the single tick closes flat just so; one family where there were three.
+- **B2095** (PROVED; agy-002's, M159, row 2320, made again by main): for a turn that is one of the force's own moves and does something to the letters, with nothing else acting on them, exactly one number of further dimensions is left for five letters, two of them turned, and in no other case; four; the Standard Model's force and three whole families. For other turns four letters and two dimensions come in, and with something else along the history seven letters.
+- **`docs/THE_ARGUMENT.md`** written again around B2095: fourteen lines and no number, fifteen to the fuller end, beside eight and three and twelve and three, by agy-002's strict count and one line more; the ways for the turn side by side.
+- **P-937:** agy-exp's own note (row 2321): the law done twice as the cost leaves two numbers of 2,618, and the history does not say it.
+- **The front door** (the builder's four patches, read line by line): README, INDEX and the reading list lead to where the work stands; ten old pages are retired at their heads; 62 overtaken sentences carry their correction; the gate `spent-stamps`, the 67th.
+- Notes M50 (sm2, hostile, the whole page), M55 (sm3, hostile, B2095), M160 (agy-002, hostile, B2094), M131 (agy-exp), M177 (the builder). Rows 2320 to 2322. Pins moved.
+
 ## S310r ONE SENTENCE TAKEN BACK, AND A WAY BETWEEN THE TWO LANGUAGES (B2089, B2093; P-936, P-937) (2026-12-26)
 
 - **B2093 corrected** after sm3's hostile reading (M53, row 2318): the threefold phase takes nothing off this line's lists of scalars; the title had said so. Theorem 1 moves the choice and does not remove it. Quarks hear the phase, leptons do not. Mended in the law map, the path and the argument; entered in the ledger of errors.

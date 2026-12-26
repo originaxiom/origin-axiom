@@ -1,0 +1,49 @@
+{
+ "id": "B2095",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2082",
+  "B2085",
+  "B2091"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002's theorem and strict counts (M159, row 2320; expectations first); main's own program and proof, the turns that are none of the force's own moves, and the line that nothing else runs along the history, which the count had let go"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2085's one algebra with N letters on a closed odd history with no axis on which just three waves with a direction stand; matter is what is odd and stands among the changes of places",
+  "object": "in how many numbers of further dimensions nothing has an anomaly, for every N and every number m of letters that the turn takes to their opposites",
+  "reach": "class",
+  "hypotheses": "exactly one number of further dimensions is to be left; nothing but the turn acts on the letters along the history; for the headline, the turn is an element of SU(N) and does something to the letters"
+ },
+ "claim_one_line": "FIVE LETTERS, TWO OF THEM TURNED, AND FOUR DIMENSIONS, BY ONE LINE (PROVED; agy-002's, made again by main; data-free): if the turn along a closed odd history takes m of N letters to their opposites and nothing else acts on them, nothing has an anomaly in (N - 3)/2 + max(0, m/2 - 1) numbers of further dimensions for odd N and even m, in (N - 2)/2 + max(0, (m - 3)/2) for even N and odd m, and in endlessly many otherwise; so exactly one is left in four cases, five letters with none or two turned, and it is four, and four letters with one or three turned, and it is two; if the turn is one of the force's own moves and does something only five letters with two turned are left; what there is then is the force of the Standard Model, three whole families with each state once, and among 100 scalars five doublets that can give mass, the simplest with no coloured partner of its own, and three coloured triples; if something else runs along the history seven letters do as well; strictly counted fourteen choices and no number beside the plain theory's eight and three, fifteen beside twelve and three to the fuller end; the measure stands only up to a sign, and no relation of the strengths is left.",
+ "weave_or_thread": "weave (every closed odd history with no axis on which just three stand; no run picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "five letters, two turned, and four further dimensions",
+   "scope": "if the turn alone acts on the letters, is one of the force's own moves, and exactly one number of further dimensions is to be left",
+   "by": "the theorem; agy-002, M159"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "the force of the Standard Model and three whole families",
+   "scope": "matter as the odd changes of places, with the clause about sorts",
+   "by": "section 2"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that exactly one number of further dimensions is left, that the turn is one of the force's own moves, and that nothing else acts on the letters",
+   "scope": "lines 4, 10 and 11 of the argument",
+   "by": "What stands against it, 1 to 3"
+  }
+ ],
+ "opens_frame": false
+}

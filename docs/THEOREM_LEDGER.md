@@ -1,5 +1,7 @@
 # THE CHAIN — the forced core as an axiom→theorem ledger (B758)
 
+> *[2026-12-26: this is the chain of one frame, F-MC on the figure-eight; its last link is C57 (2026-09-17). Theorems since then are in `docs/THEOREM_REGISTRY.md`. Whether it is closed or brought up is open (P-885).]*
+
 > **Foundations: `../GENESIS.md` is canonical (v1.1, 2026-10-02, B1454).** Part I's links C1–C6 are the *words route*;
 > their canonical IDs are in GENESIS §9 (C3 → PF2, C4 → GM4, C5 → SE2, C6 → the root). These C-numbers are not
 > `CLAIMS.md`'s C-numbers.

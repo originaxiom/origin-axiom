@@ -81,7 +81,8 @@ def test_sweep1_claims_md_counts():
     # 231 lines when the sweep was made.  B1878 (2026-11-11) added two dated notes at the owner's ruling on the goal, nine lines,
     # and no line of the ledger itself changed; the four counts below are as they were.  (The full suite on a fresh clone caught
     # this pin the same day.)
-    assert len(t.splitlines()) == 240
+    # 2026-12-26 (main's M176): two lines more, a dated note at the head that says where theorems are since; no line of the ledger changed
+    assert len(t.splitlines()) == 242
     lines = lambda term: sum(1 for l in t.splitlines() if re.search(re.escape(term), l, re.I))
     occ = lambda term: len(re.findall(re.escape(term), t, re.I))
     for term, n in (("base rate", 0), ("prereg", 0), ("control", 3), ("generic", 4)):

@@ -1,5 +1,8 @@
 # COMPUTE THE ENTIRE PROGRAM — the defined term, and the protocol before any important probe
 
+<!-- doc-currency: frozen -->
+> *[2026-12-26: of this page the protocol of § 2 is in force (`WORKING_RULES.md` § 0). The rest is kept as written, and is a state of nothing today.]*
+>
 > **FROZEN 2026-11-04 (the owner's ruling of 2026-11-04 ('i aprove all your recomendations'), P-335).** Kept as written. Its principle — compute over the object as full relations, never a single manifold — now lives in docs/THE_WEAVE.md and the never-freeze-the-weave rule; a rewrite would duplicate them.
 
 **Standing and binding. Owner directive, 2026-08-09:** *"always when I say 'we should compute

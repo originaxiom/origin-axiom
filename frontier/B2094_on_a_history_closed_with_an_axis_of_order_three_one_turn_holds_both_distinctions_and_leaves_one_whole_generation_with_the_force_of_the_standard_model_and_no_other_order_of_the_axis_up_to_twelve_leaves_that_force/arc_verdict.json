@@ -1,0 +1,49 @@
+{
+ "id": "B2094",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": true,
+ "identifications": [],
+ "depends_on": [
+  "B2068",
+  "B2085",
+  "B2091"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-exp's blind answer, with the proof for every order that is theorem 4 (M130, row 2322; expectations first); the lemma proved by hand and the ways run by main"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "B2085's one algebra with five letters on a closed odd history closed with an axis of order n, so that the turn is nothing only when done 2 n times; matter is what is odd and stands among the changes of places",
+  "object": "what such a turn may do to the five letters, and what stands then",
+  "reach": "class",
+  "hypotheses": "the measure stands on the history itself; something charged stands at the point; nothing has an anomaly in four further dimensions"
+ },
+ "claim_one_line": "ONE TURN CAN HOLD BOTH DISTINCTIONS, IF IT IS NOTHING ONLY WHEN DONE SIX TIMES (PROVED; main under seal, agy-exp blind with a proof for every order; data-free): on a closed odd history closed with an axis of order n, with the measure standing on the history itself, something charged and no anomaly in four further dimensions, all letters are alike if there is no axis and matter stands three times; with an axis every product of letters stands once, and the letters are all alike, or for n above two three alike and two that turn as the directions do, or for n = 3 any way that multiplies to one; so an axis of order three and no other leaves the force of the Standard Model, with the cube of the turn odd and even and its square threefold on three letters; one whole generation, each state once; 45 of the 129 changes of the letters stand and none with the colour of a quark; the single tick closes flat with just this axis; the price is one family where there were three.",
+ "weave_or_thread": "weave (every closed odd history closed with an axis, whatever the run; the tick is one of them and is not picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "an axis of order three, for the force of the Standard Model",
+   "scope": "if the measure stands on the history itself, something charged stands and nothing has an anomaly in four further dimensions",
+   "by": "theorem 4; agy-exp, M130"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "three letters and two",
+   "scope": "one of seven ways at order three; the only one if some letters carry one and the same threefold part and the others none",
+   "by": "theorem 2 and the table"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "the axis",
+   "scope": "the plain closing of a history has none",
+   "by": "What stands against it, 1"
+  }
+ ],
+ "opens_frame": false
+}

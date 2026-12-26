@@ -1,5 +1,7 @@
 # Working rules (binding; read before computing)
 
+> *[2026-12-26: the block below is of 2026-08-25 and is kept as written. Where things stand is in `docs/THE_PATH.md` and `docs/THE_ARGUMENT.md`.]*
+>
 > **Currency (2026-08-25, as of B1142).** The **value verdict is closed disjoint from every route
 > tested** — ten honest negatives (periods, natural forms, coupling, coincidence, regulators, and
 > B1140's spacetime-branch 64 *by structure*); no SM dimensionless value is emitted, and Gate 5 +
@@ -20,15 +22,21 @@
 **Binding.** An *important probe* is any cell that could produce a claim, a negative, or a lead
 closure.
 
-1. **`docs/COMPUTE_THE_PROGRAM.md`** — the defined term and the pre-compute protocol P0–P6.
-   *"Compute the entire program"* means **compute over the object as FULL RELATIONS** — member,
-   ends, class, sisters, both rows, child, faces, axioms — **never as a single manifold**.
-2. **`docs/THE_LADDER.md`** — what the programme does not yet contain, graded
-   BLIND / HOLE / BROKEN / BOUNDED / OPEN. **Before writing "the object does not supply X",
-   find X there.** Not present ⟹ the honest words are **"not checked"**.
-3. **`docs/THE_FRAMEWORK.md`** — what it does contain, assembled.
-4. **`docs/THE_CAMPAIGN.md`** — the **order** the ladder is executed in, its entry conditions and
-   its stop rules. A rung is not worked out of order without a stated reason.
+**The reading list since 2026-12-26** (register row P-885):
+
+1. **`docs/MAIN_GOAL.md`** — the goal, and the author's order: structure and count first.
+2. **`docs/THE_PATH.md`** — **find your question there before a computation is opened.** If it repeats something in the column
+   "never repeat", stop. If it has no row, add the row first. It says where each step of the plan stands; the plan is
+   `docs/THE_ROADMAP_2026-12-01.md`. **Before writing "the object does not supply X", find X there** and in `GENESIS.md` §§ 7
+   and 8. Not present ⟹ the honest words are **"not checked"**.
+3. **`docs/THE_ARGUMENT.md`** — what the line in work has (the closed histories, B2064 to B2093), everything it puts in, and where it is weak.
+4. **`GENESIS.md`** — the foundations, each with its status. New work singles out no knot and no history (P-893).
+
+**The pre-compute protocol P0–P6 holds as before:** `docs/COMPUTE_THE_PROGRAM.md` § 2, on a page that is otherwise frozen since
+2026-11-04. It asks that one compute over the whole, in full relations, and never over a single manifold.
+
+*Until 2026-12-26 this list had `docs/COMPUTE_THE_PROGRAM.md`, `docs/THE_LADDER.md`, `docs/THE_FRAMEWORK.md` and `docs/THE_CAMPAIGN.md`, all of 2026-08. They are
+kept as the record of that time and are not a state of anything now.*
 
 *Banked as B983 (the grounding) and B984 (the `doc-currency` gate that keeps these current).*
 
@@ -113,7 +121,7 @@ Deep material: `GOVERNANCE.md` (the constitution), `METHOD.md`,
     genuine that slipped. The positive twin of the negatives-hunt.
 11. **Attribution and privacy.** Commits as `originaxiom`; no AI mentions in
     anything public-facing; scrub sandbox paths from committed files. After
-    every merge to `main`: `git push codeberg main` (the mirror).
+    every merge to `main`: the mirror on the author's own drive (Review 66, 2026-10-21; it was `codeberg` before).
 12. **Report faithfully.** Negatives bank as computed facts with their
     discriminating computation in-sandbox (never asserted/cited/proxied);
     an unearned negative is as bad as numerology. Don't stop and celebrate

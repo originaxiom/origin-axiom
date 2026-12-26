@@ -94,29 +94,11 @@ def newest_arc_cited(path: pathlib.Path) -> int:
 # the set changes without the lock being edited. (Until 2026-10-01 this comment named a lock,
 # `test_b984_doc_currency.py`, that did not exist and never had: nothing stopped the set from
 # growing. ERROR_LEDGER E84; B1437.)
+# 2026-12-26 (main's M176): nine debts stood here, the oldest since 2026-08-09. Six pages are retired at their heads and frozen (TOOLBOX, COMPUTE_THE_PROGRAM,
+# GUT_REQUIREMENTS_LEDGER, THE_FRAMEWORK, THE_LADDER, THE_SM_VERDICT); WORKING_RULES has its reading list brought up. Two are left.
 DECLARED_DEBT = {
-    "docs/TOOLBOX.md": ("declared 2026-08-09 (B984); Review 56 (R56-7, 2026-09-09): the read-first toolset is docs/TOOLBOX_LIVE.md (its own currency gate) -- this file is the frozen historical toolbox; 613 arcs stale. The owner's own protocol "
-                        "says read the toolset before any important probe, so this is the "
-                        "highest-priority debt on the board.", "2026-08-09"),
-    "CLAIMS.md": ("declared 2026-08-09 (B984): 129 arcs stale. Gate 5 governs what may enter, "
-                  "not whether it is current; the cascade layer (B860-B873) is absent.",
-                  "2026-08-09"),
-    "docs/THEOREM_LEDGER.md": ("declared 2026-08-09 (B984): 63 arcs stale.", "2026-08-09"),
-    "docs/GUT_REQUIREMENTS_LEDGER.md": ("declared 2026-08-09 (B984); Review 56 (R56-6, 2026-09-09): SUPERSEDED IN SUBSTANCE by docs/TOE_REQUIREMENTS_LEDGER.md (B1304) -- read that first; 31 arcs stale, just over "
-                                        "tolerance.", "2026-08-09"),
-    # The five below were UNMASKED on 2026-10-01 (B1437), not newly stale: each cited another seat's arc number
-    # and so read as lag zero. The lags are the ones measured on the day the mask came off. The reads are lead L232.
-    "docs/COMPUTE_THE_PROGRAM.md": ("declared 2026-10-01 (B1437): newest own citation B1153, 202 arcs stale when "
-                                    "unmasked. The protocol document.", "2026-10-01"),
-    "docs/THE_FRAMEWORK.md": ("declared 2026-10-01 (B1437): newest own citation B1235, 120 arcs stale when unmasked. "
-                              "Still says 'no canonical arrow' against B1341; named in L231.", "2026-10-01"),
-    "docs/THE_LADDER.md": ("declared 2026-10-01 (B1437): newest own citation B1322, 63 arcs stale when unmasked.",
-                           "2026-10-01"),
-    "docs/THE_SM_VERDICT.md": ("declared 2026-10-01 (B1437): newest own citation B1322, 63 arcs stale when unmasked. "
-                               "Predates the tower's generation count (B1427), the non-lifted census (B1432) and the "
-                               "architecture census (B1434).", "2026-10-01"),
-    "WORKING_RULES.md": ("declared 2026-10-01 (B1437): newest own citation B1307, 66 arcs stale when unmasked. "
-                         "Binding for every seat.", "2026-10-01"),
+    "CLAIMS.md": ("declared 2026-08-09 (B984): goes to P70, newest result B904; a line at its head says where theorems are since. To be closed or brought up (P-885).", "2026-08-09"),
+    "docs/THEOREM_LEDGER.md": ("declared 2026-08-09 (B984): the chain of frame F-MC, last link C57; a line at its head says so. To be closed or brought up (P-885).", "2026-08-09"),
 }
 
 

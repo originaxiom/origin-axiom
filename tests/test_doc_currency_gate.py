@@ -32,15 +32,8 @@ def test_the_gate_is_registered():
 def test_the_declared_debt_set_is_pinned():
     """A debt may be added or paid only by editing this list in the same commit: the set cannot grow unseen."""
     assert sorted(_dc().DECLARED_DEBT) == [
-        "CLAIMS.md",
-        "WORKING_RULES.md",
-        "docs/COMPUTE_THE_PROGRAM.md",
-        "docs/GUT_REQUIREMENTS_LEDGER.md",
+        "CLAIMS.md",                          # 2026-12-26 (main's M176): nine stood here; six are retired and one is brought up
         "docs/THEOREM_LEDGER.md",
-        "docs/THE_FRAMEWORK.md",
-        "docs/THE_LADDER.md",
-        "docs/THE_SM_VERDICT.md",
-        "docs/TOOLBOX.md",
     ]
 
 

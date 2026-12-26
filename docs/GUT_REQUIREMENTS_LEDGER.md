@@ -1,5 +1,8 @@
 # THE GUT REQUIREMENTS LEDGER — what a grand unified theory must satisfy
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the requirements as written on 2026-08-08. Today: `docs/TOE_REQUIREMENTS_LEDGER.md`.
+
 *Companion to `SM_SPECIFICATION_LEDGER.md`, one level up. Same purpose: the programme
 says "the GUT chain", "skipping SU(5)", "not Pati–Salam" — but had never written down what
 a GUT is actually required to satisfy. Written 2026-08-08 (B952).*

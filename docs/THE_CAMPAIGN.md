@@ -1,5 +1,8 @@
 # THE CAMPAIGN — the ordered execution of the ladder, registered so it cannot be skipped
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the order in which the ladder was to be climbed, of 2026-08-09. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 **Registered 2026-08-09 at the owner's direction:** *"we should execute X1–X32 according to the
 order you recommended — let's make sure we don't skip that plan."*
 

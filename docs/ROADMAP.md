@@ -1,3 +1,6 @@
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the tier map to Review 52 (2026-08-28). Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 > **Two roadmaps exist, and they are different documents — not copies.** This one is the
 > **tier map** (*from the object to the goal*: Tier 0 the object, Tier 1 internal completeness,
 > Tier 2 identification, Tier 3 the physics walls, Tier 4 the goal). The **phase ladder** —

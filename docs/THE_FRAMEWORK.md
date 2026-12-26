@@ -1,5 +1,8 @@
 # THE FRAMEWORK — the whole thing, put together
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the assembly on one knot, the figure-eight, through B1101 (2026-08-20). Several of its sentences have been refuted since. Today: the foundations in `GENESIS.md`; where the work stands is in `docs/THE_PATH.md`, and the argument in work in `docs/THE_ARGUMENT.md`.
+
 **Assembled 2026-08-08 on the mature corpus; read whole and rewritten against the full
 record through B1101 (2026-08-20, the closing campaign's first phase).** Supersedes
 `ROADMAP_TOE.md` (2026-07-08), which was written **before** the cascade campaign and
@@ -385,7 +388,7 @@ is one stratum in a saturating, exhaustively-enumerated list, arrived at by comp
 object's own hyperbolic holonomy with its own defining 3-dimensional representation.
 
 **Priced honestly, twice.** *(i)* The class itself is one choice among the twenty found —
-**≈4.3 bits (log₂20), with no dynamical mechanism selecting A2 over the other
+**≈4.3 bits (log₂20) *[2026-12-26: 0 since B1112: it is the one landing that needs no inserted choice]*, with no dynamical mechanism selecting A2 over the other
 nineteen claimed.** *(ii)* What lands there was computed separately (B1100): the 27's
 branching under the surviving symmetry is **exact** — the joint weight table tiles to 27
 exactly, six spin-1 triplets and nine singlets, matching the trinification pattern
@@ -490,11 +493,11 @@ independently derived in four different languages:
   all. The U(1) charge direction turns out to grade the *family* of twisted doubles
   itself, not any internal quantum number of one closed member of it.
 
-**THE LOCATION THEOREM. One theorem, four languages, and a single sentence covers all of
+**THE LOCATION THEOREM. One theorem, four languages *[2026-12-26: four theorems with one conclusion, none derived from another (B1105)]*, and a single sentence covers all of
 them: on any closed assembly this object can build, chirality and charge are structurally silent — not
 merely small, not merely unbalanced, but undefinable, by mechanisms that are topological,
 geometric, algebraic-rule-level, and representation-theoretic in turn. The free half is
-real, and it is not unobservable — it is *edge-observable, and only edge-observable*
+real, and it is not unobservable — it is *edge-observable, and only edge-observable* *[2026-12-26: retired by B1095: spectrally invisible, visible in where a state sits]*
 (B1085): the boundary-localized spectrum differs from the bulk (five states bind one way,
 six the other, digit-exact reproduction across window sizes), and sweeping the cut's own
 phase changes exactly what localizes. Where the closed-assembly negative lifts, positively
@@ -553,7 +556,7 @@ with CS = 0 — was verified once by cross-check (B1012) and has now been rebuil
 time, entirely independently, as line one of the object's own 2+1-dimensional gravity
 theory (B1088, below): three independent derivations of the same one-term action.)* *[2026-09-02: a second, independent and cheaper mechanism is banked as B1022 C1 — the weight ledger under g → k²g: hyperbolic geometry is scale-covariant, so no internal relation is weight-inhomogeneous on ANY face; "a shape has no size". It owes no normalisation and reaches faces the Gukov split does not.]*
 **∂S/∂k = −CS identically, so the object's blindness to k is EQUIVALENT to its
-amphichirality** (B1012): no deeper eigenvalue, face, or control can ever bear on k;
+amphichirality** (B1012) *[2026-12-26: refuted: amphichirality gives CS = 0 or ¼, and CS = 0 does not give amphichirality (B1226)]*: no deeper eigenvalue, face, or control can ever bear on k;
 anything that fixes k comes from the observer or the bulk, and neither is computed.
 
 **Time, 4d, signature.** All the observer's: **no canonical arrow, no canonical 4d
@@ -776,7 +779,7 @@ catching itself.
 8. **The compression reading's own scrutiny.** The 0.000-bit-against-4.585-bit floor
    (Layer 4) is computed and stated in the open as conservative; nothing yet stress-tests
    how the floor itself was drawn.
-9. **L134 — the twelve exotic states per generation** (27 = 16+10+1). Quantum numbers are
+9. **L134 — the twelve exotic states per generation** *[2026-12-26: eleven (B970)]* (27 = 16+10+1). Quantum numbers are
    banked (the SM-quantum-numbered residue outside the 16 is empty, and no adjoint VEV
    can mass any 27 fermion); the mass *mechanism* for the exotics remains unaddressed.
 10. Strong CP; the mass hierarchy; neutrino mass. Not decided by any result in this
@@ -796,7 +799,7 @@ catching itself.
 13. **L160 — the three (ℤ/2)³'s, two-thirds one structure.** B766 proves γ₃ ≡ c (the
     being-Galois IS conjugation) and states γ₅ = √5's sign; B733 embeds the observer
     bits in B704's Galois cube (k = 2 forced, up to 3 with √−7). Open at exactly one
-    leg: **θ ↔ √−7**, plus B782-compatibility — the third leg is ABSENT by elimination
+    leg: **θ ↔ √−7** *[2026-12-26: closed by B1041, 2026-08-12]*, plus B782-compatibility — the third leg is ABSENT by elimination
     only, and elimination is not exhibition.
 
 *(Retired from this list since the last full pass: L138's scope — subsumed by the
@@ -913,7 +916,7 @@ candidate face is **retired**: Lane C's GUE-statistic zeros are the object's own
 density check killed the bridge (108 zeros against Laplace's own ≈75,000 at t = 130, a
 factor of 697 off). *(A further claim about that same spin lift — memo 28, THE SPIN
 PAYMENT: the Breath tick selects the spin structure — is ONE-BENCH only, cloud-seat,
-pending hostile verification here; flagged **PENDING**, not banked.)* Two fences hold
+pending hostile verification here; flagged **PENDING**, not banked.)* *[2026-12-26: since proved on two benches (B1141): the spin lift is assigned and not free]* Two fences hold
 through all of it, unmoved: the family count **three** stays an **exhibit** of E₈'s 27×3,
 never a forced count (B1033/B1138 — the object does not force E₈); and hypercharge's
 **direction** stays forced while its **normalisation** stays a convention (B991, B864

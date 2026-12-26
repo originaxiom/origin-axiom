@@ -4,8 +4,13 @@ A research programme that asks whether the structure of the Standard Model of pa
 principle, read as mathematics: **existence is what remains when cancelling to nothing cannot complete.** The programme
 turns that sentence into a grammar of two moves acting on a pair of counts. It studies the family of objects the grammar
 generates and the way they act together (the weave), and asks what that structure forces about particles and their
-parameters. At its root, selected by a stated criterion of the foundations, is the figure-eight knot complement: the
-hyperbolic 3-manifold the word LR builds.
+parameters.
+
+Since 2026-12-24 no single object of the family is chosen. The work is on histories of the moves that close up, each read as
+a three-dimensional space. What that line has, everything it puts in, and where it is weak is on one page,
+[`docs/THE_ARGUMENT.md`](docs/THE_ARGUMENT.md); it is an argument and not a result. Most of the earlier record is about one
+member of the family, the figure-eight knot complement, which is the hyperbolic 3-manifold the word LR builds. A stated
+criterion of the foundations and one choice single it out.
 
 This principle is a postulate: it is stated, not derived, as are the other two assumptions of the foundation's first layer
 (PF1 to PF3). Its wording is fixed in the foundation document, GENESIS, version 1.5.
@@ -21,7 +26,7 @@ nothing in this block is typed by hand.*
 |---|---|
 | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
 | the foundations | `GENESIS.md` (v1.70) of 2026-12-23 |
-| arcs with a verdict | 1790: 1278 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
+| arcs with a verdict | 1792: 1280 PROVED, 393 NEGATIVE, 106 OPEN, 13 RETRACTED |
 | points in the register | 937: 327 open (queued work, leads, and questions not yet decided), 610 closed |
 | the last review | Review 100 (2026-12-25), anchor `90764171f` |
 | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
@@ -31,10 +36,13 @@ nothing in this block is typed by hand.*
 
 | to | read |
 |---|---|
-| understand the programme, from its idea to where it stands, in plain words | [`docs/THE_PROGRAMME_SO_FAR.md`](docs/THE_PROGRAMME_SO_FAR.md), every line with its source and status |
+| see what the programme has now, on one page | [`docs/THE_ARGUMENT.md`](docs/THE_ARGUMENT.md): what is put in, what follows, and where it is weak |
+| understand the programme from its idea to 2026-10-30, in plain words | [`docs/THE_PROGRAMME_SO_FAR.md`](docs/THE_PROGRAMME_SO_FAR.md), every line with its source and status |
 | see the foundations, each item with its status | [`GENESIS.md`](GENESIS.md): the principle, the grammar, the generated states, the root, the frames, the forks, and what is not claimed |
 | see where it stands now | [`docs/CAMPAIGN_STATUS.md`](docs/CAMPAIGN_STATUS.md), its LATEST entries (the working record) |
-| see the plan | [`docs/THE_FINAL_ATTACK_2026-10-29.md`](docs/THE_FINAL_ATTACK_2026-10-29.md), the order of work chosen on 2026-10-30, a dated document of the working record |
+| see the goal and the plan | [`docs/MAIN_GOAL.md`](docs/MAIN_GOAL.md); the plan is [`docs/THE_ROADMAP_2026-12-01.md`](docs/THE_ROADMAP_2026-12-01.md), and [`docs/THE_PATH.md`](docs/THE_PATH.md) says where each question stands (both the working record) |
+| see everything that is put in, counted, beside the plain theory | [`docs/TOTAL_INPUTS_SCOREBOARD.md`](docs/TOTAL_INPUTS_SCOREBOARD.md) (the working record) |
+| find a document | [`docs/INDEX.md`](docs/INDEX.md) (the working record) |
 | find an open question, its disposition and its place in the queue | [`docs/POINT_REGISTER.md`](docs/POINT_REGISTER.md) (the working record) |
 | read the record's state on one generated page | [`docs/views/CONTEXT_RECOVERY.md`](docs/views/CONTEXT_RECOVERY.md) (a working index: it quotes the record's own lines) |
 | look up one arc | `python3 scripts/atlas/query.py card B1812`, or the folder `frontier/B1812_*/` |
@@ -73,7 +81,8 @@ python3 scripts/gates/gates.py      # the gates: the record's consistency, prove
 bash scripts/run_suite.sh           # every lock
 ```
 
-[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) describes the environment. The gates also run on every push.
+[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) describes the environment. The gates run on the machine that lands a change, before each
+landing; there is no continuous integration that runs them on a server.
 
 ## Provenance
 

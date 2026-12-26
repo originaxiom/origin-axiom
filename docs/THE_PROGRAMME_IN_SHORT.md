@@ -52,5 +52,5 @@ differ, `GENESIS.md` holds.*
 
 - The current state is generated at the top of the README at every landing (`README.md`).
 - The newest entries of `docs/CAMPAIGN_STATUS.md`, the open questions in `docs/POINT_REGISTER.md` and the order of work
-  chosen on 2026-10-30 (`docs/THE_FINAL_ATTACK_2026-10-29.md`) belong to the working record (§ 9 gives the state of
+  chosen on 2026-10-30 (`docs/THE_FINAL_ATTACK_2026-10-29.md`; it was run and ended without support, and the plan since is `docs/THE_ROADMAP_2026-12-01.md`) belong to the working record (§ 9 gives the state of
   2026-10-30).

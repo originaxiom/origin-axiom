@@ -4,7 +4,7 @@
 
 ## The question
 
-B2091 leaves two distinctions. Odd and even carries most of the argument. What parts three letters from two, the strong force from the weak, is another one, and lines 6 and 7 of `docs/THE_ARGUMENT.md` put it in twice: that something parts the letters, and that it parts them into three and two. *Is there a kind of distinction that can part five letters in no other way?*
+B2091 leaves two distinctions. Odd and even carries most of the argument. What parts three letters from two, the strong force from the weak, is another one, and lines 6 and 7 of `docs/THE_ARGUMENT.md`, as it stood then, put it in twice: that something parts the letters, and that it parts them into three and two. *Is there a kind of distinction that can part five letters in no other way?*
 
 ## What is put in
 
@@ -26,7 +26,7 @@ So a *twofold* distinction can part five letters as three and two or as four and
 
 **The work is done by the words 'alike, and the others not at all'** (sm3). Without them a phase of order three parts five letters in four ways, three and two, four and one, three and one and one, two and two and one, and a sign in two; so the sign is the narrower then. For a sign the words say nothing, for a threefold phase they are a choice. *So it is two lines as before: something parts the letters, and it is threefold and carried alike.*
 
-*Where.* The records of a closed odd history can carry a phase of order three just where three divides its trace (B2087): on L L L P, whose trace is three, and which has no other phases than these (B2092); on L F F F, L F L F F and without end. **Not on three ticks,** whose trace is four. *On L L L P every phase that the records can carry is threefold, so there the history would say it; but that history comes apart along a sphere, and is not known to have the three waves of the argument's line 11. On the others that have a threefold phase and are known to have them a sign is mostly at hand too* (sm3).
+*Where.* The records of a closed odd history can carry a phase of order three just where three divides its trace (B2087): on L L L P, whose trace is three, and which has no other phases than these (B2092); on L F F F, L F L F F and without end. **Not on three ticks,** whose trace is four. *On L L L P every phase that the records can carry is threefold, so there the history would say it; but that history comes apart along a sphere, and is not known to have the three waves of the argument's line 11 (now line 9). On the others that have a threefold phase and are known to have them a sign is mostly at hand too* (sm3).
 
 ## 2. What it leaves of a scalar that is a function (agy), and that it takes nothing off the lists (sm3)
 
@@ -54,7 +54,7 @@ Among the scalars that would change the law (B2088, section 6) two of the letter
 
 ## What stands against it
 
-1. **Why threefold?** Nothing here says it. It takes the place of *two and not four* by *three and not two.* Whether lines 6 and 7 become one is for a strict count.
+1. **Why threefold?** Nothing here says it. *(Since then, B2094: on a history closed with an axis of order three the turn itself is threefold, besides telling odd from even.)* It takes the place of *two and not four* by *three and not two.* Whether lines 6 and 7 become one is for a strict count.
 2. *All the same phase* is put in. With a phase and its opposite both, five letters can be parted into three, one and one, into two, two and one, or into four and one.
 3. That a scalar is a function on the history, and not a step, is a choice; as a step each stands once under every phase (B2092), and then nothing goes.
 4. It asks for a history whose trace three divides, and leaves out three ticks.

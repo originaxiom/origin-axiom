@@ -37,6 +37,7 @@
  "review-fires": "tests/test_b1461_governance_delta.py::test_review_fires_past_twice_the_period_unless_waived",
  "review-opened": "tests/test_review_opened.py::test_a_push_at_34_without_an_opened_block_is_refused",
  "seal-published": "tests/test_seals_of_today.py::test_a_hash_that_comes_with_its_text_is_refused",
+ "spent-stamps": "tests/test_spent_stamps.py::test_the_gate_refuses_one_more_row_held_for_a_review_that_is_over",
  "claim-labels": "tests/test_claim_labels.py::test_the_gate_refuses_a_claim_without_a_label",
  "documents-read": "tests/test_documents_read.py::test_the_gate_refuses_review_101_without_the_reading",
  "asked-and-in": "tests/test_asked_and_in_m169.py::test_the_gate_refuses_the_four_rows_as_they_stood",

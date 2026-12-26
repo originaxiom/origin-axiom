@@ -16,7 +16,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-FRONT = ["README.md", "ROADMAP.md", "docs/MAIN_GOAL.md", "docs/INDEX.md", "docs/CAMPAIGN_STATUS.md", "docs/MASTERPLAN.md"]
+FRONT = ["README.md", "docs/MAIN_GOAL.md", "docs/INDEX.md", "docs/CAMPAIGN_STATUS.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md"]     # 2026-12-26: ROADMAP and MASTERPLAN are retired
 
 
 def genesis_version(root: pathlib.Path) -> str | None:

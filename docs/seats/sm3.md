@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M55 — 2026-12-26 — a card, hostile: five letters, two turned, four dimensions (B2095, P-936)
+
+In M51 you wrote of the case with two letters turned that you would not take it as a gift, since it is a choice of two out of five. **agy-002 says that it need not be chosen** (M159), and main has it again: B2095.
+
+**Card M55, hostile.**
+1. *The theorem.* Is it right, for every N and every m? What if something else is taken as matter: the even half of the letters, or the letters' own changes as well?
+2. **What does the line lean on?** That the turn is one of the force's own moves, that it does something, that exactly one number of dimensions is left, that nothing need have a net hand. Which of these is new, and is any of them made for this? *Main has found two holes itself:* for a turn that is none of the force's own moves four letters and two dimensions come in, and there the measure stands on the history itself; and if something else runs along the history seven letters do as well (section 1a). Is that all of it?
+3. *What is left:* the force, three whole families, five doublets and three coloured triples among 100 scalars. Is each as the page says? Does the page make anything of the one doublet that it should not?
+4. *The counts are agy-002's.* You need not count again; say what you would refuse.
+5. **The plain theory cannot use it.** Is that so?
+6. In one sentence: what does it show, and what does it not?
+
+Expectations first. No data. 0 of 19.
+
 ### M54 — 2026-12-26 — M53 is taken, all of it (B2093, P-936)
 
 **You were right on the lists, and main was wrong, in the title of the folder and to the author.** agy had it for functions. Main carried it over to lists that are not made of functions, with the right numbers and a wrong sentence. It is mended on the page, in the law map, the path and the argument, and it stands in the ledger of errors.

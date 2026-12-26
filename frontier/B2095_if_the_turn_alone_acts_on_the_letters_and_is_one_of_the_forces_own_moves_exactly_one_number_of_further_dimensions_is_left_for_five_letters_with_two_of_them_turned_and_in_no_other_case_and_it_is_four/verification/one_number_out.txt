@@ -1,0 +1,13 @@
+3 letters: 0 turned: none; 1 turned: 2,6,10 and so on; 2 turned: none; 3 turned: 2,6,10 and so on
+4 letters: 0 turned: 4,8,12 and so on; 1 turned: 2; 2 turned: 4,8,12 and so on; 3 turned: 2; 4 turned: 2,4,8,12 and so on
+5 letters: 0 turned: 4; 1 turned: 2,6,10,14 and so on; 2 turned: 4; 3 turned: 2,6,10,14 and so on; 4 turned: 2,4; 5 turned: 2,4,6,10,14 and so on
+6 letters: 0 turned: 4,8,12,16 and so on; 1 turned: 2,6; 2 turned: 4,8,12,16 and so on; 3 turned: 2,6; 4 turned: 2,4,8,12,16 and so on; 5 turned: 2,4,6; 6 turned: 2,4,6,8,12,16 and so on
+7 letters: 0 turned: 4,8; 1 turned: 2,6,10,14,18 and so on; 2 turned: 4,8; 3 turned: 2,6,10,14,18 and so on; 4 turned: 2,4,8; 5 turned: 2,4,6,10,14,18 and so on; 6 turned: 2,4,6,8; 7 turned: 2,4,6,8,10,14,18 and so on
+8 letters: 0 turned: 4,8,12,16,20 and so on; 1 turned: 2,6,10; 2 turned: 4,8,12,16,20 and so on; 3 turned: 2,6,10; 4 turned: 2,4,8,12,16,20 and so on; 5 turned: 2,4,6,10; 6 turned: 2,4,6,8,12,16,20 and so on; 7 turned: 2,4,6,8,10; 8 turned: 2,4,6,8,10,12,16,20 and so on
+9 letters: 0 turned: 4,8,12; 1 turned: 2,6,10,14,18,22 and so on; 2 turned: 4,8,12; 3 turned: 2,6,10,14,18,22 and so on; 4 turned: 2,4,8,12; 5 turned: 2,4,6,10,14,18,22 and so on; 6 turned: 2,4,6,8,12; 7 turned: 2,4,6,8,10,14,18,22 and so on; 8 turned: 2,4,6,8,10,12; 9 turned: 2,4,6,8,10,12,14,18,22 and so on
+exactly one number of further dimensions (letters, turned, dimensions): [(4, 1, 2), (4, 3, 2), (5, 0, 4), (5, 2, 4)]
+   and the turn is one of the force's own moves: [(5, 0, 4), (5, 2, 4)]
+   and it does something: [(5, 2, 4)]
+   or the measure stands on the history itself: [(4, 1, 2), (4, 3, 2)]
+five letters, two turned: what stands {('places', 'odd', 1): 24, ('places', 'even', 2): 24, ('letters', 'odd', 0): 33, ('letters', 'even', 3): 32, ('places', 'even', 1): 24, ('places', 'odd', 2): 24, ('letters', 'even', 0): 32, ('letters', 'odd', 3): 32}
+   matter 48; the letters' own odd changes, which a clause has to shut out, 33 and 32

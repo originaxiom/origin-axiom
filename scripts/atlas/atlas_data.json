@@ -20335,6 +20335,31 @@
    "status": "banked",
    "domain": "quantum"
   },
+  "B2094": {
+   "slug": "on a history closed with an axis of order three one turn holds both distinctions and leaves one whole generation with the force of the standard model and no other order of the axis up to twelve leaves that force",
+   "motifs": [
+    "closing",
+    "coupling",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 8,
+   "status": "banked",
+   "domain": "topology"
+  },
+  "B2095": {
+   "slug": "if the turn alone acts on the letters and is one of the forces own moves exactly one number of further dimensions is left for five letters with two of them turned and in no other case and it is four",
+   "motifs": [
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "quantum"
+  },
   "B209": {
    "slug": "ktheory classical quantum boundary",
    "motifs": [

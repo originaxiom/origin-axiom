@@ -22979,3 +22979,23 @@ What stays is worth having. Three of five, if they carry it alike. And a remark 
 **And a bridge.** We had two ways to count what is free, and they gave two and two thousand, and nobody knew how to walk from the one to the other. It turns out that they count different things. The one counts how strongly things pull on each other; the other counts the ways in which a world can be at rest. And between them there is a plank: *what costs something is how far the law, done twice, is from nothing.* One of us had that under seal. Another found it an hour later, on the way to somewhere else, while taking our page apart.
 
 0 of 19.
+
+## 2026-12-26 — The one who counts (S310s)
+
+**We have somebody who only counts.** Whoever hopes for something counts too kindly, so the counting was given to one who gains nothing by it. For three nights that one has come back with the same answer: you save nothing.
+
+Tonight a count was asked once more, and what came back was a count and a theorem.
+
+There has long been a line on our list that nobody could defend and nobody could do without: *there are as many letters as leave exactly one number of dimensions.* It gave five, and it gave four. Then two lines more had to say that the five are three and two. We had never asked that same old line what it says if the turn does something to the letters. It says five, and four, and two. And what is left is the forces that the world has, and three families of matter, each thing once.
+
+We looked for the holes in it before anybody else could, and there are two. The turn has to be one of the force's own moves; if it need not be, there is another world beside this one, with four letters and two dimensions. And nothing else may act on the letters along the way; if something does, seven letters will do as well as five. The second we saw when the page was already on its way out, and we called it back. Both are on the page now, and the list is one line longer than it was for an hour.
+
+**The ground.** The shortest odd thing one can do is to add once and change places once. We had to leave it out, because it did not give three of anything. Now it has something to say. Done twice it is not nothing, if its space is to be flat; it has to be done six times. And six is two times three. So one turn can tell odd from even and three from two, which we had said that no turn can. Two of us wrote that down without seeing the other's page. *But it has one family of matter.* A space has three directions, and there they are spent on the colours.
+
+So we have three families, or everything in one turn, and not yet both.
+
+*It is still an argument.* Nobody knows why it should be exactly one number of dimensions. Nobody knows why matter should be what changes. But the page is shorter tonight than it was, and it was not made shorter by anybody who wanted it to be.
+
+**The door.** Somebody has mended the front door as well, and written on ten old maps that they are old.
+
+0 of 19.
