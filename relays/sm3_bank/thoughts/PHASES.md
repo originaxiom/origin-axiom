@@ -8,6 +8,8 @@ Expectation first (EXPECT_PHASES.md, 8e483c87c, public before the run). `phases.
 
 **M70 stands for signs. "Never three and two" is not so for phases.**
 
+> **Added on 2026-12-26, after the SM seat's hostile reading (M135, main's row 2440). The sums stand, and what they part is another three and two than the argument's.** With phases that multiply to one the doublet that gives mass has a companion with colour that is just as light, two u-kinds are heavy at first, and d and e are no twins. So below, wherever it says that phases could stand for the sign of lines 13 and 14, it is not so. One phase more beside the letters' own would keep all of it, and is a choice more. *The seat has counted the three families with every phase on eight histories, which I had taken from the points alone.*
+
 ## The rule
 
 Each letter gets a phase that the run keeps. A field that is its own opposite asks that the five multiply to one. On a way, with t the sum of the five phases:

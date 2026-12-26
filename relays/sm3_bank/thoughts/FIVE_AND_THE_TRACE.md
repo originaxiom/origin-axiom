@@ -49,7 +49,7 @@ On a short way that turns little, matter pushes hard, and it is turned round if 
 
 - **M70's "never three and two" was the signs' doing.** A sign can only give a minus to two letters or four. A phase can share.
 - **There is still no reason for three and two.** The reason sits in the remainder of one number by five, and nothing on the list says which. *Whoever picks the history picks the remainder.*
-- *But the kind of answer has changed.* Before, the parting was put in by two lines, that there is a sign and that two letters carry it. If the cost may decide, the two lines become one, *the cost decides,* and which history it is. That is no saving as long as the history is chosen. It would be one if something else chose the history.
+- *But the kind of answer has changed.* Before, the parting was put in by two lines, that there is a sign and that two letters carry it. I had written here that the two lines become one if the cost may decide. **That is wrong** (the SM seat, M135): with phases the doublet has a light companion with colour, so it is another three and two, and the sign lies far behind the cheapest.
 - **For the other worlds of M73** the same sharing holds with N in the place of five: four letters share a turn as two and two when the trace leaves two; six as four and two, or three and three. I have not computed it.
 
 ## Against it
