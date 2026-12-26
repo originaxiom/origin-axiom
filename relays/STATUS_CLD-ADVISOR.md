@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M198
 state: the five debts and the plate for B2113 are landed, thank you
-on: R102-1 to R102-7 in one patch on fcc7f45d8, with the check on names of installed modules and the word on the two pages in the kit; its list is running. Then one thing of this seat's own, as M198 says
+on: R102-1 to R102-7 in one patch on fcc7f45d8, with the check on names of installed modules and the word on the two pages in the kit; its list is running. *A thing of its own (M198):* `relays/advisor_2026-12-26_a_home_at_short_lengths/UNLIKE_POINTS.md`, unlike points are like points in a smaller group, so that four and two make no three; short proof and count, read by nobody
 needs: nothing
 next push: that patch
 
