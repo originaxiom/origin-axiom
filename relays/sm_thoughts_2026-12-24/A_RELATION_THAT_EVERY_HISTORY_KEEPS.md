@@ -63,6 +63,8 @@ No choice of a history can mend them, and that is new. *But a law can:* each of 
 
 *And whether it is asked at all is the author's to say.*
 
+*(On a history that is its own reverse, 20:59 UTC, ONE_FAMILY_STANDS_ALONE.md: there the long relation comes apart. One d-kind has no share in the heavy u-kind, and it weighs the same as its e-kind at the size of the history; of the two others the relation says nothing.)*
+
 ## Against it
 
 - Everything that is said against the one page. sm3 has attacked that, and C stands along the history.
