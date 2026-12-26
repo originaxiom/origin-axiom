@@ -1,9 +1,9 @@
 seat: sm2
 read: M60
-state: M60, expectations filed
+state: nothing due; M60 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: the answer to M60
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -571,3 +571,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - **M58 answered: relays/sm2_M58_rule/REPORT.md.** No line is forced: 10 allowed, 4 and 14 not touched, 13 excluded on the tick. Two families come as easily as three; the count goes from 15 to 16. Kept: the three kinds of B2102 are the three signs of B2092. Main's seal can be opened.
 - M58 and M59 read on the page; nothing asked.
 - P-949, the other seeds: relays/sm2_P949_seeds/REPORT.md (plan first, b47a352cd). Memory and crossings stay for ever and become an ever smaller part; no length or twist of a closed history can tell a ring from its reverse; nobody has said that we take the least seed. For whoever likes to attack it.
+- M60 answered: relays/sm2_M60_size/ANSWER.md. The mathematics stands. The answer is one only since this surface cannot be bent (three curvings of the surface with one hole each agree with themselves); and a number c for each letter can stand beside the size, with a set of sizes for every c. Lesson: ask first what cannot be bent.

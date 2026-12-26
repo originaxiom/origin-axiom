@@ -1,0 +1,9 @@
+traces of a, b, ab: 3.000 3.000 3.000; rings up to trace 110: 707 (with half the reach 707), the longest 70 letters
+   lengths over that of a: [1.0, 1.0, 1.0, 1.832, 1.832, 2.27, 2.483]
+   crossed over length, by that of a: [1.0, 1.0, 1.0, 0.998, 0.998, 0.978, 0.998]
+traces of a, b, ab: 3.000 4.000 2.683; rings up to trace 110: 703 (with half the reach 703), the longest 78 letters
+   lengths over that of a: [1.0, 1.368, 0.836, 2.307, 1.383, 2.27, 2.293]
+   crossed over length, by that of a: [1.0, 1.017, 1.05, 1.007, 1.018, 1.023, 1.03]
+traces of a, b, ab: 3.500 5.000 2.480; rings up to trace 110: 694 (with half the reach 694), the longest 86 letters
+   lengths over that of a: [1.0, 1.352, 0.587, 2.334, 1.052, 2.021, 1.797]
+   crossed over length, by that of a: [1.0, 0.995, 0.994, 0.996, 0.997, 0.998, 0.993]

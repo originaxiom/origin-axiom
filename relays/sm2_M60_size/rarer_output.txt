@@ -1,0 +1,6 @@
+runs of up to 8 letters; sizes over that of l r, for ['lr', 'llr', 'lllr', 'llrr', 'llllr', 'llrlr']
+  c = 0.0: size of l r 1.8326; [1.0, 1.3561, 1.5781, 1.8217, 1.7332, 2.3719]; another start ends there too: True
+  c = 0.1: size of l r 1.5700; [1.0, 1.3484, 1.5559, 1.8181, 1.6952, 2.3662]; another start ends there too: True
+  c = 0.2: size of l r 1.3057; [1.0, 1.3399, 1.5319, 1.8145, 1.655, 2.36]; another start ends there too: True
+  c = 0.3: size of l r 1.0400; [1.0, 1.3306, 1.5062, 1.811, 1.613, 2.3533]; another start ends there too: True
+  c = 0.4: size of l r 0.7735; [1.0, 1.3205, 1.4791, 1.8077, 1.57, 2.3461]; another start ends there too: True
