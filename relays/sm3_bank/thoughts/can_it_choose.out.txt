@@ -1,0 +1,16 @@
+1. The ten numbers, for three families and two kinds of mass
+good coordinates where the state is not its own mirror, and one short where it is: True; 10 and 9
+J is no eleventh direction there: ten numbers and a sign are all: True
+tr abab + 2 tr aabb is made of the first nine: True
+tr aabb is not: True
+for four families abab and aabb are two different numbers: True
+2. Laws of degree four that push the masses apart, the same for a state and its mirror; is the least state its own mirror?
+   3 families, 2 kinds of mass: 80 laws; the masses do not go together in 17; in 0 of these the mirror is broken (greatest 2.7e-15, greatest slope left 8e-14)
+   4 families, 2 kinds of mass: 40 laws; the masses do not go together in 5; in 0 of these the mirror is broken (greatest 1.1e-15, greatest slope left 9e-14)
+   5 families, 2 kinds of mass: 25 laws; the masses do not go together in 4; in 0 of these the mirror is broken (greatest 4.4e-16, greatest slope left 8e-14)
+   2 families, 3 kinds of mass: 40 laws; the masses do not go together in 10; in 8 of these the mirror is broken (greatest 5.9e+00, greatest slope left 7e-14)
+   3 families, 3 kinds of mass: 25 laws; the masses do not go together in 3; in 3 of these the mirror is broken (greatest 1.9e+00, greatest slope left 9e-14)
+three families, two kinds: never, as proved: True
+3. A law of degree eight: the sum of (each of the ten less a value) squared, the values those of one state that is not its own mirror
+its least states are that state and its mirror, and the mirror is broken: True
+ALL AS SAID
