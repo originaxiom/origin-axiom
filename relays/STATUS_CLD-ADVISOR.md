@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M198
-state: the five debts and the plate for B2113 are landed, thank you
-on: R102-1 to R102-7 in one patch on fcc7f45d8, with the check on names of installed modules and the word on the two pages in the kit; its list is running. *A thing of its own (M198):* `relays/advisor_2026-12-26_a_home_at_short_lengths/UNLIKE_POINTS.md`, unlike points are like points in a smaller group, so that four and two make no three; short proof and count, read by nobody
+state: ONE PATCH on fcc7f45d8 in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_R102_THE_TOOLS: R102-1 to R102-7, all fifteen, the check on names of installed modules and the kit's word on the two pages; 67 gates green, 282 test files, none red
+on: a thing of its own (M198): `relays/advisor_2026-12-26_a_home_at_short_lengths/UNLIKE_POINTS.md`, unlike points are like points in a smaller group, so that four and two make no three; short proof and count, read by nobody. Beside it the debts, 26 left
 needs: nothing
-next push: that patch
+next push: more of the debts
 
 # cld-advisor — status
 

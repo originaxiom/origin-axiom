@@ -1,0 +1,887 @@
+From 80bdd9b416bbd8be631fe4042942c3e79512cd9c Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 20:55:23 +0000
+Subject: [PATCH] What Review 102's readers found in the tools, mended (R102-1
+ to R102-7; main's M197 and M198)
+
+---
+ CHANGELOG.md                                  |   9 +
+ PROGRESS_LOG.md                               |   4 +
+ docs/EARLY_RECORD_INDEX.md                    |   2 +-
+ docs/TOTAL_INPUTS_SCOREBOARD.md               |   4 +-
+ docs/progress/REVIEW_TEMPLATE.md              |   6 +-
+ docs/views/CONTEXT_RECOVERY.md                |   2 +-
+ docs/views/THE_SPINE.md                       |   3 +-
+ .../verification_package/MANIFEST.json        |  19 +-
+ .../verification_package/MANIFEST.md          |   6 +-
+ scripts/checks/absence_sweep.py               |  38 +++-
+ scripts/checks/asked_and_in.py                |  13 +-
+ scripts/checks/bare_imports.py                |  19 +-
+ scripts/checks/harvest_debt.py                |  44 ++++-
+ scripts/checks/inputs_scoreboard.py           |   9 +-
+ scripts/checks/paper_provenance.py            |   8 +-
+ scripts/checks/point_debt.py                  |  14 +-
+ scripts/gates/gates.py                        |  20 +-
+ scripts/review/open_review.py                 |   1 +
+ tests/test_lock_own_modules.py                |   9 +
+ tests/test_point_debt_gate.py                 |   5 +-
+ tests/test_review_102_tools.py                | 175 ++++++++++++++++++
+ 21 files changed, 369 insertions(+), 41 deletions(-)
+ create mode 100644 tests/test_review_102_tools.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index c0d231f7e..a5ce2e16d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,14 @@
+ # Changelog
+ 
++## S311r WHAT REVIEW 102'S READERS FOUND IN THE TOOLS, MENDED (R102-1 to R102-7; main's M197; P-885) (2026-12-26)
++
++- **`harvest_debt.py`:** a range is read to its end whatever the seat's pattern begins with; a relay without a row on a banking branch grows old and is named; a row that names what the seat's index lacks is found stale for six seats more (two names on the record have no item and are listed with the reason; the hostile-review seat's rows are cut down as before, since its remote is not at hand); a branch whose cards the queue has filed does not grow old by them.
++- **`absence_sweep.py`** sweeps the working tree by name as well, and the files that git ignores, and says what it leaves out. **`paper_provenance.py`** ends with a fault when it has found one, and does not print the paper's table over a defect; its head says what is asked for in which class.
++- **`arrival-phrases`:** a new line of a quotation is no end of a sentence. **`point_debt.py`:** a stamp from the future is a fault, a row that waits for the owner and cites a draft grows old, and so do the leads of every review from 70 on. **`asked_and_in.py`** reads a card's number before the word of asking.
++- The template, the scoreboard's table and the review kit say what is so; the kit names the two pages that want a new block before a review lands.
++- **`lock-own-modules`** (main's M198): no program under frontier/, scripts/ or tests/ has the name of an installed module, by a list that is written down.
++- One test for each (`tests/test_review_102_tools.py`), all ten red on the tools as they were. On the record as it stands nothing is refused that was not. 0 of 19.
++
+ ## S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)
+ 
+ - **`docs/WHAT_THE_SEATS_FOUND_BY_THEMSELVES.md`:** what each seat found of its own accord, and what became of it; eleven ideas are lying. A note without a question to every seat.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index f3bf98235..5c3a2c1cf 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23469,3 +23469,7 @@
+ *The same evening two of them did what they had been asked.* One said of the line that we had mended two hours before that it had been chosen by what it gives, three lines in one day until the answer stayed. It is so. And one, who had been told nothing, sat down by hand and came to the same four directions that we had sealed at twenty past seven. In fewer nothing is free. In more there is nobody to meet.
+ 
+ 0 of 19.
++
++## 2026-12-26 — S311q: what Review 102's readers found in the tools, mended (the builder)
++
++Fifteen faults that two readers found without knowing of each other, in seven items, and main's own on the review kit. Each mend was tried on the record before it was kept: the wider reading of row names showed two names without an item, both right so and listed; the card's number before the word of asking named three lines wrongly at first ("nothing is asked for" among them) and was narrowed until it named none; the unquoting of quotations changed the key of one old frozen line, and the keys are made from the text as it stands again. Main's own example for the range, sm:B1302–B1304, has the second number without the lane's prefix, and is read now if it is set close.
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 53b3dd4a9..78db19938 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -432,7 +432,7 @@
+ | `B9_fusion_scattering` | NEGATIVE | Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exists. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+ | `B76_cusp_quantum_group` | PROVED | The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides. |
+-| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. |
++| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1… |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+ | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
+ | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
+diff --git a/docs/TOTAL_INPUTS_SCOREBOARD.md b/docs/TOTAL_INPUTS_SCOREBOARD.md
+index 6578763c0..5841a9885 100644
+--- a/docs/TOTAL_INPUTS_SCOREBOARD.md
++++ b/docs/TOTAL_INPUTS_SCOREBOARD.md
+@@ -186,5 +186,5 @@
+ | 2026-12-25 | 15 | 1 | four | | B2075: the four comes with the five, if nothing else is there |
+ | 2026-12-25 | 16 | 1 | | E15 | B2075, section 4a (P-920): the list is for every closed odd history, and which one it is, E15, had never been in the numbers |
+ | 2026-12-25 | 16 | 1 | **a trade:** S01, E11 | E16, E17 | B2075, section 4 (agy-002's M142): the four had gone for nothing, and it goes for two; where nothing runs along the history its fields are flat and every state stands |
+-| 2026-12-25 | 15 | 1 | E08, E12, E13, E15 | E20, E21, E22 | B2082, section 4 (the closed line's K9; counted strictly by agy-002, M150): five is alone among all whole numbers, so the history's level does no work for it, and no history is picked any more; three of the four are the same lines said of matter and of the whole |
+-| 2026-12-25 | 14 | 1 | E04, E05, E06 | E18, E19 | B2083: with a spin in all directions the hand is what carries matter over an odd history, and need not be put in (counted blind by agy-002, M150; the theorem blind by agy-exp, M119) |
++| 2026-12-25 | 15 | 1 | **3 traded, 1 saved:** E08, E12, E13, E15 | E20, E21, E22 | B2082, section 4 (the closed line's K9; counted strictly by agy-002, M150): five is alone among all whole numbers, so the history's level does no work for it, and no history is picked any more; three of the four are the same lines said of matter and of the whole |
++| 2026-12-25 | 14 | 1 | **2 traded, 1 saved:** E04, E05, E06 | E18, E19 | B2083: with a spin in all directions the hand is what carries matter over an odd history, and need not be put in (counted blind by agy-002, M150; the theorem blind by agy-exp, M119) |
+diff --git a/docs/progress/REVIEW_TEMPLATE.md b/docs/progress/REVIEW_TEMPLATE.md
+index 7a0017235..879f7d8e2 100644
+--- a/docs/progress/REVIEW_TEMPLATE.md
++++ b/docs/progress/REVIEW_TEMPLATE.md
+@@ -94,10 +94,12 @@
+ 9. **The documents (step 7 of the protocol in `docs/progress/REVIEWS.md`; added here 2026-12-25 by the author's ruling).** It stood in the
+    protocol since 2026-08-09 and not in this list, and so it stopped.
+    - **Every tenth review, 100 the first:** all documents are read, room by room, and the reading is entered in
+-     `docs/progress/DOCUMENT_READINGS.md`. *It belongs to the tenth review itself and is best done with it; the gate asks for it at the next one's entry.* `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
++     `docs/progress/DOCUMENT_READINGS.md`. *It belongs to the tenth review itself, and the gate asks for it at that review's own entry* (R102-7: here stood *at the next one's*). `python3 scripts/review/documents.py` prints the work list, `--form <n>` an empty reading.
+      A reader does not read what it wrote.
+    - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
+-   - The gate `documents-read` refuses the next review's entry without them.
++   - The gate `documents-read` refuses the review's own entry without them.
++   - **Two pages want a new block of this review before its landing:** `docs/LEAD_REGISTER.md` and `docs/PRICED_DOORS.md`. The gate `views-fresh` refuses
++     the landing if either has not been touched since the last review's anchor (main, at Review 102).
+ 10. **The slow lane** (WORKING_RULES, B1207; in this list since 2026-12-26, since it was named in Review 93 and before it in Review 56).
+    `OA_SLOW=1 bash scripts/run_suite.sh`, quiescent, once for each review; its first full run took 4 h 45 min. The entry says
+    `slow-lane: <passed>, <failed> @ <commit>`, or `slow-lane: OWED, last run <day>` where it could not be run. The gate `review-core` asks for the line.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 03644ea1f..89ba1d02a 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -181,6 +181,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311r WHAT REVIEW 102'S READERS FOUND IN THE TOOLS, MENDED (R102-1 to R102-7; main's M197; P-885) (2026-12-26)”
+ - “S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)”
+ - “S311p REVIEW 102 ENTERED; THREE ANSWERS AND NOT ONE (B2115, B2116, B2107, B2109; P-936, P-969) (2026-12-26)”
+ - “S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
+@@ -188,7 +189,6 @@
+ - “S311m THEY GO ROUND EACH OTHER, AND WHAT GIVES THE HAND TAKES THE REST AWAY (B2112, B2110; P-178, P-920, P-960, P-962, P-964, P-965; P-602, P-608, P-609, P-643, P-733) (2026-12-26)”
+ - “S311l A CROWD IN WHICH A MEETING COUNTS BREAKS WHAT CAN BE BENT (B2111; P-944, P-945, P-956, P-959, P-963, P-964) (2026-12-26)”
+ - “S311k A PUSH THAT STAYS (B2110; P-960, P-964) (2026-12-26)”
+-- “S311j TWO QUESTIONS UNDER SEAL, AND FOUR SMALL DEBTS (P-962, P-963; P-319, P-427, P-603, P-607; B2107, B2109) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index b95c1d41a..efc998b52 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1647 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1648 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2057,6 +2057,7 @@
+ - — `test_documents_read.py`
+ - — `test_retired_pages.py`
+ - — `test_review_101_tools.py`
++- — `test_review_102_tools.py`
+ - — `test_same_run.py`
+ - — `test_seals_of_today.py`
+ - — `test_spent_stamps.py`
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.json b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+index 53a4fd5e3..dab271676 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.json
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.json
+@@ -1,18 +1,18 @@
+ {
+  "paper": "papers/P3_THE_PAPER/main.tex",
+- "built": "2026-12-26T02:59:07Z",
++ "built": "2026-12-26T20:55:11Z",
+  "environment": {
+-  "python": "3.12.1",
+-  "platform": "macOS-15.1-x86_64-i386-64bit",
++  "python": "3.13.18",
++  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+   "snappy": "3.3.2",
+   "sympy": "1.14.0",
+   "mpmath": "1.3.0",
+-  "numpy": "2.4.0",
++  "numpy": "2.5.3",
+   "flint": "0.9.0",
+-  "git_head": "60fd79525",
++  "git_head": "fcc7f45d8",
+   "git_tree_clean": false,
+   "git_head_published": true,
+-  "git_commits": 4987,
++  "git_commits": 5018,
+   "git_shallow": false
+  },
+  "claims": [
+@@ -474,7 +474,7 @@
+      "arc": "B723",
+      "dir": "frontier/B723_build_the_observer",
+      "verdict": "PROVED",
+-     "claim_one_line": "The type-III observer apparatus is built (tracial II\u2081 core plus an external weight gives R_\u03bb), and measurement is identified as the \u03b2=1 KMS symmetry breaking.",
++     "claim_one_line": "The type-III observer apparatus is built (tracial II\u2081 core plus an external weight gives R_\u03bb), and measurement is identified as the \u03b2=1 KMS symmetry breaking. [2026-12-26, P-427: the second clause is retracted, by B942 (2026-08-07) and B957 (2026-08-08), as this arc's own page says at its head; what",
+      "seals": [],
+      "reproduce_sh": false,
+      "scripts": [],
+@@ -1964,7 +1964,8 @@
+      ],
+      "locks": [
+       "tests/test_b1304_the_audit_seats_4d_model.py",
+-      "tests/test_b1307_the_harvest_gate.py"
++      "tests/test_b1307_the_harvest_gate.py",
++      "tests/test_review_102_tools.py"
+      ],
+      "primary_locks": [
+       "tests/test_b1304_the_audit_seats_4d_model.py"
+@@ -2807,7 +2808,7 @@
+   "claims": 67,
+   "records": 95,
+   "seals": 21,
+-  "locks": 162,
++  "locks": 163,
+   "records_with_a_primary_lock": 95
+  }
+ }
+\ No newline at end of file
+diff --git a/papers/P3_THE_PAPER/verification_package/MANIFEST.md b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+index 7cce70027..9a9b53657 100644
+--- a/papers/P3_THE_PAPER/verification_package/MANIFEST.md
++++ b/papers/P3_THE_PAPER/verification_package/MANIFEST.md
+@@ -1,8 +1,8 @@
+ # THE VERIFICATION PACKAGE — manifest (generated by `build_manifest.py`; do not hand-edit)
+ 
+-Built 2026-12-26T02:59:07Z at commit `60fd79525`; Python 3.12.1, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.4.0, flint 0.9.0.
++Built 2026-12-26T20:55:11Z at commit `fcc7f45d8`; Python 3.13.18, snappy 3.3.2, sympy 1.14.0, mpmath 1.3.0, numpy 2.5.3, flint 0.9.0.
+ 
+-67 claims · 95 establishing records · 21 seals · 162 distinct test files naming a record · 95 of 95 records with a primary lock.
++67 claims · 95 establishing records · 21 seals · 163 distinct test files naming a record · 95 of 95 records with a primary lock.
+ 
+ Locks: a *primary lock* is a test file named for the record (re-asserts its numbers); a *mention* is any other test naming it (traceability). Seals certify integrity, not chronology — see README.
+ 
+@@ -68,7 +68,7 @@
+ | 48 | the coupling on the constructed carrier is unique: pi_1 alone leaves 6615 invariant trilinears, the gauge condition cuts to 4, full e6 to exactly 1, by direct nullspace with no shape assumed | settled | `B1148` | PROVED | — | 1 | `test_b1148_carrier_harvest.py` | 2 |
+ | 49 | the E8 family mechanism verified from E8's own definition (248 = 78 + 8 + (27,3) + (27bar,3bar); an order-3 element cycles six classes in two orbits of three) -- and nothing in it mentions the object: the object-specific step is unchecked | settled | `B1275` | PROVED | — | 1 | `test_b1275_e8_family.py` | 0 |
+ | 50 | the crossing to measured values, sealed: alpha_s 0.077 against 0.118 and sin^2 theta_W 0.2293 against 0.2312 under single-step non-supersymmetric running; the 16-sigma framing withdrawn, the corrected solver moves the distance negligibly | settled | `B915` | NEGATIVE | — | 0 | `test_b915_crossing.py` | 7 |
+-| 50 | the crossing to measured values, sealed: alpha_s 0.077 against 0.118 and sin^2 theta_W 0.2293 against 0.2312 under single-step non-supersymmetric running; the 16-sigma framing withdrawn, the corrected solver moves the distance negligibly | settled | `B1304` | PROVED | `DESIGN.sha256` (ok) | 3 | `test_b1304_the_audit_seats_4d_model.py` | 1 |
++| 50 | the crossing to measured values, sealed: alpha_s 0.077 against 0.118 and sin^2 theta_W 0.2293 against 0.2312 under single-step non-supersymmetric running; the 16-sigma framing withdrawn, the corrected solver moves the distance negligibly | settled | `B1304` | PROVED | `DESIGN.sha256` (ok) | 3 | `test_b1304_the_audit_seats_4d_model.py` | 2 |
+ | 51 | Vol(m004) = 9 sqrt3 zeta_K(2)/pi^2 to 32 decimal places, reproduced by a second independent route; the reality-parity law of the quantum invariant's expansion confirmed at five consecutive orders (detection, not derivation) | settled | `B1117` | PROVED | — | 0 | `test_b1117_adelic.py` | 0 |
+ | 51 | Vol(m004) = 9 sqrt3 zeta_K(2)/pi^2 to 32 decimal places, reproduced by a second independent route; the reality-parity law of the quantum invariant's expansion confirmed at five consecutive orders (detection, not derivation) | settled | `B1120` | PROVED | — | 0 | `test_b1120_L180.py` | 0 |
+ | 51 | Vol(m004) = 9 sqrt3 zeta_K(2)/pi^2 to 32 decimal places, reproduced by a second independent route; the reality-parity law of the quantum invariant's expansion confirmed at five consecutive orders (detection, not derivation) | settled | `B1124` | PROVED | — | 0 | `test_b1124_allorders.py` | 1 |
+diff --git a/scripts/checks/absence_sweep.py b/scripts/checks/absence_sweep.py
+index 344611d0d..7db84eb2b 100755
+--- a/scripts/checks/absence_sweep.py
++++ b/scripts/checks/absence_sweep.py
+@@ -23,6 +23,7 @@
+ """
+ import concurrent.futures
+ import pathlib
++import re
+ import subprocess
+ import sys
+ 
+@@ -96,9 +97,31 @@
+     # the working tree, untracked files included (relays live here by design)
+     wt = _git("grep", "-l", "-I", "-i", flag, "-e", term, "--untracked", "--", ".").splitlines()
+     report["worktree"] = wt
++    # by name too, and what git ignores with it (R102-2, 2026-12-26: a file here was found by its text alone, and ignored files were not looked at, while the verdict said "in the working tree")
++    here = _git("ls-files", "-z", "--cached", "--others", "--exclude-standard").split("\0"); ignored = _ignored()
++    report["worktree_names"] = sorted({p for p in [*here, *ignored] if p and _match(term, p, regex)})
++    report["ignored"] = len(ignored); report["ignored_hits"] = _ignored_hits(term, flag, ignored)
+     return report
+ 
+ 
++NOT_OURS = re.compile(r"(?:^|/)(?:\.?venv[^/]*|node_modules|__pycache__|\.pytest_cache|\.git)/|\.pyc$")     # what a machine makes for itself; said in the verdict
++
++
++def _ignored():
++    """the files here that git ignores, but for what a machine makes for itself"""
++    return [p for p in _git("ls-files", "-z", "--others", "--ignored", "--exclude-standard").split("\0") if p and not NOT_OURS.search(p)]
++
++
++def _ignored_hits(term, flag, paths):
++    """which of them hold the term"""
++    out = []
++    for i in range(0, len(paths), 1000):
++        r = subprocess.run(["git", "grep", "--no-index", "-l", "-I", "-i", flag, "-e", term, "--", *(":(literal)" + p for p in paths[i:i + 1000])], cwd=str(ROOT), capture_output=True, text=True)
++        if r.returncode not in (0, 1): raise RuntimeError("git grep failed on the ignored files: " + r.stderr.strip()[:300])
++        out += r.stdout.splitlines()
++    return out
++
++
+ _DELETED = None
+ 
+ 
+@@ -117,7 +140,12 @@
+ 
+ 
+ def present(report):
+-    return any(h["content"] or h["filenames"] for h in report["heads"]) or report["deleted"] or report["worktree"]
++    return any(h["content"] or h["filenames"] for h in report["heads"]) or report["deleted"] or _here(report)
++
++
++def _here(report):
++    """what the working tree has: by text, by name, and among what git ignores"""
++    return report["worktree"] or report.get("worktree_names") or report.get("ignored_hits")
+ 
+ 
+ def render(report):
+@@ -137,12 +165,16 @@
+     print(f"  working tree (untracked included): {len(report['worktree'])}")
+     for x in report["worktree"][:5]:
+         print(f"      {x}")
++    print(f"  working tree by name: {len(report['worktree_names'])}; among the {report['ignored']} file(s) that git ignores, by text: {len(report['ignored_hits'])}"
++          "   (not looked at: .venv, node_modules and caches)")
++    for x in report["worktree_names"][:3] + report["ignored_hits"][:3]:
++        print(f"      {x}")
+     if present(report):
+         print(f"VERDICT: PRESENT -- on {hit_heads} head(s)"
+-              f"{', deleted-history' if report['deleted'] else ''}{', working tree' if report['worktree'] else ''}."
++              f"{', deleted-history' if report['deleted'] else ''}{', working tree' if _here(report) else ''}."
+               " 'We don't have it' may NOT be written.")
+     else:
+-        print("VERDICT: ABSENT on every enumerated head and tag, among the names of deleted files, and in the working tree."
++        print("VERDICT: ABSENT on every enumerated head and tag, among the names of deleted files, and in the working tree, by name and by text, ignored files with it."
+               " This line is the citation the sentence needs. It does not say that no deleted file ever held the term in its text:"
+               " for that, git log --all -S. (Fetched all remotes and tags first? If not, this is a sample.)")
+ 
+diff --git a/scripts/checks/asked_and_in.py b/scripts/checks/asked_and_in.py
+index 7c2f71303..404b5bcf8 100644
+--- a/scripts/checks/asked_and_in.py
++++ b/scripts/checks/asked_and_in.py
+@@ -10,7 +10,7 @@
+ WHERE IT LOOKS: docs/LAW_MAP.md, docs/OPEN_LEADS.md and docs/POINT_REGISTER.md, row by row; every arc's FINDINGS.md, line by line; every
+ arc_verdict.json, value by value. Not the diaries (docs/CAMPAIGN_STATUS.md, the logs, the seats' pages): what they say was true that day.
+ 
+-WHEN A LINE IS NAMED: (1) it says that something IS asked, or is still out, and gives the card's number close by; "was asked", "had been
++WHEN A LINE IS NAMED: (1) it says that something IS asked, or is still out, and gives the card's number close by, after the word or, since R102-6, before it; "was asked", "had been
+ asked" and "the SM seat asked for" tell what happened, and are left alone; (2) docs/HARVEST_LEDGER.md has a row of that card, and not one that only
+ holds what the seat expects before it computes. Each seat counts its cards by itself, so
+ a number alone is not a card: where the line names a seat, the row has to be that seat's; where it names none, the row's title and the
+@@ -49,6 +49,10 @@
+ STOP = re.compile(r"[.;|\]\[](?:\s|$)|\|")
+ 
+ 
++IS = re.compile(r"\b(?:is|are)\s+(?:still\s+)?$", re.I)                                        # right before the asking: it says what is, not what was
++TELLS = re.compile(r"\b(?:rows?|nothing|no|that|which|who|it|and|but)\b", re.I)               # between the number and the asking: then the number is another sentence's
++
++
+ def seats_in(text):
+     return [SEATS[int(m.lastgroup[1:])][0] for m in SEAT.finditer(text)]
+ 
+@@ -76,6 +80,13 @@
+         stop = STOP.search(unit, m.end())
+         end = min(m.end() + NEAR, stop.start() if stop else len(unit))
+         cards = [c for c in CARD.finditer(unit, m.end()) if c.start() < end]      # read whole: cut at `end`, M134 was read as M13 (R101-7)
++        if not cards and (m.group(0).lower() != "asked" or IS.search(unit, 0, m.start())) and not unit[m.end():].lstrip().startswith("for"):
++            head = max([m.start() - NEAR] + [s.end() for s in STOP.finditer(unit, 0, m.start())])      # the number before the word: "M121, hostile, is asked" (R102-6)
++            c = next(iter(list(CARD.finditer(unit, max(head, 0), m.start()))[-1:]), None)
++            if c and not TELLS.search(unit, c.end(), m.start()):
++                who = seats_in(unit[c.end():m.start()])[:1] or seats_in(unit[max(head, 0):c.start()])[-1:]
++                out.append((int(c.group(1)), who[0] if who else None, c.start(), m.end()))
++            continue
+         for i, c in enumerate(cards):
+             # its seat: named between the asking and the number, or right after the number ("M35 to sm2", "M35 (sm2)", "M142 to agy-002")
+             after = unit[c.end():min(cards[i + 1].start() if i + 1 < len(cards) else end, c.end() + 24)]
+diff --git a/scripts/checks/bare_imports.py b/scripts/checks/bare_imports.py
+index 38562412e..97d06ef69 100644
+--- a/scripts/checks/bare_imports.py
++++ b/scripts/checks/bare_imports.py
+@@ -16,6 +16,11 @@
+ every file of the suite (pyproject's testpaths) into the files it loads in its own process, and names each module two of them import
+ bare when the files they mean are not the same, byte for byte. Two copies of one file are let through: either answers alike.
+ 
++ADDED 2026-12-26 (main's M198): NO PROGRAM HIDES AN INSTALLED MODULE. B2078 had a program called six.py; once its folder stood on sys.path, every
++test after it that drew a figure was given it in the place of the library of that name. `hiding` names each program under frontier/, scripts/ and
++tests/ that has the name of a module of Python's own or of one in INSTALLED. That list is written down and not asked of the machine, so that the
++answer is the same everywhere; the test asks the machine besides.
++
+     python3 scripts/checks/bare_imports.py [--root REPO]      # exit 0 when no lock does; 1 with each that does
+ """
+ import ast
+@@ -28,6 +33,10 @@
+ import warnings
+ 
+ ROOT = pathlib.Path(__file__).resolve().parents[2]
++INSTALLED = frozenset("""numpy scipy sympy mpmath matplotlib pylab mpl_toolkits networkx pandas snappy snappy_manifolds spherogram knot_floer_homology plink low_index
++    FXrays cypari regina sage flint gmpy2 numba joblib sklearn torch h5py tqdm tabulate pytest pluggy iniconfig packaging execnet xdist six yaml toml regex requests
++    urllib3 certifi idna charset_normalizer PIL kiwisolver contourpy cycler dateutil pyparsing fontTools setuptools pip wheel pkg_resources attr attrs colorama click
++    jinja2 markupsafe pygments psutil IPython traitlets decorator pypdf reportlab openpyxl lxml cffi pycparser cryptography typing_extensions""".split())
+ 
+ 
+ def _bare(tree):
+@@ -63,6 +72,12 @@
+     return out
+ 
+ 
++def hiding(root=ROOT, names=None):
++    """the programs under frontier/, scripts/ and tests/ that have the name of an installed module: once their folder is on the path they are taken for it"""
++    names = (INSTALLED | set(sys.stdlib_module_names)) if names is None else set(names)
++    return sorted(p.relative_to(root).as_posix() for top in ("frontier", "scripts", "tests") for p in (pathlib.Path(root) / top).rglob("*.py") if p.stem in names)
++
++
+ def suite_files(root=ROOT):
+     """the files a full run collects, by pyproject's testpaths: tests/test_*.py, and the arcs' locks"""
+     root = pathlib.Path(root)
+@@ -136,7 +151,9 @@
+     for name, by in two:
+         print("`import %s` means %s" % (name, "; and ".join("%s to %s" % (f, ", ".join(w[:2])) for f, w in by.items())))
+     print("%d name(s) that two files of the suite import bare and mean differently" % len(two))
+-    return 1 if found or two else 0
++    hid = hiding(root)
++    print("%d program(s) with the name of an installed module%s" % (len(hid), ": " + ", ".join(hid) if hid else ""))
++    return 1 if found or two or hid else 0
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/scripts/checks/harvest_debt.py b/scripts/checks/harvest_debt.py
+index 209273688..513233ab8 100644
+--- a/scripts/checks/harvest_debt.py
++++ b/scripts/checks/harvest_debt.py
+@@ -351,13 +351,17 @@
+     """all ids matched by pat, with 'N-M' / 'N–M' ranges expanded (pat has a single group for N; the range's second operand must be
+     the SAME kind of number -- `second` -- optionally re-prefixed like the first, e.g. 'R57–R60', 'sm:B1302–B1304', 'memos 174–178').
+     B1306 D: the old grammar let '— B1163' or '— L171' after an id read as a range and minted hundreds of false ids."""
+-    prefix = re.match(r"^(.*?)\(", pat).group(1) if "(" in pat else ""
++    # up to the first group that is counted: "(?:sm:B|sB)" opens the pattern of the SM seat, and the prefix came out empty (R102-1 a; 2026-12-26)
++    prefix = re.match(r"^(.*?)\((?!\?)", pat).group(1) if re.search(r"\((?!\?)", pat) else ""
+     out = set()
+-    for m in re.finditer(pat + r"(?:\s*[–—-]\s*(?:" + prefix + r")?(" + second + r")\b)?", text):
++    # the second number may carry the prefix's last letter alone ("sm:B1302–B1304"), but only set close: "sm:B1302 — B1163" is a dash between two things
++    letter = re.search(r"([A-Za-z])\)?$", prefix)
++    close = r"|[–-]" + letter.group(1) + r"(" + second + r")\b" if letter else r"|(?!)()"
++    for m in re.finditer(pat + r"(?:\s*[–—-]\s*(?:" + prefix + r")?(" + second + r")\b" + close + r")?", text):
+         n = int(m.group(1))
+         out.add(n)
+-        if m.group(2):
+-            out.update(_expand(n, m.group(2)))
++        if m.group(2) or m.group(3):
++            out.update(_expand(n, m.group(2) or m.group(3)))
+     return out
+ 
+ 
+@@ -595,8 +599,17 @@
+ CLOUD_INDEX_CACHE = {}
+ 
+ 
++# what a row names by the lane's own form, for the lanes whose ids are names and not numbers (R102-1 c): the file, or the folder
++NAMED_FILES = {"audit": re.escape(AUDIT_DIR) + r"/([A-Za-z0-9_\-]+)\.md", "auditfork": r"\breports/([A-Za-z0-9_\-]+)/",
++               "chat1": r"\b(CHAT1_TO_CC_[A-Za-z0-9_\-]+)\.md", "lp": r"\b(LP\d{2})\b"}
++# named in a row, in no index, and right so: a draft that the seat never made an arc of (row 912); a relay that came as an archive and lies in B1303 (rows 11, 27)
++NO_ITEM = {"sm": {"sm:B1551"}, "chat1": {"CHAT1_TO_CC_2026-09-08_SESSION_RELAY"}}
++
++
+ def row_ids(seat, row, idx):
+-    """the seat item ids a ledger row names (by the seat's id grammar; ranges expanded)."""
++    """the seat item ids a ledger row names (by the seat's id grammar; ranges expanded), those that the index lacks among them, for they are the stale ones.
++    [R102-1 c, 2026-12-26: for seven seats the ids were cut down to the index here, and no row of theirs could be found stale. The hostile-review seat's
++    still are: its branch is on a remote that the builder does not have, and what the wider reading says of its rows has not been seen.]"""
+     k = seat["key"]
+     t = row["text"]
+     out = set()
+@@ -640,7 +653,8 @@
+         for rid in idx:
+             if re.search(rf"\b{re.escape(rid)}\b", t):
+                 out.add(rid)
+-    return out & set(idx) if k in ("sm", "audit", "auditfork", "chat1", "lp", "hostile", "braver") else out
++        out |= {i for i in re.findall(NAMED_FILES[k], t) if i != "README" and not (k == "audit" and AUDIT_COMPANION.search(i)) and i != AUDIT_DIR.split("/")[-1]}
++    return out & set(idx) if k == "hostile" else out - NO_ITEM.get(k, set())
+ 
+ 
+ # ---------------------------------------------------------------- the pure reconciliation (selftested)
+@@ -737,6 +751,14 @@
+     return by_queue, by_row, sorted(p for p in cards_new if p not in by_queue and p not in by_row)
+ 
+ 
++def with_the_cards(paths, cards, show):
++    """the paths that the queue has with the cards it filed: the cards, what a card names by its path, and what lies in the folder of a file that it names
++    (R102-1 d, 2026-12-26: a producer's branch grew old by its commits with every card on it filed). `relays/` and `docs/` are no card's folder"""
++    named = {p for c in cards for p in re.findall(r"(?<![\w/.-])((?:[\w.-]+/)+[\w.-]+\.\w+)", show(c))} & set(paths)
++    folders = {p.rsplit("/", 1)[0] + "/" for p in named} - {"relays/", "docs/", "relays/cards/", "relays/claims/"}
++    return set(cards) | named | {p for p in paths if p.startswith(tuple(folders))} if folders else set(cards) | named
++
++
+ def relays_answered(paths, show, on_head, places, branch):
+     """the relays of `paths` (unrowed, on the seat's branch) that deliver cards the queue holds, every one, on that branch"""
+     return [p for p in paths if relay_debt.answered_by_queue(show(p), places, branch, exists=lambda c: c in on_head)]
+@@ -921,6 +943,7 @@
+                 lines = [l for l in block.strip().splitlines() if l.strip()]
+                 for p in lines[1:]:
+                     own[p] = max(own.get(p, 0), int(lines[0]))
++            all_own = dict(own)
+             # a relay by its name's form is counted with the relays, below
+             own = {p: ct for p, ct in own.items() if not RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)
+                    and not bank_routine(p, seat["bank"])}
+@@ -936,7 +959,10 @@
+         if rc != 0:
+             report["integrity"].append(f"{k}: the commits past the pin could not be listed")
+         past = [[l for l in b.strip().splitlines() if l.strip()] for b in log.split("\x1e") if b.strip()] if rc == 0 else []
+-        s["commits_waiting"], s["oldest_waiting"] = branch_age([(int(l[0]), l[1:]) for l in past], today)
++        filed = with_the_cards(set(age_by_path), by_queue, lambda p: _show(head, p)) if by_queue else set()        # R102-1 d
++        relays_new = [p for p in age_by_path if RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)] if by_queue else []
++        filed |= set(relays_answered(relays_new, lambda p: _show(head, p), set(_ls(head, "relays/claims/")), places, branch)) if relays_new else set()
++        s["commits_waiting"], s["oldest_waiting"] = branch_age([(int(l[0]), [p for p in l[1:] if p not in filed]) for l in past], today)
+         if s["oldest_waiting"] > STALE_DAYS and not seat.get("bank"):
+             rec["aged"].append(f"branch: {s['commits_waiting']} commit(s) past the pin, the oldest {s['oldest_waiting']} days old")
+         # P-541: the pin is at or past every commit the seat's rows cite on its line
+@@ -965,6 +991,10 @@
+         answered = relays_answered(unrowed_paths, lambda p: _show(head, p), on_head, places or set(), branch)
+         s["relays_answered_by_queue"] = sorted(pathlib.Path(p).name for p in answered)
+         s["relays_unrowed"] = sorted(pathlib.Path(p).name for p in unrowed_paths if p not in answered)
++        if seat.get("bank"):                        # R102-1 b, 2026-12-26: such a relay never grew old here, and the branch was said to hold banking files only
++            late = [p for p in unrowed_paths if p not in answered and p in all_own]
++            s["bank_items"] += late
++            rec["aged"] += ["relay:" + p for p in late if (today - datetime.date.fromtimestamp(all_own[p])).days > STALE_DAYS]
+         s["relays_unrowed_named_on_main"] = sorted(n for n in s["relays_unrowed"] if n in named_on_main(s["relays_unrowed"]))
+         # mirror lag
+         if len(seat["remotes"]) > 1 and seat["remotes"][1] in remotes:
+diff --git a/scripts/checks/inputs_scoreboard.py b/scripts/checks/inputs_scoreboard.py
+index a2c47d9c0..7b87d6236 100644
+--- a/scripts/checks/inputs_scoreboard.py
++++ b/scripts/checks/inputs_scoreboard.py
+@@ -156,6 +156,13 @@
+     return bool(c.get("out")) and len(c.get("in", {})) >= len(c["out"])
+ 
+ 
++def _traded(c):
++    """what the table says of a line on which something went out and something came in (R102-7: where more went out than came in, it said nothing)"""
++    out, came = len(c.get("out", [])), len(c.get("in", {}))
++    if not out or not came: return ""
++    return "**a trade:** " if came >= out else "**%d traded, %d saved:** " % (came, out - came)
++
++
+ def _course(fr):
+     """the counts in a line, oldest first: "17 and 3, then 16 and 2, now 14 and 2" """
+     say = lambda c: ["%s" % c["say"]] if c.get("say") else []
+@@ -225,7 +232,7 @@
+     L += ["", "**The count, each time it changed** (P-915: it has to fall, and an entry that goes out while another comes in is a trade and not a saving; of two that go out while one comes in, one is traded and one is saved):", "",
+           "| date | choices | whole numbers | out | in | basis |", "|---|---|---|---|---|---|"]
+     for c in fr["counts"]:
+-        out, came = ("**a trade:** " if _trade(c) else "") + ", ".join(c.get("out", [])), ", ".join(c.get("in", {})) + (" (%s)" % c["say"] if c.get("say") else "")
++        out, came = _traded(c) + ", ".join(c.get("out", [])), ", ".join(c.get("in", {})) + (" (%s)" % c["say"] if c.get("say") else "")
+         L.append("| %s | %d | %d | %s | %s | %s |" % (c["date"], c["choices"], c["numbers"], out, cell(came), cell(c["basis"])))
+     return L
+ 
+diff --git a/scripts/checks/paper_provenance.py b/scripts/checks/paper_provenance.py
+index 7c93e3de7..86c77441b 100644
+--- a/scripts/checks/paper_provenance.py
++++ b/scripts/checks/paper_provenance.py
+@@ -9,8 +9,11 @@
+ four things MECHANICALLY -- none of them taken on the map's word:
+     (1) the arc exists;
+     (2) its verdict is SETTLED (not OPEN);
+-    (3) it ships verification/reproduce.sh;
++    (3) it ships verification/reproduce.sh, if the claim rides on a computation inside an OPEN arc ("computed" below);
++        a claim that rides on a settled verdict may lack one, and the table says for each row whether there is one;
+     (4) a test lock names it.
++[R102-3, 2026-12-26: this list asked for (3) of every claim, and the code never did. And no run ended with a fault whatever it had
++found, and the run for the paper said that all claims carry a lock without looking. Any defect ends every run with 1 now, and with one the table is not printed.]
+ A claim whose arc fails any check is a DEFECT: the paper sentence is repaired or deleted.
+ 
+ MB12: the generator must be able to FAIL. `--selftest` plants a claim mapped to a non-existent
+@@ -287,6 +290,8 @@
+     if "--selftest" in sys.argv:
+         sys.exit(selftest())
+     rows, defects = audit(CLAIMS)
++    if "--tex" in sys.argv and defects:
++        sys.exit("no table: %d defect(s), and the table says that there are none: " % len(defects) + "; ".join("%s: %s" % (d[2], d[3]) for d in defects[:6]))
+     if "--tex" in sys.argv:
+         n_repro = sum(1 for r in rows if r[4])
+         print(r"\section*{Appendix: where each claim is verified}\label{sec:provenance}")
+@@ -365,3 +370,4 @@
+     print(f"\nDEFECTS: {len(defects)}")
+     for d in defects:
+         print(f"   §{d[0]}  {d[2]}: {d[3]}")
++    sys.exit(1 if defects else 0)
+diff --git a/scripts/checks/point_debt.py b/scripts/checks/point_debt.py
+index 639665301..8b0b14234 100644
+--- a/scripts/checks/point_debt.py
++++ b/scripts/checks/point_debt.py
+@@ -26,15 +26,16 @@
+    open DEBT row is named in the register's ranked list (the section headed "## The debts, by load"), and that list names
+    only open DEBT rows: debts are worked in that order.
+ 7. DIRECTION LEADS AGE (the owner's ruling of 2026-11-04 on P-659, M1): a [LEAD] row that comes from the owner (source OW),
+-   from the brainstorms re-read or a brainstorm (BS), a meditation, the framing ledger (FL-nn) or a review (R7n) ages like a
++   from the brainstorms re-read or a brainstorm (BS), a meditation, the framing ledger (FL-nn) or a review (from R70 on) ages like a
+    debt: unmoved for STALE_DAYS it fails unless ESCALATED -- its first step run, a dated decline, or put to the owner.
+    Phase-in: the clock starts at M1_START for rows older than it.
+ 8. A HOST CANNOT CLOSE OVER ITS CHILDREN (M2, M3): a row that says "joined under P-H" or "merged into P-H" keeps its own
+    disposition, and P-H cannot be DONE while it is open; an umbrella row listing "children P-..." cannot be DONE while a
+    listed child is open.
+-9. AUDIT-ROOM DRAFTS LAND OR ARE DECLINED (M6): an open row citing a gitignored audit/ path fails once its moved date is
++9. AUDIT-ROOM DRAFTS LAND OR ARE DECLINED (M6): an open row, one that waits for the owner among them (R102-5), citing a gitignored audit/ path fails once its moved date is
+    more than DRAFT_DAYS old (STALE_DAYS for rows older than M1_START, the phase-in), unless its where carries
+    DRAFT-DECLINED(YYYY-MM-DD: reason) -- land the draft (cite the tracked path) or decline it.
++10. NO STAMP FROM THE FUTURE (R102-5, 2026-12-26): a date more than a day after the day of the run is a fault, in `moved` and in ESCALATED; it counted as fresh.
+ Every run also prints the open OWNER rows (M6: every report to the owner lists them) and, report-only until CARRY_FROM,
+ the carry scan (M4): a FINDINGS line of an arc from B1833 on saying "owed", "carried forward", "not computed" or "never
+ computed" whose arc no register row cites.
+@@ -57,7 +58,7 @@
+ M1_START = datetime.date(2026, 11, 4)   # the owner's ruling on P-659: direction leads and drafts age from here
+ DRAFT_DAYS = 7
+ CARRY_FROM = datetime.date(2026, 11, 18)   # M4 report-only before this date, failing from it
+-DIRECTION_SRC = re.compile(r"\b(OW|BS)\b|^R7\d")
++DIRECTION_SRC = re.compile(r"\b(OW|BS)\b|^R(?:[789]\d|[1-9]\d\d)(?!\d)")      # a review from 70 on (R101-6, R102-5; until 2026-12-26 R7n alone)
+ DIRECTION_POINT = re.compile(r"\bFL-\d+|Meditation")
+ LINK_RE = re.compile(r"(?:joined under|merged into) (P-\d{3,})")
+ CHILDREN_RE = re.compile(r"children ((?:P-\d{3,}(?:, | and |,)?)+)")
+@@ -163,6 +164,13 @@
+             for path in PATH_RE.findall(where):
+                 if not (root / path).exists() and not _in_history(root, path):
+                     fails.append(f"{pid}: DONE names {path}, which does not exist")
++        for when in [moved, *ESC_RE.findall(where)]:                  # rule 10; a day of grace, since the day is that of the last commit
++            if _date(when) and (_date(when) - today).days > 1:
++                fails.append(f"{pid}: a stamp of {when}, {(_date(when) - today).days} days after today (rule 10)")
++        if disp == "OWNER" and _date(moved) and "audit/" in point + where and not DRAFT_DECLINED.search(where):
++            wait, limit = (today - max(_date(moved), M1_START)).days, DRAFT_DAYS if _date(moved) >= M1_START else STALE_DAYS
++            if wait > limit:
++                fails.append(f"{pid}: waits for the owner and cites an audit-room draft unmoved {wait} days (> {limit}) -- land it at a tracked path or mark DRAFT-DECLINED (rule 9, M6)")
+         if disp in ("QUEUED", "LEAD"):
+             named = set(re.findall(r"\bQ\d+\b", where))
+             if not named:
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 575b5c7dc..4681fdcc0 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -3251,6 +3251,10 @@
+     if two:
+         return False, "; ".join("`import %s` means %s" % (n, " and ".join("%s to %s" % (f, w[0]) for f, w in list(by.items())[:2])) for n, by in two[:4]) + \
+             ": in one run the first of them answers both; load it by its path"
++    # ADDED 2026-12-26 (main's M198)
++    hid = m.hiding(ROOT)
++    if hid:
++        return False, "%d program(s) with the name of an installed module, which every test after them would be given in its place: %s; give it another name" % (len(hid), ", ".join(hid[:4]))
+     return True, "no lock imports its own module bare where another arc defines one of its name"
+ 
+ 
+@@ -3432,8 +3436,8 @@
+ 
+ def gate_documents_read():
+     """step 7 of the review's protocol, by the author's ruling of 2026-12-25 (P-885): all documents are read, room by room, for Review 100 and
+-    for every tenth review after it, and from Review 101 each review names every declared debt older than two reviews. The review after the
+-    reading fell due is not entered without it (scripts/review/documents.py, which says what the check cannot see)"""
++    for every tenth review after it, and from Review 101 each review names every declared debt older than two reviews. That review
++    is not entered without it (R102-7; scripts/review/documents.py, which says what the check cannot see)"""
+     import importlib.util
+     spec = importlib.util.spec_from_file_location("documents_for_gate", os.path.join(
+         os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "review", "documents.py"))       # read at ROOT
+@@ -3570,13 +3574,23 @@
+     return None
+ 
+ 
++def _arrival_unquoted(low):
++    """the text with the marks of a quotation blanked on every line of it but the first, at the same length: a new line of a quotation is no end of a sentence, a
++    blank line or a list inside it is one (R102-4, 2026-12-26: an honest denial that ran over two quoted lines was refused)"""
++    out, inside = [], False
++    for line in low.split("\n"):
++        m = re.match(r"[ \t]*>[ \t>]*", line)
++        out.append(line if not (m and inside) else " " * m.end() + line[m.end():]); inside = bool(m)
++    return "\n".join(out)
++
++
+ def arrival_places(low, phrases=None, inside=None):
+     """every place a phrase of arrival stands in the lower-cased text `low`: (start, end, the phrase, the words inside it, the
+     sentence's part before it, the phrase as it stands, the sentence's part after it).  A place that two phrases fit is given
+     once, to the phrase that fits it with the fewest words inside."""
+     phrases = ARRIVAL_PHRASES if phrases is None else phrases
+     inside = ARRIVAL_WORDS_INSIDE if inside is None else inside
+-    marks = list(_ARRIVAL_SENTENCE_END.finditer(low))
++    low = _arrival_unquoted(low); marks = list(_ARRIVAL_SENTENCE_END.finditer(low))
+     ends = [0] + [e.end() for e in marks]; starts = [e.start() for e in marks] + [len(low)]
+     taken = []; out = []
+     for n in range(inside + 1):
+diff --git a/scripts/review/open_review.py b/scripts/review/open_review.py
+index dad30caca..0793c1359 100644
+--- a/scripts/review/open_review.py
++++ b/scripts/review/open_review.py
+@@ -160,6 +160,7 @@
+     print("folders written from %s: %s" % (held, ", ".join("%s %d file(s)" % (f, len(work[f])) for f in folders_spec)), file=out)
+     print("plants applied: %d (%s)" % (len(plants), ", ".join("%s %d" % (f, n) for f, n in per.items())), file=out)
+     print("the plant list's SHA-256: %s" % hashlib.sha256(raw).hexdigest(), file=out)
++    print("before the review lands: a new block of it on docs/LEAD_REGISTER.md and docs/PRICED_DOORS.md, or views-fresh refuses the landing", file=out)
+     return 0
+ 
+ 
+diff --git a/tests/test_lock_own_modules.py b/tests/test_lock_own_modules.py
+index a78c60d97..c571939f3 100644
+--- a/tests/test_lock_own_modules.py
++++ b/tests/test_lock_own_modules.py
+@@ -126,3 +126,12 @@
+     with pytest.raises(StopIteration):
+         next(g)
+     assert mpmath.mp.prec == prec
++
++
++def test_no_program_has_the_name_of_an_installed_module(tmp_path):
++    """main's M198: B2078's six.py was given to every test after it in the place of the library"""
++    import importlib.metadata
++    here = {n for n in importlib.metadata.packages_distributions() if n.isidentifier()}
++    assert BI.hiding(ROOT) == [] and BI.hiding(ROOT, here) == []
++    _tree(tmp_path, "", {"frontier/B1_a/verification/six.py": "", "frontier/B2_b/verification/random.py": "", "scripts/in_six.py": "", "docs/numpy.py": ""})
++    assert BI.hiding(tmp_path) == ["frontier/B1_a/verification/six.py", "frontier/B2_b/verification/random.py"]
+diff --git a/tests/test_point_debt_gate.py b/tests/test_point_debt_gate.py
+index 8b2e7a57f..128584054 100644
+--- a/tests/test_point_debt_gate.py
++++ b/tests/test_point_debt_gate.py
+@@ -116,7 +116,8 @@
+     """P-659 (the owner's ruling, 2026-11-04): rule 7 (direction leads age after the phase-in), rule 8 (a host cannot
+     close over an open child), rule 9 (audit-room drafts land or are declined); and the owner line is printed"""
+     text = REGISTER.read_text(encoding="utf-8")
+-    r = _run(text, tmp_path, today="2026-11-05")
++    # until 2026-12-26 today="2026-11-05" here and below: on the living register, seen from a day before its stamps, rule 10 fires (R102-5)
++    r = _run(text, tmp_path)
+     assert r.returncode == 0 and "owner calls open" in r.stdout, r.stdout
+     # mended 2026-11-24 (the register wall's batch): this read the LIVE register at 2026-11-26, the day the brainstorm rows aged out;
+     # clearing them (declined, escalated, paid) made that date quiet.  A date far ahead keeps the test about the rules, not the day.
+@@ -124,7 +125,7 @@
+     assert "rule 7, M1" in late.stdout, late.stdout[:600]
+     umb = next(l for l in text.splitlines() if l.startswith("| P-629 |"))
+     planted = text.replace(umb, umb.replace("| QUEUED |", "| DONE |", 1))
+-    r8 = _run(planted, tmp_path, today="2026-11-05")
++    r8 = _run(planted, tmp_path)
+     assert r8.returncode == 1 and "rule 8" in r8.stdout, r8.stdout[:600]
+     # CHANGED 2026-11-27 (S306p, Review 89): rule 9 was tested on the live register's open rows that cite an audit/ draft
+     # without a DRAFT-DECLINED; once every such row was landed or declined (P-326 and P-589 on 2026-11-27) none was left,
+diff --git a/tests/test_review_102_tools.py b/tests/test_review_102_tools.py
+new file mode 100644
+index 000000000..325a6c579
+--- /dev/null
++++ b/tests/test_review_102_tools.py
+@@ -0,0 +1,175 @@
++"""Review 102's findings in the tools, R102-1 to R102-7 (main's M197): one test for each, red without its mend."""
++import datetime
++import importlib.util
++import os
++import pathlib
++import re
++import subprocess
++import sys
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def load(rel, name):
++    p = ROOT / rel
++    sys.path.insert(0, str(p.parent))
++    spec = importlib.util.spec_from_file_location(name, p)
++    m = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(m)
++    return m
++
++
++def harvest():
++    return load("scripts/checks/harvest_debt.py", "hd_r102")
++
++
++# ---- R102-1
++def test_a_range_is_read_to_its_end_whatever_the_pattern_begins_with():
++    m = harvest(); sm = r"(?:sm:B|sB)(\d{4})"
++    for t in ("sm:B1302–B1304", "sm:B1302–sm:B1304", "sm:B1302-1304"):
++        got = m._nums(t, sm, r"\d{4}")
++        assert got == {1302, 1303, 1304}, (t, got)
++    assert m._nums("R57–R60", r"\bR(\d{1,2})\b", r"\d{1,2}") == {57, 58, 59, 60} and m._nums("sm:B1302 — B1163, sm:B1305 – B1307", sm, r"\d{4}") == {1302, 1305} and m._nums("memos 74–78", r"\bmemos?\s+(\d{1,3})\b", r"\d{1,3}") == {74, 75, 76, 77, 78}
++
++
++def test_a_row_that_names_what_the_index_lacks_is_found_stale():
++    m = harvest(); key = {s["key"]: s for s in m.SEATS}; row = lambda t: dict(text=t)
++    assert "sm:B1999" in m.row_ids(key["sm"], row("sm:B1302 and sm:B1999"), {"sm:B1302": "x"})
++    assert "CHAT1_TO_CC_2026-01-01_GONE" in m.row_ids(key["chat1"], row("relays/CHAT1_TO_CC_2026-01-01_GONE.md"), {})
++    assert "GONE" in m.row_ids(key["audit"], row(m.AUDIT_DIR + "/GONE.md, " + m.AUDIT_DIR + "/X_DESIGN.md"), {}) and "X_DESIGN" not in m.row_ids(key["audit"], row(m.AUDIT_DIR + "/X_DESIGN.md"), {})
++    assert "gone_2026" in m.row_ids(key["auditfork"], row("reports/gone_2026/R.md"), {}) and "LP77" in m.row_ids(key["lp"], row("LP77"), {})
++    assert m.row_ids(key["sm"], row("sm:B1551"), {}) == set()                 # the draft that never was an arc
++    assert m.reconcile({"sm:B1302"}, [m.row_ids(key["sm"], row("sm:B1999"), {"sm:B1302": "x"})], {})["stale_rows"] == ["sm:B1999"]
++
++
++def _repo(tmp_path, monkeypatch, m, seat, ref, first, then, day):
++    """a main, and a seat's branch that holds `first` at its pin and `then` on `day`"""
++    def g(*a, day="2026-12-01"):
++        env = dict(os.environ, GIT_AUTHOR_DATE=day + "T12:00:00Z", GIT_COMMITTER_DATE=day + "T12:00:00Z")
++        r = subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@example.invalid", *a], capture_output=True, text=True, env=env)
++        assert r.returncode == 0, r.stderr
++        return r.stdout.strip()
++
++    def put(files, day):
++        for p, t in files.items():
++            (tmp_path / p).parent.mkdir(parents=True, exist_ok=True)
++            (tmp_path / p).write_text(t)
++        g("add", "-A")
++        g("commit", "-q", "-m", "x", day=day)
++        return g("rev-parse", "HEAD")
++    g("init", "-q", "-b", "main")
++    put({"docs/a.md": "a"}, "2026-12-01")
++    g("checkout", "-q", "-b", "seat")
++    pin = put(first, "2026-12-01")
++    head = put(then, day)
++    (tmp_path / "L.md").write_text("## Pins\n\n| seat | branch | pin | read |\n|---|---|---|---|\n| %s | b | `%s` | x |\n" % (seat, pin[:9]))
++    for k, v in (("ROOT", tmp_path), ("LEDGER", tmp_path / "L.md"), ("RELAY_LEDGER", tmp_path / "none.md"), ("SEATS", [s for s in m.SEATS if s["key"] == seat])):
++        monkeypatch.setattr(m, k, v)
++    g("remote", "add", "origin", str(tmp_path))
++    g("update-ref", "refs/remotes/origin/main", "main")
++    g("update-ref", "refs/remotes/origin/" + ref, head)
++
++    def look(today):
++        monkeypatch.setattr(m, "_today", lambda: datetime.date.fromisoformat(today))
++        r = m.run()
++        assert r["integrity"] == [], r["integrity"]
++        return r["seats"][seat]
++    return look
++
++
++def test_a_relay_on_a_banking_branch_grows_old_and_is_named(tmp_path, monkeypatch, capsys):
++    m = harvest(); relay = "SM3_TO_CC_2026-12-02_A_THING_TO_SAY.md"
++    look = _repo(tmp_path, monkeypatch, m, "sm3", "sm3/banking", {"relays/STATUS_SM3.md": "1"}, {"relays/" + relay: "to main", "relays/STATUS_SM3.md": "2"}, "2026-12-02")
++    s = look("2026-12-03")
++    assert s["bank_items"] == ["relays/" + relay] and s["relays_unrowed"] == [relay] and s["aged"] == []
++    assert look("2026-12-24")["aged"] == ["relay:relays/" + relay]
++    m.print_report(m.run(), verbose=False)
++    assert "BANKING FILES ONLY" not in capsys.readouterr().out
++
++
++def test_a_branch_whose_cards_the_queue_has_filed_does_not_grow_old(tmp_path, monkeypatch):
++    m = harvest(); card = "relays/claims/CLAIM_2026-12-02_a_card.md"
++    then = {card: "decisive script: relays/own/run.py", "relays/own/run.py": "1", "relays/own/run.json": "{}"}
++    look = _repo(tmp_path, monkeypatch, m, "smcards", "sm/cards", {"relays/x.md": "x"}, then, "2026-12-02")
++    monkeypatch.setattr(m.relay_debt, "queue_places", lambda: set())
++    assert any(a.startswith("branch: 1 commit") for a in look("2026-12-24")["aged"])
++    monkeypatch.setattr(m.relay_debt, "queue_places", lambda: {("sm/cards", card)})
++    s = look("2026-12-24")
++    assert s["aged"] == [] and s["commits_waiting"] == 0
++    assert m.with_the_cards({card, "relays/note.md", "relays/own/run.py"}, [card], lambda p: "relays/own/run.py") == {card, "relays/own/run.py"}
++
++
++# ---- R102-2
++def test_the_working_tree_is_swept_by_name_and_with_what_git_ignores(tmp_path, monkeypatch, capsys):
++    m = load("scripts/checks/absence_sweep.py", "as_r102")
++    g = lambda *a: subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@example.invalid", *a], check=True, capture_output=True)
++    g("init", "-q"); (tmp_path / ".gitignore").write_text("audit/\n.venv/\n"); g("add", "-A"); g("commit", "-q", "-m", "x")
++    (tmp_path / "ONLY_ITS_NAME.txt").write_text("nothing"); (tmp_path / "audit").mkdir(); (tmp_path / "audit" / "draft.md").write_text("the hidden word"); (tmp_path / ".venv").mkdir(); (tmp_path / ".venv" / "x.py").write_text("made by a machine")
++    monkeypatch.setattr(m, "ROOT", tmp_path)
++    assert m.present(m.sweep("only_its_name")) and m.present(m.sweep("hidden word")) and m.present(m.sweep("hidden +word", regex=True)) and m.present(m.sweep("draft.md"))
++    r = m.sweep("made by a machine"); assert not m.present(r)
++    m.render(r); out = capsys.readouterr().out
++    assert "ABSENT" in out and "by name and by text, ignored files with it" in out and "not looked at: .venv" in out
++
++
++# ---- R102-3
++def test_the_papers_table_is_not_printed_over_a_defect_and_every_run_says_so(tmp_path):
++    text = (ROOT / "scripts/checks/paper_provenance.py").read_text(encoding="utf-8")
++    (tmp_path / "scripts" / "checks").mkdir(parents=True); p = tmp_path / "scripts" / "checks" / "paper_provenance.py"
++    p.write_text(text.replace("ROOT = pathlib.Path(__file__).resolve().parents[2]", "ROOT = pathlib.Path(%r)" % str(ROOT)).replace("CLAIMS = [", 'CLAIMS = [("X", "an unsupported sentence", ["B99991"], "settled"),', 1))
++    for args in ((), ("--tex",)):
++        r = subprocess.run([sys.executable, "-B", str(p), *args], capture_output=True, text=True)
++        assert r.returncode == 1 and "B99991" in r.stdout + r.stderr and "carry a test lock" not in r.stdout, args
++    assert "a claim that rides on a settled verdict may lack one" in text
++
++
++# ---- R102-4
++def test_a_denial_that_runs_over_two_quoted_lines_is_read_whole():
++    g = load("scripts/gates/gates.py", "gates_r102")
++    excused = lambda t: [bool(g.arrival_excuse(b, p, a)) for _, _, _, _, b, p, a in g.arrival_places(t.lower())]
++    phrase = "derives the standard model"
++    assert excused("> nobody says, and it does not say anywhere, that it\n> %s." % phrase) == excused("nobody says, and it does not say anywhere, that it\n%s." % phrase) == [True]
++    assert excused("> it is not said.\n>\n> The program %s." % phrase) == [False] and excused("> it is not so\n> - the program %s." % phrase) == [False]      # a blank line and a list end it, as before
++    assert excused("It is not so:\n\n> the program %s." % phrase) == [False]
++    t = "a\n> b\n> > c\nd"; assert len(g._arrival_unquoted(t)) == len(t)
++    ok, said = g.gate_arrival_phrases(); assert ok and "3 old line(s) frozen by key" in said, said
++
++
++# ---- R102-5
++def _register(m, rows):
++    head = "| Q1 | x |\n"; n = m.FLOOR
++    body = ["| P-%03d | 2026-12-01 | MA | x | DECLINED | x | 2026-12-01 |" % i for i in range(1, n + 1)]
++    for i, r in enumerate(rows): body[i] = "| P-%03d | %s |" % (i + 1, r)
++    return head + "\n".join(body)
++
++
++def test_a_stamp_from_the_future_a_waiting_draft_and_the_later_reviews_leads():
++    m = load("scripts/checks/point_debt.py", "pd_r102"); day = datetime.date(2026, 12, 26)
++    said = lambda *rows: [f for f in m.check(_register(m, rows), today=day)[0] if f.startswith("P-001")]
++    lead = lambda src, moved, where="[LEAD] Q1": "2026-11-05 | %s | x | QUEUED | %s | %s" % (src, where, moved)
++    assert any("rule 10" in f for f in said(lead("MA", "2027-01-05"))) and any("rule 10" in f for f in said(lead("MA", "2026-12-20", "[LEAD] Q1 ESCALATED(2027-02-01: x)")))
++    assert said(lead("MA", "2026-12-27")) == []                                    # a day of grace
++    assert any("rule 9" in f for f in said("2026-11-05 | MA | x | OWNER | audit/draft.md | 2026-11-20")) and said("2026-11-05 | MA | x | OWNER | docs/a.md | 2026-11-20") == []
++    for src, old in (("R74", True), ("R80", True), ("R99", True), ("R102", True), ("MA", False), ("R63", False)):
++        assert any("rule 7" in f for f in said(lead(src, "2026-11-20"))) == old, src
++
++
++# ---- R102-6
++def test_a_cards_number_before_the_word_of_asking():
++    m = load("scripts/checks/asked_and_in.py", "aai_r102"); got = lambda t: [x[:2] for x in m.asked(t)]
++    assert got("M121 (sm2), hostile, is asked") == [(121, "sm2")] and got("M121, sm3: a hostile reading is owed") == [(121, "sm3")] and got("M142 is still asked") == [(142, None)]
++    assert got("asked M121 of sm2") == [(121, "sm2")]
++    for t in ("M121 was asked", "(sm3, M60, row 2343): nothing is asked for", "M60 stands; it is asked", "the seat's M121 asked for a proof", "M54, from the card alone: nothing is asked of the whole"): assert got(t) == [], t
++    assert m.scan()[0] == []
++
++
++# ---- R102-7, and the kit
++def test_the_template_the_scoreboard_and_the_kit_say_what_is_so(tmp_path):
++    t = (ROOT / "docs/progress/REVIEW_TEMPLATE.md").read_text(encoding="utf-8")
++    assert "the gate asks for it at that review's own entry" in t and "the gate asks for it at the next one's entry" not in t and "docs/PRICED_DOORS.md" in t and "views-fresh" in t
++    b = load("scripts/checks/inputs_scoreboard.py", "sb_r102")
++    assert [b._traded(dict(out=o, **{"in": {k: 1 for k in i}})) for o, i in (("ab", "c"), ("ab", "cd"), ("a", ""), ("", "a"))] == ["**1 traded, 1 saved:** ", "**a trade:** ", "", ""]
++    assert re.search(r"\*\*3 traded, 1 saved:\*\* E08", (ROOT / "docs/TOTAL_INPUTS_SCOREBOARD.md").read_text(encoding="utf-8"))
++    assert "PRICED_DOORS.md" in (ROOT / "scripts/review/open_review.py").read_text(encoding="utf-8")
+-- 
+2.43.0
+
