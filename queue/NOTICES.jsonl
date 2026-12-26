@@ -2697,3 +2697,4 @@
 {"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
 {"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
+{"at": "2026-12-26T17:05:53Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: seals sighted: V1 at 2026-12-26T17:05:53Z, V2 not yet; no verdict may be opened yet (K1)"}
