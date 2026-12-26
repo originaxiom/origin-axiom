@@ -1,0 +1,771 @@
+{
+  "front": "Front 2 (M68 / B2088 Sec 6 #1 + B2087 W_3 Filter, Blind to Sealed)",
+  "part_2a_superalgebra_maurer_cartan": {
+    "dim_L_even": 64,
+    "dim_L_odd": 65,
+    "dim_P_even": 48,
+    "dim_P_odd": 48,
+    "dim_even": 112,
+    "dim_odd": 113,
+    "dim_total": 225,
+    "maurer_cartan_LL_ranks": {
+      "{L_d-1_5bar, L_d1_45} -> L_d0_24": [
+        24,
+        24
+      ],
+      "{L_d-1_5bar, L_d3_15bar} -> L_d2_40bar": [
+        40,
+        40
+      ],
+      "{L_d1_45, L_d1_45} -> L_d2_40bar": [
+        40,
+        40
+      ]
+    },
+    "maurer_cartan_LP_ranks_per_dir": {
+      "{L_d-1_5bar, P_k2} -> P_k1": [
+        5,
+        5
+      ],
+      "{L_d-1_5bar, P_k4} -> P_k3": [
+        10,
+        10
+      ],
+      "{L_d1_45, P_k2} -> P_k3": [
+        10,
+        10
+      ]
+    },
+    "maurer_cartan_PP_identically_zero": 1
+  },
+  "part_2b_electric_charge_mc_theorem": {
+    "H5bar_H45_bracket_sl5_diag": [
+      -1,
+      -1,
+      -1,
+      3,
+      0
+    ],
+    "H5bar_H45_equals_3_Qem": 1,
+    "maximal_mc_branch_dims": [
+      8,
+      8
+    ],
+    "maximal_mc_branches": [
+      [
+        "H_5bar",
+        "H_15bar",
+        "P0_1",
+        "P1_1",
+        "P2_1",
+        "P0_5bar_neut",
+        "P1_5bar_neut",
+        "P2_5bar_neut"
+      ],
+      [
+        "H_45",
+        "H_15bar",
+        "P0_1",
+        "P1_1",
+        "P2_1",
+        "P0_5bar_neut",
+        "P1_5bar_neut",
+        "P2_5bar_neut"
+      ]
+    ],
+    "n_maximal_mc_vacuum_branches": 2,
+    "n_neutral_scalars_reading_B": 9,
+    "n_nonzero_pairs": 1,
+    "n_unordered_pairs_including_squares": 45,
+    "n_zero_pairs": 44,
+    "unique_nonzero_pair": [
+      "H_5bar",
+      "H_45"
+    ]
+  },
+  "part_2c_wilson_line_triality_filter": {
+    "reading_A_even_112": {
+      "irreps": [
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 12,
+          "W2_H0_nonzero_triality_states": 0,
+          "W2_H1Todd_light": 12,
+          "W2_H1Todd_nonzero_triality_states": 12,
+          "W3_H0_higgs_doublets": 0,
+          "W3_H0_light": 12,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 12,
+          "dim": 24,
+          "multiplicity": 1,
+          "n_sm_pieces": 5,
+          "name": "24_L_d0",
+          "pieces": [
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": 0,
+              "su2_dim": 1,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": 0,
+              "su2_dim": 3,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 1,
+              "Y6": -5,
+              "su2_dim": 2,
+              "su3_dim": 3,
+              "su3_pq": [
+                1,
+                0
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 2,
+              "Y6": 5,
+              "su2_dim": 2,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": 0,
+              "su2_dim": 1,
+              "su3_dim": 8,
+              "su3_pq": [
+                1,
+                1
+              ]
+            }
+          ],
+          "sm_singlets": 1,
+          "yukawa_conj": [],
+          "yukawa_direct": []
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 20,
+          "W2_H0_nonzero_triality_states": 12,
+          "W2_H1Todd_light": 20,
+          "W2_H1Todd_nonzero_triality_states": 18,
+          "W3_H0_higgs_doublets": 0,
+          "W3_H0_light": 10,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 30,
+          "dim": 40,
+          "multiplicity": 1,
+          "n_sm_pieces": 6,
+          "name": "40bar_L_d2",
+          "pieces": [
+            {
+              "W2_phase": 1,
+              "W3_phase": 0,
+              "Y6": -9,
+              "su2_dim": 2,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 2,
+              "Y6": -4,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 1,
+              "Y6": 1,
+              "su2_dim": 2,
+              "su3_dim": 3,
+              "su3_pq": [
+                1,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": 6,
+              "su2_dim": 1,
+              "su3_dim": 8,
+              "su3_pq": [
+                1,
+                1
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 2,
+              "Y6": -4,
+              "su2_dim": 3,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 1,
+              "Y6": 1,
+              "su2_dim": 2,
+              "su3_dim": 6,
+              "su3_pq": [
+                0,
+                2
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [],
+          "yukawa_direct": []
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 3,
+          "W2_H0_nonzero_triality_states": 3,
+          "W2_H1Todd_light": 2,
+          "W2_H1Todd_nonzero_triality_states": 0,
+          "W3_H0_higgs_doublets": 1,
+          "W3_H0_light": 2,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 3,
+          "dim": 5,
+          "multiplicity": 3,
+          "n_sm_pieces": 2,
+          "name": "5_P_k1",
+          "pieces": [
+            {
+              "W2_phase": 1,
+              "W3_phase": 0,
+              "Y6": 3,
+              "su2_dim": 2,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 1,
+              "Y6": -2,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                1,
+                0
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [
+            "10*5bar"
+          ],
+          "yukawa_direct": [
+            "1*5bar",
+            "10*10"
+          ]
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 4,
+          "W2_H0_nonzero_triality_states": 3,
+          "W2_H1Todd_light": 6,
+          "W2_H1Todd_nonzero_triality_states": 6,
+          "W3_H0_higgs_doublets": 0,
+          "W3_H0_light": 1,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 9,
+          "dim": 10,
+          "multiplicity": 3,
+          "n_sm_pieces": 3,
+          "name": "10bar_P_k3",
+          "pieces": [
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": -6,
+              "su2_dim": 1,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 1,
+              "Y6": 4,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                1,
+                0
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 2,
+              "Y6": -1,
+              "su2_dim": 2,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [
+            "5bar*5bar"
+          ],
+          "yukawa_direct": [
+            "1*10"
+          ]
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 1,
+          "W2_H0_nonzero_triality_states": 0,
+          "W2_H1Todd_light": 0,
+          "W2_H1Todd_nonzero_triality_states": 0,
+          "W3_H0_higgs_doublets": 0,
+          "W3_H0_light": 1,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 0,
+          "dim": 1,
+          "multiplicity": 3,
+          "n_sm_pieces": 1,
+          "name": "1_P_k5",
+          "pieces": [
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": 0,
+              "su2_dim": 1,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            }
+          ],
+          "sm_singlets": 1,
+          "yukawa_conj": [
+            "1*1"
+          ],
+          "yukawa_direct": [
+            "1*1"
+          ]
+        }
+      ],
+      "totals": {
+        "W2_H0_higgs_doublets": 0,
+        "W2_H0_light": 56,
+        "W2_H0_nonzero_triality_states": 30,
+        "W2_H1Todd_light": 56,
+        "W2_H1Todd_nonzero_triality_states": 48,
+        "W3_H0_higgs_doublets": 3,
+        "W3_H0_light": 34,
+        "W3_H0_nonzero_triality_states": 0,
+        "W3_H1Todd_light": 78,
+        "letter_sm_singlets": 1,
+        "sm_singlets": 4,
+        "total_states": 112
+      }
+    },
+    "reading_B_odd_113": {
+      "irreps": [
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 3,
+          "W2_H0_nonzero_triality_states": 3,
+          "W2_H1Todd_light": 2,
+          "W2_H1Todd_nonzero_triality_states": 0,
+          "W3_H0_higgs_doublets": 1,
+          "W3_H0_light": 2,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 3,
+          "dim": 5,
+          "multiplicity": 1,
+          "n_sm_pieces": 2,
+          "name": "5bar_L_d-1",
+          "pieces": [
+            {
+              "W2_phase": 1,
+              "W3_phase": 0,
+              "Y6": -3,
+              "su2_dim": 2,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 2,
+              "Y6": 2,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [
+            "1*5bar",
+            "10*10"
+          ],
+          "yukawa_direct": [
+            "10*5bar"
+          ]
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 21,
+          "W2_H0_nonzero_triality_states": 21,
+          "W2_H1Todd_light": 24,
+          "W2_H1Todd_nonzero_triality_states": 6,
+          "W3_H0_higgs_doublets": 1,
+          "W3_H0_light": 18,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 27,
+          "dim": 45,
+          "multiplicity": 1,
+          "n_sm_pieces": 7,
+          "name": "45_L_d1",
+          "pieces": [
+            {
+              "W2_phase": 1,
+              "W3_phase": 0,
+              "Y6": 3,
+              "su2_dim": 2,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 1,
+              "Y6": -2,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                1,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 2,
+              "Y6": 8,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 2,
+              "Y6": -7,
+              "su2_dim": 2,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 1,
+              "Y6": -2,
+              "su2_dim": 1,
+              "su3_dim": 6,
+              "su3_pq": [
+                0,
+                2
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 1,
+              "Y6": -2,
+              "su2_dim": 3,
+              "su3_dim": 3,
+              "su3_pq": [
+                1,
+                0
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 0,
+              "Y6": 3,
+              "su2_dim": 2,
+              "su3_dim": 8,
+              "su3_pq": [
+                1,
+                1
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [
+            "10*5bar"
+          ],
+          "yukawa_direct": [
+            "10*10"
+          ]
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 9,
+          "W2_H0_nonzero_triality_states": 6,
+          "W2_H1Todd_light": 6,
+          "W2_H1Todd_nonzero_triality_states": 6,
+          "W3_H0_higgs_doublets": 0,
+          "W3_H0_light": 3,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 12,
+          "dim": 15,
+          "multiplicity": 1,
+          "n_sm_pieces": 3,
+          "name": "15bar_L_d3",
+          "pieces": [
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": -6,
+              "su2_dim": 3,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 2,
+              "Y6": -1,
+              "su2_dim": 2,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 1,
+              "Y6": 4,
+              "su2_dim": 1,
+              "su3_dim": 6,
+              "su3_pq": [
+                0,
+                2
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [
+            "5bar*5bar"
+          ],
+          "yukawa_direct": []
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 1,
+          "W2_H0_nonzero_triality_states": 0,
+          "W2_H1Todd_light": 0,
+          "W2_H1Todd_nonzero_triality_states": 0,
+          "W3_H0_higgs_doublets": 0,
+          "W3_H0_light": 1,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 0,
+          "dim": 1,
+          "multiplicity": 3,
+          "n_sm_pieces": 1,
+          "name": "1_P_k0",
+          "pieces": [
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": 0,
+              "su2_dim": 1,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            }
+          ],
+          "sm_singlets": 1,
+          "yukawa_conj": [
+            "1*1"
+          ],
+          "yukawa_direct": [
+            "1*1"
+          ]
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 4,
+          "W2_H0_nonzero_triality_states": 3,
+          "W2_H1Todd_light": 6,
+          "W2_H1Todd_nonzero_triality_states": 6,
+          "W3_H0_higgs_doublets": 0,
+          "W3_H0_light": 1,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 9,
+          "dim": 10,
+          "multiplicity": 3,
+          "n_sm_pieces": 3,
+          "name": "10_P_k2",
+          "pieces": [
+            {
+              "W2_phase": 0,
+              "W3_phase": 0,
+              "Y6": 6,
+              "su2_dim": 1,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 2,
+              "Y6": -4,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            },
+            {
+              "W2_phase": 1,
+              "W3_phase": 1,
+              "Y6": 1,
+              "su2_dim": 2,
+              "su3_dim": 3,
+              "su3_pq": [
+                1,
+                0
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [
+            "1*10"
+          ],
+          "yukawa_direct": [
+            "5bar*5bar"
+          ]
+        },
+        {
+          "W2_H0_higgs_doublets": 0,
+          "W2_H0_light": 3,
+          "W2_H0_nonzero_triality_states": 3,
+          "W2_H1Todd_light": 2,
+          "W2_H1Todd_nonzero_triality_states": 0,
+          "W3_H0_higgs_doublets": 1,
+          "W3_H0_light": 2,
+          "W3_H0_nonzero_triality_states": 0,
+          "W3_H1Todd_light": 3,
+          "dim": 5,
+          "multiplicity": 3,
+          "n_sm_pieces": 2,
+          "name": "5bar_P_k4",
+          "pieces": [
+            {
+              "W2_phase": 1,
+              "W3_phase": 0,
+              "Y6": -3,
+              "su2_dim": 2,
+              "su3_dim": 1,
+              "su3_pq": [
+                0,
+                0
+              ]
+            },
+            {
+              "W2_phase": 0,
+              "W3_phase": 2,
+              "Y6": 2,
+              "su2_dim": 1,
+              "su3_dim": 3,
+              "su3_pq": [
+                0,
+                1
+              ]
+            }
+          ],
+          "sm_singlets": 0,
+          "yukawa_conj": [
+            "1*5bar",
+            "10*10"
+          ],
+          "yukawa_direct": [
+            "10*5bar"
+          ]
+        }
+      ],
+      "totals": {
+        "W2_H0_higgs_doublets": 0,
+        "W2_H0_light": 57,
+        "W2_H0_nonzero_triality_states": 48,
+        "W2_H1Todd_light": 56,
+        "W2_H1Todd_nonzero_triality_states": 30,
+        "W3_H0_higgs_doublets": 5,
+        "W3_H0_light": 35,
+        "W3_H0_nonzero_triality_states": 0,
+        "W3_H1Todd_light": 78,
+        "letter_sm_singlets": 0,
+        "sm_singlets": 3,
+        "total_states": 113
+      }
+    }
+  },
+  "part_2d_haar_diffs": {
+    "Q3_em_U5": 8.881784197001252e-16,
+    "ad_H5bar_24x45_U24_U45": 5.551115123125783e-16
+  },
+  "score": "0 of 19"
+}

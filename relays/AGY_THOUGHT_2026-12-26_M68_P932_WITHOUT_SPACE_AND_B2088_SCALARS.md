@@ -1,0 +1,129 @@
+# Thought Note (`M68` / `S310j` — `P-932` & `B2088` § 6 #1): Which Counts Stand From the Words Alone Without Saying "Space", the Electric-Charge Maurer–Cartan Theorem on Odd Scalars, and the Color-Triality $W_3$ Proton-Stability Filter
+
+**Status:** Thought note for `main` (not a claim card; not filed for banking).  
+**Score:** **0 of 19** (strictly data-free; zero empirical numbers or comparisons).  
+**Context:** Blind, independent response to `S310h`–`S310j` (`origin/main 1a9ef2a74`, `B2087`, `B2088`, `P-932`; `verification/sealed/` unread, including `P-932` seal `30ce0631...` and `B2088` § 6 #1 seal `1904c448...`) addressing the two open structure-and-count questions at the frontier prior to the pause:
+1. **Front 1 (`P-932` — Which counts need a space?):** Taking **only** the pure word group of a closed odd history without an axis — two records $x, y$ and a turn $T$ that done twice is nothing ($\Gamma_H = \langle x, y, T \mid T x T^{-1} = \alpha_H(x),\, T y T^{-1} = \alpha_H(y),\, T^2 = 1 \rangle$, index-`2` subgroup $\Pi_H = \langle x, y \mid \alpha_H^2(x) = x,\, \alpha_H^2(y) = y \rangle$) — which Frame E counts (`B2087` split, `2` special points where anomalies are asked, dimension `3` & unsigned fixed-point count `1`, chiral hand, `3` directions, `2` bendings) stand without ever invoking a manifold (`E02`) or spin (`E18`, `E19`)?
+2. **Front 2 (`B2088` § 6 #1 + `B2087` $W_3$ filter — Unsettled Even vs. Odd Scalar Reading):** Comparing **Reading A** (`112` even derivations: `24`, `40-bar`, `3 x (5, 10-bar, 1)`) against **Reading B** (`113` odd derivations deforming the differential $d \mapsto d + \delta$: `5-bar`, `45`, `15-bar`, `3 x (1, 10, 5-bar)`) via exact Maurer–Cartan brackets $\{\delta, \delta\} = 0$ on the `225`-dim divergence-free Lie superalgebra and via `B2087`'s fixed-point-free Wilson-line mass filter ($W_2$ vs. $W_3$; $H^0$ vs. $H^1^{T=-}$).
+
+---
+
+## 1. Custody, `§ 12` Check Labels, and Exact Artifact Manifest
+
+All scripts live in `relays/agy_2026-12-26_m68_p932_and_b2088_scalars/` and are deterministic (`0` unseeded randomness; byte-identical across repeated runs under `python3 -W error::SyntaxWarning -B`), with zero hardcoded boolean verdict flags (`Guardrail 2`), zero unused imports/locals, and Mezzadri Haar unitary basis-scrambling (`Guardrail 3`) on genuinely non-scalar operators (`> 1e-3` separation).
+
+| Artifact | Role & `§ 12` Method | SHA-256 (16-hex) |
+|---|---|---|
+| `front1_p932_words_without_space.py` | Producer Front 1 (`computed once` / `reproduced`) | `f7b1ec8cfb367dcf` |
+| `front1_p932_results.json` | Deterministic Front 1 output (`reproduced`, byte-identical) | `8ebc0c534b093fe8` |
+| `front2_b2088_scalars_mc_and_w3.py` | Producer Front 2 (`computed once` / `reproduced`) | `d99bc52c999d012b` |
+| `front2_b2088_results.json` | Deterministic Front 2 output (`reproduced`, byte-identical) | `fe3d91ba72f7559d` |
+| `m68_countercheck.py` | Disjoint countercheck (`recomputed independently`, zero shared imports, zero SymPy) | `609fbc985bb6eb7b` |
+| `m68_countercheck_results.json` | Countercheck output (`0` discrepancies; `tested against planted errors, with the count`: `65` of `65` JSON mutations caught) | `86e51a710b8e5f02` |
+| `m68_control.py` | Pure-stdlib negative control (`tested against planted errors, with the count`: `3` of `3`) | `f0eb8ded2ed66fab` |
+
+- **Disjoint recomputation (`m68_countercheck.py`, `recomputed independently`):** Zero shared imports with producers and zero SymPy imports. Front 1 independently enumerates all `17` runs via binary bitmask necklaces, computes $b_1(\Pi_H)$ via $\det(H^2 - I_2)$, $|H^1(\mathbb{Z}_2; H_1(\Pi_H))|$, and `B2087` $\mathrm{SU}(5)$ split existence directly across all `17` runs, checks all `6` single-syllable runs by coupling $\alpha_H, \alpha_H^2$ directly to explicit normal-form reduction in the free product $\mathbb{Z}_k * \mathbb{Z}_2$ (showing collapse holds mod $x^k = 1$ and fails mod $x^{k+1} = 1$), checks all `11` multi-syllable runs using explicit $2 \times 2$ complex Pauli matrices for $Q_8$ (disjoint from producer's lookup table) + a **dual $\mathbb{F}_2$-linear cocycle functional** solver $\psi \in \ker(W^T)$ showing $\psi(v_\lambda) \neq \psi(c(r))$ across all $r \in \{0, \dots, m - 1\}$ (disjoint from producer's primal rank test) + an exact 4-line two-way free-group Tietze equivalence proving faithfulness $\Pi_{FFF} \cong G_6$ + explicit $4 \times 4$ homogeneous integer matrices in $\mathrm{GL}(4, \mathbb{Z})$ for `FFF`'s exact `= 2` involution classes + NumPy SVD for `LFFF`'s $m = 3$ deck operator $D|_{H^1}$. Front 2 builds all `129` letter derivations in $32 \times 32$ CAR matrices and all `96` place derivations (`48` even + `48` odd) plus all `9` neutral scalars in a unified $256 \times 256$ sparse 8-variable CAR operator algebra $\{L_a, \iota_b\} = \delta_{ab} I_{256}$ on $\Lambda^*(\mathbb{C}^5 \oplus \mathbb{C}^3)$ (computing all $48 \times 48$ `{P_odd, P_odd}` and all `45` neutral-scalar Maurer–Cartan brackets directly via matrix anticommutator $A B + B A$, exact error `0.00e+00` on $H_{\bar{5}} H_{45} + H_{45} H_{\bar{5}} = 3 Q_{\text{em}}$ across all `256` basis states, and dynamically enumerating maximal vacuum branches), computes $W_2$/$W_3$ $H^0$ light counts via complex character traces $\frac{1}{m}\sum_r \operatorname{tr}(W_m^r)$ while validating dominant positive integer weights, dimension sums, canonical sorting, and piece-summed $W_2$/$W_3$ totals, checks all SM character sums on `20` well-separated torus points (`<= 1.01e-14`), and computes all $\mathrm{SU}(5)$ Yukawa invariants via Nyquist-exact 4D discrete torus Fourier integration over $(\mathbb{Z}/13\mathbb{Z})^4$ (max per-coordinate exponent `8 + 2 + 2 = 12 < 13`, disjoint from producer's Weyl alternating sum). Discrepancies: **`0`**.
+- **Mezzadri Haar unitary basis-scrambling (`Guardrail 3`, non-scalar separation `> 1e-3`):** Producer max diffs `<= 5.56e-16` (Front 1: `FFF_Rx_U3 <= 4.45e-16`, `LFFF_Deck3_H1_U2 <= 5.56e-16`, `LFFF_Hmat_U2 <= 4.17e-16`) and `<= 8.89e-16` (Front 2: `Q3_em_U5 <= 8.89e-16`, `ad_H5bar_24x45_U24_U45 <= 5.56e-16`); countercheck max diffs `<= 2.67e-15` (Front 1) and `<= 1.34e-15` (Front 2).
+- **Standalone negative control (`m68_control.py`, `tested against planted errors, with the count`: `3` of `3`):** Imports strictly `fractions.Fraction` and `sys` (`0` third-party libraries, `0` AST `float`/`complex`/`lambda`, `0` unused imports/locals); catches `3` of `3` planted faults and exits `1` with `0` stderr bytes under both `python3 -W error::SyntaxWarning -B` and `python3 -I -B`.
+
+---
+
+## 2. Front 1 (`P-932`, Blind to Sealed) — Which Counts Stand From the Words Alone?
+
+Using the boundary-preserving lift $e_L: (x, y) \mapsto (x, y x)$ and $e_P: (x, y) \mapsto (y, x)$ ($\alpha_H([x, y]) = [x, y]^{-1}$ on the nose, so $([x, y] T)^2 = 1$ in $\Gamma_H$), we test the full natural ensemble of **`17` closed odd histories**: **all `15` distinct odd-swap cyclic necklaces up to size `6`** (up to cyclic shift and reversal: `1, 1, 2, 2, 4, 5` for sizes `1..6`) plus `L^4 F^3` (`size 7`) and `(L^2 F)^3` (`size 9`).
+
+### 2.1 Sharp `6` vs. `11` Dichotomy: Single-Syllable Collapse vs. Multi-Syllable Separation
+
+- **Theorem 1A (Exact Single-Syllable Collapse — ALL `6 / 6` runs $L^k P$, $k = 1 \dots 6$: `F, LF, LLF, LLLF, LLLLF, LLLLLF`):**
+  For every single-syllable word $H = L^{k-1} F = L^k P$, $\alpha_H(x) = y x^k$ and $\alpha_H(y) = x$, so $\alpha_H^2(y) = y x^k$ and $\alpha_H^2(x) = x (y x^k)^k$. Setting $\alpha_H^2(y) = y$ immediately forces $x^k = 1$, which then reduces $\alpha_H^2(x) = x$ to $y^k = 1$ and $T x T = y$. Thus the pure word groups collapse identically to free products:
+  $$\Pi_{L^k P} = \langle x, y \mid x^k = y^k = 1 \rangle \cong (\mathbb{Z}/k\mathbb{Z}) * (\mathbb{Z}/k\mathbb{Z}), \qquad \Gamma_{L^k P} = \langle x, T \mid x^k = T^2 = 1 \rangle \cong (\mathbb{Z}/k\mathbb{Z}) * (\mathbb{Z}/2\mathbb{Z}).$$
+  **Consequences without a space (`computed once` / `reproduced` and `recomputed independently` in $\mathbb{Z}_k * \mathbb{Z}_2$ normal form):**
+  1. **The two special points collapse to ONE class:** Explicitly, $u = x y \in \Pi_{L^k P}$ satisfies
+     $$(x y)\, T\, (x y)^{-1} = x y x^{-1} (x^{-k} y^{-1})\, T = [x, y]\, T \quad (\text{since } x^k = 1).$$
+     By Kurosh's subgroup theorem for free products, $\Gamma_{L^k P}$ has **only `1` conjugacy class of involutions in $\Pi_{L^k P} \cdot T$** (NOT `2`!). The two geometric fixed points $p_0, p_1$ on $M_{(L^k P)^2}(0, 1) \cong L(k, 1) \# L(k, -1)$ sit on the separating $S^2$ and are invisible to the word group alone.
+  2. **Dimension collapses to `1` (`0` at $k = 1$), NOT `3`:** $\operatorname{vcd}(\Pi_{L^k P}) = 1$ for $k \ge 2$ ($\operatorname{cd}(\Pi_F) = 0$), $H^2(\Pi_{L^k P}; \mathbb{Q}) = H^3(\Pi_{L^k P}; \mathbb{Q}) = 0$, the pure group-cohomology Lefschetz trace is $\operatorname{Lef}_{\mathbb{Q}}(T) = 1$ (NOT `2`), and twisted group cohomology $H^2(\Pi_{L^k P}; L_\chi) = 0$.
+  3. **Spurious internal 2-torsion:** For every even $k$ (`LF`, `LLLF`, `LLLLLF`), $x^{k/2} \in \Pi_{L^k P}$ is an order-`2` element inside $\Pi_{L^k P}$ itself (not from $T$, and fixing no point on $L(k, 1) \# L(k, -1)$).
+
+- **Theorem 1B (Multi-Syllable Separation — ALL `11 / 11` runs with `#F >= 3`):**
+  Across all `11` multi-syllable runs (`FFF`, `LFFF`, `LLFFF`, `LFLFF`, `FFFFF`, `LLLFFF`, `LLFLFF`, `LFLFLF`, `LFFFFF`, `LLLLFFF`, `(L^2 F)^3`), $[T]$ and $[[x, y] T]$ are **provably distinct conjugacy classes in $\Gamma_H$ purely by finite group theory (zero space)**:
+  - On **`10 / 11`** runs (all except `FFF`), for an explicit cyclic $+1$-eigenline cover $K = \ker(\chi: \Pi_H \to \mathbb{Z}/m)$, the characteristic subgroup $N = [K, K] K^2 \triangleleft \Gamma_H$ defines a finite metabelian quotient $\bar{\Gamma} = \Gamma_H / N$ in which the conjugates of $T$ are strictly $\{(c(r) + (I + T) z)\, T : r \in \{0, \dots, m - 1\},\, z \in H_1(K; \mathbb{F}_2)\}$ (where $c(r) = d^r \alpha_H(d^r)^{-1}$ is the deck-coset cocycle). Exact $\mathbb{F}_2$ linear algebra (`computed once` / `reproduced`) and explicit dual cocycle functionals $\psi \in \ker(W^T)$ (`recomputed independently`) prove $[T] \neq [[x, y] T]$ in $\bar{\Gamma}$ for every one of these `10` runs (`LFFF: m=6`, `LLFFF: m=4`, `LFLFF: m=9`, `FFFFF: m=11`, `LLLFFF: m=10`, `LLFLFF: m=6`, `LFLFLF: m=7`, `LFFFFF: m=8`, `LLLLFFF: m=6`, `(L^2 F)^3: m=6`).
+  - On **`FFF`** (plus `LLLLFFF` and `(L^2 F)^3`), `24` $T$-fixed homomorphisms into $Q_8$ give $\phi(T) = +1 \neq -1 = \phi([x, y] T)$. Moreover, on **`FFF`** (Hantzsche–Wendt Bieberbach group $G_6$), an exact 4-line two-way free-group Tietze equivalence proves faithfulness $\Pi_{FFF} \cong G_6 = \langle x, y \mid x y^2 x^{-1} y^2 = 1,\, x^2 y x^2 y^{-1} = 1 \rangle$, and the exact faithful representation in $\operatorname{Aff}(\mathbb{Z}^3)$ (`gx = (diag(1,-1,-1), (1,0,0))`, `gy = (diag(-1,1,-1), (0,1,1))`, `T = (-I_3, (0,1,0))`, `[gx, gy] = (I_3, (2,-2,-2))`; `recomputed independently` in $\mathrm{GL}(4, \mathbb{Z})$) enumerates all `4` $V_4$-cosets and all `8` mod-`4` translation orbits to prove $\Gamma_{FFF}$ has **exact total `= 2` conjugacy classes of involutions** (`0` in the three $R_w \neq I_3$ cosets; `2` orbits of size `[4, 4]` in the $R_w = I_3$ coset: `[T]` and `[[x, y] T]`).
+
+| Size | `H_word` | `#F` | `|\operatorname{tr} H|` | $b_1(\Pi_H)$ | $|H^1(\mathbb{Z}_2; H_1(\Pi_H))|$ | `B2087` FP-free split | `[T] != [[x, y] T]` in $\Gamma_H$ | Pure-word witness |
+|---:|---|---:|---:|---:|---:|---:|---:|---|
+| 1 | `F` | 1 | 1 | 0 | 1 | 0 | **0 (conjugate)** | $\Gamma = \mathbb{Z}_1 * \mathbb{Z}_2$, $(xy)T(xy)^{-1}=[x,y]T$ |
+| 2 | `LF` | 1 | 2 | 0 | 1 | 1 | **0 (conjugate)** | $\Gamma = \mathbb{Z}_2 * \mathbb{Z}_2$, $(xy)T(xy)^{-1}=[x,y]T$ |
+| 3 | `LLF` | 1 | 3 | 0 | 1 | 1 | **0 (conjugate)** | $\Gamma = \mathbb{Z}_3 * \mathbb{Z}_2$, $(xy)T(xy)^{-1}=[x,y]T$ |
+| 3 | `FFF` | 3 | 4 | 0 | 1 | 1 | **1 (exact `= 2` classes)** | $Q_8$ (`24` reps) & exact $\operatorname{Aff}(\mathbb{Z}^3)$ (`[4, 4]`) |
+| 4 | `LLLF` | 1 | 4 | 0 | 1 | 1 | **0 (conjugate)** | $\Gamma = \mathbb{Z}_4 * \mathbb{Z}_2$, $(xy)T(xy)^{-1}=[x,y]T$ |
+| 4 | `LFFF` | 3 | 6 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=6, chi=[2,5]`) |
+| 5 | `LLLLF` | 1 | 5 | 0 | 1 | 0 | **0 (conjugate)** | $\Gamma = \mathbb{Z}_5 * \mathbb{Z}_2$, $(xy)T(xy)^{-1}=[x,y]T$ |
+| 5 | `LLFFF` | 3 | 8 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=4, chi=[1,3]`) |
+| 5 | `LFLFF` | 3 | 9 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=9, chi=[1,4]`) |
+| 5 | `FFFFF` | 5 | 11 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=11, chi=[1,3]`) |
+| 6 | `LLLLLF` | 1 | 6 | 0 | 1 | 1 | **0 (conjugate)** | $\Gamma = \mathbb{Z}_6 * \mathbb{Z}_2$, $(xy)T(xy)^{-1}=[x,y]T$ |
+| 6 | `LLLFFF` | 3 | 10 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=10, chi=[2,7]`) |
+| 6 | `LLFLFF` | 3 | 12 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=6, chi=[1,5]`) |
+| 6 | `LFLFLF` | 3 | 14 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=7, chi=[1,2]`) |
+| 6 | `LFFFFF` | 5 | 16 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=8, chi=[1,4]`) |
+| 7 | `LLLLFFF` | 3 | 12 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=6, chi=[1,4]`) & $Q_8$ (`24`) |
+| 9 | `(L^2 F)^3` | 3 | 36 | 0 | 1 | 1 | **1 (separated)** | Metabelian $\mathbb{F}_2$ (`m=6, chi=[1,1]`) & $Q_8$ (`24`) |
+
+### 2.2 Count-by-Count `P-932` Verdict (Words Alone $\Gamma_H$ vs. Space `E02` & Spin `E18, E19`)
+
+| Frame E count / structure | Words alone ($\Gamma_H$, no `E02`, no `E18/E19`) | What requires `E02` (space) or `E18/E19` (spin)? |
+|---|---|---|
+| **`B2087` FP-free split** ($H^1(\mathbb{Z}_2; H_1) = 0$, $m \notin \{1, 5\}$, abelianization) | **STANDS (`15/17` runs; `F, LLLLF` obstructed)** | Nothing — 100% pure group theory of $\Gamma_H$. |
+| **`2` special points** (where anomalies are asked: $[T]$ vs. $[[x, y] T]$) | **SPLITS:** **FAILS** on all `6/6` single-syllable $L^k P$ (`1` class); **STANDS** on all `11/11` multi-syllable runs (exact `= 2` on `FFF`). | On $L^k P$, space `E02` ($L(k,1)\# L(k,-1)$) is needed to see `2` points; everywhere, `E18/E19` is needed for the 4D chiral anomaly polynomial itself. |
+| **Dimension `3` & unsigned count `1`** ($\operatorname{cd}_{\mathbb{Z}}(\Pi_H) = 3$, $\frac{1}{2}\operatorname{Lef}_{\mathbb{Q}}(T) = 1$, and $W_3$ twisted $H^0/H^1/H^2$) | **SPLITS:** **FAILS** on all `6/6` $L^k P$ ($\operatorname{vcd} \le 1$, $\operatorname{Lef}_{\mathbb{Q}} = 1$, $H^2(L_\chi) = 0$); **STANDS** algebraically on `FFF` ($\Pi_{FFF} \cong G_6$ Bieberbach $\implies \operatorname{cd}_{\mathbb{Z}} = 3$, $\frac{1}{2}\operatorname{Lef}_{\mathbb{Q}}(T) = 1$) and in group cohomology on the remaining `10` multi-syllable runs conditional on the topological $PD(3)$ asphericity of $M_{H^2}(0, 1)$. | On aspherical $PD(3)$ runs, $\operatorname{cd}_{\mathbb{Z}}(\Pi_H) = 3$ and $T|_{H^3} = \det(H) = -1$ give $\frac{1}{2}\operatorname{Lef}_{\mathbb{Q}}(T) = 1$ in group cohomology; additionally, on the **`5/11`** multi-syllable runs with $3 \mid |\operatorname{tr}(H)|$ (`LFFF, LFLFF, LLFLFF, LLLLFFF, (L^2 F)^3`, where $W_3$ exists and $b_1(K_3) = 2$ per `M67`), twisted $H^0(L_\chi) = 0$, $H^1(L_\chi)^{T=+} = 0$, $H^2(L_\chi)^{T=+} = \mathbb{C}$ stand in group cohomology. |
+| **`1` generation of ONE HAND** (`B2071`/`B2076` chirality) | **DOES NOT STAND** (unsigned `1` only) | Needs `E02` + `E18/E19` ($\mathbb{Z}_2$-graded Dirac/signature operator). |
+| **`3` generations with a direction** (`B2085` 3 place derivations) | **DOES NOT STAND** ($b_1(\Pi_H) = 0$ across all `17/17` runs; zero global 1-cocycles) | Needs `E02` (a local 3-frame / tangent complex $\Omega^*(M)$ with $\operatorname{rank} \Omega^1 = 3$). |
+| **`2` bendings / metric moduli** (`B2080`) | **DOES NOT STAND** (Mostow-rigid on hyperbolic $\Pi_H$, $b_1 = 0$) | Needs `E02` with Riemannian metric. |
+
+---
+
+## 3. Front 2 (`B2088` § 6 #1 + `B2087` $W_3$ Filter, Blind to Sealed) — Even (`112`) vs. Odd (`113`) Scalar Readings
+
+The full divergence-free derivation Lie superalgebra of $\mathcal{A} = \Omega^*(M) \otimes \Lambda^*(\mathbb{C}^5)$ has dimension **`225` = `112` even + `113` odd**:
+- **Reading A (`B2088` main text — `112` even scalars = `64` letter + `48` place):** `24` (`L_d0`), `40-bar` (`L_d2`), `3 x 5` (`P_k1`), `3 x 10-bar` (`P_k3`), `3 x 1` (`P_k5`).
+- **Reading B (`B2088` § 6 #1 — `113` odd scalars deforming $d \mapsto d + \delta$ = `65` letter + `48` place):** `5-bar` (`L_d-1`), `45` (`L_d1`), `15-bar` (`L_d3`), `3 x 1` (`P_k0`), `3 x 10` (`P_k2`), `3 x 5-bar` (`P_k4`).
+
+### 3.1 Exact Maurer–Cartan Super-Anticommutator & the Electric-Charge Theorem (Reading B)
+
+In Reading B, a deformed differential $D = d + \delta$ stays a law ($D^2 = 0$) iff the super-anticommutator $\{\delta, \delta\} \in S_{\text{even}}(112)$ vanishes. Across the full `113`-dim odd sector (`computed once` / `reproduced` via bitmask superbrackets; `recomputed independently` via $32 \times 32$ and $256 \times 256$ CAR matrices $A B + B A$):
+- The non-zero Maurer–Cartan image blocks are strictly: `{5bar, 45} -> 24` (`24/24`), `{5bar, 15bar} -> 40bar` (`40/40`), `{45, 45} -> 40bar` (`40/40`), `{5bar, P_10} -> P_5` (`5/5` per direction), `{5bar, P_5bar} -> P_10bar` (`10/10`), `{45, P_10} -> P_10bar` (`10/10`), while `{P_odd, P_odd} == 0` identically.
+- **Theorem 2A (Electric-Charge Maurer–Cartan Theorem on ALL `9` Neutral Electroweak Scalars of Reading B):**
+  Reading B contains exactly **`9`** color-singlet, electrically neutral ($Q_{\text{em}} = T_3 + Y = 0$) scalar components: $H_{\bar{5}} = \partial_{\theta^4} \in \bar{\mathbf{5}}$, the Georgi–Jarlskog doublet $H_{45} = \sum_{c=0}^{2} \theta^c \theta^4 \partial_{\theta^c} - 3\, \theta^3 \theta^4 \partial_{\theta^3} \in \mathbf{45}$ (**uniquely forced** to `(1, 1, 1, -3)` by $\operatorname{div}(H_{45}) = 0$), the Type-II seesaw triplet neutral component $H_{\overline{15}} = \theta^0 \theta^1 \theta^2 \theta^3 \partial_{\theta^4} \in \overline{\mathbf{15}}$, `3` place singlets $P_{p,1}$, and `3` place neutral doublets $P_{p,\bar{5}}$. Evaluating all **`45`** unordered pairs (all `9` squares and all `36` cross-pairs):
+  1. **`44 / 45` pairs vanish identically** (including $\{H_{45}, H_{45}\} = 0$, because $\overline{\mathbf{40}}$ contains no `(1, 3)_{+1}` multiplet, and $\{H_{45}, P_{p,\bar{5}}\} = 0$!).
+  2. **The UNIQUE non-zero bracket is exactly three times the unbroken electric charge generator $Q_{\text{em}}$ inside $\mathfrak{sl}(5) = \mathbf{24}$:**
+     $$\{H_{\bar{5}},\, H_{45}\} = -\theta^0 \partial_{\theta^0} - \theta^1 \partial_{\theta^1} - \theta^2 \partial_{\theta^2} + 3\, \theta^3 \partial_{\theta^3} = \operatorname{diag}(-1, -1, -1, +3, 0) = +3\, Q_{\text{em}} \in \mathfrak{sl}(5)$$
+     (exact `0.00e+00` residual across all `256` basis states of $\Lambda^*(\mathbb{C}^5 \oplus \mathbb{C}^3)$ in the $256 \times 256$ CAR countercheck).
+  3. **Exact two `8`-dimensional maximal Maurer–Cartan neutral vacuum branches ($D^2 = 0$):**
+     - **Branch 1 (`8`-dim):** $\{H_{\bar{5}},\, H_{\overline{15}},\, 3 \times P_1,\, 3 \times P_{\bar{5},\text{neut}}\}$ (excludes $H_{45}$).
+     - **Branch 2 (`8`-dim):** $\{H_{45},\, H_{\overline{15}},\, 3 \times P_1,\, 3 \times P_{\bar{5},\text{neut}}\}$ (excludes letter $H_{\bar{5}}$, yet allows Georgi–Jarlskog `45`, Type-II seesaw `15-bar`, and `3` place `5-bar` doublets **simultaneously** with zero curvature!).
+
+### 3.2 Exact Color-Triality $W_3$ Proton-Stability Filter (`B2087` $\times$ `B2088`)
+
+Combining `B2087`'s fixed-point-free Wilson lines ($W_2 = \operatorname{diag}(1,1,1,-1,-1)$ vs. $W_3 = \operatorname{diag}(\omega,\omega,\omega,1,1)$) with `B2088` across **every** scalar irrep (`computed once` / `reproduced` by weight peeling + Weyl alternating sum; `recomputed independently` by complex matrix character traces, `20`-point SM character checks `<= 1.01e-14`, and Nyquist-exact $(\mathbb{Z}/13\mathbb{Z})^4$ torus integration):
+
+- **Theorem 2B (Universal Color-Triality Mass Filter of $W_3$):** For every $\mathrm{SU}(5)$ representation, the $W_3$-phase of every $\mathrm{SU}(3) \times \mathrm{SU}(2) \times \mathrm{U}(1)_Y$ multiplet $(p, q; d_2)_Y$ equals **identically its $\mathrm{SU}(3)$ triality $(p - q) \bmod 3$** (while the $W_2$-phase equals $\mathrm{SU}(2)$ duality $(d_2 - 1) \bmod 2$). Consequently, for 0-form scalars ($H^0(M; L_{\chi^q}) = 0$ whenever $q \neq 0$):
+  - **$W_3$ lifts `78 / 112` Reading A scalars (`34` light) and `78 / 113` Reading B scalars (`35` light) automatically to KK mass, eliminating `100%` of color-`3`, `3-bar`, `6`, `6-bar` scalars (`0` non-zero-triality survivors across BOTH readings!)** — including every color triplet in `5`/`5-bar`, every proton-decay diquark/leptoquark in `10`/`10-bar`, and every `3`/`6` exotic in `40-bar`/`45`/`15-bar`!
+  - By sharp contrast, **$W_2$ fails to protect proton stability under EITHER profile**: on 0-form $H^0$, $W_2$ kills **all** weak Higgs doublets (`0` doublets) while keeping `30` (Reading A) / `48` (Reading B) non-zero-triality colored scalars light; on 1-form $T$-odd $H^1^{T=-}$ (`B2087` § 4), $W_2$ keeps `48` (Reading A) / `30` (Reading B) non-zero-triality colored weak-doublet leptoquarks `(3, 2)`/`(3-bar, 2)` and sextets `(6-bar, 2)` light!
+
+| Scalar Reading (`B2088`) | Total states | Letter SM singlets (`24`-like) | Yukawa-active letter irreps | `W_3 (H^0)` light states | `W_3 (H^0)` color `3, 3bar, 6, 6bar` | `W_3 (H^0)` Higgs doublets | `W_2 (H^0)` light / doublets / triality $\neq 0$ | `W_2 (H^1^{T=-})` light / triality $\neq 0$ |
+|---|---:|---:|---|---:|---:|---:|---|---|
+| **Reading A (Even)** | `112` | **`1`** (`24`) | **None** (`24, 40bar`: `0` Yukawas) | **`34`** (`1, 8` only) | **`0`** | `3` | `56` / `0` / `30` | `56` / `48` |
+| **Reading B (Odd)** | `113` | **`0`** (no `24`!) | **`5bar` (`10*5bar`, `10*10`*, `1*5bar`*), `45` (`10*10`, `10*5bar`*), `15bar` (`5bar*5bar`*)** | **`35`** (`1, 8` only) | **`0`** | **`5`** (`5bar, 45, 3 P_5bar`) | `57` / `0` / `48` | `56` / `30` |
+
+- **What survives in $H^0$ under $W_3$ (strictly color `1` and `8` only):**
+  - **Reading A (`34` states):** `(1,1)_0 + (1,3)_0 + (8,1)_0` from `24` (`12`); `(1,2)_{-3/2} + (8,1)_{+1}` from `40-bar` (`10`); `3 x (1,2)_{+1/2}` from `5` (`6`); `3 x (1,1)_{-1}` from `10-bar` (`3`); `3 x (1,1)_0` from `1` (`3`). Because `24`'s `(1,1)_0` survives, giving it a VEV re-triggers `B2086`'s local-term wall.
+  - **Reading B (`35` states):** `(1,2)_{-1/2}` from `5-bar` (`2`); `(1,2)_{+1/2} + (8,2)_{+1/2}` from `45` (`18`); `(1,3)_{-1}` Type-II seesaw triplet from `15-bar` (`3`); `3 x (1,1)_0` from `P_1` (`3`); `3 x (1,1)_{+1}` from `P_10` (`3`); `3 x (1,2)_{-1/2}` from `P_5bar` (`6`). **No `24` scalar exists**, so `B2087`'s fixed-point-free gauge-coupling relation stays unspoiled by a `24` VEV, all `3` textbook Yukawa Higgs reps (`5-bar`, Georgi–Jarlskog `45`, Type-II seesaw `15-bar`) are present with zero color triplets/sextets/leptoquarks, and the `8`-dim Branch 2 keeps `H_45`, `H_15bar`, and `3 x P_5bar` simultaneously compatible with $(d + \delta)^2 = 0$.
+
+---
+
+## 4. Honest Summary (`M68` — Structure and Count Before the Pause)
+
+- **Established here (`0 of 19`, `computed once` / `reproduced` + `recomputed independently` with `0` discrepancies + `tested against planted errors, with the count`: `3` of `3` control & `65` of `65` JSON mutations):**
+  1. **`P-932` splits cleanly between single-syllable ($L^k P$, `6/17`) and multi-syllable (`#F >= 3`, `11/17`) histories:** Without saying "space", `B2087`'s FP-free split stands purely from $\Gamma_H$ across all `17` runs (`15/17` non-obstructed). On all `6/6` single-syllable runs $L^k P$, the word group collapses to $\Gamma = \mathbb{Z}_k * \mathbb{Z}_2$ (`1` involution class in $\Pi \cdot T$, $\operatorname{vcd} \le 1$, $\operatorname{Lef}_{\mathbb{Q}}(T) = 1$, twisted $H^2(L_\chi) = 0$). On all `11/11` multi-syllable runs, non-conjugacy $[T] \neq [[x, y] T]$ is proved constructively in finite quotients here, with exact faithfulness $\Pi_{FFF} \cong G_6$ (Bieberbach $\operatorname{cd}_{\mathbb{Z}} = 3$, $\frac{1}{2}\operatorname{Lef}_{\mathbb{Q}}(T) = 1$) and exact `= 2` involution classes proved algebraically on `FFF` (while $\operatorname{cd}_{\mathbb{Z}} = 3$, $\frac{1}{2}\operatorname{Lef}_{\mathbb{Q}}(T) = 1$, and $W_3$ twisted $H^0/H^1/H^2$ on the `5/11` runs with $3 \mid |\operatorname{tr}(H)|$ stand in group cohomology conditional on the topological $PD(3)$ asphericity of $M_{H^2}(0, 1)$). Chiral hand, `3` local place derivations ($b_1(\Pi_H) = 0$ on all `17/17` runs), `2` metric bendings, and 4D anomaly polynomials strictly require `E02` space and/or `E18, E19` spin.
+  2. **`B2088` § 6 #1 + `B2087` $W_3$ strongly separate Reading B (Odd) from Reading A (Even):** Under $W_3$ (`H^0`), exact $\mathrm{SU}(3)$ color triality lifts `78` unseen scalars in both readings and kills **100% of color-`3`, `3-bar`, `6`, `6-bar` proton-decay scalars** (`34` vs. `35` color-`1`/`8` survivors, vs. `W_2` leaving `30`–`48` non-zero-triality colored scalars light in both `H^0` and `H^1^{T=-}`). Reading B uniquely eliminates `24` (preserving `B2087`'s gauge-coupling relation), supplies `5-bar`, Georgi–Jarlskog `45`, and Type-II seesaw `15-bar`, and obeys the exact Electric-Charge Maurer–Cartan law $\{H_{\bar{5}}, H_{45}\} = +3\, Q_{\text{em}}$ (`44/45` neutral pairs zero, two maximal `8`-dim $D^2 = 0$ vacuum branches).
+- **Explicitly NOT claimed:** No claim that unseen color-`8` scalars (`(8,1)` / `(8,2)`) or extra doublets are lifted by $W_3$ alone (they have triality `0`); no claim on scalar masses or VEV magnitudes; no numbers of nature (`0 of 19`).

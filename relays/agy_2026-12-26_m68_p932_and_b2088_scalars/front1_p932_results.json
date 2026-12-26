@@ -1,0 +1,602 @@
+{
+  "front": "Front 1 (M68 / P-932, Blind to Sealed \u2014 Pure Word-Group Classification Without Space)",
+  "part_1a_1b_word_group_census": {
+    "all_17_summary": [
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "F",
+        "T_and_lamT_separated_in_Gamma": 0,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 0,
+        "n_F": 1,
+        "size": 1,
+        "tr_H": 1
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LF",
+        "T_and_lamT_separated_in_Gamma": 0,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 1,
+        "size": 2,
+        "tr_H": 2
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLF",
+        "T_and_lamT_separated_in_Gamma": 0,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 1,
+        "size": 3,
+        "tr_H": 3
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "FFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 3,
+        "tr_H": 4
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLF",
+        "T_and_lamT_separated_in_Gamma": 0,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 1,
+        "size": 4,
+        "tr_H": 4
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 4,
+        "tr_H": 6
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLLF",
+        "T_and_lamT_separated_in_Gamma": 0,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 0,
+        "n_F": 1,
+        "size": 5,
+        "tr_H": 5
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLFFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 5,
+        "tr_H": 8
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFLFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 5,
+        "tr_H": 9
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "FFFFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 5,
+        "size": 5,
+        "tr_H": 11
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLLLF",
+        "T_and_lamT_separated_in_Gamma": 0,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 1,
+        "size": 6,
+        "tr_H": 6
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLFFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 6,
+        "tr_H": 10
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLFLFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 6,
+        "tr_H": 12
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFLFLF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 6,
+        "tr_H": 14
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFFFFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 5,
+        "size": 6,
+        "tr_H": 16
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLLFFF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 7,
+        "tr_H": 12
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLFLLFLLF",
+        "T_and_lamT_separated_in_Gamma": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "size": 9,
+        "tr_H": 36
+      }
+    ],
+    "b2087_obstructed_runs": [
+      "F",
+      "LLLLF"
+    ],
+    "fff_exact_crystallographic_proof": {
+      "H_word": "FFF",
+      "T_linear_is_minus_I3": 1,
+      "T_trans": [
+        0,
+        1,
+        0
+      ],
+      "commutator_lam_trans": [
+        2,
+        -2,
+        -2
+      ],
+      "coset_involution_audit": [
+        {
+          "R_w_diag": [
+            1,
+            1,
+            1
+          ],
+          "has_involutions": 1,
+          "n_conjugacy_classes": 2,
+          "orbit_sizes_mod_4": [
+            4,
+            4
+          ]
+        },
+        {
+          "R_w_diag": [
+            1,
+            -1,
+            -1
+          ],
+          "has_involutions": 0,
+          "n_conjugacy_classes": 0,
+          "orbit_sizes_mod_4": []
+        },
+        {
+          "R_w_diag": [
+            -1,
+            1,
+            -1
+          ],
+          "has_involutions": 0,
+          "n_conjugacy_classes": 0,
+          "orbit_sizes_mod_4": []
+        },
+        {
+          "R_w_diag": [
+            -1,
+            -1,
+            1
+          ],
+          "has_involutions": 0,
+          "n_conjugacy_classes": 0,
+          "orbit_sizes_mod_4": []
+        }
+      ],
+      "gx_diag": [
+        1,
+        -1,
+        -1
+      ],
+      "gx_trans": [
+        1,
+        0,
+        0
+      ],
+      "gy_diag": [
+        -1,
+        1,
+        -1
+      ],
+      "gy_trans": [
+        0,
+        1,
+        1
+      ],
+      "tietze_faithfulness_Pi_FFF_iso_G6": 1,
+      "total_involution_conjugacy_classes": 2
+    },
+    "multi_syllable_separation": [
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "FFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {},
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 0,
+        "q8_T_fixed_sep_count": 24,
+        "size": 3,
+        "tr_H": 4
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            2,
+            5
+          ],
+          "dim_H1K_F2": 5,
+          "lam_nz": 1,
+          "m": 6
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 1,
+        "q8_T_fixed_sep_count": 0,
+        "size": 4,
+        "tr_H": 6
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLFFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            3
+          ],
+          "dim_H1K_F2": 5,
+          "lam_nz": 1,
+          "m": 4
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 1,
+        "q8_T_fixed_sep_count": 0,
+        "size": 5,
+        "tr_H": 8
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFLFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            4
+          ],
+          "dim_H1K_F2": 8,
+          "lam_nz": 1,
+          "m": 9
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 1,
+        "q8_T_fixed_sep_count": 0,
+        "size": 5,
+        "tr_H": 9
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "FFFFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            3
+          ],
+          "dim_H1K_F2": 10,
+          "lam_nz": 1,
+          "m": 11
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 5,
+        "n_metabelian_f2_witnesses_m_le_16": 1,
+        "q8_T_fixed_sep_count": 0,
+        "size": 5,
+        "tr_H": 11
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLFFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            2,
+            7
+          ],
+          "dim_H1K_F2": 9,
+          "lam_nz": 1,
+          "m": 10
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 1,
+        "q8_T_fixed_sep_count": 0,
+        "size": 6,
+        "tr_H": 10
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLFLFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            5
+          ],
+          "dim_H1K_F2": 7,
+          "lam_nz": 1,
+          "m": 6
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 2,
+        "q8_T_fixed_sep_count": 0,
+        "size": 6,
+        "tr_H": 12
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFLFLF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            2
+          ],
+          "dim_H1K_F2": 8,
+          "lam_nz": 1,
+          "m": 7
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 2,
+        "q8_T_fixed_sep_count": 0,
+        "size": 6,
+        "tr_H": 14
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LFFFFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            4
+          ],
+          "dim_H1K_F2": 9,
+          "lam_nz": 1,
+          "m": 8
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 5,
+        "n_metabelian_f2_witnesses_m_le_16": 2,
+        "q8_T_fixed_sep_count": 0,
+        "size": 6,
+        "tr_H": 16
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLLFFF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            4
+          ],
+          "dim_H1K_F2": 7,
+          "lam_nz": 1,
+          "m": 6
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 1,
+        "q8_T_fixed_sep_count": 24,
+        "size": 7,
+        "tr_H": 12
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLFLLFLLF",
+        "T_and_lamT_provably_nonconjugate": 1,
+        "b1_Pi": 0,
+        "first_metabelian_witness": {
+          "chi": [
+            1,
+            1
+          ],
+          "dim_H1K_F2": 7,
+          "lam_nz": 1,
+          "m": 6
+        },
+        "has_b2087_fp_free_split": 1,
+        "n_F": 3,
+        "n_metabelian_f2_witnesses_m_le_16": 4,
+        "q8_T_fixed_sep_count": 24,
+        "size": 9,
+        "tr_H": 36
+      }
+    ],
+    "n_multi_syllable_ge3F": 11,
+    "n_runs_b1_zero": 17,
+    "n_runs_total": 17,
+    "n_runs_with_b2087_split": 15,
+    "n_single_syllable_LkP": 6,
+    "single_syllable_collapse": [
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "F",
+        "Lef_Q_T_from_words": 1,
+        "T_conj_lamT_by_xy": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 0,
+        "has_internal_2torsion_in_Pi": 0,
+        "is_single_syllable_LkP": 1,
+        "k_order": 1,
+        "meta_f2_false_positives": 0,
+        "n_F": 1,
+        "n_inv_classes_in_PiT": 1,
+        "size": 1,
+        "tr_H": 1,
+        "vcd_Pi": 0
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LF",
+        "Lef_Q_T_from_words": 1,
+        "T_conj_lamT_by_xy": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "has_internal_2torsion_in_Pi": 1,
+        "is_single_syllable_LkP": 1,
+        "k_order": 2,
+        "meta_f2_false_positives": 0,
+        "n_F": 1,
+        "n_inv_classes_in_PiT": 1,
+        "size": 2,
+        "tr_H": 2,
+        "vcd_Pi": 1
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLF",
+        "Lef_Q_T_from_words": 1,
+        "T_conj_lamT_by_xy": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "has_internal_2torsion_in_Pi": 0,
+        "is_single_syllable_LkP": 1,
+        "k_order": 3,
+        "meta_f2_false_positives": 0,
+        "n_F": 1,
+        "n_inv_classes_in_PiT": 1,
+        "size": 3,
+        "tr_H": 3,
+        "vcd_Pi": 1
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLF",
+        "Lef_Q_T_from_words": 1,
+        "T_conj_lamT_by_xy": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "has_internal_2torsion_in_Pi": 1,
+        "is_single_syllable_LkP": 1,
+        "k_order": 4,
+        "meta_f2_false_positives": 0,
+        "n_F": 1,
+        "n_inv_classes_in_PiT": 1,
+        "size": 4,
+        "tr_H": 4,
+        "vcd_Pi": 1
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLLF",
+        "Lef_Q_T_from_words": 1,
+        "T_conj_lamT_by_xy": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 0,
+        "has_internal_2torsion_in_Pi": 0,
+        "is_single_syllable_LkP": 1,
+        "k_order": 5,
+        "meta_f2_false_positives": 0,
+        "n_F": 1,
+        "n_inv_classes_in_PiT": 1,
+        "size": 5,
+        "tr_H": 5,
+        "vcd_Pi": 1
+      },
+      {
+        "H1_Z2_H1Pi_order": 1,
+        "H_word": "LLLLLF",
+        "Lef_Q_T_from_words": 1,
+        "T_conj_lamT_by_xy": 1,
+        "b1_Pi": 0,
+        "has_b2087_fp_free_split": 1,
+        "has_internal_2torsion_in_Pi": 1,
+        "is_single_syllable_LkP": 1,
+        "k_order": 6,
+        "meta_f2_false_positives": 0,
+        "n_F": 1,
+        "n_inv_classes_in_PiT": 1,
+        "size": 6,
+        "tr_H": 6,
+        "vcd_Pi": 1
+      }
+    ]
+  },
+  "part_1d_haar_diffs": {
+    "FFF_Rx_U3": 4.440892098500626e-16,
+    "LFFF_Deck3_H1_U2": 5.551115123125783e-16,
+    "LFFF_Hmat_U2": 4.163336342344337e-16
+  },
+  "score": "0 of 19"
+}

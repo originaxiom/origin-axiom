@@ -1,0 +1,27 @@
+{
+  "countercheck": "M68 Disjoint Zero-Trust Countercheck (Front 1 P-932 & Front 2 B2088 Scalars / MC / W_3)",
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "front1_summary": {
+    "fff_gl4z_involution_classes": 2,
+    "haar_diffs": {
+      "FFF_Rx_U3": 4.440892098500626e-16,
+      "LFFF_Deck3_H1_U2": 6.206335383118183e-16,
+      "LFFF_Hmat_U2": 2.6645352591003757e-15
+    },
+    "multi_syllable_checked": 11,
+    "runs_checked": 17,
+    "single_syllable_checked": 6
+  },
+  "front2_summary": {
+    "car_Q3_em_max_err": 0.0,
+    "haar_diffs": {
+      "Q3_em_U5": 1.3322676295501878e-15,
+      "ad_H5bar_24x45_U24_U45": 5.020404275646927e-16
+    },
+    "neutral_pairs_checked": 45,
+    "readings_checked": 2,
+    "sm_character_max_err": 1.0048591735576161e-14
+  },
+  "score": "0 of 19"
+}
