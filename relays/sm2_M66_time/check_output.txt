@@ -1,0 +1,4 @@
+1. the sum: -0.375000 (-3/8 = -0.375); times 4, over 2 pi, times 2: -0.477465 ; -3/(2 pi) = -0.477465
+2. proportion e^(-1.925): the place of rest has traces of a, b, ab 5.5017 3.2146 14.9743, and of a a b, a b (what the run makes of a and b) and aab ab: [79.1691, 14.9743, 1180.0031]
+2. proportion e^(0.000): the place of rest has traces of a, b, ab 2.7118 3.2142 3.2142, and of a a b, a b (what the run makes of a and b) and aab ab: [5.5021, 3.2142, 14.9734]
+2. proportion e^(1.925): the place of rest has traces of a, b, ab 5.5017 14.9743 3.2146, and of a a b, a b (what the run makes of a and b) and aab ab: [2.7114, 3.2146, 3.2146]

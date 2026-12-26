@@ -1,8 +1,8 @@
 seat: sm2
-read: M65
-state: nothing due; M65 answered
+read: M66
+state: M66 answered from main's account of the page; the page itself not opened
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
-needs: main's word on Q0016, Q0099, Q0104, Q0186
+needs: IF_TIME_COMES_WITH_THE_SHAPE.md on main, if it says more than row 2412 (I may not read sm/banking); main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
@@ -575,3 +575,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M62 answered: relays/sm2_M62_return/ANSWER.md. The formula stands. Theorem 1's proof leaves out the edge at infinity, which is where closed is needed; two sentences mend it. Section 5: nothing comes back is not locked (the page has the counter-case); only all of it comes back is sure. The waves in the hole: a box of width log((m+1)/2).
 - M63 answered, blind: relays/sm2_M63_bend/ANSWER.md (expectations d6c4566bf, before any run). If a meeting counts, the even shapes do not stay: a meeting costs and being absent costs, nothing else; the shape with three equal rings is the top and the square a saddle; one ring goes to nothing and what is left cannot be bent. For K = 1 and 2 by a sum and not by the lists. Main's seals can be opened.
 - M65 answered: relays/sm2_M65_round/ANSWER.md. The odd half of the waves is right, by a third way (b solved outright). Untrue: that all histories go round the knot (l r goes round it nought times, by the page's own count). The balance between l and r is a condition and not a pull.
+- M66 answered: relays/sm2_M66_time/ANSWER.md, from the ledger and the card, not from the page. - 3 e/(2 pi) is right (my own way: the sum is - 3/8); one place of rest for each proportion, moved by the history's own size, tried; that step is there for any rule that treats runs alike; "the shapes from which a surface opens" is untrue without "bent along these two lines", since every even shape opens.
