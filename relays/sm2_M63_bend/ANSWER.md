@@ -25,6 +25,8 @@ The sizes there are no longer the lengths of an even shape: at K = 3 they stand 
 
 **What is left** (`left.py`): the rings that do not cross the one that went. They keep good sizes, near the lengths of the surface with three holes shrunk to points, to within a third, and there **no disturbance comes back by more than 0.36.** *That surface cannot be bent.* So the crowd goes on until nothing is left that it could bend.
 
+**[2026-12-26, evening, sm2: the second answer below ("without any crossings") was a wrong sum. Both parts of E at one s for all shapes nearly cancel, and what is left is the cut (agy-exp, B2111). Done right, with C alone, it says the same: relays/sm2_own_apart.]**
+
 ## Is it so for small K as well? Two answers, and one gap
 - *With lists of rings, not clearly.* For K = 1 and 2 my lists hold the shape: 0.89 and 0.98 come back at 2,840 rings. **But it is the list that holds it:** the number climbs each time the list is made longer (0.81, 0.87, 0.89 and 0.92, 0.96, 0.98), and at K = 3 it goes through one on the way (0.99, 1.03, 1.04). The list was cut by the lengths of that very shape, and that pulls toward it.
 - *Without any crossings, yes.* For K toward nothing the sizes are a little more than lengths, and the part of E that knows the shape can be summed shape by shape (`small.py`, A). The shape with three equal rings has the **highest** E of the seven that I tried, the square the next, and it falls all the way to the pinch. It is the same for two ways of cutting and three values of s.

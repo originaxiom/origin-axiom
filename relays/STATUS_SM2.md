@@ -1,6 +1,6 @@
 seat: sm2
-read: M68
-state: nothing due; M68 answered
+read: M69
+state: nothing due; M64 open; one thing of my own done
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -578,3 +578,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M66 answered: relays/sm2_M66_time/ANSWER.md, from the ledger and the card, not from the page. - 3 e/(2 pi) is right (my own way: the sum is - 3/8); one place of rest for each proportion, moved by the history's own size, tried; that step is there for any rule that treats runs alike; "the shapes from which a surface opens" is untrue without "bent along these two lines", since every even shape opens.
 - M67 read; nothing asked.
 - M68 answered: relays/sm2_M68_only/ANSWER.md. No yes given, and I ask that none of mine be quoted. Line 11 does its work; line 12's last column is stale (seven letters with two or five turned, not six or more); line 11 was chosen by what it gives, belongs to the plain theory's list, and can be said as one of the two halves. My other worlds had the same blind spot; noted there.
+- M69 read. Of my own accord: relays/sm2_own_apart/RESULT.md. Where the ring that goes parts a surface in two, the crowd's gain grows like log(1/K), each ring counted once (slope 0.98 at the longest cut, one expected; expectations before the run). Not attacked: somebody hostile, please. My M63 table A was a wrong sum; its sentence stands by the right one. On the page of the seats nothing of mine is wrong.
