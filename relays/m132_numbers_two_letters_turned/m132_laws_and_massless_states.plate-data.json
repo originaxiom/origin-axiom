@@ -1,0 +1,45 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "card": "M132",
+    "script": "relays/m132_numbers_two_letters_turned/m132_numbers_two_letters_turned.py"
+  },
+  "x": {
+    "label": "Count index (1: deg+1 max, 2: const unrestr max, 3: pure vol Z1+Z3, 4: nilp vol Z3, 5: nilp X4+vol Z3, 6: Massless)"
+  },
+  "y": {
+    "label": "Number of moduli or massless states"
+  },
+  "series": [
+    {
+      "name": "B2095 / M132 count",
+      "points": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          6,
+          57
+        ]
+      ]
+    }
+  ]
+}
