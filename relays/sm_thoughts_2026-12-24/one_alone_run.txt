@@ -1,0 +1,36 @@
+LFLFFFF: trace 24, volume 8.241, 48 faces, corners meet to 1e-07, the turn has its point at the middle
+   without a sign   closed steps: how badly the best close 4e-02 5e-02, so none | bendings: 2e-04 6e-04 1e-02, so two
+   with the sign (0, 1)   closed steps: 3e-04 6e-02, so one | bendings: 2e-04 3e-04 1e-02, so two
+      u-kinds: 0.352 0.000 0.000   d-kinds: 1.000 0.630 0.063   e-kinds: 1.174 0.630 0.054   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.675 (from sampling alone 0.006)
+   with the sign (1, 0)   closed steps: 2e-04 4e-02, so one | bendings: 4e-04 5e-04 1e-02, so two
+      u-kinds: 0.352 0.000 0.000   d-kinds: 1.000 0.625 0.065   e-kinds: 1.173 0.625 0.056   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.674 (from sampling alone 0.006)
+   with the sign (1, 1)   closed steps: 3e-04 6e-02, so one | bendings: 4e-04 4e-04 1e-02, so two
+      u-kinds: 0.313 0.000 0.000   d-kinds: 1.000 0.280 0.185   e-kinds: 1.143 0.280 0.162   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.590 (from sampling alone 0.006)
+LFLFLF: trace 14, volume 5.339, 36 faces, corners meet to 8e-09, the turn has its point at the middle
+   without a sign   closed steps: how badly the best close 5e-02 6e-02, so none | bendings: 1e-04 1e-04 2e-02, so two
+   with the sign (1, 1)   closed steps: 1e-04 6e-02, so one | bendings: 2e-04 2e-04 2e-02, so two
+      u-kinds: 0.001 0.000 0.000   d-kinds: 1.000 0.999 0.627   e-kinds: 1.000 0.999 0.627   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.001 (from sampling alone 0.004)
+LLFLLFLF: trace 26, volume 7.510, 50 faces, corners meet to 2e-08, the turn has its point at the middle
+   without a sign   closed steps: how badly the best close 4e-02 6e-02, so none | bendings: 2e-04 3e-04 1e-02, so two
+   with the sign (1, 0)   closed steps: 3e-04 6e-02, so one | bendings: 3e-04 5e-04 6e-03, so two
+      u-kinds: 0.355 0.000 0.000   d-kinds: 1.000 0.155 0.071   e-kinds: 1.177 0.155 0.061   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.765 (from sampling alone 0.006)
+LLFFLFFF: trace 30, volume 7.964, 50 faces, corners meet to 1e-08, the turn has its point at the middle
+   without a sign   closed steps: how badly the best close 5e-02 5e-02, so none | bendings: 3e-04 4e-04 1e-02, so two
+   with the sign (1, 1)   closed steps: 2e-04 6e-02, so one | bendings: 4e-04 6e-04 7e-03, so two
+      u-kinds: 0.328 0.000 0.000   d-kinds: 1.000 0.522 0.100   e-kinds: 1.152 0.525 0.086   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.596 (from sampling alone 0.004)
+LFLFLFFF: trace 36, volume 10.441, 54 faces, corners meet to 1e-08, the turn has its point at the middle
+   without a sign   closed steps: how badly the best close 5e-02 6e-02, so none | bendings: 3e-04 5e-04 1e-02, so two
+   with the sign (0, 1)   closed steps: 5e-04 5e-02, so one | bendings: 4e-04 5e-04 1e-02, so two
+      u-kinds: 0.339 0.000 0.000   d-kinds: 1.000 0.496 0.107   e-kinds: 1.163 0.496 0.092   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.586 (from sampling alone 0.006)
+LLFLFFFF: trace 32, volume 9.067, 50 faces, corners meet to 2e-08, the turn has its point at the middle
+   without a sign   closed steps: how badly the best close 5e-02 6e-02, so none | bendings: 5e-04 9e-04 1e-02, so two
+   with the sign (0, 1)   closed steps: 5e-04 6e-02, so one | bendings: 4e-04 7e-04 1e-02, so two
+      u-kinds: 0.364 0.000 0.000   d-kinds: 1.000 0.496 0.022   e-kinds: 1.185 0.496 0.018   | three plain copies instead, u-kinds: 1.000 1.000 0.000
+      the closed step taken twice with the bendings: 0.814 (from sampling alone 0.011)

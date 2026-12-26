@@ -1,0 +1,6 @@
+runs with an odd number of F, up to 13 moves, up to turning them round: 706; closed steps without a sign, how many and for how many runs: {0: 706}
+runs whose records can carry a sign (even trace): 401
+  signs that the turn keeps, so that letters can carry them: closed steps, how many and for how many signs: {1: 705}
+  signs that the turn takes to another one:                 closed steps, how many and for how many signs: {0: 434, 1: 64}
+  the same by writing out the words, for runs to 7 moves: 42 signs
+cross-check, histories that are not turned over (an even number of F, closed after one run, to 10 moves): closed steps with a sign, how many and for how many signs: {0: 106, 1: 26}

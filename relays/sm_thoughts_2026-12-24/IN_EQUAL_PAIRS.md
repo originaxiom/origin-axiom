@@ -66,7 +66,7 @@ No: every u-kind has a mass, and no two are alike. (That much of the world main'
 1. *It is not alone:* light scalars with colour stand beside it.
 2. *Something is put at the two points* that marries off some of the tens. That is the way out in the literature. It is new matter, and new numbers.
 3. *Matter has a mass of its own along the history,* an arrow (M119), and its waves are others.
-4. *It does not stand still.* On a curved history its value would change along the way. Then Q and u meet it with different waves, and nothing is left that would make pairs. It is not light by itself then, and what comes instead nobody has computed.
+4. *It does not stand still.* On a curved history its value would change along the way. Then Q and u meet it with different waves, and nothing is left that would make pairs. It is not light by itself then. *(Computed since, 09:10 UTC: IT_DOES_NOT_STAND_STILL.md. It is one u-kind then, to first order, and no pair.)*
 
 **The fourth puts nothing new on the list.** *What gives mass would itself have to change along the way.* That is where I should look next: one letter with a direction, on a curved history, with a cost that is lowest where it is not nothing.
 

@@ -1,0 +1,20 @@
+the sum of squares on a history of curvature -1: D D = (a square, never below nothing) + the number below, by the whole spin L of a wave
+  own spin 1/2: L = 0: +0 (light only if it is the same everywhere),  L = 1: -2
+  own spin 3/2: L = 1: +1 (no light wave),  L = 2: -3
+  own spin 5/2: L = 2: +2 (no light wave),  L = 3: -4
+  own spin 7/2: L = 3: +3 (no light wave),  L = 4: -5
+what a five with a direction joins at a place (Q's wave carries the sign, u's does not):
+  own spin 1/2 with a direction (1/2 and 3/2)  ways that hear no turn: 4
+      Q the closed step    u the size           -
+      Q the closed step    u a bending          joined
+      Q a bending          u the size           -
+      Q a bending          u a bending          -
+  own spin 1/2, one field                      ways that hear no turn: 1
+      Q the closed step    u the size           -
+  own spin 1/2, two of three plain copies      ways that hear no turn: 4
+      Q the closed step 1  u the size 1         -
+      Q the closed step 1  u the size 2         joined
+      Q the closed step 2  u the size 1         joined
+      Q the closed step 2  u the size 2         -
+  own spin 5/2                                 ways that hear no turn: 1
+      Q a wave of spin 3   u a wave of spin 3   -
