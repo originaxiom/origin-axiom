@@ -1,0 +1,5 @@
+the tick with F (started here or a few letters on): squares of the cosines ['9/25']
+the tick with LF (started here or a few letters on): squares of the cosines ['1/10', '9/10']
+the tick with LLF (started here or a few letters on): squares of the cosines ['1/65', '49/65']
+the tick with FFF (started here or a few letters on): squares of the cosines ['9/25']
+the tick with LLLF (started here or a few letters on): squares of the cosines ['0', '16/25']
