@@ -1,0 +1,11 @@
+waves against ways, greatest difference: 8.9e-16
+equal lengths: shifts 7.467, half-turns 242.4, mirrors 417.4
+shifts alone, as in B2080: 768 against 134: +4734
+SU(5) whole   lengths' own waves False three copies: -31034; open from more than 19.23 copies (with matter counted twice over: 9.62)
+SU(5) whole   lengths' own waves True  three copies: -34128; open from more than 20.85 copies (with matter counted twice over: 10.43)
+parted 3 + 2  lengths' own waves False three copies: -7119; open from more than 6.72 copies (with matter counted twice over: 3.36)
+parted 3 + 2  lengths' own waves True  three copies: -10213; open from more than 8.34 copies (with matter counted twice over: 4.17)
+SU(5) whole   400 shapes of one volume, three copies: pulled shut 379, less energy than equal lengths 379 (matter twice over: 304 and 295)
+parted 3 + 2  400 shapes of one volume, three copies: pulled shut 185, less energy than equal lengths 159 (matter twice over: 127 and 113)
+SU(5) whole   at equal lengths: slope -65 65, second differences [-909696. -302217.]
+parted 3 + 2  at equal lengths: slope 16972 58647, second differences [-287954.   29013.]

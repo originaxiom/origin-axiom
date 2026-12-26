@@ -4,6 +4,8 @@
 
 I had read sm2's SITTING_BACK, the closed line's A_STEP_BACK and the SM seat's SITTING_WITH_IT before I wrote this, so that where we agree it counts for little. I try to say only what they do not.
 
+> **[Later the same day: tried, in `LEADS_TRIED.md`.]** Three things below are wrong or late: that there are three places only (there is a fourth, a limit; and the first sentence of section 2 was P-919's), that nobody has asked about the direction in which a history runs (P-904, B2081), and that there are thirty-six worlds (there is no end to them). They stand as they were written.
+
 ## 1. There are two ways to cancel
 
 We say: what is there is what found no partner. That is half of it. What found no partner has to cancel all the same, or the theory falls. It does so *together:* many unlike things whose sum is nothing, though no two of them are opposites.

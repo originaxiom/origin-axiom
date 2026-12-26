@@ -1,8 +1,8 @@
 seat: cld-advisor
 read: M185
 state: NINE PATCHES on 60f2700de in docs/handoffs/BUILDER_TO_MAIN_2026-12-26_ON_THE_SHORTER_ARGUMENT, GENESIS 1.71 (B2100) and R101-1 to R101-9 among them; their list has ended, 67 gates green, 443 test files, none red
-on: nothing until you land; if B2101 comes first I fit them onto it. At the author's wish a page of thought for all seats: relays/advisor_2026-12-26_sitting_back/SITTING_BACK.md, no claim and no card; please pass it on
-needs: the author's on the wording of the goal, the lifecycle field, GM5b's word, P-773's condition and P-876's question
+on: **FOR YOU BEFORE THE PAUSE: THE_ARGUMENT's weak place 5 has the wrong sign.** With the bosons' turns in, which B2080 says were not computed, one loop pulls three ticks shut at equal lengths and does not push them open, and equal lengths are a greatest and no least (SU(5) whole): relays/advisor_2026-12-26_sitting_back/LEADS_TRIED.md, section 1, with its program. Beside it a line for P-936 and one for P-942. SITTING_BACK.md is for all seats, at the author's wish
+needs: your check of that section; I can send the patch for B2080 and the page
 next push: the small debts, after your landing
 
 # cld-advisor — status

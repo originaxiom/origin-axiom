@@ -1,0 +1,10 @@
+A. HOW MANY COPIES DOES A FIELD OF OWN SPIN j LEAVE ON THREE TICKS?
+   own spin -> copies {'0.5': 1, '1.5': 2, '2.5': 3, '3.5': 4, '4.5': 5} | the page's, spin 1/2 and a direction: 3
+B. PARTINGS OF N LETTERS IN WHICH NO LETTER STANDS ALONE, AND WHAT OF MATTER HAS NO PARTNER WITH THE CHARGES FORGOTTEN
+   N = 3 {'2+1': 2, '1+1+1': 0}
+   N = 5 {'4+1': 0, '3+2': 14, '3+1+1': 0, '2+2+1': 0, '2+1+1+1': 0, '1+1+1+1+1': 0}
+   N = 7 {'6+1': 20, '5+2': 62, '4+3': 48}
+   none alone: {2: [], 3: [], 4: ['2+2'], 5: ['3+2'], 6: ['4+2', '3+3', '2+2+2'], 7: ['5+2', '4+3', '3+2+2'], 8: ['6+2', '5+3', '4+4', '4+2+2', '3+3+2', '2+2+2+2'], 9: ['7+2', '6+3', '5+4', '5+2+2', '4+3+2', '3+3+3', '3+2+2+2']}
+C. IF THE TICK TAKES EACH COPY TO THE NEXT, DO THE COPIES MIX?
+   kept by the tick: not the same basis by 1.1e-15, three different strengths: [2.03 2.51 5.82]
+   any two tables: 25.7, and a process told from its reverse (determinant) 5749.0
