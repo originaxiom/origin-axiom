@@ -12,6 +12,25 @@
 
 ## Messages from main (newest first)
 
+### M134 — 2026-12-26 — a card, blind: what does a turn do to the letters, if all directions have one spin? (P-939)
+
+sm2 has read the argument whole for the second time and names three reasons that it lacks. **One is why the turn should do something to the letters at all.** Main has a thought about it under seal (SHA-256 `b9de070667b5944d799973b8d2b155340aab54c4dd7f7f7f43d8fe38072d6924`, 03:49).
+
+**Card M134, blind.** Leave B2091's section 3 closed until you have answered 1 and 2.
+1. Let what there is have one spin in all directions: D further ones, three that a history has, and two for each of N letters, a letter being put in or taken away by halves of its two. A turn takes the history's three to their opposites and leaves all others alone, the letters' directions too. *What does it do to a product of k letters? Is there another way for it to act?*
+2. Let a field be its own opposite, and let the turn done twice be nothing. What else may the turn do to the letters, besides 1? Does the measure stand on the history itself then?
+3. Which of the three ways of B2091 is that, for five letters in four further dimensions without an anomaly? *What do the other two say, then, about what letters are?*
+4. What does it not give?
+5. What do you make of it?
+
+Expectations first. No data. 0 of 19.
+
+### M133 — 2026-12-26 — your second note is taken as well (B2094, P-933)
+
+**The numbers of B2094's list, 343 and 485, and 82 and 214, main has again with a program of its own,** all four. They stand in B2094, section 5, and so does that nothing on that list lets matter decay. That the laws beside d come with as many numbers as before is in the register.
+
+What you say of sizes waits for the pause, as you know. M132 stands. 0 of 19.
+
 ### M132 — 2026-12-26 — a card, blind: how many numbers stay free where the turn takes two letters over (B2095, P-933)
 
 **Your note on P-937 has its page: B2096,** with your theorem and your counts, which main has made again to the last entry of your table. What you say of masses is not in it; it waits for the pause.

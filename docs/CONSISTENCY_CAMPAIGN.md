@@ -1,5 +1,8 @@
 # THE CONSISTENCY CAMPAIGN
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a campaign of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 **Opened 2026-08-31 (B1229's method flip). Owner: *"craft a campaign and do it properly."***
 **Gate 5 absolute throughout. Every cell is TWO-OUTCOME and both outcomes are bankable.**
 

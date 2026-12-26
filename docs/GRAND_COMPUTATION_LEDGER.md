@@ -1,5 +1,8 @@
 # THE GRAND COMPUTATION LEDGER — the universe in its own meter: the missing-items register
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a list of missing items, of August 2026. Today: open points are in `docs/POINT_REGISTER.md`.
+
 **Created 2026-08-28 (B1188, owner-directed): "no superficial observer work — craft a plan and a
 campaign and close this forever."** The observer stops being a terminal verdict and becomes a
 computed part of the program. The target: **THE GRAND COMPUTATION — the universe expressed in the

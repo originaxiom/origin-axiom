@@ -39,16 +39,19 @@ FROM, EVERY = 100, 10                                      # the first reading i
 WORDS = ("current", "mended", "owed", "retired")
 # the rooms of step 7b, with the documents where they stand today; a folder ends in "/" and is read as one. Retired pages are in none (2026-12-26)
 ROOMS = {
-    "claims": ("CLAIMS.md", "docs/THEOREM_LEDGER.md", "docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md"),
+    "claims": ("docs/THEOREM_REGISTRY.md", "docs/LAW_MAP.md", "docs/IDENTIFICATION_LEDGER.md", "docs/SM_SPECIFICATION_LEDGER.md", "docs/FALSIFIER_REGISTER.md", "docs/WHAT_WOULD_COUNT.md",
+               "docs/THE_BAR.md"),
     "the chain": ("GENESIS.md", "docs/UNIQUENESS_THEOREM.md", "docs/THE_WEAVE.md", "docs/TOTAL_INPUTS_SCOREBOARD.md"),
-    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md"),
+    "the negatives": ("docs/RETRACTED_PHRASES.md", "docs/RETRACTIONS.md", "docs/OPEN_PROBLEMS.md"),
     "method": ("WORKING_RULES.md", "GOVERNANCE.md", "METHOD.md", "docs/PRACTICES.md", "docs/TOOLBOX_LIVE.md", "docs/progress/REVIEW_TEMPLATE.md",
-               "docs/BANKING_PROTOCOL.md"),
+               "docs/BANKING_PROTOCOL.md", "PROVENANCE.md", "REPRODUCIBILITY.md"),
     "speculation and philosophy": ("docs/archive/speculations/", "docs/archive/philosophy/", "docs/archive/story/", "knowledge/"),
     "interpretation and easy reading": ("README.md", "docs/INDEX.md", "docs/MAIN_GOAL.md", "docs/THE_PATH.md", "docs/THE_ARGUMENT.md", "docs/THE_ROADMAP_2026-12-01.md",
-                                        "docs/CAMPAIGN_STATUS.md"),
+                                        "docs/CAMPAIGN_STATUS.md", "docs/THE_PROGRAMME_IN_SHORT.md", "TERMINOLOGY.md"),
     "logs": ("CHANGELOG.md", "PROGRESS_LOG.md"),
 }
+# sealed texts at a page's place: finished, and no line may be put at their heads
+SEALED = ("docs/EDGE_PREREG_SPEC.md", "docs/EDGE_PREREG_SPEC_ADDENDUM_B8146.md", "docs/THE_FINAL_ACTS_BAR_2026-10-29.md")
 HEAD = re.compile(r"^## The documents read for Review (\d+) \((\d{4}-\d{2}-\d{2})\)[ \t]*$", re.M)
 ENTERED = re.compile(r"^#{1,2} Review (\d+) \((?!opened)[^\n]*?(\d{4}-\d{2}-\d{2})", re.M)
 LINE = r"^- `%s`: (?:\*\*)?(?:" + "|".join(WORDS) + r")\b"
@@ -126,7 +129,7 @@ def in_no_room(root=ROOT):
     root, named = pathlib.Path(root), {d for docs in ROOMS.values() for d in docs}
     pages = [p.relative_to(root).as_posix() for p in sorted([*root.glob("*.md"), *root.glob("docs/*.md")])]
     frozen = lambda p: re.search(r"doc-currency:\s*frozen", (root / p).read_text(encoding="utf-8", errors="replace")[:4000])
-    return [p for p in pages if p not in named and not frozen(p)]
+    return [p for p in pages if p not in named and p not in SEALED and not frozen(p)]
 
 
 def _age(path):

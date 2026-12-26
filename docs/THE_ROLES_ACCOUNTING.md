@@ -1,5 +1,8 @@
 # THE ROLES — a measured accounting
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a measurement of September 2026: where the record holds the roles it was asked for (feedback, the shadow, the child and others). Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **Date:** 2026-09-12 · **Seat:** cc · **Status:** a measurement, not a claim. Nothing here promotes
 to `CLAIMS.md`.
 

@@ -11,7 +11,8 @@
  ],
  "rests_on_seat": [],
  "cites_seat": [
-  "agy-exp's blind answer, with the proof for every order that is theorem 4 (M130, row 2322; expectations first); the lemma proved by hand and the ways run by main"
+  "agy-exp's blind answer, with the proof for every order that is theorem 4 (M130, row 2322; expectations first); the lemma proved by hand and the ways run by main",
+  "agy-002's hostile reading (M160, row 2325): the theorems stand, once on the whole history of the tick; it hangs on the measure standing on the history itself; the axis is put in; the strict count"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -22,14 +23,14 @@
   "reach": "class",
   "hypotheses": "the measure stands on the history itself; something charged stands at the point; nothing has an anomaly in four further dimensions"
  },
- "claim_one_line": "ONE TURN CAN HOLD BOTH DISTINCTIONS, IF IT IS NOTHING ONLY WHEN DONE SIX TIMES (PROVED; main under seal, agy-exp blind with a proof for every order; data-free): on a closed odd history closed with an axis of order n, with the measure standing on the history itself, something charged and no anomaly in four further dimensions, all letters are alike if there is no axis and matter stands three times; with an axis every product of letters stands once, and the letters are all alike, or for n above two three alike and two that turn as the directions do, or for n = 3 any way that multiplies to one; so an axis of order three and no other leaves the force of the Standard Model, with the cube of the turn odd and even and its square threefold on three letters; one whole generation, each state once; 45 of the 129 changes of the letters stand and none with the colour of a quark; the single tick closes flat with just this axis; the price is one family where there were three.",
+ "claim_one_line": "ONE TURN CAN HOLD BOTH DISTINCTIONS, IF IT IS NOTHING ONLY WHEN DONE SIX TIMES (PROVED; main under seal, agy-exp blind with a proof for every order; data-free): on a closed odd history closed with an axis of order n, with the measure standing on the history itself, something charged and no anomaly in four further dimensions, all letters are alike if there is no axis and matter stands three times; with an axis every product of letters stands once, and the letters are all alike, or for n above two three alike and two that turn as the directions do, or for n = 3 any way that multiplies to one; so an axis of order three and no other leaves the force of the Standard Model, with the cube of the turn odd and even and its square threefold on three letters; one whole generation, each state once; 45 of the 129 changes of the letters stand and none with the colour of a quark; the single tick closes flat with just this axis, which is put in; without the wish that the measure stand on the history itself every order leaves that force; the price is one family where there were three, which any axis has, whatever the letters do.",
  "weave_or_thread": "weave (every closed odd history closed with an axis, whatever the run; the tick is one of them and is not picked)",
  "labels": [
   {
    "label": "FORCED",
    "for": "any comparable object",
    "of": "an axis of order three, for the force of the Standard Model",
-   "scope": "if the measure stands on the history itself, something charged stands and nothing has an anomaly in four further dimensions",
+   "scope": "as long as the measure has to stand on the history itself; something charged stands and nothing has an anomaly in four further dimensions",
    "by": "theorem 4; agy-exp, M130"
   },
   {

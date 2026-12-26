@@ -1,5 +1,8 @@
 # THE PRICE OF THE NINETEEN — what the field has bought of the Standard Model's free parameters, at what price
 
+<!-- doc-currency: frozen -->
+> **READING, since 2026-12-26, and kept as written:** what the literature has claimed of relations among the nineteen, and at what price (B1670), of October 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
+
 *Opened 2026-10-17 by the referee lane (B1670, sealed ad3dd5d44). The page for readers; the numbers are the sealed
 instrument's (`frontier/B1670_the_price_of_the_nineteen/verification/the_price_of_the_nineteen.json`), recomputed
 in-sandbox from PDG 2024 and Huang–Zhou 2021 at every landing. A row is a relation among the nineteen that the

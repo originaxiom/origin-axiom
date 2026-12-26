@@ -1,6 +1,8 @@
-# B2094 — On a closed odd history closed with an axis of order three, so that the turn is nothing only when done six times, one turn holds both distinctions: its cube is odd and even, its square is threefold; if the whole is to add up, none of the five letters carries the threefold part or just three do; what stands is one whole generation of the Standard Model, each state once, with its force and with no anomaly in four further dimensions; no other order of the axis leaves that force; the single tick closes flat just so; and the price is one family where there were three
+# B2094 — On a closed odd history closed with an axis of order three, so that the turn is nothing only when done six times, one turn holds both distinctions: its cube is odd and even, its square is threefold; if the whole is to add up, none of the five letters carries the threefold part or just three do; what stands is one whole generation of the Standard Model, each state once, with its force and with no anomaly in four further dimensions; no other order of the axis leaves that force, as long as the whole has to add up on the history itself; the single tick closes flat just so; and the price is one family where there were three
 
-**Verdict: PROVED,** by hand for every order, and by going through every way for all orders up to twelve (whole numbers); data-free; given B2085 and B2091. Main's two notes were under seal at 02:04 and 02:06 on 2026-12-26 (SHA-256 985e3cec33bc24ced85f270441be0952b8d2fd176d725974b82eb8596fbf35ef, 36f84ebaba5507afe3c2c007570af22b02bb71fad24ec70a1e1444c9d362478e, `verification/sealed/`). **agy-exp, blind and with its expectations first, has the same:** the seven ways of order three, the two of every order above it, one family, and 45 of the letters' own changes; *and it has a proof for every order, where main had only run to twelve* (M130, row 2322). It is theorem 4 here, with main's short proof of its lemma. A hostile reading is asked of agy-002 (M160). No run is picked. **0 of 19.**
+**Verdict: PROVED,** by hand for every order, and by going through every way for all orders up to twelve (whole numbers); data-free; given B2085 and B2091. Main's two notes were under seal at 02:04 and 02:06 on 2026-12-26 (SHA-256 985e3cec33bc24ced85f270441be0952b8d2fd176d725974b82eb8596fbf35ef, 36f84ebaba5507afe3c2c007570af22b02bb71fad24ec70a1e1444c9d362478e, `verification/sealed/`). **agy-exp, blind and with its expectations first, has the same:** the seven ways of order three, the two of every order above it, one family, and 45 of the letters' own changes; *and it has a proof for every order, where main had only run to twelve* (M130, row 2322). It is theorem 4 here, with main's short proof of its lemma. 
+
+**Read hostilely by agy-002** (M160; in, row 2325; its expectations first, with its own code). *The theorems stand, for every order; and on the tick each state is there just once on the whole history, with nothing paired beside it.* What this page had said too much, or not at all, is mended at its places: without the wish that the whole adds up on the history itself every order leaves the force (section 2); the axis is put in, on the tick as anywhere (section 3); *that the three directions are spent was a picture, and is no theorem* (section 4); and with three copies put in this way is longer than the others (section 5). No run is picked. **0 of 19.**
 
 ![How often must the turn be done until all is as it was?](figures/two-times-and-six.svg)
 
@@ -60,25 +62,37 @@ B2091 finds two distinctions, odd and even, and three and two, and says that one
 
 *(3 and 2, and 4 and 1, come with their mirror images. In 4 and 1, in 2, 2 and 1 and in 3, 1 and 1 the letters carry the threefold part in two senses.)* For the other orders the point hears more of the turn, and then only two letters that turn as the directions do, one each way, can hide in it. **And whatever stands is whole:** by the lemma no order leaves a part of a family.
 
+**Where the theorem ends** (agy-002).
+- *Five letters and four dimensions are put in.* What stands here is free of anomalies in two, six and ten dimensions as well; so the argument's line on one number of dimensions needs a field to be its own opposite.
+- *It is the count at the point.* For an axis of order two, and for the second way of order four, ordinary changes of places stand there too, and the sum over the whole history (theorem 1), which takes both, is another number. For order three, and from five on, there are none, and the two agree.
+- **Order three allows the force of the Standard Model, and does not choose it.** All seven ways pass alike.
+- **All of it hangs on the wish that the measure stand on the history itself.** If it need stand only up to a sign, five letters parted as three and two pass at every order, and with no axis as well (B2095).
+
 *The family of this selection:* every order, by proof; and by machine all multisets of five angles that close, up to order twelve, with a test of membership.
 
 ## 3. The tick
 
 Of all closed odd histories the single tick, add and exchange, is the shortest, and in GENESIS the ground. B2091 had to leave it out: closed without an axis it does not keep the measure for three. *Closed with an axis of order three its space is flat, and with no other* (B2068). **So on the tick, if its space is to be flat, the turn is nothing only when done six times, and it can hold both distinctions.**
 
-*Where the threefold comes from there:* two records can carry three signs, in the first, in the second, in both, and the tick takes the three in a ring (B2092). Done three times it leaves each.
+**But the axis is put in** (agy-002). The tick closes with an axis of any order: with none and with two its space is round, with three it is flat, and above that it is curved the other way. *That it should be flat is one choice, and that an axis may be there is another;* without one it is three ticks that are flat.
+
+*There is something threefold on the tick that is its own:* two records can carry three signs, in the first, in the second, in both, and the tick takes the three in a ring (B2092). But that ring is there with every closing, and does not make the axis.
 
 ## 4. The price
 
 **One family, and not three.** Without an axis each product of letters stands three times, once for each direction. With one, each direction takes a third of what T does to the letters, and each product finds one. *(agy-exp counts at the point, and leaves open how many stand on the whole history; it is one, by theorem 1.)*
 
-> **A space has three directions. They can be spent once: on three families, or on three colours.**
+> **Any axis parts the three directions, and then one family is left, whatever the letters do.**
 
-*That is so where the whole adds up on the history itself.* If the measure need stand only up to a sign, a turn that is nothing when done twice can take two letters over, and there are three families and the Standard Model's force together (B2095); the three colours are then no more than five less two.
+*Main had written here that the three directions can be spent once, on three families or on three colours, and had put it under the picture. That is a way of speaking and no theorem* (agy-002). With an axis of order two or of five there is one family as well, and no letter is parted from another; the three colours all carry one and the same part, and not the three that the directions have; and on other histories there are three families and three colours together (B2093, B2095).
 
 On three ticks, which is the tick with its axis unwound, there are three families in a ring, and one force; the ring that would part the letters is gone with the axis. *Both together stand where the threefold sits on the records and not on the turn* (B2093), on histories whose trace three divides; and there it is put in.
 
 *What else is lost.* At the points and all along the axis only the Standard Model's force is felt, so that terms there part the three strengths, and the relation of B2087 is gone (B2086's rule).
+
+## 5. Strictly counted (agy-002)
+
+*With three copies put in,* as the plain theory puts them in: fifteen and the three to the forces and three families, sixteen and the three to what gives mass, at the kindest; one more each if *something threefold* and *in one sense only* are two lines. **So this way is longer than B2095's, and beside the plain theory it saves no number.** *What it has for it:* the measure stands on the history itself; no clause about sorts is needed; and among its scalars none has the colour of a quark, so that by nothing on its list can matter decay. As books write a theory its list has 343 free numbers with one family, and 485 with three put in (agy-exp, row 2326; main again, the same).
 
 ## What stands against it
 
@@ -86,7 +100,7 @@ On three ticks, which is the tick with its axis unwound, there are three familie
 2. *All the same threefold part* is put in, or 4 and 1 stands beside 3 and 2.
 3. One family is not three.
 4. That the measure has to stand on the history itself is a wish, as in B2091. *And that the changes of the other hand are the opposites of the first and no second family is needed here as there.*
-5. That matter is a direction's is line 12 of the argument, and has no reason.
+5. That matter is a direction's is the argument's line on matter, and has no reason.
 
 ## Not claimed
 

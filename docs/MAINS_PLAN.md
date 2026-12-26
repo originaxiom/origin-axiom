@@ -1,5 +1,8 @@
 # MAIN'S PLAN — THE REDUCTIONS (adopted 2026-10-27; P-393)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a plan of October 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 The owner, 2026-10-27, asked whether main should have a plan of its own beside the SM seat's: "sm made its own plan,
 therefore we should here have and independent one, so both seats follow their paths?" Main recommended one, framed as
 reductions; the owner: "i agree". This page is that plan. It changes priority, not GENESIS. **0 of 19.**

@@ -1,5 +1,8 @@
 # THE FIELD EXPLORATION REPORT — the masterplan's close (W6, 2026-08-18)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the report that closed a plan of August 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **The owner's question that opened it** ("did we explore the field until the end?") is
 now answerable: the field is explored to its named edges — every gap that remains is
 REGISTERED with an owner, a route, or an honest floor, and nothing is silently absent.

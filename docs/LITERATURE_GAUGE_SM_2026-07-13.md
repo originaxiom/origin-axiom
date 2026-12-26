@@ -1,5 +1,8 @@
 # Gauge / Standard-Model literature map → what behavior to look for in the object
 
+<!-- doc-currency: frozen -->
+> **READING, since 2026-12-26, and kept as written:** a map of the literature on the forces, of July 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
+
 *A model-tiered literature campaign (6 web-search angles, citation-checked, project-aware
 synthesis; 2026-07-13). Purpose: understand what actually FIXES the Standard Model, what
 distinguishes a genuine gauge sector from a bookkeeping grading, and translate that into

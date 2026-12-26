@@ -1,4 +1,4 @@
-"""B2096: the program; opposites by hand; the second variation by its trace; the weights; the counts on the page."""
+"""B2096: the program; opposites by hand; the second variation by its trace; the weights; what books have for the same fields; the trap of the places."""
 import itertools, pathlib, random, re, subprocess, sys
 import numpy as np
 HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); PAGE = (HERE.parent/'FINDINGS.md').read_text(encoding='utf-8')
@@ -28,3 +28,43 @@ def test_the_weights():
     for _ in range(20):
         w0, w2, w3, w4, s = (rng.uniform(.2, 5) for _ in range(5)); left = lambda w0, w2, w3, w4: (1/(w0*w2), w3/(w0*w4), w3/w2**2); st = lambda k, x: x*s**(2*(k - 1)); assert np.allclose(left(w0, w2, w3, w4), left(st(0, w0), st(2, w2), st(3, w3), st(4, w4)))
     assert np.linalg.matrix_rank(np.array([[-1, -1, 0, 0], [-1, 0, 1, -1], [0, -2, 1, 0]])) == 3 and '| 5 |' in PAGE
+def test_what_books_have():
+    """for the force and the letters' three kinds alone 36, for the plain force and its 5 alone 3 (the SM seat, M117), by B2089's program"""
+    import importlib.util; f = next((HERE.parent.parent).glob('B2089_*'))/'verification'/'numbers_in_books.py'; s = importlib.util.spec_from_file_location('nib_b2096', f); n = importlib.util.module_from_spec(s); s.loader.exec_module(n)
+    assert n.count('', {}, {}, {'5bar': 1, '45': 1, '15bar': 1}, 0, False) == 36 and n.count('', {}, {}, {'5': 1}, 0, False) == 3 and '| **36** | 3 |' in PAGE
+def test_the_trap_of_the_places():
+    """every odd change of places leaves d standing, however it varies: polynomials in three places, exact"""
+    def pm(a, b, c=1):
+        out = dict(a)
+        for k, v in b.items(): out[k] = out.get(k, 0) + c*v
+        return {k: v for k, v in out.items() if v}
+    def mul(a, b):
+        out = {}
+        for k, v in a.items():
+            for l, w in b.items(): m = tuple(i + j for i, j in zip(k, l)); out[m] = out.get(m, 0) + v*w
+        return {k: v for k, v in out.items() if v}
+    diff = lambda f, i: {tuple(e - (j == i) for j, e in enumerate(k)): v*k[i] for k, v in f.items() if k[i]}
+    def wedge(a, b):
+        out = {}
+        for s, f in a.items():
+            for u, g in b.items():
+                if not set(s) & set(u): l = s + u; c = (-1)**sum(l[i] > l[j] for i in range(len(l)) for j in range(i + 1, len(l))); k = tuple(sorted(l)); out[k] = pm(out.get(k, {}), mul(f, g), c)
+        return out
+    def d(a):
+        out = {}
+        for s, f in a.items():
+            for i in range(3):
+                if i not in s: k = tuple(sorted((i,) + s)); out[k] = pm(out.get(k, {}), diff(f, i), (-1)**sum(j < i for j in s))
+        return out
+    def put_in(K, a):
+        out = {}
+        for i in range(3):
+            c = {tuple(j for j in s if j != i): {k: v*(-1)**s.index(i) for k, v in f.items()} for s, f in a.items() if i in s}
+            for k, v in wedge(K[i], c).items(): out[k] = pm(out.get(k, {}), v)
+        return out
+    add = lambda a, b, c: {k: pm(a.get(k, {}), b.get(k, {}), c) for k in set(a) | set(b)}; rng = random.Random(6); poly = lambda: {tuple(rng.randrange(3) for _ in range(3)): rng.randrange(-4, 5) or 1 for _ in range(3)}
+    for _ in range(6):
+        K = [{(j,): poly() for j in range(3)} for _ in range(3)]; change = lambda a: add(put_in(K, d(a)), d(put_in(K, a)), -1); some = False
+        for a in ({(): poly()}, {(0,): poly(), (2,): poly()}, {(0, 1): poly()}):
+            assert not any(add(d(change(a)), change(d(a)), 1).values()); some |= any(change(a).values())
+        assert some

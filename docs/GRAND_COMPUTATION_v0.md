@@ -1,4 +1,8 @@
 # THE GRAND COMPUTATION — DOCUMENT v0
+
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a table of what could be computed on the figure-eight by August 2026. Today: what is put in is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md`.
+
 ## The universe in the object's own units: everything computable today, row by row, every remaining input slot typed to its supplier
 
 **Cell GC-11 (batch 3 capstone). Drafted 2026-08-28.** Sources: `docs/GRAND_COMPUTATION_LEDGER.md`

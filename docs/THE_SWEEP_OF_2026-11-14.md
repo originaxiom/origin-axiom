@@ -1,5 +1,8 @@
 # The sweep of 2026-11-14: every point raised since 2026-11-06 that no row fully owns
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a list of November 2026, whose points went into the register. Today: open points are in `docs/POINT_REGISTER.md`.
+
 *Main, 2026-11-14 (P-851). Seven readers went through main's working notes from 2026-11-06 to 2026-11-14, the seats'
 pages and relays since 2026-11-12, and main's arcs B1900 to B1937 with the planning pages. They listed every lead, owed
 work, fault found, contradiction, question, promise and seat need, and checked each against the point register, the

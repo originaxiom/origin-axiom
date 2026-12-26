@@ -1,5 +1,8 @@
 # THE ROAD — the living map to the full theory, in the program's proven sense
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a map of August 2026, corrected to August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 **Owner-directed (2026-08-21, the blanket GO): a map every node of which is a BANKED
 arc, a NAMED-OPEN question, or PROVEN-FREE — enriched as arcs land, FINALIZED when no
 node is naked. "Full ToE in the program's proven sense" means exactly: the forced

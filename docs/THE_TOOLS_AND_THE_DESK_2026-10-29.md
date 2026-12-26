@@ -1,5 +1,8 @@
 # THE TOOLS AND THE DESK — what we adopt, and what the desk is for (main, 2026-10-29; at the owner's ask)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a decision on tools of October 2026; the tools are in `docs/TOOLBOX_LIVE.md`. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 *The owner (2026-10-29): "lets adopt all the tools that would sophisticate our framework and actually contribute. lets
 analyze it objectively? we should clarify what we actually want from the dashboard/workdesk so we build it on those
 principles". Part I judges each candidate tool by the open problem it serves; Part II states the desk's purpose and

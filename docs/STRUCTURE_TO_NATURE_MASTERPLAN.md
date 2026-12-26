@@ -1,5 +1,8 @@
 # THE STRUCTURE→NATURE MASTERPLAN (registered 2026-08-04)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a plan of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 *Registered by the cc banking seat with the owner. Governs the campaign from the completed
 SM-structure spine (B859–B885: zero-import selection theory, the First Measurement Theorem,
 the magic-square naming, the descent, the coupling-support table, the inter-breaking laws)

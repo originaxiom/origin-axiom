@@ -1,5 +1,8 @@
 # THE CLOSURE MASTERPLAN — the path from here to the sealed capstone
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 *2026-07-24. Built on verdicts only. Standing discipline: prereg-first, binding gates,
 two-outcome design, adversarial verify-before-bank, the B774 chord discipline, Gate 5 /
 Gate 5-Q absolute, decadal reviews, three-seat scrutiny (scouts propose, cc verifies,

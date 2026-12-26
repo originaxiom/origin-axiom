@@ -1,5 +1,8 @@
 # Literature sweep 2 (sharpened search image) — what we're missing, what to borrow, where we collide
 
+<!-- doc-currency: frozen -->
+> **READING, since 2026-12-26, and kept as written:** a search of the literature, of July 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
+
 *Second model-tiered sweep (6 angles, citation-checked, 2026-07-13), run AFTER the gauge
 arc fixed the search image: the object's gauge story = Connes-abelian U(1)-ladder, Cuntz
 gauge algebras, torsion charges, 2-group Galois tower, RG-selected. Companion to

@@ -1,5 +1,8 @@
 # The stale OPEN verdicts, O1 to O10, by arc (P-334)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** main's reading of ten OPEN verdicts, of November 2026, for the changes that P-334 asks. Today: open points are in `docs/POINT_REGISTER.md`.
+
 *Main's reading in the parked-items sweep of 2026-10-23 (P-313), carried here so the building session can build each
 change (P-334; the sweep of 2026-11-14, S44). For each arc: ANSWERED (the verdict changes, a dated note citing where it is
 answered), RETIRE (closed as a route, with its reason), MERGE (carried on by the named arc or lead), or kept OPEN with its

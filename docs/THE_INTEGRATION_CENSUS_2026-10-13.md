@@ -1,5 +1,8 @@
 # The integration census — every lane, what main has verified, what it only holds (2026-10-13)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a census of October 2026; since then `docs/HARVEST_LEDGER.md` has a row for each result taken in. Today: open points are in `docs/POINT_REGISTER.md`.
+
 *Main seat (cc), after S114, at the owner's request (2026-10-13): "process properly all the seats, and integrate the
 knowledge from them, so no calculation, computation or achievement is lost."*
 

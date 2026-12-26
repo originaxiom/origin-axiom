@@ -1,4 +1,8 @@
 # THE SESSION'S OPEN ITEMS — everything raised after the owner's two questions
+
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a list of September 2026. Today: open points are in `docs/POINT_REGISTER.md`.
+
 *(2026-09-05. The owner's worry, in their words: "we might lose them undealt with." This file
 exists so that worry is answered by a tracked artifact rather than by anyone's memory. Nothing
 here is a claim; it is a disposition list. Landed with B1247/B1248.)*

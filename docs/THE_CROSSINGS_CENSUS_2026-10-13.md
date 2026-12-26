@@ -1,5 +1,8 @@
 # The crossings census (2026-10-13)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a census of October 2026; each look since is in `docs/LOOK_LEDGER.md`. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *A standing page for B1643, at the owner's question: "did we do any crossing to physics from our mathematical programs principles". The arc's FINDINGS is the record; this page keeps the census and its criteria where they are found.*
 
 ## 1. The census

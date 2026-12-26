@@ -1,5 +1,8 @@
 # PHASE 1 WRAP — the mechanical closure lane (Closure Program)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the end of a phase of July 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *2026-07-23. Five compute waves (B771 W1–W5) + the adequacy audit (B772) + the
 chord re-computation (B773), all under sealed preregs, every verdict adversarially
 verified before banking. This is the Phase-1 deliverable.*

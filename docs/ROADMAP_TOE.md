@@ -1,5 +1,8 @@
 # THE ROADMAP — what the program has, what remains, and what "a road to a ToE" honestly means here
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 
 > ## ⚠ SUPERSEDED 2026-08-08 by `THE_FRAMEWORK.md`
 >

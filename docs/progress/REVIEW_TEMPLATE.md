@@ -73,6 +73,12 @@ findings that way. The tools do not judge; everything below still has to be read
      A reader does not read what it wrote.
    - **Every review from 101 on:** its entry names each declared debt of `doc-currency` that is older than two reviews.
    - The gate `documents-read` refuses the next review's entry without them.
+10. **The slow lane** (WORKING_RULES, B1207; in this list since 2026-12-26, since it was named in Review 93 and before it in Review 56).
+   `OA_SLOW=1 bash scripts/run_suite.sh`, quiescent, once for each review; its first full run took 4 h 45 min. The entry says
+   `slow-lane: <passed>, <failed> @ <commit>`, or `slow-lane: OWED, last run <day>` where it could not be run. The gate `review-core` asks for the line.
+11. **The looks** (`docs/LOOK_LEDGER.md`; in this list since 2026-12-26, since the first full count, of Review 70, was the last). The window's
+   arcs that touched measured data, each with its row in the ledger, and the count since the last review:
+   `looks: <n> new, <N> in all`. None is an answer: `looks: 0 new, <N> in all`. The gate `review-core` asks for the line.
 
 ## OPTIONAL enrichments (any subset; declare which ran)
 

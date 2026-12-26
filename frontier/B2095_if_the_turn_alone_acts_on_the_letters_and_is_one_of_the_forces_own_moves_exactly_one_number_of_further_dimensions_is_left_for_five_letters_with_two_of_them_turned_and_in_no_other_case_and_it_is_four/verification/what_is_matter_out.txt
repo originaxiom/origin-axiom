@@ -1,0 +1,7 @@
+the odd changes of places                      exactly one (letters, turned, dimensions): [(5, 0, 4), (5, 2, 4)]
+   the same, if a hand is asked                [(4, 4, 2), (5, 0, 4), (5, 2, 4), (6, 4, 2), (8, 4, 2)]
+the even half of the letters                   exactly one (letters, turned, dimensions): [(5, 0, 4), (5, 4, 2), (7, 2, 4), (7, 4, 2)]
+all odd changes, the letters' own as well      exactly one (letters, turned, dimensions): [(5, 4, 4), (7, 4, 4)]
+   a hand asked, and a turn that is none of the force's own moves: [(4, 1, 2), (4, 3, 2), (5, 5, 4), (7, 5, 4)]
+five letters in four dimensions, the letters' own changes with it: free for [4, 5] turned
+one folded direction, five letters: numbers of dimensions by letters turned: {0: [4], 2: [4], 4: [2, 4]} ; states with two turned: 16

@@ -1,5 +1,8 @@
 # Cross-session processing — disposition ledger (2026-06-11)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a list of June 2026. Today: open points are in `docs/POINT_REGISTER.md`.
+
 > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
 
 Processing record for two parallel review sessions (B = pairing/CFT/arithmetic; C = scrutiny) plus a

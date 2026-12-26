@@ -1,5 +1,8 @@
 # The README as it stood until 2026-10-30, archived byte for byte
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the README to 2026-10-30; the front door is `README.md`. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *Archived at S264b (2026-10-30), when the owner asked for the front door to be rewritten from blank (P-513). Everything
 after the marker below is `README.md` at commit `99d90d515` (Review 73's anchor), byte for byte: its dated state banners, its
 narrative sections and the view refreshes of Reviews 57–72. Its paths are written from the repository root. The sha-256

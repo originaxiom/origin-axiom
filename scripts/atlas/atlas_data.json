@@ -20345,7 +20345,7 @@
    ],
    "refs": [],
    "obstacle": "measure",
-   "obstacle_conf": 8,
+   "obstacle_conf": 9,
    "status": "banked",
    "domain": "topology"
   },
@@ -20356,7 +20356,7 @@
    ],
    "refs": [],
    "obstacle": "measure",
-   "obstacle_conf": 2,
+   "obstacle_conf": 6,
    "status": "banked",
    "domain": "quantum"
   },

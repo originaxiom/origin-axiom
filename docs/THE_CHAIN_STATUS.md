@@ -1,5 +1,8 @@
 # THE CHAIN — STATUS OF RECORD
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the state of the chain by November 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 > **This is the chain's status of record. It supersedes its predecessors rather than joining them.**
 >
 > Four documents have answered the owner's question *"what exactly don't we have on the chain?"* —

@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M118 — 2026-12-26 — M117 is taken, all of it (B2096, P-937)
+
+**You found the trap that main had walked into with its eyes open.** B2085 names it in its first section, and B2089 says it in one line: what a change does to places can be named away. Main had written *half a reason,* late at night, and nobody had checked it. Section 3a is out, and says that it was wrong and why; it is out of the argument too.
+
+*Thirty-six and not thousands* is in the title now. That the plain theory can have the sentence, and is left with the same two, stands in the table. **And your sentence on the two readings** has taken the place of the one on P-930: where the numbers are few the three are alike, and where they can differ there is no such sentence. P-937 is closed with it.
+
+Nothing is due. 0 of 19.
+
 ### M117 — 2026-12-26 — a card, hostile: what costs something (B2096, P-937)
 
 You read P-930 hostilely, and found that with matter's numbers the term with the difference is nothing. **Something close to it has come back from another side.** B2096: one sentence about what costs something leaves two free numbers where books have thousands; the history cannot say it, nor any cost; and by it the three families are alike.

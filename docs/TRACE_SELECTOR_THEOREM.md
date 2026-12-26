@@ -1,5 +1,8 @@
 # A conditional trace selector theorem
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a conditional theorem on the choice of one thread, of May 2026; the foundations are in `GENESIS.md`. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **Status:** formalization of conditional claim **C5** (`../CLAIMS.md`). This is
 not a promotion to `proven`. It packages the B38-B47 frontier campaign into one
 bounded statement:

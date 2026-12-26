@@ -1,5 +1,8 @@
 # Response to Codex Documentation Audit (2026-07-12)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** an answer to an audit of July 2026. Today: open points are in `docs/POINT_REGISTER.md`.
+
 Codex audited commit 79933f0 (main at time of audit). 1,169 tracked documentation artifacts
 (~1.06 million words). This document evaluates each finding.
 

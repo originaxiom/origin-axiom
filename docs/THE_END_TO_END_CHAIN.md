@@ -1,5 +1,8 @@
 # THE END-TO-END PICTURE — first constraint to the Standard Model
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the chain of one frame on the figure-eight, as of October 2026; the foundations are in `GENESIS.md`. Today: what is put in is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md`.
+
 > **Foundations: `../GENESIS.md` is canonical (v1.1, 2026-10-02, B1454).** Where this chain's opening links restate the genesis, GENESIS holds; the
 > chain from the root onward is the frame F-MC (GENESIS §5).
 ### One chain, every link labeled, every parameter accounted

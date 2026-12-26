@@ -1,5 +1,8 @@
 # Crystallization of 2026-07-09 (seat-1) — trunk landing with verification status
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a landing note of July 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 > **Trunk provenance & verification status (added 2026-07-12 at landing; the seat-1
 > text below is preserved unchanged).**
 >

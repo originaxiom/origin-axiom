@@ -3317,6 +3317,7 @@ def gate_gate_controls(_anchor=None):
 REVIEW_CORE_UNSEEN = range(82, 101)                      # [2026-12-25] entered under "## Review", which this check did not read; none has the three lines
 REVIEW_CORE_FROM = 59                                   # binds the first review written after the rule
 REVIEW_CORE_LINES = ("fresh-clone:", "sample seed:", "gate controls:")
+REVIEW_CORE_LINES_LATER = (101, ("slow-lane:", "looks:"))   # 2026-12-26 (main's M177): two steps that were kept once (Reviews 93 and 70) and then forgotten
 
 
 def review_core_missing(text, start=REVIEW_CORE_FROM, lines=REVIEW_CORE_LINES):
@@ -3327,6 +3328,8 @@ def review_core_missing(text, start=REVIEW_CORE_FROM, lines=REVIEW_CORE_LINES):
     if not heads:
         return []
     n, pos = max(heads)
+    if lines is REVIEW_CORE_LINES and n >= REVIEW_CORE_LINES_LATER[0]:
+        lines = lines + REVIEW_CORE_LINES_LATER[1]
     if n < start or n in REVIEW_CORE_UNSEEN:
         return []
     entry = text[pos:]

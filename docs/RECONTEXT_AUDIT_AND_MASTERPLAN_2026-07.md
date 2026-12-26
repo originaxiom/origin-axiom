@@ -1,5 +1,8 @@
 # Recontextualization Audit + Masterplan (2026-07-01)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** an audit and a plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
 
 > A-to-Z repo audit (8 parallel region-agents) to recontextualize the program and surface forgotten pieces, plus the

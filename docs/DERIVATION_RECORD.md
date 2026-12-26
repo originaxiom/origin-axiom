@@ -1,5 +1,8 @@
 # THE DERIVATION RECORD — the novelty ledger, read with the sign flipped
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a reading of the novelty ledger, of September 2026. Today: what is put in is counted in `docs/TOTAL_INPUTS_SCOREBOARD.md`.
+
 *(Opened 2026-09-05, B1248. Not a new sweep. A second column on rows that already exist.)*
 
 ## Why this file

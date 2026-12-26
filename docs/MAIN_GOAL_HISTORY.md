@@ -1,5 +1,8 @@
 # The main goal's page as it stood until 2026-11-13, archived byte for byte
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the page of the goal to 2026-11-13; the goal is in `docs/MAIN_GOAL.md`. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 *Archived on 2026-11-13, when the page was written again in plain words for a reader outside the project. Everything
 after the marker below is `docs/MAIN_GOAL.md` as it stood when it was archived (after the plain rewording of its
 opening lines, 2026-11-13), byte for byte: its dated paragraphs from 2026-09-06 on, its three joins as they were

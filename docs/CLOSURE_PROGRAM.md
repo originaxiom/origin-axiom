@@ -1,5 +1,8 @@
 # THE CLOSURE PROGRAM (DRAFT — merged design; launches on the owner's go after cc3's close-out)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a draft plan of July 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 *cc, 2026-07-23. The merged plan: cc's phase-gated design + the courier's handoff, received
 under the standard gate. The courier's tiers are absorbed where they survive; the
 adjudication notes below record what changed and why. Phase gates = owner checkpoints;

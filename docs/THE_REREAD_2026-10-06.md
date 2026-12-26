@@ -1,5 +1,8 @@
 # THE RE-READ — where the way toward physics was lost (the record read again from its first commit)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a reading of the record in October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **What this page is.** On 2026-10-06 the owner asked: "we should seriously refresh our knowledge, memory, and context by
 reading the repository once more, a proper read, especially the beginning of the project, first couple hundreds of
 commits and then try to see where we did the detour so we lost our way towards physics … everything is here, dont

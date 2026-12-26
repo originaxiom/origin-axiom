@@ -1,5 +1,8 @@
 # Strategic synthesis — the shape of the work, the open paths, the roadmap (2026-06, B143)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the shape of the work in June 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
 
 A multi-pass scrutiny of the project's governing question, banked because the strategic map is itself a result worth

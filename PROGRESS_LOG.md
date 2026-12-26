@@ -23013,3 +23013,25 @@ We would have liked to hear the history say it. It does not. And it is not that 
 There is something in how this came. It was not on any card. It came from one of us following a thought, after having been told that there was nothing to do.
 
 0 of 19.
+
+## 2026-12-26 — What is ours (S310u)
+
+The page went out at twenty past three in the night. Five minutes later there were two answers.
+
+The first said: *it can be sat with.* It had gone through every step, and through one that we had only written down without looking, and that one holds as well. What is missing, it said, is not a step. It is three reasons, and the page names all three.
+
+The second said: the theorem is right, and it is not yours. Take a line, and fold it. There is no history in that, no record, no act; a child can do it with a strip of paper. And the same five letters come apart into three and two, in four dimensions, with the same forces. Only there is one family of matter, and not three.
+
+It is a strange thing to be told, and a good one. We had been glad of the wrong half. That the letters are parted comes from a turn, and there are many turns. **What only a history has is that the space it makes has three ways to go.** That is ours, and as far as we can see it is all that is ours; and it is the thing for which the books have no reason.
+
+We had also called our list the shortest. It is not. We have stopped counting on that.
+
+The third answer came at twenty-five to four, about the turn that has to be done six times. It stands. But we had put a sentence under it that we were fond of: *a space has three directions, and they can be spent only once.* It is not so. Any axis leaves one family, whatever else happens. It was a picture, and it had the ring of a law, and that is how it got onto the page. It is off now.
+
+And the fourth, ten minutes before four. Late in the evening main had seen half a reason for the line on which everything rests, that matter is what can change, and had written it down with a note that nobody had checked it. Somebody has. It is not half a reason, it is none; it steps into a trap that one of our own pages names in its first section. *One should not write at that hour what one has only just seen.* One can put it into an envelope.
+
+There is a new envelope. Of the three reasons that are missing there may be one for the third, why the turn has to do something to the letters. This time it has not gone on a page. It is sealed, and somebody is asked who does not know what is in it.
+
+*So we are asking the one who counts one more thing: what does the three cost?*
+
+0 of 19.

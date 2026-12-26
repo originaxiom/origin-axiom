@@ -1,5 +1,8 @@
 # THE PATTERN MEDITATION — the step-back after the odyssey (Review 44 → Review 45)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a step back of August 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *cc banking seat, 2026-08-12, at the owner's ask: "step back, identify and comprehend
 the patterns — our style — and craft the systematic plan." House meditation form
 (B554/B680/M1–M8 precedent): the GENERATIVE pass below is unbanked; the EYES-OPEN

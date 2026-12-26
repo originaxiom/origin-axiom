@@ -1,5 +1,8 @@
 # THE PATTERN MEDITATION 2 — the post-campaign reading (after Review 45)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a step back of August 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *cc banking seat, 2026-08-13, per the owner's standing cadence (meditation → review →
 meditation). House form: the generative pass below is unbanked; §V's eyes-open verify
 pass runs before banking; nothing here is a claim — every reading cites its banked

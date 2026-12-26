@@ -1,5 +1,8 @@
 # THREE GENERATIONS, RESEARCHED FIRST — what the physical "three" is, how every known construction obtains it, and what a frame must be able to see
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** what was known of the count of three by October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 cc (main), 2026-10-07; arc B1496 (sealed `02a95f4e6`, six expectations with priors before the report was read). The
 owner's word: "should we do a deep research on three generations to understand them first, so we dont expect eyes
 from the blind?" The research: a deep-research workflow at the owner's approval — five angles, 23 primary sources

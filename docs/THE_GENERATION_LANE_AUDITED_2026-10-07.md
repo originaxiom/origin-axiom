@@ -1,5 +1,8 @@
 # THE GENERATION LANE AUDITED — what the SM seat's frame counts, what it cannot see, and what that decides (main, 2026-10-07)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** an audit of October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **What this page is.** The owner asked on 2026-10-07: "what mistake is the SM seat doing in deriving generations? audit
 its work, blind spots and what it is not seeing … what should we do about it, when the programme now is all about
 those three generations and we depend on proper computing." This is main's audit of that seat's generation lane

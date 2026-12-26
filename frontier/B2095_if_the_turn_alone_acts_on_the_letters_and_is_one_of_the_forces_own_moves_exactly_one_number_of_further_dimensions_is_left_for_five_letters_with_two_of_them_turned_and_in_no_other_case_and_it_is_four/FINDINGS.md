@@ -1,6 +1,10 @@
-# B2095 — If the turn alone acts on the letters, and is one of the force's own moves, exactly one number of further dimensions is left for five letters with two of them turned, and in no other case; that number is four, and what there is then is the force of the Standard Model with three whole families, each state once; for a turn of any other kind, or if something else runs along the history, there are more cases; strictly counted it is the shortest list that this line has had to the fuller end, fifteen choices and no number beside the plain theory's twelve and three
+# B2095 — If the turn alone acts on the letters, and is one of the force's own moves, exactly one number of further dimensions is left for five letters with two of them turned, and in no other case; that number is four, and what there is then is the force of the Standard Model with three whole families, each state once; this holds if matter is the odd changes of places, and with another matter the same line gives another parting or none; one folded direction has the same theorem with one family, so that of all this only the three is the history's own; strictly counted this way is as long as the other ways of the line within one choice
 
-**Verdict: PROVED** for its theorem (by hand, and by machine; data-free), given B2085 and B2091. **It is agy-002's,** found while counting strictly what B2091 costs (M159, harvest row 2320; its expectations first, with its own code to nine letters). Main has made it again by a program of its own, with the short proof below. *And has looked for holes before anybody else did, and found two:* the turn has to be one of the force's own moves (section 1), and nothing else may act on the letters along the history (section 1a). *The second puts a line back that the count had let go.* sm3 had seen the case and called it the nicest thing in its table, and would not take it as a gift, since two of five had to be chosen (M51). **By this line it need not be chosen.** A hostile reading is asked of sm3 (M55). It bears on P-936, where three and two come from. No run is picked. **0 of 19.**
+**Verdict: PROVED** for its theorem (by hand, and by machine; data-free), given B2085 and B2091. **It is agy-002's,** found while counting strictly what B2091 costs (M159, harvest row 2320; its expectations first, with its own code to nine letters). Main has made it again by a program of its own, with the short proof below, and found two holes before anybody else did: the turn has to be one of the force's own moves (section 1), and nothing else that a special point feels may act on the letters (section 1a).
+
+**Read hostilely twice within minutes of being public,** by sm3 (M55; in, row 2324) and with the whole argument by sm2 (M50; in, row 2323), each with its own code. *The theorem is right for every number of letters.* What this page had said too much is mended at its places: what is matter carries the parting (section 1b); the line that one or the other half of the letters is turned is two lines and not one, so that nothing is left of *the shortest list* (section 3); the plain theory can have the theorem too, with one folded direction (section 3a); 112 scalars and not 100 (section 2). *And sm2 has shown a step that this page had only asserted:* the clause about sorts does its work here too. Main has made their cases again, to the last entry.
+
+It bears on P-936, where three and two come from. No run is picked. **0 of 19.**
 
 ![How many numbers of dimensions are left?](figures/exactly-one.svg)
 
@@ -10,18 +14,19 @@ The board and `docs/THE_ARGUMENT.md` have a line that says: there are as many le
 
 ## What is put in
 
-- B2085's algebra with N letters; a closed odd history with no axis on which just three waves with a direction stand; matter is what is odd and stands among the changes of places (B2091).
+- B2085's algebra with N letters; a closed odd history with no axis on which just three waves with a direction stand.
+- **Matter is what is odd and stands among the changes of places** (B2091); the letters' own odd changes are shut out by the clause about sorts.
 - The turn done twice is nothing, since the history closes so. Then it takes a number m of the letters to their opposites and leaves the others.
-- **There are as many letters, and as many of them turned, as leave exactly one number of further dimensions without an anomaly.**
-- **The turn does something to the letters, and it is one of the force's own moves,** an element of SU(N): m is even and is not nothing.
-- **Nothing else acts on the letters along the history,** so that the turn does the same at both of its special points. *(Something on the two records changes nothing here; no special point feels it, B2087.)*
+- **There are as many letters, and as many of them turned, as leave exactly one number of further dimensions without an anomaly.** *Dimensions in which the two hands cancel count as well;* B2091 had asked for a hand (section 1b).
+- **The turn does something to the letters.** *And it is one of the force's own moves,* an element of SU(N): m is even and is not nothing. *Seen from the force that is left, it is one full turn of the weak force* (sm2): minus one on all that has half a weak spin, and one on the rest.
+- **Nothing else that a special point feels acts on the letters along the history,** so that the turn does the same at both. *(Something on the two records changes nothing here, B2087.)*
 - *Not put in:* five; two; four; three and two; that something parts the letters.
 
 ## Seen first
 
 - **Swept** (2026-12-26): `VERDICT topic-sweep /exactly one number of (further )?dimensions|one number of (further )?dimensions/: 2 of 1834 arcs on main match (PROVED 2); 1 register rows match (DONE 1)` (B2075 and B2082, with a turn that leaves the letters).
 - **B2082** (the same line with nothing turned: five and four), **B2091** (the table for five letters), **B2074** (the half-turn that parts two from three, put in by hand, with matter doubled), **B2075** (with matter as things, a field along the history leaves two dimensions and not four).
-- **Literature** (from memory): anomalies in D dimensions, Frampton and Kephart, Alvarez-Gaume and Witten (1983).
+- **Literature** (from memory): anomalies in D dimensions, Frampton and Kephart, Alvarez-Gaume and Witten (1983). **A folded direction that parts five into three and two, and leaves the doublet without its coloured partner, is Kawamura's (2000), and Hall and Nomura's after him;** this page had not said so.
 
 ## 1. Exactly one
 
@@ -35,7 +40,7 @@ The board and `docs/THE_ARGUMENT.md` have a line that says: there are as many le
 | **4** | **5** | **2** | **yes** | **yes** | up to a sign |
 | 2 | 4 | 1 or 3 | no | yes | **on the history itself** |
 
-*So the line that gave five letters and four dimensions gives the parting into three and two as well.* **Four and one is shut out by the same line,** since with four turned two numbers are left, two and four.
+*So the line that gave five letters and four dimensions gives the parting into three and two as well.* It is the same words, and not quite the same line: before, it picked one number, and now it picks two at once (sm3). *Four and one* is shut out since with four turned two numbers are left, two and four. **It is not that four and one could not stand in four dimensions. It can.** It is refused because the same letters could also stand in two.
 
 ## 1a. If something else runs along the history
 
@@ -47,45 +52,63 @@ Then the turn does different things at its two special points, and the line has 
 | **7** | 0; 0; 2, and 1; 1; 1, and 2; 0; 2 | **4** |
 | 7 | 1; 3; 3, and 2; 2; 2, and 3; 1; 3 | 2 |
 
-*Letters along which something runs drop out of the product that has to begin late, and so seven do what five did.* With five letters and four dimensions nothing else can run along; but five is what is asked. **So this line has to stay on the list.** agy-002's count had let it go, with the old line that nothing runs along the turn; main had taken that over, and saw it an hour later.
+*Letters along which something runs drop out of the product that has to begin late, and so seven do what five did.* With five letters and four dimensions nothing else can run along; but five is what is asked. **So this line has to stay on the list.** *And it shuts out something real* (sm3): on three ticks two letters can follow the two records as the units i and j do; the run brings those back to themselves, and the turn does nothing to the two letters at the one point and takes both over at the other. That is the first case with seven.
+
+## 1b. What is matter carries the parting (sm3)
+
+*For a turn that is one of the force's own moves; exactly one number is left for* (`verification/what_is_matter.py`, main's own):
+
+| what is matter | letters, turned: the one number |
+|---|---|
+| **the odd changes of places** (this page) | five, none: four; **five, two: four** |
+| the even half of the letters, as things | five, none: four; five, four: two; **seven, two: four;** seven, four: two |
+| **all odd changes, the letters' own as well** | **five, four: four;** seven, four: four |
+
+**With the letters' own changes the line picks four and one, and not three and two.** So the clause about sorts does more here than keep a list tidy: three and two rests on it.
+
+*And if a hand is asked,* so that dimensions in which the two hands cancel do not count, five letters with none or two turned stay; but every even number of letters with four turned has one number too, and it is two; and for a turn of any kind **five letters with all five turned come in, with four dimensions, and there the measure stands on the history itself.** *In four dimensions* the force's own moves still have five letters with none or two turned and no other case.
 
 ## 2. What is left
 
-- **The force:** what goes with the turn, SU(3) and SU(2) and a charge, 12 states. *Nothing else has to part it.*
+- **The force:** what goes with the turn, SU(3) and SU(2) and a charge, 12 states. *The other twelve lead from no light state of matter to a light one,* since they change the number of turned letters by one; so by them matter does not decay in the first order (sm3).
 - **Matter: three whole families,** Q, u, d, L, e and a neutral one, each state once in each. Those with an even number of the two turned letters stand on degree one, of the one hand; those with an odd number on degree two, of the other, and are written as their opposites (B2091, section 5). No field has to be its own opposite.
-- **Doublets that can give mass, five of them** (`verification/whole_list_two.py`). *The simplest has no coloured partner of its own* (agy-002): of the change *a letter goes to a number, on the volume,* T leaves just the two weak letters'. One more is among the changes of a letter to two, and three are among the places' even changes.
-- *What nobody has seen:* of the 112 ordinary changes all but the 12 of the force and one doublet. **Among them are three coloured triples with just the charge that a doublet's partner would have,** so that matter can decay by them. That the first doublet has no partner is no gain while these are there.
+- **That it is these and no others:** 65 odd changes of the letters stand as well. *Whole they have an anomaly. And if what is there has to be closed under every ordinary change that stands, there are 76 closed sets of their pieces, and of all closed sets none that holds one of them is free of anomalies; the greatest that is holds the three whole families and nothing else* (sm2; `verification/closed_sets_two.py`, main's own, the same table). *Without the clause there are sets of up to 66.* So it is needed here more than where the turn leaves the letters.
+- **112 ordinary changes, and each can be a scalar,** the twelve that are like the force among them (`verification/whole_list_two.py`). Five are doublets with the charge that gives mass: one of the change *a letter goes to a number,* one of a letter to two, three of the places. *Five doublets of the same charge cannot be told apart, and what is light would be a mixture of them;* that the first has no coloured partner is a name for a place on the list (agy-002, Kawamura; sm3). **Three coloured triples have just the charge that a partner would have,** and by them matter can decay.
 
 ## 3. Strictly counted
 
-*By agy-002, but for the last row, which has one line more than its count (section 1a); it is asked to say whether that is right* (M160).
+*By agy-002* (M153, M157, M159, M160). *In the last row it had thirteen and fourteen. It has read this page and concedes the line of section 1a, "100% right"; and by its own rule the two halves of the line on the turn are two lines* (row 2325).
 
 | | to the short end: the forces and three families | to the fuller end: and what gives mass, with its value |
 |---|---|---|
 | **the plain theory** | 8 and the three | 12 and the three |
 | the history, the turn leaves the letters | 15 and none | 17 and none |
 | the history, all five turned (B2091) | 15, or 14 said more tightly | 17, or 16 |
-| **the history, two of five turned** | **14 and none** | **15 and none** |
+| **the history, two of five turned** | **15 and none** | **16 and none** |
 
-*One more in each history's row if the line on the list is charged twice; one more in the last column if it is charged that the other scalars have no value; and one more in the last row if* the turn is one of the force's own moves *and* it does something *are charged as two,* since either can be refused alone. What goes from the list of `docs/THE_ARGUMENT.md` as it stood: that something parts the letters, and that it parts them into three and two. What comes: that the turn does something to the letters, as one of the force's own moves. *The plain theory cannot use it:* it has no turn, all its matter has one hand, and there four and one passes as well as three and two.
+**That the turn does something, and that it is one of the force's own moves, are two lines** (sm2, sm3, each alone): either can be refused without the other, and each refusal gives another world, five letters and one force, or four letters and two dimensions. *So the ways of this line lie within one choice of one another, and none is the shortest.* One more in each history's row if the line on the list is charged twice.
 
-**So to the fuller end the history is three or four choices longer, and has no number where the plain theory has three families put in.**
+## 3a. The plain theory with one fold (sm3)
+
+As the textbook has it the plain theory cannot use this: it has no turn, all its matter has one hand, and there four and one passes as well as three and two. **But take one further direction and fold it, y to -y.** Its forms with their one direction, times the letters, have the very same odd changes as one direction of a history. *So the same theorem holds there: five letters, two turned, four dimensions, the force of the Standard Model, and one whole family.* It needs no records, no moves and no history.
+
+**So the parting is not the history's.** It comes from a turn that takes directions over, and any fold has that. *What is the history's own is again how many of each: three.* It was the same with the scalars and with the one hand (sm3, B2088, B2082). How long the list of that theory is, and how many lines more the history's three costs beside it, nobody has counted; it is asked (M161).
 
 ## 4. What it costs
 
-1. **The measure stands only up to a sign** (B2091). *And if one wants it to stand on the history itself, the same line has the other answer: four letters and two dimensions.* With all five turned it stands, but there the line alone leaves endlessly many, and it needs that a field is its own opposite.
-2. *The clause about sorts stays:* 65 odd changes of the letters stand as well and have to be shut out.
-3. At both special points only the Standard Model's force is felt, so terms there part the three strengths, and no relation is left (B2086, B2087).
-4. The scalars that nobody has seen are still there, and four doublets too many. *How many numbers stay free with this list nobody has counted;* it will be more than B2089's, since the smaller force forbids less.
+1. **The measure stands only up to a sign** (B2091). The best reason for asking for a measure at all was that a law and a measure make a cost; *one that changes its sign under the history's own turn is none on the history* (sm2). So here that line loses the little reason it had.
+2. At both special points only the Standard Model's force is felt, so terms there part the three strengths, and no relation is left (B2086, B2087).
+3. The scalars that nobody has seen are still there, and four doublets too many. *How many numbers stay free with this list* is counted under seal and asked blind (M132).
 
 ## What stands against it
 
-1. **The line that does the work is made for this.** Why should exactly one number of dimensions be left? Nobody has a reason. *But it was there before, for five and four, and it now gives three and two as well.*
-2. **That the turn is one of the force's own moves carries weight.** If the turn is the way that the force itself has along the closed history, it is so by itself; if it is a sign put on from outside, it need not be, and then a world of four letters and two dimensions is there beside this one.
-3. **That nothing else acts on the letters carries weight too.** If the force has a way along the history that is not the turn's, there is a world of seven letters, in four dimensions like this one.
-4. That the turn does something to the letters is put in. If it does nothing, the same line gives five and four and no parting.
-5. That matter is what is odd among the changes of places is line 12 of the argument, and has no reason.
-6. *It is known what one wanted to find.*
+1. **The line that does the work was chosen among lines by what it gives** (sm2). *The least number of letters with charged matter of one hand* gives five, and nothing turned. *The measure stands on the history itself* gives all five turned, or four letters and two dimensions. Each is as simple. For this one: it was there before anybody asked it for three and two.
+2. That the turn does something is there only to shut out the case that the line had given until now (sm3). That it is one of the force's own moves has a meaning of its own.
+3. Matter as the odd changes of places, without the letters' own, carries the parting, and has no reason.
+4. The parting is not the history's (section 3a).
+5. *It is known what one wanted to find.*
+
+> *sm3's sentence:* if matter is the odd changes of places, and the letters' own changes are kept out, and a turn that the force itself can make does something, then to ask for exactly one number of dimensions gives five letters, three and two, and four; it does not show why one should ask that, and it is no more a sentence about a history than about a folded line.
 
 ## Not claimed
 

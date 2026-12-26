@@ -1,5 +1,8 @@
 # THE WHY CAMPAIGN — one campaign, four lanes: out of self-deception by arithmetic, into physics by the licensed arrow
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a campaign of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 **Registered 2026-08-11 at the owner's direction** (*"let's do it, but let's do it properly"*),
 after the fourth crossing's clean all-miss. **The owner's trilemma — (a) a program against
 AI-assisted self-deception, (b) a program for WHY aAbB lands on SM structure and nothing else,

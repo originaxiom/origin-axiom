@@ -1,5 +1,8 @@
 # THE CROSSING — where the programme stands on 2026-10-07, what blocks it, and the order of work
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the state and the order of work of October 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 **What this page is.** The working plan that follows from the re-read (`docs/THE_REREAD_2026-10-06.md`) and from the
 arcs of 2026-10-04 to 2026-10-07 (B1474–B1484). It supersedes nothing in `docs/MAIN_GOAL.md` (the joins to the
 Standard Model remain the goal); it says which joins are now reachable and by what. Every item is sealed before it is

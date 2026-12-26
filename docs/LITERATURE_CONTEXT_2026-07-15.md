@@ -1,5 +1,8 @@
 # Literature context (2026-07-15): three searches, synthesized
 
+<!-- doc-currency: frozen -->
+> **READING, since 2026-12-26, and kept as written:** three searches of the literature, of July 2026. It is in use as reading, and says nothing of where the work stands. Today: where each question stands is in `docs/THE_PATH.md`.
+
 **Method: three internal search seats (WebSearch/WebFetch; one with direct
 PDF extraction), synthesized by CC. All caveats retained. This document
 CLARIFIES; it changes no sealed verdicts.**

@@ -1,5 +1,8 @@
 # THE FORCED AND THE FREE — the torsor pattern, the reflexive argument, and the measure left behind
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a reading of September 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **FIREWALLED SPECULATION with its calculation table** (the house mode: brave cosmogony
 behind the firewall, tagged, every claim's status typed). Authored 2026-08-19 from the
 new seat's synthesis (owner-relayed) + this bench's checks. Gate 5 absolute: no measured

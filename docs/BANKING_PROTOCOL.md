@@ -48,7 +48,8 @@ judgement rows are enforced by the independent verification in Part II.
 13. **`docs/RETRACTED_PHRASES.md`** — a retraction is not complete until its phrase is registered
     and the sweep is clean. *Retracting a claim does not retract its instances.*
 14. **Kill graph** — every `NEGATIVE` arc routed, with `kill_form`, `hatch`, `revival_score`.
-15. **`CLAIMS.md`** — only if it passes Gate 5. Structure, never SM values.
+15. **`docs/THEOREM_REGISTRY.md`** — a theorem or a law gets its row there. *(Until 2026-12-26 this was `CLAIMS.md`, which is closed at P70; Gate 5 stands.
+    Structure, never SM values.)*
 
 ### D. Regenerate and verify
 16. `python3 scripts/atlas/atlas.py` · `python3 scripts/views/generate.py`

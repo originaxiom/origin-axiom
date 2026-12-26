@@ -1,5 +1,16 @@
 # Changelog
 
+## S310u WHAT OF IT IS THE HISTORY'S OWN: THE THREE (B2094, B2095; P-885, P-931, P-936) (2026-12-26)
+
+- **`docs/THE_ARGUMENT.md`** attacked whole for the second time (sm2, M50, row 2323) and mended: every step holds as said, and it can be sat with. Line 10 is two lines; fifteen and sixteen; *the shortest list* is taken down; line 4 was chosen among lines as simple.
+- **B2095** read hostilely (sm3, M55, row 2324) and mended: the theorem is right; what is matter carries the parting; one folded direction has the same theorem with one family; 112 scalars. sm2's closed sets are in it, made again by main.
+- **B2094** read hostilely (agy-002, M160, row 2325) and mended: the theorems stand; without the wish that the measure stand on the history itself every order leaves the force; the axis is put in; *spent once* is taken down, on the plate as well; the strict count and the free numbers (agy-exp, row 2326).
+- **B2096** read hostilely (the SM seat, M117, row 2327) and mended: thirty-six and not thousands; a history can say a count; section 3a was wrong and is taken out, of the argument as well. **P-937 closed.**
+- **P-939** entered: why the turn should do something to the letters; main's thought under seal (SHA-256 b9de070667b5...), asked blind (M134).
+- Three entries in the ledger of errors: a superlative on a count that moves; a picture with the ring of a law; a trap that the record had named.
+- **The builder's two patches:** the paper's manifest (one red test on main); 62 more finished pages marked, CLAIMS and THEOREM_LEDGER closed, the registers that make claims in a room, two steps more in the review's template.
+- Notes M51 (sm2), M56 (sm3), M118 (the SM seat), M161 (agy-002, strict: what the three costs), M133 and M134 (agy-exp), M179 (the builder). Rows 2323 to 2327. Pins moved.
+
 ## S310t WHAT COSTS SOMETHING (B2096; P-933, P-937, P-938) (2026-12-26)
 
 - **B2096** (PROVED; most of it agy-exp's, unasked; the sentence sm2's and main's, each alone): what costs something is how far the law done twice is from nothing; two free numbers where books have 2,618; the history can say no cost; only the force's changes have an opposite that is a change; by the sentence the three families are alike.

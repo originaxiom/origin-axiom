@@ -1,5 +1,8 @@
 # THE LISTENER-MAP SPEC — L166 (the crossing door, posed as a construction problem)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the statement of a problem of August 2026, answered for the most part within two days (B1070, B1071). Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **Registered 2026-08-18** · produced by the field-masterplan's W5 cell (3 agents: spec /
 license / adversarial check; the cell's outputs appear VERBATIM below; the one repair the
 adversarial lens forced is made in the bench header, never silently inside the cell text).

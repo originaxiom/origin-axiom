@@ -1,5 +1,8 @@
 # Session 3 Synthesis: Handoff to the coding agent
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a handover of May 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 > 📌 **Historical snapshot — kept per GOVERNANCE §9; not the current state.** The living state: `CLAIMS.md` (the ledger) · `docs/OPEN_LEADS.md` + `docs/OPEN_PROBLEMS.md` (the frontier) · `CHANGELOG.md` (recent history) · `docs/INDEX.md` (the document map).
 
 ## What happened

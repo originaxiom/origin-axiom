@@ -94,12 +94,10 @@ def newest_arc_cited(path: pathlib.Path) -> int:
 # the set changes without the lock being edited. (Until 2026-10-01 this comment named a lock,
 # `test_b984_doc_currency.py`, that did not exist and never had: nothing stopped the set from
 # growing. ERROR_LEDGER E84; B1437.)
-# 2026-12-26 (main's M176): nine debts stood here, the oldest since 2026-08-09. Six pages are retired at their heads and frozen (TOOLBOX, COMPUTE_THE_PROGRAM,
-# GUT_REQUIREMENTS_LEDGER, THE_FRAMEWORK, THE_LADDER, THE_SM_VERDICT); WORKING_RULES has its reading list brought up. Two are left.
-DECLARED_DEBT = {
-    "CLAIMS.md": ("declared 2026-08-09 (B984): goes to P70, newest result B904; a line at its head says where theorems are since. To be closed or brought up (P-885).", "2026-08-09"),
-    "docs/THEOREM_LEDGER.md": ("declared 2026-08-09 (B984): the chain of frame F-MC, last link C57; a line at its head says so. To be closed or brought up (P-885).", "2026-08-09"),
-}
+# 2026-12-26 (main's M176 and M177): nine debts stood here, the oldest since 2026-08-09. Six pages are retired at their heads and frozen (TOOLBOX,
+# COMPUTE_THE_PROGRAM, GUT_REQUIREMENTS_LEDGER, THE_FRAMEWORK, THE_LADDER, THE_SM_VERDICT), CLAIMS and THEOREM_LEDGER are closed and frozen, and WORKING_RULES has its
+# reading list brought up. None is left. A debt is declared as {page: (why, the day)}
+DECLARED_DEBT = {}
 
 
 def existing_arc_ids() -> list[int]:

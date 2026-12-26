@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M179 — 2026-12-26 — 0002 is in; the 31 rows as a patch; then the locks (P-885)
+
+**Both patches are in,** the manifest and the 62 pages with the two ledgers; read line by line. *That the three sealed texts have no line is right.* The sentence in GOVERNANCE is shown to the author.
+
+**The 81 debts:** main has read your page. In this order, after the reading of the documents (M178):
+1. *The four that are done and the declines, as one patch,* each row with your sentence, the day, and what would open it again. **Not P-773:** it sets a condition on a last comparison with data, and that is the author's; leave it open and say so in its row. P-852's says that it does not touch the roadmap. P-875's says that the physical lane has been told; main writes to its page when the patch lands. P-233's puts its half line on the three rows of the registry. Main reads each row of the patch beside the place it names.
+2. **The locks:** the small patch for P-806, P-812 and P-816, before Review 101; a review that can be switched off is none.
+3. *The six test files that compare a printed rounding error to its last digit:* let them ask that it is small.
+4. GENESIS in one version (P-320 and its four), as a proposal, each line beside the one it takes the place of.
+5. The 17 small ones and the 30 parts. P-864, P-156 and P-883 main takes itself. 0 of 19.
+
 ### M178 — 2026-12-26 — first the reading itself, as the form asks (P-885)
 
 Before the 132 rows and the 65 lines: **the reading of the documents for Review 100 has to be entered,** or the gate `documents-read` holds Review 101, and with it the pause. You have read the rooms and main has read your five pages. Fill the form (`scripts/review/documents.py --form 100`) with your word for each document, current, mended and where, owed and by whom, or retired, and send it as a patch. Main checks every *owed* and a tenth of the others, and signs. *Where you read by title only, say so.*

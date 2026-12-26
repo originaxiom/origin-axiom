@@ -110,8 +110,8 @@ def test_the_tenth_review_brings_its_own_reading(record):
 
 @pytest.mark.parametrize("text, says", [
     (_reading(100, skip=("docs/INDEX.md",)), "docs/INDEX.md has no line"),
-    (_reading(100, word="fine"), "CLAIMS.md has no line with one of the words"),
-    (_reading(100, word=""), "CLAIMS.md has no line"),
+    (_reading(100, word="fine"), "docs/LAW_MAP.md has no line with one of the words"),
+    (_reading(100, word=""), "docs/LAW_MAP.md has no line"),
     (_reading(100).replace("### logs", "### the logs"), "the room logs is missing"),
     (_reading(100).replace("- **readers:** two who wrote none of it", "- **readers:** "), "no line **readers:**"),
     (_reading(100).replace("### In no room", "### Else"), "how many documents stand in no room"),
@@ -131,7 +131,9 @@ def test_the_empty_form_is_no_reading_and_the_rooms_are_where_they_say():
 def test_the_core_lines_are_asked_of_an_entry_under_either_heading():
     assert G.review_core_missing(REVIEWS) == []                                # Reviews 82 to 100 are named as unseen
     entry = R101 % ""
-    assert G.review_core_missing(REVIEWS + entry) == list(G.REVIEW_CORE_LINES)  # it said ok here: it was reading Review 81
+    assert G.review_core_missing(REVIEWS + entry) == list(G.REVIEW_CORE_LINES + G.REVIEW_CORE_LINES_LATER[1])      # it said ok here: it was reading Review 81
     full = R101 % "\nfresh-clone: PASS @ abcdef12\nsample seed: abcdef00\ngate controls: 64 registered\n"
+    assert G.review_core_missing(REVIEWS + full) == ["slow-lane:", "looks:"]   # 2026-12-26: from Review 101 on
+    full += "slow-lane: OWED, last run 2026-12-04\nlooks: 0 new, 60 in all\n"
     assert G.review_core_missing(REVIEWS + full) == []
     assert G.review_core_missing(REVIEWS + full + "\n## Review 102 (opened 2027-01-09)\n") == []       # one that is open is not entered

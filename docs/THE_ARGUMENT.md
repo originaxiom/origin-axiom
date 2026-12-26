@@ -1,13 +1,13 @@
 # The argument, on one page
 
-*Structure, and how many numbers stay free. Written 2026-12-26 so that it can be attacked whole; every step has its own arc. **It is an argument and not a result:** the lines below are put in, and the one that carries most has no reason yet. No sizes are in it. The author wants this to stand first; then a pause, in which everyone sits with it; then, perhaps, sizes. **Attacked whole once** (sm2, M45, row 2308), and mended; written again 2026-12-26 around what the turn does to the letters (B2095), the shortest list so far. In this form nobody has attacked it yet (asked, M50). 0 of 19.*
+*Structure, and how many numbers stay free. Written 2026-12-26 so that it can be attacked whole; every step has its own arc. **It is an argument and not a result:** the lines below are put in, and the one that carries most has no reason yet. No sizes are in it. The author wants this to stand first; then a pause, in which everyone sits with it; then, perhaps, sizes. **Attacked whole twice** (sm2: M45, row 2308; and, written again around what the turn does to the letters, M50, row 2323), and mended both times. *"Can it be sat with? Yes. What is missing is not a step. It is three reasons, and the page names all three"* (sm2). 0 of 19.*
 
 ## In six sentences
 
 1. There are two records and two moves, and a closed history of them is read as a space. It has three directions. It closes along a turn that takes the space over, and the turn done twice is nothing.
 2. The forms on it and some letters that anticommute are one algebra, with one law and one measure.
 3. **What there can be are the changes of this algebra that leave the law and the measure standing;** those that have no difference by the space's own rule are the waves; and all of them that can be there without an anomaly are there.
-4. The turn does something to the letters as well, as one of the force's own moves, and nothing else along the history does. There are as many letters, and as many of them turned, as leave exactly one number of further dimensions. **That is five letters, two of them turned, and four dimensions; there is no other such case.**
+4. The turn does something to the letters as well, as one of the force's own moves, and nothing else that a special point feels does. There are as many letters, and as many of them turned, as leave exactly one number of further dimensions. **The only answer is five letters, two of them turned, and four dimensions.**
 5. Then there are the forces of the Standard Model; matter in three whole families; and scalars, among them doublets that can give mass.
 6. So how many there are of each follows. How large anything is does not.
 
@@ -24,10 +24,10 @@
 | 1 | There are further dimensions, with lengths and a time, and what is there has a spin in all directions: the least that has one, once. | nothing moves |
 | 2 | Charges are written in letters that anticommute, with complex numbers. | no charges |
 | 3 | The force turns the letters into one another. | no force |
-| 4 | There are as many letters, *here: and as many of them turned,* as leave exactly one number of further dimensions. | more letters, and more numbers of dimensions |
+| 4 | There are as many letters, *here: and as many of them turned,* as leave exactly one number of further dimensions. | more letters, and more numbers of dimensions. *It was chosen among lines as simple, by what it gives* (sm2; see where it is weak, 2) |
 | 5 | What can be there is on one list, each once, and all of it that can be there is. *(In the plain theory: nothing else is there.)* | everything, without end |
 
-**Nine that only the history puts in**
+**Ten that only the history puts in**
 
 | | the line | without it |
 |---|---|---|
@@ -35,11 +35,12 @@
 | 7 | A closed history is a space, over a surface. | no three directions, and no *where;* one family is there for the words alone (B2090) |
 | 8 | It closes after an odd number of exchanges, and the turn done twice is nothing. | no hand; with an axis one family or none |
 | 9 | It is one on which just three waves with a direction stand. **The single tick is not.** | on the tick four stand of the one hand and one of the other, and three of the four do not keep the measure |
-| 10 | **The turn does something to the letters, and it is one of the force's own moves.** | one force, and nothing parts it; *and if the turn need not be one of the force's own moves,* a world of four letters and two dimensions is there beside this one |
-| 11 | Nothing else acts on the letters along the history. *(On the two records there may be a sign; no special point feels it, B2087.)* | seven letters in four dimensions will do as well, and five in two |
-| 12 | **Matter is what can change in the one algebra while its law stands: the odd changes, and not the things themselves.** | as things in the same algebra: one family |
-| 13 | And while its measure stands, up to a sign. | a fourth family can be there, or one of the three goes |
-| 14 | A sort is there whole, or what is there is closed under every change, one after the other. | changes of the letters stand as matter too |
+| 10 | **The turn does something to the letters.** | five letters and one force, and nothing parts it |
+| 11 | And it is one of the force's own moves. *(Seen from the force that is left: one full turn of the weak force, sm2.)* | a world of four letters and two dimensions beside this one |
+| 12 | Nothing else that a special point feels acts on the letters along the history. *(On the two records there may be a sign; no special point feels it, B2087.)* | seven letters in four dimensions will do as well, and five in two |
+| 13 | **Matter is what can change in the one algebra while its law stands: the odd changes, and not the things themselves.** | as things in the same algebra: one family |
+| 14 | And while its measure stands, up to a sign. | a fourth family can be there, or one of the three goes |
+| 15 | A sort is there whole, or what is there is closed under every ordinary change. *(With two letters turned as well: the greatest such list without an anomaly is the three whole families; sm2, and main again, B2095.)* | changes of the letters stand as matter too, and then line 4 gives four and one, and not three and two (sm3) |
 
 **Three, and one number, that only the plain theory puts in:** something parts the letters; it parts them into three and two; there are copies, and there are **three** of them.
 
@@ -47,7 +48,7 @@
 
 | | | arc |
 |---|---|---|
-| **five letters, three and two, and four further dimensions** | line 4, once the turn does something | B2095 |
+| **five letters, three and two, and four further dimensions** | the only answer to line 4, with lines 10 to 12. *It follows from the condition, and not from the history* (sm2) | B2095 |
 | **the three forces** | what goes with the turn: SU(3), SU(2) and a charge | B2095 |
 | **one hand** | the turn takes the history's space over and leaves just two places where they are, and what stands is counted there | B2064, B2083 |
 | **three families** | each whole: Q, u, d, L, e and a neutral state; three **because the space of a history has three directions.** *It is the space that is counted, and not the records:* with four records or six it would be three as well (sm2) | B2080, B2085, B2091 |
@@ -56,20 +57,23 @@
 
 ## Three ways for the turn
 
-*The turn may leave the letters as they are, or take two of them over, or all five* (B2091). *It is the same argument three times, and the page takes the shortest list.*
+*The turn may leave the letters as they are, or take two of them over, or all five* (B2091). *It is the same argument three times. The page takes the second, since there the known forces are there by the turn itself; not because it is the shortest, which none of them is.*
 
 | the turn | what parts the forces | does the whole add up? | lines to the forces and three families | and to what gives mass |
 |---|---|---|---|---|
 | leaves the letters | a sign on the records, or a scalar with a value | up to a sign | 15 | 17 |
-| **takes two over** | **the turn itself** | up to a sign | **14** | **15** |
+| **takes two over** | **the turn itself** | up to a sign | **15** | **16** |
 | takes all five over | as in the first row | **yes, on the history itself** | 15, or 14 said more tightly | 17, or 16 |
 | *the plain theory* | *put in* | | *8 and the three* | *12 and the three* |
+| *the plain theory with one direction more, folded* | *the fold itself, by the same theorem (sm3)* | *up to a sign* | *not counted yet, and the three* | |
 
-*Counted strictly by agy-002, who gains nothing by it* (M153, M157, M159; row 2320); *main has put one line back in the second row, line 11, which the count had let go* (B2095, section 1a). One more in each of the history's rows if line 5 is charged twice; and one more in the second if both halves of line 10 are charged, as either can be refused alone.
+*Counted strictly by agy-002, who gains nothing by it* (M153, M157, M159, M160; rows 2320 and 2325). *In the second row it had two lines less at first; it has conceded line 12* (B2095, section 1a), *and by its own rule lines 10 and 11 are two, since either can be refused alone* (sm2, sm3). One more in each of the history's rows if line 5 is charged twice. **The ways lie within one choice of one another, and the count has moved by one three times.**
+
+**What of this is the history's own?** One further direction, folded, has the same theorem as the second way, with one family (sm3; B2095, section 3a). *So that five are three and two comes from a turn, and any fold has one. What only a history brings is that there are three families.*
 
 **The first distinction or the second.** If all five letters are turned, most of the page is one distinction, odd and even: what moves a place is matter, what moves a letter is the force or a scalar (B2091; sm3 blind). If two are turned, three letters are told from two, and the forces are there. *A turn that is nothing when done twice can do the one or the other, and not both.*
 
-**A fourth way: one turn that does both** (B2094; main under seal, agy-exp blind, M130). Close the history with an axis, and the turn is nothing only when done more often. *If the axis has the order three, so that it takes six,* its cube is odd and even, its square is threefold, the whole adds up on the history itself, and what is left is the force of the Standard Model; no other order gives it. And the single tick, the ground, closes flat just so. **But then there is one family and not three:** a space has three directions, and here they are spent on the colours. *Not strictly counted; as in the plain theory, three copies would have to be put in.*
+**Another argument: one turn that does both** (B2094; main under seal, agy-exp blind, M130). *It closes in another way, so it is no fourth version of the same* (sm2). Close the history with an axis, and the turn is nothing only when done more often. *If the axis has the order three, so that it takes six,* its cube is odd and even, its square is threefold, the whole adds up on the history itself, and what is left is the force of the Standard Model; *as long as it has to add up there,* no other order gives it (agy-002, M160, hostile). And the single tick, the ground, closes flat just so; that it should be flat, and with an axis, is put in. **But then there is one family and not three:** any axis parts the three directions, whatever the letters do. *With three copies put in it is longer than the second way, and saves no number beside the plain theory (agy-002).*
 
 ## How many numbers stay free
 
@@ -82,20 +86,21 @@
 - *As books write a theory,* with a number for every way in which two things can touch: 23 for the plain theory with its two scalars; for this line's list between 1,693 and 3,726, nearly all of them the scalars' own. *(Counted where the turn leaves the letters. Where it takes two over it will be more, since less is forbidden; counted under seal, and asked blind of agy-exp, M132.)* For the force and the matter alone it is 4.
 - *In the history's own language* the law is d, and has no number in it. Beside it stand laws with two at the most (three, if a law need not keep the degree): they are the ways in which five letters can act on one another, the Lie algebras of dimension five that keep a volume.
 
-*The first counts couplings and the second counts states* (sm2): the thousands are the price of so many scalars, whoever puts them in, and the brackets are the states of least energy of one theory. **A way from the one to the other has been found twice, each alone** (sm2, and main under seal; P-937), **and gone by a third** (agy-exp): let what costs something be how far the law done twice is from nothing. Then two or three numbers are left where there were thousands (B2096). *But the history cannot say it, nor any cost at all:* its letters are complex and nothing in it has an opposite. With a length on them it can be said, and then only the force stays among the changes (agy-exp). *And by that sentence the three families would be alike in everything, which they are not;* so it is not the whole.
+*The first counts couplings and the second counts states* (sm2): the thousands are the price of so many scalars, whoever puts them in, and the brackets are the states of least energy of one theory. **A way from the one to the other has been found twice, each alone** (sm2, and main under seal; P-937), **and gone by a third** (agy-exp): let what costs something be how far the law done twice is from nothing. For the force and the letters' scalars, of which it speaks, two numbers are left then where books have thirty-six (B2096). *But any theory can say it that has a length on its letters, the plain one as well, and a history by itself can say no cost that changes smoothly* (the SM seat). *And by that sentence the three families would be alike in everything, which they are not;* so it is not the whole.
 
 **What is left to be seen.** If every term that can be there is, whatever can have a mass has one. What can have none are the twelve forces that are left and the 45 of matter that have a charge, *and those are the ones that are known.* The plain theory has the same 57. **The one doublet is not among them, and sixteen of the nineteen numbers come with it.** So what is not understood sits in one place.
 
 ## Where it is weak
 
-1. **Line 12 is the whole of it, and it has no reason.** *A place for three generations, and not a reason* (sm2, on B2085). There is a candidate, found by two of us, each alone: a change that leaves the law and not the state of the world costs nothing if it varies slowly, so it is a light wave with just that change's charge. sm2 has three things against it: such waves couple only by their differences, and then nothing gives them mass; with gravity a field of spin 3/2 takes them up; and the changes are symmetries of the law without lengths, where they do nothing, and not of the one that has the waves. *Half of another reason has come since* (B2096, section 3a): if what costs something is how far the law done twice is from nothing, then what costs nothing at first is just what leaves the law standing. But that sentence is chosen as well, and does not say why matter has a spin.
-2. **Line 4 does most of the work, and it has no reason either.** Why should exactly one number of dimensions be left? *It was there for five and four, before anybody asked it for three and two.*
-3. The ground itself, the single tick, does not give three families (line 9).
-4. Many scalars are on the list that nobody has seen, four doublets too many and three coloured triples among them. That they are heavy fits with line 5; why one doublet is not, nobody can say, here or in the plain theory.
-5. In a law without lengths the three do nothing (P-930). And line 5 is a premise, which main took from a question of the author's, and no rule.
-6. The measure stands only up to a sign. Where the turn could make it stand, it would not part the forces, or would leave one family. *And if it has to stand on the history itself, line 4 taken alone has another answer: four letters and two dimensions* (B2095).
-7. It is longer than the plain theory, by three or four choices, for one number less.
-8. One always knew what one wanted to find.
+1. **Line 13 is the whole of it, and it has no reason.** *A place for three generations, and not a reason* (sm2, on B2085). There is a candidate, found by two of us, each alone: a change that leaves the law and not the state of the world costs nothing if it varies slowly, so it is a light wave with just that change's charge. sm2 has three things against it: such waves couple only by their differences, and then nothing gives them mass; with gravity a field of spin 3/2 takes them up; and the changes are symmetries of the law without lengths, where they do nothing, and not of the one that has the waves.
+2. **Line 4 does most of the work, and it has no reason either.** Why should exactly one number of dimensions be left? *It was chosen among lines as simple, by what it gives* (sm2). The least number of letters with charged matter of one hand gives five, and nothing turned; that the measure stands on the history itself gives all five turned, or four letters and two dimensions. *And it is the old words and not quite the old line:* it picked one number, and now it picks two at once (sm3). For it: it was there before anybody asked it for three and two.
+3. **Why the turn should do something to the letters nobody can say.** That line is there to shut out the case that line 4 had given until now (sm3).
+4. The ground itself, the single tick, does not give three families (line 9).
+5. Many scalars are on the list that nobody has seen, four doublets too many and three coloured triples among them. That they are heavy fits with line 5; why one doublet is not, nobody can say, here or in the plain theory.
+6. In a law without lengths the three do nothing (P-930). And line 5 is a premise, which main took from a question of the author's, and no rule.
+7. The measure stands only up to a sign. *The best reason for a measure was that a law and a measure make a cost; one that changes its sign under the history's own turn is none on the history* (sm2). Where the turn could make it stand, it would not part the forces, or would leave one family. *And if it has to stand on the history itself, line 4 taken alone has another answer: four letters and two dimensions* (B2095).
+8. It is longer than the plain theory, by four to seven choices, for one number less.
+9. One always knew what one wanted to find.
 
 ## What could speak against it
 
@@ -113,4 +118,4 @@ Lines 1 and 7: that a history is a space, and that what is there are fields on i
 
 ## In one sentence
 
-*It shows that one algebra over a turned three-dimensional space, if the turn alone acts on the letters, as one of the force's own moves, and exactly one number of dimensions is to be left, has room for the forces of the Standard Model and three whole families, and for no other number of letters; it does not show that such an algebra is asked for, why exactly one, or what anything weighs.* (sm2's sentence on the first version: it does not show that such an algebra is asked for, that the three comes from the two records, or that the relation it counts survives the scalars it lists.)
+**It shows that one algebra over a turned space, asked for exactly one number of dimensions, answers with the known forces and three whole families and nothing else of one hand; it does not show why the turn acts, why exactly one, or why matter is what changes, and it leaves every size open** (sm2, M50). *And of all this only the three is the history's own; the rest a folded line can have* (sm3, M55).

@@ -1,6 +1,6 @@
 # Origin Axiom — Claims Ledger
-
-> *[2026-12-26: this ledger goes to P70, and its newest result is B904's. Theorems since then are in `docs/THEOREM_REGISTRY.md`, laws in `docs/LAW_MAP.md`, and what the work claims now in `docs/THE_ARGUMENT.md`. Whether it is closed or brought up is open (P-885).]*
+<!-- doc-currency: frozen -->
+> *[CLOSED 2026-12-26 at P70, and kept as written (main's M177). Its newest result is B904's. Theorems since then are in `docs/THEOREM_REGISTRY.md`, laws in `docs/LAW_MAP.md`, and what the work claims now in `docs/THE_ARGUMENT.md`.]*
 
 **This is the living source of truth for what the project claims.** It is governed by
 `GOVERNANCE.md`. Every result must appear here with an ID, a status label, and an evidence

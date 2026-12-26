@@ -1,5 +1,8 @@
 # THE PARAMETER-CLOSURE MASTERPLAN — closing the floor into a parameter-free structure
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a plan of August 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 **Owner-directed 2026-08-29.** The goal, stated so it can be checked: **every continuous
 dimensionless input either derived or proved absent; every discrete input a finite menu; one
 dimensionful unit, free by design.** No measured number appears in the target statement, and none may

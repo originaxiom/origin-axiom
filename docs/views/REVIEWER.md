@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1793** |
-| words of findings prose | **1,719,852** |
+| words of findings prose | **1,721,546** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1793** (100.0 %) |
 | recorded closures | **869** (692 classified, 177 routed-only) |
@@ -65,8 +65,8 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2096`** (1597 words, 0 locks)  
-“WHAT COSTS SOMETHING (PROVED; most of it agy-exp's, from a note that nobody had asked for, the sentence sm2's and main's, each alone; data-free): let what costs something be how far the law done twice is from nothing; then the scalars' motion, their coupling to the force and their potential come from one sentence, and two free numbers are left where books have 2,618, five if every kind of change may have a weight of its own, three with the law and its opposite together and a size; the least is where the law done twice is nothing, the laws of the history's own language; but the history cannot say it nor any cost, since a rule of complex numbers without opposites that is not constant takes every value, and with a length on the letters only the force's 24 of the 129 changes have an opposite that is a change again; around a lowest value of the second form 64 of 130 directions cost nothing; and by this sentence the three families are alike in everything, which they are not in the world.”  
+**PROVED — `B2096`** (2043 words, 0 locks)  
+“WHAT COSTS SOMETHING (PROVED; most of it agy-exp's, from a note that nobody had asked for, the sentence sm2's and main's, each alone; data-free): let what costs something be how far the law done twice is from nothing; then the scalars' motion, their coupling to the force and their potential come from one sentence, and two free numbers are left for the force and the letters' scalars, where books have thirty-six, five if every kind of change may have a weight of its own, three with the law and its opposite together and a size; the plain theory can have the sentence too and is left with the same two; the least is where the law done twice is nothing, among those places the laws of the history's own language; a history by itself can say no cost that changes smoothly, since a rule of complex numbers without opposites that is not constant takes every value, though it can say a count; of the 129 changes of the letters only the force's 24 have an opposite that is a change again; around a lowest value of the second form 64 of 130 directions cost nothing; and by this sentence the three families are alike in everything, which they are not in the world.”  
 `B2096_one_sentence_leaves_two_numbers_where_books_have_thousands_what_costs_something_is_how_far_the_law_done_twice_is_from_nothing_but_the_history_cannot_say_it_nor_any_cost_and_by_it_the_three_families_are_alike/FINDINGS.md`
 
 **NEGATIVE — `B2086`** (2403 words, 0 locks)  

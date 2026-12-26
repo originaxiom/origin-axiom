@@ -1,5 +1,8 @@
 # THE REMAINING MATH — the standing queue to the full ToE (the program's proven sense)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a queue of August 2026. Today: open points are in `docs/POINT_REGISTER.md`.
+
 **Created 2026-08-27 (B1185 window) at the owner's request** ("mission status, current roadmap and
 progress — or are we running computations ad hoc?"). This is the visible, statused queue; it makes
 the cadence inspectable. **The map is `THE_FRAMEWORK.md`** (current through 2026-08-25); **the live

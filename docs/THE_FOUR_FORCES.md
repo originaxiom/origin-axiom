@@ -1,5 +1,8 @@
 # THE FOUR FORCES — by their names, with what the object supplies and what it does not
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** what the record had on the forces by October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *(Owner, 2026-09-06: "why don't we identify four fundamental forces of our program to easier
 communicate… why don't we call them their names?" This file exists so we can. **Naming a slot is not
 claiming the physics** — the firewall (`PRACTICES.md`: no SM values to `CLAIMS.md`; physics readings

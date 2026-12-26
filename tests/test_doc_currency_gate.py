@@ -31,10 +31,7 @@ def test_the_gate_is_registered():
 
 def test_the_declared_debt_set_is_pinned():
     """A debt may be added or paid only by editing this list in the same commit: the set cannot grow unseen."""
-    assert sorted(_dc().DECLARED_DEBT) == [
-        "CLAIMS.md",                          # 2026-12-26 (main's M176): nine stood here; six are retired and one is brought up
-        "docs/THEOREM_LEDGER.md",
-    ]
+    assert sorted(_dc().DECLARED_DEBT) == []      # 2026-12-26 (main's M176, M177): nine stood here; six are retired, two closed, and one is brought up
 
 
 def test_every_declared_debt_is_a_registered_living_document_with_a_date():

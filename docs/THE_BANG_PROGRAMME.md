@@ -1,5 +1,8 @@
 # THE BANG PROGRAMME — the object's own process, aimed at what forces the numbers (P-694; opened 2026-11-05)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a line of work of November 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 *Opened by the owner on 2026-11-05: "lets go for that programe then". Earlier the same day the owner had agreed to open it
 after the end card ("i agree, we open this a program after todays end card"), and had set out the motive: "the dance of
 notnothing the core principle to our reality we observe should create reality, not account for parameters. what about

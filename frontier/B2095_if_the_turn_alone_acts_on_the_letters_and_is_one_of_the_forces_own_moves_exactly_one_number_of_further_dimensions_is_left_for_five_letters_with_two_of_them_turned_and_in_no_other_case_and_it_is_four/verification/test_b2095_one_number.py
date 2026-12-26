@@ -1,4 +1,4 @@
-"""B2095: the program; the formula to a hundred letters; the parts by hand; what stands; the page's table; the plate."""
+"""B2095: the program; the formula to a hundred letters; the parts by hand; what stands; the page's table; the hostile readers' cases; the plate."""
 import pathlib, random, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); PAGE = (HERE.parent/'FINDINGS.md').read_text(encoding='utf-8')
 import one_number as o
@@ -28,5 +28,17 @@ def test_the_whole_list():
     r = subprocess.run([sys.executable, '-B', str(HERE/'whole_list_two.py')], capture_output=True, text=True, timeout=600); assert r.returncode == 0 and r.stdout == (HERE/'whole_list_two_out.txt').read_text(encoding='utf-8'); import whole_list_two as w
     n = lambda part, ordinary: sum(times*sum(W.values()) for what, times, W in w.the_list(ordinary) if what.startswith(part)); s = o.stands(2); assert (n('letters', True), n('places', True), n('letters', False), n('places', False)) == (64, 48, 65, 48) == tuple(sum(v for (part, p, d), v in s.items() if part == a and p == b) for a, b in (('letters', 'even'), ('places', 'even'), ('letters', 'odd'), ('places', 'odd')))
     assert '2 of letters and 3 of places\n' in r.stdout and '0 of letters and 3 of places\n' in r.stdout and w.kinds(w.letters(0, 1)) == {(1, '1', 2, -3): 1} and sum(w.colour(1, 1).values()) == 8 and sum(w.colour(2, 0).values()) == 6
+def test_what_is_matter():
+    """sm3's cases, main's own program: with the even half, with the letters' own changes, with a hand asked, and one folded direction; the page's table"""
+    r = subprocess.run([sys.executable, '-B', str(HERE/'what_is_matter.py')], capture_output=True, text=True, timeout=600); assert r.returncode == 0 and r.stdout == (HERE/'what_is_matter_out.txt').read_text(encoding='utf-8')
+    for row in ('| the even half of the letters, as things | five, none: four; five, four: two; **seven, two: four;** seven, four: two |', '| **all odd changes, the letters\' own as well** | **five, four: four;** seven, four: four |'): assert row in PAGE
+    for case in ('[(5, 0, 4), (5, 4, 2), (7, 2, 4), (7, 4, 2)]', '[(5, 4, 4), (7, 4, 4)]', '[(4, 4, 2), (5, 0, 4), (5, 2, 4), (6, 4, 2), (8, 4, 2)]', '(5, 5, 4)', '{0: [4], 2: [4], 4: [2, 4]} ; states with two turned: 16'): assert case in r.stdout
+def test_closed_sets():
+    """sm2's step, main's own program: 76 closed sets of the letters' pieces, none of the closed sets that holds one is free of anomalies, the greatest free one is 48 states; the sizes that a piece brings, by hand for two of them"""
+    import contextlib, io, re, runpy; said = io.StringIO()
+    with contextlib.redirect_stdout(said): c = runpy.run_path(str(HERE/'closed_sets_two.py'), run_name='__main__')          # run once, and its tables kept
+    said = said.getvalue(); assert said == (HERE/'closed_sets_two_out.txt').read_text(encoding='utf-8')
+    last = said.splitlines()[-1]; assert "on all three directions): 76" in said and '((48, 0), 1)' in last and '((49' not in last; assert all(b == '0' for a, b in re.findall(r'\(\((\d+), (\d+)\)', last)) and max(int(a) for a, b in re.findall(r'\(\((\d+), (\d+)\)', last)) == 48
+    bring = {(k, c['SIZE'][i]): sum(c['SIZE'][j]*(3 if c['PIECES'][j][0][0] == 'P' else 1) for j in c['close']({i})) for i, (k, _, V) in enumerate(c['PIECES'])}; assert bring['L0', 9] == 56 and bring['L3', 2] == 2 and bring['L3', 12] == 12
 def test_the_plate():
     import plate_one_number as p; assert '\n'.join(p.svg()) + '\n' == (HERE.parent/'figures'/'exactly-one.svg').read_text(encoding='utf-8') and [(N, m) for N in p.ROWS for m in p.COLS if p.cell(N, m) == '1'] == [(4, 1), (4, 3), (5, 0), (5, 2)]

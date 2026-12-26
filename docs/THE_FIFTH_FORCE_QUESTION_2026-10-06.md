@@ -1,5 +1,8 @@
 # THE FIFTH-FORCE QUESTION — what the record says, item by item
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** what the record said to a question of October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 **What this page is.** On 2026-10-06 the owner sent the transcript of a popular-science video on a possible fifth
 force and asked: "how does our program fit or answers on this … what does our math say? analyze it properly, skip
 nothing." A reader swept the record topic by topic and returned verbatim quotations; main verified the load-bearing

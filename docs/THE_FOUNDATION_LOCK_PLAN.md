@@ -1,5 +1,8 @@
 # THE FOUNDATION LOCK — the plan (2026-10-02, at the owner's word)
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a plan of October 2026, carried out; the foundations are in `GENESIS.md`. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 The owner, 2026-10-02: *"id like to take our time, step back, and understand completely all the ways we could make our
 foundations as robust and sophisticated as it gets, so we lock once for all our genesis work, because i believe once we
 do that and inform all the mds and documentation on repo to reflect that, the progress would be smoother. we wouldnt end

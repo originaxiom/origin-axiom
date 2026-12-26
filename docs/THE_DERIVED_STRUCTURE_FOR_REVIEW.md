@@ -1,5 +1,8 @@
 # What the principle derives, and how many numbers it leaves — a report for outside review
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a report of October 2026. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *origin-axiom, main seat, 2026-10-08 (through B1620; GENESIS v1.35); corrected 2026-10-09 (B1625; GENESIS v1.36) with the SM seat's W42–W45 and relay §44.* This is the owner-agreed restatement of the goal
 (2026-10-08): derive the Standard Model's **structure**, and say **how many free numbers** the principle leaves and why.
 Every claim below is about the weave (every object the principle allows, none chosen), not about one member. Each item

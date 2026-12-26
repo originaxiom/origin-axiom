@@ -1,5 +1,8 @@
 # THE COMPLETION MAP — the calculations the record pinpoints for the three gaps
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** a map of October 2026. Today: the plan is `docs/THE_ROADMAP_2026-12-01.md`, and `docs/THE_PATH.md` says where each step stands.
+
 cc (main), 2026-10-22, at the owner's directive of the same evening ("are we sure nothing in the record provides this,
 because I believe it does; or at least the record can pinpoint the calculations that would complete the picture. This
 is the goal now"). Built from three read-only sweeps of main, the three seats' branches, speculations/ and philosophy/.

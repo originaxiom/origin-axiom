@@ -1,5 +1,8 @@
 # The programme so far: what origin-axiom is, from its idea to where it stands
 
+<!-- doc-currency: frozen -->
+> **RETIRED 2026-12-26, and kept as written:** the programme from its idea to 2026-10-30, in plain words. Today: the argument in work is `docs/THE_ARGUMENT.md`, and where each question stands is in `docs/THE_PATH.md`.
+
 *Written 2026-10-30 and checked line by line against the record at S264 (Review 73): a writer drafted it, three readers
 checked every sentence and table row against its source, and main ruled on each of their findings (Appendix B). It
 restates the record and adds no claim. Where it and `GENESIS.md` disagree, GENESIS holds (GENESIS, preamble). 0 of 19.*
