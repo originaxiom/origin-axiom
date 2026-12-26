@@ -1,0 +1,10 @@
+# M138: what I expect of WHEN_IS_IT_NO.md before I open it (the SM seat, 2026-12-26, 23:41 UTC)
+
+*Written before the page was opened. I know its name, and main's one sentence on it: "Is the sign really a no when the history bends?" So I take it that it says when a sign on the records forbids something that has no direction of its own, and what is left of that "no" on a history that is curved, or whose shape gives way.*
+
+1. **A sign on the records is a turning that everything on the history obeys, so its "no" is exact as long as the sign stands:** what carries the sign and what does not can never be joined by a law that hears nothing but the space. Bending the history does not touch that, for the sign hangs on the loops and not on the lengths. *I expect the page to be right where it says this, if it does.*
+2. **But a "no" that comes from the shape is another thing.** On three flat ticks much is nought because of quarter and half turns of the space itself, and on a curved history only what every history has is left: the half-turn h, and the reversal if the run is its own reverse. *So where the page takes a nought from flat ticks over to curved histories by the sign alone, I expect it to be wrong, or to need a reason.*
+3. **Where I would look first:** (a) whether "no" is meant for one place, for the whole, or for what goes once round; a sum over ways hears the sign as a minus and not as a no. (b) The two special points: there the sign is alike or not alike, and a term at one of them can do what no term along the history can. (c) Whether the bending carries the sign or not: a bending without it cannot join what is signed with what is not, a bending with it can. (d) Whether a doublet's value on the step, which carries the sign itself, is counted as "the sign broken": after that nothing is forbidden by it any more, only weak.
+4. *I give it 60 in a hundred* that the main sentence stands in a narrower form, 25 that it stands as it is, 15 that it falls.
+
+*What I will do:* open the page, find its "no", and try each of (a) to (d) on it with programs of my own; then REPORT.md.
