@@ -1,0 +1,67 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m150_hostile_b2121/m150_hostile_b2121.py",
+    "report": "relays/m150_hostile_b2121/FINDINGS_M150.md"
+  },
+  "x": {
+    "label": "Matrix dimension d (2, 3, 4)"
+  },
+  "y": {
+    "label": "Max discrepancy |overlap - tr(g^-1 h)/d| across 300 random matrix pairs"
+  },
+  "series": [
+    {
+      "name": "SU(d) Hilbert overlap vs tr(g^-1 h)/d (holds for all d)",
+      "points": [
+        [
+          2,
+          0.0
+        ],
+        [
+          3,
+          0.0
+        ],
+        [
+          4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "SL_d(R) bilinear 2-form invariance error (0 ONLY at d=2: SL(2)=Sp(2)!)",
+      "points": [
+        [
+          2,
+          0.0
+        ],
+        [
+          3,
+          85.022621
+        ],
+        [
+          4,
+          182.48932
+        ]
+      ]
+    },
+    {
+      "name": "SL_d(R) Hilbert overlap vs tr(g^-1 h)/d (fails at every d >= 2)",
+      "points": [
+        [
+          2,
+          11.658907
+        ],
+        [
+          3,
+          57.333291
+        ],
+        [
+          4,
+          164.335113
+        ]
+      ]
+    }
+  ]
+}
