@@ -8,7 +8,9 @@ R_u = (L_0 + 2w)^-1, both as kernels against dA0.  Hence  Dq_u[v](z) = 8 int R_u
 and w Dq_u symmetric, at sight.  In the sector (+,+) the part that is constant across the width has the resolvent
 diagonal y/nu, nu = sqrt(1/4 + mu); so q_0 grows like 2(2y - 2y/3) = (8/3) y up the end: the card's "c y" with its number.
 
-P1 elements on the triangle once, nodes y = sqrt(1-x^2) e^tau; stiffness Euclidean, mass lumped with y^-2.
+P1 elements on the triangle once; rows of nodes follow the arc at the bottom and are level from y = 2 on; stiffness
+Euclidean, mass lumped with y^-2.  [Run 1 had y = sqrt(1-x^2) e^tau all the way up; the slanted top made S3, S4 and S7 fail.
+The grid alone was changed after it: q0283_run1.txt.]
 LINES
  S1 the wall table from words in PGL(2,Z)
  S2 the constants, exact
@@ -47,9 +49,9 @@ def walls(s, e, swap=False):
 
 class Grid:
     def __init__(self, nx, dt, ytop):
-        nt = int(math.ceil(math.log(ytop/0.9)/dt)); self.nx, self.nt = nx, nt
+        nt = int(math.ceil(math.log(ytop)/dt)); self.nx, self.nt = nx, nt
         x = np.linspace(0, .5, nx+1); t = np.arange(nt+1)*dt
-        X, TT = np.meshgrid(x, t); Y = np.sqrt(1-X*X)*np.exp(TT); self.x, self.y = X.ravel(), Y.ravel()
+        X, TT = np.meshgrid(x, t); Y = np.exp(TT+.5*np.log(1-X*X)*np.clip(1-TT/.7, 0, 1)); self.x, self.y = X.ravel(), Y.ravel()
         n = self.x.size; idx = np.arange(n).reshape(nt+1, nx+1); a, b, c, d = idx[:-1, :-1], idx[:-1, 1:], idx[1:, :-1], idx[1:, 1:]
         tri = np.concatenate([np.stack([a, b, d], -1).reshape(-1, 3), np.stack([a, d, c], -1).reshape(-1, 3)])
         px, py = self.x[tri], self.y[tri]
