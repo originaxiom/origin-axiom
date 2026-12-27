@@ -1,0 +1,2 @@
+DECISIVE: factorial insertion through degree 9 both conventions
+FAILED: lost the conditional second reading

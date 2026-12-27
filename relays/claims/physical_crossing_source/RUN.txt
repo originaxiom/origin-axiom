@@ -1,0 +1,5 @@
+DECISIVE: factorial insertion through degree 9 both conventions
+DECISIVE: full shared minus refreshed weight in millionths 139272 139273
+DECISIVE: N 1 twice N times count and size excess 5 2 5 12 10 12
+DECISIVE: N 2 twice N times count and size excess 5 2 5 12 10 12
+DECISIVE: N 7 twice N times count and size excess 5 2 5 12 10 12
