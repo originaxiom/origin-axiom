@@ -1,0 +1,14 @@
+1. BY RECURSION
+   3 sorts, 10 triples whose spins add up to a whole number
+   cut 3 above the least: 0 ways for 10 triples
+   cut 4 above the least: 0 ways for 10 triples
+   cut 5 above the least: 0 ways for 10 triples
+   what was taken as nought was at most 3e-14; exchange of two of the same sort: the sign (-1)^(2 s - s3) in 0 cases, another in 0
+     (2 0) (2 0) (1 0)                ways 0, exchange -
+     (1 0) (1 0) (2 0)                ways 0, exchange -
+     (1 0) (1 0) (1 0)                ways 0, exchange -
+     (2 0) (2 0) (2 0)                ways 0, exchange -
+     (3/2 0.83) (3/2 0.83) (1 0)      ways 0, exchange -
+     (1/2 0.83) (1/2 0.83) (1 0)      ways 0, exchange -
+CONTROL: 30 of the checks fail, as they must
+exit 1

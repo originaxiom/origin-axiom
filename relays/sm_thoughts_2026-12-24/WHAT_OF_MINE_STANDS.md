@@ -19,7 +19,7 @@
 
 *In the order in which I would have them attacked.* All else in this folder that is younger than the 26th hangs on the first.
 
-1. **WHAT_GIVES_MASS_ON_ONE_PAGE, C:** three sorts join in one way at most. It is taken from a theorem of others and a recursion of mine that is cut off.
+1. **WHAT_GIVES_MASS_ON_ONE_PAGE, C:** three sorts join in one way at most. It is taken from a theorem of others and a recursion of mine that is cut off. *(15:13 UTC: proved in ONE_WAY.md, without a cut. Whoever attacks C should attack that, section 2.)*
 2. **NO_THIRD_BENDING, step (d):** the signs with which an edge's triangles are added. I have them by drawing one block, and by numbers that agree.
 3. **WITH_THE_NEUTRALS, section 3:** the count of eighteen and thirteen, a rank at places drawn at random.
 4. **ROUND_THE_TWO_TABLES and WHERE_THE_SIGN_IS_HEARD:** numbers of one program each, made again by nobody. THE_THREE_U_KINDS, section 2, and THE_NUMBER_THAT_SM3_ASKS_FOR use them.
