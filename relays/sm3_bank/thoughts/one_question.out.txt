@@ -1,0 +1,27 @@
+1. Is the share handed on whole, for every angle that is left round the point?
+handed on whole at five angles: True; off by 6.8e-55
+2. From three rings alike: how often does it tick before it only adds?
+   angle left 0         of a turn: length of the three 1.9248, ticks in the mean 0.770
+   angle left 0.25      of a turn: length of the three 1.8626, ticks in the mean 0.784
+   angle left 0.5       of a turn: length of the three 1.6629, ticks in the mean 0.837
+   angle left 0.75      of a turn: length of the three 1.2659, ticks in the mean 0.981
+   angle left 0.9       of a turn: length of the three 0.8320, ticks in the mean 1.247
+   angle left 0.97      of a turn: length of the three 0.4633, ticks in the mean 1.675
+   angle left 0.99      of a turn: length of the three 0.2687, ticks in the mean 2.108
+   angle left 0.999     of a turn: length of the three 0.0852, ticks in the mean 3.061
+   angle left 0.9999    of a turn: length of the three 0.0269, ticks in the mean 4.027
+it grows with the angle, and at the hole it is 0.770: True
+from there on it goes up by about 0.97 for each tenth part of the angle that is missing, (6 log 2 / pi^2) log 10 by hand: True; 0.966
+a ten thousandth short of a turn it is far above what the hole gives: True
+3. The flat surface: the angle between two ways, and main's rule
+   lengths 1.000 1.000: an add 0.50000, main's rule 0.50000
+   lengths 1.000 1.732: an add 0.63689, main's rule 0.63397
+   lengths 1.000 2.646: an add 0.72739, main's rule 0.72571
+   lengths 2.646 3.606: an add 0.57682, main's rule 0.57677
+   lengths 2.646 6.245: an add 0.70245, main's rule 0.70242
+   lengths 2.646 8.888: an add 0.77063, main's rule 0.77061
+   lengths 2.646 11.533: an add 0.81341, main's rule 0.81339
+   lengths 2.646 14.177: an add 0.84274, main's rule 0.84273
+the angle is handed on whole, and goes over into main's rule: True; off by 3e-03 at the most and 2e-08 after twelve letters
+a ten thousand millionth of a turn short of flat, the curved rule and the angle are one: True; off by 2e-09
+ALL: True

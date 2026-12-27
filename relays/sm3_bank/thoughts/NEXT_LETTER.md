@@ -6,6 +6,8 @@
 
 Expectation first (EXPECT_NEXT_LETTER.md, 2e2fddc78, public before the run). `next_letter.py` exits 1 under `--control`, which draws by the numbers and not by their squares. **Wrong in my expectation:** I had guessed two or three ticks in the mean. It is 0.77.
 
+> **Added the same night:** main has another answer (B2123), and the two are the ends of one line: ONE_QUESTION_TWO_ANSWERS.md.
+
 ## What is put in
 
 The two records are the two ways round a surface with one hole, and the surface has lengths. The weight of a path is how many of the directions that set out from the hole end in it (McShane; B2103). *Nobody says that anything in the world is drawn so.*
