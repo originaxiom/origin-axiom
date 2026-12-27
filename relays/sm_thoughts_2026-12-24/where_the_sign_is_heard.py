@@ -76,7 +76,7 @@ def slow_waves(D, a, chi, n, still, t, top=2.7):
         if best[1] < .003: break
     return best
 def numbers(run, L, t0s=(1.6, 2.0, 2.4), t=2.2):
-    D, m, reach, a, b = closed_ways(run, L); ts = np.exp(np.linspace(np.log(.012), np.log(max(t0s)), 260)); P = at_a_place(D, ts); tail = .5 * erfc((L - 2 * ts) / (2 * np.sqrt(ts))) * np.exp(ts); z = np.array((0, 0)); N0 = P + sums(D, a, b, z, ts); N0[0] += tail; N0[3] += tail; res = []; w0 = [slow_waves(D, a, z, n, s, t) for n, s in ((1, -1), (2, 2))]
+    D, m, reach, a, b = closed_ways(run, L); ts = np.exp(np.linspace(np.log(.0004), np.log(max(t0s)), 640)); P = at_a_place(D, ts); tail = .5 * erfc((L - 2 * ts) / (2 * np.sqrt(ts))) * np.exp(ts); z = np.array((0, 0)); N0 = P + sums(D, a, b, z, ts); N0[0] += tail; N0[3] += tail; res = []; w0 = [slow_waves(D, a, z, n, s, t) for n, s in ((1, -1), (2, 2))]
     for chi in ((0, 1), (1, 0), (1, 1)):
         if O.after(run, chi) != chi: continue
         c = np.array(chi); A, C1, C2, B = P + sums(D, a, b, c, ts) - N0; w1 = [slow_waves(D, a, c, n, s, t) for n, s in ((1, 1), (2, 2))]; e = np.exp(-ts); out = []

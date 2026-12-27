@@ -2,6 +2,8 @@
 
 *For the last row of the table in ON_THE_WAY_DOWN.md: what goes round at the size of the history itself, "a number that nobody has computed". What I expected was public at 17:08 UTC, before any run (WHERE_THE_SIGN_IS_HEARD_EXPECT.md, f0e362cae). Thought, not banked; nobody else has gone through it. The numbers here are the histories' own. No number of nature is used, and nothing is laid beside one. That the three strengths have a relation is in every book, and nobody here can ask it blind (row 2371). This page does not ask. Programs: `where_the_sign_is_heard.py`, `at_a_turned_point.py`, `at_the_two_points.py`. 0 of 19.*
 
+***Corrected 15:40 UTC, 12-27.*** *The program began its sums at the time 0.012, and a very short way has done a part of its work before that: a fifth for 0.206, a tenth for 0.259. So the first two lines of the table were wrong, -16.8 and -12.4 in the place of -21.4 and -14.3; the others stay to a tenth. Found on ANOTHER_ROAD.md, where a theorem confirms the lists of the ways on all eight histories. What stands here now is right.*
+
 **In short.** No place of a history feels the sign that parts the forces (B2087). So what goes round can hear it only on a whole way round that carries it. The last row falls into three pieces: one may be large and does nothing to the long relation, one is an old row over again and gives it a floor, and one is finite and knows no number of the law. **For the three strengths the last is computed here, on all eight histories.** For the tables of masses it is still open.
 
 ## 1. What goes round at a place does nothing to the long relation
@@ -30,9 +32,9 @@ It is finite, and the shortest length is not in it. *For the strengths* all that
 
 | history | its shortest way with the sign | G | H | m | **N** |
 |---|---|---|---|---|---|
-| F L F L F L L L | 0.206 | 4.00 | 0.27 | -6.40 | **-16.8** |
-| L L F F L F F F | 0.259 | 4.27 | 0.17 | -4.51 | **-12.4** |
-| L L F L L F L F | 0.419 | 3.43 | 0.40 | -0.09 | **-1.1** |
+| F L F L F L L L | 0.206 | 4.97 | 0.19 | -8.15 | **-21.4** |
+| L L F F L F F F | 0.259 | 4.74 | 0.14 | -5.25 | **-14.3** |
+| L L F L L F L F | 0.419 | 3.45 | 0.40 | -0.14 | **-1.2** |
 | F F F F F L | 0.431 | 2.58 | 0.97 | 0.22 | **0.2** |
 | L F L F F F F, sign 11 | 0.651 | 2.19 | 0.93 | 0.64 | **1.2** |
 | the same, signs 01 and 10 | 0.651 | 2.00, 1.87 | 1.12, 1.04 | 1.05 | **2.3** |
@@ -40,18 +42,18 @@ It is finite, and the shortest length is not in it. *For the strengths* all that
 | L F L F L F | 0.743 | 2.39 | 1.60 | 0.95 | **2.2** |
 | L F L F L F F F | 0.916 | 1.59 | 1.59 | 2.00 | **4.9** |
 
-*How sure.* N to 0.1, m to 0.05, by two different ends of the search. *Checks that could have failed, said beforehand:* every length turns up a whole number of times, to 1e-6; at long times the counts go to 1, 0, -1, 1 and 2, as they must. With the turnings taken wrongly they do not.
+*How sure.* N to 0.1, m to 0.05, by two different ends of the search. *(I had said so of the wrong two lines as well: I had tried the ends and not the beginning.)* *Checks that could have failed, said beforehand:* every length turns up a whole number of times, to 1e-6; at long times the counts go to 1, 0, -1, 1 and 2, as they must. With the turnings taken wrongly they do not.
 
 ## 4. What it says
 
-- **The numbers go with the shortest way that carries the sign:** the longer it is, the larger N. *That I had not expected, and I have no proof.* On the first history that one way, there and back and turned over, makes -6.25 of the -6.40. A short way with the sign is heard loudest.
+- **The numbers go with the shortest way that carries the sign:** the longer it is, the larger N. *That I had not expected, and I have no proof.* On the first history that one way, there and back and turned over, makes -6.5 of the -8.1. A short way with the sign is heard loudest.
 - *Which turn it is* drops out of N, by hand. G and H know it.
 - **For ON_THE_WAY_DOWN.md, section 3:** "the three strengths come from one" is off by N/(4 pi) at the size of the history, and by a known amount on each. So that test can now be written down exactly, for a history that is named beforehand. *With eight histories there are nine numbers to choose from, and whoever picks one afterwards has tested nothing.*
 - *Of the last row is left:* what goes whole ways round on the legs of the two tables, and between them. If it is like the one for the strengths it is a few times x/(4 pi), and most where a short way carries the sign.
 
 ## 5. What I had wrong
 
-I had said N would be below five. On two histories it is -12 and -17. On the way I had a fit that let half waves in, a motion counted twice, and ways that run inside a wall of the cell; the first moved N by 1, and the whole numbers found the two others.
+I had said N would be below five. On two histories it is -14 and -21. On the way I had a fit that let half waves in, a motion counted twice, and ways that run inside a wall of the cell; the first moved N by 1, and the whole numbers found the two others.
 
 ## 6. Where the sums lie, for whoever needs them (added 17:50 UTC)
 
