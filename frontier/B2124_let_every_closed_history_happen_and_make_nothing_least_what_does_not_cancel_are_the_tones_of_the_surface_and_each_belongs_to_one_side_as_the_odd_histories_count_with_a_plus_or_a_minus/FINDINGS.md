@@ -140,6 +140,28 @@ One tick is at right angles once and alike twice. sm3 has a proof in a few lines
 
 *Where it can break:* the wave is one over all shapes and no state of two records, and that its sign is theirs is a reading. "Alike" at one of the two edges of that kind is said of the second and the third shortest, and the count is of both together.
 
+## 7. Whose sign is it? Each of the four sides belongs to a thing
+
+*Main's, exact, and known mathematics. **The reading is a draft: nobody has attacked it.** That the sign belongs to what goes round and not to the history was said by sm3 and by the builder first (rows 2467, 2468); the builder's further step, that the two signs are the two hands, is withdrawn (row 2477) and is not taken up here.*
+
+Ask of a thing made of two records what an add and what an exchange do to it. If each only multiplies it by a sign, it stands on one of the four sides of section 1.
+
+| the thing | an add | an exchange |
+|---|---|---|
+| nothing | plus | plus |
+| **the area of the two records** | plus | **minus** |
+| **the order of the three signs** that two records can carry (line 13) | **minus** | **minus** |
+| both together | **minus** | plus |
+
+- *The area* is there only if two records that are exchanged cost a minus, as the letters of line 2 do. Then it is the one thing that the two make together, beside nothing. Records that cost nothing make no such thing (tried to degree eight).
+- *The order of the three signs:* an add exchanges two of the three and leaves one, and so does an exchange. So each of them turns the order about.
+
+**What our matter has of it.** One piece of matter is a form, with a sign on the records in the plainer reading of line 10. *It has the first two sides, both, and neither of the others:* three things that are moved among one another have one combination that stays, and none that only changes its sign. **Two or three pieces of unlike signs taken together have the other two.** In that reading unlike signs are unlike families (`verification/what_two_records_make.py`).
+
+> *The reading.* **Plus or minus is not a choice between two worlds. It says which thing goes round.** A thing without records counts an odd history with a plus, and the area counts it with a minus, and matter has both. That an *add* costs a minus is heard by one thing alone: by two or three families together.
+
+*Where it can break.* The sum of section 1 is one over the surface of all shapes, and that each side of it is the sum for the thing in this table is by the signs alone; a thing that goes round may bring more than its sign. It is said in the reading in which matter carries a sign on the records, and not in the one in which it carries a direction. And that a record is a thing of line 2 is put in: it is what a form is, and no line of the argument says it of the records themselves.
+
 ## What stands against it
 
 1. **All of it is known mathematics.** That it fits what was asked is a reading.

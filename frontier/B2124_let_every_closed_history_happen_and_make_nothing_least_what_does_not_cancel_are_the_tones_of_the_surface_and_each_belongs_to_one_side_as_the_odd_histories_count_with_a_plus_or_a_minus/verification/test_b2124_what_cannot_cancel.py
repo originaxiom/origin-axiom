@@ -94,3 +94,16 @@ def test_a_tone_is_nothing_where_the_two_are_alike_with_a_plus_as_with_a_minus()
             off, w = m.weight(mp.mpc(.5, mp.mpf(r)), sign, 22); assert off < 1e-6 and w < 1e-5, (sign, off, w)
         off, w = m.weight(mp.mpc(.25, mp.mpf(m.OPEN[0][1]) / 2), "plus", 22); assert off < 1e-6 and w > .99
         assert m.weight(mp.mpc(.5, 11), "minus", 22)[0] > .01
+
+
+def test_each_of_the_four_sides_belongs_to_a_thing():
+    """nothing, the area, the order of the three signs, both; one piece of matter has the first two alone, and records that commute have only the first"""
+    import importlib.util
+    import pathlib
+    p = pathlib.Path(__file__).resolve().parent / "what_two_records_make.py"
+    s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    assert [m.joint(*m.commuting(k)) for k in range(6)] == [[(1, 1)]] + [[]] * 5
+    assert [m.joint(*m.ANTI[k]) for k in range(3)] == [[(1, 1)], [], [(1, -1)]]
+    assert m.matter(1) == {"none": [(1, 1)], "both": [(1, -1)]}
+    for k in (2, 3): assert m.matter(k) == {"none": [(-1, -1)], "both": [(-1, 1)]}
+    assert sorted(m.SIDES.values()) == [(-1, -1), (-1, 1), (1, -1), (1, 1)]

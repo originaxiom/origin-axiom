@@ -23665,3 +23665,13 @@ We followed it. Whatever turns a history round, and gives matter a hand, is a ha
 So we have to say what we had half known: that it closes is something that we put in.
 
 0 of 19.
+
+## 2026-12-27 — Whose sign is it? (S312g)
+
+Since last night we had asked whether the odd histories count with a plus or with a minus, as if somebody had to choose. Two had said at once that a history has no sign and that the thing has it that goes round. We looked for the things. There are four, and there are four sides: nothing, the area that two records span, the order of the three signs that they can carry, and the last two together.
+
+One piece of our matter has the first two. For the others it takes more than one family.
+
+It is a draft, and somebody has been asked to break it.
+
+0 of 19.

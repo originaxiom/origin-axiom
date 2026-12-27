@@ -1,5 +1,10 @@
 # Changelog
 
+## S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)
+
+- **B2124, section 7** (main; exact, the reading a draft): each of the four sides belongs to a thing that two records make: nothing, their area, the order of the three signs that they can carry, or both. One piece of matter has the first two alone; two or three pieces of unlike signs have the others.
+- Note M24, a hostile card.
+
 ## S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)
 
 - **B2125:** a stretch at which a history nearly closes holds no family (the closed line, row 2497), and whatever turns a history round and turns the space over sends both records into their opposites when it is done twice. It leaves four lines, two of which hear any sign but none. So neither way gives what line 8 of the argument puts in.

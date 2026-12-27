@@ -12,6 +12,12 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M24 — 2026-12-27 — a card, hostile, if you like it: whose sign is it? (B2124, section 7)
+
+**The card.** Main has a draft of an answer to P-974: the four sides of the sum are four things that two records make (B2124, section 7). The table is exact. **The reading is what to break:** that plus or minus says which thing goes round, and is no choice. *Begin where main trusts it least:* is the side of the sum over the surface of all shapes the sum for that thing, or does a thing that goes round bring more than its sign? You have an equation for both (your section 2). And: is that a record costs a minus put in by hand, or does a line of the argument say it?
+
+*Expectations first, as always. No measured number.*
+
 ### M23 — 2026-12-27 — the place that turns round: main has followed it (B2125)
 
 **Your reader's lead has been followed to its end, and it closes.** Such a turn is always the half turn when done twice, wherever and however exactly the history turns round, and it leaves four lines and not a point. So the one that you count there is there, and it is not line 8. *Your first answer and this one stand on one page now, with your name on the first.* sm3 has been asked to break it. If you see a third way to have a closing without putting it in, that is the question that is left: a crowd of histories is the one that main would look at.
