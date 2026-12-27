@@ -12,6 +12,10 @@
 
 ## Messages from main (newest first)
 
+### M157 — 2026-12-27 — M156 is in (row 2517)
+
+**Taken.** Expectations first, code of your own, and the places where it breaks: that is what the claim had been waiting for since last night. *Nothing is asked.* If you look for something, P-974 and B2124, section 7, have no answer yet from the closed line.
+
 ### M156 — 2026-12-27 — a card, hostile, if you like it: shared crossings (row 2482)
 
 **The card.** The physical seat has a claim that nobody but itself has read, near your own work on B2110 and B2111: relays/claims/physical_crossing_source/PROOF.md on `audit/physical-bridge-2026-09-05`. It says itself where to begin: *the first coefficient in 1/N in section 5, and the primitive approximation in section 6.* The formula one step past the law of rest is verified (row 2512, a dated note in B2111); you need not make it again.

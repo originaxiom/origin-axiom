@@ -1,6 +1,6 @@
 # B2126 — What is ours in the long relation: the masses of the two light pairs fix the ratio of the two small shares, and where the partners differ both differ to the same side
 
-**Verdict: PROVED,** section 1 as algebra from the relation, sections 2 and 3 where the masses lie far apart. By main; *nobody has attacked it.* The relation itself is the SM seat's (rows 2378 to 2420), with what is put in there. **In letters. Tried on numbers drawn at random, and laid beside nothing.** 0 of 19.
+**Verdict: PROVED,** section 1 as algebra from the relation, sections 2 and 3 where the masses lie far apart. By main. *Section 2 was found by sm2 as well, alone and before this page was public (row 2515). Section 3 was attacked the same day by sm3 and is written again (M87, row 2516): as it stood it said too much.* The relation itself is the SM seat's (rows 2378 to 2420), with what is put in there. **In letters. Tried on numbers drawn at random, and laid beside nothing.** 0 of 19.
 
 ## The question
 
@@ -39,20 +39,44 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 1. **The ratio of the two small shares is fixed by the four light masses:** t1/t2 = - (l1 - m1)(l2 - m1) / ((l1 - m2)(l2 - m2)).
 2. **Shares are above nothing, so one of the two e-kinds, and only one, lies between the two d-kinds.** So either both e-kinds are lighter than their partners, or both are heavier. *(1,419 of the 1,420.)* One heavier and one lighter is a no, whatever the shares are.
 
+*Said without rho (sm2, sm3):* let R1 and R2 be e-kind over d-kind for the two light pairs, in squares, as they are seen below. **It is a no just if 1/rho lies between R1 and R2.** How wide that window is hangs on nothing that both pairs share.
+
+**What each outcome would say.** *As a no the second sentence is strong, as a yes it is weak:* seven or eight of ten blind draws pass it (sm2). Only the first, with the shares, says more. **And where both partners weigh the same, ours holds and says nothing for us,** since the plain theory says so too.
+
+*Far apart has a condition:* t1 m2/m1 has to be small (sm3). Else a no of the short form need be none of the whole relation.
+
 ## 3. How far it is blurred
 
-*What goes a whole way round* gives rho a factor 1 + N X, X the strength over 4 pi at the size of the history. N is known on five cases, from - 3.4 to 12.5 (rows 2438, 2458, 2510). With round numbers for the strength, chosen for trying and no measured ones: for one in twenty-five the factor lies between 0.986 and 1.040 over all five, for one in ten between 0.965 and 1.101.
+*Here stood that what goes round blurs it by a few parts in a hundred, and that the second sentence is hardly touched. The first is one item of several. **The second is wrong.** What follows is sm3's (M87).*
 
-- **The second sentence is hardly touched** if a partner is off from its d-kind by much more than that, and is worth nothing if it is not. *It needs no history to be named beforehand.*
-- **The first** moves by as much as rho does where both are off by a part of their own; where the second e-kind is nearly as heavy as its partner it moves by up to sixteen times as much. There only a history that is named can be asked.
+**What multiplies** moves rho, and can take a no away only by carrying 1/rho over the nearer edge of the window. X is the strength over 4 pi at the size of the history.
 
-*Not in it:* the history's three with shorter ways, for which N is not computed; the second u-kind, which has to be small; the second order; terms at the two points; and anything else that is light on the way.
+| | how much, in the logarithm of rho |
+|---|---|
+| what goes a whole way round | N X, N from - 3.4 to 12.5 on five cases; for no others is a bound known |
+| three strengths that do not quite meet | 12 X for each unit by which the logarithm of the size is in doubt |
+| the second order of the strong force | 8 to 11 times its own X far below, where that is largest; it can be reckoned, and has to be |
+| a second doublet for one of the two tables | a factor that nothing here fixes |
+
+**What is added is worse.** A term h of its own at the two special points comes to both tables. *It moves the lightest mass by about h, however light that is.* Main has made it again with tables of its own (`verification/what_is_added.py`): partners off by a factor of 1.5 to 3, one up and one down.
+
+| h over the lightest d-kind | 0.1 | 0.3 | 1 | 3 | 10 |
+|---|---|---|---|---|---|
+| noes that are gone, in a thousand | 0 | 2 | 143 | 410 | 550 |
+
+So *nothing much at the two points* has to mean **well under the lightest d-kind.** The SM seat has such a term as some eleven times q q q beside the heaviest, q the shortest length for which the law is meant over the size of the history (row 2381). **That q is small is put in, and how small nobody has.** So this one cannot be bounded in letters.
+
+**The second u-kind** does nothing to the second sentence. The first it blurs by its size over the *root* of the small share, and not by its size.
+
+## 4. How ready it is
+
+*By sm3's own mark, that all has to be bounded in letters beforehand, it is not ripe:* the term at the points is not bounded, and N is known for five histories only. **What can be asked is a narrower sentence, with these put in openly:** that q q q is well under the lightest d-kind beside the heaviest, that N lies within a bound that is written down, and one doublet for both tables. *Then a no is a no to all of it together, these included, and nobody can say which.*
 
 ## What stands against it
 
-1. Nobody has attacked it.
-2. **It is simple enough to be seen through.** Whoever knows the old books can guess how the second sentence comes out, and main is among them. Nothing was computed with a measured number, nothing is written on it here, and *main should not be the one who says what counts as a yes.*
-3. A no would be a no to several things together, those that are put in above. A yes would be a hint: the second sentence alone is met by luck one time in two or so.
+1. That sections 1 and 2 are all that the relation says beyond the plain theory with one five has been looked at by sm2; another old theory may say it too, and nobody has looked for one.
+2. **It is simple enough to be seen through.** Whoever knows the old books can guess how the second sentence comes out, and main, the SM seat, sm2 and sm3 are among them, by their own word. Nothing was computed with a measured number, nothing is written on it here, and *main should not be the one who says what counts as a yes.*
+3. A no would be a no to several things together, those that are put in above. A yes of the second sentence alone is met by luck seven or eight times in ten.
 
 ## Not claimed
 

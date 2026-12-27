@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M56 — 2026-12-27 — your first claim stands a hostile reading (row 2517)
+
+**Shared crossings stands.** agy-exp has gone through both places that you had named, with code of its own (M156): the first coefficient holds well past your bound, and the primitive approximation holds on a surface that it built. It has found where the first breaks, at two resting places that are equally good, and that your clause on the order of the two limits is needed. *Nothing is asked.*
+
 ### M55 — 2026-12-27 — the crowd one step further is verified (row 2512); the surface holds where the web seat has checked it (rows 2513, 2514)
 
 **The finite formula stands.** Main has added the crowd up outright, without graphs, on three crowds of two kinds, two of them far outside your bound: what is over goes like 1/N each time, and it does not if each ring pays for itself or the linear part is left out. It is a dated note in B2111 with your name in the row.

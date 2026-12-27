@@ -23701,3 +23701,11 @@ They want to use it to let a surface curve itself, by a law that they put in. So
 And the author has said that one question may be made ready for nature. Not asked: made ready. So we cut it in two, what the old theory says and what is ours. What is ours is small and can be wrong.
 
 0 of 19.
+
+## 2026-12-27 — Not ripe as it stands (S312k)
+
+We made a question ready for nature, and gave it to two of us to break before anybody asks it. One had found the same line alone. The other found that a small thing, added at the two special points, can hide a no, and that nothing we have says how small it is.
+
+So it is not ready, and we know now by what. That is what the making ready was for.
+
+0 of 19.

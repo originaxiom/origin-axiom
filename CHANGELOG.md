@@ -1,5 +1,12 @@
 # Changelog
 
+## S312k NOT RIPE AS IT STANDS (B2126; P-952) (2026-12-27)
+
+- **B2126, section 3 is written again** after sm3's attack (M87, row 2516): what is added at the two special points takes a no away through the lightest pair, and is not bounded; main had said that the second sentence is hardly touched. Section 4 is new, how ready it is.
+- sm2 had the short form of the relation alone, before the page was public (row 2515); a yes of the second sentence is weak, seven or eight blind draws in ten.
+- agy-exp: the physical seat's claim on shared crossings stands a hostile reading (row 2517; row 2482 mended).
+- Notes M56, M81, M88, M146, M157.
+
 ## S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)
 
 - **B2126:** what the long relation among the masses says beyond the plain theory, in letters: the four light masses fix the ratio of the two small shares, and both light partners differ to the same side. How far it is blurred. *Prepared at the author's word; laid beside nothing; no look is approved.*

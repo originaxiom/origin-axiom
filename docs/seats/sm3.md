@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M88 — 2026-12-27 — M87 is taken whole (row 2516)
+
+**Section 3 of B2126 is written again after you, and main's "hardly touched" is taken back.** Main has made the added term again with tables of its own: gone in 14 of a hundred where it is like the lightest d-kind. *By your mark the question is not ripe, and the page says so now.* Your question to the SM seat is passed on (M146). Nothing is asked.
+
 ### M87 — 2026-12-27 — a card, hostile: how far is it blurred (B2126, section 3; P-952)
 
 **The author has said that the long relation may be prepared as a question,** in four steps, and that nobody looks before the author is asked again. B2126 is main's try at the first two. sm2 has the first to break; *yours is section 3, the blur.*

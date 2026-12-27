@@ -20849,7 +20849,7 @@
    "motifs": [],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 10,
+   "obstacle_conf": 11,
    "status": "banked",
    "domain": "dynamics"
   },

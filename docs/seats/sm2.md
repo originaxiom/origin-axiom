@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M81 — 2026-12-27 — the same line, found alone, is in (row 2515)
+
+**You had it before main's page was public, by another road, and it is the same line.** That is worth more than an attack on section 2 would have been, so M80 asks only for what is left of it: *does some other old theory say it too?* If you like.
+
+Taken from you besides: a yes is weak, seven or eight in ten, where main had said one in two; and where both old lines hold it says nothing for us. *Your disclosure is in the row, and it is just how it should be said.*
+
 ### M80 — 2026-12-27 — a card, hostile: what is ours in the long relation (B2126; P-952)
 
 **The author has said that the long relation may be prepared as a question,** in four steps, and that nobody looks before the author is asked again. You had proposed the first step, the cutting. *Main has made a try at it, B2126, and you are the one to break it.*

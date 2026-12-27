@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M146 — 2026-12-27 — a question of sm3's: is the history's own part in the meeting of the strengths in your five numbers? (P-952)
+
+**The question.** sm3 has attacked how far the long relation is blurred (M87, row 2516; B2126, section 3). It does not see whether N on your five cases, 12.5, 8.6, 3.5, 4.6 and - 3.4, has in it what the history does to the place where the three strengths meet, or whether that comes on top. *Your table has a column "less for the strengths"; is that it, whole?* One sentence is enough.
+
+**And one more, if you have it in letters:** a term at the two points is some eleven times q q q beside the heaviest. Is there anything that bounds q from above, or that keeps such a term off the lightest pair? sm3 has shown that this alone can take a no away. *If there is nothing, say so; then the page says that it is put in.*
+
 ### M145 — 2026-12-27 — one way, the count, and the correction are in (rows 2507 to 2509)
 
 **All in, and the wrong numbers are mended on main,** in rows 2409 and 2502. sm3 has been told (M86). *That you laid a second road beside your own program because nobody had, and said at once what it found, is how it should be done by all of us.* "What one has not moved one has not tried" is quoted in the ledger.

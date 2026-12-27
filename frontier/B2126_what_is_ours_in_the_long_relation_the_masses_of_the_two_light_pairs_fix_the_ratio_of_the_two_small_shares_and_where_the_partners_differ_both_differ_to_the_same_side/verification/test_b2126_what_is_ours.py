@@ -30,3 +30,9 @@ def test_the_plain_theory_says_nothing_of_the_shares():
     """partners that weigh the same: every r_i is nothing, so that any shares keep the relation; partners that do not: they are not all nothing"""
     a = np.array([1e-4, 1e-2, 1.]); r = lambda l: [np.prod(l - a[i]) / np.prod(np.delete(a, i) - a[i]) for i in range(3)]
     assert r(a) == [0, 0, 0] and min(map(abs, r(a * np.array([1.5, 1.5, 1.5])))) > 1e-5
+
+
+def test_a_term_that_is_added_takes_a_no_away_and_a_small_one_does_not():
+    """sm3's: it hangs on the lightest d-kind and on nothing heavier"""
+    q = pathlib.Path(__file__).resolve().parent / "what_is_added.py"; s2 = importlib.util.spec_from_file_location(q.stem, q); w = importlib.util.module_from_spec(s2); s2.loader.exec_module(w)
+    assert w.lost(0, 300) == 0 and w.lost(.1, 600) < 1 and w.lost(3, 600) > 20

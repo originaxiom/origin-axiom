@@ -12,7 +12,9 @@
  "rests_on_seat": [],
  "cites_seat": [
   "the SM seat's long relation and how sharp it is (rows 2378, 2381, 2420), and what goes round on it (rows 2438, 2458, 2510)",
-  "agy-002's strict reading of the one number on the way down (row 2396)"
+  "agy-002's strict reading of the one number on the way down (row 2396)",
+  "sm2's own cut of the relation (row 2515)",
+  "sm3's hostile reading of the blur (M87, row 2516)"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -23,7 +25,7 @@
   "reach": "class",
   "hypotheses": "the relation is taken as given, with one letter with a direction, an evenly curved history, nothing much at the two points, first order; sections 2 and 3 where the masses lie far apart; the numbers of what goes round are the SM seat's, made again by nobody"
  },
- "claim_one_line": "WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the product of (m_j - m_i) for the two others; where the masses lie far apart it is t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0; the plain theory, in which partners weigh the same, makes both terms nothing and says nothing of the shares; ours fixes the ratio of the two small shares by the four light masses, and says that both light e-kinds are lighter than their partners or both heavier; what goes a whole way round moves the common factor by a few parts in a hundred at a strength of one in twenty-five, over the five cases that are computed. Not attacked.",
+ "claim_one_line": "WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the product of (m_j - m_i) for the two others; where the masses lie far apart it is t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0; the plain theory, in which partners weigh the same, makes both terms nothing and says nothing of the shares; ours fixes the ratio of the two small shares by the four light masses, and says that both light e-kinds are lighter than their partners or both heavier; sm2 found the short form alone; sm3 has attacked what blurs it: a term that is added at the two special points, once it is like the lightest d-kind, takes a no away, and it is not bounded, so that the sentence is not ripe unless its smallness is put in openly; as a no it is strong, as a yes weak.",
  "weave_or_thread": "weave (every evenly curved history; none picked)",
  "labels": [
   {

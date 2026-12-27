@@ -123,7 +123,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2514 |
+| harvest rows (the last number) | 2517 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -192,6 +192,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312k NOT RIPE AS IT STANDS (B2126; P-952) (2026-12-27)”
 - “S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)”
 - “S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)”
 - “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
@@ -199,11 +200,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)”
 - “S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)”
 - “S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)”
-- “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312j).** **What a crowd adds up to one step past its law of rest** (the physical seat, row 2512; made again by main without graphs; a dated note in B2111). Its claim on a surface that is curved by its own fluctuations, under a law that is put in, holds where the web seat has checked it (row 2514). **The long relation is being prepared as a question to nature, at the author's word; nobody looks before the author is asked again** (P-952; B2126: what is ours in it is the ratio of the two small shares, and one side for both light partners). sm2 and sm3 have it to break (M80, M87). The SM seat's corrected numbers stand on two roads each, and five others have larger errors (r…”
+“LATEST (2026-12-27, S312k).** **The question to nature is not ripe as it stands** (P-952, B2126). What is ours in the long relation holds, and sm2 had the same line alone (row 2515). But main's page had the blur wrong: a term that is added at the two special points takes a no away through the lightest pair, and nothing bounds it (sm3, M87, row 2516). A narrower sentence could be asked with that put in openly. Asked of the SM seat: does anything bound it (M146)? *Nobody has looked, and no look is approved.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
