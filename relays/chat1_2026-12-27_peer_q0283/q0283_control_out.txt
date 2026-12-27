@@ -1,0 +1,1 @@
+CONTROL: each planted fault fails its line: True {'walls exchanged': True, 'half the frequencies': True, 'a source frozen at the reference metric': np.True_, 'one resolvent only': True}

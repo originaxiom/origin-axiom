@@ -1,0 +1,22 @@
+{
+ "card": "Q0283",
+ "card_commit": "34545bc186bd73b15b7aef012549da746beb1906",
+ "peer_code": "fam1-v1-unset-03",
+ "finding": "extended",
+ "script": {
+  "path": "relays/chat1_2026-12-27_peer_q0283/q0283_check.py",
+  "sha256": "138f35c5a1c4e217",
+  "depends": [
+   "the standard library",
+   "numpy",
+   "scipy"
+  ],
+  "run_as": "python3 relays/chat1_2026-12-27_peer_q0283/q0283_check.py",
+  "control": "python3 relays/chat1_2026-12-27_peer_q0283/q0283_check.py --control"
+ },
+ "decisive": {
+  "lines": 8,
+  "sha256": "bae0b342b3f33774"
+ },
+ "note": "Extended: the card holds where checked, in own code (numpy, scipy); of the producer's work the card, SOURCE.md and END.md were read, no code read or run. BY HAND, each step of END.md s. 2 to 4 for the sectors e = - and (+,+), and SOURCE.md s. 2, 3 and 5's numbers: right. Shorter: 4/(l(l+2)) = 2/l - 2/(l+2), so q_u = 2[G(z,z) - R_u(z,z)] with R_u = (L_0 + 2w)^-1 and G the same for every w; then Dq_u[v] = 8 int R_u^2 w v, a positive symmetric kernel at sight. BY NUMBERS (P1 elements, up to y = 14): the rows' squares over both sectors reach 0.0127, the card's bound is 5/81 = 0.0617. At eps = 1 with both, w runs from 1.0052 to 1.0184, K_g from -1 to -0.951, and the second variation is above 1.97. The source agrees with finite differences of F at a changed metric in all three sectors. FURTHER. (1) In (+,+) the diagonal is (8/3) y - (24/pi) log y + O(1): the card's c y with its number (by hand; by numbers the slope between y = 25 and 60 is 2.479, the formula gives 2.476). (2) In (-,+) the barrier does fail at eps = 1: 8 sup rows = 0.755 against 40/81. But the iteration ends there too, w up to 1.092 and K_g up to -0.639. So 'small eps' is a limit of the proof and not of the equation, as far as numbers go. RUNS: four; the first three failed by this seat's own grid, a loss of digits and two guessed bounds, all kept in q0283_runs_1_to_3.txt; the script was changed after each. REMARK on the effect line: P-974 asks whether anything says plus or minus; the card itself says that nothing here selects a sign, so it conditions nothing there. For P-960 it is a proposal beside a closed row. NOT CHECKED: the closed surface of SOURCE.md s. 4; the compactness argument for (-,+) beyond reading; regularity at the corners; the card's code, control and seals; whether anybody has it in print. Not blind to the mass ratios (W-L1); nothing here uses them."
+}

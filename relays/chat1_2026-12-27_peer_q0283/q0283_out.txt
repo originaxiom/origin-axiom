@@ -1,0 +1,20 @@
+  report: 4 zeta(3)/(3 pi^3) = 0.05169 against 5/81 = 0.06173
+  report: grid 14 x 73, sup of the rows' squares: {'(1, -1)': 0.00245, '(-1, -1)': 0.01278, '(-1, 1)': 0.09514, 'both e=-': 0.01278}  sup q_0: {'(1, -1)': 0.00962, '(-1, -1)': 0.04868, '(-1, 1)': 0.33848}
+  report: grid 22 x 115, sup of the rows' squares: {'(1, -1)': 0.00239, '(-1, -1)': 0.0127, '(-1, 1)': 0.09437, 'both e=-': 0.0127}  sup q_0: {'(1, -1)': 0.00939, '(-1, -1)': 0.04836, '(-1, 1)': 0.33564}
+  report: eps = 1, both: 7 rounds, w from 1.005215 to 1.018438, K_g from -1.00000 to -0.95080; q y^2 over the strip's value, y from 4 to 6: 1.017 to 1.020
+  report: eps = 1, (+,-): 5 rounds, w from 1.000803 to 1.003322, K_g from -1.00000 to -0.99058; q y^2 over the strip's value, y from 4 to 6: 1.030 to 1.030
+  report: eps = 1, (-,-): 6 rounds, w from 1.004380 to 1.015055, K_g from -1.00000 to -0.95096; q y^2 over the strip's value, y from 4 to 6: 1.016 to 1.019
+  report: sector (1, -1) dF -0.00008699, int v q dA -0.00008699
+  report: sector (-1, -1) dF 0.00287887, int v q dA 0.00287887
+  report: sector (-1, 1) dF -0.01893057, int v q dA -0.01893057
+  report: least value of the second variation 1.9710
+  report: the third sector (-,+): 8 sup rows = 0.7550 against 40/81 = 0.4938; at eps = 1 the iteration ends, w from 1.01201 to 1.09194, K_g up to -0.63880
+  report: trivial sector, q_0 rises between y = 25 and 60 by 2.4785 y; q_0 / y at 60: 2.1770
+DECISIVE: S1 holds: True
+DECISIVE: S2 holds: True
+DECISIVE: S3 holds: True
+DECISIVE: S4 holds: True
+DECISIVE: S5 holds: True
+DECISIVE: S6 holds: True
+DECISIVE: S7 holds: True
+DECISIVE: VERDICT: the card holds where this seat checks it (S1 to S7): True
