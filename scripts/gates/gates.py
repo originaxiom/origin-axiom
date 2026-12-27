@@ -14,6 +14,8 @@ import bisect
 import collections
 import fnmatch
 import hashlib
+import importlib
+import importlib.util
 import json
 import glob
 import os
@@ -80,14 +82,15 @@ def _today_args():
     four debt gates aged their rows against the wall clock, and the variable that moves the date for a test moved it for the
     gate.  Passed on the command line, the commit's day cannot be moved by the environment.  Empty where there is no commit
     to read: the checker then takes its seam, or refuses (scripts/checks/commit_day.py)."""
-    rc, out = _git("log", "-1", "--format=%cs", "HEAD")
-    day = out.strip() if rc == 0 else ""
-    return ["--today", day] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) else []
+    rc, out = _git("log", "-1", "--format=%cs %ct", "HEAD")
+    if rc != 0 or not re.fullmatch(r"\d{4}-\d{2}-\d{2} \d+", out.strip()): return []
+    s = importlib.util.spec_from_file_location("commit_day_of_the_gates", os.path.join(ROOT, "scripts", "checks", "commit_day.py")); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    return ["--today", m.later(*out.split()).isoformat()]                  # P-812: the later of the day stated and the day in UTC
 
 
 # A day taken from the commit can be moved by whoever makes the commit: dated a month back, a commit's debts are a month
-# younger.  So the day is trusted only where time has not run backwards: after COMMIT_DAY_FROM, no commit on the first-parent
-# line may be dated before its parent.  Read at 2026-11-11: none of main's 2,985 first-parent commits is, so nothing is frozen.
+# younger.  So the day is trusted only where time has not run backwards: after COMMIT_DAY_FROM, no commit may be dated before a
+# parent of it.  (2026-12-27, P-812: only the first-parent line was read, so a branch dated back and then merged was not.)  Read at 2026-11-11: none of main's 2,985 first-parent commits is, so nothing is frozen.
 # WHAT THIS DOES NOT BOUND: between its parent's date and the real time, a commit's date is its maker's to choose.  A gate
 # cannot know the real time without reading a clock, and a gate that reads a clock is not a function of the commit.
 # THE WAY OUT, if a mis-dated commit is ever on main (a clock that ran ahead, and then one that did not): history is not
@@ -97,7 +100,7 @@ COMMIT_DAY_FROM = "ea41e6fc96012acfe5ec91478eadd7c5cfe95cbe"          # ea41e6fc
 
 
 def commit_day_problems(repo=None, root=COMMIT_DAY_FROM, limit=3):
-    """every first-parent commit after `root` that is dated (committer time) before its parent.  A pure function of the
+    """every commit that HEAD reaches and `root` does not that is dated (committer time) before one of its parents.  A pure function of the
     commit graph.  With no repository it reports nothing (the gate is refused as an export before it is asked); where the
     history cannot be read back to `root` it fails closed."""
     repo = str(repo or ROOT)
@@ -110,13 +113,14 @@ def commit_day_problems(repo=None, root=COMMIT_DAY_FROM, limit=3):
         return [f"cannot verify the commit's day: {root[:9]}, the commit the rule is read from, is not in this clone (shallow or partial)"]
     if git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
         return [f"cannot verify the commit's day: HEAD does not descend from {root[:9]}, the commit the rule is read from"]
-    fmt = "--format=%H %ct %cs"
-    rows = [l.split() for l in (git("log", "--first-parent", fmt, f"{root}..HEAD").stdout + git("log", "-1", fmt, root).stdout).splitlines() if l.strip()]
-    problems = []
-    for (h, t, day), (ph, pt, pday) in zip(rows, rows[1:]):                     # newest first: each commit beside its parent
-        if int(t) < int(pt):
-            problems.append(f"{h[:9]} is dated {day}, before its parent {ph[:9]} ({pday}): a gate's day is the commit's, and this "
-                            f"commit's cannot be trusted")
+    rows = [l.split() for l in git("log", "--format=%H %ct %cs %P", f"{root}..HEAD").stdout.splitlines() if l.strip()]
+    known = {h: (int(ct), day) for h, ct, day, *_ in rows}; problems = []
+    for h, ct, day, *parents in rows:
+        for ph in parents:
+            if ph not in known: x = git("log", "-1", "--format=%ct %cs", ph).stdout.split(); known[ph] = (int(x[0]), x[1])
+            if int(ct) < known[ph][0]:
+                problems.append(f"{h[:9]} is dated {day}, before its parent {ph[:9]} ({known[ph][1]}): a gate's day is the commit's, and this "
+                                f"commit's cannot be trusted")
     return problems[:limit]
 
 
@@ -679,7 +683,7 @@ def gate_attribution(_anchor=None):
     rise, note = attribution_baseline_rise(_anchor)
     if rise:
         hits.append(rise)
-    return not hits, (hits[:10] if hits else f"ok ({n} commit(s) since {ATTRIBUTION_FROM[:9]} read: each by originaxiom, no vendor token and no co-author trailer in its message)" + note)
+    return not hits, (hits[:10] if hits else f"ok ({n} commit(s) since {ATTRIBUTION_FROM[:9]} read: each by originaxiom in all four fields, no vendor token and no co-author trailer in its message)" + note)
 
 
 # The rule is read in history AFTER this commit: the most recent one on the first-parent line whose message carries a vendor
@@ -696,22 +700,27 @@ def attribution_history_problems(repo, root, limit=5):
     seat's fourth re-audit, its cases c3 and c4: a trailer, and a foreign author, on a side branch merged in with a clean message).
     Main's history is one line, so nothing on main was affected; from B1880 every reachable commit is read, the merged ones too."""
     def git(*a):
-        return subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True, timeout=120)
+        return subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True, errors="replace", timeout=120)
     if git("rev-parse", "--git-dir").returncode != 0:
         return [], 0
     if git("cat-file", "-e", root + "^{commit}").returncode != 0:
         return [f"cannot verify: the commit the attribution rule is read from, {root[:9]}, is not in this clone (shallow or partial)"], 0
     if git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
         return [f"cannot verify: HEAD does not descend from {root[:9]}, the commit the attribution rule is read from"], 0
-    out = git("log", "--format=%H%x00%an%x00%B%x01", f"{root}..HEAD").stdout
+    fields = ("author", "author's address", "committer", "committer's address")
+    us = git("log", "-1", "--format=%ae", root).stdout.strip()              # the address is read from the commit the rule is read from, and never printed
+    out = git("log", "--format=%H%x00%an%x00%ae%x00%cn%x00%ce%x00%B%x01", f"{root}..HEAD").stdout
     problems, n = [], 0
     for rec in out.split("\x01"):
         if "\x00" not in rec:
             continue
-        h, an, body = rec.strip("\n").split("\x00", 2)
+        h, an, ae, cn, ce, body = rec.strip("\n").split("\x00", 5)
         n += 1
         if an.strip() != "originaxiom":
             problems.append(f"{h[:9]}: authored by {an.strip()!r}, not originaxiom")
+        else:                                                               # P-812: one field of four was read
+            other = next((f for f, got, want in zip(fields, (an, ae, cn, ce), ("originaxiom", us, "originaxiom", us)) if got.strip() != want), None)
+            if other: problems.append(f"{h[:9]}: its {other} is not originaxiom's" + (f" ({cn.strip()!r})" if other == "committer" else ""))
         if _VENDOR_RE.search(body):
             problems.append(f"{h[:9]}: a vendor token in the commit message")
         if _TRAILER_RE.search(body):
@@ -1857,8 +1866,32 @@ SEAL_CHANGED_UNSEEN = {
 }
 
 
+def changes_since(repo, root, specs=()):
+    """[(the commit, its parents, the letter of the change, the path)] for every commit that HEAD reaches and `root` does not, oldest first.  The three guards of what is
+    sealed read main's own line alone, so a sealed file that was added on a branch, changed there and then merged came to main as added (P-812, 2026-12-27).  A merge is read
+    for what it changes ITSELF: a path whose state in it is the state in none of its parents; what it brings was changed on the branch and is read there"""
+    r = subprocess.run(["git", "-C", str(repo), "log", "--full-history", "-c", "-M", "--reverse", "--name-status", "--format=%x01%H %P", f"{root}..HEAD", *(["--", *specs] if specs else [])], capture_output=True, text=True, timeout=300)
+    if r.returncode != 0: raise RuntimeError(r.stderr.strip().split("\n")[0][:80])
+    out = []
+    for rec in r.stdout.split("\x01")[1:]:
+        head, *rows = rec.split("\n"); c, *parents = head.split(); rows = [x.split("\t") for x in rows if x.strip()]
+        for parts in rows:
+            kinds = set(parts[0].rstrip("0123456789")); kind = "A" if kinds == {"A"} else sorted(kinds - {"A"})[0]      # in a merge one letter for each parent
+            out.append((c, parents, kind, parts[1]))
+    # A merge that takes one side's version whole changes nothing "itself", and so it can take away a sealed file unseen: the other side never had it.  Main's own line is
+    # therefore read against its first parent as well, as it was before P-812 (main, 2026-12-27)
+    r = subprocess.run(["git", "-C", str(repo), "log", "--first-parent", "--merges", "-M", "--diff-merges=first-parent", "--reverse", "--name-status", "--format=%x01%H %P", f"{root}..HEAD", *(["--", *specs] if specs else [])], capture_output=True, text=True, timeout=300)
+    if r.returncode != 0: raise RuntimeError(r.stderr.strip().split("\n")[0][:80])
+    have = {(c, path) for c, _, _, path in out}
+    for rec in r.stdout.split("\x01")[1:]:
+        head, *rows = rec.split("\n"); c, *parents = head.split()
+        for parts in (x.split("\t") for x in rows if x.strip()):
+            if not parts[0].startswith("A") and (c, parts[1]) not in have: out.append((c, parents[:1], parts[0][0], parts[1]))
+    return out
+
+
 def seal_immutable_problems(repo, root, waived=(), limit=5):
-    """The committed changes to sealed-style files on `repo`'s first-parent line after `root`: (problems, commits read).
+    """The committed changes to sealed-style files on every line of `repo`'s history after `root`: (problems, commits read).
     A pure function of the commit graph. It fails closed where the history cannot be read."""
     def git(*a):
         return subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True, timeout=120)
@@ -1869,20 +1902,10 @@ def seal_immutable_problems(repo, root, waived=(), limit=5):
     if git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
         return [f"cannot verify: HEAD does not descend from the rule's first commit {root[:9]}"], 0
     specs = [":(glob)frontier/B*/" + pat for pat in SEAL_PATTERNS + SEAL_PATTERNS_TODAY]
-    commits = git("log", "--first-parent", "--reverse", "--format=%H", f"{root}..HEAD", "--", *specs).stdout.split()
     verbs = {"M": "edits", "D": "deletes", "R": "moves", "T": "changes the type of", "C": "copies over"}
-    problems = []
-    for c in commits:
-        out = git("diff-tree", "--no-commit-id", "--name-status", "-r", "-M", f"{c}^", c, "--", *specs).stdout
-        for line in out.splitlines():
-            parts = line.split("\t")
-            if len(parts) < 2 or parts[0].startswith("A"):
-                continue                               # a new sealed file is a seal
-            path = parts[1]                            # for a move, the sealed file's own (old) path
-            if (c, path) in waived:
-                continue
-            problems.append(f"{c[:9]} {verbs.get(parts[0][0], 'changes')} the sealed file {path}")
-    return problems[:limit], len(commits)
+    rows = changes_since(repo, root, specs)                                 # a new sealed file is a seal; for a move the path is the sealed file's own (old) one
+    problems = [f"{c[:9]} {verbs.get(kind, 'changes')} the sealed file {path}" for c, _, kind, path in rows if kind != "A" and (c, path) not in waived]
+    return problems[:limit], len({c for c, *_ in rows})
 
 
 def gate_seal_immutable():
@@ -2047,10 +2070,26 @@ def is_hash_list(name, text):
     return n >= 1 and n >= HASH_LIST_MIN_SHARE * len(lines)
 
 
+_PACKED = {".gz": "gzip", ".bz2": "bz2", ".xz": "lzma"}
+UNPACKED_MAX_BYTES = 1_000_000_000
+
+
+def unpacked_hash(path):
+    """the SHA-256 of what a packed file holds, read piece by piece; None where it cannot be unpacked as its name says or holds more than the bound"""
+    h, n = hashlib.sha256(), 0
+    try:
+        with importlib.import_module(_PACKED[os.path.splitext(path)[1]]).open(path, "rb") as f:
+            while piece := f.read(1 << 20):
+                n += len(piece); h.update(piece)
+                if n > UNPACKED_MAX_BYTES: return None
+    except Exception: return None
+    return h.hexdigest()
+
+
 def hash_list_state(repo=None, _resolved=None):
     """Every entry of every tracked list of hashed files under `repo`, whatever the list is called: a list of
     (key, list path, file or name, state, signature), or None where the tracked files cannot be listed.  state is VERIFIES,
-    MISMATCH, NOT TRACKED, ABSENT, NO NAME or AMBIGUOUS.  The signature is what a frozen entry is held to: 'M:' and the first 16
+    MISMATCH, NOT TRACKED, ABSENT, NO NAME, AMBIGUOUS or UNREADABLE.  The signature is what a frozen entry is held to: 'M:' and the first 16
     hex digits of the file's content hash for a mismatch, 'N' where no tracked file is named (absent, or on disk and not tracked:
     the same in every clone), 'X' for a hash with no name.  A name is looked for beside its list, then in the list's verification
     folder, then from the repository's root; if more than one of those is a tracked file the entry is AMBIGUOUS."""
@@ -2071,7 +2110,8 @@ def hash_list_state(repo=None, _resolved=None):
             if not named and os.path.getsize(full) > HASH_LIST_MAX_BYTES:
                 continue
             text = open(full, encoding="utf-8", errors="replace").read()
-        except OSError:
+        except OSError as why:
+            if named: out.append((hashlib.sha256(lst.encode("utf-8")).hexdigest()[:12], lst, None, "UNREADABLE", "U:" + type(why).__name__))      # P-812: it was passed over, and every entry with it
             continue
         if not is_hash_list(lst, text):
             continue
@@ -2092,6 +2132,11 @@ def hash_list_state(repo=None, _resolved=None):
             for c in every:
                 if c in tracked and c not in cands:
                     cands.append(c)
+            packed = [c + s for c in dict.fromkeys(every) for s in _PACKED if c + s in tracked] if not cands else []
+            if len(packed) == 1:                                            # P-812: the content is hashed under its own name and tracked packed (B1786's census)
+                now = unpacked_hash(os.path.join(repo, packed[0]))
+                out.append((key, lst, packed[0], "VERIFIES" if now == h else "MISMATCH" if now else "UNREADABLE", "V" if now == h else "M:" + now[:16] if now else "U:packed"))
+                continue
             if not cands:
                 on_disk = any(os.path.exists(os.path.join(repo, c)) for c in every)
                 out.append((key, lst, name, "NOT TRACKED" if on_disk else "ABSENT", "N"))
@@ -2102,8 +2147,8 @@ def hash_list_state(repo=None, _resolved=None):
             hit = resolved[key] if len(cands) > 1 else cands[0]
             try:
                 now = hashlib.sha256(open(os.path.join(repo, hit), "rb").read()).hexdigest()
-            except OSError:
-                out.append((key, lst, name, "ABSENT", "N"))
+            except OSError as why:                                          # tracked, and not to be read: it was given the state of a file that is not there
+                out.append((key, lst, name, "UNREADABLE", "U:" + type(why).__name__))
                 continue
             out.append((key, lst, hit, "VERIFIES" if now == h else "MISMATCH", "V" if now == h else "M:" + now[:16]))
     return out
@@ -2138,20 +2183,10 @@ def hash_lists_immutable_problems(repo, root, waived=(), limit=5):
     bad = _history_guards(git, root, "the rule's first commit")
     if bad:
         return [bad], 0
-    spec = ":(glob)**/" + ARTIFACT_HASH_GLOB
-    commits = git("log", "--first-parent", "--reverse", "--format=%H", f"{root}..HEAD", "--", spec).stdout.split()
     verbs = {"M": "edits", "D": "deletes", "R": "moves", "T": "changes the type of", "C": "copies over"}
-    problems = []
-    for c in commits:
-        out = git("diff-tree", "--no-commit-id", "--name-status", "-r", "-M", f"{c}^", c, "--", spec).stdout
-        for line in out.splitlines():
-            parts = line.split("\t")
-            if len(parts) < 2 or parts[0].startswith("A"):
-                continue                               # a new list is a seal
-            if (c, parts[1]) in waived:
-                continue
-            problems.append(f"{c[:9]} {verbs.get(parts[0][0], 'changes')} the list of hashed files {parts[1]}")
-    return problems[:limit], len(commits)
+    rows = changes_since(repo, root, [":(glob)**/" + ARTIFACT_HASH_GLOB])   # a new list is a seal
+    problems = [f"{c[:9]} {verbs.get(kind, 'changes')} the list of hashed files {path}" for c, _, kind, path in rows if kind != "A" and (c, path) not in waived]
+    return problems[:limit], len({c for c, *_ in rows})
 
 
 def hash_lists_by_content_problems(repo, root, waived=(), limit=5):
@@ -2163,30 +2198,19 @@ def hash_lists_by_content_problems(repo, root, waived=(), limit=5):
     bad = _history_guards(git, root, "the first commit of the rule for lists under other names")
     if bad:
         return [bad], 0
-    r = git("log", "--first-parent", "--reverse", "-M", "--name-status", "--diff-merges=first-parent", "--format=%x01%H", f"{root}..HEAD")
-    if r.returncode != 0:
-        return ["cannot verify: the history after %s cannot be read (%s)" % (root[:9], r.stderr.strip().split("\n")[0][:80])], 0
+    try: rows = changes_since(repo, root)
+    except RuntimeError as why: return ["cannot verify: the history after %s cannot be read (%s)" % (root[:9], why)], 0
     verbs = {"M": "edits", "D": "deletes", "R": "moves", "T": "changes the type of", "C": "copies over"}
-    problems, n = [], 0
-    for rec in r.stdout.split("\x01"):
-        rows = [l for l in rec.split("\n") if l.strip()]
-        if not rows:
-            continue
-        c = rows[0].strip(); n += 1
-        for line in rows[1:]:
-            parts = line.split("\t")
-            if len(parts) < 2 or parts[0].startswith("A"):
-                continue
-            path = parts[1]
-            base = os.path.basename(path)
-            if fnmatch.fnmatch(base, ARTIFACT_HASH_GLOB) or os.path.splitext(base)[1].lower() not in HASH_LIST_SUFFIXES:
-                continue                               # the named lists have their own rule and their own first commit
-            before = git("show", f"{c}^:{path}")
-            if before.returncode != 0 or len(before.stdout) > HASH_LIST_MAX_BYTES or not is_hash_list(path, before.stdout):
-                continue
-            if (c, path) in waived:
-                continue
-            problems.append(f"{c[:9]} {verbs.get(parts[0][0], 'changes')} the list of hashed files {path}")
+    problems, n = [], len({c for c, *_ in rows})
+    for c, parents, kind, path in rows:
+        base = os.path.basename(path)
+        if kind == "A" or (c, path) in waived or fnmatch.fnmatch(base, ARTIFACT_HASH_GLOB) or os.path.splitext(base)[1].lower() not in HASH_LIST_SUFFIXES:
+            continue                                                        # a new one is a seal; the named lists have their own rule and their own first commit
+        for parent in parents:
+            was = subprocess.run(["git", "-C", str(repo), "show", f"{parent}:{path}"], capture_output=True, timeout=120)
+            text = was.stdout.decode("utf-8", "replace")                     # as bytes: a list whose bytes are not text raised an error
+            if was.returncode == 0 and len(was.stdout) <= HASH_LIST_MAX_BYTES and is_hash_list(path, text):
+                problems.append(f"{c[:9]} {verbs.get(kind, 'changes')} the list of hashed files {path}"); break
     return problems[:limit], n
 
 
@@ -3707,6 +3731,8 @@ def _arrival_files(root):
     r = subprocess.run(["git", "-C", root, "ls-files"], capture_output=True, text=True, timeout=120) if os.path.isdir(os.path.join(root, ".git")) or os.path.isfile(os.path.join(root, ".git")) else None
     if r is not None and r.returncode == 0:
         names = [f for f in r.stdout.split("\n") if f]
+    elif r is not None:                                                     # P-812: it walked the disk in their place, and read drafts for pages
+        raise OSError("cannot verify: git does not list the tracked files here (%s)" % r.stderr.strip()[:80])
     else:
         names = [os.path.relpath(os.path.join(d, f), root) for d, _, fs in os.walk(root) for f in fs]
     out = []
@@ -3728,8 +3754,10 @@ def arrival_sentences(root=None):
         if rel in ARRIVAL_EXEMPT: continue
         try:
             low = open(os.path.join(root, rel), errors="replace").read().lower()
-        except OSError:
-            continue
+        except FileNotFoundError:
+            continue                                                        # taken away and not committed yet
+        except OSError as why:
+            raise OSError("cannot verify: the page %s cannot be read (%s)" % (rel, type(why).__name__))      # P-812: it was passed over
         # until 2026-12-26: `for m in re.finditer(re.escape(p), low)`, and `if _ARRIVAL_NEG_RE.search(" " + own[-160:] + " "): continue`
         for start, end, p, extra, whole_before, as_it_stands, whole_after in arrival_places(low):
             if arrival_excuse(whole_before, as_it_stands, whole_after): continue      # a denial or an aim in its own clause, or a condition in its sentence
@@ -3756,7 +3784,8 @@ def gate_arrival_phrases(_root=None, _baseline=None):
     """The aim may be stated and arrival may not (GOVERNANCE.md § 1 and § 2 as amended at the owner's ruling).  `_baseline` is a
     test's own allowance of unfrozen sentences; on main it is 0, the old lines being frozen by key."""
     base = 0 if _baseline is None else _baseline
-    sents = arrival_sentences(_root)
+    try: sents = arrival_sentences(_root)
+    except OSError as why: return False, str(why)
     hits = arrival_hits(_root); n = sum(c for _, _, c in hits)
     if n > base:
         return False, "%d sentence(s) of arrival on the pages read (allowed %d): " % (n, base) + "; ".join("%s: %s x%d" % h for h in hits[:5])

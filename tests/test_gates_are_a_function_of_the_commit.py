@@ -418,7 +418,7 @@ def _git_subcommands(gate_function_name):
         for p in scripts.get(script, []):
             text += "\n" + _used_part(p, names)
     # the date of HEAD's commit is the commit itself, not the past: that one call is set aside before the commands are read
-    text = re.sub(r'"log",\s*"-1",\s*"--format=%cs",\s*"HEAD"', '"head-date"', text)
+    text = re.sub(r'"log",\s*"-1",\s*"--format=%cs(?: %ct)?",\s*"HEAD"', '"head-date"', text)
     return {a or b for a, b in _SUB.findall(text)}
 
 

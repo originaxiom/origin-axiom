@@ -47,3 +47,14 @@ def test_the_plate():
     s = importlib.util.spec_from_file_location("b2124_plate", HERE / "plate_two_sides.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
     assert (HERE.parent / "figures" / "what-does-not-cancel.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/what-does-not-cancel.svg" in PAGE
     P, M, n = q.curves(); at = lambda y, r: max(y[abs(q.R - r) < .1]); assert n == 332346 and all(at(P, z / 2) > at(M, z / 2) + 1 for z in q.ZEROS[:2])      # the hills of the opening are on the one side alone; the third stands beside the other side's 12.17
+
+
+def test_no_level_hears_which_way_round():
+    """a history, its mirror and its reverse are one at each level; with the exchange not counted among the moves, levels three and seven tell them apart (the control)"""
+    import importlib.util
+    import pathlib
+    p = pathlib.Path(__file__).resolve().parent / "no_level_hears_which_way_round.py"
+    s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    assert [m.told(n)[1:] for n in range(2, 13)] == [(0, 0)] * 11
+    assert [m.told(n, False)[1:] for n in (3, 4, 5, 7)] == [(8, 8), (0, 0), (0, 0), (48, 48)]
+    assert m.over_the_whole_numbers(6) == [] and "LLLRLRR" in m.over_the_whole_numbers(7)

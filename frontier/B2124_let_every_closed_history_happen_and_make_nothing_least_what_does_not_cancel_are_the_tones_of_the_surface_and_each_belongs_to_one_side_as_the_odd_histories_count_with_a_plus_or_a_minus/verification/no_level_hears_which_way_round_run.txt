@@ -1,0 +1,25 @@
+level  2:     6 elements, told from their reverse 0, from their mirror 0
+level  3:    24 elements, told from their reverse 0, from their mirror 0
+level  4:    48 elements, told from their reverse 0, from their mirror 0
+level  5:   120 elements, told from their reverse 0, from their mirror 0
+level  6:   144 elements, told from their reverse 0, from their mirror 0
+level  7:   336 elements, told from their reverse 0, from their mirror 0
+level  8:   384 elements, told from their reverse 0, from their mirror 0
+level  9:   648 elements, told from their reverse 0, from their mirror 0
+level 10:   720 elements, told from their reverse 0, from their mirror 0
+level 11:  1320 elements, told from their reverse 0, from their mirror 0
+level 12:  1152 elements, told from their reverse 0, from their mirror 0
+level 13:  2184 elements, told from their reverse 0, from their mirror 0
+level 14:  2016 elements, told from their reverse 0, from their mirror 0
+level 15:  2880 elements, told from their reverse 0, from their mirror 0
+level 16:  3072 elements, told from their reverse 0, from their mirror 0
+level 17:  4896 elements, told from their reverse 0, from their mirror 0
+level 18:  3888 elements, told from their reverse 0, from their mirror 0
+level 19:  6840 elements, told from their reverse 0, from their mirror 0
+level 20:  5760 elements, told from their reverse 0, from their mirror 0
+control, the exchange not counted among the moves: level 3: 8, 8, level 4: 0, 0, level 5: 0, 0, level 7: 48, 48
+rings of 6 adds that are not their reverse, nor its mirror: 0 
+rings of 7 adds that are not their reverse, nor its mirror: 2 LLLRLRR
+rings of 8 adds that are not their reverse, nor its mirror: 4 LLLLRLRR
+rings of 9 adds that are not their reverse, nor its mirror: 14 LLLLLRLRR
+rings of 10 adds that are not their reverse, nor its mirror: 24 LLLLLLRLRR

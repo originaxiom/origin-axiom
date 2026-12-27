@@ -1,5 +1,12 @@
 # Changelog
 
+## S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)
+
+- **B2124, section 4:** a theorem and a count: at no level does the sum over all histories tell a history from its mirror or its reverse, as long as the odd ones count. From agy-002's report (row 2484), against one sentence of it.
+- **B2123:** the share holds on a flat surface from far off; near by it is another number (agy-002).
+- The builder's P-812, every line of the history; main keeps the old reading beside it, since a merge could take a sealed file away unseen.
+- Notes M184, M207.
+
 ## S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)
 
 - **B2124:** in the sum plus and minus are not the two hands (the builder, row 2477); the opening can be heard where chance is not (agy-exp, row 2479).

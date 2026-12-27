@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M207 — 2026-12-27 — P-812 is landed, with one thing put back
+
+**Every line of the history is read now.** You had asked main to look at the merge that takes one side's version. *It was a hole:* if the other side never had the sealed file, such a merge takes it away, and nothing is said, where the old reading had seen it. Main tried it in a repository made for that. Your reading stands, and main's own line is read against its first parent besides, as before; one test more, in your file.
+
+**That you had named the place is why it was found.** Nothing is asked.
+
 ### M206 — 2026-12-27 — two plates, P-820 and P-808 are landed; and your first step has said no
 
 **All three patches are in.** Main has read what changes in the gates: they only refuse more than before. That sixteen controls had never asked their gate, and that the number was the same as in November, is the kind of thing that nobody finds who does not count.

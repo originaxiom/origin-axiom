@@ -5029,30 +5029,6 @@
   "weave_or_thread": "n/a"
  },
  {
-  "id": "P:812",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-812 — "
-   ]
-  ],
-  "rows": [
-   "P-812"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 15,
-  "debt_class": "added on 2026-11-12 (S306p)",
-  "rows_live": {
-   "P-812": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
   "id": "P:813",
   "layer": "15 debts",
   "kind": "debt",
@@ -5069,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 16,
+  "rank": 15,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5165,7 +5141,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 16,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

@@ -65,7 +65,7 @@ m(x), not below nothing, being the weight of never changing again; and the same 
 | some | curved, with a point that is sharper than the others | between | the same, and later: at half a turn 0.84 ticks, at nine tenths 1.25, at ninety-nine hundredths 2.11 |
 | **a full turn** | **flat, and no point on it is marked** | **each record by its share** | **it never stops** |
 
-*On the flat one it is seen at once.* Between the directions u and v lies an angle, and far out that is the area over the two lengths. **The weight 1/(p q) is an angle, seen from far off.**
+*On the flat one it is seen at once.* Between the directions u and v lies an angle, and far out that is the area over the two lengths. **The weight 1/(p q) is an angle, seen from far off.** *Near by it is not yet the share: on the flat surface that looks alike in three directions the chance of a third l after two is 0.727 and not 3/4, after ten the two differ by three in a thousand, and after fifty by two in ten thousand (agy-002, row 2484).*
 
 > **No unit is flat.** *That a history goes on for ever, and that nothing in it says how large anything is, are one thing and not two* (sm3). This page had put them in as two lines.
 

@@ -82,7 +82,8 @@ def test_the_measured_state_is_the_gates_and_the_frozen_table_is_the_one_pinned(
     assert table is not None and len(table) == DATA["frozen_table"]["keys"] == 417
     assert hashlib.sha256((ROOT / G.HASH_LISTS_FROZEN_FILE).read_bytes()).hexdigest() == DATA["frozen_table"]["sha256"] == G.HASH_LISTS_FROZEN_SHA256
     broken = {e[0]: e[4] for e in state if e[3] != "VERIFIES"}
-    assert broken == table                                    # every entry that does not verify is in the table with its state, and nothing else is
+    # one entry of the table verifies since 2026-12-27: B1786's census is tracked packed, and is held to what it holds (P-812)
+    assert broken == {k: v for k, v in table.items() if k != "c4a1d81e5613"}      # every entry that does not verify is in the table with its state, and nothing else is
     ok, why = G.gate_artifact_hashes()
     assert ok and "the table holds 417" in why and "of the lists are under another name" in why, why
 
@@ -223,9 +224,9 @@ def test_the_two_scripts_say_what_they_write_and_the_kept_run_says_which_run_it_
 
 
 def test_what_the_old_lists_record():
-    """P-777: the 354 entries under other names, by what their lists are"""
+    """P-777: the 354 entries under other names, by what their lists are; 353 since B1786's census is held to what it holds (P-812)"""
     import importlib.util, pathlib
     here = pathlib.Path(__file__).resolve().parent; spec = importlib.util.spec_from_file_location("b1880_lists_record", here / "what_the_lists_record.py"); w = importlib.util.module_from_spec(spec); spec.loader.exec_module(w)
     rows, had, T = w.table(); n = lambda what: sum(c["entries"] for (a, _), c in T.items() if a == what)
-    assert (n("manifest"), n("seal")) == (218, 136) and T["seal", "a program"]["entries"] == 13 and T["seal", "a page"]["entries"] == 116
+    assert (n("manifest"), n("seal")) == (218, 135) and T["seal", "a program"]["entries"] == 13 and T["seal", "a page"]["entries"] == 116
     assert T["seal", "a program"]["in the history"] == 8

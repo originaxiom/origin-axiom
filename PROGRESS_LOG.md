@@ -23609,3 +23609,11 @@ We had looked at the same test and called it one that cannot fail, and had not m
 And a title of ours spoke of a sign. The program beside it had thrown the sign away before it looked.
 
 0 of 19.
+
+## 2026-12-27 — No level hears which way round (S312a)
+
+We went to look for the hand in the great sum. One of us had shown that it is not there at the first level, and hoped for the fifth. It is at none, and the reason is two hundred years old: what differs by a square, remainders do not see.
+
+The sum has let the exchange in as one of the moves, and so it cannot say left. Whoever leaves the exchange out hears left and right again, and has lost the odd histories, which are the ones that give the hand.
+
+0 of 19.

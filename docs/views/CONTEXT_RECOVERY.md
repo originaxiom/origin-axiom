@@ -116,12 +116,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 974 |
-| … “QUEUED” | 272 |
+| … “QUEUED” | 271 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 656 |
+| … “DONE” | 657 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2483 |
+| harvest rows (the last number) | 2484 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -145,7 +145,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 126)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
 
 - **P-974** (LEAD, 2026-12-27) — “DO THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS? (B2124.) If every closed history happens and nothing is made least, what cannot cancel are the tones of the surface. The histories with an odd…”
 - **P-973** (LEAD, 2026-12-27) — “WHICH LETTER COMES NEXT? (sm3, before the wall, row 2448.) *Somebody in the middle of a history would not ask which history it is. He would ask which letter comes next.* Everybody who has been asked…”
@@ -190,6 +190,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)”
 - “S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)”
 - “S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)”
 - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
@@ -197,11 +198,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)”
 - “S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)”
 - “S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)”
-- “S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S311z).** **P-974:** in the sum over all histories plus and minus are not the two hands; every tone stands in both (the builder, against its own thought; agy-exp before). **B2121, section 3:** its title was wrong, the sign belongs to how the moves are written (agy-exp, M150, hostile). **B2124, section 1:** the opening can be heard where chance is not (agy-exp). sm3 has a theorem on two sides of one row. Three patches of the builder's (two plates, P-820, P-808); P-812 is next. Open and out: M21 (the closed line, on B2124); the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
+“LATEST (2026-12-27, S312a).** **No level hears which way round** (B2124, section 4; main, from agy-002's report): as long as the odd histories count, no sum over all histories tells a history from its mirror or its reverse, however the records are kept as remainders. So the hand is not in the signs of P-974. P-812 is landed, with one hole closed by main. Open and out: M21 (the closed line, on B2124), M184 (agy-002, on the proof, if it likes); the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

@@ -20800,7 +20800,7 @@
    ],
    "refs": [],
    "obstacle": "numerology",
-   "obstacle_conf": 13,
+   "obstacle_conf": 14,
    "status": "dead",
    "domain": "physics"
   },

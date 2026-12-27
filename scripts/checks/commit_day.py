@@ -25,15 +25,18 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
+def later(stated, seconds):
+    """the later of two days: the one that a commit states, in its own zone, and the one in UTC of its time. A zone can put a day behind the time that the guard on the
+    order of commits reads, and it cannot any more (P-812, 2026-12-27). A day stated ahead is kept: the days on main's pages are days of its own zone"""
+    return max(datetime.date.fromisoformat(stated), datetime.datetime.fromtimestamp(int(seconds), datetime.timezone.utc).date())
+
+
 def of_head(root=ROOT):
-    """the committer date of HEAD, as the commit states it; None where there is no commit to read"""
+    """the committer date of HEAD, the later of the one it states and the one in UTC; None where there is no commit to read"""
     try:
-        r = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%cs", "HEAD"], capture_output=True, text=True, timeout=30)
+        r = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%cs %ct", "HEAD"], capture_output=True, text=True, timeout=30)
+        return later(*r.stdout.split()) if r.returncode == 0 else None
     except Exception:
-        return None
-    try:
-        return datetime.date.fromisoformat(r.stdout.strip()) if r.returncode == 0 else None
-    except ValueError:
         return None
 
 
