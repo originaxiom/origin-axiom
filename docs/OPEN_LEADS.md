@@ -1,5 +1,16 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-27, through B2125 and P-975; read against every arc from B2115):** no question names a history (P-972), and the work of this day asked what does not need one. **What closed:** what nearly all histories have in common (P-961); for which things a size is how often one is met (P-968, B2117); that a history closes cannot be had by coming back nearly or by turning round (B2125). **What is new:** five and four are one number (B2119); a rule for the next letter (B2123); every closed history at once, and what does not cancel (B2124).
+>
+> **The open leads, in order:**
+> - P-974: is a record a thing that costs a minus when it is exchanged? If nothing forces it, the sign is counted as put in;
+> - P-975: a crowd of histories, in which the closed ones happen beside the others; and a hostile reading of B2125 (sm3);
+> - P-952: the long relation, what in it is not the plain theory's (sm2, in letters); whether it is ever asked is the author's alone;
+> - P-973: the rule for the next letter, and a better reason for it;
+> - P-972: which history, a wall; a rule with a floor names the single tick, which has no room for a sign (row 2495);
+> - P-936, P-944, P-945, P-954, P-959 and P-967 stand as below;
+> - the three itself, which is put in by one word (line 10 of the argument).
+
 > **Currency (2026-12-26, evening, through B2114 and P-968; read against every arc from B2094):** the argument stands on one page; a cold reader broke it once, and it was written again (B2097 to B2099). Since the pause of that morning the work asks plain questions, toward how much. **What closed:** the rule of mending gives no line of the argument (B2102; rows 2369 and 2370); the other seeds (P-949); Kac's list has no reason for three and two (P-938); how often one is met, how such sizes come back, what a push does, what a crowd does to a bend, and what going round hears (B2107, B2109 to B2112; P-957, P-958, P-960, P-962, P-963); three ticks do not come to rest, and a curved history does at a price (P-964, P-965); no history's cost speaks for three and two (B2113; P-966). **What is new:** a crowd asked with a history's own sizes comes down to two weavings (B2114; P-967); and a relation among masses that every history keeps, to first order, with a test in it, in letters (P-951, P-952).
 >
 > **The open leads, in order:**

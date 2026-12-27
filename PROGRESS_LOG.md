@@ -23655,3 +23655,13 @@ The author asked everybody what they would choose. Nearly all said: open less, a
 Beside it, October was put in order: twenty-four corrections, and thirty-five pages that said open and were not.
 
 0 of 19.
+
+## 2026-12-27 — That a history closes is put in (S312f)
+
+One half of our work needs a history that comes back. The other half says that none ever does. Somebody asked whether nearly would do, and it would not. Then a reader found a place where a history nearly turns round, and there something did hold.
+
+We followed it. Whatever turns a history round, and gives matter a hand, is a half turn when it is done twice. It is never nothing, however exactly the history turns. And it draws four lines through everything, where we had two points.
+
+So we have to say what we had half known: that it closes is something that we put in.
+
+0 of 19.

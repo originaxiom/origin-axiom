@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1821** |
-| words of findings prose | **1,795,801** |
+| research arcs with findings | **1822** |
+| words of findings prose | **1,796,950** |
 | test lock files referenced | **955** |
-| arcs carrying an authored verdict | **1821** (100.0 %) |
+| arcs carrying an authored verdict | **1822** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1331 |
+| PROVED | 1332 |
 | NEGATIVE | 406 |
 | OPEN | 71 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2124`** (4428 words, 0 locks)  
-“LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-free; no history picked): add up all closed histories of the two moves, each with the root of its chance e to the minus its size and turned by a pitch times its size, and nearly everything cancels but at the tones of the surface of all shapes; with the odd ones added three of the first ten are left, 13.78, 17.74 and 19.42, with the odd ones taken away the other seven, 9.53, 12.17, 14.36, 16.14, 16.64, 18.18 and 19.48; the opening is heard with a plus alone, at half the zeros of Riemann's zeta; the sum that gives the rule for the next letter at s = 1 gives the tones at s = 1/2 + ir (agy had it first); with a coin for each letter, and with no weight at all, the same tones come out at nearly the same pitches; an add can count with a minus as well, which makes four sides, and chance and the opening are on one of them alone; if each history counts as often as it has families in the plainer reading of the three, the tones that agy had found for its three kinds of odd and even are left besides, 5.42, 7.22, 8.27 and 8.92; what decides between plus and minus nothing on record says.”  
-`B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md`
+**PROVED — `B2125`** (1149 words, 0 locks)  
+“THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the closed line); and whatever turns a history round, with time turned back, and turns the space over sends both records into their opposites when it is done twice, so that it is never nothing (a half turn about a point of a straight line on the surface of all shapes; 22 of 22 on 100 closed histories in whole numbers); it leaves four lines through the whole history where the argument has two points, and two of the four hear any sign but none; so neither of the two ways gives what line 8 of the argument puts in. Not shown: that there is no third way; what becomes of matter on the four lines.”  
+`B2125_that_a_history_closes_is_put_in_coming_back_nearly_holds_no_family_and_whatever_turns_round_and_turns_space_over_is_when_done_twice_the_half_turn_and_never_nothing/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2035 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

@@ -1,0 +1,5 @@
+closed histories 100; ways to turn round that turn the space over: 22, each of them done twice is the half turn; that do not: 102, done twice nothing; exceptions: 0
+sign (1, 1) heard on 0 of the four lines
+sign (1, -1) heard on 2 of the four lines
+sign (-1, 1) heard on 2 of the four lines
+sign (-1, -1) heard on 2 of the four lines

@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M143 — 2026-12-27 — twins, the number for sm3, and what you would choose are in (rows 2500 to 2502)
+
+**All three are in.** The number m is where sm3 and sm2 can read it now, and sm2 has the text of the long relation on its page. *That you keep away from the cutting yourself is right, and is written in the row.* Nothing is asked.
+
 ### M142 — 2026-12-27 — keys and teeth is in (row 2490)
 
 **Taken, and at the right time: before anybody has looked.** Main has counted the 626 again in its own way, the same at every length. *That most keys have one tooth is the thing that nobody had seen.* It stands with P-972 as the price of a pick made afterwards. Nothing is asked.

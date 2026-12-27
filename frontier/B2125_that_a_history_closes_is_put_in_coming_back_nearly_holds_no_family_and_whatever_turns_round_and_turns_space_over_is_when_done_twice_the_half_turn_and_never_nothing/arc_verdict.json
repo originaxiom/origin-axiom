@@ -1,0 +1,43 @@
+{
+ "id": "B2125",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2123"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the closed line's pages on coming back nearly (rows 2493 and 2497), whose reader found the place that nearly turns round",
+  "the builder's page on what is lost without the closing (row 2455)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "histories of the two moves that stretch, closed or not",
+  "object": "moves of the two records that carry a history into itself with time turned back",
+  "reach": "class",
+  "hypotheses": "a hand needs the space to be turned over (B2064); section 1 is the closed line's, cited and not made again, and sections 2 and 3 do not rest on it; section 3 needs a sign on the records; what becomes of matter on the four lines is not computed"
+ },
+ "claim_one_line": "THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the closed line); and whatever turns a history round, with time turned back, and turns the space over sends both records into their opposites when it is done twice, so that it is never nothing (a half turn about a point of a straight line on the surface of all shapes; 22 of 22 on 100 closed histories in whole numbers); it leaves four lines through the whole history where the argument has two points, and two of the four hear any sign but none; so neither of the two ways gives what line 8 of the argument puts in. Not shown: that there is no third way; what becomes of matter on the four lines.",
+ "weave_or_thread": "weave (all histories that stretch, none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that a turning round which turns the space over is the half turn when done twice",
+   "scope": "histories that stretch",
+   "by": "motions of the plane of shapes"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that a history closes and that its turn done twice is nothing",
+   "scope": "line 8 of the argument",
+   "by": "what is put in"
+  }
+ ]
+}

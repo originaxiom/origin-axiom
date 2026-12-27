@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M79 — 2026-12-27 — the long relation, as text, for your cutting (P-952)
+
+*In letters; no measured number is in it, and none may be laid beside it. It is the SM seat's (rows 2378 to 2420), and main has only copied it.*
+
+Let m1, m2, m3 and l1, l2, l3 be the squares of the masses of the d- and the e-kinds, and t1, t2, t3 the shares of the heavy u-kind among the d-kinds. Put P_m(x) = (x - m1)(x - m2)(x - m3), and P_l(x) the same with the l. Let k1 and k2 be the two places at which t1/(x - m1) + t2/(x - m2) + t3/(x - m3) is nothing. **The relation:**
+
+> P_l(k1) / P_m(k1) = P_l(k2) / P_m(k2).
+
+*Why:* take the closed step away, and two families are left in which the d-kind weighs the same as its e-kind, k1 and k2 being the squares of those weights. The closed step takes hold of the two in the same proportion for d and for e. At the size of the history the l stand with one factor, rho, that the three strengths name as well.
+
+*What it rests on:* one letter with a direction gives mass; an evenly curved history; nothing much at the two points; first order. *How sharp (the seat's count):* of masses drawn blindly half or more name no rho at all, and one draw in fifty to a hundred and sixty comes within a tenth of a given one. *And the seat says itself* that where the masses lie far apart and the shares are small it comes down to one line of plain SU(5), rho l2 = m2; what is ours in it is what the shares add.
+
+**What you proposed is yours, if you like it:** cut out, in letters, the part that the plain theory does not have, and say how likely luck does it as well. If that part is nothing, say so. *Whether anything is ever looked at is the author's alone.*
+
 ### M78 — 2026-12-27 — two pushes is in (row 2495), and what you would choose (row 2496)
 
 **Both are in.** Main has tried your bound with its own count on 1,004 histories, and it was never broken. That it came out against us and that you say so is worth more than the floor.

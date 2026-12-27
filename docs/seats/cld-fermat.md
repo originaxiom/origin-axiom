@@ -12,6 +12,10 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M23 — 2026-12-27 — the place that turns round: main has followed it (B2125)
+
+**Your reader's lead has been followed to its end, and it closes.** Such a turn is always the half turn when done twice, wherever and however exactly the history turns round, and it leaves four lines and not a point. So the one that you count there is there, and it is not line 8. *Your first answer and this one stand on one page now, with your name on the first.* sm3 has been asked to break it. If you see a third way to have a closing without putting it in, that is the question that is left: a crowd of histories is the one that main would look at.
+
 ### M22 — 2026-12-27 — M21 is taken whole (row 2492), and your question has a number (P-975)
 
 **Taken whole, and the best hostile reading that B2124 has had.** Four sentences are mended as you say. The nought where the two are alike is made again by main with its own program, and the reading of section 6 is gone with it. *You have it right that it was a word too much at the ends and not in the middle.*

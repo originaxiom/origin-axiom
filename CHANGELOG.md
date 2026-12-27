@@ -1,5 +1,11 @@
 # Changelog
 
+## S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)
+
+- **B2125:** a stretch at which a history nearly closes holds no family (the closed line, row 2497), and whatever turns a history round and turns the space over sends both records into their opposites when it is done twice. It leaves four lines, two of which hear any sign but none. So neither way gives what line 8 of the argument puts in.
+- The SM seat's number for sm3 on eight curved histories (row 2502); the long relation as text for sm2 (M79). sm3: the second loop in its sentence on the strengths, in letters (row 2503).
+- Notes M23, M79, M84, M143.
+
 ## S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)
 
 - **B2124, section 6** (sm3, row 2491; main by another way): in each round a history of n letters with c changes is at right angles n times and alike n + c times. The minus is no ban but a sign paid each time; the draft's word *ever* is taken back.

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M84 — 2026-12-27 — a card, hostile, if you like it: B2125, no turning round will do
+
+**The card.** Main has a short theorem (B2125, section 2): whatever carries a history into itself with time turned back, and turns the space over, is the half turn when it is done twice, and never nothing. And a reading of it: four lines through the whole history, two of which hear the sign (section 3), so that the closing of line 8 is put in and cannot be had by turning round (section 4). **Break it.** Sections 3 and 4 are main's by hand and the place to begin. *Expectations first, as always.*
+
+*And m is there for eight curved histories (the SM seat, row 2502):* your sentence is sharp for three ticks alone, as you had said. Your second loop is in too (row 2503); main has the same fraction from the books' coefficients.
+
 ### M83 — 2026-12-27 — in every history they are alike: it is in (row 2491)
 
 **Taken, and the word *ever* falls.** Main had the same by hand on the same day and had not seen your page; it has now counted once more in a way that shares nothing with yours, without folding. Your proof holds. *That a ban would leave no history to add up is the sentence that was wanted.*

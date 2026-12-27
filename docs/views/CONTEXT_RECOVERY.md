@@ -74,6 +74,8 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 **What if nothing is made least, and everything that is allowed happens (the same night, B2124)?** Whoever had been asked for the best history had run to an edge. So let every closed history happen, each with the root of its chance, turned by its size, and add them all. *Nearly everything cancels. What does not are the tones of the surface, and nothing had to be chosen for them.* They come out nearly the same if each letter is a coin toss. Histories with an odd number of exchanges can count with a plus or with a minus; every tone belongs to one of the two, and the opening is heard with a plus alone. An add can count with a minus as well, so that there are four sides, and chance is on one of them. *Which it is nobody has said.* It is no ban: in every history the two records come to be alike again and again, and the minus would be a sign paid each time. Nor does a tone tell the two apart there: it gives nothing to two records that are alike, whichever sign it has. So nothing that only says how a history runs can decide it. Even with no weight at all, every word once, the same tones stand out. It is known mathematics. It takes away the question which history, and it does not make three ticks hold still.
 
 **And if a history does not close (the builder; read hostilely)?** If it comes back, and only its end stays open, one hand is still there, if only what is bound counts, and once. *The three is gone, and the wholeness of a family once the force has parted. Closing brings in two places, and it is they that make a family whole and three.* If it never comes back nothing turns the space over, and then there is no hand either.
+
+**Can one have it without closing (2026-12-27, B2125)?** Not by coming back nearly: such a stretch holds no family, the more exactly the nearer it comes. And not by turning round: whatever turns a history round and turns the space over sends both records into their opposites when it is done twice, so that it is never nothing. *That a history closes is put in.*
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
 **Six dimensions (B2078):** *[since the night of 2026-12-25 it needs a form at each of the two special points, since a form of the whole space cannot help there (B2087); so six has lost by it, and four has gained: up to ten dimensions four stands alone, forms of the whole space let in or not.]* Let one field of forms in, and let the history close without an axis. In six further dimensions just one field can run along the five then, and it is the split: what feels the weak force gets one hand and what does not the other, and copies stand only in multiples of three. The physics is known since 2001; here the hands come from the run. It holds with nothing on the two records, and it is no shorter: six dimensions, the field of forms, and what becomes of two of the six are put in.
 **Three is twenty-four (B2076):** three generations are a field of twenty-four numbers for each state of the five, and the forms with a direction of the history are one. They are one wave and two, and not three alike. That matter carries one direction, and not none or two, is a whole number still, so the list gets no shorter by it. In four dimensions no condition of the quantum theory asks for a three (P-919). Why matter should carry a direction is not known. *What the three waves are is (B2080): three ticks, with any further adds at one place, has exactly three free lengths, and the three waves are the changes of these; on a curved history they are its size and two first-order bendings into one more dimension, and there something light can see where it is. Matter has the shape of such a change and is none, since a change of a length has no charge. If it were said to be one all the same, and the whole empty space with the further dimensions flat, then three ticks would be what is left, as one of just two flat histories (B2068), and the five, the four and the three would come with it. The count has been made by somebody who gains nothing by it: the number three would go, plain choices would come in for it, and the list would be no shorter. It is a place for the three and not a saving.* **What a three would be for:** three is the least number of copies with which a history can be told from the same history run backwards; with one or two the two are the same for every state. On three ticks the three waves with a direction stand in a ring that the tick turns, and the tick undone turns it the other way. *But three copies alone do not do it: what stands on a closed odd history needs four places more than it has hands before a word can be told from its reverse, and a mass made of the history alone is real (B2081; the same thinker, against the first thought).*
@@ -110,8 +112,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1821 |
-| … PROVED | 1331 |
+| arcs with a verdict file | 1822 |
+| … PROVED | 1332 |
 | … NEGATIVE | 406 |
 | … OPEN | 71 |
 | … RETRACTED | 13 |
@@ -121,13 +123,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2501 |
+| harvest rows (the last number) | 2503 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2125 | PROVED | “THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the clo…” |
 | B2124 | PROVED | “LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-…” |
 | B2123 | PROVED | “WHICH LETTER COMES NEXT: IF THE RECORDS ARE TO SAY BY THEMSELVES HOW LIKELY THEIR HISTORY WAS, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): if how likely a stretch of history was ca…” |
 | B2122 | PROVED | “WITH PHASES FREE ONE LOOP HAS NO FLOOR AMONG HISTORIES, WITH THE ARGUMENT'S SIGN ON TWO LETTERS IT HAS ONE, AND THE CURVING OF SPACE COUNTS BEFORE EITHER (data-free; no history picked): the more often a closed curved hi…” |
@@ -139,7 +142,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2116 | PROVED | “IF MATTER IS ITS OWN OPPOSITE, FIVE LETTERS AND FOUR DIMENSIONS ARE NOT THE ONLY ANSWER (data-free; found by a cold reader of Review 102): for one field of matter in all products of N letters that is its own opposite, o…” |
 | B2115 | PROVED | “REVIEW 102 ENTERED: SEVENTEEN OF THE NINETEEN PLANTED FAULTS CAUGHT BY SIX COLD READERS, SOME FORTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND FIFTEEN IN ITS TOOLS HANDED TO THE BUILDER; A READER WHO WAS GIVEN THE ARGUME…” |
 | B2114 | PROVED | “A CROWD ASKED WITH A HISTORY'S OWN SIZES COMES DOWN TO TWO WEAVINGS (its parts known; data-free): in the space of a history a ring and what the run makes of it are one ring and equally large, so a crowd that counts by t…” |
-| B2113 | NEGATIVE | “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -190,6 +192,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)”
 - “S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)”
 - “S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)”
 - “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
@@ -197,11 +200,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)”
 - “S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)”
 - “S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)”
-- “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312e).** **In every closed history the two records come to be alike, again and again** (B2124, section 6; sm3, and main by another way): the minus is no ban but a sign paid each time. *So no line that only says how a history runs can decide P-974;* and to be alike does not part plus from minus, since every tone is nothing there (the closed line, M21). The seats have said what each would choose (rows 2493 and 2496); one of them has its first answer: *it is not enough for a family that a history comes back nearly* (P-975; the closed line). P-318 and P-869 are closed; 35 verdicts that said OPEN say what they are (P-334, the builder). Open and out: the physical seat's claim…”
+“LATEST (2026-12-27, S312f).** **That a history closes is put in** (B2125): coming back nearly holds no family (the closed line), and whatever turns round and turns the space over is the half turn when done twice, never nothing (main, not attacked; sm3 has a hostile card, M84). Left of P-975: a crowd of histories. sm2 has the long relation as text (M79). The physical seat's claim wants a reader. *No measured number anywhere; for now nobody outside gets the page with the argument.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
