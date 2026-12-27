@@ -54,7 +54,7 @@ The ring's length times the moves is about 33 at every length. The ring's part g
 
 ## 4. What would follow for the tables, by hand and not run
 
-If the ring is short the waves of the step and of all four bendings sit in its neighbourhood, for an open history has none of them (NO_THIRD_BENDING.md, and sm2's theorem 3 of M75). Then, each wave weighing one:
+If the ring is short the waves of the step and of all four bendings go to its neighbourhood, for an open history has none of them (NO_THIRD_BENDING.md, and sm2's theorem 3 of M75). *Slowly, though (added 03:46 UTC):* the ring's neighbourhood holds the moves times a logarithm, the rest just the moves, so what stays outside falls only like one over the logarithm, and at 280 moves it may still be a quarter. The numbers below carry that error in their size. *That the two families weigh the same does not hang on it:* what is outside sees the two phases alike, but for the root of the moves. Then, each wave weighing one:
 
 - closed step with the size: 1 over the root of the volume;
 - the bendings of the two kinds: one number for both, h^(-1/2) (log)^(-3/2)/(2 root(2 pi)), the log being that of the depth;
