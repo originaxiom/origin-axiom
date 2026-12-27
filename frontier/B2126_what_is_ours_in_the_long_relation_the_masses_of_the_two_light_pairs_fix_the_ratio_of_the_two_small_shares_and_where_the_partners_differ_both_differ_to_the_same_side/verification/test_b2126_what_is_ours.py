@@ -1,0 +1,32 @@
+"""B2126: the exact form on random tables, the short form where masses lie far apart, and the control. No measured number."""
+import importlib.util
+import pathlib
+
+import numpy as np
+
+p = pathlib.Path(__file__).resolve().parent / "what_is_ours_in_the_long_relation.py"
+s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+
+
+def test_three_points_on_a_line_and_the_control():
+    good, moved = [], []
+    for _ in range(300):
+        a, t, l = m.things(*m.draw(2))
+        if a[0] <= 0 or l[0] <= 0: continue
+        good.append(m.line(a, t, l)); moved.append(m.line(a, t, l * np.array([1.2, .8, 1.1])))
+    assert len(good) > 100 and max(good) < 1e-3 and np.median(moved) > .05
+
+
+def test_far_apart_one_line_and_one_side():
+    off, side = [], []
+    for _ in range(600):
+        a, t, l = m.things(*m.draw(5))
+        if a[0] <= 0 or l[0] <= 0: continue
+        off.append(m.far(a, t, l)); side.append((l[0] - a[0]) * (l[1] - a[1]) > 0)
+    assert len(off) > 100 and np.median(off) < .01 and np.mean(side) > .98
+
+
+def test_the_plain_theory_says_nothing_of_the_shares():
+    """partners that weigh the same: every r_i is nothing, so that any shares keep the relation; partners that do not: they are not all nothing"""
+    a = np.array([1e-4, 1e-2, 1.]); r = lambda l: [np.prod(l - a[i]) / np.prod(np.delete(a, i) - a[i]) for i in range(3)]
+    assert r(a) == [0, 0, 0] and min(map(abs, r(a * np.array([1.5, 1.5, 1.5])))) > 1e-5

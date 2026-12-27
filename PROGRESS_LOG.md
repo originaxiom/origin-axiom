@@ -23691,3 +23691,13 @@ One of us went through forty-seven pages of its own and wrote down where a fault
 No sentence that rests on them changes. But they had stood for a day, and been handed on to others.
 
 0 of 19.
+
+## 2026-12-27 — A question made ready (S312j)
+
+A crowd in which a meeting costs something comes to rest, and we had its law. Somebody has asked what is left over when the largest part is taken off, and found a number that does not grow with the crowd. They had it by drawing graphs. We added the whole crowd up, one by one, and it was there.
+
+They want to use it to let a surface curve itself, by a law that they put in. Somebody has made that again with a program of their own, and it holds.
+
+And the author has said that one question may be made ready for nature. Not asked: made ready. So we cut it in two, what the old theory says and what is ours. What is ours is small and can be wrong.
+
+0 of 19.

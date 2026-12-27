@@ -1,0 +1,2 @@
+claim 1: tables 5845, worst 1.4e-05; masses moved by up to a third (control): middle 9.3e-01
+claim 2, far apart: tables 1420, middle off by 8.8e-04, nine in ten below 1.1e-02; both above or both below: 1419 of 1420

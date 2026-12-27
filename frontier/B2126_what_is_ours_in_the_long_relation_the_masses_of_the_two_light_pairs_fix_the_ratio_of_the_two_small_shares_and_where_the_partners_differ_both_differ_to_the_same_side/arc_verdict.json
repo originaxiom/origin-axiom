@@ -1,0 +1,43 @@
+{
+ "id": "B2126",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2087",
+  "B2118"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat's long relation and how sharp it is (rows 2378, 2381, 2420), and what goes round on it (rows 2438, 2458, 2510)",
+  "agy-002's strict reading of the one number on the way down (row 2396)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the long relation among the squares of the masses of the d- and e-kinds and the shares of the heavy u-kind",
+  "object": "what it says beyond the plain theory with five letters",
+  "reach": "class",
+  "hypotheses": "the relation is taken as given, with one letter with a direction, an evenly curved history, nothing much at the two points, first order; sections 2 and 3 where the masses lie far apart; the numbers of what goes round are the SM seat's, made again by nobody"
+ },
+ "claim_one_line": "WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the product of (m_j - m_i) for the two others; where the masses lie far apart it is t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0; the plain theory, in which partners weigh the same, makes both terms nothing and says nothing of the shares; ours fixes the ratio of the two small shares by the four light masses, and says that both light e-kinds are lighter than their partners or both heavier; what goes a whole way round moves the common factor by a few parts in a hundred at a strength of one in twenty-five, over the five cases that are computed. Not attacked.",
+ "weave_or_thread": "weave (every evenly curved history; none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "the straight line, and the short form far apart",
+   "scope": "tables that keep the long relation",
+   "by": "algebra"
+  },
+  {
+   "label": "ADMITTED",
+   "of": "that one letter with a direction gives mass",
+   "scope": "the long relation",
+   "by": "what the SM seat puts in"
+  }
+ ]
+}

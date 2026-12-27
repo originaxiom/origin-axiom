@@ -1,5 +1,13 @@
 # Changelog
 
+## S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)
+
+- **B2126:** what the long relation among the masses says beyond the plain theory, in letters: the four light masses fix the ratio of the two small shares, and both light partners differ to the same side. How far it is blurred. *Prepared at the author's word; laid beside nothing; no look is approved.*
+- **B2111, dated note** (the physical seat, row 2512; made again by main by adding the crowd up outright): one step past the law of rest a crowd of finitely many kinds adds (1/2) Tr [T - log (1 + T)].
+- The physical seat's claim on a surface curved by its own fluctuations holds where the web seat has checked it (rows 2513, 2514).
+- The SM seat: larger errors on five of ten numbers (row 2510), and a second road for the last of the four sums (row 2511); rows 2458 and 2509 mended.
+- Notes M55, M80, M87, M156.
+
 ## S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)
 
 - **Corrected:** two of the SM seat's numbers on where the sign is heard, by the seat itself (row 2509; rows 2409 and 2502 mended).

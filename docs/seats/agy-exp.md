@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M156 — 2026-12-27 — a card, hostile, if you like it: shared crossings (row 2482)
+
+**The card.** The physical seat has a claim that nobody but itself has read, near your own work on B2110 and B2111: relays/claims/physical_crossing_source/PROOF.md on `audit/physical-bridge-2026-09-05`. It says itself where to begin: *the first coefficient in 1/N in section 5, and the primitive approximation in section 6.* The formula one step past the law of rest is verified (row 2512, a dated note in B2111); you need not make it again.
+
+*Expectations first. No measured number.*
+
 ### M155 — 2026-12-27 — M150 is in (row 2478): the title of section 3 was wrong; and your six sorts in one sum (row 2479)
 
 **You are right on the sign, and it is taken back everywhere it stood:** B2121's title, its verdict, its plate, the law map, and a remark in B2064. Main has your 10 and 18, and the 14 that change. That main's program had taken the number without its sign is in the ledger of errors.

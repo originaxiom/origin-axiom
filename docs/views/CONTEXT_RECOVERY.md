@@ -112,8 +112,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1822 |
-| … PROVED | 1332 |
+| arcs with a verdict file | 1823 |
+| … PROVED | 1333 |
 | … NEGATIVE | 406 |
 | … OPEN | 71 |
 | … RETRACTED | 13 |
@@ -123,13 +123,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2509 |
+| harvest rows (the last number) | 2514 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2126 | PROVED | “WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the p…” |
 | B2125 | PROVED | “THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the clo…” |
 | B2124 | PROVED | “LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-…” |
 | B2123 | PROVED | “WHICH LETTER COMES NEXT: IF THE RECORDS ARE TO SAY BY THEMSELVES HOW LIKELY THEIR HISTORY WAS, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): if how likely a stretch of history was ca…” |
@@ -141,7 +142,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2117 | PROVED | “ONE'S OWN KIND IS MET NOW AND THEN WHERE THE WORLD HAS TWICE AS MANY DIRECTIONS AS ONE'S TRAIL (known in its parts; data-free): ways that go straight on a surface, sheets in four directions, things of three directions i…” |
 | B2116 | PROVED | “IF MATTER IS ITS OWN OPPOSITE, FIVE LETTERS AND FOUR DIMENSIONS ARE NOT THE ONLY ANSWER (data-free; found by a cold reader of Review 102): for one field of matter in all products of N letters that is its own opposite, o…” |
 | B2115 | PROVED | “REVIEW 102 ENTERED: SEVENTEEN OF THE NINETEEN PLANTED FAULTS CAUGHT BY SIX COLD READERS, SOME FORTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND FIFTEEN IN ITS TOOLS HANDED TO THE BUILDER; A READER WHO WAS GIVEN THE ARGUME…” |
-| B2114 | PROVED | “A CROWD ASKED WITH A HISTORY'S OWN SIZES COMES DOWN TO TWO WEAVINGS (its parts known; data-free): in the space of a history a ring and what the run makes of it are one ring and equally large, so a crowd that counts by t…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -192,6 +192,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)”
 - “S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)”
 - “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
 - “S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)”
@@ -199,11 +200,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)”
 - “S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)”
 - “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
-- “S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312i).** **A correction:** two of the SM seat's eight numbers on where the sign is heard were wrong by much, and it found that itself by another road (row 2509); no sentence that rests on them changes. That three waves join in one way at most is proved without a cut (row 2507). *If matter carries a direction no add ever costs a minus* (sm3, B2124, section 7). One way into the crowd does not go (P-975). Awaited: the closed line (M24), agy-002 (M187). *No measured number anywhere.* 0 of 19.”
+“LATEST (2026-12-27, S312j).** **What a crowd adds up to one step past its law of rest** (the physical seat, row 2512; made again by main without graphs; a dated note in B2111). Its claim on a surface that is curved by its own fluctuations, under a law that is put in, holds where the web seat has checked it (row 2514). **The long relation is being prepared as a question to nature, at the author's word; nobody looks before the author is asked again** (P-952; B2126: what is ours in it is the ratio of the two small shares, and one side for both light partners). sm2 and sm3 have it to break (M80, M87). The SM seat's corrected numbers stand on two roads each, and five others have larger errors (r…”
 
 ## Completeness (nothing skipped silently)
 

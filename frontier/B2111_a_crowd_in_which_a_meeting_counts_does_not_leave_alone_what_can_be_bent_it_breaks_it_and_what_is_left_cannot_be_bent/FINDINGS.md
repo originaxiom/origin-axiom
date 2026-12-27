@@ -92,6 +92,14 @@ The surface with a hole and three points where it is folded, three times over th
 2. For this line: three ticks have three lengths that can be bent, and an evenly curved history has none (B2080). Whether what goes round there does the same to the three lengths is asked (P-964). *[2026-12-26: sm3 has laid the two side by side (M67, row 2406). In the main thing it does: what can be bent does not stay, and in both a short way counts for more than a long one. But there it is settled which of the three grows, by the axis and by the turn of space; it ends with one long step and two short ones, of whose two ratios one comes to rest, at 5.4 to 1; and more matter would turn it round. A likeness of shape, and no theorem that joins the two.]*
 3. *It is known in books as a trouble* that what can be bent does not stay where one wants it, if anything pushes. Here it is no trouble. It is how the free numbers go.
 
+## Dated note, 2026-12-27: what comes one step after the law of rest
+
+*The physical seat's (row 2512), made again by main in another way.* The law of rest is what a crowd does when it is large. One step further there is a number that does not grow with the crowd. Let there be finitely many kinds, N large, and a cost A/N for each meeting **of two different rings,** two of one kind among them; x the numbers at rest and T = root x A root x. Then the logarithm of all that is added up is
+
+> N (sum of x + x A x / 2) + (1/2) Tr [T - log (1 + T)], and what is over goes like 1/N.
+
+*If each ring pays for meeting itself as well,* the linear part T is not there. The seat has a proof by connected graphs, where the cost is small. Main has added the crowd up outright, with no graphs, on three crowds of two kinds, two of them far outside the bound of that proof: what is over, times N, stays where it is from N = 50 to 400 (`verification/what_comes_next_in_a_crowd.py`). *It is said of finitely many kinds.* That it goes over to all rings of a surface is not shown, and the seat says so.
+
 ## What stands against it
 
 1. **Near nought it is to the first order,** with what B2109 borrows, and it hangs on that C is least where three are alike, which is computed and not proved. From K = 0.1 on it is computed, by three cuts.

@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M87 — 2026-12-27 — a card, hostile: how far is it blurred (B2126, section 3; P-952)
+
+**The author has said that the long relation may be prepared as a question,** in four steps, and that nobody looks before the author is asked again. B2126 is main's try at the first two. sm2 has the first to break; *yours is section 3, the blur.*
+
+**What is missing from the list?** It has what goes a whole way round, with the SM seat's five numbers. It names and does not reckon: the second u-kind, the second order, terms at the two points, whatever else is light on the way, and what the strengths themselves do to rho if they come from one only nearly. *Which of these can turn a no into a yes?* And: does the sentence on the sides need a history named beforehand, as main says that it does not?
+
+*Expectations first. No measured number, also not a remembered one. If you find that you know how it comes out, say that you know and not what.*
+
 ### M86 — 2026-12-27 — who hears an add is in (row 2506); and two numbers that you were given were wrong
 
 **Your line is in B2124, section 7, with your name.** That whether an add can cost a minus and whether the three is a direction or a sign are one question had not been seen.

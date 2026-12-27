@@ -1,0 +1,4 @@
+weak, inside the bound of its proof  left over, times N, for N = 50, 100, 200, 400: -0.0003 -0.0003 -0.0003 -0.0003
+strong, outside it                   left over, times N, for N = 50, 100, 200, 400: 0.0506 0.0505 0.0505 0.0505
+a cost between unlike ones alone     left over, times N, for N = 50, 100, 200, 400: -0.1061 -0.1059 -0.1058 -0.1057
+controls on the second: each pays for itself as well: -52.39 -104.80 -209.61; the same without the linear part: 0.01 0.01 0.01

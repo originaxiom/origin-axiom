@@ -1,0 +1,9 @@
+strength 0.020: the factor on rho lies between 1 -0.007 and 1 +0.020 over all five cases; for one history known to 0.0003 to 0.0051
+strength 0.040: the factor on rho lies between 1 -0.014 and 1 +0.040 over all five cases; for one history known to 0.0006 to 0.0102
+strength 0.100: the factor on rho lies between 1 -0.035 and 1 +0.101 over all five cases; for one history known to 0.0016 to 0.0255
+the sign rule: an e-kind that is off from its d-kind by the part d (in squares) keeps its side if d is larger than that
+both off by 0.05: the ratio of the shares moves by 1.0 percent if rho moves by 1; if the second alone is off by it, by 16.5
+both off by 0.10: the ratio of the shares moves by 1.0 percent if rho moves by 1; if the second alone is off by it, by 9.0
+both off by 0.30: the ratio of the shares moves by 1.0 percent if rho moves by 1; if the second alone is off by it, by 3.2
+both off by 1.00: the ratio of the shares moves by 1.0 percent if rho moves by 1; if the second alone is off by it, by 1.0
+both off by 3.00: the ratio of the shares moves by 1.0 percent if rho moves by 1; if the second alone is off by it, by 0.3

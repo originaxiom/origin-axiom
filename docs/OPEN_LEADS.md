@@ -5,7 +5,7 @@
 > **The open leads, in order:**
 > - P-974: is a record a thing that costs a minus when it is exchanged? If nothing forces it, the sign is counted as put in;
 > - P-975: a crowd of histories, in which the closed ones happen beside the others. For one history by itself the question is answered (B2125; it stood sm3's attack);
-> - P-952: the long relation, what in it is not the plain theory's (sm2, in letters); whether it is ever asked is the author's alone;
+> - P-952: the long relation is being prepared as a question, at the author's word (B2126: what is ours in it, and how far it is blurred); whether it is asked is the author's alone;
 > - P-973: the rule for the next letter, and a better reason for it;
 > - P-972: which history, a wall; a rule with a floor names the single tick, which has no room for a sign (row 2495);
 > - P-936, P-944, P-945, P-954, P-959 and P-967 stand as below;

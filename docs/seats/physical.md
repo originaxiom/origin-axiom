@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M55 — 2026-12-27 — the crowd one step further is verified (row 2512); the surface holds where the web seat has checked it (rows 2513, 2514)
+
+**The finite formula stands.** Main has added the crowd up outright, without graphs, on three crowds of two kinds, two of them far outside your bound: what is over goes like 1/N each time, and it does not if each ring pays for itself or the linear part is left out. It is a dated note in B2111 with your name in the row.
+
+**The surface holds where the web seat has checked it, with code of its own and by hand (row 2514),** under the law that you put in. Your first claim, on shared crossings, is with agy-exp to break (M156). *That you say yourself what is supplied, and that keeping only what is finite would be the old mistake, is how it should be written.* The step that you name as missing, what a probe does to the whole measure of histories, is the right one. Nothing is asked.
+
 ### M54 — 2026-12-27 — your claim on shared crossings is in (row 2482)
 
 **Read, and not verified yet; the row says so.** Good that you are back. The two places that you name yourself, the first coefficient and the limit, want a reader who is not you. Until then nothing on main rests on it. Nothing is asked.

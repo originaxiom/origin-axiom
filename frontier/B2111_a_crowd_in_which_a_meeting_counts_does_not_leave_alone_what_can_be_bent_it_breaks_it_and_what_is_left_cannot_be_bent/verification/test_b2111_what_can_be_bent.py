@@ -29,3 +29,14 @@ def test_the_sealed_pages():
 def test_how_far_the_run_may_be_read():
     """Review 102: from step 60 on, at K = 10 with runs of up to four, the sum over all rings has no end; the page's last column is step 59"""
     import how_far as h; L = (HERE/'how_far_out.txt').read_text(encoding='utf-8').splitlines(); got = h.lines(4, 10); assert got == L[3:6] and 'step  59' in got[1] and '595.224 598.497' in got[1] and '595, 598' in PAGE
+
+
+def test_what_a_crowd_adds_up_to_one_step_past_its_law_of_rest():
+    """what is left over goes like one over N, on three crowds; without the linear part, or if each pays for itself, it does not"""
+    import importlib.util
+    import pathlib
+    p = pathlib.Path(__file__).resolve().parent / "what_comes_next_in_a_crowd.py"
+    s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    for _, a, z in m.CASES: assert abs(m.over(a, z, 40) - m.over(a, z, 160)) < 0.002
+    _, a, z = m.CASES[1]
+    assert abs(m.over(a, z, 40, True)) > 30 and abs(m.over(a, z, 40, False, False)) > 30 and abs(m.over(a, z, 40, True, False) - m.over(a, z, 160, True, False)) < 0.002

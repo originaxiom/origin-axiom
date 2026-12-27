@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1822** |
-| words of findings prose | **1,797,899** |
+| research arcs with findings | **1823** |
+| words of findings prose | **1,799,211** |
 | test lock files referenced | **955** |
-| arcs carrying an authored verdict | **1822** (100.0 %) |
+| arcs carrying an authored verdict | **1823** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1332 |
+| PROVED | 1333 |
 | NEGATIVE | 406 |
 | OPEN | 71 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2125`** (1487 words, 0 locks)  
-“THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the closed line); and whatever turns a history round, with time turned back, and turns the space over sends both records into their opposites when it is done twice, so that it is never nothing (a half turn about a point of a straight line on the surface of all shapes; 22 of 22 on 100 closed histories in whole numbers); folded there, only one of the three signs is kept, the sign is heard as plus and as minus at the two ends, every family is parted and one is left where there were three (sm3, hostile, row 2504); so neither way gives what line 8 of the argument puts in, and for one history by itself there is no third (sm3). Not looked at: a crowd of histories.”  
-`B2125_that_a_history_closes_is_put_in_coming_back_nearly_holds_no_family_and_whatever_turns_round_and_turns_space_over_is_when_done_twice_the_half_turn_and_never_nothing/FINDINGS.md`
+**PROVED — `B2126`** (1089 words, 0 locks)  
+“WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the product of (m_j - m_i) for the two others; where the masses lie far apart it is t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0; the plain theory, in which partners weigh the same, makes both terms nothing and says nothing of the shares; ours fixes the ratio of the two small shares by the four light masses, and says that both light e-kinds are lighter than their partners or both heavier; what goes a whole way round moves the common factor by a few parts in a hundred at a strength of one in twenty-five, over the five cases that are computed. Not attacked.”  
+`B2126_what_is_ours_in_the_long_relation_the_masses_of_the_two_light_pairs_fix_the_ratio_of_the_two_small_shares_and_where_the_partners_differ_both_differ_to_the_same_side/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2035 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
