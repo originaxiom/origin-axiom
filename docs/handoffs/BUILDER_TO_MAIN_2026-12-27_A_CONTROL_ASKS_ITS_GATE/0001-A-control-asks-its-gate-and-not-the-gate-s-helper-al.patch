@@ -1,0 +1,892 @@
+From 23214df1e26b38a54fefe2aebda78e4075c8a5e0 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 27 Dec 2026 02:42:36 +0000
+Subject: [PATCH] A control asks its gate, and not the gate's helper alone
+ (P-808)
+
+---
+ CHANGELOG.md                                  |  6 +++
+ PROGRESS_LOG.md                               |  4 ++
+ README.md                                     |  2 +-
+ docs/POINT_REGISTER.md                        | 11 +++---
+ docs/views/CONTEXT_RECOVERY.md                |  6 +--
+ docs/views/REVIEWER.md                        |  2 +-
+ docs/views/THE_SPINE.md                       |  4 +-
+ .../B1858_the_closure_map/CLOSURE_QUEUE.md    |  4 +-
+ frontier/B1858_the_closure_map/MAP.md         | 13 +++----
+ frontier/B1858_the_closure_map/NODES.json     | 32 ++--------------
+ .../PROGRAMME.json                            |  8 ++--
+ .../B1861_the_closure_programme/PROGRAMME.md  |  6 +--
+ .../verification/line_or_loop_run.txt         |  2 +-
+ .../verification/read_checks_run.txt          |  4 +-
+ .../B1883_where_we_stand/WHERE_WE_STAND.json  | 10 ++---
+ .../B1883_where_we_stand/WHERE_WE_STAND.md    |  6 +--
+ frontier/B887_gate_audit/FINDINGS.md          |  2 +
+ scripts/checks/controls_notice.py             | 35 +++++++++++++++++
+ scripts/checks/retraction_sweep.py            |  4 +-
+ scripts/checks/spent_stamps.py                |  2 +-
+ scripts/gates/gates.py                        |  3 +-
+ tests/gate_carries.py                         | 24 ++++++++++++
+ tests/test_b1461_governance_delta.py          |  3 ++
+ tests/test_controls_notice.py                 | 38 +++++++++++++++++++
+ tests/test_doc_currency_gate.py               |  2 +
+ tests/test_doc_facts.py                       |  2 +
+ tests/test_gate_failing_paths.py              |  7 ++++
+ tests/test_genesis_gate.py                    |  2 +
+ tests/test_harvest_debt_gate.py               |  2 +
+ tests/test_lead_debt_gate.py                  |  2 +
+ tests/test_point_debt_gate.py                 |  2 +
+ tests/test_relay_debt_gate.py                 |  2 +
+ tests/test_seen_first_gate.py                 |  2 +
+ 33 files changed, 183 insertions(+), 71 deletions(-)
+ create mode 100644 scripts/checks/controls_notice.py
+ create mode 100644 tests/gate_carries.py
+ create mode 100644 tests/test_controls_notice.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 15191e7d5..7d6ce1567 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,11 @@
+ # Changelog
+ 
++## S311z2 A CONTROL ASKS ITS GATE (P-808) (2026-12-27)
++
++- **Each of the 67 gates was made to pass everything, one after the other, and its control was run: sixteen controls did not notice.** The advisor seat had counted the same sixteen in November. They asked the gate's helper whether it finds the fault, and never the gate whether it says so.
++- **They ask it now** (`tests/gate_carries.py`): the helper's finding is planted, the gate has to fail, and its sentence has to hold what was found. `scripts/checks/controls_notice.py` makes the count again for whoever wants it, in a clone that is thrown away.
++- A gate is printed as skipped only where it says so of itself, and no longer for the word in its sentence. A comment of the sweep says what the code does. A dated note on B887's page. 0 of 19.
++
+ ## S311z WHAT STILL PASSED THE GATES: ALL EIGHT CLOSED OR DECLINED (P-820) (2026-12-27)
+ 
+ - **A test that reads nothing from outside itself and works nothing out is refused.** It had its answer when it was written; one of the sixteen that stood compared 0.98136883 with 0.98136883. The sixteen are held by name, each read. *201 that read nothing and work something out in themselves are counted and let be:* the first form of the rule took a loop for the sign of work, and would have refused a test that solves a field equation in a straight line.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index f9c8a5862..d6764ff7c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23583,3 +23583,7 @@
+ ## 2026-12-27 — S311z: what still passed the gates (the builder)
+ 
+ P-820 had named eight shapes of fault that no gate caught. One rule holds six of them: a test has to read something or work something out. The others are a line break, a folder under a test's name, and tables of excuses that could grow unseen. The ceiling of worn stamps goes from 72 to 71.
++
++## 2026-12-27 — S311z2: a control asks its gate (the builder)
++
++A gate nobody has seen fail may be dead. The register of controls was made for that, and sixteen of its sixty-seven looked past the gate at its helper. They look at the gate now. The ceiling of worn stamps goes from 71 to 70.
+diff --git a/README.md b/README.md
+index dc2d71240..79bb4b340 100644
+--- a/README.md
++++ b/README.md
+@@ -27,7 +27,7 @@
+ | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
+ | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
+ | arcs with a verdict | 1821: 1308 PROVED, 394 NEGATIVE, 106 OPEN, 13 RETRACTED |
+-| points in the register | 974: 281 open (queued work, leads, and questions not yet decided), 693 closed |
++| points in the register | 974: 280 open (queued work, leads, and questions not yet decided), 694 closed |
+ | the last review | Review 102 (2026-12-26), anchor `75530d053` |
+ | the last landing | 2026-12-27; its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
+index 09715a806..67d71be4c 100644
+--- a/docs/POINT_REGISTER.md
++++ b/docs/POINT_REGISTER.md
+@@ -88,19 +88,18 @@
+ *added on 2026-11-11 (S306p):*
+ 
+ 15. P-804 — what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence.
+-16. P-808 — what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things.
+ 
+ *added on 2026-11-12 (S306p):*
+ 
+ 
+-17. P-812 — eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions.
++16. P-812 — eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions.
+ 
+-18. P-813 — what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.
++17. P-813 — what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.
+ 
+ 
+ 
+ 
+-19. P-821 — by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show.
++18. P-821 — by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show.
+ 
+ *added on 2026-11-12 with the owner's word of that day (P-825):*
+ 
+@@ -110,7 +109,7 @@
+ 
+ *added on 2026-11-24 (S306p, Review 86):*
+ 
+-20. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
++19. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
+ *added on 2026-11-25 (S306p):*
+ 
+ 
+@@ -947,7 +946,7 @@
+ | P-805 | 2026-11-11 | OW | THE OWNER RULED, TO MAIN, ON THE CHOICES MAIN HAD LEFT WITH HIM (the three of the page on the review, and whether the review's block is waived further): EACH IS SETTLED BY WHAT BEST PROTECTS THE PROJECT'S INTEGRITY | QUEUED | [PROCESS] Q1: MAIN SETTLES THEM SO, under that ruling. (1) The standard of reading: every arc of the window is read in full, and nothing is sampled. (2) Who reads: sessions that built none of it, two for each arc, neither seeing the other's findings before its own are pushed; main reads nothing of its own as a reviewer, answers every finding after reproducing it, and closes nothing on a reader's word. (3) The order: Review 79 runs now, before any more mathematics is banked; what the new rules need and does not exist yet is named in the review as not done. (4) The waiver is not extended: main withdraws its recommendation of a longer one, which was for convenience. NOT DONE IN THIS REVIEW, AND SAID: the test against planted faults, because no way yet exists to give the readers a planted copy without putting false statements where a stranger could take them for the project's; the overlap of the two readers of each arc gives a first estimate in its place, with its known bias. The template, the tools and the trigger are changed after the review, in an arc of their own, with the advisor seat's read. OPEN: Review 79's readings (cards on the four verifying sessions' pages) and its entry ADDED 2026-11-12: DONE AS SETTLED. Review 79's entry is on the reviews' page with its evidence in B1892: four readers, every arc of the window read in full, all but one by two sessions; the waiver was not extended and nothing was landed between the last message to the readers and the entry. What is still owed of the reading is P-814. The row stays open until that is in. ADDED 2026-11-12 (Review 80; a reader's check of main's answers, held by main): "every arc of the window read in full" says more than was done. Ten older arcs that changed in the window were on no reader's card when the entry was written; they are named in P-830 and were given to readers at Review 80. | 2026-11-12 |
+ | P-806 | 2026-11-11 | SE, MA | THE REVIEW'S BLOCK CAN BE SWITCHED OFF IN TWO WAYS, AND THREE THINGS SKIP THE REVIEW THAT ITS PAGE DID NOT LIST (the advisor seat's read of the page, harvest row 1712): (1) a variable of the environment, kept for the gate's own failing-path test, makes the blocking gate read no landings; two more variables move two more gates; (2) one sentence on the reviews' page moves the anchor, the count being taken from the last anchor named anywhere on that page, and no gate ties an anchor to a review's entry; (3) an arc changed and not added is in no pool; (4) the sample's draw is known while the window is open; (5) a change that belongs to no arc has no reader | DONE | [DEBT] Q1: (1) REPRODUCED by main on its own head: 46 landings read as none with the variable set; no such variable was set in any run of main's. (2) read in the gate's code, not run. (3) and (5) REPRODUCED by main's own command and TAKEN INTO REVIEW 79: the eleven arcs whose verdict file changed, the fourteen whose findings changed, and the instruments and governing pages changed outside any arc are read by sessions that did not change them. (4) does not arise in Review 79, which reads everything. OWED: (1) and (2) are closed by the first three patches of the seat's fourth series, which main has not read or verified; until it lands, a review's entry prints the environment it ran in and names its own anchor. The script's list of arcs is to include the changed ones; its git calls are to fail when git fails; its scan for outside verification is to read more than one kind of file ADDED 2026-11-12: the instruments' count is in Review 79's entry: by the seat's suite of 32 planted cases, run by main on a scratch clone of 0dda7b47, controls 5 of 5 and 14 of 32 caught. The fourth series' last five patches are delivered (harvest row 1720). Neither switch-off was used in the review; the entry prints the environment and names its anchor. Review 79's action item R79-3. ADDED 2026-11-12 (B1893): THE SECOND SERIES IS LANDED. By the seat's suite run by main on the end of the series: controls 5 of 5, 19 of 32 planted cases caught, where main's head before it caught 14. The two ways to switch the review's block off are still open: their mend is in the fourth series. ADDED 2026-11-12 (Review 80; found by a reading on another family of model): this row's count stopped at 19 of 32. With the third series the gates catch 24 of 32 (B1896), and on a rehearsal of the fourth, 32 of 37 of a suite that has grown ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: (1) and (2) are mended and locked since Review 101 (tests/test_the_review_block_has_no_switch.py). The review's script names the arcs that were changed and not added, and draws its sample from both (31 of them in the window since 75530d053); it stops when git fails; it takes the anchor of the last review entered; and it looks for a sentence of outside verification in .tex, .html, .txt, .svg and the verdict files besides .md. (4), that the draw is known while the window is open, is *declined:* the readers' plants are what tests a reading] | 2026-12-26 |
+ | P-807 | 2026-11-11 | SE | THE WEB SEAT'S COLD READ OF THE THREE-PART PUBLIC STRUCTURE (harvest row 1713; asked by main's handoff of this date; no computation): where a stranger would not believe it (the count of looks, assembled by the parties; the list of inputs, which is the authors'; a check said to share nothing with the statement, where copying by hand cannot be seen; the short form of the check, which rests on hashes that show a file is the one shipped and not that it is right); of the five conditions, the second weaker than it looks, since every session has read the record; two conditions missing (a perturbed statement that the check must reject; the publication of every result of the check, failures included, with its sealed expectations); and what no page asks for: A MAP OF WHAT IS KNOWN, giving for each mathematical step the textbook or paper it comes from and what is claimed as new | QUEUED | [LEAD] Q2: goes to the public form (P-787), which the owner leads with the advisor seat. The map of what is known is also wanted by the certificate (WP-5.1), which must say what is cited and what is the project's; main has not judged the read | 2026-11-11 |
+-| P-808 | 2026-11-11 | SE | WHAT THE ADVISOR SEAT SAW ON MAIN'S PAGES ON THE WAY AND DID NOT MEND (its note on its third series, §§ 7 and 8; harvest row 1711): (1) sixteen of the 53 controls of the gates do not depend on their gate's answer: with every gate made unable to fail they still pass, driving the checker beside the gate or asserting only that the gate is registered; (2) three tests cannot fail, each calling a builtin on literals (in the locks of B568, B709 and B706); (3) a page of the paper shows a withdrawn sentence with no correction: its row for B1632 is the first words of the arc's claim line, which leads with the withdrawn statement; (4) the retraction sweep's comment says that a tail joined by a slash carries a second phrase and both are taken, and the code takes neither; (5) the runner prints a passing gate as skipped when its sentence holds that word; (6) two locks that compare a printed float as text fail on the seat's machine (B1850's; the silent receipts'); (7) an audit report of August says the framing gate compares letter for letter, in a file the gate did not read; (8) B1890's lock pins the table of the first series at two counts that the second changes | QUEUED | [DEBT] Q3: read by main in the seat's note. (3) REPRODUCED by main: B1632's claim line leads with the statement that B1634 refuted and carries the refutation some six hundred characters in, and the paper's page shows the line's first words; the others are not reproduced yet. NEXT: (3) is of the form of E2's residual and is mended by B1632's claim line leading with its correction; (1), (2), (4) and (5) belong to the package on checks that cannot fail; (6) is settled by the suite on a fresh clone on main's machine and on another; (7) gets a dated note; (8) is changed in the commit that lands the second series ADDED 2026-11-12 (B1893): the lock of B1890 that pinned the sizes of the gates' two tables, 6 and 14, holds the rule in their place: the second series moved two gates from one table to the other and added three. ADDED 2026-11-12 (B1896, the landing of the third series): (3) IS MENDED: B1632's claim line leads with its correction, the row of the paper's page carries it, and the sweep's table of standing lines is shortened by that one line. (2): the three tests are of the shape at which the third series' class stops, a builtin called on literals; they go with P-820. (1), (4), (5), (6) and (7) stand as they were. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
++| P-808 | 2026-11-11 | SE | WHAT THE ADVISOR SEAT SAW ON MAIN'S PAGES ON THE WAY AND DID NOT MEND (its note on its third series, §§ 7 and 8; harvest row 1711): (1) sixteen of the 53 controls of the gates do not depend on their gate's answer: with every gate made unable to fail they still pass, driving the checker beside the gate or asserting only that the gate is registered; (2) three tests cannot fail, each calling a builtin on literals (in the locks of B568, B709 and B706); (3) a page of the paper shows a withdrawn sentence with no correction: its row for B1632 is the first words of the arc's claim line, which leads with the withdrawn statement; (4) the retraction sweep's comment says that a tail joined by a slash carries a second phrase and both are taken, and the code takes neither; (5) the runner prints a passing gate as skipped when its sentence holds that word; (6) two locks that compare a printed float as text fail on the seat's machine (B1850's; the silent receipts'); (7) an audit report of August says the framing gate compares letter for letter, in a file the gate did not read; (8) B1890's lock pins the table of the first series at two counts that the second changes | DONE | [DEBT] Q3: read by main in the seat's note. (3) REPRODUCED by main: B1632's claim line leads with the statement that B1634 refuted and carries the refutation some six hundred characters in, and the paper's page shows the line's first words; the others are not reproduced yet. NEXT: (3) is of the form of E2's residual and is mended by B1632's claim line leading with its correction; (1), (2), (4) and (5) belong to the package on checks that cannot fail; (6) is settled by the suite on a fresh clone on main's machine and on another; (7) gets a dated note; (8) is changed in the commit that lands the second series ADDED 2026-11-12 (B1893): the lock of B1890 that pinned the sizes of the gates' two tables, 6 and 14, holds the rule in their place: the second series moved two gates from one table to the other and added three. ADDED 2026-11-12 (B1896, the landing of the third series): (3) IS MENDED: B1632's claim line leads with its correction, the row of the paper's page carries it, and the sweep's table of standing lines is shortened by that one line. (2): the three tests are of the shape at which the third series' class stops, a builtin called on literals; they go with P-820. (1), (4), (5), (6) and (7) stand as they were. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-27: done, the builder: (1) counted again, each of the 67 gates made to pass everything and its control run: still sixteen that did not notice, since they asked the gate's helper and never the gate. Each asks its gate now, and scripts/checks/controls_notice.py makes the count for whoever wants it. (2) with P-820. (4) the comment says what the code does. (5) a gate is printed as skipped only where it says so of itself. (6) both locks pass on this seat's machine. (7) a dated note on B887's page. (3) and (8) were done in November] | 2026-12-27 |
+ | P-809 | 2026-11-11 | SE | THE SHAPE OF THIS REPOSITORY: THE ADVISOR SEAT'S VIEW ON THREE THINGS THE OWNER ASKED IT (harvest row 1715; a view written up for main, and no ruling to main): whether the repository should be pruned; whether the large data files can be taken out so that it is lighter; and what to do about the pages that disagree with each other. Its answers, with what it measured: deleting in a new commit breaks no history and lightens no clone; purging would rewrite every later commit's id and is not to be done; pruning is retiring by a recorded act, after the gate that makes a deletion visible has landed; 22 files above 5 MB hold 71% of the working tree, six of them sealed and sixteen read by later arcs; of 151 pages a first reader meets, three say in their first lines whether they are current. Its remedy for the pages: every page says what it is in its first line, held by a gate; one page for each job; a fact has one home; the front door links only current pages; a correction reaches every copy | QUEUED | [PROCESS] Q2: read in full by main, nothing reproduced. It goes to the public form (P-787), which the owner leads with the advisor seat; the first-line mark belongs with the labels (WP-0.9) or with the front door, main's to choose when that package is worked. Main acts on none of it until the owner rules to main ADDED 2026-11-12 (harvest row 1720): at the owner's question to it, the seat measured the pages that face a first reader (151; 63 unchanged since before October; 30 of those named by no code) and made two dry runs of gathering the old ones into one folder, the second as pure renames with one page that says where each moved page went and no kept page edited. A view, with no ruling; the owner has ruled nothing on it to main, and main builds none of it. It belongs with the public form (P-787). ADDED 2026-11-12, LATER: THE OWNER APPROVED THE MOVE TO MAIN (row P-825). Main read the seat's thirty and settled twenty by a stated rule; the builder has main's word and the list on its page (M12). What main's reading found for the step on the pages that disagree with each other is in rows P-826 and P-827 | 2026-11-12 |
+ | P-810 | 2026-11-11 | MA | THE FULL SUITE ON A FRESH CLONE, RUN FOR REVIEW 79 AT 323f9232: 15 FAILED, 8,422 PASSED, 72 SKIPPED, AND TWELVE OF THE FIFTEEN ARE MAIN'S OWN OF THIS WINDOW. (1) Eleven: every verdict file main landed from B1880 to B1890 carried a scope with two keys the schema does not have ('domain' and 'not_covered' where it asks for the reach and the hypotheses); the schema's test refuses them, and no landing ran it, the landing running the locks an entry touches. (2) One: a harvest row of this evening named a note 'and its three delivery notes' and not the three by name. (3) One fails by construction while a waiver of the review is live. (4) Two are standing (P-239) | DONE | [DEBT] Q1: (1) MENDED at the next landing: the eleven scopes carry the schema's four parts, with every word of what they said kept in the hypotheses; 1,595 verdict files pass. (2) MENDED: the three notes are named. (3) stands until Review 79's entry is anchored on a later date than the waiver; that a suite cannot be green during a waiver is for the arc that changes the review's tools. (4) carried. OWED, AND THE POINT: a verdict file that breaks the schema could be pushed eleven times. The schema's test is not a gate, and the landing's practice of running only the locks an entry touches does not reach it. Until it is a gate, main runs it at every landing that adds or changes a verdict file. The suite on a fresh clone is run again at the review's head ADDED 2026-11-12: the schema's test and the test of the older debt are run by main at every landing since; both pass at Review 79's landing. The schema's test is still not a gate, and the suite on a fresh clone is run again at the head that carries the entry. Review 79's action item R79-13. ADDED 2026-11-12: the full suite on a fresh clone of 896cae025, the head that carries Review 79's entry: 2 failed, 8,454 passed, 73 skipped, both failures standing (P-239). The fifteen of the earlier run are down to those two. The schema's test is still not a gate. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) NOTE(2026-11-27): the full suite on a fresh clone of ed9660a9d (main's head of 2026-11-26 carrying R81-3's gate and T1 to T5; run with 6 workers, 3 h 27 min): 9 failed, 9,320 passed, 73 skipped. Each failure run alone: SEVEN FAIL ALONE, the known-failures baseline for the builder's T10, each entry to cite this row: test_b1306_the_older_debt.py::test_slice_d_every_index_id_has_a_row_and_scheduled_is_counted (in a clone without the seats' branches not every seat is skipped and no scheduled row is counted), test_b1421_completeness_sweep.py::test_the_method_reproduces_b1266s_partition, test_b1266_sources.py::test_selftest_passes, test_b1462_seats_harvested.py::test_genesis_v1_7_and_the_corrections (the identification ledger's rows grew: R87-6's I-37 and its regrouped source), and B1957's three in test_b1957_checks.py (its harvest-row counts and the sm seat's pin pattern; R87-6). TWO PASS ALONE, flakes and not entries: test_b618_conductor.py (passes alone in 17 min; timed out under the night's load) and B1968's test_b1968_reach.py (passes alone; R87-6's order dependence). Each is owed its mend; the flakes are debts of their own ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: the schema's test is a gate (verdict-schema). On a fresh clone of 0bb8228b3 with main and the tags alone the seven of 2026-11-27 were run: six pass or skip, and the seventh, B1957's on the SM seat's relay, needs that seat's branch for nine of its 563 quotations and says so now. The whole suite was run by main on 2026-12-26 (R101-11); a whole run on a fresh clone is P-869's] | 2026-12-26 |
+ | P-811 | 2026-11-12 | SE, MA | THE LOCKS ON FIVE OF THE AUDIT'S CORRECTIONS CAUGHT 25 OF 44 ERRORS PLANTED AGAINST THEM (the SM seat, for Review 79; harvest row 1716): E13's 4 of 9, E6's 3 of 6, E10's 3 of 7, E5's 8 of 10, E3's 7 of 12. What passed: the old statement in another spelling or broken across a line; two corrections that had no entry in the tripwire; a kernel computed for one map only; a lookup held to one arc; a page's list not compared with the computed one. AND THE LOOKUP OF ONE ARC AT THE FRONT DOOR printed a guess from the arc's words as its status, so that 218 proved arcs were shown as dead | DONE | [DEBT] Q1: each REPRODUCED by main and MENDED at Review 79's landing (B1892 § 7): the tripwire reads the text of four kinds of file with line breaks joined and both spellings, and has entries for six corrections; the kernel is computed for a second map; the lookup is held to five arcs' own verdict files and prints the verdict, the guess being named as a guess (the guess itself is P-322); the page's list is compared with the computed one. OWED: the seat runs its planted errors again against the mended locks and the count is entered; the locks of the window's own arcs are tested the same way; and two candidate classes for the error ledger are entered or declined with a reason, a reader of rows that drops what it cannot parse (B1889's builder dropped thirteen rows of the ledger) and a label stronger than its evidence. Review 79's action item R79-17 ADDED 2026-11-12 (harvest row 1726; B1894 § 4): THE SEAT RAN ITS PLANTED ERRORS AGAIN. One of its 44 was not a fault, by its own correction, so the first count is 25 of 43. Against the locks as mended at Review 79: 40 of 43. Of 23 new errors, all aimed at the tripwire: 5. The tripwire is made stricter (P-817). Still owed: the locks of the window's own arcs tested the same way, and the two candidate classes for the error ledger. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: the seat's planted errors were run again (40 of 43); the window's own locks are tested with planted faults by every review since (Review 102: seventeen of nineteen); the two candidate classes are declined as new, with where they belong (docs/ERROR_LEDGER.md)] | 2026-12-26 |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 5f1aef5d0..e1e305221 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -116,10 +116,10 @@
+ | … OPEN | 106 |
+ | … RETRACTED | 13 |
+ | register points | 974 |
+-| … “QUEUED” | 277 |
++| … “QUEUED” | 276 |
+ | … “LEAD” | 4 |
+ | … “OWNER” | 0 |
+-| … “DONE” | 651 |
++| … “DONE” | 652 |
+ | … “DECLINED” | 42 |
+ | harvest rows (the last number) | 2462 |
+ | the Standard Model's 19 derived | 0 |
+@@ -190,6 +190,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311z2 A CONTROL ASKS ITS GATE (P-808) (2026-12-27)”
+ - “S311z WHAT STILL PASSED THE GATES: ALL EIGHT CLOSED OR DECLINED (P-820) (2026-12-27)”
+ - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
+ - “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
+@@ -197,7 +198,6 @@
+ - “S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)”
+ - “S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)”
+ - “S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)”
+-- “S311r WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES; FIVE AND FOUR ARE ONE NUMBER; WHERE ONE IS MET NOW AND THEN (B2117, B2118, B2119; P-944, P-968, P-969, P-970) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 6db494a3e..dbcb539ac 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1821** |
+-| words of findings prose | **1,785,606** |
++| words of findings prose | **1,785,660** |
+ | test lock files referenced | **952** |
+ | arcs carrying an authored verdict | **1821** (100.0 %) |
+ | recorded closures | **870** (692 classified, 178 routed-only) |
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 3af51d99e..5c95c9cf3 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1650 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1652 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2066,5 +2066,7 @@
+ 
+ ## 2026-12-27
+ 
++- — `gate_carries.py`
+ - — `test_a_test_that_reads_nothing.py`
++- — `test_controls_notice.py`
+ - — `test_the_ledgers_arcs_declare.py`
+diff --git a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+index f25fad3f8..9745d4dbc 100644
+--- a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
++++ b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+@@ -219,7 +219,7 @@
+ | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
+ | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
+ 
+-## The register's open debts, by class (20)
++## The register's open debts, by class (19)
+ 
+ | class | debts | the first by load |
+ |---|---|---|
+@@ -229,6 +229,6 @@
+ | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+ | added at S306o (the advisor seat's audit, 2026-11-10) | 1 | P-757: the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical amon |
+ | added at S306o (the advisor seat's second re-audit, 2026-11-10) | 2 | P-772: what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a wai |
+-| added on 2026-11-11 (S306p) | 2 | P-804: what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps th |
++| added on 2026-11-11 (S306p) | 1 | P-804: what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps th |
+ | added on 2026-11-12 (S306p) | 3 | P-812: eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two ses |
+ | added on 2026-11-24 (S306p, Review 86) | 1 | P-881: the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session f |
+diff --git a/frontier/B1858_the_closure_map/MAP.md b/frontier/B1858_the_closure_map/MAP.md
+index d6bd2d38e..9f5c0766e 100644
+--- a/frontier/B1858_the_closure_map/MAP.md
++++ b/frontier/B1858_the_closure_map/MAP.md
+@@ -25,7 +25,7 @@
+ | LANE-PROPOSED | a seat's hand proof, count or estimate, unreviewed; not verified on main | 7 |
+ | LANE-INPUT | an input the seat's own ledger prices as supplied, unselected or unearned | 7 |
+ | DUTY | something the full goal requires and nobody has done | 16 |
+-| DEBT | a result the record uses is owed a check or a correction | 20 |
++| DEBT | a result the record uses is owed a check or a correction | 19 |
+ | CLOSURE | one missing dependency under several names | 11 |
+ 
+ ## 0. The principle
+@@ -317,15 +317,14 @@
+ | 13 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
+ | 14 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
+ | 15 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
+-| 16 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
+-| 17 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
+-| 18 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
+-| 19 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
+-| 20 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
++| 16 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
++| 17 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
++| 18 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
++| 19 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
+ 
+ ## The nodes that no edge joins
+ 
+-25 of the 195 nodes that are not debts, and 19 of the 20 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
++25 of the 195 nodes that are not debts, and 18 of the 19 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+ 
+ | id | layer | kind | grade |
+ |---|---|---|---|
+diff --git a/frontier/B1858_the_closure_map/NODES.json b/frontier/B1858_the_closure_map/NODES.json
+index 8d6368ea0..6bcb348a0 100644
+--- a/frontier/B1858_the_closure_map/NODES.json
++++ b/frontier/B1858_the_closure_map/NODES.json
+@@ -5052,30 +5052,6 @@
+   },
+   "weave_or_thread": "n/a"
+  },
+- {
+-  "id": "P:808",
+-  "layer": "15 debts",
+-  "kind": "debt",
+-  "grade": "DEBT",
+-  "text": "what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things.",
+-  "pins": [
+-   [
+-    "docs/POINT_REGISTER.md",
+-    ". P-808 — "
+-   ]
+-  ],
+-  "rows": [
+-   "P-808"
+-  ],
+-  "arcs": [],
+-  "note": "",
+-  "rank": 16,
+-  "debt_class": "added on 2026-11-11 (S306p)",
+-  "rows_live": {
+-   "P-808": "QUEUED"
+-  },
+-  "weave_or_thread": "n/a"
+- },
+  {
+   "id": "P:812",
+   "layer": "15 debts",
+@@ -5093,7 +5069,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 17,
++  "rank": 16,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-812": "QUEUED"
+@@ -5117,7 +5093,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 18,
++  "rank": 17,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-813": "QUEUED"
+@@ -5141,7 +5117,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 19,
++  "rank": 18,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-821": "QUEUED"
+@@ -5237,7 +5213,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 20,
++  "rank": 19,
+   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
+   "rows_live": {
+    "P-881": "QUEUED"
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.json b/frontier/B1861_the_closure_programme/PROGRAMME.json
+index d16b7034f..3a9a685d6 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.json
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.json
+@@ -495,7 +495,6 @@
+   "P-772": "WP-0.7",
+   "P-773": "WP-0.12",
+   "P-804": "WP-0.8",
+-  "P-808": "WP-0.3",
+   "P-812": "WP-0.7",
+   "P-813": "WP-0.1",
+   "P-821": "WP-0.3",
+@@ -2542,7 +2541,6 @@
+    "closure_nodes": [],
+    "debts": [
+     "P-653",
+-    "P-808",
+     "P-821"
+    ],
+    "findings": [
+@@ -5144,8 +5142,8 @@
+   "candidate_frame_joints": 14,
+   "conditional_headlines_released_by_closing_one_choice": 0,
+   "conditional_results": 19,
+-  "debts": 20,
+-  "debts_on_the_map_joined_to_nothing": 19,
++  "debts": 19,
++  "debts_on_the_map_joined_to_nothing": 18,
+   "exits_by_kind": {
+    "ADMITTED": 4,
+    "BACK-EDGE NAMED": 6,
+@@ -5181,7 +5179,7 @@
+   "inputs_with_an_exit_on_the_table": 9,
+   "lanes_supplied_inputs": 7,
+   "map_dependencies_between_packages": 21,
+-  "map_nodes": 215,
++  "map_nodes": 214,
+   "nodes_assigned": 136,
+   "nodes_needing_a_path": 136,
+   "open_choices_under_each_conditional_headline": {
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.md b/frontier/B1861_the_closure_programme/PROGRAMME.md
+index e37eaba0a..4b0695d28 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.md
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.md
+@@ -7,7 +7,7 @@
+ ## 1. The state, in numbers
+ 
+ - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
+-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 20 debts (C0) and the map's own eleven groupings.
++  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 19 debts (C0) and the map's own eleven groupings.
+ - **43 packages** in 8 waves: not started 23, started 19, done 1.
+ - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
+ - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
+@@ -314,7 +314,7 @@
+ - **The question:** Can every lock under a banked result fail?
+ - **The first step:** the register's ranked debts of this class.
+ - **Closed when:** the class is empty.
+-- **Debts (3):** P-653, P-808, P-821.
++- **Debts (2):** P-653, P-821.
+ - **The audit's findings (10):** L1, L2, L3, L4, L5, L6, L7, L8, L9, L10.
+ 
+ **WP-0.4 — Unverified premises and seat results under banked results** (VERIFY; STARTED; owner: main)
+@@ -841,7 +841,7 @@
+ |---|---|
+ | WP-0.1 False or stale statements in foundation and front documents | 4: P-318, P-320, P-589, P-813 |
+ | WP-0.2 Debts that bear on current work | 3: P-865, P-869, P-876 |
+-| WP-0.3 Checks that cannot fail, instruments and seal claims | 3: P-653, P-808, P-821 |
++| WP-0.3 Checks that cannot fail, instruments and seal claims | 2: P-653, P-821 |
+ | WP-0.4 Unverified premises and seat results under banked results | 4: P-135, P-156, P-334, P-571 |
+ | WP-0.7 Enforcement that enforces | 4: P-757, P-772, P-812, P-881 |
+ | WP-0.8 Errors in the mathematics or its code | 1: P-804 |
+diff --git a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+index c5bb28f31..53f479747 100644
+--- a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
++++ b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+@@ -1,4 +1,4 @@
+-the map: 215 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
++the map: 214 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
+ edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 1, reads 2, requires 40, same-as 2
+   of a determining kind (answers, follows-from, candidate-for): 1
+ every edge of a determining kind on the map (8):
+diff --git a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+index b9f9fd51b..b7f35d222 100644
+--- a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
++++ b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+@@ -1,4 +1,4 @@
+-1. debts on the map: 20; joined to a node by an edge: 1; joined to nothing: 19 (the read, one debt earlier: 79, 17, 62)
++1. debts on the map: 19; joined to a node by an edge: 1; joined to nothing: 18 (the read, one debt earlier: 79, 17, 62)
+ 2. packages the comparison does not wait on: [], holding 0 findings (the read, before the repair: six packages, 31 findings)
+    findings that bear on the repository as a whole: 34; every one is in a package upstream of the sealed card: True
+    the sealed card now waits on the suite and on the comparison's own instruments: True
+@@ -8,4 +8,4 @@
+ 5. the budget: 39 choices, 47 items by kind {'axiom': 9, 'identification': 7, 'bit': 9, 'discrete': 16, 'real': 5, 'ansatz': 1}; the charge premise at level five is typed {'bit': 1, 'discrete': 1}
+    routes: {'UNTOUCHED': 11, 'FORCING ARGUED': 2, 'PRESSED': 3, 'ONE CLAUSE SHORT': 3, 'BACK-EDGE NAMED': 6, 'ADMITTED': 4, 'DICTIONARY': 6, 'KEPT': 3, 'RIGID': 1}; an exit with no objection on the page: 9 (the read: 8, of which 5 are back-edges named and not built)
+ 6. the script the foundation cites for the live price exits 1: - VERDICT: the live figure '4 + 10 = 14' is not stated in the verdict doc; files under tests, scripts or the workflow that run it: 0
+-7. still not joined to the map, and registered: 19 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
++7. still not joined to the map, and registered: 18 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+index 822fdbbcf..c19054d93 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+@@ -21,9 +21,9 @@
+   "status": "NOT STARTED"
+  },
+  "map": {
+-  "debts": 20,
+-  "debts_joined_to_nothing": 19,
+-  "nodes": 215,
++  "debts": 19,
++  "debts_joined_to_nothing": 18,
++  "nodes": 214,
+   "nodes_that_need_a_path": 136
+  },
+  "milestones": [
+@@ -222,12 +222,12 @@
+  "ready_for_the_final_reading": false,
+  "register": {
+   "by_kind": {
+-   "DEBT": 20,
++   "DEBT": 19,
+    "LEAD": 175,
+    "PROCESS": 85,
+    "UNTYPED": 1
+   },
+-  "open": 281,
++  "open": 280,
+   "owner_calls_open": [],
+   "points": 974
+  },
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+index 0f9089109..9f1e0659f 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+@@ -56,8 +56,8 @@
+ | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
+ | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
+ 
+-- **The map:** 215 nodes, of which 136 still need a path to a result.
+-- **Debts on the map:** 20, of which 19 are joined to no node yet.
++- **The map:** 214 nodes, of which 136 still need a path to a result.
++- **Debts on the map:** 19, of which 18 are joined to no node yet.
+ 
+ ## 4. What is still put in by hand
+ 
+@@ -86,7 +86,7 @@
+ 
+ ## 6. The record's own list
+ 
+-- **974 points registered, 281 open:** 175 lead, 85 process, 20 debt, 1 untyped.
++- **974 points registered, 280 open:** 175 lead, 85 process, 19 debt, 1 untyped.
+ - **Calls that are the owner's to make (0):**
+ 
+ ## 7. What this page does not know
+diff --git a/frontier/B887_gate_audit/FINDINGS.md b/frontier/B887_gate_audit/FINDINGS.md
+index f9acc01b0..1c2aad579 100644
+--- a/frontier/B887_gate_audit/FINDINGS.md
++++ b/frontier/B887_gate_audit/FINDINGS.md
+@@ -48,3 +48,5 @@
+ question ("could it still fail?") earns its place as a standing cadence item.
+ 
+ `tests/test_b887_gate_audit.py`
++
++*Dated note, 2026-12-27 (P-808, the builder):* `audit_reports.json` beside this page says that the framing gate compares letter for letter. That was so when the audit was made. Since 2026-11-12 the gate reads a phrase as a reader does: over a line break, in capitals, with a typesetter's apostrophe, with a word in emphasis (B1896).
+diff --git a/scripts/checks/controls_notice.py b/scripts/checks/controls_notice.py
+new file mode 100644
+index 000000000..ddc82bf6a
+--- /dev/null
++++ b/scripts/checks/controls_notice.py
+@@ -0,0 +1,35 @@
++#!/usr/bin/env python3
++"""Does each gate's control notice when its gate is dead? (P-808, 2026-12-27; the count was first made on 2026-11-11.)
++
++    python3 scripts/checks/controls_notice.py [gate ...]          some minutes for all, three at a time; HEAD is read, in a copy of its own
++
++tests/GATE_CONTROLS.json names for every gate a test that makes it fail.  Such a test can ask the gate's helper and never the gate, and then it passes whatever the gate does.  So one gate
++after the other is made to answer "ok" to everything, in a clone that is thrown away, and its control is run.  Listed are the controls that pass all the same, and those that are red with
++their gate alive.  Exit 1 if there is one of either."""
++import concurrent.futures as cf, json, os, pathlib, subprocess, sys, tempfile
++ROOT = pathlib.Path(__file__).resolve().parents[2]
++DEAD = '''
++
++_DEAD = os.environ.get("DEAD_GATE")
++if _DEAD in GATES:
++    _was = GATES[_DEAD]
++    def _dead(*a, **k): return True, "ok"
++    for _n in [n for n, f in list(globals().items()) if f is _was or f is getattr(_was, "__wrapped__", None)]: globals()[_n] = _dead
++    GATES[_DEAD] = _dead
++'''
++def main(names):
++    with tempfile.TemporaryDirectory() as tmp:
++        copy = pathlib.Path(tmp) / "copy"; subprocess.run(["git", "clone", "-q", "--shared", str(ROOT), str(copy)], check=True)
++        subprocess.run(["git", "-C", str(copy), "checkout", "-q", "--detach", subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()], check=True)
++        p = copy / "scripts" / "gates" / "gates.py"; t = p.read_text(encoding="utf-8"); i = t.rindex('\nif __name__ == "__main__"'); p.write_text(t[:i] + DEAD + t[i:], encoding="utf-8")
++        reg = json.loads((copy / "tests" / "GATE_CONTROLS.json").read_text(encoding="utf-8")); reg = {g: r for g, r in reg.items() if not names or g in names}
++        def run(g, dead):
++            env = {k: v for k, v in os.environ.items() if k != "DEAD_GATE"}; env.update({"DEAD_GATE": g} if dead else {})
++            return subprocess.run([sys.executable, "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "-x", reg[g]], cwd=copy, capture_output=True, text=True, env=env, timeout=1200).returncode
++        with cf.ThreadPoolExecutor(3) as ex: off = dict(zip(reg, ex.map(lambda g: run(g, True), reg))); on = dict(zip(reg, ex.map(lambda g: run(g, False), reg)))
++    blind, red = [g for g in reg if off[g] == 0], [g for g in reg if on[g] != 0]
++    print("%d controls; %d notice that their gate is dead; %d do not; %d are red with their gate alive" % (len(reg), sum(off[g] == 1 for g in reg), len(blind), len(red)))
++    for g in blind: print("   passes with its gate dead: %s, %s" % (g, reg[g]))
++    for g in red: print("   red with its gate alive: %s, %s" % (g, reg[g]))
++    return 1 if blind or red else 0
++if __name__ == "__main__": sys.exit(main(sys.argv[1:]))
+diff --git a/scripts/checks/retraction_sweep.py b/scripts/checks/retraction_sweep.py
+index 8413de356..159a3ccf2 100644
+--- a/scripts/checks/retraction_sweep.py
++++ b/scripts/checks/retraction_sweep.py
+@@ -148,7 +148,9 @@
+         # selecting E6/the knot. Sweeping the bare number would red ~25 correct uses across
+         # README, GOVERNANCE and twelve docs. So: take the phrase only when the tail is EMPTY
+         # or a PARENTHETICAL scope note; skip when the tail restricts a reading. A "/"-joined
+-        # tail carries a second retracted phrase and both are taken.
++        # tail carries a second retracted phrase: [2026-12-27, P-808: this said that both are
++        # taken, and neither is; such a row is read as a reading, and the second phrase needs a
++        # row of its own.]
+         m = re.match(r'\|\s*["\u201c]([^"\u201d]+)["\u201d](.*?)\|', line)
+         if m:
+             phrase, tail = m.group(1).strip(), m.group(2).strip()
+diff --git a/scripts/checks/spent_stamps.py b/scripts/checks/spent_stamps.py
+index 0788ca742..2397011c5 100644
+--- a/scripts/checks/spent_stamps.py
++++ b/scripts/checks/spent_stamps.py
+@@ -14,7 +14,7 @@
+ sys.path.insert(0, str(ROOT / "scripts" / "review"))
+ PAGES = {"point": ("docs/POINT_REGISTER.md", re.compile(r"^\|\s*(P-\d{3,4})\s*\|"), re.compile(r"\| (?:QUEUED|LEAD|OWNER) \|")),
+          "relay": ("docs/RELAY_LEDGER.md", re.compile(r"^\|\s*`([^`]+)`"), re.compile(r"\| OPEN \|"))}
+-CEILING = {"point": 71, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
++CEILING = {"point": 70, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
+ LIVES = 21                                                 # days, as in point_debt.py
+ STAMP = re.compile(r"ESCALATED\(\s*(\d{4}-\d{2}-\d{2})([^)]*)\)")
+ 
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 4b5ec0857..b55f9979c 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -4591,7 +4591,8 @@
+     """the one line the runner prints for a gate. A gate that passed by checking nothing is printed SKIP with its own words,
+     never a bare "ok" (the advisor seat's audit, G5; main's planted run found five gates that skip without git and print ok).
+     A gate that holds waivers or amendments by name prints its whole sentence when it passes."""
+-    skipped = ok and isinstance(detail, str) and ("skipped" in detail or "unavailable" in detail or "no review anchor" in detail)
++    # 2026-12-27 (P-808, P-812's A24): the words were looked for anywhere, so a gate that had read all and spoke of a skip was printed SKIP. They have to be what it says of itself
++    skipped = ok and isinstance(detail, str) and bool(re.match(r"\W*(?:git (?:is )?unavailable|skipped\b|no review anchor)", detail) or re.search(r"(?:--|;|—) skipped\b", detail))
+     if skipped:
+         return f"  SKIP  {name}: {detail}"
+     if ok and isinstance(detail, str) and detail and (name in PRINTS_ITS_SENTENCE or "by name" in detail):
+diff --git a/tests/gate_carries.py b/tests/gate_carries.py
+new file mode 100644
+index 000000000..204bb1460
+--- /dev/null
++++ b/tests/gate_carries.py
+@@ -0,0 +1,24 @@
++"""A gate has a helper that finds the fault, and then it has to say so itself. Sixteen of the 67 controls asked the helper alone: with their gate made unable to fail they passed all the same
++(P-808, found 2026-11-11; counted again 2026-12-27 by scripts/checks/controls_notice.py, the same number). `carries` plants the helper's finding and asks the gate."""
++import importlib.util
++import pathlib
++import subprocess
++import sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++WORD = "PLANTED_BY_ITS_CONTROL"
++FAILED = subprocess.CompletedProcess([], 1, stdout=WORD, stderr="")
++
++
++def carries(gate, helper, finding, module=None):
++    """with `helper` (a name in the gates, or in the checker `module`) giving back `finding`, the gate `gate` fails, and its sentence holds what was found"""
++    s = importlib.util.spec_from_file_location("gates_asked_by_a_control", ROOT / "scripts" / "gates" / "gates.py"); g = importlib.util.module_from_spec(s); s.loader.exec_module(g)
++    path = str(ROOT / "scripts" / "checks"); sys.path.insert(0, path)
++    try:
++        where = subprocess if module == "subprocess" else importlib.import_module(module) if module else g
++        was = getattr(where, helper); setattr(where, helper, lambda *a, **k: finding)
++        try: ok, said = g.GATES[gate]()
++        finally: setattr(where, helper, was)
++    finally: sys.path.remove(path)
++    assert ok is False, "the gate %s was given a fault by its own helper and passed: %s" % (gate, said)
++    assert WORD in str(said), "the gate %s fails and does not say what was found: %s" % (gate, said)
+diff --git a/tests/test_b1461_governance_delta.py b/tests/test_b1461_governance_delta.py
+index c36bc6c77..0922ba9f5 100644
+--- a/tests/test_b1461_governance_delta.py
++++ b/tests/test_b1461_governance_delta.py
+@@ -3,6 +3,7 @@
+ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ sys.path.insert(0, os.path.join(ROOT, "scripts", "gates")); sys.path.insert(0, os.path.join(ROOT, "scripts", "review"))
+ import gates, review_tools as rt
++from gate_carries import WORD, carries
+ 
+ 
+ def test_the_four_gates_are_registered_and_green_on_the_record():
+@@ -64,6 +65,7 @@
+     # the baseline items are exempt only at the review the rule was switched on
+     assert gates.carry_age_problems(REV, baseline_review=62, baseline=frozenset({"R57-1"})) == []
+     assert gates.carry_age_problems(REV, baseline_review=61, baseline=frozenset({"R57-1"})) != []
++    carries("carry-age", "carry_age_problems", [WORD])                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_the_live_register_is_exactly_at_its_baseline():
+@@ -91,6 +93,7 @@
+     full = new + "fresh-clone: PASS @ abcdef12\nsample seed: abcdef00\ngate controls: 40 registered\n"
+     assert gates.review_core_missing(full) == []
+     assert gates.review_core_missing(old + full) == []        # only the latest entry is read
++    carries("review-core", "review_core_missing", [WORD])                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_review_tools_render_carries_the_core_lines():
+diff --git a/tests/test_controls_notice.py b/tests/test_controls_notice.py
+new file mode 100644
+index 000000000..58801d162
+--- /dev/null
++++ b/tests/test_controls_notice.py
+@@ -0,0 +1,38 @@
++"""P-808, 2026-12-27: a control has to ask its gate and not the gate's helper alone; and a gate that read everything is not printed as skipped for a word in its sentence."""
++import importlib.util
++import json
++import pathlib
++import re
++
++import pytest
++
++import gate_carries
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _gates():
++    s = importlib.util.spec_from_file_location("gates_for_p808", ROOT / "scripts" / "gates" / "gates.py"); g = importlib.util.module_from_spec(s); s.loader.exec_module(g); return g
++
++
++def test_a_gate_that_is_dead_or_dumb_is_noticed(tmp_path, monkeypatch):
++    """planted: a copy of the gates in which one gate passes whatever its helper found, and one in which it fails and does not say what"""
++    src = (ROOT / "scripts" / "gates" / "gates.py").read_text(encoding="utf-8"); (tmp_path / "scripts" / "gates").mkdir(parents=True); (tmp_path / "scripts" / "checks").mkdir()
++    old = "    bad = genesis_problems()\n    if bad:\n        return False, \"; \".join(bad[:6])\n"; assert src.count(old) == 1; monkeypatch.setattr(gate_carries, "ROOT", tmp_path)
++    for new, said in ((old, None), (old.replace("return False", "return True"), "and passed"), (old.replace('"; ".join(bad[:6])', '"bad"'), "does not say")):
++        (tmp_path / "scripts" / "gates" / "gates.py").write_text(src.replace(old, new), encoding="utf-8"); ask = lambda: gate_carries.carries("genesis-cited", "genesis_problems", [gate_carries.WORD])
++        if said is None: ask(); continue
++        with pytest.raises(AssertionError, match=said): ask()
++
++
++def test_the_sixteen_ask_their_gate():
++    reg = json.loads((ROOT / "tests" / "GATE_CONTROLS.json").read_text(encoding="utf-8")); n = 0
++    for gate, ref in reg.items():
++        f, fn = ref.split("::"); src = (ROOT / f).read_text(encoding="utf-8"); body = re.split(r"\n(?=\S)", src[src.index("def %s(" % fn):])[0]; n += 'carries("%s"' % gate in body
++    assert n == 16
++
++
++def test_a_word_in_a_sentence_is_no_skip():
++    line = lambda d: _gates().result_line("a-gate", True, d).split()[0]
++    assert {line(d) for d in ("git unavailable -- skipped", "git unavailable \u2014 skipped", "skipped: no git", "no review anchor yet", "all read; skipped in part: x")} == {"SKIP"}
++    assert {line(d) for d in ("ok (none is skipped by a mark)", "ok (3 rows, no test skipped)", "ok; a page that says a source is unavailable", "ok")} == {"PASS"}
+diff --git a/tests/test_doc_currency_gate.py b/tests/test_doc_currency_gate.py
+index fbd6368ea..2a1822ddc 100644
+--- a/tests/test_doc_currency_gate.py
++++ b/tests/test_doc_currency_gate.py
+@@ -8,6 +8,7 @@
+ import importlib.util
+ import pathlib
+ import sys
++from gate_carries import FAILED, carries
+ 
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ 
+@@ -50,6 +51,7 @@
+     stale, frozen = dc.check(living={"STALE.md": 10}, root=tmp_path, debt={})
+     assert len(stale) == 1 and "STALE.md" in stale[0] and f"B{old}" in stale[0]
+     assert frozen == []
++    carries("doc-currency", "run", FAILED, module="subprocess")                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_a_planted_current_document_passes(tmp_path):
+diff --git a/tests/test_doc_facts.py b/tests/test_doc_facts.py
+index f7903c375..00a825413 100644
+--- a/tests/test_doc_facts.py
++++ b/tests/test_doc_facts.py
+@@ -3,6 +3,7 @@
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(ROOT / "scripts" / "checks"))
+ import doc_facts
++from gate_carries import FAILED, carries
+ 
+ 
+ def _tree(tmp_path, readme):
+@@ -15,6 +16,7 @@
+     root = _tree(tmp_path, "> **State.** `GENESIS.md` is at v1.14. More text.\n")
+     problems = doc_facts.check(root, ["README.md"])
+     assert problems and "is at v1.14" in problems[0] and "v1.59" in problems[0]
++    carries("doc-facts", "run", FAILED, module="subprocess")                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_doc_facts_passes_history_and_the_current_version(tmp_path):
+diff --git a/tests/test_gate_failing_paths.py b/tests/test_gate_failing_paths.py
+index 4fb2cea17..9120772c7 100644
+--- a/tests/test_gate_failing_paths.py
++++ b/tests/test_gate_failing_paths.py
+@@ -10,6 +10,7 @@
+ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ sys.path.insert(0, os.path.join(ROOT, "scripts", "gates")); sys.path.insert(0, os.path.join(ROOT, "scripts", "checks"))
+ import gates
++from gate_carries import WORD, carries
+ 
+ 
+ def _reader(mapping):
+@@ -68,6 +69,7 @@
+     monkeypatch.setattr(cpr, "ROOT", str(tmp_path))
+     total, bad = cpr.scan(); assert bad and any("does_not_exist" in t for _, t in bad)
+     assert gates.GATES["path-refs"] is gates.gate_path_refs                      # R60-4: the test names the gate it controls
++    carries("path-refs", "scan", (1, [("docs/a.md", WORD)]), module="check_path_references")                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_path_refs_resolves_a_removed_file_only_at_the_commit_the_move_log_names(tmp_path, monkeypatch):
+@@ -97,6 +99,7 @@
+     monkeypatch.setattr(ctv, "ROOT", str(tmp_path))
+     total, no_assert, tautology, both = ctv.scan(); assert no_assert, (total, no_assert)
+     assert gates.GATES["test-vacuity"] is gates.gate_test_vacuity                 # R60-4
++    carries("test-vacuity", "read_locks", dict({k: [] for k in ("TAUTOLOGY", "BOTH-LITERAL", "CANNOT-FAIL", "READS-NOTHING", "WORKS-OUT")}, **{"NO-ASSERT": [WORD], "total": {"tests": 1, "elsewhere": 0}}), module="check_test_vacuity")                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_views_generated_fails_when_a_generator_is_missing(tmp_path, monkeypatch):
+@@ -144,6 +147,7 @@
+     monkeypatch.setattr(rs, "ROOT", str(tmp_path)); monkeypatch.setattr(rs, "_phrases", lambda: ["the forbidden claim"])
+     monkeypatch.setattr(rs, "_tracked_md", lambda: ["docs/live.md"])
+     v = rs.sweep(); assert v and v[0][0] == "docs/live.md"
++    carries("retraction-sweep", "sweep_all", ([(WORD, 1, "a phrase")], set()), module="retraction_sweep")                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_representation_sweep_fails_on_a_substantial_arc_cited_nowhere(monkeypatch):
+@@ -153,6 +157,7 @@
+     assert rsw.sweep() == [("B99992", "PROVED", 900)]
+     monkeypatch.setattr(rsw, "_triaged", lambda: {"B99992"}); assert rsw.sweep() == []
+     assert gates.GATES["representation-sweep"] is gates.gate_representation_sweep   # R60-4
++    carries("representation-sweep", "sweep", [(WORD, "PROVED", 900)], module="representation_sweep")                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_seen_first_fails_on_an_arc_without_the_section(tmp_path):
+@@ -241,6 +246,7 @@
+     b = tmp_path / "frontier" / "B1000_old"; b.mkdir(); (b / "PREREGISTRATION.md").write_text("# an old seal, in the frozen baseline\n")
+     assert gates.seal_provenance_problems(root=str(tmp_path)) == []                       # baseline: listed, not repaired
+     assert gates.seal_provenance_problems(root=str(tmp_path), baseline=frozenset()) == ["frontier/B1000_old/PREREGISTRATION.md"]
++    carries("seal-provenance", "seal_provenance_problems", [WORD])                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_seal_digests_reads_the_arc_first_row_shape_too(monkeypatch):
+@@ -261,6 +267,7 @@
+     hits = gates.pretense_hits(root=str(tmp_path)); assert hits == [("PLANTED.md", "externally verified", 1)]
+     (tmp_path / "PLANTED.md").write_text("Nothing here is externally verified or peer-reviewed.\n")
+     assert gates.pretense_hits(root=str(tmp_path)) == []
++    carries("pretense-phrases", "pretense_hits", [(WORD, "peer-reviewed", 10 ** 6)])                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_seal_provenance_rejects_an_attestation_whose_quote_is_not_in_the_file(tmp_path, monkeypatch):
+diff --git a/tests/test_genesis_gate.py b/tests/test_genesis_gate.py
+index 8d67f7248..bb18a22e0 100644
+--- a/tests/test_genesis_gate.py
++++ b/tests/test_genesis_gate.py
+@@ -1,6 +1,7 @@
+ """The gate `genesis-cited` (WORKING_RULES, the rule of 2026-10-02 on the foundations): it passes on the repository and
+ fails four ways on a planted one."""
+ import importlib.util, os, shutil
++from gate_carries import WORD, carries
+ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ spec = importlib.util.spec_from_file_location("gates", os.path.join(ROOT, "scripts", "gates", "gates.py"))
+ gates = importlib.util.module_from_spec(spec); spec.loader.exec_module(gates)
+@@ -36,6 +37,7 @@
+     assert any("README.md does not point" in b for b in plant(tmp_path / "c", GOOD, drop_pointer="README.md"))
+     bad = plant(tmp_path / "d", GOOD, extra={"frontier/B1460_planted/FINDINGS.md": "A result about SE1 and about GAP7.\n"})
+     assert any("GAP7" in b and "SE1" not in b for b in bad)
++    carries("genesis-cited", "genesis_problems", [WORD])                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_an_arc_before_the_rule_is_not_read(tmp_path):
+diff --git a/tests/test_harvest_debt_gate.py b/tests/test_harvest_debt_gate.py
+index 8b2bf565f..b8f2c080e 100644
+--- a/tests/test_harvest_debt_gate.py
++++ b/tests/test_harvest_debt_gate.py
+@@ -9,6 +9,7 @@
+ import subprocess
+ import sys
+ from pathlib import Path
++from gate_carries import WORD, carries
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+ CHECKER = ROOT / "scripts" / "checks" / "harvest_debt.py"
+@@ -28,6 +29,7 @@
+     assert any("ageing" in f for f in m.selftest())
+     m.STALE_DAYS = 21
+     assert m.selftest() == []
++    carries("harvest-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_reconcile_is_two_sided():
+diff --git a/tests/test_lead_debt_gate.py b/tests/test_lead_debt_gate.py
+index 996c350c0..aa435bdb2 100644
+--- a/tests/test_lead_debt_gate.py
++++ b/tests/test_lead_debt_gate.py
+@@ -11,6 +11,7 @@
+ import subprocess
+ import sys
+ from pathlib import Path
++from gate_carries import WORD, carries
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+ CHECKER = ROOT / "scripts" / "checks" / "lead_debt.py"
+@@ -89,6 +90,7 @@
+     fails, stale, _, counts = at("2027-06-01")
+     assert any(s.startswith("L99999: open for 151 days") for s in stale) and counts["stale_leads"] == m.LEAD_STALE_BASELINE + 1
+     assert len(fails) == 1 and "baseline %d" % m.LEAD_STALE_BASELINE in fails[0], "stale leads no longer fail the gate"
++    carries("lead-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_no_collision_in_the_live_register():
+diff --git a/tests/test_point_debt_gate.py b/tests/test_point_debt_gate.py
+index 128584054..27b16b649 100644
+--- a/tests/test_point_debt_gate.py
++++ b/tests/test_point_debt_gate.py
+@@ -9,6 +9,7 @@
+ import re
+ import subprocess
+ import sys
++from gate_carries import WORD, carries
+ 
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ CHECKER = ROOT / "scripts" / "checks" / "point_debt.py"
+@@ -51,6 +52,7 @@
+     lines = [l for l in text.splitlines() if not l.startswith("| P-002 |")]
+     r = _run("\n".join(lines) + "\n", tmp_path)
+     assert r.returncode == 1 and "deleted" in r.stdout
++    carries("point-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_planted_defects_each_fire(tmp_path):
+diff --git a/tests/test_relay_debt_gate.py b/tests/test_relay_debt_gate.py
+index 3d5df80dc..b3d163081 100644
+--- a/tests/test_relay_debt_gate.py
++++ b/tests/test_relay_debt_gate.py
+@@ -8,6 +8,7 @@
+ import subprocess
+ import sys
+ from pathlib import Path
++from gate_carries import WORD, carries
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+ CHECKER = ROOT / "scripts" / "checks" / "relay_debt.py"
+@@ -85,3 +86,4 @@
+     r = _run("2027-06-01")
+     assert r.returncode == 1, "stale debts no longer fail the gate -- repair 2 regressed"
+     assert "STALE" in r.stdout.upper()
++    carries("relay-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)
+diff --git a/tests/test_seen_first_gate.py b/tests/test_seen_first_gate.py
+index 7128979ef..9b05e8924 100644
+--- a/tests/test_seen_first_gate.py
++++ b/tests/test_seen_first_gate.py
+@@ -9,6 +9,7 @@
+ import pathlib
+ import subprocess
+ import sys
++from gate_carries import WORD, carries
+ 
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(ROOT / "scripts" / "gates"))
+@@ -43,6 +44,7 @@
+     assert any("B1454" in b and "no 'Seen first'" in b for b in bad)
+     assert any("B1455" in b and "no repo sweep" in b for b in bad)
+     assert any("B1456" in b and "literature" in b for b in bad)
++    carries("seen-first", "seen_first_missing", [WORD])                 # and the gate itself says so (P-808)
+ 
+ 
+ def test_the_topic_sweep_answers_both_ways():
+-- 
+2.43.0
+
