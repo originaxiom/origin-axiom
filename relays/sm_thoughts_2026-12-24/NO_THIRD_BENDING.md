@@ -6,7 +6,7 @@
 
 1. **Open.** *On every history that comes back and stays open there is no inner way.* sm2 had this on 898 names, and a proof up to one number. The number is never nought, and the reason is short: round each edge only positive things are added.
 2. **Closed.** *By the same reason a closed odd history has just two bendings without a sign and not a third,* where those things add up to something positive. **That is so on all 637 evenly curved ones up to thirteen moves** *(02:45 UTC; here stood 517, since I had asked more than the reason needs)*.
-3. **With a sign there is no such reason.** None has a third, but the number comes as near to it as 0.016.
+3. **With a sign there is no such reason.** None has a third, but the number comes as near to it as 0.016. *(12:44 UTC: not so where the number of L's is odd. There what has the sign is the algebraic twin of what has not, and the same reason does for both: TWINS.md.)*
 
 ## 1. Open
 
@@ -38,7 +38,7 @@ The first three are sm2's. *From the group itself, without blocks,* the same on 
 
 ## 3. With a sign
 
-An edge whose loop has the sign closes with cosines instead of sines, and the sum can go either way. *Counted:* on 692 cases of open odd runs and on the 626 of closed ones up to thirteen moves the number is never nought. **But nothing forbids it:** the least is 0.014 and 0.016 (F F F F L F F L F L L L, sign 01, closed; checked with more digits). Along a row, one F and many L's with a sign, it falls with the cube of the row's length.
+An edge whose loop has the sign closes with cosines instead of sines, and the sum can go either way. *(For an odd number of L's there is a reason since 12:44 UTC, TWINS.md.)* *Counted:* on 692 cases of open odd runs and on the 626 of closed ones up to thirteen moves the number is never nought. **But nothing forbids it:** the least is 0.014 and 0.016 (F F F F L F F L F L L L, sign 01, closed; checked with more digits). Along a row, one F and many L's with a sign, it falls with the cube of the row's length.
 
 ## 4. What it is good for
 

@@ -1,0 +1,32 @@
+FL            keeps 1 sign  | volume 3.6639, traces come back to 0e+00 | loop a with sign 10: degree 2, ONLY EVEN POWERS: x^2 + (-8)
+FFFL          keeps 1 sign  | volume 7.5550, traces come back to 0e+00 | loop b with sign 01: degree 6, ONLY EVEN POWERS
+FLLL          keeps 1 sign  | volume 5.5736, traces come back to 0e+00 | loop a with sign 10: degree 4, ONLY EVEN POWERS: x^4 + (-5)x^2 + (-32)
+FFFLL         keeps 3 signs | volume 8.4288, traces come back to 0e+00 | loop b with sign 01: degree 3, odd powers too: x^3 + (-5)x^2 + (-7)x + (-2)
+FFFFFL        keeps 1 sign  | volume 11.5714, traces come back to 0e+00 | loop a with sign 11: degree 14, ONLY EVEN POWERS
+FFFLLL        keeps 1 sign  | volume 8.9552, traces come back to 0e+00 | loop b with sign 01: degree 12, ONLY EVEN POWERS
+FFLFLL        keeps 1 sign  | volume 10.0235, traces come back to 0e+00 | loop a with sign 10: degree 32, ONLY EVEN POWERS
+FFLLFL        keeps 1 sign  | volume 10.0235, traces come back to 0e+00 | loop b with sign 01: degree 32, ONLY EVEN POWERS
+FLLLLL        keeps 1 sign  | volume 6.3914, traces come back to 0e+00 | loop a with sign 10: degree 8, ONLY EVEN POWERS
+open, 1 to 6 moves: one sign kept: 8 histories, equation found for 8, only even powers in 8; three signs kept: 1, found 1, only even powers in 0 (6 s)
+FFFFFL        keeps 1 sign  | volume 6.0896, traces come back to 0e+00 | loop a with sign 11: degree 2, ONLY EVEN POWERS: x^2 + (-3)
+FLFLFL        keeps 1 sign  | volume 5.3335, traces come back to 0e+00 | loop a with sign 10: degree 2, ONLY EVEN POWERS: x^2 + (-2)
+FFFFLFL       keeps 3 signs | volume 8.2609, traces come back to 0e+00 | loop b with sign 01: degree 3, odd powers too: x^3 + (-6)x^2 + 5x + (-1)
+FFFFFFFL      keeps 1 sign  | volume 11.4049, traces come back to 0e+00 | loop a with sign 10: degree 18, ONLY EVEN POWERS
+FFFFFLLL      keeps 1 sign  | volume 6.8572, traces come back to 0e+00 | loop a with sign 11: degree 12, ONLY EVEN POWERS
+FFFFLFLL      keeps 1 sign  | volume 9.0808, traces come back to 0e+00 | loop b with sign 01: degree 18, ONLY EVEN POWERS
+FFFFLLFL      keeps 1 sign  | volume 9.0808, traces come back to 0e+00 | loop a with sign 11: degree 18, ONLY EVEN POWERS
+FFFLFFLL      keeps 1 sign  | volume 7.9627, traces come back to 0e+00 | loop a with sign 10: degree 22, ONLY EVEN POWERS
+FFFLFLFL      keeps 1 sign  | volume 10.4547, traces come back to 0e+00 | loop b with sign 01: degree 10, ONLY EVEN POWERS
+FFFLLFFL      keeps 1 sign  | volume 7.9627, traces come back to 0e+00 | loop a with sign 11: degree 22, ONLY EVEN POWERS
+FFLFFLFL      keeps 1 sign  | volume 9.3744, traces come back to 0e+00 | loop a with sign 10: degree 12, ONLY EVEN POWERS
+FLFLFLLL      keeps 1 sign  | volume 6.7099, traces come back to 0e+00 | loop a with sign 10: degree 10, ONLY EVEN POWERS
+FLFLLFLL      keeps 1 sign  | volume 7.5177, traces come back to 0e+00 | loop a with sign 11: degree 6, ONLY EVEN POWERS
+FFFFFFFFF     keeps 3 signs | volume 14.7474, traces come back to 0e+00 | loop b with sign 01: degree 3, odd powers too: x^3 + (-3)x^2 + 3
+FFFFFLFFL     keeps 3 signs | volume 12.7460, traces come back to 0e+00 | loop b with sign 01: degree 12, odd powers too
+FFFFLFLLL     keeps 3 signs | volume 9.4649, traces come back to 0e+00 | loop b with sign 01: degree 13, odd powers too
+FFFFLLLFL     keeps 3 signs | volume 9.4649, traces come back to 0e+00 | loop b with sign 01: degree 13, odd powers too
+FFFLFLFLL     keeps 3 signs | volume 11.3358, traces come back to 0e+00 | loop b with sign 01: degree 24, odd powers too
+FFFLLFLFL     keeps 3 signs | volume 11.3358, traces come back to 0e+00 | loop b with sign 01: degree 24, odd powers too
+FFLFLFFLL     keeps 3 signs | volume 9.8672, traces come back to 0e+00 | loop b with sign 01: degree 16, odd powers too
+FLLFLLFLL     keeps 3 signs | volume 9.1036, traces come back to 0e+00 | loop b with sign 01: degree 5, odd powers too
+closed, 6 to 9 moves: one sign kept: 12 histories, equation found for 12, only even powers in 12; three signs kept: 9, found 9, only even powers in 0 (13 s)

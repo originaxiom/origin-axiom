@@ -1,0 +1,18 @@
+FFFFFL        volume 6.0896  sign 11: degree 2, ONLY EVEN POWERS  (0 s)
+FLFLFL        volume 5.3335  sign 10: degree 2, ONLY EVEN POWERS  (0 s)
+done 0 1 2
+FFFFFFFL      volume 11.4049  sign 10: degree 18, ONLY EVEN POWERS  (4 s)
+FFFFFLLL      volume 6.8572  sign 11: degree 12, ONLY EVEN POWERS  (0 s)
+FFFFLFLL      volume 9.0808  sign 01: degree 18, ONLY EVEN POWERS  (0 s)
+FFFLFFLL      volume 7.9627  sign 10: degree 22, ONLY EVEN POWERS  (25 s)
+FFFLFLFL      volume 10.4547  sign 01: degree 10, ONLY EVEN POWERS  (0 s)
+FFLFFLFL      volume 9.3744  sign 10: degree 12, ONLY EVEN POWERS  (0 s)
+FLFLFLLL      volume 6.7099  sign 10: degree 10, ONLY EVEN POWERS  (0 s)
+FLFLLFLL      volume 7.5177  sign 11: degree 6, ONLY EVEN POWERS  (0 s)
+done 0 1 8
+open
+FL            volume 3.6639  sign 10: degree 2, ONLY EVEN POWERS  (0 s)
+done 0 1 1
+FFFL          volume 7.5550  sign 01: degree 6, ONLY EVEN POWERS  (0 s)
+FLLL          volume 5.5736  sign 10: degree 4, ONLY EVEN POWERS  (0 s)
+done 0 1 2

@@ -1,0 +1,6 @@
+FL      sign 10 | without the sign 4.82842712475, with it -0.828427124746 | the equation of the first has degree 2: x^2 + (-4)x + (-4); the second, times +1, put into it: 0.0
+FLLL    sign 10 | without the sign 14.6719363301, with it -0.425725078865 | the equation of the first has degree 4: x^4 + (-12)x^3 + (-28)x^2 + (-160)x + (-64); the second, times +1, put into it: 2.0e-699
+FFFL    sign 01 | without the sign 28.1584079451, with it -3.30731156448 | the equation of the first has degree 6; the second, times +1, put into it: 0.0
+FLLLLL  sign 10 | without the sign 33.7205919558, with it -0.168272478762 | the equation of the first has degree 8; the second, times +1, put into it: 5.2e-696
+FFFLLL  sign 01 | without the sign 78.2115816286, with it -5.55480396038 | the equation of the first has degree 12; the second, times +1, put into it: 6.4e-689
+FFFFFL  sign 11 | without the sign 164.015337879, with it 0.716999225799 | the equation of the first has degree 14; the second, times +1, put into it: 1.3e-684

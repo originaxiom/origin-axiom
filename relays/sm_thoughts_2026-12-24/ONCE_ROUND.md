@@ -68,7 +68,7 @@ If the ring is short the waves of the step and of all four bendings go to its ne
 
 ## 6. Against it
 
-1. Section 1 for the kinds with a sign hangs on a count (no third bending with a sign, on 626 cases).
+1. Section 1 for the kinds with a sign hangs on a count (no third bending with a sign, on 626 cases). *(12:44 UTC: for an odd number of L's there is a reason, TWINS.md.)*
 2. Section 4 is by hand. That the waves go to the ring I have not computed on a long history.
 3. "At random" is each move L or F with the same chance. Long rows make other short loops, and with many of them the ring is not the only place.
 4. *On the way:* for one of the two records I had first taken the wrong product. On some runs it closed all the same, by luck, and gave the right number; on others it did not close, and that showed it.
