@@ -1,13 +1,14 @@
-From a17ecbe48d31c9f3422527ab390070bb21004baf Mon Sep 17 00:00:00 2001
+From 40b3f81392bf2c96e556cc45d173ed6b518aa3a2 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Sun, 27 Dec 2026 08:25:05 +0000
-Subject: [PATCH] Eleven corrections of October, worked out again: 55 mirror
- words and not 53 (P-318 in part, P-869)
+Date: Sun, 27 Dec 2026 08:58:11 +0000
+Subject: [PATCH 1/2] Eleven corrections of October, worked out again: 55
+ mirror words and not 53 (P-318 in part, P-869)
 
 ---
  CHANGELOG.md                                  |  7 +++
  PROGRESS_LOG.md                               |  4 ++
  README.md                                     |  2 +-
+ docs/EARLY_RECORD_INDEX.md                    | 10 ++--
  docs/POINT_REGISTER.md                        | 27 ++++-----
  docs/views/CONTEXT_RECOVERY.md                |  8 +--
  docs/views/REVIEWER.md                        |  4 +-
@@ -38,11 +39,11 @@ Subject: [PATCH] Eleven corrections of October, worked out again: 55 mirror
  scripts/atlas/atlas_data.json                 | 23 ++++++--
  scripts/checks/spent_stamps.py                |  2 +-
  tests/test_corrections_of_p318.py             | 59 +++++++++++++++++++
- 33 files changed, 217 insertions(+), 105 deletions(-)
+ 34 files changed, 222 insertions(+), 110 deletions(-)
  create mode 100644 tests/test_corrections_of_p318.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index dadbebec5..60e4223a5 100644
+index ead3b640d..aa63c0b2b 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
 @@ -1,5 +1,12 @@
@@ -55,17 +56,17 @@ index dadbebec5..60e4223a5 100644
 +- **Thirteen items of the row cannot be worked out:** it names their arcs and not their faults, and the notes that say them lie in a folder that git ignores.
 +- **P-869 is closed.** The whole suite, 1,930 test files, ran in a fresh clone on this day, in two parts, and none was red in the end. 0 of 19.
 +
- ## S311z6 WHAT REVIEW 79 FOUND AND WAS LEFT (P-813 CLOSED) (2026-12-27)
+ ## S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)
  
- - **The script behind B1028 prints its correction.** The page and the lock had said since 2026-11-11 that the zero is no computed quantity; whoever ran the script read COMPRESSION and nothing else.
+ - **B2124, section 6** (the builder, row 2489; made again by main): the nine tones of three sides from a drum and no history; the four sides are the four ways to hold its two kinds of edge. A draft beside it: plus or minus asks whether the two records may ever be alike.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 93ee3e865..2138e327c 100644
+index 3552f4a94..152fa4393 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -23629,3 +23629,7 @@
- ## 2026-12-27 — S311z6: what Review 79 found and was left (the builder)
+@@ -23643,3 +23643,7 @@
+ And a price that we had written on a page was one too low, for five weeks. The program that knew it lay beside it, and nobody had started it.
  
- Six small things, seven weeks old, and none took half an hour. They had been set aside behind larger ones, which is right; and each had gone on telling its reader something that was not quite so. The ceiling of worn stamps goes from 65 to 64.
+ 0 of 19.
 +
 +## 2026-12-27 — S311z7: eleven corrections of October, worked out again (the builder)
 +
@@ -83,8 +84,57 @@ index 722bd05ad..233ca0f3b 100644
  | the last review | Review 102 (2026-12-26), anchor `75530d053` |
  | the last landing | 2026-12-27; its entry heads `CHANGELOG.md` (the working record) |
  <!-- STATE:END -->
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 53b3dd4a9..dba717f81 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -50,7 +50,7 @@
+ | `B30_projective_state_space` | PROVED | The Fibonacci trace map descends polynomially to canonical PSL sign-quotient coordinates (u,v,w,r), where the half-return becomes a literal period-3 orbit. |
+ | `B34_goldman_wp_quotient_naturality` | PROVED | The central-sign action is Poisson for the Fricke-Goldman bracket, so the sign quotient is natural and the anti-Poisson half-step descends. |
+ | `B35_topology_cusp_marking_route` | PROVED | The half-step action on central signs has order 3 over F_2, explaining the order-3 projective return via lift-sign topology. |
+-| `B92_metallic_classification` | PROVED | Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metric. |
++| `B92_metallic_classification` | PROVED | [CORRECTED 2026-06-15 (this page), carried here 2026-12-27: the period cuts out the discriminants m^2 + 4, and not one class for each m; from m = 4 on there can be more than one (two at m = 4)] Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metr… |
+ | `B93_det_parity_bridge` | PROVED | det=-1 is exactly the condition producing the trace-map tower's sign/parity sectors, and parity (contragredient m->-m) is distinct from the Galois involution. |
+ | `B156_omega_strict_full_cone` | PROVED | Six Omega strict-full theorems were independently re-derived (R/G algebra, reciprocity, Fibonacci blocks, entropy log 2, unique minimal seed, orientation no-go) with L4-L10 counts reconfirmed. |
+ | `B158_omega_tower_bridge` | PROVED | Omega is the ABELIANIZED SPECTRAL IMAGE of the metallic trace-map tower: the bundle-monodromy characteristic polynomials are reciprocal factors of the integer Omega family (L18 resolved at the spectral level). |
+@@ -72,7 +72,7 @@
+ 
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+-| `B92_metallic_classification` | PROVED | Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metric. |
++| `B92_metallic_classification` | PROVED | [CORRECTED 2026-06-15 (this page), carried here 2026-12-27: the period cuts out the discriminants m^2 + 4, and not one class for each m; from m = 4 on there can be more than one (two at m = 4)] Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metr… |
+ | `B123_arithmeticity_m1` | PROVED | The figure-eight's regular triangulation shape e^{i pi/3} gives trace field Q(sqrt-3) and arithmeticity, offered as a third independent m=1 selection criterion. |
+ | `B125_snappy_arithmeticity` | PROVED | SnapPy invariant trace fields show arithmeticity selects m=1 (Q(sqrt-3)) and m=2 (Q(i)) and kills m>=3, overturning the unique-m=1 reading. |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+@@ -287,7 +287,7 @@
+ | `B369_concatenation_kill` | NEGATIVE | Concatenating two metallic blocks into one bundle makes the seam readout identically null in all six words, extending the single-object wall off the seed family. |
+ | `B434_slope_selection` | PROVED | The object's exceptional-slope boundary forces slope +-5 as minimal chirality input, whose output is the Meyerhoff manifold with new arithmetic (disc -283). |
+ | `B435_child_founding` | PROVED | The (5,1) child has H₁ = ℤ/5 and exactly 25 = 5² nontrivial abelian E₆ vacua (26 including the trivial one), derived from the 75 Kac solutions modulo the free ℤ/3 centre action. |
+-| `B436_child_identity` | PROVED | The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is corrected to a class property. |
++| `B436_child_identity` | PROVED | [CORRECTED 2026-08-02 (B855), carried here 2026-12-27: what is shared is shared with 5_2, which is not commensurable with 4_1; so it is the property of no one class, and generic] The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is correcte… |
+ | `B437_child_abelian_book` | RETRACTED | The child's 'golden return' is withdrawn as inheritance: the trefoil control shows Q(sqrt5) is slope-5-forced, leaving only generic or class-shared content. |
+ | `B438_foreign_control` | NEGATIVE | The missing foreign control shows 4₁ and 5₂ share both the −283 exit field and the torsion value 121: nothing about the child is figure-eight-unique. |
+ | `B439_sl2_vacuum_book` | PROVED | The child's SL(2,C) vacuum quartic gives 4 irreducible vacua in the -283 trace field, with the unforced slope-7 control giving 6 vacua in a different field. |
+@@ -432,7 +432,7 @@
+ | `B9_fusion_scattering` | NEGATIVE | Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exists. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+ | `B76_cusp_quantum_group` | PROVED | The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides. |
+-| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. |
++| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1… |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+ | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
+ | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
+@@ -591,7 +591,7 @@
+ | `B432_filling_chirality` | PROVED | All 31 sampled hyperbolic Dehn fillings make the amphichiral object chiral: the interface mechanism is confirmed, though slope selection stays free input. |
+ | `B434_slope_selection` | PROVED | The object's exceptional-slope boundary forces slope +-5 as minimal chirality input, whose output is the Meyerhoff manifold with new arithmetic (disc -283). |
+ | `B435_child_founding` | PROVED | The (5,1) child has H₁ = ℤ/5 and exactly 25 = 5² nontrivial abelian E₆ vacua (26 including the trivial one), derived from the 75 Kac solutions modulo the free ℤ/3 centre action. |
+-| `B436_child_identity` | PROVED | The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is corrected to a class property. |
++| `B436_child_identity` | PROVED | [CORRECTED 2026-08-02 (B855), carried here 2026-12-27: what is shared is shared with 5_2, which is not commensurable with 4_1; so it is the property of no one class, and generic] The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is correcte… |
+ | `B437_child_abelian_book` | RETRACTED | The child's 'golden return' is withdrawn as inheritance: the trefoil control shows Q(sqrt5) is slope-5-forced, leaving only generic or class-shared content. |
+ | `B438_foreign_control` | NEGATIVE | The missing foreign control shows 4₁ and 5₂ share both the −283 exit field and the torsion value 121: nothing about the child is figure-eight-unique. |
+ | `B439_sl2_vacuum_book` | PROVED | The child's SL(2,C) vacuum quartic gives 4 irreducible vacua in the -283 trace field, with the unforced slope-7 control giving 6 vacua in a different field. |
 diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
-index 3570a9350..16bf70828 100644
+index e5aea19f7..3efd49e00 100644
 --- a/docs/POINT_REGISTER.md
 +++ b/docs/POINT_REGISTER.md
 @@ -49,27 +49,26 @@
@@ -127,8 +177,8 @@ index 3570a9350..16bf70828 100644
  
  *added at S306o (the advisor seat's audit, 2026-11-10):*
  
--12. P-757 — what is left of the audit of 2026-11-10, all of it read again on 2026-12-27: what lies in the ignored folder audit/ and carries a result (V3); two sentences of GENESIS that are behind (the links that are forced, the price); the name of one page in the paper's folder.
-+11. P-757 — what is left of the audit of 2026-11-10, all of it read again on 2026-12-27: what lies in the ignored folder audit/ and carries a result (V3); two sentences of GENESIS that are behind (the links that are forced, the price); the name of one page in the paper's folder.
+-12. P-757 — the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal).
++11. P-757 — the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal).
  
  *added at S306o (the advisor seat's second re-audit, 2026-11-10):*
  
@@ -165,7 +215,7 @@ index 3570a9350..16bf70828 100644
  | P-871 | 2026-11-18 | MA | THE POINT'S PHASE AT LEVEL 5, AND NO PLACEMENT OF THE HIGGS ZERO CLOSES THE UP AND THE DOWN SECTOR TOGETHER (main, deciding on its own frame a statement of agy-exp's X-FOUNDATION-4 note; B1957's checks/agyexp_x_foundation.py, F4 and F5; B1945 section 6): under tau -> tau + 5 the coupling at each of the 24 points of order 5 changes by one fifth root of unity, zeta^(E (5a)^2), with E = q_L^2 + q_R^2 modulo 5 in frame C (up 2, down 0, leptons 0), and with E = q_L^2 + q_R^2 + c q_H^2 in frame D1's residue when the Higgs zero is placed at c q_H w (checked for c = 0, +-1, +-2, 5, 7). At c = 2 the up sector closes and the down and lepton sectors do not. Up needs c = 2 and down c = 0 modulo 5, so a plain sum over the points is covariant at level 5 for one of them at most, in every placement; all close at level 25 for even c. At odd c the two off-diagonal entries also change by (-1)^(5a), and that sign survives tau + 25. It bears on P-861 (frame D1 before any look) and on the amplitude read-out (B1945 section 6, B1953). Scope: phases on the points; no statement on flat unitary connections | QUEUED | [LEAD] Q1: (a) the same count on frame D1's full coupling with its flat metric, not on the residue alone; (b) the level-25 read-out of the obstructed sector in each placement, as B1953 did for the down sector at c = 0; (c) whether the odd placements' sign is a datum a spin structure supplies. Nothing is compared with data ADDED 2026-11-18, night (harvest row 1927): agy-exp computed the law a second time from its statement alone, on its own code, and agrees at every placement it names (checks/agyexp_xl5.py recomputes the table). Its harness also reports that the plain sum of unit-weight residues shows no drift under tau + 5, so that B1945's drift of the plain sum would arise once the channel norms enter: its own run, registered here as a next computation for main. ADDED 2026-11-18, night (harvest row 1937): THE NEXT COMPUTATION IS DONE on main's own frame D1 (checks/p871_plain_sum.py): the plain sum of the unit-weight residues over the 24 points DOES drift under tau + 5 in the up sector at c = 0 (E = 2; its singular-value ratios move by 0.06 in reading S and 0.10 in S-tilde) and returns at tau + 25; at c = +-2 it does not drift in any sector, the obstructed ones included [CORRECTED 2026-11-18, later, a fault of main's found by agy-002 (its A2-M51, harvest row 1943) and recomputed on main (checks/p871_plain_sum_mp.py, 80 digits): main's frame-D1 code casts each point's matrix to double precision before summing, and at c = +-2 the rows below the largest fall below rounding; so 'does not change' held only in double precision. At 80 digits every obstructed case at c = +-2 changes, by 2e-26 to 7e-24 in its singular-value ratios, and the unobstructed c = +2 up (E = 0) by less than 1e-78. The dominance of one row is why the drift is that small and was invisible, not a reason for none]. agy-exp's flag that the residue-level sum shows no drift is refuted as written (its harness took the least drift over its cases). Why the obstructed placements at c = +-2 leave the plain sum's singular values unchanged is not yet explained [answered 2026-11-18, later (checks/p871_plain_sum.py, P4): there the five rows' sums differ in size by tens of orders, so the plain sum is the largest row's alone and a phase on one row cannot move its ratios; it is not a covariance. At c = 0 the rows are comparable and the drift shows] [corrected 2026-11-18, later: 'alone' only in double precision; at 80 digits the obstructed cases drift by 2e-26 to 7e-24 (see the bracket above)]. NARROWED 2026-12-22 (B2030): the closing of the up sector at c = 2 holds under tau + 5 in the holomorphic frame used here; under S that frame's phases have no finite order, and in the unitary frame c = 2 does not close (E' = q'_L^2 + q'_R^2 at charges q' = q - c q_H/2, 3 for up); up closes only where both charges vanish mod 5 | 2026-12-22 |
  | P-872 | 2026-11-18 | OW | THE AUTHOR ASKED TWICE ABOUT THE MENGER SPONGE: WHERE IT MEETS THE PROGRAMME'S MATHEMATICS, AND WHETHER IT TEACHES ANYTHING (entered in plain words, with main's answer). WHERE IT MEETS IT: at one place, B524: the four-letter group (the free group on four letters extended by its automorphism) is word-hyperbolic and, by a cited theorem whose splitting condition the record did not certify (B523), its boundary at infinity is a Menger curve, the same space as the sponge. The figure-eight complement is a 3-manifold, its boundary at infinity a sphere, and the sponge does not enter it. MAIN'S READING OF WHAT IT TEACHES, labelled a reading: the sponge is the boundary of a hyperbolic group with no cusp and no surface behind it. On two letters that cannot happen: every automorphism of the free group on two letters comes from the punctured torus and keeps the puncture's word, so the root object always has its cusp, and the cusp is where the record's unit, its end data and its chirality live. Past two letters the cusp is not forced. The record's one sponge object differs from the knot in one computed way: its growth rates forward and backward are unequal (3.676 against 3.052, B524), which a map of a surface never has. That is an intrinsic direction, where the figure-eight is its own mirror image and the hand has to come from elsewhere (P-856) | QUEUED | [LEAD] Q1: for the weave's own map, taken as an automorphism of a free group of rank above two, the two growth rates (forward and backward): equal puts it on the sphere's side, with cusps; unequal puts it on the sponge's side with a built-in direction. Q2: whether that inequality can be read as the hand. Nothing computed for this row yet; the facts about free groups are standard and cited from knowledge, not re-derived ESCALATED(2026-11-27: nothing computed yet; set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next, its first step: the forward and backward growth rates of the weave's map taken as an automorphism of a free group of rank above two, as a card after the trial) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-18 |
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 1608a9303..53e97b913 100644
+index 519a95560..c8dfd2737 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -116,10 +116,10 @@
@@ -179,7 +229,7 @@ index 1608a9303..53e97b913 100644
 -| … “DONE” | 659 |
 +| … “DONE” | 660 |
  | … “DECLINED” | 42 |
- | harvest rows (the last number) | 2484 |
+ | harvest rows (the last number) | 2490 |
  | the Standard Model's 19 derived | 0 |
 @@ -145,7 +145,7 @@
  
@@ -195,9 +245,9 @@ index 1608a9303..53e97b913 100644
  ## The last landings (CHANGELOG)
  
 +- “S311z7 ELEVEN CORRECTIONS OF OCTOBER, WORKED OUT AGAIN (P-318 IN PART, P-869 CLOSED) (2026-12-27)”
- - “S311z6 WHAT REVIEW 79 FOUND AND WAS LEFT (P-813 CLOSED) (2026-12-27)”
- - “S311z5 THE AUDIT OF NOVEMBER, READ TO ITS END (P-757) (2026-12-27)”
- - “S311z4 THE AUDIT'S FAULTS, PLANTED AGAIN (P-772 CLOSED, P-757 IN PART) (2026-12-27)”
+ - “S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)”
+ - “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
+ - “S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)”
 @@ -197,7 +198,6 @@
  - “S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)”
  - “S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)”
@@ -207,16 +257,16 @@ index 1608a9303..53e97b913 100644
  ## The latest campaign line
  
 diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
-index 033c40b90..22aa9c566 100644
+index c83b5a99d..1cde54dd3 100644
 --- a/docs/views/REVIEWER.md
 +++ b/docs/views/REVIEWER.md
 @@ -20,8 +20,8 @@
  | | |
  |---|---|
  | research arcs with findings | **1821** |
--| words of findings prose | **1,788,082** |
+-| words of findings prose | **1,789,136** |
 -| test lock files referenced | **952** |
-+| words of findings prose | **1,789,256** |
++| words of findings prose | **1,790,310** |
 +| test lock files referenced | **953** |
  | arcs carrying an authored verdict | **1821** (100.0 %) |
  | recorded closures | **870** (692 classified, 178 routed-only) |
@@ -388,7 +438,7 @@ index 95d5d2656..4f915cae5 100644
 +A flux that gives families of quark doublets gives triplets as well, twice as many or more. What can untie them is curvature in the bulk, which adds terms of lower degree, or a bundle that is not
 +abelian. *Not looked at here:* which of these the frames of the record have.
 diff --git a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
-index 8b2ae5513..d3310c7bc 100644
+index 569b02195..12c299e61 100644
 --- a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
 +++ b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
 @@ -219,11 +219,11 @@
@@ -406,7 +456,7 @@ index 8b2ae5513..d3310c7bc 100644
  | an unverified premise or seat result under a banked structural result | 4 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
  | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
 diff --git a/frontier/B1858_the_closure_map/MAP.md b/frontier/B1858_the_closure_map/MAP.md
-index 3b030651b..ae2193106 100644
+index 221735404..38ed27d74 100644
 --- a/frontier/B1858_the_closure_map/MAP.md
 +++ b/frontier/B1858_the_closure_map/MAP.md
 @@ -25,7 +25,7 @@
@@ -431,7 +481,7 @@ index 3b030651b..ae2193106 100644
 -| 9 | P-571 | an unverified premise or seat result under a banked structural result | The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03). |
 -| 10 | P-334 | an unverified premise or seat result under a banked structural result | Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10). |
 -| 11 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
--| 12 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | what is left of the audit of 2026-11-10, all of it read again on 2026-12-27: what lies in the ignored folder audit/ and carries a result (V3); two sentences of GENESIS that are behind (the links that are forced, the price); the name of one page in the paper's folder. |
+-| 12 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
 -| 13 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
 -| 14 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
 +| 3 | P-589 | a false or stale statement in a foundation or front document | Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS and THE_WEAVE (IDENTIFICATION_LEDGER and KIND_TABLE screened clean). |
@@ -442,7 +492,7 @@ index 3b030651b..ae2193106 100644
 +| 8 | P-571 | an unverified premise or seat result under a banked structural result | The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03). |
 +| 9 | P-334 | an unverified premise or seat result under a banked structural result | Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10). |
 +| 10 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
-+| 11 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | what is left of the audit of 2026-11-10, all of it read again on 2026-12-27: what lies in the ignored folder audit/ and carries a result (V3); two sentences of GENESIS that are behind (the links that are forced, the price); the name of one page in the paper's folder. |
++| 11 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
 +| 12 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
 +| 13 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
  
@@ -454,7 +504,7 @@ index 3b030651b..ae2193106 100644
  | id | layer | kind | grade |
  |---|---|---|---|
 diff --git a/frontier/B1858_the_closure_map/NODES.json b/frontier/B1858_the_closure_map/NODES.json
-index 65c5162ab..d22aa4a2f 100644
+index f4114ac2a..f3d98a0bc 100644
 --- a/frontier/B1858_the_closure_map/NODES.json
 +++ b/frontier/B1858_the_closure_map/NODES.json
 @@ -4781,7 +4781,7 @@
@@ -694,7 +744,7 @@ index b4a0f86a8..7a92e48b9 100644
 -7. still not joined to the map, and registered: 13 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 +7. still not joined to the map, and registered: 12 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
-index 82d40a28d..3430379fc 100644
+index b2c8a5398..af597a915 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
 @@ -21,9 +21,9 @@
@@ -710,7 +760,7 @@ index 82d40a28d..3430379fc 100644
    "nodes_that_need_a_path": 136
   },
   "milestones": [
-@@ -220,12 +220,12 @@
+@@ -216,12 +216,12 @@
   "ready_for_the_final_reading": false,
   "register": {
    "by_kind": {
@@ -726,10 +776,10 @@ index 82d40a28d..3430379fc 100644
    "points": 974
   },
 diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-index e0dc75868..e338a0dec 100644
+index c14bc5b01..6c5ee7dc5 100644
 --- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
 +++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
-@@ -57,8 +57,8 @@
+@@ -55,8 +55,8 @@
  | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
  | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
  
@@ -740,7 +790,7 @@ index e0dc75868..e338a0dec 100644
  
  ## 4. What is still put in by hand
  
-@@ -87,7 +87,7 @@
+@@ -85,7 +85,7 @@
  
  ## 6. The record's own list
  
@@ -804,7 +854,7 @@ index ab2822e8f..b1fcbc3df 100644
    "B238",
    "B664",
 diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
-index e6cf35d11..9ee4ef912 100644
+index c679b3aec..1cf83223f 100644
 --- a/scripts/atlas/atlas_data.json
 +++ b/scripts/atlas/atlas_data.json
 @@ -1319,11 +1319,13 @@
