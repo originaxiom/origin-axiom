@@ -1,0 +1,103 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m148_hostile_sec3_proof/m148_hostile_sec3_proof.py",
+    "report": "relays/m148_hostile_sec3_proof/FINDINGS_M148.md"
+  },
+  "x": {
+    "label": "Hexagonal distance x_hex from critical edge on Sigma_{1,1} (trace <= 1500)"
+  },
+  "y": {
+    "label": "Pinched-minus-hex energy difference Delta E"
+  },
+  "series": [
+    {
+      "name": "Main's shifted-x_* energy Delta E (exact discrete rest minimum at each K)",
+      "points": [
+        [
+          0.12,
+          -1.21188
+        ],
+        [
+          0.15,
+          -1.2553
+        ],
+        [
+          0.2,
+          -1.32029
+        ],
+        [
+          0.25,
+          -1.37741
+        ],
+        [
+          0.3,
+          -1.42798
+        ],
+        [
+          0.4,
+          -1.51362
+        ]
+      ]
+    },
+    {
+      "name": "M147 fixed-x unrelaxed sum (-Delta N - 1/2 (1+x) Delta L): cancels and flips > 0",
+      "points": [
+        [
+          0.12,
+          -0.33578
+        ],
+        [
+          0.15,
+          -0.42555
+        ],
+        [
+          0.2,
+          -0.56181
+        ],
+        [
+          0.25,
+          -0.68373
+        ],
+        [
+          0.3,
+          -0.79343
+        ],
+        [
+          0.4,
+          -0.98261
+        ]
+      ]
+    },
+    {
+      "name": "B2111 Section 3 target -Delta C (L_cut = 10)",
+      "points": [
+        [
+          0.12,
+          -1.0233
+        ],
+        [
+          0.15,
+          -1.0233
+        ],
+        [
+          0.2,
+          -1.0233
+        ],
+        [
+          0.25,
+          -1.0233
+        ],
+        [
+          0.3,
+          -1.0233
+        ],
+        [
+          0.4,
+          -1.0233
+        ]
+      ]
+    }
+  ]
+}

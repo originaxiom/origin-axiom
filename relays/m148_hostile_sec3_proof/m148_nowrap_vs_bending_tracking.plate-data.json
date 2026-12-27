@@ -1,0 +1,103 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m148_hostile_sec3_proof/m148_hostile_sec3_proof.py",
+    "report": "relays/m148_hostile_sec3_proof/FINDINGS_M148.md"
+  },
+  "x": {
+    "label": "Bending amplitude t along m=3 critical bending eigenvector"
+  },
+  "y": {
+    "label": "Shape shift relative to symmetric point (Delta p_L, Delta p_Q, and residual)"
+  },
+  "series": [
+    {
+      "name": "Single-sum shift Delta p_L(t)",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.000626
+        ],
+        [
+          0.2,
+          0.002786
+        ],
+        [
+          0.3,
+          0.006917
+        ],
+        [
+          0.4,
+          0.013623
+        ],
+        [
+          0.5,
+          0.023706
+        ]
+      ]
+    },
+    {
+      "name": "Crossing-sum shift Delta p_Q(t)",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          0.000451
+        ],
+        [
+          0.2,
+          0.002188
+        ],
+        [
+          0.3,
+          0.005963
+        ],
+        [
+          0.4,
+          0.012956
+        ],
+        [
+          0.5,
+          0.024879
+        ]
+      ]
+    },
+    {
+      "name": "Residual Delta(p_Q - p_L)(t) [cancels ~95% even in finite-m Markov operator]",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.1,
+          -0.000175
+        ],
+        [
+          0.2,
+          -0.000598
+        ],
+        [
+          0.3,
+          -0.000954
+        ],
+        [
+          0.4,
+          -0.000667
+        ],
+        [
+          0.5,
+          0.001173
+        ]
+      ]
+    }
+  ]
+}
