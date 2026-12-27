@@ -1,0 +1,22 @@
+holds   1. a no just if 1/rho lies between R1 and R2: 3936 tables, exceptions 0
+   strength 1/25, distance 20: log rho changes by 12.00 X for each unit of the size; second order of the strong force 10.6 times its own X below (X below 0.0293, at the top 0.0032)
+   strength 1/40, distance 20: log rho changes by 12.00 X for each unit of the size; second order of the strong force 7.9 times its own X below (X below 0.0045, at the top 0.0020)
+holds   2. twelve X for each unit of the logarithm of the size
+holds   3. between seven and twelve times the strong force's own X below, at both strengths
+4. tables with a no, partners off by a factor between 1.5 and 3 (masses); a term added to the d- and to the e-table alike
+   entry 0.01 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
+   entry 0.03 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
+   entry 0.1 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
+   entry 0.3 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
+   entry 1 times the lightest d-kind: a no becomes a yes in 4.4 of a hundred
+   entry 3 times the lightest d-kind: a no becomes a yes in 28.2 of a hundred
+holds   4. it turns noes into yeses when it is like the lightest pair, and not when a hundredth of it
+5. second u-table of size 0.0001: the ratio of the shares moves by 0.007 in the middle, that is 0.38 times 2 eps/root(t1)
+5. second u-table of size 0.001: the ratio of the shares moves by 0.064 in the middle, that is 0.35 times 2 eps/root(t1)
+holds   5. the move goes as the size over the root of the small share
+6. t1 m2/m1 from 0 to 0.001: 174 tables with one heavier and one lighter; the full relation can still be met by 0
+6. t1 m2/m1 from 0.001 to 0.01: 84 tables with one heavier and one lighter; the full relation can still be met by 0
+6. t1 m2/m1 from 0.01 to 0.1: 87 tables with one heavier and one lighter; the full relation can still be met by 1
+6. t1 m2/m1 from 0.1 to 1: 98 tables with one heavier and one lighter; the full relation can still be met by 10
+6. t1 m2/m1 from 1 to 1e+09: 157 tables with one heavier and one lighter; the full relation can still be met by 32
+holds   6. with t1 m2/m1 small a no of the short form is a no of the full relation, and not when it is above one
