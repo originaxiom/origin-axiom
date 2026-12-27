@@ -1,0 +1,26 @@
+THE TURNINGS THE WRONG WAY ROUND, AND ANOTHER SIGN (--control)
+FFFFFL: volume 6.08965, trace 16; cell with 38 faces, 36 kinds of edges, 18 of corners; 11106 closed ways up to 5.0, shortest 0.431
+   no sign   steps: ways +40.3921 (by the end 0.0335)  group -3.7386  by hand -3.7386   apart +44.1307 | bendings: ways -7.4217 (0.0111)  group -7.4121   apart -0.0095
+             the cell shuts to 0e+00, 2e-09; what stands still [1, 0, 0, 1] [0, 2, 2, 0]; waves close to 2e-02; what they leave is off by 4e-03; whole to -; the volume by the same points off by 4e-04
+   sign 11   steps: ways -1.6454 (by the end 0.2591)  group +0.3166  by hand +0.3166   apart -1.9620 | bendings: ways -5.9378 (0.3397)  group -2.8333   apart -3.1045
+             the cell shuts to 0e+00, 3e-09; what stands still [0, 1, 1, 0] [0, 2, 2, 0]; waves close to 1e-03 3e-02; what they leave is off by 2e-04 4e-03; whole to 4e-15; the volume by the same points off by 4e-04
+   105 s
+LFLFLF: volume 5.33349, trace 14; cell with 36 faces, 32 kinds of edges, 15 of corners; 11461 closed ways up to 5.0, shortest 0.743
+   no sign   steps: ways +2.9550 (by the end 0.0310)  group -3.6041  by hand -3.6041   apart +6.5591 | bendings: ways -6.3016 (0.0011)  group -6.2995   apart -0.0021
+             the cell shuts to 0e+00, 5e-10; what stands still [1, 0, 0, 1] [0, 2, 2, 0]; waves close to 5e-03; what they leave is off by 2e-03; whole to -; the volume by the same points off by 2e-04
+   sign 11   steps: ways -1.4493 (by the end 0.1389)  group +0.7546  by hand +0.7546   apart -2.2039 | bendings: ways -5.8676 (0.4269)  group -3.6386   apart -2.2290
+             the cell shuts to 0e+00, 5e-10; what stands still [0, 1, 1, 0] [0, 2, 2, 0]; waves close to 2e-03 1e-02; what they leave is off by 3e-04 6e-03; whole to 4e-15; the volume by the same points off by 2e-04
+   94 s
+BEGUN AT 0.012 (--as-before)
+FLFLFLLL: volume 6.70988, trace 24; cell with 42 faces, 40 kinds of edges, 20 of corners; 18728 closed ways up to 5.3, shortest 0.206
+   no sign   steps: ways -4.0890 (by the end 0.0046)  group -4.4525  by hand -4.4525   apart +0.3636 | bendings: ways -9.3540 (0.0114)  group -10.2423   apart +0.8883
+             the cell shuts to 0e+00, 7e-09; what stands still [1, 0, 0, 1] [0, 2, 2, 0]; waves close to 2e-02; what they leave is off by 5e-03; whole to -; the volume by the same points off by -4e-06
+   sign 10   steps: ways +0.2626 (by the end 0.0012)  group +0.6089  by hand +0.6089   apart -0.3463 | bendings: ways -2.7585 (0.0196)  group -1.8864   apart -0.8720
+             the cell shuts to 0e+00, 6e-09; what stands still [0, 1, 1, 0] [0, 2, 2, 0]; waves close to 4e-03 4e-02; what they leave is off by 7e-04 6e-03; whole to 5e-15; the volume by the same points off by -4e-06
+   87 s
+LLFFLFFF: volume 7.96267, trace 30; cell with 50 faces, 48 kinds of edges, 24 of corners; 18118 closed ways up to 5.3, shortest 0.259
+   no sign   steps: ways -4.5406 (by the end 0.0021)  group -4.7276  by hand -4.7276   apart +0.1870 | bendings: ways -11.4879 (0.0111)  group -11.9415   apart +0.4536
+             the cell shuts to 0e+00, 1e-08; what stands still [1, 0, 0, 1] [0, 2, 2, 0]; waves close to 3e-02; what they leave is off by 7e-03; whole to -; the volume by the same points off by 5e-04
+   sign 11   steps: ways +0.1308 (by the end 0.0009)  group +0.3172  by hand +0.3172   apart -0.1865 | bendings: ways -0.9009 (0.0001)  group -0.4345   apart -0.4664
+             the cell shuts to 0e+00, 9e-09; what stands still [0, 1, 1, 0] [0, 2, 2, 0]; waves close to 3e-03 9e-02; what they leave is off by 6e-04 1e-02; whole to 6e-15; the volume by the same points off by 5e-04
+   55 s
