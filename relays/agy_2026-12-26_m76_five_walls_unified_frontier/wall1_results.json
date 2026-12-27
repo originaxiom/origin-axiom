@@ -1,0 +1,219 @@
+{
+  "modular_weyl_spectral_dim": {
+    "gamma0_3_area": 4.1887902047863905,
+    "a4_lowest_4_laplacian_eigs": [
+      19.505014073687736,
+      26.247169051962015,
+      37.71144484785026,
+      45.91266122598165
+    ],
+    "heat_kernel_ds_profile": [
+      {
+        "tau": 0.001,
+        "d_s_weyl_2d": 2.062052721377419
+      },
+      {
+        "tau": 0.002,
+        "d_s_weyl_2d": 2.122781620035304
+      },
+      {
+        "tau": 0.005,
+        "d_s_weyl_2d": 2.2941990909009076
+      },
+      {
+        "tau": 0.01,
+        "d_s_weyl_2d": 2.54242948610033
+      },
+      {
+        "tau": 0.02,
+        "d_s_weyl_2d": 2.8801466048674116
+      },
+      {
+        "tau": 0.05,
+        "d_s_weyl_2d": 2.670618630973143
+      }
+    ]
+  },
+  "b2117_critical_dimension_crossing": {
+    "i0e_x0_exact": 1.0,
+    "i0e_split_continuity_err": 1.647049704955883e-09,
+    "d4_exact_log_coeff_1_over_4pi2": 0.025330295910584444,
+    "by_dimension": [
+      {
+        "dimension": 2,
+        "T_grid": [
+          10.0,
+          50.0,
+          200.0,
+          1000.0,
+          5000.0
+        ],
+        "expected_intersections": [
+          2.3619404395547137,
+          11.25297440840546,
+          44.40375682451958,
+          220.97635336634312,
+          1103.5828265520609
+        ],
+        "asymptotic_power_slope": 0.9992691057224644,
+        "theory_power_exponent": 1.0,
+        "log_increment_slope": 548.3942352587377
+      },
+      {
+        "dimension": 3,
+        "T_grid": [
+          10.0,
+          50.0,
+          200.0,
+          1000.0,
+          5000.0
+        ],
+        "expected_intersections": [
+          0.5059039123892684,
+          1.094828001936941,
+          2.1497456257596577,
+          4.752032996723854,
+          10.56805046054369
+        ],
+        "asymptotic_power_slope": 0.4966099096372357,
+        "theory_power_exponent": 0.5,
+        "log_increment_slope": 3.613694830280057
+      },
+      {
+        "dimension": 4,
+        "T_grid": [
+          10.0,
+          50.0,
+          200.0,
+          1000.0,
+          5000.0
+        ],
+        "expected_intersections": [
+          0.15823406827133132,
+          0.1997899116952397,
+          0.2350487482484454,
+          0.275854454838008,
+          0.3166297569114492
+        ],
+        "asymptotic_power_slope": 0.08565707435123904,
+        "theory_power_exponent": 0.0,
+        "log_increment_slope": 0.025335119645449964
+      },
+      {
+        "dimension": 5,
+        "T_grid": [
+          10.0,
+          50.0,
+          200.0,
+          1000.0,
+          5000.0
+        ],
+        "expected_intersections": [
+          0.07179707391283366,
+          0.07492564725830782,
+          0.07616437596202996,
+          0.07684621278288566,
+          0.07715083997432474
+        ],
+        "asymptotic_power_slope": 0.0024581738357908937,
+        "theory_power_exponent": 0.0,
+        "log_increment_slope": 0.00018927551605788445
+      },
+      {
+        "dimension": 6,
+        "T_grid": [
+          10.0,
+          50.0,
+          200.0,
+          1000.0,
+          5000.0
+        ],
+        "expected_intersections": [
+          0.041747506960768406,
+          0.04199830729156923,
+          0.042044001925768834,
+          0.04205612806360621,
+          0.04205856114834972
+        ],
+        "asymptotic_power_slope": 3.594522108974169e-05,
+        "theory_power_exponent": 0.0,
+        "log_increment_slope": 1.5117605498891936e-06
+      }
+    ]
+  },
+  "sln_signature_and_uniqueness": {
+    "by_n": [
+      {
+        "n": 2,
+        "sl_n_dim": 3,
+        "killing_n_pos": 2,
+        "killing_n_neg": 1,
+        "det_hermitian_degree": 2,
+        "meeting_norm_min_over_max_sv": 5.3845281262401856e-33,
+        "meeting_norm_min_sv_vector": [
+          1.0,
+          -1.095454201429686e-18,
+          -2.1909084028593747e-18,
+          2.190908402859363e-18
+        ],
+        "n3_exact_identity_max_err": 0.0
+      },
+      {
+        "n": 3,
+        "sl_n_dim": 8,
+        "killing_n_pos": 5,
+        "killing_n_neg": 3,
+        "det_hermitian_degree": 3,
+        "meeting_norm_min_over_max_sv": 8.990689135791357e-17,
+        "meeting_norm_min_sv_vector": [
+          1.0,
+          -0.33333333333333337,
+          -0.6666666666666666,
+          -1.5803824388210802e-16
+        ],
+        "n3_exact_identity_max_err": 1.1368683772161603e-13
+      },
+      {
+        "n": 4,
+        "sl_n_dim": 15,
+        "killing_n_pos": 9,
+        "killing_n_neg": 6,
+        "det_hermitian_degree": 4,
+        "meeting_norm_min_over_max_sv": 0.05813722875297627,
+        "meeting_norm_min_sv_vector": [
+          1.0,
+          1.0690386147350817,
+          0.7466129240679352,
+          -9.537578585952007
+        ],
+        "n3_exact_identity_max_err": 0.0
+      },
+      {
+        "n": 5,
+        "sl_n_dim": 24,
+        "killing_n_pos": 14,
+        "killing_n_neg": 10,
+        "det_hermitian_degree": 5,
+        "meeting_norm_min_over_max_sv": 0.05351333902557147,
+        "meeting_norm_min_sv_vector": [
+          1.0,
+          -0.6976051044548491,
+          -0.7908915427592003,
+          3.3724071124390735
+        ],
+        "n3_exact_identity_max_err": 0.0
+      }
+    ],
+    "n2_det_hermitian_hessian_eigs": [
+      -2.0000000000000004,
+      -2.0,
+      -1.9999999999999996,
+      2.0
+    ],
+    "n2_det_hermitian_n_pos": 1,
+    "n2_det_hermitian_n_neg": 3,
+    "haar_trials": 12,
+    "haar_min_nonscalar_frobenius_sep": 3.7018234284634275,
+    "haar_max_meeting_inv_diff": 4.263256414560601e-14
+  }
+}
