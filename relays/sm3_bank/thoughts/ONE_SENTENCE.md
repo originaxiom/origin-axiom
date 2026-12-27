@@ -47,7 +47,7 @@ with no form as the force has them, differs on 468 levels.)*
 
 The line of the force holds for all. m need not be nothing where the space is curved, since a closed way turns there by
 other angles than a half; it is then a pure number of the history, and with it the sentence is the formula above. *I have not
-computed it for one.* So the sentence is sharp for three ticks; for a curved history somebody has to name the history
+computed it for one.* *(Since then the SM seat has, for eight: rows 2502 and 2509 of the harvest ledger, three of its first numbers corrected by itself. Heavy matter moves the relation on every one of them, by an amount that is the history's own.)* So the sentence is sharp for three ticks; for a curved history somebody has to name the history
 first, and compute m, before anybody looks.
 
 ## 3. The ways out, closed beforehand
