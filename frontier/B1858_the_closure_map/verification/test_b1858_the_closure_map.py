@@ -172,3 +172,12 @@ def test_a_debt_under_a_heading_of_another_day_is_held_by_name_or_refused():
     finally:
         bm.S.A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING.update(saved)
     assert bm.build()[3] == []
+
+
+def test_a_sentence_that_is_cut_says_so():
+    """P-813 (Review 79): the builder cut a cell at a fixed length, and the cut read as the whole"""
+    s = "a sentence that goes on for longer than the cell"
+    assert bm.cut(s, 100) == s and bm.cut(s, 20) == "a sentence that …" and bm.norm(" a \n b ") == "a b"
+    nodes = json.loads((HERE.parent / "NODES.json").read_text(encoding="utf-8")); nodes = nodes["nodes"] if isinstance(nodes, dict) else nodes
+    cut = [n for n in nodes for k, most in (("genesis_status_cell", 90), ("status_cell", 110), ("excludes", 200)) if len(n.get(k) or "") >= most - 1 and not n[k].endswith("…")]
+    assert any((n.get("genesis_status_cell") or "").endswith("…") for n in nodes) and [n["id"] for n in cut if len(n.get("genesis_status_cell") or "") > 92] == []

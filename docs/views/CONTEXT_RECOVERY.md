@@ -116,12 +116,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 974 |
-| … “QUEUED” | 271 |
+| … “QUEUED” | 269 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 657 |
+| … “DONE” | 659 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2488 |
+| harvest rows (the last number) | 2490 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -190,6 +190,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)”
 - “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
 - “S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)”
 - “S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)”
@@ -197,11 +198,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)”
 - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
 - “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
-- “S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312c).** The way from one history to the sum (B2124, section 4) was attacked twice and stands, with four things mended: the opening is in it, main had misquoted B2071, for the hands alone the sign is a name, and by the second reading of the three other tones come in. **What is left of P-974: chance asks for the plus, matter does not ask; does anything ask for the minus?** The builder's row of three comes next. Open and out: M21; the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
+“LATEST (2026-12-27, S312d).** **The four sides of B2124 are four ways to hold one drum** (section 6; the builder, made again by main): a minus for the exchange says that nothing is met where the two records are alike. *So what is left of P-974 is a question to the argument: may the two ever be alike?* The reading is a draft, and anybody may attack it. The builder's row of three is landed (P-772, P-813, P-757 in part); the free-input count of the older route is 14 and not 13. Open and out: M21; the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

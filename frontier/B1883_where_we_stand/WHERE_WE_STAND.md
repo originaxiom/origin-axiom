@@ -55,8 +55,8 @@ The final reading is a sealed set of predictions set beside measurement. It happ
 | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
 | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
 
-- **The map:** 211 nodes, of which 136 still need a path to a result.
-- **Debts on the map:** 16, of which 15 are joined to no node yet.
+- **The map:** 209 nodes, of which 136 still need a path to a result.
+- **Debts on the map:** 14, of which 13 are joined to no node yet.
 
 ## 4. What is still put in by hand
 
@@ -79,13 +79,13 @@ The final reading is a sealed set of predictions set beside measurement. It happ
 
 ## 5. The audit of 2026-11-10
 
-- **73 findings:** reproduced 40, partly fixed 17, fixed 13, reader 3, open 0.
+- **73 findings:** partly fixed 30, reproduced 28, fixed 13, reader 2, open 0.
 - **18 carry the auditing seat's own verdict.** Fixed by main and not yet read by that seat: none.
 - **Changed by main since the seat last read them:** E2, E4, E8.
 
 ## 6. The record's own list
 
-- **974 points registered, 275 open:** 173 lead, 85 process, 16 debt, 1 untyped.
+- **974 points registered, 273 open:** 173 lead, 85 process, 14 debt, 1 untyped.
 - **Calls that are the owner's to make (0):**
 
 ## 7. What this page does not know

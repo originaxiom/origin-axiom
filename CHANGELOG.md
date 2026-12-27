@@ -1,5 +1,12 @@
 # Changelog
 
+## S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)
+
+- **B2124, section 6** (the builder, row 2489; made again by main): the nine tones of three sides from a drum and no history; the four sides are the four ways to hold its two kinds of edge. A draft beside it: plus or minus asks whether the two records may ever be alike.
+- The builder's row of three: the audit's faults planted again, and ten that still passed are refused (P-772); a verdict on each of the 73 findings, and corrections carried to B861, B862, B863, B884, B915, B994, B1291, B1850 and B1855 (P-757, in part); what Review 79 found and was left (P-813). **The free-input count on docs/THE_SM_VERDICT.md is 14 and not 13.**
+- The SM seat: what a history that is picked afterwards would be worth, counted before anybody looks (row 2490; P-972).
+- Notes M142, M210.
+
 ## S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)
 
 - **B2124, section 4, the last paragraph written again** after two hostile readings (the builder, row 2487; agy-002, M185, row 2488): the step stands; the opening is in the sum; main had misquoted B2071; for the hands of all, plus or minus is only a name; by the second reading of the three it is not the odd histories by themselves.

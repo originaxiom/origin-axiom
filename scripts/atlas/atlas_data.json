@@ -20813,7 +20813,7 @@
    ],
    "refs": [],
    "obstacle": "numerology",
-   "obstacle_conf": 15,
+   "obstacle_conf": 18,
    "status": "banked",
    "domain": "topology"
   },
@@ -37331,7 +37331,7 @@
     "S9"
    ],
    "obstacle": "measure",
-   "obstacle_conf": 5,
+   "obstacle_conf": 8,
    "status": "dead",
    "domain": "physics"
   },

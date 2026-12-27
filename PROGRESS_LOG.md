@@ -23633,3 +23633,13 @@ We had asked for a day whether the odd histories count with a plus or with a min
 And we had quoted a page of our own from memory, and wrongly. It was six lines away.
 
 0 of 19.
+
+## 2026-12-27 — Four ways to hold one drum (S312d)
+
+We had added up twenty-eight million histories to hear these tones. Somebody took the surface, folded it, held it by the edges, and heard the same, without one history.
+
+It has two kinds of edge. One is where the two records are alike. Whether the exchange counts with a minus is whether that edge is held. So the question has lost its sign and got words: may the two ever be alike?
+
+And a price that we had written on a page was one too low, for five weeks. The program that knew it lay beside it, and nobody had started it.
+
+0 of 19.

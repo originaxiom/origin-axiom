@@ -264,3 +264,11 @@ def test_a_list_is_read_by_its_items_whatever_its_bullets():
         twin = text.replace(" is a count over the chain", " is a count over the chain " + note)
         assert _bare_statements(twin) == [], repr(bullet)
 
+
+
+def test_the_print_of_the_walk_carries_the_correction():
+    """P-813: the page and the lock had said for seven weeks that the outcome is withdrawn, and whoever ran the script read COMPRESSION and nothing else"""
+    import subprocess
+    import sys
+    out = subprocess.run([sys.executable, "-B", str(ARC / "b1028_walk.py")], capture_output=True, text=True, check=True).stdout
+    assert "outcome: COMPRESSION" in out and "NOT PROVED" in out[out.index("outcome: COMPRESSION"):]

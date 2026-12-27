@@ -51,6 +51,7 @@ Run:  python3 scripts/checks/check_test_vacuity.py [--both-literal]
 import ast
 import operator
 import os
+import re
 import subprocess
 import sys
 
@@ -318,16 +319,55 @@ def _lock_files():
     return sorted(set(out.split()))
 
 
+_ASLEEP = re.compile(r"(?:\w+\.)?(?:skip|xfail)|self\.skipTest|(?:\w+\.)*(?:Skipped|skip\.Exception|SkipTest)")
+
+
+def _mark_off(d):
+    """a mark under which a test never runs or never fails, whatever is the case: skip; skipif of something always true; xfail with no condition that is not strict"""
+    f, args, kw = (d.func, d.args, {k.arg: k.value for k in d.keywords}) if isinstance(d, ast.Call) else (d, [], {})
+    if not (isinstance(f, ast.Attribute) and isinstance(f.value, ast.Attribute) and f.value.attr == "mark"): return False
+    cond = args[0] if args else kw.get("condition")
+    always, strict = isinstance(cond, ast.Constant) and bool(cond.value), getattr(kw.get("strict"), "value", False) is True
+    return f.attr == "skip" or f.attr == "skipif" and always or f.attr == "xfail" and (cond is None or always) and not strict
+
+
+def _sleeps(s):
+    """a plain statement that skips where it stands"""
+    v = s.value if isinstance(s, ast.Expr) else s.exc if isinstance(s, ast.Raise) else None
+    v = v.func if isinstance(v, ast.Call) else v if isinstance(s, ast.Raise) else None
+    return v is not None and bool(_ASLEEP.fullmatch(ast.unparse(v)))
+
+
+def switched_off(tree):
+    """The tests of a file that never run, or cannot fail, under no condition: by a mark on the test, on its class or in `pytestmark`, by `__test__ = False`, or by a skip that
+    stands as a plain statement in the body, the class or the file (the seat's PV31).  A test that says when it is skipped is let be: a slow lane, a package that is missing."""
+    def all_of(body):
+        for n in body:
+            names = {getattr(t, "id", None) for t in n.targets} if isinstance(n, ast.Assign) else ()
+            if "pytestmark" in names and any(_mark_off(x) for x in (n.value.elts if isinstance(n.value, (ast.List, ast.Tuple)) else [n.value])): return True
+            if "__test__" in names and isinstance(n.value, ast.Constant) and not n.value.value or _sleeps(n): return True
+        return False
+    out, todo = [], [(tree.body, "", all_of(tree.body))]
+    while todo:
+        body, inside, off = todo.pop()
+        for n in body:
+            here = off or any(map(_mark_off, getattr(n, "decorator_list", ())))
+            if isinstance(n, ast.ClassDef): todo.append((n.body, inside + n.name + ".", here or all_of(n.body)))
+            elif isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) and n.name.startswith("test") and (here or any(map(_sleeps, n.body))): out.append(inside + n.name)
+    return out
+
+
 def read_locks():
     """One pass over every tracked lock.  Returns a table: the four classes, each a list of findings, and
     under "total" the number of test functions read, in tests/ and elsewhere."""
-    r = {"NO-ASSERT": [], "TAUTOLOGY": [], "BOTH-LITERAL": [], "CANNOT-FAIL": [], "READS-NOTHING": [], "WORKS-OUT": [], "total": {"tests": 0, "elsewhere": 0}}
+    r = {"NO-ASSERT": [], "TAUTOLOGY": [], "BOTH-LITERAL": [], "CANNOT-FAIL": [], "READS-NOTHING": [], "WORKS-OUT": [], "SWITCHED-OFF": [], "total": {"tests": 0, "elsewhere": 0}}
     for rel in _lock_files():
         try:
             tree = ast.parse(open(os.path.join(ROOT, rel), encoding="utf-8").read())
         except Exception:
             continue
         pure = pure_imports(tree)
+        r["SWITCHED-OFF"] += [f"{rel}::{name}" for name in switched_off(tree)]
         for fn in ast.walk(tree):
             if not (isinstance(fn, (ast.FunctionDef, ast.AsyncFunctionDef))
                     and fn.name.startswith("test")):

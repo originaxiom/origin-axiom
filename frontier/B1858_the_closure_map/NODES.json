@@ -109,7 +109,7 @@
    "P-211": "DONE"
   },
   "weave_or_thread": "weave",
-  "genesis_status_cell": "**POSTULATED, in an equivalent form [v1.50]** (DERIVED given one input at v1.49, regraded;"
+  "genesis_status_cell": "**POSTULATED, in an equivalent form [v1.50]** (DERIVED given one input at v1.49, …"
  },
  {
   "id": "G:GM2",
@@ -469,7 +469,7 @@
   "note": "",
   "rows_live": {},
   "weave_or_thread": "weave",
-  "genesis_status_cell": "OPEN **[v1.37] The owner's ruling of 2026-10-09 (relayed by the SM seat, its relay §49): k"
+  "genesis_status_cell": "OPEN **[v1.37] The owner's ruling of 2026-10-09 (relayed by the SM seat, its relay §49): …"
  },
  {
   "id": "G:FK11",
@@ -495,7 +495,7 @@
   "note": "",
   "rows_live": {},
   "weave_or_thread": "weave",
-  "genesis_status_cell": "UNEARNED — **[v1.60] earnable BY PREDICTION within a frame (GAP1's v1.60 rule; the owner's"
+  "genesis_status_cell": "UNEARNED — **[v1.60] earnable BY PREDICTION within a frame (GAP1's v1.60 rule; the …"
  },
  {
   "id": "G:FK12",
@@ -535,7 +535,7 @@
   "note": "",
   "rows_live": {},
   "weave_or_thread": "weave",
-  "genesis_status_cell": "**[v1.13] RULED BY THE PRINCIPLE** (main B1480; the owner, 2026-10-07: it is not his to de"
+  "genesis_status_cell": "**[v1.13] RULED BY THE PRINCIPLE** (main B1480; the owner, 2026-10-07: it is not his to …"
  },
  {
   "id": "G:FK14",
@@ -3542,7 +3542,7 @@
   ],
   "note": "",
   "status_cell": "the record's working state (no action on record)",
-  "excludes": "the gauge couplings, y_t, the Higgs mass and vev, the overall scale: six of the 19 (g₁, g₂, g₃, m_H, v, y_t) have no frame at all; three more of the nine outside the ten (θ̄, y_b/y_t, y_τ/y_t) are fra",
+  "excludes": "the gauge couplings, y_t, the Higgs mass and vev, the overall scale: six of the 19 (g₁, g₂, g₃, m_H, v, y_t) have no frame at all; three more of the nine outside the ten (θ̄, y_b/y_t, y_τ/y_t) are …",
   "rows_live": {},
   "weave_or_thread": "n/a"
  },
@@ -3563,7 +3563,7 @@
    "B1827"
   ],
   "note": "",
-  "status_cell": "UNSTATED in code (C-04, C-05) [S298, the web seat's review of 2026-11-03, verified on main: the adjoint-only H",
+  "status_cell": "UNSTATED in code (C-04, C-05) [S298, the web seat's review of 2026-11-03, verified on main: the adjoint-only …",
   "excludes": "a singlet (identity-channel) component; a sector-dependent Higgs",
   "rows_live": {},
   "weave_or_thread": "n/a"
@@ -3717,7 +3717,7 @@
    "B1827"
   ],
   "note": "",
-  "status_cell": "the scale CHOSEN (\"a human convention\"); **no running UNSTATED** [S298, the web seat's review of 2026-11-03, v",
+  "status_cell": "the scale CHOSEN (\"a human convention\"); **no running UNSTATED** [S298, the web seat's review of 2026-11-03, …",
   "excludes": "a frame defined at another scale; structured theory errors",
   "rows_live": {},
   "weave_or_thread": "n/a"
@@ -3871,7 +3871,7 @@
    "B1827"
   ],
   "note": "",
-  "status_cell": "FORCED by the foundations' stance (GAP1); **ruled 2026-11-03: a dictionary may be EARNED BY PREDICTION (GENESI",
+  "status_cell": "FORCED by the foundations' stance (GAP1); **ruled 2026-11-03: a dictionary may be EARNED BY PREDICTION …",
   "excludes": "the registration of a correct frame",
   "rows_live": {},
   "weave_or_thread": "n/a"
@@ -3959,7 +3959,7 @@
    "B1827"
   ],
   "note": "",
-  "status_cell": "CHOSEN (THE_BAR); **ruled 2026-11-03: two levels — a fixed screen makes a CANDIDATE, a held-out confirmation a",
+  "status_cell": "CHOSEN (THE_BAR); **ruled 2026-11-03: two levels — a fixed screen makes a CANDIDATE, a held-out confirmation …",
   "excludes": "recognising a correct positive after many negatives",
   "rows_live": {},
   "weave_or_thread": "n/a"
@@ -4981,30 +4981,6 @@
   "weave_or_thread": "n/a"
  },
  {
-  "id": "P:772",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-772 — "
-   ]
-  ],
-  "rows": [
-   "P-772"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 13,
-  "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
-  "rows_live": {
-   "P-772": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
   "id": "P:773",
   "layer": "15 debts",
   "kind": "debt",
@@ -5021,34 +4997,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 14,
+  "rank": 13,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:813",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-813 — "
-   ]
-  ],
-  "rows": [
-   "P-813"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 15,
-  "debt_class": "added on 2026-11-12 (S306p)",
-  "rows_live": {
-   "P-813": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5141,7 +5093,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 16,
+  "rank": 14,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

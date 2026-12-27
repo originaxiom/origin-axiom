@@ -232,16 +232,32 @@ def _run_one(test, limit=1800):
         return test, 124, time.time() - t, "ran past %d seconds" % limit
 
 
+def tracked_state(root=ROOT):
+    """{a tracked file that differs from the commit: the hash of what is on the disk, or "gone"}"""
+    env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
+    out = subprocess.run(["git", "--no-optional-locks", "status", "--porcelain", "--no-renames", "-z", "--untracked-files=no"], cwd=root, capture_output=True, text=True, env=env, check=True).stdout
+    return {e[3:]: hashlib.sha256((root / e[3:]).read_bytes()).hexdigest() if (root / e[3:]).is_file() else "gone" for e in out.split("\0") if len(e) > 3}
+
+
+def moved_under_the_run(before, after):
+    """what the run says of the tracked files that are not as they were when it began (the seat's PV27); empty if there is none"""
+    moved = sorted(p for p in {*before, *after} if before.get(p) != after.get(p))
+    return "%d TRACKED FILE(S) CHANGED WHILE THE TESTS RAN, by a test or by a hand, so this run is of no one tree: %s" % (len(moved), ", ".join(moved)) if moved else ""
+
+
 def run(tests, seconds, jobs):
     """run the files, the longest first, each in its own process; the red ones are said at the end"""
-    t, red = time.time(), []
+    t, red, before = time.time(), [], tracked_state()
     with concurrent.futures.ThreadPoolExecutor(jobs) as ex:
         for test, rc, s, out in ex.map(_run_one, sorted(tests, key=lambda f: -seconds.get(f, 60))):
             if rc not in (0, 5):                           # 5: nothing collected
                 red.append(test)
                 print("RED  %s\n%s" % (test, "\n".join(l for l in out.splitlines() if re.match(r"FAILED|ERROR|E  |ran past", l))[:1500]), flush=True)
     print("%d test file(s), %d red, %.1f minutes on %d process(es)" % (len(tests), len(red), (time.time() - t) / 60, jobs))
-    return 1 if red else 0
+    moved = moved_under_the_run(before, tracked_state())
+    if moved:
+        print(moved)
+    return 1 if red or moved else 0
 
 
 def build(tests, jobs, limit=1200):

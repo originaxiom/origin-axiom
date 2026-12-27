@@ -62,7 +62,7 @@ remain: point or weight, the charge premise at 5, and minimisation. The last two
 
 - **τ* = τ(Σ₀) on L⁶R(LR)^k as k → ∞.**
   - The web seat's sealed estimate: 0 + 6.06526(57)i (row 1614).
-  - Main's own recomputation beyond k = 1 is owed (P-739).
+  - Main's own recomputation beyond k = 1 is owed (P-739). *[2026-12-27: made at k = 2, where it gives 6.070 with an error of about 0.02 beside the seat's 6.08186(42) (B1854); at k = 3 it was not reached.]*
   - At k = 1, two independent instruments agree: 0 + 6.149i (B1847's 6.15 ± 0.15; the seat's 6.14916(41)).
 - **The real part is exact, by topology** (B1852). The imaginary part is numerical.
 - **Firewall.** τ* is computed blind to the six. P-714 holds that the six are read at τ* only inside a sealed card,

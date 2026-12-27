@@ -163,6 +163,10 @@ def main() -> int:
                 (r"\*\*11 = irreducible inputs\*\*", "11 = irreducible"),
                 (r"4 \+ 10 = 14", "rows 4+10=14"),
                 (r"\*\*14 = rows\s+outstanding\*\*", "14 = rows outstanding")]
+    # 2026-12-27 (P-757): the figures since are stale too, and none of them is while it is the live one.  "4 + 10 = 14" was
+    # the count of rows once and is the count of sources now, so no page could have met both halves of this step.
+    patterns += [(r"4 \+ %d = %d" % (n, n + 4), "irreducible 4+%d=%d" % (n, n + 4)) for n in range(8, nsources)]
+    patterns = [(pat, what) for pat, what in patterns if pat != r"4 \+ %d = %d" % (nsources, irred)]
     live_stale, kept = [], []
     for pat, what in patterns:
         for m in re.finditer(pat, verdict):

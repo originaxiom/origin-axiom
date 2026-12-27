@@ -54,8 +54,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 # OA_RETRACTIONS_LEDGER points the check at a copy, for tests only -- the failure path has to
 # be exercisable against a real-shaped file without editing the real one (relay_debt.py does the
 # same with OA_RELAY_TODAY). The gate never sets it.
-LEDGER = pathlib.Path(os.environ.get("OA_RETRACTIONS_LEDGER")
-                      or ROOT / "docs" / "RETRACTIONS.md")
+_STAND_IN = os.environ.get("OA_RETRACTIONS_LEDGER")
+LEDGER = pathlib.Path(_STAND_IN or ROOT / "docs" / "RETRACTIONS.md")
 
 # The corpus's retraction vocabulary, as actually used in this ledger's existing rows:
 # RETRACTED (B519), REFUTED (B90), CORRECTED (B95), REPLACED (PC13), WITHDRAWN (B438),
@@ -119,6 +119,8 @@ def check() -> tuple[list[str], dict]:
 
 
 def main() -> int:
+    if _STAND_IN and "PYTEST_CURRENT_TEST" not in os.environ:      # P-806's rule, for the third of the three (the seat's PV28)
+        print("  retraction-debt: OA_RETRACTIONS_LEDGER is set outside a test: it would stand in for the ledger. Unset it"); return 1
     debts, counts = check()
     if counts:
         print(f"  retraction-debt: {counts['registered']} of {counts['retracted']} "

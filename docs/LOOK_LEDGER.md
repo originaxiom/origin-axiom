@@ -26,6 +26,7 @@ sector is listed with its target.
 | B1712 | sealed | the six over every line of order ≤ 12 | NEGATIVE |
 | B1713 | sealed | the mixing (the complement) | NEGATIVE |
 | B1720 | sealed | the six at the thread's own point | NEGATIVE |
+| B1724 | after the fact (added 2026-12-27, P-757) | the six and the nine once more, the earlier looks with the other reading | PROVED for its mathematics; no earlier outcome changes |
 | B1722 | sealed | which thread | NEGATIVE |
 | B1723 | sealed | the golden valley | NEGATIVE |
 | B1726 | sealed | the six, fresh grid | PROVED (0.12%) |

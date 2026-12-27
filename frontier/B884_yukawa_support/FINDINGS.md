@@ -52,3 +52,9 @@ exactly as rigid as the charge assignment itself. Residual exactness note: upgra
 nonvanishing verdicts from sampled-at-scale to symbolic requires exact graded bases over the
 splitting fields (B886's machinery makes this reachable) — priced, low priority now that the
 pattern is decided.
+
+## Dated note, 2026-12-27 (P-757, the audit's E12)
+
+- **The control with random vectors gives the size of the cubic, and no test of a zero.** That the small cells are nought is shown by the charges, which forbid each of them, and not by the gap.
+- **`yukawa_support.py` cannot make its own input.** Where `levi_charges.json` is missing it runs `make_levi_charges.py`, which writes `levi_charges_r0.json` to `r2.json`, and then opens the
+  first name. The file is committed, so the run on the record is not touched. *The script is left as it ran.*

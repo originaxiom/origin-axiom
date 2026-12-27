@@ -44,20 +44,20 @@ three priced axioms, disclosed. In sense (3) — two numbers and one firewall.
 
 ## PART 0.5 — THE FORCEDNESS CENSUS
 *(gate: `scripts/checks/forcedness_census.py` — regenerates from `docs/THEOREM_LEDGER.md`
-and FAILS on drift; B1123, verified against current main: 39 of 43, PASS)*
+and FAILS on drift; B1123, verified against main as it was then: 39 of 43, PASS; on 2026-12-27: 53 of 57, PASS)*
 
 Part 0 counts what the chain COSTS. This counts what it CHOOSES — and the two are one
 argument stated twice.
 
 | label | count |  | label | count |
 |---|---|---|---|---|
-| THEOREM | 35 |  | NO-GO | 8 |
+| THEOREM | 36 |  | NO-GO | 8 |
 | IDENTITY | 6 |  | COROLLARY | 1 |
 | AXIOM | **4** |  | CENSUS | 2 |
 
-*(counts as of 2026-09-16, 56 links C1–C56; the table read 26/5/6/1/4/1 at 43 links when Part 0.5 was written, and the gate has re-derived it from the ledger at every landing since)*
+*(counts as of 2026-12-27, 57 links; the table read 26/5/6/1/4/1 at 43 links when Part 0.5 was written, and the gate has re-derived it from the ledger at every landing since)*
 
-**39 of 43 links are FORCED.** The four axioms are **C3, C4, C5** — inexhaustible
+**53 of 57 links are FORCED** *(39 of 43 when this was written)*. The four axioms are **C3, C4, C5** — inexhaustible
 description, the geometric carrier, orientation, **all BEFORE the knot** — and **C18**,
 the observer's closings, in the measurement layer **after the algebra is already in hand**.
 *(This is Part 0's **three** genesis choices — C3/C4/C5 — plus one: Part 0 counts the

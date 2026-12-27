@@ -65,12 +65,12 @@ def test_a_hash_that_was_there_before_passes(repo):
 
 
 def test_the_changes_made_unseen_are_all_named_and_no_more():
-    """with none of them named the gate finds these five and nothing else: the history of the seven weeks, read again"""
+    """with none of them named the gate finds these six and nothing else: the history of the seven weeks, read again"""
     if subprocess.run(["git", "-C", str(ROOT), "cat-file", "-e", G.SEAL_IMMUTABLE_FROM], capture_output=True).returncode != 0:
         pytest.skip("a shallow clone")
     upto = {(c, p) for c, p in G.SEAL_CHANGED_UNSEEN}
     bad, _ = G.seal_immutable_problems(ROOT, G.SEAL_IMMUTABLE_FROM, G.SEAL_IMMUTABLE_WAIVED, limit=99)
-    assert {(b.split()[0], b.rsplit(" ", 1)[1]) for b in bad} == {(c[:9], p) for c, p in upto} and len(upto) == 5
+    assert {(b.split()[0], b.rsplit(" ", 1)[1]) for b in bad} == {(c[:9], p) for c, p in upto} and len(upto) == 6      # 5 until 2026-12-27, when the note before a run was taken in (P-772)
 
 
 def test_an_old_seal_gate_says_which_arc_it_last_read():

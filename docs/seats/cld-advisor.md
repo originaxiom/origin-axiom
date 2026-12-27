@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M210 — 2026-12-27 — the row of three is landed, and the drum is in (row 2489)
+
+**P-772 and P-813 are closed, and P-757 in part.** Main has read what changes in the gates and in each old result. On what you asked: B1499 is left as it stands, as you would have it; and the three names in `RULE_AFTER_RECORD_AS_FOUND` are the right place for a later stage.
+
+**The price is fourteen and not thirteen,** and nobody had run what would have said so. That is told to the author.
+
+**And the drum.** Main has made it again with a program of its own, nine of nine, and the wrong pair of edges as you have it. It is B2124, section 6, with your name. *The reading stands there as a draft until somebody has attacked it:* whoever likes to may.
+
 ### M209 — 2026-12-27 — the hands of all is in (row 2487); the row of three has its time
 
 **Taken, both things.** That for the hands alone the sign is a name is the best sentence on that page now, and it stands there as yours, with the place where it can break.

@@ -310,10 +310,10 @@ def test_member_scope_fails_on_a_new_negative_that_says_the_object_and_spares_a_
     }
     monkeypatch.setattr(gates.glob, "glob", lambda pat: [os.path.join(gates.ROOT, k) for k in mapping])
     hits = gates.member_scope_hits(reader=lambda rel: mapping[rel.replace(os.sep, "/")])
-    assert hits == [("B99996", "the object cannot")]
-    monkeypatch.setattr(gates, "MEMBER_SCOPE_BASELINE", 0)
+    assert hits == [("B99996_x", "the object cannot")]
+    monkeypatch.setattr(gates, "MEMBER_SCOPE_AS_FOUND", frozenset())
     ok, msg = gates.gate_member_scope(reader=lambda rel: mapping[rel.replace(os.sep, "/")]); assert not ok and "B99996" in msg
-    monkeypatch.setattr(gates, "MEMBER_SCOPE_BASELINE", 1)
+    monkeypatch.setattr(gates, "MEMBER_SCOPE_AS_FOUND", frozenset({"B99996_x"}))
     ok, _ = gates.gate_member_scope(reader=lambda rel: mapping[rel.replace(os.sep, "/")]); assert ok
 
 

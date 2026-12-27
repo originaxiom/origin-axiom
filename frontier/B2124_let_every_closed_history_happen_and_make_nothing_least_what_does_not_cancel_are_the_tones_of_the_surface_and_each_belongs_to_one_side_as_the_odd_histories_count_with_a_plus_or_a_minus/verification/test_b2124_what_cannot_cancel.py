@@ -58,3 +58,16 @@ def test_no_level_hears_which_way_round():
     assert [m.told(n)[1:] for n in range(2, 13)] == [(0, 0)] * 11
     assert [m.told(n, False)[1:] for n in (3, 4, 5, 7)] == [(8, 8), (0, 0), (0, 0), (48, 48)]
     assert m.over_the_whole_numbers(6) == [] and "LLLRLRR" in m.over_the_whole_numbers(7)
+
+
+def test_four_ways_to_hold_a_drum():
+    """nine tones of section 1 from a drum and no history, on a coarse net; held on a wrong pair of edges it gives none of them (the control)"""
+    import importlib.util
+    import pathlib
+    p = pathlib.Path(__file__).resolve().parent / "four_ways_to_hold_a_drum.py"
+    s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    page = ((3.703, 6.620, 8.523), (5.879, 8.042, 9.860), (9.534, 12.173, 14.359)); held = [w[1] for w in m.WAYS]
+    for want, h in zip(page, held):
+        assert max(abs(a - b) for a, b in zip(m.tones(h, 40, 170), want)) < 0.03
+    wrong = m.tones(held[3], 40, 170)
+    assert all(min(abs(a - b) for a, b in zip(wrong, row)) > 0.1 for row in page)

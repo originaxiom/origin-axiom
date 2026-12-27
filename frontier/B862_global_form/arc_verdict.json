@@ -2,7 +2,7 @@
  "id": "B862",
  "verdict": "PROVED",
  "instrument": false,
- "claim_one_line": "The cascade's step-3 winner, as a GROUP inside SU(5), is S(U(3)xU(2)) = [SU(3)xSU(2)xU(1)]/Z6 -- kernel computed exactly (order 6, all sixth-root indices, hypercharge direction diag(2,2,2,-3,-3)/6 explicit). The SM's own data leaves Gamma in {1,Z2,Z3,Z6} ambiguous (Tong 1705.01853); the chain FORCES Z6, resolving a structural ambiguity the SM itself cannot -- conditional on exactly what the cascade is conditional on (P5 + the fused rule), and falsifiable in principle via line-operator spectra.",
+ "claim_one_line": "The cascade's step-3 winner, as a GROUP inside SU(5), is S(U(3)xU(2)) = [SU(3)xSU(2)xU(1)]/Z6 -- kernel computed exactly (order 6, all sixth-root indices, hypercharge direction diag(2,2,2,-3,-3)/6 explicit). The SM's own data leaves Gamma in {1,Z2,Z3,Z6} ambiguous (Tong 1705.01853); the chain FORCES Z6, resolving a structural ambiguity the SM itself cannot -- conditional on exactly what the cascade is conditional on (P5 + the fused rule), and falsifiable in principle via line-operator spectra. [SCOPED 2026-12-27 (P-757, the audit's P3; from B950 and B952): the Z6 stands for the group inside SU(5); inside E6 the chain ends at su(3) + su(2) + u(1)^3, dimension 14 and rank 6: the Standard Model's algebra and two more U(1)s, which no step of this kind can remove]",
  "depends_on": [
   "B861",
   "B860",

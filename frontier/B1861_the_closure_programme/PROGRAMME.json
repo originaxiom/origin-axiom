@@ -492,9 +492,7 @@
   "P-589": "WP-0.1",
   "P-653": "WP-0.3",
   "P-757": "WP-0.7",
-  "P-772": "WP-0.7",
   "P-773": "WP-0.12",
-  "P-813": "WP-0.1",
   "P-865": "WP-0.2",
   "P-869": "WP-0.2",
   "P-876": "WP-0.2",
@@ -892,13 +890,17 @@
    "wp": "WP-0.7"
   },
   "G14": {
-   "note": "B1880: of the finding's four parts, two are met in part. A verdict file that cannot be read as JSON now fails the gate arc-data and is named (the seat's planted case PV14, which passed with the count one lower; a committed test plants it on an arc nothing depends on). And the old lines of the arrival gate are frozen by key and not by count. Left: the other baselines that are counts and not named sets; the ESCALATED markers that never expire; an id matched as a substring of a longer id",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the lines of the member-scope gate are held by name",
    "short": "baselines are counts, markers never expire, ids match as substrings",
    "state": "PARTLY FIXED",
    "trail": [
     [
      "REPRODUCED",
      "main ran the seat's own planted violation in a scratch clone of main at 30dd1fea7 (B1865): not caught. Earlier, by main's reader: main's reader planted the audit's violation in a scratch clone of today's main and ran the gate on the clean tree at that commit: a verdict file cut to invalid JSON is skipped by the gate that reads it; it is noticed only where the arc has dependants, and by a view generator"
+    ],
+    [
+     "PARTLY FIXED",
+     "B1880: of the finding's four parts, two are met in part. A verdict file that cannot be read as JSON now fails the gate arc-data and is named (the seat's planted case PV14, which passed with the count one lower; a committed test plants it on an arc nothing depends on). And the old lines of the arrival gate are frozen by key and not by count. Left: the other baselines that are counts and not named sets; the ESCALATED markers that never expire; an id matched as a substring of a longer id"
     ]
    ],
    "was": [
@@ -926,15 +928,25 @@
    "wp": "WP-0.7"
   },
   "G5": {
-   "note": "B1863: the append-only gate fails closed without a repository, and the runner prints a gate that checked nothing as SKIP with its own words (the review tool's fresh clone counts it against the clone). Left: the four gates that still skip there, and the four deletions that pass (the identification baseline, the retracted-phrase registry, every arc test, an emptied law map and theorem ledger). Main's reader's run corrected one detail: two gates the audit lists do fail closed",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: git sent to answer for another place is refused",
    "short": "'gates fail closed' is false for many gates",
    "state": "PARTLY FIXED",
+   "was": [
+    "PARTLY FIXED",
+    "B1863: the append-only gate fails closed without a repository, and the runner prints a gate that checked nothing as SKIP with its own words (the review tool's fresh clone counts it against the clone). Left: the four gates that still skip there, and the four deletions that pass (the identification baseline, the retracted-phrase registry, every arc test, an emptied law map and theorem ledger). Main's reader's run corrected one detail: two gates the audit lists do fail closed"
+   ],
    "wp": "WP-0.7"
   },
   "G6": {
-   "note": "main ran the seat's own planted violation in a scratch clone of main at 30dd1fea7 (B1865): not caught. Earlier, by main's reader: main's reader planted the audit's violation in a scratch clone of today's main and ran the gate on the clean tree at that commit with the date set 30, 60 and 365 days after the commit: four gates turn red on identical content",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the third variable that stood in for the record is refused outside a test",
    "short": "four gates read today's date",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main ran the seat's own planted violation in a scratch clone of main at 30dd1fea7 (B1865): not caught. Earlier, by main's reader: main's reader planted the audit's violation in a scratch clone of today's main and ran the gate on the clean tree at that commit with the date set 30, 60 and 365 days after the commit: four gates turn red on identical content"
+    ]
+   ],
    "was": [
     "READER",
     "main's reader planted the audit's violation in a scratch clone of today's main and ran the gate on the clean tree at that commit with the date set 30, 60 and 365 days after the commit: four gates turn red on identical content"
@@ -988,9 +1000,15 @@
    "wp": "WP-0.3"
   },
   "L10": {
-   "note": "main re-ran it in a clean checkout (B1873): two test files pass and leave a tracked evidence file modified (B1464's seal census); the seat saw a second file change on its machine",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: B1464's test writes in a folder of its own, and a landing run is red if a tracked file changes under it",
    "short": "the suite rewrites tracked evidence files",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran it in a clean checkout (B1873): two test files pass and leave a tracked evidence file modified (B1464's seal census); the seat saw a second file change on its machine"
+    ]
+   ],
    "was": [
     "READER",
     "by reading, main's reader: two locks run scripts that write tracked files. main's reader planted the audit's violation in a scratch clone of today's main and ran the gate on the clean tree at that commit: a test that appends to a tracked file leaves the tree changed and nothing notices; the full suite was not run"
@@ -1056,9 +1074,13 @@
    "wp": "WP-0.3"
   },
   "L9": {
-   "note": "main's own reading: two tests compare a function with the expression that defines it; the count of silent skips is not checked",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: a test that is switched off under no condition is refused",
    "short": "core tests that compare a value with itself; silent skips",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "was": [
+    "REPRODUCED",
+    "main's own reading: two tests compare a function with the expression that defines it; the count of silent skips is not checked"
+   ],
    "wp": "WP-0.3"
   },
   "M1": {
@@ -1078,9 +1100,15 @@
    "wp": "WP-0.9"
   },
   "M11": {
-   "note": "main re-ran the deciding commands itself (B1870): the reviewer page's sentence 'Every PROVED arc names its test locks' is a fixed string in the generator; on main 421 of 1079 PROVED arcs name no test file in their findings",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the reviewer's page says that an arc names its locks where it has some",
    "short": "a generated page asserts false universals",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran the deciding commands itself (B1870): the reviewer page's sentence 'Every PROVED arc names its test locks' is a fixed string in the generator; on main 421 of 1079 PROVED arcs name no test file in their findings"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1098,9 +1126,13 @@
    "wp": "WP-0.9"
   },
   "M3": {
-   "note": "main's own SnapPy run: the sister manifold has the same volume, is amphicheiral and has the same tetrahedron shapes; only the homology separates them. The code, the constant and the test still say five independent filters",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the code says what does not part the figure-eight from its sister, and what does",
    "short": "three of four further filters do not separate the sister manifold",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "was": [
+    "REPRODUCED",
+    "main's own SnapPy run: the sister manifold has the same volume, is amphicheiral and has the same tetrahedron shapes; only the homology separates them. The code, the constant and the test still say five independent filters"
+   ],
    "wp": "WP-0.9"
   },
   "M4": {
@@ -1134,9 +1166,15 @@
    "wp": "WP-0.9"
   },
   "M7": {
-   "note": "main re-ran the deciding commands itself (B1870): B1855's title says the run of 6 is 'proved least' though main re-ran neither of the seat's two lemmas (P-741, queued), and its claim line says 'every lcm(S) >= 12' without the range of S that its scope field carries",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the scope stands in B1855's line",
    "short": "B1855's titles say proved for a step main did not re-run",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran the deciding commands itself (B1870): B1855's title says the run of 6 is 'proved least' though main re-ran neither of the seat's two lemmas (P-741, queued), and its claim line says 'every lcm(S) >= 12' without the range of S that its scope field carries"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1144,9 +1182,15 @@
    "wp": "WP-0.9"
   },
   "M8": {
-   "note": "main re-ran the deciding commands itself (B1870): B1850 says every quote was found verbatim, 313 of 313; its checker tests only that a quote is a substring of the file named. The audit's 76 of 86 was not re-derived",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: B1850's line says what a found quote shows",
    "short": "B1850's verbatim quotes mostly quote the row's own title",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran the deciding commands itself (B1870): B1850 says every quote was found verbatim, 313 of 313; its checker tests only that a quote is a substring of the file named. The audit's 76 of 86 was not re-derived"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1180,9 +1224,15 @@
    "wp": "WP-0.1"
   },
   "P3": {
-   "note": "main re-ran the deciding commands itself (B1870): B892 carries the correction (its 14-dimensional algebra is not the Standard Model's); B861, B862, B863 and B1028 carry no pointer to it, and B994's table still says its chains end at the Standard Model",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: B861, B862, B863 and B994 say where their chain ends inside E6",
    "short": "an endpoint correction did not reach five arcs",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran the deciding commands itself (B1870): B892 carries the correction (its 14-dimensional algebra is not the Standard Model's); B861, B862, B863 and B1028 carry no pointer to it, and B994's table still says its chains end at the Standard Model"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1200,9 +1250,13 @@
    "wp": "WP-0.1"
   },
   "P5": {
-   "note": "the read-out rule's page carries the dated notes of S306n and Review 77; the earlier arc's section is not yet checked",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the page says what main has recomputed and what not",
    "short": "a withdrawn tube value still cited; the read-out rule's page stale",
    "state": "PARTLY FIXED",
+   "was": [
+    "PARTLY FIXED",
+    "the read-out rule's page carries the dated notes of S306n and Review 77; the earlier arc's section is not yet checked"
+   ],
    "wp": "WP-0.1"
   },
   "P6": {
@@ -1216,9 +1270,15 @@
    "wp": "WP-0.1"
   },
   "P7": {
-   "note": "main re-ran the deciding commands itself (B1870): the forcedness check prints 53 of 57 while '39 of 43' stands as current on at least seven pages; the law map's banner says 113 rows against 329; two arc ids are each shared by more than one folder (1570 verdict files, 1567 ids)",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: 53 of 57 links on three pages; GENESIS is left for its next version",
    "short": "stale counts and duplicate arc ids",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran the deciding commands itself (B1870): the forcedness check prints 53 of 57 while '39 of 43' stands as current on at least seven pages; the law map's banner says 113 rows against 329; two arc ids are each shared by more than one folder (1570 verdict files, 1567 ids)"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1288,9 +1348,15 @@
    "wp": "WP-0.2"
   },
   "V5": {
-   "note": "main re-ran the deciding commands itself (B1870): in part. The look ledger has no row for B1658, B1659 or B1724. Only B1658 clearly reads seen data, by its own findings; B1659 says it uses none; B1724 re-reads earlier calibrations. Two error bars for one quantity stand on record",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: B1724 is in the ledger of looks",
    "short": "three looks missing from the look ledger; two conventions in one pipeline",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran the deciding commands itself (B1870): in part. The look ledger has no row for B1658, B1659 or B1724. Only B1658 clearly reads seen data, by its own findings; B1659 says it uses none; B1724 re-reads earlier calibrations. Two error bars for one quantity stand on record"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1298,9 +1364,13 @@
    "wp": "WP-0.2"
   },
   "W1": {
-   "note": "main's reader planted the audit's violation in a scratch clone of today's main and ran the gate on the clean tree at that commit: a new negative line worded about the object on a one-thread arc is caught alone, and passes when one old line is reworded in the same commit, since the gate is a count against a baseline",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: held by name",
    "short": "the member-scope gate is a count",
-   "state": "READER",
+   "state": "PARTLY FIXED",
+   "was": [
+    "READER",
+    "main's reader planted the audit's violation in a scratch clone of today's main and ran the gate on the clean tree at that commit: a new negative line worded about the object on a one-thread arc is caught alone, and passes when one old line is reworded in the same commit, since the gate is a count against a baseline"
+   ],
    "wp": "WP-0.11"
   },
   "W2": {
@@ -1314,9 +1384,15 @@
    "wp": "WP-0.11"
   },
   "W3": {
-   "note": "main re-ran the deciding commands itself (B1870): TERMINOLOGY.md:11 defines 'the object' as the figure-eight complement, while GENESIS's fork on the family as object is ruled to the word states; the two do not agree on the default noun",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the entry says that the object is the whole and a knot a thread",
    "short": "'the object' still names one thread in the terminology",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "REPRODUCED",
+     "main re-ran the deciding commands itself (B1870): TERMINOLOGY.md:11 defines 'the object' as the figure-eight complement, while GENESIS's fork on the family as object is ruled to the word states; the two do not agree on the default noun"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1334,9 +1410,15 @@
    "wp": "WP-0.11"
   },
   "W5": {
-   "note": "main re-ran the deciding commands itself (B1870): of its six instances, four now carry dated scope notes (B854, B997, B1855, B1853; by B1859, B1862 and Review 77). Left: B1291's verdict file has no scope and no pointer to the arc that re-scoped it; the sixth, on the nulls, was not checked",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: B1291's line carries B1292's correction",
    "short": "six findings of this audit are of the same class",
    "state": "PARTLY FIXED",
+   "trail": [
+    [
+     "PARTLY FIXED",
+     "main re-ran the deciding commands itself (B1870): of its six instances, four now carry dated scope notes (B854, B997, B1855, B1853; by B1859, B1862 and Review 77). Left: B1291's verdict file has no scope and no pointer to the arc that re-scoped it; the sixth, on the nulls, was not checked"
+    ]
+   ],
    "was": [
     "OPEN",
     ""
@@ -1388,13 +1470,17 @@
    "wp": "WP-0.10"
   },
   "X3": {
-   "note": "main re-ran it (B1873): the script the foundation cites for the live price, outside_bench/certificates/the_price_is_twelve.py, exits 1 on main ('24 ROWS OUTSTANDING' is not stated in the verdict page) and nothing runs it; the other script for the same price, B1266's, passes on a typed 4. Both halves of the finding stand. B1870 had tested the second script, the finding having named none",
+   "note": "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: the certificate passes and a test runs it: the price is 4 + 10 = 14; GENESIS still says 13",
    "short": "the printed identification price undercounts, and its script fails",
-   "state": "REPRODUCED",
+   "state": "PARTLY FIXED",
    "trail": [
     [
      "REPRODUCED",
      "main re-ran the deciding commands itself (B1870): in part. The certificate script does not fail on main: it exits 0, its four tests pass, and it is unchanged since the audited commit. What holds is that the '4' in '4 + 9 = 13' is a typed constant"
+    ],
+    [
+     "REPRODUCED",
+     "main re-ran it (B1873): the script the foundation cites for the live price, outside_bench/certificates/the_price_is_twelve.py, exits 1 on main ('24 ROWS OUTSTANDING' is not stated in the verdict page) and nothing runs it; the other script for the same price, B1266's, passes on a typed 4. Both halves of the finding stand. B1870 had tested the second script, the finding having named none"
     ]
    ],
    "was": [
@@ -2436,8 +2522,7 @@
    "debts": [
     "P-318",
     "P-320",
-    "P-589",
-    "P-813"
+    "P-589"
    ],
    "findings": [
     "P1",
@@ -2691,7 +2776,6 @@
    "closure_nodes": [],
    "debts": [
     "P-757",
-    "P-772",
     "P-881"
    ],
    "findings": [
@@ -5119,9 +5203,9 @@
   "audit_findings_by_state": {
    "FIXED": 13,
    "OPEN": 0,
-   "PARTLY FIXED": 17,
-   "READER": 3,
-   "REPRODUCED": 40
+   "PARTLY FIXED": 30,
+   "READER": 2,
+   "REPRODUCED": 28
   },
   "budget": {
    "ansatz": 1,
@@ -5135,8 +5219,8 @@
   "candidate_frame_joints": 14,
   "conditional_headlines_released_by_closing_one_choice": 0,
   "conditional_results": 19,
-  "debts": 16,
-  "debts_on_the_map_joined_to_nothing": 15,
+  "debts": 14,
+  "debts_on_the_map_joined_to_nothing": 13,
   "exits_by_kind": {
    "ADMITTED": 4,
    "BACK-EDGE NAMED": 6,
@@ -5172,7 +5256,7 @@
   "inputs_with_an_exit_on_the_table": 9,
   "lanes_supplied_inputs": 7,
   "map_dependencies_between_packages": 21,
-  "map_nodes": 211,
+  "map_nodes": 209,
   "nodes_assigned": 136,
   "nodes_needing_a_path": 136,
   "open_choices_under_each_conditional_headline": {

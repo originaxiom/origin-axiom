@@ -846,7 +846,7 @@ completion, finite and archimedean, which are exactly its two faces:
 - **The finite shadow is structure.** E₆ is a reduction mod the ramified prime √−3
   (SL(2,𝔽₃) ≅ 2T → McKay); the Chern–Simons term is finite-group-valued (B1108); the
   being face reads the abelianization. This is the FORCED face — the Part 0.5 census
-  (`THE_END_TO_END_CHAIN.md`): 39 of 43 links, the stretch from the knot to the algebra
+  (`THE_END_TO_END_CHAIN.md`): 39 of 43 links *(2026-12-27: 53 of 57 today; it was 39 of 43 when this was written)*, the stretch from the knot to the algebra
   axiom-free, **E₆ handed over at the object's hyperbolic ℚ(√−3) end** (2T→E₆, McKay; B981/B248 — the "level 15 factors" CRT reading withdrawn, cc3 1a0b5a90).
 - **The archimedean shadow is physics.** The volume, the action, the spectra, the growth
   rates, and Lorentz (B1114: E₆ ⊇ so(3,1) ⊕ su(3), the signature the observer's). This is

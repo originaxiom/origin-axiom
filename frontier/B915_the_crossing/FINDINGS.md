@@ -72,3 +72,8 @@ diagnostic is not a calibrated error) are recorded in HARVEST_LEDGER. `verificat
 ## Addendum 2026-09-09 (S9, the paper's second hostile read) — the truncation band in the prose above does not match `results.json`
 
 The prose line "Truncation band at nearest approach (1↔2-loop): σ_th = (0.0018, 0.0028)" is contradicted by the sealed computation's own `results.json`, where the truncation σ for sin²θ_W is 3.04×10⁻⁴ and the experimental σ is 4×10⁻⁵: on those numbers the sin²θ_W gap +0.00197 contributes **6.4** of the quoted 15.97 σ (α_s contributes 14.6; √(6.4² + 14.6²) = 15.97 reproduces `d_min_euclidean_sigma`), and against the experimental error alone it is **49 σ**. The paper had said "within about 1σ" on the strength of the prose line; that sentence is withdrawn from the paper, which now reports the discrepancies themselves (α_s 0.077 vs 0.118; sin²θ_W 0.2293 vs 0.2312). The verdict MISS is unchanged. Found by a fresh-seat rigor read of the paper (2026-09-09); the `results.json` numbers are the record.
+
+## Dated note, 2026-12-27 (P-757, the audit's E12)
+
+**One measured number more than the sealed page says went in.** `curve_point` finds the first of the two predictions with the strong coupling set to 0.118 at the start, the measured one; the sealed page says that nothing
+measured enters but the electromagnetic coupling. It enters at the second loop alone. *How much it moves is not worked out here, since that would be a new comparison. The verdict is a miss.*

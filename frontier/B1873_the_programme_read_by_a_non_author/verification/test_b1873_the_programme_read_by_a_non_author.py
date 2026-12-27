@@ -24,13 +24,14 @@ def test_the_recount_runs_and_says_what_the_findings_quote():
     out = subprocess.run([sys.executable, "-B", str(HERE / "read_checks.py")], capture_output=True, text=True, check=True, timeout=300).stdout
     for s in ("every one is in a package upstream of the sealed card: True", "the sealed card now waits on the suite and on the comparison's own instruments: True",
               "packages marked started while a need has not started: 0", "every finding names what it bears on: True",
-              "the script the foundation cites for the live price exits 1"):
+              "the script the foundation cites for the live price exits 0"):      # 1 until 2026-12-27 (P-757): the page states the price that the ledger gives
         assert s in out, s
     # CORRECTED 2026-11-13 (Review 81, the SM seat's finding 08): the exit code alone passed while item 6 had lost its failure
     # line; the line itself is now asked for, in the run and in the kept output
-    assert "exits 1: - VERDICT: the live figure" in out and "(no failure line)" not in out
+    # 2026-12-27: and since the script passes, that there is no such line, and that something runs it
+    assert "exits 0: (no failure line)" in out and "that run it: 0" not in out
     sealed = (HERE / "read_checks_run.txt").read_text(encoding="utf-8")
-    assert "(no failure line)" not in sealed and "exits 1: - VERDICT: the live figure" in sealed      # Review 81, the SM seat's 08
+    assert "exits 0: (no failure line)" in sealed      # Review 81, the SM seat's 08
     # 8 at the read; 9 since the owner named the orientation's condition on 2026-11-11 (B1879), which the run now prints
     # The count of debts joined to nothing was typed here (64 at the read, then 65, 66, 67): a pin on a live value, edited each time
     # a debt was registered.  What it stood for is asserted instead: the run's three counts agree
@@ -58,7 +59,7 @@ def _what_the_live_run_does_not_say(run):
     return bad
 
 
-THE_LINE_THAT_ENDS_IN_ANOTHER_SCRIPTS_WORDS = "6. the script the foundation cites for the live price exits 1:"
+THE_LINE_THAT_ENDS_IN_ANOTHER_SCRIPTS_WORDS = "6. the script the foundation cites for the live price exits 0:"
 
 
 def _the_lines_that_differ(live, kept, but=THE_LINE_THAT_ENDS_IN_ANOTHER_SCRIPTS_WORDS):

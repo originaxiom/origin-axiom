@@ -101,6 +101,23 @@ In the plainer reading of line 10 of the argument matter comes once for each sig
 
 **These are the new tones that agy had found on the 26th for its three kinds of odd and even,** 5.4173, 7.2209, 8.2737 and 8.9229 (M72, row 2404), by another sum, and without a thought of families. *Why it has to be so:* a history moves the three signs among one another, and three things that are moved are one that stays and two that turn. How many signs are kept is one, for what stays, and what agy's kind of two says of the history. **So the three kinds of odd and even and the three families of that reading are the same three.** *And the tones of the first two sides come back there once more, 9.53, 12.17 and 13.78: the same waves on a larger surface (agy-exp, row 2479, and agy-002, row 2484, each alone).* *It gives none of them a size. It says that a sum over all histories hears them, and at which pitches.*
 
+## 6. Four ways to hold one drum
+
+*The builder's (row 2489). The numbers have been made again by main with a program of its own; the mathematics is known. **The reading below is a draft: nobody has attacked it.***
+
+Folded up by the moves, the surface of all shapes is half a triangle, and it has two kinds of edge. *Where the two records are alike,* equally long, the exchange changes nothing. *Where they stand at right angles,* one of the two can be turned about and nothing changes. A wave that comes back with a minus from a turn that leaves a place alone is nought at that place. If an exchange counts with e and an add with s, the first kind of edge asks for e and the second for e s:
+
+| an add | an exchange | nought where the two are alike | nought at right angles | tones of the drum |
+|---|---|---|---|---|
+| plus | plus | no | no | chance and the opening are here |
+| minus | plus | no | yes | 3.704, 6.621, 8.524 |
+| minus | minus | yes | no | 5.880, 8.043, 9.862 |
+| plus | minus | yes | yes | 9.536, 12.176, 14.364 |
+
+**So the four sides are four ways to hold one drum, and there are four since there are two kinds of edge.** The nine tones are those of section 1, here from no history at all; held on a wrong pair of edges the drum gives 5.694, 7.819 and 9.600, which is on no list (`verification/four_ways_to_hold_a_drum.py`). Chance needs every edge free, and the opening lies between two edges, one of each kind; so in one part alone they go together.
+
+*The reading (the builder's, a draft).* With a minus for the exchange nothing is met where the two are alike. **So plus or minus asks: may the two records ever be alike?** Whoever wants chance has to let them. No line of the argument has been found that forbids it, and none that asks for it. *Where it can break:* the wave is one over all shapes and no state of two records, and that its sign is theirs is the reading.
+
 ## What stands against it
 
 1. **All of it is known mathematics.** That it fits what was asked is a reading.

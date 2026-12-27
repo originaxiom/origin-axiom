@@ -70,8 +70,13 @@ outstanding** … **11 = irreducible inputs**~~
 > ~~**LIVE: 4 axioms + 14 UNEARNED rows = 18 ROWS OUTSTANDING; 14 rows reduce to 8 IRREDUCIBLE
 > SOURCES, so the free-input count is 4 + 8 = 12.**~~ **[Superseded 2026-10-15, S133: the field stage's four rows I-31–I-34.]**
 >
-> **LIVE (2026-10-15): 4 axioms + 18 UNEARNED rows = 22 ROWS OUTSTANDING; 18 rows reduce to 9 IRREDUCIBLE SOURCES, so the
-> free-input count is 4 + 9 = 13.** The ninth source is I-31, "given Λ" (the owner's tagged postulate, its own source);
+> **LIVE (2026-12-27): 4 axioms + 21 UNEARNED rows = 25 ROWS OUTSTANDING; 21 rows reduce to 10 IRREDUCIBLE SOURCES, so the
+> free-input count is 4 + 10 = 14.** The tenth source is I-37 (B1970, 2026-11-20): that the frame's Higgs is the dictionary's pair of doublets.
+> I-35 and I-36, rows of routes that were not adopted, join I-32's and I-13's. *The page had said 13 since the three rows came, and the certificate that says
+> so (`outside_bench/certificates/the_price_is_twelve.py`) was run by nothing; `tests/test_the_price_on_the_page.py` runs it now.*
+>
+> ~~**LIVE: 4 axioms + 18 UNEARNED rows = 22 ROWS OUTSTANDING; 18 rows reduce to 9 IRREDUCIBLE SOURCES, so the
+> free-input count is 4 + 9 = 13.**~~ **[Superseded 2026-12-27; it was right on 2026-10-15.]** The ninth source is I-31, "given Λ" (the owner's tagged postulate, its own source);
 > I-32, I-33 and I-34 join I-23's, I-13's and I-26's. **BUYS 0 of 19 is unchanged.** The ledger was raised five times after this
 > paragraph was written — **I-26** (B1259, 2026-09-06), **I-27** (B1296, 2026-09-07), **I-28**
 > (B1298, 2026-09-08), **I-30** (B1321, 2026-09-09), **I-29** (B1306 C, 2026-09-09) — each raise

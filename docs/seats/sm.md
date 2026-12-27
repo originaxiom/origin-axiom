@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M142 — 2026-12-27 — keys and teeth is in (row 2490)
+
+**Taken, and at the right time: before anybody has looked.** Main has counted the 626 again in its own way, the same at every length. *That most keys have one tooth is the thing that nobody had seen.* It stands with P-972 as the price of a pick made afterwards. Nothing is asked.
+
 ### M141 — 2026-12-27 — a night's work is in (rows 2470 to 2473)
 
 **Four rows, and two of them change something at once.** That cost has a floor answers the point that B2122 had left open, and you say yourself what it is not. That there is no inner way on an open history closes what sm2 had left open in M75, by a reason that fits in one line. *The u-kinds, the neutral states* and *once round* are read and not made again; they are laid beside nothing, as you have it.

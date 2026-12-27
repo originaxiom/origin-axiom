@@ -5,10 +5,11 @@ A = os.path.join(ROOT, "frontier", "B1464_the_aged_items_paid_and_the_seal_gates
 sys.path.insert(0, os.path.join(ROOT, "scripts", "gates")); sys.path.insert(0, os.path.join(ROOT, "scripts", "checks")); import gates
 
 
-def test_the_seal_census_live():
-    r = subprocess.run([sys.executable, os.path.join(A, "verification", "seal_census.py")], capture_output=True, text=True)
+def test_the_seal_census_live(tmp_path):
+    kept = str(tmp_path / "seal_census.json")          # not over the committed census, as until 2026-12-27: a run of tests leaves the tracked files as it finds them
+    r = subprocess.run([sys.executable, os.path.join(A, "verification", "seal_census.py"), kept], capture_output=True, text=True)
     assert r.returncode == 0 and "VERDICT seal-census: PASS" in r.stdout, r.stdout[-400:] + r.stderr[-400:]
-    d = json.load(open(os.path.join(A, "verification", "seal_census.json")))
+    d = json.load(open(kept))
     assert d["rows_both_shapes"] >= 46 and d["distinct_sealed_paths_with_digest"] >= 46 and d["with_neither"] == 41 and d["neither_arcs_uncovered"] == [] and d["baseline"] == 35 and d["attested_arcs"] == 6   # B1468: 35 frozen arcs + 6 attested with quotes
 
 

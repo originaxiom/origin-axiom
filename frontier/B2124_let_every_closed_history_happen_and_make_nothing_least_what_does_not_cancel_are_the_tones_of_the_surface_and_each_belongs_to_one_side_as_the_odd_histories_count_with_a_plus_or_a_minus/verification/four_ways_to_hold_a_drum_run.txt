@@ -1,0 +1,4 @@
+nought at right angles (an add -, an exchange +): 3.704  6.621  8.524
+nought where alike (an add -, an exchange -): 5.880  8.043  9.862
+nought at both (an add +, an exchange -): 9.536  12.176  14.364
+control, held on a wrong pair: right angles and the arc alone: 5.694  7.819  9.600

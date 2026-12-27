@@ -752,6 +752,18 @@ SINCE_REAUDIT["E2"] = ("B734", "the claim line leads with the correction, and a 
 
 # THE SEAT'S SEVENTH RE-AUDIT (2026-11-11), of main at 338b14fe3: main's third mend of the errors in the mathematics, E7.  Accepted.  It
 # was made before the owner's ruling that this seat builds and is not asked to verify had reached it (P-792), and is taken as delivered.
+# 2026-12-27 (P-757): the whole audit was read again by its own seat (its REAUDIT_8_2026-12-27.md, on its branch), and these were mended with it.  They stand as PARTLY FIXED until
+# the rows of that page are entered here as the verdicts of a re-audit; the page has a verdict on each of the 73.
+_8 = "2026-12-27, the advisor seat's patches (P-772, P-757), accepted in its eighth re-audit, whose rows are not entered here yet: "
+for _fid, _now in {
+    "G5": "git sent to answer for another place is refused", "G6": "the third variable that stood in for the record is refused outside a test", "G14": "the lines of the member-scope gate are held by name",
+    "L9": "a test that is switched off under no condition is refused", "L10": "B1464's test writes in a folder of its own, and a landing run is red if a tracked file changes under it",
+    "M3": "the code says what does not part the figure-eight from its sister, and what does", "M7": "the scope stands in B1855's line", "M8": "B1850's line says what a found quote shows",
+    "M11": "the reviewer's page says that an arc names its locks where it has some", "P3": "B861, B862, B863 and B994 say where their chain ends inside E6",
+    "P5": "the page says what main has recomputed and what not", "P7": "53 of 57 links on three pages; GENESIS is left for its next version", "V5": "B1724 is in the ledger of looks",
+    "W1": "held by name", "W3": "the entry says that the object is the whole and a knot a thread", "W5": "B1291's line carries B1292's correction",
+    "X3": "the certificate passes and a test runs it: the price is 4 + 10 = 14; GENESIS still says 13"}.items():
+    U(_fid, "PARTLY FIXED", _8 + _now)
 REAUDITS["REAUDIT_7_2026-11-11.md"] = ("7c83b9799", "338b14fe3")
 VERDICT_ROWS["E7"] = [("REAUDIT_7_2026-11-11.md", "| **E7** the freedom ledger's zero | PARTLY FIXED: mended, not counted | **accepted** |")]
 ACCEPTED.update({"E7": "accepted (re-audit 7): the verdict is not PROVED, the unpriced row and the embedding choice are in the claim line, one endpoint is credited and named, and the correction leads the line"})

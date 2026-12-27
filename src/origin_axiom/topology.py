@@ -45,7 +45,9 @@ def unique_trace_three(trace_range=range(-20, 21)):
 
 # --- The five independent selection filters (claim P10) --------------------
 # Documented here; only the trace-3 sieve is computational in this module.
-# The others are literature results carried as named facts.
+# The others are literature results carried as named facts. "Independent" says too much (2026-12-27, P-757):
+# the sister m003 has the same volume, is its own mirror image too and is made of the same two regular
+# tetrahedra, so three of the four do not part the two. What does is m003's homology, with its Z/5.
 SELECTION_FILTERS = (
     "trace-3 algebraic sieve (torsion-free + hyperbolic)",
     "minimum hyperbolic volume (Cao-Meyerhoff)",

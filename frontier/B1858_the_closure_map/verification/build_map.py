@@ -35,6 +35,11 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+def cut(s, n):
+    """at most n letters of s, cut at a word's end, with the cut marked (P-813, Review 79: a cut that is not marked reads as the whole)"""
+    return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + " …"
+
+
 _main_cache, _seat_cache = {}, {}
 
 
@@ -194,10 +199,10 @@ def build():
             fails.append("framing ledger row %s: no status keyword in '%s'" % (m.group(2), cell[:50]))
             continue
         text = c[1].strip("*")
-        text = text if len(text) <= 240 else text[:240].rsplit(" ", 1)[0] + " …"
+        text = cut(text, 240)
         nodes.append(dict(id="FL:%02d" % int(m.group(3)), layer="12 framing", kind="framing", grade=hits[0][1], text=text,
                           pins=[["docs/FRAMING_LEDGER.md", "| %s%s%s | " % (m.group(1), m.group(2), m.group(1))]],
-                          rows=[], arcs=["B1827"], note="", status_cell=norm(cell)[:110], excludes=norm(c[3])[:200]))
+                          rows=[], arcs=["B1827"], note="", status_cell=cut(norm(cell), 110), excludes=cut(norm(c[3]), 200)))
     for a, b in S.FL_BEARS_ON.items():
         edges.append(dict(src=a, kind="bears-on", dst=b, grade="", note=""))
     # ---- the register: live dispositions and the ranked debts
@@ -270,7 +275,7 @@ def build():
     for n in nodes:
         if n["id"].startswith("G:") and n["id"][2:] in cells:
             cell = cells[n["id"][2:]]
-            n["genesis_status_cell"] = norm(cell)[:90]
+            n["genesis_status_cell"] = cut(norm(cell), 90)
             words = GRADE_WORDS.get(n["grade"])
             if words and not any(w in cell[:140] for w in words):
                 fails.append("%s: curated grade %s is not GENESIS's status cell '%s'" % (n["id"], n["grade"], norm(cell)[:60]))
@@ -467,7 +472,7 @@ def render_queue(nodes, edges, stats, rows):
         m = re.search(r"^\| %s \| [^|]+ \| [^|]+ \| (.*?) \| (DONE|QUEUED|LEAD|OWNER|DECLINED) \| " % re.escape(pid), reg, re.M)
         if m:
             head = m.group(1)
-            head = head[:head.index(" (")] if " (" in head[:140] else head[:140]
+            head = head[:head.index(" (")] if " (" in head[:140] else cut(head, 140)
             L.append("| %s | %s | %s |" % (pid, m.group(2), head.replace("|", "∣")))
     debts = [n for n in nodes if n["kind"] == "debt"]
     L += ["", "## The register's open debts, by class (%d)" % len(debts), "", "| class | debts | the first by load |", "|---|---|---|"]
@@ -475,7 +480,7 @@ def render_queue(nodes, edges, stats, rows):
     for n in sorted(debts, key=lambda n: n["rank"]):
         cls.setdefault(n["debt_class"], []).append(n)
     for c, ns in cls.items():
-        L.append("| %s | %d | %s: %s |" % (c, len(ns), ns[0]["rows"][0], ns[0]["text"][:150].replace("|", "∣")))
+        L.append("| %s | %d | %s: %s |" % (c, len(ns), ns[0]["rows"][0], cut(ns[0]["text"], 150).replace("|", "∣")))
     return "\n".join(L) + "\n"
 
 

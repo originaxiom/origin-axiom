@@ -214,3 +214,6 @@ if __name__ == "__main__":
     v = verdict()
     for k, val in v.items():
         print(f"{k}: {val}")
+    # 2026-12-27 (P-813): the page and the lock said so since 2026-11-11, and this print did not
+    print("\nCORRECTED 2026-11-11 (B1028's page): NOT PROVED. The outcome above is the one of 2026-08, as it was printed then. The zero is")
+    print("no computed quantity: each of the eleven prices is typed as 0.0, and the check is that a phrase stands in the cited arc's line.")

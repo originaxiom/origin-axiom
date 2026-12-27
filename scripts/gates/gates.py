@@ -46,15 +46,33 @@ def _git(*args):
 # and six asked git for the tracked files, were given none, and found nothing wrong among none.  A gate that could not look
 # has not looked.  What kind of tree this is, is read here once; the table READS_GIT below says which gates it concerns; and
 # each gate of that table is replaced, below the table, by a gate that asks this first and is refused where it cannot look.
+# Git's own variables that make it read elsewhere than in the folder it is run in.  With GIT_DIR on another repository an archive passed for a full clone, and ten gates were
+# green on it, git answering for the other place (the seat's PV29, found 2026-11-11, planted again 2026-12-27).  A hook may name the folder's own repository: that is let be.
+_GIT_REDIRECTS = ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_OBJECT_DIRECTORY", "GIT_COMMON_DIR")
+
+
+def _where_git_reads(repo, env=None):
+    """the repository, top, index and objects that git takes for the folder `repo`, as real paths; None where it has no answer"""
+    try:
+        r = subprocess.run(["git", "-C", repo, "rev-parse", "--absolute-git-dir", "--show-toplevel", "--git-common-dir", "--git-path", "index", "--git-path", "objects"],
+                           capture_output=True, text=True, timeout=30, env=env)
+    except Exception:
+        return None
+    return [os.path.realpath(os.path.join(repo, p)) for p in r.stdout.split("\n") if p] if r.returncode == 0 else None
+
+
 def checkout_state(repo=None):
-    """'full', 'shallow', 'empty', 'untracked' or 'export': what the tree at `repo` is to git.  'export' is a tree with no
+    """'full', 'shallow', 'empty', 'untracked', 'redirected' or 'export': what the tree at `repo` is to git.  'export' is a tree with no
     repository of its own: an archive, a copy, or a folder that merely sits inside some other repository (git would then answer
     for the outer one).  'empty' is a repository that holds no commit, or whose commit holds no file (main's unseen case U9.b,
     B1890): git is there and has nothing to say, whatever stands in the folder or in the index.  'untracked' is a repository
     whose commit does not hold the gates that are being run: git has something to say, about something else (the seat's own
     variant of U9.b: a note committed, and the tree beside it).  'shallow' is a clone whose history is cut (PV22): what it
-    holds of the past is whatever its depth happened to keep."""
+    holds of the past is whatever its depth happened to keep.  'redirected' is a folder for which the environment makes git answer for another place."""
     repo = os.path.realpath(str(repo or ROOT))
+    if any(os.environ.get(v) for v in _GIT_REDIRECTS):
+        there = _where_git_reads(repo)
+        if there is not None and there != _where_git_reads(repo, {k: v for k, v in os.environ.items() if k not in _GIT_REDIRECTS}): return "redirected"
     try:
         r = subprocess.run(["git", "-C", repo, "rev-parse", "--show-toplevel", "--is-shallow-repository"],
                            capture_output=True, text=True, timeout=30)
@@ -135,6 +153,7 @@ def _debt_checker(script, *args, timeout=300):
     return r.returncode, (r.stdout + r.stderr).strip()
 
 
+REFUSED_REDIRECTED = "refused: %s in the environment makes git answer for another place than this folder. A gate is a function of the commit in the folder it is run in: unset it"
 REFUSED_EXPORT = ("refused: there is no git repository here (an export, or a copy of the tree). This gate reads %s, and "
                   "without git it cannot. Run it in a clone")
 # PV22: on a clone fifty commits deep `lead-debt` dated every arc by the history that was there and passed, and `seal-order-
@@ -196,6 +215,7 @@ def ceiling_rises(path, now, then, since="the anchor", named=None):
 # ENTERED_BY_NAME.  *What this does not reach:* a name that leaves and comes back; a table under another name than these; the code that reads a table.
 HELD_FROM = "5e2e238dca3a9e4d7a9bc8dcae6277bc4d41d24b"
 HELD_TABLES = {"CITES_NO_LOCK_AS_FOUND": "scripts/gates/gates.py", "CANNOT_FAIL_AS_FOUND": "scripts/gates/gates.py", "READS_NOTHING_AS_FOUND": "scripts/gates/gates.py",
+               "MEMBER_SCOPE_AS_FOUND": "scripts/gates/gates.py", "IGNORED_ON_PURPOSE": "scripts/gates/gates.py", "RULE_AFTER_RECORD_AS_FOUND": "scripts/gates/gates.py",
                "NOT_SWEPT_BY_NAME": "scripts/checks/retraction_sweep.py", "STANDS_AS_FOUND": "scripts/checks/retraction_sweep.py"}
 ENTERED_BY_NAME = {    # the table -> {the name that entered it: "the date -- why"}
     "STANDS_AS_FOUND": {"frontier/B1640_the_frame_audit/FINDINGS.md :: every coupling is" " degenerate at ω":
@@ -488,10 +508,16 @@ def _rollup_ok(old, new, archive):
     k = removed.find("## 20")
     moved = removed[k:] if k >= 0 else removed
     ok = moved.strip() in archive
+    # P-772 (d), 2026-12-27: what stood above the entries stays, and no entry comes in above what was kept.  Neither was read, so a roll-up could carry another change with it
+    above, head = {l.strip() for l in removed[:max(k, 0)].splitlines() if l.strip()}, new[:len(new) - n]
+    if ok and (above - {l.strip() for l in head.splitlines()} or re.search(r"(?m)^## 20", head)): return False, "roll-up: what stands above the entries was changed with it"
     return ok, f"roll-up: removed prefix archived verbatim: {ok}"
 
 
-def append_only_problems(repo, root, waived=(), path="PROGRESS_LOG.md", limit=5):
+_LOG_ARCHIVE = re.compile(r"(?:PROGRESS|ARCHIVE)_[^/]*\.md$")      # the pages of docs/progress/ that hold what was moved out of the log; the reviews' page is not one
+
+
+def append_only_problems(repo, root, waived=(), path="PROGRESS_LOG.md", limit=5, may_move=True):
     """The committed violations of append-only on `repo`'s first-parent line after `root`. A pure function of the commit
     graph: it reads no working file and no date. It FAILS CLOSED: a clone that does not hold `root`, or whose HEAD does not
     descend from it, cannot be verified and is reported so (a shallow clone must not pass with nothing checked)."""
@@ -516,7 +542,10 @@ def append_only_problems(repo, root, waived=(), path="PROGRESS_LOG.md", limit=5)
             continue
         if new.stdout.startswith(old.stdout):
             continue
-        names = [f for f in git("ls-tree", "-r", "--name-only", c, "docs/progress/").stdout.split("\n") if f.endswith(".md")]
+        if not may_move:                               # an archive: nothing is moved out of it
+            problems.append(f"{c[:9]} changes or removes earlier text of {path}")
+            continue
+        names = [f for f in git("ls-tree", "-r", "--name-only", c, "docs/progress/").stdout.split("\n") if _LOG_ARCHIVE.search(f)]
         archive = "".join(git("show", f"{c}:{f}").stdout for f in sorted(names))
         ok, why = _rollup_ok(old.stdout, new.stdout, archive)
         if not ok:
@@ -534,6 +563,10 @@ def gate_append_only():
     (`append_only_problems`); this is the check that can fail on a committed violation, and it fails closed without git
     or in a clone that cannot show the history. (2) THE WORKING FILE against HEAD, as before, for an uncommitted change."""
     problems, n = append_only_problems(ROOT, APPEND_ONLY_FROM, APPEND_ONLY_WAIVED)
+    # the log's archives by the same rule (P-772, the seat's a1): what was moved there could be changed there, or taken away
+    kept = _git("log", "--format=", "--name-only", f"{APPEND_ONLY_FROM}..HEAD", "--", "docs/progress/")[1].split()
+    for path in sorted(p for p in set(kept) if _LOG_ARCHIVE.search(p)):
+        problems += append_only_problems(ROOT, APPEND_ONLY_FROM, APPEND_ONLY_WAIVED, path=path, may_move=False)[0]
     if problems:
         return False, "; ".join(problems)
     rc, head = _git("show", "HEAD:PROGRESS_LOG.md")
@@ -548,7 +581,7 @@ def gate_append_only():
     archive = ""
     if os.path.isdir(arch_dir):
         for f in sorted(os.listdir(arch_dir)):
-            if f.endswith(".md"):
+            if _LOG_ARCHIVE.search(f):
                 archive += _read(f"docs/progress/{f}")
     return _rollup_ok(head, cur, archive)
 
@@ -1095,6 +1128,14 @@ def _git_would_ignore(paths):
     return {l for l in r.stdout.split("\n") if l}
 
 
+# The files that git ignores and a lock names on purpose, each with why (P-757, 2026-12-27).
+IGNORED_ON_PURPOSE = {
+    "docs/workdesk/the_ledger_desk.html": "tests/test_workdesk_builds.py builds the page in a folder of its own, and reads this one only where somebody has made it",
+    "frontier/B1854_the_tubes_tau_beyond_k1_on_main/verification/_e94_never_created_run.log": "tests/test_tracked_deps_locks.py says that it is not there, and plants a lock that names it",
+    "frontier/B1862_the_audits_first_corrections/verification/never_created_run.log": "the arc's lock says that it is not there, and plants a lock that names it",
+}
+
+
 def gate_tracked_deps(_plant=None):
     """Every repo path a tracked test/script names must itself be TRACKED, not merely present.
 
@@ -1130,6 +1171,16 @@ def gate_tracked_deps(_plant=None):
     tracked = set(out.split("\n"))
     lit = re.compile(r"(?:scripts|frontier|docs|tests|data|paper)/[\w./-]+\.(?:py|sh|json|md|txt|csv)")
     chain = re.compile(r'ROOT(?:\s*/\s*"[^"]+")+')
+    try:
+        ir = sys.modules.get("ignored_reach_for_the_gate")
+        if ir is None:                                     # kept: it remembers how each file reads
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("ignored_reach_for_the_gate", os.path.join(str(ROOT), "scripts", "checks", "ignored_reach.py"))
+            ir = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(ir)
+            sys.modules["ignored_reach_for_the_gate"] = ir
+    except Exception as exc:
+        return False, f"scripts/checks/ignored_reach.py cannot be read: {exc}"          # fail-closed, as path-refs does
     bad, absent = {}, {}
     sources = sorted(tracked) + ([_plant[0]] if _plant else [])
     for rel in sources:
@@ -1151,21 +1202,15 @@ def gate_tracked_deps(_plant=None):
         for r in refs:
             if r not in tracked and os.path.isfile(os.path.join(ROOT, r)):
                 bad.setdefault(r, rel)
+        if lock:                                       # P-757 (the seat's PV32): and, for what git ignores, those put together from names, `V = A / "verification"`, `V / "run.log"`
+            named = (ir.read(rel, txt) or [()])[0]
+            own = own | {q for p in named if ir.OPEN not in p and not re.search(r"[*?\[\]\n]", p) for q in (os.path.normpath(p.lstrip("/")),)
+                    if re.search(r".\.\w+$", os.path.basename(q)) and not q.startswith("..") and "/" in q and (q not in IGNORED_ON_PURPOSE or _plant and rel == _plant[0])}
         for r in own:
             if r not in tracked and not os.path.isdir(os.path.join(ROOT, r)):
                 absent.setdefault(r, rel)
     for r in sorted(_git_would_ignore(set(absent) - set(bad))):
         bad.setdefault(r, absent[r] + " (git ignores this path: a clean checkout will not have it)")
-    try:
-        ir = sys.modules.get("ignored_reach_for_the_gate")
-        if ir is None:                                     # kept: it remembers how each file reads
-            import importlib.util
-            spec = importlib.util.spec_from_file_location("ignored_reach_for_the_gate", os.path.join(str(ROOT), "scripts", "checks", "ignored_reach.py"))
-            ir = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(ir)
-            sys.modules["ignored_reach_for_the_gate"] = ir
-    except Exception as exc:
-        return False, f"scripts/checks/ignored_reach.py cannot be read: {exc}"          # fail-closed, as path-refs does
     # a plant is read with the tree as it stands; without one, every lock is
     reach = ir.problems(tracked | ({_plant[0]} if _plant else set()), lambda r: _plant[1] if _plant and r == _plant[0] else _read(r), ROOT,
                         [_plant[0]] if _plant and ir.is_lock(_plant[0]) else [] if _plant else None)
@@ -1298,6 +1343,10 @@ def gate_test_vacuity(_anchor=None):
     if new:
         return False, (f"{len(new)} test(s) in which no assert can fail: " + "; ".join(new[:5])
                        + ". Each assert is made of literals alone: assert on something the test computes")
+    # PV31: a test that is switched off
+    if r["SWITCHED-OFF"]:
+        return False, (f"{len(r['SWITCHED-OFF'])} test(s) that never run, or cannot fail, whatever is the case: " + "; ".join(r["SWITCHED-OFF"][:5])
+                       + ". Say when it is to be skipped (skipif, or a skip under an if), make an expected failure strict, or take the test out")
     # P-820: a test that reads nothing and works nothing out
     idle = [t for t in r["READS-NOTHING"] if t not in READS_NOTHING_AS_FOUND]
     if idle:
@@ -1802,6 +1851,9 @@ SEAL_PATTERNS = ("PREREG*", "*DESIGN*.md", "SEALED*.md", "DECLARATION.md")     #
 # [2026-12-25, the reading of the documents: from B1842 on (2026-11-06) no arc has a seal of the names above, and the five seal gates went on saying ok of
 # nothing. What is sealed today stands under these names, from the arc's folder. An old seal gate says now which arc its newest file is in.]
 SEAL_PATTERNS_TODAY = ("CARD.md", "EXPECTATIONS*", "verification/EXPECTATIONS*", "verification/sealed/*")
+# And the old names in any folder of an arc, with the note written before a run, which holds the rule that its looks are read by (P-772, the seat's s2 and s3 of 2026-11-10): not one of
+# the 34 that lie deeper had been changed since the rule began when they were taken in, on 2026-12-27.  The order gate and the ledger read the arc's own folder, as before.
+SEAL_PATTERNS_DEEPER = tuple("**/" + p for p in SEAL_PATTERNS) + ("**/PRE_RUN_NOTE.md",)
 
 
 def _newest_seal(files):
@@ -1863,6 +1915,7 @@ SEAL_CHANGED_UNSEEN = {
     ("fe0e311a3bba9ed1bbc3fdbc6cce6c0932b687ed", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/CARD.md"): "a miscount corrected by Review 95, marked so",
     ("3548542ade9d7546955814beb32349c54012ab55", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/EXPECTATIONS_HASHED.md"): "the hash of an added section",
     ("3548542ade9d7546955814beb32349c54012ab55", "frontier/B2025_listening_32_up_the_tower_the_halving_spreads_and_b2009s_criterion_read_on_every_orbit/verification/EXPECTATIONS.md"): "a section added, marked as added",
+    ("84baf38fb37f8e4bfc83d812077e303f6bcd252a", "frontier/B1882_the_v1_card_run_on_main/PRE_RUN_NOTE.md"): "a count in the note corrected after Review 79, beside the old words and dated (seen when the name was taken in, 2026-12-27)",
 }
 
 
@@ -1901,7 +1954,7 @@ def seal_immutable_problems(repo, root, waived=(), limit=5):
         return [f"cannot verify: the rule's first commit {root[:9]} is not in this clone (shallow or partial)"], 0
     if git("merge-base", "--is-ancestor", root, "HEAD").returncode != 0:
         return [f"cannot verify: HEAD does not descend from the rule's first commit {root[:9]}"], 0
-    specs = [":(glob)frontier/B*/" + pat for pat in SEAL_PATTERNS + SEAL_PATTERNS_TODAY]
+    specs = [":(glob)frontier/B*/" + pat for pat in SEAL_PATTERNS + SEAL_PATTERNS_TODAY + SEAL_PATTERNS_DEEPER]
     verbs = {"M": "edits", "D": "deletes", "R": "moves", "T": "changes the type of", "C": "copies over"}
     rows = changes_since(repo, root, specs)                                 # a new sealed file is a seal; for a move the path is the sealed file's own (old) one
     problems = [f"{c[:9]} {verbs.get(kind, 'changes')} the sealed file {path}" for c, _, kind, path in rows if kind != "A" and (c, path) not in waived]
@@ -2388,6 +2441,35 @@ def seal_order_class(rev="HEAD"):
     return out
 
 
+RULE_AFTER_RECORD_AS_FOUND = {      # an arc's folder -> why its first rule may be younger than its record; as found on 2026-12-27, each read
+    "B647_core_mechanism": "the first cell had no rule and says so by having none; the rule is that of cell 2 and came before cell 2 ran",
+    "B650_typed_functor": "the first wave was held to the campaign's own seal and a frozen TYPES.md; the rule is that of wave 2",
+    "B674_generation_leg": "the first route had no rule here; the first of the later ones is a design note that calls itself one, before PREREG_W2",
+}
+
+
+def sealed_after_the_record(rev="HEAD"):
+    """[(the arc's folder, the commit of its first rule, the commit of its record)]: arcs that were given a rule only after their record (P-772, the seat's s4).  The class above
+    reads the two in ONE commit; a rule that came a commit later was in no class.  A second stage is let be: 28 rules on main are younger than their arc's record, and all but
+    three of those arcs had been sealed before it; the three are held by name.  None where git cannot say"""
+    rc, raw = _git("log", "--full-history", "--no-merges", "--topo-order", "--reverse", "-M", "--name-status", "--diff-filter=AR", "--format=%x1e%H", rev, "--",
+                   *["frontier/*/" + pat for pat in (*SEAL_PATTERNS, "CARD.md", "EXPECTATIONS*")], "frontier/*/FINDINGS.md")
+    rc2, tree = _git("ls-tree", "-r", "--name-only", rev, "frontier/")
+    if rc != 0 or rc2 != 0: return None
+    here, first = set(tree.split("\n")), {}
+    for at, chunk in enumerate(raw.split("\x1e")):
+        sha, _, body = chunk.partition("\n")
+        for f in (l.split("\t") for l in body.splitlines()):
+            if len(f) == 3: first[f[2]] = first.get(f[1], (at, sha.strip()))
+            elif len(f) == 2: first.setdefault(f[1], (at, sha.strip()))
+    rules = {}
+    for path, seen in first.items():
+        m = re.fullmatch(r"frontier/([^/]+)/([^/]+)", path)
+        if m and path in here and m.group(2) != "FINDINGS.md": rules[m.group(1)] = min(seen, rules.get(m.group(1), seen))
+    late = [(arc, sha, first["frontier/%s/FINDINGS.md" % arc][1]) for arc, (_, sha) in sorted(rules.items()) if "frontier/%s/FINDINGS.md" % arc in first]
+    return [x for x in late if first["frontier/%s/FINDINGS.md" % x[0]] < rules[x[0]] and x[1] != x[2]]
+
+
 def seal_order_listed(text):
     """the list's rows: arc id -> the short commit it names"""
     return {m.group(1): m.group(2) for m in re.finditer(r"^\| (B\d+|P\d+) \| [^|\n]* \| `([0-9a-f]{7,40})` \|", text, re.M)}
@@ -2433,6 +2515,10 @@ def gate_seal_order_unshown():
         return False, SEAL_ORDER_DOC + " missing -- the list is gone"
     listed = seal_order_listed(_read(SEAL_ORDER_DOC))
     bad = seal_order_problems(computed, listed)
+    after = sealed_after_the_record()
+    if after is None:
+        return False, "git log failed -- the order of the rules and the records cannot be read"
+    bad += ["%s: its first rule came in %s, after its record in %s -- a rule that is written after the results seals nothing. If it is the rule of a later stage, name the arc in RULE_AFTER_RECORD_AS_FOUND with why" % (a, r[:9], f[:9]) for a, r, f in after if a not in RULE_AFTER_RECORD_AS_FOUND]
     if bad:
         return False, "; ".join(bad[:4])
     return True, "ok (%d listed, at most %d; B1670's order shown off main)" % (len(listed), len(SEAL_ORDER_UNSHOWN_CEILING))
@@ -3795,13 +3881,17 @@ def gate_arrival_phrases(_root=None, _baseline=None):
 
 
 # --- gate: a negative about one member may not call it "the object" (the owner's rule, 2026-10-04) ------------------
-MEMBER_SCOPE_BASELINE = 8      # frozen 2026-10-04 (B1476's landing): B1157, B1338, B1407, B429, B713, B760, B959, B960 -- may only shrink
+# Held BY NAME since 2026-12-27, each by its arc's folder.  As a count of eight they let a ninth in when one of the eight was reworded in the same commit (the seat's PV23).
+MEMBER_SCOPE_AS_FOUND = frozenset((      # frozen 2026-10-04 (B1476's landing) -- may only shrink
+    "B429_bosonic_rigidity", "B713_chirality", "B760_qp4_closure", "B959_nontoral_rank4", "B960_l136_adjoint",
+    "B1157_dynamics_null", "B1338_the_instrument_is_blind", "B1407_l209_was_never_a_choice",
+))
 _MS_WIDE = re.compile(r"\b(family|commensurability class|every member|112|siblings?|all members|members of|the thirteen|m003|t12835|t12839|s958|v2873)\b", re.I)
 _MS_OBJ = re.compile(r"(the object (cannot|can not|does not|has no|carries no|makes no|supplies no|never|is not|has none)|impossible on the object|not in the (amphichiral )?object|the object'?s own (impossib|cannot|lacks)|nothing in the object|no [a-z\- ]{0,40} (in|on|of) the object)", re.I)
 
 
 def member_scope_hits(reader=None):
-    """NEGATIVE verdict lines that say 'the object cannot' (or kin) without naming the family or a member: (arc id, phrase)."""
+    """NEGATIVE verdict lines that say 'the object cannot' (or kin) without naming the family or a member: (the arc's folder, phrase)."""
     reader = reader or (lambda rel: _read(rel))
     out = []
     for p in sorted(glob.glob(os.path.join(ROOT, "frontier", "B*", "arc_verdict.json"))):
@@ -3814,18 +3904,19 @@ def member_scope_hits(reader=None):
         claim = str(d.get("claim_one_line", ""))
         m = _MS_OBJ.search(claim)
         if m and not _MS_WIDE.search(claim):
-            out.append((d.get("id", os.path.basename(os.path.dirname(p))), m.group(0)[:50]))
+            out.append((os.path.basename(os.path.dirname(p)), m.group(0)[:50]))
     return out
 
 
 def gate_member_scope(reader=None):
     """The owner's rule (2026-10-04, GENESIS v1.11): the object is the family; a negative computed on one member says the
-    member's name, not "the object". Held to a frozen baseline of old verdict lines that may only shrink; a new NEGATIVE
-    arc that writes 'the object cannot' without naming the family fails."""
+    member's name, not "the object". The old verdict lines are held by name and may only become fewer; a NEGATIVE arc that
+    is not one of them and writes 'the object cannot' without naming the family fails."""
     hits = member_scope_hits(reader)
-    if len(hits) > MEMBER_SCOPE_BASELINE:
-        return False, "%d NEGATIVE verdict lines say 'the object' for one member's result (baseline %d): " % (len(hits), MEMBER_SCOPE_BASELINE) + "; ".join("%s: %s" % h for h in hits[-5:])
-    return True, "ok (%d on the record, baseline %d%s)" % (len(hits), MEMBER_SCOPE_BASELINE, "; lower the baseline" if len(hits) < MEMBER_SCOPE_BASELINE else "")
+    new = [h for h in hits if h[0] not in MEMBER_SCOPE_AS_FOUND]
+    if new:
+        return False, "%d NEGATIVE verdict line(s) say 'the object' for one member's result, and are not among the %d held by name: " % (len(new), len(MEMBER_SCOPE_AS_FOUND)) + "; ".join("%s: %s" % h for h in new[:5])
+    return True, "ok (%d on the record, each held as found%s)" % (len(hits), "; the table names %d: shorten it" % len(MEMBER_SCOPE_AS_FOUND) if len(hits) < len(MEMBER_SCOPE_AS_FOUND) else "")
 
 # ---------------------------------------------------------------------------------------------------------------------------
 # A VERDICT LINE THAT CLAIMS A SELECTION NAMES ITS FAMILY (2026-11-12; main's card C13, item 5; WORKING_RULES, the rule
@@ -4573,6 +4664,8 @@ def _refusing(name, fn):
     def gate(*args, **kwargs):
         if not args and not kwargs:
             state = checkout_state()
+            if state == "redirected":
+                return False, REFUSED_REDIRECTED % ", ".join(v for v in _GIT_REDIRECTS if os.environ.get(v))
             if state == "export":
                 return False, REFUSED_EXPORT % ("the history" if name in READS_HISTORY else "which files are tracked")
             if state == "empty":
