@@ -1,6 +1,6 @@
-898 names, 898 turned-over spaces with an open end counted, 0 other, 0 failed; 109 volumes; smallest number taken for a number 5e-09, largest taken for nought 3e-54
-no sign, with a direction: (kept, turned) : {(0, 1): 898}
-no sign, forms: (kept, turned) : {(1, 0): 898}
-a sign on the records, with a direction: (kept, turned), the pair put in order: {(0, 1): 1700} ; forms: {(0, 1): 1700}
+2866 names, 2866 turned-over spaces with an open end counted, 0 other, 0 failed; 326 volumes; smallest number taken for a number 2e-14, largest taken for nought 8e-50
+no sign, with a direction: (kept, turned) : {(0, 1): 2866}
+no sign, forms: (kept, turned) : {(1, 0): 2866}
+a sign on the records, with a direction: (kept, turned), the pair put in order: {(0, 1): 5640} ; forms: {(0, 1): 5640}
 spaces with an inner way: []
 failed: []

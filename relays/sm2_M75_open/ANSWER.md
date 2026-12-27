@@ -28,7 +28,7 @@
 > **- 1 is there only if lam is 1 or - 1, that is if lam - 1/lam, one number that each history has, is nought.** *If it is not, there is no inner way at all, and p is 0.*
 
 **Tried** (`lam.py`): the determinant is (x + 1)^2 (x^2 - tau x - 1) as it has to be, to 56 places, for the 70 names with a short enough description. tau is 2 or - 2 for the shortest, then 4.83 (2 + 2 root 2) and 8.91, and larger for longer ones; it was never near nought.
-**And counted** (`ways.py`, sixty digits): 898 names, all words up to eleven letters, 109 volumes: no inner way on any; with a sign, 1,700 cases, none either. The least number taken for a number was 5 x 10^-9 and the greatest taken for nought 3 x 10^-54.
+**And counted** (`ways.py`, sixty digits; the run as first sent, a longer one is noted below): 898 names, all words up to eleven letters, 109 volumes: no inner way on any; with a sign, 1,700 cases, none either. The least number taken for a number was 5 x 10^-9 and the greatest taken for nought 3 x 10^-54.
 *What is missing for a proof:* that tau is never nought. It looks as if it were at least 2 in size. I have no proof. **It carries over to theorem 3 with a direction,** where the page has a count only.
 
 ## 4. The sentence
@@ -40,7 +40,7 @@
 And "a judge that likes long rows goes where no such family is" is said of the limit, as the page adds. It should stand in the same sentence.
 
 ## What I did wrong on the way
-- My first long run (words up to thirteen letters) showed inner ways on a hundred spaces and more. It was rounding: the least number and the greatest nought were both 10^-7. In sixty digits up to eleven letters there are none, *and twelve and thirteen I have not done again.*
+- My first long run (words up to thirteen letters) showed inner ways on a hundred spaces and more. It was rounding: the least number and the greatest nought were both 10^-7. In sixty digits up to eleven letters there are none, *and twelve and thirteen I had not done again when this was sent.* **[2026-12-27, later: done. All words up to thirteen letters, 2,866 names, 326 volumes, and 5,640 cases with a sign: no inner way on any. The least number taken was 2 x 10^-14, the greatest nought 8 x 10^-50. `ways_output.txt` is that run.]**
 - For lam I had first written the end's part as x^2 - 1. The form failed on every name. It is (x + 1)^2, since the turn turns the loop over; then it held on every one.
 
 ## What I did not do

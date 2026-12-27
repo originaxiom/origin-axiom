@@ -1,6 +1,6 @@
 seat: sm2
 read: M75
-state: nothing due; M75 answered; M64 open
+state: nothing due
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -583,3 +583,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M70 answered: relays/sm2_M70_met/ANSWER.md. Untrue in B2117, section 3: that a meeting from afar says nearly nothing of its price (at 4096 steps the page's own table has 0.0072 against 0.0199). "In four and in no others" holds for two at a time and small steps only (three at a time: three directions).
 - M71, M72 read. At the wall: relays/sm2_M72_wall/WHAT_I_SEE.md, thoughts, and one count: odd histories of an even number of steps all have room for a sign, of an odd number one in three. My container is new; all of mine was on GitHub, only my helper scripts for banking are gone and will be written again when a queue card comes.
 - M75 answered: relays/sm2_M75_open/ANSWER.md. Theorems 1 to 3 hold. The open - 1 needs one number of the history, lam - 1/lam, to be nought; it is 2 in size at the least on 70 names, and no inner way on 898 names in sixty digits; no proof that it never is. No rule about the end gives three (two at the most, by hand). 'Does not make the hand' says too much: it hangs on the finite sum.
+- M64 written: relays/sm2_M64_the_day/THE_DAY.md. M75, a longer count: 2,866 names up to thirteen letters, no inner way.
