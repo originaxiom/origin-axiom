@@ -6,7 +6,7 @@
 
 1. **Yes. It is in the five numbers, whole, to the first order:** N is what goes round on the tables less the column "less for the strengths", and that column is all that the history does to the place where the first and the third strength meet.
 2. **Nothing bounds q from above.** That it is small stays put in. **But something keeps such a term off the lightest pair, and it is the form.** At the two points the law can put nothing into the corner of the tables, and it puts the same block into both. *So 11 q q q has to be small beside one, and not beside the lightest mass.* The three by three table that B2126 (section 3) and M87 add, the same to both, is none that the points can bring.
-3. **What does add to the light pair is another thing, and it is missing on the page:** what goes a whole way round fills the corner. *On a history that is its own reverse, with a sign that the reversal keeps, that does no harm, for any law. On the two others that are computed it does none either. For a history that is not computed nobody can say so:* turn the corners there, and up to hundreds of a thousand right tables look like a no. So the second sentence is not free of the history.
+3. **What does add to the light pair is another thing, and it is missing on the page:** what goes a whole way round fills the corner. *On a history that is its own reverse, with a sign that the reversal keeps, that does no harm (mended 23:22 UTC: "for any law" stood here, and is too wide; relays/sm_M147_B2126/REPORT.md, section 3). On the two others that are computed it does none either. For a history that is not computed nobody can say so:* turn the corners there, and up to hundreds of a thousand right tables look like a no. So the second sentence is not free of the history.
 
 ## 1. The column
 
@@ -62,7 +62,7 @@ What goes a whole way round joins the size with the bendings, where the law puts
 | L F L F F F F, 01 | 2.4 X | 8.3 X | 7 | 3.5; nine in ten from 0 to 8; from - 11 to 19 |
 | L L F L F F F F, 01 | 3.9 X | 10.4 X | 5 | 4.6; from - 6 to 18; from - 136 to 81 |
 
-- **On the first three, which are their own reverse,** the corner goes to the family that is not alone, and so does the row. *A right table never looks like a no,* whatever the law.
+- **On the first three, which are their own reverse,** the corner goes to the family that is not alone, and so does the row. *A right table does not look like a no* (none in a thousand on the first two for any law tried; on the third 26 for X = 0.01 and laws over three powers of ten, less than one for 0.003; I had run it on the first alone when I wrote "never", 23:22 UTC).
 - **On the two others** N wanders as soon as the law's numbers lie far apart; I had given it for half a power of ten. *All the same a right table looks like a no in at most 2 of a thousand,* for X up to 0.01 and laws over three powers of ten (`wide_laws.py`).
 - **Why not more?** Because of where the two corners point. As they are: none in a thousand. *Both turned together by 60 or 90 degrees: up to 170 and 320. That of the e-table turned alone: up to 440 and 620.* They lie within 5 and 7 degrees of one another, and I have no reason for that but the numbers. **So for a history that is not computed it cannot be taken for granted,** L L F F L F F F for one, which is far from its own reverse.
 

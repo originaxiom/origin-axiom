@@ -1,0 +1,26 @@
+"""M147: on a history that is its own reverse: the share of the lone d-kind in the heavy u-kind when going round and the second u-kind are let in; and how safe two sentences are against going round: 'one of the light pairs keeps the old rule by itself' and 'one over rho is not inside the window'.
+Laws at random, masses far apart; the pieces of the history's own waves. No measured number. Runs beside round_the_two_tables/final.py and the_three_u_kinds/second_kind.py, with the sums by time (drive_t.py) in T_<run>/.     python3 lone_share.py corners.json"""
+import sys, json
+import numpy as np
+import final as Fi, second_kind as K2
+from moved import whole, SET
+rng = np.random.default_rng(151); K = 80000; s0 = dict(SET, hi=.2); Fi.integral = lambda T_, a_, b_, Ri, R0_, x_, y_, lo_, hi=None, show=None: whole(T_, a_, b_, Ri, R0_, x_, y_, lo_, **s0)
+CASES = [("LFLFLFFF", "01", "48_7.4", .705, .916, .105), ("FFFFFL", "11", "38_10.8", .863, .431, .06), ("LFLFFFF", "11", "36_7.4", .834, .651, .105)]; UJ = {(c["run"].replace(" ", ""), c["sign"]): c for c in json.load(open(sys.argv[1]))}
+law = lambda wide: 10 ** rng.uniform(-wide, 0, K) * np.exp(2j * np.pi * rng.uniform(size=K))
+def tables(y, a, b):
+    y1, y2, y3, y4, y1e = y; D, E = np.zeros((len(y1), 3, 3), complex), np.zeros((len(y1), 3, 3), complex); D[:, 0, 0] = y1 * a[0, 0]; D[:, 0, 1:] = y2[:, None] * a[1:, 0]; D[:, 1:, 0] = y3[:, None] * a[0, 1:]; D[:, 1:, 1:] = y4[:, None, None] * a[1:, 1:].T
+    E[:, 0, 0] = y1e * b[0, 0]; E[:, 0, 1:] = y3[:, None] * b[0, 1:]; E[:, 1:, 0] = y2[:, None] * b[1:, 0]; E[:, 1:, 1:] = y4[:, None, None] * b[1:, 1:]; return D, E
+sv = lambda M: np.linalg.svd(M, compute_uv=False)[:, ::-1]; Q = lambda x: " ".join("%.3f" % v for v in np.quantile(x, (.5, .9, .99)))
+for run, chi, tag, l0, l1, lo in CASES:
+    z = Fi.load("T_%s/time_%s_%s_d.pkl" % (run, chi, tag), "T_%s/time_%s_%s_e.pkl" % (run, chi, tag)); td, te, C0, p, n, d4, _, ac, co, _ = Fi.tables(z, l0, l1, lo, False); dd, de = Fi.two(td, te, C0, p, n, d4 + 3 * Fi.GE * C0, ac, co, None); u, x, vt = np.linalg.svd(C0); i = int(np.argmin(np.abs(vt @ p))); lone, other = u[:, i], u[:, 1 - i]; a00 = abs(td[0, 0])
+    # the waves are good to a few in ten thousand; what the reversal makes nothing is made nothing here: the row along the other bending alone
+    p_ = (vt[1 - i] @ p) * vt[1 - i]; left = np.linalg.norm(p - p_) / np.linalg.norm(p); td, te = td.copy(), te.copy(); ph = td[1:, 0] / p; td[1:, 0] = ph * p_; te[0, 1:] = te[0, 1:] / p * p_
+    c = UJ[run, chi]; Ts = np.array(c["T"]); no, yes = K2.split(c["pieces"], K2.U); q = np.array([whole(Ts, no[:, j], yes[:, j], 0., 0., c["shortest_without"], c["shortest_with"], lo, **s0)[0] for j in (0, 1)]); F = -2 * (np.array(vt[i]) @ ((d4 + 3 * Fi.GE * C0) / 1).T @ u[:, i]) / x[i]
+    print("%s, %s | what the waves had left of the lone one in the row: %.0e of it | over the size with the step: corner of d %.2f X along the lone bending, %.2f X along the other; of e %.2f, %.2f; the second u-kind %.2f, %.2f | the block: lone %.2f, other %.2f; lone pair: log of e over d in squares - %.2f X" % (" ".join(run), chi, left, np.array(co["d"]) @ lone / a00, np.array(co["d"]) @ other / a00, np.array(co["e"]) @ lone / a00, np.array(co["e"]) @ other / a00, q @ lone / a00, q @ other / a00, x[i] / a00, x[1 - i] / a00, abs(F)))
+    for wide in (2, 3):
+        y = [law(wide) for _ in range(5)]; D, E = tables(y, td, te); m, l = sv(D), sv(E); far = (m[:, 1] > 4 * m[:, 0]) & (m[:, 2] > 8 * m[:, 1]) & (l[:, 1] > 4 * l[:, 0]) & (l[:, 2] > 8 * l[:, 1]); y = [v[far] for v in y]; z1, z2 = law(wide)[far], law(wide)[far]
+        def share(X):
+            D, E = tables(y, td + X * dd, te + X * de); U = np.zeros_like(D); U[:, 0, 0] = z1 * td[0, 0]; U[:, 0, 1:] = z2[:, None] * td[1:, 0]; U[:, 1:, 0] = X * 1j * z2[:, None] * q; g = np.linalg.svd(U)[0][:, :, 0]; w = np.linalg.svd(D)[0][:, :, ::-1]; t = np.abs(np.einsum("ki,kij->kj", g.conj(), w)) ** 2; k = np.argmax(np.abs(np.einsum("i,kij->kj", lone, w[:, 1:, :2])), 1); return t[np.arange(len(t)), k], t[np.arange(len(t)), 1 - k]
+        t, o = share(1e-6); print("     laws over %d powers of ten, %5d far apart | root of the lone d-kind's share over X: half below, nine in ten, ninety-nine in a hundred: %s (the other light one's root of the share itself: %s)" % (wide, far.sum(), Q(np.sqrt(t) / 1e-6), Q(np.sqrt(o))))
+        for X in (0., .001, .003, .01):
+            t, o = share(max(X, 1e-9)); D, E = tables(y, td + X * dd, te + X * de); m, l = sv(D), sv(E); r = np.log(l[:, :2] / m[:, :2]) + abs(F) * X / 2; off = np.abs(r).min(1); any4 = np.abs(np.log(l[:, :2, None] / m[:, None, :2]) + abs(F) * X / 2).reshape(len(m), 4).min(1); win = (r[:, 0] * r[:, 1] < 0) & (off > np.log(1.1)); print("        X %.3f | root of its share over X %s | the nearer pair is off the rule by more than a factor of 1.03, 1.1, 1.3 in %.0f %.0f %.0f of a thousand, *any light e-kind with any light d-kind* in %.0f %.0f %.0f | looks like a no to the second sentence by more than 1.1 in %.1f" % (X, Q(np.sqrt(t) / max(X, 1e-9)), *(1000 * (off > np.log(f)).mean() for f in (1.03, 1.1, 1.3)), *(1000 * (any4 > np.log(f)).mean() for f in (1.03, 1.1, 1.3)), 1000 * win.mean()), flush=True)

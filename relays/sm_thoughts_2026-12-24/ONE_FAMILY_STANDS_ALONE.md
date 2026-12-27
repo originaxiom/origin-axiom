@@ -33,6 +33,8 @@ The mirror is not mine. B2084, theorem 1 (the closed line's reader): if a histor
 
 *(14:05 UTC, 12-27: of the 11 histories up to nine moves that are not their own reverse six have it to within 0.003 all the same: KEYS_AND_TEETH.md, section 3.)*
 
+*(23:22 UTC, 12-27: how alone it stays when what goes round is let in, and why the pairs must then not be taken by the order of their weights: relays/sm_M147_B2126/REPORT.md.)*
+
 ## What follows
 
 - **The long relation comes apart.** On such a history n is the lone bending's number squared, and (s - n) n = d. *So one d-kind has no share in the heavy u-kind, and that d-kind and its e-kind weigh the same at the size of the history: rho l = m for this one, and nothing is said of the two others.* Without differences the products of the two others are the same as well. This is more than the long relation, which any history has.
