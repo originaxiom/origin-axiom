@@ -7,9 +7,9 @@ holds   3. between seven and twelve times the strong force's own X below, at bot
    entry 0.01 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
    entry 0.03 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
    entry 0.1 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
-   entry 0.3 times the lightest d-kind: a no becomes a yes in 0.0 of a hundred
-   entry 1 times the lightest d-kind: a no becomes a yes in 4.4 of a hundred
-   entry 3 times the lightest d-kind: a no becomes a yes in 28.2 of a hundred
+   entry 0.3 times the lightest d-kind: a no becomes a yes in 2.7 of a hundred
+   entry 1 times the lightest d-kind: a no becomes a yes in 23.9 of a hundred
+   entry 3 times the lightest d-kind: a no becomes a yes in 48.3 of a hundred
 holds   4. it turns noes into yeses when it is like the lightest pair, and not when a hundredth of it
 5. second u-table of size 0.0001: the ratio of the shares moves by 0.007 in the middle, that is 0.38 times 2 eps/root(t1)
 5. second u-table of size 0.001: the ratio of the shares moves by 0.064 in the middle, that is 0.35 times 2 eps/root(t1)

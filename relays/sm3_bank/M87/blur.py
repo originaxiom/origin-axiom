@@ -104,7 +104,7 @@ for x in (.01, .03, .1, .3, 1., 3.):
         off = np.exp(2*rng.uniform(log(1.5), log(3), 2))
         l = m*np.array([off[0]**s, off[1]**-s, 1.])
         Y = rng.normal(size=(3, 3))+1j*rng.normal(size=(3, 3))
-        Y /= sqrt(18)
+        Y /= sqrt(2)                              # each entry of size one, in the mean of the squares
         Y *= x*sqrt(m[0])                         # the size of an entry beside the lightest d-kind
         a = np.sort(np.linalg.svd(table(m)+Y, compute_uv=False)**2)
         b = np.sort(np.linalg.svd(table(l)+Y.T, compute_uv=False)**2)
@@ -112,7 +112,7 @@ for x in (.01, .03, .1, .3, 1., 3.):
         c += same_side(a, b)
     flips.append(c/tot)
     print(f"   entry {x:g} times the lightest d-kind: a no becomes a yes in {100*c/tot:.1f} of a hundred")
-say("4. it turns noes into yeses when it is like the lightest pair, and not when a hundredth of it", flips[0] < .01 and flips[-1] > .2)
+say("4. it turns noes into yeses when it is like the lightest pair, and not when a hundredth of it", flips[0] < .01 and flips[4] > .1)
 
 # 5. the second u-kind and the shares
 power = []

@@ -48,11 +48,15 @@ This is the serious one. A term of its own at the two points, or whatever the ne
 an entry h. What multiplies treats a light kind like a heavy one; what adds does not. **It moves the lightest mass by about h, however light
 that is.** Tried on 1,500 noes at each size, partners off by a factor of 1.5 to 3, the same term in both tables:
 
-| h over the lightest d-kind | 0.3 and less | 1 | 3 |
-|---|---|---|---|
-| noes that become yeses, in a hundred | none | 4 | 28 |
+| h, one entry, over the lightest d-kind | 0.1 and less | 0.3 | 1 | 3 |
+|---|---|---|---|---|
+| noes that become yeses, in a hundred | none | 3 | 24 | 48 |
 
-So the bound that is needed is not "nothing much at the two special points" but **h well under the mass of the lightest d-kind,** which beside the
+*[Corrected on the same day. Here stood: none at 0.3, 4 at 1, 28 at 3. My program had taken h for the size of the whole term, and
+the page called it an entry, of which each is a third. Seen because main, by tables of its own, had 14 in a hundred where I had 4 (M88).
+So the term does its harm at a size three times smaller than I had said.]*
+
+So the bound that is needed is not "nothing much at the two special points" but **h at a tenth of the mass of the lightest d-kind or less,** which beside the
 heaviest is a very small number. The SM seat has the size of such a term by its place (row 2381); whether it is under that bound has to be
 said before, in letters, with the size of the history in it. *"Hardly touched" is right for what multiplies and wrong here.*
 
