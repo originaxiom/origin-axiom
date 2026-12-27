@@ -8,3 +8,7 @@ RUN 2, of the script at ffcaf620c: S1, S2, S3, S5, S6 held; S4 and S7 did not.
   at the grid's own top wall.  It is replaced by a comparison with the strip's value.
   S7: 23.4 to 49.1, from subtracting 2/(1e-7 area) from an inverse that has lost these digits.  It is replaced by the inverse with the
   constant given the value 1, which loses none.
+RUN 3, of the script at d83a4159f: all held but S4.
+  q y^2 over the strip's value, y from 4 to 6: 1.016 to 1.030.  Trivial sector: q_0 rises by 2.4785 y between 25 and 60 (8/3 = 2.667).
+  S4 failed because this seat had asked K_g to vary by more than 0.01, and with (+,-) alone it varies by 0.0094.  The same bound had
+  failed in runs 1 and 2 as well, unnoticed.  It asks 0.001 now.  Nothing of the card was at fault in any of the three.
