@@ -1,0 +1,3 @@
+DECISIVE: ordered pairs and lower and upper equalities 5929 2202 406
+DECISIVE: profile pairs with different contact totals 170
+DECISIVE: four parity classes in lexicographic order 46 135 44 138
