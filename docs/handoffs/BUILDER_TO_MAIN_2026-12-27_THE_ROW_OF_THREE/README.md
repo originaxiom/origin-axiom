@@ -6,7 +6,7 @@
 - 67 gates, green;
 - its landing list, 401 test files, in a fresh clone. *Eleven were red at first, all for one reason: the clone had this seat's branch and none of the others that a real one has.* With those there the eleven are green;
 - **the rest of the suite, 1,531 files, in the same clone: none red.** That was on the row as it stood an hour earlier; what has changed since, two tests, a table and one script of B1690, is asked for by the landing list. *So Q1 of P-869 has its answer, if you take the two parts for one;*
-- the plants themselves, on the first patch as it stood before B1690: each of the ten kinds is refused.
+- the plants of November once more, on the first patch as it stood before B1690: eight of the ten kinds were planted so and are refused; the roll-up is refused in the row's own tests, and the landing run has shown on B1690 that it sees a changed file;
 
 A round before had two red: B1870 and B1873 asked that a fault *be there*, which the second patch mends. They ask for the mended state now.
 
