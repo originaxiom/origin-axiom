@@ -1,0 +1,42 @@
+1. CLOSED odd histories that keep all three signs: the count, for the time s = 0.3, 1, 3, 10, 30, 100
+   lrl        the turn twice is nothing    one number: 1.000000 1.000000 1.000000 1.000000 1.000000 1.000000   three signs: 3.000000 3.000000 3.000000 3.000000 3.000000 3.000000
+   lrl        closed, its end left open    one number: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000   three signs: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+   lrlrr      the turn twice is nothing    one number: 1.000000 1.000000 1.000000 1.000000 1.000000 1.000000   three signs: 3.000000 3.000000 3.000000 3.000000 3.000000 3.000000
+   lrlrr      closed, its end left open    one number: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000   three signs: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+   lrlrlrlrl  the turn twice is nothing    one number: 1.000000 1.000000 1.000000 1.000000 1.000000 1.000000   three signs: 3.000000 3.000000 3.000000 3.000000 3.000000 3.000000
+   lrlrlrlrl  closed, its end left open    one number: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000   three signs: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+2. NEARLY: a drawn history of 60 letters, then u, u turned over, u, ... for so many rounds, then a drawn one of 60 letters. What the middle round holds
+   lrl     1 rounds   one number: +0.00196 +0.01669 +0.04420 +0.05593 +0.03569 +0.00153   three signs: +0.00298 +0.00898 +0.00367 +0.00084 +0.00330 +0.00155
+   lrl     3 rounds   one number: -0.00000 -0.00001 -0.00063 +0.00063 +0.00268 +0.00026   three signs: +0.00000 +0.00000 +0.00018 +0.00116 +0.00211 +0.00210
+   lrl     5 rounds   one number: -0.00000 -0.00000 -0.00000 -0.00009 +0.00016 +0.00003   three signs: -0.00000 +0.00000 +0.00000 +0.00005 +0.00054 +0.00137
+   lrl     9 rounds   one number: +0.00000 -0.00000 -0.00000 -0.00000 -0.00000 +0.00000   three signs: -0.00000 +0.00000 +0.00000 +0.00000 +0.00001 +0.00030
+   lrl    17 rounds   one number: -0.00000 -0.00000 -0.00000 -0.00000 -0.00000 +0.00000   three signs: +0.00000 +0.00000 +0.00000 +0.00000 +0.00000 +0.00000
+   lrl    33 rounds   one number: +0.00000 -0.00000 -0.00000 -0.00000 -0.00000 -0.00000   three signs: -0.00000 -0.00000 -0.00000 +0.00000 +0.00000 +0.00000
+   lrlrr   1 rounds   one number: -0.00013 -0.00213 -0.00167 +0.00072 -0.00447 -0.00836   three signs: -0.00031 -0.00505 -0.01044 +0.00095 +0.00531 +0.00295
+   lrlrr   3 rounds   one number: +0.00000 +0.00000 +0.00001 +0.00014 -0.00129 -0.00023   three signs: -0.00000 -0.00000 -0.00000 -0.00016 -0.00009 +0.00091
+   lrlrr   5 rounds   one number: +0.00000 +0.00000 +0.00000 +0.00000 +0.00001 -0.00000   three signs: +0.00000 +0.00000 -0.00000 +0.00000 +0.00002 +0.00056
+   lrlrr   9 rounds   one number: -0.00000 -0.00000 -0.00000 +0.00000 +0.00000 -0.00000   three signs: -0.00000 -0.00000 -0.00000 -0.00000 +0.00000 +0.00003
+   lrlrr  17 rounds   one number: +0.00000 +0.00000 +0.00000 +0.00000 +0.00000 -0.00000   three signs: -0.00000 -0.00000 -0.00000 +0.00000 +0.00000 +0.00000
+   lrlrr  33 rounds   one number: -0.00000 +0.00000 +0.00000 +0.00000 +0.00000 -0.00000   three signs: -0.00000 +0.00000 +0.00000 +0.00000 +0.00000 +0.00000
+3. FOUND, not planted: in a drawn history of 400,000 letters the places where it comes back turned over for longest
+   lrr          alike for 10 letters more   one number: -0.00000 -0.00000 -0.00002 -0.00095 +0.00096 +0.00117   three signs: -0.00000 +0.00000 -0.00000 -0.00097 -0.00462 -0.00343
+   llrrr        alike for 16 letters more   one number: +0.00000 +0.00000 +0.00000 +0.00002 +0.00019 -0.00004   three signs: +0.00000 +0.00000 -0.00000 -0.00001 -0.00092 -0.00314
+   rrrrlll      alike for 18 letters more   one number: +0.00000 +0.00000 -0.00000 -0.00000 -0.00028 +0.00010   three signs: +0.00000 +0.00000 -0.00000 -0.00000 -0.00038 -0.00264
+   lllrrrrrr    alike for 21 letters more   one number: +0.00000 -0.00000 -0.00000 -0.00000 -0.00003 -0.00048   three signs: +0.00000 -0.00000 +0.00000 +0.00000 +0.00002 -0.00101
+   rrrrrrlllll  alike for 17 letters more   one number: -0.00000 -0.00000 -0.00000 +0.00000 +0.00017 -0.00265   three signs: +0.00000 +0.00000 +0.00000 -0.00000 -0.00055 -0.00292
+4. IS THERE A GAP? The lowest waves above nought, with the number that nothing touches; even / odd cells
+   open,  50 letters: times the square of the number of letters  even [4.09 6.86 9.48]   odd [4.09 6.86 9.48]   at nought: 1 even, 2 odd
+   open, 100 letters: times the square of the number of letters  even [ 1.77  9.67 25.25]   odd [ 1.77  9.67 25.25]   at nought: 1 even, 2 odd
+   open, 200 letters: times the square of the number of letters  even [1.02 7.55 9.77]   odd [1.02 7.55 9.77]   at nought: 1 even, 2 odd
+   open, 400 letters: times the square of the number of letters  even [0.36 1.24 2.1 ]   odd [0.36 1.24 2.1 ]   at nought: 1 even, 2 odd
+   closed,  3 letters: the first above nought 0.38197, times the square of the letters 3.44   at nought: 1 even, 0 odd
+   closed,  9 letters: the first above nought 0.22044, times the square of the letters 17.86   at nought: 1 even, 0 odd
+   closed, 27 letters: the first above nought 0.05391, times the square of the letters 39.30   at nought: 1 even, 0 odd
+   closed, 81 letters: the first above nought 0.00601, times the square of the letters 39.46   at nought: 1 even, 0 odd
+5. DOES IT HANG ON THE SIZES OF THE CELLS? Sizes drawn between a third and three, by the letters round each cell, five times; u = lrlrr; the largest of all s and of one number and three signs
+   1, 5, 17, 41 rounds: 0.658028 0.002563 0.000000 0.000000
+   1, 5, 17, 41 rounds: 0.591188 0.003552 0.000000 0.000000
+   1, 5, 17, 41 rounds: 1.123715 0.040226 0.000000 0.000000
+   1, 5, 17, 41 rounds: 1.005426 0.002415 0.000000 0.000000
+   1, 5, 17, 41 rounds: 0.460861 0.006101 0.000000 0.000000
+DECISIVE: closed with the turn done twice nothing, one and three at every s; closed and left open, nought; nearly closed, nought, the more exactly the longer it is alike: yes
