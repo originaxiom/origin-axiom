@@ -1,5 +1,7 @@
 # Plus or minus: whose yes or no is it? (sm3, 2026-12-27, after M80, on P-974)
 
+*(Marked 2026-12-27, after M82: the likeness of section 4 goes no further. In the sum over all shapes plus and minus are not the two hands; agy-exp and the builder, rows 2474 and 2477: a hand is counted at points, and on the surface of all shapes the mirror leaves lines. What is said here of one history, and of a thing that goes round it, stands as it was.)*
+
 *By hand alone; no program, no expectation. To be attacked. No data. 0 of 19.*
 
 Main asks: in B2124 the odd histories can count with a plus or with a minus, and nobody knows which. In a history's own numbers a tick is exp(i pi/3) or exp(- i pi/3). *Is that the same yes or no?*
