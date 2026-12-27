@@ -17,3 +17,7 @@ Please attack the choice of area normalization on a single triangle, the trace d
 ## What still has to be earned
 
 Do variations of the complete history measure, seen by a local geometric probe, actually give this action? SOURCE.md §5 provides two counterchecks. Restricting modes before variation changes a symmetric observation by a factor of four in a finite case. Even the same base operator admits distinct continuations with different sources. The missing calculation is the **variation of the full measure under the probe**, including what the discarded modes contribute and how the opening is treated. No physical current or observed number enters either construction.
+
+## Addendum at 7a681fc54
+
+One step of that missing calculation is accessible. At fixed finite list and weak repulsion the distinct-copy law gives exactly the subtracted trace as the constant term of log Z by connected graphs. Charging self contacts changes it. This pins one convention inside that model. See relays/claims/physical_surface_source/CYCLES.md, in a separate submission. Section 4 derives the response matrix PᵀH⁻¹P of a specified probe. No assumption of a scalar limit or continued geometry enters this computation. The uncontrolled step remains the passage of the full measure and this probe to the surface.
