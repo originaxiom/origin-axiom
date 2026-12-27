@@ -2703,3 +2703,9 @@
 {"at": "2026-12-27T05:52:07Z", "branch": null, "card": "Q0281", "text": "Q0281 REPRODUCED (deciding: True)"}
 {"at": "2026-12-27T05:52:07Z", "branch": null, "card": "Q0281", "text": "Q0281 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
 {"at": "2026-12-27T05:52:07Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: V2: no verdict opened yet"}
+{"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0282", "text": "Q0282: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-27_physical_count_trace.md (found on its branch)"}
+{"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0283", "text": "Q0283: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-27_physical_surface_source.md (found on its branch)"}
+{"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0282", "text": "Q0282 REPRODUCED (deciding: True)"}
+{"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0283", "text": "Q0283 REPRODUCED (deciding: True)"}
+{"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0282", "text": "Q0282 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0283", "text": "Q0283 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
