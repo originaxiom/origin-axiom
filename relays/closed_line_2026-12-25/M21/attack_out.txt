@@ -1,0 +1,25 @@
+(1) ten tones of ten, off by 5e-06 at the most; at s = 1, with a plus, the determinant is 3e-09
+(2) the weight of two records that are alike, t(0), beside the largest weight, for everything that the sum gives back
+    chance                            plus   s = 1.000 +  0.00000 i   t(0) 1.000000   one step off by 2e-16
+    the opening, half a zero of zeta  plus   s = 0.250 +  7.06736 i   t(0) 1.000000   one step off by 8e-15
+    the opening, half a zero of zeta  plus   s = 0.250 + 10.51102 i   t(0) 1.000000   one step off by 4e-15
+    the opening, half a zero of zeta  plus   s = 0.250 + 12.50543 i   t(0) 1.000000   one step off by 4e-15
+    a tone                            plus   s = 0.500 + 13.77975 i   t(0) 0.000000   one step off by 4e-16
+    a tone                            plus   s = 0.500 + 17.73856 i   t(0) 0.000000   one step off by 5e-16
+    a tone                            plus   s = 0.500 + 19.42348 i   t(0) 0.000000   one step off by 2e-15
+    a tone                            minus  s = 0.500 +  9.53370 i   t(0) 0.000000   one step off by 5e-16
+    a tone                            minus  s = 0.500 + 12.17301 i   t(0) 0.000000   one step off by 4e-16
+    a tone                            minus  s = 0.500 + 14.35851 i   t(0) 0.000000   one step off by 3e-16
+    a tone                            minus  s = 0.500 + 16.13807 i   t(0) 0.000000   one step off by 3e-16
+    a tone                            minus  s = 0.500 + 16.64426 i   t(0) 0.000000   one step off by 2e-16
+    a tone                            minus  s = 0.500 + 18.18092 i   t(0) 0.000000   one step off by 1e-15
+    a tone                            minus  s = 0.500 + 19.48471 i   t(0) 0.000000   one step off by 3e-15
+    so at a tone the sum is a sum: with a plus, 10^5 terms just added up give t(0.3) back, off by 7e-11
+(3) a coin for each letter, with the root of it, and no weight for the size: the tones followed from the one counting to the other
+    plus : 13.7797 -> 13.7800; 17.7386 -> 17.7394; 19.4235 -> 19.4217
+    minus: 9.5337 -> 9.5310; 12.1730 -> 12.1700; 14.3585 -> 14.3554; 16.1381 -> 16.1428; 16.6443 -> 16.6369; 18.1809 -> 18.1785; 19.4847 -> 19.4885
+    moved by 0.0002 to 0.0074
+(4) the part of the constant wave that is taken off, by the end that B2124 uses, beside a peak, which is about a half of the largest size
+    trace up to  1500: 233.7 at 0.00, 0.3 at 5.00, 0.0 at 9.53, 0.0 at 13.78; a peak 7.3; all terms by their sizes about 234
+    trace up to 16000: 1524.6 at 0.00, 0.5 at 5.00, 0.2 at 9.53, 0.0 at 13.78; a peak 9.7; all terms by their sizes about 1525
+DECISIVE: every tone, with a plus as with a minus, has no weight where the two records are alike, and chance and the opening have; a coin moves the tones by less than a hundredth, and does move them: yes
