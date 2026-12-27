@@ -2699,3 +2699,7 @@
 {"at": "2026-12-26T13:34:46Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
 {"at": "2026-12-26T17:05:53Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: seals sighted: V1 at 2026-12-26T17:05:53Z, V2 not yet; no verdict may be opened yet (K1)"}
 {"at": "2026-12-27T05:28:43Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: both seals first sighted by 2026-12-27T05:28:43Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-27T05:52:07Z", "branch": null, "card": "Q0281", "text": "Q0281: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-27_physical_crossing_source.md (found on its branch)"}
+{"at": "2026-12-27T05:52:07Z", "branch": null, "card": "Q0281", "text": "Q0281 REPRODUCED (deciding: True)"}
+{"at": "2026-12-27T05:52:07Z", "branch": null, "card": "Q0281", "text": "Q0281 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-27T05:52:07Z", "branch": null, "card": "Q0258", "text": "Q0258 at banking: V2: no verdict opened yet"}

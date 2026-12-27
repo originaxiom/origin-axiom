@@ -1,0 +1,131 @@
+{
+ "terms": {
+  "codes": [
+   "B2107",
+   "B2110",
+   "B2111",
+   "P-960",
+   "P-963"
+  ],
+  "words": [
+   "change",
+   "correction",
+   "counts",
+   "crossing",
+   "fails",
+   "histories"
+  ],
+  "words_left_out": [
+   "period",
+   "primitive",
+   "relative",
+   "scalar",
+   "shared",
+   "sizes"
+  ]
+ },
+ "producer_sweep": "topic_sweep.py --full at 5e2e238dc for Papangelou, Widom insertion, Gibbs (gas|crowd|law), annealed, Laplace functional, fluctuating (crowd|crossing), geodesic current or additive source returned zero of 1865 and zero register rows. Closest B2110 and B2111, found by title. No priority claimed.",
+ "topic": {
+  "regex": "B2107|B2110|B2111|P\\-960|P\\-963|change|correction|counts|crossing|fails|histories",
+  "verdict": "VERDICT topic-sweep /B2107|B2110|B2111|P\\-960|P\\-963|change|correction|counts|crossing|fails|histories/: 544 of 1865 arcs on main match (NEGATIVE 78, OPEN 42, PROVED 420, RETRACTED 4); 334 register rows match (DECLINED 18, DONE 204, QUEUED 112)",
+  "matches": [
+   "B1",
+   "B100",
+   "B2076",
+   "B2079",
+   "B2080",
+   "B2103",
+   "B2105",
+   "B2107",
+   "B2109",
+   "B211",
+   "B2110",
+   "B2111",
+   "B2112",
+   "B2124",
+   "B862",
+   "B869",
+   "B962",
+   "B963",
+   "B964",
+   "B965",
+   "B967",
+   "B968",
+   "B969",
+   "B975",
+   "B976",
+   "B978",
+   "B980",
+   "B982",
+   "B983",
+   "B984",
+   "B985",
+   "B989",
+   "B990",
+   "B993",
+   "B994",
+   "B995",
+   "B998",
+   "P-178",
+   "P-936",
+   "P-950",
+   "P-951",
+   "P-952",
+   "P-955",
+   "P-956",
+   "P-957",
+   "P-958",
+   "P-959",
+   "P-960",
+   "P-961",
+   "P-962",
+   "P-963",
+   "P-964",
+   "P-965",
+   "P-966",
+   "P-967",
+   "P-968",
+   "P-970",
+   "P-972",
+   "P-974"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "# B530 — The natural history of the full object. Movement I: its own grammar  || VERDICT: The four-letter object's own grammar is golden at three nested levels, its growth is a mirror plus a symplecti",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "0377b7bf3b71f448032240c5ad912dc16cd15555",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.7,
+  "output_sha256": "87c29758bdd63086",
+  "decisive": {
+   "lines": 5,
+   "sha256": "87c29758bdd63086"
+  },
+  "control_exit": 1
+ }
+}
