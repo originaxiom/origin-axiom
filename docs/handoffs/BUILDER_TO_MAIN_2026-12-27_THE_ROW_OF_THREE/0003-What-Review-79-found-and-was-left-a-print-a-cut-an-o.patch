@@ -1,0 +1,1110 @@
+From 0015c1d9f2073f8e6178b947e781172f3b192116 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 27 Dec 2026 07:45:21 +0000
+Subject: [PATCH 3/3] What Review 79 found and was left: a print, a cut, an
+ overlap (P-813)
+
+---
+ CHANGELOG.md                                  |   7 +
+ PROGRESS_LOG.md                               |   4 +
+ README.md                                     |   2 +-
+ docs/POINT_REGISTER.md                        |   5 +-
+ docs/views/CLOSED_DOORS.md                    | 388 +++++++++---------
+ docs/views/CONTEXT_RECOVERY.md                |   6 +-
+ frontier/B1028_freedom_ledger/b1028_walk.py   |   3 +
+ .../B1858_the_closure_map/CLOSURE_QUEUE.md    |  13 +-
+ frontier/B1858_the_closure_map/MAP.md         |   7 +-
+ frontier/B1858_the_closure_map/NODES.json     |  44 +-
+ .../verification/build_map.py                 |  15 +-
+ .../test_b1858_the_closure_map.py             |   9 +
+ .../PROGRAMME.json                            |  10 +-
+ .../B1861_the_closure_programme/PROGRAMME.md  |   6 +-
+ .../verification/line_or_loop_run.txt         |   2 +-
+ .../verification/read_checks_run.txt          |   4 +-
+ .../B1883_where_we_stand/WHERE_WE_STAND.json  |  14 +-
+ .../B1883_where_we_stand/WHERE_WE_STAND.md    |   8 +-
+ .../verification/build_where_we_stand.py      |   7 +-
+ .../verification/test_b1883_where_we_stand.py |   8 +
+ scripts/checks/spent_stamps.py                |   2 +-
+ scripts/views/generate.py                     |  15 +-
+ tests/test_b1028_freedom_ledger.py            |   8 +
+ 23 files changed, 303 insertions(+), 284 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 3f1a05d8d..dadbebec5 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S311z6 WHAT REVIEW 79 FOUND AND WAS LEFT (P-813 CLOSED) (2026-12-27)
++
++- **The script behind B1028 prints its correction.** The page and the lock had said since 2026-11-11 that the zero is no computed quantity; whoever ran the script read COMPRESSION and nothing else.
++- **The map's builder and one of the views cut a sentence at a word's end and mark the cut.** One cell had ended in the middle of a word and read as the whole.
++- **The status page says that its milestones overlap:** one package stands in two of them, and one of the 43 in none.
++- Two of the six were done already: B1887's lock works the manifold out where the program is there, and says that it is skipped where it is not; and the lookup shows every folder that shares a number. The quotations are in row P-825. 0 of 19.
++
+ ## S311z5 THE AUDIT OF NOVEMBER, READ TO ITS END (P-757) (2026-12-27)
+ 
+ - **All 73 findings of the advisor seat's audit of 2026-11-10 were read again on today's pages:** 58 are accepted, 7 mended in part, 7 stand, and one is given up by the seat itself (its page: REAUDIT_8_2026-12-27.md).
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index ab6d6a2b1..93ee3e865 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23625,3 +23625,7 @@
+ ## 2026-12-27 — S311z5: the audit of November, read to its end (the builder)
+ 
+ An alarm had been ringing since three rows were added to a table, in a script that no one runs. It was right about the price, and it could not have been silenced, since it took the right answer for an old mistake. So it is worth asking of every check not only whether it can fail, but whether it can pass.
++
++## 2026-12-27 — S311z6: what Review 79 found and was left (the builder)
++
++Six small things, seven weeks old, and none took half an hour. They had been set aside behind larger ones, which is right; and each had gone on telling its reader something that was not quite so. The ceiling of worn stamps goes from 65 to 64.
+diff --git a/README.md b/README.md
+index 77c2b7ecb..722bd05ad 100644
+--- a/README.md
++++ b/README.md
+@@ -27,7 +27,7 @@
+ | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
+ | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
+ | arcs with a verdict | 1821: 1308 PROVED, 394 NEGATIVE, 106 OPEN, 13 RETRACTED |
+-| points in the register | 974: 274 open (queued work, leads, and questions not yet decided), 700 closed |
++| points in the register | 974: 273 open (queued work, leads, and questions not yet decided), 701 closed |
+ | the last review | Review 102 (2026-12-26), anchor `75530d053` |
+ | the last landing | 2026-12-27; its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
+index 707ecd76d..3570a9350 100644
+--- a/docs/POINT_REGISTER.md
++++ b/docs/POINT_REGISTER.md
+@@ -91,7 +91,6 @@
+ 
+ 
+ 
+-14. P-813 — what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.
+ 
+ 
+ 
+@@ -105,7 +104,7 @@
+ 
+ *added on 2026-11-24 (S306p, Review 86):*
+ 
+-15. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
++14. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
+ *added on 2026-11-25 (S306p):*
+ 
+ 
+@@ -947,7 +946,7 @@
+ | P-810 | 2026-11-11 | MA | THE FULL SUITE ON A FRESH CLONE, RUN FOR REVIEW 79 AT 323f9232: 15 FAILED, 8,422 PASSED, 72 SKIPPED, AND TWELVE OF THE FIFTEEN ARE MAIN'S OWN OF THIS WINDOW. (1) Eleven: every verdict file main landed from B1880 to B1890 carried a scope with two keys the schema does not have ('domain' and 'not_covered' where it asks for the reach and the hypotheses); the schema's test refuses them, and no landing ran it, the landing running the locks an entry touches. (2) One: a harvest row of this evening named a note 'and its three delivery notes' and not the three by name. (3) One fails by construction while a waiver of the review is live. (4) Two are standing (P-239) | DONE | [DEBT] Q1: (1) MENDED at the next landing: the eleven scopes carry the schema's four parts, with every word of what they said kept in the hypotheses; 1,595 verdict files pass. (2) MENDED: the three notes are named. (3) stands until Review 79's entry is anchored on a later date than the waiver; that a suite cannot be green during a waiver is for the arc that changes the review's tools. (4) carried. OWED, AND THE POINT: a verdict file that breaks the schema could be pushed eleven times. The schema's test is not a gate, and the landing's practice of running only the locks an entry touches does not reach it. Until it is a gate, main runs it at every landing that adds or changes a verdict file. The suite on a fresh clone is run again at the review's head ADDED 2026-11-12: the schema's test and the test of the older debt are run by main at every landing since; both pass at Review 79's landing. The schema's test is still not a gate, and the suite on a fresh clone is run again at the head that carries the entry. Review 79's action item R79-13. ADDED 2026-11-12: the full suite on a fresh clone of 896cae025, the head that carries Review 79's entry: 2 failed, 8,454 passed, 73 skipped, both failures standing (P-239). The fifteen of the earlier run are down to those two. The schema's test is still not a gate. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) NOTE(2026-11-27): the full suite on a fresh clone of ed9660a9d (main's head of 2026-11-26 carrying R81-3's gate and T1 to T5; run with 6 workers, 3 h 27 min): 9 failed, 9,320 passed, 73 skipped. Each failure run alone: SEVEN FAIL ALONE, the known-failures baseline for the builder's T10, each entry to cite this row: test_b1306_the_older_debt.py::test_slice_d_every_index_id_has_a_row_and_scheduled_is_counted (in a clone without the seats' branches not every seat is skipped and no scheduled row is counted), test_b1421_completeness_sweep.py::test_the_method_reproduces_b1266s_partition, test_b1266_sources.py::test_selftest_passes, test_b1462_seats_harvested.py::test_genesis_v1_7_and_the_corrections (the identification ledger's rows grew: R87-6's I-37 and its regrouped source), and B1957's three in test_b1957_checks.py (its harvest-row counts and the sm seat's pin pattern; R87-6). TWO PASS ALONE, flakes and not entries: test_b618_conductor.py (passes alone in 17 min; timed out under the night's load) and B1968's test_b1968_reach.py (passes alone; R87-6's order dependence). Each is owed its mend; the flakes are debts of their own ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: the schema's test is a gate (verdict-schema). On a fresh clone of 0bb8228b3 with main and the tags alone the seven of 2026-11-27 were run: six pass or skip, and the seventh, B1957's on the SM seat's relay, needs that seat's branch for nine of its 563 quotations and says so now. The whole suite was run by main on 2026-12-26 (R101-11); a whole run on a fresh clone is P-869's] | 2026-12-26 |
+ | P-811 | 2026-11-12 | SE, MA | THE LOCKS ON FIVE OF THE AUDIT'S CORRECTIONS CAUGHT 25 OF 44 ERRORS PLANTED AGAINST THEM (the SM seat, for Review 79; harvest row 1716): E13's 4 of 9, E6's 3 of 6, E10's 3 of 7, E5's 8 of 10, E3's 7 of 12. What passed: the old statement in another spelling or broken across a line; two corrections that had no entry in the tripwire; a kernel computed for one map only; a lookup held to one arc; a page's list not compared with the computed one. AND THE LOOKUP OF ONE ARC AT THE FRONT DOOR printed a guess from the arc's words as its status, so that 218 proved arcs were shown as dead | DONE | [DEBT] Q1: each REPRODUCED by main and MENDED at Review 79's landing (B1892 § 7): the tripwire reads the text of four kinds of file with line breaks joined and both spellings, and has entries for six corrections; the kernel is computed for a second map; the lookup is held to five arcs' own verdict files and prints the verdict, the guess being named as a guess (the guess itself is P-322); the page's list is compared with the computed one. OWED: the seat runs its planted errors again against the mended locks and the count is entered; the locks of the window's own arcs are tested the same way; and two candidate classes for the error ledger are entered or declined with a reason, a reader of rows that drops what it cannot parse (B1889's builder dropped thirteen rows of the ledger) and a label stronger than its evidence. Review 79's action item R79-17 ADDED 2026-11-12 (harvest row 1726; B1894 § 4): THE SEAT RAN ITS PLANTED ERRORS AGAIN. One of its 44 was not a fault, by its own correction, so the first count is 25 of 43. Against the locks as mended at Review 79: 40 of 43. Of 23 new errors, all aimed at the tripwire: 5. The tripwire is made stricter (P-817). Still owed: the locks of the window's own arcs tested the same way, and the two candidate classes for the error ledger. ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: the seat's planted errors were run again (40 of 43); the window's own locks are tested with planted faults by every review since (Review 102: seventeen of nineteen); the two candidate classes are declined as new, with where they belong (docs/ERROR_LEDGER.md)] | 2026-12-26 |
+ | P-812 | 2026-11-12 | SE, MA | ELEVEN FINDINGS OF REVIEW 79 ARE IN THE FILES OF THE ENFORCEMENT PACKAGE AND ARE ITS BUILDER'S TO MEND, AND TEN SPECIFICATIONS OF CHECKS HAVE COME FROM THE TWO agy SESSIONS (harvest rows 1716, 1718, 1719). The findings, by their rows in B1892's table (SM-44 to SM-47, A10, A20 to A25): the arrival gate is excused by an earlier word of denial in the same paragraph, in more shapes than one reader planted; two variables of the environment move two gates; a comment says what the code does not do; the check of a commit's day reads one of two dates; the attribution check reads one field and one family of names. The specifications: eight from agy-002 with 24 planted cases and 16 controls, two from agy-exp with twelve planted cases; plain words, no code | DONE | [DEBT] Q1: each of the eleven REPRODUCED by main at its source. None is mended by main: the files are the package's, and its second, third and fourth series change them. PASSED to the builder on its page with the table's rows and the paths of the ten specifications; main has read the two delivery notes and not the specifications. OWED: the builder says which of the eleven its series already close and mends the rest; main verifies with cases the builder has not seen. With P-806 and P-757 it is Review 79's action item R79-3 ADDED 2026-11-12 (B1894, row 2A1): one more for the builder. A compressed census file of B1786 is checked by no hash list in the form it is tracked in, and its list is frozen as not verifying, so the file could be replaced unseen. Reproduced by main in part: the list's hash is the decompressed content's and matches it today; that the gate does not check it is read in the gate and not run. ADDED 2026-11-12 (B1896's landing; the builder's note of that day, read in full; harvest row 1732): THE BUILDER'S ANSWER. Of the eleven, its unlanded series close two in whole (two variables that move two gates, by its fourth series; a repository with no commit, by its third, landed) and two in part; nine stay open in whole or in part and are carded as a fifth series of nine patches, with the twelfth finding, which it reproduced in whole, and P-816. For the open ones it ran nine planted sentences and one line of the runner, all passing on both trees, and for five rows no plant: the quoted line stands. Of the ten specifications nine are taken in whole or in part, each into the package where it belongs, and one is declined whole, with four parts of others; each with a line of why, and main agrees with the reasons. It asked main three words for the card, and main has given them on its page: the rule of excuse, one clause stricter than proposed; one identity in the history of authorship and no list of names; a gate that can read no seat's branch fails. OWED: the fourth series verified, then the fifth built and verified ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) **[2026-12-26 (main's M179)]** CLOSED, of the eleven: SM-44 and SM-45 with the first half of A25 (the arrival gate reads a sentence as a reader does; the nine planted sentences are refused, tests/test_a_sentence_of_arrival_is_read_as_a_reader_reads_it.py); SM-46 and A21 (P-806); A20's clock (scripts/checks/commit_day.py, earlier); A22 (a name that fits two branches is refused, and a harvest gate that read no branch fails). OPEN: SM-47, A10 and A23 (the guards on the day and on what is sealed read main's own line only), A24 (files not tracked are read; a passing sentence with the word skipped is printed as skipped), A25's second half (the history of authorship reads one field of four), and the compressed census of B1786. All of these were built on 2026-11-12 as patches 3, 4, 5, 6 and 14 of the fifth series and set aside; they no longer apply as they are, and are to be fitted to today's code. **[2026-12-27]** DONE, the rest, by the builder, written again on today's code: SM-47, A10 and A23: the guard on the day and the three on what is sealed read every commit that main reaches, 91 of them for the first time, and none is at fault; a merge is read for what it changes itself; a zone cannot put a day back. A24: a list or a page that cannot be read fails its gate by name. A25: the four fields of authorship, 1,587 commits, one identity. The compressed census of B1786 is held to what it holds. Locked with planted faults, each with an honest twin (tests/test_every_line_of_the_history.py) [2026-12-27, S312a: landed, with one thing put back by main: a merge that takes one side whole could take a sealed file away unseen, and main's own line is read against its first parent as before] | 2026-12-27 |
+-| P-813 | 2026-11-12 | SE, MA | WHAT REVIEW 79 FOUND AND MAIN DID NOT MEND (B1892's table): (1) a lock of B1887 reads the manifold's facts from a committed file and does not compute them, the computation needing a program that the suite does not require; (2) the status page's milestone rows overlap, so that their packages add to more than the programme has (the web seat's note); (3) the foundation holds quotations of the owner written before his ruling of 2026-11-11, which main has not counted; (4) the walk script of B1028 still prints the outcome the audit corrected, while its page and its lock carry the correction; (5) the builders of the map and of the digest cut a sentence for a cell or a label at a fixed length and do not mark the cut, as the programme's builder did before the fourth reader found it there | QUEUED | [DEBT] Q2: each REPRODUCED by main. NEXT: (1) the lock computes the facts where the program is present, and where it is not it says that it skipped and the skip is counted; (2) the status page's builder gives each package to one milestone, or says on the page that the rows overlap; (3) they are counted and left, the ruling leaving what was written before it; the four that stood on governing pages and were written on the day of the ruling are in plain words since Review 79, and main has told the owner so that he can have them restored; (4) the script prints the corrected outcome and its lock reads the print; (5) both builders cut at a word's end and mark the cut, with the map's pins checked again. Review 79's action item R79-18 ADDED 2026-11-12 (the web seat's note, harvest row 1727): (6) where several folders share one arc's number the lookup at the front door shows the first folder's verdict and does not say there are others; one number has three folders, each with a verdict file. Not mended. ADDED 2026-11-12: (3) IS NO LONGER LEFT. By the owner's word of this day (row P-825 (2)) the quotations on governing pages are put in plain words whenever they were written; a first count is in row P-796 ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-12 |
++| P-813 | 2026-11-12 | SE, MA | WHAT REVIEW 79 FOUND AND MAIN DID NOT MEND (B1892's table): (1) a lock of B1887 reads the manifold's facts from a committed file and does not compute them, the computation needing a program that the suite does not require; (2) the status page's milestone rows overlap, so that their packages add to more than the programme has (the web seat's note); (3) the foundation holds quotations of the owner written before his ruling of 2026-11-11, which main has not counted; (4) the walk script of B1028 still prints the outcome the audit corrected, while its page and its lock carry the correction; (5) the builders of the map and of the digest cut a sentence for a cell or a label at a fixed length and do not mark the cut, as the programme's builder did before the fourth reader found it there | DONE | [DEBT] Q2: each REPRODUCED by main. NEXT: (1) the lock computes the facts where the program is present, and where it is not it says that it skipped and the skip is counted; (2) the status page's builder gives each package to one milestone, or says on the page that the rows overlap; (3) they are counted and left, the ruling leaving what was written before it; the four that stood on governing pages and were written on the day of the ruling are in plain words since Review 79, and main has told the owner so that he can have them restored; (4) the script prints the corrected outcome and its lock reads the print; (5) both builders cut at a word's end and mark the cut, with the map's pins checked again. Review 79's action item R79-18 ADDED 2026-11-12 (the web seat's note, harvest row 1727): (6) where several folders share one arc's number the lookup at the front door shows the first folder's verdict and does not say there are others; one number has three folders, each with a verdict file. Not mended. ADDED 2026-11-12: (3) IS NO LONGER LEFT. By the owner's word of this day (row P-825 (2)) the quotations on governing pages are put in plain words whenever they were written; a first count is in row P-796 **[2026-12-27]** DONE, by the builder. (1) The lock works the manifold out where the program is present (B1887, test_the_bundle_of_the_run_of_6_recomputed_where_snappy_is_installed) and is counted as skipped where it is not; that was so already. (2) The status page names the package that stands in two milestones and says how many of the 43 they hold together. (3) Row P-825. (4) B1028's script prints the correction after its old outcome. (5) The map's builder and the view of closed doors mark each cut. (6) The lookup shows every folder that shares a number; that was so already. Each with a lock | 2026-12-27 |
+ | P-814 | 2026-11-12 | MA | THE READINGS REVIEW 79 STILL OWES: (1) what main changed in answer to the review, about ninety files, has been read by nobody but main; (2) B1889 was read by one session, which left the part on its own family's sessions, and that part has had no reader; (3) two of the fifteen changed arcs (B1726, B1753) were left by their second reader under the firewall, their notes being about the nulls of a comparison with measured values | QUEUED | [PROCESS] Q1: (1) is the next review's window by the rule and is not left to it: each reader is asked on its page to check main's answer to its own findings, and the mends are given as the window's difference to two sessions that found none of them. (2) goes to a session of another family, on its page. (3) is read by the session that may read such notes, the web seat having read them first; nothing in either note is a held-out value. Review 79's action item R79-11 ADDED 2026-11-12 (harvest rows 1726 to 1729): ALL FOUR READERS DELIVERED A SECOND ROUND within two hours of their cards. Of the one main has begun to read, three of main's ten answers are reported incomplete, a line of a mended lock cannot fail, and the mended tripwire accepts pages with no correction. Main reproduces each finding and answers in an arc of its own. MAIN'S ERROR IN THE CARDS: it gave B1881 and B1885 to the web seat and B1887 to agy-exp, and each of those arcs judges that session's own work; both sessions said so and left them. B1881's changes go to agy-002; those of B1885 and B1887 have had no reader but the sessions that found the faults. ADDED 2026-11-12 (B1894): THE SECOND ROUND IS ANSWERED. 35 findings on main's mends, all held, 34 in full and one in part; 30 distinct faults. Of main's 99 answers the readers report 76 right and complete, 11 not complete, one not mended as main had said, and 11 with the builder. Every fault main could mend is mended. STILL OWED: what main changed in this round has again been read by nobody but main, and is the next review's window; the changes in B1885 and B1887 were read only by the sessions that had found their faults. | 2026-11-12 |
+ | P-815 | 2026-11-12 | SE | WHAT THE ADVISOR SEAT ASKS OF MAIN FOR THE PACKAGE ON LABELS AND FOR ITS FOURTH SERIES (its note on WP-0.9's first series, §§ 3 and 4; its note on the fourth series' last five patches, § 4 a; harvest row 1720): (1) what each of the five words of a grade asks of an arc's own files; (2) a word for each of the fourteen arcs the candidate runs on, and for B1838, which is open; (3) where the check of a test run belongs, a run that rewrites a tracked file being caught in its patch by a file at the root that every run loads; (4) its next card, C5, on how a check is named, is committed and its build held until main has run its cases on the second and third series, 22 patches standing unlanded in four layers (harvest row 1722); (5) main's word on the move of old front pages | QUEUED | [PROCESS] Q1: main has read the heads of the two notes and not the sections named. NEXT: main reads §§ 3 and 4 with the fourteen arcs' own files and gives the words on the seat's page. A word for an arc is a statement about its content: it is main's to give and a session that did not build the arc checks it; until then no arc carries a grade and the seat's patch that grades them waits. (3) is answered when the fourth series is verified. Nothing of the seat's waits for either, by its own status. (4) the hold stands; main verifies the second series next. (5) is the owner's to rule, being the public form (P-787, P-809); main puts it to him in its report of Review 79's landing | 2026-11-12 |
+ | P-816 | 2026-11-12 | MA | A CEILING THAT FALLS AND THEN RISES BACK TO ITS VALUE AT THE RULE'S ANCHOR RISES WITH NO RECORD (found by main reading the third and fifth patches of the second enforcement series, then run; B1893 § 4). The series holds the identification baseline, and each entry of the attribution table, to its value at the anchor. Neither reads the values in between. So when a debt is paid and the ceiling is lowered, as it should be, a later commit can raise it back and use the room: for the identifications, each one that is earned lets a new unearned one enter unseen | DONE | [DEBT] Q1: RUN by main in small repositories made with the series' own helpers: the baseline falls from 1 to 0 as a row is earned, a new unearned row enters with the baseline moved back to 1, and the gate says ok; the control, the same rise with no fall before it, is refused. The same for the attribution table. Without the series the same passes, and more: the series narrows the hole. PASSED to the builder of the enforcement package on its page; what would close it is the rule read along the history, every upward step since the anchor needing its record. B1893's lock asserts that the case still passes, so that the mend must tell it. NOTE 2026-11-12 (Review 80; a reader's finding, checked by main): the lock tells for the identification baseline only, where it plants a history and asks the gate. For the attribution table its assertion gives the two-point rule 4 and 4 with no history, and a mend along the history leaves it true; that half is told by the run's record made again, and by this row ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: taken up at Review 88 or in the advisor seat's packages parked behind the framework) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) **[2026-12-26, DONE (main's M179)]** Both ceilings are held to the lowest they have stood at along main's own line (scripts/gates/gates.py, `versions_since`); one that fell and rose again has risen, and lowering it again mends that. The plant of B1893's lock is refused, and the attribution table has its own in tests/test_nothing_leaves_a_ledger.py. In the history since the anchor neither had done so. | 2026-12-26 |
+diff --git a/docs/views/CLOSED_DOORS.md b/docs/views/CLOSED_DOORS.md
+index d1d4c1706..bd157f9b4 100644
+--- a/docs/views/CLOSED_DOORS.md
++++ b/docs/views/CLOSED_DOORS.md
+@@ -150,185 +150,185 @@
+ 
+ | arc | claim killed | mechanism |
+ |---|---|---|
+-| `B140` | “The B139-G hedge: 'genus ≥ 2 might be where chirality stops being a mere CS-sign' (the chirality firewall migh” | `“cited-as-sufficient”` |
+-| `B332` | “The founding letters yield particle-dictionary content: the 1/4 volume-suppression fits SM ratios, 16 = 4 + h(” | `“value-numerology”` |
+-| `B412` | “The single-seed tower is a value hierarchy / runs a scale. Killed and reframed: the tower is a mass-conserving” | `“kind-mismatch”` |
+-| `B433` | “The 3d-3d route yields physics in-sandbox: internal units/scale and the E6 assembly T[4_1,E6]. The SL(2) calib” | `“method-limit”` |
+-| `B435` | “The founding inheritance reading: H1(child)=Z/5 is a parent birthmark (golden-prime inheritance). Killed by co” | `“genericity”` |
+-| `B579` | “The July-14 session handoff's values package: alpha_s(M_Z)=1/(2 phi^3), sin^2 theta13 = 1/phi^8, Koide <-> h(2” | `“value-numerology”` |
+-| `B668` | “Cell F1/F-prime: a resurgent S2 (subleading asymptotic coefficient) is extractable from the Z-ladder -- dies a” | `“kind-mismatch”` |
+-| `B685` | “The W3 sole survivor's last realization, and with it the whole generation leg: a framework-derivable generator” | `“kind-mismatch”` |
+-| `B720` | “That an external program owns the discrete->continuous coupling bridge and meets the object: renormalization/C” | `“kind-mismatch”` |
+-| `B731` | “m004 (the figure-eight knot group) is a congruence subgroup / has a finite congruence observer — B731 conclude” | `“finite-truncation”` |
++| `B140` | “The B139-G hedge: 'genus ≥ 2 might be where chirality stops being a mere CS-sign' (the chirality firewall mig…” | `“cited-as-sufficient”` |
++| `B332` | “The founding letters yield particle-dictionary content: the 1/4 volume-suppression fits SM ratios, 16 = 4 + h…” | `“value-numerology”` |
++| `B412` | “The single-seed tower is a value hierarchy / runs a scale. Killed and reframed: the tower is a mass-conservin…” | `“kind-mismatch”` |
++| `B433` | “The 3d-3d route yields physics in-sandbox: internal units/scale and the E6 assembly T[4_1,E6]. The SL(2) cali…” | `“method-limit”` |
++| `B435` | “The founding inheritance reading: H1(child)=Z/5 is a parent birthmark (golden-prime inheritance). Killed by c…” | `“genericity”` |
++| `B579` | “The July-14 session handoff's values package: alpha_s(M_Z)=1/(2 phi^3), sin^2 theta13 = 1/phi^8, Koide <-> h(…” | `“value-numerology”` |
++| `B668` | “Cell F1/F-prime: a resurgent S2 (subleading asymptotic coefficient) is extractable from the Z-ladder -- dies…” | `“kind-mismatch”` |
++| `B685` | “The W3 sole survivor's last realization, and with it the whole generation leg: a framework-derivable generato…” | `“kind-mismatch”` |
++| `B720` | “That an external program owns the discrete->continuous coupling bridge and meets the object: renormalization/…” | `“kind-mismatch”` |
++| `B731` | “m004 (the figure-eight knot group) is a congruence subgroup / has a finite congruence observer — B731 conclud…” | `“finite-truncation”` |
+ | `W7-rebase` | “The naive Z/3 triality acts on H^1(D;27) giving chat-1's 3+2 generation split” | `“no-landing-site”` |
+ | `S019 — Fisher metric on CS level k` | “An information-geometry (Fisher-metric) reading of the Chern–Simons level” | `“method-limit”` |
+-| `B8` | “The near-miss m/g is symbolically shown to equal sqrt(5/(4 log phi)), not phi, so the golden-ratio coincidence” | `“unrouted-unclassified”` |
+-| `B9` | “Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exist” | `“unrouted-unclassified”` |
+-| `B15` | “The proposed Fibonacci coupling lambda=sqrt(5) is rejected under the Fricke-Vogt normalization, and the naive ” | `“unrouted-unclassified”` |
+-| `B17` | “Same-record repetition is parabolic and the LPLP=A spelling is not a new uniqueness theorem under the existing” | `“unrouted-unclassified”` |
+-| `B20` | “The trace map has invariant-memory and feedback but never reads its invariant, failing the operational self-mo” | `“unrouted-unclassified”` |
+-| `B22` | “The -1 parity eigenvalue is generic for all orientation-reversing symmetric-square lifts, killing any special ” | `“unrouted-unclassified”` |
+-| `B24` | “The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underi” | `“unrouted-unclassified”` |
+-| `B26` | “The proposed period-3 derivation of lambda/h=1 fails: (0,0,c) only half-returns, and the literal T^6 quadratic” | `“unrouted-unclassified”` |
+-| `B31` | “Projective period-3 return holds for every c, so primitive return alone selects no invariant surface without t” | `“unrouted-unclassified”` |
+-| `B32` | “The A1-A7-plus-exchange chain does not select I=1/4; the missing ingredient is isolated as the A-sector self-s” | `“unrouted-unclassified”` |
+-| `B36` | “The Fibonacci renormalization route only reuses the B26 selector; it yields no independent derivation of lambd” | `“unrouted-unclassified”` |
+-| `B37` | “Under fixed operational definitions the trace map has feedback and an invariant but fails the self-model crite” | `“unrouted-unclassified”` |
+-| `B39` | “Tangent-lattice integrality leaves an infinite discrete family c^2=(m+2)/4; the projective quotient alone deri” | `“unrouted-unclassified”` |
+-| `B40` | “Audit finds S1 is not derived from the A1-A7 core: it is conditional on a newly named, underived assumption T1” | `“unrouted-unclassified”` |
+-| `B41` | “A bounded projective census shows the B26 period-3 orbit is the simplest one-parameter family, but c stays fre” | `“unrouted-unclassified”` |
+-| `B42` | “Natural variational quantities of the tangent return (eigenvalue, torsion proxy, discriminant) are monotone on” | `“unrouted-unclassified”` |
+-| `B46` | “The selected quadratic t^2-3t+1 divides the SL(3) trace-lift Jacobian while t^2-4t+1 does not: higher rank is ” | `“unrouted-unclassified”` |
+-| `B47` | “Ledger verdict: lambda/h=1 is conditional, not derived; the strongest honest statement is T1 -> S1, with T1 it” | `“unrouted-unclassified”` |
+-| `B81` | “The CRT/F_p first-principles route is blocked at SL(5): char(DT_0) scatters across seeds at the doubly-degener” | `“unrouted-unclassified”` |
+-| `B82` | “The physics chapter is formally closed: every attempted bridge (anyons, quasicrystals, j=1728, higher-spin, qu” | `“unrouted-unclassified”` |
+-| `B85` | “The Lambda^2-V representation shortcut is killed: the char(M^2) double multiplicity is a root-system fact that” | `“unrouted-unclassified”` |
+-| `B96` | “The Neumann-Zagier volume Hessian at the complete structure is negative definite (0,2), closing the Lorentzian” | `“unrouted-unclassified”` |
+-| `B97` | “Lorentzian signature is only the sl(2,R) Killing form on the Teichmuller component -- present by construction,” | `“unrouted-unclassified”` |
+-| `B98` | “The Dickson tower does not appear at the geometric representation, which instead carries the adjoint torsion t” | `“unrouted-unclassified”` |
+-| `B99` | “At SL(3) too the geometric rep's Jacobian is torsion-type (twisted-Alexander), not the Dickson tower, confirmi” | `“unrouted-unclassified”` |
+-| `B108` | “The opposition involution theta=-w0 cannot predict the degree=rank scalars: it only sends c to 1/c, so the ord” | `“unrouted-unclassified”` |
+-| `B110` | “The off-locus irreducible sector is empty for the figure-eight at SL(3): all three irreducible components lie ” | `“unrouted-unclassified”` |
+-| `B114` | “The exponent k is not a covering degree: the full-spectrum meridian-to-longitude covering degree is about k^(n” | `“unrouted-unclassified”` |
+-| `B116` | “The theta-split equals the tower only through n=5 and diverges at n=6, so B112's all-n sign-half claim is down” | `“unrouted-unclassified”` |
+-| `B119` | “k=n is not forced by M^k centrality; the positive peripheral exponent mechanism does not close, and the princi” | `“unrouted-unclassified”` |
+-| `B126` | “Metallic rigidity propagates exactly two floors and then provably stops: no 3-manifold supplies the 2d-boundar” | `“unrouted-unclassified”` |
+-| `B127` | “Chirality, topology and arithmetic each kill the physics-bridge claims (K-A through K-E tombstoned); the survi” | `“unrouted-unclassified”` |
+-| `B129` | “The metallic SL(3) tower is SL(2) arithmetic in SL(3) clothing with zero fixed points escaping Q(sqrt-3), so c” | `“unrouted-unclassified”` |
+-| `B130` | “No trace-ring invariant is both discretely multivalued and unsymmetrizable: kappa is free on the fixed locus, ” | `“unrouted-unclassified”` |
+-| `B135` | “There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matche” | `“unrouted-unclassified”` |
+-| `B139` | “Multiplicity cannot supply the SM's simple non-abelian factor or irreducible chirality: the mirror preserves e” | `“unrouted-unclassified”` |
+-| `B143` | “The algebraic trace venue is structurally mirror-blind, so the chirality-of-interactions campaign cannot run t” | `“unrouted-unclassified”` |
+-| `B144` | “Cusp-glued composites are mirror-closed (verified GL(2,Z) identity), so seed-heterogeneity cannot break R-L sy” | `“unrouted-unclassified”` |
+-| `B145` | “Chirality cannot be forced: over the catalogued once-punctured-torus bundles the canonical/minimal locus coinc” | `“unrouted-unclassified”` |
+-| `B151` | “The firewall holds: primary sources place all dimensionful content in hbar/k and squashing, so no kappa- or vo” | `“unrouted-unclassified”` |
+-| `B167` | “A conserved dimensionless first integral cannot source an internal scale; the five-door case analysis leaves n” | `“unrouted-unclassified”` |
+-| `B168` | “The Omega accretion is a genuine non-i.i.d. generative process, but every emergent rate is dimensionless, so t” | `“unrouted-unclassified”` |
+-| `B170` | “The Machian 'external dissolves into self-referential' leap is undecidable from within and its only testable f” | `“unrouted-unclassified”` |
+-| `B181` | “The criticality scale-door is closed: the metallic chain is permanently critical (zero Lyapunov, no transition” | `“unrouted-unclassified”` |
+-| `B188` | “Criticality gives no slow dissipative relaxation: the metallic Liouvillian gap matches the extended chain, dec” | `“unrouted-unclassified”` |
+-| `B189` | “The Omega cone's Myrheim-Meyer dimension d~3.94 is a graded-DAG truncation artifact, reproduced by a random nu” | `“unrouted-unclassified”` |
+-| `B190` | “Iterated trace-ring gluing never converges to a forced-unique value: open forks grow, closed-loop genuine fixe” | `“unrouted-unclassified”` |
+-| `B202` | “No silver SL(3) component carries a tidy A-variety relation [A,B]=c*mu^k, so the figure-eight's M^3=L is non-g” | `“unrouted-unclassified”` |
+-| `B207` | “No GUT-style McKay breaking chain exists across the metallic family (E6 and E7 never occur) and the family car” | `“unrouted-unclassified”` |
+-| `B213` | “The Higgs-side special geometry of the figure-eight character variety (curve 40a1) is entirely O(1) and BSD-ge” | `“unrouted-unclassified”` |
+-| `B217` | “The Borromean parent gives no geometric origin for the WRT period law: it governs the cusped volume, while the” | `“unrouted-unclassified”` |
+-| `B223` | “The golden chain has no conserved fermion parity and hence no exact lattice supercharge; its SUSY is emergent/” | `“unrouted-unclassified”` |
+-| `B230` | “The ferromagnetic 'silver SUSY' (Z₆ parafermion, c=5/4) is a central-charge coincidence with a different coset” | `“unrouted-unclassified”` |
+-| `B231` | “The metallic levels k=m²+2 confer no special chain structure for m≥2; the metallic mean equals the spin-½ quan” | `“unrouted-unclassified”` |
+-| `B235` | “The trace-field ladder closes at {√5,√−3} — ℚ(√−7) never appears (arithmeticity/unimodularity) — and the F₄ fo” | `“unrouted-unclassified”` |
+-| `B241` | “The Gang–Yonekura twist-knot SU(3) flavor symmetry is not the level-rank gauge SU(3)₂: different type (flavor ” | `“unrouted-unclassified”` |
+-| `B244` | “SU(3)₂ at level 2 is a single number that does not resolve the three SL(3,ℂ) character-variety components; res” | `“unrouted-unclassified”` |
+-| `B246` | “There is no symmetric SL(3) volume conjecture: the large-color SU(3) invariant grows at the complement volume ” | `“unrouted-unclassified”` |
+-| `B269` | “T[4₁]'s single-cusp flavor symmetry is only U(1)⋊ℤ/2=O(2) with no SU(2) enhancement — the abelian wall holds; ” | `“unrouted-unclassified”` |
+-| `B280` | “2T spin-3/2 branches as 2+2 (two distinct doublets), not triplet+singlet, killing the 'three generations plus ” | `“unrouted-unclassified”` |
+-| `B281` | “The figure-eight's character variety does not distinguish E₆ at either the dim H¹=rank or the irreducibility l” | `“unrouted-unclassified”` |
+-| `B282` | “Almost everything in the E₆ programme is generic to any hyperbolic knot; only the arithmetic atom (4₁ unique a” | `“unrouted-unclassified”` |
+-| `B283` | “The arithmetic self-generation vein collapses: the WRT period law is generic to all torus bundles (Jeffrey 199” | `“unrouted-unclassified”` |
+-| `B284` | “The exact finite-image 2T representation of the figure-eight is a generic smooth point (dim H¹=1) on the canon” | `“unrouted-unclassified”` |
+-| `B288` | “No closed hyperbolic Dehn filling of the figure-eight re-sees ℚ(√−3) or is arithmetic, so the E₆-selecting ari” | `“unrouted-unclassified”` |
+-| `B292` | “Of the three multiplicity candidates only the fiber Σ_{1,1} is a surface; the metallic tower and filling famil” | `“unrouted-unclassified”` |
+-| `B298` | “The figure-eight cannot force three generations: its degree-2 trace field ℚ(√−3) gives multiplicities 1 or 2 a” | `“unrouted-unclassified”` |
+-| `B300` | “The three-seat brave SM-from-axiom attempt found no new forcing; the eight external inputs compress to two wal” | `“unrouted-unclassified”` |
+-| `B308` | “The inter-generation Yukawa hierarchy is not forced by the object: E6 fixes the coupling but not the texture, ” | `“unrouted-unclassified”` |
+-| `B322` | “Null test showed the figure-eight's 6241 filling-invariant ratios match 12 SM parameters at chance level (8/12” | `“unrouted-unclassified”` |
+-| `B329` | “27 restricted to 2T for both natural embeddings gives n1=n2, so hierarchy Level 3 is unreachable by any canoni” | `“unrouted-unclassified”` |
+-| `B330` | “Across five invariant classes every trace-map-invariant discrete invariant is continuous, a symmetrizable Galo” | `“unrouted-unclassified”` |
+-| `B331` | “The generation-permuting order-3 element is elliptic and conjugate to its inverse, forcing chi_27(g) real and ” | `“unrouted-unclassified”` |
+-| `B333` | “First-class NULL: the value's home is the compositum Q(sqrt-15), but the seam's arithmetic is generic and carr” | `“unrouted-unclassified”` |
+-| `B336` | “√−15 is unreachable: the monodromy and commensurator routes are provably closed and fillings are generically n” | `“unrouted-unclassified”` |
+-| `B339` | “The CS Dehn-filling flow's sub-leading coefficient is rational 1/24 = 1/(2h(E6)) with all even terms zero — th” | `“unrouted-unclassified”` |
+-| `B342` | “The object's Z/3 is the (standard) trimaximal symmetry, but its would-be TM2 prediction theta_12 = 35.7 degree” | `“unrouted-unclassified”` |
+-| `B349` | “Across all covers of the figure-eight through index 6 the census is a canonical multiset with every within-ind” | `“unrouted-unclassified”` |
+-| `B350` | “The cyclic-cover abelian torsion class carries no forced choice: orders are the Lucas ladder |L_2n - 2|, the f” | `“unrouted-unclassified”` |
+-| `B355` | “With the Weil representation rebuilt at N=3,5,15 on conventions earned from the relations, all 605 gauge-invar” | `“unrouted-unclassified”` |
+-| `B369` | “Concatenating two metallic blocks into one bundle makes the seam readout identically null in all six words, ex” | `“unrouted-unclassified”` |
+-| `B387` | “The registered ratio kill fires: the value sector is Par-dark at levels 45 and 135, so the seam/value-sector c” | `“unrouted-unclassified”` |
+-| `B388` | “No transport law of the registered forms exists for the m=2 singles; the level-45 data is strictly coarser tha” | `“unrouted-unclassified”` |
+-| `B395` | “The cell-wise sigma-law fails on 140/240 cells while the table-wide mirror holds: the mirror is summation-emer” | `“unrouted-unclassified”` |
+-| `B398` | “The pre-registered statistics gate fired: the PMNS formula ensemble banks as numerology-class (p ≈ 0.087 raw, ” | `“unrouted-unclassified”` |
+-| `B408` | “Under the embedding-invariant functional the seam envelope contracts up the tower (ratio 0.765), closing the o” | `“unrouted-unclassified”` |
+-| `B413` | “The tower-measure is flat (|L(chi)|=1/4 for every character, Gauss-sum phases), carrying no new arithmetic, so” | `“unrouted-unclassified”` |
+-| `B414` | “The Z/3-generations reading fails its privilege test: the object's core multiplicity is Z/2 (class number of Q” | `“unrouted-unclassified”` |
+-| `B419` | “The tracked quantum-invariant destination is a hyperbolic volume with golden-field arithmetic, not an SM struc” | `“unrouted-unclassified”` |
+-| `B420` | “The L-function track's destination is the genus-character L-factorization of the Hilbert class field of Q(sqrt” | `“unrouted-unclassified”` |
+-| `B421` | “Tracked blind to all six of its natural behaviours, every destination is named pure mathematics and none clear” | `“unrouted-unclassified”` |
+-| `B422` | “Under the Z/2 mirror frame the golden and Mercedes sectors stay exactly orthogonal, so the content wall holds ” | `“unrouted-unclassified”` |
+-| `B429` | “First-order rigidity: no first-order deformation of the object's E₆ structure produces spinorial matter — the ” | `“unrouted-unclassified”` |
+-| `B430` | “Fermionic sl2 embeddings exist in E6's landscape, but the object forces only the principal bosonic one, so the” | `“unrouted-unclassified”` |
+-| `B438` | “The missing foreign control shows 4₁ and 5₂ share both the −283 exit field and the torsion value 121: nothing ” | `“unrouted-unclassified”` |
+-| `B441` | “The child 4_1(5,1)'s WRT field is exactly Q(zeta_r), identical to the surgery skeleton at every r, so its sqrt” | `“unrouted-unclassified”` |
+-| `B442` | “The child's composite E6 data is a function of the -283 vacua and commensurability-shared with 5_2, adding no ” | `“unrouted-unclassified”` |
+-| `B447` | “Every m-scan flag dissolved or laundered — the golden specific-heat offset is reproduced by a parameter-free 8” | `“unrouted-unclassified”` |
+-| `B455` | “The homeostasis card dies by exact computation (kappa is conserved along perturbed orbits, so no restoring res” | `“unrouted-unclassified”` |
+-| `B457` | “Both preregistered gates fail on the frozen ethogram catalog (EZ-2: 6 hits vs null mean 4.0, p=0.168; 0 of 3 s” | `“unrouted-unclassified”` |
+-| `B458` | “Every non-geometric SL(3) component of the figure-eight, including the Q(sqrt-7) pair, has complex volume 0 + ” | `“unrouted-unclassified”` |
+-| `B461` | “No Brunnian-specific manifold invariant emerged for the Borromean rings, and Q(sqrt(-7)) appears on an unrelat” | `“unrouted-unclassified”` |
+-| `B462` | “Every exact structure in the figure-eight double launders through a class-generic mechanism (Kirby–Melvin, tra” | `“unrouted-unclassified”` |
+-| `B464` | “The Relation Campaign closes with no relational invariant escaping class-laundering in any computed cell; two ” | `“unrouted-unclassified”` |
+-| `B480` | “The QCA/Dirac route is null: Dirac emergence is generic, mass is a tunable alignment angle, and the object's a” | `“unrouted-unclassified”` |
+-| `B481` | “det(T) = zeta_5 is a float artifact: determinants of the critical-point Weil operators land in the 12th roots ” | `“unrouted-unclassified”` |
+-| `B490` | “The twelve object-to-Standard-Model refutations are one structural no-go, stated as a single provable theorem ” | `“unrouted-unclassified”` |
+-| `B498` | “Depth-3 mixed words refute both the golden monopoly and cyclotomic tameness — interaction fixed points birth g” | `“unrouted-unclassified”` |
+-| `B512` | “The six-cell handoff pass banks two negatives: the McKay ladder to E₆ is golden-specific (silver is a 2-group)” | `“unrouted-unclassified”` |
+-| `B529` | “The QCA covariance gate fails: iσ_y's exactness is generic spectral degeneracy and the golden-angle coin loses” | `“unrouted-unclassified”` |
+-| `B541` | “Two independent pre-registered stage-2a designs both return NULL: the 17-component dictionary matches SM const” | `“unrouted-unclassified”` |
+-| `B549` | “Both time-independent cosmic ratios return null through the frozen Z[tau] machinery against magnitude-matched ” | `“unrouted-unclassified”` |
+-| `B551` | “The species word is neither a coloring of the Fibonacci word ('aaa' occurs) nor Sturmian (complexity ≈3n), so ” | `“unrouted-unclassified”` |
+-| `B559` | “The object's chain is critical with log-law entanglement, not area-law, and the figure-eight is a finite-actio” | `“unrouted-unclassified”` |
+-| `B563` | “The preregistered Planck-ratio retry nulls at every rung (p≈0.53, zero hits), with a plastic-seed control ladd” | `“unrouted-unclassified”` |
+-| `B573` | “The handoff's step 8 is refuted and its proposed check ill-posed: the principal sl2 preserves no Spin(10) grad” | `“unrouted-unclassified”` |
+-| `B577` | “B575/B576's core results were already banked weeks earlier (B265/B352): a non-recall failure, not new discover” | `“unrouted-unclassified”` |
+-| `B592` | “The mirror listener is deaf: C-symmetry of the state makes every closed theta-odd amplitude vanish for every g” | `“unrouted-unclassified”` |
+-| `B596` | “The preregistered prediction fails on the blind sweep: the θ-odd block's clock is not the naive cat-map period” | `“unrouted-unclassified”` |
+-| `B597` | “Distinct theta-odd widths and theta-even torsions structurally exclude the free-rotation outcome C (conditiona” | `“unrouted-unclassified”` |
+-| `B600` | “Z₄ = Tr ρ₄(A₁) = 0 and Tr(Θρ₄) = 0 at E₆ level 4 (κ=16), reproduced in an independent pipeline and certified e” | `“unrouted-unclassified”` |
+-| `B602` | “No declared structural normalization carries even the phase — all X1 cells fail with residual exactly −π/15 an” | `“unrouted-unclassified”` |
+-| `B606` | “Outcome D-nf: no torsion-power normalization can close the value gauge, since tau_4's 97 and tau_8's 31*607*49” | `“unrouted-unclassified”` |
+-| `B611` | “Both sealed predictions failed: amphichirality-implies-conjugation-closure breaks on a degenerate one-dimensio” | `“unrouted-unclassified”` |
+-| `B612` | “The sealed per-level pairing biconditional FAILED (chiral RRLLL closes at kappa=6); only the level-uniform qua” | `“unrouted-unclassified”` |
+-| `B631` | “The 3x3 odd hearing form does not match PMNS at the 1% tier: 0/9 entries within 0.01, D = 0.134, Haar null p =” | `“unrouted-unclassified”` |
+-| `B633` | “On scheme-stated, uncertainty-correct inputs the last SM residual dissolves (p = 0.078 becomes 0.145-0.62): ev” | `“unrouted-unclassified”` |
+-| `B639` | “The conj∘θ twisted double's 27-object admits no representation-twisted amalgam realization in any tested class” | `“unrouted-unclassified”` |
+-| `B643` | “The amphichiral flip is not a symmetry of the weld double: no invertible global companion exists (solution dim” | `“unrouted-unclassified”` |
+-| `B655` | “The incoming beta-coefficient claim dies by refutation — its anchors contradict the banked cards (silver condu” | `“unrouted-unclassified”` |
+-| `B658` | “Both order-4 orientation-reversing families break on the weld double's 27 local system (solution dimension 1, ” | `“unrouted-unclassified”` |
+-| `B660` | “Verification of cc2's four cells banks the dimensionful no-go as a wall and an exactly zero v₀-mediated trilin” | `“unrouted-unclassified”` |
+-| `B671` | “The 351-cup solo 3x3 eigenvalue ratios differ by about seven orders of magnitude between the two canonical sca” | `“unrouted-unclassified”` |
+-| `B674` | “Route 1 misses: the Γ(5) twisted tower is trace-silent (tr(A₁*|H¹(Symᵐ))=0 for all m), though its modular lift” | `“unrouted-unclassified”` |
+-| `B678` | “The full 8x12 ladder census shows no growth in any of 96 cells, refuting chat1's amphichiral-suppression mecha” | `“unrouted-unclassified”` |
+-| `B686` | “The 'Koide is Eisenstein arithmetic' claim is firewalled: Q = 2/3 is a parametrization tautology for every pha” | `“unrouted-unclassified”` |
+-| `B697` | “The golden's appearance in the zeta-5 Habiro evaluation is a tautological Gaussian period carrying no object-s” | `“unrouted-unclassified”` |
+-| `B713` | “Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'whi” | `“unrouted-unclassified”` |
+-| `B716` | “Time, 4-dimensionality and Lorentzian signature are all the observer's: no canonical arrow, no canonical 4d fi” | `“unrouted-unclassified”` |
+-| `B718` | “Beyond H1=Z/p the child is arithmetically generic and authors no ADE skeleton — SL(2,F_p) is McKay only at p=3” | `“unrouted-unclassified”` |
+-| `B719` | “Multiplicity/scale is the observer's — every cover's volume is exactly degree·base with no preferred size — an” | `“unrouted-unclassified”` |
++| `B8` | “The near-miss m/g is symbolically shown to equal sqrt(5/(4 log phi)), not phi, so the golden-ratio coincidenc…” | `“unrouted-unclassified”` |
++| `B9` | “Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exis…” | `“unrouted-unclassified”` |
++| `B15` | “The proposed Fibonacci coupling lambda=sqrt(5) is rejected under the Fricke-Vogt normalization, and the naive…” | `“unrouted-unclassified”` |
++| `B17` | “Same-record repetition is parabolic and the LPLP=A spelling is not a new uniqueness theorem under the existin…” | `“unrouted-unclassified”` |
++| `B20` | “The trace map has invariant-memory and feedback but never reads its invariant, failing the operational self-m…” | `“unrouted-unclassified”` |
++| `B22` | “The -1 parity eigenvalue is generic for all orientation-reversing symmetric-square lifts, killing any special…” | `“unrouted-unclassified”` |
++| `B24` | “The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is under…” | `“unrouted-unclassified”` |
++| `B26` | “The proposed period-3 derivation of lambda/h=1 fails: (0,0,c) only half-returns, and the literal T^6 quadrati…” | `“unrouted-unclassified”` |
++| `B31` | “Projective period-3 return holds for every c, so primitive return alone selects no invariant surface without…” | `“unrouted-unclassified”` |
++| `B32` | “The A1-A7-plus-exchange chain does not select I=1/4; the missing ingredient is isolated as the A-sector self-…” | `“unrouted-unclassified”` |
++| `B36` | “The Fibonacci renormalization route only reuses the B26 selector; it yields no independent derivation of lamb…” | `“unrouted-unclassified”` |
++| `B37` | “Under fixed operational definitions the trace map has feedback and an invariant but fails the self-model crit…” | `“unrouted-unclassified”` |
++| `B39` | “Tangent-lattice integrality leaves an infinite discrete family c^2=(m+2)/4; the projective quotient alone der…” | `“unrouted-unclassified”` |
++| `B40` | “Audit finds S1 is not derived from the A1-A7 core: it is conditional on a newly named, underived assumption T…” | `“unrouted-unclassified”` |
++| `B41` | “A bounded projective census shows the B26 period-3 orbit is the simplest one-parameter family, but c stays fr…” | `“unrouted-unclassified”` |
++| `B42` | “Natural variational quantities of the tangent return (eigenvalue, torsion proxy, discriminant) are monotone o…” | `“unrouted-unclassified”` |
++| `B46` | “The selected quadratic t^2-3t+1 divides the SL(3) trace-lift Jacobian while t^2-4t+1 does not: higher rank is…” | `“unrouted-unclassified”` |
++| `B47` | “Ledger verdict: lambda/h=1 is conditional, not derived; the strongest honest statement is T1 -> S1, with T1 i…” | `“unrouted-unclassified”` |
++| `B81` | “The CRT/F_p first-principles route is blocked at SL(5): char(DT_0) scatters across seeds at the doubly-degene…” | `“unrouted-unclassified”` |
++| `B82` | “The physics chapter is formally closed: every attempted bridge (anyons, quasicrystals, j=1728, higher-spin, q…” | `“unrouted-unclassified”` |
++| `B85` | “The Lambda^2-V representation shortcut is killed: the char(M^2) double multiplicity is a root-system fact tha…” | `“unrouted-unclassified”` |
++| `B96` | “The Neumann-Zagier volume Hessian at the complete structure is negative definite (0,2), closing the Lorentzia…” | `“unrouted-unclassified”` |
++| `B97` | “Lorentzian signature is only the sl(2,R) Killing form on the Teichmuller component -- present by construction…” | `“unrouted-unclassified”` |
++| `B98` | “The Dickson tower does not appear at the geometric representation, which instead carries the adjoint torsion…” | `“unrouted-unclassified”` |
++| `B99` | “At SL(3) too the geometric rep's Jacobian is torsion-type (twisted-Alexander), not the Dickson tower, confirm…” | `“unrouted-unclassified”` |
++| `B108` | “The opposition involution theta=-w0 cannot predict the degree=rank scalars: it only sends c to 1/c, so the or…” | `“unrouted-unclassified”` |
++| `B110` | “The off-locus irreducible sector is empty for the figure-eight at SL(3): all three irreducible components lie…” | `“unrouted-unclassified”` |
++| `B114` | “The exponent k is not a covering degree: the full-spectrum meridian-to-longitude covering degree is about k^(…” | `“unrouted-unclassified”` |
++| `B116` | “The theta-split equals the tower only through n=5 and diverges at n=6, so B112's all-n sign-half claim is dow…” | `“unrouted-unclassified”` |
++| `B119` | “k=n is not forced by M^k centrality; the positive peripheral exponent mechanism does not close, and the princ…” | `“unrouted-unclassified”` |
++| `B126` | “Metallic rigidity propagates exactly two floors and then provably stops: no 3-manifold supplies the 2d-bounda…” | `“unrouted-unclassified”` |
++| `B127` | “Chirality, topology and arithmetic each kill the physics-bridge claims (K-A through K-E tombstoned); the surv…” | `“unrouted-unclassified”` |
++| `B129` | “The metallic SL(3) tower is SL(2) arithmetic in SL(3) clothing with zero fixed points escaping Q(sqrt-3), so…” | `“unrouted-unclassified”` |
++| `B130` | “No trace-ring invariant is both discretely multivalued and unsymmetrizable: kappa is free on the fixed locus,…” | `“unrouted-unclassified”` |
++| `B135` | “There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge match…” | `“unrouted-unclassified”` |
++| `B139` | “Multiplicity cannot supply the SM's simple non-abelian factor or irreducible chirality: the mirror preserves…” | `“unrouted-unclassified”` |
++| `B143` | “The algebraic trace venue is structurally mirror-blind, so the chirality-of-interactions campaign cannot run…” | `“unrouted-unclassified”` |
++| `B144` | “Cusp-glued composites are mirror-closed (verified GL(2,Z) identity), so seed-heterogeneity cannot break R-L s…” | `“unrouted-unclassified”` |
++| `B145` | “Chirality cannot be forced: over the catalogued once-punctured-torus bundles the canonical/minimal locus coin…” | `“unrouted-unclassified”` |
++| `B151` | “The firewall holds: primary sources place all dimensionful content in hbar/k and squashing, so no kappa- or v…” | `“unrouted-unclassified”` |
++| `B167` | “A conserved dimensionless first integral cannot source an internal scale; the five-door case analysis leaves…” | `“unrouted-unclassified”` |
++| `B168` | “The Omega accretion is a genuine non-i.i.d. generative process, but every emergent rate is dimensionless, so…” | `“unrouted-unclassified”` |
++| `B170` | “The Machian 'external dissolves into self-referential' leap is undecidable from within and its only testable…” | `“unrouted-unclassified”` |
++| `B181` | “The criticality scale-door is closed: the metallic chain is permanently critical (zero Lyapunov, no transitio…” | `“unrouted-unclassified”` |
++| `B188` | “Criticality gives no slow dissipative relaxation: the metallic Liouvillian gap matches the extended chain, de…” | `“unrouted-unclassified”` |
++| `B189` | “The Omega cone's Myrheim-Meyer dimension d~3.94 is a graded-DAG truncation artifact, reproduced by a random n…” | `“unrouted-unclassified”` |
++| `B190` | “Iterated trace-ring gluing never converges to a forced-unique value: open forks grow, closed-loop genuine fix…” | `“unrouted-unclassified”` |
++| `B202` | “No silver SL(3) component carries a tidy A-variety relation [A,B]=c*mu^k, so the figure-eight's M^3=L is non-…” | `“unrouted-unclassified”` |
++| `B207` | “No GUT-style McKay breaking chain exists across the metallic family (E6 and E7 never occur) and the family ca…” | `“unrouted-unclassified”` |
++| `B213` | “The Higgs-side special geometry of the figure-eight character variety (curve 40a1) is entirely O(1) and BSD-g…” | `“unrouted-unclassified”` |
++| `B217` | “The Borromean parent gives no geometric origin for the WRT period law: it governs the cusped volume, while th…” | `“unrouted-unclassified”` |
++| `B223` | “The golden chain has no conserved fermion parity and hence no exact lattice supercharge; its SUSY is emergent…” | `“unrouted-unclassified”` |
++| `B230` | “The ferromagnetic 'silver SUSY' (Z₆ parafermion, c=5/4) is a central-charge coincidence with a different cose…” | `“unrouted-unclassified”` |
++| `B231` | “The metallic levels k=m²+2 confer no special chain structure for m≥2; the metallic mean equals the spin-½ qua…” | `“unrouted-unclassified”` |
++| `B235` | “The trace-field ladder closes at {√5,√−3} — ℚ(√−7) never appears (arithmeticity/unimodularity) — and the F₄ f…” | `“unrouted-unclassified”` |
++| `B241` | “The Gang–Yonekura twist-knot SU(3) flavor symmetry is not the level-rank gauge SU(3)₂: different type (flavor…” | `“unrouted-unclassified”` |
++| `B244` | “SU(3)₂ at level 2 is a single number that does not resolve the three SL(3,ℂ) character-variety components; re…” | `“unrouted-unclassified”` |
++| `B246` | “There is no symmetric SL(3) volume conjecture: the large-color SU(3) invariant grows at the complement volume…” | `“unrouted-unclassified”` |
++| `B269` | “T[4₁]'s single-cusp flavor symmetry is only U(1)⋊ℤ/2=O(2) with no SU(2) enhancement — the abelian wall holds;…” | `“unrouted-unclassified”` |
++| `B280` | “2T spin-3/2 branches as 2+2 (two distinct doublets), not triplet+singlet, killing the 'three generations plus…” | `“unrouted-unclassified”` |
++| `B281` | “The figure-eight's character variety does not distinguish E₆ at either the dim H¹=rank or the irreducibility…” | `“unrouted-unclassified”` |
++| `B282` | “Almost everything in the E₆ programme is generic to any hyperbolic knot; only the arithmetic atom (4₁ unique…” | `“unrouted-unclassified”` |
++| `B283` | “The arithmetic self-generation vein collapses: the WRT period law is generic to all torus bundles (Jeffrey 19…” | `“unrouted-unclassified”` |
++| `B284` | “The exact finite-image 2T representation of the figure-eight is a generic smooth point (dim H¹=1) on the cano…” | `“unrouted-unclassified”` |
++| `B288` | “No closed hyperbolic Dehn filling of the figure-eight re-sees ℚ(√−3) or is arithmetic, so the E₆-selecting ar…” | `“unrouted-unclassified”` |
++| `B292` | “Of the three multiplicity candidates only the fiber Σ_{1,1} is a surface; the metallic tower and filling fami…” | `“unrouted-unclassified”` |
++| `B298` | “The figure-eight cannot force three generations: its degree-2 trace field ℚ(√−3) gives multiplicities 1 or 2…” | `“unrouted-unclassified”` |
++| `B300` | “The three-seat brave SM-from-axiom attempt found no new forcing; the eight external inputs compress to two wa…” | `“unrouted-unclassified”` |
++| `B308` | “The inter-generation Yukawa hierarchy is not forced by the object: E6 fixes the coupling but not the texture,…” | `“unrouted-unclassified”` |
++| `B322` | “Null test showed the figure-eight's 6241 filling-invariant ratios match 12 SM parameters at chance level (8/1…” | `“unrouted-unclassified”` |
++| `B329` | “27 restricted to 2T for both natural embeddings gives n1=n2, so hierarchy Level 3 is unreachable by any canon…” | `“unrouted-unclassified”` |
++| `B330` | “Across five invariant classes every trace-map-invariant discrete invariant is continuous, a symmetrizable Gal…” | `“unrouted-unclassified”` |
++| `B331` | “The generation-permuting order-3 element is elliptic and conjugate to its inverse, forcing chi_27(g) real and…” | `“unrouted-unclassified”` |
++| `B333` | “First-class NULL: the value's home is the compositum Q(sqrt-15), but the seam's arithmetic is generic and car…” | `“unrouted-unclassified”` |
++| `B336` | “√−15 is unreachable: the monodromy and commensurator routes are provably closed and fillings are generically…” | `“unrouted-unclassified”` |
++| `B339` | “The CS Dehn-filling flow's sub-leading coefficient is rational 1/24 = 1/(2h(E6)) with all even terms zero — t…” | `“unrouted-unclassified”` |
++| `B342` | “The object's Z/3 is the (standard) trimaximal symmetry, but its would-be TM2 prediction theta_12 = 35.7 degre…” | `“unrouted-unclassified”` |
++| `B349` | “Across all covers of the figure-eight through index 6 the census is a canonical multiset with every within-in…” | `“unrouted-unclassified”` |
++| `B350` | “The cyclic-cover abelian torsion class carries no forced choice: orders are the Lucas ladder |L_2n - 2|, the…” | `“unrouted-unclassified”` |
++| `B355` | “With the Weil representation rebuilt at N=3,5,15 on conventions earned from the relations, all 605 gauge-inva…” | `“unrouted-unclassified”` |
++| `B369` | “Concatenating two metallic blocks into one bundle makes the seam readout identically null in all six words, e…” | `“unrouted-unclassified”` |
++| `B387` | “The registered ratio kill fires: the value sector is Par-dark at levels 45 and 135, so the seam/value-sector…” | `“unrouted-unclassified”` |
++| `B388` | “No transport law of the registered forms exists for the m=2 singles; the level-45 data is strictly coarser th…” | `“unrouted-unclassified”` |
++| `B395` | “The cell-wise sigma-law fails on 140/240 cells while the table-wide mirror holds: the mirror is summation-eme…” | `“unrouted-unclassified”` |
++| `B398` | “The pre-registered statistics gate fired: the PMNS formula ensemble banks as numerology-class (p ≈ 0.087 raw,…” | `“unrouted-unclassified”` |
++| `B408` | “Under the embedding-invariant functional the seam envelope contracts up the tower (ratio 0.765), closing the…” | `“unrouted-unclassified”` |
++| `B413` | “The tower-measure is flat (|L(chi)|=1/4 for every character, Gauss-sum phases), carrying no new arithmetic, s…” | `“unrouted-unclassified”` |
++| `B414` | “The Z/3-generations reading fails its privilege test: the object's core multiplicity is Z/2 (class number of…” | `“unrouted-unclassified”` |
++| `B419` | “The tracked quantum-invariant destination is a hyperbolic volume with golden-field arithmetic, not an SM stru…” | `“unrouted-unclassified”` |
++| `B420` | “The L-function track's destination is the genus-character L-factorization of the Hilbert class field of Q(sqr…” | `“unrouted-unclassified”` |
++| `B421` | “Tracked blind to all six of its natural behaviours, every destination is named pure mathematics and none clea…” | `“unrouted-unclassified”` |
++| `B422` | “Under the Z/2 mirror frame the golden and Mercedes sectors stay exactly orthogonal, so the content wall holds…” | `“unrouted-unclassified”` |
++| `B429` | “First-order rigidity: no first-order deformation of the object's E₆ structure produces spinorial matter — the…” | `“unrouted-unclassified”` |
++| `B430` | “Fermionic sl2 embeddings exist in E6's landscape, but the object forces only the principal bosonic one, so th…” | `“unrouted-unclassified”` |
++| `B438` | “The missing foreign control shows 4₁ and 5₂ share both the −283 exit field and the torsion value 121: nothing…” | `“unrouted-unclassified”` |
++| `B441` | “The child 4_1(5,1)'s WRT field is exactly Q(zeta_r), identical to the surgery skeleton at every r, so its sqr…” | `“unrouted-unclassified”` |
++| `B442` | “The child's composite E6 data is a function of the -283 vacua and commensurability-shared with 5_2, adding no…” | `“unrouted-unclassified”` |
++| `B447` | “Every m-scan flag dissolved or laundered — the golden specific-heat offset is reproduced by a parameter-free…” | `“unrouted-unclassified”` |
++| `B455` | “The homeostasis card dies by exact computation (kappa is conserved along perturbed orbits, so no restoring re…” | `“unrouted-unclassified”` |
++| `B457` | “Both preregistered gates fail on the frozen ethogram catalog (EZ-2: 6 hits vs null mean 4.0, p=0.168; 0 of 3…” | `“unrouted-unclassified”` |
++| `B458` | “Every non-geometric SL(3) component of the figure-eight, including the Q(sqrt-7) pair, has complex volume 0 +…” | `“unrouted-unclassified”` |
++| `B461` | “No Brunnian-specific manifold invariant emerged for the Borromean rings, and Q(sqrt(-7)) appears on an unrela…” | `“unrouted-unclassified”` |
++| `B462` | “Every exact structure in the figure-eight double launders through a class-generic mechanism (Kirby–Melvin, tr…” | `“unrouted-unclassified”` |
++| `B464` | “The Relation Campaign closes with no relational invariant escaping class-laundering in any computed cell; two…” | `“unrouted-unclassified”` |
++| `B480` | “The QCA/Dirac route is null: Dirac emergence is generic, mass is a tunable alignment angle, and the object's…” | `“unrouted-unclassified”` |
++| `B481` | “det(T) = zeta_5 is a float artifact: determinants of the critical-point Weil operators land in the 12th roots…” | `“unrouted-unclassified”` |
++| `B490` | “The twelve object-to-Standard-Model refutations are one structural no-go, stated as a single provable theorem…” | `“unrouted-unclassified”` |
++| `B498` | “Depth-3 mixed words refute both the golden monopoly and cyclotomic tameness — interaction fixed points birth…” | `“unrouted-unclassified”` |
++| `B512` | “The six-cell handoff pass banks two negatives: the McKay ladder to E₆ is golden-specific (silver is a 2-group…” | `“unrouted-unclassified”` |
++| `B529` | “The QCA covariance gate fails: iσ_y's exactness is generic spectral degeneracy and the golden-angle coin lose…” | `“unrouted-unclassified”` |
++| `B541` | “Two independent pre-registered stage-2a designs both return NULL: the 17-component dictionary matches SM cons…” | `“unrouted-unclassified”` |
++| `B549` | “Both time-independent cosmic ratios return null through the frozen Z[tau] machinery against magnitude-matched…” | `“unrouted-unclassified”` |
++| `B551` | “The species word is neither a coloring of the Fibonacci word ('aaa' occurs) nor Sturmian (complexity ≈3n), so…” | `“unrouted-unclassified”` |
++| `B559` | “The object's chain is critical with log-law entanglement, not area-law, and the figure-eight is a finite-acti…” | `“unrouted-unclassified”` |
++| `B563` | “The preregistered Planck-ratio retry nulls at every rung (p≈0.53, zero hits), with a plastic-seed control lad…” | `“unrouted-unclassified”` |
++| `B573` | “The handoff's step 8 is refuted and its proposed check ill-posed: the principal sl2 preserves no Spin(10) gra…” | `“unrouted-unclassified”` |
++| `B577` | “B575/B576's core results were already banked weeks earlier (B265/B352): a non-recall failure, not new discove…” | `“unrouted-unclassified”` |
++| `B592` | “The mirror listener is deaf: C-symmetry of the state makes every closed theta-odd amplitude vanish for every…” | `“unrouted-unclassified”` |
++| `B596` | “The preregistered prediction fails on the blind sweep: the θ-odd block's clock is not the naive cat-map perio…” | `“unrouted-unclassified”` |
++| `B597` | “Distinct theta-odd widths and theta-even torsions structurally exclude the free-rotation outcome C (condition…” | `“unrouted-unclassified”` |
++| `B600` | “Z₄ = Tr ρ₄(A₁) = 0 and Tr(Θρ₄) = 0 at E₆ level 4 (κ=16), reproduced in an independent pipeline and certified…” | `“unrouted-unclassified”` |
++| `B602` | “No declared structural normalization carries even the phase — all X1 cells fail with residual exactly −π/15 a…” | `“unrouted-unclassified”` |
++| `B606` | “Outcome D-nf: no torsion-power normalization can close the value gauge, since tau_4's 97 and tau_8's 31*607*4…” | `“unrouted-unclassified”` |
++| `B611` | “Both sealed predictions failed: amphichirality-implies-conjugation-closure breaks on a degenerate one-dimensi…” | `“unrouted-unclassified”` |
++| `B612` | “The sealed per-level pairing biconditional FAILED (chiral RRLLL closes at kappa=6); only the level-uniform qu…” | `“unrouted-unclassified”` |
++| `B631` | “The 3x3 odd hearing form does not match PMNS at the 1% tier: 0/9 entries within 0.01, D = 0.134, Haar null p…” | `“unrouted-unclassified”` |
++| `B633` | “On scheme-stated, uncertainty-correct inputs the last SM residual dissolves (p = 0.078 becomes 0.145-0.62): e…” | `“unrouted-unclassified”` |
++| `B639` | “The conj∘θ twisted double's 27-object admits no representation-twisted amalgam realization in any tested clas…” | `“unrouted-unclassified”` |
++| `B643` | “The amphichiral flip is not a symmetry of the weld double: no invertible global companion exists (solution di…” | `“unrouted-unclassified”` |
++| `B655` | “The incoming beta-coefficient claim dies by refutation — its anchors contradict the banked cards (silver cond…” | `“unrouted-unclassified”` |
++| `B658` | “Both order-4 orientation-reversing families break on the weld double's 27 local system (solution dimension 1,…” | `“unrouted-unclassified”` |
++| `B660` | “Verification of cc2's four cells banks the dimensionful no-go as a wall and an exactly zero v₀-mediated trili…” | `“unrouted-unclassified”` |
++| `B671` | “The 351-cup solo 3x3 eigenvalue ratios differ by about seven orders of magnitude between the two canonical sc…” | `“unrouted-unclassified”` |
++| `B674` | “Route 1 misses: the Γ(5) twisted tower is trace-silent (tr(A₁*|H¹(Symᵐ))=0 for all m), though its modular lif…” | `“unrouted-unclassified”` |
++| `B678` | “The full 8x12 ladder census shows no growth in any of 96 cells, refuting chat1's amphichiral-suppression mech…” | `“unrouted-unclassified”` |
++| `B686` | “The 'Koide is Eisenstein arithmetic' claim is firewalled: Q = 2/3 is a parametrization tautology for every ph…” | `“unrouted-unclassified”` |
++| `B697` | “The golden's appearance in the zeta-5 Habiro evaluation is a tautological Gaussian period carrying no object-…” | `“unrouted-unclassified”` |
++| `B713` | “Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'wh…” | `“unrouted-unclassified”` |
++| `B716` | “Time, 4-dimensionality and Lorentzian signature are all the observer's: no canonical arrow, no canonical 4d f…” | `“unrouted-unclassified”` |
++| `B718` | “Beyond H1=Z/p the child is arithmetically generic and authors no ADE skeleton — SL(2,F_p) is McKay only at p=…” | `“unrouted-unclassified”` |
++| `B719` | “Multiplicity/scale is the observer's — every cover's volume is exactly degree·base with no preferred size — a…” | `“unrouted-unclassified”` |
+ | `B728` | “The Stokes resummation does NOT close the phase: zeta_5 is impossible in the resummed object.” | `“unrouted-unclassified”` |
+-| `B729` | “The Born amplitude field Q(sqrt(2+phi)) is not native: every native invariant yields only the two quadratic fi” | `“unrouted-unclassified”` |
+-| `B735` | “The emittance face is real but generic to every cusped hyperbolic manifold, and its flagship cusp-scattering-e” | `“unrouted-unclassified”` |
+-| `B737` | “Candidate Zero dies at the crux: the ζ_K in the object's voice is the field's (vacuity plus object-deletion), ” | `“unrouted-unclassified”` |
+-| `B740` | “Recomputed across all 78 hyperbolic fillings by two seats and two methods: no closed filling of m004 re-sees s” | `“unrouted-unclassified”` |
+-| `B743` | “Zero gated hits: the object's whole real algebraic tower and canonical analytic values contain no SM ratio at ” | `“unrouted-unclassified”` |
+-| `B747` | “No child re-sees the hearing field: all 78 fillings' invariant trace fields are √5-free — 54 odd-degree slopes” | `“unrouted-unclassified”` |
+-| `B748` | “None of the 78 hyperbolic fillings in the |p|,q <= 8 child grid re-sees the meeting face Q(sqrt-15) (0/78), co” | `“unrouted-unclassified”` |
+-| `B751` | “The 1/(2phi^3) = alpha_s identification is NOT EARNED: the per-letter assignment is constructed and drops a 0.” | `“unrouted-unclassified”` |
+-| `B752` | “The qualia handoff dissolves on recompute: its c*phi^-n hits are base-rate by its own decision rule (nulls P=0” | `“unrouted-unclassified”` |
+-| `B754` | “Re-adjudicating 19 banked negatives against the frozen spectral surface gives 17 KILL-EXTENDS, 2 FACE-IRRELEVA” | `“unrouted-unclassified”` |
+-| `B756` | “The general '5-inert and fibered implies golden' reading dies on five exact counterexamples; the Euler-product” | `“unrouted-unclassified”` |
+-| `B757` | “The two Z/3's are never the same element (deck reps are torsion-free), and the mod-4 coincidence is conjugacy-” | `“unrouted-unclassified”` |
+-| `B760` | “No object-native operation (Galois, MCG powers, C, τ, coupling sign) canonically signs the theta-odd chord sec” | `“unrouted-unclassified”` |
+-| `B772` | “Audit of 14 banked negatives: only 4 are load-bearing; the corpus is seam-independent but systematically probe” | `“unrouted-unclassified”` |
+-| `B775` | “Wave 1 tombstones three courier frameworks and walls the mover door (no object-native outer operation); one se” | `“unrouted-unclassified”` |
+-| `B790` | “The Maass handoff's thesis is unsupported: LMFDB holds no Bianchi Laplace data, three tests are vacuous, and t” | `“unrouted-unclassified”` |
+-| `B793` | “Gate 8R2-A is blocked: the B788 solver is bounded refinement inside a supplied window, cannot count roots, so ” | `“unrouted-unclassified”` |
+-| `B802` | “Independently reproduced the mechanism behind cc3's B783: reversal leaves the Fibonacci letter frequencies unc” | `“unrouted-unclassified”` |
+-| `B808` | “A margin-preserving permutation null (10,000 draws) refutes the seat's own proposal that the 35 empty (face, m” | `“unrouted-unclassified”` |
+-| `B811` | “The owed promotion gate KILLED H128 (alpha_s, on kind: a scale-free object cannot emit a scale-dependent value” | `“unrouted-unclassified”` |
+-| `B812` | “Ten preregistered physics targets, zero genuine paths: five blocked by M (no computed mechanism, an absence no” | `“unrouted-unclassified”` |
+-| `B813` | “The direct CS(m004)=θ_QCD dictionary is refuted on type: a fixed PSL(2,ℂ) geometric invariant cannot fill the ” | `“unrouted-unclassified”` |
+-| `B814` | “The Gang-Kim-Yoon identity has no well-posed statement at the principal E6 point of 4_1: the component is a sm” | `“unrouted-unclassified”` |
+-| `B821` | “The proposed self-audit motif failed its sealed vacuity ceiling (46.2% of the corpus vs ≤25%) and was reverted” | `“unrouted-unclassified”` |
+-| `B824` | “The character-variety motif failed its sealed vacuity ceiling at 18.4% of the corpus (the pattern 'character v” | `“unrouted-unclassified”` |
++| `B729` | “The Born amplitude field Q(sqrt(2+phi)) is not native: every native invariant yields only the two quadratic f…” | `“unrouted-unclassified”` |
++| `B735` | “The emittance face is real but generic to every cusped hyperbolic manifold, and its flagship cusp-scattering-…” | `“unrouted-unclassified”` |
++| `B737` | “Candidate Zero dies at the crux: the ζ_K in the object's voice is the field's (vacuity plus object-deletion),…” | `“unrouted-unclassified”` |
++| `B740` | “Recomputed across all 78 hyperbolic fillings by two seats and two methods: no closed filling of m004 re-sees…” | `“unrouted-unclassified”` |
++| `B743` | “Zero gated hits: the object's whole real algebraic tower and canonical analytic values contain no SM ratio at…” | `“unrouted-unclassified”` |
++| `B747` | “No child re-sees the hearing field: all 78 fillings' invariant trace fields are √5-free — 54 odd-degree slope…” | `“unrouted-unclassified”` |
++| `B748` | “None of the 78 hyperbolic fillings in the |p|,q <= 8 child grid re-sees the meeting face Q(sqrt-15) (0/78), c…” | `“unrouted-unclassified”` |
++| `B751` | “The 1/(2phi^3) = alpha_s identification is NOT EARNED: the per-letter assignment is constructed and drops a 0…” | `“unrouted-unclassified”` |
++| `B752` | “The qualia handoff dissolves on recompute: its c*phi^-n hits are base-rate by its own decision rule (nulls P=…” | `“unrouted-unclassified”` |
++| `B754` | “Re-adjudicating 19 banked negatives against the frozen spectral surface gives 17 KILL-EXTENDS, 2 FACE-IRRELEV…” | `“unrouted-unclassified”` |
++| `B756` | “The general '5-inert and fibered implies golden' reading dies on five exact counterexamples; the Euler-produc…” | `“unrouted-unclassified”` |
++| `B757` | “The two Z/3's are never the same element (deck reps are torsion-free), and the mod-4 coincidence is conjugacy…” | `“unrouted-unclassified”` |
++| `B760` | “No object-native operation (Galois, MCG powers, C, τ, coupling sign) canonically signs the theta-odd chord se…” | `“unrouted-unclassified”` |
++| `B772` | “Audit of 14 banked negatives: only 4 are load-bearing; the corpus is seam-independent but systematically prob…” | `“unrouted-unclassified”` |
++| `B775` | “Wave 1 tombstones three courier frameworks and walls the mover door (no object-native outer operation); one s…” | `“unrouted-unclassified”` |
++| `B790` | “The Maass handoff's thesis is unsupported: LMFDB holds no Bianchi Laplace data, three tests are vacuous, and…” | `“unrouted-unclassified”` |
++| `B793` | “Gate 8R2-A is blocked: the B788 solver is bounded refinement inside a supplied window, cannot count roots, so…” | `“unrouted-unclassified”` |
++| `B802` | “Independently reproduced the mechanism behind cc3's B783: reversal leaves the Fibonacci letter frequencies un…” | `“unrouted-unclassified”` |
++| `B808` | “A margin-preserving permutation null (10,000 draws) refutes the seat's own proposal that the 35 empty (face,…” | `“unrouted-unclassified”` |
++| `B811` | “The owed promotion gate KILLED H128 (alpha_s, on kind: a scale-free object cannot emit a scale-dependent valu…” | `“unrouted-unclassified”` |
++| `B812` | “Ten preregistered physics targets, zero genuine paths: five blocked by M (no computed mechanism, an absence n…” | `“unrouted-unclassified”` |
++| `B813` | “The direct CS(m004)=θ_QCD dictionary is refuted on type: a fixed PSL(2,ℂ) geometric invariant cannot fill the…” | `“unrouted-unclassified”` |
++| `B814` | “The Gang-Kim-Yoon identity has no well-posed statement at the principal E6 point of 4_1: the component is a s…” | `“unrouted-unclassified”` |
++| `B821` | “The proposed self-audit motif failed its sealed vacuity ceiling (46.2% of the corpus vs ≤25%) and was reverte…” | `“unrouted-unclassified”` |
++| `B824` | “The character-variety motif failed its sealed vacuity ceiling at 18.4% of the corpus (the pattern 'character…” | `“unrouted-unclassified”` |
+ | `B54` | “” | `“other”` |
+ | `B76` | “” | `“other”` |
+ | `B93` | “” | `“other”` |
+@@ -672,21 +672,21 @@
+ | `B762` | “” | `“other”` |
+ | `B774` | “” | `“other”` |
+ | `B791` | “” | `“other”` |
+-| `B1330` | “That the BEST CASE for the chirality index -- a manifold that is simultaneously chiral (so amphichirality cann” | `“Constructed, not argued. Intersecting the 112-member Q(sqrt-3) family (all tetrahedron shapes over Q(sqrt-3)) with chirality and with the existence of order-3 cusp-trivial characters leaves EIGHT members, of which FOUR are one-cusped: s958, v2873, t12833, t12835. The best case therefore EXISTS and IS NAMED -- and every one of the four returns index ZERO. A negative that names its own strongest counterexample and then evaluates it.”` |
+-| `B1335` | “That the chirality falsifier FIRES -- i.e. that a sector with nonzero index I on a chiral one-cusped manifold ” | `“The falsifier does not fire, and the arc's positive half is what makes that meaningful: scanning one-cusped census manifolds with honest SL2(F_p) representations twisted by cusp-trivial characters DOES turn up, on the chiral one-cusped m010 (H_1 = Z/6 + Z), sectors with Sym^3 (x) chi where a_0 = a_0* = 0, t_0 = t_0* = 1, r_1 in {0,2} and I = +-1 -- checked exhaustively with independently written self-contained code, relators evaluating to +I so odd Sym^3 is valid and this is NOT the -I trap. So THE VANISHING IS NOT FORMAL (it is not forced by the setup) and the falsifier still does not fire.”` |
+-| `B1336` | “That the surviving gauge group -- the centralizer of rho(pi_1), I-26's untouched half -- is nonabelian, or has” | `“ABELIAN OR NOTHING, by Borel density. The object's geometric holonomy is discrete and faithful, hence a lattice in PSL2(C), hence ZARISKI-DENSE -- so its centralizer is contained in the centre of the ambient group. B854's u(1)^4 is the centralizer of 2T, the FINITE McKay image, which is a different object from the geometric holonomy; conflating them is what left the half looking open.”` |
+-| `B1338` | “That the anti-rediscovery instrument covers the corpus -- i.e. that a proposal it does not flag is actually ne” | `“The instrument is itself blind, demonstrated by its own miss: the proposed consolidation had been written THIRTEEN DAYS EARLIER as cloud memo 152 THE_CHAIN_GAP, in answer to the owner asking the same question -- and memo 152 records that it was itself the FOURTH such document, because the answer was spread across three taxonomies none of which walked the chain in order. The instrument's two DECLARED blind regions are stale, so the declaration that bounded its blindness no longer bounds it.”` |
+-| `B1340` | “That 'anomaly-free on the 19,624 vacua' is evidence, and that either falsifier this bench proposed for it can ” | `“All three vacuous, two by theorem and one by identity. (a) E6 is anomaly-safe (T-ANOMALY-REALIZED), so a full 27 cannot fail. (b) The SM conditions are LINEAR in the generation count and one generation already cancels, so N generations cannot fail. (c) The load-bearing one: on the record's VECTOR-LIKE vacuum, 3x27 + 3x27bar, ALL SIX anomaly coefficients vanish IDENTICALLY AS POLYNOMIALS in all six parameters -- every SM-commuting direction is anomaly-free there, so the check CANNOT FAIL and CARRIES ZERO BITS. B1303's table was rebuilt independently from the E6 branching, reproducing -20250 as a positive control.”` |
+-| `B1347` | “That the multiplier is the arrow -- that a point's stratum in B497's four-strata classification of End(F_2) de” | `“A basin, not a direction. Strata 2, 2' and 3 each produce BOTH outcomes -- 34/66, 19/81, 18/82 collapse-to-escape -- so the stratum fixes no arrow. The measurement also required a correction that a control caught: a first classifier returned ESCAPE whenever the POINT overflowed, which misreads stratum 1, whose points escape while kappa is exactly conserved; tracking the MULTIPLIER PRODUCT instead makes stratum 1 read FLAT at 100%.”` |
+-| `B1349` | “That the theta-even MIRROR SET -- KIND_TABLE's last licensed coupling row, delivered by B1011 C6 and never dra” | `“Priced on both branches and dead on the object's own word. The residual freedom is 48, Galois-cut to 8 rational directions (3 bits) and then to 4 per orbit (2 bits, the split established exactly as [4,4] over two orbits of 48). Re h is ear-independent EXACTLY when gcd(m,15) > 1, complete over the period since ord(R) = ord(L) = 15. BRANCH B (the 8 units of Z/15) reads 2 outputs - 2 bits = 0 and fails by a TIE with provably no third direction (dim_R span = 2 exactly), AND is excluded on KIND: every reading carries 1/sqrt2, generating Q(sqrt2,sqrt5), while the row's declared field is Q(sqrt5) and sqrt2 is not in Q(zeta_60) -- so those values cannot be members of C6's banked set, as field arithmetic and not as approximation. BRANCH A carries 4 forced values {-1/(2phi), 0, 1/2, 1}, all elements of C6's set, but the GOLDEN WORD m=1 -- B997's unique McKay-shadow grammar, the object's own -- is a unit and therefore on branch B, so branch A requires departing from the object's grammar at log2(7) = 2.81 bits, and with that anchor priced it closes on ONE reading of four.”` |
+-| `B1907` | “That the physical lane's two sealed execution packets be accepted for execution as sealed (P-746): main refuse” | `“unrouted-unclassified”` |
+-| `B1944` | “That frame C, read on the whole with the exact channel weight in four declared options, carries its seven clai” | `“unrouted-unclassified”` |
+-| `B1947` | “That frame D1 can be had by twisting the Higgs by its charge inside frame C's coupling: the twisted triplet is” | `“unrouted-unclassified”` |
+-| `B1962` | “That the Higgs's own twist (frame D1, at its Szego zero: frame C at shifted charges) repairs frame C's cusp mi” | `“unrouted-unclassified”` |
+-| `B1981` | “That the canonical order-6 shell, averaged over agy-exp's 24-point shell and read on frame C at order 30, pick” | `“unrouted-unclassified”` |
+-| `B2048` | “That the protected zero modes of the figure-eight over all its finite quotients are, all together, the object'” | `“unrouted-unclassified”` |
+-| `B2049` | “That within frame C's coupling the leptons get the hierarchy of their own that the data show, by B1949's lepto” | `“unrouted-unclassified”` |
+-| `B2059` | “That with the common point as the internal bundle of the seven-dimensional gauge multiplet, and the gauge grou” | `“unrouted-unclassified”` |
+-| `B2066` | “That on the least closed history with room for it the energy of the line's own fields, at one loop, puts the s” | `“unrouted-unclassified”` |
+-| `B2086` | “That a law on a closed odd history, with the half-turn for the split and every term in it that nothing on the ” | `“unrouted-unclassified”` |
+-| `B2113` | “That what goes once round an evenly curved closed history costs least, at one loop and with the argument's lis” | `“unrouted-unclassified”` |
++| `B1330` | “That the BEST CASE for the chirality index -- a manifold that is simultaneously chiral (so amphichirality can…” | `“Constructed, not argued. Intersecting the 112-member Q(sqrt-3) family (all tetrahedron shapes over Q(sqrt-3)) with chirality and with the existence of order-3 cusp-trivial characters leaves EIGHT members, of which FOUR are one-cusped: s958, v2873, t12833, t12835. The best case therefore EXISTS and IS NAMED -- and every one of the four returns index ZERO. A negative that names its own strongest counterexample and then evaluates it.”` |
++| `B1335` | “That the chirality falsifier FIRES -- i.e. that a sector with nonzero index I on a chiral one-cusped manifold…” | `“The falsifier does not fire, and the arc's positive half is what makes that meaningful: scanning one-cusped census manifolds with honest SL2(F_p) representations twisted by cusp-trivial characters DOES turn up, on the chiral one-cusped m010 (H_1 = Z/6 + Z), sectors with Sym^3 (x) chi where a_0 = a_0* = 0, t_0 = t_0* = 1, r_1 in {0,2} and I = +-1 -- checked exhaustively with independently written self-contained code, relators evaluating to +I so odd Sym^3 is valid and this is NOT the -I trap. So THE VANISHING IS NOT FORMAL (it is not forced by the setup) and the falsifier still does not fire.”` |
++| `B1336` | “That the surviving gauge group -- the centralizer of rho(pi_1), I-26's untouched half -- is nonabelian, or ha…” | `“ABELIAN OR NOTHING, by Borel density. The object's geometric holonomy is discrete and faithful, hence a lattice in PSL2(C), hence ZARISKI-DENSE -- so its centralizer is contained in the centre of the ambient group. B854's u(1)^4 is the centralizer of 2T, the FINITE McKay image, which is a different object from the geometric holonomy; conflating them is what left the half looking open.”` |
++| `B1338` | “That the anti-rediscovery instrument covers the corpus -- i.e. that a proposal it does not flag is actually n…” | `“The instrument is itself blind, demonstrated by its own miss: the proposed consolidation had been written THIRTEEN DAYS EARLIER as cloud memo 152 THE_CHAIN_GAP, in answer to the owner asking the same question -- and memo 152 records that it was itself the FOURTH such document, because the answer was spread across three taxonomies none of which walked the chain in order. The instrument's two DECLARED blind regions are stale, so the declaration that bounded its blindness no longer bounds it.”` |
++| `B1340` | “That 'anomaly-free on the 19,624 vacua' is evidence, and that either falsifier this bench proposed for it can…” | `“All three vacuous, two by theorem and one by identity. (a) E6 is anomaly-safe (T-ANOMALY-REALIZED), so a full 27 cannot fail. (b) The SM conditions are LINEAR in the generation count and one generation already cancels, so N generations cannot fail. (c) The load-bearing one: on the record's VECTOR-LIKE vacuum, 3x27 + 3x27bar, ALL SIX anomaly coefficients vanish IDENTICALLY AS POLYNOMIALS in all six parameters -- every SM-commuting direction is anomaly-free there, so the check CANNOT FAIL and CARRIES ZERO BITS. B1303's table was rebuilt independently from the E6 branching, reproducing -20250 as a positive control.”` |
++| `B1347` | “That the multiplier is the arrow -- that a point's stratum in B497's four-strata classification of End(F_2) d…” | `“A basin, not a direction. Strata 2, 2' and 3 each produce BOTH outcomes -- 34/66, 19/81, 18/82 collapse-to-escape -- so the stratum fixes no arrow. The measurement also required a correction that a control caught: a first classifier returned ESCAPE whenever the POINT overflowed, which misreads stratum 1, whose points escape while kappa is exactly conserved; tracking the MULTIPLIER PRODUCT instead makes stratum 1 read FLAT at 100%.”` |
++| `B1349` | “That the theta-even MIRROR SET -- KIND_TABLE's last licensed coupling row, delivered by B1011 C6 and never dr…” | `“Priced on both branches and dead on the object's own word. The residual freedom is 48, Galois-cut to 8 rational directions (3 bits) and then to 4 per orbit (2 bits, the split established exactly as [4,4] over two orbits of 48). Re h is ear-independent EXACTLY when gcd(m,15) > 1, complete over the period since ord(R) = ord(L) = 15. BRANCH B (the 8 units of Z/15) reads 2 outputs - 2 bits = 0 and fails by a TIE with provably no third direction (dim_R span = 2 exactly), AND is excluded on KIND: every reading carries 1/sqrt2, generating Q(sqrt2,sqrt5), while the row's declared field is Q(sqrt5) and sqrt2 is not in Q(zeta_60) -- so those values cannot be members of C6's banked set, as field arithmetic and not as approximation. BRANCH A carries 4 forced values {-1/(2phi), 0, 1/2, 1}, all elements of C6's set, but the GOLDEN WORD m=1 -- B997's unique McKay-shadow grammar, the object's own -- is a unit and therefore on branch B, so branch A requires departing from the object's grammar at log2(7) = 2.81 bits, and with that anchor priced it closes on ONE reading of four.”` |
++| `B1907` | “That the physical lane's two sealed execution packets be accepted for execution as sealed (P-746): main refus…” | `“unrouted-unclassified”` |
++| `B1944` | “That frame C, read on the whole with the exact channel weight in four declared options, carries its seven cla…” | `“unrouted-unclassified”` |
++| `B1947` | “That frame D1 can be had by twisting the Higgs by its charge inside frame C's coupling: the twisted triplet i…” | `“unrouted-unclassified”` |
++| `B1962` | “That the Higgs's own twist (frame D1, at its Szego zero: frame C at shifted charges) repairs frame C's cusp m…” | `“unrouted-unclassified”` |
++| `B1981` | “That the canonical order-6 shell, averaged over agy-exp's 24-point shell and read on frame C at order 30, pic…” | `“unrouted-unclassified”` |
++| `B2048` | “That the protected zero modes of the figure-eight over all its finite quotients are, all together, the object…” | `“unrouted-unclassified”` |
++| `B2049` | “That within frame C's coupling the leptons get the hierarchy of their own that the data show, by B1949's lept…” | `“unrouted-unclassified”` |
++| `B2059` | “That with the common point as the internal bundle of the seven-dimensional gauge multiplet, and the gauge gro…” | `“unrouted-unclassified”` |
++| `B2066` | “That on the least closed history with room for it the energy of the line's own fields, at one loop, puts the…” | `“unrouted-unclassified”` |
++| `B2086` | “That a law on a closed odd history, with the half-turn for the split and every term in it that nothing on the…” | `“unrouted-unclassified”` |
++| `B2113` | “That what goes once round an evenly curved closed history costs least, at one loop and with the argument's li…” | `“unrouted-unclassified”` |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 622000b63..1608a9303 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -116,10 +116,10 @@
+ | … OPEN | 106 |
+ | … RETRACTED | 13 |
+ | register points | 974 |
+-| … “QUEUED” | 270 |
++| … “QUEUED” | 269 |
+ | … “LEAD” | 4 |
+ | … “OWNER” | 0 |
+-| … “DONE” | 658 |
++| … “DONE” | 659 |
+ | … “DECLINED” | 42 |
+ | harvest rows (the last number) | 2484 |
+ | the Standard Model's 19 derived | 0 |
+@@ -190,6 +190,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311z6 WHAT REVIEW 79 FOUND AND WAS LEFT (P-813 CLOSED) (2026-12-27)”
+ - “S311z5 THE AUDIT OF NOVEMBER, READ TO ITS END (P-757) (2026-12-27)”
+ - “S311z4 THE AUDIT'S FAULTS, PLANTED AGAIN (P-772 CLOSED, P-757 IN PART) (2026-12-27)”
+ - “S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)”
+@@ -197,7 +198,6 @@
+ - “S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)”
+ - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
+ - “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
+-- “S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/frontier/B1028_freedom_ledger/b1028_walk.py b/frontier/B1028_freedom_ledger/b1028_walk.py
+index add7956aa..785b9ef13 100644
+--- a/frontier/B1028_freedom_ledger/b1028_walk.py
++++ b/frontier/B1028_freedom_ledger/b1028_walk.py
+@@ -214,3 +214,6 @@
+     v = verdict()
+     for k, val in v.items():
+         print(f"{k}: {val}")
++    # 2026-12-27 (P-813): the page and the lock said so since 2026-11-11, and this print did not
++    print("\nCORRECTED 2026-11-11 (B1028's page): NOT PROVED. The outcome above is the one of 2026-08, as it was printed then. The zero is")
++    print("no computed quantity: each of the eleven prices is typed as 0.0, and the check is that a phrase stands in the cited arc's line.")
+diff --git a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+index 586c239be..8b2ae5513 100644
+--- a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
++++ b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+@@ -219,15 +219,14 @@
+ | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
+ | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
+ 
+-## The register's open debts, by class (15)
++## The register's open debts, by class (14)
+ 
+ | class | debts | the first by load |
+ |---|---|---|
+-| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 3 | P-865: the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of th |
+-| a false or stale statement in a foundation or front document | 3 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
++| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 3 | P-865: the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of … |
++| a false or stale statement in a foundation or front document | 3 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS … |
+ | an unverified premise or seat result under a banked structural result | 4 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
+ | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+-| added at S306o (the advisor seat's audit, 2026-11-10) | 1 | P-757: what is left of the audit of 2026-11-10, all of it read again on 2026-12-27: what lies in the ignored folder audit/ and carries a result (V3); two sen |
+-| added at S306o (the advisor seat's second re-audit, 2026-11-10) | 1 | P-773: the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice c |
+-| added on 2026-11-12 (S306p) | 1 | P-813: what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script |
+-| added on 2026-11-24 (S306p, Review 86) | 1 | P-881: the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session f |
++| added at S306o (the advisor seat's audit, 2026-11-10) | 1 | P-757: what is left of the audit of 2026-11-10, all of it read again on 2026-12-27: what lies in the ignored folder audit/ and carries a result (V3); two … |
++| added at S306o (the advisor seat's second re-audit, 2026-11-10) | 1 | P-773: the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice … |
++| added on 2026-11-24 (S306p, Review 86) | 1 | P-881: the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session … |
+diff --git a/frontier/B1858_the_closure_map/MAP.md b/frontier/B1858_the_closure_map/MAP.md
+index d7786b8ec..3b030651b 100644
+--- a/frontier/B1858_the_closure_map/MAP.md
++++ b/frontier/B1858_the_closure_map/MAP.md
+@@ -25,7 +25,7 @@
+ | LANE-PROPOSED | a seat's hand proof, count or estimate, unreviewed; not verified on main | 7 |
+ | LANE-INPUT | an input the seat's own ledger prices as supplied, unselected or unearned | 7 |
+ | DUTY | something the full goal requires and nobody has done | 16 |
+-| DEBT | a result the record uses is owed a check or a correction | 15 |
++| DEBT | a result the record uses is owed a check or a correction | 14 |
+ | CLOSURE | one missing dependency under several names | 11 |
+ 
+ ## 0. The principle
+@@ -315,12 +315,11 @@
+ | 11 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+ | 12 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | what is left of the audit of 2026-11-10, all of it read again on 2026-12-27: what lies in the ignored folder audit/ and carries a result (V3); two sentences of GENESIS that are behind (the links that are forced, the price); the name of one page in the paper's folder. |
+ | 13 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
+-| 14 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
+-| 15 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
++| 14 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
+ 
+ ## The nodes that no edge joins
+ 
+-25 of the 195 nodes that are not debts, and 14 of the 15 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
++25 of the 195 nodes that are not debts, and 13 of the 14 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+ 
+ | id | layer | kind | grade |
+ |---|---|---|---|
+diff --git a/frontier/B1858_the_closure_map/NODES.json b/frontier/B1858_the_closure_map/NODES.json
+index 405857cdf..65c5162ab 100644
+--- a/frontier/B1858_the_closure_map/NODES.json
++++ b/frontier/B1858_the_closure_map/NODES.json
+@@ -109,7 +109,7 @@
+    "P-211": "DONE"
+   },
+   "weave_or_thread": "weave",
+-  "genesis_status_cell": "**POSTULATED, in an equivalent form [v1.50]** (DERIVED given one input at v1.49, regraded;"
++  "genesis_status_cell": "**POSTULATED, in an equivalent form [v1.50]** (DERIVED given one input at v1.49, …"
+  },
+  {
+   "id": "G:GM2",
+@@ -469,7 +469,7 @@
+   "note": "",
+   "rows_live": {},
+   "weave_or_thread": "weave",
+-  "genesis_status_cell": "OPEN **[v1.37] The owner's ruling of 2026-10-09 (relayed by the SM seat, its relay §49): k"
++  "genesis_status_cell": "OPEN **[v1.37] The owner's ruling of 2026-10-09 (relayed by the SM seat, its relay §49): …"
+  },
+  {
+   "id": "G:FK11",
+@@ -495,7 +495,7 @@
+   "note": "",
+   "rows_live": {},
+   "weave_or_thread": "weave",
+-  "genesis_status_cell": "UNEARNED — **[v1.60] earnable BY PREDICTION within a frame (GAP1's v1.60 rule; the owner's"
++  "genesis_status_cell": "UNEARNED — **[v1.60] earnable BY PREDICTION within a frame (GAP1's v1.60 rule; the …"
+  },
+  {
+   "id": "G:FK12",
+@@ -535,7 +535,7 @@
+   "note": "",
+   "rows_live": {},
+   "weave_or_thread": "weave",
+-  "genesis_status_cell": "**[v1.13] RULED BY THE PRINCIPLE** (main B1480; the owner, 2026-10-07: it is not his to de"
++  "genesis_status_cell": "**[v1.13] RULED BY THE PRINCIPLE** (main B1480; the owner, 2026-10-07: it is not his to …"
+  },
+  {
+   "id": "G:FK14",
+@@ -3542,7 +3542,7 @@
+   ],
+   "note": "",
+   "status_cell": "the record's working state (no action on record)",
+-  "excludes": "the gauge couplings, y_t, the Higgs mass and vev, the overall scale: six of the 19 (g₁, g₂, g₃, m_H, v, y_t) have no frame at all; three more of the nine outside the ten (θ̄, y_b/y_t, y_τ/y_t) are fra",
++  "excludes": "the gauge couplings, y_t, the Higgs mass and vev, the overall scale: six of the 19 (g₁, g₂, g₃, m_H, v, y_t) have no frame at all; three more of the nine outside the ten (θ̄, y_b/y_t, y_τ/y_t) are …",
+   "rows_live": {},
+   "weave_or_thread": "n/a"
+  },
+@@ -3563,7 +3563,7 @@
+    "B1827"
+   ],
+   "note": "",
+-  "status_cell": "UNSTATED in code (C-04, C-05) [S298, the web seat's review of 2026-11-03, verified on main: the adjoint-only H",
++  "status_cell": "UNSTATED in code (C-04, C-05) [S298, the web seat's review of 2026-11-03, verified on main: the adjoint-only …",
+   "excludes": "a singlet (identity-channel) component; a sector-dependent Higgs",
+   "rows_live": {},
+   "weave_or_thread": "n/a"
+@@ -3717,7 +3717,7 @@
+    "B1827"
+   ],
+   "note": "",
+-  "status_cell": "the scale CHOSEN (\"a human convention\"); **no running UNSTATED** [S298, the web seat's review of 2026-11-03, v",
++  "status_cell": "the scale CHOSEN (\"a human convention\"); **no running UNSTATED** [S298, the web seat's review of 2026-11-03, …",
+   "excludes": "a frame defined at another scale; structured theory errors",
+   "rows_live": {},
+   "weave_or_thread": "n/a"
+@@ -3871,7 +3871,7 @@
+    "B1827"
+   ],
+   "note": "",
+-  "status_cell": "FORCED by the foundations' stance (GAP1); **ruled 2026-11-03: a dictionary may be EARNED BY PREDICTION (GENESI",
++  "status_cell": "FORCED by the foundations' stance (GAP1); **ruled 2026-11-03: a dictionary may be EARNED BY PREDICTION …",
+   "excludes": "the registration of a correct frame",
+   "rows_live": {},
+   "weave_or_thread": "n/a"
+@@ -3959,7 +3959,7 @@
+    "B1827"
+   ],
+   "note": "",
+-  "status_cell": "CHOSEN (THE_BAR); **ruled 2026-11-03: two levels — a fixed screen makes a CANDIDATE, a held-out confirmation a",
++  "status_cell": "CHOSEN (THE_BAR); **ruled 2026-11-03: two levels — a fixed screen makes a CANDIDATE, a held-out confirmation …",
+   "excludes": "recognising a correct positive after many negatives",
+   "rows_live": {},
+   "weave_or_thread": "n/a"
+@@ -5004,30 +5004,6 @@
+   },
+   "weave_or_thread": "n/a"
+  },
+- {
+-  "id": "P:813",
+-  "layer": "15 debts",
+-  "kind": "debt",
+-  "grade": "DEBT",
+-  "text": "what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.",
+-  "pins": [
+-   [
+-    "docs/POINT_REGISTER.md",
+-    ". P-813 — "
+-   ]
+-  ],
+-  "rows": [
+-   "P-813"
+-  ],
+-  "arcs": [],
+-  "note": "",
+-  "rank": 14,
+-  "debt_class": "added on 2026-11-12 (S306p)",
+-  "rows_live": {
+-   "P-813": "QUEUED"
+-  },
+-  "weave_or_thread": "n/a"
+- },
+  {
+   "id": "P:865",
+   "layer": "15 debts",
+@@ -5117,7 +5093,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 15,
++  "rank": 14,
+   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
+   "rows_live": {
+    "P-881": "QUEUED"
+diff --git a/frontier/B1858_the_closure_map/verification/build_map.py b/frontier/B1858_the_closure_map/verification/build_map.py
+index 6f4cc494d..ea2de13cc 100644
+--- a/frontier/B1858_the_closure_map/verification/build_map.py
++++ b/frontier/B1858_the_closure_map/verification/build_map.py
+@@ -35,6 +35,11 @@
+     return re.sub(r"\s+", " ", s).strip()
+ 
+ 
++def cut(s, n):
++    """at most n letters of s, cut at a word's end, with the cut marked (P-813, Review 79: a cut that is not marked reads as the whole)"""
++    return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + " …"
++
++
+ _main_cache, _seat_cache = {}, {}
+ 
+ 
+@@ -194,10 +199,10 @@
+             fails.append("framing ledger row %s: no status keyword in '%s'" % (m.group(2), cell[:50]))
+             continue
+         text = c[1].strip("*")
+-        text = text if len(text) <= 240 else text[:240].rsplit(" ", 1)[0] + " …"
++        text = cut(text, 240)
+         nodes.append(dict(id="FL:%02d" % int(m.group(3)), layer="12 framing", kind="framing", grade=hits[0][1], text=text,
+                           pins=[["docs/FRAMING_LEDGER.md", "| %s%s%s | " % (m.group(1), m.group(2), m.group(1))]],
+-                          rows=[], arcs=["B1827"], note="", status_cell=norm(cell)[:110], excludes=norm(c[3])[:200]))
++                          rows=[], arcs=["B1827"], note="", status_cell=cut(norm(cell), 110), excludes=cut(norm(c[3]), 200)))
+     for a, b in S.FL_BEARS_ON.items():
+         edges.append(dict(src=a, kind="bears-on", dst=b, grade="", note=""))
+     # ---- the register: live dispositions and the ranked debts
+@@ -270,7 +275,7 @@
+     for n in nodes:
+         if n["id"].startswith("G:") and n["id"][2:] in cells:
+             cell = cells[n["id"][2:]]
+-            n["genesis_status_cell"] = norm(cell)[:90]
++            n["genesis_status_cell"] = cut(norm(cell), 90)
+             words = GRADE_WORDS.get(n["grade"])
+             if words and not any(w in cell[:140] for w in words):
+                 fails.append("%s: curated grade %s is not GENESIS's status cell '%s'" % (n["id"], n["grade"], norm(cell)[:60]))
+@@ -467,7 +472,7 @@
+         m = re.search(r"^\| %s \| [^|]+ \| [^|]+ \| (.*?) \| (DONE|QUEUED|LEAD|OWNER|DECLINED) \| " % re.escape(pid), reg, re.M)
+         if m:
+             head = m.group(1)
+-            head = head[:head.index(" (")] if " (" in head[:140] else head[:140]
++            head = head[:head.index(" (")] if " (" in head[:140] else cut(head, 140)
+             L.append("| %s | %s | %s |" % (pid, m.group(2), head.replace("|", "∣")))
+     debts = [n for n in nodes if n["kind"] == "debt"]
+     L += ["", "## The register's open debts, by class (%d)" % len(debts), "", "| class | debts | the first by load |", "|---|---|---|"]
+@@ -475,7 +480,7 @@
+     for n in sorted(debts, key=lambda n: n["rank"]):
+         cls.setdefault(n["debt_class"], []).append(n)
+     for c, ns in cls.items():
+-        L.append("| %s | %d | %s: %s |" % (c, len(ns), ns[0]["rows"][0], ns[0]["text"][:150].replace("|", "∣")))
++        L.append("| %s | %d | %s: %s |" % (c, len(ns), ns[0]["rows"][0], cut(ns[0]["text"], 150).replace("|", "∣")))
+     return "\n".join(L) + "\n"
+ 
+ 
+diff --git a/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py b/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py
+index 7f3374b4e..970df0e27 100644
+--- a/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py
++++ b/frontier/B1858_the_closure_map/verification/test_b1858_the_closure_map.py
+@@ -172,3 +172,12 @@
+     finally:
+         bm.S.A_DEBT_WHOSE_ROW_IS_OF_ANOTHER_DAY_THAN_ITS_HEADING.update(saved)
+     assert bm.build()[3] == []
++
++
++def test_a_sentence_that_is_cut_says_so():
++    """P-813 (Review 79): the builder cut a cell at a fixed length, and the cut read as the whole"""
++    s = "a sentence that goes on for longer than the cell"
++    assert bm.cut(s, 100) == s and bm.cut(s, 20) == "a sentence that …" and bm.norm(" a \n b ") == "a b"
++    nodes = json.loads((HERE.parent / "NODES.json").read_text(encoding="utf-8")); nodes = nodes["nodes"] if isinstance(nodes, dict) else nodes
++    cut = [n for n in nodes for k, most in (("genesis_status_cell", 90), ("status_cell", 110), ("excludes", 200)) if len(n.get(k) or "") >= most - 1 and not n[k].endswith("…")]
++    assert any((n.get("genesis_status_cell") or "").endswith("…") for n in nodes) and [n["id"] for n in cut if len(n.get("genesis_status_cell") or "") > 92] == []
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.json b/frontier/B1861_the_closure_programme/PROGRAMME.json
+index ba86a3d95..182d77216 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.json
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.json
+@@ -493,7 +493,6 @@
+   "P-653": "WP-0.3",
+   "P-757": "WP-0.7",
+   "P-773": "WP-0.12",
+-  "P-813": "WP-0.1",
+   "P-865": "WP-0.2",
+   "P-869": "WP-0.2",
+   "P-876": "WP-0.2",
+@@ -2523,8 +2522,7 @@
+    "debts": [
+     "P-318",
+     "P-320",
+-    "P-589",
+-    "P-813"
++    "P-589"
+    ],
+    "findings": [
+     "P1",
+@@ -5221,8 +5219,8 @@
+   "candidate_frame_joints": 14,
+   "conditional_headlines_released_by_closing_one_choice": 0,
+   "conditional_results": 19,
+-  "debts": 15,
+-  "debts_on_the_map_joined_to_nothing": 14,
++  "debts": 14,
++  "debts_on_the_map_joined_to_nothing": 13,
+   "exits_by_kind": {
+    "ADMITTED": 4,
+    "BACK-EDGE NAMED": 6,
+@@ -5258,7 +5256,7 @@
+   "inputs_with_an_exit_on_the_table": 9,
+   "lanes_supplied_inputs": 7,
+   "map_dependencies_between_packages": 21,
+-  "map_nodes": 210,
++  "map_nodes": 209,
+   "nodes_assigned": 136,
+   "nodes_needing_a_path": 136,
+   "open_choices_under_each_conditional_headline": {
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.md b/frontier/B1861_the_closure_programme/PROGRAMME.md
+index 6be31eba4..5735f48c2 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.md
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.md
+@@ -7,7 +7,7 @@
+ ## 1. The state, in numbers
+ 
+ - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
+-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 15 debts (C0) and the map's own eleven groupings.
++  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 14 debts (C0) and the map's own eleven groupings.
+ - **43 packages** in 8 waves: not started 23, started 19, done 1.
+ - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
+ - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
+@@ -297,7 +297,7 @@
+ - **The first step:** the register's ranked debts of this class, in order; each closes as one correction arc with a lock on the pages (the pattern of B1859).
+ - **Closed when:** the class is empty, or every remaining member is outside the upstream of any claimed prediction; and a gate that, for every arc carrying a correction, checks that each arc depending on it and each page citing it points to the note.
+ - **Register:** P-318 (QUEUED), P-618 (DONE), P-604 (DONE), P-751 (DONE), P-757 (QUEUED), P-760 (DONE).
+-- **Debts (4):** P-318, P-320, P-589, P-813.
++- **Debts (3):** P-318, P-320, P-589.
+ - **The audit's findings (7):** P1, P2, P3, P4, P5, P6, P7.
+ 
+ **WP-0.2 — Debts that bear on current work** (DERIVE; STARTED; owner: main)
+@@ -838,7 +838,7 @@
+ 
+ | package | debts |
+ |---|---|
+-| WP-0.1 False or stale statements in foundation and front documents | 4: P-318, P-320, P-589, P-813 |
++| WP-0.1 False or stale statements in foundation and front documents | 3: P-318, P-320, P-589 |
+ | WP-0.2 Debts that bear on current work | 3: P-865, P-869, P-876 |
+ | WP-0.3 Checks that cannot fail, instruments and seal claims | 1: P-653 |
+ | WP-0.4 Unverified premises and seat results under banked results | 4: P-135, P-156, P-334, P-571 |
+diff --git a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+index 27a2c499e..eeadcc323 100644
+--- a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
++++ b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+@@ -1,4 +1,4 @@
+-the map: 210 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
++the map: 209 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
+ edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 1, reads 2, requires 40, same-as 2
+   of a determining kind (answers, follows-from, candidate-for): 1
+ every edge of a determining kind on the map (8):
+diff --git a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+index c8726387c..b4a0f86a8 100644
+--- a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
++++ b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+@@ -1,4 +1,4 @@
+-1. debts on the map: 15; joined to a node by an edge: 1; joined to nothing: 14 (the read, one debt earlier: 79, 17, 62)
++1. debts on the map: 14; joined to a node by an edge: 1; joined to nothing: 13 (the read, one debt earlier: 79, 17, 62)
+ 2. packages the comparison does not wait on: [], holding 0 findings (the read, before the repair: six packages, 31 findings)
+    findings that bear on the repository as a whole: 34; every one is in a package upstream of the sealed card: True
+    the sealed card now waits on the suite and on the comparison's own instruments: True
+@@ -8,4 +8,4 @@
+ 5. the budget: 39 choices, 47 items by kind {'axiom': 9, 'identification': 7, 'bit': 9, 'discrete': 16, 'real': 5, 'ansatz': 1}; the charge premise at level five is typed {'bit': 1, 'discrete': 1}
+    routes: {'UNTOUCHED': 11, 'FORCING ARGUED': 2, 'PRESSED': 3, 'ONE CLAUSE SHORT': 3, 'BACK-EDGE NAMED': 6, 'ADMITTED': 4, 'DICTIONARY': 6, 'KEPT': 3, 'RIGID': 1}; an exit with no objection on the page: 9 (the read: 8, of which 5 are back-edges named and not built)
+ 6. the script the foundation cites for the live price exits 0: (no failure line); files under tests, scripts or the workflow that run it: 1
+-7. still not joined to the map, and registered: 14 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
++7. still not joined to the map, and registered: 13 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+index 2d5fcd114..82d40a28d 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+@@ -21,9 +21,9 @@
+   "status": "NOT STARTED"
+  },
+  "map": {
+-  "debts": 15,
+-  "debts_joined_to_nothing": 14,
+-  "nodes": 210,
++  "debts": 14,
++  "debts_joined_to_nothing": 13,
++  "nodes": 209,
+   "nodes_that_need_a_path": 136
+  },
+  "milestones": [
+@@ -52,6 +52,10 @@
+    "started": 1
+   }
+  ],
++ "milestones_overlap": [
++  "WP-0.6"
++ ],
++ "milestones_together": 42,
+  "not_checked_in_this_clone": [],
+  "obligations": {
+   "C0": "The record is clean under the claim",
+@@ -216,12 +220,12 @@
+  "ready_for_the_final_reading": false,
+  "register": {
+   "by_kind": {
+-   "DEBT": 15,
++   "DEBT": 14,
+    "LEAD": 173,
+    "PROCESS": 85,
+    "UNTYPED": 1
+   },
+-  "open": 274,
++  "open": 273,
+   "owner_calls_open": [],
+   "points": 974
+  },
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+index 1cebcf770..e0dc75868 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+@@ -41,6 +41,8 @@
+ | M2, the physical construction is verified | 38 | 1 | 18 | 19 |
+ | M3, the predictions are ready for comparison | 4 | 0 | 1 | 3 |
+ 
++*The rows overlap: WP-0.6 stands in more than one. Together they hold 42 of the 43 packages.*
++
+ ## 3. The work order
+ 
+ **43 packages: 1 done, 19 started, 23 not started.** 4 have no owner (WP-1.8, WP-1.9, WP-3.5, WP-4.5).
+@@ -55,8 +57,8 @@
+ | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
+ | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
+ 
+-- **The map:** 210 nodes, of which 136 still need a path to a result.
+-- **Debts on the map:** 15, of which 14 are joined to no node yet.
++- **The map:** 209 nodes, of which 136 still need a path to a result.
++- **Debts on the map:** 14, of which 13 are joined to no node yet.
+ 
+ ## 4. What is still put in by hand
+ 
+@@ -85,7 +87,7 @@
+ 
+ ## 6. The record's own list
+ 
+-- **974 points registered, 274 open:** 173 lead, 85 process, 15 debt, 1 untyped.
++- **974 points registered, 273 open:** 173 lead, 85 process, 14 debt, 1 untyped.
+ - **Calls that are the owner's to make (0):**
+ 
+ ## 7. What this page does not know
+diff --git a/frontier/B1883_where_we_stand/verification/build_where_we_stand.py b/frontier/B1883_where_we_stand/verification/build_where_we_stand.py
+index 0f4d57622..f6497ea44 100644
+--- a/frontier/B1883_where_we_stand/verification/build_where_we_stand.py
++++ b/frontier/B1883_where_we_stand/verification/build_where_we_stand.py
+@@ -87,10 +87,10 @@
+     by_ob = collections.defaultdict(list)
+     for p in pk:
+         by_ob[p["obligation"]].append(p)
+-    miles = []
++    miles, inside = [], []
+     for mid, name, what, members in P["milestones"]:
+         ps = [by_id[x] for x in members if x in by_id] + [p for ob in members if ob in by_ob for p in by_ob[ob]]
+-        d, s, n = tally(ps)
++        d, s, n = tally(ps); inside += [p["id"] for p in ps]
+         miles.append({"id": mid, "name": name, "packages": len(ps), "done": d, "started": s, "not_started": n})
+     wd, ws, wn = tally([by_id[w] for w in waits])
+     total, n_open, kinds, owner = register_counts(reg)
+@@ -101,7 +101,7 @@
+         "calibration_and_comparison": {"id": comp["id"], "status": comp["status"]},
+         "packages_the_card_waits_on": {"ids": waits, "done": wd, "started": ws, "not_started": wn,
+                                        "each": [[w, by_id[w]["status"].split(" (")[0], by_id[w]["title"]] for w in waits]},
+-        "milestones": miles,
++        "milestones": miles, "milestones_together": len(set(inside)), "milestones_overlap": sorted(x for x in set(inside) if inside.count(x) > 1),
+         "packages": {"all": len(pk), "done": d, "started": s, "not_started": n, "with_no_owner": st["unowned"],
+                      "by_obligation": {ob: dict(zip(("done", "started", "not_started"), tally(by_ob[ob])), all=len(by_ob[ob])) for ob in sorted(by_ob)}},
+         "obligations": {o[0]: o[1] for o in P["obligations"]},
+@@ -143,6 +143,7 @@
+     for m in S["milestones"]:
+         L.append("| %s, %s | %d | %d | %d | %d |" % (m["id"], m["name"], m["packages"], m["done"], m["started"], m["not_started"]))
+     p = S["packages"]
++    L += ["", "*The rows overlap: %s stands in more than one. Together they hold %d of the %d packages.*" % (", ".join(S["milestones_overlap"]) or "no package", S["milestones_together"], p["all"])]
+     L += ["", "## 3. The work order", "",
+           "**%d packages: %d done, %d started, %d not started.** %d have no owner (%s)." % (p["all"], p["done"], p["started"], p["not_started"], len(p["with_no_owner"]), ", ".join(p["with_no_owner"]) or "none"), "",
+           "| obligation | what | packages | done | started | not started |", "|---|---|---|---|---|---|"]
+diff --git a/frontier/B1883_where_we_stand/verification/test_b1883_where_we_stand.py b/frontier/B1883_where_we_stand/verification/test_b1883_where_we_stand.py
+index 270d7c393..09481c3a7 100644
+--- a/frontier/B1883_where_we_stand/verification/test_b1883_where_we_stand.py
++++ b/frontier/B1883_where_we_stand/verification/test_b1883_where_we_stand.py
+@@ -84,3 +84,11 @@
+     assert ("frontier/B1883_where_we_stand", "build_where_we_stand.py", "the status page") in g.CLOSURE_GENERATED
+     line = bw.one_line(B["stats"])
+     assert line.startswith("%d of %d earned; sealed card " % (B["stats"]["values_earned"], B["stats"]["values_in_all"]))
++
++
++def test_the_page_says_that_the_milestones_overlap():
++    """P-813 (Review 79): the packages of the milestones' rows added to more than the programme has, and the page did not say why"""
++    S = json.loads((ARC / "WHERE_WE_STAND.json").read_text(encoding="utf-8")); rows = sum(m["packages"] for m in S["milestones"])
++    assert rows == S["milestones_together"] + len(S["milestones_overlap"]) and S["milestones_together"] <= S["packages"]["all"]
++    page = (ARC / "WHERE_WE_STAND.md").read_text(encoding="utf-8")
++    assert "*The rows overlap: %s stands in more than one. Together they hold %d of the %d packages.*" % (", ".join(S["milestones_overlap"]), S["milestones_together"], S["packages"]["all"]) in page
+diff --git a/scripts/checks/spent_stamps.py b/scripts/checks/spent_stamps.py
+index d7e28f43d..8ee88bcb1 100644
+--- a/scripts/checks/spent_stamps.py
++++ b/scripts/checks/spent_stamps.py
+@@ -14,7 +14,7 @@
+ sys.path.insert(0, str(ROOT / "scripts" / "review"))
+ PAGES = {"point": ("docs/POINT_REGISTER.md", re.compile(r"^\|\s*(P-\d{3,4})\s*\|"), re.compile(r"\| (?:QUEUED|LEAD|OWNER) \|")),
+          "relay": ("docs/RELAY_LEDGER.md", re.compile(r"^\|\s*`([^`]+)`"), re.compile(r"\| OPEN \|"))}
+-CEILING = {"point": 65, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
++CEILING = {"point": 64, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
+ LIVES = 21                                                 # days, as in point_debt.py
+ STAMP = re.compile(r"ESCALATED\(\s*(\d{4}-\d{2}-\d{2})([^)]*)\)")
+ 
+diff --git a/scripts/views/generate.py b/scripts/views/generate.py
+index bd53e694a..723002f7e 100644
+--- a/scripts/views/generate.py
++++ b/scripts/views/generate.py
+@@ -34,6 +34,11 @@
+ 
+ 
+ 
++def clip(s, n):
++    s = " ".join(s.split())
++    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
++
++
+ def quoted(s):
+     """The record's own words as a view quotes them: marked as a quotation, word for word. Added 2026-11-13 (C14, patch
+     9, main's M25, answer 4): a working index quotes verdict lines, claims and headings; what it writes itself is plain,
+@@ -201,7 +206,7 @@
+           "`frontier/B799_uncomputed_doors/`.\n",
+           "| arc | claim killed | mechanism |", "|---|---|---|"]
+     for r in unc:
+-        L.append(f"| `{r['id']}` | {quoted(r['claim_killed'][:110])} | `{quoted(r['kill_form'])}` |")
++        L.append(f"| `{r['id']}` | {quoted(clip(r['claim_killed'], 110))} | `{quoted(r['kill_form'])}` |")
+     return "\n".join(L) + "\n"
+ 
+ 
+@@ -287,10 +292,6 @@
+         p = os.path.join(ROOT, rel)
+         return open(p, encoding="utf-8").read() if os.path.isfile(p) else ""
+ 
+-    def clip(s, n):
+-        s = " ".join(s.split())
+-        return s if len(s) <= n else s[: n - 1].rstrip() + "…"
+-
+     def num(a):
+         return a["n"]
+ 
+@@ -390,10 +391,6 @@
+         p = os.path.join(ROOT, rel)
+         return open(p, encoding="utf-8").read() if os.path.isfile(p) else ""
+ 
+-    def clip(s, n):
+-        s = " ".join(s.split())
+-        return s if len(s) <= n else s[: n - 1].rstrip() + "…"
+-
+     gv = re.search(r"\*\*Version (\d+\.\d+) · (\d{4}-\d{2}-\d{2})", rd("GENESIS.md"))
+     goal = re.search(r"Its state is \*\*(\d+) of 19\*\*", rd("docs/MAIN_GOAL.md"))
+     verdicts = Counter((a.get("verdict_record") or {}).get("verdict") for a in arcs if (a.get("verdict_record") or {}).get("verdict"))
+diff --git a/tests/test_b1028_freedom_ledger.py b/tests/test_b1028_freedom_ledger.py
+index 9b6d9cc79..4a5dcd44c 100644
+--- a/tests/test_b1028_freedom_ledger.py
++++ b/tests/test_b1028_freedom_ledger.py
+@@ -264,3 +264,11 @@
+         twin = text.replace(" is a count over the chain", " is a count over the chain " + note)
+         assert _bare_statements(twin) == [], repr(bullet)
+ 
++
++
++def test_the_print_of_the_walk_carries_the_correction():
++    """P-813: the page and the lock had said for seven weeks that the outcome is withdrawn, and whoever ran the script read COMPRESSION and nothing else"""
++    import subprocess
++    import sys
++    out = subprocess.run([sys.executable, "-B", str(ARC / "b1028_walk.py")], capture_output=True, text=True, check=True).stdout
++    assert "outcome: COMPRESSION" in out and "NOT PROVED" in out[out.index("outcome: COMPRESSION"):]
+-- 
+2.43.0
+

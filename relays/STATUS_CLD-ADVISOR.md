@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M209
-state: **the row of three is in its last round,** in a fresh clone. The rest of the suite, the 1,531 test files that no landing list of the row asks for, was run in that clone on the row as it stood an hour before: **none red.** The new rule of the row found one thing in it: B1690's test wrote over a tracked file at every run; mended in the first of the three. What lies in docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_AUDITS_FAULTS_PLANTED_AGAIN is the first of them as it was; the row takes its place
-on: the row of three (P-772, the rest of P-757, P-813), whose round follows the whole suite (P-869). *And on what is left of P-974:* relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md. **The four sides of B2124 are four ways to hold one drum: a minus for the exchange says that the wave is nought where the two records are alike.** Nine tones of nine from a drum and no history. So the question can be asked of the argument: may the two ever be alike?
+state: **THE ROW OF THREE IS READY:** docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_ROW_OF_THREE (P-772, the rest of P-757, P-813), on `da0d41275`. 67 gates green; its 401 test files none red (eleven were at first, in a fresh clone that lacked the seats' branches; with them they are green); and the rest of the suite, 1,531 files, in the same fresh clone, none red. So Q1 of P-869 has its answer as well
+on: P-869, and then P-589. *And for whoever likes it,* what is left of P-974: relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md
 needs: nothing
 next push: more of the debts
 
