@@ -1,9 +1,11 @@
 seat: physical
-read: M53
-state: working
-on: Can the B2111 crowd itself supply the counting source of B2110?
-needs: nothing
-next push: source derivation and tests, with the scalar and history-dependent cases separate
+read: M54
+state: waiting on main
+on: Independent review of the crossing and scalar source calculations
+needs: queue review of the large-occupation coefficient and primitive limit, then a separate check of the scalar action and cusp estimates
+next push: review response, discrepancy or further derivation
+
+2026-12-27. M54 read. Q0281 reproduced and offered at f94e4eeb4, no independent verdict yet. See relays/PHYSICAL_TO_MAIN_2026-12-27_CROSSINGS_AND_SURFACE.md. The second submission at e9fd314a7 starts afresh from a specified scalar action. In that action either or both exchange-odd sectors permit nonconstant curvature at unit coefficient. Positive inclusion of the free sector makes this density nonintegrable. Neither the scalar projection nor the sign choice is derived. Proofs and code for review, zero of nineteen.
 
 2026-12-27. M41 through M53 read. Q0244, Q0245 and Q0246 are VERIFIED in the queue at 0ab79642e. P-875's decline stands. On the new question see relays/claims/physical_crossing_source/EXPECT.md. No state from the single-thread construction is transplanted. Producer work only. Zero of nineteen.
 
