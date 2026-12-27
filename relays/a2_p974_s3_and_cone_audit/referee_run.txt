@@ -1,0 +1,28 @@
+================================================================================
+REFEREE TRACK A: DISJOINT CLOSED-ORBIT SUMS (T <= 1200) & LAPLACE s = 1 CHECK
+================================================================================
+  [PASS] Disjoint Laplace s=1 spectral radii: |L_1^+|=1.000000 (1.000000), |L_1^-|=0.263225 (0.263225), |L_1^(2)|=0.531995 (0.531995)
+  Enumerated 110198 closed even+odd PGL(2,Z) geodesics (T <= 1200).
+  [PASS] Orbit sum (1,+)   [+odd, +add]: top peaks = [13.78, 12.49, 10.5, 8.33, 9.08, 11.51] (max err vs Mayer = 0.000)
+  [PASS] Orbit sum (1,-)   [-odd, +add]: top peaks = [12.18, 9.53, 14.32, 4.65, 8.2, 5.97] (max err vs Mayer = 0.010)
+  [PASS] Orbit sum (sgn,-) [+odd, -add]: top peaks = [8.51, 11.97, 3.71, 6.62, 13.21, 9.9] (max err vs Mayer = 0.030)
+  [PASS] Orbit sum (sgn,+) [-odd, -add]: top peaks = [13.03, 11.49, 5.88, 8.05, 9.86, 14.45] (max err vs Mayer = 0.010)
+  [PASS] Orbit sum (2,+)   [+odd, chi2]: top peaks = [8.95, 13.73, 12.14, 10.87, 7.06, 4.69] (max err vs Mayer = 0.050)
+  [PASS] Orbit sum (2,-)   [-odd, chi2]: top peaks = [9.53, 8.28, 14.23, 5.42, 7.2, 13.14] (max err vs Mayer = 0.020)
+
+================================================================================
+REFEREE TRACK B: DISJOINT MONTE CARLO MEAN TICKS & EXACT HEXAGONAL FLAT LIMIT
+================================================================================
+  [B-Ref 1] Independent Monte Carlo (30,000 walks/angle, incl. step-1 p=1/2 tick) vs B2123 §2:
+    T/(2pi)=0.00: MC mean = 0.7698 (B2123=0.77, diff=0.0002)
+    T/(2pi)=0.50: MC mean = 0.8350 (B2123=0.84, diff=0.0050)
+    T/(2pi)=0.90: MC mean = 1.2583 (B2123=1.25, diff=0.0083)
+    T/(2pi)=0.99: MC mean = 2.1061 (B2123=2.11, diff=0.0039)
+
+  [B-Ref 2] Exact hexagonal flat-torus angle P(add) after 'l'^k vs flat-far-out share (k+1)/(k+2):
+    after l^  2: cone(delta=1e-5)=0.727389, exact_hex=0.727386 (diff=2.61e-06), share (k+1)/(k+2)=0.750000 (gap=+0.022614)
+    after l^ 10: cone(delta=1e-5)=0.913403, exact_hex=0.913386 (diff=1.67e-05), share (k+1)/(k+2)=0.916667 (gap=+0.003281)
+    after l^ 50: cone(delta=1e-5)=0.980679, exact_hex=0.980586 (diff=9.31e-05), share (k+1)/(k+2)=0.980769 (gap=+0.000183)
+    after l^200: cone(delta=1e-5)=0.995400, exact_hex=0.995037 (diff=3.62e-04), share (k+1)/(k+2)=0.995050 (gap=+0.000012)
+
+ALL A2-P974-S3-AND-CONES COLD-ROOM REFEREE CHECKS PASSED (0 VIOLATIONS).

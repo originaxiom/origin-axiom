@@ -1,0 +1,51 @@
+================================================================================
+TRACK A: COMPLETE 6-IRREP SPECTRAL ATLAS OF PGL(2, Z)/Gamma(2) ~= S_3 x Z_2
+================================================================================
+
+  [A.1] Cusp-pole test at s = 1 across ALL 6 irreps of S_3 x Z_2 (K = 32):
+    L_1^+ = O + E  [(1, +) & (1, -)]      : #(+1)=1, #(-1)=0 | top eigs: +1.000000-0.000000i (|.|=1.000000), -0.303663-0.000000i (|.|=0.303663), +0.100885-0.000000i (|.|=0.100885), -0.035496-0.000000i (|.|=0.035496)
+    L_1^- = O - E  [(sgn, +) & (sgn, -)]  : #(+1)=0, #(-1)=0 | top eigs: +0.263225-0.000000i (|.|=0.263225), -0.114034+0.000000i (|.|=0.114034), +0.045927+0.000000i (|.|=0.045927), -0.018046+0.000000i (|.|=0.018046)
+    L_1^(2)        [(2, +) & (2, -)]      : #(+1)=0, #(-1)=0 | top eigs: -0.301858-0.438064i (|.|=0.531995), -0.301858+0.438064i (|.|=0.531995), +0.086219-0.162291i (|.|=0.183772), +0.086219+0.162291i (|.|=0.183772)
+
+  [A.2] Scanning critical line s = 1/2 + i r (r in [1.0, 15.0]) for ALL 6 irreps (K = 34):
+    Sector (1,+)   : 13.77976 (err=5.3e-06)
+    Sector (1,-)   : 9.53370 (err=7.7e-08), 12.17301 (err=2.9e-07), 14.35848 (err=1.3e-04)
+    Sector (sgn,+) : 5.87935 (err=7.9e-08), 8.04248 (err=9.0e-08), 9.85990 (err=1.7e-06), 11.49302 (err=1.5e-04)
+    Sector (sgn,-) : 3.70331 (err=5.9e-09), 6.62042 (err=1.5e-08), 8.52250 (err=1.1e-07), 9.93492 (err=7.4e-07), 10.76471 (err=1.0e-05), 11.97294 (err=2.5e-04)
+    Sector (2,+)   : 8.92288 (err=2.6e-08), 10.92039 (err=2.8e-06), 12.09295 (err=1.3e-04)
+    Sector (2,-)   : 5.41733 (err=4.3e-08), 7.22087 (err=1.5e-08), 8.27367 (err=4.5e-08), 9.53370 (err=1.8e-07), 10.71271 (err=4.5e-06), 11.31768 (err=1.2e-05), 12.17301 (err=1.5e-04)
+
+================================================================================
+TRACK B: INDEPENDENT AUDIT OF B2123 §2 (sm3's CONE-ANGLE T LAW)
+================================================================================
+
+  [B.1] Exact binary additivity check of Tan-Wong-Zhang weight across cone angles T:
+    T/(2pi)=0.00 (sym x0=3.000000): max rel additivity err across 255 nodes (depth 8) = 2.18e-16
+    T/(2pi)=0.25 (sym x0=2.931852): max rel additivity err across 255 nodes (depth 8) = 4.22e-16
+    T/(2pi)=0.50 (sym x0=2.732051): max rel additivity err across 255 nodes (depth 8) = 2.83e-16
+    T/(2pi)=0.90 (sym x0=2.175571): max rel additivity err across 255 nodes (depth 8) = 1.41e-15
+    T/(2pi)=0.99 (sym x0=2.018083): max rel additivity err across 255 nodes (depth 8) = 6.34e-14
+
+  [B.2] Flat limit T -> 2pi^- convergence to B2123 Thm 1(c) share rule p/(p+q):
+    delta=2pi-T=1e-01: after 'll' [(3,1)], P(add)=0.74799349 (flat 3/4=0.75), P(tick)=0.25200651 (flat 1/4=0.25)
+    delta=2pi-T=1e-02: after 'll' [(3,1)], P(add)=0.72955576 (flat 3/4=0.75), P(tick)=0.27044424 (flat 1/4=0.25)
+    delta=2pi-T=1e-03: after 'll' [(3,1)], P(add)=0.72760454 (flat 3/4=0.75), P(tick)=0.27239546 (flat 1/4=0.25)
+    delta=2pi-T=1e-04: after 'll' [(3,1)], P(add)=0.72740828 (flat 3/4=0.75), P(tick)=0.27259171 (flat 1/4=0.25)
+
+  [B.3] Independent re-computation of B2123 §2 mean ticks from symmetric (x0, x0, x0):
+    T/(2pi)=0.000 (delta=6.2832): mean ticks = 0.2700 (B2123=0.77) [nodes=37]
+    T/(2pi)=0.500 (delta=3.1416): mean ticks = 0.3368 (B2123=0.84) [nodes=47]
+    T/(2pi)=0.900 (delta=0.6283): mean ticks = 0.7466 (B2123=1.25) [nodes=166]
+    T/(2pi)=0.990 (delta=0.0628): mean ticks = 1.6082 (B2123=2.11) [nodes=1242]
+    T/(2pi)=0.999 (delta=0.0063): mean ticks = 2.5609 (new asymptotic check) [nodes=9017]
+
+================================================================================
+TRACK C (P-974): CHIRAL-PAIR BLINDNESS ACROSS ALL 6 IRREPS OF S_3 x Z_2
+================================================================================
+  Tested 241 primitive chiral pairs (len 6..12) across ALL 6 irreps of S_3 x Z_2:
+    Mismatches between w and mirror J w J (L<->R): 0 / 241
+    Mismatches between w and reverse rev(w)      : 0 / 241
+    Exact algebraic reason: every character of S_3 x Z_2 depends ONLY on (det, conjugacy class in S_3),
+    and both J-conjugation (M -> J M J) and transposition (M -> M^T) preserve det AND conjugacy class in S_3!
+
+ALL A2-P974-S3-AND-CONES CHECKS COMPLETE.
