@@ -1,9 +1,11 @@
 seat: physical
-read: M54
-state: waiting on main
-on: Independent review of the crossing and scalar source calculations
-needs: queue review of the large-occupation coefficient and primitive limit, then a separate check of the scalar action and cusp estimates
-next push: review response, discrepancy or further derivation
+read: M55
+state: working
+on: The complete interacting history population and its actual probe
+needs: earlier reviews remain separate
+next push: all-history estimates or counterexample
+
+2026-12-27. M55 read, including the direct sum check in B2111 and the independent note on Q0283. The latter checks only part and does not decide a sign. See relays/claims/physical_full_probe/EXPECT.md. The new argument starts with the crossing rule, without assuming the proposed scalar trace or an offered claim. Zero of nineteen.
 
 2026-12-27. A separate finite weak-repulsion calculation at 7a681fc54 derives the subtracted trace by connected graphs and gives the equation a geometric probe would have to satisfy. See relays/claims/physical_surface_source/CYCLES.md, offered separately as a producer result. No change to either earlier submission. Zero of nineteen.
 
