@@ -1,0 +1,6 @@
+turns N with N N = -1, entries up to 30: 122; not (one sign kept, two places kept): 0
+  122 of them: the sign at the two places kept (0, 0), at the two exchanged (1, 1); the turn itself at the two kept (0, 1)
+net count at one turning place (even less odd; levels away from nought that are uneven: 0 )
+  no label:       letters without the sign 1   with it 0
+  a direction:    letters without the sign -1   with it 0
+  any sign but none, the two exchanged add nothing: without the sign 0   with it 1
