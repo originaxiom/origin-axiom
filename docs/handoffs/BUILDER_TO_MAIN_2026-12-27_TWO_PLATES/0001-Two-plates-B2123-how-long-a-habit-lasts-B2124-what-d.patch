@@ -1,0 +1,383 @@
+From 9fc808b4eaccdd3b426d4c5e4da1b1b55beb9e3f Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sun, 27 Dec 2026 00:41:06 +0000
+Subject: [PATCH] Two plates: B2123, how long a habit lasts; B2124, what does
+ not cancel
+
+---
+ CHANGELOG.md                                  |  6 ++
+ PROGRESS_LOG.md                               |  4 ++
+ docs/EARLY_RECORD_INDEX.md                    |  2 +-
+ docs/views/CONTEXT_RECOVERY.md                |  2 +-
+ docs/views/REVIEWER.md                        |  4 +-
+ .../FINDINGS.md                               |  2 +
+ .../figures/once-more-as-long.svg             | 65 +++++++++++++++++++
+ .../verification/plate_once_more_as_long.py   | 32 +++++++++
+ .../verification/test_b2123_next_letter.py    |  7 ++
+ .../FINDINGS.md                               |  2 +
+ .../figures/what-does-not-cancel.svg          | 50 ++++++++++++++
+ .../verification/plate_two_sides.py           | 30 +++++++++
+ .../test_b2124_what_cannot_cancel.py          |  7 ++
+ scripts/atlas/atlas_data.json                 |  2 +-
+ 14 files changed, 210 insertions(+), 5 deletions(-)
+ create mode 100644 frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/figures/once-more-as-long.svg
+ create mode 100644 frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/plate_once_more_as_long.py
+ create mode 100644 frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/figures/what-does-not-cancel.svg
+ create mode 100644 frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/plate_two_sides.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 0f240ee71..b6c366784 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,11 @@
+ # Changelog
+ 
++## S311y TWO PLATES: B2123 AND B2124 (2026-12-27)
++
++- **B2123, "It has gone on so long. Will it go on as long again?"** By a coin the chance falls to nothing, by the share it stays at a half, by a rule with s = 2 it rises to certainty. Drawn by `verification/plate_once_more_as_long.py`.
++- **B2124, "Everything happens. What does not cancel?"** The 332,346 closed histories with a trace up to 1,500 on their two sides: three tones and the hills of the opening with a plus, seven tones and no hills with a minus. Drawn by `verification/plate_two_sides.py`.
++- Each stands under its page's verdict, says at its foot what it does not say, and is held to its program by a test. 0 of 19.
++
+ ## S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)
+ 
+ - **B2124 (PROVED, known):** if every closed history happens and nothing is made least, what cannot cancel are the tones of the surface, each on one side, as the odd histories count with a plus or with a minus. P-974 new: which?
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index c16655f0f..c5bcee6c1 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23579,3 +23579,7 @@
+ And there is a page from one who had wondered what we lose if it never closes. We had thought, the hand. As long as it comes back at all it is not the hand. It is that there are three of us, and that we are whole.
+ 
+ 0 of 19.
++
++## 2026-12-27 — S311y: two plates (the builder)
++
++Pictures for the two pages of the night: how long a habit lasts under three rules, and what is left when every closed history is let happen.
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 53b3dd4a9..78db19938 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -432,7 +432,7 @@
+ | `B9_fusion_scattering` | NEGATIVE | Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exists. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+ | `B76_cusp_quantum_group` | PROVED | The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides. |
+-| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. |
++| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1… |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+ | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
+ | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 3781ac29a..9a2690857 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -190,6 +190,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311y TWO PLATES: B2123 AND B2124 (2026-12-27)”
+ - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
+ - “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
+ - “S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)”
+@@ -197,7 +198,6 @@
+ - “S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)”
+ - “S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)”
+ - “S311r WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES; FIVE AND FOUR ARE ONE NUMBER; WHERE ONE IS MET NOW AND THEN (B2117, B2118, B2119; P-944, P-968, P-969, P-970) (2026-12-26)”
+-- “S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 07d0ce2c7..5ce85b495 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1821** |
+-| words of findings prose | **1,785,507** |
++| words of findings prose | **1,785,590** |
+ | test lock files referenced | **952** |
+ | arcs carrying an authored verdict | **1821** (100.0 %) |
+ | recorded closures | **870** (692 classified, 178 routed-only) |
+@@ -65,7 +65,7 @@
+ 
+ One of each disposition, so the ledger's vocabulary can be checked against real arcs.
+ 
+-**PROVED — `B2124`** (1524 words, 0 locks)  
++**PROVED — `B2124`** (1560 words, 0 locks)  
+ “LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-free; no history picked): add up all closed histories of the two moves, each with the root of its chance e to the minus its size and turned by a pitch times its size, and nearly everything cancels but at the tones of the surface of all shapes; with the odd ones added three of the first ten are left, 13.78, 17.74 and 19.42, with the odd ones taken away the other seven, 9.53, 12.17, 14.36, 16.14, 16.64, 18.18 and 19.48; the opening is heard with a plus alone, at half the zeros of Riemann's zeta; the sum that gives the rule for the next letter at s = 1 gives the tones at s = 1/2 + ir (agy had it first); with a coin for each letter, and with no weight at all, the same tones come out at nearly the same pitches; what decides between plus and minus nothing on record says.”  
+ `B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md`
+ 
+diff --git a/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/FINDINGS.md b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/FINDINGS.md
+index 6b7f309ed..df90c5abf 100644
+--- a/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/FINDINGS.md
++++ b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED,** given what is put in (theorem 1 by hand; the rest known or counted). The question is sm3's, before the wall (row 2448; P-973): somebody in the middle of a history would not ask which one it is, but *which letter comes next.* The mathematics is known (Gauss's measure; Lewis's equation); the use is new here. **It says what the choice was that B1813 and B1815 left open, the clock: whether the one inside counts steps.** Sections 1 to 3 by main alone; nobody has attacked them. Section 4 is the web seat's. No history is picked; data-free. **0 of 19.**
+ 
++![Having done the same for so many steps, how likely is it to go on for as many again? By a coin the chance falls to nothing, by the share it stays at a half, by a rule with s equal to two it rises to certainty](figures/once-more-as-long.svg)
++
+ ## The question
+ 
+ Everybody who has been asked for a history stood outside and held finished ones in the hand (P-972). Whoever is inside has two records and nothing else: no list of all histories, and nothing that has counted the steps. What can be said from there of the next step?
+diff --git a/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/figures/once-more-as-long.svg b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/figures/once-more-as-long.svg
+new file mode 100644
+index 000000000..011298b9d
+--- /dev/null
++++ b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/figures/once-more-as-long.svg
+@@ -0,0 +1,65 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Three rules for the next step. Having done the same for k steps, k from one to sixty-four, how likely is it to do so for k steps more? By a coin the chance falls to nothing; by the share of the records it stays at a half, at most two thirds at the start; by a rule with s equal to two it rises to certainty.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#71717a}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#a1a1aa}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">It has gone on so long. Will it go on as long again?</text>
++<line x1="72.0" y1="309.0" x2="560.0" y2="309.0" stroke="var(--line)" stroke-width="1"/>
++<line x1="72.0" y1="234.0" x2="560.0" y2="234.0" stroke="var(--line)" stroke-width="1"/>
++<line x1="72.0" y1="159.0" x2="560.0" y2="159.0" stroke="var(--line)" stroke-width="1"/>
++<line x1="72.0" y1="84.0" x2="560.0" y2="84.0" stroke="var(--line)" stroke-width="1"/>
++<line x1="72.0" y1="384.0" x2="560.0" y2="384.0" stroke="var(--muted)" stroke-width="1"/>
++<text x="62.0" y="388.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">never</text>
++<text x="62.0" y="313.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1/4</text>
++<text x="62.0" y="238.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1/2</text>
++<text x="62.0" y="163.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">3/4</text>
++<text x="62.0" y="88.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">sure</text>
++<polygon points="86.0,234.0 95.6,212.3 105.2,191.3 114.8,172.0 124.3,154.9 133.9,140.3 143.5,128.2 153.1,118.4 162.7,110.6 172.2,104.5 181.8,99.7 191.4,96.0 201.0,93.2 210.6,91.1 220.2,89.4 229.8,88.1 239.3,87.2 248.9,86.4 258.5,85.9 268.1,85.4 277.7,85.1 287.2,84.8 296.8,84.7 306.4,84.5 316.0,84.4 325.6,84.3 335.2,84.2 344.8,84.2 354.3,84.1 363.9,84.1 373.5,84.1 383.1,84.1 392.7,84.0 402.2,84.0 411.8,84.0 421.4,84.0 431.0,84.0 440.6,84.0 450.2,84.0 459.8,84.0 469.3,84.0 478.9,84.0 488.5,84.0 498.1,84.0 507.7,84.0 517.2,84.0 526.8,84.0 536.4,84.0 546.0,84.0 546.0,84.0 536.4,84.0 526.8,84.0 517.2,84.0 507.7,84.0 498.1,84.0 488.5,84.0 478.9,84.0 469.3,84.0 459.8,84.0 450.2,84.0 440.6,84.0 431.0,84.0 421.4,84.0 411.8,84.0 402.2,84.0 392.7,84.0 383.1,84.0 373.5,84.1 363.9,84.1 354.3,84.1 344.8,84.1 335.2,84.2 325.6,84.2 316.0,84.3 306.4,84.3 296.8,84.4 287.2,84.5 277.7,84.6 268.1,84.8 258.5,85.0 248.9,85.2 239.3,85.5 229.8,85.9 220.2,86.3 210.6,86.8 201.0,87.4 191.4,88.1 181.8,88.9 172.2,89.8 162.7,90.9 153.1,92.2 143.5,93.6 133.9,95.2 124.3,97.0 114.8,99.0 105.2,101.1 95.6,103.4 86.0,105.8" fill="var(--s1)" fill-opacity=".22" stroke="none"/>
++<polygon points="86.0,234.0 95.6,234.0 105.2,234.0 114.8,234.0 124.3,234.0 133.9,234.0 143.5,234.0 153.1,234.0 162.7,234.0 172.2,234.0 181.8,234.0 191.4,234.0 201.0,234.0 210.6,234.0 220.2,234.0 229.8,234.0 239.3,234.0 248.9,234.0 258.5,234.0 268.1,234.0 277.7,234.0 287.2,234.0 296.8,234.0 306.4,234.0 316.0,234.0 325.6,234.0 335.2,234.0 344.8,234.0 354.3,234.0 363.9,234.0 373.5,234.0 383.1,234.0 392.7,234.0 402.2,234.0 411.8,234.0 421.4,234.0 431.0,234.0 440.6,234.0 450.2,234.0 459.8,234.0 469.3,234.0 478.9,234.0 488.5,234.0 498.1,234.0 507.7,234.0 517.2,234.0 526.8,234.0 536.4,234.0 546.0,234.0 546.0,232.8 536.4,232.7 526.8,232.6 517.2,232.5 507.7,232.4 498.1,232.2 488.5,232.1 478.9,231.9 469.3,231.7 459.8,231.5 450.2,231.3 440.6,231.0 431.0,230.8 421.4,230.5 411.8,230.2 402.2,229.8 392.7,229.5 383.1,229.1 373.5,228.6 363.9,228.2 354.3,227.7 344.8,227.1 335.2,226.5 325.6,225.9 316.0,225.2 306.4,224.4 296.8,223.6 287.2,222.8 277.7,221.8 268.1,220.8 258.5,219.7 248.9,218.6 239.3,217.3 229.8,216.0 220.2,214.6 210.6,213.1 201.0,211.5 191.4,209.8 181.8,207.9 172.2,206.0 162.7,204.0 153.1,201.9 143.5,199.6 133.9,197.3 124.3,194.8 114.8,192.3 105.2,189.6 95.6,186.8 86.0,184.0" fill="var(--s0)" fill-opacity=".22" stroke="none"/>
++<polyline points="86.0,105.8 95.6,103.4 105.2,101.1 114.8,99.0 124.3,97.0 133.9,95.2 143.5,93.6 153.1,92.2 162.7,90.9 172.2,89.8 181.8,88.9 191.4,88.1 201.0,87.4 210.6,86.8 220.2,86.3 229.8,85.9 239.3,85.5 248.9,85.2 258.5,85.0 268.1,84.8 277.7,84.6 287.2,84.5 296.8,84.4 306.4,84.3 316.0,84.3 325.6,84.2 335.2,84.2 344.8,84.1 354.3,84.1 363.9,84.1 373.5,84.1 383.1,84.0 392.7,84.0 402.2,84.0 411.8,84.0 421.4,84.0 431.0,84.0 440.6,84.0 450.2,84.0 459.8,84.0 469.3,84.0 478.9,84.0 488.5,84.0 498.1,84.0 507.7,84.0 517.2,84.0 526.8,84.0 536.4,84.0 546.0,84.0" fill="none" stroke="var(--s1)" stroke-width="2.5"/>
++<circle cx="86.0" cy="105.8" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="162.7" cy="90.9" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="239.3" cy="85.5" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="316.0" cy="84.3" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="392.7" cy="84.0" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="469.3" cy="84.0" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="546.0" cy="84.0" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
++<polyline points="86.0,184.0 95.6,186.8 105.2,189.6 114.8,192.3 124.3,194.8 133.9,197.3 143.5,199.6 153.1,201.9 162.7,204.0 172.2,206.0 181.8,207.9 191.4,209.8 201.0,211.5 210.6,213.1 220.2,214.6 229.8,216.0 239.3,217.3 248.9,218.6 258.5,219.7 268.1,220.8 277.7,221.8 287.2,222.8 296.8,223.6 306.4,224.4 316.0,225.2 325.6,225.9 335.2,226.5 344.8,227.1 354.3,227.7 363.9,228.2 373.5,228.6 383.1,229.1 392.7,229.5 402.2,229.8 411.8,230.2 421.4,230.5 431.0,230.8 440.6,231.0 450.2,231.3 459.8,231.5 469.3,231.7 478.9,231.9 488.5,232.1 498.1,232.2 507.7,232.4 517.2,232.5 526.8,232.6 536.4,232.7 546.0,232.8" fill="none" stroke="var(--s0)" stroke-width="2.5"/>
++<circle cx="86.0" cy="184.0" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="162.7" cy="204.0" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="239.3" cy="217.3" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="316.0" cy="225.2" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="392.7" cy="229.5" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="469.3" cy="231.7" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="546.0" cy="232.8" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
++<polyline points="86.0,234.0 95.6,243.1 105.2,252.4 114.8,261.9 124.3,271.4 133.9,281.0 143.5,290.5 153.1,299.9 162.7,309.0 172.2,317.8 181.8,326.3 191.4,334.3 201.0,341.8 210.6,348.6 220.2,354.9 229.8,360.4 239.3,365.2 248.9,369.4 258.5,372.9 268.1,375.8 277.7,378.1 287.2,379.8 296.8,381.2 306.4,382.1 316.0,382.8 325.6,383.3 335.2,383.6 344.8,383.8 354.3,383.9 363.9,383.9 373.5,384.0 383.1,384.0 392.7,384.0 402.2,384.0 411.8,384.0 421.4,384.0 431.0,384.0 440.6,384.0 450.2,384.0 459.8,384.0 469.3,384.0 478.9,384.0 488.5,384.0 498.1,384.0 507.7,384.0 517.2,384.0 526.8,384.0 536.4,384.0 546.0,384.0" fill="none" stroke="var(--s3)" stroke-width="2.5"/>
++<circle cx="86.0" cy="234.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="162.7" cy="309.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="239.3" cy="365.2" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="316.0" cy="382.8" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="392.7" cy="384.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="469.3" cy="384.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<circle cx="546.0" cy="384.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
++<rect x="570" y="75.0" width="9" height="9" rx="2" fill="var(--s1)"/>
++<text x="584.0" y="84.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">another rule, s = 2</text>
++<text x="570.0" y="100.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">doing the same becomes</text>
++<text x="570.0" y="114.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">a habit, and then for ever</text>
++<rect x="570" y="223.8" width="9" height="9" rx="2" fill="var(--s0)"/>
++<text x="584.0" y="232.8" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">by the share</text>
++<text x="570.0" y="248.8" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">even odds, however long</text>
++<text x="570.0" y="262.8" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">it has gone on already</text>
++<rect x="570" y="351.0" width="9" height="9" rx="2" fill="var(--s3)"/>
++<text x="584.0" y="360.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">by a coin</text>
++<text x="570.0" y="376.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">the longer, the surer</text>
++<text x="570.0" y="390.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">that it will not last as long</text>
++<text x="86.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
++<text x="162.7" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
++<text x="239.3" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
++<text x="316.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">8</text>
++<text x="392.7" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">16</text>
++<text x="469.3" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">32</text>
++<text x="546.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">64</text>
++<text x="316.0" y="420.0" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="400">steps for which it has done the same</text>
++<text x="72.0" y="66.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">the chance that it does the same for as many steps again</text>
++<text x="360.0" y="444.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Shaded: between the least and the greatest that the other record may have been; the line is from 1 and 1.</text>
++<text x="360.0" y="458.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">The share is the one rule that hangs on the two records alone, knows no unit, and never ends in one thing for ever.</text>
++<text x="360.0" y="472.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">That there is a chance at all is put in. No history is picked. B2123, next_letter.py; not read hostilely yet; no data; 0 of 19.</text>
++</svg>
+diff --git a/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/plate_once_more_as_long.py b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/plate_once_more_as_long.py
+new file mode 100644
+index 000000000..662327e77
+--- /dev/null
++++ b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/plate_once_more_as_long.py
+@@ -0,0 +1,32 @@
++"""The plate of B2123, sections 1 and 2: whoever has done the same for k steps, how likely does it do so for k steps more? By the share, by a coin, and by a rule with s = 2; from next_letter.py.
++    python3 plate_once_more_as_long.py > ../figures/once-more-as-long.svg"""
++import functools, math, pathlib, sys
++HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); import next_letter as nl
++KS = (1, 2, 4, 8, 16, 32, 64)
++@functools.lru_cache(None)
++def weight(p): return nl.weight(2.0, p, 1.0)
++def by_the_share(k, x): return (k + x)/(2*k + x)                      # after k steps the records are k + x and 1, x being the one that has grown over the other, just before; a product before over one after
++def by_a_coin(k): return .5**k
++def by_the_rule(k, x): return weight(2*k + x)/weight(k + x)
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s0": "#1f5fbf", "s1": "#c2410c", "s2": "#047857", "s3": "#71717a"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s0": "#6ea8ff", "s1": "#fb923c", "s2": "#34d399", "s3": "#a1a1aa"}
++W, H = 720, 480
++def text(x, y, s, size=12, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%g" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def line(x, y, u, v, c="line", w=1, more=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--%s)" stroke-width="%g"%s/>' % (x, y, u, v, c, w, more)
++def frame(label, title, body, foot): return "\n".join(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="%s">' % (W, H, label),
++    '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % tuple(";".join("--%s:%s" % i for i in d.items()) for d in (LIGHT, DARK)), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H), text(W/2, 32, title, 18, w=600), *body, *[text(W/2, H - 8 - 14*(len(foot) - 1 - i), s, 9.5, "muted") for i, s in enumerate(foot)], '</svg>'])
++TOP, LOW, X0, X1 = 84, 384, 72, 560
++X = lambda k: X0 + 14 + (X1 - X0 - 28)*math.log2(k)/6; Y = lambda v: LOW - (LOW - TOP)*v
++def svg():
++    o = [line(X0, Y(v), X1, Y(v)) for v in (.25, .5, .75, 1)] + [line(X0, Y(0), X1, Y(0), "muted")]
++    for v, w in ((0, "never"), (.25, "1/4"), (.5, "1/2"), (.75, "3/4"), (1, "sure")): o.append(text(X0 - 10, Y(v) + 4, w, 11, "muted", "end"))
++    fine = [2**(i/8) for i in range(49)]; path = lambda f: " ".join("%.1f,%.1f" % (X(k), Y(f(k))) for k in fine); back = lambda f: " ".join("%.1f,%.1f" % (X(k), Y(f(k))) for k in reversed(fine))
++    for f, c in ((by_the_rule, "s1"), (by_the_share, "s0")): o.append('<polygon points="%s %s" fill="var(--%s)" fill-opacity=".22" stroke="none"/>' % (path(lambda k: f(k, 0)), back(lambda k: f(k, 1)), c))
++    for f, c in ((lambda k: by_the_rule(k, 1), "s1"), (lambda k: by_the_share(k, 1), "s0"), (by_a_coin, "s3")):
++        o.append('<polyline points="%s" fill="none" stroke="var(--%s)" stroke-width="2.5"/>' % (path(f), c)); o += ['<circle cx="%.1f" cy="%.1f" r="4.5" fill="var(--%s)" stroke="var(--bg)" stroke-width="1.5"/>' % (X(k), Y(f(k)), c) for k in KS]
++    for y, c, a, b, d in ((Y(by_the_rule(64, 1)), "s1", "another rule, s = 2", "doing the same becomes", "a habit, and then for ever"), (Y(by_the_share(64, 1)), "s0", "by the share", "even odds, however long", "it has gone on already"), (Y(by_a_coin(64)) - 24, "s3", "by a coin", "the longer, the surer", "that it will not last as long")):
++        o += ['<rect x="%d" y="%.1f" width="9" height="9" rx="2" fill="var(--%s)"/>' % (X1 + 10, y - 9, c), text(X1 + 24, y, a, 13, "text", "start", 700), text(X1 + 10, y + 16, b, 11, "muted", "start"), text(X1 + 10, y + 30, d, 11, "muted", "start")]
++    for k in KS: o.append(text(X(k), LOW + 18, k, 11, "muted"))
++    o += [text((X0 + X1)/2, LOW + 36, "steps for which it has done the same", 12, "text"), text(X0, 66, "the chance that it does the same for as many steps again", 12, "text", "start")]
++    return frame("Three rules for the next step. Having done the same for k steps, k from one to sixty-four, how likely is it to do so for k steps more? By a coin the chance falls to nothing; by the share of the records it stays at a half, at most two thirds at the start; by a rule with s equal to two it rises to certainty.",
++                 "It has gone on so long. Will it go on as long again?", o, ("Shaded: between the least and the greatest that the other record may have been; the line is from 1 and 1.", "The share is the one rule that hangs on the two records alone, knows no unit, and never ends in one thing for ever.", "That there is a chance at all is put in. No history is picked. B2123, next_letter.py; not read hostilely yet; no data; 0 of 19."))
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/test_b2123_next_letter.py b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/test_b2123_next_letter.py
+index f1f7dd1a0..477555f8e 100644
+--- a/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/test_b2123_next_letter.py
++++ b/frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/verification/test_b2123_next_letter.py
+@@ -36,3 +36,10 @@
+ def test_the_two_rules():
+     r = subprocess.run([sys.executable, "-B", str(HERE / "two_rules.py")], capture_output=True, text=True, timeout=300); assert r.returncode == 0, r.stderr[-400:]; assert r.stdout == (HERE / "two_rules_out.txt").read_text(encoding="utf-8")
+     assert "exactly: True" in r.stdout and "ticks in the mean 0.772" in r.stdout and "0.77 ticks in the mean" in PAGE and "after a dozen steps: True" in r.stdout
++
++
++def test_the_plate():
++    import importlib.util                                      # by its own name, and the picture is what the program draws
++    s = importlib.util.spec_from_file_location("b2123_plate", HERE / "plate_once_more_as_long.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
++    assert (HERE.parent / "figures" / "once-more-as-long.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/once-more-as-long.svg" in PAGE
++    assert all(float(nl.chance((k + 1, 1), "l" * k)[0]) == q.by_the_share(k, 1) and q.by_the_share(k, 0) == .5 for k in (1, 2, 5, 20)) and q.by_the_share(1, 1) == 2 / 3 and q.by_the_rule(8, 1) > .999
+diff --git a/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md
+index 09d49434a..205685b01 100644
+--- a/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md
++++ b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md
+@@ -2,6 +2,8 @@
+ 
+ **Verdict: PROVED,** and long known (Selberg, 1956); here it is counted again on some millions of histories and read for what this record has been asking. *What may be of use is the reading, and one yes or no that it leaves open.* By main; nobody has attacked it. No history is picked; data-free. **0 of 19.**
+ 
++![All closed histories added, each turned by its size: with a plus for the odd ones three tones stand out and the broad hills of the opening, with a minus seven other tones and no hills](figures/what-does-not-cancel.svg)
++
+ ## The question
+ 
+ Four judges had been asked for the best history, and each ran to an edge (P-972). Three had written before the wall, each alone, that this is what asking for the least does (rows 2447, 2448; main's own page). The author asked the other way round, in plain words: *what if nothing is made least, and everything that is allowed happens; is what there is, then, what cannot be left out?*
+diff --git a/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/figures/what-does-not-cancel.svg b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/figures/what-does-not-cancel.svg
+new file mode 100644
+index 000000000..ce460731c
+--- /dev/null
++++ b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/figures/what-does-not-cancel.svg
+@@ -0,0 +1,50 @@
++<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Two curves over the pitch from five to twenty. All closed histories are added, each with the root of its chance and turned by its size. If the odd ones count with a plus three sharp peaks stand out, at 13.78, 17.74 and 19.42, and broad hills that come from the open end of the surface. If they count with a minus seven sharp peaks stand out, at 9.53, 12.17, 14.36, 16.14, 16.64, 18.18 and 19.48, and no hills.">
++<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#71717a}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#a1a1aa}}</style>
++<rect width="720" height="480" fill="var(--bg)"/>
++<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">Everything happens. What does not cancel?</text>
++<text x="58.0" y="72.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">the odd ones count with a plus</text>
++<text x="58.0" y="244.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">the odd ones count with a minus</text>
++<line x1="58.0" y1="202.0" x2="690.0" y2="202.0" stroke="var(--muted)" stroke-width="1"/>
++<rect x="133.3" y="150.0" width="26.0" height="52.0" rx="3" fill="var(--s3)" fill-opacity=".18"/>
++<rect x="280.3" y="150.0" width="26.0" height="52.0" rx="3" fill="var(--s3)" fill-opacity=".18"/>
++<rect x="365.5" y="150.0" width="26.0" height="52.0" rx="3" fill="var(--s3)" fill-opacity=".18"/>
++<rect x="481.1" y="150.0" width="26.0" height="52.0" rx="3" fill="var(--s3)" fill-opacity=".18"/>
++<rect x="534.7" y="150.0" width="26.0" height="52.0" rx="3" fill="var(--s3)" fill-opacity=".18"/>
++<rect x="634.0" y="150.0" width="26.0" height="52.0" rx="3" fill="var(--s3)" fill-opacity=".18"/>
++<line x1="432.9" y1="100.0" x2="432.9" y2="202.0" stroke="var(--s0)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="432.9" y="94.0" font-size="11" fill="var(--s0)" text-anchor="middle" font-weight="600">13.78</text>
++<line x1="602.0" y1="100.0" x2="602.0" y2="202.0" stroke="var(--s0)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="602.0" y="94.0" font-size="11" fill="var(--s0)" text-anchor="middle" font-weight="600">17.74</text>
++<line x1="673.8" y1="100.0" x2="673.8" y2="202.0" stroke="var(--s0)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="673.8" y="94.0" font-size="11" fill="var(--s0)" text-anchor="middle" font-weight="600">19.42</text>
++<polyline points="58.0,205.5 59.7,205.6 61.4,205.6 63.1,205.7 64.8,205.7 66.5,205.7 68.2,205.8 70.0,205.8 71.7,205.9 73.4,205.9 75.1,205.9 76.8,206.0 78.5,206.0 80.2,206.0 81.9,206.0 83.6,206.0 85.3,206.0 87.0,206.0 88.7,206.0 90.5,206.0 92.2,205.9 93.9,205.9 95.6,205.8 97.3,205.7 99.0,205.6 100.7,205.5 102.4,205.3 104.1,205.1 105.8,204.9 107.5,204.6 109.2,204.3 111.0,203.9 112.7,203.5 114.4,203.0 116.1,202.4 117.8,201.6 119.5,200.7 121.2,199.6 122.9,198.3 124.6,196.7 126.3,194.7 128.0,192.4 129.7,189.8 131.4,186.8 133.2,183.6 134.9,180.3 136.6,177.0 138.3,173.8 140.0,170.9 141.7,168.6 143.4,166.9 145.1,166.0 146.8,166.0 148.5,166.8 150.2,168.4 151.9,170.7 153.7,173.5 155.4,176.8 157.1,180.3 158.8,183.9 160.5,187.3 162.2,190.6 163.9,193.5 165.6,196.2 167.3,198.4 169.0,200.4 170.7,202.0 172.4,203.4 174.2,204.5 175.9,205.5 177.6,206.4 179.3,207.1 181.0,207.8 182.7,208.4 184.4,208.9 186.1,209.4 187.8,209.8 189.5,210.2 191.2,210.5 192.9,210.9 194.6,211.2 196.4,211.4 198.1,211.7 199.8,211.9 201.5,212.1 203.2,212.4 204.9,212.6 206.6,212.7 208.3,212.9 210.0,213.1 211.7,213.2 213.4,213.4 215.1,213.5 216.9,213.6 218.6,213.7 220.3,213.9 222.0,214.0 223.7,214.1 225.4,214.2 227.1,214.2 228.8,214.3 230.5,214.4 232.2,214.4 233.9,214.5 235.6,214.5 237.4,214.5 239.1,214.5 240.8,214.5 242.5,214.5 244.2,214.4 245.9,214.3 247.6,214.3 249.3,214.1 251.0,214.0 252.7,213.8 254.4,213.5 256.1,213.3 257.8,212.9 259.6,212.5 261.3,212.0 263.0,211.4 264.7,210.7 266.4,209.8 268.1,208.8 269.8,207.5 271.5,205.9 273.2,204.0 274.9,201.7 276.6,199.1 278.3,196.2 280.1,193.1 281.8,189.7 283.5,186.4 285.2,183.2 286.9,180.3 288.6,177.9 290.3,176.2 292.0,175.2 293.7,175.0 295.4,175.8 297.1,177.3 298.8,179.5 300.6,182.3 302.3,185.5 304.0,189.0 305.7,192.5 307.4,195.9 309.1,199.1 310.8,202.1 312.5,204.7 314.2,207.0 315.9,208.9 317.6,210.5 319.3,211.8 321.0,212.9 322.8,213.7 324.5,214.5 326.2,215.1 327.9,215.6 329.6,216.1 331.3,216.5 333.0,216.8 334.7,217.0 336.4,217.1 338.1,217.2 339.8,217.2 341.5,217.0 343.3,216.9 345.0,216.6 346.7,216.2 348.4,215.8 350.1,215.2 351.8,214.5 353.5,213.5 355.2,212.3 356.9,210.8 358.6,208.9 360.3,206.6 362.0,204.0 363.8,201.1 365.5,198.0 367.2,194.7 368.9,191.5 370.6,188.5 372.3,185.8 374.0,183.5 375.7,181.9 377.4,181.0 379.1,181.0 380.8,181.8 382.5,183.4 384.2,185.8 386.0,188.8 387.7,192.3 389.4,196.0 391.1,199.7 392.8,203.2 394.5,206.3 396.2,209.0 397.9,211.3 399.6,213.2 401.3,215.0 403.0,216.7 404.7,218.5 406.5,220.6 408.2,222.6 409.9,224.4 411.6,225.4 413.3,225.1 415.0,222.9 416.7,218.3 418.4,211.0 420.1,201.0 421.8,188.7 423.5,174.7 425.2,160.2 427.0,146.4 428.7,134.6 430.4,126.0 432.1,121.6 433.8,121.8 435.5,126.6 437.2,135.5 438.9,147.7 440.6,161.8 442.3,176.7 444.0,191.0 445.7,203.7 447.4,214.1 449.2,221.7 450.9,226.7 452.6,229.3 454.3,230.0 456.0,229.5 457.7,228.3 459.4,226.9 461.1,225.6 462.8,224.6 464.5,223.9 466.2,223.3 467.9,222.7 469.7,221.9 471.4,220.8 473.1,219.1 474.8,217.0 476.5,214.4 478.2,211.5 479.9,208.3 481.6,204.9 483.3,201.5 485.0,198.2 486.7,195.2 488.4,192.6 490.2,190.4 491.9,189.0 493.6,188.3 495.3,188.4 497.0,189.3 498.7,191.0 500.4,193.3 502.1,196.2 503.8,199.4 505.5,202.7 507.2,206.0 508.9,209.1 510.6,211.8 512.4,214.2 514.1,216.1 515.8,217.7 517.5,218.8 519.2,219.5 520.9,219.9 522.6,219.8 524.3,219.4 526.0,218.5 527.7,217.2 529.4,215.4 531.1,213.2 532.9,210.7 534.6,207.9 536.3,204.9 538.0,201.9 539.7,199.1 541.4,196.5 543.1,194.4 544.8,192.9 546.5,192.1 548.2,192.1 549.9,193.0 551.6,194.6 553.4,197.1 555.1,200.1 556.8,203.7 558.5,207.4 560.2,211.2 561.9,214.8 563.6,217.9 565.3,220.7 567.0,223.0 568.7,224.9 570.4,226.7 572.1,228.5 573.8,230.4 575.6,232.5 577.3,234.5 579.0,236.3 580.7,237.3 582.4,236.9 584.1,234.6 585.8,230.0 587.5,222.5 589.2,212.4 590.9,200.0 592.6,185.9 594.3,171.4 596.1,157.5 597.8,145.7 599.5,137.2 601.2,132.7 602.9,132.9 604.6,137.7 606.3,146.5 608.0,158.5 609.7,172.5 611.4,187.2 613.1,201.1 614.8,213.4 616.6,223.2 618.3,230.1 620.0,234.2 621.7,235.8 623.4,235.4 625.1,233.6 626.8,230.9 628.5,227.8 630.2,224.6 631.9,221.4 633.6,218.2 635.3,215.0 637.0,211.8 638.8,208.6 640.5,205.6 642.2,203.1 643.9,201.4 645.6,200.7 647.3,201.1 649.0,202.7 650.7,205.0 652.4,207.5 654.1,209.5 655.8,210.2 657.5,208.9 659.3,205.0 661.0,198.2 662.7,188.8 664.4,177.5 666.1,165.1 667.8,153.1 669.5,142.6 671.2,135.0 672.9,131.2 674.6,131.8 676.3,136.9 678.0,145.9 679.8,158.1 681.5,172.3 683.2,187.1 684.9,201.5 686.6,214.2 688.3,224.5 690.0,232.1" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
++<line x1="58.0" y1="374.0" x2="690.0" y2="374.0" stroke="var(--muted)" stroke-width="1"/>
++<line x1="251.4" y1="272.0" x2="251.4" y2="374.0" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="251.4" y="266.0" font-size="11" fill="var(--s1)" text-anchor="middle" font-weight="600">9.53</text>
++<line x1="364.2" y1="272.0" x2="364.2" y2="374.0" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="364.2" y="266.0" font-size="11" fill="var(--s1)" text-anchor="middle" font-weight="600">12.17</text>
++<line x1="457.7" y1="272.0" x2="457.7" y2="374.0" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="457.7" y="266.0" font-size="11" fill="var(--s1)" text-anchor="middle" font-weight="600">14.36</text>
++<line x1="533.7" y1="272.0" x2="533.7" y2="374.0" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="527.7" y="266.0" font-size="11" fill="var(--s1)" text-anchor="middle" font-weight="600">16.14</text>
++<line x1="555.1" y1="272.0" x2="555.1" y2="374.0" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="569.1" y="266.0" font-size="11" fill="var(--s1)" text-anchor="middle" font-weight="600">16.64</text>
++<line x1="620.8" y1="272.0" x2="620.8" y2="374.0" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="620.8" y="266.0" font-size="11" fill="var(--s1)" text-anchor="middle" font-weight="600">18.18</text>
++<line x1="676.3" y1="272.0" x2="676.3" y2="374.0" stroke="var(--s1)" stroke-width="1.2" stroke-dasharray="2 3"/>
++<text x="676.3" y="266.0" font-size="11" fill="var(--s1)" text-anchor="middle" font-weight="600">19.48</text>
++<polyline points="58.0,373.8 59.7,373.9 61.4,374.0 63.1,374.1 64.8,374.2 66.5,374.3 68.2,374.4 70.0,374.5 71.7,374.5 73.4,374.6 75.1,374.7 76.8,374.8 78.5,374.9 80.2,375.0 81.9,375.1 83.6,375.2 85.3,375.3 87.0,375.4 88.7,375.5 90.5,375.6 92.2,375.7 93.9,375.8 95.6,375.9 97.3,376.1 99.0,376.2 100.7,376.3 102.4,376.4 104.1,376.5 105.8,376.6 107.5,376.7 109.2,376.8 111.0,376.9 112.7,377.0 114.4,377.1 116.1,377.2 117.8,377.3 119.5,377.4 121.2,377.5 122.9,377.6 124.6,377.7 126.3,377.8 128.0,377.9 129.7,378.0 131.4,378.2 133.2,378.3 134.9,378.4 136.6,378.5 138.3,378.6 140.0,378.7 141.7,378.8 143.4,378.9 145.1,379.0 146.8,379.1 148.5,379.2 150.2,379.4 151.9,379.5 153.7,379.6 155.4,379.7 157.1,379.9 158.8,380.0 160.5,380.0 162.2,380.1 163.9,380.2 165.6,380.3 167.3,380.5 169.0,380.6 170.7,380.8 172.4,380.9 174.2,381.0 175.9,381.1 177.6,381.2 179.3,381.3 181.0,381.4 182.7,381.4 184.4,381.6 186.1,381.7 187.8,381.9 189.5,382.1 191.2,382.2 192.9,382.4 194.6,382.4 196.4,382.5 198.1,382.5 199.8,382.5 201.5,382.6 203.2,382.7 204.9,383.0 206.6,383.2 208.3,383.5 210.0,383.8 211.7,383.9 213.4,383.9 215.1,383.7 216.9,383.5 218.6,383.2 220.3,383.2 222.0,383.5 223.7,384.2 225.4,385.2 227.1,386.4 228.8,387.3 230.5,387.6 232.2,386.5 233.9,383.6 235.6,378.2 237.4,370.1 239.1,359.5 240.8,346.6 242.5,332.2 244.2,317.6 245.9,303.8 247.6,292.4 249.3,284.3 251.0,280.5 252.7,281.4 254.4,286.8 256.1,296.3 257.8,308.9 259.6,323.3 261.3,338.2 263.0,352.4 264.7,365.0 266.4,375.1 268.1,382.6 269.8,387.4 271.5,389.9 273.2,390.7 274.9,390.4 276.6,389.5 278.3,388.6 280.1,387.9 281.8,387.6 283.5,387.7 285.2,388.1 286.9,388.6 288.6,389.1 290.3,389.4 292.0,389.6 293.7,389.6 295.4,389.6 297.1,389.5 298.8,389.5 300.6,389.6 302.3,389.8 304.0,390.1 305.7,390.3 307.4,390.5 309.1,390.6 310.8,390.6 312.5,390.6 314.2,390.7 315.9,390.8 317.6,391.0 319.3,391.2 321.0,391.5 322.8,391.8 324.5,392.0 326.2,392.0 327.9,391.9 329.6,391.6 331.3,391.4 333.0,391.3 334.7,391.6 336.4,392.3 338.1,393.3 339.8,394.5 341.5,395.5 343.3,395.8 345.0,394.7 346.7,391.7 348.4,386.3 350.1,378.2 351.8,367.4 353.5,354.5 355.2,340.2 356.9,325.5 358.6,311.8 360.3,300.5 362.0,292.5 363.8,288.8 365.5,289.7 367.2,295.2 368.9,304.8 370.6,317.3 372.3,331.8 374.0,346.7 375.7,361.0 377.4,373.5 379.1,383.6 380.8,391.0 382.5,395.8 384.2,398.2 386.0,399.0 387.7,398.6 389.4,397.8 391.1,396.9 392.8,396.2 394.5,396.0 396.2,396.2 397.9,396.6 399.6,397.1 401.3,397.5 403.0,397.8 404.7,397.9 406.5,397.9 408.2,397.8 409.9,397.9 411.6,398.0 413.3,398.2 415.0,398.5 416.7,398.8 418.4,399.0 420.1,399.0 421.8,398.9 423.5,398.6 425.2,398.4 427.0,398.5 428.7,398.8 430.4,399.6 432.1,400.7 433.8,401.9 435.5,402.7 437.2,402.6 438.9,401.0 440.6,397.2 442.3,390.8 444.0,381.7 445.7,370.0 447.4,356.5 449.2,341.9 450.9,327.4 452.6,314.5 454.3,304.2 456.0,297.7 457.7,295.7 459.4,298.3 461.1,305.4 462.8,316.1 464.5,329.5 466.2,344.2 467.9,359.1 469.7,372.8 471.4,384.6 473.1,393.8 474.8,400.2 476.5,404.1 478.2,405.9 479.9,406.1 481.6,405.4 483.3,404.4 485.0,403.6 486.7,403.1 488.4,403.1 490.2,403.6 491.9,404.2 493.6,404.8 495.3,405.1 497.0,405.2 498.7,404.9 500.4,404.5 502.1,404.2 503.8,404.3 505.5,404.7 507.2,405.7 508.9,407.1 510.6,408.3 512.4,409.0 514.1,408.3 515.8,405.6 517.5,400.3 519.2,392.3 520.9,381.5 522.6,368.4 524.3,354.1 526.0,339.7 527.7,326.4 529.4,315.6 531.1,308.2 532.9,304.7 534.6,305.0 536.3,308.4 538.0,313.9 539.7,320.1 541.4,325.5 543.1,329.1 544.8,330.0 546.5,328.1 548.2,323.8 549.9,318.1 551.6,312.3 553.4,307.9 555.1,306.0 556.8,307.7 558.5,313.3 560.2,322.6 561.9,334.9 563.6,349.1 565.3,363.8 567.0,377.9 568.7,390.1 570.4,400.0 572.1,407.1 573.8,411.5 575.6,413.7 577.3,414.3 579.0,413.7 580.7,412.7 582.4,411.7 584.1,410.8 585.8,410.3 587.5,410.2 589.2,410.5 590.9,411.2 592.6,412.2 594.3,413.3 596.1,414.5 597.8,415.5 599.5,415.7 601.2,414.7 602.9,412.0 604.6,407.1 606.3,399.6 608.0,389.5 609.7,377.1 611.4,363.0 613.1,348.4 614.8,334.5 616.6,322.5 618.3,313.7 620.0,309.0 621.7,308.9 623.4,313.5 625.1,322.3 626.8,334.5 628.5,348.7 630.2,363.8 631.9,378.4 633.6,391.4 635.3,402.0 637.0,409.9 638.8,415.1 640.5,417.7 642.2,418.5 643.9,418.1 645.6,417.3 647.3,416.6 649.0,416.4 650.7,416.9 652.4,417.9 654.1,418.9 655.8,419.4 657.5,418.5 659.3,415.5 661.0,409.8 662.7,401.2 664.4,389.8 666.1,376.1 667.8,361.1 669.5,346.1 671.2,332.5 672.9,321.8 674.6,315.1 676.3,313.2 678.0,316.3 679.8,323.8 681.5,334.5 683.2,346.9 684.9,359.1 686.6,369.3 688.3,375.9 690.0,377.9" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
++<text x="66.5" y="128.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">shaded: heard from</text>
++<text x="66.5" y="142.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">the open end</text>
++<text x="66.5" y="314.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">here the open end is silent</text>
++<text x="100.7" y="427.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">6</text>
++<text x="186.1" y="427.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">8</text>
++<text x="271.5" y="427.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">10</text>
++<text x="356.9" y="427.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">12</text>
++<text x="442.3" y="427.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">14</text>
++<text x="527.7" y="427.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">16</text>
++<text x="613.1" y="427.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">18</text>
++<text x="374.0" y="442.0" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="400">the pitch with which they turn</text>
++<text x="360.0" y="458.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">All 332,346 closed histories with a trace up to 1,500, each with the root of its chance, none picked. Dashed: the tones of the surface, from books.</text>
++<text x="360.0" y="472.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Known (Selberg, 1956), counted again. The reading is new and not attacked yet; what a pitch would be is not said. B2124; no data; 0 of 19.</text>
++</svg>
+diff --git a/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/plate_two_sides.py b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/plate_two_sides.py
+new file mode 100644
+index 000000000..81d1d163e
+--- /dev/null
++++ b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/plate_two_sides.py
+@@ -0,0 +1,30 @@
++"""The plate of B2124, section 1: every closed history with a trace up to 1,500, each with the root of its chance and turned by its size, all added; the odd ones with a plus, and with a minus. From what_cannot_cancel.py.
++    python3 plate_two_sides.py > ../figures/what-does-not-cancel.svg"""
++import pathlib, sys
++import numpy as np
++HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); import what_cannot_cancel as w
++ZEROS = (14.1347, 21.0220, 25.0109, 30.4249, 32.9351, 37.5862)                    # of Riemann's zeta, from books; half of each is a hill of the opening
++R = np.arange(5, 19.801, .04)
++def curves(): E, O = w.count(1500); return w.sides(E, O, R)[:2] + (int(round(E.sum() + O.sum())),)
++LIGHT = {"bg": "#ffffff", "text": "#1c1c1e", "muted": "#5b5b60", "line": "#e4e4e7", "s0": "#1f5fbf", "s1": "#c2410c", "s2": "#047857", "s3": "#71717a"}; DARK = {"bg": "#111114", "text": "#f2f2f5", "muted": "#a1a1aa", "line": "#2e2e33", "s0": "#6ea8ff", "s1": "#fb923c", "s2": "#34d399", "s3": "#a1a1aa"}
++W, H = 720, 480
++def text(x, y, s, size=12, c="text", an="middle", w=400): return '<text x="%.1f" y="%.1f" font-size="%g" fill="var(--%s)" text-anchor="%s" font-weight="%d">%s</text>' % (x, y, size, c, an, w, s)
++def line(x, y, u, v, c="line", w=1, more=""): return '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="var(--%s)" stroke-width="%g"%s/>' % (x, y, u, v, c, w, more)
++def frame(label, title, body, foot): return "\n".join(['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="system-ui, -apple-system, \'Segoe UI\', Roboto, \'Helvetica Neue\', Arial, sans-serif" role="img" aria-label="%s">' % (W, H, label),
++    '<style>svg{%s}@media (prefers-color-scheme: dark){svg{%s}}</style>' % tuple(";".join("--%s:%s" % i for i in d.items()) for d in (LIGHT, DARK)), '<rect width="%d" height="%d" fill="var(--bg)"/>' % (W, H), text(W/2, 32, title, 18, w=600), *body, *[text(W/2, H - 8 - 14*(len(foot) - 1 - i), s, 9.5, "muted") for i, s in enumerate(foot)], '</svg>'])
++X0, X1 = 58, 690; X = lambda r: X0 + (X1 - X0)*(r - 5)/14.8
++def panel(top, y, c, tones, hills):
++    """one side: nought is the line; the tones as thin marks behind it, the hills of the opening shaded"""
++    zero, up = top + 104, 14.5; Y = lambda v: zero - up*v; o = [line(X0, zero, X1, zero, "muted")]
++    for z in hills: o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="3" fill="var(--s3)" fill-opacity=".18"/>' % (X(z/2) - 13, zero - 52, 26, 52))
++    for i, t in enumerate(tones):
++        near = i and t - tones[i - 1] < .7; o += [line(X(t), top + 2, X(t), zero, c, 1.2, ' stroke-dasharray="2 3"'), text(X(t) + (14 if near else -6 if i + 1 < len(tones) and tones[i + 1] - t < .7 else 0), top - 4, "%.2f" % t, 11, c, "middle", 600)]
++    return o + ['<polyline points="%s" fill="none" stroke="var(--%s)" stroke-width="2" stroke-linejoin="round"/>' % (" ".join("%.1f,%.1f" % (X(r), Y(v)) for r, v in zip(R, y)), c)]
++def svg():
++    P, M, n = curves(); a, b = 98, 270; o = [text(X0, a - 26, "the odd ones count with a plus", 13, "text", "start", 700), text(X0, b - 26, "the odd ones count with a minus", 13, "text", "start", 700)]
++    o += panel(a, P, "s0", w.TONES["plus"], ZEROS) + panel(b, M, "s1", w.TONES["minus"], ()); o += [text(X(5.2), a + 30, "shaded: heard from", 11, "muted", "start"), text(X(5.2), a + 44, "the open end", 11, "muted", "start"), text(X(5.2), b + 44, "here the open end is silent", 11, "muted", "start")]
++    for r in range(6, 20, 2): o.append(text(X(r), 427, r, 11, "muted"))
++    o.append(text((X0 + X1)/2, 442, "the pitch with which they turn", 12, "text"))
++    return frame("Two curves over the pitch from five to twenty. All closed histories are added, each with the root of its chance and turned by its size. If the odd ones count with a plus three sharp peaks stand out, at 13.78, 17.74 and 19.42, and broad hills that come from the open end of the surface. If they count with a minus seven sharp peaks stand out, at 9.53, 12.17, 14.36, 16.14, 16.64, 18.18 and 19.48, and no hills.",
++                 "Everything happens. What does not cancel?", o, ("All %s closed histories with a trace up to 1,500, each with the root of its chance, none picked. Dashed: the tones of the surface, from books." % format(n, ","), "Known (Selberg, 1956), counted again. The reading is new and not attacked yet; what a pitch would be is not said. B2124; no data; 0 of 19."))
++if __name__ == '__main__': print(svg())
+diff --git a/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/test_b2124_what_cannot_cancel.py b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/test_b2124_what_cannot_cancel.py
+index 3325830f2..681f242f8 100644
+--- a/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/test_b2124_what_cannot_cancel.py
++++ b/frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/verification/test_b2124_what_cannot_cancel.py
+@@ -32,3 +32,10 @@
+ def test_the_page():
+     L = (HERE / "large_runs_out.txt").read_text(encoding="utf-8"); assert "[13.78, 17.74, 19.42]" in L and "[9.53, 12.17, 14.36, 16.13, 16.65, 18.18, 19.49]" in L
+     for x in ("nobody has attacked it", "0 of 19", "It is agy's.", "do the odd histories count with a plus or with a minus?", "| 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47 |"): assert x in PAGE, x
++
++
++def test_the_plate():
++    import importlib.util                                      # by its own name, and the picture is what the program draws
++    s = importlib.util.spec_from_file_location("b2124_plate", HERE / "plate_two_sides.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
++    assert (HERE.parent / "figures" / "what-does-not-cancel.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/what-does-not-cancel.svg" in PAGE
++    P, M, n = q.curves(); at = lambda y, r: max(y[abs(q.R - r) < .1]); assert n == 332346 and all(at(P, z / 2) > at(M, z / 2) + 1 for z in q.ZEROS[:2])      # the hills of the opening are on the one side alone; the third stands beside the other side's 12.17
+diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
+index 8fed6e1bd..be6b0d316 100644
+--- a/scripts/atlas/atlas_data.json
++++ b/scripts/atlas/atlas_data.json
+@@ -20800,7 +20800,7 @@
+    ],
+    "refs": [],
+    "obstacle": "numerology",
+-   "obstacle_conf": 16,
++   "obstacle_conf": 17,
+    "status": "banked",
+    "domain": "physics"
+   },
+-- 
+2.43.0
+
