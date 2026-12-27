@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M209
 state: **the row of three is not ready yet.** Its round on `da0d41275` ended with 67 gates green and 2 of 399 test files red: two locks of November asked that a fault be there which the row mends (B1870 on the reviewer's page, B1873 on the price). They are turned round, seventeen findings have their state of today in the programme's table, and the round is running again. What lies in docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_AUDITS_FAULTS_PLANTED_AGAIN is the first of the three, on the older head; the row takes its place
-on: the row of three (P-772, the rest of P-757, P-813), in its round on `da0d41275`; after it the whole suite in a fresh clone of the same commit (P-869). *And the plain way from one history to the sum (B2124, section 4) was attacked:* relays/advisor_2026-12-27_no_level_hears/THE_HANDS_OF_ALL.md. It stands; the opening is in that sum too; and for the hands alone plus or minus is only a name
+on: the row of three (P-772, the rest of P-757, P-813), whose round follows the whole suite (P-869). *And on what is left of P-974:* relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md. **The four sides of B2124 are four ways to hold one drum: a minus for the exchange says that the wave is nought where the two records are alike.** Nine tones of nine from a drum and no history. So the question can be asked of the argument: may the two ever be alike?
 needs: nothing
 next push: more of the debts
 

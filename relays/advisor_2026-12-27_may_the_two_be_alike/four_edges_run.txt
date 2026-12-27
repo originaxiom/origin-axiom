@@ -1,0 +1,5 @@
+right angles held  3.703 6.620 8.523   the page: (3.7, 6.62, 8.52)   the same
+alike held         5.879 8.042 9.860   the page: (5.88, 8.04, 9.86)   the same
+both held          9.534 12.173 14.359   the page: (9.53, 12.17, 14.36)   the same
+control, a mixture 5.693 7.818 9.599   on no list of the page: True
+rows that do not fit: 0
