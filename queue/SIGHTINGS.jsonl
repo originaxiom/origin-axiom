@@ -2381,3 +2381,4 @@
 {"at": "2026-12-27T18:43:12Z", "blob": "481ef2cb3faf1e70bd8fe93bf584943099dfa64b", "branch": "audit/physical-bridge-2026-09-05", "commit": "34545bc186bd73b15b7aef012549da746beb1906", "path": "relays/claims/physical_surface_source/end.py", "what": "script"}
 {"at": "2026-12-27T19:10:46Z", "blob": "ea95208b7270498074fd8cc5b6c0d63b594470ae", "branch": "chat1/web-seat", "commit": "f6dc142077f36664eab98ddc2e9aa37895b72fba", "path": "relays/claims/peer/PEER_Q0283.json", "what": "peer"}
 {"at": "2026-12-27T19:10:46Z", "blob": "6733d769da5544addcdc8e51e8646b39b8a33249", "branch": "chat1/web-seat", "commit": "f6dc142077f36664eab98ddc2e9aa37895b72fba", "path": "relays/chat1_2026-12-27_peer_q0283/q0283_check.py", "what": "script"}
+{"at": "2026-12-27T19:38:17Z", "blob": "19d3dd454cd15083dac7ef6ba5f39d768c0dbf41", "branch": "sm/banking", "commit": "f1d115fdbd4dcdfe586eee61c78291febaba9b69", "path": "relays/claims/banking/ABSTAIN_Q0283.json", "what": "abstain"}
