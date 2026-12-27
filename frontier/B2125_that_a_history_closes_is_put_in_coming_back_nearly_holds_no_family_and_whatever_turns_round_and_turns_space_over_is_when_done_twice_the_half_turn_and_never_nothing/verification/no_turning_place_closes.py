@@ -51,7 +51,21 @@ def lines_that_hear(sign):
     return [p for p in product((0, 1), repeat=2) if sign[0]**p[0] * sign[1]**p[1] == -1]
 
 
+
+def folded(n):
+    """(sm3's, made again) of a turn n with n n = -1: which signs it keeps; the places that it keeps and exchanges; the sign that is kept as it is heard at each; and between the two places that are kept"""
+    a, b, c, d = n; places = list(product((0, 1), repeat=2)); on = lambda q: ((a*q[0] + b*q[1]) % 2, (c*q[0] + d*q[1]) % 2)
+    kept = [q for q in places if on(q) == q]; signs = [s for s in places[1:] if ((s[0]*a + s[1]*c) % 2, (s[0]*b + s[1]*d) % 2) == s]
+    s = signs[0]; hear = lambda q: (s[0]*q[0] + s[1]*q[1]) % 2; q = next(q for q in kept if q != (0, 0))
+    way = ((q[0] - a*q[0] - b*q[1]) // 2, (q[1] - c*q[0] - d*q[1]) // 2)          # what the turn about the one differs by from the turn about the other
+    return len(signs), len(kept), [hear(q) for q in kept], [hear(q) for q in places if q not in kept], hear(way)
+
+
+def quarter_turns(most):
+    return [(a, b, (-1 - a*a) // b, -a) for a in range(-most, most + 1) for b in range(-most, most + 1) if b and (-1 - a*a) % b == 0]
+
 if __name__ == '__main__':
     s, t, k, bad = run(7, 9)
     print('closed histories %d; ways to turn round that turn the space over: %d, each of them done twice is the half turn; that do not: %d, done twice nothing; exceptions: %d' % (s, t, k, len(bad)))
     for sign in product((1, -1), repeat=2): print('sign', sign, 'heard on', len(lines_that_hear(sign)), 'of the four lines')
+    T = quarter_turns(40); print('turns that are the half turn when done twice, entries up to 40: %d; not (one sign kept, two places kept, unheard there, heard on the two exchanged and between the two ends): %d' % (len(T), sum(folded(n) != (1, 2, [0, 0], [1, 1], 1) for n in T)))

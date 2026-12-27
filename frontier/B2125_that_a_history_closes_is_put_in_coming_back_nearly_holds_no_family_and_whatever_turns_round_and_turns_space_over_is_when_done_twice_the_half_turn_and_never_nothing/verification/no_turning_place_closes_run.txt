@@ -3,3 +3,4 @@ sign (1, 1) heard on 0 of the four lines
 sign (1, -1) heard on 2 of the four lines
 sign (-1, 1) heard on 2 of the four lines
 sign (-1, -1) heard on 2 of the four lines
+turns that are the half turn when done twice, entries up to 40: 430; not (one sign kept, two places kept, unheard there, heard on the two exchanged and between the two ends): 0

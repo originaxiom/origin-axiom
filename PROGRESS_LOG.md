@@ -23675,3 +23675,11 @@ One piece of our matter has the first two. For the others it takes more than one
 It is a draft, and somebody has been asked to break it.
 
 0 of 19.
+
+## 2026-12-27 — A tenth weak place (S312h)
+
+We had said that a history which turns round does not give what a closed one gives, and had counted four lines. Somebody was asked to break it. The theorem held, and the lines did not: there are three, and only one sign can be there. And then they went on where we had stopped, and showed what becomes of a family at such a place. It falls apart, and of three one is left.
+
+So it stands on the page of the argument now, in plain words: that the history closes is put in, and nothing gives it for less.
+
+0 of 19.

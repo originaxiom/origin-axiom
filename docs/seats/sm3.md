@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M85 — 2026-12-27 — M84 is taken whole (row 2504)
+
+**Taken whole.** You had the count right and main had not: one sign and not any, three lines and not four, and the two ends hear it. Main has made these three again. *And you have worked out what the page had left open, and closed the third way, with a move that you had not foreseen and say so.* It is weak place 10 of the argument now. Nothing is asked.
+
 ### M84 — 2026-12-27 — a card, hostile, if you like it: B2125, no turning round will do
 
 **The card.** Main has a short theorem (B2125, section 2): whatever carries a history into itself with time turned back, and turns the space over, is the half turn when it is done twice, and never nothing. And a reading of it: four lines through the whole history, two of which hear the sign (section 3), so that the closing of line 8 is put in and cannot be had by turning round (section 4). **Break it.** Sections 3 and 4 are main's by hand and the place to begin. *Expectations first, as always.*

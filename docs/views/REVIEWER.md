@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1822** |
-| words of findings prose | **1,797,442** |
+| words of findings prose | **1,797,780** |
 | test lock files referenced | **955** |
 | arcs carrying an authored verdict | **1822** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -65,8 +65,8 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2125`** (1149 words, 0 locks)  
-“THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the closed line); and whatever turns a history round, with time turned back, and turns the space over sends both records into their opposites when it is done twice, so that it is never nothing (a half turn about a point of a straight line on the surface of all shapes; 22 of 22 on 100 closed histories in whole numbers); it leaves four lines through the whole history where the argument has two points, and two of the four hear any sign but none; so neither of the two ways gives what line 8 of the argument puts in. Not shown: that there is no third way; what becomes of matter on the four lines.”  
+**PROVED — `B2125`** (1487 words, 0 locks)  
+“THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the closed line); and whatever turns a history round, with time turned back, and turns the space over sends both records into their opposites when it is done twice, so that it is never nothing (a half turn about a point of a straight line on the surface of all shapes; 22 of 22 on 100 closed histories in whole numbers); folded there, only one of the three signs is kept, the sign is heard as plus and as minus at the two ends, every family is parted and one is left where there were three (sm3, hostile, row 2504); so neither way gives what line 8 of the argument puts in, and for one history by itself there is no third (sm3). Not looked at: a crowd of histories.”  
 `B2125_that_a_history_closes_is_put_in_coming_back_nearly_holds_no_family_and_whatever_turns_round_and_turns_space_over_is_when_done_twice_the_half_turn_and_never_nothing/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2035 words, 0 locks)  

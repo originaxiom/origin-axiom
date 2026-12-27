@@ -21,3 +21,10 @@ def test_it_really_carries_the_history_into_itself_backwards():
 
 def test_two_of_four_lines_hear_any_sign_but_none():
     for sign in product((1, -1), repeat=2): assert len(m.lines_that_hear(sign)) == (0 if sign == (1, 1) else 2)
+
+
+def test_folded_there_are_three_lines_and_the_two_ends_hear_the_sign():
+    """sm3's mend of section 3; and the control: the exchange, which is no such turn, keeps its places otherwise"""
+    turns = m.quarter_turns(25); assert len(turns) > 100
+    for n in turns: assert m.mul(n, n) == m.OPP and m.folded(n) == (1, 2, [0, 0], [1, 1], 1)
+    assert m.folded(m.P)[4] != 1

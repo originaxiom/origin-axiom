@@ -1,5 +1,11 @@
 # Changelog
 
+## S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)
+
+- **B2125 was attacked (sm3, M84, row 2504) and stands.** Its section 3 is written again: a turning place keeps one sign and not any, leaves three lines and not four, parts every family and leaves one where there were three. For one history by itself there is no third way.
+- **docs/THE_ARGUMENT.md has a tenth weak place:** that the history closes is put in, and nothing gives it for less.
+- The SM seat: what of its own stands (row 2505). Notes M85, M144, M187.
+
 ## S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)
 
 - **B2124, section 7** (main; exact, the reading a draft): each of the four sides belongs to a thing that two records make: nothing, their area, the order of the three signs that they can carry, or both. One piece of matter has the first two alone; two or three pieces of unlike signs have the others.

@@ -1,6 +1,6 @@
 # B2125 — That a history closes is put in: coming back nearly holds no family, and whatever turns round and turns space over is, done twice, the half turn and never nothing
 
-**Verdict: PROVED,** section 2 in a few lines and tried in whole numbers. Section 1 is the closed line's (row 2497), read here and not made again but for its first program. *What follows for the argument is a reading, and nobody has attacked this page.* No history is picked; data-free. **0 of 19.**
+**Verdict: PROVED,** section 2 in a few lines and tried in whole numbers. Section 1 is the closed line's (row 2497), read here and not made again but for its first program. *Attacked the same day by sm3 (M84, row 2504): the theorem stands, section 3 is mended in three places, and section 4 stands and is stronger.* No history is picked; data-free. **0 of 19.**
 
 ## The question
 
@@ -36,24 +36,41 @@ Its reader found another *nearly:* a place at which the history nearly reads the
 
 **So one can have a turn that is nothing when done twice, or a hand, and not both, by turning round.** Only closing gives both.
 
-## 3. And it leaves four lines and not two points
+## 3. What it leaves, and what becomes of a family there
 
-*Both records into their opposites* goes with every add and every exchange. So it is not a thing of the turning place: whoever folds there has it at every step. It leaves four places of the two records where they are, and so **four lines through the whole history,** where the argument has two points and nothing else.
+*Written again after sm3's attack. Here stood that any sign but none is heard on two of four lines; that is true of a sign by itself, but the turn has to carry it.*
 
-*And they hear the sign.* The four places differ by going once along the one record, along the other, or along both. Any sign but none is heard on two of the four. The argument's line 12 says that at the special places nothing tells one letter from another; there it would.
+*Both records into their opposites* goes with every add and every exchange. So it is not a thing of the turning place: whoever folds there has it at every step, and it leaves four places of the two records where they are.
+
+1. **Of the three signs the turn keeps one and exchanges two.** So only that one can be there at all.
+2. **Three lines and not four.** Of the four places the turn keeps two and exchanges two. Folded, the two that are kept are lines that end, each at a point where the turn itself stands still; the two others are one line that runs through.
+3. **The line that runs through hears the sign. The two that end do not, but their ends do:** the turn about the one and the turn about the other differ by a way on which the sign is minus.
+
+*(Main again, on 430 turns with entries up to 40, no exception.)*
+
+**What becomes of matter there** (sm3; its count by waves was not made again, and the way to it by hand was followed). Each end gives half a count. For letters without the sign the two halves add; for letters with it they cancel, whatever else the turn does to them.
+
+| net, at one turning place | letters without the sign | letters with it |
+|---|---|---|
+| no label | 1 | 0 |
+| a direction (line 10 as it stands) | 1, of the other hand | 0 |
+| any sign but none (its plainer reading) | 0 | 1 |
+
+**So every family is parted, the three is one, and the sums do not vanish** (the last by sm3's hand alone). The two readings of line 10 leave the opposite halves of a family.
 
 ## 4. What it says
 
-> **That a history closes is put in, and so is that the turn done twice is nothing.** A history whose letters nobody chooses has no chance to close; a stretch at which it nearly does holds no family; and a place where it turns round has a turn that is not nothing when done twice, and leaves four lines, two of which hear the sign.
+> **That a history closes is put in, and so is that the turn done twice is nothing.** A history whose letters nobody chooses has no chance to close; a stretch at which it nearly does holds no family; and a place where it turns round has a turn that is not nothing when done twice, parts every family, and leaves one where there were three.
 
-*That is no fault in the argument, which says in line 8 what it puts in. It says that the line cannot be had for nothing in either of the two ways that have been tried.*
+*That is no fault in the argument, which says in line 8 what it puts in.*
+
+**And for one history there is no third way** (sm3; followed by main). A move that carries a straight line on the surface of all shapes into itself, and turns the space over, shifts the line, and then the history closes; or turns it round, and that is section 2; or it is the mirror along the line itself. The last is nothing when done twice, and would be just what is wanted. *But it keeps two directions of the records in whole numbers, so that the line runs from one end without letters to another, and no letter is ever done in it.* It is no history. **What is left is a crowd.**
 
 ## What stands against it
 
-1. Nobody has attacked it, and section 3 is main's alone, by hand.
-2. Two ways have been tried. That there is no third is not shown. *A crowd of histories is one that has not been looked at:* there the closed ones happen beside the others (B2124), and *closed* is put in with the first word.
-3. What becomes of matter on the four lines is not worked out. That a family is parted there is what one expects from B2098, and is not computed.
-4. That a hand needs the space to be turned over is taken from B2064.
+1. Section 3 counts net and at the points, by the plain law; what the lines hold in pairs of both hands is not counted. sm3's waves were counted on a flat space with this turn; that it is the same on a history that stretches rests on the count being the two ends' alone.
+2. Section 4 is said of one history by itself. *A crowd of histories has not been looked at:* there the closed ones happen beside the others (B2124), and *closed* is put in with the first word.
+3. That a hand needs the space to be turned over is taken from B2064.
 
 ## Not claimed
 

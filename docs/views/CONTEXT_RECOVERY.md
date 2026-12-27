@@ -123,7 +123,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2503 |
+| harvest rows (the last number) | 2505 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -192,6 +192,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
 - “S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)”
 - “S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)”
 - “S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)”
@@ -199,11 +200,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
 - “S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)”
 - “S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)”
-- “S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312g).** **Whose sign is it?** (B2124, section 7; main's draft for P-974): each of the four sides of the sum belongs to a thing that two records make, nothing, their area, the order of the three signs on them, or both. One piece of matter has the first two, and the others need two or three families together. The closed line has it to break (M24), and sm3 has B2125 (M84). *No measured number anywhere.* 0 of 19.”
+“LATEST (2026-12-27, S312h).** **The argument has a tenth weak place:** that the history closes is put in, and for one history by itself nothing gives it for less (B2125; it stood sm3's attack, M84, and its section 3 was mended). Left: a crowd of histories (P-975). Out: the closed line on whose sign it is (M24), agy-002 on no third bending (M187). *No measured number anywhere.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
