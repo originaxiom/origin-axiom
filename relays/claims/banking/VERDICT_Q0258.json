@@ -1,0 +1,25 @@
+{
+ "card": "Q0258",
+ "card_commit": "5a3af2b3d514774c84cdaafc2ad5afc9cabd7ca9",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "RETURN",
+ "reason": "RETURN, for the effect line alone (K9); every number and every identity of the card holds. With code of my own from the card's written definitions, none of the producer's files opened: the accessory parameter by the three real traces, both horoballs (each inside the Dirichlet cell), the four norms by Gauss-Legendre in angle and radius (checked against a finer grid and a plain sum over the parallelogram). Row 324: 3672 lines, 9600 and 19680 values, medians of log R2 0.1291 and 0.0257, 5.02 and 4.01 % within 0.1 of log 3, 21.49 and 19.66 % above it, largest gap 0.0656; order 5 gives 1 to 1e-8. Row 313: 36 lines of order 9 at 3.5i, the electron at least 1.052e-7. Row 316: 48 lines of order 12 at 3.1i, at most 1.4e-16. Row 315: 27 tied points, 15 lines, 0 : 1 : 1 to 7e-16. The three identities gone through by hand, and right with norms, tau and a Higgs by chance (1e-13 at worst). What is larger than the evidence: the effect says that the data-free statements of rows 315 and 324 and the electron statements of rows 313 and 316 hold at the exact norms, and names as not read only other rows and row 316's quark clause. Three clauses of these rows are in neither the card's scope nor its thresholds: (1) row 316, that on every line of order 8 to 11 the electron is lifted: the card has order 9 alone; (2) row 315, that the untied units never degenerate; (3) row 324, that the ratio does not move at all in R1, and the spread by order: the card reports R1 on order 5 alone. All three are true where I tried them, so nothing is wrong and little is missing: the least m1/m3 of the leptons on orders 8, 9, 10, 11 is 2.9e-7, 1.1e-6, 4.6e-8, 1.1e-8 at 3.1i and 2.6e-8, 1.1e-7, 3.3e-9, 4.2e-10 at 3.5i (so a bar of 1e-8 would fail at orders 10 and 11 at 3.5i, and has to be set lower with an error to go with it); the untied units miss 0 : 1 : 1 by at least 0.047 at the 27 points, two tau; the mean of the medians of log R1 by order moves by -0.021, and that of log R2 by +0.130 (the row has +0.15), while pooled log R1 moves by -0.077, give or take 0.047. Refile with these three computed, or with the effect line naming only what is read: the tied units of row 315, order 9 of row 313, order 12 of row 316, and R2 of row 324. The control moves c by 0.001 and gives the tied points the wrong unit: the two real parts at infinity part and 0 : 1 : 1 is missed by 0.6, exit 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0258/check.py",
+  "sha256": "e27014057828e55f",
+  "run_as": "python3 relays/sm3_bank/Q0258/check.py",
+  "control": "python3 relays/sm3_bank/Q0258/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 11,
+  "sha256": "522626d6912e10e3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
