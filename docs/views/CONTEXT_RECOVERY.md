@@ -123,7 +123,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2505 |
+| harvest rows (the last number) | 2509 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -192,6 +192,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)”
 - “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
 - “S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)”
 - “S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)”
@@ -199,11 +200,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)”
 - “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
 - “S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)”
-- “S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312h).** **The argument has a tenth weak place:** that the history closes is put in, and for one history by itself nothing gives it for less (B2125; it stood sm3's attack, M84, and its section 3 was mended). Left: a crowd of histories (P-975). Out: the closed line on whose sign it is (M24), agy-002 on no third bending (M187). *No measured number anywhere.* 0 of 19.”
+“LATEST (2026-12-27, S312i).** **A correction:** two of the SM seat's eight numbers on where the sign is heard were wrong by much, and it found that itself by another road (row 2509); no sentence that rests on them changes. That three waves join in one way at most is proved without a cut (row 2507). *If matter carries a direction no add ever costs a minus* (sm3, B2124, section 7). One way into the crowd does not go (P-975). Awaited: the closed line (M24), agy-002 (M187). *No measured number anywhere.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

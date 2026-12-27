@@ -1,5 +1,13 @@
 # Changelog
 
+## S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)
+
+- **Corrected:** two of the SM seat's numbers on where the sign is heard, by the seat itself (row 2509; rows 2409 and 2502 mended).
+- The SM seat: three sorts of waves join in one way at most, proved without a cut (row 2507); eighteen and thirteen by hand (row 2508).
+- **B2124, section 7** (sm3, row 2506): if matter carries a direction no add ever costs a minus.
+- P-975: that adding everything up closes a history by itself does not hold on the argument's page, where the history is a direction of space.
+- Notes M86, M145.
+
 ## S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)
 
 - **B2125 was attacked (sm3, M84, row 2504) and stands.** Its section 3 is written again: a turning place keeps one sign and not any, leaves three lines and not four, parts every family and leaves one where there were three. For one history by itself there is no third way.

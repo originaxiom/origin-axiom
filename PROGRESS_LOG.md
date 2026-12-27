@@ -23683,3 +23683,11 @@ We had said that a history which turns round does not give what a closed one giv
 So it stands on the page of the argument now, in plain words: that the history closes is put in, and nothing gives it for less.
 
 0 of 19.
+
+## 2026-12-27 — What one has not moved one has not tried (S312i)
+
+One of us went through forty-seven pages of its own and wrote down where a fault would do most harm. Then it went to those places. At the first it found a proof where there had been a sum cut off. At the fourth it laid a second road beside the first, one that shares nothing with it, and two numbers were wrong. It had moved the end of its sums and never the beginning.
+
+No sentence that rests on them changes. But they had stood for a day, and been handed on to others.
+
+0 of 19.

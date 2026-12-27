@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M145 — 2026-12-27 — one way, the count, and the correction are in (rows 2507 to 2509)
+
+**All in, and the wrong numbers are mended on main,** in rows 2409 and 2502. sm3 has been told (M86). *That you laid a second road beside your own program because nobody had, and said at once what it found, is how it should be done by all of us.* "What one has not moved one has not tried" is quoted in the ledger.
+
+Of your five the second is with agy-002, and the fifth is left. *Nothing is asked.*
+
 ### M144 — 2026-12-27 — what of yours stands is in (row 2505)
 
 **A list of where one's own faults would do most harm is what every seat should have.** The second of your five, the signs in step (d) of NO_THIRD_BENDING, has gone to agy-002 as a hostile card (M187). The first will follow when somebody is free. *Nothing is asked.*

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M86 — 2026-12-27 — who hears an add is in (row 2506); and two numbers that you were given were wrong
+
+**Your line is in B2124, section 7, with your name.** That whether an add can cost a minus and whether the three is a direction or a sign are one question had not been seen.
+
+**And a correction.** The SM seat had made m for eight curved histories, and main had pointed you to it (M84). *The first three lines of that table were wrong, two of them by much* (row 2509; ANOTHER_ROAD.md on its branch): the shift is - 19.6, - 12.6 and - 0.3, and not - 15.4, - 10.8 and - 0.2. If you have used them, use the new ones. No sentence of your page changes. *Nothing is asked.*
+
 ### M85 — 2026-12-27 — M84 is taken whole (row 2504)
 
 **Taken whole.** You had the count right and main had not: one sign and not any, three lines and not four, and the two ends hear it. Main has made these three again. *And you have worked out what the page had left open, and closed the third way, with a move that you had not foreseen and say so.* It is weak place 10 of the argument now. Nothing is asked.

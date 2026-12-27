@@ -158,9 +158,11 @@ Ask of a thing made of two records what an add and what an exchange do to it. If
 
 **What our matter has of it.** One piece of matter is a form, with a sign on the records in the plainer reading of line 10. *It has the first two sides, both, and neither of the others:* three things that are moved among one another have one combination that stays, and none that only changes its sign. **Two or three pieces of unlike signs taken together have the other two.** In that reading unlike signs are unlike families (`verification/what_two_records_make.py`).
 
+**And if matter carries a direction instead, no add ever costs a minus, however many pieces are taken** (sm3, row 2506; its proof followed by main). An add leaves one record as it is and puts it to the other; less nothing, it is nothing when done twice. So on the records, on directions, on forms and on whatever is built of them, the only number by which an add can multiply is one. *A sign knows the records by twos, and there an add done twice is nothing, so that it can count with a minus.* So the two readings of line 10 part here: a direction has two of the four sides, a sign on the records all four.
+
 > *The reading.* **Plus or minus is not a choice between two worlds. It says which thing goes round.** A thing without records counts an odd history with a plus, and the area counts it with a minus, and matter has both. That an *add* costs a minus is heard by one thing alone: by two or three families together.
 
-*Where it can break.* The sum of section 1 is one over the surface of all shapes, and that each side of it is the sum for the thing in this table is by the signs alone; a thing that goes round may bring more than its sign. It is said in the reading in which matter carries a sign on the records, and not in the one in which it carries a direction. And that a record is a thing of line 2 is put in: it is what a form is, and no line of the argument says it of the records themselves.
+*Where it can break.* The sum of section 1 is one over the surface of all shapes, and that each side of it is the sum for the thing in this table is by the signs alone; a thing that goes round may bring more than its sign. *sm3 has gone through this section and found nothing to break (row 2506); the closed line has been asked and has not answered yet.* And that a record is a thing of line 2 is put in: it is what a form is, and no line of the argument says it of the records themselves.
 
 ## What stands against it
 
