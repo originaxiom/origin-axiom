@@ -1,0 +1,141 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/p974b_b2124_six_sectors_mayer/p974b_six_sectors_mayer.py",
+    "report": "relays/p974b_b2124_six_sectors_mayer/FINDINGS_P974B.md"
+  },
+  "x": {
+    "label": "Riemann half-zero pitch gamma_n / 2 (evaluated at s = 1/4 + i * gamma_n / 2)"
+  },
+  "y": {
+    "label": "Mayer determinant modulus |det(1 -/+ L_s)| (0 = cusp opening heard)"
+  },
+  "series": [
+    {
+      "name": "(+,+) [chance YES, opening YES]: vanishes at every Riemann half-zero",
+      "points": [
+        [
+          7.0674,
+          1e-06
+        ],
+        [
+          10.511,
+          1e-06
+        ],
+        [
+          12.5054,
+          4e-06
+        ],
+        [
+          15.2124,
+          2e-06
+        ],
+        [
+          16.4675,
+          5e-06
+        ]
+      ]
+    },
+    {
+      "name": "(V2,+) [chance NO, opening YES!]: vanishes at every Riemann half-zero despite no s=1 chance!",
+      "points": [
+        [
+          7.0674,
+          4e-06
+        ],
+        [
+          10.511,
+          1e-06
+        ],
+        [
+          12.5054,
+          1.2e-05
+        ],
+        [
+          15.2124,
+          2e-06
+        ],
+        [
+          16.4675,
+          1.2e-05
+        ]
+      ]
+    },
+    {
+      "name": "(+,-) [chance NO, opening NO]: bounded away from 0",
+      "points": [
+        [
+          7.0674,
+          1.648024
+        ],
+        [
+          10.511,
+          2.068669
+        ],
+        [
+          12.5054,
+          2.054441
+        ],
+        [
+          15.2124,
+          4.463861
+        ],
+        [
+          16.4675,
+          1.133393
+        ]
+      ]
+    },
+    {
+      "name": "(-,+) [chance NO, opening NO]: bounded away from 0",
+      "points": [
+        [
+          7.0674,
+          2.686766
+        ],
+        [
+          10.511,
+          2.17439
+        ],
+        [
+          12.5054,
+          9.613167
+        ],
+        [
+          15.2124,
+          6.938794
+        ],
+        [
+          16.4675,
+          5.99733
+        ]
+      ]
+    },
+    {
+      "name": "(V2,-) [chance NO, opening NO]: bounded away from 0",
+      "points": [
+        [
+          7.0674,
+          1.715652
+        ],
+        [
+          10.511,
+          7.665438
+        ],
+        [
+          12.5054,
+          7.899287
+        ],
+        [
+          15.2124,
+          15.002168
+        ],
+        [
+          16.4675,
+          41.208119
+        ]
+      ]
+    }
+  ]
+}
