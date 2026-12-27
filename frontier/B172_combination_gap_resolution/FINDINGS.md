@@ -82,3 +82,12 @@ Johnson–Moser); Forrest–Hunton–Kellendonk (coupled tiling cohomology).
 ## Reproduction
 `python frontier/B172_combination_gap_resolution/combination_gap.py` — C1 the Sturm-count IDS sweep on the 0.611 gap
 (combination-gap certification + the NEEDS-SPECIALIST limit); C2 the 3-pair seed-robust scan. Prints `ALL CHECKS PASS`.
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**The gap at 0.611 does not have the label (3, -3).** Averaged over 360,000 starting phases, the ends of the chain taken out, the density of states below it is
+
+> 0.61162579, give or take 1.3e-7, and (3, -3) is 0.6114613: off by 1.6e-4, more than a thousand errors.
+
+The golden gap by the same way is right to 5e-8 (`verification/the_label_of_the_gap.py`). The gap itself is real, the same at each energy from 2.336 to 2.445, and it is no value of one frequency. *Which label it has is not known:* none with coefficients up to 30 (up to 20 for the product of the two frequencies) fits.
+Its value changes with the starting phase thirty times as much as that of the inherited gaps. That is what a count of places does where both letters meet, and so of a term with the product (see the note on B173).

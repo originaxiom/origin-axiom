@@ -1,7 +1,7 @@
 {
  "id": "B78",
- "verdict": "OPEN",
- "claim_one_line": "The decisive n=5 degree=rank test is a method-limit: every converged SL(5) bundle rep is reducible, so M^5=L is neither confirmed nor refuted.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "The decisive n=5 degree=rank test is a method-limit: every converged SL(5) bundle rep is reducible, so M^5=L is neither confirmed nor refuted. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B153: \"is not realized on any irreducible representation at n=5\". The question of this page was whether degree = rank has a third point at n = 5. It has none: every representation that carries it there is reducible. Not claimed: That is proven for the semisimple case and checked by number for the rest, as that page says.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

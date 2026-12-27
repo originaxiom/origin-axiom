@@ -1,7 +1,7 @@
 {
  "id": "B172",
  "verdict": "PROVED",
- "claim_one_line": "Weaving two distinct metallic chains produces a real persistent spectral gap whose IDS is no single-frequency label — an interaction-born combination gap.",
+ "claim_one_line": "Weaving two distinct metallic chains produces a real persistent spectral gap whose IDS is no single-frequency label — an interaction-born combination gap. [CORRECTED 2026-12-27, P-318: the gap stands and its label does not: averaged over phases it is 0.61162579, and (3, -3) is off by a thousand errors; which label it has is not known]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

@@ -156,6 +156,10 @@ no new PENDING. The short-claim lane is built (B1464, 2026-10-03): an arc two or
 | B2048 | FRONTIER | **The waves as particles fall at level sixteen:** the path page's step 2 carries it; its own page holds main's recomputation of the ten and the rule it was read by. |
 | B2049 | FRONTIER | **The first sealed comparison, NEGATIVE:** the path page's step 6 carries it; its own page holds the rule's verdicts and main's recomputation. |
 | B2070 | PROCESS | **The foundation at version 1.70:** its own page is the synthesis surface; the version enters two open forks and adopts neither, and this arc is its lock. |
+| B845 | PROCESS | **The spectral inventory:** a list of what was there and what was not; the data set that it missed is in B878. Long enough for this table only since its closing of 2026-12-27 (P-334). |
+| B972 | PROCESS | **A worker's cell of B978, which makes no claim of its own:** L137 was closed there. Long enough for this table only since its closing of 2026-12-27 (P-334). |
+| B834 | PROCESS | **The panel of readers, a second time:** its rule for mixed arcs stands in docs/PRACTICES.md. In this table only since its new label of 2026-12-27 (P-334). |
+| B835 | PROCESS | **Five failures of the suite, each explained:** its mends are in the locks they concern. In this table only since its new label of 2026-12-27 (P-334). |
 
 **Currency read, 2026-10-09 (S104, at B1625).** `representation_sweep.py` at the corpus head B1625: 524 substantial arcs,
 12 cited on no synthesis surface, **0 untriaged**. The window B1465–B1625 added no unrepresented substantial arc. The

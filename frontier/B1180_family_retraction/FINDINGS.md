@@ -14,3 +14,13 @@ by the mirror-isometry method, including both separator-killers and s955). *"The
 substance and wrong only in its count — the opposite failure mode from the separators, where the substance
 died along with the count."* The remaining residue is definitional only (which membership criterion defines
 the family — relayed).
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**"83/83" and "112/112 amphichiral" are both withdrawn; it is 38 of 112** (B1235). The check behind them asked whether a space is the same as its mirror image without asking whether the orientation is turned, and SnapPy's answer to that is yes for every space. The closure above and the addendum of B1186 carry the old
+counts still, and are left as written. m004 itself is amphichiral, and what this arc says of the two separators does not hang on it.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is PROVED from this day**, by B1186: "is superseded by the definitional close". The retraction stands, and what it left open is done: the family has a definition and 112 members, and the narrower claim that this page left untested was tested there on all of them.
+*Not claimed:* It states no theorem; PROVED means here that the work is done, as for B1178. The counts of mirror images on both pages are wrong and corrected (B1235: 38 of 112).

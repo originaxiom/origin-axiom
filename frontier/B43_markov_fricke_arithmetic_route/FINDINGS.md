@@ -26,3 +26,8 @@ available.
 
 The discriminant route recovers S1 only after the tangent integer-trace filter
 is assumed.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B47: "S1 is conditional, not derived.". The filter by whole traces that this page has to assume is a case of the condition T1 of B47, which the frame does not give.
+*Not claimed:* That T1 is false, or that no other route could give it. What follows once it is put in stands.

@@ -89,3 +89,14 @@ theorem. No firewall crossing; Gate 5 clean (parity of geometric invariants; no 
 - **cc3:** confirm the analytic-torsion mirror-parity (the fenced piece; WebSearch unavailable). Relayed.
 - **the adelic thesis:** refined — not "finite=object, archimedean=observer," but "object = mirror-even ∩
   dimensionless at *both* places; observer = the odd + dimensionful completion." A cleaner statement.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The rule for m004, and that nothing escapes it: see the note.
+**UNSETTLED:** The parity of the analytic torsion, on which the rule does not rest; and spaces that differ from their mirror image, of which it does not speak.
+
+**Why nothing escapes the rule** (the lemma is B1227's, its step turned round). m004 is the same as its mirror image, as a space with its size. So whatever can be read off the oriented space, a number or anything else, has the same value on both orientations. *No datum of any kind can name the orientation,* and there is none left for which one would have to ask on which side it falls. For the size the reason is the no-go against a scale.
+**And two words of the rule are mended.**
+- *"Odd, so the observer's"* is too short. A datum that turns its sign under the mirror has, on such a space, a value that is its own negative. That value belongs to the object: for Chern-Simons it is 0 on m004 and 1/4 on m003, m135 and m207, which are their own mirror images too. What the outside gives is the orientation and never that value.
+- *"Even or odd"* splits every datum only where one can halve. The rule needs no split: **a datum is the object's own if neither the mirror nor a change of size alters it.** That is what the page says in its own sentence, "well-defined on the un-oriented, scale-free object".

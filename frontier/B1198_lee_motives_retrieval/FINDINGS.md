@@ -72,3 +72,8 @@ what group — if it is a ℤ/2 or a V₄ this is a direct contact with B1174/B1
 made exact on our side; (c) does the invariant-trace-field statement specialize to ℚ(√−3) in the
 form our seam needs. This is the first NEEDS-SPECIALIST bar item whose literature half is now
 **in hand rather than absent** — the bar's shape is unchanged, its reading list is not.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B1209: "the bridge is closed.". The paper was then read. For this object the point that was hoped to be the outside's free choice is the only one there is.
+*Not claimed:* The paper's own theorem is not touched, nor is that this object is its worked case.

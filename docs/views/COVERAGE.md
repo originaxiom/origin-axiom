@@ -12,9 +12,9 @@ view can quietly imply completeness it does not have.
 |---|---|---|---|
 | arcs with `FINDINGS.md` | **1821** | — | 100 % |
 | arcs with an authored verdict (W1) | **1821** | 1821 | 100.0 % |
-| classified in `kill_graph` | **870** | — | — |
-| kill records resolving to an arc | **823** | 870 | 95 % |
-| kill records with no arc directory | **47** | 870 | 5 % |
+| classified in `kill_graph` | **880** | — | — |
+| kill records resolving to an arc | **833** | 880 | 95 % |
+| kill records with no arc directory | **47** | 880 | 5 % |
 
 ### Measured (B801), not merely flagged
 

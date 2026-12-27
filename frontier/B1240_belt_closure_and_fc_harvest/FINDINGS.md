@@ -152,3 +152,9 @@ symmetry orders are properties of the object and of the record.
 `bash verification/reproduce.sh` → fast_checks (R42/R43/R44/B955/R50) + r42_pari_cycles + the instrument's
 selftest and ratchet on this tree → `REPRODUCES` (~30 s); `OA_SLOW=1` adds the 200-bit B511 rerun (~2 min).
 The belt itself: `python3 -m pytest tests/test_reproduce_runners_live.py` (~40 s default; `OA_SLOW=1` ~4.5 min).
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** 27 locks tested a word and not a run; five runners could not run on a fresh copy, and can now.
+**UNSETTLED:** The runners that recompute nothing (L197 (b), L198).

@@ -70,3 +70,7 @@ first verifier had a **double-cast precision bug** (212-bit values collapsed to 
 at 1e-25 — it wrongly rejected o9_41001) — caught in-cell by chasing the disagreement with cc3's
 carrier list before trusting my own tool; narrated per MB12 practice. Amphichirality checks use
 SnapPy `is_isometric_to` (canonical-cell based; standard). No firewall crossing; no measured value.
+
+## Dated note, 2026-12-27 (P-318, P-334; the builder)
+
+**"Amphichirality strengthens: 112/112" does not hold; it is 38 of 112** (B1235). The check asked whether a space is the same as its mirror image without asking whether the orientation is turned. With it falls "every family-level one is reinforced" for amphichirality. *The count of the family, 112, its two criteria and the exact certificate do not hang on it.*

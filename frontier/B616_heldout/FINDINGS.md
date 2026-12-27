@@ -52,3 +52,8 @@ this arc is the R²L (trace-4, vol 2.6667) bundle — census m136 is
 actually the RRLL silver bundle (SnapPy-verified, B622). All
 computations here concern the R²L bundle itself and stand unchanged;
 read "m136" as "the R²L bundle" throughout.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B633: "the AMBIGUOUS dissolves". The question left here was whether the excess of the figure-eight is real, since the second object showed none. The excess itself is gone.
+*Not claimed:* The sealed verdict of the day was STILL-AMBIGUOUS, and it stands in the text above as it was sealed. The other probes named above need not be run for this question.

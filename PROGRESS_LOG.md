@@ -23643,3 +23643,15 @@ It has two kinds of edge. One is where the two records are alike. Whether the ex
 And a price that we had written on a page was one too low, for five weeks. The program that knew it lay beside it, and nobody had started it.
 
 0 of 19.
+
+## 2026-12-27 — They are alike in every history (S312e)
+
+This morning the question was whether the two records may ever be alike. By noon it had an answer from two sides, and the answer is that they always were. A history runs over the folded surface like a ball on a table, and it strikes that edge at every step.
+
+So the minus forbids nothing. It asks a price, each time. And then a third came who had been asked to break the page, and showed that the tones are silent at that edge whichever sign they have. The question had been about something else all along: about what stays and what flows off.
+
+The author asked everybody what they would choose. Nearly all said: open less, and finish. One said that our two halves contradict each other, since the one needs a history that closes and the other says that none ever does. It asked whether nearly would do, wrote down what would count, and ran it. It would not.
+
+Beside it, October was put in order: twenty-four corrections, and thirty-five pages that said open and were not.
+
+0 of 19.

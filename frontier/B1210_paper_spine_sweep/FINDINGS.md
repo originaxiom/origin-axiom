@@ -101,3 +101,9 @@ document, which is the gap that actually reached the paper.
 **B1213 rebuilds the base on a union criterion** (declared ∪ surface ∪ law-vocabulary, the last
 carrying its own two-sided control at 2.29×) and renders **all 467**, tiered so an editor sees why
 each arc is there. B1210's finding stands; its criterion is superseded.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The paper's plan was measured against the record and found to rest on memory: 11 of 85 arcs, and 1 of 48 laws.
+**UNSETTLED:** The roughly 660 other arcs, of which the page claims nothing.

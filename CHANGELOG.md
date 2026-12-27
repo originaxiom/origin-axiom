@@ -1,5 +1,14 @@
 # Changelog
 
+## S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)
+
+- **B2124, section 6** (sm3, row 2491; main by another way): in each round a history of n letters with c changes is at right angles n times and alike n + c times. The minus is no ban but a sign paid each time; the draft's word *ever* is taken back.
+- The builder's nineteen corrections of October, and main's last five (P-318, P-869, both closed). Among them: the gap of B172 does not have the label it was given; c0 of B1295 has a closed form, found by number and not proved; 55 words of 745 are their own mirror image and not 53; L211 is closed; the paper's scope note on the census has a row in ERRATA.
+- Thirty-five verdicts that said OPEN: seventeen are closed by the arc that answered them, eighteen are labelled by what they established (P-334, in part). B7's front runs at 2 times the root of (root 5 times D).
+- **Every tone is nothing where the two records are alike, with a plus as with a minus** (the closed line, M21, row 2492; made again by main), and four sentences of B2124 are mended.
+- sm3: even histories and the half turn, a theorem (row 2494). sm2: a rule that has a floor, and it is the single tick (row 2495). What the seats would choose (rows 2493, 2496, 2501); the SM seat's twins (row 2500); P-975 is new, is it enough if a history comes back nearly? No, says the closed line, by marks set before (row 2497). sm2: what is true on every history and could be denied (row 2498; weak place 9 of the argument mended). sm3: a relation in letters, laid beside nothing (row 2499).
+- Notes M22, M78, M83, M211.
+
 ## S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)
 
 - **B2124, section 6** (the builder, row 2489; made again by main): the nine tones of three sides from a drum and no history; the four sides are the four ways to hold its two kinds of edge. A draft beside it: plus or minus asks whether the two records may ever be alike.

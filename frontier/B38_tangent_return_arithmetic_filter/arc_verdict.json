@@ -1,7 +1,7 @@
 {
  "id": "B38",
- "verdict": "OPEN",
- "claim_one_line": "Requiring integer minimal hyperbolic trace on the tangent return gives mu=3 and I=1/4, but the needed inheritance of the arithmetic filters is unproven.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "Requiring integer minimal hyperbolic trace on the tangent return gives mu=3 and I=1/4, but the needed inheritance of the arithmetic filters is unproven. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: \"S1 is conditional, not derived.\". The inheritance that this page needs is the condition T1 of B47, and B39 to B42 with B46 show that the frame does not give it. Not claimed: That T1 is false, or that no other route could give it. What follows once it is put in stands.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

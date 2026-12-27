@@ -78,3 +78,7 @@ B775/B778 proof is elementary-but-in-house (completing the square, checked exact
 not a citation of a named textbook Gauss-sum theorem — stated as the record's own discipline
 requires. B566's separate one-data-point hook (recursion depth vs the exponent of 11² in e₄) remains
 untouched and open. No firewall crossing; no measured value.
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**C2's 53 is 55, and its 11 is 13.** Two words are their own mirror image by an exchange of the letters without a reversal, and B879's check asks for the reversal as well. How the 53 was confirmed here is not in this folder. The note on B879 has the two words.

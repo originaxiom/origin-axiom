@@ -1,0 +1,8 @@
+tone 9.53369 (minus): off the rule by 5e-12; where alike 0.0000000
+tone 12.1730 (minus): off the rule by 4e-11; where alike 0.0000000
+tone 13.7797 (plus): off the rule by 1e-11; where alike 0.0000000
+tone 14.3585 (minus): off the rule by 8e-11; where alike 0.0000000
+opening, zero at 14.1347 (plus): off by 2e-20; where alike 1.0000000
+opening, zero at 21.0220 (plus): off by 4e-16; where alike 1.0000000
+chance (plus): off by 2e-26; where alike 1.0000000
+no tone, 11.0 (minus), the control: off by 6e-01; where alike 1.0000000

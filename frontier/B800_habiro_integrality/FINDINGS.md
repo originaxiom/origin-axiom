@@ -62,3 +62,8 @@ non-3 primes vanish under it, the claim is discharged exactly. That is a bounded
 and it is **not** `NEEDS-SPECIALIST`.
 
 `habiro.py` (sympy, readable) · `fast_expansion.py` (exact ℚ(√−3), to h¹⁴) · `output.txt`
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is PROVED from this day**, by B839: "absorbs the entire non-3 denominator at every computed order". What could not be reproduced here was that nothing but 3 stands in the denominators. The other primes come from the expansion, as this page had guessed, and (2n)! takes them away.
+*Not claimed:* It is shown at every order that was computed and for no order beyond. The published theorem was cited there and not read.

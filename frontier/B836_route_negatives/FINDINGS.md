@@ -57,3 +57,9 @@ critically, to determine `fact_computed` honestly. **That is judgement work per 
 batched** — which is the whole reason this arc did not attempt it.
 
 `tests/test_b833_negative_routing.py` (extended)
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** 167 arcs with the verdict NEGATIVE were entered in the graph of closed routes.
+**UNSETTLED:** How each of the 167 closes its route: they are entered and not judged (P-239).

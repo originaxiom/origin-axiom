@@ -17,6 +17,7 @@ for n in range(8000):
 avg = np.mean(tau)
 err = abs(avg - phi)
 print(f"Final <τ> = {avg:.10f}, |<τ>-φ| = {err:.2e}")
-print(f"Fisher-KPP speed = 2√D = {2*np.sqrt(D):.4f}")
+# 2026-12-27 (P-334): the unstable resting state is -1/phi and not 0; there f'(-1/phi) = sqrt 5, and the speed is 2 sqrt(sqrt 5 D). It read 2√D
+print(f"Fisher-KPP speed from -1/φ = 2√(√5 D) = {2*np.sqrt(np.sqrt(5)*D):.4f}")
 assert err < 1e-6, f"Did not converge to φ: error {err}"
 print("PASS: field converges to golden vacuum from seed at zero")

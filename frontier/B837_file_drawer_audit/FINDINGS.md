@@ -57,3 +57,9 @@ disposition at all**, and those are the real residue.
   B1–B5-era) and therefore carry **no reporting obligation** — a stub is not a broken promise.
 
 `tests/test_b837_file_drawer.py`
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** Of the sealed plans without a report three have none, and not fifteen.
+**UNSETTLED:** Seven of the twelve that its lock lets pass have no reason on file (B982).

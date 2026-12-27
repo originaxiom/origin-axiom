@@ -74,3 +74,8 @@ Kellendonk (2D tiling cohomology); Damanik–Gorodetski 2015 (arXiv:1601.01639, 
 `python frontier/B173_gaplabel_rank_reduction/gaplabel_rank.py` — R1 rank-3 (PSLQ); R2 the L16 formula
 (distinct→3, same-field→2); R3 the product is a 4th direction (theorem-excluded); R4 the cited reduction + novelty +
 residual. Prints `ALL CHECKS PASS`.
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**"Product-free" holds for a potential that is continuous, and not for the letters of B171 and B172.** (a) above says that the indicator may add generators and is "still product-free". It is not. The labels then come from how often each pattern occurs, and the pattern *both letters at
+once* occurs with the frequency alpha_g times alpha_s, since the two rotations are independent. So the group has rank 4 there: 1, alpha_g, alpha_s and their product, and with it the square root of 10. For a smooth potential the theorem of this page stands.

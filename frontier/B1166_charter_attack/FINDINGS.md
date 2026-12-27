@@ -80,3 +80,8 @@ the kill_graph (C4 is a candidate pending cloud's adjudication, not a confirmed 
 - **C5 (definitional admission):** the owner's, unchanged — = B1165/B1163's terminal fork.
 - **C6 (completeness):** cloud's lane; B1165's G2 typing feeds it (every gravitational datum lands frame-free
   or frame-completed).
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**C3's reason needs a mend, and its conclusion does not.** "CS = 0 exactly (amphichirality)" is not what amphichirality gives: it gives that CS is 0 or 1/4 (B1224, B1226), and that it is 0 is a fact about m004 besides; the sister m003 has 1/4. Either way what is left of the phase is one of two values and no circle, so that no
+continuous second modulus comes from it.

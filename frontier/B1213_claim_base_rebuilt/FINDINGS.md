@@ -81,3 +81,9 @@ by 1–2 arcs in two rows, which is the two arcs banked here after their snapsho
 Their 102-candidate figure and this bench's 116 differ for the same reason plus the shifted
 declared-law mean after B1211's seven flips — **the threshold moved because the repair moved it**,
 and that is recorded rather than reconciled away.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** A field that was never filled was read as a no: it was absent on 919 of 1031 settled arcs, and the base of claims was built again without it.
+**UNSETTLED:** Which of the claims go into the paper, which is a matter of editing.

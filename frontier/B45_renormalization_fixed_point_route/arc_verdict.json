@@ -1,7 +1,7 @@
 {
  "id": "B45",
- "verdict": "OPEN",
- "claim_one_line": "The projective return gives the Lucas hierarchy (lambda/h)^2=L_n-2; lambda/h=1 is selected only if the primitive sector is treated as ground state.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "The projective return gives the Lucas hierarchy (lambda/h)^2=L_n-2; lambda/h=1 is selected only if the primitive sector is treated as ground state. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: \"S1 is conditional, not derived.\". That the first sector is the one to be taken is a case of the condition T1 of B47, which the frame does not give. Not claimed: That T1 is false, or that no other route could give it. The hierarchy of Lucas numbers stands.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

@@ -16,3 +16,8 @@ confirmations (the L-ratio √5/6; the conductor law 15/8). No physics language 
 
 Reproduce: `python3 catalog.py` (rebuilds and re-hashes; the committed hash is the freeze).
 Adjudication happens ONLY in EZ (B457), against this hash.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is PROVED from this day**, by B457: "H0a, EARNED". This arc froze a catalogue and left the judging to the next one, which did it: nothing in the catalogue is special to the object. The frozen content still has the hash given above (it is taken over the content without the field that holds it).
+*Not claimed:* It states no theorem; PROVED means here that the work is done, as for B1178.

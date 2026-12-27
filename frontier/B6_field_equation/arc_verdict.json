@@ -1,7 +1,7 @@
 {
  "id": "B6",
- "verdict": "OPEN",
- "claim_one_line": "The Euler-Lagrange equation of the derived potential is box-tau + kappa(tau^2-tau-1)=0, with critical points phi (stable) and -1/phi (unstable); the field-theoretic lift is a CHOICE, not forced.",
+ "verdict": "PROVED",
+ "claim_one_line": "The Euler-Lagrange equation of the derived potential is box-tau + kappa(tau^2-tau-1)=0, with critical points phi (stable) and -1/phi (unstable); the field-theoretic lift is a CHOICE, not forced. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the field equation of the derived potential is exact, and so are its two resting states. UNSETTLED: the kinetic term, the dimension and the signature, which are put in and not derived.]",
  "instrument": false,
  "depends_on": [
   "B5"

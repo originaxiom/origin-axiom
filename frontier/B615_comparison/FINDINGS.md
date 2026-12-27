@@ -84,3 +84,8 @@ what the corrected p already said.
 pair table, the null statistics under BOTH ensembles, the disclosures,
 and this addendum. The hash was the gatekeeper; the review is
 retrospective, per the director's order.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B633: "the AMBIGUOUS dissolves". The p of 0.0775 came from target values of mixed schemes and scales. With the mended values the same sealed grids give 0.145 and more, which is what chance gives.
+*Not claimed:* The sealed verdict of the day was AMBIGUOUS, and it stands in the text above as it was sealed.

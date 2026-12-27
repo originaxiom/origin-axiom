@@ -1,7 +1,7 @@
 {
  "id": "B758",
- "verdict": "OPEN",
- "claim_one_line": "Consolidated the forced core into an 18-link THEOREM_LEDGER with every link labeled and every axiom priced; the chain cites and asserts nothing new.",
+ "verdict": "PROVED",
+ "claim_one_line": "Consolidated the forced core into an 18-link THEOREM_LEDGER with every link labeled and every axiom priced; the chain cites and asserts nothing new. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the forced core stands in one ledger of 18 links, each with its label, and each axiom with its price; it cites and asserts nothing new. UNSETTLED: that every new positive result enters the chain: the rule has lapsed since B1454 (P-322).]",
  "instrument": true,
  "depends_on": [],
  "supersedes": null,

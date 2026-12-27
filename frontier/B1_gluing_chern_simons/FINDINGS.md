@@ -1,4 +1,4 @@
-# B1 — VERDICT: OPEN
+# B1 — VERDICT: OPEN (from 2026-12-27: PROVED, see the last section)
 
 *Genesis probe (2026-05-22). Its findings are `README.md` in this directory (written before the
 FINDINGS/VERDICT convention). This file carries the verdict written 2026-09-02 under L196
@@ -22,3 +22,11 @@ genesis probe; claims O1-O5 stayed open; no claim promoted
 - identifications declared: `[]` (the Identification Rule, B1231)
 - the genesis README's own "honest verdict" paragraph is the source; L196 (docs/OPEN_LEADS.md)
   records why the verdict was written and what changed since 2026-05-22.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The logarithm of the golden matrix is split exactly, and the gluing identity is the law by which holonomies compose.
+**UNSETTLED:** The bridge to gravity: no action, no level and no curvature are written down there. The object's own line in 2+1 dimensions was made without it (B1088), and what it calls gravity is not special to the object (B1165).
+
+**"Exactly 2" and "torsion exactly 0" are said of one matrix and not of the object.** The golden matrix is written as [[2, 1], [1, 1]] there, which is symmetric. Written in another basis of the same lattice it is the same gluing, and the ratio is 0, 2/5, 4/5, 10/7 or their negatives, and the torsion part is not nought (`tests/test_stale_open_verdicts_second_part.py`). *Neither number may be cited as one of the figure-eight.*

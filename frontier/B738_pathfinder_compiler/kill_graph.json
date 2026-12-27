@@ -12671,5 +12671,125 @@
    "hypotheses": "one loop; everything without mass; gravity left out; the closed ways of eight histories up to the length 2.5; signs only, and no phases"
   },
   "weave_or_thread": "weave (all histories whose closed ways are on file, none picked)"
+ },
+ {
+  "id": "B38",
+  "claim_killed": "That asking for the least whole trace on the tangent return gives the coupling 1 with nothing put in: the return would have to inherit the arithmetic filters, and the frame does not give that (B47's condition T1).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B43",
+  "claim_killed": "That the discriminant of the Markov and Fricke form gives the invariant 1/4 with nothing put in: without a filter by whole traces it runs through all values and has no least one, and the frame does not give the filter (B47).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B44",
+  "claim_killed": "That the closure with torsion one gives the coupling 1 with nothing put in: the tangent return would have to inherit the reading as a torsion of the mapping torus, and the frame does not give that (B47).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B45",
+  "claim_killed": "That the projective return gives the coupling 1 with nothing put in: the first sector has to be taken as the ground state, and the frame does not give that (B47).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B615",
+  "claim_killed": "That the comparison of Branch 3 shows more than chance: its p of 0.0775 came from target values of mixed schemes and scales, and with the mended values it is 0.145 and more (B633).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B616",
+  "claim_killed": "That the figure-eight's excess in the comparison of Branch 3 is real and a second object could bear it out: the second showed none, and the excess itself went with the mended targets (B633).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B972",
+  "claim_killed": "That the split of B947 into values and pencil is one that could have been stated beforehand: it hangs on how a cubic is normalised (B978).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B1074",
+  "claim_killed": "That the lane of the mass ratios opens again by a residue that no choice of frame changes: B1076 made the computation that this arc named, and there is none.",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B1130",
+  "claim_killed": "That the figure-eight's Kashaev tower has a second end, with the root of 5: the coefficients up to the fourth have none (B1133).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B1198",
+  "claim_killed": "That the choice of a tangential base point in Lee's construction is a choice that the outside makes for this object: at each of its ideal points there is only one (B1209).",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "builder-2026-12-27"
  }
 ]

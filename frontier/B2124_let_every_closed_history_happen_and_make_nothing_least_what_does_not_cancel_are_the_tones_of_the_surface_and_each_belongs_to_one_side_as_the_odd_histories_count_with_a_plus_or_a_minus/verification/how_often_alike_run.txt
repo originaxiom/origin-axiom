@@ -1,0 +1,2 @@
+histories, one of each round, up to five letters: 36; not (n at right angles, n + c alike): 0; right with the changes counted for the other kind (control): 0
+one tick: (1, 2)  two ticks: (2, 4)

@@ -1,7 +1,7 @@
 {
  "id": "B25",
- "verdict": "OPEN",
- "claim_one_line": "Finite Fibonacci-Hamiltonian approximants at lambda/h=1 match gap labels and land on I=1/4, but the coupling stays MOTIVATED, not derived.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "Finite Fibonacci-Hamiltonian approximants at lambda/h=1 match gap labels and land on I=1/4, but the coupling stays MOTIVATED, not derived. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: \"S1 is conditional, not derived.\". The question was whether the coupling 1 follows from the frame. It does not: it follows once a condition is put in that the frame does not give. Not claimed: That no other route could give it. The gap labels and the matches of the finite chains stand; for the invariant 1/4 see the note above.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

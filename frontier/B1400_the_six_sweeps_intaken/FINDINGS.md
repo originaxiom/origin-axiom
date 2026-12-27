@@ -166,3 +166,7 @@ measurement. The eight now-present terms are a **visibility** note, not a claim 
 is closed — B1343's own verdict is that deriving those faces is *free and therefore evidentially
 empty*, and B1345's Jørgensen number is a **re-derivation** of B309, not a new result. **The
 territory has been entered; it has not yet paid.**
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**The strata are made by the instrument, and the two "censuses" of the addendum are two runs of the same kind of space.** See L211 in `docs/OPEN_LEADS.md`. The counts of this arc stand; that the decline "lives in the 2-generator stratum" is a sentence about SnapPy's first presentation and not about groups.

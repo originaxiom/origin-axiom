@@ -65,3 +65,8 @@ Species: the MB12-vacuity family, caught in-arc.
 **PROVED** (h¹ = 10 = 7 + 3; the gate, the formula, the fingerprint, the
 discrimination — all computed). The F3 adjudication note lands in the cosmogony
 amendment same-batch. Locks: `tests/test_b1043_triple.py`.
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**h0(M; 27) = 1 had been banked before.** Point 1 calls the invariant line a fact that nobody had occasion to bank. B632 has it, as the vector v0 that is forced (its h0 = 1), and B670 says
+what fixes it, F4 inside E6. So the lead that is registered here, whether the line is v0, has its answer: there is one line, and it is that one. The counts of this arc stand.

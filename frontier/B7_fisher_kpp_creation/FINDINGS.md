@@ -45,3 +45,12 @@ dynamics and `D` are inserted, and the dissipative first-order form is a differe
 choice from B6's conservative second-order form. The two coexisting lifts (B6
 wave equation, B7 gradient flow) of the *same* exact potential is itself the
 tell: the potential is forced, the dynamics is not.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The reaction term is exact, and the field runs to the golden number.
+**UNSETTLED:** The first-order dynamics and the diffusion constant, which are put in and not derived; and the speed that the page gives does not hold, see the note.
+
+**The front does not run at 2 times the root of D, but at 2 times the root of (root 5 times D), about 2.99 for D = 1.** The page takes the speed from the state 0 and calls it the unstable one. It is no resting state: the reaction term is 1 there, so that a field at 0 grows everywhere at once and no front is needed. The unstable resting state is - 1/phi, as B6 says. With u = tau + 1/phi the reaction term is u (root 5 - u), which is Fisher's own, with the rate root 5.
+A run of a front from there gives 2.98 (`tests/test_stale_open_verdicts_second_part.py`). *The golden number at the end is not touched.* The two scripts that printed the old speed print the new one.

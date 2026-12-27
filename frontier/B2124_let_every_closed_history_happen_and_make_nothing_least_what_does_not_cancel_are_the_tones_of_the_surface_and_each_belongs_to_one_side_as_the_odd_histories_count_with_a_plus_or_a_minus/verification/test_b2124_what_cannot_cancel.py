@@ -71,3 +71,26 @@ def test_four_ways_to_hold_a_drum():
         assert max(abs(a - b) for a, b in zip(m.tones(h, 40, 170), want)) < 0.03
     wrong = m.tones(held[3], 40, 170)
     assert all(min(abs(a - b) for a, b in zip(wrong, row)) > 0.1 for row in page)
+
+
+def test_in_every_history_the_two_records_are_alike():
+    """n times at right angles and n + c times alike in a round; with the changes counted for the other kind nothing fits (the control)"""
+    import importlib.util
+    import pathlib
+    p = pathlib.Path(__file__).resolve().parent / "how_often_alike.py"
+    s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    assert m.run(4) == (22, 0, 0) and m.meets("L", 1) == (1, 2) and m.meets("LR", 0) == (2, 4)
+
+
+def test_a_tone_is_nothing_where_the_two_are_alike_with_a_plus_as_with_a_minus():
+    """and the opening is at its greatest there; what is no tone does not keep the rule (the control)"""
+    import importlib.util
+    import pathlib
+    import mpmath as mp
+    p = pathlib.Path(__file__).resolve().parent / "tones_where_alike.py"
+    s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    with mp.workdps(30):
+        for sign, r in (m.TONES[0], m.TONES[2]):
+            off, w = m.weight(mp.mpc(.5, mp.mpf(r)), sign, 22); assert off < 1e-6 and w < 1e-5, (sign, off, w)
+        off, w = m.weight(mp.mpc(.25, mp.mpf(m.OPEN[0][1]) / 2), "plus", 22); assert off < 1e-6 and w > .99
+        assert m.weight(mp.mpc(.5, 11), "minus", 22)[0] > .01

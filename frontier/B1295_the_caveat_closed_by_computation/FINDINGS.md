@@ -200,3 +200,13 @@ removed. Bonus observations get *recorded*, not chased (MASTERPLAN v3 §6).
 Every script is deterministic (seeded point clouds): a rerun reproduces `c₀` to the last printed digit. Outputs shipped: `cusp_coefficient.json/.out`, `law_outofsample.json/.out`, `census_fixed_points.json/.out`,
 `cover_scan.json/.out`, `harmonic_generator.json`. Environment: snappy 3.3.2, scipy 1.16.3, numpy 2.4.0,
 sympy, mpmath 1.3.0 (the canonical pyenv, no Sage, no Regina).
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**c0 has a closed form, and the search had been made among the wrong numbers.** The law above is a sum over divisors with a Hecke character of Q(sqrt -3) (so a reader of the sweep), and what belongs to it is the cusp form f = eta(2t)^3 eta(6t)^3, of weight 3 and level 12. With L(f, 2) for its L-function at 2:
+
+> |c0| = pi / L(f, 2) = 2^(17/3) pi^3 / Gamma(1/3)^6 = 8 pi / Omega^2,
+
+Omega = Gamma(1/3)^3 / (2^(4/3) pi) = 2.42865 being the integral of dx / sqrt(x^3 - 1) from 1 on: half the real period of y^2 = x^3 - 1, the torus with the sixfold turn. *It agrees with the number computed here to fourteen digits, where the page claims nine.* Tried were 1/L and L times powers of pi from - 3 to 3, with
+or without the root of 3 and a fraction with a denominator up to 48; one of them fits, with the fraction 1, and none of 40 random numbers of the same size fits any (`tests/test_corrections_of_p318_second_part.py`).
+**Not proved.** A proof would write the Eisenstein series down (L200). That such a coefficient is one over an L-value is what one expects of an Eisenstein series; from memory, and no source was looked up.

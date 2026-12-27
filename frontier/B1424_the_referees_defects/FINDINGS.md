@@ -69,3 +69,8 @@ applied to a filled manifold — and corrected it in their own report.
 ## Locks
 `tests/test_b1424_referee_defects.py`: the drift on both populations with its control, the census file tracked, the
 gitignore negation present, and the corrected percentage in the paper.
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**Section 2 names a cause that is not one.** The blocks at 20,000 and 80,000 of the *full* census are 800 of 800 one-cusped, so the missing filter changed which spaces were looked at and not what kind. Both triples are right as counts. "The steep decline is absent on the one-cusped census" is not shown: a block of 800 one-cusped
+spaces with 21.12 per cent is there. *The paper's scope note says the same as this section and wants the same mend; it is main's.*

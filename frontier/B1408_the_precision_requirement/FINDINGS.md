@@ -93,7 +93,7 @@ An integer observable of size 1 or 2 needs **50–100 %** precision to be
 confusable. The programme already has such quantities — B1406's graded index
 `tr(C) = 2`, and B1335's `I = ±1`.
 
-> ### At the precision the programme can reach, only DISCRETE observables can discriminate. That is two to three orders of magnitude of slack, and it is where a contact row has to be built.
+> ### At the precision the programme can reach, only DISCRETE observables can discriminate. That is two to three orders of magnitude of slack, and it is where a contact row has to be built. *[Scoped 2026-12-27, P-318: for ONE value at a time. Several taken together can, though each fits only roughly: in B1726 six ratios that all come within a factor of 1.2 are matched as well by 0.12 to 0.41 per cent of random hierarchies. The table above counts the candidates for a single number.]*
 
 This is not a claim that any particular index *is* a physical observable.
 It is a statement about what a contact row must be made of if it is to survive

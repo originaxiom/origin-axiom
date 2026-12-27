@@ -48,3 +48,8 @@ Honest negative banked plainly; the central law's third data point remains the k
 python frontier/B78_degree_rank_n5/probe.py
 python -m pytest tests/test_b78_degree_rank_n5.py -q
 ```
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B153: "is not realized on any irreducible representation at n=5". The question of this page was whether degree = rank has a third point at n = 5. It has none: every representation that carries it there is reducible.
+*Not claimed:* That is proven for the semisimple case and checked by number for the rest, as that page says.

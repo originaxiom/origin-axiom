@@ -89,3 +89,9 @@ keyword classifier.
 - 134 arcs remain on no face: the 79 judged `none` plus those with nothing readable.
 
 `tests/test_b842_faces.py`
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** Twelve readers agree on which face an arc belongs to well above the bar that was sealed.
+**UNSETTLED:** A second panel, and the older attachments, of which two look wrong (P-239).

@@ -51,3 +51,9 @@ Also verified: silver \|tr_odd\| = 1 exactly, real — the packet's gate row.
   rigidity theorems themselves.
 
 `tests/test_b879_cochain.py`
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**55 of the 745 classes are amphichiral, and not 53.** The count asks whether a word, its letters exchanged and read backwards, is the word again up to its beginning. A word is as well its own
+mirror image if that holds without reading backwards. Two words of twelve letters do so and not the other: L L L R L L R R R L R R and L L L R R L R R R L L R, both of trace 146.
+SnapPy finds an isometry that turns the orientation for all 55. *With it the joint count with a prime discriminant is 13 and not 11* (both words have 37); the eight primes, the one entangled class and the headline stand. The sealed numbers of the packet are left as they are; `tests/test_corrections_of_p318.py` makes the count again.

@@ -1,7 +1,7 @@
 {
  "id": "B29",
- "verdict": "OPEN",
- "claim_one_line": "The Lucas hierarchy and its normalization are exact; the projective half-return selector itself remains underived.",
+ "verdict": "PROVED",
+ "claim_one_line": "The Lucas hierarchy and its normalization are exact; the projective half-return selector itself remains underived. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the hierarchy of Lucas numbers and its normalisation are exact. UNSETTLED: why the projective half-return is the one to be taken.]",
  "instrument": false,
  "depends_on": [],
  "superseded_by": null,

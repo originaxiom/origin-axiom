@@ -53,7 +53,7 @@ This page had said that one yes or no is left open. **There are two.** An add ca
 
 ## 2. It is one sum with the rule for the next letter
 
-The sum on which B2123 hangs, over k from 1 of (x + k)^(-2 s) t(1/(x + k)), gives something back as it is or with the other sign for certain s only. *At s = 1 it gives 1/(1 + x) back: that is the rule by the share.* At s = 1/2 + i r it does so for the tones, with a plus or a minus as in the table. So chance and the tones are solutions of one equation. **The one that is above nothing everywhere is chance. The others change their sign, and they are what is left when everything happens.**
+The sum on which B2123 hangs, over k from 1 of (x + k)^(-2 s) t(1/(x + k)), gives something back as it is or with the other sign for certain s only. *At s = 1 it gives 1/(1 + x) back: that is the rule by the share.* At s = 1/2 + i r it does so for the tones, with a plus or a minus as in the table. So chance and the tones are solutions of one equation. **The one that is above nothing everywhere is chance. The others are numbers with an angle, and turn, and they are what is left when everything happens.** *(Here stood that they change their sign; the closed line, row 2492. It has the page stronger than it was: the short rule f(p, q) = f(p + q, q) + f(p, p + q) holds for each tone as it stands, with no endless sum in it. That is Lewis's equation.)*
 
 *And why the root of the chance?* It is not a choice of taste: with it a wave keeps its size when a history acts on it, and its squares are chances.
 
@@ -65,10 +65,10 @@ Main had expected that a coin for each letter would spoil it, since the coin is 
 
 ## 4. What it says, and what not
 
-1. **Least is what one sees, and not what is done.** Where everything happens and turns, what is left often looks as if something had been made least. *That is known from books too; here it says why the judges of P-972 had no answer: they were asked for the cause, and it is a trace.*
-2. **What stays is what comes back.** Only closed histories stand in the sum. On a tree on which nothing returns nothing would be left to stand high. *(What is lost of the argument's own matter if a history comes back and its end stays open the builder has worked out: not the hand, but the three and the wholeness of a family; row 2455.)*
+1. **Here nothing is made least, and what is left is no history.** *(Here stood: least is what one sees, and not what is done. That is known of other sums, over ways that can be changed a little. A closed history cannot; each stands alone, and no history stands out in what is left; the closed line, row 2492.)*
+2. **Nothing stays without something that comes back.** *(Here stood: what stays is what comes back. The other way round it does not hold: on nearly every surface with an opening everything comes back just as here, and one believes that next to nothing stays. That something does is owed to the whole numbers of this one; row 2492.)* Only closed histories stand in the sum. On a tree on which nothing returns nothing would be left to stand high. *(What is lost of the argument's own matter if a history comes back and its end stays open the builder has worked out: not the hand, but the three and the wholeness of a family; row 2455.)*
 3. **Two yes or no's are left open, and nobody has been asked about them: do the odd histories count with a plus or with a minus, and do the adds?** *(Here stood one.)* Everything that is allowed happens in all four cases. In one the opening is heard, and in the three others it is not. *Two seats have answered the first within the hour, each alone (sm3, row 2467; the builder, row 2468):* **it is not the history that has a sign, but the thing that goes round.** On the argument's page a thing that is made of k letters comes back from an odd round with a minus for each letter: the force with a plus, one letter by itself with a minus, and matter with both, an even number of letters for the one hand and an odd number for the other. *So plus and minus are there the two hands, and both are there at once.* On the argument's page the odd ones are those that give matter its hand. *That is said of one history, and here it is the surface of all shapes that is turned over. Nobody has a way from the one to the other, and as long as that is so it is a likeness.* **And agy-exp speaks against it** (row 2474): in this sum the sign says whether a wave is even or odd in the mirror, and that is not a hand. If the sum is to hold chance as well, it has to be the plus. **And the builder has made the step that it had named, and has taken its half back** (row 2477): put matter that is the forms on the surface of all shapes, and every one of the ten tones stands there in both hands, two and two, and an odd history has no say in the difference of the hands at all, 1 - 0 - 1 = 0. *On one history the turn leaves two points where they are, and a hand is counted at points; on the surface of all shapes it leaves lines.* **So plus and minus are not the two hands in this sum.** What sm3 says is said of one history and of a thing that goes round it, and is not touched. Not looked at: matter with other labels. (P-974)
-4. *It takes one wall away, that somebody has to say which history.* It does not hold the lengths of three ticks (B2080): what tears them there is a sum over all ways round as well. And the five, the three, and two letters and not four are put in as before.
+4. *It moves one wall, that somebody has to say which history:* in the place of one history out of an endless list there is one tone out of an endless list, on one side out of four *(here stood that it takes the wall away; row 2492).* It does not hold the lengths of three ticks (B2080): what tears them there is a sum over all ways round as well. And the five, the three, and two letters and not four are put in as before.
 
 **No level hears which way round (main, after agy-002's report, row 2484).** agy-002 has shown that none of the six sorts at level two tells a history from its mirror, l and r exchanged, or from its reverse, and thought that from level five on some would. None does.
 
@@ -103,7 +103,7 @@ In the plainer reading of line 10 of the argument matter comes once for each sig
 
 ## 6. Four ways to hold one drum
 
-*The builder's (row 2489). The numbers have been made again by main with a program of its own; the mathematics is known. **The reading below is a draft: nobody has attacked it.***
+*The builder's (row 2489). The numbers have been made again by main with a program of its own; the mathematics is known. The reading that stood below was attacked on the day it was written, and one word of it fell.*
 
 Folded up by the moves, the surface of all shapes is half a triangle, and it has two kinds of edge. *Where the two records are alike,* equally long, the exchange changes nothing. *Where they stand at right angles,* one of the two can be turned about and nothing changes. A wave that comes back with a minus from a turn that leaves a place alone is nought at that place. If an exchange counts with e and an add with s, the first kind of edge asks for e and the second for e s:
 
@@ -116,7 +116,29 @@ Folded up by the moves, the surface of all shapes is half a triangle, and it has
 
 **So the four sides are four ways to hold one drum, and there are four since there are two kinds of edge.** The nine tones are those of section 1, here from no history at all; held on a wrong pair of edges the drum gives 5.694, 7.819 and 9.600, which is on no list (`verification/four_ways_to_hold_a_drum.py`). Chance needs every edge free, and the opening lies between two edges, one of each kind; so in one part alone they go together.
 
-*The reading (the builder's, a draft).* With a minus for the exchange nothing is met where the two are alike. **So plus or minus asks: may the two records ever be alike?** Whoever wants chance has to let them. No line of the argument has been found that forbids it, and none that asks for it. *Where it can break:* the wave is one over all shapes and no state of two records, and that its sign is theirs is the reading.
+*The reading was (the builder's):* with a minus for the exchange nothing is met where the two are alike, and so plus or minus asks whether the two records may ever be alike.
+
+**They are, in every round of every closed history** (sm3, row 2491; main had it the same day by hand, without having seen it). On the folded surface a history runs like a ball on a table, and:
+
+> A history of n letters, with c changes from one letter to the other in going round, meets the edge of right angles n times and the edge of being alike n + c times.
+
+One tick is at right angles once and alike twice. sm3 has a proof in a few lines and 16,356 histories in fractions. Main has counted again without folding, by listing the lines that part a point from its image: 36 histories, no exception (`verification/how_often_alike.py`).
+
+**So the minus is no ban on being alike. It is a sign that is paid each time.** A ban would leave no history to add up, on any side. The table and the nine tones stand; what falls is the word *ever*. (There are ways that never are alike, and they have the same tones; but they stay within two half triangles and spell no word. *That is why the drum needs no history*; sm3.)
+
+**And the question does not part plus from minus at all** (the closed line, hostile, M21, row 2492). Section 2 has something that is said of two records and not of a shape: the weight f(p, q) that the rule gives them. What does it give to two that are alike?
+
+| what the sum gives back | the exchange counts | weight where the two are alike, beside its largest |
+|---|---|---|
+| chance, and the opening | plus | 1 |
+| the three tones of the plus | plus | 0 |
+| the seven tones of the minus | minus | 0 |
+
+**Every tone is nothing where the two records are alike, with a plus just as with a minus.** With a minus the reason is plain, f(p, q) = - f(q, p). With a plus it is another: what is not nothing there does not die away far out, and a tone does. Main has made it again for four tones, two places of the opening and chance, with a program of its own (`verification/tones_where_alike.py`). *So to be alike or not parts what stays from what flows off, and not the one sign from the other.*
+
+**What is left of the search.** A history runs the same way with the plus and with the minus, so that no line that only says how a history runs can decide between them. *(Main had written besides that with the minus the two are never found alike. That is true of a tone with a plus as well, and says nothing of the sign; it is taken back before it was landed.)*
+
+*Where it can break:* the wave is one over all shapes and no state of two records, and that its sign is theirs is a reading. "Alike" at one of the two edges of that kind is said of the second and the third shortest, and the count is of both together.
 
 ## What stands against it
 

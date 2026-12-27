@@ -28,7 +28,7 @@ def _j(name):
 # ---------------------------------------------------------------- the arc's own record
 def test_arc_verdict_fields():
     v = json.loads((ARC / "arc_verdict.json").read_text(encoding="utf-8"))
-    assert v["id"] == "B1240" and v["verdict"] == "OPEN"          # record/harvest class, as B1167/B1171/B1213
+    assert v["id"] == "B1240" and v["verdict"] == "PROVED"          # record/harvest class, as B1167/B1171/B1213
     assert v["identifications"] == [] and v["creates_law"] is False
     assert {"date", "arc", "was", "decision", "class", "basis"} <= set(v["creates_law_reviewed"])
     f = (ARC / "FINDINGS.md").read_text(encoding="utf-8")

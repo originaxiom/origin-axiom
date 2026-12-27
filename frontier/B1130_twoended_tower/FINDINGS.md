@@ -39,3 +39,8 @@ untouched.
 > value) — its denominator's prime 5 recurs at exponent 1 (SAME as C₃, no growth), no √5
 > anywhere → the tower is ℚ(√−3) only and the C₃ factor-of-5 is a generic von Staudt–Clausen
 > artifact. This precision-floor is lifted; the "leaning single-end" is now confirmed.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B1133: "SINGLE-END". The question was whether the tower has a second end, with the root of 5. The next coefficient was read from data that were there already, and it has none.
+*Not claimed:* It is read from the coefficients up to the fourth.

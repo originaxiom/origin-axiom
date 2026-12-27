@@ -87,3 +87,7 @@ polynomial (symmetric functions reconstructed by 6-prime CRT, stable from 4 prim
 
 **Provenance.** triple_cubic reconstruction (inline, 6 primes) → triple_id.json; locks
 tests/test_b399_wall.py (triple section). Sentinel adjudication: OPEN pending e₃.
+
+## Dated note, 2026-12-27 (P-318; main)
+
+**The product e3 is no longer pending, and the sentinels have been asked.** e3 = 2 cos(2 pi / 9) / 1728, on twenty primes of twenty without exception (B578's ledger, D4). With the true three coefficients all three sentinels were run again, and none fires (B771, W3-SENT). *"OPEN pending e3" above, and "PENDING" in `triple_id.json`, are history.*

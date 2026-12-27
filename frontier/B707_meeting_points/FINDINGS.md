@@ -137,3 +137,9 @@ citations against the arXiv API/page directly, never against a volume guess (the
 ID-volume heuristic over-rejected two real, on-point papers). The verified core
 (Kim/B708, Scholze, Zagier/Witten, Brown, Connes) now ALSO carries the
 Galakhov–Morozov resurgence corroboration.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The meeting points with Kim, Scholze and Lee are named from the literature, and all three tests that this page names have been taken up since: Kim's in B708, which found the seam inside his theory; the Habiro ring's in B776 and B839, by its denominators and not by the regulator class that was asked for; Lee's in B1201 and B1209, where the hoped bridge to the observer's bit is closed.
+**UNSETTLED:** Whether the figure-eight's data are a regulator class in the Habiro ring, as the second test asks.

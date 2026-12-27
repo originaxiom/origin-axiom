@@ -87,6 +87,8 @@ This IS a Fisher-KPP reaction-diffusion equation.
 Simulation verified: seed at x=0 spreads as traveling wave,
 converting τ=0 (nothing) to τ=φ (vacuum) irreversibly.
 
+> *2026-12-27 (P-334): the speed does not hold. τ = 0 is no resting state (the reaction is 1 there), so nothing travels into it; it grows everywhere at once. The unstable resting state is −1/φ, and a front from there runs at 2√(√5 D), about 2.99√D. The end, τ = φ, is not touched. See B7's page.*
+
 ### Step 7: Möbius lattice convergence (numerical verification)
 
 Coupled lattice: τ_i(n+1) = (1-ε)·f(τ_i(n)) + (ε/2)·[neighbors]

@@ -38,7 +38,8 @@ def main():
     print(f"\n  reaction f(tau) = 1 + tau - tau^2,  f(0)=1>0, f(phi)=0")
     print(f"  final <tau>      = {avg:.10f}")
     print(f"  |<tau> - phi|    = {err:.2e}")
-    print(f"  Fisher-KPP speed = 2*sqrt(D*f'(0)) = 2*sqrt(D) = {2*np.sqrt(D):.4f}")
+    # 2026-12-27 (P-334): the unstable resting state is -1/phi and not 0; f'(-1/phi) = sqrt 5. It read 2*sqrt(D)
+    print(f"  Fisher-KPP speed from -1/phi = 2*sqrt(D*f'(-1/phi)) = 2*sqrt(sqrt(5)*D) = {2*np.sqrt(np.sqrt(5)*D):.4f}")
     assert err < 1e-6, f"did not converge to phi: {err}"
     print("\n  PASS: field converges from a seed at zero to the golden vacuum.")
     print("\n[verdict] STALLED: reaction term is exact (P16); the reaction-diffusion")

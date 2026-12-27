@@ -1,7 +1,7 @@
 {
  "id": "B173",
  "verdict": "PROVED",
- "claim_one_line": "The woven two-seed gap-label group is rank 3 = 1+#distinct quadratic fields (PSLQ-certified), reducing B172's gap to the gap-labeling theorem.",
+ "claim_one_line": "The woven two-seed gap-label group is rank 3 = 1+#distinct quadratic fields (PSLQ-certified), reducing B172's gap to the gap-labeling theorem. [SCOPED 2026-12-27, P-318: for a continuous potential; for the two-letter one of B171 and B172 the product of the two frequencies is in the group, which has rank 4]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

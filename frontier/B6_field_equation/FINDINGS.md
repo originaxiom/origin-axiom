@@ -51,3 +51,9 @@ field theory, its kinetic term and dimension — the "target") is still inserted
 The novelty is that, unlike every Phase C probe, the *potential itself* is no
 longer inserted — it is P16. The remaining gap is precisely the kinetic/geometric
 structure.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The field equation of the derived potential is exact, and so are its two resting states.
+**UNSETTLED:** The kinetic term, the dimension and the signature, which are put in and not derived.

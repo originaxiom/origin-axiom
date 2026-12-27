@@ -1,7 +1,7 @@
 {
  "id": "B3",
- "verdict": "OPEN",
- "claim_one_line": "THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5A -> 5B -> 5C -> Einstein has an unconstructed first step. OPEN, not NEGATIVE: nothing is refuted, a construction is missing (fact_computed would be false for a kill). Read as a specification: any 3+1 bridge must first exhibit the 4-complex.",
+ "verdict": "PROVED",
+ "claim_one_line": "THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5A -> 5B -> 5C -> Einstein has an unconstructed first step. OPEN, not NEGATIVE: nothing is refuted, a construction is missing (fact_computed would be false for a kill). Read as a specification: any 3+1 bridge must first exhibit the 4-complex. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the two ideal tetrahedra and their edge equations are exact. UNSETTLED: the step to four dimensions, for which no four-dimensional space is named. What came later speaks against a space that the object itself would choose: B716 found no canonical one, and B1104 none among the suspensions by its symmetries. B1708's cone over the space is a flat vacuum for every hyperbolic space.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

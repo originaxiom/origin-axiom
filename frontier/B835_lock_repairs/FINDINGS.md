@@ -72,3 +72,9 @@ exact string, a file offset. That is Review 35's Finding 5 and B829's finding, r
 
 `tests/` — repairs in `test_atlas.py`, `test_b810_wave1.py`, `test_b818_retracted_rule.py`,
 `test_b819_frame_gap.py`.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The five failures of that day are each explained, and none was a verdict that was wrong.
+**UNSETTLED:** Nothing that this page names.

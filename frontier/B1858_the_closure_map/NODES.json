@@ -1519,7 +1519,7 @@
   ],
   "note": "Corrected at B1859: the claim page had said the golden is the unique metallic grammar with the door; B997 had bounded the ambient group, not the generated one.",
   "rows_live": {
-   "P-318": "QUEUED",
+   "P-318": "DONE",
    "P-618": "DONE"
   },
   "weave_or_thread": "list"
@@ -4781,7 +4781,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 8,
+  "rank": 6,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-135": "QUEUED"
@@ -4805,34 +4805,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 7,
+  "rank": 5,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-156": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:318",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "THE_CLAIM section 1, GENESIS F-MC, LAW_MAP rows 236/419/427 and THEOREM_REGISTRY carry B997 uniqueness etc.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-318 — "
-   ]
-  ],
-  "rows": [
-   "P-318"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 5,
-  "debt_class": "a false or stale statement in a foundation or front document",
-  "rows_live": {
-   "P-318": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -4853,7 +4829,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 6,
+  "rank": 4,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-320": "QUEUED"
@@ -4877,7 +4853,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 10,
+  "rank": 8,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-334": "QUEUED"
@@ -4901,7 +4877,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 9,
+  "rank": 7,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-571": "QUEUED"
@@ -4925,7 +4901,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 4,
+  "rank": 3,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-589": "QUEUED"
@@ -4949,7 +4925,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 11,
+  "rank": 9,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-653": "QUEUED"
@@ -4973,7 +4949,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 12,
+  "rank": 10,
   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
   "rows_live": {
    "P-757": "QUEUED"
@@ -4997,7 +4973,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 13,
+  "rank": 11,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
@@ -5025,30 +5001,6 @@
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-865": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:869",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "the full suite on a clean clone found six real faults that the landing's own tests do not see (mended); owed: the same run at a head that carries the mends, and a lock for each of the six shapes in the landing's set.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-869 — "
-   ]
-  ],
-  "rows": [
-   "P-869"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 3,
-  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
-  "rows_live": {
-   "P-869": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5093,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 14,
+  "rank": 12,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

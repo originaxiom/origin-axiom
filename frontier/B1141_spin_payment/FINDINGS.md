@@ -89,3 +89,8 @@ not fermionic *fields* — dynamics (a Dirac operator, an action) stays the unpa
 is the live hinge: is the beat-selected structure the one B1112's odd, fermion-capable strata
 require? (Yes → the generation's kinematic seat closes on-object; No → chirality is exiled to
 the E₈/2I door — either banked-grade.) Cloud seat credited.
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**A Dirac operator on this very space, with this very spin structure, was on the record already.** The page says that a Dirac operator "stays the unpaid verb". B940 had run one, sealed, on
+m004 with the lift whose meridian has trace + 2, which is the lift that is selected here, and found its first eigenvalue. What is not paid is an operator that anything on the record *asks for*, with matter in it, and an action.

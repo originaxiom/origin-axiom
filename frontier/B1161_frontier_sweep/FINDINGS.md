@@ -77,3 +77,7 @@ anomaly-**derived** structure (B950), no measured value asserted as derived.
 
 ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
 Review 98, its next step run or the arc closed with a dated verdict).
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**"The object's honest content is ONE generation" is said of m004.** The reason in that cell is the trace field of m004, of degree 2, and the Euler number of its space. Another member of the family, or the whole of what the moves write, is not in it.

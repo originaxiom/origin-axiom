@@ -61,7 +61,8 @@ def test_ledgers_carry_the_read():
 def test_l196_b1_b5_carry_verdicts():
     """L196 (B1235 addendum): the five genesis probes carry verdicts; the two negatives are routed."""
     import json
-    want = {"B1_gluing_chern_simons": "OPEN", "B2_moduli_evolution": "NEGATIVE", "B3_regge_complex": "OPEN",
+    # CHANGED 2026-12-27 (P-334): B1 and B3 read OPEN here; by the rule for mixed arcs they are labelled by what they established
+    want = {"B1_gluing_chern_simons": "PROVED", "B2_moduli_evolution": "NEGATIVE", "B3_regge_complex": "PROVED",
             "B4_bkl_gutzwiller": "OPEN", "B5_wheeler_dewitt": "NEGATIVE"}
     for d, verdict in want.items():
         v = json.loads((ROOT / "frontier" / d / "arc_verdict.json").read_text(encoding="utf-8"))

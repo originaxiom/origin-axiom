@@ -35,9 +35,19 @@ def test_the_leads_carry_their_dispositions():
             first[m.group(1)] = i
     for L in ap.CLOSE:
         assert "— CLOSED 2026-11-06 (R76-1, B1850:" in text[first[L]], L
+    # CHANGED 2026-12-27 (P-318): a lead that was kept open here could never be closed again. It can by a later day that its heading names and a block below it gives
+    # the reason for; what this arc wrote stays in its section either way
+    later = []
     for L in ap.KEEP:
-        assert not re.search(r"(?:\*\*|— |- |L\d+[a-z]? )(?:CLOSED|DISCHARGED|WITHDRAWN)\b", text[first[L]]), L
-        assert text[first[L] + 2].startswith("> *2026-11-06 (R76-1, B1850):"), L
+        head, part = text[first[L]], text[first[L] + 1:next((i for i in range(first[L] + 1, len(text)) if text[i].startswith("## ")), len(text))]
+        assert any(ln.startswith("> *2026-11-06 (R76-1, B1850):") for ln in part), L
+        if re.search(r"(?:\*\*|— |- |L\d+[a-z]? )(?:CLOSED|DISCHARGED|WITHDRAWN)\b", head):
+            day = re.search(r"— CLOSED (\d{4}-\d\d-\d\d) \(", head)
+            assert day and day.group(1) > "2026-11-06" and any(ln.startswith("> **CLOSED %s" % day.group(1)) for ln in part), L
+            later.append(L)
+        else:
+            assert text[first[L] + 2].startswith("> *20"), L          # the arc's own line, or a later dated one before it
+    assert "L211" in later
 
 
 def test_the_backlog_rows_and_the_counter():

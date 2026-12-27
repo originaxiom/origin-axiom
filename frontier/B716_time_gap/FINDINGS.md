@@ -71,3 +71,7 @@ LAW_MAP: time/4d/Lorentzian-signature are the observer's, not the object's (Fron
 4); the joint 4d-emergence statement (object supplies boundaries, observer supplies
 closings). Completes the 4-frontier physics-of-the-object clarification. Nothing to
 CLAIMS. Credit cc2 (the verified child/space half).
+
+## Dated note, 2026-12-27 (P-318; main)
+
+**"Stays 3d" is too strong, and "no arrow" is not touched.** Every hyperbolic space in three dimensions has a flat space-time in four that needs no further choice but which way time runs: the cone over it (B1708, the Milne universe). It is canonical and it is nothing special, since each such space has one. *What stands:* there is no canonical filling, and the arrow is not given by the object.

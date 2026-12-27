@@ -66,3 +66,8 @@ source of truth.
 3. The register's *"spectral paper"* phrasing is corrected here; it should not reappear.
 
 `tests/test_b845_spectral_inventory.py`
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is PROVED from this day**, by B878: "described-but-not-found". The inventory is done, and the one data set that it could not find was found and checked.
+*Not claimed:* It states no theorem; PROVED means here that the work is done, as for B1178. That the 43 values are all there are is claimed by nobody.

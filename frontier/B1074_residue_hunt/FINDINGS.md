@@ -75,3 +75,8 @@ ledger's reading note; the fourth crossing seals on the moduli lane with the
 second-shot status PRICED (R7), the searched-ground history DISCLOSED (R1), and the
 R6 budget deciding powered-or-not before any look — B1075's preregistration. The
 frame/coboundary mathematics of this arc is untouched by this amendment.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B1076: "NO coset-invariant, value-bearing, mass-ratio-shaped residue exists.". The one computation that this arc named as the one that decides was made, and the lane stays closed.
+*Not claimed:* The two exact theorems of this arc, the vacuum block and the parity law, are not touched.

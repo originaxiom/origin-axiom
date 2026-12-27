@@ -168,3 +168,9 @@ defects.
 > second: *untracked is not exempt*, and *a lock pinned to an absolute share of a growing corpus
 > will eventually fail for no reason at all* — which is the same defect class as B844's greedy
 > regex, a lock measuring something other than its invariant.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The first full run of the slow tests was sorted failure by failure, and a second run confirmed the mending.
+**UNSETTLED:** How the slow tests are kept running since; that is no question of this arc.

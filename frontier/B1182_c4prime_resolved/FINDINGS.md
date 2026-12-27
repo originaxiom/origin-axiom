@@ -27,3 +27,7 @@ C4' RESOLVED POSITIVE (the cell the three-seat convergence specified; run on the
 ## 3. Status at authoring
 
 The verdict field is authoritative and unchanged: `PROVED`. This document does not re-adjudicate it; it makes the arc readable without opening its JSON, which is the whole function the missing file was performing badly.
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**"Reversal is the arrow" had been called a mislabel ten days before** (B1083): the torsor has the reversal in it and spends a choice, and the arrow comes from the positive moves not reaching every configuration, which is no choice. The torsor and its forced labels here are not touched. Only the name is: r is the reversal of the word.

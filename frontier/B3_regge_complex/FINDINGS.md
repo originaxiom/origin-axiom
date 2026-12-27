@@ -1,4 +1,4 @@
-# B3 — VERDICT: OPEN
+# B3 — VERDICT: OPEN (from 2026-12-27: PROVED, see the last section)
 
 *Genesis probe (2026-05-22). Its findings are `README.md` in this directory (written before the
 FINDINGS/VERDICT convention). This file carries the verdict written 2026-09-02 under L196
@@ -22,3 +22,9 @@ genesis probe; O1-O3 stayed open
 - identifications declared: `[]` (the Identification Rule, B1231)
 - the genesis README's own "honest verdict" paragraph is the source; L196 (docs/OPEN_LEADS.md)
   records why the verdict was written and what changed since 2026-05-22.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The two ideal tetrahedra and their edge equations are exact.
+**UNSETTLED:** The step to four dimensions, for which no four-dimensional space is named. What came later speaks against a space that the object itself would choose: B716 found no canonical one, and B1104 none among the suspensions by its symmetries. B1708's cone over the space is a flat vacuum for every hyperbolic space.

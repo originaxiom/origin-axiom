@@ -1319,11 +1319,13 @@
    "slug": "triple assembly",
    "motifs": [
     "closing",
+    "eisenstein",
     "amphichiral_cp",
     "firewall"
    ],
    "refs": [
     "B632",
+    "B670",
     "B884",
     "K0"
    ],
@@ -1832,7 +1834,7 @@
     "B939"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 8,
+   "obstacle_conf": 9,
    "status": "banked",
    "domain": "physics"
   },
@@ -2215,6 +2217,7 @@
     "coupling"
    ],
    "refs": [
+    "B969",
     "B990",
     "L168"
    ],
@@ -2340,10 +2343,11 @@
     "torsion"
    ],
    "refs": [
+    "B969",
     "L162"
    ],
-   "obstacle": "selector",
-   "obstacle_conf": 1,
+   "obstacle": "gauge_dict",
+   "obstacle_conf": 2,
    "status": "dead",
    "domain": "arithmetic"
   },
@@ -3228,7 +3232,9 @@
     "torsion",
     "firewall"
    ],
-   "refs": [],
+   "refs": [
+    "B940"
+   ],
    "obstacle": "spacetime_3p1",
    "obstacle_conf": 4,
    "status": "banked",
@@ -3297,7 +3303,8 @@
    ],
    "refs": [
     "B27",
-    "B883"
+    "B883",
+    "B940"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 4,
@@ -3661,7 +3668,7 @@
     "P2"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 15,
+   "obstacle_conf": 16,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -3807,7 +3814,7 @@
    ],
    "refs": [],
    "obstacle": "units_scale",
-   "obstacle_conf": 35,
+   "obstacle_conf": 37,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -4138,7 +4145,7 @@
    ],
    "refs": [],
    "obstacle": "gauge_dict",
-   "obstacle_conf": 1,
+   "obstacle_conf": 2,
    "status": "dead",
    "domain": "topology"
   },
@@ -4610,6 +4617,7 @@
     "B664",
     "B775",
     "B778",
+    "B879",
     "H123",
     "L187",
     "L188",
@@ -4899,7 +4907,7 @@
     "B991",
     "P3"
    ],
-   "obstacle": "gauge_dict",
+   "obstacle": "measure",
    "obstacle_conf": 4,
    "status": "dead",
    "domain": "dynamics"
@@ -7991,6 +7999,7 @@
    "refs": [
     "B309",
     "B993",
+    "L211",
     "P10",
     "P43",
     "P46",
@@ -8175,6 +8184,7 @@
     "monoid",
     "measurement",
     "coupling",
+    "figure_eight",
     "golden",
     "amphichiral_cp"
    ],
@@ -13375,6 +13385,8 @@
    "refs": [
     "B1",
     "B131",
+    "B172",
+    "B173",
     "B2",
     "B3",
     "B4",
@@ -13554,6 +13566,7 @@
    ],
    "refs": [
     "B171",
+    "B173",
     "B2",
     "K007",
     "K010",
@@ -13760,7 +13773,7 @@
     "V167"
    ],
    "obstacle": "spacetime_3p1",
-   "obstacle_conf": 20,
+   "obstacle_conf": 21,
    "status": "banked",
    "domain": "physics"
   },
@@ -18554,6 +18567,7 @@
   "B1": {
    "slug": "gluing chern simons",
    "motifs": [
+    "figure_eight",
     "eisenstein",
     "golden",
     "amphichiral_cp",
@@ -20813,7 +20827,7 @@
    ],
    "refs": [],
    "obstacle": "numerology",
-   "obstacle_conf": 18,
+   "obstacle_conf": 19,
    "status": "banked",
    "domain": "topology"
   },
@@ -21620,9 +21634,11 @@
     "eisenstein",
     "lorentzian"
    ],
-   "refs": [],
-   "obstacle": null,
-   "obstacle_conf": 0,
+   "refs": [
+    "B97"
+   ],
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 2,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -22176,16 +22192,20 @@
     "coupling",
     "action",
     "figure_eight",
+    "kappa",
     "golden",
     "quasicrystal"
    ],
    "refs": [
-    "B18"
+    "B18",
+    "B47",
+    "B56",
+    "S1"
    ],
    "obstacle": "units_scale",
    "obstacle_conf": 9,
    "status": "banked",
-   "domain": "physics"
+   "domain": "dynamics"
   },
   "B260": {
    "slug": "coulomb branch reframing",
@@ -25485,6 +25505,10 @@
     "torsion"
    ],
    "refs": [
+    "B39",
+    "B42",
+    "B46",
+    "B47",
     "S1"
    ],
    "obstacle": "units_scale",
@@ -25657,6 +25681,8 @@
     "firewall"
    ],
    "refs": [
+    "B578",
+    "B771",
     "P64"
    ],
    "obstacle": "particle_dict",
@@ -25680,15 +25706,17 @@
   "B3": {
    "slug": "regge complex",
    "motifs": [
+    "choice",
     "figure_eight"
    ],
    "refs": [
+    "B716",
     "L196"
    ],
    "obstacle": "spacetime_3p1",
    "obstacle_conf": 1,
    "status": "dead",
-   "domain": "topology"
+   "domain": "arithmetic"
   },
   "B400": {
    "slug": "canonical frame",
@@ -26541,6 +26569,7 @@
    "slug": "markov fricke arithmetic route",
    "motifs": [],
    "refs": [
+    "B47",
     "S1"
    ],
    "obstacle": null,
@@ -26830,9 +26859,11 @@
   "B44": {
    "slug": "topological torsion route",
    "motifs": [
+    "trace_map",
     "torsion"
    ],
    "refs": [
+    "B47",
     "S1"
    ],
    "obstacle": "units_scale",
@@ -27033,7 +27064,10 @@
   "B45": {
    "slug": "renormalization fixed point route",
    "motifs": [],
-   "refs": [],
+   "refs": [
+    "B47",
+    "S1"
+   ],
    "obstacle": "units_scale",
    "obstacle_conf": 3,
    "status": "open",
@@ -30490,7 +30524,8 @@
    ],
    "refs": [
     "B614",
-    "B616"
+    "B616",
+    "B633"
    ],
    "obstacle": "measure",
    "obstacle_conf": 5,
@@ -30512,7 +30547,8 @@
     "B581",
     "B613",
     "B621",
-    "B622"
+    "B622",
+    "B633"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 1,
@@ -32195,8 +32231,8 @@
    "refs": [
     "P16"
    ],
-   "obstacle": "cancellation",
-   "obstacle_conf": 2,
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 3,
    "status": "banked",
    "domain": "dynamics"
   },
@@ -32371,7 +32407,9 @@
     "B704",
     "B705",
     "B706",
-    "B708"
+    "B708",
+    "B776",
+    "B839"
    ],
    "obstacle": "measure",
    "obstacle_conf": 5,
@@ -34612,6 +34650,7 @@
     "markov_cubic"
    ],
    "refs": [
+    "B153",
     "B61",
     "B66",
     "B71",
@@ -34623,7 +34662,7 @@
     "V60"
    ],
    "obstacle": "spacetime_3p1",
-   "obstacle_conf": 9,
+   "obstacle_conf": 10,
    "status": "banked",
    "domain": "topology"
   },
@@ -34859,7 +34898,8 @@
    ],
    "refs": [
     "B685",
-    "B799"
+    "B799",
+    "B839"
    ],
    "obstacle": "spacetime_3p1",
    "obstacle_conf": 1,
@@ -35583,7 +35623,7 @@
     "B832"
    ],
    "obstacle": "measure",
-   "obstacle_conf": 3,
+   "obstacle_conf": 4,
    "status": "banked",
    "domain": "dynamics"
   },
@@ -35645,7 +35685,8 @@
     "B635",
     "B652",
     "B660",
-    "B811"
+    "B811",
+    "B982"
    ],
    "obstacle": null,
    "obstacle_conf": 0,
@@ -35801,6 +35842,7 @@
     "B795",
     "B797",
     "B846",
+    "B878",
     "P5"
    ],
    "obstacle": null,
@@ -38828,7 +38870,7 @@
    ],
    "obstacle": null,
    "obstacle_conf": 0,
-   "status": "banked",
+   "status": "dead",
    "domain": "dynamics"
   },
   "B973": {

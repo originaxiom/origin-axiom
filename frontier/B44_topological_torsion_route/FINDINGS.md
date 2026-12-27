@@ -37,3 +37,8 @@ mapping-torus/torsion interpretation.
 
 ESCALATED(2026-12-22: this arc stayed OPEN through main's absence of 2026-12-03 to 2026-12-22; next: triaged at
 Review 98, its next step run or the arc closed with a dated verdict).
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is NEGATIVE from this day**, by B47: "S1 is conditional, not derived.". That the tangent return inherits the torsion of the mapping torus is a case of the condition T1 of B47, which the frame does not give.
+*Not claimed:* That T1 is false, or that no other route could give it. The identity between the determinant and the trace stands.

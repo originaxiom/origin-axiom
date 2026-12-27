@@ -82,3 +82,9 @@ unwritable by design, not by omission.
 - `B58`'s three directories still defeat any single-id writer.
 
 `tests/test_b834_wave3b.py`
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The agreement of the readers was measured again by a second panel and held (0.9300), and the rule for mixed arcs comes from here.
+**UNSETTLED:** Whether the panel would catch a wrong label; and which of the folders without a findings page are stubs.

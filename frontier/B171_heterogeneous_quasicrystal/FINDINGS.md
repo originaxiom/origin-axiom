@@ -82,3 +82,12 @@ woven spectrum; B3 the density-trap null (chance-hit vs label-sum); B4 the 0.611
 ESCALATED(2026-10-02, B1448). OPEN since Phase 0: the baselines show the woven metallic spectrum inherits both
 rank-two ladders and quantify the density trap; the rank-three combination gap is unsettled and no later phase was
 run. Carried by name. Owner: cc.
+
+## Dated note, 2026-12-27 (P-318; named by the sweep of 2026-10-23, worked out by the builder)
+
+**What was open here is answered in B172 and B173, with what their notes of today take back.** The gap near 0.9677 has the label (-1, -1): averaged over 64 starting phases its value is within 4 parts in a million of it.
+
+## The question of this arc is answered, 2026-12-27 (P-334; main's reading of October, checked by the builder)
+
+**The verdict was OPEN and is PROVED from this day**, by B172: "gap is a genuine combination gap (interaction-born)". This arc measured the ground and left the question whether there is a gap that needs both frequencies. There is one.
+*Not claimed:* Which label it has: the one given there does not hold (its note of 2026-12-27). And it is shown by number.

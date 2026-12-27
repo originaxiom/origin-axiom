@@ -1,5 +1,5 @@
 (1) Vol mirror-EVEN: True  (Vol=2.0298832128)
-(2) CS mirror-ODD (complex vol conjugates): True ; CS=1.78e-15 (=0 amphichiral)
+(2) CS mirror-ODD (complex vol conjugates): True ; CS=2.66e-15 (=0 amphichiral)
 (3) cusp shape 2sqrt3 i mirror-FIXED (even): True  (tau=3.464102i)
 (4) length spectrum mirror-EVEN (orientation-independent): True  (systole=1.087070)
 

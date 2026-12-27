@@ -1,7 +1,7 @@
 {
  "id": "B7",
- "verdict": "OPEN",
- "claim_one_line": "Gradient flow of the exact golden potential is Fisher-KPP and converges to phi, but the dynamics and diffusion constant are inserted.",
+ "verdict": "PROVED",
+ "claim_one_line": "Gradient flow of the exact golden potential is Fisher-KPP and converges to phi, but the dynamics and diffusion constant are inserted. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the reaction term is exact, and the field runs to the golden number. UNSETTLED: the first-order dynamics and the diffusion constant, which are put in and not derived; and the speed that the page gives does not hold, see the note.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

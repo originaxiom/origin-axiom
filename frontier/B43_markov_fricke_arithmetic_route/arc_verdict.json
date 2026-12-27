@@ -1,7 +1,7 @@
 {
  "id": "B43",
- "verdict": "OPEN",
- "claim_one_line": "The Markov-Fricke discriminant route reaches I=1/4 only after assuming an integer-trace filter; without it the discriminant is continuous with no arithmetic minimum.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "The Markov-Fricke discriminant route reaches I=1/4 only after assuming an integer-trace filter; without it the discriminant is continuous with no arithmetic minimum. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: \"S1 is conditional, not derived.\". The filter by whole traces that this page has to assume is a case of the condition T1 of B47, which the frame does not give. Not claimed: That T1 is false, or that no other route could give it. What follows once it is put in stands.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

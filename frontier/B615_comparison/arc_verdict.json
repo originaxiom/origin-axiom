@@ -1,7 +1,7 @@
 {
  "id": "B615",
- "verdict": "OPEN",
- "claim_one_line": "The Branch-3 comparison returned AMBIGUOUS (Sidak p=0.078, zero matches at the tight tier), banked as suggestive-only with no escalation.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "The Branch-3 comparison returned AMBIGUOUS (Sidak p=0.078, zero matches at the tight tier), banked as suggestive-only with no escalation. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B633: \"the AMBIGUOUS dissolves\". The p of 0.0775 came from target values of mixed schemes and scales. With the mended values the same sealed grids give 0.145 and more, which is what chance gives. Not claimed: The sealed verdict of the day was AMBIGUOUS, and it stands in the text above as it was sealed.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

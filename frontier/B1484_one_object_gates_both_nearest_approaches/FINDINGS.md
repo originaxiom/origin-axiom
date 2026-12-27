@@ -60,3 +60,13 @@ H_u = (1/2, 2, −2) differs from D only in Y. So every character of that torus 
 One loop; thresholds, two-loop terms and the value of the supersymmetric scale move 0.7143 by amounts comparable to its
 distance from 0.7172, so "0.714 against 0.717" is agreement at the level of the approximation, not a measurement of
 anything. The measured inputs are quoted, not derived. §2 is a reading: it uses sm:B1283's light content as banked.
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**In a frame that counts matter by an index S3 does tie D to Q, if the index comes from an abelian flux.** The last paragraph of section 2 says that it no longer does. But D has -2 times the
+weights of Q in every one of the three directions, and on a flat bulk of dimension 2k the index of a line bundle goes by the k-th power of its weight. So
+
+> ind(D) = (-2)^k ind(Q), for each component of the colour and weak representations.
+
+A flux that gives families of quark doublets gives triplets as well, twice as many or more. What can untie them is curvature in the bulk, which adds terms of lower degree, or a bundle that is not
+abelian. *Not looked at here:* which of these the frames of the record have.

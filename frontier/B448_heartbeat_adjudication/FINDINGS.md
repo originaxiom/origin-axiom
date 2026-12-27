@@ -117,3 +117,7 @@ python3 orbit_fields.py         # the tower, k=1..7 (Groebner, ~1 min)
 python3 silver_control.py       # the control (gate + beat fields)
 pytest ../../tests/test_b448.py
 ```
+
+## Dated note, 2026-12-27 (P-318; main)
+
+**"One of sixteen" says nothing about selection: the definition forces it.** The closing rule that was in neither handoff is: a word, then the word read backwards without its last letter, then the other letter than the last. Main has tried all sixteen rules 1 -> ab, 2 -> cd against it. After one step four of them agree; from two steps on exactly one does, 1 -> 12, 2 -> 11, and it is written into the rule. If one begins with the letter 2 it is 1 -> 22, 2 -> 21, the same with the letters exchanged. *So the question that stood open here is closed, with nothing gained.*

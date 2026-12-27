@@ -45,3 +45,9 @@ object — and the owed counter identification is the single remaining step of R
 
 **Locks:** the 34/4, 29/0, 11 = 10+1, and 35-parabolic numbers as fast exact
 assertions on a compact re-run (the stabilizer dims from the 16×45 rank computations).
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**"The pair" is two things, and they are not one: the pair of the cascade, the singlet of the first step and the pure spinor of the second, is not the pair that gives K in B969.** B969 takes two vectors of the vacuum block and reads K from the cubic N(sA + tB), which has no
+rational root. For the cascade's pair that cubic is nought for every s and t: under SO(10) the 27 is 1 + 10 + 16, its cubic has the terms 1 10 10 and 16 16 10 and no others, and each needs a part in the 10, which neither
+of the two has. So no cubic field belongs to it.

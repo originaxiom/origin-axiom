@@ -1,7 +1,7 @@
 {
  "id": "B23",
- "verdict": "OPEN",
- "claim_one_line": "The exact perturbation expansion at (1,1,1) isolates the single nonlinear term 2uw, but no BKL/Misner dictionary is derived.",
+ "verdict": "PROVED",
+ "claim_one_line": "The exact perturbation expansion at (1,1,1) isolates the single nonlinear term 2uw, but no BKL/Misner dictionary is derived. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the expansion of the trace map at (1, 1, 1) is exact, with one term that is not linear. UNSETTLED: a dictionary to the variables of a cosmology: none is derived there, and the Lorentzian signature that B97 found is there by construction.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

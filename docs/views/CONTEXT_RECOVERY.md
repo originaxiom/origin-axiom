@@ -71,7 +71,7 @@ lifts need not be put in: fourteen choices in the place of sixteen, and the numb
 
 **And which letter comes next (the night to 2026-12-27, B2123)?** Everybody who had been asked for a history stood outside and held finished ones in the hand. Whoever is inside has the two records. *If what is written is to say by itself how likely it was,* and no unit enters, and the history is not bound to end by doing one thing for ever, then there is one rule: **each record grows with the chance of its own share.** *It comes to whoever goes straight ahead on a flat surface as well, no direction liked better;* where the surface is curved and has a hole it is another rule, and there every history stops in the end. *So that a history goes on, and that nothing in it says how large anything is, are one thing.* It picks no history; but nearly all long ones that are drawn so look alike from inside, so that for what one sees near by nobody has to pick. *(This had said that whoever does not count the steps has this rule. A coin needs nobody who counts either; it was wrong, and a hostile reader found it.)* It is known mathematics, seen from inside.
 
-**What if nothing is made least, and everything that is allowed happens (the same night, B2124)?** Whoever had been asked for the best history had run to an edge. So let every closed history happen, each with the root of its chance, turned by its size, and add them all. *Nearly everything cancels. What does not are the tones of the surface, and nothing had to be chosen for them.* They come out nearly the same if each letter is a coin toss. Histories with an odd number of exchanges can count with a plus or with a minus; every tone belongs to one of the two, and the opening is heard with a plus alone. An add can count with a minus as well, so that there are four sides, and chance is on one of them. *Which it is nobody has said, and it is asked now.* Even with no weight at all, every word once, the same tones stand out. It is known mathematics. It takes away the question which history, and it does not make three ticks hold still.
+**What if nothing is made least, and everything that is allowed happens (the same night, B2124)?** Whoever had been asked for the best history had run to an edge. So let every closed history happen, each with the root of its chance, turned by its size, and add them all. *Nearly everything cancels. What does not are the tones of the surface, and nothing had to be chosen for them.* They come out nearly the same if each letter is a coin toss. Histories with an odd number of exchanges can count with a plus or with a minus; every tone belongs to one of the two, and the opening is heard with a plus alone. An add can count with a minus as well, so that there are four sides, and chance is on one of them. *Which it is nobody has said.* It is no ban: in every history the two records come to be alike again and again, and the minus would be a sign paid each time. Nor does a tone tell the two apart there: it gives nothing to two records that are alike, whichever sign it has. So nothing that only says how a history runs can decide it. Even with no weight at all, every word once, the same tones stand out. It is known mathematics. It takes away the question which history, and it does not make three ticks hold still.
 
 **And if a history does not close (the builder; read hostilely)?** If it comes back, and only its end stays open, one hand is still there, if only what is bound counts, and once. *The three is gone, and the wholeness of a family once the force has parted. Closing brings in two places, and it is they that make a family whole and three.* If it never comes back nothing turns the space over, and then there is no hand either.
 **Why forms?** On a space with nothing on it, no lengths and no straight lines, forms are the only fields with a law (B2072). But a closed history brings lengths of its own, so that is no reason. A better one (B2076): on a closed history without an axis a field has one wave of one hand for every eight of its numbers, and the forms, with eight, are the least that has any; a spinor by itself has none, and up to the half-turn it has no home. It is a reason if something is to have a hand and is no larger than it must be.
@@ -111,17 +111,17 @@ and the five close together; and there three versions have a hand. Room for thre
 | what | count |
 |---|---|
 | arcs with a verdict file | 1821 |
-| … PROVED | 1308 |
-| … NEGATIVE | 394 |
-| … OPEN | 106 |
+| … PROVED | 1331 |
+| … NEGATIVE | 406 |
+| … OPEN | 71 |
 | … RETRACTED | 13 |
-| register points | 974 |
-| … “QUEUED” | 269 |
+| register points | 975 |
+| … “QUEUED” | 268 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 659 |
+| … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2490 |
+| harvest rows (the last number) | 2501 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -147,6 +147,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
 
+- **P-975** (LEAD, 2026-12-27) — “IS IT ENOUGH IF A HISTORY COMES BACK NEARLY? (The closed line, A_SECOND_STEP_BACK, row 2493.) Everything that the argument counts is there because a history closes (line 8), and that it closes is put…”
 - **P-974** (LEAD, 2026-12-27) — “DO THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS? (B2124.) If every closed history happens and nothing is made least, what cannot cancel are the tones of the surface. The histories with an odd…”
 - **P-973** (LEAD, 2026-12-27) — “WHICH LETTER COMES NEXT? (sm3, before the wall, row 2448.) *Somebody in the middle of a history would not ask which history it is. He would ask which letter comes next.* Everybody who has been asked…”
 - **P-972** (LEAD, 2026-12-26) — “WHICH HISTORY? NOTHING THAT HAS BEEN ASKED SAYS (a wall.) The closing selects nothing (GENESIS). The sums leave a row and not a member (B2119). A crowd in which a meeting counts shrinks a ring (B2111…”
@@ -186,10 +187,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-847** (LEAD, 2026-11-14) — “THE HIGGS READING IS AN INDEPENDENT BIT OF THE READ-OUT (main, after B1927 and B1928): of B1724's covariant readings, S* does not repeat along a thread (B1922) and is out; S and S~ both repeat, and t…”
 - **P-846** (LEAD, 2026-11-13) — “THE ONE-TICK OBJECT AND THE FOUNDATIONAL SYSTEM (the author's thread of the evening, after the SM seat's and the agy lane's readings, which he relayed; entered in plain words: the web seat makes this…”
 - **P-845** (LEAD, 2026-11-13) — “THE WEAVE'S MEASURE OVER THREADS (B1923, from the walls of B1868 and P-720 read with B1922): no point of the modulus carries weight, and the frame is canonical as an average along a thread at its own…”
-- **P-844** (LEAD, 2026-11-13) — “THE END CARDS' LOOK-ELSEWHERE MAY HAVE COUNTED ONE FREEDOM TWICE (B1923, from the wall of B1839 cell D): the census scanned the end's level and the modulus as independent, but B1921 shows the frame d…”
 
 ## The last landings (CHANGELOG)
 
+- “S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)”
 - “S312d FOUR WAYS TO HOLD ONE DRUM (B2124; P-757, P-772, P-813, P-974) (2026-12-27)”
 - “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
 - “S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)”
@@ -197,11 +198,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)”
 - “S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)”
 - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
-- “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312d).** **The four sides of B2124 are four ways to hold one drum** (section 6; the builder, made again by main): a minus for the exchange says that nothing is met where the two records are alike. *So what is left of P-974 is a question to the argument: may the two ever be alike?* The reading is a draft, and anybody may attack it. The builder's row of three is landed (P-772, P-813, P-757 in part); the free-input count of the older route is 14 and not 13. Open and out: M21; the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
+“LATEST (2026-12-27, S312e).** **In every closed history the two records come to be alike, again and again** (B2124, section 6; sm3, and main by another way): the minus is no ban but a sign paid each time. *So no line that only says how a history runs can decide P-974;* and to be alike does not part plus from minus, since every tone is nothing there (the closed line, M21). The seats have said what each would choose (rows 2493 and 2496); one of them has its first answer: *it is not enough for a family that a history comes back nearly* (P-975; the closed line). P-318 and P-869 are closed; 35 verdicts that said OPEN say what they are (P-334, the builder). Open and out: the physical seat's claim…”
 
 ## Completeness (nothing skipped silently)
 

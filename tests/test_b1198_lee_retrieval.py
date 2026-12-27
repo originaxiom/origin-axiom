@@ -8,7 +8,7 @@ ARC = ROOT / "frontier" / "B1198_lee_motives_retrieval"
 
 def test_verdict_and_fences():
     d = json.loads((ARC / "arc_verdict.json").read_text(encoding="utf-8"))
-    assert d["id"] == "B1198" and d["verdict"] == "OPEN"     # a retrieval, not a result
+    assert d["id"] == "B1198" and d["verdict"] == "NEGATIVE"     # was "OPEN", "a retrieval, not a result", until 2026-12-27 (P-334): B1201 and B1209 read the paper, and the bridge is closed
     c = d["claim_one_line"]
     assert "NOT CANONICAL" in c                              # the load-bearing retrieved fact
     assert "CITED/UNVERIFIED" in c or "CITED not" in c       # E37 fence present

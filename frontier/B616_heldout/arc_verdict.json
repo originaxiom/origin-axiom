@@ -1,7 +1,7 @@
 {
  "id": "B616",
- "verdict": "OPEN",
- "claim_one_line": "The held-out second object matches at its noise expectation, leaving the figure-eight's excess uncorroborated; the sealed verdict is STILL-AMBIGUOUS.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "The held-out second object matches at its noise expectation, leaving the figure-eight's excess uncorroborated; the sealed verdict is STILL-AMBIGUOUS. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B633: \"the AMBIGUOUS dissolves\". The question left here was whether the excess of the figure-eight is real, since the second object showed none. The excess itself is gone. Not claimed: The sealed verdict of the day was STILL-AMBIGUOUS, and it stands in the text above as it was sealed. The other probes named above need not be run for this question.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

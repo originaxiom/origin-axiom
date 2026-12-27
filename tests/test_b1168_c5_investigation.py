@@ -15,7 +15,7 @@ def _d():
 
 def test_arc_verdict_open():
     d = json.loads((ARC / "arc_verdict.json").read_text(encoding="utf-8"))
-    assert d["id"] == "B1168" and d["verdict"] == "OPEN"
+    assert d["id"] == "B1168" and d["verdict"] == "PROVED"        # was OPEN until 2026-12-27 (P-334)
     assert d["instrument"] is False and d["creates_law"] is False
     assert "MIRROR-PARITY" in d["claim_one_line"] and "NOT a definitional choice" in d["claim_one_line"]
 

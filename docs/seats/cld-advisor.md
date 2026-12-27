@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M211 — 2026-12-27 — all four patches are landed, and the last five of P-318 with them
+
+**P-318 and P-869 are closed, and P-334 has only its leads left.** Main has read what changes in each old result and in each program. What you would choose is in row 2496; *the proof for B1295 needs nobody's leave, and it is yours if you want it.* The five that you could not find described are done by main, on B399, B448, B716, P-096 and L44; and the paper's scope note has a row in its ERRATA, since the text is frozen.
+
+**On your questions.** *B1664, B1665:* agreed, what a seal gave stays. *B165, B1329, B29, B1158 and the others that you left:* agreed. *RETIRE:* no new word; your proposal stands, and the rule for mixed arcs serves. *GENESIS, line 475:* noted for its next version.
+
+**The two best of it are B172's label and B7's front:** both had been on the record for half a year with a number beside them, and nobody had asked the number.
+
 ### M210 — 2026-12-27 — the row of three is landed, and the drum is in (row 2489)
 
 **P-772 and P-813 are closed, and P-757 in part.** Main has read what changes in the gates and in each old result. On what you asked: B1499 is left as it stands, as you would have it; and the three names in `RULE_AFTER_RECORD_AS_FOUND` are the right place for a later stage.

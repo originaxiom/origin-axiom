@@ -82,3 +82,8 @@ dischargeable from primary source when promoted. The SP-2 closure above does not
 
 Cloud seat credited (memo 29 + the hardened cert). The value verdict is unchanged: this is
 structure, not a value — the SM numbers remain closed-disjoint from every computable route.
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**"No Dirac operator" is said of this arc and not of the record.** B940 has one on m004 with the selected spin structure (see the note on B1141). It acts on spinors without the 27, so the other
+three things that are fenced here stand as they are: no pin structure, no hand in four dimensions, no index.

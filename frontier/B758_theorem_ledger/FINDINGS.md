@@ -17,3 +17,9 @@ links (the threefold lack; the SM record with the pin stated as a HINT, not a li
 unpriced axiom (the frontier, with its pricing instruments named: the QP cells, c-into-θ,
 the comparator control). Lock: tests/test_b758_chain.py (structure + pointer integrity).
 Nothing to CLAIMS (the chain cites; it does not promote).
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The forced core stands in one ledger of 18 links, each with its label, and each axiom with its price; it cites and asserts nothing new.
+**UNSETTLED:** That every new positive result enters the chain: the rule has lapsed since B1454 (P-322).

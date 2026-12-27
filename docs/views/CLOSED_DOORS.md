@@ -5,8 +5,8 @@
 
 # The closed-door map (generated)
 
-**870 recorded closures — of which 692 are CLASSIFIED by mechanism and
-178 are merely ROUTED**, carrying an authored NEGATIVE verdict but no read of the
+**880 recorded closures — of which 692 are CLASSIFIED by mechanism and
+188 are merely ROUTED**, carrying an authored NEGATIVE verdict but no read of the
 arc yet: their `kill_form`, `fact_computed` and revival fields are deliberately UNSET
 rather than guessed (B836). Indexed by the mechanism that shut them rather than by arc
 number. A programme whose firewall works is mostly negatives; this is the shape of them.
@@ -14,7 +14,7 @@ number. A programme whose firewall works is mostly negatives; this is the shape 
 | mechanism | doors | facts not computed |
 |---|---|---|
 | `“other”` | 359 | 343 |
-| `“unrouted-unclassified”` | 178 | 178 |
+| `“unrouted-unclassified”` | 188 | 188 |
 | `“kind-mismatch”` | 51 | 4 |
 | `“genericity”` | 38 | 1 |
 | `“no-landing-site”` | 30 | 1 |
@@ -143,7 +143,7 @@ number. A programme whose firewall works is mostly negatives; this is the shape 
 | `“Sealed (fa25925fc) and run once (64a2a3d4e): least chi2_ten 291.4 against 23.21 (fresh 291.5; an independent scan of every stored node agrees); the six alone reach 1.36 and the four alone 0.35, never together (the CKM clause fails rigorously); K's C_ten -197 (bits_CKM -194). NOT FOUND within the census's reach; nothing excluded beyond it.”` | 1 |  |
 | `“Sealed (c70b356f0) and run once (output committed unread at 1d218f158): P1 holds (least chi2_six 4.61 at delta 0.15, apex 162, (2/5, 4/5)), but 2.43% of 10^6 random hierarchies are as low once apex, line, reading, c and the level are re-made per target (r97.5 2.46% > 1%); D FAILS -- the 23 levels' look-elsewhere costs the screen. NEGATIVE as sealed; the small-cut ansatz end retired.”` | 1 |  |
 
-## Closures whose discriminating fact was not computed (540)
+## Closures whose discriminating fact was not computed (550)
 
 The standing rule is that a negative is only as sound as the in-sandbox computation of
 its discriminating fact. **B799 resolved all of these** — see `frontier/B799_uncomputed_doors/`.
@@ -690,3 +690,13 @@ its discriminating fact. **B799 resolved all of these** — see `frontier/B799_u
 | `B2066` | “That on the least closed history with room for it the energy of the line's own fields, at one loop, puts the…” | `“unrouted-unclassified”` |
 | `B2086` | “That a law on a closed odd history, with the half-turn for the split and every term in it that nothing on the…” | `“unrouted-unclassified”` |
 | `B2113` | “That what goes once round an evenly curved closed history costs least, at one loop and with the argument's li…” | `“unrouted-unclassified”` |
+| `B38` | “That asking for the least whole trace on the tangent return gives the coupling 1 with nothing put in: the ret…” | `“unrouted-unclassified”` |
+| `B43` | “That the discriminant of the Markov and Fricke form gives the invariant 1/4 with nothing put in: without a fi…” | `“unrouted-unclassified”` |
+| `B44` | “That the closure with torsion one gives the coupling 1 with nothing put in: the tangent return would have to…” | `“unrouted-unclassified”` |
+| `B45` | “That the projective return gives the coupling 1 with nothing put in: the first sector has to be taken as the…” | `“unrouted-unclassified”` |
+| `B615` | “That the comparison of Branch 3 shows more than chance: its p of 0.0775 came from target values of mixed sche…” | `“unrouted-unclassified”` |
+| `B616` | “That the figure-eight's excess in the comparison of Branch 3 is real and a second object could bear it out: t…” | `“unrouted-unclassified”` |
+| `B972` | “That the split of B947 into values and pencil is one that could have been stated beforehand: it hangs on how…” | `“unrouted-unclassified”` |
+| `B1074` | “That the lane of the mass ratios opens again by a residue that no choice of frame changes: B1076 made the com…” | `“unrouted-unclassified”` |
+| `B1130` | “That the figure-eight's Kashaev tower has a second end, with the root of 5: the coefficients up to the fourth…” | `“unrouted-unclassified”` |
+| `B1198` | “That the choice of a tangential base point in Lee's construction is a choice that the outside makes for this…” | `“unrouted-unclassified”` |

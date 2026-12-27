@@ -1,7 +1,7 @@
 {
  "id": "B44",
- "verdict": "OPEN",
- "claim_one_line": "Torsion-one closure |det(M-I)|=1 selects mu=3 and hence I=1/4, conditional on the tangent return inheriting a mapping-torus torsion interpretation.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "Torsion-one closure |det(M-I)|=1 selects mu=3 and hence I=1/4, conditional on the tangent return inheriting a mapping-torus torsion interpretation. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: \"S1 is conditional, not derived.\". That the tangent return inherits the torsion of the mapping torus is a case of the condition T1 of B47, which the frame does not give. Not claimed: That T1 is false, or that no other route could give it. The identity between the determinant and the trace stands.]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

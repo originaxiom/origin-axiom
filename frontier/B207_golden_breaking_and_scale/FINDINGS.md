@@ -79,3 +79,9 @@ claim; nothing to `CLAIMS.md`; P1–P16 untouched. The firewalled physics *readi
 - `python scale_volume.py` — the metallic bundle volumes (SnapPy): golden=2 v_tet (min), silver=v_oct,
   Aitken limit → 2 v_oct.
 - `tests/test_b207_golden_breaking_and_scale.py` — 3 locks (the volume lock is SnapPy-gated). 3 passed.
+
+## Dated note, 2026-12-27 (P-318; found by the sweep of 2026-10-23, worked out again by the builder)
+
+**"So any large hierarchy must come from the quantization level N" says more than Part 2 shows.** What is shown is that the regulator grows like the logarithm of m and that the volumes stay
+bounded. That N is the only other source is not shown, and the record has another since: ratios that go by the height of a modulus, which enters an exponent (B1656, B1720). The sentence
+is to be read as: *not from the regulator, and not from the volume.*
