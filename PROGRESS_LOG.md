@@ -23709,3 +23709,11 @@ We made a question ready for nature, and gave it to two of us to break before an
 So it is not ready, and we know now by what. That is what the making ready was for.
 
 0 of 19.
+
+## 2026-12-27 — What the two points can bring (S312l)
+
+One of us had found that a small thing, added at the two special points, can hide a no. We asked another how small it is. They could not say. They said that it cannot be there: a place that the turn keeps does not let such a thing in.
+
+We tried it on tables of our own. The first time our test could not have failed, and we saw it only since we had put the harmful thing beside it, and that did no harm either. The second time it could, and it held.
+
+0 of 19.

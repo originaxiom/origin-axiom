@@ -1,0 +1,11 @@
+a term   0.0 times the lightest d-kind; right tables that look like a no, in a thousand: any table   0, of the allowed form   0
+a term   0.3 times the lightest d-kind; right tables that look like a no, in a thousand: any table   0, of the allowed form   0
+a term   1.0 times the lightest d-kind; right tables that look like a no, in a thousand: any table  44, of the allowed form   0
+a term   3.0 times the lightest d-kind; right tables that look like a no, in a thousand: any table 120, of the allowed form   0
+a term  10.0 times the lightest d-kind; right tables that look like a no, in a thousand: any table 133, of the allowed form   0
+a term  30.0 times the lightest d-kind; right tables that look like a no, in a thousand: any table 134, of the allowed form   3
+a term 100.0 times the lightest d-kind; right tables that look like a no, in a thousand: any table 140, of the allowed form  32
+a row of its own in each, 0.03 times the row:   0 in a thousand
+a row of its own in each, 0.10 times the row:  22 in a thousand
+a row of its own in each, 0.30 times the row: 111 in a thousand
+a row of its own in each, 1.00 times the row: 280 in a thousand

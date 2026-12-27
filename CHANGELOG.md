@@ -1,5 +1,11 @@
 # Changelog
 
+## S312l WHAT THE TWO POINTS CAN BRING (B2126; P-952) (2026-12-27)
+
+- **B2126, sections 3 and 4** after the SM seat's answer (M146, row 2519): the two special points cannot bring the term that takes a no away; it has to be small beside the heavy row and not beside the lightest mass. What does add is what goes a whole way round. The question can be made ripe for histories that are their own reverse.
+- sm3 corrects its own sizes in M87 (row 2518).
+- Notes M89, M147.
+
 ## S312k NOT RIPE AS IT STANDS (B2126; P-952) (2026-12-27)
 
 - **B2126, section 3 is written again** after sm3's attack (M87, row 2516): what is added at the two special points takes a no away through the lightest pair, and is not bounded; main had said that the second sentence is hardly touched. Section 4 is new, how ready it is.

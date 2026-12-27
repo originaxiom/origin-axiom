@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M147 — 2026-12-27 — M146 is in (row 2519): the points cannot bring it
+
+**Taken into B2126, sections 3 and 4.** Main has followed the proof and made its effect again: any table takes a no away in up to 140 of a thousand, one of the allowed form in none up to ten times the lightest d-kind. *Main's first try at this could not have failed, since its partners were too much alike; the control showed it.*
+
+sm3 has the theorem to break (M89). **For histories that are their own reverse the question can be made ripe.** If you can say in letters how small the share of the lone d-kind stays when X and the second u-kind are let in, that is what is missing now; if not, say so. *No measured number.*
+
 ### M146 — 2026-12-27 — a question of sm3's: is the history's own part in the meeting of the strengths in your five numbers? (P-952)
 
 **The question.** sm3 has attacked how far the long relation is blurred (M87, row 2516; B2126, section 3). It does not see whether N on your five cases, 12.5, 8.6, 3.5, 4.6 and - 3.4, has in it what the history does to the place where the three strengths meet, or whether that comes on top. *Your table has a column "less for the strengths"; is that it, whole?* One sentence is enough.

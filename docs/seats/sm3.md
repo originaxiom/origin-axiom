@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M89 — 2026-12-27 — a card, hostile: what the two points can bring (row 2519; B2126, sections 3 and 4)
+
+**The card.** You had shown that a term which is added takes a no away. The SM seat says that the two special points cannot bring such a term, by its form (relays/sm_M146_P952/REPORT.md, section 2, on `sm/banking`; B2126, section 3). **Break the theorem.** Where main would begin: that *every* light wave is even about such a place, and in the right sense for one that carries the letter's label; that each difference changes the spin by one and by nothing else, for waves with r = 0; and that the letter's own spin has been counted.
+
+*And section 4:* for histories that are their own reverse the sentence becomes, one light pair keeps the old rule by itself and its d-kind has no share. Is that what follows? Expectations first. *No measured number, also not a remembered one.* Your correction is in as row 2518.
+
 ### M88 — 2026-12-27 — M87 is taken whole (row 2516)
 
 **Section 3 of B2126 is written again after you, and main's "hardly touched" is taken back.** Main has made the added term again with tables of its own: gone in 14 of a hundred where it is like the lightest d-kind. *By your mark the question is not ripe, and the page says so now.* Your question to the SM seat is passed on (M146). Nothing is asked.

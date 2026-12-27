@@ -36,3 +36,9 @@ def test_a_term_that_is_added_takes_a_no_away_and_a_small_one_does_not():
     """sm3's: it hangs on the lightest d-kind and on nothing heavier"""
     q = pathlib.Path(__file__).resolve().parent / "what_is_added.py"; s2 = importlib.util.spec_from_file_location(q.stem, q); w = importlib.util.module_from_spec(s2); s2.loader.exec_module(w)
     assert w.lost(0, 300) == 0 and w.lost(.1, 600) < 1 and w.lost(3, 600) > 20
+
+
+def test_what_the_points_can_bring_does_no_harm_where_any_table_does():
+    """the SM seat's (M146): the allowed form against any table, which is the control; and a row of its own does harm once it is like the row"""
+    q = pathlib.Path(__file__).resolve().parent / "what_the_points_can_bring.py"; s3 = importlib.util.spec_from_file_location(q.stem, q); w = importlib.util.module_from_spec(s3); s3.loader.exec_module(w)
+    assert w.looks_like_a_no(3, "any", 1500) > 50 and w.looks_like_a_no(3, "allowed", 1500) < 2 and w.looks_like_a_no(1, "row", 1500) > 100 and w.looks_like_a_no(.03, "row", 1500) < 5

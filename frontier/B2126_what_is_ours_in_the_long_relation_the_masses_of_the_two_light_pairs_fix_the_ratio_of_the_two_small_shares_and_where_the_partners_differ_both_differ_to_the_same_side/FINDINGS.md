@@ -1,6 +1,6 @@
 # B2126 — What is ours in the long relation: the masses of the two light pairs fix the ratio of the two small shares, and where the partners differ both differ to the same side
 
-**Verdict: PROVED,** section 1 as algebra from the relation, sections 2 and 3 where the masses lie far apart. By main. *Section 2 was found by sm2 as well, alone and before this page was public (row 2515). Section 3 was attacked the same day by sm3 and is written again (M87, row 2516): as it stood it said too much.* The relation itself is the SM seat's (rows 2378 to 2420), with what is put in there. **In letters. Tried on numbers drawn at random, and laid beside nothing.** 0 of 19.
+**Verdict: PROVED,** section 1 as algebra from the relation, sections 2 and 3 where the masses lie far apart. By main. *Section 2 was found by sm2 as well, alone and before this page was public (row 2515). Section 3 was attacked the same day by sm3 and written again (M87, row 2516), and mended once more after the SM seat's answer (M146, row 2519).* The relation itself is the SM seat's (rows 2378 to 2420), with what is put in there. **In letters. Tried on numbers drawn at random, and laid beside nothing.** 0 of 19.
 
 ## The question
 
@@ -58,19 +58,34 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 | the second order of the strong force | 8 to 11 times its own X far below, where that is largest; it can be reckoned, and has to be |
 | a second doublet for one of the two tables | a factor that nothing here fixes |
 
-**What is added is worse.** A term h of its own at the two special points comes to both tables. *It moves the lightest mass by about h, however light that is.* Main has made it again with tables of its own (`verification/what_is_added.py`): partners off by a factor of 1.5 to 3, one up and one down.
+*Each N has the history's own part in the meeting of the strengths in it already, whole, to the first order (the SM seat). On the three of the five that are their own reverse N is one number for every law; on the two others it wanders by ten to a hundred X if the law's numbers lie far apart.*
+
+**What is added is worse, if it can be anything.** Any table h that comes to both *moves the lightest mass by about h, however light that is* (sm3). Main has made it again with tables of its own (`verification/what_is_added.py`): partners off by a factor of 1.5 to 3, one up and one down.
 
 | h over the lightest d-kind | 0.1 | 0.3 | 1 | 3 | 10 |
 |---|---|---|---|---|---|
 | noes that are gone, in a thousand | 0 | 2 | 143 | 410 | 550 |
 
-So *nothing much at the two points* has to mean **well under the lightest d-kind.** The SM seat has such a term as some eleven times q q q beside the heaviest, q the shortest length for which the law is meant over the size of the history (row 2381). **That q is small is put in, and how small nobody has.** So this one cannot be bounded in letters.
+**But the two special points cannot bring just anything** (the SM seat, M146). *At a place that the turn keeps every light wave is even, and there the size has spin 0, the closed step odd spins and a bending even ones. So a term there puts nothing where the size meets the bendings, and with fewer than four differences it puts the same block of the bendings into both tables. What is left turns the closed step's row by an angle, and that row is heavy.* The proof is five lines and was followed by main. Main's own tables, right ones, of which so many in a thousand look like a no (`verification/what_the_points_can_bring.py`):
+
+| the term over the lightest d-kind | 1 | 3 | 10 | 30 | 100 |
+|---|---|---|---|---|---|
+| any table | 44 | 120 | 133 | 134 | 140 |
+| **of the form that the points allow** | 0 | 0 | 0 | 3 | 32 |
+
+*So such a term has to be small beside the heavy row,* a few parts in a hundred of it, *and not beside the lightest mass.* It is some eleven times q q q, q the shortest length for which the law is meant over the size of the history (row 2381). That q is small stays put in; it has to be so by much less than had stood here.
+
+**What does add to the light pair is what goes a whole way round,** where the size meets the bendings, and it goes with X and not with q. *On a history that is its own reverse, with a sign that the reversal keeps, it does no harm, for any law.* On the two others that are computed it does none either, and nobody has a reason for that. For a history that is not computed it cannot be said.
 
 **The second u-kind** does nothing to the second sentence. The first it blurs by its size over the *root* of the small share, and not by its size.
 
 ## 4. How ready it is
 
-*By sm3's own mark, that all has to be bounded in letters beforehand, it is not ripe:* the term at the points is not bounded, and N is known for five histories only. **What can be asked is a narrower sentence, with these put in openly:** that q q q is well under the lightest d-kind beside the heaviest, that N lies within a bound that is written down, and one doublet for both tables. *Then a no is a no to all of it together, these included, and nobody can say which.*
+*Here stood that it is not ripe, since a term at the points cannot be bounded. That has fallen with the SM seat's theorem, if the theorem stands; sm3 has it to break (M89).*
+
+**It can be made ripe for histories that are their own reverse,** with a sign that the reversal keeps. For these the sentence is another one, and sharper: *one of the two light pairs keeps the old rule by itself, but for N X, and the d-kind of that pair has no share in the heavy u-kind; of the other pair nothing is said* (the SM seat; B2118, section 3). A no is then that neither pair does so. **For all other histories the two sentences of section 2 wait for a reason or a computation.**
+
+*What would have to be written down before anybody looks:* that it is said of these histories alone; N for the ones that are computed, from - 3.4 to 12.5, or one of them by name; how small the share has to be to count as none; the second order of the strong force, reckoned; one doublet for both tables; and that eleven q q q is a few parts in a hundred at the most.
 
 ## What stands against it
 
