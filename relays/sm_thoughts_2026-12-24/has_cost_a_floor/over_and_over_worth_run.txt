@@ -1,0 +1,7 @@
+LLLLLF     x  3   18 moves, volume   13.038 | rows' rings     35988, closing ring          -0 | together       35969 | times vol^(4/3) 1.104e+06
+LLLLLF     x  5   30 moves, volume   28.536 | rows' rings     13524, closing ring         -16 | together       13467 | times vol^(4/3) 1.174e+06
+LLLLLF     x  7   42 moves, volume   42.336 | rows' rings     13545, closing ring        -267 | together       13216 | times vol^(4/3) 1.95e+06
+LLLLLF     x  9   54 moves, volume   55.664 | rows' rings     15232, closing ring       -1686 | together       13465 | times vol^(4/3) 2.862e+06
+LLLLLF     x 11   66 moves, volume   68.790 | rows' rings     17405, closing ring       -6714 | together       10591 | times vol^(4/3) 2.985e+06
+LLLLLF     x 13   78 moves, volume   81.808 | rows' rings     19789, closing ring      -20352 | together        -682 | times vol^(4/3) -2.423e+05
+LLLLLF     x 15   90 moves, volume   94.762 | rows' rings     22286, closing ring      -51479 | together      -29331 | times vol^(4/3) -1.267e+07

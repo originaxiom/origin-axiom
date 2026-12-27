@@ -1,0 +1,17 @@
+LLLF       x  3   12 moves, volume   11.199 | rows' rings        97, closing ring          -0 | together          80 | times vol^(4/3) 2013
+LLLF       x  5   20 moves, volume   24.676 | rows' rings       565, closing ring         -32 | together         497 | times vol^(4/3) 3.571e+04
+LLLF       x  7   28 moves, volume   36.748 | rows' rings       826, closing ring        -438 | together         334 | times vol^(4/3) 4.081e+04
+LLLF       x  9   36 moves, volume   48.403 | rows' rings      1078, closing ring       -2547 | together       -1540 | times vol^(4/3) -2.717e+05
+LLLF       x 11   44 moves, volume   59.871 | rows' rings      1327, closing ring       -9736 | together       -8497 | times vol^(4/3) -1.99e+06
+LLLF       x 13   52 moves, volume   71.240 | rows' rings      1574, closing ring      -28834 | together      -27363 | times vol^(4/3) -8.081e+06
+LLLF       x 15   60 moves, volume   82.550 | rows' rings      1821, closing ring      -71872 | together      -70171 | times vol^(4/3) -2.522e+07
+LLLF       x 17   68 moves, volume   93.822 | rows' rings      2067, closing ring     -158183 | together     -156252 | times vol^(4/3) -6.661e+07
+LLLF       x 19   76 moves, volume  105.067 | rows' rings      2313, closing ring     -316848 | together     -314688 | times vol^(4/3) -1.56e+08
+LLLF       x 21   84 moves, volume  116.293 | rows' rings      2559, closing ring     -589489 | together     -587099 | times vol^(4/3) -3.333e+08
+LFLLLLFLLLLF: not carried on (closing ring of three times 1.308718)
+FLLLLFLLLLF: not carried on (closing ring of three times 1.822813)
+LFLFLLLLLF x  3   30 moves, volume   37.600 | rows' rings      4876, closing ring        -583 | together        4238 | times vol^(4/3) 5.338e+05
+LFLFLLLLLF x  5   50 moves, volume   65.008 | rows' rings      5055, closing ring      -17015 | together      -12055 | times vol^(4/3) -3.151e+06
+LFLFLLLLLF x  7   70 moves, volume   91.919 | rows' rings      6059, closing ring     -142461 | together     -136536 | times vol^(4/3) -5.664e+07
+LLFLLLLFLLLLF: not carried on (closing ring of three times 1.168611)
+LLLLLFLLLFLLLLLF: not carried on (closing ring of three times 1.172771)

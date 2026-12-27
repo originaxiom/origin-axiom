@@ -1,0 +1,25 @@
+three ticks: asked 71 of 71, signs 93 | five ticks: 1023 of 1023, signs 1509 | longer rows 36 | seven ticks 40
+not asked: []
+signs that are cheap (worth above nothing): 398 of 1602
+at a fixed curving
+   LFLFLLLLLF                 places 2 2 6          moves 10 volume   7.028 worth    55253, times vol^(4/3)    743882
+   LFLLLLLFLLLLLF             places 2 6 6          moves 14 volume   9.354 worth    53393, times vol^(4/3)   1052302
+   FFLLLFFLLLLF               places 1 1 4 1 5      moves 12 volume   9.195 worth    39391, times vol^(4/3)    758803
+   FFLFFLLLLF                 places 1 1 2 1 5      moves 10 volume   8.373 worth    36270, times vol^(4/3)    616625
+   LLLLLFLLLLLFLLLLLF         places 6 6 6          moves 18 volume  13.038 worth    35969, times vol^(4/3)   1103768
+   FLLLFFLLLLFLLLLF           places 1 4 1 5 5      moves 16 volume  13.021 worth    33926, times vol^(4/3)   1039229
+   LFLLLFLLLLLF               places 2 4 6          moves 12 volume   8.927 worth    31183, times vol^(4/3)    577468
+   LLLFLLLLLFLLLLLF           places 4 6 6          moves 16 volume  12.395 worth    26257, times vol^(4/3)    753219
+   LFLLLLFLLLLF               places 2 5 5          moves 12 volume   9.046 worth    24485, times vol^(4/3)    461469
+at a fixed volume
+   LLLLLFLLLLLFLLLLLFLLLLLFLLLLLF places 6 6 6 6 6      moves 30 volume  28.536 worth    13467, times vol^(4/3)   1174384
+   LLLLLFLLLLLFLLLLLF         places 6 6 6          moves 18 volume  13.038 worth    35969, times vol^(4/3)   1103768
+   LFLLLLLFLLLLLF             places 2 6 6          moves 14 volume   9.354 worth    53393, times vol^(4/3)   1052302
+   FLLLFFLLLLFLLLLF           places 1 4 1 5 5      moves 16 volume  13.021 worth    33926, times vol^(4/3)   1039229
+   LFLLLLLFLLLLLFLLLLLFLLLLLF places 2 6 6 6 6      moves 26 volume  25.015 worth    13381, times vol^(4/3)    978940
+   LLLFLLLLLFLLLLLFLLLLLFLLLLLF places 4 6 6 6 6      moves 28 volume  27.716 worth    11671, times vol^(4/3)    978880
+   FLLLLFLLLLLFLLLLLFLLLLF    places 1 5 6 6 5      moves 23 volume  21.183 worth    15899, times vol^(4/3)    931828
+   FLLLLFLFLLLLLFLLLLF        places 1 5 2 6 5      moves 19 volume  17.551 worth    19047, times vol^(4/3)    868784
+   LLLFLLLLLFLLLFLLLLLFLLLLLF places 4 6 4 6 6      moves 26 volume  26.891 worth    10044, times vol^(4/3)    809185
+longer rows best: places 4 5 9 worth -2159525; worst: -2836151185
+seven ticks best: places 1 1 1 4 1 1 5 worth 12734; worst: -13107823
