@@ -45,6 +45,8 @@ I had written that the search for such sentences has an end: count what could be
 
 *One order further* the second u-kind gets one by the force going round, and how much that is, is an address (THE_THREE_U_KINDS.md).
 
+**What one given history saves** *(added 02:16 UTC)*. There its own shape is not free any more: **eleven numbers of the law make the eighteen things, ten without differences** (by the rank, on two histories). In the plain theory with neutral states the same tables have twenty-two, nine masses, four of mixing and nine of the neutral ones, and all are free; here two of the masses are nothing at this order, and two of the mixing are nobody's. docs/THE_ARGUMENT.md says that the history puts in five lines more, or seven, *and saves no number* (sm2, M55). That is right for what stands there. **With one line more, "one letter with a direction gives mass", it does: seven, or eight.** *What it costs:* the name of the history; and all of it is first order, before anything goes round.
+
 ## 4. How it was tried
 
 - *At a place, all terms listed:* a neutral state by itself has two if the law turns label and space each by itself, five if only both together. On the light waves there are two each time, and none joins size and bending.
