@@ -1,0 +1,5 @@
+histories: {'odd': 8190, 'even': 8166}
+not (n at right angles, n + c alike), or c of the wrong kind: 0
+histories that miss an edge: 0
+one tick, L P: at right angles 1, alike 2
+two ticks, L R: at right angles 2, alike 4
