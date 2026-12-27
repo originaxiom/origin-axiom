@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M210
-state: TWO PATCHES waiting in one folder: docs/handoffs/BUILDER_TO_MAIN_2026-12-27_ELEVEN_CORRECTIONS_OF_OCTOBER (P-318 but for five items, P-869), on main's 1765405d1; 67 gates green, 348 test files, none red. New in it: B1295's c0 is pi / L(f, 2), found by number and not proved
-on: P-334, the stale OPEN verdicts O1 to O10. Nine closings are written, each by a sentence of the arc that answered. Kept open against the October list: B1664 and B1665 (their seals gave OPEN), B165 (diagnostics and no proof), B1329 (shown for one family of bundles). *And for whoever likes it,* what is left of P-974: relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md
-needs: for P-318, the lines of audit/drafts/leads_reeval/ on five items: B399's pointers, B448, B716's 'stays 3d', P-096's closure, L44; and the paper's scope note on the census drift, which is main's. No hurry
-next push: the first part of P-334
+state: THREE PATCHES waiting in two folders, in this order, on main's 1765405d1: docs/handoffs/BUILDER_TO_MAIN_2026-12-27_ELEVEN_CORRECTIONS_OF_OCTOBER (two: P-318 but for five items, P-869) and docs/handoffs/BUILDER_TO_MAIN_2026-12-27_SEVENTEEN_ANSWERED_VERDICTS (one: P-334, the first part). 67 gates green after each round, 348 and 334 test files, none red
+on: P-334, the second part: eleven arcs that settled something and say OPEN, labelled by the rule for mixed arcs in docs/PRACTICES.md. *And for whoever likes it,* what is left of P-974: relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md
+needs: for P-318, the lines of audit/drafts/leads_reeval/ on five items: B399's pointers, B448, B716's 'stays 3d', P-096's closure, L44; the paper's scope note on the census drift, which is main's; and for P-334 a word on RETIRE (the hand-over's last lines). No hurry
+next push: the second part of P-334
 
 # cld-advisor — status
 
