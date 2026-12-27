@@ -35,10 +35,12 @@ All tones of the history up to a height of 7.4 (`tones_LFLFLFFF.txt`: some 70 nu
 | run | sign | its own reverse, and the sign kept | shortest way without the sign, with it | log rho at the size of the curving, over X | what the law can do to it | less for the strengths | **rho = x1^(20/41) x3^(8/7) (1 + ... X)** |
 |---|---|---|---|---|---|---|---|
 | L F L F L F F F | 01 | yes | 0.705, 0.916 | 17.2 (to 0.2) | nothing | 4.7 | **12.5** |
-| L F L F F F F | 11 | yes | 0.834, 0.651 | 17.8 (to 0.2) | nothing | 9.1 | **8.7** |
-| L F L F F F F | 01 | the run is, the sign is not kept | 0.651, 0.651 | 12.0 (to 0.4) | 0.6 to either side | 7.8 | **4.2** |
-| L L F L F F F F | 01 | no | 0.357, 0.736 | 12.2 (to 0.5) | 1.1 to either side | 7.1 | **5.1** |
-| **F F F F F L** *(00:01 UTC, 12-27)* | 11 | yes | 0.863, 0.431 | 7.7 (to 0.4) | nothing | 11.2 | **- 3.5** |
+| L F L F F F F | 11 | yes | 0.834, 0.651 | 17.7 (to 0.3) | nothing | 9.1 | **8.6** |
+| L F L F F F F | 01 | the run is, the sign is not kept | 0.651, 0.651 | 11.3 (to 0.6) | 0.6 to either side | 7.8 | **3.5** |
+| L L F L F F F F | 01 | no | 0.357, 0.736 | 11.7 (to 2.1) | 1.1 to either side | 7.1 | **4.6** |
+| **F F F F F L** *(00:01 UTC, 12-27)* | 11 | yes | 0.863, 0.431 | 7.8 (to 1.0) | nothing | 11.2 | **- 3.4** |
+
+***Corrected 16:03 UTC, 12-27.*** *Lines two to five had stood with 17.8 to 0.2, 12.0 to 0.4, 12.2 to 0.5 and 7.7 to 0.4. Two settings of the fit had never been moved; moved, they give what stands there now (EVERY_SETTING_ONCE.md). The first line is as it was.*
 
 *What the law can do:* 2500 laws drawn at random, their numbers over half a power of ten and with any phases; nine in ten lie so near. *To how much:* by where the fit of the short times begins (0.09, 0.105, 0.125); the tones up to 7.4, laid against the closed ways as below. *F F F F F L wanted higher tones,* since a way as short as 0.431 carries the sign there: 806 of them up to 10.8, against the closed ways within 0.2 up to 9.5 on five of the six lists, and within 0.4 for the numbers without the sign (`counts_FFFFFL.txt`; before, one in ten had been missing above 7.5). With them the fit can begin at 0.042 to 0.09, and gives 7.3, 7.7, 7.9, 7.7 and 7.0.
 

@@ -5,7 +5,7 @@
 **In short.** *For a law along the history without differences, that hears no turn of the label by itself, nor of space by itself* (premise 4 of WHAT_GIVES_MASS_ON_ONE_PAGE.md; not named here at first):
 
 1. **The force can give a mass to two u-kinds at the most, however often it goes round. On every history one is without.**
-2. One has its mass at once, and all this is with the first power of the value of what gives mass. **The second gets one when the force goes a whole way round once: it is the first one's, times a strength over 4 pi, times a number of the history in which the law has no say.** Computed on five cases: 10.8, 7.6, 4.8, about 6, and 0.4.
+2. One has its mass at once, and all this is with the first power of the value of what gives mass. **The second gets one when the force goes a whole way round once: it is the first one's, times a strength over 4 pi, times a number of the history in which the law has no say.** Computed on five cases: 10.8, 7.6, 4.9, about 5, and 0.4.
 3. So the order is said by all histories alike: *of the u-kinds one at once, one by going round, one not at all; of the d-kinds and the e-kinds all three at once* (WITHOUT_THE_WAVES.md, 354 histories). The numbers are an address.
 
 ## 1. The theorem
@@ -35,15 +35,15 @@ One row and one column that do not cross: its rank is two at most. QED
 
 *The same ways round as for the two other tables* (ROUND_THE_TWO_TABLES.md), with the weights of a ten, a ten and a five. By hand before, and from the 24 matrices of SU(5) themselves (`weights.py`): between the legs 7/5 for ways of the force without the sign and 1 with it; on the leg of Q 21/10 and 3/2, on that of u 8/5 and 2; from Q to what gives mass 7/10 and 1/2, from u 1/5 and 1.
 
-| history | sign | p, at once | q, over a strength over 4 pi | **the second over the first** | by where the fit of the short times begins |
+| history | sign | p, at once | q, over a strength over 4 pi | **the second over the first** | by how the short times are fitted |
 |---|---|---|---|---|---|
 | L F L F L F F F | 01 | 0.181 | 1.95 | **10.8** | 10.8 to 10.8 |
-| F F F F F L | 11 | 0.186 | 1.41 | **7.6** | 7.6 to 7.9 |
-| L L F L F F F F | 01 | 0.270 | 1.67 | **6.2** | 5.7 to 6.6 |
-| L F L F F F F | 01 | 0.236 | 1.13 | **4.8** | 4.8 to 4.8 |
+| F F F F F L | 11 | 0.186 | 1.41 | **7.6** | 7.3 to 7.8 |
+| L L F L F F F F | 01 | 0.270 | 1.3 | **4.8** | 3.5 to 6.2 |
+| L F L F F F F | 01 | 0.236 | 1.15 | **4.9** | 4.8 to 4.9 |
 | L F L F F F F | 11 | 0.206 | 0.09 | **0.4** | 0.4 to 0.4 |
 
-*(p and q in one measure, with waves that weigh one.)* On the last one what goes round without the sign and with it nearly cancel, and the second u-kind is almost as bare as the third. *So "one by going round" is an order and no size:* it can be as small as it likes.
+*(p and q in one measure, with waves that weigh one. Corrected 16:03 UTC, 12-27: the third line had stood with 6.2 and 5.7 to 6.6, because two settings of the fit had never been moved: EVERY_SETTING_ONCE.md.)* On the last one what goes round without the sign and with it nearly cancel, and the second u-kind is almost as bare as the third. *So "one by going round" is an order and no size:* it can be as small as it likes.
 
 **Checks.** With the weights of the d-table the same program gives the corner of that table as the older one had it, to all its digits (1.068, -0.371; 0.585, -0.113). q's R(T) falls off at short times as the shortest ways prescribe, and is met there to a few in a hundred. What a leg has, less what goes from it to the two others, is nothing, for all weights.
 

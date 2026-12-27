@@ -1,0 +1,65 @@
+L F L F L F F F sign 01 | second u-kind over the first, by where the fit begins [0.09, 0.105, 0.125]
+     as it is             10.81 10.79 10.78
+     fit up to 0.20       10.84 10.80 10.78
+     fit up to 0.24       10.82 10.79 10.78
+     fit up to 0.35       10.81 10.79 10.79
+     fit up to 0.45       10.81 10.80 10.79
+     2 terms              10.72 10.68 10.64
+     4 terms              10.84 10.80 10.77
+     shape from 0.0005    10.81 10.79 10.78
+     shape from 0.01      10.81 10.79 10.78
+     end 1/T from 3.5     10.93 10.90 10.90
+     end 1/TT             10.80 10.78 10.77
+     end nothing          10.78 10.76 10.75
+F F F F F L    sign 11 | second u-kind over the first, by where the fit begins [0.042, 0.05, 0.06, 0.075, 0.09]
+     as it is             7.63 7.59 7.60 7.72 7.90
+     fit up to 0.20       7.61 7.53 7.48 7.51 7.61
+     fit up to 0.24       7.62 7.55 7.54 7.61 7.75
+     fit up to 0.35       7.65 7.63 7.67 7.82 8.03
+     fit up to 0.45       7.68 7.67 7.74 7.91 8.14
+     2 terms              7.79 7.85 7.96 8.16 8.37
+     4 terms              7.61 7.49 7.39 7.34 7.38
+     shape from 0.0005    7.63 7.59 7.60 7.72 7.90
+     shape from 0.01      7.51 7.47 7.49 7.59 7.77
+     end 1/T from 3.5     7.66 7.62 7.63 7.75 7.93
+     end 1/TT             7.63 7.59 7.60 7.71 7.90
+     end nothing          7.63 7.59 7.60 7.71 7.90
+L F L F F F F  sign 11 | second u-kind over the first, by where the fit begins [0.09, 0.105, 0.125]
+     as it is             0.41 0.42 0.42
+     fit up to 0.20       0.40 0.42 0.44
+     fit up to 0.24       0.41 0.42 0.43
+     fit up to 0.35       0.40 0.41 0.40
+     fit up to 0.45       0.40 0.40 0.38
+     2 terms              0.38 0.37 0.35
+     4 terms              0.40 0.43 0.45
+     shape from 0.0005    0.41 0.42 0.42
+     shape from 0.01      0.41 0.42 0.42
+     end 1/T from 3.5     0.41 0.43 0.43
+     end 1/TT             0.41 0.42 0.42
+     end nothing          0.41 0.42 0.42
+L F L F F F F  sign 01 | second u-kind over the first, by where the fit begins [0.09, 0.105, 0.125]
+     as it is             4.81 4.80 4.76
+     fit up to 0.20       4.83 4.84 4.84
+     fit up to 0.24       4.82 4.83 4.82
+     fit up to 0.35       4.77 4.75 4.69
+     fit up to 0.45       4.73 4.67 4.58
+     2 terms              4.60 4.52 4.42
+     4 terms              4.85 4.88 4.91
+     shape from 0.0005    4.81 4.80 4.76
+     shape from 0.01      4.81 4.79 4.76
+     end 1/T from 3.5     4.81 4.80 4.77
+     end 1/TT             4.81 4.79 4.76
+     end nothing          4.81 4.79 4.76
+L L F L F F F F sign 01 | second u-kind over the first, by where the fit begins [0.09, 0.105, 0.125]
+     as it is             5.70 6.18 6.58
+     fit up to 0.20       5.08 5.65 6.28
+     fit up to 0.24       5.47 6.02 6.58
+     fit up to 0.35       5.74 6.10 6.28
+     fit up to 0.45       5.59 5.75 5.64
+     2 terms              3.81 3.50 2.99
+     4 terms              4.68 5.45 6.47
+     shape from 0.0005    5.70 6.18 6.58
+     shape from 0.01      5.28 5.70 6.05
+     end 1/T from 3.5     5.71 6.19 6.60
+     end 1/TT             5.70 6.18 6.58
+     end nothing          5.70 6.18 6.58

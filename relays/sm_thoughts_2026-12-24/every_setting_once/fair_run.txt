@@ -1,0 +1,12 @@
+LOG RHO OVER X
+LFLFLFFF  01 | as it stands 17.22 | fair settings, 16 of 21: from 17.03 (2 terms to 0.29, begun at 0.09) to 17.23 (3 terms to 0.20, begun at 0.09) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.35, 3 terms to 0.45
+LFLFFFF   11 | as it stands 17.82 | fair settings, 12 of 21: from 17.39 (4 terms to 0.29, begun at 0.125) to 17.99 (3 terms to 0.45, begun at 0.09) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.24, 3 terms to 0.29, 3 terms to 0.35, 3 terms to 0.45
+LFLFFFF   01 | as it stands 12.01 | fair settings, 8 of 21: from 10.76 (2 terms to 0.29, begun at 0.09) to 11.88 (3 terms to 0.20, begun at 0.125) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.24, 3 terms to 0.29, 3 terms to 0.35, 3 terms to 0.45
+LLFLFFFF  01 | as it stands 12.21 | fair settings, 20 of 21: from 9.65 (2 terms to 0.29, begun at 0.105) to 13.82 (4 terms to 0.29, begun at 0.125) | not fair somewhere: 2 terms to 0.29
+FFFFFL    11 | as it stands 7.89 | fair settings, 12 of 21: from 6.76 (3 terms to 0.45, begun at 0.06) to 8.77 (3 terms to 0.20, begun at 0.075) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.20, 3 terms to 0.24, 3 terms to 0.45, 4 terms to 0.29
+THE SECOND U-KIND OVER THE FIRST, OVER X
+L F L F L F F F 01 | as it stands 10.79 | fair settings, 18 of 21: from 10.77 (4 terms to 0.29, begun at 0.125) to 10.84 (4 terms to 0.29, begun at 0.09) | not fair somewhere: 2 terms to 0.29
+F F F F F L     11 | as it stands 7.59 | fair settings, 15 of 35: from 7.34 (4 terms to 0.29, begun at 0.075) to 7.79 (2 terms to 0.29, begun at 0.042) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.20, 3 terms to 0.24, 3 terms to 0.29, 3 terms to 0.35, 3 terms to 0.45, 4 terms to 0.29
+L F L F F F F   11 | as it stands 0.42 | fair settings, 9 of 21: from 0.37 (2 terms to 0.29, begun at 0.105) to 0.41 (3 terms to 0.29, begun at 0.09) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.20, 3 terms to 0.24, 3 terms to 0.29, 3 terms to 0.35, 3 terms to 0.45, 4 terms to 0.29
+L F L F F F F   01 | as it stands 4.80 | fair settings, 9 of 21: from 4.82 (3 terms to 0.24, begun at 0.125) to 4.91 (4 terms to 0.29, begun at 0.125) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.29, 3 terms to 0.35, 3 terms to 0.45
+L L F L F F F F 01 | as it stands 6.18 | fair settings, 11 of 21: from 3.50 (2 terms to 0.29, begun at 0.105) to 6.18 (3 terms to 0.29, begun at 0.105) | not fair somewhere: 2 terms to 0.29, 3 terms to 0.20, 3 terms to 0.24, 3 terms to 0.29, 3 terms to 0.35, 3 terms to 0.45, 4 terms to 0.29
