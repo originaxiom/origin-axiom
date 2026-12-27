@@ -45,6 +45,18 @@ I had written that the search for such sentences has an end: count what could be
 
 *One order further* the second u-kind gets one by the force going round, and how much that is, is an address (THE_THREE_U_KINDS.md).
 
+**By hand, and no rank is needed** *(15:16 UTC, 12-27; for the third weak place of WHAT_OF_MINE_STANDS.md, and public before the run that tries it)*. Thirteen numbers make the eighteen things, *and each of the thirteen can be read off from the things again:*
+
+| numbers | how many | where they are read |
+|---|---|---|
+| the weight of the heavy u-kind | 1 | itself |
+| a, b, s, n, d of A_RELATION_THAT_EVERY_HISTORY_KEEPS.md | 5 | the three d-kinds and the two shares, by the formulas there |
+| a', g | 2 | a' = P(l)/d, g = S(l) - s - a' |
+| the sizes of B and G, and the angle between them | 3 | the three places off the diagonal: with x = l_i + l_j the square of n_ij/(s_i s_j) is BB x x + 2 Re(B G*) x + GG, a curve of the second degree seen at three x |
+| A, against the phase of B | 2 | one place on the diagonal with its phase: A = (n_11 - (2 B l_1 + G) s_1 s_1)/l_1 |
+
+So the things are free in thirteen directions, no more and no less, and 18 - 13 = 5 is left. **The five, written out:** the long one; and that the two other places on the diagonal give the same A as the first, which is two equations between complex numbers, so four. *Without differences a' = a is one more.* On one given history p and c are known: then a, b, a', g and the size of c are the law's, five in the place of seven, and that is eleven, or ten.
+
 **What one given history saves** *(added 02:16 UTC)*. There its own shape is not free any more: **eleven numbers of the law make the eighteen things, ten without differences** (by the rank, on two histories). In the plain theory with neutral states the same tables have twenty-two, nine masses, four of mixing and nine of the neutral ones, and all are free; here two of the masses are nothing at this order, and two of the mixing are nobody's. docs/THE_ARGUMENT.md says that the history puts in five lines more, or seven, *and saves no number* (sm2, M55). That is right for what stands there. **With one line more, "one letter with a direction gives mass", it does: seven, or eight.** *What it costs:* the name of the history; and all of it is first order, before anything goes round.
 
 ## 4. How it was tried
