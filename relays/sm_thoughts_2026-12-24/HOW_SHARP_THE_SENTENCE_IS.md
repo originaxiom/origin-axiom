@@ -33,6 +33,8 @@ Take the first row away from either table. What is left is the same in both, wit
 
 If the heavy u-kind goes mostly with the third d-kind it is rarer still, one in 77 to one in 161 for a tenth.
 
+*(19:24 UTC, 12-27: all this is for a rho of 3. For masses over three powers of ten or more it is much the same for any rho between 1 and 10. Over one power of ten it is not: one in 15 at 1, one in 455 at 5, never at 10. EVERY_SETTING_ONCE.md, second part.)*
+
 *And how much may spoil it?* If the last part of the e-table is off by one in a hundred, the rho that is named is off by one in a hundred for half of the tables, but by three to five or more for one in ten, and if the numbers lie far apart sometimes by a great deal or it is not named at all. **So the distance at which one says "no" has to be worked out for the masses in question, and beforehand.** What is known of the spoiling is in ON_THE_WAY_DOWN.md, section 4; what goes whole ways round on the tables is still open.
 
 ## 4. Where the masses lie far apart

@@ -33,3 +33,37 @@
 *What I had expected and what came.* That I was least sure of F F F F F L; the worst was another one, L L F L F F F F, which has the shortest way of all without the sign (0.357). And that four terms would follow the noise; they did as well as three.
 
 *What I take from it.* I had moved three settings and believed the spread that I saw. They were the three that I had thought of. **"What have I not moved" is the better question, and it is quickly asked:** this took five minutes.
+
+## Second part: the other pages (added 19:24 UTC)
+
+*Expected before its runs, 09cde9f03.* I have gone through all other pages of this folder with numbers from programs. Most are exact, or carried to more digits until nothing moves, or made by two programs. Two had settings that had never been moved.
+
+**1. The light waves at the two special points** (WHERE_THE_SIGN_IS_HEARD.md, section 2). With 13 partial waves and places at random they were not good enough. I had expected D to move by 0.05 at the most; **it moves by up to 0.22.** From 17 on, with a rule in the place of the random places, it moves by 0.02 at the most, and on four histories the waves of ROUND_THE_TWO_TABLES.md, with 31, say the same to 0.015.
+
+| history | sign | D as it stood | **D** | between 17 and 23 partial waves it moves by |
+|---|---|---|---|---|
+| F L F L F L L L | 10 | -1.67 | **-1.64** | 0.001 |
+| L L F F L F F F | 11 | -1.61 | **-1.39** | 0.006 |
+| L L F L L F L F | 10 | -0.90 | **-0.93** | 0.005 |
+| F F F F F L | 11 | -0.86 | **-0.87** | 0.002 |
+| L F L F F F F | 11 | -0.90 | **-0.80** | 0.020 |
+| L F L F F F F | 01 | -1.07 | **-1.10** | 0.010 |
+| L F L F F F F | 10 | -0.52 | **-0.49** | 0.012 |
+| L L F L F F F F | 01 | -1.22 | **-1.19** | 0.021 |
+| L F L F L F | 11 | -0.27 | **-0.22** | 0.003 |
+| L F L F L F F F | 01 | -1.51 | **-1.40** | 0.006 |
+
+*The floor stays where it was:* 0.06 to 0.43 of X, where 0.07 to 0.44 had stood.
+
+**2. How often blind draws come as near** (HOW_SHARP_THE_SENTENCE_IS.md, section 3). It had been asked for a rho of 3 only. One draw in so many comes within a tenth of:
+
+| the squares spread over | rho = 1 | 2 | 3 | 5 | 10 |
+|---|---|---|---|---|---|
+| 1 power of ten | 15 | 29 | 71 | 455 | never |
+| 3 | 46 | 45 | 49 | 56 | 78 |
+| 6 | 88 | 84 | 80 | 85 | 90 |
+| 10 | 137 | 163 | 130 | 151 | 129 |
+
+*Where the masses lie far apart it does not matter which rho is asked for; where they lie close together it matters a great deal.* I had expected a factor of two everywhere. So "one in fifty to one in a hundred and sixty" holds for masses over three powers of ten or more, *and for others the chance has to be taken for the rho in question.* (These are blind draws. I say nothing of any mass.)
+
+**The sum of both parts.** Of the pages of this folder with numbers of a program four had numbers or errors that were not good enough: WHERE_THE_SIGN_IS_HEARD, twice; ROUND_THE_TWO_TABLES; THE_THREE_U_KINDS; HOW_SHARP_THE_SENTENCE_IS. *No sentence of any of them has fallen.* All are marked.

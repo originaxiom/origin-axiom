@@ -1,0 +1,9 @@
+one blind draw in so many comes within a tenth of the rho that is asked for (in brackets: within a fiftieth), for rho = 1, 2, 3, 5, 10
+   squares over  1.0 powers of ten, any direction     15 (  71)     29 ( 132)     71 ( 323)    455 (3333)   1000000000 (1000000000)
+   squares over  1.0 powers of ten, near the third    15 (  66)     47 ( 199)    122 ( 556)   1026 (3333)   1000000000 (1000000000)
+   squares over  3.0 powers of ten, any direction     46 ( 213)     45 ( 221)     49 ( 212)     56 ( 268)     78 ( 364)
+   squares over  3.0 powers of ten, near the third    44 ( 190)     61 ( 296)     70 ( 348)    103 ( 460)    178 (1290)
+   squares over  6.0 powers of ten, any direction     88 ( 412)     84 ( 404)     80 ( 360)     85 ( 404)     90 ( 404)
+   squares over  6.0 powers of ten, near the third    84 ( 449)     96 ( 440)     95 ( 430)    107 ( 482)    132 ( 606)
+   squares over 10.0 powers of ten, any direction    137 ( 588)    163 ( 800)    130 ( 580)    151 ( 714)    129 ( 635)
+   squares over 10.0 powers of ten, near the third   119 ( 615)    136 ( 690)    126 ( 513)    154 ( 727)    148 ( 625)

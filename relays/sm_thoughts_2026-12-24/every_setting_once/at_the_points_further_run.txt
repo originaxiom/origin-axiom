@@ -1,0 +1,11 @@
+FFFFFL    11 | D with 17, 19, 21, 23 partial waves: -0.864 -0.866 -0.866 -0.866 | e beside d: -0.071 -0.072 -0.072 -0.072
+FLFLFLLL  10 | D with 17, 19, 21, 23 partial waves: -1.640 -1.639 -1.639 -1.640 | e beside d: -0.492 -0.487 -0.488 -0.490
+LFLFFFF   01 | D with 17, 19, 21, 23 partial waves: -1.110 -1.105 -1.100 -1.100 | e beside d: -0.247 -0.256 -0.249 -0.250
+LFLFFFF   10 | D with 17, 19, 21, 23 partial waves: -0.506 -0.497 -0.494 -0.494 | e beside d: +0.299 +0.300 +0.306 +0.307
+LFLFFFF   11 | D with 17, 19, 21, 23 partial waves: -0.817 -0.804 -0.797 -0.797 | e beside d: +0.069 +0.080 +0.090 +0.089
+LFLFLF    11 | D with 17, 19, 21, 23 partial waves: -0.226 -0.223 -0.223 -0.223 | e beside d: +0.101 +0.105 +0.105 +0.105
+LFLFLFFF  01 | D with 17, 19, 21, 23 partial waves: -1.396 -1.397 -1.397 -1.402 | e beside d: -0.598 -0.598 -0.594 -0.601
+LLFFLFFF  11 | D with 17, 19, 21, 23 partial waves: -1.389 -1.384 -1.387 -1.390 | e beside d: -0.638 -0.632 -0.635 -0.639
+LLFLFFFF  01 | D with 17, 19, 21, 23 partial waves: -1.205 -1.189 -1.184 -1.186 | e beside d: -0.168 -0.112 -0.102 -0.102
+LLFLLFLF  10 | D with 17, 19, 21, 23 partial waves: -0.933 -0.928 -0.932 -0.932 | e beside d: +0.157 +0.163 +0.158 +0.159
+done

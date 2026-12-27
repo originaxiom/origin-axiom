@@ -20,7 +20,7 @@ Each leg of a mass gets 7/64 times 18/5 or 12/5, times X, times the square of it
 
 > **P(l)/P(m) = 1 + (21/80) D X,**
 
-D the squares at the points of the three waves without the sign less those with it. On the histories D goes from -0.27 to -1.67. *So a law with nothing at the points still has this,* and no choice makes it less than about a tenth to two fifths of X. The long relation has the same legs in it. (The heavy u-kind's own strength adds something of the same form, on tens only. Not computed.)
+D the squares at the points of the three waves without the sign less those with it. On the histories D goes from -0.22 to -1.64 *(corrected 19:24 UTC, 12-27, EVERY_SETTING_ONCE.md; -0.27 to -1.67 had stood here)*. *So a law with nothing at the points still has this,* and no choice makes it less than about a tenth to two fifths of X. The long relation has the same legs in it. (The heavy u-kind's own strength adds something of the same form, on tens only. Not computed.)
 
 ## 3. What goes a whole way round
 
