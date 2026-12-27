@@ -57,6 +57,8 @@ Cost runs on without end along a long row of one add. I looked at what becomes o
 
 *(Sizes at curvature one; the last column is drawn on from the last four. It is the size of the octahedron with its corners at infinity. A third kind goes to 4.36928. That such rows have a limit is known; that these two have one and the same I have not found written on our pages, and I have not proved it. And one size is not one shape.)*
 
+*(Marked 2026-12-27: proved now, and the next sentence is too much. The endless row forgets one yes or no, whether the middle was read forwards or backwards, and nothing else that I can see. TWO_SIDES.md.)*
+
 **As it goes toward the cheap end a history forgets which one it was.** It opens, and at the end two that were different can no longer be told apart by how large they are.
 
 So nothing that drives them there could ever say *which.* It is the one direction in which the question goes out by itself. *Whatever is a this and not a that is so because it stopped short of there.*

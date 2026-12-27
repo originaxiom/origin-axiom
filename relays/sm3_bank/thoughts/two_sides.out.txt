@@ -1,0 +1,25 @@
+matrices: 25575 pairs (v up to 9 letters, k from -12 to 12), exceptions 0, with a sign left over 0
+letters exchanged, not backwards: 25575 pairs, minus the partner always: exceptions 0
+size of H(v; -(k + 2)), reached from v through the row without end, against the size of H(v backwards; k), made by itself
+    LR -> RL   16 rows, largest difference 5.9e-08   count off by one: 2.0e-01, 2.0e-01   holds
+    RL -> LR   16 rows, largest difference 3.3e-08   count off by one: 1.2e-01, 1.2e-01   holds
+   LLR -> RLL  16 rows, largest difference 8.7e-07   count off by one: 2.4e-01, 2.4e-01   holds
+   LRL -> LRL  16 rows, largest difference 3.4e-07   count off by one: 1.9e-01, 1.9e-01   holds
+   LRR -> RRL  16 rows, largest difference 7.8e-08   count off by one: 2.4e-01, 2.4e-01   holds
+   RLL -> LLR  16 rows, largest difference 2.6e-07   count off by one: 1.3e-01, 1.3e-01   holds
+   RLR -> RLR  16 rows, largest difference 2.7e-07   count off by one: 1.9e-01, 1.9e-01   holds
+   RRL -> LRR  16 rows, largest difference 4.8e-07   count off by one: 1.3e-01, 1.3e-01   holds
+the same row, v backwards with letters exchanged (the history the other way in time, both records turned to their opposites): largest difference
+  LLR LRR: 3.0e-07
+  LRL RLR: 2.8e-07
+  RLL RRL: 3.0e-07
+where the rows end (a curve between the two sides, |k| from 8 on):
+    LR  3.66386218  (with two powers less 3.66386234)
+    RL  3.66386234  (with two powers less 3.66386239)
+   LLR  4.36928715  (with two powers less 4.36928601)
+   LRL  5.07470799  (with two powers less 5.07470804)
+   LRR  4.36928590  (with two powers less 4.36928556)
+   RLL  4.36928540  (with two powers less 4.36928532)
+   RLR  5.07470813  (with two powers less 5.07470811)
+   RRL  4.36928492  (with two powers less 4.36928515)
+all hold
