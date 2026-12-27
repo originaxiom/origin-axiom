@@ -1,0 +1,54 @@
+== points.py, three calls
+FFFFFL    b  place 1: wrong spins 2e-03, spin 4 beside spin 2 up to 7.95; size with a spread bending 5e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.169 0.281
+FFFFFL    b  place 2: wrong spins 6e-04, spin 4 beside spin 2 up to 7.95; size with a spread bending 3e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.167 0.279
+          the two places together: X + Y beside X - Y 0.280
+FLFLFLLL  ab place 1: wrong spins 1e-03, spin 4 beside spin 2 up to 11.50; size with a spread bending 6e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.231 0.377
+FLFLFLLL  ab place 2: wrong spins 3e-03, spin 4 beside spin 2 up to 11.51; size with a spread bending 8e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.232 0.378
+          the two places together: X + Y beside X - Y 0.377
+only even differences at the places that the turn keeps, and size with a bending gets nothing though the wave spreads: True
+X + Y of both places together beside X - Y, least and largest: 0.280 0.377
+exit 0
+FFFFLFL   b  place 1: wrong spins 2e-02, spin 4 beside spin 2 up to 6.03; size with a spread bending 1e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.083 0.133
+FFFFLFL   b  place 2: wrong spins 2e-03, spin 4 beside spin 2 up to 6.06; size with a spread bending 5e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.081 0.132
+          the two places together: X + Y beside X - Y 0.132
+FFFFLFL   a  place 1: wrong spins 1e-02, spin 4 beside spin 2 up to 7.01; size with a spread bending 5e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.133 0.200
+FFFFLFL   a  place 2: wrong spins 2e-03, spin 4 beside spin 2 up to 7.03; size with a spread bending 6e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.130 0.198
+          the two places together: X + Y beside X - Y 0.199
+FFFFLFL   ab place 1: wrong spins 1e-02, spin 4 beside spin 2 up to 6.07; size with a spread bending 6e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.174 0.254
+FFFFLFL   ab place 2: wrong spins 2e-03, spin 4 beside spin 2 up to 6.06; size with a spread bending 5e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.172 0.252
+          the two places together: X + Y beside X - Y 0.253
+only even differences at the places that the turn keeps, and size with a bending gets nothing though the wave spreads: True
+X + Y of both places together beside X - Y, least and largest: 0.132 0.253
+exit 0
+FFFFLLFL  b  place 1: wrong spins 4e-02, spin 4 beside spin 2 up to 6.48; size with a spread bending 1e-03; X + Y beside X - Y out to 1.0 and 1.5: 0.018 0.022
+FFFFLLFL  b  place 2: wrong spins 2e-03, spin 4 beside spin 2 up to 6.47; size with a spread bending 9e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.018 0.022
+          the two places together: X + Y beside X - Y 0.022
+FFFLLFFL  b  place 1: wrong spins 2e-03, spin 4 beside spin 2 up to 10.38; size with a spread bending 7e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.325 0.494
+FFFLLFFL  b  place 2: wrong spins 1e-02, spin 4 beside spin 2 up to 10.37; size with a spread bending 7e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.321 0.491
+          the two places together: X + Y beside X - Y 0.493
+FLFLLFLL  b  place 1: wrong spins 2e-03, spin 4 beside spin 2 up to 9.37; size with a spread bending 3e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.465 0.637
+FLFLLFLL  b  place 2: wrong spins 7e-03, spin 4 beside spin 2 up to 9.35; size with a spread bending 7e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.459 0.632
+          the two places together: X + Y beside X - Y 0.635
+only even differences at the places that the turn keeps, and size with a bending gets nothing though the wave spreads: True
+X + Y of both places together beside X - Y, least and largest: 0.022 0.635
+exit 0
+== --control
+FFFFFL    b  place 1: wrong spins 3e+00, spin 4 beside spin 2 up to 7.70; size with a spread bending 6e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.568 0.623
+FFFFFL    b  place 2: wrong spins 2e+00, spin 4 beside spin 2 up to 5.64; size with a spread bending 6e-04; X + Y beside X - Y out to 1.0 and 1.5: 0.095 0.211
+          the two places together: X + Y beside X - Y 0.533
+only even differences at the places that the turn keeps, and size with a bending gets nothing though the wave spreads: False
+X + Y of both places together beside X - Y, least and largest: 0.533 0.533
+exit 1
+== --reversal
+FFFFFL: h w h is as often above as below nought (third moment 0.0001)
+   a place about which the bendings are even: one of the two special points; h w h +0.268, h h 1.295 (each beside its mean size)
+   a place about which the bendings are even: one of the two special points; h w h +0.268, h h 1.295 (each beside its mean size)
+   a place about which the bendings are even: no special point          ; h w h -0.268, h h 1.295 (each beside its mean size)
+FFFFLLFL: h w h is as often above as below nought (third moment 0.1481)
+   a place about which the bendings are even: one of the two special points; h w h +0.448, h h 0.871 (each beside its mean size)
+   a place about which the bendings are even: one of the two special points; h w h +0.448, h h 0.871 (each beside its mean size)
+   a place about which the bendings are even: no special point          ; h w h -0.957, h h 1.164 (each beside its mean size)
+FLFLLFLL: h w h is as often above as below nought (third moment 0.0001)
+   a place about which the bendings are even: no special point          ; h w h -1.001, h h 1.426 (each beside its mean size)
+   a place about which the bendings are even: one of the two special points; h w h +1.002, h h 1.426 (each beside its mean size)
+   a place about which the bendings are even: one of the two special points; h w h +1.002, h h 1.426 (each beside its mean size)
