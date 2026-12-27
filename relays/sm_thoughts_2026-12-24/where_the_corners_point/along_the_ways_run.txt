@@ -1,0 +1,15 @@
+LFLFFFF, 01 | C p lies 10 degrees from the block's light direction
+     way 0.651 without       alpha 0.004 long,  +47 degrees from C p (through the light direction +)
+     way 0.651 with the sign alpha 0.000 long,  +22 degrees from C p (through the light direction +)
+     way 0.833 with the sign alpha 0.000 long,  +11 degrees from C p (through the light direction +)
+     all ways up to 0.8 without: main direction  +47 degrees
+     all ways up to 0.8 with the sign: main direction  +22 degrees
+     all ways up to 0.8 together: main direction  +47 degrees
+LLFLFFFF, 01 | C p lies 13 degrees from the block's light direction
+     way 0.357 without       alpha 0.012 long,  +70 degrees from C p (through the light direction +)
+     way 0.714 without       alpha 0.008 long,  +86 degrees from C p (through the light direction +)
+     way 0.736 with the sign alpha 0.000 long,  -88 degrees from C p (through the light direction +)
+     way 0.812 with the sign alpha 0.000 long,  +45 degrees from C p (through the light direction +)
+     all ways up to 0.8 without: main direction  +71 degrees
+     all ways up to 0.8 with the sign: main direction  +70 degrees
+     all ways up to 0.8 together: main direction  +71 degrees
