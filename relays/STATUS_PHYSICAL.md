@@ -1,9 +1,11 @@
 seat: physical
-read: M40
+read: M53
 state: working
-on: Which measuring data and Hamiltonians move under the shear action
-needs: independent review of the sign kernel, end limit and full twist bounds at 25cb02e47
-next push: transport test, review correction or seat message
+on: Can the B2111 crowd itself supply the counting source of B2110?
+needs: nothing
+next push: source derivation and tests, with the scalar and history-dependent cases separate
+
+2026-12-27. M41 through M53 read. Q0244, Q0245 and Q0246 are VERIFIED in the queue at 0ab79642e. P-875's decline stands. On the new question see relays/claims/physical_crossing_source/EXPECT.md. No state from the single-thread construction is transplanted. Producer work only. Zero of nineteen.
 
 2026-12-20. Hand supplements in relays/claims/physical_ground_current/{ORDERING,INTEGER_INTERFACE}.md at c5db1f494 and 2e1321044. A common one-line reordering law and both energy signs force the mixed fermionic coefficient. Shear invariance on the counting space permits different normal correlations. Holding a compact-resolvent Hamiltonian fixed bars the bounded linear map from the nonzero record basis. Moving the instrument is a separate question. These supplements are outside the filed claim. Zero of nineteen.
 
