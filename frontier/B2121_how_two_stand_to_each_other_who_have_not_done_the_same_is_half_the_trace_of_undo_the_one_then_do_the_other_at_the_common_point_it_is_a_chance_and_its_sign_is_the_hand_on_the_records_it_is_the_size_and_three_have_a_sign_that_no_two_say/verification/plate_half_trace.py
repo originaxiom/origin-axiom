@@ -31,6 +31,6 @@ def svg():
     o += [text(XL(1.6), Y(.42), "up to one,", 12, "text", "start", 600), text(XL(1.6), Y(.42) + 15, "its square is a chance", 11, "muted", "start"), text(XM + 12, Y(2.18), "above one it is a size", 12, "text", "start", 600)]
     for d in (360, 270, 180, 90): o.append(text(XA(d), LOW + 18, "%d&#176;" % d, 11, "muted"))
     for L in (0, 1, 2, 3): o.append(text(XL(L), LOW + 18, L, 11, "muted"))
-    return frame("One curve in two halves. Left, for a turn between two, half the trace falls from one at no turn through nought at a half turn to minus one; its square is the chance that they are still found a pair, its sign the hand. Right, for a length between them, it rises from one, and is the size of a ring; for l r it is three halves.",
+    return frame("One curve in two halves. Left, for a turn between two, half the trace falls from one at no turn through nought at a half turn to minus one; its square is the chance that they are still found a pair. Right, for a length between them, it rises from one, and is the size of a ring; for l r it is three halves.",
                  "One number: undo the one, then do the other", o, ("Half the trace of a two-by-two matrix. The hand is read off in this way for odd runs, with matter as the undisturbed state", "Textbook in all its parts; what is new is the use", "B2121, how_two_stand.py; compared with no data; 0 of 19"))
 if __name__ == '__main__': print(svg())

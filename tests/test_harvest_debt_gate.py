@@ -9,6 +9,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
+from gate_carries import WORD, carries
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKER = ROOT / "scripts" / "checks" / "harvest_debt.py"
@@ -28,6 +29,7 @@ def test_selftest_passes_and_can_fail():
     assert any("ageing" in f for f in m.selftest())
     m.STALE_DAYS = 21
     assert m.selftest() == []
+    carries("harvest-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)
 
 
 def test_reconcile_is_two_sided():

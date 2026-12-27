@@ -323,7 +323,7 @@ def test_the_rule_of_the_raises_on_its_own():
 
 
 # ---- PV12: the locks themselves -----------------------------------------------------------------------------------------
-_LOCK = "def test_%s():\n    assert sum([1, 2]) == 3\n"
+_LOCK = "SEEN = [1, 2]\n\n\ndef test_%s():\n    assert sum(SEEN) == 3\n"      # reads a name of its file since 2026-12-27: a test that reads nothing is refused (P-820)
 _LOCKS = {"tests/test_one.py": _LOCK % "one", "tests/test_two.py": _LOCK % "two", "frontier/B11_an_arc/verification/test_b11_an_arc.py": _LOCK % "three"}
 
 

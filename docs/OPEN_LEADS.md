@@ -1141,7 +1141,7 @@ clause, not the whole normalisation.
 > cubics — **μ** (charge), **κ** (compact), **K = ℚ[ρ]/μ**. **Does the object's own cubic
 > pick out a rational two-27 orbit?** That is the single live opening in the VEV picture and
 > it is **unworked**. Caution from B962: even if it fires, the route **provably stops one
-> step short** — 27 VEVs cannot break SU(5) → SM (no **24** in the branching).
+> step short** [scoped by B964: with the 27 only; the 78 has a **24**] — 27 VEVs cannot break SU(5) → SM (no **24** in the branching).
 
 > **L139 — EXECUTED 2026-08-08 by B967**: the sweep exists (`docs/RETRACTED_PHRASES.md` +
 > `scripts/checks/retraction_sweep.py`, gated as `retraction-sweep`, over all 2,210 tracked

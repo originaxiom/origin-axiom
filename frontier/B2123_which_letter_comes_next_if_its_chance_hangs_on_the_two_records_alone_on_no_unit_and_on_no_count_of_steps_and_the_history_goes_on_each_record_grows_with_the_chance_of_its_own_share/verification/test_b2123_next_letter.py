@@ -59,3 +59,10 @@ def test_one_question():
 
 def test_space_for_each_unit_of_size():
     out = subprocess.run([sys.executable, "-B", str(HERE / "space_per_size.py"), "sum", str(HERE / "space_per_size_runs.txt")], capture_output=True, text=True, timeout=300).stdout; assert out == (HERE / "space_per_size_out.txt").read_text(encoding="utf-8") and "0.780 +- 0.007" in out and "0.780, give or take 0.007" in PAGE
+
+
+def test_the_plate():
+    import importlib.util                                      # by its own name, and the picture is what the program draws
+    s = importlib.util.spec_from_file_location("b2123_plate", HERE / "plate_once_more_as_long.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
+    assert (HERE.parent / "figures" / "once-more-as-long.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/once-more-as-long.svg" in PAGE
+    assert all(float(nl.chance((k + 1, 1), "l" * k)[0]) == q.by_the_share(k, 1) and q.by_the_share(k, 0) == .5 for k in (1, 2, 5, 20)) and q.by_the_share(1, 1) == 2 / 3 and q.by_the_rule(8, 1) > .999

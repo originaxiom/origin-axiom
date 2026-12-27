@@ -287,7 +287,7 @@ B923 · `tests/test_b923_exact.py`]
 - The four-column concordance: measured plane ⟺ θ-odd exponents (4,8) ⟺
   τ_m > 0 ⟺ split ad-spectrum; unmeasured pair ⟺ (7,11) ⟺ compact;
   7·11 = 77 the resolvent assembled from the two unmeasured exponents; 5 by
-  ramification. [B894 · `tests/test_b894_bridge.py`;
+  ramification [CORRECTED 2026-08-18 (B894's addendum), said here 2026-12-27: 5 divides the discriminant of the model and not that of the field; it is unramified in K]. [B894 · `tests/test_b894_bridge.py`;
   B898 · `tests/test_b898_census.py`; B888 · `tests/test_b888_two_fields.py`]
 - The signature dichotomy theorem: ad(x₈) ≡ ad(x₁₆): {0³⁰, 48 real};
   ad(x₁₄) ≡ ad(x₂₂): {0¹², 66 imaginary}; none generic-complex on the axes or the two pure

@@ -123,7 +123,7 @@ the state's own direction. No mass is computed here and none is meant.
 
 **The common point is the state farthest from cancelling.** Over the states of two records in SU(2) the commutator's trace runs from 2, where the two cancel (GENESIS PF1), to -2, and -2 is taken at the common point alone: k + 2 = (z - x y / 2)^2 + x^2 + y^2 (1 - x^2 / 4). To close the end along l is to let the two cancel; the state cannot follow.
 
-**The hand in one number.** Carried exactly, an even run has a real trace on the doublet and an odd one an imaginary trace, and the net hand is the sign of its imaginary part (4095 words of up to 12 adds, no exception; `verification/farthest_state.py`). So the i that makes the swap done twice nothing is the hand.
+**The hand in one number.** Carried exactly, an even run has a real trace on the doublet and an odd one an imaginary trace, and the net hand is the sign of its imaginary part (4095 words of up to 12 adds, no exception; `verification/farthest_state.py`). So the i that makes the swap done twice nothing is the hand. *[2026-12-27, agy-exp, M150: that is so with one way of writing the moves held fast. If l is written with the other sign, 14 of the 28 rings of up to eight adds change theirs, and theorem 4 counts plus one for every one. What the run itself says is whether this number is nought.]*
 
 ## What it says about three (P-904), and does not
 

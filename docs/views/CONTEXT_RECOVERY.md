@@ -116,12 +116,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | … OPEN | 106 |
 | … RETRACTED | 13 |
 | register points | 974 |
-| … “QUEUED” | 274 |
+| … “QUEUED” | 272 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 654 |
+| … “DONE” | 656 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2476 |
+| harvest rows (the last number) | 2483 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -190,6 +190,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)”
 - “S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)”
 - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
 - “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
@@ -197,11 +198,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)”
 - “S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)”
 - “S311s TWO IS MORE EVENLY SHARED BY TWO; UNDO THE ONE, THEN DO THE OTHER; THE TOOLS MENDED (B2120, B2121; R102-1 to R102-7; P-936, P-955, P-970) (2026-12-26)”
-- “S311r WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES; FIVE AND FOUR ARE ONE NUMBER; WHERE ONE IS MET NOW AND THEN (B2117, B2118, B2119; P-944, P-968, P-969, P-970) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S311y).** **B2123 is written again** after agy-002's hostile reading (M181, row 2463): the theorem stands, and the sentence that whoever does not count the steps has the rule by the share was wrong; what singles it out is that the records say by themselves how likely their history was. **A better reason bears it** (sm3, row 2464): go straight ahead from a point, no direction liked better; on a flat surface each record grows by its share and a history never stops, on a curved one with a hole it goes by two squares and a history stops, and one line runs between. **What nearly all long histories have alike** (agy, M74, row 2465; P-961 closed): the same exchanges and the sam…”
+“LATEST (2026-12-27, S311z).** **P-974:** in the sum over all histories plus and minus are not the two hands; every tone stands in both (the builder, against its own thought; agy-exp before). **B2121, section 3:** its title was wrong, the sign belongs to how the moves are written (agy-exp, M150, hostile). **B2124, section 1:** the opening can be heard where chance is not (agy-exp). sm3 has a theorem on two sides of one row. Three patches of the builder's (two plates, P-820, P-808); P-812 is next. Open and out: M21 (the closed line, on B2124); the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

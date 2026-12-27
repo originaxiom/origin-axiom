@@ -5029,30 +5029,6 @@
   "weave_or_thread": "n/a"
  },
  {
-  "id": "P:808",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-808 — "
-   ]
-  ],
-  "rows": [
-   "P-808"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 15,
-  "debt_class": "added on 2026-11-11 (S306p)",
-  "rows_live": {
-   "P-808": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
   "id": "P:812",
   "layer": "15 debts",
   "kind": "debt",
@@ -5069,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 16,
+  "rank": 15,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5093,34 +5069,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 16,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:820",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-820 — "
-   ]
-  ],
-  "rows": [
-   "P-820"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 18,
-  "debt_class": "added on 2026-11-12 (S306p)",
-  "rows_live": {
-   "P-820": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5213,7 +5165,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 17,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

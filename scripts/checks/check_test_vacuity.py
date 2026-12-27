@@ -38,6 +38,11 @@ is decided by working the expression out (`_value`), so that `assert False` unde
 `assert 1 == 0, "unreachable"`, which fail when they are reached, are not in it; and a name counts
 as a literal only if nothing else in the test could have changed it (`_fixed_names`).
 
+A FIFTH, 2026-12-27 (P-820):
+
+  READS-NOTHING  a test function that reads no name from outside itself and works nothing out: its answer was settled when it was
+                 written.  One that works something out in itself is counted as WORKS-OUT and let be.
+
 Since the same day the scan reads every tracked lock: tests/, and the arcs' own (a file named
 test_*.py anywhere), which it had never read.
 
@@ -249,6 +254,63 @@ def cannot_fail(fn):
     return True
 
 
+# A TEST THAT READS NOTHING (P-820, 2026-12-27).  The class above stops at a call, and `assert len([1, 2]) == 2` passed; so did an assert under `if False`, a block that
+# expects an exception from `1 / 0`, two names bound in one line, one name bound twice.  All of them have one thing in common and need no list of tricks: the test reads
+# no name from outside itself but Python's own pure functions and the modules of pure numbers, so its answer was settled when it was written.  THE LIMIT, put in on
+# purpose: such a test may still WORK SOMETHING OUT in itself: over a loop, a comprehension or a function of its own, with the modules of pure numbers, or by five
+# operations or more.  That is a small proof by computation and honest work, and it is counted and not refused.  (The first form of this rule took the loop alone for
+# work.  It would have refused a test that solves a field equation on a disc and one that compares two sources' two-loop coefficients, both in a straight line.)
+_PURE = frozenset("abs all any ascii bin bool bytes chr complex dict divmod enumerate filter float format frozenset hash hex int isinstance issubclass iter len list map max min "
+                  "next object oct ord pow print range repr reversed round set slice sorted str sum tuple type zip pytest ArithmeticError AssertionError AttributeError Exception "
+                  "IndexError KeyError LookupError OverflowError RuntimeError StopIteration TypeError ValueError ZeroDivisionError".split())
+_NUMBERS = frozenset(("math", "cmath", "itertools", "fractions", "operator", "functools", "decimal", "collections"))
+_GOES_THROUGH = (ast.For, ast.AsyncFor, ast.While, ast.comprehension, ast.Lambda, ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)
+
+
+def pure_imports(tree):
+    """the names bound at the top of a file by an import of a module of pure numbers"""
+    out = set()
+    for n in tree.body:
+        if isinstance(n, ast.Import): out |= {(a.asname or a.name).split(".")[0] for a in n.names if a.name.split(".")[0] in _NUMBERS}
+        elif isinstance(n, ast.ImportFrom) and (n.module or "").split(".")[0] in _NUMBERS: out |= {a.asname or a.name for a in n.names}
+    return out
+
+
+def reads_nothing(fn, pure=frozenset()):
+    """None where the test reads something from outside itself; else "works out" where it works something out in itself, or "straight"  """
+    if fn.args.args or fn.args.vararg or fn.args.kwarg or fn.args.kwonlyargs or fn.decorator_list: return None
+    known = set(_PURE) | set(pure)
+    for n in ast.walk(fn):
+        if isinstance(n, ast.Name) and isinstance(n.ctx, (ast.Store, ast.Del)): known.add(n.id)
+        elif isinstance(n, ast.arg): known.add(n.arg)
+        elif isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)) and n is not fn: known.add(n.name)
+        elif isinstance(n, ast.ExceptHandler) and n.name: known.add(n.name)
+        elif isinstance(n, (ast.Global, ast.Nonlocal)): return None
+        elif isinstance(n, ast.Import):
+            if not {a.name.split(".")[0] for a in n.names} <= _NUMBERS | {"pytest"}: return None
+            known |= {(a.asname or a.name).split(".")[0] for a in n.names}
+        elif isinstance(n, ast.ImportFrom):
+            if (n.module or "").split(".")[0] not in _NUMBERS | {"pytest"}: return None
+            known |= {a.asname or a.name for a in n.names}
+        elif isinstance(n, ast.Attribute) and n.attr in ("importorskip", "skip", "xfail"): return None      # it asks for something outside, or does not run
+    if any(isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load) and n.id not in known for n in ast.walk(fn)): return None
+    numbers = set(pure) | {(a.asname or a.name).split(".")[0] for n in ast.walk(fn) if isinstance(n, (ast.Import, ast.ImportFrom)) for a in n.names} - {"pytest"}
+    works = any(isinstance(n, _GOES_THROUGH) and n is not fn or isinstance(n, ast.Name) and n.id in numbers for n in ast.walk(fn))
+    return "works out" if works or sum(isinstance(n, ast.BinOp) for n in ast.walk(fn)) >= 5 else "straight"
+
+
+def always_true(x):
+    """a clause that is true whatever the test found: a written value that counts as true, or a size compared with nothing (P-822)"""
+    if isinstance(x, ast.Constant): return bool(x.value)
+    if isinstance(x, ast.JoinedStr): return True
+    if isinstance(x, ast.BoolOp): return (any if isinstance(x.op, ast.Or) else all)(always_true(v) for v in x.values)
+    if isinstance(x, ast.Compare) and len(x.ops) == 1 and isinstance(x.left, ast.Call) and getattr(x.left.func, "id", None) in ("len", "abs"):
+        try: least = ast.literal_eval(x.comparators[0])
+        except Exception: return False
+        return isinstance(least, (int, float)) and (isinstance(x.ops[0], ast.GtE) and least <= 0 or isinstance(x.ops[0], ast.Gt) and least < 0)
+    return False
+
+
 def _lock_files():
     """every tracked file the scan reads: tests/*.py as before, and the arcs' own locks, a file named test_*.py anywhere"""
     out = subprocess.run(["git", "-C", ROOT, "ls-files", "tests/*.py", ":(glob)**/test_*.py"],
@@ -259,12 +321,13 @@ def _lock_files():
 def read_locks():
     """One pass over every tracked lock.  Returns a table: the four classes, each a list of findings, and
     under "total" the number of test functions read, in tests/ and elsewhere."""
-    r = {"NO-ASSERT": [], "TAUTOLOGY": [], "BOTH-LITERAL": [], "CANNOT-FAIL": [], "total": {"tests": 0, "elsewhere": 0}}
+    r = {"NO-ASSERT": [], "TAUTOLOGY": [], "BOTH-LITERAL": [], "CANNOT-FAIL": [], "READS-NOTHING": [], "WORKS-OUT": [], "total": {"tests": 0, "elsewhere": 0}}
     for rel in _lock_files():
         try:
             tree = ast.parse(open(os.path.join(ROOT, rel), encoding="utf-8").read())
         except Exception:
             continue
+        pure = pure_imports(tree)
         for fn in ast.walk(tree):
             if not (isinstance(fn, (ast.FunctionDef, ast.AsyncFunctionDef))
                     and fn.name.startswith("test")):
@@ -278,12 +341,18 @@ def read_locks():
                 continue
             if cannot_fail(fn):
                 r["CANNOT-FAIL"].append(f"{rel}::{fn.name}")
+            else:
+                shut = reads_nothing(fn, pure)
+                if shut: r["READS-NOTHING" if shut == "straight" else "WORKS-OUT"].append(f"{rel}::{fn.name}")
             bad = _disqualified(fn)
             lit = _literal_names(fn, bad)
             for a in asserts:
                 t = a.test
                 if isinstance(t, ast.Constant) and bool(t.value):
                     r["TAUTOLOGY"].append(f"{rel}::{fn.name}:{a.lineno}  (assert {t.value!r})")
+                    continue
+                if always_true(t) or any(always_true(v) for b in ast.walk(t) if isinstance(b, ast.BoolOp) and isinstance(b.op, ast.Or) for v in b.values):
+                    r["TAUTOLOGY"].append(f"{rel}::{fn.name}:{a.lineno}  (a clause that is true whatever was found)")
                     continue
                 if isinstance(t, ast.Compare) and len(t.ops) == 1:
                     same = ast.dump(t.left) == ast.dump(t.comparators[0])
@@ -308,6 +377,9 @@ def main():
     print(f"test functions scanned: {total} ({r['total']['elsewhere']} of them in the arcs' own locks)")
     print(f"CANNOT-FAIL (the gate refuses one that is not held by name): {len(r['CANNOT-FAIL'])}")
     for x in r["CANNOT-FAIL"]:
+        print("   ", x)
+    print(f"READS-NOTHING (the same): {len(r['READS-NOTHING'])}; that read nothing and work something out in themselves (let be): {len(r['WORKS-OUT'])}")
+    for x in r["READS-NOTHING"]:
         print("   ", x)
     print(f"NO-ASSERT: {len(no_assert)}")
     for x in no_assert:

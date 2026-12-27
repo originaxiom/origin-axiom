@@ -230,3 +230,7 @@ python3 -m pytest -q frontier/B1896_the_third_enforcement_series_verified_and_la
 
 The unseen cases need a scratch checkout with the series applied, beside the runner
 (`verification/run_unseen_s3.py`, then `verification/after_reading_s3.py`). About eighty minutes.
+
+## Dated note, 2026-12-27: the eight are closed (P-820)
+
+*By the builder.* The five that passed of the twenty-two, and the three of the five, are caught now: a phrase is read over a line break; a cited lock has to be a file; and **a test that reads nothing from outside itself and works nothing out is refused,** which holds U24.a, U24.d, U24.f, U24.g, AR2 and AR5 in one rule and needs no list of tricks. The tables above say what was so on the day of the runs and are left. The lock holds the new state.

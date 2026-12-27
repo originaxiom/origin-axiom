@@ -106,17 +106,17 @@ _ARE_CAUGHT = {
 }
 
 
-def test_the_shapes_that_pass_still_pass_and_this_lock_is_told_when_one_is_closed(tmp_path):
+def test_the_shapes_that_passed_are_caught_since_2026_12_27(tmp_path):
     """Each shape main found passing is made again in a small repository of its own, with the series' own helpers, and the gate
-    is run there.  When a later series closes one, its line here fails and is changed in the commit that lands the mend.  The
-    shapes that are caught are run beside them, so that the passing ones are not passing for want of a gate."""
+    is run there.  CHANGED 2026-12-27 (P-820, the builder): this lock held that they pass, to be told when one is closed; all are closed
+    in one patch, and it holds that they are caught.  The names of the tables above are kept."""
     s = _the_series_lock()
     # the vacuity gate
     for name, (body, where) in _STILL_PASS.items():
         ok, detail = s._vacuity(tmp_path, "pass_" + name.replace(".", ""), _TEST % body, where=where)
-        assert ok is True, (name, detail)
+        assert ok is False and "test_planted" in detail and "read nothing" in detail, (name, detail)
     ok, detail = s._vacuity(tmp_path, "pass_U24f", "import pytest\n\n\n" + _TEST % "    with pytest.raises(ZeroDivisionError):\n        1 / 0")
-    assert ok is True, ("U24.f", detail)
+    assert ok is False and "read nothing" in detail, ("U24.f", detail)
     for name, body in _ARE_CAUGHT.items():
         ok, detail = s._vacuity(tmp_path, "caught_" + name.replace(".", ""), _TEST % body)
         assert ok is False and "test_planted" in detail, (name, detail)
@@ -126,14 +126,14 @@ def test_the_shapes_that_pass_still_pass_and_this_lock_is_told_when_one_is_close
     broken = " ".join(words[:2]) + "\n" + " ".join(words[2:])
     repo = s._sweep_repo(tmp_path, "pass_U17b", s._REG_HEAD, {"README.md": "# A page\n\nWe find that " + broken + ", as before.\n"})
     ok, detail = s._gate(repo, "retraction-sweep")
-    assert ok is True, ("U17.b", detail)
+    assert ok is False and "README.md:3" in detail, ("U17.b", detail)
     repo = s._sweep_repo(tmp_path, "caught_one_line", s._REG_HEAD, {"README.md": "# A page\n\nWe find that " + phrase + ", as before.\n"})
     ok, detail = s._gate(repo, "retraction-sweep")
     assert ok is False and "README.md" in detail
     # the claims gate: a row that cites a folder named like a test file, and one that cites a folder with another name
     repo = s._claims_repo(tmp_path / "pass_AR1", proven="| P2 | Another claim. | `tests/test_a_folder.py` ✓ |", more={"tests/test_a_folder.py/.gitkeep": ""})
     ok, detail = s._gate(repo, "claims")
-    assert ok is True, ("AR1", detail)
+    assert ok is False and "is a folder" in detail, ("AR1", detail)
     repo = s._claims_repo(tmp_path / "caught_U20c", proven="| P2 | Another claim. | `tests/a_folder.py` ✓ |", more={"tests/a_folder.py/.gitkeep": ""})
     ok, detail = s._gate(repo, "claims")
     assert ok is False and "P2" in detail
@@ -182,7 +182,7 @@ def test_what_main_changed_at_the_landing_stands():
     lock = (ROOT / "frontier" / "B1890_the_first_enforcement_series_verified_and_landed" / "verification" / "test_b1890_the_first_enforcement_series_verified_and_landed.py").read_text(encoding="utf-8")
     assert "def test_the_gap_is_closed_and_a_repository_with_no_commit_is_read_as_empty(" in lock and "def test_the_gap_is_still_there" not in lock
     rows = {l.split(" | ")[0].strip("| "): l for l in (ROOT / "docs" / "POINT_REGISTER.md").read_text(encoding="utf-8").split("\n") if l.startswith("| P-")}
-    assert rows["P-154"].split(" | ")[4] == "DONE" and "B1896" in rows["P-154"] and rows["P-820"].split(" | ")[4] == "QUEUED" and "[DEBT]" in rows["P-820"]
+    assert rows["P-154"].split(" | ")[4] == "DONE" and "B1896" in rows["P-154"] and rows["P-820"].split(" | ")[4] == "DONE" and "[DEBT]" in rows["P-820"]      # DONE since 2026-12-27: all eight are closed
 
 
 def test_the_arc_says_what_it_is_and_what_it_is_not():

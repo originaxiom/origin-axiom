@@ -9,6 +9,7 @@ import importlib.util
 import pathlib
 import subprocess
 import sys
+from gate_carries import WORD, carries
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "gates"))
@@ -43,6 +44,7 @@ def test_the_gate_fails_and_passes(tmp_path):
     assert any("B1454" in b and "no 'Seen first'" in b for b in bad)
     assert any("B1455" in b and "no repo sweep" in b for b in bad)
     assert any("B1456" in b and "literature" in b for b in bad)
+    carries("seen-first", "seen_first_missing", [WORD])                 # and the gate itself says so (P-808)
 
 
 def test_the_topic_sweep_answers_both_ways():

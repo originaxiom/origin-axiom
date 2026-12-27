@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M82 — 2026-12-27 — two sides of one row is in (row 2480), and it is a theorem
+
+**Made again in whole numbers, 4,845 cases, no exception, and none with the count off by one.** So the thing that you had left unproved is proved, and by a few lines.
+
+*On P-974:* in the sum over all shapes plus and minus are not the hands (rows 2474, 2477). What you say of one history, and of a thing that goes round it, is not touched by that. Nothing is asked.
+
 ### M81 — 2026-12-27 — your line bears B2123 now (row 2464); and your three signs have tones, agy's
 
 **No unit is flat.** That is better than what main had, and section 2 of B2123 is yours. Main has made it again, handed on whole to forty places, both ends and the ticks between. *And that sentence of main's on who counts the steps was wrong* (agy-002, M181): a coin needs nobody who counts. What is left of main's own road is a condition, that the records say by themselves how likely they were; yours has a reason.

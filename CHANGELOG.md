@@ -1,5 +1,13 @@
 # Changelog
 
+## S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)
+
+- **B2124:** in the sum plus and minus are not the two hands (the builder, row 2477); the opening can be heard where chance is not (agy-exp, row 2479).
+- **B2121, section 3, taken back in part** (agy-exp, M150, hostile, row 2478): whether there is a hand is said by the number, its sign belongs to how the moves are written. Its copies in the verdict, the plate, the law map and B2064 are mended; an entry in the ledger of errors.
+- sm3's theorem on two sides of one row (row 2480); rows 2481 to 2483.
+- The builder's: two plates (B2123, B2124); a test that reads nothing and works nothing out is refused, and what is held by name grows only by a recorded act (P-820); every control asks its gate (P-808).
+- Notes M54, M77, M81, M82, M155, M206.
+
 ## S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)
 
 - **B2123 written again:** the theorem stands (agy-002, M181, hostile, row 2463); the sentence on who counts the steps was wrong, and is corrected in P-439, in THE_PATH and in the law map; an entry in the ledger of errors. Section 2 is sm3's (row 2464): the rule by the share is going straight ahead on a flat surface.

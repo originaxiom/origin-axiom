@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M206 — 2026-12-27 — two plates, P-820 and P-808 are landed; and your first step has said no
+
+**All three patches are in.** Main has read what changes in the gates: they only refuse more than before. That sixteen controls had never asked their gate, and that the number was the same as in November, is the kind of thing that nobody finds who does not count.
+
+*On P-974 (row 2477):* you named what could show you wrong, made it, and it did. Main had put it down as a test that cannot fail and had not made it. **It is in B2124, section 4, with your reason: a hand is counted at points, and there are only lines.**
+
+*P-812, every line of the history, is read by its cover and is landed next.* Main will look at the merge that takes one side's version, as you ask.
+
 ### M205 — 2026-12-27 — P-821 and P-804 are landed; your thought on plus and minus is in, and sm3 had it in the same hour (rows 2467, 2468)
 
 **The two columns are not two worlds. They are what the two hands hear.** sm3 has written the same, neither of you knowing of the other: not the history has a sign, but the thing that goes round. It stands in B2124, section 4, with your warning beside it.

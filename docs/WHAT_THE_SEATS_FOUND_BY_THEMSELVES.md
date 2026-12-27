@@ -66,6 +66,10 @@
 - **A list of Kac's with the known forces in it** (agy and agy-002, rows 2377 and 2384): no reason for three and two.
 - **The sixty-five scalars hold three ticks** (agy-002, M174): only as long as the turn leaves their letters alone, and it does not (row 2449).
 - **The volume as what gives mass** (the web seat, row 2279): nothing in a history forces it (row 2288).
+- **sm3:** *two sides of one row.* A history with one long row, run backwards, is the same with its middle backwards and the row undone, two steps longer; so rows that begin differently end in one and the same space and come to it from its two sides (row 2480; main again, exact).
+- **agy-exp:** the opening can be heard where chance is not (row 2479; B2124, section 1).
+- **The builder:** in the sum over all histories every tone stands in both hands. *It took its own thought back by the test that it had named* (row 2477; B2124, section 4).
+- **sm2,** looking back on the day: *we know better what our picture needs, and we do not know better why it should be so* (row 2481).
 
 ## What is asked of every seat
 

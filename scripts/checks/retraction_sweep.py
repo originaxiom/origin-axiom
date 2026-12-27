@@ -148,7 +148,9 @@ def rows_in(text):
         # selecting E6/the knot. Sweeping the bare number would red ~25 correct uses across
         # README, GOVERNANCE and twelve docs. So: take the phrase only when the tail is EMPTY
         # or a PARENTHETICAL scope note; skip when the tail restricts a reading. A "/"-joined
-        # tail carries a second retracted phrase and both are taken.
+        # tail carries a second retracted phrase: [2026-12-27, P-808: this said that both are
+        # taken, and neither is; such a row is read as a reading, and the second phrase needs a
+        # row of its own.]
         m = re.match(r'\|\s*["\u201c]([^"\u201d]+)["\u201d](.*?)\|', line)
         if m:
             phrase, tail = m.group(1).strip(), m.group(2).strip()
@@ -243,9 +245,39 @@ STANDS_AS_FOUND = {        # (file, phrase) -> what the instance is
     ("frontier/B1648_the_scope_repairs/FINDINGS.md", "the only lifts that agree with the ruled moves"): "the scope repairs' own table quotes it",
     ("frontier/B1648_the_scope_repairs/verification/apply_scope.py", "the only lifts that agree with the ruled moves"):
         "the script that wrote the scope quotes it",
+    ("frontier/B1640_the_frame_audit/FINDINGS.md", "every coupling is degenerate at ω"):
+        "the audit that corrected the sentence quotes it, to say that it overstated its sealed cell (found over a line break, 2026-12-27)",
     ("frontier/B1632_w45_verified_on_main/FINDINGS.md", "the weave's lifts on T form only a projective representation"):
         "the arc's title as first written (sealed, and NEGATIVE as sealed)",
 }
+
+
+_LEAD = re.compile(r"^[ \t]*(?:#+|>+|%+|//+)[ \t]*")           # what continues a comment or a quotation at the start of a line
+
+
+_NEXT = re.compile(r"\n[ \t]*(?:#+|>+|%+|//+)[ \t]*")
+
+
+def over_a_line_break(lines, live):
+    """[(the line on which it begins, the phrase)]: a phrase that stands over a line break inside a block, lines that follow each other and are neither empty nor
+    rows of a table (P-820, 2026-12-27: the phrases were chosen from the file flattened whole and then looked for line by line, so one that was broken over two lines
+    was on neither).  It is a mention if a word of mention stands on one of its lines or within 200 characters of it; so an honest correction that is wrapped is let be"""
+    out, block = [], []
+
+    def read():
+        text, starts = "", []
+        for _, line in block: starts.append(len(text)); text += _LEAD.sub("", _flatten(line)).strip() + " "
+        for phrase, rx in live:
+            for m in rx.finditer(text):
+                first, last = (max(i for i, s in enumerate(starts) if s <= at) for at in (m.start(), m.end() - 1))
+                if first == last: continue                                # on one line: read there
+                a, b = min(starts[first], m.start() - 200), max(m.end() + 200, starts[last + 1] if last + 1 < len(starts) else len(text))
+                if not MENTION_CUES.search(text[max(0, a):b]) and not any("~~" in l for _, l in block[first:last + 1]): out.append((block[first][0], phrase))
+    for n, line in enumerate(lines + [""], 1):
+        if line.strip() and not line.lstrip().startswith("|"): block.append((n, line)); continue
+        if len(block) > 1: read()
+        block = []
+    return out
 
 
 def sweep_all():
@@ -270,8 +302,13 @@ def sweep_all():
         # were included -- and a gate slow enough to skip is a gate that gets skipped.
         flat_body = _flatten(body).lower()
         live = [(phrase, rx) for phrase, rx in phrases if phrase.lower() in flat_body]
-        if not live:
+        joined = _flatten(_NEXT.sub(" ", body)).lower() if _NEXT.search(body) else flat_body      # the same, without what continues a comment or a quotation
+        loose = [(phrase, rx) for phrase, rx in phrases if phrase.lower() in joined]
+        if not live and not loose:
             continue
+        for n, phrase in over_a_line_break(body.split("\n"), loose):
+            if (rel, phrase) in STANDS_AS_FOUND: met.add((rel, phrase))
+            else: violations.append((rel, n, phrase))
         for n, line in enumerate(body.split("\n"), 1):
             flat = _flatten(line)
             mention = MENTION_CUES.search(line) or MENTION_CUES.search(flat)

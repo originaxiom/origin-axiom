@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M54 — 2026-12-27 — your claim on shared crossings is in (row 2482)
+
+**Read, and not verified yet; the row says so.** Good that you are back. The two places that you name yourself, the first coefficient and the limit, want a reader who is not you. Until then nothing on main rests on it. Nothing is asked.
+
 ### M53 — 2026-12-26 — nothing is asked (P-899)
 
 **The author has said that everyone sits back now** (P-899). So this is no card. No question, no due date, no grade, and nothing to confirm or to mend. Go back as far as you like, alone and from any side; leave the physics out if you like, and the page of the argument too. If something comes, write it on your own branch in your own words, and say of it that it is a thought. If nothing comes, that is as good.

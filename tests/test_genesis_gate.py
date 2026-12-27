@@ -1,6 +1,7 @@
 """The gate `genesis-cited` (WORKING_RULES, the rule of 2026-10-02 on the foundations): it passes on the repository and
 fails four ways on a planted one."""
 import importlib.util, os, shutil
+from gate_carries import WORD, carries
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = importlib.util.spec_from_file_location("gates", os.path.join(ROOT, "scripts", "gates", "gates.py"))
 gates = importlib.util.module_from_spec(spec); spec.loader.exec_module(gates)
@@ -36,6 +37,7 @@ def test_it_fails_four_ways(tmp_path):
     assert any("README.md does not point" in b for b in plant(tmp_path / "c", GOOD, drop_pointer="README.md"))
     bad = plant(tmp_path / "d", GOOD, extra={"frontier/B1460_planted/FINDINGS.md": "A result about SE1 and about GAP7.\n"})
     assert any("GAP7" in b and "SE1" not in b for b in bad)
+    carries("genesis-cited", "genesis_problems", [WORD])                 # and the gate itself says so (P-808)
 
 
 def test_an_arc_before_the_rule_is_not_read(tmp_path):

@@ -3,6 +3,7 @@ import json, os, sys, textwrap
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts", "gates")); sys.path.insert(0, os.path.join(ROOT, "scripts", "review"))
 import gates, review_tools as rt
+from gate_carries import WORD, carries
 
 
 def test_the_four_gates_are_registered_and_green_on_the_record():
@@ -64,6 +65,7 @@ def test_carry_age_fails_on_a_third_carry_without_disposition():
     # the baseline items are exempt only at the review the rule was switched on
     assert gates.carry_age_problems(REV, baseline_review=62, baseline=frozenset({"R57-1"})) == []
     assert gates.carry_age_problems(REV, baseline_review=61, baseline=frozenset({"R57-1"})) != []
+    carries("carry-age", "carry_age_problems", [WORD])                 # and the gate itself says so (P-808)
 
 
 def test_the_live_register_is_exactly_at_its_baseline():
@@ -91,6 +93,7 @@ def test_review_core_fails_on_an_entry_without_its_three_lines():
     full = new + "fresh-clone: PASS @ abcdef12\nsample seed: abcdef00\ngate controls: 40 registered\n"
     assert gates.review_core_missing(full) == []
     assert gates.review_core_missing(old + full) == []        # only the latest entry is read
+    carries("review-core", "review_core_missing", [WORD])                 # and the gate itself says so (P-808)
 
 
 def test_review_tools_render_carries_the_core_lines():

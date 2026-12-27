@@ -10,6 +10,7 @@ import pytest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts", "gates")); sys.path.insert(0, os.path.join(ROOT, "scripts", "checks"))
 import gates
+from gate_carries import WORD, carries
 
 
 def _reader(mapping):
@@ -68,6 +69,7 @@ def test_path_refs_fails_on_a_dangling_backticked_path(tmp_path, monkeypatch):
     monkeypatch.setattr(cpr, "ROOT", str(tmp_path))
     total, bad = cpr.scan(); assert bad and any("does_not_exist" in t for _, t in bad)
     assert gates.GATES["path-refs"] is gates.gate_path_refs                      # R60-4: the test names the gate it controls
+    carries("path-refs", "scan", (1, [("docs/a.md", WORD)]), module="check_path_references")                 # and the gate itself says so (P-808)
 
 
 def test_path_refs_resolves_a_removed_file_only_at_the_commit_the_move_log_names(tmp_path, monkeypatch):
@@ -97,6 +99,7 @@ def test_test_vacuity_fails_on_a_test_with_no_assert(tmp_path, monkeypatch):
     monkeypatch.setattr(ctv, "ROOT", str(tmp_path))
     total, no_assert, tautology, both = ctv.scan(); assert no_assert, (total, no_assert)
     assert gates.GATES["test-vacuity"] is gates.gate_test_vacuity                 # R60-4
+    carries("test-vacuity", "read_locks", dict({k: [] for k in ("TAUTOLOGY", "BOTH-LITERAL", "CANNOT-FAIL", "READS-NOTHING", "WORKS-OUT")}, **{"NO-ASSERT": [WORD], "total": {"tests": 1, "elsewhere": 0}}), module="check_test_vacuity")                 # and the gate itself says so (P-808)
 
 
 def test_views_generated_fails_when_a_generator_is_missing(tmp_path, monkeypatch):
@@ -144,6 +147,7 @@ def test_retraction_sweep_fails_on_a_retracted_phrase_in_a_living_file(tmp_path,
     monkeypatch.setattr(rs, "ROOT", str(tmp_path)); monkeypatch.setattr(rs, "_phrases", lambda: ["the forbidden claim"])
     monkeypatch.setattr(rs, "_tracked_md", lambda: ["docs/live.md"])
     v = rs.sweep(); assert v and v[0][0] == "docs/live.md"
+    carries("retraction-sweep", "sweep_all", ([(WORD, 1, "a phrase")], set()), module="retraction_sweep")                 # and the gate itself says so (P-808)
 
 
 def test_representation_sweep_fails_on_a_substantial_arc_cited_nowhere(monkeypatch):
@@ -153,6 +157,7 @@ def test_representation_sweep_fails_on_a_substantial_arc_cited_nowhere(monkeypat
     assert rsw.sweep() == [("B99992", "PROVED", 900)]
     monkeypatch.setattr(rsw, "_triaged", lambda: {"B99992"}); assert rsw.sweep() == []
     assert gates.GATES["representation-sweep"] is gates.gate_representation_sweep   # R60-4
+    carries("representation-sweep", "sweep", [(WORD, "PROVED", 900)], module="representation_sweep")                 # and the gate itself says so (P-808)
 
 
 def test_seen_first_fails_on_an_arc_without_the_section(tmp_path):
@@ -241,6 +246,7 @@ def test_seal_provenance_fails_on_a_new_seal_without_the_two_halves(tmp_path):
     b = tmp_path / "frontier" / "B1000_old"; b.mkdir(); (b / "PREREGISTRATION.md").write_text("# an old seal, in the frozen baseline\n")
     assert gates.seal_provenance_problems(root=str(tmp_path)) == []                       # baseline: listed, not repaired
     assert gates.seal_provenance_problems(root=str(tmp_path), baseline=frozenset()) == ["frontier/B1000_old/PREREGISTRATION.md"]
+    carries("seal-provenance", "seal_provenance_problems", [WORD])                 # and the gate itself says so (P-808)
 
 
 def test_seal_digests_reads_the_arc_first_row_shape_too(monkeypatch):
@@ -261,6 +267,7 @@ def test_pretense_phrases_fails_on_a_claimed_external_verification_and_spares_th
     hits = gates.pretense_hits(root=str(tmp_path)); assert hits == [("PLANTED.md", "externally verified", 1)]
     (tmp_path / "PLANTED.md").write_text("Nothing here is externally verified or peer-reviewed.\n")
     assert gates.pretense_hits(root=str(tmp_path)) == []
+    carries("pretense-phrases", "pretense_hits", [(WORD, "peer-reviewed", 10 ** 6)])                 # and the gate itself says so (P-808)
 
 
 def test_seal_provenance_rejects_an_attestation_whose_quote_is_not_in_the_file(tmp_path, monkeypatch):

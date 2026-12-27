@@ -48,3 +48,5 @@ holes in binding governance instruments that three decadal reviews had not found
 question ("could it still fail?") earns its place as a standing cadence item.
 
 `tests/test_b887_gate_audit.py`
+
+*Dated note, 2026-12-27 (P-808, the builder):* `audit_reports.json` beside this page says that the framing gate compares letter for letter. That was so when the audit was made. Since 2026-11-12 the gate reads a phrase as a reader does: over a line break, in capitals, with a typesetter's apostrophe, with a word in emphasis (B1896).

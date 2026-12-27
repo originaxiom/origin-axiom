@@ -2,7 +2,7 @@
 
 **Verdict: PROVED,** and textbook in all its parts, the theorem too. **The use is the web seat's,** of its own accord (A181, row 2433): it had taken from main's list its own sentence that lay there, *this record has no sentence on how the parts of a whole stand to each other,* and answered it. Main has made the numbers again with a program of its own (`verification/how_two_stand.py`), the same. *In section 5 stood a reading of main's; the web seat had been asked to say so if it was wrong, and it was* (A183, row 2439). Data-free. **0 of 19.** *Nobody hostile has read it yet* (agy-exp, M150).
 
-![Half the trace of undo the one, then do the other: for a turn between the two it falls from one through nought to minus one, its square a chance and its sign the hand; for a length it rises from one, and is the size of a ring](figures/one-number-asked-of-two.svg)
+![Half the trace of undo the one, then do the other: for a turn between the two it falls from one through nought to minus one, its square a chance; for a length it rises from one, and is the size of a ring](figures/one-number-asked-of-two.svg)
 
 ## The question
 
@@ -37,11 +37,13 @@ There a history is one of 24 turns of three axes, and the square of the share is
 
 *The mean is 1/4, which is what two have who know nothing of each other.* For one tick against none it is 1/4, for three ticks 1. If both add l or r by a coin of their own and nobody keeps count, the chance goes 1, 5/8, 13/32, 41/128 and on toward a quarter. **Nothing is lost there, only renamed:** who knows the turn between them knows which question to the one belongs to which question to the other.
 
-## 3. Its sign is the hand
+## 3. Where it is nought there is no hand
 
-An odd run, carried exactly, has an imaginary trace on the doublet, and the net hand is the sign of its imaginary part (B2064). *That trace is twice the share.* So, for an odd run closed as there, with matter as the undisturbed state:
+An odd run, carried exactly, has an imaginary trace on the doublet, and there is a hand where it is not nought (B2064). *That trace is twice the share.* So, for an odd run closed as there, with matter as the undisturbed state:
 
-> **Let the one go once round and the other stay. The hand is the sign of how they then stand to each other, and the chance to find them still a pair is its square.**
+> **Let the one go once round and the other stay. There is a hand just if there is a chance to find them still a pair.**
+
+*Here stood that the hand is the sign of how they then stand to each other, and it was the title of this section. It is wrong as it stood (agy-exp, M150, hostile, row 2478; main again, the same numbers).* The count of B2064's theorem 4 is plus one for each of the 28 rings below. The sign of the share is plus for 10 and minus for 18; and if l is written with the other sign, which is the same turn, 14 of the 28 change theirs. *So that sign belongs to how the moves are written, and not to the run.* Main's program had taken the share without its sign, and so could not have seen it.
 
 *This is why the runs without a hand are those that turn the cube by a half:* there the number is nothing. Of the 42 odd rings of up to eight adds 14 have none and 28 have one (main again; so in B2073). *It is no rule for even runs, and if matter is the forms (B2071) the link is gone,* since then every closed odd run has its hand.
 

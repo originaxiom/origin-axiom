@@ -208,7 +208,9 @@ def test_the_one_proven_row_without_a_lock_is_held_by_name():
 
 
 # ---- PV24: the vacuity gate refused a test with no assert, and not a test in which no assert can fail ------------------
-_REAL = "def test_real():\n    assert sum([1, 2]) == 3\n"
+# CHANGED 2026-12-27 (P-820): the stand-ins for a real test read nothing (`sum([1, 2]) == 3`), and such a test is refused now.  They read a name of their file
+_SEEN = "SEEN, WORD = [1, 2], 'x'\n\n\n"
+_REAL = _SEEN + "def test_real():\n    assert sum(SEEN) == 3\n"
 
 
 def _vacuity(tmp_path, name, body, where="tests/test_planted.py"):
@@ -249,24 +251,23 @@ def test_every_shape_of_a_test_in_which_no_assert_can_fail_is_refused(tmp_path):
 
 
 _CAN_FAIL = {
-    "one literal assert among real ones": "def test_x():\n    assert 52 + 26 == 78\n    assert sum([1, 2]) == 3\n",
-    "assert False under a condition": "def test_x():\n    for v in sorted([3, 1]):\n        if v > 5:\n            assert False, v\n",
-    "an assert that is false when reached": "def test_x():\n    for v in sorted([3, 1]):\n        if v > 5:\n            assert 1 == 0, 'unreachable'\n",
-    "a flag set on two paths": ("def test_x():\n    try:\n        int('x')\n        raised = False\n    except ValueError:\n        raised = True\n"
+    "one literal assert among real ones": "def test_x():\n    assert 52 + 26 == 78\n    assert sum(SEEN) == 3\n",
+    "assert False under a condition": "def test_x():\n    for v in sorted(SEEN):\n        if v > 5:\n            assert False, v\n",
+    "an assert that is false when reached": "def test_x():\n    for v in sorted(SEEN):\n        if v > 5:\n            assert 1 == 0, 'unreachable'\n",
+    "a flag set on two paths": ("def test_x():\n    try:\n        int(WORD)\n        raised = False\n    except ValueError:\n        raised = True\n"
                                 "    assert raised is True\n"),
     "a list handed to a call": "def _fill(xs):\n    xs.append(1)\n\n\ndef test_x():\n    seen = []\n    _fill(seen)\n    assert seen == [1]\n",
     "an argument": "import pytest\n\n\n@pytest.mark.parametrize('n', [3])\ndef test_x(n):\n    assert n == 3\n",
-    "a name bound under a condition": "def test_x():\n    if sum([1, 2]) == 3:\n        n = 3\n    assert n == 3\n",
-    "a call in the assert": "def test_x():\n    assert len([1, 2]) == 2\n",
-    "a call named assert": "def _assert_close(a, b):\n    assert abs(a - b) < 1e-9\n\n\ndef test_x():\n    _assert_close(sum([1, 2]), 3)\n    assert 78 == 52 + 26\n",
+    "a name bound under a condition": "def test_x():\n    if sum(SEEN) == 3:\n        n = 3\n    assert n == 3\n",
+    "a call named assert": "def _assert_close(a, b):\n    assert abs(a - b) < 1e-9\n\n\ndef test_x():\n    _assert_close(sum(SEEN), 3)\n    assert 78 == 52 + 26\n",
 }
 
 
 def test_a_test_that_can_fail_is_not_refused(tmp_path):
-    """the other side: nothing here is in the class, and the gate passes.  (`a call in the assert` cannot fail either; the
-    class stops at a call, which is a computation whatever it calls, and this pins where it stops.)"""
+    """the other side: nothing here is in the class, and the gate passes.  (`a call in the assert`, len([1, 2]) == 2, stood here to pin
+    where the class stops; it is refused since 2026-12-27, tests/test_a_test_that_reads_nothing.py)"""
     for name, body in _CAN_FAIL.items():
-        ok, detail = _vacuity(tmp_path, name.replace(" ", "_"), body)
+        ok, detail = _vacuity(tmp_path, name.replace(" ", "_"), _SEEN + body)
         assert ok is True, f"a test that can fail ({name}) was refused by the vacuity gate: {detail}"
 
 
@@ -414,8 +415,8 @@ def test_on_this_repository_every_row_of_the_registry_is_read():
     # 12 until 2026-11-12: main mended the one instance that was not a record, the row of the paper's table of candidate claims,
     # in the commit that landed this series (B1896), and shortened the table in that commit, as the sentence asks.
     # 11 until 2026-11-13: the two relays as sent left the tree with docs/handoffs/ (at 578e2d898); main shortened the table
-    # in B1914's landing, as the sentence asks
-    assert len(rs.NOT_SWEPT_BY_NAME) == 2 and len(rs.STANDS_AS_FOUND) == 9                              # a new name shows here as well
+    # in B1914's landing, as the sentence asks.  9 until 2026-12-27: the sweep reads over a line break, and an audit that quotes entered with its record
+    assert len(rs.NOT_SWEPT_BY_NAME) == 2 and len(rs.STANDS_AS_FOUND) == 10                             # a new name shows here as well
     ok, detail = g.GATES["retraction-sweep"]()
     assert ok is True, detail
     assert "by name" in detail and "shorten the table" not in detail

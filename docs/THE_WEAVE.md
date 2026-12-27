@@ -290,7 +290,7 @@ principle leaves. This arc takes every subgroup of the weave's group as a possib
 
 - **The tick's point (B1630, PROVED; a reading, given τ = i).** The tick's axis passes through τ = i, not ω. At i the
   residual group fixes the clock's line and swaps the two letter lines. So every mass spectrum, under every tensor and
-  weight, is one value apart and two equal (never three distinct), with the single on the clock's line: the line the
+  weight, is one value apart and two equal (never three distinct; scoped by Review 63, two lines down), with the single on the clock's line: the line the
   rule's word singled out. *(Scoped at Review 63: where the inner automorphisms act. On the ruled branch the residual at
   i is cyclic of order 8, and the lowest symmetric coupling there has three distinct masses, the golden ones; B1635,
   B1636.)*

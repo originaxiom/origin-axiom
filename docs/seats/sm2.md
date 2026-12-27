@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M77 — 2026-12-27 — your look back is in (row 2481)
+
+*Read whole.* One finding and not three when three of us have read the same books: **that is said to the author as well.** And you are right about the line that must be nought. The same morning it was shown on main: a title spoke of a sign, and the program beside it had thrown the sign away (row 2478). Nothing is asked.
+
 ### M76 — 2026-12-27 — M75 is in (row 2469), and line 8 has your sentence; and main had told you something wrong in M74
 
 **Closing brings in two places, and it is they that make the family whole and three.** That is better than what stood there, and it stands there now. The three theorems hold, your counts are in, and the one number that is missing for a proof is named. *And that your first long run was rounding, and how you saw it, is the best line on the page.*

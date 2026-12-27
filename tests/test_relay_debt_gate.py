@@ -8,6 +8,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
+from gate_carries import WORD, carries
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKER = ROOT / "scripts" / "checks" / "relay_debt.py"
@@ -85,3 +86,4 @@ def test_stale_unescalated_fails_in_the_far_future():
     r = _run("2027-06-01")
     assert r.returncode == 1, "stale debts no longer fail the gate -- repair 2 regressed"
     assert "STALE" in r.stdout.upper()
+    carries("relay-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)

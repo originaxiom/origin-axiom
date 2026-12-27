@@ -8,6 +8,7 @@ the metric the check uses.
 import importlib.util
 import pathlib
 import sys
+from gate_carries import FAILED, carries
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
@@ -50,6 +51,7 @@ def test_a_planted_stale_document_is_caught(tmp_path):
     stale, frozen = dc.check(living={"STALE.md": 10}, root=tmp_path, debt={})
     assert len(stale) == 1 and "STALE.md" in stale[0] and f"B{old}" in stale[0]
     assert frozen == []
+    carries("doc-currency", "run", FAILED, module="subprocess")                 # and the gate itself says so (P-808)
 
 
 def test_a_planted_current_document_passes(tmp_path):

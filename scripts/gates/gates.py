@@ -8,6 +8,7 @@ Run manually:  python3 scripts/gates/gates.py            (all gates, verdict per
 Design rules: no network, no heavy imports, stdlib only; a gate returns (ok, detail);
 whitelists are explicit frozen constants in this file (auditable, versioned).
 """
+import ast
 import base64
 import bisect
 import collections
@@ -183,6 +184,54 @@ def ceiling_rises(path, now, then, since="the anchor", named=None):
                 + "; ".join(f"{k} {count(then.get(k))} -> {count(now[k])}" for k in loose[:4])
                 + ". A ceiling does not rise without a recorded act: lower it again, or name it in RAISED_BY_NAME with its date and why"), note
     return None, note
+
+
+# A TABLE OF WHAT IS HELD BY NAME SHORTENS FREELY AND GROWS ONLY BY A RECORDED ACT (P-820, 2026-12-27).  When a rule comes, what already breaks it is held by name, "as found".
+# A name added later excuses what the rule was made to refuse, and nothing read that: the table and its lock could change in one commit.  Each table is compared with
+# what it held at HELD_FROM, or, for a table that was not there yet, at the first commit of main's own line that has it; what is new needs its date and why in
+# ENTERED_BY_NAME.  *What this does not reach:* a name that leaves and comes back; a table under another name than these; the code that reads a table.
+HELD_FROM = "5e2e238dca3a9e4d7a9bc8dcae6277bc4d41d24b"
+HELD_TABLES = {"CITES_NO_LOCK_AS_FOUND": "scripts/gates/gates.py", "CANNOT_FAIL_AS_FOUND": "scripts/gates/gates.py", "READS_NOTHING_AS_FOUND": "scripts/gates/gates.py",
+               "NOT_SWEPT_BY_NAME": "scripts/checks/retraction_sweep.py", "STANDS_AS_FOUND": "scripts/checks/retraction_sweep.py"}
+ENTERED_BY_NAME = {    # the table -> {the name that entered it: "the date -- why"}
+    "STANDS_AS_FOUND": {"frontier/B1640_the_frame_audit/FINDINGS.md :: every coupling is" " degenerate at ω":
+                        "2026-12-27 -- the sweep reads over a line break since that day; the audit that corrected the sentence quotes it"},
+}
+
+
+def names_in_table(src, table):
+    """the names that a table bound at the top of a source holds: the members of a set or a list, the keys of a dictionary; a pair as "one :: two".  None if it is not
+    bound there just once, or to something that is not written out"""
+    try: binds = [n for n in ast.parse(src).body if isinstance(n, ast.Assign) and len(n.targets) == 1 and getattr(n.targets[0], "id", None) == table]
+    except (SyntaxError, ValueError): return None
+    if len(binds) != 1: return None
+    v = binds[0].value
+    if isinstance(v, ast.Call) and getattr(v.func, "id", None) in ("frozenset", "set", "tuple", "list") and len(v.args) <= 1: v = v.args[0] if v.args else ast.Tuple([], ast.Load())
+    try: held = ast.literal_eval(v)
+    except Exception: return None
+    return {" :: ".join(map(str, x)) if isinstance(x, tuple) else str(x) for x in held}
+
+
+def held_tables_growth(anchor=None, repo=None, tables=None, named=None):
+    """(problem, note): the tables of HELD_TABLES as they are on the disk, against what each held first"""
+    anchor, tables, named = anchor or HELD_FROM, HELD_TABLES if tables is None else tables, ENTERED_BY_NAME if named is None else named
+    git, why = _since_the_anchor(anchor, repo)
+    if why: return why, ""
+    problems, by_act = [], 0
+    for table, path in tables.items():
+        try: now = names_in_table(open(os.path.join(str(repo or ROOT), path), encoding="utf-8").read(), table)
+        except OSError: now = None
+        if now is None: problems.append(f"{table} cannot be read in {path}: one plain statement at the top has to bind it to a table written out"); continue
+        was = names_in_table(git("show", f"{anchor}:{path}").stdout, table)
+        if was is None:
+            for sha in git("log", "--first-parent", "--reverse", "--format=%H", f"{anchor}..HEAD", "--", path).stdout.split():
+                was = names_in_table(git("show", f"{sha}:{path}").stdout, table)
+                if was is not None: break
+        if was is None: continue                                            # in no commit yet: these are its first names
+        new = sorted(now - was); loose = [x for x in new if not str(named.get(table, {}).get(x, "")).strip()]; by_act += len(new) - len(loose)
+        if loose: problems.append(f"{len(loose)} name(s) entered {table} with no record: " + "; ".join(loose[:4]))
+    if problems: return "; ".join(problems) + ". A table of what is held by name grows only by a recorded act: mend what it would excuse, or name it in ENTERED_BY_NAME with its date and why", ""
+    return None, f"; {len(tables)} tables of what is held by name, {by_act} name(s) entered by a recorded act" if by_act else ""
 
 
 def _since_the_anchor(anchor, repo=None):
@@ -382,7 +431,9 @@ def gate_claims():
                         + ". A proven or certified row names the test that locks it")
     for path in sorted({m.group(1) for m in _A_LOCK.finditer(text)}):
         full = os.path.join(ROOT, path)
-        if os.path.isfile(full) and not re.search(r"^\s*def test", open(full, encoding="utf-8", errors="replace").read(), re.M):
+        if os.path.isdir(full):
+            problems.append(f"a cited lock is not a file: {path} is a folder")             # P-820: a folder under a lock's name passed
+        elif os.path.isfile(full) and not re.search(r"^\s*def test", open(full, encoding="utf-8", errors="replace").read(), re.M):
             problems.append(f"a cited lock holds no test: {path}")
     if problems:
         return False, problems[:10]
@@ -1187,6 +1238,26 @@ CANNOT_FAIL_AS_FOUND = frozenset((          # 26 test functions, as found on 202
 ))
 
 
+READS_NOTHING_AS_FOUND = frozenset((          # 16 test functions, as found on 2026-12-27 and each read (P-820): they read nothing from outside themselves and work nothing out
+    "tests/test_b524.py::test_dgg_gauge_rank_is_abelian",
+    "tests/test_b528.py::test_sl2_gauge_rank_is_one_abelian",
+    "tests/test_b568_results.py::test_aq2_latency_values",
+    "tests/test_b695_e3_close.py::test_opposite_al_signs_are_generic_even_rank",
+    "tests/test_b706_rung2.py::test_rung2_kind_mismatch_discrete_vs_continuous",
+    "tests/test_b709_turok.py::test_dimensionful_no_go",
+    "tests/test_b714_spine.py::test_incommensurable_blocks_close_the_generation_triple",
+    "tests/test_b714_spine.py::test_object_authored_region_is_rungs_0_to_6",
+    "tests/test_b714_spine.py::test_values_layer_is_negative",
+    "tests/test_b716_time_gap.py::test_H3_isotropic_no_time_axis",
+    "tests/test_b716_time_gap.py::test_child_washes_out_the_being",
+    "tests/test_b717_observer_emergence.py::test_child_washes_out_the_being",
+    "tests/test_b721_thermal.py::test_being_z2_is_quotient_not_subtorsor",
+    "tests/test_b724_seeing.py::test_C2_three_H1_incommensurable_not_spatial_triad",
+    "tests/test_b724_seeing.py::test_C5_two_bits_cannot_parametrize_19_continuous",
+    "tests/test_qp3_integration.py::test_sl2_off_block_zero",
+))
+
+
 def gate_test_vacuity(_anchor=None):
     """No test may be unconditionally-passing: no NO-ASSERT, no TAUTOLOGY.
 
@@ -1218,6 +1289,11 @@ def gate_test_vacuity(_anchor=None):
     if new:
         return False, (f"{len(new)} test(s) in which no assert can fail: " + "; ".join(new[:5])
                        + ". Each assert is made of literals alone: assert on something the test computes")
+    # P-820: a test that reads nothing and works nothing out
+    idle = [t for t in r["READS-NOTHING"] if t not in READS_NOTHING_AS_FOUND]
+    if idle:
+        return False, (f"{len(idle)} test(s) that read nothing from outside themselves and work nothing out: " + "; ".join(idle[:5])
+                       + ". Such a test had its answer when it was written. Let it read what it is about (the page, a kept run, the program), or work it out")
     # PV12 (WP-0.7): this gate counts the tests that cannot fail among the tests present, and with every lock deleted it
     # counted none among none and passed.  A lock does not leave without a recorded retirement.
     gone, note = locks_that_left(_anchor)
@@ -1227,6 +1303,7 @@ def gate_test_vacuity(_anchor=None):
     healed = len(CANNOT_FAIL_AS_FOUND) - len(held) if held else 0
     return True, (f"ok ({total} tests, 0 vacuous; {len(both_lit)} both-literal for review; {elsewhere} more in the arcs' own locks, 0 vacuous"
                   + (f"; {len(held)} in which no assert can fail, held by name as found" if held else "")
+                  + (f"; {len(r['READS-NOTHING'])} that read nothing, held by name as found, and {len(r['WORKS-OUT'])} that read nothing and work something out, let be" if r["READS-NOTHING"] or r["WORKS-OUT"] else "")
                   + (f", and {healed} of that table mended or gone: shorten the table" if healed else "") + ")" + note)
 
 
@@ -3395,6 +3472,10 @@ def gate_gate_controls(_anchor=None):
     gone, note = left_the_ledger(GATE_CONTROLS, _control_rows, _read(GATE_CONTROLS), "control", _anchor)
     if gone:
         return False, gone
+    grew, by_act = held_tables_growth(_anchor)            # P-820: what a gate excuses by name grows only by a recorded act
+    if grew:
+        return False, grew
+    note += by_act
     return True, (f"ok ({len(reg)} gates with a registered failing-path test, each read: none is kept from running by a mark or a call, "
                   "none is unable to fail)") + note
 
@@ -4510,7 +4591,8 @@ def result_line(name, ok, detail):
     """the one line the runner prints for a gate. A gate that passed by checking nothing is printed SKIP with its own words,
     never a bare "ok" (the advisor seat's audit, G5; main's planted run found five gates that skip without git and print ok).
     A gate that holds waivers or amendments by name prints its whole sentence when it passes."""
-    skipped = ok and isinstance(detail, str) and ("skipped" in detail or "unavailable" in detail or "no review anchor" in detail)
+    # 2026-12-27 (P-808, P-812's A24): the words were looked for anywhere, so a gate that had read all and spoke of a skip was printed SKIP. They have to be what it says of itself
+    skipped = ok and isinstance(detail, str) and bool(re.match(r"\W*(?:git (?:is )?unavailable|skipped\b|no review anchor)", detail) or re.search(r"(?:--|;|—) skipped\b", detail))
     if skipped:
         return f"  SKIP  {name}: {detail}"
     if ok and isinstance(detail, str) and detail and (name in PRINTS_ITS_SENTENCE or "by name" in detail):

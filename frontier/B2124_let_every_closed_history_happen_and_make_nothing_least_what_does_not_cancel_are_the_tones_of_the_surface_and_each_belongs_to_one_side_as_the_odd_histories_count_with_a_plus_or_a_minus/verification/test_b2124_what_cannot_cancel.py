@@ -40,3 +40,10 @@ def test_four_sides_and_the_families():
     out = run("sides_and_families.py", "1500"); assert out == (HERE / "sides_and_families_out.txt").read_text(encoding="utf-8"); L = [eval(l.split(": ")[1]) for l in out.splitlines()]
     assert abs(L[2][0] - 3.7033) < .02 and abs(L[3][0] - 5.8794) < .02 and all(min(abs(x - y) for y in L[5]) < .02 for x in (5.4173, 7.2209, 8.2737)) and min(abs(x - 8.9229) for x in L[4]) < .02
     assert "| **minus** | plus | 3.70, 6.62, 8.52, 9.94 |" in PAGE and "the same three" in PAGE
+
+
+def test_the_plate():
+    import importlib.util                                      # by its own name, and the picture is what the program draws
+    s = importlib.util.spec_from_file_location("b2124_plate", HERE / "plate_two_sides.py"); q = importlib.util.module_from_spec(s); s.loader.exec_module(q)
+    assert (HERE.parent / "figures" / "what-does-not-cancel.svg").read_text(encoding="utf-8") == q.svg() + "\n" and "figures/what-does-not-cancel.svg" in PAGE
+    P, M, n = q.curves(); at = lambda y, r: max(y[abs(q.R - r) < .1]); assert n == 332346 and all(at(P, z / 2) > at(M, z / 2) + 1 for z in q.ZEROS[:2])      # the hills of the opening are on the one side alone; the third stands beside the other side's 12.17

@@ -23599,3 +23599,13 @@ And there are four doors, and not two. Behind one stands chance, and one hears t
 *And the plus and the minus?* Two came running from two sides with the same sheet of paper. It is not the way that has a sign, it said on it. It is whoever goes along it. Some come back as they were and some come back turned over, and those are the two hands, and both are always there. *In the morning a third had put a note beside it: a thing that looks the same in the mirror and a thing that is a hand are not the same.*
 
 0 of 19.
+
+## 2026-12-27 — Every tone in both hands (S311z)
+
+Somebody had a thought in the night that was almost too good, plus and minus were the two hands, and wrote under it what would show it wrong. In the morning the same one did what was written there, and it was wrong. A hand is counted at points, and on the surface of all shapes the mirror leaves only lines.
+
+We had looked at the same test and called it one that cannot fail, and had not made it.
+
+And a title of ours spoke of a sign. The program beside it had thrown the sign away before it looked.
+
+0 of 19.

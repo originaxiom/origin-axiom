@@ -4,6 +4,8 @@
 
 **Verdict: PROVED,** given what is put in. The question is sm3's, before the wall (row 2448; P-973): somebody in the middle of a history would not ask which one it is, but *which letter comes next.* **Read hostilely by agy-002 the same night (M181, row 2463; expectations first): the theorem stands, its proof is mended in five places, and the table of section 4 stands at every digit. The sentence of which this page had made the most, that whoever does not count the steps has this rule, was wrong and is taken back.** What bears the rule better than that is sm3's (section 2). The mathematics is known (Gauss's measure; Lewis's equation); the use is new here. Section 2 is sm3's, section 5 the web seat's, and the table of what settles in section 4 is agy's. No history is picked; data-free. **0 of 19.**
 
+![Having done the same for so many steps, how likely is it to go on for as many again? By a coin the chance falls to nothing, by the share it stays at a half, by a rule with s equal to two it rises to certainty](figures/once-more-as-long.svg)
+
 ## The question
 
 Everybody who has been asked for a history stood outside and held finished ones in the hand (P-972). Whoever is inside has two records, and no list of all histories. What can be said from there of the next step?

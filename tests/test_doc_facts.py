@@ -3,6 +3,7 @@ import pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "checks"))
 import doc_facts
+from gate_carries import FAILED, carries
 
 
 def _tree(tmp_path, readme):
@@ -15,6 +16,7 @@ def test_doc_facts_fails_on_a_stale_present_tense_version(tmp_path):
     root = _tree(tmp_path, "> **State.** `GENESIS.md` is at v1.14. More text.\n")
     problems = doc_facts.check(root, ["README.md"])
     assert problems and "is at v1.14" in problems[0] and "v1.59" in problems[0]
+    carries("doc-facts", "run", FAILED, module="subprocess")                 # and the gate itself says so (P-808)
 
 
 def test_doc_facts_passes_history_and_the_current_version(tmp_path):

@@ -11,6 +11,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
+from gate_carries import WORD, carries
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKER = ROOT / "scripts" / "checks" / "lead_debt.py"
@@ -89,6 +90,7 @@ def test_the_ratchet_fails_in_the_far_future(tmp_path):
     fails, stale, _, counts = at("2027-06-01")
     assert any(s.startswith("L99999: open for 151 days") for s in stale) and counts["stale_leads"] == m.LEAD_STALE_BASELINE + 1
     assert len(fails) == 1 and "baseline %d" % m.LEAD_STALE_BASELINE in fails[0], "stale leads no longer fail the gate"
+    carries("lead-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)
 
 
 def test_no_collision_in_the_live_register():

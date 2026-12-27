@@ -9,6 +9,7 @@ import pathlib
 import re
 import subprocess
 import sys
+from gate_carries import WORD, carries
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CHECKER = ROOT / "scripts" / "checks" / "point_debt.py"
@@ -51,6 +52,7 @@ def test_the_gate_fails_on_a_deleted_point(tmp_path):
     lines = [l for l in text.splitlines() if not l.startswith("| P-002 |")]
     r = _run("\n".join(lines) + "\n", tmp_path)
     assert r.returncode == 1 and "deleted" in r.stdout
+    carries("point-debt", "_debt_checker", (1, WORD))                 # and the gate itself says so (P-808)
 
 
 def test_planted_defects_each_fire(tmp_path):

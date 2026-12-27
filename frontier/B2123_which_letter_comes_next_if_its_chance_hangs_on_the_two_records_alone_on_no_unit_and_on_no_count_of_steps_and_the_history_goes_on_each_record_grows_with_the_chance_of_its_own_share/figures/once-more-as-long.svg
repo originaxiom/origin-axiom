@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Three rules for the next step. Having done the same for k steps, k from one to sixty-four, how likely is it to do so for k steps more? By a coin the chance falls to nothing; by the share of the records it stays at a half, at most two thirds at the start; by a rule with s equal to two it rises to certainty.">
+<style>svg{--bg:#ffffff;--text:#1c1c1e;--muted:#5b5b60;--line:#e4e4e7;--s0:#1f5fbf;--s1:#c2410c;--s2:#047857;--s3:#71717a}@media (prefers-color-scheme: dark){svg{--bg:#111114;--text:#f2f2f5;--muted:#a1a1aa;--line:#2e2e33;--s0:#6ea8ff;--s1:#fb923c;--s2:#34d399;--s3:#a1a1aa}}</style>
+<rect width="720" height="480" fill="var(--bg)"/>
+<text x="360.0" y="32.0" font-size="18" fill="var(--text)" text-anchor="middle" font-weight="600">It has gone on so long. Will it go on as long again?</text>
+<line x1="72.0" y1="309.0" x2="560.0" y2="309.0" stroke="var(--line)" stroke-width="1"/>
+<line x1="72.0" y1="234.0" x2="560.0" y2="234.0" stroke="var(--line)" stroke-width="1"/>
+<line x1="72.0" y1="159.0" x2="560.0" y2="159.0" stroke="var(--line)" stroke-width="1"/>
+<line x1="72.0" y1="84.0" x2="560.0" y2="84.0" stroke="var(--line)" stroke-width="1"/>
+<line x1="72.0" y1="384.0" x2="560.0" y2="384.0" stroke="var(--muted)" stroke-width="1"/>
+<text x="62.0" y="388.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">never</text>
+<text x="62.0" y="313.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1/4</text>
+<text x="62.0" y="238.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">1/2</text>
+<text x="62.0" y="163.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">3/4</text>
+<text x="62.0" y="88.0" font-size="11" fill="var(--muted)" text-anchor="end" font-weight="400">sure</text>
+<polygon points="86.0,234.0 95.6,212.3 105.2,191.3 114.8,172.0 124.3,154.9 133.9,140.3 143.5,128.2 153.1,118.4 162.7,110.6 172.2,104.5 181.8,99.7 191.4,96.0 201.0,93.2 210.6,91.1 220.2,89.4 229.8,88.1 239.3,87.2 248.9,86.4 258.5,85.9 268.1,85.4 277.7,85.1 287.2,84.8 296.8,84.7 306.4,84.5 316.0,84.4 325.6,84.3 335.2,84.2 344.8,84.2 354.3,84.1 363.9,84.1 373.5,84.1 383.1,84.1 392.7,84.0 402.2,84.0 411.8,84.0 421.4,84.0 431.0,84.0 440.6,84.0 450.2,84.0 459.8,84.0 469.3,84.0 478.9,84.0 488.5,84.0 498.1,84.0 507.7,84.0 517.2,84.0 526.8,84.0 536.4,84.0 546.0,84.0 546.0,84.0 536.4,84.0 526.8,84.0 517.2,84.0 507.7,84.0 498.1,84.0 488.5,84.0 478.9,84.0 469.3,84.0 459.8,84.0 450.2,84.0 440.6,84.0 431.0,84.0 421.4,84.0 411.8,84.0 402.2,84.0 392.7,84.0 383.1,84.0 373.5,84.1 363.9,84.1 354.3,84.1 344.8,84.1 335.2,84.2 325.6,84.2 316.0,84.3 306.4,84.3 296.8,84.4 287.2,84.5 277.7,84.6 268.1,84.8 258.5,85.0 248.9,85.2 239.3,85.5 229.8,85.9 220.2,86.3 210.6,86.8 201.0,87.4 191.4,88.1 181.8,88.9 172.2,89.8 162.7,90.9 153.1,92.2 143.5,93.6 133.9,95.2 124.3,97.0 114.8,99.0 105.2,101.1 95.6,103.4 86.0,105.8" fill="var(--s1)" fill-opacity=".22" stroke="none"/>
+<polygon points="86.0,234.0 95.6,234.0 105.2,234.0 114.8,234.0 124.3,234.0 133.9,234.0 143.5,234.0 153.1,234.0 162.7,234.0 172.2,234.0 181.8,234.0 191.4,234.0 201.0,234.0 210.6,234.0 220.2,234.0 229.8,234.0 239.3,234.0 248.9,234.0 258.5,234.0 268.1,234.0 277.7,234.0 287.2,234.0 296.8,234.0 306.4,234.0 316.0,234.0 325.6,234.0 335.2,234.0 344.8,234.0 354.3,234.0 363.9,234.0 373.5,234.0 383.1,234.0 392.7,234.0 402.2,234.0 411.8,234.0 421.4,234.0 431.0,234.0 440.6,234.0 450.2,234.0 459.8,234.0 469.3,234.0 478.9,234.0 488.5,234.0 498.1,234.0 507.7,234.0 517.2,234.0 526.8,234.0 536.4,234.0 546.0,234.0 546.0,232.8 536.4,232.7 526.8,232.6 517.2,232.5 507.7,232.4 498.1,232.2 488.5,232.1 478.9,231.9 469.3,231.7 459.8,231.5 450.2,231.3 440.6,231.0 431.0,230.8 421.4,230.5 411.8,230.2 402.2,229.8 392.7,229.5 383.1,229.1 373.5,228.6 363.9,228.2 354.3,227.7 344.8,227.1 335.2,226.5 325.6,225.9 316.0,225.2 306.4,224.4 296.8,223.6 287.2,222.8 277.7,221.8 268.1,220.8 258.5,219.7 248.9,218.6 239.3,217.3 229.8,216.0 220.2,214.6 210.6,213.1 201.0,211.5 191.4,209.8 181.8,207.9 172.2,206.0 162.7,204.0 153.1,201.9 143.5,199.6 133.9,197.3 124.3,194.8 114.8,192.3 105.2,189.6 95.6,186.8 86.0,184.0" fill="var(--s0)" fill-opacity=".22" stroke="none"/>
+<polyline points="86.0,105.8 95.6,103.4 105.2,101.1 114.8,99.0 124.3,97.0 133.9,95.2 143.5,93.6 153.1,92.2 162.7,90.9 172.2,89.8 181.8,88.9 191.4,88.1 201.0,87.4 210.6,86.8 220.2,86.3 229.8,85.9 239.3,85.5 248.9,85.2 258.5,85.0 268.1,84.8 277.7,84.6 287.2,84.5 296.8,84.4 306.4,84.3 316.0,84.3 325.6,84.2 335.2,84.2 344.8,84.1 354.3,84.1 363.9,84.1 373.5,84.1 383.1,84.0 392.7,84.0 402.2,84.0 411.8,84.0 421.4,84.0 431.0,84.0 440.6,84.0 450.2,84.0 459.8,84.0 469.3,84.0 478.9,84.0 488.5,84.0 498.1,84.0 507.7,84.0 517.2,84.0 526.8,84.0 536.4,84.0 546.0,84.0" fill="none" stroke="var(--s1)" stroke-width="2.5"/>
+<circle cx="86.0" cy="105.8" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="162.7" cy="90.9" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="239.3" cy="85.5" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="316.0" cy="84.3" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="392.7" cy="84.0" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="469.3" cy="84.0" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="546.0" cy="84.0" r="4.5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>
+<polyline points="86.0,184.0 95.6,186.8 105.2,189.6 114.8,192.3 124.3,194.8 133.9,197.3 143.5,199.6 153.1,201.9 162.7,204.0 172.2,206.0 181.8,207.9 191.4,209.8 201.0,211.5 210.6,213.1 220.2,214.6 229.8,216.0 239.3,217.3 248.9,218.6 258.5,219.7 268.1,220.8 277.7,221.8 287.2,222.8 296.8,223.6 306.4,224.4 316.0,225.2 325.6,225.9 335.2,226.5 344.8,227.1 354.3,227.7 363.9,228.2 373.5,228.6 383.1,229.1 392.7,229.5 402.2,229.8 411.8,230.2 421.4,230.5 431.0,230.8 440.6,231.0 450.2,231.3 459.8,231.5 469.3,231.7 478.9,231.9 488.5,232.1 498.1,232.2 507.7,232.4 517.2,232.5 526.8,232.6 536.4,232.7 546.0,232.8" fill="none" stroke="var(--s0)" stroke-width="2.5"/>
+<circle cx="86.0" cy="184.0" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="162.7" cy="204.0" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="239.3" cy="217.3" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="316.0" cy="225.2" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="392.7" cy="229.5" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="469.3" cy="231.7" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="546.0" cy="232.8" r="4.5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>
+<polyline points="86.0,234.0 95.6,243.1 105.2,252.4 114.8,261.9 124.3,271.4 133.9,281.0 143.5,290.5 153.1,299.9 162.7,309.0 172.2,317.8 181.8,326.3 191.4,334.3 201.0,341.8 210.6,348.6 220.2,354.9 229.8,360.4 239.3,365.2 248.9,369.4 258.5,372.9 268.1,375.8 277.7,378.1 287.2,379.8 296.8,381.2 306.4,382.1 316.0,382.8 325.6,383.3 335.2,383.6 344.8,383.8 354.3,383.9 363.9,383.9 373.5,384.0 383.1,384.0 392.7,384.0 402.2,384.0 411.8,384.0 421.4,384.0 431.0,384.0 440.6,384.0 450.2,384.0 459.8,384.0 469.3,384.0 478.9,384.0 488.5,384.0 498.1,384.0 507.7,384.0 517.2,384.0 526.8,384.0 536.4,384.0 546.0,384.0" fill="none" stroke="var(--s3)" stroke-width="2.5"/>
+<circle cx="86.0" cy="234.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="162.7" cy="309.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="239.3" cy="365.2" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="316.0" cy="382.8" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="392.7" cy="384.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="469.3" cy="384.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
+<circle cx="546.0" cy="384.0" r="4.5" fill="var(--s3)" stroke="var(--bg)" stroke-width="1.5"/>
+<rect x="570" y="75.0" width="9" height="9" rx="2" fill="var(--s1)"/>
+<text x="584.0" y="84.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">another rule, s = 2</text>
+<text x="570.0" y="100.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">doing the same becomes</text>
+<text x="570.0" y="114.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">a habit, and then for ever</text>
+<rect x="570" y="223.8" width="9" height="9" rx="2" fill="var(--s0)"/>
+<text x="584.0" y="232.8" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">by the share</text>
+<text x="570.0" y="248.8" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">even odds, however long</text>
+<text x="570.0" y="262.8" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">it has gone on already</text>
+<rect x="570" y="351.0" width="9" height="9" rx="2" fill="var(--s3)"/>
+<text x="584.0" y="360.0" font-size="13" fill="var(--text)" text-anchor="start" font-weight="700">by a coin</text>
+<text x="570.0" y="376.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">the longer, the surer</text>
+<text x="570.0" y="390.0" font-size="11" fill="var(--muted)" text-anchor="start" font-weight="400">that it will not last as long</text>
+<text x="86.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">1</text>
+<text x="162.7" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">2</text>
+<text x="239.3" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">4</text>
+<text x="316.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">8</text>
+<text x="392.7" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">16</text>
+<text x="469.3" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">32</text>
+<text x="546.0" y="402.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="400">64</text>
+<text x="316.0" y="420.0" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="400">steps for which it has done the same</text>
+<text x="72.0" y="66.0" font-size="12" fill="var(--text)" text-anchor="start" font-weight="400">the chance that it does the same for as many steps again</text>
+<text x="360.0" y="444.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">Shaded: between the least and the greatest that the other record may have been; the line is from 1 and 1.</text>
+<text x="360.0" y="458.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">The share is the one rule that hangs on the two records alone, knows no unit, and never ends in one thing for ever.</text>
+<text x="360.0" y="472.0" font-size="9.5" fill="var(--muted)" text-anchor="middle" font-weight="400">That there is a chance at all is put in. No history is picked. B2123, next_letter.py; not read hostilely yet; no data; 0 of 19.</text>
+</svg>
