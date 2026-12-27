@@ -57,6 +57,8 @@ I had written that the search for such sentences has an end: count what could be
 
 So the things are free in thirteen directions, no more and no less, and 18 - 13 = 5 is left. **The five, written out:** the long one; and that the two other places on the diagonal give the same A as the first, which is two equations between complex numbers, so four. *Without differences a' = a is one more.* On one given history p and c are known: then a, b, a', g and the size of c are the law's, five in the place of seven, and that is eleven, or ten.
 
+*Tried 15:17 UTC (`read_back.py`):* 400 laws and histories drawn at random, only the eighteen things kept. All that was put in comes out again, to 1e-7 at the worst, and the five are nothing. Of tables of no such form none has the long one nearer than 3e-4, nor the four nearer than 0.4.
+
 **What one given history saves** *(added 02:16 UTC)*. There its own shape is not free any more: **eleven numbers of the law make the eighteen things, ten without differences** (by the rank, on two histories). In the plain theory with neutral states the same tables have twenty-two, nine masses, four of mixing and nine of the neutral ones, and all are free; here two of the masses are nothing at this order, and two of the mixing are nobody's. docs/THE_ARGUMENT.md says that the history puts in five lines more, or seven, *and saves no number* (sm2, M55). That is right for what stands there. **With one line more, "one letter with a direction gives mass", it does: seven, or eight.** *What it costs:* the name of the history; and all of it is first order, before anything goes round.
 
 ## 4. How it was tried

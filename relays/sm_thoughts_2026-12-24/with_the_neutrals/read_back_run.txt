@@ -1,0 +1,7 @@
+400 laws and histories at random. What is read off the eighteen things against what was put in, off by (middle, worst):
+   u 0e+00 0e+00  a 1e-15 6e-10  b 2e-15 8e-12  s 4e-16 6e-14  d 1e-15 6e-11  n 2e-15 1e-10  a1 3e-15 2e-10  g 3e-15 8e-11  A 5e-14 1e-07
+   the long relation off by 8e-16 (worst 3e-11); the four of the neutral states by 5e-13 (worst 2e-07)
+
+--control
+tables of no such form, 400 draws: the long relation is off by 2.8e-04 at the least, 0.23 in the middle; the four by 4.0e-01 at the least, 1.98 in the middle
+exit 1
