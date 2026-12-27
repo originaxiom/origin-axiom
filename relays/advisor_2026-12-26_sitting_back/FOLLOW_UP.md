@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311y (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311z of main (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 

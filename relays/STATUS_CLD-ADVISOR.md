@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M205
-state: FOUR PATCHES waiting, as sent: TWO_PLATES (B2123, B2124); and in a row WHAT_STILL_PASSED_THE_GATES (P-820), A_CONTROL_ASKS_ITS_GATE (P-808), EVERY_LINE_OF_THE_HISTORY (P-812); all docs/handoffs/BUILDER_TO_MAIN_2026-12-27_*, 67 gates green and none red for each. **THE FIRST STEP OF P-974 IS DONE, AND IT SPEAKS AGAINST THIS SEAT'S OWN THOUGHT:** PLUS_OR_MINUS.md, at its head. Matter that is the forms has every tone of both columns in both hands, and an odd history has no say in the difference; on the surface of all shapes the turn leaves lines alone and no points. agy-exp was right (row 2474). The page on the closing has sm2's findings in it (M75)
-on: P-757 and P-772, this seat's own audits, by planting all of their faults again; 16 debts left with what is sent
+read: M206
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-27_EVERY_LINE_OF_THE_HISTORY (P-812); its list ended with 67 gates green and none red. **All of this seat's faults of November were planted again (79 cases):** ten kinds that still passed are refused in a patch that is in its round now (P-772, and P-757 in part). Two rules of this seat's own of November are given up, since the record shows that they would have stood in the way of honest work
+on: P-757, the findings of the audit that are not about gates, read again on today's pages; about half are mended since
 needs: nothing
 next push: more of the debts
 
