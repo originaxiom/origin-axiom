@@ -1,14 +1,16 @@
 # The three u-kinds: one at once, one by going round, one not at all (the SM seat, 2026-12-27, 01:20 UTC)
 
-*Out of "what do all histories say alike" (WHICH_HISTORY.md, section 5). Expectations public before any run (THE_THREE_U_KINDS_EXPECT.md, 27449b7e3). Thought, not banked; nobody else has gone through it. In letters and in the histories' own numbers; **laid beside nothing, and it says no word on how it looks.** 0 of 19. Programs, data and runs: `the_three_u_kinds/`.*
+*Out of "what do all histories say alike" (WHICH_HISTORY.md, section 5). Expectations public before any run (THE_THREE_U_KINDS_EXPECT.md, 27449b7e3). Thought, not banked; nobody else has gone through it. In letters and in the histories' own numbers; **laid beside nothing, and it says no word on how it looks.** *Mended by me at 01:46 UTC, and marked: a premise was not named, and half of the theorem was on an older page of mine that I had not named either.* 0 of 19. Programs, data and runs: `the_three_u_kinds/`.*
 
-**In short.** *For a law along the history without differences:*
+**In short.** *For a law along the history without differences, that hears no turn of the label by itself, nor of space by itself* (premise 4 of WHAT_GIVES_MASS_ON_ONE_PAGE.md; not named here at first):
 
 1. **The force can give a mass to two u-kinds at the most, however often it goes round. On every history one is without.**
-2. One has its mass at once. **The second gets one when the force goes a whole way round once: it is the first one's, times a strength over 4 pi, times a number of the history in which the law has no say.** Computed on five cases: 10.8, 7.6, 4.8, about 6, and 0.4.
+2. One has its mass at once, and all this is with the first power of the value of what gives mass. **The second gets one when the force goes a whole way round once: it is the first one's, times a strength over 4 pi, times a number of the history in which the law has no say.** Computed on five cases: 10.8, 7.6, 4.8, about 6, and 0.4.
 3. So the order is said by all histories alike: *of the u-kinds one at once, one by going round, one not at all; of the d-kinds and the e-kinds all three at once* (WITHOUT_THE_WAVES.md, 354 histories). The numbers are an address.
 
 ## 1. The theorem
+
+*For heavy waves this is Theorem 1 of THE_LONGER_WAY.md (12-26); new is that the force may go round as well.*
 
 *Matter's label is an own spin with a direction: a 1/2 and a 3/2.* The force does not hear the label, and matter's own law keeps the two sorts apart. The term that gives the u-kinds their mass has matter's ten twice. Matter anticommutes, and five letters join two tens and a five in a way that does not change its sign; so this term joins a 1/2 only with a 3/2, never two of one sort.
 
@@ -22,10 +24,12 @@
 
 One row and one column that do not cross: its rank is two at most. QED
 
+**What it leans on** *(added)*. *That the law hears no turn of the label by itself, nor of space by itself.* Then there is one term at a place, and it joins the two sorts (`which_terms.py`, all of them listed). **If the law may join the label with space there are five, and two of them join one sort with itself:** a size with a step, and on the 3/2 a direction with a bending. The charge is gone then, and the third can have a mass by going round like the second. *What is left without this premise is C of the one page:* one at once, the two others not at once. For matter in seven dimensions the premise is what one gets if the label only stands by; that is a reason to take it and no proof of it.
+
 - **p is there at once** (WHAT_GIVES_MASS_ON_ONE_PAGE.md, C). *(On a run done three times, with a sign that is the same each time, it is nothing; then nothing is there at once.)*
-- **q no law along the history can put there** (C as well). What goes a whole way round can, and there is nothing at a place that it could run away with: q is finite, and the shortest length is not in it.
+- **q no law along the history can put there** with the first power of the value (C as well; heavy waves do with the fifth, THE_LONGER_WAY.md). What goes a whole way round can, and there is nothing at a place that it could run away with: q is finite, and the shortest length is not in it.
 - *Both come from one and the same term,* so the law's own number drops out of q over p.
-- *What gives the third its mass:* not the force and not this term. Only the terms of the d- and the e-kinds going round, since they join a five-bar with tens of both sorts; or differences in the law, or the two special points, or a bending of the history if the law hears it (sm3).
+- *What gives the third its mass:* not the force and not this term, nor heavy waves with any power of it. Only the terms of the d- and the e-kinds going round, since they join a five-bar with tens of both sorts; or differences in the law, or the two special points, or a bending of the history if the law hears it (sm3).
 
 ## 2. The number
 
@@ -51,5 +55,7 @@ One row and one column that do not cross: its rank is two at most. QED
 - *On the way:* a first form of the sum carried the short times on for all ways in one lump, and was 8 to 20 in a hundred off. The older program had it right.
 
 ## 4. What it is not
+
+*"However often" is step by step.* What a force can do in one stroke, with a knot in it, does not keep the charge: over the light waves of the ten it adds up to -1 for every letter (one, less two bendings), and not to nothing. So such strokes could give the third something, with the d-kinds taking part. That is in books, and not counted here *(added)*.
 
 No size of anything. First order in the value of what gives mass, first order in the strength, for a law without differences, matter with an own spin and a direction, one letter with a direction. *What gives mass going round itself is not in the number:* with the u-term alone it keeps the charge too, so the theorem stands, but it adds to q, and there the law has a say.

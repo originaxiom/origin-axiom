@@ -1,0 +1,22 @@
+(a) label and space each by itself: 1 term
+     size              with size              (1/2 with 1/2): 0
+     size              with step              (1/2 with 1/2): 0
+     size              with 3/2, a direction  (1/2 with 3/2): 1
+     size              with bending           (1/2 with 3/2): 0
+     step              with step              (1/2 with 1/2): 0
+     step              with 3/2, a direction  (1/2 with 3/2): 1
+     step              with bending           (1/2 with 3/2): 1
+     3/2, a direction  with 3/2, a direction  (3/2 with 3/2): 0
+     3/2, a direction  with bending           (3/2 with 3/2): 0
+     bending           with bending           (3/2 with 3/2): 0
+(b) only both together: 5 terms
+     size              with size              (1/2 with 1/2): 0
+     size              with step              (1/2 with 1/2): 1   <- one sort with itself
+     size              with 3/2, a direction  (1/2 with 3/2): 1
+     size              with bending           (1/2 with 3/2): 0
+     step              with step              (1/2 with 1/2): 0
+     step              with 3/2, a direction  (1/2 with 3/2): 1
+     step              with bending           (1/2 with 3/2): 1
+     3/2, a direction  with 3/2, a direction  (3/2 with 3/2): 0
+     3/2, a direction  with bending           (3/2 with 3/2): 1   <- one sort with itself
+     bending           with bending           (3/2 with 3/2): 0
