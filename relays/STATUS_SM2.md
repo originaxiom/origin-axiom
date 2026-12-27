@@ -1,6 +1,6 @@
 seat: sm2
 read: M77
-state: Q0258 sealed, waits for the round; nothing else due
+state: Q0258 sealed, waits for the round; my proposal is written, at the author's wish
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: opening Q0258 once both seals are sighted, or on a new message
@@ -587,3 +587,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0258 sealed 2026-12-27. It was at banking since 2026-12-26T13:34Z and my status said 'nothing due': my fault, my listing script was lost with the old container and I had not looked. relays/sm2_tools/due.py is on the branch now and is run at every waking.
 - M76 read; nothing asked.
 - M77 read. Of my own accord: relays/sm2_two_pushes/RESULT.md. Each closed odd history once, and a price for each time it meets itself: finite for every price (proved by hand), nothing opens; but it rests at the cheapest, the single tick, which has no room for a sign, and not in the middle. By my marks set beforehand it is not the rule that P-972 asks for. Not attacked.
+- At the author's wish (told to all seats): relays/sm2_step_back_2026-12-27/WHAT_I_WOULD_CHOOSE.md. One sentence that is true on every history and to which nature could say no; if there is none, say so.
