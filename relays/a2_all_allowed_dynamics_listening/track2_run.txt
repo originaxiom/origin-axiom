@@ -1,0 +1,37 @@
+================================================================================
+TRACK 2: REVERSIBLE UNITARY GOLDMAN-TURAEV CUT-AND-JOIN FLOW ON SIGMA_{1,1}
+================================================================================
+  Foundational sanity passed: antisymmetry, Jacobi (all len<=2 triples), [a,b]=ab, [aababb,rev]=0 (24 loops len<=3).
+
+  Cutoff M=4: #loops=50, dim(Lambda^*_<=M)=217, ||d^2||=0.0e+00
+    ker(D_GT) = H_*(g_Goldman) total dim = 59, by loop-count k: {1: 14, 2: 36, 3: 9, 4: 0}
+    Non-zero spectrum: max|E|=4.2716, <r>=0.5321 (GOE=0.5307, Poisson=0.3863)
+    Reversal iota vs D_GT: ||[iota, D_GT]||=0.00e+00, ||{iota, D_GT}||=8.00e+00
+    Unitary evolution U(t)=exp(-i t D_GT) over t in [0, 50] (norm err < 1e-13):
+      init=('ab',)       : <L(t)> in [2.000, 3.818] (mean 2.908), <N_loops> in [1.000, 2.000], min_ret=0.0000, mean_ret=0.5004
+      init=('a', 'b')    : <L(t)> in [2.000, 3.992] (mean 3.211), <N_loops> in [1.911, 2.883], min_ret=0.0001, mean_ret=0.3492
+      init=('aab',)      : <L(t)> in [3.000, 3.000] (mean 3.000), <N_loops> in [1.000, 2.000], min_ret=0.0000, mean_ret=0.4991
+      init=('a', 'ab')   : <L(t)> in [3.000, 3.000] (mean 3.000), <N_loops> in [1.800, 2.000], min_ret=0.3600, mean_ret=0.6583
+
+  Cutoff M=5: #loops=102, dim(Lambda^*_<=M)=685, ||d^2||=0.0e+00
+    ker(D_GT) = H_*(g_Goldman) total dim = 111, by loop-count k: {1: 30, 2: 60, 3: 21, 4: 0}
+    Non-zero spectrum: max|E|=6.6070, <r>=0.3568 (GOE=0.5307, Poisson=0.3863)
+    Reversal iota vs D_GT: ||[iota, D_GT]||=0.00e+00, ||{iota, D_GT}||=1.20e+01
+    Unitary evolution U(t)=exp(-i t D_GT) over t in [0, 50] (norm err < 1e-13):
+      init=('ab',)       : <L(t)> in [2.000, 3.818] (mean 2.908), <N_loops> in [1.000, 2.000], min_ret=0.0000, mean_ret=0.5004
+      init=('a', 'b')    : <L(t)> in [2.000, 3.992] (mean 3.211), <N_loops> in [1.911, 2.883], min_ret=0.0001, mean_ret=0.3492
+      init=('aab',)      : <L(t)> in [3.000, 4.840] (mean 4.031), <N_loops> in [1.000, 2.000], min_ret=0.0000, mean_ret=0.4142
+      init=('a', 'ab')   : <L(t)> in [3.000, 4.993] (mean 4.255), <N_loops> in [1.987, 2.895], min_ret=0.0001, mean_ret=0.2954
+
+  Cutoff M=6: #loops=234, dim(Lambda^*_<=M)=2119, ||d^2||=0.0e+00
+    ker(D_GT) = H_*(g_Goldman) total dim = 273, by loop-count k: {1: 62, 2: 118, 3: 89, 4: 4, 5: 0}
+    Non-zero spectrum: max|E|=9.6929, <r>=0.3904 (GOE=0.5307, Poisson=0.3863)
+    Reversal iota vs D_GT: ||[iota, D_GT]||=0.00e+00, ||{iota, D_GT}||=1.80e+01
+    Unitary evolution U(t)=exp(-i t D_GT) over t in [0, 50] (norm err < 1e-13):
+      init=('ab',)       : <L(t)> in [2.000, 5.493] (mean 3.764), <N_loops> in [1.000, 2.000], min_ret=0.0000, mean_ret=0.4915
+      init=('a', 'b')    : <L(t)> in [2.000, 5.856] (mean 4.412), <N_loops> in [1.991, 2.950], min_ret=0.0000, mean_ret=0.3214
+      init=('aab',)      : <L(t)> in [3.000, 4.840] (mean 4.031), <N_loops> in [1.000, 2.000], min_ret=0.0000, mean_ret=0.4142
+      init=('a', 'ab')   : <L(t)> in [3.000, 4.993] (mean 4.255), <N_loops> in [1.987, 2.895], min_ret=0.0001, mean_ret=0.2954
+      init=('aababb',)   : <L(t)> in [6.000, 6.000] (mean 6.000), <N_loops> in [1.000, 1.500], min_ret=0.0000, mean_ret=0.3577
+
+TRACK 2 PURE LISTENING COMPLETE.

@@ -1,0 +1,23 @@
+================================================================================
+COLD-ROOM ZERO-TRUST REFEREE AUDIT — A2-ALL-ALLOWED-DYNAMICS (0 of 19)
+================================================================================
+
+--- Referee Track 1A: Disjoint S, U Factorization & Exact |det(T_0)| Invariant ---
+  [PASS] PSL(2,F_ 3) (|G|= 12): Halmos S*A exact, log|det| err=0.00e+00, #(|l|=1/sqrt2)=6 (2|G|/3-2=6), #(|l|=1/2)=5, ker(pi/3)=4
+  [PASS] PSL(2,F_ 5) (|G|= 60): Halmos S*A exact, log|det| err=2.84e-14, #(|l|=1/sqrt2)=38 (2|G|/3-2=38), #(|l|=1/2)=21, ker(pi/3)=20
+  [PASS] PSL(2,F_ 7) (|G|=168): Halmos S*A exact, log|det| err=8.53e-14, #(|l|=1/sqrt2)=110 (2|G|/3-2=110), #(|l|=1/2)=57, ker(pi/3)=56
+  [PASS] PSL(2,F_11) (|G|=660): Halmos S*A exact, log|det| err=6.82e-13, #(|l|=1/sqrt2)=438 (2|G|/3-2=438), #(|l|=1/2)=221, ker(pi/3)=220
+
+--- Referee Track 1B: Disjoint Heisenberg-Weyl Intertwiner Weil Check ---
+  [PASS] Heisenberg-Weyl Weil check N in {3,5,7,9,11,13,25,49}: odd-square Dirac-comb survivor exact, order-6 & |tr|=1 exact, Haar sv err=1.11e-15 (ev err=4.21e-09).
+
+--- Referee Track 2: Disjoint Goldman Boundary + Exact Euler-Characteristic Invariant ---
+  [PASS] M=5 (dim=685): ||d^2||=0, Euler char chi_chain=9 == chi_hom=9, ABab 100% in ker, min<L(t)> for 'ab'=2.0000 >= 2.0.
+
+--- Referee Track 3: Disjoint Laplace-Integral Mayer Operator & Rayleigh Baseline ---
+  [PASS] Laplace-integral L_{s=1, 0.2pi}: |lam1|=0.536034 (producer=0.536034, diff=4.55e-07)
+  [PASS] Laplace-integral L_{s=1, 0.5pi}: |lam1|=0.338181 (producer=0.338181, diff=4.73e-07)
+  [PASS] Laplace-integral L_{s=1, 1.0pi}: |lam1|=0.263225 (producer=0.263225, diff=1.58e-07)
+  [PASS] Track 3B disjoint Lyndon census (len<=12): N=745 orbits, alpha=0.4pi |Z(0)|/sqrt(N)=0.012x, mean/max=0.69/1.85x (Rayleigh=0.89x)
+
+ALL A2-ALL-ALLOWED-DYNAMICS COLD-ROOM REFEREE CHECKS PASSED (0 VIOLATIONS).

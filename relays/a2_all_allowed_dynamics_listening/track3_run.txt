@@ -1,0 +1,65 @@
+================================================================================
+TRACK 3A: PHASE-TWISTED MAYER-GAUSS TRANSFER OPERATOR L_{s, alpha}
+================================================================================
+  [Sanity] Vectorized Hurwitz err=4.99e-15, Lerch err=2.04e-14 vs mpmath.
+  [Benchmark Gate] Checking untwisted alpha=0 Mayer operator at known Maass cusp forms:
+    Odd Maass r_1=9.533695    : |det(1+L)| K=22 -> 3.176e-04, K=28 -> 1.301e-06, min|lam+1|=1.099e-06
+    Odd Maass r_2=12.173008   : |det(1+L)| K=22 -> 3.057e-01, K=36 -> 4.906e-06, min|lam+1|=3.178e-06
+    Even Maass r_3=13.779751  : |det(1-L)| K=22 -> 4.108e+00, K=36 -> 1.492e-04, min|lam-1|=8.881e-05
+
+  Table 3A.1: Leading eigenvalues of L_{s=1, alpha} across uniform alpha in (0, pi] (K=24 vs K=32):
+    alpha=0.0500 pi: |lam1|=0.801765 (+0.7222+0.3482i), |lam2|=0.244049, |lam3|=0.083993, det(1-L)=0.5150
+    alpha=0.1000 pi: |lam1|=0.685018 (+0.5175+0.4488i), |lam2|=0.215262, |lam3|=0.075945, det(1-L)=0.7425
+    alpha=0.2000 pi: |lam1|=0.536034 (+0.2342+0.4822i), |lam2|=0.180873, |lam3|=0.066024, det(1-L)=0.9783
+    alpha=0.2500 pi: |lam1|=0.484788 (+0.1350+0.4656i), |lam2|=0.169169, |lam3|=0.062568, det(1-L)=1.0427
+    alpha=0.3333 pi: |lam1|=0.419981 (+0.0112+0.4198i), |lam2|=0.154119, |lam3|=0.058075, det(1-L)=1.1082
+    alpha=0.4000 pi: |lam1|=0.381241 (-0.0609+0.3763i), |lam2|=0.144851, |lam3|=0.055287, det(1-L)=1.1371
+    alpha=0.5000 pi: |lam1|=0.338181 (-0.1384+0.3086i), |lam2|=0.134163, |lam3|=0.052055, det(1-L)=1.1577
+    alpha=0.6667 pi: |lam1|=0.293231 (-0.2151+0.1993i), |lam2|=0.122383, |lam3|=0.048476, det(1-L)=1.1632
+    alpha=0.7500 pi: |lam1|=0.279528 (-0.2374+0.1476i), |lam2|=0.118626, |lam3|=0.047330, det(1-L)=1.1609
+    alpha=0.8000 pi: |lam1|=0.273495 (-0.2470+0.1173i), |lam2|=0.116943, |lam3|=0.046816, det(1-L)=1.1592
+    alpha=1.0000 pi: |lam1|=0.263225 (-0.2632+0.0000i), |lam2|=0.114034, |lam3|=0.045927, det(1-L)=1.1552
+
+  Table 3A.2: Critical line s = 1/2 + i t spectral radius rho(L_{s, alpha}) & min|1 - lam^2| (K=26):
+    t       | a=    0 (rho, min|1-l^2|) | a=2pi/5 (rho, min|1-l^2|) | a= pi/2 (rho, min|1-l^2|) | a=   pi (rho, min|1-l^2|)
+     0.5000 |         1.3822, 0.9995 |         0.7580, 1.0000 |         0.6185, 1.0000 |         0.3790, 0.8897
+     2.0000 |         0.4461, 0.9318 |         1.5904, 0.9067 |         1.2988, 0.6885 |         0.5246, 1.0000
+     4.0000 |         0.3649, 0.9714 |         1.3369, 0.7649 |         0.9730, 0.3202 |         1.0983, 0.8466
+     6.0000 |         0.5546, 0.9954 |         1.3083, 0.9149 |         1.2410, 0.7915 |         0.9332, 0.3114
+     8.0000 |         0.9521, 1.0000 |         1.1794, 0.4734 |         1.2876, 1.0000 |         1.0131, 0.2020
+     9.5337 |         1.0000, 0.0000 |         1.3637, 0.9921 |         1.2249, 0.9888 |         1.1617, 1.0000
+    10.5000 |         0.7709, 0.5860 |         2.5357, 1.0000 |         2.0847, 1.0000 |         1.0923, 0.9217
+
+================================================================================
+TRACK 3B: UNDAMPED UNIT-MODULUS ALL-ORBIT INTERFERENCE SUM Z_m(alpha, t)
+================================================================================
+  Enumerated 2536 primitive hyperbolic orbits of word length <= 14 (random-phase baseline sqrt(N) = 50.36).
+
+  Shell m <= 10 (N_orbits =  224, sqrt(N) =  14.97): top constructive peaks |Z|/sqrt(N) across alpha:
+    alpha=0.000 pi: |Z(t=0)|/sqrt(N)= 14.97x | max/mean=11.46/1.27 | top peaks: t=0.50 (11.46x), t=0.55 (10.86x), t=0.60 (10.25x)
+    alpha=0.200 pi: |Z(t=0)|/sqrt(N)=  2.68x | max/mean= 2.46/0.93 | top peaks: t=9.55 (2.46x), t=9.50 (2.45x), t=9.60 (2.45x)
+    alpha=0.250 pi: |Z(t=0)|/sqrt(N)=  1.01x | max/mean= 2.25/0.92 | top peaks: t=9.55 (2.25x), t=9.50 (2.24x), t=9.60 (2.23x)
+    alpha=0.333 pi: |Z(t=0)|/sqrt(N)=  0.20x | max/mean= 1.49/0.74 | top peaks: t=13.65 (1.49x), t=13.70 (1.49x), t=13.60 (1.48x)
+    alpha=0.400 pi: |Z(t=0)|/sqrt(N)=  0.12x | max/mean= 1.50/0.62 | top peaks: t=14.00 (1.50x), t=13.95 (1.50x), t=14.05 (1.50x)
+    alpha=0.500 pi: |Z(t=0)|/sqrt(N)=  0.13x | max/mean= 1.54/0.82 | top peaks: t=3.25 (1.54x), t=3.20 (1.54x), t=3.30 (1.53x)
+    alpha=1.000 pi: |Z(t=0)|/sqrt(N)=  4.01x | max/mean= 3.79/1.47 | top peaks: t=0.50 (3.79x), t=0.55 (3.75x), t=0.60 (3.72x)
+
+  Shell m <= 12 (N_orbits =  745, sqrt(N) =  27.29): top constructive peaks |Z|/sqrt(N) across alpha:
+    alpha=0.000 pi: |Z(t=0)|/sqrt(N)= 27.29x | max/mean=20.27/1.68 | top peaks: t=0.50 (20.27x), t=0.55 (19.15x), t=0.60 (18.04x)
+    alpha=0.200 pi: |Z(t=0)|/sqrt(N)=  3.12x | max/mean= 3.24/1.02 | top peaks: t=0.85 (3.24x), t=0.90 (3.23x), t=0.80 (3.23x)
+    alpha=0.250 pi: |Z(t=0)|/sqrt(N)=  0.89x | max/mean= 1.80/0.85 | top peaks: t=1.35 (1.80x), t=1.30 (1.80x), t=1.40 (1.79x)
+    alpha=0.333 pi: |Z(t=0)|/sqrt(N)=  0.07x | max/mean= 1.81/0.71 | top peaks: t=13.60 (1.81x), t=13.55 (1.81x), t=13.65 (1.80x)
+    alpha=0.400 pi: |Z(t=0)|/sqrt(N)=  0.01x | max/mean= 1.85/0.69 | top peaks: t=13.60 (1.85x), t=13.55 (1.85x), t=13.65 (1.84x)
+    alpha=0.500 pi: |Z(t=0)|/sqrt(N)=  0.11x | max/mean= 1.87/0.74 | top peaks: t=9.15 (1.87x), t=9.10 (1.87x), t=9.20 (1.86x)
+    alpha=1.000 pi: |Z(t=0)|/sqrt(N)=  7.66x | max/mean= 7.03/1.63 | top peaks: t=0.50 (7.03x), t=0.55 (6.91x), t=0.60 (6.78x)
+
+  Shell m <= 14 (N_orbits = 2536, sqrt(N) =  50.36): top constructive peaks |Z|/sqrt(N) across alpha:
+    alpha=0.000 pi: |Z(t=0)|/sqrt(N)= 50.36x | max/mean=36.76/2.56 | top peaks: t=0.50 (36.76x), t=0.55 (34.67x), t=0.60 (32.61x)
+    alpha=0.200 pi: |Z(t=0)|/sqrt(N)=  3.68x | max/mean= 4.54/1.11 | top peaks: t=0.95 (4.54x), t=0.90 (4.54x), t=1.00 (4.53x)
+    alpha=0.250 pi: |Z(t=0)|/sqrt(N)=  0.80x | max/mean= 2.37/0.86 | top peaks: t=1.25 (2.37x), t=1.30 (2.37x), t=1.20 (2.36x)
+    alpha=0.333 pi: |Z(t=0)|/sqrt(N)=  0.04x | max/mean= 2.03/0.76 | top peaks: t=9.35 (2.03x), t=9.40 (2.03x), t=9.30 (2.01x)
+    alpha=0.400 pi: |Z(t=0)|/sqrt(N)=  0.03x | max/mean= 1.64/0.64 | top peaks: t=16.00 (1.64x), t=15.95 (1.57x), t=15.90 (1.51x)
+    alpha=0.500 pi: |Z(t=0)|/sqrt(N)=  0.12x | max/mean= 1.81/0.78 | top peaks: t=3.20 (1.81x), t=3.15 (1.80x), t=3.25 (1.80x)
+    alpha=1.000 pi: |Z(t=0)|/sqrt(N)= 14.69x | max/mean=13.08/1.98 | top peaks: t=0.50 (13.08x), t=0.55 (12.77x), t=0.60 (12.44x)
+
+TRACK 3 PURE LISTENING COMPLETE.
