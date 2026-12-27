@@ -3,7 +3,9 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-33", "status": "UNEARNED", "note": "draws of the frame's outputs set against the measured mass ratios and mixings (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1813",
   "B1740",

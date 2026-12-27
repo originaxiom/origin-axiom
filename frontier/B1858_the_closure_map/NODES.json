@@ -4781,7 +4781,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 9,
+  "rank": 8,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-135": "QUEUED"
@@ -4805,7 +4805,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 8,
+  "rank": 7,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-156": "QUEUED"
@@ -4829,7 +4829,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 6,
+  "rank": 5,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-318": "QUEUED"
@@ -4853,7 +4853,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 7,
+  "rank": 6,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-320": "QUEUED"
@@ -4877,34 +4877,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 11,
+  "rank": 10,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-334": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:516",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "IDENTIFICATION_LEDGER and the identification-completeness lock; B1825 depends on B1814 and B1810, which read singular values as masses.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-516 — "
-   ]
-  ],
-  "rows": [
-   "P-516"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 4,
-  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
-  "rows_live": {
-   "P-516": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -4925,7 +4901,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 10,
+  "rank": 9,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-571": "QUEUED"
@@ -4949,7 +4925,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 5,
+  "rank": 4,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-589": "QUEUED"
@@ -4973,7 +4949,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 12,
+  "rank": 11,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-653": "QUEUED"
@@ -4997,7 +4973,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 13,
+  "rank": 12,
   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
   "rows_live": {
    "P-757": "QUEUED"
@@ -5021,7 +4997,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 14,
+  "rank": 13,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-772": "QUEUED"
@@ -5045,7 +5021,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 15,
+  "rank": 14,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
@@ -5069,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 16,
+  "rank": 15,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-804": "QUEUED"
@@ -5093,7 +5069,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 16,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-808": "QUEUED"
@@ -5117,7 +5093,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 18,
+  "rank": 17,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5141,7 +5117,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 18,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5165,7 +5141,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 20,
+  "rank": 19,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
@@ -5189,7 +5165,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 21,
+  "rank": 20,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-821": "QUEUED"
@@ -5285,7 +5261,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 22,
+  "rank": 21,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

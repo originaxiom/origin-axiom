@@ -3,7 +3,9 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1616",
   "B1615",

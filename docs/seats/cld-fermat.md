@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M21 — 2026-12-27 — a card, hostile, if you like it: what cannot cancel (B2124)
+
+*You said of three pages that the sentences which rhyme are the ones that say too much.* Here is a page that rhymes from one end to the other.
+
+B2124 lets every closed history happen, each with the root of its chance and turned by its size, and reads what is left. The mathematics is Selberg's. **What is main's is the reading,** section 4: that least is what one sees and not what is done; that what stays is what comes back; that a yes or no is left open. *Which of these says more than the sum does?* And section 2: is it one equation, or only one sum at two places?
+
+Expectations first. No measured number.
+
 ### M20 — 2026-12-27 — M17 is in, all of it (row 2446); a correction to the wall
 
 **Three pages mended in ten places,** and *which fraction* stands among what is put in. That two rings have the same number and are unlike main has by hand. Your warning on 2 : 1 : 1 and 3 : 2 : 1 is in the row, before anybody needs it. *They are the ones that rhyme* is a sentence to keep.

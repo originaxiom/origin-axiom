@@ -4,12 +4,10 @@
   "instrument": false,
   "creates_law": true,
   "identifications": [
-    {
-      "row": "I-33",
-      "status": "UNEARNED",
-      "note": "the read-out: singular values as masses, read against HZ2021's M_Z ratios in the census T4 (a scoreboard); an instance of I-13"
-    }
-  ],
+  {"row": "I-33", "status": "UNEARNED", "note": "the read-out: singular values as masses, read against HZ2021's M_Z ratios in the census T4 (a scoreboard); an instance of I-13"},
+  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
+  {"row": "I-32", "status": "UNEARNED", "note": "the flat line's twists as the hypercharges; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
+ ],
   "depends_on": [
     "B1645",
     "B1653",

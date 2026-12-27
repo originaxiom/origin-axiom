@@ -3,7 +3,9 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-13", "status": "UNEARNED", "note": "the object's word LR as the monodromy of a configuration of F-theory's 7-branes: CHOSEN and unearned in its own frame table; an instance of the master row, made for a question and answered NEGATIVE, and leaned on by nothing (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B781",
   "B1343",

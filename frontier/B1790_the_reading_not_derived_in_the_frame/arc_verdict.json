@@ -3,7 +3,9 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-35", "status": "UNEARNED", "note": "the hypercharge sign rule: registered from here and not adopted (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1691",
   "B1724",

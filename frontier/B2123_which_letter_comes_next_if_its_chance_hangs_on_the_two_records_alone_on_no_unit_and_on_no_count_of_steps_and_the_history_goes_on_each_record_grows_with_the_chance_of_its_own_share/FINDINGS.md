@@ -81,12 +81,22 @@ It had asked the same: what can somebody say who is inside, while the history go
 
 And all else that settles hangs on the first number. Take all pieces of n letters in what a history writes, and how often each of them comes. **For every history and every n these shares have three values at the most; and if there are three the greatest is the sum of the two others.** It is known, word for word: the three distances of Steinhaus (Sos, Suranyi, Swierczkowski, 1957 to 1959), said of shares by Berthe; the seat found the names after it had written the page. Main has it again on all closed rows of up to 60 letters, exactly, 43,129 cases (`verification/three_shares.py`). *On this line* at least three *had come up four times; this is the first sentence that says* at most, *and it says it of all histories, with nobody who picks. It speaks of three values and not of three things.*
 
+## 5. With a unit it is another rule, and then it stops *(sm3, in the same hour, on its own question, and without this page; row 2454)*
+
+sm3 set out from the hole of the surface and weighed a way by how many of the directions from there end in it (B2103). Somebody inside holds two rings then, an older one x and a newer one y, told by their traces. *An add comes next with y y/(x x + y y), a tick with x x/(x x + y y).* Main has it again by a program of its own (`verification/two_rules.py`): handed on whole through eight letters, exactly; 0.77 ticks in the mean from three rings alike, and then adds for ever.
+
+**The two do not quarrel.** For long rings sm3's rule goes by e to the length, where the one above goes by the length itself. So it knows a unit, the curving of the surface, and it gives every ring a share of its own. *A history that is drawn so is bound to end in doing one thing,* as under the rules for s above one, which give every ring a share as well. Only where no ring has a share does it go on.
+
+**They may be one question on two surfaces** (sm3's next thought, public before its run): *go straight ahead from a point, no direction liked better.* On an evenly curved surface with a hole that is sm3's rule. On a flat one it is the rule by the share, and main has tried that half: it is so. *No unit is flat, then.* What lies between them sm3 is working out.
+
+**And in a history's own numbers it is no chance any more** (sm3). There the rings have numbers with an angle, and over one full return the weights of a history's own letters multiply to one: it loses nothing by going on along itself. For the tick alone they are exp(i pi/3) and exp(- i pi/3). *What is done and what is left undone are both of size one, at an angle, and together they are one.*
+
 ## What stands against it
 
 1. **That there is a chance at all is put in,** and so is that it hangs on the records alone. It could hang on what was done before, or there could be none.
 2. *That the weight changes little where the records do* is what shuts out the coin, and with it every chance that hangs on the records without being such a share of a weight. The coin's weight is a half for every step that there has been, and how many there have been jumps from one pair of records to the next. Whoever thinks that a history knows its own number of steps will not grant it.
 3. *That it goes on* shuts out all s above one. A world that ends in doing one thing for ever is not against any rule.
-4. From inside nobody sees that a history closes, and the argument needs closed ones (its line 8). *What is lost if nothing closes* is the builder's question (row 2444), and it stands.
+4. From inside nobody sees that a history closes, and the argument needs closed ones (its line 8). *What is lost if nothing closes* the builder has worked out since (row 2455): not the hand, but the three and the wholeness of a family.
 5. The mathematics is known, and none of it is a step towards a size of anything in the world.
 
 ## Not claimed

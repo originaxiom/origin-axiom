@@ -20800,9 +20800,21 @@
    ],
    "refs": [],
    "obstacle": "numerology",
-   "obstacle_conf": 15,
+   "obstacle_conf": 16,
    "status": "banked",
    "domain": "physics"
+  },
+  "B2124": {
+   "slug": "let every closed history happen and make nothing least what does not cancel are the tones of the surface and each belongs to one side as the odd histories count with a plus or a minus",
+   "motifs": [
+    "figure_eight",
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": "numerology",
+   "obstacle_conf": 9,
+   "status": "banked",
+   "domain": "topology"
   },
   "B212": {
    "slug": "silver congruence holonomy shadow",

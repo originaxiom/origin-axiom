@@ -3,7 +3,9 @@
  "verdict": "PROVED",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-33", "status": "UNEARNED", "note": "the read-out whose norm it computes; the ledger's row names it (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1656",
   "B1691",

@@ -1,0 +1,8 @@
+half l and half r on the  12 classes by 3: how large the eigenvalues are: {0.5: 5, 0.7071: 6, 1.0: 1} ; two thirds of them less two: 6, a third and one: 5; |det| is a half to the power 2/3 of them: True
+half l and half r on the  60 classes by 5: how large the eigenvalues are: {0.5: 21, 0.7071: 38, 1.0: 1} ; two thirds of them less two: 38, a third and one: 21; |det| is a half to the power 2/3 of them: True
+half l and half r on the 168 classes by 7: how large the eigenvalues are: {0.5: 57, 0.7071: 110, 1.0: 1} ; two thirds of them less two: 110, a third and one: 57; |det| is a half to the power 2/3 of them: True
+l and r as turns of  5 places: what is left for ever of half and half: 0
+l and r as turns of  7 places: what is left for ever of half and half: 0
+l and r as turns of  9 places: what is left for ever of half and half: 1
+l and r as turns of 15 places: what is left for ever of half and half: 0
+l and r as turns of 25 places: what is left for ever of half and half: 1

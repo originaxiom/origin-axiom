@@ -3,7 +3,9 @@
  "verdict": "PROVED",
  "instrument": false,
  "creates_law": true,
- "identifications": [],
+ "identifications": [
+  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1644",
   "B1642"

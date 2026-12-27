@@ -3,7 +3,10 @@
  "verdict": "PROVED",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-32", "status": "UNEARNED", "note": "the sectors' twists from the hypercharges (entered 2026-12-26, P-516)"},
+  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios and U_u†U_d as the mixing matrix (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1618",
   "B1656",

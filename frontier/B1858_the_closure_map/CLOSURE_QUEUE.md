@@ -219,11 +219,11 @@
 | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
 | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
 
-## The register's open debts, by class (22)
+## The register's open debts, by class (21)
 
 | class | debts | the first by load |
 |---|---|---|
-| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 4 | P-865: the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of th |
+| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 3 | P-865: the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of th |
 | a false or stale statement in a foundation or front document | 3 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
 | an unverified premise or seat result under a banked structural result | 4 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
 | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |

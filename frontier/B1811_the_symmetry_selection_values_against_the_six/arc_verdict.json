@@ -3,7 +3,10 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-32", "status": "UNEARNED", "note": "the sectors' twists from the hypercharges (entered 2026-12-26, P-516)"},
+  {"row": "I-33", "status": "UNEARNED", "note": "those outputs set against the six measured mass ratios (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1667",
   "B1726",

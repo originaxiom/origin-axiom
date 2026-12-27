@@ -1,0 +1,4 @@
+trace up to 16000: even histories 13992010, odd 13990655
+odd ones with a plus : [13.78, 17.74, 19.42]
+odd ones with a minus: [9.53, 12.17, 14.36, 16.13, 16.65, 18.18, 19.49]
+a coin for each letter, even ones alone, up to 22 letters: [9.53, 10.46, 12.18, 13.78, 14.35, 16.15, 16.63, 17.75, 19.46]

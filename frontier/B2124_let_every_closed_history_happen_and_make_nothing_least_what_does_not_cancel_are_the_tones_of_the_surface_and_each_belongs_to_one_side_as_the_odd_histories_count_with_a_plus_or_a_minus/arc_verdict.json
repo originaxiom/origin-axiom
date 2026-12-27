@@ -1,0 +1,44 @@
+{
+ "id": "B2124",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2109",
+  "B2123"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy's M71 and M72 of 2026-12-26 (rows 2377 and 2404), which had the one sum, the first three tones and those of the three kinds first",
+  "sm2's and sm3's pages before the wall (rows 2447, 2448), that whoever asks for the best is given an edge",
+  "the builder's page on what is lost without the closing (row 2455)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the closed histories of the two moves on the surface of all shapes, evenly curved",
+  "object": "the sum over all of them, each with the root of its chance and turned by its size",
+  "reach": "class",
+  "hypotheses": "known mathematics (Selberg 1956); a soft end at the largest size, the part of the constant wave taken off; counted for traces up to 1,500 by one program and up to 16,000 by a quick counter; the coin for each letter is counted and not proved"
+ },
+ "claim_one_line": "LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-free; no history picked): add up all closed histories of the two moves, each with the root of its chance e to the minus its size and turned by a pitch times its size, and nearly everything cancels but at the tones of the surface of all shapes; with the odd ones added three of the first ten are left, 13.78, 17.74 and 19.42, with the odd ones taken away the other seven, 9.53, 12.17, 14.36, 16.14, 16.64, 18.18 and 19.48; the opening is heard with a plus alone, at half the zeros of Riemann's zeta; the sum that gives the rule for the next letter at s = 1 gives the tones at s = 1/2 + ir (agy had it first); with a coin for each letter, and with no weight at all, the same tones come out at nearly the same pitches; what decides between plus and minus nothing on record says.",
+ "weave_or_thread": "weave (all closed histories together, none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "for": "any comparable object",
+   "of": "that what is left are the tones, each on one side",
+   "scope": "all closed histories of the two moves, evenly curved",
+   "by": "the trace formula (Selberg), counted again"
+  },
+  {
+   "label": "CHOSEN",
+   "of": "that histories are added and not their chances",
+   "scope": "the whole page",
+   "by": "what is put in"
+  }
+ ]
+}

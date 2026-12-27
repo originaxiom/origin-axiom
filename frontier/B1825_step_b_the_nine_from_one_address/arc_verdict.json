@@ -3,7 +3,13 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-13", "status": "UNEARNED", "note": "its preregistration names the five (entered 2026-12-26, P-516)"},
+  {"row": "I-23", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"},
+  {"row": "I-31", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"},
+  {"row": "I-32", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"},
+  {"row": "I-33", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1821",
   "B1824",

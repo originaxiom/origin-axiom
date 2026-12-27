@@ -1,5 +1,15 @@
 # Changelog
 
+## S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)
+
+- **B2124 (PROVED, known):** if every closed history happens and nothing is made least, what cannot cancel are the tones of the surface, each on one side, as the odd histories count with a plus or with a minus. P-974 new: which?
+- **B2123, section 5:** sm3's own rule for the next letter, with a unit (row 2454).
+- **Line 8 of the argument** says what is lost if a history does not close (the builder, row 2455). *The plainer three* costs a line or two more, and its no holds along the history only (agy-002, row 2460; the SM seat, row 2456).
+- B2059: the word on the squares. B2111, section 3: a shorter reason and three limits (agy-exp, row 2459).
+- R101-11, the slow tests, done. P-516 (the builder): what an arc takes for what, in its own verdict file.
+- **agy-002's campaign** (row 2461) and **the SM seat's page on the wall** (row 2462).
+- Rows 2454 to 2462. Notes M75 (sm2, hostile), M80, M140, M153, M182, M204, M79, M21 (the closed line, hostile). Pins moved.
+
 ## S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)
 
 - **B2123 (PROVED, given what is put in; not attacked yet):** seen from inside, with the two records alone, no unit, no count of steps, and a history that goes on, each record grows with the chance of its own share.

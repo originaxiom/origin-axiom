@@ -3,7 +3,9 @@
  "verdict": "PROVED",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-33", "status": "UNEARNED", "note": "in one paragraph only, its reading for the hierarchy; the measure itself makes none (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B852",
   "B1662",

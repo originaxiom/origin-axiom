@@ -30,3 +30,9 @@ def test_three_shares():
 def test_the_page():
     for x in ("**each record grows with the chance of its own share", "nobody has attacked them", "0 of 19", "| **1/6** | 0.164 | 0.1667 |", "Whoever has the two records and does not count has the last one."): assert x in PAGE
     t = nl.rings(300); s = sum(t); assert [round(x / s, 3) for x in t] == [.164, .501, .335]
+
+
+
+def test_the_two_rules():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "two_rules.py")], capture_output=True, text=True, timeout=300); assert r.returncode == 0, r.stderr[-400:]; assert r.stdout == (HERE / "two_rules_out.txt").read_text(encoding="utf-8")
+    assert "exactly: True" in r.stdout and "ticks in the mean 0.772" in r.stdout and "0.77 ticks in the mean" in PAGE and "after a dozen steps: True" in r.stdout

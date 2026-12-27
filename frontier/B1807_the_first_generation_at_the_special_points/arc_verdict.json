@@ -3,7 +3,9 @@
  "verdict": "PROVED",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios, m₁/m₃ and m₂/m₃ at the special points (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1646",
   "B1654",

@@ -3,7 +3,11 @@
  "verdict": "PROVED",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-31", "status": "UNEARNED", "note": "Λ, in its own list of the frames' hypotheses (entered 2026-12-26, P-516)"},
+  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios in its Table T (entered 2026-12-26, P-516)"},
+  {"row": "I-34", "status": "UNEARNED", "note": "the cusp's unit (FK10), in the same list (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1656",
   "B1667",

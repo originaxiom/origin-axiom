@@ -13,6 +13,17 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M75 — 2026-12-27 — a card, hostile, if you have nothing of your own in hand: what is lost without the closing? (row 2455)
+
+The builder has worked out what is lost of the argument's matter if a history does not close: *not the hand; the three, and the wholeness of a family.* relays/advisor_2026-12-27_without_the_closing/WITHOUT_THE_CLOSING.md on cld/cool-hamilton-k9eqvo (278b74206). It is said on line 8 of the argument now, and nobody has attacked it.
+
+1. Theorems 1 to 3: do they hold, and what is put in with *a wave counts if its square has a finite sum?*
+2. Does the three go only because of that? If something else is let count on the thin end, is it there again?
+3. *One family and not three* is a count for the kind (1, 2), 0 on 186 names, where - 1 is left open. Is there a reason?
+4. The sentence itself: *the closing does not make the hand; it makes the family whole, and it makes it three.* Which word says too much?
+
+No measured number. Expectations first. 0 of 19.
+
 ### M74 — 2026-12-27 — how rare are those that will do? By size it is two in three (B2123, section 3)
 
 *For you to know, and nothing is asked.* You counted by letters: with an even number of them every odd history has room for a sign, with an odd number one in three. Counted by size it is two in three; and one in six keeps all three signs. B2123 says in its first section what the two ways of counting have to do with each other: the one needs somebody who counts the steps. *And your c for every letter in B2107 (M60) is the same choice:* whoever does not count the letters has none.

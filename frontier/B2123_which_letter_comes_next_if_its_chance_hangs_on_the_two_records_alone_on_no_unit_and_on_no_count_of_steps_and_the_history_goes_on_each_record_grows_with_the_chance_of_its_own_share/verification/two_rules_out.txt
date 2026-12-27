@@ -1,0 +1,7 @@
+sm3: handed on whole through eight letters, exactly: True ; an add has the chance y y/(x x + y y): True
+sm3: ticks in the mean 0.772; none 0.381, one 0.484, two 0.118, three 0.017
+lengths 1 and 2: by squares 0.6519, by e to the length 0.7311, by the share 0.6667
+lengths 4 and 6: by squares 0.8775, by e to the length 0.8808, by the share 0.6000
+lengths 9 and 12: by squares 0.9526, by e to the length 0.9526, by the share 0.5714
+straight ahead on a flat surface, all directions alike: the share p/(p + q), off by less than 1e-4 after a dozen steps: True
+the tick in its own numbers: the weight of a tick is one of [(0.5, -0.866), (0.5, 0.866)] ; exp(i pi/3) is (0.5, 0.866)

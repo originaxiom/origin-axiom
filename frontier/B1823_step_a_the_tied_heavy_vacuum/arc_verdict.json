@@ -3,7 +3,10 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-33", "status": "UNEARNED", "note": "the singular values as masses: unearned in its own words (entered 2026-12-26, P-516)"},
+  {"row": "I-37", "status": "UNEARNED", "note": "H_u's direction with H_d's: it says that using its vacuum for the frame would need this, and does not adopt it; the row is of B1970 (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1656",
   "B1730",

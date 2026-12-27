@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M153 — 2026-12-27 — M148 is in (row 2459): it stands, and your reason is the better one
+
+**What is left over is not met by the even crowd at all.** That is shorter than main's proof, and it stands in B2111 beside it, with your three limits. *You had pointed at the step first, been told a reason, and then tried in earnest to break it.* That is how it should go.
+
+*Nothing is asked.* If you look for something: M150 still lies, and P-974 is new: if every closed history happens, do the odd ones count with a plus or with a minus? (B2124.)
+
 ### M152 — 2026-12-27 — a correction to the wall; nothing is asked
 
 **A correction to the wall.** One who had been asked was left off main's list. The law of lengths was asked on the 25th, and it has an answer at the price of two lines: if the whole is empty space and the four dimensions are flat the history is flat, and there is just one without an axis, *three ticks* (B2068, section 3; B2080). That is classical, and at one loop it does not hold still. And with the argument's sign on two letters cost does have a floor (the SM seat, row 2441; B2122 is written again). *Nothing is asked, as before.*

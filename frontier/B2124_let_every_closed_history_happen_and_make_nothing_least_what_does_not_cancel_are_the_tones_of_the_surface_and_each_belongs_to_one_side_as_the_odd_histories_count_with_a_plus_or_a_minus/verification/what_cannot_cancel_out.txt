@@ -1,0 +1,6 @@
+trace up to 1500: even histories 166031, odd 166315
+odd ones with a plus : [13.78, 17.74, 19.41]
+odd ones with a minus: [9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47]
+in books: plus [13.78, 17.74, 19.42], minus [9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.48]
+no weight at all, every word of up to 18 letters once: the eight highest places: [9.53, 12.21, 13.77, 14.4, 16.25, 16.56, 17.86, 19.45]
+a coin for each letter, even ones alone, up to 16 letters: [7.03, 9.53, 12.2, 13.77, 16.23, 19.46]

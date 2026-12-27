@@ -1,0 +1,68 @@
+# B2124 — Let every closed history happen, and make nothing least: what does not cancel are the tones of the surface, and each belongs to one side, as the odd histories count with a plus or with a minus
+
+**Verdict: PROVED,** and long known (Selberg, 1956); here it is counted again on some millions of histories and read for what this record has been asking. *What may be of use is the reading, and one yes or no that it leaves open.* By main; nobody has attacked it. No history is picked; data-free. **0 of 19.**
+
+## The question
+
+Four judges had been asked for the best history, and each ran to an edge (P-972). Three had written before the wall, each alone, that this is what asking for the least does (rows 2447, 2448; main's own page). The author asked the other way round, in plain words: *what if nothing is made least, and everything that is allowed happens; is what there is, then, what cannot be left out?*
+
+**There is one place on this record where that can be tried whole.**
+
+## What is put in
+
+- All closed histories of the two moves, each once; the even ones, and the odd ones, in which the two records have changed places once more by the end.
+- Each is given the root of its chance. *(The chance that a closed history goes round once more is e to the minus its size, B2123.)* And as many places to begin as it is long.
+- Each turns: with a pitch r it stands at the angle r times its size. All are added.
+- *Not put in:* a history that is better than others, a cost, a least.
+
+## Seen first
+
+- **Swept** (2026-12-27): `VERDICT topic-sweep /Selberg.{0,30}(trace|formula)|trace formula/: 2 of 1864 arcs on main match (NEGATIVE 1, PROVED 1); 2 register rows match (DONE 2)`; `VERDICT topic-sweep /transfer operator|Mayer/: 1 of 1864 arcs on main match (PROVED 1); 0 register rows match (none)`; `VERDICT topic-sweep /(tone|Maass).{0,60}(surface|modular)/: 1 of 1864 arcs on main match (PROVED 1); 1 register rows match (QUEUED 1)`; `VERDICT topic-sweep /cannot cancel|does not cancel|what is left when/: 2 of 1864 arcs on main match (PROVED 2); 2 register rows match (DONE 2)`.
+- **The tones had been on record as numbers of the surface** (B2109, where a disturbance comes back by them), **and agy had them from a sum over all rows** (its M71 and M72, 2026-12-26, rows 2377 and 2404): the first three, and besides those that belong to the three kinds of odd and even. Main built the same sum again that night without having remembered it (`verification/one_sum.py`; the first tone the same to eight places, with forty terms). *It is agy's.*
+- **Literature** (from memory): A. Selberg, 1956; for the two sides Venkov, and Efrat (1993); for the one sum Mayer (1991), Lewis and Zagier (2001). The tones: Hejhal; Then.
+
+## 1. What is left
+
+Nearly everything cancels. What does not, stands high at certain pitches and nowhere else (`verification/what_cannot_cancel.py`):
+
+| | peaks, all histories with a trace up to 1,500 (332,000) | up to 16,000 (28 million) | the tones, from books |
+|---|---|---|---|
+| **the odd ones with a plus** | 13.78, 17.74, 19.41 | 13.78, 17.74, 19.42 | 13.78, 17.74, 19.42 |
+| **the odd ones with a minus** | 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47 | 9.53, 12.17, 14.36, 16.13, 16.65, 18.18, 19.49 | 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.48 |
+
+*Nothing is chosen, and nothing falls.* The even ones by themselves have all ten. **Each tone belongs to one side, and to one only.**
+
+**Theorem (Selberg; the two sides by the same sum).** *For an even, smooth weight that is nothing from some size on, the sum over all closed histories, even plus odd or even minus odd, is the sum of its transform over the tones of that side; and besides there stand the constant wave, which is on the side of the plus and is chance itself, and what comes from the opening, from the folds and from doing nothing, all of which are broad.*
+
+- **The opening is heard on the side of the plus alone:** the broad hills at 7.07, 10.51, 12.51 and on are half the zeros of Riemann's zeta (known). *With a minus nothing comes from it.*
+
+## 2. It is one sum with the rule for the next letter
+
+The sum on which B2123 hangs, over k from 1 of (x + k)^(-2 s) t(1/(x + k)), gives something back as it is or with the other sign for certain s only. *At s = 1 it gives 1/(1 + x) back: that is the rule by the share.* At s = 1/2 + i r it does so for the tones, with a plus or a minus as in the table. So chance and the tones are solutions of one equation. **The one that is above nothing everywhere is chance. The others change their sign, and they are what is left when everything happens.**
+
+*And why the root of the chance?* It is not a choice of taste: with it a wave keeps its size when a history acts on it, and its squares are chances.
+
+## 3. It does not hang on how one counts
+
+Main had expected that a coin for each letter would spoil it, since by B2123 a coin needs somebody who counts the steps. **It does not.** With every letter evens, and the root of that, the same tones come out at nearly the same pitches: with all words of up to 22 letters 9.53, 12.18, 13.78, 14.35, 16.15, 16.63, 17.75 and 19.46, and 18.20 faintly. *So they are in the histories, and not in the counting.* (Why nearly: how many letters a history has and how large it is go nearly together, so that the one weight only moves the solutions a little to one side.)
+
+**And with no weight at all.** agy-002 has begun a campaign of its own on the author's question the same night (row 2461). It had added all words of up to 14 letters, each once and none weighed, and had found nothing above the noise. *It had cut them off hard.* If the end is soft the eight highest places are tones, 9.53, 12.21, 13.77, 14.4, 16.25, 16.56, 17.86 and 19.45 with words of up to 18 letters, and they stand out the more the more letters are let in. **So each happens once, nothing is weighed, and there they are.**
+
+## 4. What it says, and what not
+
+1. **Least is what one sees, and not what is done.** Where everything happens and turns, what is left often looks as if something had been made least. *That is known from books too; here it says why the judges of P-972 had no answer: they were asked for the cause, and it is a trace.*
+2. **What stays is what comes back.** Only closed histories stand in the sum. On a tree on which nothing returns nothing would be left to stand high. *(What is lost of the argument's own matter if a history comes back and its end stays open the builder has worked out: not the hand, but the three and the wholeness of a family; row 2455.)*
+3. **One yes or no is left open, and nobody has been asked about it: do the odd histories count with a plus or with a minus?** Everything that is allowed happens in both cases. In the one the opening is heard, and in the other it is not. On the argument's page the odd ones are those that give matter its hand. *Whether it is the same yes or no is not shown.* (P-974)
+4. *It takes one wall away, that somebody has to say which history.* It does not hold the lengths of three ticks (B2080): what tears them there is a sum over all ways round as well. And the five, the three, and two letters and not four are put in as before.
+
+## What stands against it
+
+1. **All of it is known mathematics.** That it fits what was asked is a reading.
+2. *What in the world would be a pitch, or a tone,* is not said, and nothing is laid beside it. *(And that a thing cannot fall does not say that it cannot run away: agy-002's rings, cut and joined, keep what they go round in all, and grow as long as they are let; row 2461.)*
+3. The surface is put in with its even curving, by the sizes. (B2107 has them find themselves, for closed surfaces.)
+4. The part of the constant wave is taken off by hand, and the largest sizes are let go softly; with a hard cut there are hills beside each peak.
+5. That histories are added, and not their chances, is put in. *It is the whole difference between a chance and a tone.*
+
+## Not claimed
+
+That anything in nature is such a sum. A reason for the plus or for the minus.

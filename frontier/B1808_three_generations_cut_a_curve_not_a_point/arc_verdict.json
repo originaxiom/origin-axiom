@@ -3,7 +3,9 @@
  "verdict": "NEGATIVE",
  "instrument": false,
  "creates_law": false,
- "identifications": [],
+ "identifications": [
+  {"row": "I-34", "status": "UNEARNED", "note": "the index on the four-torus read as the number of generations: CHOSEN, by its own words (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1496",
   "B1800",

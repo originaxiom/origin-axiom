@@ -3,7 +3,11 @@
  "verdict": "PROVED",
  "instrument": false,
  "creates_law": true,
- "identifications": [],
+ "identifications": [
+  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
+  {"row": "I-32", "status": "UNEARNED", "note": "the flat line's twists as the hypercharges; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
+  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
+ ],
  "depends_on": [
   "B1642",
   "B1644",

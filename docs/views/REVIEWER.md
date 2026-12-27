@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1820** |
-| words of findings prose | **1,783,275** |
+| research arcs with findings | **1821** |
+| words of findings prose | **1,785,507** |
 | test lock files referenced | **952** |
-| arcs carrying an authored verdict | **1820** (100.0 %) |
+| arcs carrying an authored verdict | **1821** (100.0 %) |
 | recorded closures | **870** (692 classified, 178 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1307 |
+| PROVED | 1308 |
 | NEGATIVE | 394 |
 | OPEN | 106 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2123`** (2582 words, 0 locks)  
-“WHICH LETTER COMES NEXT: IF THE CHANCE HANGS ON THE TWO RECORDS ALONE, ON NO UNIT AND ON NO COUNT OF STEPS, AND THE HISTORY GOES ON, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): a weight on pairs of records that changes little where they do, whose ratios are the chances and which knows no unit, changes with the unit like the power -2s; there is none for s below one, for s above one it is sure that the history in the end does the same thing for ever, and for s = 1 there is just one, one over the product of the two records, under which the history never stops changing; so the chance of a stretch of history is the product of the records before over that after, a closed history is gone round once more with the chance e to the minus its size, each time, and what has gone on for k steps goes on for k more with a chance of about a half; of the line of counting rules of B1813 it is the only one that needs nobody who counts the steps; counted by size one closed odd history in six keeps all three signs on the records, one in two keeps one and one in three none; the mathematics is known (Gauss, Lewis), the use is new here, and nobody has attacked it yet.”  
-`B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/FINDINGS.md`
+**PROVED — `B2124`** (1524 words, 0 locks)  
+“LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-free; no history picked): add up all closed histories of the two moves, each with the root of its chance e to the minus its size and turned by a pitch times its size, and nearly everything cancels but at the tones of the surface of all shapes; with the odd ones added three of the first ten are left, 13.78, 17.74 and 19.42, with the odd ones taken away the other seven, 9.53, 12.17, 14.36, 16.14, 16.64, 18.18 and 19.48; the opening is heard with a plus alone, at half the zeros of Riemann's zeta; the sum that gives the rule for the next letter at s = 1 gives the tones at s = 1/2 + ir (agy had it first); with a coin for each letter, and with no weight at all, the same tones come out at nearly the same pitches; what decides between plus and minus nothing on record says.”  
+`B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2035 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

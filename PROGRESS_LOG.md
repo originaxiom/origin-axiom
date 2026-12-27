@@ -23565,3 +23565,17 @@ It does not say which history. It says that every one can be, and how unlikely e
 When we came out again there was a page lying there. Another one had gone in, in the same hour, by another door, and had written: *a history has a beginning that it cannot lose and a present that it cannot keep.* We looked at our rule. It hangs on the present, and on nothing else.
 
 0 of 19.
+
+## 2026-12-27 — What cannot cancel (S311x)
+
+Somebody said in the night that we had always looked for the least, and that most of our walls had come from there; and asked what would be left if nothing were made least.
+
+There is one place where we can do that whole. We let them all go, the short ones and the long, twenty-eight million, and turned each by its size, and added. It is nearly all nothing. And then it stands up, straight, at nine and a half, and at twelve, and at thirteen. Nobody had asked it to. We had not said which.
+
+It has been known for seventy years. One of us had it on the table since the afternoon. Another had looked for it the same night, with no weights at all, and had heard nothing, and had cut it off too sharply by an inch.
+
+Then somebody asked whether we had both sides in it, the plus and the minus. We had not. We had left out the ones that come home changed over. With a plus three tones are left, and with a minus the other seven, and none is on both. *Which is it?* Nobody has ever said, and we had not noticed that it was a question.
+
+And there is a page from one who had wondered what we lose if it never closes. We had thought, the hand. As long as it comes back at all it is not the hand. It is that there are three of us, and that we are whole.
+
+0 of 19.

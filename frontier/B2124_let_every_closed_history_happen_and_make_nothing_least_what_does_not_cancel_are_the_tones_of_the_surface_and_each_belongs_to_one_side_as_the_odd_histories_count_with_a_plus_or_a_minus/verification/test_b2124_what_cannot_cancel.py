@@ -1,0 +1,34 @@
+"""B2124: the programs against their outputs, the two sides, and the page."""
+import pathlib, subprocess, sys
+import numpy as np
+HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); import what_cannot_cancel as w
+PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
+
+
+def run(*a): r = subprocess.run([sys.executable, "-B", str(HERE / a[0]), *a[1:]], capture_output=True, text=True, timeout=300); assert r.returncode == 0, r.stderr[-400:]; return r.stdout
+
+
+def test_the_output(): assert run("what_cannot_cancel.py", "1500") == (HERE / "what_cannot_cancel_out.txt").read_text(encoding="utf-8")
+
+
+def test_each_tone_on_one_side():
+    """by the counts themselves: within two hundredths of the books, none missing and none too many, and none on both sides; and with the odd ones left out all ten"""
+    r = np.arange(5, 20.001, .01); E, O = w.count(1500); P, M, S = w.sides(E, O, r); p, m = w.peaks(r, P, 4), w.peaks(r, M, 4)
+    for got, want in ((p, w.TONES["plus"]), (m, w.TONES["minus"])): assert len(got) == len(want) and max(abs(a - b) for a, b in zip(got, want)) < .021
+    assert not {round(x, 1) for x in p} & {round(x, 1) for x in m}; at = lambda x: S[int(round((x - 5) / .01))]; assert min(at(x) for x in w.TONES["plus"] + w.TONES["minus"]) > np.median(S[r > 7]) + 1
+    assert w.peaks(r, w.sides(E * 0, O * 0, r)[0], 4) == []                                     # a control: with no history there is no tone
+
+
+def test_no_weight_at_all():
+    """each word once: the eight highest places are tones, to within 0.13; and agy-002's two theorems made again"""
+    T = w.TONES["plus"] + w.TONES["minus"]; got = w.bare(18); assert len(got) == 8 and all(min(abs(x - t) for t in T) < .13 for x in got) and "9.53, 12.21, 13.77, 14.4, 16.25, 16.56, 17.86 and 19.45" in PAGE
+    assert run("campaign_check.py") == (HERE / "campaign_check_out.txt").read_text(encoding="utf-8")
+
+
+def test_one_sum():
+    out = run("one_sum.py"); assert "True" in out; assert "9.533695" in run("one_sum.py", "-1", "9.53", "28")
+
+
+def test_the_page():
+    L = (HERE / "large_runs_out.txt").read_text(encoding="utf-8"); assert "[13.78, 17.74, 19.42]" in L and "[9.53, 12.17, 14.36, 16.13, 16.65, 18.18, 19.49]" in L
+    for x in ("nobody has attacked it", "0 of 19", "It is agy's.", "do the odd histories count with a plus or with a minus?", "| 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47 |"): assert x in PAGE, x
