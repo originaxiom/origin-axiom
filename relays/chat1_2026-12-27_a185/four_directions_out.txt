@@ -1,0 +1,5 @@
+quaternions: matrices that commute 4 pieces ['+', '-', '-', '-']
+rings 41
+   not | commuting matrices 1 | pieces ('+---',) | 253 ways
+   own mirror image up to signs | commuting matrices 2 | pieces ('-', '+--') | 24 ways
+the real representations of the group in which -1 does nothing, by size: [1, 4, 6, 9, 10]
