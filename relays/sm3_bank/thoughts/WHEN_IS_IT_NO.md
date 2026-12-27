@@ -4,6 +4,10 @@
 
 **In one sentence.** My page DOES_IT_HEAR.md named one no and got its price wrong at both ends: *there is a cheaper one, that the label is no direction at all but one of the three signs that two records can carry, and it gives three families without any force more; and the no that I had named, a label with a turning of its own, holds on three ticks only and not on a curved history.*
 
+> **Two things taken back on 2026-12-27, after hostile readings.**
+> *It is no "no" at the two special points* (the SM seat, M138, main's row 2456). At one place nothing goes round, and no sign is heard; so a term at a point may join any two of the three. On three flat ticks the half turns forbid it, and only as long as nothing bends. I had written "to all orders", and "I see no way round it". It holds along the history and not at its points. *So it was not the sign that kept them apart there, but the flatness.*
+> *And it is not for nothing* (agy-002, M180, row 2460). That the history has to keep all three signs is a line, or two. I had named the condition and not counted it.
+
 Expectation first (EXPECT_WHEN_IS_IT_NO.md, a2f546a4c, public before the count). `when_is_it_no.py` exits 1 under `--control`.
 
 ## The yes, in five steps
