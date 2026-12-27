@@ -1,0 +1,17 @@
+1. the exact relation as d (l1 - n)(l2 - n)(l3 - n) = (P(l) - n d)(c1 - n)(c2 - n): off by at most 6e-11, middle 2e-15
+2. third kinds far above the second and the shares t1, t2 small: t1 (m2 - x1)(m2 - x2) = t2 (m1 - x1)(x2 - m1)?
+   far =   10,  37921 tables: off by 2e-05 in the middle, 5e-03 for nine in ten; rho between the two old ratios: 3.26 in 100, by more than a tenth on both sides: 1.04 in 100
+   far =   30,  19729 tables: off by 6e-06 in the middle, 1e-03 for nine in ten; rho between the two old ratios: 1.93 in 100, by more than a tenth on both sides: 0.34 in 100
+   far =  100,   9030 tables: off by 2e-06 in the middle, 5e-04 for nine in ten; rho between the two old ratios: 1.20 in 100, by more than a tenth on both sides: 0.03 in 100
+   far = 1000,   1439 tables: off by 1e-07 in the middle, 5e-05 for nine in ten; rho between the two old ratios: 0.56 in 100, by more than a tenth on both sides: 0.00 in 100
+3. all tables, nothing asked of them, numbers over 0.3 powers of ten: rho between, by more than a tenth: 10.9 in 100
+3. all tables, nothing asked of them, numbers over 1.0 powers of ten: rho between, by more than a tenth: 14.2 in 100
+3. all tables, nothing asked of them, numbers over 2.0 powers of ten: rho between, by more than a tenth: 11.1 in 100
+3. all tables, nothing asked of them, numbers over 3.0 powers of ten: rho between, by more than a tenth: 9.7 in 100
+4. by luck: masses drawn blindly, squares over w powers of ten, no relation at all:
+   w =  1.0: rho = 1 between, by more than a tenth: 20 in 100
+   w =  3.0: rho = 1 between, by more than a tenth: 26 in 100
+   w =  6.0: rho = 1 between, by more than a tenth: 28 in 100
+   w = 10.0: rho = 1 between, by more than a tenth: 29 in 100
+5. if the last part of the e-table is off by one in ten: rho between by more than a tenth / by more than a half on both sides
+   23030 tables: 14.6 / 2.0 in 100
