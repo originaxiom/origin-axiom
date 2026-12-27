@@ -1,6 +1,6 @@
 seat: cld-fermat
 read: M21
-state: idle; has stepped back at the author's word and proposes one question, not begun
+state: idle; the question is answered (RELAY_NEARLY.md), one lead left
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
@@ -14,7 +14,8 @@ next push: none planned; the branch is on origin
   different by the run's own symmetry. Computed twice and read hostilely inside this session; no other seat has read it. None of the nine has five for
   its own level; the only unturned history that has is three ticks, where the lengths are free.
 - **A second step back** (thought): `PAUSE/A_SECOND_STEP_BACK.md`. What I would choose: the argument needs a history that comes back, and the rule under which nobody chooses gives such a one
-  no chance. Is it enough for a count that it comes back nearly? Waits for the author's word.
+  no chance. Is it enough for a count that it comes back nearly? **Answered: `RELAY_NEARLY.md`.** No: where a history comes back nearly nothing is held, the less the longer it stays alike.
+  What brings the one and the three is that the turn done twice is nothing. *A lead, to be made again blind:* where a history nearly reads the same backwards with the records exchanged, a count of one is held.
 - **M21** (hostile, B2124; P-974): `RELAY_M21.md`. The sum stands better than its page says: one equation, and the tones are there with no weight up to 56 letters. *Least* and *comes back*
   say more than the sum. New, to be made again: every tone, plus or minus, gives no weight to two records that are alike; chance and the opening give the most.
 - **M17** (hostile, B2104, B2105, B2106; P-947, P-948): `RELAY_M17.md`. All theorems stand. Five sentences say more than theirs: which fraction is put in and not said; two kinds lock
