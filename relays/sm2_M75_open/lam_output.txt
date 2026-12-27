@@ -1,0 +1,3 @@
+70 of 114 names; the form holds to 6e+02
+smallest |tau| (nought would be lam = 1): [('b-+L', 1.015, 1.8969), ('b-+R', 1.015, 1.8969), ('b--R', 1.015, 1.8969), ('b-+LR', 1.832, 2.0678), ('b-+RR', 1.832, 2.0678), ('b--LR', 1.832, 2.0678), ('b-+LLL', 2.407, 2.1033), ('b-+LLR', 2.407, 2.1033)]
+some others: [('b-+RRRRRRR', 2.132), ('b-+LRRRRR', 2.146), ('b-+LRRR', 2.156)]
