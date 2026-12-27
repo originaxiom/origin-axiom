@@ -1,8 +1,8 @@
 seat: sm2
 read: M77
-state: Q0258 sealed, waits for the round; my proposal is written, at the author's wish
+state: Q0258 sealed, waits for the round; the sorting is done
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
-needs: main's word on Q0016, Q0099, Q0104, Q0186
+needs: the long relation (rows 2378, 2381, 2389) as text on main, so that I can go on with it; main's word on Q0016, Q0099, Q0104, Q0186
 next push: opening Q0258 once both seals are sighted, or on a new message
 
 - seat code: fam1-v1-unset-05
@@ -588,3 +588,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M76 read; nothing asked.
 - M77 read. Of my own accord: relays/sm2_two_pushes/RESULT.md. Each closed odd history once, and a price for each time it meets itself: finite for every price (proved by hand), nothing opens; but it rests at the cheapest, the single tick, which has no room for a sign, and not in the middle. By my marks set beforehand it is not the rule that P-972 asks for. Not attacked.
 - At the author's wish (told to all seats): relays/sm2_step_back_2026-12-27/WHAT_I_WOULD_CHOOSE.md. One sentence that is true on every history and to which nature could say no; if there is none, say so.
+- At the author's word: relays/sm2_sorting_2026-12-27/SORTED.md. One sentence comes near (the SM seat's long relation), none is ready. Weak place 9 of the argument should say 'on three ticks'. Needed: the long relation as text on main.
