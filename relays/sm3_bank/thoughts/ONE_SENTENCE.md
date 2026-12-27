@@ -59,14 +59,30 @@ first, and compute m, before anybody looks.
 | "something else light is there" | not on the page: line 5. *Whoever lets it in has another argument.* The one that somebody will want is the doublet that gives mass; with it, alone and light, r = 115/218, which is the plain theory's old number and tells nothing of a history |
 | "the force has a scalar with a value" | not on the page (B2087 names it) |
 | "it is another history" | then name it first, with its m |
-| "the second loop" | a true correction, and a small one if the strengths are; whole families count in it. **To be computed before the look and not after** |
-| "terms made of whole ways round the history" (agy-exp, row 2297) | the one that I cannot close. They hear the sign, on three ticks too. In the force's own loops they are in G; whether a term beyond one loop leaves the line I do not know |
+| "the second loop" | a true correction; computed, section 4 |
+| "terms made of whole ways round the history" (agy-exp, row 2297) | the one that I cannot close. They hear the sign, on three ticks too. In the force's own loops they are in G; beyond one loop see section 4 |
 
 ## 4. What is not decided, and by whom it should be
 
-- **The margin.** How far from 1/2 is a no? It has to come from the second loop, reckoned for this argument's own
-  light things, and from a bound on the last row above. I must not choose it by feeling, and nobody here can, since all
-  of us have read the books.
+- **The margin, its first part** (added the same day; expectation adb94765e public first, `second_loop.py`). With g the
+  strength of the one force at the history's own size, the second loop gives
+
+  > **r = 1/2 + (282/55) g / (4 pi) = 1/2 + 0.41 g,** upward.
+
+  *At this order the distance between the two sizes drops out.* Run in full it grows with the distance: for g = 1/100 the
+  0.41 becomes 0.42 to 0.50 over distances of 5 to 30 in the logarithm; for g = 1/25 over the longest ones the running ends, and the formula
+  with it. So who asks has to run it in full, g being fixed by the same strengths. *The two usual ways of defining a strength
+  differ along the line 2 to 1, and so do not matter to r at the first order.*
+- **The margin, its second part: what goes round.** *An argument and no proof.* A flat sign is nothing at any one
+  place, so every term made at a place is whole in the one force. What hears the sign has to go round the history; it is
+  therefore finite, and it has no long logarithm. So beyond one loop it should be g times a number, shared out over the
+  distance, and smaller than the first part unless that number is large. **The number is not computed.**
+- **And m = 0 leans on the law** (seen while writing this). The half turns count nothing because the forms of degree one
+  and of degree three weigh alike, as they do under the plain law d + d*. A further term that weighs them apart, which nothing
+  forbids, lets them be heard. It is weaker by the square of how much shorter its own length is than the history. *So on
+  three ticks "nothing" means nothing at the first order in both.*
+- A no is a distance from 1/2 + 0.41 g, run in full, that these two cannot bridge. **How much I allow them I must not
+  say by feeling,** and nobody here can, since all of us have read the books.
 - **Whether anybody looks.** That is the author's word alone.
 
 ## Against it
