@@ -1,0 +1,1382 @@
+From a5e4d1146ba414d91ea52f9d3d9607ab0a646d7e Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Sat, 26 Dec 2026 23:32:52 +0000
+Subject: [PATCH] What an arc takes for what, said in its own verdict file
+ (P-516)
+
+---
+ CHANGELOG.md                                  |  8 +++
+ PROGRESS_LOG.md                               |  4 ++
+ README.md                                     |  2 +-
+ docs/POINT_REGISTER.md                        | 39 ++++++-----
+ docs/views/CONTEXT_RECOVERY.md                |  6 +-
+ docs/views/THE_SPINE.md                       |  3 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../B1630_the_ticks_point/arc_verdict.json    |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../B1645_the_half_bound/arc_verdict.json     |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  6 +-
+ .../arc_verdict.json                          |  4 +-
+ .../B1656_the_electrons_zero/arc_verdict.json |  6 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          | 10 ++-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  6 +-
+ .../arc_verdict.json                          |  5 +-
+ .../arc_verdict.json                          |  5 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  5 +-
+ .../arc_verdict.json                          |  5 +-
+ .../arc_verdict.json                          |  4 +-
+ .../arc_verdict.json                          |  5 +-
+ .../arc_verdict.json                          |  8 ++-
+ .../B1858_the_closure_map/CLOSURE_QUEUE.md    |  4 +-
+ frontier/B1858_the_closure_map/MAP.md         | 41 ++++++------
+ frontier/B1858_the_closure_map/NODES.json     | 60 +++++------------
+ .../PROGRAMME.json                            |  8 +--
+ .../B1861_the_closure_programme/PROGRAMME.md  |  6 +-
+ .../verification/line_or_loop_run.txt         |  2 +-
+ .../verification/read_checks_run.txt          |  4 +-
+ .../B1883_where_we_stand/WHERE_WE_STAND.json  | 10 +--
+ .../B1883_where_we_stand/WHERE_WE_STAND.md    |  6 +-
+ scripts/checks/spent_stamps.py                |  2 +-
+ tests/test_the_ledgers_arcs_declare.py        | 66 +++++++++++++++++++
+ 56 files changed, 294 insertions(+), 154 deletions(-)
+ create mode 100644 tests/test_the_ledgers_arcs_declare.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 83810f9ae..abe8ef56c 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,13 @@
+ # Changelog
+ 
++## S311w WHAT AN ARC TAKES FOR WHAT, SAID IN ITS OWN VERDICT FILE (P-516) (2026-12-26)
++
++- **P-516:** the fifteen arcs of the window B1806 to B1823 that declared no identification were read. Thirteen lean on at least one and declare it now; two (B1815, the law of a walk, and B1816, a volume) lean on none.
++- **The same fault stood wider.** The ledger's rows I-31 to I-35 name the arcs that lean on them, and those arcs said nothing: 25 more of them, and B1825, declare theirs. In all 55 declarations in 39 arcs. No row is added, none changes its status, and no verdict moves.
++- **B1812's** (the object's word as the monodromy of seven-branes) is an instance of the master row I-13 and has no row of its own: it was made for one question, answered NEGATIVE, and nothing leans on it.
++- **Locked from both sides** (`tests/test_the_ledgers_arcs_declare.py`): an arc that a row names declares the row, five exceptions by name (reviews, audits, repairs); and an arc whose own table grades an identification unearned declares one. A rule on the bare word was tried on the whole record and left, since it named some 35 pages that only speak of one.
++- 21 debts are left. 0 of 19.
++
+ ## S311v FOUR DEBTS ON THE GATES AND THE SEALS (P-777, P-806, P-810, P-811) (2026-12-26)
+ 
+ - **P-777:** what the 354 entries of old hash lists record that do not verify. 218 stand in manifests of files *as they came* and never described a tracked one. 136 stand in seals, 116 of them pages of the packets of July that were patched for privacy; 13 are programs, each named with what changed: for eight the sealed program can be read in the history and only a path is another, for five it is a seat's word (B1880, with a program of its own).
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 5f4967717..f66fbb99c 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23533,3 +23533,7 @@
+ ## 2026-12-26 — S311v: four debts on the gates and the seals (the builder)
+ 
+ P-777 asked what the old lists of hashed files record. Most never described a file of this repository, and among the seals thirteen programs were the ones that could matter; each has been looked at. P-806 had three things left in the review's own script, and the first of them, the arcs that were changed and not added, names 31 in the present window. P-810 and P-811 are closed by a run on a fresh clone and by reading. The ceiling of worn stamps goes from 77 to 73.
++
++## 2026-12-26 — S311w: what an arc takes for what, said in its own verdict file (the builder)
++
++P-516 asked fifteen arcs to declare what they identify with what. Thirteen do now, and two make none. The ledger's own rows named 25 further arcs that said nothing, and one more had named five in its preregistration only. Nothing in the count or in any verdict moves by it; what moves is that a reader of one arc's file sees what it assumes. The ceiling of worn stamps goes from 73 to 72.
+diff --git a/README.md b/README.md
+index 140c1c70e..5f0a0106d 100644
+--- a/README.md
++++ b/README.md
+@@ -27,7 +27,7 @@
+ | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
+ | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
+ | arcs with a verdict | 1819: 1306 PROVED, 394 NEGATIVE, 106 OPEN, 13 RETRACTED |
+-| points in the register | 972: 281 open (queued work, leads, and questions not yet decided), 691 closed |
++| points in the register | 972: 280 open (queued work, leads, and questions not yet decided), 692 closed |
+ | the last review | Review 102 (2026-12-26), anchor `75530d053` |
+ | the last landing | 2026-12-26; its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
+index 794efa999..41086cfc5 100644
+--- a/docs/POINT_REGISTER.md
++++ b/docs/POINT_REGISTER.md
+@@ -50,27 +50,26 @@
+ 1. P-865 — the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of them, the physical lane's C4 to C7, the web seat's remaining notes), nothing banked before main recomputes its load-bearing step.
+ 2. P-876 — the seats' older deliveries that main's ledger records as received, registered or not read: 320 files outside the register [corrected 2026-11-18, later, at the web seat's sections 25.4 and 26.2 (c), (f): matched by path, 337 outside it, 9 named by a bare name several files share, 17 not found] (B1957's older_rows_sweep.py), taken in by the web seat's rule; first agy-002's branch of 2026-11-11 (lane agy-002-sync, 1,064 statements, P-781's owed checks among them). The harvest is not complete while it is open.
+ 3. P-869 — the full suite on a clean clone found six real faults that the landing's own tests do not see (mended); owed: the same run at a head that carries the mends, and a lock for each of the six shapes in the landing's set.
+-4. P-516 — IDENTIFICATION_LEDGER and the identification-completeness lock; B1825 depends on B1814 and B1810, which read singular values as masses.
+ 
+ *a false or stale statement in a foundation or front document:*
+ 
+-5. P-589 — Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS and THE_WEAVE (IDENTIFICATION_LEDGER and KIND_TABLE screened clean).
+-6. P-318 — THE_CLAIM section 1, GENESIS F-MC, LAW_MAP rows 236/419/427 and THEOREM_REGISTRY carry B997 uniqueness etc.
+-7. P-320 — GENESIS FK3, FK5, F-MC, m000 row, GAP6, GM4 lag the record.
++4. P-589 — Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS and THE_WEAVE (IDENTIFICATION_LEDGER and KIND_TABLE screened clean).
++5. P-318 — THE_CLAIM section 1, GENESIS F-MC, LAW_MAP rows 236/419/427 and THEOREM_REGISTRY carry B997 uniqueness etc.
++6. P-320 — GENESIS FK3, FK5, F-MC, m000 row, GAP6, GM4 lag the record.
+ 
+ *a check that cannot fail, an instrument or a seal claim under a banked result:*
+ 
+ 
+ *an unverified premise or seat result under a banked structural result:*
+ 
+-8. P-156 — B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3.
+-9. P-135 — B1650's condensate test and Simpson table are cited conditionally on H-RES.
+-10. P-571 — The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03).
+-11. P-334 — Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10).
++7. P-156 — B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3.
++8. P-135 — B1650's condensate test and Simpson table are cited conditionally on H-RES.
++9. P-571 — The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03).
++10. P-334 — Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10).
+ 
+ *added by B1833 (S300; the brainstorms re-read):*
+ 
+-12. P-653 — GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry.
++11. P-653 — GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry.
+ 
+ *added at S305 (the closure prepared):*
+ 
+@@ -80,29 +79,29 @@
+ 
+ *added at S306o (the advisor seat's audit, 2026-11-10):*
+ 
+-13. P-757 — the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal).
++12. P-757 — the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal).
+ 
+ *added at S306o (the advisor seat's second re-audit, 2026-11-10):*
+ 
+-14. P-772 — what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form.
+-15. P-773 — the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled.
++13. P-772 — what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form.
++14. P-773 — the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled.
+ *added on 2026-11-11 (S306p):*
+ 
+-16. P-804 — what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence.
+-17. P-808 — what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things.
++15. P-804 — what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence.
++16. P-808 — what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things.
+ 
+ *added on 2026-11-12 (S306p):*
+ 
+ 
+-18. P-812 — eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions.
++17. P-812 — eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions.
+ 
+-19. P-813 — what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.
++18. P-813 — what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome.
+ 
+ 
+ 
+-20. P-820 — after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room.
++19. P-820 — after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room.
+ 
+-21. P-821 — by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show.
++20. P-821 — by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show.
+ 
+ *added on 2026-11-12 with the owner's word of that day (P-825):*
+ 
+@@ -112,7 +111,7 @@
+ 
+ *added on 2026-11-24 (S306p, Review 86):*
+ 
+-22. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
++21. P-881 — the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first.
+ *added on 2026-11-25 (S306p):*
+ 
+ 
+@@ -657,7 +656,7 @@
+ | P-513 | 2026-10-30 | OW | THE README FROM BLANK (the owner, 2026-10-30: 'should the readme in the repo be the same or readme serves other purpose? right now is properly scattered, no?', then 'no i dont like readme as is. id completely start blank and rewrite it'): the front door rewritten -- what the programme is, a state block generated at every landing, where to start, how the record is kept, how to check it, the provenance statement; the old text archived verbatim in docs/README_HISTORY.md with its anchor locks repointed | DONE | S264b: README.md rewritten from blank -- what the programme is, a state block generate.py fills at every landing, where to start, how the record is kept, how to check it, the provenance statement; the old text in docs/README_HISTORY.md byte for byte; lock tests/test_readme_front_door.py [earlier: Q1: drafted (audit/drafts/programme/README_NEW.md); lands after Review 73, with P-514] | 2026-10-30 |
+ | P-514 | 2026-10-30 | OW | THE PROGRAMME SO FAR (the owner, 2026-10-30: 'the panel should include the proven summary of what it actually is so far. from philosophy passage to math, all the way to current state and an explanatory of the framework'; 'human readable and trackable and understandable'): one document from the philosophy through the principle, the grammar, the objects, the frames, the derived structure, the negatives, the values and the clock to where the programme stands, every line with its source and status; the panel shows it as a view | DONE | S265: docs/THE_PROGRAMME_SO_FAR.md, checked line by line (three readers, 74 findings, all ruled by main and applied); the README's first row points to it; lock tests/test_the_programme_so_far.py; the panel's Programme view reads it [earlier: Q1: drafted by a writer (audit/drafts/programme/THE_PROGRAMME_SO_FAR.md); main verifies every line against its source before it lands as docs/THE_PROGRAMME_SO_FAR.md] | 2026-10-30 |
+ | P-515 | 2026-10-30 | OW | THE HISTORY CALENDAR (the owner, the night of 2026-10-29/30: a contribution calendar like GitHub's, 'very very sophisticated and detailed, so we can navigate through the history'; then 'thanks Do It'): the panel's History view -- each day's commits, arcs by verdict, register rows and harvests, built from the record at a named commit | QUEUED | [PROCESS] Q1: in build (the panel's phase 2, audit/drafts/p420/panel); lands with the panel after the owner's look (P-496, P-497) DRAFT-DECLINED(2026-11-24: the panel stays local until the author's go-ahead on the host (P-496, P-497); nothing in the record rests on its output; re-row at the go) | 2026-11-24 |
+-| P-516 | 2026-10-30 | R73 | THE WINDOW'S IDENTIFICATIONS UNDECLARED (Review 73's reader, checked on main): all twelve arcs of the window (B1806-B1817) carry identifications: []; B1812's frame card names its identification CHOSEN; UNEARNED and the ledger has no row for it; B1811 and B1814 read singular values as masses (I-33) without declaring it | QUEUED | [DEBT] Q2: declare each arc's identifications in its verdict file (a ledger row for B1812's, or the row it instances), and a lock that an identification a frame card labels UNEARNED appears in the verdict [Review 74's seeded read: B1821 (J, mass ratios, ∣V∣), B1822 (I-33) and B1823 (H_u ≡ H_d named UNEARNED in the text) all carry identifications []; the same class] ESCALATED(2026-11-24: to cld-advisor, its page M47: declare each window arc's identifications in its verdict file (B1806 to B1817, B1821 to B1823), give B1812's identification a ledger row, and add the lock) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) | 2026-11-24 |
++| P-516 | 2026-10-30 | R73 | THE WINDOW'S IDENTIFICATIONS UNDECLARED (Review 73's reader, checked on main): all twelve arcs of the window (B1806-B1817) carry identifications: []; B1812's frame card names its identification CHOSEN; UNEARNED and the ledger has no row for it; B1811 and B1814 read singular values as masses (I-33) without declaring it | DONE | [DEBT] Q2: declare each arc's identifications in its verdict file (a ledger row for B1812's, or the row it instances), and a lock that an identification a frame card labels UNEARNED appears in the verdict [Review 74's seeded read: B1821 (J, mass ratios, ∣V∣), B1822 (I-33) and B1823 (H_u ≡ H_d named UNEARNED in the text) all carry identifications []; the same class] ESCALATED(2026-11-24: to cld-advisor, its page M47: declare each window arc's identifications in its verdict file (B1806 to B1817, B1821 to B1823), give B1812's identification a ledger row, and add the lock) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26: done, the builder: each of the fifteen read; thirteen declare what they lean on, B1815 and B1816 lean on nothing and are named so; B1812's is an instance of I-13 and has no row of its own, being made for one question and answered NEGATIVE. The same fault stood in the arcs that the ledger's own rows I-31 to I-35 name, and in B1825: 26 arcs more declare theirs. Locked from both sides, with five exceptions by name (tests/test_the_ledgers_arcs_declare.py). No row is added and none changes its status] | 2026-12-26 |
+ | P-517 | 2026-10-30 | R73 | B1811'S REFEREE-STAGE NUMBERS WITHOUT A COMMITTED OUTPUT (Review 73's reader): the chi2-best row (line 70, F_6), its six factors, D = 9, the 22 non-degenerate cells, the per-configuration split, a_0 against F_6 (2.35) and the nine's location are stated in FINDINGS and computed by no committed script; the window's one wrong figure (156 for 164) was of this kind | DECLINED | [DEBT] Q2: MOVED 2026-11-19: frontier/B1811_the_symmetry_selection_values_against_the_six/verification/decode.py and decode_run.txt (data-free; lock test_the_decode_p517). It decodes 164 of 208 massless cells and the split, D = 9 = c^2, V_ud = 1 and J = 0 at line 70, a0 against F6 (2.352; equal on (i, (1/2, 1/2))), and the stored chi2 minimum and best rows. It found one unit slip: FINDINGS' 22 non-degenerate cells are 44 in its 208-cell unit (dated note). Owed: three facts that need a comparison with data (line 70 being the chi2-best row, its six factors, chi2_nine's location). They wait for the comparison step (P-852), and B1811's referee rerun carries them until then. Before: [DEBT] Q2: commit a decode script beside comparison.json with its output, and lock the stated numbers against it ESCALATED(2026-11-27: unchanged: the three facts left need a comparison with data and wait for the comparison step (P-852) and the author's word on looks; set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); B1811's referee rerun carries them until then) ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) **[2026-12-26, DECLINED (main's M179; the 81 debts read one by one)]** what needs no data is done and locked (B1811's decode.py). The three facts that are left need a comparison in a frame that will have none; B1811 is NEGATIVE. It is opened again if a comparison in that frame is approved. | 2026-12-26 |
+ | P-518 | 2026-10-30 | R73 | STEP A's CONSTRUCTION, MADE CONSISTENT (B1818's hostile referee, FAIL as drafted, checked by main): the coupling W ⊃ (M_Q Y + λ⟨S⟩·Y₃) QQ̄ puts a neutral mass and a charged Higgs on one bilinear (not gauge-invariant); u depends on S's overall phase, so the vacuum lives on seven real coordinates, not six; the forms used were not modular singlets and their weights did not match; holding Ŝ fixed while τ moves is P-367's line (B), not H-cov | DONE | B1823: for the H_d sector the four demands are met (a gauge-invariant mixing λ(HᵀY₃)LĒ, modular invariance with the exponent equal to the weight on the frame's ρ_R, S's phase removed, six coordinates); the supersymmetric reading the potential needs requires an H_u triplet (a lone H_d triplet is anomalous: Tr Y³ = −3/4, an odd doublet count), registered as P-536 [earlier: Q1 (with P-495, Step A): a consistent construction -- heavy vector-like states with Higgs-dependent mixing, modular-invariant forms with matching weights (W150's η¹²E₄; B1730's sections with their η factor), on the seven coordinates; the first draft is held in the audit room, under the unbanked number 1818] | 2026-10-30 |
+ | P-519 | 2026-10-30 | R73 | TIED HEAVY RATIOS AS A WAY TO FIX THE HIGGS DIRECTION (B1818's referee, B3): W150's source ties its heavy pairs to one shared M_Q and μ; if a frame ties the heavy spectrum this way, n ≥ 7 pairs could fix the vacuum on (τ, S) with one free number -- compression, not a one-for-one trade; the draft's 'one free ratio per pair' was a choice | DONE | B1823 (NEGATIVE as a compression; refereed, FAIL as drafted, three blocking findings verified by main): under the plan's sealed reading tied ratios fix the direction only from four copies on, and only in a CHOSEN normalisation convention (3n − 2 continuous ratios) with the invariant cross-copy couplings and non-universal counterterms set to zero; with the convention free the vacuum's rank is 1–2 at n = 2 and 3 or 6 for n ≥ 3 (no compression); in the cusp and a Petersson-type convention n = 2–5 are light-copy at the decoupling point; robust: two copies' direction is Y₁ × Y₂ at τ* [earlier: Q1 (with P-518): compute, in the consistent construction, the joint vacuum's dimension with tied ratios and the description length it costs; data-free] | 2026-10-30 |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index b7056bc53..9f7a93c20 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -110,10 +110,10 @@
+ | … OPEN | 106 |
+ | … RETRACTED | 13 |
+ | register points | 972 |
+-| … “QUEUED” | 277 |
++| … “QUEUED” | 276 |
+ | … “LEAD” | 4 |
+ | … “OWNER” | 0 |
+-| … “DONE” | 649 |
++| … “DONE” | 650 |
+ | … “DECLINED” | 42 |
+ | harvest rows (the last number) | 2440 |
+ | the Standard Model's 19 derived | 0 |
+@@ -184,6 +184,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311w WHAT AN ARC TAKES FOR WHAT, SAID IN ITS OWN VERDICT FILE (P-516) (2026-12-26)”
+ - “S311v FOUR DEBTS ON THE GATES AND THE SEALS (P-777, P-806, P-810, P-811) (2026-12-26)”
+ - “S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)”
+ - “S311t COST CHOOSES NO HISTORY; NOT IN FOUR ALONE (B2122; B2111, B2117, B2121; P-963, P-968, P-970, P-971) (2026-12-26)”
+@@ -191,7 +192,6 @@
+ - “S311r WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES; FIVE AND FOUR ARE ONE NUMBER; WHERE ONE IS MET NOW AND THEN (B2117, B2118, B2119; P-944, P-968, P-969, P-970) (2026-12-26)”
+ - “S311q WHAT THE SEATS FOUND BY THEMSELVES, AND THE ARGUMENT AFTER sm2's M68 (P-936, P-944, P-968, P-969; P-430, P-492, P-524, P-618, P-864; R101-11) (2026-12-26)”
+ - “S311p REVIEW 102 ENTERED; THREE ANSWERS AND NOT ONE (B2115, B2116, B2107, B2109; P-936, P-969) (2026-12-26)”
+-- “S311o NEVER THREE AND TWO; AND TWO WEAVINGS (B2113, B2114; P-936, P-952, P-966, P-967, P-968; P-579, P-581, P-596, P-687, P-827) (2026-12-26)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index efc998b52..3a82ea239 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1648 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1649 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2061,5 +2061,6 @@
+ - — `test_same_run.py`
+ - — `test_seals_of_today.py`
+ - — `test_spent_stamps.py`
++- — `test_the_ledgers_arcs_declare.py`
+ - — `test_the_review_block_has_no_switch.py`
+ - — `test_the_way_in.py`
+diff --git a/frontier/B1612_the_mixing_patterns_the_weave_fixes/arc_verdict.json b/frontier/B1612_the_mixing_patterns_the_weave_fixes/arc_verdict.json
+index 38bf5b569..67b5beb0b 100644
+--- a/frontier/B1612_the_mixing_patterns_the_weave_fixes/arc_verdict.json
++++ b/frontier/B1612_the_mixing_patterns_the_weave_fixes/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1611",
+   "B1610",
+diff --git a/frontier/B1613_tm1s_forward_prediction/arc_verdict.json b/frontier/B1613_tm1s_forward_prediction/arc_verdict.json
+index c9e2c4f4c..def523384 100644
+--- a/frontier/B1613_tm1s_forward_prediction/arc_verdict.json
++++ b/frontier/B1613_tm1s_forward_prediction/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1612",
+   "B1611",
+diff --git a/frontier/B1615_the_couplings_the_weave_allows/arc_verdict.json b/frontier/B1615_the_couplings_the_weave_allows/arc_verdict.json
+index b20e02897..ecc3afa50 100644
+--- a/frontier/B1615_the_couplings_the_weave_allows/arc_verdict.json
++++ b/frontier/B1615_the_couplings_the_weave_allows/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1612",
+   "B1611",
+diff --git a/frontier/B1616_the_neutrino_masses_on_the_weave/arc_verdict.json b/frontier/B1616_the_neutrino_masses_on_the_weave/arc_verdict.json
+index ef045356d..6b14e5e52 100644
+--- a/frontier/B1616_the_neutrino_masses_on_the_weave/arc_verdict.json
++++ b/frontier/B1616_the_neutrino_masses_on_the_weave/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1615",
+   "B1612",
+diff --git a/frontier/B1617_the_weave_at_tau_omega/arc_verdict.json b/frontier/B1617_the_weave_at_tau_omega/arc_verdict.json
+index 33000127f..c7407f12c 100644
+--- a/frontier/B1617_the_weave_at_tau_omega/arc_verdict.json
++++ b/frontier/B1617_the_weave_at_tau_omega/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1616",
+   "B1615",
+diff --git a/frontier/B1618_the_weighted_cell_at_omega/arc_verdict.json b/frontier/B1618_the_weighted_cell_at_omega/arc_verdict.json
+index 0e20633fe..a441bba3f 100644
+--- a/frontier/B1618_the_weighted_cell_at_omega/arc_verdict.json
++++ b/frontier/B1618_the_weighted_cell_at_omega/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1617",
+   "B1616",
+diff --git a/frontier/B1620_the_breaking_the_weave_allows/arc_verdict.json b/frontier/B1620_the_breaking_the_weave_allows/arc_verdict.json
+index 5904b21c6..c98498b1f 100644
+--- a/frontier/B1620_the_breaking_the_weave_allows/arc_verdict.json
++++ b/frontier/B1620_the_breaking_the_weave_allows/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1611",
+   "B1612",
+diff --git a/frontier/B1627_the_cusp_unit_kept_open/arc_verdict.json b/frontier/B1627_the_cusp_unit_kept_open/arc_verdict.json
+index da87ca04f..338bb0aba 100644
+--- a/frontier/B1627_the_cusp_unit_kept_open/arc_verdict.json
++++ b/frontier/B1627_the_cusp_unit_kept_open/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-34", "status": "UNEARNED", "note": "the index, given the cusp's unit, as the number of generations; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1625"
+  ],
+diff --git a/frontier/B1630_the_ticks_point/arc_verdict.json b/frontier/B1630_the_ticks_point/arc_verdict.json
+index 6b6499b29..0a37f12d2 100644
+--- a/frontier/B1630_the_ticks_point/arc_verdict.json
++++ b/frontier/B1630_the_ticks_point/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1629",
+   "B1617",
+diff --git a/frontier/B1631_the_cusp_unit_tagged_and_the_negatives_audited/arc_verdict.json b/frontier/B1631_the_cusp_unit_tagged_and_the_negatives_audited/arc_verdict.json
+index 4878c5a33..e548c494d 100644
+--- a/frontier/B1631_the_cusp_unit_tagged_and_the_negatives_audited/arc_verdict.json
++++ b/frontier/B1631_the_cusp_unit_tagged_and_the_negatives_audited/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-34", "status": "UNEARNED", "note": "the index, given the cusp's unit, as the number of generations; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1629",
+   "B1630",
+diff --git a/frontier/B1635_couplings_on_the_ruled_branch/arc_verdict.json b/frontier/B1635_couplings_on_the_ruled_branch/arc_verdict.json
+index b92130fb9..b2719c719 100644
+--- a/frontier/B1635_couplings_on_the_ruled_branch/arc_verdict.json
++++ b/frontier/B1635_couplings_on_the_ruled_branch/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1634",
+   "B1620",
+diff --git a/frontier/B1637_fits_on_the_ruled_branch/arc_verdict.json b/frontier/B1637_fits_on_the_ruled_branch/arc_verdict.json
+index 541d96ba5..0650b4c7b 100644
+--- a/frontier/B1637_fits_on_the_ruled_branch/arc_verdict.json
++++ b/frontier/B1637_fits_on_the_ruled_branch/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1634",
+   "B1635",
+diff --git a/frontier/B1638_the_golden_identity/arc_verdict.json b/frontier/B1638_the_golden_identity/arc_verdict.json
+index 9217af1ff..ef4012767 100644
+--- a/frontier/B1638_the_golden_identity/arc_verdict.json
++++ b/frontier/B1638_the_golden_identity/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1636",
+   "B1635"
+diff --git a/frontier/B1641_w46_on_main_and_the_two_objects/arc_verdict.json b/frontier/B1641_w46_on_main_and_the_two_objects/arc_verdict.json
+index a2fd365db..c4233767a 100644
+--- a/frontier/B1641_w46_on_main_and_the_two_objects/arc_verdict.json
++++ b/frontier/B1641_w46_on_main_and_the_two_objects/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-34", "status": "UNEARNED", "note": "the index, given the cusp's unit, as the number of generations; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1634",
+   "B1632",
+diff --git a/frontier/B1644_a_higgs_in_the_multiplicity_space/arc_verdict.json b/frontier/B1644_a_higgs_in_the_multiplicity_space/arc_verdict.json
+index 88c28799e..47493aab7 100644
+--- a/frontier/B1644_a_higgs_in_the_multiplicity_space/arc_verdict.json
++++ b/frontier/B1644_a_higgs_in_the_multiplicity_space/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1642",
+   "B1641",
+diff --git a/frontier/B1645_the_half_bound/arc_verdict.json b/frontier/B1645_the_half_bound/arc_verdict.json
+index 48a7581b4..6597b7bd3 100644
+--- a/frontier/B1645_the_half_bound/arc_verdict.json
++++ b/frontier/B1645_the_half_bound/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1644",
+   "B1642"
+diff --git a/frontier/B1646_the_direction_is_the_mass_matrix/arc_verdict.json b/frontier/B1646_the_direction_is_the_mass_matrix/arc_verdict.json
+index 30c139fa0..92e722710 100644
+--- a/frontier/B1646_the_direction_is_the_mass_matrix/arc_verdict.json
++++ b/frontier/B1646_the_direction_is_the_mass_matrix/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1645",
+   "B1644"
+diff --git a/frontier/B1649_the_kernel_at_the_puncture/arc_verdict.json b/frontier/B1649_the_kernel_at_the_puncture/arc_verdict.json
+index 85d5c0179..6363ac221 100644
+--- a/frontier/B1649_the_kernel_at_the_puncture/arc_verdict.json
++++ b/frontier/B1649_the_kernel_at_the_puncture/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1642",
+   "B1644",
+diff --git a/frontier/B1651_where_a_higgs_can_couple/arc_verdict.json b/frontier/B1651_where_a_higgs_can_couple/arc_verdict.json
+index 57eaf7dca..450445d0e 100644
+--- a/frontier/B1651_where_a_higgs_can_couple/arc_verdict.json
++++ b/frontier/B1651_where_a_higgs_can_couple/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1600",
+   "B1642",
+diff --git a/frontier/B1653_the_rank_of_a_point_coupling/arc_verdict.json b/frontier/B1653_the_rank_of_a_point_coupling/arc_verdict.json
+index 86737f0b8..26077b145 100644
+--- a/frontier/B1653_the_rank_of_a_point_coupling/arc_verdict.json
++++ b/frontier/B1653_the_rank_of_a_point_coupling/arc_verdict.json
+@@ -3,7 +3,11 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
++  {"row": "I-32", "status": "UNEARNED", "note": "the flat line's twists as the hypercharges; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1642",
+   "B1644",
+diff --git a/frontier/B1654_the_norm_of_the_boundary_class/arc_verdict.json b/frontier/B1654_the_norm_of_the_boundary_class/arc_verdict.json
+index 61b9024e0..6fe7eeced 100644
+--- a/frontier/B1654_the_norm_of_the_boundary_class/arc_verdict.json
++++ b/frontier/B1654_the_norm_of_the_boundary_class/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1642",
+   "B1644",
+diff --git a/frontier/B1656_the_electrons_zero/arc_verdict.json b/frontier/B1656_the_electrons_zero/arc_verdict.json
+index 6be823a20..92f4bef5b 100644
+--- a/frontier/B1656_the_electrons_zero/arc_verdict.json
++++ b/frontier/B1656_the_electrons_zero/arc_verdict.json
+@@ -3,7 +3,11 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
++  {"row": "I-32", "status": "UNEARNED", "note": "the flat line's twists as the hypercharges; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1642",
+   "B1644",
+diff --git a/frontier/B1657_the_symmetric_point/arc_verdict.json b/frontier/B1657_the_symmetric_point/arc_verdict.json
+index 3c5a2f30a..f5e7a4ea3 100644
+--- a/frontier/B1657_the_symmetric_point/arc_verdict.json
++++ b/frontier/B1657_the_symmetric_point/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": true,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the coupling's singular values as masses; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1640",
+   "B1645",
+diff --git a/frontier/B1658_the_twisted_half_bound/arc_verdict.json b/frontier/B1658_the_twisted_half_bound/arc_verdict.json
+index 31c1a9862..6077b93e9 100644
+--- a/frontier/B1658_the_twisted_half_bound/arc_verdict.json
++++ b/frontier/B1658_the_twisted_half_bound/arc_verdict.json
+@@ -4,12 +4,10 @@
+   "instrument": false,
+   "creates_law": true,
+   "identifications": [
+-    {
+-      "row": "I-33",
+-      "status": "UNEARNED",
+-      "note": "the read-out: singular values as masses, read against HZ2021's M_Z ratios in the census T4 (a scoreboard); an instance of I-13"
+-    }
+-  ],
++  {"row": "I-33", "status": "UNEARNED", "note": "the read-out: singular values as masses, read against HZ2021's M_Z ratios in the census T4 (a scoreboard); an instance of I-13"},
++  {"row": "I-31", "status": "UNEARNED", "note": "its triplet as the Standard Model's generations, given Λ; and the ledger's row names this arc (entered 2026-12-26, P-516)"},
++  {"row": "I-32", "status": "UNEARNED", "note": "the flat line's twists as the hypercharges; and the ledger's row names this arc (entered 2026-12-26, P-516)"}
++ ],
+   "depends_on": [
+     "B1645",
+     "B1653",
+diff --git a/frontier/B1790_the_reading_not_derived_in_the_frame/arc_verdict.json b/frontier/B1790_the_reading_not_derived_in_the_frame/arc_verdict.json
+index 3a3c9647b..02e55b9e2 100644
+--- a/frontier/B1790_the_reading_not_derived_in_the_frame/arc_verdict.json
++++ b/frontier/B1790_the_reading_not_derived_in_the_frame/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-35", "status": "UNEARNED", "note": "the hypercharge sign rule: registered from here and not adopted (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1691",
+   "B1724",
+diff --git a/frontier/B1806_the_third_fixed_point_and_a_proxy_corrected/arc_verdict.json b/frontier/B1806_the_third_fixed_point_and_a_proxy_corrected/arc_verdict.json
+index ada435503..a2502eb9d 100644
+--- a/frontier/B1806_the_third_fixed_point_and_a_proxy_corrected/arc_verdict.json
++++ b/frontier/B1806_the_third_fixed_point_and_a_proxy_corrected/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios, m₂/m₃ at τ = i (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1618",
+   "B1646",
+diff --git a/frontier/B1807_the_first_generation_at_the_special_points/arc_verdict.json b/frontier/B1807_the_first_generation_at_the_special_points/arc_verdict.json
+index 91749a3fd..6d1679e27 100644
+--- a/frontier/B1807_the_first_generation_at_the_special_points/arc_verdict.json
++++ b/frontier/B1807_the_first_generation_at_the_special_points/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios, m₁/m₃ and m₂/m₃ at the special points (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1646",
+   "B1654",
+diff --git a/frontier/B1808_three_generations_cut_a_curve_not_a_point/arc_verdict.json b/frontier/B1808_three_generations_cut_a_curve_not_a_point/arc_verdict.json
+index a2a9c931b..64de44e91 100644
+--- a/frontier/B1808_three_generations_cut_a_curve_not_a_point/arc_verdict.json
++++ b/frontier/B1808_three_generations_cut_a_curve_not_a_point/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-34", "status": "UNEARNED", "note": "the index on the four-torus read as the number of generations: CHOSEN, by its own words (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1496",
+   "B1800",
+diff --git a/frontier/B1809_what_four_frames_on_record_leave_free/arc_verdict.json b/frontier/B1809_what_four_frames_on_record_leave_free/arc_verdict.json
+index 41c6ee58a..0a42113ed 100644
+--- a/frontier/B1809_what_four_frames_on_record_leave_free/arc_verdict.json
++++ b/frontier/B1809_what_four_frames_on_record_leave_free/arc_verdict.json
+@@ -3,7 +3,11 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-31", "status": "UNEARNED", "note": "Λ, in its own list of the frames' hypotheses (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios in its Table T (entered 2026-12-26, P-516)"},
++  {"row": "I-34", "status": "UNEARNED", "note": "the cusp's unit (FK10), in the same list (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1656",
+   "B1667",
+diff --git a/frontier/B1810_the_symmetry_selection_value_table/arc_verdict.json b/frontier/B1810_the_symmetry_selection_value_table/arc_verdict.json
+index f7d3e1c43..25e653389 100644
+--- a/frontier/B1810_the_symmetry_selection_value_table/arc_verdict.json
++++ b/frontier/B1810_the_symmetry_selection_value_table/arc_verdict.json
+@@ -3,7 +3,10 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-32", "status": "UNEARNED", "note": "the sectors' twists from the hypercharges (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios and U_u†U_d as the mixing matrix (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1618",
+   "B1656",
+diff --git a/frontier/B1811_the_symmetry_selection_values_against_the_six/arc_verdict.json b/frontier/B1811_the_symmetry_selection_values_against_the_six/arc_verdict.json
+index e04583e0e..585f81533 100644
+--- a/frontier/B1811_the_symmetry_selection_values_against_the_six/arc_verdict.json
++++ b/frontier/B1811_the_symmetry_selection_values_against_the_six/arc_verdict.json
+@@ -3,7 +3,10 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-32", "status": "UNEARNED", "note": "the sectors' twists from the hypercharges (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "those outputs set against the six measured mass ratios (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1667",
+   "B1726",
+diff --git a/frontier/B1812_the_towers_in_f_theorys_seven_brane_frame/arc_verdict.json b/frontier/B1812_the_towers_in_f_theorys_seven_brane_frame/arc_verdict.json
+index c96a533f2..09cffe927 100644
+--- a/frontier/B1812_the_towers_in_f_theorys_seven_brane_frame/arc_verdict.json
++++ b/frontier/B1812_the_towers_in_f_theorys_seven_brane_frame/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-13", "status": "UNEARNED", "note": "the object's word LR as the monodromy of a configuration of F-theory's 7-branes: CHOSEN and unearned in its own frame table; an instance of the master row, made for a question and answered NEGATIVE, and leaned on by nothing (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B781",
+   "B1343",
+diff --git a/frontier/B1813_the_weaves_own_measure_depends_on_how_its_threads_are_counted/arc_verdict.json b/frontier/B1813_the_weaves_own_measure_depends_on_how_its_threads_are_counted/arc_verdict.json
+index 42b894931..bf112ee89 100644
+--- a/frontier/B1813_the_weaves_own_measure_depends_on_how_its_threads_are_counted/arc_verdict.json
++++ b/frontier/B1813_the_weaves_own_measure_depends_on_how_its_threads_are_counted/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "in one paragraph only, its reading for the hierarchy; the measure itself makes none (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B852",
+   "B1662",
+diff --git a/frontier/B1814_the_measured_world_as_a_draw_from_the_weaves_own_measure/arc_verdict.json b/frontier/B1814_the_measured_world_as_a_draw_from_the_weaves_own_measure/arc_verdict.json
+index 21a17b069..1a0c77dbc 100644
+--- a/frontier/B1814_the_measured_world_as_a_draw_from_the_weaves_own_measure/arc_verdict.json
++++ b/frontier/B1814_the_measured_world_as_a_draw_from_the_weaves_own_measure/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "draws of the frame's outputs set against the measured mass ratios and mixings (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1813",
+   "B1740",
+diff --git a/frontier/B1817_the_frames_own_lepton_down_factor_at_the_cusp/arc_verdict.json b/frontier/B1817_the_frames_own_lepton_down_factor_at_the_cusp/arc_verdict.json
+index ecac0a741..2bdb18f09 100644
+--- a/frontier/B1817_the_frames_own_lepton_down_factor_at_the_cusp/arc_verdict.json
++++ b/frontier/B1817_the_frames_own_lepton_down_factor_at_the_cusp/arc_verdict.json
+@@ -3,7 +3,10 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-32", "status": "UNEARNED", "note": "the legs' charges (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios, a lepton ratio over a down ratio (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1788",
+   "B1789",
+diff --git a/frontier/B1821_the_frames_mirror_symmetry_in_re_tau/arc_verdict.json b/frontier/B1821_the_frames_mirror_symmetry_in_re_tau/arc_verdict.json
+index a5ba4762b..d0b063bb3 100644
+--- a/frontier/B1821_the_frames_mirror_symmetry_in_re_tau/arc_verdict.json
++++ b/frontier/B1821_the_frames_mirror_symmetry_in_re_tau/arc_verdict.json
+@@ -3,7 +3,10 @@
+  "verdict": "PROVED",
+  "instrument": true,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-32", "status": "UNEARNED", "note": "the sectors' twists from the hypercharges (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "the singular values of the frame's coupling read as mass ratios, with |V| and J (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1726",
+   "B1790",
+diff --git a/frontier/B1822_t_norm_on_the_frames_matter/arc_verdict.json b/frontier/B1822_t_norm_on_the_frames_matter/arc_verdict.json
+index aa1f6865d..592719c19 100644
+--- a/frontier/B1822_t_norm_on_the_frames_matter/arc_verdict.json
++++ b/frontier/B1822_t_norm_on_the_frames_matter/arc_verdict.json
+@@ -3,7 +3,9 @@
+  "verdict": "PROVED",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the read-out whose norm it computes; the ledger's row names it (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1656",
+   "B1691",
+diff --git a/frontier/B1823_step_a_the_tied_heavy_vacuum/arc_verdict.json b/frontier/B1823_step_a_the_tied_heavy_vacuum/arc_verdict.json
+index bfa74a9e9..1449cbe1f 100644
+--- a/frontier/B1823_step_a_the_tied_heavy_vacuum/arc_verdict.json
++++ b/frontier/B1823_step_a_the_tied_heavy_vacuum/arc_verdict.json
+@@ -3,7 +3,10 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-33", "status": "UNEARNED", "note": "the singular values as masses: unearned in its own words (entered 2026-12-26, P-516)"},
++  {"row": "I-37", "status": "UNEARNED", "note": "H_u's direction with H_d's: it says that using its vacuum for the frame would need this, and does not adopt it; the row is of B1970 (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1656",
+   "B1730",
+diff --git a/frontier/B1825_step_b_the_nine_from_one_address/arc_verdict.json b/frontier/B1825_step_b_the_nine_from_one_address/arc_verdict.json
+index 23f271811..f7ff12d04 100644
+--- a/frontier/B1825_step_b_the_nine_from_one_address/arc_verdict.json
++++ b/frontier/B1825_step_b_the_nine_from_one_address/arc_verdict.json
+@@ -3,7 +3,13 @@
+  "verdict": "NEGATIVE",
+  "instrument": false,
+  "creates_law": false,
+- "identifications": [],
++ "identifications": [
++  {"row": "I-13", "status": "UNEARNED", "note": "its preregistration names the five (entered 2026-12-26, P-516)"},
++  {"row": "I-23", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"},
++  {"row": "I-31", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"},
++  {"row": "I-32", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"},
++  {"row": "I-33", "status": "UNEARNED", "note": "as above (entered 2026-12-26, P-516)"}
++ ],
+  "depends_on": [
+   "B1821",
+   "B1824",
+diff --git a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+index 7a65bb388..24a159b21 100644
+--- a/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
++++ b/frontier/B1858_the_closure_map/CLOSURE_QUEUE.md
+@@ -219,11 +219,11 @@
+ | P-739 | QUEUED | THE TUBE'S τ BEYOND k = 1, ON MAIN |
+ | P-744 | QUEUED | THE READ-OUT BY A STATE ON THE HYPERBOLIC METRIC |
+ 
+-## The register's open debts, by class (22)
++## The register's open debts, by class (21)
+ 
+ | class | debts | the first by load |
+ |---|---|---|
+-| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 4 | P-865: the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of th |
++| bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | 3 | P-865: the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of th |
+ | a false or stale statement in a foundation or front document | 3 | P-589: Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS a |
+ | an unverified premise or seat result under a banked structural result | 4 | P-156: B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
+ | added by B1833 (S300; the brainstorms re-read) | 1 | P-653: GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+diff --git a/frontier/B1858_the_closure_map/MAP.md b/frontier/B1858_the_closure_map/MAP.md
+index c93b623bc..a82d38c03 100644
+--- a/frontier/B1858_the_closure_map/MAP.md
++++ b/frontier/B1858_the_closure_map/MAP.md
+@@ -25,7 +25,7 @@
+ | LANE-PROPOSED | a seat's hand proof, count or estimate, unreviewed; not verified on main | 7 |
+ | LANE-INPUT | an input the seat's own ledger prices as supplied, unselected or unearned | 7 |
+ | DUTY | something the full goal requires and nobody has done | 16 |
+-| DEBT | a result the record uses is owed a check or a correction | 22 |
++| DEBT | a result the record uses is owed a check or a correction | 21 |
+ | CLOSURE | one missing dependency under several names | 11 |
+ 
+ ## 0. The principle
+@@ -305,29 +305,28 @@
+ | 1 | P-865 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | the harvest of the seats' work of 2026-11-15 to 17, read in depth and in order (agy-002's gates, agy-exp's nine campaigns against the two audits of them, the physical lane's C4 to C7, the web seat's remaining notes), nothing banked before main recomputes its load-bearing step. |
+ | 2 | P-876 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | the seats' older deliveries that main's ledger records as received, registered or not read: 320 files outside the register [corrected 2026-11-18, later, at the web seat's sections 25.4 and 26.2 (c), (f): matched by path, 337 outside it, 9 named by a bare name several files share, 17 not found] (B1957's older_rows_sweep.py), taken in by the web seat's rule; first agy-002's branch of 2026-11-11 (lane agy-002-sync, 1,064 statements, P-781's owed checks among them). The harvest is not complete while it is open. |
+ | 3 | P-869 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | the full suite on a clean clone found six real faults that the landing's own tests do not see (mended); owed: the same run at a head that carries the mends, and a lock for each of the six shapes in the landing's set. |
+-| 4 | P-516 | bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery | IDENTIFICATION_LEDGER and the identification-completeness lock; B1825 depends on B1814 and B1810, which read singular values as masses. |
+-| 5 | P-589 | a false or stale statement in a foundation or front document | Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS and THE_WEAVE (IDENTIFICATION_LEDGER and KIND_TABLE screened clean). |
+-| 6 | P-318 | a false or stale statement in a foundation or front document | THE_CLAIM section 1, GENESIS F-MC, LAW_MAP rows 236/419/427 and THEOREM_REGISTRY carry B997 uniqueness etc. |
+-| 7 | P-320 | a false or stale statement in a foundation or front document | GENESIS FK3, FK5, F-MC, m000 row, GAP6, GM4 lag the record. |
+-| 8 | P-156 | an unverified premise or seat result under a banked structural result | B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
+-| 9 | P-135 | an unverified premise or seat result under a banked structural result | B1650's condensate test and Simpson table are cited conditionally on H-RES. |
+-| 10 | P-571 | an unverified premise or seat result under a banked structural result | The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03). |
+-| 11 | P-334 | an unverified premise or seat result under a banked structural result | Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10). |
+-| 12 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
+-| 13 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
+-| 14 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
+-| 15 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
+-| 16 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
+-| 17 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
+-| 18 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
+-| 19 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
+-| 20 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
+-| 21 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
+-| 22 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
++| 4 | P-589 | a false or stale statement in a foundation or front document | Corrections that reached their arcs but not the law map: 20 rows fixed at S297; owed the eight member-scope addenda and the same screen over GENESIS and THE_WEAVE (IDENTIFICATION_LEDGER and KIND_TABLE screened clean). |
++| 5 | P-318 | a false or stale statement in a foundation or front document | THE_CLAIM section 1, GENESIS F-MC, LAW_MAP rows 236/419/427 and THEOREM_REGISTRY carry B997 uniqueness etc. |
++| 6 | P-320 | a false or stale statement in a foundation or front document | GENESIS FK3, FK5, F-MC, m000 row, GAP6, GM4 lag the record. |
++| 7 | P-156 | an unverified premise or seat result under a banked structural result | B1606/B1652's D2 ±3 index rests on the end condition and dim Λ+ - 3. |
++| 8 | P-135 | an unverified premise or seat result under a banked structural result | B1650's condensate test and Simpson table are cited conditionally on H-RES. |
++| 9 | P-571 | an unverified premise or seat result under a banked structural result | The value-kill census and walls cited in the record's negatives (FRAMING_LEDGER FL-02/03). |
++| 10 | P-334 | an unverified premise or seat result under a banked structural result | Stale OPEN verdicts and un-noted answered leads sit in tests and arcs (B1406, OPEN O1-O10). |
++| 11 | P-653 | added by B1833 (S300; the brainstorms re-read) | GENESIS's foundation lock has never been tested as a whole (L240 (h)); its swept page of what the record lacks (g) dropped from the carry. |
++| 12 | P-757 | added at S306o (the advisor seat's audit, 2026-11-10) | the gates, seals and locks under every banked result: 24 of the audit's 27 planted violations pass undetected on main, the two it grades critical among them (a committed deletion from the progress log; an edit of a sealed file after its seal). |
++| 13 | P-772 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | what the seals do not yet protect: the scripts a seal hashed, a rule under another name or one folder deeper, a rule committed after its record; a waiver that hides its violation; the log's archives; and one correction of main's not carried to the arcs that state the old form. |
++| 14 | P-773 | added at S306o (the advisor seat's second re-audit, 2026-11-10) | the programme's own rule for a seal cannot be evaluated: 63 of 80 debts and the unearned identifications are joined to nothing on the map, no choice carries its alternatives, and three prices stand unreconciled. |
++| 15 | P-804 | added on 2026-11-11 (S306p) | what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence. |
++| 16 | P-808 | added on 2026-11-11 (S306p) | what the advisor seat saw on main's pages on the way: sixteen controls that do not depend on their gate, three tests that cannot fail, a withdrawn sentence shown by a page of the paper, and five smaller things. |
++| 17 | P-812 | added on 2026-11-12 (S306p) | eleven findings of Review 79 are in the enforcement package's files and are its builder's to mend; ten specifications of checks have come from two sessions. |
++| 18 | P-813 | added on 2026-11-12 (S306p) | what Review 79 found and main did not mend: a lock that reads the manifold's facts from a committed file, the status page's overlapping rows, a script that prints a corrected outcome. |
++| 19 | P-820 | added on 2026-11-12 (S306p) | after the third enforcement series six shapes still pass: a retracted phrase over two lines, four kinds of test that cannot fail, a lock that is a folder; and the tables of what is held by name can grow in the commit that needs the room. |
++| 20 | P-821 | added on 2026-11-12 (S306p) | by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show. |
++| 21 | P-881 | added on 2026-11-24 (S306p, Review 86) | the review loop's long-carried items (R81 to R83), moved whole from the loop at Review 86; the schema gate and the 21 verdict lines naming a session first. |
+ 
+ ## The nodes that no edge joins
+ 
+-25 of the 195 nodes that are not debts, and 21 of the 22 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
++25 of the 195 nodes that are not debts, and 20 of the 21 debts. The map states nothing about what such a node requires, answers or bears on; it is listed and joined to nothing. Each of the 25 is held by name in the map's source, as found on 2026-11-12.
+ 
+ | id | layer | kind | grade |
+ |---|---|---|---|
+diff --git a/frontier/B1858_the_closure_map/NODES.json b/frontier/B1858_the_closure_map/NODES.json
+index cbb0b9e25..26b6218c3 100644
+--- a/frontier/B1858_the_closure_map/NODES.json
++++ b/frontier/B1858_the_closure_map/NODES.json
+@@ -4781,7 +4781,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 9,
++  "rank": 8,
+   "debt_class": "an unverified premise or seat result under a banked structural result",
+   "rows_live": {
+    "P-135": "QUEUED"
+@@ -4805,7 +4805,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 8,
++  "rank": 7,
+   "debt_class": "an unverified premise or seat result under a banked structural result",
+   "rows_live": {
+    "P-156": "QUEUED"
+@@ -4829,7 +4829,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 6,
++  "rank": 5,
+   "debt_class": "a false or stale statement in a foundation or front document",
+   "rows_live": {
+    "P-318": "QUEUED"
+@@ -4853,7 +4853,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 7,
++  "rank": 6,
+   "debt_class": "a false or stale statement in a foundation or front document",
+   "rows_live": {
+    "P-320": "QUEUED"
+@@ -4877,37 +4877,13 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 11,
++  "rank": 10,
+   "debt_class": "an unverified premise or seat result under a banked structural result",
+   "rows_live": {
+    "P-334": "QUEUED"
+   },
+   "weave_or_thread": "n/a"
+  },
+- {
+-  "id": "P:516",
+-  "layer": "15 debts",
+-  "kind": "debt",
+-  "grade": "DEBT",
+-  "text": "IDENTIFICATION_LEDGER and the identification-completeness lock; B1825 depends on B1814 and B1810, which read singular values as masses.",
+-  "pins": [
+-   [
+-    "docs/POINT_REGISTER.md",
+-    ". P-516 — "
+-   ]
+-  ],
+-  "rows": [
+-   "P-516"
+-  ],
+-  "arcs": [],
+-  "note": "",
+-  "rank": 4,
+-  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
+-  "rows_live": {
+-   "P-516": "QUEUED"
+-  },
+-  "weave_or_thread": "n/a"
+- },
+  {
+   "id": "P:571",
+   "layer": "15 debts",
+@@ -4925,7 +4901,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 10,
++  "rank": 9,
+   "debt_class": "an unverified premise or seat result under a banked structural result",
+   "rows_live": {
+    "P-571": "QUEUED"
+@@ -4949,7 +4925,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 5,
++  "rank": 4,
+   "debt_class": "a false or stale statement in a foundation or front document",
+   "rows_live": {
+    "P-589": "QUEUED"
+@@ -4973,7 +4949,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 12,
++  "rank": 11,
+   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
+   "rows_live": {
+    "P-653": "QUEUED"
+@@ -4997,7 +4973,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 13,
++  "rank": 12,
+   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
+   "rows_live": {
+    "P-757": "QUEUED"
+@@ -5021,7 +4997,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 14,
++  "rank": 13,
+   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
+   "rows_live": {
+    "P-772": "QUEUED"
+@@ -5045,7 +5021,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 15,
++  "rank": 14,
+   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
+   "rows_live": {
+    "P-773": "QUEUED"
+@@ -5069,7 +5045,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 16,
++  "rank": 15,
+   "debt_class": "added on 2026-11-11 (S306p)",
+   "rows_live": {
+    "P-804": "QUEUED"
+@@ -5093,7 +5069,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 17,
++  "rank": 16,
+   "debt_class": "added on 2026-11-11 (S306p)",
+   "rows_live": {
+    "P-808": "QUEUED"
+@@ -5117,7 +5093,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 18,
++  "rank": 17,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-812": "QUEUED"
+@@ -5141,7 +5117,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 19,
++  "rank": 18,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-813": "QUEUED"
+@@ -5165,7 +5141,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 20,
++  "rank": 19,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-820": "QUEUED"
+@@ -5189,7 +5165,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 21,
++  "rank": 20,
+   "debt_class": "added on 2026-11-12 (S306p)",
+   "rows_live": {
+    "P-821": "QUEUED"
+@@ -5285,7 +5261,7 @@
+   ],
+   "arcs": [],
+   "note": "",
+-  "rank": 22,
++  "rank": 21,
+   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
+   "rows_live": {
+    "P-881": "QUEUED"
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.json b/frontier/B1861_the_closure_programme/PROGRAMME.json
+index c069365bd..4e10672e1 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.json
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.json
+@@ -488,7 +488,6 @@
+   "P-318": "WP-0.1",
+   "P-320": "WP-0.1",
+   "P-334": "WP-0.4",
+-  "P-516": "WP-0.2",
+   "P-571": "WP-0.4",
+   "P-589": "WP-0.1",
+   "P-653": "WP-0.3",
+@@ -2497,7 +2496,6 @@
+    ],
+    "closure_nodes": [],
+    "debts": [
+-    "P-516",
+     "P-865",
+     "P-869",
+     "P-876"
+@@ -5148,8 +5146,8 @@
+   "candidate_frame_joints": 14,
+   "conditional_headlines_released_by_closing_one_choice": 0,
+   "conditional_results": 19,
+-  "debts": 22,
+-  "debts_on_the_map_joined_to_nothing": 21,
++  "debts": 21,
++  "debts_on_the_map_joined_to_nothing": 20,
+   "exits_by_kind": {
+    "ADMITTED": 4,
+    "BACK-EDGE NAMED": 6,
+@@ -5185,7 +5183,7 @@
+   "inputs_with_an_exit_on_the_table": 9,
+   "lanes_supplied_inputs": 7,
+   "map_dependencies_between_packages": 21,
+-  "map_nodes": 217,
++  "map_nodes": 216,
+   "nodes_assigned": 136,
+   "nodes_needing_a_path": 136,
+   "open_choices_under_each_conditional_headline": {
+diff --git a/frontier/B1861_the_closure_programme/PROGRAMME.md b/frontier/B1861_the_closure_programme/PROGRAMME.md
+index 6ca63a5b6..499bc42fe 100644
+--- a/frontier/B1861_the_closure_programme/PROGRAMME.md
++++ b/frontier/B1861_the_closure_programme/PROGRAMME.md
+@@ -7,7 +7,7 @@
+ ## 1. The state, in numbers
+ 
+ - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
+-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 22 debts (C0) and the map's own eleven groupings.
++  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 21 debts (C0) and the map's own eleven groupings.
+ - **43 packages** in 8 waves: not started 23, started 19, done 1.
+ - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
+ - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
+@@ -306,7 +306,7 @@
+ - **The first step:** P-355 first (the lepton–down identity's lines), with the agy lane's Theorem D verified on main.
+ - **Closed when:** the class is empty.
+ - **Register:** P-355 (DECLINED), P-747 (DONE).
+-- **Debts (4):** P-516, P-865, P-869, P-876.
++- **Debts (3):** P-865, P-869, P-876.
+ - **The audit's findings (5):** V1, V2, V3, V4, V5.
+ 
+ **WP-0.3 — Checks that cannot fail, instruments and seal claims** (DERIVE; STARTED; owner: main)
+@@ -840,7 +840,7 @@
+ | package | debts |
+ |---|---|
+ | WP-0.1 False or stale statements in foundation and front documents | 4: P-318, P-320, P-589, P-813 |
+-| WP-0.2 Debts that bear on current work | 4: P-516, P-865, P-869, P-876 |
++| WP-0.2 Debts that bear on current work | 3: P-865, P-869, P-876 |
+ | WP-0.3 Checks that cannot fail, instruments and seal claims | 3: P-653, P-808, P-821 |
+ | WP-0.4 Unverified premises and seat results under banked results | 4: P-135, P-156, P-334, P-571 |
+ | WP-0.7 Enforcement that enforces | 5: P-757, P-772, P-812, P-820, P-881 |
+diff --git a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+index d3ecc17c5..35a9ffd4d 100644
+--- a/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
++++ b/frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/line_or_loop_run.txt
+@@ -1,4 +1,4 @@
+-the map: 217 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
++the map: 216 nodes, 273 edges, 11 edge kinds; the budget's inputs on it: 53 nodes
+ edges whose target is an input, by kind: answers 1, applies-under 13, bears-on 1, reads 2, requires 40, same-as 2
+   of a determining kind (answers, follows-from, candidate-for): 1
+ every edge of a determining kind on the map (8):
+diff --git a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+index d3eb17f7b..2a28fee56 100644
+--- a/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
++++ b/frontier/B1873_the_programme_read_by_a_non_author/verification/read_checks_run.txt
+@@ -1,4 +1,4 @@
+-1. debts on the map: 22; joined to a node by an edge: 1; joined to nothing: 21 (the read, one debt earlier: 79, 17, 62)
++1. debts on the map: 21; joined to a node by an edge: 1; joined to nothing: 20 (the read, one debt earlier: 79, 17, 62)
+ 2. packages the comparison does not wait on: [], holding 0 findings (the read, before the repair: six packages, 31 findings)
+    findings that bear on the repository as a whole: 34; every one is in a package upstream of the sealed card: True
+    the sealed card now waits on the suite and on the comparison's own instruments: True
+@@ -8,4 +8,4 @@
+ 5. the budget: 39 choices, 47 items by kind {'axiom': 9, 'identification': 7, 'bit': 9, 'discrete': 16, 'real': 5, 'ansatz': 1}; the charge premise at level five is typed {'bit': 1, 'discrete': 1}
+    routes: {'UNTOUCHED': 11, 'FORCING ARGUED': 2, 'PRESSED': 3, 'ONE CLAUSE SHORT': 3, 'BACK-EDGE NAMED': 6, 'ADMITTED': 4, 'DICTIONARY': 6, 'KEPT': 3, 'RIGID': 1}; an exit with no objection on the page: 9 (the read: 8, of which 5 are back-edges named and not built)
+ 6. the script the foundation cites for the live price exits 1: - VERDICT: the live figure '4 + 10 = 14' is not stated in the verdict doc; files under tests, scripts or the workflow that run it: 0
+-7. still not joined to the map, and registered: 21 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
++7. still not joined to the map, and registered: 20 debts with no edge; the identification ledger's unearned rows (one is named on the map); no bit or discrete choice carries its alternatives (fields of an input: ['form', 'grades', 'kinds', 'members', 'name', 'note', 'packages', 'weave_or_thread'])
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+index 12aa5d3a1..5f1470071 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.json
+@@ -21,9 +21,9 @@
+   "status": "NOT STARTED"
+  },
+  "map": {
+-  "debts": 22,
+-  "debts_joined_to_nothing": 21,
+-  "nodes": 217,
++  "debts": 21,
++  "debts_joined_to_nothing": 20,
++  "nodes": 216,
+   "nodes_that_need_a_path": 136
+  },
+  "milestones": [
+@@ -222,12 +222,12 @@
+  "ready_for_the_final_reading": false,
+  "register": {
+   "by_kind": {
+-   "DEBT": 22,
++   "DEBT": 21,
+    "LEAD": 173,
+    "PROCESS": 85,
+    "UNTYPED": 1
+   },
+-  "open": 281,
++  "open": 280,
+   "owner_calls_open": [],
+   "points": 972
+  },
+diff --git a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+index 83aeef649..0d25bb758 100644
+--- a/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
++++ b/frontier/B1883_where_we_stand/WHERE_WE_STAND.md
+@@ -56,8 +56,8 @@
+ | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
+ | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
+ 
+-- **The map:** 217 nodes, of which 136 still need a path to a result.
+-- **Debts on the map:** 22, of which 21 are joined to no node yet.
++- **The map:** 216 nodes, of which 136 still need a path to a result.
++- **Debts on the map:** 21, of which 20 are joined to no node yet.
+ 
+ ## 4. What is still put in by hand
+ 
+@@ -86,7 +86,7 @@
+ 
+ ## 6. The record's own list
+ 
+-- **972 points registered, 281 open:** 173 lead, 85 process, 22 debt, 1 untyped.
++- **972 points registered, 280 open:** 173 lead, 85 process, 21 debt, 1 untyped.
+ - **Calls that are the owner's to make (0):**
+ 
+ ## 7. What this page does not know
+diff --git a/scripts/checks/spent_stamps.py b/scripts/checks/spent_stamps.py
+index d0fa87b7c..bc0a4a2c7 100644
+--- a/scripts/checks/spent_stamps.py
++++ b/scripts/checks/spent_stamps.py
+@@ -14,7 +14,7 @@
+ sys.path.insert(0, str(ROOT / "scripts" / "review"))
+ PAGES = {"point": ("docs/POINT_REGISTER.md", re.compile(r"^\|\s*(P-\d{3,4})\s*\|"), re.compile(r"\| (?:QUEUED|LEAD|OWNER) \|")),
+          "relay": ("docs/RELAY_LEDGER.md", re.compile(r"^\|\s*`([^`]+)`"), re.compile(r"\| OPEN \|"))}
+-CEILING = {"point": 73, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
++CEILING = {"point": 72, "relay": 60}                      # as found on 2026-12-26, for Review 98 (three relays: Review 74); lower it when they are worked off
+ LIVES = 21                                                 # days, as in point_debt.py
+ STAMP = re.compile(r"ESCALATED\(\s*(\d{4}-\d{2}-\d{2})([^)]*)\)")
+ 
+diff --git a/tests/test_the_ledgers_arcs_declare.py b/tests/test_the_ledgers_arcs_declare.py
+new file mode 100644
+index 000000000..4a3824de3
+--- /dev/null
++++ b/tests/test_the_ledgers_arcs_declare.py
+@@ -0,0 +1,66 @@
++"""P-516, 2026-12-26: an arc that makes an identification says so in its verdict file.
++
++Two rules, each from one side.  (1) A row of docs/IDENTIFICATION_LEDGER.md from I-31 on names its arcs in its source cell; each of them that has the field declares the row.
++The rows before are of the days when the rule was made, and name where a thing was found or refuted as often as where it was made.  (2) An arc whose own table has a line
++`identification` graded UNEARNED declares one.  A rule on the bare word was tried on the whole record and left: it named some 35 pages that only speak of one."""
++import json
++import pathlib
++import re
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++WHY_NOT = {"B1647": "a review", "B1648": "it mends the sentences of other arcs", "B1650": "it verifies a seat's notes", "B1652": "it compiles a verdict on the frames of others",
++           "B1655": "main's audit of its negatives, which found that the rows were missing"}
++NONE_MADE = {"B1815": "the law of a walk", "B1816": "a volume"}                             # of P-516's fifteen, read for it
++
++
++def declared(root=ROOT):
++    out = {}
++    for f in (root / "frontier").glob("B*/arc_verdict.json"):
++        d = json.loads(f.read_text(encoding="utf-8"))
++        if "identifications" in d: out[f.parent.name.split("_")[0]] = {i["row"] if isinstance(i, dict) else i for i in d["identifications"]}
++    return out
++
++
++def named_by_the_ledger(text, first=31):
++    """{row: the arcs in its source cell}, a range B1644-B1658 or B1615-B1618 written out"""
++    out = {}
++    for line in text.splitlines():
++        m = re.match(r"\| I-(\d+) \|", line)
++        if not m or int(m.group(1)) < first: continue
++        c = [x.strip() for x in re.split(r"(?<!\\)\|", line)][1:-1]; k = next(i for i, x in enumerate(c) if x.replace("*", "") in ("EARNED", "REFUTED", "UNEARNED"))
++        out["I-" + m.group(1)] = {"B%d" % n for a, b in re.findall(r"\bB(\d+)(?:[\u2013-]B(\d+))?\b", c[k + 1]) for n in range(int(a), int(b or a) + 1)}
++    return out
++
++
++def silent(rows, has):
++    return sorted((a, r) for r, arcs in rows.items() for a in arcs if a in has and r not in has[a] and a not in WHY_NOT)
++
++
++def test_each_arc_that_a_row_names_declares_the_row():
++    text = (ROOT / "docs" / "IDENTIFICATION_LEDGER.md").read_text(encoding="utf-8"); rows, has = named_by_the_ledger(text), declared()
++    assert len(rows) >= 7 and {"B1616", "B1617"} <= rows["I-31"] and "B1657" in rows["I-33"]
++    assert silent(rows, has) == []
++    assert all(has[a] == set() for a in WHY_NOT), "an arc on the list of exceptions declares one: take it off the list"
++    bare = dict(has, B1656=set()); assert ("B1656", "I-32") in silent(rows, bare)                       # planted
++
++
++def test_the_fifteen_of_p516():
++    has = declared()
++    for n in list(range(1806, 1818)) + [1821, 1822, 1823]: assert bool(has["B%d" % n]) != ("B%d" % n in NONE_MADE), n
++    assert has["B1812"] == {"I-13"}
++
++
++CARD = re.compile(r"^\|\s*\**identifications?\**\s*\|.*\|[^|]*\bUNEARNED\b[^|]*\|\s*$", re.I | re.M)
++
++
++def test_an_arc_whose_own_table_grades_an_identification_unearned_declares_one():
++    assert CARD.search("| identification | the word as a monodromy | CHOSEN; UNEARNED (the ledger's sense) |")
++    assert not CARD.search("| identification | 7 | none |") and not CARD.search("| the frame | an UNEARNED identification is named | CHOSEN |")
++    has = declared(); seen = []
++    for f in (ROOT / "frontier").glob("B*/arc_verdict.json"):
++        a = f.parent.name.split("_")[0]
++        for page in f.parent.glob("*.md"):
++            for m in CARD.finditer(page.read_text(encoding="utf-8", errors="replace")):
++                if re.search(r"\b(none|no)\s+unearned", m.group(0), re.I): continue
++                seen.append(a); assert has.get(a), (a, page.name, m.group(0)[:120])
++    assert "B1812" in seen
+-- 
+2.43.0
+
