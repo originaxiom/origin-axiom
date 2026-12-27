@@ -1,0 +1,13 @@
+n =  1:   1 histories, the bound is met with equality by 1
+n =  2:   1 histories, the bound is met with equality by 1
+n =  3:   1 histories, the bound is met with equality by 1
+n =  4:   2 histories, the bound is met with equality by 1
+n =  5:   3 histories, the bound is met with equality by 1
+n =  6:   5 histories, the bound is met with equality by 1
+n =  7:   9 histories, the bound is met with equality by 1
+n =  8:  16 histories, the bound is met with equality by 1
+n =  9:  28 histories, the bound is met with equality by 1
+n = 10:  51 histories, the bound is met with equality by 1
+n = 11:  93 histories, the bound is met with equality by 1
+n = 12: 170 histories, the bound is met with equality by 1
+broken: 0 times

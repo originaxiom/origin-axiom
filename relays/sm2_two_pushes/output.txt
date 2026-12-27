@@ -1,0 +1,17 @@
+histories with M up to 50, 100, 150, 200, 235: [6, 25, 75, 189, 339]
+the first ones: [(4, 1, 1, 'l'), (12, 2, 1, 'll'), (20, 3, 1, 'lll'), (28, 4, 1, 'llll'), (36, 5, 1, 'lllll'), (44, 6, 1, 'llllll'), (52, 4, 1, 'llrl'), (52, 7, 1, 'lllllll'), (60, 5, 1, 'lllrl')]
+log of the number up to k against root k: slope 0.474, worst miss 0.121
+log of the number up to k against k: slope 0.020, worst miss 0.097
+log of the number up to k against log k: slope 2.650, worst miss 0.307
+with a power beside: 0.681 root k -1.171 log k +1.796, worst miss 0.0469
+steps of the log for each 1 in root k: [0.338, 0.484, 0.439, 0.501, 0.503, 0.463, 0.548, 0.473, 0.518]
+   K | sum | mean M, with all up to 235, 180 | spread | the cheapest carries | as if so many alike | mean n | with room for a sign
+ 1.00 |    1.000 |   4.00   4.00 |  0.15 | 1.000 |     1.0 |  1.00 | 0.000
+ 0.50 |    1.019 |   4.15   4.15 |  1.10 | 0.982 |     1.0 |  1.02 | 0.018
+ 0.30 |    1.100 |   4.80   4.80 |  2.65 | 0.909 |     1.2 |  1.10 | 0.083
+ 0.20 |    1.253 |   6.03   6.03 |  4.52 | 0.798 |     1.5 |  1.25 | 0.168
+ 0.15 |    1.432 |   7.49   7.49 |  6.43 | 0.698 |     1.9 |  1.43 | 0.232
+ 0.12 |    1.626 |   9.13   9.13 |  8.53 | 0.615 |     2.3 |  1.63 | 0.279
+ 0.10 |    1.833 |  11.00  11.00 | 10.93 | 0.546 |     2.7 |  1.84 | 0.316
+ 0.08 |    2.171 |  14.31  14.30 | 15.12 | 0.461 |     3.4 |  2.20 | 0.360
+ 0.06 |    2.837 |  21.49  21.41 | 23.57 | 0.353 |     4.9 |  2.89 | 0.418
