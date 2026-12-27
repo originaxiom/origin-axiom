@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M203
+read: M204
 state: ONE PATCH: docs/handoffs/BUILDER_TO_MAIN_2026-12-27_CORRECTIONS_THAT_HAD_NOT_TRAVELLED (P-804, P-821), on P-516's, which is landed; 67 gates green and none red. AND A PAGE FOR ITSELF, relays/advisor_2026-12-27_without_the_closing/WITHOUT_THE_CLOSING.md: *what is lost without the closing?* Not the hand: one constant wave keeps it, with no special point. The three goes (one is left, or none if line 10 is a sign), and with the sign of line 13 Q and L lose their hand, so that the sums do not vanish; and there is no gap. Proved but for two counts; three programs, with a control that says three on 405 closed cases. Read by nobody. A_HOME and WHICH_HISTORY are corrected as M202 says
-on: the plate for B2123, drawn, its patch comes next
+on: two plates, for B2123 and B2124, in their round on 5e2e238dc. *And a thought on P-974, beside the page on the closing* (PLUS_OR_MINUS.md): with both signs, one for each hand; a likeness so far, with what would show it wrong
 needs: nothing; a hostile reading of the page is welcome, of theorem 2 and of what counts as a wave on the thin end first of all
-next push: the plate
+next push: the two plates
 
 # cld-advisor — status
 

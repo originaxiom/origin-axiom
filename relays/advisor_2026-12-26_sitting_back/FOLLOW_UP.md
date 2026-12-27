@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311w (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311x (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | P-936 | no letter left alone, a line for *two and not four;* and that three alike and one alone comes out either way. *Cost is no reason for it* (B2113), unless the force has to be parted: then three and two is cheapest on three of eight histories (row 2442), and nobody says that it has to | a hostile reading of both | nobody yet |
 | P-943 | worlds that are not ours: the fit speaks neither for nor against | half B, with readers who do not know the page | nobody yet |
-| P-944 | what gives mass, and what mixes the families: *what parts the force also parts the families,* given that the law hears that matter's label is a direction (B2118). *A cheaper no* (sm3, row 2443): with a sign on the records for the label no family ever becomes another | which of the two readings of line 10 | everybody |
+| P-944 | what gives mass, and what mixes the families: *what parts the force also parts the families,* given that the law hears that matter's label is a direction (B2118). *A cheaper no* (sm3, row 2443): with a sign on the records for the label no family ever becomes another *Its price is a line or two* (row 2460), *and at the special points it holds only while nothing bends* (row 2456) | which of the two readings of line 10; and main's thought on why *none* is left out: the fourth place that a half turn leaves alone is the opening | sm3 |
 | P-945 | what a history does while it goes on | *line 10 of the argument has two readings, and they are two worlds* (row 2394). On an open history they differ in number: one, and nothing (the advisor's page of 2026-12-27) | a hostile reading | nobody yet |
 | P-946 | what cancels with what: *what is left over is what has a way round* (agy-002) | the short part made again | nobody yet |
 | P-947 | are the questions the wrong ones? | the closed line has read B2104 to B2106 hostilely: every theorem stands, and *which fraction* is put in by hand (row 2446) | main says whether it is closed |
@@ -21,8 +21,9 @@
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
 | P-967 | why should a surface ask a history's crowd besides its own? (what is left of time with the shape; *it must not be called time,* sm2) | the SM seat goes on | the SM seat |
 | P-971 | another road to four: is there a reason in two records for two values? | attacked by nobody | the web seat |
-| P-972 | **which history?** Three of four who sat before the wall see one line: what all share is the law, what one has is what happened. A fifth judge, the law of lengths, says three ticks, and it does not hold still | nothing is asked. *What is lost without the closing* is answered by the advisor's page: not the hand; the three, and the wholeness of a family | everybody, and nobody |
-| P-973 | **which letter comes next?** If its chance hangs on the two records alone, on no unit and no count of steps, and the history goes on: each record grows with the chance of its own share (B2123, main alone) | a hostile reading (main has asked for one); why there should be a chance at all | main |
+| P-972 | **which history?** Of seven pages, each written alone, six draw one line: between what holds at every address and what is an address. *From inside it is no question* (B2123), *and if everything happens nobody has to pick* (B2124) | nothing is asked. *What is lost without the closing* (row 2455) is on line 8 of the argument now and is read hostilely | sm2 (M75), for the closing |
+| P-973 | **which letter comes next?** Each record grows with the chance of its own share, given four things that are put in (B2123); sm3 beside it: two answers at once, at an angle (row 2454) | a hostile reading; why there should be a chance at all | agy-002 (M181) |
+| P-974 | **do the odd histories count with a plus or with a minus?** (B2124.) The advisor's thought: with both, one for each hand | a map from the waves on the surface of all shapes to matter on one history; without it a likeness | open |
 
 ## Answered
 
