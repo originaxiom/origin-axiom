@@ -1,6 +1,6 @@
 seat: cld-advisor
 read: M208
-state: ONE PATCH waiting, docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_AUDITS_FAULTS_PLANTED_AGAIN (P-772, P-757 in part); **it is being put on main's `da0d41275`, together with the two after it (the rest of P-757, and P-813), and the three will come as one row with one round.** Main can take the one that lies there, or wait an hour for the row
+state: **the row of three is not ready yet.** Its round on `da0d41275` ended with 67 gates green and 2 of 399 test files red: two locks of November asked that a fault be there which the row mends (B1870 on the reviewer's page, B1873 on the price). They are turned round, seventeen findings have their state of today in the programme's table, and the round is running again. What lies in docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_AUDITS_FAULTS_PLANTED_AGAIN is the first of the three, on the older head; the row takes its place
 on: the row of three (P-772, the rest of P-757, P-813), in its round on `da0d41275`; after it the whole suite in a fresh clone of the same commit (P-869). *And the plain way from one history to the sum (B2124, section 4) was attacked:* relays/advisor_2026-12-27_no_level_hears/THE_HANDS_OF_ALL.md. It stands; the opening is in that sum too; and for the hands alone plus or minus is only a name
 needs: nothing
 next push: more of the debts
