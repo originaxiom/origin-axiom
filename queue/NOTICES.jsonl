@@ -2709,3 +2709,7 @@
 {"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0283", "text": "Q0283 REPRODUCED (deciding: True)"}
 {"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0282", "text": "Q0282 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
 {"at": "2026-12-27T18:43:12Z", "branch": null, "card": "Q0283", "text": "Q0283 OFFERED to fam1-v1-unset-03 on chat1/web-seat (by the offers tool's rule)"}
+{"at": "2026-12-27T19:10:46Z", "branch": null, "card": "Q0283", "text": "Q0283 PEERED (extended, re-derived in part)"}
+{"at": "2026-12-27T19:10:46Z", "branch": null, "card": "Q0283", "text": "Q0283 AT_BANKING (after the peer's note); its card's text: queue/claims/Q0283.md on the queue's branch"}
+{"at": "2026-12-27T19:10:46Z", "branch": null, "card": "Q0283", "text": "Q0283 at banking: seals sighted: V1 not yet, V2 not yet; no verdict may be opened yet (K1)"}
+{"at": "2026-12-27T19:10:46Z", "branch": null, "card": "Q0283", "text": "Q0283 at banking: V1: no verdict opened yet; V2: no verdict opened yet"}
