@@ -1,7 +1,7 @@
 seat: cld-advisor
 read: M206
 state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-27_EVERY_LINE_OF_THE_HISTORY (P-812); its list ended with 67 gates green and none red. **All of this seat's faults of November were planted again (79 cases):** ten kinds that still passed are refused in a patch that is in its round now (P-772, and P-757 in part). Two rules of this seat's own of November are given up, since the record shows that they would have stood in the way of honest work
-on: P-757, the findings of the audit that are not about gates, read again on today's pages; about half are mended since
+on: the audit of November is read to its end: relays/advisor_2026-11-10_audit/REAUDIT_8_2026-12-27.md, a verdict on each of the 73 findings; its patch comes after the one that is in its round. Three things in it are for main: what the ignored folder audit/ holds that a result rests on; two sentences of GENESIS that are behind (53 of 57 links; the price is 4 + 10 = 14); the name of one page of the paper
 needs: nothing
 next push: more of the debts
 
