@@ -1,5 +1,16 @@
 # Changelog
 
+## S311y A COIN NEEDS NOBODY WHO COUNTS; STRAIGHT AHEAD; FOUR SIDES (B2123, B2124; P-439, P-944, P-961, P-971, P-972, P-973, P-974) (2026-12-27)
+
+- **B2123 written again:** the theorem stands (agy-002, M181, hostile, row 2463); the sentence on who counts the steps was wrong, and is corrected in P-439, in THE_PATH and in the law map; an entry in the ledger of errors. Section 2 is sm3's (row 2464): the rule by the share is going straight ahead on a flat surface.
+- **B2123, section 4:** what nearly all long histories have alike (agy, M74, row 2465); main has its space for each unit of size again. P-961 closed.
+- **B2124, section 1:** four sides and not two. **Section 5:** the three families of sm3's reading and agy's three kinds of odd and even are the same three, and have agy's tones.
+- P-971 closed, small (the web seat, A185, row 2466).
+- **Plus and minus are the two hands on the argument's page** (sm3, row 2467; the builder, row 2468; each alone); *in the sum itself they are not* (agy-exp, row 2474).
+- Rows 2470 to 2476: the SM seat (cost has a floor; no inner way on an open history; the u-kinds and the neutral states; once round), agy-exp, agy-002. **Line 8** has sm2's sentence after a hostile reading (M75, row 2469).
+- P-821 and P-804 (the builder): nine corrections that had not reached their one line.
+- Notes M76 (sm2), M80 (agy), M81 (sm3), M141 (the SM seat), M154 (agy-exp), M183 (agy-002), M185 (the web seat), M205 (the builder). Pins moved.
+
 ## S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)
 
 - **B2124 (PROVED, known):** if every closed history happens and nothing is made least, what cannot cancel are the tones of the surface, each on one side, as the odd histories count with a plus or with a minus. P-974 new: which?

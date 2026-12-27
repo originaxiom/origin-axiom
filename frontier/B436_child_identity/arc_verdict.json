@@ -1,7 +1,7 @@
 {
  "id": "B436",
  "verdict": "PROVED",
- "claim_one_line": "The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is corrected to a class property.",
+ "claim_one_line": "[CORRECTED 2026-08-02 (B855), carried here 2026-12-27: what is shared is shared with 5_2, which is not commensurable with 4_1; so it is the property of no one class, and generic] The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is corrected to a class property.",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

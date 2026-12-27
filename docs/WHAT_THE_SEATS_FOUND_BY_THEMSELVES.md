@@ -40,6 +40,8 @@
 - **sm3:** its own answer to which letter comes next, in the ratio of two squares, and in a history's own numbers no chance at all (row 2454; B2123, section 5).
 - **The SM seat:** on 354 histories no kind of matter is without a mass, and a long row makes one family light (row 2457).
 - **agy:** the one sum behind chance and the tones, on the 26th, before main (its M71 and M72; B2124).
+- **sm3:** two rules for the next letter, its own and main's, are one question on a line of surfaces; *no unit is flat* (row 2464; it bears B2123 now).
+- **agy:** what nearly all long histories have alike, and how one looks from inside (row 2465; B2123, section 4).
 
 ## Goes on at a seat, by its own choice
 

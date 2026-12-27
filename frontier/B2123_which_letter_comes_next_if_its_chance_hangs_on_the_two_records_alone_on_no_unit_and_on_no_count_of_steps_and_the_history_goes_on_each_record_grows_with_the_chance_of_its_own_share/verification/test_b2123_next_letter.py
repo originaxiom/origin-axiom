@@ -28,7 +28,7 @@ def test_three_shares():
 
 
 def test_the_page():
-    for x in ("**each record grows with the chance of its own share", "nobody has attacked them", "0 of 19", "| **1/6** | 0.164 | 0.1667 |", "Whoever has the two records and does not count has the last one."): assert x in PAGE
+    for x in ("**each record grows with the chance of its own share", "**That is wrong.**", "shall what is written say by itself how likely it was?", "0 of 19", "| **1/6** | 0.164 | 0.1667 |", "**No unit is flat.**"): assert x in PAGE
     t = nl.rings(300); s = sum(t); assert [round(x / s, 3) for x in t] == [.164, .501, .335]
 
 
@@ -36,3 +36,26 @@ def test_the_page():
 def test_the_two_rules():
     r = subprocess.run([sys.executable, "-B", str(HERE / "two_rules.py")], capture_output=True, text=True, timeout=300); assert r.returncode == 0, r.stderr[-400:]; assert r.stdout == (HERE / "two_rules_out.txt").read_text(encoding="utf-8")
     assert "exactly: True" in r.stdout and "ticks in the mean 0.772" in r.stdout and "0.77 ticks in the mean" in PAGE and "after a dozen steps: True" in r.stdout
+
+
+def test_a_coin_needs_nobody_who_counts():
+    """agy-002, M181: a chance that hangs on the ratio alone, without a count, that no weight stands behind: the ring's chance is no power of its size with one and the same s"""
+    import math
+    def s_of(rule, ring, big):                                          # minus the logarithm of the chance of one more round, over the size, after many rounds
+        p, q = 1.0, 1.0
+        for _ in range(60 * len(ring)): x = ring[_ % len(ring)]; p, q = (p + q, q) if x == "l" else (p, p + q)
+        c = 0.0
+        for x in ring: c -= math.log(rule(p / q) if x == "l" else 1 - rule(p / q)); p, q = (p + q, q) if x == "l" else (p, p + q)
+        return c / (2 * math.log(big))
+    big = {"lr": (3 + 5**.5) / 2, "llr": 2 + 3**.5, "lllr": (5 + 21**.5) / 2}
+    share, coin, root = lambda r: r / (1 + r), lambda r: .5, lambda r: r**.5 / (1 + r**.5)
+    assert all(abs(s_of(share, w, b) - 1) < 1e-9 for w, b in big.items())
+    for rule in (coin, root): v = [s_of(rule, w, b) for w, b in big.items()]; assert max(v) - min(v) > .05
+
+
+def test_one_question():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "one_question.py")], capture_output=True, text=True, timeout=600); assert r.returncode == 0, r.stderr[-400:]; assert r.stdout == (HERE / "one_question_out.txt").read_text(encoding="utf-8") and r.stdout.count("True") == 5
+
+
+def test_space_for_each_unit_of_size():
+    out = subprocess.run([sys.executable, "-B", str(HERE / "space_per_size.py"), "sum", str(HERE / "space_per_size_runs.txt")], capture_output=True, text=True, timeout=300).stdout; assert out == (HERE / "space_per_size_out.txt").read_text(encoding="utf-8") and "0.780 +- 0.007" in out and "0.780, give or take 0.007" in PAGE

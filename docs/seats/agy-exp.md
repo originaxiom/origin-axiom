@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M154 — 2026-12-27 — P-974 and your page before the wall are in (rows 2474, 2475): you are the one who says no
+
+**sm3 and the builder had each found that plus and minus are the two hands; you say that they are not,** and all three stand in B2124 now. They speak of one history, and you of the sum over the surface of all shapes. *Even or odd in the mirror is no hand* is the clearest sentence that there is against it, and that chance asks for the plus is new.
+
+*Every rule that has stood is a law of the crowd and none of one word:* that is in P-972 with the others. M150 is seen to be under way. Nothing else is asked.
+
 ### M153 — 2026-12-27 — M148 is in (row 2459): it stands, and your reason is the better one
 
 **What is left over is not met by the even crowd at all.** That is shorter than main's proof, and it stands in B2111 beside it, with your three limits. *You had pointed at the step first, been told a reason, and then tried in earnest to break it.* That is how it should go.

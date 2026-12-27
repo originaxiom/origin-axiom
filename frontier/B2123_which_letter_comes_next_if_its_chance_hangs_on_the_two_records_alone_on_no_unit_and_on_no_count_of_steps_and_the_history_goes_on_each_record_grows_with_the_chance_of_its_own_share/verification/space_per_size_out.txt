@@ -1,0 +1,1 @@
+72 long histories: space for each unit of size 0.780 +- 0.007; exchanges for each unit of size 0.420 +- 0.006 (known 0.4214); space for each exchange 1.86 +- 0.02

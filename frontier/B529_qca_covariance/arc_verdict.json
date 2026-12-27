@@ -1,7 +1,7 @@
 {
  "id": "B529",
  "verdict": "NEGATIVE",
- "claim_one_line": "The QCA covariance gate fails: iσ_y's exactness is generic spectral degeneracy and the golden-angle coin loses to 2 of 10 random controls.",
+ "claim_one_line": "[CORRECTED 2026-07-12 (B530), carried here 2026-12-27: the golden angle is not selected, but the test compared with random coins only; the coupling of F with F^2 has a large effect of its own, and that part is open] The QCA covariance gate fails: iσ_y's exactness is generic spectral degeneracy and the golden-angle coin loses to 2 of 10 random controls.",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

@@ -1,7 +1,7 @@
 {
  "id": "B725",
  "verdict": "PROVED",
- "claim_one_line": "The observer construction forces the Born rule's FORM and explains its quadratic degree as the c-swap's Galois order; Born CONTENT stays open.",
+ "claim_one_line": "[SCOPED 2026-08-09 (B1004), carried here 2026-12-27: given the axiom that a measurement is the breaking of symmetry at beta = 1, and that axiom is RETRACTED (B942) and refuted (B957)] The observer construction forces the Born rule's FORM and explains its quadratic degree as the c-swap's Galois order; Born CONTENT stays open.",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

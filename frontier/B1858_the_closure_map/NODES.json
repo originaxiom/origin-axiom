@@ -5029,30 +5029,6 @@
   "weave_or_thread": "n/a"
  },
  {
-  "id": "P:804",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "what the web seat's check of main's corrections found: six paragraphs that state the freedom ledger's zero with no correction beside it, two sweeps that miss shapes it planted, and a wrong count in B1675's sentence.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-804 — "
-   ]
-  ],
-  "rows": [
-   "P-804"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 15,
-  "debt_class": "added on 2026-11-11 (S306p)",
-  "rows_live": {
-   "P-804": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
   "id": "P:808",
   "layer": "15 debts",
   "kind": "debt",
@@ -5069,7 +5045,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 16,
+  "rank": 15,
   "debt_class": "added on 2026-11-11 (S306p)",
   "rows_live": {
    "P-808": "QUEUED"
@@ -5093,7 +5069,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 17,
+  "rank": 16,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-812": "QUEUED"
@@ -5117,7 +5093,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 18,
+  "rank": 17,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-813": "QUEUED"
@@ -5141,34 +5117,10 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 19,
+  "rank": 18,
   "debt_class": "added on 2026-11-12 (S306p)",
   "rows_live": {
    "P-820": "QUEUED"
-  },
-  "weave_or_thread": "n/a"
- },
- {
-  "id": "P:821",
-  "layer": "15 debts",
-  "kind": "debt",
-  "grade": "DEBT",
-  "text": "by the seat's count 27 verdict files carry no mark of a correction that their findings page carries; the verdict lines are what the front door and the paper's pages show.",
-  "pins": [
-   [
-    "docs/POINT_REGISTER.md",
-    ". P-821 — "
-   ]
-  ],
-  "rows": [
-   "P-821"
-  ],
-  "arcs": [],
-  "note": "",
-  "rank": 20,
-  "debt_class": "added on 2026-11-12 (S306p)",
-  "rows_live": {
-   "P-821": "QUEUED"
   },
   "weave_or_thread": "n/a"
  },
@@ -5261,7 +5213,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 21,
+  "rank": 19,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"

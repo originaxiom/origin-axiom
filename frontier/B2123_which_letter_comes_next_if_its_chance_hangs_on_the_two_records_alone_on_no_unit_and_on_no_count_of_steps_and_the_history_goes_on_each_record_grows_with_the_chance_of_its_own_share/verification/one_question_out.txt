@@ -1,0 +1,7 @@
+angle left 0.1 of a full turn: handed on whole through eight letters, to one in 1e40: True
+angle left 0.5 of a full turn: handed on whole through eight letters, to one in 1e40: True
+angle left 0.9 of a full turn: handed on whole through eight letters, to one in 1e40: True
+angle left 0.999 of a full turn: handed on whole through eight letters, to one in 1e40: True
+next to nothing left, as sm3's squares: True
+next to a full turn, as the share of the lengths, after twelve letters: off by 7.0e-11
+ticks before the endless row, in the mean: 0.0001: 0.74, 0.5: 0.79, 0.9: 1.25, 0.99: 2.13

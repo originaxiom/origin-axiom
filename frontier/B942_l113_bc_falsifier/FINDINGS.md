@@ -90,7 +90,7 @@ symmetry breaking at β = 1 **is** the pole of ζ_K at s = 1. Computed:
 | 10⁻¹⁰ | 0.604599788135 |
 
 against the class-number formula 2πh/(w√|d|) = 2π/(6√3) = **0.604599788078** — agreement
-to 6 × 10⁻¹¹. A finite level (m004 is congruence at (2)³ = (8), image order 2560 —
+to 6 × 10⁻¹¹. A finite level (m004 is congruence at (2)³ = (8) [CORRECTED 2026-11-11, said here as well 2026-12-27: the congruence level is (4); see this page's note below], image order 2560 —
 B734/B736) has a **finite** Dirichlet sum for a partition function: entire, no pole,
 **no phase transition, therefore no SSB.** The object cannot host the system at any
 finite level; the transition is an artifact of the infinite tower.

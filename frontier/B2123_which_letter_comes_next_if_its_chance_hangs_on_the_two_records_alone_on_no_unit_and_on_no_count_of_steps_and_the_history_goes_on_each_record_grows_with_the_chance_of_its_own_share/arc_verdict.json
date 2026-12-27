@@ -13,7 +13,11 @@
  "cites_seat": [
   "sm3's question before the wall, which letter comes next (row 2448, P-973)",
   "sm3's plainer reading of the three (row 2443), for the count of families in section 3",
-  "sm3's own answer, with a unit and by two squares (row 2454), section 5"
+  "sm3's own answer, with a unit and by two squares (row 2454), section 5",
+  "agy-002's hostile reading (M181, row 2463): five places of the proof, two premises and not one, and the sentence on the clock, which was wrong",
+  "sm3's one question on a line of surfaces (row 2464), section 2",
+  "agy's M74 on what nearly all long histories have alike (row 2465), section 4",
+  "the web seat's A184 (row 2453), section 5"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -22,22 +26,22 @@
   "frame": "two records and the two moves, seen from inside a history: no list of histories, no count of steps",
   "object": "the chance of the next letter",
   "reach": "class",
-  "hypotheses": "that there is a chance; that it is the ratio of a weight after and before, the weight a continuous positive function of the two records; that no unit enters; for the uniqueness, that it is not sure that the history ends by doing the same for ever; the spread of closed histories over remainders is known mathematics, counted here up to a trace of 4,500"
+  "hypotheses": "that there is a chance; that how likely a stretch was is the ratio of a weight after and before; that this weight is a continuous positive function of the two records; that no unit enters; for the uniqueness, that it is not sure that the history ends by doing the same for ever; or, by section 2, that one goes straight ahead on a flat surface; the spread of closed histories over remainders is known mathematics, counted here up to a trace of 4,500, and again by agy-002"
  },
- "claim_one_line": "WHICH LETTER COMES NEXT: IF THE CHANCE HANGS ON THE TWO RECORDS ALONE, ON NO UNIT AND ON NO COUNT OF STEPS, AND THE HISTORY GOES ON, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): a weight on pairs of records that changes little where they do, whose ratios are the chances and which knows no unit, changes with the unit like the power -2s; there is none for s below one, for s above one it is sure that the history in the end does the same thing for ever, and for s = 1 there is just one, one over the product of the two records, under which the history never stops changing; so the chance of a stretch of history is the product of the records before over that after, a closed history is gone round once more with the chance e to the minus its size, each time, and what has gone on for k steps goes on for k more with a chance of about a half; of the line of counting rules of B1813 it is the only one that needs nobody who counts the steps; counted by size one closed odd history in six keeps all three signs on the records, one in two keeps one and one in three none; the mathematics is known (Gauss, Lewis), the use is new here, and nobody has attacked it yet.",
+ "claim_one_line": "WHICH LETTER COMES NEXT: IF THE RECORDS ARE TO SAY BY THEMSELVES HOW LIKELY THEIR HISTORY WAS, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): if how likely a stretch of history was can be read off the two records before and after, as a weight that changes little where they do, and no unit enters, the weight changes with the unit like the power -2s; there is none for s below one, for s above one it is sure that the history in the end does the same thing for ever, and for s = 1 there is just one, one over the product of the two records, under which the history never stops changing; other rules that hang on the ratio of the records alone, a coin and all of B1813's among them, need no count of steps either, but under them the records do not say how likely the past was (agy-002; this arc had said that whoever does not count the steps has the share, and that was wrong); the same rule comes to whoever goes straight ahead from a point of a flat surface, no direction liked better, and on a curved surface with a hole it is a chance by the squares of two traces, and a history stops (sm3); nearly all long histories so drawn look alike from inside (agy), and by size one closed odd history in six keeps all three signs on the records, one in two keeps one, one in three none; the mathematics is known, the use is new.",
  "weave_or_thread": "weave (all histories, seen from inside any one of them)",
  "labels": [
   {
    "label": "FORCED",
    "for": "any comparable object",
    "of": "that each record grows with the chance of its share",
-   "scope": "a weight that is a continuous function of the two records and knows no unit, on a history that goes on",
+   "scope": "a weight that is a continuous function of the two records, whose ratios are the chances of whole stretches, and knows no unit, on a history that goes on",
    "by": "theorem 1"
   },
   {
    "label": "CHOSEN",
-   "of": "that there is a chance and that it is the ratio of such a weight",
-   "scope": "the whole page",
+   "of": "that the records are to say by themselves how likely their history was",
+   "scope": "the whole page but section 2",
    "by": "what is put in"
   }
  ]

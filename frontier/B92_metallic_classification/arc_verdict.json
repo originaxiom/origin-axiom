@@ -1,7 +1,7 @@
 {
  "id": "B92",
  "verdict": "PROVED",
- "claim_one_line": "Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metric.",
+ "claim_one_line": "[CORRECTED 2026-06-15 (this page), carried here 2026-12-27: the period cuts out the discriminants m^2 + 4, and not one class for each m; from m = 4 on there can be more than one (two at m = 4)] Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metric.",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

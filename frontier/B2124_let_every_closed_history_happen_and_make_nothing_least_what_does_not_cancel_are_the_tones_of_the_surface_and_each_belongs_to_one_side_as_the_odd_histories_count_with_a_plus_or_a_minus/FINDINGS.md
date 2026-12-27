@@ -11,7 +11,7 @@ Four judges had been asked for the best history, and each ran to an edge (P-972)
 ## What is put in
 
 - All closed histories of the two moves, each once; the even ones, and the odd ones, in which the two records have changed places once more by the end.
-- Each is given the root of its chance. *(The chance that a closed history goes round once more is e to the minus its size, B2123.)* And as many places to begin as it is long.
+- Each is given the root of its chance. *(The chance that a closed history goes round once more is, after some rounds, e to the minus its size; B2123.)* And as many places to begin as it is long.
 - Each turns: with a pitch r it stands at the angle r times its size. All are added.
 - *Not put in:* a history that is better than others, a cost, a least.
 
@@ -36,6 +36,19 @@ Nearly everything cancels. What does not, stands high at certain pitches and now
 
 - **The opening is heard on the side of the plus alone:** the broad hills at 7.07, 10.51, 12.51 and on are half the zeros of Riemann's zeta (known). *With a minus nothing comes from it.*
 
+### There are four sides, and not two *(an hour later)*
+
+This page had said that one yes or no is left open. **There are two.** An add can count with a minus just as an exchange can. *More signs there are not,* as long as what is done one after the other is counted one after the other, for the moves with the exchange have just these four (known). `verification/sides_and_families.py`:
+
+| an add | an exchange | the lowest tones | |
+|---|---|---|---|
+| plus | plus | 13.78, 17.74, 19.42 | the opening is heard, and the constant wave is here, which is chance |
+| plus | **minus** | 9.53, 12.17, 14.36, 16.14 | nothing of the opening |
+| **minus** | plus | 3.70, 6.62, 8.52, 9.94 | nothing of the opening |
+| **minus** | **minus** | 5.88, 8.04, 9.86, 11.49 | nothing of the opening |
+
+*The lowest of the last two are agy's,* for one of its three kinds (3.7033 and 5.8794; M72). **So chance and the opening go together, and they are on one side of four.**
+
 ## 2. It is one sum with the rule for the next letter
 
 The sum on which B2123 hangs, over k from 1 of (x + k)^(-2 s) t(1/(x + k)), gives something back as it is or with the other sign for certain s only. *At s = 1 it gives 1/(1 + x) back: that is the rule by the share.* At s = 1/2 + i r it does so for the tones, with a plus or a minus as in the table. So chance and the tones are solutions of one equation. **The one that is above nothing everywhere is chance. The others change their sign, and they are what is left when everything happens.**
@@ -44,7 +57,7 @@ The sum on which B2123 hangs, over k from 1 of (x + k)^(-2 s) t(1/(x + k)), give
 
 ## 3. It does not hang on how one counts
 
-Main had expected that a coin for each letter would spoil it, since by B2123 a coin needs somebody who counts the steps. **It does not.** With every letter evens, and the root of that, the same tones come out at nearly the same pitches: with all words of up to 22 letters 9.53, 12.18, 13.78, 14.35, 16.15, 16.63, 17.75 and 19.46, and 18.20 faintly. *So they are in the histories, and not in the counting.* (Why nearly: how many letters a history has and how large it is go nearly together, so that the one weight only moves the solutions a little to one side.)
+Main had expected that a coin for each letter would spoil it, since the coin is another rule than the share. **It does not.** With every letter evens, and the root of that, the same tones come out at nearly the same pitches: with all words of up to 22 letters 9.53, 12.18, 13.78, 14.35, 16.15, 16.63, 17.75 and 19.46, and 18.20 faintly. *So they are in the histories, and not in the counting.* (Why nearly: how many letters a history has and how large it is go nearly together, so that the one weight only moves the solutions a little to one side.)
 
 **And with no weight at all.** agy-002 has begun a campaign of its own on the author's question the same night (row 2461). It had added all words of up to 14 letters, each once and none weighed, and had found nothing above the noise. *It had cut them off hard.* If the end is soft the eight highest places are tones, 9.53, 12.21, 13.77, 14.4, 16.25, 16.56, 17.86 and 19.45 with words of up to 18 letters, and they stand out the more the more letters are let in. **So each happens once, nothing is weighed, and there they are.**
 
@@ -52,8 +65,14 @@ Main had expected that a coin for each letter would spoil it, since by B2123 a c
 
 1. **Least is what one sees, and not what is done.** Where everything happens and turns, what is left often looks as if something had been made least. *That is known from books too; here it says why the judges of P-972 had no answer: they were asked for the cause, and it is a trace.*
 2. **What stays is what comes back.** Only closed histories stand in the sum. On a tree on which nothing returns nothing would be left to stand high. *(What is lost of the argument's own matter if a history comes back and its end stays open the builder has worked out: not the hand, but the three and the wholeness of a family; row 2455.)*
-3. **One yes or no is left open, and nobody has been asked about it: do the odd histories count with a plus or with a minus?** Everything that is allowed happens in both cases. In the one the opening is heard, and in the other it is not. On the argument's page the odd ones are those that give matter its hand. *Whether it is the same yes or no is not shown.* (P-974)
+3. **Two yes or no's are left open, and nobody has been asked about them: do the odd histories count with a plus or with a minus, and do the adds?** *(Here stood one.)* Everything that is allowed happens in all four cases. In one the opening is heard, and in the three others it is not. *Two seats have answered the first within the hour, each alone (sm3, row 2467; the builder, row 2468):* **it is not the history that has a sign, but the thing that goes round.** On the argument's page a thing that is made of k letters comes back from an odd round with a minus for each letter: the force with a plus, one letter by itself with a minus, and matter with both, an even number of letters for the one hand and an odd number for the other. *So plus and minus are there the two hands, and both are there at once.* On the argument's page the odd ones are those that give matter its hand. *That is said of one history, and here it is the surface of all shapes that is turned over. Nobody has a way from the one to the other, and as long as that is so it is a likeness.* **And agy-exp speaks against it** (row 2474): in this sum the sign says whether a wave is even or odd in the mirror, and that is not a hand. If the sum is to hold chance as well, it has to be the plus. (P-974)
 4. *It takes one wall away, that somebody has to say which history.* It does not hold the lengths of three ticks (B2080): what tears them there is a sum over all ways round as well. And the five, the three, and two letters and not four are put in as before.
+
+## 5. And if each history counts as often as it has families
+
+In the plainer reading of line 10 of the argument matter comes once for each sign on the two records that the history keeps, but for none (sm3; B2118, section 7): three times, once, or not at all. *Count each history that often, and let them all happen.* Then besides the tones of the first two sides others are left: with a minus for an exchange 5.42, 7.22 and 8.27, and with a plus 8.92.
+
+**These are the new tones that agy had found on the 26th for its three kinds of odd and even,** 5.4173, 7.2209, 8.2737 and 8.9229 (M72, row 2404), by another sum, and without a thought of families. *Why it has to be so:* a history moves the three signs among one another, and three things that are moved are one that stays and two that turn. How many signs are kept is one, for what stays, and what agy's kind of two says of the history. **So the three kinds of odd and even and the three families of that reading are the same three.** *It gives none of them a size. It says that a sum over all histories hears them, and at which pitches.*
 
 ## What stands against it
 

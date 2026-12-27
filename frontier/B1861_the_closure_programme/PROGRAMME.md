@@ -7,7 +7,7 @@ that still needs a path is in no package, or if the order of work ignores a depe
 ## 1. The state, in numbers
 
 - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 21 debts (C0) and the map's own eleven groupings.
+  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 19 debts (C0) and the map's own eleven groupings.
 - **43 packages** in 8 waves: not started 23, started 19, done 1.
 - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
 - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
@@ -314,7 +314,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The question:** Can every lock under a banked result fail?
 - **The first step:** the register's ranked debts of this class.
 - **Closed when:** the class is empty.
-- **Debts (3):** P-653, P-808, P-821.
+- **Debts (2):** P-653, P-808.
 - **The audit's findings (10):** L1, L2, L3, L4, L5, L6, L7, L8, L9, L10.
 
 **WP-0.4 — Unverified premises and seat results under banked results** (VERIFY; STARTED; owner: main)
@@ -355,7 +355,6 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The first step:** reproduce each finding on main's own code before anything is changed; then correct in the pattern of B1859: the arc's verdict line, every living page that carries the statement, a lock that recomputes it.
 - **Closed when:** each finding reproduced or refuted on main with evidence; each true one corrected on every surface that carries it, the original text kept with a dated note.
 - **Register:** P-757 (QUEUED).
-- **Debts (1):** P-804.
 - **The audit's findings (13):** E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, E13.
 
 **WP-0.9 — Labels as strong as the content** (DERIVE; NOT STARTED; owner: the advisor seat (cld-advisor) builds, as patches in its relay; main verifies with planted cases the seat has not seen, and lands; the web seat is asked to read it cold)
@@ -841,10 +840,9 @@ feeds every row.
 |---|---|
 | WP-0.1 False or stale statements in foundation and front documents | 4: P-318, P-320, P-589, P-813 |
 | WP-0.2 Debts that bear on current work | 3: P-865, P-869, P-876 |
-| WP-0.3 Checks that cannot fail, instruments and seal claims | 3: P-653, P-808, P-821 |
+| WP-0.3 Checks that cannot fail, instruments and seal claims | 2: P-653, P-808 |
 | WP-0.4 Unverified premises and seat results under banked results | 4: P-135, P-156, P-334, P-571 |
 | WP-0.7 Enforcement that enforces | 5: P-757, P-772, P-812, P-820, P-881 |
-| WP-0.8 Errors in the mathematics or its code | 1: P-804 |
 | WP-0.12 The count as an output, and the map on the desk | 1: P-773 |
 
 ## 7. The certificate

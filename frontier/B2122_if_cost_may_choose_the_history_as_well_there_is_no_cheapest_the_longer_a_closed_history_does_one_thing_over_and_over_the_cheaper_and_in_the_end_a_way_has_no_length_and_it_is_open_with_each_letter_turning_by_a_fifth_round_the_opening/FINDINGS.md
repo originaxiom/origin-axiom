@@ -75,6 +75,8 @@ In the end the way has no length, and the space is open there. *Round the openin
 3. *That one history could turn into another is said by nobody.* It is a comparison, and not something that happens.
 4. Longer rows only. That there is a cheapest one for the argument's sign, or for none, is not shown: long histories without long rows are not looked at.
 
+*[Point 4 has an answer (the SM seat, row 2470; not made again by main): for the argument's sign there is a floor among all odd histories closed without an axis, by the ring where the hole was closed, and so there is a cheapest one, at a fixed size. The curving still counts first.]*
+
 ## Not claimed
 
 That anything in nature is chosen by cost.

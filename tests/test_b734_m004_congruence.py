@@ -187,7 +187,7 @@ def test_every_page_that_stated_level_8_carries_the_correction():
     for rel in CARRIED:
         assert MARK in (ROOT / rel).read_text(encoding="utf-8"), rel
     # and no other page states the old level for this group without the correction in the same file
-    loose = []
+    loose, bare = [], []
     for rel, p in _swept():
         if rel.startswith(HISTORY) or any(h in rel for h in HISTORY):
             continue
@@ -196,6 +196,7 @@ def test_every_page_that_stated_level_8_carries_the_correction():
         except Exception:
             continue
         if MARK in text:
+            bare += [(rel, n) for n in _bare(text)] if not rel.endswith(".json") else []
             continue
         if rel.endswith(".json"):
             try:
@@ -205,6 +206,27 @@ def test_every_page_that_stated_level_8_carries_the_correction():
         if _states_the_old_level(text):
             loose.append(rel)
     assert not loose, loose
+    assert not bare, bare
+
+
+def _bare(text):
+    """P-804, 2026-12-27: the lines at which a paragraph states the old level and the correction is neither in it, nor in the note that follows it, nor at the head of the page.
+    Before, it had only to stand somewhere in the same file, two hundred lines away as well.  The head is the first five lines; a table's rows are one paragraph with their table"""
+    mark = re.compile(re.escape(MARK), re.I); out, at = [], 1
+    if mark.search("\n".join(text.split("\n")[:5])): return out
+    parts = re.split(r"(\n\s*\n)", text)
+    for i in range(0, len(parts), 2):
+        near = parts[i] + (parts[i + 2] if i + 2 < len(parts) else "")
+        if _states_the_old_level(parts[i]) and not mark.search(near): out.append(at)
+        at += parts[i].count("\n") + (parts[i + 1].count("\n") if i + 1 < len(parts) else 0)
+    return out
+
+
+def test_the_correction_stands_where_the_old_level_does():
+    old, far = "m004 is congruence at level (8).", "\n\nx\n\ny\n\nz\n\n"
+    note = "[CORRECTED: %s]" % MARK
+    assert _bare("# a page" + far + old + far + note) == [9] and _bare("# a page" + far + old + far + "w") == [9]           # planted: two hundred lines away it used to do
+    assert not _bare("# a page\n\n> " + note + far + old) and not _bare("# a page" + far + old + " " + note) and not _bare("# a page" + far + old + "\n\n" + note)
 
 
 def _of_a_verdict_file(raw):
@@ -271,9 +293,9 @@ def test_the_sweep_sees_the_shapes_a_second_reading_planted():
     """Of eleven errors a second reading planted against this lock on 2026-11-11 it caught five.  Five of the six it missed are
     seen now: the statement in the foundation and in the claims ledger (two root pages it did not read), the knot written by
     its name in the tables, the group of level (8) with one bracket, and the level as a power with no bracket.  THE SIXTH IS
-    NOT: a statement on the programme's page, which this lock still lists among the records of the audit; and the correction
-    still has only to stand somewhere in the same file, not beside the statement (twenty units in twelve files would need it,
-    counted on that date).  Both are owed."""
+    NOT: a statement on the programme's page, which this lock lists among the records of the audit, because its one row on the
+    level is the audit's own, on this very error.  That the correction has to stand beside the statement is asked since
+    2026-12-27 (`_bare`)."""
     for s in ("The knot 4₁ has a congruence group of level (8).",
               "the figure-eight knot group contains Γ(8) and not Γ(4), so it is congruence at that level",
               "the figure-eight knot group is a congruence subgroup of level 2³",

@@ -494,12 +494,10 @@
   "P-757": "WP-0.7",
   "P-772": "WP-0.7",
   "P-773": "WP-0.12",
-  "P-804": "WP-0.8",
   "P-808": "WP-0.3",
   "P-812": "WP-0.7",
   "P-813": "WP-0.1",
   "P-820": "WP-0.7",
-  "P-821": "WP-0.3",
   "P-865": "WP-0.2",
   "P-869": "WP-0.2",
   "P-876": "WP-0.2",
@@ -2543,8 +2541,7 @@
    "closure_nodes": [],
    "debts": [
     "P-653",
-    "P-808",
-    "P-821"
+    "P-808"
    ],
    "findings": [
     "L1",
@@ -2753,9 +2750,7 @@
     "WP-5.2"
    ],
    "closure_nodes": [],
-   "debts": [
-    "P-804"
-   ],
+   "debts": [],
    "findings": [
     "E1",
     "E2",
@@ -5146,8 +5141,8 @@
   "candidate_frame_joints": 14,
   "conditional_headlines_released_by_closing_one_choice": 0,
   "conditional_results": 19,
-  "debts": 21,
-  "debts_on_the_map_joined_to_nothing": 20,
+  "debts": 19,
+  "debts_on_the_map_joined_to_nothing": 18,
   "exits_by_kind": {
    "ADMITTED": 4,
    "BACK-EDGE NAMED": 6,
@@ -5183,7 +5178,7 @@
   "inputs_with_an_exit_on_the_table": 9,
   "lanes_supplied_inputs": 7,
   "map_dependencies_between_packages": 21,
-  "map_nodes": 216,
+  "map_nodes": 214,
   "nodes_assigned": 136,
   "nodes_needing_a_path": 136,
   "open_choices_under_each_conditional_headline": {
@@ -5230,7 +5225,6 @@
    "WP-0.4",
    "WP-0.5",
    "WP-0.7",
-   "WP-0.8",
    "WP-0.9"
   ],
   "present_inputs": 66,

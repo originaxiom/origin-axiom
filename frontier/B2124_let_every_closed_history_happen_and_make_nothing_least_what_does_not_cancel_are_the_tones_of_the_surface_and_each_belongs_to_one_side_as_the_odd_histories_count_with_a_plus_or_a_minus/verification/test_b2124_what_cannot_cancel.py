@@ -31,4 +31,12 @@ def test_one_sum():
 
 def test_the_page():
     L = (HERE / "large_runs_out.txt").read_text(encoding="utf-8"); assert "[13.78, 17.74, 19.42]" in L and "[9.53, 12.17, 14.36, 16.13, 16.65, 18.18, 19.49]" in L
-    for x in ("nobody has attacked it", "0 of 19", "It is agy's.", "do the odd histories count with a plus or with a minus?", "| 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47 |"): assert x in PAGE, x
+    for x in ("nobody has attacked it", "0 of 19", "It is agy's.", "do the odd histories count with a plus or with a minus, and do the adds?", "| 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47 |"): assert x in PAGE, x
+
+
+
+def test_four_sides_and_the_families():
+    """agy's numbers for its kinds (M72), by the closed histories themselves"""
+    out = run("sides_and_families.py", "1500"); assert out == (HERE / "sides_and_families_out.txt").read_text(encoding="utf-8"); L = [eval(l.split(": ")[1]) for l in out.splitlines()]
+    assert abs(L[2][0] - 3.7033) < .02 and abs(L[3][0] - 5.8794) < .02 and all(min(abs(x - y) for y in L[5]) < .02 for x in (5.4173, 7.2209, 8.2737)) and min(abs(x - 8.9229) for x in L[4]) < .02
+    assert "| **minus** | plus | 3.70, 6.62, 8.52, 9.94 |" in PAGE and "the same three" in PAGE

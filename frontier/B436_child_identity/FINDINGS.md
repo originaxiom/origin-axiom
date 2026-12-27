@@ -4,6 +4,8 @@
 exact numbers stand; the "special field" reading is refined — the −283 field is a
 commensurability-class property shared with 5₂(5,1), not figure-eight-unique. Firewalled.**
 
+> *[CORRECTED 2026-08-02 (B855), said here 2026-12-27:* not of a commensurability class. No knot complement is commensurable with 4₁ (Reid), 5₂ among them; what the two share is generic.*]*
+
 ## The Borel identity (registered outcome: IDENTITY FOUND)
 
     vol(child) = 12 · |d_K|^{3/2} · ζ_K(2) / (4π²)³,   K = ℚ[x]/(x⁴−x−1), d_K = −283

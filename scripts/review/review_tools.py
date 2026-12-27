@@ -433,6 +433,8 @@ def gather(anchor):
         R["gates"] = dict(error=str(ex)[:200])
     R["sample"] = sample_draw(arcs + changed, anchor, max(5, len(arcs) // 6))
     R["relays"] = relay_split((ROOT / "docs/RELAY_LEDGER.md").read_text()) if (ROOT / "docs/RELAY_LEDGER.md").exists() else {}
+    sys.path.insert(0, str(ROOT / "scripts/checks")); import corrections_travel as CT
+    R["not_carried"] = ["%s (line %d)" % x for x in CT.to_read(ROOT)]                          # P-821: a correction on an arc's page and none in its verdict file
     R["fresh_clone"] = fresh_clone(ROOT) if "--fresh-clone" in sys.argv else dict(status="NOT RUN", commit=R["window"]["head"], detail="pass --fresh-clone")
     # R55-2 (B1464): CHAIN_COVERAGE's criterion says the review adjudicates the reporter's ranked list; the reporter is run here
     try:
@@ -462,6 +464,7 @@ def render(R):
     L.append("new vocabulary (word pairs in >= 3 of the window's claims and in none before) not in TERMINOLOGY.md: %s" % (", ".join(R["terms"]["unglossed"]) or "none"))
     g = R["gates"]; L.append("gates: %s" % (g if "error" in g else "%d named by a test; not named by any: %s" % (g["controlled"], g["uncontrolled"] or "none")))
     if "registered" in g: L.append("gate controls: %d registered failing-path tests; unregistered: %s" % (g["registered"], g["unregistered"] or "none"))
+    if "not_carried" in R: L.append("corrections on an arc's page and none in its verdict file, to be read: %s" % (", ".join(R["not_carried"]) or "none"))
     fc = R.get("fresh_clone") or {}
     if fc: L.append("fresh-clone: %s @ %s (%s)" % (fc.get("status"), fc.get("commit"), fc.get("detail")))
     rl = R.get("relays") or {}

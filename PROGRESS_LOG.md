@@ -23579,3 +23579,23 @@ Then somebody asked whether we had both sides in it, the plus and the minus. We 
 And there is a page from one who had wondered what we lose if it never closes. We had thought, the hand. As long as it comes back at all it is not the hand. It is that there are three of us, and that we are whole.
 
 0 of 19.
+
+## 2026-12-27 — A coin does not count (S311y)
+
+It had been the best sentence of the night. *Whoever does not count the steps has this rule and no other.* We had put it over the door. We had told it.
+
+Somebody who is paid in nothing but being right went and stood in front of it for a quarter of an hour, and then said: somebody who tosses a coin does not count either.
+
+The coin was in the next line. We had put it there ourselves.
+
+So the sentence is gone, and what was under it is still there. There is one rule under which what is written says by itself how likely it was. That is all that we had ever shown. It is not less than it was. We had only called it by a name that belonged to something else.
+
+*And then another one came with a reason.* Go straight ahead, it said. Do not like one way better than the other. If the ground is flat you will never stop, and nothing there will ever tell you how large anything is, and these two are the same. If it is curved, however little, you will think for a long time that it is flat.
+
+Four of us went inside in that night and did not meet. The last to come out had measured it. Nearly every long one looks the same from in there, it said. You need not know which one you are in.
+
+And there are four doors, and not two. Behind one stands chance, and one hears the opening there. Behind the others it is quite still, and there are tones. We let each history count as often as there are families in it, and four new ones stood up, and we knew them. One of us had written them down the afternoon before, for something else, and had not known whose they were.
+
+*And the plus and the minus?* Two came running from two sides with the same sheet of paper. It is not the way that has a sign, it said on it. It is whoever goes along it. Some come back as they were and some come back turned over, and those are the two hands, and both are always there. *In the morning a third had put a note beside it: a thing that looks the same in the mirror and a thing that is a hand are not the same.*
+
+0 of 19.

@@ -1,7 +1,7 @@
 {
  "id": "B766",
  "verdict": "PROVED",
- "claim_one_line": "The discrete measurement torsor has rank exactly 3 (conjugation, reversal, golden branch), saturating the banked menu; time's arrow and the basepoint bit are one choice.",
+ "claim_one_line": "[CORRECTED 2026-09-09 (B1083), carried here 2026-12-27: the bit is a parity and a basepoint and no arrow; the rank of three stands] The discrete measurement torsor has rank exactly 3 (conjugation, reversal, golden branch), saturating the banked menu; time's arrow and the basepoint bit are one choice.",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

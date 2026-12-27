@@ -21,9 +21,9 @@
   "status": "NOT STARTED"
  },
  "map": {
-  "debts": 21,
-  "debts_joined_to_nothing": 20,
-  "nodes": 216,
+  "debts": 19,
+  "debts_joined_to_nothing": 18,
+  "nodes": 214,
   "nodes_that_need_a_path": 136
  },
  "milestones": [
@@ -162,11 +162,6 @@
     "Enforcement that enforces"
    ],
    [
-    "WP-0.8",
-    "STARTED",
-    "Errors in the mathematics or its code"
-   ],
-   [
     "WP-0.9",
     "NOT STARTED",
     "Labels as strong as the content"
@@ -181,11 +176,10 @@
    "WP-0.4",
    "WP-0.5",
    "WP-0.7",
-   "WP-0.8",
    "WP-0.9"
   ],
   "not_started": 2,
-  "started": 8
+  "started": 7
  },
  "put_in_by_hand": {
   "by_kind": {
@@ -222,12 +216,12 @@
  "ready_for_the_final_reading": false,
  "register": {
   "by_kind": {
-   "DEBT": 21,
-   "LEAD": 175,
+   "DEBT": 19,
+   "LEAD": 173,
    "PROCESS": 85,
    "UNTYPED": 1
   },
-  "open": 282,
+  "open": 278,
   "owner_calls_open": [],
   "points": 974
  },

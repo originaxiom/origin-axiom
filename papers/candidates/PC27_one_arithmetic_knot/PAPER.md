@@ -115,7 +115,7 @@ unitarity-pointed, obstructing a canonical identification). *(Record: B701 phase
 
 ### 2.3 The congruence realization
 
-**Result 2.4 (congruence at level `(8)`).** `Γ = π₁(m004) ⊂ PSL(2,𝒪₃)` has geometric index 12 and is
+**Result 2.4 (congruence at level `(8)`).** [CORRECTED 2026-11-11, said here as well 2026-12-27: the congruence level is (4); see this page's note below] `Γ = π₁(m004) ⊂ PSL(2,𝒪₃)` has geometric index 12 and is
 a *congruence* subgroup of level `(2)³ = (8)`: the `PSL`-image index (with the correct `SL`/`PSL`
 center bookkeeping) is 6 at level `(2)`, 6 at level `(4)`, and reaches the geometric index 12 first
 at level `(8)` (and stably thereafter). The single-level observer image in `G₈ = PSL(2,𝒪₃/(8))`
