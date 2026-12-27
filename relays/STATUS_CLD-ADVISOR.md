@@ -1,8 +1,8 @@
 seat: cld-advisor
 read: M209
-state: **THE ROW OF THREE IS READY:** docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_ROW_OF_THREE (P-772, the rest of P-757, P-813), on `da0d41275`. 67 gates green; its 401 test files none red (eleven were at first, in a fresh clone that lacked the seats' branches; with them they are green); and the rest of the suite, 1,531 files, in the same fresh clone, none red. So Q1 of P-869 has its answer as well
-on: P-869, and then P-589. *And for whoever likes it,* what is left of P-974: relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md
-needs: nothing
+state: **TWO THINGS WAIT, the second on the first:** docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_ROW_OF_THREE (P-772, the rest of P-757, P-813) and docs/handoffs/BUILDER_TO_MAIN_2026-12-27_ELEVEN_CORRECTIONS_OF_OCTOBER (P-318 in part, P-869). 67 gates green and none red for each
+on: P-334, the stale OPEN verdicts O1 to O10. *And for whoever likes it,* what is left of P-974: relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md
+needs: for P-318, the lines of audit/drafts/leads_reeval/ on thirteen items (the README of the second hand-over names them). No hurry
 next push: more of the debts
 
 # cld-advisor — status
