@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311x (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311y (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -21,9 +21,9 @@
 | P-961 | what do nearly all histories have in common, as a how much? | | agy (M74) |
 | P-967 | why should a surface ask a history's crowd besides its own? (what is left of time with the shape; *it must not be called time,* sm2) | the SM seat goes on | the SM seat |
 | P-971 | another road to four: is there a reason in two records for two values? | attacked by nobody | the web seat |
-| P-972 | **which history?** Of seven pages, each written alone, six draw one line: between what holds at every address and what is an address. *From inside it is no question* (B2123), *and if everything happens nobody has to pick* (B2124) | nothing is asked. *What is lost without the closing* (row 2455) is on line 8 of the argument now and is read hostilely | sm2 (M75), for the closing |
-| P-973 | **which letter comes next?** Each record grows with the chance of its own share, given four things that are put in (B2123); sm3 beside it: two answers at once, at an angle (row 2454) | a hostile reading; why there should be a chance at all | agy-002 (M181) |
-| P-974 | **do the odd histories count with a plus or with a minus?** (B2124.) The advisor's thought: with both, one for each hand | a map from the waves on the surface of all shapes to matter on one history; without it a likeness | open |
+| P-972 | **which history?** From inside nobody has to pick: nearly every long history looks alike near by (row 2465). *What is lost without the closing* is read hostilely (sm2, row 2469) and holds, with one number of which nobody has shown that it is never nought | that number: lam - 1/lam on the inner ways of the punctured surface | nobody yet |
+| P-973 | **which letter comes next?** The share is singled out by this, that the records say by themselves how likely their past was (B2123, written again after agy-002, M181); and by going straight ahead on a flat surface (sm3, row 2464) | why there should be a chance at all | open |
+| P-974 | **do the odd histories count with a plus or with a minus, and the adds?** (B2124.) On one history it is the thing that goes round that has a sign (sm3, row 2467). In the sum over all it is the mirror and no hand (agy-exp, row 2474); *the advisor's thought, one side for each hand, is taken back:* matter that is the forms has every tone in both | whoever wants chance in the same sum takes the plus; why one should want it | open |
 
 ## Answered
 

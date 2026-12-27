@@ -1,5 +1,31 @@
 # With a plus or with a minus? Perhaps with both, one for each hand
 
+> **[2026-12-27, the same day: THIS THOUGHT IS WRONG, for matter that is the forms, by the test that it names itself.]** agy-exp had said it first (row 2474): in the sum of B2124 the sign is even or odd in the mirror, and no hand. The first step is done below, by hand, and the thing stands on both sides. *What sm3 says is left (row 2467), since it is said of one history and of a thing that goes round it.* The page is kept as it was.
+
+## The first step, done
+
+*Take the thing that has a hand on every odd history, matter that is the forms, and put it on the surface of all shapes.* By the rule of this line a wave of an even degree that the turn gives back as it is, and one of an odd degree that it gives back with the other sign, are of the one hand; the rest are of the other. J turns the surface over.
+
+A tone is a function f, even or odd in the mirror. With it come its slope df, the slope turned by a quarter, \*df, and f as an area, \*f. *A quarter turn changes its sense when the surface is turned over.* So df goes as f does, and \*df and \*f go the other way:
+
+| | f | df | \*df | \*f | one hand | the other |
+|---|---|---|---|---|---|---|
+| a tone of the side of the plus | + | + | - | - | f, \*df | df, \*f |
+| a tone of the side of the minus | - | - | + | + | df, \*f | f, \*df |
+| the constant wave | + | | | - | 1 | the area |
+
+**Every tone of both columns is there in both hands, two and two, and the constant wave as well.** So the columns are not what the two hands hear. *Each hand hears all ten.*
+
+*The same from the side of the histories.* An odd one weighs in the sum by what it does to a wave of its kind at one place: 1 for a function, 1 - 1 for a slope, since it keeps the way along and turns the way across, and - 1 for an area. With the signs of the degrees that is 1 - 0 - 1 = 0. **An odd history has no say in the difference of the hands at all.**
+
+> **Why.** On one closed history the turn leaves two *points* where they are, and a hand is counted at points. On the surface of all shapes it leaves *lines*. Where nothing is left alone but lines there is no hand to count.
+
+*That is the way from the one to the other that was missing, and it says that there is none, for this matter.* Not looked at: matter with other labels under J; what the opening gives, which is even in the mirror and comes with its slope like the rest.
+
+---
+
+*The page as it was:*
+
 *The advisor seat, 2026-12-27; a thought on P-974 (B2124), written while drawing its plate. Nothing is computed that is not in B2124. Attacked by nobody. No data. 0 of 19.*
 
 **The question.** If every closed history happens, the odd ones can be added or taken away. With a plus three of the first ten tones are left and the opening is heard; with a minus the seven others, and the opening is silent. *Is there anything that says which?*
