@@ -1,0 +1,14 @@
+637 evenly curved closed odd histories up to 13 moves: no fan with a negative number on 631; of the 6 others the whole round has none on 6
+the others:
+   FFFFFLLL: least number of a fan -0.034, least of a whole round over its greatest 0.5803
+   FFFFFLLLL: least number of a fan -0.068, least of a whole round over its greatest 0.5872
+   FFFFFLLLLL: least number of a fan -0.087, least of a whole round over its greatest 0.5892
+   FFFFFLLLLLL: least number of a fan -0.099, least of a whole round over its greatest 0.5896
+   FFFFFLLLLLLL: least number of a fan -0.107, least of a whole round over its greatest 0.5894
+   FFFFFLLLLLLLL: least number of a fan -0.112, least of a whole round over its greatest 0.5890
+nearest to it among the rest:  FFFFFLL 0.018  FLFLLLLLFLLLL 0.053  FLFLLLLFLLLLL 0.053  FLFLLLLFLLLL 0.055  FLFLLLLLFLLL 0.057  FLFLLLLLLFLLL 0.058  FLFLLLLFLLL 0.059  FFFFLLLLFLLLL 0.060
+five ticks and a row of 12 L: least number of a fan -0.123, least of a whole round 0.5872, trace 6.516e+07 (contains negatively oriented tetrahedra)
+five ticks and a row of 16 L: least number of a fan -0.128, least of a whole round 0.5861, trace 2.849e+08 (contains negatively oriented tetrahedra)
+five ticks and a row of 20 L: least number of a fan -0.130, least of a whole round 0.5854, trace 9.303e+08 (contains negatively oriented tetrahedra)
+five ticks and a row of 25 L: least number of a fan -0.131, least of a whole round 0.5849, trace 3.125e+09 (contains negatively oriented tetrahedra)
+five ticks and a row of 30 L: least number of a fan -0.132, least of a whole round 0.5845, trace 8.559e+09 (contains negatively oriented tetrahedra)

@@ -5,7 +5,7 @@
 **In short.**
 
 1. **Open.** *On every history that comes back and stays open there is no inner way.* sm2 had this on 898 names, and a proof up to one number. The number is never nought, and the reason is short: round each edge only positive things are added.
-2. **Closed.** *By the same reason a closed odd history has just two bendings without a sign and not a third,* where those things are positive. That is so on 517 of the 637 evenly curved ones up to thirteen moves. On all 637 the number is far from what a third would need.
+2. **Closed.** *By the same reason a closed odd history has just two bendings without a sign and not a third,* where those things add up to something positive. **That is so on all 637 evenly curved ones up to thirteen moves** *(02:45 UTC; here stood 517, since I had asked more than the reason needs)*.
 3. **With a sign there is no such reason.** None has a third, but the number comes as near to it as 0.016.
 
 ## 1. Open
@@ -30,11 +30,11 @@ The first three are sm2's. *From the group itself, without blocks,* the same on 
 
 ## 2. Closed
 
-*Steps (b) to (e) ask nothing of the end.* On a closed history the corners are one end of the ring's axis and its images. Not all blocks stand right there (on 88 of 637 they do). It is enough that every term in the line above is positive, and that is so on **517.** Then:
+*Steps (b) to (e) ask nothing of the end.* On a closed history the corners are one end of the ring's axis and its images. Not all blocks stand right there (on 88 of 637 they do). It is enough that the terms add up to something positive from one F to the next, or even only over a whole round, for a product of such steps is one as well *(02:45 UTC; at first I had asked it of every single term, which is so on 517)*. From F to F it is so on **631; the other six are five ticks with one row of three or more L's, and there it is so over a whole round,** also with rows of up to thirty (`sums.py`). Then:
 
 > **Theorem.** *The ways on which h is -1 leave nothing that the turn done twice keeps. The others are two. By the two special points the turn has trace 2 on the bendings. So there are just two, h leaves both alone, and the turn too.*
 
-On the other 120 it is computed: a third bending needs a trace of 2 for the turn done twice, and the least there is, on all 637, is 1631 (five ticks). Of runs at random with 14 to 32 moves 91 of 93 have all terms positive. *Without blocks, from the matrices followed from open to closed:* on four histories the turn has 1, 1 and two more, for five ticks 40.39 and -0.0248, whose squares add up to 1631.0.
+*How far off:* a third bending needs a trace of 2 for the turn done twice, and the least there is, on all 637, is 1631 (five ticks). Of runs at random with 14 to 32 moves 91 of 93 have every single term positive. *Without blocks, from the matrices followed from open to closed:* on four histories the turn has 1, 1 and two more, for five ticks 40.39 and -0.0248, whose squares add up to 1631.0.
 
 ## 3. With a sign
 
@@ -43,7 +43,7 @@ An edge whose loop has the sign closes with cosines instead of sines, and the su
 ## 4. What it is good for
 
 - *Line 8 of the argument, and M75:* what stays open has one family, and no inner way adds to it. That is a theorem now without a sign.
-- *"Where a history leaves a pair of both hands beside them nothing keeps it light"* (docs/THE_ARGUMENT.md). For u, d, e and the neutral ones no evenly curved history up to thirteen moves leaves one; for most of them that is proved. For Q and L it is counted. *And where the number of section 3 is small, there is such a pair that is nearly light.* Which history that is, is an address.
+- *"Where a history leaves a pair of both hands beside them nothing keeps it light"* (docs/THE_ARGUMENT.md). For u, d, e and the neutral ones no evenly curved history up to thirteen moves leaves one, and the reason is the one above. For Q and L it is counted. *And where the number of section 3 is small, there is such a pair that is nearly light.* Which history that is, is an address.
 - *Of my own:* the one page on what gives mass said "that its bendings are two I have only counted". Marked there.
 
 ## 5. Known
@@ -53,5 +53,5 @@ Scannell has bendings of the Fibonacci manifolds, which are n ticks done twice a
 ## 6. Against it
 
 1. (a) is taken from a book of others, and all of section 1 hangs on it.
-2. Section 2 is no theorem for all closed histories: 120 of 637 are computed only.
+2. Section 2 is no theorem for all closed histories. That the sums are positive is read off the angles of each history, and those are numbers from a program; the nearest to nought among the 631 is 0.018, and they are known to many more places than that. For longer runs somebody would have to show it.
 3. The signs in (d) I have by drawing one block and by the numbers; the numbers would not agree if they were wrong.
