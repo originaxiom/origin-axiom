@@ -31,6 +31,8 @@ The mirror is not mine. B2084, theorem 1 (the closed line's reader): if a histor
 
 *(L F L F L F, a run done three times, has the step alone already and the two bendings alike.)* s, n and d are those of the long relation, made from the waves alone. The motions were found by laying the cell about one special point on the cells about the others, wall on wall; there is a further one on just the six runs that read the same backwards. **The sixth row is the one that could have killed it.**
 
+*(14:05 UTC, 12-27: of the 11 histories up to nine moves that are not their own reverse six have it to within 0.003 all the same: KEYS_AND_TEETH.md, section 3.)*
+
 ## What follows
 
 - **The long relation comes apart.** On such a history n is the lone bending's number squared, and (s - n) n = d. *So one d-kind has no share in the heavy u-kind, and that d-kind and its e-kind weigh the same at the size of the history: rho l = m for this one, and nothing is said of the two others.* Without differences the products of the two others are the same as well. This is more than the long relation, which any history has.
@@ -41,6 +43,6 @@ The mirror is not mine. B2084, theorem 1 (the closed line's reader): if a histor
 
 1. *At the two special points.* The reversal takes them to the two points of the turn with h, and there the law has nothing of its own. So terms at the points join the lone family to the others, by the cube of the shortest length (WHAT_THE_TWO_POINTS_CARRY.md).
 2. *With what goes round.* The reversal does not get along with the turn: it makes it the turn with h. What is light does not notice, and what goes round does, since there waves take part that h turns over. On L F L F L F F F what joins the lone family to the others is up to a third of a strength over 4 pi beside its own number in the e-table, and a tenth of that in the d-table (ROUND_THE_TWO_TABLES.md).
-3. That there are just two bendings of each kind is counted on eight spaces and not proved. *(Without a sign there is a reason, and it holds on all 637 up to thirteen moves, since 02:38 UTC, 12-27, and with a sign counted on 626: NO_THIRD_BENDING.md.)*
+3. That there are just two bendings of each kind is counted on eight spaces and not proved. *(Without a sign there is a reason, and it holds on all 637 up to thirteen moves, since 02:38 UTC, 12-27, and with a sign counted on 626: NO_THIRD_BENDING.md. For an odd number of L's there is a reason with a sign as well: TWINS.md.)*
 4. *It picks no history and no family.* Which of the three it is hangs on the law: its number is the larger of the bendings' two on three of these spaces and the smaller on two.
 5. Not searched: whether a symmetry of the inner space that is a reversal has been used in this way elsewhere. I would be surprised if not.

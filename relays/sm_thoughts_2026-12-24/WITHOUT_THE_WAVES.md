@@ -34,7 +34,7 @@ The bendings are the first cohomology with values in the four directions E, and 
 
 *How sure:* on each history what counts as nothing is at least four thousand million times smaller than the least that counts as something. Some descriptions of a space lose all their digits on the way; there another one was taken, until the motions kept their relations to 1e-15 or better. Control: with no step at all the kernel is 2, as it must be; with a change of place beside the step it stays 0. *Longer ones drawn at chance, 15 to 18 moves: five asked, none.*
 
-*Said besides by the same run:* two bendings of each kind on every one of them; that had been seen on 35 (sm3, row 2437), and nobody has proved it. And one closed step for each sign, as it must be: that is proved (WHAT_GIVES_MASS_ON_ONE_PAGE.md, B).
+*Said besides by the same run:* two bendings of each kind on every one of them; that had been seen on 35 (sm3, row 2437), and nobody has proved it *(14:05 UTC, 12-27: there is a reason now, without a sign and, for an odd number of L's, with it: NO_THIRD_BENDING.md, TWINS.md)*. And one closed step for each sign, as it must be: that is proved (WHAT_GIVES_MASS_ON_ONE_PAGE.md, B).
 
 ## 3. What a long row does
 

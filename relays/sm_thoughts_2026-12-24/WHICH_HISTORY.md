@@ -14,7 +14,7 @@ Every allowed history takes part; none is ranked; the closing by itself selects 
 
 Kepler asked first why the orbits have the sizes that they have, and why there are six, and he put the five solids between them. More than twenty years later he found a sentence that every orbit keeps. *The sizes were an address, and so was the six. The sentence was the law.* (From memory.)
 
-What a closed history says when it is alone are sizes: its tones, its tables. Nothing in it can be turned (B2073), and nothing picks it. That is how it is with an address. It is read off when the author says so, and all it costs is to write it down: five yes-or-no's for one of the 28 with a hand up to eight adds, eight for one of the 233 up to twelve (B2073's count). *That is little, if afterwards many numbers come out of it, and it has to be paid.*
+What a closed history says when it is alone are sizes: its tones, its tables. Nothing in it can be turned (B2073), and nothing picks it. That is how it is with an address. It is read off when the author says so, and all it costs is to write it down: five yes-or-no's for one of the 28 with a hand up to eight adds, eight for one of the 233 up to twelve (B2073's count). *That is little, if afterwards many numbers come out of it, and it has to be paid.* *(14:05 UTC, 12-27: to first order few come out, two for a history and mostly one: KEYS_AND_TEETH.md. So it is not little.)*
 
 ## 3. All alike say a law
 

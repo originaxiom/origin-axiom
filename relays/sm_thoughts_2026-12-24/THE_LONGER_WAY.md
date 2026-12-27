@@ -33,7 +33,7 @@ Nothing forbids it. Two heavy waves have to be found on the whole history, and b
 ## 4. What it says
 
 - *This law tells all three u-kinds apart, and with no number:* first, fifth, never. It does not tell the d- or the e-kinds apart in this way.
-- **"Never" is only for this law, and for heavy waves.** What goes round the history through the five-bars breaks the charge, and so does a law with differences, which can also bring something at the third power. Then all three have a mass. I have not computed it.
+- **"Never" is only for this law, and for heavy waves.** What goes round the history through the five-bars breaks the charge, and so does a law with differences, which can also bring something at the third power. Then all three have a mass. I have not computed it. *(14:05 UTC, 12-27: a part of it is known now. When the force alone goes round the charge is kept, one still has none, and the second gets its mass with the first power of the value, times a strength: THE_THREE_U_KINDS.md.)*
 - On three ticks the same charge holds, so one never gets anything there either. But the size and the closed step both get theirs with the first power, and the same: 0, m, m. (`longer_way_symmetry.py`, last lines.) *So it is the bending of the history that holds the second back, from the first power to the fifth.*
 - It gives no reason for the three.
 - *Whether the world has such steps is a question of sizes.* It waits, and I have not looked.

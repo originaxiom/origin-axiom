@@ -82,7 +82,7 @@ Without differences a letter with a direction joins an own spin j to j + 1 or j 
 3. *Premise 2.* A label that has nothing to do with the history's turning is covered in A only.
 4. *Premise 1.* If T does not do the same to all five letters, families are not whole, and Q and u can come from different tens.
 5. *"One way" in C* is a theorem of others. My recursion is cut off at four spins above the least, and stable there.
-6. *Evenly curved.* That a history is so is a theorem for nearly all; that its bendings are two I have only counted *(02:38 UTC, 12-27: without a sign they are just two on all 637 histories up to thirteen moves, and there is a reason; with a sign it stays a count: NO_THIRD_BENDING.md)*. C does not need the number.
+6. *Evenly curved.* That a history is so is a theorem for nearly all; that its bendings are two I have only counted *(02:38 UTC, 12-27: without a sign they are just two on all 637 histories up to thirteen moves, and there is a reason; with a sign it stays a count, but for an odd number of L's, where the same reason does: NO_THIRD_BENDING.md, TWINS.md)*. C does not need the number.
 7. *D* falls at once if the law may join the label with space: then a single 1/2 has a mass of its own with no difference at all (sm3; what stood here read as if two were needed). If only differences are allowed it falls as well, but later, with two.
 8. That a scalar is there, that it is one letter with a direction, and that its own cost lies in the window where the doublet takes on a value and its partner does not: all put in.
 
