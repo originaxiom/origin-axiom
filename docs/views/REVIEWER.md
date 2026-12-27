@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1821** |
-| words of findings prose | **1,787,910** |
+| words of findings prose | **1,788,315** |
 | test lock files referenced | **952** |
 | arcs carrying an authored verdict | **1821** (100.0 %) |
 | recorded closures | **870** (692 classified, 178 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2124`** (2745 words, 0 locks)  
+**PROVED — `B2124`** (3150 words, 0 locks)  
 “LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-free; no history picked): add up all closed histories of the two moves, each with the root of its chance e to the minus its size and turned by a pitch times its size, and nearly everything cancels but at the tones of the surface of all shapes; with the odd ones added three of the first ten are left, 13.78, 17.74 and 19.42, with the odd ones taken away the other seven, 9.53, 12.17, 14.36, 16.14, 16.64, 18.18 and 19.48; the opening is heard with a plus alone, at half the zeros of Riemann's zeta; the sum that gives the rule for the next letter at s = 1 gives the tones at s = 1/2 + ir (agy had it first); with a coin for each letter, and with no weight at all, the same tones come out at nearly the same pitches; an add can count with a minus as well, which makes four sides, and chance and the opening are on one of them alone; if each history counts as often as it has families in the plainer reading of the three, the tones that agy had found for its three kinds of odd and even are left besides, 5.42, 7.22, 8.27 and 8.92; what decides between plus and minus nothing on record says.”  
 `B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md`
 

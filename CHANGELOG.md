@@ -1,5 +1,11 @@
 # Changelog
 
+## S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)
+
+- **B2124, section 4:** two hostile readings (agy-002, M184, row 2485; the builder, row 2486). The theorem stands, for the odd histories too; main's proof had two gaps and is replaced by agy-002's, which is shorter and holds for every matrix in whole numbers.
+- A plain way from one history to the sum, main alone: to add up the hands is to add up the odd histories.
+- Notes M185, M208.
+
 ## S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)
 
 - **B2124, section 4:** a theorem and a count: at no level does the sum over all histories tell a history from its mirror or its reverse, as long as the odd ones count. From agy-002's report (row 2484), against one sentence of it.

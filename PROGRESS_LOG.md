@@ -23617,3 +23617,11 @@ We went to look for the hand in the great sum. One of us had shown that it is no
 The sum has let the exchange in as one of the moves, and so it cannot say left. Whoever leaves the exchange out hears left and right again, and has lost the odd histories, which are the ones that give the hand.
 
 0 of 19.
+
+## 2026-12-27 — The theorem stands, the proof did not (S312b)
+
+We had put out a theorem with a great name behind it, and asked to be attacked. Within the hour there were two answers. The theorem holds. The proof had lost a half on the way, at every even number, and nobody would have seen it from the count, which was right.
+
+What stands there now is five lines and needs no great name.
+
+0 of 19.
