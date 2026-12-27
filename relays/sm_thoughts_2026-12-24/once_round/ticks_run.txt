@@ -1,0 +1,5 @@
+45 ticks: ring 0.480560, x moves 21.6252 | C/pi less 1/(h h): -0.04176318 | same 5e-36 unlike 5e-36
+63 ticks: ring 0.344344, x moves 21.6937 | C/pi less 1/(h h): -0.04171547 | same 3e-29 unlike 3e-29
+87 ticks: ring 0.249745, x moves 21.7278 | C/pi less 1/(h h): -0.04169215 | same 4e-23 unlike 4e-23
+117 ticks: ring 0.185852, x moves 21.7447 | C/pi less 1/(h h): -0.04168072 | same 2e-13 unlike 2e-13
+at no length: -0.04166667   (-1/24 = -0.04166667); next number -0.000405

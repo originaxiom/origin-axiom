@@ -1,0 +1,20 @@
+  6 moves FFFFFL         sign 11 | ring 3.1336 (x moves 18.80), turns by 1e-60, pushed by 0 rounds, closes to 5e-54 | C h h/pi: quarter turn +0.00000, the same for both +0.00000, unlike 1.35344
+      gaps ['5e-61', '1e-05', '2e-58', '6e-04', '4e-61', '4e-02'] step 0e+00, solved to 1e-60, volume 6.090
+  7 moves FFFFLFL        sign 01 | ring 2.9520 (x moves 20.66), turns by 2e-61, pushed by 0 rounds, closes to 2e-53 | C h h/pi: quarter turn +0.00000, the same for both +0.30861, unlike 2.49908
+      gaps ['9e-61', '4e-06', '5e-56', '9e-03', '2e-61', '5e-02'] step 0e+00, solved to 1e-59, volume 8.261
+  7 moves FFFFLFL        sign 10 | ring 2.9520 (x moves 20.66), turns by 2e-61, pushed by 0 rounds, closes to 2e-53 | C h h/pi: quarter turn +1.95709, the same for both +0.00000, unlike 0.67786
+      gaps ['9e-61', '4e-06', '2e-57', '2e-03', '2e-61', '5e-02'] step 0e+00, solved to 7e-60, volume 8.261
+  7 moves FFFFLFL        sign 11 | ring 2.9520 (x moves 20.66), turns by 2e-61, pushed by 0 rounds, closes to 2e-53 | C h h/pi: quarter turn +0.00000, the same for both -0.30861, unlike 2.49908
+      gaps ['9e-61', '4e-06', '1e-57', '9e-04', '2e-61', '5e-02'] step 0e+00, solved to 4e-60, volume 8.261
+  8 moves LFLFLFFF       sign 01 | ring 2.6185 (x moves 20.95), turns by 7e-59, pushed by 0 rounds, closes to 9e-54 | C h h/pi: quarter turn +0.00000, the same for both +0.00000, unlike 3.70902
+      gaps ['1e-60', '3e-06', '6e-57', '1e-03', '6e-60', '7e-02'] step 0e+00, solved to 3e-60, volume 10.455
+  8 moves LLFLFFFF       sign 01 | ring 3.1395 (x moves 25.12), turns by 3e-60, pushed by 0 rounds, closes to 7e-53 | C h h/pi: quarter turn +0.00000, the same for both -2.45606, unlike 5.75865
+      gaps ['2e-60', '1e-06', '8e-56', '2e-03', '1e-61', '4e-02'] step 0e+00, solved to 5e-59, volume 9.081
+ 10 moves FFFFLFFLFL     sign 01 | ring 2.3510 (x moves 23.51), turns by 5e-61, pushed by 0 rounds, closes to 7e-51 | C h h/pi: quarter turn +0.21176, the same for both +0.08792, unlike 1.92378
+      gaps ['6e-60', '3e-08', '3e-51', '2e-01', '1e-61', '9e-02'] step 0e+00, solved to 5e-60, volume 14.783
+  9 moves FFFFFFFFF      sign 01 | ring 2.0817 (x moves 18.74), turns by 9e-61, pushed by 0 rounds, closes to 1e-52 | C h h/pi: quarter turn +0.80474, the same for both -0.00000, unlike 0.00000
+      gaps ['8e-61', '1e-07', '3e-56', '8e-04', '1e-61', '1e-01'] step 0e+00, solved to 4e-60, volume 14.747
+  9 moves FFFFFFFFF      sign 10 | ring 2.0817 (x moves 18.74), turns by 9e-61, pushed by 0 rounds, closes to 1e-52 | C h h/pi: quarter turn +0.80474, the same for both -0.00000, unlike 0.00000
+      gaps ['8e-61', '1e-07', '2e-56', '7e-04', '1e-61', '1e-01'] step 0e+00, solved to 4e-60, volume 14.747
+  9 moves FFFFFFFFF      sign 11 | ring 2.0817 (x moves 18.74), turns by 9e-61, pushed by 0 rounds, closes to 1e-52 | C h h/pi: quarter turn +0.80474, the same for both +0.00000, unlike 0.00000
+      gaps ['8e-61', '1e-07', '2e-56', '1e-03', '1e-61', '1e-01'] step 0e+00, solved to 4e-60, volume 14.747
