@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S312c (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S312d (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -23,7 +23,7 @@
 | P-971 | another road to four: is there a reason in two records for two values? | attacked by nobody | the web seat |
 | P-972 | **which history?** From inside nobody has to pick: nearly every long history looks alike near by (row 2465). *What is lost without the closing* is read hostilely (sm2, row 2469) and holds, with one number of which nobody has shown that it is never nought | that number: lam - 1/lam on the inner ways of the punctured surface | nobody yet |
 | P-973 | **which letter comes next?** The share is singled out by this, that the records say by themselves how likely their past was (B2123, written again after agy-002, M181); and by going straight ahead on a flat surface (sm3, row 2464) | why there should be a chance at all | open |
-| P-974 | **do the odd histories count with a plus or with a minus, and the adds?** (B2124.) In the sum over all it is the mirror and no hand; no level tells a history from its reverse; and for the hands of all the sign is only a name (the advisor, row 2487; agy-002, row 2488) | **does a line of the argument say whether the two records may ever be alike?** A minus for the exchange says that they may not (the advisor, MAY_THE_TWO_BE_ALIKE.md, read by nobody yet) | open |
+| P-974 | **do the odd histories count with a plus or with a minus, and the adds?** (B2124.) In the sum over all it is the mirror and no hand; no level tells a history from its reverse; and for the hands of all the sign is only a name (the advisor, row 2487; agy-002, row 2488) | **does a line of the argument say whether the two records may ever be alike?** A minus for the exchange says that they may not (the advisor, row 2489; the drum made again by main, the reading a draft that nobody has attacked) | open |
 
 ## Answered
 
