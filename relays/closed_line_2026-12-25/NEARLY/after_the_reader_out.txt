@@ -1,0 +1,25 @@
+1. u = lrl, 41 rounds. Sizes by the letter alone, l-steps one set and r-steps another
+   1 round   one number: +0.41021 +0.83352 +0.75256 +0.36166 +0.12626 +0.05254   three signs: +0.62898 +0.94949 +0.63310 +0.29408 +0.15809 +0.08046
+   2 rounds  one number: -0.00000 -0.00000 -0.00000 -0.00000 +0.00000 +0.00000   three signs: +0.00000 -0.00000 +0.00000 +0.00000 +0.00000 -0.00000
+   one sign by itself, u = lrllr, sizes all alike: 1 round 0.02487; 2 rounds 0.03782; 3 rounds 0.00000; 6 rounds 0.00000
+2. closed, the disc kept, and the turn gives the matter a small angle, so that done twice it is only nearly nothing. u = lrl
+   angle 0.30  one number: +0.99408 +0.98870 +0.97046 +0.90491 +0.74100 +0.36819   three signs: +2.98579 +2.96259 +2.90305 +2.69597 +2.18115 +1.05853
+   angle 0.10  one number: +0.99934 +0.99874 +0.99667 +0.98895 +0.96722 +0.89485   three signs: +2.99840 +2.99578 +2.98891 +2.96388 +2.89301 +2.65864
+   angle 0.01  one number: +0.99999 +0.99999 +0.99997 +0.99989 +0.99967 +0.99889   three signs: +2.99998 +2.99996 +2.99989 +2.99964 +2.99891 +2.99636
+3. a disc put over two rounds of a history that is only nearly back (u = lrl, 41 rounds)
+   its edge is not closed: what is missing has the length 1.4142, for every number of rounds. All steps and the disc, less the same without it: +0.93932 +0.86986 +0.78572 +0.66693 +0.59704 +0.55325
+4. the lowest wave above nought with the sign (-,+), drawn histories: 40 letters 0.00425, 80 letters 0.00100, 160 letters 0.00032, 320 letters 0.00007
+5. a place round which the letters read the same backwards for so many steps, drawn ones beyond. The count with the turn put in, one number
+   backwards; a goes into its opposite, b stays (the space is not turned over)
+       2 steps: +0.99997 +0.99614 +0.92222 +0.66054 +0.42770 +0.24731
+       4 steps: +1.00000 +1.00000 +0.99929 +0.94610 +0.71368 +0.42431
+       8 steps: +1.00000 +1.00000 +1.00000 +0.99973 +0.96693 +0.75556
+      16 steps: +1.00000 +1.00000 +1.00000 +1.00000 +0.99997 +0.97843
+      32 steps: +1.00000 +1.00000 +1.00000 +1.00000 +1.00000 +0.99999
+   backwards, l and r exchanged; a goes into b, b into the opposite of a (the space is turned over)
+       2 steps: +0.99998 +0.99691 +0.93690 +0.69056 +0.44080 +0.24990
+       4 steps: +1.00000 +1.00000 +0.99910 +0.94930 +0.73379 +0.45340
+       8 steps: +1.00000 +1.00000 +1.00000 +0.99971 +0.96674 +0.75711
+      16 steps: +1.00000 +1.00000 +1.00000 +1.00000 +0.99997 +0.97841
+      32 steps: +1.00000 +1.00000 +1.00000 +1.00000 +1.00000 +0.99999
+DECISIVE: every point of the reader holds: yes
