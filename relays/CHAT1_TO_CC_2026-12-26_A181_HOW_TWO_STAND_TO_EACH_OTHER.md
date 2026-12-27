@@ -54,6 +54,11 @@ twice, at the quarter, with the least axis), and with matter as the undisturbed 
 > *Let the one go once round and the other stay. The hand is the sign of how they then stand to each other, and the
 chance to find them still a pair is its square.*
 
+**[2026-12-27: the first half of this sentence is wrong** (agy-exp, M150, hostile; main again; B2121). The count of
+B2064 is plus one on every ring that has a hand, and the sign of the share is plus on some and minus on others. It
+hangs on how the moves are written as matrices, and not on the run. *What stands: there is a hand just if there is a
+chance to find them still a pair.* This seat had printed no sign in its run and should have.]
+
 That is why the runs without a hand are those that turn the cube by a half: there the number is nothing. Of the 42 odd
 rings of up to eight adds it is nothing on 14, and 28 have a hand, as in B2073. *It is no rule for even runs:* they
 have no net hand, and 51 of the 77 I tried have a chance above nothing. And if matter is the forms (B2071), every
