@@ -10,7 +10,8 @@ diagonal y/nu, nu = sqrt(1/4 + mu); so q_0 grows like 2(2y - 2y/3) = (8/3) y up 
 
 P1 elements on the triangle once; rows of nodes follow the arc at the bottom and are level from y = 2 on; stiffness
 Euclidean, mass lumped with y^-2.  [Run 1 had y = sqrt(1-x^2) e^tau all the way up; the slanted top made S3, S4 and S7 fail.
-The grid alone was changed after it: q0283_run1.txt.]
+Run 2 had the level rows; S4 and S7 failed by a bound of this seat's on K_g + 1 that the strip's own value does not meet, and
+by a loss of digits in taking off the constant.  Both are mended here, before run 3: q0283_runs_1_and_2.txt.]
 LINES
  S1 the wall table from words in PGL(2,Z)
  S2 the constants, exact
@@ -19,7 +20,7 @@ LINES
     and with each sector alone
  S5 the source is the derivative of F at a metric that is not the reference: finite differences against int v q_u dA_g
  S6 the second variation at the solution is above 2/81; Dq_u[1] <= 2 q_u
- S7 the trivial sector: q_0 / y up the end is 8/3 within 1 in 10, and the exact coefficient is 8/3
+ S7 the trivial sector: q_0 rises up the end by 8/3 y within 1 in 10, and the exact coefficient is 8/3
 REPORTED, not decisive: the values; and what the third sector (-,+) does at eps = 1."""
 import itertools, math, sys, time
 from fractions import Fraction as Q
@@ -49,8 +50,10 @@ def walls(s, e, swap=False):
 
 class Grid:
     def __init__(self, nx, dt, ytop):
-        nt = int(math.ceil(math.log(ytop)/dt)); self.nx, self.nt = nx, nt
-        x = np.linspace(0, .5, nx+1); t = np.arange(nt+1)*dt
+        t = [0.]
+        while math.exp(t[-1]) < ytop: t.append(t[-1]+(min(dt, 2.2*dt*math.exp(-t[-1])) if math.exp(t[-1]) < 7 < ytop < 100 else dt))
+        t = np.array(t); nt = len(t)-1; self.nx, self.nt = nx, nt
+        x = np.linspace(0, .5, nx+1)
         X, TT = np.meshgrid(x, t); Y = np.exp(TT+.5*np.log(1-X*X)*np.clip(1-TT/.7, 0, 1)); self.x, self.y = X.ravel(), Y.ravel()
         n = self.x.size; idx = np.arange(n).reshape(nt+1, nx+1); a, b, c, d = idx[:-1, :-1], idx[:-1, 1:], idx[1:, :-1], idx[1:, 1:]
         tri = np.concatenate([np.stack([a, b, d], -1).reshape(-1, 3), np.stack([a, d, c], -1).reshape(-1, 3)])
@@ -121,9 +124,10 @@ def main():
     good = []; sols = {}
     for name, ks in (("both", ((1, -1), (-1, -1))), ("(+,-)", ((1, -1),)), ("(-,-)", ((-1, -1),))):
         secs = [S[k] for k in ks]; u, q, k, d = solve(g, secs, 1.0); w = np.exp(2*u); Kg = -1+q; resid = abs(g.K@u+g.m*(w-1-w*q)).max(); sols[name] = (u, q, secs)
-        up = g.y > 10
-        good.append(d < 1e-10 and resid < 1e-9 and u.min() > -1e-9 and w.max() < 2 and Kg.max() < -41/81 and Kg.max()-Kg.min() > 1e-2 and abs(Kg[up]+1).max() < 2e-3)
-        print("  report: eps = 1, %s: %d rounds, w from %.6f to %.6f, K_g from %.5f to %.5f" % (name, k+1, w.min(), w.max(), Kg.min(), Kg.max()))
+        k0, x0 = (math.pi, 0.) if (-1, -1) in ks else (2*math.pi, .25); up = (abs(g.x-x0) < 1e-9) & (g.y > 4) & (g.y < 6)
+        tail = q[up]*g.y[up]**2/(4*7/8*1.2020569/k0**3)
+        good.append(d < 1e-10 and resid < 1e-9 and u.min() > -1e-9 and w.max() < 2 and Kg.max() < -41/81 and Kg.max()-Kg.min() > 1e-2 and abs(tail-1).max() < .1)
+        print("  report: eps = 1, %s: %d rounds, w from %.6f to %.6f, K_g from %.5f to %.5f; q y^2 over the strip's value, y from 4 to 6: %.3f to %.3f" % (name, k+1, w.min(), w.max(), Kg.min(), Kg.max(), tail.min(), tail.max()))
     res["S4"] = all(good)
     u, q, secs = sols["both"]; w0 = np.exp(.6*np.exp(-g.y)*(1+g.x)); v = np.cos(2*math.pi*g.x)*np.exp(-(np.log(g.y)-.3)**2); h = 1e-4; g5 = []
     for k in S:
@@ -136,11 +140,11 @@ def main():
     print("  report: least value of the second variation %.4f" % low); res["S6"] = bool(low > 2/81 and mono)
     u3, q3, k3, d3 = solve(g, [S[-1, 1]], 1.0)
     print("  report: the third sector (-,+): 8 sup rows = %.4f against 40/81 = %.4f; at eps = 1 the iteration" % (8*sup[22][(-1, 1)], 40/81), ("ends, w from %.5f to %.5f, K_g up to %.5f" % (np.exp(2*u3).min(), np.exp(2*u3).max(), (q3-1).max())) if q3 is not None and d3 < 1e-10 else "does not end")
-    gl = Grid(6, .05, math.exp(7)); A = gl.K.copy(); de = 1e-7; A[np.diag_indices_from(A)] += de*gl.m; B = gl.K.copy(); B[np.diag_indices_from(B)] += 2*gl.m
-    qt = 2*(np.diag(inv(A))-np.diag(inv(B)))-2*(1/de-.5)/gl.m.sum(); band = (gl.y > 25) & (gl.y < 60); ratio = qt[band]/gl.y[band]
-    print("  report: trivial sector, q_0 / y between y = 25 and 60: %.3f to %.3f" % (ratio.min(), ratio.max()))
+    gl = Grid(6, .05, math.exp(8)); ar = gl.m.sum(); A = gl.K+np.outer(gl.m, gl.m)/ar; B = gl.K.copy(); B[np.diag_indices_from(B)] += 2*gl.m
+    qt = 2*(np.diag(inv(A))-1/ar-np.diag(inv(B))+.5/ar); c = np.where(gl.x == 0)[0]; lo, hi = (c[abs(gl.y[c]-t).argmin()] for t in (25, 60)); ratio = (qt[hi]-qt[lo])/(gl.y[hi]-gl.y[lo])
+    print("  report: trivial sector, q_0 rises between y = 25 and 60 by %.4f y; q_0 / y at 60: %.4f" % (ratio, qt[hi]/gl.y[hi]))
     nu = lambda mu2: Q(1, 2) if mu2 == 0 else Q(3, 2)                    # sqrt(1/4), sqrt(9/4)
-    res["S7"] = bool(abs(ratio/(8/3)-1).max() < .1 and 2*(1/nu(0)-1/nu(2)) == Q(8, 3))
+    res["S7"] = bool(abs(ratio/(8/3)-1) < .1 and 2*(1/nu(0)-1/nu(2)) == Q(8, 3))
     print("  time: %d s" % (time.time()-t0), file=sys.stderr)
     for k, v in res.items(): print("DECISIVE: %s holds: %s" % (k, bool(v)))
     print("DECISIVE: VERDICT: the card holds where this seat checks it (S1 to S7): %s" % all(res.values()))

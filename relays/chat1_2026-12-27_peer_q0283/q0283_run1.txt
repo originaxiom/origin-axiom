@@ -1,4 +1,0 @@
-RUN 1, of the script at 7992e1530 (kept as it was seen): S1, S2, S5, S6 held; S3, S4, S7 did not.
-  grid 14 x 55, both e=-: 0.0128;  grid 22 x 86: 0.0175 (the greatest value sat at the slanted top corner x = 0, y = 15.7;
-  away from it 0.0128 and 0.0124, at x = 0, y = 1.5).  trivial sector, q_0 / y between y = 25 and 60: 20.7 to 45.5.
-Looked into with a printout of the rows' squares along x = 0.  Cause: this seat's grid, not the card.
