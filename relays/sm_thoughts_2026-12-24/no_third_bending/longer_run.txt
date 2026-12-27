@@ -1,0 +1,4 @@
+14 moves: 20 runs at random, all blocks right on 4, all terms positive on 20, least term 0.150
+18 moves: 26 runs at random, all blocks right on 8, all terms positive on 24, least term -0.195
+24 moves: 21 runs at random, all blocks right on 10, all terms positive on 21, least term 0.277
+32 moves: 26 runs at random, all blocks right on 18, all terms positive on 26, least term 0.288

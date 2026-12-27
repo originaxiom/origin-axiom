@@ -1,0 +1,8 @@
+FFFFF    closed to 1e-10 (the turn done twice moves places by 2e-05) | the ring is 2.7651 long and turns by 6.2832 | the turn on the four ways: [ 4.03856e+01+0.e+00j  1.00000e+00+1.e-05j  1.00000e+00-1.e-05j
+ -2.47600e-02+0.e+00j] | of the two that are not 1: trace of the turn done twice 1630.9975, and the half turn is -1 on them to 5e-11 (its trace on all four 1e-15)
+FFFFFL   closed to 3e-10 (the turn done twice moves places by 2e-05) | the ring is 3.1336 long and turns by 6.2832 | the turn on the four ways: [ 1.0450716e+02+0.e+00j  1.0000000e+00+1.e-05j  1.0000000e+00-1.e-05j
+ -9.5700000e-03+0.e+00j] | of the two that are not 1: trace of the turn done twice 10921.7456, and the half turn is -1 on them to 2e-10 (its trace on all four 8e-15)
+FFFFLFL  closed to 7e-10 (the turn done twice moves places by 2e-05) | the ring is 2.9520 long and turns by -6.2832 | the turn on the four ways: [ 2.2566909e+02+0.e+00j  1.0000000e+00+1.e-05j  1.0000000e+00-1.e-05j
+ -4.4300000e-03+0.e+00j] | of the two that are not 1: trace of the turn done twice 50926.5367, and the half turn is -1 on them to 5e-10 (its trace on all four 2e-14)
+FFFFFFF  closed to 3e-10 (the turn done twice moves places by 2e-05) | the ring is 2.4462 long and turns by 6.2832 | the turn on the four ways: [ 2.8919792e+02+0.e+00j  1.0000000e+00+1.e-05j  1.0000000e+00-1.e-05j
+ -3.4600000e-03+0.e+00j] | of the two that are not 1: trace of the turn done twice 83635.4345, and the half turn is -1 on them to 2e-10 (its trace on all four 5e-15)

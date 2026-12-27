@@ -1,0 +1,16 @@
+open histories up to 13 moves, 692 signs: the number that must not be nought (size of tau), least first
+   FFFFFLLLFLLFL sign 01: 0.014197   (det -1.0000)
+   FFFFFLFLLFLLL sign 10: 0.014197   (det -1.0000)
+   FFLLLLLLFLLLL sign 11: 0.020441   (det -1.0000)
+   FFLLLLFLLLLLL sign 11: 0.020441   (det -1.0000)
+   FLLLLLLLLLLL sign 10: 0.022911   (det -1.0000)
+   FFLLLLLLLLFLL sign 11: 0.026436   (det -1.0000)
+   FFLLFLLLLLLLL sign 11: 0.026436   (det -1.0000)
+   FFFLLLLLLLLLL sign 10: 0.034988   (det -1.0000)
+   FFFLLLLLLLLLL sign 11: 0.034988   (det -1.0000)
+   FLLLLLLLLL   sign 10: 0.039407   (det -1.0000)
+   FFLLLLFLLLL  sign 11: 0.044902   (det -1.0000)
+   FFLLFLLFLLFL sign 11: 0.045072   (det -1.0000)
+   FFLFLLFLLFLL sign 11: 0.045072   (det -1.0000)
+   FFLLLLLLFLL  sign 11: 0.050944   (det -1.0000)
+   under 0.1: 25, under 1: 131, under 10: 579 of 692; determinant right to 2e-13

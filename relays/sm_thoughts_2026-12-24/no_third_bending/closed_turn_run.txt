@@ -1,0 +1,44 @@
+open LLFLFFF  trace of the turn done twice 62944.622367, from the layers' formula 62944.622367, det 1.000000, least term 0.429
+open LF       trace of the turn done twice 25.313708, from the layers' formula 25.313708, det 1.000000, least term 1.000
+open LLF      trace of the turn done twice 81.421769, from the layers' formula 81.421769, det 1.000000, least term 0.482
+open FFF      trace of the turn done twice 198.000000, from the layers' formula 198.000000, det 1.000000, least term 1.000
+637 closed histories up to 13 moves: all blocks right on 88; all terms positive on 517; trace of the turn done twice: least 1630.984; determinant 1 to 5e-08 of the trace
+least traces:
+   FFFFF 1630.984 (least term 0.25, volume 4.6860)
+   FLFLFL 4571.487 (least term -0.14, volume 5.3335)
+   FFFFFL 10921.711 (least term 0.10, volume 6.0896)
+   FLFLFLL 21989.583 (least term -0.48, volume 6.3122)
+   FFFFLFL 50926.409 (least term 0.07, volume 8.2609)
+   FFFFFLL 51136.283 (least term 0.02, volume 6.6086)
+   FFFLFFL 67338.514 (least term -0.10, volume 7.4335)
+   FFFFFFF 83634.954 (least term 0.29, volume 9.8823)
+   FLFLFLLL 85096.759 (least term -0.60, volume 6.7099)
+   FLFLLFLL 97144.873 (least term -1.11, volume 7.5177)
+   FFFFFLLL 175967.374 (least term -0.03, volume 6.8572)
+   FFFLFLFL 212522.319 (least term 0.25, volume 10.4547)
+not all terms positive:
+   FLFLFL trace 4571.487, least term -0.143
+   FLFLFLL trace 21989.583, least term -0.479
+   FFFLFFL trace 67338.514, least term -0.104
+   FLFLFLLL trace 85096.759, least term -0.603
+   FLFLLFLL trace 97144.873, least term -1.109
+   FFFFFLLL trace 175967.374, least term -0.034
+   FFFFLFLL trace 222166.174, least term -0.046
+   FFFFLLFL trace 222166.174, least term -0.053
+   FLFLFLLLL trace 262484.417, least term -0.655
+   FFFLLFFL trace 296652.433, least term -0.230
+   FFFLFFLL trace 296652.433, least term -0.182
+   FLFLLLFLL trace 375346.125, least term -1.397
+   FLFLLFLLL trace 375346.125, least term -1.257
+   FFFFFLLLL trace 490818.901, least term -0.068
+   FLFLFLLLLL trace 682601.461, least term -0.680
+   FFFFLLLFL trace 765992.191, least term -0.104
+   FFFFLFLLL trace 765992.191, least term -0.097
+   FFFLLLFFL trace 983476.479, least term -0.278
+   FFFLFFLLL trace 983476.479, least term -0.210
+   FLLFLLFLLL trace 1080630.796, least term -0.199
+   FLFLLFLLLL trace 1167344.391, least term -1.248
+   FLFLLLLFLL trace 1167344.391, least term -1.512
+   FFFFFLLLLL trace 1178822.778, least term -0.087
+   FFFLLFFLL trace 1272961.153, least term -0.297
+   FFLFLFFLL trace 1314143.815, least term -0.006

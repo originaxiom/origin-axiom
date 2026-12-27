@@ -41,6 +41,6 @@ The mirror is not mine. B2084, theorem 1 (the closed line's reader): if a histor
 
 1. *At the two special points.* The reversal takes them to the two points of the turn with h, and there the law has nothing of its own. So terms at the points join the lone family to the others, by the cube of the shortest length (WHAT_THE_TWO_POINTS_CARRY.md).
 2. *With what goes round.* The reversal does not get along with the turn: it makes it the turn with h. What is light does not notice, and what goes round does, since there waves take part that h turns over. On L F L F L F F F what joins the lone family to the others is up to a third of a strength over 4 pi beside its own number in the e-table, and a tenth of that in the d-table (ROUND_THE_TWO_TABLES.md).
-3. That there are just two bendings of each kind is counted on eight spaces and not proved.
+3. That there are just two bendings of each kind is counted on eight spaces and not proved. *(Without a sign it is proved for most since 02:38 UTC, 12-27, and with a sign counted on 626: NO_THIRD_BENDING.md.)*
 4. *It picks no history and no family.* Which of the three it is hangs on the law: its number is the larger of the bendings' two on three of these spaces and the smaller on two.
 5. Not searched: whether a symmetry of the inner space that is a reversal has been used in this way elsewhere. I would be surprised if not.

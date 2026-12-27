@@ -1,0 +1,10 @@
+F        F's 1 | w / pi [0.3333] | least angle / pi 0.3333, gradient 1e-16 | volume of one round 1.014942 | tau 2.000000, det -1.000000, lam 2.414214
+LF       F's 1 | w / pi [0.25 0.5 ] | least angle / pi 0.2500, gradient 6e-17 | volume of one round 1.831931 | tau 4.828427, det -1.000000, lam 5.027339
+LLF      F's 1 | w / pi [0.2734 0.2734 0.6641] | least angle / pi 0.1680, gradient 3e-16 | volume of one round 2.406910 | tau 8.911889, det -1.000000, lam 9.022721
+LLLF     F's 1 | w / pi [0.3222 0.2148 0.3222 0.7852] | least angle / pi 0.1074, gradient 2e-16 | volume of one round 2.786805 | tau 14.671936, det -1.000000, lam 14.739780
+LFLFF    F's 3 | w / pi [0.2526 0.5756 0.2526 0.3665 0.3665] | least angle / pi 0.2122, gradient 2e-16 | volume of one round 4.558144 | tau 57.995678, det -1.000000, lam 58.012916
+FFF      F's 3 | w / pi [0.3333 0.3333 0.3333] | least angle / pi 0.3333, gradient 3e-16 | volume of one round 3.044825 | tau 14.000000, det -1.000000, lam 14.071068
+LLFLFFF  F's 4 | w / pi [0.2304 0.2597 0.6178 0.2639 0.4228 0.29   0.485 ] | least angle / pi 0.1420, gradient 2e-16 | volume of one round 6.105654 | tau 250.891655, det 1.000000, lam 250.887669
+LFF      F's 2 | w / pi [0.2301 0.385  0.385 ] | least angle / pi 0.1549, gradient 2e-16 | volume of one round 2.666745 | tau 11.656854, det 1.000000, lam 11.570427
+LLFF     F's 2 | w / pi [0.2219 0.2219 0.4157 0.4157] | least angle / pi 0.0969, gradient 4e-16 | volume of one round 2.989120 | tau 19.770785, det 1.000000, lam 19.720075
+LFLLF    F's 2 | w / pi [0.2685 0.5671 0.2488 0.2488 0.5671] | least angle / pi 0.1592, gradient 2e-15 | volume of one round 4.177751 | tau 45.443644, det 1.000000, lam 45.421628
