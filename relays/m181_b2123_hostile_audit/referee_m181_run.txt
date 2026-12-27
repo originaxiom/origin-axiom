@@ -1,0 +1,6 @@
+Disjoint Gauss Reduced-Form Cross-Check (T <= 30, D = T^2 + 4):
+  Gauss ALL  (T<=30): {0: 29, 1: 43, 3: 11} (total=83)
+  DFS   ALL  (T<=30): {0: 29, 1: 43, 3: 11} (total=83)
+  Gauss PRIM (T<=30): {0: 27, 1: 42, 3: 10} (total=79)
+  DFS   PRIM (T<=30): {0: 27, 1: 42, 3: 10} (total=79)
+  [PASS] 100% EXACT BIJECTION VERIFIED BETWEEN GAUSS REDUCED FORMS (D=T^2+4) AND NECKLACE DFS!

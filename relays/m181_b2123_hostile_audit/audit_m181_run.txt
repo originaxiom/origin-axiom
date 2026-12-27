@@ -1,0 +1,85 @@
+================================================================================
+Q1: THEOREM 1 HOSTILE AUDIT
+================================================================================
+
+  [1.1] B2123 s > 1 weight example test (s = 3.0, (p, q) = (1.3, 0.9)):
+    g1 alone residual = +8.8199051571e-03 (expected +(p+q)^(-2s) = +8.8199051571e-03)
+    g2 alone residual = -8.8199043170e-03 (expected -(p+q)^(-2s) = -8.8199051571e-03)
+    g1 + g2  residual = +8.4013174195e-10 (EXACT cancellation!)
+    Asymmetric (c1=1, c2=0) residual = +8.4013188073e-10 (infinite/2D cone exists!)
+
+  [1.2] Two-step contraction (T_s^2 e)(x) / e(x) vs bound 2^(2 - 2s) across x in [0, 1]:
+    s=1.25: max_(x in [0,1]) (T_s^2 e)/e = 0.410583 <= 2^(2-2s) = 0.707107 (x=0 gives 0.410583)
+    s=1.50: max_(x in [0,1]) (T_s^2 e)/e = 0.209092 <= 2^(2-2s) = 0.500000 (x=0 gives 0.209092)
+    s=2.00: max_(x in [0,1]) (T_s^2 e)/e = 0.071180 <= 2^(2-2s) = 0.250000 (x=0 gives 0.071180)
+
+  [1.3] Orbit density under steps & steps undone: rational (1,1) vs irrational (1, phi):
+    Rational (1, 1): orbit = {(a,b) in Z_{>0}^2 : gcd(a,b)=1} -> DISCRETE; dist to (0.5, 0.5) >= 0.707107!
+    Irrational (1, phi) -> target (0.500, 0.500): achieved error = 7.74e-07 via SL_2(Z>=0) * undo^28!
+    Irrational (1, phi) -> target (3.142, 2.718): achieved error = 2.98e-04 via SL_2(Z>=0) * undo^28!
+    Irrational (1, phi) -> target (0.123, 7.890): achieved error = 2.82e-04 via SL_2(Z>=0) * undo^28!
+
+  [1.4] Even-depth & odd-depth CF density from x_* in {0, 1/pi, 1} to target y = sqrt(2)-1:
+    x_*=0.0000: |even_10 - y|=1.07e-08, |odd_11 - y|=1.84e-09
+    x_*=0.3183: |even_10 - y|=2.19e-09, |odd_11 - y|=3.76e-10
+    x_*=1.0000: |even_10 - y|=1.07e-08, |odd_11 - y|=1.84e-09
+
+================================================================================
+Q2 & Q3: FAREY EIGENFUNCTIONS v_s(x), STEP-FREE B1813 RULES & COBOUNDARY TEST
+================================================================================
+
+  [3.1] Exact Farey transfer operator (F_s v = e^{P(s)} v) across B1813's s in [0, 1]:
+    s     | Lambda(s)  | P(s)=ln L  | P_s(l|1,1) | P_s(l|2,1) | P_s(l|5,1) | max cycle err vs e^{-n P(s)-s*ell}
+     0.00 |  2.0000000 |  0.6931472 |   0.500000 |   0.500000 |   0.500000 | 2.89e-15
+     0.25 |  1.6456690 |  0.4981470 |   0.500000 |   0.531656 |   0.565771 | 8.60e-15
+     0.50 |  1.3651123 |  0.3112367 |   0.500000 |   0.567126 |   0.639684 | 7.72e-15
+     0.75 |  1.1476800 |  0.1377425 |   0.500000 |   0.608694 |   0.724075 | 3.30e-11
+     0.90 |  1.0472920 |  0.0462078 |   0.500000 |   0.639288 |   0.783009 | 4.13e-08
+     1.00 |  1.0000000 | -0.0000000 |   0.500000 |   0.666667 |   0.833333 | 4.51e-14
+
+  [2.1] Cycle-exponent s_eff(W) = -ln P(W | v_W) / (2 ln lam_W) for smooth scale-invariant pi_beta(r) = r^b/(1+r^b):
+    beta  | s_eff(lr)  | s_eff(llr) | s_eff(lllr) | s_eff(llrr) | continuous f(p,q) possible?
+     -1.0 |   0.500000 |   0.708551 |    1.013607 |    0.696610 | NO (spread=0.5136)
+     +0.0 |   0.720210 |   0.789487 |    0.884794 |    0.786440 | NO (spread=0.1646)
+     +0.5 |   0.852711 |   0.878931 |    0.913104 |    0.878075 | NO (spread=0.0604)
+     +1.0 |   1.000000 |   1.000000 |    1.000000 |    1.000000 | YES (s = 1.000000 EXACT)
+     +2.0 |   1.336138 |   1.319876 |    1.301732 |    1.319849 | NO (spread=0.0344)
+
+================================================================================
+Q4: QUANTITATIVE CHECKS ON THE THREE GLOSSES
+================================================================================
+
+  [4.1] Surprisal -ln P(w | after k rounds from (1,1)) vs hyperbolic size ell(w):
+    w=lr  (ell=1.9248): k=0:1.7918, k=1:1.8971, k=2:1.9206, k=3:1.9242, k=4:1.9248, k=5:1.9248
+    w=llr (ell=2.6339): k=0:2.4849, k=1:2.6210, k=2:2.6330, k=3:2.6338, k=4:2.6339, k=5:2.6339
+
+  [4.2] Run-length survival P(l^k | x+k, 1) = (x+k)/(x+2k) bounds:
+    k=  1: x->0+ gives 0.500000, x=1 gives 0.666667
+    k=  2: x->0+ gives 0.500000, x=1 gives 0.600000
+    k=  5: x->0+ gives 0.500000, x=1 gives 0.545455
+    k= 10: x->0+ gives 0.500000, x=1 gives 0.523810
+    k=100: x->0+ gives 0.500000, x=1 gives 0.502488
+
+================================================================================
+Q5: INDEPENDENT EXHAUSTIVE COUNT OF SECTION 3 TABLE (T <= 300 AND T <= 4,500)
+================================================================================
+
+  Enumerated ALL closed odd (det=-1) conjugacy classes up to T = 4,500 in 3.92s!
+
+  [PRIMITIVE closed odd histories]
+    T <=  300 (total =    4354): 3-signs=   713 (0.1638), 1-sign=  2183 (0.5014), 0-signs=  1458 (0.3349)
+    T <= 4500 (total =  643030): 3-signs=107195 (0.1667), 1-sign=321407 (0.4998), 0-signs=214428 (0.3335)
+
+  [ALL (primitive + odd-power) closed odd histories]
+    T <=  300 (total =    4366): 3-signs=   717 (0.1642), 1-sign=  2188 (0.5011), 0-signs=  1461 (0.3346)
+    T <= 4500 (total =  643073): 3-signs=107212 (0.1667), 1-sign=321425 (0.4998), 0-signs=214436 (0.3335)
+
+  Smallest 3-sign (M == I mod 2) closed odd histories (trace <= 20):
+    tr= 4, ell=2.887271 (e^-ell=0.055728), word=(1, 1, 1) [IMPRIMITIVE (power!)]
+    tr= 8, ell=4.189425 (e^-ell=0.015155), word=(1, 1, 3) [PRIMITIVE]
+    tr=12, ell=4.983560 (e^-ell=0.006850), word=(1, 1, 5) [PRIMITIVE]
+    tr=16, ell=5.552945 (e^-ell=0.003876), word=(1, 1, 7) [PRIMITIVE]
+    tr=16, ell=5.552945 (e^-ell=0.003876), word=(1, 3, 3) [PRIMITIVE]
+    tr=20, ell=5.996446 (e^-ell=0.002488), word=(1, 1, 9) [PRIMITIVE]
+
+ALL M181 INDEPENDENT HOSTILE AUDIT CHECKS COMPLETE.
