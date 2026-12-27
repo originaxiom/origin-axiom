@@ -8,6 +8,13 @@
 
 The lines of `docs/THE_ARGUMENT.md` but one: the history is not closed. So it is a surface with one puncture, carried once round and turned over by the way; a space of finite volume with one long thin end, its own even curving on it. T goes once along that end. *A wave counts if its square has a finite sum.* That the volume is finite is what keeps a force at all: with an end that does not get thin there is neither force nor wave.
 
+*There are two ways of not closing, and this page is on the second* (said the same night, after B2123, section 4 of its *What stands against it*; the first form of the page did not say it):
+
+| | what it is | what is left |
+|---|---|---|
+| **it never comes back** | the letters go on, and no turn takes the end to the beginning | nothing turns the space over, so by line 8 no hand; and a space without end keeps no force at a finite strength. *Said from what a hand needs, and not worked out* |
+| **it comes back, and the end stays open** | the letters repeat, T goes once round, and T done twice is a way round and not nothing | **this page** |
+
 ## 1. One hand, and no point
 
 T moves every place, so by the rule for moved things (Lefschetz) all ways together count nothing. The forms have the constant wave, one hand; what stands against it is the way along the history, dt. *On the thin end dt is just too large to count:* its square goes on adding up the same amount for every length of the end. So the constant is left alone.
@@ -52,9 +59,11 @@ The line that a history is **closed** is the one that both willing judges pulled
 
 *And to agy-002's thought* (row 2452), that what has not broken stands on the open side: the hand is one more thing that does stand there. The three does not, and the whole family does not.
 
+*And to B2123,* that from inside nobody sees that a history closes. *By the letters nobody does.* If the lines of the argument hold there is another way to look: whoever counts whole families and finds three is not on a history whose end is open, or something has been put on that end. *That is a reading, with all the lines in it, and it says nothing of a history that never comes back.*
+
 ## Not claimed
 
-- That a history must be closed. It says what goes if it is not. A theory with something put on the end, a wall or states of its own, may be whole; none was looked at.
+- That a history must be closed. It says what goes if it comes back and its end is not. A theory with something put on the end, a wall or states of its own, may be whole; none was looked at.
 - Anything for another shape of the end than its own even curving, and what has the same finite sums.
 - That the count in section 2 and that with a direction in section 3 are zero for all histories: theorem 2 leaves -1 open, and the second is a count.
 - That the waves of the kind (1, 2) are just the classes that die on the end is known for spaces of this kind in general and taken from there, from memory; the growth in section 4 agrees with it.

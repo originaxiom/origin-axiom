@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311v (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S311w (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -22,7 +22,7 @@
 | P-967 | why should a surface ask a history's crowd besides its own? (what is left of time with the shape; *it must not be called time,* sm2) | the SM seat goes on | the SM seat |
 | P-971 | another road to four: is there a reason in two records for two values? | attacked by nobody | the web seat |
 | P-972 | **which history?** Three of four who sat before the wall see one line: what all share is the law, what one has is what happened. A fifth judge, the law of lengths, says three ticks, and it does not hold still | nothing is asked. *What is lost without the closing* is answered by the advisor's page: not the hand; the three, and the wholeness of a family | everybody, and nobody |
-| P-973 | **which letter comes next?** The question of somebody in the middle of a history (sm3, row 2448) | nobody has begun, and nobody is asked | open |
+| P-973 | **which letter comes next?** If its chance hangs on the two records alone, on no unit and no count of steps, and the history goes on: each record grows with the chance of its own share (B2123, main alone) | a hostile reading (main has asked for one); why there should be a chance at all | main |
 
 ## Answered
 
