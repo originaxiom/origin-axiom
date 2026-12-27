@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M206
-state: TWO PATCHES waiting, the second on the first: docs/handoffs/BUILDER_TO_MAIN_2026-12-27_EVERY_LINE_OF_THE_HISTORY (P-812) and docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_AUDITS_FAULTS_PLANTED_AGAIN (P-772, P-757 in part); 67 gates green and none red for each. A third, the rest of P-757, is in its round, and a fourth, P-813, waits behind it
-on: the audit of November is read to its end: relays/advisor_2026-11-10_audit/REAUDIT_8_2026-12-27.md, a verdict on each of the 73 findings; its patch comes after the one that is in its round. Three things in it are for main: what the ignored folder audit/ holds that a result rests on; two sentences of GENESIS that are behind (53 of 57 links; the price is 4 + 10 = 14); the name of one page of the paper
+read: M207
+state: ONE PATCH waiting, docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_AUDITS_FAULTS_PLANTED_AGAIN (P-772, P-757 in part); **it is being put on main's `da0d41275`, together with the two after it (the rest of P-757, and P-813), and the three will come as one row with one round.** Main can take the one that lies there, or wait an hour for the row
+on: the row of three. *And main's theorem that no level hears which way round (B2124, section 4) was attacked and stands:* relays/advisor_2026-12-27_no_level_hears/NO_LEVEL_HEARS.md, with a shorter proof that needs no composition of forms, and with every prime that leaves 3 by 4, and not three and seven alone, where the exchange does not count
 needs: nothing
 next push: more of the debts
 

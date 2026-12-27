@@ -1,0 +1,17 @@
+ N   with the exchange: reverse lost, mirror lost | without: reverse lost, mirror lost (det 1; det -1) | lost where p does not divide the discriminant
+ 2   0, 0; 0, 0 | 0, 0; 0, 0 | -   as expected
+ 3   0, 0; 0, 0 | 16, 16; 0, 0 | 0   as expected
+ 4   0, 0; 0, 0 | 24, 24; 0, 0 | -   as expected
+ 5   0, 0; 0, 0 | 0, 0; 0, 0 | -   as expected
+ 6   0, 0; 0, 0 | 96, 96; 0, 0 | -   as expected
+ 7   0, 0; 0, 0 | 96, 96; 0, 0 | 0   as expected
+ 8   0, 0; 0, 0 | 216, 216; 0, 0 | -   as expected
+ 9   0, 0; 0, 0 | 448, 448; 0, 0 | -   as expected
+10   0, 0; 0, 0 | 0, 0; 0, 0 | -   as expected
+11   0, 0; 0, 0 | 240, 240; 0, 0 | 0   as expected
+12   0, 0; 0, 0 | 960, 960; 0, 0 | -   as expected
+13   0, 0; 0, 0 | 0, 0; 0, 0 | -   as expected
+14   0, 0; 0, 0 | 576, 576; 0, 0 | -   as expected
+15   0, 0; 0, 0 | 1920, 1920; 0, 0 | -   as expected
+16   0, 0; 0, 0 | 1872, 1872; 0, 0 | -   as expected
+rows not as expected: 0
