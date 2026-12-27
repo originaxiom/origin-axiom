@@ -55,6 +55,16 @@ And there is a pretty case. If the middle reads the same both ways, as L R L doe
 
 The proof uses that the history is odd. For an even one with a single row the ends of the middle are alike, both R, and the same few lines leave a Q twice over, a half turn: both records go to their opposites. **So an even history has a partner on the other side too, but only up to a half turn, and with the half turn the hole is closed another way.** *(By hand for the matrices; I have measured no even one.)* That is the second time that I meet the half turn standing between even and odd.
 
+*Closed since, with the hole kept in the reckoning (`half_turn.py`, `half_turn.out.txt`, expectation 95d331f89, public first).* Beside its matrix a history now carries a whole number, + 1 for an L, - 1 for an R, and an exchange turns the sign of what follows; that number is what a matrix forgets about the hole. T = Q Q is the half turn, and T T is one whole turn round the hole.
+
+> **For even histories.** *G(v; k) = R v R L^k, run backwards, is T G(v'; - (k + 2)), where v' is v read backwards with its letters exchanged.*
+
+*Proof.* As above, R^-1 X L^-1 = L^-1 (R X* L) R^-1, and here X* = v'. So R^-1 X R^-1 = L^-1 R v' (L R^-1 L) R^-1 = L^-1 R v' Q R^-1, and Q R^-1 = L Q = R L^-1 T. T goes past every L and R; put it in front and go round. QED *(25,575 pairs, no exception; without T never; with the row off by one never. The odd theorem holds with the hole in the reckoning too, with nothing left over: 25,575 pairs.)*
+
+- **Here lies the difference of odd and even.** Give a history a half turn in each round and go round twice. *An odd one has undone it, (M T)(M T) = M M, since the exchange turns T about. An even one has gathered one whole turn round the hole.* So an odd history cannot be told by its size from the same one with a half turn, and an even one can be told from it.
+- For an even G with a row, the hole closed as the history itself says, G and T G are never one space: their first homology has |2 - t| and |2 + t| elements, t the sum of the matrix's corners, and t is above 2.
+- **So an even history forgets something else in the endless row than an odd one:** the rows after v, and the rows after v' with a half turn in each round, end in one place. *What is lost is a half turn and an exchange of the letters together.* I have still measured no size of an even one.
+
 ## Against it
 
 1. *The test that I had announced was a bad one, and it failed.* I had wanted to draw a curve through one family alone and read the other off it on the far side of zero. A curve of the ninth degree does not bear that: it missed by up to one. By my own word that would have sunk it. I hold the theorem because it is proved, and because the second test, which I made after the first had failed, goes there instead of guessing. *Who does not want to give me that should look at section 1 alone.*

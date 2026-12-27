@@ -1,0 +1,5 @@
+pairs: 25575 even, 25575 odd (v up to nine letters, k from -12 to 12)
+1. even, backwards = half turn and the partner: exceptions 0   and without the half turn it holds 0 times
+2. odd, backwards = the partner, hole kept: exceptions 0
+3. half turn done twice, even gives one whole turn: exceptions 0   odd gives none: exceptions 0
+4. even with k > 0: 12276; with |2 - t| = |2 + t|: 0
