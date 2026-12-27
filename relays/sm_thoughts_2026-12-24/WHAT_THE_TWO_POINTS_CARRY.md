@@ -35,6 +35,10 @@ Let q be the shortest length for which the law is meant, over the size of the hi
 
 If one sentence is to be written down that can be wrong, it is the long relation, and not the short one that is easier to say. With it has to be written down how much the last two rows may do. *That needs the value and the size of the history, which nobody has. So it is still not one that can be asked, but it is clear now what is missing: a bound on two things, and no longer on the law.*
 
+## 4a. What they cannot do (added 22:28 UTC, 12-27)
+
+M146 asks whether something keeps such a term off the lightest pair. *The form does.* At the points the size has spin 0, the closed step odd spins and a bending even ones, so size with a bending gets nothing there, ever; and with fewer than four differences the block of the bendings comes to both tables alike. What is left turns the row of the closed step by an angle. Proof and trials: relays/sm_M146_P952/REPORT.md.
+
 ## 5. Against it
 
 - "No number large or small without a reason" is a habit of thought and no theorem.

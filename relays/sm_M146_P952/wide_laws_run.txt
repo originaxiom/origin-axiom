@@ -1,0 +1,15 @@
+L F L F L F F F, sign 01 | corner of the d-table [ 6.  -2.1], of the e-table [-12.5   4.4] times X (over the size with the step); the row 1.012 long
+     numbers over 0.5 powers of ten: masses far apart in 0 of 20000, too few
+     numbers over 1.0 powers of ten: masses far apart in 52 of 20000, too few
+     numbers over 2.0 powers of ten,  679 far apart: log rho over X, less the column: middle   12.5, half between   12.5 and   12.5, nine in ten between    12.5 and    12.5 | by the corners alone    -0.0 to     0.0 | looks like a no by more than 1.1, for X = 0.001, 0.003, 0.01: 0 0 0 in a thousand
+     numbers over 3.0 powers of ten, 1176 far apart: log rho over X, less the column: middle   12.5, half between   12.5 and   12.5, nine in ten between    12.5 and    12.5 | by the corners alone    -0.0 to     0.0 | looks like a no by more than 1.1, for X = 0.001, 0.003, 0.01: 0 0 0 in a thousand
+L F L F F F F, sign 01 | corner of the d-table [-0.1 -2.4], of the e-table [-0.8  8.3] times X (over the size with the step); the row 1.172 long
+     numbers over 0.5 powers of ten: masses far apart in 0 of 20000, too few
+     numbers over 1.0 powers of ten: masses far apart in 54 of 20000, too few
+     numbers over 2.0 powers of ten, 1418 far apart: log rho over X, less the column: middle    3.7, half between    2.8 and    4.8, nine in ten between     0.1 and     7.6 | by the corners alone    -3.6 to     3.8 | looks like a no by more than 1.1, for X = 0.001, 0.003, 0.01: 0 0 1 in a thousand
+     numbers over 3.0 powers of ten, 2047 far apart: log rho over X, less the column: middle    3.7, half between    2.3 and    5.3, nine in ten between   -11.4 and    18.5 | by the corners alone   -15.1 to    14.8 | looks like a no by more than 1.1, for X = 0.001, 0.003, 0.01: 0 0 1 in a thousand
+L L F L F F F F, sign 01 | corner of the d-table [-3.3  2. ], of the e-table [ 8.5 -6.1] times X (over the size with the step); the row 1.407 long
+     numbers over 0.5 powers of ten: masses far apart in 0 of 20000, too few
+     numbers over 1.0 powers of ten,  278 far apart: log rho over X, less the column: middle    5.9, half between    5.3 and    6.5, nine in ten between     4.4 and     7.4 | by the corners alone    -1.4 to     1.6 | looks like a no by more than 1.1, for X = 0.001, 0.003, 0.01: 0 0 0 in a thousand
+     numbers over 2.0 powers of ten, 3552 far apart: log rho over X, less the column: middle    6.0, half between    4.8 and    7.0, nine in ten between    -5.9 and    17.5 | by the corners alone   -11.7 to    11.7 | looks like a no by more than 1.1, for X = 0.001, 0.003, 0.01: 0 0 1 in a thousand
+     numbers over 3.0 powers of ten, 4000 far apart: log rho over X, less the column: middle    6.1, half between    3.8 and    7.4, nine in ten between  -136.3 and    80.9 | by the corners alone  -142.5 to    75.1 | looks like a no by more than 1.1, for X = 0.001, 0.003, 0.01: 0 0 2 in a thousand

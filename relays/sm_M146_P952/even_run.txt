@@ -1,0 +1,8 @@
+FLFLFLLL  squares of the light waves at a place and at the one opposite, about the near point: step 7e-06, bendings with the sign 6e-05, without 9e-05 | about the far point: 3e-05 2e-04 4e-04
+LFLFLF    squares of the light waves at a place and at the one opposite, about the near point: step 1e-06, bendings with the sign 6e-05, without 3e-05 | about the far point: 5e-05 8e-04 2e-03
+LLFFLFFF  squares of the light waves at a place and at the one opposite, about the near point: step 2e-05, bendings with the sign 8e-05, without 1e-04 | about the far point: 1e-04 2e-03 2e-03
+FFFFFL    squares of the light waves at a place and at the one opposite, about the near point: step 2e-06, bendings with the sign 2e-05, without 8e-05 | about the far point: 1e-05 4e-04 4e-04
+LLFLLFLF  squares of the light waves at a place and at the one opposite, about the near point: step 6e-06, bendings with the sign 1e-04, without 8e-05 | about the far point: 5e-05 2e-03 2e-03
+LFLFFFF   squares of the light waves at a place and at the one opposite, about the near point: step 1e-05, bendings with the sign 1e-04, without 7e-05 | about the far point: 3e-04 4e-03 3e-03
+LLFLFFFF  squares of the light waves at a place and at the one opposite, about the near point: step 1e-05, bendings with the sign 4e-04, without 2e-04 | about the far point: 2e-04 1e-02 4e-03
+LFLFLFFF  squares of the light waves at a place and at the one opposite, about the near point: step 2e-05, bendings with the sign 2e-04, without 8e-05 | about the far point: 2e-05 8e-04 9e-04

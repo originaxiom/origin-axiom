@@ -1,0 +1,15 @@
+right tables, far apart, nothing added: looks like a no by more than one in a hundred: 0.0 in a thousand
+the term over the lightest d-kind | any table, the same to both: looks like a no by more than 1.1, by more than 1.5 | of the points' form (turned rows, the same block): by more than 1.1, by more than 1.5
+      0.1 (in the middle 0.0001 of the heaviest) |     0     0 |   0.0   0.0 in a thousand
+      0.3 (in the middle 0.0002 of the heaviest) |     7     0 |   0.0   0.0 in a thousand
+      1.0 (in the middle 0.0007 of the heaviest) |    87     9 |   0.0   0.0 in a thousand
+      3.0 (in the middle 0.0021 of the heaviest) |   149    23 |   0.0   0.0 in a thousand
+     10.0 (in the middle 0.0069 of the heaviest) |   168    21 |   0.0   0.0 in a thousand
+     30.0 (in the middle 0.0208 of the heaviest) |   178    14 |   0.0   0.0 in a thousand
+    100.0 (in the middle 0.0692 of the heaviest) |   196    13 |   7.5   0.1 in a thousand
+the points' term over the heaviest, for all alike:
+   0.003 | rows alone   0.0   0.0   0.0 | the same block besides, of that size   0.0   0.0   0.0 in a thousand (by more than 1.1, 1.2, 1.5)
+   0.010 | rows alone   0.1   0.0   0.0 | the same block besides, of that size   0.0   0.0   0.0 in a thousand (by more than 1.1, 1.2, 1.5)
+   0.030 | rows alone   0.3   0.1   0.0 | the same block besides, of that size   0.1   0.0   0.0 in a thousand (by more than 1.1, 1.2, 1.5)
+   0.100 | rows alone   7.7   1.9   0.2 | the same block besides, of that size   6.2   1.2   0.1 in a thousand (by more than 1.1, 1.2, 1.5)
+   0.300 | rows alone  83.5  31.4   4.1 | the same block besides, of that size 100.4  35.4   4.0 in a thousand (by more than 1.1, 1.2, 1.5)

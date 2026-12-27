@@ -1,0 +1,17 @@
+L F L F L F F F, 01 | the corners, over the size with the step: 6.4 X in d, 13.3 X in e; 0 degrees between them
+L F L F F F F, 11 | the corners, over the size with the step: 0.2 X in d, 0.1 X in e; 83 degrees between them
+F F F F F L, 11 | the corners, over the size with the step: 2.5 X in d, 7.8 X in e; 6 degrees between them
+L F L F F F F, 01 | the corners, over the size with the step: 2.4 X in d, 8.3 X in e; 7 degrees between them
+     X 0.001, laws over 2 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0    0   0    2   0    4   0    0   0 | that of e alone by 30, 60, 90:   0   0    0   0    6   0
+     X 0.001, laws over 3 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0    0   0   50   0   45   2    2   0 | that of e alone by 30, 60, 90:   0   0   23   0  149  55
+     X 0.003, laws over 2 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0    0   0   39   0   40   0    0   0 | that of e alone by 30, 60, 90:   0   0    0   0  141  10
+     X 0.003, laws over 3 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0   16   0  140   5   97  13   11   0 | that of e alone by 30, 60, 90:   0   0  106   0  341 185
+     X 0.010, laws over 2 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0    4   0  186   6  104   4    7   0 | that of e alone by 30, 60, 90:   0   0  102   0  599 247
+     X 0.010, laws over 3 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0   96   0  318  14  164  60   49   0 | that of e alone by 30, 60, 90:   0   0  304   0  620 419
+L L F L F F F F, 01 | the corners, over the size with the step: 3.9 X in d, 10.4 X in e; 5 degrees between them
+     X 0.001, laws over 2 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0   12   0    0   0    0   0    0   0 | that of e alone by 30, 60, 90:   0   0   29   0    1   0
+     X 0.001, laws over 3 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   2   0   49  13    4   0    0   0    0   0 | that of e alone by 30, 60, 90:  28   4  136  66   38  11
+     X 0.003, laws over 2 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   0   0   62  10    1   0    0   0    0   0 | that of e alone by 30, 60, 90:  18   0  190  56   30   1
+     X 0.003, laws over 3 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   9   0   97  34   27   0    0   0    0   0 | that of e alone by 30, 60, 90:  84  24  268 168  100  47
+     X 0.010, laws over 2 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:   6   0  159  45   24   0    0   0    0   0 | that of e alone by 30, 60, 90: 142  18  442 245  189  59
+     X 0.010, laws over 3 powers of ten, in a thousand by more than 1.1 and 1.5: as they are   0   0 | both turned by 30, 60, 90, 120, 150 degrees:  39   0  172  72   92   0    1   0    0   0 | that of e alone by 30, 60, 90: 194  77  410 296  221 127
