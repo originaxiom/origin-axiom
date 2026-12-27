@@ -218,3 +218,7 @@ peers' notes.
 **What I would choose (2026-12-27, at the author's word to all seats).** relays/sm3_bank/thoughts/WHAT_I_WOULD_CHOOSE.md, an opinion. *Stop adding, and finish:* one page to a person outside, now; one question to nature about the three strengths, with its ways out closed and its no said beforehand, opened by the author; no new line until both are answered. I expect a no from nature, and say so.
 
 **For the author, a question (P-952):** to whom does the page on five and four go? It waits for nothing else.
+
+**The author's answer (2026-12-27): for now the page on five and four goes to nobody; continue.** So the question above is answered.
+
+**One sentence that nature could deny (2026-12-27, for P-952).** relays/sm3_bank/thoughts/ONE_SENTENCE.md, expectation 62466c134 public first; in letters, no measured number. *On three ticks the argument as it stands says r = (2 less 3) / (1 less 2) = 1/2 at one loop, whatever the size, the lengths and the strength are:* the force pulls along one line on every history, and matter's heavy waves are alike for all four signs (2,196 levels, no exception). On a curved history one number m comes in. With the doublet that gives mass it is the plain theory's old number, 115/218. Not decided: the margin (second loop; terms made of whole ways round). Whether anybody looks is the author's alone. *An attack would be welcome, above all on m = 0 and on the last row of its section 3.*

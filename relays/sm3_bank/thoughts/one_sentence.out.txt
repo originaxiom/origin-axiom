@@ -1,0 +1,7 @@
+special places on three ticks: 2
+differences (1 less 2, 2 less 3): the force with the sign 2 1  without -2 -1  matter with the sign -8/5 1
+r from the force alone: 1/2   with one doublet beside: 115/218
+label by direction, one hand: levels 2196, not alike for the four signs 0; at nought [3, 3, 3, 3]
+label by direction, the other: levels 2196, not alike for the four signs 0; at nought [0, 0, 0, 0]
+label by signs, one hand: levels 2196, not alike for the four signs 0; at nought [3, 3, 3, 3]
+label by signs, the other: levels 2196, not alike for the four signs 0; at nought [0, 0, 0, 0]
