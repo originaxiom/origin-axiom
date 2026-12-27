@@ -1,0 +1,1 @@
+FAILED: tree, distinct or self term at degree 1

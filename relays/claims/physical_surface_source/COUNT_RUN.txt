@@ -1,0 +1,5 @@
+DECISIVE: vertices 1 tree, distinct correction, self extra 3 0 -5
+DECISIVE: vertices 2 tree, distinct correction, self extra -11 18 40
+DECISIVE: vertices 3 tree, distinct correction, self extra 89 -1217/3 -500
+DECISIVE: vertices 4 tree, distinct correction, self extra -2969/3 16847/2 22505/3
+DECISIVE: vertices 5 tree, distinct correction, self extra 156425/12 -347843/2 -745315/6
