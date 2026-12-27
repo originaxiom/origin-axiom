@@ -42,7 +42,7 @@ It is finite, and the shortest length is not in it. *For the strengths* all that
 | L F L F L F | 0.743 | 2.39 | 1.60 | 0.95 | **2.2** |
 | L F L F L F F F | 0.916 | 1.59 | 1.59 | 2.00 | **4.9** |
 
-*How sure.* N to 0.1, m to 0.05, by two different ends of the search. *(I had said so of the wrong two lines as well: I had tried the ends and not the beginning.)* *Checks that could have failed, said beforehand:* every length turns up a whole number of times, to 1e-6; at long times the counts go to 1, 0, -1, 1 and 2, as they must. With the turnings taken wrongly they do not.
+*How sure.* N to 0.1, m to 0.05, by two different ends of the search. *(I had said so of the wrong two lines as well: I had tried the ends and not the beginning.)* *(16:30 UTC, 12-27: each of the four sums in N has a second road now that shares no program with it, on all eight histories: ANOTHER_ROAD.md, THE_TURNED_ONES.md.)* *Checks that could have failed, said beforehand:* every length turns up a whole number of times, to 1e-6; at long times the counts go to 1, 0, -1, 1 and 2, as they must. With the turnings taken wrongly they do not.
 
 ## 4. What it says
 

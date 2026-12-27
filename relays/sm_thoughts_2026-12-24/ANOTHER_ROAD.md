@@ -63,7 +63,7 @@ The others to a tenth as before. Two programs give the new ones: the old one beg
 
 ## 4. What is still not tried by another road
 
-- *The numbers with the turn put in.* N needs them, and the theorem says nothing of them: what turns space over cancels in it. They add up to 1 without a sign and to 0 with, at late times, to 0.002; that is all there is.
+- *The numbers with the turn put in.* N needs them, and the theorem says nothing of them: what turns space over cancels in it. They add up to 1 without a sign and to 0 with, at late times, to 0.002; that is all there is. *(16:30 UTC: there is a second road for them now, the tones themselves, and it agrees on all eight histories: THE_TURNED_ONES.md.)*
 - *That N is put together rightly out of the four sums.* The weights main has made again by hand (row 2409).
 - `closed_ways/`, the files for others, is as good as this program's list, and stops at the length 4.
 
