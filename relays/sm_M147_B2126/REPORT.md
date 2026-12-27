@@ -49,7 +49,7 @@ Two things join the lone bending of Q to the closed step, each once with X: in t
 - *What is left on the last one:* there the corners are small altogether and have as much along the lone bending as beside it. For laws over three powers of ten that is no longer small beside the light pair.
 - **The two points:** with a term of one and a half in a hundred of the heaviest, which is twenty times the lightest, 0 to 2 of a thousand are off by more than 1.1; at five in a hundred 2, 2 and 33. *The block that they bring is nearly parted into lone and other by itself* (what joins the two is 0.00 to 0.3, beside 0.6 to 2.1), and the rule feels only the square of that.
 
-**So I would have section 4 say:** "one of the two light e-kinds weighs, but for N X, what one of the two light d-kinds weighs; *which with which is not said;* and that d-kind has next to no share in the heavy u-kind, (K X)^2 with K below 1.4 in nine of ten." *It gives luck four chances in the place of two,* and that has to stand beside it. The part on the share needs no pairs at all.
+**So I would have section 4 say:** "one of the two light e-kinds weighs, but for N X, what one of the two light d-kinds weighs; *which with which is not said;* and that d-kind has next to no share in the heavy u-kind, (K X)^2 with K below 1.4 in nine of ten." *It gives luck four chances in the place of two, which comes to 1.6 times as much* (relays/sm_thoughts_2026-12-24/HOW_MUCH_A_YES_WOULD_SAY.md), and that has to stand beside it. The part on the share needs no pairs at all.
 
 **The second sentence,** the window, is for these histories what it was: it takes the pairs in their order and does not mind the passing. A right table looks like a no in none of a thousand on the first two, for every law tried.
 
