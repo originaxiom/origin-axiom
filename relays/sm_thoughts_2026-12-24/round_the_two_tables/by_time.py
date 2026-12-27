@@ -8,7 +8,7 @@ def E1(A, C):
     d = np.abs(A - C); return np.exp(-np.minimum(A, C)) * np.where(d < 1e-8, 1 - d / 2, -np.expm1(-d) / np.where(d < 1e-8, 1, d))
 def EX(A, C):
     """int_0^1 x exp(-(x A + (1 - x) C)) dx"""
-    d = A - C; s = np.abs(d) < 1e-3; e = np.where(s, 1, d); big = np.exp(-C) * -np.expm1(-d) / e ** 2 - np.exp(-A) / e; return np.where(s, np.exp(-C) * (.5 - d / 3 + d * d / 8 - d ** 3 / 30), big)
+    d = A - C; s = np.abs(d) < 1e-3; e = np.where(s, 1, d); big = np.where(np.abs(d) > 1, np.exp(-C) - np.exp(-A), np.exp(-C) * -np.expm1(-np.clip(d, -1, 1))) / e ** 2 - np.exp(-A) / e; return np.where(s, np.exp(-C) * (.5 - d / 3 + d * d / 8 - d ** 3 / 30), big)
 class Three:
     """sum over i, j, k of  B*_jk M_ji A_ik  x  (integral over the triangle of exp(-T (x1 a_i + x2 b_j + x3 c_k)))"""
     def __init__(self, M, a, b):

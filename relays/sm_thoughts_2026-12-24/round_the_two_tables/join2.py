@@ -1,0 +1,2 @@
+import sys, numpy as np
+run, nm, up, cutat = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]); LL = 38; a, b = np.load("T_%s/low/clean_%s.npz" % (run, nm)), np.load("%s/t_%s.npz" % (up, nm)); pad = lambda c: np.pad(c, ((0, 0), (0, (LL + 1) ** 2 - c.shape[1]))); p, q = a["v"] < cutat, b["v"] >= cutat; np.savez("T_%s/clean_%s.npz" % (run, nm), v=np.r_[a["v"][p], b["v"][q]], res=np.r_[a["res"][p], b["res"][q]], c=np.vstack([pad(a["c"][p]), pad(b["c"][q])]), n=b["n"], parity=b["parity"], chi=b["chi"], L=LL, vol=b["vol"]); print(nm, "joined", p.sum(), "+", q.sum())

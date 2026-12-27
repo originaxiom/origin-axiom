@@ -38,11 +38,13 @@ All tones of the history up to a height of 7.4 (`tones_LFLFLFFF.txt`: some 70 nu
 | L F L F F F F | 11 | yes | 0.834, 0.651 | 17.8 (to 0.2) | nothing | 9.1 | **8.7** |
 | L F L F F F F | 01 | the run is, the sign is not kept | 0.651, 0.651 | 12.0 (to 0.4) | 0.6 to either side | 7.8 | **4.2** |
 | L L F L F F F F | 01 | no | 0.357, 0.736 | 12.2 (to 0.5) | 1.1 to either side | 7.1 | **5.1** |
+| **F F F F F L** *(00:01 UTC, 12-27)* | 11 | yes | 0.863, 0.431 | 7.7 (to 0.4) | nothing | 11.2 | **- 3.5** |
 
-*What the law can do:* 2500 laws drawn at random, their numbers over half a power of ten and with any phases; nine in ten lie so near. *To how much:* by where the fit of the short times begins (0.09, 0.105, 0.125); the tones up to 7.4, laid against the closed ways as below. F F F F F L is not ready: a way as short as 0.431 carries the sign there, and that wants higher tones.
+*What the law can do:* 2500 laws drawn at random, their numbers over half a power of ten and with any phases; nine in ten lie so near. *To how much:* by where the fit of the short times begins (0.09, 0.105, 0.125); the tones up to 7.4, laid against the closed ways as below. *F F F F F L wanted higher tones,* since a way as short as 0.431 carries the sign there: 806 of them up to 10.8, against the closed ways within 0.2 up to 9.5 on five of the six lists, and within 0.4 for the numbers without the sign (`counts_FFFFFL.txt`; before, one in ten had been missing above 7.5). With them the fit can begin at 0.042 to 0.09, and gives 7.3, 7.7, 7.9, 7.7 and 7.0.
 
 - **Where no family is quite alone it still hangs almost only on the history.** *I had expected otherwise.* It has to do with how near these two are to having one alone ((s - n) n over d is 1.03 and 1.06); on L L F F L F F F, where it is 2, I expect more.
-- *There is no one number for all.* So the long relation can be asked only of a history that is named beforehand. With four histories there are four numbers to choose from, and whoever picks one afterwards has tested nothing.
+- **On F F F F F L it goes the other way.** The tables bring less than elsewhere (the lone family - 3.8, where L F L F L F F F has - 8.6), and the strengths take off more: the short way with the sign makes the twelve heavy ones of the force heavy. *So not even the sign of the number is one for all.*
+- *There is no one number for all.* So the long relation can be asked only of a history that is named beforehand. With five histories there are five numbers to choose from, and whoever picks one afterwards has tested nothing.
 
 ## 4. The checks
 
@@ -67,5 +69,5 @@ All tones of the history up to a height of 7.4 (`tones_LFLFLFFF.txt`: some 70 nu
 
 - SU(5), matter with an own spin and a direction, one letter with a direction whose doublet weighs nothing; first order in the strength. *What goes round on the doublet itself is the same for both tables and is left out.* What the heavy u-kind and the tables themselves do at that size is not computed.
 - *The scheme.* The numbers are for strengths and masses counted so that the force keeps all its directions. In the books' usual one rho gets 2 X more from the masses and 20/37 X more from the strengths (`check_scheme.py`; the two rules from memory).
-- Four cases on three histories, and a history is not chosen by this. Of the eight, those with a very short way that carries the sign (from 0.206 on) are not computed.
+- Five cases on four histories, and a history is not chosen by this. Of the eight, those with a way that carries the sign and is shorter still (0.206, 0.259 and 0.419) are not computed, nor is L F L F L F.
 - Terms of the law at the two special points come on top, by the cube of the shortest length.
