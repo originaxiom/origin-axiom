@@ -1,0 +1,4 @@
+DECISIVE: lowest transverse frequency in units of pi 0 2 1 1
+DECISIVE: joint row square and source bounds 5/81 40/81
+DECISIVE: positive iteration norm at most 161/162
+DECISIVE: per retained radial dimension at least 64/65
