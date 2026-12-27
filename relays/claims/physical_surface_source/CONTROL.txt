@@ -1,0 +1,3 @@
+DECISIVE: count derivative 2267/47522
+DECISIVE: all modes versus projected 1/3 1/12
+FAILED: independent local determinant variation
