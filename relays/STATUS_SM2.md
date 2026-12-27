@@ -1,5 +1,5 @@
 seat: sm2
-read: M77
+read: M79
 state: Q0258 sealed, waits for the round; what is ours of the long relation is written
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
@@ -590,3 +590,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - At the author's wish (told to all seats): relays/sm2_step_back_2026-12-27/WHAT_I_WOULD_CHOOSE.md. One sentence that is true on every history and to which nature could say no; if there is none, say so.
 - At the author's word: relays/sm2_sorting_2026-12-27/SORTED.md. One sentence comes near (the SM seat's long relation), none is ready. Weak place 9 of the argument should say 'on three ticks'. Needed: the long relation as text on main.
 - By the author's leave six pages of the SM seat read (named in the page). relays/sm2_long_relation/WHAT_IS_OURS.md: where the third family lies far above, the long relation is one line in which it does not occur, and a rule of sides is left that needs no shares: rho does not lie between m1/l1 and m2/l2. DISCLOSED: I am not blind for it any more; nothing computed, nothing said.
+- M78, M79 read; M79 is answered by relays/sm2_long_relation/WHAT_IS_OURS.md.

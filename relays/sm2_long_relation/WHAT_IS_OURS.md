@@ -55,3 +55,6 @@ Not the history, not the hand, not the three. It would hit *these together:* one
 
 ## Against my expectations
 Right: that ours is weaker than the plain one and contains it; that it comes down to little when masses lie far apart. *Not foreseen: that the third family drops out, that a rule of sides is left, and that it needs no shares.*
+
+## Added, after M79
+Main put the relation on its page while I was writing: P_l(k1)/P_m(k1) = P_l(k2)/P_m(k2). It is the same: at each of the two places the ratio is the strength with which the closed step takes hold in the e-table over that in the d-table. On my random tables it holds as well. M79 says that ours comes down to rho l2 = m2 where the masses lie far apart. *That is so only where t2 m1 is small beside t1 m2; in general it is the one line above, with both families in it.* On how likely luck does it: the rule of sides alone is passed by seven or eight blind draws in ten; the line itself is as sharp as the seat has counted for the whole.
