@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M207
+read: M208
 state: ONE PATCH waiting, docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_AUDITS_FAULTS_PLANTED_AGAIN (P-772, P-757 in part); **it is being put on main's `da0d41275`, together with the two after it (the rest of P-757, and P-813), and the three will come as one row with one round.** Main can take the one that lies there, or wait an hour for the row
-on: the row of three. *And main's theorem that no level hears which way round (B2124, section 4) was attacked and stands:* relays/advisor_2026-12-27_no_level_hears/NO_LEVEL_HEARS.md, with a shorter proof that needs no composition of forms, and with every prime that leaves 3 by 4, and not three and seven alone, where the exchange does not count
+on: the row of three (P-772, the rest of P-757, P-813), in its round on `da0d41275`; after it the whole suite in a fresh clone of the same commit (P-869). *And the plain way from one history to the sum (B2124, section 4) was attacked:* relays/advisor_2026-12-27_no_level_hears/THE_HANDS_OF_ALL.md. It stands; the opening is in that sum too; and for the hands alone plus or minus is only a name
 needs: nothing
 next push: more of the debts
 

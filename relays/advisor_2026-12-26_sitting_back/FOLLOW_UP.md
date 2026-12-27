@@ -1,6 +1,6 @@
 # The leads of 2026-12-26, so that none is forgotten
 
-*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S312a (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
+*Kept by the advisor seat, at the author's wish. All are in main's register; as they stand at S312b (2026-12-27). This page is gone through at every landing of main's, and a line leaves it only with its answer.*
 
 ## Open
 
@@ -23,7 +23,7 @@
 | P-971 | another road to four: is there a reason in two records for two values? | attacked by nobody | the web seat |
 | P-972 | **which history?** From inside nobody has to pick: nearly every long history looks alike near by (row 2465). *What is lost without the closing* is read hostilely (sm2, row 2469) and holds, with one number of which nobody has shown that it is never nought | that number: lam - 1/lam on the inner ways of the punctured surface | nobody yet |
 | P-973 | **which letter comes next?** The share is singled out by this, that the records say by themselves how likely their past was (B2123, written again after agy-002, M181); and by going straight ahead on a flat surface (sm3, row 2464) | why there should be a chance at all | open |
-| P-974 | **do the odd histories count with a plus or with a minus, and the adds?** (B2124.) In the sum over all it is the mirror and no hand (agy-exp, row 2474; the advisor's own first step). No level tells a history from its mirror or its reverse as long as the odd ones count (main's theorem; attacked by the advisor, it stands) | which sign, if chance is not asked for; and whether anything that is no remainder could carry a hand | open |
+| P-974 | **do the odd histories count with a plus or with a minus, and the adds?** (B2124.) In the sum over all it is the mirror and no hand; no level tells a history from its reverse. The hands of all histories are the odd ones by themselves (main), and for them the sign is only a name (the advisor, THE_HANDS_OF_ALL.md, read by nobody yet) | chance asks for the plus, and matter does not ask: is there anything that asks for the minus? | open |
 
 ## Answered
 
