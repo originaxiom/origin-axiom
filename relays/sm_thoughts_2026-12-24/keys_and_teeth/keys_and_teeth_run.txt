@@ -1,0 +1,91 @@
+ 5 moves:      0 keys, of them    0 their own reverse with the sign kept | up to here       0 keys (0 with both ways round and all signs counted) | 0.0 yes-or-no's to name one
+ 6 moves:      2 keys, of them    2 their own reverse with the sign kept | up to here       2 keys (2 with both ways round and all signs counted) | 1.0 yes-or-no's to name one
+ 7 moves:      2 keys, of them    1 their own reverse with the sign kept | up to here       4 keys (5 with both ways round and all signs counted) | 2.0 yes-or-no's to name one
+ 8 moves:      8 keys, of them    6 their own reverse with the sign kept | up to here      12 keys (15 with both ways round and all signs counted) | 3.6 yes-or-no's to name one
+ 9 moves:     12 keys, of them    4 their own reverse with the sign kept | up to here      24 keys (39 with both ways round and all signs counted) | 4.6 yes-or-no's to name one
+10 moves:     29 keys, of them   14 their own reverse with the sign kept | up to here      53 keys (83 with both ways round and all signs counted) | 5.7 yes-or-no's to name one
+11 moves:     45 keys, of them    9 their own reverse with the sign kept | up to here      98 keys (164 with both ways round and all signs counted) | 6.6 yes-or-no's to name one
+12 moves:     96 keys, of them   30 their own reverse with the sign kept | up to here     194 keys (326 with both ways round and all signs counted) | 7.6 yes-or-no's to name one
+13 moves:    160 keys, of them   20 their own reverse with the sign kept | up to here     354 keys (626 with both ways round and all signs counted) | 8.5 yes-or-no's to name one
+14 moves:    318 keys, of them   62 their own reverse with the sign kept | up to here     672 keys (1200 with both ways round and all signs counted) | 9.4 yes-or-no's to name one
+15 moves:    559 keys, of them   41 their own reverse with the sign kept | up to here    1231 keys (2283 with both ways round and all signs counted) | 10.3 yes-or-no's to name one
+16 moves:   1080 keys, of them  126 their own reverse with the sign kept | up to here    2311 keys (4317 with both ways round and all signs counted) | 11.2 yes-or-no's to name one
+17 moves:   1959 keys, of them   84 their own reverse with the sign kept | up to here    4270 keys (8151 with both ways round and all signs counted) | 12.1 yes-or-no's to name one
+
+25 keys with their teeth: root of k_1/k_2 (the lesser over the greater), n/s, own reverse
+   LLLLLFLFFFF  01  0.0343  0.9987  
+   LLLLFLFFFF   01  0.0503  0.9972  
+   LLLFLFFFF    01  0.0777  0.9936  
+   LLLLLFLFLFFF 01  0.1001  0.9880  
+   LLFLFFFF     01  0.1342  0.9814  
+   LLLLFLFLFFF  01  0.1440  0.9776  
+   LLLFLFLFFF   01  0.2220  0.9506  
+   FFFFFLFFL    01  0.2284  0.7773  
+   FFLFLFFLL    10  0.2370  0.8813  
+   LFLFFFF      01  0.2655  0.9323  
+   LLLLFLFLFFF  10  0.3251  0.4417  
+   LLLFLFFFF    10  0.3550  0.7639  
+   LLFLFLFFF    01  0.3624  0.8809  
+   LLFFLFFF     11  0.3667  0.7094  
+   LLLLLFLFFFF  10  0.3729  0.5800  
+   LLLLLFLFFFF  11  0.4286  0.1552  
+   FFFFFL       11  0.4373  0.8395  own reverse
+   LLLFLFFFF    11  0.4680  0.1814  
+   LFLFLFFF     01  0.5099  0.7936  own reverse
+   LLFLFLFFF    10  0.5293  0.3958  
+   FLFLFLLL     10  0.5498  0.7678  own reverse
+   LLLLFLFLFFF  11  0.5709  0.6130  
+   LFLFFFF      11  0.5881  0.2570  own reverse
+   LLFLFLFFF    11  0.6739  0.6870  
+   LLFLLFLF     10  0.7399  0.3541  own reverse
+spread: log of the first from -3.37 to -0.30, the second from 0.155 to 0.999
+
+how many keys fit a lock by chance, if both teeth are known to within a part e (the first by its size, the second beside one)
+   e = 0.100: one key fits with the chance 0.0154 if the teeth lie evenly over the box, 0.0167 by the pairs of the computed ones | keys that fit by chance, up to 8, 10, 13, 16 moves: 0.19  0.82  5.47  35.69
+   e = 0.050: one key fits with the chance 0.0039 if the teeth lie evenly over the box, 0.0000 by the pairs of the computed ones | keys that fit by chance, up to 8, 10, 13, 16 moves: 0.05  0.20  1.37  8.92
+   e = 0.030: one key fits with the chance 0.0014 if the teeth lie evenly over the box, 0.0000 by the pairs of the computed ones | keys that fit by chance, up to 8, 10, 13, 16 moves: 0.02  0.07  0.49  3.21
+   e = 0.020: one key fits with the chance 0.0006 if the teeth lie evenly over the box | keys that fit by chance, up to 8, 10, 13, 16 moves: 0.01  0.03  0.22  1.43
+   e = 0.010: one key fits with the chance 0.0002 if the teeth lie evenly over the box | keys that fit by chance, up to 8, 10, 13, 16 moves: 0.00  0.01  0.05  0.36
+   e = 0.005: one key fits with the chance 0.0000 if the teeth lie evenly over the box | keys that fit by chance, up to 8, 10, 13, 16 moves: 0.00  0.00  0.01  0.09
+for one wrong key in 20 up to n moves both teeth have to be right to: n = 8: 0.0519  n = 10: 0.0247  n = 13: 0.0096  n = 16: 0.0037  n = 17: 0.0028
+for one wrong key in 100 up to n moves both teeth have to be right to: n = 8: 0.0232  n = 10: 0.0111  n = 13: 0.0043  n = 16: 0.0017  n = 17: 0.0012
+with five teeth, each like the second (evenly between 0 and 1): e for one wrong key in 20: n = 8: 0.167  n = 10: 0.124  n = 13: 0.085  n = 16: 0.058  n = 17: 0.052
+
+the second tooth against what the first alone would say (n = k_2, or n = k_1):
+   LLLLLFLFFFF  01  n/s 0.9987, by the first tooth 0.9988 or 0.0012: apart by 0.0001
+   LLLLFLFFFF   01  n/s 0.9972, by the first tooth 0.9975 or 0.0025: apart by 0.0002
+   LLLFLFFFF    01  n/s 0.9936, by the first tooth 0.9940 or 0.0060: apart by 0.0004
+   LLLLLFLFLFFF 01  n/s 0.9880, by the first tooth 0.9901 or 0.0099: apart by 0.0021
+   LLFLFFFF     01  n/s 0.9814, by the first tooth 0.9823 or 0.0177: apart by 0.0009
+   LLLLFLFLFFF  01  n/s 0.9776, by the first tooth 0.9797 or 0.0203: apart by 0.0021
+   LLLFLFLFFF   01  n/s 0.9506, by the first tooth 0.9530 or 0.0470: apart by 0.0024
+   FFFFFLFFL    01  n/s 0.7773, by the first tooth 0.9504 or 0.0496: apart by 0.1731
+   FFLFLFFLL    10  n/s 0.8813, by the first tooth 0.9468 or 0.0532: apart by 0.0656
+   LFLFFFF      01  n/s 0.9323, by the first tooth 0.9342 or 0.0658: apart by 0.0018
+   LLLLFLFLFFF  10  n/s 0.4417, by the first tooth 0.9044 or 0.0956: apart by 0.3461
+   LLLFLFFFF    10  n/s 0.7639, by the first tooth 0.8881 or 0.1119: apart by 0.1241
+   LLFLFLFFF    01  n/s 0.8809, by the first tooth 0.8839 or 0.1161: apart by 0.0030
+   LLFFLFFF     11  n/s 0.7094, by the first tooth 0.8815 or 0.1185: apart by 0.1720
+   LLLLLFLFFFF  10  n/s 0.5800, by the first tooth 0.8779 or 0.1221: apart by 0.2980
+   LLLLLFLFFFF  11  n/s 0.1552, by the first tooth 0.8448 or 0.1552: apart by 0.0000
+   FFFFFL       11  n/s 0.8395, by the first tooth 0.8395 or 0.1605: apart by 0.0000   own reverse
+   LLLFLFFFF    11  n/s 0.1814, by the first tooth 0.8204 or 0.1796: apart by 0.0017
+   LFLFLFFF     01  n/s 0.7936, by the first tooth 0.7936 or 0.2064: apart by 0.0000   own reverse
+   LLFLFLFFF    10  n/s 0.3958, by the first tooth 0.7812 or 0.2188: apart by 0.1770
+   FLFLFLLL     10  n/s 0.7678, by the first tooth 0.7679 or 0.2321: apart by 0.0001   own reverse
+   LLLLFLFLFFF  11  n/s 0.6130, by the first tooth 0.7542 or 0.2458: apart by 0.1412
+   LFLFFFF      11  n/s 0.2570, by the first tooth 0.7430 or 0.2570: apart by 0.0001   own reverse
+   LLFLFLFFF    11  n/s 0.6870, by the first tooth 0.6877 or 0.3123: apart by 0.0007
+   LLFLLFLF     10  n/s 0.3541, by the first tooth 0.6462 or 0.3538: apart by 0.0003   own reverse
+of the 20 that are not their own reverse, nearer than 0.01: 12; nearer than 0.05: 12; middle value 0.002
+all keys up to nine moves that are not their own reverse, 11 of them: nearer than 0.01: 6; the others apart by 0.066, 0.124, 0.172, 0.173, 0.177
+
+the same case with waves of fewer and of more terms:
+   FFFFFLFFL    01  l = 13: 0.2136 0.7888  l = 16: 0.2284 0.7773
+   FFLFLFFLL    10  l = 13: 0.2371 0.8767  l = 16: 0.2370 0.8813
+   LFLFFFF      01  l = 13: 0.2637 0.9330  l = 18: 0.2655 0.9323
+   LFLFLFFF     01  l = 13: 0.5081 0.7948  l = 18: 0.5099 0.7936
+   LLFLFFFF     01  l = 13: 0.1321 0.9820  l = 18: 0.1342 0.9814
+   LLLFLFFFF    01  l = 13: 0.0778 0.9934  l = 18: 0.0777 0.9936
+   LLLLFLFFFF   01  l = 13: 0.0483 0.9973  l = 18: 0.0503 0.9972
+   LLLLLFLFFFF  01  l = 16: 0.0351 0.9986  l = 20: 0.0340 0.9987  l = 24: 0.0343 0.9987

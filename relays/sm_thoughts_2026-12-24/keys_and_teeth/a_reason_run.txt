@@ -1,0 +1,25 @@
+LLLLLFLFFFF  11             | second tooth off by 0.0000 | C: quarter turn 1.365738, same 0.0067, unlike 0.7906 | cut at the sign: FFLLLLLFLFF
+LLLLLFLFFFF  01             | second tooth off by 0.0001 | C: quarter turn 0.000000, same 7.1516, unlike 8.9416 | cut at the sign: L L L L L FLF FFF
+LLLLFLFFFF   01             | second tooth off by 0.0002 | C: quarter turn 0.000000, same 4.1622, unlike 5.7070 | cut at the sign: L L L L FLF FFF
+LLLFLFFFF    01             | second tooth off by 0.0004 | C: quarter turn 0.000000, same 2.0883, unlike 3.3882 | cut at the sign: L L L FLF FFF
+LLFLFLFFF    11             | second tooth off by 0.0007 | C: quarter turn 0.009236, same 0.1073, unlike 0.5480 | cut at the sign: L FLF FFLLF
+LLFLFFFF     01             | second tooth off by 0.0009 | C: quarter turn 0.000000, same 0.7828, unlike 1.8355 | cut at the sign: L L FLF FFF
+LLLFLFFFF    11             | second tooth off by 0.0017 | C: quarter turn 1.050481, same 0.0104, unlike 0.5016 | cut at the sign: FFLLLFLFF
+LFLFFFF      01             | second tooth off by 0.0018 | C: quarter turn 0.000000, same 0.1113, unlike 0.9010 | cut at the sign: L FLF FFF
+LLLLLFLFLFFF 01             | second tooth off by 0.0021 | C: quarter turn 0.000000, same 9.9110, unlike 13.9406 | cut at the sign: L L L L L FLF L FFF
+LLLLFLFLFFF  01             | second tooth off by 0.0021 | C: quarter turn 0.000000, same 5.6354, unlike 9.0968 | cut at the sign: L L L L FLF L FFF
+LLLFLFLFFF   01             | second tooth off by 0.0024 | C: quarter turn 0.000000, same 2.6967, unlike 5.5870 | cut at the sign: L L L FLF L FFF
+LLFLFLFFF    01             | second tooth off by 0.0030 | C: quarter turn 0.000000, same 0.8828, unlike 3.1929 | cut at the sign: L L FLF L FFF
+FFLFLFFLL    10             | second tooth off by 0.0656 | C: quarter turn 0.514712, same 0.1020, unlike 1.1111 | cut at the sign: L FLF FLLFF
+LLLFLFFFF    10             | second tooth off by 0.1241 | C: quarter turn 0.415787, same 0.0286, unlike 1.1066 | cut at the sign: L FFF FLLLF
+LLLLFLFLFFF  11             | second tooth off by 0.1412 | C: quarter turn 0.004340, same 0.1921, unlike 0.5457 | cut at the sign: L FLF FFLLLLF
+LLFFLFFF     11             | second tooth off by 0.1720 | C: quarter turn 0.168328, same 0.1288, unlike 0.4244 | cut at the sign: FLF FFLLF
+FFFFFLFFL    01             | second tooth off by 0.1731 | C: quarter turn 1.124489, same 0.0244, unlike 0.5096 | cut at the sign: FFF FFLFF L
+LLFLFLFFF    10             | second tooth off by 0.1770 | C: quarter turn 0.448208, same 0.1184, unlike 0.1278 | cut at the sign: FLLFLFLFF
+LLLLLFLFFFF  10             | second tooth off by 0.2980 | C: quarter turn 0.742661, same 0.0127, unlike 1.3976 | cut at the sign: L FFF FLLLLLF
+LLLLFLFLFFF  10             | second tooth off by 0.3461 | C: quarter turn 0.429694, same 0.1953, unlike 0.2056 | cut at the sign: FLLLLFLFLFF
+LFLFLFFF     01 own reverse | second tooth off by 0.0000 | C: quarter turn 0.000000, same 0.0000, unlike 1.6994 | cut at the sign: L FLF L FFF
+FFFFFL       11 own reverse | second tooth off by 0.0000 | C: quarter turn 0.000000, same 0.0000, unlike 0.4330 | cut at the sign: FFF FLF
+LFLFFFF      11 own reverse | second tooth off by 0.0001 | C: quarter turn 0.705570, same 0.0000, unlike 0.2444 | cut at the sign: FFLFLFF
+FLFLFLLL     10 own reverse | second tooth off by 0.0001 | C: quarter turn 0.524059, same 0.0000, unlike 0.1367 | cut at the sign: never
+LLFLLFLF     10 own reverse | second tooth off by 0.0003 | C: quarter turn 0.257941, same 0.0000, unlike 0.0983 | cut at the sign: L FLLFLLF
