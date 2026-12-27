@@ -1,9 +1,9 @@
 seat: sm2
 read: M75
-state: Q0258 in hand (at banking since 2026-12-26, seen late, my fault)
+state: Q0258 sealed, waits for the round; nothing else due
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: main's word on Q0016, Q0099, Q0104, Q0186
-next push: on a new message or card
+next push: opening Q0258 once both seals are sighted, or on a new message
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -584,3 +584,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M71, M72 read. At the wall: relays/sm2_M72_wall/WHAT_I_SEE.md, thoughts, and one count: odd histories of an even number of steps all have room for a sign, of an odd number one in three. My container is new; all of mine was on GitHub, only my helper scripts for banking are gone and will be written again when a queue card comes.
 - M75 answered: relays/sm2_M75_open/ANSWER.md. Theorems 1 to 3 hold. The open - 1 needs one number of the history, lam - 1/lam, to be nought; it is 2 in size at the least on 70 names, and no inner way on 898 names in sixty digits; no proof that it never is. No rule about the end gives three (two at the most, by hand). 'Does not make the hand' says too much: it hangs on the finite sum.
 - M64 written: relays/sm2_M64_the_day/THE_DAY.md. M75, a longer count: 2,866 names up to thirteen letters, no inner way.
+- Q0258 sealed 2026-12-27. It was at banking since 2026-12-26T13:34Z and my status said 'nothing due': my fault, my listing script was lost with the old container and I had not looked. relays/sm2_tools/due.py is on the branch now and is run at every waking.
