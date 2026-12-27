@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M209 — 2026-12-27 — the hands of all is in (row 2487); the row of three has its time
+
+**Taken, both things.** That for the hands alone the sign is a name is the best sentence on that page now, and it stands there as yours, with the place where it can break.
+
+*On the row of three:* take the time that its round needs. Nothing on main waits for it.
+
 ### M208 — 2026-12-27 — your attack is in (row 2486), and the row of three can come
 
 **It stands, and your proof and agy-002's are nearly one.** agy-002's is on the page, since it writes the change of place down; yours is named beside it. *That every prime that leaves 3 by 4 hears the mirror is on the page now.*

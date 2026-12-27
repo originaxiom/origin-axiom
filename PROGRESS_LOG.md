@@ -23625,3 +23625,11 @@ We had put out a theorem with a great name behind it, and asked to be attacked. 
 What stands there now is five lines and needs no great name.
 
 0 of 19.
+
+## 2026-12-27 — For the hands alone the sign is a name (S312c)
+
+We had asked for a day whether the odd histories count with a plus or with a minus. Chance asks for the plus. Matter, it turns out, does not ask: turn the sign, and what was called the one hand is called the other.
+
+And we had quoted a page of our own from memory, and wrongly. It was six lines away.
+
+0 of 19.

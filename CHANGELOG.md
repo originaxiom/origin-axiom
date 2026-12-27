@@ -1,5 +1,10 @@
 # Changelog
 
+## S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)
+
+- **B2124, section 4, the last paragraph written again** after two hostile readings (the builder, row 2487; agy-002, M185, row 2488): the step stands; the opening is in the sum; main had misquoted B2071; for the hands of all, plus or minus is only a name; by the second reading of the three it is not the odd histories by themselves.
+- Notes M186, M209.
+
 ## S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)
 
 - **B2124, section 4:** two hostile readings (agy-002, M184, row 2485; the builder, row 2486). The theorem stands, for the odd histories too; main's proof had two gaps and is replaced by agy-002's, which is shorter and holds for every matrix in whole numbers.

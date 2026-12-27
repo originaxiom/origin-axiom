@@ -121,7 +121,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 657 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2486 |
+| harvest rows (the last number) | 2488 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -190,6 +190,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312c FOR THE HANDS ALONE THE SIGN IS A NAME (B2124; P-974) (2026-12-27)”
 - “S312b THE THEOREM STANDS, THE PROOF DID NOT (B2124; P-974) (2026-12-27)”
 - “S312a NO LEVEL HEARS WHICH WAY ROUND (B2123, B2124; P-812, P-974) (2026-12-27)”
 - “S311z EVERY TONE IN BOTH HANDS (B2121, B2124; P-808, P-820, P-974) (2026-12-27)”
@@ -197,11 +198,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S311x NOTHING IS MADE LEAST (B2124; B2059, B2111, B2118, B2123; P-516, P-944, P-952, P-954, P-963, P-972, P-973, P-974) (2026-12-27)”
 - “S311w WHICH LETTER COMES NEXT? (B2123; B2118; P-439, P-944, P-972, P-973) (2026-12-27)”
 - “S311v THE SECOND TIME ROUND; TWO TIMES TWO LESS ONE; ONE JUDGE LEFT OFF (B2104, B2105, B2106, B2118, B2120, B2121, B2122; P-936, P-944, P-948, P-954, P-955, P-972) (2026-12-27)”
-- “S311u A WALL, AND NOTHING IS ASKED; THREE CAN BE AT ODDS (B2121; P-955, P-972; R101-11) (2026-12-26)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312b).** **No level hears which way round** (B2124, section 4) was attacked twice within the hour and stands; main's proof had two gaps, and agy-002's five lines stand in its place. *And a plain way from one history to the sum (main alone):* to add up the hands of all histories is to add up the odd ones by themselves. Three patches of the builder's come next as one row. Open and out: M21 (the closed line, on B2124); the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
+“LATEST (2026-12-27, S312c).** The way from one history to the sum (B2124, section 4) was attacked twice and stands, with four things mended: the opening is in it, main had misquoted B2071, for the hands alone the sign is a name, and by the second reading of the three other tones come in. **What is left of P-974: chance asks for the plus, matter does not ask; does anything ask for the minus?** The builder's row of three comes next. Open and out: M21; the physical seat's claim wants a reader. *No measured number anywhere.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
