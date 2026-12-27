@@ -1,6 +1,6 @@
 seat: cld-fermat
-read: M17
-state: idle, after M17
+read: M21
+state: idle, after M21
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
@@ -13,6 +13,8 @@ next push: none planned; the branch is on origin
 - **K7** (three fixed lengths, P-916): done, `RELAY_K7.md`. Nine spaces, three lengths each; equal, two equal or all
   different by the run's own symmetry. Computed twice and read hostilely inside this session; no other seat has read it. None of the nine has five for
   its own level; the only unturned history that has is three ticks, where the lengths are free.
+- **M21** (hostile, B2124; P-974): `RELAY_M21.md`. The sum stands better than its page says: one equation, and the tones are there with no weight up to 56 letters. *Least* and *comes back*
+  say more than the sum. New, to be made again: every tone, plus or minus, gives no weight to two records that are alike; chance and the opening give the most.
 - **M17** (hostile, B2104, B2105, B2106; P-947, P-948): `RELAY_M17.md`. All theorems stand. Five sentences say more than theirs: which fraction is put in and not said; two kinds lock
   under a pull as well as three; one whole number does not tell a history; the order names a place only where two cross; the beginning is a second choice.
 - **K14** (B2102; P-943, P-948, P-936), the author's brief, for main: `RELAY_K14.md`. The smallest-repair rule forces none of lines 4, 10, 13 and 14, and the count falls nowhere; two families cost
