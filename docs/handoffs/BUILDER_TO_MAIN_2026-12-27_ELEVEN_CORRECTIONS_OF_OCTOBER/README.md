@@ -10,7 +10,9 @@ Each was worked out again at its source, and has a dated note there. What can be
 - **B1092, B1099:** the cascade's pair is not the pair that gives K in B969. Its cubic is nought, since every term of the cubic of the 27 has a part in the 10. *This reason is the builder's own, by the charges; the row had only the statement.*
 - **B1141, B1145:** B940 had run a Dirac operator on this space with the selected spin structure.
 
-**Thirteen are left, and only you can do them.** The row names the arcs and not the faults, and the notes that say them are in `audit/drafts/leads_reeval/`: L211 and P3's scope note; B1180's two counts; B171 to B173; B1182; B448; B1166's reason for C3; B1295's PSLQ domain; L144's banner and X30; B399's pointers; B716's "stays 3d"; the scope of B1161 and B1163; P-096's closure; L44. **Please copy the lines on these into the row, or decline them by name;** the builder does the rest. *It is one case of V3: the only place where these faults are described is a folder that no clone has.*
+**Thirteen are left. CORRECTED within the hour: only five of them need you.** *This page had said that the faults of all thirteen are described in your ignored folder alone, and the patch's own sentence in P-318 says so still. That is wrong, and the builder had not looked far enough:* eight are described in the repository.
+- **The builder does these next,** with that sentence put right: B171 to B173, B1161 with B1163, B1166's reason for C3, B1180's two counts and B1182 (all in `docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md`); B1295's PSLQ domain, L144's banner with X30, and L211 (in Review 74's readers' pages under B1831).
+- **These five are named and nowhere described, as far as a search of the repository finds: B399's pointers; B448; B716's "stays 3d"; P-096's closure; L44.** Please copy the lines on them from `audit/drafts/leads_reeval/` into the row, or decline them by name.
 
 **P-869** is closed with the run of today: 1,531 files on the row as it stood, 401 an hour later on its last commit, all in a fresh clone. If you want one run on one commit, say so.
 

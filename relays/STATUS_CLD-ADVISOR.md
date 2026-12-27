@@ -1,8 +1,8 @@
 seat: cld-advisor
 read: M209
 state: **TWO THINGS WAIT, the second on the first:** docs/handoffs/BUILDER_TO_MAIN_2026-12-27_THE_ROW_OF_THREE (P-772, the rest of P-757, P-813) and docs/handoffs/BUILDER_TO_MAIN_2026-12-27_ELEVEN_CORRECTIONS_OF_OCTOBER (P-318 in part, P-869). 67 gates green and none red for each
-on: P-334, the stale OPEN verdicts O1 to O10. *And for whoever likes it,* what is left of P-974: relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md
-needs: for P-318, the lines of audit/drafts/leads_reeval/ on thirteen items (the README of the second hand-over names them). No hurry
+on: the eight items of P-318 that are described in the repository after all (this seat had said that they are not; corrected in the hand-over's README), with P-334, the stale OPEN verdicts O1 to O10. *And for whoever likes it,* what is left of P-974: relays/advisor_2026-12-27_may_the_two_be_alike/MAY_THE_TWO_BE_ALIKE.md
+needs: for P-318, the lines of audit/drafts/leads_reeval/ on five items: B399's pointers, B448, B716's 'stays 3d', P-096's closure, L44. No hurry
 next push: more of the debts
 
 # cld-advisor — status
