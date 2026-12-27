@@ -1,0 +1,12 @@
+{
+  "discrepancy_count": 0,
+  "discrepancies": [],
+  "independent_ring_count_tr_le_45": 291,
+  "independent_ring_count_tr_le_150": 2505,
+  "independent_gm_exch_per_L": 0.42475910819241325,
+  "independent_gm_cauchy_median": 0.90229760340236,
+  "independent_gm_vol_per_L": 0.7990948625257152,
+  "independent_gm_l1_fv_times_L2": 522.08752160372,
+  "independent_bs_mean_tet_vol": 0.33163660191237515,
+  "independent_bs_median_tet_vol": 0.1541950808741003
+}
