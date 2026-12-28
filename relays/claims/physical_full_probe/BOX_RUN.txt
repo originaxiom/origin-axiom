@@ -1,0 +1,2 @@
+DECISIVE: re-equilibrated derivative by box sizes for two activities 5 5 20 20
+DECISIVE: positive barriers through distorted ends 3030
