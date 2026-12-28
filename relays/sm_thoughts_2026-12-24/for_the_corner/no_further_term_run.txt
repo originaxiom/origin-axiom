@@ -1,0 +1,3 @@
+K* K, the cost                                 each by itself 1 | only together 1
+K* K and two differences                       each by itself 1 | only together 3
+K* K and the force's field along the space     each by itself 0 | only together 1
