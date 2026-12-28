@@ -1,0 +1,9 @@
+LFLFLF    none: steps 0 (closing to 5e-02, the next to 6e-02), standing still 1, together 1 | 11: steps 1 (closing to 1e-04, the next to 6e-02), standing still 0, together 1
+LFLFFFF   none: steps 0 (closing to 5e-02, the next to 6e-02), standing still 1, together 1 | 01: steps 1 (closing to 4e-04, the next to 7e-02), standing still 0, together 1 | 10: steps 1 (closing to 2e-04, the next to 4e-02), standing still 0, together 1 | 11: steps 1 (closing to 3e-04, the next to 7e-02), standing still 0, together 1
+LLFLLFLF  none: steps 0 (closing to 4e-02, the next to 6e-02), standing still 1, together 1 | 10: steps 1 (closing to 3e-04, the next to 6e-02), standing still 0, together 1
+LLFFLFFF  none: steps 0 (closing to 5e-02, the next to 5e-02), standing still 1, together 1 | 11: steps 1 (closing to 2e-04, the next to 6e-02), standing still 0, together 1
+LFLFLFFF  none: steps 0 (closing to 5e-02, the next to 6e-02), standing still 1, together 1 | 01: steps 1 (closing to 5e-04, the next to 5e-02), standing still 0, together 1
+FFFFFL    none: steps 0 (closing to 5e-02, the next to 7e-02), standing still 1, together 1 | 11: steps 1 (closing to 8e-05, the next to 8e-02), standing still 0, together 1
+FLFLFLLL  none: steps 0 (closing to 5e-02, the next to 6e-02), standing still 1, together 1 | 10: steps 1 (closing to 3e-04, the next to 8e-02), standing still 0, together 1
+FFFFLFLL  none: steps 0 (closing to 5e-02, the next to 6e-02), standing still 1, together 1 | 01: steps 1 (closing to 3e-04, the next to 5e-02), standing still 0, together 1
+LLFLFFFF  none: steps 0 (closing to 5e-02, the next to 6e-02), standing still 1, together 1 | 01: steps 1 (closing to 5e-04, the next to 6e-02), standing still 0, together 1
