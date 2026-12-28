@@ -1,0 +1,5 @@
+DECISIVE: digit frames covering four parities 1364
+DECISIVE: two-sided band length comparisons 18
+DECISIVE: return diagonal 4/3
+DECISIVE: pole residue and screened moment 0 1
+DECISIVE: per log height and per area divided by y 2/3 4/3

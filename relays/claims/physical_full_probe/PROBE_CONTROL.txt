@@ -1,0 +1,4 @@
+DECISIVE: digit frames covering four parities 1364
+DECISIVE: two-sided band length comparisons 18
+DECISIVE: return diagonal 4/3
+FAILED: uncancelled end pole
