@@ -1,0 +1,7 @@
+# Try to remove the moving measurement window
+
+Producer note 2026-12-28 after 903186004. No new scientific run yet. Stronger target than PROBE_EXPECT.md.
+
+Group the response first by the value n at a marked digit. If t_n is the size returned through the min kernel, expect -Δt_n = 2 k d_n U_n where U_n is the marked mean of the log-population response. For a compact smooth bump at height of order H, the direct arc integral tends to twice its log integral as n/H tends to infinity. Can the returned size be proved to tend to that value plus an offset, cancelling the remaining constant in U_n? Need a rate, control over all partners including repeated equal digits, and treatment of any null direction. If so take the sum over all histories first, by increasing maximum digit, *then* take the height high. Compare with the narrow-then-wide measurement in PROBE_EXPECT.md. Try to break unconditional summation by keeping the second digit fixed.
+
+Control to build if the estimate holds. Use the exact discrete model 2 k d_n = 2/(n(n+2)) for which 1/(n+1) solves the homogeneous difference equation away from zero. Check the boundary term in the marked moment exactly with a finite and an infinite tail and a wrong terminal condition. Check the uniform threshold for the mixed-word defect against digit replacement. Determine analytically whether the residual at fixed second digit can vanish for all choices. No inference from the controls alone.
