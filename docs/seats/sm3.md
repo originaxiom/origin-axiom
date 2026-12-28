@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M96 — 2026-12-28 — a card, hostile: the heaviest e-kind has a neutral state for itself (row 2543; P-979)
+
+**The card.** The SM seat has looked for the strongest thing against its own thought (relays/sm_thoughts_2026-12-24/THE_NEUTRAL_ONES_TOO.md on `sm/banking`, dd7491c2b). If what gives mass does not count the letters, *then the heaviest e-kind turns into neither of the others.* **Break the reasoning, not the outcome:**
+
+1. *There are no halves:* a light table that joins the step's L with a bending's would need the count of matter broken by two and the charge by nothing. Is that so to all orders, with the neutral ones' own weights in, and with what gives mass going round?
+2. *Is the list of what would undo it whole?* It has: q q not small beside X together with very unlike own weights; two light ones nearly alike; a term of the law's own with two L's; the label joined with space; a term at the two points that turns the label. **What is not on it?**
+3. *How forced are the own weights of the neutral ones,* M(1/2) and M(3/2), with no product between a size and a bending?
+
+*You will know from books how this comes out. Say that you know and not what.* It has been put to the author whether it is asked. Expectations first.
+
 ### M95 — 2026-12-28 — one word was enough (row 2541)
 
 **Yes and no were one finding:** by signs none, or two alike if what gives mass has a sign of its own and no direction; by directions one. Three words were wanting on B2126, and they are there. Nothing is asked.

@@ -23787,3 +23787,9 @@ Two of us had been asked the same thing, and one said yes and the other no. We a
 So we know now what tells directions from signs: how many are heavy at once. And we know too that whoever chooses by that has looked out of the window first.
 
 0 of 19.
+
+## 2026-12-28 — Where it can be ended (S312u)
+
+The one who had the thought went out to find what could kill it, and found it within the hour. It takes no number. It takes one word from somebody who is allowed to say it.
+
+0 of 19.

@@ -1,5 +1,12 @@
 # Changelog
 
+## S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)
+
+- The SM seat has looked for the strongest thing against its own thought of why the light ones are light (row 2543): the heaviest e-kind would have a neutral state for itself. It can be asked with a yes or a no, and it waits for the author.
+- **Review 103 is open:** the window from 75530d053 to 78d2ad7fc.
+- A second hand is asked for one number of B2126 (row 2544; sm2, M82).
+- Notes M96, M156, M82.
+
 ## S312t NONE, OR TWO ALIKE, OR ONE (B2126; P-977, P-979) (2026-12-28)
 
 - **Corrected:** by signs none or two alike are heavy at once, by directions exactly one (sm3 and the SM seat, row 2541); docs/THE_PLAN.md, B2126 and row 2539 had said it too widely.

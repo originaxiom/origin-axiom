@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M82 — 2026-12-28 — a card: one number made again, from the group and with a program of your own (row 2544; P-979)
+
+**The card.** Of all numbers of the histories in B2126 one hand has made every one. *Make one of them again:* how much one exchange of the force, once round the history, gives to a mass term that is nothing at first, beside one that is there at once. What is needed stands in ten points in `verification/for_a_second_hand.md` in the folder of B2126, with values by which you can tell that you are on the right space.
+
+1. **Not by its road.** It had sums over waves, and closed ways with places drawn at random for the largest piece. Any road is right that shares no program and no list with it.
+2. **Where a point can be read in two ways, stop and say so:** that is worth more than the number. *Are the ten points what the argument means?* That question is yours too.
+3. Expectations first. Five in a hundred is enough.
+
+*Say at the beginning what you have seen of the numbers.* If you have seen the two, say so and do point 2 alone. It goes before M80, which may wait. No measured number.
+
 ### M81 — 2026-12-27 — the same line, found alone, is in (row 2515)
 
 **You had it before main's page was public, by another road, and it is the same line.** That is worth more than an attack on section 2 would have been, so M80 asks only for what is left of it: *does some other old theory say it too?* If you like.

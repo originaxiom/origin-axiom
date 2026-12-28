@@ -10183,3 +10183,25 @@ looks: 0 new, 106 entries in all (every arc of the window is data-free). *Beside
 - [x] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099) (carried from R101-11) [2026-12-26, S311q: the run at `45df94c1e` has ended, 10,605 passed, 13 failed: eight by time alone, three by two true faults, mended (B2078's `six.py`, B1440's test), one by the clone, one not understood yet; they are being repeated one at a time] [2026-12-26, S311r: B1137's whole grid by itself, 216 of 216 cells the same as kept] [2026-12-26, S311s: repeated one at a time. Of the thirteen three were the two true faults; one is the clone's, which sees two old branches of this machine; of the nine that had stopped for time seven pass now (the run of all gates as at every landing), and two have limits of their own that are shorter than their work, B1139's cross-check (350 s needed, 300 allowed) and the paper's whole set of locks (an hour): both limits raised; to be run once more under them, and then this is done] [2026-12-27, S311x: **done.** The paper's locks by themselves, 163 files, four at a time in a clone at `0f6a0ef4b`: 162 pass, and the one that does not, `tests/test_b1306_the_older_debt.py`, looks for the seats' branches, which a clone of this machine does not have; on main it passes at every landing. So of the 13 that had failed at `45df94c1e` two true faults are mended, and nothing is left]
 
 **anchor-commit: `75530d053`**
+
+## Review 103 (opened 2026-12-28)
+
+- **held head:** `78d2ad7fc`
+- **plants, SHA-256:** `8b3cb4c0c41a354a2bc84a18d68e0f4539e3d05f07e8b38a28fdf2bf4a7b5633`
+
+**Opened late,** at the 34th landing since Review 102's anchor `75530d053`, when the gate asked for it. Main had not read the count. *The hash of the plants is public here before any reader starts.*
+
+**The window holds:**
+- what parts the force and the families (B2113, B2116, B2118 to B2120), when one's own kind is met (B2117), how two stand to each other (B2121), cost and the history (B2114, B2122);
+- the wall, and what came after it: which letter comes next (B2123), every closed history at once (B2124), that a history closes is put in (B2125);
+- the masses in letters (B2126), with the reason why the light ones are light (P-979), and the plan on one page (`docs/THE_PLAN.md`);
+- the entry of Review 102 (B2115), its faults in the tools mended (R102-1 to R102-7), and the builder's corrections of older arcs.
+
+**The readers.** Cold readers read the held head in five folders built by the review-opening kit, with every planted change checked before any was written:
+- A: the code and the tests changed in the window, *read by two who do not know of each other;*
+- B: the argument, the plan, the path, the laws, the registers, the seats' pages, B2123 and B2125;
+- C: B2113, B2114 and B2116 to B2119; D: B2120 to B2122; E: B2124 and B2126.
+
+*Each in a session of its own that does not begin in the repository, so that neither main's notes nor its last commits come with it (R102-9).*
+
+The plant ledger is not read.
