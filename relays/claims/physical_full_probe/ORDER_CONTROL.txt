@@ -1,0 +1,3 @@
+DECISIVE: fixed remainder tests and early failures 273 148
+DECISIVE: geometric cutoff brackets 1364
+FAILED: lost the infinite tail
