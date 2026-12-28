@@ -1,0 +1,20 @@
+1. a letter taken away, joined to matter twice
+holds   without a count it is alike under a change of places, for every letter, added or taken away
+   taken away it joins products of [(2, 4), (4, 2)] letters; added [(0, 4), (2, 2), (4, 0)]
+   with the count as a factor: neither alike nor unlike; the unlike part joins [(2, 4), (4, 2)]
+holds   only the factor after going from the ten and after going from the five-bar has to be the same: other factors are free
+2. the force's own square on a product of 0 .. 5 letters: [[0.0], [4.8], [7.2], [7.2], [4.8], [0.0]]  beside N(5 - N): [0.0, 4.8, 7.2, 7.2, 4.8, 0.0]
+holds   the force knows the count: its square is 6/5 N (5 - N)
+holds   a letter with a factor that counts does not anticommute with its own undoing to one any more
+4. the label's numbers: 4 in all; unlike under a change of places (1, ['1/2 3/2']) ; alike (3, ['1/2 1/2', '3/2 3/2', '1/2 3/2'])
+holds   unlike: one, and it joins 1/2 with 3/2; alike: three, 1/2 with itself and 3/2 with itself among them
+holds   with two differences there is a term that turns its sign when the two places change, so that the label may be alike: (1/2,1/2) and (3/2,3/2) are back without any count
+   sizes: row r = 1 at once, corner c by going round, block e
+   corner 0.01, block 0: the three kinds, in the middle 1.3e+00 1.3e-02 4.6e-17
+   corner 0.01, block 0.0001: the three kinds, in the middle 1.3e+00 1.3e-02 8.3e-05
+   corner 0.01, block 1e-06: the three kinds, in the middle 1.3e+00 1.3e-02 8.4e-07
+5. the three as signs 01, 10, 11; the letters of the doublet carry 11
+   the letter carries 00 and is a step: ten with five-bar ['01-01', '10-10', '11-11']  (each with itself: nothing, if the label has to be unlike)
+   the letter carries 01 and is a step: ten with five-bar ['10-11', '11-10'] 
+   the letter carries 10 and is a step: ten with five-bar ['01-11', '11-01'] 
+   the letter carries 11 and stands still: ten with five-bar ['01-10', '10-01'] 
