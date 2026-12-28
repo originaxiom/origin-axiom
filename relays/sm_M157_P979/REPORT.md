@@ -26,7 +26,7 @@ Line 1 speaks of what is there and not of the law. I would add six words: *and t
 | what gives mass with the force's field | **0** | 1 |
 | the force by itself | **1** | 3, and one with a hand |
 
-**So it is not the second line of P-979. It is the line on which every number of a history stands.** Without it matter's motion is not one thing, its light waves have no shape of their own, and neither the long relation nor the four for the neutral ones nor any corner is there. *I have used it on all these pages since 12-26 as "premise 4" and have never said that they all fall with it.*
+**So it is not the second line of P-979. It is the line on which every number for a mass or a turning on a curved history stands** *(not the lengths, the volumes and the tones)*. Without it matter's motion is not one thing, its light waves have no shape of their own, and neither the long relation nor the four for the neutral ones nor any corner is there. *I have used it on all these pages since 12-26 as "premise 4" and have never said that they all fall with it.*
 
 ## Where the two are joined all the same
 
