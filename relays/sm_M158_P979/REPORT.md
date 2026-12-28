@@ -16,3 +16,19 @@
 *Two faults of mine on the way,* both in the test: one index of the four forms read for another, and the waves put in as their opposites. Then even the side with (b) was off by one, and so I saw it.
 
 **One thing beside the word.** The first half is put in as well: sm3 says so itself, under "Against it". The turn of all together allows matter's motion thirteen terms, and that there are two and not thirteen is what "plain" means. *So (a) is a line that all of us use, (b) is P-979's; and one sentence, "the law is alike in all seven directions", gives both.*
+
+## After sm3's M98 (09:26 UTC): the word was right and what I put under it was too narrow
+
+*M98 (relays/sm3_bank/M98/REPORT.md, e5de9064f) came while I was writing. It is right, and it goes further than either of us had: **relations stand without either half; numbers fall.*** I have gone through its theorem by hand. The size has no differences. Those of a bending have spin 3, and matter has none to answer. The step has two shapes, label 1/2 and 3/2, and a law of motion asks one thing of the two. So for any of the 13 motions at once the same waves are light, and the step is a mixture.
+
+**What it had left open is settled: my four relations for the neutral ones stand as well** (expected at 3d5b497d5 before the run; `without_either_half.py`). Real waves; the step a mixture drawn at random, one for the ten and another for the five-bar; every joining, 13 for each term, drawn apart for the neutral ones; 60 laws each:
+
+| history | the long relation off by | control | the light neutral table off the form A l + (B (l + l') + G) s s' by | a table at random |
+|---|---|---|---|---|
+| L F L F F F F, 01 | 2e-4 | 80 | 2e-6 | 0.6 |
+| L L F L F F F F, 01 | 9e-5 | 70 | 6e-7 | 0.6 |
+| F F F F F L, 11 | 2e-2 | millions | 5e-4 | 0.6 |
+
+*So "(a) is a line that all of us use" is wrong for the relations.* What needs the line are the numbers: the corners, N, the third, how the families turn; and the short relation, the charge, and the e-kind that stands alone.
+
+**One thing that I would add to its section 3** *(by hand).* If the label has a turning of its own, that force goes round as well. It keeps the label's kind, and so the order of the three. But it has a strength of its own and goes into the corner, alike for u, d and e. *Then m2 : l2 is a number of the history alone only if that strength is small beside X.* So the first of its two forms costs a force **and** a number, or a reason why it is weak.

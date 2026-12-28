@@ -4,6 +4,8 @@
 
 *(08:59 UTC: sm3 has answered the same question by itself, M97, relays/sm3_bank/M97/REPORT.md on its branch, ecb886a12; neither of us had seen the other's. **It has the same reason,** a law that likes no direction better, the same small number where the two are joined all the same, and the same doubt, what the label then is. **And it parts the premise in two, which is better than what I have:** (a) matter's own law touches the label only by carrying it along; (b) the term that gives mass joins its direction to the label and not to the space spin. The long relation needs only (a). So a sentence of mine below was too wide once more, and is marked.)*
 
+*(09:26 UTC: sm3 has since attacked this page, M98, e5de9064f. **The proof stands. Two things do not.** (1) "Neither the long relation nor the four for the neutral ones is there": wrong. The relations stand without any of the line, on real waves as well (relays/sm_M158_P979/REPORT.md); what falls are the numbers. (2) **One can have this reason, or a label that simply follows the history when it bends, but not both.** A label that follows "the history's three" has told three from seven, and that is a map. So the reason holds if the label has a turning of its own, and then there is a force more; or if the carrying is laid down once for all, as in all that has been reckoned so far, and then something in the world answers to nothing. I had this as the best objection and had not seen that it leaves no third way.)*
+
 **Yes: line 1, if it is said of the law as well.**
 
 > **If the law is alike in all seven directions, it turns space and label each by itself.** *It cannot do otherwise, for the label is nothing that the turns of seven directions could touch.*
