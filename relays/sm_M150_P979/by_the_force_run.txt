@@ -1,0 +1,18 @@
+LFLFLFFF  01 | m2 m3 : l2 l3 = 0.48 (0.47 to 0.48) | with y(1/2,1/2) = 0 as well: m2 : l3 = 6.28 (6.19 to 6.35) X, l2 : m3 = 13.14 (13.10 to 13.18) X | the rows of d and e are counted alike to 1e-16
+FFFFFL    11 | m2 m3 : l2 l3 = 0.31 (0.31 to 0.34) | with y(1/2,1/2) = 0 as well: m2 : l3 = 3.10 (3.07 to 3.33) X, l2 : m3 = 9.85 (9.66 to 10.03) X | the rows of d and e are counted alike to 0e+00
+LFLFFFF   11 | m2 m3 : l2 l3 = 1.67 (0.94 to 1.97) | with y(1/2,1/2) = 0 as well: m2 : l3 = 0.21 (0.19 to 0.23) X, l2 : m3 = 0.13 (0.12 to 0.22) X | the rows of d and e are counted alike to 0e+00
+LFLFFFF   01 | m2 m3 : l2 l3 = 0.29 (0.27 to 0.30) | with y(1/2,1/2) = 0 as well: m2 : l3 = 2.06 (1.88 to 2.09) X, l2 : m3 = 7.09 (6.98 to 7.10) X | the rows of d and e are counted alike to 1e-16
+LLFLFFFF  01 | m2 m3 : l2 l3 = 0.37 (0.25 to 0.56) | with y(1/2,1/2) = 0 as well: m2 : l3 = 2.76 (1.69 to 4.20) X, l2 : m3 = 7.41 (5.58 to 7.72) X | the rows of d and e are counted alike to 0e+00
+tables at random (laws over two powers of ten, any phases), with a rest h in the block beside what the force makes of the second kind: m2 m3 : l2 l3 over its number, one, five, nine of ten below; and the lightest over the second
+   LFLFLFFF  01 h 0.00 | 1.000 1.000 1.000 | d 0.000 0.000 0.000, e 0.000 0.000 0.000
+   LFLFLFFF  01 h 0.01 | 0.998 1.000 1.002 | d 0.010 0.010 0.010, e 0.001 0.005 0.020
+   LFLFLFFF  01 h 0.10 | 0.980 1.000 1.019 | d 0.096 0.100 0.104, e 0.011 0.048 0.202
+   LFLFLFFF  01 h 1.00 | 0.545 1.058 1.208 | d 0.664 0.855 0.984, e 0.102 0.416 0.765
+   FFFFFL    11 h 0.00 | 1.000 1.000 1.000 | d 0.000 0.000 0.000, e 0.000 0.000 0.000
+   FFFFFL    11 h 0.01 | 0.998 1.000 1.002 | d 0.010 0.010 0.010, e 0.001 0.003 0.012
+   FFFFFL    11 h 0.10 | 0.977 1.000 1.022 | d 0.096 0.099 0.102, e 0.009 0.031 0.119
+   FFFFFL    11 h 1.00 | 0.943 1.095 1.222 | d 0.665 0.818 0.873, e 0.084 0.304 0.659
+   LFLFFFF   11 h 0.00 | 1.000 1.000 1.000 | d 0.000 0.000 0.000, e 0.000 0.000 0.000
+   LFLFFFF   11 h 0.01 | 0.985 1.000 1.015 | d 0.004 0.004 0.004, e 0.002 0.008 0.034
+   LFLFFFF   11 h 0.10 | 0.842 0.994 1.149 | d 0.038 0.039 0.039, e 0.019 0.081 0.305
+   LFLFFFF   11 h 1.00 | 0.298 0.768 1.342 | d 0.228 0.317 0.343, e 0.113 0.401 0.593

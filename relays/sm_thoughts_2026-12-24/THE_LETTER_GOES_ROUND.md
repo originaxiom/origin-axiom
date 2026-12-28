@@ -6,7 +6,7 @@
 
 1. **Every list of what may blur the question has left something out, mine too:** not only the force goes a whole way round, the letter does as well. It changes matter's label, which the force cannot. So it puts into the light block something that is made of the *heavy* numbers, *it is added,* and it is not the same in d and in e.
 2. **It is there.** One of its pieces, computed: 0.17, 0.07 and under 0.03 on the three histories that are their own reverse, times the letter's strength over 16 pi pi. *Neither the reversal nor the premise on the label keeps it away.*
-3. **So as the law stands, the question needs one thing more put in openly:** that this is below a tenth of the lightest d-kind (sm3's bound, M87).
+3. **So as the law stands, the question needs one thing more put in openly:** that this is below a tenth of the lightest d-kind (sm3's bound, M87). *(02:02 UTC, for M150: there is a reason for it after all, as long as nobody lets two numbers cancel. What the same chain makes at one place is alike in d and e and larger by the volume over the cube of the shortest length: relays/sm_M150_P979/REPORT.md, section 1.)*
 4. **Or a reason why light kinds are light.** The law has none now. A phase of the tens or of the five-bars would be one, and it closes this hole whole. *It also says more of the light pairs than the law without it, and which more hangs on the phase.* (Section 3.)
 5. *A mistake in what I had expected:* a new relation u1 u2 = v1 v2. It rested on the closed step having both labels. It has 1/2 alone. **The relation is none.**
 
@@ -81,7 +81,7 @@ The force leaves the label as it is. So to all orders of the force the block goe
 
 **Why a phase closes the open row.** The block has the charge of y(3/2,3/2). If the law keeps the phase but for that small number, everything that reaches the block, from the points, from a bending history or from the letter, carries that number as a factor. *It multiplies then, and does no harm.* (The corner cannot be filled from one place, however far it spreads from there; sm3, M89, section 2.)
 
-> **So on a history that is its own reverse, and for a law that keeps one of the phases, I see nothing left that adds to the light pairs and does harm.** Without a phase one row is open, the letter going round, and it is not small by any reason.
+> **So on a history that is its own reverse, and for a law that keeps one of the phases, I see nothing left that adds to the light pairs and does harm.** Without a phase one row is open, the letter going round. *(02:02 UTC: and it is small beside what the letter makes at one place, which is alike in both; so it is open only for whoever lets the law's own number cancel that. M150.)*
 
 ## What stands against this page
 

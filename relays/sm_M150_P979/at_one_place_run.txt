@@ -1,0 +1,8 @@
+the chain 3/2 - 1/2 - 1/2 - 3/2 at one place is 0.7906 of the law's own term, and something else by 6e-16
+the chain 3/2 - 3/2 - 1/2 - 3/2 at one place is 0.5000 of the law's own term, and something else by 8e-16
+LFLFLFFF 01 T 0.010 | T^(3/2) times it, over C: d 0.124, e turned 0.124 | what is not C: d [ 0. -0. -0.  0.], e [ 0. -0. -0.  0.] (errors 0.000)
+LFLFLFFF 01 T 0.040 | T^(3/2) times it, over C: d 0.125, e turned 0.125 | what is not C: d [ 0. -0.  0.  0.], e [ 0. -0. -0.  0.] (errors 0.000)
+FFFFFL 11 T 0.010 | T^(3/2) times it, over C: d 0.073, e turned 0.073 | what is not C: d [ 0. -0. -0. -0.], e [ 0. -0. -0. -0.] (errors 0.000)
+FFFFFL 11 T 0.040 | T^(3/2) times it, over C: d 0.074, e turned 0.074 | what is not C: d [ 0. -0. -0. -0.], e [ 0. -0. -0. -0.] (errors 0.000)
+LFLFFFF 11 T 0.010 | T^(3/2) times it, over C: d 0.100, e turned 0.099 | what is not C: d [-0. -0.  0. -0.], e [-0. -0.  0. -0.] (errors 0.000)
+LFLFFFF 11 T 0.040 | T^(3/2) times it, over C: d 0.100, e turned 0.100 | what is not C: d [-0. -0.  0. -0.], e [-0. -0.  0. -0.] (errors 0.000)
