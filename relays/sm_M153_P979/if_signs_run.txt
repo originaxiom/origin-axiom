@@ -1,0 +1,14 @@
+number of terms. In time and the three directions matter's pairing changes its sign, matter anticommutes: so space's spin with label has to stay as it is times what the letters (and the families' signs, alike on both) do: + for two tens and for a ten with a five-bar without a count; - for what a count adds
+   three signs, label 1/2,            what gives mass with a direction beside, label and space apart:       two tens, or no count: 0 | what a count adds: 1
+   three signs, label 1/2,            what gives mass with a direction beside, label and space joined:      two tens, or no count: 1 | what a count adds: 2
+   three signs, label 1/2,            what gives mass on a step,             label and space apart:       two tens, or no count: 0 | what a count adds: 1
+   three signs, label 1/2,            what gives mass on a step,             label and space joined:      two tens, or no count: 1 | what a count adds: 2
+   three directions, label 1/2 + 3/2, what gives mass with a direction beside, label and space apart:       two tens, or no count: 1 | what a count adds: 3
+   three directions, label 1/2 + 3/2, what gives mass with a direction beside, label and space joined:      two tens, or no count: 5 | what a count adds: 8
+   three directions, label 1/2 + 3/2, what gives mass on a step,             label and space apart:       two tens, or no count: 0 | what a count adds: 2
+   three directions, label 1/2 + 3/2, what gives mass on a step,             label and space joined:      two tens, or no count: 5 | what a count adds: 8
+three unit steps square to one another give 1.000 of size with step
+   LFLFFFF   t = 0.395 of size with step
+   LFLFLF    does not keep all three signs
+   FFFFFL    does not keep all three signs
+   LLFLLFLF  does not keep all three signs
