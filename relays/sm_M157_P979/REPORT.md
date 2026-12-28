@@ -2,6 +2,8 @@
 
 *Expected before any run: EXPECT.md, bbbd3b806; it came out in all its points. Written before looking at what sm3 says to the same question. In letters; no measured number. Nobody has gone through it. 0 of 19.*
 
+*(08:59 UTC: sm3 has answered the same question by itself, M97, relays/sm3_bank/M97/REPORT.md on its branch, ecb886a12; neither of us had seen the other's. **It has the same reason,** a law that likes no direction better, the same small number where the two are joined all the same, and the same doubt, what the label then is. **And it parts the premise in two, which is better than what I have:** (a) matter's own law touches the label only by carrying it along; (b) the term that gives mass joins its direction to the label and not to the space spin. The long relation needs only (a). So a sentence of mine below was too wide once more, and is marked.)*
+
 **Yes: line 1, if it is said of the law as well.**
 
 > **If the law is alike in all seven directions, it turns space and label each by itself.** *It cannot do otherwise, for the label is nothing that the turns of seven directions could touch.*
@@ -26,7 +28,7 @@ Line 1 speaks of what is there and not of the law. I would add six words: *and t
 | what gives mass with the force's field | **0** | 1 |
 | the force by itself | **1** | 3, and one with a hand |
 
-**So it is not the second line of P-979. It is the line on which every number for a mass or a turning on a curved history stands** *(not the lengths, the volumes and the tones)*. Without it matter's motion is not one thing, its light waves have no shape of their own, and neither the long relation nor the four for the neutral ones nor any corner is there. *I have used it on all these pages since 12-26 as "premise 4" and have never said that they all fall with it.*
+**So it is not the second line of P-979. It is the line on which every number for a mass or a turning on a curved history stands** *(not the lengths, the volumes and the tones)*. Without it matter's motion is not one thing, its light waves have no shape of their own, and neither the long relation nor the four for the neutral ones nor any corner is there. *(That is so if all of it goes. By sm3's parting: with (a) alone the long relation stays, one u-kind at the most is heavy at once, and there is one doublet. What needs (b) is M151, the corners' line, the sentence on the neutral ones and the short relation of the products. **So (b) is P-979's own line after all, unless line 1 is said of the law;** then both come from it.)* *I have used it on all these pages since 12-26 as "premise 4" and have never said that they all fall with it.*
 
 ## Where the two are joined all the same
 
