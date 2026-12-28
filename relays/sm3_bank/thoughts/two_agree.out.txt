@@ -1,0 +1,63 @@
+drawn by the share
+memory    64: odd closings 9.324e+01 in a million; the word q = 2 .. 6 beside the plainest: 0.0562 0.0231 0.0078 0.0065 0.0017 ; plainest of all 0.9086; even beside odd 0.7573; twice round, one half beside the plainest 0.01493
+memory   256: odd closings 1.721e+00 in a million; the word q = 2 .. 6 beside the plainest: 0.0563 0.0225 0.0072 0.0060 0.0015 ; plainest of all 0.9107; even beside odd 0.8320; twice round, one half beside the plainest 0.01466
+memory  1024: odd closings 3.102e-02 in a million; the word q = 2 .. 6 beside the plainest: 0.0570 0.0226 0.0072 0.0059 0.0014 ; plainest of all 0.9103; even beside odd 0.8653; twice round, one half beside the plainest 0.01467
+memory  4096: odd closings 5.491e-04 in a million; the word q = 2 .. 6 beside the plainest: 0.0575 0.0228 0.0072 0.0059 0.0014 ; plainest of all 0.9096; even beside odd 0.8841; twice round, one half beside the plainest 0.01473
+for memories without end, q = 2 .. 6: 0.0625 0.0247 0.0078 0.0064 0.0015 ; plainest 0.9004; even beside odd 1; twice, one half 0.01563
+times s^3, the steps over their logarithm, s = 256, 1024, 4096, 12288: the plainest [2.8983 2.8884 2.8862]  expected 2/log 2 = 2.8854
+   odd  1/2 beside the plainest, times q^4: [1.0666 1.0202 1.0066]
+   odd  2/3 beside the plainest, times q^4: [1.0661 1.0201 1.0065]
+   odd  2/5 beside the plainest, times q^4: [1.0526 1.016  1.0052]
+   even 1/1 beside the plainest, times q^4: [1.1243 1.0386 1.0126]
+   even 1/2 beside the plainest, times q^4: [1.0649 1.0199 1.0065]
+sum over fractions 1.110626 (zeta(3)/zeta(4) = 1.110627)
+of the odd closings keep no sign 0.466667, one 0.500000, all three 0.033333 (7/15, 1/2, 1/30); in the mean 0.6000 signs
+with p not +1 or -1 to the measure q: 0.00763 of all; of these no sign 0.426, one 0.500, all three 0.074
+the words count as 1/q^4, odd and even alike, and the signs as 7/15, 1/2, 1/30: True
+== which closings of a row k = 5, 6 and the word of p/q are curved spaces (M74/make.py; no answer: not found in the time given)
+0/1 k=5 LLLLF: no space
+0/1 k=6 LLLLLF: no space
+1/2 k=5 LLLLFFF: no space
+1/2 k=6 LLLLLFFF: no space
+1/3 k=5 LLLLFLFF: no space
+1/3 k=6 LLLLLFLFF: no answer in time
+1/4 k=5 LLLLFLLFF: no answer in time
+1/4 k=6 LLLLLFLLFF: no answer in time
+1/5 k=5 LLLLFLLLFF: no answer in time
+1/5 k=6 LLLLLFLLLFF: no answer in time
+1/6 k=5 LLLLFLLLLFF: no answer in time
+1/6 k=6 LLLLLFLLLLFF: no answer in time
+1/7 k=5 LLLLFLLLLLFF: no answer in time
+1/7 k=6 LLLLLFLLLLLFF: no answer in time
+1/8 k=5 LLLLFLLLLLLFF: no answer in time
+1/8 k=6 LLLLLFLLLLLLFF: no answer in time
+2/3 k=5 LLLLFFLF: no space
+2/3 k=6 LLLLLFFLF: no answer in time
+2/5 k=5 LLLLFLFLF: LLLLFLFLF volume 3.455877
+2/5 k=6 LLLLLFLFLF: LLLLLFLFLF volume 3.514223
+2/7 k=5 LLLLFLLFLF: no answer in time
+2/7 k=6 LLLLLFLLFLF: no answer in time
+3/4 k=5 LLLLFFLLF: no answer in time
+3/4 k=6 LLLLLFFLLF: no space
+3/5 k=5 LLLLFFFFF: LLLLFFFFF volume 3.497863
+3/5 k=6 LLLLLFFFFF: no answer in time
+3/7 k=5 LLLLFLFLLF: LLLLFLFLLF volume 4.122898
+3/7 k=6 LLLLLFLFLLF: LLLLLFLFLLF volume 4.192813
+3/8 k=5 LLLLFLFFFF: no answer in time
+3/8 k=6 LLLLLFLFFFF: no answer in time
+4/5 k=5 LLLLFFLLLF: no answer in time
+4/5 k=6 LLLLLFFLLLF: no answer in time
+4/7 k=5 LLLLFFFLFF: LLLLFFFLFF volume 4.186294
+4/7 k=6 LLLLLFFFLFF: no answer in time
+5/6 k=5 LLLLFFLLLLF: no space
+5/6 k=6 LLLLLFFLLLLF: no space
+5/7 k=5 LLLLFFLFFF: LLLLFFLFFF volume 4.186294
+5/7 k=6 LLLLLFFLFFF: no answer in time
+5/8 k=5 LLLLFFFFLF: LLLLFFFFLF volume 4.837005
+5/8 k=6 LLLLLFFFFLF: LLLLLFFFFLF volume 4.900094
+6/7 k=5 LLLLFFLLLLLF: no space
+6/7 k=6 LLLLLFFLLLLLF: no answer in time
+7/8 k=5 LLLLFFLLLLLLF: no answer in time
+7/8 k=6 LLLLLFFLLLLLLF: no answer in time
+2/7 k=5 LLLLFLLFLF: volume 4.122898 (second seed, longer time)
+3/8 k=5 LLLLFLFFFF: volume 4.837005 (longer time)

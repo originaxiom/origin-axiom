@@ -45,6 +45,7 @@ memory held the same, all would be nothing (main has that).
 
 1. *It fails in this form,* by "if the observer finds nothing definite" for most of his time, and by "if a new line comes in for each that goes" for the rest: line 8 goes, and in come how much he remembers, that he compares with the last time only, and that he happens to be in such a stretch.
 2. **No memory is good for both.** A short one takes all for the same; a long one finds nothing to take for the same.
+*[2026-12-28, the same day: point 3 is carried on in TWO_AGREE.md. The shares are 7/15, 1/2 and 1/30, and what stands here as 43, 54 and 3 still had the memory in it.]*
 3. **What might be left:** whatever does *not* change with m. Of what I counted only shares do that: from a memory of 32 on, of a hundred odd closings about 43 keep no sign, 54 keep one and 3 all three. *Two observers would agree on that and on nothing else here.* It
    says no family number, but it is the kind of thing to ask for: **not what one of them finds, but what any two of them agree on.**
 
