@@ -1,0 +1,12 @@
+d: on the ten's leg, on the five-bar's leg, between them, ten to K, five-bar to K
+   without the sign +2.1000  +1.4000  +1.3000  +0.8000  +0.1000
+   with the sign    +1.5000  +1.0000  +0.5000  +1.0000  +0.5000
+   both             +3.6000  +2.4000  +1.8000  +1.8000  +0.6000
+   a leg less its two others: 1e-16 8e-17 1e-16 1e-16
+e: on the ten's leg, on the five-bar's leg, between them, ten to K, five-bar to K
+   without the sign +0.6000  +0.9000  +0.3000  +0.3000  +0.6000
+   with the sign    +3.0000  +1.5000  +1.5000  +1.5000  -0.0000
+   both             +3.6000  +2.4000  +1.8000  +1.8000  +0.6000
+   a leg less its two others: 1e-16 1e-16 4e-16 4e-16
+label 0.5, curvature - 1: weight squared = - D D + c, with c = +0.000 on whole spin 0, c = -2.000 on whole spin 1 | c is diagonal in them: 0e+00
+label 1.5, curvature - 1: weight squared = - D D + c, with c = +1.000 on whole spin 1, c = -3.000 on whole spin 2 | c is diagonal in them: 0e+00
