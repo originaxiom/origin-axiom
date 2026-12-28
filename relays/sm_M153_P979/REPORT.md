@@ -4,7 +4,9 @@
 
 ## 1. If the three families are signs
 
-> **Then no u-kind has a mass at one place.** *And what is not there does not go round either.*
+> **Then no u-kind has a mass at one place,** *if what gives mass has a direction. And what is not there does not go round either.*
+
+*(04:21 UTC: too wide as it stood, without the "if". A letter with no direction, but with the force's sign on all its letters, gives two u-kinds a mass at once, alike; sm3's case, relays/sm_M154_P979/REPORT.md. **By signs none or two alike, never one; by directions one.**)*
 
 Matter has then the history's own spin beside, a label 1/2 and nothing else. *Two tens:* the labels, joined to the letter's direction, do not change their sign when the two change places, the letters do not, the families' signs do not, being the same on both. But matter anticommutes, and something has to. **In the reading by directions a 1/2 has a 3/2 to meet. Here there is no 3/2.**
 
@@ -19,7 +21,7 @@ Matter has then the history's own spin beside, a label 1/2 and nothing else. *Tw
 
 (Label and space each by itself. If the law may join them: 1 and 2 for signs, 5 and 8 for directions, in both ways of giving mass.)
 
-**So a fourth thing hangs on line 10: whether a u-kind can be heavy at once.** By directions one is, by signs none.
+**So a fourth thing hangs on line 10: how many u-kinds are heavy at once.** By directions one is, by signs none, *or two alike.*
 
 *And for d and e by signs:*
 
@@ -29,7 +31,7 @@ Matter has then the history's own spin beside, a label 1/2 and nothing else. *Tw
 
 **A thing beside it, for both readings:** *what gives mass and sits on a step of the history, and has no direction beside, gives no u-kind a mass at one place* unless the law joins label with space. (The doublets of B2101 are of that kind.)
 
-*What this does not decide.* Which reading is true. It says what each of them can do: **whoever takes the signs has to say where a heavy u-kind comes from,** by differences, by a law that joins label with space, or by something that is no letter. Whoever takes the directions has it at once, and one only.
+*What this does not decide.* Which reading is true. It says what each of them can do: **whoever takes the signs has to say where a heavy u-kind comes from:** by a letter without a direction and with a sign (then two, alike), by differences, by a law that joins label with space, or by something that is no letter. Whoever takes the directions has it at once, and one only.
 
 ## 2. The corner that the letter fills (2026-12-28, 03:49 UTC)
 

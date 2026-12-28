@@ -1,0 +1,8 @@
+a direction, own sign none | doublet light, coloured partner heavy | two tens, or no count: nothing | what a count adds: [1.    0.395 0.395]
+a direction, own sign 01   | doublet light, coloured partner LIGHT | two tens, or no count: [1.    0.395 0.   ] | what a count adds: [1.    0.395 0.   ]
+a direction, own sign 10   | doublet light, coloured partner LIGHT | two tens, or no count: [1.    0.395 0.   ] | what a count adds: [1.    0.395 0.   ]
+a direction, own sign 11   | doublet heavy, coloured partner LIGHT
+no direction, own sign none | doublet heavy, coloured partner LIGHT
+no direction, own sign 01   | doublet heavy, coloured partner heavy
+no direction, own sign 10   | doublet heavy, coloured partner heavy
+no direction, own sign 11   | doublet light, coloured partner heavy | two tens, or no count: [1. 1. 0.] | what a count adds: [1. 1. 0.]
