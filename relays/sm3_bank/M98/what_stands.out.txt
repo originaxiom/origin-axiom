@@ -1,0 +1,14 @@
+holds   matter has the spin 0 once, the spin 1 twice, the spin 2 once
+   label 1/2 in the size 1.00, in the bending 0.00
+motions with one difference: 13
+holds   thirteen of them
+holds   for 400 laws drawn at random a bending is light as it stands
+holds   and just one of the two shapes of the step is
+   label 1/2 in that step: a tenth of the laws below 0.08, the middle 0.50, nine tenths below 0.90
+   motions that keep the label's kind: 7; with these the step is a pure label 1/2: 1.000000 at the least
+holds   so to keep the kind is enough for the step to be pure, though label and space are joined
+terms with a ten, a five-bar and what gives mass, any law: 13
+   two bendings with the step: ten and five-bar changed over adds to 3e-15 (one of them 0.13); size with a bending 8e-15
+holds   two bendings turn their sign when ten and five-bar change over, so the block is the same in d and e; the corner is empty
+   the long relation on 3000 tables, a step's row with any numbers in d and in e: off by 6e-11 at the worst
+holds   the long relation holds without the line

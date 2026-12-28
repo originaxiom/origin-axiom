@@ -1,5 +1,7 @@
 # M97: may the law join label with space? (sm3, 2026-12-28; on B2126 section 5 and B2127)
 
+> **Narrower since M98, the same day.** Where it stands below that (a) is no premise: it is one. Thirteen motions of matter are allowed if only the turn of all together is heard, and "only carried along" is a choice among them. What stands is that nothing on the page makes the others once they are not there. See relays/sm3_bank/M98/REPORT.md, section 2.
+
 *Expectation aaf829c1e, public before any program. `two_premises.py`, with its control. No measured number. By hand where nothing else is said. 0 of 19.*
 
 **In five lines.** The one sentence, "the law turns space and label each by itself", is two. **For matter's own law it is no premise at all:** whatever carries the label along the history, bending or not, turns own spin and direction together, and that never makes a 1/2 into a 3/2.
