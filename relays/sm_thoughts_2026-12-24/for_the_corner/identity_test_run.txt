@@ -1,0 +1,29 @@
+mean checks: f.f 1.0000; divergence of f 2e-16; dH symmetric to 0e+00
+force without the sign, K with it | norms of A, h, and of the other parts: [0.9999 1.0001 1.0001 0.9999] | square to one another: 6e-03, 7e-03
+   all together: left = -2.0001 old + -1.0000 new, off by 0.01 of itself
+   v of K 0.740, of the force 1.423 | v x (other part of K).(A x f) +0.00001 | 2 h.(A.D)f +0.00013 | v x B.(f x h)-like +0.00015
+   v of K 0.740, of the force 1.686 | v x (other part of K).(A x f) -0.00002 | 2 h.(A.D)f +0.00010 | v x B.(f x h)-like -0.00018
+   v of K 0.740, of the force 1.789 | v x (other part of K).(A x f) -0.00003 | 2 h.(A.D)f +0.00002 | v x B.(f x h)-like +0.00022
+   v of K 0.740, of the force 2.196 | v x (other part of K).(A x f) -0.03213 | 2 h.(A.D)f -0.37954 | v x B.(f x h)-like +0.41152
+   v of K 1.948, of the force 1.423 | v x (other part of K).(A x f) +0.00005 | 2 h.(A.D)f -0.00005 | v x B.(f x h)-like -0.00010
+   v of K 1.948, of the force 1.686 | v x (other part of K).(A x f) -0.00001 | 2 h.(A.D)f -0.00011 | v x B.(f x h)-like +0.00011
+   v of K 1.948, of the force 1.789 | v x (other part of K).(A x f) +0.00014 | 2 h.(A.D)f +0.00025 | v x B.(f x h)-like +0.00056
+   v of K 1.948, of the force 2.196 | v x (other part of K).(A x f) -0.00003 | 2 h.(A.D)f -0.00015 | v x B.(f x h)-like +0.00003
+   v of K 2.254, of the force 1.423 | v x (other part of K).(A x f) -0.18221 | 2 h.(A.D)f +0.29745 | v x B.(f x h)-like -0.11504
+   v of K 2.254, of the force 1.686 | v x (other part of K).(A x f) -0.29319 | 2 h.(A.D)f +0.07366 | v x B.(f x h)-like +0.21932
+   v of K 2.254, of the force 1.789 | v x (other part of K).(A x f) +0.02816 | 2 h.(A.D)f -0.05106 | v x B.(f x h)-like +0.02283
+   v of K 2.254, of the force 2.196 | v x (other part of K).(A x f) -0.00008 | 2 h.(A.D)f +0.00007 | v x B.(f x h)-like -0.00027
+force with the sign, K without | norms of A, h, and of the other parts: [0.9999 1.0001 1.0001 0.9999] | square to one another: 8e-03, 5e-03
+   all together: left = -2.0005 old + -1.0001 new, off by 0.01 of itself
+   v of K 1.423, of the force 0.740 | v x (other part of K).(A x f) -0.00003 | 2 h.(A.D)f -0.00001 | v x B.(f x h)-like -0.00008
+   v of K 1.423, of the force 1.948 | v x (other part of K).(A x f) -0.00003 | 2 h.(A.D)f -0.00010 | v x B.(f x h)-like +0.00014
+   v of K 1.423, of the force 2.254 | v x (other part of K).(A x f) +0.11500 | 2 h.(A.D)f -0.29754 | v x B.(f x h)-like +0.18228
+   v of K 1.423, of the force 2.461 | v x (other part of K).(A x f) +0.09468 | 2 h.(A.D)f +0.06910 | v x B.(f x h)-like -0.16374
+   v of K 1.686, of the force 0.740 | v x (other part of K).(A x f) +0.00006 | 2 h.(A.D)f +0.00017 | v x B.(f x h)-like +0.00008
+   v of K 1.686, of the force 1.948 | v x (other part of K).(A x f) +0.00000 | 2 h.(A.D)f +0.00004 | v x B.(f x h)-like -0.00013
+   v of K 1.686, of the force 2.254 | v x (other part of K).(A x f) +0.21930 | 2 h.(A.D)f +0.07405 | v x B.(f x h)-like -0.29322
+   v of K 1.686, of the force 2.461 | v x (other part of K).(A x f) -0.02698 | 2 h.(A.D)f +0.06676 | v x B.(f x h)-like -0.03981
+   v of K 1.789, of the force 0.740 | v x (other part of K).(A x f) +0.00007 | 2 h.(A.D)f +0.00004 | v x B.(f x h)-like -0.00009
+   v of K 1.789, of the force 1.948 | v x (other part of K).(A x f) -0.00013 | 2 h.(A.D)f +0.00007 | v x B.(f x h)-like -0.00061
+   v of K 1.789, of the force 2.254 | v x (other part of K).(A x f) -0.02235 | 2 h.(A.D)f +0.05122 | v x B.(f x h)-like -0.02876
+   v of K 1.789, of the force 2.461 | v x (other part of K).(A x f) +0.38586 | 2 h.(A.D)f +0.14468 | v x B.(f x h)-like -0.53095

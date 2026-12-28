@@ -1,0 +1,5 @@
+LFLFLFFF  01 | d: 6.27, and 6.26 (6.23 to 6.32); the new term by itself 0.03 | e: 13.15, and 12.93 (12.92 to 12.97); the new term by itself 0.26 | m2 : l2 = 0.477, and 0.484
+FFFFFL    11 | d: 3.16, and 3.06 (2.99 to 3.23); the new term by itself 0.13 | e: 9.82, and 9.44 (9.32 to 9.56); the new term by itself 0.83 | m2 : l2 = 0.322, and 0.324
+LFLFFFF   11 | d: 0.22, and 0.19 (0.19 to 0.19); the new term by itself 0.10 | e: 0.15, and 0.28 (0.25 to 0.34); the new term by itself 0.18 | m2 : l2 = 1.482, and 0.694
+LFLFFFF   01 | d: 2.04, and 1.98 (1.96 to 2.02); the new term by itself 0.07 | e: 7.06, and 6.94 (6.89 to 6.96); the new term by itself 0.31 | m2 : l2 = 0.289, and 0.285
+LLFLFFFF  01 | d: 3.23, and 3.14 (2.06 to 4.14); the new term by itself 0.09 | e: 7.43, and 7.30 (6.94 to 7.59); the new term by itself 0.26 | m2 : l2 = 0.435, and 0.431
