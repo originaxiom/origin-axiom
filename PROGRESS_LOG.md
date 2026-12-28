@@ -23771,3 +23771,11 @@ If what gives mass does not ask how many letters are there, the place is empty. 
 Nobody has tried to break it yet.
 
 0 of 19.
+
+## 2026-12-28 — It stands, and narrower (S312s)
+
+It was four hours old when it was attacked. What was left when that was over is smaller and firmer. It costs a line, which we had hoped to save. The last of the three is not nothing, only very light, and for that too there is a reason. And all of it needs the three families to be directions.
+
+We had kept two readings of the three side by side for days, out of politeness. This is the first thing that asks us to choose.
+
+0 of 19.

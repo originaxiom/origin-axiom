@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1823** |
-| words of findings prose | **1,801,422** |
+| words of findings prose | **1,801,732** |
 | test lock files referenced | **955** |
 | arcs carrying an authored verdict | **1823** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2126`** (3133 words, 0 locks)  
+**PROVED — `B2126`** (3443 words, 0 locks)  
 “WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the product of (m_j - m_i) for the two others; where the masses lie far apart it is t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0; the plain theory, in which partners weigh the same, makes both terms nothing and says nothing of the shares; ours fixes the ratio of the two small shares by the four light masses, and says that both light e-kinds are lighter than their partners or both heavier; sm2 found the short form alone; sm3 has attacked what blurs it: any table that is added to both takes a no away once it is like the lightest d-kind; the two special points cannot bring any table, and what they can bring has to be small beside the heavy row alone (the SM seat's theorem, being attacked); what goes a whole way round does no harm on histories that are their own reverse, and for others that are not computed nobody can say; as a no it is strong, as a yes weak.”  
 `B2126_what_is_ours_in_the_long_relation_the_masses_of_the_two_light_pairs_fix_the_ratio_of_the_two_small_shares_and_where_the_partners_differ_both_differ_to_the_same_side/FINDINGS.md`
 

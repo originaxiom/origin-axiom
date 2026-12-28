@@ -1,5 +1,12 @@
 # Changelog
 
+## S312s IT STANDS, AND NARROWER (B2126; P-976, P-977, P-979) (2026-12-28)
+
+- **B2126, section 5, was attacked (sm3, M93, row 2538) and its core stands:** one line and not none; the third kind light by a small number and not by a never; the second made by what gives mass as well as by the force (the SM seat, row 2539).
+- **A u-kind can be heavy at once only if the three families are directions** (row 2539). docs/THE_PLAN.md has five things now that hang on line 10.
+- A theorem (sm3, row 2537): hardly any closing that somebody inside a history finds is a curved space.
+- Notes M94, M154.
+
 ## S312r IT DOES NOT COUNT (B2126; P-952, P-977, P-979) (2026-12-28)
 
 - **B2126, section 5** (the SM seat, M151, row 2535; one step made again by main): if what gives mass does not count the letters, matter's anticommuting leaves one number of the law for d and e in the place of four, and the light ones are light by themselves. A candidate, not attacked.

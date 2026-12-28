@@ -110,7 +110,7 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 
 ## 5. A law in which the light ones are light (P-979)
 
-*The SM seat's (M150 and M151, rows 2532 and 2535). Its step on the letters was made again by main in whole numbers (`verification/does_not_count.py`); all else is one seat's, and **nobody has attacked it.** Laid beside nothing.*
+*The SM seat's (M150 and M151, rows 2532 and 2535). Its step on the letters was made again by main in whole numbers (`verification/does_not_count.py`); all else is one seat's. **It was attacked the same night by sm3 (M93, row 2538): the core stands, and three things that it said are narrower now.** Laid beside nothing.*
 
 Matter anticommutes. *So a term that joins two tens has to change its sign in the label, if it does not in the letters:* it joins a label 1/2 with a 3/2 and never two alike. That was on record for the u-kinds (row 2471). For a ten and a five-bar it was not said, since they are two things. **But by line 11 matter is one field,** that holds the products of an even number of letters. What gives mass is a letter, and the plainest it can do is to be added to such a product or taken from it.
 
@@ -120,11 +120,21 @@ Matter anticommutes. *So a term that joins two tens has to change its sign in th
 
 1. **the first at once,** and the heaviest d-kind and e-kind alike, but for rho;
 2. **the second by the force once round the history,** and so m2 : l2 is a number of the history alone;
-3. **the third not at all,** to all orders of the force and of what gives mass.
+3. **the third not at all,** *as long as the law has no differences.*
 
-**What it costs:** one line, or none. *Line 3 says of the force that it does not count the letters.* Read of all that there is, that is enough; if not, it is a line more. It is the first thing here that takes numbers of the law away.
+**What the attack has left of it** (sm3; and the SM seat's own answer on the corner, row 2539):
 
-**What stands against it.** The force would allow it to count. That the law hears no turn of the label by itself is used. What gives mass goes round as well and puts something where the second one gets its mass; *that is not reckoned.* That one term gives a whole sixteen its mass and makes the heaviest alike is old (Georgi; Fritzsch and Minkowski, 1975, from memory). **And the sentences of section 2 have no object then,** for there is nothing in the light pair to compare. *This one says much with little, so that whoever knows the old books can see through it; the seat has not worked out how it comes out, main neither, and nobody should before the author is asked.*
+- *One field does no work in it; the rule on the count does all.* And it is enough that the letter goes from the ten to the five-bar as strongly as back.
+- **It is one line and not none.** Line 3 says that the count is no *force,* and the force itself knows the count. Nearer is line 2: a letter that is made to depend on the count does not anticommute like a letter any more. *So whoever says that what gives mass is a letter, and means the word, has said it;* but it stands on no list.
+- **The third is light by a small number and not by a never.** With two differences the rule of changing places turns about, a term with two alike labels comes back, and the force once round then gives the third X q q. *That is an argument and not a reckoning.*
+- **What gives mass fills the corner of the second kind as well,** as large as the force does, strength for strength, and mostly against it. So m2 : l2 is a number of the history alone only while what gives mass is weak beside the force. *No new number comes in,* since its strength is the weight of the heaviest kinds, and the order stands.
+- **It holds if the three families are directions, and not if they are signs.** By signs nothing is there at once, or two kinds alike if what gives mass carries a sign of its own.
+
+> *So:* if what gives mass is a letter as line 2 means it, one number of the law is left of four. Then one kind has its mass at once, one by going once round, and one only by going round and by two differences. *It costs one line and takes three numbers away.*
+
+**What it costs:** one line. *(Here stood: or none, if line 3 is read of all that there is. It cannot be.)* It is the first thing here that takes numbers of the law away.
+
+**What stands against it.** The force would allow it to count. That the law hears no turn of the label by itself is used. That one term gives a whole sixteen its mass and makes the heaviest alike is old (Georgi; Fritzsch and Minkowski, 1975, from memory). **And the sentences of section 2 have no object then,** for there is nothing in the light pair to compare. *This one says much with little, so that whoever knows the old books can see through it; the seat has not worked out how it comes out, main neither, and nobody should before the author is asked.*
 
 ## What stands against it
 
