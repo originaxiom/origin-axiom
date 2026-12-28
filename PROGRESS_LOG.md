@@ -23801,3 +23801,11 @@ Somebody who knew nothing of us said that the best thought of the night had the 
 On the same morning sm3 looked at the one question we had wanted to ask of nature, and said what would have to be written down first. We had been in a hurry. We are glad that somebody was not.
 
 0 of 19.
+
+## 2026-12-28 — Alike in all directions (S312w)
+
+A stranger had said that a direction of the history alone is no direction of the whole. We had taken it for a reproach. Two of us turned it round before breakfast: just because it is none, the law cannot lay hold of it.
+
+And with that we saw what we had been standing on for two days without having written it down. It is a good floor, and others stand on it as well. It is still a floor that has to be named.
+
+0 of 19.

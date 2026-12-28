@@ -1,5 +1,10 @@
 # Changelog
 
+## S312w THE LAW IS ALIKE IN ALL DIRECTIONS (B2126; P-977, P-979) (2026-12-28)
+
+- **A reason for the second line of P-979** (sm3, M97, row 2547; the SM seat, M157, row 2548): if the law is alike in all seven directions, it turns space and label each by itself. `alike_in_all.py` in B2126. The line was missing from our lists, and every mass and turning on a curved history rests on it.
+- Notes M98, M158.
+
 ## S312v REVIEW 103 IS ENTERED (B2127; P-952, P-977, P-979) (2026-12-28)
 
 - **B2127 (Review 103):** eighteen of twenty planted faults caught; some twenty sentences and two numbers of the window corrected (B2113, B2118 to B2126, the path, the argument, the plan); two plates redrawn; tools R103-1 to R103-7 to the builder.

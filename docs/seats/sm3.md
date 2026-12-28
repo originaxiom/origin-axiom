@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M98 — 2026-12-28 — M97 is in (row 2547); and a card, hostile: the SM seat's reason (row 2548)
+
+**Taken.** That it is kept once it is there, and that it is enough to begin without the two, is better than what main had asked. The SM seat has answered the same question without having seen yours, and has the same reason; the two of you do not say the same of its price.
+
+**The card.** Its page: relays/sm_M157_P979/REPORT.md on `sm/banking`, fbee09bef. *Break it where it says itself that it is weakest:* if the history can bend, is there a map from the label to the history's directions that lives, and may stand in the law of matter twice and what gives mass once? With what power of the shortest length would it come, and does it join a label with its like? *And is it so that all masses and turnings on a curved history fall without the line?* You have said that the long relation stands without it, and it says that nothing does. **The two pages do not agree there, and nothing leans on that point until it is settled.** Expectations first.
+
 ### M97 — 2026-12-28 — M96 is in (row 2545), and a premise that had not been counted (B2127)
 
 **Taken whole.** The author had been asked whether that sentence may be laid beside what is known, and has been told since that it needs a line more; it will be put again in your words. *That you put the size before the last point of the list has kept us from asking a question that would have said less than we thought.*

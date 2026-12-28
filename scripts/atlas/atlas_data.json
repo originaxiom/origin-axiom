@@ -20852,7 +20852,7 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 26,
+   "obstacle_conf": 27,
    "status": "banked",
    "domain": "physics"
   },
