@@ -1,0 +1,13 @@
+the heavy L's turning: the root of what it has not on the neutral one that has most of it
+no differences, M3/M1 at random over six powers of ten: at most 5e-16; the lightest over the heaviest at most 7e-17
+the whole six by six table against the rule for the light ones, 60 draws: weights and vectors agree to 4e-05
+no differences, the heavy L's turning straight from the whole table: at most 9e-09
+with differences, X 0.003: the turning, middle of 400 (nine in ten below)
+   q q 3e-02, q q over X 10.00 | M3/M1 1e-02: 0.0004 (0.001)  M3/M1 1e+00: 0.0007 (0.002)  M3/M1 1e+02: 0.0405 (0.191)  M3/M1 1e+04: 0.4971 (0.679)  M3/M1 1e+05: 0.5056 (0.673)  M3/M1 1e+06: 0.5063 (0.676)
+   q q 1e-02, q q over X 3.33 | M3/M1 1e-02: 0.0001 (0.000)  M3/M1 1e+00: 0.0002 (0.001)  M3/M1 1e+02: 0.0134 (0.065)  M3/M1 1e+04: 0.4153 (0.626)  M3/M1 1e+05: 0.3975 (0.645)  M3/M1 1e+06: 0.3973 (0.648)
+   q q 3e-03, q q over X 1.00 | M3/M1 1e-02: 0.0000 (0.000)  M3/M1 1e+00: 0.0001 (0.000)  M3/M1 1e+02: 0.0041 (0.020)  M3/M1 1e+04: 0.1411 (0.456)  M3/M1 1e+05: 0.1284 (0.302)  M3/M1 1e+06: 0.1288 (0.288)
+   q q 1e-03, q q over X 0.33 | M3/M1 1e-02: 0.0000 (0.000)  M3/M1 1e+00: 0.0000 (0.000)  M3/M1 1e+02: 0.0014 (0.007)  M3/M1 1e+04: 0.0475 (0.200)  M3/M1 1e+05: 0.0431 (0.105)  M3/M1 1e+06: 0.0432 (0.100)
+   q q 1e-04, q q over X 0.03 | M3/M1 1e-02: 0.0000 (0.000)  M3/M1 1e+00: 0.0000 (0.000)  M3/M1 1e+02: 0.0001 (0.001)  M3/M1 1e+04: 0.0048 (0.021)  M3/M1 1e+05: 0.0043 (0.011)  M3/M1 1e+06: 0.0043 (0.010)
+two light ones alike: M3/M1 is set to f times what makes them so; the turning, middle of 400: q q over X 0.33: f 0.50: 0.030, f 0.90: 0.215, f 0.99: 0.643, f 1.00: 0.700, f 1.01: 0.631, f 1.10: 0.254, f 2.00: 0.061 | q q over X 0.03: f 0.50: 0.003, f 0.90: 0.023, f 0.99: 0.233, f 1.00: 0.706, f 1.01: 0.236, f 1.10: 0.028, f 2.00: 0.006
+control, no differences, a size joined with a bending in the N's own weights by eps, M3 = M1: eps 3e-01: 0.0042, eps 1e-01: 0.0014, eps 3e-02: 0.0004
+   the same with M3/M1 = 1e5: eps/M3 1e-03: 0.0438, eps/M3 1e-04: 0.0044, eps/M3 1e-05: 0.0004

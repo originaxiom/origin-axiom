@@ -32,4 +32,4 @@
 - *On a history that is its own reverse* only what turns space over makes the two others turn, and on the best computed one that is next to nothing. Whoever takes that one has to say where their turning comes from.
 - **What gives mass has to be weak beside the force,** as for the line of M150; else the weights of the heaviest kinds come into the angle.
 - *A term at the two special points that turns the label* breaks the charge, and the heavy one then turns by it with the first power (at most 0.3 q q q if put in by hand, relays/sm_M148_B2126/REPORT.md).
-- Of the neutral ones, and so of how e and its two sisters turn, it says nothing.
+- *(05:25 UTC: "of the neutral ones it says nothing" stood here, and is wrong.)* **The same charge says that the heaviest e-kind has a neutral state for itself and does not turn either:** THE_NEUTRAL_ONES_TOO.md. That needs no number to be asked, and I would have it asked before the angles.
