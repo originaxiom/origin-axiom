@@ -2,6 +2,8 @@
 
 *For M149 and docs/THE_PLAN.md, "why are the light ones light?". Expected before any run: WHAT_EACH_PHASE_PUTS_IN_EXPECT.md, 01be5b5e1. Letters and whole numbers; no sizes, no measured number. This seat is not blind for the sentence of B2126 (row 2420): it counts, and does not choose. Thought, not banked; nobody has gone through it. 0 of 19.*
 
+> **A MISTAKE OF MINE, found by me at 02:33 UTC, 12-28.** *The u-kinds' own term joins a ten of label 1/2 only with one of label 3/2.* Matter anticommutes, and two tens and a five do not change their sign; that is my own theorem (THE_THREE_U_KINDS.md, section 1). **So u(1/2,1/2) and u(3/2,3/2) are nothing,** for a law without differences that keeps label and space apart. I have reckoned with both here. *What it does here:* the phase has to let u(1/2,3/2) through, and not u(1/2,1/2). The four ways stay four, and what they say of the light pairs stays. **The rows on the sign, on the sums, on the numbers that are made small and on the second u-kind are wrong as they stand** and are being counted again.
+
 **What all four do.** The label 1/2 is one family, the label 3/2 is two. *With any of the four unbroken, one family has mass and two have none,* for d and for e; for u that is so anyway. So the light ones are light because they would be nothing. *And nothing that goes round can fill them:* every chain that does has a link that is forbidden.
 
 **What none of them does.** It does not say *how* light, and it saves no number. In the place of one small number without a reason comes one small number that says how little the phase is broken. *What is gained is that it stays small.*

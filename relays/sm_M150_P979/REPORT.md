@@ -2,6 +2,8 @@
 
 *Expected before any run: EXPECT.md, 789bc87f2. In letters; no measured number, and no word on how large anything is in the world. This seat is not blind for the sentence of B2126 (row 2420) and does not choose among the phases. Not banked; nobody has gone through it. 0 of 19.*
 
+> **A MISTAKE OF MINE, found by me at 02:33 UTC, 12-28.** *The u-kinds' own term joins a ten of label 1/2 only with one of label 3/2.* Matter anticommutes, and two tens and a five do not change their sign; that is my own theorem (THE_THREE_U_KINDS.md, section 1). **So u(1/2,1/2) and u(3/2,3/2) are nothing,** for a law without differences that keeps label and space apart. I have reckoned with both here. *What falls:* section 1 whole, and with it answers 1 and 2 and the first half of 4: at one place the block gets **nothing** from the two chains, for each has a link that is nothing. So there is no V/s^3 at this order, *and the hole does not close by that road either.* **What stands: section 2, what the force makes,** and the new line, since only the d-kinds' law is in it. *And it is then better off than I had said:* what I had thought to fill the block is not there. I am going through it again.
+
 ## The answers
 
 1. **The light block** gets something at one place and something by a whole way round. *At one place it is the law's own form, C, times a number that goes with V/s^3,* s the shortest length and V the volume. **It has no logarithm but a power.** By going round it is finite and knows nothing of s.

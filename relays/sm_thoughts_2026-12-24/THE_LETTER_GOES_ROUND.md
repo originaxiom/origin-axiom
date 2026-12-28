@@ -2,6 +2,8 @@
 
 *Expected before any run: THE_LETTER_GOES_ROUND_EXPECT.md, 4187bc2de. For B2126, sections 3 and 4. In letters; no measured number, and no word on how large anything is in the world. This seat is not blind for the sentence (row 2420). Thought, not banked; nobody has gone through it. 0 of 19.*
 
+> **A MISTAKE OF MINE, found by me at 02:33 UTC, 12-28.** *The u-kinds' own term joins a ten of label 1/2 only with one of label 3/2.* Matter anticommutes, and two tens and a five do not change their sign; that is my own theorem (THE_THREE_U_KINDS.md, section 1). **So u(1/2,1/2) and u(3/2,3/2) are nothing,** for a law without differences that keeps label and space apart. I have reckoned with both here. *What falls:* the chain of section 1 and its numbers, 0.17, 0.07 and under 0.03. They belong to a term that is not there. *What is left of the hole:* the same chain with the d-kinds' own numbers on a leg, y(3/2,1/2) y(1/2,1/2)* y(1/2,3/2) over 16 pi pi. It is added as well, but it goes with the strength of the heavy d- and e-kind and not with that of the u-kind, and it is **not computed.** *What stands:* that the letter changes the label and the force does not; that three heavy numbers of d and e cannot all be free of a phase that forbids y(3/2,3/2); what each phase says of the light pairs. I am going through it again.
+
 ## In short
 
 1. **Every list of what may blur the question has left something out, mine too:** not only the force goes a whole way round, the letter does as well. It changes matter's label, which the force cannot. So it puts into the light block something that is made of the *heavy* numbers, *it is added,* and it is not the same in d and in e.

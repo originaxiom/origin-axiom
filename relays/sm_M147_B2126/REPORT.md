@@ -11,6 +11,8 @@
 
 ## 1. The share
 
+*(02:33 UTC, 12-28: the table of the u-kinds in the program has a number for size with step; it is nothing, by my own theorem (THE_THREE_U_KINDS.md). So the heavy u-kind's Q is the closed step more nearly than I had let it be, and the share is smaller than what stands here, not larger.)*
+
 Two things join the lone bending of Q to the closed step, each once with X: in the d-table the corner that goes round, as far as it points along the lone bending; in the u-table the second u-kind, as far as its Q does. *The second u-kind is made by going round (THE_THREE_U_KINDS.md), and so it brings no small number of its own.* Both are nearly nothing, for the reversal lets through only what goes round, turns space over on the way, and is not felt at the points:
 
 | over the size with the step | corner of d: along the lone bending, along the other | second u-kind: along the lone, along the other |
