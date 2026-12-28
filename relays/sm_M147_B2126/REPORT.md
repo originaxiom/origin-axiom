@@ -59,4 +59,6 @@ In relays/sm_M146_P952/REPORT.md, section 3, I said of all three that a right ta
 
 ## 4. What I had expected and what came
 
+*(00:42 UTC, 12-28: left out here, and not small by any reason: the letter itself going round. relays/sm_thoughts_2026-12-24/THE_LETTER_GOES_ROUND.md.)*
+
 That the share is of the second order, and K: as expected. That the points would break the sharper sentence: **not so.** That going round would break it for laws far apart: yes, and for a reason that I had not seen, the passing. **Not looked at:** the second order in X beyond what the tables make by themselves; heavy waves; histories that are not among the three.

@@ -1,0 +1,21 @@
+which numbers y(ten, five-bar) an entry has:
+   d: step with size                y(1/2,1/2)
+   d: step with bending (the row)   y(1/2,3/2)
+   d: bending with bending          y(3/2,3/2)
+   e: size with step                y(1/2,1/2)
+   e: bending with step (the row)   y(3/2,1/2)
+   e: bending with bending          y(3/2,3/2)
+a phase lets the u-kinds' (1/2,1/2) through and some of the three heavy numbers of d and e; does it forbid y(3/2,3/2)? and what else
+   let through: d11 d13 d31      y(3/2,3/2) is FREE; the u-kinds' (1/2,3/2) free
+        and the chain by label 1/2 is let through as well: the light block is filled
+        and the chain by label 3/2 is let through as well: the light block is filled
+   let through: d11 d13          y(3/2,3/2) is forbidden; the u-kinds' (1/2,3/2) forbidden
+   let through: d11 d31          y(3/2,3/2) is forbidden; the u-kinds' (1/2,3/2) free
+   let through: d13 d31          y(3/2,3/2) is forbidden; the u-kinds' (1/2,3/2) forbidden
+   let through: d11              y(3/2,3/2) is forbidden; the u-kinds' (1/2,3/2) forbidden
+log of e-kind over d-kind, one, five and nine of ten below; tables at random, light ones a hundredth and less of the heavy:
+   no phase: all three heavy numbers large              lightest -0.23 +0.00 +0.24 | middle -0.09 +0.00 +0.09 | heaviest -0.31 -0.00 +0.31 | the three together +6e-15
+   phase of the tens: size with step, row of d          lightest +0.01 +0.18 +0.57 | middle +0.00 +0.10 +0.37 | heaviest -0.75 -0.34 -0.12 | the three together +3e-15
+   phase of the five-bars: size with step, row of e     lightest -0.57 -0.18 -0.01 | middle -0.36 -0.09 -0.00 | heaviest +0.12 +0.34 +0.75 | the three together +6e-15
+   both: the two rows                                   lightest -0.64 -0.00 +0.64 | middle -0.00 -0.00 +0.00 | heaviest -0.64 +0.00 +0.64 | the three together +1e-12
+   size with step alone                                 lightest -0.00 +0.00 +0.00 | middle -0.00 +0.00 +0.00 | heaviest -0.00 -0.00 +0.00 | the three together +3e-15

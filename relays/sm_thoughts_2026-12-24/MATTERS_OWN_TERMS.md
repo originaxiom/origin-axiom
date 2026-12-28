@@ -5,7 +5,7 @@
 ## In short
 
 1. **sm3 is right** (relays/sm3_bank/M89/REPORT.md on its branch, e2d345f40). My theorem of M146 is about terms with the ten, the five-bar and the letter. Matter's own law may have a term at the points without a letter; it bends the light waves, and then the two blocks are no longer alike. I had left that out, *and my page said "what the points can bring".*
-2. **The reason that sm3 asks for is a premise that is in use at the points already:** *the law hears no turn of the label by itself* (WHAT_GIVES_MASS_ON_ONE_PAGE.md, premise 4). Theorem C, one heavy u-kind at the most, needs it there since sm3's own M63, and without C section 4 has no "heavy u-kind" to speak of. With it, all that is left of matter's own terms with one difference is the motion itself, for the label 1/2 and for 3/2, *and the motion makes nothing of a light wave.*
+2. **The reason that sm3 asks for is a premise that is in use at the points already:** *the law hears no turn of the label by itself* (WHAT_GIVES_MASS_ON_ONE_PAGE.md, premise 4). Theorem C, one heavy u-kind at the most, needs it there since sm3's own M63, and without C section 4 has no "heavy u-kind" to speak of. With it, all that is left of matter's own terms with one difference is the motion itself, for the label 1/2 and for 3/2, *and nothing comes of the motion there:* it moves a light wave at that point alone (sm3, M63), and place by place the tables keep their form. (Corrected 00:42 UTC: I had written that it makes nothing of a light wave. The conclusion is the same.)
 3. **So nothing that stands at the points reaches the light pair before the fifth power of q,** in the place of the third. *One door stays open, and it is not small by a reason:* if the label is a direction of the history and the history itself can bend, the law does hear the label (B2118, section 7). By counting that is q q q times how strongly a history bends where the law ends. Nobody has computed it.
 4. **For the letter it is better than I had expected: however its wave is moved, by anything, no harm comes of it.** (Section 2.)
 5. **For section 4 there is a new thing against my own answer to M147:** the letter's own weight at the points. It comes with the *first* power of q, and the points do not know the reversal. *(00:17 UTC: computed, and it does next to nothing; THE_LETTERS_WEIGHT.md.)* (Section 3.)
@@ -40,5 +40,7 @@ sm3's section 4 is right as well: the reversal takes the two special points to p
 ## 4. What the page could say
 
 > *Whatever stands at the two points, it does not reach the light pair before the fifth power of q, if the law hears no turn of the label by itself; theorem C needs that there as well. What could reach it sooner is a history that bends, with q q q times its strength.*
+
+*(00:42 UTC: one table of all that can be added to the light pair, with a thing that every list had left out, the letter going round: THE_LETTER_GOES_ROUND.md, section 4.)*
 
 *What I do not claim:* that premise 4 holds in the world. It is put in, once, for the whole law.

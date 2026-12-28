@@ -1,0 +1,2 @@
+d: over the law's own term: doublet inside -1, triplet inside -2, together -3
+e: over the law's own term: doublet inside +0, triplet inside -3, together -3

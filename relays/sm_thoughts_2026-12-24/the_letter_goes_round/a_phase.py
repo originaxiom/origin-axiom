@@ -1,0 +1,26 @@
+"""THE_LETTER_GOES_ROUND.md: which of the law's numbers y(label of the ten, label of the five-bar) goes into which entry of the d- and e-table; which phases of the fields keep the light block from being made of the heavy numbers; and what each of them says of the two light pairs. Letters, and tables drawn at random; no measured number.     python3 a_phase.py"""
+import os, sys, itertools
+import numpy as np
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import one_alone as O
+rng = np.random.default_rng(33); s2, eps, lev = np.array(O.s2), O.eps2, O.lev; I3 = np.eye(3); FO = np.array([O.FORMS(e) for e in I3]); one = -1j * lev; J = [np.kron(x / 2, I3) + np.kron(np.eye(2), y) for x, y in zip(s2, one)]; w, v = np.linalg.eigh(sum(x @ x for x in J)); P = {j: (lambda u: u @ u.conj().T)(v[:, abs(w - j * (j + 1)) < 1e-9]) for j in (.5, 1.5)}
+gen = np.einsum("f,kfaibj->kaibj", rng.normal(size=4), FO).reshape(3, 6, 6); K = {}
+for a, b in itertools.product((.5, 1.5), repeat=2): M = np.array([P[a].T @ g @ P[b] for g in gen]); K[a, b] = (M * np.sqrt(3) / np.linalg.norm(M)).reshape(3, 2, 3, 2, 3)
+K[1.5, .5] = K[.5, 1.5].transpose(0, 3, 4, 1, 2); n = 400; sg = np.array([x @ eps for x in s2]); up = lambda T: np.einsum("pmi,mta->ptai", T, sg) / 2 ** .5; step = lambda f: np.einsum("pm,mts,isu,ua->ptai", f, s2, s2, eps) / 6 ** .5; size = np.einsum("ita,p->ptai", sg, np.ones(n)) / 6 ** .5
+def tensor(): T = rng.normal(size=(n, 3, 3)); T = T + T.transpose(0, 2, 1); T = T - np.einsum("pii->p", T)[:, None, None] * I3 / 3; return T / np.sqrt(np.mean(np.sum(T ** 2, (1, 2))))
+A, B, f = tensor(), tensor(), rng.normal(size=(n, 3)); f = f / np.sqrt(np.mean(np.sum(f ** 2, 1))); at = lambda Q, k, U: np.einsum("ptai,ts,maibj,pm,psbj->p", Q, eps, K[k], f, U, optimize=True)
+print("which numbers y(ten, five-bar) an entry has:"); keys = list(K)
+for name, Q, U in (("d: step with size", step(f), size), ("d: step with bending (the row)", step(f), up(B)), ("d: bending with bending", up(A), up(B)), ("e: size with step", size, step(f)), ("e: bending with step (the row)", up(B), step(f)), ("e: bending with bending", up(B), up(A))): print("   %-32s %s" % (name, " ".join("y(%s,%s)" % tuple({.5: "1/2", 1.5: "3/2"}[q] for q in k) for k in keys if np.abs(at(Q, k, U)).max() > 1e-9)))
+# phases of ten 1/2, ten 3/2, five-bar 1/2, five-bar 3/2, letter
+rows = {"u11": (2, 0, 0, 0, 1), "u13": (1, 1, 0, 0, 1), "u33": (0, 2, 0, 0, 1), "d11": (1, 0, 1, 0, -1), "d13": (1, 0, 0, 1, -1), "d31": (0, 1, 1, 0, -1), "d33": (0, 1, 0, 1, -1)}; rows = {k: np.array(x, float) for k, x in rows.items()}; print("a phase lets the u-kinds' (1/2,1/2) through and some of the three heavy numbers of d and e; does it forbid y(3/2,3/2)? and what else")
+for free in (["d11", "d13", "d31"], ["d11", "d13"], ["d11", "d31"], ["d13", "d31"], ["d11"]):
+    null = np.linalg.svd(np.array([rows["u11"]] + [rows[k] for k in free]))[2][1 + np.linalg.matrix_rank(np.array([rows[k] for k in free])):]; ch = {k: null @ r for k, r in rows.items()}; print("   let through: %-16s y(3/2,3/2) is %s; the u-kinds' (1/2,3/2) %s" % (" ".join(free), "FREE" if np.linalg.norm(ch["d33"]) < 1e-9 else "forbidden", "free" if np.linalg.norm(ch["u13"]) < 1e-9 else "forbidden"))
+    # everything that a loop can add to the light block has the form (u3j)(u1j)* (d13): forbidden as y(3/2,3/2) is, or not there
+    for j in "13":
+        if np.linalg.norm(ch["u" + "".join(sorted("3" + j))]) < 1e-9 and np.linalg.norm(ch["u" + "".join(sorted("1" + j))]) < 1e-9 and np.linalg.norm(ch["d13"]) < 1e-9: print("        and the chain by label %s/2 is let through as well: the light block is filled" % j)
+N = 40000; lg = lambda lo, hi: 10 ** rng.uniform(lo, hi, N); r2 = lambda t: np.stack([np.stack([np.cos(t), -np.sin(t)], 1), np.stack([np.sin(t), np.cos(t)], 1)], 1)
+def tables(u, row_d, row_e, block):
+    th = rng.uniform(0, 2 * np.pi, (3, N)); C = r2(th[0]) @ (np.stack([np.ones(N), lg(-1, -.3)], 1)[:, :, None] * r2(th[1])) * block[:, None, None]; p = np.stack([np.cos(th[2]), np.sin(th[2])], 1); D, E = np.zeros((2, N, 3, 3)); D[:, 0, 0] = u; D[:, 0, 1:] = row_d[:, None] * p; D[:, 1:, 1:] = C; E[:, 0, 0] = u; E[:, 1:, 0] = row_e[:, None] * p; E[:, 1:, 1:] = -C.transpose(0, 2, 1); m, l = np.linalg.svd(D, compute_uv=False)[:, ::-1], np.linalg.svd(E, compute_uv=False)[:, ::-1]; ok = (m[:, 1] > 3 * m[:, 0]) & (m[:, 2] > 5 * m[:, 1]) & (l[:, 1] > 3 * l[:, 0]) & (l[:, 2] > 5 * l[:, 1]); return np.log(l[ok] / m[ok])
+big, small = lambda: lg(-.5, 0), lambda: lg(-3, -2); q = lambda x: " ".join("%+.2f" % y for y in np.quantile(x, (.1, .5, .9)))
+print("log of e-kind over d-kind, one, five and nine of ten below; tables at random, light ones a hundredth and less of the heavy:")
+for name, a in (("no phase: all three heavy numbers large", (big(), big(), big(), small())), ("phase of the tens: size with step, row of d", (big(), big(), small(), small())), ("phase of the five-bars: size with step, row of e", (big(), small(), big(), small())), ("both: the two rows", (small(), big(), big(), small())), ("size with step alone", (big(), small(), small(), small()))): r = tables(*a); print("   %-52s lightest %s | middle %s | heaviest %s | the three together %+.0e" % (name, q(r[:, 0]), q(r[:, 1]), q(r[:, 2]), np.abs(r.sum(1)).max()))
