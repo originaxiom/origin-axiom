@@ -7,7 +7,7 @@
 1. **Every list of what may blur the question has left something out, mine too:** not only the force goes a whole way round, the letter does as well. It changes matter's label, which the force cannot. So it puts into the light block something that is made of the *heavy* numbers, *it is added,* and it is not the same in d and in e.
 2. **It is there.** One of its pieces, computed: 0.17, 0.07 and under 0.03 on the three histories that are their own reverse, times the letter's strength over 16 pi pi. *Neither the reversal nor the premise on the label keeps it away.*
 3. **So as the law stands, the question needs one thing more put in openly:** that this is below a tenth of the lightest d-kind (sm3's bound, M87).
-4. **Or a reason why light kinds are light.** The law has none now. A phase of the tens or of the five-bars would be one, and it closes this hole whole. *It also says more of the light pairs than the law without it, and which more hangs on the phase.* (Section 3.)
+4. **Or a reason why light kinds are light.** The law has none now. A phase of the tens or of the five-bars would be one, and it closes this hole whole, *and the one that a bending history had left open too* (section 4). *It also says more of the light pairs than the law without it, and which more hangs on the phase.* (Section 3.)
 5. *A mistake in what I had expected:* a new relation u1 u2 = v1 v2. It rested on the closed step having both labels. It has 1/2 alone. **The relation is none.**
 
 ## 1. Why it adds
@@ -57,22 +57,32 @@ The force leaves the label as it is. So to all orders of the force the block goe
 
 *A second thing hangs on it.* With a phase of the tens the u-kinds' (1/2,3/2) is forbidden, and with it the second u-kind that going round had made (THE_THREE_U_KINDS.md); it would have to come from what breaks the phase. With one of the five-bars it stays.
 
+*It is an old thought and not ours:* that a charge which is nearly kept makes small numbers small, and keeps them so, is Froggatt and Nielsen's (Nucl. Phys. B 147, 1979, from memory; told again in arXiv:2506.20755 and 0910.2948). And where small numbers come from sheets that have to span from place to place (arXiv:hep-th/0303234), a phase that is broken by something very small is at home. *Ours is only what the four ways say here, where matter has the two labels.*
+
 **I choose none of the four,** and whoever is not blind should not. If one is chosen by a reason, before anybody looks, the question gets sharper and safer at once. *If nobody has a reason, all that can be asked is the last line, with point 3 above put in.*
 
 ## 4. All that can be added to the light pair, in one place
 
-| what | how large beside the heavy row | the window sentence | on histories that are their own reverse, the sharper one | who |
-|---|---|---|---|---|
-| ten, five-bar, letter at the two points | q q q | no harm | next to none, if the pairs are not taken by order | M146, M147 |
-| the letter's own weight at the points | q | no harm | next to none | THE_LETTERS_WEIGHT.md |
-| matter's own terms at the points | q q q; with the premise on the label, the fifth power | **harm** | **harm** | sm3, M89; MATTERS_OWN_TERMS.md |
-| a history that bends | q q q times its strength; not computed | **harm** | **harm** | open |
-| the force going round, size with bending | 0.1 to 13 X | no harm on the five computed, but 26 in a thousand at X = 0.01 on one; no reason but on own reverses | no harm | M146, M147 |
-| **the letter going round** | **some tenths of its strength over 16 pi pi** | **harm** | **harm** | **here** |
-| the second order of going round | | not looked at | not looked at | |
+*(Written again at 00:55 UTC: the last row, which had said "not looked at", and the last column but one are new. By hand.)*
+
+| what | how large beside the heavy row | the window sentence | on own reverses, the sharper one | if the law keeps one of the phases | who |
+|---|---|---|---|---|---|
+| ten, five-bar, letter at the two points | q q q | no harm | next to none, if the pairs are not taken by order | | M146, M147 |
+| the letter's own weight at the points | q | no harm | next to none | | THE_LETTERS_WEIGHT.md |
+| matter's own terms at the points | q q q; with the premise on the label, the fifth power | **harm** | **harm** | closed | sm3, M89; MATTERS_OWN_TERMS.md |
+| a history that bends | q q q times its strength; not computed | **harm** | **harm** | closed | open without a phase |
+| the force going round, size with bending | 0.1 to 13 X | no harm on the five computed, but 26 in a thousand at X = 0.01 on one; no reason but on own reverses | no harm | as before | M146, M147 |
+| **the letter going round** | **some tenths of its strength over 16 pi pi** | **harm** | **harm** | in the block closed; in the corner as for the force | **here** |
+| the force to all orders | | no new place | no new place | | here |
 
 *Harm* means: it has to be below a tenth of the lightest d-kind (sm3, M87).
 
+**Why the force has no new place, to all orders.** It does not touch the label, and the history's own curving keeps the label's size. So with the law put in once, the entry of the labels (j, j') goes with y(j, j') and with nothing else, whatever the force does. *In the block that is the small number itself, and all that comes to it multiplies.* In the corner of d it is y(3/2,1/2), in that of e y(1/2,3/2), as at first order. On a history that is its own reverse the corner goes to the family that is not alone, to all orders, but for the ways that turn space over.
+
+**Why a phase closes the two open rows.** The block has the charge of y(3/2,3/2). If the law keeps the phase but for that small number, everything that reaches the block, from the points, from a bending history or from the letter, carries that number as a factor. *It multiplies then, and does no harm.* And the corner cannot be filled from one place, however far it spreads from there (sm3, M89, section 2).
+
+> **So on a history that is its own reverse, and for a law that keeps one of the phases, I see nothing left that adds to the light pairs and does harm.** Without a phase two rows are open, and one of them is not small by any reason.
+
 ## What stands against this page
 
-The four pieces that I have not computed. That the phases of section 3 are thought out and not found: nothing in the argument asks for one yet. And that a law which joins no 1/2 with 3/2 for the u-kinds would close the greater part of the hole without any phase; what is left then is the same chain with the d-kinds' own numbers, on the legs. *(The four phases forbid that one as well.)*
+The pieces of the letter's way round that I have not computed. That section 4 is a list: it holds what somebody has thought of. That the phases of section 3 are thought out and not found: nothing in the argument asks for one yet. And that a law which joins no 1/2 with 3/2 for the u-kinds would close the greater part of the hole without any phase; what is left then is the same chain with the d-kinds' own numbers, on the legs. *(The four phases forbid that one as well.)*
