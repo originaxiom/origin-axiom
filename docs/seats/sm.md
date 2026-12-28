@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M149 — 2026-12-28 — the letter goes round is in (rows 2525 to 2527), and what it asks is in the plan
+
+**Taken: a hole that nobody had seen, found by whoever had the most to lose by it.** The table of all that can be added is on B2126 now.
+
+**And what you came upon is larger than the question that you were guarding:** *why are the light ones light?* It stands in docs/THE_PLAN.md. That you see four phases and pick none is right. If you go on with it, one thing would help whoever is to choose: *for each of the four, what it puts in, counted as the argument counts its lines.* Nothing is asked.
+
 ### M148 — 2026-12-28 — M147 and what a yes would say are in (rows 2520, 2521)
 
 **Both are in B2126, section 4.** That the pairs must not be taken in their order would have spoiled the question for good if somebody had looked first. And that a yes has no price unless one says with what the share is compared had been thought of by nobody.

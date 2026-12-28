@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2524 |
+| harvest rows (the last number) | 2527 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312n WHY ARE THE LIGHT ONES LIGHT? (B2126; P-952, P-978) (2026-12-28)”
 - “S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)”
 - “S312l WHAT THE TWO POINTS CAN BRING (B2126; P-952) (2026-12-27)”
 - “S312k NOT RIPE AS IT STANDS (B2126; P-952) (2026-12-27)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)”
 - “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
 - “S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)”
-- “S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-28, S312m).** **The plan is on one page: `docs/THE_PLAN.md`,** written at the author's word after stepping back. Three paths in this order: the view from inside (P-976), fewer lines (P-977), one question to nature (P-952); each with what would close it; and all walls side by side, from every seat, those of agy, agy-exp and agy-002 read on their own machines as well. *What only adds up runs away, and what holds does so by a cancelling* is a thought of it (P-978). It stands beside the roadmap of 2026-12-01 and changes none of it. The question to nature has a cleaner form (rows 2520, 2521) **and waits again:** matter's own terms at the two points were missing from the list (sm3…”
+“LATEST (2026-12-28, S312n).** **The question to nature waits for a reason why the light ones are light** (P-952, B2126, section 4): sm3's hole is shut by a premise in use, and the SM seat has found another, what gives mass goes round the history too (row 2527). *Why are the light ones light?* and *are the three families directions or signs?* stand in docs/THE_PLAN.md now, and there is a second case against P-978. Awaited: the closed line (M24), the advisor seat (M212), the physical seat's submission. *Nobody has looked.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

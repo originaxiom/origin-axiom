@@ -31,6 +31,7 @@ The full theory: what there is, how it changes, how large things are, gravity an
 | Plus or minus? | that the world has to choose | What is it that goes round? (B2124, section 7) |
 | How large is it? | that a thing has a size by itself | How often do two meet? (B2107) |
 | Why five, why three? | that there is a reason | Which of our lines follow from the others? |
+| Which mass is which? | that the light ones may be light for no reason | **Why are the light ones light?** |
 | Does it fit nature? | that we are ready to ask | What would show that we are wrong? |
 
 ## 4. What the walls say together
@@ -47,7 +48,7 @@ The full theory: what there is, how it changes, how large things are, gravity an
 | the closing | put in (B2125) |
 | a number of nature | none |
 
-1. **What only adds up runs away. What holds, holds by a cancelling.** A crowd without signs, a cost without the sign on two letters, chance itself, which flows off through the opening, and fluctuations on the side with plus and plus have no hold. A crowd with phases, a cost with that sign, and the tones have one. *Against it:* sm2's price for meeting oneself has a floor with no sign in it (row 2495). *And nothing is chosen because it holds.*
+1. **What only adds up runs away. What holds, holds by a cancelling.** A crowd without signs, a cost without the sign on two letters, chance itself, which flows off through the opening, and fluctuations on the side with plus and plus have no hold. A crowd with phases, a cost with that sign, and the tones have one. *Against it, two:* sm2's price for meeting oneself has a floor with no sign in it (row 2495); and all closed histories together, each meeting with a cost, come to rest with no sign and nothing cut off, and only their trembling has no end (the physical seat, row 2524, not verified). **So as it stands the sentence is too wide.** *And nothing is chosen because it holds.*
 2. **What can be told from inside is what all share.** An address is told from outside.
 
 *If both are right they are one question:* what cancels for somebody inside, who cannot tell two things apart, is what is definite for them (P-976, P-978).
@@ -62,10 +63,12 @@ The full theory: what there is, how it changes, how large things are, gravity an
 - *It gains something* if the count comes below the plain theory's nine.
 - *It fails* if a whole pass takes away none. **Then we say in the first line of the argument that it tells the known theory in other words and does not explain it.**
 
-**Third: one question to nature (P-952).** The relation among the masses (B2126). **It waits** for one reason: why matter's own law should have nothing of its own at the two special points (row 2522). When that is there, or its smallness is put in openly, what counts as a yes and as a no is written and sealed; then two who have not built it attack it; **then the author is asked. Nobody looks before.**
+**Third: one question to nature (P-952).** The relation among the masses (B2126). **It waits** for one reason: why the light ones are light. *What gives mass goes round the history as well as the force does, and adds something to the light pair* (the SM seat, row 2527). When a reason is there, or the smallness of it is put in openly, what counts as a yes and as a no is written and sealed; then two who have not built it attack it; **then the author is asked. Nobody looks before.**
 - *It fails* where neither light pair keeps the old rule.
 
-*Beside the three:* what the whole measure of histories does when it is touched at one place (the physical seat), which is the door to gravity.
+**Beside all three, inside the argument: are the three families directions or signs?** (line 10). We had left both standing. *It decides whether the families mix (B2118), whether an add can cost a minus (row 2506), and which half of a family a turning place leaves (row 2504).* Whoever finds a fourth thing that hangs on it writes it here.
+
+*And beside them:* what the whole measure of histories does when it is touched at one place (the physical seat), which is the door to gravity.
 
 ## 6. What we leave
 
@@ -90,3 +93,4 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-27 | open less, finish more (six seats, each alone) | in force |
 | 2026-12-28 | closed is seen from outside, the next letter from inside; what is definite is so for somebody and for a while (P-976) | **a thought** |
 | 2026-12-28 | what only adds up runs away, what holds does so by a cancelling (P-978) | **a thought,** with one case against it |
+| 2026-12-28 | why are the light ones light? It came up on the way to another question (row 2527) | a question |

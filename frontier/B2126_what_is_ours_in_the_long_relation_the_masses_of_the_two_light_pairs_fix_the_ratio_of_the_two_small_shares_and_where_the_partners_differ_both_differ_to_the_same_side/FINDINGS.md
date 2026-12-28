@@ -95,6 +95,19 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 
 *Not reckoned by anybody:* how large that entry is.
 
+**The same night (the SM seat, rows 2525 to 2527).** *The term of sm3's is shut out by a premise that is in use there already,* that the law hears no turn of the label by itself; without it the statement that one u-kind at the most is heavy at once has no ground either. What comes from the points then begins at the fifth power of q, but for a history that bends, which nobody has reckoned. **But there is another hole, which every list had left out, this page's too: what gives mass goes round the history as well.** It changes matter's label, which the force cannot, and puts something into the light pair that is made of the heavy numbers and is unlike for d and for e.
+
+| what can be added to the light pair | how large beside the heavy row | does it harm the question |
+|---|---|---|
+| a ten, a five-bar and a letter at the points | q q q | no |
+| the letter's own weight at the points | q | next to nothing |
+| matter's own terms at the points | the fifth power of q, with the premise on the label | if it is not well under the lightest d-kind |
+| a history that bends | q q q times its strength, not reckoned | the same |
+| the force going round | 0.1 to 13 X | not on histories that are their own reverse |
+| **what gives mass, going round** | some tenths of its strength over 16 pi pi, one piece of several | **if it is not well under the lightest d-kind** |
+
+> **So the question waits for a reason why the light ones are light, or for that smallness, put in openly.** The argument has no such reason. *That may be the better question.*
+
 ## What stands against it
 
 1. That sections 1 and 2 are all that the relation says beyond the plain theory with one five has been looked at by sm2; another old theory may say it too, and nobody has looked for one.

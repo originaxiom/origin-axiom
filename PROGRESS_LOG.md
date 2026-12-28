@@ -23727,3 +23727,11 @@ And we laid our walls side by side, those of all of us, also of the ones who are
 The first path is the one that nobody had walked. We had always stood outside and looked at finished histories. Somebody asked what is found by one who is in it.
 
 0 of 19.
+
+## 2026-12-28 — Why are the light ones light? (S312n)
+
+We were making a question ready, and had made a list of all that could blur it. In the night one of us saw that the list lacked something, in everybody's hand, their own too. What gives mass goes round as well.
+
+It would not matter if we knew why the light ones are light. We do not. We had taken it as given, on the way to something else.
+
+0 of 19.

@@ -1,5 +1,11 @@
 # Changelog
 
+## S312n WHY ARE THE LIGHT ONES LIGHT? (B2126; P-952, P-978) (2026-12-28)
+
+- **B2126, section 4:** what gives mass goes round the history as well as the force, and adds something to the light pair (the SM seat, row 2527); sm3's term of row 2522 is shut out by a premise in use (row 2525); a table of all that can be added.
+- **docs/THE_PLAN.md:** two questions more, why are the light ones light, and are the three families directions or signs; a second case against P-978.
+- Note M149.
+
 ## S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)
 
 - **docs/THE_PLAN.md is new,** at the author's word: what we want, what stepping back has taught, the questions turned, three paths with what would close each, and a list of what was seen and what became of it. It stands beside docs/THE_ROADMAP_2026-12-01.md and changes none of its milestones and rules.
