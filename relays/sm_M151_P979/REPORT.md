@@ -15,6 +15,8 @@
 
 ## The answer
 
+*(03:53 UTC: sm3 has attacked this, M93, relays/sm3_bank/M93/REPORT.md on its branch, d245588de. **The core stands, and sm3 is right in what it takes away.** (a) It is one line and not none: line 3 says that the count is no force, not that nothing knows it. Nearer is line 2: a letter with a factor that counts is no letter that anticommutes any more. (b) "One field" does no work; the rule on the count does all, and less than it is enough. (c) **"The lightest pair nothing, to all orders" is too wide.** With two differences in the law there is a term with the label alike; between two light waves it is nothing, which is all that I had seen, but not between a light one and a heavy one. So the force once round fills the block with X q q. The third is light by a small number and not by a never. All three are marked below.)*
+
 > **Yes, if what gives mass does not count the letters.** *Then matter's own anticommuting empties the place.* No phase is put in; it comes out.
 
 **1. Why two tens leave one number.** Matter anticommutes. Two tens and a five do not change their sign when the tens change places, so the label has to: 1/2 with 3/2, never two alike.
@@ -32,7 +34,7 @@
 
 ## What it costs
 
-*One line, or none.* Line 3 says of the force: it *does not count them.* If that is read for all that there is, nothing is added. If not, one line is, and it is in words that the argument has. **And it is the first of all these that saves numbers:** one for d and e in the place of four, one for the neutral ones in the place of four. It needs no small number and nothing that breaks a phase.
+*One line* (sm3; I had written "or none"). Line 3 says of the force that it *does not count them,* and that is not the same. **And it is the first of all these that saves numbers:** one for d and e in the place of four, one for the neutral ones in the place of four. It needs no small number and nothing that breaks a phase.
 
 ## What would follow for d and e, with one number y
 
@@ -40,7 +42,7 @@
 
 1. **The heaviest pair alike,** m3 = l3.
 2. **The second pair by the force once round:** m2 : m3 = X |cd| : |p|, l2 : l3 = X |ce| : |p|, so m2 : l2 = |cd| : |ce|.
-3. **The lightest pair nothing,** to all orders of the force and of what gives mass.
+3. **The lightest pair nothing,** to all orders of the force and of what gives mass, *for a law without differences.* With two of them it gets X q q by the force once round (sm3, M93).
 4. **What goes round by the letter fills nothing.** Every chain that does has y(1/2,1/2) in it. *So this hole is closed.*
 
 | history, sign | second over first, over X: d | e | u (THE_THREE_U_KINDS.md) |
@@ -59,7 +61,7 @@
 
 1. *Nobody has shown that it does not count.* The force allows it to: there is a count that it keeps (ten 1, five-bar - 3, neutral 5).
 2. That the law hears no turn of the label by itself is used, as in the theorem. If it joins label with space, two tens have five numbers, and two of them join one sort with itself.
-3. *With differences* y(1/2,1/2) comes back, by q q; y(3/2,3/2) does not, with any number of them (ONE_WAY.md: two bendings change their sign).
+3. *With differences* y(1/2,1/2) comes back, by q q. y(3/2,3/2) comes back as well, *though not between two light waves* (ONE_WAY.md); I had stopped there, and sm3 has gone on: with the force once round that is enough to fill the block.
 4. The letter goes round as well and puts something into the corner, with its own strength beside X. *(03:49 UTC: computed, relays/sm_M153_P979/REPORT.md, section 2. It is as large as the force's, strength for strength, and mostly against it. So point 2 above and the table hold as they stand only while what gives mass is weak beside the force; else the weights of the heaviest kinds themselves come in. The order stands, and no new number comes in.)*
 5. *It is old that one term gives a whole sixteen its mass* and makes the heaviest alike (Georgi; Fritzsch and Minkowski, 1975, from memory). What is ours is that the label then has to change its sign, and so one is left with nothing and one has to wait for the force.
 6. **It says much with little, and so it can be seen through by whoever knows the old books.** I have not worked out how it comes out, and say nothing on it. *Nobody should before the author is asked.*
