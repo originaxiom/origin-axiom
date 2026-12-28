@@ -1,0 +1,5 @@
+LFLFLFFF  01 | corner of u 10.81 X, of d 6.28 X | angle between them 0.06 degrees (0.01 to 0.16 with the settings)
+FFFFFL    11 | not run
+LFLFFFF   11 | not run
+LFLFFFF   01 | not run
+LLFLFFFF  01 | not run

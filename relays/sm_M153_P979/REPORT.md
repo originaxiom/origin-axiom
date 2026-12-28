@@ -53,7 +53,7 @@ Matter has then the history's own spin beside, a label 1/2 and nothing else. *Tw
 
 1. **The line of M150, m2 m3 : l2 l3 = |cd| : |ce|, holds only if what gives mass is weak beside the force.** Else three strengths are in it, and not a number of the history alone. *I had written it without that condition* (with "not computed" beside it).
 2. *Nothing is put in all the same.* U and Y are no new numbers: they are the weights of the heaviest kinds themselves. So for a named history the second kinds follow from X, the value and the heaviest three.
-3. **The order stands:** one at once, one by going round, one not at all; the letter keeps the label in the end, and its corner lies along the force's on a history that is its own reverse (across it 0.00 to 0.1 on the first).
+3. **The order stands:** one at once, one by going round, one not at all; the letter keeps the label in the end, and on the first history its corner lies along the force's (across it 0.00 to 0.1). *(05:04 UTC: "on a history that is its own reverse" stood here, and is too wide; see below.)*
 4. *The two can cancel.* So "the second by going round" can be much smaller than X, for a reason that is no smallness.
 
 **Why I trust it.**
@@ -61,7 +61,7 @@ Matter has then the history's own spin beside, a label 1/2 and nothing else. *Tw
 - *The force's corner by the same program and in the same measure:* 6.28, 13.14; 2.06, 7.09; 2.76, 7.41, to the digit what it was.
 - *Two roads* (`two_roads_run.txt`): the leg that turns the label once by drawing places at random and following every way round, once by sums over all waves. They share nothing but the history. Twelve pairs of numbers agree in sign and size. *One pair was off by six times the drawing's error, 0.222 (0.007) against 0.266. The drawing had ended one sum at a time of 1; drawn again with an end at 1.7 it is 0.276 (0.011), and the largest three at T = 0.4 agree as well (`two_roads_late_run.txt`).* Two small ones are then off by three errors, 0.014 and 0.015 against 0.020 and 0.023: the drawing uses a smoothed copy of a wave there, good to 4 in a hundred of something forty times as large. So I trust the sums over waves, and the drawing as their check to about a tenth of the largest.
 - At short times every large piece falls as the shortest way prescribes, to a tenth. About half of each number comes from below the first time that is summed, by that shape. Moved settings change the first, second and fifth line by a tenth at the most, L L F L F F F F by a third.
-- *Across the force's corner it has to be nothing on the three own reverses.* On the first it is. On F F F F F L it is 2.7 beside 16 and 18, and on L F L F F F F (11), where the force's own corner is next to nothing and has no direction to speak of, the word along says little.
+- *Across the force's corner:* next to nothing on the first. On F F F F F L it is 2.7 beside 16 and 18, and on L F L F F F F (11), where the force's own corner is next to nothing and has no direction to speak of, the word along says little. *(05:04 UTC: I had written that it has to be nothing on the three own reverses. That is wrong: what turns space over on its way round is not bound by the reversal, ONE_FAMILY_STANDS_ALONE.md, "Where it ends", 2. So the 2.7 is no mark against the reckoning, and this line is no check of it.)*
 
 *Left out:* what it does at second order, and the force and the letter together.
 

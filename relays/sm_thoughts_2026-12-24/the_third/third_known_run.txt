@@ -1,0 +1,45 @@
+d, at one place: new
+[[ 0.+0.07563j  0.+0.06938j]
+ [ 0.+0.01222j -0.-0.10502j]]
+   old
+[[ 0.+0.07563j  0.+0.06938j]
+ [ 0.+0.01222j -0.-0.10502j]]
+   even mm4       largest 4.268e+00, new less old 0.0e+00
+   even mms       largest 3.320e+00, new less old 0.0e+00
+   even hs        largest 2.665e-02, new less old 3.7e-30
+   even hp        largest 2.645e-02, new less old 1.7e-31
+   even mixs4     largest 5.142e-02, new less old 2.7e-16
+   even mixss     largest 2.478e-02, new less old 2.8e-16
+   even mixp4     largest 4.413e-02, new less old 6.3e-16
+   even mixps     largest 1.622e-01, new less old 8.6e-17
+   odd mm4        largest 4.682e+00, new less old 1.5e-18
+   odd mms        largest 3.326e+00, new less old 0.0e+00
+   odd hs         largest 2.896e-02, new less old 1.9e-15
+   odd hp         largest 2.529e-02, new less old 3.9e-30
+   odd mixs4      largest 7.676e-02, new less old 1.8e-16
+   odd mixss      largest 7.194e-02, new less old 2.9e-16
+   odd mixp4      largest 5.075e-02, new less old 1.4e-16
+   odd mixps      largest 2.063e-01, new less old 2.7e-16
+e, at one place: new
+[[ 0.-0.07563j  0.-0.01222j]
+ [ 0.-0.06938j -0.+0.10502j]]
+   old
+[[ 0.-0.07563j  0.-0.01222j]
+ [ 0.-0.06938j -0.+0.10502j]]
+   even mm4       largest 4.268e+00, new less old 0.0e+00
+   even mms       largest 3.320e+00, new less old 0.0e+00
+   even hs        largest 2.645e-02, new less old 1.7e-31
+   even hp        largest 2.665e-02, new less old 3.7e-30
+   even mixs4     largest 4.413e-02, new less old 6.3e-16
+   even mixss     largest 1.622e-01, new less old 8.6e-17
+   even mixp4     largest 5.142e-02, new less old 2.7e-16
+   even mixps     largest 2.478e-02, new less old 2.8e-16
+   odd mm4        largest 4.682e+00, new less old 1.2e-17
+   odd mms        largest 3.326e+00, new less old 0.0e+00
+   odd hs         largest 2.529e-02, new less old 3.9e-30
+   odd hp         largest 2.896e-02, new less old 1.9e-15
+   odd mixs4      largest 5.075e-02, new less old 1.4e-16
+   odd mixss      largest 2.063e-01, new less old 2.7e-16
+   odd mixp4      largest 7.676e-02, new less old 1.8e-16
+   odd mixps      largest 7.194e-02, new less old 2.9e-16
+largest difference over the piece's own size: 1.9e-15

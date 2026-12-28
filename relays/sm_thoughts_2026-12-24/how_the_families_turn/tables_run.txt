@@ -1,0 +1,11 @@
+no differences: the heavy one turns by at most 6e-16, the two others by the angle of the corners to 2e-13 degrees, the lightest over the heaviest at most 4e-16
+X, q q | heavy one's turning over X q q (middle of 400) | over the rule by hand, all within | the angle of the two moves by (degrees, middle, nine in ten) | lightest over heaviest, over X q q, over the rule | arrow over (X q q)^2
+   0.010 0.100 | 5.54 | 0.966 to 1.009 | 4.7e-02, 1.8e-01 | 0.62, 0.983 to 1.000 | 1.43
+   0.010 0.030 | 5.59 | 1.000 to 1.019 | 4.3e-03, 1.6e-02 | 0.62, 0.998 to 1.000 | 1.42
+   0.010 0.010 | 5.59 | 1.001 to 1.022 | 4.7e-04, 1.8e-03 | 0.62, 1.000 to 1.000 | 1.42
+   0.010 0.003 | 5.60 | 1.001 to 1.022 | 4.3e-05, 1.6e-04 | 0.62, 1.000 to 1.000 | 1.42
+   0.003 0.100 | 5.50 | 0.960 to 0.999 | 4.7e-02, 1.8e-01 | 0.62, 0.983 to 1.000 | 1.43
+   0.003 0.030 | 5.55 | 0.997 to 1.001 | 4.3e-03, 1.6e-02 | 0.62, 0.998 to 1.000 | 1.41
+   0.003 0.010 | 5.56 | 1.000 to 1.002 | 4.7e-04, 1.8e-03 | 0.62, 1.000 to 1.000 | 1.41
+   0.003 0.003 | 5.56 | 1.000 to 1.002 | 4.3e-05, 1.6e-04 | 0.62, 1.000 to 1.000 | 1.41
+control, an entry h that breaks the charge, no differences, X .003: the heavy one's turning over h: h 1e-02: 1.50, h 1e-03: 1.50, h 1e-04: 1.50

@@ -1,12 +1,13 @@
 """THE_THIRD.md: the term with two differences and the label alike (sm3, M93), K(letter) times the curving's number of the one side less that of the other, 3/2 with 3/2; the force goes once round the history with it.  What comes to the block of the bendings, in d and in e, sorted by the whole time T.  The sums, weights and waves of round_the_two_tables/by_time.py; only the law's piece is another: TW(3/2, 3/2; s, s') times (c_s - c_s'), c_2 = - 3, c_1 = 1, the side of the five-bar's opposite first.
-python3 the_third.py RUN chi nq nr top T,T,... out.pkl"""
+python3 the_third.py RUN chi nq nr top T,T,... out.pkl [law]
+With "law" as the last word the factor is 1: that is the law's own number y(3/2, 3/2), and has to give what by_time.py gives."""
 import sys, time, pickle
 import numpy as np
 import where_the_sign_is_heard as W, fields as F, going_round as R
 from going_round import SEG, TS, TW, VEC, DST, EVEN, ODD, with_L, with_R, flat
 from by_time import E1, Three
-c_ = {1: 1., 2: -3.}; J = 1.5; S = list(SEG[J]); up = {(a, b): TW[J, J, a, b] * (c_[a] - c_[b]) for a in S for b in S}       # row: the five-bar's opposite (phi), column: the ten (psi)
-dn = {(b, a): TW[J, J, b, a] * (c_[a] - c_[b]) for a in S for b in S}                                                      # the same term read from psi's side
+c_ = {1: 1., 2: -3.}; J = 1.5; S = list(SEG[J]); fac = (lambda a, b: 1.) if sys.argv[8:] == ["law"] else (lambda a, b: c_[a] - c_[b]); up = {(a, b): TW[J, J, a, b] * fac(a, b) for a in S for b in S}       # row: the five-bar's opposite (phi), column: the ten (psi)
+dn = {(b, a): TW[J, J, b, a] * fac(a, b) for a in S for b in S}                                                      # the same term read from psi's side
 def app(tw, field, h):
     res = {}
     for s2, g in field.items():
@@ -23,7 +24,7 @@ for c1, c2 in (("+", "-"), ("-", "+")):
     A, B = cls[c1].matter[J], cls[c2].matter[J]; ee = np.zeros((len(A["m"]), len(B["m"])), complex); oo = np.zeros((A["U"].shape[0], B["U"].shape[0]), complex)
     for s1 in S:
         for s2 in S:
-            if s1 == s2: continue
+            if fac(s1, s2) == 0: continue
             T4 = np.einsum("aib,pi->pab", up[s1, s2], H).astype(np.complex64)
             for X1, X2, I1, I2, Z in ((A["L"][s1], B["L"][s2], A["Li"][s1], B["Li"][s2], ee), (A["O"][s1], B["O"][s2], A["Oi"][s1], B["Oi"][s2], oo)):
                 if X1.shape[1] and X2.shape[1]: Z[np.ix_(I1, I2)] += flat(X1 * w[:, None, None].astype(np.float32)) @ flat(np.matmul(X2, T4.transpose(0, 2, 1))).T
