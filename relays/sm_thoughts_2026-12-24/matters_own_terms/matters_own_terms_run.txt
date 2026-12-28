@@ -1,0 +1,15 @@
+0. the law of all the tables, four numbers, space by itself and label by itself (the letter's with it): hears a turn by 8e-17 of itself
+1. matter's own terms with one difference at a place: 13 if only a turn of all together is free, 2 if the label can be turned by itself; these are the motion for the label 1/2 and for 3/2 (off by 2e-15)
+2. what the letter makes at a turned place of a wave's length: 15.91 times it on the label 1/2, 3.85 on 3/2, and besides 5e-16 of it
+2. what the letter makes at a turned place of the motion along one direction: -15.91 times it on the label 1/2, -3.85 on 3/2, and besides 4e-16 of it
+3. place by place, the letter's wave drawn at random at each of 200 places: size with a bending 4e-17 of bending with bending; the block with the bendings changed over is minus itself to 2e-16; the rows of the d- and of the e-table go with w B phi to 2e-16 and 4e-16
+as expected
+exit 0
+--- control: a law that joins label and space
+0. the law of all the tables, four numbers, space by itself and label by itself (the letter's with it): hears a turn by 1e-01 of itself
+1. matter's own terms with one difference at a place: 13 if only a turn of all together is free, 2 if the label can be turned by itself; these are the motion for the label 1/2 and for 3/2 (off by 2e-15)
+2. what the letter makes at a turned place of a wave's length: 16.45 times it on the label 1/2, 4.39 on 3/2, and besides 2e-01 of it
+2. what the letter makes at a turned place of the motion along one direction: -15.73 times it on the label 1/2, -3.67 on 3/2, and besides 2e-01 of it
+3. place by place, the letter's wave drawn at random at each of 200 places: size with a bending 4e-17 of bending with bending; the block with the bendings changed over is minus itself to 2e-16; the rows of the d- and of the e-table go with w B phi to 2e-16 and 4e-16
+3 NOT AS EXPECTED
+exit 1

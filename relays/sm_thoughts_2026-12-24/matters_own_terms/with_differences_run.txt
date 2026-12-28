@@ -1,0 +1,20 @@
+LFLFLFFF, 01 | the waves are light: divergence 2e-02, curl 7e-03 of their differences
+     B w: curl 0.71, divergence 0.64, size 0.60
+     the light letter  block without differences 0.446 | with two, on A 0.446, on B 0.440, *what is not minus itself* 0.0104 | with four 0.011
+     B w               block without differences 0.437 | with two, on A 0.471, on B 0.472, *what is not minus itself* 0.0017 | with four 0.006
+     control, one difference and a letter that the turn does not let through: 1.011
+FFFFFL, 11 | the waves are light: divergence 5e-03, curl 2e-03 of their differences
+     B w: curl 0.82, divergence 0.25, size 0.43
+     the light letter  block without differences 0.617 | with two, on A 0.615, on B 0.617, *what is not minus itself* 0.0015 | with four 0.002
+     B w               block without differences 0.640 | with two, on A 1.429, on B 1.437, *what is not minus itself* 0.0082 | with four 0.016
+     control, one difference and a letter that the turn does not let through: 1.333
+LFLFFFF, 01 | the waves are light: divergence 9e-03, curl 4e-03 of their differences
+     B w: curl 0.52, divergence 0.17, size 0.36
+     the light letter  block without differences 0.557 | with two, on A 0.559, on B 0.559, *what is not minus itself* 0.0063 | with four 0.006
+     B w               block without differences 0.392 | with two, on A 0.399, on B 0.393, *what is not minus itself* 0.0065 | with four 0.012
+     control, one difference and a letter that the turn does not let through: 1.299
+LLFLFFFF, 01 | the waves are light: divergence 3e-02, curl 7e-03 of their differences
+     B w: curl 0.93, divergence 0.53, size 0.96
+     the light letter  block without differences 0.543 | with two, on A 0.538, on B 0.543, *what is not minus itself* 0.0054 | with four 0.005
+     B w               block without differences 0.436 | with two, on A 0.269, on B 0.268, *what is not minus itself* 0.0048 | with four 0.006
+     control, one difference and a letter that the turn does not let through: 1.027

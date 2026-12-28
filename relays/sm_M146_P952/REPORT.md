@@ -31,6 +31,8 @@ Together (20/37)(S1 - S3) X. *Nothing is left over:* if M is taken elsewhere, wh
 
 ## 2. What the points can bring
 
+*(00:11 UTC, 12-28: of the terms with the ten, the five-bar and the letter. Matter's own terms there I had left out; sm3 has found it, M89. An answer: relays/sm_thoughts_2026-12-24/MATTERS_OWN_TERMS.md.)*
+
 > **Theorem.** *At a place that the turn keeps let the law have any term with the ten, the five-bar and the letter once each. (Such a place sees the five letters alike, B2087.) Then: (a) size with a bending gets nothing, however many differences the term has; (b) with fewer than four differences the block of the bendings comes to the d- and to the e-table alike, turned over and with a minus, as the law's own.*
 
 *Proof.* The turn keeps the place and takes its three directions to their opposites, and every light wave is even about it (the closed step's trace is - 1, that of the bendings 2, that of the size 1). So of a wave with least spin s there is at the place only what an even number of differences makes. A light wave has r = 0, and there every difference changes the spin by one. So the size has spin 0 there, the closed step 1, 3, 5, ..., a bending 2, 4, ... (a) Spin 0 with an even one and an odd one: no way to join them. (b) An even, an even and an odd spin have an odd sum, so the one way changes its sign when the first two change places; and with fewer than four differences both bendings have spin 2. QED

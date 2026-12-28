@@ -5,7 +5,7 @@
 ## The answers
 
 1. **It stays of the second order: the share is (K X)^2, and K is a small number.** In nine of ten laws its root is below 0.35 X as long as X is small, and below 1.4 X for X up to 0.01, on all three histories that are computed. A term at the two points adds to the root, in nine of ten, at most 0.7 times that term over the heaviest.
-2. **The two points do no harm to the sharper sentence of section 4.** I had feared that they would. *I was wrong.*
+2. **The two points do no harm to the sharper sentence of section 4,** as far as terms with the ten, the five-bar and the letter go. I had feared that they would. *(00:11 UTC, 12-28: a weight of the letter by itself at the points I had left out. It comes with the first power of q, and it does do something here: relays/sm_thoughts_2026-12-24/MATTERS_OWN_TERMS.md, section 3.)*
 3. **But the sharper sentence must not take the pairs in the order of their weights.** Going round lifts the other e-kind, and it can pass the lone one. Then neither pair keeps the rule, though the lone family still does. *Said without the order it holds.*
 4. **And a sentence of mine of last night was too wide** ("for any law"); it is mended below.
 
