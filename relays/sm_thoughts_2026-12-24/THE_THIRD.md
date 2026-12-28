@@ -1,0 +1,42 @@
+# How the third kind gets its mass (the SM seat, 2026-12-28, 04:10 UTC)
+
+*It goes on from sm3's M93, section 4 (d245588de), and gives the number that sm3 had not computed. Expected before any run: THE_THIRD_EXPECT.md, fa045d834. In letters and in the histories' own numbers; no measured number; this seat is not blind for the sentence of B2126 (row 2420). Thought, not banked; nobody has gone through it. 0 of 19.*
+
+**In short.** If what gives mass does not count the letters (M151), the law without differences has one number for d and e, and the third kind has nothing. *sm3 has seen that a law with two differences has a term that ends this, with the force once round.* **It does, and it is finite.** So the three kinds are light each for a reason of its own:
+
+> **the first at once, the second by the force once round, the third by the force once round and two differences.**
+
+*And there is one more line that knows only the history:* **m1 : l1.** It is 1.6 on the best computed one.
+
+## The term
+
+Letters alike and label alike, so the two differences have to change their sign when the two change places. Most of it is turned away by matter's own law (sm3). What is left on a curved history is K(letter) between 3/2 and 3/2 times the difference of what the curving makes of the two sides: - 3 for a part of spin two, + 1 for one of spin one. *Between two bendings, both of spin two, it is nothing. Between a bending and a heavy wave it is not.*
+
+## The numbers
+
+*In the block it is asked what lies across the row p and across the force's corner c, for that is the third kind; this can be asked of every history, its own reverse or not* (`the_third/third_line.py`). q: the shortest length over the length of the curving. r: the strength of the term beside the law's own number, not known.
+
+| history, sign | second over first: d, e | **third over first, over X q q r: d, e** | **m1 : l1** | how it moves with the settings |
+|---|---|---|---|---|
+| L F L F L F F F, 01 | 6.3 X, 13.1 X | **2.2, 1.4** | **1.6** | 1.58 to 1.63 |
+| L F L F F F F, 01 | 2.1 X, 7.1 X | 0.6, 0.7 | 0.8 | 0.77 to 0.94 |
+| F F F F F L, 11 | 3.1 X, 9.9 X | 0.15, 0.5 | 0.3 | 0.29 to 0.33 |
+| L F L F F F F, 11 | 0.2 X, 0.1 X | 0.7, 3.3 | 0.2 | 0.16 to 0.22 |
+| L L F L F F F F, 01 *(rough)* | 2.8 X, 7.4 X | 0.8, 1.1 | 0.7 | 0.2 to 1.1 |
+
+*r and q drop out of m1 : l1, and so does every number of the law.*
+
+## The checks
+
+- **Is it made at one place after all?** Then it would grow at short times and have no end. Below T = 0.1 some pieces did grow. *They move with the end of the sum over waves and shrink the longer it is* (1.03, 0.58, 0.39 at T = 0.06 for ends at 5.6, 6.4 and 7.4); from 0.105 on they stand still. So it is the edge of the reckoning, and only what is above is used, with the fall that the shortest way prescribes below.
+- The force's corner comes out of the same program as before (the second column).
+- **What did not come as expected:** on own reverses I had said that the lone family is not joined to the other. It is, a little (0.1 to 0.3 beside 2.2 on the first), and on the two others about as much as it is by itself. *The ways that turn space over do not respect the reversal;* I had known that and not thought of it. And the numbers are smaller than I had said, 0.15 to 3 and not 2 to 30.
+
+## What is not in it
+
+1. *The part of the term with the force's own field.* It has a number of its own in the law, and then m1 : l1 has that number in it. **So the line for the third is weaker than the one for the second:** it holds if that part is small beside the curving's, and nobody has a reason for that.
+2. What gives mass going round, with this term or with y(1/2,1/2), which comes back by q q as well: then y(3/2,1/2) y(1/2,1/2)* y(1/2,3/2) fills the block too, with the letter's strength in the place of X.
+3. The corner that what gives mass fills (relays/sm_M153_P979/REPORT.md): it changes what is second, and so what is across it.
+4. That a law has differences with q small is put in, as everywhere.
+
+*I have not worked out how any of this looks beside anything, and nobody should before the author is asked.*

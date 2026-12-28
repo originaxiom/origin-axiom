@@ -1,0 +1,5 @@
+LFLFLFFF  01 | second over the heaviest: d 6.28 X, e 13.14 X | third over the heaviest: d 2.19 (2.15 to 2.35) X q q, e 1.38 (1.37 to 1.44) X q q | m1 : l1 = 1.59 (1.58 to 1.63)
+FFFFFL    11 | second over the heaviest: d 3.10 X, e 9.85 X | third over the heaviest: d 0.15 (0.13 to 0.21) X q q, e 0.52 (0.43 to 0.65) X q q | m1 : l1 = 0.29 (0.29 to 0.33)
+LFLFFFF   11 | second over the heaviest: d 0.21 X, e 0.13 X | third over the heaviest: d 0.70 (0.56 to 0.73) X q q, e 3.27 (3.17 to 3.40) X q q | m1 : l1 = 0.21 (0.16 to 0.22)
+LFLFFFF   01 | second over the heaviest: d 2.06 X, e 7.09 X | third over the heaviest: d 0.56 (0.56 to 0.67) X q q, e 0.71 (0.68 to 0.74) X q q | m1 : l1 = 0.78 (0.77 to 0.94)
+LLFLFFFF  01 | second over the heaviest: d 2.76 X, e 7.41 X | third over the heaviest: d 0.76 (0.28 to 1.02) X q q, e 1.11 (0.91 to 1.47) X q q | m1 : l1 = 0.68 (0.19 to 1.13)

@@ -1,0 +1,40 @@
+== LFLFLFFF, 01 (first the family that the force's corner feeds, 'other', then the lone one)
+   d, ways without the sign  largest 1.248 | below the fit: there [0.94 1.16 1.24], by the shortest way [1.04 1.19 1.25]
+   d, ways with it           largest 0.140 | below the fit: there [-0.14 -0.13 -0.12], by the shortest way [-0.09 -0.11 -0.12]
+   d: other-other -1.28+0.00i (0.2), other-lone -0.08+0.00i (0.0), lone-other +0.17+0.00i (0.1), lone-lone +2.22+0.00i (0.2)
+   e, ways without the sign  largest 1.275 | below the fit: there [1.27 1.2  1.08], by the shortest way [1.16 1.16 1.07]
+   e, ways with it           largest 0.468 | below the fit: there [-0.24 -0.4  -0.46], by the shortest way [-0.33 -0.43 -0.47]
+   e: other-other +1.20+0.00i (0.1), other-lone +0.27+0.00i (0.1), lone-other -0.31+0.00i (0.1), lone-lone -1.39+0.00i (0.1)
+   lone-lone, d over e: 1.59 | determinant, d over e: 1.77
+== FFFFFL, 11 (first the family that the force's corner feeds, 'other', then the lone one)
+   d, ways without the sign  largest 0.461 | below the fit: there [0.15 0.11 0.07], by the shortest way [0.03 0.05 0.05]
+   d, ways with it           largest 1.139 | below the fit: there [1.14 0.98 0.86], by the shortest way [1.01 0.94 0.85]
+   d: other-other +2.19-0.00i (0.1), other-lone +0.93-0.00i (0.2), lone-other -0.58+0.00i (0.1), lone-lone -0.25-0.00i (0.0)
+   e, ways without the sign  largest 0.460 | below the fit: there [-0.12 -0.08 -0.06], by the shortest way [-0.   -0.01 -0.02]
+   e, ways with it           largest 2.952 | below the fit: there [2.95 2.66 2.36], by the shortest way [2.89 2.65 2.36]
+   e: other-other +5.25-0.00i (0.1), other-lone -0.98+0.00i (0.4), lone-other +0.74-0.00i (0.1), lone-lone -0.39-0.00i (0.1)
+   lone-lone, d over e: 0.64 | determinant, d over e: 0.00
+== LFLFFFF, 11 (first the family that the force's corner feeds, 'other', then the lone one)
+   d, ways without the sign  largest 0.361 | below the fit: there [-0.05 -0.03 -0.01], by the shortest way [-0.05 -0.04 -0.01]
+   d, ways with it           largest 0.556 | below the fit: there [0.53 0.53 0.54], by the shortest way [0.41 0.48 0.52]
+   d: other-other +0.97-0.00i (0.0), other-lone +0.04-0.00i (0.1), lone-other +0.34-0.00i (0.0), lone-lone +1.05+0.00i (0.2)
+   e, ways without the sign  largest 0.569 | below the fit: there [0.57 0.37 0.3 ], by the shortest way [0.15 0.21 0.26]
+   e, ways with it           largest 1.968 | below the fit: there [1.97 1.86 1.69], by the shortest way [1.88 1.83 1.69]
+   e: other-other +2.42-0.00i (0.2), other-lone +0.40-0.00i (0.1), lone-other -1.10-0.00i (0.2), lone-lone +4.32+0.00i (0.1)
+   lone-lone, d over e: 0.24 | determinant, d over e: 0.09
+== LFLFFFF, 01 (first the family that the force's corner feeds, 'other', then the lone one)
+   d, ways without the sign  largest 0.607 | below the fit: there [-0.61 -0.53 -0.47], by the shortest way [-0.47 -0.48 -0.46]
+   d, ways with it           largest 0.737 | below the fit: there [0.74 0.71 0.66], by the shortest way [0.7  0.7  0.66]
+   d: other-other +1.44-0.00i (0.3), other-lone +0.50-0.00i (0.0), lone-other -0.60+0.00i (0.3), lone-lone -0.90+0.00i (0.1)
+   e, ways without the sign  largest 0.393 | below the fit: there [0.39 0.32 0.25], by the shortest way [0.34 0.3  0.25]
+   e, ways with it           largest 1.516 | below the fit: there [1.52 1.43 1.32], by the shortest way [1.42 1.4  1.31]
+   e: other-other +2.10-0.00i (0.2), other-lone -1.51+0.00i (0.4), lone-other +0.41+0.00i (0.2), lone-lone -0.43+0.00i (0.1)
+   lone-lone, d over e: 2.12 | determinant, d over e: 3.69
+== LLFLFFFF, 01 (first the family that the force's corner feeds, 'other', then the lone one)
+   d, ways without the sign  largest 0.560 | below the fit: there [0.56 0.27 0.16], by the shortest way [0.08 0.09 0.11]
+   d, ways with it           largest 0.681 | below the fit: there [-0.54 -0.65 -0.68], by the shortest way [-0.61 -0.68 -0.69]
+   d: other-other -0.28-0.00i (5.4), other-lone +0.03-0.00i (0.4), lone-other -0.48+0.00i (0.8), lone-lone +1.29-0.00i (0.7)
+   e, ways without the sign  largest 0.259 | below the fit: there [ 0.21  0.03 -0.03], by the shortest way [-0.14 -0.11 -0.07]
+   e, ways with it           largest 1.200 | below the fit: there [1.11 1.19 1.2 ], by the shortest way [1.05 1.17 1.2 ]
+   e: other-other +2.36+0.00i (4.2), other-lone +1.30-0.00i (0.2), lone-other -0.80-0.00i (0.7), lone-lone -1.03+0.00i (0.6)
+   lone-lone, d over e: 1.26 | determinant, d over e: 0.25
