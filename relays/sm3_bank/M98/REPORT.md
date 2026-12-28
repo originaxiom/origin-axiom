@@ -63,3 +63,5 @@ In M97 I called it no premise that matter's own law touches the label only by ca
 - All this is for an evenly curved history. Where it bends, the bendings are no longer alone in their sort.
 - A motion with three differences can answer to a bending. Along the history the count then goes by sorts, as in M63, and I take from there that the light waves stay in theirs; I have not gone through it for joined laws.
 - The last row of the table in section 3 is by hand.
+- **A case between the first two rows:** the carrying along is laid down once for all, is no force and does not follow when the history bends. Then there is no force more and the reason holds. *But then something in the world is fixed and answers to nothing,* and as soon as the history bends the two no longer lie on each other. That is a line as well ("the history does not bend", or "the
+  carrying is given"), and it is how all our reckonings have been done so far. So "a force beside" in section 4 is the price only for whoever lets the history bend.
