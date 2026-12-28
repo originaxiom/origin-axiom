@@ -1,0 +1,7 @@
+# Before checking the probe normalization
+
+In log digit r=log(n/H) and log height r=log(2y/H) expect the full Hessian interaction on the escaping run channel to tend to convolution by 2 exp(−|r|/2). A transverse-constant scalar unit L² test on the triangle is f_H=√(2y) φ(log(2y/H)). A geodesic samples it twice below its apex. The resulting transform should have kernel A(t)=2 exp(−t/2)/√(1−exp(−2t)) for t>0.
+
+The coefficient 8/3 for the trivial scalar q was already given in the independent peer note on Q0283. Do not count that value as a blind prediction. What must be tested is whether a **history** probe yields it. I expect a cancellation: the transformed probe alone has a pole under the moment exp(r/2), but screening by λ/(λ+2), λ=ξ²+1/4, should give a finite moment with coefficient one. Thus the log-count derivative of the proposed cycle trace, localized in a moving longest-digit window, should have coefficient 2/3 per unit log height for an unnormalized bump. In the convention of the area density p=q/2 on width 1/2 this means p/y tends to 4/3. Test omitting the feedback. Keep the order of limits explicit. A window result cannot justify the uncut derivative by itself.
+
+Check without external packages: independent geometry of the digit apices on even and odd strings, exact resolvent convolution including its normalization, and a direct positive-space evaluation of the first moment by integrating the difference of two exponentials. Do not import a spectral eigenvalue list. Keep a control with wrong screening. No parameter credit.
