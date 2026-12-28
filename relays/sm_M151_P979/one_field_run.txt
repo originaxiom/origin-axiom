@@ -1,0 +1,10 @@
+1. a letter added, or taken away, between two copies of the field (products of an even number):
+   added     , not counting: what stays as it is 2.83, what changes its sign 8e-16 | with a count: 0.00 and 5.66
+        joins (numbers of letters): 0 with 4, strength 1.00, 2 with 2, strength 1.00
+   taken away, not counting: what stays as it is 2.83, what changes its sign 1e-15 | with a count: 0.00 and 5.66
+        joins (numbers of letters): 2 with 4, strength 1.00
+2. the label: letters part that stays as it is wants a label that changes its sign, and the other way round
+   not counting         1 number(s) of the law; places (first label, second label): {('1/2', '1/2'): np.float64(0.0), ('1/2', '3/2'): np.float64(0.71), ('3/2', '1/2'): np.float64(0.71), ('3/2', '3/2'): np.float64(0.0)}
+   what the count adds  3 number(s) of the law; places (first label, second label): {('1/2', '1/2'): np.float64(0.77), ('1/2', '3/2'): np.float64(0.61), ('3/2', '1/2'): np.float64(0.61), ('3/2', '3/2'): np.float64(0.75)}
+   and y(3/2,1/2) = - y(1/2,3/2), turned over: off by 2e-16
+3. the charge + 1 for label 1/2 and - 1 for 3/2, for all matter alike: the term that does not count has none; the sum with the force, 1/2 one family and 3/2 two: -4

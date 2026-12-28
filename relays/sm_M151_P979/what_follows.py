@@ -1,0 +1,9 @@
+"""M151: with one number of the law, y(1/2,3/2) = - y(3/2,1/2) and nothing else: d = [0, y p; - y X cd, 0], e = [0, - y X ce; y p, 0] (rows and columns: step or size, bendings).  Is the heaviest pair alike, the second by the corners, the lightest nothing; and does what goes round by the letter leave it so?  And if a little of the counting part is let in (three numbers of size eps beside y)?   Tables; the corners of the five computed cases.     python3 what_follows.py"""
+import numpy as np
+C = {"LFLFLFFF 01": (6.28, 13.14), "FFFFFL 11": (3.10, 9.85), "LFLFFFF 01": (2.06, 7.09), "LLFLFFFF 01": (2.76, 7.41), "LFLFFFF 11": (.21, .13)}; rng = np.random.default_rng(3); K = 40000; sv = lambda M: np.linalg.svd(M, compute_uv=False); cx = lambda *n: (rng.normal(size=(K,) + n) + 1j * rng.normal(size=(K,) + n)) / 2 ** .5; rot = lambda t: np.stack([np.cos(t), np.sin(t)], -1)
+X = 1e-3
+for name, (cd, ce) in C.items():
+    p, ud, ue = (rot(rng.uniform(0, 2 * np.pi, K)) for _ in range(3)); blk = rng.normal(size=(K, 2, 2)); blk /= np.linalg.norm(blk, axis=(1, 2))[:, None, None]
+    for eps in (0., 1e-4, 1e-3):
+        y11, y33, ys = eps * cx(), eps * cx(), eps * cx(); y13, y31 = 1 + ys, -1 + ys; D, E = np.zeros((2, K, 3, 3), complex); D[:, 0, 0] = E[:, 0, 0] = y11; D[:, 0, 1:] = y13[:, None] * p; D[:, 1:, 0] = 1j * X * cd * y31[:, None] * ud; E[:, 1:, 0] = y31[:, None] * p; E[:, 0, 1:] = 1j * X * ce * y13[:, None] * ue; D[:, 1:, 1:] = y33[:, None, None] * blk; E[:, 1:, 1:] = -y33[:, None, None] * blk.transpose(0, 2, 1); m, l = sv(D), sv(E); q = lambda x: "%.4f" % np.median(x)
+        print("%-12s counting part %.0e | m3 : l3 %s | m2 : m3 over X %s, l2 : l3 over X %s, m2 : l2 %s | m1 : m2 %s, l1 : l2 %s" % (name, eps, q(m[:, 0] / l[:, 0]), q(m[:, 1] / m[:, 0] / X), q(l[:, 1] / l[:, 0] / X), q(m[:, 1] / l[:, 1]), q(m[:, 2] / m[:, 1]), q(l[:, 2] / l[:, 1])))

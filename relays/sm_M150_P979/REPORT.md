@@ -2,31 +2,32 @@
 
 *Expected before any run: EXPECT.md, 789bc87f2. In letters; no measured number, and no word on how large anything is in the world. This seat is not blind for the sentence of B2126 (row 2420) and does not choose among the phases. Not banked; nobody has gone through it. 0 of 19.*
 
-> **A MISTAKE OF MINE, found by me at 02:33 UTC, 12-28.** *The u-kinds' own term joins a ten of label 1/2 only with one of label 3/2.* Matter anticommutes, and two tens and a five do not change their sign; that is my own theorem (THE_THREE_U_KINDS.md, section 1). **So u(1/2,1/2) and u(3/2,3/2) are nothing,** for a law without differences that keeps label and space apart. I have reckoned with both here. *What falls:* section 1 whole, and with it answers 1 and 2 and the first half of 4: at one place the block gets **nothing** from the two chains, for each has a link that is nothing. So there is no V/s^3 at this order, *and the hole does not close by that road either.* **What stands: section 2, what the force makes,** and the new line, since only the d-kinds' law is in it. *And it is then better off than I had said:* what I had thought to fill the block is not there. I am going through it again.
+> **Section 1 was wrong and is new since 02:45 UTC, 12-28** (the first version: e3cf4fb6c). I had let the u-kinds' term join two tens of one label, which matter's anticommuting forbids, by my own theorem. *There is no third power of the shortest length at first order, and the hole does not close by that road.* Section 2 stands as it was.
 
 ## The answers
 
-1. **The light block** gets something at one place and something by a whole way round. *At one place it is the law's own form, C, times a number that goes with V/s^3,* s the shortest length and V the volume. **It has no logarithm but a power.** By going round it is finite and knows nothing of s.
-2. **Yes, the first is alike in both,** to all orders. *So the hole of the night before closes by itself, as long as nobody lets two numbers cancel:* what is unlike is smaller than what is alike by one to ten times s^3/V.
-3. **All of B2126's sentences are left, and there is a new one,** but not by the letter: by the *force.* It makes one of the two light kinds by itself, finite, at no one place. *With nothing in the block* the two heavier ones obey
+1. **The light block** gets *nothing at one place,* at first order of the letter. By a whole way round it gets something finite, made of the three other numbers: y(3/2,1/2) y(1/2,1/2)* y(1/2,3/2) over 16 pi pi, times numbers of the history.
+2. *The first is alike in both, for it is nothing in both.* The second is unlike in d and in e.
+3. **B2126's sentences are gone then,** for the block is no longer one and the same in both tables. **There is a new one,** by the *force,* which makes one of the two light kinds by itself, finite, at no one place:
 
 > **m2 m3 : l2 l3 = |cd| : |ce|,** weights and not squares, rho still to be put in: a number of the history alone, whatever the other three numbers of the law are.
 
-4. **How light?** *What the letter makes hangs on s with its third power,* so a number comes in, and by the card's own test this road fails. *What the force makes hangs on X and on the history,* and nothing is put in. **But it is seen only if the first is kept away, and that takes a phase; and of the four, unbroken, R alone leaves the light pairs anything.**
+4. **How light?** *At this order nothing is put in:* the second kind goes with X and the history, the lightest with the square of a heavy number over 16 pi pi and the history. The shortest length can come in at second order of the letter. *So the card does not fail by its own test, as I had said it did.*
+5. *Is a phase needed?* To keep the block empty for good, one of the four; and **R comes out by itself if what gives mass does not count the letters** (relays/sm_M151_P979/REPORT.md).
 
-## 1. At one place
+## 1. What the letter makes
 
-The chain is ten - letter - ten - outer letter - ten - letter - five-bar. With y(3/2,3/2) = 0 it gives
+*By the u-kinds' term nothing:* it takes 3/2 to 1/2 and, conjugate, back again, and so the block goes with y(3/2,3/2), which is nothing. *By the d- and e-kinds' term, on a leg:* straight back nothing, since the leg alone hears no turn of the label by itself (1e-15 in letters, at most 0.006 on the waves). **Going round it is there** (relays/sm_thoughts_2026-12-24/THE_LETTER_GOES_ROUND.md and its programs; over the size with the step, the law's pieces counted alike):
 
-> y(3/2,3/2) = - 3 Xy y(1/2,3/2) [ 0.79 u(3/2,1/2) u(1/2,1/2)* + 0.50 u(3/2,3/2) u(3/2,1/2)* ] times 0.015 V/s^3
+| history, sign | the block of d: other with other, lone with lone | of e, turned and with a minus |
+|---|---|---|
+| L F L F L F F F, 01 | - 2.8 (0.1), 1.27 (0.07) | - 0.9 (0.1), 0.22 (0.08) |
+| F F F F F L, 11 | 0.4 (0.3), 0.06 (0.02) | 3.4 (0.2), - 0.16 (0.03) |
+| L F L F F F F, 11 | 0.21 (0.02), - 0.4 (0.2) | - 0.12 (0.03), - 3.0 (0.2) |
 
-(Xy: the letter's strength over 16 pi pi; the law's pieces counted alike, phases left aside; s so that a time below s s is not counted; *the last number is of one part of the loop, and another way of ending the law gives another*). So it needs the row of d; the row of e is not in it.
+*On these three, their own reverses, the lone family is the one that the force leaves with nothing.* So its two weights are what stands in the second numbers, one product of the law's numbers for both: **m1 : l1 is a number of the history too,** if only roughly known here (about 6, 0.4 and 0.1).
 
-*Tried on the waves of three histories* (`at_one_place.py`: the letter comes straight back): over C it is 0.0119 to 0.0121 per volume, times 1/T^(3/2), on all three and at T = 0.01 and 0.04, the same for d and for e turned over (by hand 0.0119), and what is not C is nothing to 0.0005.
-
-**Why a power.** The card says *with its logarithm.* That is so in four dimensions. Here there are three more, and what returns to its place after a time T does so with 1/T^(3/2). A logarithm is left from the two points and from below the size of the history. *So a law that has nothing at its shortest length has a great deal at twice that length.* "Nothing" is then a word for one length only, unless something forbids it.
-
-**And going round against it:** 0.17, 0.07 and under 0.03 Xy on the three (THE_LETTER_GOES_ROUND.md), beside 0.034 V C/s^3 Xy. *That is what closes the hole:* whoever says that the light ones are no lighter than what comes at one place has the going round below them by s^3/V times one to ten.
+*At second order* two letters can cross over the outer one, and then something can come at one place, with the shortest length in it. Not computed.
 
 ## 2. By the force
 
@@ -48,21 +49,21 @@ Where size and bending meet there is no way to join them at any place. So what t
 
 ## 3. When the new line is there
 
-*Only if the block is really nearly empty.* What comes at one place would fill it with V/s^3. So it takes a reason, and the four phases are what I know. Unbroken, to all orders:
+*If the block is nearly empty.* What the letter makes by going round is small beside the second kind as long as the strength of the heavy d- and e-kind is small beside the force's. To be rid of it takes a phase. Unbroken, to all orders:
 
 | | d | e | u |
 |---|---|---|---|
-| T, F, S | one kind with mass, two without | the same | T and S: one, two without; F: one, one by the force, one without |
-| **R** | **one, one by the force, one without** | **the same** | one, two without |
+| T, F, S | one kind with mass, two without | the same | one, one by the force, one without |
+| **R** | **one, one by the force, one without** | **the same** | **the same** |
 
-**R alone makes the light pairs of d and e give anything without a further number,** and there y(1/2,1/2) = 0 too, so that the line falls into two: m2 : l3 = X |cd| : |p| and l2 : m3 = X |ce| : |p|, the last two columns above. *This is a count of letters and no vote for R:* it costs a strict line more, it is broken by the force itself, a very little, and it leaves the second u-kind with nothing.
+**R alone makes the light pairs of d and e give anything without a further number,** and there y(1/2,1/2) = 0 too, so that the line falls into two: m2 : l3 = X |cd| : |p| and l2 : m3 = X |ce| : |p|, the last two columns above. *With R all three sorts have the same order.* This is a count of letters and no vote; but R can be had without a phase being put in (M151).
 
 ## 4. What is old, and what stands against it
 
 - *That only the heavy ones get their mass at once and the others by going round* is an old thought; Weinberg wrote it out in 2020 (Phys. Rev. D 101, 035020; arXiv:2001.06582), and says of his models that they are not realistic so far. *What is ours is that a history gives the corner, and one number for d and e together.*
-- The part of the letter's loop with the history's spin turned over, and what it does on the legs, are not in the 0.015. They change the number and not the power.
+- What the letter puts into the corner, with its own strength beside X, is not computed; it changes the new line by that much.
 - *The new line can be seen through by whoever knows the old books.* I have not worked out how it comes out, and shall not; nobody should before the author is asked. If it is ever asked, a history has to be named first, for there is one number for each.
 
 ## 5. What I had expected and what came
 
-All as expected. *That the force alone gives one light kind its mass I had not seen before this card,* though the corners have been on my pages for two days as a harm.
+Section 2 as expected. **Section 1 had come "as expected" too, and was wrong,** since the program had in it the same mistake as the hand. What found it was another question (what the masses are if the three families are signs), and not a check of mine.

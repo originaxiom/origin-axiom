@@ -1,0 +1,15 @@
+LFLFLFFF 01  counting part 0e+00 | m3 : l3 1.0000 | m2 : m3 over X 6.2800, l2 : l3 over X 13.1400, m2 : l2 0.4779 | m1 : m2 0.0000, l1 : l2 0.0000
+LFLFLFFF 01  counting part 1e-04 | m3 : l3 1.0000 | m2 : m3 over X 6.2802, l2 : l3 over X 13.1401, m2 : l2 0.4779 | m1 : m2 0.0046, l1 : l2 0.0022
+LFLFLFFF 01  counting part 1e-03 | m3 : l3 1.0000 | m2 : m3 over X 6.2900, l2 : l3 over X 13.1474, m2 : l2 0.4785 | m1 : m2 0.0453, l1 : l2 0.0217
+FFFFFL 11    counting part 0e+00 | m3 : l3 1.0000 | m2 : m3 over X 3.1000, l2 : l3 over X 9.8500, m2 : l2 0.3147 | m1 : m2 0.0000, l1 : l2 0.0000
+FFFFFL 11    counting part 1e-04 | m3 : l3 1.0000 | m2 : m3 over X 3.1003, l2 : l3 over X 9.8501, m2 : l2 0.3147 | m1 : m2 0.0093, l1 : l2 0.0029
+FFFFFL 11    counting part 1e-03 | m3 : l3 1.0000 | m2 : m3 over X 3.1142, l2 : l3 over X 9.8584, m2 : l2 0.3159 | m1 : m2 0.0904, l1 : l2 0.0292
+LFLFFFF 01   counting part 0e+00 | m3 : l3 1.0000 | m2 : m3 over X 2.0600, l2 : l3 over X 7.0900, m2 : l2 0.2906 | m1 : m2 0.0000, l1 : l2 0.0000
+LFLFFFF 01   counting part 1e-04 | m3 : l3 1.0000 | m2 : m3 over X 2.0603, l2 : l3 over X 7.0902, m2 : l2 0.2906 | m1 : m2 0.0140, l1 : l2 0.0041
+LFLFFFF 01   counting part 1e-03 | m3 : l3 1.0000 | m2 : m3 over X 2.0813, l2 : l3 over X 7.0995, m2 : l2 0.2932 | m1 : m2 0.1328, l1 : l2 0.0405
+LLFLFFFF 01  counting part 0e+00 | m3 : l3 1.0000 | m2 : m3 over X 2.7600, l2 : l3 over X 7.4100, m2 : l2 0.3725 | m1 : m2 0.0000, l1 : l2 0.0000
+LLFLFFFF 01  counting part 1e-04 | m3 : l3 1.0000 | m2 : m3 over X 2.7603, l2 : l3 over X 7.4102, m2 : l2 0.3725 | m1 : m2 0.0103, l1 : l2 0.0039
+LLFLFFFF 01  counting part 1e-03 | m3 : l3 1.0000 | m2 : m3 over X 2.7757, l2 : l3 over X 7.4193, m2 : l2 0.3741 | m1 : m2 0.1002, l1 : l2 0.0386
+LFLFFFF 11   counting part 0e+00 | m3 : l3 1.0000 | m2 : m3 over X 0.2100, l2 : l3 over X 0.1300, m2 : l2 1.6154 | m1 : m2 0.0000, l1 : l2 0.0000
+LFLFFFF 11   counting part 1e-04 | m3 : l3 1.0000 | m2 : m3 over X 0.2121, l2 : l3 over X 0.1337, m2 : l2 1.5926 | m1 : m2 0.1283, l1 : l2 0.1933
+LFLFFFF 11   counting part 1e-03 | m3 : l3 1.0000 | m2 : m3 over X 0.5350, l2 : l3 over X 0.5210, m2 : l2 1.0214 | m1 : m2 0.2028, l1 : l2 0.1415
