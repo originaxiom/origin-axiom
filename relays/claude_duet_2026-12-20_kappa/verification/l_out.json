@@ -1,0 +1,225 @@
+{
+ "attempt1_level": {
+  "cases": {
+   "rho_theta (record, B1634)": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "conjugate of rho_theta (the other hand)": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~,L": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~,L^-1": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~,R": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~,R^-1": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~^-1,L": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~^-1,L^-1": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~^-1,R": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   },
+   "record lifts S~^-1,R^-1": {
+    "projective_image_order": 24,
+    "element_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "projective_level": 4,
+    "proj_order_S": 2,
+    "proj_order_T": 4,
+    "proj_order_ST": 3
+   }
+  },
+  "projective_levels_seen": [
+   4
+  ],
+  "image_orders_seen": [
+   24
+  ],
+  "full_T_order_by_flat_twist": {
+   "eta^0 twist": {
+    "T_turns": [
+     0.125,
+     0.375,
+     0.875
+    ],
+    "order_of_rho(T)": 8
+   },
+   "eta^4 twist": {
+    "T_turns": [
+     0.041667,
+     0.291667,
+     0.541667
+    ],
+    "order_of_rho(T)": 24
+   },
+   "eta^8 twist": {
+    "T_turns": [
+     0.208333,
+     0.458333,
+     0.708333
+    ],
+    "order_of_rho(T)": 24
+   },
+   "eta^12 twist": {
+    "T_turns": [
+     0.375,
+     0.625,
+     0.875
+    ],
+    "order_of_rho(T)": 8
+   },
+   "eta^16 twist": {
+    "T_turns": [
+     0.041667,
+     0.541667,
+     0.791667
+    ],
+    "order_of_rho(T)": 24
+   },
+   "eta^20 twist": {
+    "T_turns": [
+     0.208333,
+     0.708333,
+     0.958333
+    ],
+    "order_of_rho(T)": 24
+   }
+  }
+ },
+ "attempt1_verdict": "DERIVED (conditional): projective level 4 under every open choice",
+ "attempt2_weights": {
+  "allowed_weights_chi": {
+   "-0.5": -0.0,
+   "1.5": -0.0,
+   "3.5": 1.0,
+   "5.5": 1.0,
+   "7.5": 2.0,
+   "9.5": 2.0,
+   "11.5": 3.0,
+   "13.5": 3.0
+  },
+  "least_allowed_weight_with_chi_positive": 3.5,
+  "record_matter_weight": 1.5
+ },
+ "attempt2_verdict": "NOT DERIVED: 3/2 is not the least weight with forms",
+ "attempt3_slope": {
+  "level_used": 4,
+  "order_SL2(Z/5)": 120,
+  "order_image_of_Gamma(N)_mod_5": 120,
+  "orbits_of_Gamma(N)_on_nonzero_5_torsion": [
+   24
+  ],
+  "note": "the offset (2/5, 4/5) is the 5-torsion point (2, 4) mod 5",
+  "orders_q_le_12_coprime_to_level": [
+   3,
+   5,
+   7,
+   9,
+   11
+  ]
+ },
+ "attempt3_verdict": "NOT DERIVED: Gamma(4) acts transitively on the 24 nonzero 5-torsion points"
+}

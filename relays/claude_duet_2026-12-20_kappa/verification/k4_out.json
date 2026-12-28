@@ -1,0 +1,427 @@
+{
+ "menu": [
+  {
+   "cell": "E6 27, principal E6",
+   "dim": 27,
+   "decomposition": {
+    "Sym16": 1,
+    "Sym8": 1,
+    "Sym0": 1
+   },
+   "minus_chi": 3
+  },
+  {
+   "cell": "E6 78, principal E6",
+   "dim": 78,
+   "decomposition": {
+    "Sym22": 1,
+    "Sym16": 1,
+    "Sym14": 1,
+    "Sym10": 1,
+    "Sym8": 1,
+    "Sym2": 1
+   },
+   "minus_chi": 16
+  },
+  {
+   "cell": "E7 56, principal E7",
+   "dim": 56,
+   "decomposition": {
+    "Sym27": 1,
+    "Sym17": 1,
+    "Sym9": 1
+   },
+   "minus_chi": 0
+  },
+  {
+   "cell": "E8 248, principal E8",
+   "dim": 248,
+   "decomposition": {
+    "Sym58": 1,
+    "Sym46": 1,
+    "Sym38": 1,
+    "Sym34": 1,
+    "Sym26": 1,
+    "Sym22": 1,
+    "Sym14": 1,
+    "Sym2": 1
+   },
+   "minus_chi": 48
+  },
+  {
+   "cell": "SO(10) 16, principal",
+   "dim": 16,
+   "decomposition": {
+    "Sym10": 1,
+    "Sym4": 1
+   },
+   "minus_chi": 4
+  },
+  {
+   "cell": "SO(10) 10, principal",
+   "dim": 10,
+   "decomposition": {
+    "Sym8": 1,
+    "Sym0": 1
+   },
+   "minus_chi": 0
+  },
+  {
+   "cell": "SU(5) 5, principal",
+   "dim": 5,
+   "decomposition": {
+    "Sym4": 1
+   },
+   "minus_chi": 1
+  },
+  {
+   "cell": "SU(5) 10, principal",
+   "dim": 10,
+   "decomposition": {
+    "Sym6": 1,
+    "Sym2": 1
+   },
+   "minus_chi": 2
+  },
+  {
+   "cell": "SU(3) 3, principal",
+   "dim": 3,
+   "decomposition": {
+    "Sym2": 1
+   },
+   "minus_chi": 1
+  },
+  {
+   "cell": "SU(3) 8, principal",
+   "dim": 8,
+   "decomposition": {
+    "Sym4": 1,
+    "Sym2": 1
+   },
+   "minus_chi": 2
+  },
+  {
+   "cell": "E6 27 via principal SO(10) (16+10+1)",
+   "dim": 27,
+   "decomposition": {
+    "Sym10": 1,
+    "Sym8": 1,
+    "Sym4": 1,
+    "Sym0": 2
+   },
+   "minus_chi": 3
+  },
+  {
+   "cell": "E6 27 via principal SU(6), SU(2) trivial",
+   "dim": 27,
+   "decomposition": {
+    "Sym8": 1,
+    "Sym5": 2,
+    "Sym4": 1,
+    "Sym0": 1
+   },
+   "minus_chi": 1
+  },
+  {
+   "cell": "E6 27 via diagonal principal SU(6)xSU(2)",
+   "dim": 27,
+   "decomposition": {
+    "Sym8": 1,
+    "Sym6": 1,
+    "Sym4": 2,
+    "Sym0": 1
+   },
+   "minus_chi": 3
+  },
+  {
+   "cell": "E6 27 via diagonal principal trinification",
+   "dim": 27,
+   "decomposition": {
+    "Sym4": 3,
+    "Sym2": 3,
+    "Sym0": 3
+   },
+   "minus_chi": 3
+  },
+  {
+   "cell": "E6 27 via minimal A1 (SU(2) factor)",
+   "dim": 27,
+   "decomposition": {
+    "Sym1": 6,
+    "Sym0": 15
+   },
+   "minus_chi": -15
+  }
+ ],
+ "checks": {
+  "brown_equals_eichler_shimura_n_le_60": true,
+  "chi_trivial": 1,
+  "E6_27_principal_is_16_8_0": true
+ },
+ "levi_supplement": {
+  "distinct_sl2_classes": 17,
+  "distribution_minus_chi": {
+   "-27": 1,
+   "-15": 1,
+   "-7": 1,
+   "-5": 1,
+   "-3": 3,
+   "1": 4,
+   "3": 5,
+   "7": 1
+  },
+  "classes": [
+   {
+    "example_levi": [],
+    "minus_chi": -27,
+    "decomposition": {
+     "Sym0": 27
+    }
+   },
+   {
+    "example_levi": [
+     0
+    ],
+    "minus_chi": -15,
+    "decomposition": {
+     "Sym1": 6,
+     "Sym0": 15
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1
+    ],
+    "minus_chi": -7,
+    "decomposition": {
+     "Sym2": 1,
+     "Sym1": 8,
+     "Sym0": 8
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     2
+    ],
+    "minus_chi": -3,
+    "decomposition": {
+     "Sym2": 6,
+     "Sym0": 9
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     2
+    ],
+    "minus_chi": 1,
+    "decomposition": {
+     "Sym3": 1,
+     "Sym2": 4,
+     "Sym1": 4,
+     "Sym0": 3
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     4
+    ],
+    "minus_chi": -3,
+    "decomposition": {
+     "Sym2": 3,
+     "Sym1": 6,
+     "Sym0": 6
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     2,
+     3
+    ],
+    "minus_chi": -5,
+    "decomposition": {
+     "Sym4": 1,
+     "Sym3": 4,
+     "Sym0": 6
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "minus_chi": 3,
+    "decomposition": {
+     "Sym6": 1,
+     "Sym4": 3,
+     "Sym2": 1,
+     "Sym0": 2
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "minus_chi": 1,
+    "decomposition": {
+     "Sym3": 2,
+     "Sym2": 3,
+     "Sym1": 4,
+     "Sym0": 2
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "minus_chi": 1,
+    "decomposition": {
+     "Sym4": 2,
+     "Sym3": 2,
+     "Sym2": 1,
+     "Sym1": 2,
+     "Sym0": 2
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     2,
+     4,
+     5
+    ],
+    "minus_chi": 7,
+    "decomposition": {
+     "Sym4": 1,
+     "Sym2": 7,
+     "Sym0": 1
+    }
+   },
+   {
+    "example_levi": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "minus_chi": -3,
+    "decomposition": {
+     "Sym6": 3,
+     "Sym0": 6
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "minus_chi": 3,
+    "decomposition": {
+     "Sym10": 1,
+     "Sym8": 1,
+     "Sym4": 1,
+     "Sym0": 2
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "minus_chi": 3,
+    "decomposition": {
+     "Sym6": 1,
+     "Sym5": 1,
+     "Sym4": 1,
+     "Sym3": 1,
+     "Sym2": 1,
+     "Sym1": 1
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    "minus_chi": 3,
+    "decomposition": {
+     "Sym4": 1,
+     "Sym3": 2,
+     "Sym2": 3,
+     "Sym1": 2,
+     "Sym0": 1
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    "minus_chi": 1,
+    "decomposition": {
+     "Sym8": 1,
+     "Sym5": 2,
+     "Sym4": 1,
+     "Sym0": 1
+    }
+   },
+   {
+    "example_levi": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "minus_chi": 3,
+    "decomposition": {
+     "Sym16": 1,
+     "Sym8": 1,
+     "Sym0": 1
+    }
+   }
+  ]
+ },
+ "summary": {
+  "cells": 15,
+  "cells_equal_3": 4,
+  "distribution": {
+   "-15": 1,
+   "0": 2,
+   "1": 3,
+   "2": 2,
+   "3": 4,
+   "4": 1,
+   "16": 1,
+   "48": 1
+  }
+ },
+ "verdict_K4b": "ALLOWED FROM A MENU"
+}
