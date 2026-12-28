@@ -1,0 +1,2 @@
+asks nothing: alike under a change of places, all ten: True | ten with ten [True, True, True, True, True] | ten with five-bar [True, True, True, True, True] | neutral with five-bar [True, True, True, True, True]
+asks how many (control): alike: [False, False, False, False, False, False, False, False, False, False]

@@ -42,3 +42,10 @@ def test_what_the_points_can_bring_does_no_harm_where_any_table_does():
     """the SM seat's (M146): the allowed form against any table, which is the control; and a row of its own does harm once it is like the row"""
     q = pathlib.Path(__file__).resolve().parent / "what_the_points_can_bring.py"; s3 = importlib.util.spec_from_file_location(q.stem, q); w = importlib.util.module_from_spec(s3); s3.loader.exec_module(w)
     assert w.looks_like_a_no(3, "any", 1500) > 50 and w.looks_like_a_no(3, "allowed", 1500) < 2 and w.looks_like_a_no(1, "row", 1500) > 100 and w.looks_like_a_no(.03, "row", 1500) < 5
+
+
+def test_a_letter_that_is_added_or_taken_without_counting_joins_two_alike():
+    """the SM seat's (M151): in whole numbers, for two tens, for a ten and a five-bar, for the neutral one; and with a count of the letters in it not (the control)"""
+    q = pathlib.Path(__file__).resolve().parent / "does_not_count.py"; s4 = importlib.util.spec_from_file_location(q.stem, q); w = importlib.util.module_from_spec(s4); s4.loader.exec_module(w)
+    assert len(w.law("plain")) == 10 and all(map(w.alike, w.law("plain"))) and not any(map(w.alike, w.law("counts")))
+    for a, b in ((2, 2), (2, 4), (0, 4)): assert w.split("plain", a, b) and all(w.split("plain", a, b))

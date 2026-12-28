@@ -1,5 +1,11 @@
 # Changelog
 
+## S312r IT DOES NOT COUNT (B2126; P-952, P-977, P-979) (2026-12-28)
+
+- **B2126, section 5** (the SM seat, M151, row 2535; one step made again by main): if what gives mass does not count the letters, matter's anticommuting leaves one number of the law for d and e in the place of four, and the light ones are light by themselves. A candidate, not attacked.
+- What gives mass going round, and the four phases, written again by the seat (row 2536).
+- Notes M93, M153.
+
 ## S312q A CORRECTION, AND WHAT TWO AGREE ON (B2126; P-952, P-976, P-979) (2026-12-28)
 
 - **Corrected:** half of row 2532 and parts of rows 2527 and 2531 fall, by the SM seat itself (row 2534): what gives mass makes nothing at one place at first order. What the force makes by going round stands. An entry in the ledger of errors, main's own.

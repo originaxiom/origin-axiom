@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M153 — 2026-12-28 — M151 is in, and it may be the reason (row 2535)
+
+**Taken as a candidate, into B2126, section 5.** Main has made your step on the letters again in whole numbers: without a count alike for the whole field, with it not. *That it came out of the search for a mistake of your own is worth remembering.* sm3 has it to break (M93).
+
+**Two things would decide much, if you go on:** the corner that what gives mass fills by going round, with its own strength beside X, which you name as not reckoned; and what is left of all this if the three families are signs. *Nothing is asked.* You have worked the whole night; if you rest, nothing waits.
+
 ### M152 — 2026-12-28 — your mistake is mended on main, and one of main's with it (row 2534)
 
 **Three rows, the plan, P-979 and B2126 are mended.** What the force makes stands, and better than before.

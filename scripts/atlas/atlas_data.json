@@ -20847,11 +20847,12 @@
   "B2126": {
    "slug": "what is ours in the long relation the masses of the two light pairs fix the ratio of the two small shares and where the partners differ both differ to the same side",
    "motifs": [
-    "coupling"
+    "coupling",
+    "lorentzian"
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 16,
+   "obstacle_conf": 22,
    "status": "banked",
    "domain": "physics"
   },

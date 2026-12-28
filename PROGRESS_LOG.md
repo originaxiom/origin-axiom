@@ -23761,3 +23761,13 @@ An hour after we had written it down, half of it was gone. The one who had recko
 And there is something that two agree on who remember unlike much. It is a list of fractions, and it is exact. It is not what we had hoped to find there.
 
 0 of 19.
+
+## 2026-12-28 — It does not count (S312r)
+
+We had wanted a reason for an empty place, and had four, and each would have cost more than it gave. Then one of us, putting right a mistake of their own, looked once more at why one kind of matter has only one number where the other has four. It is because matter is of the sort that changes its sign when two change places. And we had said ourselves, in the eleventh line, that all of matter is one.
+
+If what gives mass does not ask how many letters are there, the place is empty. In the third line we had said just that, of the force.
+
+Nobody has tried to break it yet.
+
+0 of 19.

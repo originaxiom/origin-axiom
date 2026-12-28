@@ -104,9 +104,27 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 | matter's own terms at the points | only those that turn its label, up to 0.3 q q q; nothing makes one but what gives mass (row 2529) | only if somebody puts one in |
 | a history that bends | it keeps the label (row 2529; here stood that it was not reckoned) | no |
 | the force going round | 0.1 to 13 X | not on histories that are their own reverse |
-| **what gives mass, going round** | *being reckoned again:* the piece that stood here belongs to a term that is not there (the SM seat, row 2534); what is left goes with the numbers of the d-kinds | **if it is not well under the lightest d-kind** |
+| **what gives mass, going round** | 0.2 to 3 times the strength of the heavy d- and e-kind over 16 pi pi (row 2536; the piece that stood here before belongs to a term that is not there, row 2534) | **if it is not well under the lightest d-kind** |
 
 > **So the question waits for a reason why the light ones are light, or for that smallness, put in openly.** The argument has no such reason. *That may be the better question,* and it is asked now by itself (P-979).
+
+## 5. A law in which the light ones are light (P-979)
+
+*The SM seat's (M150 and M151, rows 2532 and 2535). Its step on the letters was made again by main in whole numbers (`verification/does_not_count.py`); all else is one seat's, and **nobody has attacked it.** Laid beside nothing.*
+
+Matter anticommutes. *So a term that joins two tens has to change its sign in the label, if it does not in the letters:* it joins a label 1/2 with a 3/2 and never two alike. That was on record for the u-kinds (row 2471). For a ten and a five-bar it was not said, since they are two things. **But by line 11 matter is one field,** that holds the products of an even number of letters. What gives mass is a letter, and the plainest it can do is to be added to such a product or taken from it.
+
+> **If it does so without counting how many letters are there, the term is alike under a change of places for the whole field.** *Then the label has to change its sign for d and e too:* y(1/2,1/2) = y(3/2,3/2) = 0 and y(3/2,1/2) = - y(1/2,3/2). One number is left of four.
+
+*Then no phase has to be put in.* It comes out, and neither the force nor the history undoes it. What follows for d, e and u alike, to first order in what gives mass:
+
+1. **the first at once,** and the heaviest d-kind and e-kind alike, but for rho;
+2. **the second by the force once round the history,** and so m2 : l2 is a number of the history alone;
+3. **the third not at all,** to all orders of the force and of what gives mass.
+
+**What it costs:** one line, or none. *Line 3 says of the force that it does not count the letters.* Read of all that there is, that is enough; if not, it is a line more. It is the first thing here that takes numbers of the law away.
+
+**What stands against it.** The force would allow it to count. That the law hears no turn of the label by itself is used. What gives mass goes round as well and puts something where the second one gets its mass; *that is not reckoned.* That one term gives a whole sixteen its mass and makes the heaviest alike is old (Georgi; Fritzsch and Minkowski, 1975, from memory). **And the sentences of section 2 have no object then,** for there is nothing in the light pair to compare. *This one says much with little, so that whoever knows the old books can see through it; the seat has not worked out how it comes out, main neither, and nobody should before the author is asked.*
 
 ## What stands against it
 

@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2534 |
+| harvest rows (the last number) | 2536 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312r IT DOES NOT COUNT (B2126; P-952, P-977, P-979) (2026-12-28)”
 - “S312q A CORRECTION, AND WHAT TWO AGREE ON (B2126; P-952, P-976, P-979) (2026-12-28)”
 - “S312p ONE AT ONCE, ONE BY GOING ROUND, ONE NOT AT ALL (B2126; P-952, P-979, P-980) (2026-12-28)”
 - “S312o WHAT DO TWO AGREE ON? (B2126; P-952, P-976, P-979) (2026-12-28)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)”
 - “S312l WHAT THE TWO POINTS CAN BRING (B2126; P-952) (2026-12-27)”
 - “S312k NOT RIPE AS IT STANDS (B2126; P-952) (2026-12-27)”
-- “S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-28, S312q).** **A correction within the hour** (the SM seat, row 2534): what gives mass makes nothing at one place at first order; it had reckoned with two numbers that are nothing by its own theorem. *What the force makes by going round stands:* one at once, one so, one not at all. **What do two inside a history agree on?** A list of fractions with their weights, exact (sm3, row 2533); it takes away no line. Awaited: the SM seat's new reckoning, the closed line (M24), the advisor seat (M212). *Nobody has looked.* 0 of 19.”
+“LATEST (2026-12-28, S312r).** **A candidate for the reason why the light ones are light** (P-979; the SM seat, M151, row 2535; B2126, section 5): matter is one field and anticommutes; *if what gives mass does not count the letters, the place is empty by itself,* one number of the law is left of four, and one kind is there at once, one by the force once round, one not at all. One step is made again by main, and nobody has attacked it; sm3 has it to break (M93). *Laid beside nothing.* Awaited besides: the closed line (M24), the advisor seat (M212). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
