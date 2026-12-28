@@ -1,0 +1,9 @@
+matter twice with what gives mass: each by itself 1, joining (1/2 1/2, 3/2 3/2, 1/2 3/2) (0, 0, 1); only both together 5, (1, 1, 3)
+   of the 5: the space spins make nothing in 1, one in 4
+holds   five terms, one with the space spin left alone; two of the others join a label with its like
+the own weights, matter twice: each by itself 2, joining (1/2 1/2, 3/2 3/2, 1/2 3/2) (1, 1, 0); only both together 5, (2, 2, 1)
+   of the 5: the space spins make nothing in 2, one in 3
+holds   the own weights too: two each by itself, and with both together one that joins 1/2 with 3/2
+   the largest entry of a label with its like, after up to six turns: 1e-13
+holds   whatever carries own spin and direction along together makes no label with its like out of the one term
+holds   the charge of the label is kept by every such turn
