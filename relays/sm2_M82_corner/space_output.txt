@@ -1,0 +1,6 @@
+psi(a): 29 a, 12 b; psi(b): 17 a, 7 b baaabaabaaabaabaaabaabaabaaabaabaaabaabaa abaabaabaaabaabaaabaabaa
+traces of psi(a), psi(b), psi(a) psi(b) at the given ones: ['(1.2821648 - 0.57401897j)', '(-1.1323274 - 1.1323273j)', '(-0.96948014 - 1.9341818j)']
+steps 3 ; what is left: 5.87e-39 ; T T: (-1.0 - 1.67246891868e-40j) signs (1, 1)
+traces of a, b, ab: ['(1.2821678985501701526 + 0.57401744842073266416j)', '(-1.1323285294251709141 + 1.1323285294251709141j)', '(-0.9694830948509420989 + 1.9341874872320096991j)']
+psi psi (a) is a: 5.73e-37 ; psi psi (b) is b: 4.48e-37
+round the closed hole: trace (-3.97345055116 - 1.02740961327e-39j) ; lengths of a, b, ab: ['0.7050095', '1.2120225', '1.8015068']
