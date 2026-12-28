@@ -1,5 +1,5 @@
 """Can a history that turns round have a turn that, done twice, is nothing? Main's own; whole numbers, no size.
-For every closed history of up to seven letters (l, r; odd ones with an exchange after them) all whole-number matrices N of
+For every closed history of up to seven letters (l, r; odd ones with an exchange after them) the whole-number matrices N with entries up to a bound of
 determinant +1 or -1 with N M N^-1 = M^-1 are found: they carry the history into itself backwards. With time turned back the
 space is turned over just if det N = +1. Then the four places that go into their opposites are asked for the sign."""
 from itertools import product

@@ -1,14 +1,15 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
-> **Currency (2026-12-27, through B2125 and P-975; read against every arc from B2115):** no question names a history (P-972), and the work of this day asked what does not need one. **What closed:** what nearly all histories have in common (P-961); for which things a size is how often one is met (P-968, B2117); that a history closes cannot be had by coming back nearly or by turning round (B2125). **What is new:** five and four are one number (B2119); a rule for the next letter (B2123); every closed history at once, and what does not cancel (B2124).
+> **Currency (2026-12-28, through B2127 and P-980; read against every arc from B2115):** *since the note below:* the light ones have a reason to be light, at the price of two lines (P-979; B2126, section 5; Review 103, B2127). *(As of 2026-12-27:)* no question names a history (P-972), and the work of this day asked what does not need one. **What closed:** what nearly all histories have in common (P-961); for which things a size is how often one is met (P-968, B2117); that a history closes cannot be had by coming back nearly or by turning round (B2125). **What is new:** five and four are one number (B2119); a rule for the next letter (B2123); every closed history at once, and what does not cancel (B2124).
 >
 > **The open leads, in order:**
 > - **P-976, the first path of docs/THE_PLAN.md: what do two inside a history agree on, whose memories are unlike?** And P-977, the second: which of the fourteen lines follow from the others;
-> - P-979: why are the light ones light?
+> - P-979: why are the light ones light? *Left: a reason why what gives mass should not count the letters, or why the law should turn space and label each by itself; and a second hand for the numbers of the histories (row 2544);*
 > - P-978: does what holds always hold by a cancelling?
 > - P-974: is a record a thing that costs a minus when it is exchanged? If nothing forces it, the sign is counted as put in;
 > - P-975: a crowd of histories, in which the closed ones happen beside the others. For one history by itself the question is answered (B2125; it stood sm3's attack);
-> - P-952: the long relation is being prepared as a question, at the author's word (B2126: what is ours in it holds; it can be made ripe for histories that are their own reverse, if the SM seat's theorem on the two points stands); whether it is asked is the author's alone;
+> - P-980: does the crowd remember being touched? It waits for the physical seat's work on all histories at once (row 2524);
+> - P-952: *a question that needs no number stands in its reasoning and needs a line more (rows 2543, 2545);* the long relation is being prepared as a question, at the author's word (B2126: what is ours in it holds; it can be made ripe for histories that are their own reverse, if the SM seat's theorem on the two points stands); whether it is asked is the author's alone;
 > - P-973: the rule for the next letter, and a better reason for it;
 > - P-972: which history, a wall; a rule with a floor names the single tick, which has no room for a sign (row 2495);
 > - P-936, P-944, P-945, P-954, P-959 and P-967 stand as below;

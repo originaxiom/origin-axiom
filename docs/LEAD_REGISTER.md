@@ -935,3 +935,14 @@ Touched at Review 102 (its anchor `75530d053`). **The window (`12339a4ec` to `75
 - what is not there: which of three worlds and why (P-969), a reason for the three and for the sign (P-936), for which things a size can be how often one is met (P-968), and the size of anything in nature.
 
 Nothing in the window is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-28 (Review 103)
+
+Touched at Review 103 (its anchor `78d2ad7fc`). **The window (`75530d053` to `78d2ad7fc`) holds a wall, a stepping back, and a plan, with nothing laid beside a measured number:**
+- what parts the force parts the families too (B2118); five letters and four dimensions are one number (B2119); three and two as what is left over (B2120); cost chooses no history (B2113, B2122);
+- which letter comes next (B2123); every closed history at once, and what does not cancel (B2124); that a history closes is put in (B2125); how two stand to each other (B2121);
+- the masses in letters, and a reason why the light ones are light (B2126, P-979), at the price of two lines; docs/THE_PLAN.md, one page with three paths;
+- **Review 103 (B2127):** eighteen of twenty planted faults caught, some twenty sentences and two numbers mended. *Two readers who were asked to break the argument and that reason broke neither.*
+- what is not there: a reason for the closing (P-976), fewer lines (P-977), a reason for the two lines of P-979, and the size of anything in nature.
+
+Nothing in the window is compared with data. 0 of 19.

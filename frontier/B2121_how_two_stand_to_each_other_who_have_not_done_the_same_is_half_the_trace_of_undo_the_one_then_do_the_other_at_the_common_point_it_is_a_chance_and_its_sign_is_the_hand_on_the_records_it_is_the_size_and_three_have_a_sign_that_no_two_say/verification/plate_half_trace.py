@@ -26,7 +26,7 @@ def svg():
         assert abs(share(d)**2 - ch) < 1e-12 and ch in T; x, y = XA(d), Y(share(d)); o.append('<circle cx="%.1f" cy="%.1f" r="5" fill="var(--s0)" stroke="var(--bg)" stroke-width="1.5"/>' % (x, y))
         dx, dy, an = {0: (-10, -26, "end"), 90: (-9, -22, "end"), 120: (0, 0, "end"), 180: (-9, -22, "end")}[d]; o += [text(x + dx, y + dy, "%s: chance %s" % (w, F[ch]), 12, "text", an, 600), text(x + dx, y + dy + 14, "%d of the 24 turns" % T[ch], 10.5, "muted", an)] if d != 120 else [text(x + 4, y + 20, "%s: chance %s" % (w, F[ch]), 12, "text", "start", 600), text(x + 4, y + 34, "%d of the 24 turns" % T[ch], 10.5, "muted", "start")]
     for d in (240, 270): o.append('<circle cx="%.1f" cy="%.1f" r="4.5" fill="var(--bg)" stroke="var(--s0)" stroke-width="1.8"/>' % (XA(d), Y(share(d))))
-    o += [text(XA(312), Y(-.36), "below nought:", 12, "text", "middle", 600), text(XA(312), Y(-.36) + 14, "the other hand", 11, "muted")]
+    o += [text(XA(312), Y(-.36), "below nought:", 12, "text", "middle", 600), text(XA(312), Y(-.36) + 14, "a matter of writing", 11, "muted")]
     v = l_r(); L = 2*math.acosh(v); o += ['<circle cx="%.1f" cy="%.1f" r="5" fill="var(--s1)" stroke="var(--bg)" stroke-width="1.5"/>' % (XL(L), Y(v)), text(XL(L) - 10, Y(v) - 6, "the ring l r: %g" % v, 12, "text", "end", 600)]
     o += [text(XL(1.6), Y(.42), "up to one,", 12, "text", "start", 600), text(XL(1.6), Y(.42) + 15, "its square is a chance", 11, "muted", "start"), text(XM + 12, Y(2.18), "above one it is a size", 12, "text", "start", 600)]
     for d in (360, 270, 180, 90): o.append(text(XA(d), LOW + 18, "%d&#176;" % d, 11, "muted"))

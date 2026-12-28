@@ -1,0 +1,32 @@
+{
+ "id": "B2127",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2115"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": null,
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 75530d053..78d2ad7fc",
+  "object": "the window's code and tests, the living documents, and B2113 to B2126, read by six cold readers with twenty sealed changes; and the argument, and B2126's section 5, each read by one with none",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head, by hand and without running anything; the rest of the window not read; the hash of the list was public before any reader started"
+ },
+ "claim_one_line": "REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN ITS TOOLS HANDED TO THE BUILDER; TWO MORE, WHO WERE ASKED TO BREAK THE ARGUMENT AND THE REASON WHY THE LIGHT ONES ARE LIGHT, BROKE NEITHER: the argument's waves, sums and points came out as the page says; the reason needs a second premise that had not been counted, that the law turns space and label each by itself, with it one term is allowed and without it five, so that it costs two lines and not one. The window 75530d053..78d2ad7fc; the hash of the planted list was public before any reader started. 0 of 19.",
+ "weave_or_thread": "weave",
+ "labels": [
+  {
+   "label": "RECORD",
+   "of": "what eight cold readers found in the window, and which of the planted faults they caught",
+   "scope": "the window 75530d053..78d2ad7fc, each finding named here checked by main on the live tree",
+   "by": "the table of the plants and the lists of findings"
+  }
+ ],
+ "opens_frame": false
+}

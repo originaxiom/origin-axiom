@@ -27,6 +27,6 @@ def test_the_kept_run_and_the_page():
     v = {n: [float(x) for x in l.replace('in 100', '').replace(';', ' ').replace('|', ' ').split()] for n, l in rows.items()}; assert v[13][1] < v[8][1] < v[5][1] < v[4][1] and all(x[2] > 1.1*x[1] and x[5] > 10*x[4] for x in v.values()) and .95 < v[13][3] < 1
     for n in (4, 5, 8, 13): line = next(l for l in PAGE.splitlines() if l.startswith('| %d |' % n) or l.startswith('| **%d** |' % n)); assert ['%.1f' % v[n][k] for k in (1, 2, 4, 5)] == [c.strip().strip('*') for c in line.split('|')[2:6]]
 def test_the_quarter_turn_and_one_run():
-    """on the even surface with a and b equally short and at a right angle a quarter turn exchanges the two weavings, so for equal parts the least sum of lengths is there; one run changes the proportion by K x K, and two log K is the size of the tick done twice, halved"""
+    """on the even surface with a and b equally short and at a right angle a quarter turn exchanges the two weavings (that the least sum of lengths for equal parts is there follows, and is not computed here); one run changes the proportion by K x K, and two log K is the size of the tick done twice, halved"""
     q = np.array([[0, -1], [1, 0]]); assert abs(w.cross(q @ np.array([w.PHI, 1]), (1, -w.PHI))) < 1e-12
     A = np.array([[1, 1], [1, 0]]); assert np.allclose(A @ [w.PHI, 1], w.PHI*np.array([w.PHI, 1])) and np.allclose(A @ [1, -w.PHI], -1/w.PHI*np.array([1, -w.PHI])); assert abs(2*np.arccosh(3/2) - 2*2*np.log(w.PHI)) < 1e-12

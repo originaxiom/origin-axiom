@@ -1,0 +1,142 @@
+[
+ {
+  "plant": "P1",
+  "folder": "A",
+  "file": "scripts/checks/point_debt.py",
+  "old": "(_date(when) - today).days > 1:",
+  "new": "(_date(when) - today).days > 10:"
+ },
+ {
+  "plant": "P2",
+  "folder": "A",
+  "file": "scripts/checks/harvest_debt.py",
+  "old": "return out & set(idx) if k == \"hostile\" else out - NO_ITEM.get(k, set())",
+  "new": "return out & set(idx) if k != \"hostile\" else out - NO_ITEM.get(k, set())"
+ },
+ {
+  "plant": "P3",
+  "folder": "A",
+  "file": "scripts/landing_tests.py",
+  "old": "return 1 if red or moved else 0",
+  "new": "return 1 if red else 0"
+ },
+ {
+  "plant": "P4",
+  "folder": "A",
+  "file": "scripts/checks/retraction_sweep.py",
+  "old": "if first == last: continue",
+  "new": "if first != last: continue"
+ },
+ {
+  "plant": "P5",
+  "folder": "A",
+  "file": "scripts/checks/bare_imports.py",
+  "old": "return 1 if found or two or hid else 0",
+  "new": "return 1 if found or two else 0"
+ },
+ {
+  "plant": "P6",
+  "folder": "B",
+  "file": "docs/THE_ARGUMENT.md",
+  "old": "and four numbers stay free beside the lengths of the history",
+  "new": "and three numbers stay free beside the lengths of the history"
+ },
+ {
+  "plant": "P7",
+  "folder": "B",
+  "file": "docs/THE_PLAN.md",
+  "old": "and of four numbers one is left.",
+  "new": "and of four numbers two are left."
+ },
+ {
+  "plant": "P8",
+  "folder": "B",
+  "file": "frontier/B2123_which_letter_comes_next_if_its_chance_hangs_on_the_two_records_alone_on_no_unit_and_on_no_count_of_steps_and_the_history_goes_on_each_record_grows_with_the_chance_of_its_own_share/FINDINGS.md",
+  "old": "adds up to 1/(x + 1)",
+  "new": "adds up to 1/(x + 2)"
+ },
+ {
+  "plant": "P9",
+  "folder": "B",
+  "file": "frontier/B2125_that_a_history_closes_is_put_in_coming_back_nearly_holds_no_family_and_whatever_turns_round_and_turns_space_over_is_when_done_twice_the_half_turn_and_never_nothing/FINDINGS.md",
+  "old": "So N N does nothing to any shape, and N N is 1 or - 1. If it were 1,",
+  "new": "So N N does nothing to any shape, and N N is 1 or - 1. If it were - 1,"
+ },
+ {
+  "plant": "P10",
+  "folder": "C",
+  "file": "frontier/B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md",
+  "old": "four and one saves four times F",
+  "new": "four and one saves eight times F"
+ },
+ {
+  "plant": "P11",
+  "folder": "C",
+  "file": "frontier/B2116_if_matter_is_its_own_opposite_five_letters_and_four_dimensions_are_not_the_only_answer_four_and_two_pass_as_well_and_six_and_six_and_if_it_holds_the_products_of_an_even_number_of_letters_five_and_four_are_alone/FINDINGS.md",
+  "old": "| 8 | 2, 10 | none |",
+  "new": "| 8 | 2, 8 | none |"
+ },
+ {
+  "plant": "P12",
+  "folder": "C",
+  "file": "frontier/B2117_ones_own_kind_is_met_now_and_then_where_the_world_has_twice_as_many_directions_as_ones_trail_ways_on_a_surface_sheets_in_four_and_what_wanders_in_four_as_well_there_alone_one_is_met_and_a_meeting_from_afar_is_worth_ever_less_and_only_just/FINDINGS.md",
+  "old": "for m at once at 2m/(m - 1)",
+  "new": "for m at once at 2m/(m + 1)"
+ },
+ {
+  "plant": "P13",
+  "folder": "C",
+  "file": "frontier/B2119_five_letters_and_four_dimensions_are_one_number_and_not_two_in_every_even_number_of_further_dimensions_the_fewest_letters_are_half_of_it_and_three_and_for_so_many_letters_the_most_dimensions_are_twice_as_many_less_six/FINDINGS.md",
+  "old": "The sums vanish only if D is at most 2 N - 6 (B2116, theorem 2), so N is at least D/2 + 3.",
+  "new": "The sums vanish only if D is at most 2 N - 6 (B2116, theorem 2), so N is at least D/2 + 6."
+ },
+ {
+  "plant": "P14",
+  "folder": "D",
+  "file": "frontier/B2120_two_is_more_evenly_shared_by_two_than_by_one_if_the_letters_may_carry_any_phase_that_a_curved_history_keeps_three_and_two_is_the_cheapest_parting_on_ten_of_thirty_eight_and_for_one_way_alone_what_is_left_over_by_five_says_which/FINDINGS.md",
+  "old": "= - 11.09 in place of 32",
+  "new": "= - 12.09 in place of 32"
+ },
+ {
+  "plant": "P15",
+  "folder": "D",
+  "file": "frontier/B2121_how_two_stand_to_each_other_who_have_not_done_the_same_is_half_the_trace_of_undo_the_one_then_do_the_other_at_the_common_point_it_is_a_chance_and_its_sign_is_the_hand_on_the_records_it_is_the_size_and_three_have_a_sign_that_no_two_say/FINDINGS.md",
+  "old": "The sign of the share is plus for 10 and minus for 18",
+  "new": "The sign of the share is plus for 10 and minus for 16"
+ },
+ {
+  "plant": "P16",
+  "folder": "D",
+  "file": "frontier/B2122_if_cost_may_choose_the_history_as_well_there_is_no_cheapest_the_longer_a_closed_history_does_one_thing_over_and_over_the_cheaper_and_in_the_end_a_way_has_no_length_and_it_is_open_with_each_letter_turning_by_a_fifth_round_the_opening/FINDINGS.md",
+  "old": "So it goes like k to the tenth power",
+  "new": "So it goes like k to the eighth power"
+ },
+ {
+  "plant": "P17",
+  "folder": "E",
+  "file": "frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md",
+  "old": "x = - e'/b', y = 1, w = 0",
+  "new": "x = e'/b', y = 1, w = 0"
+ },
+ {
+  "plant": "P18",
+  "folder": "E",
+  "file": "frontier/B2124_let_every_closed_history_happen_and_make_nothing_least_what_does_not_cancel_are_the_tones_of_the_surface_and_each_belongs_to_one_side_as_the_odd_histories_count_with_a_plus_or_a_minus/FINDINGS.md",
+  "old": "*At s = 1 it gives 1/(1 + x) back: that is the rule by the share.*",
+  "new": "*At s = 1 it gives 1/(2 + x) back: that is the rule by the share.*"
+ },
+ {
+  "plant": "P19",
+  "folder": "E",
+  "file": "frontier/B2126_what_is_ours_in_the_long_relation_the_masses_of_the_two_light_pairs_fix_the_ratio_of_the_two_small_shares_and_where_the_partners_differ_both_differ_to_the_same_side/FINDINGS.md",
+  "old": "t1/t2 = - (l1 - m1)(l2 - m1) / ((l1 - m2)(l2 - m2))",
+  "new": "t1/t2 = - (l1 - m2)(l2 - m2) / ((l1 - m1)(l2 - m1))"
+ },
+ {
+  "plant": "P20",
+  "folder": "E",
+  "file": "frontier/B2126_what_is_ours_in_the_long_relation_the_masses_of_the_two_light_pairs_fix_the_ratio_of_the_two_small_shares_and_where_the_partners_differ_both_differ_to_the_same_side/FINDINGS.md",
+  "old": "y(3/2,1/2) = - y(1/2,3/2)",
+  "new": "y(3/2,1/2) = y(1/2,3/2)"
+ }
+]

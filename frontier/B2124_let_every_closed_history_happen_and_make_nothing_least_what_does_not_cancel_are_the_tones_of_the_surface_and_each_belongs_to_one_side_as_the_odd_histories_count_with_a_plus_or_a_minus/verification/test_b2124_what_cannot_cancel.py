@@ -31,7 +31,7 @@ def test_one_sum():
 
 def test_the_page():
     L = (HERE / "large_runs_out.txt").read_text(encoding="utf-8"); assert "[13.78, 17.74, 19.42]" in L and "[9.53, 12.17, 14.36, 16.13, 16.65, 18.18, 19.49]" in L
-    for x in ("nobody has attacked it", "0 of 19", "It is agy's.", "do the odd histories count with a plus or with a minus, and do the adds?", "| 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47 |"): assert x in PAGE, x
+    for x in ("it has been attacked piece by piece since", "0 of 19", "It is agy's.", "do the odd histories count with a plus or with a minus, and do the adds?", "| 9.53, 12.17, 14.36, 16.14, 16.64, 18.18, 19.47 |"): assert x in PAGE, x
 
 
 

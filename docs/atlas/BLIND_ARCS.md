@@ -94,3 +94,4 @@ question this arc answers'. That is the distinction B821 warned the raw count co
 | `B2117` | GAP | Where one's own kind is met now and then (2026-12-26): kinds of things, numbers of directions, and what a meeting is worth from afar — a real topic of the plain questions that the lexicon misses |
 | `B2119` | GAP | Which numbers of letters and of further dimensions go together (2026-12-26): five and four as one number — a real topic of the argument that the lexicon misses |
 | `B2120` | GAP | How five letters share the phases that a history keeps, and which parting of the force comes cheapest then (2026-12-26) — a real topic of the argument that the lexicon misses |
+| `B2127` | INSTRUMENT | Review 103 (2026-12-28): what eight cold readers found in the record's own window — an arc about our own reading, which an object atlas is right to miss |

@@ -20,7 +20,7 @@ def test_the_worth_of_a_meeting():
 
 
 def test_a_small_run_by_another_way():
-    """sorting instead of a table of places, other chances; four and five directions, 64 steps"""
+    """sorting instead of a table of places, other chances; four and three directions, 64 steps"""
     rng = np.random.default_rng(5); T = H.worth()
     for d, pairs in ((4, 24000), (3, 8000)):
         n = 64; w = np.zeros(4); m = 0.0; K = np.array([0.1, 0.5, 2.0, 1e9])

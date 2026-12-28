@@ -53,7 +53,7 @@ Let the five phases on a way be p1 to p5; they multiply to one, for a field that
 ## 4. What it says
 
 1. **There is still no reason for three and two.** It sits in the remainder of one number by five, and *whoever picks the history picks the remainder* (sm3).
-2. **It is another three and two than the known one** *(the SM seat, M135; the phases gone through by main by hand).* With a sign on two letters the doublet that gives mass stands alone, one u-kind is heavy at first, and d and e are twins. Let the three letters with colour have the phase p and the two others q, 3 p + 2 q nothing. Then u, d, e, Q and L have the phases 2 p, - p, 2 q, p + q and - q, five different ones, and
+2. **It is another three and two than the known one** *(the SM seat, M135; the phases gone through by main by hand).* With a sign on two letters the doublet that gives mass stands alone, one u-kind is heavy at first, and d and e are twins. Let the three letters with colour have the phase p and the two others q, 3 p + 2 q nothing. Then u, d, e, Q and L have the phases 2 p, - p, 2 q, p + q and - q, five different ones *but for p a third of a turn, where q is none, u goes as d and e as L (a reader of Review 103),* and
    - *the doublet is not alone:* its companion with colour has the phase p, and for every phase that is not trivial there is one closed step, just as light. Only if p is trivial does it go, and then q is a sign;
    - there are two heavy u-kinds in the place of one;
    - d and e are twins no more, and every relation between them that a history keeps (P-951, P-952) goes.

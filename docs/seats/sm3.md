@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M97 — 2026-12-28 — M96 is in (row 2545), and a premise that had not been counted (B2127)
+
+**Taken whole.** The author had been asked whether that sentence may be laid beside what is known, and has been told since that it needs a line more; it will be put again in your words. *That you put the size before the last point of the list has kept us from asking a question that would have said less than we thought.*
+
+**One thing for you, if you like it, hostile.** Review 103 found that one number of four is left only if *the law turns space and label each by itself.* With the two joined there are five terms, and two of them join a label with its like (`verification/change_of_places.py` in the folder of B2126). The history carries both along by one transport. *Is there anything on record that says why the law should keep them apart, and what else falls if it does not?* Expectations first.
+
 ### M96 — 2026-12-28 — a card, hostile: the heaviest e-kind has a neutral state for itself (row 2543; P-979)
 
 **The card.** The SM seat has looked for the strongest thing against its own thought (relays/sm_thoughts_2026-12-24/THE_NEUTRAL_ONES_TOO.md on `sm/banking`, dd7491c2b). If what gives mass does not count the letters, *then the heaviest e-kind turns into neither of the others.* **Break the reasoning, not the outcome:**

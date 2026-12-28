@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1823** |
-| words of findings prose | **1,801,796** |
+| research arcs with findings | **1824** |
+| words of findings prose | **1,803,751** |
 | test lock files referenced | **955** |
-| arcs carrying an authored verdict | **1823** (100.0 %) |
+| arcs carrying an authored verdict | **1824** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1333 |
+| PROVED | 1334 |
 | NEGATIVE | 406 |
 | OPEN | 71 |
 | RETRACTED | 13 |
@@ -65,11 +65,11 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2126`** (3507 words, 0 locks)  
-“WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the product of (m_j - m_i) for the two others; where the masses lie far apart it is t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0; the plain theory, in which partners weigh the same, makes both terms nothing and says nothing of the shares; ours fixes the ratio of the two small shares by the four light masses, and says that both light e-kinds are lighter than their partners or both heavier; sm2 found the short form alone; sm3 has attacked what blurs it: any table that is added to both takes a no away once it is like the lightest d-kind; the two special points cannot bring any table, and what they can bring has to be small beside the heavy row alone (the SM seat's theorem, being attacked); what goes a whole way round does no harm on histories that are their own reverse, and for others that are not computed nobody can say; as a no it is strong, as a yes weak.”  
-`B2126_what_is_ours_in_the_long_relation_the_masses_of_the_two_light_pairs_fix_the_ratio_of_the_two_small_shares_and_where_the_partners_differ_both_differ_to_the_same_side/FINDINGS.md`
+**PROVED — `B2127`** (1486 words, 0 locks)  
+“REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN ITS TOOLS HANDED TO THE BUILDER; TWO MORE, WHO WERE ASKED TO BREAK THE ARGUMENT AND THE REASON WHY THE LIGHT ONES ARE LIGHT, BROKE NEITHER: the argument's waves, sums and points came out as the page says; the reason needs a second premise that had not been counted, that the law turns space and label each by itself, with it one term is allowed and without it five, so that it costs two lines and not one. The window 75530d053..78d2ad7fc; the hash of the planted list was public before any reader started. 0 of 19.”  
+`B2127_review_103_entered_eighteen_of_twenty_planted_faults_caught_the_readers_for_the_first_time_without_mains_notes_and_a_price_that_had_been_counted_without_its_premise/FINDINGS.md`
 
-**NEGATIVE — `B2113`** (2035 words, 0 locks)  
+**NEGATIVE — `B2113`** (2096 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
 `B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md`
 

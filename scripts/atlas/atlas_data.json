@@ -20852,9 +20852,23 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 25,
+   "obstacle_conf": 26,
    "status": "banked",
    "domain": "physics"
+  },
+  "B2127": {
+   "slug": "review 103 entered eighteen of twenty planted faults caught the readers for the first time without mains notes and a price that had been counted without its premise",
+   "motifs": [],
+   "refs": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "obstacle": "source_free",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "dynamics"
   },
   "B212": {
    "slug": "silver congruence holonomy shadow",

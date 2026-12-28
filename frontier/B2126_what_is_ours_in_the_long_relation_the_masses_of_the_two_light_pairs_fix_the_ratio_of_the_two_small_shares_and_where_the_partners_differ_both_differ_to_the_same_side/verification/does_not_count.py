@@ -25,7 +25,7 @@ def law(part):
     B = pairing(); out = []; even = size % 2 == 0
     for i in range(5):
         for X in (add(i), add(i).T):
-            Y = X if part == 'plain' else X @ np.diag(size) - np.diag(size) @ X * 0
+            Y = X if part == 'plain' else X @ np.diag(size)
             out.append((B @ Y)[np.ix_(even, even)])
     return out
 

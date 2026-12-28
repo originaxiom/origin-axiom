@@ -10179,7 +10179,7 @@ looks: 0 new, 106 entries in all (every arc of the window is data-free). *Beside
 - [x] R102-6: asked_and_in.py: a card's number before the word of asking is not seen (owner: the builder, then cc to land; source: B2115, reader A) [done 2026-12-26, S311s: the builder, a test for each]
 - [x] R102-7: small ones: the template on the tenth review's reading; a trade that the scoreboard's table does not mark (owner: the builder, then cc to land; source: B2115, both readers of the code) [done 2026-12-26, S311s: the builder, a test for each]
 - [x] R102-8: main's corrections to its own record, each at its place, and B2116 (owner: cc; source: B2115)
-- [ ] R102-9: a cold reader's session comes with the index of main's notes and the subjects of the last commits; a way to start one without them, before Review 103 (owner: cc; source: B2115, the last two readers)
+- [x] R102-9: [done 2026-12-28, S312v: each reader is started in its reading folder and not in the repository, with reading tools alone; all eight of Review 103 say that they had nothing of main's] a cold reader's session comes with the index of main's notes and the subjects of the last commits; a way to start one without them, before Review 103 (owner: cc; source: B2115, the last two readers)
 - [x] R101-11: the slow tests, whole, in a clone of their own (owner: cc; source: B2099) (carried from R101-11) [2026-12-26, S311q: the run at `45df94c1e` has ended, 10,605 passed, 13 failed: eight by time alone, three by two true faults, mended (B2078's `six.py`, B1440's test), one by the clone, one not understood yet; they are being repeated one at a time] [2026-12-26, S311r: B1137's whole grid by itself, 216 of 216 cells the same as kept] [2026-12-26, S311s: repeated one at a time. Of the thirteen three were the two true faults; one is the clone's, which sees two old branches of this machine; of the nine that had stopped for time seven pass now (the run of all gates as at every landing), and two have limits of their own that are shorter than their work, B1139's cross-check (350 s needed, 300 allowed) and the paper's whole set of locks (an hour): both limits raised; to be run once more under them, and then this is done] [2026-12-27, S311x: **done.** The paper's locks by themselves, 163 files, four at a time in a clone at `0f6a0ef4b`: 162 pass, and the one that does not, `tests/test_b1306_the_older_debt.py`, looks for the seats' branches, which a clone of this machine does not have; on main it passes at every landing. So of the 13 that had failed at `45df94c1e` two true faults are mended, and nothing is left]
 
 **anchor-commit: `75530d053`**
@@ -10205,3 +10205,39 @@ looks: 0 new, 106 entries in all (every arc of the window is data-free). *Beside
 *Each in a session of its own that does not begin in the repository, so that neither main's notes nor its last commits come with it (R102-9).*
 
 The plant ledger is not read.
+
+## Review 103 (entered 2026-12-28; B2127)
+
+- **held head:** `78d2ad7fc`
+- **plants, SHA-256:** `8b3cb4c0c41a354a2bc84a18d68e0f4539e3d05f07e8b38a28fdf2bf4a7b5633`
+
+## In one minute
+- **Late,** at the 34th landing, when the gate refused a push. The hash of the planted changes was public before any reader started.
+- **The plants:** twenty changes; six readers caught eighteen. **For the first time none of them had main's notes** (R102-9).
+- **Two were asked to break what they were given, and broke neither.** The argument's waves, sums and points came out by hand as the page says. *The reason why the light ones are light (P-979) stands, and costs two lines and not one:* that the law turns space and label each by itself had not been counted.
+- **Main's own, corrected:** some twenty, two of them numbers in a table; no theorem falls.
+- **To the builder:** R103-1 to R103-7.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `75530d053` to `e9a463449`: 34 commits on the first-parent line, 33 of them up to the held head;
+- arcs with a verdict: 14 (B2113 to B2126); law map 23 rows more, theorem registry 10;
+- 67 gates, each named by a test; no seal of the window with a defect; no hit for a claim of outside verification in 7735 added lines.
+
+fresh-clone: PASS @ e9a463449 (gates all PASS; belt ok) (the landing before this entry)
+sample seed: 75530d053; drawn: B1653, B1825, B1927, B2087, B2098 (read by main in the greater part of each page and not whole; nothing to mend)
+gate controls: 67 registered failing-path tests; unregistered: none
+slow-lane: OWED, last run whole at `45df94c1e` (2026-12-26)
+looks: 0 new, one entered after the fact for an older arc (B1724, P-757), 107 entries in all (every arc of the window is data-free). *That main, the SM seat, sm2 and sm3 know from books how some sentences of B2126 come out has been said by each of them, and nobody has said how*
+
+### Action items (Review 103)
+- [ ] R103-1: check_test_vacuity.py run by hand neither prints nor counts what is SWITCHED-OFF and ends green on what the gate refuses; its comment says that two classes gate (owner: the builder, then cc to land; source: B2127, both readers of the code)
+- [ ] R103-2: lead_debt.py: two different open leads with one number and one date are no collision (owner: the builder, then cc to land; source: B2127, reader A)
+- [ ] R103-3: views/generate.py: 2, 5 and 5 are typed beside a count that is computed, and *nothing here is hand-kept* above a typed 0; a blank inside the bold of the rows that wait for the author (owner: the builder, then cc to land; source: B2127, both readers of the code)
+- [ ] R103-4: paper_provenance.py: the table names no record, no lock and no command, and its text says that it does; it counts pairs as claims; --selftest lists faults of the live map and ends green (owner: the builder, then cc to land; source: B2127, both readers of the code)
+- [ ] R103-5: views/spine.py: the birth of a lock that was added twice, or moved (owner: the builder, then cc to land; source: B2127, reader A's second)
+- [ ] R103-6: harvest_debt.py: the age of a commit by the machine's own time zone, at four places (owner: the builder, then cc to land; source: B2127, reader A's second)
+- [ ] R103-7: small ones: nine for ten and five for six in two comments, one of retraction_sweep.py and one of gates.py; relay_debt.py on its day; a name in test_b734; test_gates_are_a_function_of_the_commit.py near midnight (owner: the builder, then cc to land; source: B2127, both readers of the code)
+- [ ] R103-8: a kept run for the last column of B2123's table; sm3's two numbers in B2114; what seven of ten counts in B2113 (owner: cc; source: B2127, readers B and C)
+- [ ] R103-9: the slow tests, whole, in a clone of their own (owner: cc; source: B2127)
+
+**anchor-commit: `78d2ad7fc`**

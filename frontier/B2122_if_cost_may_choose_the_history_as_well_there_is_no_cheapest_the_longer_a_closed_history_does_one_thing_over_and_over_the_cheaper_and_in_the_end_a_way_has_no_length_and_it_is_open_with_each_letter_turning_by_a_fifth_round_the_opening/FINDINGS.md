@@ -39,12 +39,14 @@ SnapPy's shortest ways, and what they are worth (`verification/longer_rows.py`; 
 
 | history | volume | shortest way | turns by | no phase | a sign on two | the best phases |
 |---|---|---|---|---|---|---|
-| L, F L F F F F | 8.261 | 0.651 | 109 | 9.3 x 10^2 | 14 | 1.2 x 10^3 |
-| L L, the same | 9.081 | 0.357 | 85 | - 2.7 x 10^4 | *none is kept* | 4.7 x 10^4 |
+| L, F L F F F F | 8.261 | 0.651 | 109 | 9.3 x 10^2 | 14 | 1.0 x 10^3 |
+| L L, the same | 9.081 | 0.357 | 85 | - 2.7 x 10^4 | *none is kept* | 4.05 x 10^4 |
 | three L | 9.465 | 0.225 | 70 | - 6.8 x 10^5 | **1,900** | 6.5 x 10^5 |
 | five | 9.800 | 0.113 | 51 | - 3.7 x 10^7 | 1,200 | 2.6 x 10^7 |
 | eleven | 10.048 | 0.0324 | 28 | - 2.7 x 10^10 | - 1.3 x 10^8 | 1.7 x 10^10 |
 | fifteen | 10.090 | 0.0189 | 21 | - 4.2 x 10^11 | - 2.5 x 10^9 | **2.5 x 10^11** |
+
+*(In the last column stood 1.2 x 10^3 and 4.7 x 10^4 in the first two rows: they shared as many steps as the trace has, and that way has fewer of its own, 6 and 8 for 24 and 32; `verification/own_steps.py`; a reader of Review 103. The longer rows of the table change by three in a hundred or less.)*
 
 *So with the argument's sign the best row in this family has three L's* (the SM seat; main again). The same with F F F F F and with F L F L F after the row, for the first and the last column. The first two rows are on the SM seat's lists as well.
 

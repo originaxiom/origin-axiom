@@ -24,6 +24,10 @@ def test_a_label_that_nothing_hears_keeps_them_apart():
     for s in ((1, 1, 1), (1, -1, -1)):                          # the sign that the letters bring for each record
         W = [(f, j) for f in forms for j in range(3) if sum(f) % 2 == 1 and all(sign(f, i) * label(j, i) * s[i] == 1 for i in range(3))]; assert sorted(j for _, j in W) == [0, 1, 2]
     phi = rng.normal(size=(8, 8)); M = np.array([[phi[forms.index(f), forms.index(g)] * (j == k) for g, k in [(f2, j2) for f2 in forms for j2 in range(3)][:24]] for f, j in [(f1, j1) for f1 in forms for j1 in range(3)]]); assert M.shape == (24, 24)
+    at = {fj: n for n, fj in enumerate((f, j) for f in forms for j in range(3))}; heard = np.kron(phi, rng.normal(size=(3, 3)))          # the control: a law that hears the label
+    light = {s: [at[f, j] for f in forms for j in range(3) if sum(f) % 2 == p and all(sign(f, i) * label(j, i) * s[i] == 1 for i in range(3))] for s, p in (((1, 1, 1), 1), ((1, -1, -1), 1))}
+    for W in light.values():
+        T, C = M[np.ix_(W, W)], heard[np.ix_(W, W)]; off = lambda x: abs(x - np.diag(np.diag(x))).max(); assert len(W) == 3 and off(T) == 0 and abs(np.diag(T)).min() > 0 and off(C) > 1e-3
 
 
 def test_the_page_says_what_it_does_not_say():

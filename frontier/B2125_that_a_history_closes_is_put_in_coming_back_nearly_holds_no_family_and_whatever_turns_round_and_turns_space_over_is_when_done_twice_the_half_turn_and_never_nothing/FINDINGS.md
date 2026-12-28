@@ -46,7 +46,7 @@ Its reader found another *nearly:* a place at which the history nearly reads the
 2. **Three lines and not four.** Of the four places the turn keeps two and exchanges two. Folded, the two that are kept are lines that end, each at a point where the turn itself stands still; the two others are one line that runs through.
 3. **The line that runs through hears the sign. The two that end do not, but their ends do:** the turn about the one and the turn about the other differ by a way on which the sign is minus.
 
-*(Main again, on 430 turns with entries up to 40, no exception.)*
+*(Main again, on 430 turns with two of the entries up to 40, no exception.)*
 
 **What becomes of matter there** (sm3; its count by waves was not made again, and the way to it by hand was followed). Each end gives half a count. For letters without the sign the two halves add; for letters with it they cancel, whatever else the turn does to them.
 
@@ -60,7 +60,7 @@ Its reader found another *nearly:* a place at which the history nearly reads the
 
 ## 4. What it says
 
-> **That a history closes is put in, and so is that the turn done twice is nothing.** A history whose letters nobody chooses has no chance to close; a stretch at which it nearly does holds no family; and a place where it turns round has a turn that is not nothing when done twice, parts every family, and leaves one where there were three.
+> **That a history closes is put in, and so is that the turn done twice is nothing.** A history whose letters nobody chooses has no chance to close; a stretch at which it nearly does holds no family; and a place where it turns round, and turns the space over, has a turn that is not nothing when done twice, parts every family, and leaves one where there were three.
 
 *That is no fault in the argument, which says in line 8 what it puts in.*
 

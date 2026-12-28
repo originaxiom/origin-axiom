@@ -1,6 +1,6 @@
 # B2124 — Let every closed history happen, and make nothing least: what does not cancel are the tones of the surface, and each belongs to one side, as the odd histories count with a plus or with a minus
 
-**Verdict: PROVED,** and long known (Selberg, 1956); here it is counted again on some millions of histories and read for what this record has been asking. *What may be of use is the reading, and one yes or no that it leaves open.* By main; nobody has attacked it. No history is picked; data-free. **0 of 19.**
+**Verdict: PROVED,** and long known (Selberg, 1956); here it is counted again on some millions of histories and read for what this record has been asking. *What may be of use is the reading, and two yes or no's that it leaves open.* By main; it has been attacked piece by piece since (rows 2485 to 2492, and sm3 on sections 6 and 7), and what fell is marked at its place. No history is picked; data-free. **0 of 19.**
 
 ![All closed histories added, each turned by its size: with a plus for the odd ones three tones stand out and the broad hills of the opening, with a minus seven other tones and no hills](figures/what-does-not-cancel.svg)
 
@@ -20,7 +20,7 @@ Four judges had been asked for the best history, and each ran to an edge (P-972)
 ## Seen first
 
 - **Swept** (2026-12-27): `VERDICT topic-sweep /Selberg.{0,30}(trace|formula)|trace formula/: 2 of 1864 arcs on main match (NEGATIVE 1, PROVED 1); 2 register rows match (DONE 2)`; `VERDICT topic-sweep /transfer operator|Mayer/: 1 of 1864 arcs on main match (PROVED 1); 0 register rows match (none)`; `VERDICT topic-sweep /(tone|Maass).{0,60}(surface|modular)/: 1 of 1864 arcs on main match (PROVED 1); 1 register rows match (QUEUED 1)`; `VERDICT topic-sweep /cannot cancel|does not cancel|what is left when/: 2 of 1864 arcs on main match (PROVED 2); 2 register rows match (DONE 2)`.
-- **The tones had been on record as numbers of the surface** (B2109, where a disturbance comes back by them), **and agy had them from a sum over all rows** (its M71 and M72, 2026-12-26, rows 2377 and 2404): the first three, and besides those that belong to the three kinds of odd and even. Main built the same sum again that night without having remembered it (`verification/one_sum.py`; the first tone the same to eight places, with forty terms). *It is agy's.*
+- **The tones had been on record as numbers of the surface** (B2109, where a disturbance comes back by them), **and agy had them from a sum over all rows** (its M71 and M72, 2026-12-26, rows 2377 and 2404): the first three, and besides those that belong to the three kinds of odd and even. Main built the same sum again that night without having remembered it (`verification/one_sum.py`; the first tone right to six places, with forty terms). *It is agy's.*
 - **Literature** (from memory): A. Selberg, 1956; for the two sides Venkov, and Efrat (1993); for the one sum Mayer (1991), Lewis and Zagier (2001). The tones: Hejhal; Then.
 
 ## 1. What is left
@@ -59,7 +59,7 @@ The sum on which B2123 hangs, over k from 1 of (x + k)^(-2 s) t(1/(x + k)), give
 
 ## 3. It does not hang on how one counts
 
-Main had expected that a coin for each letter would spoil it, since the coin is another rule than the share. **It does not.** With every letter evens, and the root of that, the same tones come out at nearly the same pitches: with all words of up to 22 letters 9.53, 12.18, 13.78, 14.35, 16.15, 16.63, 17.75 and 19.46, and 18.20 faintly. *So they are in the histories, and not in the counting.* (Why nearly: how many letters a history has and how large it is go nearly together, so that the one weight only moves the solutions a little to one side.)
+Main had expected that a coin for each letter would spoil it, since the coin is another rule than the share. **It does not.** With every letter evens, and the root of that, the same tones come out at nearly the same pitches: with all words of up to 22 letters 9.53, 12.18, 13.78, 14.35, 16.15, 16.63, 17.75 and 19.46, *and a hill of the opening at 10.46 (here stood 18.20 as faint; the kept run does not have it).* *So they are in the histories, and not in the counting.* (Why nearly: how many letters a history has and how large it is go nearly together, so that the one weight only moves the solutions a little to one side.)
 
 **And with no weight at all.** agy-002 has begun a campaign of its own on the author's question the same night (row 2461). It had added all words of up to 14 letters, each once and none weighed, and had found nothing above the noise. *It had cut them off hard.* If the end is soft the eight highest places are tones, 9.53, 12.21, 13.77, 14.4, 16.25, 16.56, 17.86 and 19.45 with words of up to 18 letters, and they stand out the more the more letters are let in. **So each happens once, nothing is weighed, and there they are.**
 
@@ -97,7 +97,7 @@ So the reverse is at each level one with the history, by a change of determinant
 
 ## 5. And if each history counts as often as it has families
 
-In the plainer reading of line 10 of the argument matter comes once for each sign on the two records that the history keeps, but for none (sm3; B2118, section 7): three times, once, or not at all. *Count each history that often, and let them all happen.* Then besides the tones of the first two sides others are left: with a minus for an exchange 5.42, 7.22 and 8.27, and with a plus 8.92.
+In the plainer reading of line 10 of the argument matter comes once for each sign on the two records that the history keeps, but for none (sm3; B2118, section 7): three times, once, or not at all. *Count each history that often, and let them all happen.* Then besides the tones of the first two sides others are left: with a minus for an exchange 5.41, 7.22 and 8.27, and with a plus 8.93, 10.86 and 12.14.
 
 **These are the new tones that agy had found on the 26th for its three kinds of odd and even,** 5.4173, 7.2209, 8.2737 and 8.9229 (M72, row 2404), by another sum, and without a thought of families. *Why it has to be so:* a history moves the three signs among one another, and three things that are moved are one that stays and two that turn. How many signs are kept is one, for what stays, and what agy's kind of two says of the history. **So the three kinds of odd and even and the three families of that reading are the same three.** *And the tones of the first two sides come back there once more, 9.53, 12.17 and 13.78: the same waves on a larger surface (agy-exp, row 2479, and agy-002, row 2484, each alone).* *It gives none of them a size. It says that a sum over all histories hears them, and at which pitches.*
 
@@ -142,7 +142,7 @@ One tick is at right angles once and alike twice. sm3 has a proof in a few lines
 
 ## 7. Whose sign is it? Each of the four sides belongs to a thing
 
-*Main's, exact, and known mathematics. **The reading is a draft: nobody has attacked it.** That the sign belongs to what goes round and not to the history was said by sm3 and by the builder first (rows 2467, 2468); the builder's further step, that the two signs are the two hands, is withdrawn (row 2477) and is not taken up here.*
+*Main's, exact, and known mathematics. **The reading is a draft:** sm3 has gone through it and found nothing to break, and nobody else has yet. That the sign belongs to what goes round and not to the history was said by sm3 and by the builder first (rows 2467, 2468); the builder's further step, that the two signs are the two hands, is withdrawn (row 2477) and is not taken up here.*
 
 Ask of a thing made of two records what an add and what an exchange do to it. If each only multiplies it by a sign, it stands on one of the four sides of section 1.
 

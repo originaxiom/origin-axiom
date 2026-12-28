@@ -1,4 +1,4 @@
-"""B2125: a turning round that turns the space over is, done twice, the half turn; and two of the four lines that it leaves hear a sign."""
+"""B2125: a turning round that turns the space over is, done twice, the half turn; of the four places that it leaves a sign by itself is heard on two; what the turn makes of them is in `folded`."""
 import importlib.util
 import pathlib
 from itertools import product

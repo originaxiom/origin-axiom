@@ -1,5 +1,12 @@
 # Changelog
 
+## S312v REVIEW 103 IS ENTERED (B2127; P-952, P-977, P-979) (2026-12-28)
+
+- **B2127 (Review 103):** eighteen of twenty planted faults caught; some twenty sentences and two numbers of the window corrected (B2113, B2118 to B2126, the path, the argument, the plan); two plates redrawn; tools R103-1 to R103-7 to the builder.
+- **P-979 costs two lines and not one** (B2126, section 5; `change_of_places.py`).
+- sm3, M96 (row 2545): the question with a yes or a no needs a line more. Row 2546.
+- Notes M97, M157, M213.
+
 ## S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)
 
 - The SM seat has looked for the strongest thing against its own thought of why the light ones are light (row 2543): the heaviest e-kind would have a neutral state for itself. It can be asked with a yes or a no, and it waits for the author.

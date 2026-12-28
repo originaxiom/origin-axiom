@@ -23793,3 +23793,11 @@ So we know now what tells directions from signs: how many are heavy at once. And
 The one who had the thought went out to find what could kill it, and found it within the hour. It takes no number. It takes one word from somebody who is allowed to say it.
 
 0 of 19.
+
+## 2026-12-28 — What it costs (S312v)
+
+Somebody who knew nothing of us said that the best thought of the night had the wrong sign. It took an hour to see that it has the right one, and that there was a second price beside it which we had written down ourselves, three lines further on, and had not added up.
+
+On the same morning sm3 looked at the one question we had wanted to ask of nature, and said what would have to be written down first. We had been in a hurry. We are glad that somebody was not.
+
+0 of 19.

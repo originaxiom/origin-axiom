@@ -1,0 +1,4 @@
+space and label each by itself; the letters alike (what gives mass does not count): 1 term(s); {'1/2 with 1/2': 0, '3/2 with 3/2': 0, '1/2 with 3/2': 1}
+space and label each by itself; the letters with a minus: 3 term(s); {'1/2 with 1/2': 1, '3/2 with 3/2': 1, '1/2 with 3/2': 1}
+only both together; the letters alike (what gives mass does not count): 5 term(s); {'1/2 with 1/2': 1, '3/2 with 3/2': 1, '1/2 with 3/2': 3}
+only both together; the letters with a minus: 8 term(s); {'1/2 with 1/2': 2, '3/2 with 3/2': 3, '1/2 with 3/2': 3}

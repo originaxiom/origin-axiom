@@ -21,7 +21,7 @@ At the points nothing tells one letter from another (line 12), so what the recor
 
 Let s be the letters that come back with a plus from a way round, less those that come back with a minus.
 - **The force counts s s - 1:** 24 if none turns, 0 for three and two, 8 for four and one.
-- **Matter counts 64 if none turns, and nothing at all as soon as one does,** however many: it is one plus or minus one for each letter, all multiplied (sm3, for two).
+- **Matter counts 64 if none turns, and nothing at all as soon as one does,** however many: it is one plus or minus one for each letter, all multiplied, and that twice (sm3, for two).
 
 The cost is minus Omega, and Omega adds up over all ways round what the force counts less what matter counts, each with its weight.
 
@@ -34,7 +34,7 @@ The cost is minus Omega, and Omega adds up over all ways round what the force co
 - **a way with a minus that is shorter than 1.709 speaks for four and against two, whatever it turns;**
 - *between the whole and four and one the turn decides:* a very short way speaks for the whole if it turns by more than 107 degrees, one of length 0.6 from 101 on, one of length 1 from 94 on;
 - **three and two is spoken for by no way but such as are longer than that and turn by nearly half a round.**
-- *(The builder, from the same closed form:)* between the lengths 0.8 and 2 a way that turns by nearly half a round, from 155 to 180 degrees, speaks for four and one again.
+- *(The builder, from the same closed form:)* a longer way that turns by nearly half a round speaks for four and one again: by 180 degrees from the length 0.80 to 1.71, by 170 from 0.91 to 1.75, by 160 from 1.27 to 1.85, by 155 from 1.67 to 1.93, by 150 nowhere. *[Here stood: between 0.8 and 2, from 155 to 180 degrees. Beyond those lengths it speaks for three and two (a reader of Review 103; main again).]*
 
 ## 3. On the histories that are on file
 
@@ -51,7 +51,7 @@ The closed ways are the SM seat's (row 2409); main has made the shortest ones of
 | L F L F L F | one | 0.743, 126 | 4,030 | 899 | **the whole** |
 | L F L F L F F F | one | 0.916, 113 | 966 | 212 | **the whole** |
 
-*(In units of 1/(32 pi pi) over the size to the fourth; ways up to 2.5 long, which is enough for three figures. On L F L F F F F, with room for three signs, there are fourteen ways to give the five letters to them, and the whole is the cheapest of all.)*
+*(In units of 1/(32 pi pi) over the size to the fourth; ways up to 2.5 long, which is enough for three figures. On L F L F F F F, with room for three signs, there are fourteen ways to give the five letters to them, and the whole is the cheapest of all, by 1,804 before the next, four letters with one sign; `verification/fourteen_ways.py`.)*
 
 **sm3, blind, with its own closed ways** (M70): the same on all eight, and the numbers are the same to one in a hundred, but for the closest row, F F F F F L, where the whole is ahead by 147 for main's 135, and what the late part leaves open is about 60. *Five histories more, all with a very short way that turns little: four and one on all five.* So of thirteen histories with a sign the whole is the cheapest on five, four and one on eight, three and two on none.
 

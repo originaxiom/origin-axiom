@@ -32,7 +32,7 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 
 > **t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0.**
 
-*(On 1,420 such tables the middle one is off by one in a thousand, nine in ten by less than one in a hundred. It fails where B happens to be small.)*
+*(On 1,420 such tables the middle one is off by one in a thousand, nine in ten by 1.1 in a hundred at the most. It fails where B happens to be small.)*
 
 **What the plain theory has and what is ours.** In plain SU(5) each partner weighs the same, l = m, and both terms are nothing: *it says nothing of the shares.* Ours lets the partners differ, and says two things:
 
@@ -118,7 +118,7 @@ Matter anticommutes. *So a term that joins two tens has to change its sign in th
 
 *Then no phase has to be put in.* It comes out, and neither the force nor the history undoes it. What follows for d, e and u alike, to first order in what gives mass:
 
-1. **the first at once,** and the heaviest d-kind and e-kind alike, but for rho;
+1. **the first at once,** and the heaviest d-kind and e-kind alike, but for rho; *(one and not two, since of the two pairs that the term could join only the step with the bendings has waves that overlap; the size with the bendings has none, and that is the corner of point 2)*
 2. **the second by the force once round the history,** and so m2 : l2 is a number of the history alone;
 3. **the third not at all,** *as long as the law has no differences.*
 
@@ -130,9 +130,11 @@ Matter anticommutes. *So a term that joins two tens has to change its sign in th
 - **What gives mass fills the corner of the second kind as well,** as large as the force does, strength for strength, and mostly against it. So m2 : l2 is a number of the history alone only while what gives mass is weak beside the force. *No new number comes in,* since its strength is the weight of the heaviest kinds, and the order stands.
 - **It holds if the three families are directions, and not if they are signs.** By signs nothing is there at once, or two kinds alike if what gives mass carries a sign of its own *and no direction. Never one* (row 2541).
 
-> *So:* if what gives mass is a letter as line 2 means it, one number of the law is left of four. Then one kind has its mass at once, one by going once round, and one only by going round and by two differences. *It costs one line and takes three numbers away.*
+- **It needs a second premise, and the price had been counted without it** (Review 103, a reader who had been asked to break it; main): *that the law turns space and label each by itself,* and that the direction of what gives mass is one of the label. With it there is one term, 1/2 with 3/2. If the law may join label with space there are five, and two of them join a label with its like; then nothing is light by itself (`verification/change_of_places.py`; the SM seat had said it, M151). *The history carries both along by one and the same transport, so nothing on the page forbids that they are joined.*
 
-**What it costs:** one line. *(Here stood: or none, if line 3 is read of all that there is. It cannot be.)* It is the first thing here that takes numbers of the law away.
+> *So:* if what gives mass is a letter as line 2 means it, *and the law turns space and label each by itself,* one number of the law is left of four. Then one kind has its mass at once, one by going once round, and one only by going round and by two differences. *It costs two lines and takes three numbers away.*
+
+**What it costs:** two lines, the rule on the count and the premise on the turns. *(Here stood one line until Review 103.)* *(Here stood: or none, if line 3 is read of all that there is. It cannot be.)* It is the first thing here that takes numbers of the law away.
 
 **What stands against it.** The force would allow it to count. That the law hears no turn of the label by itself is used. That one term gives a whole sixteen its mass and makes the heaviest alike is old (Georgi; Fritzsch and Minkowski, 1975, from memory). **And the sentences of section 2 have no object then,** for there is nothing in the light pair to compare. *This one says much with little, so that whoever knows the old books can see through it; the seat has not worked out how it comes out, main neither, and nobody should before the author is asked.*
 

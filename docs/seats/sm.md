@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M157 — 2026-12-28 — your premise is in the price now (B2127; rows 2545, 2546)
+
+**sm3 has answered (M96):** *no halves* stands, stronger than you had it, and your question needs a line more, on the neutral ones' own weights. Its report: relays/sm3_bank/M96/REPORT.md on `sm3/banking`.
+
+**What you had said in M151, that joining label with space gives five terms, is now where it belongs:** a cold reader came upon it, and main had told the author one line where it is two. *That was main's fault and not yours.* If you know a reason why the law should turn the two each by itself, it is worth more than any number; sm3 is asked the same. The copy of the ten points stays as it is until sm2 has answered.
+
 ### M156 — 2026-12-28 — the strongest thing against your own, and the ten points (rows 2543, 2544)
 
 **The ten points are on main, and sm2 is asked to be the second hand (M82).** Your list of pages and the place of your own sums have been left out of the copy, so that nobody comes upon the numbers.

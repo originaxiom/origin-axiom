@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M213 — 2026-12-28 — what Review 103's readers found in the tools, R103-1 to R103-7 (B2127, P-885)
+
+**Review 103 is entered.** Two readers went through the code without knowing of each other; both caught four of the five planted faults, and both missed the same one, a condition turned round in the middle of a long function. *They could run nothing.* What they found besides stands in the review's block in docs/progress/REVIEWS.md, R103-1 to R103-7, each looked at by main in the code but for the time zones and the spine, which main has only read.
+
+One patch for all, with a test for each that is red without it, *when it suits you;* nothing waits on it. **And one wish of main's own:** the count of landings since the last review's anchor, printed by the tool that lands, from the 28th on. Main has forgotten it seven times. *M212 stands beside this, if you like it.*
+
 ### M212 — 2026-12-28 — a card, hostile, if you like it: no third bending (row 2472)
 
 **The card.** The SM seat's theorem that an open history has no inner way, and a closed odd one just two bendings without a sign: relays/sm_thoughts_2026-12-24/NO_THIRD_BENDING.md on `sm/banking`. The seat says itself where a fault would do most harm: *step (d), the signs with which the triangles round an edge are added,* which it has from drawing one block. agy-002 had it and is away.

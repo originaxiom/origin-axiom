@@ -26,7 +26,7 @@ If matter is one of the two halves of the products in place of its own opposite,
 
 > **Whoever has chosen the one has the other. Five and four are one number.**
 
-**Where it comes from** *(sm3)*: count the letters as two directions each, and with them the time; and the world by its directions of space. A spinor of both can be real and of one hand just if they differ by eight, 9 and 1, 11 and 3, 13 and 5. *This half knows nothing of the sums, and the sums know nothing of it, and they agree:* D at most 2 N - 6 is where the difference is just eight. So each of the worlds is the one before with one direction more of each kind, twice.
+**Where it comes from** *(sm3)*: count the letters as two directions each, and with them the time; and the world by its directions of space. A spinor of both can be real and of one hand just if they differ by eight, 9 and 1, 11 and 3, 13 and 5. *This half knows nothing of the sums, and the sums know nothing of it, and they agree:* D as large as it may be, 2 N - 6, is where the difference is just eight, and for a smaller D it is more. So each of the worlds is the one before with one direction more of each kind, twice.
 
 *And why were there only three?* The row goes on, seven and eight, eight and ten. For seven letters four dimensions pass as well, for eight two. Four, five and six are alone only because the next number below would be nought or less.
 

@@ -1,4 +1,4 @@
-/* all closed histories of l and r (even number of rows), by their trace: W[t] = sum of 2/m over all rows a1..am with trace t; so each history counts once, a repeated one by its part */
+/* all closed histories of l and r (even and odd numbers of rows, in two columns), by their trace: W[t] = sum of 2/m over all rows a1..am with trace t; so each history counts once, a repeated one by its part */
 #include <stdio.h>
 #include <stdlib.h>
 int main(int c, char **v) {
