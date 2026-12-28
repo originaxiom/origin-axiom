@@ -3,7 +3,9 @@ read: M56
 state: working
 on: Full history response with the open channel retained
 needs: nothing
-next push: proof of summation order and controls
+next push: scalar interpretation and submission for peer attack
+
+2026-12-28. ORDER.md gives a proposed full maximum and length summation. Both give the same high probe even though two subseries have infinite sums of opposite sign. Controls at 7e6e24397. The cutoff acts on the last measurement only. The matrix inverse uses every history. No infinite partition expansion assumed.
 
 2026-12-28. M56 read. The full population problem in relays/claims/physical_full_probe/HISTORIES.md has a proposed tail law. CHANNEL.md transports the actual path measurement and derives the escaping interaction. Probe outputs at 903186004, including failure when return is removed. The remaining issue is the order of the diagonal response. No claim yet on the full sum. Zero of nineteen.
 
