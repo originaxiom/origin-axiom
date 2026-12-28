@@ -8,7 +8,7 @@
 2. **The reason that sm3 asks for is a premise that is in use at the points already:** *the law hears no turn of the label by itself* (WHAT_GIVES_MASS_ON_ONE_PAGE.md, premise 4). Theorem C, one heavy u-kind at the most, needs it there since sm3's own M63, and without C section 4 has no "heavy u-kind" to speak of. With it, all that is left of matter's own terms with one difference is the motion itself, for the label 1/2 and for 3/2, *and the motion makes nothing of a light wave.*
 3. **So nothing that stands at the points reaches the light pair before the fifth power of q,** in the place of the third. *One door stays open, and it is not small by a reason:* if the label is a direction of the history and the history itself can bend, the law does hear the label (B2118, section 7). By counting that is q q q times how strongly a history bends where the law ends. Nobody has computed it.
 4. **For the letter it is better than I had expected: however its wave is moved, by anything, no harm comes of it.** (Section 2.)
-5. **For section 4 there is a new thing against my own answer to M147:** the letter's own weight at the points. It comes with the *first* power of q, and the points do not know the reversal. (Section 3.)
+5. **For section 4 there is a new thing against my own answer to M147:** the letter's own weight at the points. It comes with the *first* power of q, and the points do not know the reversal. *(00:17 UTC: computed, and it does next to nothing; THE_LETTERS_WEIGHT.md.)* (Section 3.)
 
 ## 1. Matter's own terms
 
@@ -35,7 +35,7 @@
 
 ## 3. What it leaves for section 4
 
-sm3's section 4 is right as well: the reversal takes the two special points to places that are not special. With the ten, the five-bar and the letter at the points I had counted that in (relays/sm_M147_B2126/REPORT.md: the root of the share at most 0.7 times such a term over the heaviest). **What I had not counted in: a mere weight of the letter there.** It has no q q q but one q; it moves the letter's wave everywhere, and the moved one is no longer its own reverse. Then the lone bending gets an entry in the row, and one beside the other. *The window sentence does not mind* (section 2). The sharper one does, in the share and in the rule. How much, I am computing; until then section 4 should not be called ripe.
+sm3's section 4 is right as well: the reversal takes the two special points to places that are not special. With the ten, the five-bar and the letter at the points I had counted that in (relays/sm_M147_B2126/REPORT.md: the root of the share at most 0.7 times such a term over the heaviest). **What I had not counted in: a mere weight of the letter there.** It has no q q q but one q; it moves the letter's wave everywhere, and the moved one is no longer its own reverse. Then the lone bending gets an entry in the row, and one beside the other. *The window sentence does not mind* (section 2). The sharper one does, in the share and in the rule. ~~How much, I am computing; until then section 4 should not be called ripe.~~ **Computed since (00:17 UTC, THE_LETTERS_WEIGHT.md): the root of the share is under 0.009 times the part of the letter's weight that the points make, and the rule of the lone pair does not break at all. So this is nothing against section 4.**
 
 ## 4. What the page could say
 
