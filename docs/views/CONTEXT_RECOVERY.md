@@ -118,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 406 |
 | … OPEN | 71 |
 | … RETRACTED | 13 |
-| register points | 979 |
-| … “QUEUED” | 272 |
+| register points | 980 |
+| … “QUEUED” | 273 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2530 |
+| harvest rows (the last number) | 2532 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -148,8 +148,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 130)
 
+- **P-980** (LEAD, 2026-12-28) — “DOES THE CROWD OF ALL HISTORIES REMEMBER BEING TOUCHED? (docs/THE_PLAN.md, beside the three paths.) The physical seat has all closed histories at rest together, and how they answer one touch far up t…”
 - **P-979** (LEAD, 2026-12-28) — “WHY ARE THE LIGHT ONES LIGHT? (docs/THE_PLAN.md, the third path; row 2527.) The SM seat has four phases that would each keep the light pairs light, and picks none. *The author asked whether all could…”
 - **P-978** (LEAD, 2026-12-28) — “DOES WHAT HOLDS ALWAYS HOLD BY A CANCELLING? (docs/THE_PLAN.md, section 4.) Laid side by side: a crowd in which a meeting only costs tears its surface open (B2111) and one whose rings carry phases do…”
 - **P-977** (LEAD, 2026-12-28) — “WHICH OF THE FOURTEEN LINES FOLLOW FROM THE OTHERS? (docs/THE_PLAN.md, the second path.) The argument puts in fourteen lines where the plain theory with one force has nine. Go through them one by one…”
@@ -189,10 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-871** (LEAD, 2026-11-18) — “THE POINT'S PHASE AT LEVEL 5, AND NO PLACEMENT OF THE HIGGS ZERO CLOSES THE UP AND THE DOWN SECTOR TOGETHER (main, deciding on its own frame a statement of agy-exp's X-FOUNDATION-4 note; B1957's chec…”
 - **P-866** (LEAD, 2026-11-17) — “HYPOTHESES ON THE FLUX BIT AND ON THE COUPLINGS (main, at the author's word to break the two open items of B1952 down): (F-A) no flux is needed: the five are the five sheets of the figure-eight knot'…”
 - **P-863** (LEAD, 2026-11-17) — “THE DICTIONARY FROM THE WEIL REPRESENTATION'S CENTRE (the web seat's W-A1, recomputed on main, B1951): under one counted postulate D (the matter space is the exterior algebra of level 5's Weil space,…”
-- **P-862** (LEAD, 2026-11-15) — “THE GOAL, AT THE AUTHOR'S WORD (in plain words: set as the programme's goal): derive, without any selection, the relations among the Standard Model's parameters that hold in every allowed history, an…”
 
 ## The last landings (CHANGELOG)
 
+- “S312p ONE AT ONCE, ONE BY GOING ROUND, ONE NOT AT ALL (B2126; P-952, P-979, P-980) (2026-12-28)”
 - “S312o WHAT DO TWO AGREE ON? (B2126; P-952, P-976, P-979) (2026-12-28)”
 - “S312n WHY ARE THE LIGHT ONES LIGHT? (B2126; P-952, P-978) (2026-12-28)”
 - “S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312k NOT RIPE AS IT STANDS (B2126; P-952) (2026-12-27)”
 - “S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)”
 - “S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)”
-- “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-28, S312o).** **The first path has been turned** (docs/THE_PLAN.md): what somebody inside finds is as long as his own memory (sm3, row 2528), so main's first try fell; *what do two with unlike memories agree on?* **Why are the light ones light?** has a row of its own (P-979): being light needs no reason, being heavy does. All else that could blur the question to nature is closed on histories that are their own reverse (rows 2529, 2530). Out: the SM seat (M150), sm3 (M91), the closed line (M24), the advisor seat (M212). *Nobody has looked.* 0 of 19.”
+“LATEST (2026-12-28, S312p).** **One at once, one by the force once round, one not at all** (P-979; the SM seat, M150, row 2532): so it is for the d-, the e- and the u-kinds, with nothing put in but that the law has nothing for two of three families to begin with. For that a reason is wanted, and none is on the list. *What gives mass itself cannot do it without a number.* Not attacked. New: does the crowd of all histories remember being touched (P-980)? Out: sm3 (M91, what do two agree on), the closed line (M24), the advisor seat (M212). *Nobody has looked.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

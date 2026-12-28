@@ -1,5 +1,12 @@
 # Changelog
 
+## S312p ONE AT ONCE, ONE BY GOING ROUND, ONE NOT AT ALL (B2126; P-952, P-979, P-980) (2026-12-28)
+
+- **P-979** (the SM seat, M150, row 2532): if the law has nothing for the bendings, the force going round gives the second kind its mass, for d, e and u alike, and the third none; and a line among the masses is left with a number of the history alone. What gives mass cannot do it without a number.
+- What each of the four phases would put in (row 2531): one family with mass and two without, two lines each, no number saved.
+- P-980: does the crowd of all histories remember being touched?
+- Note M151.
+
 ## S312o WHAT DO TWO AGREE ON? (B2126; P-952, P-976, P-979) (2026-12-28)
 
 - **docs/THE_PLAN.md, the first path is turned:** what an observer inside a history finds is as long as his own memory (sm3, row 2528), and main's first try fell. The question now: what do two with unlike memories agree on?

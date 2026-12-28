@@ -66,14 +66,15 @@ The full theory: what there is, how it changes, how large things are, gravity an
 - *It fails* if a whole pass takes away none. **Then we say in the first line of the argument that it tells the known theory in other words and does not explain it.**
 
 **Third: why are the light ones light (P-979)? And only then one question to nature (P-952).** Four protections have been named that would each keep some of them light (row 2527). *The author asked whether all could stand at once.* Then nothing has a mass at all, and that is what our argument says in its pure form. **So being light needs no reason, and being heavy does.** *A thought:* the law gives the light pairs nothing to begin with, and all they have comes by what gives mass going once round the history. For the three u-kinds that order is on record already, one at once, one by going round, one not at all (row 2471).
-- *It gains something* if the light pairs come out by going round, with no number put in.
-- *It fails* if a law that begins with nothing there does not leave them light, or needs a number to do so.
+- **Tried the same night (the SM seat, row 2532), and half of it holds.** *What gives mass* makes something at one place already, by the third power of the shortest length: there a number comes in, and that road is closed. **But the force going round makes it at no one place:** then of the d-kinds, of the e-kinds and of the u-kinds one has its mass at once, one by the force once round, one not at all, *with nothing put in but that the law has nothing there to begin with.* For that it takes a reason, and none is on our list.
+- *It gains something* if a reason for the empty place is found among the lines that we have.
+- *It fails* if every such reason costs more lines than it explains. (The four that are known cost two lines each and save no number, row 2531.)
 - The question to nature, the relation among the masses (B2126), **waits for this.** All else that could blur it is closed on histories that are their own reverse (row 2529). When it is ripe, what counts as a yes and as a no is written and sealed; then two who have not built it attack it; **then the author is asked. Nobody looks before.**
 - *It fails* where neither light pair keeps the old rule.
 
-**Beside all three, inside the argument: are the three families directions or signs?** (line 10). We had left both standing. *It decides whether the families mix (B2118), whether an add can cost a minus (row 2506), and which half of a family a turning place leaves (row 2504).* Whoever finds a fourth thing that hangs on it writes it here.
+**Beside all three, inside the argument: are the three families directions or signs?** (line 10). We had left both standing. *It decides whether the families mix (B2118), whether an add can cost a minus (row 2506), and which half of a family a turning place leaves (row 2504). And only if they are directions do they fall into one and two, so that one family may be heavy and two not (row 2531).* Whoever finds a fourth thing that hangs on it writes it here.
 
-*And beside them:* what the whole measure of histories does when it is touched at one place (the physical seat), which is the door to gravity.
+*And beside them:* what the whole measure of histories does when it is touched at one place (the physical seat), which is the door to gravity. *And touched twice: does it answer the second touch otherwise than the first?* Then it would remember, and not only come to rest (P-980).
 
 ## 6. What we leave
 
@@ -100,3 +101,5 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-28 | what only adds up runs away, what holds does so by a cancelling (P-978) | **a thought,** with one case against it |
 | 2026-12-28 | why are the light ones light? It came up on the way to another question (row 2527) | a question |
 | 2026-12-28 | being light needs no reason, being heavy does; all protections at once leave nothing a mass (P-979) | **a thought** |
+| 2026-12-28 | one at once, one by the force once round, one not at all, for all three kinds of matter with charge (row 2532) | reckoned by one seat, **not attacked** |
+| 2026-12-28 | does the crowd of all histories remember being touched? (P-980) | a question |

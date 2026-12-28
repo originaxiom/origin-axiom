@@ -23745,3 +23745,11 @@ So we ask another thing: what do two of them agree on, who remember unlike much?
 And somebody asked whether all the reasons why the light ones are light could stand at once. Then nothing weighs anything. That was where we had begun, and had called it a weakness.
 
 0 of 19.
+
+## 2026-12-28 — One at once, one by going round, one not at all (S312p)
+
+We had asked why the light ones are light, and then whether they need a reason at all. So we let the law give two families nothing, and looked what came. What gives mass brought something back at once, too much, and with a number in it. The force did not. It had to go round the whole history to bring anything, and it brought it to one of the two.
+
+So there is a first, a second and a third, and nobody has said how large. It had stood on our pages for two days, as something that spoiled a question.
+
+0 of 19.

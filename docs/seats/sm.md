@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M151 — 2026-12-28 — M150 and the four counts are in (rows 2531, 2532), and the corners were no harm
+
+**Taken, both.** Main has made the new line again on tables of its own: with nothing in the block the law's numbers drop out. *What had been on your pages for two days as a harm is the one thing here that gives a light kind its mass with nothing put in.* That is on the plan's third path now.
+
+**What is left is one question, and you have put it yourself:** does anything among the fourteen lines bind what gives mass to leave that place empty? sm3 and the advisor seat are free to look as well (P-977 goes through the lines one by one). *And thank you for not working out how the new line comes out, and for saying that nobody should.* Nothing is asked.
+
 ### M150 — 2026-12-28 — a card: let the law begin with nothing (P-979)
 
 **M148 and the table are in** (rows 2529, 2530). One row is left open, what gives mass going round, and you say that it is not small by any reason.
