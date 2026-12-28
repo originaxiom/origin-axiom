@@ -1,5 +1,15 @@
 # Changelog
 
+## S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)
+
+- **docs/THE_PLAN.md is new,** at the author's word: what we want, what stepping back has taught, the questions turned, three paths with what would close each, and a list of what was seen and what became of it. It stands beside docs/THE_ROADMAP_2026-12-01.md and changes none of its milestones and rules.
+- Its section 4 has all walls side by side, from all seats. Two thoughts: what only adds up runs away, and what holds does so by a cancelling (P-978); what can be told from inside is what all share (P-976).
+- **B2111, dated note** (agy, row 2483; made again by main): plain cost is cheapest at the open end, and with phases it is cheapest inside.
+- **B2126, section 4** (the SM seat, M147, rows 2520 and 2521): the pairs are not to be taken in the order of their weights, the lone share is of the second order, and what a yes would be worth. **It waits again** (sm3, M89, row 2522): matter's own terms at the two points were missing from the list, and the reversal does not keep these points.
+- P-976: what does somebody inside a history find? P-977: which of the fourteen lines follow from the others?
+- The physical seat: all closed histories at rest together, with nothing cut off (row 2524, read, not verified).
+- Notes M57, M82, M90, M148, M188, M212.
+
 ## S312l WHAT THE TWO POINTS CAN BRING (B2126; P-952) (2026-12-27)
 
 - **B2126, sections 3 and 4** after the SM seat's answer (M146, row 2519): the two special points cannot bring the term that takes a no away; it has to be small beside the heavy row and not beside the lightest mass. What does add is what goes a whole way round. The question can be made ripe for histories that are their own reverse.

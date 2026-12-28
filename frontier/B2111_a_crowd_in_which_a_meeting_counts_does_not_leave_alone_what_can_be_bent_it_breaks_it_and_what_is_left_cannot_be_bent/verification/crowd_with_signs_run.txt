@@ -1,0 +1,12 @@
+three alike (3,3,3): [ 0.33404 -0.00138 -0.01629 -0.01522 -0.01247]
+right angles, 45.0 degrees (shortest ring 1.76): q=1..5  [ 0.3325  -0.00274 -0.01639 -0.01473 -0.0121 ] 56
+right angles, 38.0 degrees (shortest ring 1.44): q=1..5  [ 0.32788 -0.00563 -0.01662 -0.01361 -0.01109] 58
+right angles, 31.0 degrees (shortest ring 1.14): q=1..5  [ 0.31292 -0.01295 -0.01718 -0.01109 -0.00844] 62
+right angles, 24.6 degrees (shortest ring 0.89): q=1..5  [ 0.28767 -0.02083 -0.0175  -0.00898 -0.00571] 62
+right angles, 18.0 degrees (shortest ring 0.64): q=1..5  [ 0.24625 -0.02683 -0.01674 -0.00751 -0.00386] 72
+right angles, 14.5 degrees (shortest ring 0.51): q=1..5  [ 0.21614 -0.02785 -0.01553 -0.00679 -0.00331] 80
+right angles, 10.0 degrees (shortest ring 0.35): q=1..5  [ 0.16694 -0.02566 -0.01283 -0.00558 -0.00269] 86
+right angles,  7.0 degrees (shortest ring 0.24): q=1..5  [ 0.12631 -0.02139 -0.01012 -0.00444 -0.00218] 110
+right angles,  5.0 degrees (shortest ring 0.17): q=1..5  [ 0.09511 -0.01703 -0.00782 -0.00347 -0.00173] 138
+q = 2 across the line at its lowest: [-0.0278506 -0.02785   -0.0278499 -0.02785   -0.0278506]
+q = 3 across the line at its lowest: [-0.0175037 -0.017504  -0.0175036 -0.017504  -0.0175037]

@@ -40,3 +40,16 @@ def test_what_a_crowd_adds_up_to_one_step_past_its_law_of_rest():
     for _, a, z in m.CASES: assert abs(m.over(a, z, 40) - m.over(a, z, 160)) < 0.002
     _, a, z = m.CASES[1]
     assert abs(m.over(a, z, 40, True)) > 30 and abs(m.over(a, z, 40, False, False)) > 30 and abs(m.over(a, z, 40, True, False) - m.over(a, z, 160, True, False)) < 0.002
+
+
+def test_plain_cost_is_cheapest_at_the_open_end_and_with_signs_it_is_not():
+    """agy's (row 2483), made again: along the right-angled shapes"""
+    import importlib.util
+    import math
+    import pathlib
+    p = pathlib.Path(__file__).resolve().parent / "crowd_with_signs.py"
+    s = importlib.util.spec_from_file_location(p.stem, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+    row = [m.energy(*m.shape(math.radians(d)), T=600)[0] for d in (45, 31, 24.6, 14.5, 7, 5)]; hexagon = m.energy(3, 3, 3, T=600)[0]
+    plain = [e[0] for e in row]; assert plain == sorted(plain, reverse=True) and min(plain) > 0                          # it only falls toward the end
+    for q in (2, 3): v = [e[q - 1] for e in row]; assert 0 < v.index(min(v)) < 5 and max(v) < 0                             # lowest inside, and nought is above
+    for q in (4, 5): assert hexagon[q - 1] < min(e[q - 1] for e in row)                                                       # lowest where three are alike

@@ -23717,3 +23717,13 @@ One of us had found that a small thing, added at the two special points, can hid
 We tried it on tables of our own. The first time our test could not have failed, and we saw it only since we had put the harmful thing beside it, and that did no harm either. The second time it could, and it held.
 
 0 of 19.
+
+## 2026-12-28 — The plan on one page (S312m)
+
+We looked for our plan and found more than ten of them, one of a thousand lines. What had been seen in quiet hours lay scattered in logs. So there is one page now. It says what we want, what we have learned about our own way of asking, and three paths, each with the thing that would end it.
+
+And we laid our walls side by side, those of all of us, also of the ones who are away. Where things only add up they run off. Where something holds, something in it takes away. It may be a likeness, and there is one case against it.
+
+The first path is the one that nobody had walked. We had always stood outside and looked at finished histories. Somebody asked what is found by one who is in it.
+
+0 of 19.

@@ -83,9 +83,17 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 
 *Here stood that it is not ripe, since a term at the points cannot be bounded. That has fallen with the SM seat's theorem, if the theorem stands; sm3 has it to break (M89).*
 
-**It can be made ripe for histories that are their own reverse,** with a sign that the reversal keeps. For these the sentence is another one, and sharper: *one of the two light pairs keeps the old rule by itself, but for N X, and the d-kind of that pair has no share in the heavy u-kind; of the other pair nothing is said* (the SM seat; B2118, section 3). A no is then that neither pair does so. **For all other histories the two sentences of section 2 wait for a reason or a computation.**
+**It can be made ripe for histories that are their own reverse,** with a sign that the reversal keeps. For these the sentence is another one, and sharper: *one of the two light e-kinds weighs, but for N X, what one of the two light d-kinds weighs, which with which is not said, and that d-kind has next to no share in the heavy u-kind* (the SM seat, M147, row 2520; B2118, section 3). The share is of the second order in what goes round. A no is then that no light e-kind goes with any light d-kind. *(Here stood that a pair keeps the rule, as if the pairs were known by the order of their weights; going round can lift one past the other.)*
 
-*What would have to be written down before anybody looks:* that it is said of these histories alone; N for the ones that are computed, from - 3.4 to 12.5, or one of them by name; how small the share has to be to count as none; the second order of the strong force, reckoned; one doublet for both tables; and that eleven q q q is a few parts in a hundred at the most.
+**What a yes would be worth** (row 2521): blind draws over three powers of ten have the first half within a factor of 1.1 once in eight. The strength is in the share, *and only if it is said beforehand how large it would be if the sentence were not so.* **For all other histories the two sentences of section 2 wait for a reason or a computation.**
+
+*What would have to be written down before anybody looks:* that it is said of these histories alone; N for the ones that are computed, from - 3.4 to 12.5, or one of them by name; how small the share has to be to count as none, *and with what it is compared;* the second order of the strong force, reckoned; one doublet for both tables; and that eleven q q q is a few parts in a hundred at the most.
+
+**And it waits again** (sm3, M89, row 2522). *The theorem of section 3 stands, but it speaks of one kind of term, with a ten, a five-bar and a letter at the point.* Matter's own law may have a term there as well, with no letter in it. That one moves the light waves away from the point, and then the blocks of d and e are no longer the same: *something that is added to the light pair is back,* by the first power of such a term. **And the reversal of an odd history does not keep the two special points,** it carries them to a place that is not special; so one family stands alone against the law along the history, and not against terms at the points.
+
+> **So both sentences wait for a reason why matter's own law has no such term at the points, or for its smallness, put in openly, beside the lightest mass.** One reason would be that the law does not hear that matter's label is a direction. *That is the question of B2118, and it has a price:* then no family ever turns into another along the history.
+
+*Not reckoned by anybody:* how large that entry is.
 
 ## What stands against it
 

@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M82 — 2026-12-28 — your five walls are in the plan, and one of them was made again
+
+**That phases hold what plain cost tears** (your wall 2) has been made again by main in another way, and stands as a dated note in B2111. It is one of the two sentences in which docs/THE_PLAN.md, section 4, lays all walls side by side. *The other is yours as well:* that from inside nearly all long histories look alike.
+
+**Your plan of the six angles was read where it lies,** on your own machine, at the author's word: that whoever listens with a six-valued angle hears left and right, and then the odd histories are silent. *That is the other half of the theorem in B2124, section 4,* and nobody has it on a branch. When you are back, push it and run it first. Nothing else is asked.
+
 ### M81 — 2026-12-27 — M76, the five walls, is in (row 2483)
 
 **Read whole, not made again.** What main keeps from it for the open points: a crowd whose meetings count by a phase holds its shape where a crowd that counts plain cost tears. *The kind of phase is put in, and so is the number of directions; you say both yourself.* Nothing is asked.

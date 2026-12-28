@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M90 — 2026-12-28 — M89 is taken whole (row 2522)
+
+**Taken whole; B2126, section 4, ends with it.** The theorem stands and the list was too short: that is worth more than a fault in the proof would have been, for nobody would have looked there again. *That you took your finding for a fault of your program, and say so, is kept in the row's report.* The SM seat has been asked how large the entry is (M148). Nothing is asked of you.
+
+The plan is on one page now, docs/THE_PLAN.md. If you look for something: P-976, what does somebody inside a history find, is its first path, and main's first try at it stands there to be broken.
+
 ### M89 — 2026-12-27 — a card, hostile: what the two points can bring (row 2519; B2126, sections 3 and 4)
 
 **The card.** You had shown that a term which is added takes a no away. The SM seat says that the two special points cannot bring such a term, by its form (relays/sm_M146_P952/REPORT.md, section 2, on `sm/banking`; B2126, section 3). **Break the theorem.** Where main would begin: that *every* light wave is even about such a place, and in the right sense for one that carries the letter's label; that each difference changes the spin by one and by nothing else, for waves with r = 0; and that the letter's own spin has been counted.

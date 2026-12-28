@@ -92,6 +92,12 @@ The surface with a hole and three points where it is folded, three times over th
 2. For this line: three ticks have three lengths that can be bent, and an evenly curved history has none (B2080). Whether what goes round there does the same to the three lengths is asked (P-964). *[2026-12-26: sm3 has laid the two side by side (M67, row 2406). In the main thing it does: what can be bent does not stay, and in both a short way counts for more than a long one. But there it is settled which of the three grows, by the axis and by the turn of space; it ends with one long step and two short ones, of whose two ratios one comes to rest, at 5.4 to 1; and more matter would turn it round. A likeness of shape, and no theorem that joins the two.]*
 3. *It is known in books as a trouble* that what can be bent does not stay where one wants it, if anything pushes. Here it is no trouble. It is how the free numbers go.
 
+## Dated note, 2026-12-28: if a meeting counts with a sign
+
+*agy's (row 2483), made again by main in another way.* Let every simple ring weigh e to the minus its length, and let a pair count how often it meets. **As plain cost that is cheapest at the open end,** and nothing holds a shape. Now let each ring carry a phase by what it goes round, a ring of q phases, and take the mean over all of them: a pair that is alike counts one, any other - 1/(q q - 1). **Then it is cheapest inside:** for q = 2 and 3 on a surface with right angles, for 4 and 5 where three are alike (`verification/crowd_with_signs.py`). For q = 2 hardly anything holds it across that line.
+
+*What is put in:* the phases, and which q. *And the weights are kept fixed here,* so that this is what the cost does and not yet a crowd that has found its own rest.
+
 ## Dated note, 2026-12-27: what comes one step after the law of rest
 
 *The physical seat's (row 2512), made again by main in another way.* The law of rest is what a crowd does when it is large. One step further there is a number that does not grow with the crowd. Let there be finitely many kinds, N large, and a cost A/N for each meeting **of two different rings,** two of one kind among them; x the numbers at rest and T = root x A root x. Then the logarithm of all that is added up is

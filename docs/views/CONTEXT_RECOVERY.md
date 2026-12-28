@@ -13,6 +13,7 @@
 
 **Where we are: 0 of 19 derived.** Structure is within reach; sizes are not, because nothing on the record fixes a size.
 The whole argument for the structure, with every line that it rests on and where it is weak, is on one page: `docs/THE_ARGUMENT.md`.
+**The plan is on one page too: `docs/THE_PLAN.md`,** with three paths, what would close each, and what stepping back has taught.
 
 **The direction (the author, 2026-12-24): no knot is chosen.** Start from what interacts, the two records and the moves, and listen to
 what they leave standing. A knot is a closed run of moves: a history, not a thing to pick; a wider list of knots would be one more
@@ -117,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 406 |
 | … OPEN | 71 |
 | … RETRACTED | 13 |
-| register points | 975 |
-| … “QUEUED” | 268 |
+| register points | 978 |
+| … “QUEUED” | 271 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2519 |
+| harvest rows (the last number) | 2524 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -147,8 +148,11 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 125)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
 
+- **P-978** (LEAD, 2026-12-28) — “DOES WHAT HOLDS ALWAYS HOLD BY A CANCELLING? (docs/THE_PLAN.md, section 4.) Laid side by side: a crowd in which a meeting only costs tears its surface open (B2111) and one whose rings carry phases do…”
+- **P-977** (LEAD, 2026-12-28) — “WHICH OF THE FOURTEEN LINES FOLLOW FROM THE OTHERS? (docs/THE_PLAN.md, the second path.) The argument puts in fourteen lines where the plain theory with one force has nine. Go through them one by one…”
+- **P-976** (LEAD, 2026-12-28) — “WHAT DOES SOMEBODY INSIDE A HISTORY FIND? (docs/THE_PLAN.md, the first path; weak place 10.) A closed history is what is seen from outside; the next letter is all that is seen from inside. *Does an o…”
 - **P-975** (LEAD, 2026-12-27) — “IS IT ENOUGH IF A HISTORY COMES BACK NEARLY? (The closed line, A_SECOND_STEP_BACK, row 2493.) Everything that the argument counts is there because a history closes (line 8), and that it closes is put…”
 - **P-974** (LEAD, 2026-12-27) — “DO THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS? (B2124.) If every closed history happens and nothing is made least, what cannot cancel are the tones of the surface. The histories with an odd…”
 - **P-973** (LEAD, 2026-12-27) — “WHICH LETTER COMES NEXT? (sm3, before the wall, row 2448.) *Somebody in the middle of a history would not ask which history it is. He would ask which letter comes next.* Everybody who has been asked…”
@@ -186,12 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-863** (LEAD, 2026-11-17) — “THE DICTIONARY FROM THE WEIL REPRESENTATION'S CENTRE (the web seat's W-A1, recomputed on main, B1951): under one counted postulate D (the matter space is the exterior algebra of level 5's Weil space,…”
 - **P-862** (LEAD, 2026-11-15) — “THE GOAL, AT THE AUTHOR'S WORD (in plain words: set as the programme's goal): derive, without any selection, the relations among the Standard Model's parameters that hold in every allowed history, an…”
 - **P-854** (LEAD, 2026-11-14) — “THE DICTIONARY (WP-1.7; the sweep's S28): derive or price frame C's chosen joints S01 (the flat bundle), C06 (the channel weight), C07 (H = I), C08 (one coupling) and C09 (tree level), each with its…”
-- **P-847** (LEAD, 2026-11-14) — “THE HIGGS READING IS AN INDEPENDENT BIT OF THE READ-OUT (main, after B1927 and B1928): of B1724's covariant readings, S* does not repeat along a thread (B1922) and is out; S and S~ both repeat, and t…”
-- **P-846** (LEAD, 2026-11-13) — “THE ONE-TICK OBJECT AND THE FOUNDATIONAL SYSTEM (the author's thread of the evening, after the SM seat's and the agy lane's readings, which he relayed; entered in plain words: the web seat makes this…”
-- **P-845** (LEAD, 2026-11-13) — “THE WEAVE'S MEASURE OVER THREADS (B1923, from the walls of B1868 and P-720 read with B1922): no point of the modulus carries weight, and the frame is canonical as an average along a thread at its own…”
 
 ## The last landings (CHANGELOG)
 
+- “S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)”
 - “S312l WHAT THE TWO POINTS CAN BRING (B2126; P-952) (2026-12-27)”
 - “S312k NOT RIPE AS IT STANDS (B2126; P-952) (2026-12-27)”
 - “S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)”
@@ -199,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
 - “S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)”
 - “S312f THAT A HISTORY CLOSES IS PUT IN (B2125; P-952, P-975) (2026-12-27)”
-- “S312e THEY ARE ALIKE IN EVERY HISTORY (B2124; P-318, P-334, P-869, P-974, P-975) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-27, S312l).** **The question to nature can be made ripe after all, for histories that are their own reverse** (P-952, B2126): the two special points cannot bring the term that takes a no away (the SM seat, M146, row 2519; made again by main on random tables). sm3 has the theorem to break (M89). What does add is what goes a whole way round, harmless there and unknown elsewhere. *Nobody has looked, and no look is approved.* 0 of 19.”
+“LATEST (2026-12-28, S312m).** **The plan is on one page: `docs/THE_PLAN.md`,** written at the author's word after stepping back. Three paths in this order: the view from inside (P-976), fewer lines (P-977), one question to nature (P-952); each with what would close it; and all walls side by side, from every seat, those of agy, agy-exp and agy-002 read on their own machines as well. *What only adds up runs away, and what holds does so by a cancelling* is a thought of it (P-978). It stands beside the roadmap of 2026-12-01 and changes none of it. The question to nature has a cleaner form (rows 2520, 2521) **and waits again:** matter's own terms at the two points were missing from the list (sm3…”
 
 ## Completeness (nothing skipped silently)
 

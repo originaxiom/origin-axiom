@@ -40,6 +40,8 @@ and registered. A join that does not hold is worse than one not made: each must 
 on a frame, what that frame provably cannot produce is checked against the target (the archive, "The rule of no drift"
 and "The thesis, and the discipline it needs").
 
+**The order of work today** is on one page, with three paths and what would close each: `docs/THE_PLAN.md` (2026-12-28).
+
 ## Where it stands
 
 The current state, the order of work and the open questions are kept in the working record: `docs/CAMPAIGN_STATUS.md`
