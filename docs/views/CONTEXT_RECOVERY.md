@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2548 |
+| harvest rows (the last number) | 2550 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312x RELATIONS STAND, NUMBERS FALL (B2126; P-952, P-977, P-979) (2026-12-28)”
 - “S312w THE LAW IS ALIKE IN ALL DIRECTIONS (B2126; P-977, P-979) (2026-12-28)”
 - “S312v REVIEW 103 IS ENTERED (B2127; P-952, P-977, P-979) (2026-12-28)”
 - “S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312s IT STANDS, AND NARROWER (B2126; P-976, P-977, P-979) (2026-12-28)”
 - “S312r IT DOES NOT COUNT (B2126; P-952, P-977, P-979) (2026-12-28)”
 - “S312q A CORRECTION, AND WHAT TWO AGREE ON (B2126; P-952, P-976, P-979) (2026-12-28)”
-- “S312p ONE AT ONCE, ONE BY GOING ROUND, ONE NOT AT ALL (B2126; P-952, P-979, P-980) (2026-12-28)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-28, S312w).** **The second line of P-979 has a reason, found by two seats on one morning, each alone** (rows 2547, 2548; the core made again by main): if the law is alike in all seven directions, it turns space and label each by itself. *That line was on no list of ours and carries every mass and turning that has been reckoned on a curved history.* To be broken by sm3 (M98); one place where the two seats do not agree is asked of both. Awaited besides: sm2 (M82), the closed line (M24), the builder (M212, M213). *Nobody has looked.* 0 of 19.”
+“LATEST (2026-12-28, S312x).** **The long relation holds for every law of motion along the history** (sm3's theorem, M98, row 2549; made again by main; on real waves by the SM seat, row 2550), *and needs neither line of P-979.* The reason for the second of these lines costs a line itself, so that P-979 stays at two and is no gain yet by the plan's own mark. Awaited: sm2 (M82), the closed line (M24), the builder (M212, M213). *Nobody has looked.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

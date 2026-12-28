@@ -1,5 +1,11 @@
 # Changelog
 
+## S312x RELATIONS STAND, NUMBERS FALL (B2126; P-952, P-977, P-979) (2026-12-28)
+
+- **A theorem (sm3, M98, row 2549; made again by main, `any_motion.py`):** along an evenly curved history the same waves are light for every law of motion, so the long relation of B2126 needs neither line of P-979.
+- **Corrected:** the reason for the second line of P-979 costs a line itself, or a force more; P-979 stays at two lines. S312w had said too widely that every mass and turning rests on that line.
+- The SM seat's M158 (row 2550). Notes M99, M159.
+
 ## S312w THE LAW IS ALIKE IN ALL DIRECTIONS (B2126; P-977, P-979) (2026-12-28)
 
 - **A reason for the second line of P-979** (sm3, M97, row 2547; the SM seat, M157, row 2548): if the law is alike in all seven directions, it turns space and label each by itself. `alike_in_all.py` in B2126. The line was missing from our lists, and every mass and turning on a curved history rests on it.

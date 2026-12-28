@@ -23809,3 +23809,11 @@ A stranger had said that a direction of the history alone is no direction of the
 And with that we saw what we had been standing on for two days without having written it down. It is a good floor, and others stand on it as well. It is still a floor that has to be named.
 
 0 of 19.
+
+## 2026-12-28 — Relations stand, numbers fall (S312x)
+
+We had found a floor in the morning and were glad of it. By noon we knew that it has to be paid for like everything else. But whoever went down to look at it came back with something that we had not asked for: the oldest thing we have about the masses needs no floor of that kind at all.
+
+It has happened several times now that what we wanted got dearer and what we had got firmer.
+
+0 of 19.
