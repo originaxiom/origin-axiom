@@ -1,0 +1,67 @@
+FFFFF      sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFL     sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFL     sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLFLFL     sign 00   1: 0 and 0   2: 2 and 0   3: 1 and 4   4: 4 and 0
+FLFLFL     sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFFF    sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFLL    sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFLFL    sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFLFL    sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFLFL    sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFLFL    sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFFL    sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLFLFLL    sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFFFL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFFFL   sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFLLL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFFLLL   sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFLLFL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFLLFL   sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFFLL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFLFFLL   sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFLFL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFLFL   sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLLFFL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFLLFFL   sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFLFFLFL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFLFFLFL   sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLFLFLLL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLFLFLLL   sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLFLLFLL   sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 5 and 1
+FLFLLFLL   sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFFFFF  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFFFFFF  sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFFFFF  sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFFFFF  sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFFFLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFFFLFL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFFLLLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFLFLLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFLFLLL  sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFLFLLL  sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFLFLLL  sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFLLFLL  sign 00   1: 0 and 0   2: 2 and 0   3: 1 and 4   4: 4 and 0
+FFFFLLLFL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFFLLLFL  sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFLLLFL  sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFFLLLFL  sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFFLLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFFLFLFLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFLFLL  sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFLFLL  sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFFLFLFLL  sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: not clear
+FFFLFLLFL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFLFFLFLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFLFFLLFL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FFLFLFFLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FFLFLFFLL  sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: not clear
+FFLFLFFLL  sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: not clear
+FFLFLFFLL  sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: not clear
+FLFLFLLLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FLFLLFLLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FLFLLLFLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: not clear
+FLLFLLFLL  sign 00   1: 0 and 0   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLLFLLFLL  sign 01   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLLFLLFLL  sign 10   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+FLLFLLFLL  sign 11   1: 0 and 1   2: 2 and 0   3: 0 and 3   4: 4 and 0
+cases: 243 ; the net number is another one than s in 0 ; the least gap between what is counted and what is nought: 1e+02
