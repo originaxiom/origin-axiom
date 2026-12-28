@@ -1,0 +1,8 @@
+alike in all seven: 24 turns by all their commutators; the label's turns alone among them: yes
+   matter twice and what gives mass, letters alike, for matter of one hand: 1 {'1/2 with 1/2': 0, '3/2 with 3/2': 0, '1/2 with 3/2': 1}
+   matter's motion along the history: 2 {'1/2 to 1/2': 1, '3/2 to 3/2': 1, '1/2 to 3/2': 0, '3/2 to 1/2': 0}
+   what gives mass, two differences: 1 | with the force's field: 0 | the force by itself: 1
+only the history's turn, both together: 9 turns by all their commutators; the label's turns alone among them: NO
+   matter twice and what gives mass, letters alike, for matter of one hand: 5 {'1/2 with 1/2': 1, '3/2 with 3/2': 1, '1/2 with 3/2': 3}
+   matter's motion along the history: 13 {'1/2 to 1/2': 3, '3/2 to 3/2': 4, '1/2 to 3/2': 3, '3/2 to 1/2': 3}
+   what gives mass, two differences along the history: 3 | with the force's field: 1 | the force by itself: 4

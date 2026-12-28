@@ -1,0 +1,3 @@
+(a) from the 6 turns of space-time, by what they make with the others: 21 of 21
+(b) kinds of things up to size 1000: 28; with spin 0 alone in space-time: [1]; with spin 1/2 at the most and half-numbered: [8]; the next: [(7, 'spin 1'), (21, 'spin 1'), (27, 'spin 2'), (35, 'spin 1')]
+(c) the spin of seven directions with a true direction of all seven, 56 parts: by spin in space-time {'0.5': 32, '1.5': 24}
