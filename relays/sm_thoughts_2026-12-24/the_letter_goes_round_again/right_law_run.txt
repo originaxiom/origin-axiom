@@ -1,0 +1,15 @@
+1. two tens and a five: matter anticommutes, so the term changes its sign with the labels: 1/2 with 1/2 2e-16, 3/2 with 3/2 4e-16, 1/2 with 3/2 1.16
+2. once out and back, at one place: how large (over the law's own pieces)
+   between the legs, by the u-kinds' term, into (3/2,3/2): u u* y(3/2,3/2): 0.866
+   leg of the ten, 3/2 to 1/2 by a five-bar 1/2, then y(1/2,3/2), into (3/2,3/2): 1.0e-15
+   leg of the ten, 3/2 to 1/2 by a five-bar 3/2, then y(1/2,3/2), into (3/2,3/2): 7.9e-16
+   leg of the ten, 3/2 to 3/2 by a five-bar 1/2, then y(3/2,3/2), into (3/2,3/2): 1.5e+00
+   leg of the ten, 3/2 to 3/2 by a five-bar 3/2, then y(3/2,3/2), into (3/2,3/2): 1.5e+00
+   between the legs, by the u-kinds' term, into (3/2,1/2): u u* y(3/2,1/2): 0.433
+   between the legs, by the u-kinds' term, into (1/2,3/2): u u* y(1/2,3/2): 0.433
+3. the letter in the leg, doublet and triplet: ten of d 1, 1; five-bar of d 2, 2; ten of e 2, 0; five-bar of e 1, 3
+4. phases that the whole law keeps: 1
+   T: phases more than the whole law 1; forbids y(3/2,1/2), y(3/2,3/2) | as a sign: minus on ten 3/2, five-bar 1/2, five-bar 3/2, letter (count 9); minus on ten 1/2, letter (count 3) | as a phase its sums with the force never nothing
+   F: phases more than the whole law 1; forbids y(1/2,3/2), y(3/2,3/2) | as a sign: minus on five-bar 3/2 (count 2); minus on ten 1/2, ten 3/2, five-bar 1/2 (count 10) | as a phase its sums with the force never nothing
+   R: phases more than the whole law 1; forbids y(1/2,1/2), y(3/2,3/2) | as a sign: minus on ten 3/2, five-bar 3/2, letter (count 8); minus on ten 1/2, five-bar 1/2, letter (count 4) | as a phase its sums with the force never nothing
+   S: phases more than the whole law 2; forbids y(1/2,3/2), y(3/2,1/2), y(3/2,3/2) | as a sign: none | as a phase its sums with the force can be nothing: ten 1/2, -1/2; five-bar -1/2, 1; letter 0

@@ -1,0 +1,22 @@
+LFLFLFFF | straight back, largest over its error: 1.7; largest 0.0057 | the rest of the common phase: 2e-04
+   unlike, other-other by T [0.025, 0.05, 0.1, 0.2, 0.4]: -0.099(14)  -0.585(82)  -1.074(62)  -0.783(29)  -0.469(40) | summed -1.89 (0.08)
+   unlike, lone-lone   by T [0.025, 0.05, 0.1, 0.2, 0.4]: +0.060(8)  +0.306(48)  +0.542(37)  +0.508(43)  +0.269(29) | summed +1.05 (0.05)
+   unlike, other-lone  by T [0.025, 0.05, 0.1, 0.2, 0.4]: -0.003(14)  +0.091(60)  -0.041(133)  +0.080(45)  +0.060(47) | summed +0.11 (0.11)
+   unlike, lone-other  by T [0.025, 0.05, 0.1, 0.2, 0.4]: +0.005(7)  +0.013(30)  +0.024(47)  -0.018(16)  -0.039(15) | summed +0.00 (0.04)
+FFFFFL | straight back, largest over its error: 2.2; largest 0.0014 | the rest of the common phase: 2e-04
+   unlike, other-other by T [0.0125, 0.025, 0.05, 0.1, 0.2, 0.4]: -0.567(107)  -1.671(208)  -1.573(239)  -0.663(67)  -0.138(30)  -0.086(22) | summed -3.03 (0.23)
+   unlike, lone-lone   by T [0.0125, 0.025, 0.05, 0.1, 0.2, 0.4]: +0.009(1)  +0.016(6)  +0.018(13)  +0.098(25)  +0.141(19)  +0.083(16) | summed +0.22 (0.02)
+   unlike, other-lone  by T [0.0125, 0.025, 0.05, 0.1, 0.2, 0.4]: -0.002(2)  +0.004(6)  -0.006(13)  +0.013(17)  -0.030(41)  -0.015(15) | summed -0.02 (0.03)
+   unlike, lone-other  by T [0.0125, 0.025, 0.05, 0.1, 0.2, 0.4]: -0.003(8)  -0.007(17)  -0.007(24)  -0.010(13)  -0.010(10)  +0.005(9) | summed -0.02 (0.02)
+LFLFFFF | straight back, largest over its error: 3.2; largest 0.0012 | the rest of the common phase: 2e-04
+   unlike, other-other by T [0.025, 0.05, 0.1, 0.2, 0.4]: +0.020(10)  +0.079(21)  +0.177(19)  +0.154(10)  +0.103(11) | summed +0.33 (0.02)
+   unlike, lone-lone   by T [0.025, 0.05, 0.1, 0.2, 0.4]: +0.478(104)  +1.344(216)  +1.356(124)  +0.685(32)  +0.288(20) | summed +2.61 (0.18)
+   unlike, other-lone  by T [0.025, 0.05, 0.1, 0.2, 0.4]: +0.014(16)  +0.049(46)  +0.008(38)  +0.031(20)  +0.056(26) | summed +0.09 (0.04)
+   unlike, lone-other  by T [0.025, 0.05, 0.1, 0.2, 0.4]: +0.077(52)  -0.128(106)  +0.063(65)  -0.007(20)  -0.035(22) | summed -0.04 (0.09)
+the whole block, d: E- + E+ (A; B) - 2 [E- + E+ (B; A) turned]; e, turned and with a minus: E- + 3 E+ (A; B) - 2 [E- (B; A) turned]; summed over dT/T
+   LFLFLFFF  other-other d -2.83 (0.12)   e -0.94 (0.09)   e over d +0.33
+   LFLFLFFF  lone-lone   d +1.27 (0.07)   e +0.22 (0.08)   e over d +0.17
+   FFFFFL    other-other d +0.36 (0.32)   e +3.39 (0.23)   e over d +9.40
+   FFFFFL    lone-lone   d +0.06 (0.02)   e -0.16 (0.03)   e over d -2.85
+   LFLFFFF   other-other d +0.21 (0.02)   e -0.12 (0.03)   e over d -0.56
+   LFLFFFF   lone-lone   d -0.43 (0.21)   e -3.04 (0.16)   e over d +7.03
