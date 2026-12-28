@@ -2386,3 +2386,4 @@
 {"at": "2026-12-27T20:01:55Z", "blob": "6a0588d6688a02551fcd558ae5be065f1ef21738", "branch": "sm3/banking", "commit": "722b418f9f73919cbfbd6fd42fef9fda8d75bee8", "path": "relays/claims/banking/SEAL_Q0283.txt", "what": "seal"}
 {"at": "2026-12-28T10:50:46Z", "blob": "6982546a8c04d926fbe2f272944c9461e579345b", "branch": "sm2/banking", "commit": "c7ca31cbd9256bd162ffa39dce189ff943fec119", "path": "relays/claims/banking/EXPECT_Q0283.md", "what": "expect"}
 {"at": "2026-12-28T10:50:46Z", "blob": "24748f6435a0b187dc276f0f5bdb7cb58b03dc7f", "branch": "sm2/banking", "commit": "bfd719e882a5bf6301a26947ad892b9dbf189c71", "path": "relays/claims/banking/SEAL_Q0283.txt", "what": "seal"}
+{"at": "2026-12-28T11:14:12Z", "blob": "7cc48270d2dafe294bf1325887b8d9038f3f6a07", "branch": "sm3/banking", "commit": "7ba9fe4394062362b73c6fd797b2451dc56eac36", "path": "relays/claims/banking/VERDICT_Q0283.json", "what": "verdict"}
