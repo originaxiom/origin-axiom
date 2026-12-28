@@ -1,0 +1,18 @@
+by the share, 30 million exchanges; how often in a million exchanges (periods of up to 15 rows)
+memory | rows longer than it | odd closing once round | of these one row and an exchange | twice round | once, no sign kept | one | all three | twice, all three | even closing | letters for which an odd one lasts
+     4 |  262872.33 |  189779.20 |  176773.13 |   33067.33 |   88797.33 |  100981.87 |       0.00 |       0.00 |   60095.97 |  362602.87
+     8 |  151843.17 |   39569.50 |   32585.53 |    1922.60 |   16032.10 |   22086.17 |    1451.23 |      13.60 |   22654.10 |   90544.30
+    16 |   82337.13 |    5299.07 |    4454.37 |      56.50 |    2176.17 |    2938.37 |     184.53 |       0.47 |    3665.80 |   17548.50
+    32 |   42974.80 |     715.70 |     621.83 |       2.27 |     302.67 |     388.30 |      24.73 |       0.00 |     538.73 |    3839.60
+    64 |   21959.63 |      95.00 |      84.93 |       0.10 |      41.03 |      51.10 |       2.87 |       0.00 |      80.03 |     834.90
+   128 |   11103.53 |      12.67 |      11.50 |       0.00 |       5.50 |       6.90 |       0.27 |       0.00 |      11.03 |     196.47
+falls by the power (from one memory to the double): rows [0.79 0.88 0.94 0.97 0.98]  once [2.26 2.9  2.89 2.91 2.91]  twice [4.1  5.09 4.64 4.5   inf]  all three [-inf 2.98 2.9  3.11 3.43]
+   letters for which an odd one lasts [2.   2.37 2.19 2.2  2.09]
+how long the odd closing is that he finds, beside his memory (a tenth, the middle, nine tenths):
+     4   0.25 0.75 1.0   (5693376 found)
+     8   0.38 0.75 1.0   (1187085 found)
+    16   0.5 0.81 1.0   (158972 found)
+    32   0.56 0.88 1.0   (21471 found)
+    64   0.58 0.91 1.0   (2850 found)
+   128   0.62 0.92 1.0   (380 found)
+rows fall like 1/m, odd closings like 1/m^3 in number and 1/m^2 in time, and those with three signs are a small part: True
