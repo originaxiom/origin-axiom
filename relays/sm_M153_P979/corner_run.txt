@@ -1,0 +1,23 @@
+== LFLFLFFF, 01
+   d: the force 6.28 X | along it, of the strength over 16 pi pi: u -3.113 (0.098)  y -8.860 (0.115)  n -0.761 (0.025) | across it: 0.060  0.000  0.040
+   e: the force 13.14 X | along it, of the strength over 16 pi pi: u -2.284 (0.076)  y -11.839 (0.133)  n +1.389 (0.044) | across it: 0.108  0.029  0.047
+   u: the force 10.80 X | along it, of the strength over 16 pi pi: u -10.349 (0.123)  y -2.384 (0.118) | across it: 0.006  0.080
+   light block, turned space: unlike other-other -1.33, lone-lone +0.68, off 0.05 (settings 0.04) | whole block of d -1.77 +0.52, of e -0.44 -0.16
+== FFFFFL, 11
+   d: the force 3.10 X | along it, of the strength over 16 pi pi: u -15.663 (0.550)  y -1.894 (0.063)  n +6.052 (0.313) | across it: 2.748  0.548  0.228
+   e: the force 9.85 X | along it, of the strength over 16 pi pi: u +17.974 (0.938)  y -45.566 (0.892)  n +15.891 (0.572) | across it: 2.656  0.169  1.663
+   u: the force 7.49 X | along it, of the strength over 16 pi pi: u -23.684 (0.445)  y +12.046 (0.660) | across it: 0.768  0.915
+   light block, turned space: unlike other-other -1.78, lone-lone +0.13, off 0.12 (settings 0.10) | whole block of d -0.11 -0.04, of e +1.67 -0.17
+== LFLFFFF, 11
+   d: the force 0.21 X | along it, of the strength over 16 pi pi: u -1.774 (0.180)  y -0.231 (0.029)  n -0.359 (0.105) | across it: 2.072  0.209  0.591
+   e: the force 0.13 X | along it, of the strength over 16 pi pi: u +1.886 (0.316)  y +3.655 (0.196)  n -2.414 (0.170) | across it: 0.864  2.708  1.557
+   u: the force 0.42 X | along it, of the strength over 16 pi pi: u -2.236 (0.096)  y -1.076 (0.240) | across it: 0.951  0.743
+   light block, turned space: unlike other-other +0.22, lone-lone +1.49, off 0.05 (settings 0.05) | whole block of d +0.10 -0.50, of e -0.13 -1.99
+== LFLFFFF, 01
+   d: the force 2.06 X | along it, of the strength over 16 pi pi: u -3.229 (0.120)  y -1.701 (0.208)  n +0.821 (0.126) | across it: 0.291  0.226  0.737
+   e: the force 7.09 X | along it, of the strength over 16 pi pi: u +2.714 (0.377)  y -9.509 (0.182)  n +2.868 (0.132) | across it: 1.897  0.646  0.800
+   u: the force 4.84 X | along it, of the strength over 16 pi pi: u -5.604 (0.167)  y +1.598 (0.317) | across it: 0.270  1.283
+== LLFLFFFF, 01
+   d: the force 2.76 X | along it, of the strength over 16 pi pi: u -1.702 (0.593)  y -2.356 (1.548)  n -0.072 (0.349) | across it: 0.103  0.476  0.641
+   e: the force 7.41 X | along it, of the strength over 16 pi pi: u -0.041 (1.046)  y -5.446 (1.204)  n +1.484 (0.249) | across it: 1.935  0.061  0.286
+   u: the force 5.65 X | along it, of the strength over 16 pi pi: u -3.884 (1.376)  y -0.174 (1.117) | across it: 0.174  1.270

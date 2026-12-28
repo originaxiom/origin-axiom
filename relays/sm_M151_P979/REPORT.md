@@ -60,7 +60,7 @@
 1. *Nobody has shown that it does not count.* The force allows it to: there is a count that it keeps (ten 1, five-bar - 3, neutral 5).
 2. That the law hears no turn of the label by itself is used, as in the theorem. If it joins label with space, two tens have five numbers, and two of them join one sort with itself.
 3. *With differences* y(1/2,1/2) comes back, by q q; y(3/2,3/2) does not, with any number of them (ONE_WAY.md: two bendings change their sign).
-4. The letter goes round as well and puts something into the corner, with its own strength beside X. **Not computed;** it changes the table above by that much.
+4. The letter goes round as well and puts something into the corner, with its own strength beside X. *(03:49 UTC: computed, relays/sm_M153_P979/REPORT.md, section 2. It is as large as the force's, strength for strength, and mostly against it. So point 2 above and the table hold as they stand only while what gives mass is weak beside the force; else the weights of the heaviest kinds themselves come in. The order stands, and no new number comes in.)*
 5. *It is old that one term gives a whole sixteen its mass* and makes the heaviest alike (Georgi; Fritzsch and Minkowski, 1975, from memory). What is ours is that the label then has to change its sign, and so one is left with nothing and one has to wait for the force.
 6. **It says much with little, and so it can be seen through by whoever knows the old books.** I have not worked out how it comes out, and say nothing on it. *Nobody should before the author is asked.*
 

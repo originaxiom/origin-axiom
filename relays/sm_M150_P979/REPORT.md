@@ -10,7 +10,7 @@
 2. *The first is alike in both, for it is nothing in both.* The second is unlike in d and in e.
 3. **B2126's sentences are gone then,** for the block is no longer one and the same in both tables. **There is a new one,** by the *force,* which makes one of the two light kinds by itself, finite, at no one place:
 
-> **m2 m3 : l2 l3 = |cd| : |ce|,** weights and not squares, rho still to be put in: a number of the history alone, whatever the other three numbers of the law are.
+> **m2 m3 : l2 l3 = |cd| : |ce|,** weights and not squares, rho still to be put in: a number of the history alone, whatever the other three numbers of the law are. *(03:49 UTC: as long as what gives mass is weak beside the force. Its own corner is as large, strength for strength: relays/sm_M153_P979/REPORT.md, section 2.)*
 
 4. **How light?** *At this order nothing is put in:* the second kind goes with X and the history, the lightest with the square of a heavy number over 16 pi pi and the history. The shortest length can come in at second order of the letter. *So the card does not fail by its own test, as I had said it did.*
 5. *Is a phase needed?* To keep the block empty for good, one of the four; and **R comes out by itself if what gives mass does not count the letters** (relays/sm_M151_P979/REPORT.md).
@@ -21,11 +21,11 @@
 
 | history, sign | the block of d: other with other, lone with lone | of e, turned and with a minus |
 |---|---|---|
-| L F L F L F F F, 01 | - 2.8 (0.1), 1.27 (0.07) | - 0.9 (0.1), 0.22 (0.08) |
-| F F F F F L, 11 | 0.4 (0.3), 0.06 (0.02) | 3.4 (0.2), - 0.16 (0.03) |
-| L F L F F F F, 11 | 0.21 (0.02), - 0.4 (0.2) | - 0.12 (0.03), - 3.0 (0.2) |
+| L F L F L F F F, 01 | - 1.77, 0.52 | - 0.44, - 0.16 |
+| F F F F F L, 11 | - 0.1, - 0.04 | 1.67, - 0.17 |
+| L F L F F F F, 11 | 0.10, - 0.50 | - 0.13, - 1.99 |
 
-*On these three, their own reverses, the lone family is the one that the force leaves with nothing.* So its two weights are what stands in the second numbers, one product of the law's numbers for both: **m1 : l1 is a number of the history too,** if only roughly known here (about 6, 0.4 and 0.1).
+*On these three, their own reverses, the lone family is the one that the force leaves with nothing.* So its two weights are what stands in the second numbers, one product of the law's numbers for both: **m1 : l1 is a number of the history too,** if only roughly known here (about 3, 0.2 and 0.3). *(The table is with the ways that turn space over since 03:49 UTC; before, it was without them.)*
 
 *At second order* two letters can cross over the outer one, and then something can come at one place, with the shortest length in it. Not computed.
 
@@ -61,7 +61,7 @@ Where size and bending meet there is no way to join them at any place. So what t
 ## 4. What is old, and what stands against it
 
 - *That only the heavy ones get their mass at once and the others by going round* is an old thought; Weinberg wrote it out in 2020 (Phys. Rev. D 101, 035020; arXiv:2001.06582), and says of his models that they are not realistic so far. *What is ours is that a history gives the corner, and one number for d and e together.*
-- What the letter puts into the corner, with its own strength beside X, is not computed; it changes the new line by that much.
+- **What the letter puts into the corner, with its own strength beside X, is computed since (relays/sm_M153_P979/REPORT.md, section 2), and it is as large as the force's, strength for strength, and mostly against it.** So the new line is a number of the history alone only while what gives mass is weak beside the force.
 - *The new line can be seen through by whoever knows the old books.* I have not worked out how it comes out, and shall not; nobody should before the author is asked. If it is ever asked, a history has to be named first, for there is one number for each.
 
 ## 5. What I had expected and what came

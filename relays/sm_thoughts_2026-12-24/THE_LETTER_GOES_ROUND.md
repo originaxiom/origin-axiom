@@ -8,7 +8,7 @@
 
 1. Not only the force goes a whole way round, the letter does as well. It changes matter's label, which the force cannot, and so it adds to the light block something that is made of heavy numbers and unlike in d and in e. *That was missing in every list.*
 2. **It does so by the d- and e-kinds' own term, on a leg,** and not by the u-kinds'. So it goes with the strength of the heavy d- and e-kind.
-3. **It is there:** 0.2 to 3 times that strength over 16 pi pi, on the three histories that are their own reverse. Neither the reversal nor the premise on the label keeps it away.
+3. **It is there:** 0.1 to 1.8 times that strength over 16 pi pi, on the three histories that are their own reverse (03:49 UTC, now with the ways that turn space over; 0.2 to 3 without them). Neither the reversal nor the premise on the label keeps it away.
 4. *At one place it is nothing, at first order.* It is finite and knows no shortest length.
 5. It is closed if the law keeps one of four phases, **and one of the four comes out by itself if what gives mass does not count the letters** (relays/sm_M151_P979/REPORT.md).
 
@@ -39,7 +39,8 @@ The force leaves the label as it is, so to all orders of it the block goes with 
 | L F L F F F F, 11 | **+ 0.33** (0.02) | **+ 2.6** (0.2) | 0.09 (0.04), - 0.04 (0.09) |
 
 - **The check that can fail:** with nothing going round the same program has to give nothing. It gives at most 0.006, and 3 errors at the worst.
-- *Left out:* times above 0.4 (a tenth to a fifth more), ways that turn space over, and what the letter puts into the corner where size and bending meet.
+- *Left out in this table:* times above 0.4, and the ways that turn space over. **With them, by sums over all waves (03:49 UTC; relays/sm_M153_P979/REPORT.md, section 2):** - 1.33 and + 0.68, - 1.78 and + 0.13, + 0.22 and + 1.49 in the three lines. *That second road shares nothing with this one but the history, and where both count the same ways they agree.*
+- What the letter puts into the corner where size and bending meet is in the same report. *It is as large as what the force puts there.*
 - I had expected some hundredths to some tenths. *It is more.*
 
 ## 3. What keeps it away
@@ -65,7 +66,7 @@ That a charge that is nearly kept makes small numbers small is Froggatt and Niel
 | matter's own terms at the points, *only those that turn the label 1/2 into 3/2* | up to 0.3 q q q, times their strength | harm, if put in by hand; nothing makes one but the letter, at q q more | the same | closed | sm3, M89; M148 |
 | a history that bends | | no harm: it keeps the size of the label | no harm | | M148 |
 | the force going round, size with bending | 0.1 to 13 X | no harm on the five computed, but 26 in a thousand at X = 0.01 on one; no reason but on own reverses | no harm | as before | M146, M147 |
-| **the letter going round** | **0.2 to 3 times the strength of the heavy d- and e-kind over 16 pi pi** | **harm** | **harm** | in the block closed; in the corner as for the force | **here** |
+| **the letter going round** | **0.1 to 1.8 times the strength of the heavy d- and e-kind over 16 pi pi** | **harm** | **harm** | in the block closed; in the corner as for the force | **here** |
 | the force to all orders | | no new place | no new place | | here |
 
 *Harm* means: it has to be below a tenth of the lightest d-kind (sm3, M87).
@@ -76,6 +77,6 @@ That a charge that is nearly kept makes small numbers small is Froggatt and Niel
 
 ## What stands against this page
 
-It has been wrong once. That section 4 is a list: it holds what somebody has thought of. The corner that the letter fills is not computed. At second order of the letter something can come at one place.
+It has been wrong once. That section 4 is a list: it holds what somebody has thought of. The corner that the letter fills is computed since (relays/sm_M153_P979/REPORT.md, section 2); it lies along the force's on own reverses, and there it does no harm to the light pair. At second order of the letter something can come at one place.
 
 *Programs and runs:* `the_letter_goes_round_again/`; of the first version only `a_phase.py` is still used, `goes_round.py` and `who_goes.py` are of the term that is not there.
