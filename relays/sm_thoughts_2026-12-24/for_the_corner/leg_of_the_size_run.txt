@@ -1,0 +1,48 @@
+LFLFLFFF 01 T 0.105, 45000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000+0.0245i (0.0352)  lone +0.0000+0.0311i (0.0237)
+   without the sign, without turning space  other +0.0000-0.6138i (0.0844)  lone +0.0000+0.0470i (0.0258)
+   without the sign, whole                  other +0.0000-0.6188i (0.0845)  lone +0.0000+0.0476i (0.0258)
+   with the sign, without turning space     other +0.0000-1.6738i (0.0841)  lone +0.0000+0.0488i (0.0258)
+   with the sign, whole                     other +0.0000-1.6790i (0.0842)  lone +0.0000+0.0491i (0.0258)
+LFLFLFFF 01 T 0.105, 45000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000+0.0337i (0.0349)  lone +0.0000-0.0126i (0.0242)
+   without the sign, without turning space  other +0.0000-0.4033i (0.1302)  lone +0.0000+0.0469i (0.0212)
+   without the sign, whole                  other +0.0000-0.4029i (0.1302)  lone +0.0000+0.0435i (0.0212)
+   with the sign, without turning space     other +0.0000-1.6161i (0.1300)  lone +0.0000+0.0525i (0.0212)
+   with the sign, whole                     other +0.0000-1.6160i (0.1301)  lone +0.0000+0.0489i (0.0212)
+LFLFLFFF 01 T 0.150, 40000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000+0.0039i (0.0186)  lone +0.0000-0.0227i (0.0140)
+   without the sign, without turning space  other +0.0000-0.3290i (0.0564)  lone +0.0000+0.0296i (0.0200)
+   without the sign, whole                  other +0.0000-0.3288i (0.0564)  lone +0.0000+0.0295i (0.0200)
+   with the sign, without turning space     other +0.0000-1.3335i (0.0562)  lone +0.0000+0.0558i (0.0200)
+   with the sign, whole                     other +0.0000-1.3332i (0.0562)  lone +0.0000+0.0561i (0.0200)
+LFLFLFFF 01 T 0.150, 40000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000-0.0148i (0.0187)  lone +0.0000-0.0039i (0.0128)
+   without the sign, without turning space  other +0.0000-0.4240i (0.0619)  lone +0.0000+0.0029i (0.0190)
+   without the sign, whole                  other +0.0000-0.4285i (0.0620)  lone +0.0000+0.0025i (0.0190)
+   with the sign, without turning space     other +0.0000-1.4195i (0.0618)  lone +0.0000+0.0009i (0.0190)
+   with the sign, whole                     other +0.0000-1.4199i (0.0618)  lone +0.0000+0.0006i (0.0190)
+LFLFLFFF 01 T 0.220, 32000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000-0.0148i (0.0101)  lone +0.0000+0.0164i (0.0077)
+   without the sign, without turning space  other +0.0000-0.1242i (0.0446)  lone +0.0000+0.0018i (0.0180)
+   without the sign, whole                  other +0.0000-0.1264i (0.0446)  lone +0.0000+0.0023i (0.0181)
+   with the sign, without turning space     other +0.0000-0.9921i (0.0446)  lone +0.0000-0.0011i (0.0181)
+   with the sign, whole                     other +0.0000-0.9977i (0.0446)  lone +0.0000-0.0004i (0.0181)
+LFLFLFFF 01 T 0.220, 32000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000+0.0105i (0.0115)  lone +0.0000+0.0054i (0.0082)
+   without the sign, without turning space  other +0.0000-0.1693i (0.0409)  lone +0.0000+0.0350i (0.0289)
+   without the sign, whole                  other +0.0000-0.1780i (0.0409)  lone +0.0000+0.0350i (0.0290)
+   with the sign, without turning space     other +0.0000-1.0576i (0.0408)  lone +0.0000-0.0095i (0.0290)
+   with the sign, whole                     other +0.0000-1.0607i (0.0409)  lone +0.0000-0.0129i (0.0290)
+LFLFLFFF 01 T 0.330, 20000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000-0.0024i (0.0074)  lone +0.0000-0.0075i (0.0052)
+   without the sign, without turning space  other +0.0000+0.0015i (0.0403)  lone +0.0000+0.0276i (0.0244)
+   without the sign, whole                  other +0.0000+0.0021i (0.0408)  lone +0.0000+0.0278i (0.0246)
+   with the sign, without turning space     other +0.0000-0.7533i (0.0406)  lone +0.0000+0.0524i (0.0246)
+   with the sign, whole                     other +0.0000-0.7542i (0.0411)  lone +0.0000+0.0540i (0.0248)
+LFLFLFFF 01 T 0.330, 20000 draws: |p| 0.5853
+   straight back, has to be nothing         other +0.0000-0.0032i (0.0067)  lone +0.0000+0.0009i (0.0048)
+   without the sign, without turning space  other +0.0000-0.0139i (0.0253)  lone +0.0000+0.0155i (0.0147)
+   without the sign, whole                  other +0.0000-0.0072i (0.0259)  lone +0.0000+0.0156i (0.0150)
+   with the sign, without turning space     other +0.0000-0.6764i (0.0254)  lone +0.0000+0.0258i (0.0150)
+   with the sign, whole                     other +0.0000-0.6864i (0.0259)  lone +0.0000+0.0281i (0.0152)
