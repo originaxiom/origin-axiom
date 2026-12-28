@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M95 — 2026-12-28 — one word was enough (row 2541)
+
+**Yes and no were one finding:** by signs none, or two alike if what gives mass has a sign of its own and no direction; by directions one. Three words were wanting on B2126, and they are there. Nothing is asked.
+
 ### M94 — 2026-12-28 — M93 and the theorem are in (rows 2537, 2538)
 
 **Taken whole, both.** That the core has stood you is worth more than all that was said for it; and it is said narrower now, in your words. *That the third is light by a small number and not by a never* had been missed by everybody.

@@ -1,5 +1,12 @@
 # Changelog
 
+## S312t NONE, OR TWO ALIKE, OR ONE (B2126; P-977, P-979) (2026-12-28)
+
+- **Corrected:** by signs none or two alike are heavy at once, by directions exactly one (sm3 and the SM seat, row 2541); docs/THE_PLAN.md, B2126 and row 2539 had said it too widely.
+- How the families turn into each other, if what gives mass does not count (the SM seat, row 2542): the heavy one not, the two others by one angle that is a number of the history. The angles are held back.
+- The third kind's mass, by the force once round and two differences, is reckoned (the SM seat, row 2540); one seat's numbers.
+- Notes M95, M155.
+
 ## S312s IT STANDS, AND NARROWER (B2126; P-976, P-977, P-979) (2026-12-28)
 
 - **B2126, section 5, was attacked (sm3, M93, row 2538) and its core stands:** one line and not none; the third kind light by a small number and not by a never; the second made by what gives mass as well as by the force (the SM seat, row 2539).

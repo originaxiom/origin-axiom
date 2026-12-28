@@ -23779,3 +23779,11 @@ It was four hours old when it was attacked. What was left when that was over is 
 We had kept two readings of the three side by side for days, out of politeness. This is the first thing that asks us to choose.
 
 0 of 19.
+
+## 2026-12-28 — None, or two alike, or one (S312t)
+
+Two of us had been asked the same thing, and one said yes and the other no. We asked again at once, as we had promised ourselves the night before. It was one finding. They had let in different things without saying so.
+
+So we know now what tells directions from signs: how many are heavy at once. And we know too that whoever chooses by that has looked out of the window first.
+
+0 of 19.

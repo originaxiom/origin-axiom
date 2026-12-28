@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2539 |
+| harvest rows (the last number) | 2542 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S312t NONE, OR TWO ALIKE, OR ONE (B2126; P-977, P-979) (2026-12-28)”
 - “S312s IT STANDS, AND NARROWER (B2126; P-976, P-977, P-979) (2026-12-28)”
 - “S312r IT DOES NOT COUNT (B2126; P-952, P-977, P-979) (2026-12-28)”
 - “S312q A CORRECTION, AND WHAT TWO AGREE ON (B2126; P-952, P-976, P-979) (2026-12-28)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312o WHAT DO TWO AGREE ON? (B2126; P-952, P-976, P-979) (2026-12-28)”
 - “S312n WHY ARE THE LIGHT ONES LIGHT? (B2126; P-952, P-978) (2026-12-28)”
 - “S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)”
-- “S312l WHAT THE TWO POINTS CAN BRING (B2126; P-952) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-28, S312s).** **The reason why the light ones are light has stood an attack** (P-979; sm3, M93, row 2538; B2126, section 5): if what gives mass is a letter and does not count, one number of the law is left of four; one kind has its mass at once, one by going round, one only by going round and by two differences. *One line.* **It holds if the three families are directions,** and only so can a u-kind be heavy at once (row 2539). *Laid beside nothing.* Awaited: the closed line (M24), the advisor seat (M212). 0 of 19.”
+“LATEST (2026-12-28, S312t).** **By directions exactly one kind is heavy at once, by signs none or two alike** (P-979; sm3 and the SM seat, row 2541). The third kind's mass is reckoned as well, by going round and two differences (row 2540; one seat's numbers). *Whether line 10 of the argument takes directions, as chosen and not derived, is with the author.* Wanted: a second hand for the numbers of the histories. Awaited: the closed line (M24), the advisor seat (M212). *Nobody has looked.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

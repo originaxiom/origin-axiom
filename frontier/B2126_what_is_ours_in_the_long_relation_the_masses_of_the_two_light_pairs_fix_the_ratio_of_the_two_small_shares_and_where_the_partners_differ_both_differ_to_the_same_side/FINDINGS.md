@@ -126,9 +126,9 @@ Matter anticommutes. *So a term that joins two tens has to change its sign in th
 
 - *One field does no work in it; the rule on the count does all.* And it is enough that the letter goes from the ten to the five-bar as strongly as back.
 - **It is one line and not none.** Line 3 says that the count is no *force,* and the force itself knows the count. Nearer is line 2: a letter that is made to depend on the count does not anticommute like a letter any more. *So whoever says that what gives mass is a letter, and means the word, has said it;* but it stands on no list.
-- **The third is light by a small number and not by a never.** With two differences the rule of changing places turns about, a term with two alike labels comes back, and the force once round then gives the third X q q. *That is an argument and not a reckoning.*
+- **The third is light by a small number and not by a never.** With two differences the rule of changing places turns about, a term with two alike labels comes back, and the force once round then gives the third X q q. *Here stood that this is an argument and not a reckoning. The SM seat has reckoned it since (row 2540): it is finite, 0.15 to 3 times X q q on five cases, and m1 : l1 is a number of the history alone if a part of the term that goes with the force's own field is small, for which nobody has a reason.*
 - **What gives mass fills the corner of the second kind as well,** as large as the force does, strength for strength, and mostly against it. So m2 : l2 is a number of the history alone only while what gives mass is weak beside the force. *No new number comes in,* since its strength is the weight of the heaviest kinds, and the order stands.
-- **It holds if the three families are directions, and not if they are signs.** By signs nothing is there at once, or two kinds alike if what gives mass carries a sign of its own.
+- **It holds if the three families are directions, and not if they are signs.** By signs nothing is there at once, or two kinds alike if what gives mass carries a sign of its own *and no direction. Never one* (row 2541).
 
 > *So:* if what gives mass is a letter as line 2 means it, one number of the law is left of four. Then one kind has its mass at once, one by going once round, and one only by going round and by two differences. *It costs one line and takes three numbers away.*
 
