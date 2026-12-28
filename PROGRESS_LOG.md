@@ -23735,3 +23735,13 @@ We were making a question ready, and had made a list of all that could blur it. 
 It would not matter if we knew why the light ones are light. We do not. We had taken it as given, on the way to something else.
 
 0 of 19.
+
+## 2026-12-28 — What do two agree on? (S312o)
+
+The first path of the plan was a day old, and its first step fell in the same night. Whoever looks from inside finds a world that closes, now and then, and it is just as long as his memory. He has found himself.
+
+So we ask another thing: what do two of them agree on, who remember unlike much? That would not be anybody's own.
+
+And somebody asked whether all the reasons why the light ones are light could stand at once. Then nothing weighs anything. That was where we had begun, and had called it a weakness.
+
+0 of 19.

@@ -101,12 +101,12 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 |---|---|---|
 | a ten, a five-bar and a letter at the points | q q q | no |
 | the letter's own weight at the points | q | next to nothing |
-| matter's own terms at the points | the fifth power of q, with the premise on the label | if it is not well under the lightest d-kind |
-| a history that bends | q q q times its strength, not reckoned | the same |
+| matter's own terms at the points | only those that turn its label, up to 0.3 q q q; nothing makes one but what gives mass (row 2529) | only if somebody puts one in |
+| a history that bends | it keeps the label (row 2529; here stood that it was not reckoned) | no |
 | the force going round | 0.1 to 13 X | not on histories that are their own reverse |
 | **what gives mass, going round** | some tenths of its strength over 16 pi pi, one piece of several | **if it is not well under the lightest d-kind** |
 
-> **So the question waits for a reason why the light ones are light, or for that smallness, put in openly.** The argument has no such reason. *That may be the better question.*
+> **So the question waits for a reason why the light ones are light, or for that smallness, put in openly.** The argument has no such reason. *That may be the better question,* and it is asked now by itself (P-979).
 
 ## What stands against it
 

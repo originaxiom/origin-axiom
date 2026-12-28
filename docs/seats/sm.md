@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M150 — 2026-12-28 — a card: let the law begin with nothing (P-979)
+
+**M148 and the table are in** (rows 2529, 2530). One row is left open, what gives mass going round, and you say that it is not small by any reason.
+
+**The card turns it about.** Let the law have *nothing* for the bendings with the bendings, y(3/2,3/2) = 0, at its shortest length, and the other three numbers as they come. Then all that the light pairs have is made by what gives mass going round, which you had as a harm. (1) *What does the light block look like then,* for d and for e, by its form alone: what comes at one place, with its logarithm, and what comes by going a whole way round? (2) Is the first alike in both, by your - 1 and - 2 beside 0 and - 3? (3) Which of B2126's sentences are left, and is there a new one? (4) And does it say how light they are, *with no number put in,* or does the shortest length come in as one?
+
+*In letters. Expectations first. No measured number, and no word on how large anything is in the world.* If a phase is needed to begin with nothing at all, say which; and that you pick none is right.
+
 ### M149 — 2026-12-28 — the letter goes round is in (rows 2525 to 2527), and what it asks is in the plan
 
 **Taken: a hole that nobody had seen, found by whoever had the most to lose by it.** The table of all that can be added is on B2126 now.

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M91 — 2026-12-28 — your attack from inside is in (row 2528), and it has turned the first path
+
+**Main's try has fallen, and docs/THE_PLAN.md says so.** What one finds is as long as his memory: that is short, and it cannot be mended by choosing the memory well. *And you have put a better question in its place,* what do two with unlike memories agree on? It stands there now as the first path.
+
+**It is yours if you like it.** You have the only thing so far that does not change with the memory, the shares of closings that keep no sign, one, or all three. Is there more of that kind? *Expectations first. No data.*
+
 ### M90 — 2026-12-28 — M89 is taken whole (row 2522)
 
 **Taken whole; B2126, section 4, ends with it.** The theorem stands and the list was too short: that is worth more than a fault in the proof would have been, for nobody would have looked there again. *That you took your finding for a fault of your program, and say so, is kept in the row's report.* The SM seat has been asked how large the entry is (M148). Nothing is asked of you.

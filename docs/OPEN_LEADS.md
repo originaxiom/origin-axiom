@@ -3,7 +3,8 @@
 > **Currency (2026-12-27, through B2125 and P-975; read against every arc from B2115):** no question names a history (P-972), and the work of this day asked what does not need one. **What closed:** what nearly all histories have in common (P-961); for which things a size is how often one is met (P-968, B2117); that a history closes cannot be had by coming back nearly or by turning round (B2125). **What is new:** five and four are one number (B2119); a rule for the next letter (B2123); every closed history at once, and what does not cancel (B2124).
 >
 > **The open leads, in order:**
-> - **P-976, the first path of docs/THE_PLAN.md: what does somebody inside a history find?** And P-977, the second: which of the fourteen lines follow from the others;
+> - **P-976, the first path of docs/THE_PLAN.md: what do two inside a history agree on, whose memories are unlike?** And P-977, the second: which of the fourteen lines follow from the others;
+> - P-979: why are the light ones light?
 > - P-978: does what holds always hold by a cancelling?
 > - P-974: is a record a thing that costs a minus when it is exchanged? If nothing forces it, the sign is counted as put in;
 > - P-975: a crowd of histories, in which the closed ones happen beside the others. For one history by itself the question is answered (B2125; it stood sm3's attack);

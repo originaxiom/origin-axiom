@@ -118,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 406 |
 | … OPEN | 71 |
 | … RETRACTED | 13 |
-| register points | 978 |
-| … “QUEUED” | 271 |
+| register points | 979 |
+| … “QUEUED” | 272 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 661 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2527 |
+| harvest rows (the last number) | 2530 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -148,8 +148,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 128)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 129)
 
+- **P-979** (LEAD, 2026-12-28) — “WHY ARE THE LIGHT ONES LIGHT? (docs/THE_PLAN.md, the third path; row 2527.) The SM seat has four phases that would each keep the light pairs light, and picks none. *The author asked whether all could…”
 - **P-978** (LEAD, 2026-12-28) — “DOES WHAT HOLDS ALWAYS HOLD BY A CANCELLING? (docs/THE_PLAN.md, section 4.) Laid side by side: a crowd in which a meeting only costs tears its surface open (B2111) and one whose rings carry phases do…”
 - **P-977** (LEAD, 2026-12-28) — “WHICH OF THE FOURTEEN LINES FOLLOW FROM THE OTHERS? (docs/THE_PLAN.md, the second path.) The argument puts in fourteen lines where the plain theory with one force has nine. Go through them one by one…”
 - **P-976** (LEAD, 2026-12-28) — “WHAT DOES SOMEBODY INSIDE A HISTORY FIND? (docs/THE_PLAN.md, the first path; weak place 10.) A closed history is what is seen from outside; the next letter is all that is seen from inside. *Does an o…”
@@ -189,10 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-866** (LEAD, 2026-11-17) — “HYPOTHESES ON THE FLUX BIT AND ON THE COUPLINGS (main, at the author's word to break the two open items of B1952 down): (F-A) no flux is needed: the five are the five sheets of the figure-eight knot'…”
 - **P-863** (LEAD, 2026-11-17) — “THE DICTIONARY FROM THE WEIL REPRESENTATION'S CENTRE (the web seat's W-A1, recomputed on main, B1951): under one counted postulate D (the matter space is the exterior algebra of level 5's Weil space,…”
 - **P-862** (LEAD, 2026-11-15) — “THE GOAL, AT THE AUTHOR'S WORD (in plain words: set as the programme's goal): derive, without any selection, the relations among the Standard Model's parameters that hold in every allowed history, an…”
-- **P-854** (LEAD, 2026-11-14) — “THE DICTIONARY (WP-1.7; the sweep's S28): derive or price frame C's chosen joints S01 (the flat bundle), C06 (the channel weight), C07 (H = I), C08 (one coupling) and C09 (tree level), each with its…”
 
 ## The last landings (CHANGELOG)
 
+- “S312o WHAT DO TWO AGREE ON? (B2126; P-952, P-976, P-979) (2026-12-28)”
 - “S312n WHY ARE THE LIGHT ONES LIGHT? (B2126; P-952, P-978) (2026-12-28)”
 - “S312m THE PLAN ON ONE PAGE (B2111, B2126; P-887, P-952, P-974, P-976, P-977, P-978) (2026-12-28)”
 - “S312l WHAT THE TWO POINTS CAN BRING (B2126; P-952) (2026-12-27)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312j WHAT IS OURS IN THE LONG RELATION (B2111, B2126; P-952, P-960, P-963, P-974) (2026-12-27)”
 - “S312i WHAT ONE HAS NOT MOVED ONE HAS NOT TRIED (B2124; P-951, P-952, P-974, P-975) (2026-12-27)”
 - “S312h A TENTH WEAK PLACE (B2125; P-975) (2026-12-27)”
-- “S312g WHOSE SIGN IS IT? (B2124; P-974) (2026-12-27)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-28, S312n).** **The question to nature waits for a reason why the light ones are light** (P-952, B2126, section 4): sm3's hole is shut by a premise in use, and the SM seat has found another, what gives mass goes round the history too (row 2527). *Why are the light ones light?* and *are the three families directions or signs?* stand in docs/THE_PLAN.md now, and there is a second case against P-978. Awaited: the closed line (M24), the advisor seat (M212), the physical seat's submission. *Nobody has looked.* 0 of 19.”
+“LATEST (2026-12-28, S312o).** **The first path has been turned** (docs/THE_PLAN.md): what somebody inside finds is as long as his own memory (sm3, row 2528), so main's first try fell; *what do two with unlike memories agree on?* **Why are the light ones light?** has a row of its own (P-979): being light needs no reason, being heavy does. All else that could blur the question to nature is closed on histories that are their own reverse (rows 2529, 2530). Out: the SM seat (M150), sm3 (M91), the closed line (M24), the advisor seat (M212). *Nobody has looked.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

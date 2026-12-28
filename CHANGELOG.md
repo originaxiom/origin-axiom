@@ -1,5 +1,12 @@
 # Changelog
 
+## S312o WHAT DO TWO AGREE ON? (B2126; P-952, P-976, P-979) (2026-12-28)
+
+- **docs/THE_PLAN.md, the first path is turned:** what an observer inside a history finds is as long as his own memory (sm3, row 2528), and main's first try fell. The question now: what do two with unlike memories agree on?
+- **P-979 is new:** why are the light ones light? All protections at once leave nothing a mass; being light needs no reason, being heavy does.
+- **B2126, section 4:** sm3's term and a history that bends are closed (the SM seat, M148, row 2529); one row is open, what gives mass going round.
+- Notes M91, M150.
+
 ## S312n WHY ARE THE LIGHT ONES LIGHT? (B2126; P-952, P-978) (2026-12-28)
 
 - **B2126, section 4:** what gives mass goes round the history as well as the force, and adds something to the light pair (the SM seat, row 2527); sm3's term of row 2522 is shut out by a premise in use (row 2525); a table of all that can be added.

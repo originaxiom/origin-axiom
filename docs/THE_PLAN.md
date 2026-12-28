@@ -26,7 +26,7 @@ The full theory: what there is, how it changes, how large things are, gravity an
 
 | asked until now | what it takes for granted | asked from now on |
 |---|---|---|
-| Which history is ours? | that somebody outside can point to it | What does somebody inside one find? |
+| Which history is ours? | that somebody outside can point to it | What do any two inside it agree on? |
 | Does it close? | that closing is a thing a history has | Who compares the beginning with now? |
 | Plus or minus? | that the world has to choose | What is it that goes round? (B2124, section 7) |
 | How large is it? | that a thing has a size by itself | How often do two meet? (B2107) |
@@ -56,14 +56,19 @@ The full theory: what there is, how it changes, how large things are, gravity an
 ## 5. Three paths, in this order
 
 **First: the view from inside (P-976).** One half of our work needs a history that closes; the other says that hardly any does (weak place 10). *A thought:* a closed history is what is seen from outside, when all is done; the next letter is all that is seen from inside. The world stays open, and so things can happen; something definite is there where it is met and compared. **The question: does an observer who remembers only so much find what a closed history had, one hand and whole families?**
+- **The first try fell the same night** (sm3, row 2528). An observer who keeps so many letters and takes what he cannot tell apart for the same does find a closing now and then, *but it is as long as his own memory.* Somebody with twice the memory finds another. The history has no unit; the only length about is his.
+- **So the question is put again: what do two observers with unlike memories agree on?** *Not what one of them finds.* It can only be a pure number, and it would be the first thing here that is so for everybody inside.
 - *It gains something* if it takes away a line that is put in, or gives one that we did not ask for.
-- *It fails* if the observer finds nothing definite, or if a new line is put in for each that goes.
+- *It fails* if there is nothing on which they agree but what a closed history has by being put in.
 
 **Second: fewer lines (P-977).** Go through the fourteen: which follows from others, which can go?
 - *It gains something* if the count comes below the plain theory's nine.
 - *It fails* if a whole pass takes away none. **Then we say in the first line of the argument that it tells the known theory in other words and does not explain it.**
 
-**Third: one question to nature (P-952).** The relation among the masses (B2126). **It waits** for one reason: why the light ones are light. *What gives mass goes round the history as well as the force does, and adds something to the light pair* (the SM seat, row 2527). When a reason is there, or the smallness of it is put in openly, what counts as a yes and as a no is written and sealed; then two who have not built it attack it; **then the author is asked. Nobody looks before.**
+**Third: why are the light ones light (P-979)? And only then one question to nature (P-952).** Four protections have been named that would each keep some of them light (row 2527). *The author asked whether all could stand at once.* Then nothing has a mass at all, and that is what our argument says in its pure form. **So being light needs no reason, and being heavy does.** *A thought:* the law gives the light pairs nothing to begin with, and all they have comes by what gives mass going once round the history. For the three u-kinds that order is on record already, one at once, one by going round, one not at all (row 2471).
+- *It gains something* if the light pairs come out by going round, with no number put in.
+- *It fails* if a law that begins with nothing there does not leave them light, or needs a number to do so.
+- The question to nature, the relation among the masses (B2126), **waits for this.** All else that could blur it is closed on histories that are their own reverse (row 2529). When it is ripe, what counts as a yes and as a no is written and sealed; then two who have not built it attack it; **then the author is asked. Nobody looks before.**
 - *It fails* where neither light pair keeps the old rule.
 
 **Beside all three, inside the argument: are the three families directions or signs?** (line 10). We had left both standing. *It decides whether the families mix (B2118), whether an add can cost a minus (row 2506), and which half of a family a turning place leaves (row 2504).* Whoever finds a fourth thing that hangs on it writes it here.
@@ -91,6 +96,7 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-27 | the sign belongs to what goes round and not to the world (P-974) | a thought; sm3 found nothing to break, another reader is awaited |
 | 2026-12-27 | that a history closes is put in (B2125) | attacked, stands |
 | 2026-12-27 | open less, finish more (six seats, each alone) | in force |
-| 2026-12-28 | closed is seen from outside, the next letter from inside; what is definite is so for somebody and for a while (P-976) | **a thought** |
+| 2026-12-28 | closed is seen from outside, the next letter from inside; what is definite is so for somebody and for a while (P-976) | **fell in its first form:** what one finds is as long as his memory (sm3). Left of it: what do two agree on? |
 | 2026-12-28 | what only adds up runs away, what holds does so by a cancelling (P-978) | **a thought,** with one case against it |
 | 2026-12-28 | why are the light ones light? It came up on the way to another question (row 2527) | a question |
+| 2026-12-28 | being light needs no reason, being heavy does; all protections at once leave nothing a mass (P-979) | **a thought** |
