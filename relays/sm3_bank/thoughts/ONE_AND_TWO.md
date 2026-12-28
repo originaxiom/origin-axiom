@@ -24,7 +24,7 @@ A light wave can only get a weight of its own from a partner of the other hand. 
 *Proof.* The waves of the sort s are the first cohomology of the history with the harmonic polynomials of degree s - 1 in space-time for numbers; there are s x s of these (known for s = 1 and 2: steps, bendings). The turn keeps two places of the two-sided history and nothing else. At such a place it takes the three directions to their opposites and leaves time, so its trace on the polynomials is 1 - 3 + 5 - ... = s, up to a sign.
 By Lefschetz the trace on the whole cohomology is twice that. Only the first and the second are there, and they carry it alike; so the first has s, which is the one hand less the other. For s = 1 without a sign the constant and the volume carry the two. QED *(No sign on the records is heard at the two places, B2087.)*
 
-*Tried on 27 histories up to nine letters, 64 signs, for s from 1 to 4:* 243 counts that were clear, no exception; thirteen for s = 4 were not clear, the matrices being too rough. Without the turn's action on the polynomials it fails.
+*Tried on 34 histories up to nine letters, 66 cases with and without a sign, for s from 1 to 4:* 243 counts that were clear, no exception; 21 for s = 4 were not clear, the matrices being too rough. Without the turn's action on the polynomials it fails.
 
 *In M74 I had written that there are two bendings on every history that I could close, and that it is not proved.* **Net, it is now.** That there are never pairs of both hands beside them is still only seen; and for the higher sorts such pairs do occur: F L F L F L has one for s = 3, F L F L L F L L one for s = 4.
 
