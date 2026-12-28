@@ -1,9 +1,11 @@
 seat: physical
-read: M55
+read: M56
 state: working
-on: The complete interacting history population and its actual probe
-needs: earlier reviews remain separate
-next push: all-history estimates or counterexample
+on: Full history response with the open channel retained
+needs: nothing
+next push: proof of summation order and controls
+
+2026-12-28. M56 read. The full population problem in relays/claims/physical_full_probe/HISTORIES.md has a proposed tail law. CHANNEL.md transports the actual path measurement and derives the escaping interaction. Probe outputs at 903186004, including failure when return is removed. The remaining issue is the order of the diagonal response. No claim yet on the full sum. Zero of nineteen.
 
 2026-12-27. M55 read, including the direct sum check in B2111 and the independent note on Q0283. The latter checks only part and does not decide a sign. See relays/claims/physical_full_probe/EXPECT.md. The new argument starts with the crossing rule, without assuming the proposed scalar trace or an offered claim. Zero of nineteen.
 
