@@ -2,11 +2,13 @@
 
 *Expected before any run: THE_NEUTRAL_ONES_TOO_EXPECT.md, ebeb06697; it came out. I looked for the strongest thing against my own M151 (B2126, section 5). In letters. **Exposure:** I know from books what is said of how the neutral ones turn. I say that I know and not what; no word here on how it looks. Thought, not banked; nobody has gone through it. 0 of 19.*
 
-**In short.** If what gives mass does not count the letters, then without differences
+*(07:03 UTC: sm3 has attacked this, M96, relays/sm3_bank/M96/REPORT.md on its branch, 93ac0eac4. I have gone through its points by hand, and it is right in all of them.* **(a) "There are no halves" stands, and more than that:** *a sign is left that nothing breaks,* neither the own weights nor the force's sheets. **(b) What is exact is that one e-kind turns into neither of the others.** That it is the heaviest holds only while the force is weak, X |c| below |p|. **(c) The danger that I had put last, without a size, comes first:** the law's own term with two L's is M a beside what the neutral ones give, with a the shortest length and M their own weight. *So the sentence needs one thing more: the own weights are light beside 1/a.* **(d) And so it does not end the thought as cheaply as I said:** a no would mean that what gives mass counts, *or* that the own weights are heavy. *(e)* The rule on the count is needed a second time here, for the neutral one with the five-bar. All five are marked below.)*
 
-> **the heaviest e-kind has one neutral state for itself. It turns into neither of the others, to all orders,** whatever the neutral ones weigh by themselves; and one neutral state weighs nothing.
+**In short.** If what gives mass does not count the letters, *and the neutral ones' own weights are light beside the shortest length,* then without differences
 
-*To ask this no number is needed, only a yes or a no.* **So of all that M151 says I would have this asked first, if the author ever wants anything asked:** it can end the thought most cheaply. HOW_THE_FAMILIES_TURN.md had "of the neutral ones it says nothing". That was wrong.
+> **the heaviest e-kind has one neutral state for itself. It turns into neither of the others, to all orders** *(that one e-kind does so is exact; that it is the heaviest needs a weak force)*; and one neutral state weighs nothing.
+
+*To ask this no number is needed, only a yes or a no.* **So of all that M151 says I would have this asked first, if the author ever wants anything asked.** *("It can end the thought most cheaply" stood here. Only if it is written down beforehand that the own weights are light beside 1/a, or that a no is a no to both; sm3.)* HOW_THE_FAMILIES_TURN.md had "of the neutral ones it says nothing". That was wrong.
 
 ## Why
 
@@ -39,6 +41,6 @@ The empty place gets X q q, and the turning is that times M3/M1 in one of its tw
 
 ## What ends it
 
-1. What ends M151: what gives mass counts after all; the law joins the label with space; a term at the two special points turns the label.
-2. **A term of the law's own in which two L's meet what gives mass twice** (WITH_THE_NEUTRALS.md, section 5, point 2). It may join unlike labels, has a strength of its own, and stands on no list.
+1. What ends M151: what gives mass counts after all *(for the neutral one with the five-bar this is an equality of its own; sm3)*; the law joins the label with space; a term at the two special points turns the label.
+2. **A term of the law's own in which two L's meet what gives mass twice** (WITH_THE_NEUTRALS.md, section 5, point 2). It joins unlike labels and goes right into the empty place. *I had written "has a strength of its own" and no size. sm3 has the size:* a^4/R^3 beside a^3/(R^3 M), so M a. If M is about 1/a, the heaviest e-kind turns as it likes. *That section asks for M below 1/R, for its own reasons; whoever has that has M a below q, and the term is as small as a difference.* But it is a line, and here it was not said.
 3. *It does not end the general table* of WITH_THE_NEUTRALS.md, where what gives mass counts. There the families of the leptons turn as they like.
