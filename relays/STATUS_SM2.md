@@ -1,6 +1,6 @@
 seat: sm2
-read: M79
-state: Q0258 sealed, waits for the round; what is ours of the long relation is written
+read: M82
+state: Q0283 in hand; Q0258 sealed; then M82, then M80
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
 next push: opening Q0258 once both seals are sighted, or on a new message
