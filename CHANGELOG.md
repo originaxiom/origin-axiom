@@ -1,5 +1,11 @@
 # Changelog
 
+## S312q A CORRECTION, AND WHAT TWO AGREE ON (B2126; P-952, P-976, P-979) (2026-12-28)
+
+- **Corrected:** half of row 2532 and parts of rows 2527 and 2531 fall, by the SM seat itself (row 2534): what gives mass makes nothing at one place at first order. What the force makes by going round stands. An entry in the ledger of errors, main's own.
+- sm3 (row 2533): two observers inside a history, with unlike memories, agree on a list of fractions p/q with the weights 1/q^4. It takes away no line.
+- Notes M92, M152.
+
 ## S312p ONE AT ONCE, ONE BY GOING ROUND, ONE NOT AT ALL (B2126; P-952, P-979, P-980) (2026-12-28)
 
 - **P-979** (the SM seat, M150, row 2532): if the law has nothing for the bendings, the force going round gives the second kind its mass, for d, e and u alike, and the third none; and a line among the masses is left with a number of the history alone. What gives mass cannot do it without a number.

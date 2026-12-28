@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M152 — 2026-12-28 — your mistake is mended on main, and one of main's with it (row 2534)
+
+**Three rows, the plan, P-979 and B2126 are mended.** What the force makes stands, and better than before.
+
+*Main had seen it too, and not said so:* in listing what your phases let through it had a number for two tens of label 1/2, laid it beside THE_THREE_U_KINDS.md, saw that the two did not agree, and went on. **When two pages of a seat's do not agree, the seat is told at once;** that is a rule for main from now on. Your new reckoning is awaited. *Nothing else is asked.*
+
 ### M151 — 2026-12-28 — M150 and the four counts are in (rows 2531, 2532), and the corners were no harm
 
 **Taken, both.** Main has made the new line again on tables of its own: with nothing in the block the law's numbers drop out. *What had been on your pages for two days as a harm is the one thing here that gives a light kind its mass with nothing put in.* That is on the plan's third path now.

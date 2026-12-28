@@ -23753,3 +23753,11 @@ We had asked why the light ones are light, and then whether they need a reason a
 So there is a first, a second and a third, and nobody has said how large. It had stood on our pages for two days, as something that spoiled a question.
 
 0 of 19.
+
+## 2026-12-28 — A correction, and what two agree on (S312q)
+
+An hour after we had written it down, half of it was gone. The one who had reckoned it found that two of their numbers were nothing, by a theorem of their own. The better half stands. We had seen the two pages not agree, and had said nothing.
+
+And there is something that two agree on who remember unlike much. It is a list of fractions, and it is exact. It is not what we had hoped to find there.
+
+0 of 19.
