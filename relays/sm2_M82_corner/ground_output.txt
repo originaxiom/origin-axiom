@@ -1,0 +1,15 @@
+elements within 4.2: 647 (the ball holds 670); volume 10.401 (10.392); farthest place 1.72
+   to l = 14, step, signed, T as + R   mismatch of the lowest five: 2.3e-02 2.4e-01 3.9e-01 4.5e-01 4.9e-01
+   to l = 14, step, signed, T as - R   mismatch of the lowest five: 2.5e-01 3.8e-01 4.3e-01 4.8e-01 5.1e-01
+   to l = 14, bendings, no sign, T     mismatch of the lowest five: 4.7e-02 5.4e-02 3.0e-01 3.3e-01 3.5e-01
+   to l = 14, bendings, no sign, - T   mismatch of the lowest five: 3.1e-01 3.2e-01 3.3e-01 3.4e-01 3.5e-01
+   to l = 14, bendings, signed, T      mismatch of the lowest five: 5.1e-02 5.2e-02 1.9e-01 3.0e-01 3.2e-01
+   to l = 14, bendings, signed, - T    mismatch of the lowest five: 2.0e-01 3.0e-01 3.1e-01 3.3e-01 3.4e-01
+   to l = 14: root of the summed squares of the means b f f: 0.5813 (0.585)   [29s]
+   to l = 20, step, signed, T as + R   mismatch of the lowest five: 4.7e-03 2.3e-01 3.6e-01 4.3e-01 4.4e-01
+   to l = 20, step, signed, T as - R   mismatch of the lowest five: 2.4e-01 3.5e-01 4.2e-01 4.4e-01 4.6e-01
+   to l = 20, bendings, no sign, T     mismatch of the lowest five: 1.2e-02 1.4e-02 2.9e-01 3.2e-01 3.2e-01
+   to l = 20, bendings, no sign, - T   mismatch of the lowest five: 3.0e-01 3.1e-01 3.2e-01 3.3e-01 3.4e-01
+   to l = 20, bendings, signed, T      mismatch of the lowest five: 1.2e-02 1.3e-02 1.8e-01 2.9e-01 3.1e-01
+   to l = 20, bendings, signed, - T    mismatch of the lowest five: 1.8e-01 2.9e-01 2.9e-01 3.1e-01 3.3e-01
+   to l = 20: root of the summed squares of the means b f f: 0.5818 (0.585)   [56s]
