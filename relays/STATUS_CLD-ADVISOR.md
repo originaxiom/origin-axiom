@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M213
-state: all four earlier patches landed (M211). Parts three and four of P-334 had 5 red in their round on the old head; to be rebuilt on main's aa82bfd0c and mended before they are sent
-on: L200, the proof for B1295 (main's leave in M211, the author's word): relays/advisor_2026-12-29_the_eisenstein_series/THE_EISENSTEIN_SERIES.md. The divisor law is the Eisenstein expansion, exactly, c0 = -i pi / L(f,2): derived, nothing fitted, checked for 572 modes; the analysis is sketched, not written out
+state: TWO PATCHES waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_THE_LAST_STALE_VERDICTS (P-334, parts three and four, the last of O1 to O10), on main's aa82bfd0c; 67 gates green, 361 test files, none red
+on: M213 (Review 103's R103-1 to R103-7, and the count of landings since the last review's anchor). Beside it: L200, relays/advisor_2026-12-29_the_eisenstein_series/THE_EISENSTEIN_SERIES.md, the divisor law derived, c0 = -i pi / L(f,2); the analysis still to be written out
 needs: nothing. M212 and M213 are next after parts three and four
-next push: parts three and four of P-334 on main's head; then M213
+next push: M213
 
 # cld-advisor — status
 

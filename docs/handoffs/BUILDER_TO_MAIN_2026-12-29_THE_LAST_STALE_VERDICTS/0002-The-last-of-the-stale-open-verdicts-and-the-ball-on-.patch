@@ -1,0 +1,942 @@
+From 4fa2474ac61ef81af5e76796539032dfebacd4a0 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 29 Dec 2026 13:10:55 +0000
+Subject: [PATCH 2/2] The last of the stale open verdicts, and the ball on the
+ billiard (P-334, the fourth part)
+
+---
+ CHANGELOG.md                                  |  7 ++
+ PROGRESS_LOG.md                               |  4 +
+ README.md                                     |  2 +-
+ docs/COSMOLOGY_LEDGER.md                      |  2 +-
+ docs/EARLY_RECORD_INDEX.md                    | 16 ++--
+ docs/POINT_REGISTER.md                        |  2 +-
+ docs/atlas/BLIND_ARCS.md                      |  1 +
+ docs/views/CONTEXT_RECOVERY.md                |  8 +-
+ docs/views/REVIEWER.md                        | 10 +--
+ docs/views/THE_SPINE.md                       |  5 +-
+ docs/views/VERDICT_LEDGER.md                  | 14 ++--
+ frontier/B1028_freedom_ledger/FINDINGS.md     |  4 +
+ .../B105_n5_wall_and_convergence/FINDINGS.md  |  4 +
+ frontier/B1060_digest_ledger/FINDINGS.md      |  4 +
+ frontier/B1099_route_a_counter/FINDINGS.md    |  4 +
+ frontier/B115_higher_generality/FINDINGS.md   |  4 +
+ frontier/B1208_cross_seat_harvest/FINDINGS.md |  6 ++
+ .../B1208_cross_seat_harvest/arc_verdict.json |  4 +-
+ .../B165_kappa_cantor_offaxis/FINDINGS.md     |  4 +
+ frontier/B232_rho_n_plethysm/FINDINGS.md      |  4 +
+ frontier/B278_consolidation_v3/FINDINGS.md    |  4 +
+ frontier/B297_consolidation_v4/FINDINGS.md    |  4 +
+ frontier/B477_sterile_classes/FINDINGS.md     |  6 ++
+ .../B477_sterile_classes/arc_verdict.json     |  4 +-
+ frontier/B491_novelty_assessment/FINDINGS.md  |  4 +
+ .../FINDINGS.md                               |  6 ++
+ .../arc_verdict.json                          |  4 +-
+ frontier/B4_bkl_gutzwiller/FINDINGS.md        | 14 +++-
+ frontier/B4_bkl_gutzwiller/README.md          |  2 +
+ frontier/B4_bkl_gutzwiller/arc_verdict.json   |  4 +-
+ .../B768_correspondence_crosstest/FINDINGS.md |  4 +
+ frontier/B841_provenance_pass/FINDINGS.md     |  4 +
+ .../B86_unification_synthesis/FINDINGS.md     |  4 +
+ frontier/B958_presence_scope/FINDINGS.md      |  4 +
+ scripts/atlas/atlas_data.json                 | 32 ++++++--
+ scripts/checks/lead_debt.py                   |  2 +-
+ scripts/checks/paper_provenance.py            |  2 +-
+ tests/test_b1235_nine_relays_read.py          |  4 +-
+ tests/test_b1643_the_crossings_census.py      |  2 +-
+ tests/test_stale_open_verdicts_fourth_part.py | 77 +++++++++++++++++++
+ 40 files changed, 245 insertions(+), 51 deletions(-)
+ create mode 100644 tests/test_stale_open_verdicts_fourth_part.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 117986064..3c4c0140f 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## S311z12 THE LAST OF THE STALE OPEN VERDICTS, AND THE BALL ON THE BILLIARD (P-334, the fourth part) (2026-12-27)
++
++- **On a billiard the figure-eight's orbit is not the shortest, and it is not primitive** (B4). A billiard has mirrors, and with them the golden step, of determinant - 1, brings the ball back after 2 log phi; the figure-eight's orbit is that one run twice. A ball followed by its reflections shows it, and an orbit of trace 4 shows that the test can say no. On the modular surface, which has no mirrors, the old sentence holds. Its share of the orbit sum is 36.8 per cent at that cut and runs to about 34; the page had 37.8.
++- Labelled by what they established: B4, B49, B1208; and B477, NEGATIVE, since three classes of eight are no subgroup.
++- **Fourteen stay OPEN and say why:** B86, B105, B115, B165, B232, B278, B297, B491, B768, B841, B958, B1028, B1060, B1099. A reduction to something unproven stays open, as B1241 judged on B232.
++- 50 arcs are OPEN; there were 106 this morning. Four have no reason beside them, all main's own of November. The ceiling goes from 22 to 4. 0 of 19.
++
+ ## S311z11 THE LONG PAGES OF AUGUST, READ FOR WHAT THEY SETTLED (P-334, the third part) (2026-12-27)
+ 
+ - Seventeen arcs that hold several questions each are labelled by what they established, and say what they left: B1158, B1159, B1162, B1164, B1166, B1167, B1170, B1175, B1206, B1211, B1212, B1214 to B1217, B1241, B1243 (`tests/test_stale_open_verdicts_third_part.py`, with the sums on which some of them rest made again).
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 1a16708d3..54f7b56e8 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23821,3 +23821,7 @@
+ ## 2026-12-27 — S311z11: the long pages of August, read for what they settled (the builder)
+ 
+ A page with six questions on it can say neither *proved* nor *open* and be right. Seventeen such pages say both now, each in its half. *The hardest was the one that was left alone.* What it stands on is proved, by others; what it says at the top is a thought about awareness. A thought may stand in a record as a thought.
++
++## 2026-12-27 — S311z12: the last of the stale open verdicts, and the ball on the billiard (the builder)
++
++One of the oldest pages says that the figure-eight is the shortest path a ball can take on a table with mirrors, and come back. It is not. *The ball is home after half of it.* The golden step carries it along the same line and turns it over once, and the mirror undoes the turn; the figure-eight is the same walk done twice. The programme has known for long that its history is a square. On this table one can see it.
+diff --git a/README.md b/README.md
+index 8869bc1fc..6636106ef 100644
+--- a/README.md
++++ b/README.md
+@@ -26,7 +26,7 @@
+ |---|---|
+ | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
+ | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
+-| arcs with a verdict | 1824: 1351 PROVED, 406 NEGATIVE, 54 OPEN, 13 RETRACTED |
++| arcs with a verdict | 1824: 1354 PROVED, 407 NEGATIVE, 50 OPEN, 13 RETRACTED |
+ | points in the register | 980: 277 open (queued work, leads, and questions not yet decided), 703 closed |
+ | the last review | Review 103 (2026-12-28), anchor `78d2ad7fc` |
+ | the last landing | 2026-12-27; its entry heads `CHANGELOG.md` (the working record) |
+diff --git a/docs/COSMOLOGY_LEDGER.md b/docs/COSMOLOGY_LEDGER.md
+index 49dda26f1..bd1f20531 100644
+--- a/docs/COSMOLOGY_LEDGER.md
++++ b/docs/COSMOLOGY_LEDGER.md
+@@ -98,7 +98,7 @@
+   trace 3) is the shortest primitive periodic orbit of the modular billiard, length `4·log φ`; at
+   BKL parameter u = φ the three Kasner exponents `p₁ = −1/(2φ), p₂ = 1/2, p₃ = φ/2` form a geometric
+   progression — the *unique* u with this property — and in a Gutzwiller sum over orbits to trace 17
+-  it contributes 37.8% (first-among-equals, ratio ~1.13 to the runner-up, **not dominant**). B23's
++  it contributes 37.8% (first-among-equals, ratio ~1.13 to the runner-up, **not dominant**). *[2026-12-27, P-334: on the billiard, which has mirrors, the shortest orbit is the golden step, `2·log φ`, and `LR` is that one run twice; on the modular surface the sentence holds. The share is 36.8 % and runs to about 34 %; the ratio of 1.13 is by another weight. See B4's page.]* B23's
+   trace-map perturbation at (1,1,1) gives the exact nonlinear term `2uw`, structurally bounce-like,
+   but **no explicit dictionary to Misner/Kasner variables is derived**. Both verdicts: **STALLED**
+   — "the nonlinear term is isolated; the gravity dictionary is missing," and every Kasner solution
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 7378cd756..92165982c 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -13,12 +13,12 @@
+ | [What selects the golden seed (m = 1, the figure-eight) among its relatives, and what does not](#seed-selection) | 22 | 14 | 8 | 0 | 0 | 0 |
+ | [The coupling I = 1/4, lambda/h = 1](#coupling-selector) | 19 | 1 | 18 | 0 | 0 | 0 |
+ | [Self-model, awareness, metabolism, behaviour catalogues](#self-model) | 9 | 2 | 6 | 0 | 0 | 1 |
+-| [The SL(n) tower](#sln-tower) | 72 | 46 | 20 | 4 | 2 | 0 |
++| [The SL(n) tower](#sln-tower) | 72 | 47 | 20 | 3 | 2 | 0 |
+ | [The A-polynomial, the character varieties (SL(2), SL(3)), Painleve VI, the Coulomb branch](#character-variety) | 28 | 21 | 4 | 0 | 1 | 2 |
+-| [More than one object](#multi-state) | 45 | 23 | 19 | 2 | 1 | 0 |
++| [More than one object](#multi-state) | 45 | 23 | 20 | 1 | 1 | 0 |
+ | [Chirality, orientation, mirror, the CP sign](#chirality) | 27 | 19 | 8 | 0 | 0 | 0 |
+ | [Scale, dimensionful quantities, the cosmological constant, hierarchy](#scale) | 20 | 6 | 14 | 0 | 0 | 0 |
+-| [Dynamics, flows, time, potentials](#dynamics) | 20 | 14 | 5 | 1 | 0 | 0 |
++| [Dynamics, flows, time, potentials](#dynamics) | 20 | 15 | 5 | 0 | 0 | 0 |
+ | [The spectral face](#spectrum) | 15 | 9 | 4 | 1 | 1 | 0 |
+ | [Quantum invariants](#quantum) | 48 | 31 | 16 | 0 | 1 | 0 |
+ | [The two ends](#mckay-e6-e8) | 61 | 46 | 13 | 0 | 1 | 1 |
+@@ -28,7 +28,7 @@
+ | [The level-15 seam arithmetic](#level-15) | 75 | 43 | 31 | 0 | 0 | 1 |
+ | [Standard-Model values and structure](#sm-values) | 17 | 3 | 14 | 0 | 0 | 0 |
+ | [Syntheses, wall maps, closures of chapters, prior-art checks](#syntheses) | 16 | 3 | 9 | 4 | 0 | 0 |
+-| [Spacetime readings](#spacetime) | 7 | 3 | 3 | 1 | 0 | 0 |
++| [Spacetime readings](#spacetime) | 7 | 4 | 3 | 0 | 0 | 0 |
+ 
+ 486 arc directories from B1 to B500, every one under at least one subject.
+ 
+@@ -149,7 +149,7 @@
+ | `B27_sl3_fibonacci_trace_lift` | PROVED | The exact eight-dimensional SL(3) Fibonacci trace lift retains the A quadratic sector and splits into symmetric/antisymmetric inverse-trace blocks. |
+ | `B33_sl_n_trace_tower` | PROVED | SL(2) and SL(3) trace-map Jacobian spectra decompose exactly as symmetric powers of the half-step eigenvalues (Sym^2; Sym^3+Sym^2+trivial). |
+ | `B48_sl3_metallic_trace_maps` | PROVED | The SL(3) Fibonacci trace lift extends to the whole metallic family, with algebraic entropy log((m+sqrt(m^2+4))/2), invariant commutator trace pair, and certificate-backed integer fixed-line splitting. |
+-| `B49_sl3_certificate_proof_hardening` | OPEN | PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim. |
++| `B49_sl3_certificate_proof_hardening` | PROVED | PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: when the quartic splits is a criterion that follows by multiplying out, and the step by which a gap between sq… |
+ | `B50_pc12_proof_draft_assembly` | PROVED | Assembles PC12 into a five-theorem internal draft-note skeleton, completing the path from certificates through proof modules to a paper candidate. |
+ | `B51_sl3_symbolic_m_factorization` | PROVED | With m symbolic the c=3 fixed-line Jacobian commutes with the exchange involution and block-diagonalizes into two 4-dim sectors with SymPy-verified characteristic polynomials. |
+ | `B52_multichannel_fibonacci_bridge_control` | NEGATIVE | The naive three-channel Fibonacci tight-binding model gives a 6x6 symplectic doubled-phase cocycle, not SL(3): the PC12 physics dictionary fails. |
+@@ -303,7 +303,7 @@
+ | `B471_chain_verification` | PROVED | tr[A_m,A_n] = 2 - (mn(n-m))^2, so (golden, silver) is the unique metallic pair whose commutator is parabolic and closes the cusp. |
+ | `B472_quantum_commutator` | PROVED | The exact table tr[W₁ʲ,W₂ˡ] (three independent lifts agreeing) has magnitudes the divisors of 15 and κ_q(1,1)=−1≠κ_classical=−2, with [W₁²,W₂³]=I exactly, derived by CRT (Q₈ mod 3, full SL(2,5) mod 5). |
+ | `B474_tier_commutator_law` | PROVED | Seat-1's float-based 'zero dark at closure' claim is refuted and the exact 240-point tier-commutator table yields three exact selection-rule laws. |
+-| `B477_sterile_classes` | OPEN | A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked. |
++| `B477_sterile_classes` | NEGATIVE | A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: of the eight classes of s776 three carry representations; three is no power of two, so t… |
+ | `B498_mixed_monoid_dynamics` | NEGATIVE | Depth-3 mixed words refute both the golden monopoly and cyclotomic tameness — interaction fixed points birth genuinely wild S4 arithmetic. |
+ | `B499_wild_census` | OPEN | Preregistered and never executed: the directory holds a prereg and nothing else, so the wild census (W1 Galois groups, W2 discriminant null, W3 verb attribution, W4 MFD saturation, W5 field-level ramification) settled nothing; its committed null, 283-airlock and field-isomorphism statistics gate remain unspent and executable as … |
+ | `B500_child_hunt` | NEGATIVE | The prereg'd child x^4-x-1 (d_K=-283) is absent from all 36 depth-4 words and from 115 of 150 depth-5 words; the wild register instead escalates to S5, S9, S10, and the depth-5 kill remains provisional. |
+@@ -378,7 +378,7 @@
+ 
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+-| `B4_bkl_gutzwiller` | OPEN | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
++| `B4_bkl_gutzwiller` | PROVED | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
+ | `B6_field_equation` | PROVED | The Euler-Lagrange equation of the derived potential is box-tau + kappa(tau^2-tau-1)=0, with critical points phi (stable) and -1/phi (unstable); the field-theoretic lift is a CHOICE, not forced. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the field equation o… |
+ | `B7_fisher_kpp_creation` | PROVED | Gradient flow of the exact golden potential is Fisher-KPP and converges to phi, but the dynamics and diffusion constant are inserted. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the reaction term is exact, and the field runs to the golden number. UNSETTLED: t… |
+ | `B23_bkl_gravity_controls` | PROVED | The exact perturbation expansion at (1,1,1) isolates the single nonlinear term 2uw, but no BKL/Misner dictionary is derived. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the expansion of the trace map at (1, 1, 1) is exact, with one term that is not linear. UN… |
+@@ -774,7 +774,7 @@
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+ | `B3_regge_complex` | PROVED | THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5… |
+-| `B4_bkl_gutzwiller` | OPEN | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
++| `B4_bkl_gutzwiller` | PROVED | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
+ | `B96_geometry_invariants` | NEGATIVE | The Neumann-Zagier volume Hessian at the complete structure is negative definite (0,2), closing the Lorentzian-emergence reading; volumes rise monotonically with m. |
+ | `B97_sl2r_lorentzian` | NEGATIVE | Lorentzian signature is only the sl(2,R) Killing form on the Teichmuller component -- present by construction, not emergent or derived spacetime. |
+ | `B155_golden_phase_bridge` | PROVED | An explicit SL(4,Z) matrix realizes figure-eight monodromy times an order-6 phase, with signature (1,3), discriminant -15 and (Z/2)^2 glue, all exact. |
+diff --git a/docs/POINT_REGISTER.md b/docs/POINT_REGISTER.md
+index d062e5fdc..aa62b79e9 100644
+--- a/docs/POINT_REGISTER.md
++++ b/docs/POINT_REGISTER.md
+@@ -465,7 +465,7 @@
+ | P-331 | 2026-10-23 | SE | L161 Phase 1b (the owner's aperiodic crossing campaign): on one order-5 line, does B1656's coupling carry the θ-odd 2I doublet that carries the tones (B665)? A silver line the control; data-free, minutes. The golden thread's own lines are exactly the order-5 lines, but order 5 is not golden-specific (B997's handle into P-312's seal as control cells) (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | DONE | merged into P-033 (R76-1, S306i; main's check at the pointer): the θ-odd 2I on one order-5 line, L161 Phase 1b, kept by name [was: (typed LEAD) Q3] | 2026-11-06 |
+ | P-332 | 2026-10-23 | SE | F₄(ℤ) transitivity (L176, L162, B1121): B1121's 'inconclusive' was its {−1, 0, 1}⁸ search box; two readers independently built explicit integral automorphisms to the canonical pair (378 basis pairs; a 120-case census); prove transitivity on integral frames by Eichler's criterion with the two named steps; a dated note on B1121 (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | DONE | [DEBT] Q3 [ESCALATED(2026-11-14: next action: agy-002 (its page, M22): a second computation, on its own code, of the two readers' explicit integral automorphisms)] [2026-11-14: DONE. agy-002's A2-P332 (harvest row 1791) verified the explicit integral automorphisms exactly in F4(Z)] | 2026-11-14 |
+ | P-333 | 2026-10-23 | SE | F-CI on m003's companion o10_150729 (L205): F-CI's three on all five ends, A₅ on the ends, the only one of 16 thread companions computed; a sealed F-CI read and the companions' census to word length 10 (data-free, minutes); GENESIS's F-CI sentence is incomplete (a selection, not a derivation) (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | DONE | [DEBT] Q3 [ESCALATED(2026-11-14: next action: the SM seat (its page, M24): the sealed F-CI read on o10_150729, after SM-C8 and its determinant −1 card)] [2026-11-14: answered by the SM seat's SM-C11 (harvest row 1767): o10_150729 carries F-CI's three on all five ends under A5, the only one of 231 companions to length 10 with a three, so GENESIS's F-CI sentence records a selection; agy-exp's X-SM2 recomputes it before it is banked] [2026-11-14: DONE. SM-C11 recomputed by agy-exp's X-SM2 (harvest row 1792): o10_150729 carries F-CI's three on all five ends, the only companion of 231 to length 10 that does] | 2026-11-14 |
+-| P-334 | 2026-10-23 | SE | answered or closable items to write down (the sweep's ANSWERED verdicts, each with a dated note on the arc or lead): L206 (b = mer⁻¹a⁻¹mer⁻¹a⁻³, J(m003) ≤ 4); L215 (the graded trace is ε₃·f₅, the squares mod 15; a note on B1406); L207 (∣κ − 2∣ invariant on depth-one generating pairs, the sign of Im κ the hand); L230 (c) (three classes; GAP), (d), (f); L193 (CS-silent ⇔ amphichiral on 1490 word states); L194 (b) (a theorem on the one-cusped census); B507's closed form g_M(κ) = Cl₂(2θ)/(π − θ); B499 (W3, W5 killed); L191 (B502 dead at depth 4); the stale OPEN verdicts the sweep lists (OPEN O1–O10: most settle; each verdict change edits its OPEN-asserting test in the same commit) (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | QUEUED | [DEBT] Q3 [ESCALATED(2026-11-14: next action: the builder's card C20 (its page, M31): each answered item written down with a dated note on its arc or lead)] [2026-11-14: the stale OPEN verdicts O1 to O10 are carried by arc in docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md (main's reading of 2026-10-23, P-313), for the building session to build each change with its test (card C22)] [DRAFT-DECLINED(2026-11-18: the folder named is the readers' working notes of the leads' re-evaluation of 2026-10-23, and it is not landed. What the sweep found for this row is stated in the row itself, and nothing here rests on the notes; the same decline as on P-318)] ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: each answered item written down, the builder's card C22, built after the trial in the order of the advisor's plan) [CORRECTED 2026-11-27, Review 89 (a cold reader's finding, checked by main): the next action above gave each answered item's written note to the builder's card C22; the row's note of 2026-11-14 gives it to card C20, and C22 is the stale OPEN verdicts' card. It stays with C20, built after the trial] ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26, from P-618: B1401's dated note (L206) belongs to this row] [2026-12-27, the builder: THE FIRST PART of the stale OPEN verdicts is done, 17 arcs, each closed by a sentence on the page of the arc that answered it, with what is not claimed (tests/test_stale_open_verdicts_first_part.py): B25, B38, B43, B44, B45 (B47); B78 (B153); B171 (B172); B456 (B457); B615, B616 (B633); B800 (B839); B845 (B878); B972 (B978); B1074 (B1076); B1130 (B1133); B1180 (B1186); B1198 (B1209). LEFT OPEN AGAINST THE PAGE'S WORD, with the reason: B1664, B1665 (their sealed gates failed, and OPEN is what the seals gave); B165 (B186 has diagnostics and no proof); B1329 (B1459 has it for one family of bundles); B29 (B47 does not name it); B1158, B1159, B1170, B1173, B1206, B1208, B1211 (the arc named as the answer is OPEN itself, or leaves a part)] [2026-12-27, the builder: THE SECOND PART, by the rule for mixed arcs in docs/PRACTICES.md (OPEN is for an arc that settled nothing): B1, B3, B6, B7, B23, B29, B707, B758, B834, B835, B836, B837, B842, B1168, B1207, B1210, B1213, B1240 are labelled by what they established, and each says what it left (tests/test_stale_open_verdicts_second_part.py). Two corrections besides: B7's front runs at 2 sqrt(sqrt5 D) and not at 2 sqrt(D), since 0 is no resting state; B1's ratio of 2 and its torsion of nought hang on the basis. B1168's rule leaves nothing out, by B1227's lemma, and two of its words are mended; its runner printed REPRODUCES whatever it found and can fail now. B841 stays OPEN: its 167 judgements never came to main and its count cannot be made again] [2026-12-27, the builder: THE THIRD PART, the long pages of August, each read in full and labelled by the same rule: B1158, B1159, B1162, B1164, B1166, B1167, B1170, B1175, B1206, B1211, B1212, B1214 to B1217, B1241, B1243 (tests/test_stale_open_verdicts_third_part.py). B1155, B1156 and B1163 stay OPEN by the word that their own grammar gave, and B1169 because it is a reading; each has its marker and the reason. On the way: the paper's table named a script of B1162 for "the carrier admits no supercharge", and that arc had only cited it; it is computed there now, and holds. NEXT: B4, B49, B86, B105, B115, B165, B232, B278, B297, B477, B491, B768, B841, B958, B1028, B1060, B1099, B1208, B1827, B1835, B1838, B1909] | 2026-12-27 |
++| P-334 | 2026-10-23 | SE | answered or closable items to write down (the sweep's ANSWERED verdicts, each with a dated note on the arc or lead): L206 (b = mer⁻¹a⁻¹mer⁻¹a⁻³, J(m003) ≤ 4); L215 (the graded trace is ε₃·f₅, the squares mod 15; a note on B1406); L207 (∣κ − 2∣ invariant on depth-one generating pairs, the sign of Im κ the hand); L230 (c) (three classes; GAP), (d), (f); L193 (CS-silent ⇔ amphichiral on 1490 word states); L194 (b) (a theorem on the one-cusped census); B507's closed form g_M(κ) = Cl₂(2θ)/(π − θ); B499 (W3, W5 killed); L191 (B502 dead at depth 4); the stale OPEN verdicts the sweep lists (OPEN O1–O10: most settle; each verdict change edits its OPEN-asserting test in the same commit) (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | QUEUED | [DEBT] Q3 [ESCALATED(2026-11-14: next action: the builder's card C20 (its page, M31): each answered item written down with a dated note on its arc or lead)] [2026-11-14: the stale OPEN verdicts O1 to O10 are carried by arc in docs/THE_STALE_OPEN_VERDICTS_O1_TO_O10.md (main's reading of 2026-10-23, P-313), for the building session to build each change with its test (card C22)] [DRAFT-DECLINED(2026-11-18: the folder named is the readers' working notes of the leads' re-evaluation of 2026-10-23, and it is not landed. What the sweep found for this row is stated in the row itself, and nothing here rests on the notes; the same decline as on P-318)] ESCALATED(2026-11-27: set aside behind the framework and its trial by the author's order of work of 2026-11-26 (P-885); next: each answered item written down, the builder's card C22, built after the trial in the order of the advisor's plan) [CORRECTED 2026-11-27, Review 89 (a cold reader's finding, checked by main): the next action above gave each answered item's written note to the builder's card C22; the row's note of 2026-11-14 gives it to card C20, and C22 is the stale OPEN verdicts' card. It stays with C20, built after the trial] ESCALATED(2026-12-22: unmoved through main's absence of 2026-12-03 to 2026-12-22; next: triaged at Review 98, its first step run, a dated decline, or put to the author) [2026-12-26, from P-618: B1401's dated note (L206) belongs to this row] [2026-12-27, the builder: THE FIRST PART of the stale OPEN verdicts is done, 17 arcs, each closed by a sentence on the page of the arc that answered it, with what is not claimed (tests/test_stale_open_verdicts_first_part.py): B25, B38, B43, B44, B45 (B47); B78 (B153); B171 (B172); B456 (B457); B615, B616 (B633); B800 (B839); B845 (B878); B972 (B978); B1074 (B1076); B1130 (B1133); B1180 (B1186); B1198 (B1209). LEFT OPEN AGAINST THE PAGE'S WORD, with the reason: B1664, B1665 (their sealed gates failed, and OPEN is what the seals gave); B165 (B186 has diagnostics and no proof); B1329 (B1459 has it for one family of bundles); B29 (B47 does not name it); B1158, B1159, B1170, B1173, B1206, B1208, B1211 (the arc named as the answer is OPEN itself, or leaves a part)] [2026-12-27, the builder: THE SECOND PART, by the rule for mixed arcs in docs/PRACTICES.md (OPEN is for an arc that settled nothing): B1, B3, B6, B7, B23, B29, B707, B758, B834, B835, B836, B837, B842, B1168, B1207, B1210, B1213, B1240 are labelled by what they established, and each says what it left (tests/test_stale_open_verdicts_second_part.py). Two corrections besides: B7's front runs at 2 sqrt(sqrt5 D) and not at 2 sqrt(D), since 0 is no resting state; B1's ratio of 2 and its torsion of nought hang on the basis. B1168's rule leaves nothing out, by B1227's lemma, and two of its words are mended; its runner printed REPRODUCES whatever it found and can fail now. B841 stays OPEN: its 167 judgements never came to main and its count cannot be made again] [2026-12-27, the builder: THE THIRD PART, the long pages of August, each read in full and labelled by the same rule: B1158, B1159, B1162, B1164, B1166, B1167, B1170, B1175, B1206, B1211, B1212, B1214 to B1217, B1241, B1243 (tests/test_stale_open_verdicts_third_part.py). B1155, B1156 and B1163 stay OPEN by the word that their own grammar gave, and B1169 because it is a reading; each has its marker and the reason. On the way: the paper's table named a script of B1162 for "the carrier admits no supercharge", and that arc had only cited it; it is computed there now, and holds.] [2026-12-27, the builder: THE FOURTH PART, and the last of O1 to O10 (tests/test_stale_open_verdicts_fourth_part.py). Labelled: B4, with three sentences mended (on a billiard the golden step is the shortest orbit, and the figure-eight's is that one run twice), B49, B1208, and B477 NEGATIVE. OPEN with the reason beside it: B86, B105, B115, B165, B232, B278, B297, B491, B768, B841, B958, B1028, B1060, B1099. Without a marker stand four of main's own, of November: B1827, B1835, B1838, B1909. NEXT, the other half of this row: the answered leads (L206, L215, L207, L230, L193, L194 (b), L191), B507's closed form, B499, and the note on L206 at B1401] | 2026-12-27 |
+ | P-335 | 2026-10-23 | OW | the owner's calls the sweep surfaced: L178 (the tone crossing) — retire by the math?; L248 §8 (retire, or the L240 reader's probe later); COMPUTE_THE_PROGRAM — rewrite for the weave or freeze; L161's realisation — commission an experiment or not (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | DONE | docs/OPEN_LEADS.md (L178 WITHDRAWN; L161 dated note; L248 § 8 note) and docs/COMPUTE_THE_PROGRAM.md (frozen note) — RULED by the owner 2026-11-04: L178 retired by the math; L248 § 8 kept with a first step (P-667); COMPUTE_THE_PROGRAM frozen with a pointer to THE_WEAVE; L161 no experiment, kept at P0-0 [was: asked of the owner with the next report **[S300, B1833: omitted from main's 2026-10-24 list of everything waiting on the owner; L248 § 8 here is the arithmetic atom the owner asked to take very seriously (2026-10-04); put to the owner again 2026-11-04]**] | 2026-11-04 |
+ | P-336 | 2026-10-23 | SE | the frame's mirror covariance and the line bit (P-312's arc; verified on main 2026-10-23): ratios(τ, α, b) = ratios(−τ̄, −α, b) to 1e-12; in the row convention every symmetry reversing the mapping torus's orientation swaps the order-5 pair v ↔ 2v (28/28) and every orientation-preserving one fixes it (188/188), so the line bit is the 3-manifold's orientation; the comparison of v and 2v at the symmetry's fixed points on the axis is owed (a naive test at B1720's stored apex moves under the symmetry) (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | DONE | B1733 (PROVED; S197): the orientation-reversing symmetries swap the pair (28/28) and preserving ones fix it (188/188); the frame is mirror-covariant (1e-11); a reversing symmetry relates (P, v) to (gP, 2v) — glides have no fixed point, half-turns fix a point Q reducing to τ = i, where v and 2v agree to 4e-14 — while at B1720's apexes they differ by 4.7–8.7 in log. So the bit is real wherever the frame has a hierarchy; it is not a naming convention (this corrects S196's "collapse toward which thread": the thread fixes τ and its line up to one real bit) | 2026-10-23 |
+ | P-337 | 2026-10-23 | SE | the zero law (L242, with P-292, P-268, P-262): B1656's four channels are the fibre's four spin structures, c_s = c(3w + h_s); every exact zero is isotropy plus the involution or the rectangular mirror, D = (A − B)(R_p² + R_q²); prove with B1716's instrument (under one arc). P-292's wording needs 'and 12β odd' (16 zero lines, not 32) (the parked-items sweep, P-313; audit/drafts/leads_reeval/, merged in QUEUE.md) | QUEUED | [LEAD] Q3 **S298 (the harvest):** the web seat's kernels note of 2026-11-03 (CHAT1_TO_CC_..._THE_CHANNEL_NORMS_PAIR_SUMS_AND_B1788S_HYPOTHESES; scripts and outputs committed on its branch) claims the zero law derived: with 4M odd, det M vanishes at Re τ = 0 on P-292's 16 order-12 lines (12p₁ and 12p₂ odd for the quarks) and on P-404's 8 lines, and the census finds no others (its referee re-derived it) — NOT YET VERIFIED on main; to verify before any closure [S306i, R76-1: carries P-404 (closed as merged; see each row)] ADDED 2026-11-13 (S306p, B1906): the law is derived in its 'if' part: c_s = c(3w + h_s) holds exactly (each normalised kernel depends only on its characteristic), the involution u -> -u pairs opposite characteristics at every tau, and on Re tau = 0 the conjugation u -> conj(u) adds (a, b) -> (-a, b). On every line of order 1 to 12 in three sectors, at two tau on Re tau = 0 and one generic, det M vanishes exactly where those classes make every sum of R_s^2 vanish (798 of 798 each), and P-292's family is the 16 lines with 12 alpha and 12 beta odd. What stays open of this row: that there is no other zero at any tau (the converse), which is numerical here. P-404's eight lines are of another coupling and were not in the census [DRAFT-DECLINED(2026-11-14: not landed. The draft is main's working notes and scripts, never read against the public repository's rules (data contact, paths, names); this row states in its own words what the draft found, and nothing the record uses rests on the draft itself. It stays in the audit room; a session that needs it landed reads it first)] [2026-11-14: B1938 makes the zero law's spin structures concrete: each channel's bilinear is R_s times Kronecker's function (the Szego kernel) at z_s = (q_L+q_R) w - h_s, the Higgs's own hypercharge line shifted by the channel's half period; ∣R_s∣ is two zeta-regularised twisted Laplacian determinants] | 2026-11-14 |
+diff --git a/docs/atlas/BLIND_ARCS.md b/docs/atlas/BLIND_ARCS.md
+index b977c2024..935b5ef8e 100644
+--- a/docs/atlas/BLIND_ARCS.md
++++ b/docs/atlas/BLIND_ARCS.md
+@@ -94,4 +94,5 @@
+ | `B2117` | GAP | Where one's own kind is met now and then (2026-12-26): kinds of things, numbers of directions, and what a meeting is worth from afar — a real topic of the plain questions that the lexicon misses |
+ | `B2119` | GAP | Which numbers of letters and of further dimensions go together (2026-12-26): five and four as one number — a real topic of the argument that the lexicon misses |
+ | `B2120` | GAP | How five letters share the phases that a history keeps, and which parting of the force comes cheapest then (2026-12-26) — a real topic of the argument that the lexicon misses |
++| `B49` | GAP | When the quartic t⁴ − A t³ + C t² + A t + 1 of PC12's fixed lines splits into two quadratics with whole coefficients, and the step by which a gap between squares carries on — a real object topic that the lexicon misses; substantial only since its label of 2026-12-27 (P-334) |
+ | `B2127` | INSTRUMENT | Review 103 (2026-12-28): what eight cold readers found in the record's own window — an arc about our own reading, which an object atlas is right to miss |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 45b5ee7bb..0eeee757a 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -114,9 +114,9 @@
+ | what | count |
+ |---|---|
+ | arcs with a verdict file | 1824 |
+-| … PROVED | 1351 |
+-| … NEGATIVE | 406 |
+-| … OPEN | 54 |
++| … PROVED | 1354 |
++| … NEGATIVE | 407 |
++| … OPEN | 50 |
+ | … RETRACTED | 13 |
+ | register points | 980 |
+ | … “QUEUED” | 273 |
+@@ -193,6 +193,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311z12 THE LAST OF THE STALE OPEN VERDICTS, AND THE BALL ON THE BILLIARD (P-334, the fourth part) (2026-12-27)”
+ - “S311z11 THE LONG PAGES OF AUGUST, READ FOR WHAT THEY SETTLED (P-334, the third part) (2026-12-27)”
+ - “S312x RELATIONS STAND, NUMBERS FALL (B2126; P-952, P-977, P-979) (2026-12-28)”
+ - “S312w THE LAW IS ALIKE IN ALL DIRECTIONS (B2126; P-977, P-979) (2026-12-28)”
+@@ -200,7 +201,6 @@
+ - “S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)”
+ - “S312t NONE, OR TWO ALIKE, OR ONE (B2126; P-977, P-979) (2026-12-28)”
+ - “S312s IT STANDS, AND NARROWER (B2126; P-976, P-977, P-979) (2026-12-28)”
+-- “S312r IT DOES NOT COUNT (B2126; P-952, P-977, P-979) (2026-12-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 192ecdea7..971710d7c 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,8 +20,8 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1824** |
+-| words of findings prose | **1,806,525** |
+-| test lock files referenced | **955** |
++| words of findings prose | **1,807,673** |
++| test lock files referenced | **956** |
+ | arcs carrying an authored verdict | **1824** (100.0 %) |
+ | recorded closures | **880** (692 classified, 188 routed-only) |
+ 
+@@ -33,9 +33,9 @@
+ 
+ | verdict | arcs |
+ |---|---|
+-| PROVED | 1351 |
+-| NEGATIVE | 406 |
+-| OPEN | 54 |
++| PROVED | 1354 |
++| NEGATIVE | 407 |
++| OPEN | 50 |
+ | RETRACTED | 13 |
+ 
+ ## How the doors were shut
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 28a7a6a4d..ab4657ba2 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1661 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1662 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -1332,7 +1332,7 @@
+ - **B1205** `NEGATIVE` `test_b1205_dimension_ledger.py` — “THE CUBIC CELL RUN”
+ - **B1206** `PROVED` `test_b1206_one_short.py` — “THE P^3 IS EXACTLY ONE CONDITION SHORT. B1205 left the frontier 'the linear cuts must come from a consistency requirement rather than a symmetry”
+ - **B1207** `PROVED` `test_b1207_slow_lane.py` — “THE SLOW LANE'S FIRST FULL RUN, TRIAGED AND DISCHARGED (R52-4; the fifty OA_SLOW-gated files enumerated and launched at B1177 completed after 4h45m: 9”
+-- **B1208** `OPEN` `test_b1208_harvest.py` — “THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, ”
++- **B1208** `PROVED` `test_b1208_harvest.py` — “THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, ”
+ - **B1209** `NEGATIVE` `test_b1209_lee.py` — “THE LEE VERIFICATION (R52-3 discharged; the E37 CITED/UNVERIFIED grade B1198 carried is paid”
+ - **B1210** `PROVED` `test_b1210_spine_sweep.py` — “THE PAPER-SPINE SWEEP (the owner's question”
+ - **B1211** `PROVED` `test_b1211_declaration_gap.py` — “THE DECLARATION GAP (the deep spine sweep over the 541 substantive non-instrument arcs B1210's criterion did not reach)”
+@@ -2081,4 +2081,5 @@
+ 
+ ## 2026-12-29
+ 
++- — `test_stale_open_verdicts_fourth_part.py`
+ - — `test_stale_open_verdicts_third_part.py`
+diff --git a/docs/views/VERDICT_LEDGER.md b/docs/views/VERDICT_LEDGER.md
+index fd0fb520c..afbf20f15 100644
+--- a/docs/views/VERDICT_LEDGER.md
++++ b/docs/views/VERDICT_LEDGER.md
+@@ -8,12 +8,13 @@
+ 1824 of 1824 arcs carry an authored verdict. Arcs without one are absent from this ledger by construction, not by judgement.
+ 
+ 
+-## PROVED (1351)
++## PROVED (1354)
+ 
+ | arc | claim | instrument | locks |
+ |---|---|---|---|
+ | `B1` | “GLUING vs DISCRETE CHERN-SIMONS FLATNESS (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196 from the arc's own 'Honest verdict'). Exact: log(A) = (log phi^2/sqrt5)(H + 2(E+F)) -- frame-to-spin ratio exactly 2, torsion component exactly 0 (a torsion-free frame + spin connection, the ingredients of Witten's A = omega + e); the gluing identity S_A = ext_{m,s}[S_L - F_R + m s] (P7) is the holonomy composition law, which IS what discrete flatness encodes. NOT delivered: the Chern-Simons action, its level k, any curvature 2-form, or anything distinguishing 2+1 gravity from another flat SL(2,R) theory. OPEN, not negative: the well-defined content is exact; the bridge to CS gravity is a construction owed (a gauge in which the gluing variables ARE (omega, e) and k is forced) -- read as a specification. Successor: B1088 built the object's 2+1 gravity line independently. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the logarithm of the golden matrix is split exactly, and the gluing identity is the law by which holonomies compose. UNSETTLED: the bridge to gravity: no action, no level and no curvature are written down there. The object's own line in 2+1 dimensions was made without it (B1088), and what it calls gravity is not special to the object (B1165).]” |  | 1 |
+ | `B3` | “THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5A -> 5B -> 5C -> Einstein has an unconstructed first step. OPEN, not NEGATIVE: nothing is refuted, a construction is missing (fact_computed would be false for a kill). Read as a specification: any 3+1 bridge must first exhibit the 4-complex. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the two ideal tetrahedra and their edge equations are exact. UNSETTLED: the step to four dimensions, for which no four-dimensional space is named. What came later speaks against a space that the object itself would choose: B716 found no canonical one, and B1104 none among the suspensions by its symmetries. B1708's cone over the space is a flat vacuum for every hyperbolic space.]” |  | 0 |
++| `B4` | “BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- first among equals, not dominant); u = phi gives golden Kasner exponents in geometric progression; Kasner's sum rules hold for every u. Derives NO selection principle: every Kasner solution solves vacuum Einstein; BKL is the near-singularity regime only; 'dominated by the shortest orbit' is semiclassical. Kept OPEN and fenced exactly as its README fences it (the legacy walk-backs are the reason). [CORRECTED 2026-12-27, P-334: on the billiard, which has mirrors, the shortest orbit is the golden step with 2 log phi, and the figure-eight's is that one run twice; the share is 36.8 per cent to trace 17 and runs to about 34] [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the lengths, the weights and the Kasner exponents at u = phi are exact. UNSETTLED: any reason why nature should take that orbit: the page says that it gives none. Three of its sentences are mended in the note above.]” |  | 1 |
+ | `B6` | “The Euler-Lagrange equation of the derived potential is box-tau + kappa(tau^2-tau-1)=0, with critical points phi (stable) and -1/phi (unstable); the field-theoretic lift is a CHOICE, not forced. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the field equation of the derived potential is exact, and so are its two resting states. UNSETTLED: the kinetic term, the dimension and the signature, which are put in and not derived.]” |  | 0 |
+ | `B7` | “Gradient flow of the exact golden potential is Fisher-KPP and converges to phi, but the dynamics and diffusion constant are inserted. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the reaction term is exact, and the field runs to the golden number. UNSETTLED: the first-order dynamics and the diffusion constant, which are put in and not derived; and the speed that the page gives does not hold, see the note.]” |  | 1 |
+ | `B13` | “The punctured-torus trace-map linearization at (1,1,1) contains the A-sector as an exact rank-2 lattice-conjugate block with Fricke-Vogt preserved.” |  | 0 |
+@@ -31,6 +32,7 @@
+ | `B34` | “The central-sign action is Poisson for the Fricke-Goldman bracket, so the sign quotient is natural and the anti-Poisson half-step descends.” |  | 0 |
+ | `B35` | “The half-step action on central signs has order 3 over F_2, explaining the order-3 projective return via lift-sign topology.” |  | 0 |
+ | `B48` | “The SL(3) Fibonacci trace lift extends to the whole metallic family, with algebraic entropy log((m+sqrt(m^2+4))/2), invariant commutator trace pair, and certificate-backed integer fixed-line splitting.” |  | 0 |
++| `B49` | “PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: when the quartic splits is a criterion that follows by multiplying out, and the step by which a gap between squares carries on is shown. UNSETTLED: the cases c from 15 on and from - 12 down, which are not written out; until they are, the classification may be cited as an exact check of the cases that were run.]” |  | 0 |
+ | `B50` | “Assembles PC12 into a five-theorem internal draft-note skeleton, completing the path from certificates through proof modules to a paper candidate.” | yes | 0 |
+ | `B51` | “With m symbolic the c=3 fixed-line Jacobian commutes with the exchange involution and block-diagonalizes into two 4-dim sectors with SymPy-verified characteristic polynomials.” |  | 0 |
+ | `B54` | “Exchange commutation [J(m,c),P]=0 holds with c symbolic, generalizing the c=3 block-diagonalization to the entire fixed line; records the c=1 Eisenstein/golden twins.” |  | 1 |
+@@ -771,6 +773,7 @@
+ | `B1204` | “THE SHAPE OF A FORCING THEOREM, read off the record's own successful forcings. The owner asked whether prior symmetry BREAKINGS supply the insight/mechanism/principle for the value arm's missing forcing theorem; they do, but the lesson is not in the breakings -- it is in what actually FORCED in this record, and there are exactly TWO FAMILIES. (i) CLASSIFICATION + MEMBERSHIP -- a finite list plus a test for being on it: E6 forced because ADE/McKay is a finite list and 2T lands on it; the breaking chain unique because 2 of 27 candidates are SM-safe; the tone set a theorem of the McKay tensor law. The menu is FINITE before the test runs. (ii) CONSISTENCY/CANCELLATION -- a condition a candidate can VIOLATE: hypercharge (B1160), the program's ONE forcing that cut a CONTINUUM to points, whose anatomy is re-derived here and is the instructive part -- THE THREE LINEAR ANOMALY CONDITIONS CUT THE 5-DIMENSIONAL CHARGE SPACE ONLY TO A LINE, and IT WAS THE CUBIC [Y]^3 THAT CUT THE LINE TO POINTS (factoring -18(t-3)(t+3), t = +/-3, exactly the SM assignment up to scale and one relabel). BOTH FAMILIES ARE FAILABLE; NEITHER IS A SYMMETRY. WHY OUR TWO CANDIDATES FAILED, IN ONE SENTENCE: the candidates eliminated at B1203 -- c-equivariance (a cut of 0 from 11,720) and iteration of a->ab,b->a (kappa conserved at every rung) -- were both SYMMETRIES, and both were symmetries the admissible class ALREADY SATISFIES; that is MB12's rule biting on us, since a criterion that cannot FAIL cannot select. THE REFINEMENT B1203'S NARROWING NEEDED (its 'break a symmetry' was right in direction but too loose): A FORCING THEOREM IS A FAILABLE CONDITION, AND WHEN IT MUST CUT A CONTINUUM RATHER THAN CHOOSE FROM A FINITE LIST, ITS DECISIVE STEP IS NONLINEAR -- linear and symmetry conditions cut DIMENSION, only a nonlinear condition cuts to POINTS; this is the literal anatomy of the only continuum-to-points forcing the program has achieved. THE NAMED CANDIDATE HOME (PROPOSAL, labelled, not run here): the object's own cubic is the unique invariant in Sym^3(27) with nullspace dimension exactly 1 (B884), and it lives AT THE COUPLING -- precisely where the value re-frame (ledger row E1) says the values live; the proposed cell is whether a consistency condition on the object+closer coupling, CUBIC in the closer's data, exists that a candidate value-map can FAIL, with two bankable outcomes (it exists and cuts MENU-1 to a finite set, reopening the prediction arm with the condition fixed before looking; or it does not, confirming values-as-menu with its reason stated structurally rather than empirically). FENCES: the classification of the record's forcings is checkable and checked (the B1160 anatomy re-derived in verification/); the prescription is a PROPOSAL, not a theorem -- it says what shape to look for, not that the object has one; nothing weakens V-3. Gate 5 clean.” |  | 0 |
+ | `B1206` | “THE P^3 IS EXACTLY ONE CONDITION SHORT. B1205 left the frontier 'the linear cuts must come from a consistency requirement rather than a symmetry -- are there any?'; this cell answers YES and counts them. THE MECHANISM: the object's cubic contains the term 1.10.10 (banked, LAW_MAP/B884/B987: 27^3 contains 16.16.10 + 1.10.10), and a cubic term C(X,Y,.) becomes a LINEAR FUNCTIONAL on B_0 as soon as its other two legs are PINNED to unique states -- so the question is purely which slots are pinned. H_u IS 1-DIMENSIONAL (sector table Q/dc/Hd/Hu = 3/3/4/1, B1161's own-verified selection arithmetic), pinned automatically; and the 27 has exactly TWO neutrals, of which memo 80's MEASURED lambda-term row (byte-verified on this bench at B1171) reads N.Hu.Hd : N1 -> 2 nonzero entries, N2 -> 0, so ONLY ONE NEUTRAL COUPLES. THEREFORE THE OBJECT SUPPLIES EXACTLY ONE CANONICAL LINEAR FUNCTIONAL ON B_0 -- the lambda-term C(N1, H_u, .) -- while the q.dc.Hd and l.ec.Hd rows are linear in h only AFTER choosing matter states, so they are texture data (they ARE the tensor), not canonical conditions. THE CUT LEDGER: the Higgs line P(B_0) has dim 3; minus ONE canonical LINEAR condition (the lambda-term) gives dim 2; minus ONE NONLINEAR condition (det Y_d = 0, B1205) gives dim 1; points require dim 0 -- SO THE FORCING FALLS EXACTLY ONE CONDITION SHORT. WHY THIS MATTERS MORE THAN ANOTHER NEGATIVE: B1205's state was 'the linear cuts are missing', which sounds like an unbounded search; this BOUNDS it -- ONE MORE INDEPENDENT CONDITION ON h CLOSES THE P^3 TO A FINITE SET and the row flips from PERMANENT to FORCED. WHAT COULD SUPPLY THE MISSING ONE (named, not claimed): (i) the second neutral N2, which the measured row says does NOT couple at this order though the exotic-mass row D.Dc.N (N1 -> 3, N2 -> 0) is a different slot worth its own count; (ii) doublet-triplet splitting, which the record types as EXTERNAL and colour-choice-dependent (B298/B299) -- if external it CANNOT supply an object-side condition, itself a clean negative; (iii) the lambda-term's own RANK on B_0, banked as '2 nonzero entries' in ONE functional, but if the underlying map has rank 2 rather than 1 THE LEDGER CLOSES IMMEDIATELY -- and (iii) is the cheapest, being exactly a datum codex's commissioned T evaluator (R023) would settle. FENCES: this is a COUNT OF AVAILABLE STRUCTURE, not a physics claim -- nothing here says the lambda-term must vanish or that any coupling takes any value, since imposing a PARTICULAR condition is a modelling act the program firewalls and the count is silent on which condition is right; sector dimensions and the lambda-term row are banked and cited, not re-derived; the determinantal cubic is B1205's, over the tensor's shape. Nothing weakens V-3: even a forced Higgs line yields a DIRECTION, not a measured value. Gate 5 clean. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the object gives one linear condition on the Higgs line and not none, by the couplings that are banked. UNSETTLED: the condition that is missing: the cheapest candidate cannot give it (B1208), and the others were not run.]” |  | 0 |
+ | `B1207` | “THE SLOW LANE'S FIRST FULL RUN, TRIAGED AND DISCHARGED (R52-4; the fifty OA_SLOW-gated files enumerated and launched at B1177 completed after 4h45m: 9 failed, 5702 passed, 5 skipped). The nine in four classes. (A) FIVE REAL DEFECTS, ALL MINE, ALL INVISIBLE TO THE FAST LANE: A1 -- thirteen arc verification scripts carried ABSOLUTE MACHINE PATHS (agent-written scripts copied into frontier/*/verification/ during the close-loop batches without normalizing; the script runs on the bench that wrote it and nowhere else, which is exactly the claim an arc's verification directory makes) -- fixed by deriving the root from each file's own location, all three touched arcs still REPRODUCE; A2 -- TEN ARCS CARRIED A VERDICT AND NO FINDINGS DOCUMENT (B1176-B1179, B1181-B1183, B1194-B1196), the exact mirror of B1176's thirteen retro verdicts and committed by the same seat two days later -- documents authored from each arc's OWN banked record with arc_verdict.json primary, each stamped with that provenance, nothing from memory; A3 -- TWO NEGATIVE ARCS UNROUTED in the kill graph (B1203 symmetry-cannot-select, B1205 dimension-count), the B801 backlog rebuilding within four days of the pass that cleared it -- both routed with kill_form, fact_computed, hatch and priority. (B) TWO LOCKS BUGGED, NOT THE CONTENT: b844's ID strip was greedy-to-a-colon, so a COLON-FREE carried item had its entire reason eaten by the strip and was then flagged for having no reason -- the lock manufacturing the defect it hunts (2 of 127 items; bounded, with the bare-ID control asserted); b1034's L154 allowed-set predated the campaign -- B1190 IS the L154 bridge cell (the successor entitled to the pairing exactly as B1064 is) and the two campaign docs carry its ADJUDICATED row, each stating NO-EXHIBIT / ONE-BRIDGE-MISSING / route-DEAD rather than asserting the join, so all three are admitted CONDITIONALLY under a new test that requires the adjudication language to stay. (C) ONE REAL CODE BUG EIGHT DAYS OLD: B1113's tmeter verifier took TWO dirnames where its depth needs THREE, so REPO_ROOT resolved to frontier/ and every join doubled it (frontier/frontier/B1102_...) -- the verifier has not executed once since it was banked 2026-08-21 and only the slow-gated lock exercises it; fixed, 4/4 pass. (D) TWO CASUALTIES OF THE RUN ITSELF: the atlas render and the suite-cost drift band both PASS IN ISOLATION -- B1203/B1205/B1206 were banked WHILE the 4h45m suite was in flight, so the surfaces moved underneath the assertions measuring them. THE METHOD FACT: a lock run against a moving repository measures the motion -- the slow lane must be run QUIESCENT, or its currency gates report drift as defect (22% of this run's findings were that artifact). THE CLASS, which is the point: three of the five real defects were committed by the seat that had just built or just used the corresponding instrument, so the lesson is not vigilance (vigilance is what failed) but that A GATE ONLY WORKS WHERE IT IS REACHED -- the slow lane becomes a review-cadence quiescent run, which is precisely how it came to sit unrun from its own creation until today. (E) A FOURTH CLASS FOUND BY WATCHING THE TREE, NOT IN THE RUN'S REPORT, because these defects SUCCEED silently: E1 -- B1137's PSLQ grid was opened with 'a' and the arc has no resume logic, so every re-run appended another 216 cells (this bench: 648 rows = 3 x 216) and the aggregator re-derived M_grid_cells 216 -> 432, HALVING THE SIDAK ALPHA off multiplicity that was never tested; the grid is gitignored so nothing surfaced until the FAST test re-aggregated it into the tracked report; fixed at both ends (writer truncates, aggregator de-duplicates by (name,D,H)), grid restored, and the banked final_report.json REPRODUCED EXACTLY -- the verdict DISJOINT never moved, the multiplicity was wrong in the CONSERVATIVE direction, which is why no lock caught it. E2 -- B1113's verifier recorded CCB_PATH raw, so the first successful re-run (enabled by this arc's own class-C fix) overwrote the banked hand-sanitized '<repo>/...' placeholders with this bench's absolute paths; now recorded repo-relative with the cert reference elided. E3 -- two further arcs (B1107, B1114) rewrite tracked results with per-run timings only (reverted, not fixed): THE SLOW LANE CANNOT CURRENTLY BE RUN WITHOUT DIRTYING THE WORKING TREE, a second independent reason for quiescence. The confirming quiescent re-run is in flight; nothing here re-adjudicates any arc's mathematics. Gate 5 clean. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the first full run of the slow tests was sorted failure by failure, and a second run confirmed the mending. UNSETTLED: how the slow tests are kept running since; that is no question of this arc.]” | yes | 1 |
++| `B1208` | “THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, one of my own candidates convicted of vacuity). (1) MEMO 128, the lambda-term's rank: CONFIRMED (their cert re-run green here, its three-deep dependency chain extracted and executed, not cited) -- B1206's named CHEAPEST closer is CLOSED NEGATIVELY because rank 1 is impossible for a doublet-doublet-singlet coupling, so the fork's branches were 'impossible' and 'always'. DERIVATION CORRECTED: the memo derives that from t3-conservation ('forced ANTIDIAGONAL, so rank in {0,2}'), which does NOT hold -- antidiagonal support permits one entry to vanish and this bench exhibits the rank-1 witness [[0,-3],[0,0]]; t3 is the CARTAN only. The exclusion needs FULL SU(2) invariance, proved here independently (the invariant space of 2x2 is one-dimensional, spanned by epsilon, det = c^2), with a control showing a non-doublet Hu WOULD admit rank 1. Their conclusion stands; their chain needed the group, not the torus. (2) MEMO 129, the Hd menu exhausted: ADOPTED -- exactly three couplings touch Hd and exactly one is canonical, so 'one condition short' is STRUCTURAL. Their sec-6 check, which they cannot run, is POSED here rather than guessed: the object's construction grades by a ZZ/12 character (codex's height-308 idempotents, selection rho+sigma = 8 mod 12) -- a WILSON-LINE-TYPE breaking, so SM components of one SU(5) multiplet MAY carry different characters and the SU(5) relation does NOT settle it. THREE-OUTCOME PREREGISTERED FORK: (a) same characters -> same tensor -> ledger stands at dim 1; (b) different characters selecting different classes -> an INDEPENDENT second cubic -> THE LEDGER CLOSES AT DIM 0 AND THE P^3 ROW FLIPS PERMANENT -> FORCED, the largest single lever now identified on the value arm; (c) no triple satisfies the rule -> THE LEPTON YUKAWA IS ABSENT, a new structural fact of SEAM-Y's species. The decisive datum is the ZZ/12 character of l and e^c in codex's frames -- relayed beside R023. A CROSS-SOURCE CAVEAT FOUND WHILE CHECKING: B1185 states the census 18+9+6+3 -> 36 = 3x3x4 as 're-derived exactly', but the census alone admits THREE factorizations ((3,4,3), (3,12,1), (9,4,1)) -- the shape is CORROBORATED by the census and SOURCED elsewhere (the spec's index ranges + B1161's table); nothing downstream moves. Cloud's roster-vs-multiplicity finding accepted: B1206's stated reason ('H_u is 1-dimensional') read a MULTIPLICITY as a STATE count -- corrected, the count itself unchanged under both readings. (3) MEMO 130, D2's scope: CONFIRMED ON MAIN'S OWN BANKED B1197 ROWS and STRONGER -- S5b holds 156/156 (every same-volume pair carries exactly opposite CS; witness Vol 1.977609277375 with +-0.070577360, sum 1.4e-17), so SIGNED CS was never a function of Vol and the variable reading was refuted by B1197's OWN positive control (B289's sign law) before the run; S5 reproduces their window EXACTLY (width 0.005149, |CS| spread 0.143940, 28.0x) AND this bench finds a stronger unreported witness -- width 0.000264 carrying spread 0.143205, i.e. 541x. The two readings are NOT symmetric. Their Option-A recommendation is PRESENTED, NOT TAKEN: D2's scope stays the owner's call. (4) MEMO 123, the dark-matter stabilizer census: CONFIRMED ENTRY-FOR-ENTRY from main's own 27-weight generator (B299) and in a STRONGER form (quantified over every charged set of size <= 2, so the negative holds for ANY identification of the neutrals) -- zero stabilizers across n = 2..6, min |charged| = 11, max level set = 16 of 27 where >= 25 is needed; MB12 control fires (486 stabilizers on a planted 25-neutral rep). THE COSMOLOGY LEDGER'S ROW 4 CLOSES AT CHARACTER LEVEL: dark-matter stability cannot come from an abelian symmetry of the 27; non-abelian and kinematic routes named, not claimed. (5) cc3's B8154: VERIFIED 6/6 with their controls -- t^2 = t-1 makes t a primitive SIXTH root so omega = t^2 is a primitive CUBE root, Phi_3(omega) = 0, u -> u^2 is the root swap and an involution, omega^2 = conj(omega), and conj(t) = 1-t satisfies THE SAME RELATOR so conjugation acts on the character variety; mirror = conjugation = c. Their link 6 is the addition: |G| = 2 is PRIME, so Paper IV's Escape (i) is VACUOUS and a selector must fail conjugation-invariance outright -- control reproduced (|G| = 4,6,8,9 each admit a proper subgroup, so vacuity tracks PRIMALITY not the number 2). CONVERGENCE, NOT NOVELTY: main had mirror = Galois (B1174) and the one-class theorem (B1183); cc3 adds a SECOND INDEPENDENT ROUTE TO Phi_3 -- from the holonomy rather than the partition function -- and the prime-order closure of an escape their paper listed as open. (6) MEMO 127, the mirror is irremovable: CONFIRMED entry-for-entry -- the WHOLE internal group (letter swap, word reversal, inversion, all three SL2 lift signs, both Fricke twists) satisfies kappa o g = kappa IDENTICALLY in Z[x,y,z] (control: a squaring bite moves it by (x-2)(x+1)(x^2+x-yz-2), so the identity CAN fail), while kappa SEPARATES the object's point from its mirror (kappa(P0) = 1+omega vs kappa(gal P0) = 2-omega at P0 = (2,2,2-omega)) -- so no composition of internal operations carries gal(P0) back, THE MIRROR IS IRREMOVABLE, proved for the whole group at once; both values root X^2-3X+3 (the VALUE moves, the CONTENT does not) and exactly 2 of 8 elements of <swap, lift signs> fix P0, so the letter swap is the object's only internal duality at its own point. AND THE CONVERGENCE NEITHER SEAT HAD SEEN: B1203 (banked here 2026-08-28, NEGATIVE) found the owner's founding climb (X,Y) -> (XY,X) preserves kappa IDENTICALLY and read it as 'one bit, not a tower'; memo 127 uses THE SAME INVARIANCE to prove the mirror cannot be absorbed. Verified in one table here (the climb sits beside the letter swap, both give kappa o g - kappa = 0): THESE ARE ONE IDENTITY READ IN TWO DIRECTIONS -- the internal group cannot change kappa and the mirror does, so THE MIRROR IS PRECISELY THE OPERATION THE OBJECT CANNOT PERFORM ON ITSELF, which is WHY the observer's bit is exactly one and external; B1203's negative and cloud's irremovability proof are one mechanism, and B148's classical Fricke invariance is the common root under a third name. (7) CODEX R021, the Gieseking Pin- restriction: CONFIRMED AND GENERALIZED -- verified here (N nonorientable with H1 = Z; m004 confirmed by isometry as a degree-2 cover; Smith normal form of <a,b|aabbAB> gives H1(N) = Z so H^1(N;F2) has RANK ONE), and the reason is more general than their computation: rank one forces H^1(N;F2) = <w1>, and the orientation double cover is BY DEFINITION the cover on which w1 pulls back to zero, so p^* kills a generator of the whole group and vanishes identically. THE THEOREM IN THE FORM IT HOLDS: for ANY nonorientable manifold with H^1(-;F2) of rank 1, the Pin- restriction to the orientation double cover is CONSTANT; the Gieseking is one instance; control -- at rank >= 2 classes other than w1 need not die, so the hypothesis is load-bearing. Their residual carried untouched: the constant image is deliberately UNNAMED and naming it still needs their tangent-frame lift plus the B1141 comparison, which is minted as their requested open child. (8) CODEX R020: RECEIVED, NOT YET VERIFIED -- their Sigma(V64) not-subset V64 refutation for the selected B1140 representative is typed as their own relay types it (narrow, this representative, not a covariance theorem), and NOT adopted here because it touches a banked claim and the house rule verifies first; the re-derivation is named as the next cell and nothing in B1140 is re-graded. (9) THE SELF-CATCH: B1206's candidate (iii) was an MB12 violation of mine -- a discriminator proposed without checking that its discriminating value was reachable, when the rule that would have caught it is my own standing rule; cloud found it. NET: B1206's ledger STANDS at dim 1 with all three named candidates negative and their space closed; B1196's CLOSED-PERMANENT verdict on the P^3 is HARDENED TWICE and remains overturnable by exactly one named datum; the cosmology row 4 closes; nothing weakens V-3 and no value is claimed. Gate 5 clean. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: seven results of three seats were made again from main's own data; two of their derivations were mended, one was made general, and a candidate of B1206 was found to be empty. UNSETTLED: the fork on the lepton's place, which R024 and B1215 narrowed and nobody has decided. Its eighth part, not checked there, was run again in B1175.]” |  | 0 |
+ | `B1210` | “THE PAPER-SPINE SWEEP (the owner's question -- does the P3 spec reflect the current state to the last bit? -- answered by MEASUREMENT rather than assertion: IT DID NOT). THE COVERAGE GAP: the spec, drafted from the thesis as this seat holds it, cites 11 OF THE 85 ARCS banked in its own last ten days and 1 OF THE CORPUS'S 48 LAW-CREATING ARCS -- a spine assembled from memory reproduces the memory, not the record, which is the inverse of the accretion hazard the spec itself had warned about for THE_SM_VERDICT one day earlier. THE INSTRUMENT AND ITS OWN MID-RUN CORRECTION: spine_sweep.py builds the pool mechanically (law-creating arcs + the registered synthesis surfaces = 442) and hunts supersession; the FIRST PASS matched verbs anywhere in an arc's claim and flagged 229 pool arcs and 15 of the spec's 24 citations as extended/corrected/withdrawn -- MOSTLY NOISE, killed by spot-checking the two most alarming (B1159 was read as WITHDRAWING B727 when it CITES its genericity; B978 as withdrawing B862/B864 when it is the arc that CONFIRMS them, recording that B950/B976 wrongly declared them absent). An arc claim is ONE LONG SENTENCE ABOUT MANY THINGS, so claim-scope matching applies every verb to every reference; rescoped to CLAUSE SCOPE (verb within 90 chars) the numbers fall to 79 and 5 of 24, and the reportable number is the second. TWO FINDINGS THAT CHANGE THE PAPER: (a) the Z6 derivation was cited on the WEAKER of two footings -- B862 is 'conditional on exactly what the cascade is conditional on' while B1080 (later, law-creating) confirms it INDEPENDENTLY AND EXTENDS it, Z/6 uniform over six Weyl realizations with row 1's full algebra giving Z/6 x Z/2; both are now cited. (b) THE ONE THAT MATTERS -- the spec listed the cascade's landing on su(3)+su(2)+u(1)^3 among the FORCED results, and B951 DEFLATES EXACTLY THAT HEADLINE: the landing is precisely the A2+A1 LEVI SUBALGEBRA of e6 (dim 6+8=14, semisimple part 11, centre 6-3=3 -- 'WHICH ARE EXACTLY B892's THREE NUMBERS') and arriving there from E6 is BOREL-DE SIEBENTHAL 1949 / DYNKIN 1952, classical. IT MOVES FROM THE FORCED LIST TO THE RECOGNITION TABLE: what survives as forced is the chain's TERMINATION and the GLOBAL FORM, not the ARRIVAL -- with B953's sharpening (skipping SU(5) is skipping the rank reduction; the two unsheddable units are U(1)_psi and U(1)_chi) as a second recognition row. This is precisely the correction a referee would have made, on the paper's most exposed claim, in the genre where that exposure is fatal. PRODUCED: papers/P3_THE_PAPER/CLAIM_CANDIDATES.md (all 48 law-creating arcs grouped by the section they would serve, supersession flags attached, disposition column left EMPTY because it is an editorial call) -- and its distribution is itself a finding, 20 of 48 landing in the OBSERVER section, where the paper's weight genuinely sits. FENCES: the pool is complete for its criterion and that criterion is not 'everything the paper might cite' (coverage of the remaining ~660 PROVED arcs is NOT claimed); the detector reports LEXICAL relations, so five flags means five pairs TO READ, not five corrections established -- three of the five are confirmations on their face. Gate 5 clean. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the paper's plan was measured against the record and found to rest on memory: 11 of 85 arcs, and 1 of 48 laws. UNSETTLED: the roughly 660 other arcs, of which the page claims nothing.]” | yes | 0 |
+ | `B1211` | “THE DECLARATION GAP (the deep spine sweep over the 541 substantive non-instrument arcs B1210's criterion did not reach). THE FINDING IS NOT A MISSING CLAIM CANDIDATE BUT A REGISTRATION GAP: SEVEN OF THE PROGRAMME'S EIGHT MOST RECENT OBSERVER-LAYER RESULTS (B1182, B1183, B1184, B1192, B1196, B1200, B1203) SIT ON NO REGISTERED SYNTHESIS SURFACE AT ALL -- not LAW_MAP, not THEOREM_REGISTRY (whose last row was B1145), not the SM ledgers; only B1195 appears anywhere. THE MECHANISM, and it is sharper than B1207's 'a gate only works where it is reached': gate_theorem_registry enforces 'declared creates_law=true => has a registry row', which catches OVER-declaration and is blind to UNDER-declaration -- and the seat that writes the claim also writes the flag, so THE GATE INHERITS THE SEAT'S JUDGEMENT. This seat declared creates_law=false on an arc literally titled THE ONE-CLASS THEOREM, so no row was ever required, so B1210's mechanical pool (creates_law + the registered surfaces) could not see it, and only the memory-written spec carried it. A GATE THAT READS A SELF-DECLARED FIELD IS ONLY AS GOOD AS THE DECLARATION. THE REPAIR: six arcs corrected to creates_law=true, each with a DATED creates_law_corrected note (claim, verdict and evidence untouched), and six THEOREM_REGISTRY rows landed in the same commit -- the one-class theorem, the quine split verdict, the relational bit's existence, selector-freedom + the three-regime dichotomy, the Phi_3 three-faces law, and the C4' named-action torsor identification. THE CONTROL: B1203 was reviewed and STAYS false on its own words ('an interpretation joining banked facts, not a theorem') -- a review that flipped everything it looked at would be a sweep, not a judgement. THE COUNTER-CHECK INSTALLED, AND IT FIRED IMMEDIATELY ON TWO MORE: declaration_check.py flags arcs whose claim talks like a theorem while the flag says otherwise, and on installation it caught B1185 (THE THREE-MECHANISMS THEOREM -- pairwise distinctness by three exact invariants; FLIPPED, seventh registry row added) and B1204 (the SHAPE of a forcing theorem -- a taxonomy of this corpus's own arguments, not a new theorem about the object; REVIEWED AND KEPT false). The lock accepts EITHER a flip OR a dated recorded decision: what it forbids is SILENCE. Locked FORWARD-ONLY from B1180 (history is never flipped; 26 corpus-wide candidates recorded, not retro-flipped). THE INSTRUMENT NEEDED ITS OWN SCOPE CORRECTION, the THIRD of that species in one session (after B844's greedy regex and B1210's claim-scope matcher): a global disown-list containing 'cited, not' and 'harvest' LOST B1183 AND B1200, because those words appear in the FENCES of genuine theorems where an arc limits a BORROWED computation rather than its own result; fixed to strong self-limits in the HEADLINE region only. THE REUSABLE FINDING: the memory-written spec caught the observer theorems the mechanical pool missed, and the pool caught the older forced material the spec missed -- NEITHER ALONE IS SUFFICIENT, and the two are complementary rather than redundant. Fences: the detector is lexical, screening not adjudicating (it caught 3 of the 6 arcs judged by reading and missed three whose claims state their results without the word THEOREM); coverage of the remaining unswept arcs as paper claim candidates is NOT claimed. Gate 5 clean. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: seven of the eight newest theorems stood on no surface, since the gate reads a field that the seat fills in itself; the seven are entered. UNSETTLED: the check that was set beside it is of words, and by the page's own count it finds three of six.]” | yes | 0 |
+ | `B1212` | “TWO REPLIES, both answering this morning's relays the same day. (1) CODEX R024 -- THE DECISIVE DATUM DOES NOT EXIST IN THE COMMITTED FRAMES, AND THAT IS THE ANSWER: their certificate re-runs on this bench from their own inputs (REPRODUCES, output identical) giving retained Wilson branches k=4,8 with e^c selecting A_0 and l/H_d selecting B_0, so BOTH COARSE Z/12 CHARACTERS ARE ZERO -- but coarse equality does NOT identify the lepton and down tensors, and the committed frames DO NOT IDENTIFY THE PHYSICAL GENERATION-LEVEL REPRESENTATIVES with a lepton-specific tail pair (abstract admissible pairs (0,8),(2,6),(4,4), the repeated (4,4) killed by skewness). So B1208's three-way fork is UNRESOLVED: neither (a) same-tensor, nor (b) an independent cubic that would have flipped the P^3 row PERMANENT -> FORCED, nor (c) an absence theorem. This converts 'we do not know' into 'the record does not contain the datum, and the object that would supply it is a frame-level identification of the generation representatives' -- the T evaluator's own territory (R023), still uncommissioned in its load-bearing half. THE P^3 ROW STANDS AT DIM 1 and B1196's CLOSED-PERMANENT verdict is neither hardened nor overturned by this leg. Banked: the two coarse character equalities, reproduced. NOT banked: any statement about the lepton tensor's independence; codex's scope line carried verbatim ('no Cech representative, cyclic/Serre map, nonzero entry, determinant, or physical Yukawa'). (2) CLOUD -- D2's PAYMENT DOWNGRADED TO PROVISIONAL, BOTH OF THIS BENCH'S AMENDMENTS UPHELD: the authority question is OPEN AND IS THE OWNER'S (the bench recommended Option A, the owner replied 'go', the bench recorded that as the D2 signature and marked LEAP-1 PAID; this seat flagged that the 'go' may have been a general continue, and cloud ACCEPTED THE FLAG and downgraded the payment until the owner confirms -- to confirm, say so; to reverse, ONE EDIT, and nothing else depends on it because every consequence was written premise-conditional). They also REPLACE THEIR DECIDING ARGUMENT WITH OURS and say so: their case was eliminative (the alternative was never satisfiable), they adopt this seat's objection that this shows only THE GATE RETURNED NOTHING and that 'the test was void' is not a licence to pay, and they record the POSITIVE argument as SCOPE-1a's ground (a cosmological clock parameterizes ONE REALIZED HISTORY by construction, so demanding single-valuedness across all Dehn closings is a CATEGORY ERROR). AMENDMENT 1 UPHELD: SCOPE-1 split into SCOPE-1a (coherence along a realized history) and SCOPE-1b (the (1,n) ladder IS that history -- NOT ESTABLISHED), each with its own refuters. AMENDMENT 2 UPHELD: the override is recorded IN THE OPEN as the weld book addendum's FIRST paragraph -- the signed rule said non-monotone implies cannot both be paid, the census came back non-monotone, and the payment proceeded. Two of this bench's primary facts re-derived on theirs (addendum 2 at 13:30:33 UTC vs B1197 at 19:49:17 UTC, so the trajectory reading PREDATES THE RUN BY 6h19m and is the original statement not a retrofit; and the 541.5x witness (1,7)-vs-(2,7) ADOPTED AND CREDITED, replacing their 28x figure). WHAT IS OWED TO THE OWNER: one binary decision -- confirm the D2 signature or reverse it -- and the record is written so either costs one edit. Gate 5 clean. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the record does not hold the datum that decides the fork, and the page says what would supply it. UNSETTLED: the fork itself; and that the ladder of fillings is a history that happened, which was paid as a premise and not shown.]” |  | 0 |
+@@ -1364,7 +1367,7 @@
+ | `B2126` | “WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the product of (m_j - m_i) for the two others; where the masses lie far apart it is t1 (l1 - m2)(l2 - m2) + t2 (l1 - m1)(l2 - m1) = 0; the plain theory, in which partners weigh the same, makes both terms nothing and says nothing of the shares; ours fixes the ratio of the two small shares by the four light masses, and says that both light e-kinds are lighter than their partners or both heavier; sm2 found the short form alone; sm3 has attacked what blurs it: any table that is added to both takes a no away once it is like the lightest d-kind; the two special points cannot bring any table, and what they can bring has to be small beside the heavy row alone, for a term with a letter at the point (the SM seat's theorem, attacked by sm3, it stands), while matter's own terms there and what gives mass going round wait for a reason or a smallness put in (P-979); what goes a whole way round does no harm on histories that are their own reverse, and for others that are not computed nobody can say; as a no it is strong, as a yes weak.” |  | 0 |
+ | `B2127` | “REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN ITS TOOLS HANDED TO THE BUILDER; TWO MORE, WHO WERE ASKED TO BREAK THE ARGUMENT AND THE REASON WHY THE LIGHT ONES ARE LIGHT, BROKE NEITHER: the argument's waves, sums and points came out as the page says; the reason needs a second premise that had not been counted, that the law turns space and label each by itself, with it one term is allowed and without it five, so that it costs two lines and not one. The window 75530d053..78d2ad7fc; the hash of the planted list was public before any reader started. 0 of 19.” |  | 0 |
+ 
+-## NEGATIVE (406)
++## NEGATIVE (407)
+ 
+ | arc | claim | instrument | locks |
+ |---|---|---|---|
+@@ -1532,6 +1535,7 @@
+ | `B464` | “The Relation Campaign closes with no relational invariant escaping class-laundering in any computed cell; two named boundaries hold the only residue.” |  | 0 |
+ | `B468` | “The claimed color-sees-darkness correlation is refuted exactly (dark splits 24/24/22); the det contradiction dissolves into two different operators; continents confirmed 8x15.” |  | 1 |
+ | `B476` | “The 'critical interaction algebra = SM gauge algebra' claim fails on all four numbers (span 49 not 36; factors 5 and 13); the blocks are level-15 arithmetic.” |  | 0 |
++| `B477` | “A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: of the eight classes of s776 three carry representations; three is no power of two, so that they are no subgroup and no shift of one, and no linear law holds. UNSETTLED: that there is no law at all; and the pairing seen on the Borromean rings, which stands as an observation.]” | yes | 0 |
+ | `B480` | “The QCA/Dirac route is null: Dirac emergence is generic, mass is a tunable alignment angle, and the object's arithmetic-chaotic dynamics is the wrong type.” |  | 0 |
+ | `B481` | “det(T) = zeta_5 is a float artifact: determinants of the critical-point Weil operators land in the 12th roots of unity, forbidding a primitive 5th root.” |  | 0 |
+ | `B484` | “The relayed 'SM gauge group = braiding statistics of Fibonacci anyons' frame does not survive: run under HELD(value-matching); tr(figure-eight braid) = -3/phi exactly, which fixes nothing about SM mixing.” |  | 0 |
+@@ -1775,12 +1779,10 @@
+ | `B2086` | “THE CEILING OF THIS ROAD (NEGATIVE; strict and blind by agy-002, every step again by main; data-free): with the half-turn for the split none of the nineteen numbers can come out of a law on a closed history if every term is allowed that nothing forbids, since at the half-turn's strands and at two points only the Standard Model's forces are felt, and on one strand alone fourteen couplings for each kind of mass make every three by three matrix; by the same rule the plain theory gives none either, once a field carries its split, and with the lowest terms alone, which its own loops leave closed, five, or four with running; with nothing at strands and points the board's history gives two, and twelve with eleven more things put in, six of them two numbers three times over and four that nothing mixes; so what a term at a place can shift does not come from a history, and what this road has found are counts.” |  | 0 |
+ | `B2113` | “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.” |  | 0 |
+ 
+-## OPEN (54)
++## OPEN (50)
+ 
+ | arc | claim | instrument | locks |
+ |---|---|---|---|
+-| `B4` | “BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- first among equals, not dominant); u = phi gives golden Kasner exponents in geometric progression; Kasner's sum rules hold for every u. Derives NO selection principle: every Kasner solution solves vacuum Einstein; BKL is the near-singularity regime only; 'dominated by the shortest orbit' is semiclassical. Kept OPEN and fenced exactly as its README fences it (the legacy walk-backs are the reason).” |  | 0 |
+-| `B49` | “PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim.” |  | 0 |
+ | `B86` | “Capstone synthesis: three threads consolidated into a paper skeleton with novelty labels, but no new theorem and the external literature check ungated.” | yes | 1 |
+ | `B105` | “The explicit n=5 catalog stays open: the resolved 21 factors are universally catalog-consistent but three remain unresolved and two prior inferences were withdrawn.” |  | 1 |
+ | `B115` | “Off-locus SL(4) content and genus-2 degree=rank both remain unsettled, blocked by the missing SL(4) classification and genus-2 peripheral machinery.” |  | 1 |
+@@ -1788,7 +1790,6 @@
+ | `B232` | “The ρ_n tower's one-step stabilization recursion ρ_n ≅ ρ_{n−1} ⊕ Sym^n ⊕ Sym^{n−3} is REDUCED to one unproved plethysm statement (the arc's own words: "an honest reduction … not a proof") and CHECKED exactly to n=8 and on the real Jacobian to n=5; the general-n theorem is open. [2026-09-02 B1241: verdict PROVED → OPEN on the arc's own prose (FINDINGS:3–4, :38); the finite verification stands unchanged.]” |  | 0 |
+ | `B278` | “Consolidates B274–B277 into the five-wall map v3 and records the previously-invisible input-required walls, settling nothing new; the bridge still rests on the unproven input-E₆=output-E₆ CRUX.” | yes | 0 |
+ | `B297` | “Folds the seam arc B286–B296 into the five-wall map v4 and relocates the structural theorem to the seam, without settling any wall or the CRUX.” | yes | 1 |
+-| `B477` | “A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked.” | yes | 0 |
+ | `B491` | “An adversarial prior-art harness leaves two candidate cores APPEARS-NOVEL/NEEDS-SPECIALIST and one classical; novelty itself is not settled in-sandbox.” | yes | 0 |
+ | `B499` | “Preregistered and never executed: the directory holds a prereg and nothing else, so the wild census (W1 Galois groups, W2 discriminant null, W3 verb attribution, W4 MFD saturation, W5 field-level ramification) settled nothing; its committed null, 283-airlock and field-isomorphism statistics gate remain unspent and executable as written.” |  | 0 |
+ | `B507` | “First-pass beta-function: g_M(kappa) is strongly negative (~-1.05 to -1.25) on the negative-kappa leaves where the object lives, so the measurement verb is NOT marginal there.” |  | 0 |
+@@ -1810,7 +1811,6 @@
+ | `B1176` | “THE RECORD-SURFACE WAVE (R50-4; the lose-nothing register's Wave 2, record half). (1) THE PORTFOLIO LANDED IN-REPO (papers/PORTFOLIO_2026-08-27.md; was memory-only): the owner-ratified architecture (CORE TRIO P1 foundation [scrutiny campaign = the first publication move] + P2 rigidity crown + P3 THE PAPER, with the post-ratification strengtheners B1168/B1170/B1174/B1175 noted; P4-P8 satellites-as-warranted, P5-lab YES with the B8146 count-readout re-pose; the no-work-lost ARCHIVE layer) + the P/PC NAMESPACE DISAMBIGUATION (three colliding P-generations typed; FOUR P5 senses; papers/README's PC-only scope was the root cause -- pointer added) + one disposition row per parked artifact (P4_markov = the one arXiv-candidate, owner-gated; PC23 ready-minus; PC24/25 drafted; PC26 held-on-verification; PC22 reframe-as-letter; P5_monoid stands WITHDRAWN). (2) THIRTEEN RETRO ARC_VERDICTS authored for the pre-discipline band (B58_stage1 NEG, B834-B842+B845 per their own FINDINGS, B89 PROVED M^4=L symbolic-exact, B89T NEGATIVE route-foreclosed under the shared id B89) -- each stamped retro-authored with the FINDINGS as primary; P3_depth_exposure EXEMPT-BY-NAME (the schema requires a B-prefix; its verdict lives in its FINDINGS + L187); B838/B840 routed to the kill graph (vacuity class both). (3) THE GOVERNED-ROOMS APEX REPAIR (the proven one-S-file-plus-addendum pattern): S074 homes the era's doctrine (adelic object; values disjoint every route; the observer's mechanism; the parity law/G-IDENT'; the shared involution) with the firewalled residue table; philosophy/13 gains the dated scoreboard addendum. (4) L189 registered -- the genesis-chat harvest candidates OWNED (eight topics named publicly, the private source stays untracked per LEAK-NOTHING; U_e + the quasinormal channel = the two genuine physics-adjacent gaps). (5) The L110/L113 ID collisions ANNOTATED IN PLACE (no renumbering, append-only; L110-Maass/L110-CStheta, L113-alg/L113-BC with the B921-4 pointer disambiguated). (6) THE OVERLOADED-SYMBOL REGISTRY added to TERMINOLOGY.md (four C-namespaces, three kappa senses, four P5 senses, G1-G3, the L-collisions; B964's rule generalized: say WHICH, every time). Process arc; no mathematics; Gate 5 clean.” |  | 1 |
+ | `B1177` | “THE INSTRUMENT BUNDLE (R50-5; the lose-nothing register's Wave 2, instrument half). (1) L183 THE REPRODUCER SWEEP run with a two-stage heuristic: the naive scan flagged 176 arcs; adding the test-lock + root-script stages cuts it to 21 TRUE no-runner-no-lock arcs (the lock IS the runner for the LAW_MAP-cited band) -- the debt list committed (reproducer_debt.md; 15/21 = the B1067-B1082 descent band); disposition rule: each future touch ships its runner/lock same-commit (the B8141 rule extended), NO retro mass-authoring (a runner written from memory certifies nothing -- E51's cousin). (2) L184 DIAGNOSIS RECORDED: full collection = 178.41 s for 5556 tests (the E50 root confirmed at current scale); the per-file top-offenders sweep is RUNNING (long by its own diagnosis) -- results land as ADDENDUM_measurements; the lazy-fy execution remains L184's named next sitting. (3) THE OA_SLOW SHADOW SUITE: 50 gated files enumerated, the first-ever run LAUNCHED (never run by any runner before; the fixed invocation committed in this arc's notes) -- last-green lands in the same addendum. (4) THE R32 VACUITY QUEUE RUN: 4449 test functions scanned, 0 NO-ASSERT, 0 TAUTOLOGY, 84 both-literal review-queue rows (informational, not defects) -- the queue is CLEAN at the defect level. (5) LAW_MAP DEBT PAID (ex-R48-7/R46-3 lineage): FOUR rows landed -- B1042 THE TRIT MORPHISM (joined; the SL(2,5)-perfect control; field-side by descent), B1043 SUPERLINEAR SEAM CREATION (h1=10=7+3; the +1 mechanism; F3 strict; the decoy discriminates), B1043 THE INVARIANT LINE (h0(M;27)=1; the v0 identification a lead candidate), B1043 THE ARITY VOID (sec-E wall: no 3-cells => no H3 target; the mirror-double-of-the-3-fold-cover door; the MB12 prereg method note). (6) THE PROMOTION SCOPE-CHECK (ex-R48-9): CLAIMS.md carries ZERO B909/B952 rows (confirmed) -- the promotion pass itself stays a named bounded residue, not silently re-carried. (7) THE TOOLBOX EXTRACTION SEED landed (e6_centralizer 54 consumers + frame.py; the B1103 engine; the B878 Maass solver; the 3 dangling B792 path repairs owed) + the doc_currency gate NOW WATCHES TOOLBOX_LIVE (the gate the doc itself claimed existed -- the one-line fix). Process arc; no mathematics; Gate 5 clean.” | yes | 1 |
+ | `B1179` | “R50-7's TWO GO-ABLE HALVES EXECUTED (the owner's GO; the rest of R50-7 -- the cold-pass election, the census calls' D2 sitting -- stays the owner's). (1) THE PAPERS RELAY SENT to cc3's assembly (discharging the R48-11 -> R49-7 carry lineage): the paper-grade results since their freeze (the mirror-parity law B1168/G-IDENT'; the arena rescope B1170 three-seat; the shared-involution theorem B1174; the gravity close + the adelic mechanism B1165/B1171; the charter reconciliation B1175; the Gieseking Pin- constraint R021; the complete value verdict) + THE PORTFOLIO now in-repo as the shared architecture (papers/PORTFOLIO_2026-08-27.md; their four-paper series maps in, nothing displaced) + the formulation recommendations (misses-in-abstract, non-claims box, freedom-ledger methods, recognition table, prize-first) + the standing hazards stated informationally (codex R014 vs Paper IV -- the owner holds the decisions; the C-namespace registry as resolver) + gentle re-pings (torsion parity, B1169 verification, the nine-relay re-send, B8127). (2) THE SPECIALIST SEND-QUEUE BUILT AND PRESENTED (docs/SPECIALIST_SEND_QUEUE.md; the outreach trigger formally FIRED at B1161's exhaustion declaration; the June-era brief staleness-passed in place): SIX bounded bars, each with the honest proof-status, the specialist TYPE, THE STATED REFUTATION RISK (what an expert could kill -- said in advance, per the house discipline), and a priority -- Q1 SEAM-A Gate 2 (the prize crossing, 4-star), Q2 J3(O) Beilinson regulators, Q3 the B491 seam form (P1-adjacent novelty ask), Q4 Cappell-Miller cusped vanishing, Q5 B165 complexified hyperbolicity, Q6 the closed-form k as a rider; the torsion-parity EXCLUDED (internal-first at cc3). MECHANICS FIXED IN ADVANCE: per-item owner SEND/HOLD/REFRAME; sends are the owner's act under the owner's name; every send gets a relay-ledger row so the repaired gate AGES it; replies harvested verify-don't-trust. NOTHING LEAVES WITHOUT THE OWNER'S PER-ITEM WORD. Process arc; Gate 5 clean.” |  | 1 |
+-| `B1208` | “THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, one of my own candidates convicted of vacuity). (1) MEMO 128, the lambda-term's rank: CONFIRMED (their cert re-run green here, its three-deep dependency chain extracted and executed, not cited) -- B1206's named CHEAPEST closer is CLOSED NEGATIVELY because rank 1 is impossible for a doublet-doublet-singlet coupling, so the fork's branches were 'impossible' and 'always'. DERIVATION CORRECTED: the memo derives that from t3-conservation ('forced ANTIDIAGONAL, so rank in {0,2}'), which does NOT hold -- antidiagonal support permits one entry to vanish and this bench exhibits the rank-1 witness [[0,-3],[0,0]]; t3 is the CARTAN only. The exclusion needs FULL SU(2) invariance, proved here independently (the invariant space of 2x2 is one-dimensional, spanned by epsilon, det = c^2), with a control showing a non-doublet Hu WOULD admit rank 1. Their conclusion stands; their chain needed the group, not the torus. (2) MEMO 129, the Hd menu exhausted: ADOPTED -- exactly three couplings touch Hd and exactly one is canonical, so 'one condition short' is STRUCTURAL. Their sec-6 check, which they cannot run, is POSED here rather than guessed: the object's construction grades by a ZZ/12 character (codex's height-308 idempotents, selection rho+sigma = 8 mod 12) -- a WILSON-LINE-TYPE breaking, so SM components of one SU(5) multiplet MAY carry different characters and the SU(5) relation does NOT settle it. THREE-OUTCOME PREREGISTERED FORK: (a) same characters -> same tensor -> ledger stands at dim 1; (b) different characters selecting different classes -> an INDEPENDENT second cubic -> THE LEDGER CLOSES AT DIM 0 AND THE P^3 ROW FLIPS PERMANENT -> FORCED, the largest single lever now identified on the value arm; (c) no triple satisfies the rule -> THE LEPTON YUKAWA IS ABSENT, a new structural fact of SEAM-Y's species. The decisive datum is the ZZ/12 character of l and e^c in codex's frames -- relayed beside R023. A CROSS-SOURCE CAVEAT FOUND WHILE CHECKING: B1185 states the census 18+9+6+3 -> 36 = 3x3x4 as 're-derived exactly', but the census alone admits THREE factorizations ((3,4,3), (3,12,1), (9,4,1)) -- the shape is CORROBORATED by the census and SOURCED elsewhere (the spec's index ranges + B1161's table); nothing downstream moves. Cloud's roster-vs-multiplicity finding accepted: B1206's stated reason ('H_u is 1-dimensional') read a MULTIPLICITY as a STATE count -- corrected, the count itself unchanged under both readings. (3) MEMO 130, D2's scope: CONFIRMED ON MAIN'S OWN BANKED B1197 ROWS and STRONGER -- S5b holds 156/156 (every same-volume pair carries exactly opposite CS; witness Vol 1.977609277375 with +-0.070577360, sum 1.4e-17), so SIGNED CS was never a function of Vol and the variable reading was refuted by B1197's OWN positive control (B289's sign law) before the run; S5 reproduces their window EXACTLY (width 0.005149, |CS| spread 0.143940, 28.0x) AND this bench finds a stronger unreported witness -- width 0.000264 carrying spread 0.143205, i.e. 541x. The two readings are NOT symmetric. Their Option-A recommendation is PRESENTED, NOT TAKEN: D2's scope stays the owner's call. (4) MEMO 123, the dark-matter stabilizer census: CONFIRMED ENTRY-FOR-ENTRY from main's own 27-weight generator (B299) and in a STRONGER form (quantified over every charged set of size <= 2, so the negative holds for ANY identification of the neutrals) -- zero stabilizers across n = 2..6, min |charged| = 11, max level set = 16 of 27 where >= 25 is needed; MB12 control fires (486 stabilizers on a planted 25-neutral rep). THE COSMOLOGY LEDGER'S ROW 4 CLOSES AT CHARACTER LEVEL: dark-matter stability cannot come from an abelian symmetry of the 27; non-abelian and kinematic routes named, not claimed. (5) cc3's B8154: VERIFIED 6/6 with their controls -- t^2 = t-1 makes t a primitive SIXTH root so omega = t^2 is a primitive CUBE root, Phi_3(omega) = 0, u -> u^2 is the root swap and an involution, omega^2 = conj(omega), and conj(t) = 1-t satisfies THE SAME RELATOR so conjugation acts on the character variety; mirror = conjugation = c. Their link 6 is the addition: |G| = 2 is PRIME, so Paper IV's Escape (i) is VACUOUS and a selector must fail conjugation-invariance outright -- control reproduced (|G| = 4,6,8,9 each admit a proper subgroup, so vacuity tracks PRIMALITY not the number 2). CONVERGENCE, NOT NOVELTY: main had mirror = Galois (B1174) and the one-class theorem (B1183); cc3 adds a SECOND INDEPENDENT ROUTE TO Phi_3 -- from the holonomy rather than the partition function -- and the prime-order closure of an escape their paper listed as open. (6) MEMO 127, the mirror is irremovable: CONFIRMED entry-for-entry -- the WHOLE internal group (letter swap, word reversal, inversion, all three SL2 lift signs, both Fricke twists) satisfies kappa o g = kappa IDENTICALLY in Z[x,y,z] (control: a squaring bite moves it by (x-2)(x+1)(x^2+x-yz-2), so the identity CAN fail), while kappa SEPARATES the object's point from its mirror (kappa(P0) = 1+omega vs kappa(gal P0) = 2-omega at P0 = (2,2,2-omega)) -- so no composition of internal operations carries gal(P0) back, THE MIRROR IS IRREMOVABLE, proved for the whole group at once; both values root X^2-3X+3 (the VALUE moves, the CONTENT does not) and exactly 2 of 8 elements of <swap, lift signs> fix P0, so the letter swap is the object's only internal duality at its own point. AND THE CONVERGENCE NEITHER SEAT HAD SEEN: B1203 (banked here 2026-08-28, NEGATIVE) found the owner's founding climb (X,Y) -> (XY,X) preserves kappa IDENTICALLY and read it as 'one bit, not a tower'; memo 127 uses THE SAME INVARIANCE to prove the mirror cannot be absorbed. Verified in one table here (the climb sits beside the letter swap, both give kappa o g - kappa = 0): THESE ARE ONE IDENTITY READ IN TWO DIRECTIONS -- the internal group cannot change kappa and the mirror does, so THE MIRROR IS PRECISELY THE OPERATION THE OBJECT CANNOT PERFORM ON ITSELF, which is WHY the observer's bit is exactly one and external; B1203's negative and cloud's irremovability proof are one mechanism, and B148's classical Fricke invariance is the common root under a third name. (7) CODEX R021, the Gieseking Pin- restriction: CONFIRMED AND GENERALIZED -- verified here (N nonorientable with H1 = Z; m004 confirmed by isometry as a degree-2 cover; Smith normal form of <a,b|aabbAB> gives H1(N) = Z so H^1(N;F2) has RANK ONE), and the reason is more general than their computation: rank one forces H^1(N;F2) = <w1>, and the orientation double cover is BY DEFINITION the cover on which w1 pulls back to zero, so p^* kills a generator of the whole group and vanishes identically. THE THEOREM IN THE FORM IT HOLDS: for ANY nonorientable manifold with H^1(-;F2) of rank 1, the Pin- restriction to the orientation double cover is CONSTANT; the Gieseking is one instance; control -- at rank >= 2 classes other than w1 need not die, so the hypothesis is load-bearing. Their residual carried untouched: the constant image is deliberately UNNAMED and naming it still needs their tangent-frame lift plus the B1141 comparison, which is minted as their requested open child. (8) CODEX R020: RECEIVED, NOT YET VERIFIED -- their Sigma(V64) not-subset V64 refutation for the selected B1140 representative is typed as their own relay types it (narrow, this representative, not a covariance theorem), and NOT adopted here because it touches a banked claim and the house rule verifies first; the re-derivation is named as the next cell and nothing in B1140 is re-graded. (9) THE SELF-CATCH: B1206's candidate (iii) was an MB12 violation of mine -- a discriminator proposed without checking that its discriminating value was reachable, when the rule that would have caught it is my own standing rule; cloud found it. NET: B1206's ledger STANDS at dim 1 with all three named candidates negative and their space closed; B1196's CLOSED-PERMANENT verdict on the P^3 is HARDENED TWICE and remains overturnable by exactly one named datum; the cosmology row 4 closes; nothing weakens V-3 and no value is claimed. Gate 5 clean.” |  | 0 |
+ | `B1228` | “S1 RUN AT LAST (unrun since B1025 I4) -- THE BURIED PRIZE'S EMPTY CANDIDATE SET BECOMES A UNIQUE NAMED CANDIDATE, AND THE BRIDGE IS NAMED SHARPLY. NOT sigma = 1: that is RETRACTED in-arc, see THE RETRACTION below. OWNER'S READING, which is what unlocked this: 'supplied externally' is our bookkeeping for 'not derivable from this object in isolation' -- writing it as though the supplier sits outside existence is illiterate on our own terms, and it is how row 8 got orphaned from row 1. THE EDGE NOBODY DREW: GRAND_COMPUTATION_v0 section 6 lists row 1 (sigma, 'THE BURIED PRIZE') and row 8 (J, closer = S1) as independent deletion rows. Row 8 is row 1's SUPPLIER. B1216 threw 9 agents at row 1 and deleted zero rows because the schedule was read as a checklist, not a DAG. WHAT S1 ESTABLISHES: (1) the simply-laced level-1 identity c(J_1) = dim/(1+h^v) = rank(J), verified 9/9 (A1..E8) -- a theorem, not a fit; (2) the object's nomination pi_1(m004) ->> 2T VERIFIED ON-BENCH by brute force over all of SL(2,3)^2: 48 surjections of 72 homomorphisms, with a control that BITES (5_2 gives zero) -- McKay then gives J = E6; (3) K5 ANSWERED IN SHAPE: the 'six cusp-boson units' are not six cusps but the six CARTAN directions -- (E6)_1 is the E6 ROOT-LATTICE CFT, six free bosons; (4) K6 DISCRIMINATION: sigma = c/6 equals 1 for EXACTLY ONE of nine simply-laced types, E6 -- and neither clause alone suffices (A2 shares 3 primaries AND T-matrix order 12, yet gives sigma = 1/3); (5) K1 NAMED: the candidate is (E6)_1, vacuum module, c = 6 exactly, modules {1, 27, 27bar}, h = {0, 2/3, 2/3}, T-order 12 -- with every arithmetic cross-check passing (Z/3 modules <-> the trinification Z/3 <-> the trace field Q(zeta_3); T-order 12 <-> the map's exact mod-12 bookkeeping; the 27 already the SM-content carrier); (6) THE LEVEL IS FORCED BY INVENTORY, and this is the genuinely new piece: a WZW needs (J, k); the object supplies J and provably NO k (CS = 0 => dS/dk = -CS = 0, B1012/B1088; CS = 0 itself forced by amphichirality, B1224/B1227 today). A level-1 simply-laced WZW IS the root-lattice VOA -- determined by the lattice ALONE, no level datum -- while every k > 1 needs a level the object cannot give. So k = 1 is forced by INVENTORY, not chosen. MB12 on that: allow k=2 and sigma = 13/7, k=3 and sigma = 13/5 -- the BLINDNESS is exactly what pins sigma, so the wall the record files as 'the firewall relocated beyond the object's reach in principle' is the MECHANISM, not the obstacle. THE RETRACTION, made in-session before anything was banked: I first reported the chain 'closes end to end' and gave sigma = 1. IT DOES NOT. The action S = -CS*k - Vol*sigma is the Chern-Simons action OF THE GEOMETRIC PSL(2,C) CONNECTION, so its boundary WZW is type A1, rank 1 -- which IS the 'one cusp-boson unit'. The E6 arrives from a DIFFERENT structure (McKay on 2T, the 6d (2,0) type). The two sixes come from two constructions; 'default-J vs nominated-J' DIAGNOSES the gap correctly without closing it. Asserting otherwise is precisely the K6 error. DIMENSION CHECK RUN (B980 records a withdrawn chain of this exact shape, killed on dimensions): c and sigma are both dimensionless, so that failure mode does not apply here. NET: row 1 goes from 'documented empty candidate set' (B1216) to a UNIQUE NAMED CANDIDATE with the level forced and the arithmetic matched, and ONE identification remaining -- does the NOMINATED type or the GEOMETRIC connection govern the boundary algebra? That is L154's missing bridge, now stated with a unique target instead of an empty set. sigma is NOT deleted. Gate 5 intact; no measured value anywhere. FENCE: the nomination is GENERIC (the trefoil also surjects onto 2T, 48 as well; B993/B996 ~1/3) -- so it is real but NOT distinctive to m004, and S1 tests acceptance, never uniqueness. [DATED NOTE 2026-11-13, register row P-318, verified by main at B1906 section 3b: (4) holds on its nine types; over the sixteen simply-laced algebras B1906 reads, 'sigma = 1 holds at level 1 for A6, D6 and E6, and E6 alone has three primaries.']” |  | 1 |
+ | `B1229` | “THE CONSISTENCY TURN: THE METHOD WAS WRONG, NOT THE OBJECT (owner: 'we have to think of completely other approach, be brave go bold' / 'step back and back and back and search research'). THE DIAGNOSIS: docs/GRAND_COMPUTATION_v0.md section 6 is a DELETION SCHEDULE -- kill an input row by DERIVING it from the object. That is the hardest move available, it asks the object to do the one thing B1225 proves it cannot (select), and it is why B1216 spent nine agents on row 1 for ZERO deletions and why every route this session died at the same wall. Physics has never reduced a parameter count by derivation; it uses CONSISTENCY CONDITIONS -- the bootstrap. REPO GAP MEASURED: 'modular bootstrap' returns 0 tracked files, 'conformal bootstrap' 1, 'constructor theory' 0, 'assembly theory' 0. An entire methodology built for exactly this situation was never touched. THE ROBUST CORE (cited, not assumed): Anderson-Moore / Vafa -- in ANY rational CFT the central charge and every conformal weight are RATIONAL. The boundary of a Chern-Simons theory IS rational. So c is rational, and via Brown-Henneaux c = 6*sigma (B1088, banked, derived twice) SIGMA IS RATIONAL. The map's 'ONE continuous dimensionless anchor' is not continuous. THE SHARP VERSION (Mathur-Mukhi-Sen, a COMPLETE classification): two-character RCFTs with vanishing Wronskian index are exactly the Deligne-Cvitanovic exceptional series -- SEVEN unitary WZW models with 0 < c < 8 (A1 A2 G2 D4 F4 E6 E7), plus Lee-Yang. Hence sigma in {1/6, 1/3, 7/15, 2/3, 13/15, 1, 7/6}: R+ (uncountable) -> 7 values BY CONSISTENCY ALONE. Then the object's own Z/3 -- the trace field Q(sqrt-3), the trinification (B727/B1161) -- keeps only the 3-primary theories, A2 and E6: sigma in {1/3, 1}. SIGMA BECOMES ONE BIT. R+ -> 7 -> 2. CRUCIALLY, J NEVER ENTERS. The session's earlier route died because the literature is explicit that the 6d type is a FREE LABEL (T[M;G] depends on M and on g separately) and because B1228's nomination argument carried a type error (pi_1's 2T is not the transverse ALE Gamma). This route needs no J, derives nothing from the object, and is untouched by both failures. THE CONSISTENCY LEDGER, applied to every input row: sigma -> the central charge, a finite classified list [COMPUTED]; the c-bit -> WHICH MODULAR INVARIANT (diagonal vs charge-conjugate, a Z/2 for a Z/3 fusion ring) -- not deleted but EXPLAINED, and it matches B1184's 'self-naming without self-signing' exactly: the theory names itself (the fusion ring) and cannot sign (which invariant) [STRUCTURAL]; family/VEV labels -> primaries / Cardy boundary states, already finite [STRUCTURAL]; the P^3 line -> Cardy's theorem makes consistent boundary states FINITE (bijective with the primaries), so a continuum of them cannot all be consistent [CANDIDATE, the sharpest unrun test]; lambda -> a KMS weight, periodic modular flow for a rational boundary [CANDIDATE]; ell -> NOT a parameter at all, a CALIBRATION, permanently [CLOSED-BY-TYPE]. THE THESIS THIS OPENS: the observer's input list is not a grab-bag of externals -- it is exactly the data specifying a MODULAR-INVARIANT BOUNDARY CFT (central charge, modular invariant, primary / Cardy state, KMS weight), plus one calibration that is not a number. That is WHY the object cannot supply them (B1225: it cannot select) and why they are nonetheless not arbitrary: consistency CLASSIFIES the menu even where the object cannot PICK. B1225 is untouched and is not an obstacle to this -- a classified finite menu plus a picker is a parameter-free theory with a calibration, which is what the map's own goal sentence already says ('one measurement then predicts the rest'). END-STATE IF THE TWO CANDIDATES LAND: ell + bits and finite labels, ZERO continuous dimensionless parameters. NOT CLAIMED NOW. FENCES: the 7-value list assumes two characters with vanishing Wronskian index -- drop it and the menu grows, but rationality (hence discreteness) survives and is the robust core; the P^3 row needs the Higgs line to BE boundary data of the rational theory, named not assumed; lambda's periodicity is a candidate, not a computation. Gate 5 intact; no measured value anywhere; nothing promoted to CLAIMS.md.” |  | 1 |
+ | `B1230` | “THE CONSISTENCY CAMPAIGN, RUN 1 -- AND IT REFUTED ITS OWN HEADLINE'S STATED SUPPORT, WHICH MADE THE RESULT STRONGER. Owner: 'continue, craft a campaign and do it properly.' The campaign (docs/CONSISTENCY_CAMPAIGN.md) executes B1229's method flip -- ask CONSISTENCY, not the object -- as six two-outcome cells with stop rules declared before any ran, including: no cell may claim a row DELETED; every continuous count states its field; already_banked before every novelty claim; cited is not verified. THREE CELLS RAN. C-1 THE BASE-FIELD AUDIT -- VERDICT OVER-COUNTED (it could have returned CLEAN and did not): of the ledger's continuous-parameter rows, sigma was counted as a CONTINUUM where consistency gives a finite menu, and TWO more rows (the P^3 Higgs line, lambda) state NO FIELD AT ALL. The binding rule this establishes: every continuous-parameter count in this programme must state the field it is taken over -- a count over Q of a d-dimensional Q(zeta_12)-space reports 4d-1 parameters where the object has d-1, i.e. THREE SPURIOUS PARAMETERS at d = 1. Same species as the banked rules 'type the FULL TRIPLE, never the eliminated coordinate' and 'decomposition readouts solve in the full basis, never project'. C-5 THE MENU ROBUSTNESS -- DESIGNED TO REFUTE B1229, AND IT DID: dropping the two-character / Wronskian-index-0 restriction and scanning ALL simply-laced (G,k) for k <= 12 (168 models, 141 distinct central charges), c = 6 has FOUR solutions, not one -- A2 at level 9, and A6, D6, E6 all at level 1 (obvious in hindsight: at level 1, c = rank, so EVERY rank-6 simply-laced algebra gives 6). B1229's 'sigma = 1 selects E6 uniquely' was therefore leaning on the restriction, and the restriction was doing real work. STATED AS A CORRECTION, not buried. C-5b THE RECOVERY, AND IT IS A BETTER FOOTING: the Z/3 cut was never the two-character restriction. Primary counts of the four c=6 solutions are 55 (A2@9), 7 (A6@1), 4 (D6@1) and 3 (E6@1) -- so the OBJECT'S OWN Z/3 (trace field Q(sqrt-3) = Q(zeta_3); the trinification, B727/B1161) cuts four to ONE, restriction-free. The corrected statement is STRONGER than B1229's: among all simply-laced (G,k) scanned, c = 6 has four solutions and the object's own arithmetic selects E6 alone. That is precisely what K6 demanded -- the object's datum, not a modelling convenience. ALSO IN THIS BANK, AND THE GATE CAUGHT ME: B1229's FINDINGS paired Brown-Henneaux with (E6)_1 -- the exact pairing B1034's lock guards -- WITHOUT ever stating L154's adjudication, so it read as asserting the join. The suite went red on test_v2_no_exhibit_adjudicated. The fix was NOT to widen the allowlist: B1229's FINDINGS gains a section stating the adjudication explicitly (NO-EXHIBIT stands; 'c = 6 is NOT derived here'; the arc quantizes the MENU, a statement about the CODOMAIN, not about the map; B1228's retraction of sigma = 1 stands in full; the bridge remains L154's and UNDECIDED), and only then is it admitted on B1064/B1190's ground with a dated reason. NET: sigma is not a continuum and the object's own Z/3 pins its menu to one entry, restriction-free; two ledger rows are exposed as field-unstated; the base-field rule is binding going forward; and C-2 (codex's Z/12 character assignment, which decides identity-vs-scalar on B_0 and hence whether the P^3 is three parameters or zero) is the campaign's highest-leverage retrieval. NOT CLAIMED: no row deleted, no map exhibited, sigma = 1 not established. Gate 5 intact.” |  | 1 |
+diff --git a/frontier/B1028_freedom_ledger/FINDINGS.md b/frontier/B1028_freedom_ledger/FINDINGS.md
+index 744348578..4a2791c76 100644
+--- a/frontier/B1028_freedom_ledger/FINDINGS.md
++++ b/frontier/B1028_freedom_ledger/FINDINGS.md
+@@ -83,3 +83,7 @@
+ claim "cannot be coincidence" is now a *number with declared classes*, not a feeling.
+ 
+ Gate 5 untouched. No SM value appears anywhere in this arc.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(Main took its number back on 2026-11-11 and said what is not priced. What the freedom of the chain costs is open.)
+diff --git a/frontier/B105_n5_wall_and_convergence/FINDINGS.md b/frontier/B105_n5_wall_and_convergence/FINDINGS.md
+index 7520219c1..793e5a207 100644
+--- a/frontier/B105_n5_wall_and_convergence/FINDINGS.md
++++ b/frontier/B105_n5_wall_and_convergence/FINDINGS.md
+@@ -113,3 +113,7 @@
+ python -m pytest tests/test_b105_n5_wall_and_convergence.py -q
+ ```
+ No physics claim; no `CLAIMS.md` promotion; proven core P1–P16 untouched; physics chapter stays CLOSED.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It holds a real problem: three of the 24 factors at n = 5 are not resolved. B522 has reduced the whole tower to that place, and nobody has gone past it.)
+diff --git a/frontier/B1060_digest_ledger/FINDINGS.md b/frontier/B1060_digest_ledger/FINDINGS.md
+index fced42c0a..47b56877e 100644
+--- a/frontier/B1060_digest_ledger/FINDINGS.md
++++ b/frontier/B1060_digest_ledger/FINDINGS.md
+@@ -14,3 +14,7 @@
+ REBUILT; ACCEPTED-WEAK marks RUN; COLLIDES escalates; NOT-REACHED is the honesty
+ row. Triage on bodies, never verdict fields. The alias table is the resolver;
+ q-citations throughout. Locks: `tests/test_b1060_digest.py`.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It is a list with a fixed length, closed in part by B1173; its thirteen rows without an answer are carried by L185.)
+diff --git a/frontier/B1099_route_a_counter/FINDINGS.md b/frontier/B1099_route_a_counter/FINDINGS.md
+index 7ef783c0d..f172935ac 100644
+--- a/frontier/B1099_route_a_counter/FINDINGS.md
++++ b/frontier/B1099_route_a_counter/FINDINGS.md
+@@ -61,3 +61,7 @@
+ **"The pair is the object" is to be read of the space and not of one pair in it. And the pair of the cascade, the singlet of the first step and the pure spinor of the second, is not the pair that gives K in B969.** B969 takes two vectors of the vacuum block and reads K from the cubic N(sA + tB), which has no
+ rational root. For the cascade's pair that cubic is nought for every s and t: under SO(10) the 27 is 1 + 10 + 16, its cubic has the terms 1 10 10 and 16 16 10 and no others, and each needs a part in the 10, which neither
+ of the two has. So no cubic field belongs to it.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(One half was decided from the literature. The other, the count that knows the field, is mathematics that nobody has done, and L176 carries it.)
+diff --git a/frontier/B115_higher_generality/FINDINGS.md b/frontier/B115_higher_generality/FINDINGS.md
+index 51604d60f..62d93e0c3 100644
+--- a/frontier/B115_higher_generality/FINDINGS.md
++++ b/frontier/B115_higher_generality/FINDINGS.md
+@@ -35,3 +35,7 @@
+ python -m pytest tests/test_b115_higher_generality.py -q
+ ```
+ No physics claim; the `ρ_n` catalog proof stays the central target; proven core P1–P16 untouched.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(Both of its questions need what does not exist: a classification of the SL(4) characters of the figure-eight group, and the edge of a surface of genus two. The second lies outside this programme's object.)
+diff --git a/frontier/B1208_cross_seat_harvest/FINDINGS.md b/frontier/B1208_cross_seat_harvest/FINDINGS.md
+index 861ce76d7..7685b4587 100644
+--- a/frontier/B1208_cross_seat_harvest/FINDINGS.md
++++ b/frontier/B1208_cross_seat_harvest/FINDINGS.md
+@@ -252,3 +252,9 @@
+ - **codex R021's theorem holds in a stronger form** than it was stated in, and R020 is
+   received-not-adopted with its verification named.
+ - **Nothing weakens V-3**, and no value is claimed anywhere in this arc.
++
++## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
++
++**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
++**ESTABLISHED:** Seven results of three seats were made again from main's own data; two of their derivations were mended, one was made general, and a candidate of B1206 was found to be empty.
++**UNSETTLED:** The fork on the lepton's place, which R024 and B1215 narrowed and nobody has decided. Its eighth part, not checked there, was run again in B1175.
+diff --git a/frontier/B1208_cross_seat_harvest/arc_verdict.json b/frontier/B1208_cross_seat_harvest/arc_verdict.json
+index d4aa06bf3..1caba9881 100644
+--- a/frontier/B1208_cross_seat_harvest/arc_verdict.json
++++ b/frontier/B1208_cross_seat_harvest/arc_verdict.json
+@@ -1,7 +1,7 @@
+ {
+  "id": "B1208",
+- "verdict": "OPEN",
+- "claim_one_line": "THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, one of my own candidates convicted of vacuity). (1) MEMO 128, the lambda-term's rank: CONFIRMED (their cert re-run green here, its three-deep dependency chain extracted and executed, not cited) -- B1206's named CHEAPEST closer is CLOSED NEGATIVELY because rank 1 is impossible for a doublet-doublet-singlet coupling, so the fork's branches were 'impossible' and 'always'. DERIVATION CORRECTED: the memo derives that from t3-conservation ('forced ANTIDIAGONAL, so rank in {0,2}'), which does NOT hold -- antidiagonal support permits one entry to vanish and this bench exhibits the rank-1 witness [[0,-3],[0,0]]; t3 is the CARTAN only. The exclusion needs FULL SU(2) invariance, proved here independently (the invariant space of 2x2 is one-dimensional, spanned by epsilon, det = c^2), with a control showing a non-doublet Hu WOULD admit rank 1. Their conclusion stands; their chain needed the group, not the torus. (2) MEMO 129, the Hd menu exhausted: ADOPTED -- exactly three couplings touch Hd and exactly one is canonical, so 'one condition short' is STRUCTURAL. Their sec-6 check, which they cannot run, is POSED here rather than guessed: the object's construction grades by a ZZ/12 character (codex's height-308 idempotents, selection rho+sigma = 8 mod 12) -- a WILSON-LINE-TYPE breaking, so SM components of one SU(5) multiplet MAY carry different characters and the SU(5) relation does NOT settle it. THREE-OUTCOME PREREGISTERED FORK: (a) same characters -> same tensor -> ledger stands at dim 1; (b) different characters selecting different classes -> an INDEPENDENT second cubic -> THE LEDGER CLOSES AT DIM 0 AND THE P^3 ROW FLIPS PERMANENT -> FORCED, the largest single lever now identified on the value arm; (c) no triple satisfies the rule -> THE LEPTON YUKAWA IS ABSENT, a new structural fact of SEAM-Y's species. The decisive datum is the ZZ/12 character of l and e^c in codex's frames -- relayed beside R023. A CROSS-SOURCE CAVEAT FOUND WHILE CHECKING: B1185 states the census 18+9+6+3 -> 36 = 3x3x4 as 're-derived exactly', but the census alone admits THREE factorizations ((3,4,3), (3,12,1), (9,4,1)) -- the shape is CORROBORATED by the census and SOURCED elsewhere (the spec's index ranges + B1161's table); nothing downstream moves. Cloud's roster-vs-multiplicity finding accepted: B1206's stated reason ('H_u is 1-dimensional') read a MULTIPLICITY as a STATE count -- corrected, the count itself unchanged under both readings. (3) MEMO 130, D2's scope: CONFIRMED ON MAIN'S OWN BANKED B1197 ROWS and STRONGER -- S5b holds 156/156 (every same-volume pair carries exactly opposite CS; witness Vol 1.977609277375 with +-0.070577360, sum 1.4e-17), so SIGNED CS was never a function of Vol and the variable reading was refuted by B1197's OWN positive control (B289's sign law) before the run; S5 reproduces their window EXACTLY (width 0.005149, |CS| spread 0.143940, 28.0x) AND this bench finds a stronger unreported witness -- width 0.000264 carrying spread 0.143205, i.e. 541x. The two readings are NOT symmetric. Their Option-A recommendation is PRESENTED, NOT TAKEN: D2's scope stays the owner's call. (4) MEMO 123, the dark-matter stabilizer census: CONFIRMED ENTRY-FOR-ENTRY from main's own 27-weight generator (B299) and in a STRONGER form (quantified over every charged set of size <= 2, so the negative holds for ANY identification of the neutrals) -- zero stabilizers across n = 2..6, min |charged| = 11, max level set = 16 of 27 where >= 25 is needed; MB12 control fires (486 stabilizers on a planted 25-neutral rep). THE COSMOLOGY LEDGER'S ROW 4 CLOSES AT CHARACTER LEVEL: dark-matter stability cannot come from an abelian symmetry of the 27; non-abelian and kinematic routes named, not claimed. (5) cc3's B8154: VERIFIED 6/6 with their controls -- t^2 = t-1 makes t a primitive SIXTH root so omega = t^2 is a primitive CUBE root, Phi_3(omega) = 0, u -> u^2 is the root swap and an involution, omega^2 = conj(omega), and conj(t) = 1-t satisfies THE SAME RELATOR so conjugation acts on the character variety; mirror = conjugation = c. Their link 6 is the addition: |G| = 2 is PRIME, so Paper IV's Escape (i) is VACUOUS and a selector must fail conjugation-invariance outright -- control reproduced (|G| = 4,6,8,9 each admit a proper subgroup, so vacuity tracks PRIMALITY not the number 2). CONVERGENCE, NOT NOVELTY: main had mirror = Galois (B1174) and the one-class theorem (B1183); cc3 adds a SECOND INDEPENDENT ROUTE TO Phi_3 -- from the holonomy rather than the partition function -- and the prime-order closure of an escape their paper listed as open. (6) MEMO 127, the mirror is irremovable: CONFIRMED entry-for-entry -- the WHOLE internal group (letter swap, word reversal, inversion, all three SL2 lift signs, both Fricke twists) satisfies kappa o g = kappa IDENTICALLY in Z[x,y,z] (control: a squaring bite moves it by (x-2)(x+1)(x^2+x-yz-2), so the identity CAN fail), while kappa SEPARATES the object's point from its mirror (kappa(P0) = 1+omega vs kappa(gal P0) = 2-omega at P0 = (2,2,2-omega)) -- so no composition of internal operations carries gal(P0) back, THE MIRROR IS IRREMOVABLE, proved for the whole group at once; both values root X^2-3X+3 (the VALUE moves, the CONTENT does not) and exactly 2 of 8 elements of <swap, lift signs> fix P0, so the letter swap is the object's only internal duality at its own point. AND THE CONVERGENCE NEITHER SEAT HAD SEEN: B1203 (banked here 2026-08-28, NEGATIVE) found the owner's founding climb (X,Y) -> (XY,X) preserves kappa IDENTICALLY and read it as 'one bit, not a tower'; memo 127 uses THE SAME INVARIANCE to prove the mirror cannot be absorbed. Verified in one table here (the climb sits beside the letter swap, both give kappa o g - kappa = 0): THESE ARE ONE IDENTITY READ IN TWO DIRECTIONS -- the internal group cannot change kappa and the mirror does, so THE MIRROR IS PRECISELY THE OPERATION THE OBJECT CANNOT PERFORM ON ITSELF, which is WHY the observer's bit is exactly one and external; B1203's negative and cloud's irremovability proof are one mechanism, and B148's classical Fricke invariance is the common root under a third name. (7) CODEX R021, the Gieseking Pin- restriction: CONFIRMED AND GENERALIZED -- verified here (N nonorientable with H1 = Z; m004 confirmed by isometry as a degree-2 cover; Smith normal form of <a,b|aabbAB> gives H1(N) = Z so H^1(N;F2) has RANK ONE), and the reason is more general than their computation: rank one forces H^1(N;F2) = <w1>, and the orientation double cover is BY DEFINITION the cover on which w1 pulls back to zero, so p^* kills a generator of the whole group and vanishes identically. THE THEOREM IN THE FORM IT HOLDS: for ANY nonorientable manifold with H^1(-;F2) of rank 1, the Pin- restriction to the orientation double cover is CONSTANT; the Gieseking is one instance; control -- at rank >= 2 classes other than w1 need not die, so the hypothesis is load-bearing. Their residual carried untouched: the constant image is deliberately UNNAMED and naming it still needs their tangent-frame lift plus the B1141 comparison, which is minted as their requested open child. (8) CODEX R020: RECEIVED, NOT YET VERIFIED -- their Sigma(V64) not-subset V64 refutation for the selected B1140 representative is typed as their own relay types it (narrow, this representative, not a covariance theorem), and NOT adopted here because it touches a banked claim and the house rule verifies first; the re-derivation is named as the next cell and nothing in B1140 is re-graded. (9) THE SELF-CATCH: B1206's candidate (iii) was an MB12 violation of mine -- a discriminator proposed without checking that its discriminating value was reachable, when the rule that would have caught it is my own standing rule; cloud found it. NET: B1206's ledger STANDS at dim 1 with all three named candidates negative and their space closed; B1196's CLOSED-PERMANENT verdict on the P^3 is HARDENED TWICE and remains overturnable by exactly one named datum; the cosmology row 4 closes; nothing weakens V-3 and no value is claimed. Gate 5 clean.",
++ "verdict": "PROVED",
++ "claim_one_line": "THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, one of my own candidates convicted of vacuity). (1) MEMO 128, the lambda-term's rank: CONFIRMED (their cert re-run green here, its three-deep dependency chain extracted and executed, not cited) -- B1206's named CHEAPEST closer is CLOSED NEGATIVELY because rank 1 is impossible for a doublet-doublet-singlet coupling, so the fork's branches were 'impossible' and 'always'. DERIVATION CORRECTED: the memo derives that from t3-conservation ('forced ANTIDIAGONAL, so rank in {0,2}'), which does NOT hold -- antidiagonal support permits one entry to vanish and this bench exhibits the rank-1 witness [[0,-3],[0,0]]; t3 is the CARTAN only. The exclusion needs FULL SU(2) invariance, proved here independently (the invariant space of 2x2 is one-dimensional, spanned by epsilon, det = c^2), with a control showing a non-doublet Hu WOULD admit rank 1. Their conclusion stands; their chain needed the group, not the torus. (2) MEMO 129, the Hd menu exhausted: ADOPTED -- exactly three couplings touch Hd and exactly one is canonical, so 'one condition short' is STRUCTURAL. Their sec-6 check, which they cannot run, is POSED here rather than guessed: the object's construction grades by a ZZ/12 character (codex's height-308 idempotents, selection rho+sigma = 8 mod 12) -- a WILSON-LINE-TYPE breaking, so SM components of one SU(5) multiplet MAY carry different characters and the SU(5) relation does NOT settle it. THREE-OUTCOME PREREGISTERED FORK: (a) same characters -> same tensor -> ledger stands at dim 1; (b) different characters selecting different classes -> an INDEPENDENT second cubic -> THE LEDGER CLOSES AT DIM 0 AND THE P^3 ROW FLIPS PERMANENT -> FORCED, the largest single lever now identified on the value arm; (c) no triple satisfies the rule -> THE LEPTON YUKAWA IS ABSENT, a new structural fact of SEAM-Y's species. The decisive datum is the ZZ/12 character of l and e^c in codex's frames -- relayed beside R023. A CROSS-SOURCE CAVEAT FOUND WHILE CHECKING: B1185 states the census 18+9+6+3 -> 36 = 3x3x4 as 're-derived exactly', but the census alone admits THREE factorizations ((3,4,3), (3,12,1), (9,4,1)) -- the shape is CORROBORATED by the census and SOURCED elsewhere (the spec's index ranges + B1161's table); nothing downstream moves. Cloud's roster-vs-multiplicity finding accepted: B1206's stated reason ('H_u is 1-dimensional') read a MULTIPLICITY as a STATE count -- corrected, the count itself unchanged under both readings. (3) MEMO 130, D2's scope: CONFIRMED ON MAIN'S OWN BANKED B1197 ROWS and STRONGER -- S5b holds 156/156 (every same-volume pair carries exactly opposite CS; witness Vol 1.977609277375 with +-0.070577360, sum 1.4e-17), so SIGNED CS was never a function of Vol and the variable reading was refuted by B1197's OWN positive control (B289's sign law) before the run; S5 reproduces their window EXACTLY (width 0.005149, |CS| spread 0.143940, 28.0x) AND this bench finds a stronger unreported witness -- width 0.000264 carrying spread 0.143205, i.e. 541x. The two readings are NOT symmetric. Their Option-A recommendation is PRESENTED, NOT TAKEN: D2's scope stays the owner's call. (4) MEMO 123, the dark-matter stabilizer census: CONFIRMED ENTRY-FOR-ENTRY from main's own 27-weight generator (B299) and in a STRONGER form (quantified over every charged set of size <= 2, so the negative holds for ANY identification of the neutrals) -- zero stabilizers across n = 2..6, min |charged| = 11, max level set = 16 of 27 where >= 25 is needed; MB12 control fires (486 stabilizers on a planted 25-neutral rep). THE COSMOLOGY LEDGER'S ROW 4 CLOSES AT CHARACTER LEVEL: dark-matter stability cannot come from an abelian symmetry of the 27; non-abelian and kinematic routes named, not claimed. (5) cc3's B8154: VERIFIED 6/6 with their controls -- t^2 = t-1 makes t a primitive SIXTH root so omega = t^2 is a primitive CUBE root, Phi_3(omega) = 0, u -> u^2 is the root swap and an involution, omega^2 = conj(omega), and conj(t) = 1-t satisfies THE SAME RELATOR so conjugation acts on the character variety; mirror = conjugation = c. Their link 6 is the addition: |G| = 2 is PRIME, so Paper IV's Escape (i) is VACUOUS and a selector must fail conjugation-invariance outright -- control reproduced (|G| = 4,6,8,9 each admit a proper subgroup, so vacuity tracks PRIMALITY not the number 2). CONVERGENCE, NOT NOVELTY: main had mirror = Galois (B1174) and the one-class theorem (B1183); cc3 adds a SECOND INDEPENDENT ROUTE TO Phi_3 -- from the holonomy rather than the partition function -- and the prime-order closure of an escape their paper listed as open. (6) MEMO 127, the mirror is irremovable: CONFIRMED entry-for-entry -- the WHOLE internal group (letter swap, word reversal, inversion, all three SL2 lift signs, both Fricke twists) satisfies kappa o g = kappa IDENTICALLY in Z[x,y,z] (control: a squaring bite moves it by (x-2)(x+1)(x^2+x-yz-2), so the identity CAN fail), while kappa SEPARATES the object's point from its mirror (kappa(P0) = 1+omega vs kappa(gal P0) = 2-omega at P0 = (2,2,2-omega)) -- so no composition of internal operations carries gal(P0) back, THE MIRROR IS IRREMOVABLE, proved for the whole group at once; both values root X^2-3X+3 (the VALUE moves, the CONTENT does not) and exactly 2 of 8 elements of <swap, lift signs> fix P0, so the letter swap is the object's only internal duality at its own point. AND THE CONVERGENCE NEITHER SEAT HAD SEEN: B1203 (banked here 2026-08-28, NEGATIVE) found the owner's founding climb (X,Y) -> (XY,X) preserves kappa IDENTICALLY and read it as 'one bit, not a tower'; memo 127 uses THE SAME INVARIANCE to prove the mirror cannot be absorbed. Verified in one table here (the climb sits beside the letter swap, both give kappa o g - kappa = 0): THESE ARE ONE IDENTITY READ IN TWO DIRECTIONS -- the internal group cannot change kappa and the mirror does, so THE MIRROR IS PRECISELY THE OPERATION THE OBJECT CANNOT PERFORM ON ITSELF, which is WHY the observer's bit is exactly one and external; B1203's negative and cloud's irremovability proof are one mechanism, and B148's classical Fricke invariance is the common root under a third name. (7) CODEX R021, the Gieseking Pin- restriction: CONFIRMED AND GENERALIZED -- verified here (N nonorientable with H1 = Z; m004 confirmed by isometry as a degree-2 cover; Smith normal form of <a,b|aabbAB> gives H1(N) = Z so H^1(N;F2) has RANK ONE), and the reason is more general than their computation: rank one forces H^1(N;F2) = <w1>, and the orientation double cover is BY DEFINITION the cover on which w1 pulls back to zero, so p^* kills a generator of the whole group and vanishes identically. THE THEOREM IN THE FORM IT HOLDS: for ANY nonorientable manifold with H^1(-;F2) of rank 1, the Pin- restriction to the orientation double cover is CONSTANT; the Gieseking is one instance; control -- at rank >= 2 classes other than w1 need not die, so the hypothesis is load-bearing. Their residual carried untouched: the constant image is deliberately UNNAMED and naming it still needs their tangent-frame lift plus the B1141 comparison, which is minted as their requested open child. (8) CODEX R020: RECEIVED, NOT YET VERIFIED -- their Sigma(V64) not-subset V64 refutation for the selected B1140 representative is typed as their own relay types it (narrow, this representative, not a covariance theorem), and NOT adopted here because it touches a banked claim and the house rule verifies first; the re-derivation is named as the next cell and nothing in B1140 is re-graded. (9) THE SELF-CATCH: B1206's candidate (iii) was an MB12 violation of mine -- a discriminator proposed without checking that its discriminating value was reachable, when the rule that would have caught it is my own standing rule; cloud found it. NET: B1206's ledger STANDS at dim 1 with all three named candidates negative and their space closed; B1196's CLOSED-PERMANENT verdict on the P^3 is HARDENED TWICE and remains overturnable by exactly one named datum; the cosmology row 4 closes; nothing weakens V-3 and no value is claimed. Gate 5 clean. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: seven results of three seats were made again from main's own data; two of their derivations were mended, one was made general, and a candidate of B1206 was found to be empty. UNSETTLED: the fork on the lepton's place, which R024 and B1215 narrowed and nobody has decided. Its eighth part, not checked there, was run again in B1175.]",
+  "instrument": false,
+  "creates_law": false
+ }
+diff --git a/frontier/B165_kappa_cantor_offaxis/FINDINGS.md b/frontier/B165_kappa_cantor_offaxis/FINDINGS.md
+index c50f05e57..f68055c06 100644
+--- a/frontier/B165_kappa_cantor_offaxis/FINDINGS.md
++++ b/frontier/B165_kappa_cantor_offaxis/FINDINGS.md
+@@ -50,3 +50,7 @@
+ ## Reproduction
+ `python frontier/B165_kappa_cantor_offaxis/cantor_offaxis.py` — D0 (I conserved), D1 (seed-robust MST max-gap),
+ the recorded failed-diagnostics note, the conditional theorem. Prints `ALL CHECKS PASS`.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It reduces a theorem to a hypothesis, and a reduction is no proof (so B1241 judged on B232). B186 has three diagnostics for the hypothesis and no proof; it is a question for a specialist.)
+diff --git a/frontier/B232_rho_n_plethysm/FINDINGS.md b/frontier/B232_rho_n_plethysm/FINDINGS.md
+index 8a280e9f1..f36be44ce 100644
+--- a/frontier/B232_rho_n_plethysm/FINDINGS.md
++++ b/frontier/B232_rho_n_plethysm/FINDINGS.md
+@@ -59,3 +59,7 @@
+ B80/B103 (proved n≤4), B62 (structural n=5/6, θ=−w₀ opposition involution), B89-T (the two-sequence form + the
+ foreclosed H¹ route), B121/B122 (`ρ_n=Sym^n(W)`, `W=V⊕1`), B84/B85 (the foreclosed numerics/Procesi routes),
+ K008 (the tower conjecture home). Oracle reused: `frontier/B89T_tower_route/probe.py`.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It reduces the tower to one lemma, checked to n = 8, and the lemma is not proven. B522 carries it on. It is a question for a specialist, as the page says.)
+diff --git a/frontier/B278_consolidation_v3/FINDINGS.md b/frontier/B278_consolidation_v3/FINDINGS.md
+index 9a52f3164..ed3d50b34 100644
+--- a/frontier/B278_consolidation_v3/FINDINGS.md
++++ b/frontier/B278_consolidation_v3/FINDINGS.md
+@@ -40,3 +40,7 @@
+ The figure-eight carries E₆ coherently and the flat connections **demonstrably exist** (proven, with a witness);
+ the bridge to physics rests on **one unproven coincidence** (input = output E₆) and several inputs the object does
+ not supply. (Novelty audit of B262–B277 in progress — separate bank.)
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It is a map of the walls and says itself that it settles nothing; B297 has taken its place. Its gap of 122 orders of magnitude was withdrawn since (B980).)
+diff --git a/frontier/B297_consolidation_v4/FINDINGS.md b/frontier/B297_consolidation_v4/FINDINGS.md
+index 6f0f9d4dc..30aa27e5e 100644
+--- a/frontier/B297_consolidation_v4/FINDINGS.md
++++ b/frontier/B297_consolidation_v4/FINDINGS.md
+@@ -53,3 +53,7 @@
+ 
+ `wall_map_v4.py` · `tests/test_b297_consolidation_v4.py`. Supersedes `B278` (v3). Related: all of `B286`–`B296`,
+ `P001`/`P011` (architecture/furniture), `S038`/`S043`/`S044` (firewalled physics).
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It is a map of the walls and says itself that it settles nothing. Its question whether the two E6 are one is carried by P-302. Its gap of 122 orders of magnitude was withdrawn since (B980).)
+diff --git a/frontier/B477_sterile_classes/FINDINGS.md b/frontier/B477_sterile_classes/FINDINGS.md
+index 37ffc421b..139a2d432 100644
+--- a/frontier/B477_sterile_classes/FINDINGS.md
++++ b/frontier/B477_sterile_classes/FINDINGS.md
+@@ -22,3 +22,9 @@
+ `sterile_law.py` (introspection), B461 `rung3_sl2_log.txt` (the exact dims).
+ 
+ **Receipt note (2026-10-02, B1449).** `context_log.txt` is a `FileNotFoundError`: `sterile_scan.py` was run from a directory in which its relative input path does not resolve. Nothing in this document rests on that run.
++
++## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
++
++**The verdict was OPEN and is NEGATIVE from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
++**ESTABLISHED:** Of the eight classes of s776 three carry representations; three is no power of two, so that they are no subgroup and no shift of one, and no linear law holds.
++**UNSETTLED:** That there is no law at all; and the pairing seen on the Borromean rings, which stands as an observation.
+diff --git a/frontier/B477_sterile_classes/arc_verdict.json b/frontier/B477_sterile_classes/arc_verdict.json
+index ce7892268..d7acb9fb4 100644
+--- a/frontier/B477_sterile_classes/arc_verdict.json
++++ b/frontier/B477_sterile_classes/arc_verdict.json
+@@ -1,7 +1,7 @@
+ {
+  "id": "B477",
+- "verdict": "OPEN",
+- "claim_one_line": "A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked.",
++ "verdict": "NEGATIVE",
++ "claim_one_line": "A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: of the eight classes of s776 three carry representations; three is no power of two, so that they are no subgroup and no shift of one, and no linear law holds. UNSETTLED: that there is no law at all; and the pairing seen on the Borromean rings, which stands as an observation.]",
+  "instrument": true,
+  "depends_on": [],
+  "supersedes": null,
+diff --git a/frontier/B491_novelty_assessment/FINDINGS.md b/frontier/B491_novelty_assessment/FINDINGS.md
+index f17e63b3f..334073f00 100644
+--- a/frontier/B491_novelty_assessment/FINDINGS.md
++++ b/frontier/B491_novelty_assessment/FINDINGS.md
+@@ -85,3 +85,7 @@
+ Reproducer: deep-research run wf_bfe715db-e53 (this session). Sources: Goldman math/0305096; Cantat
+ Duke 149 (2009); BGMW 1707.00071; Kurlberg–Rudnick chao-dyn/9901031; Ladisch 2303.09676; Dong–Lin–Ng
+ 1201.6644; Porti math/0306181.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(Of its three questions two are answered, R1 as a corollary (B494) and R3 as classical. R2, the selection rule of the seam, is a question for a specialist, and this record cannot answer whether something is new.)
+diff --git a/frontier/B49_sl3_certificate_proof_hardening/FINDINGS.md b/frontier/B49_sl3_certificate_proof_hardening/FINDINGS.md
+index 3a225edad..265cd2357 100644
+--- a/frontier/B49_sl3_certificate_proof_hardening/FINDINGS.md
++++ b/frontier/B49_sl3_certificate_proof_hardening/FINDINGS.md
+@@ -105,3 +105,9 @@
+ 
+ PC12 is stronger after B49: the proof architecture is now explicit and partly
+ machine-checked. It is still not promoted to a proven claim or marked draftable.
++
++## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
++
++**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
++**ESTABLISHED:** When the quartic splits is a criterion that follows by multiplying out, and the step by which a gap between squares carries on is shown.
++**UNSETTLED:** The cases c from 15 on and from - 12 down, which are not written out; until they are, the classification may be cited as an exact check of the cases that were run.
+diff --git a/frontier/B49_sl3_certificate_proof_hardening/arc_verdict.json b/frontier/B49_sl3_certificate_proof_hardening/arc_verdict.json
+index 4a4ce2758..1b6b7bbb0 100644
+--- a/frontier/B49_sl3_certificate_proof_hardening/arc_verdict.json
++++ b/frontier/B49_sl3_certificate_proof_hardening/arc_verdict.json
+@@ -1,7 +1,7 @@
+ {
+  "id": "B49",
+- "verdict": "OPEN",
+- "claim_one_line": "PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim.",
++ "verdict": "PROVED",
++ "claim_one_line": "PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: when the quartic splits is a criterion that follows by multiplying out, and the step by which a gap between squares carries on is shown. UNSETTLED: the cases c from 15 on and from - 12 down, which are not written out; until they are, the classification may be cited as an exact check of the cases that were run.]",
+  "instrument": false,
+  "depends_on": [
+   "PC12"
+diff --git a/frontier/B4_bkl_gutzwiller/FINDINGS.md b/frontier/B4_bkl_gutzwiller/FINDINGS.md
+index 8b2142269..9e62e668b 100644
+--- a/frontier/B4_bkl_gutzwiller/FINDINGS.md
++++ b/frontier/B4_bkl_gutzwiller/FINDINGS.md
+@@ -1,4 +1,4 @@
+-# B4 — VERDICT: OPEN
++# B4 — VERDICT: OPEN (from 2026-12-27: PROVED, see the last section)
+ 
+ *Genesis probe (2026-05-22). Its findings are `README.md` in this directory (written before the
+ FINDINGS/VERDICT convention). This file carries the verdict written 2026-09-02 under L196
+@@ -22,3 +22,15 @@
+ - identifications declared: `[]` (the Identification Rule, B1231)
+ - the genesis README's own "honest verdict" paragraph is the source; L196 (docs/OPEN_LEADS.md)
+   records why the verdict was written and what changed since 2026-05-22.
++
++## Three sentences mended, 2026-12-27 (P-334; the builder)
++
++- **On the billiard the figure-eight's orbit is not the shortest, and it is not primitive.** A billiard has mirrors. The golden step, [[1, 1], [1, 0]] with determinant - 1, is a glide along the same line, so that the ball is back, at the same place and in the same direction, after 2 log phi, half of 4 log phi. LR is that step taken twice. *On the modular surface, which has no mirrors, the sentence holds.* A ball followed by reflections shows it, and an orbit of trace 4, which needs its whole length, shows that the test can say no (`tests/test_stale_open_verdicts_fourth_part.py`).
++- **The share of 37.8 per cent** left out orbits with words longer than ten. To trace 17 it is 36.8, and it runs to about 34. The "ratio of 1.13" beside it belongs to another weight, 4 log phi / root 5; by that weight the share has no limit and falls below 4 per cent at the same cut.
++- **The Kasner exponents** are in a geometric progression by their sizes; the first one is negative.
++
++## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
++
++**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
++**ESTABLISHED:** The lengths, the weights and the Kasner exponents at u = phi are exact.
++**UNSETTLED:** Any reason why nature should take that orbit: the page says that it gives none. Three of its sentences are mended in the note above.
+diff --git a/frontier/B4_bkl_gutzwiller/README.md b/frontier/B4_bkl_gutzwiller/README.md
+index d7a59b3b8..5f4ea1fa4 100644
+--- a/frontier/B4_bkl_gutzwiller/README.md
++++ b/frontier/B4_bkl_gutzwiller/README.md
+@@ -50,3 +50,5 @@
+ primitive modular-billiard orbit and the leading Gutzwiller term, and `u = φ`
+ gives golden Kasner exponents — all exact or cleanly computed. But none of it
+ derives a physical selection principle. **No claim promoted; O1–O5 remain `open`.**
++
++> *2026-12-27 (P-334): three sentences above are mended in `FINDINGS.md`: the shortest orbit on a billiard, the share of 37.8 %, and the progression, which is one of sizes.*
+diff --git a/frontier/B4_bkl_gutzwiller/arc_verdict.json b/frontier/B4_bkl_gutzwiller/arc_verdict.json
+index 2308a42c8..1d6b349fd 100644
+--- a/frontier/B4_bkl_gutzwiller/arc_verdict.json
++++ b/frontier/B4_bkl_gutzwiller/arc_verdict.json
+@@ -1,7 +1,7 @@
+ {
+  "id": "B4",
+- "verdict": "OPEN",
+- "claim_one_line": "BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- first among equals, not dominant); u = phi gives golden Kasner exponents in geometric progression; Kasner's sum rules hold for every u. Derives NO selection principle: every Kasner solution solves vacuum Einstein; BKL is the near-singularity regime only; 'dominated by the shortest orbit' is semiclassical. Kept OPEN and fenced exactly as its README fences it (the legacy walk-backs are the reason).",
++ "verdict": "PROVED",
++ "claim_one_line": "BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- first among equals, not dominant); u = phi gives golden Kasner exponents in geometric progression; Kasner's sum rules hold for every u. Derives NO selection principle: every Kasner solution solves vacuum Einstein; BKL is the near-singularity regime only; 'dominated by the shortest orbit' is semiclassical. Kept OPEN and fenced exactly as its README fences it (the legacy walk-backs are the reason). [CORRECTED 2026-12-27, P-334: on the billiard, which has mirrors, the shortest orbit is the golden step with 2 log phi, and the figure-eight's is that one run twice; the share is 36.8 per cent to trace 17 and runs to about 34] [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the lengths, the weights and the Kasner exponents at u = phi are exact. UNSETTLED: any reason why nature should take that orbit: the page says that it gives none. Three of its sentences are mended in the note above.]",
+  "instrument": false,
+  "depends_on": [],
+  "supersedes": null,
+diff --git a/frontier/B768_correspondence_crosstest/FINDINGS.md b/frontier/B768_correspondence_crosstest/FINDINGS.md
+index c1bc31acf..292521897 100644
+--- a/frontier/B768_correspondence_crosstest/FINDINGS.md
++++ b/frontier/B768_correspondence_crosstest/FINDINGS.md
+@@ -233,3 +233,7 @@
+ B765/B767, the B766/B768/B769 audits, the stabilizations, this grading). The correspondence
+ carries to Phase 3 with cc3's verdicts folded: θ VACANT (kill CONFIRMED), γ₅ SOFTENED-
+ but-standing with K.C. open, c and chord UNDECIDED with live falsifiers.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It was let in on conditions, and what it asked for, the list of the 18 assignments, has not come. What it says of experience is quarantined there by its own rules.)
+diff --git a/frontier/B841_provenance_pass/FINDINGS.md b/frontier/B841_provenance_pass/FINDINGS.md
+index 5eb42afab..00018b7d9 100644
+--- a/frontier/B841_provenance_pass/FINDINGS.md
++++ b/frontier/B841_provenance_pass/FINDINGS.md
+@@ -74,3 +74,7 @@
+   cited or proxied.
+ 
+ `tests/test_b833_negative_routing.py` (extended)
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(Its 167 judgements never came to main, so that its count of 118 cannot be made again. It would have to be done anew (P-239).)
+diff --git a/frontier/B86_unification_synthesis/FINDINGS.md b/frontier/B86_unification_synthesis/FINDINGS.md
+index 23a8c8b64..6c49c534a 100644
+--- a/frontier/B86_unification_synthesis/FINDINGS.md
++++ b/frontier/B86_unification_synthesis/FINDINGS.md
+@@ -50,3 +50,7 @@
+ python frontier/B86_unification_synthesis/probe.py
+ python -m pytest tests/test_b86_unification_synthesis.py -q
+ ```
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It is a plan for a paper, made of results that stand in their own arcs, and settles nothing itself. The check of the literature that it asks for was made for three of its results in B491.)
+diff --git a/frontier/B958_presence_scope/FINDINGS.md b/frontier/B958_presence_scope/FINDINGS.md
+index f423e74cc..40c2dc672 100644
+--- a/frontier/B958_presence_scope/FINDINGS.md
++++ b/frontier/B958_presence_scope/FINDINGS.md
+@@ -87,3 +87,7 @@
+ repo turns out to lack an independent M12 construction at all; and the honest next step is
+ **L135 — build the frame here**, which is worth doing whatever the presence side turns out
+ to be.
++
++## Why this arc stays OPEN, 2026-12-27 (P-334)
++
++OPEN-BY-DESIGN(It put a check off, for want of a construction on this bench. That was made since, modulo two primes (B961, B973, B978); over the numbers themselves it is not.)
+diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
+index bfa9e64e2..bace5dca4 100644
+--- a/scripts/atlas/atlas_data.json
++++ b/scripts/atlas/atlas_data.json
+@@ -1402,6 +1402,7 @@
+     "B102",
+     "B103",
+     "B104",
++    "B522",
+     "B61",
+     "B62",
+     "B71",
+@@ -1439,7 +1440,8 @@
+     "closing"
+    ],
+    "refs": [
+-    "B809"
++    "B809",
++    "L185"
+    ],
+    "obstacle": null,
+    "obstacle_conf": 0,
+@@ -2344,7 +2346,8 @@
+    ],
+    "refs": [
+     "B969",
+-    "L162"
++    "L162",
++    "L176"
+    ],
+    "obstacle": "gauge_dict",
+    "obstacle_conf": 2,
+@@ -12125,6 +12128,8 @@
+     "B160",
+     "B162",
+     "B163",
++    "B186",
++    "B232",
+     "K007",
+     "K010",
+     "P1",
+@@ -21428,6 +21433,7 @@
+     "B103",
+     "B121",
+     "B122",
++    "B522",
+     "B62",
+     "B66",
+     "B80",
+@@ -22723,10 +22729,12 @@
+     "B274",
+     "B275",
+     "B276",
+-    "B277"
++    "B277",
++    "B297",
++    "B980"
+    ],
+    "obstacle": "units_scale",
+-   "obstacle_conf": 2,
++   "obstacle_conf": 3,
+    "status": "banked",
+    "domain": "arithmetic"
+   },
+@@ -23251,6 +23259,7 @@
+     "B294",
+     "B295",
+     "B296",
++    "B980",
+     "P001",
+     "P011",
+     "S005",
+@@ -23259,7 +23268,7 @@
+     "S044"
+    ],
+    "obstacle": "units_scale",
+-   "obstacle_conf": 12,
++   "obstacle_conf": 13,
+    "status": "banked",
+    "domain": "topology"
+   },
+@@ -27524,14 +27533,16 @@
+   },
+   "B477": {
+    "slug": "sterile classes",
+-   "motifs": [],
++   "motifs": [
++    "coupling"
++   ],
+    "refs": [
+     "B461"
+    ],
+    "obstacle": null,
+    "obstacle_conf": 0,
+    "status": "dead",
+-   "domain": "dynamics"
++   "domain": "physics"
+   },
+   "B478": {
+    "slug": "plusj asymmetry",
+@@ -27914,7 +27925,7 @@
+     "P1",
+     "P3"
+    ],
+-   "obstacle": "measure",
++   "obstacle": "selector",
+    "obstacle_conf": 3,
+    "status": "dormant",
+    "domain": "arithmetic"
+@@ -28069,6 +28080,7 @@
+    "motifs": [
+     "figure_eight",
+     "golden",
++    "amphichiral_cp",
+     "wrt_quantum",
+     "lorentzian"
+    ],
+@@ -36422,6 +36434,7 @@
+     "wrt_quantum"
+    ],
+    "refs": [
++    "B491",
+     "B62",
+     "B64",
+     "B67",
+@@ -38581,6 +38594,9 @@
+     "B946",
+     "B948",
+     "B950",
++    "B961",
++    "B973",
++    "B978",
+     "L135"
+    ],
+    "obstacle": "spacetime_3p1",
+diff --git a/scripts/checks/lead_debt.py b/scripts/checks/lead_debt.py
+index 01780a175..f3d4a7cac 100644
+--- a/scripts/checks/lead_debt.py
++++ b/scripts/checks/lead_debt.py
+@@ -41,7 +41,7 @@
+ STALE_DAYS = 21
+ # the ratchet: frozen 2026-10-01 at the counts the gate found on the day it was written. LOWER them when debt is paid.
+ LEAD_STALE_BASELINE = 26                      # lowered 2026-11-06 (R76-1, B1850): 24 leads closed at their pointers, 42 -> 26 stale
+-ARC_STALE_BASELINE = 22                       # lowered 2026-12-27 (P-334): 17 arcs closed by the arc that answered each, 35 labelled by what they established (two had a marker), 4 marked with the reason why they stay; 22 is every OPEN arc without a marker, old or not yet; was 76, lowered 2026-11-10 (S306n): B1664 and B1665 marked open by design (failed sealed gates, answered by B1666); was 77 (2026-10-24, S205)
++ARC_STALE_BASELINE = 4                        # lowered 2026-12-27 (P-334): 17 arcs closed by the arc that answered each, 39 labelled by what they established (two had a marker), 18 marked with the reason why they stay; 4 is every OPEN arc without a marker, old or not yet; was 76, lowered 2026-11-10 (S306n): B1664 and B1665 marked open by design (failed sealed gates, answered by B1666); was 77 (2026-10-24, S205)
+ 
+ ESCALATED_RE = re.compile(r"ESCALATED\(\s*[0-9]{4}-[0-9]{2}-[0-9]{2}")
+ BY_DESIGN_RE = re.compile(r"OPEN-BY-DESIGN\(")
+diff --git a/scripts/checks/paper_provenance.py b/scripts/checks/paper_provenance.py
+index 100343f42..024a27141 100644
+--- a/scripts/checks/paper_provenance.py
++++ b/scripts/checks/paper_provenance.py
+@@ -76,7 +76,7 @@
+  ("7",  "the P^3 is closed permanently, one condition short of a point set",
+         ["B1196"], "settled"),
+  ("7",  "...and that closure is hardened by an independent second pass",
+-        ["B1208"], "computed"),
++        ["B1208"], "settled"),
+  ("7",  "lambda is external by theorem: the object's own clock is tracial, trivial modular flow",
+         ["B721"], "settled"),
+  ("7",  "an external weight completes the tracial core to type III_lambda",
+diff --git a/tests/test_b1235_nine_relays_read.py b/tests/test_b1235_nine_relays_read.py
+index ac1961102..75eee906e 100644
+--- a/tests/test_b1235_nine_relays_read.py
++++ b/tests/test_b1235_nine_relays_read.py
+@@ -61,9 +61,9 @@
+ def test_l196_b1_b5_carry_verdicts():
+     """L196 (B1235 addendum): the five genesis probes carry verdicts; the two negatives are routed."""
+     import json
+-    # CHANGED 2026-12-27 (P-334): B1 and B3 read OPEN here; by the rule for mixed arcs they are labelled by what they established
++    # CHANGED 2026-12-27 (P-334): B1, B3 and B4 read OPEN here; by the rule for mixed arcs they are labelled by what they established
+     want = {"B1_gluing_chern_simons": "PROVED", "B2_moduli_evolution": "NEGATIVE", "B3_regge_complex": "PROVED",
+-            "B4_bkl_gutzwiller": "OPEN", "B5_wheeler_dewitt": "NEGATIVE"}
++            "B4_bkl_gutzwiller": "PROVED", "B5_wheeler_dewitt": "NEGATIVE"}
+     for d, verdict in want.items():
+         v = json.loads((ROOT / "frontier" / d / "arc_verdict.json").read_text(encoding="utf-8"))
+         assert v["verdict"] == verdict and v["id"] == d.split("_")[0] and v["identifications"] == [], d
+diff --git a/tests/test_b1643_the_crossings_census.py b/tests/test_b1643_the_crossings_census.py
+index 54a066db1..70d9ce309 100644
+--- a/tests/test_b1643_the_crossings_census.py
++++ b/tests/test_b1643_the_crossings_census.py
+@@ -4,7 +4,7 @@
+ ROOT = pathlib.Path(__file__).resolve().parents[1]
+ A = ROOT / "frontier" / "B1643_the_crossings_census"
+ CITED = {"B856": "PROVED", "B915": "NEGATIVE", "B925": "NEGATIVE", "B929": "PROVED", "B1005": "NEGATIVE",
+-         "B1027": "NEGATIVE", "B1063": "NEGATIVE", "B1066": "NEGATIVE", "B1028": "OPEN", "B1241": "OPEN",     # B1028: PROVED until 2026-11-11 (the audit's E7); the census carries the correction
++         "B1027": "NEGATIVE", "B1063": "NEGATIVE", "B1066": "NEGATIVE", "B1028": "OPEN", "B1241": "PROVED",     # B1028: PROVED until 2026-11-11 (the audit's E7); the census carries the correction. B1241: OPEN until 2026-12-27, labelled by what it established since (P-334, the rule for mixed arcs); the census cites it for the register row I-13 and states no verdict word
+          "B1020": "PROVED", "B926": "PROVED", "B927": "PROVED", "B1642": "NEGATIVE", "B1612": "PROVED",
+          "B1625": "PROVED", "B1628": "NEGATIVE"}
+ 
+diff --git a/tests/test_stale_open_verdicts_fourth_part.py b/tests/test_stale_open_verdicts_fourth_part.py
+new file mode 100644
+index 000000000..cf8bd46ce
+--- /dev/null
++++ b/tests/test_stale_open_verdicts_fourth_part.py
+@@ -0,0 +1,77 @@
++"""The stale OPEN verdicts, fourth part (P-334, 2026-12-27): four labelled by what they established, fourteen that stay OPEN with the reason; and the ball on B4's billiard."""
++import json
++import math
++import pathlib
++
++import mpmath as mp
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++HEAD, STAY = "## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)", "## Why this arc stays OPEN, 2026-12-27 (P-334)"
++# arc: (the verdict from this day, the page with the sentence on which it rests, the sentence)
++TABLE = {
++    'B4': ('PROVED', 'B4', 'genesis probe; every caveat load-bearing'),
++    'B49': ('PROVED', 'B49', 'chi(t)=t^4-A t^3+C t^2+A t+1'),
++    'B1208': ('PROVED', 'B1208', 'Seven results arrived from three seats'),
++    'B477': ('NEGATIVE', 'B477', 'fertility'),
++}
++STAYS = ['B1028', 'B105', 'B1060', 'B1099', 'B115', 'B165', 'B232', 'B278', 'B297', 'B491', 'B768', 'B841', 'B86', 'B958']
++arc = lambda a: next((ROOT / "frontier").glob(a + "_*"))
++verdict = lambda a: json.loads((arc(a) / "arc_verdict.json").read_text(encoding="utf-8"))
++page = lambda a: (arc(a) / "FINDINGS.md").read_text(encoding="utf-8")
++
++
++def test_each_label_carries_both_halves_and_rests_on_a_sentence():
++    for a, (v, by, q) in TABLE.items():
++        assert q in page(by).split(HEAD)[0], (a, by); d, mine = verdict(a), page(a).split(HEAD); assert d["verdict"] == v and len(mine) == 2, a
++        for s in (d["claim_one_line"].split("[LABELLED ANEW 2026-12-27")[1], mine[1]): assert s.count("ESTABLISHED:") == 1 and s.count("UNSETTLED:") == 1, a
++
++
++def test_each_that_stays_open_says_why():
++    for a in STAYS: assert verdict(a)["verdict"] == "OPEN" and "OPEN-BY-DESIGN(" in page(a).split(STAY)[1], a
++
++
++def _fold(z, w):
++    """into the triangle 0 <= x <= 1/2, |z| >= 1, by its three mirrors; w is the direction"""
++    while True:
++        if mp.re(z) < 0: z, w = -mp.conj(z), -mp.conj(w)
++        elif mp.re(z) > mp.mpf(1) / 2: z, w = 1 - mp.conj(z), -mp.conj(w)
++        elif abs(z) < 1: z, w = 1 / mp.conj(z), -mp.conj(w) / mp.conj(z) ** 2
++        else: return z, w / mp.im(z)
++
++
++def _returns(M):
++    """at which quarters of the length of M the ball on the axis of M is back, in place and direction"""
++    a, b, c, d = M; t = a + d; root = mp.sqrt(t * t - 4); hi, lo = ((a - d) + root) / (2 * c), ((a - d) - root) / (2 * c); length = 2 * mp.log((t + root) / 2)
++    mid, r = (hi + lo) / 2, (hi - lo) / 2
++    at = lambda s: _fold(mid + r * mp.tanh(s) + 1j * r / mp.cosh(s), r / mp.cosh(s) ** 2 - 1j * r * mp.sinh(s) / mp.cosh(s) ** 2)
++    z0, w0 = at(mp.mpf("0.0137")); return length, [k for k in (1, 2, 3, 4) if sum(abs(x - y) for x, y in zip(at(mp.mpf("0.0137") + length * k / 4), (z0, w0))) < mp.mpf(10) ** -20]
++
++
++def test_the_shortest_orbit_of_the_billiard_is_the_golden_step():
++    with mp.workdps(40):
++        phi = (1 + mp.sqrt(5)) / 2
++        length, back = _returns((2, 1, 1, 1)); assert abs(length - 4 * mp.log(phi)) < mp.mpf(10) ** -30 and back == [2, 4]      # after a half already
++        assert _returns((3, 2, 1, 1))[1] == [4]                                                                                  # trace 4: only after the whole, so that the test can say no
++        assert abs(2 * mp.asinh(mp.mpf(1) / 2) - 2 * mp.log(phi)) < mp.mpf(10) ** -30                                            # determinant - 1, trace 1: nothing is shorter
++
++
++def test_the_share_of_the_figure_eights_orbit():
++    from collections import Counter
++    canon, found = (lambda u: min(u[i:] + u[:i] for i in range(len(u)))), {}
++    def go(m, w):
++        a, b, c, d = m
++        for x, n in (("L", (a, a + b, c, c + d)), ("R", (a + b, b, c + d, d))):
++            v = w + x
++            if (n[0] + n[3] <= 17 if "L" in v and "R" in v else len(v) < 17) and len(v) < 18:
++                if len(set(v)) == 2 and canon(v) == v <= canon(v[::-1]) and len({v[i:] + v[:i] for i in range(len(v))}) == len(v): found[v] = n[0] + n[3]
++                go(n, v)
++    go((1, 0, 0, 1), ""); f = lambda t: math.exp(-2 * math.acosh(t / 2)) / math.sqrt(t * t - 4); c = Counter(found.values())
++    share = lambda keep: f(3) / sum(f(t) for w, t in found.items() if keep(w)); assert c[3] == 1 and c[4] == 2
++    assert abs(share(lambda w: True) - .368) < .001 and abs(share(lambda w: len(w) <= 10) - .378) < .001                        # with the long words, and as the page had it
++
++
++def test_the_splitting_criterion_of_b49_and_the_count_of_b477():
++    for a in range(-6, 7):
++        for b in range(-6, 7):
++            A, C = a + b, a * b - 2; assert A * A - 4 * (C + 2) == (a - b) ** 2 and (A + abs(a - b)) % 2 == 0                 # (t^2 - a t - 1)(t^2 - b t - 1)
++    assert "| s776 (chain control) | 8 | 0, 4, 6" in page("B477") and 3 not in {2 ** k for k in range(4)}
+-- 
+2.43.0
+
