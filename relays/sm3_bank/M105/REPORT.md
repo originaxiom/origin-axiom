@@ -2,6 +2,8 @@
 
 *Expectation cc9ade17a, public before the program. `one_choice.py`, `one_choice.out.txt`; the control lets the history not bend and exits 1. Opened: A188, the one note that main names. No data. 0 of 19. Attacked by nobody.*
 
+> **Narrower since the same evening** (main, B2118, section 3; M107): *that nothing keeps them all apart* is wrong on histories that are their own reverse. There the reversal turns the label too and sets one family apart. The two other things stand.
+
 **The sentence that main asks for:**
 
 > **What turns space turns the label, and nothing else does; and space is curved.**
