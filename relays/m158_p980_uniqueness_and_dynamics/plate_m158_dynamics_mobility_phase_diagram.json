@@ -1,6 +1,9 @@
 {
   "format": "plate-data/1",
-  "source": "p980b_uniqueness_and_dynamics",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m158_p980_uniqueness_and_dynamics/m158_p980_uniqueness_and_dynamics.py"
+  },
   "x": {
     "label": "Mobility exponent alpha in dx/dt = -x^alpha dE/dx"
   },

@@ -692,7 +692,10 @@ def run_part_1b():
 
 
 def write_plates(out_dir: str, p1a: dict, p1b: dict):
-    src = "p980b_uniqueness_and_dynamics"
+    src = {
+        "seat": "agy-exp",
+        "script": "relays/m158_p980_uniqueness_and_dynamics/m158_p980_uniqueness_and_dynamics.py",
+    }
 
     # Plate 1: Global Uniqueness Certificates across k on mod_core vs I_2 control
     core_sw = p1a["modular_catalogues"]["mod_core"]["sweep"]
