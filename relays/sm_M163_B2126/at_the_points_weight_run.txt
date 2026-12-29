@@ -1,0 +1,21 @@
+squares at the points: size 2; the closed step has its own term, of another spin
+LFLFLFFF 01 * | bendings with the sign, other and lone: 3.43 3.41 (between -0.01), without: 2.71 3.29 (between -0.07), step 2.55
+              e less d over the entry itself: lone +0.127, other +0.720; off the diagonal over the lone entry -0.052 +0.081; the whole difference over one leg's: 0.104
+              by the force: log(lightest e / d) of the lone pair per X and unit of log(1/(q q)): -0.0167, where one leg of a ten has 1.34
+              whole tables, how far the weight moves lightest d over e, over the term (middle of 400 laws; main's random squares: 0.25 to 0.4): term 1e-02, y33 1e-02: 0.59; term 1e-02, y33 1e-04: 0.57; term 1e-03, y33 1e-02: 0.68; term 1e-03, y33 1e-04: 0.68
+FFFFFL 11   * | bendings with the sign, other and lone: 2.35 2.76 (between -0.08), without: 2.05 2.79 (between +0.05), step 2.59
+              e less d over the entry itself: lone -0.021, other +0.298; off the diagonal over the lone entry -0.060 -0.012; the whole difference over one leg's: 0.049
+              by the force: log(lightest e / d) of the lone pair per X and unit of log(1/(q q)): +0.0028, where one leg of a ten has 1.09
+              whole tables, how far the weight moves lightest d over e, over the term (middle of 400 laws; main's random squares: 0.25 to 0.4): term 1e-02, y33 1e-02: 0.17; term 1e-02, y33 1e-04: 0.17; term 1e-03, y33 1e-02: 0.19; term 1e-03, y33 1e-04: 0.19
+LFLFFFF 11  * | bendings with the sign, other and lone: 2.83 2.78 (between -0.26), without: 3.01 2.42 (between -0.29), step 2.61
+              e less d over the entry itself: lone +0.366, other -0.178; off the diagonal over the lone entry -0.743 +0.727; the whole difference over one leg's: 0.206
+              by the force: log(lightest e / d) of the lone pair per X and unit of log(1/(q q)): -0.0480, where one leg of a ten has 1.10
+              whole tables, how far the weight moves lightest d over e, over the term (middle of 400 laws; main's random squares: 0.25 to 0.4): term 1e-02, y33 1e-02: 0.19; term 1e-02, y33 1e-04: 0.19; term 1e-03, y33 1e-02: 0.22; term 1e-03, y33 1e-04: 0.22
+LFLFFFF 01    | bendings with the sign, other and lone: 3.13 3.15 (between -0.01), without: 2.32 3.11 (between -0.11), step 2.25
+              e less d over the entry itself: lone +0.049, other +0.816; off the diagonal over the lone entry -0.039 +0.144; the whole difference over one leg's: 0.082
+              by the force: log(lightest e / d) of the lone pair per X and unit of log(1/(q q)): -0.0065, where one leg of a ten has 1.24
+              whole tables, how far the weight moves lightest d over e, over the term (middle of 400 laws; main's random squares: 0.25 to 0.4): term 1e-02, y33 1e-02: 0.52; term 1e-02, y33 1e-04: 0.53; term 1e-03, y33 1e-02: 0.61; term 1e-03, y33 1e-04: 0.6
+LLFLFFFF 01   | bendings with the sign, other and lone: 3.42 3.26 (between +0.01), without: 1.98 3.25 (between -0.08), step 1.75
+              e less d over the entry itself: lone +0.014, other +1.440; off the diagonal over the lone entry +0.017 +0.121; the whole difference over one leg's: 0.069
+              by the force: log(lightest e / d) of the lone pair per X and unit of log(1/(q q)): -0.0018, where one leg of a ten has 1.28
+              whole tables, how far the weight moves lightest d over e, over the term (middle of 400 laws; main's random squares: 0.25 to 0.4): term 1e-02, y33 1e-02: 0.73; term 1e-02, y33 1e-04: 0.73; term 1e-03, y33 1e-02: 0.84; term 1e-03, y33 1e-04: 0.84

@@ -75,6 +75,8 @@ The table of d is: size with step, weight U; the row of d, weight a; the block o
 
 *By hand it is legs and what goes between them, and all that knows no way round drops out:* n_y = 2 (F_A+ - F_B+), n_u = - (F'_A- + 2 F'_A+ - 3 F'_B+), n_n = F'_A- - F'_B+. *Checks:* the leg's sign, and + 2.1 to + 2.2 for + 2.3 where the way is short. One hand.
 
+*(19:41 UTC: one factor more, a weight of matter at the two points, relays/sm_M163_B2126/REPORT.md. By the force alone it is + 0.017, - 0.003 and + 0.048 times X log(1/(q q)) on the three. It is not in N.)*
+
 **The middle pair, whole:** |X c + U k_u + Y k_y + N' k_n| for d over the same for e, with the mended table of relays/sm_M153_P979/REPORT.md, section 2. *So for a named history all that blurs the third law's three pairs has a formula now, and what is in it are X and the heaviest weights over 4 pi v.*
 
 ## 4. Against it
