@@ -1,0 +1,206 @@
+==============================================================================
+PART 3A: P-982 — Exact Single-Involution & Commutant Theorem on Cl(10)
+==============================================================================
+Cl(10) exact operator identities (all computed from 32x32 matrices):
+  C = B_+ K:  C^2 = +I err = 0.00e+00,  C a_j C^-1 = a_j^dag err = 0.00e+00
+              C Gamma_11 C^-1 = -Gamma_11 err = 0.00e+00
+              C Q_X C^-1 = -Q_X err = 0.00e+00,  C (i Q_X) C^-1 = +(i Q_X) err = 0.00e+00
+  Linear B_+: B_+^2 = +I,                     B_+ a_j B_+^-1 = a_j^dag err = 0.00e+00
+              B_+ Gamma_11 B_+^-1 = -Gamma_11 err = 0.00e+00
+              B_+ Q_X B_+^-1 = -Q_X err = 0.00e+00, B_+ (i Q_X) B_+^-1 = -(i Q_X) err = 0.00e+00
+  C_- = B_- K: C_-^2 = -I err = 0.00e+00
+
+Exact Real Commutant Dimensions (SVD nullspace of [op, X] = 0 on anti-Hermitian Lie algebras):
+  Operator / Structure               |   so(10) [45] |   u(5) [25] |  su(5) [24]
+  ----------------------------------------------------------------------------
+  Antilinear C = B_+ K (C^2=+I)      |   45 (anti: 0) |  25 (a: 0) |  24 (a: 0)
+  Antilinear C_- = B_- K (C_-^2=-I)  |   45 (anti: 0) |  25 (a: 0) |  24 (a: 0)
+  Linear B_+ (real struct on C^5)    |   20 (anti:25) |  10 (a:15) |  10 (a:14)
+  Chirality Gamma_11 = (-1)^N        |   45 (anti: 0) |  25 (a: 0) |  24 (a: 0)
+  Complex structure J_0 = ad(iQ_X)   |   25 (anti: 0) |  25 (a: 0) |  24 (a: 0)
+
+  B_+ stabilizes su(5) as a SET (outer automorphism, not pointwise): max err = 1.80e-15
+
+Diagonal Wilson-line commutation test U_spin(W) = exp(i sum alpha_j Q_j) for W in SU(5):
+  Wilson line W in SU(5)               | ||[C, U_spin]|| | ||[B_+, U_spin]|| | ||W* - W|| (C^5)
+  ----------------------------------------------------------------------------------------------
+  Generic continuous SU(5)             |        0.00e+00 | 8.91e+00 (p:7.0e+00) |         2.77e+00
+  Z_3 phase (w,w,w,1,1)                |        0.00e+00 | 8.49e+00 (p:7.5e+00) |         3.00e+00
+  Z_4 4+1 (i,i,i,i,+1)                 |        0.00e+00 | 8.00e+00 (p:8.0e+00) |         4.00e+00
+  Z_2 3+2 (+1,+1,+1,-1,-1)             |        0.00e+00 | 9.80e-16 (p:9.8e-16) |         3.46e-16
+  Z_2 4+1 (-1,-1,-1,-1,+1)             |        0.00e+00 | 1.39e-15 (p:1.4e-15) |         4.90e-16
+
+  NOTE on projective sign for Z_2 3+2 vs Z_2 4+1 in Spin(10):
+    Z_2 3+2 (+1,+1,+1,-1,-1)  : U_spin^2 = +1.0*I_32,  B_+ U_spin B_+^-1 = +1.0*U_spin
+    Z_2 4+1 (-1,-1,-1,-1,+1)  : U_spin^2 = +1.0*I_32,  B_+ U_spin B_+^-1 = +1.0*U_spin
+
+  SUMMARY 3A (P-982):
+   1. Antilinear C = B_+ K commutes with ALL 45 of so(10), ALL 25 of u(5), ALL 24 of su(5),
+      AND ALL continuous Wilson lines U_spin(W) (does NOT force Z_2 signs or SU(5) over SO(10)).
+   2. Linear B_+ (complex conjugation on C^5) restricts diagonal SU(5) Wilson lines to Z_2 signs
+      ONLY (strictly U_spin^2 = +I and B_+ U_spin B_+^-1 = +U_spin for BOTH 3+2 and 4+1),
+      BUT its pointwise commutant is so(5)(+)so(5) [20] in so(10) and so(5) [10] in su(5)!
+   3. Complex structure J_0 = ad(iQ_X) uniquely cuts so(10) [45] -> u(5) [25], but commutes with
+      all continuous diagonal Wilson lines.
+   4. EXACT OBSTRUCTION: No single involution forces both SU(5) [24] and Z_2 Wilson signs!
+      Keeping SU(5) requires holding J_0 fixed (up to sign); restricting W to Z_2 requires B_+.
+
+==============================================================================
+PART 3B: P-983 — Even/Odd Indistinguishability & Exact 4-Fermion Singlets
+==============================================================================
+1. Exact Representation Isomorphism Test (Lambda^even_L vs (Lambda^odd_R)^c):
+   Explicit unitary intertwiner U_eo (16x16, unitarity err = 0.00e+00):
+     Spin(10) [45 gens]: max ||U T_even U^dag - (T_odd)^*|| = 0.00e+00
+     U(5)     [25 gens]: max ||U T_even U^dag - (T_odd)^*|| = 0.00e+00
+     SU(5)    [24 gens]: max ||U T_even U^dag - (T_odd)^*|| = 0.00e+00
+   Independent Hom-space SVD check under Spin(10):
+     dim Hom_Spin(10)(Lambda^even_L, (Lambda^odd_R)^c) = 1  (expected 1, min sv = 6.28e-15)
+     NC: dim Hom_Spin(10)(Lambda^even_L, Lambda^odd_L) = 0  (expected 0, min sv = 3.00e+00)
+
+2. Exact 4-Fermion Gauge-Singlet Dimensions in 16 = Lambda^even(C^5):
+   (Computed directly as exact Lie-algebra kernels on zero-weight subspaces)
+   Gauge Group            |  Sym^4 (zw) |  Lam^4 (zw) | S_(2,2) [1-flav] |   16^(x)4 (zw)
+   ------------------------------------------------------------------------------------
+   Spin(10) [45]          |    0 (  40) |    0 (  40) |                1 |       2 ( 960)
+   U(5)=SU(5)xU(1)_X [25] |    0 (  40) |    1 (  40) |                2 |      20 ( 960)
+   SU(5) [24]             |    1 (  41) |    1 (  40) |                2 |      21 ( 961)
+   SM SU(3)xSU(2)xU(1)_Y  |    4 (  41) |    6 (  40) |               10 |     117 ( 961)
+
+   NOTE: S_(2,2)(16) is the EXACT space of 4D Lorentz-scalar 4-fermion operators
+         for a single flavor of Weyl 16 (since Lambda^4(2_Lor (x) 16)^{SL(2,C)} = S_(2,2)(16)).
+         Sym^4(16) and Lambda^4(16) additionally open up for n_g >= 2 / n_g >= 4 flavors.
+   SUMMARY 3B (P-983):
+    1. (Lambda^odd_R)^c == Lambda^even_L IDENTICALLY under Spin(10), U(5), and SU(5) (err < 1e-15).
+    2. Thus ALL-32 (t=5) with 3 topological families is 6 IDENTICAL copies of 16_L with an exact
+       SU(2)_{even/odd} (in fact U(6)) flavor symmetry commuting with ALL of Spin(10)!
+    3. NO Spin(10)/U(5)/SU(5)/SM 4-fermion interaction (even though Spin(10) has S_(2,2) singlets!)
+       can distinguish the 3 even families from the 3 odd families without external symmetry breaking.
+
+==============================================================================
+PART 3C: Non-Perturbative Strong-Coupling / MAC Survival (N = 5 & N = 7)
+==============================================================================
+1. Whole-Family Anomaly & Asymptotic Freedom Table for SU(p) in N = p + q (n_g = 3 families):
+    N | Parting | Gauge Group            | Anom?  | T_tot(p) |  b0(SU(p)) |  b0(SU(q)) | SU(p) VL?
+   -----------------------------------------------------------------------------------------------
+    3 | 3+0     | SU(3)                  | FAIL!  |     0.50 |    +10.000 |          — |    CHIRAL
+    3 | 2+1     | SU(2)xU(1)             | FAIL!  |     0.50 |     +6.333 |          — | VECTOR-LK
+    5 | 5+0     | SU(5)                  | FREE   |     2.00 |    +14.333 |          — |    CHIRAL
+    5 | 4+1     | SU(4)xU(1)             | FREE   |     2.00 |    +10.667 |          — | VECTOR-LK
+    5 | 3+2     | SU(3)xSU(2)xU(1)       | FREE   |     2.00 |     +7.000 |     +3.333 | VECTOR-LK
+    7 | 7+0     | SU(7)                  | FREE   |     8.00 |     +9.667 |          — |    CHIRAL
+    7 | 6+1     | SU(6)xU(1)             | FREE   |     8.00 |     +6.000 |          — | VECTOR-LK
+    7 | 5+2     | SU(5)xSU(2)xU(1)       | FREE   |     8.00 |     +2.333 |     -8.667 | VECTOR-LK
+    7 | 4+3     | SU(4)xSU(3)xU(1)       | FREE   |     8.00 |     -1.333 |     -5.000 | VECTOR-LK
+    9 | 9+0     | SU(9)                  | FREE   |    32.00 |    -31.000 |          — |    CHIRAL
+    9 | 8+1     | SU(8)xU(1)             | FREE   |    32.00 |    -34.667 |          — | VECTOR-LK
+    9 | 7+2     | SU(7)xSU(2)xU(1)       | FREE   |    32.00 |    -38.333 |    -56.667 | VECTOR-LK
+    9 | 6+3     | SU(6)xSU(3)xU(1)       | FREE   |    32.00 |    -42.000 |    -53.000 | VECTOR-LK
+    9 | 5+4     | SU(5)xSU(4)xU(1)       | FREE   |    32.00 |    -45.667 |    -49.333 | VECTOR-LK
+
+   KEY WHOLE-FAMILY FINDING #1 (Asymptotic Freedom Ceiling at n_g = 3):
+    - For N = 9, EVERY parting has b0 <= -31.0 < 0 (ZERO confining gauge forces!).
+    - For N = 7, the balanced parting 4+3 has BOTH b0(SU(4)) = -1.333 < 0 and b0(SU(3)) = -5.000 < 0!
+    - For N = 5, EVERY non-abelian factor in EVERY parting (5+0, 4+1, 3+2) is asymptotically free!
+
+2. Exact Most Attractive Channel (MAC) Table for ALL Partings of N = 5 and N = 7:
+
+   --- N = 5 (dim Lambda^even = 16, n_g = 3 families) ---
+
+   [5+0] SU(5)  |  b0(SU(5)) = +14.333  |  SU(5) is CHIRAL
+     Matter (1 family): 1, 10, 5
+     Top MAC channels in SU(5) (ordered by Delta C_2):
+       Delta C2 =  4.800 | L^2(10)_+0 x L^2(10)_+0 -> d_p=5   | Y_cond= +0 | TUMBLES (d=5) [sym: 1-flav OK]
+       Delta C2 =  3.600 | L^2(10)_+0 x L^4(5)_+0 -> d_p=5   | Y_cond= +0 | TUMBLES (d=5)
+       Delta C2 =  1.200 | L^4(5)_+0 x L^4(5)_+0 -> d_p=10  | Y_cond= +0 | TUMBLES (d=10) [antisym: needs n_g>=2, rank<=2 for n_g=3!]
+       Delta C2 =  0.800 | L^2(10)_+0 x L^2(10)_+0 -> d_p=45  | Y_cond= +0 | TUMBLES (d=45) [antisym: needs n_g>=2, rank<=2 for n_g=3!]
+
+   [4+1] SU(4)xU(1)_Y  |  b0(SU(4)) = +10.667  |  SU(4) is VECTOR-LIKE
+     Matter (1 family): 1_+0, 4_-3, 6_+2, 4_-1, 1_+4
+     Top MAC channels in SU(4) (ordered by Delta C_2):
+       Delta C2 =  5.000 | L^2(6)_+2 x L^2(6)_+2 -> d_p=1   | Y_cond= +4 | SU(p)-SINGLET [sym: 1-flav OK]
+       Delta C2 =  3.750 | L^1(4)_-3 x L^3(4)_-1 -> d_p=1   | Y_cond= -4 | SU(p)-SINGLET
+       Delta C2 =  2.500 | L^1(4)_-3 x L^2(6)_+2 -> d_p=4   | Y_cond= -1 | TUMBLES (d=4)
+       Delta C2 =  2.500 | L^2(6)_+2 x L^3(4)_-1 -> d_p=4   | Y_cond= +1 | TUMBLES (d=4)
+       Delta C2 =  1.250 | L^1(4)_-3 x L^1(4)_-3 -> d_p=6   | Y_cond= -6 | TUMBLES (d=6) [antisym: needs n_g>=2, rank<=2 for n_g=3!]
+
+   [3+2] SU(3)xSU(2)xU(1)_Y  |  b0(SU(3)) = +7.000  |  SU(3) is VECTOR-LIKE
+     Matter (1 family): (1,1)_+0, (1,1)_-6, (3,2)_-1, (3,1)_+4, (3,1)_-2, (1,2)_+3
+     Top MAC channels in SU(3) (ordered by Delta C_2):
+       Delta C2 =  2.667 | L^1(3,2)_-1 x L^2(3,1)_+4 -> d_p=1   | Y_cond= +3 | SU(p)-SINGLET
+       Delta C2 =  2.667 | L^1(3,2)_-1 x L^2(3,1)_-2 -> d_p=1   | Y_cond= -3 | SU(p)-SINGLET
+       Delta C2 =  1.333 | L^2(3,1)_+4 x L^2(3,1)_+4 -> d_p=3   | Y_cond= +8 | TUMBLES (d=3) [antisym: needs n_g>=2, rank<=2 for n_g=3!]
+       Delta C2 =  1.333 | L^2(3,1)_+4 x L^2(3,1)_-2 -> d_p=3   | Y_cond= +2 | TUMBLES (d=3)
+       Delta C2 =  1.333 | L^2(3,1)_-2 x L^2(3,1)_-2 -> d_p=3   | Y_cond= -4 | TUMBLES (d=3) [antisym: needs n_g>=2, rank<=2 for n_g=3!]
+
+   --- N = 7 (dim Lambda^even = 64, n_g = 3 families) ---
+
+   [7+0] SU(7)  |  b0(SU(7)) = +9.667  |  SU(7) is CHIRAL
+     Matter (1 family): 1, 21, 35, 7
+     Top MAC channels in SU(7) (ordered by Delta C_2):
+       Delta C2 = 10.286 | L^4(35)_+0 x L^4(35)_+0 -> d_p=7   | Y_cond= +0 | TUMBLES (d=7) [antisym: needs n_g>=2, rank<=2 for n_g=3!]
+       Delta C2 =  9.143 | L^2(21)_+0 x L^4(35)_+0 -> d_p=7   | Y_cond= +0 | TUMBLES (d=7)
+       Delta C2 =  5.714 | L^2(21)_+0 x L^6(7)_+0 -> d_p=7   | Y_cond= +0 | TUMBLES (d=7)
+       Delta C2 =  4.571 | L^2(21)_+0 x L^2(21)_+0 -> d_p=35  | Y_cond= +0 | TUMBLES (d=35) [sym: 1-flav OK]
+       Delta C2 =  4.286 | L^4(35)_+0 x L^4(35)_+0 -> d_p=140 | Y_cond= +0 | TUMBLES (d=140) [sym: 1-flav OK]
+
+   [6+1] SU(6)xU(1)_Y  |  b0(SU(6)) = +6.000  |  SU(6) is VECTOR-LIKE
+     Matter (1 family): 1_+0, 6_-5, 15_+2, 20_-3, 15_+4, 6_-1, 1_+6
+     Top MAC channels in SU(6) (ordered by Delta C_2):
+       Delta C2 = 10.500 | L^3(20)_-3 x L^3(20)_-3 -> d_p=1   | Y_cond= -6 | SU(p)-SINGLET [antisym: needs n_g>=2, rank<=2 for n_g=3!]
+       Delta C2 =  9.333 | L^2(15)_+2 x L^4(15)_+4 -> d_p=1   | Y_cond= +6 | SU(p)-SINGLET
+       Delta C2 =  7.000 | L^2(15)_+2 x L^3(20)_-3 -> d_p=6   | Y_cond= -1 | TUMBLES (d=6)
+       Delta C2 =  7.000 | L^3(20)_-3 x L^4(15)_+4 -> d_p=6   | Y_cond= +1 | TUMBLES (d=6)
+       Delta C2 =  5.833 | L^1(6)_-5 x L^5(6)_-1 -> d_p=1   | Y_cond= -6 | SU(p)-SINGLET
+
+   [5+2] SU(5)xSU(2)xU(1)_Y  |  b0(SU(5)) = +2.333  |  SU(5) is VECTOR-LIKE
+     Matter (1 family): (1,1)_+0, (1,1)_-10, (5,2)_-3, (10,1)_+4, (10,1)_-6, (10,2)_+1, (5,1)_+8, (5,1)_-2, (1,2)_+5
+     Top MAC channels in SU(5) (ordered by Delta C_2):
+       Delta C2 =  7.200 | L^2(10,1)_+4 x L^3(10,2)_+1 -> d_p=1   | Y_cond= +5 | SU(p)-SINGLET
+       Delta C2 =  7.200 | L^2(10,1)_-6 x L^3(10,2)_+1 -> d_p=1   | Y_cond= -5 | SU(p)-SINGLET
+       Delta C2 =  4.800 | L^2(10,1)_+4 x L^2(10,1)_+4 -> d_p=5   | Y_cond= +8 | TUMBLES (d=5) [sym: 1-flav OK]
+       Delta C2 =  4.800 | L^2(10,1)_+4 x L^2(10,1)_-6 -> d_p=5   | Y_cond= -2 | TUMBLES (d=5)
+       Delta C2 =  4.800 | L^2(10,1)_-6 x L^2(10,1)_-6 -> d_p=5   | Y_cond=-12 | TUMBLES (d=5) [sym: 1-flav OK]
+
+   [4+3] SU(4)xSU(3)xU(1)_Y  |  b0(SU(4)) = -1.333  |  SU(4) is VECTOR-LIKE
+     Matter (1 family): (1,1)_+0, (1,3)_-8, (4,3)_-1, (4,1)_-9, (6,1)_+6, (6,3)_-2, (4,3)_+5, (4,1)_-3, (1,1)_+12, (1,3)_+4
+     --> NO STRONG CONFINEMENT (SU(p) and SU(q) are BOTH IR-free, b0 < 0!)
+
+3. Exact Symmetry-Breaking & Surviving Massless Spectrum Audit:
+   Testing explicitly whether a massless U(1) gauge boson AND unconfined charged light
+   fermions survive MAC condensation in each asymptotically free parting of N = 5 & N = 7:
+   N=5, 3+2 aligned doublet VEVs: dim(unbroken) = 1 (Q = T_3 + -0.1667*Y),
+            unconfined lepton Q_EM = [0.0, -1.0, 1.0, 0.0]  (MASSLESS PHOTON + CHARGED e^+-!)
+   N=5, 3+2 NC (misaligned VEVs): dim(unbroken) = 0  (breaks U(1)_EM as expected)
+   N=7, 5+2 aligned doublet VEVs: dim(unbroken) = 1 (Q = T_3 + -0.1000*Y),
+            unconfined lepton Q_EM = [-0.0, -1.0, 1.0, 0.0]  (ALSO leaves photon + e^+-!)
+
+4. Master Comparison Table (ALL Partings of N = 5 and N = 7, n_g = 3; 100% computed):
+    N | Split | Confining? | Top MAC (computed)        |    dC2 | Massless U(1)?    | Charged Light f?    
+   ------------------------------------------------------------------------------------------------------
+    5 | 5+0   | YES (SU5)  | L^2(10)xL^2(10)->d=5 (Y=+0) |  4.800 | NO (tumbles->SU4) | NO (all gapped)     
+    5 | 4+1   | YES (SU4)  | L^2(6)xL^2(6)->d=1 (Y=+4) |  5.000 | NO (Y->Z_4)       | NO (gapped/Z4=0)    
+    5 | 3+2   | YES (SU3)  | L^1(3)xL^2(3)->d=1 (Y=+3) |  2.667 | YES (dim=1 U1_EM) | YES (e^-, e^+)      
+    7 | 7+0   | YES (SU7)  | L^4(35)xL^4(35)->d=7 (Y=+0) | 10.286 | NO (tumbles)      | NO (gapped/sterile) 
+    7 | 6+1   | YES (SU6)  | L^3(20)xL^3(20)->d=1 (Y=-6) | 10.500 | NO (Y->Z_6)       | NO (Z6=0 singlets)  
+    7 | 5+2   | YES (SU5)  | L^2(10)xL^3(10)->d=1 (Y=+5) |  7.200 | YES (dim=1 U1_EM) | YES (e^-, e^+)      
+    7 | 4+3   | NO (IR-fr) | NONE (b0=-1.33)           |  0.000 | UNCONFINED        | UNCONFINED (no MAC) 
+
+   Exact check on N=7, 7+0 top MAC: L^4(35) x L^4(35) -> d=7, Delta C2 = 10.2857
+   Exact check on N=5, 4+1 neutral singlets (1_+4, 1_0):
+     Y(1_+4) + Y(1_0) + Y(4_-3) + Y(4-bar_-1) = +4 + 0 - 3 - 1 = 0 (exact SU(4)xU(1)_Y 4-fermion invariant!)
+     And under unbroken Z_4 (from <6_+2 6_+2>_{Y=+4}), Y(1_+4)=4=0 (mod 4) and Y(1_0)=0 (mod 4) -> Z_4-neutral!
+
+   SUMMARY 3C (Non-Perturbative MAC Separation):
+    1. AT N = 5 (selected universally by Stage 2's crowd P-981!), 3+2 is the UNIQUE parting
+       whose strong-coupling MAC leaves BOTH a massless U(1) photon AND unconfined charged
+       light fermions (e^-, e^+).
+    2. Both perturbative crowd rivals at N = 5 (4+1 and 5+0) SUFFER TOTAL GAUGE-BOSON GAPPING:
+       - 4+1 (Stage 2's 1-loop winner!) confines SU(4) and its MAC <6_+2 6_+2> (Delta C2=5.0)
+         Higgses U(1)_Y -> Z_4 completely (ZERO massless photon, ZERO charged light fermions!).
+       - 5+0 tumbles SU(5) -> SU(4) via <10 x 10 -> 5-bar> (Delta C2=4.8) and then confines
+         the remaining vector-like 4 + 4-bar (Delta C2=3.75), leaving ZERO massless gauge bosons.
+    3. Whole-family honesty check at N = 7: the (N-2)+2 pattern repeats at 5+2 (which ALSO leaves
+       a massless photon + e^+-!), proving why Stage 2 (crowd selects N=5 over N=7) and Stage 3
+       (non-perturbative MAC selects (N-2)+2 = 3+2 over 4+1 and 5+0) act as a TWO-LOCK MECHANISM!
+
+STAGE 3 AUDIT COMPLETE — EXIT 0 (0 of 19).

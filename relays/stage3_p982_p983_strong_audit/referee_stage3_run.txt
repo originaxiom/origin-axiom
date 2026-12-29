@@ -1,0 +1,117 @@
+================================================================================
+PART 3A (REFEREE): P-982 — Cl(10) in Random Haar-Scrambled Basis U in U(32)
+================================================================================
+  [PASS] 3A.0 Haar unitary U in U(32): ||U U^dag - I|| = 3.66e-15
+  [PASS] 3A.1 Scrambled Cl(10) & CAR: cliff_err=1.18e-14, car_err=4.99e-15
+  [PASS] 3A.2 Scrambled involution identities: max_err=6.55e-15 (C^2=+I, C_-^2=-I, C a C^-1=a^dag, C(iQ_X)C^-1=+iQ_X, B_+(iQ_X)B_+^-1=-iQ_X)
+
+  Exact Real Commutant Dimensions in Haar-Scrambled Basis:
+  Operator                             |   so(10) [45] |     u(5) [25] |    su(5) [24]
+  ------------------------------------------------------------------------------------
+  Antilinear C = B_+ K (C^2=+I)        | 45 (anti: 0) | 25 (anti: 0) | 24 (anti: 0)
+  Antilinear C_- = B_- K (C_-^2=-I)    | 45 (anti: 0) | 25 (anti: 0) | 24 (anti: 0)
+  Linear B_+ (B_+^2=+I)                | 20 (anti:25) | 10 (anti:15) | 10 (anti:14)
+  Linear B_- = B_+ G11 (B_-^2=-I)      | 20 (anti:25) | 10 (anti:15) | 10 (anti:14)
+  Chirality Gamma_11                   | 45 (anti: 0) | 25 (anti: 0) | 24 (anti: 0)
+  Complex structure i Q_X              | 25 (anti: 0) | 25 (anti: 0) | 24 (anti: 0)
+  Antilinear K_fock (= B_+ C)          | 20 (anti:25) | 10 (anti:15) | 10 (anti:14)
+  [PASS] 3A.3 Exact commutant dims (all 7 ops): C:(45,25,24), C_-:(45,25,24), B_+:(20,10,10), B_-:(20,10,10), G11:(45,25,24), iQ_X:(25,25,24), K:(20,10,10)
+
+  Diagonal SU(5) Wilson-Line Commutation in Haar-Scrambled Basis:
+  Wilson line W                | ||[C, U_W]|| | ||[B_+, U_W]|| |   proj B_+ | ||U_W^2 - I||
+  ----------------------------------------------------------------------------------------
+  Generic continuous SU(5)     |     1.12e-14 |       7.30e+00 |   7.30e+00 |      7.30e+00
+  Z_3 phase (w,w,w,1,1)        |     2.31e-14 |       8.49e+00 |   7.48e+00 |      8.49e+00
+  Z_4 4+1 (i,i,i,i,+1)         |     1.85e-14 |       8.00e+00 |   8.00e+00 |      8.00e+00
+  Z_2 3+2 (+1,+1,+1,-1,-1)     |     1.95e-14 |       1.88e-14 |   1.88e-14 |      2.40e-14
+  Z_2 4+1 (-1,-1,-1,-1,+1)     |     2.12e-14 |       1.81e-14 |   1.81e-14 |      2.55e-14
+  [PASS] 3A.4 Wilson-line commutation (exact & projective): C commutes with ALL; B_+ commutes (even projectively!) IFF Z_2 signs (3+2 and 4+1, both U_W^2=+I)
+
+  Adversarial Search — Alternative Involutions & Full Commutant Exhaustion:
+  [PASS] 3A.5 Family e^{i theta Q_X} B_+ and e^{i theta Q_X} C: All theta: lin has su(5) comm=10 & kills cont W; anti has su(5) comm=24 & passes cont W
+  [PASS] 3A.6 Exhaustive Schur-commutant impossibility proof: dim_C End_su5(32)=8 (expected 8); max ||[L,U_W]||=3.46e-14, max ||[LC,U_W]||=3.47e-14
+  [PASS] 3A.7 No projective Z_n (n=3..8) escapes B_+ in SU(5): Every nontrivial Z_n (n=3..8) fails BOTH + and - projective commutation with B_+
+
+================================================================================
+PART 3B (REFEREE): P-983 — Even/Odd Isomorphism & Exact Weyl-Character Plethysm
+================================================================================
+  [PASS] 3B.1 Scrambled Spin(10) intertwiner (Lam^odd_R)^c == Lam^even_L: unit_err=5.37e-15, max ||U E_a U^dag - O_a^*|| over 45 gens = 3.04e-15
+  [PASS] 3B.2 Hom_Spin(10) SVD (+ control & - control): dim Hom(even_L, (odd_R)^c)=1 (min_sv=1.86e-14); NC dim Hom(even_L, odd_L)=0 (min_sv=3.00e+00)
+
+  Exact Integer Weyl-Character / Frobenius Power-Sum Plethysm on 16 = Lambda^even(C^5):
+  Gauge Group               | Sym^4 | Lam^4 | S_(2,2) | S_(3,1) | S_(2,1,1) |  16^x4
+  --------------------------------------------------------------------------------
+  Spin(10) [45]             |     0 |     0 |       1 |       0 |         0 |      2
+  U(5)=SU(5)xU(1)_X [25]    |     0 |     1 |       2 |       2 |         3 |     20
+  SU(5) [24]                |     1 |     1 |       2 |       2 |         3 |     21
+  SM SU(3)xSU(2)xU(1)_Y     |     4 |     6 |      10 |      13 |        16 |    117
+  [PASS] 3B.3 Exact Weyl-character plethysm matches producer: Spin(10):(0,0,1,2), U(5):(0,1,2,20), SU(5):(1,1,2,21), SM:(4,6,10,117) [all Schur-Weyl sum checks exact]
+  [PASS] 3B.4 Independent 4D torus Fourier quadrature for SM: got (4.000000, 6.000000, 10.000000, 117.000000), max_err=2.84e-14
+  [PASS] 3B.5 Explicit Grassmann check: Lambda^4(16) at n_g=2 flavors: T_[abcd] B_ab B_cd has 36 nonzero Grassmann 4-monomials at n_g=2 (CAVEAT on stage3_run.txt L68 'n_g>=4')
+
+================================================================================
+PART 3C (REFEREE): Whole-Family Anomaly/AF Table, Exact MAC & Stabilizer Audit
+================================================================================
+
+  1. Whole-Family Anomaly (All 7 Checks) & 1-Loop b_0 Table (n_g = 3):
+   N | Split |  Anom |  T_tot |  b0(SU(p)) |  b0(SU(q)) | SU(p) VL?
+  ------------------------------------------------------------------
+   3 | 3+0   | FAIL! |   0.50 |    +10.000 |          - |    CHIRAL
+   3 | 2+1   | FAIL! |   0.50 |     +6.333 |          - | VECTOR-LK
+   5 | 5+0   |  FREE |   2.00 |    +14.333 |          - |    CHIRAL
+   5 | 4+1   |  FREE |   2.00 |    +10.667 |          - | VECTOR-LK
+   5 | 3+2   |  FREE |   2.00 |     +7.000 |     +3.333 | VECTOR-LK
+   7 | 7+0   |  FREE |   8.00 |     +9.667 |          - |    CHIRAL
+   7 | 6+1   |  FREE |   8.00 |     +6.000 |          - | VECTOR-LK
+   7 | 5+2   |  FREE |   8.00 |     +2.333 |     -8.667 | VECTOR-LK
+   7 | 4+3   |  FREE |   8.00 |     -1.333 |     -5.000 | VECTOR-LK
+   9 | 9+0   |  FREE |  32.00 |    -31.000 |          - |    CHIRAL
+   9 | 8+1   |  FREE |  32.00 |    -34.667 |          - | VECTOR-LK
+   9 | 7+2   |  FREE |  32.00 |    -38.333 |    -56.667 | VECTOR-LK
+   9 | 6+3   |  FREE |  32.00 |    -42.000 |    -53.000 | VECTOR-LK
+   9 | 5+4   |  FREE |  32.00 |    -45.667 |    -49.333 | VECTOR-LK
+  [PASS] 3C.1 Whole-family anomaly & b_0 table (N=3,5,7,9): N=3 FAILS anomalies; N=5,7,9 FREE; N=9 all IR-free; N=7 4+3 IR-free; N=5 all AF; exact rational match
+
+  2. Exact Top MAC Channels (Independent Weight/Casimir & Pieri Computation):
+  [N=5, 5+0] Top MAC: Delta C2 =  4.800 (24/5) | L^2(10)_+0 x L^2(10)_+0 -> d_p=5 | Y_cond=+0 | [sym]
+  [N=5, 4+1] Top MAC: Delta C2 =  5.000 (5) | L^2(6)_+2 x L^2(6)_+2 -> d_p=1 | Y_cond=+4 | [sym]
+  [N=5, 3+2] Top MAC: Delta C2 =  2.667 (8/3) | L^1(3)_-1 x L^2(3)_+4 -> d_p=1 | Y_cond=+3 | [distinct]
+  [N=7, 7+0] Top MAC: Delta C2 = 10.286 (72/7) | L^4(35)_+0 x L^4(35)_+0 -> d_p=7 | Y_cond=+0 | [antisym]
+  [N=7, 6+1] Top MAC: Delta C2 = 10.500 (21/2) | L^3(20)_-3 x L^3(20)_-3 -> d_p=1 | Y_cond=-6 | [antisym]
+  [N=7, 5+2] Top MAC: Delta C2 =  7.200 (36/5) | L^2(10)_+4 x L^3(10)_+1 -> d_p=1 | Y_cond=+5 | [distinct]
+  [PASS] 3C.2 Exact MAC Delta C_2, channel, Y_cond, symmetry (N=5,7): All 6 confining splits match producer to exact Fraction
+
+  3. Exhaustive Bilinear Condensate Scan in N=5, 4+1 (SU(4) x U(1)_Y):
+    SU(4)-charged bilinears with Y_cond == 0: 0 (EXACT ZERO!)
+    Strongest non-singlet tumbling channel in 4+1: Delta C2 = 2.500 (vs SU(4)-singlet MACs Delta C2 = 5.000 and 3.750)
+  [PASS] 3C.3 Exhaustive 4+1 alternative-condensate test: ZERO SU(4)-charged bilinears have Y_cond=0; all non-singlet channels (max dC2=2.50) strictly below singlet MACs (5.00, 3.75)
+
+  4. Exact Stabilizer Dimension & Unconfined Charged Lepton Audit:
+    N=5, 3+2 aligned   : dim(U1_EM)=1, c=-0.166667 (exact -1/6), lepton Q=[np.float64(0.0), np.float64(-1.0), np.float64(1.0), np.float64(0.0)]
+    N=5, 3+2 misaligned: dim(U1_EM)=0 (NC)
+    N=7, 5+2 aligned   : dim(U1_EM)=1, c=-0.100000 (exact -1/10), lepton Q=[np.float64(0.0), np.float64(-1.0), np.float64(1.0), np.float64(0.0)]
+    N=7, 5+2 misaligned: dim(U1_EM)=0 (NC)
+    N=5, 4+1 MAC Y=+4  : dim(U1)=0, unconfined singlets Z_4-neutral? True
+    N=7, 6+1 MAC Y=-6  : dim(U1)=0, unconfined singlets Z_6-neutral? True
+  [PASS] 3C.4 Exact U(1)_EM stabilizer & unconfined spectrum: 3+2 & 5+2: dim=1 + Q_EM=[0,-1,+1,0]; misaligned NC: dim=0; 4+1 & 6+1: dim=0 + Z_p-neutral singlets
+
+================================================================================
+PART 4 (BONUS REFEREE): Stage 2 Theorem E1 — Direct Numerical Integration
+================================================================================
+      l |   F_bar(quad) |  F rel_err |   M_bar(quad) |  M rel_err |  c_crowd(l) | in (8/3,48/5)?
+  ----------------------------------------------------------------------------------------------
+   0.05 |     97.983361 |   2.03e-14 |    230.067037 |   2.05e-14 |    9.392086 |            YES
+   0.50 |      7.856686 |   5.65e-16 |     14.864122 |   5.98e-16 |    7.567630 |            YES
+   1.00 |      2.817318 |   1.58e-16 |      4.142030 |   0.00e+00 |    5.880813 |            YES
+   2.00 |      0.559721 |   1.98e-16 |      0.552034 |   2.01e-16 |    3.945069 |            YES
+   5.00 |      0.004086 |   6.37e-16 |      0.002842 |   6.10e-16 |    2.782365 |            YES
+  [PASS] 4.1 Stage 2 Theorem E1 quadrature & bounds: max_rel_err=2.05e-14; sweep l in [1e-4,50]: c in [2.667671, 9.599584] subset (2.666667, 9.600000)
+
+================================================================================
+REFEREE AUDIT SUMMARY: 18 PASSED, 0 FAILED (Total 18 checks)
+================================================================================
+CAVEATS / SUBTLE OBSERVATIONS:
+  1. Part 3B prose note (stage3_run.txt L68): states 'Sym^4(16) and Lambda^4(16) additionally open up for n_g >= 2 / n_g >= 4 flavors'. Actually BOTH Sym^4(16) AND Lambda^4(16) open up at n_g >= 2 flavors, because in S_{(2,2)}(C^{n_g} x 16) the S_4 Kronecker coefficient g_{(2,2),(1^4),(2,2)} = 1 and dim S_{(2,2)}(C^2) = 1 (explicitly verified: T_{[abcd]} B_{ab} B_{cd} != 0 at n_g=2). This does NOT affect P-983's core theorem or any table number.
+  2. Part 3C structural notes (consistent with producer's conclusions): (a) In N=7, 6+1, the top MAC 20 x 20 -> 1 (dC2=10.5) is antisymmetric in flavor, so at n_g=3 it has rank <= 2 (1 flavor of 20 remains uncondensed by this channel, though confined by SU(6); 15 x 15bar -> 1 at dC2=9.333 has full rank 3 and also breaks U(1)_Y -> Z_6). (b) In N=7, 5+2, b_0(SU(5)) = +7/3 = +2.333 (small, near conformal window with T_tot=8) and b_0(SU(2)) = -26/3 < 0 (IR-free), whereas in N=5, 3+2 both SU(3) (b_0=+7) and SU(2) (b_0=+10/3) are asymptotically free. (c) In N=5, 3+2, the aligned doublet VEVs (v_u,0) and (0,v_d) are not an arbitrary choice: maximizing rank of the quark condensate (condensing both u_L and d_L) forces v_u perp v_d, which automatically preserves U(1)_EM.
+
+COLD-ROOM ZERO-TRUST REFEREE EXIT 0 (0 of 19).
