@@ -1,0 +1,27 @@
+1. the common phase of the five letters; the state without letters has the charge c
+   first 16*c + 40; third 16*c**3 + 120*c**2 + 360*c + 400; with the force 4*c + 10
+ok    c = 0: 40 and 400
+   all three vanish for c in {-5/2}
+ok    only c = - 5/2
+   the common phase of one whole family: first 16, third 16, with the force 4
+ok    one single family is refused by its own phase
+2. three things renamed: turnings of all kinds, and those that keep lengths
+   sixteen states, three plain copies: -48*t1*t2*(t1 + t2) ; keeping lengths: 0
+ok    copies: all turnings do not add up, those that keep lengths do
+   the history's label, at each of its two points: [24*t1*t2*(t1 + t2), 24*t1*t2*(t1 + t2)]
+ok    the label is refused at each point by the same sum
+ok    no signs before 10, 5, 1 help
+3. which pair (letters, further dimensions) comes first?
+   half, turn alike: [(5, 4), (7, 4), (7, 8)]
+      first by letters (5, 4), first by dimensions (5, 4)
+   half, turn any: [(5, 2), (5, 4), (7, 2), (7, 4), (7, 6), (7, 8), (8, 2)]
+      first by letters (5, 2), first by dimensions (5, 2)
+   all, own opposite, turn alike: [(4, 2), (5, 4), (6, 2), (6, 6), (7, 4), (7, 8), (8, 2), (8, 6), (8, 10)]
+      first by letters (4, 2), first by dimensions (4, 2)
+ok    half and alike: five and four first
+ok    without line 12: five and two first
+ok    all products, own opposite: four and two first
+4. steps along the history that the turn leaves alone, and that hear a sign
+   7188 odd runs of up to nine moves, 7100 signs that are kept; most even steps: 0
+ok    no even step hears a sign: the field cannot be moved
+all as said
