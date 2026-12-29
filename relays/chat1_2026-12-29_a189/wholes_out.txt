@@ -1,0 +1,3 @@
+flat history, standing still: planes that are curved none
+curved history, standing still: planes that are curved {'xy': '-1', 'xz': '-1', 'yz': '-1'}
+curved history, its size its age: planes that are curved none
