@@ -6,7 +6,8 @@ E(P, s) = sum over the cosets Gamma_inf gamma of gamma^*(t^s dx). Each check is 
 of the formula it tests:
   (a) the transform of the term, in closed form with Bessel functions of order s - 1, s, s + 1, against quadrature
       (Hankel integrals), at real and complex s;
-  (b) the local factors of the sum over c at odd primes, to the third power, and at 2, where the sum is finite;
+  (b) the local factors of the sum over c at odd primes, to the power v_p + 2, and at 2: the sum at 2^k is not zero at
+      k = 0 and at k(mu) alone, the power at which mu leaves 2^(k-1) O*, as THE_ANALYSIS.md's Lemma 3 proves by hand;
   (c) the sum over c in closed form, W2(mu, s) D_s(conj nu) / L(chi, 1 + s), against the direct sum over the cosets,
       at s = 2.5, and the constant term's W2(0, s) L(chi, s) / L(chi, 1 + s) at s = 3.5;
   (d) the whole series at s = 3 at one point, summed over the cosets, against its Fourier expansion;
@@ -105,17 +106,32 @@ def check_b():
                 # the local factor (1 - x N^-1 T)(1 + x T + ... + x^a T^a) with T = N^-s, read off coefficient by coefficient
                 N = norm(p); want = (x ** k if k <= a else 0) - (x * x ** (k - 1) / N if 1 <= k <= a + 1 else 0)
                 worst = max(worst, abs(got - want)); zero_beyond &= (k < a + 2) or abs(got) < 1e-10
-    tw = []
-    for (m1, m2) in ((0, 0), (1, 2), (0, 4), (2, 2), (0, 8)):
-        mu = mu_of(m1, m2); tw.append([abs(G(power((2, 0), k), mu)) for k in range(5)])
-    fin = all(max(row[3:]) < 1e-10 for row in tw)
+    fin = True
+    for (m1, m2) in ((0, 0), (1, 2), (0, 4), (2, 2), (0, 8), (0, 16), (4, 8), (0, 32), (8, 0), (1, 0), (0, 2)):
+        mu = mu_of(m1, m2); k0 = k_at_2(mu); want = {0} | ({k0} if k0 else set())
+        got = {k for k in range(6) if abs(G(power((2, 0), k), mu)) > 1e-9}
+        fin &= got == want and (not k0 or abs(abs(G(power((2, 0), k0), mu)) - 2) < 1e-9)
     ok = worst < 1e-9 and zero_beyond and fin
-    report("(b) local factors at the odd primes up to norm 13, to the power v_p + 2, and the sum at 2 finite (zero from 2^3 on)", ok,
+    report("(b) local factors at the odd primes up to norm 13, to the power v_p + 2; at 2, on eleven modes, not zero at k = 0 and k(mu) alone", ok,
            "the factor is (1 - chi(p) N(p)^-1-s) sum_j<=a (chi(p) N(p)^-s)^j" if ok else "worst %.1e, finite %s" % (worst, fin))
 
 # ---------------------------------------------------------------- (c) the sum over c in closed form, against the direct sum
+OSTAR = 2 / complex(0, SQ3)                                # O* = (2/sqrt-3) O, the dual of O under <mu, w> = Re(conj(mu) w)
+def in_2k_ostar(mu, k):
+    q = mu / (2 ** k * OSTAR); y = q.imag / (SQ3 / 2); x = q.real + y / 2
+    return abs(x - round(x)) < 1e-9 and abs(y - round(y)) < 1e-9
+
+def k_at_2(mu):
+    """the one k >= 1 at which the sum at 2^k is not zero (Lemma 3): 1 + the largest j with mu in 2^j O*; None for mu = 0 or outside O*"""
+    if abs(mu) < 1e-12 or not in_2k_ostar(mu, 0): return None
+    k = 0
+    while in_2k_ostar(mu, k + 1): k += 1
+    return k + 1
+
 def W2(mu, s):
-    return sum(G(power((2, 0), k), mu) * 4.0 ** (-k * s) for k in range(4))
+    """the factor at 2, summed directly to one power past the last that Lemma 3 allows"""
+    top = (k_at_2(mu) or 0) + 1
+    return sum(G(power((2, 0), k), mu) * 4.0 ** (-k * s) for k in range(top + 1))
 
 def D_s(n, s):
     out = 1
@@ -144,11 +160,11 @@ def A_direct(mods, s, Nmax):
     return tot
 
 def check_c():
-    mods = [(1, 2), (0, 2), (0, 4), (2, 2), (1, 4), (0, 6)]
+    mods = [(1, 2), (0, 2), (0, 4), (2, 2), (1, 4), (0, 6), (0, 16), (8, 0)]          # the last two have their factor at 2 at 2^3
     d = A_direct(mods, 2.5, 400); w = np.array([A_closed(*m, 2.5) for m in mods]); e1 = np.abs(d - w).max()
     d0 = A_direct([(0, 0)], 3.5, 400)[0]; w0 = A_closed(0, 0, 3.5); e0 = abs(d0 - w0)
     ok = e1 < 1e-6 and e0 < 1e-6
-    report("(c) the sum over the cosets, six modes at s = 2.5 and the constant term at s = 3.5, against the closed form", ok,
+    report("(c) the sum over the cosets, eight modes at s = 2.5 and the constant term at s = 3.5, against the closed form", ok,
            "both to 1e-6, the direct sum taken to norm 400" if ok else "modes %.1e, constant %.1e" % (e1, e0))
 
 # ---------------------------------------------------------------- (d) the whole series at s = 3

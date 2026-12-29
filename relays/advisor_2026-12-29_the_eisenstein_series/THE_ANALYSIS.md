@@ -1,6 +1,6 @@
 # Steps 7 and 8 written out: the series at every s, its value at s = 0, and why that value is dφ (L200, B1295)
 
-*From the advisor seat, 2026-12-29, for main's M214. This page writes out what THE_EISENSTEIN_SERIES.md only sketched in its steps 7 and 8: where the series converges, its expansion at general s, its continuation to s = 0, its value there, and why that value is the derivative of B1295's harmonic generator. `eisenstein_s.py` checks every formula below that is new against a computation that shares none of it (about 40 seconds); `eisenstein_check.py` keeps the checks at s = 0. **What is still owed is listed at the end; the main one is a written proof of the local factors, which the machine checks and the page does not prove.** Nothing here is a claim about physics.*
+*From the advisor seat, 2026-12-29, for main's M214. This page writes out what THE_EISENSTEIN_SERIES.md only sketched in its steps 7 and 8: where the series converges, its expansion at general s, its continuation to s = 0, its value there, and why that value is the derivative of B1295's harmonic generator. `eisenstein_s.py` checks every formula below that is new against a computation that shares none of it (about 40 seconds); `eisenstein_check.py` keeps the checks at s = 0. **What is still owed is listed at the end; the main one is a written proof of the local factors at the odd primes, which the machine checks and the page does not prove.** The factor at 2 is proved by hand (Lemma 3), and its first statement on this page was wrong: see there. Nothing here is a claim about physics.*
 
 ## 1. The setting
 
@@ -71,7 +71,7 @@ with d over the classes of O/cΛ that are rows of Γ.
 ## 4. The sums over c in closed form
 
 Write G(c, μ) for c⁻²T(c), the twisted sum of THE_EISENSTEIN_SERIES.md, step 3; it depends only on the ideal (c). Define:
-- the factor at 2: W₂(μ, s) = Σ_(k=0..2) G(2^k, μ) 4^(−ks);
+- the factor at 2: W₂(μ, s) = Σ_(k ≥ 0) G(2^k, μ) 4^(−ks), which has at most two terms that are not 0 (Lemma 3);
 - for n ≠ 0, D_s(n) = Σ over the odd ideals e dividing n of χ(e) N(e)^(−s);
 - L(χ, s) = Σ over the odd ideals 𝔞 of χ(𝔞) N(𝔞)^(−s). This is L(f, s + 1) for f = η(2τ)³η(6τ)³, by step 6.
 
@@ -86,7 +86,7 @@ For a mode μ, ν̄ is as in THE_EISENSTEIN_SERIES.md.
 1. A_s(μ) = Σ over the ideals 𝔠 of N(𝔠)^(−s) G(𝔠, μ). This is the twist of step 3, which holds term by term in N(c), since N(c) does not change under units.
 2. G is multiplicative: G(𝔞𝔟) G(1) = G(𝔞) G(𝔟) for coprime 𝔞 and 𝔟.
 3. At an odd prime p, with a = v_p(ν̄), the local factor is Σ_k G(p^k) T^k / G(1) = (1 − χ(p) N(p)⁻¹ T) Σ_(j ≤ a) (χ(p)T)^j, with T = N(p)^(−s). At μ = 0 it is (1 − χ(p)N(p)⁻¹T)/(1 − χ(p)T), the Ramanujan sums at 0 being Euler's function.
-4. G(2^k, μ) = 0 for k ≥ 3.
+4. At 2, G(2^k, μ) is 0 for every k ≥ 1 but one (Lemma 3 below).
 
 Fact 3 multiplies out to the theorem.
 - For μ ≠ 0 the Euler product converges absolutely for σ > 0: all but finitely many factors are 1 + O(N(p)^(−1−σ)).
@@ -95,7 +95,23 @@ Fact 3 multiplies out to the theorem.
 **Status of the four facts.**
 - Fact 1 is checked by machine (eisenstein_check.py, check 2).
 - Facts 2 and 3 are the Chinese remainder theorem on O/cΛ and Ramanujan's sums. They are checked by machine: fact 2 in check 3, and fact 3 in eisenstein_s.py (b), for every odd prime of norm at most 13, to the power a + 2, on five modes (and at μ = 0 through the constant term in (c)). *They are not yet written out by hand.*
-- Fact 4 is checked on five modes, 0 among them. Its written argument is the same as at an odd prime.
+- Fact 4 is Lemma 3, proved here by hand and checked on eleven modes in eisenstein_s.py (b).
+
+**Lemma 3 (the factor at 2).** Let O* = (2/√−3) O be the dual of O under ⟨ , ⟩. For k ≥ 1, G(2^k, μ) ≠ 0 exactly when μ ∈ 2^(k−1) O* and μ ∉ 2^k O*, and then |G(2^k, μ)| = 2. So for μ ≠ 0 in O* the only such k is k(μ) = 1 + the largest j with μ ∈ 2^j O*, for μ outside O* there is none, and for μ = 0 there is none. Hence
+
+> W₂(μ, s) = G(1, μ) + G(2^(k(μ)), μ) 4^(−k(μ)s),  and W₂(0, s) = G(1, 0) = −2 for every s.
+
+*Proof.* For c = 2^k with k ≥ 1, c ≡ 0 mod 2. A coprime d is odd, and the scaling of the row (0, d) mod 2 is d mod 2 over a fixed representative. So the twist is ψ(d mod 2), where ψ is a character of order 3 of (O/2)^× = F₄^×, and
+
+T(2^k, μ) = Σ over the odd d in O/2^kΛ of ψ(d) e(⟨μ, d/2^k⟩).
+
+Since 2^kΛ ⊂ 2O, write d = r + x, with r over the three odd classes of O/2O and x over 2O/2^kΛ.
+- The sum over x is the sum of the character x ↦ e(⟨μ/2^k, x⟩) of the finite group 2O/2^kΛ. It is the group's order when μ/2^k lies in (2O)* = ½O*, that is when μ ∈ 2^(k−1)O*, and 0 otherwise.
+- In the first case, r ↦ e(⟨μ/2^k, r⟩) is an additive character λ of O/2O = F₄. The sum over r is the Gauss sum Σ ψ(r)λ(r) over F₄^×.
+- That sum is 0 when λ is trivial, that is when μ ∈ 2^kO*, because ψ is not trivial. It has absolute value √4 = 2 otherwise.
+- Times c⁻² and the order 4^k of 2O/2^kΛ, this gives |G| = 2. ∎
+
+*Corrected on 2026-12-29, the day it was written.* This page said first that G(2^k, μ) = 0 for k ≥ 3, from five modes checked by machine. That is false for μ ∈ 4O* (for example the modes (0, 16) and (8, 0), whose factor at 2 sits at 2³). The five modes happened to lie outside 4O*. The theorems stand, with W₂ as above: the sum at 2 is still finite for each μ, and § 5's bound takes the growth of k(μ) into account.
 
 *Checked:* (c) the closed form against the direct sum over the cosets, for six modes at s = 2.5 and the constant term at s = 3.5, both to 10⁻⁶.
 
@@ -108,7 +124,7 @@ Let **D = {σ > 0} ∪ {|s| < ε}.** It is open, connected, and contains both s 
 **Theorem 3.** With A and B taken from Theorem 2, the right side of Theorem 1 converges absolutely, with all its derivatives in z and t, uniformly on compact subsets of H³ × D. It defines a smooth 1-form Ẽ(P, s), holomorphic in s on D, equal to E(P, s) for σ > 1.
 
 *Proof.* Fix a compact K ⊂ D and t ≥ t₀ > 0. Then:
-- **W₂.** |G(c, μ)| ≤ 4, since it is a sum of at most 4N(c) terms of modulus 1, times N(c)⁻¹. So |W₂(μ, s)| ≤ 12 · 16^(|σ|), with fact 4 used here.
+- **W₂.** By Lemma 3, |W₂(μ, s)| ≤ |G(1, μ)| + 2 · 4^(k(μ)|σ|). Here |G(1, μ)| ≤ 4, since G(1, μ) is a sum of four terms of modulus 1, and 4^(k(μ)) ≤ 3|μ|², since a μ ≠ 0 in 2^(k(μ)−1) O* has |μ| ≥ 2^(k(μ)−1) · 2/√3. So W₂ grows at most polynomially in |μ|, uniformly on K.
 - **D_s.** |D_s(ν̄)| is at most the number of divisors of ν̄ times N(ν̄)^(|σ|), so it grows at most polynomially in |μ|.
 - **1/L.** 1/L(χ, 1 + s) is bounded on K, and 1/Γ(2 + s) is entire.
 - **Bessel functions.** |K_ν(y)| ≤ K_(Re ν)(y), from K_ν(y) = ∫₀^∞ e^(−y cosh u) cosh(νu) du. For y ≥ y₀ this is at most C e^(−y/2), uniformly in ν on compact sets.
@@ -131,7 +147,7 @@ This is THE_EISENSTEIN_SERIES.md's formula, with Z(μ) = A₀(μ). Each mode of 
 
 *Proof.*
 - **The constant term.**
-  - A₀(0) = W₂(0, 0) L(χ, 0)/L(χ, 1), with W₂(0, 0) = −2 (eisenstein_check.py, check 4).
+  - A₀(0) = W₂(0, 0) L(χ, 0)/L(χ, 1), with W₂(0, 0) = −2 (Lemma 3, and eisenstein_check.py, check 4).
   - L(χ, 0)/L(χ, 1) = L(f, 1)/L(f, 2) = √3/π. Indeed, with Λ(f, s) = (√12/2π)^s Γ(s) L(f, s) = Λ(f, 3 − s), Λ(f, 1) = Λ(f, 2) gives L(f, 1) = (√12/2π) L(f, 2).
   - So the c ≠ 0 part of the constant term is −(π/4√3)(−2√3/π)(dz̄ + dz) = dx, and with t⁰ dx the constant term is 2 dx.
   - It has no dy part, because A₀(0) is real.
@@ -166,7 +182,7 @@ This is THE_EISENSTEIN_SERIES.md's formula, with Z(μ) = A₀(μ). Each mode of 
 
 ## 8. What is still not written
 
-- **The local factors by hand:** facts 2 to 4 of § 4. The proof needs fact 4 for every μ (§ 5 uses it for the bound on W₂), and the machine has checked it on five modes. *This is the gap that matters.*
+- **The local factors at the odd primes by hand:** facts 2 and 3 of § 4, multiplicativity and the Ramanujan sums. The machine checks them; the hand argument is the one of Lemma 3, with a Ramanujan sum in place of the Gauss sum, and is not yet written. *This is the gap that is left.*
 - **That the formula is B1295's S(ν) for every ν,** and not only the 572 modes up to norm 400. Both sides are multiplicative in the odd part of ν.
 - **Whether it is known.** The record has not looked. Eisenstein cohomology of Bianchi groups is classical (Harder), and the shape of these coefficients is what it gives. If it is in a book, what is this record's is the identification for this one manifold: the character of order 3 at 2, and the number.
 
