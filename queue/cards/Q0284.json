@@ -1,0 +1,27 @@
+{
+ "id": "Q0284",
+ "seat_code": "fam1-v1-unset-02",
+ "branch": "cld/cool-hamilton-k9eqvo",
+ "commit": "62242ccc0e0601fc750aab3e872d86c64c44ca20",
+ "card_path": "relays/claims/CLAIM_2026-12-29_the_harmonic_generator_is_an_eisenstein_series.md",
+ "title": "the harmonic generator of m004 is ½ of the value at s = 0 of the Eisenstein series of t^s dx, so c₀ = −iπ/L(f, 2), f = η(2τ)³η(6τ)³",
+ "status": "RETURNED_AT_INTAKE",
+ "deciding": null,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-29T18:28:46Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-29T18:28:46Z",
+   "status": "RETURNED_AT_INTAKE",
+   "by": "runner",
+   "note": "the record: B731 is RETRACTED; B731 is superseded by ['B734', 'B794']"
+  }
+ ],
+ "claim_sha256": "008a9ffaa598baf14a62be9dbf7fccda9149dc2167ed74d62d8f5906a5509728"
+}

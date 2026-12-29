@@ -1,0 +1,109 @@
+{
+ "terms": {
+  "codes": [
+   "B1295",
+   "B731",
+   "B734"
+  ],
+  "words": [
+   "eisenstein",
+   "generator",
+   "harmonic",
+   "series",
+   "value"
+  ],
+  "words_left_out": []
+ },
+ "producer_sweep": "`git grep -il \"eisenstein\" origin/main -- 'frontier/*/FINDINGS.md'` on 7dcd88982: 141 arcs; the closest is B1295 itself, which says \"the harmonic generator *is* an Eisenstein series\" and registers the proof as L200, \"not proved\"",
+ "topic": {
+  "regex": "B1295|B731|B734|eisenstein|generator|harmonic|series|value",
+  "verdict": "VERDICT topic-sweep /B1295|B731|B734|eisenstein|generator|harmonic|series|value/: 517 of 1872 arcs on main match (NEGATIVE 88, OPEN 16, PROVED 412, RETRACTED 1); 226 register rows match (DECLINED 13, DONE 130, QUEUED 83)",
+  "matches": [
+   "B1",
+   "B100",
+   "B1295",
+   "B1982",
+   "B2056",
+   "B2057",
+   "B2080",
+   "B2086",
+   "B2087",
+   "B2105",
+   "B2107",
+   "B2109",
+   "B2131",
+   "B24",
+   "B700",
+   "B731",
+   "B734",
+   "B869",
+   "B942",
+   "B947",
+   "B949",
+   "B952",
+   "B953",
+   "B955",
+   "B956",
+   "B957",
+   "B958",
+   "B962",
+   "B963",
+   "B968",
+   "B969",
+   "B970",
+   "B972",
+   "B975",
+   "B978",
+   "B979",
+   "B980",
+   "B981",
+   "B992",
+   "B993",
+   "B994",
+   "B995",
+   "B997",
+   "B998",
+   "P-178",
+   "P-881",
+   "P-882",
+   "P-894",
+   "P-895",
+   "P-898",
+   "P-925",
+   "P-928",
+   "P-929",
+   "P-934",
+   "P-936",
+   "P-941",
+   "P-951",
+   "P-952",
+   "P-953",
+   "P-955",
+   "P-956",
+   "P-958",
+   "P-962",
+   "P-964",
+   "P-971",
+   "P-986"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "# B2040 — The second wave is the wave of the twelfth roots of unity, with every coefficient in closed form  || VERDICT: THE SECOND WAVE IS THE WAVE OF THE TWELFTH ROOTS OF UNITY (PROVED for its checks",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [
+   "B731 is RETRACTED",
+   "B731 is superseded by ['B734', 'B794']"
+  ],
+  "phrases": []
+ },
+ "deciding": false,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": []
+}

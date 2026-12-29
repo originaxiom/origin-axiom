@@ -2719,3 +2719,5 @@
 {"at": "2026-12-28T10:50:46Z", "branch": null, "card": "Q0283", "text": "Q0283 at banking: both seals first sighted by 2026-12-28T10:50:46Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-28T11:14:12Z", "branch": null, "card": "Q0283", "text": "Q0283 at banking: V2: no verdict opened yet"}
 {"at": "2026-12-29T15:19:52Z", "branch": "cld/cool-hamilton-k9eqvo", "card": null, "text": "origin/cld/cool-hamilton-k9eqvo relays/claims/CLAIM_2026-12-29_the_harmonic_generator_is_an_eisenstein_series.md: not filed, its seat code 'none yet: this branch is not in queue/SEAT_CODES.json, and main is asked to add it, in relays/STATUS_CLD-ADVISOR.md' is not a seat code; to be told to its seat"}
+{"at": "2026-12-29T18:28:46Z", "branch": null, "card": "Q0284", "text": "Q0284: origin/cld/cool-hamilton-k9eqvo relays/claims/CLAIM_2026-12-29_the_harmonic_generator_is_an_eisenstein_series.md (found on its branch)"}
+{"at": "2026-12-29T18:28:46Z", "branch": null, "card": "Q0284", "text": "Q0284 RETURNED_AT_INTAKE (a premise retracted or superseded)"}
