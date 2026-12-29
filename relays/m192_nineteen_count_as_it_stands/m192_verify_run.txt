@@ -1,0 +1,32 @@
+================================================================================
+1. GAUGE-KINETIC OPERATOR RANKS & 1-LOOP CASIMIRS (SU(5) -> 3+2+1)
+================================================================================
+  Tr(F^2)                 -> (g3^-2, g2^-2, g1^-2) = [0.5 0.5 0.5]  [rank = 1]
+  H_5^dag F^2 H_5 (dim-6) -> (g3^-2, g2^-2, g1^-2) = [0.   0.25 0.15]  [with Tr(F^2): rank = 2]
+  (H_5^dag F H_5)^2 (d-8) -> W^+-=0.0000, W3=0.2500, B=0.1500, W3-B=-0.1936 (splits neutral EW!)
+  Plain SU(5) + Sigma_24  -> Tr(Sig F^2)=[ 1.  -1.5 -0.5], (Tr Sig F)^2=[ 0.  0. 15.] [rank = 3]
+  Non-local Wilson W      -> Tr(W F^2)=[ 0.5 -0.5 -0.1], (Tr W F)^2=[0.  0.  2.4] [rank = 3]
+
+  Explicit SU(5) Casimirs (24 generators): C_2(5-bar) = 2.400000 (12/5), C_2(10) = 3.600000 (18/5)
+  Ratio C_2(10) / C_2(5-bar) = 1.500000 (3/2 != 1 -> 1-loop gauge self-energies split z_10 != z_5bar!)
+
+================================================================================
+2. EXACT PARAMETER-SPACE JACOBIAN RANK OF PLAIN SU(5) YUKAWAS (Rule b)
+================================================================================
+  Guardrail 3 Haar U(3)^5 invariance check: err = 1.62e-15
+  SM (unconstrained Yu, Yd, Ye):            Jacobian rank = 13 / 13 (min sv = 1.071e-01)
+  Plain SU(5) Rule (b) (Yu=Yu^T, Ye=Yd^T):  Jacobian rank = 10 / 13 -> 3 EXACT Yukawa relations!
+    (singular values: sv[9]=2.861e-02, sv[10]=1.727e-08, sv[11]=1.091e-08, sv[12]=5.045e-09)
+
+================================================================================
+3. EXACT TEST OF B2126 LONG RELATION UNDER EVERY PREMISE & COUNTERTERM
+================================================================================
+  0. Baseline B2126 / Plain SU(5) Rule (b) (rk-1 Yu):    rel_diff = 2.87e-15  (EXACT: R=2.162630 == 2.162630, theory 2.162630)
+  1. 7D brane kinetic z_10=0.36, z_5=0.24 (M89/Rule b):  rel_diff = 8.0404e-01  (LOST — O(1) break!)
+  1b. EVEN universal z_10=z_5=0.30 (since P_+ != P_-):   rel_diff = 8.2234e-01  (LOST — O(1) break!)
+  1c. Control (P_+ == P_-^T & z_10 == z_5, no twist):    rel_diff = 2.05e-15  (HOLDS when twist split removed!)
+  2. Asymmetric 7D derivative Yukawas (Rule a & b):      rel_diff = 9.1131e-01  (LOST — O(1) break!)
+  3. Plain SU(5) dim-5 Sigma_24 Yukawa (Rule a):         rel_diff = 9.0868e-01  (LOST — O(1) break!)
+  4. Plain SU(5) Rule (b) + small y_c/y_t=0.05:          rel_diff = 8.8928e-04  (mild O(y_c^2/y_t^2) blur)
+
+M192 VERIFICATION COMPLETE — EXIT 0 (0 of 19).
