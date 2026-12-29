@@ -28,6 +28,18 @@ Letters alike and label alike, so the two differences have to change their sign 
 
 *r and q drop out of m1 : l1, and so does every number of the law.*
 
+**The same with errors that can be believed** *(12-29, 14:07 UTC; for_the_corner/honest_ranges.py).* The list of waves ends sharply, and below T = 0.15 that is felt; the columns above lean on times from 0.09 on, and their last one is far too narrow. *From 0.15 on, with the shape of the shortest ways below:*
+
+| history, sign | third over first, over X q q r: d | e | m1 : l1 |
+|---|---|---|---|
+| L F L F L F F F, 01 | 2.6 (2.4 to 2.9) | 1.5 (1.4 to 1.6) | **1.7** (1.6 to 1.8) |
+| L F L F F F F, 01 | 0.9 (0.8 to 1.1) | 0.65 (0.6 to 0.7) | **1.5** (1.1 to 1.8); *0.8 stood above* |
+| F F F F F L, 11 | 0.4 (0.1 to 0.7) | 0.8 (0.4 to 1.5) | 0.3 to 0.5 |
+| L F L F F F F, 11 | 0.0 to 0.4 | 3.7 (3.5 to 3.9) | 0.0 to 0.1; *0.2 stood above* |
+| L L F L F F F F, 01 | not known | not known | not known |
+
+*That it is finite and of the order X q q stands.* One hand, and no second road for it.
+
 ## The checks
 
 - **Is it made at one place after all?** Then it would grow at short times and have no end. Below T = 0.1 some pieces did grow. *They move with the end of the sum over waves and shrink the longer it is* (1.03, 0.58, 0.39 at T = 0.06 for ends at 5.6, 6.4 and 7.4); from 0.105 on they stand still. So it is the edge of the reckoning, and only what is above is used, with the fall that the shortest way prescribes below.

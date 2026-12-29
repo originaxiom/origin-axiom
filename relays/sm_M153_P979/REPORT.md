@@ -51,6 +51,8 @@ Matter has then the history's own spin beside, a label 1/2 and nothing else. *Tw
 
 (If the neutral ones have the u-kinds' number, k gets a little more: `corner_run.txt`, n.)
 
+*How sure (12-29, 14:07 UTC; for_the_corner/honest_ranges.py):* with the short times begun at 0.15, where the sharp end of the list of waves is no longer felt, k and k' move by up to 6 in a hundred on the first history and by up to a fifth on the others, and no sign changes. On L L F L F F F F they are good to a factor of two and not better. **That it is as large as the force's, strength for strength, stands.**
+
 **What it means.**
 
 1. **The line of M150, m2 m3 : l2 l3 = |cd| : |ce|, holds only if what gives mass is weak beside the force.** Else three strengths are in it, and not a number of the history alone. *I had written it without that condition* (with "not computed" beside it).
