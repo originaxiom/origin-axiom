@@ -1,0 +1,13 @@
+1. four further dimensions, one of the two halves of the products
+   1 letters | letters into letters: nothing charged is left | and into their opposites: 1 left, the sums do not vanish
+   2 letters | letters into letters: nothing charged is left | and into their opposites: nothing charged is left
+   3 letters | letters into letters: 3 left, the sums do not vanish | and into their opposites: 4 left, the sums do not vanish
+   4 letters | letters into letters: nothing charged is left | and into their opposites: nothing charged is left
+   5 letters | letters into letters: 15 charged states left, the sums vanish | and into their opposites: 16 charged states left, the sums vanish
+   6 letters | letters into letters: nothing charged is left | and into their opposites: nothing charged is left
+   7 letters | letters into letters: 63 charged states left, the sums vanish | and into their opposites: 64 charged states left, the sums vanish
+2. all products of five letters; whole families of one hand that are left, for each value of the label
+   the turn takes 0 letters over: 0; with a sign of its own on the odd products: 2
+   the turn takes 5 letters over: 2; with a sign of its own on the odd products: 0
+3. k states of one family that make something without a charge, k = 1 to 5: letters into letters [1, 1, 4, 21, 78]; and into their opposites [0, 0, 0, 2]
+4. phases of order n on five letters, all multiplied being none, up to the order of the letters: n = 2: 3; n = 3: 7; n = 4: 14; n = 5: 26; n = 8: 99; n = 24: 4095

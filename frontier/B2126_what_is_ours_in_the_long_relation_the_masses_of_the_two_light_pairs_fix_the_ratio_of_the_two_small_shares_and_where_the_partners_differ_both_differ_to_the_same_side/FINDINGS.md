@@ -34,7 +34,7 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 
 *(On 1,420 such tables the middle one is off by one in a thousand, nine in ten by 1.1 in a hundred at the most. It fails where B happens to be small.)*
 
-**What the plain theory has and what is ours.** In plain SU(5) each partner weighs the same, l = m, and both terms are nothing: *it says nothing of the shares.* Ours lets the partners differ, and says two things:
+**What the plain theory has and what is ours.** In plain SU(5) each partner weighs the same, l = m, and both terms are nothing: *it says nothing of the shares.* **That is so of plain SU(5) alone** (sm2, M80, row 2562): *SO(10) with a ten and a 126* (Babu and Mohapatra, hep-ph/9209215) has the first half of what stands under our line, that without the heavy row the rest weighs alike, and with it that k1 and k2 lie between the masses of both kinds. It has not the line. *Ours is that the heavy row takes hold of the two others in one proportion for d and for e.* Ours lets the partners differ, and says two things:
 
 1. **The ratio of the two small shares is fixed by the four light masses:** t1/t2 = - (l1 - m1)(l2 - m1) / ((l1 - m2)(l2 - m2)).
 2. **Shares are above nothing, so one of the two e-kinds, and only one, lies between the two d-kinds.** So either both e-kinds are lighter than their partners, or both are heavier. *(1,419 of the 1,420.)* One heavier and one lighter is a no, whatever the shares are.
@@ -136,11 +136,24 @@ Matter anticommutes. *So a term that joins two tens has to change its sign in th
 - **And that reason is not to be had for nothing** (sm3, M98, hostile, row 2549; the SM seat agrees, row 2550). If the label simply follows the history when it bends, the law has told three directions from seven, and is not alike in all to begin with. *So whoever takes the reason has to say how the label is carried:* by a turning of its own, which is a force more with three waves, whose strength goes into the corner of the second kind; or by something laid down once for all, that answers to nothing. *All that has been reckoned here is of the last sort.* Whoever takes neither puts in, as one line, that the law begins without what joins a label with its like; nothing on the page brings that in afterwards.
 - *The weakest line that bears this section* (sm3): the law keeps the label's **kind,** 1/2 or 3/2. For it alone nobody has a reason.
 
+*(More than that, sm3, 2026-12-29, row 2551: the size and the bendings are light for every law with any number of differences, since matter has no spin on the other hand that could answer; and the neutral ones' light table hangs on three numbers for every law, three relations, as long as the law's own term with two L's is left out.)*
+
 **What needs none of this** *(sm3's theorem; made again by main with a program of its own, `verification/any_motion.py`; on real waves by the SM seat).* Let matter's motion along an evenly curved history be any mixture of the thirteen that hear only the turn of all together. **The size and the two bendings are light all the same, and have one shape;** for the size has no differences, and those of a bending have spin 3, which matter has not. The step has two shapes, and any law asks one thing of the two, so that one mixture is light. *Which waves join is then the same for every law.* **So the relation of section 1 stands without any of these lines, and so does it that one u-kind at the most is heavy at once.** What falls without them are the numbers: the corners, N, m2 : l2, the third kind, how the families turn, and the sentence on the e-kind that stands alone. *The relation is there, and without the line nobody can say how far it is blurred.*
 
 > *So:* if what gives mass is a letter as line 2 means it, *and the law turns space and label each by itself,* one number of the law is left of four. Then one kind has its mass at once, one by going once round, and one only by going round and by two differences. *It costs two lines and takes three numbers away.*
 
 **What it costs:** two lines, the rule on the count, and that the law is alike in all seven directions. *The second has a reason only if one says how the label is carried, and that is a line again, or a force more. So it is two, by either way. (Here stood one line until Review 103.)* *(Here stood: or none, if line 3 is read of all that there is. It cannot be.)* It is the first thing here that takes numbers of the law away.
+
+**The number, by two hands** *(2026-12-29; rows 2563 and 2564).* For the one history on which the ten points are said, L F L F L F F F with 01, the corner that the force fills, over the row of the heaviest and in units of X:
+
+| | the SM seat, until then | sm2, by a road of its own | the SM seat, mended |
+|---|---|---|---|
+| d | 6.3 | **5.8** (0.2 by the draws alone, five in a hundred in all) | **6.0** (5.9 to 6.1) |
+| e | 13.2 | **12.7** (0.2; four in a hundred in all) | **12.9** (12.8 to 13.0) |
+
+*sm2 had not seen the seat's numbers.* The seat had written down beforehand that a difference above three in a hundred beside sm2's error would mean a mistake of one of them, and no excuse. For d it was more. **It looked for the mistake in its own work and found it,** at the shortest times, in two places. *Against it, by the seat itself: it was found after sm2's number had been seen, and both corrections go its way; the first has no freedom in it, the second was fixed by a twin that is known.* So m2 : l2 is 0.46 to 0.47 there, if what gives mass is weak beside the force. **On the other histories one hand has made it: two are good to a tenth or a third, and one is not known at all,** where a number had stood. The two readings of point 6 differ by less than two in a hundred (both seats).
+
+> *What makes it* (sm2): nine tenths come from the wave that is the same everywhere, by the *hand* of the closed ways, place by place. **The second kind has its mass from this, that a history's hand is not the same everywhere.**
 
 **What stands against it.** The force would allow it to count. That the law hears no turn of the label by itself is used. That one term gives a whole sixteen its mass and makes the heaviest alike is old (Georgi; Fritzsch and Minkowski, 1975, from memory). **And the sentences of section 2 have no object then,** for there is nothing in the light pair to compare. *This one says much with little, so that whoever knows the old books can see through it; the seat has not worked out how it comes out, main neither, and nobody should before the author is asked.*
 

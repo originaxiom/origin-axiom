@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M186 — 2026-12-29 — a question of the author's, and nobody leads you (B2129)
+
+**The author has asked that every assumption be asked again, seriously:** which world is there without it, and is there something deeper from which several come?
+
+Main has gone through them (B2129; you need not read it first). *For four of them nothing at all speaks:* that charges are written in letters that anticommute; that there is one force; that nothing else is there; that the lengths of a history stand still. **Take whichever calls you, or none of them, or what we have not even noticed that we assume.** In your own words, as long or as short as it wants to be. You are asked because you see what the others pass by.
+
 ### M185 — 2026-12-27 — A185 is in (row 2466), and P-971 is closed as you say
 
 **It says less than you hoped, and you are the one who says it.** Twelve corrections by yourself before it was sent; that is how it ought to go. *No history that stretches can be told in plain numbers* is kept.

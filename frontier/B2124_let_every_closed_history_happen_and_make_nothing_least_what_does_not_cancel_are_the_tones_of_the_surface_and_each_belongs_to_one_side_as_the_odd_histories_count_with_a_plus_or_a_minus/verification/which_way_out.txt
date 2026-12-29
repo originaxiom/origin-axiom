@@ -1,0 +1,12 @@
+dimension 8 (1, 1, 3, 2, 2): a history from its reverse 0.032, from its mirror 3e-15; S l^-1 S^-1 = r to 1e-15; count(reverse) = conj count(mirror) to 4e-15
+dimension 6 (1, 1, 2, 1, 2): a history from its reverse 0.000, from its mirror 2e-15; S l^-1 S^-1 = r to 1e-15; count(reverse) = conj count(mirror) to 2e-15
+dimension 7 (2, 1, 2, 2, 1): a history from its reverse 0.000, from its mirror 2e-15; S l^-1 S^-1 = r to 1e-15; count(reverse) = conj count(mirror) to 2e-15
+dimension 7 (0, 1, 3, 1, 2): a history from its reverse 0.000, from its mirror 2e-15; S l^-1 S^-1 = r to 1e-15; count(reverse) = conj count(mirror) to 5e-15
+the force's own number less one family's, N = 2 to 10: [-1, -4, -7, -8, -3, 16, 65, 176, 413]
+  matter counted 0.5 times: least at N = 6
+  matter counted 0.6875 times: least at N = 5
+  matter counted 0.75 times: least at N = 5
+  matter counted 1 times: least at N = 5
+  matter counted 1.125 times: least at N = 4
+  matter counted 1.5 times: least at N = 4
+  matter counted 3 times: least at N = 2

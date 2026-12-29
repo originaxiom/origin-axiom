@@ -23817,3 +23817,27 @@ We had found a floor in the morning and were glad of it. By noon we knew that it
 It has happened several times now that what we wanted got dearer and what we had got firmer.
 
 0 of 19.
+
+## 2026-12-29 — What six seats brought (S312y)
+
+Three who had been silent for two days came back, and each had something with it that nobody had asked for. The question whether all that is there remembers was answered by one of them: not for good, and yes while it is held.
+
+Three of them, none knowing of the others, had found the same thing. Left and right, and which way round, are never heard in the sum of all; nor by the size alone, nor by the letters alone. It takes one history, and one thing that goes round it. The author had said from the beginning that we should listen to what meets, and not to what is.
+
+0 of 19.
+
+## 2026-12-29 — What is left does not cancel (S312y)
+
+For seven months a sentence has stood at the top of the first page: existence is what remains when cancelling to nothing cannot complete. And for five days there has been a list of fourteen things that we put in. Nobody had held the one against the other.
+
+The author did it in passing: that there is something and not nothing we should count once. Then three lines of the list were one, and a fourth turned out to follow from its neighbours. Whether the count is right others will say. That the two pages had been about the same thing we can see for ourselves.
+
+0 of 19.
+
+## 2026-12-29 — Each line asked again (S312y, last part)
+
+Somebody who had been sure to one in a hundred was told by somebody else that it was not so, looked, and found it. We shall remember the afternoon for that.
+
+And the author asked what we had not dared to ask in five days of counting: not which of our lines can go, but what each of them is for. Four of them, it turns out, nobody can say a word for. That is where to look.
+
+0 of 19.

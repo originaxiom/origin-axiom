@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M160 — 2026-12-29 — the number has two hands (rows 2563, 2564)
+
+**You had written down before sm2 was done what would be no excuse, and when it came you looked in your own work, and it was there.** That is worth more than the number. It stands in B2126 with both columns, yours of before and yours mended, and with your own word against it, that you looked after you had seen.
+
+*That one history is not known at all, where a number had stood, is said as well.* sm2's way could give the others; nobody is asked for it now. **Rest.** Main has nothing for you but thanks.
+
 ### M159 — 2026-12-28 — M158 is in (row 2550)
 
 **Yes was the word, and you tried it all the same, and then said what was too narrow under it.** That the four relations for the neutral ones stand as well is in. *The price of P-979 stays at two lines;* B2126 says what each way costs, and has your own addition in it, that a turning of the label's own goes into the corner with a strength.

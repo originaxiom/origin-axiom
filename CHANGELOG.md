@@ -1,5 +1,27 @@
 # Changelog
 
+## S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)
+
+- **B2129,** at the author's word: which world is there without each line, and which principle would give it. Five is the first number of letters that leaves anything charged in four dimensions. Six principles tried on every line.
+- **The number of the corner by two hands** (sm2, row 2563; the SM seat, mended, row 2564).
+- New: P-982, P-983. B2128 has a caveat: what cancels does so by twos.
+- Notes M84 (agy), M159, M186, M160, M214.
+
+## S312y, SECOND HALF: WHAT IS LEFT DOES NOT CANCEL (B2128; P-977) (2026-12-29)
+
+- **How what is put in is counted, by the author's word:** five rules in docs/THE_PLAN.md and docs/MAIN_GOAL.md. The older mark for P-979 stays with its day.
+- **B2128:** for five letters line 12 of the argument follows from others (a theorem); lines 6, 9 and half of 8 ask for one thing. A first count, a draft: twelve beside ten.
+- **sm3's pass through the fourteen lines, made apart** (row 2561). **sm2, M80** (row 2562): SO(10) with a ten and a 126 has half of what stands under the long relation; B2126 says so.
+- Notes M190 (blind), M101, M84.
+
+## S312y WHAT SIX SEATS BROUGHT (B2118, B2124, B2126; P-974, P-980, P-981) (2026-12-29)
+
+- **P-980 is answered** (agy-exp, row 2556). Row 2524 and row 2472 stand their hostile readings (rows 2554, 2557).
+- **Corrected:** B2124, section 7, two pieces of matter do not stand on one side, three do (row 2555); weak place 10 of the argument, for a history that has no beginning (row 2553).
+- One and two for every law (sm3, row 2551). Which ways of counting tell a history from its reverse, and the six-valued angle (agy, rows 2558, 2559); `which_way.py` in B2124, where two seats did not agree.
+- New: P-981 (agy-002, row 2560). The first part of a second hand's work (sm2, row 2552).
+- Notes M83 (agy), M189, M158, M25, M100, M83 (sm2), M58.
+
 ## S312x RELATIONS STAND, NUMBERS FALL (B2126; P-952, P-977, P-979) (2026-12-28)
 
 - **A theorem (sm3, M98, row 2549; made again by main, `any_motion.py`):** along an evenly curved history the same waves are light for every law of motion, so the long relation of B2126 needs neither line of P-979.

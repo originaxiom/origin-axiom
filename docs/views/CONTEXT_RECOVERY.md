@@ -113,24 +113,26 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1824 |
-| … PROVED | 1334 |
+| arcs with a verdict file | 1826 |
+| … PROVED | 1336 |
 | … NEGATIVE | 406 |
 | … OPEN | 71 |
 | … RETRACTED | 13 |
-| register points | 980 |
-| … “QUEUED” | 273 |
+| register points | 983 |
+| … “QUEUED” | 275 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 661 |
+| … “DONE” | 662 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2550 |
+| harvest rows (the last number) | 2564 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2129 | PROVED | “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one h…” |
+| B2128 | PROVED | “WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free): for matter in the products of an even number of five letters in four further dimensions the sums at the special…” |
 | B2127 | PROVED | “REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN IT…” |
 | B2126 | PROVED | “WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the p…” |
 | B2125 | PROVED | “THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the clo…” |
@@ -141,16 +143,16 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2120 | PROVED | “TWO IS MORE EVENLY SHARED BY TWO THAN BY ONE (data-free; sm3's; no history picked): a closed curved history keeps as many phases on its records as its trace, and if the five letters may carry any of them, three letters…” |
 | B2119 | PROVED | “FIVE LETTERS AND FOUR DIMENSIONS ARE ONE NUMBER AND NOT TWO (from B2116; data-free): in every even number D of further dimensions the fewest letters with which matter has a hand and its sums vanish are D/2 + 3, and for…” |
 | B2118 | PROVED | “WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES (data-free; sm3's, attacked by the SM seat, made again by main): on three ticks no scalar that changes a letter on a form ever turns one of the three families into another; i…” |
-| B2117 | PROVED | “ONE'S OWN KIND IS MET NOW AND THEN WHERE THE WORLD HAS TWICE AS MANY DIRECTIONS AS ONE'S TRAIL (known in its parts; data-free): ways that go straight on a surface, sheets in four directions, things of three directions i…” |
-| B2116 | PROVED | “IF MATTER IS ITS OWN OPPOSITE, FIVE LETTERS AND FOUR DIMENSIONS ARE NOT THE ONLY ANSWER (data-free; found by a cold reader of Review 102): for one field of matter in all products of N letters that is its own opposite, o…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 130)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 132)
 
-- **P-980** (LEAD, 2026-12-28) — “DOES THE CROWD OF ALL HISTORIES REMEMBER BEING TOUCHED? (docs/THE_PLAN.md, beside the three paths.) The physical seat has all closed histories at rest together, and how they answer one touch far up t…”
+- **P-983** (LEAD, 2026-12-29) — “SIX FAMILIES, AND THREE OF THEM GO (the author; B2129, section 2.) With all products of the letters there are six families of one hand. No weight as we know it takes any away; but four states of a fa…”
+- **P-982** (LEAD, 2026-12-29) — “IS WHAT UNDOES A THING THE THING ITSELF? (B2129, section 3.) Three lines of the argument may say one thing: matter is its own opposite (11), the turn is its own opposite (8), the phase on the records…”
+- **P-981** (LEAD, 2026-12-29) — “THE FORCE HAS MORE MEMBERS THAN ONE FAMILY, BY THE MOST AT FIVE LETTERS: IS THAT A LINE? (agy-002, row 2560; P-969, weak place 2.) The force on N letters has N N - 1 members, one family 2^(N - 1); th…”
 - **P-979** (LEAD, 2026-12-28) — “WHY ARE THE LIGHT ONES LIGHT? (docs/THE_PLAN.md, the third path; row 2527.) The SM seat has four phases that would each keep the light pairs light, and picks none. *The author asked whether all could…”
 - **P-978** (LEAD, 2026-12-28) — “DOES WHAT HOLDS ALWAYS HOLD BY A CANCELLING? (docs/THE_PLAN.md, section 4.) Laid side by side: a crowd in which a meeting only costs tears its surface open (B2111) and one whose rings carry phases do…”
 - **P-977** (LEAD, 2026-12-28) — “WHICH OF THE FOURTEEN LINES FOLLOW FROM THE OTHERS? (docs/THE_PLAN.md, the second path.) The argument puts in fourteen lines where the plain theory with one force has nine. Go through them one by one…”
@@ -188,23 +190,21 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
 - **P-872** (LEAD, 2026-11-18) — “THE AUTHOR ASKED TWICE ABOUT THE MENGER SPONGE: WHERE IT MEETS THE PROGRAMME'S MATHEMATICS, AND WHETHER IT TEACHES ANYTHING (entered in plain words, with main's answer). WHERE IT MEETS IT: at one pla…”
 - **P-871** (LEAD, 2026-11-18) — “THE POINT'S PHASE AT LEVEL 5, AND NO PLACEMENT OF THE HIGGS ZERO CLOSES THE UP AND THE DOWN SECTOR TOGETHER (main, deciding on its own frame a statement of agy-exp's X-FOUNDATION-4 note; B1957's chec…”
-- **P-866** (LEAD, 2026-11-17) — “HYPOTHESES ON THE FLUX BIT AND ON THE COUPLINGS (main, at the author's word to break the two open items of B1952 down): (F-A) no flux is needed: the five are the five sheets of the figure-eight knot'…”
-- **P-863** (LEAD, 2026-11-17) — “THE DICTIONARY FROM THE WEIL REPRESENTATION'S CENTRE (the web seat's W-A1, recomputed on main, B1951): under one counted postulate D (the matter space is the exterior algebra of level 5's Weil space,…”
 
 ## The last landings (CHANGELOG)
 
+- “S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)”
+- “S312y, SECOND HALF: WHAT IS LEFT DOES NOT CANCEL (B2128; P-977) (2026-12-29)”
+- “S312y WHAT SIX SEATS BROUGHT (B2118, B2124, B2126; P-974, P-980, P-981) (2026-12-29)”
 - “S312x RELATIONS STAND, NUMBERS FALL (B2126; P-952, P-977, P-979) (2026-12-28)”
 - “S312w THE LAW IS ALIKE IN ALL DIRECTIONS (B2126; P-977, P-979) (2026-12-28)”
 - “S312v REVIEW 103 IS ENTERED (B2127; P-952, P-977, P-979) (2026-12-28)”
 - “S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)”
 - “S312t NONE, OR TWO ALIKE, OR ONE (B2126; P-977, P-979) (2026-12-28)”
-- “S312s IT STANDS, AND NARROWER (B2126; P-976, P-977, P-979) (2026-12-28)”
-- “S312r IT DOES NOT COUNT (B2126; P-952, P-977, P-979) (2026-12-28)”
-- “S312q A CORRECTION, AND WHAT TWO AGREE ON (B2126; P-952, P-976, P-979) (2026-12-28)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-28, S312x).** **The long relation holds for every law of motion along the history** (sm3's theorem, M98, row 2549; made again by main; on real waves by the SM seat, row 2550), *and needs neither line of P-979.* The reason for the second of these lines costs a line itself, so that P-979 stays at two and is no gain yet by the plan's own mark. Awaited: sm2 (M82), the closed line (M24), the builder (M212, M213). *Nobody has looked.* 0 of 19.”
+“LATEST (2026-12-29, S312y, last part).** **The number of the corner has a second hand:** sm2 and the SM seat agree on one history to a few in a hundred, after the SM seat had found a mistake of its own (rows 2563, 2564; B2126, section 5). **Every line of the argument has been asked again, at the author's word** (B2129): five is the first number of letters that leaves anything charged in four dimensions; six families may be three if a thing and its opposite are one (P-982), or if a strong force takes three away (P-983), *and then nothing holds the others by law either.* Asked: agy (M84), agy-exp (M159), the web seat (M186), agy-002 (M190), sm3 (M101), the closed line (M25). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

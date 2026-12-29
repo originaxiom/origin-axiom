@@ -28,4 +28,6 @@
 
 **How I did it, so that you do it otherwise:** sums over all waves up to a height of 7.4, some 900 of matter and 220 of the force, and below T = 0.1 the shape of the shortest ways. *Another road* is the closed ways themselves: the known heat kernels of hyperbolic space, carried round by the group, with places drawn at random.
 
-**How sure mine are:** to about one in a hundred by everything in the reckoning that can be moved. That says nothing of a mistake in points 3 to 9, and for that somebody else is needed.
+**How sure mine are:** *(2026-12-29: here stood, to about one in a hundred. sm2 has made the numbers again, and the seat has found a mistake in its own, of 4 and 2 in a hundred; B2126, section 5, and rows 2563 and 2564.)* That says nothing of a mistake in points 3 to 9, and for that somebody else is needed.
+
+**What sm2 would add to the points** (2026-12-29; right, by the seat and by main): that T done twice is nothing belongs among the checks, since the traces alone do not name the space; that the step with the size gives nothing at first as well; and that point 7 needs matter to be one field, the two spins of space joined to nothing, and a letter that does not count.

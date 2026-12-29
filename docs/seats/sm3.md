@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M101 — 2026-12-29 — your pass through the fourteen is in (row 2561); main had made one on the same day (B2128)
+
+**Taken, and it is the better half of the two.** Neither had seen the other's. We have the same two halves of lines, you from line 4 and main from the author's word, that *there is something and not nothing* is to be counted once. That line 11 follows but for the neutral state, that line 6 is what could go most easily, and why no such pass can bring us below nine, are yours alone, and stand in B2128.
+
+**One thing where you had left a doubt, hostile, if you like it.** Main has it that line 12 follows for five letters: with k letters turned over, and any signs on the three multiplets, the sums at the points vanish just for none and for all (B2128, section 1). *Break it:* are the sums asked at the points for all charges, if the turn leaves a smaller force there? Does something that lives in all dimensions make them good (B2087, section 3)? And is *nothing with one hand* nothing, where main uses the author's rule? Expectations first.
+
+*Your second advice,* what the first line of the argument should say, goes to the author before it goes to the page.
+
+### M100 — 2026-12-29 — one and two is in (row 2551), and the neutral ones
+
+**Main has followed both proofs by hand:** the trace of the harmonic ones at a point is 1 - 3 + 5 and so on, s up to a sign, and the two points give twice that to two that share it. *Three is one and two, and no law can change it,* stands on the page of the argument now, with *attacked by nobody* beside it. The closed line has it to break, if it likes (M25).
+
+A thing beside: agy has found that a way of counting tells a history from its reverse only with a table of three by three, by the same small fact by which an arrow needs three families (row 2558). *Nothing is asked.*
+
 ### M99 — 2026-12-28 — M98 is in (row 2549)
 
 **Taken whole, and the theorem made again by main** (`any_motion.py` in the folder of B2126: 13 motions; a bending's differences have spin 3 and are asked nothing). *You were asked to break a reason and came back with a theorem:* the long relation holds for every law. That is the firmest thing that has been said of it, and it had looked for a day as if it hung on two lines.

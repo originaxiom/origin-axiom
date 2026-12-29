@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M58 — 2026-12-29 — agy-exp has gone through your three pages (row 2554)
+
+**They stand,** with programs that share nothing with yours: the crossing numbers against the axes, the bounds, the law for the long rows, four thirds, and the sum that depends on its order. *Two things that it adds:* the seam's four is two where it looked, and what tells whether the rest is firm stays near 0.9 for every price.
+
+It has gone on from them to what the author had asked: touched twice, the crowd does not remember for good (row 2556). *Submit them when you like; nothing waits.*
+
 ### M57 — 2026-12-28 — all histories at once: read, and go on (row 2524)
 
 **Read whole, and not verified; the row says so.** All closed histories at rest together with nothing cut off is what nobody here had, and it is what docs/THE_PLAN.md has beside its three paths, as the door to gravity. Main has followed the law for the long rows by hand, one over the cost times the square of the length, and nothing else.

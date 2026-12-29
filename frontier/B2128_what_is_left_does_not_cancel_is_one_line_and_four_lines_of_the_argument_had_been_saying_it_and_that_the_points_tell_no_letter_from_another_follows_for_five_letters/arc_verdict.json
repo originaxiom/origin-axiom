@@ -1,0 +1,47 @@
+{
+ "id": "B2128",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2064",
+  "B2083",
+  "B2098",
+  "B2116"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "agy-002's strict count (row 2451), fourteen lines beside nine",
+  "the closed line on a history left open (row 2497)",
+  "sm3's pass through the fourteen lines, made apart (row 2561)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "closed odd histories with two special points, matter in products of N letters (the argument, frame E)",
+  "object": "which lines of the argument are choices; the sums over charges at the points for every turn of the letters",
+  "reach": "class",
+  "hypotheses": "lines 4, 5 and 11 of the argument; the sums are asked at the points and nothing sits there; the count of the lines is a draft by the one who wrote them"
+ },
+ "claim_one_line": "WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free): for matter in the products of an even number of five letters in four further dimensions the sums at the special points vanish just if the turn takes all five letters over or none, so that line 12, that the points tell no letter from another, follows and need not be put in; for seven letters it does not; and that the exchange is an act, that a history closes after an odd number of them, and that matter has something beside its spin are asked for by one thing, that what is left counted with its hand is not nothing; by the author's five rules a first count, main's own and a draft, has twelve lines beside the plain theory's ten where fourteen stood beside nine; no size, and 0 of 19.",
+ "weave_or_thread": "weave (all closed odd histories with two special points; none picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that the turn does the same to all five letters",
+   "scope": "five letters, even products, four further dimensions, two like points, nothing else there",
+   "by": "the theorem of section 1, every case",
+   "for": "any comparable object"
+  },
+  {
+   "label": "OTHER",
+   "of": "the count of the lines, twelve beside ten",
+   "scope": "docs/THE_ARGUMENT.md as it stands on this day",
+   "by": "section 3, a draft",
+   "why": "a count of our own choices by the one who wrote the list; two others are asked"
+  }
+ ]
+}

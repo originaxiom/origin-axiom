@@ -19,6 +19,8 @@ one item, on 2026-11-06, and has not fallen since. So it is said here: **so far 
 line of work opened on 2026-12-24, which chooses no knot, keeps a list of its own. It began with seventeen choices and three
 whole numbers and stands at fourteen choices and one (B2064, B2075, B2082, B2083). *Beside it:* by the same rules the plain theory, with no history in it, puts in nine choices and one whole number, so the fall is not yet a gain (B2082, B2083).
 
+**How it is counted since 2026-12-29 (the author).** Free numbers and choices are counted apart; beside a choice stands from how many it was made and whether the answer was known; fewer free numbers for a few plain choices is a gain in simplicity; only what was said beforehand and could have failed is evidence; and a choice counts only if another way leads to a world that is not empty, so that *there is something and not nothing* is one line and is counted once. The five rules stand in `docs/THE_PLAN.md`; a first count by them is a draft (B2128). *The counts above are by the older rules.*
+
 **Structure and count come first** (the author, 2026-12-25). As this line stands none of the nineteen numbers can come out of it, and what it gives are counts: which forces and charges, one hand, how many
 dimensions, how many copies (B2086). When the argument on structure, and on how many numbers stay free, stands properly, the work stops and everyone sits with it, before anything is done on sizes. The argument is on one page, with
 what it rests on and where it is weak: `docs/THE_ARGUMENT.md`.

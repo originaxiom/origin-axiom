@@ -1,0 +1,7 @@
+5 letters, 4 dimensions, the even products as one field (no sign of its own on a multiplet): letters turned over for which the sums vanish: [0, 5]
+     with a sign of its own on each multiplet: [(0, (-1, -1)), (0, (1, 1)), (5, (-1, -1)), (5, (1, 1))]; states left, net: [16]
+7 letters, 4 dimensions, the even products as one field (no sign of its own on a multiplet): letters turned over for which the sums vanish: [0, 2, 5, 7]
+     with a sign of its own on each multiplet: [(0, (-1, -1, -1)), (0, (1, 1, 1)), (2, (-1, -1, -1)), (2, (1, 1, 1)), (5, (-1, -1, -1)), (5, (1, 1, 1)), (7, (-1, -1, -1)), (7, (1, 1, 1))]; states left, net: [64]
+7 letters, 8 dimensions, the even products as one field (no sign of its own on a multiplet): letters turned over for which the sums vanish: [0, 7]
+     with a sign of its own on each multiplet: [(0, (-1, -1, -1)), (0, (1, 1, 1)), (7, (-1, -1, -1)), (7, (1, 1, 1))]; states left, net: [64]
+5 letters, 4 dimensions, all products: (letters turned, states left, net) with no sign of its own: [(0, 0), (2, 0), (4, 0), (5, 32)]

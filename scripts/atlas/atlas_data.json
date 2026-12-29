@@ -20852,7 +20852,7 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 27,
+   "obstacle_conf": 30,
    "status": "banked",
    "domain": "physics"
   },
@@ -20869,6 +20869,30 @@
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "dynamics"
+  },
+  "B2128": {
+   "slug": "what is left does not cancel is one line and four lines of the argument had been saying it and that the points tell no letter from another follows for five letters",
+   "motifs": [
+    "wrt_quantum"
+   ],
+   "refs": [],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "quantum"
+  },
+  "B2129": {
+   "slug": "each line of the argument asked again which world is there without it and which principle would give it five is the first number of letters that leaves anything charged in four dimensions",
+   "motifs": [
+    "z3_generation",
+    "amphichiral_cp",
+    "lorentzian"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B212": {
    "slug": "silver congruence holonomy shadow",

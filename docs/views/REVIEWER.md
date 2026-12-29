@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1824** |
-| words of findings prose | **1,804,388** |
+| research arcs with findings | **1826** |
+| words of findings prose | **1,808,734** |
 | test lock files referenced | **955** |
-| arcs carrying an authored verdict | **1824** (100.0 %) |
+| arcs carrying an authored verdict | **1826** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1334 |
+| PROVED | 1336 |
 | NEGATIVE | 406 |
 | OPEN | 71 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2127`** (1486 words, 0 locks)  
-“REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN ITS TOOLS HANDED TO THE BUILDER; TWO MORE, WHO WERE ASKED TO BREAK THE ARGUMENT AND THE REASON WHY THE LIGHT ONES ARE LIGHT, BROKE NEITHER: the argument's waves, sums and points came out as the page says; the reason needs a second premise that had not been counted, that the law turns space and label each by itself, with it one term is allowed and without it five, so that it costs two lines and not one. The window 75530d053..78d2ad7fc; the hash of the planted list was public before any reader started. 0 of 19.”  
-`B2127_review_103_entered_eighteen_of_twenty_planted_faults_caught_the_readers_for_the_first_time_without_mains_notes_and_a_price_that_had_been_counted_without_its_premise/FINDINGS.md`
+**PROVED — `B2129`** (1848 words, 0 locks)  
+“EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one half of the products with sums that vanish, for the force that turns letters into letters and for the larger one that turns them into their opposites as well; with all products of five letters six families are left or nothing; they are three if a thing and its opposite are one, no weight as we know it takes three away, and four states of a family can make something without a charge, so that a strong force that joins four at a time could take whole families away, and then what is left does not cancel holds only for what cancels by twos; as a thought, that matter is its own opposite, that the turn done twice is nothing and that the phase on the records is a sign may be one principle, which said of the letters would give another force; six principles are tried on every line and none gives all; 0 of 19.”  
+`B2129_each_line_of_the_argument_asked_again_which_world_is_there_without_it_and_which_principle_would_give_it_five_is_the_first_number_of_letters_that_leaves_anything_charged_in_four_dimensions/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2096 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

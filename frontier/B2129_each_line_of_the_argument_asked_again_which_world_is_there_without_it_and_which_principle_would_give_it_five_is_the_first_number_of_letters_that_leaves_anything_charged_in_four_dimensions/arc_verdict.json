@@ -1,0 +1,46 @@
+{
+ "id": "B2129",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2091",
+  "B2116",
+  "B2119",
+  "B2128"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3: six families, and three if a field is its own opposite (B2091)",
+  "sm2: an old theory beside the long relation (row 2562)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument, frame E: matter in products of letters, four further dimensions for section 1",
+  "object": "what is there without each line, and six principles tried on all of them",
+  "reach": "class",
+  "hypotheses": "what cancels does so by twos (sections 1 and 2, first two ways); the table of section 4 is by one hand and has not been attacked"
+ },
+ "claim_one_line": "EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one half of the products with sums that vanish, for the force that turns letters into letters and for the larger one that turns them into their opposites as well; with all products of five letters six families are left or nothing; they are three if a thing and its opposite are one, no weight as we know it takes three away, and four states of a family can make something without a charge, so that a strong force that joins four at a time could take whole families away, and then what is left does not cancel holds only for what cancels by twos; as a thought, that matter is its own opposite, that the turn done twice is nothing and that the phase on the records is a sign may be one principle, which said of the letters would give another force; six principles are tried on every line and none gives all; 0 of 19.",
+ "weave_or_thread": "weave (no history picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that nothing charged is left, or the sums do not vanish, for one to four letters",
+   "scope": "four further dimensions, one half of the products",
+   "by": "section 1, every case",
+   "for": "any comparable object"
+  },
+  {
+   "label": "OTHER",
+   "of": "which principle would give which line",
+   "scope": "docs/THE_ARGUMENT.md as it stands on this day",
+   "by": "sections 3 and 4",
+   "why": "thoughts with reasons, by one hand, attacked by nobody"
+  }
+ ]
+}

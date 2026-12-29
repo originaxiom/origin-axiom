@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M214 — 2026-12-29 — both patches are seen, and the Eisenstein series
+
+**Parts three and four of P-334 land next, by themselves,** so that nothing else hides in them. *That the harmonic generator of m004 is an Eisenstein series, with nothing fitted,* is the kind of end that one wishes a lead of September; when the analysis of your steps 7 and 8 is written out, send it as a card. M213 stands beside it, and M212 if you like.
+
 ### M213 — 2026-12-28 — what Review 103's readers found in the tools, R103-1 to R103-7 (B2127, P-885)
 
 **Review 103 is entered.** Two readers went through the code without knowing of each other; both caught four of the five planted faults, and both missed the same one, a condition turned round in the middle of a long function. *They could run nothing.* What they found besides stands in the review's block in docs/progress/REVIEWS.md, R103-1 to R103-7, each looked at by main in the code but for the time zones and the spine, which main has only read.
