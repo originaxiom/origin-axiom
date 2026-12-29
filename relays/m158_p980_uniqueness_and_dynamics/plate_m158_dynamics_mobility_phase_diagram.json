@@ -1,0 +1,95 @@
+{
+  "format": "plate-data/1",
+  "source": "p980b_uniqueness_and_dynamics",
+  "x": {
+    "label": "Mobility exponent alpha in dx/dt = -x^alpha dE/dx"
+  },
+  "y": {
+    "label": "Slowest eigenmode weight in compact core vs escaping cusp"
+  },
+  "series": [
+    {
+      "name": "Compact-core weight of slowest relaxation mode",
+      "points": [
+        [
+          0.0,
+          0.9998541783095074
+        ],
+        [
+          0.25,
+          0.9996865533401802
+        ],
+        [
+          0.5,
+          0.999306706927429
+        ],
+        [
+          0.75,
+          0.9982286264375877
+        ],
+        [
+          1.0,
+          0.8149026254579838
+        ],
+        [
+          1.25,
+          4.753862832909e-06
+        ],
+        [
+          1.5,
+          7.563340441724281e-07
+        ],
+        [
+          1.75,
+          1.6446801846318874e-07
+        ],
+        [
+          2.0,
+          4.740213630046197e-08
+        ]
+      ]
+    },
+    {
+      "name": "Rarest-histories (bottom 20% of x*) weight of slowest relaxation mode",
+      "points": [
+        [
+          0.0,
+          1.6281165454800631e-07
+        ],
+        [
+          0.25,
+          1.0115601578936443e-06
+        ],
+        [
+          0.5,
+          5.755382932059637e-06
+        ],
+        [
+          0.75,
+          2.9680810643213198e-05
+        ],
+        [
+          1.0,
+          0.007171564978696967
+        ],
+        [
+          1.25,
+          0.9999909296239495
+        ],
+        [
+          1.5,
+          0.9999985240881912
+        ],
+        [
+          1.75,
+          0.999999698479345
+        ],
+        [
+          2.0,
+          0.9999999265043729
+        ]
+      ]
+    }
+  ],
+  "note": "Part 1B: Exact phase transition at mobility exponent alpha_c = 1. For all alpha <= 1 (Euclidean, Hellinger, Fisher-Rao, birth-death, Picard), the slowest-forgetting mode sits in the compact core; for alpha > 1, vanishing rare-history mobility lets the rarest histories overtake the core."
+}
