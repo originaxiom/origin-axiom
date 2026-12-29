@@ -1,0 +1,44 @@
+================================================================================
+M187 BLOCK-FREE MATRIX-GROUP AUDIT OF NO_THIRD_BENDING.md (0 of 19)
+================================================================================
+
+  Run 'F' (found 1 non-real Markov fixed-point orbit(s)):
+    eigs=(+2.414214+0.0e+00i, -0.414214+0.0e+00i), det=-1.000000, tau=2.000000 [SM table=2.0000], h_err=1.3e-15 | GEOMETRIC (all shapes same sign!)
+
+  Run 'LF' (found 1 non-real Markov fixed-point orbit(s)):
+    eigs=(+5.027339+0.0e+00i, -0.198912+0.0e+00i), det=-1.000000, tau=4.828427 [SM table=4.8284], h_err=1.3e-15 | GEOMETRIC (all shapes same sign!)
+
+  Run 'LLF' (found 2 non-real Markov fixed-point orbit(s)):
+    eigs=(+3.811193+0.0e+00i, -0.262385+0.0e+00i), det=-1.000000, tau=3.548808 [SM table=8.9119], h_err=6.8e-14 | non-geom (signs=[-1, 1, -1])
+    eigs=(+9.022721+0.0e+00i, -0.110831+0.0e+00i), det=-1.000000, tau=8.911889 [SM table=8.9119], h_err=2.1e-15 | GEOMETRIC (all shapes same sign!)
+
+  Run 'LLLF' (found 2 non-real Markov fixed-point orbit(s)):
+    eigs=(+14.739780+0.0e+00i, -0.067844+0.0e+00i), det=-1.000000, tau=14.671936 [SM table=14.6719], h_err=2.4e-15 | GEOMETRIC (all shapes same sign!)
+    eigs=(+6.162278+0.0e+00i, -0.162278+0.0e+00i), det=-1.000000, tau=6.000000 [SM table=14.6719], h_err=1.8e-15 | non-geom (signs=[-1, 1, 0, -1])
+
+  Run 'FFF' (found 1 non-real Markov fixed-point orbit(s)):
+    eigs=(+14.071068+0.0e+00i, -0.071068+0.0e+00i), det=-1.000000, tau=14.000000 [SM table=14.0000], h_err=3.6e-15 | non-geom (signs=[-1, 1, -1])
+
+  Run 'LFLFF' (found 5 non-real Markov fixed-point orbit(s)):
+    eigs=(+10.153697+0.0e+00i, -0.098486+0.0e+00i), det=-1.000000, tau=10.055210 [SM table=57.9957], h_err=3.6e-13 | non-geom (signs=[1, -1, -1, 1, -1])
+    eigs=(+20.845080+0.0e+00i, -0.047973+0.0e+00i), det=-1.000000, tau=20.797107 [SM table=57.9957], h_err=2.5e-13 | non-geom (signs=[-1, 1, -1, -1, 1])
+    eigs=(+16.062258+0.0e+00i, -0.062258+0.0e+00i), det=-1.000000, tau=16.000000 [SM table=57.9957], h_err=3.0e-13 | non-geom (signs=[-1, -1, 1, -1, 1])
+    eigs=(+58.012916+0.0e+00i, -0.017238+0.0e+00i), det=-1.000000, tau=57.995678 [SM table=57.9957], h_err=4.6e-15 | non-geom (signs=[1, 1, -1, -1, 1])
+    eigs=(+20.845080+0.0e+00i, -0.047973+0.0e+00i), det=-1.000000, tau=20.797107 [SM table=57.9957], h_err=8.9e-16 | non-geom (signs=[-1, -1, 1, -1, -1])
+
+  Run 'LR' (found 1 non-real Markov fixed-point orbit(s)):
+    eigs=(+5.828427+0.0e+00i, +0.171573+0.0e+00i), det=+1.000000, tau=5.656854, h_err=1.3e-15 | GEOMETRIC (all shapes same sign!)
+
+  Run 'LLR' (found 1 non-real Markov fixed-point orbit(s)):
+    eigs=(+11.570427+0.0e+00i, +0.086427+0.0e+00i), det=+1.000000, tau=11.484000, h_err=2.1e-15 | GEOMETRIC (all shapes same sign!)
+
+  Run 'LLRR' (found 2 non-real Markov fixed-point orbit(s)):
+    eigs=(+25.274142+0.0e+00i, +0.039566+0.0e+00i), det=+1.000000, tau=25.234576, h_err=1.2e-15 | non-geom (signs=[-1, -1, 1, -1])
+    eigs=(+13.928203+0.0e+00i, +0.071797+0.0e+00i), det=+1.000000, tau=13.856406, h_err=1.8e-15 | non-geom (signs=[0, 0, -1, 0])
+
+  Run 'LLRLRR' (found 5 non-real Markov fixed-point orbit(s)):
+    eigs=(+23.682687+0.0e+00i, +0.042225+0.0e+00i), det=+1.000000, tau=23.640462, h_err=6.7e-16 | non-geom (signs=[-1, 1, -1, 1, -1, -1])
+    eigs=(+23.682687+0.0e+00i, +0.042225+0.0e+00i), det=+1.000000, tau=23.640462, h_err=1.8e-15 | non-geom (signs=[1, -1, 1, -1, 1, 1])
+    eigs=(+45.240445+0.0e+00i, +0.022104+0.0e+00i), det=+1.000000, tau=45.218341, h_err=1.7e-15 | non-geom (signs=[-1, -1, 1, 1, -1, -1])
+    eigs=(+45.240445+0.0e+00i, +0.022104+0.0e+00i), det=+1.000000, tau=45.218341, h_err=1.6e-15 | non-geom (signs=[1, -1, -1, 1, -1, 1])
+    eigs=(+142.228322+0.0e+00i, +0.007031+0.0e+00i), det=+1.000000, tau=142.221291, h_err=1.3e-15 | non-geom (signs=[1, 1, 1, 1, -1, 1])

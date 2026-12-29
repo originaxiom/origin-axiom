@@ -1,0 +1,33 @@
+================================================================================
+PART 1: DIRECT 4D MINKOWSKI TEST OF STEP (d) SIGNS & K-RECURRENCE
+================================================================================
+  Run 'F     ': w_deg=[60.00] | matrix lam=2.41421356 | SM K-rec lam=2.41421356 (err vs matrix=0.00e+00)
+  Run 'LF    ': w_deg=[45.00, 90.00] | matrix lam=5.02733949 | SM K-rec lam=5.02733949 (err vs matrix=3.55e-15)
+  Run 'LLF   ': w_deg=[49.21, 49.21, 119.53] | matrix lam=9.02272054 | SM K-rec lam=9.02272054 (err vs matrix=1.78e-15)
+  Run 'LLLF  ': w_deg=[58.00, 38.67, 58.00, 141.33] | matrix lam=14.73977995 | SM K-rec lam=14.73977995 (err vs matrix=3.02e-14)
+  Run 'FFF   ': w_deg=[60.00, 60.00, 60.00] | matrix lam=14.07106781 | SM K-rec lam=14.07106781 (err vs matrix=3.55e-14)
+  Run 'LFLFF ': w_deg=[45.47, 103.60, 45.47, 65.97, 65.97] | matrix lam=58.01291566 | SM K-rec lam=58.01291566 (err vs matrix=2.27e-13)
+  Run 'LR    ': w_deg=[60.00, 60.00] | matrix lam=5.82842712
+  Run 'LLR   ': w_deg=[41.41, 69.30, 69.30] | matrix lam=11.57042702
+
+  [Step (d) DIRECT 4D CYCLIC EDGE-STAR VERIFICATION (ALL EDGES, ZERO ASSUMED SIGNS!)]:
+    Run 'F     ': ALL 1 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=3, h_err=3.3e-13, eq_err=3.3e-13)
+    Run 'LF    ': ALL 2 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=4, h_err=2.4e-12, eq_err=9.6e-13), e1(life=2, h_err=3.3e-13, eq_err=2.5e-13)
+    Run 'LLF   ': ALL 3 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=2, h_err=5.9e-14, eq_err=5.6e-16), e1(life=5, h_err=1.1e-11, eq_err=5.7e-12), e2(life=2, h_err=2.9e-12, eq_err=1.6e-12)
+    Run 'LLLF  ': ALL 4 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=2, h_err=1.5e-14, eq_err=7.3e-15), e1(life=2, h_err=2.2e-13, eq_err=4.8e-14), e2(life=6, h_err=3.3e-10, eq_err=1.5e-10), e3(life=2, h_err=6.6e-12, eq_err=3.4e-12)
+    Run 'FFF   ': ALL 3 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=3, h_err=2.6e-12, eq_err=1.2e-12), e1(life=3, h_err=7.9e-12, eq_err=2.2e-12), e2(life=3, h_err=1.1e-10, eq_err=3.5e-11)
+    Run 'LFLFF ': ALL 5 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=4, h_err=5.3e-12, eq_err=3.1e-12), e1(life=2, h_err=8.2e-13, eq_err=3.9e-13), e2(life=3, h_err=8.0e-11, eq_err=4.1e-11), e3(life=4, h_err=4.3e-10, eq_err=3.4e-10), e4(life=2, h_err=3.2e-10, eq_err=1.9e-10)
+    Run 'LR    ': ALL 2 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=3, h_err=1.3e-13, eq_err=1.1e-13), e1(life=3, h_err=3.3e-11, eq_err=1.5e-11)
+    Run 'LLR   ': ALL 3 edge-orbits PASS Step (d) 4D cyclic star -> e0(life=3, h_err=7.8e-13, eq_err=2.6e-13), e1(life=4, h_err=1.2e-11, eq_err=9.7e-12), e2(life=2, h_err=1.6e-12, eq_err=4.2e-13)
+
+================================================================================
+PART 2: BLOCK-FREE MATRIX CHECK OF CLOSED FIVE-TICKS F^5 (NO_THIRD_BENDING §2)
+================================================================================
+  Exact M_5 = F(2,10) holonomy: phi=1.762959814715 (101.010157 deg), rel_err=5.24e-14
+  Exact commutator trace: tr([A, B]) = -4.236067977500 == -(2 + sqrt(5)) (diff=2.66e-15)
+  Direct group cohomology: dim H^1(M_5; R^{3,1}) = 2 (dim Z^1=6, dim B^1=4)
+  4D H^1(F_2; V) on h=+1 2D subspace: T=F^5 eigs = [np.float64(1.0), np.float64(1.0)], tr(T^2) = 2.000000
+  4D H^1(F_2; V) on h=-1 2D subspace: T=F^5 eigs = [np.float64(40.385441), np.float64(-0.024761)], tr(T^2) = 1630.984472
+  Axis-end block check: alternating w0=29.010157 deg, w1=173.010157 deg -> tr(T^2) = 1630.984472 (matches block-free 1630.984473 to < 1e-6!)
+
+ALL M187 STEP (d) & CLOSED FIVE-TICKS VERIFICATIONS COMPLETE.
