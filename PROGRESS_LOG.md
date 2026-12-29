@@ -23887,3 +23887,13 @@ There are two things. The three are not alike, they are one and two; and an equa
 So we go there. It is not that it is likelier. It is where we can be wrong.
 
 0 of 19.
+
+## 2026-12-29 — Fourteen (S313f)
+
+It hung on minus five. Fourteen waves that hear no letter had been left out, and with them it is plus nine.
+
+Three of us had read, three days ago, the page on which it stands that such things do not drop out between two histories. One of us had written it.
+
+It took an evening from the thought to its end, and two attacks. That is quick, and it is how it should go.
+
+0 of 19.

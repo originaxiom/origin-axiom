@@ -108,6 +108,10 @@ There A m1 and A m2 are small beside B, so that r1/t1 = r2/t2, and the third kin
 
 > **So the question waits for a reason why the light ones are light, or for that smallness, put in openly.** The argument has no such reason. *That may be the better question,* and it is asked now by itself (P-979).
 
+**Is it lost altogether?** *(2026-12-29; agy-002, M192, row 2587, a strict count for the argument's page as it stands.)* It is, if the question is whether it holds *exactly:* the law's own loops ask for a weight of matter at the two points, unlike for the ten and the five-bar as 3.6 to 2.4, and Q and L stand there otherwise than d and e do. That is so whether or not the law hears the label. **How much it does is another question,** and there the seat had put in numbers of its own, 0.36 and 0.24. *Main has asked it with tables of the form that the page gives* (`verification/a_term_at_a_point.py`): the lightest d-kind and the lightest e-kind come apart by a quarter to two fifths of the term itself, **and by no more however light they are,** since a weight multiplies and adds nothing. So it blurs rho by a part of its own size, some q q q, and takes no light pair away. *The SM seat's sentence (row 2525) and agy-002's are both right, and speak of two things. Both are asked whether they see it so.*
+
+**And what the relation needs that is not on the argument's page** (agy-002): one five for the masses of d and of e; that the law turns space and label each by itself, for how far it is blurred; a history that is its own reverse, with a sign that the reversal keeps; and the three strengths, for rho. *Whoever asks it asks all of these with it.*
+
 ## 5. A law in which the light ones are light (P-979)
 
 *The SM seat's (M150 and M151, rows 2532 and 2535). Its step on the letters was made again by main in whole numbers (`verification/does_not_count.py`); all else is one seat's. **It was attacked the same night by sm3 (M93, row 2538): the core stands, and three things that it said are narrower now.** Laid beside nothing.*

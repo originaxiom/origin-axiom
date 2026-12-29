@@ -16,7 +16,9 @@
  "rests_on_seat": [],
  "cites_seat": [
   "the SM seat: with a sign on two letters, or none, cost has a floor among all odd histories closed without an axis, and with a sign on four none (row 2470)",
-  "agy-002: the heads weighed as a loop weighs them (row 2568)"
+  "agy-002: the heads weighed as a loop weighs them (row 2568)",
+  "sm3: with gravity's own waves neither two letters nor four have a floor (M104, row 2583)",
+  "the SM seat: the same on its own shapes (M161, row 2584)"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -27,22 +29,22 @@
   "reach": "class",
   "hypotheses": "one loop, everything without mass, a fixed curving, gravity left out; section 3 puts in that a parting has to have a floor among histories"
  },
- "claim_one_line": "THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right, and twice more had been taken from them than they say; along ever longer rows of one add the worth at one loop of a curved history goes to that of one ring, which is dear without end if no letter carries a minus or two do, and cheap without end if four do, for any matter from half a family to twenty, so that among histories cost has a floor with two and none with four; on 71 curved histories of three ticks, the same by two programs, four is the cheapest on 88 of 93 signs and gets better with every row, and of the two that have a floor two is the cheaper on 84; so if a parting has to have a floor among histories the page's sign on two letters is the only one left, where the page had said that nobody can say why two and not four; against it, and computed: with a shortest length of a tenth of the history's curving or more four has a floor as well and is the cheapest, or the undivided force is, and two never; attacked by nobody else, no line has gone, and 0 of 19.",
+ "claim_one_line": "THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been shown of endless rows and not of a stretch whose ends are joined; a reason by cost why two letters carry the minus and not four was tried and has fallen the same day (sm3, M104; the SM seat): along ever longer rows the worth at one loop of force and matter alone is dear without end with no minus or two and cheap without end with four, but gravity's own waves count fourteen on every round and do not drop out between two histories, and with them two has no floor either and only the undivided force has one; on 71 curved histories, the same by two programs, two letters are the cheapest nowhere, with or without a shortest length; no line has gone, and 0 of 19.",
  "weave_or_thread": "weave (no history picked)",
  "labels": [
   {
    "label": "FORCED",
    "of": "that with a minus on four of five letters cost has no floor along ever longer rows, and with a minus on two it has",
-   "scope": "one loop, a fixed curving, rows whose ring hears the sign, matter from half a family to twenty",
+   "scope": "one loop, force and matter alone, gravity left out, a fixed curving, rows whose ring hears the sign",
    "by": "section 2 and B2122's theorem",
    "for": "any comparable object"
   },
   {
    "label": "OTHER",
-   "of": "that line 14 is then no choice",
+   "of": "that line 14 is then no choice: fallen",
    "scope": "docs/THE_ARGUMENT.md as it stands on this day",
    "by": "section 3",
-   "why": "it puts in that a world has to have a floor among histories, and has been attacked by nobody"
+   "why": "gravity's own waves were left out (sm3, M104)"
   }
  ]
 }

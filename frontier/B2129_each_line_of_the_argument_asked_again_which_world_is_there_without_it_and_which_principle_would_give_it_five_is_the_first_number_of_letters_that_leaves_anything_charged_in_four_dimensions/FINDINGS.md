@@ -83,7 +83,7 @@ In each the opposite is what undoes: the turned way back, the phase that takes a
 | 10, a direction | | | **no: one family** | | no: without end | yes |
 | 11, one half | | **yes** | yes | | no: six | |
 | 13, a sign | | the sign, *not that there is one* | **no: none** | | yes, *and more than one* | yes |
-| 14, two letters | *perhaps: with four there is no floor among histories, if there is no shortest length (B2131)* | | | **yes** | | |
+| 14, two letters | *(a reason by cost was tried and fell: B2131)* | | | **yes** | | |
 
 **What is to be seen in it.** *No principle gives all.* The first two are the best: *not cancel* speaks for six lines and against none, but see section 2; *own opposite* for three and against one. *The first that is not empty* gives the five and would give one family and no parting. *As even as can be* gives one thing, and what goes round the history does not follow it (B2113). **Nothing at all speaks for: letters that anticommute, one force, nothing else, and that the lengths stand still.** *[Too wide, seen within hours: it meant, none of these six, tried by one hand in an hour. The web seat's sentence speaks for one force, and it has since given a reason why letters anticommute, at the price of four small things, one of which is a choice: that a rule speaks of two letters at a time (A187, row 2575).]*
 

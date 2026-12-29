@@ -49,3 +49,11 @@ def test_a_letter_that_is_added_or_taken_without_counting_joins_two_alike():
     q = pathlib.Path(__file__).resolve().parent / "does_not_count.py"; s4 = importlib.util.spec_from_file_location(q.stem, q); w = importlib.util.module_from_spec(s4); s4.loader.exec_module(w)
     assert len(w.law("plain")) == 10 and all(map(w.alike, w.law("plain"))) and not any(map(w.alike, w.law("counts")))
     for a, b in ((2, 2), (2, 4), (0, 4)): assert w.split("plain", a, b) and all(w.split("plain", a, b))
+
+
+def test_a_term_at_a_point():
+    """a weight at a point multiplies: the lightest pair comes apart by a part of the term, the same for a lightest of 1e-2 and of 1e-5"""
+    import pathlib, re, subprocess, sys
+    here = pathlib.Path(__file__).resolve().parent; r = subprocess.run([sys.executable, "-B", str(here / "a_term_at_a_point.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0
+    got = [[float(x) for x in re.findall(r": (\d\.\de-\d\d)", l)] for l in r.stdout.splitlines() if l.strip().startswith("term")]; assert len(got) == 6 and all(len(g) == 4 for g in got)
+    for eps, g in zip((1e-1, 1e-2, 1e-3) * 2, got): assert all(.1 * eps < x < .7 * eps for x in g), (eps, g)

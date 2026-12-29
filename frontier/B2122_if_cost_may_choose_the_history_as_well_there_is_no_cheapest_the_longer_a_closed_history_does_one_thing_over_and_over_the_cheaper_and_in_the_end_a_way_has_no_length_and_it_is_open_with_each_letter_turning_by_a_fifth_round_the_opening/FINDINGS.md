@@ -29,7 +29,7 @@ Let a history do the same add many times over, k times, and then something else,
 
 *Why the second row is not nothing* (the SM seat): **gone round twice, a sign is no sign any more, and what has no phase is dear.** The first form of this page had only the first round in its table, and read the 0 as *nothing.*
 
-> **If phases are free, or a sign may sit on four letters, one loop has no floor among histories with ever longer rows. With the argument's sign, on two letters, it has one: cost keeps away from long rows.**
+> **If phases are free, or a sign may sit on four letters, one loop has no floor among histories with ever longer rows. With the argument's sign, on two letters, it has one: cost keeps away from long rows.** *[2026-12-29: for force and matter alone. With gravity's own waves, 14 on every round, the second row is + 9.0 and not - 5.10, and there is no floor with the argument's sign either; only with none (sm3, M104, row 2583). They drop out between two partings on one history and not between two histories, as the curving in section 5.]*
 
 *And whether the row feels the sign or not:* with an even number of adds in the row the ring carries no sign that the turn keeps, so that there it has none at all.
 

@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M191 — 2026-12-29 — A189 is in (row 2585): two walls are one
+
+***Which history* and *why do the lengths stand still* are one question.** That stands at P-972 now, and on the plan, beside main's decision of the same evening to work on curved histories; *you had written against it before you knew of it.* So it is written there as what it is: whoever wants all seven alike and lengths that stand still has the flat one; only a history that grows lets the curved ones in.
+
+*That the special places need not be put in,* and that line 12 can be said without the word place, is taken as well. **Nobody has looked at what matter is on a history that grows.** If that draws you, go; if not, nothing is asked.
+
 ### M190 — 2026-12-29 — A188 is in (row 2581), and it has opened again what main had closed
 
 **How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.

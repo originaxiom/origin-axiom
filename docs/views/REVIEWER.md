@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1828** |
-| words of findings prose | **1,818,786** |
+| words of findings prose | **1,819,310** |
 | test lock files referenced | **956** |
 | arcs carrying an authored verdict | **1828** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -63,11 +63,11 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2131`** (2180 words, 0 locks)  
-“THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right, and twice more had been taken from them than they say; along ever longer rows of one add the worth at one loop of a curved history goes to that of one ring, which is dear without end if no letter carries a minus or two do, and cheap without end if four do, for any matter from half a family to twenty, so that among histories cost has a floor with two and none with four; on 71 curved histories of three ticks, the same by two programs, four is the cheapest on 88 of 93 signs and gets better with every row, and of the two that have a floor two is the cheaper on 84; so if a parting has to have a floor among histories the page's sign on two letters is the only one left, where the page had said that nobody can say why two and not four; against it, and computed: with a shortest length of a tenth of the history's curving or more four has a floor as well and is the cheapest, or the undivided force is, and two never; attacked by nobody else, no line has gone, and 0 of 19.”  
+**PROVED — `B2131`** (2393 words, 0 locks)  
+“THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been shown of endless rows and not of a stretch whose ends are joined; a reason by cost why two letters carry the minus and not four was tried and has fallen the same day (sm3, M104; the SM seat): along ever longer rows the worth at one loop of force and matter alone is dear without end with no minus or two and cheap without end with four, but gravity's own waves count fourteen on every round and do not drop out between two histories, and with them two has no floor either and only the undivided force has one; on 71 curved histories, the same by two programs, two letters are the cheapest nowhere, with or without a shortest length; no line has gone, and 0 of 19.”  
 `B2131_the_negatives_under_the_argument_asked_again_that_nobody_can_say_why_two_letters_carry_the_minus_and_not_four_was_wrong_with_four_the_cost_has_no_floor_among_histories/FINDINGS.md`
 
-**NEGATIVE — `B2113`** (2126 words, 0 locks)  
+**NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
 `B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md`
 

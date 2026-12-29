@@ -119,19 +119,19 @@ and the five close together; and there three versions have a hand. Room for thre
 | … OPEN | 50 |
 | … RETRACTED | 13 |
 | register points | 987 |
-| … “QUEUED” | 279 |
+| … “QUEUED” | 278 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 662 |
+| … “DONE” | 663 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2582 |
+| harvest rows (the last number) | 2588 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right, and twice more had been taken from them than they say; along ever longer rows of one add the worth at one loop…” |
+| B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been…” |
 | B2130 | PROVED | “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT, AND BROKEN WITHIN HOURS (data-free; the sentence was the web seat's, the reading main's; attacked by sm3, M103,…” |
 | B2129 | PROVED | “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one h…” |
 | B2128 | PROVED | “WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free; corrected on its first day by the web seat, row 2565): for matter in the products of an even number of five lett…” |
@@ -148,11 +148,10 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 136)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 135)
 
 - **P-987** (LEAD, 2026-12-29) — “AFTER THE STRONG FORCE HAS DONE ITS WORK, IS THREE AND TWO THE ONLY PARTING THAT LEAVES ANYTHING THAT SHINES? (agy-002, row 2582; the charges made again by main, B2129, `two_checks.py`.) With four le…”
 - **P-986** (LEAD, 2026-12-29) — “THE NEGATIVES ARE GONE THROUGH, THOSE OF THE ARGUMENT FIRST (the author; B2131.) Five questions to each: run again? against what did it lose, and can that be there? what was put in, and is that deriv…”
-- **P-985** (LEAD, 2026-12-29) — “TWO LETTERS AND NOT FOUR, SINCE FOUR HAVE NO FLOOR? (B2131, section 2; the SM seat's theorem, row 2470.) With a minus on four of the five letters a history gets cheaper without end as a row grows, wi…”
 - **P-984** (LEAD, 2026-12-29) — “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS: ONE SENTENCE UNDER SEVERAL LINES? (the web seat, row 2570; B2130.) Said of letters it gives the force, that it does not count th…”
 - **P-983** (LEAD, 2026-12-29) — “SIX FAMILIES, AND THREE OF THEM GO (the author; B2129, section 2.) With all products of the letters there are six families of one hand. No weight as we know it takes any away; but four states of a fa…”
 - **P-982** (LEAD, 2026-12-29) — “IS WHAT UNDOES A THING THE THING ITSELF? (B2129, section 3.) Three lines of the argument may say one thing: matter is its own opposite (11), the turn is its own opposite (8), the phase on the records…”
@@ -190,9 +189,11 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
+- **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
 
 ## The last landings (CHANGELOG)
 
+- “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
 - “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
 - “S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
 - “S313d THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (B2131; B2086, B2113, B2122, B2129; P-978, P-985, P-986) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
 - “S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)”
 - “S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)”
-- “S312y, SECOND HALF: WHAT IS LEFT DOES NOT CANCEL (B2128; P-977) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S313e).** **The work is set in order again, at the author's word** (docs/THE_PLAN.md, section 5): counting is over, thirteen beside nine; the strength goes to what we say and the plain theory does not, *on curved histories with the label a direction.* Four fronts: the relation (sm2, M85; the SM seat, M162), what the strong force leaves (P-987; agy-002; agy-exp, M160), the negatives (the builder, M217; the closed line, M27), and nothing asked (the web seat, agy). **One and two has stood a cold attack** (agy-002, row 2577), but on curved histories only. *Six families to three: no force that a history has does it* (agy-exp, row 2579). P-984 is open again for one thing (the…”
+“LATEST (2026-12-29, S313f).** **The reason for two letters and not four has fallen** (P-985; sm3, M104, row 2583; the SM seat, against its own page, row 2584): gravity's own waves had been left out. *Nobody can say, as before.* **The relation among the masses is not exact on the argument's page** (agy-002, strict, row 2587) and needs four things that are not there; how much is lost is a part of the term at the points, however light the lightest is (main, B2126, section 4; both seats asked). *Which history and why the lengths stand still are one question* (the web seat, row 2585). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

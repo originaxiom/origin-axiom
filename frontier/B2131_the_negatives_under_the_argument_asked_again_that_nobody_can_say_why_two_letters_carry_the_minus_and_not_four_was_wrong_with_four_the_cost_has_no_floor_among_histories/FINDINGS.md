@@ -1,4 +1,6 @@
-# B2131 — The negatives under the argument, asked again: that nobody can say why two letters carry the minus and not four said too much; with four the cost has no floor among histories, as long as there is no shortest length
+# B2131 — The negatives under the argument, asked again: that nobody can say why two letters carry the minus and not four stands after all; a reason by cost was tried, and gravity's own waves take it away
+
+> **SECTIONS 2 AND 3 HAVE FALLEN, ON THE DAY ON WHICH THEY WERE WRITTEN** (sm3, M104, row 2583; the SM seat, M161, row 2584, against its own page, once it had read sm3's). *Gravity's own waves are left out in them.* They hear no letter and count 14 on every round; between two partings on one history they drop out, **and between two histories they do not,** just as the curving does not. With them the ring is worth - 639 with no minus, **+ 9.0 with two** and + 49 with four (by hand here as well): *with two there is no floor either, and only the undivided force has one.* So line 14 has no reason from here, **and the old sentence was right: nobody can say.** The sums of force and matter stand, and one thing that they showed: with a minus on two letters force and matter are both silent on the odd rounds, *so that such a history is ruled by what is neutral.* **And line 3 speaks for a shortest length by itself:** the strength of a force in seven dimensions is a length cubed (both seats, each alone). *Sections 1, 4 and 5 stand, but for what they take from here.*
 
 **Verdict: PROVED** for the sums of section 2 (by main; B2122's own, and the SM seat's theorem, row 2470, which main has followed and not made again) and **computed** for 71 histories, the same as the SM seat's on every one, by a program of main's own; **a draft** for what is made of it, *which nobody has attacked.* Data-free. No history is picked. **0 of 19.**
 
@@ -19,7 +21,7 @@ The author, on 2026-12-29, on being told that an idea had ended: *was it done pr
 | **B2059,** matter is not the forces' own | the same; the three lines followed again by main | against nothing: a theorem for every group | no; its own page names what it leaves out | **stands** |
 | **B2066,** on three ticks energy does not choose the parting | the same | against the undivided force, which is a sound world | in the argument, yes: *a sign cannot slide,* so that dearer is no reason against | **stands, and says less than was made of it** |
 | **B2086,** none of the nineteen can come out | the same | - | **yes: it was shown for a parting by a half-turn,** and the argument quotes it, where the parting is a sign on the records | **quoted for the wrong page;** B2087, section 5, has the count for this one |
-| **B2113,** what goes round never speaks for three and two | the same | **on eight of thirteen histories against four letters and one: section 2** | yes: *has one reason against it* | **its sums stand; the conclusion on line 14 falls** |
+| **B2113,** what goes round never speaks for three and two | the same | **on eight of thirteen histories against four letters and one: section 2** | yes: *has one reason against it* | **its sums stand; the conclusion on line 14 had been taken for fallen, *and stands: see above* |
 
 *35 tests, all as they were.* **So in none of the four was a sum wrong.** What was wrong, twice, was what had been taken from it.
 

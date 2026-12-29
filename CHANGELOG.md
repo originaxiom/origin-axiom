@@ -1,5 +1,11 @@
 # Changelog
 
+## S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)
+
+- **B2131, sections 2 and 3, have fallen** (sm3, M104; the SM seat, M161): gravity's own waves do not drop out between two histories. P-985 is done. The argument, the plan, P-978, B2113, B2122 and B2129 mended.
+- **B2126, section 4:** the long relation is not exact on the argument's page (agy-002, M192), and how much a weight at the special points does (`a_term_at_a_point.py`).
+- Rows 2583 to 2588. Notes M106 (sm3), M163 (the SM seat), M86 (sm2), M194 (agy-002), M191 (the web seat).
+
 ## S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)
 
 - **docs/THE_PLAN.md, section 5:** four fronts with who builds, who attacks and what ends it. The second path has gone to its end.

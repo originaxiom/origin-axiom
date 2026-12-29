@@ -14,6 +14,11 @@ def test_the_ring_by_hand():
     z = sum(n**-7. for n in range(1, 60)); assert 5 * 24 - 24 * 32 == -648 and abs(-648 * z / 128 + 5.10) < .01 and abs(40 * z * 127 / 128 - 648 * z / 128 - 34.9) < .05
 
 
+def test_gravitys_waves():
+    """sm3's: 14 more on every round. odd rounds 14 with two letters, 54 with four; even rounds - 634"""
+    z = sum(n**-7. for n in range(1, 60)); ring = lambda odd: z * (odd * 127 / 128 - 634 / 128); assert abs(ring(14) - 9.01) < .01 and abs(ring(54) - 49.03) < .02 and abs(ring(-634) + 639.3) < .1 and 7 * 4 // 2 == 14 and "SECTIONS 2 AND 3 HAVE FALLEN" in PAGE
+
+
 def test_the_seats_list():
     first = lambda r: min(r[i:] + r[:i] for i in range(len(r)) if r[i - 1] == "F"); seat, mine = {}, {}
     for l in (HERE / "the_seats_71.txt").read_text(encoding="utf-8").splitlines():

@@ -1,0 +1,9 @@
+how far the lightest d-kind and the lightest e-kind come apart, as a share of themselves (middle of 400 draws); the term's size beside matter's own weight, and how light the lightest is beside the heavy row
+a weight that joins only like with like at the point
+   term 1e-01: lightest 1e-02: 2.4e-02  lightest 1e-03: 2.3e-02  lightest 1e-04: 2.5e-02  lightest 1e-05: 2.6e-02
+   term 1e-02: lightest 1e-02: 3.8e-03  lightest 1e-03: 3.3e-03  lightest 1e-04: 3.5e-03  lightest 1e-05: 3.5e-03
+   term 1e-03: lightest 1e-02: 4.1e-04  lightest 1e-03: 3.5e-04  lightest 1e-04: 3.7e-04  lightest 1e-05: 4.0e-04
+any weight at all
+   term 1e-01: lightest 1e-02: 2.5e-02  lightest 1e-03: 2.7e-02  lightest 1e-04: 2.3e-02  lightest 1e-05: 2.1e-02
+   term 1e-02: lightest 1e-02: 3.8e-03  lightest 1e-03: 3.6e-03  lightest 1e-04: 3.6e-03  lightest 1e-05: 3.7e-03
+   term 1e-03: lightest 1e-02: 4.0e-04  lightest 1e-03: 3.8e-04  lightest 1e-04: 3.8e-04  lightest 1e-05: 4.0e-04
