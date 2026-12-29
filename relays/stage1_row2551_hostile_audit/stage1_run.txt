@@ -1,0 +1,72 @@
+================================================================================================
+STAGE 1 PART 1: EXACT CLOSED HYPERBOLIC FIBONACCI MANIFOLDS M_5, M_7, M_9 (ALL s = 1..4)
+================================================================================================
+
+  === Closed Hyperbolic Odd Manifold M_5 = F(2, 10) [phi=1.762960, m=1, ||L_F^10-I||=1.02e-14] ===
+    [untwisted (1,1)]:
+      s=1 (dimV= 1): dimH0=1, dimH1(M_5)= 0, T^* eigs (+1,-1)=( 0, 0), Tr(T^*|H^1)= +0 [MATCH!] (VL pairs=0)
+      s=2 (dimV= 4): dimH0=0, dimH1(M_5)= 2, T^* eigs (+1,-1)=( 2, 0), Tr(T^*|H^1)= +2 [MATCH!] (VL pairs=0)
+      s=3 (dimV= 9): dimH0=0, dimH1(M_5)= 3, T^* eigs (+1,-1)=( 0, 3), Tr(T^*|H^1)= -3 [MATCH!] (VL pairs=0)
+      s=4 (dimV=16): dimH0=0, dimH1(M_5)= 4, T^* eigs (+1,-1)=( 4, 0), Tr(T^*|H^1)= +4 [MATCH!] (VL pairs=0)
+
+  === Closed Hyperbolic Odd Manifold M_7 = F(2, 14) [phi=1.446990, m=1, ||L_F^14-I||=8.44e-15] ===
+    [untwisted (1,1)]:
+      s=1 (dimV= 1): dimH0=1, dimH1(M_7)= 0, T^* eigs (+1,-1)=( 0, 0), Tr(T^*|H^1)= +0 [MATCH!] (VL pairs=0)
+      s=2 (dimV= 4): dimH0=0, dimH1(M_7)= 2, T^* eigs (+1,-1)=( 2, 0), Tr(T^*|H^1)= +2 [MATCH!] (VL pairs=0)
+      s=3 (dimV= 9): dimH0=0, dimH1(M_7)= 3, T^* eigs (+1,-1)=( 0, 3), Tr(T^*|H^1)= -3 [MATCH!] (VL pairs=0)
+      s=4 (dimV=16): dimH0=0, dimH1(M_7)= 4, T^* eigs (+1,-1)=( 4, 0), Tr(T^*|H^1)= +4 [MATCH!] (VL pairs=0)
+
+  === Closed Hyperbolic Odd Manifold M_9 = F(2, 18) [phi=1.301509, m=1, ||L_F^18-I||=1.34e-13] ===
+    [untwisted (1,1)]:
+      s=1 (dimV= 1): dimH0=1, dimH1(M_9)= 0, T^* eigs (+1,-1)=( 0, 0), Tr(T^*|H^1)= +0 [MATCH!] (VL pairs=0)
+      s=2 (dimV= 4): dimH0=0, dimH1(M_9)= 2, T^* eigs (+1,-1)=( 2, 0), Tr(T^*|H^1)= +2 [MATCH!] (VL pairs=0)
+      s=3 (dimV= 9): dimH0=0, dimH1(M_9)= 3, T^* eigs (+1,-1)=( 0, 3), Tr(T^*|H^1)= -3 [MATCH!] (VL pairs=0)
+      s=4 (dimV=16): dimH0=0, dimH1(M_9)= 4, T^* eigs (+1,-1)=( 4, 0), Tr(T^*|H^1)= +4 [MATCH!] (VL pairs=0)
+    [Z_2 sign (-1,1)]:
+      s=1 (dimV= 1): dimH0=0, dimH1(M_9)= 1, T^* eigs (+1,-1)=( 0, 1), Tr(T^*|H^1)= -1 [MATCH!] (VL pairs=0)
+      s=2 (dimV= 4): dimH0=0, dimH1(M_9)= 2, T^* eigs (+1,-1)=( 2, 0), Tr(T^*|H^1)= +2 [MATCH!] (VL pairs=0)
+      s=3 (dimV= 9): dimH0=0, dimH1(M_9)= 3, T^* eigs (+1,-1)=( 0, 3), Tr(T^*|H^1)= -3 [MATCH!] (VL pairs=0)
+      s=4 (dimV=16): dimH0=0, dimH1(M_9)= 4, T^* eigs (+1,-1)=( 4, 0), Tr(T^*|H^1)= +4 [MATCH!] (VL pairs=0)
+    [Z_2 sign (1,-1)]:
+      s=1 (dimV= 1): dimH0=0, dimH1(M_9)= 1, T^* eigs (+1,-1)=( 0, 1), Tr(T^*|H^1)= -1 [MATCH!] (VL pairs=0)
+      s=2 (dimV= 4): dimH0=0, dimH1(M_9)= 2, T^* eigs (+1,-1)=( 2, 0), Tr(T^*|H^1)= +2 [MATCH!] (VL pairs=0)
+      s=3 (dimV= 9): dimH0=0, dimH1(M_9)= 3, T^* eigs (+1,-1)=( 0, 3), Tr(T^*|H^1)= -3 [MATCH!] (VL pairs=0)
+      s=4 (dimV=16): dimH0=0, dimH1(M_9)= 4, T^* eigs (+1,-1)=( 4, 0), Tr(T^*|H^1)= +4 [MATCH!] (VL pairs=0)
+    [Z_2 sign (-1,-1)]:
+      s=1 (dimV= 1): dimH0=0, dimH1(M_9)= 1, T^* eigs (+1,-1)=( 0, 1), Tr(T^*|H^1)= -1 [MATCH!] (VL pairs=0)
+      s=2 (dimV= 4): dimH0=0, dimH1(M_9)= 2, T^* eigs (+1,-1)=( 2, 0), Tr(T^*|H^1)= +2 [MATCH!] (VL pairs=0)
+      s=3 (dimV= 9): dimH0=0, dimH1(M_9)= 3, T^* eigs (+1,-1)=( 0, 3), Tr(T^*|H^1)= -3 [MATCH!] (VL pairs=0)
+      s=4 (dimV=16): dimH0=0, dimH1(M_9)= 4, T^* eigs (+1,-1)=( 4, 0), Tr(T^*|H^1)= +4 [MATCH!] (VL pairs=0)
+
+================================================================================================
+STAGE 1 PART 2: NEGATIVE CONTROLS (NC1, NC2, NC3-FLAT Pbca, NC4-ANISOTROPIC MIXING)
+================================================================================================
+  [NC1 — Opposite fixed-point signs (p1:+1, p2:-1)]: Lefschetz trace = Tr(P) - Tr(P) == 0 identically for all s=1..4!
+  [NC2 — Orientable even involution (det=+1)]: Poincare duality gives Tr(H^2)=+Tr(H^1) => alternating Lefschetz cancels identically!
+  [NC3 — Flat 3-ticks Pbca (zero curvature, holonomy V_4)]:
+    Pbca (untwisted ) s=1: dimH0=1 (TrP=+1), dimH1= 0 (TrP=+0 vs hyp +0) -> matches
+    Pbca (untwisted ) s=2: dimH0=1 (TrP=+1), dimH1= 3 (TrP=+3 vs hyp +2) -> BREAKS hyperbolic H^1=s (H^0 != 0 steals trace!)
+    Pbca (untwisted ) s=3: dimH0=3 (TrP=+3), dimH1= 6 (TrP=+0 vs hyp -3) -> BREAKS hyperbolic H^1=s (H^0 != 0 steals trace!)
+    Pbca (untwisted ) s=4: dimH0=4 (TrP=+2), dimH1=12 (TrP=+6 vs hyp +4) -> BREAKS hyperbolic H^1=s (H^0 != 0 steals trace!)
+    Pbca (Z_2 sign x) s=1: dimH0=0 (TrP=+0), dimH1= 1 (TrP=-1 vs hyp -1) -> matches
+    Pbca (Z_2 sign x) s=2: dimH0=1 (TrP=-1), dimH1= 3 (TrP=+1 vs hyp +2) -> BREAKS hyperbolic H^1=s (H^0 != 0 steals trace!)
+    Pbca (Z_2 sign x) s=3: dimH0=2 (TrP=+0), dimH1= 7 (TrP=-3 vs hyp -3) -> matches
+    Pbca (Z_2 sign x) s=4: dimH0=4 (TrP=-2), dimH1=12 (TrP=+2 vs hyp +4) -> BREAKS hyperbolic H^1=s (H^0 != 0 steals trace!)
+
+================================================================================================
+STAGE 1 PART 3: EXACT SPIN-PARITY TABLE, 4D CHIRALITY SIGN CHECK, & M98 §5 NEUTRAL AUDIT
+================================================================================================
+  J = 0: spins {0:1, 1:1} -> 1 family (size/step = 1)
+  J = 1: spins {0:1, 1:2, 2:1} -> sort s=1 (H1 sign -1 * parity -1 = +1 -> 1) + sort s=2 (H1 sign +1 * parity +1 = +1 -> 2) = 3 families of SAME 4D hand!
+  J = 2: spins {1:1, 2:2, 3:1} -> sort s=2 (H1 sign +1 * parity +1 = +1 -> 2) + sort s=3 (H1 sign -1 * parity -1 = +1 -> 3) = 5 families of SAME 4D hand!
+  J = 3: spins {2:1, 3:2, 4:1} -> sort s=3 (H1 sign -1 * parity -1 = +1 -> 3) + sort s=4 (H1 sign +1 * parity +1 = +1 -> 4) = 7 families of SAME 4D hand!
+
+  [AUDIT OF M98 §5 (LIGHT NEUTRAL SEESAW TABLE, 500 RANDOM (B, w, a, c, M0, Mb))]:
+    Exact Type-I seesaw M_light = Y_nu M_R^-1 Y_nu^T matches [[m00, p(Bw)], [p(Bw)^T, k(BB^T)]]: max_err = 5.33e-15 -> STANDS!
+    Negative control (nonzero size-bending entry in M_R): breaks BB^T block by 9.4018e-02 -> CONFIRMED!
+    SHARP SUBTLETY NOTED: M98 §5 has p = c/Mb and k = c^2/Mb, so in fact M_light's 6 entries depend on
+      3 parameters (m00, p, k) — AND notice Y_nu's row w ONLY matches d/e's row w if w_nu is proportional to w_d/w_e!
+      Wait: in M98 §1, 'the step with the bendings: any numbers, UNLIKE for d and e'! So w_nu in M_light is
+      proportional to w_e ONLY IF Y_nu and Y_e share the same step-bending overlap vector w (true for ONE light
+      step wave interacting via one Higgs doublet, since the spatial overlap integral <step | bend_i> is identical
+      up to one overall SU(5)/SM coupling constant!). Checking that spatial-overlap identity explicitly is essential!
