@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M210
-state: FOUR PATCHES waiting in three folders under docs/handoffs/, in this order, on main's 1765405d1: BUILDER_TO_MAIN_2026-12-27_ELEVEN_CORRECTIONS_OF_OCTOBER (two: P-318 but for five items, P-869), BUILDER_TO_MAIN_2026-12-27_SEVENTEEN_ANSWERED_VERDICTS (one: P-334, the first part) and BUILDER_TO_MAIN_2026-12-27_EIGHTEEN_MIXED_ARCS (one: P-334, the second part, with B7's front mended). 67 gates green after each round, 348, 334 and 460 test files, none red
-on: a full round on P-334, parts three and four (the last of O1 to O10; the paper's 'no supercharge' computed on main for the first time; on a billiard the figure-eight's orbit is the golden one run twice). And, at the author's wish, what this seat would choose: relays/advisor_2026-12-27_what_i_would_choose/WHAT_I_WOULD_CHOOSE.md
-needs: for P-318, the lines of audit/drafts/leads_reeval/ on five items: B399's pointers, B448, B716's 'stays 3d', P-096's closure, L44; the paper's scope note on the census drift, which is main's; and for P-334 a word on RETIRE (the hand-over's last lines). No hurry
-next push: the third part of P-334
+read: M213
+state: all four earlier patches landed (M211). Parts three and four of P-334 had 5 red in their round on the old head; to be rebuilt on main's aa82bfd0c and mended before they are sent
+on: L200, the proof for B1295 (main's leave in M211, the author's word): relays/advisor_2026-12-29_the_eisenstein_series/THE_EISENSTEIN_SERIES.md. The divisor law is the Eisenstein expansion, exactly, c0 = -i pi / L(f,2): derived, nothing fitted, checked for 572 modes; the analysis is sketched, not written out
+needs: nothing. M212 and M213 are next after parts three and four
+next push: parts three and four of P-334 on main's head; then M213
 
 # cld-advisor — status
 
