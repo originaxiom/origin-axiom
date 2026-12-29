@@ -1,0 +1,116 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m157_hostile_row2524_full_probe/m157_hostile_row2524.py",
+    "report": "relays/m157_hostile_row2524_full_probe/FINDINGS_ROW2524.md"
+  },
+  "x": {
+    "label": "Digit height a"
+  },
+  "y": {
+    "label": "Normalized diagonal response D_0(a) / (k a)"
+  },
+  "series": [
+    {
+      "name": "Full box B (497 cyclic lists, k=1.0)",
+      "points": [
+        [
+          1,
+          1.9278678788134809
+        ],
+        [
+          2,
+          1.6958449272068221
+        ],
+        [
+          4,
+          1.517838888358117
+        ],
+        [
+          8,
+          1.4079355790755317
+        ],
+        [
+          12,
+          1.3803142325308662
+        ],
+        [
+          16,
+          1.3596502778213129
+        ],
+        [
+          24,
+          1.2885238779636146
+        ],
+        [
+          32,
+          1.2555941173942977
+        ],
+        [
+          48,
+          1.2651169873464587
+        ],
+        [
+          64,
+          1.2876348504226474
+        ],
+        [
+          80,
+          1.3077963213541817
+        ],
+        [
+          100,
+          1.3268746570260128
+        ]
+      ]
+    },
+    {
+      "name": "Pure asymptotic digit operator (H_dig=1000)",
+      "points": [
+        [
+          5,
+          1.3385220898381227
+        ],
+        [
+          10,
+          1.334656940423299
+        ],
+        [
+          20,
+          1.333663410830433
+        ],
+        [
+          40,
+          1.3333953281389328
+        ],
+        [
+          80,
+          1.333183753479157
+        ],
+        [
+          160,
+          1.3319752546183985
+        ],
+        [
+          320,
+          1.3224283401839478
+        ]
+      ]
+    },
+    {
+      "name": "Analytic CHANNEL.md asymptote 4/3",
+      "points": [
+        [
+          1,
+          1.3333333333333333
+        ],
+        [
+          320,
+          1.3333333333333333
+        ]
+      ]
+    }
+  ],
+  "note": "Row 2524 CHANNEL.md hostile audit: D_0(a)/(k a) approaches 4/3 = 1.3333 on both the full cyclic-list equilibrium (before box-cutoff rolloff) and the extended digit-space operator."
+}
