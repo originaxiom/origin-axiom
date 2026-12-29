@@ -81,7 +81,7 @@ The table of d is: size with step, weight U; the row of d, weight a; the block o
 
 ## 4. Against it
 
-1. **The lightest pair can have its weight from two things,** the little count and two differences in the law (X q q). By the first the two are alike, by the second they are not (1.7 on one history). *Both together say nothing.* So the sentence on the lightest pair costs a line: which of the two is larger.
+1. **The lightest pair can have its weight from two things,** the little count and two differences in the law (X q q). By the first the two are alike, by the second they are not (1.7 on one history). *Both together say nothing.* So the sentence on the lightest pair costs a line: which of the two is larger. **(20:21 UTC: answered, relays/sm_M164_P979/REPORT.md. It is the count, by far, and nobody has to put it in: the force makes it at one place out of the two differences. So this objection goes, and the second and the third law of section 3 are one.)**
 2. *That it counts a little is put in,* and why a little nobody can say. It is a small number put in openly, and what going round does then is to leave it small.
 3. The reason under it stands at the price that B2126, section 5, has: that what gives mass does not count is a line, and that the law turns label and space each by itself is another, or a reason with a price (M157, sm3's M98).
 4. That the heaviest and the lightest are alike is what plain SU(5) says of all three. **Ours is the middle pair,** and why only that one is unlike. So a yes on the lightest pair says little for us; a no says much against.

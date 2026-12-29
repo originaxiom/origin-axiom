@@ -1,0 +1,9 @@
+under a change of places: C +1, C with two matrices -1
+so with labels alike (1/2 1/2 or 3/2 3/2 to a one, + 1) and letters that do not count (+ 1): plain term not there, with the force's field there; matter anticommutes, and only - 1 in all is there
+with the letters counted (- 1), labels alike: plain term there
+the force from the field to a leg: -6.000000 times one (rest 0e+00)
+the force across the curving's part: 1.286 times that part, and 0e+00 of a plain term
+in size: y33 = 4.094e-04 g g/a^3 r y = 0.0647 r y X V/a^3 (g g in seven directions; X the strength in four over 4 pi)
+   ten, five-bar (d and e)  kept by the force to 3e-17 | what gives mass with the first less with the second: -1.2000 times the term (rest 4e-16)
+   ten, ten (u)             kept by the force to 6e-17 | what gives mass with the first less with the second: +0.0000 times the term (rest 3e-16)
+   neutral, five-bar        kept by the force to 0e+00 | what gives mass with the first less with the second: +2.4000 times the term (rest 1e-15)

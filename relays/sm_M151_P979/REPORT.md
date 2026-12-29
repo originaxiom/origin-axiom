@@ -44,7 +44,7 @@
 
 1. **The heaviest pair alike,** m3 = l3.
 2. **The second pair by the force once round:** m2 : m3 = X |cd| : |p|, l2 : l3 = X |ce| : |p|, so m2 : l2 = |cd| : |ce|.
-3. **The lightest pair nothing,** to all orders of the force and of what gives mass, *for a law without differences.* With two of them it gets X q q by the force once round (sm3, M93).
+3. **The lightest pair nothing,** to all orders of the force and of what gives mass, *for a law without differences.* *(12-29, 20:21 UTC: with them the force makes a count out of them at one place, and that is larger than what comes next here: relays/sm_M164_P979/REPORT.md.)* With two of them it gets X q q by the force once round (sm3, M93).
 4. **What goes round by the letter fills nothing.** Every chain that does has y(1/2,1/2) in it. *So this hole is closed.*
 
 | history, sign | second over first, over X: d | e | u (THE_THREE_U_KINDS.md) |

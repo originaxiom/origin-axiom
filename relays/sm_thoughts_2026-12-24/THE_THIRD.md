@@ -1,5 +1,7 @@
 # How the third kind gets its mass (the SM seat, 2026-12-28, 04:10 UTC)
 
+**(12-29, 20:21 UTC: for d and e this page has the second largest thing.** *What it leaves out under "What is not in it", 1, the force's own field in the same term, lets the force make y33 at one place, since it feels a ten more than a five-bar; that is larger by the inverse fifth power of the shortest length: relays/sm_M164_P979/REPORT.md. So the lightest d- and e-kind have their weight from there, and are alike on own reverses; m1 : l1 = 1.7 is the ratio of what is small beside it. For the u-kinds the page stands.***)**
+
 *(12-29, 13:53 UTC: the corners on this page are mended, relays/sm_thoughts_2026-12-24/for_the_corner/SIDE_BY_SIDE.md. On L F L F L F F F they are 6.0, 12.9 and 10.5 for d, e and u in the place of 6.3, 13.1 and 10.8, by two hands; on L L F L F F F F they are not known; the others stand there with their errors.)*
 
 *It goes on from sm3's M93, section 4 (d245588de), and gives the number that sm3 had not computed. Expected before any run: THE_THIRD_EXPECT.md, fa045d834. In letters and in the histories' own numbers; no measured number; this seat is not blind for the sentence of B2126 (row 2420). Thought, not banked; nobody has gone through it. 0 of 19.*
