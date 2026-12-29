@@ -1,0 +1,152 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/p980_two_touch_memory_and_backreaction/p980_two_touch_memory.py",
+    "report": "relays/p980_two_touch_memory_and_backreaction/FINDINGS_P980.md"
+  },
+  "x": {
+    "label": "Inter-pulse relaxation delay Delta t"
+  },
+  "y": {
+    "label": "Memory contrast ||x_(1->2) - x_alone2||_2 or excess order commutator"
+  },
+  "series": [
+    {
+      "name": "Modular crowd memory contrast ||x_12 - x_alone2||_2 (decays ~ e^-0.96*dt)",
+      "points": [
+        [
+          0.0,
+          0.17606798187111003
+        ],
+        [
+          0.25,
+          0.13414878348144482
+        ],
+        [
+          0.5,
+          0.10290656646224482
+        ],
+        [
+          1.0,
+          0.0612848565130419
+        ],
+        [
+          1.5,
+          0.03685029398486516
+        ],
+        [
+          2.0,
+          0.02229859633002345
+        ],
+        [
+          3.0,
+          0.008271223196416959
+        ],
+        [
+          4.0,
+          0.003105026574700962
+        ],
+        [
+          6.0,
+          0.0004483737411665522
+        ],
+        [
+          8.0,
+          6.633972150164348e-05
+        ]
+      ]
+    },
+    {
+      "name": "Modular crowd excess order commutator (decays exponentially to 0)",
+      "points": [
+        [
+          0.0,
+          0.22180928706018266
+        ],
+        [
+          0.25,
+          0.16729232576627334
+        ],
+        [
+          0.5,
+          0.12821463832759045
+        ],
+        [
+          1.0,
+          0.07696510919061691
+        ],
+        [
+          1.5,
+          0.04678696791340197
+        ],
+        [
+          2.0,
+          0.028629102551623258
+        ],
+        [
+          3.0,
+          0.010849260099338669
+        ],
+        [
+          4.0,
+          0.004154151143567017
+        ],
+        [
+          6.0,
+          0.0006211119487224407
+        ],
+        [
+          8.0,
+          9.463737573742508e-05
+        ]
+      ]
+    },
+    {
+      "name": "I_2 (k=4 > e) control memory contrast (permanent nonzero memory!)",
+      "points": [
+        [
+          0.0,
+          1.281544897794043
+        ],
+        [
+          0.25,
+          1.2369488325978135
+        ],
+        [
+          0.5,
+          1.2035713589330914
+        ],
+        [
+          1.0,
+          1.1655058800448894
+        ],
+        [
+          1.5,
+          1.1569308525704345
+        ],
+        [
+          2.0,
+          1.1641288060570196
+        ],
+        [
+          3.0,
+          1.1917137448383717
+        ],
+        [
+          4.0,
+          1.2176098938079278
+        ],
+        [
+          6.0,
+          1.252109807336244
+        ],
+        [
+          8.0,
+          1.2700014094883836
+        ]
+      ]
+    }
+  ],
+  "note": "P-980 Test 2C: under reversible birth-death dynamics, the modular crowd exhibits finite-time two-touch memory and order non-commutativity decaying exponentially at rate ~0.96 (compact core), whereas the I_2 (k=4) control locks into permanent memory."
+}

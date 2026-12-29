@@ -1,0 +1,164 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/p980_two_touch_memory_and_backreaction/p980_two_touch_memory.py",
+    "report": "relays/p980_two_touch_memory_and_backreaction/FINDINGS_P980.md"
+  },
+  "x": {
+    "label": "Log cusp separation Delta r = log(H_2 / H_1)"
+  },
+  "y": {
+    "label": "Susceptibility G_12 or 3-point back-reaction vertex Gamma_122"
+  },
+  "series": [
+    {
+      "name": "Box B two-probe propagator <sqrt(x) P f_2, M sqrt(x) P f_1> (H_1=16)",
+      "points": [
+        [
+          -2.0,
+          -0.017451357452284676
+        ],
+        [
+          -1.5,
+          0.01795851236379072
+        ],
+        [
+          -1.0,
+          0.12163493697301943
+        ],
+        [
+          -0.5,
+          0.2703082563272947
+        ],
+        [
+          -0.25,
+          0.32135352478401435
+        ],
+        [
+          0.0,
+          0.3328747710763309
+        ],
+        [
+          0.25,
+          0.3029948625660355
+        ],
+        [
+          0.5,
+          0.24350185007862293
+        ],
+        [
+          1.0,
+          0.10903302783718771
+        ],
+        [
+          1.5,
+          0.03843456182112682
+        ],
+        [
+          2.0,
+          0.014224356009253064
+        ]
+      ]
+    },
+    {
+      "name": "Continuous screened exponential propagator k^-1 <A phi_2, M A phi_1>",
+      "points": [
+        [
+          -2.0,
+          0.00827724265819349
+        ],
+        [
+          -1.5,
+          0.03314231746282317
+        ],
+        [
+          -1.0,
+          0.12321186651238898
+        ],
+        [
+          -0.5,
+          0.263781927868656
+        ],
+        [
+          -0.25,
+          0.31952951964874177
+        ],
+        [
+          0.0,
+          0.3414581662438038
+        ],
+        [
+          0.25,
+          0.31952951965349047
+        ],
+        [
+          0.5,
+          0.2637819278782278
+        ],
+        [
+          1.0,
+          0.12321186653213394
+        ],
+        [
+          1.5,
+          0.033142317493981784
+        ],
+        [
+          2.0,
+          0.008277242702723332
+        ]
+      ]
+    },
+    {
+      "name": "Relative nonlinear 3-point back-reaction Gamma_122 / G_22 (changes sign!)",
+      "points": [
+        [
+          -2.0,
+          -0.008974110850534607
+        ],
+        [
+          -1.5,
+          -0.017907933256213756
+        ],
+        [
+          -1.0,
+          -0.004864284316831866
+        ],
+        [
+          -0.5,
+          0.0711133529054823
+        ],
+        [
+          -0.25,
+          0.11263568728698069
+        ],
+        [
+          0.0,
+          0.14067733408722358
+        ],
+        [
+          0.25,
+          0.14488931459028462
+        ],
+        [
+          0.5,
+          0.12231960833079075
+        ],
+        [
+          1.0,
+          0.060942276755377396
+        ],
+        [
+          1.5,
+          0.036157250412436774
+        ],
+        [
+          2.0,
+          0.021903269415793476
+        ]
+      ]
+    }
+  ],
+  "note": "P-980 Test 2B: holding touch 1 produces a screened exponential linear propagator G_12(Delta r) and a strictly nonzero nonlinear 3-point back-reaction vertex Gamma_122(Delta r) that renormalizes the susceptibility seen by touch 2."
+}

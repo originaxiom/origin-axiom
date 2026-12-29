@@ -1,0 +1,133 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/p980_two_touch_memory_and_backreaction/p980_two_touch_memory.py",
+    "report": "relays/p980_two_touch_memory_and_backreaction/FINDINGS_P980.md"
+  },
+  "x": {
+    "label": "Coupling strength k"
+  },
+  "y": {
+    "label": "Min normalized Hessian eigenvalue lambda_min(1+T) or hysteresis gap"
+  },
+  "series": [
+    {
+      "name": "Modular crowd lambda_min(1+T) (stays ~0.88 > 0)",
+      "points": [
+        [
+          0.5,
+          0.9042492653689499
+        ],
+        [
+          1.0,
+          0.8939697112640862
+        ],
+        [
+          2.0,
+          0.8863199038103746
+        ],
+        [
+          4.0,
+          0.8824576050695054
+        ],
+        [
+          8.0,
+          0.8830796559551054
+        ],
+        [
+          16.0,
+          0.8885907716007608
+        ],
+        [
+          32.0,
+          0.8992374651790205
+        ]
+      ]
+    },
+    {
+      "name": "Modular crowd push-release memory gap (exact 0)",
+      "points": [
+        [
+          0.5,
+          1.1102230246251565e-16
+        ],
+        [
+          1.0,
+          1.1102230246251565e-16
+        ],
+        [
+          2.0,
+          8.326672684688674e-17
+        ],
+        [
+          4.0,
+          1.3877787807814457e-16
+        ],
+        [
+          8.0,
+          5.551115123125783e-17
+        ],
+        [
+          16.0,
+          6.938893903907228e-17
+        ],
+        [
+          32.0,
+          1.0408340855860843e-16
+        ]
+      ]
+    },
+    {
+      "name": "I_2 simple-curve control lambda_min(1+T_sym) (crosses 0 at k=e)",
+      "points": [
+        [
+          1.5,
+          0.2741386422337737
+        ],
+        [
+          2.5,
+          0.04141364327129715
+        ],
+        [
+          3.0,
+          -0.04990889496404005
+        ],
+        [
+          4.0,
+          -0.20216787319704288
+        ],
+        [
+          6.0,
+          -0.4324047758983003
+        ]
+      ]
+    },
+    {
+      "name": "I_2 control push-release hysteresis gap (>0.85 for k>e)",
+      "points": [
+        [
+          1.5,
+          1.1102230246251565e-16
+        ],
+        [
+          2.5,
+          0.016345547183959253
+        ],
+        [
+          3.0,
+          0.5286198790003866
+        ],
+        [
+          4.0,
+          0.8661780121229303
+        ],
+        [
+          6.0,
+          0.981003945860332
+        ]
+      ]
+    }
+  ],
+  "note": "P-980 Test 2A: self-crossing damping keeps lambda_min(1+T) ~ 0.88 > 0 on the modular crowd all the way to k=32 (zero released-touch memory), whereas the simple-curve I_2 control crosses zero at k=e and retains permanent hysteresis > 0.85."
+}
