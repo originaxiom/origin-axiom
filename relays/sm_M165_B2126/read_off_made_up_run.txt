@@ -1,0 +1,15 @@
+X U Y N a = 0.05 0.03 0.02 0 0.4  (made up)
+lightest d over lightest e                                        1.273   from 1.102 to 1.438
+(middle x heaviest) of d over that of e                           0.604   from 0.340 to 1.062
+root of (middle d x middle e) over (heaviest d x heaviest e)      0.767   from 0.442 to 1.288
+heaviest d over heaviest e                                        0.766   from 0.659 to 0.846
+X U Y N a = 0.05 0 0 0 0.4  (made up)
+lightest d over lightest e                                        1.524   from 1.450 to 1.555
+(middle x heaviest) of d over that of e                           0.465   from 0.261 to 0.805
+root of (middle d x middle e) over (heaviest d x heaviest e)      0.440   from 0.254 to 0.734
+heaviest d over heaviest e                                        0.751   from 0.725 to 0.758
+X U Y N a = 0 0.03 0.02 0.01 0.4  (made up)
+lightest d over lightest e                                        0.846   from 0.770 to 0.937
+(middle x heaviest) of d over that of e                           0.936   from 0.861 to 1.026
+root of (middle d x middle e) over (heaviest d x heaviest e)      0.319   from 0.301 to 0.328
+heaviest d over heaviest e                                        1.007   from 0.905 to 1.099
