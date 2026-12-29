@@ -2,6 +2,8 @@
 
 *A thought of my own, at main's word (M99). It closes what M98 had left open. Expectation 8c4af5c94, public before any program; `one_and_two.py`, with its control, on curved histories. No data. Attacked by nobody. 0 of 19.*
 
+> **Narrower since 2026-12-29 (agy-002, row 2577; M105):** *evenly curved* means here evenly curved **and not flat.** On flat three ticks the counts of section 2 fail, since three steps stay the same all the way round.
+
 **In four lines.** Matter's three light families are light **for every law along an evenly curved history, with any number of differences.** There is nothing on the other hand that could answer them. And how many there are of each sort is a whole number that asks for no law: **of the sort s there are s, net.** So the three is one and two: one step, two bendings.
 *Long and short of it: the three light ones need no reason at all; what they weigh does.*
 

@@ -1,5 +1,7 @@
 # At no place can one of several that are alike be told from the others (sm3, M103, hostile, on B2130; 2026-12-29)
 
+> **Corrected in part by M105, the same day.** There is one rule that keeps the letters' 24 and refuses three copies: the web seat's (A188), that new names can turn any mixture into any other and that a phase alone is no new name. And on a *curved* history our label is not refused like the copies: the carrying alone leaves no turning of the label but the common phase. What is said below of three ticks and of the law that does not hear the direction stands.
+
 *Expectation e3780cf42, public before the program. `alike.py`, exact, with its control. Main's programs not opened. No data. Attacked by nobody. 0 of 19.*
 
 **One line each.**

@@ -1,0 +1,27 @@
+1. which set of names takes any mixture to any other, for n things (waves in the set)
+   real         {1: (0, 'lengths', True), 2: (1, 'lengths', np.True_), 3: (3, 'lengths', np.True_), 4: (6, 'lengths', np.True_), 5: (10, 'lengths', np.True_), 6: (15, 'lengths', np.True_)}
+   with phase   {1: (1, 'all', np.False_), 2: (3, 'all but the phase', np.True_), 3: (8, 'all but the phase', np.False_), 4: (10, 'area', np.True_), 5: (24, 'all but the phase', np.False_), 6: (21, 'area', np.True_)}
+   up to phase  {1: (0, 'all but the phase', True), 2: (3, 'all but the phase', np.True_), 3: (8, 'all but the phase', np.False_), 4: (10, 'area', np.True_), 5: (24, 'all but the phase', np.False_), 6: (21, 'area', np.True_)}
+complex, up to a phase, least: 1 asks nothing, 2, 4, 6 pass, 3 and 5 copies do not: True
+the least for five is the 24: True
+   the same choices on both sides:
+     real         least    letters: 10 waves, sums vanish; copies that pass: [1, 2, 3, 4]
+     real         largest  letters: 10 waves, sums vanish; copies that pass: [1, 2, 3, 4]
+     with phase   least    letters: 24 waves, sums vanish; copies that pass: [2, 4]
+     with phase   largest  letters: 25 waves, sums do not; copies that pass: []
+     up to phase  least    letters: 24 waves, sums vanish; copies that pass: [1, 2, 4]
+     up to phase  largest  letters: 24 waves, sums vanish; copies that pass: [1, 2]
+   what gives 24 for the letters, leaves one family free and refuses three: [('up to phase', 'least'), ('up to phase', 'largest')]
+only where a phase is no new name: True
+2. turnings of the label alone that are left (complex; one of them is the common phase)
+   curved evenly, either way      1
+   round                          1
+   three ticks, flat              3
+   one tick, flat, with an axis   3
+   three signs on the records     3
+   plain copies                   9
+on a curved history nothing but the common phase: True
+on three ticks three phases, on plain copies all nine: True
+   curved in one plane only: 3
+the turnings that carry the label add up by themselves: True
+ALL: True
