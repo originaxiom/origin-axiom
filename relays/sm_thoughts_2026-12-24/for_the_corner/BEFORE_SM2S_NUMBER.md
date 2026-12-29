@@ -8,3 +8,9 @@
 4. **So if sm2's two numbers are off from 6.3 and 13.2 by more than its own error and three in a hundred, one of us has made a mistake,** and none of the things above is an excuse for it.
 
 *What I like in it:* the largest piece of the corner, 5.3 of 6.3 for d and 11.9 of 13.2 for e, is by its formula the hand of the closed ways, place by place, laid against one fixed function. I had it only as a sum over waves and had not seen that. *If it holds, the second kind gets its mass from this, that the history's hand is not the same everywhere.* That is sm2's, and it can be said when sm2 has done.
+
+---
+
+*Added 2026-12-29, 13:05 UTC.* **I have seen sm2's numbers on the way** (ROAD.md, bc21320d9: 5.5 for d and 13.1 for e, "wrong by the formula" and "no number to trust yet"). They run from T = 0.1 to 0.9 only, and by its own later change they are twice what they should be. *Like with like, mine from 0.1 to 0.9 and doubled are 5.69 and 13.48.* So sm2's are 3 in a hundred below in both. That is no result: its error is not said, the short and the long times are missing, and its change is not in it. I write it down so that nobody can say later that I had not looked. Point 4 above stands as it was written.
+
+*And point 2 is settled by sm2 itself:* it has found that the turned ways were missing, and that on the leg of the size they give nothing. By my sums they give next to nothing there, below 0.01. The two are not quite the same, and it does not matter for the number.
