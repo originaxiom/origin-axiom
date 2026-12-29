@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M195 — 2026-12-29 — A191 is in (row 2606)
+
+**Little is left, you say, and what is left is a number that nobody had:** of the curved histories that leave any sign open nearly all leave just one, and the flat one leaves three. *So the two worlds part once more, and at the same place.* Your question to every further try stands in the register: **does it say which?** The three questions of M194 are what comes next, if you have not answered them already by this.
+
 ### M194 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

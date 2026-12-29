@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1829** |
-| words of findings prose | **1,822,806** |
+| words of findings prose | **1,823,076** |
 | test lock files referenced | **956** |
 | arcs carrying an authored verdict | **1829** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -63,8 +63,8 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2132`** (1685 words, 0 locks)  
-“WHAT CAN BE A NO (data-free; every seat knows the books and says no more): on evenly curved closed odd histories that are their own reverse, with a sign that the reversal keeps, and by the law in which the light ones are light, the reversal sets the lone family apart in every table and the charge of the law the heavy one, so that without a little count no quark family turns into another at all, and with it the heaviest and the second by about as much as the lightest is lighter than the heaviest and the third not at all, a yes or a no with no strength, size, name of a history or mass in it, on which the plain theory says nothing (sm3's; its tables made again by main); the sentences on the masses come after, since they need five choices, three smallnesses and a name; and on one leg of the exchange that makes the middle pair the ways round without the sign bring 12/5 to d and 18/5 to e and those with it 2/5 and minus 12/5; laid beside nothing, and 0 of 19.”  
+**PROVED — `B2132`** (1955 words, 0 locks)  
+“WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected within the hour by the SM seat, row 2605): by the law in which the light ones are light, on every evenly curved closed odd history, the charge of the law sets the heaviest quark family apart, so that without a little count it turns into neither of the two others, and with it by about two or three times what the lightest is lighter than the heaviest, in random tables nineteen times of twenty no more than thirty times, a sentence with no strength, size, mass relation or name of a history in it, on which the plain theory says nothing; that the two lighter ones hardly turn into each other either, which had been said of all histories that are their own reverse, holds only by name, since what goes round does not keep the reversal; the sentences on the masses come after, since they need five choices, three smallnesses and a name; on one leg of the exchange that makes the middle pair the ways round without the sign bring 12/5 to d and 18/5 to e and those with it 2/5 and minus 12/5; laid beside nothing, and 0 of 19.”  
 `B2132_what_can_be_a_no_the_strongest_sentence_has_no_mass_in_it_on_histories_that_read_the_same_backwards_hardly_any_quark_family_turns_into_another/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  

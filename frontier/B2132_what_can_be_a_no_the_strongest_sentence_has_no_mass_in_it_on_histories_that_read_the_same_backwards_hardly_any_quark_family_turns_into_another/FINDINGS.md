@@ -1,4 +1,8 @@
-# B2132 — What can be a no: the strongest sentence of ours has no mass in it. On histories that read the same backwards, by the law that was to be asked about, hardly any quark family turns into another
+# B2132 — What can be a no: the strongest sentence of ours has no mass in it. By the law that was to be asked about, the heaviest quark family hardly turns into the two others, on every history
+
+> **CORRECTED WITHIN THE HOUR** (the SM seat, row 2605). *Here stood, in the title and in section 1, that on histories which read the same backwards hardly any quark family turns into another, with no name of a history in it.* **The name is in it.** What goes round such a history does not keep the reversal, since the ways that turn space over do not get along with it; so the two lighter families turn into each other by a number of the history, next to nothing on L F L F L F F F (0.06 degrees), *and not nothing on the two others that are computed.* Main had two keepers from two rows and had not asked whether both hold for what goes round, though that was known since the 28th.
+>
+> **What stands on every history hangs on the charge alone: the heaviest family turns into the two others by about the little count,** beside the lightest over the heaviest some two or three times that, and in nineteen draws of twenty no more than thirty times (`the_heaviest_alone.py`). *It needs one line less,* no reversal and no kept sign; how the two lighter ones turn into each other it does not say. **So this is the sentence that comes first now.** The plain theory says nothing here either.
 
 **Verdict: PROVED** given what is put in, for section 1 (sm3's, by two reasons that are on record; its tables made again by main, by tables of its own) and for section 4 (exact); **a list by three hands** for the rest. Data-free. **0 of 19.**
 
@@ -36,7 +40,7 @@ On a history that is its own reverse, with a sign that the reversal keeps, two t
 
 *(`hardly_any_turning.py`; sm3's say the same. A weight at the points multiplies, and does next to nothing here; a term there that adds, of 0.01, makes the second and the third turn by 0.012, sm3. It is asked that what is there at once is the heavier one, for the u-kinds and the d-kinds alike.)*
 
-**It is a yes or a no.** No strength, no size, no name of a history and no rho stands in it, and the plain theory says nothing here: *so a no would be a no to ours alone.* It would end this law on these histories, **and with it the sentences on the masses that were to be asked about,** for they stand on the same two.
+**It is a yes or a no.** No strength, no size and no rho stands in it *(here stood, and no name of a history; see the head of this page),* and the plain theory says nothing here: *so a no would be a no to ours alone.* It would end this law on these histories, **and with it the sentences on the masses that were to be asked about,** for they stand on the same two.
 
 **Two seats have it from two sides.** agy-002, blind, has the lone family apart on every history that reads the same backwards, *and an arrow that vanishes there;* and on histories that are a shorter run done five, seven or nine times it has **all three apart,** with the sign or without (row 2604).
 
@@ -45,7 +49,7 @@ On a history that is its own reverse, with a sign that the reversal keeps, two t
 | the line | |
 |---|---|
 | the history is closed, odd, evenly curved | on the argument's page |
-| it is its own reverse, with a sign that the reversal keeps | **a choice** |
+| it is its own reverse, with a sign that the reversal keeps, *and by name one on which what goes round does not spoil it* | **a choice, and a name;** *not needed for the heaviest family alone* |
 | one five gives mass, with a direction, on the step | **a choice** |
 | the charge is kept but for a little, *by the terms with differences too* | **a choice, and a small number** (sm3; the SM seat, row 2603) |
 | the label has a turning of its own, or is carried by something laid down; or the law begins without what joins unlike kinds | **a choice** |
@@ -85,7 +89,7 @@ Then this law and these histories go together, and what is left is:
 
 ## What stands against it
 
-1. That both keepers hold at once is put together from two rows; on waves nobody has made it.
+1. That both keepers hold at once is put together from two rows; on waves nobody has made it. *[It does not hold for what goes round, but on one history nearly: row 2605.]*
 2. It speaks of histories that read the same backwards. *They are chosen, and for the masses' sake.*
 3. Somebody who knows the books will say that such a sentence is easy to test. *That is why it comes first.*
 

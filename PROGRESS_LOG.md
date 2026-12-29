@@ -23923,3 +23923,11 @@ Two things keep the families apart, each in its own way, and with three there is
 It can be wrong. Everybody here knows whether it is. Nobody says it, until it is written down what would count.
 
 0 of 19.
+
+## 2026-12-29 — What stood was the smaller half (S313j)
+
+It had stood for less than an hour. The one who had shown us the law said: what goes round does not read the same backwards.
+
+What was left is smaller, and says more. It does not ask which history. It says that the heavy one keeps to itself.
+
+0 of 19.

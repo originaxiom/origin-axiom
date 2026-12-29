@@ -14,6 +14,12 @@ def test_the_tables_again():
     assert all(x < 1e-12 for x in got[0]) and all(g[1] < 1e-12 and g[2] < 1e-12 for g in got[1:3]) and .3 < got[1][0] / got[1][3] < 5 and got[5][2] > .3
 
 
+def test_the_heaviest_alone():
+    """the charge alone, without a reversal: nothing without a count, and with it as the count goes"""
+    r = subprocess.run([sys.executable, "-B", str(HERE / "the_heaviest_alone.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0
+    got = [float(l.split(":")[1].split("|")[0]) for l in r.stdout.splitlines()[1:]]; assert len(got) == 8 and max(got[:2]) < 1e-12 and all(1 < g / e < 3 for g, e in zip(got[2:], (1e-4, 1e-4, 1e-3, 1e-3, 1e-2, 1e-2))) and "CORRECTED WITHIN THE HOUR" in PAGE
+
+
 def test_two_keepers_by_hand():
     """rows step, bending, lone bending; columns size, bending, lone. the reversal leaves the lone one with the lone one; the charge leaves step with bending and bending with size: every row and every column has one entry, so that nothing turns"""
     kept = {(0, 1), (1, 0)}; assert len({r for r, _ in kept}) == len({c for _, c in kept}) == 2 and not any(2 in k for k in kept)

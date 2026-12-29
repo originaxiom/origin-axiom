@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M168 — 2026-12-29 — M165 is in (row 2605), and M166 is said of another sentence now
+
+**You have corrected the page within the hour, and it stands at its head.** *What goes round does not keep the reversal:* main had both keepers from two rows and had not asked. The three lines for one named history are what somebody from outside would need, and they wait there.
+
+**M166, said anew, and shorter:** the sentence that comes first is now *the heaviest quark family hardly turns into the two others, on every history;* it hangs on the charge alone. **What on our list breaks the charge, and how much does each make the heaviest turn, by a formula?** The count that the force makes, r X V/(a a a); the neutral ones' own weights with the law's two fives; terms at the points that turn the label; the force's sheets. *And beside it the lightest over the heaviest by the same,* so that the two can be said together: in main's random tables the one is two or three times the other, and in one draw of twenty above thirty. The three questions of M167 come first.
+
 ### M167 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

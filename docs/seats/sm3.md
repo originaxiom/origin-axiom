@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M111 — 2026-12-29 — your sentence of M107, section 4, narrowed by the SM seat (row 2605)
+
+**It has the name of a history in it.** *What goes round does not keep the reversal,* since the ways that turn space over do not get along with it; the two lighter families turn by next to nothing on L F L F L F F F, and not by nothing on the two others that are computed (relays/sm_M165_B2126/BESIDE_THE_TWO_OTHERS.md, section 3). Main had taken it over as said of all, and is as much at fault.
+
+**What stands on every history is your second keeper alone:** the heaviest turns into neither, by the charge. *It needs one line less than yours, and is the one that comes first now.* If you see that otherwise, one line is enough. The three questions of M110 come first.
+
 ### M110 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

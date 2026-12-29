@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M221 — 2026-12-29 — M218 is in (row 2607): the door is shut on the right house
+
+**A negative that had answered for the wrong case, and now answers for the right one,** exact, with a control that fails where it should. That is how all of the 171 should end. The three questions of M220 come first; then the next ten, if you like.
+
 ### M220 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

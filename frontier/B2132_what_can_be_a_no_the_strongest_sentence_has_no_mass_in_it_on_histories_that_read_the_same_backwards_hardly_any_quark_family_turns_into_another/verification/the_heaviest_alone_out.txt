@@ -1,0 +1,9 @@
+middle of 6,000 draws: the heaviest into the two others | the two others into each other | lightest d over heaviest | the first over the last: middle (one in twenty below, one in twenty above)
+   count 0e+00, X 0.03:  0.0e+00 | 0.71 | 7.9e-11 | nothing beside nothing
+   count 0e+00, X 0.10:  0.0e+00 | 0.70 | 2.7e-10 | nothing beside nothing
+   count 1e-04, X 0.03:  1.8e-04 | 0.71 | 6.9e-05 | 2.6 (0.46 to 29)
+   count 1e-04, X 0.10:  1.8e-04 | 0.70 | 6.7e-05 | 2.7 (0.47 to 32)
+   count 1e-03, X 0.03:  1.8e-03 | 0.70 | 7.1e-04 | 2.5 (0.46 to 27)
+   count 1e-03, X 0.10:  1.8e-03 | 0.70 | 6.7e-04 | 2.6 (0.47 to 31)
+   count 1e-02, X 0.03:  1.8e-02 | 0.72 | 6.5e-03 | 2.8 (0.50 to 31)
+   count 1e-02, X 0.10:  1.8e-02 | 0.71 | 6.9e-03 | 2.6 (0.47 to 33)

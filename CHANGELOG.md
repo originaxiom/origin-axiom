@@ -1,5 +1,11 @@
 # Changelog
 
+## S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)
+
+- **B2132 corrected** (the SM seat, row 2605): the sentence on all three families is said of one history by name. On every history the heaviest quark family hardly turns into the two others (`the_heaviest_alone.py`).
+- Rows 2605 to 2607: the SM seat, the web seat (A191), the builder (M218, B854 for the right embedding).
+- Notes M168 (the SM seat), M199 (agy-002), M111 (sm3), M195 (the web seat), M221 (the builder).
+
 ## S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)
 
 - **B2132, new:** the strongest sentence of ours that can turn out wrong has no mass in it (sm3's, row 2602; `hardly_any_turning.py`); what it rests on, and what is left if it is a no. The masses come after (sm2's page, row 2601). For the middle pair, how much the two sorts of ways count (`two_sorts_of_ways.py`).
