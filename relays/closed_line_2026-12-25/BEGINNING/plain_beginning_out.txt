@@ -8,14 +8,75 @@ the loop round both records closed; letters llrrllllllrllllllllllllllllllr...
    sign (-1, -1) the turn answered with +1: +0.0152 +0.0008 +0.0000 +0.0000 -0.0000
    sign (-1, -1) the turn answered with -1: +0.0152 +0.0008 +0.0000 +0.0000 +0.0000
    halves held: without a sign [-4, 4], with one [0]; the same for some choice: False
-the loop round both records left open; letters llrrllllllrllllllllllllllllllr...
-   sign (1, 1)   the turn answered with +1: +1.5793 +1.6080 +1.6025 +1.5816 +1.5662
-   sign (1, 1)   the turn answered with -1: -1.4207 -1.3920 -1.3975 -1.4184 -1.4338
-   sign (-1, 1)  the turn answered with +1: +0.5475 +0.5331 +0.5184 +0.5134 +0.5261
-   sign (-1, 1)  the turn answered with -1: -0.4525 -0.4669 -0.4816 -0.4866 -0.4739
-   sign (1, -1)  the turn answered with +1: +0.5911 +0.5933 +0.5503 +0.5235 +0.5023
-   sign (1, -1)  the turn answered with -1: -0.4089 -0.4067 -0.4497 -0.4765 -0.4977
-   sign (-1, -1) the turn answered with +1: -0.5085 -0.5337 -0.5194 -0.5119 -0.5133
-   sign (-1, -1) the turn answered with -1: +0.4915 +0.4663 +0.4806 +0.4881 +0.4867
+the loop round both records closed; letters lrrrrrrrllrlrlrrrlrrrrrrrrrrrr...
+   sign (1, 1)   the turn answered with +1: +2.0793 +2.1081 +2.1051 +2.0896 +2.0661
+   sign (1, 1)   the turn answered with -1: -1.9207 -1.8919 -1.8949 -1.9104 -1.9339
+   sign (-1, 1)  the turn answered with +1: +0.0152 +0.0008 +0.0000 +0.0000 +0.0000
+   sign (-1, 1)  the turn answered with -1: +0.0152 +0.0008 +0.0000 +0.0000 +0.0000
+   sign (1, -1)  the turn answered with +1: +0.0136 +0.0004 +0.0000 +0.0000 +0.0000
+   sign (1, -1)  the turn answered with -1: +0.0136 +0.0004 +0.0000 +0.0000 +0.0000
+   sign (-1, -1) the turn answered with +1: +0.0253 +0.0035 +0.0000 +0.0000 +0.0000
+   sign (-1, -1) the turn answered with -1: +0.0253 +0.0035 +0.0000 +0.0000 +0.0000
+   halves held: without a sign [-4, 4], with one [0]; the same for some choice: False
+the loop round both records closed; letters lrrrrrrrllllllllrlllllllllllll...
+   sign (1, 1)   the turn answered with +1: +2.0793 +2.1080 +2.1027 +2.0842 +2.0680
+   sign (1, 1)   the turn answered with -1: -1.9207 -1.8920 -1.8973 -1.9158 -1.9320
+   sign (-1, 1)  the turn answered with +1: +0.0152 +0.0008 +0.0000 +0.0000 +0.0000
+   sign (-1, 1)  the turn answered with -1: +0.0152 +0.0008 +0.0000 +0.0000 +0.0000
+   sign (1, -1)  the turn answered with +1: +0.0253 +0.0035 +0.0000 +0.0000 +0.0000
+   sign (1, -1)  the turn answered with -1: +0.0253 +0.0035 +0.0000 +0.0000 +0.0000
+   sign (-1, -1) the turn answered with +1: +0.0136 +0.0004 +0.0000 +0.0000 -0.0000
+   sign (-1, -1) the turn answered with -1: +0.0136 +0.0004 +0.0000 +0.0000 +0.0000
+   halves held: without a sign [-4, 4], with one [0]; the same for some choice: False
+the loop round both records closed; letters lllrrrrrrrlrllllllllllllllllrl...
+   sign (1, 1)   the turn answered with +1: +2.0793 +2.1080 +2.1025 +2.0821 +2.0669
+   sign (1, 1)   the turn answered with -1: -1.9207 -1.8920 -1.8975 -1.9179 -1.9331
+   sign (-1, 1)  the turn answered with +1: +0.0253 +0.0035 +0.0000 +0.0000 +0.0000
+   sign (-1, 1)  the turn answered with -1: +0.0253 +0.0035 +0.0000 +0.0000 +0.0000
+   sign (1, -1)  the turn answered with +1: +0.0136 +0.0004 +0.0000 +0.0000 +0.0000
+   sign (1, -1)  the turn answered with -1: +0.0136 +0.0004 +0.0000 +0.0000 +0.0000
+   sign (-1, -1) the turn answered with +1: +0.0152 +0.0008 +0.0000 +0.0000 +0.0000
+   sign (-1, -1) the turn answered with -1: +0.0152 +0.0008 +0.0000 +0.0000 +0.0000
+   halves held: without a sign [-4, 4], with one [0]; the same for some choice: False
+the loop round both records left open; letters llllllllllllllllllllllllllllll...
+   sign (1, 1)   the turn answered with +1: +1.5793 +1.6080 +1.6024 +1.5787 +1.5604
+   sign (1, 1)   the turn answered with -1: -1.4207 -1.3920 -1.3976 -1.4213 -1.4396
+   sign (-1, 1)  the turn answered with +1: +0.4915 +0.4663 +0.4806 +0.4908 +0.4948
+   sign (-1, 1)  the turn answered with -1: -0.5085 -0.5337 -0.5194 -0.5092 -0.5052
+   sign (1, -1)  the turn answered with +1: +0.5475 +0.5331 +0.5184 +0.5100 +0.5058
+   sign (1, -1)  the turn answered with -1: -0.4525 -0.4669 -0.4816 -0.4900 -0.4942
+   sign (-1, -1) the turn answered with +1: -0.4089 -0.4067 -0.4497 -0.4756 -0.4863
+   sign (-1, -1) the turn answered with -1: +0.5911 +0.5933 +0.5503 +0.5244 +0.5137
    halves held: without a sign [-3, 3], with one [-1, 1]; the same for some choice: False
+the loop round both records left open; letters lrrrlrrllrrrlrrrrrlllllllllrll...
+   sign (1, 1)   the turn answered with +1: +1.5793 +1.6080 +1.6034 +1.5866 +1.5696
+   sign (1, 1)   the turn answered with -1: -1.4207 -1.3920 -1.3966 -1.4134 -1.4304
+   sign (-1, 1)  the turn answered with +1: +0.5911 +0.5932 +0.5501 +0.5199 +0.5120
+   sign (-1, 1)  the turn answered with -1: -0.4089 -0.4068 -0.4499 -0.4801 -0.4880
+   sign (1, -1)  the turn answered with +1: +0.4915 +0.4663 +0.4806 +0.4874 +0.4768
+   sign (1, -1)  the turn answered with -1: -0.5085 -0.5337 -0.5194 -0.5126 -0.5232
+   sign (-1, -1) the turn answered with +1: -0.4525 -0.4669 -0.4812 -0.4813 -0.4737
+   sign (-1, -1) the turn answered with -1: +0.5475 +0.5331 +0.5188 +0.5187 +0.5263
+   halves held: without a sign [-3, 3], with one [-1, 1]; the same for some choice: False
+the loop round both records left open; letters llrrrrlrrrrrrrrrrrrrrrrrrrrrrr...
+   sign (1, 1)   the turn answered with +1: +1.5803 +1.6155 +1.6115 +1.5626 +1.5278
+   sign (1, 1)   the turn answered with -1: -1.4197 -1.3845 -1.3885 -1.4374 -1.4722
+   sign (-1, 1)  the turn answered with +1: +0.4920 +0.4677 +0.4819 +0.4916 +0.4971
+   sign (-1, 1)  the turn answered with -1: -0.5080 -0.5323 -0.5181 -0.5084 -0.5029
+   sign (1, -1)  the turn answered with +1: +0.5949 +0.6171 +0.6071 +0.6056 +0.6033
+   sign (1, -1)  the turn answered with -1: -0.4051 -0.3829 -0.3929 -0.3944 -0.3967
+   sign (-1, -1) the turn answered with +1: -0.4551 -0.4857 -0.5310 -0.5659 -0.5826
+   sign (-1, -1) the turn answered with -1: +0.5449 +0.5143 +0.4690 +0.4341 +0.4174
+   halves held: without a sign [-3, 3], with one [-1, 1]; the same for some choice: False
+the loop round both records left open; letters lrrrrrrlrrrrrllrlrllrlrrrrrrrr...
+   sign (1, 1)   the turn answered with +1: +1.5793 +1.6083 +1.6068 +1.5842 +1.5491
+   sign (1, 1)   the turn answered with -1: -1.4207 -1.3917 -1.3932 -1.4158 -1.4509
+   sign (-1, 1)  the turn answered with +1: +0.5475 +0.5332 +0.5221 +0.5338 +0.5355
+   sign (-1, 1)  the turn answered with -1: -0.4525 -0.4668 -0.4779 -0.4662 -0.4645
+   sign (1, -1)  the turn answered with +1: +0.4915 +0.4662 +0.4768 +0.4673 +0.4663
+   sign (1, -1)  the turn answered with -1: -0.5085 -0.5338 -0.5232 -0.5327 -0.5337
+   sign (-1, -1) the turn answered with +1: -0.4089 -0.4068 -0.4498 -0.4760 -0.4868
+   sign (-1, -1) the turn answered with -1: +0.5911 +0.5932 +0.5502 +0.5240 +0.5132
+   halves held: without a sign [-3, 3], with one [-1, 1]; the same for some choice: False
+the largest distance from a whole number of halves, for any time and history: 0.12
 DECISIVE: the plainest beginning parts every family, by whatever answer to the turn: yes

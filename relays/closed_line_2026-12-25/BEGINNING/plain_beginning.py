@@ -42,10 +42,11 @@ def count(w, c, e, closed, J):
         p, q, r, u = full; wall = lambda j: p[j] - q[2*j] - q[2*j + 1] + (r[2*n + j] if closed else 0); step = lambda j: -q[2*m + j] + r[2*j] + r[2*j + 1] - (u[j] if closed else 0); out.append(sum(wall(j) + step(j) for j in range(J)) + wall(J)/2)
     return np.array(out)
 if __name__ == '__main__':
-    ok = True; w = draw(70)
-    for closed in (True, False):
+    ok = True; far = 0
+    for closed, w in [(q, draw(70)) for q in (True, False) for _ in range(4)]:
         print('the loop round both records %s; letters %s...' % ('closed' if closed else 'left open', w[:30])); seen = {}
         for c in SIGNS:
-            for e in (1, -1): seen[c, e] = v = count(w, c, e, closed, 40); print('   sign %-8s the turn answered with %+d: %s' % (str(c), e, ' '.join('%+.4f' % x for x in v)))
+            for e in (1, -1): seen[c, e] = v = count(w, c, e, closed, 40); far = max(far, abs(v - round(2*v[0])/2).max()); print('   sign %-8s the turn answered with %+d: %s' % (str(c), e, ' '.join('%+.4f' % x for x in v)))
         plain = {round(2*float(seen[(1, 1), e][0])) for e in (1, -1)}; signed = {round(2*float(seen[c, e][0])) for c in SIGNS[1:] for e in (1, -1)}; print('   halves held: without a sign %s, with one %s; the same for some choice: %s' % (sorted(plain), sorted(signed), bool(plain & signed))); ok &= plain == ({-4, 4} if closed else {-3, 3}) and signed == ({0} if closed else {-1, 1})
+    print('the largest distance from a whole number of halves, for any time and history: %.2f' % far)
     print('DECISIVE: the plainest beginning parts every family, by whatever answer to the turn: %s' % ('yes' if ok else 'NO')); sys.exit(0 if ok else 1)

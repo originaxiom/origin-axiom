@@ -1,7 +1,8 @@
 """Beginnings by chance: what goes over into a piece of space with one torus for a wall and special points in it? cld-fermat's own. No data.
 Reads what pieces.c and gems.c have made. A sign on the piece is a number modulo two for each pair of glued faces, nothing round every edge, told apart up to a change at the tetrahedra. It is heard at a point if it is not nothing on the plane round that point.
 Tried on each piece: (1) every sign is heard at an even number of points; (2) two signs that are unlike on the wall, neither nothing there, are both heard at an odd number of points, and else at an even number;
-(3) is there a sign, not nothing on the wall, that is heard nowhere, and with how many points; (4) with the three signs on the wall for a label, does any choice give letters with the sign and letters without it the same count?
+(3) is there a sign, not nothing on the wall, that is heard nowhere, and with how many points; (4) let the letters' sign s and three labels, one for each sign on the wall, go over in any way of their own: is there ever, label by label, the same count with s and without? (a reader's sharper form; my first form asked less)
+And how often the three together have the same count, though label by label they have not.
 python3 pieces.py FILE LIMIT [planted]    planted: one special point is forgotten"""
 import sys
 from collections import Counter
@@ -83,8 +84,11 @@ for line in open(sys.argv[1]):
     cls = [0]
     for h in H: cls += [c ^ h for c in cls]
     w = {c: heard(c, wall[0]) for c in cls}; ear = {c: frozenset(i for i, l in enumerate(pts) if heard(c, l)) for c in cls}; can = {c: c for c in cls}; low = {rest(c, cob): c for c in cls}; add = lambda a, b: low[rest(a ^ b, cob)]
-    rank = Counter(); C['signs on the wall that go over: %d (points %d)' % (len({frozenset(y for y in cls if not w[add(x, y)]) for x in cls if w[x]}), k)] += 1
-    if any(w[a] and w[b] and w[add(a, b)] and sum(len(pts) - 2*len(ear[c]) for c in (a, b, d)) == sum(len(pts) - 2*len(ear[add(c, x)]) for c in (a, b, d)) != 0 for x in cls if w[x] for a in cls if w[a] and not w[add(a, x)] for b in cls if w[b] and w[add(b, x)] for d in cls if w[d] and not w[add(d, add(a, b))]): C['the same count if each label may go over in a way of its own'] += 1; C['   and that count, in halves, may be: %s' % sorted({abs(sum(len(pts) - 2*len(ear[c]) for c in (a, b, d))) for x in cls if w[x] for a in cls if w[a] and not w[add(a, x)] for b in cls if w[b] and w[add(b, x)] for d in cls if w[d] and not w[add(d, add(a, b))] if sum(len(pts) - 2*len(ear[c]) for c in (a, b, d)) == sum(len(pts) - 2*len(ear[add(c, x)]) for c in (a, b, d)) != 0})] += 1
+    rank = Counter(); N = lambda c: len(pts) - 2*len(ear[c])
+    for x in cls:
+        if w[x] and any(w[a] and not w[add(a, x)] and N(a) == N(add(a, x)) for a in cls) and any(w[b] and w[add(b, x)] and N(b) == N(add(b, x)) for b in cls): bad['4'] += 1
+    C['signs on the wall that go over: %d (points %d)' % (len({frozenset(y for y in cls if not w[add(x, y)]) for x in cls if w[x]}), k)] += 1
+    if any(w[a] and w[b] and w[add(a, b)] and sum(len(pts) - 2*len(ear[c]) for c in (a, b, d)) == sum(len(pts) - 2*len(ear[add(c, x)]) for c in (a, b, d)) != 0 for x in cls if w[x] for a in cls if w[a] and not w[add(a, x)] for b in cls if w[b] and w[add(b, x)] for d in cls if w[d] and not w[add(d, add(a, b))]): C['the same count for the three together, for some ways of going over'] += 1; C['   and that count, in halves, may be: %s' % sorted({abs(sum(len(pts) - 2*len(ear[c]) for c in (a, b, d))) for x in cls if w[x] for a in cls if w[a] and not w[add(a, x)] for b in cls if w[b] and w[add(b, x)] for d in cls if w[d] and not w[add(d, add(a, b))] if sum(len(pts) - 2*len(ear[c]) for c in (a, b, d)) == sum(len(pts) - 2*len(ear[add(c, x)]) for c in (a, b, d)) != 0})] += 1
     for x in cls:
         if len(ear[x]) % 2: bad['1'] += 1
         if w[x] and not ear[x] and k: C['a sign on the wall heard at no point'] += 1; least[k] = least.get(k, 0) + 1
@@ -92,8 +96,7 @@ for line in open(sys.argv[1]):
             free = w[x] and w[y] and w[add(x, y)]; odd = len(ear[x] & ear[y]) % 2
             if odd != free: bad['2'] += 1
             if free:
-                rank['two'] = 1; N = lambda c: len(pts) - 2*len(ear[c]); z = add(x, y)
-                if N(x) + N(y) + N(z) == N(0) + N(z) + N(y): bad['4'] += 1
+                rank['two'] = 1
                 if not ear[x]: bad['3'] += 1
     C['pieces over which two signs go'] += rank['two']; two[k] += rank['two']; C['points: %d' % k] += 1
 print(sys.argv[1].split('/')[-1], dict(C)); print('   signs on the wall that no point hears, by the number of points: %s' % dict(sorted(least.items()))); print('   pieces over which two signs go, by the number of points: %s' % {a: b for a, b in sorted(two.items()) if b}); print('   broken: %s' % (dict(bad) or 'nothing')); sys.exit(1 if bad else 0)

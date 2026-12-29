@@ -1,0 +1,9 @@
+signs round the axis +1, along it +1; at both points +1: the doughnut alone [1, 1, 0, 0], 0; with the two points 1
+signs round the axis +1, along it +1; at both points -1: the doughnut alone [1, 1, 0, 0], 0; with the two points -1
+signs round the axis +1, along it -1; at both points +1: the doughnut alone [0, 0, 0, 0], 0; with the two points 1
+signs round the axis +1, along it -1; at both points -1: the doughnut alone [0, 0, 0, 0], 0; with the two points -1
+signs round the axis -1, along it +1; at both points +1: the doughnut alone [0, 0, 0, 0], 0; with the two points 1
+signs round the axis -1, along it +1; at both points -1: the doughnut alone [0, 0, 0, 0], 0; with the two points -1
+signs round the axis -1, along it -1; at both points +1: the doughnut alone [0, 0, 0, 0], 0; with the two points 1
+signs round the axis -1, along it -1; at both points -1: the doughnut alone [0, 0, 0, 0], 0; with the two points -1
+so every sign on the wall goes over, and with the points not hearing it each counts one: labels 1, 1, 1 without the letters' sign and 1, 1, 1 with it: yes
