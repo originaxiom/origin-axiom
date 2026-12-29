@@ -33,3 +33,5 @@
 **e. My own haste.** Today I had to take back or narrow a sentence of mine three times (M101, M103, M105), each within hours. I had told the author about them before anybody had attacked them, with a warning beside, but told. The plan says attack first.
 
 **What would I stop today?** The formula for the blur (M166) and the attack on waves (M197), until it is known whether they are needed. All work on the three weights. And new sentences, until b has an answer.
+
+*Added after main's M111, nothing above changed:* the sentence of B2132 as I retell it in 1 is too wide. What stands is that the **heaviest** quark family hardly turns into the others, on any evenly curved history. *That is a fourth time today under 3e, and I had the reason in my own pages.*

@@ -4,6 +4,8 @@
 
 ***Exposure:** I know from books how heavy the kinds are beside each other and how the families turn. I say that I know, and not what. I attack the reasoning, and I should not be the one who says what counts as a no.*
 
+> **Section 4 corrected the same night (the SM seat, row 2605): I had said too much.** What goes round does not keep the reversal, for the reversal takes the turn of space to another one. *I had found that myself in M89, section 4, and did not use it here;* "I see no way round", at the end, is wrong. So the second and the third family do turn into each other, by a number that hangs on the history. **What stands, on every evenly curved history, is the charge's half: the heaviest quark family turns into neither of the others but by a few times what the lightest is lighter than the heaviest.** It needs line 2 of section 5 no more.
+
 **In five lines.**
 1. The four chains stand, but one way round is missed: *the law's own term with two fives.*
 2. **"Heaviest alike" is kept by nothing.** What gives mass, going round, takes the two apart, unless u- and d-kinds weigh alike.
