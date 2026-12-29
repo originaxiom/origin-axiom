@@ -35,7 +35,7 @@ The table of d is: size with step, weight U; the row of d, weight a; the block o
 
 ## 2. Why P-979's law has none
 
-*By hand, four chains.* A way round has three numbers, y(3/2,i) y(k,i)* y(k,3/2). Written out: y31 y11* y13; y31 y31* y33; y33 y13* y13; y33 y33* y33. **Each has y11 or y33 in it.** With the neutral ones it is y31 n11* n13 or y31 n31* n33: again a number with two labels alike. *These are the ones that are there only if what gives mass counts the letters* (relays/sm_M151_P979/REPORT.md). To all orders it is the charge R of that page.
+*By hand, four chains.* A way round has three numbers, y(3/2,i) y(k,i)* y(k,3/2). Written out: y31 y11* y13; y31 y31* y33; y33 y13* y13; y33 y33* y33. **Each has y11 or y33 in it.** With the neutral ones it is y31 n11* n13 or y31 n31* n33: again a number with two labels alike. *These are the ones that are there only if what gives mass counts the letters* (relays/sm_M151_P979/REPORT.md). To all orders it is the charge R of that page. *(20:43 UTC: too wide. sm3's M107 has one way more, by the law's term with two fives and a neutral one's own weight; it holds as long as those weights are light beside the shortest length. That way does the same to d and e.)*
 
 **If it counts a little,** eps beside y, then y11, y33, n11 and n33 are all of that order, *and so is the light pair itself.* What goes round is then a part of it that does not hang on eps:
 

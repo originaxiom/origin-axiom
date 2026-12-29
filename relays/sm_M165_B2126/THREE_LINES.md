@@ -40,7 +40,7 @@ All weights, not squares. log is the natural one.
 
 ## What is new here
 
-1. **The heaviest pair is the softest of the three.** That it is alike hangs on two numbers of the law being alike, y(1/2,3/2) and y(3/2,1/2). *The letter parts them at one place:* a leg of label 1/2 takes twice as much of it as one of label 3/2, and a ten another count (2 Y + 3 U) than a five-bar (4 Y + N'). *On no list before.* The force does not do it, for it does not hear the label. For the lightest pair it drops out: both its legs have the label 3/2.
+1. **The heaviest pair is the softest of the three.** That it is alike hangs on two numbers of the law being alike, y(1/2,3/2) and y(3/2,1/2). *The letter parts them at one place:* a leg of label 1/2 takes twice as much of it as one of label 3/2, and a ten another count (2 Y + 3 U) than a five-bar (4 Y + N'). *On no list of mine or main's before; sm3 has it too, twenty minutes earlier and alone (M107, section 2; read since, see BESIDE_THE_TWO_OTHERS.md): two hands for the count, one for the size.* The force does not do it, for it does not hear the label. For the lightest pair it drops out: both its legs have the label 3/2.
 2. **So the middle line has to be said of the product.** What gives the heaviest its weight in d gives the middle one its weight in e. *Then what parts the heaviest pair is not in it.* That is M150's old line, and it is the better one.
 3. *By the force the heaviest pair goes the other way than the two others:* - 5.7 X, where they have + 8.4 X and + 11.5 X.
 
