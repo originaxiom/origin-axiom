@@ -1,0 +1,6 @@
+own weights that change nothing if two change places: 5
+   a size with a bending 3e-15; two bendings against their overlap times one number 1e-15
+holds   a size with a bending has no own weight, and two bendings go with their overlap, for any own weights
+   3000 tables against the form with three numbers: off by 5e-16 at the worst
+holds   six entries of the light neutral table hang on three numbers, for every law
+holds   among the bendings alone the neutral ones and the e-kinds lie alike

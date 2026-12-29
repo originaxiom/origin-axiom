@@ -31,7 +31,7 @@ Let the motion of matter along an evenly curved history be any of the 13 at once
 | the size with the bendings empty until something goes round | the short relation |
 | the block alike in d and e | the charge of the label, and with it the reason why the light ones are light, and the e-kind that stands alone |
 
-*So the seat's sentence should read: every* **number** *for a mass or a turning on a curved history stands on the line. The* **relations** *do not.* I expect the same of its four relations for the neutral ones, which rest on the same joining; I have not gone through them.
+*So the seat's sentence should read: every* **number** *for a mass or a turning on a curved history stands on the line. The* **relations** *do not.* I expect the same of its four relations for the neutral ones, which rest on the same joining; I have not gone through them. *[2026-12-29: gone through, section 5.]*
 
 ## 2. What was wrong on my side
 
@@ -57,6 +57,23 @@ In M97 I called it no premise that matter's own law touches the label only by ca
 
 > *The second line of P-979 has two forms. Either the law is alike in all seven directions; then the label has a turning of its own, and that is a force more. Or the label follows the history; then it is put in that the law begins without what joins unlike kinds, and nothing on the page brings it in. In both the price is one line, and in the first a force beside.*
 > *The long relation needs neither.*
+
+## 5. The neutral ones too *(2026-12-29; expectation 28d52955a, public before the program; `neutral_ones.py`, with its control)*
+
+*Exposure as in M96. Nothing here says how it comes out.*
+
+For any law, again: a size with a bending has no own weight; and two bendings have one number, which goes with their overlap, so it is the same for both. With that the light neutral table, the step first and the two bendings after it, is
+
+| | the step | the bendings |
+|---|---|---|
+| **the step** | any number | p (B w) |
+| **the bendings** | | k (B B^T) |
+
+with w the step's row and B the block, **both the same as in the tables of d and e.** So six entries hang on three numbers: *three relations for every law, and neither line of P-979 is needed for them.* *(3,000 tables: 5e-16. If a size had an own weight with a bending, nothing is left.)* How they stand to the four of the seat's I cannot say, since I have not seen its page.
+
+> **In plain words: among the bendings alone the neutral ones and the e-kinds lie alike,** since both go with B B^T. *Whatever turns the light pairs against each other comes by way of the step.*
+
+*What ends it:* the law's own term with two L's and what gives mass twice (M96). It joins the step with a bending in more than one way and does not go with B. So these relations too ask that the neutral ones' own weights be light beside the shortest length, or that this term be left out; and what goes round blurs them as it does the others.
 
 ## Against my own attack
 
