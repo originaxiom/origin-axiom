@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M221
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M221_THE_NEXT_TEN_NEGATIVES (the next ten of the 171; B713 and B959 name their member, the member-scope gate's table from eight to six), on main's c8be4f562; 67 gates, 344 test files, green once the seats' pins were fetched
-on: the next ten done (relays/advisor_2026-12-29_the_negatives_read/THE_NEXT_TEN.md); six member-scope addenda still owed (B429, B760, B960, B1157, B1338, B1407)
+read: M222
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M221_THE_NEXT_TEN_NEGATIVES (replaces the first one there: the four notes, the six owed member scopes, the gate's frozen table empty, a lock for B1330), on main's c8be4f562; 67 gates, 366 test files, none red
+on: M222 done: the attack on THE_PLAN.md 5b (relays/advisor_2026-12-29_the_negatives_read/ATTACK_ON_5B.md) and the widened patch
 needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
-next push: the six owed member-scope addenda, or the next ten of the 171, as main says
+next push: the next ten of the 171, or what main asks
 
 # cld-advisor — status
 
