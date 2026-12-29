@@ -1,0 +1,99 @@
+====================================================================================================
+PROBE 3: THE DELTA(2, 3, N) DOUBLE-PINCER MAP ACROSS N = 2, 3, 4, 5, 6, 7, 8 (ALL IRREPS)
+====================================================================================================
+
+  === N = 2 | Delta(2,3,2)=S_3 | |G| = 6 | Delta finite? True | #irreps = 3 | Halmos rho_nt = 0.500000 (gap = 0.500000, #unit=2) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.224313e-16 |    ZERO
+  rho_01  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.129830e-16 |    ZERO
+  rho_02  |   2 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.091123e-16 |    ZERO
+  >>> SUMMARY N=2 (Delta(2,3,2)=S_3): finite=True, Halmos_gap=0.500000, ANY_CHIRAL_IRREP=False
+
+  === N = 3 | Delta(2,3,3)=A_4 | |G| = 12 | Delta finite? True | #irreps = 4 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=1) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         2.220446e-16 |   1.208292e-16 |    ZERO
+  rho_01  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.268513e-16 |    ZERO
+  rho_02  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.268513e-16 |    ZERO
+  rho_03  |   3 |      +1 |         0.000000e+00 |         6.948800e-17 |   9.200060e-17 |    ZERO
+  >>> SUMMARY N=3 (Delta(2,3,3)=A_4): finite=True, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False
+
+  === N = 4 | Delta(2,3,4)=S_4 | |G| = 24 | Delta finite? True | #irreps = 5 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=2) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.224313e-16 |    ZERO
+  rho_01  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.146754e-16 |    ZERO
+  rho_02  |   2 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.091575e-16 |    ZERO
+  rho_03  |   3 |      +1 |         0.000000e+00 |         0.000000e+00 |   5.317350e-17 |    ZERO
+  rho_04  |   3 |      +1 |         0.000000e+00 |         0.000000e+00 |   5.426401e-17 |    ZERO
+  >>> SUMMARY N=4 (Delta(2,3,4)=S_4): finite=True, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False
+
+  === N = 5 | Delta(2,3,5)=A_5 | |G| = 60 | Delta finite? True | #irreps = 5 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=1) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.292579e-16 |    ZERO
+  rho_01  |   3 |      +1 |         0.000000e+00 |         0.000000e+00 |   9.285657e-17 |    ZERO
+  rho_02  |   3 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.209140e-16 |    ZERO
+  rho_03  |   4 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.036154e-16 |    ZERO
+  rho_04  |   5 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.123030e-16 |    ZERO
+  >>> SUMMARY N=5 (Delta(2,3,5)=A_5): finite=True, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False
+
+  === N = 6 | Delta(2,3,6)/2Z^2 (m=2) | |G| = 24 | Delta finite? False | #irreps = 8 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=2) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         2.220446e-16 |   1.228135e-16 |    ZERO
+  rho_01  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.151370e-16 |    ZERO
+  rho_02  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.325190e-16 |    ZERO
+  rho_03  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.325190e-16 |    ZERO
+  rho_04  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.283576e-16 |    ZERO
+  rho_05  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.283576e-16 |    ZERO
+  rho_06  |   3 |      +1 |         0.000000e+00 |         7.093821e-16 |   1.181839e-16 |    ZERO
+  rho_07  |   3 |      +1 |         0.000000e+00 |         8.189239e-17 |   1.027932e-16 |    ZERO
+  >>> SUMMARY N=6 (Delta(2,3,6)/2Z^2 (m=2)): finite=False, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False
+
+  === N = 6 | Delta(2,3,6)/4Z^2 (m=4) | |G| = 96 | Delta finite? False | #irreps = 10 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=2) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         2.220446e-16 |   1.165926e-16 |    ZERO
+  rho_01  |   1 |      +1 |         0.000000e+00 |         1.110223e-16 |   1.089815e-16 |    ZERO
+  rho_02  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.349096e-16 |    ZERO
+  rho_03  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.349096e-16 |    ZERO
+  rho_04  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.397151e-16 |    ZERO
+  rho_05  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.397151e-16 |    ZERO
+  rho_06  |   3 |      +1 |         0.000000e+00 |         3.171793e-16 |   9.982159e-17 |    ZERO
+  rho_07  |   3 |      +1 |         0.000000e+00 |         1.507299e-16 |   1.160485e-16 |    ZERO
+  rho_08  |   6 |      +1 |         0.000000e+00 |         6.289177e-17 |   8.814034e-17 |    ZERO
+  rho_09  |   6 |      +1 |         0.000000e+00 |         6.799903e-17 |   8.954667e-17 |    ZERO
+  >>> SUMMARY N=6 (Delta(2,3,6)/4Z^2 (m=4)): finite=False, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False
+
+  === N = 6 | Delta(2,3,6)/5Z^2 (m=5) | |G| = 150 | Delta finite? False | #irreps = 10 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=2) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.283348e-16 |    ZERO
+  rho_01  |   1 |      +1 |         0.000000e+00 |         4.440892e-16 |   1.137434e-16 |    ZERO
+  rho_02  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.313207e-16 |    ZERO
+  rho_03  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.313207e-16 |    ZERO
+  rho_04  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.350622e-16 |    ZERO
+  rho_05  |   1 |      +0 |         0.000000e+00 |         1.732051e+00 |   1.350622e-16 |    ZERO
+  rho_06  |   6 |      +1 |         0.000000e+00 |         5.639915e-17 |   7.484877e-17 |    ZERO
+  rho_07  |   6 |      +1 |         0.000000e+00 |         5.285372e-17 |   6.518146e-17 |    ZERO
+  rho_08  |   6 |      +1 |         0.000000e+00 |         1.530536e-16 |   4.632978e-17 |    ZERO
+  rho_09  |   6 |      +1 |         0.000000e+00 |         1.292081e-16 |   9.463723e-17 |    ZERO
+  >>> SUMMARY N=6 (Delta(2,3,6)/5Z^2 (m=5)): finite=False, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False
+
+  === N = 7 | PSL_2(F_7) [quot Delta(2,3,7)] | |G| = 168 | Delta finite? False | #irreps = 6 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=1) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.224313e-16 |    ZERO
+  rho_01  |   3 |      +0 |         0.000000e+00 |         2.645751e+00 |   6.411965e-17 |    ZERO
+  rho_02  |   3 |      +0 |         0.000000e+00 |         2.645751e+00 |   6.411965e-17 |    ZERO
+  rho_03  |   6 |      +1 |         0.000000e+00 |         0.000000e+00 |   6.070833e-17 |    ZERO
+  rho_04  |   7 |      +1 |         0.000000e+00 |         1.661722e-16 |   9.144327e-17 |    ZERO
+  rho_05  |   8 |      +1 |         0.000000e+00 |         0.000000e+00 |   8.399235e-17 |    ZERO
+  >>> SUMMARY N=7 (PSL_2(F_7) [quot Delta(2,3,7)]): finite=False, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False
+
+  === N = 8 | PGL_2(F_7) [quot Delta(2,3,8)] | |G| = 336 | Delta finite? False | #irreps = 9 | Halmos rho_nt = 0.707107 (gap = 0.292893, #unit=2) ===
+    irrep | dim | FS nu_2 | max|chi(w)-chi(rev)| | max|chi(w)-chi(mir)| |  RMS(S_chiral) | chiral?
+  rho_00  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.211893e-16 |    ZERO
+  rho_01  |   1 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.192994e-16 |    ZERO
+  rho_02  |   6 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.012552e-16 |    ZERO
+  rho_03  |   6 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.069115e-16 |    ZERO
+  rho_04  |   6 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.462202e-16 |    ZERO
+  rho_05  |   7 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.373440e-16 |    ZERO
+  rho_06  |   7 |      +1 |         0.000000e+00 |         0.000000e+00 |   1.211335e-16 |    ZERO
+  rho_07  |   8 |      +1 |         0.000000e+00 |         0.000000e+00 |   9.896373e-17 |    ZERO
+  rho_08  |   8 |      +1 |         0.000000e+00 |         0.000000e+00 |   8.955926e-17 |    ZERO
+  >>> SUMMARY N=8 (PGL_2(F_7) [quot Delta(2,3,8)]): finite=False, Halmos_gap=0.292893, ANY_CHIRAL_IRREP=False

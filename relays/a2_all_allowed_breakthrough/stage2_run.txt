@@ -1,0 +1,103 @@
+==============================================================================================
+STAGE 2 — S2-1: UNIVERSAL Z_2-TORSION DICHOTOMY, N=5 MINIMUM, & 80-TRIAL FOX CHECK
+==============================================================================================
+  [Theorem 1A.1 PROVED]: det(J_{A_k}(sa, sb)) == -1 for ALL k >= 1, (sa, sb) in {+-1}^2!
+    => For ANY word M = A_{k_1}...A_{k_m} fixing sigma: mu_sigma(M) = det(J_M) = (-1)^m = det(M)!
+    => Even (det=+1): T_sigma = |1 - 1| == 0 (forced zero mode); Odd (det=-1): T_sigma == 2 (acyclic)!
+  [Theorem 1A.2 PROVED]: Delta(N) = 2^(N-1) - (N^2 - 1) for N = 2..11: [(2, -1), (3, -4), (4, -7), (5, -8), (6, -3), (7, 16), (8, 65), (9, 176), (10, 413), (11, 904)]
+    Unique global minimum: N = 5 (Delta = -8); negative for N in [2, 3, 4, 5, 6], positive for all N >= 7!
+    Unique odd 50/50 balanced minimum: (N=5; p=3, q=2) with Delta_+ = Delta_- = -4!
+
+  [80-Trial Check on Probe 1B Non-Abelian Fox Determinant Slope ln|det(I-J_w)|/(N*ell) (len 2..6)]:
+   Grp |  N |   mean slope | std/sqrt(80) | median slope
+    SU |  2 |     0.030184 |     0.010885 |     0.011900
+    SU |  3 |     0.036884 |     0.004432 |     0.027462
+    SU |  4 |     0.034147 |     0.004434 |     0.036847
+    SU |  5 |     0.031738 |     0.004007 |     0.033092
+    SU |  6 |     0.026231 |     0.002846 |     0.027470
+    SU |  7 |     0.023914 |     0.002571 |     0.024779
+    SO |  2 |     0.032094 |     0.014738 |     0.017748
+    SO |  3 |     0.040779 |     0.008192 |     0.032298
+    SO |  4 |     0.026403 |     0.006877 |     0.027326
+    SO |  5 |     0.013916 |     0.006584 |     0.017509
+    SO |  6 |     0.011896 |     0.004699 |     0.009690
+    SO |  7 |     0.018229 |     0.003865 |     0.020716
+
+==============================================================================================
+STAGE 2 — S2-2: 100% COMPLETE n=2..6 CENSUS, EXACT CUSP MODULUS tau_cusp, & INTRINSIC 3D CHIRALITY
+==============================================================================================
+  Solving ALL 21 primitive orientable hyperbolic bundles (n = 2..6):
+      word |  n |    Vol(3D) | Re(tau_cusp) mod 1 | Im(tau_cusp) |       type
+        LR |  2 |   2.029883 |        -0.00000000 |     0.288675 |  amphichir
+       LLR |  3 |   2.666745 |        +0.12500000 |     0.330719 |   mir-only
+       LRR |  3 |   2.666745 |        -0.12500000 |     0.330719 |   mir-only
+      LLLR |  4 |   2.989120 |        +0.18265447 |     0.317965 |   mir-only
+      LLRR |  4 |   3.663862 |        -0.00000000 |     0.500000 |  amphichir
+      LRRR |  4 |   2.989120 |        -0.18265447 |     0.317965 |   mir-only
+     LLLLR |  5 |   3.177293 |        +0.20982169 |     0.303145 |   mir-only
+     LLLRR |  5 |   4.177751 |        +0.11290947 |     0.527885 |   mir-only
+     LLRLR |  5 |   4.751702 |        +0.14044818 |     0.637204 |   mir-only
+     LLRRR |  5 |   4.177751 |        -0.11290947 |     0.527885 |   mir-only
+     LRLRR |  5 |   4.751702 |        -0.14044818 |     0.637204 |   mir-only
+     LRRRR |  5 |   3.177293 |        -0.20982169 |     0.303145 |   mir-only
+    LLLLLR |  6 |   3.296902 |        +0.22411844 |     0.291724 |   mir-only
+    LLLLRR |  6 |   4.464659 |        +0.17390519 |     0.514426 |   mir-only
+    LLLRLR |  6 |   5.133548 |        +0.22372622 |     0.628199 |   mir-only
+    LLLRRR |  6 |   4.813819 |        -0.00000000 |     0.601839 |  amphichir
+    LLRRLR |  6 |   5.625378 |        +0.00000000 |     0.769119 |     chiral
+    LLRLRR |  6 |   5.625378 |        +0.00000000 |     0.769119 |     chiral
+    LLRRRR |  6 |   4.464659 |        -0.17390519 |     0.514426 |   mir-only
+    LRLRRR |  6 |   5.133548 |        -0.22372622 |     0.628199 |   mir-only
+    LRRRRR |  6 |   3.296902 |        -0.22411844 |     0.291724 |   mir-only
+
+  [EXACT 3D CUSP-MODULUS THEOREM VERIFIED ON ALL 21/21 BUNDLES (n=2..6)]:
+    Mirror antisymmetry Re(tau_cusp(JwJ)) == -Re(tau_cusp(w)) (mod 1): max err = 3.47e-14
+    Reversal invariance tau_cusp(rev(w))  == +tau_cusp(w)     (mod 1): max err = 1.94e-14
+    Nonzero mirror chirality starts at n = 3: LLR Re(tau)=+0.125000 vs LRR -0.125000!
+
+  [INTRINSIC 3D CUSP-TWIST CHIRAL SURVIVOR (ZERO TURAEV SCALAR!) ON TRIANGLE-GROUP IRREPS]:
+    N=2 (Delta(2,3,2)=S_3              ): max RMS(Z_3D_mir) = 0.000000e+00 (best irrep dim=1) -> ZERO
+    N=3 (Delta(2,3,3)=A_4              ): max RMS(Z_3D_mir) = 5.334980e-01 (best irrep dim=1) -> ACTIVE
+    N=4 (Delta(2,3,4)=S_4              ): max RMS(Z_3D_mir) = 0.000000e+00 (best irrep dim=1) -> ZERO
+    N=5 (Delta(2,3,5)=A_5              ): max RMS(Z_3D_mir) = 0.000000e+00 (best irrep dim=1) -> ZERO
+    N=7 (PSL_2(F_7) [quot Delta(2,3,7)]): max RMS(Z_3D_mir) = 3.860783e-01 (best irrep dim=3) -> ACTIVE
+
+  [INTRINSIC 3D CUSP-TWIST CHIRAL SURVIVOR (ZERO TURAEV SCALAR!) ON HAAR SU(N) & SO(N) (N=2..7)]:
+    SU(2): mean RMS(Z_3D_mir) = 1.347657e-16 -> ZERO
+    SU(3): mean RMS(Z_3D_mir) = 2.881264e-01 -> ACTIVE
+    SU(4): mean RMS(Z_3D_mir) = 3.167020e-01 -> ACTIVE
+    SU(5): mean RMS(Z_3D_mir) = 2.645017e-01 -> ACTIVE
+    SU(6): mean RMS(Z_3D_mir) = 3.289625e-01 -> ACTIVE
+    SU(7): mean RMS(Z_3D_mir) = 2.737635e-01 -> ACTIVE
+    SO(2): mean RMS(Z_3D_mir) = 0.000000e+00 -> ZERO
+    SO(3): mean RMS(Z_3D_mir) = 0.000000e+00 -> ZERO
+    SO(4): mean RMS(Z_3D_mir) = 0.000000e+00 -> ZERO
+    SO(5): mean RMS(Z_3D_mir) = 0.000000e+00 -> ZERO
+    SO(6): mean RMS(Z_3D_mir) = 0.000000e+00 -> ZERO
+    SO(7): mean RMS(Z_3D_mir) = 0.000000e+00 -> ZERO
+
+==============================================================================================
+STAGE 2 — S2-3: UNIVERSAL PSL_2(Z)-QUOTIENT REVERSAL CONJUGACY & DELTA(2,3,6) GAP COLLAPSE
+==============================================================================================
+  [Theorem 3.1 VERIFIED on Delta(2,3,2)=S_3              ]: S * w^-1 * S^-1 == mirror(rev(w)) on 224/224 words (0 mismatches)!
+  [Theorem 3.1 VERIFIED on Delta(2,3,3)=A_4              ]: S * w^-1 * S^-1 == mirror(rev(w)) on 224/224 words (0 mismatches)!
+  [Theorem 3.1 VERIFIED on Delta(2,3,4)=S_4              ]: S * w^-1 * S^-1 == mirror(rev(w)) on 224/224 words (0 mismatches)!
+  [Theorem 3.1 VERIFIED on Delta(2,3,5)=A_5              ]: S * w^-1 * S^-1 == mirror(rev(w)) on 224/224 words (0 mismatches)!
+  [Theorem 3.1 VERIFIED on PSL_2(F_7) [quot Delta(2,3,7)]]: S * w^-1 * S^-1 == mirror(rev(w)) on 224/224 words (0 mismatches)!
+
+  [Exact Halmos-Circle Breakout & Amenability Gap Collapse on Canonical G_m = Delta(2,3,6)/mZ^2 (m = 2..40)]:
+    m | |G|=6m^2 |  rho_nt(T_0) | gap 1-rho_nt | (1-rho)*m^2 | above 1/sqrt(2)?
+    2 |       24 |     0.707107 |     0.292893 |      1.1716 | no (locked 1/sqrt2)
+    3 |       54 |     0.707107 |     0.292893 |      2.6360 | no (locked 1/sqrt2)
+    4 |       96 |     0.707107 |     0.292893 |      4.6863 | no (locked 1/sqrt2)
+    5 |      150 |     0.707107 |     0.292893 |      7.3223 | no (locked 1/sqrt2)
+    6 |      216 |     0.707107 |     0.292893 |     10.5442 | no (locked 1/sqrt2)
+    7 |      294 |     0.707107 |     0.292893 |     14.3518 | no (locked 1/sqrt2)
+    8 |      384 |     0.707107 |     0.292893 |     18.7452 | no (locked 1/sqrt2)
+    9 |      486 |     0.773271 |     0.226729 |     18.3651 |  YES (BREAKOUT!)
+   10 |      600 |     0.838931 |     0.161069 |     16.1069 |  YES (BREAKOUT!)
+   12 |      864 |     0.897641 |     0.102359 |     14.7397 |  YES (BREAKOUT!)
+   16 |     1536 |     0.945698 |     0.054302 |     13.9012 |  YES (BREAKOUT!)
+   20 |     2400 |     0.965995 |     0.034005 |     13.6022 |  YES (BREAKOUT!)
+   30 |     5400 |     0.985173 |     0.014827 |     13.3443 |  YES (BREAKOUT!)
+   40 |     9600 |     0.991712 |     0.008288 |     13.2613 |  YES (BREAKOUT!)

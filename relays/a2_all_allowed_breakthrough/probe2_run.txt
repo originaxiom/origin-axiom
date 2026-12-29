@@ -1,0 +1,78 @@
+/Users/dri/.gemini/antigravity/scratch/origin-axiom-stage3-branch/relays/a2_all_allowed_breakthrough/probe2_sl2c_complex_volume.py:103: RuntimeWarning: divide by zero encountered in scalar divide
+  z_sh = (d2(s0, s1) * d2(s2, s3)) / (d2(s0, s3) * d2(s2, s1))
+==============================================================================================
+PROBE 2: EXACT 3D/4D SL_2(C) ~= SO^+(3,1) COMPLEX GEOMETRY OVER ORIENTABLE BUNDLES (n=2..7)
+==============================================================================================
+  Enumerated 39 primitive orientable hyperbolic bundles (n = 2..7).
+      word |  n |  ell_2D |    Vol(3D) | ell_3D(P) | theta_3D(deg) |  Re(sum R) |       type
+        LR |  2 |  1.9248 |   2.029883 |   0.00000 |     -0.000002 |  -1.644934 |  amphichir
+       LLR |  3 |  2.6339 |   2.666745 |   0.00000 |     -0.000003 |  -3.133467 |   mir-only
+       LRR |  3 |  2.6339 |   2.666745 |   0.00000 |     -0.000002 |  -1.801335 |   mir-only
+      LLLR |  4 |  3.1336 |   2.989120 |   0.00000 |     +0.000003 |  -4.612838 |   mir-only
+      LLRR |  4 |  3.5255 |   3.663862 |   0.00000 |     +0.000004 |  -3.701102 |  amphichir
+      LRRR |  4 |  3.1336 |   2.989120 |   0.00000 |     -0.000003 |  -1.679434 |   mir-only
+     LLLLR |  5 |  3.5255 |   3.177293 |   0.00000 |     -0.000004 |  -6.116731 |   mir-only
+     LLLRR |  5 |  4.1269 |   4.177751 |   0.00000 |     -0.000005 |  -5.376369 |   mir-only
+     LLRLR |  5 |  4.5849 |   4.751702 |   0.00000 |     +0.000007 |  -4.841316 |   mir-only
+     LLRRR |  5 |  4.1269 |   4.177751 |   0.00000 |     -0.000002 |  -4.000446 |   mir-only
+     LRLRR |  5 |  4.5849 |   4.751702 |   0.00000 |     +0.000008 |  -3.552659 |   mir-only
+     LRRRR |  5 |  3.5255 | FAILED
+    LLLLLR |  6 |  3.8497 |   3.296902 |   0.00000 |     -0.000002 |  -7.644540 |   mir-only
+    LLLLRR |  6 |  4.5849 |   4.464659 |   0.00000 |     +0.000010 |  -6.962887 |   mir-only
+    LLLRLR |  6 |  5.1180 |   5.133548 |   0.00000 |     +0.000002 |  -6.381785 |   mir-only
+    LLLRRR |  6 |  4.7791 |   4.813819 |   0.00000 |     +0.000006 |  -5.975115 |  amphichir
+    LLRRLR |  6 |  5.4072 | FAILED
+    LLRLRR |  6 |  5.4072 |   5.625378 |   0.00000 |     -0.000008 |  -5.348219 |     chiral
+    LLRRRR |  6 |  4.5849 |   4.464659 |   0.00000 |     -0.000007 |  -3.939914 |   mir-only
+    LRLRRR |  6 |  5.1180 |   5.133548 |   0.00000 |     +0.000009 |  -3.600107 |   mir-only
+    LRRRRR |  6 |  3.8497 |   3.296902 |   0.00000 |     +0.000003 |  -0.795947 |   mir-only
+   LLLLLLR |  7 |  4.1269 | FAILED
+   LLLLLRR |  7 |  4.9558 | FAILED
+   LLLLRLR |  7 |  5.5373 | FAILED
+   LLLLRRR |  7 |  5.2678 | FAILED
+   LLLRLLR |  7 |  5.7745 |   5.666446 |   0.00000 |     +0.000011 |  -7.756017 |   mir-only
+   LLLRRLR |  7 |  5.9864 |   6.105654 |   0.00000 |     +0.000001 |  -7.040265 |     chiral
+   LLLRLRR |  7 |  5.9864 |   6.105654 |   0.00000 |     -0.000005 |  -7.040265 |     chiral
+   LLLRRRR |  7 |  5.2678 |   5.170674 |   0.00000 |     -0.000003 |  -6.159194 |   mir-only
+   LLRLLRR |  7 |  6.1779 | FAILED
+   LLRLRLR |  7 |  6.5132 |   6.791984 |   0.00000 |     -0.000001 |  -6.510811 |   mir-only
+   LLRRRLR |  7 |  5.9864 | FAILED
+   LLRRLRR |  7 |  6.1779 |   6.377143 |   0.00000 |     +0.000020 |  -5.627955 |   mir-only
+   LLRLRRR |  7 |  5.9864 | FAILED
+   LLRRRRR |  7 |  4.9558 |   4.636433 |   0.00000 |     -0.000007 |  -3.584381 |   mir-only
+   LRLRLRR |  7 |  6.5132 |   6.791984 |   0.00000 |     +0.000030 |  -5.229557 |   mir-only
+   LRLRRRR |  7 |  5.5373 | FAILED
+   LRRLRRR |  7 |  5.7745 | FAILED
+   LRRRRRR |  7 |  4.1269 | FAILED
+
+  [Benchmarks PASS]: Vol(LR)=2.029883, Vol(LLR)=2.666745, Vol(LLRR)=3.663862 == 4G!
+
+  [Mirror-Pair Comparison (w vs mirror JwJ = L<->R)]:
+         LLR vs      LRR: dVol=4.44e-16, theta_3D=(  -0.000,   -0.000) deg [sum=-0.000], ReR=(-3.13347, -1.80133)
+        LLLR vs     LRRR: dVol=4.44e-16, theta_3D=(  +0.000,   -0.000) deg [sum=+0.000], ReR=(-4.61284, -1.67943)
+       LLLRR vs    LLRRR: dVol=8.88e-16, theta_3D=(  -0.000,   -0.000) deg [sum=-0.000], ReR=(-5.37637, -4.00045)
+       LLRLR vs    LRLRR: dVol=7.11e-15, theta_3D=(  +0.000,   +0.000) deg [sum=+0.000], ReR=(-4.84132, -3.55266)
+      LLLLLR vs   LRRRRR: dVol=1.24e-14, theta_3D=(  -0.000,   +0.000) deg [sum=+0.000], ReR=(-7.64454, -0.79595)
+      LLLLRR vs   LLRRRR: dVol=9.77e-15, theta_3D=(  +0.000,   -0.000) deg [sum=+0.000], ReR=(-6.96289, -3.93991)
+      LLLRLR vs   LRLRRR: dVol=8.88e-16, theta_3D=(  +0.000,   +0.000) deg [sum=+0.000], ReR=(-6.38179, -3.60011)
+     LLRLRLR vs  LRLRLRR: dVol=8.26e-14, theta_3D=(  -0.000,   +0.000) deg [sum=+0.000], ReR=(-6.51081, -5.22956)
+
+  [Chiral Reversal-Pair Comparison (w vs rev(w))]:
+     LLLRRLR vs  LLLRLRR: dVol=1.24e-14, theta_3D=(  +0.000,   -0.000) deg, ReR=(-7.04027, -7.04027)
+
+  [3D/4D Intrinsic Twist-Weighted Crowd Sum With SU(N) & SO(N) Traces (ZERO Turaev Scalar!)]:
+  Testing S_twist(r) = sum_w tr(rho(w)) * e^{-Vol(w)/2} * sin(theta_3D(w)) * cos(r * Vol(w)):
+  (Using 19 mirror+reversal-closed hyperbolic bundles, n = 2..7)
+   Group |  N |  RMS(S_twist, tr(w)) | RMS(S_twist, tr(w)-tr(rev)) |  active?
+      SU |  2 |         3.513807e-08 |                4.075613e-24 |      YES
+      SU |  3 |         3.375793e-08 |                4.765486e-24 |      YES
+      SU |  4 |         3.577741e-08 |                4.486693e-24 |      YES
+      SU |  5 |         3.347212e-08 |                5.067251e-24 |      YES
+      SU |  6 |         3.250508e-08 |                5.767252e-24 |      YES
+      SU |  7 |         3.248475e-08 |                5.698286e-24 |      YES
+      SO |  2 |         5.233397e-08 |                2.906488e-24 |      YES
+      SO |  3 |         3.558840e-08 |                4.206362e-24 |      YES
+      SO |  4 |         4.288111e-08 |                4.268630e-24 |      YES
+      SO |  5 |         3.383437e-08 |                4.380903e-24 |      YES
+      SO |  6 |         3.409198e-08 |                4.784003e-24 |      YES
+      SO |  7 |         3.211804e-08 |                5.181094e-24 |      YES
