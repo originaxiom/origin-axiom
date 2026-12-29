@@ -1,0 +1,16 @@
+LFLFLFFF 01: places 19968, motions 1087, |p| 0.1806; the hand of the closed ways: mean and spread over the places at T 0.02: ['0.022, 0.103', '0.023, 0.103']
+   T       without the sign: one place, sums over waves | with it: one place, sums
+   0.020   0.0874  nan | 0.0900  nan
+   0.030   0.3639  nan | 0.4115  nan
+   0.040   0.6209  nan | 0.7979  nan
+   0.050   0.7618  nan | 1.1223  nan
+   0.060   0.8041  0.7991 | 1.3552  1.3676
+LFLFLFFF 01: places 19968, motions 3461, |p| 0.1806; the hand of the closed ways: mean and spread over the places at T 0.07: ['0.202, 0.770', '0.346, 0.775']
+   T       without the sign: one place, sums over waves | with it: one place, sums
+   0.075   0.7627  0.7559 | 1.5548  1.5646
+   0.090   0.6703  0.6655 | 1.6272  1.6339
+   0.105   0.5689  0.5666 | 1.6222  1.6267
+LFLFLFFF 01: places 8424, motions 8683, |p| 0.1808; the hand of the closed ways: mean and spread over the places at T 0.12: ['0.125, 0.541', '0.338, 0.583']
+   T       without the sign: one place, sums over waves | with it: one place, sums
+   0.125   0.4469  0.4481 | 1.5518  1.5590
+   0.150   0.3248  0.3265 | 1.4205  1.4261

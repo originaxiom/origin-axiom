@@ -1,0 +1,24 @@
+LFLFLFFF 01 T 0.060, 44000 draws, seed 3 (46 s, of it 33 to begin with), 1654 motions, |p| 0.5846, the smooth copies miss 8e-03 1e-03 1e-03
+   ways without the sign        -0.0224 -0.2187 (0.0095 0.0079)
+   ways with it                 +0.0222 +0.2135 (0.0053 0.0083)
+   turned, both                 +0.0026 +0.0090 (0.0077 0.0141)
+   the force without the sign   +0.0024 +0.0038 (0.0134 0.0181)
+   the force with it            -0.0420 -0.4232 (0.0132 0.0181)
+LFLFLFFF 01 T 0.080, 44000 draws, seed 3 (48 s, of it 35 to begin with), 2718 motions, |p| 0.5846, the smooth copies miss 8e-03 1e-03 1e-03
+   ways without the sign        -0.0202 -0.2458 (0.0087 0.0067)
+   ways with it                 +0.0308 +0.3207 (0.0069 0.0074)
+   turned, both                 +0.0042 +0.0131 (0.0052 0.0093)
+   the force without the sign   +0.0149 +0.0880 (0.0121 0.0139)
+   the force with it            -0.0464 -0.5537 (0.0123 0.0136)
+LFLFLFFF 01 T 0.105, 44000 draws, seed 3 (53 s, of it 37 to begin with), 4778 motions, |p| 0.5846, the smooth copies miss 8e-03 1e-03 1e-03
+   ways without the sign        -0.0384 -0.2406 (0.0100 0.0073)
+   ways with it                 +0.0576 +0.3686 (0.0092 0.0090)
+   turned, both                 +0.0001 +0.0119 (0.0042 0.0069)
+   the force without the sign   +0.0194 +0.1400 (0.0142 0.0136)
+   the force with it            -0.0942 -0.5982 (0.0142 0.0134)
+LFLFLFFF 01 T 0.150, 44000 draws, seed 3 (54 s, of it 36 to begin with), 11562 motions, |p| 0.5846, the smooth copies miss 8e-03 1e-03 1e-03
+   ways without the sign        +0.0013 -0.2244 (0.0107 0.0080)
+   ways with it                 +0.0307 +0.3607 (0.0130 0.0105)
+   turned, both                 -0.0041 +0.0120 (0.0042 0.0065)
+   the force without the sign   +0.0279 +0.1483 (0.0174 0.0150)
+   the force with it            -0.0244 -0.5803 (0.0173 0.0145)

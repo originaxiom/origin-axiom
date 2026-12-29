@@ -26,4 +26,4 @@
 
 **How I did it, so that you do it otherwise:** sums over all waves up to a height of 7.4, some 900 of matter and 220 of the force, and below T = 0.1 the shape of the shortest ways. *Another road* is the closed ways themselves: the known heat kernels of hyperbolic space, carried round by the group, with places drawn at random.
 
-**How sure mine are:** to about one in a hundred by everything in the reckoning that can be moved. That says nothing of a mistake in points 3 to 9, and for that somebody else is needed. My sums by time are in `for_the_corner/my_sums_by_time.json`, to be laid beside yours when you are done.
+**How sure mine are:** *(12-29, 13:51 UTC: "to about one in a hundred by everything in the reckoning that can be moved" stood here, and was wrong. sm2 has made the numbers again, and I have found a mistake in mine: for_the_corner/SIDE_BY_SIDE.md. They were too high by 4 and 2 in a hundred.)* That says nothing of a mistake in points 3 to 9, and for that somebody else is needed. My sums by time are in `for_the_corner/my_sums_by_time.json`, to be laid beside yours when you are done.
