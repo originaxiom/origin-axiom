@@ -1,0 +1,16 @@
+(2) letters that follow the turning of space. Each row: five letters as pieces of the turnings; the alike pieces
+    that are left to be turned into one another, on a curved history, and on three ticks (the units 1, i, j, k)
+    (5,) | curved: 1 | three ticks: 2 + 1 + 1 + 1
+    (4, 1) | curved: 1 + 1 | three ticks: 2 + 1
+    (3, 2) | curved: 1 + 1 | three ticks: 1 + 1 + 1 + 1
+    (3, 1, 1) | curved: 2 + 1 | three ticks: 2 + 1 + 1 + 1
+    (2, 2, 1) | curved: 2 + 1 | three ticks: 2 + 1
+    (2, 1, 1, 1) | curved: 3 + 1 | three ticks: 3 + 1
+    (1, 1, 1, 1, 1) | curved: 5 | three ticks: 5
+(3) each letter takes one of the open signs, product plus
+    one sign open 16 {(3, 2): 10, (4, 1): 5, (5,): 1}
+    three signs open 256 {(2, 2, 1): 90, (2, 1, 1, 1): 60, (3, 1, 1): 60, (3, 2): 30, (4, 1): 15, (5,): 1}
+(4) closed histories with an odd number of exchanges, of up to eight letters l and p (p = add, then exchange), up to
+    rotation: how many signs of the two records come back; and how many phases a letter can take, |det(H - 1)|
+    letters: none / one / three signs open: {1: (1, 0, 0), 2: (0, 1, 0), 3: (1, 0, 1), 4: (0, 2, 0), 5: (3, 0, 1), 6: (0, 6, 0), 7: (7, 0, 3), 8: (0, 16, 0)}
+    together: {0: 12, 1: 25, 3: 5} ; phases = trace everywhere: True
