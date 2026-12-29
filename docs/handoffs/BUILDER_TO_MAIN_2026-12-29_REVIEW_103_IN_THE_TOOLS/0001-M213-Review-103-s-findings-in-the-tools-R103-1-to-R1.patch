@@ -1,0 +1,625 @@
+From 36ac6562722f462a8452c2783be0e0769a11c37f Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 29 Dec 2026 14:10:09 +0000
+Subject: [PATCH] M213: Review 103's findings in the tools (R103-1 to R103-7),
+ and the landings since the anchor printed at the landing
+
+---
+ CHANGELOG.md                                  |  12 ++
+ PROGRESS_LOG.md                               |   8 ++
+ README.md                                     |   2 +-
+ docs/views/CLOSED_DOORS.md                    |   2 +-
+ docs/views/CONTEXT_RECOVERY.md                |   2 +-
+ docs/views/REVIEWER.md                        |   4 +-
+ docs/views/THE_SPINE.md                       |   7 +-
+ scripts/checks/check_test_vacuity.py          |  22 +++-
+ scripts/checks/harvest_debt.py                |  14 ++-
+ scripts/checks/lead_debt.py                   |  14 ++-
+ scripts/checks/paper_provenance.py            |  10 +-
+ scripts/queue/land.py                         |  15 +++
+ scripts/views/generate.py                     |  37 ++++--
+ scripts/views/spine.py                        |  24 +++-
+ ...test_gates_are_a_function_of_the_commit.py |   3 +-
+ tests/test_review_103_tools.py                | 115 ++++++++++++++++++
+ 16 files changed, 256 insertions(+), 35 deletions(-)
+ create mode 100644 tests/test_review_103_tools.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 3c4c0140f..8dece8e6a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,17 @@
+ # Changelog
+ 
++## S311z13 REVIEW 103'S FINDINGS IN THE TOOLS, AND THE LANDINGS COUNTED AT THE LANDING (M213) (2026-12-29)
++
++- **R103-1.** The vacuity check, run by hand, prints what is switched off and ends with 1 on everything the gate refuses: NO-ASSERT, TAUTOLOGY, SWITCHED-OFF, and a CANNOT-FAIL or READS-NOTHING the gate does not hold by name. It ended with 0 on three of the five.
++- **R103-2.** Two open leads of one number and one registered date, with different titles, are a collision. The live register has none.
++- **R103-3.** The context view reads the nineteen earned from the scoreboard, where it had a typed 0 under "nothing here is hand-kept". The owner rows have no blank inside the bold. What B799 did is read from its own file and set against the ids counted now, a dash being a dash. Of the 550 counted, 12 are recorded as not computed, and all 12 are B799's; 538 have no record either way, and the pages no longer say that they were resolved.
++- **R103-4.** The provenance self-test fails on a fault of the live map. The appendix counts its claims, not claim-record pairs, and says what its table holds; the records are in the package's manifest.
++- **R103-5.** The spine keeps the first day a lock was added, through a move.
++- **R103-6.** The harvest counter dates a commit in UTC, at all four places.
++- **R103-7, one of four.** The test of a gate's day reads the day as the gate does, near midnight too. The other three wait on main's lines.
++- **The landing prints the landings since the last review's anchor**, counted as the review gates count them (main's wish).
++- One test per item, each red on the code before: tests/test_review_103_tools.py, eight.
++
+ ## S311z12 THE LAST OF THE STALE OPEN VERDICTS, AND THE BALL ON THE BILLIARD (P-334, the fourth part) (2026-12-27)
+ 
+ - **On a billiard the figure-eight's orbit is not the shortest, and it is not primitive** (B4). A billiard has mirrors, and with them the golden step, of determinant - 1, brings the ball back after 2 log phi; the figure-eight's orbit is that one run twice. A ball followed by its reflections shows it, and an orbit of trace 4 shows that the test can say no. On the modular surface, which has no mirrors, the old sentence holds. Its share of the orbit sum is 36.8 per cent at that cut and runs to about 34; the page had 37.8.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 54f7b56e8..dea109de5 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23825,3 +23825,11 @@
+ ## 2026-12-27 — S311z12: the last of the stale open verdicts, and the ball on the billiard (the builder)
+ 
+ One of the oldest pages says that the figure-eight is the shortest path a ball can take on a table with mirrors, and come back. It is not. *The ball is home after half of it.* The golden step carries it along the same line and turns it over once, and the mirror undoes the turn; the figure-eight is the same walk done twice. The programme has known for long that its history is a square. On this table one can see it.
++
++## 2026-12-29 — S311z13: Review 103's findings in the tools, and the landings counted at the landing (the builder)
++
++Review 103 found the tools saying more than they had looked at. A check run by hand said all was well where the gate would refuse. A page said that every closure of a kind had been resolved, and it had not compared the two lists. The fixes make each tool say only what it read.
++
++One thing came out that the review did not name. The pages counted 550 closures whose fact was not computed, and said B799 had resolved them all. Only 12 are recorded as not computed; B799 resolved those 12. The other 538 have no record either way. The page now says so, and claims nothing about them.
++
++Three small items of R103-7 are not here: the comments that say nine for ten and five for six, relay_debt.py on its day, and the name in test_b734. The seat could not tell from the review's words which lines were meant, and the readers' notes are not in the record; it asks main for them.
+diff --git a/README.md b/README.md
+index 6636106ef..6fb9ca816 100644
+--- a/README.md
++++ b/README.md
+@@ -29,7 +29,7 @@
+ | arcs with a verdict | 1824: 1354 PROVED, 407 NEGATIVE, 50 OPEN, 13 RETRACTED |
+ | points in the register | 980: 277 open (queued work, leads, and questions not yet decided), 703 closed |
+ | the last review | Review 103 (2026-12-28), anchor `78d2ad7fc` |
+-| the last landing | 2026-12-27; its entry heads `CHANGELOG.md` (the working record) |
++| the last landing | 2026-12-29; its entry heads `CHANGELOG.md` (the working record) |
+ <!-- STATE:END -->
+ 
+ ## Start here
+diff --git a/docs/views/CLOSED_DOORS.md b/docs/views/CLOSED_DOORS.md
+index 2f8582514..349c250ce 100644
+--- a/docs/views/CLOSED_DOORS.md
++++ b/docs/views/CLOSED_DOORS.md
+@@ -146,7 +146,7 @@
+ ## Closures whose discriminating fact was not computed (550)
+ 
+ The standing rule is that a negative is only as sound as the in-sandbox computation of
+-its discriminating fact. **B799 resolved all of these** — see `frontier/B799_uncomputed_doors/`.
++its discriminating fact. **`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 550 counted above, 538 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
+ 
+ | arc | claim killed | mechanism |
+ |---|---|---|
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 0eeee757a..92a7c9695 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -193,6 +193,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S311z13 REVIEW 103'S FINDINGS IN THE TOOLS, AND THE LANDINGS COUNTED AT THE LANDING (M213) (2026-12-29)”
+ - “S311z12 THE LAST OF THE STALE OPEN VERDICTS, AND THE BALL ON THE BILLIARD (P-334, the fourth part) (2026-12-27)”
+ - “S311z11 THE LONG PAGES OF AUGUST, READ FOR WHAT THEY SETTLED (P-334, the third part) (2026-12-27)”
+ - “S312x RELATIONS STAND, NUMBERS FALL (B2126; P-952, P-977, P-979) (2026-12-28)”
+@@ -200,7 +201,6 @@
+ - “S312v REVIEW 103 IS ENTERED (B2127; P-952, P-977, P-979) (2026-12-28)”
+ - “S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)”
+ - “S312t NONE, OR TWO ALIKE, OR ONE (B2126; P-977, P-979) (2026-12-28)”
+-- “S312s IT STANDS, AND NARROWER (B2126; P-976, P-977, P-979) (2026-12-28)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 971710d7c..3079a7bdb 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -57,9 +57,7 @@
+ ### The quality signal a reviewer should check first
+ 
+ **550 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
+-**All were resolved in `frontier/B799_uncomputed_doors/`**: 2 computed here in exact
+-arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not trusted), and
+-5 relabelled honestly as uncomputed with the reason stated.
++**`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 550 counted above, 538 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
+ 
+ ## Worked exemplars
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index ab4657ba2..8265dd791 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1662 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1667 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -415,6 +415,7 @@
+ - **B345** `PROVED` `test_b345_z3_deviation_texture.py` — “The Z/3 charges of the deviation modes force an anti-diagonal charge-conservation texture, independent of the E6-exponent grading.”
+ - **B346** `PROVED` `test_b346_cross_structure_map.py` — “The deviation space's symplectic conjugation lambda->1/lambda is exactly its Z/3 charge conjugation at the symmetric centre, while the E6-exponent spl”
+ - **B348** `PROVED` `test_b348_bloch_class_galois.py` — “The Bloch class β=2[e^{iπ/3}] has Galois orbit {β,−β} summing to zero, and at the Eisenstein point the duality involution z↦1−z coincides with Galois ”
++- **B350** `NEGATIVE` `test_b350_cyclic_cover_torsion_galois.py` — “The cyclic-cover abelian torsion class carries no forced choice: orders are the Lucas ladder |L_2n - 2|, the factor multiset is a symmetrizable Galois”
+ - — `test_atlas.py`
+ - — `test_trace_selector_c5.py`
+ 
+@@ -561,6 +562,7 @@
+ 
+ ## 2026-07-10
+ 
++- **B496** `PROVED` `test_b496_tm_endomorphism.py` — “The Thue-Morse trace map (z, z, xyz - x^2 - y^2 + 2) and its exact kappa-factorization kappa' - 2 = (kappa-2)(x^2+y^2-xyz) verified, with degree growt”
+ - **B497** `PROVED` `test_b497_monoid.py` — “End(F₂) on the character variety splits into four strata with exact κ-laws, plus two universal laws: κ=2 invariance and a toral classical shadow.”
+ - **B498** `NEGATIVE` `test_b498_mixed.py` — “Depth-3 mixed words refute both the golden monopoly and cyclotomic tameness — interaction fixed points birth genuinely wild S4 arithmetic.”
+ - **B504** `PROVED` `test_b504_b505.py` — “delta_M = 2: at the pointer state (1,1,1), the unique irreducible M-fixed character, the intertwiner t exists and det-normalized satisfies tr(t)^2 = 2”
+@@ -634,6 +636,7 @@
+ - **B556** `PROVED` `test_b556_three_half_law.py` — “ESTABLISHED exactly: T(M)=[[M,M],[M^2,M]] sends the golden Fibonacci matrix to the sigma_4 incidence matrix verbatim, and the field doubles at every v”
+ - **B557** `PROVED` `test_b557_carriers.py` — “ESTABLISHED exactly: the escalator's coupling rule (C,D)=(M,M^2) is FORCED at rung 1 and a CHOICE above it (B517 intertwining forces C=p(M)), plus the”
+ - **B559** `NEGATIVE` `test_b559_blackhole.py` — “The object's chain is critical with log-law entanglement, not area-law, and the figure-eight is a finite-action gravity instanton rather than a black ”
++- **B560** `PROVED` `test_b560_cells.py` — “Chat-3's campaign cells verified and re-derived: localized Z/11 carriers, prefix-independent observer-flow graph, 253-point certified atlas, exact Z[t”
+ - **B561** `NEGATIVE` `test_b561_klein_four.py` — “No Eisenstein ℤ/3 exists at the figure-eight's geometric point (its symmetry is Klein-four), so nothing selects SU(3)² inside F₄; the chain stops at F”
+ - **B561** `NEGATIVE` `test_b561_l50_crux.py` — “No Eisenstein ℤ/3 exists at the figure-eight's geometric point (its symmetry is Klein-four), so nothing selects SU(3)² inside F₄; the chain stops at F”
+ - **B563** `NEGATIVE` `test_b563_planck_null.py` — “The preregistered Planck-ratio retry nulls at every rung (p≈0.53, zero hits), with a plastic-seed control ladder landing closer than the object.”
+@@ -918,6 +921,7 @@
+ ## 2026-07-28
+ 
+ - **B789** `PROVED` `test_b789_intertwiner.py` — “An explicit intertwiner Q = S_iota * S_sd^{-1} conjugates transpose-with-reversal back to the Riley Sym^2 representation, which descends to pi_1(4_1);”
++- **B790** `NEGATIVE` `test_b790_maass.py` — “The Maass handoff's thesis is unsupported: LMFDB holds no Bianchi Laplace data, three tests are vacuous, and the valueless-object null stands.”
+ - **B791** `PROVED` `test_b791_weyl.py` — “Independently verified the B788 Maass bank and corrected the Weyl completeness criterion to dim(V_i) x W(T) per sector, dissolving the claimed live de”
+ - **B794** `PROVED` `test_b794_congruence.py` — “Re-derived from scratch: the figure-eight group is congruence of level exactly (4), and every trace norm is 0 or 3 mod 4, refuting the narrower norm-s”
+ - **B797** `PROVED` `test_b797_maass_harvest.py` — “Seventeen m004 Maass eigenvalues are certified (max |Δr|=5.4e−9) with exactly one parent Bianchi eigenvalue (r=7.072) settled by the projective-line S”
+@@ -2081,5 +2085,6 @@
+ 
+ ## 2026-12-29
+ 
++- — `test_review_103_tools.py`
+ - — `test_stale_open_verdicts_fourth_part.py`
+ - — `test_stale_open_verdicts_third_part.py`
+diff --git a/scripts/checks/check_test_vacuity.py b/scripts/checks/check_test_vacuity.py
+index a9a0b2228..ca0706c70 100644
+--- a/scripts/checks/check_test_vacuity.py
++++ b/scripts/checks/check_test_vacuity.py
+@@ -427,13 +427,31 @@
+     print(f"TAUTOLOGY: {len(tautology)}")
+     for x in tautology:
+         print("   ", x)
++    print(f"SWITCHED-OFF (the gate refuses every one): {len(r['SWITCHED-OFF'])}")
++    for x in r["SWITCHED-OFF"]:
++        print("   ", x)
+     print(f"BOTH-LITERAL (review queue, NOT a defect list -- see module docstring): "
+           f"{len(both_lit)}")
+     if "--both-literal" in sys.argv:
+         for x in both_lit:
+             print("   ", x)
+-    # only the two hard classes gate; BOTH-LITERAL needs human judgement
+-    return 1 if (no_assert or tautology) else 0
++    # CHANGED 2026-12-29 (Review 103, R103-1): it read "only the two hard classes gate", and a run by hand ended with 0 on what the gate
++    # refuses. It ends with 1 on each of them now: NO-ASSERT, TAUTOLOGY, SWITCHED-OFF, and a CANNOT-FAIL or READS-NOTHING not held by name in
++    # the gate's tables. BOTH-LITERAL and WORKS-OUT are reported and refuse nothing.
++    held_cf, held_rn = _held()
++    refused = no_assert or tautology or r["SWITCHED-OFF"] or [t for t in r["CANNOT-FAIL"] if t not in held_cf] or [t for t in r["READS-NOTHING"] if t not in held_rn]
++    print("what the gate refuses:", "nothing" if not refused else "see above")
++    return 1 if refused else 0
++
++
++def _held():
++    """the gate's tables of what was found and is held by name (scripts/gates/gates.py), so that a run by hand refuses what the gate refuses"""
++    sys.path.insert(0, os.path.join(ROOT, "scripts", "gates"))
++    try:
++        import gates
++        return gates.CANNOT_FAIL_AS_FOUND, gates.READS_NOTHING_AS_FOUND
++    finally:
++        sys.path.pop(0)
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/scripts/checks/harvest_debt.py b/scripts/checks/harvest_debt.py
+index 513233ab8..d95bd81f6 100644
+--- a/scripts/checks/harvest_debt.py
++++ b/scripts/checks/harvest_debt.py
+@@ -337,6 +337,12 @@
+ import relay_debt  # noqa: E402  (main's M86 point 3: the queue's record as the receipt, read the same way in both checks)
+ 
+ 
++def _utc_day(seconds):
++    """the day of a commit's time in UTC. CHANGED 2026-12-29 (Review 103, R103-6): it was datetime.date.fromtimestamp, the day by the
++    machine's own time zone, at four places, so that one commit had another age on another machine"""
++    return datetime.datetime.fromtimestamp(int(seconds), datetime.timezone.utc).date()
++
++
+ def _today():
+     """the commit's day, never the wall clock (commit_day.py): --today, then the seam OA_HARVEST_TODAY, then HEAD's date"""
+     return commit_day.today("OA_HARVEST_TODAY")
+@@ -664,7 +670,7 @@
+     `commits` is [(commit time, [paths])]; a commit that changes no file, as a clean merge, does not wait. A banking branch is not asked in this way: each of its
+     files grows old by itself (main's M156)"""
+     waiting = [ct for ct, paths in commits if paths]
+-    return len(waiting), max(((today - datetime.date.fromtimestamp(ct)).days for ct in waiting), default=0)
++    return len(waiting), max(((today - _utc_day(ct)).days for ct in waiting), default=0)
+ 
+ 
+ def reconcile(index_ids, rows_ids, new_ids_age, today_days=None):
+@@ -912,7 +918,7 @@
+         new_age, unmapped, cards_new = {}, [], {}
+         for p, ct in age_by_path.items():
+             ids = path_ids(seat, p, idx)
+-            age = (today - datetime.date.fromtimestamp(ct)).days
++            age = (today - _utc_day(ct)).days
+             if ids:
+                 for i in ids:
+                     new_age[i] = min(new_age.get(i, 10 ** 6), age)
+@@ -948,7 +954,7 @@
+             own = {p: ct for p, ct in own.items() if not RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)
+                    and not bank_routine(p, seat["bank"])}
+             items = bank_items(own, seat["bank"], _blobs(head, own), _held(main_ref))
+-            ages = {"file:" + p: (today - datetime.date.fromtimestamp(ct)).days for p, ct in items.items()}
++            ages = {"file:" + p: (today - _utc_day(ct)).days for p, ct in items.items()}
+             rec["new_unrowed"] += sorted(ages)
+             rec["aged"] += sorted(i for i, a in ages.items() if a > STALE_DAYS)
+             new_age.update(ages)
+@@ -994,7 +1000,7 @@
+         if seat.get("bank"):                        # R102-1 b, 2026-12-26: such a relay never grew old here, and the branch was said to hold banking files only
+             late = [p for p in unrowed_paths if p not in answered and p in all_own]
+             s["bank_items"] += late
+-            rec["aged"] += ["relay:" + p for p in late if (today - datetime.date.fromtimestamp(all_own[p])).days > STALE_DAYS]
++            rec["aged"] += ["relay:" + p for p in late if (today - _utc_day(all_own[p])).days > STALE_DAYS]
+         s["relays_unrowed_named_on_main"] = sorted(n for n in s["relays_unrowed"] if n in named_on_main(s["relays_unrowed"]))
+         # mirror lag
+         if len(seat["remotes"]) > 1 and seat["remotes"][1] in remotes:
+diff --git a/scripts/checks/lead_debt.py b/scripts/checks/lead_debt.py
+index f3d4a7cac..f14750d64 100644
+--- a/scripts/checks/lead_debt.py
++++ b/scripts/checks/lead_debt.py
+@@ -61,6 +61,11 @@
+     return commit_day.today("OA_LEAD_TODAY")
+ 
+ 
++def _title(rest):
++    """a lead's heading without its registration and what follows it: what tells two leads of one number apart"""
++    return re.split(r"\(registered", rest)[0].strip(" \u2014-").strip()
++
++
+ def parse_leads(text: str) -> dict:
+     """lead id -> dict(headings=[(lineno, level, rest)], date, closed, body)"""
+     lines = text.split("\n")
+@@ -85,15 +90,18 @@
+         d["closed"] = any(CLOSED_RE.search(h[3]) for h in d["headings"])
+         d["text"] = "\n".join(d["body"])
+         d["escalated"] = bool(ESCALATED_RE.search(d["text"]))
+-        # collision: two level-2 headings, neither closed, with DIFFERENT registered dates and different titles
++        # collision: two level-2 headings, neither closed, with different titles or different registered dates.
++        # CHANGED 2026-12-29 (Review 103, R103-2): it was keyed on the date alone, and two different open leads with one number and one
++        # date were no collision. Where the dates differ the list is of dates, as before; where only the titles do, of "date: title".
+         regs = {}
+         for (ln, level, _, rest) in d["headings"]:
+             if level != 2 or CLOSED_RE.search(rest) or "as registered" in rest or "STATUS UPDATE" in rest:
+                 continue
+             r = REG_RE.search(rest)
+             if r:
+-                regs.setdefault(r.group(1), []).append(ln)
+-        d["collision"] = sorted(regs) if len(regs) > 1 else []
++                regs.setdefault((r.group(1), _title(rest)), []).append(ln)
++        dates = sorted({k[0] for k in regs})
++        d["collision"] = (dates if len(dates) > 1 else ["%s: %s" % k for k in sorted(regs)]) if len(regs) > 1 else []
+     return leads
+ 
+ 
+diff --git a/scripts/checks/paper_provenance.py b/scripts/checks/paper_provenance.py
+index 024a27141..f379a6e5f 100644
+--- a/scripts/checks/paper_provenance.py
++++ b/scripts/checks/paper_provenance.py
+@@ -283,7 +283,8 @@
+     for d in real:
+         print(f"   DEFECT  §{d[0]}  {d[2]}: {d[3]}")
+     print("CONTROLS", "PASS" if caught else "FAIL -- the generator certifies anything")
+-    return 0 if caught else 1
++    # CHANGED 2026-12-29 (Review 103, R103-4): it ended with 0 when the plant was caught, whatever it had just listed of the live map
++    return 0 if caught and not real else 1
+ 
+ 
+ if __name__ == "__main__":
+@@ -293,13 +294,13 @@
+     if "--tex" in sys.argv and defects:
+         sys.exit("no table: %d defect(s), and the table says that there are none: " % len(defects) + "; ".join("%s: %s" % (d[2], d[3]) for d in defects[:6]))
+     if "--tex" in sys.argv:
+-        n_repro = sum(1 for r in rows if r[4])
++        n_repro = None                      # Review 103, R103-4: counted over the claims as the table shows them, below, and not over claim--record pairs
+         print(r"\section*{Appendix: where each claim is verified}\label{sec:provenance}")
+         print(r"""
+ This paper names no internal identifiers in its body, so that it can be read as mathematics rather
+ than as a report on a repository. That choice creates an obligation, and this appendix discharges
+-it: every load-bearing claim above is listed here against the record that establishes it, together
+-with \emph{how} it is checkable.
++it: every load-bearing claim above is listed here with the kind of backing it rests on and whether it re-runs by a script.
++The record that establishes each, its seals, scripts and locks are in the manifest of the verification package named below.
+ 
+ Two kinds of backing appear, and we distinguish them rather than letting one pass for the other.
+ \textbf{Settled} means the establishing result is itself closed --- proved, or a negative --- and
+@@ -352,6 +353,7 @@
+             c = claim.replace("&", "\\&").replace("_", "\\_").replace("^", "\\^{}")
+             b = "settled" if support == "settled" else "computed (enquiry open)"
+             how = "script + lock" if repro else "lock"
++            n_repro = (n_repro or 0) + bool(repro)
+             print(f"{c} & {b} & {how} \\\\")
+         print(r"\end{longtable}\endgroup")
+         print(rf"""
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index 143995790..da6e11573 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -671,8 +671,23 @@
+     status, report, _ = land(arg("--landing"), source=arg("--source"), work=arg("--work"), queue_dir=arg("--queue-dir"),
+                              at=arg("--at"), suite=arg("--suite") or SUITE, lock=arg("--lock"))
+     print("\n".join(report))
++    print(landings_since_anchor(_ or ROOT))
+     return status
+ 
+ 
++def landings_since_anchor(tree):
++    """main's wish of 2026-12-28 (M213): the landings since the last review's anchor, counted as the review gates count them, in the tree landed in"""
++    code = ("import sys; sys.path.insert(0, 'scripts/gates'); import gates as g; n, _ = g.review_status(); "
++            "print(n, g.REVIEW_OPEN, g.REVIEW_HARD)")
++    r = subprocess.run([sys.executable, "-c", code], cwd=str(tree), capture_output=True, text=True, timeout=120)
++    try:
++        n, opens, fires = r.stdout.split()
++    except ValueError:
++        return "landings since the last review's anchor: not counted here (%s)" % (r.stderr.strip().splitlines() or ["no answer"])[-1]
++    if n == "None":
++        return "landings since the last review's anchor: no anchor yet"
++    return "landings since the last review's anchor: %s (a review is opened by %s, and fires at %s)" % (n, opens, fires)
++
++
+ if __name__ == "__main__":
+     sys.exit(main(sys.argv[1:]))
+diff --git a/scripts/views/generate.py b/scripts/views/generate.py
+index 723002f7e..7b22fd87b 100644
+--- a/scripts/views/generate.py
++++ b/scripts/views/generate.py
+@@ -79,6 +79,31 @@
+     return arcs, kills
+ 
+ 
++def earned_count():
++    """how many of the nineteen are earned, as the total-inputs scoreboard keeps it (Review 103, R103-3: the view had a typed 0)"""
++    return int(json.load(open(os.path.join(ROOT, "docs", "total_inputs_scoreboard.json"), encoding="utf-8"))["earned"])
++
++
++def b799_note(unc):
++    """what B799 did with the closures whose fact was not computed, read from its own file and set against the ones counted now
++    (Review 103, R103-3: 2, 5 and 5 were typed beside a count that is computed, and 'all' was said of a list it did not read)"""
++    same = lambda s: re.sub(r"\s*[\u2014\u2013-]+\s*", " - ", str(s)).strip()
++    p = os.path.join(ROOT, "frontier", "B799_uncomputed_doors", "kill_graph_patch.json")
++    rows = json.load(open(p, encoding="utf-8")) if os.path.isfile(p) else []
++    by = Counter(r["disposition"] for r in rows); theirs = {same(r["id"]) for r in rows}
++    now = [same(r["id"]) for r in unc if r.get("fact_computed") is False]; inside = [i for i in now if i in theirs]; outside = [i for i in now if i not in theirs]
++    blank = sum(1 for r in unc if r.get("fact_computed") is None)          # no record either way: counted above, not said to be resolved
++    words = {"COMPUTED": "computed in exact arithmetic", "IN-REPO-CITED": "shown to rest on locks in other arcs (each lock re-run, not trusted)",
++             "HONEST-DOWNGRADE": "relabelled honestly as uncomputed with the reason stated"}
++    text = ("**`frontier/B799_uncomputed_doors/` resolved %d** of them: %s. " % (len(rows), "; ".join("%d %s" % (by[k], words.get(k, k.lower())) for k in by))
++            + ("All %d recorded here as not computed are among them." % len(now) if not outside else
++               "%d of the %d recorded here as not computed are among them; %s %s not." % (len(inside), len(now), ", ".join("`%s`" % x for x in outside), "is" if len(outside) == 1 else "are")))
++    if blank:
++        text += " Of the %d counted above, %d %s no record either way of whether the fact was computed, and nothing here says that %s resolved." % (
++            len(unc), blank, "has" if blank == 1 else "have", "it was" if blank == 1 else "they were")
++    return text
++
++
+ def view_coverage(arcs, kills):
+     """The view that must exist first: how much of the record is actually projected."""
+     n = len(arcs)
+@@ -202,8 +227,7 @@
+     unc = [r for r in kills if not r["fact_computed"]]
+     L += ["", f"## Closures whose discriminating fact was not computed ({len(unc)})\n",
+           "The standing rule is that a negative is only as sound as the in-sandbox computation of\n"
+-          "its discriminating fact. **B799 resolved all of these** — see "
+-          "`frontier/B799_uncomputed_doors/`.\n",
++          "its discriminating fact. " + b799_note(unc) + "\n",
+           "| arc | claim killed | mechanism |", "|---|---|---|"]
+     for r in unc:
+         L.append(f"| `{r['id']}` | {quoted(clip(r['claim_killed'], 110))} | `{quoted(r['kill_form'])}` |")
+@@ -258,10 +282,7 @@
+     L += [f"| *(all {len(forms)} mechanisms in `CLOSED_DOORS.md`)* | |", "",
+           "### The quality signal a reviewer should check first\n",
+           f"**{len(unc)} closures** were classified as having had their discriminating fact *not* "
+-          "computed in-sandbox -- a violation of the programme's own standing rule.\n"
+-          "**All were resolved in `frontier/B799_uncomputed_doors/`**: 2 computed here in exact\n"
+-          "arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not trusted), and\n"
+-          "5 relabelled honestly as uncomputed with the reason stated.\n",
++          "computed in-sandbox -- a violation of the programme's own standing rule.\n" + b799_note(unc) + "\n",
+           "## Worked exemplars\n",
+           "One of each disposition, so the ledger's vocabulary can be checked against real arcs.\n"]
+     for kind in ("PROVED", "NEGATIVE", "RETRACTED"):
+@@ -328,7 +349,7 @@
+     for k in ("QUEUED", "LEAD", "OWNER", "DONE", "DECLINED"):     # the register's own labels, quoted (C14, patch 9)
+         out.append("| … %s | %d |" % (quoted(k), sum(v for d, v in disp.items() if d.startswith(k))))
+     out.append("| harvest rows (the last number) | %d |" % last_h)
+-    out.append("| the Standard Model's 19 derived | 0 |\n")
++    out.append("| the Standard Model's 19 derived | %d |\n" % earned_count())   # Review 103, R103-3: it was a typed 0
+ 
+     # ---- the newest arcs
+     out.append("## The newest arcs\n")
+@@ -340,7 +361,7 @@
+     # ---- what waits for the owner, and the queue's head
+     owner = [c for c in cells if len(c) == 7 and c[4].startswith("OWNER")]
+     out.append("## Awaiting a decision (register rows whose disposition is %s)\n" % quoted("OWNER"))
+-    out.extend("- **%s** — %s → *%s*" % (c[0], quoted(clip(c[3], 220)), quoted(clip(c[5], 160))) for c in owner) if owner else out.append("- none")
++    out.extend("- **%s** — %s → *%s*" % (c[0].strip(), quoted(clip(c[3], 220)), quoted(clip(c[5], 160))) for c in owner) if owner else out.append("- none")   # R103-3: no blank inside the bold
+     out.append("")
+     # MENDED 2026-12-22 (the full read; docs/THE_PATH.md): the slot is written after its tag, "[LEAD] Q1", so a match on "Q1" at
+     # the start found nothing and this list stood empty from the tags' adoption on. The tag is read; leads come first; what is
+diff --git a/scripts/views/spine.py b/scripts/views/spine.py
+index 3f1ed3fba..8e07aae94 100644
+--- a/scripts/views/spine.py
++++ b/scripts/views/spine.py
+@@ -16,15 +16,27 @@
+     """an arc's own claim head, marked as a quotation (2026-11-13, C14, patch 9); the gate public-face empties it"""
+     return "\u201c%s\u201d" % s
+ 
+-def main(write=True):
+-    out = subprocess.run(["git","log","--diff-filter=A","--format=%ad|%H","--date=short",
+-                          "--name-only","--","tests/"], cwd=ROOT, capture_output=True, text=True).stdout
++def births(root):
++    """the day each test lock was first added, oldest first, a move keeping the day of the file it was moved from.
++    CHANGED 2026-12-29 (Review 103, R103-5): the log was read newest first and the first addition met was kept, so a lock added
++    twice had the later day; and a move is no addition, so a lock that was moved had the day of its move or none."""
++    out = subprocess.run(["git", "log", "--reverse", "--diff-filter=AR", "-M", "--format=%ad|%H", "--date=short",
++                          "--name-status", "--", "tests/"], cwd=root, capture_output=True, text=True).stdout
+     born, cur = {}, None
+     for line in out.splitlines():
+-        if "|" in line and re.match(r"\d{4}-\d{2}-\d{2}\|", line):
++        if re.match(r"\d{4}-\d{2}-\d{2}\|", line):
+             cur = line.split("|")[0]
+-        elif line.startswith("tests/") and line.endswith(".py"):
+-            born.setdefault(line, cur)
++            continue
++        parts = line.split("\t")
++        if parts[0] == "A" and len(parts) == 2:
++            born.setdefault(parts[1], cur)
++        elif parts[0].startswith("R") and len(parts) == 3:
++            born.setdefault(parts[2], born.get(parts[1], cur))
++    return {p: d for p, d in born.items() if p.startswith("tests/") and p.endswith(".py")}
++
++
++def main(write=True):
++    born = births(ROOT)
+     verdicts = {}
+     fdir = os.path.join(ROOT, "frontier")
+     for d in sorted(os.listdir(fdir)):
+diff --git a/tests/test_gates_are_a_function_of_the_commit.py b/tests/test_gates_are_a_function_of_the_commit.py
+index db259e0da..b9610acad 100644
+--- a/tests/test_gates_are_a_function_of_the_commit.py
++++ b/tests/test_gates_are_a_function_of_the_commit.py
+@@ -220,7 +220,8 @@
+ def test_a_debt_gate_answers_the_same_whatever_day_the_environment_names(monkeypatch):
+     """PV15.  The planted case set the day through the checkers' own seam, to the commit's date and to sixty days on."""
+     g = _gates()
+-    head = datetime.date.fromisoformat(_git(ROOT, "log", "-1", "--format=%cs", "HEAD"))
++    spec = importlib.util.spec_from_file_location("commit_day_for_the_day", ROOT / "scripts" / "checks" / "commit_day.py"); cd_ = importlib.util.module_from_spec(spec); spec.loader.exec_module(cd_)
++    head = cd_.later(*_git(ROOT, "log", "-1", "--format=%cs %ct", "HEAD").split())     # Review 103, R103-7: it was %cs alone, and near midnight that is not the gate's day
+     answers = {}
+     for days in (0, 60, 600):
+         for env in DATED.values():
+diff --git a/tests/test_review_103_tools.py b/tests/test_review_103_tools.py
+new file mode 100644
+index 000000000..b178a3df7
+--- /dev/null
++++ b/tests/test_review_103_tools.py
+@@ -0,0 +1,115 @@
++"""Review 103's findings in the tools, R103-1 to R103-7, and main's wish of M213: each test is red on the code as it stood before."""
++import datetime
++import importlib.util
++import json
++import os
++import pathlib
++import subprocess
++import sys
++import time
++
++import pytest
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(rel, name):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
++
++
++def test_the_vacuity_check_by_hand_refuses_what_the_gate_refuses(monkeypatch, capsys):
++    """R103-1: run by hand it printed nothing of what is switched off, and ended with 0 on it"""
++    ctv = _load("scripts/checks/check_test_vacuity.py", "ctv_r103")
++    empty = {k: [] for k in ("NO-ASSERT", "TAUTOLOGY", "BOTH-LITERAL", "CANNOT-FAIL", "READS-NOTHING", "WORKS-OUT", "SWITCHED-OFF")}
++    empty["total"] = {"tests": 1, "elsewhere": 0}
++    monkeypatch.setattr(ctv, "read_locks", lambda: dict(empty, **{"SWITCHED-OFF": ["tests/test_x.py::test_off"]}))
++    assert ctv.main() == 1 and "tests/test_x.py::test_off" in capsys.readouterr().out
++    monkeypatch.setattr(ctv, "read_locks", lambda: dict(empty, **{"READS-NOTHING": ["tests/test_x.py::test_idle"]}))
++    assert ctv.main() == 1                                                                # not held by name, so the gate refuses it
++    monkeypatch.setattr(ctv, "read_locks", lambda: empty); assert ctv.main() == 0         # and nothing is refused where nothing is found
++
++
++def test_two_leads_of_one_number_and_one_date_collide():
++    """R103-2: the collision was keyed on the registered date alone"""
++    ld = _load("scripts/checks/lead_debt.py", "ld_r103")
++    text = "## L999 — the first question (registered 2026-01-01)\n\nbody\n\n## L999 — another question (registered 2026-01-01)\n\nbody\n"
++    assert ld.parse_leads(text)["L999"]["collision"]
++    one = "## L998 — a question (registered 2026-01-01)\n\nbody\n\n### L998a — a part of it\n\nbody\n"
++    assert not ld.parse_leads(one)["L998"]["collision"]
++
++
++def test_the_context_view_reads_its_counts(monkeypatch):
++    """R103-3: a typed 0 under 'nothing here is hand-kept', the closures of B799 typed as 2, 5 and 5, and a blank inside the bold"""
++    gen = _load("scripts/views/generate.py", "gen_r103")
++    monkeypatch.setattr(gen, "earned_count", lambda: 3)
++    arcs = gen.load_arcs() if hasattr(gen, "load_arcs") else gen.collect()[0]
++    out = gen.view_context_recovery(arcs, [])
++    assert "| the Standard Model's 19 derived | 3 |" in out and "- ** P-" not in out
++    patch = json.load(open(ROOT / "frontier" / "B799_uncomputed_doors" / "kill_graph_patch.json"))
++    note = gen.b799_note([{"id": patch[0]["id"], "fact_computed": False}, {"id": "B0 \u2014 a closure of nobody's", "fact_computed": False}, {"id": "B1", "fact_computed": None}])
++    assert "resolved %d" % len(patch) in note and "1 of the 2 recorded here as not computed" in note and "B0 - a closure of nobody's" in note
++    assert "Of the 3 counted above, 1 has no record either way" in note and "`B1`" not in note
++    assert "All 1 recorded here" in gen.b799_note([{"id": patch[0]["id"].replace(" - ", " \u2014 "), "fact_computed": False}])     # a dash is a dash
++
++
++def test_the_provenance_self_test_fails_on_a_fault_of_the_live_map(monkeypatch, capsys):
++    """R103-4: --selftest listed the faults of the live map and ended green"""
++    pp = _load("scripts/checks/paper_provenance.py", "pp_r103")
++    monkeypatch.setattr(pp, "CLAIMS", pp.CLAIMS + [("9", "a planted claim on an arc that is open", ["B841"], "settled")])
++    assert pp.selftest() == 1
++    assert "DEFECT" in capsys.readouterr().out
++
++
++def test_the_appendix_counts_claims_and_says_what_its_table_holds():
++    """R103-4: it counted claim--record pairs as claims, and said that the table names the record and how to check it"""
++    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "checks" / "paper_provenance.py"), "--tex"], capture_output=True, text=True, cwd=str(ROOT))
++    assert r.returncode == 0, r.stderr
++    rows = [l for l in r.stdout.splitlines() if l.endswith(r"\\") and " & " in l and not l.startswith(r"\textbf")]
++    with_script = sum(1 for l in rows if l.rstrip(" \\").endswith("script + lock"))
++    assert ("ship a standalone re-running script" in r.stdout) and ("; %d additionally" % with_script) in r.stdout.replace("\n", " ")
++    assert "listed here against the record" not in r.stdout and "manifest of the verification package" in r.stdout
++
++
++def test_a_lock_added_twice_or_moved_keeps_its_first_day(tmp_path):
++    """R103-5: the newest addition was kept, and a move was no addition"""
++    sp = _load("scripts/views/spine.py", "sp_r103")
++    g = lambda *a, day=None: subprocess.run(["git", "-C", str(tmp_path), *a], capture_output=True, text=True, check=True,
++                                           env=dict(os.environ, GIT_AUTHOR_DATE=day or "2026-01-01T12:00:00Z", GIT_COMMITTER_DATE=day or "2026-01-01T12:00:00Z",
++                                                    GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@x", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@x"))
++    g("init", "-q"); (tmp_path / "tests").mkdir()
++    for day, step in (("2026-01-01", "add"), ("2026-02-01", "drop"), ("2026-03-01", "again"), ("2026-04-01", "move")):
++        f, h = tmp_path / "tests" / "test_a.py", tmp_path / "tests" / "test_b.py"
++        if step == "add": f.write_text("def test_a():\n    assert 1\n" * 3); (tmp_path / "tests" / "test_m.py").write_text("x = 1\n" * 40)
++        if step == "drop": f.unlink()
++        if step == "again": f.write_text("def test_a():\n    assert 2\n" * 3)
++        if step == "move": (tmp_path / "tests" / "test_m.py").rename(tmp_path / "tests" / "test_moved.py")
++        g("add", "-A"); g("commit", "-q", "-m", step, day=day + "T12:00:00Z")
++    born = sp.births(tmp_path)
++    assert born["tests/test_a.py"] == "2026-01-01" and born["tests/test_moved.py"] == "2026-01-01"
++
++
++def test_the_age_of_a_commit_is_counted_in_utc(monkeypatch):
++    """R103-6: datetime.date.fromtimestamp, the machine's own zone, at four places"""
++    hd = _load("scripts/checks/harvest_debt.py", "hd_r103")
++    seconds = int(datetime.datetime(2026, 1, 1, 12, tzinfo=datetime.timezone.utc).timestamp())
++    monkeypatch.setenv("TZ", "Pacific/Kiritimati"); time.tzset()
++    try:
++        assert hd._utc_day(seconds) == datetime.date(2026, 1, 1) != datetime.date.fromtimestamp(seconds)
++    finally:
++        monkeypatch.delenv("TZ"); time.tzset()
++    assert "datetime.date.fromtimestamp(" not in (ROOT / "scripts" / "checks" / "harvest_debt.py").read_text(encoding="utf-8")
++
++
++def test_the_landing_prints_the_landings_since_the_anchor(monkeypatch, capsys):
++    """main's wish of M213: the count, printed by the tool that lands, as the review gates count it"""
++    land = _load("scripts/queue/land.py", "land_r103")
++    monkeypatch.setattr(land, "land", lambda *a, **k: (0, ["landed"], None))
++    assert land.main(["--landing", "x"]) == 0
++    out = capsys.readouterr().out
++    sys.path.insert(0, str(ROOT / "scripts" / "gates"))
++    try:
++        import gates as G
++        n, _ = G.review_status()
++    finally:
++        sys.path.pop(0)
++    assert "landings since the last review's anchor: %s (a review is opened by %d, and fires at %d)" % (n, G.REVIEW_OPEN, G.REVIEW_HARD) in out
+-- 
+2.43.0
+
