@@ -1,0 +1,41 @@
+================================================================================
+OBJECTION 1A: Exact U(1)_Y = 2 Q_A - Q_V & Abelian 't Hooft Matching in 4+1
+================================================================================
+  Y = 2 Q_A - Q_V verified identically on (6, 4, 4-bar): Q_A=(+1,-1,-1) [AXIAL], Q_V=(0,+1,-1) [VECTOR].
+
+  Anomaly (1 family) |  UV SU(4)-ch |  B1=(446) only |    B1 + B2
+  ------------------------------------------------------------
+  Tr(Y)          |           -4 |             -4 |         -4
+  Tr(Y^3)        |          -64 |            -64 |        -64
+  Tr(A)          |           -2 |             -1 |         -2
+  Tr(A^3)        |           -2 |             -1 |         -2
+  Tr(V)          |            0 |              2 |          0
+  Tr(V^3)        |            0 |              8 |          0
+  Tr(A^2 V)      |            0 |              2 |          0
+  Tr(A V^2)      |           -8 |             -4 |         -8
+
+  WAIT — CHECK Tr(A) AND Tr(A^3) AT n_g = 1:
+    UV:      Tr(A) = -2, Tr(A^3) = -2
+    B1 + B2: Tr(A) = -2, Tr(A^3) = -2
+    B1 + B2 matches ALL SIX of (Y, Y^3, V, V^3, A^2 V, A V^2) — AND BOTH Tr(A) = -2 AND Tr(A^3) = -2 IDENTICALLY!!
+
+================================================================================
+OBJECTION 1B: Exact Non-Abelian 't Hooft Anomaly Matching at n_g = 3 (G_F = SU(3)^3 x U(1)_A x U(1)_V)
+================================================================================
+  UV anomaly vector (15 entries): [6, 4, 4, 3, 0, -2, 2, -2, -2, -6, 0, -6, 0, -24, 0]
+  Number of 3-fermion spin-1/2 SU(4)-singlet composite irreps (LLL + LRR): 10
+  Exact rational rank check (all 10 LLL+LRR composites): rank(M) = 9, rank([M|b]) = 10
+  --> NO SOLUTION EVEN OVER Q (IMPOSSIBLE to match all 15 anomalies of unbroken G_F with 3-fermion composites!)
+
+  Check reduced symmetry (SU(3)^3 broken, ONLY gauged U(1)_Y unbroken):
+    3 copies of B1 = (4 4 6)_{Y=-4} give Tr(Y) = -12 == UV(-12), Tr(Y^3) = -192 == UV(-192) -> EXACT MATCH!
+    (Even with SU(3)_diag unbroken: 1 x (3)_{-4} + 13 x (3)_0 matches ALL of SU(3)_diag^3, SU(3)_diag^2 Y, Y, Y^3!)
+
+================================================================================
+OBJECTION 2: Two-Sign Parting 3+1+1 (SU(3) x U(1)_A x U(1)_B)
+================================================================================
+  QCD condensate charge matrix [[+3, +1], [-3, -1]] has singular values [4.47213595e+00 1.68203748e-16]
+  Unbroken U(1) stabilizer dim = 1 (Q_EM = -0.1667*Q_A + +0.5000*Q_B = T_3 - Y/6)
+  Unconfined lepton Q_EM = [('nu_L', 0.0), ('e_L', -1.0), ('e^c', 1.0), ('nu^c', 0.0)]  --> MASSLESS PHOTON + CHARGED e^+- SURVIVE IN 3+1+1 TOO!
+
+P-987 SELF-ATTACK COMPLETE — EXIT 0 (0 of 19).
