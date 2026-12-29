@@ -1,0 +1,10 @@
+e6: 36 positive roots, dim 78, Jacobi on 3000 random triples: PASS
+subregular: triple True, blocks [17, 15, 11, 11, 9, 7, 5, 3], automorphisms True, centralizer dim 4, abelian True
+principal:  triple True, blocks [23, 17, 15, 11, 9, 3], automorphisms True, centralizer dim 4, abelian True
+DECISIVE: the subregular triple (2,2,2,0,2,2) is an sl2 triple and its 2T acts on e6 by automorphisms: PASS (blocks [17, 15, 11, 11, 9, 7, 5, 3])
+DECISIVE: the control: the principal triple gives B854's answer, a four-dimensional abelian centralizer: PASS (dim 4, abelian True)
+DECISIVE: the control that must find a non-abelian algebra: the centralizer of the order-6 element alone: PASS (dim 24, abelian False)
+DECISIVE: THE ANSWER: the centralizer of 2T under the subregular embedding has dimension 4 (B1258): PASS (dim 4)
+DECISIVE: e6's Killing form on it has rank 4, as on the principal one (a torus, B854's table): PASS (ranks 4 and 4)
+DECISIVE: the centralizer of 2T under the subregular embedding is ABELIAN
+ALL CHECKS PASS
