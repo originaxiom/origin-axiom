@@ -1,4 +1,6 @@
-# B2128 — *What is left does not cancel* is one line, and several lines of the argument had been saying it; and that the special points tell no letter from another follows, for five letters, and need not be put in
+# B2128 — *What is left does not cancel* is one line, and several lines of the argument had been saying it; and that the special points tell no letter from another is what brings the four dimensions with the five letters
+
+> **CORRECTED on the day on which it was written.** *Here stood, in the title, in section 1 and in the count: line 12 follows for five letters and need not be put in.* **The web seat has broken it within hours** (A186, row 2565; its card was public before its run, and it had not seen this page): main had taken the four dimensions for given, and the argument *derives* them from the five. Without line 12 five letters do in two dimensions as well. So the line stays, and the count has one line more. *(The folder keeps the name of the first hours.)*
 
 **Verdict: PROVED** for section 1 (whole numbers, every case; by main); **a draft** for sections 2 and 3, a count of our own lines by the one who wrote them. *sm3 has gone through the same lines on the same day without having seen this, and agrees in the main (section 4); one more is asked to count blind.* Data-free. **0 of 19.**
 
@@ -12,7 +14,7 @@ The author has said two things on 2026-12-29. *A choice between ways of which al
 - *On record:* B2064, B2083 (what stands on a closed history, and what does not), B2098 (a turn that tells the letters apart parts every family), B2116 (when the sums vanish), row 2451 (the last strict count, fourteen beside nine), row 2497 (left open, a history holds nothing), row 2498.
 - **Literature** (from memory): that sums over charges have to vanish on a folded space is asked at its special points is known (Horava and Witten, 1996; Scrucca, Serone, Silvestrini and Zwirner, 2001). *Not looked for:* the case of five letters below.
 
-## 1. Line 12 follows, for five letters
+## 1. What line 12 does
 
 Line 12: *at the special points nothing tells one letter from another.* Let it go. So let the turn take k of the five letters over and leave the others, and let it have a sign of its own on each of the three multiplets that an even number of letters makes. By line 4 the sums have to vanish, and they are asked at the points; by line 5 nothing else is there that could make them good.
 
@@ -22,7 +24,15 @@ Line 12: *at the special points nothing tells one letter from another.* Let it g
 
 *And if matter held all thirty-two products,* the sums vanish for two letters and for four as well, but then each state has its opposite of the other hand beside it, and **what is left cancels to nothing.**
 
-*Where it ends:* for seven letters in four dimensions two turned over pass as well, as line 12's own row says. So the line is gone for five, and for those with seven it stands.
+*Where it ends:* for seven letters in four dimensions two turned over pass as well, as line 12's own row says.
+
+**And for five letters in two dimensions one turned over, or four** (the web seat; main again, `verification/two_dimensions.py`). There the sums asked for are the number of states and the squares of their charges, and with one letter told from the others both vanish. So with five letters put in, *four* is the only number of dimensions **just because of line 12.** *Line 4 of the page had said that it comes with the five, and had not said by whose doing.*
+
+> **The web seat's rule:** *the sums vanish just if u is more than D/2 + 1,* u being the one of the two numbers, letters taken over and letters left, that is even or odd as D/2 + 1 is. **So the most dimensions are 2 u - 6, and u is how many letters are treated alike, and not how many there are.** *(224 cases for three to nine letters, no exception.)*
+
+**What can be had for it.** Whoever puts in *four dimensions, and the fewest letters with which anything charged is left,* has the five *and* line 12 as well (`two_dimensions.py`, whatever the turn does to the letters; B2129, section 1). That is two things put in for two. *Beside the plain theory it is no gain:* it has no points, and gets its four from the five alone.
+
+*The web seat's theorem goes further than the one above:* any products of the five letters, each any number of times, and any signs; then either no hand is left or the sums do not vanish, unless all letters are taken over or none. Its proof was followed by main.
 
 ## 2. One line that several had been saying
 
@@ -36,7 +46,7 @@ That is the principle, *existence is what remains when cancelling to nothing can
 | 8, first half: closed, after an odd number of exchanges | the same; left open, nothing is held (row 2497) | **the same,** *as long as no beginning is let in (row 2553)* |
 | 9, a spin of its own beside | nothing stands, and with a direction alone nothing either (B2083, section 2) | **something has to be beside; which, is line 10** |
 | 4, matter has a hand in the further dimensions | nothing has a hand | **the same;** the plain theory has it as well |
-| 12 | the sums do not vanish, or all cancels | **follows from 4, 5 and 11, for five letters** |
+| 12 | in four dimensions the sums do not vanish, or all cancels; *in two they do* | **it stays: it is what makes the dimensions four** |
 
 ## 3. A first count, by the author's five rules
 
@@ -49,10 +59,11 @@ That is the principle, *existence is what remains when cancelling to nothing can
 | a closed history is a space with lengths that stand still (7) | 1 | |
 | the turn done twice is nothing, and no axis (8, the other half) | 1: with an axis there is one family | |
 | what matter carries beside (9 and 10) | 1: a spin of 1/2, 3/2, 5/2 gives one, two, three families, a direction with a spin one and two | 1: there are three copies |
+| the points tell no letter from another (12) | 1 | *it has no points* |
 | a sign on the records, and that two letters carry it (13, 14) | 2 | 2 |
-| **together** | **12** | **10** |
+| **together** | **13** | **10** |
 
-*Before: fourteen beside nine.* **The distance is two where it was five.** And neither side has a line less that says how large anything is; there are none.
+*Before: fourteen beside nine; and for some hours twelve beside ten.* **The distance is three where it was five.** And neither side has a line less that says how large anything is; there are none.
 
 **What does not fall by this rule,** since other ways lead to other worlds that are quite sound: five letters; that matter holds one half; a direction and not a spin; the sign, and two letters and not four; no axis; the lengths that stand still.
 
@@ -64,7 +75,7 @@ That is the principle, *existence is what remains when cancelling to nothing can
 - **Line 6 is what could go most easily.** *A closed space with lengths, and a turn that leaves only points, and nothing when done twice:* with half a line more everything stands, and no history is spoken of. What is the history's own is not on that page.
 - **By leaving out lines the count cannot come below the plain theory's,** since all of that theory's lines but one are in ours, and ours beside. *Only a history that gives the five, the sign or the two for nothing could do it.*
 
-It left line 12 as doubtful; section 1 says that it follows. **So two counts, made apart, agree that ours is dearer by two lines or two and a half,** and not by five.
+It left line 12 as doubtful, and was right to. **The web seat has made a third pass on the same day, without having seen either** (row 2565): of the lines that it tried none falls whole, and only *odd* follows; of line 9 a part, that what matter carries has to have a half-whole spin. *It counts by the older rule and finds no gain.* **So three passes made apart have us dearer by five (the web seat, by the older cut), by three (this page) and by two and a half at the best (sm3). They agree on what follows, and not on how a half is counted; none has us cheaper.**
 
 ## What stands against it
 
@@ -77,4 +88,4 @@ It left line 12 as doubtful; section 1 says that it follows. **So two counts, ma
 
 ## Not claimed
 
-That the distance is two. That fewer lines make a theory true.
+That the distance is three. That fewer lines make a theory true.

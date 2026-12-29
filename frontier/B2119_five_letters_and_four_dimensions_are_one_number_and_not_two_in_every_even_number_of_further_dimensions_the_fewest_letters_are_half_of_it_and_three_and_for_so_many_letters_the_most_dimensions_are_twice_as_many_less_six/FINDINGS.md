@@ -24,7 +24,7 @@ If matter holds all products of the letters and is its own opposite, three world
 
 If matter is one of the two halves of the products in place of its own opposite, the same numbers stand wherever four divides D, and the others are not there.
 
-> **Whoever has chosen the one has the other. Five and four are one number.**
+> **Whoever has chosen the one has the other. Five and four are one number.** *[2026-12-29: with line 12 of the argument in it, that the points tell no letter from another. If one letter is told from the others five do in two dimensions as well (the web seat, A186, row 2565). It is how many letters are treated alike that goes with the dimensions.]*
 
 **Where it comes from** *(sm3)*: count the letters as two directions each, and with them the time; and the world by its directions of space. A spinor of both can be real and of one hand just if they differ by eight, 9 and 1, 11 and 3, 13 and 5. *This half knows nothing of the sums, and the sums know nothing of it, and they agree:* D as large as it may be, 2 N - 6, is where the difference is just eight, and for a smaller D it is more. So each of the worlds is the one before with one direction more of each kind, twice.
 

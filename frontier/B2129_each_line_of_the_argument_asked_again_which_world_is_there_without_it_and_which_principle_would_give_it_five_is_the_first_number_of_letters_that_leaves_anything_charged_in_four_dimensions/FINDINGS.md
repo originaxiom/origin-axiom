@@ -25,7 +25,7 @@ Let there be four further dimensions, N letters, and matter in one of the two ha
 
 > **Below five there is nothing, or no sound theory. Five is the first.** *And it is so for both forces.*
 
-*This is B2119's theorem for one number of dimensions, tried for one force more.* It exchanges one whole number for another: whoever says *four dimensions, and the fewest letters with which anything is left* need not say five. **It is no reason for four.** And *the fewest* is a wish; section 4 asks what it does elsewhere.
+*This is B2119's theorem for one number of dimensions, tried for one force more.* It exchanges one whole number for another: whoever says *four dimensions, and the fewest letters with which anything is left* need not say five. **It is no reason for four.** And *the fewest* is a wish; section 4 asks what it does elsewhere. *It holds whatever the turn does to the letters, and then line 12 comes with it (B2128, section 1, as corrected by the web seat).*
 
 ## 2. Six families, and how three may come of them
 

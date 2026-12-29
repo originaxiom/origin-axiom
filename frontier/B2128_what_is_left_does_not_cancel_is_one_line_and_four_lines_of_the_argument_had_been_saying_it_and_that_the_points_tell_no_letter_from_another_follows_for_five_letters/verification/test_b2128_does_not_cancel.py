@@ -20,4 +20,13 @@ def test_the_first_powers():
 
 
 def test_the_page():
-    assert "The distance is two where it was five." in PAGE and "It is main's count of main's own list" in PAGE and "0 of 19" in PAGE and "| **together** | **12** | **10** |" in PAGE
+    assert "The distance is three where it was five." in PAGE and "It is main's count of main's own list" in PAGE and "0 of 19" in PAGE and "| **together** | **13** | **10** |" in PAGE and "The web seat has broken it within hours" in PAGE
+
+
+def test_line_twelve_has_a_job():
+    """the web seat's case by hand: charges -4, 1, 1, 1, 1 with the first letter told apart: eight states of either hand, and the same squares"""
+    hand = {1: [], -1: []}
+    for n in (0, 2, 4):
+        for s in itertools.combinations(range(5), n): hand[-1 if 0 in s else 1].append(sum((-4, 1, 1, 1, 1)[i] for i in s))
+    assert len(hand[1]) == len(hand[-1]) == 8 and sum(q * q for q in hand[1]) == sum(q * q for q in hand[-1]) == 40 and sorted(hand[-1]) != sorted(hand[1])
+    r = subprocess.run([sys.executable, "-B", str(HERE / "two_dimensions.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0 and r.stdout == (HERE / "two_dimensions_out.txt").read_text(encoding="utf-8") and "2: [1, 4]" in r.stdout

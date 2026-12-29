@@ -23841,3 +23841,11 @@ Somebody who had been sure to one in a hundred was told by somebody else that it
 And the author asked what we had not dared to ask in five days of counting: not which of our lines can go, but what each of them is for. Four of them, it turns out, nobody can say a word for. That is where to look.
 
 0 of 19.
+
+## 2026-12-29 — Line 12 has a job (S313a)
+
+It had gone for six hours, and we had been pleased. Then somebody who knew nothing of our pleasure asked what else had been standing on it.
+
+The line says that two special points cannot tell one letter from another. It looked like a thing one could do without. It is why there are four dimensions on that page and not two.
+
+0 of 19.

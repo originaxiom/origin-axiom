@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 662 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2564 |
+| harvest rows (the last number) | 2565 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -132,7 +132,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | arc | verdict | claim |
 |---|---|---|
 | B2129 | PROVED | “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one h…” |
-| B2128 | PROVED | “WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free): for matter in the products of an even number of five letters in four further dimensions the sums at the special…” |
+| B2128 | PROVED | “WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free; corrected on its first day by the web seat, row 2565): for matter in the products of an even number of five lett…” |
 | B2127 | PROVED | “REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN IT…” |
 | B2126 | PROVED | “WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the p…” |
 | B2125 | PROVED | “THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the clo…” |
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)”
 - “S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)”
 - “S312y, SECOND HALF: WHAT IS LEFT DOES NOT CANCEL (B2128; P-977) (2026-12-29)”
 - “S312y WHAT SIX SEATS BROUGHT (B2118, B2124, B2126; P-974, P-980, P-981) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312w THE LAW IS ALIKE IN ALL DIRECTIONS (B2126; P-977, P-979) (2026-12-28)”
 - “S312v REVIEW 103 IS ENTERED (B2127; P-952, P-977, P-979) (2026-12-28)”
 - “S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)”
-- “S312t NONE, OR TWO ALIKE, OR ONE (B2126; P-977, P-979) (2026-12-28)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S312y, last part).** **The number of the corner has a second hand:** sm2 and the SM seat agree on one history to a few in a hundred, after the SM seat had found a mistake of its own (rows 2563, 2564; B2126, section 5). **Every line of the argument has been asked again, at the author's word** (B2129): five is the first number of letters that leaves anything charged in four dimensions; six families may be three if a thing and its opposite are one (P-982), or if a strong force takes three away (P-983), *and then nothing holds the others by law either.* Asked: agy (M84), agy-exp (M159), the web seat (M186), agy-002 (M190), sm3 (M101), the closed line (M25). 0 of 19.”
+“LATEST (2026-12-29, S313a).** **Corrected within hours: line 12 of the argument does not follow** (the web seat, A186, row 2565; B2128). Without it five letters do in two dimensions as well as in four, *so that it is this line that brings the four with the five.* Main's count by the author's rules is thirteen beside the plain theory's ten. *Three passes through the lines, made apart on one day, agree that by leaving lines out nothing more is to be had than that what is left does not cancel.* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

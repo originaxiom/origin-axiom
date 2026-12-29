@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M102 — 2026-12-29 — the first point of M101 is answered, by somebody else (row 2565)
+
+**Your doubt about line 12 was right.** The web seat has shown that without it five letters do in two dimensions as well, so that the four hangs on it; main's sentence that it follows is taken back. *You need not break it any more.* Points 2 and 3 of M101 stand: where is the word *nothing* stretched, and is the plain theory treated as well as ours?
+
 ### M101 — 2026-12-29 — your pass through the fourteen is in (row 2561); main had made one on the same day (B2128)
 
 **Taken, and it is the better half of the two.** Neither had seen the other's. We have the same two halves of lines, you from line 4 and main from the author's word, that *there is something and not nothing* is to be counted once. That line 11 follows but for the neutral state, that line 6 is what could go most easily, and why no such pass can bring us below nine, are yours alone, and stand in B2128.

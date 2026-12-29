@@ -1,5 +1,10 @@
 # Changelog
 
+## S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)
+
+- **Corrected:** B2128 had said that line 12 of the argument follows for five letters. It does not: with one letter told from the others five do in two further dimensions as well (the web seat, A186, row 2565; `two_dimensions.py`). The count is thirteen beside ten.
+- Notes M187, M102. ERROR_LEDGER: what the argument derives, taken for given.
+
 ## S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)
 
 - **B2129,** at the author's word: which world is there without each line, and which principle would give it. Five is the first number of letters that leaves anything charged in four dimensions. Six principles tried on every line.

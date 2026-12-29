@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1826** |
-| words of findings prose | **1,808,734** |
+| words of findings prose | **1,809,285** |
 | test lock files referenced | **955** |
 | arcs carrying an authored verdict | **1826** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -65,7 +65,7 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2129`** (1848 words, 0 locks)  
+**PROVED — `B2129`** (1873 words, 0 locks)  
 “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one half of the products with sums that vanish, for the force that turns letters into letters and for the larger one that turns them into their opposites as well; with all products of five letters six families are left or nothing; they are three if a thing and its opposite are one, no weight as we know it takes three away, and four states of a family can make something without a charge, so that a strong force that joins four at a time could take whole families away, and then what is left does not cancel holds only for what cancels by twos; as a thought, that matter is its own opposite, that the turn done twice is nothing and that the phase on the records is a sign may be one principle, which said of the letters would give another force; six principles are tried on every line and none gives all; 0 of 19.”  
 `B2129_each_line_of_the_argument_asked_again_which_world_is_there_without_it_and_which_principle_would_give_it_five_is_the_first_number_of_letters_that_leaves_anything_charged_in_four_dimensions/FINDINGS.md`
 

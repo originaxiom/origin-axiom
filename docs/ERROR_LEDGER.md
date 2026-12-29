@@ -429,3 +429,5 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *What to do:* when a price is said, every premise that the claim needs is in it, wherever on the page it stands.
 - **The count of landings not read (main's own, 2026-12-28).** Review 103 was opened when the gate refused a push, for the seventh time.
   *What to do:* the count is read before each landing, by the script that lands.
+- **What the argument derives, taken for given (main's own, 2026-12-29; the web seat, A186).** Main said that line 12 follows from the others for five letters, tried it in four dimensions alone, and told the author that a line had gone. The four is derived on that page, *with the help of line 12.* The web seat had made the same mistake in its draft; it had a cold reader before it wrote, and main had none.
+  *What to do:* to say that a line follows, take it away and let everything move that was got with it, and not only what it speaks of. And a line that has gone is told to the author when somebody else has tried to bring it back.
