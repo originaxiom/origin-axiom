@@ -1,0 +1,13 @@
+{
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "self_test": {
+    "json_mutations_caught": 64,
+    "json_mutations_missed": [],
+    "json_mutations_tested": 64,
+    "pipeline_faults_caught": 3,
+    "pipeline_faults_tested": 3,
+    "total_caught": 67,
+    "total_tested": 67
+  }
+}

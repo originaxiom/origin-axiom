@@ -1,0 +1,14 @@
+{
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "independent_haar_max_err": 7.467042394662245e-15,
+  "self_test": {
+    "json_mutations_caught": 63,
+    "json_mutations_missed": [],
+    "json_mutations_tested": 63,
+    "pipeline_faults_caught": 3,
+    "pipeline_faults_tested": 3,
+    "total_caught": 66,
+    "total_tested": 66
+  }
+}

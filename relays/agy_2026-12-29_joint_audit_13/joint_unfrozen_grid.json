@@ -1,0 +1,2018 @@
+{
+  "grid1_unfrozen_NDk_algebra": {
+    "algebra_line12_D4": {
+      "so2N": {
+        "D": 4,
+        "sound_N_even_half_k0": [
+          5,
+          7,
+          9
+        ]
+      },
+      "su": {
+        "D": 4,
+        "sound_N_even_half_k0": [
+          5,
+          7,
+          9
+        ]
+      },
+      "u_0": {
+        "D": 4,
+        "sound_N_even_half_k0": []
+      },
+      "u_sym": {
+        "D": 4,
+        "sound_N_even_half_k0": [
+          5,
+          7,
+          9
+        ]
+      }
+    },
+    "algebra_unfrozen_N5": {
+      "so2N": [
+        [
+          2,
+          1,
+          16
+        ],
+        [
+          2,
+          4,
+          16
+        ],
+        [
+          4,
+          0,
+          16
+        ],
+        [
+          4,
+          5,
+          16
+        ]
+      ],
+      "su": [
+        [
+          2,
+          1,
+          15
+        ],
+        [
+          2,
+          4,
+          15
+        ],
+        [
+          4,
+          0,
+          15
+        ],
+        [
+          4,
+          5,
+          15
+        ]
+      ],
+      "u_0": [],
+      "u_sym": [
+        [
+          2,
+          1,
+          16
+        ],
+        [
+          2,
+          4,
+          16
+        ],
+        [
+          4,
+          0,
+          16
+        ],
+        [
+          4,
+          5,
+          16
+        ]
+      ]
+    },
+    "even_half_N5_multiplet_signs": {
+      "2": [
+        [
+          1,
+          [
+            1,
+            1,
+            1
+          ],
+          15
+        ],
+        [
+          4,
+          [
+            1,
+            1,
+            1
+          ],
+          15
+        ]
+      ],
+      "4": [
+        [
+          0,
+          [
+            1,
+            1,
+            1
+          ],
+          15
+        ],
+        [
+          0,
+          [
+            1,
+            -1,
+            -1
+          ],
+          15
+        ],
+        [
+          5,
+          [
+            1,
+            1,
+            1
+          ],
+          15
+        ],
+        [
+          5,
+          [
+            1,
+            -1,
+            -1
+          ],
+          15
+        ]
+      ],
+      "6": []
+    },
+    "even_half_su_even_N_unfrozen_sound": [
+      [
+        8,
+        2,
+        4,
+        126
+      ]
+    ],
+    "even_half_su_fail_counts": {
+      "bad_sums": 267,
+      "empty_and_bad_sums": 16,
+      "no_charged_remainder": 108
+    },
+    "even_half_su_first_by_D": [
+      5,
+      4
+    ],
+    "even_half_su_first_by_N": [
+      5,
+      4
+    ],
+    "even_half_su_line12_pairs": [
+      [
+        5,
+        4
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        12
+      ]
+    ],
+    "even_half_su_unfrozen_N5_D": [
+      2,
+      4
+    ],
+    "even_half_su_unfrozen_sound": [
+      [
+        5,
+        2,
+        1,
+        15
+      ],
+      [
+        5,
+        2,
+        4,
+        15
+      ],
+      [
+        5,
+        4,
+        0,
+        15
+      ],
+      [
+        5,
+        4,
+        5,
+        15
+      ],
+      [
+        7,
+        2,
+        1,
+        63
+      ],
+      [
+        7,
+        2,
+        3,
+        63
+      ],
+      [
+        7,
+        2,
+        4,
+        63
+      ],
+      [
+        7,
+        2,
+        6,
+        63
+      ],
+      [
+        7,
+        4,
+        0,
+        63
+      ],
+      [
+        7,
+        4,
+        2,
+        63
+      ],
+      [
+        7,
+        4,
+        5,
+        63
+      ],
+      [
+        7,
+        4,
+        7,
+        63
+      ],
+      [
+        7,
+        6,
+        1,
+        63
+      ],
+      [
+        7,
+        6,
+        6,
+        63
+      ],
+      [
+        7,
+        8,
+        0,
+        63
+      ],
+      [
+        7,
+        8,
+        7,
+        63
+      ],
+      [
+        8,
+        2,
+        4,
+        126
+      ],
+      [
+        9,
+        2,
+        1,
+        255
+      ],
+      [
+        9,
+        2,
+        3,
+        255
+      ],
+      [
+        9,
+        2,
+        4,
+        255
+      ],
+      [
+        9,
+        2,
+        5,
+        255
+      ],
+      [
+        9,
+        2,
+        6,
+        255
+      ],
+      [
+        9,
+        2,
+        8,
+        255
+      ],
+      [
+        9,
+        4,
+        0,
+        255
+      ],
+      [
+        9,
+        4,
+        2,
+        255
+      ],
+      [
+        9,
+        4,
+        4,
+        255
+      ],
+      [
+        9,
+        4,
+        5,
+        255
+      ],
+      [
+        9,
+        4,
+        7,
+        255
+      ],
+      [
+        9,
+        4,
+        9,
+        255
+      ],
+      [
+        9,
+        6,
+        1,
+        255
+      ],
+      [
+        9,
+        6,
+        3,
+        255
+      ],
+      [
+        9,
+        6,
+        6,
+        255
+      ],
+      [
+        9,
+        6,
+        8,
+        255
+      ],
+      [
+        9,
+        8,
+        0,
+        255
+      ],
+      [
+        9,
+        8,
+        2,
+        255
+      ],
+      [
+        9,
+        8,
+        7,
+        255
+      ],
+      [
+        9,
+        8,
+        9,
+        255
+      ],
+      [
+        9,
+        10,
+        1,
+        255
+      ],
+      [
+        9,
+        10,
+        8,
+        255
+      ],
+      [
+        9,
+        12,
+        0,
+        255
+      ],
+      [
+        9,
+        12,
+        9,
+        255
+      ]
+    ],
+    "even_half_web_rule_odd_checked": 224,
+    "even_half_web_rule_odd_mismatches": 0,
+    "self_opposite_compatible_N1_cases": 8,
+    "self_opposite_compatible_Nge2_mismatches": 0,
+    "self_opposite_compatible_Nge2_tested": 160,
+    "self_opposite_su_fail_counts": {
+      "bad_sums": 132,
+      "empty_and_bad_sums": 4,
+      "no_charged_remainder": 4,
+      "no_compatible_self_opposite_action": 264
+    },
+    "self_opposite_su_first_by_D": [
+      4,
+      2
+    ],
+    "self_opposite_su_first_by_N": [
+      4,
+      2
+    ],
+    "self_opposite_su_line12_pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        12
+      ]
+    ],
+    "self_opposite_su_unfrozen_N5_D": [
+      2,
+      4
+    ],
+    "self_opposite_su_unfrozen_sound": [
+      [
+        4,
+        2,
+        4,
+        7
+      ],
+      [
+        5,
+        2,
+        4,
+        15
+      ],
+      [
+        5,
+        4,
+        5,
+        15
+      ],
+      [
+        6,
+        6,
+        6,
+        31
+      ],
+      [
+        7,
+        2,
+        4,
+        63
+      ],
+      [
+        7,
+        2,
+        6,
+        63
+      ],
+      [
+        7,
+        4,
+        5,
+        63
+      ],
+      [
+        7,
+        4,
+        7,
+        63
+      ],
+      [
+        7,
+        6,
+        6,
+        63
+      ],
+      [
+        7,
+        8,
+        7,
+        63
+      ],
+      [
+        8,
+        2,
+        4,
+        127
+      ],
+      [
+        8,
+        2,
+        6,
+        127
+      ],
+      [
+        8,
+        2,
+        8,
+        127
+      ],
+      [
+        8,
+        4,
+        5,
+        127
+      ],
+      [
+        8,
+        4,
+        7,
+        127
+      ],
+      [
+        8,
+        10,
+        8,
+        127
+      ],
+      [
+        9,
+        2,
+        4,
+        255
+      ],
+      [
+        9,
+        2,
+        6,
+        255
+      ],
+      [
+        9,
+        2,
+        8,
+        255
+      ],
+      [
+        9,
+        4,
+        5,
+        255
+      ],
+      [
+        9,
+        4,
+        7,
+        255
+      ],
+      [
+        9,
+        4,
+        9,
+        255
+      ],
+      [
+        9,
+        6,
+        6,
+        255
+      ],
+      [
+        9,
+        6,
+        8,
+        255
+      ],
+      [
+        9,
+        8,
+        7,
+        255
+      ],
+      [
+        9,
+        8,
+        9,
+        255
+      ],
+      [
+        9,
+        10,
+        8,
+        255
+      ],
+      [
+        9,
+        12,
+        9,
+        255
+      ]
+    ],
+    "self_opposite_total_cases_scanned": 432,
+    "u0_N5_D4_sums": {
+      "p1_sum_trace_dir": 40,
+      "p3_sum_trace_dir": 400
+    }
+  },
+  "grid2_unfrozen_signature": {
+    "eps_B_mod8_mismatches": 0,
+    "eps_own_spin_Cl03": -1,
+    "haar_checks_count": 9,
+    "haar_max_err": 7.393016642374145e-15,
+    "rows": [
+      {
+        "D": 2,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 5,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 0,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 2,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 4,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 1,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 2,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 3,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": 1,
+        "t_neg": 2,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 4,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 7,
+        "s_pos": 7,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 0,
+        "t_real": 1,
+        "unified_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 4,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 6,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 1,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 4,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 5,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 2,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 4,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 4,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 3,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 6,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 9,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": 1,
+        "t_neg": 0,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 6,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 7,
+        "s_pos": 8,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": 1,
+        "t_neg": 1,
+        "t_real": 1,
+        "unified_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 6,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 7,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 2,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 6,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 6,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 3,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 8,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 11,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 0,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 8,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 10,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 1,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 8,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 7,
+        "s_pos": 9,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 2,
+        "t_real": 1,
+        "unified_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 8,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 8,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 3,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 10,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 13,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 0,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 10,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 12,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 1,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 10,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 11,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": 1,
+        "t_neg": 2,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 10,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 7,
+        "s_pos": 10,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": 1,
+        "t_neg": 3,
+        "t_real": 1,
+        "unified_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 12,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 7,
+        "s_pos": 15,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 0,
+        "t_real": 1,
+        "unified_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 12,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 14,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 1,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 12,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 13,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 2,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 12,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 12,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 3,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": -1
+      },
+      {
+        "D": 14,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 17,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": 1,
+        "t_neg": 0,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 14,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 7,
+        "s_pos": 16,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": 1,
+        "t_neg": 1,
+        "t_real": 1,
+        "unified_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 14,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 15,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 2,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 14,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 14,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": 1,
+        "t_neg": 3,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 16,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 3,
+        "s_pos": 19,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 0,
+        "t_real": 1,
+        "unified_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 16,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 1,
+        "s_pos": 18,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 1,
+        "t_real": -1,
+        "unified_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "unified_with_own_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 16,
+        "eps_B": 1,
+        "eps_B_with_own_spin": -1,
+        "s_minus_t_mod8": 7,
+        "s_pos": 17,
+        "separate_real_even_Ns": [
+          2,
+          6
+        ],
+        "t_bilin": -1,
+        "t_neg": 2,
+        "t_real": 1,
+        "unified_real_Ns": [
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "y_D": 1
+      },
+      {
+        "D": 16,
+        "eps_B": -1,
+        "eps_B_with_own_spin": 1,
+        "s_minus_t_mod8": 5,
+        "s_pos": 16,
+        "separate_real_even_Ns": [
+          4,
+          8
+        ],
+        "t_bilin": -1,
+        "t_neg": 3,
+        "t_real": -1,
+        "unified_real_Ns": [
+          1,
+          2,
+          5,
+          6,
+          9
+        ],
+        "unified_with_own_real_Ns": [
+          3,
+          4,
+          7,
+          8
+        ],
+        "y_D": 1
+      }
+    ],
+    "separate_real_even_Ns_by_t": {
+      "0": {
+        "10": [
+          4,
+          8
+        ],
+        "12": [
+          2,
+          6
+        ],
+        "14": [
+          2,
+          6
+        ],
+        "16": [
+          4,
+          8
+        ],
+        "2": [
+          4,
+          8
+        ],
+        "4": [
+          2,
+          6
+        ],
+        "6": [
+          2,
+          6
+        ],
+        "8": [
+          4,
+          8
+        ]
+      },
+      "1": {
+        "10": [
+          4,
+          8
+        ],
+        "12": [
+          4,
+          8
+        ],
+        "14": [
+          2,
+          6
+        ],
+        "16": [
+          2,
+          6
+        ],
+        "2": [
+          4,
+          8
+        ],
+        "4": [
+          4,
+          8
+        ],
+        "6": [
+          2,
+          6
+        ],
+        "8": [
+          2,
+          6
+        ]
+      },
+      "2": {
+        "10": [
+          2,
+          6
+        ],
+        "12": [
+          4,
+          8
+        ],
+        "14": [
+          4,
+          8
+        ],
+        "16": [
+          2,
+          6
+        ],
+        "2": [
+          2,
+          6
+        ],
+        "4": [
+          4,
+          8
+        ],
+        "6": [
+          4,
+          8
+        ],
+        "8": [
+          2,
+          6
+        ]
+      },
+      "3": {
+        "10": [
+          2,
+          6
+        ],
+        "12": [
+          2,
+          6
+        ],
+        "14": [
+          4,
+          8
+        ],
+        "16": [
+          4,
+          8
+        ],
+        "4": [
+          2,
+          6
+        ],
+        "6": [
+          4,
+          8
+        ],
+        "8": [
+          4,
+          8
+        ]
+      }
+    },
+    "t0_equals_t1_table": false,
+    "t0_equals_t2_table": false,
+    "t1_equals_t2_table": false,
+    "t_bilin_invariant_across_t": true,
+    "y_D_invariant_across_t": true
+  },
+  "grid3_singlets_p981_rule5": {
+    "p981_c_half_min_value": "-16",
+    "p981_c_half_tied_even_half_D4": [
+      5,
+      7
+    ],
+    "p981_crossover_4_vs_5": "9/8",
+    "p981_crossover_5_vs_6": "11/16",
+    "p981_crossover_5_vs_7": "1/2",
+    "p981_crossover_6_vs_7": "13/32",
+    "p981_unfrozen_sets": {
+      "all_N": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "even_half_D4": [
+        5,
+        7,
+        9
+      ],
+      "even_half_unfrozen_k": [
+        5,
+        7,
+        8,
+        9
+      ],
+      "self_opposite_any_D": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "p981_unfrozen_table": [
+      {
+        "best_all_N": 7,
+        "best_even_half_D4": 7,
+        "best_even_half_unfrozen_k": 7,
+        "best_self_opposite_any_D": 7,
+        "c": "1/4"
+      },
+      {
+        "best_all_N": 6,
+        "best_even_half_D4": 5,
+        "best_even_half_unfrozen_k": 5,
+        "best_self_opposite_any_D": 6,
+        "c": "1/2"
+      },
+      {
+        "best_all_N": 6,
+        "best_even_half_D4": 5,
+        "best_even_half_unfrozen_k": 5,
+        "best_self_opposite_any_D": 6,
+        "c": "51/100"
+      },
+      {
+        "best_all_N": 5,
+        "best_even_half_D4": 5,
+        "best_even_half_unfrozen_k": 5,
+        "best_self_opposite_any_D": 5,
+        "c": "7/8"
+      },
+      {
+        "best_all_N": 5,
+        "best_even_half_D4": 5,
+        "best_even_half_unfrozen_k": 5,
+        "best_self_opposite_any_D": 5,
+        "c": "1"
+      },
+      {
+        "best_all_N": 4,
+        "best_even_half_D4": 5,
+        "best_even_half_unfrozen_k": 5,
+        "best_self_opposite_any_D": 4,
+        "c": "3/2"
+      },
+      {
+        "best_all_N": 2,
+        "best_even_half_D4": 5,
+        "best_even_half_unfrozen_k": 5,
+        "best_self_opposite_any_D": 4,
+        "c": "3"
+      },
+      {
+        "best_all_N": 2,
+        "best_even_half_D4": 5,
+        "best_even_half_unfrozen_k": 5,
+        "best_self_opposite_any_D": 4,
+        "c": "5"
+      }
+    ],
+    "r_state_neutral_singlets": {
+      "3": {
+        "so2N": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "su": [
+          1,
+          1,
+          2,
+          5
+        ],
+        "u_sym": [
+          0,
+          0,
+          0,
+          4
+        ]
+      },
+      "5": {
+        "so2N": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "su": [
+          1,
+          1,
+          4,
+          21
+        ],
+        "u_sym": [
+          0,
+          0,
+          0,
+          20
+        ]
+      },
+      "7": {
+        "so2N": [
+          0,
+          0
+        ],
+        "su": [
+          1,
+          1
+        ],
+        "u_sym": [
+          0,
+          0
+        ]
+      }
+    },
+    "rule5_threshold_sensitivity": {
+      "level_0_consistent_allows_paired": {
+        "mult_1_and_2_excluded_by_orientation": false,
+        "ours_absorbed_into_B2130": 0,
+        "ours_collapsed_into_L1": 0,
+        "ours_count": 16,
+        "ours_l2_domain_reduced_clauses": [],
+        "ours_lines": [
+          "L10_direction",
+          "L11_half",
+          "L12_points_alike",
+          "L13_sign",
+          "L14_two_letters",
+          "L1_dims_spin",
+          "L2_letters",
+          "L3_force",
+          "L4_five_sums",
+          "L4_hand",
+          "L5_nothing_else",
+          "L6_exchange",
+          "L7_space_still",
+          "L8a_closed_odd",
+          "L8b_order2_no_axis",
+          "L9_own_spin"
+        ],
+        "plain_count": 10,
+        "plain_l2_domain_reduced_clauses": [],
+        "plain_lines": [
+          "L11_half",
+          "L13_sign",
+          "L14_two_letters",
+          "L1_dims_spin",
+          "L2_letters",
+          "L3_force",
+          "L4_five_sums",
+          "L4_hand",
+          "L5_nothing_else",
+          "P_three_copies"
+        ],
+        "plain_status": "sound"
+      },
+      "level_1_pairwise_non_cancelling_B2128": {
+        "mult_1_and_2_excluded_by_orientation": false,
+        "ours_absorbed_into_B2130": 0,
+        "ours_collapsed_into_L1": 4,
+        "ours_count": 13,
+        "ours_l2_domain_reduced_clauses": [],
+        "ours_lines": [
+          "L10_direction",
+          "L11_half",
+          "L12_points_alike",
+          "L13_sign",
+          "L14_two_letters",
+          "L1_dims_spin",
+          "L2_letters",
+          "L3_force",
+          "L4_five_sums",
+          "L5_nothing_else",
+          "L7_space_still",
+          "L8b_order2_no_axis",
+          "ONE_not_cancel_by_twos"
+        ],
+        "plain_count": 10,
+        "plain_l2_domain_reduced_clauses": [],
+        "plain_lines": [
+          "L11_half",
+          "L13_sign",
+          "L14_two_letters",
+          "L1_dims_spin",
+          "L2_letters",
+          "L3_force",
+          "L4_five_sums",
+          "L5_nothing_else",
+          "ONE_not_cancel_by_twos",
+          "P_three_copies"
+        ],
+        "plain_status": "sound"
+      },
+      "level_1_plus_B2130_indistinguishability": {
+        "mult_1_and_2_excluded_by_orientation": false,
+        "ours_absorbed_into_B2130": 3,
+        "ours_collapsed_into_L1": 4,
+        "ours_count": 11,
+        "ours_l2_domain_reduced_clauses": [],
+        "ours_lines": [
+          "L10_direction",
+          "L11_half",
+          "L13_sign",
+          "L14_two_letters",
+          "L1_dims_spin",
+          "L2_letters",
+          "L4_five_sums",
+          "L5_nothing_else",
+          "L7_space_still",
+          "ONE_B2130_alike",
+          "ONE_not_cancel_by_twos"
+        ],
+        "plain_count": null,
+        "plain_l2_domain_reduced_clauses": null,
+        "plain_lines": null,
+        "plain_status": "refused_for_3_plain_copies_under_one_force_and_L5"
+      },
+      "level_2_orientation_sensitive_ge3": {
+        "mult_1_and_2_excluded_by_orientation": true,
+        "ours_absorbed_into_B2130": 0,
+        "ours_collapsed_into_L1": 4,
+        "ours_count": 13,
+        "ours_l2_domain_reduced_clauses": [
+          "L10_direction"
+        ],
+        "ours_lines": [
+          "L10_direction",
+          "L11_half",
+          "L12_points_alike",
+          "L13_sign",
+          "L14_two_letters",
+          "L1_dims_spin",
+          "L2_letters",
+          "L3_force",
+          "L4_five_sums",
+          "L5_nothing_else",
+          "L7_space_still",
+          "L8b_order2_no_axis",
+          "ONE_not_cancel_by_twos"
+        ],
+        "plain_count": 10,
+        "plain_l2_domain_reduced_clauses": [
+          "P_three_copies"
+        ],
+        "plain_lines": [
+          "L11_half",
+          "L13_sign",
+          "L14_two_letters",
+          "L1_dims_spin",
+          "L2_letters",
+          "L3_force",
+          "L4_five_sums",
+          "L5_nothing_else",
+          "ONE_not_cancel_by_twos",
+          "P_three_copies"
+        ],
+        "plain_status": "sound"
+      }
+    }
+  }
+}
