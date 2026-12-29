@@ -61,7 +61,7 @@ Already on three ticks no mixture can be renamed. **So the copies are decided by
 
 **The plainest reading, the first row, takes away the reason why the light ones are light.** Who says that the label is one of the history's directions has told three directions from seven. Then five terms may stand in the law with no small power, two of them join a label with its like, and all three u-kinds may weigh at once.
 
-- So **"directions" does decide three things, and the weights are not one of them.** Front 1 stands on both: *the long relation* needs the sentence alone (M98); *how far it is blurred,* the corner, and the order "at once, by going round, by two differences" need the second choice too.
+- So **"directions" does decide three things, and the weights are not one of them.** Front 1 stands on both: *the long relation* needs the sentence alone (M98) *[along the history; against terms at the two points it needs more, M106]*; *how far it is blurred,* the corner, and the order "at once, by going round, by two differences" need the second choice too.
 - *Who wants the order has to take the second or third row and pay there.* I see no way to have the first row and the order without the line of M98, that the law begins without what joins unlike kinds.
 
 **And what of it does the plain theory not say?** That they mix it says too. That they are no copies is a word about the law. *Only one and two is ours alone,* and with it the like block and the empty place in the tables, which is the long relation.

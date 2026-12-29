@@ -1,0 +1,10 @@
+a weight of 0.05 at the most, unlike for Q, d, L, e; 2,000 tables for each row
+lightest d-kind over heaviest | largest move of any mass, over the bound | typical move of l3/m3, in units of the weight | the same move if a table of that size is added
+   4.7e-03 | 0.954 | 0.14 | 23.8
+   5.7e-05 | 0.925 | 0.14 | 108.6
+   6.1e-07 | 0.935 | 0.14 | 200.5
+   6.2e-09 | 0.975 | 0.13 | 292.3
+each mass stays within the factor, however light it is: True
+the two small shares move by, in units of the weight (typical; nine in ten): t2 0.25, 0.58; t1 0.25, 0.59
+the shares move by a factor of the order of the weight as well: True
+ALL: True
