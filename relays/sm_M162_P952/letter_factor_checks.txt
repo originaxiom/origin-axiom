@@ -1,0 +1,15 @@
+LFLFLFFF 01 places 19968, waves of matter [147, 309, 147, 312], of the letter 111 111 (28 s)
+LFLFLFFF 01: lone entry 0.1311 (kept: 0.1311); the two orders -1.000
+heavy bendings by themselves, leg over its weight and own leg at T = 0.15: 1.25: +0.9 +1.2; 1.81: +1.0 +1.1; 2.61: +1.1 +1.1
+A done (58 s)
+B done (85 s)
+FFFFFL 11 places 7776, waves of matter [263, 540, 262, 534], of the letter 198 196 (11 s)
+FFFFFL 11: lone entry 0.2807 (kept: 0.2807); the two orders -1.000
+heavy bendings by themselves, leg over its weight and own leg at T = 0.15: 1.57: +0.6 +0.7; 2.19: +0.5 +0.6; 2.87: +0.5 +0.6
+A done (35 s)
+B done (57 s)
+LFLFFFF 11 places 7560, waves of matter [119, 249, 117, 243], of the letter 90 87 (9 s)
+LFLFFFF 11: lone entry 0.0909 (kept: 0.0909); the two orders -1.000
+heavy bendings by themselves, leg over its weight and own leg at T = 0.15: 1.33: +0.9 +0.9; 1.73: +1.0 +0.9; 2.68: +0.8 +0.8
+A done (16 s)
+B done (23 s)

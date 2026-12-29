@@ -63,7 +63,7 @@ Where size and bending meet there is no way to join them at any place. So what t
 ## 4. What is old, and what stands against it
 
 - *That only the heavy ones get their mass at once and the others by going round* is an old thought; Weinberg wrote it out in 2020 (Phys. Rev. D 101, 035020; arXiv:2001.06582), and says of his models that they are not realistic so far. *What is ours is that a history gives the corner, and one number for d and e together.*
-- **What the letter puts into the corner, with its own strength beside X, is computed since (relays/sm_M153_P979/REPORT.md, section 2), and it is as large as the force's, strength for strength, and mostly against it.** So the new line is a number of the history alone only while what gives mass is weak beside the force.
+- **What the letter puts into the corner, with its own strength beside X, is computed since (relays/sm_M153_P979/REPORT.md, section 2), and it is as large as the force's, strength for strength, and mostly against it** *(12-29, 19:36 UTC: no; a sign was wrong. By a kind's own number it lies along the force's corner; the table is mended there)***.** So the new line is a number of the history alone only while what gives mass is weak beside the force.
 - *The new line can be seen through by whoever knows the old books.* I have not worked out how it comes out, and shall not; nobody should before the author is asked. If it is ever asked, a history has to be named first, for there is one number for each.
 
 ## 5. What I had expected and what came

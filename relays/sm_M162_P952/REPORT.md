@@ -8,6 +8,7 @@
 2. **A reason of the law closes it, and it is the one that we have.** Every way for the letter to fill the light pair needs a number that is there only if what gives mass counts the letters. *In P-979's law there is no hole, to all orders, as long as the law has no differences. If the mass-giver counts a little, the light pair has its weight from that little, and the hole is a fixed small part of it, however light the pair is.*
 3. **So the hole is open only in the law in which nobody has a reason why the light ones are light.** There it has a formula and a band (section 1), *and it cannot be taken off all the same:* the neutral ones add to it with numbers that nobody sees. **That piece was on no list, mine included.**
 4. **What follows for the question:** not the free law but P-979's, with a little count where the lightest pair is to have something. *On own reverses that says more than the long relation, and with no hole: the heaviest pair alike, the lightest pair alike, and only the middle pair unlike, by a number of the history.* That the lightest are alike there I had not seen before.
+5. *(19:36 UTC)* **On the way a mistake of mine came out, and main has it** (B2126, section 5: "mostly against it"). A leg of the letter comes in with a minus, and I had given it a plus. *The hole is not touched.* The corner that what gives mass fills is: by a kind's own number it lies along the force's and not against it. Mended with its table in relays/sm_M153_P979/REPORT.md, section 2.
 
 ## 1. The formula, for the free law
 
@@ -60,7 +61,21 @@ The table of d is: size with step, weight U; the row of d, weight a; the block o
 
 *Whole tables of the third law,* 1000 draws for each history, eps = 0.003, X = 0.02: heaviest d over e 1.000 (0.997 to 1.003); middle 0.465 and 0.340 on the first two, which is |cd| : |ce| to a thousandth (on the third the corners are next to nothing, and no number of its middle pair is known); **lightest 1.001 (0.990 to 1.012), 1.000 (0.999 to 1.001), 1.002 (0.96 to 1.04).**
 
-*What still blurs the third law's lightest pair:* the force once round, N X with N known for a named history (B2126, section 3); the letter's own factor of that kind, some (M/(4 pi v))^2, **not reckoned yet and next on my list;** and on F F F F F L, where what turns space over does not keep to the reversal, half the square of 0.17.
+*What still blurs the third law's lightest pair:* the force once round, N X with N known for a named history (B2126, section 3); the letter's own factor of that kind, *reckoned since, section 3a;* and on F F F F F L, where what turns space over does not keep to the reversal, half the square of 0.17.
+
+## 3a. The letter's own factor on the lightest pair (19:36 UTC)
+
+*Expected in EXPECT_FACTOR.md, and changed there in one sign before its numbers were looked at.* Everything else that the letter does to the lone entry goes with the entry itself. **The lightest d-kind over the lightest e-kind is 1 + N X + Y n_y + U n_u + N' n_n,** Y, U and N' the squares of the weights of the heaviest d- or e-kind, u-kind and neutral one, over 4 pi v:
+
+| own reverse | n_y | n_u | n_n | *with a little count besides, in n_y: y11/y33 times* |
+|---|---|---|---|---|
+| L F L F L F F F, 01 | - 1.2 (- 1.6 to - 0.4) | - 5.2 (- 5.4 to - 5.0) | + 1.3 (+ 1.2 to + 1.3) | - 3.8 |
+| F F F F F L, 11 | - 0.6 (- 0.9 to - 0.1) | - 0.3 (- 2.1 to + 1.6) | - 0.4 (- 0.5 to - 0.3) | - 0.6 |
+| L F L F F F F, 11 | **- 21** (- 22 to - 21) | + 8 (+ 7 to + 11) | + 1.3 (+ 1.1 to + 1.8) | - 12 |
+
+*By hand it is legs and what goes between them, and all that knows no way round drops out:* n_y = 2 (F_A+ - F_B+), n_u = - (F'_A- + 2 F'_A+ - 3 F'_B+), n_n = F'_A- - F'_B+. *Checks:* the leg's sign, and + 2.1 to + 2.2 for + 2.3 where the way is short. One hand.
+
+**The middle pair, whole:** |X c + U k_u + Y k_y + N' k_n| for d over the same for e, with the mended table of relays/sm_M153_P979/REPORT.md, section 2. *So for a named history all that blurs the third law's three pairs has a formula now, and what is in it are X and the heaviest weights over 4 pi v.*
 
 ## 4. Against it
 
@@ -68,7 +83,7 @@ The table of d is: size with step, weight U; the row of d, weight a; the block o
 2. *That it counts a little is put in,* and why a little nobody can say. It is a small number put in openly, and what going round does then is to leave it small.
 3. The reason under it stands at the price that B2126, section 5, has: that what gives mass does not count is a line, and that the law turns label and space each by itself is another, or a reason with a price (M157, sm3's M98).
 4. That the heaviest and the lightest are alike is what plain SU(5) says of all three. **Ours is the middle pair,** and why only that one is unlike. So a yes on the lightest pair says little for us; a no says much against.
-5. The middle pair's number holds while what gives mass is weak beside the force; else the weights of the heaviest come in (relays/sm_M153_P979/REPORT.md, section 2).
+5. The middle pair's number holds while what gives mass is weak beside the force; else the weights of the heaviest come in (section 3a). *Those of the neutral ones nobody sees;* they come in there and in 3a, but not in the hole of this law.
 6. First order in the value. One hand for h; the sums are those of 12-28, checked there by a second road to a tenth.
 
 ## 5. Against what I had expected
@@ -76,7 +91,8 @@ The table of d is: size with step, weight U; the row of d, weight a; the block o
 - *No history, a reason of the law, the neutral ones, the band:* as expected.
 - *My old numbers:* they move by 6 in a hundred at the most, and by 15 for the smallest, with the better short times. In the measure of that page: 1.36 and - 0.70 for 1.33 and - 0.68; 1.88 and - 0.11 for 1.78 and - 0.13; - 0.22 and - 1.43 for - 0.22 and - 1.49 *(there all six stood with the other sign, which a phase of the law takes away).*
 - *A mistake on the way:* I had one of the two tables turned. The entries off the diagonal, which have to be nothing on an own reverse, showed it at once (3.9 in the place of 0.1).
+- *The letter's factor:* I had expected numbers between one half and ten, and none above 12.5. On the third history one is - 21, since the lone entry itself is small there, and four are below one half or just at it.
 
 ## 6. Programs
 
-`light_block.py` (from the sums of relays/sm_M153_P979/letter_by_time.py; runs beside by_time.py), `light_block.json`, `light_block_run.txt`; `three_laws.py`, `three_laws_run.txt`.
+`light_block.py` (from the sums of relays/sm_M153_P979/letter_by_time.py; runs beside by_time.py), `light_block.json`, `light_block_run.txt`; `three_laws.py`, `three_laws_run.txt`; `letter_factor.py`, `letter_factor_sum.py`, `letter_factor_run.txt`, `letter_factor_checks.txt`.
