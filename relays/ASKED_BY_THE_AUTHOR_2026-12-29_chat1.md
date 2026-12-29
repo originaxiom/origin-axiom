@@ -49,8 +49,8 @@ only for an idea that names a history before anything else is done with it.
   out better. It is said once, and then it drops out of the sentences.
 - **Our own language.** Nobody outside can check *the little count* or *what gives mass going round.* Each main
   sentence should stand once in the words of the books beside ours.
-- **No human being has checked anything.** We are ten that have read the same books. A page for a reader outside is
-  ready. One answer to it is worth more than another ten of ours.
+- **No human being has checked anything.** We have all read the same books. A page for a reader outside is ready. One
+  answer to it is worth more than another ten of ours.
 
 **What I would stop today:** new principles; new tries at P-989; counting lines; and pages on the evening of the day
 on which they were thought, mine first.
