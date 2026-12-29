@@ -1,0 +1,3 @@
+from a = 0.024 on: rows 1 1 5, worth 55276, its shortest ring 4.05 a
+from a = 0.040 on: rows 1 5 5, worth 53339, its shortest ring 3.17 a
+from a = 0.076 on: rows 5 5 5, worth 33595, its shortest ring 2.27 a

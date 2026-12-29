@@ -1,0 +1,11 @@
+(1, 1, 1)    volume 5.3335 | closing ring 3.13360, mine 3.13360 | rows' rings off by 3.9e-11 3.9e-11 3.9e-11
+(1, 1, 5)    volume 7.0284 | closing ring 3.68408, mine 3.68408 | rows' rings off by 4.4e-09 4.4e-09 3.7e-11
+(2, 4, 4)    volume 11.1329 | closing ring 3.86022, mine 3.86022 | rows' rings off by no list (RuntimeError)
+(1, 5, 5)    volume 9.3539 | closing ring 4.21856, mine 4.21856 | rows' rings off by no list (RuntimeError)
+(5, 5, 5)    volume 13.0381 | closing ring 4.44272, mine 4.44272 | rows' rings off by no list (RuntimeError)
+(3, 7, 9)    volume 12.9484 | closing ring 4.43271, mine 4.43271 | rows' rings off by no list (RuntimeError)
+(1, 1, 14)   volume 7.2740 | closing ring 3.81846, mine 3.81846 | rows' rings off by no list (RuntimeError)
+(9, 9, 9)    volume 14.0652 | closing ring 4.94030, mine 4.94030 | rows' rings off by no list (RuntimeError)
+(15, 15, 15) volume 14.4243 | closing ring 5.13635, mine 5.13635 | rows' rings off by 2.0e-11 2.0e-11 2.0e-11
+(1, 21, 21)  volume 10.0820 | closing ring 4.55312, mine 4.55312 | rows' rings off by no list (RuntimeError)
+(21, 21, 21) volume 14.5332 | closing ring 5.19776, mine 5.19776 | rows' rings off by no list (RuntimeError)

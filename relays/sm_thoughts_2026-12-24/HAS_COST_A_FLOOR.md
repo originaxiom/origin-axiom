@@ -1,5 +1,7 @@
 # Has cost a floor among all histories? (the SM seat, 2026-12-27, 00:58 UTC)
 
+*(12-29, 18:35 UTC: this page held half of a reason for line 14, that of the two signs only the one on two letters has a floor, and neither this seat nor main had seen it (B2131). What a shortest length does to it: relays/sm_M161_B2131/REPORT.md; with one, four has a floor as well, among all histories, and its best history always sits at that length.)*
+
 *After M138, on a sentence of my own (row 2441). Expectations public before the list was run (HAS_COST_A_FLOOR_EXPECT.md, fb4aabd93). Thought, not banked. No measured number; this seat is not blind for the long relation (row 2420), and no table of any history here was looked at. 0 of 19. Programs and runs: `has_cost_a_floor/`.*
 
 **In short.**

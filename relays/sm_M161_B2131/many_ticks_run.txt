@@ -1,0 +1,18 @@
+closing ring times the ticks: rows of 1: 9.40 11.17 12.39 12.55 12.57; rows of 5: 13.33 11.26 10.62 10.56 10.55; rows of 11: 15.11 12.75 11.91 11.82 11.82; rows of 21: 15.59 13.25 12.41 12.33 12.32
+two letters, no shortest length, rows of 5, 3 to 15 times: 35988 13509 13278 13546 10691 -563 -29194
+four a = 0.01 best: rows of 21, 201 times, worth   1.17e+12 =  1.170 / a^6 | rows' rings 2.56 a, closing ring 6.1 a, ticks times a 2.01 | per tick, long after: 1.77e+09
+four a = 0.02 best: rows of 15, 101 times, worth  2.059e+10 =  1.317 / a^6 | rows' rings 2.38 a, closing ring 6.0 a, ticks times a 2.02 | per tick, long after: -7.492e+08
+four a = 0.03 best: rows of 13,  71 times, worth  1.969e+09 =  1.435 / a^6 | rows' rings 2.06 a, closing ring 5.6 a, ticks times a 2.13 | per tick, long after: -1.729e+08
+four a = 0.05 best: rows of  9,  41 times, worth  1.001e+08 =  1.564 / a^6 | rows' rings 2.33 a, closing ring 5.6 a, ticks times a 2.05 | per tick, long after: -1.966e+07
+four a = 0.1  best: rows of  7,  25 times, worth  2.351e+06 =  2.351 / a^6 | rows' rings 1.74 a, closing ring 4.5 a, ticks times a 2.50 | per tick, long after: -7.495e+05
+four a = 0.15 best: rows of  7,  15 times, worth  2.502e+05 =  2.849 / a^6 | rows' rings 1.15 a, closing ring 5.0 a, ticks times a 2.25 | per tick, long after: -9.847e+04
+four a = 0.2  best: rows of  5,  13 times, worth   5.85e+04 =  3.744 / a^6 | rows' rings 1.39 a, closing ring 4.1 a, ticks times a 2.60 | per tick, long after: -2.237e+04
+four a = 0.3  best: rows of  5,   9 times, worth       7847 =  5.721 / a^6 | rows' rings 0.91 a, closing ring 4.0 a, ticks times a 2.70 | per tick, long after: -2365
+two  a = 0.01 best: rows of  5,   3 times, worth  3.599e+04 =  0.000 / a^6 | rows' rings 17.28 a, closing ring 444.3 a, ticks times a 0.03 | per tick, long after: -4.327e+09
+two  a = 0.02 best: rows of  5,   3 times, worth  3.599e+04 =  0.000 / a^6 | rows' rings 8.64 a, closing ring 222.1 a, ticks times a 0.06 | per tick, long after: -8.938e+08
+two  a = 0.03 best: rows of  5,   3 times, worth  3.599e+04 =  0.000 / a^6 | rows' rings 5.76 a, closing ring 148.1 a, ticks times a 0.09 | per tick, long after: -1.885e+08
+two  a = 0.05 best: rows of  5,   3 times, worth  3.598e+04 =  0.001 / a^6 | rows' rings 3.46 a, closing ring 88.9 a, ticks times a 0.15 | per tick, long after: -2.012e+07
+two  a = 0.1  best: rows of  5,   3 times, worth  2.468e+04 =  0.025 / a^6 | rows' rings 1.73 a, closing ring 44.4 a, ticks times a 0.30 | per tick, long after: -7.6e+05
+two  a = 0.15 best: rows of  5,   9 times, worth  1.056e+04 =  0.120 / a^6 | rows' rings 1.82 a, closing ring 8.0 a, ticks times a 1.35 | per tick, long after: -1.028e+05
+two  a = 0.2  best: rows of  5,   7 times, worth       6008 =  0.384 / a^6 | rows' rings 1.33 a, closing ring 7.8 a, ticks times a 1.40 | per tick, long after: -2.391e+04
+two  a = 0.3  best: rows of  5,   7 times, worth       1654 =  1.206 / a^6 | rows' rings 0.89 a, closing ring 5.2 a, ticks times a 2.10 | per tick, long after: -2841
