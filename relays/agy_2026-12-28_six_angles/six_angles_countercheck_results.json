@@ -1,0 +1,239 @@
+{
+ "angles_found": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   5,
+   1
+  ]
+ ],
+ "chebyshev_benchmarks": {
+  "0|plus": 9.533695261,
+  "3|minus": 3.703307801,
+  "3|plus": 5.879354158
+ },
+ "chebyshev_det_symmetry_and_haar": 2.191e-15,
+ "chebyshev_scanned_tones": {
+  "1": {
+   "minus": [
+    2.956458941,
+    4.513710761,
+    5.815015474,
+    6.783467732,
+    7.343304883
+   ],
+   "plus": [
+    2.956458941,
+    4.513710761,
+    5.815015474,
+    6.783467732,
+    7.343304883
+   ]
+  },
+  "2": {
+   "minus": [
+    3.536002093,
+    5.50405668,
+    6.646581356,
+    7.431799172
+   ],
+   "plus": [
+    3.536002093,
+    5.50405668,
+    6.646581356,
+    7.431799172
+   ]
+  }
+ },
+ "chebyshev_winding_off_line": {
+  "1": {
+   "minus": [
+    8.393e-17,
+    0.7182
+   ],
+   "plus": [
+    8.393e-17,
+    0.7182
+   ]
+  },
+  "2": {
+   "minus": [
+    1.4e-16,
+    0.7254
+   ],
+   "plus": [
+    1.4e-16,
+    0.7254
+   ]
+  }
+ },
+ "chebyshev_winding_on_line": {
+  "1": {
+   "minus": [
+    5.0,
+    0.8453
+   ],
+   "plus": [
+    5.0,
+    0.8453
+   ]
+  },
+  "2": {
+   "minus": [
+    4.0,
+    0.8042
+   ],
+   "plus": [
+    4.0,
+    0.8042
+   ]
+  }
+ },
+ "classes": 745,
+ "classes_16": 8798,
+ "discrepancies": [],
+ "expectation_S8_as_written": [
+  {
+   "expected": 2.95646,
+   "k": "1",
+   "r_32": 2.956458941,
+   "truncations_within_1e-6": 1,
+   "within_2e-5": 1
+  },
+  {
+   "expected": 4.51371,
+   "k": "1",
+   "r_32": 4.51371076,
+   "truncations_within_1e-6": 0,
+   "within_2e-5": 1
+  },
+  {
+   "expected": 5.81485,
+   "k": "1",
+   "r_32": 5.815015879,
+   "truncations_within_1e-6": 0,
+   "within_2e-5": 0
+  },
+  {
+   "expected": 3.536,
+   "k": "2",
+   "r_32": 3.536002093,
+   "truncations_within_1e-6": 1,
+   "within_2e-5": 1
+  },
+  {
+   "expected": 5.50406,
+   "k": "2",
+   "r_32": 5.504056679,
+   "truncations_within_1e-6": 0,
+   "within_2e-5": 1
+  },
+  {
+   "expected": 6.6466,
+   "k": "2",
+   "r_32": 6.646581347,
+   "truncations_within_1e-6": 0,
+   "within_2e-5": 1
+  },
+  {
+   "expected": 9.5337,
+   "k": "0",
+   "r_32": 9.533695253,
+   "truncations_within_1e-6": 0,
+   "within_2e-5": 1
+  },
+  {
+   "expected": 3.70331,
+   "k": "3",
+   "r_32": 3.703307801,
+   "truncations_within_1e-6": 1,
+   "within_2e-5": 1
+  },
+  {
+   "expected": 5.87935,
+   "k": "3",
+   "r_32": 5.879354158,
+   "truncations_within_1e-6": 1,
+   "within_2e-5": 1
+  }
+ ],
+ "history_peaks": {
+  "1": [
+   [
+    9.4,
+    3.961
+   ],
+   [
+    2.95,
+    3.606
+   ],
+   [
+    4.5,
+    2.939
+   ],
+   [
+    6.875,
+    2.118
+   ],
+   [
+    5.775,
+    1.864
+   ]
+  ],
+  "2": [
+   [
+    3.55,
+    3.944
+   ],
+   [
+    8.925,
+    3.345
+   ],
+   [
+    5.475,
+    2.742
+   ],
+   [
+    6.65,
+    2.197
+   ],
+   [
+    7.4,
+    1.962
+   ]
+  ]
+ },
+ "history_peaks_max_imag": {
+  "1": 6.106e-16,
+  "2": 6.523e-16
+ },
+ "induced_errors": {
+  "even": 1.343e-14,
+  "mirror": 0.0,
+  "odd": 0.0,
+  "relations": 1.55e-15,
+  "table_vs_phi": 5.331e-15
+ },
+ "max_abs_imag_sum": 1.61e-15,
+ "planted_faults_caught": 40,
+ "planted_faults_missed": [],
+ "planted_faults_total": 40
+}

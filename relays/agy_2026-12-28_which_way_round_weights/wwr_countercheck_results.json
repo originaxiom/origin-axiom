@@ -1,0 +1,427 @@
+{
+ "classes": 379,
+ "discrepancies": [],
+ "own_113": [
+  {
+   "J": 0.0,
+   "case": "real",
+   "max_d": 3.095e-15,
+   "restriction_gap": 1.0,
+   "twisted_gap": 0.1233
+  },
+  {
+   "J": -3.469e-18,
+   "case": "rephased real",
+   "max_d": 1.601e-15,
+   "restriction_gap": 1.0,
+   "twisted_gap": 0.1233
+  },
+  {
+   "J": 0.001309,
+   "case": "generic A",
+   "max_d": 0.03903,
+   "restriction_gap": 0.0,
+   "twisted_gap": 0.9898
+  },
+  {
+   "J": 0.03474,
+   "case": "generic B",
+   "max_d": 1.453,
+   "restriction_gap": 0.0,
+   "twisted_gap": 1.698
+  },
+  {
+   "J": 0.004773,
+   "case": "edge theta 0",
+   "max_d": 8.105e-15,
+   "restriction_gap": 0.7025,
+   "twisted_gap": 7.275
+  },
+  {
+   "J": -0.03585,
+   "case": "edge phi pi/2",
+   "max_d": 4.497e-15,
+   "restriction_gap": 0.1953,
+   "twisted_gap": 3.07
+  },
+  {
+   "J": -0.01536,
+   "case": "persymmetric on the locus",
+   "max_d": 4.169e-15,
+   "restriction_gap": 1.0,
+   "twisted_gap": 1.428e-14
+  },
+  {
+   "J": -0.01536,
+   "case": "persymmetric off the locus",
+   "max_d": 1.584,
+   "restriction_gap": 0.0,
+   "twisted_gap": 0.9141
+  },
+  {
+   "J": 0.01534,
+   "case": "generic on the locus",
+   "max_d": 0.1583,
+   "restriction_gap": 0.0,
+   "twisted_gap": 0.1134
+  }
+ ],
+ "own_finite": [
+  {
+   "divisible": 1,
+   "n": 1,
+   "separating_triples": 0,
+   "subgroups": 1,
+   "transitive_triples": 1,
+   "triples_tested_for_separation": 1
+  },
+  {
+   "divisible": 1,
+   "n": 2,
+   "separating_triples": 0,
+   "subgroups": 3,
+   "transitive_triples": 3,
+   "triples_tested_for_separation": 3
+  },
+  {
+   "divisible": 1,
+   "n": 3,
+   "separating_triples": 0,
+   "subgroups": 6,
+   "transitive_triples": 12,
+   "triples_tested_for_separation": 4
+  },
+  {
+   "divisible": 1,
+   "n": 4,
+   "separating_triples": 0,
+   "subgroups": 9,
+   "transitive_triples": 54,
+   "triples_tested_for_separation": 10
+  },
+  {
+   "divisible": 1,
+   "n": 5,
+   "separating_triples": 0,
+   "subgroups": 5,
+   "transitive_triples": 120,
+   "triples_tested_for_separation": 8
+  },
+  {
+   "divisible": 1,
+   "n": 6,
+   "separating_triples": 0,
+   "subgroups": 50,
+   "transitive_triples": 6000,
+   "triples_tested_for_separation": 240
+  },
+  {
+   "divisible": 1,
+   "n": 7,
+   "separating_triples": 0,
+   "subgroups": 14,
+   "transitive_triples": 10080,
+   "triples_tested_for_separation": 96
+  },
+  {
+   "divisible": 1,
+   "n": 8,
+   "separating_triples": 0,
+   "subgroups": 48,
+   "transitive_triples": 241920,
+   "triples_tested_for_separation": 1536
+  },
+  {
+   "divisible": 1,
+   "n": 9,
+   "separating_triples": 0,
+   "subgroups": 90,
+   "transitive_triples": 3628800,
+   "triples_tested_for_separation": 0
+  }
+ ],
+ "own_hearing_strata": [
+  [
+   8,
+   1,
+   1,
+   3,
+   2,
+   2,
+   0
+  ],
+  [
+   9,
+   1,
+   2,
+   3,
+   2,
+   2,
+   0
+  ],
+  [
+   9,
+   1,
+   2,
+   3,
+   2,
+   3,
+   0
+  ],
+  [
+   9,
+   2,
+   1,
+   3,
+   2,
+   2,
+   0
+  ],
+  [
+   9,
+   2,
+   1,
+   3,
+   3,
+   2,
+   0
+  ],
+  [
+   10,
+   0,
+   2,
+   4,
+   2,
+   3,
+   21
+  ],
+  [
+   10,
+   1,
+   1,
+   4,
+   2,
+   2,
+   0
+  ],
+  [
+   10,
+   1,
+   1,
+   4,
+   2,
+   3,
+   0
+  ],
+  [
+   10,
+   1,
+   1,
+   4,
+   3,
+   2,
+   0
+  ],
+  [
+   10,
+   1,
+   1,
+   4,
+   3,
+   3,
+   0
+  ],
+  [
+   10,
+   1,
+   3,
+   3,
+   2,
+   2,
+   0
+  ],
+  [
+   10,
+   1,
+   3,
+   3,
+   2,
+   3,
+   0
+  ],
+  [
+   10,
+   1,
+   3,
+   3,
+   2,
+   4,
+   0
+  ],
+  [
+   10,
+   2,
+   0,
+   4,
+   3,
+   2,
+   21
+  ],
+  [
+   10,
+   2,
+   2,
+   3,
+   2,
+   2,
+   0
+  ],
+  [
+   10,
+   2,
+   2,
+   3,
+   2,
+   3,
+   0
+  ],
+  [
+   10,
+   2,
+   2,
+   3,
+   3,
+   2,
+   0
+  ],
+  [
+   10,
+   2,
+   2,
+   3,
+   3,
+   3,
+   0
+  ],
+  [
+   10,
+   3,
+   1,
+   3,
+   2,
+   2,
+   0
+  ],
+  [
+   10,
+   3,
+   1,
+   3,
+   3,
+   2,
+   0
+  ],
+  [
+   10,
+   3,
+   1,
+   3,
+   4,
+   2,
+   0
+  ]
+ ],
+ "own_identities": {
+  "conj": 2.723e-14,
+  "imsum": 9.613e-13,
+  "mirror": 2.776e-14,
+  "relation": 2.22e-16,
+  "scramble": 6.04e-14
+ },
+ "own_pairs_never_heard": {
+  "10,0,2,4,2,3": [
+   "llllllllrlrr",
+   "lllllllrlrr",
+   "llllllrlrlrr",
+   "llllllrlrr",
+   "lllllrlrlrr",
+   "lllllrlrr",
+   "llllrlrlrlrr",
+   "llllrlrlrr",
+   "llllrlrr",
+   "llllrrlrrr",
+   "lllrlllrllrr",
+   "lllrlllrlrr",
+   "lllrllrlr",
+   "lllrllrlrlr",
+   "lllrllrlrr",
+   "lllrllrr",
+   "lllrllrrllrr",
+   "lllrlrlrlrr",
+   "lllrlrlrr",
+   "lllrlrlrrlr",
+   "lllrlrr"
+  ],
+  "10,2,0,4,3,2": [
+   "llllllllrlrr",
+   "lllllllrlrr",
+   "llllllrlrlrr",
+   "llllllrlrr",
+   "lllllrlrlrr",
+   "lllllrlrr",
+   "llllrlrlrlrr",
+   "llllrlrlrr",
+   "llllrlrr",
+   "llllrrlrrr",
+   "lllrlllrllrr",
+   "lllrlllrlrr",
+   "lllrllrlr",
+   "lllrllrlrlr",
+   "lllrllrlrr",
+   "lllrllrr",
+   "lllrllrrllrr",
+   "lllrlrlrlrr",
+   "lllrlrlrr",
+   "lllrlrlrrlr",
+   "lllrlrr"
+  ]
+ },
+ "own_witness": {
+  "conjugator_ok": 1,
+  "conjugator_parity": 1,
+  "cycle_type": [
+   1,
+   3,
+   9
+  ],
+  "cycle_type_of_reverse": [
+   1,
+   3,
+   9
+  ],
+  "distinct_odd_product_3_mod_4": 1,
+  "fixed_points": [
+   1,
+   1
+  ],
+  "generators_even": 1,
+  "mirror_conjugate_by_b": 1,
+  "piece_degree": 8008,
+  "prime_cycle_found": 7,
+  "primitive": 1,
+  "relations": 1,
+  "shape": [
+   5,
+   3,
+   3,
+   1,
+   1
+  ],
+  "transitive": 1
+ },
+ "pairs_exchanged_by_reverse": 111,
+ "planted_faults_caught": 62,
+ "planted_faults_missed": [],
+ "planted_faults_total": 62,
+ "reversed_word_matrix_error": 0
+}

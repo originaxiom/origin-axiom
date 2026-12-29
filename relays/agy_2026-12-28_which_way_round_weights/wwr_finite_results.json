@@ -1,0 +1,319 @@
+{
+ "census": [
+  {
+   "alternating": 1,
+   "median_share_separated": null,
+   "n": 10,
+   "other_tested": 6,
+   "other_untested": 0,
+   "sampled_actions": 13,
+   "separating_alternating": 0,
+   "separating_other": 0,
+   "symmetric": 6,
+   "tries": 4000
+  },
+  {
+   "alternating": 0,
+   "median_share_separated": null,
+   "n": 11,
+   "other_tested": 0,
+   "other_untested": 0,
+   "sampled_actions": 6,
+   "separating_alternating": 0,
+   "separating_other": 0,
+   "symmetric": 6,
+   "tries": 4000
+  },
+  {
+   "alternating": 0,
+   "median_share_separated": null,
+   "n": 12,
+   "other_tested": 51,
+   "other_untested": 0,
+   "sampled_actions": 60,
+   "separating_alternating": 0,
+   "separating_other": 0,
+   "symmetric": 9,
+   "tries": 3021
+  },
+  {
+   "alternating": 2,
+   "median_share_separated": 0.126126,
+   "n": 13,
+   "other_tested": 0,
+   "other_untested": 0,
+   "sampled_actions": 10,
+   "separating_alternating": 2,
+   "separating_other": 0,
+   "symmetric": 8,
+   "tries": 4000
+  },
+  {
+   "alternating": 5,
+   "median_share_separated": null,
+   "n": 14,
+   "other_tested": 22,
+   "other_untested": 5,
+   "sampled_actions": 44,
+   "separating_alternating": 0,
+   "separating_other": 0,
+   "symmetric": 12,
+   "tries": 4000
+  }
+ ],
+ "full_family": [
+  {
+   "actions": 1,
+   "congruence_actions": 1,
+   "congruence_and_separating": 0,
+   "homomorphisms": 1,
+   "image_orders": [
+    1
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 1,
+   "separating_actions": 0,
+   "subgroups_by_hall": "1",
+   "subgroups_from_actions": "1"
+  },
+  {
+   "actions": 3,
+   "congruence_actions": 3,
+   "congruence_and_separating": 0,
+   "homomorphisms": 4,
+   "image_orders": [
+    2,
+    2,
+    2
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 2,
+   "separating_actions": 0,
+   "subgroups_by_hall": "3",
+   "subgroups_from_actions": "3"
+  },
+  {
+   "actions": 2,
+   "congruence_actions": 2,
+   "congruence_and_separating": 0,
+   "homomorphisms": 22,
+   "image_orders": [
+    6,
+    6
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 3,
+   "separating_actions": 0,
+   "subgroups_by_hall": "6",
+   "subgroups_from_actions": "6"
+  },
+  {
+   "actions": 3,
+   "congruence_actions": 3,
+   "congruence_and_separating": 0,
+   "homomorphisms": 148,
+   "image_orders": [
+    4,
+    24,
+    24
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 4,
+   "separating_actions": 0,
+   "subgroups_by_hall": "9",
+   "subgroups_from_actions": "9"
+  },
+  {
+   "actions": 1,
+   "congruence_actions": 1,
+   "congruence_and_separating": 0,
+   "homomorphisms": 1036,
+   "image_orders": [
+    60
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 5,
+   "separating_actions": 0,
+   "subgroups_by_hall": "5",
+   "subgroups_from_actions": "5"
+  },
+  {
+   "actions": 16,
+   "congruence_actions": 16,
+   "congruence_and_separating": 0,
+   "homomorphisms": 14656,
+   "image_orders": [
+    6,
+    6,
+    12,
+    12,
+    12,
+    12,
+    24,
+    24,
+    24,
+    24,
+    36,
+    48,
+    48,
+    48,
+    48,
+    60
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 6,
+   "separating_actions": 0,
+   "subgroups_by_hall": "50",
+   "subgroups_from_actions": "50"
+  },
+  {
+   "actions": 2,
+   "congruence_actions": 0,
+   "congruence_and_separating": 0,
+   "homomorphisms": 136984,
+   "image_orders": [
+    5040,
+    5040
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 7,
+   "separating_actions": 0,
+   "subgroups_by_hall": "14",
+   "subgroups_from_actions": "14"
+  },
+  {
+   "actions": 9,
+   "congruence_actions": 7,
+   "congruence_and_separating": 0,
+   "homomorphisms": 1894432,
+   "image_orders": [
+    24,
+    24,
+    48,
+    48,
+    48,
+    48,
+    336,
+    336,
+    336
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 8,
+   "separating_actions": 0,
+   "subgroups_by_hall": "48",
+   "subgroups_from_actions": "48"
+  },
+  {
+   "actions": 10,
+   "congruence_actions": 2,
+   "congruence_and_separating": 0,
+   "homomorphisms": null,
+   "image_orders": [
+    36,
+    108,
+    108,
+    504,
+    504,
+    648,
+    648,
+    362880,
+    362880,
+    362880
+   ],
+   "images_of_order_168": 0,
+   "mirror_separating_actions": 0,
+   "n": 9,
+   "separating_actions": 0,
+   "subgroups_by_hall": null,
+   "subgroups_from_actions": "90"
+  }
+ ],
+ "pairs_exchanged_by_reverse": 111,
+ "witness": {
+  "a": [
+   0,
+   2,
+   1,
+   4,
+   3,
+   7,
+   9,
+   5,
+   11,
+   6,
+   12,
+   8,
+   10
+  ],
+  "b": [
+   0,
+   3,
+   4,
+   1,
+   2,
+   8,
+   10,
+   11,
+   5,
+   12,
+   6,
+   7,
+   9
+  ],
+  "c": [
+   1,
+   0,
+   5,
+   3,
+   6,
+   2,
+   4,
+   11,
+   10,
+   12,
+   8,
+   7,
+   9
+  ],
+  "centralizer_generator_parities": [
+   0,
+   0,
+   0
+  ],
+  "conjugator_carries_one_to_the_other": 1,
+  "conjugator_parity": 1,
+  "cycle_type_of_image": [
+   1,
+   3,
+   9
+  ],
+  "cycle_type_of_image_of_reverse": [
+   1,
+   3,
+   9
+  ],
+  "degree_of_each_separating_piece": 8008,
+  "fixed_points_of_image_and_of_reverse": [
+   1,
+   1
+  ],
+  "image_order": 3113510400,
+  "n": 13,
+  "separating_shape": [
+   5,
+   3,
+   3,
+   1,
+   1
+  ],
+  "word": "lllllrllrrr"
+ }
+}
