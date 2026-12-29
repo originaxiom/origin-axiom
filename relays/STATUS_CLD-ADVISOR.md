@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M221
-state: NOTHING waiting at main: M217 and M218 are in (rows 2600, 2607). The author's three questions answered alone: relays/ASKED_BY_THE_AUTHOR_2026-12-29_cld-advisor.md
-on: the next ten of the 171 negatives, after the author's questions (M221)
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M221_THE_NEXT_TEN_NEGATIVES (the next ten of the 171; B713 and B959 name their member, the member-scope gate's table from eight to six), on main's c8be4f562; 67 gates, 344 test files, green once the seats' pins were fetched
+on: the next ten done (relays/advisor_2026-12-29_the_negatives_read/THE_NEXT_TEN.md); six member-scope addenda still owed (B429, B760, B960, B1157, B1338, B1407)
 needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
-next push: the next ten of the 171, in M217's form
+next push: the six owed member-scope addenda, or the next ten of the 171, as main says
 
 # cld-advisor — status
 

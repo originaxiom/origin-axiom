@@ -1,0 +1,468 @@
+From a0cb5bfb7030b3dbaaa5ff61df6e3ad425b4105b Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 29 Dec 2026 22:04:37 +0000
+Subject: [PATCH] M221: the next ten negatives on which most rests (P-986);
+ B713 and B959 name their member (P-589), the gate's frozen table from eight
+ to six
+
+---
+ CHANGELOG.md                                  | 10 +++
+ PROGRESS_LOG.md                               |  6 ++
+ docs/EARLY_RECORD_INDEX.md                    | 70 +++++++++----------
+ docs/views/CONTEXT_RECOVERY.md                |  2 +-
+ docs/views/REVIEWER.md                        |  2 +-
+ docs/views/VERDICT_LEDGER.md                  |  6 +-
+ .../B1617_the_weave_at_tau_omega/FINDINGS.md  |  4 ++
+ .../FINDINGS.md                               |  4 ++
+ .../arc_verdict.json                          |  2 +-
+ frontier/B713_chirality/FINDINGS.md           |  6 ++
+ frontier/B713_chirality/arc_verdict.json      |  2 +-
+ frontier/B959_nontoral_rank4/FINDINGS.md      |  4 ++
+ frontier/B959_nontoral_rank4/arc_verdict.json |  2 +-
+ scripts/atlas/atlas_data.json                 |  3 +-
+ scripts/gates/gates.py                        |  2 +-
+ ...st_the_planted_faults_that_still_passed.py |  2 +-
+ 16 files changed, 81 insertions(+), 46 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 152b3ac12..574319fda 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,15 @@
+ # Changelog
+ 
++## S313k THE NEXT TEN NEGATIVES ON WHICH MOST RESTS, AND TWO OWED MEMBER SCOPES PAID (M221, P-986, P-589) (2026-12-29)
++
++- **The next ten,** by direct dependents: B1610, B1617, B1660, B713, B959, B1267, B1330, B1635, B1713 and B1493. B298 is left out because this seat wrote an addendum on it. Each was read to its end, and its locks were run (36 tests, none red).
++- **Dated notes on four.**
++  - **B713 and B959 name their member, m004.** These are two of the eight lines the member-scope gate froze, their addenda owed since B1477 (P-589). The gate's table goes from eight to six, and six remain owed: B429, B760, B960, B1157, B1338 and B1407.
++  - **B1713** is scoped at M_Z and tree level, as P-590 scoped three others.
++  - **B1617** says that its lift is not a group section (P-207), and that its own results are unaffected (B1678).
++- **No note** on B1610, B1660, B1267, B1330, B1635 and B1493. *B1330 has no lock of its own.*
++- 0 of 19.
++
+ ## S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)
+ 
+ - **B2132 corrected** (the SM seat, row 2605): the sentence on all three families is said of one history by name. On every history the heaviest quark family hardly turns into the two others (`the_heaviest_alone.py`).
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 552ddbb3b..632b3c03b 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23931,3 +23931,9 @@
+ What was left is smaller, and says more. It does not ask which history. It says that the heavy one keeps to itself.
+ 
+ 0 of 19.
++
++## 2026-12-29 — S313k: the next ten negatives, and two owed member scopes paid (the builder)
++
++These ten were read to the end as the first ten were. Six carry their scope already, most of them since main audited its own negatives in October.
++
++Two said "the object cannot" for what was computed on one knot. That has been owed since B1477, and it is the class of slip that B1476 found behind every wall that discouraged this programme: the member's wall read as the family's. Both now say whose wall it is.
+diff --git a/docs/EARLY_RECORD_INDEX.md b/docs/EARLY_RECORD_INDEX.md
+index 53b3dd4a9..92165982c 100644
+--- a/docs/EARLY_RECORD_INDEX.md
++++ b/docs/EARLY_RECORD_INDEX.md
+@@ -11,15 +11,15 @@
+ |---|---|---|---|---|---|---|
+ | [The genesis](#genesis) | 25 | 24 | 1 | 0 | 0 | 0 |
+ | [What selects the golden seed (m = 1, the figure-eight) among its relatives, and what does not](#seed-selection) | 22 | 14 | 8 | 0 | 0 | 0 |
+-| [The coupling I = 1/4, lambda/h = 1](#coupling-selector) | 19 | 0 | 13 | 6 | 0 | 0 |
+-| [Self-model, awareness, metabolism, behaviour catalogues](#self-model) | 9 | 1 | 6 | 1 | 0 | 1 |
+-| [The SL(n) tower](#sln-tower) | 72 | 46 | 19 | 5 | 2 | 0 |
+-| [The A-polynomial, the character varieties (SL(2), SL(3)), Painleve VI, the Coulomb branch](#character-variety) | 28 | 20 | 4 | 1 | 1 | 2 |
+-| [More than one object](#multi-state) | 45 | 21 | 19 | 4 | 1 | 0 |
++| [The coupling I = 1/4, lambda/h = 1](#coupling-selector) | 19 | 1 | 18 | 0 | 0 | 0 |
++| [Self-model, awareness, metabolism, behaviour catalogues](#self-model) | 9 | 2 | 6 | 0 | 0 | 1 |
++| [The SL(n) tower](#sln-tower) | 72 | 47 | 20 | 3 | 2 | 0 |
++| [The A-polynomial, the character varieties (SL(2), SL(3)), Painleve VI, the Coulomb branch](#character-variety) | 28 | 21 | 4 | 0 | 1 | 2 |
++| [More than one object](#multi-state) | 45 | 23 | 20 | 1 | 1 | 0 |
+ | [Chirality, orientation, mirror, the CP sign](#chirality) | 27 | 19 | 8 | 0 | 0 | 0 |
+ | [Scale, dimensionful quantities, the cosmological constant, hierarchy](#scale) | 20 | 6 | 14 | 0 | 0 | 0 |
+-| [Dynamics, flows, time, potentials](#dynamics) | 20 | 11 | 5 | 4 | 0 | 0 |
+-| [The spectral face](#spectrum) | 15 | 9 | 3 | 2 | 1 | 0 |
++| [Dynamics, flows, time, potentials](#dynamics) | 20 | 15 | 5 | 0 | 0 | 0 |
++| [The spectral face](#spectrum) | 15 | 9 | 4 | 1 | 1 | 0 |
+ | [Quantum invariants](#quantum) | 48 | 31 | 16 | 0 | 1 | 0 |
+ | [The two ends](#mckay-e6-e8) | 61 | 46 | 13 | 0 | 1 | 1 |
+ | [Gauge theory readings](#gauge-3d3d) | 12 | 6 | 6 | 0 | 0 | 0 |
+@@ -28,7 +28,7 @@
+ | [The level-15 seam arithmetic](#level-15) | 75 | 43 | 31 | 0 | 0 | 1 |
+ | [Standard-Model values and structure](#sm-values) | 17 | 3 | 14 | 0 | 0 | 0 |
+ | [Syntheses, wall maps, closures of chapters, prior-art checks](#syntheses) | 16 | 3 | 9 | 4 | 0 | 0 |
+-| [Spacetime readings](#spacetime) | 7 | 2 | 3 | 2 | 0 | 0 |
++| [Spacetime readings](#spacetime) | 7 | 4 | 3 | 0 | 0 | 0 |
+ 
+ 486 arc directories from B1 to B500, every one under at least one subject.
+ 
+@@ -50,7 +50,7 @@
+ | `B30_projective_state_space` | PROVED | The Fibonacci trace map descends polynomially to canonical PSL sign-quotient coordinates (u,v,w,r), where the half-return becomes a literal period-3 orbit. |
+ | `B34_goldman_wp_quotient_naturality` | PROVED | The central-sign action is Poisson for the Fricke-Goldman bracket, so the sign quotient is natural and the anti-Poisson half-step descends. |
+ | `B35_topology_cusp_marking_route` | PROVED | The half-step action on central signs has order 3 over F_2, explaining the order-3 projective return via lift-sign topology. |
+-| `B92_metallic_classification` | PROVED | Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metric. |
++| `B92_metallic_classification` | PROVED | [CORRECTED 2026-06-15 (this page), carried here 2026-12-27: the period cuts out the discriminants m^2 + 4, and not one class for each m; from m = 4 on there can be more than one (two at m = 4)] Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metr… |
+ | `B93_det_parity_bridge` | PROVED | det=-1 is exactly the condition producing the trace-map tower's sign/parity sectors, and parity (contragredient m->-m) is distinct from the Galois involution. |
+ | `B156_omega_strict_full_cone` | PROVED | Six Omega strict-full theorems were independently re-derived (R/G algebra, reciprocity, Fibonacci blocks, entropy log 2, unique minimal seed, orientation no-go) with L4-L10 counts reconfirmed. |
+ | `B158_omega_tower_bridge` | PROVED | Omega is the ABELIANIZED SPECTRAL IMAGE of the metallic trace-map tower: the bundle-monodromy characteristic polynomials are reciprocal factors of the integer Omega family (L18 resolved at the spectral level). |
+@@ -72,7 +72,7 @@
+ 
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+-| `B92_metallic_classification` | PROVED | Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metric. |
++| `B92_metallic_classification` | PROVED | [CORRECTED 2026-06-15 (this page), carried here 2026-12-27: the period cuts out the discriminants m^2 + 4, and not one class for each m; from m = 4 on there can be more than one (two at m = 4)] Metallic means are exactly the period-1 continued-fraction (det=-1) hyperbolic classes; m is free, m=1 selected only by the systole metr… |
+ | `B123_arithmeticity_m1` | PROVED | The figure-eight's regular triangulation shape e^{i pi/3} gives trace field Q(sqrt-3) and arithmeticity, offered as a third independent m=1 selection criterion. |
+ | `B125_snappy_arithmeticity` | PROVED | SnapPy invariant trace fields show arithmeticity selects m=1 (Q(sqrt-3)) and m=2 (Q(i)) and kills m>=3, overturning the unique-m=1 reading. |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+@@ -104,20 +104,20 @@
+ |---|---|---|
+ | `B15_trace_map_invariant_controls` | NEGATIVE | The proposed Fibonacci coupling lambda=sqrt(5) is rejected under the Fricke-Vogt normalization, and the naive continuum proxy violates the invariant. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+-| `B25_fibonacci_spectrum_anchor` | OPEN | Finite Fibonacci-Hamiltonian approximants at lambda/h=1 match gap labels and land on I=1/4, but the coupling stays MOTIVATED, not derived. |
++| `B25_fibonacci_spectrum_anchor` | NEGATIVE | Finite Fibonacci-Hamiltonian approximants at lambda/h=1 match gap labels and land on I=1/4, but the coupling stays MOTIVATED, not derived. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: "S1 is conditional, not derived.". The question was whether the coupling 1 follows from the frame. It does not: it f… |
+ | `B26_lambda1_derivation_attempt` | NEGATIVE | The proposed period-3 derivation of lambda/h=1 fails: (0,0,c) only half-returns, and the literal T^6 quadratic is t^2-27t+1. |
+-| `B29_hierarchy_normalization_controls` | OPEN | The Lucas hierarchy and its normalization are exact; the projective half-return selector itself remains underived. |
++| `B29_hierarchy_normalization_controls` | PROVED | The Lucas hierarchy and its normalization are exact; the projective half-return selector itself remains underived. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the hierarchy of Lucas numbers and its normalisation are exact. UNSETTLED: why the projective half-r… |
+ | `B31_primitive_projective_return_selector` | NEGATIVE | Projective period-3 return holds for every c, so primitive return alone selects no invariant surface without the extra A-sector matching rule. |
+ | `B32_selector_axiom_audit` | NEGATIVE | The A1-A7-plus-exchange chain does not select I=1/4; the missing ingredient is isolated as the A-sector self-similarity selector S1. |
+ | `B36_fibonacci_renormalization_route` | NEGATIVE | The Fibonacci renormalization route only reuses the B26 selector; it yields no independent derivation of lambda/h=1, and gap-label controls fail to distinguish I=1/4. |
+-| `B38_tangent_return_arithmetic_filter` | OPEN | Requiring integer minimal hyperbolic trace on the tangent return gives mu=3 and I=1/4, but the needed inheritance of the arithmetic filters is unproven. |
++| `B38_tangent_return_arithmetic_filter` | NEGATIVE | Requiring integer minimal hyperbolic trace on the tangent return gives mu=3 and I=1/4, but the needed inheritance of the arithmetic filters is unproven. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: "S1 is conditional, not derived.". The inheritance that this page needs is the condition T1 of B47, an… |
+ | `B39_tangent_lattice_naturality` | NEGATIVE | Tangent-lattice integrality leaves an infinite discrete family c^2=(m+2)/4; the projective quotient alone derives no canonical lattice and does not select m=3. |
+ | `B40_filter_reuse_audit` | NEGATIVE | Audit finds S1 is not derived from the A1-A7 core: it is conditional on a newly named, underived assumption T1 (filter inheritance). |
+ | `B41_projective_orbit_census` | NEGATIVE | A bounded projective census shows the B26 period-3 orbit is the simplest one-parameter family, but c stays free, so it does not select I=1/4. |
+ | `B42_variational_selector_controls` | NEGATIVE | Natural variational quantities of the tangent return (eigenvalue, torsion proxy, discriminant) are monotone on I>0 with no intrinsic stationary point at I=1/4. |
+-| `B43_markov_fricke_arithmetic_route` | OPEN | The Markov-Fricke discriminant route reaches I=1/4 only after assuming an integer-trace filter; without it the discriminant is continuous with no arithmetic minimum. |
+-| `B44_topological_torsion_route` | OPEN | Torsion-one closure /det(M-I)/=1 selects mu=3 and hence I=1/4, conditional on the tangent return inheriting a mapping-torus torsion interpretation. |
+-| `B45_renormalization_fixed_point_route` | OPEN | The projective return gives the Lucas hierarchy (lambda/h)^2=L_n-2; lambda/h=1 is selected only if the primitive sector is treated as ground state. |
++| `B43_markov_fricke_arithmetic_route` | NEGATIVE | The Markov-Fricke discriminant route reaches I=1/4 only after assuming an integer-trace filter; without it the discriminant is continuous with no arithmetic minimum. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: "S1 is conditional, not derived.". The filter by whole traces that this page has to assum… |
++| `B44_topological_torsion_route` | NEGATIVE | Torsion-one closure /det(M-I)/=1 selects mu=3 and hence I=1/4, conditional on the tangent return inheriting a mapping-torus torsion interpretation. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: "S1 is conditional, not derived.". That the tangent return inherits the torsion of the mapping torus is a c… |
++| `B45_renormalization_fixed_point_route` | NEGATIVE | The projective return gives the Lucas hierarchy (lambda/h)^2=L_n-2; lambda/h=1 is selected only if the primitive sector is treated as ground state. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: "S1 is conditional, not derived.". That the first sector is the one to be taken is a case of the condition … |
+ | `B46_rank_stability_controls` | NEGATIVE | The selected quadratic t^2-3t+1 divides the SL(3) trace-lift Jacobian while t^2-4t+1 does not: higher rank is consistent with S1 but does not derive it. |
+ | `B47_s1_verdict_ledger` | NEGATIVE | Ledger verdict: lambda/h=1 is conditional, not derived; the strongest honest statement is T1 -> S1, with T1 itself underived by the framework. |
+ | `B56_figure_eight_invariant_surface` | NEGATIVE | The figure-eight / I=1/4 bridge is dead: diagonal reps give I in {4, -17/2 +/- 7sqrt5/2}, and the c=1 Eisenstein match is cyclotomic coincidence. |
+@@ -136,7 +136,7 @@
+ | `B452_ethogram_dictionary` | — | (no verdict file) B452 — PREREGISTRATION: the Ethogram campaign (E0 — the dictionary + the typed comparison gates) |
+ | `B453_ethogram_e1_reproduction` | PROVED | Ethogram E1 (reproduction): the child is IDENTICAL, not merely sharing invariants -- a sharpening of the banked record, with one honest UNDECIDED. |
+ | `B455_ethogram_e3_response` | NEGATIVE | The homeostasis card dies by exact computation (kappa is conserved along perturbed orbits, so no restoring response exists), while the finite E3 continuation is a quantified engine boundary priced beyond the prereg ceiling. |
+-| `B456_ethogram_e4_catalog` | OPEN | Freezes (sha256 8a80b0f5...) a catalog of 21 typed object behaviors together with null catalogs from seeded random words, Thue-Morse, foreign knots and silver, with adjudication explicitly deferred to EZ/B457. |
++| `B456_ethogram_e4_catalog` | PROVED | Freezes (sha256 8a80b0f5...) a catalog of 21 typed object behaviors together with null catalogs from seeded random words, Thue-Morse, foreign knots and silver, with adjudication explicitly deferred to EZ/B457. [CLOSED 2026-12-27 (P-334): OPEN until this day, PROVED from it, by B457: "H0a, EARNED". This arc froze a catalogue and … |
+ | `B457_ethogram_ez_verdict` | NEGATIVE | Both preregistered gates fail on the frozen ethogram catalog (EZ-2: 6 hits vs null mean 4.0, p=0.168; 0 of 3 structural predicates), so H0a is earned — the behavior catalog is class-generic or whitelist-laundered. |
+ 
+ <a id="sln-tower"></a>
+@@ -149,7 +149,7 @@
+ | `B27_sl3_fibonacci_trace_lift` | PROVED | The exact eight-dimensional SL(3) Fibonacci trace lift retains the A quadratic sector and splits into symmetric/antisymmetric inverse-trace blocks. |
+ | `B33_sl_n_trace_tower` | PROVED | SL(2) and SL(3) trace-map Jacobian spectra decompose exactly as symmetric powers of the half-step eigenvalues (Sym^2; Sym^3+Sym^2+trivial). |
+ | `B48_sl3_metallic_trace_maps` | PROVED | The SL(3) Fibonacci trace lift extends to the whole metallic family, with algebraic entropy log((m+sqrt(m^2+4))/2), invariant commutator trace pair, and certificate-backed integer fixed-line splitting. |
+-| `B49_sl3_certificate_proof_hardening` | OPEN | PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim. |
++| `B49_sl3_certificate_proof_hardening` | PROVED | PC12's proof architecture is explicit and partly machine-checked, but is not promoted to a proven claim. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: when the quartic splits is a criterion that follows by multiplying out, and the step by which a gap between sq… |
+ | `B50_pc12_proof_draft_assembly` | PROVED | Assembles PC12 into a five-theorem internal draft-note skeleton, completing the path from certificates through proof modules to a paper candidate. |
+ | `B51_sl3_symbolic_m_factorization` | PROVED | With m symbolic the c=3 fixed-line Jacobian commutes with the exchange involution and block-diagonalizes into two 4-dim sectors with SymPy-verified characteristic polynomials. |
+ | `B52_multichannel_fibonacci_bridge_control` | NEGATIVE | The naive three-channel Fibonacci tight-binding model gives a 6x6 symplectic doubled-phase cocycle, not SL(3): the PC12 physics dictionary fails. |
+@@ -170,7 +170,7 @@
+ | `B74_higher_spin_grading` | PROVED | The W_N charge-conjugation grading of spin-s currents and the Dickson P-grading of char(M^k) are literally the same involution -w0 of A_{n-1}. |
+ | `B75_metallic_degree_rank` | PROVED | degree=rank is a two-parameter (m,n) phenomenon: M^3=L holds on the m=3 metallic bundle as well as the figure-eight, not a figure-eight accident. |
+ | `B77_degree_rank_mechanism` | PROVED | degree=rank sharpens to the signed scalar-matrix law [A,B]=(-1)^{n-1} mu^n, while the A-to-D unification with the Dickson spectrum is refuted. |
+-| `B78_degree_rank_n5` | OPEN | The decisive n=5 degree=rank test is a method-limit: every converged SL(5) bundle rep is reducible, so M^5=L is neither confirmed nor refuted. |
++| `B78_degree_rank_n5` | NEGATIVE | The decisive n=5 degree=rank test is a method-limit: every converged SL(5) bundle rep is reducible, so M^5=L is neither confirmed nor refuted. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B153: "is not realized on any irreducible representation at n=5". The question of this page was whether degree = rank… |
+ | `B79_mn_table` | PROVED | The (m,n) degree table shows d=rank on every cell the rep-search reaches (m=1 at n=3,4; m=3 at n=3), with no cell contradicting it. |
+ | `B80_sl4_adproof` | PROVED | The SL(4) metallic tower is established from first principles: an exact F_p/CRT-reconstructed J(m) whose char poly factors symbolically into the Dickson catalog. |
+ | `B81_sl5_adproof` | NEGATIVE | The CRT/F_p first-principles route is blocked at SL(5): char(DT_0) scatters across seeds at the doubly-degenerate char(M^2)^2 sector. |
+@@ -227,7 +227,7 @@
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+ | `B2_moduli_evolution` | NEGATIVE | THE HANDOFF'S (M,L) -> (M^2 L, M L) MONODROMY ACTION ON THE FIGURE-EIGHT A-POLYNOMIAL CURVE IS FALSE (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed (probe.py, re-run 2026-09-02): the image of A(M,L) under the substitution has degree 9 in L and is NOT divisible by A -- nonzero remainder; the map is n… |
+-| `B3_regge_complex` | OPEN | THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5… |
++| `B3_regge_complex` | PROVED | THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5… |
+ | `B67_figure_eight_apolynomial` | PROVED | The figure-eight A-polynomial is reproduced exactly from the metallic SL(2,C) trace map's fixed locus, matching Cooper-Long literally. |
+ | `B68_aj_conjecture` | — | (no verdict file) B68 / Path E — the smarter AJ retry (confirms V52, bounded negative) |
+ | `B69_metallic_apoly_family` | PROVED | The metallic trace-relation curve family F_m extends the figure-eight A-polynomial, with cusps at torsion values 2cos(pi/k), k in {3..m+2}, k=m mod 2, verified m=1..6. |
+@@ -262,13 +262,13 @@
+ 
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+-| `B1_gluing_chern_simons` | OPEN | GLUING vs DISCRETE CHERN-SIMONS FLATNESS (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196 from the arc's own 'Honest verdict'). Exact: log(A) = (log phi^2/sqrt5)(H + 2(E+F)) -- frame-to-spin ratio exactly 2, torsion component exactly 0 (a torsion-free frame + spin connection, the ingredients of Witten's A = omeg… |
++| `B1_gluing_chern_simons` | PROVED | GLUING vs DISCRETE CHERN-SIMONS FLATNESS (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196 from the arc's own 'Honest verdict'). Exact: log(A) = (log phi^2/sqrt5)(H + 2(E+F)) -- frame-to-spin ratio exactly 2, torsion component exactly 0 (a torsion-free frame + spin connection, the ingredients of Witten's A = omeg… |
+ | `B130_no_forced_choice` | NEGATIVE | No trace-ring invariant is both discretely multivalued and unsymmetrizable: kappa is free on the fixed locus, so a single seed cannot force any choice. |
+ | `B131_two_seed_fork` | PROVED | Gluing two distinct metallic seeds along cusp tori intersects their A-polynomial curves in finitely many points, collapsing the free kappa into a discrete internal fork. |
+ | `B144_interaction_chirality` | NEGATIVE | Cusp-glued composites are mirror-closed (verified GL(2,Z) identity), so seed-heterogeneity cannot break R-L symmetry; the naive chirality-crack targets are vacuous. |
+-| `B171_heterogeneous_quasicrystal` | OPEN | Phase-0 baselines show the woven metallic spectrum inherits both rank-2 ladders and quantifies the density trap, leaving the rank-3 combination gap unsettled. [2026-09-14 R57-3: qualifier added, the B1241/B167 way — the OPEN verdict is accurate about THIS arc (Phase 0 was a baseline and a null calibration, and its own FINDINGS s… |
+-| `B172_combination_gap_resolution` | PROVED | Weaving two distinct metallic chains produces a real persistent spectral gap whose IDS is no single-frequency label — an interaction-born combination gap. |
+-| `B173_gaplabel_rank_reduction` | PROVED | The woven two-seed gap-label group is rank 3 = 1+#distinct quadratic fields (PSLQ-certified), reducing B172's gap to the gap-labeling theorem. |
++| `B171_heterogeneous_quasicrystal` | PROVED | Phase-0 baselines show the woven metallic spectrum inherits both rank-2 ladders and quantifies the density trap, leaving the rank-3 combination gap unsettled. [2026-09-14 R57-3: qualifier added, the B1241/B167 way — the OPEN verdict is accurate about THIS arc (Phase 0 was a baseline and a null calibration, and its own FINDINGS s… |
++| `B172_combination_gap_resolution` | PROVED | Weaving two distinct metallic chains produces a real persistent spectral gap whose IDS is no single-frequency label — an interaction-born combination gap. [CORRECTED 2026-12-27, P-318: the gap stands and its label does not: averaged over phases it is 0.61162579, and (3, -3) is off by a thousand errors; which label it has is not … |
++| `B173_gaplabel_rank_reduction` | PROVED | The woven two-seed gap-label group is rank 3 = 1+#distinct quadratic fields (PSLQ-certified), reducing B172's gap to the gap-labeling theorem. [SCOPED 2026-12-27, P-318: for a continuous potential; for the two-letter one of B171 and B172 the product of the two frequencies is in the group, which has rank 4] |
+ | `B174_gluing_map_landscape` | PROVED | Cusp-gluing two metallic bundles gives a continuum only on the curve-aligned locus; every other GL(2,Z) map forces a finite discrete kappa-fork. |
+ | `B175_collective_spectrum_predictivity` | PROVED | The woven collective spectrum is two-number predictable: frequencies fix every gap height exactly, couplings fix widths by an order-power law at weak coupling. |
+ | `B176_golden_privilege` | PROVED | Golden is genuinely privileged in the woven combination structure (dominates silver and bronze, not a bare-width artifact) but the ordering below it breaks. |
+@@ -287,7 +287,7 @@
+ | `B369_concatenation_kill` | NEGATIVE | Concatenating two metallic blocks into one bundle makes the seam readout identically null in all six words, extending the single-object wall off the seed family. |
+ | `B434_slope_selection` | PROVED | The object's exceptional-slope boundary forces slope +-5 as minimal chirality input, whose output is the Meyerhoff manifold with new arithmetic (disc -283). |
+ | `B435_child_founding` | PROVED | The (5,1) child has H₁ = ℤ/5 and exactly 25 = 5² nontrivial abelian E₆ vacua (26 including the trivial one), derived from the 75 Kac solutions modulo the free ℤ/3 centre action. |
+-| `B436_child_identity` | PROVED | The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is corrected to a class property. |
++| `B436_child_identity` | PROVED | [CORRECTED 2026-08-02 (B855), carried here 2026-12-27: what is shared is shared with 5_2, which is not commensurable with 4_1; so it is the property of no one class, and generic] The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is correcte… |
+ | `B437_child_abelian_book` | RETRACTED | The child's 'golden return' is withdrawn as inheritance: the trefoil control shows Q(sqrt5) is slope-5-forced, leaving only generic or class-shared content. |
+ | `B438_foreign_control` | NEGATIVE | The missing foreign control shows 4₁ and 5₂ share both the −283 exit field and the torsion value 121: nothing about the child is figure-eight-unique. |
+ | `B439_sl2_vacuum_book` | PROVED | The child's SL(2,C) vacuum quartic gives 4 irreducible vacua in the -283 trace field, with the unforced slope-7 control giving 6 vacua in a different field. |
+@@ -303,7 +303,7 @@
+ | `B471_chain_verification` | PROVED | tr[A_m,A_n] = 2 - (mn(n-m))^2, so (golden, silver) is the unique metallic pair whose commutator is parabolic and closes the cusp. |
+ | `B472_quantum_commutator` | PROVED | The exact table tr[W₁ʲ,W₂ˡ] (three independent lifts agreeing) has magnitudes the divisors of 15 and κ_q(1,1)=−1≠κ_classical=−2, with [W₁²,W₂³]=I exactly, derived by CRT (Q₈ mod 3, full SL(2,5) mod 5). |
+ | `B474_tier_commutator_law` | PROVED | Seat-1's float-based 'zero dark at closure' claim is refuted and the exact 240-point tier-commutator table yields three exact selection-rule laws. |
+-| `B477_sterile_classes` | OPEN | A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked. |
++| `B477_sterile_classes` | NEGATIVE | A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: of the eight classes of s776 three carry representations; three is no power of two, so t… |
+ | `B498_mixed_monoid_dynamics` | NEGATIVE | Depth-3 mixed words refute both the golden monopoly and cyclotomic tameness — interaction fixed points birth genuinely wild S4 arithmetic. |
+ | `B499_wild_census` | OPEN | Preregistered and never executed: the directory holds a prereg and nothing else, so the wild census (W1 Galois groups, W2 discriminant null, W3 verb attribution, W4 MFD saturation, W5 field-level ramification) settled nothing; its committed null, 283-airlock and field-isomorphism statistics gate remain unspent and executable as … |
+ | `B500_child_hunt` | NEGATIVE | The prereg'd child x^4-x-1 (d_K=-283) is absent from all 36 depth-4 words and from 115 of 150 depth-5 words; the wild register instead escalates to S5, S9, S10, and the depth-5 kill remains provisional. |
+@@ -378,10 +378,10 @@
+ 
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+-| `B4_bkl_gutzwiller` | OPEN | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
+-| `B6_field_equation` | OPEN | The Euler-Lagrange equation of the derived potential is box-tau + kappa(tau^2-tau-1)=0, with critical points phi (stable) and -1/phi (unstable); the field-theoretic lift is a CHOICE, not forced. |
+-| `B7_fisher_kpp_creation` | OPEN | Gradient flow of the exact golden potential is Fisher-KPP and converges to phi, but the dynamics and diffusion constant are inserted. |
+-| `B23_bkl_gravity_controls` | OPEN | The exact perturbation expansion at (1,1,1) isolates the single nonlinear term 2uw, but no BKL/Misner dictionary is derived. |
++| `B4_bkl_gutzwiller` | PROVED | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
++| `B6_field_equation` | PROVED | The Euler-Lagrange equation of the derived potential is box-tau + kappa(tau^2-tau-1)=0, with critical points phi (stable) and -1/phi (unstable); the field-theoretic lift is a CHOICE, not forced. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the field equation o… |
++| `B7_fisher_kpp_creation` | PROVED | Gradient flow of the exact golden potential is Fisher-KPP and converges to phi, but the dynamics and diffusion constant are inserted. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the reaction term is exact, and the field runs to the golden number. UNSETTLED: t… |
++| `B23_bkl_gravity_controls` | PROVED | The exact perturbation expansion at (1,1,1) isolates the single nonlinear term 2uw, but no BKL/Misner dictionary is derived. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: the expansion of the trace map at (1, 1, 1) is exact, with one term that is not linear. UN… |
+ | `B109_trace_map_dynamics` | PROVED | The void is a (2,1) saddle of kappa whose linearization has Lyapunov rates ±4log(phi) and a center manifold equal to the tower's parity sector. |
+ | `B169_isomonodromy_flow` | PROVED | A working Schlesinger/Painleve-VI flow is built and verified monodromy-preserving, carrying metallic dynamical degree lambda_m^2, correcting B164's orbit-norm proxy. |
+ | `B177_metabolism_test` | NEGATIVE | The metabolism hypothesis is dead: kappa is conserved, gaps freeze, the trace map is reversible — the object is a horseshoe crystal, not a cell. |
+@@ -406,7 +406,7 @@
+ 
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+-| `B25_fibonacci_spectrum_anchor` | OPEN | Finite Fibonacci-Hamiltonian approximants at lambda/h=1 match gap labels and land on I=1/4, but the coupling stays MOTIVATED, not derived. |
++| `B25_fibonacci_spectrum_anchor` | NEGATIVE | Finite Fibonacci-Hamiltonian approximants at lambda/h=1 match gap labels and land on I=1/4, but the coupling stays MOTIVATED, not derived. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B47: "S1 is conditional, not derived.". The question was whether the coupling 1 follows from the frame. It does not: it f… |
+ | `B52_multichannel_fibonacci_bridge_control` | NEGATIVE | The naive three-channel Fibonacci tight-binding model gives a 6x6 symplectic doubled-phase cocycle, not SL(3): the PC12 physics dictionary fails. |
+ | `B107_physics_connection_audit` | NEGATIVE | The metallic tower is the known Kohmoto-Kadanoff-Tang quasicrystal trace map carrying a single golden scale (eigenvalues +-phi^k), i.e. re-presented moduli-space monodromy and not a spectrum of new physics. |
+ | `B124_time_reversal_reciprocity` | PROVED | Reciprocal (lambda,1/lambda) eigenvalue pairing is a generic symplectic fact; exactly one residue is metallic-specific. |
+@@ -432,7 +432,7 @@
+ | `B9_fusion_scattering` | NEGATIVE | Fibonacci fusion and the cubic vertex only share the polynomial tau^2-tau-1; no fusion-to-scattering map exists. |
+ | `B24_anyon_quantum_bridge` | NEGATIVE | The Fibonacci anyon level k=3 is not selected by the framework; the shift from discriminant 5 to k+2 is underived. |
+ | `B76_cusp_quantum_group` | PROVED | The metallic cusp k-set equals the SU(2) quantum-group root-of-unity level set: 2cos(pi/k)=[2]_q at q=e^{i pi/k}, order-2k torsion on both sides. |
+-| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. |
++| `B132_quantum_layer` | PROVED | The SU(2)_k quantum layer: field content is word-spin-mod-4 quantum-group arithmetic, m=1 is uniquely coherent, vanishing period is /O_K^x//2, and Lee-Yang is the native physics. [2026-12-26, P-733: the word meant by m = 1 there is not the golden LR. With L = S T S^-1 both letters twist the same way, so that the word has trace 1… |
+ | `B135_lee_yang_m_specific` | NEGATIVE | There is no metallic family of Lee-Yang realizations since only m=1 has lambda<2, and the golden bridge matches only at modular-data level. |
+ | `B196_entropy_conformal_dimension` | PROVED | The metallic bundle monodromy's c=1 conformal dimension equals minus its squared topological entropy over 2pi: Delta = -(ln lambda_m/pi)^2, exact. |
+ | `B204_metallic_wrt_period` | PROVED | A closed-form WRT level-period law holds for ALL once-punctured-torus bundles, with the metallic family as its diagonal; mechanism identified as Gauss-sum reciprocity. |
+@@ -591,7 +591,7 @@
+ | `B432_filling_chirality` | PROVED | All 31 sampled hyperbolic Dehn fillings make the amphichiral object chiral: the interface mechanism is confirmed, though slope selection stays free input. |
+ | `B434_slope_selection` | PROVED | The object's exceptional-slope boundary forces slope +-5 as minimal chirality input, whose output is the Meyerhoff manifold with new arithmetic (disc -283). |
+ | `B435_child_founding` | PROVED | The (5,1) child has H₁ = ℤ/5 and exactly 25 = 5² nontrivial abelian E₆ vacua (26 including the trivial one), derived from the 75 Kac solutions modulo the free ℤ/3 centre action. |
+-| `B436_child_identity` | PROVED | The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is corrected to a class property. |
++| `B436_child_identity` | PROVED | [CORRECTED 2026-08-02 (B855), carried here 2026-12-27: what is shared is shared with 5_2, which is not commensurable with 4_1; so it is the property of no one class, and generic] The child's volume equals 12 times the Borel zeta expression for disc -283 to 64 digits; the '-283 equals figure-eight fingerprint' reading is correcte… |
+ | `B437_child_abelian_book` | RETRACTED | The child's 'golden return' is withdrawn as inheritance: the trefoil control shows Q(sqrt5) is slope-5-forced, leaving only generic or class-shared content. |
+ | `B438_foreign_control` | NEGATIVE | The missing foreign control shows 4₁ and 5₂ share both the −283 exit field and the torsion value 121: nothing about the child is figure-eight-unique. |
+ | `B439_sl2_vacuum_book` | PROVED | The child's SL(2,C) vacuum quartic gives 4 irreducible vacua in the -283 trace field, with the unforced slope-7 control giving 6 vacua in a different field. |
+@@ -773,8 +773,8 @@
+ 
+ | arc | verdict | the arc's own line |
+ |---|---|---|
+-| `B3_regge_complex` | OPEN | THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5… |
+-| `B4_bkl_gutzwiller` | OPEN | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
++| `B3_regge_complex` | PROVED | THE 3D LAYER IS EXACT, THE 4D REGGE STEP IS UNDEFINED (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Exact: the two-regular-ideal-tetrahedron triangulation of m004 and its zero-deficit Regge edge equations. Undefined: the handoff's Step 5A (a 4D Regge complex) names no 4-manifold to do Regge calculus on -- 5… |
++| `B4_bkl_gutzwiller` | PROVED | BKL BILLIARD / GUTZWILLER / GOLDEN KASNER -- BOUNDED OBSERVATION, THE PROGRAMME'S MOST-CAVEATED MATERIAL (genesis probe, 2026-05-22; verdict written 2026-09-02 under L196). Computed: the figure-eight orbit is the shortest primitive modular-billiard orbit and the leading Gutzwiller term (37.8% share, ratio ~1.13 to the next -- fi… |
+ | `B96_geometry_invariants` | NEGATIVE | The Neumann-Zagier volume Hessian at the complete structure is negative definite (0,2), closing the Lorentzian-emergence reading; volumes rise monotonically with m. |
+ | `B97_sl2r_lorentzian` | NEGATIVE | Lorentzian signature is only the sl(2,R) Killing form on the Teichmuller component -- present by construction, not emergent or derived spacetime. |
+ | `B155_golden_phase_bridge` | PROVED | An explicit SL(4,Z) matrix realizes figure-eight monodromy times an order-6 phase, with signature (1,3), discriminant -15 and (Z/2)^2 glue, all exact. |
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 0511b6610..f73fb5712 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -193,6 +193,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S313k THE NEXT TEN NEGATIVES ON WHICH MOST RESTS, AND TWO OWED MEMBER SCOPES PAID (M221, P-986, P-589) (2026-12-29)”
+ - “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
+ - “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
+ - “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
+@@ -200,7 +201,6 @@
+ - “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
+ - “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
+ - “S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
+-- “S313d THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (B2131; B2086, B2113, B2122, B2129; P-978, P-985, P-986) (2026-12-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index ea2f02bd4..04b0a5b7c 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1829** |
+-| words of findings prose | **1,823,076** |
++| words of findings prose | **1,823,493** |
+ | test lock files referenced | **956** |
+ | arcs carrying an authored verdict | **1829** (100.0 %) |
+ | recorded closures | **880** (692 classified, 188 routed-only) |
+diff --git a/docs/views/VERDICT_LEDGER.md b/docs/views/VERDICT_LEDGER.md
+index b2bc5790a..358502613 100644
+--- a/docs/views/VERDICT_LEDGER.md
++++ b/docs/views/VERDICT_LEDGER.md
+@@ -1610,7 +1610,7 @@
+ | `B706` | “NO-MATCH at both rungs: SM flavor ratios carry no low-height relation over Q(sqrt5), and the object's discrete F_2 seam freedom is a kind mismatch with the SM's continuous flavor moduli.” |  | 0 |
+ | `B709` | “The Turok 'marriage' is refuted as identity: his canonical CPT ℤ/2 is the inversion of the framework's non-canonical measurement ℤ/2; every value-side item dies.” |  | 0 |
+ | `B710` | “The figure-eight and FRW lapse integrals share the Picard-Lefschetz method but their saddle skeletons invert (real vs complex actions) — method-only.” |  | 0 |
+-| `B713` | “Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'which chirality' is a non-canonical Galois torsor bit.” |  | 0 |
++| `B713` | “Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'which chirality' is a non-canonical Galois torsor bit. [Member scope, 2026-12-29 (P-589, owed since B1477): every probe is on m004, the amphichiral member; the family's chiral members are not covered by this page (B1330 computed four of them, by another instrument)]” |  | 0 |
+ | `B716` | “Time, 4-dimensionality and Lorentzian signature are all the observer's: no canonical arrow, no canonical 4d filling, no canonical Wick rotation.” |  | 0 |
+ | `B718` | “Beyond H1=Z/p the child is arithmetically generic and authors no ADE skeleton — SL(2,F_p) is McKay only at p=3,5 — with exactly three arithmetic children.” |  | 0 |
+ | `B719` | “Multiplicity/scale is the observer's — every cover's volume is exactly degree·base with no preferred size — and the h=3 being-filter is generic, falsified as inherited by the ℚ(√−1) and ℚ(√−7) controls.” |  | 0 |
+@@ -1661,7 +1661,7 @@
+ | `B945` | “L126 -- ONE Z/2 OR TWO? OUTCOME INDEPENDENT against a criterion sealed and pushed (57be2252, sha-256 48732158...) BEFORE any cell ran, with the prior declared SPLIT and the convenient answer named in advance as the one that must clear the higher bar. IT DID NOT CLEAR IT. On cyclic LR-words let rho = word reversal (reversing the base S^1 = TIME reversal of the suspension flow) and sigma = R<->L swap (fiber orientation flip = CHIRALITY); they generate a Klein group V, and GHH's criterion (B136) says amphichiral <=> the PRODUCT rho.sigma fixes the word. CELL 1: for the object W = RL, cyclic rotations {RL, LR}, BOTH rho and sigma send RL to LR, which IS a rotation -- so Stab_V(RL) = the FULL Klein group {1, rho, sigma, rho.sigma}. The two involutions are INDEPENDENT symmetries of m004. CELL 2 rules out the degeneracy the prereg flagged in advance: EVERY metallic word R^m L^m for m = 1..8 has the full Klein stabilizer, so this is not an artifact of the shortest word -- THE WHOLE METALLIC LOCUS DECOUPLES THE TWO INVOLUTIONS. CELL 3, THE CENSUS, AND THE FINDING WORTH MORE THAN THE VERDICT: over all 241 cyclic classes of length <= 10 containing both letters, the stabilizer distribution is full-V 13, diagonal-only {1, rho.sigma} 18, {1, rho} 122, trivial 88 -- so of the 31 AMPHICHIRAL classes, 18 sit in the LOCKED class (fixed by the product but by NEITHER involution alone) against 13 with the full group. THE LOCKING IS REAL AND IS THE MAJORITY BEHAVIOUR AMONG AMPHICHIRAL BUNDLES (18/31, about 58%) -- AND OUR OBJECT IS IN THE MINORITY THAT ESCAPES IT. CELL 4: R^T = L, so rho = sigma composed with transpose (verified: reverse(W) = swap(W)^T exactly), hence GHH reads as 'amphichiral <=> W conjugate to W^T', and W = RL = [[2,1],[1,1]] is symmetric on the nose -- BUT THE VACUITY CHECK DEFUSES IT: every matrix is conjugate to its transpose over a field, so the criterion carries NO content at the level of Q and whatever content it has must be INTEGRAL (GL(2,Z)-conjugacy), and no depth is claimed for the symmetry of W. CONSEQUENCE, WITHDRAWN: B944 section 3's suggestion that TIME and CHIRALITY are one unbroken Z/2 for this object, and its corollary that one closing supplies both. A closing that chiralizes the object (B432: all 31 sampled Dehn fillings do) does NOT thereby supply a time arrow; the three named gaps do NOT collapse to one choice; B717's spine stands unamended with TIME and CHIRALITY as two separate closings. L126 CLOSED, NEGATIVE. KEPT AND NEWLY REGISTERED (L129): the LOCKED class exists and is generic, making 'which class does a bundle sit in' a real structural question with a clean combinatorial answer, and placing m004 with the whole metallic locus on the exceptional side. METHOD NOTE: the census that carries the actual discovery exists ONLY because the prereg named the m004-degeneracy worry in advance and pre-committed cells 2-3; added after seeing cell 1 they would have been unfalsifiable follow-up rather than sealed content. LIMITS: length <= 10 (finite sample, no asymptotic claim); word level, not Isom(m004) directly -- a word-level stabilizer realizes bundle symmetries but the converse is not established here; the geometric identifications are the standard fibered-3-manifold readings, used not re-derived.” |  | 1 |
+ | `B947` | “L130 -- IS THE THINNING LAW A LAW? OUTCOME SPECIAL against a criterion sealed and pushed BEFORE compute, with the prior disclosed as SPECIAL and LAW named as the convenient answer needing the higher bar; IT DID NOT CLEAR IT. Banked-identity gate PASSED (B946's V-table factorisations reproduced inside the pipeline before any new number was read); vacuity exclusion set EMPTY (no family had total prime support <= 3), so the pre-declared exclusion rule could not have shaped the result. THE TEST, normalisation-free: for each banked value family take the integer-primitive minimal polynomial and ask whether the EXTREME coefficients are thin (|support| <= 2 each) while at least one extra prime lives ONLY in the middle. RESULT 5 of 7: V (lead {953}, const {2,3}, mid-only 13/17/1129/421493), W (lead {953}, const {5}, mid-only 3/367/677), d_S (lead {2,3}, const {953}, mid-only 5/11/35257), d_A (lead {2,3}, const {953}, mid-only 23) and m_S (lead {2,3}, const {20417473}, mid-only 11/71/151/349) HOLD; mu_charge (lead {2,3,5,7,11}, const {13}) and kappa_compact (lead {2,3,5,7,11,31}, const {19}) FAIL, both with EMPTY mid-only sets and fat leading coefficients. WHERE THE SEAL WAS IMPRECISE, AND WHAT IS NOT BANKED: the prereg's SPECIAL branch read 'then V is special, the thinning is about V alone, and B946's phrasing must be narrowed TO V' -- but FIVE families hold the pattern, not one, so that GLOSS IS NOT WHAT THE DATA SAYS. The criterion (>= 1 live failure => SPECIAL) fired correctly and its verdict stands, but its editorial description of what SPECIAL would mean was written too crudely at seal time, and this seat does NOT bank a conclusion the computation contradicts. Honoring the commitment, B946's law-shaped phrasing IS narrowed: the thinning is NOT a law over the value layer as B946's LAW_MAP row implied, and what replaces it is scoped to the five families that hold it with the two failures named. THE POST-HOC OBSERVATION, FLAGGED AND NOT CLAIMED: the 5/2 split is not scattered -- the five that hold are the VALUE families (hierarchy, mixing overlap, the two twists, the flip mass) and the two that fail are the PENCIL CUBICS (mu charge, kappa compact), structural/geometric objects rather than value families, failing in the SAME way (fat leading coefficient, empty mid-only). This was seen AFTER the results and is therefore POST-HOC; it is registered as L137, not claimed, and if real it needs its own sealed cell with the value/pencil partition declared IN ADVANCE -- which this cell could not do, having declared only a per-family pass/fail. The temptation is explicit in the findings: re-describing SPECIAL as 'the thinning law holds on the value layer and fails on the pencils' would convert a failed prediction into a success story, which is post-hoc rescue and exactly what the seal exists to prevent. LIMITS: the pattern's definition was fixed in the seal and is one reasonable formalisation of 'thin extremes, fat middle', though no family here is borderline (the two failures have EMPTY mid-only sets and leading supports of size 5 and 6); seven families is a small sample and no significance claim is made; and B946's EXACT ARITHMETIC (e3/lambda^4 = 27, lambda forced, the degree-graded residue for V) is UNTOUCHED -- only the generalisation from V to the value layer is narrowed.” |  | 0 |
+ | `B957` | “L124 -- IS B700's TORSOR THE CMR TORSOR? NO, AND IT WAS NEVER CLOSE. Discharges the debt B942 left when it demoted the values/torsor clause to UNEARNED. NO PREREGISTRATION, DELIBERATELY: the discriminating fact was sitting in B700's own text and surfaced during the mandatory prior-art grep BEFORE any computation, and sealing after seeing the answer would be worse than not sealing -- recorded as an OPEN-AND-SHUT READING so no audit mistakes it for a sealed cell. THE VERDICT IS A CATEGORY DIFFERENCE, not a marginal gap: B700's torsor has structure group Z/2 (order 2, over a QUADRATIC field -- Q(sqrt5) in cell 1, Q(sqrt-7) in cell 2) while CMR's has structure group Gal(K^ab/K), the IDELE CLASS GROUP of K = Q(sqrt-3), which is INFINITE PROFINITE. And B700 does not merely have a Z/2 in one case -- its own summary generalises it: 'at each stage the hearing = a choice among exactly TWO D-dim shadow irreps, with a QUADRATIC character field, swapped simply-transitively by its Galois Z/2'. EVERY B700 TORSOR HAS STRUCTURE GROUP Z/2, and a finite group of order two is not the idele class group of Q(sqrt-3), so the identification B723 relied on is REFUTED, not merely unearned. THE FIELDS ARE MUTUALLY BLIND, computed here rather than cited: (-3|5) = -1 so 5 is INERT in Q(sqrt-3), and (5|3) = -1 so 3 is INERT in Q(sqrt5) -- the banked B857 fact re-derived -- so B700's torsor lives over a field the CMR system's field cannot see, and vice versa; there is no near-miss to rescue. THE CONVERGENCE, AND IT IS THE PART WORTH KEEPING: B723's observer construction had TWO clauses and BOTH have now been corrected IN THE SAME DIRECTION -- chirality, which B723 placed in Gal(K^ab/K), actually lives in Gal(K/Q), order 2 (B942); and values, which B723 also placed in Gal(K^ab/K), actually live in a quadratic Galois Z/2 (B700, this arc). BOTH CLAUSES LAND ON A Z/2 OVER A QUADRATIC FIELD; NEITHER LANDS ON THE INFINITE PROFINITE GROUP B723 ASSIGNED THEM TO. The construction was not wrong in KIND -- it was SYSTEMATICALLY ONE LEVEL TOO HIGH, in both clauses, in the same way. That is a more useful diagnosis than two unrelated errors: right object, wrong level, for the third time in this corpus and now with the pattern named across two clauses at once. WHAT THIS SETTLES: the values clause is not supported by the CMR identification and that identification is dead; L124 CLOSED, negative. WHAT IT DOES NOT SETTLE: whether values are a torsor phenomenon AT ALL -- B700 establishes that they ARE, concretely, with its own base-rate gate passed (it checked that 'the value lives in Q(sqrt5) so the group is Z/2' is TRIVIAL and does not count, and verified exactly two irreps, character field exactly Q(sqrt5), and simple transitivity with no fixed point) -- so the values clause is NOT rehabilitated here but is no longer floating: it has a concrete, banked, SMALL torsor of its own, and what was wrong was gluing it to CMR. B723's correction banner should note that BOTH clauses were misplaced, not only chirality. LIMITS: no prereg (see above); 'Gal(K^ab/K) is infinite' is standard class field theory cited not re-derived; and this refutes an IDENTIFICATION, not B700 (which stands entirely) and not B723's motivation -- B723's structure, that a measurement is a choice of fiber functor with Galois ambiguity, SURVIVES, and only its assignment of that ambiguity to the wrong Galois group dies.” |  | 0 |
+-| `B959` | “L133 -- OUTCOME NO-GO (simply connected form) against a criterion sealed and pushed (4c3c4775) BEFORE any cell ran, with the prior disclosed as NO-GO and FOUND named as the convenient answer needing the higher bar; IT DID NOT CLEAR IT. BANKED-IDENTITY GATE PASSED: dim Z(su(3)_colour) in e6 = 16 reproduced on the same instrument. (2) INNER INVOLUTIONS CANNOT REDUCE RANK, form-independently: all 63 sign-gradings of the E6 root system were built and EVERY ONE FIXES THE FULL CARTAN, so every inner-involution fixed subalgebra has rank 6. (3) THE OUTER ROUTE REACHES RANK 4 AND KILLS THE 27 DOING IT: E6's Dynkin diagram has EXACTLY ONE nontrivial automorphism tau, of order 2, swapping node pairs (0,5) and (2,4) -- computed here from the Cartan matrix -- and those are the nodes carrying the 27 and the 27-bar, so TAU EXCHANGES THE TWO AND ON Fix(tau) THEY BECOME ISOMORPHIC: THE 27 RESTRICTS SELF-DUAL. Self-duality is inherited by restriction to ANY subalgebra, so the entire outer route -- F4, C4 = sp(8), and every subalgebra of either -- makes the 27 REAL. This closes both rank-4 outer targets AT ONCE with one argument, is form-independent, and generalises B953/B954 from theta alone to the whole outer class. (4) THE SURVIVING HATCH IS TOO SMALL: B955 left exactly one hatch, the non-abelian images pi_1(m004) actually has, and measured here they give max elementary-abelian 2-rank A4 = 2, D5 = 1, S5 = 2 and 3-rank A4 = 1, D5 = 0, S5 = 1 -- NONE EXCEEDS RANK 2. By Steinberg's theorem (centralizers of semisimple elements in a SIMPLY CONNECTED group are connected): for commuting involutions x,y, Z(x) is connected, x lies in its centre hence in every maximal torus of Z(x), and y semisimple in Z(x) lies in some maximal torus T, so <x,y> is TORAL, its centralizer contains a torus, and the rank is 6. So ALL THREE of the object's available images give rank-6 centralizers, closing the hatch on both the 2- and 3-primary sides. (5) THE ONE HATCH THIS DOES NOT CLOSE, STATED PLAINLY: the torality step ASSUMES THE SIMPLY CONNECTED FORM; it breaks at rank 3 because Z(x) need not be simply connected (which is why E8 has its famous non-toral 2^5), and in the ADJOINT form E6/Z3 a RANK-2 elementary abelian subgroup CAN be non-toral. So the no-go is proved for the simply connected form, and if the object's representations land in the adjoint form a non-toral rank-2 subgroup is NOT excluded by this argument -- registered as L136. Note sections 2 and 3 are form-INDEPENDENT, so even in the adjoint case the outer route and single inner involutions stay closed; only the rank-2 non-toral inner case survives. (6) WHAT IT MEANS, combined with the banked chain -- measurement preserves rank (B952), theta reduces rank but deletes chirality (B954), abelian holonomy preserves rank necessarily (B955), and now every remaining centralizer route either preserves rank or makes the 27 real: THE OBJECT CANNOT REACH CHIRAL MATTER AT RANK 4 BY ANY CENTRALIZER CONSTRUCTION. This upgrades B952's 'closed by absence' toward CLOSED BY PROOF, with the adjoint-form hatch the honest remaining gap. It does NOT say the object cannot reach the SM -- B955 established that E6 -> SU(5) via two 27 VEVs does exactly that and is standard -- WHAT IS EXCLUDED IS THE CLASS OF OPERATIONS THE OBJECT ACTUALLY HAS; a Higgs-type mechanism remains unexcluded and remains unsupplied. LIMITS: the torality step is CITED not re-derived (Steinberg) and is the load-bearing citation; section 5's hatch is real, so this is a no-go for the simply connected form only; the 27's self-duality on Fix(tau) rests on the computed diagram swap plus the standard duality fact, the same statement as banked B582; and nothing here refutes FMT/SMT, B582 or B955, all of which stand.” |  | 0 |
++| `B959` | “L133 -- OUTCOME NO-GO (simply connected form) against a criterion sealed and pushed (4c3c4775) BEFORE any cell ran, with the prior disclosed as NO-GO and FOUND named as the convenient answer needing the higher bar; IT DID NOT CLEAR IT. BANKED-IDENTITY GATE PASSED: dim Z(su(3)_colour) in e6 = 16 reproduced on the same instrument. (2) INNER INVOLUTIONS CANNOT REDUCE RANK, form-independently: all 63 sign-gradings of the E6 root system were built and EVERY ONE FIXES THE FULL CARTAN, so every inner-involution fixed subalgebra has rank 6. (3) THE OUTER ROUTE REACHES RANK 4 AND KILLS THE 27 DOING IT: E6's Dynkin diagram has EXACTLY ONE nontrivial automorphism tau, of order 2, swapping node pairs (0,5) and (2,4) -- computed here from the Cartan matrix -- and those are the nodes carrying the 27 and the 27-bar, so TAU EXCHANGES THE TWO AND ON Fix(tau) THEY BECOME ISOMORPHIC: THE 27 RESTRICTS SELF-DUAL. Self-duality is inherited by restriction to ANY subalgebra, so the entire outer route -- F4, C4 = sp(8), and every subalgebra of either -- makes the 27 REAL. This closes both rank-4 outer targets AT ONCE with one argument, is form-independent, and generalises B953/B954 from theta alone to the whole outer class. (4) THE SURVIVING HATCH IS TOO SMALL: B955 left exactly one hatch, the non-abelian images pi_1(m004) actually has, and measured here they give max elementary-abelian 2-rank A4 = 2, D5 = 1, S5 = 2 and 3-rank A4 = 1, D5 = 0, S5 = 1 -- NONE EXCEEDS RANK 2. By Steinberg's theorem (centralizers of semisimple elements in a SIMPLY CONNECTED group are connected): for commuting involutions x,y, Z(x) is connected, x lies in its centre hence in every maximal torus of Z(x), and y semisimple in Z(x) lies in some maximal torus T, so <x,y> is TORAL, its centralizer contains a torus, and the rank is 6. So ALL THREE of the object's available images give rank-6 centralizers, closing the hatch on both the 2- and 3-primary sides. (5) THE ONE HATCH THIS DOES NOT CLOSE, STATED PLAINLY: the torality step ASSUMES THE SIMPLY CONNECTED FORM; it breaks at rank 3 because Z(x) need not be simply connected (which is why E8 has its famous non-toral 2^5), and in the ADJOINT form E6/Z3 a RANK-2 elementary abelian subgroup CAN be non-toral. So the no-go is proved for the simply connected form, and if the object's representations land in the adjoint form a non-toral rank-2 subgroup is NOT excluded by this argument -- registered as L136. Note sections 2 and 3 are form-INDEPENDENT, so even in the adjoint case the outer route and single inner involutions stay closed; only the rank-2 non-toral inner case survives. (6) WHAT IT MEANS, combined with the banked chain -- measurement preserves rank (B952), theta reduces rank but deletes chirality (B954), abelian holonomy preserves rank necessarily (B955), and now every remaining centralizer route either preserves rank or makes the 27 real: THE OBJECT CANNOT REACH CHIRAL MATTER AT RANK 4 BY ANY CENTRALIZER CONSTRUCTION. This upgrades B952's 'closed by absence' toward CLOSED BY PROOF, with the adjoint-form hatch the honest remaining gap. It does NOT say the object cannot reach the SM -- B955 established that E6 -> SU(5) via two 27 VEVs does exactly that and is standard -- WHAT IS EXCLUDED IS THE CLASS OF OPERATIONS THE OBJECT ACTUALLY HAS; a Higgs-type mechanism remains unexcluded and remains unsupplied. LIMITS: the torality step is CITED not re-derived (Steinberg) and is the load-bearing citation; section 5's hatch is real, so this is a no-go for the simply connected form only; the 27's self-duality on Fix(tau) rests on the computed diagram swap plus the standard duality fact, the same statement as banked B582; and nothing here refutes FMT/SMT, B582 or B955, all of which stand. [Member scope, 2026-12-29 (P-589, owed since B1477): the images are those of pi_1(m004), the knot member; a member of the family with other images is not covered]” |  | 0 |
+ | `B960` | “L136 -- THE ADJOINT-FORM HATCH CLOSES ITSELF, discharging the single hatch B959 left open. NO PREREGISTRATION, DELIBERATELY and flagged as an OPEN-AND-SHUT READING (as B957 was): the answer is a one-line consequence of a standard fact and appeared the moment the question was posed, so sealing after seeing it would be worse than not sealing. THE QUESTION: B959 proved no centralizer construction reaches rank 4 with a complex 27, but its torality step used Steinberg's theorem and assumed the SIMPLY CONNECTED form, while in the ADJOINT form E6/Z3 a rank-2 elementary abelian subgroup CAN be non-toral and A4/S5 do supply rank 2 -- so which form does the object's E6 live in? THE ANSWER, computed: det(Cartan matrix of E6) = 3 so the centre of the simply connected form is Z/3; and the fundamental weights' root-lattice membership is omega_1 NO, omega_2 YES, omega_3 NO, omega_4 YES, omega_5 NO, omega_6 NO -- so the 27's highest weight is NOT in the root lattice, the centre Z/3 ACTS NONTRIVIALLY on the 27, and THE 27 IS A REPRESENTATION OF THE SIMPLY CONNECTED E6 ONLY: the adjoint form E6/Z3 HAS NO 27, its representations being exactly those of trivial central character (78, 650, ...). WHY THIS CLOSES THE HATCH RATHER THAN MERELY ANSWERING IT: the hatch was an escape route -- work in the adjoint form where non-toral rank-2 subgroups exist and rank 4 might be reachable -- but ESCAPING TO THE ADJOINT FORM COSTS YOU THE 27, THE VERY OBJECT WHOSE CHIRALITY WAS THE ENTIRE POINT. There is no configuration in which the escape helps: where the matter lives the form is simply connected, and where the form is adjoint there is no matter. So the simply connected form is FORCED by the presence of the 27, B959's torality step applies without qualification, and B959's NO-GO IS COMPLETE WITHIN ITS CLASS: no centralizer construction on this object -- measurement, holonomy, or finite image -- can produce chiral matter at the Standard Model's rank. WHAT IS STILL NOT CLAIMED: this does NOT say the object cannot reach the SM, since B955 established that E6 -> SU(5) via two 27 VEVs achieves rank 6->4 with the 27 still complex and that this is STANDARD -- what is excluded is the class of operations the object HAS, not the target itself, and a Higgs-type mechanism remains unexcluded and unsupplied; the class is specifically 'centralizer constructions', so anything outside it (a VEV, an orbifold projection, a quotient that is not a commutant) is untouched; and the standard facts used (det Cartan = 3, centre Z/3, adjoint reps = root-lattice weights) are CITED, with only the lattice-membership computation run here.” |  | 0 |
+ | `B971` | “L132 WORKER CELL (banked in B978): the anomaly check is VACUOUS on complete 27s, and the vacuity is TRIPLE -- reached independently by two mutually independent routes recomputed from scratch, and concordantly by the companion scout's 2047-subset map over the object's Levi. WORKER CELL: this directory is a Phase-A multiagent worker cell whose result was banked by B978; it is not a standalone arc and carries no independent claim.” |  | 0 |
+ | `B972` | “L137 SCOUT CELL (banked in B978): is B947's value/pencil split a real, pre-statable partition? SCOUTING ONLY -- nothing sealed, nothing banked, no verdict claimed against any criterion; the post-hoc status of the split is exactly why L137 still requires its own sealed cell. WORKER CELL: this directory is a Phase-A multiagent worker cell whose result was banked by B978; it is not a standalone arc and carries no independent claim. [CLOSED 2026-12-27 (P-334): OPEN until this day, NEGATIVE from it, by B978: "CLOSED, REFUTED.". The question was whether the split of B947 is a real one that could have been stated beforehand. It is not: it hangs on how a cubic is normalised. Not claimed: This folder is a worker's cell and makes no claim of its own; the verdict is that of B978.]” |  | 0 |
+@@ -1744,7 +1744,7 @@
+ | `B1702` | “THE OTHER CUSP SHAPES (P-249; sealed f51ab2718, sha256 8f26df36; NEGATIVE as sealed -- H1, H2, H3 fail; outputs committed unread at df0737fa1): with the weave's tau at the silver word state's cusp shape 2i (B675) or the golden word's spin end curve 1/2 + sqrt3 i (B1483), the end-data Higgs DR, the canonical end and any of 576 lines, no choice brings the six ratios within a factor of 3 (best 8.9 at 2i, 19.4 at 1/2 + sqrt3 i; chi2 593; 24.7% of random hierarchies fit as well); the up quarks' m2/m3 stays >= 0.0134 (measured 0.0037). With B1696, no word-state cusp shape tested selects tau in this frame. 0 of 19.” |  | 1 |
+ | `B1711` | “W59'S ORDER-9 LINES AT THE BAND TAU (P-256; sealed 6fee45181, sha256 8b1c45f4; NEGATIVE as sealed -- H1, H2, H3 fail; outputs committed unread at 2d78304d7): on the record's eighteen order-9 lines, which split all three charged sectors and protect the electron at leading order, the end-data Higgs at the canonical end brings the six ratios no closer than a factor 4.17 (at the grid's edge, Im tau = 3.5; the down and lepton m2/m3 three to four times too small, the electron lifted to four times its ratio), chi2 321, and 9.8% of random hierarchies fit as well. With B1698, the record's selected lines (the tick's order-5, W59's order-9) both fail in this frame. 0 of 19.” |  | 1 |
+ | `B1712` | “THE WEAVE CENSUS OF LINES (P-260, the owner's choice of 2026-10-22; sealed a35ab5642, sha256 c4856e37; NEGATIVE as sealed -- H1 holds, H2 and H3 fail; outputs committed unread at ba2fea64d): with every flat line of exact order 8-12 (204, each splitting the three charged sectors), the end-data Higgs at the canonical end and Im tau free, the best point is the order-8 line (3/8, 0) at tau = 3.1 i, a factor 2.37 off (the down quarks' m2/m3), chi2 108.5, but 22.45% of 4000 random hierarchies fit as well with the same 51408 rows: the line is not where this frame's missing number lives. Read after the run: the electron is exactly massless on every order-12 line (m1/m3 <= 5.5e-14 on the grid; <= 1.1e-14 at two generic tau checked after the read, every lepton residue non-zero), a zero B1703's protection rule does not name. 0 of 19.” |  | 1 |
+-| `B1713` | “THE COMPLEMENT AND THE MIXING (P-261, P-129, P-164, P-258; sealed cd294dccf, sha256 1cdf28e5; NEGATIVE as sealed -- A-H1 and K1 hold, A-H2, A-H3, K2, K3, K4 fail, the controls hold; outputs committed unread at 084db486a): on the 62 lines of order 1-7 the best point is the order-5 line (2/5, 4/5), a factor 2.33 off with d = e, and 14.8% of random hierarchies fit as well; the frame's first quark mixing (V = U_u^H U_d, every line of order 1-12) puts |V_us|, |V_cb|, |V_ub| within 14% of PDG's on the order-11 line (0, 5/11) at tau = 1/2 + 2.8i (J = 2.8e-5 there, a read-out) but 59.5% of random hierarchical mixings are matched as well, so Cabibbo-sized mixing is generic in this frame and not specific; masses and mixing together reach only a factor 3.59. P-268's law, committed before the read, held: every order-4 line massless in all three sectors and no exact zero on orders 1-3, 5-7 (over the whole grid; on Re tau = 0 a further order-12 quark family exists, P-292, RETRACTIONS row 44). 0 of 19.” |  | 1 |
++| `B1713` | “THE COMPLEMENT AND THE MIXING (P-261, P-129, P-164, P-258; sealed cd294dccf, sha256 1cdf28e5; NEGATIVE as sealed -- A-H1 and K1 hold, A-H2, A-H3, K2, K3, K4 fail, the controls hold; outputs committed unread at 084db486a): on the 62 lines of order 1-7 the best point is the order-5 line (2/5, 4/5), a factor 2.33 off with d = e, and 14.8% of random hierarchies fit as well; the frame's first quark mixing (V = U_u^H U_d, every line of order 1-12) puts |V_us|, |V_cb|, |V_ub| within 14% of PDG's on the order-11 line (0, 5/11) at tau = 1/2 + 2.8i (J = 2.8e-5 there, a read-out) but 59.5% of random hierarchical mixings are matched as well, so Cabibbo-sized mixing is generic in this frame and not specific; masses and mixing together reach only a factor 3.59. P-268's law, committed before the read, held: every order-4 line massless in all three sectors and no exact zero on orders 1-3, 5-7 (over the whole grid; on Re tau = 0 a further order-12 quark family exists, P-292, RETRACTIONS row 44). 0 of 19. [2026-12-29 (P-986, as P-590): the comparison is scoped at M_Z, tree level]” |  | 1 |
+ | `B1720` | “THE THREAD FIXES THE POINT (the completion map's C1, P-284; sealed a93ff339a, sha256 a0d2a726; NEGATIVE as sealed -- T1 and K1 hold, T2, T3, K2-K4 fail, the control C1 holds; outputs committed unread at ceabd0407): with tau at each thread's apex (Im tau = Lagrange/2) and the lines its monodromy fixes, no continuous number free, the thread L^5 R L R^2 (trace 30) at its apex tau = 3.6 + 2.993i on the order-28 line (11/28, 2/7) it fixes puts all six ratios within a factor 1.80 -- the frame's closest approach -- but 1.65% of random hierarchies fit as well (the sealed bar 1%), chi2 79.4; the mixing is matched generically (32.6%); masses and mixing do not meet (6.5); the height adds nothing beyond the frame's tau-free correlation; along each best geodesic the fit is best at the apex. The selection needs a measure over threads (C2, P-285). 0 of 19.” |  | 1 |
+ | `B1722` | “WHICH THREAD? (the completion map's C2, P-285; sealed a9a5d46f9, sha256 120707ad; NEGATIVE as sealed -- both cells fail; output committed unread at 7f5b6f599): on B1720's census, a thread drawn from the record's own measures fits the six ratios no better than random hierarchies -- the weave's uniform word measure (B1629) gives a measure-weighted mean log-misfit 3.85 against a random median 4.62, with 25.4% of random hierarchies as good, and the action weight at c = 6 (e^{-Vol/pi}) 3.04 against 3.77, 21.0% -- because both concentrate on short threads (LR, LLR, LRR, LLLR) whose apexes sit too low for a hierarchy, while the best class L^5RLR^2 carries 0.27% and 0.65% of them. After the read (labelled; the completion map's C4, P-286): the pull-back walk's limit is a uniform random word (digits i.i.d. 2^-k at p = 0 and 1/2, consecutive digits independent to 0.003), so a thread read from it is drawn from the uniform measure, which is flat within each length -- the walk selects at most a length, never a thread (L^5RLR^2 is 1 of 54 at length 9). The selection needs a measure not on record, a dynamics other than the walk, or a principle beyond the measure (P-139). 0 of 19.” |  | 1 |
+ | `B1723` | “THE GOLDEN VALLEY (the completion map's C3, L254, P-069; sealed 23f8a7621, sha256 3850a2f9; NEGATIVE as sealed -- the six-ratio cells fail, the mixing comes within a factor 1.51 near i but generically, the control holds; outputs committed unread at 8951e7afc): with tau anywhere on the valley of the weave's modular-invariant F = sum_p |theta_p/eta|^4 at its golden value 8 (the discriminant-5 locus; in the fundamental domain the two arcs from i to +-1/2 + (sqrt5/2) i) and any line of order 2-12, the best row puts the six ratios only within a factor 147 (26.6% of random hierarchies as good; chi2 3891) -- every ratio too large, the median first-to-third ratio 10^-1.1 against the data's 10^-3 to 10^-5: the valley sits too low (Im tau <= 1.118) for the frame's hierarchy, which needs Im tau near 3 -- so no functional whose valley is the golden locus produces the six ratios in this frame, and C3 is closed in it; the mixing's best (1.51 at tau = -0.018 + 1.009i) is matched by 30% of random mixings. After the read (labelled): the Georgi-Jarlskog lepton factor 3 does not rescue it (138). 0 of 19.” |  | 1 |
+diff --git a/frontier/B1617_the_weave_at_tau_omega/FINDINGS.md b/frontier/B1617_the_weave_at_tau_omega/FINDINGS.md
+index 15b80852d..83519c781 100644
+--- a/frontier/B1617_the_weave_at_tau_omega/FINDINGS.md
++++ b/frontier/B1617_the_weave_at_tau_omega/FINDINGS.md
+@@ -45,3 +45,7 @@
+ 
+ `verification/weave_at_omega.py` (sealed, unchanged), `weave_at_omega.json`, `omega_run.txt`; `adoption/amend.py`
+ (GENESIS v1.34), `received/GENESIS_v1_33_main.md`. Test: `tests/test_b1617_the_weave_at_tau_omega.py`. Kill-graph entry B1617.
++
++## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
++
++**Its lift is not a group section (P-207).** The pointwise lift used here (`M_of`, through `T_of`) differs from the product of the letters' lifts by −1 on 55 of 200 random pairs. B1678 audited every arc that uses it: this page's results are unaffected, and B1630, B1632, B1634 and B1641 carry dated notes. *Whoever reuses this code should multiply the letters' lifts instead, as B1676 does.*
+diff --git a/frontier/B1713_the_complement_and_the_mixing/FINDINGS.md b/frontier/B1713_the_complement_and_the_mixing/FINDINGS.md
+index bba413ea3..083c0af68 100644
+--- a/frontier/B1713_the_complement_and_the_mixing/FINDINGS.md
++++ b/frontier/B1713_the_complement_and_the_mixing/FINDINGS.md
+@@ -147,3 +147,7 @@
+   and the nine 3.619 (16.10%).
+ - **The verdicts stand:** the mass best used S̃ (12.47% without S*, 14.77% as sealed); K2 fails either way (the mixing is
+   generic).
++
++## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
++
++**Scoped at M_Z, tree level, as P-590 scoped B1660, B1748 and B1720.** The sealed comparison is of tree-level outputs at M_Z: the six ratios, and the mixing against PDG's. The record reads this arc beside B1698 and B1720 as a closed route. A frame whose values hold at another scale moves the target by a fixed vector (P-590), so the comparison half closes the route at M_Z and tree level only. It is not re-graded at another scale here.
+diff --git a/frontier/B1713_the_complement_and_the_mixing/arc_verdict.json b/frontier/B1713_the_complement_and_the_mixing/arc_verdict.json
+index d41ef93c8..1e8f5cdb9 100644
+--- a/frontier/B1713_the_complement_and_the_mixing/arc_verdict.json
++++ b/frontier/B1713_the_complement_and_the_mixing/arc_verdict.json
+@@ -22,6 +22,6 @@
+     "reach": "class",
+     "hypotheses": "Re tau in {0, 1/2}; Im tau 1.5-3.5; Y's rows the doublet's generations (the read-out I-33)"
+   },
+-  "claim_one_line": "THE COMPLEMENT AND THE MIXING (P-261, P-129, P-164, P-258; sealed cd294dccf, sha256 1cdf28e5; NEGATIVE as sealed -- A-H1 and K1 hold, A-H2, A-H3, K2, K3, K4 fail, the controls hold; outputs committed unread at 084db486a): on the 62 lines of order 1-7 the best point is the order-5 line (2/5, 4/5), a factor 2.33 off with d = e, and 14.8% of random hierarchies fit as well; the frame's first quark mixing (V = U_u^H U_d, every line of order 1-12) puts |V_us|, |V_cb|, |V_ub| within 14% of PDG's on the order-11 line (0, 5/11) at tau = 1/2 + 2.8i (J = 2.8e-5 there, a read-out) but 59.5% of random hierarchical mixings are matched as well, so Cabibbo-sized mixing is generic in this frame and not specific; masses and mixing together reach only a factor 3.59. P-268's law, committed before the read, held: every order-4 line massless in all three sectors and no exact zero on orders 1-3, 5-7 (over the whole grid; on Re tau = 0 a further order-12 quark family exists, P-292, RETRACTIONS row 44). 0 of 19.",
++  "claim_one_line": "THE COMPLEMENT AND THE MIXING (P-261, P-129, P-164, P-258; sealed cd294dccf, sha256 1cdf28e5; NEGATIVE as sealed -- A-H1 and K1 hold, A-H2, A-H3, K2, K3, K4 fail, the controls hold; outputs committed unread at 084db486a): on the 62 lines of order 1-7 the best point is the order-5 line (2/5, 4/5), a factor 2.33 off with d = e, and 14.8% of random hierarchies fit as well; the frame's first quark mixing (V = U_u^H U_d, every line of order 1-12) puts |V_us|, |V_cb|, |V_ub| within 14% of PDG's on the order-11 line (0, 5/11) at tau = 1/2 + 2.8i (J = 2.8e-5 there, a read-out) but 59.5% of random hierarchical mixings are matched as well, so Cabibbo-sized mixing is generic in this frame and not specific; masses and mixing together reach only a factor 3.59. P-268's law, committed before the read, held: every order-4 line massless in all three sectors and no exact zero on orders 1-3, 5-7 (over the whole grid; on Re tau = 0 a further order-12 quark family exists, P-292, RETRACTIONS row 44). 0 of 19. [2026-12-29 (P-986, as P-590): the comparison is scoped at M_Z, tree level]",
+   "weave_or_thread": "weave (every charged sector on one fibre; every line of the stated orders)"
+ }
+diff --git a/frontier/B713_chirality/FINDINGS.md b/frontier/B713_chirality/FINDINGS.md
+index 3cbd7e108..b1381d269 100644
+--- a/frontier/B713_chirality/FINDINGS.md
++++ b/frontier/B713_chirality/FINDINGS.md
+@@ -63,3 +63,9 @@
+ LAW_MAP: chirality is the observer's (a non-canonical ℤ/2 torsor bit), NOT the
+ object's — the object is robustly vector-like θ-symmetric being. Sharpens
+ B565/B701/B711. Nothing to CLAIMS.
++
++## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
++
++**Member scope (P-589, owed since B1477; the rule of 2026-10-04).** Every probe here is computed on m004: its isometry group D₄, its Tristram–Levine signature, the fibre of its character variety over the parabolic meridian. "The amphichiral object" in the verdict is therefore the member m004, which is amphichiral; the family has chiral members.
++- On four of them that are one-cusped, s958, v2873, t12833 and t12835, B1330 found the chirality index zero as well, by another instrument.
++- So the zero is not m004's alone. But it is not shown for the family by this page, and this page's argument, amphichirality forcing σ_ω = 0, does not reach them.
+diff --git a/frontier/B713_chirality/arc_verdict.json b/frontier/B713_chirality/arc_verdict.json
+index b3263cb39..d6df8b670 100644
+--- a/frontier/B713_chirality/arc_verdict.json
++++ b/frontier/B713_chirality/arc_verdict.json
+@@ -1,7 +1,7 @@
+ {
+  "id": "B713",
+  "verdict": "NEGATIVE",
+- "claim_one_line": "Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'which chirality' is a non-canonical Galois torsor bit.",
++ "claim_one_line": "Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'which chirality' is a non-canonical Galois torsor bit. [Member scope, 2026-12-29 (P-589, owed since B1477): every probe is on m004, the amphichiral member; the family's chiral members are not covered by this page (B1330 computed four of them, by another instrument)]",
+  "instrument": false,
+  "depends_on": [],
+  "supersedes": null,
+diff --git a/frontier/B959_nontoral_rank4/FINDINGS.md b/frontier/B959_nontoral_rank4/FINDINGS.md
+index f6a46d3b3..513dd4e3c 100644
+--- a/frontier/B959_nontoral_rank4/FINDINGS.md
++++ b/frontier/B959_nontoral_rank4/FINDINGS.md
+@@ -107,3 +107,7 @@
+ hence are toral, hence give rank 6. **The disclosed prior was correct, and the convenient
+ answer did not clear the bar.** One hatch — non-toral rank 2 in the adjoint form — is named
+ as L136.
++
++## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
++
++**Member scope (P-589, owed since B1477; the rule of 2026-10-04).** "The object's available images" are the images of π₁(m004), the knot member (§ 3). Two parts of the argument are general and stand for any member: the inner involutions fixing the full Cartan, and Steinberg's step in the simply connected form. Which images there are is the member's. Another member of the family has other images, and they are not computed here. The adjoint-form hatch is closed by B960 for the same member.
+diff --git a/frontier/B959_nontoral_rank4/arc_verdict.json b/frontier/B959_nontoral_rank4/arc_verdict.json
+index 6c4473360..f641c9f31 100644
+--- a/frontier/B959_nontoral_rank4/arc_verdict.json
++++ b/frontier/B959_nontoral_rank4/arc_verdict.json
+@@ -2,7 +2,7 @@
+  "id": "B959",
+  "verdict": "NEGATIVE",
+  "instrument": false,
+- "claim_one_line": "L133 -- OUTCOME NO-GO (simply connected form) against a criterion sealed and pushed (4c3c4775) BEFORE any cell ran, with the prior disclosed as NO-GO and FOUND named as the convenient answer needing the higher bar; IT DID NOT CLEAR IT. BANKED-IDENTITY GATE PASSED: dim Z(su(3)_colour) in e6 = 16 reproduced on the same instrument. (2) INNER INVOLUTIONS CANNOT REDUCE RANK, form-independently: all 63 sign-gradings of the E6 root system were built and EVERY ONE FIXES THE FULL CARTAN, so every inner-involution fixed subalgebra has rank 6. (3) THE OUTER ROUTE REACHES RANK 4 AND KILLS THE 27 DOING IT: E6's Dynkin diagram has EXACTLY ONE nontrivial automorphism tau, of order 2, swapping node pairs (0,5) and (2,4) -- computed here from the Cartan matrix -- and those are the nodes carrying the 27 and the 27-bar, so TAU EXCHANGES THE TWO AND ON Fix(tau) THEY BECOME ISOMORPHIC: THE 27 RESTRICTS SELF-DUAL. Self-duality is inherited by restriction to ANY subalgebra, so the entire outer route -- F4, C4 = sp(8), and every subalgebra of either -- makes the 27 REAL. This closes both rank-4 outer targets AT ONCE with one argument, is form-independent, and generalises B953/B954 from theta alone to the whole outer class. (4) THE SURVIVING HATCH IS TOO SMALL: B955 left exactly one hatch, the non-abelian images pi_1(m004) actually has, and measured here they give max elementary-abelian 2-rank A4 = 2, D5 = 1, S5 = 2 and 3-rank A4 = 1, D5 = 0, S5 = 1 -- NONE EXCEEDS RANK 2. By Steinberg's theorem (centralizers of semisimple elements in a SIMPLY CONNECTED group are connected): for commuting involutions x,y, Z(x) is connected, x lies in its centre hence in every maximal torus of Z(x), and y semisimple in Z(x) lies in some maximal torus T, so <x,y> is TORAL, its centralizer contains a torus, and the rank is 6. So ALL THREE of the object's available images give rank-6 centralizers, closing the hatch on both the 2- and 3-primary sides. (5) THE ONE HATCH THIS DOES NOT CLOSE, STATED PLAINLY: the torality step ASSUMES THE SIMPLY CONNECTED FORM; it breaks at rank 3 because Z(x) need not be simply connected (which is why E8 has its famous non-toral 2^5), and in the ADJOINT form E6/Z3 a RANK-2 elementary abelian subgroup CAN be non-toral. So the no-go is proved for the simply connected form, and if the object's representations land in the adjoint form a non-toral rank-2 subgroup is NOT excluded by this argument -- registered as L136. Note sections 2 and 3 are form-INDEPENDENT, so even in the adjoint case the outer route and single inner involutions stay closed; only the rank-2 non-toral inner case survives. (6) WHAT IT MEANS, combined with the banked chain -- measurement preserves rank (B952), theta reduces rank but deletes chirality (B954), abelian holonomy preserves rank necessarily (B955), and now every remaining centralizer route either preserves rank or makes the 27 real: THE OBJECT CANNOT REACH CHIRAL MATTER AT RANK 4 BY ANY CENTRALIZER CONSTRUCTION. This upgrades B952's 'closed by absence' toward CLOSED BY PROOF, with the adjoint-form hatch the honest remaining gap. It does NOT say the object cannot reach the SM -- B955 established that E6 -> SU(5) via two 27 VEVs does exactly that and is standard -- WHAT IS EXCLUDED IS THE CLASS OF OPERATIONS THE OBJECT ACTUALLY HAS; a Higgs-type mechanism remains unexcluded and remains unsupplied. LIMITS: the torality step is CITED not re-derived (Steinberg) and is the load-bearing citation; section 5's hatch is real, so this is a no-go for the simply connected form only; the 27's self-duality on Fix(tau) rests on the computed diagram swap plus the standard duality fact, the same statement as banked B582; and nothing here refutes FMT/SMT, B582 or B955, all of which stand.",
++ "claim_one_line": "L133 -- OUTCOME NO-GO (simply connected form) against a criterion sealed and pushed (4c3c4775) BEFORE any cell ran, with the prior disclosed as NO-GO and FOUND named as the convenient answer needing the higher bar; IT DID NOT CLEAR IT. BANKED-IDENTITY GATE PASSED: dim Z(su(3)_colour) in e6 = 16 reproduced on the same instrument. (2) INNER INVOLUTIONS CANNOT REDUCE RANK, form-independently: all 63 sign-gradings of the E6 root system were built and EVERY ONE FIXES THE FULL CARTAN, so every inner-involution fixed subalgebra has rank 6. (3) THE OUTER ROUTE REACHES RANK 4 AND KILLS THE 27 DOING IT: E6's Dynkin diagram has EXACTLY ONE nontrivial automorphism tau, of order 2, swapping node pairs (0,5) and (2,4) -- computed here from the Cartan matrix -- and those are the nodes carrying the 27 and the 27-bar, so TAU EXCHANGES THE TWO AND ON Fix(tau) THEY BECOME ISOMORPHIC: THE 27 RESTRICTS SELF-DUAL. Self-duality is inherited by restriction to ANY subalgebra, so the entire outer route -- F4, C4 = sp(8), and every subalgebra of either -- makes the 27 REAL. This closes both rank-4 outer targets AT ONCE with one argument, is form-independent, and generalises B953/B954 from theta alone to the whole outer class. (4) THE SURVIVING HATCH IS TOO SMALL: B955 left exactly one hatch, the non-abelian images pi_1(m004) actually has, and measured here they give max elementary-abelian 2-rank A4 = 2, D5 = 1, S5 = 2 and 3-rank A4 = 1, D5 = 0, S5 = 1 -- NONE EXCEEDS RANK 2. By Steinberg's theorem (centralizers of semisimple elements in a SIMPLY CONNECTED group are connected): for commuting involutions x,y, Z(x) is connected, x lies in its centre hence in every maximal torus of Z(x), and y semisimple in Z(x) lies in some maximal torus T, so <x,y> is TORAL, its centralizer contains a torus, and the rank is 6. So ALL THREE of the object's available images give rank-6 centralizers, closing the hatch on both the 2- and 3-primary sides. (5) THE ONE HATCH THIS DOES NOT CLOSE, STATED PLAINLY: the torality step ASSUMES THE SIMPLY CONNECTED FORM; it breaks at rank 3 because Z(x) need not be simply connected (which is why E8 has its famous non-toral 2^5), and in the ADJOINT form E6/Z3 a RANK-2 elementary abelian subgroup CAN be non-toral. So the no-go is proved for the simply connected form, and if the object's representations land in the adjoint form a non-toral rank-2 subgroup is NOT excluded by this argument -- registered as L136. Note sections 2 and 3 are form-INDEPENDENT, so even in the adjoint case the outer route and single inner involutions stay closed; only the rank-2 non-toral inner case survives. (6) WHAT IT MEANS, combined with the banked chain -- measurement preserves rank (B952), theta reduces rank but deletes chirality (B954), abelian holonomy preserves rank necessarily (B955), and now every remaining centralizer route either preserves rank or makes the 27 real: THE OBJECT CANNOT REACH CHIRAL MATTER AT RANK 4 BY ANY CENTRALIZER CONSTRUCTION. This upgrades B952's 'closed by absence' toward CLOSED BY PROOF, with the adjoint-form hatch the honest remaining gap. It does NOT say the object cannot reach the SM -- B955 established that E6 -> SU(5) via two 27 VEVs does exactly that and is standard -- WHAT IS EXCLUDED IS THE CLASS OF OPERATIONS THE OBJECT ACTUALLY HAS; a Higgs-type mechanism remains unexcluded and remains unsupplied. LIMITS: the torality step is CITED not re-derived (Steinberg) and is the load-bearing citation; section 5's hatch is real, so this is a no-go for the simply connected form only; the 27's self-duality on Fix(tau) rests on the computed diagram swap plus the standard duality fact, the same statement as banked B582; and nothing here refutes FMT/SMT, B582 or B955, all of which stand. [Member scope, 2026-12-29 (P-589, owed since B1477): the images are those of pi_1(m004), the knot member; a member of the family with other images is not covered]",
+  "depends_on": [
+   "B955",
+   "B956",
+diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
+index 3bfea34c7..e7bdf8f4a 100644
+--- a/scripts/atlas/atlas_data.json
++++ b/scripts/atlas/atlas_data.json
+@@ -13273,7 +13273,7 @@
+     "S188"
+    ],
+    "obstacle": "particle_dict",
+-   "obstacle_conf": 46,
++   "obstacle_conf": 47,
+    "status": "open",
+    "domain": "arithmetic"
+   },
+@@ -38677,6 +38677,7 @@
+     "B954",
+     "B955",
+     "B958",
++    "B960",
+     "B964",
+     "L133",
+     "L136"
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 60fecb64d..2eccc74e7 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -3883,7 +3883,7 @@
+ # --- gate: a negative about one member may not call it "the object" (the owner's rule, 2026-10-04) ------------------
+ # Held BY NAME since 2026-12-27, each by its arc's folder.  As a count of eight they let a ninth in when one of the eight was reworded in the same commit (the seat's PV23).
+ MEMBER_SCOPE_AS_FOUND = frozenset((      # frozen 2026-10-04 (B1476's landing) -- may only shrink
+-    "B429_bosonic_rigidity", "B713_chirality", "B760_qp4_closure", "B959_nontoral_rank4", "B960_l136_adjoint",
++    "B429_bosonic_rigidity", "B760_qp4_closure", "B960_l136_adjoint",      # B713 and B959 named their member 2026-12-29 (P-589)
+     "B1157_dynamics_null", "B1338_the_instrument_is_blind", "B1407_l209_was_never_a_choice",
+ ))
+ _MS_WIDE = re.compile(r"\b(family|commensurability class|every member|112|siblings?|all members|members of|the thirteen|m003|t12835|t12839|s958|v2873)\b", re.I)
+diff --git a/tests/test_the_planted_faults_that_still_passed.py b/tests/test_the_planted_faults_that_still_passed.py
+index b34c47c3a..64b1719c1 100644
+--- a/tests/test_the_planted_faults_that_still_passed.py
++++ b/tests/test_the_planted_faults_that_still_passed.py
+@@ -52,7 +52,7 @@
+     line = lambda claim: json.dumps({"verdict": "NEGATIVE", "claim_one_line": claim}); old = sorted(g.MEMBER_SCOPE_AS_FOUND)
+     page = {"frontier/%s/arc_verdict.json" % f: line("the object cannot do it") for f in old}
+     monkeypatch.setattr(g.glob, "glob", lambda pat: [os.path.join(g.ROOT, k) for k in page]); ask = lambda: g.gate_member_scope(reader=lambda rel: page[rel.replace(os.sep, "/")])
+-    assert len(old) == 8 and ask()[0]
++    assert len(old) == 6 and ask()[0]          # eight frozen 2026-10-04; B713 and B959 named their member 2026-12-29 (P-589)
+     page["frontier/%s/arc_verdict.json" % old[0]] = line("m004 cannot do it"); ok, why = ask(); assert ok and "shorten it" in why
+     page["frontier/B9003_new/arc_verdict.json"] = line("the object cannot do it"); ok, why = ask(); assert not ok and "B9003_new" in why
+     page["frontier/B9003_new/arc_verdict.json"] = line("m004 cannot do it"); assert ask()[0]
+-- 
+2.43.0
+
