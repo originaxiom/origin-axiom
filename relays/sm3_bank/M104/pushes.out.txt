@@ -1,0 +1,8 @@
+LLFLFLF      M69       -13500, gravity's waves       +2611, together       -10889
+LLFFFFF      M69      -441000, gravity's waves      +20745, together      -420255
+LLLLFLFLF    M69    -16500000, gravity's waves     +482061, together    -16017939
+LLFLLFLF     M69        -5840, gravity's waves       +2250, together        -3590
+LLLLFFLFFF   M69    -45300000, gravity's waves    +1206694, together    -44093306
+LLLLFFFLFF   M69    -45300000, gravity's waves    +1206694, together    -44093306
+LLLLFLLFLLF  M69     -2830000, gravity's waves      +88167, together     -2741833
+all seven still push: True

@@ -84,6 +84,6 @@ For the force alone, whole, on a short ring: *two loops are 0.0161 g^2 / l^3 of 
 2. Whatever holds the space evenly curved may have waves too. A field of forms adds to the 14; half spins would take away.
 3. That neither has a floor is proved for the ring, given B2122's proof that all other ways stay bounded; I have not made that proof again for gravity's waves, whose number for each way is bounded as well, so that I see no trouble.
 4. The two loops are for the force alone. Matter's part I have not worked out. The rule that I used I know from books, and I tried it on the known case in four dimensions only by its one-ring sum.
-5. In M69 I left gravity's waves out as well. *They are all on the side that pulls, so of the seven histories that push there some may pull.* I have not gone back to it yet.
+5. In M69 I left gravity's waves out as well. *They are on the side that pulls. I have looked again (`pushes.py`): all seven histories that push there still push, the nearest by - 5,840 against + 2,250.* So M69's list stands.
 
 **What would sink this:** a reason on the page why histories may be compared by cost and gravity's waves not be counted.
