@@ -95,6 +95,16 @@ See [plate_m159_four_fermion_rg_attractor.json](plate_m159_four_fermion_rg_attra
 
 ---
 
-## 4. Pre-Registration Integrity
+## 4. Full Literature Audit (`arXiv:2009.05037`, `arXiv:2104.03997`, `arXiv:1505.04312`)
+
+After completing the pre-registered run, we also read **D. Tong, *Comments on Symmetric Mass Generation in 2d and 4d* (`arXiv:2104.03997v3`, 30 pp.)** and **Y. BenTov & A. Zee, *The Origin of Families and $SO(18)$ Grand Unification* (`arXiv:1505.04312v2`, §§I–VI & Appendices A–B)** in full. All three papers reinforce and tighten our Question 1–3 verdicts with three further exact obstructions:
+
+1. **Weingarten mass-inequality obstruction against pure non-SUSY vector-like $H$ (Tong `2104.03997` §2.2, p. 12):** Any non-supersymmetric, pure-fermion auxiliary gauge group with real/pseudoreal representations (such as $H = \mathrm{SU}(2)$ without scalars) has a positive-definite fermion determinant, so Weingarten's inequality forces the composite scalar $\psi\psi$ to be no heavier than the composite fermion $\tilde{\chi} = \psi\lambda\psi$ — ruling out confinement without chiral symmetry breaking unless extra scalar fields are added (introducing fine-tuning / sign problems). This closes the non-SUSY loophole for $H = \mathrm{SU}(2)$ in Question 1.
+2. **Even the weak-coupling color-flavor-locked Higgs phase cannot avoid an auxiliary gauge group or strong coupling (Tong `2104.03997` §2.3, pp. 14–17):** Tong shows that one SM family (`15 + 1`) admits a weakly-coupled gapped endpoint via the left-right / trinification extension $K = G \times \mathrm{SU}(2)_R \times \mathrm{U}(1)_R$ with bi-doublet Higgs $\phi \sim (1; 2, 2)_{-3,+3}$ locking $\mathrm{SU}(2)_L \times \mathrm{SU}(2)_R \to \mathrm{SU}(2)_{\text{diag}}$, **but** still requires the entire auxiliary gauge group $H = \mathrm{SU}(2)_R \times \mathrm{U}(1)_R$, 12 extra vector-like fermions, 3 scalar multiplets ($h_L, h_R, \phi$), and passing through the unbroken strong-coupling point of $\mathrm{SU}(2)_R$ along any $G$-preserving path. Moreover, even in `2104.03997`, **no continuum SMG mechanism preserving full $\mathrm{Spin}(10)$ on a single $\mathbf{16}$ is known.**
+3. **Exact audit of BenTov & Zee (`1505.04312`, §§II–VI & Appendix A.2):** BenTov & Zee explicitly *avoid* asymptotically-free `USp(4)` confinement (§IV, p. 11 — which breaks chiral symmetry), relying instead on an unproved intermediate-Yukawa window $y'_{10} \sim 1 \gg y_{10}$ to a non-condensed $\mathbf{10}$-scalar (Eq. III.6 & §VI, pp. 9, 12), note explicitly in **Appendix A.2 (p. 19)** that defect condensation *fails* for full $\mathrm{Spin}(10)$ (working only for Pati–Salam $\mathrm{SU}(4)\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$), and leave 3 light families solely by hand-assigning the $\mathrm{Spin}(18) \to \mathrm{SU}(5)\times\mathrm{USp}(4)$ decomposition $(\mathbf{5}^*\oplus\mathbf{10}, \mathbf{1}\oplus\mathbf{1}\oplus\mathbf{1})$ neutral while charging the extra `5` and mirror `4+4` (Eq. IV.2).
+
+---
+
+## 5. Pre-Registration Integrity
 - `EXPECTATIONS.md` committed & pushed at `5a7a02f81` before any code was written and remains unmodified.
 - All three falsification criteria checked directly in code; `0 of 19`, zero empirical constants, zero Guardrail 2 booleans/NaNs.
