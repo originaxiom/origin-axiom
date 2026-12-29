@@ -1,0 +1,164 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m159_p983_six_families_and_three_go/m159_p983_six_families_audit.py"
+  },
+  "x": {
+    "label": "IR RG flow time t = ln(Lambda / mu)"
+  },
+  "y": {
+    "label": "Dimensionless 4-fermion coupling g_4(mu) / g_c"
+  },
+  "series": [
+    {
+      "name": "Subcritical push g_0 = 0.20 g_c (snaps back to 0 as e^{-2t})",
+      "points": [
+        [
+          0.0,
+          0.2
+        ],
+        [
+          0.25,
+          0.13166756166786706
+        ],
+        [
+          0.5,
+          0.0842238084008974
+        ],
+        [
+          1.0,
+          0.03272655636538605
+        ],
+        [
+          1.5,
+          0.012293749653343879
+        ],
+        [
+          2.0,
+          0.0045580388736708045
+        ],
+        [
+          3.0,
+          0.0006193042687155653
+        ],
+        [
+          4.0,
+          8.385862411702333e-05
+        ]
+      ]
+    },
+    {
+      "name": "Subcritical push g_0 = 0.80 g_c (snaps back to 0)",
+      "points": [
+        [
+          0.0,
+          0.8
+        ],
+        [
+          0.25,
+          0.7081248672594217
+        ],
+        [
+          0.5,
+          0.5953903248083103
+        ],
+        [
+          1.0,
+          0.35121435571606074
+        ],
+        [
+          1.5,
+          0.1660747697988461
+        ],
+        [
+          2.0,
+          0.0682615406414285
+        ],
+        [
+          3.0,
+          0.009817666458252721
+        ],
+        [
+          4.0,
+          0.0013400523616629656
+        ]
+      ]
+    },
+    {
+      "name": "Near-threshold push g_0 = 0.98 g_c (still snaps back to 0)",
+      "points": [
+        [
+          0.0,
+          0.98
+        ],
+        [
+          0.25,
+          0.9674479191312989
+        ],
+        [
+          0.5,
+          0.9474406006472693
+        ],
+        [
+          1.0,
+          0.8689629405044997
+        ],
+        [
+          1.5,
+          0.7092656753103084
+        ],
+        [
+          2.0,
+          0.4729814189184198
+        ],
+        [
+          3.0,
+          0.1083043358529891
+        ],
+        [
+          4.0,
+          0.016171841395015686
+        ]
+      ]
+    },
+    {
+      "name": "Critical UV fixed point g_0 = 1.00 g_c (unstable separatrix)",
+      "points": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.25,
+          1.0
+        ],
+        [
+          0.5,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.5,
+          1.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          3.0,
+          1.0
+        ],
+        [
+          4.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "note": "P-983 Question 3: Without an auxiliary confining gauge group H (Line 5 + Razamat-Tong Appendix A), the free 4D chiral attractor g_4=0 has restoring eigenvalue +2 > 0: every subcritical 4-fermion touch snaps back to zero like water."
+}

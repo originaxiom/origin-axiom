@@ -1,0 +1,127 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m159_p983_six_families_and_three_go/m159_p983_six_families_audit.py"
+  },
+  "x": {
+    "label": "Auxiliary symplectic gauge rank N_c in H = Sp(N_c)"
+  },
+  "y": {
+    "label": "Number of IR composite mesons (required auxiliary singlets) or gauge bosons"
+  },
+  "series": [
+    {
+      "name": "Required gauge-singlet meson flippers C(2(N_c+2), 2)",
+      "points": [
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          3,
+          45
+        ],
+        [
+          4,
+          66
+        ],
+        [
+          5,
+          91
+        ],
+        [
+          6,
+          120
+        ],
+        [
+          7,
+          153
+        ],
+        [
+          8,
+          190
+        ]
+      ]
+    },
+    {
+      "name": "Auxiliary gauge bosons dim(Sp(N_c)) = N_c(2 N_c + 1)",
+      "points": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          36
+        ],
+        [
+          5,
+          55
+        ],
+        [
+          6,
+          78
+        ],
+        [
+          7,
+          105
+        ],
+        [
+          8,
+          136
+        ]
+      ]
+    },
+    {
+      "name": "s-confining fundamental doublets N_fund = 2(N_c + 2)",
+      "points": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          20
+        ]
+      ]
+    }
+  ],
+  "note": "P-983 Question 1: Razamat-Tong s-confinement for 1 family uses Sp(1)=SU(2) (N_fund=6, 15 mesons, 43 added fields). Scaling one Sp(N_c) to 3 families (N_fund=18 -> N_c=7) explodes to 153 required meson flippers and 105 auxiliary gauge bosons."
+}

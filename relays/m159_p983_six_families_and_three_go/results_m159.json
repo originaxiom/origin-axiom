@@ -1,0 +1,570 @@
+{
+  "campaign": "M159_P983",
+  "part_1_grassmann_algebra": {
+    "exact_weight_match_even_vs_odd_conj": 1,
+    "Q_X_spectrum_both_halves": {
+      "-5": 1,
+      "-1": 10,
+      "3": 5
+    },
+    "Q_half_even_value": 1,
+    "Q_half_odd_value": -1,
+    "B2129_table_2x2": {
+      "turned_0_own_+1": {
+        "families_per_label": 0,
+        "total_families_3labels": 0
+      },
+      "turned_0_own_-1": {
+        "families_per_label": 2,
+        "total_families_3labels": 6
+      },
+      "turned_5_own_+1": {
+        "families_per_label": 2,
+        "total_families_3labels": 6
+      },
+      "turned_5_own_-1": {
+        "families_per_label": 0,
+        "total_families_3labels": 0
+      }
+    },
+    "k_body_singlets_Spin10": {
+      "k_1": 0,
+      "k_2": 0,
+      "k_3": 0,
+      "k_4": 2
+    },
+    "k_body_singlets_SU5": {
+      "k_1": 1,
+      "k_2": 1,
+      "k_3": 4,
+      "k_4": 21
+    },
+    "lorentz_scalar_4fermion_Sym2Sym2_Spin10": 1,
+    "lorentz_scalar_4fermion_Sym2Sym2_SU5": 3,
+    "four_body_half_parities": [
+      {
+        "n_even_fields": 0,
+        "n_odd_fields": 4,
+        "parity_minus1_pow_N": 1,
+        "Q_half_charge": -4
+      },
+      {
+        "n_even_fields": 1,
+        "n_odd_fields": 3,
+        "parity_minus1_pow_N": -1,
+        "Q_half_charge": -2
+      },
+      {
+        "n_even_fields": 2,
+        "n_odd_fields": 2,
+        "parity_minus1_pow_N": 1,
+        "Q_half_charge": 0
+      },
+      {
+        "n_even_fields": 3,
+        "n_odd_fields": 1,
+        "parity_minus1_pow_N": -1,
+        "Q_half_charge": 2
+      },
+      {
+        "n_even_fields": 4,
+        "n_odd_fields": 0,
+        "parity_minus1_pow_N": 1,
+        "Q_half_charge": 4
+      }
+    ],
+    "appendix_A_self_conjugate_count_Spin10": 0,
+    "appendix_A_self_conjugate_count_SU5": 1,
+    "appendix_A_nonvanishing_index_arg_abs": 0.4354843359982499
+  },
+  "part_2_question1_binding_obstructions": {
+    "Q_half_anomalies_96_states": {
+      "Tr_Q_half": 0,
+      "Tr_Q_half_cubed": 0,
+      "Tr_Q_half_Spin10_sq": 0,
+      "b0_U1_half_nonSUSY": -64.0
+    },
+    "U1_N_anomalies_96_states_under_SU5": {
+      "Tr_N": 0,
+      "Tr_N_cubed": 0,
+      "Tr_N_SU5_sq": 0.0
+    },
+    "candidate_forces": [
+      {
+        "name": "Z2_turn_parity_(-1)^N",
+        "type": "discrete_history_native",
+        "preserves_Spin10": 1,
+        "families_touched": 3,
+        "families_remaining": 3,
+        "cubic_anomaly_H3": 0.0,
+        "witten_anomaly_mod2": 0,
+        "b0_nonSUSY": 0.0,
+        "b0_SUSY": 0.0,
+        "extra_fields_needed": 0,
+        "obstruction_code": "discrete_no_running_no_confinement"
+      },
+      {
+        "name": "U1_half_difference",
+        "type": "abelian_continuous",
+        "preserves_Spin10": 1,
+        "families_touched": 6,
+        "families_remaining": 0,
+        "cubic_anomaly_H3": 0.0,
+        "witten_anomaly_mod2": 0,
+        "b0_nonSUSY": -64.0,
+        "b0_SUSY": -96.0,
+        "extra_fields_needed": 0,
+        "obstruction_code": "abelian_IR_free_b0_negative"
+      },
+      {
+        "name": "SU3_odd_triplet_on_3x16",
+        "type": "nonabelian_simple",
+        "preserves_Spin10": 1,
+        "families_touched": 3,
+        "families_remaining": 3,
+        "cubic_anomaly_H3": 16.0,
+        "witten_anomaly_mod2": 0,
+        "b0_nonSUSY": 5.666666666666667,
+        "b0_SUSY": 1.0,
+        "extra_fields_needed": 0,
+        "obstruction_code": "cubic_gauge_anomaly_16_nonzero"
+      },
+      {
+        "name": "SO3_SU2_odd_adjoint_on_3x16",
+        "type": "nonabelian_simple",
+        "preserves_Spin10": 1,
+        "families_touched": 3,
+        "families_remaining": 3,
+        "cubic_anomaly_H3": 0.0,
+        "witten_anomaly_mod2": 0,
+        "b0_nonSUSY": -14.0,
+        "b0_SUSY": -26.0,
+        "extra_fields_needed": 0,
+        "obstruction_code": "IR_free_b0_minus14_cannot_confine"
+      },
+      {
+        "name": "SU2_odd_doublet_plus_singlet_on_3x16",
+        "type": "nonabelian_simple",
+        "preserves_Spin10": 1,
+        "families_touched": 2,
+        "families_remaining": 4,
+        "cubic_anomaly_H3": 0.0,
+        "witten_anomaly_mod2": 0,
+        "b0_nonSUSY": 2.0,
+        "b0_SUSY": -2.0,
+        "extra_fields_needed": 0,
+        "obstruction_code": "leaves_4_not_3_and_conformal_or_SUSY_IR_free"
+      },
+      {
+        "name": "Razamat_Tong_SU2_aux_1fam_SU5",
+        "type": "auxiliary_s_confining_SUSY",
+        "preserves_Spin10": 0,
+        "families_touched": 1,
+        "families_remaining": 5,
+        "cubic_anomaly_H3": 0.0,
+        "witten_anomaly_mod2": 0,
+        "b0_nonSUSY": 5.333333333333333,
+        "b0_SUSY": 3.0,
+        "extra_fields_needed": 43,
+        "obstruction_code": "works_for_1fam_only_breaks_Spin10_adds_43_fields"
+      },
+      {
+        "name": "Razamat_Tong_single_SU2_aux_3fam_SU5",
+        "type": "auxiliary_s_confining_SUSY",
+        "preserves_Spin10": 0,
+        "families_touched": 3,
+        "families_remaining": 3,
+        "cubic_anomaly_H3": 0.0,
+        "witten_anomaly_mod2": 0,
+        "b0_nonSUSY": 1.333333333333333,
+        "b0_SUSY": -3.0,
+        "extra_fields_needed": 129,
+        "obstruction_code": "IR_free_18_doublets_b0_SUSY_minus3"
+      }
+    ],
+    "Sp_Nc_s_confining_table": [
+      {
+        "Sp_Nc": 1,
+        "fund_dim_2Nc": 2,
+        "s_confining_N_fund": 6,
+        "b0_SUSY": 3.0,
+        "IR_meson_count": 15,
+        "gauge_bosons_dim_Sp": 3
+      },
+      {
+        "Sp_Nc": 2,
+        "fund_dim_2Nc": 4,
+        "s_confining_N_fund": 8,
+        "b0_SUSY": 5.0,
+        "IR_meson_count": 28,
+        "gauge_bosons_dim_Sp": 10
+      },
+      {
+        "Sp_Nc": 3,
+        "fund_dim_2Nc": 6,
+        "s_confining_N_fund": 10,
+        "b0_SUSY": 7.0,
+        "IR_meson_count": 45,
+        "gauge_bosons_dim_Sp": 21
+      },
+      {
+        "Sp_Nc": 4,
+        "fund_dim_2Nc": 8,
+        "s_confining_N_fund": 12,
+        "b0_SUSY": 9.0,
+        "IR_meson_count": 66,
+        "gauge_bosons_dim_Sp": 36
+      },
+      {
+        "Sp_Nc": 5,
+        "fund_dim_2Nc": 10,
+        "s_confining_N_fund": 14,
+        "b0_SUSY": 11.0,
+        "IR_meson_count": 91,
+        "gauge_bosons_dim_Sp": 55
+      },
+      {
+        "Sp_Nc": 6,
+        "fund_dim_2Nc": 12,
+        "s_confining_N_fund": 16,
+        "b0_SUSY": 13.0,
+        "IR_meson_count": 120,
+        "gauge_bosons_dim_Sp": 78
+      },
+      {
+        "Sp_Nc": 7,
+        "fund_dim_2Nc": 14,
+        "s_confining_N_fund": 18,
+        "b0_SUSY": 15.0,
+        "IR_meson_count": 153,
+        "gauge_bosons_dim_Sp": 105
+      },
+      {
+        "Sp_Nc": 8,
+        "fund_dim_2Nc": 16,
+        "s_confining_N_fund": 20,
+        "b0_SUSY": 17.0,
+        "IR_meson_count": 190,
+        "gauge_bosons_dim_Sp": 136
+      }
+    ]
+  },
+  "part_3_question2_anomalies_and_so18": {
+    "one_family_anomalies_16": {
+      "a_su5_cube": 0,
+      "a_su3_cube": 0,
+      "a_su3_sq_y": 0,
+      "a_su2_sq_y": 0,
+      "a_y3": 0,
+      "a_y1_grav": 0,
+      "n_su2_doublets": 4
+    },
+    "one_family_anomalies_15": {
+      "a_su5_cube": 0,
+      "a_su3_cube": 0,
+      "a_su3_sq_y": 0,
+      "a_su2_sq_y": 0,
+      "a_y3": 0,
+      "a_y1_grav": 0,
+      "n_su2_doublets": 4
+    },
+    "n_fam_0_to_6_table": [
+      {
+        "n_fam": 0,
+        "states_16": 0,
+        "states_15": 0,
+        "witten_SU2L_mod2": 0,
+        "spin_Z4_nu4_mod16_for_16": 0,
+        "spin_Z4_nu4_mod16_for_15": 0,
+        "all_perturbative_zero": 1
+      },
+      {
+        "n_fam": 1,
+        "states_16": 16,
+        "states_15": 15,
+        "witten_SU2L_mod2": 0,
+        "spin_Z4_nu4_mod16_for_16": 0,
+        "spin_Z4_nu4_mod16_for_15": 15,
+        "all_perturbative_zero": 1
+      },
+      {
+        "n_fam": 2,
+        "states_16": 32,
+        "states_15": 30,
+        "witten_SU2L_mod2": 0,
+        "spin_Z4_nu4_mod16_for_16": 0,
+        "spin_Z4_nu4_mod16_for_15": 14,
+        "all_perturbative_zero": 1
+      },
+      {
+        "n_fam": 3,
+        "states_16": 48,
+        "states_15": 45,
+        "witten_SU2L_mod2": 0,
+        "spin_Z4_nu4_mod16_for_16": 0,
+        "spin_Z4_nu4_mod16_for_15": 13,
+        "all_perturbative_zero": 1
+      },
+      {
+        "n_fam": 4,
+        "states_16": 64,
+        "states_15": 60,
+        "witten_SU2L_mod2": 0,
+        "spin_Z4_nu4_mod16_for_16": 0,
+        "spin_Z4_nu4_mod16_for_15": 12,
+        "all_perturbative_zero": 1
+      },
+      {
+        "n_fam": 5,
+        "states_16": 80,
+        "states_15": 75,
+        "witten_SU2L_mod2": 0,
+        "spin_Z4_nu4_mod16_for_16": 0,
+        "spin_Z4_nu4_mod16_for_15": 11,
+        "all_perturbative_zero": 1
+      },
+      {
+        "n_fam": 6,
+        "states_16": 96,
+        "states_15": 90,
+        "witten_SU2L_mod2": 0,
+        "spin_Z4_nu4_mod16_for_16": 0,
+        "spin_Z4_nu4_mod16_for_15": 10,
+        "all_perturbative_zero": 1
+      }
+    ],
+    "Spin18_BenTov_Zee_branching": {
+      "dim_256": 256,
+      "dim_16_x_8s": 128,
+      "dim_16bar_x_8c": 128,
+      "families_16": 8,
+      "mirror_families_16bar": 8
+    }
+  },
+  "part_4_question3_stability": {
+    "g_critical_2pi2": 19.739208802178716,
+    "linearized_IR_restoring_eigenvalue": 2.0,
+    "rg_trajectories": {
+      "subcritical_0.2gc": {
+        "g0_over_gc": 0.2,
+        "t_pole_if_supercritical": -1.0,
+        "points": [
+          {
+            "t_ln_Lambda_over_mu": 0.0,
+            "g4_over_gc": 0.2
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.25,
+            "g4_over_gc": 0.13166756166786706
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.5,
+            "g4_over_gc": 0.0842238084008974
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.0,
+            "g4_over_gc": 0.03272655636538605
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.5,
+            "g4_over_gc": 0.012293749653343879
+          },
+          {
+            "t_ln_Lambda_over_mu": 2.0,
+            "g4_over_gc": 0.0045580388736708045
+          },
+          {
+            "t_ln_Lambda_over_mu": 3.0,
+            "g4_over_gc": 0.0006193042687155653
+          },
+          {
+            "t_ln_Lambda_over_mu": 4.0,
+            "g4_over_gc": 8.385862411702333e-05
+          }
+        ]
+      },
+      "subcritical_0.8gc": {
+        "g0_over_gc": 0.8,
+        "t_pole_if_supercritical": -1.0,
+        "points": [
+          {
+            "t_ln_Lambda_over_mu": 0.0,
+            "g4_over_gc": 0.8
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.25,
+            "g4_over_gc": 0.7081248672594217
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.5,
+            "g4_over_gc": 0.5953903248083103
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.0,
+            "g4_over_gc": 0.35121435571606074
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.5,
+            "g4_over_gc": 0.1660747697988461
+          },
+          {
+            "t_ln_Lambda_over_mu": 2.0,
+            "g4_over_gc": 0.0682615406414285
+          },
+          {
+            "t_ln_Lambda_over_mu": 3.0,
+            "g4_over_gc": 0.009817666458252721
+          },
+          {
+            "t_ln_Lambda_over_mu": 4.0,
+            "g4_over_gc": 0.0013400523616629656
+          }
+        ]
+      },
+      "subcritical_0.98gc": {
+        "g0_over_gc": 0.98,
+        "t_pole_if_supercritical": -1.0,
+        "points": [
+          {
+            "t_ln_Lambda_over_mu": 0.0,
+            "g4_over_gc": 0.98
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.25,
+            "g4_over_gc": 0.9674479191312989
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.5,
+            "g4_over_gc": 0.9474406006472693
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.0,
+            "g4_over_gc": 0.8689629405044997
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.5,
+            "g4_over_gc": 0.7092656753103084
+          },
+          {
+            "t_ln_Lambda_over_mu": 2.0,
+            "g4_over_gc": 0.4729814189184198
+          },
+          {
+            "t_ln_Lambda_over_mu": 3.0,
+            "g4_over_gc": 0.1083043358529891
+          },
+          {
+            "t_ln_Lambda_over_mu": 4.0,
+            "g4_over_gc": 0.016171841395015686
+          }
+        ]
+      },
+      "critical_1.0gc": {
+        "g0_over_gc": 1.0,
+        "t_pole_if_supercritical": -1.0,
+        "points": [
+          {
+            "t_ln_Lambda_over_mu": 0.0,
+            "g4_over_gc": 1.0
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.25,
+            "g4_over_gc": 1.0
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.5,
+            "g4_over_gc": 1.0
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.0,
+            "g4_over_gc": 1.0
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.5,
+            "g4_over_gc": 1.0
+          },
+          {
+            "t_ln_Lambda_over_mu": 2.0,
+            "g4_over_gc": 1.0
+          },
+          {
+            "t_ln_Lambda_over_mu": 3.0,
+            "g4_over_gc": 1.0
+          },
+          {
+            "t_ln_Lambda_over_mu": 4.0,
+            "g4_over_gc": 1.0
+          }
+        ]
+      },
+      "supercritical_1.05gc": {
+        "g0_over_gc": 1.05,
+        "t_pole_if_supercritical": 1.5222612188617106,
+        "points": [
+          {
+            "t_ln_Lambda_over_mu": 0.0,
+            "g4_over_gc": 1.05
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.25,
+            "g4_over_gc": 1.0851996032801592
+          },
+          {
+            "t_ln_Lambda_over_mu": 0.5,
+            "g4_over_gc": 1.1486885315128958
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.0,
+            "g4_over_gc": 1.542876096811342
+          },
+          {
+            "t_ln_Lambda_over_mu": 1.5,
+            "g4_over_gc": 22.964295150333836
+          }
+        ]
+      }
+    },
+    "holding_locks_table": [
+      {
+        "lock": "Spin(10)_or_SU(5)_alone_(16_per_fam)",
+        "cubic_anomaly": 0,
+        "witten_mod2": 0,
+        "spin_Z4_mod16": 0,
+        "holds_3_against_arbitrary_H": 0,
+        "holds_6_equally": 0
+      },
+      {
+        "lock": "SM_15_without_nuR_plus_Spin_Z4",
+        "cubic_anomaly": 0,
+        "witten_mod2": 0,
+        "spin_Z4_mod16": 13,
+        "holds_3_against_arbitrary_H": 1,
+        "holds_6_equally": 1
+      },
+      {
+        "lock": "Continuous_SU(3)_fam_(complex_3)",
+        "cubic_anomaly": 16,
+        "witten_mod2": 0,
+        "spin_Z4_mod16": 0,
+        "holds_3_against_arbitrary_H": 1,
+        "holds_6_equally": 0
+      },
+      {
+        "lock": "Real_SO(3)_space_directions_(B2091_B2126)",
+        "cubic_anomaly": 0,
+        "witten_mod2": 0,
+        "spin_Z4_mod16": 0,
+        "holds_3_against_arbitrary_H": 0,
+        "holds_6_equally": 0
+      },
+      {
+        "lock": "Line_5_nothing_else_(no_auxiliary_H_plus_AppA_RG)",
+        "cubic_anomaly": 0,
+        "witten_mod2": 0,
+        "spin_Z4_mod16": 0,
+        "holds_3_against_arbitrary_H": 1,
+        "holds_6_equally": 1
+      }
+    ]
+  }
+}
