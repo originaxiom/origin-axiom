@@ -1,0 +1,101 @@
+============================================================================================
+VERIFICATION 1: LINE 12 — REFUSING 'NOTHING TELLS ONE LETTER FROM ANOTHER' AT N = 5 (AND N=3..7)
+============================================================================================
+
+--- N = 3, Lambda^even(C^3) in D = 4 (all involutions t = 0..3 letters turned) ---
+  t=0 (split 0+3): ANOMALOUS (INCONSISTENT!)      | anoms={'SU(N)^3': 6} | witten=None
+  t=1 (split 1+2): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': -4, 'Y^3': -10, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -2, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={'SU(2)_{N-t}_doublets_mod2': (1, 1)}
+  t=2 (split 2+1): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 4, 'Y^3': 10, 'Y*SU(t)^2': 2, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={'SU(2)_t_doublets_mod2': (1, 1)}
+  t=3 (split 3+0): ANOMALOUS (INCONSISTENT!)      | anoms={'SU(N)^3': 6} | witten=None
+
+--- N = 4, Lambda^even(C^4) in D = 4 (all involutions t = 0..4 letters turned) ---
+  t=0 (split 0+4): VECTOR-LIKE (0 NET CHIRALITY)  | anoms={'SU(N)^3': 0} | witten=None
+  t=1 (split 1+3): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': -12, 'Y^3': -48, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -8, 'SU(t)^3': 0, 'SU(N-t)^3': 12} | witten={}
+  t=2 (split 2+2): VECTOR-LIKE (0 NET CHIRALITY)  | anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={'SU(2)_t_doublets_mod2': (2, 0), 'SU(2)_{N-t}_doublets_mod2': (2, 0)}
+  t=3 (split 3+1): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 12, 'Y^3': 48, 'Y*SU(t)^2': 8, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 12, 'SU(N-t)^3': 0} | witten={}
+  t=4 (split 4+0): VECTOR-LIKE (0 NET CHIRALITY)  | anoms={'SU(N)^3': 0} | witten=None
+
+--- N = 5, Lambda^even(C^5) in D = 4 (all involutions t = 0..5 letters turned) ---
+  t=0 (split 0+5): PASS (CHIRAL + ANOMALY-FREE!)  | anoms={'SU(N)^3': 0} | witten=None
+  t=1 (split 1+4): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': -32, 'Y^3': -224, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -16, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={}
+  t=2 (split 2+3): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 0, 'Y^3': 96, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -8, 'SU(t)^3': 0, 'SU(N-t)^3': 24} | witten={'SU(2)_t_doublets_mod2': (4, 0)}
+  t=3 (split 3+2): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 0, 'Y^3': -96, 'Y*SU(t)^2': 8, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 24, 'SU(N-t)^3': 0} | witten={'SU(2)_{N-t}_doublets_mod2': (4, 0)}
+  t=4 (split 4+1): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 32, 'Y^3': 224, 'Y*SU(t)^2': 16, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={}
+  t=5 (split 5+0): PASS (CHIRAL + ANOMALY-FREE!)  | anoms={'SU(N)^3': 0} | witten=None
+
+--- N = 6, Lambda^even(C^6) in D = 4 (all involutions t = 0..6 letters turned) ---
+  t=0 (split 0+6): VECTOR-LIKE (0 NET CHIRALITY)  | anoms={'SU(N)^3': 0} | witten=None
+  t=1 (split 1+5): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': -80, 'Y^3': -800, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -40, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={}
+  t=2 (split 2+4): VECTOR-LIKE (0 NET CHIRALITY)  | anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={'SU(2)_t_doublets_mod2': (8, 0)}
+  t=3 (split 3+3): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 24, 'Y*SU(N-t)^2': -24, 'SU(t)^3': 48, 'SU(N-t)^3': 48} | witten={}
+  t=4 (split 4+2): VECTOR-LIKE (0 NET CHIRALITY)  | anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={'SU(2)_{N-t}_doublets_mod2': (8, 0)}
+  t=5 (split 5+1): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 80, 'Y^3': 800, 'Y*SU(t)^2': 40, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={}
+  t=6 (split 6+0): VECTOR-LIKE (0 NET CHIRALITY)  | anoms={'SU(N)^3': 0} | witten=None
+
+--- N = 7, Lambda^even(C^7) in D = 4 (all involutions t = 0..7 letters turned) ---
+  t=0 (split 0+7): PASS (CHIRAL + ANOMALY-FREE!)  | anoms={'SU(N)^3': 0} | witten=None
+  t=1 (split 1+6): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': -192, 'Y^3': -2592, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -96, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={}
+  t=2 (split 2+5): PASS (CHIRAL + ANOMALY-FREE!)  | anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={'SU(2)_t_doublets_mod2': (16, 0)}
+  t=3 (split 3+4): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 0, 'Y^3': -3072, 'Y*SU(t)^2': 64, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 96, 'SU(N-t)^3': 0} | witten={}
+  t=4 (split 4+3): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 0, 'Y^3': 3072, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -64, 'SU(t)^3': 0, 'SU(N-t)^3': 96} | witten={}
+  t=5 (split 5+2): PASS (CHIRAL + ANOMALY-FREE!)  | anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={'SU(2)_{N-t}_doublets_mod2': (16, 0)}
+  t=6 (split 6+1): ANOMALOUS (INCONSISTENT!)      | anoms={'grav^2*Y': 192, 'Y^3': 2592, 'Y*SU(t)^2': 96, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0} | witten={}
+  t=7 (split 7+0): PASS (CHIRAL + ANOMALY-FREE!)  | anoms={'SU(N)^3': 0} | witten=None
+
+--- N = 5, ALL 32 products Lambda^*(C^5) in D = 4 (checking Line 11 refusal!) ---
+  ALL-32 t=0 (split 0+5): anom_ok=True, chiral=False, anoms={'SU(N)^3': 0}
+  ALL-32 t=1 (split 1+4): anom_ok=False, chiral=True, anoms={'grav^2*Y': -64, 'Y^3': -448, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': -32, 'SU(t)^3': 0, 'SU(N-t)^3': 0}
+  ALL-32 t=2 (split 2+3): anom_ok=True, chiral=False, anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0}
+  ALL-32 t=3 (split 3+2): anom_ok=False, chiral=True, anoms={'grav^2*Y': 0, 'Y^3': -192, 'Y*SU(t)^2': 16, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 48, 'SU(N-t)^3': 0}
+  ALL-32 t=4 (split 4+1): anom_ok=True, chiral=False, anoms={'grav^2*Y': 0, 'Y^3': 0, 'Y*SU(t)^2': 0, 'Y*SU(N-t)^2': 0, 'SU(t)^3': 0, 'SU(N-t)^3': 0}
+  ALL-32 t=5 (split 5+0): anom_ok=True, chiral=True, anoms={'SU(N)^3': 0}
+
+============================================================================================
+VERIFICATION 2: EXACT (N, D) ANOMALY TABLE (parity=0)
+============================================================================================
+  N = 2: zero anomaly degrees = [1, 2, 3, 4, 5, 6, 7, 8, 9] | passing even D = []
+  N = 3: zero anomaly degrees = [1] | passing even D = []
+  N = 4: zero anomaly degrees = [1, 3, 5, 7, 9] | passing even D = []
+  N = 5: zero anomaly degrees = [1, 3] | passing even D = [4]
+  N = 6: zero anomaly degrees = [1, 3, 5, 7, 9] | passing even D = []
+  N = 7: zero anomaly degrees = [1, 3, 5] | passing even D = [4, 8]
+  N = 8: zero anomaly degrees = [1, 3, 5, 7, 9] | passing even D = []
+  N = 9: zero anomaly degrees = [1, 3, 5, 7] | passing even D = [4, 8, 12]
+
+============================================================================================
+VERIFICATION 2: EXACT (N, D) ANOMALY TABLE (parity=None)
+============================================================================================
+  N = 2: zero anomaly degrees = [0, 1, 3, 5, 7, 9] | passing even D = []
+  N = 3: zero anomaly degrees = [0, 1, 2, 4, 6, 8] | passing even D = []
+  N = 4: zero anomaly degrees = [0, 1, 2, 3, 5, 7, 9] | passing even D = [2]
+  N = 5: zero anomaly degrees = [0, 1, 2, 3, 4, 6, 8] | passing even D = [4]
+  N = 6: zero anomaly degrees = [0, 1, 2, 3, 4, 5, 7, 9] | passing even D = [6]
+  N = 7: zero anomaly degrees = [0, 1, 2, 3, 4, 5, 6, 8] | passing even D = [4, 8]
+  N = 8: zero anomaly degrees = [0, 1, 2, 3, 4, 5, 6, 7, 9] | passing even D = [2, 10]
+  N = 9: zero anomaly degrees = [0, 1, 2, 3, 4, 5, 6, 7, 8] | passing even D = [4, 8, 12]
+
+============================================================================================
+VERIFICATION 3: LINE 13 & 14 — WILSON SIGN PARTINGS OF SU(5) ON 3 CHIRAL FAMILIES
+============================================================================================
+  Wilson sign q=0 (5+0): unbroken SU(5) unbroken     | anomalies = {'SU(5)^3': 0} -> CONSISTENT NON-EMPTY CHIRAL WORLD!
+  Wilson sign q=1 (4+1): unbroken S(U(1) x U(4))     | anomalies = {'grav^2*Y': 0, 'Y^3': 0} -> CONSISTENT NON-EMPTY CHIRAL WORLD!
+  Wilson sign q=2 (3+2): unbroken S(U(2) x U(3))     | anomalies = {'grav^2*Y': 0, 'Y^3': 0} -> CONSISTENT NON-EMPTY CHIRAL WORLD!
+
+============================================================================================
+VERIFICATION 4: LINE 3 — ANOMALY-FREE U(5) = SU(5) x U(1)_X (Q_X = 2k - 5) ON Lambda^even(C^5)
+============================================================================================
+  U(5) centered letter-counter Q_X = 2k - 5 on Lambda^even(C^5) (16 states):
+    Tr(Q_X) = 0, Tr(Q_X^3) = 0, Tr(Q_X * H_SU5^2) = 0 -> 100% ANOMALY-FREE CHIRAL WORLD!
+
+============================================================================================
+VERIFICATION 5: EXHAUSTIVE 4,096 FIXED-POINT INVOLUTION PAIRS (S1, s1, S2, s2) AT N=5
+============================================================================================
+  All 4,096 pairs (S1, s1, S2, s2) on Lambda^even(C^5) in D=4: non-Line-12 chiral anomaly-free hits = 0!
+
+============================================================================================
+VERIFICATION 6: EXACT TALLY ARITHMETIC CHECK (BUNDLED & ATOMIC, WAY A & WAY B)
+============================================================================================
+  Bundled (base inside L1/P1): Way A = 13 vs 9 (diff +4); Way B = 12 vs 9 (diff +3)
+  Bundled (base +1 separate, or +1 for Plain 24-scalar field): Way A = 14 vs 10 (+4); Way B = 13 vs 10 (+3) [or 12 vs 10 (+2) if L1 folded & 24-field charged]
+  Atomic (21 vs 13 sub-items): Way A = 19 vs 12 (diff +7); Way B = 15 vs 11 (diff +4)
+  [Note: if L6b kept as +1 in Way B -> 16 vs 11 (+5); if P13 split into 24-field + VEV -> +1 on Plain (15 vs 12 = +3)]
