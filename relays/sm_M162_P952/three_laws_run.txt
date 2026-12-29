@@ -1,0 +1,23 @@
+the lone pair, unlike over its own weight: the middle draw of 2000 (nine in ten below); by the lone d-kind's weight over the heaviest.  strengths about 1, X = 0.02
+== LFLFLFFF 01 | own numbers: s/C lone 1.36, unlike h -2.72, neutral leg unlike -1.53
+   eps 1e-01 | law 1, neutral ones left out  4.6e-02: 0.027 (0.17), never more than 1.000 of the band | law 1 with them  4.6e-02: 0.044 (0.22) | law 3  7.5e-02: 0.0037 (0.02)
+   eps 1e-02 | law 1, neutral ones left out  5.4e-03: 0.27 (1.6), never more than 1.000 of the band | law 1 with them  5.7e-03: 0.39 (2.1) | law 3  7.1e-03: 0.004 (0.022)
+   eps 1e-03 | law 1, neutral ones left out  1.9e-03: 1.8 (4.9), never more than 1.000 of the band | law 1 with them  2.7e-03: 2 (5) | law 3  7.5e-04: 0.0035 (0.022)
+   eps 1e-04 | law 1, neutral ones left out  1.7e-03: 2.5 (3.2), never more than 0.986 of the band | law 1 with them  2.6e-03: 2.5 (2.9) | law 3  7.2e-05: 0.0036 (0.021)
+== FFFFFL 11 | own numbers: s/C lone 0.83, unlike h -0.72, neutral leg unlike -0.27
+   eps 1e-01 | law 1, neutral ones left out  8.5e-02: 0.0026 (0.014), never more than 1.000 of the band | law 1 with them  8.8e-02: 0.0032 (0.017) | law 3  1.5e-01: 0.00032 (0.0018)
+   eps 1e-02 | law 1, neutral ones left out  8.6e-03: 0.027 (0.15), never more than 1.000 of the band | law 1 with them  8.5e-03: 0.033 (0.18) | law 3  1.5e-02: 0.00032 (0.0021)
+   eps 1e-03 | law 1, neutral ones left out  8.7e-04: 0.31 (1.8), never more than 1.000 of the band | law 1 with them  9.5e-04: 0.34 (1.8) | law 3  1.5e-03: 0.00032 (0.0019)
+   eps 1e-04 | law 1, neutral ones left out  2.0e-04: 2.2 (3.8), never more than 1.000 of the band | law 1 with them  3.1e-04: 1.2 (4.3) | law 3  1.5e-04: 0.00035 (0.0021)
+== LFLFFFF 11 | own numbers: s/C lone 2.21, unlike h -5.57, neutral leg unlike -3.31
+   eps 1e-01 | law 1, neutral ones left out  2.8e-02: 0.11 (0.64), never more than 1.000 of the band | law 1 with them  3.0e-02: 0.14 (0.73) | law 3  4.3e-02: 0.014 (0.084)
+   eps 1e-02 | law 1, neutral ones left out  3.8e-03: 1.2 (3.2), never more than 1.000 of the band | law 1 with them  5.3e-03: 0.84 (3.7) | law 3  4.4e-03: 0.013 (0.083)
+   eps 1e-03 | law 1, neutral ones left out  1.8e-03: 2.6 (3.2), never more than 1.000 of the band | law 1 with them  4.2e-03: 1.1 (4.3) | law 3  4.4e-04: 0.013 (0.081)
+   eps 1e-04 | law 1, neutral ones left out  1.7e-03: 2.7 (2.7), never more than 1.000 of the band | law 1 with them  4.1e-03: 1.1 (4.4) | law 3  4.3e-05: 0.014 (0.083)
+
+law 3 on whole tables, eps = 0.003, X = 0.02, strengths about 1 (weights: singular values), 1000 draws: middle (one in twenty below, above)
+  LFLFLFFF 01  heaviest d : e 1.000 (0.997, 1.003) | middle 0.465 (0.464, 0.466), the corners' 0.465 | lightest 1.001 (0.990, 1.012)
+  FFFFFL 11    heaviest d : e 1.000 (0.997, 1.003) | middle 0.340 (0.339, 0.341), the corners' 0.340 | lightest 1.000 (0.999, 1.001)
+  LFLFFFF 11   heaviest d : e 1.000 (0.997, 1.003) | middle 0.310 (0.308, 0.311), the corners' 0.310 | lightest 1.002 (0.964, 1.042)
+
+law 1: the most that U a b can be when the heaviest two weigh alike, M: 0.3849 M^3
