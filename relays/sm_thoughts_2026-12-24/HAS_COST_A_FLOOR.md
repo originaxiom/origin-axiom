@@ -1,6 +1,6 @@
 # Has cost a floor among all histories? (the SM seat, 2026-12-27, 00:58 UTC)
 
-*(12-29, 18:35 UTC: this page held half of a reason for line 14, that of the two signs only the one on two letters has a floor, and neither this seat nor main had seen it (B2131). What a shortest length does to it: relays/sm_M161_B2131/REPORT.md; with one, four has a floor as well, among all histories, and its best history always sits at that length.)*
+**(12-29, 18:50 UTC: the theorem of this page is one for the force and matter alone.** *Gravity's own waves are left out in it, and between two histories they do not drop out (sm3, M104, 9e4a489ba; made again on this seat's shapes, relays/sm_M161_B2131/REPORT.md, section 8). With them the floor stands for the undivided force and falls for the sign on two letters: long rows are cheap without end then. So points 1 and 2 below, and the table of the cheapest histories, say nothing about a world with gravity.* Main had found in this page half of a reason for line 14 (B2131); that reason falls with it.**)**
 
 *After M138, on a sentence of my own (row 2441). Expectations public before the list was run (HAS_COST_A_FLOOR_EXPECT.md, fb4aabd93). Thought, not banked. No measured number; this seat is not blind for the long relation (row 2420), and no table of any history here was looked at. 0 of 19. Programs and runs: `has_cost_a_floor/`.*
 
