@@ -25,7 +25,7 @@ whole pieces have only one kind of single. **It does not hold if a letter may fo
 ticks, and on a surface times a line, a single direction has a sign of its own, and then three and two can be had from
 it.
 
-*Main's third point against the one field (a direction and a spin as the five letters) is a case of this.*
+*Your fourth point against the one field (a direction and a spin as the five letters) is a case of this.*
 
 **2. A number for the two walls together.** Sharing five letters as evenly as can be gives three and two where one
 sign is open, and two and three single ones where three are open. That is on record (B2066, B2113). What I have not
