@@ -1,0 +1,181 @@
+{
+  "campaign": "M160_P987_hostile",
+  "part_1_four_plus_one": {
+    "b0_SU4_Nf3": 10.666666666666666,
+    "uv_anomalies_1fam_S": {
+      "Tr_Q": -4,
+      "Tr_Q3": -64,
+      "Tr_B": 0,
+      "Tr_B3": 0,
+      "Tr_Q2_B": 32,
+      "Tr_Q_B2": -16
+    },
+    "ir_anomalies_1fam_B_and_Bprime": {
+      "Tr_Q": -4,
+      "Tr_Q3": -64,
+      "Tr_B": 0,
+      "Tr_B3": 0,
+      "Tr_Q2_B": 32,
+      "Tr_Q_B2": -16
+    },
+    "nf3_SO3V_anomalies": {
+      "UV_SO3_sq_Q": -8,
+      "IR_SO3_sq_Q": -8,
+      "UV_SO3_sq_B": 0,
+      "IR_SO3_sq_B": 0,
+      "UV_Witten_mod2": 0,
+      "IR_Witten_mod2": 0,
+      "charged_light_fermions_in_confining_phase": 6
+    },
+    "mac_channels_41": [
+      {
+        "channel": "6_{+2} x 6_{+2} -> 1_{+4}",
+        "delta_C2": 5.0,
+        "Q_cond": 4,
+        "B_cond": 0
+      },
+      {
+        "channel": "4_{-3} x 4bar_{-1} -> 1_{-4}",
+        "delta_C2": 3.75,
+        "Q_cond": -4,
+        "B_cond": 0
+      },
+      {
+        "channel": "6_{+2} x 4_{-3} -> 4bar_{-1}",
+        "delta_C2": 2.5,
+        "Q_cond": -1,
+        "B_cond": 1
+      },
+      {
+        "channel": "6_{+2} x 4bar_{-1} -> 4_{+1}",
+        "delta_C2": 2.5,
+        "Q_cond": 1,
+        "B_cond": -1
+      },
+      {
+        "channel": "4_{-3} x 4_{-3} -> 6_{-6}",
+        "delta_C2": 1.25,
+        "Q_cond": -6,
+        "B_cond": 2
+      }
+    ],
+    "instanton_zero_modes_nf3": {
+      "n_6_modes": 6,
+      "n_4_modes": 3,
+      "n_4bar_modes": 3,
+      "n_psi0_modes": 0,
+      "total_zero_modes": 12
+    },
+    "pairing_psi0_B_obstructions": {
+      "Q_psi0": 4,
+      "Q_B": -4,
+      "Q_sum": 0,
+      "B_psi0": 0,
+      "B_B": 2,
+      "B_sum_forbidden_by_U1B": 2,
+      "delta_F_fermion_number": 4,
+      "X_boson_exchange_delta_F": 0,
+      "instanton_psi0_legs": 0
+    },
+    "pfaffian_positivity_comparison": {
+      "four_plus_one_real_6_count": 3,
+      "four_plus_one_real_6_is_even": 0,
+      "three_plus_two_dirac_quarks": 6,
+      "three_plus_two_measure_positive_definite": 1
+    }
+  },
+  "part_2_five_plus_zero": {
+    "b0_SU5_Nf3": 14.333333333333334,
+    "UV_anomalies": {
+      "SU3A_cube": 10,
+      "SU3F_cube": 5,
+      "SU3A_sq_B": 10,
+      "SU3F_sq_B": -15,
+      "U1B_cube": -375,
+      "grav2_U1B": -15
+    },
+    "Table2_no_SSB_matched": 1,
+    "Table2_ir_weyl_fermions": 75,
+    "Table3_no_SSB_matched": 1,
+    "Table3_ir_weyl_fermions": 21,
+    "Table4_SUSY_sconfining_matched": 1,
+    "Table4_SUSY_ir_weyl_fermions": 39,
+    "MAC_I_SUSY_I": {
+      "UV_B1": -15,
+      "IR_B1": -15,
+      "UV_B3": -375,
+      "IR_B3": -375,
+      "UV_SO3sq_B": -10,
+      "IR_SO3sq_B": -10,
+      "massless_fermions": 3,
+      "goldstone_bosons": 13,
+      "unbroken_gauge_U1_photons": 0
+    },
+    "MAC_II": {
+      "massless_fermions": 3,
+      "goldstone_bosons": 15,
+      "IR_B1": -15,
+      "IR_B3": -375,
+      "unbroken_gauge_U1_photons": 0
+    },
+    "Appendix_B_odd_QB_theorem": {
+      "composites_checked": 1464,
+      "even_QB_counterexamples": 0,
+      "mandatory_AMSB_phase_transition": 1
+    },
+    "mac_channels_50": [
+      {
+        "channel": "10 x 10 -> 5bar (breaks SU(5)->SU(4), NO gauge U(1))",
+        "delta_C2": 4.8
+      },
+      {
+        "channel": "10 x 5bar -> 5 (breaks SU(5)->SU(4), NO gauge U(1))",
+        "delta_C2": 3.6
+      },
+      {
+        "channel": "5bar x 5bar -> 10bar (breaks SU(5)->SU(3)xSU(2), NO U(1))",
+        "delta_C2": 1.2
+      }
+    ]
+  },
+  "part_3_plain_theory_and_32": {
+    "b0_SU3_Nf3": 9.0,
+    "b0_SU2_Nf3": 3.3333333333333335,
+    "MAC_Delta_C2_32": 2.6666666666666665,
+    "plain_theory_ingredient_audit": [
+      {
+        "step": "1_gauge_group_SU5_partings_5+0_4+1_3+2",
+        "in_plain_4D_SU5": 1,
+        "requires_curved_history": 0
+      },
+      {
+        "step": "2_chiral_matter_3x(10+5bar)_branching",
+        "in_plain_4D_SU5": 1,
+        "requires_curved_history": 0
+      },
+      {
+        "step": "3_one_loop_beta_functions_b0",
+        "in_plain_4D_SU5": 1,
+        "requires_curved_history": 0
+      },
+      {
+        "step": "4_MAC_Casimir_drops_Delta_C2",
+        "in_plain_4D_SU5": 1,
+        "requires_curved_history": 0
+      },
+      {
+        "step": "5_bilinear_charge_conservation_U1_EM",
+        "in_plain_4D_SU5": 1,
+        "requires_curved_history": 0
+      },
+      {
+        "step": "6_t_Hooft_anomaly_matching_for_composites",
+        "in_plain_4D_SU5": 1,
+        "requires_curved_history": 0
+      }
+    ],
+    "total_steps": 6,
+    "steps_identical_in_plain_SU5": 6,
+    "steps_requiring_curved_history": 0
+  }
+}

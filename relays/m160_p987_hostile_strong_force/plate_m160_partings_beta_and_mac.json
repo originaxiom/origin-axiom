@@ -1,0 +1,50 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m160_p987_hostile_strong_force/m160_p987_hostile_audit.py"
+  },
+  "x": {
+    "label": "Parting index of 5 letters (0 = 5+0, 1 = 4+1, 2 = 3+2)"
+  },
+  "y": {
+    "label": "One-loop beta function b_0 or leading MAC Casimir drop Delta C_2"
+  },
+  "series": [
+    {
+      "name": "Strong-factor 1-loop beta function b_0 (all three confine: > 0)",
+      "points": [
+        [
+          0,
+          14.333333333333334
+        ],
+        [
+          1,
+          10.666666666666666
+        ],
+        [
+          2,
+          9.0
+        ]
+      ]
+    },
+    {
+      "name": "Leading MAC bilinear Casimir drop Delta C_2",
+      "points": [
+        [
+          0,
+          4.8
+        ],
+        [
+          1,
+          5.0
+        ],
+        [
+          2,
+          2.6666666666666665
+        ]
+      ]
+    }
+  ],
+  "note": "P-987 hostile audit: all three partings (5+0, 4+1, 3+2) are strongly asymptotically free in plain 4D SU(5), and every MAC number is identical word-for-word in the plain theory."
+}
